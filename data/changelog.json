@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v914",
+      "date": "2026-12-20",
+      "changes": [
+        "Add 19 community care, COPD, and geriatric sleep practice questions with verified evidence."
+      ]
+    },
+    {
       "version": "v913",
       "date": "2026-12-20",
       "changes": [

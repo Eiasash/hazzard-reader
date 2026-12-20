@@ -698385,5 +698385,1696 @@
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
     }
+  },
+  {
+    "id": "mcq-0ef836834364188309e0fd07",
+    "sourceIndex": 42795,
+    "kind": "practice",
+    "q": "A 76-year-old man with heart failure and Cheyne-Stokes central sleep apnea has persistent central apneas and daytime sleepiness despite adherent continuous positive airway pressure. Echocardiography shows a left ventricular ejection fraction of 35%. Which next step is most appropriate?",
+    "o": [
+      "Switch to adaptive servo-ventilation",
+      "Initiate modafinil therapy",
+      "Add supplemental nocturnal oxygen",
+      "Refer for hypoglossal nerve stimulation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Adaptive servo-ventilation increases mortality in central sleep apnea with ejection fraction below 45%, so adding supplemental nocturnal oxygen to continuous positive airway pressure is preferred.**\n\n**A. Switch to adaptive servo-ventilation.** Adaptive servo-ventilation is not recommended for central sleep apnea in heart failure with an ejection fraction below 45% because it increased mortality. It is reserved for older adults with preserved ejection fraction.\n**B. Initiate modafinil therapy.** Modafinil is used for residual excessive daytime sleepiness in patients whose obstructive sleep apnea is already successfully treated with continuous positive airway pressure. This patient has persistent central apneas rather than eliminated obstructive events.\n**C. Add supplemental nocturnal oxygen.** Positive airway pressure therapy must be individualized in central sleep apnea, and many patients with Cheyne-Stokes respiration respond to continuous positive airway pressure combined with supplemental oxygen. This option avoids the mortality risk of adaptive servo-ventilation at an ejection fraction of 35%.\n**D. Refer for hypoglossal nerve stimulation.** Hypoglossal nerve stimulation targets obstructive sleep apnea by stimulating tongue contraction to open the upper airway in selected patients who cannot tolerate positive airway pressure. It does not treat central sleep apnea in heart failure.\n\nTrap: Switch to adaptive servo-ventilation can improve symptoms in central sleep apnea with preserved systolic function, but his ejection fraction of 35% is below 45% and precludes its use due to excess mortality.\n\nReference · Hazzard 8e, Ch. 44, pp. 649–650.",
+    "explanationParts": [
+      {
+        "text": "**Adaptive servo-ventilation increases mortality in central sleep apnea with ejection fraction below 45%, so adding supplemental nocturnal oxygen to continuous positive airway pressure is preferred.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Switch to adaptive servo-ventilation can improve symptoms in central sleep apnea with preserved systolic function, but his ejection fraction of 35% is below 45% and precludes its use due to excess mortality.\n\nReference · Hazzard 8e, Ch. 44, pp. 649–650."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Switch to adaptive servo-ventilation.** Adaptive servo-ventilation is not recommended for central sleep apnea in heart failure with an ejection fraction below 45% because it increased mortality. It is reserved for older adults with preserved ejection fraction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Initiate modafinil therapy.** Modafinil is used for residual excessive daytime sleepiness in patients whose obstructive sleep apnea is already successfully treated with continuous positive airway pressure. This patient has persistent central apneas rather than eliminated obstructive events."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add supplemental nocturnal oxygen.** Positive airway pressure therapy must be individualized in central sleep apnea, and many patients with Cheyne-Stokes respiration respond to continuous positive airway pressure combined with supplemental oxygen. This option avoids the mortality risk of adaptive servo-ventilation at an ejection fraction of 35%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for hypoglossal nerve stimulation.** Hypoglossal nerve stimulation targets obstructive sleep apnea by stimulating tongue contraction to open the upper airway in selected patients who cannot tolerate positive airway pressure. It does not treat central sleep apnea in heart failure."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, pp. 649–650",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, pp. 649–650",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3b9cb8fb9ef2624c9d560caf",
+    "sourceIndex": 42797,
+    "kind": "practice",
+    "q": "A 78-year-old woman with chronic obstructive pulmonary disease reports gradually worsening dyspnea over two years. Serial pulmonary testing shows declining total lung capacity despite stable airway obstruction. Chest radiography shows clear lung parenchyma with thoracic vertebral height loss. Which intervention best addresses this decline?",
+    "o": [
+      "Optimize heart failure therapy",
+      "Target abdominal weight reduction",
+      "Initiate osteoporosis treatment",
+      "Start antifibrotic lung therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Thoracic vertebral height loss reduces chest wall size and total lung capacity, so treating osteoporosis helps prevent further fractures and pulmonary decline.**\n\n**A. Optimize heart failure therapy.** Managing cardiovascular comorbidities such as heart failure supports respiratory health in older adults. However, her clear lung parenchyma and thoracic vertebral height loss identify a chest-wall skeletal mechanism rather than cardiac congestion.\n**B. Target abdominal weight reduction.** Maintaining an ideal body weight and minimizing abdominal fat in truncal obesity help the diaphragm and respiratory muscles function more easily. Her imaging points specifically to thoracic vertebral height loss rather than abdominal obesity as the driver.\n**C. Initiate osteoporosis treatment.** Loss of vertebral height shrinks the chest wall, increases the force required to expand the chest, and lowers total lung capacity. Treating osteoporosis prevents additional vertebral fractures that further reduce chest wall height and breathing capacity.\n**D. Start antifibrotic lung therapy.** Antifibrotic medications such as nintedanib and pirfenidone slow restrictive decline in idiopathic pulmonary fibrosis, which also reduces total lung capacity. Clear lung parenchyma on chest radiography rules out fibrotic interstitial lung disease as the cause here.\n\nTrap: Antifibrotic lung therapy slows declining total lung capacity in idiopathic pulmonary fibrosis, but her clear lung parenchyma and thoracic vertebral height loss indicate osteoporotic chest-wall restriction instead.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231–1232.",
+    "explanationParts": [
+      {
+        "text": "**Thoracic vertebral height loss reduces chest wall size and total lung capacity, so treating osteoporosis helps prevent further fractures and pulmonary decline.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Antifibrotic lung therapy slows declining total lung capacity in idiopathic pulmonary fibrosis, but her clear lung parenchyma and thoracic vertebral height loss indicate osteoporotic chest-wall restriction instead.\n\nReference · Hazzard 8e, Ch. 80, pp. 1231–1232."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Optimize heart failure therapy.** Managing cardiovascular comorbidities such as heart failure supports respiratory health in older adults. However, her clear lung parenchyma and thoracic vertebral height loss identify a chest-wall skeletal mechanism rather than cardiac congestion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Target abdominal weight reduction.** Maintaining an ideal body weight and minimizing abdominal fat in truncal obesity help the diaphragm and respiratory muscles function more easily. Her imaging points specifically to thoracic vertebral height loss rather than abdominal obesity as the driver."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate osteoporosis treatment.** Loss of vertebral height shrinks the chest wall, increases the force required to expand the chest, and lowers total lung capacity. Treating osteoporosis prevents additional vertebral fractures that further reduce chest wall height and breathing capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start antifibrotic lung therapy.** Antifibrotic medications such as nintedanib and pirfenidone slow restrictive decline in idiopathic pulmonary fibrosis, which also reduces total lung capacity. Clear lung parenchyma on chest radiography rules out fibrotic interstitial lung disease as the cause here."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, pp. 1231–1232",
+    "images": [],
+    "topic": 21,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, pp. 1231–1232",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-3dbdc442a9fb69336f679b9b",
+    "sourceIndex": 42798,
+    "kind": "practice",
+    "q": "An 86-year-old nursing home resident with diabetes mellitus, angina on nitrates, and mild memory loss is reviewed for declining health. He is severely functionally disabled, and his daily nutritional intake has become marginal and fluctuates markedly. Which management adjustment is most appropriate?",
+    "o": [
+      "Discontinue scheduled nitrate therapy",
+      "Defer sedated diagnostic imaging",
+      "Establish a surrogate decision maker",
+      "Relax tight blood glucose targets"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In very old, functionally disabled nursing home residents with marginal or fluctuating nutritional intake, the iatrogenic risks of tight glycemic control outweigh potential long-term benefits.**\n\n**A. Discontinue scheduled nitrate therapy.** Nitrates and other cardiovascular drugs may precipitate syncope or disabling falls in frail ambulatory residents with baseline postural hypotension. This vignette does not describe baseline postural hypotension or falls.\n**B. Defer sedated diagnostic imaging.** Diagnostic procedures requiring sedation often carry an unacceptably high risk-to-benefit ratio and iatrogenic risk among frail nursing home residents. No sedated imaging study is being considered in this resident.\n**C. Establish a surrogate decision maker.** Appointing a legal surrogate decision maker is essential when a resident cannot participate effectively in medical decisions and prior wishes are unknown. Mild memory loss alone does not establish decision-making incapacity.\n**D. Relax tight blood glucose targets.** Adequate blood sugar control is extremely difficult among diabetic nursing home residents with marginal or fluctuating nutritional intake. In very old, functionally disabled residents, potential long-term benefits of tight chronic disease control are outweighed by iatrogenic illness risks.\n\nTrap: Discontinue scheduled nitrate therapy applies to frail ambulatory residents with baseline postural hypotension, but this resident's deciding findings are severe functional disability and marginal, fluctuating nutritional intake.\n\nReference · Hazzard 8e, Ch. 16, p. 223.",
+    "explanationParts": [
+      {
+        "text": "**In very old, functionally disabled nursing home residents with marginal or fluctuating nutritional intake, the iatrogenic risks of tight glycemic control outweigh potential long-term benefits.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Discontinue scheduled nitrate therapy applies to frail ambulatory residents with baseline postural hypotension, but this resident's deciding findings are severe functional disability and marginal, fluctuating nutritional intake.\n\nReference · Hazzard 8e, Ch. 16, p. 223."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Discontinue scheduled nitrate therapy.** Nitrates and other cardiovascular drugs may precipitate syncope or disabling falls in frail ambulatory residents with baseline postural hypotension. This vignette does not describe baseline postural hypotension or falls."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Defer sedated diagnostic imaging.** Diagnostic procedures requiring sedation often carry an unacceptably high risk-to-benefit ratio and iatrogenic risk among frail nursing home residents. No sedated imaging study is being considered in this resident."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Establish a surrogate decision maker.** Appointing a legal surrogate decision maker is essential when a resident cannot participate effectively in medical decisions and prior wishes are unknown. Mild memory loss alone does not establish decision-making incapacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Relax tight blood glucose targets.** Adequate blood sugar control is extremely difficult among diabetic nursing home residents with marginal or fluctuating nutritional intake. In very old, functionally disabled residents, potential long-term benefits of tight chronic disease control are outweighed by iatrogenic illness risks."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 16, p. 223",
+    "images": [],
+    "topic": 35,
+    "law": false,
+    "chapter": "16",
+    "chapterTitle": "Institutional Long-Term and Post-Acute Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 16, p. 223",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-41d8598d915d1e4bfd0a41fa",
+    "sourceIndex": 42799,
+    "kind": "practice",
+    "q": "בן 79, שהוגדר כסיעודי ומבקש סיוע ממשלתי למימון אשפוז סיעודי, עומד בפני סוגיה חריגה במהלך קביעת ההשתתפות העצמית. המטופל מנהל משק בית משותף עם ידועה בציבור ונדרשת בחינת המסמכים להוכחת מעמדם. לאיזה גורם יש להפנות את הסוגיה?",
+    "o": [
+      "היועץ המשפטי של לשכת הבריאות",
+      "ועדת הערר לקביעת דמי כיס",
+      "מערך האכיפה לגביית חובות אשפוז",
+      "צוות הלשכה לקביעת מצב תפקודי"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**בבירור מעמד בני זוג כידועים בציבור והמסמכים הדרושים להוכחתו יש להיעזר ביועץ המשפטי של לשכת הבריאות.**\n\n**א. היועץ המשפטי של לשכת הבריאות.** הגדרת בן זוג כוללת נשואים או ידועים בציבור המקיימים משק בית משותף. לצורך בירור מעמדם של ידועים בציבור והמסמכים הנדרשים להוכחה יש להיעזר ביועץ המשפטי של לשכת הבריאות.\n**ב. ועדת הערר לקביעת דמי כיס.** ועדת ערר מוסמכת לקבוע סכום שונה של דמי כיס שיושארו למטופל מתוך הכנסותיו מעבר לתחשיב הרגיל. במקרה זה הסוגיה אינה גובה דמי הכיס אלא הוכחת מעמד של ידועה בציבור.\n**ג. מערך האכיפה לגביית חובות אשפוז.** אמצעי אכיפה לגביית חוב אשפוז כחוב מס מופעלים כאשר קיים חוב כספי שלא שולם למשרד הבריאות. כאן מדובר בשלב בחינת הזכאות והוכחת מעמד בני זוג ולא בגביית חוב.\n**ד. צוות הלשכה לקביעת מצב תפקודי.** צוות לשכת הבריאות מגדיר אם התושב הוא חולה סיעודי או תשוש נפש הזקוק לאשפוז סיעודי. מטופל זה כבר הוגדר כסיעודי והבירור הנוכחי הוא משפטי באופיו.\n\nמלכודת: ועדת הערר לקביעת דמי כיס עשויה להיראות ככתובת לסוגיה חריגה בתחשיב, אך נדרשת בחינת מעמד ידועה בציבור והמסמכים להוכחתו המסורה ליועץ המשפטי של לשכת הבריאות.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 3–4.",
+    "explanationParts": [
+      {
+        "text": "**בבירור מעמד בני זוג כידועים בציבור והמסמכים הדרושים להוכחתו יש להיעזר ביועץ המשפטי של לשכת הבריאות.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: ועדת הערר לקביעת דמי כיס עשויה להיראות ככתובת לסוגיה חריגה בתחשיב, אך נדרשת בחינת מעמד ידועה בציבור והמסמכים להוכחתו המסורה ליועץ המשפטי של לשכת הבריאות.\n\nאסמכתא · משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 3–4."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". היועץ המשפטי של לשכת הבריאות.** הגדרת בן זוג כוללת נשואים או ידועים בציבור המקיימים משק בית משותף. לצורך בירור מעמדם של ידועים בציבור והמסמכים הנדרשים להוכחה יש להיעזר ביועץ המשפטי של לשכת הבריאות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". ועדת הערר לקביעת דמי כיס.** ועדת ערר מוסמכת לקבוע סכום שונה של דמי כיס שיושארו למטופל מתוך הכנסותיו מעבר לתחשיב הרגיל. במקרה זה הסוגיה אינה גובה דמי הכיס אלא הוכחת מעמד של ידועה בציבור."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מערך האכיפה לגביית חובות אשפוז.** אמצעי אכיפה לגביית חוב אשפוז כחוב מס מופעלים כאשר קיים חוב כספי שלא שולם למשרד הבריאות. כאן מדובר בשלב בחינת הזכאות והוכחת מעמד בני זוג ולא בגביית חוב."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". צוות הלשכה לקביעת מצב תפקודי.** צוות לשכת הבריאות מגדיר אם התושב הוא חולה סיעודי או תשוש נפש הזקוק לאשפוז סיעודי. מטופל זה כבר הוגדר כסיעודי והבירור הנוכחי הוא משפטי באופיו."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 3–4",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר המנהל הכללי 8/2018, עמ׳ 3–4",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-44df4097b7ba67e737fd05d0",
+    "sourceIndex": 42800,
+    "kind": "practice",
+    "q": "A 79-year-old man with moderate chronic obstructive pulmonary disease presents with three days of increased cough, sputum, and dyspnea. He is newly drowsy and confused. Temperature is 37.2 degrees Celsius, oxygen saturation is 92 percent, and lungs have symmetric wheezing. Which test is most urgently indicated?",
+    "o": [
+      "Obtain an arterial blood gas",
+      "Obtain a chest radiograph",
+      "Measure serum C-reactive protein",
+      "Order respiratory viral testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**New confusion or sleepiness during an exacerbation of chronic obstructive pulmonary disease requires urgent arterial blood gas measurement to evaluate for hypercarbia and guide treatment.**\n\n**A. Obtain an arterial blood gas.** Arterial blood gas measurement is indicated for patients with mental status changes such as confusion or sleepiness, advanced disease, prior hypercarbia, or significant distress. Detecting hypercarbia above 45 millimeters of mercury has immediate implications for respiratory management.\n**B. Obtain a chest radiograph.** Chest radiography is recommended for severe underlying disease, moderate or severe distress, or focal chest findings, revealing abnormalities such as pneumonia, heart failure, or pneumothorax in approximately 25 percent of cases. His moderate baseline disease and symmetric wheezing make blood gas analysis more urgent for new drowsiness.\n**C. Measure serum C-reactive protein.** Serum C-reactive protein helps objectively stage exacerbation severity alongside dyspnea, vital signs, and arterial blood gas results. It cannot detect acute hypercarbia explaining new confusion and drowsiness.\n**D. Order respiratory viral testing.** Polymerase chain reaction studies indicate that viral respiratory infections precipitate more than 50 percent of exacerbations. Identifying a viral trigger does not urgently assess for hypercapnic respiratory failure in a newly drowsy patient.\n\nTrap: Obtain a chest radiograph is frequently ordered during exacerbations, but new drowsiness and confusion specifically require urgent arterial blood gas measurement to assess for hypercarbia.\n\nReference · Harrison 22e, Ch. 303, p. 2258.",
+    "explanationParts": [
+      {
+        "text": "**New confusion or sleepiness during an exacerbation of chronic obstructive pulmonary disease requires urgent arterial blood gas measurement to evaluate for hypercarbia and guide treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Obtain a chest radiograph is frequently ordered during exacerbations, but new drowsiness and confusion specifically require urgent arterial blood gas measurement to assess for hypercarbia.\n\nReference · Harrison 22e, Ch. 303, p. 2258."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obtain an arterial blood gas.** Arterial blood gas measurement is indicated for patients with mental status changes such as confusion or sleepiness, advanced disease, prior hypercarbia, or significant distress. Detecting hypercarbia above 45 millimeters of mercury has immediate implications for respiratory management."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain a chest radiograph.** Chest radiography is recommended for severe underlying disease, moderate or severe distress, or focal chest findings, revealing abnormalities such as pneumonia, heart failure, or pneumothorax in approximately 25 percent of cases. His moderate baseline disease and symmetric wheezing make blood gas analysis more urgent for new drowsiness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Measure serum C-reactive protein.** Serum C-reactive protein helps objectively stage exacerbation severity alongside dyspnea, vital signs, and arterial blood gas results. It cannot detect acute hypercarbia explaining new confusion and drowsiness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order respiratory viral testing.** Polymerase chain reaction studies indicate that viral respiratory infections precipitate more than 50 percent of exacerbations. Identifying a viral trigger does not urgently assess for hypercapnic respiratory failure in a newly drowsy patient."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 303, p. 2258",
+    "images": [],
+    "topic": 21,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch303",
+    "chapterTitle": "Harrison 22e ch. 303 – Chronic Obstructive Pulmonary Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 303, p. 2258",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-5ef3847d6f99ec871617c48a",
+    "sourceIndex": 42801,
+    "kind": "practice",
+    "q": "A 74-year-old former smoker with moderate chronic obstructive pulmonary disease has two exacerbations in six months despite adherent dual bronchodilator therapy. Resting oxygen saturation is 94 percent, corrected QT interval is 410 milliseconds, and blood eosinophils are 60 cells per microliter. What is the best next step?",
+    "o": [
+      "Add an inhaled corticosteroid",
+      "Add daily oral roflumilast",
+      "Add daily oral azithromycin",
+      "Add continuous supplemental oxygen"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Daily azithromycin reduces exacerbation frequency in older former smokers with milder chronic obstructive pulmonary disease and low blood eosinophils when the corrected QT interval is normal.**\n\n**A. Add an inhaled corticosteroid.** Inhaled corticosteroids reduce exacerbations when added to dual bronchodilator therapy in patients with blood eosinophil counts above 100 cells per microliter. Patients with counts below 100 cells per microliter, such as this patient at 60 cells per microliter, do not benefit.\n**B. Add daily oral roflumilast.** The selective phosphodiesterase 4 inhibitor roflumilast reduces exacerbation frequency in patients with severe chronic obstructive pulmonary disease, chronic bronchitis, and prior exacerbations. This patient has moderate disease rather than severe chronic bronchitis.\n**C. Add daily oral azithromycin.** Daily azithromycin reduces exacerbation frequency and prolongs time to first exacerbation in patients with an exacerbation in the past 6 months, showing greatest effectiveness in older former smokers with milder disease. His corrected QT interval of 410 milliseconds is not prolonged, making this option appropriate.\n**D. Add continuous supplemental oxygen.** Continuous supplemental oxygen decreases mortality when resting oxygen saturation is below 88 percent, or below 89 percent with pulmonary arterial hypertension, right heart failure, or erythrocytosis. This patient's resting saturation of 94 percent does not meet criteria for oxygen therapy.\n\nTrap: Add an inhaled corticosteroid is a frequent escalation for recurrent exacerbations on dual bronchodilator therapy, but a blood eosinophil count of 60 cells per microliter lies below the 100 cells per microliter threshold for benefit.\n\nReference · Harrison 22e, Ch. 303, p. 2256.",
+    "explanationParts": [
+      {
+        "text": "**Daily azithromycin reduces exacerbation frequency in older former smokers with milder chronic obstructive pulmonary disease and low blood eosinophils when the corrected QT interval is normal.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Add an inhaled corticosteroid is a frequent escalation for recurrent exacerbations on dual bronchodilator therapy, but a blood eosinophil count of 60 cells per microliter lies below the 100 cells per microliter threshold for benefit.\n\nReference · Harrison 22e, Ch. 303, p. 2256."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Add an inhaled corticosteroid.** Inhaled corticosteroids reduce exacerbations when added to dual bronchodilator therapy in patients with blood eosinophil counts above 100 cells per microliter. Patients with counts below 100 cells per microliter, such as this patient at 60 cells per microliter, do not benefit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add daily oral roflumilast.** The selective phosphodiesterase 4 inhibitor roflumilast reduces exacerbation frequency in patients with severe chronic obstructive pulmonary disease, chronic bronchitis, and prior exacerbations. This patient has moderate disease rather than severe chronic bronchitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add daily oral azithromycin.** Daily azithromycin reduces exacerbation frequency and prolongs time to first exacerbation in patients with an exacerbation in the past 6 months, showing greatest effectiveness in older former smokers with milder disease. His corrected QT interval of 410 milliseconds is not prolonged, making this option appropriate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Add continuous supplemental oxygen.** Continuous supplemental oxygen decreases mortality when resting oxygen saturation is below 88 percent, or below 89 percent with pulmonary arterial hypertension, right heart failure, or erythrocytosis. This patient's resting saturation of 94 percent does not meet criteria for oxygen therapy."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 303, p. 2256",
+    "images": [],
+    "topic": 21,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch303",
+    "chapterTitle": "Harrison 22e ch. 303 – Chronic Obstructive Pulmonary Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 303, p. 2256",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-67281ad28b8b20a5cc1bcee0",
+    "sourceIndex": 42802,
+    "kind": "practice",
+    "q": "A 74-year-old woman with body mass index of 31 kg/m2, crowded oropharynx, and mild hypothyroidism takes daily morphine for knee osteoarthritis. Polysomnography for daytime sleepiness shows recurrent apneas with absent chest and abdominal effort. Which factor most likely drives these events?",
+    "o": [
+      "Excess central adiposity",
+      "Long-term opioid therapy",
+      "Reduced thyroid function",
+      "Narrow upper airway anatomy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Apneas with absent chest and abdominal effort define central sleep apnea rather than obstructive sleep apnea, pointing to chronic opioid therapy as the primary driver.**\n\n**A. Excess central adiposity.** Increased body mass index and excess adiposity narrow the upper airway and predispose to obstructive sleep apnea rather than central apnea. Obstructive events feature persistent respiratory effort against a closed airway.\n**B. Long-term opioid therapy.** Recurrent apneas without chest or abdominal respiratory effort represent central sleep apnea caused by failure of the respiratory control center to signal breathing. Chronic pain conditions requiring opioids are a common cause of central sleep apnea in older adults.\n**C. Reduced thyroid function.** Decreased thyroid function is a recognized age-dependent risk factor for sleep-disordered breathing, primarily contributing to upper airway dysfunction in obstructive disease. It does not explain central apneas with absent respiratory effort in a patient taking daily morphine.\n**D. Narrow upper airway anatomy.** An anatomically narrow upper airway is the major factor governing obstructive sleep apnea events, which occur despite ongoing respiratory effort. Absent thoracoabdominal effort on polysomnography indicates central rather than obstructive events.\n\nTrap: Excess central adiposity is a major risk factor for obstructive sleep apnea, but absent chest and abdominal effort during her apneas identifies central sleep apnea caused by daily morphine.\n\nReference · Hazzard 8e, Ch. 44, pp. 645–646.",
+    "explanationParts": [
+      {
+        "text": "**Apneas with absent chest and abdominal effort define central sleep apnea rather than obstructive sleep apnea, pointing to chronic opioid therapy as the primary driver.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Excess central adiposity is a major risk factor for obstructive sleep apnea, but absent chest and abdominal effort during her apneas identifies central sleep apnea caused by daily morphine.\n\nReference · Hazzard 8e, Ch. 44, pp. 645–646."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Excess central adiposity.** Increased body mass index and excess adiposity narrow the upper airway and predispose to obstructive sleep apnea rather than central apnea. Obstructive events feature persistent respiratory effort against a closed airway."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Long-term opioid therapy.** Recurrent apneas without chest or abdominal respiratory effort represent central sleep apnea caused by failure of the respiratory control center to signal breathing. Chronic pain conditions requiring opioids are a common cause of central sleep apnea in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduced thyroid function.** Decreased thyroid function is a recognized age-dependent risk factor for sleep-disordered breathing, primarily contributing to upper airway dysfunction in obstructive disease. It does not explain central apneas with absent respiratory effort in a patient taking daily morphine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Narrow upper airway anatomy.** An anatomically narrow upper airway is the major factor governing obstructive sleep apnea events, which occur despite ongoing respiratory effort. Absent thoracoabdominal effort on polysomnography indicates central rather than obstructive events."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, pp. 645–646",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, pp. 645–646",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-6e6c72ec23c5bcd074c69e05",
+    "sourceIndex": 42803,
+    "kind": "practice",
+    "q": "An 84-year-old man with heart failure, diabetes, and moderate dementia enters a nursing home after hospitalization for pneumonia. He also has metastatic lung cancer with progressive decline and a life expectancy of weeks. At admission care planning, which primary clinical approach is most appropriate?",
+    "o": [
+      "Intensive rehabilitation therapy targeting home discharge",
+      "Active primary care in a comfortable home-like setting",
+      "Flexible supportive environment prioritizing comfort",
+      "Hospital-like regimen prioritizing acute medical treatment"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**For a terminally ill nursing home resident near the end of life, care prioritizes a flexible, supportive living environment focused on comfort and dignity.**\n\n**A. Intensive rehabilitation therapy targeting home discharge.** Short-stay post-acute rehabilitation focuses on skilled nursing, rehabilitation therapy, and medical management to restore function and return home. That goal fits residents admitted for functional recovery rather than terminal illness.\n**B. Active primary care in a comfortable home-like setting.** Making the living situation comfortable while providing active primary care is central for long-stay residents with chronic physical or cognitive impairment. This resident's terminal prognosis shifts priority to palliative comfort.\n**C. Flexible supportive environment prioritizing comfort.** For terminally ill residents receiving palliative or hospice care, the living environment should be as flexible and supportive as possible. Clinical efforts focus on supporting comfort, dignity, and quality during their last days.\n**D. Hospital-like regimen prioritizing acute medical treatment.** Accepting a hospital-like living situation where treatment access takes precedence over the environment applies to residents admitted for active treatment toward discharge home. Here, metastatic cancer with a life expectancy of weeks favors comfort.\n\nTrap: Intensive rehabilitation therapy targeting home discharge suits a short-stay resident recovering after pneumonia hospitalization, but metastatic lung cancer with progressive decline and a life expectancy of weeks shifts priorities to palliative comfort.\n\nReference · Hazzard 8e, Ch. 16, p. 222.",
+    "explanationParts": [
+      {
+        "text": "**For a terminally ill nursing home resident near the end of life, care prioritizes a flexible, supportive living environment focused on comfort and dignity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intensive rehabilitation therapy targeting home discharge suits a short-stay resident recovering after pneumonia hospitalization, but metastatic lung cancer with progressive decline and a life expectancy of weeks shifts priorities to palliative comfort.\n\nReference · Hazzard 8e, Ch. 16, p. 222."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intensive rehabilitation therapy targeting home discharge.** Short-stay post-acute rehabilitation focuses on skilled nursing, rehabilitation therapy, and medical management to restore function and return home. That goal fits residents admitted for functional recovery rather than terminal illness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Active primary care in a comfortable home-like setting.** Making the living situation comfortable while providing active primary care is central for long-stay residents with chronic physical or cognitive impairment. This resident's terminal prognosis shifts priority to palliative comfort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Flexible supportive environment prioritizing comfort.** For terminally ill residents receiving palliative or hospice care, the living environment should be as flexible and supportive as possible. Clinical efforts focus on supporting comfort, dignity, and quality during their last days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hospital-like regimen prioritizing acute medical treatment.** Accepting a hospital-like living situation where treatment access takes precedence over the environment applies to residents admitted for active treatment toward discharge home. Here, metastatic cancer with a life expectancy of weeks favors comfort."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 16, p. 222",
+    "images": [],
+    "topic": 35,
+    "law": false,
+    "chapter": "16",
+    "chapterTitle": "Institutional Long-Term and Post-Acute Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 16, p. 222",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-76f153557eda21653485dcf6",
+    "sourceIndex": 42804,
+    "kind": "practice",
+    "q": "בן 81 מאושפז במחלקה סיעודית בבית חולים גריאטרי ונזקק לבדיקת דימות הכלולה באחריות קופת החולים. לפי כללי הקופה השגרתיים, רופא ראשוני בקהילה מוסמך לרשום הפניה לבדיקה זו בעצמו. מהו הצעד המתאים של צוות בית החולים?",
+    "o": [
+      "פנייה מקדימה למוקד הקופה או לרופא המחוזי שלה",
+      "הגשת פנייה בכתב לאגף הגריאטריה על אי-הסכמה",
+      "הגשת הבקשה ישירות במסלול הרגיל מול הקופה",
+      "העברת העלות למימון המטופל, משפחתו או גוף ציבורי"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**כאשר בדיקת דימות אינה מחייבת אישור מוקדם לרופא הקופה הראשוני לפי כללי הקופה, צוות המוסד הסיעודי מפנה את הבקשה ישירות ללא אישור מוקד או רופא מחוז.**\n\n**א. פנייה מקדימה למוקד הקופה או לרופא המחוזי שלה.** מסלול זה נדרש רק עבור שירות שמחייב אישור רופא מחוז או מוקד לפי כללי הקופה. כאן רופא ראשוני בקהילה מוסמך להפנות לבדיקה בעצמו ולכן אין צורך באישור מוקדם.\n**ב. הגשת פנייה בכתב לאגף הגריאטריה על אי-הסכמה.** פנייה בכתב לאגף הגריאטריה או לגריאטר המחוז מיועדת למקרים של אי-הסכמה בין המוסד הסיעודי למרפאה המתאמת של הקופה. בתיאור המקרה מתבקש סדר ההזמנה הרגיל ולא תוארה מחלוקת.\n**ג. הגשת הבקשה ישירות במסלול הרגיל מול הקופה.** בדיקות מעבדה, רנטגן ודימות הן באחריות קופת החולים המבטחת את המאושפז הסיעודי. בכל מקרה שבו אין חובת אישור מוקד או רופא מחוז לרופא הקופה הראשוני, גם המוסד הסיעודי אינו נדרש לאישור מראש.\n**ד. העברת העלות למימון המטופל, משפחתו או גוף ציבורי.** חלוקת אחריות זו חלה על עלות האשפוז הסיעודי עצמו ולא על בדיקות דימות. בדיקות דימות כלולות במפורש בשירותים הרפואיים שבאחריות קופת החולים.\n\nמלכודת: פנייה מקדימה למוקד הקופה או לרופא המחוזי שלה מפתה בשל היות המטופל מאושפז במוסד סיעודי, אך רופא ראשוני בקהילה מוסמך לרשום הפניה זו בעצמו ולכן אין חובת אישור מראש.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.4.4 קשרי בית חולים גריאטרי סיעודי עם קופות החולים, עמ׳ 1–2.",
+    "explanationParts": [
+      {
+        "text": "**כאשר בדיקת דימות אינה מחייבת אישור מוקדם לרופא הקופה הראשוני לפי כללי הקופה, צוות המוסד הסיעודי מפנה את הבקשה ישירות ללא אישור מוקד או רופא מחוז.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: פנייה מקדימה למוקד הקופה או לרופא המחוזי שלה מפתה בשל היות המטופל מאושפז במוסד סיעודי, אך רופא ראשוני בקהילה מוסמך לרשום הפניה זו בעצמו ולכן אין חובת אישור מראש.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.4.4 קשרי בית חולים גריאטרי סיעודי עם קופות החולים, עמ׳ 1–2."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". פנייה מקדימה למוקד הקופה או לרופא המחוזי שלה.** מסלול זה נדרש רק עבור שירות שמחייב אישור רופא מחוז או מוקד לפי כללי הקופה. כאן רופא ראשוני בקהילה מוסמך להפנות לבדיקה בעצמו ולכן אין צורך באישור מוקדם."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הגשת פנייה בכתב לאגף הגריאטריה על אי-הסכמה.** פנייה בכתב לאגף הגריאטריה או לגריאטר המחוז מיועדת למקרים של אי-הסכמה בין המוסד הסיעודי למרפאה המתאמת של הקופה. בתיאור המקרה מתבקש סדר ההזמנה הרגיל ולא תוארה מחלוקת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הגשת הבקשה ישירות במסלול הרגיל מול הקופה.** בדיקות מעבדה, רנטגן ודימות הן באחריות קופת החולים המבטחת את המאושפז הסיעודי. בכל מקרה שבו אין חובת אישור מוקד או רופא מחוז לרופא הקופה הראשוני, גם המוסד הסיעודי אינו נדרש לאישור מראש."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". העברת העלות למימון המטופל, משפחתו או גוף ציבורי.** חלוקת אחריות זו חלה על עלות האשפוז הסיעודי עצמו ולא על בדיקות דימות. בדיקות דימות כלולות במפורש בשירותים הרפואיים שבאחריות קופת החולים."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.4.4 קשרי בית חולים גריאטרי סיעודי עם קופות החולים, עמ׳ 1–2",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.4.4 קשרי בית חולים גריאטרי סיעודי עם קופות החולים, עמ׳ 1–2",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-811eb39f216948d33993fb43",
+    "sourceIndex": 42805,
+    "kind": "practice",
+    "q": "A 72-year-old man with obstructive sleep apnea reports persistent daytime sleepiness three months after starting continuous positive airway pressure. Device downloads confirm eight hours of nightly use with controlled breathing events and a regular schedule, excluding other sleep disorders. What is the most appropriate next step?",
+    "o": [
+      "Optimize airway pressure adherence and sleep patterns",
+      "Transition to a custom mandibular advancement appliance",
+      "Add a supervised adjunctive alerting medication",
+      "Refer for multilevel upper airway surgery"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Careful, supervised use of an adjunctive alerting agent is appropriate when residual daytime sleepiness persists despite verified continuous positive airway pressure adherence and sleep optimization.**\n\n**A. Optimize airway pressure adherence and sleep patterns.** Residual sleepiness after airway pressure therapy commonly stems from suboptimal adherence, insufficient sleep duration, or comorbid sleep disorders. This patient already uses the device eight hours nightly with controlled events, a regular schedule, and excluded comorbid sleep disorders.\n**B. Transition to a custom mandibular advancement appliance.** Oral appliances are primarily used for mild or moderate obstructive sleep apnea or for patients who do not tolerate continuous positive airway pressure. This patient already tolerates eight hours of nightly airway pressure with controlled breathing events.\n**C. Add a supervised adjunctive alerting medication.** Careful and supervised use of alerting agents is an appropriate adjunctive option when daytime sleepiness does not respond to continuous positive airway pressure alone. Persistent sleepiness can reflect prior hypoxia-mediated brain injury or somnogenic cytokines from visceral adipose tissue.\n**D. Refer for multilevel upper airway surgery.** Upper airway surgery is less efficacious than continuous positive airway pressure and is mostly reserved for snoring, mild disease, or patients who cannot tolerate airway pressure. Switching to surgery is unnecessary when airway pressure already controls respiratory events.\n\nTrap: Optimizing airway pressure adherence and sleep patterns is the usual initial priority for residual sleepiness, but device downloads already confirm eight hours of nightly use, controlled breathing events, and a regular sleep schedule.\n\nReference · Harrison 22e, Ch. 308, p. 2281.",
+    "explanationParts": [
+      {
+        "text": "**Careful, supervised use of an adjunctive alerting agent is appropriate when residual daytime sleepiness persists despite verified continuous positive airway pressure adherence and sleep optimization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Optimizing airway pressure adherence and sleep patterns is the usual initial priority for residual sleepiness, but device downloads already confirm eight hours of nightly use, controlled breathing events, and a regular sleep schedule.\n\nReference · Harrison 22e, Ch. 308, p. 2281."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Optimize airway pressure adherence and sleep patterns.** Residual sleepiness after airway pressure therapy commonly stems from suboptimal adherence, insufficient sleep duration, or comorbid sleep disorders. This patient already uses the device eight hours nightly with controlled events, a regular schedule, and excluded comorbid sleep disorders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Transition to a custom mandibular advancement appliance.** Oral appliances are primarily used for mild or moderate obstructive sleep apnea or for patients who do not tolerate continuous positive airway pressure. This patient already tolerates eight hours of nightly airway pressure with controlled breathing events."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Add a supervised adjunctive alerting medication.** Careful and supervised use of alerting agents is an appropriate adjunctive option when daytime sleepiness does not respond to continuous positive airway pressure alone. Persistent sleepiness can reflect prior hypoxia-mediated brain injury or somnogenic cytokines from visceral adipose tissue."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Refer for multilevel upper airway surgery.** Upper airway surgery is less efficacious than continuous positive airway pressure and is mostly reserved for snoring, mild disease, or patients who cannot tolerate airway pressure. Switching to surgery is unnecessary when airway pressure already controls respiratory events."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 308, p. 2281",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch308",
+    "chapterTitle": "Harrison 22e ch. 308 – Sleep Apnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 308, p. 2281",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-9df1c5144d10562b9ca6c257",
+    "sourceIndex": 42806,
+    "kind": "practice",
+    "q": "A 73-year-old woman with hypertension and atrial fibrillation reports daytime fatigue despite eight hours of nightly sleep. Her body mass index is 22 kilograms per square meter. Physical examination reveals mandibular retrognathia, and her husband reports nocturnal gasping. What is the most likely diagnosis?",
+    "o": [
+      "Primary central sleep apnea",
+      "Obstructive sleep apnea",
+      "Untreated hypothyroidism",
+      "Chronic heart failure"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Absence of obesity does not exclude obstructive sleep apnea in older women, particularly when mandibular retrognathia, nocturnal gasping, hypertension, and atrial fibrillation are present.**\n\n**A. Primary central sleep apnea.** Central sleep apnea is less common than obstructive sleep apnea and is not explained by mandibular retrognathia or airway-collapse gasping. Her skeletal airway narrowing and nocturnal gasping point directly to pharyngeal obstruction during sleep.\n**B. Obstructive sleep apnea.** The link between obesity and obstructive sleep apnea weakens in older adults, prevalence rises in women after menopause, and skeletal features like mandibular retrognathia are most evident in nonobese patients. High prevalence among patients with hypertension and atrial fibrillation, together with nocturnal gasping and unexplained daytime fatigue, strongly supports this diagnosis.\n**C. Untreated hypothyroidism.** Hypothyroidism is a recognized endocrine risk factor that can predispose to obstructive sleep apnea, rather than an explanation for mandibular retrognathia and nocturnal gasping. Her anatomic narrowing and witnessed nocturnal breathing disturbances indicate obstructive sleep apnea itself.\n**D. Chronic heart failure.** Heart failure can cause secondary central sleep apnea, whereas nocturnal gasping and mandibular retrognathia reflect upper airway narrowing and obstructive pharyngeal collapse. Her clinical picture points to obstructive sleep apnea rather than primary cardiac decompensation.\n\nTrap: Untreated hypothyroidism is tempting in a nonobese older woman with daytime fatigue and a body mass index of 22 kilograms per square meter, but mandibular retrognathia and witnessed nocturnal gasping point directly to obstructive sleep apnea.\n\nReference · Harrison 22e, Ch. 308, pp. 2277–2278.",
+    "explanationParts": [
+      {
+        "text": "**Absence of obesity does not exclude obstructive sleep apnea in older women, particularly when mandibular retrognathia, nocturnal gasping, hypertension, and atrial fibrillation are present.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Untreated hypothyroidism is tempting in a nonobese older woman with daytime fatigue and a body mass index of 22 kilograms per square meter, but mandibular retrognathia and witnessed nocturnal gasping point directly to obstructive sleep apnea.\n\nReference · Harrison 22e, Ch. 308, pp. 2277–2278."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Primary central sleep apnea.** Central sleep apnea is less common than obstructive sleep apnea and is not explained by mandibular retrognathia or airway-collapse gasping. Her skeletal airway narrowing and nocturnal gasping point directly to pharyngeal obstruction during sleep."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obstructive sleep apnea.** The link between obesity and obstructive sleep apnea weakens in older adults, prevalence rises in women after menopause, and skeletal features like mandibular retrognathia are most evident in nonobese patients. High prevalence among patients with hypertension and atrial fibrillation, together with nocturnal gasping and unexplained daytime fatigue, strongly supports this diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Untreated hypothyroidism.** Hypothyroidism is a recognized endocrine risk factor that can predispose to obstructive sleep apnea, rather than an explanation for mandibular retrognathia and nocturnal gasping. Her anatomic narrowing and witnessed nocturnal breathing disturbances indicate obstructive sleep apnea itself."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chronic heart failure.** Heart failure can cause secondary central sleep apnea, whereas nocturnal gasping and mandibular retrognathia reflect upper airway narrowing and obstructive pharyngeal collapse. Her clinical picture points to obstructive sleep apnea rather than primary cardiac decompensation."
+        }
+      ]
+    ],
+    "ref": "Harrison 22e, Ch. 308, pp. 2277–2278",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch308",
+    "chapterTitle": "Harrison 22e ch. 308 – Sleep Apnea",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 308, pp. 2277–2278",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-b91e820c4c742e49915e1090",
+    "sourceIndex": 42809,
+    "kind": "practice",
+    "q": "אישה בת 78 המאושפזת במחלקה גריאטרית נשארת בשבועות האחרונים בחדרה וממעטת להגיע לחדר האוכל ולפעילויות המחלקה. לאחרונה היא מנסה לנעול נעליים לפני גרביים, מתבלבלת ביום בשבוע ומסרבת לפתוח מכתבים בטענה שאינם שייכים לה. איזו הערכה יש לתעדף תחילה?",
+    "o": [
+      "הערכת מצב נפשי",
+      "הערכת מצב תפקודי",
+      "הערכת ניידות עצמאית",
+      "הערכת מצב קוגניטיבי"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**פגיעה בהתמצאות בזמן, בביצוע מטלות ובשיפוט מכוונת לתעדוף הערכת מצב קוגניטיבי באמצעות כלי אמדן מובנים ומקובלים.**\n\n**א. הערכת מצב נפשי.** הערכת מצב נפשי מיועדת לאמוד מצב רוח תקין או דיכאוני באמצעות כלי אמדן מובנים. אף שהסתגרות בחדר עשויה לעורר חשד לדיכאון, הפגיעה בביצוע מטלות, בהתמצאות ובשיפוט מכוונת תחילה לבירור קוגניטיבי.\n**ב. הערכת מצב תפקודי.** הערכת מצב תפקודי מודדת את דרגת היכולת לביצוע פעילויות יומיומיות בכלים מובנים. הקושי בלבישה כאן נובע משיבוש רצף המטלה לצד פגיעה בהתמצאות ובשיפוט.\n**ג. הערכת ניידות עצמאית.** ניידות בודקת את היכולת לעבור באורח עצמאי בין חדרי המחלקה ואל השטחים הציבוריים. התסמינים החדשים של בלבול בזמן ושל ליקוי בשיפוט אינם מוסברים על ידי מגבלת ניידות.\n**ד. הערכת מצב קוגניטיבי.** הערכה זו בוחנת את תחומי ההתמצאות, הזיכרון, ביצוע המטלות והשיפוט באמצעות כלי אמדן מובנים ומקובלים כגון מבחן שעון. הבלבול ביום בשבוע, השיבוש ברצף הנעילה והטענה החריגה לגבי המכתבים משקפים פגיעה מרכזית בתחומים אלה.\n\nמלכודת: הערכת מצב נפשי מפתה בשל ההסתגרות בחדר וההימנעות מפעילויות המחלקה, אך הבלבול ביום בשבוע, השיבוש בביצוע מטלת הנעילה והליקוי בשיפוט מחייבים תעדוף של הערכת מצב קוגניטיבי.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 6.",
+    "explanationParts": [
+      {
+        "text": "**פגיעה בהתמצאות בזמן, בביצוע מטלות ובשיפוט מכוונת לתעדוף הערכת מצב קוגניטיבי באמצעות כלי אמדן מובנים ומקובלים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הערכת מצב נפשי מפתה בשל ההסתגרות בחדר וההימנעות מפעילויות המחלקה, אך הבלבול ביום בשבוע, השיבוש בביצוע מטלת הנעילה והליקוי בשיפוט מחייבים תעדוף של הערכת מצב קוגניטיבי.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 6."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הערכת מצב נפשי.** הערכת מצב נפשי מיועדת לאמוד מצב רוח תקין או דיכאוני באמצעות כלי אמדן מובנים. אף שהסתגרות בחדר עשויה לעורר חשד לדיכאון, הפגיעה בביצוע מטלות, בהתמצאות ובשיפוט מכוונת תחילה לבירור קוגניטיבי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הערכת מצב תפקודי.** הערכת מצב תפקודי מודדת את דרגת היכולת לביצוע פעילויות יומיומיות בכלים מובנים. הקושי בלבישה כאן נובע משיבוש רצף המטלה לצד פגיעה בהתמצאות ובשיפוט."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הערכת ניידות עצמאית.** ניידות בודקת את היכולת לעבור באורח עצמאי בין חדרי המחלקה ואל השטחים הציבוריים. התסמינים החדשים של בלבול בזמן ושל ליקוי בשיפוט אינם מוסברים על ידי מגבלת ניידות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". הערכת מצב קוגניטיבי.** הערכה זו בוחנת את תחומי ההתמצאות, הזיכרון, ביצוע המטלות והשיפוט באמצעות כלי אמדן מובנים ומקובלים כגון מבחן שעון. הבלבול ביום בשבוע, השיבוש ברצף הנעילה והטענה החריגה לגבי המכתבים משקפים פגיעה מרכזית בתחומים אלה."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 6",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 6",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bcad7c6d11e2dfb5f5d9e669",
+    "sourceIndex": 42810,
+    "kind": "practice",
+    "q": "A 73-year-old woman with severe chronic obstructive pulmonary disease has worsening exertional dyspnea and exercise intolerance despite regular bronchodilators. She recently required mechanical ventilation for hypercarbic respiratory failure and developed volume overload. Which condition most likely accounts for this worsening?",
+    "o": [
+      "Concurrent left ventricular dysfunction",
+      "Emphysematous loss of diffusing capacity",
+      "Coexisting skeletal muscle sarcopenia",
+      "Resting hyperinflation with air trapping"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Left ventricular dysfunction is a frequent driver of volume overload and worsening exercise intolerance after hypercarbic respiratory failure in severe obstructive lung disease.**\n\n**A. Concurrent left ventricular dysfunction.** An estimated 40 percent of patients with chronic obstructive pulmonary disease who require mechanical ventilation for hypercarbic respiratory failure have systolic or diastolic left ventricular dysfunction. Ventricular interdependence and marked intrathoracic pressure swings reduce left ventricular preload and worsen diastolic dysfunction, lowering cardiac output and promoting volume overload.\n**B. Emphysematous loss of diffusing capacity.** Reduced hemoglobin-adjusted carbon monoxide diffusing capacity reflects loss of alveolar-capillary surface area and suggests emphysema when coexisting with airflow obstruction and hyperinflation. Progressive emphysema impairs gas exchange and exercise tolerance rather than causing acute volume overload.\n**C. Coexisting skeletal muscle sarcopenia.** Sarcopenia affects an estimated 22 percent of older adults with chronic obstructive pulmonary disease and is associated with frailty. Loss of skeletal muscle mass and function leads to earlier exercise-induced lactic acidosis and dyspnea, but does not explain volume overload.\n**D. Resting hyperinflation with air trapping.** Resting lung hyperinflation occurs particularly among individuals with severe airflow obstruction and flattens diaphragmatic curvature. Although hyperinflation worsens dyspnea and exercise intolerance, it does not directly account for volume overload without concurrent cardiac dysfunction.\n\nTrap: Resting hyperinflation with air trapping commonly worsens exertional dyspnea in severe airflow obstruction, but her recent mechanical ventilation for hypercarbic respiratory failure and new volume overload point directly to concurrent left ventricular dysfunction.\n\nReference · Hazzard 8e, Ch. 81, pp. 1241–1242.",
+    "explanationParts": [
+      {
+        "text": "**Left ventricular dysfunction is a frequent driver of volume overload and worsening exercise intolerance after hypercarbic respiratory failure in severe obstructive lung disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Resting hyperinflation with air trapping commonly worsens exertional dyspnea in severe airflow obstruction, but her recent mechanical ventilation for hypercarbic respiratory failure and new volume overload point directly to concurrent left ventricular dysfunction.\n\nReference · Hazzard 8e, Ch. 81, pp. 1241–1242."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Concurrent left ventricular dysfunction.** An estimated 40 percent of patients with chronic obstructive pulmonary disease who require mechanical ventilation for hypercarbic respiratory failure have systolic or diastolic left ventricular dysfunction. Ventricular interdependence and marked intrathoracic pressure swings reduce left ventricular preload and worsen diastolic dysfunction, lowering cardiac output and promoting volume overload."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Emphysematous loss of diffusing capacity.** Reduced hemoglobin-adjusted carbon monoxide diffusing capacity reflects loss of alveolar-capillary surface area and suggests emphysema when coexisting with airflow obstruction and hyperinflation. Progressive emphysema impairs gas exchange and exercise tolerance rather than causing acute volume overload."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Coexisting skeletal muscle sarcopenia.** Sarcopenia affects an estimated 22 percent of older adults with chronic obstructive pulmonary disease and is associated with frailty. Loss of skeletal muscle mass and function leads to earlier exercise-induced lactic acidosis and dyspnea, but does not explain volume overload."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Resting hyperinflation with air trapping.** Resting lung hyperinflation occurs particularly among individuals with severe airflow obstruction and flattens diaphragmatic curvature. Although hyperinflation worsens dyspnea and exercise intolerance, it does not directly account for volume overload without concurrent cardiac dysfunction."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 81, pp. 1241–1242",
+    "images": [],
+    "topic": 21,
+    "law": false,
+    "chapter": "81",
+    "chapterTitle": "Chronic Obstructive Pulmonary Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 81, pp. 1241–1242",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-bd2d3db6175c84e2e406d743",
+    "sourceIndex": 42811,
+    "kind": "practice",
+    "q": "A 75-year-old man with moderate obstructive sleep apnea discontinues continuous positive airway pressure because of severe mask claustrophobia despite desensitization and interface refitting. Oral examination shows complete edentulism with full removable dentures. Which alternative therapy is most appropriate?",
+    "o": [
+      "Mandibular advancement device",
+      "Tongue-retaining device",
+      "Auto-titrating airway pressure",
+      "Bilevel pressure with backup rate"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Mandibular advancement devices generally require native teeth for anchoring, so a tongue-retaining device is the appropriate oral alternative for an edentulous patient who cannot tolerate positive airway pressure.**\n\n**A. Mandibular advancement device.** Mandibular advancement devices are an effective alternative to positive airway pressure for mild to moderate obstructive sleep apnea, but native teeth are generally required to anchor the device in place. Complete edentulism precludes this option.\n**B. Tongue-retaining device.** Tongue repositioning or retaining devices can be used for obstructive sleep apnea in patients who lack their native teeth and cannot tolerate positive airway pressure. Although less extensively studied and less likely to be effective than mandibular advancement, it remains the feasible dental option for an edentulous adult.\n**C. Auto-titrating airway pressure.** Auto-titrating continuous positive airway pressure adjusts pressure automatically for variable positional or sleep-stage needs, but it still requires an airtight facial interface. It does not overcome severe mask claustrophobia.\n**D. Bilevel pressure with backup rate.** Advanced bilevel devices with a backup respiratory rate are used to treat central sleep apnea rather than uncomplicated moderate obstructive sleep apnea. They also still rely on positive airway pressure mask delivery.\n\nTrap: Mandibular advancement device is the preferred oral appliance for moderate obstructive sleep apnea when positive airway pressure fails, but complete edentulism removes the native teeth required to anchor it.\n\nReference · Hazzard 8e, Ch. 44, p. 649.",
+    "explanationParts": [
+      {
+        "text": "**Mandibular advancement devices generally require native teeth for anchoring, so a tongue-retaining device is the appropriate oral alternative for an edentulous patient who cannot tolerate positive airway pressure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mandibular advancement device is the preferred oral appliance for moderate obstructive sleep apnea when positive airway pressure fails, but complete edentulism removes the native teeth required to anchor it.\n\nReference · Hazzard 8e, Ch. 44, p. 649."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mandibular advancement device.** Mandibular advancement devices are an effective alternative to positive airway pressure for mild to moderate obstructive sleep apnea, but native teeth are generally required to anchor the device in place. Complete edentulism precludes this option."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Tongue-retaining device.** Tongue repositioning or retaining devices can be used for obstructive sleep apnea in patients who lack their native teeth and cannot tolerate positive airway pressure. Although less extensively studied and less likely to be effective than mandibular advancement, it remains the feasible dental option for an edentulous adult."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Auto-titrating airway pressure.** Auto-titrating continuous positive airway pressure adjusts pressure automatically for variable positional or sleep-stage needs, but it still requires an airtight facial interface. It does not overcome severe mask claustrophobia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bilevel pressure with backup rate.** Advanced bilevel devices with a backup respiratory rate are used to treat central sleep apnea rather than uncomplicated moderate obstructive sleep apnea. They also still rely on positive airway pressure mask delivery."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, p. 649",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, p. 649",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d0731c955c195a0214498bb7",
+    "sourceIndex": 42813,
+    "kind": "practice",
+    "q": "A 73-year-old man who formerly smoked presents with six months of progressive exertional breathlessness and reduced exercise capacity. Resting oxygen saturation is 95% on room air. He has prolonged forced exhalation on chest examination with normal heart sounds. Which next step is most appropriate?",
+    "o": [
+      "Order diagnostic spirometry",
+      "Order plethysmography testing",
+      "Prescribe supplemental oxygen",
+      "Order cardiac function testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prolonged exhalation with normal heart sounds suggests airway obstruction, which is evaluated initially using diagnostic spirometry.**\n\n**A. Order diagnostic spirometry.** Spirometry measures forced vital capacity and forced expiratory volume in one second, using their ratio to evaluate for airway obstruction. Because greater airway obstruction makes exhalation take longer, spirometry directly confirms this patient's suspected obstructive disease.\n**B. Order plethysmography testing.** Plethysmography is an additional laboratory technique used to measure total lung volumes because spirometry alone cannot determine how much air remains after full exhalation. It follows rather than replaces initial spirometry when evaluating suspected airway obstruction.\n**C. Prescribe supplemental oxygen.** Oxygen supplementation is recommended as a best practice in older patients who are hypoxic. With a resting oxygen saturation of 95% on room air, supplemental oxygen is not indicated.\n**D. Order cardiac function testing.** Because the respiratory system interacts closely with the heart, cardiac disease is an important consideration in older patients with exertional breathlessness. However, normal heart sounds paired with prolonged forced exhalation prioritize evaluating airway obstruction first.\n\nTrap: Cardiac function testing is frequently considered for exertional breathlessness in older adults, but his normal heart sounds and prolonged forced exhalation indicate airway obstruction requiring spirometry first.\n\nReference · Hazzard 8e, Ch. 80, pp. 1229–1230.",
+    "explanationParts": [
+      {
+        "text": "**Prolonged exhalation with normal heart sounds suggests airway obstruction, which is evaluated initially using diagnostic spirometry.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cardiac function testing is frequently considered for exertional breathlessness in older adults, but his normal heart sounds and prolonged forced exhalation indicate airway obstruction requiring spirometry first.\n\nReference · Hazzard 8e, Ch. 80, pp. 1229–1230."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Order diagnostic spirometry.** Spirometry measures forced vital capacity and forced expiratory volume in one second, using their ratio to evaluate for airway obstruction. Because greater airway obstruction makes exhalation take longer, spirometry directly confirms this patient's suspected obstructive disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order plethysmography testing.** Plethysmography is an additional laboratory technique used to measure total lung volumes because spirometry alone cannot determine how much air remains after full exhalation. It follows rather than replaces initial spirometry when evaluating suspected airway obstruction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prescribe supplemental oxygen.** Oxygen supplementation is recommended as a best practice in older patients who are hypoxic. With a resting oxygen saturation of 95% on room air, supplemental oxygen is not indicated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order cardiac function testing.** Because the respiratory system interacts closely with the heart, cardiac disease is an important consideration in older patients with exertional breathlessness. However, normal heart sounds paired with prolonged forced exhalation prioritize evaluating airway obstruction first."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 80, pp. 1229–1230",
+    "images": [],
+    "topic": 21,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, pp. 1229–1230",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-d1b2cff50dd1f6ae20f93295",
+    "sourceIndex": 42814,
+    "kind": "practice",
+    "q": "גבר בן 73 המתהלך עצמאית ושולט בסוגריו פונה להערכת סיווג תפקודי עקב מוגבלות בביצוע פעולות היומיום. תפקודו בזיכרון ובהתמצאות שמור, ומוגבלותו נובעת ממחלה פסיכיאטרית כרונית ממושכת. כיצד יש לסווג את מצבו?",
+    "o": [
+      "מטופל תשוש",
+      "מטופל נכה נפש",
+      "מטופל תשוש-נפש",
+      "מטופל סיעודי"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**אדם הסובל ממוגבלות בתפקוד היומיומי על רקע מחלת נפש, עם זיכרון והתמצאות שמורים, מסווג כמטופל נכה נפש.**\n\n**א. מטופל תשוש.** סיווג זה מתייחס לאדם הזקוק לעזרה חלקית בפעולות היומיום מפאת תפקודו הירוד הכללי. כאן המוגבלות התפקודית נובעת במפורש ממחלה פסיכיאטרית כרונית ולכן קיימת הגדרה ייעודית אחרת.\n**ב. מטופל נכה נפש.** הגדרה זו מיועדת לאדם עם מוגבלות בתפקוד היומיומי על רקע מחלת נפש. למטופל זיכרון והתמצאות שמורים, ומוגבלותו נובעת ממחלה פסיכיאטרית כרונית, ולכן זהו הסיווג המתאים.\n**ג. מטופל תשוש-נפש.** סיווג זה מיועד למטופל מתהלך עם ירידה קוגניטיבית משמעותית בזיכרון, בהתמצאות ובאינטלקט הזקוק לעזרה מלאה ביומיום, אינו שולט בסוגרים ונזקק להשגחה רציפה. למטופל זיכרון והתמצאות שמורים ושליטה תקינה בסוגרים.\n**ד. מטופל סיעודי.** סיווג סיעודי מחייב מחלה כרונית או ליקוי קבוע המצריך מעקב רפואי מיומן ממושך וכן ריתוק למיטה או לעגלת נכים, אי שליטה בסוגרים או הליכה בקושי עקב מחלה. המטופל מתהלך עצמאית ושולט בסוגריו.\n\nמלכודת: מטופל תשוש-נפש מפתה בשל השם הדומה והרקע הפסיכיאטרי, אך תפקודו השמור בזיכרון ובהתמצאות והשליטה התקינה בסוגרים שוללים תשישות נפש ומכוונים למטופל נכה נפש.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12.",
+    "explanationParts": [
+      {
+        "text": "**אדם הסובל ממוגבלות בתפקוד היומיומי על רקע מחלת נפש, עם זיכרון והתמצאות שמורים, מסווג כמטופל נכה נפש.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: מטופל תשוש-נפש מפתה בשל השם הדומה והרקע הפסיכיאטרי, אך תפקודו השמור בזיכרון ובהתמצאות והשליטה התקינה בסוגרים שוללים תשישות נפש ומכוונים למטופל נכה נפש.\n\nאסמכתא · משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". מטופל תשוש.** סיווג זה מתייחס לאדם הזקוק לעזרה חלקית בפעולות היומיום מפאת תפקודו הירוד הכללי. כאן המוגבלות התפקודית נובעת במפורש ממחלה פסיכיאטרית כרונית ולכן קיימת הגדרה ייעודית אחרת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". מטופל נכה נפש.** הגדרה זו מיועדת לאדם עם מוגבלות בתפקוד היומיומי על רקע מחלת נפש. למטופל זיכרון והתמצאות שמורים, ומוגבלותו נובעת ממחלה פסיכיאטרית כרונית, ולכן זהו הסיווג המתאים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". מטופל תשוש-נפש.** סיווג זה מיועד למטופל מתהלך עם ירידה קוגניטיבית משמעותית בזיכרון, בהתמצאות ובאינטלקט הזקוק לעזרה מלאה ביומיום, אינו שולט בסוגרים ונזקק להשגחה רציפה. למטופל זיכרון והתמצאות שמורים ושליטה תקינה בסוגרים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". מטופל סיעודי.** סיווג סיעודי מחייב מחלה כרונית או ליקוי קבוע המצריך מעקב רפואי מיומן ממושך וכן ריתוק למיטה או לעגלת נכים, אי שליטה בסוגרים או הליכה בקושי עקב מחלה. המטופל מתהלך עצמאית ושולט בסוגריו."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, האגף לגריאטריה, נוהל 0.2.1 הגדרת מושגים, עמ׳ 11–12",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-e05cf4e9c14efe3190ae45e0",
+    "sourceIndex": 42816,
+    "kind": "practice",
+    "q": "A 79-year-old nursing home resident with mild dementia has fragmented nighttime sleep, chronic joint discomfort, and frequent daytime naps. Sleep testing shows repetitive airflow cessations lasting twelve seconds with persistent respiratory effort. Which management option is most appropriate?",
+    "o": [
+      "Cognitive behavioral therapy for insomnia",
+      "Bright light exposure and melatonin",
+      "Continuous positive airway pressure",
+      "Targeted treatment of comorbid pain"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Airflow cessations lasting at least 10 seconds with persistent respiratory effort define obstructive sleep apnea, for which continuous positive airway pressure succeeds even in mild to moderate dementia.**\n\n**A. Cognitive behavioral therapy for insomnia.** Cognitive behavioral therapy for insomnia has strong evidence as a safe and effective treatment for older adults with primary insomnia. Here, sleep testing confirms obstructive sleep apnea rather than primary insomnia.\n**B. Bright light exposure and melatonin.** Bright light exposure, a regular day-night cycle, and melatonin help nursing home residents with circadian sleep-wake cycle disruption. This resident instead has repetitive nocturnal airflow cessations indicating obstructive sleep apnea.\n**C. Continuous positive airway pressure.** Repetitive airflow cessations lasting at least 10 seconds with persistent respiratory effort establish obstructive sleep apnea. Continuous positive airway pressure treats obstructive sleep apnea successfully in older adults, including patients with mild to moderate dementia.\n**D. Targeted treatment of comorbid pain.** Comorbidities such as pain, depression, and nocturia frequently contribute to poor sleep and daytime naps in older adults. Although managing discomfort matters, airway obstruction confirmed on sleep testing requires dedicated therapy.\n\nTrap: Bright light exposure and melatonin are frequently selected for nursing home residents with mild dementia and daytime naps, but sleep testing demonstrating twelve-second airflow cessations with persistent respiratory effort establishes obstructive sleep apnea requiring positive airway pressure.\n\nReference · Hazzard 8e, Ch. 44, pp. 643–644.",
+    "explanationParts": [
+      {
+        "text": "**Airflow cessations lasting at least 10 seconds with persistent respiratory effort define obstructive sleep apnea, for which continuous positive airway pressure succeeds even in mild to moderate dementia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bright light exposure and melatonin are frequently selected for nursing home residents with mild dementia and daytime naps, but sleep testing demonstrating twelve-second airflow cessations with persistent respiratory effort establishes obstructive sleep apnea requiring positive airway pressure.\n\nReference · Hazzard 8e, Ch. 44, pp. 643–644."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cognitive behavioral therapy for insomnia.** Cognitive behavioral therapy for insomnia has strong evidence as a safe and effective treatment for older adults with primary insomnia. Here, sleep testing confirms obstructive sleep apnea rather than primary insomnia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bright light exposure and melatonin.** Bright light exposure, a regular day-night cycle, and melatonin help nursing home residents with circadian sleep-wake cycle disruption. This resident instead has repetitive nocturnal airflow cessations indicating obstructive sleep apnea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continuous positive airway pressure.** Repetitive airflow cessations lasting at least 10 seconds with persistent respiratory effort establish obstructive sleep apnea. Continuous positive airway pressure treats obstructive sleep apnea successfully in older adults, including patients with mild to moderate dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Targeted treatment of comorbid pain.** Comorbidities such as pain, depression, and nocturia frequently contribute to poor sleep and daytime naps in older adults. Although managing discomfort matters, airway obstruction confirmed on sleep testing requires dedicated therapy."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 44, pp. 643–644",
+    "images": [],
+    "topic": 13,
+    "law": false,
+    "chapter": "44",
+    "chapterTitle": "Sleep Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 44, pp. 643–644",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-eaa1131607ce64dccc456929",
+    "sourceIndex": 42817,
+    "kind": "practice",
+    "q": "An 82-year-old woman with heart failure and chronic obstructive pulmonary disease lives at home after a mild respiratory flare. She has regained baseline mobility, yet severe frailty keeps her from reaching a medical office for ongoing routine and urgent care. Which care model is most appropriate?",
+    "o": [
+      "Home-based primary care",
+      "Skilled home health care",
+      "Hospital-at-home care",
+      "Home-based disease management"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Older adults who have difficulty getting to a medical office and need ongoing routine and urgent medical care are best served by home-based primary care.**\n\n**A. Home-based primary care.** Physicians and advanced practice providers deliver ongoing longitudinal medical care in the home. This model provides routine and urgent access for older adults who have difficulty reaching a medical office.\n**B. Skilled home health care.** Nurses and therapists deliver skilled services such as respiratory monitoring and physical therapy to restore baseline mobility after an acute exacerbation. This patient has already regained her baseline mobility.\n**C. Hospital-at-home care.** This model delivers hospital-level care at home as a substitute for an acute hospital admission. She is recovering from a mild flare rather than requiring inpatient-level acute care.\n**D. Home-based disease management.** Disease management programs focus on structured care coordination for specific chronic conditions such as diabetes or heart failure. They do not replace ongoing routine and urgent primary medical care for homebound older adults.\n\nTrap: Skilled home health care often follows a respiratory flare, but she has already regained baseline mobility and instead needs ongoing routine and urgent medical care because severe frailty keeps her from reaching a medical office.\n\nReference · Hazzard 8e, Ch. 17, p. 238.",
+    "explanationParts": [
+      {
+        "text": "**Older adults who have difficulty getting to a medical office and need ongoing routine and urgent medical care are best served by home-based primary care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Skilled home health care often follows a respiratory flare, but she has already regained baseline mobility and instead needs ongoing routine and urgent medical care because severe frailty keeps her from reaching a medical office.\n\nReference · Hazzard 8e, Ch. 17, p. 238."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Home-based primary care.** Physicians and advanced practice providers deliver ongoing longitudinal medical care in the home. This model provides routine and urgent access for older adults who have difficulty reaching a medical office."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Skilled home health care.** Nurses and therapists deliver skilled services such as respiratory monitoring and physical therapy to restore baseline mobility after an acute exacerbation. This patient has already regained her baseline mobility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hospital-at-home care.** This model delivers hospital-level care at home as a substitute for an acute hospital admission. She is recovering from a mild flare rather than requiring inpatient-level acute care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Home-based disease management.** Disease management programs focus on structured care coordination for specific chronic conditions such as diabetes or heart failure. They do not replace ongoing routine and urgent primary medical care for homebound older adults."
+        }
+      ]
+    ],
+    "ref": "Hazzard 8e, Ch. 17, p. 238",
+    "images": [],
+    "topic": 35,
+    "law": false,
+    "chapter": "17",
+    "chapterTitle": "Community-Based Long-Term Services and Support, and Home-Based Medical Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 17, p. 238",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
+  },
+  {
+    "id": "mcq-f3dc0608cf97c975b3ce42a8",
+    "sourceIndex": 42818,
+    "kind": "practice",
+    "q": "גבר בן 80 מאושפז במחלקה פנימית בבית חולים כללי לאחר החמרה במצבו התפקודי. הגריאטר היועץ קבע כי הוא סיעודי מורכב הזקוק לאשפוז המשכי, תוך הסכמה בין כל הגורמים, תיעד את המלצותיו במכתב השחרור ועדכן את המשפחה. מהי הפעולה הנדרשת כעת?",
+    "o": [
+      "פנייה ללשכת הבריאות באזור מגוריו למימון קוד",
+      "הפניה להערכה שיקומית במסגרת שיקומית אשפוזית",
+      "הפניה לגורם המבטח לשיבוץ במסגרת מורשית",
+      "העברת נתוני המטופל להכרעת הגריאטר המחוזי"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**לאחר שהגריאטר היועץ קבע מצב סיעודי מורכב הזקוק למסגרת אשפוז המשכית ללא מחלוקת, יש להפנות את המטופל לגורם המבטח לשיבוץ במסגרת בעלת רישיון מתאים.**\n\n**א. פנייה ללשכת הבריאות באזור מגוריו למימון קוד.** מסלול זה מיועד למטופל שהוגדר כסיעודי או תשוש נפש ואינו יכול לחזור לקהילה לפי קביעת השירות הסוציאלי. כאן המטופל הוגדר כסיעודי מורכב ולא כסיעודי או תשוש נפש.\n**ב. הפניה להערכה שיקומית במסגרת שיקומית אשפוזית.** אפשרות זו משמשת כאשר קיימים חילוקי דעות בנוגע למטופל שיקומי. כאן מדובר במטופל סיעודי מורכב שסיווגו מוסכם על כל הגורמים.\n**ג. הפניה לגורם המבטח לשיבוץ במסגרת מורשית.** מומחה בגריאטריה מוסמך להגדיר מצב סיעודי מורכב, ולאחר הקביעה כי נדרשת מסגרת אשפוז המשכית יש להפנות את המטופל לגורם המבטח. הגורם המבטח מפנה את המטופל למסגרת אשפוז שרישיונה מתאים להגדרת מצבו.\n**ד. העברת נתוני המטופל להכרעת הגריאטר המחוזי.** העברת נתונים לגריאטר המחוזי נדרשת בעת חילוקי דעות על מצב לא שיקומי או לצורך קביעת זכאות רפואית לקוד במצב סיעודי או תשוש נפש. כאן מדובר בסיעוד מורכב וקיימת הסכמה מלאה בין הגורמים.\n\nמלכודת: פנייה ללשכת הבריאות באזור מגוריו למימון קוד מפתה בכל שחרור למוסד גריאטרי, אך המטופל הוגדר כסיעודי מורכב ולכן ההפניה להמשך אשפוז מבוצעת דרך הגורם המבטח.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3.",
+    "explanationParts": [
+      {
+        "text": "**לאחר שהגריאטר היועץ קבע מצב סיעודי מורכב הזקוק למסגרת אשפוז המשכית ללא מחלוקת, יש להפנות את המטופל לגורם המבטח לשיבוץ במסגרת בעלת רישיון מתאים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: פנייה ללשכת הבריאות באזור מגוריו למימון קוד מפתה בכל שחרור למוסד גריאטרי, אך המטופל הוגדר כסיעודי מורכב ולכן ההפניה להמשך אשפוז מבוצעת דרך הגורם המבטח.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3."
+      }
+    ],
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". פנייה ללשכת הבריאות באזור מגוריו למימון קוד.** מסלול זה מיועד למטופל שהוגדר כסיעודי או תשוש נפש ואינו יכול לחזור לקהילה לפי קביעת השירות הסוציאלי. כאן המטופל הוגדר כסיעודי מורכב ולא כסיעודי או תשוש נפש."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הפניה להערכה שיקומית במסגרת שיקומית אשפוזית.** אפשרות זו משמשת כאשר קיימים חילוקי דעות בנוגע למטופל שיקומי. כאן מדובר במטופל סיעודי מורכב שסיווגו מוסכם על כל הגורמים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הפניה לגורם המבטח לשיבוץ במסגרת מורשית.** מומחה בגריאטריה מוסמך להגדיר מצב סיעודי מורכב, ולאחר הקביעה כי נדרשת מסגרת אשפוז המשכית יש להפנות את המטופל לגורם המבטח. הגורם המבטח מפנה את המטופל למסגרת אשפוז שרישיונה מתאים להגדרת מצבו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". העברת נתוני המטופל להכרעת הגריאטר המחוזי.** העברת נתונים לגריאטר המחוזי נדרשת בעת חילוקי דעות על מצב לא שיקומי או לצורך קביעת זכאות רפואית לקוד במצב סיעודי או תשוש נפש. כאן מדובר בסיעוד מורכב וקיימת הסכמה מלאה בין הגורמים."
+        }
+      ]
+    ],
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3",
+    "images": [],
+    "topic": 35,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "משרד הבריאות",
+      "locator": "משרד הבריאות, חוזר מינהל הרפואה 26/2010 קביעת מצבו התפקודי של חולה המאושפז בבית חולים כללי, עמ׳ 2–3",
+      "outcome": "VERIFIED",
+      "blindTest": "two-step decision"
+    }
   }
 ]
