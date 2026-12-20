@@ -248910,6 +248910,12 @@
       "locator": "p. 818",
       "firstSix": "Categories of adaptive aids include mobility",
       "sha256": "3cc67f4005661876af0addae9c8f9166145a1b7e6d1b45b4d7d4cbb1224b5075"
+    },
+    "study/29s/sentence/7582ce25a1b33cb2a403@7582ce25a1b33cb2a4039a3ce62557f1beab06e3b922078380fcfe1375d2629c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 399",
+      "firstSix": "Many older surgical patients value maintenance",
+      "sha256": "9290d8baf8b22c4f80b65be4ff0018dbbe0762fcfca73fc0c82defbfdde2d3b2"
     }
   },
   "corrections": {
@@ -255350,8 +255356,8 @@
       "change": "7a9ddc11a96c961f485ec107c5b923d48a06697ee55a23944435c8a9e7561542"
     },
     "study/29s": {
-      "issue": "r4-guide#71",
-      "change": "f316330ad67402883376de7f0fd2d46d0f95cdc0270f30590d303f521164f563"
+      "issue": "hazzard-study#ch29",
+      "change": "fbf9a4d70bdca691809067d294668dd4e6dc66a9e2d298e96b7c9b1aea256f1a"
     },
     "study/9s": {
       "issue": "r4-guide#149",
