@@ -6137,7 +6137,7 @@
     "page": 788,
     "anchor": "exam-p788-mcq-08422871dc127dcc0309a5da",
     "front": "Which potential harm of tramadol was examined, and how should the evidence be described?",
-    "back": "Higher one-year mortality association versus NSAIDs in OA; confounding by illness severity is possible. Also consider seizures, sedation, falls, and respiratory depression.",
+    "back": "Higher one-year mortality association versus NSAIDs in OA; confounding by illness severity is possible. Also consider seizures, sedation, dizziness, and falls; respiratory depression and constipation are considered less of a problem with tramadol.",
     "questionIds": [
       "mcq-08422871dc127dcc0309a5da"
     ],
@@ -13564,7 +13564,7 @@
     "id": "ch52-study-recall-13",
     "chapter": "52",
     "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?",
-    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that causes nausea, dizziness, somnolence, vomiting, dependence, and mortality, with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
+    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that can cause nausea, dizziness, somnolence, vomiting, physical dependence with long-term use, and increased mortality risk, with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-13"
