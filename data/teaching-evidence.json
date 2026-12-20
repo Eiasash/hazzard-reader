@@ -244099,6 +244099,18 @@
       "firstSix": "consumption in older subjects younger subjects",
       "sha256": "03eb94ea308448e3651b3bc329b2f7d0c1f46b17dc3e9870c1ca269ca05d0722"
     },
+    "flashcard/ch15-quiet-delirium@7eb348ea36ae6db82685e8beebb69227719d3be7da9c0d328c3b14d78e54d406": {
+      "source": "Hazzard 8e",
+      "locator": "p. 209",
+      "firstSix": "Continued DELIRIUM A range of 6",
+      "sha256": "3246c857651af55b038410d47f2070ee8d4568d8bbaf282441b8fe3b7f814f52"
+    },
+    "flashcard/ch15-quiet-delirium@b0f1d91ef7c199a73d517f008acc2e4a4e580782cad15f0f05398283dba51fd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 209",
+      "firstSix": "Delirium is a transient symptom precipitated",
+      "sha256": "ad894ac932c39c88cde255370368354b4e7f800368186a8f675bc7a3e19e5600"
+    },
     "study/13s/row/698b75c0fdbc0245c97f@698b75c0fdbc0245c97fb9f798ef09a0cb1702d75a6b03cdda3ca48445279a2c": {
       "source": "Hazzard 8e",
       "locator": "p. 186",
@@ -272862,6 +272874,10 @@
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-8e4f194b824645b5f684bef5",
       "change": "9819e87c3811c005a5254d49167ccdcb419ae6c4e69f4596b455733a824ef542"
+    },
+    "flashcard/ch15-quiet-delirium": {
+      "issue": "hazzard-study#ch15",
+      "change": "94bf1ece4b73669823a8757d5801a5b7c456eebb0c73b5d71501454fd2da3f58"
     },
     "flashcard/ch108-study-recall-15": {
       "issue": "hazzard-study#ch108",
