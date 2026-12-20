@@ -257610,6 +257610,300 @@
       "locator": "p. 353",
       "firstSix": "Water should ideally be administered by",
       "sha256": "6613142afb791f0b7f2f2fefa1b718d72422c85bc9c9591b3c556c4362eee063"
+    },
+    "question/mcq-019f932c85263fddb002a241/opening@017be05f053a36e7a7e14b764095c79dabe244e8d73bf088f3f276e8a7a0b3ae": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "Pathologic FDG uptake is quickly eradicated",
+      "sha256": "69abbb31689f78ee8b202e328ff2ed0ccf65a14d6a9084284fb19ed6265f4237"
+    },
+    "question/mcq-019f932c85263fddb002a241/option/0@7d0dcaf5f0e2519ca6418ae283c59f1866fb53068e378917118b1b12c41ab797": {
+      "source": "Harrison 22e",
+      "locator": "p. 152",
+      "firstSix": "Before further diagnostic tests are initiated",
+      "sha256": "6b0c977259a45d3a384a4896af80e70529e2fa32e462be46ea4c4021abafd6fe"
+    },
+    "question/mcq-019f932c85263fddb002a241/option/1@53ffc630656a02fd0ec8dd0a31be4b2fbd9ef2d868ab2f4df218c9b6f240555f": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "Pathologic FDG uptake is quickly eradicated",
+      "sha256": "69abbb31689f78ee8b202e328ff2ed0ccf65a14d6a9084284fb19ed6265f4237"
+    },
+    "question/mcq-019f932c85263fddb002a241/option/1@94b540b6f05b4119c922662877ee3e17f40baf6bb1da29bcbe6a3fdebe895e17": {
+      "source": "Harrison 22e",
+      "locator": "p. 153",
+      "firstSix": "When PDC-guided diagnostic tests do not",
+      "sha256": "8ce2aac100885fdf2cf14a4c62a134d7a62a177d2f68cfc7ddc640800b1e0ebf"
+    },
+    "question/mcq-019f932c85263fddb002a241/option/2@15c3adc15e7d5a12797a7132a214c1ae25a8020555b2adf78629c4a2fbcf6d08": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "After 1 month the prednisone dose",
+      "sha256": "a935de32be7d80d7b5f30deee26fbbb86cd3f1a9dbd36d71761a1670773e5731"
+    },
+    "question/mcq-019f932c85263fddb002a241/option/2@e3a05c16a43fab31ac5c21a115e1b2b9b1ce9416c2290e815b1b05e8697eb247": {
+      "source": "Harrison 22e",
+      "locator": "p. 155",
+      "firstSix": "Early empirical trials with gluco corticoids",
+      "sha256": "f35634cca581784b380e8d30516caf8974bd37cf75df9655c14a0b3c805ae73f"
+    },
+    "question/mcq-019f932c85263fddb002a241/option/3@4d46046a8bb5df6d4f99c09fc84ef3f62e69925393eec64db14db33125038ca3": {
+      "source": "Harrison 22e",
+      "locator": "p. 155",
+      "firstSix": "The ability of glucocorticoids to mask",
+      "sha256": "14518787c632e3b130c6831156c45736f0c908a0c73234b50c48d6541698cec9"
+    },
+    "question/mcq-019f932c85263fddb002a241/trap@fbb8c17e6a670e8686739d2c68d0305e12defe8f4eab8f7b43f0d2540dd38496": {
+      "source": "Harrison 22e",
+      "locator": "p. 154",
+      "firstSix": "Pathologic FDG uptake is quickly eradicated",
+      "sha256": "69abbb31689f78ee8b202e328ff2ed0ccf65a14d6a9084284fb19ed6265f4237"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/opening@62e3b6c5680c02bf559b52c5c4d5a5b842a9a697827bff28841d310ce0b8fa90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "An alternative to FOLFIRINOX for metastatic",
+      "sha256": "a2c3354e86752271dc25ce29662063076ac5bbcf3f9ff2a4dc002251f565e54a"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/opening@9e799aefad543a71b75b7c0eb23b8d42fadaa864e6a12df426d579b6190e0c95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/option/0@e70095b433d5cfb5be9e625949397ebff144af8ed92b534ea2c2f0ae13d0aeb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Treatment Advanced Pancreas Cancer Gemcitabine has",
+      "sha256": "cb1212167bbe511ef3d0114761a332eed0481e99c17ae19abc433d8fe40d2550"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/option/1@0f4841d26f49d4dab5e97a01f05a0fb91a76295d4f250e36e5281ca68b5afb5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "Median PFS 6.4 vs 3.3 months",
+      "sha256": "76d63f3e330fa521f24216b8007c6e57c46931dd75afec71ca9729f6d0faf03d"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/option/1@e10e76a1e1433dffca38a69eaed5cdbfe817ea8d9717b2a16917f8da86567f87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/option/2@a9cc84005e7e1844361dc3196ab0d37590cf57de9481475960459ebd9f1c2e55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1446",
+      "firstSix": "Phase III trial data from 2013",
+      "sha256": "40bc35a952ca4bcd7219770d69369f66917073b4946900d7b3f2badef1cba4ef"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/option/3@0b8dc748eb6611f115d0e391aac6d74ab78f8edb85257aca83e998aa409eb045": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "In 2017 the ESPAC-4 trial was",
+      "sha256": "d2c2d4d38f4a2f030a575d681d07dabb6493b50e9abaf8aa4ea2b69c3a96c76d"
+    },
+    "question/mcq-1e893ca9cafc19e3704d095d/trap@c529556dd5c87803e6fe9c10b57e58555c08bc30528a8fbcfe84e96f6947ec48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1445",
+      "firstSix": "The side effects of FOLFIRINOX include",
+      "sha256": "0993bd9a1258f0646cd0ff39a72994afe696c5d38851047dc91c0969a85ffe76"
+    },
+    "question/mcq-3896238071927297f7f92ad0/opening@3541fb0630e46f5d4011de3d556c58e7679d26fd83d8a6843ab9d018928f9da4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "In osteo myelitis caused by viridans",
+      "sha256": "0841f5056328c19c1aa499fb574a554055e24d17bf1f68ce295170227f901638"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/0@a60fead9759f65c4712b5a3deec20425b8877570520c461a8b0287ba31e84297": {
+      "source": "Harrison 22e",
+      "locator": "p. 1061",
+      "firstSix": "The most common primary foci of",
+      "sha256": "8812e27ec2eeec37742730eb5f75afa0c7494ef4b55219a597365873cb79fc1e"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/0@ac3ac19eaf8fc66799b12859f66d7afddbda10d401a7081126c5e209e75cb8a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "In osteo myelitis caused by viridans",
+      "sha256": "0841f5056328c19c1aa499fb574a554055e24d17bf1f68ce295170227f901638"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/1@701e98f4e76d69c38600b000c64d56b72e87422a85f794bd7ac300eb86076d47": {
+      "source": "Harrison 22e",
+      "locator": "p. 1061",
+      "firstSix": "The most common primary foci of",
+      "sha256": "8812e27ec2eeec37742730eb5f75afa0c7494ef4b55219a597365873cb79fc1e"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/1@9a931233ba1e745cb458d7ac724ae0baf49b25cb8d15d3b2ba807a413377fd3b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "In osteo myelitis caused by viridans",
+      "sha256": "0841f5056328c19c1aa499fb574a554055e24d17bf1f68ce295170227f901638"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/2@9d0fecbb6f3cca7c2a526ee540bf555d3601851aaed68ddb9ef00930e1f45347": {
+      "source": "Harrison 22e",
+      "locator": "p. 1061",
+      "firstSix": "The most common primary foci of",
+      "sha256": "8812e27ec2eeec37742730eb5f75afa0c7494ef4b55219a597365873cb79fc1e"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/2@d4ba65f5cc236686a4ed3325d11ba3586aae4b73f6d28e9fbd766bd68a9b6ae5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "In osteo myelitis caused by viridans",
+      "sha256": "0841f5056328c19c1aa499fb574a554055e24d17bf1f68ce295170227f901638"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/3@6c90fab687a4ac147738669d735a8d564a397eade70d3ddfb408700b2f71e6fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "A primary focus should always be",
+      "sha256": "aa7ad69b8b25adec3ea2a715b5856289b8f6f8d1450995c65958bf916d83638a"
+    },
+    "question/mcq-3896238071927297f7f92ad0/option/3@88e317ab7cd930a7aeef4c4ad89da8768741650e3d6e51b9a8f71c8f05491dff": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "Osteomyelitis due to viridans streptococci also",
+      "sha256": "e2e8de4e95f110e716a6f7c29f1be36681a4a35db5d0cc8988bbd6e798cc899c"
+    },
+    "question/mcq-3896238071927297f7f92ad0/trap@f596043f097e8f5eb502f35e555ffda4330f88a4649c712aab11268cbe04530a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1062",
+      "firstSix": "In osteo myelitis caused by viridans",
+      "sha256": "0841f5056328c19c1aa499fb574a554055e24d17bf1f68ce295170227f901638"
+    },
+    "question/mcq-3feac1973af52539c898abb3/opening@1f08e7fe93439cb04857af238f051af69bffbcf382252f5228407086c2e8e96b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Early in the course of disease",
+      "sha256": "13039e0079c1404b17112f0a3b1dbd7ea90ac455548e87dab3d40c163481b7cb"
+    },
+    "question/mcq-3feac1973af52539c898abb3/opening@8fcb1f28d47015812208ead2eabe743cce4db5f65c4f17dfec5b893a67d35680": {
+      "source": "Harrison 22e",
+      "locator": "p. 2853",
+      "firstSix": "For large joints such as the",
+      "sha256": "b37df8b2ac30d185ff47e855b05562933627263f24173b61f615985d05094391"
+    },
+    "question/mcq-3feac1973af52539c898abb3/option/0@05243440a8c8a123f2ecdf7d3ec2ba6495f40a44d34278b1c6da71367c02b4ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 2852",
+      "firstSix": "Indeed some studies suggest that switching",
+      "sha256": "361d125f897a673988a0330b2afd9b4d5116eb03ad65e2b1581b38b861cdda8b"
+    },
+    "question/mcq-3feac1973af52539c898abb3/option/1@0ab6ab4b6a54dc3bd977670f79610dfbe6b2ce986f8244b6d8b6fc5478d910b4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2853",
+      "firstSix": "Dynamic strength training community-based comprehensive phys",
+      "sha256": "b2f0b9b7e47781d99e213eea61fade350a74747bb885768cffe94a360f1ce254"
+    },
+    "question/mcq-3feac1973af52539c898abb3/option/2@c9b5fd87cef98cf432f94e903ab00e2fdec76f744ec83da7917cfeb76cf188e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2849",
+      "firstSix": "Finally if a patient exhibits one",
+      "sha256": "b2d919f444fb64e9c9e0fb1fb4283389a3fbc5c5f3494ac8c7a55e0f5522422f"
+    },
+    "question/mcq-3feac1973af52539c898abb3/option/3@2e8b4b29722221e5238930e33a4accf5a853b85708fce310dbb9560cbba9e9e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "X-ray imaging of advanced RA may",
+      "sha256": "8673c16d6fd25f10132aa991c6ff781575b23a0d31032d1a302b6fef416faa62"
+    },
+    "question/mcq-3feac1973af52539c898abb3/option/3@49c4693f3891af3d678a8c37cac7216eb4d84622803d3068ee9164a22bf29de5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2853",
+      "firstSix": "For large joints such as the",
+      "sha256": "b37df8b2ac30d185ff47e855b05562933627263f24173b61f615985d05094391"
+    },
+    "question/mcq-3feac1973af52539c898abb3/trap@5809e151c759b3f0720f70823c443a26c7feefbf979d8c459277e21a7abcc20f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2848",
+      "firstSix": "Early in the course of disease",
+      "sha256": "13039e0079c1404b17112f0a3b1dbd7ea90ac455548e87dab3d40c163481b7cb"
+    },
+    "question/mcq-4c24bc96ff78353538cd6a04/opening@955b09391f839d33bba6eef8c2d62c462db0d990f12203d39da8bb588e19caac": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Thus further diagnostic evalua tion is",
+      "sha256": "4b886016a0d01378a496de079255d0626b04f6b087b96b584a5fdc09ce337862"
+    },
+    "question/mcq-4c24bc96ff78353538cd6a04/option/0@a78cc80d315838ebb3c9cc9dc751c61b11b16bcdee25ce91c20248540d45a417": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Thus further diagnostic evalua tion is",
+      "sha256": "4b886016a0d01378a496de079255d0626b04f6b087b96b584a5fdc09ce337862"
+    },
+    "question/mcq-4c24bc96ff78353538cd6a04/option/1@f95391dc4313dcc44afb05a780ad24e90687714c12cc9fb1d29eb8a41f5a18fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Thus further diagnostic evalua tion is",
+      "sha256": "4b886016a0d01378a496de079255d0626b04f6b087b96b584a5fdc09ce337862"
+    },
+    "question/mcq-4c24bc96ff78353538cd6a04/option/2@9d9dba789ed04f02068cf22d281a180973ebfbfad66c0de2de497b17e0ef2ecf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "E NEUROLOGIC COMPLICATIONS Encephalopathy manifested by",
+      "sha256": "664be51796f30be15db62562b086a8e0afce7c0d087949a6f2cd8eb84d6c8194"
+    },
+    "question/mcq-4c24bc96ff78353538cd6a04/option/3@921bd70fcd6a0325dc451cd93c7913335d5ccc068a7d681153a2b22919a0d101": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Thus further diagnostic evalua tion is",
+      "sha256": "4b886016a0d01378a496de079255d0626b04f6b087b96b584a5fdc09ce337862"
+    },
+    "question/mcq-4c24bc96ff78353538cd6a04/trap@c4497611c8cb312591973daf5477ce8d3217df171909e2e5135fe86c1d9e2be3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2321",
+      "firstSix": "Septic patients may also experience hyper",
+      "sha256": "6cc61d6c10c852dc9d8591b0e6076a315016dbf6e2610e66628b8a2b1d2334ec"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/opening@b9aeba7b64001258ac570b0431329b4b8e1e7608e93744153f0e3333056271fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/0@724ef56723d64c407197cef14601933d2c8980f118a7ac50f1df013aede10e77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The best specimen is vesicle fluid",
+      "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/0@836bdb7d17f3179850f1afbbc8557560a5daf30bb2ffc61cff2d5148d524bbd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The best specimen is vesicle fluid",
+      "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/1@e6767c4ecfb423a01d3fd1d9d3fbdbd8bd08466b7bc7012bb1fde668cae59808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/1@f9fb36b746df33de18cb8719a919d2219686bf431747ea835b1eea57af31a2f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Herpes zoster is easily diagnosed when",
+      "sha256": "8e03bc7a6eca7e5865cca16cc2c76a3c9e576383c3498cf6bb16b8db3bb8d9a5"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/2@4bef498212a2eb3be6ae80740a552047ad36f7351b0e2bdc5cf59fa806dec347": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Lacking vesicle fluid acceptable specimens include",
+      "sha256": "60dd40c68a391f06a3b53724847c42eb9b27e580acb13f5df254640980b50fb3"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/3@46e8fc539ce913c9d45c8c873d4bf93cafd042372ef6067afe6c629e6abd7939": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/option/3@d66a88f9dcbd69ea70aa24ca7947216b1f3007abc8e54bbefe1ea3bc83916467": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The diagnosis of herpes zoster may",
+      "sha256": "6c815402a3830c96ec5ea130314dadc15c839b4c5e975d8a1aa3d0c4687f8bc2"
+    },
+    "question/mcq-4ca8757426e0f445b1b3a4fe/trap@e6eaa4eb486f975d94124eb12fcdb41801e68e50fd43e359135362b6b6fa659a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "The best specimen is vesicle fluid",
+      "sha256": "d9e657c2b2ce5a163513889485e11a1331b1a6f517eed81eb75910feaa1b46cf"
     }
   },
   "corrections": {
