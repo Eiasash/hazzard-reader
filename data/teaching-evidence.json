@@ -245467,6 +245467,18 @@
       "firstSix": "These include rapid progression of limb",
       "sha256": "d1b85179c0bf2b2b9622f553e1b641e29cc5250b3168d29b369b24d284617fb2"
     },
+    "study/36s/sentence/3e21e829df740ca26963@3e21e829df740ca269637978229e8777e1c1b8d54d8c3a06b3fe9323f18bab66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 540",
+      "firstSix": "The postmenopausal estradiol levels are usually",
+      "sha256": "96938168b4f7db6ec7474a07225cfaf88555e319a365cf99b1a43d2132104cfa"
+    },
+    "study/36s/sentence/f8ae2892631c9531b38f@f8ae2892631c9531b38f1d358cce4d0b99f284d283892b852eabb78e4b4b188c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 531",
+      "firstSix": "Estrogen deficiency may increase susceptibility to",
+      "sha256": "14c765b2e92ff81fd65e17084bb3bf94d4e8f148a3cb4b9f95272079b83351d0"
+    },
     "study/32s/sentence/57a759da280f9f4a1845@57a759da280f9f4a1845e4b77d6690ebfdd79c48833ad3bcdf12bd618eba6733": {
       "source": "Hazzard 8e",
       "locator": "p. 457",
@@ -253496,8 +253508,8 @@
       "issue": "numbers-n3#28/29"
     },
     "study/36s": {
-      "issue": "r4-guide#156/r4-guide#157/r4-guide#158",
-      "change": "0a9935a4848bd7255705db8fb869452596549a5cac8be80cd8844003a88106c9"
+      "issue": "hazzard-study#ch36",
+      "change": "ace87063f4fc776fa82cf6646344c008d99622fb0e518b7dbfd421e8b1bb0b3f"
     },
     "study/42s": {
       "change": "6177f67036bae2b57ceae41bf3d345866c9d12fa0fcecb122434972cb43e62d8",
