@@ -243120,6 +243120,12 @@
       "locator": "p. 768",
       "sha256": "20fbebe4722b772113163dcdd35e25e517784eaac4843f8996e8c859920b8516",
       "source": "Hazzard 8e"
+    },
+    "study/38s/sentence/3e0f21c9d3034a6119df@3e0f21c9d3034a6119df877cdd8a5e09eca4c0f463c26235085ca154fe6f5dec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 570",
+      "firstSix": "However there are no intervention trials",
+      "sha256": "1ec9fb3a02548d6b630a0266f8c8f41ed2b5fd4b35e928a8e03c82ec047810d2"
     }
   },
   "corrections": {
@@ -247100,8 +247106,8 @@
       "change": "05de55e7180a26f0497218c212d7a8cf2044e9baa0a137f99a54a1a0a6d4caf3"
     },
     "study/38s": {
-      "issue": "r2-pg1#92",
-      "change": "f611bf30b6b26fc3b5ca6bd2f1f34621f26e208f673fa03690a5faf6d00274b8"
+      "issue": "hazzard-study#ch38",
+      "change": "56a4734c639003154f59499c5c5ff02c1eeadc79642bac600084c2052a2f826f"
     },
     "study/41s": {
       "change": "33e718ec5605f46406655f1fdb2b4e8ec1287ebe62c638474129960f2f1d6c3d",
