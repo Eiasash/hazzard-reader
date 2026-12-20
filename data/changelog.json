@@ -2,10 +2,25 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v905",
+      "version": "v908",
       "date": "2026-12-20",
       "changes": [
-        "Add 28 reviewed practice questions across chronic kidney disease, prevention, ethics, neurology, renal aging, and interstitial lung disease"
+        "4 new practice questions on shoulder, drug-induced joint pain, knee osteoarthritis exercise and a first seizure"
+      ]
+    },
+    {
+      "version": "v907",
+      "date": "2026-12-20",
+      "changes": [
+        "5 new practice questions on ventilator weaning, antiphospholipid testing, aging biology and kidney disease"
+      ]
+    },
+    {
+      "version": "v906",
+      "date": "2026-12-20",
+      "changes": [
+        "The installed reader can recover answers lost during a sudden shutdown. Law and article screens start loading their sources sooner.",
+        "Clarified study guidance, including end-of-life diabetes care, Parkinson medicines and cough testing. Two duplicate flashcard prompts now test distinct decisions."
       ]
     },
     {

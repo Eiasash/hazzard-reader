@@ -688125,6 +688125,834 @@
     ]
   },
   {
+    "id": "mcq-078864263c1db9af4cdefb21",
+    "sourceIndex": 43841,
+    "kind": "practice",
+    "q": "An 82-year-old woman intubated for pneumonia is 45 minutes into a spontaneous breathing trial, appearing comfortable. Respiratory rate is 38 per minute, oxygen saturation 94 percent, systolic pressure 130 mmHg, and heart rate rose from 70 to 76 per minute. What is the best next step?",
+    "o": [
+      "Extubate to room air",
+      "Continue mechanical ventilation",
+      "Extend the trial an hour",
+      "Extubate to high-flow oxygen"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A patient passes a spontaneous breathing trial only with a respiratory rate below 35 per minute. Her rate of 38 means the trial is failed, so mechanical ventilation continues.**\n\n**A. Extubate to room air.** She has not passed the trial, because a respiratory rate of 38 is not below 35. Room air would fit a younger patient with a passed trial and none of the risk factors for failing extubation.\n**B. Continue mechanical ventilation.** Passing requires a respiratory rate below 35, and hers is 38. A patient who does not pass the trial stays on mechanical ventilation.\n**C. Extend the trial an hour.** The trial lasts 30 to 120 minutes, and she is already 45 minutes in with a failed criterion. Extending would fit a patient meeting every criterion who is still short of 30 minutes.\n**D. Extubate to high-flow oxygen.** Patients with risk factors for failing extubation who pass the trial are moved immediately after extubation to high-flow oxygen or noninvasive ventilation. Her respiratory rate of 38 is not below 35, so she has not passed and extubation is not yet appropriate.\n\nTrap: Extubate to high-flow oxygen ... but her respiratory rate of 38 is not below 35, so the trial is failed.\n\nReference · Harrison 22e, Ch. 313, p. 2308.",
+    "ref": "Harrison 22e, Ch. 313, p. 2308",
+    "images": [],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch313",
+    "chapterTitle": "Harrison 22e ch. 313 – Mechanical Ventilatory Support",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 313, p. 2308",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-8",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T04:29:55+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Extubate to room air.** She has not passed the trial, because a respiratory rate of 38 is not below 35. Room air would fit a younger patient with a passed trial and none of the risk factors for failing extubation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Continue mechanical ventilation.** Passing requires a respiratory rate below 35, and hers is 38. A patient who does not pass the trial stays on mechanical ventilation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Extend the trial an hour.** The trial lasts 30 to 120 minutes, and she is already 45 minutes in with a failed criterion. Extending would fit a patient meeting every criterion who is still short of 30 minutes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Extubate to high-flow oxygen.** Patients with risk factors for failing extubation who pass the trial are moved immediately after extubation to high-flow oxygen or noninvasive ventilation. Her respiratory rate of 38 is not below 35, so she has not passed and extubation is not yet appropriate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A patient passes a spontaneous breathing trial only with a respiratory rate below 35 per minute. Her rate of 38 means the trial is failed, so mechanical ventilation continues.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Extubate to high-flow oxygen ... but her respiratory rate of 38 is not below 35, so the trial is failed.\n\nReference · Harrison 22e, Ch. 313, p. 2308."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fd20306f747e70bf19e55b11",
+    "sourceIndex": 43842,
+    "kind": "practice",
+    "q": "A 76-year-old woman presents with a first deep venous thrombosis. Before treatment, activated partial thromboplastin time and dilute Russell viper venom time are both prolonged, and mixing with normal plasma does not correct either. What is the next test?",
+    "o": [
+      "Lupus anticoagulant confirmation test",
+      "Mixing study with normal plasma",
+      "Antiphosphatidylserine/prothrombin antibody test",
+      "Anticardiolipin antibody enzyme-linked assay"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Lupus anticoagulant testing has three steps: screening, a mixing study, then confirmation. Her prolonged screening tests that stay uncorrected after mixing with normal plasma mean the confirmation step is next.**\n\n**A. Lupus anticoagulant confirmation test.** Lupus anticoagulant testing is a three-step procedure: screening with activated partial thromboplastin time and dilute Russell viper venom test, a mixing study, and confirmation. Her screening and mixing steps are complete, so confirmation is next.\n**B. Mixing study with normal plasma.** The mixing study is the second step, and here it has already been done and showed no correction. It would be the next test if only the screening clotting times were known.\n**C. Antiphosphatidylserine/prothrombin antibody test.** This test may have a valuable diagnostic role when features highly reminiscent of antiphospholipid syndrome occur without classical antiphospholipid antibodies. It would be the answer if her classical antibody tests were negative despite such features.\n**D. Anticardiolipin antibody enzyme-linked assay.** Anticardiolipin antibodies are measured by enzyme-linked immunosorbent assay, which is a separate antibody test and not the next step in the clotting sequence. It would be the next test if no antibody measurement had yet been requested and the clotting sequence were not the pathway being followed.\n\nTrap: Mixing study with normal plasma ... but her prolonged times were already not corrected by mixing, so the mixing step is complete and confirmation follows.\n\nReference · Harrison 22e, Ch. 369, p. 2837.",
+    "ref": "Harrison 22e, Ch. 369, p. 2837",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch369",
+    "chapterTitle": "Harrison 22e ch. 369 – Antiphospholipid Syndrome",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 369, p. 2837",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-8",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T04:29:55+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lupus anticoagulant confirmation test.** Lupus anticoagulant testing is a three-step procedure: screening with activated partial thromboplastin time and dilute Russell viper venom test, a mixing study, and confirmation. Her screening and mixing steps are complete, so confirmation is next."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mixing study with normal plasma.** The mixing study is the second step, and here it has already been done and showed no correction. It would be the next test if only the screening clotting times were known."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antiphosphatidylserine/prothrombin antibody test.** This test may have a valuable diagnostic role when features highly reminiscent of antiphospholipid syndrome occur without classical antiphospholipid antibodies. It would be the answer if her classical antibody tests were negative despite such features."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Anticardiolipin antibody enzyme-linked assay.** Anticardiolipin antibodies are measured by enzyme-linked immunosorbent assay, which is a separate antibody test and not the next step in the clotting sequence. It would be the next test if no antibody measurement had yet been requested and the clotting sequence were not the pathway being followed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lupus anticoagulant testing has three steps: screening, a mixing study, then confirmation. Her prolonged screening tests that stay uncorrected after mixing with normal plasma mean the confirmation step is next.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mixing study with normal plasma ... but her prolonged times were already not corrected by mixing, so the mixing step is complete and confirmation follows.\n\nReference · Harrison 22e, Ch. 369, p. 2837."
+      }
+    ]
+  },
+  {
+    "id": "mcq-421adf780ad350977cfd36db",
+    "sourceIndex": 43843,
+    "kind": "practice",
+    "q": "A healthy 76-year-old man attending a geriatric clinic, with a normal examination, asks for a drug to slow aging. He wants fewer infections this winter and a better influenza vaccine response. Which intervention has human evidence for that goal?",
+    "o": [
+      "Metformin",
+      "Calorie restriction diet",
+      "Dasatinib with quercetin",
+      "Rapamycin analogue"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Human evidence for fewer infections and a better influenza vaccine response comes from a rapamycin analogue given to community-dwelling older adults.**\n\n**A. Metformin.** Metformin is listed among interventions with preclinical evidence of healthspan and lifespan extension, so it has no human evidence for his goal. It would be right if the question asked about the trial designed to forge a regulatory pathway for aging biology as a target for drug development.\n**B. Calorie restriction diet.** A randomized controlled trial of 25 percent calorie restriction in nonobese adults showed it safe and well tolerated and able to improve clinical measures of aging-related diseases and biomarkers of aging, not infections. It would be right if his goal were to improve those measures and biomarkers.\n**C. Dasatinib with quercetin.** The combination was well tolerated and safe in an open-label pilot study in idiopathic pulmonary fibrosis, which is not an infection or vaccine outcome. It would be right if the question asked about pilot safety data in idiopathic pulmonary fibrosis.\n**D. Rapamycin analogue.** In community-dwelling older adults a rapamycin analogue improved influenza vaccine responses and decreased the rate of reported infections, which matches his goal.\n\nTrap: Metformin because he asked for a drug to slow aging ... but its lifespan evidence is preclinical, with no human data on infections or vaccine response.\n\nReference · Hazzard 8e, Ch. 40, pp. 598–599.",
+    "ref": "Hazzard 8e, Ch. 40, pp. 598–599",
+    "images": [],
+    "topic": 0,
+    "law": false,
+    "chapter": "40",
+    "chapterTitle": "Applied Clinical Geroscience",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 40, pp. 598–599",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-8",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T04:29:55+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Metformin.** Metformin is listed among interventions with preclinical evidence of healthspan and lifespan extension, so it has no human evidence for his goal. It would be right if the question asked about the trial designed to forge a regulatory pathway for aging biology as a target for drug development."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Calorie restriction diet.** A randomized controlled trial of 25 percent calorie restriction in nonobese adults showed it safe and well tolerated and able to improve clinical measures of aging-related diseases and biomarkers of aging, not infections. It would be right if his goal were to improve those measures and biomarkers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dasatinib with quercetin.** The combination was well tolerated and safe in an open-label pilot study in idiopathic pulmonary fibrosis, which is not an infection or vaccine outcome. It would be right if the question asked about pilot safety data in idiopathic pulmonary fibrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rapamycin analogue.** In community-dwelling older adults a rapamycin analogue improved influenza vaccine responses and decreased the rate of reported infections, which matches his goal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Human evidence for fewer infections and a better influenza vaccine response comes from a rapamycin analogue given to community-dwelling older adults.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Metformin because he asked for a drug to slow aging ... but its lifespan evidence is preclinical, with no human data on infections or vaccine response.\n\nReference · Hazzard 8e, Ch. 40, pp. 598–599."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ec6d054d45cd26fff8ef86fd",
+    "sourceIndex": 43844,
+    "kind": "practice",
+    "q": "A 73-year-old woman has new nephrotic syndrome with normal creatinine. Hepatitis serology and antinuclear antibody testing are unrevealing. Renal histology shows membranous nephropathy. What is the best next step?",
+    "o": [
+      "Kidney biopsy",
+      "Kidney ultrasound",
+      "Serologic evaluation",
+      "Malignancy work-up"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Membranous nephropathy is among the causes of nephrotic syndrome that are paraneoplastic syndromes. With it shown on biopsy in this patient, a malignancy work-up should be considered.**\n\n**A. Kidney biopsy.** A kidney biopsy should be considered in all patients with new onset of nephrotic syndrome. Her biopsy has already shown membranous nephropathy, so it would be the answer only if no biopsy had been done.\n**B. Kidney ultrasound.** A kidney ultrasound is used to evaluate for kidney size. Her biopsy has already defined the disease, so ultrasound would be the answer only if kidney size were the question.\n**C. Serologic evaluation.** Serologic evaluation comes first when kidney function is stable but glomerular disease is suspected because of hematuria and proteinuria. Her biopsy is already done and her serology was unrevealing, so it would be the answer only if no biopsy had been done.\n**D. Malignancy work-up.** Membranous nephropathy and minimal change disease are among the causes of nephrotic syndrome that are paraneoplastic syndromes. With membranous nephropathy shown on biopsy, a malignancy work-up should be considered.\n\nTrap: Kidney biopsy ... but her biopsy has already shown membranous nephropathy, so the diagnosis is made and the next question is whether a cancer lies behind it.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1285.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1284–1285",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, pp. 1284–1285",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-8",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T04:29:55+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Kidney biopsy.** A kidney biopsy should be considered in all patients with new onset of nephrotic syndrome. Her biopsy has already shown membranous nephropathy, so it would be the answer only if no biopsy had been done."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Kidney ultrasound.** A kidney ultrasound is used to evaluate for kidney size. Her biopsy has already defined the disease, so ultrasound would be the answer only if kidney size were the question."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serologic evaluation.** Serologic evaluation comes first when kidney function is stable but glomerular disease is suspected because of hematuria and proteinuria. Her biopsy is already done and her serology was unrevealing, so it would be the answer only if no biopsy had been done."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Malignancy work-up.** Membranous nephropathy and minimal change disease are among the causes of nephrotic syndrome that are paraneoplastic syndromes. With membranous nephropathy shown on biopsy, a malignancy work-up should be considered."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Membranous nephropathy is among the causes of nephrotic syndrome that are paraneoplastic syndromes. With it shown on biopsy in this patient, a malignancy work-up should be considered.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Kidney biopsy ... but her biopsy has already shown membranous nephropathy, so the diagnosis is made and the next question is whether a cancer lies behind it.\n\nReference · Hazzard 8e, Ch. 83, pp. 1284–1285."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a5c0edf139322b772aaafd82",
+    "sourceIndex": 43845,
+    "kind": "practice",
+    "q": "A 78-year-old man has hematuria on dipstick and a urine albumin-to-creatinine ratio of 120 mg/g, both first found today. Estimated filtration is 55 mL/min/1.73 m² and blood pressure is controlled. Urine microscopy shows red blood cell casts. What is the best next step?",
+    "o": [
+      "Arrange nephrology referral",
+      "Arrange repeat urinalysis in 3 months",
+      "Arrange cystatin C testing",
+      "Arrange kidney ultrasound with Doppler"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Urinary red cell casts are a listed circumstance for considering nephrologist referral. This man's sediment shows them, so referral is the next step rather than waiting or further screening.**\n\n**A. Arrange nephrology referral.** Urinary red cell casts are a listed circumstance for considering nephrologist referral, and this man's urine microscopy shows them.\n**B. Arrange repeat urinalysis in 3 months.** Chronic kidney disease criteria require abnormalities lasting more than 3 months, which would suit hematuria and albuminuria alone. Red cell casts are a listed referral trigger, so referral is not deferred here.\n**C. Arrange cystatin C testing.** Cystatin C gives another estimate of filtration when a situation limits the accuracy of creatinine. No such limitation is described for this man, and it does not address the casts.\n**D. Arrange kidney ultrasound with Doppler.** Ultrasound with Doppler is further evaluation when initial tests are abnormal and shows kidney size and renal blood flow. It would fit persistent hematuria and albuminuria without casts, but the casts call for referral.\n\nTrap: Arrange repeat urinalysis in 3 months ... but red cell casts are a listed trigger for nephrologist referral, so the 3-month duration criterion does not delay it.\n\nReference · Hazzard 8e, Ch. 83, p. 1278.",
+    "ref": "Hazzard 8e, Ch. 83, p. 1278",
+    "images": [],
+    "topic": 87,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, p. 1278",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-8",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T04:29:55+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arrange nephrology referral.** Urinary red cell casts are a listed circumstance for considering nephrologist referral, and this man's urine microscopy shows them."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange repeat urinalysis in 3 months.** Chronic kidney disease criteria require abnormalities lasting more than 3 months, which would suit hematuria and albuminuria alone. Red cell casts are a listed referral trigger, so referral is not deferred here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange cystatin C testing.** Cystatin C gives another estimate of filtration when a situation limits the accuracy of creatinine. No such limitation is described for this man, and it does not address the casts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Arrange kidney ultrasound with Doppler.** Ultrasound with Doppler is further evaluation when initial tests are abnormal and shows kidney size and renal blood flow. It would fit persistent hematuria and albuminuria without casts, but the casts call for referral."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Urinary red cell casts are a listed circumstance for considering nephrologist referral. This man's sediment shows them, so referral is the next step rather than waiting or further screening.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Arrange repeat urinalysis in 3 months ... but red cell casts are a listed trigger for nephrologist referral, so the 3-month duration criterion does not delay it.\n\nReference · Hazzard 8e, Ch. 83, p. 1278."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ff4b69c0f03db7c64f04a364",
+    "sourceIndex": 44345,
+    "kind": "practice",
+    "q": "A 77-year-old woman has had a dull shoulder ache for 6 months. Yesterday, lifting a heavy bag, she suddenly lost the ability to raise her arm. Ultrasound shows a supraspinatus tendon tear. Which statement applies to her?",
+    "o": [
+      "She should try physical therapy before referral.",
+      "A local glucocorticoid injection is the first step.",
+      "She should be referred for surgery now.",
+      "Nonsteroidal drugs and rest are the first step."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Surgical referral is pursued for acute or acute-on-chronic rotator cuff tears that are moderate to severe with functional loss. Her sudden loss of arm elevation on a chronic ache fits this.**\n\n**A. She should try physical therapy before referral.** Conservative care first suits a tear without acute functional loss, because surgery may also be indicated in patients who fail to respond to conservative measures. Her acute-on-chronic tear with loss of function calls for referral now.\n**B. A local glucocorticoid injection is the first step.** Local glucocorticoid injection may relieve symptoms of rotator cuff tendinitis. Her ultrasound shows a tendon tear with functional loss, so injection is not the appropriate response.\n**C. She should be referred for surgery now.** Surgical referral should be pursued in patients with acute or acute-on-chronic tears that are moderate to severe with functional loss. Her sudden inability to raise the arm after lifting, on top of 6 months of ache, meets this.\n**D. Nonsteroidal drugs and rest are the first step.** Nonsteroidal drugs may relieve symptoms of rotator cuff tendinitis, and most calcific tendinitis responds to conservative therapy. They would fit if ultrasound showed tendon inflammation or calcium deposit without a tear and without functional loss.\n\nTrap: Physical therapy before referral ... but her sudden loss of arm elevation on a chronic ache makes this an acute-on-chronic tear with functional loss, for which surgical referral is pursued.\n\nReference · Harrison 22e, Ch. 387, p. 2974.",
+    "ref": "Harrison 22e, Ch. 387, p. 2974",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch387",
+    "chapterTitle": "Harrison 22e ch. 387 – Periarticular Disorders of the Extremities",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 387, p. 2974",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". She should try physical therapy before referral.** Conservative care first suits a tear without acute functional loss, because surgery may also be indicated in patients who fail to respond to conservative measures. Her acute-on-chronic tear with loss of function calls for referral now."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A local glucocorticoid injection is the first step.** Local glucocorticoid injection may relieve symptoms of rotator cuff tendinitis. Her ultrasound shows a tendon tear with functional loss, so injection is not the appropriate response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". She should be referred for surgery now.** Surgical referral should be pursued in patients with acute or acute-on-chronic tears that are moderate to severe with functional loss. Her sudden inability to raise the arm after lifting, on top of 6 months of ache, meets this."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nonsteroidal drugs and rest are the first step.** Nonsteroidal drugs may relieve symptoms of rotator cuff tendinitis, and most calcific tendinitis responds to conservative therapy. They would fit if ultrasound showed tendon inflammation or calcium deposit without a tear and without functional loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Surgical referral is pursued for acute or acute-on-chronic rotator cuff tears that are moderate to severe with functional loss. Her sudden loss of arm elevation on a chronic ache fits this.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physical therapy before referral ... but her sudden loss of arm elevation on a chronic ache makes this an acute-on-chronic tear with functional loss, for which surgical referral is pursued.\n\nReference · Harrison 22e, Ch. 387, p. 2974."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8b706f195283426b4fcaf967",
+    "sourceIndex": 44346,
+    "kind": "practice",
+    "q": "A 76-year-old woman has had pain in the joints of both hands, knees and shoulders for 6 weeks. In the past 2 months she started atorvastatin, furosemide, alendronate and a dipeptidyl peptidase-4 inhibitor. Which statement best describes the likely cause of her pain?",
+    "o": [
+      "Atorvastatin, a drug that causes myopathy",
+      "Alendronate, a drug that causes osteonecrosis",
+      "Furosemide, a drug that causes gout",
+      "Sitagliptin, a drug that causes arthralgias"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Sitagliptin is listed among drugs that cause arthralgias, so joint pain after starting it fits a drug cause. The other three drugs are listed for muscle, gout or bone problems.**\n\n**A. Atorvastatin, a drug that causes myopathy.** Statins are listed for myalgias and myopathy, so atorvastatin would be the key if her pain were muscle aching rather than joint pain.\n**B. Alendronate, a drug that causes osteonecrosis.** Bisphosphonates are listed for osteonecrosis and atypical fractures, so alendronate would be the key if her pain came from a bone lesion rather than the joints.\n**C. Furosemide, a drug that causes gout.** Diuretics are listed as a cause of gout, so furosemide would be the key if she had a gout flare rather than pain in many joints.\n**D. Sitagliptin, a drug that causes arthralgias.** Dipeptidyl peptidase-4 inhibitors, including sitagliptin, are listed among drugs that cause arthralgias, which matches her joint pain.\n\nTrap: Atorvastatin, a drug that causes myopathy ... but statins are listed for myalgias and myopathy, and her pain is in the joints.\n\nReference · Harrison 22e, Ch. 382, p. 2940.",
+    "ref": "Harrison 22e, Ch. 382, p. 2940",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch382",
+    "chapterTitle": "Harrison 22e ch. 382 – Approach to Articular and Musculoskeletal Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 382, p. 2940",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Atorvastatin, a drug that causes myopathy.** Statins are listed for myalgias and myopathy, so atorvastatin would be the key if her pain were muscle aching rather than joint pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Alendronate, a drug that causes osteonecrosis.** Bisphosphonates are listed for osteonecrosis and atypical fractures, so alendronate would be the key if her pain came from a bone lesion rather than the joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Furosemide, a drug that causes gout.** Diuretics are listed as a cause of gout, so furosemide would be the key if she had a gout flare rather than pain in many joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sitagliptin, a drug that causes arthralgias.** Dipeptidyl peptidase-4 inhibitors, including sitagliptin, are listed among drugs that cause arthralgias, which matches her joint pain."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sitagliptin is listed among drugs that cause arthralgias, so joint pain after starting it fits a drug cause. The other three drugs are listed for muscle, gout or bone problems.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atorvastatin, a drug that causes myopathy ... but statins are listed for myalgias and myopathy, and her pain is in the joints.\n\nReference · Harrison 22e, Ch. 382, p. 2940."
+      }
+    ]
+  },
+  {
+    "id": "mcq-efa6898fdcbbb85c6dce9abc",
+    "sourceIndex": 44347,
+    "kind": "practice",
+    "q": "A 78-year-old woman has severe, advanced knee osteoarthritis and marked deconditioning. Her body mass index is 22 and her knee is stable on standing. She is starting rehabilitation. Which statement applies to her?",
+    "o": [
+      "Water-based exercise is particularly suited to her.",
+      "A structured weight management program is advised.",
+      "A tibiofemoral brace would lower her fall risk.",
+      "Her program should begin with isotonic leg presses."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Water-based exercise is particularly beneficial for severe osteoarthritis with marked deconditioning, as in this patient. It is low-impact and takes pressure off joints, muscles and bones.**\n\n**A. Water-based exercise is particularly suited to her.** Water-based exercise is a low-impact activity that takes the pressure off joints, muscles, and bones. It is particularly beneficial for those with severe osteoarthritis and marked deconditioning, as in her.\n**B. A structured weight management program is advised.** Weight loss is highly recommended for overweight and obese individuals with hip or knee osteoarthritis. Her body mass index of 22 gives no sign that she is overweight, so it would apply if she were obese.\n**C. A tibiofemoral brace would lower her fall risk.** A tibiofemoral knee brace lowers the risk of falling in knee osteoarthritis with varus or valgus instability. Her knee is stable on standing, so it would be right if she had varus instability.\n**D. Her program should begin with isotonic leg presses.** For patients with advanced osteoarthritis, stretching and isometric strengthening exercises can initially be prescribed. Isotonic exercises such as leg presses follow later, so they would fit once she tolerates isometric work.\n\nTrap: A tibiofemoral brace lowers fall risk ... but only with varus or valgus instability, and her knee is stable on standing.\n\nReference · Hazzard 8e, Ch. 52, pp. 784–786.",
+    "ref": "Hazzard 8e, Ch. 52, pp. 784–786",
+    "images": [],
+    "topic": 77,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, pp. 784–786",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Water-based exercise is particularly suited to her.** Water-based exercise is a low-impact activity that takes the pressure off joints, muscles, and bones. It is particularly beneficial for those with severe osteoarthritis and marked deconditioning, as in her."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A structured weight management program is advised.** Weight loss is highly recommended for overweight and obese individuals with hip or knee osteoarthritis. Her body mass index of 22 gives no sign that she is overweight, so it would apply if she were obese."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A tibiofemoral brace would lower her fall risk.** A tibiofemoral knee brace lowers the risk of falling in knee osteoarthritis with varus or valgus instability. Her knee is stable on standing, so it would be right if she had varus instability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her program should begin with isotonic leg presses.** For patients with advanced osteoarthritis, stretching and isometric strengthening exercises can initially be prescribed. Isotonic exercises such as leg presses follow later, so they would fit once she tolerates isometric work."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Water-based exercise is particularly beneficial for severe osteoarthritis with marked deconditioning, as in this patient. It is low-impact and takes pressure off joints, muscles and bones.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A tibiofemoral brace lowers fall risk ... but only with varus or valgus instability, and her knee is stable on standing.\n\nReference · Hazzard 8e, Ch. 52, pp. 784–786."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2f390799917729735d1af708",
+    "sourceIndex": 44348,
+    "kind": "practice",
+    "q": "A 79-year-old retired woman has a first unprovoked generalized tonic-clonic seizure while awake in the afternoon. Magnetic resonance imaging is normal and the electroencephalogram shows epileptiform discharges. Which statement best describes her?",
+    "o": [
+      "Her abnormal tracing favors starting a drug now",
+      "Her nocturnal seizure favors starting a drug now",
+      "Her scan abnormality favors starting a drug now",
+      "Her single seizure favors waiting for a second one"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**An electroencephalogram with epileptiform abnormalities is a generally accepted risk factor for recurrent seizures, and most patients with one or more risk factors should be treated. Her tracing shows such discharges.**\n\n**A. Her abnormal tracing favors starting a drug now.** An electroencephalogram with epileptiform abnormalities is a listed risk factor for recurrence. Most patients with one or more such factors should be treated.\n**B. Her nocturnal seizure favors starting a drug now.** A nocturnal seizure is a listed risk factor, but hers occurred while she was awake in the afternoon. It would favor treatment if her seizure had been nocturnal.\n**C. Her scan abnormality favors starting a drug now.** A significant brain imaging abnormality is a listed risk factor, but her magnetic resonance imaging is normal. It would favor treatment if the imaging showed a significant abnormality.\n**D. Her single seizure favors waiting for a second one.** Whether to treat a single seizure is controversial, but most patients with a risk factor should be treated, and she has one. Waiting would be the more defensible course if her tracing had no epileptiform abnormality and she had no other risk factor.\n\nTrap: Her single seizure favors waiting for a second one ... but her epileptiform electroencephalogram is a listed risk factor, and most patients with a risk factor should be treated.\n\nReference · Harrison 22e, Ch. 436, p. 3420.",
+    "ref": "Harrison 22e, Ch. 436, p. 3420",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3420",
+      "outcome": "VERIFIED",
+      "release": "gaps1912-9",
+      "route": "gaps1912",
+      "changedAt": "2026-12-20T06:04:13+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her abnormal tracing favors starting a drug now.** An electroencephalogram with epileptiform abnormalities is a listed risk factor for recurrence. Most patients with one or more such factors should be treated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her nocturnal seizure favors starting a drug now.** A nocturnal seizure is a listed risk factor, but hers occurred while she was awake in the afternoon. It would favor treatment if her seizure had been nocturnal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her scan abnormality favors starting a drug now.** A significant brain imaging abnormality is a listed risk factor, but her magnetic resonance imaging is normal. It would favor treatment if the imaging showed a significant abnormality."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her single seizure favors waiting for a second one.** Whether to treat a single seizure is controversial, but most patients with a risk factor should be treated, and she has one. Waiting would be the more defensible course if her tracing had no epileptiform abnormality and she had no other risk factor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An electroencephalogram with epileptiform abnormalities is a generally accepted risk factor for recurrent seizures, and most patients with one or more risk factors should be treated. Her tracing shows such discharges.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Her single seizure favors waiting for a second one ... but her epileptiform electroencephalogram is a listed risk factor, and most patients with a risk factor should be treated.\n\nReference · Harrison 22e, Ch. 436, p. 3420."
+      }
+    ]
+  },
+  {
     "id": "mcq-c7b12ce5bf56c825b3907ffb",
     "sourceIndex": 41705,
     "kind": "practice",
