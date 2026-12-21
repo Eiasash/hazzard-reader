@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v950",
+      "date": "2026-12-21",
+      "changes": [
+        "In Dementia and Parkinson’s, use the patient’s daily function, scan findings and medication effects to choose between similar answers.",
+        "In Heart Failure and hypertension, practise deciding when to adjust treatment and when a new symptom calls for investigation.",
+        "In Depression, Delirium and Sleep, the explanations show how timing and response to treatment change the next step.",
+        "Rehab, Stroke and Hip Fractures now give more detail about walking, transfers and the help available after discharge.",
+        "In Constipation and Prevention, work through medication side effects and risk factors for cognitive decline."
+      ]
+    },
+    {
       "version": "v949",
       "date": "2026-12-21",
       "changes": [
