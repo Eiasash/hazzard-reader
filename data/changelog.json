@@ -2,6 +2,19 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v955",
+      "date": "2026-12-21",
+      "changes": [
+        "Past exam explanations: 250 older ones were read again against their sources, and 17 now explain more clearly.",
+        "Delirium: the explanation now shows why a clear cause is not needed for the diagnosis, and why a change in consciousness is not a must.",
+        "Prescribing and de-prescribing: new incontinence on rivastigmine as a possible drug effect, explained choice by choice.",
+        "Rehabilitation and Heart failure: shorter explanations on weight bearing after hip replacement and on the causes of high-output failure.",
+        "Syncope and Pressure injuries: telling a seizure from syncope, and what zinc adds to a nutrition supplement.",
+        "Falls: blood pressure drugs raise the risk mainly in the day after a start or dose change.",
+        "Israeli law: clearer on stopping dialysis, on advance directives after an acute injury, and on a competent dying patient who refuses food and treatment."
+      ]
+    },
+    {
       "version": "v954",
       "date": "2026-12-21",
       "changes": [

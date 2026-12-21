@@ -102,7 +102,7 @@
       2
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Whenever surgical stability permits, older adults should mobilize early with weight bearing as tolerated rather than restricted touch-down or non-weight-bearing orders, which are difficult for older patients to maintain.** Initial rehabilitation after hip arthroplasty or hip fracture repair prioritizes early mobilization to prevent bed-rest complications such as deconditioning and deep vein thrombosis while maximizing functional independence. Rehabilitation following total hip replacement centers on strengthening exercises, gait training, and early dislocation precautions (such as avoiding hip flexion beyond 90 degrees, leg crossing, and internal or external rotation after a posterolateral approach).\n\nAfter an uncomplicated replacement, gait training can start as soon as medical and surgical stability allow.\n\n**A. עדיף שהמטופלת תשכב במיטה מספר ימים לאחר הניתוח, עד שתרגיש שמסוגלת ללכת.** Keeping an older adult in bed for several days after hip surgery accelerates deconditioning and raises the risk of deep vein thrombosis, delirium, and functional loss.\n**B. מוביליזציה מוקדמת ככל הניתן, ללא דריכה על הרגל המנותחת.** Non-weight-bearing ambulation is unnecessary after an uncomplicated hip replacement and requires upper-extremity strength and balance that many older adults cannot safely sustain.\n**C. מוביליזציה מוקדמת ככל הניתן, עם דריכה לפי יכולת על הרגל המנותחת.** Allowing weight bearing as tolerated during immediate postoperative mobilization matches the stability of an uncomplicated arthroplasty and avoids the hazards of both bed rest and restrictive load limits.\n**D. מוביליזציה מוקדמת ככל הניתן, עם דריכה חלקית.** Partial or touch-down weight-bearing restrictions are difficult for older adults to gauge accurately and are reserved for unstable repairs rather than uncomplicated hip replacement.\n\nTrap: Imposing unnecessary bed rest or non-weight-bearing/partial-weight-bearing limits after uncomplicated hip arthroplasty delays mobility and increases complications.\n\nReference · Hazzard 8e, Ch. 55, p. 832",
+    "explanation": "**After an uncomplicated hip replacement, an older adult is mobilized early with weight bearing as tolerated, because restricted weight bearing is often difficult for older patients to achieve.** Early mobilization prevents complications of bed rest such as deconditioning and deep vein thrombosis.\n\n**A. עדיף שהמטופלת תשכב במיטה מספר ימים לאחר הניתוח, עד שתרגיש שמסוגלת ללכת.** Several days in bed invite the deconditioning and deep vein thrombosis that early mobilization prevents.\n**B. מוביליזציה מוקדמת ככל הניתן, ללא דריכה על הרגל המנותחת.** Keeping all weight off the leg is unnecessary after an uncomplicated replacement and is harder for an older patient than walking with weight as tolerated.\n**C. מוביליזציה מוקדמת ככל הניתן, עם דריכה לפי יכולת על הרגל המנותחת.** Weight bearing as tolerated is preferred whenever stability allows, and her operation was uncomplicated, so nothing calls for limiting the load.\n**D. מוביליזציה מוקדמת ככל הניתן, עם דריכה חלקית.** The load is limited only when the stability of a repair requires it, and touch-down weight bearing is often difficult for older patients to achieve.\n\nTrap: Partial weight bearing tempts as protection for a new joint, but limited loading is often difficult for older patients to achieve, and weight bearing as tolerated is preferred when stability allows.\n\nReference · Hazzard 8e, ch. 55, p. 832.",
     "ref": "Hazzard 8e · p. 832",
     "images": [],
     "topic": 36,
@@ -120,34 +120,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". עדיף שהמטופלת תשכב במיטה מספר ימים לאחר הניתוח, עד שתרגיש שמסוגלת ללכת.** Keeping an older adult in bed for several days after hip surgery accelerates deconditioning and raises the risk of deep vein thrombosis, delirium, and functional loss."
+          "body": ". עדיף שהמטופלת תשכב במיטה מספר ימים לאחר הניתוח, עד שתרגיש שמסוגלת ללכת.** Several days in bed invite the deconditioning and deep vein thrombosis that early mobilization prevents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מוביליזציה מוקדמת ככל הניתן, ללא דריכה על הרגל המנותחת.** Non-weight-bearing ambulation is unnecessary after an uncomplicated hip replacement and requires upper-extremity strength and balance that many older adults cannot safely sustain."
+          "body": ". מוביליזציה מוקדמת ככל הניתן, ללא דריכה על הרגל המנותחת.** Keeping all weight off the leg is unnecessary after an uncomplicated replacement and is harder for an older patient than walking with weight as tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". מוביליזציה מוקדמת ככל הניתן, עם דריכה לפי יכולת על הרגל המנותחת.** Allowing weight bearing as tolerated during immediate postoperative mobilization matches the stability of an uncomplicated arthroplasty and avoids the hazards of both bed rest and restrictive load limits."
+          "body": ". מוביליזציה מוקדמת ככל הניתן, עם דריכה לפי יכולת על הרגל המנותחת.** Weight bearing as tolerated is preferred whenever stability allows, and her operation was uncomplicated, so nothing calls for limiting the load."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מוביליזציה מוקדמת ככל הניתן, עם דריכה חלקית.** Partial or touch-down weight-bearing restrictions are difficult for older adults to gauge accurately and are reserved for unstable repairs rather than uncomplicated hip replacement."
+          "body": ". מוביליזציה מוקדמת ככל הניתן, עם דריכה חלקית.** The load is limited only when the stability of a repair requires it, and touch-down weight bearing is often difficult for older patients to achieve."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Whenever surgical stability permits, older adults should mobilize early with weight bearing as tolerated rather than restricted touch-down or non-weight-bearing orders, which are difficult for older patients to maintain.** Initial rehabilitation after hip arthroplasty or hip fracture repair prioritizes early mobilization to prevent bed-rest complications such as deconditioning and deep vein thrombosis while maximizing functional independence. Rehabilitation following total hip replacement centers on strengthening exercises, gait training, and early dislocation precautions (such as avoiding hip flexion beyond 90 degrees, leg crossing, and internal or external rotation after a posterolateral approach).\n\nAfter an uncomplicated replacement, gait training can start as soon as medical and surgical stability allow.\n"
+        "text": "**After an uncomplicated hip replacement, an older adult is mobilized early with weight bearing as tolerated, because restricted weight bearing is often difficult for older patients to achieve.** Early mobilization prevents complications of bed rest such as deconditioning and deep vein thrombosis.\n"
       },
       {
         "options": [
@@ -170,7 +170,7 @@
         ]
       },
       {
-        "text": "\nTrap: Imposing unnecessary bed rest or non-weight-bearing/partial-weight-bearing limits after uncomplicated hip arthroplasty delays mobility and increases complications.\n\nReference · Hazzard 8e, Ch. 55, p. 832"
+        "text": "\nTrap: Partial weight bearing tempts as protection for a new joint, but limited loading is often difficult for older patients to achieve, and weight bearing as tolerated is preferred when stability allows.\n\nReference · Hazzard 8e, ch. 55, p. 832."
       }
     ]
   },
@@ -631,7 +631,7 @@
       0
     ],
     "t": "2024-May-Subspec",
-    "explanation": "**הנחיות רפואיות מקדימות חלות רק על מי שנקבע לגביו שהוא חולה הנוטה למות שאינו בעל כשרות. מטופל המתאושש מהמטומה סובדורלית שנוקזה אינו עומד בהגדרה, ולכן ההנחיות אינן מופעלות.** חולה הנוטה למות הוא מי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף עם טיפול, אינה עולה על שישה חודשים.\n\n**א. המטופל אינו מוגדר כנוטה למות, מדובר באירוע חריף אשר גרם לירידה במצבו התפקודי והקוגניטיבי, על כן אין מקום להפעלת הנחיות מקדימות.** ההנחיות מופעלות רק אם ייקבע שהוא חולה הנוטה למות שאינו בעל כשרות, ואירוע חריף שממנו הוא מתאושש אינו בעיה חשוכת מרפא עם תוחלת חיים של עד שישה חודשים.\n**ב. צריך לעשות את המאמץ הסביר לשכנע את בנותיו שעליו לקבל מזון ונוזלים אף באמצעים מלאכותיים.** חובת המאמץ הסביר לשכנע לקבל מזון ונוזלים חלה על המטפלים מול חולה הנוטה למות שהוא בעל כשרות ומסרב לטיפול, ולא מול בנות משפחה של מטופל שאינו נוטה למות.\n**ג. יש צורך לכבד את ההנחיות המקדימות ולהוציא את הזונדה.** הוצאת הזונדה מניחה שההנחיות חלות, אך כל עוד לא נקבע שהוא נוטה למות הן אינן מופעלות. גם בחולה הנוטה למות שאינו בעל כשרות ואינו בשלב סופי, מתן מזון ונוזלים אפילו באמצעים מלאכותיים הוא טיפול נלווה שאין להימנע ממנו.\n**ד. מבחינה רפואית הדרך העדיפה למתן נוזלים ומזון היא דרך הפה. ניתן להמשיך להאכילו דרך הפה בכמויות קטנות.** המטופל אינו מסוגל לבלוע, ולכן האכלה דרך הפה אינה אפשרית כעת, והיא גם אינה עונה על השאלה אם ההנחיות המקדימות חלות עליו.\n\nמלכודת: הוצאת הזונדה כדי לכבד את ההנחיות המקדימות מפתה כי ההנחיות חתומות ומפורשות, אך הן מופעלות רק כאשר נקבע שהמטופל נוטה למות ואינו בעל כשרות, ולא באירוע חריף בר-החלמה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו-2005, סעיפים 3, 8, 15–16, 31.",
+    "explanation": "**הנחיות רפואיות מקדימות חלות רק על מי שנקבע לגביו שהוא חולה הנוטה למות שאינו בעל כשרות. מטופל המתאושש מהמטומה סובדורלית שנוקזה אינו עומד בהגדרה, ולכן ההנחיות אינן מופעלות.** חולה הנוטה למות הוא מי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף עם טיפול, אינה עולה על שישה חודשים.\n\n**א. המטופל אינו מוגדר כנוטה למות, מדובר באירוע חריף אשר גרם לירידה במצבו התפקודי והקוגניטיבי, על כן אין מקום להפעלת הנחיות מקדימות.** ההנחיות מופעלות רק אם ייקבע שהוא חולה הנוטה למות שאינו בעל כשרות, ואירוע חריף שממנו הוא מתאושש אינו בעיה חשוכת מרפא עם תוחלת חיים של עד שישה חודשים.\n**ב. צריך לעשות את המאמץ הסביר לשכנע את בנותיו שעליו לקבל מזון ונוזלים אף באמצעים מלאכותיים.** חובת המאמץ הסביר לשכנע לקבל מזון ונוזלים חלה על המטפלים מול חולה הנוטה למות שהוא בעל כשרות ומסרב לטיפול, ולא מול בנות משפחה של מטופל שאינו נוטה למות.\n**ג. יש צורך לכבד את ההנחיות המקדימות ולהוציא את הזונדה.** הוצאת הזונדה מניחה שההנחיות חלות, אך כל עוד לא נקבע שהוא נוטה למות הן אינן מופעלות. גם בחולה הנוטה למות שאינו בעל כשרות ואינו בשלב סופי, מתן מזון ונוזלים אפילו באמצעים מלאכותיים הוא טיפול נלווה שאין להימנע ממנו.\n**ד. מבחינה רפואית הדרך העדיפה למתן נוזלים ומזון היא דרך הפה. ניתן להמשיך להאכילו דרך הפה בכמויות קטנות.** המטופל אינו מסוגל לבלוע, ולכן האכלה דרך הפה אינה אפשרית כעת, והוא ממשיך לקבל מזון ונוזלים דרך הזונדה.\n\nמלכודת: הוצאת הזונדה כדי לכבד את ההנחיות המקדימות מפתה כי ההנחיות חתומות ומפורשות, אך הן מופעלות רק כאשר נקבע שהמטופל נוטה למות ואינו בעל כשרות, ולא באירוע חריף בר-החלמה.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו-2005, סעיפים 3, 8, 15–16, 31.",
     "ref": "IMA: source unspecified (X)",
     "images": [],
     "topic": 34,
@@ -670,7 +670,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מבחינה רפואית הדרך העדיפה למתן נוזלים ומזון היא דרך הפה. ניתן להמשיך להאכילו דרך הפה בכמויות קטנות.** המטופל אינו מסוגל לבלוע, ולכן האכלה דרך הפה אינה אפשרית כעת, והיא גם אינה עונה על השאלה אם ההנחיות המקדימות חלות עליו."
+          "body": ". מבחינה רפואית הדרך העדיפה למתן נוזלים ומזון היא דרך הפה. ניתן להמשיך להאכילו דרך הפה בכמויות קטנות.** המטופל אינו מסוגל לבלוע, ולכן האכלה דרך הפה אינה אפשרית כעת, והוא ממשיך לקבל מזון ונוזלים דרך הזונדה."
         }
       ]
     ],
@@ -1995,7 +1995,7 @@
       2
     ],
     "t": "2020-Subspec",
-    "explanation": "**Estimating survival under six months in advanced dementia requires severe functional loss plus a qualifying complication. Loss of independent walking with substantial recent weight loss is the closest combination.**\n\n**A. זקוק לעזרה ברחצה + אירוע אחד של ASPIRATION PNEUMONIA.** Pneumonia qualifies, but dependence for bathing alone corresponds to stage 6b, below the required stage 7c.\n**B. אומדן MMSE פחות מ- 10 + שני אירועים של מחלת חום ב- 2 חודשים.** A cognitive test score cannot establish functional stage. The fever criterion concerns recurrence after antibiotic treatment.\n**C. מרותק לכיסא גלגלים + ירידה במשקל של יותר מ- 10% ב- 6 חודשים.** The mobility finding fits stage 7c and the weight loss suggests inadequate intake. Confirm the preceding functional losses as well.\n**D. מדבר 5 מילים + צלוליטיס ברגל.** Speech limited to fewer than six words a day fits stage 7a. Cellulitis alone is not a qualifying complication.\n\nTrap: Aspiration pneumonia is a genuine qualifying illness, which makes the bathing choice attractive. Both the functional and medical requirements must be met.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
+    "explanation": "**Estimating survival under six months in advanced dementia requires severe functional loss plus a qualifying complication. Loss of independent walking with substantial recent weight loss is the closest combination.**\n\n**A. זקוק לעזרה ברחצה + אירוע אחד של ASPIRATION PNEUMONIA.** Pneumonia qualifies, but dependence for bathing alone corresponds to stage 6b, below the required stage 7c.\n**B. אומדן MMSE פחות מ- 10 + שני אירועים של מחלת חום ב- 2 חודשים.** A cognitive test score cannot establish functional stage. The fever criterion concerns recurrence after antibiotic treatment.\n**C. מרותק לכיסא גלגלים + ירידה במשקל של יותר מ- 10% ב- 6 חודשים.** The mobility finding fits stage 7c and the weight loss suggests inadequate intake. Confirm the preceding functional losses as well.\n**D. מדבר 5 מילים + צלוליטיס ברגל.** Speech limited to fewer than six words a day fits stage 7a. Cellulitis alone is not a qualifying complication.\n\nTrap: Aspiration pneumonia tempts because it is a qualifying illness, but needing help with bathing falls short of stage 7c, the functional loss that is also required.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1.",
     "ref": "Advanced Dementia",
     "images": [],
     "topic": 6,
@@ -2071,7 +2071,7 @@
         ]
       },
       {
-        "text": "\nTrap: Aspiration pneumonia is a genuine qualifying illness, which makes the bathing choice attractive. Both the functional and medical requirements must be met.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1."
+        "text": "\nTrap: Aspiration pneumonia tempts because it is a qualifying illness, but needing help with bathing falls short of stage 7c, the functional loss that is also required.\n\nReference · Mitchell, Advanced Dementia, NEJM 2015, Table 1."
       }
     ]
   },
@@ -2091,7 +2091,7 @@
       1
     ],
     "t": "2020-Subspec",
-    "explanation": "**Initiating enteral nutrition in a malnourished older adult can precipitate refeeding syndrome, characterized by hyperglycemia alongside sharp intracellular shifts causing hypokalemia, hypophosphatemia, and hypomagnesemia.** Reintroducing carbohydrates stimulates insulin secretion, driving phosphate, potassium, and magnesium into cells for phosphorylation and glycogen synthesis while promoting renal sodium and water retention. Rapid refeeding can also trigger fluid overload, arrhythmias, and acute thiamine-deficiency encephalopathy, necessitating gradual advancement and daily glucose, electrolyte, and weight monitoring until stable.\n\n**A. היפוגליקמיה, היפונתרמיה והיפרקלמיה.** Carbohydrate refeeding elevates rather than lowers blood glucose, and the resulting insulin surge drives potassium intracellularly to produce hypokalemia rather than hyperkalemia.\n**B. היפרגליקמיה, היפוקלמיה והיפופוספטמיה.** Enteral carbohydrate delivery commonly causes hyperglycemia and triggers insulin-mediated extracellular-to-intracellular shifts that rapidly deplete serum potassium and phosphate during the first several days of feeding.\n**C. היפרנתרמיה, היפרגליקמיה והיפופוספטמיה.** Hypernatremia arises from inadequate free-water supplementation relative to tube-feeding formula water content (70% to 80% water) rather than from the insulin-mediated sodium retention of refeeding syndrome, and this option omits hypokalemia.\n**D. היפומגנזמיה, היפרקלמיה והיפרקלצמיה.** Although serum magnesium falls during refeeding, potassium decreases rather than rises during insulin-driven cellular uptake, and hypercalcemia is not a feature of refeeding syndrome.\n\nTrap: Assuming that delivering nutrients raises all serum electrolyte levels reverses the physiology of refeeding syndrome, where insulin surges drive potassium, phosphate, and magnesium out of serum and into cells.\n\nReference · Hazzard 8e, Ch. 30, pp. 431–432, Table 30-12; Harrison 22e, p. 2626 (exam ref: Hazzard 7e, p. 520)",
+    "explanation": "**Initiating enteral nutrition in a malnourished older adult can precipitate refeeding syndrome, characterized by hyperglycemia alongside sharp intracellular shifts causing hypokalemia, hypophosphatemia, and hypomagnesemia.** Reintroducing carbohydrates stimulates insulin secretion, driving phosphate, potassium, and magnesium into cells for phosphorylation and glycogen synthesis while promoting renal sodium and water retention. Rapid refeeding can also trigger fluid overload, arrhythmias, and acute thiamine-deficiency encephalopathy, necessitating gradual advancement and daily glucose, electrolyte, and weight monitoring until stable.\n\n**A. היפוגליקמיה, היפונתרמיה והיפרקלמיה.** Carbohydrate refeeding elevates rather than lowers blood glucose, and the resulting insulin surge drives potassium intracellularly to produce hypokalemia rather than hyperkalemia.\n**B. היפרגליקמיה, היפוקלמיה והיפופוספטמיה.** Enteral carbohydrate delivery commonly causes hyperglycemia and triggers insulin-mediated extracellular-to-intracellular shifts that rapidly deplete serum potassium and phosphate during the first several days of feeding.\n**C. היפרנתרמיה, היפרגליקמיה והיפופוספטמיה.** Hypernatremia in tube feeding reflects too little free water, whereas in refeeding insulin makes the body retain sodium together with fluid, and potassium falls.\n**D. היפומגנזמיה, היפרקלמיה והיפרקלצמיה.** Although serum magnesium falls during refeeding, potassium decreases rather than rises during insulin-driven cellular uptake, and hypercalcemia is not a feature of refeeding syndrome.\n\nTrap: Hypernatremia with hyperglycemia and hypophosphatemia tempts because the glucose and phosphate changes fit, but refeeding expands body fluid rather than raising sodium, and it lowers potassium.\n\nReference · Hazzard 8e, ch. 30, pp. 431–432, Table 30-12; Harrison 22e, p. 2626.",
     "ref": "Hazzard 7e · p. 520",
     "images": [],
     "topic": 9,
@@ -2123,7 +2123,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". היפרנתרמיה, היפרגליקמיה והיפופוספטמיה.** Hypernatremia arises from inadequate free-water supplementation relative to tube-feeding formula water content (70% to 80% water) rather than from the insulin-mediated sodium retention of refeeding syndrome, and this option omits hypokalemia."
+          "body": ". היפרנתרמיה, היפרגליקמיה והיפופוספטמיה.** Hypernatremia in tube feeding reflects too little free water, whereas in refeeding insulin makes the body retain sodium together with fluid, and potassium falls."
         }
       ],
       [
@@ -2159,7 +2159,7 @@
         ]
       },
       {
-        "text": "\nTrap: Assuming that delivering nutrients raises all serum electrolyte levels reverses the physiology of refeeding syndrome, where insulin surges drive potassium, phosphate, and magnesium out of serum and into cells.\n\nReference · Hazzard 8e, Ch. 30, pp. 431–432, Table 30-12; Harrison 22e, p. 2626 (exam ref: Hazzard 7e, p. 520)"
+        "text": "\nTrap: Hypernatremia with hyperglycemia and hypophosphatemia tempts because the glucose and phosphate changes fit, but refeeding expands body fluid rather than raising sodium, and it lowers potassium.\n\nReference · Hazzard 8e, ch. 30, pp. 431–432, Table 30-12; Harrison 22e, p. 2626."
       }
     ]
   },
@@ -192459,7 +192459,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Candidate-gene studies found polymorphisms near FOXO3A, the apolipoprotein E gene and SIRT3 enriched in long-lived people; the fourth gene is not among these longevity loci.**\n\n**A. FOXO3A.** Polymorphisms near FOXO3A, a FoxO transcription factor modulated by insulin and insulin-like growth factors, are enriched in long-lived individuals.\n**B. APOE.** Variants of the apolipoprotein E gene, which alter the risk of cardiovascular disease and Alzheimer dementia, are the one longevity association replicated in multiple genome-wide studies.\n**C. SIRT3.** Polymorphisms near SIRT3, a mitochondrial sirtuin that regulates metabolism, were enriched in long-lived individuals in candidate-gene studies.\n**D. KITLG.** Unlike the other three genes, it does not appear among the loci whose polymorphisms were found enriched in long-lived individuals.\n\nTrap: SIRT3 tempts as the weakest link because only the apolipoprotein E association has been replicated genome-wide, but SIRT3 variants were still enriched in long-lived people in candidate-gene studies.\n\nReference · Hazzard 8e, p. 19.",
+    "explanation": "**KITLG (stem cell factor gene) is not among the genes linked to longer life: candidate-gene studies found polymorphisms near FOXO3A, the apolipoprotein E gene and SIRT3 enriched in long-lived people.**\n\n**A. FOXO3A.** Polymorphisms near FOXO3A, a FoxO transcription factor modulated by insulin and insulin-like growth factors, are enriched in long-lived individuals.\n**B. APOE.** Variants of the apolipoprotein E gene, which alter the risk of cardiovascular disease and Alzheimer dementia, are the one longevity association replicated in multiple genome-wide studies.\n**C. SIRT3.** Polymorphisms near SIRT3, a mitochondrial sirtuin that regulates metabolism, were enriched in long-lived individuals in candidate-gene studies.\n**D. KITLG.** Unlike FOXO3A, the apolipoprotein E gene and SIRT3, KITLG does not appear among the loci whose polymorphisms were found enriched in long-lived individuals.\n\nTrap: SIRT3 tempts as the weakest link because only the apolipoprotein E association has been replicated genome-wide, but SIRT3 variants were still enriched in long-lived people in candidate-gene studies.\n\nReference · Hazzard 8e, p. 19.",
     "ref": "Hazzard 7e · p. 21",
     "images": [],
     "topic": 0,
@@ -192502,13 +192502,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". KITLG.** Unlike the other three genes, it does not appear among the loci whose polymorphisms were found enriched in long-lived individuals."
+          "body": ". KITLG.** Unlike FOXO3A, the apolipoprotein E gene and SIRT3, KITLG does not appear among the loci whose polymorphisms were found enriched in long-lived individuals."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Candidate-gene studies found polymorphisms near FOXO3A, the apolipoprotein E gene and SIRT3 enriched in long-lived people; the fourth gene is not among these longevity loci.**\n"
+        "text": "**KITLG (stem cell factor gene) is not among the genes linked to longer life: candidate-gene studies found polymorphisms near FOXO3A, the apolipoprotein E gene and SIRT3 enriched in long-lived people.**\n"
       },
       {
         "options": [
@@ -197736,7 +197736,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Post-event muscle aching, prolonged tonic-clonic activity lasting 30 to 60 seconds, cyanosis, and postictal disorientation or sleepiness lasting many minutes to hours favor a generalized seizure over syncope.** Distinguishing a generalized tonic-clonic seizure from syncope relies on precipitating factors, prodrome, motor duration, and post-event recovery. By contrast, syncope is usually provoked in an upright posture, preceded by light-headedness, nausea, diaphoresis, or visual tunneling/blurring, accompanied by pallor, and followed by rapid orientation within less than 5 minutes. Brief convulsive myoclonic or tonic-clonic jerks lasting 1 to 10 seconds (and never more than 15 seconds) frequently occur during syncope because of transient cerebral hypoperfusion and do not indicate epilepsy.\n\n**A. התעוררות מהירה לאחר האירוע.** Immediate restoration of alertness and orientation (with any confusion lasting under 5 minutes) is characteristic of syncope. Generalized tonic-clonic seizures typically cause postictal confusion and sleepiness lasting many minutes to hours.\n**B. כאבי שרירים.** Sustained generalized tonic-clonic muscle contractions frequently produce diffuse postictal myalgias, making muscle aching much more typical of a seizure than of brief syncope.\n**C. טשטוש ראיה לפני האירוע.** Blurred or tunnel vision alongside diaphoresis, nausea, and light-headedness reflects retinal and cerebral hypoperfusion during a classic syncopal prodrome, whereas seizures have no prodrome or a stereotypic focal aura.\n**D. פעילות מוטורית של פחות מ- 10 שניות.** Brief convulsive jerks lasting 1 to 10 seconds (and never exceeding 15 seconds) commonly occur in convulsive syncope when cerebral hypoperfusion persists. True generalized tonic-clonic seizure movements typically last 30 to 60 seconds.\n\nTrap: Brief involuntary jerks lasting under 10 seconds during convulsive syncope are frequently misdiagnosed as an epileptic seizure.\n\nReference · Harrison's Principles of Internal Medicine, 22nd ed., Ch. 436, p. 3419, Table 436-7 (exam list cited earlier edition pp. 3315–3316); Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 669–670.",
+    "explanation": "**Aching muscles after the event favor a generalized tonic-clonic seizure over syncope.** Seizure movements last 30 to 60 seconds and are followed by many minutes to hours of disorientation and sleepiness, whereas after syncope disorientation lasts less than 5 minutes.\n\n**A. התעוררות מהירה לאחר האירוע.** Rapid recovery marks syncope, with disorientation for less than 5 minutes. After a tonic-clonic seizure, disorientation and sleepiness last many minutes to hours.\n**B. כאבי שרירים.** Muscles often ache after a generalized tonic-clonic seizure and only sometimes after syncope.\n**C. טשטוש ראיה לפני האירוע.** Tunneling of vision, with tiredness, nausea and sweating, is the warning of syncope. A seizure has no warning or an aura such as an odd odor.\n**D. פעילות מוטורית של פחות מ- 10 שניות.** Movements in syncope never last more than 15 seconds, whereas tonic or clonic movements in a seizure last 30 to 60 seconds.\n\nTrap: Motor activity of less than 10 seconds tempts because jerking suggests epilepsy, but brief jerks also occur in syncope, and seizure movements last 30 to 60 seconds.\n\nReference · Harrison 22e, ch. 436, p. 3419, Table 436-7; Hazzard 8e, ch. 45, pp. 669–670.",
     "ref": "Harrison · pp. 3315-3316",
     "images": [],
     "topic": 79,
@@ -197754,34 +197754,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". התעוררות מהירה לאחר האירוע.** Immediate restoration of alertness and orientation (with any confusion lasting under 5 minutes) is characteristic of syncope. Generalized tonic-clonic seizures typically cause postictal confusion and sleepiness lasting many minutes to hours."
+          "body": ". התעוררות מהירה לאחר האירוע.** Rapid recovery marks syncope, with disorientation for less than 5 minutes. After a tonic-clonic seizure, disorientation and sleepiness last many minutes to hours."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". כאבי שרירים.** Sustained generalized tonic-clonic muscle contractions frequently produce diffuse postictal myalgias, making muscle aching much more typical of a seizure than of brief syncope."
+          "body": ". כאבי שרירים.** Muscles often ache after a generalized tonic-clonic seizure and only sometimes after syncope."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". טשטוש ראיה לפני האירוע.** Blurred or tunnel vision alongside diaphoresis, nausea, and light-headedness reflects retinal and cerebral hypoperfusion during a classic syncopal prodrome, whereas seizures have no prodrome or a stereotypic focal aura."
+          "body": ". טשטוש ראיה לפני האירוע.** Tunneling of vision, with tiredness, nausea and sweating, is the warning of syncope. A seizure has no warning or an aura such as an odd odor."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". פעילות מוטורית של פחות מ- 10 שניות.** Brief convulsive jerks lasting 1 to 10 seconds (and never exceeding 15 seconds) commonly occur in convulsive syncope when cerebral hypoperfusion persists. True generalized tonic-clonic seizure movements typically last 30 to 60 seconds."
+          "body": ". פעילות מוטורית של פחות מ- 10 שניות.** Movements in syncope never last more than 15 seconds, whereas tonic or clonic movements in a seizure last 30 to 60 seconds."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Post-event muscle aching, prolonged tonic-clonic activity lasting 30 to 60 seconds, cyanosis, and postictal disorientation or sleepiness lasting many minutes to hours favor a generalized seizure over syncope.** Distinguishing a generalized tonic-clonic seizure from syncope relies on precipitating factors, prodrome, motor duration, and post-event recovery. By contrast, syncope is usually provoked in an upright posture, preceded by light-headedness, nausea, diaphoresis, or visual tunneling/blurring, accompanied by pallor, and followed by rapid orientation within less than 5 minutes. Brief convulsive myoclonic or tonic-clonic jerks lasting 1 to 10 seconds (and never more than 15 seconds) frequently occur during syncope because of transient cerebral hypoperfusion and do not indicate epilepsy.\n"
+        "text": "**Aching muscles after the event favor a generalized tonic-clonic seizure over syncope.** Seizure movements last 30 to 60 seconds and are followed by many minutes to hours of disorientation and sleepiness, whereas after syncope disorientation lasts less than 5 minutes.\n"
       },
       {
         "options": [
@@ -197804,7 +197804,7 @@
         ]
       },
       {
-        "text": "\nTrap: Brief involuntary jerks lasting under 10 seconds during convulsive syncope are frequently misdiagnosed as an epileptic seizure.\n\nReference · Harrison's Principles of Internal Medicine, 22nd ed., Ch. 436, p. 3419, Table 436-7 (exam list cited earlier edition pp. 3315–3316); Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 45, pp. 669–670."
+        "text": "\nTrap: Motor activity of less than 10 seconds tempts because jerking suggests epilepsy, but brief jerks also occur in syncope, and seizure movements last 30 to 60 seconds.\n\nReference · Harrison 22e, ch. 436, p. 3419, Table 436-7; Hazzard 8e, ch. 45, pp. 669–670."
       }
     ]
   },
@@ -198775,7 +198775,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**לפני כיבוד בקשה להפסקת דיאליזה, על הצוות לוודא שהבקשה אינה נובעת מדיכאון בר־טיפול או מנטל תסמינים וטיפול הניתנים להקלה, לתעד כשרות לקבלת החלטות, לשתף בני משפחה ולהבטיח ליווי פליאטיבי ושמרני.** מטופל בגיר וכשיר המטופל בדיאליזה מחזיק בזכות לסרב להמשך הטיפול כחלק מהסכמה מדעת, גם אם אינו מוגדר כחולה הנוטה למות. במקביל, גם במטופל המוגדר כחולה הנוטה למות, הימנעות מחידוש טיפול מחזורי כדיאליזה מותרת לפי רצונו הכשיר.\n\nבן 88 שמור קוגניטיבית, המרותק לכיסא גלגלים לאחר אירוע מוחי ומטופל בהמודיאליזה ארבע שנים, פונה כעת לצוות בבקשה להפסיק דיאליזה. הצעד הקליני הראשון והחיוני הוא לברר עמו שהחלטתו אינה נובעת מדיכאון או ממצוקה הפיכה לפני מימוש הבקשה.\n\n**א. יש לברר עם המטופל שהחלטתו לא נובעת מדיכאון.** שלילת דיכאון ועומס תסמינים הפיך חיונית לפני כיבוד בקשה להפסקת דיאליזה, כדי לוודא שמדובר בהחלטה חופשית ומדעת ולא בביטוי של הפרעה ברת־טיפול.\n**ב. אסור להפסיק טיפול בדיאליזה אם המטופל לא מוגדר כ\"חולה נוטה למות\".** הזכות לסרב לטיפול רפואי נגזרת מעקרון ההסכמה מדעת ואינה מותנית בהגדרה כחולה הנוטה למות; טיפול כפוי אפשרי רק בחריג צר באישור ועדת אתיקה.\n**ג. יש למנות למטופל מיופה כוח שיסכים במקומו להפסקת הדיאליזה.** מיופה כוח מופעל רק כשהמטופל אינו כשיר לקבל החלטות; מטופל שמור קוגניטיבית מביע את רצונו ומחליט בעצמו.\n**ד. ניתן להפסיק דיאליזה ולשחרר את המטופל למעקב רופא המשפחה.** הפסקת דיאליזה ושחרור מיידי מדלגים על שלילת דיכאון, תיעוד כשרות, שיתוף משפחה והבטחת טיפול שמרני ופליאטיבי רב־מקצועי לניהול תסמינים.\n\nמלכודת: התניית זכותו של מטופל כשיר להפסיק דיאליזה בהגדרה כחולה הנוטה למות, או מעבר מיידי להפסקה בלי לשלול דיכאון בר־טיפול.\n\nאסמכתא · Hazzard's Geriatric Medicine and Gerontology, 8th ed., ch. 83, pp. 1296–1297; חוק זכויות החולה, התשנ״ו–1996, סעיפים 13 ו־15; חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 15 ו־21.",
+    "explanation": "**לפני כיבוד בקשה להפסקת דיאליזה מוודאים שהיא אינה נובעת מדיכאון או מנטל שניתן להקלה, מתעדים את כשרות המטופל להחליט ומשתפים את משפחתו.** מטופל כשיר רשאי לסרב להמשך הטיפול גם אם אינו מוגדר כחולה הנוטה למות.\n\n**א. יש לברר עם המטופל שהחלטתו לא נובעת מדיכאון.** שלילת דיכאון ועומס תסמינים הפיך חיונית לפני כיבוד בקשה להפסקת דיאליזה, כדי לוודא שמדובר בהחלטה חופשית ומדעת ולא בביטוי של הפרעה ברת־טיפול.\n**ב. אסור להפסיק טיפול בדיאליזה אם המטופל לא מוגדר כ\"חולה נוטה למות\".** הזכות לסרב לטיפול רפואי נגזרת מעקרון ההסכמה מדעת ואינה מותנית בהגדרה כחולה הנוטה למות; טיפול כפוי אפשרי רק בחריג צר באישור ועדת אתיקה.\n**ג. יש למנות למטופל מיופה כוח שיסכים במקומו להפסקת הדיאליזה.** מיופה כוח מופעל רק כשהמטופל אינו כשיר לקבל החלטות; מטופל שמור קוגניטיבית מביע את רצונו ומחליט בעצמו.\n**ד. ניתן להפסיק דיאליזה ולשחרר את המטופל למעקב רופא המשפחה.** הפסקת דיאליזה ושחרור מיידי מדלגים על שלילת דיכאון, תיעוד כשרות, שיתוף משפחה והבטחת טיפול שמרני ופליאטיבי רב־מקצועי לניהול תסמינים.\n\nמלכודת: הפסקת הדיאליזה ושחרור למעקב רופא המשפחה מפתים כי מטופל כשיר רשאי לסרב לטיפול, אך תחילה יש לשלול דיכאון ונטל שניתן להקלה.\n\nאסמכתא · Hazzard 8e, ch. 83, pp. 1296–1297; חוק זכויות החולה, התשנ״ו-1996, סעיפים 13 ו־15.",
     "ref": "חוק החולה הנוטה למות; Hazzard 8e · pp. 1296-1297",
     "images": [],
     "topic": 29,
@@ -198819,7 +198819,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**לפני כיבוד בקשה להפסקת דיאליזה, על הצוות לוודא שהבקשה אינה נובעת מדיכאון בר־טיפול או מנטל תסמינים וטיפול הניתנים להקלה, לתעד כשרות לקבלת החלטות, לשתף בני משפחה ולהבטיח ליווי פליאטיבי ושמרני.** מטופל בגיר וכשיר המטופל בדיאליזה מחזיק בזכות לסרב להמשך הטיפול כחלק מהסכמה מדעת, גם אם אינו מוגדר כחולה הנוטה למות. במקביל, גם במטופל המוגדר כחולה הנוטה למות, הימנעות מחידוש טיפול מחזורי כדיאליזה מותרת לפי רצונו הכשיר.\n\nבן 88 שמור קוגניטיבית, המרותק לכיסא גלגלים לאחר אירוע מוחי ומטופל בהמודיאליזה ארבע שנים, פונה כעת לצוות בבקשה להפסיק דיאליזה. הצעד הקליני הראשון והחיוני הוא לברר עמו שהחלטתו אינה נובעת מדיכאון או ממצוקה הפיכה לפני מימוש הבקשה.\n"
+        "text": "**לפני כיבוד בקשה להפסקת דיאליזה מוודאים שהיא אינה נובעת מדיכאון או מנטל שניתן להקלה, מתעדים את כשרות המטופל להחליט ומשתפים את משפחתו.** מטופל כשיר רשאי לסרב להמשך הטיפול גם אם אינו מוגדר כחולה הנוטה למות.\n"
       },
       {
         "options": [
@@ -198842,7 +198842,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: התניית זכותו של מטופל כשיר להפסיק דיאליזה בהגדרה כחולה הנוטה למות, או מעבר מיידי להפסקה בלי לשלול דיכאון בר־טיפול.\n\nאסמכתא · Hazzard's Geriatric Medicine and Gerontology, 8th ed., ch. 83, pp. 1296–1297; חוק זכויות החולה, התשנ״ו–1996, סעיפים 13 ו־15; חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 15 ו־21."
+        "text": "\nמלכודת: הפסקת הדיאליזה ושחרור למעקב רופא המשפחה מפתים כי מטופל כשיר רשאי לסרב לטיפול, אך תחילה יש לשלול דיכאון ונטל שניתן להקלה.\n\nאסמכתא · Hazzard 8e, ch. 83, pp. 1296–1297; חוק זכויות החולה, התשנ״ו-1996, סעיפים 13 ו־15."
       }
     ]
   },
@@ -202270,7 +202270,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**When new or worsening urinary incontinence develops in a patient with dementia taking a cholinesterase inhibitor, the first priority is to evaluate the drug as a reversible cause.** Consider dose reduction or a discontinuation trial. Cholinesterase inhibitors such as rivastigmine, donepezil, and galantamine stimulate autonomic cholinergic bladder pathways and can precipitate urge incontinence. Misattributing this adverse drug event to inevitable dementia progression and adding bladder pharmacotherapy initiates a preventable prescribing cascade.\n\nThe stem highlights recent-onset urinary incontinence in a patient receiving rivastigmine. Reassessing the ongoing indication for rivastigmine and trialing discontinuation directly targets the reversible precipitant.\n\n**A. לשקול להפסיק את הטיפול ב- RIVASTIGMINE.** Reassessing the indication and trialing dose reduction or discontinuation of rivastigmine directly tests whether the incontinence is a reversible cholinergic adverse effect and avoids adding unnecessary drugs.\n**B. להתחיל טיפול אנטימוסקריני, כמו FESOTERODINE (TOVIAZ).** Prescribing an anticholinergic bladder agent creates a classic prescribing cascade, exposes the patient to urinary retention and postural hypotension, and pharmacologically counteracts the cognitive effect of rivastigmine.\n**C. להתחיל טיפול ב – MIRABEGRON (BETMIGA).** Although mirabegron avoids anticholinergic cognitive antagonism, adding a new medication to mask an unrecognized drug adverse effect still creates an avoidable prescribing cascade and introduces risks such as hypertension.\n**D. להפנות לבדיקה אורודינמית לברור אי-שליטה.** Invasive urodynamic testing is unnecessary before completing a basic medication review and correcting reversible causes; it is reserved for refractory or diagnostically unclear incontinence after initial evaluation.\n\nTrap: Because urinary incontinence also accompanies dementia progression, clinicians often treat it as a new urologic condition or substitute a non-anticholinergic drug like mirabegron instead of deprescribing the offending cholinesterase inhibitor.\n\nReference · Hazzard 8e, Ch. 22, pp. 305–306, Table 22-2, Figure 22-2",
+    "explanation": "**New urinary incontinence in a patient with dementia who takes a cholinesterase inhibitor such as rivastigmine may be a reversible drug effect, so stopping the drug is considered first.** Through their effects on the autonomic nervous system these drugs can precipitate urge incontinence, which is easily mistaken for progression of the dementia.\n\n**A. לשקול להפסיק את הטיפול ב- RIVASTIGMINE.** Lowering the dose or stopping rivastigmine addresses the likely cause, because the incontinence began under a cholinesterase inhibitor and may be reversible.\n**B. להתחיל טיפול אנטימוסקריני, כמו FESOTERODINE (TOVIAZ).** Adding an anticholinergic bladder drug creates a prescribing cascade, can cause urinary retention and postural hypotension, and may counter the cognitive benefit of rivastigmine.\n**C. להתחיל טיפול ב – MIRABEGRON (BETMIGA).** Mirabegron avoids anticholinergic effects, but it is still a second drug given for a side effect of the first, so the cause stays untreated.\n**D. להפנות לבדיקה אורודינמית לברור אי-שליטה.** Urodynamic testing does not remove the likely cause; the first step is to review the drugs that may have caused the new symptom.\n\nTrap: Starting mirabegron tempts because it is not anticholinergic, but it adds a drug for a side effect that lowering or stopping rivastigmine may reverse.\n\nReference · Hazzard 8e, ch. 22, pp. 305–306, Table 22-2, Figure 22-2.",
     "ref": "Hazzard 8e · p. 305",
     "images": [],
     "topic": 8,
@@ -202288,34 +202288,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לשקול להפסיק את הטיפול ב- RIVASTIGMINE.** Reassessing the indication and trialing dose reduction or discontinuation of rivastigmine directly tests whether the incontinence is a reversible cholinergic adverse effect and avoids adding unnecessary drugs."
+          "body": ". לשקול להפסיק את הטיפול ב- RIVASTIGMINE.** Lowering the dose or stopping rivastigmine addresses the likely cause, because the incontinence began under a cholinesterase inhibitor and may be reversible."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". להתחיל טיפול אנטימוסקריני, כמו FESOTERODINE (TOVIAZ).** Prescribing an anticholinergic bladder agent creates a classic prescribing cascade, exposes the patient to urinary retention and postural hypotension, and pharmacologically counteracts the cognitive effect of rivastigmine."
+          "body": ". להתחיל טיפול אנטימוסקריני, כמו FESOTERODINE (TOVIAZ).** Adding an anticholinergic bladder drug creates a prescribing cascade, can cause urinary retention and postural hypotension, and may counter the cognitive benefit of rivastigmine."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". להתחיל טיפול ב – MIRABEGRON (BETMIGA).** Although mirabegron avoids anticholinergic cognitive antagonism, adding a new medication to mask an unrecognized drug adverse effect still creates an avoidable prescribing cascade and introduces risks such as hypertension."
+          "body": ". להתחיל טיפול ב – MIRABEGRON (BETMIGA).** Mirabegron avoids anticholinergic effects, but it is still a second drug given for a side effect of the first, so the cause stays untreated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". להפנות לבדיקה אורודינמית לברור אי-שליטה.** Invasive urodynamic testing is unnecessary before completing a basic medication review and correcting reversible causes; it is reserved for refractory or diagnostically unclear incontinence after initial evaluation."
+          "body": ". להפנות לבדיקה אורודינמית לברור אי-שליטה.** Urodynamic testing does not remove the likely cause; the first step is to review the drugs that may have caused the new symptom."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**When new or worsening urinary incontinence develops in a patient with dementia taking a cholinesterase inhibitor, the first priority is to evaluate the drug as a reversible cause.** Consider dose reduction or a discontinuation trial. Cholinesterase inhibitors such as rivastigmine, donepezil, and galantamine stimulate autonomic cholinergic bladder pathways and can precipitate urge incontinence. Misattributing this adverse drug event to inevitable dementia progression and adding bladder pharmacotherapy initiates a preventable prescribing cascade.\n\nThe stem highlights recent-onset urinary incontinence in a patient receiving rivastigmine. Reassessing the ongoing indication for rivastigmine and trialing discontinuation directly targets the reversible precipitant.\n"
+        "text": "**New urinary incontinence in a patient with dementia who takes a cholinesterase inhibitor such as rivastigmine may be a reversible drug effect, so stopping the drug is considered first.** Through their effects on the autonomic nervous system these drugs can precipitate urge incontinence, which is easily mistaken for progression of the dementia.\n"
       },
       {
         "options": [
@@ -202338,7 +202338,7 @@
         ]
       },
       {
-        "text": "\nTrap: Because urinary incontinence also accompanies dementia progression, clinicians often treat it as a new urologic condition or substitute a non-anticholinergic drug like mirabegron instead of deprescribing the offending cholinesterase inhibitor.\n\nReference · Hazzard 8e, Ch. 22, pp. 305–306, Table 22-2, Figure 22-2"
+        "text": "\nTrap: Starting mirabegron tempts because it is not anticholinergic, but it adds a drug for a side effect that lowering or stopping rivastigmine may reverse.\n\nReference · Hazzard 8e, ch. 22, pp. 305–306, Table 22-2, Figure 22-2."
       }
     ]
   },
@@ -214280,7 +214280,7 @@
       2
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Newer oral anticoagulants such as rivaroxaban need no perioperative bridging because of their short half-lives, and they are stopped 1 to 4 days before surgery.**\n\n**A. מומלץ להמתין חודש ימים לאחר אירוע של DVT לפני ביצוע ניתוח אלקטיבי.** Elective surgery is best avoided for at least 3 months after a venous thrombosis, rather than 1 month.\n**B. מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Within 3 months of a thrombosis, warfarin is bridged with a low-molecular-weight heparin such as enoxaparin while the ratio is below 2.\n**C. מטופל המקבל RIVAROXABAN יכול להפסיק טיפול ללא צורך בגישור על-ידי CLEXAN ולחדש בהמשך.** Its short half-life removes the need for bridging, and the stop is set by bleeding risk and kidney function.\n**D. במטופל לאחר תסחיף ריאתי לא מומלץ לבצע ניתוח אלקטיבי עד שנה לאחר האירוע.** Surgery is best delayed for at least 3 months after a pulmonary embolism, rather than a year.\n\nTrap: Stopping warfarin without bridging is tempting by analogy, but bridging may be needed after a recent thrombosis.\n\nReference · Hazzard 8e, ch. 27, p. 380.",
+    "explanation": "**Newer oral anticoagulants such as rivaroxaban need no perioperative bridging because of their short half-lives, and they are stopped 1 to 4 days before surgery.**\n\n**A. מומלץ להמתין חודש ימים לאחר אירוע של DVT לפני ביצוע ניתוח אלקטיבי.** Elective surgery is best avoided for at least 3 months after a venous thrombosis, rather than 1 month.\n**B. מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Elective surgery is best delayed for at least 3 months after a thrombosis. If it cannot wait, warfarin is bridged with a low-molecular-weight heparin such as enoxaparin while the international normalized ratio is below 2.\n**C. מטופל המקבל RIVAROXABAN יכול להפסיק טיפול ללא צורך בגישור על-ידי CLEXAN ולחדש בהמשך.** Its short half-life removes the need for bridging, and the stop is set by bleeding risk and kidney function.\n**D. במטופל לאחר תסחיף ריאתי לא מומלץ לבצע ניתוח אלקטיבי עד שנה לאחר האירוע.** Surgery is best delayed for at least 3 months after a pulmonary embolism, rather than a year.\n\nTrap: Stopping warfarin without bridging is tempting by analogy, but bridging may be needed after a recent thrombosis.\n\nReference · Hazzard 8e, ch. 27, p. 380.",
     "ref": "Hazzard 8e · p. 380",
     "images": [],
     "topic": 38,
@@ -214305,7 +214305,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Within 3 months of a thrombosis, warfarin is bridged with a low-molecular-weight heparin such as enoxaparin while the ratio is below 2."
+          "body": ". מטופל המקבל COUMADIN יכול להפסיק טיפול ללא צורך בגישור על ידי CLEXAN ולחדש בהמשך.** Elective surgery is best delayed for at least 3 months after a thrombosis. If it cannot wait, warfarin is bridged with a low-molecular-weight heparin such as enoxaparin while the international normalized ratio is below 2."
         }
       ],
       [
@@ -217518,7 +217518,7 @@
       1
     ],
     "t": "2024-Sep-Subspec",
-    "explanation": "**Thiamine (vitamin B1) deficiency is one of the five classic causes of high-output heart failure in older adults.** The others are chronic anemia, hyperthyroidism, arteriovenous shunting (such as a dialysis fistula or arteriovenous malformation), and morbid obesity. High-output heart failure is an uncommon and frequently overlooked form of heart failure in older adults in which systemic vasodilation or increased metabolic demand drives elevated cardiac output that still fails to meet tissue needs. Thiamine deficiency causes wet beriberi with marked peripheral vasodilation and is reversible with vitamin B1 replacement.\n\nThe stem describes a 73-year-old presenting with dyspnea and hypoxemia and asks which listed condition can cause high-output heart failure. Vitamin B1 deficiency is the sole high-output etiology among the options.\n\n**A. Hypothyroidism.** Hyperthyroidism—not hypothyroidism—drives high-output heart failure through increased metabolic demand and reduced systemic vascular resistance. Hypothyroidism lowers cardiac output and acts as a precipitant of worsening heart failure rather than a high-output cause.\n**B. Vitamin B1 deficiency.** Thiamine deficiency causes wet beriberi, characterized by peripheral vasodilation, decreased systemic vascular resistance, and reversible high-output heart failure. Suspect it in older adults with poor nutrition, alcohol use, or chronic loop diuretic therapy.\n**C. Amyloidosis.** Cardiac amyloidosis (especially wild-type transthyretin amyloidosis in older adults) infiltrates the myocardium and causes restrictive cardiomyopathy with HFpEF and impaired diastolic filling, not high-output failure.\n**D. Cachexia.** Cardiac cachexia is a catabolic complication of advanced chronic heart failure rather than a high-output trigger. By contrast, morbid obesity is the body-habitus cause of high-output heart failure.\n\nTrap: Two distractors flip classic high-output causes into their opposites—hypothyroidism instead of hyperthyroidism, and cachexia instead of morbid obesity.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171–1172, Tables 76-3 and 76-4.",
+    "explanation": "**Thiamine (vitamin B1) deficiency causes high-output heart failure, as do chronic anemia, hyperthyroidism, arteriovenous shunting and morbid obesity.** This form of heart failure is frequently overlooked in older adults.\n\n**A. Hypothyroidism.** Hyperthyroidism, not hypothyroidism, causes high-output failure. Hypothyroidism is one of the conditions that can precipitate worsening of existing heart failure.\n**B. Vitamin B1 deficiency.** Prolonged thiamine deficiency causes wet beriberi, with impaired energy metabolism of the heart muscle and disturbed autonomic control. Alcoholism and chronic diuretic use predispose to it.\n**C. Amyloidosis.** Transthyretin amyloid deposits cause restrictive cardiomyopathy, a cause of heart failure with preserved ejection fraction rather than of high output.\n**D. Cachexia.** Morbid obesity, the opposite of cachexia, is the body-weight disorder that causes high-output failure.\n\nTrap: Hypothyroidism tempts because thyroid disease can cause high-output failure, but it is hyperthyroidism that does so; hypothyroidism only precipitates worsening of existing heart failure.\n\nReference · Hazzard 8e, ch. 76, pp. 1171–1172, Tables 76-3 and 76-4; Harrison 22e, pp. 2605, 2607.",
     "ref": "Hazzard 8e · p. 1171-1172 · Table 76-3",
     "images": [],
     "topic": 18,
@@ -217545,34 +217545,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hypothyroidism.** Hyperthyroidism—not hypothyroidism—drives high-output heart failure through increased metabolic demand and reduced systemic vascular resistance. Hypothyroidism lowers cardiac output and acts as a precipitant of worsening heart failure rather than a high-output cause."
+          "body": ". Hypothyroidism.** Hyperthyroidism, not hypothyroidism, causes high-output failure. Hypothyroidism is one of the conditions that can precipitate worsening of existing heart failure."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Vitamin B1 deficiency.** Thiamine deficiency causes wet beriberi, characterized by peripheral vasodilation, decreased systemic vascular resistance, and reversible high-output heart failure. Suspect it in older adults with poor nutrition, alcohol use, or chronic loop diuretic therapy."
+          "body": ". Vitamin B1 deficiency.** Prolonged thiamine deficiency causes wet beriberi, with impaired energy metabolism of the heart muscle and disturbed autonomic control. Alcoholism and chronic diuretic use predispose to it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amyloidosis.** Cardiac amyloidosis (especially wild-type transthyretin amyloidosis in older adults) infiltrates the myocardium and causes restrictive cardiomyopathy with HFpEF and impaired diastolic filling, not high-output failure."
+          "body": ". Amyloidosis.** Transthyretin amyloid deposits cause restrictive cardiomyopathy, a cause of heart failure with preserved ejection fraction rather than of high output."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cachexia.** Cardiac cachexia is a catabolic complication of advanced chronic heart failure rather than a high-output trigger. By contrast, morbid obesity is the body-habitus cause of high-output heart failure."
+          "body": ". Cachexia.** Morbid obesity, the opposite of cachexia, is the body-weight disorder that causes high-output failure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Thiamine (vitamin B1) deficiency is one of the five classic causes of high-output heart failure in older adults.** The others are chronic anemia, hyperthyroidism, arteriovenous shunting (such as a dialysis fistula or arteriovenous malformation), and morbid obesity. High-output heart failure is an uncommon and frequently overlooked form of heart failure in older adults in which systemic vasodilation or increased metabolic demand drives elevated cardiac output that still fails to meet tissue needs. Thiamine deficiency causes wet beriberi with marked peripheral vasodilation and is reversible with vitamin B1 replacement.\n\nThe stem describes a 73-year-old presenting with dyspnea and hypoxemia and asks which listed condition can cause high-output heart failure. Vitamin B1 deficiency is the sole high-output etiology among the options.\n"
+        "text": "**Thiamine (vitamin B1) deficiency causes high-output heart failure, as do chronic anemia, hyperthyroidism, arteriovenous shunting and morbid obesity.** This form of heart failure is frequently overlooked in older adults.\n"
       },
       {
         "options": [
@@ -217595,7 +217595,7 @@
         ]
       },
       {
-        "text": "\nTrap: Two distractors flip classic high-output causes into their opposites—hypothyroidism instead of hyperthyroidism, and cachexia instead of morbid obesity.\n\nReference · Hazzard 8e, Ch. 76, pp. 1171–1172, Tables 76-3 and 76-4."
+        "text": "\nTrap: Hypothyroidism tempts because thyroid disease can cause high-output failure, but it is hyperthyroidism that does so; hypothyroidism only precipitates worsening of existing heart failure.\n\nReference · Hazzard 8e, ch. 76, pp. 1171–1172, Tables 76-3 and 76-4; Harrison 22e, pp. 2605, 2607."
       }
     ]
   },
@@ -222278,7 +222278,7 @@
       0
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**In the 2020 Lancet Commission, midlife hearing loss carried the largest weighted population attributable fraction for dementia, 8.2%.**\n\n**A. ירידה בשמיעה.** Hearing loss had a relative risk of 1.9 and a prevalence of 31.7%, giving a weighted attributable fraction of 8.2%.\n**B. חבלת ראש.** Traumatic brain injury had a relative risk of 1.8 but a prevalence of 12.1%, giving a weighted fraction of 3.4%.\n**C. יתר לחץ דם.** Hypertension had a relative risk of 1.6 but a weighted attributable fraction of only 1.9%.\n**D. השמנה.** Obesity had a relative risk of 1.6 with only 3.4% prevalence in the model, giving a small weighted fraction.\n\nTrap: Hypertension is the best-known modifiable risk, but its weighted attributable fraction was 1.9%, whereas hearing loss led at 8.2%.\n\nReference · Livingston et al., Lancet 2020;396, pp. 413–446, population attributable fraction table.",
+    "explanation": "**In the 2020 Lancet Commission, midlife hearing loss carried the largest weighted population attributable fraction for dementia, 8.2%.**\n\n**A. ירידה בשמיעה.** Hearing loss had a relative risk of 1.9 and a prevalence of 31.7%, giving a weighted attributable fraction of 8.2%.\n**B. חבלת ראש.** Traumatic brain injury had a relative risk of 1.8 but a prevalence of 12.1%, giving a weighted fraction of 3.4%.\n**C. יתר לחץ דם.** Hypertension had a relative risk of 1.6 but a weighted attributable fraction of only 1.9%.\n**D. השמנה.** Obesity had a relative risk of 1.6 with a prevalence of only 3.4%, giving a weighted fraction of 0.7%.\n\nTrap: Hypertension is the best-known modifiable risk, but its weighted attributable fraction was 1.9%, whereas hearing loss led at 8.2%.\n\nReference · Livingston et al., Lancet 2020;396, pp. 413–446, population attributable fraction table.",
     "ref": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
     "images": [],
     "topic": 6,
@@ -222317,7 +222317,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". השמנה.** Obesity had a relative risk of 1.6 with only 3.4% prevalence in the model, giving a small weighted fraction."
+          "body": ". השמנה.** Obesity had a relative risk of 1.6 with a prevalence of only 3.4%, giving a weighted fraction of 0.7%."
         }
       ]
     ],
@@ -229324,7 +229324,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Benzodiazepines come first for reduction or withdrawal, because older adults are more sensitive to them and they raise the risk of cognitive impairment, delirium, falls, fractures and car crashes.**\n\n**A. Venlafaxine.** Venlafaxine mainly calls for watching the sodium level, whereas clonazepam adds a daily risk of falls, confusion and dependence.\n**B. Mirtazapine.** Mirtazapine also mainly calls for watching the sodium level, rather than for stopping it first.\n**C. Quetiapine.** Quetiapine 50 mg is also potentially inappropriate outside schizophrenia, bipolar disorder or add-on treatment of depression. Clonazepam three times daily carries the greater fall, cognitive and dependence harm, so it comes first.\n**D. Clonazepam.** Clonazepam three times daily raises her risk of delirium, falls and fractures, and continued use causes dependence, so it is tapered.\n\nTrap: Quetiapine is tempting as the antipsychotic to stop, but a small nightly dose does less harm here than clonazepam three times daily.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4.",
+    "explanation": "**Benzodiazepines come first for reduction or withdrawal, because older adults are more sensitive to them and they raise the risk of cognitive impairment, delirium, falls, fractures and car crashes.**\n\n**A. Venlafaxine.** Venlafaxine mainly calls for watching the sodium level, whereas clonazepam adds a daily risk of falls, confusion and dependence.\n**B. Mirtazapine.** Mirtazapine also mainly calls for watching the sodium level, rather than for stopping it first.\n**C. Quetiapine.** Quetiapine 50 mg is also potentially inappropriate outside schizophrenia, bipolar disorder or add-on treatment of depression. Clonazepam three times daily carries the greater fall, cognitive and dependence harm, so it comes first.\n**D. Clonazepam.** Clonazepam three times daily raises her risk of delirium, falls and fractures, and continued use causes dependence, so it is tapered.\n\nTrap: Quetiapine tempts as the antipsychotic to stop, but clonazepam three times a day carries the benzodiazepine risks of cognitive impairment, delirium, falls, fractures and car crashes.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4.",
     "ref": "Beers Criteria; Hazzard 8e · ch. 11 p. 169; ch. 22 p. 319",
     "images": [],
     "topic": 8,
@@ -229393,7 +229393,7 @@
         ]
       },
       {
-        "text": "\nTrap: Quetiapine is tempting as the antipsychotic to stop, but a small nightly dose does less harm here than clonazepam three times daily.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4."
+        "text": "\nTrap: Quetiapine tempts as the antipsychotic to stop, but clonazepam three times a day carries the benzodiazepine risks of cognitive impairment, delirium, falls, fractures and car crashes.\n\nReference · AGS Beers Criteria 2023, J Am Geriatr Soc 2023;71, Tables 2 and 4."
       }
     ]
   },
@@ -231436,7 +231436,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Clinicians should diagnose and manage delirium based on its acute fluctuating bedside features even before an obvious reversible etiology is identified, and normal brain imaging does not exclude it.** Delirium is a clinical bedside diagnosis defined by acute onset, a fluctuating course, inattention, and either disorganized thinking or an altered level of consciousness—captured by the validated Confusion Assessment Method (CAM, 94%–100% sensitivity and 90%–95% specificity). Hypoactive delirium, featuring psychomotor slowing and lethargy, is the most common presentation in older adults and frequently goes unrecognized; acute medical illnesses such as decompensated heart failure can precipitate delirium without fever, infection, or focal neurologic signs.\n\n**A. לא ניתן לאבחן דליריום משום שאין גורם הפיך ברור.** Diagnosis does not wait for a single reversible trigger to be proven, and decompensated heart failure itself is a well-recognized medical precipitant of delirium in older adults.\n**B. מדובר בדליריום גם בהיעדר אטיולוגיה ברורה.** Acute onset, fluctuating orientation and memory, inattention, psychomotor slowing, and altered alertness fulfill bedside diagnostic criteria for delirium even without fever, obvious infection, or CT lesions.\n**C. לא ניתן לאבחן דליריום ללא עדות לשינוי במצב ההכרה.** The CAM algorithm requires acute fluctuating inattention plus either disorganized thinking or altered level of consciousness—and daytime drowsiness alternating with nighttime vigilance already demonstrates altered alertness.\n**D. מדובר ככל הנראה בדמנציה סמויה שהוחרפה באשפוז.** Dementia progresses insidiously over months with intact attention and consciousness until late stages, whereas acute fluctuating inpatient inattention and psychomotor slowing define delirium.\n\nTrap: Ruling out delirium because fever is absent and brain CT is normal—especially in hypoactive presentations—causes dangerous diagnostic delay.\n\nReference · Hazzard 8e, Ch. 58, pp. 879–883, 885–886, Table 58-4, p. 886",
+    "explanation": "**Delirium is diagnosed at the bedside from acute onset, a fluctuating course and inattention, with disorganized thinking or altered consciousness, even when no clear cause has been found.** The hypoactive form, with lethargy and psychomotor slowing, is the more common form in older patients and often goes unrecognized.\n\n**A. לא ניתן לאבחן דליריום משום שאין גורם הפיך ברור.** The Confusion Assessment Method (CAM) algorithm asks for clinical features, not for a proven reversible cause, and decompensated heart failure can itself precipitate delirium.\n**B. מדובר בדליריום גם בהיעדר אטיולוגיה ברורה.** Poor concentration, changing orientation and memory, psychomotor slowing and daytime sleepiness that arose in hospital meet the criteria, although no cause is obvious.\n**C. לא ניתן לאבחן דליריום ללא עדות לשינוי במצב ההכרה.** The CAM algorithm accepts disorganized thinking in place of an altered level of consciousness, and his daytime sleepiness with alertness at night already shows altered consciousness.\n**D. מדובר ככל הנראה בדמנציה סמויה שהוחרפה באשפוז.** Dementia appears insidiously over weeks to months, with attention usually intact until the end stage, whereas his inattention and fluctuation arose during the admission.\n\nTrap: Requiring a change in consciousness tempts because it is one of the criteria, but disorganized thinking can take its place, and his daytime sleepiness with alertness at night already shows the change.\n\nReference · Hazzard 8e, ch. 58, pp. 879–880, 883, 885–886, Table 58-4.",
     "ref": "Hazzard 8e · p. 879-881",
     "images": [],
     "topic": 5,
@@ -231454,34 +231454,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". לא ניתן לאבחן דליריום משום שאין גורם הפיך ברור.** Diagnosis does not wait for a single reversible trigger to be proven, and decompensated heart failure itself is a well-recognized medical precipitant of delirium in older adults."
+          "body": ". לא ניתן לאבחן דליריום משום שאין גורם הפיך ברור.** The Confusion Assessment Method (CAM) algorithm asks for clinical features, not for a proven reversible cause, and decompensated heart failure can itself precipitate delirium."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". מדובר בדליריום גם בהיעדר אטיולוגיה ברורה.** Acute onset, fluctuating orientation and memory, inattention, psychomotor slowing, and altered alertness fulfill bedside diagnostic criteria for delirium even without fever, obvious infection, or CT lesions."
+          "body": ". מדובר בדליריום גם בהיעדר אטיולוגיה ברורה.** Poor concentration, changing orientation and memory, psychomotor slowing and daytime sleepiness that arose in hospital meet the criteria, although no cause is obvious."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". לא ניתן לאבחן דליריום ללא עדות לשינוי במצב ההכרה.** The CAM algorithm requires acute fluctuating inattention plus either disorganized thinking or altered level of consciousness—and daytime drowsiness alternating with nighttime vigilance already demonstrates altered alertness."
+          "body": ". לא ניתן לאבחן דליריום ללא עדות לשינוי במצב ההכרה.** The CAM algorithm accepts disorganized thinking in place of an altered level of consciousness, and his daytime sleepiness with alertness at night already shows altered consciousness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". מדובר ככל הנראה בדמנציה סמויה שהוחרפה באשפוז.** Dementia progresses insidiously over months with intact attention and consciousness until late stages, whereas acute fluctuating inpatient inattention and psychomotor slowing define delirium."
+          "body": ". מדובר ככל הנראה בדמנציה סמויה שהוחרפה באשפוז.** Dementia appears insidiously over weeks to months, with attention usually intact until the end stage, whereas his inattention and fluctuation arose during the admission."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Clinicians should diagnose and manage delirium based on its acute fluctuating bedside features even before an obvious reversible etiology is identified, and normal brain imaging does not exclude it.** Delirium is a clinical bedside diagnosis defined by acute onset, a fluctuating course, inattention, and either disorganized thinking or an altered level of consciousness—captured by the validated Confusion Assessment Method (CAM, 94%–100% sensitivity and 90%–95% specificity). Hypoactive delirium, featuring psychomotor slowing and lethargy, is the most common presentation in older adults and frequently goes unrecognized; acute medical illnesses such as decompensated heart failure can precipitate delirium without fever, infection, or focal neurologic signs.\n"
+        "text": "**Delirium is diagnosed at the bedside from acute onset, a fluctuating course and inattention, with disorganized thinking or altered consciousness, even when no clear cause has been found.** The hypoactive form, with lethargy and psychomotor slowing, is the more common form in older patients and often goes unrecognized.\n"
       },
       {
         "options": [
@@ -231504,7 +231504,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ruling out delirium because fever is absent and brain CT is normal—especially in hypoactive presentations—causes dangerous diagnostic delay.\n\nReference · Hazzard 8e, Ch. 58, pp. 879–883, 885–886, Table 58-4, p. 886"
+        "text": "\nTrap: Requiring a change in consciousness tempts because it is one of the criteria, but disorganized thinking can take its place, and his daytime sleepiness with alertness at night already shows the change.\n\nReference · Hazzard 8e, ch. 58, pp. 879–880, 883, 885–886, Table 58-4."
       }
     ]
   },
@@ -232494,7 +232494,7 @@
       2
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**כשנדרש טיפול דחוף ומיופה כוח מתמשך טרם קיבל אישור כניסה לתוקף, ניתן לקבל את הסכמתו לפני האישור, אם הציג את ייפוי הכוח והתחייב לפעול בהקדם מול האפוטרופוס הכללי.** הרופאים צריכים להתרשם שהמטופל אינו יכול לתת הסכמה מדעת, ועותק ייפוי הכוח וההתחייבות מתועדים ברשומה הרפואית.\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים נועדה למצב חירום רפואי שבו לא ניתן לקבל הסכמה, וכאן הניתוח מתוכנן למחר ויש מיופה כוח זמין להסכים.\n**ב. מינוי אשתו כאפוטרופוס והחתמתה.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים, אלא אם ייפוי הכוח בוטל או שנדרש אפוטרופוס נוסף.\n**ג. שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה דחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם מול האפוטרופוס הכללי, והסכמתה מתקבלת עוד לפני אישור הכניסה לתוקף, שניתן בדרך כלל תוך 3 ימי עסקים.\n**ד. מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** האישה כבר מיופת כוח מתמשך, ולכן מסלול המפתח מפעיל את ייפוי הכוח שבידה: היא מציגה אותו, מתחייבת לפעול מול האפוטרופוס הכללי וחותמת כמיופת כוח, בלי הליך אישור נפרד דרך העובד הסוציאלי במוסד.\n\nמלכודת: החתמת שלושה רופאים מפתה כפתרון למצב דחוף, אך היא נועדה למצב חירום שבו לא ניתן לקבל הסכמה, וכאן יש מיופה כוח זמין.\n\nהערת מפתח: בהוראות חוק זכויות החולה, סעיף 14ב(ה) (תיקון 16, 2024), ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף מקנה את אישור מקבל ההחלטות הזמני לאדם ששמו פורט בו, ומכתב חטיבת הרפואה מפברואר 2024 מורה להפעיל ייפוי כוח לעניינים רפואיים שהופקד תחילה באישור מיופה הכוח כמקבל החלטות זמני; לכן גם מינוי האישה כמקבלת החלטות זמנית הוא מסלול חוקי, בעוד השאלה נשענת על ההנחיה המשותפת מאוגוסט 2023.\n\nאסמכתא · הנחיה משותפת של הלשכה המשפטית במשרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף, 7.8.2023, עמ' 1–2; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32י, 32יט, 33א(ג); חוק זכויות החולה, סעיפים 14ב(ה), 15(3); מכתב חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024, סעיף 4ב.",
+    "explanation": "**כשנדרש טיפול דחוף ומיופה כוח מתמשך טרם קיבל אישור כניסה לתוקף, ניתן לקבל את הסכמתו לפני האישור, אם הציג את ייפוי הכוח והתחייב לפעול בהקדם מול האפוטרופוס הכללי.** הרופאים צריכים להתרשם שהמטופל אינו יכול לתת הסכמה מדעת, ועותק ייפוי הכוח וההתחייבות מתועדים ברשומה הרפואית.\n\n**א. החתמת שלושה רופאים.** הסכמת שלושה רופאים נועדה למצב חירום רפואי שבו לא ניתן לקבל הסכמה, וכאן הניתוח מתוכנן למחר ויש מיופה כוח זמין להסכים.\n**ב. מינוי אשתו כאפוטרופוס והחתמתה.** בית המשפט לא ימנה אפוטרופוס לבגיר שהפקיד ייפוי כוח מתמשך באותם עניינים, אלא אם ייפוי הכוח בוטל או שנדרש אפוטרופוס נוסף.\n**ג. שליחת בקשה להפעלת ייפוי הכוח והחתמת אשתו.** במקרה דחוף האישה מציגה את ייפוי הכוח ומתחייבת לפעול בהקדם מול האפוטרופוס הכללי, והסכמתה מתקבלת עוד לפני אישור הכניסה לתוקף, שניתן בדרך כלל תוך 3 ימי עסקים.\n**ד. מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** האישה כבר מיופת כוח מתמשך, ולכן היא מציגה את ייפוי הכוח שבידה, מתחייבת לפעול מול האפוטרופוס הכללי וחותמת כמיופת כוח, בלי הליך אישור נפרד דרך העובד הסוציאלי במוסד.\n\nמלכודת: החתמת שלושה רופאים מפתה כפתרון למצב דחוף, אך היא נועדה למצב חירום שבו לא ניתן לקבל הסכמה, וכאן יש מיופה כוח זמין.\n\nהערת מפתח: בהוראות חוק זכויות החולה, סעיף 14ב(ה) (תיקון 16, 2024), ייפוי כוח מתמשך שהופקד וטרם נכנס לתוקף מקנה את אישור מקבל ההחלטות הזמני לאדם ששמו פורט בו, ומכתב חטיבת הרפואה מפברואר 2024 מורה להפעיל ייפוי כוח לעניינים רפואיים שהופקד תחילה באישור מיופה הכוח כמקבל החלטות זמני; לכן גם מינוי האישה כמקבלת החלטות זמנית הוא מסלול חוקי, בעוד השאלה נשענת על ההנחיה המשותפת מאוגוסט 2023.\n\nאסמכתא · הנחיה משותפת של הלשכה המשפטית במשרד הבריאות והאפוטרופוס הכללי, הפעלת ייפוי כוח מתמשך בביה״ח במקרים דחופים ללא אישור כניסה לתוקף, 7.8.2023, עמ' 1–2; חוק הכשרות המשפטית והאפוטרופסות, סעיפים 32י, 32יט, 33א(ג); חוק זכויות החולה, סעיפים 14ב(ה), 15(3); מכתב חטיבת הרפואה, מקבל החלטות זמני לעניינים רפואיים, 15.02.2024, סעיף 4ב.",
     "ref": "חוזר משרד הבריאות — הפעלת ייפוי כוח מתמשך",
     "images": [],
     "topic": 32,
@@ -232532,7 +232532,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** האישה כבר מיופת כוח מתמשך, ולכן מסלול המפתח מפעיל את ייפוי הכוח שבידה: היא מציגה אותו, מתחייבת לפעול מול האפוטרופוס הכללי וחותמת כמיופת כוח, בלי הליך אישור נפרד דרך העובד הסוציאלי במוסד."
+          "body": ". מינוי אשתו כמקבלת החלטות זמנית והחתמתה.** האישה כבר מיופת כוח מתמשך, ולכן היא מציגה את ייפוי הכוח שבידה, מתחייבת לפעול מול האפוטרופוס הכללי וחותמת כמיופת כוח, בלי הליך אישור נפרד דרך העובד הסוציאלי במוסד."
         }
       ]
     ],
@@ -236956,7 +236956,7 @@
       0
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**בחולה הנוטה למות שהוא בעל כשרות ואינו רוצה שחייו יוארכו, חובה לכבד את סירובו ולהימנע מטיפול רפואי — לרבות כימותרפיה, תרופות קבועות, אכילה ושתייה.** לצד זאת יש לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון, נוזלים, טיפולי רקע וטיפול מקל. חוק החולה הנוטה למות קובע מדרג ברור בין חולה בעל כשרות לבין חולה שאינו בעל כשרות ביחס לטיפול במחלה, לתרופות קבועות ולמזון ונוזלים. החובה להעניק מזון ונוזלים כ״טיפול נלווה״ חלה בחולה שאינו בעל כשרות ואינו בשלב סופי, ואינה מאפשרת כפיית הזנה מלאכותית על חולה כשיר.\n\nבן 88 עם סרטן גרורתי הוגדר כחולה הנוטה למות, מתמצא היטב וכשיר, ומסרב במפורש לכימותרפיה, לתרופות קבועות ולאכילה ולשתייה. מאחר שהוא בעל כשרות בהווה, סירובו המפורש לכל אלה תקף ומחייב.\n\n**א. מותר להימנע מטיפול כימותרפיה, תרופות קבועות ואכילה לפי רצונו.** בחולה נוטה למות בעל כשרות חובה לכבד סירוב מפורש לכימותרפיה, לתרופות קבועות ולאכילה, תוך ניסיון שכנוע סביר לקבלת מזון, נוזלים, טיפולי רקע וטיפול מקל בלא כפייה.\n**ב. מותר להימנע מהחייאה והנשמה, לא ניתן להימנע מכימותרפיה ותרופות קבועות.** זכות הסירוב של חולה כשיר אינה מצומצמת להחייאה ולהנשמה בלבד, והיא חלה גם על כימותרפיה ועל תרופות קבועות.\n**ג. לא ניתן להימנע ממתן כלכלה, במידה ולא אוכל יש לחברו ל- TPN.** חובת מתן מזון ונוזלים כטיפול נלווה, גם באמצעים מלאכותיים, חלה בחולה שאינו בעל כשרות ואינו בשלב סופי, ולא בכפייה של הזנה תוך־ורידית על חולה כשיר.\n**ד. ניתן לכבד את רצונו להימנע מטיפולים רק אם מילא טופס הנחיות מקדימות.** הנחיות רפואיות מקדימות נועדו למצב עתידי שבו החולה יאבד את כשרותו, ואילו בחולה כשיר הבעת רצונו המפורשת בהווה מספיקה ומכריעה.\n\nמלכודת: השלכת חובת ההזנה המוטלת בחולה לא כשיר (שאינו בשלב סופי) על חולה כשיר, או דרישת הנחיות מקדימות מחולה כשיר.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 5(א), 15(א)–(ב) ו־16(ב).",
+    "explanation": "**יש לכבד את רצונו של חולה הנוטה למות, שהוא בעל כשרות ואינו רוצה שחייו יוארכו, ולהימנע מטיפול רפואי בו, לרבות כימותרפיה ותרופות קבועות, וכן מאכילה.** לצד זאת על המטפלים לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון, נוזלים, טיפולים שגרתיים וטיפול מקל.\n\n**א. מותר להימנע מטיפול כימותרפיה, תרופות קבועות ואכילה לפי רצונו.** בחולה נוטה למות בעל כשרות חובה לכבד סירוב מפורש לכימותרפיה, לתרופות קבועות ולאכילה, תוך ניסיון שכנוע סביר לקבלת מזון, נוזלים, טיפולי רקע וטיפול מקל בלא כפייה.\n**ב. מותר להימנע מהחייאה והנשמה, לא ניתן להימנע מכימותרפיה ותרופות קבועות.** זכות הסירוב של חולה כשיר אינה מצומצמת להחייאה ולהנשמה בלבד, והיא חלה גם על כימותרפיה ועל תרופות קבועות.\n**ג. לא ניתן להימנע ממתן כלכלה, במידה ולא אוכל יש לחברו ל- TPN.** חובת מתן מזון ונוזלים כטיפול נלווה, גם באמצעים מלאכותיים, חלה בחולה שאינו בעל כשרות ואינו בשלב סופי, ולא בכפייה של הזנה תוך־ורידית על חולה כשיר.\n**ד. ניתן לכבד את רצונו להימנע מטיפולים רק אם מילא טופס הנחיות מקדימות.** הנחיות רפואיות מקדימות נועדו למצב עתידי שבו החולה יאבד את כשרותו, ואילו בחולה כשיר הבעת רצונו המפורשת בהווה מספיקה ומכריעה.\n\nמלכודת: האמירה שלא ניתן להימנע ממתן כלכלה ויש לחברו להזנה תוך־ורידית מפתה כי החוק מחייב מתן מזון ונוזלים, אך חובה זו חלה על חולה שאינו בעל כשרות ואינו בשלב סופי, ואילו חולה כשיר רשאי לסרב.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 5(א), 15(א)–(ב) ו־16(ב).",
     "ref": "חוק החולה הנוטה למות — סעיף 15",
     "images": [],
     "topic": 34,
@@ -237000,7 +237000,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**בחולה הנוטה למות שהוא בעל כשרות ואינו רוצה שחייו יוארכו, חובה לכבד את סירובו ולהימנע מטיפול רפואי — לרבות כימותרפיה, תרופות קבועות, אכילה ושתייה.** לצד זאת יש לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון, נוזלים, טיפולי רקע וטיפול מקל. חוק החולה הנוטה למות קובע מדרג ברור בין חולה בעל כשרות לבין חולה שאינו בעל כשרות ביחס לטיפול במחלה, לתרופות קבועות ולמזון ונוזלים. החובה להעניק מזון ונוזלים כ״טיפול נלווה״ חלה בחולה שאינו בעל כשרות ואינו בשלב סופי, ואינה מאפשרת כפיית הזנה מלאכותית על חולה כשיר.\n\nבן 88 עם סרטן גרורתי הוגדר כחולה הנוטה למות, מתמצא היטב וכשיר, ומסרב במפורש לכימותרפיה, לתרופות קבועות ולאכילה ולשתייה. מאחר שהוא בעל כשרות בהווה, סירובו המפורש לכל אלה תקף ומחייב.\n"
+        "text": "**יש לכבד את רצונו של חולה הנוטה למות, שהוא בעל כשרות ואינו רוצה שחייו יוארכו, ולהימנע מטיפול רפואי בו, לרבות כימותרפיה ותרופות קבועות, וכן מאכילה.** לצד זאת על המטפלים לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון, נוזלים, טיפולים שגרתיים וטיפול מקל.\n"
       },
       {
         "options": [
@@ -237023,7 +237023,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: השלכת חובת ההזנה המוטלת בחולה לא כשיר (שאינו בשלב סופי) על חולה כשיר, או דרישת הנחיות מקדימות מחולה כשיר.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 5(א), 15(א)–(ב) ו־16(ב)."
+        "text": "\nמלכודת: האמירה שלא ניתן להימנע ממתן כלכלה ויש לחברו להזנה תוך־ורידית מפתה כי החוק מחייב מתן מזון ונוזלים, אך חובה זו חלה על חולה שאינו בעל כשרות ואינו בשלב סופי, ואילו חולה כשיר רשאי לסרב.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 5(א), 15(א)–(ב) ו־16(ב)."
       }
     ],
     "sourceOptionOrder": true
@@ -241175,7 +241175,7 @@
       1
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**Escitalopram is an antidepressant, a psychoactive drug, and psychoactive drugs raise the risk of falls two- to threefold and of hip fracture twofold.** His aspirin, long-standing valsartan and mirabegron carry no such evidence.\n\n**A. ASPIRIN.** Low-dose aspirin is not a psychoactive drug, and the most comprehensive review found that anti-inflammatory drugs do not increase fall risk in an adjusted analysis.\n**B. ESCITALOPRAM (CIPRALEX).** Antidepressants are one of the three psychoactive classes, with benzodiazepines and antipsychotics, consistently linked with falls in both community and institutional studies.\n**C. VALSARTAN (VECTOR).** Angiotensin-system blockers have even been linked with protection against falls, and the rise in fall risk with antihypertensives is confined to the 24 hours after starting or changing a dose, whereas he has taken it for years.\n**D. MIRABEGRON (BETMIGA).** Mirabegron is a beta-3 agonist that inhibits bladder contraction, and its listed cautions are hypertension and tachycardia; it is not a psychoactive drug.\n\nTrap: Valsartan tempts because antihypertensives can cause dizziness, but angiotensin-system blockers have been linked with protection against falls, and the raised risk is confined to the 24 hours after a start or dose change.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712.",
+    "explanation": "**Escitalopram is an antidepressant, a psychoactive drug, and psychoactive drugs raise the risk of falls two- to threefold and of hip fracture twofold.** His aspirin, long-standing valsartan and mirabegron carry no such evidence.\n\n**A. ASPIRIN.** Low-dose aspirin is not a psychoactive drug, and the most comprehensive review found that anti-inflammatory drugs do not increase fall risk in an adjusted analysis.\n**B. ESCITALOPRAM (CIPRALEX).** Antidepressants are one of the three psychoactive classes, with benzodiazepines and antipsychotics, consistently linked with falls in both community and institutional studies.\n**C. VALSARTAN (VECTOR).** Angiotensin-system blockers have even been linked with protection against falls. Antihypertensives significantly raise the risk within 24 hours of starting or changing a dose, whereas he has taken valsartan for years.\n**D. MIRABEGRON (BETMIGA).** Mirabegron is a beta-3 agonist that inhibits bladder contraction, and its listed cautions are hypertension and tachycardia; it is not a psychoactive drug.\n\nTrap: Valsartan tempts because antihypertensives can cause dizziness, but angiotensin-system blockers have been linked with protection against falls, and the raised risk was shown within 24 hours of a start or dose change.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712.",
     "ref": "Hazzard 8e · p. 634-636",
     "images": [],
     "topic": 4,
@@ -241207,7 +241207,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". VALSARTAN (VECTOR).** Angiotensin-system blockers have even been linked with protection against falls, and the rise in fall risk with antihypertensives is confined to the 24 hours after starting or changing a dose, whereas he has taken it for years."
+          "body": ". VALSARTAN (VECTOR).** Angiotensin-system blockers have even been linked with protection against falls. Antihypertensives significantly raise the risk within 24 hours of starting or changing a dose, whereas he has taken valsartan for years."
         }
       ],
       [
@@ -241243,7 +241243,7 @@
         ]
       },
       {
-        "text": "\nTrap: Valsartan tempts because antihypertensives can cause dizziness, but angiotensin-system blockers have been linked with protection against falls, and the raised risk is confined to the 24 hours after a start or dose change.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712."
+        "text": "\nTrap: Valsartan tempts because antihypertensives can cause dizziness, but angiotensin-system blockers have been linked with protection against falls, and the raised risk was shown within 24 hours of a start or dose change.\n\nReference · Hazzard 8e, Ch. 43, pp. 634–636, and Ch. 47, p. 712."
       }
     ]
   },
@@ -244130,7 +244130,7 @@
       3
     ],
     "t": "2025-Jun-Subspec",
-    "explanation": "**High-energy, high-protein oral supplements enriched with arginine, zinc, antioxidants, and micronutrients have demonstrated pressure injury healing benefit when provided for more than 4 weeks.** In patients with pressure injuries and no coexisting micronutrient deficiency, routine single-nutrient vitamin or mineral therapy generally fails to accelerate wound closure.\n\n**A. ויטמין A.** No evidence supports supplemental vitamin A for pressure injury healing when no vitamin A deficiency is present. It is reserved for correcting suspected or documented deficiency.\n**B. ויטמין C.** Despite its physiologic role in collagen synthesis, supplemental vitamin C has no proven benefit for pressure injury healing in patients without vitamin C deficiency.\n**C. ברזל.** Iron does not improve pressure injury healing unless iron deficiency is present, and unnecessary iron supplementation adds gastrointestinal side effects without accelerating wound repair.\n**D. אבץ.** Zinc is specifically included alongside arginine and antioxidants in high-energy, high-protein oral supplements shown to benefit pressure injury healing when given for more than 4 weeks, though its clinical benefit is established within these combined formulas rather than as isolated monotherapy.\n\nTrap: Vitamin C is widely associated with collagen synthesis and wound repair, but in non-deficient pressure injury patients high-protein formulas—especially with zinc, arginine, and antioxidants—given beyond 4 weeks have demonstrated benefit.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46, p. 692.",
+    "explanation": "**Zinc helps pressure injuries heal as part of high-energy, high-protein supplements that also contain arginine, antioxidants and micronutrients, given for more than 4 weeks.** Without a specific deficiency, supplemental vitamins or iron have no evidence of benefit.\n\n**A. ויטמין A.** No evidence supports supplemental vitamin A for healing a pressure injury when no deficiency is present.\n**B. ויטמין C.** Supplemental vitamin C has no evidence of benefit for healing a pressure injury when no deficiency is present.\n**C. ברזל.** Supplemental iron has no evidence of benefit for healing a pressure injury when no iron deficiency is present.\n**D. אבץ.** High-energy, high-protein supplements that contain zinc, arginine and antioxidants help healing when given for more than 4 weeks. The benefit belongs to the combination.\n\nTrap: Vitamin C tempts because it is widely linked with wound repair, but without a deficiency it has no evidence of benefit, whereas zinc is part of the supplements that help.\n\nReference · Hazzard 8e, ch. 46, p. 692.",
     "ref": "Hazzard 8e · p. 692",
     "images": [],
     "topic": 10,
@@ -244148,34 +244148,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". ויטמין A.** No evidence supports supplemental vitamin A for pressure injury healing when no vitamin A deficiency is present. It is reserved for correcting suspected or documented deficiency."
+          "body": ". ויטמין A.** No evidence supports supplemental vitamin A for healing a pressure injury when no deficiency is present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". ויטמין C.** Despite its physiologic role in collagen synthesis, supplemental vitamin C has no proven benefit for pressure injury healing in patients without vitamin C deficiency."
+          "body": ". ויטמין C.** Supplemental vitamin C has no evidence of benefit for healing a pressure injury when no deficiency is present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". ברזל.** Iron does not improve pressure injury healing unless iron deficiency is present, and unnecessary iron supplementation adds gastrointestinal side effects without accelerating wound repair."
+          "body": ". ברזל.** Supplemental iron has no evidence of benefit for healing a pressure injury when no iron deficiency is present."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". אבץ.** Zinc is specifically included alongside arginine and antioxidants in high-energy, high-protein oral supplements shown to benefit pressure injury healing when given for more than 4 weeks, though its clinical benefit is established within these combined formulas rather than as isolated monotherapy."
+          "body": ". אבץ.** High-energy, high-protein supplements that contain zinc, arginine and antioxidants help healing when given for more than 4 weeks. The benefit belongs to the combination."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**High-energy, high-protein oral supplements enriched with arginine, zinc, antioxidants, and micronutrients have demonstrated pressure injury healing benefit when provided for more than 4 weeks.** In patients with pressure injuries and no coexisting micronutrient deficiency, routine single-nutrient vitamin or mineral therapy generally fails to accelerate wound closure.\n"
+        "text": "**Zinc helps pressure injuries heal as part of high-energy, high-protein supplements that also contain arginine, antioxidants and micronutrients, given for more than 4 weeks.** Without a specific deficiency, supplemental vitamins or iron have no evidence of benefit.\n"
       },
       {
         "options": [
@@ -244198,7 +244198,7 @@
         ]
       },
       {
-        "text": "\nTrap: Vitamin C is widely associated with collagen synthesis and wound repair, but in non-deficient pressure injury patients high-protein formulas—especially with zinc, arginine, and antioxidants—given beyond 4 weeks have demonstrated benefit.\n\nReference · Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 46, p. 692."
+        "text": "\nTrap: Vitamin C tempts because it is widely linked with wound repair, but without a deficiency it has no evidence of benefit, whereas zinc is part of the supplements that help.\n\nReference · Hazzard 8e, ch. 46, p. 692."
       }
     ],
     "sourceOptionOrder": true
