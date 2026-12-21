@@ -76,7 +76,7 @@ function restoreSummary(invalid,incoming){return invalid.length?' Unreadable sav
 // Keep a bounded receipt: one fingerprint per store or saved chapter section.
 function backupGroupFingerprints(storage){
   const groups={};
-  const put=(key,value)=>{groups[key]=HazzardChapterContent.textKey(JSON.stringify(sortedNotebookValue(value)))};
+  const put=(key,value)=>{groups[key]=HazzardTextKey(JSON.stringify(sortedNotebookValue(value)))};
   const position=place=>{
     const {at,sheetAt,sheetTimes,sheetOpen,sheetClosed,...saved}=place;
     return saved;

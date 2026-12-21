@@ -21,6 +21,21 @@
     sheet.id='guideSections';
     list.replaceWith(sheet);sheet.append(list);list.hidden=false;
     const steps=[...document.querySelectorAll('main > section[id^="step-"]')];
+    function showPictures(section){
+      for(const image of section.querySelectorAll('img[data-src]')){
+        image.src=image.dataset.src;
+        delete image.dataset.src;
+      }
+    }
+    if('IntersectionObserver'in window){
+      const observer=new IntersectionObserver(entries=>{
+        for(const entry of entries)if(entry.isIntersecting){
+          showPictures(entry.target);
+          observer.unobserve(entry.target);
+        }
+      },{rootMargin:'120px 0px'});
+      for(const step of steps)observer.observe(step.querySelector('figure'));
+    }else steps.forEach(showPictures);
     const activeStep=()=>scrollY+innerHeight>=document.documentElement.scrollHeight-1?
       steps.at(-1):steps.findLast(section=>section.getBoundingClientRect().top<=100)||steps[0];
     const button=document.getElementById('guideSectionsButton');
@@ -36,10 +51,17 @@
       const link=event.target.closest('a[href^="#"]');
       if(!link)return;
       sheet.close();
-      document.getElementById(link.hash.slice(1))?.focus({preventScroll:true});
+      const target=document.getElementById(link.hash.slice(1));
+      if(target){showPictures(target);target.focus({preventScroll:true});}
     });
     const saved=HazzardScreenResume.get('guide');
     const target=steps.find(section=>section.id===(location.hash?location.hash.slice(1):saved));
+    showPictures(target||steps[0]);
+    const picture=(target||steps[0])?.querySelector('.guide-'+root.dataset.theme);
+    if(picture){
+      picture.fetchPriority='high';
+      picture.loading='eager';
+    }
     if(target&&!location.hash)target.scrollIntoView({block:'start',behavior:'instant'});
     let frame=0,last=saved;
     function remember(){

@@ -372,12 +372,23 @@ window.HazzardLawCards = (() => {
     let requested=byId.get(selected);if(requested?.companionOf)requested=byId.get(requested.companionOf);
     const clinical=c=>isHarrisonCard(c)||!!c.articleItem||articleSet.has(c);
     const wrap=document.createElement('div');wrap.className='law-lessons';copy.dataset.lawSource=selected;
+    const companions=new Map();
+    for(const card of all)if(card.companionOf){
+      if(!companions.has(card.companionOf))companions.set(card.companionOf,[]);
+      companions.get(card.companionOf).push(card);
+    }
+    function appendLesson(card,clinical,visible=true){
+      const section=lesson(card,data.layout,clinical);
+      if(!visible)section.hidden=true;
+      for(const alias of companions.get(card.id)||[]){
+        const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);
+      }
+      wrap.append(section);
+    }
     if(cid==='laws'){
       for(const card of data.cards){
         if(!teaches(card)||clinical(card))continue;
-        const section=lesson(card,data.layout,false);
-        for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
-        wrap.append(section);
+        appendLesson(card,false);
       }
     }else{
       const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c)).sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
@@ -388,9 +399,7 @@ window.HazzardLawCards = (() => {
         const isH=isHarrisonCard(card);
         const show=focus?card.id===focus.id:!isH;
         if(!show&&!quotes.some(q=>containsQuote(card,q)))continue;
-        const section=lesson(card,data.layout,true);section.hidden=!show;
-        for(const alias of all.filter(c=>c.companionOf===card.id)){const spot=document.createElement('span');spot.id='law-card-'+alias.id;spot.dataset.readerMetadata='alias';section.prepend(spot);}
-        wrap.append(section);
+        appendLesson(card,true,show);
       }
       if(focus){
         copy.dataset.citationLesson='';

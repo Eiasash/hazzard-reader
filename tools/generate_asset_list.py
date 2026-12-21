@@ -55,11 +55,14 @@ if mcq_images_dir.exists():
         if image_path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.gif', '.webp'}:
             with Image.open(image_path) as image:
                 mcq_image_sizes[image_path.name] = list(image.size)
-dimensions_path = 'js/image-dimensions.js'
-(ROOT / dimensions_path).write_text(
-    'window.HazzardChapterImages=' + json.dumps(image_sizes, separators=(',', ':')) + ';\n'
-    'window.HazzardQuestionImages=' + json.dumps(mcq_image_sizes, separators=(',', ':')) + ';\n',
-    encoding='utf-8', newline='\n')
+dimensions_paths = {
+    'js/image-dimensions.js': ('HazzardChapterImages', image_sizes),
+    'js/question-images.js': ('HazzardQuestionImages', mcq_image_sizes),
+}
+for target, (variable, sizes) in dimensions_paths.items():
+    (ROOT / target).write_text(
+        'window.' + variable + '=' + json.dumps(sizes, separators=(',', ':')) + ';\n',
+        encoding='utf-8', newline='\n')
 print(f'Generated dimensions for {len(image_sizes)} chapter images and {len(mcq_image_sizes)} question images')
 manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
 references = json.loads((ROOT / 'data/mcq/exam-references.json').read_text(encoding='utf-8'))
@@ -72,7 +75,7 @@ manifest['examYieldOrder'] = exam_yield_order
 paths = {'js/reader-input.js', 'js/chapter-content.js', 'js/reader-debug.js', 'js/reader-whats-new.js', 'css/reader-tools.css', 'data/changelog.json', 'index.html', 'manifest.json', 'js/marked.min.js', 'js/reader-markdown.js', 'js/mcq.js', 'js/mistake-cards.js', 'js/question-search.js', 'js/mcq-review.js', 'js/exam-simulation.js', 'js/reader-storage.js', 'js/reader-status.js', 'css/mcq.css', 'data/mcq/topics.json', 'data/mcq/collections.json', 'data/mcq/id-aliases.json', 'data/mcq/exam-references.json', 'data/mcq/hazzard8e-toc.json', 'js/exam-evidence.js', 'js/law-cards.js', 'css/law-cards.css', 'data/law-cards.json', 'js/memory-aids.js', 'css/memory-aids.css', 'data/memory-aids.json', 'js/drug-index.js', 'css/drug-index.css'}
 paths.add('js/reader-debug-export.js')
 paths.add('data/book-table-rows.json')
-paths.add(dimensions_path)
+paths.update(dimensions_paths)
 if has_syllabus:
     paths.add(syllabus_path)
 from generate_law_layout import generate as generate_law_layout
@@ -157,7 +160,7 @@ from generate_startup_data import generate as generate_startup_data
 generate_startup_data(ROOT,paths)
 html = (ROOT / 'index.html').read_text(encoding='utf-8')
 paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
-paths.add('js/reader-app.js')
+paths.update({'js/reader-app.js','js/reader-reading.js'})
 paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', html, re.I))
 paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|svg|webp))"', html, re.I))
 # Check the generated bank in Chrome before publishing packs. Push and vet

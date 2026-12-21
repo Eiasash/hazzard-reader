@@ -651809,7 +651809,9 @@
         "text": "\nTrap: Check viral suppression before any transplant referral is tempting after last year's interruption, but his viral load is already undetectable.\n\nReference · Harrison 22e, Ch. 326, p. 2428."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Taken off 21.12.2026. The case already confirms viral suppression. The cited transplant comparison supplies no waiting period after a treatment interruption."
   },
   {
     "id": "mcq-48918fb37e825a936587166e",
@@ -663296,7 +663298,9 @@
       "locator": "Harrison 22e, Ch. 463, p. 3658",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
-    }
+    },
+    "retired": true,
+    "retiredReason": "Taken off 21.12.2026. Full remission makes both add-on drugs implausible. The source gives only one maintenance duration for this response."
   },
   {
     "id": "mcq-674fbb1a001c47fd27dfd0eb",
@@ -733967,7 +733971,9 @@
       {
         "text": "\nTrap: Stop the antibiotic now and remove the catheter follows the usual rule for prophylaxis, but her burning and frequency show an infection that was active before surgery.\n\nReference · Harrison 22e, Ch. 147, pp. 1147, 1148"
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Taken off 21.12.2026. The paired choices require two independent changes to justify stopping treatment and keeping a catheter placed for convenience."
   },
   {
     "id": "mcq-b29044a3f5c3afcb1b488260",

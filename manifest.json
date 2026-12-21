@@ -613,7 +613,8 @@
       "kind": "chapter",
       "description": "Primary-source Israeli law (dying-patient law, EPA, patient rights) and Brookdale 65+ yearbook data, Hebrew",
       "markUnits": "data/mark-units/law.json",
-      "textLayout": "data/chapter-layout/law.json"
+      "textLayout": "data/chapter-layout/law.json",
+      "preparedText": true
     },
     {
       "number": "laws",
@@ -623,7 +624,8 @@
       "description": "Israeli geriatric law, Ministry of Health procedures, National Insurance long-term care benefits, and Brookdale Statistical Abstract data.",
       "drillCount": 18,
       "markUnits": "data/mark-units/laws.json",
-      "textLayout": "data/chapter-layout/laws.json"
+      "textLayout": "data/chapter-layout/laws.json",
+      "preparedText": true
     },
     {
       "number": "articles",

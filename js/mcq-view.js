@@ -1470,7 +1470,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const compactBank=(bankMode||mockMode||lawChapter||articleChapter)&&window.HazzardHomeSummary;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){
-           [context]=await Promise.all([HazzardStudyHome.reviewContext(),(lawChapter||articleChapter)?loadAliases():null]);
+           const requested=params.get('q');
+           const linked=requested?[requested]:[];
+           if(mockMode&&paper?.ids)linked.push(...paper.ids);
+           [context]=await Promise.all([HazzardStudyHome.reviewContext(linked),(lawChapter||articleChapter)?loadAliases():null]);
            ({toc,topics,collections}=context);
            directoryMembers=HazzardPracticeDirectory.chapterMembership(context);
            const assigned=directoryMembers.get(chapter);

@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v949",
+      "date": "2026-12-21",
+      "changes": [
+        "Home and the question lists have less to download before you can start studying.",
+        "Full past papers opens the list of sittings before loading a paper’s questions. The Guide gives your current step priority.",
+        "Israel Law and Brookdale opens with the Hebrew text already laid out.",
+        "Three weak questions on urinary infection, kidney transplantation and panic disorder were taken out. Your previous answers are kept."
+      ]
+    },
+    {
       "version": "v948",
       "date": "2026-12-21",
       "changes": [

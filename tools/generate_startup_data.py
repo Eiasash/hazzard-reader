@@ -2,6 +2,7 @@
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+import base64
 import hashlib
 import json
 import re
@@ -251,7 +252,10 @@ def generate(out, paths):
         paths.add(name)
     drug_lookup = "data/drug-lookup.json"
     (out / drug_lookup).parent.mkdir(parents=True, exist_ok=True)
-    (out / drug_lookup).write_text(json.dumps(lookup, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
+    # Parallel columns put repeated classes and field values next to each
+    # other for transport. Keep all brand and Hebrew search terms available.
+    columns = {k: [row.get(k) for row in lookup] for k in dict.fromkeys(k for row in lookup for k in row)}
+    (out / drug_lookup).write_text(json.dumps(columns, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
     paths.add(drug_lookup)
     evidence = json.loads((src / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
     collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))
@@ -281,12 +285,19 @@ def generate(out, paths):
 
     _reading_files(src, catalog, collections, evidence, manifest, write)
     _search_parts(src, catalog, write)
+    # Never send old practice rows with a new set. A saved note, paper or
+    # direct link can still request the original metadata by its stable ID.
+    retired = [{key: q[key] for key in ("id", "kind", "chapter", "studyChapter", "topic", "topics",
+                                       "sourceIndex", "source", "law", "t", "c", "accepted", "retired",
+                                       "content_changed", "sourceChecked", "mockEligible") if key in q}
+               for q in catalog if q.get("retired")]
+    catalog = [q for q in catalog if not q.get("retired")]
     positions = {q["id"]: i for i, q in enumerate(catalog)}
     chapters = {}
     for i, q in enumerate(catalog):
         # A Harrison review keeps its numbered study set independent of its source chapter.
         study_chapter = q.get("studyChapter", q["chapter"])
-        if not q.get("retired") and study_chapter is not None:
+        if study_chapter is not None:
             chapters.setdefault(str(study_chapter), []).append(i)
     for chapter, record in evidence["study"].items():
         chapters[chapter] = list(dict.fromkeys(chapters.get(chapter, []) + [positions[k] for k in record["ids"] if k in positions]))
@@ -317,7 +328,7 @@ def generate(out, paths):
     # repeated JSON keys. A shared digest rejects mixed releases.
     score = {
         "questions": [[q["id"], q["kind"] == "past", q["accepted"],
-                       int(bool(q.get("retired"))) + 2 * int(bool(q.get("content_changed")))] for q in catalog],
+                       2 * int(bool(q.get("content_changed")))] for q in catalog],
         "t": [q["t"] for q in catalog],
         "c": [q["c"] for q in catalog],
         "sourceChecked": [({k: v for k, v in q["sourceChecked"].items() if k == "changedAt"}
@@ -329,10 +340,9 @@ def generate(out, paths):
     compact["sourceIndex"] = {i: q["sourceIndex"] for i, q in enumerate(catalog)
                               if not i or q["sourceIndex"] != catalog[i - 1]["sourceIndex"] + 1}
     # The initial Bank list is small. Full-text search and deeper pages may request the full catalogue.
-    served = [q for q in catalog if not q.get("retired")]
-    official = sorted((q for q in served if q["kind"] == "past"), key=lambda q: q.get("examNumber", 0))
+    official = sorted((q for q in catalog if q["kind"] == "past"), key=lambda q: q.get("examNumber", 0))
     official.sort(key=lambda q: q["t"], reverse=True)
-    practice = sorted((q for q in served if q["kind"] == "practice"), key=lambda q: q["sourceIndex"])
+    practice = sorted((q for q in catalog if q["kind"] == "practice"), key=lambda q: q["sourceIndex"])
     first = {q["id"]: q["q"] for q in official[:48] + practice[:48]}
     directory_file = "data/mcq/directory-start.json"
     (out / directory_file).parent.mkdir(parents=True, exist_ok=True)
@@ -376,7 +386,10 @@ def generate(out, paths):
     date_id = {date: i for i, date in enumerate(unique_dates)}
     score["changeDates"] = unique_dates
     score["changed"] = [date_id.get(dates.get(q["id"])) for q in catalog]
-    score["former"] = [[qid, date_id[date]] for qid, date in dates.items() if qid not in positions]
+    # Correction history for a former ID still matters if it aliases a live ID.
+    aliases = json.loads((src / "data/mcq/id-aliases.json").read_bytes())
+    score["former"] = [[qid, date_id[date]] for qid, date in dates.items()
+                       if qid not in positions and aliases.get(qid) in positions]
     # The ring and the sitting chooser only need official papers. Keep each record in
     # one file. Empty slots in the full sequence preserve the bank order.
     past = []
@@ -385,7 +398,27 @@ def generate(out, paths):
             past.append([question, score["t"][index], score["c"][index], catalog[index]["examNumber"]])
             score["questions"][index] = None
             score["t"][index] = score["c"][index] = None
-    pair = hashlib.sha256(json.dumps([past, score, compact], separators=(",", ":")).encode()).hexdigest()
+    # Encode the original bytes, never a shortened key. All past-grade
+    # comparisons still use the complete 24 hex digits or legacy timestamp.
+    def encode_hex(values):
+        return base64.b64encode(bytes.fromhex("".join(values))).decode("ascii")
+
+    for entry in score["questions"]:
+        if entry:
+            qid = entry[0]
+            if qid.startswith("mcq-") and len(qid) == 28:
+                entry[0] = 12
+            elif qid.startswith("pq-") and len(qid) == 19:
+                entry[0] = 8
+            else:
+                raise ValueError(f"Unsupported question ID: {qid}")
+    score["ids"] = encode_hex(q["id"].split("-", 1)[1] for q in catalog if q["kind"] == "practice")
+    tokens = compact["columns"].pop("wording")
+    compact["wordings"] = encode_hex(v for v in tokens if isinstance(v, str))
+    compact["legacy"] = {i: value for i, value in enumerate(tokens)
+                         if catalog[i]["kind"] == "practice" and not isinstance(value, str)}
+    pair = hashlib.sha256(json.dumps([past, score, compact, retired], separators=(",", ":")).encode()).hexdigest()
+    write("data/reader-archive.json", {"pair": pair, "rows": retired})
     for name, data in (("data/home-first.json", {"past": past}),
                        ("data/home-question-summary.json", score),
                        ("data/reader-question-index.json", compact)):

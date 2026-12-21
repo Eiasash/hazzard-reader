@@ -384,7 +384,7 @@ PAGE = '''<!doctype html>
 <title>Reader guide \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/noto-sans-hebrew-hebrew-400.woff2" as="font" type="font/woff2" crossorigin>
+<script src="js/standalone-display.js"></script>
 <link rel="stylesheet" href="css/reader-fonts.css">
 <style>
 *{box-sizing:border-box}
@@ -405,11 +405,9 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
 <link rel="stylesheet" href="css/reader-sections.css">
-<link rel="stylesheet" href="css/content-blocks.css">
 <link rel="stylesheet" href="css/reader-controls.css">
 <script defer src="js/reader-controls.js"></script>
 <script defer src="js/reading-companion.js"></script>
-<script src="js/standalone-display.js"></script>
 </head><body class="reader-standalone">
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>
@@ -459,7 +457,8 @@ def main():
                 name='guide/%02d%s.webp' % (number,'-dark' if theme=='dark' else '')
                 data,(w,h)=capture(page,name,height,targets)
                 pictures[name]=data
-                figures.setdefault(number,[]).append('<img class="guide-%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (theme,name,html.escape(title),w,h))
+                source = 'src' if number == 1 else 'data-src'
+                figures.setdefault(number,[]).append('<img class="guide-%s" %s="%s" alt="%s" width="%d" height="%d" style="aspect-ratio:%d/%d" loading="lazy" decoding="async">' % (theme,source,name,html.escape(title),w,h,w,h))
                 if theme=='dark':
                     sections[number]+='<figure>'+''.join(figures.pop(number))+'</figure>'
                 print('%s %6d bytes  %s' % (name,len(data),title),flush=True)

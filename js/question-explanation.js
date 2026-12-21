@@ -14,7 +14,11 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     parts.push([at,run.length,true]);
     return parts;
   }
-  function latinRuns(terminal=false){
+  // matchAll iterates a copy, so the same Unicode pattern can serve every
+  // text node of a question, its choices and its explanation.
+  let latinPattern;
+  function latinRuns(){
+    if(latinPattern)return latinPattern;
     const base = String.raw`\p{Script=Latin}\p{Script=Greek}µ0-9\u2080-\u2089\u00b2\u00b3\u00b9\u2070-\u2079`;
     const word = `[${base}][${base}\\p{M}]*`;
     // An English closing bracket can also connect to the next Latin atom.
@@ -36,7 +40,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const quoted = `(?<![${base}])[${quotes}]${body}[${quotes}](?![${base}])`;
     const bracketed = `\\([ \\t]*[${quotes}]?${body}[ \\t]*\\)`;
     const atom = `(?:${bracketed}|${quoted}|${minus}|${tail}|${token}%?)`;
-    return new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*${terminal?'[.,;:!?]?':''}`, 'gu');
+    return latinPattern=new RegExp(`${atom}(?:(?:[.,;:]?[ \\t]+(?:[<>=≤≥±×→←]+[ \\t]*)?|${connector}|${plus}|(?<=[\\p{Script=Latin}0-9+-])(?=\\()|(?<=\\))[;:]?(?=[\\p{Script=Latin}0-9]))${atom})*`, 'gu');
   }
   function rich(value, {stem = false, explanation = false} = {}) {
     const box = document.createElement('div');

@@ -27,11 +27,20 @@ window.HazzardDrugs = (() => {
     return pending=(early||fetch(path)).then(response => {
       if (!response.ok) throw Object.assign(Error('Drug index unavailable. Reconnect and retry.'),{network:true});
       return response.json().catch(error => { throw Error('The drug index could not be read. Reload the reader and try again.', {cause:error}); });
-    }).then(data => ({
-      entries:data.filter(entry=>entry.passages>0||entry.questions>0),
-      // An unlisted class can still contribute search names to its members.
-      classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
-    })).catch(error => { pending = null; throw error; });
+    }).then(columns=>{
+      const fields=Object.entries(columns);
+      if(!columns.id?.length||fields.some(([,values])=>values.length!==columns.id.length))throw Error('Incomplete medicine index');
+      const data=columns.id.map((_,i)=>{
+        const row={};
+        for(const [key,values] of fields)if(values[i]!=null)row[key]=values[i];
+        return row;
+      });
+      return {
+        entries:data.filter(entry=>entry.passages>0||entry.questions>0),
+        // An unlisted class can still contribute search names to its members.
+        classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
+      };
+    }).catch(error => { pending = null; throw error; });
   }
   async function loadEntry(entry){
     const file=entry.detailFile;

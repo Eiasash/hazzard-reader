@@ -60760,66 +60760,6 @@
       "firstSix": "Rasburicase is contraindicated in patients with",
       "sha256": "48df2b8f9983ad02c98a5a5a6b52e2c10d062400d6349687f7ee7df5aef7d5f9"
     },
-    "question/mcq-5c50acac3e5c272362a9bc0e/opening@ce57d498266d1183e471b0bed13ca607f065b2293051b296d68f471eece824d5": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "Once patients have achieved a satisfactory",
-      "sha256": "c3b84a1bce46f0ece9771b8eb0331613611f95ade17f8975dc1dc71ce2a921fd"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/0@64553f0442350cd58384db705d617ff702cfac02f061525a95972c5d8fbe0316": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "Antidepressants typi cally take 2-6 weeks",
-      "sha256": "86a683a417d8bf99ff565874240a0d94791283b7071e2699b4c63f05fc6adf58"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/0@a3f864a95754638dd6764b6015ffdab91efcbda10a3d4050c6685b62e7f1b540": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "For example 20 of patients who",
-      "sha256": "221c1e8ecba956e4acef3b9702c73ad9e9b163241d2b97bc36cb59afeddbc067"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/1@1a5a8e0ae1aeb7c5cdd5da3ee289af1948a01e7454c4da42e839c8e3eb7847c0": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "A recent Cochrane review found no",
-      "sha256": "1888234e095b4cef50b3bb8339c7a1821d735e29930c02dcfbbf5c1e38f6c6b5"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/1@6aa59bf8da2183f51ae4aeda855cd5803a7c1f0f7dc39a325f0a791cced262a9": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "Because of anticipatory anxiety and the",
-      "sha256": "6d0cc6d406cfa95279c79bf161651e88c7a48d94d96f2dab8f2e7f3ba13323c9"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/2@67d53816d207bc2bcbef4c04f72003476bd43970ef3ba906c05f8ed1fc92d389": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "3658 of others",
-      "sha256": "db12dc30fe2d76a3de9f9e7a2d61334c1e27eaa7395f733ea440d97ab2886ed9"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/2@a4ffd8c631c97f964d7d022833f6dd7980e2683c7a198583fcd3aa43ac2567fd": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "Once patients have achieved a satisfactory",
-      "sha256": "c3b84a1bce46f0ece9771b8eb0331613611f95ade17f8975dc1dc71ce2a921fd"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/3@8cd819f2af882018f4794acc8a35a7ddfa805f1280a3e566fcf8e4db135c1abd": {
-      "source": "Harrison 22e",
-      "locator": "p. 3659",
-      "firstSix": "TCAs and Tetracyclics 10-80 50-200 20-60",
-      "sha256": "625eb03e88acd39f72e2a7315939afb2221fc6fdf5176242cfa0d83311043177"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/option/3@f6120f388d38e8dc0560c5bb6b18837f61032bd05d027ecc8b23206933a07b0f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3658",
-      "firstSix": "In treatment resistant cases short-term augmentation",
-      "sha256": "3100e332929d7ab391ba048d3d5bade994cb5ff0999f731c055adeaeddba8782"
-    },
-    "question/mcq-5c50acac3e5c272362a9bc0e/trap@d5c0121cc2cfa8e3a877f289d4ee9d701ac6fddb011408eca14b8f8bea31bb31": {
-      "source": "Harrison 22e",
-      "locator": "p. 3659",
-      "firstSix": "TCAs and Tetracyclics 10-80 50-200 20-60",
-      "sha256": "625eb03e88acd39f72e2a7315939afb2221fc6fdf5176242cfa0d83311043177"
-    },
     "question/mcq-5c6d21f55e5f0300da954ca8/opening@7c14bfde80670b90420cfbba07e3b1a3fcde4a72b5ea0a21cdd39b1fa4e45c75": {
       "source": "Hazzard 8e",
       "locator": "p. 1674",
@@ -196681,66 +196621,6 @@
       "firstSix": "If initial Gram's stain shows gram-negative",
       "sha256": "99ce3d1ed6df3e2f198be890b569d2b43f04bd99ec52e5f10546b571627efa28"
     },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/opening@b7115d3ffa2cde6e6d08b2c79291a02c966e6e147700b5a3bc7e9c5f1269be07": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Kidney transplantations in HIV-infected patients without",
-      "sha256": "79ab231399ee98b7858ccf789cdbfb066930d8bd8b7851cb74c3a6212d130891"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/0@5995e3a1079d8440d8309c565a2bd037118f59a1f3fde3694ac263d4c6a5347b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Treatment with inhibitors of the renin-angiotensin",
-      "sha256": "f9cff1866f4af10b670045199149d71ea96a49b2f89c200060a920a2d6fbc0b9"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/0@e035ec1c49e4de60c130b9a3a766038b9020c311a244cee956e0c3eed8f2db0f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Treatment with inhibitors of the renin-angiotensin",
-      "sha256": "f9cff1866f4af10b670045199149d71ea96a49b2f89c200060a920a2d6fbc0b9"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/1@815212a33ff74016e23ce29ba9affb23c8d84593fbeb76eb9efec631eef15c05": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Kidney transplantations in HIV-infected patients without",
-      "sha256": "79ab231399ee98b7858ccf789cdbfb066930d8bd8b7851cb74c3a6212d130891"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/1@cda06b8fad79e898df8952177f1b5b343a9e0bb197d52f84110d31ffd2356b75": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Kidney transplantations in HIV-infected patients without",
-      "sha256": "79ab231399ee98b7858ccf789cdbfb066930d8bd8b7851cb74c3a6212d130891"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/2@31a6c005da968d317f23fff89ef924fd9daebf45220b24ef235ec43d3571f169": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Kidney transplantations in HIV-infected patients without",
-      "sha256": "79ab231399ee98b7858ccf789cdbfb066930d8bd8b7851cb74c3a6212d130891"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/2@dc0ba4c3331d843144933f123ca05b4746e7162f189efc2b18e45570cc6e3262": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Following the introduction of antiretroviral therapy",
-      "sha256": "146934cc7abbd75272d3252fae0dcc84bb21b13df93a4c925557a8be2820b751"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/3@8c69a5e23c3494405dfe513f85ca58db394c83b2c21806c024a8b5ceeac995b6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Following transplantation patient and graft survival",
-      "sha256": "ba1eea3a80066ff21a70ce56c7d9c2d34984e05c11ac86372970f881c8670e6d"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/option/3@d6fd22c208cfbd515da922442de620d7cbcad091d144c22d9c889684a45ae6ac": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Kidney transplantations in HIV-infected patients without",
-      "sha256": "79ab231399ee98b7858ccf789cdbfb066930d8bd8b7851cb74c3a6212d130891"
-    },
-    "question/mcq-e9186d5a2ee3912fceb4ef02/trap@0c77bf663e349ba99f43e5692f04b44a2f69c02e1be8a7373a67b07bc1800f5d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2428",
-      "firstSix": "Kidney transplantations in HIV-infected patients without",
-      "sha256": "79ab231399ee98b7858ccf789cdbfb066930d8bd8b7851cb74c3a6212d130891"
-    },
     "question/mcq-f66aaf2eca8cf506cc5f0163/opening@13599af755a6dc34e79ded15c9e64bc77401d582666f9fd74bbea80ae307b11b": {
       "source": "Hazzard 8e",
       "locator": "p. 906",
@@ -218112,66 +217992,6 @@
       "locator": "p. 372",
       "firstSix": "TABLE 58-5 Causes of Non-Anion Gap",
       "sha256": "179eed948e49218ee4a3ccb5fb786fb05dfc3ceaa7e081ceb0aa17230035d42e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/opening@46133ca18a3f33de32801993d06d82116b885180069c9f25c6c465f5cd146fa7": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/opening@e1da64a21e1d96640a8db9f956e992109ecb37653f84756345076f93df317ae3": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/0@19bf49b4fd132ac160bacd26c7f27e13f0303e62a7db82ef76ca58fd9bec731c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/0@ce56b8d7a76b6ae6b63b395c15f8d0f64ec17d53e2c7919b7a0f18370bc31428": {
-      "source": "Harrison 22e",
-      "locator": "p. 1147",
-      "firstSix": "Apart from pregnant patients most others",
-      "sha256": "a0b2656c4c66ffa3002ac2c26d89a4a3af1cee43530b14381743d7f2144c650f"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/1@a0f01e28c85e1cee2dea64d69b84d1fc8925ee65af3a3ee2e4b37a82ecf4a008": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/2@2b7d60522e9611bd46a437fa3e9373ea1630d4deb8366b00cec60abeb191d1b0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/2@e87ecbd7919c3fec1bb98f4e4bd34c3d0094a90d37f27cffcd8a6416dc31bdfb": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/3@3996695c290eb2b05845e2223b9921209f9548bb5ab9d7040e905e55c57832b2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/option/3@890dc4f3fea6bc962637c9d5688108c282d264f0c03ccd1910477a06a8439f50": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
-    },
-    "question/mcq-2fcf2c4d619970f1b4bad173/trap@c5f9516830d6cde740f5eed556fe20714b8bda33d921d35cc3010a3ad1c0a48c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1148",
-      "firstSix": "TABLE 147-1 Evidence-Based Bundled Measures to",
-      "sha256": "341b94878d32086992c321d9a63adade32e20c0fae9f630f8e48e29ee6828f0e"
     },
     "question/mcq-43b7fdc01482991f860afcd1/opening@0d2473a5e0c843c2389719ca90d7b152e4320e45cfbf94620daa3e748b7c1e2a": {
       "source": "Harrison 22e",
@@ -285651,8 +285471,8 @@
       "change": "1d2c4b763ea64dc53a6a3167fcb2178751b584ae46b710ec8081cc284c334d17"
     },
     "question/mcq-e9186d5a2ee3912fceb4ef02": {
-      "issue": "gapsB-r14",
-      "change": "eec67a851d66674b26ace436ebf994a77b04c82e42efe4907910f443eb51e050"
+      "issue": "fixleft/dead-distractor/mcq-e9186d5a2ee3912fceb4ef02",
+      "change": "c999c69a8491a58774d8e0149ea4b68fc605183812934506f176a062114f839b"
     },
     "question/mcq-fe426e27621b4a8d41f58ea5": {
       "issue": "gapsB-r14",
@@ -288173,6 +287993,14 @@
     "flashcard/ch74-study-recall-3": {
       "issue": "agystudy/prasugrel-safety",
       "change": "bc8e8013cc9e8951ba64d302c2079fbc9eec392e7c35f8e33a3eec232e918326"
+    },
+    "question/mcq-2fcf2c4d619970f1b4bad173": {
+      "issue": "fixleft/dead-distractor/mcq-2fcf2c4d619970f1b4bad173",
+      "change": "c3eb8d273e5eaf1e937838ddb08851df23dbe768b826c12a99f09c16c1aad576"
+    },
+    "question/mcq-5c50acac3e5c272362a9bc0e": {
+      "issue": "fixleft/dead-distractor/mcq-5c50acac3e5c272362a9bc0e",
+      "change": "822cb6d3b35ff9d70396cbcd64e9deaf63e92a628dbcb5c08184469bd86bd161"
     }
   }
 }

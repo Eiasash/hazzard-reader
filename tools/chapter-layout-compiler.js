@@ -50,7 +50,7 @@ window.compileChapterLayout=function(root,chapter){
     for(const [start,end,edge] of changes){
       html+=escape(node.data.slice(offset,start))+'<span data-bidi-edge="'+edge+'">'+escape(node.data.slice(start,end))+'</span>';offset=end;
     }
-    html+=escape(node.data.slice(offset));runs.push([path(node),HazzardChapterContent.textKey(node.data),html]);
+    html+=escape(node.data.slice(offset));runs.push([path(node),HazzardTextKey(node.data),html]);
   }
   return {dir,runs};
 };

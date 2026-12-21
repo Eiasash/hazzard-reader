@@ -47,6 +47,21 @@ window.HazzardStudyHome = (() => {
     if(!response.ok)throw Error('Question summary unavailable');
     return response.json();
   }
+  // Decoding is local and lossless. Reject a short column before exposing a
+  // partial catalogue or comparing a saved grade to the wrong question.
+  function hexColumn(encoded){
+    const bytes=atob(encoded),hex=Array.from({length:256},(_,v)=>v.toString(16).padStart(2,'0'));
+    let at=0;
+    return {
+      read(length){
+        if(at+length>bytes.length)throw Error('Incomplete question index');
+        let value='';
+        for(let i=0;i<length;i++)value+=hex[bytes.charCodeAt(at++)];
+        return value;
+      },
+      finish(){if(at!==bytes.length)throw Error('Question index out of step');}
+    };
+  }
   function scoreRow([id,past,accepted,flags],t,c,examNumber){
     return {id,kind:past?'past':'practice',accepted,retired:!!(flags&1),content_changed:!!(flags&2),t,c,examNumber};
   }
@@ -59,14 +74,21 @@ window.HazzardStudyHome = (() => {
     return scoreLoad ||= Promise.all([firstScore(),json(window.HazzardHomeSummary)]).then(([first,data])=>{
       if(first.pair!==data.pair){firstLoad=null;throw Error('The score files do not match. Reload the reader.');}
       const changes=[];
+      const ids=hexColumn(data.ids);
       let past=0;
       const catalog=data.questions.map((entry,i)=>{
+        if(entry){
+          const length=entry[0];
+          if(length!==8&&length!==12)throw Error('Question ID length mismatch');
+          entry[0]=(length===8?'pq-':'mcq-')+ids.read(length);
+        }
         const row=entry?scoreRow(entry,data.t[i],data.c[i]):first.catalog[past++];
         if(data.sourceChecked[i])row.sourceChecked=data.sourceChecked[i];
         if(data.changed[i]!=null)changes.push({id:row.id,changedAt:data.changeDates[data.changed[i]]});
         return row;
       });
-      HazzardMCQ.noteRetired(catalog.filter(q=>q.retired).map(q=>q.id));
+      ids.finish();
+      if(past!==first.catalog.length)throw Error('Incomplete question list');
       for(const [id,date] of data.former)changes.push({id,changedAt:data.changeDates[date]});
       return {catalog,changes:[...changes,...HazzardChanged.legacy()],pair:data.pair};
     }).catch(error=>{scoreLoad=null;throw error;});
@@ -74,13 +96,15 @@ window.HazzardStudyHome = (() => {
   function summary(){
     return studyLoad ||= Promise.all([score(),json('data/reader-question-index.json')]).then(([home,data])=>{
       if(home.pair!==data.pair){firstLoad=scoreLoad=null;throw Error('The question indexes do not match. Reload the reader.');}
-      const {changes,catalog}=home,cols=data.columns;
+      const {changes,catalog}=home,cols=data.columns,wordings=hexColumn(data.wordings);
       let sourceIndex;
       for(const [i,item] of catalog.entries()){
         sourceIndex=data.sourceIndex[i]??sourceIndex+1;
         Object.assign(item,{topic:cols.topic[i],chapter:cols.chapter[i],sourceIndex,law:cols.law[i]});
-        for(const key of ['topics','source','mockEligible','studyChapter','wording'])if(cols[key][i]!=null)item[key]=cols[key][i];
+        for(const key of ['topics','source','mockEligible','studyChapter'])if(cols[key][i]!=null)item[key]=cols[key][i];
+        if(item.kind==='practice')item.wording=Object.hasOwn(data.legacy,i)?data.legacy[i]:wordings.read(12);
       }
+      wordings.finish();
       const ids=indexes=>indexes.map(i=>catalog[i].id);
       const currentChapters=Object.fromEntries(Object.entries(data.chapters).map(([key,indexes])=>[key,ids(indexes)]));
       const questions=Object.fromEntries(Object.entries(data.sittings).map(([i,sitting])=>[catalog[i].id,{sitting,number:catalog[i].examNumber}]));
@@ -91,8 +115,23 @@ window.HazzardStudyHome = (() => {
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},currentChapters,study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
       studyReady=true;
-      return {catalog,review,changes,evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
+      return {pair:data.pair,catalog,review,changes,evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
     }).catch(error=>{studyLoad=null;throw error;});
+  }
+  // The normal directory contains only active questions. Look up older
+  // metadata only when a requested link or stored record is absent there.
+  let archived;
+  async function reviewContext(ids=[]){
+    const home=await summary();
+    if(!ids.length)return home.review;
+    const active=new Set(home.catalog.map(q=>q.id));
+    if(ids.every(id=>active.has(HazzardMCQ.currentId(id))))return home.review;
+    const rows=await (archived ||= json('data/reader-archive.json').then(data=>{
+      if(data.pair!==home.pair)throw Error('The question indexes do not match. Reload the reader.');
+      HazzardMCQ.noteRetired(data.rows.map(q=>q.id));
+      return data.rows;
+    }).catch(error=>{archived=null;throw error;}));
+    return {...home.review,catalog:home.catalog.concat(rows).sort((a,b)=>a.sourceIndex-b.sourceIndex)};
   }
   function catalog(){return window.HazzardHomeSummary?summary().then(x=>x.catalog):HazzardQuestionData.catalog();}
   // A sitting fills its rows from that paper on demand. Keep the score
@@ -161,5 +200,5 @@ window.HazzardStudyHome = (() => {
     }
   }
 
-  return {refresh, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext:()=>summary().then(x=>x.review)};
+  return {refresh, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext};
 })();
