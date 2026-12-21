@@ -14131,12 +14131,6 @@
       "sha256": "fc4593f17793e7f1e7e87031fa62f7c51c1a600648046477863ca237f34f2e4d",
       "source": "Hazzard 8e"
     },
-    "question/mcq-0cd20cd280f46d0acf25449c/option/3@3bbd6d13d4b9c942f4c53ddf5b52d54bb63f8d359281cea0c1290181499f74f2": {
-      "firstSix": "Stroke Prevention The risk of stroke",
-      "locator": "p. 1202",
-      "sha256": "9b146b82e5fbd714df412ee1589a7c7b0619870a403eacd93ac8189178076779",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-0cd20cd280f46d0acf25449c/option/3@ded60394a5fdacbbcb1ba8064d86e07e37d6c780b42cf16b0ed8100a8ad46609": {
       "firstSix": "Stroke Prevention The risk of stroke",
       "locator": "p. 1202",
@@ -42564,12 +42558,6 @@
       "locator": "p. 329",
       "firstSix": "These agents act as vasoconstrictors PMN",
       "sha256": "8359566320658a9c7cc2c768535f2c887253c5b0b7c3e1572d86ba627dff830b"
-    },
-    "question/mcq-3f128545fc43247949026d44/trap@645d0385bca433602811cb3c0e6abdf8144af0a9298abef4750634dafaac7e29": {
-      "source": "Harrison 22e",
-      "locator": "p. 329",
-      "firstSix": "midodrine an a adrenergic agonist or",
-      "sha256": "0df6a075a6cada55ab67e70d9d2a83fdf7344eca8bf5d536151b9e901912d55c"
     },
     "question/mcq-3f2f86686c8f635a29558150/opening@1f9baf5556e955159aabf8b5c5ae74dd9c28c792438346d5aa47c0e601a20628": {
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
@@ -73470,12 +73458,6 @@
       "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
     },
     "question/mcq-73208d3bcb5312abed0b44aa/option/3@ca89865f12bd5687c09e9815c6d637d8a673de7783ad51bd3e138f52619c306e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
-      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
-    },
-    "question/mcq-73208d3bcb5312abed0b44aa/trap@0292fc3866eb2f4ce15c20e638d97775eb570a3666e67563c020f10e7477fc06": {
       "source": "Hazzard 8e",
       "locator": "p. 1553",
       "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
@@ -127351,12 +127333,6 @@
       "sha256": "ef97ce19d71fd6d4833d4b65d7dea69f69e6a6e2d78533af5877bfb89d3124c8",
       "source": "Hazzard 8e"
     },
-    "question/mcq-d197b64bdd5cccc4cb77d9b4/option/3@fbe29c79726181399f6411e338a0e5eeaf78b2d8d067999ce09a043c68d1f319": {
-      "firstSix": "In the 620 patients randomized a",
-      "locator": "p. 1388",
-      "sha256": "dbf400430fabb53c15dcfa90deeb7c0ec6c15196ad328205de3d59e99da055a7",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-d1c29a7cf1e31ff42231018e/opening@a994f05919f9eb07bb761b1ac71e248d14266a07d47ffe2f4eb452c666e01c3d": {
       "source": "Hazzard 8e",
       "locator": "p. 825",
@@ -135090,12 +135066,6 @@
       "firstSix": "and 1 IADL impairment 3 or",
       "locator": "p. 1571",
       "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-dfd19ed053a8fd2e83f6dd49/option/3@57c8a4a7bcd1ffd1ad216dbe40907437d31c7dbe58287a009638b2c133cc00c5": {
-      "firstSix": "Note also that the lower HbA1C",
-      "locator": "p. 1571",
-      "sha256": "ada20bf29c1631792eaaf032aac7ecb72362168812f80bcbc53d95d9111f9fdc",
       "source": "Hazzard 8e"
     },
     "question/mcq-dfd19ed053a8fd2e83f6dd49/trap@04153c7de7e31006e704a9ca54d4611041330e5b23fd95abd40c639676a1f630": {
@@ -261395,6 +261365,102 @@
       "locator": "p. 215",
       "firstSix": "Whereas younger populations sometimes suffer near-falls",
       "sha256": "c8d1b40e7688305c95eabbd4ca766cd9cec6f9cb3b4effabad0b3bdc8a136637"
+    },
+    "question/mcq-88049e9258702f86458e6b46/trap@8f2e8b4101a1848767f072adfc2698a758aefaa6d0a9cfdfcdfde3921a046273": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Similar to residents without a catheter",
+      "sha256": "62ce6779b48ed21c68230fe50f76de4e5e39b279fab2a12a92b334072e338d7b"
+    },
+    "question/mcq-169ad641559c80a2d32e67e4/trap@0652188677284070f02e7ec549e78787f39398ae8c0df0f75ad298500ae9dd8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "In the immediate postsplenectomy period leu",
+      "sha256": "2533eebbc45c5cfccc6c62259979378927c34d76963eb169e11910bd8adc1bf9"
+    },
+    "question/mcq-4c5e3d0b0dc72c3a12baa7a7/trap@3e2c48cd7edb63060951b847b9af42b3338365166a84fdccc94f3a8fd815f142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial physiologic changes that predispose to",
+      "sha256": "eb29d2c9cc5159afaab8dca4ab7750fd6ae0b094c4fe162e4250656e345ec697"
+    },
+    "question/mcq-6b6488b782c2b2fe03cb2ac8/trap@99f7fc2a040acf91a0e7e1364434b3051f78c414150f4d995217673416e578e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 881",
+      "firstSix": "Associated neurotransmitter abnormalities involve elevated brain",
+      "sha256": "df3307bf5948f9ff9c13490867e1f12dc6672fbf29b01cb603681c8938b2455d"
+    },
+    "question/mcq-73208d3bcb5312abed0b44aa/trap@fe8c62753d3d2cf5ac29d5fe09f759ae99796b264eb8d4090569b4bc12a60f0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
+    },
+    "question/mcq-d197b64bdd5cccc4cb77d9b4/opening@a68e8ee3da818a346fd4c61d4061b69a2dc33dbe257f4bceaa1881ba4608cebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "question/mcq-2ef61450ff3feeb769b59483/opening@b095cc1ba53cb674c55e0fcbd6b9da4fae26b0da081c29c03fa2d57559fde930": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Early signs of depression in patients",
+      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
+    },
+    "question/mcq-d197b64bdd5cccc4cb77d9b4/option/3@4517458368f5b57106a7e8e5e650fb935e9eac036e9d150bcd416195ab9d4cbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "Findings revealed that the intervention arm",
+      "sha256": "91c0873887b2d395a0c3edb63f2e75f696aa7cd72b3bbb1a2cd55354c572f2b1"
+    },
+    "question/mcq-1c4533a4cd0e8662d06d60b3/trap@43b206ca29a2bcf47cdd9e11572010be945b7fed67288ee42ce91801947a3cd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
+    "question/mcq-88049e9258702f86458e6b46/opening@bfff9236832e0d5031eb8b994e947b072810012efc6e4ec6cd8cb9ddd5ac5717": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for and treatment of ASB",
+      "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/trap@0ada2915a6763eae9e01cb2fa7c0ae20fe23b0a5f4e4ec37e7fe33ba23637237": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-dfd19ed053a8fd2e83f6dd49/option/3@f22c45279792e8c1c95d35cb693f820541f657822b062528176906b5b2d5c3c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-2ef61450ff3feeb769b59483/trap@edf4ed978e8b21aa6314e826431ead335302e6ad2ade96323d9cc1d6501c9aab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Early signs of depression in patients",
+      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
+    },
+    "question/mcq-3f128545fc43247949026d44/trap@f5a74242ca50d38b2810b414378963ea0fc9dcffd589cd99f5d28f4b1f24f458": {
+      "source": "Harrison 22e",
+      "locator": "p. 329",
+      "firstSix": "The most common pathogens to prevent",
+      "sha256": "66b21caf01b5ea0919e21403da33bfd163142b2120b6c3fc671f39ec191f37d9"
+    },
+    "question/mcq-0cd20cd280f46d0acf25449c/option/3@ed928232ff90fa8c076e6805b3d0002a7c705771cb74b468e0a67171663ea061": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Stroke Prevention The risk of stroke",
+      "sha256": "9b146b82e5fbd714df412ee1589a7c7b0619870a403eacd93ac8189178076779"
+    },
+    "question/mcq-169ad641559c80a2d32e67e4/trap@bd6d18b6ca2532aaa6973e8de80a194de5bbec62a7ecbd7e8bbf7d4afbc5feb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "The chronic manifestations of splenectomy are",
+      "sha256": "432614c88d3d7b2e67cb7b42f62c13086bf3460ddcb222d8c6444a6e670c1294"
     }
   },
   "corrections": {
@@ -261787,8 +261853,8 @@
       "issue": "explain-x5#57"
     },
     "question/mcq-ff19c1f7f610de55dfb31dfc": {
-      "change": "11bb18382d7156fe714727334e01f8883d77fea2e5268cb107e4b1d08c43700e",
-      "issue": "explain-x5#13/explain-x5#14/explain-x5#15"
+      "issue": "officialexpl/mcq-ff19c1f7f610de55dfb31dfc",
+      "change": "979be283cdcc22ea8f72cd25582a405751efbdee4dff01add98cb0b7cb942852"
     },
     "question/mcq-0437c345ef32ff27314bb684": {
       "issue": "approved-surplus-mcq-0437c345ef32ff27314bb684",
@@ -264655,8 +264721,8 @@
       "issue": "depth-w3#7"
     },
     "question/mcq-88049e9258702f86458e6b46": {
-      "change": "5ef4891d0146a16a6ed6dc59fefc78693e4098cddd2910ec5b7698dbc380e330",
-      "issue": "depth-w10#1"
+      "issue": "officialexpl/mcq-88049e9258702f86458e6b46",
+      "change": "5bfad541ac6b42da5536bf95518ae7d87641aa07d23c244cb16fcdaf018279ec"
     },
     "question/mcq-8c2e249d7c54762ff2a08ac6": {
       "change": "5b18d14c9702e1128592996531b2057a0d624536c7b22b6fb1351dff962df780",
@@ -267203,8 +267269,8 @@
       "change": "c265083b0d20e691751ef63712bb2f4ed29916dee339ac0b46dc3f2750d00017"
     },
     "question/mcq-3f128545fc43247949026d44": {
-      "issue": "depth-d2#16",
-      "change": "564d195f424b11d9440efd2f89167bddb5d063ec77bfb016b731f44e375f7490"
+      "issue": "officialexpl/mcq-3f128545fc43247949026d44",
+      "change": "cefb4ed77d68dc8446c205a982e9083e5892c3b6e9fad350fe6caceb72eeca65"
     },
     "question/mcq-47d08ffa501e75a45ba8faa6": {
       "issue": "weakfix-batch02-mcq-47d08ffa501e75a45ba8faa6",
@@ -267595,8 +267661,8 @@
       "change": "c615157d59ebcb878fb0d5b049e873f1375ca767fca318a0b2c990d8d1bbd776"
     },
     "question/mcq-73208d3bcb5312abed0b44aa": {
-      "issue": "depth-d7#11",
-      "change": "aae0ae445bcdc70e364f5db799108af9fea6daa7d4a26b6c567e9c0be4a4a806"
+      "issue": "officialexpl/mcq-73208d3bcb5312abed0b44aa",
+      "change": "a06c24221b4e4b6a4b0a1659dbe21088a3935371660a138966fc5f692925c37a"
     },
     "question/mcq-df7971704247f167ddb8fe7d": {
       "issue": "B8-mcq-df7971704247f167ddb8fe7d",
@@ -268335,8 +268401,8 @@
       "issue": "depth-w4#4"
     },
     "question/mcq-1c4533a4cd0e8662d06d60b3": {
-      "change": "ed447faef8099ce18ebf9e492acda147953b8acc07f01aa15f9dc18e8132c79f",
-      "issue": "depth-w4#9"
+      "issue": "officialexpl/mcq-1c4533a4cd0e8662d06d60b3",
+      "change": "318a365aa368124e4d349cd552b0295a0beb91cb8cdf7594bda73d6a806857aa"
     },
     "question/mcq-1dd68d81b4d7c7efcc436110": {
       "issue": "parked-unchecked-16.12.2026",
@@ -268663,8 +268729,8 @@
       "issue": "depth-w6#1"
     },
     "question/mcq-0cd20cd280f46d0acf25449c": {
-      "change": "9db2866028384bf25f52beec0fbcccfba59932d8ec2184b633b5eb751565b92e",
-      "issue": "depth-w6#14"
+      "issue": "officialexpl/mcq-0cd20cd280f46d0acf25449c",
+      "change": "b718ea8b4306396939ca4cbc8ffb0eadabf30ecc3fa5635abb400d6fdc65ea29"
     },
     "question/mcq-12df540a119a5b87ab4e690d": {
       "issue": "cover-13/clinical-decision-mcq-12df540a119a5b87ab4e690d",
@@ -270247,8 +270313,8 @@
       "issue": "depth-w15#4"
     },
     "question/mcq-dfd19ed053a8fd2e83f6dd49": {
-      "change": "729e5b6fdcce8c8470b17321f45ed53a7f2e6bfe02ce2892d0efe1b2eed5ad12",
-      "issue": "depth-w15#19"
+      "issue": "officialexpl/mcq-dfd19ed053a8fd2e83f6dd49",
+      "change": "bb73cf3344085dfa6cab00a2bb56d32a7e8e64aba2d134c3ca7f31bf21b3e1e9"
     },
     "question/mcq-eccca84830066af8dba63fda": {
       "change": "43b514cbabac10a0dc877408370f7afbe6781462cfdb2e1bfcc764d973caac61",
@@ -270547,8 +270613,8 @@
       "change": "bbe68c467ecd950ff1dc7eefe2b86f4e72c6b2805d798be4b442c39769fe7e60"
     },
     "question/mcq-d197b64bdd5cccc4cb77d9b4": {
-      "change": "0e6bad8ebf4a83d85b9ee2daa5259b20d093c5f97434c4003b01212c0b1d1360",
-      "issue": "depth-w17#16"
+      "issue": "officialexpl/mcq-d197b64bdd5cccc4cb77d9b4",
+      "change": "74dbecc29dffee2c32cd6553d8fe5c97d8dd61d2f6600cae6a88b832ebdce51a"
     },
     "question/mcq-d33e4de1fa7e53a02bcdebd4": {
       "issue": "coordinator-28/treatment-intensity-in-acute-leukemia",
@@ -270847,8 +270913,8 @@
       "issue": "depth-w20#17"
     },
     "question/mcq-169ad641559c80a2d32e67e4": {
-      "change": "fee7d621d6d4ef97d7f761abd003b047006a928b02e96d47cd14c716267cf351",
-      "issue": "depth-w20#22"
+      "issue": "officialexpl/mcq-169ad641559c80a2d32e67e4",
+      "change": "3c8bf51711245596edd60b8047c0bb23df26f2050fa6120ea286a884d0e2e57a"
     },
     "question/mcq-229f23d07885f884509c55bc": {
       "change": "3934b3f3c92a6a6b76d034c57317a47dabb85a906a787342e6cbb914b67b9aaa",
@@ -270863,8 +270929,8 @@
       "issue": "depth-w20#19"
     },
     "question/mcq-2ef61450ff3feeb769b59483": {
-      "change": "99f94e6c65b5c2f77cc72b87d9d378178023df91b26fc78280316e1b75f469a8",
-      "issue": "depth-w20#8"
+      "issue": "officialexpl/mcq-2ef61450ff3feeb769b59483",
+      "change": "1b8f94abf9c2a7e6186342511747f0efe4e7e7464fb088e2a0ebf815d88f80e6"
     },
     "question/mcq-39daaaaa01ff78a8a4d73bcf": {
       "change": "ae1ea64004f619e731f2e0ca47c352baa58efcee7ed86317250d3a8ce40519ff",
@@ -289249,6 +289315,14 @@
     "question/mcq-5c50acac3e5c272362a9bc0e": {
       "issue": "fixleft/dead-distractor/mcq-5c50acac3e5c272362a9bc0e",
       "change": "822cb6d3b35ff9d70396cbcd64e9deaf63e92a628dbcb5c08184469bd86bd161"
+    },
+    "question/mcq-6b6488b782c2b2fe03cb2ac8": {
+      "issue": "officialexpl/mcq-6b6488b782c2b2fe03cb2ac8",
+      "change": "0da3eb51b476166c5dc58c2555c041af7847365539123c3f7b466c0ba62b8274"
+    },
+    "question/mcq-4c5e3d0b0dc72c3a12baa7a7": {
+      "issue": "officialexpl/mcq-4c5e3d0b0dc72c3a12baa7a7",
+      "change": "333dd9a580d19cc8cb67f316b2fada561fc0fcfb9019f2aa6042b699e16d1ad8"
     }
   }
 }
