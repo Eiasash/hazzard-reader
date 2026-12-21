@@ -261264,29 +261264,29 @@
       "firstSix": "In this analysis we found that",
       "sha256": "a5b5099a668c4ae0dc25fb29671a21245f4eabb1e28626377bb77dd9280857d4"
     },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@4c21fac6a47fed85cec0b3d5822baa48d682c25aa09044182db17a3c9f52bffe": {
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@26ab85667a7fa62a579f1b6cab38dec0f308d759c77f935d9aa8a81539ce3c7a": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "For those with a life expectancy",
+      "sha256": "557238556f0218f9872409b5ad742308311ffa0859a35057657c0fa97970ce75"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@6607bb4529ad64fa11ee52b153629f9f6947a4c9e7c49b8abbe384601491e16d": {
+      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
+      "locator": "section: Conclusions",
+      "firstSix": "For those with a life expectancy",
+      "sha256": "557238556f0218f9872409b5ad742308311ffa0859a35057657c0fa97970ce75"
+    },
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@4c21fac6a47fed85cec0b3d5822baa48d682c25aa09044182db17a3c9f52bffe": {
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
       "locator": "section: Conclusions",
       "firstSix": "These findings suggests that intensive SBP",
       "sha256": "17cc8f1bc6dce2fd5db0df9727dc25448b8251fdf1dba59480c748945e18509d"
     },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/1@c7f5d2383049209f879c4efc62a87c0056f58c49d139ee4594bba7377539b84e": {
+    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@c7f5d2383049209f879c4efc62a87c0056f58c49d139ee4594bba7377539b84e": {
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
       "locator": "section: Introduction",
       "firstSix": "Thus clinicians need to individually weigh",
       "sha256": "dfb37f37b72f1f3239efaa0fe1725cb81ab244d18294f47240dfcfafaa0fd181"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@26ab85667a7fa62a579f1b6cab38dec0f308d759c77f935d9aa8a81539ce3c7a": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Conclusions",
-      "firstSix": "For those with a life expectancy",
-      "sha256": "557238556f0218f9872409b5ad742308311ffa0859a35057657c0fa97970ce75"
-    },
-    "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/2@6607bb4529ad64fa11ee52b153629f9f6947a4c9e7c49b8abbe384601491e16d": {
-      "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
-      "locator": "section: Conclusions",
-      "firstSix": "For those with a life expectancy",
-      "sha256": "557238556f0218f9872409b5ad742308311ffa0859a35057657c0fa97970ce75"
     },
     "question/mcq-7cb5b9fb4ac9f4d4b43ce555/option/3@7de89cb595d8cfd0f8f22a56798698cdb5b852f9595ee0d06ce64573b436c91d": {
       "source": "exam-cited/Hypertension - Time to benefit of intensive BP 2022 (corrected).xml",
@@ -261944,7 +261944,7 @@
     },
     "question/mcq-2a9e9dc698a61ad525fdace2": {
       "issue": "oldest300/stem-echo/mcq-2a9e9dc698a61ad525fdace2",
-      "change": "1880a5ad3755962aa6950d0989c644a9d30507384c96ee7abaa9a8cb02bce3ba"
+      "change": "21894bb383eb96f83f369cf0564073aea4b63d7d7b4984f79798123c47b9a3b4"
     },
     "question/mcq-2bed597c32fe379c447c85c9": {
       "issue": "cover-12/clinical-decision-mcq-2bed597c32fe379c447c85c9",
@@ -262204,7 +262204,7 @@
     },
     "question/mcq-83e959b9abab81aafbe1a48d": {
       "issue": "oldest300/stated-answer/mcq-83e959b9abab81aafbe1a48d",
-      "change": "0415e7c30fa6b579fa89963ca427031b1b2f51829fd72abc815499d322198122"
+      "change": "a69606242a00735fcd072c14eb9a1aed14cd8e9fa03d4398d8e13d735bef1488"
     },
     "question/mcq-850127ed700137db3455a85e": {
       "issue": "meaning-meaning-b07-mcq-850127ed700137db3455a85e",
@@ -263388,7 +263388,7 @@
     },
     "question/mcq-13629dd86cb32118a04a6dad": {
       "issue": "oldest300/question-and-choices-disagree/mcq-13629dd86cb32118a04a6dad",
-      "change": "01673e7ecb0476e495fa733328281745c2dabb3a5b90a4ff34031700d8ab0dea"
+      "change": "bb34b5bc4a74b347ae5a77160d4305f0a1eca1b094830864f9f6f41886983933"
     },
     "question/mcq-15662ea47a3077f0548b2025": {
       "issue": "parked-unchecked-16.12.2026",
@@ -268692,7 +268692,7 @@
     },
     "question/mcq-3321a54d4e16df1f385a0241": {
       "issue": "oldest300/lay-key-and-dead-distractor/mcq-3321a54d4e16df1f385a0241",
-      "change": "69a884fe39866591a7d24987e58f1c5fe4a3d4fe6d8f53ce8b3e878b4f8e8915"
+      "change": "db87ab603116ea914a8350de50b3b5b2afa1923f3d9e40f5f67bf9bbd80ff31d"
     },
     "question/mcq-401b01ce02c31c9f05cba4ae": {
       "issue": "lane-A/over-coverage-later",
@@ -271668,7 +271668,7 @@
     },
     "question/mcq-79ebe6600cedbb9346542170": {
       "issue": "oldest300/second-defensible-answer/mcq-79ebe6600cedbb9346542170",
-      "change": "68fc98e99a28d3552f2954df9fed0064e14e241c86d1e65540a8d55cf614f2c5"
+      "change": "f22408011655b2bdf0b110e5f365e76ef1259b1bcf63ce34f1cffac39771d263"
     },
     "question/mcq-7c82a270f6c106f4b2a35abf": {
       "issue": "meaning-meaning-b03-mcq-7c82a270f6c106f4b2a35abf",
@@ -272080,7 +272080,7 @@
     },
     "question/mcq-3b114eff8791138b72cc15e0": {
       "issue": "oldest300/lay-wording/mcq-3b114eff8791138b72cc15e0",
-      "change": "db80245be738e1d975e09e50397aa6b54eccc2a1e417efdf717dca4116c5ebf8"
+      "change": "7436bb41345ca88453c235c77b01c8ccf0e6bbff8e5c48504500b9e65151bf97"
     },
     "question/mcq-03f6dd740e3e68a98e2bbca4": {
       "issue": "review-B7-mcq-03f6dd740e3e68a98e2bbca4",
@@ -272372,7 +272372,7 @@
     },
     "question/mcq-7cb5b9fb4ac9f4d4b43ce555": {
       "issue": "oldest300/no-clinical-decision/mcq-7cb5b9fb4ac9f4d4b43ce555",
-      "change": "9aa916d2eaed951b07f94ec0ebacb64601f9cde3d6e22543483dd9650dea2f82"
+      "change": "b99406278da8b4c98a80054df04208bb2bdc3e4845eda14635b6b683277a9091"
     },
     "question/mcq-8277b7ab882c6da157061cc6": {
       "issue": "A3-release/balance",
@@ -272636,7 +272636,7 @@
     },
     "question/mcq-ad143b0d3e896f3874a20638": {
       "issue": "oldest300/lay-wording/mcq-ad143b0d3e896f3874a20638",
-      "change": "29b954cbc99aa11d0e3f01d591bd09518a856ec712b242627c05a76b759685b3"
+      "change": "ab404a0f1c483e892fd9639dc4a231d2233e8a9f0ed3e2eaadf46bf7cc1db9db"
     },
     "question/mcq-e6f8098d395ff99d1bd7f305": {
       "issue": "meaning2-meaning2-b01-mcq-e6f8098d395ff99d1bd7f305",
@@ -272648,7 +272648,7 @@
     },
     "question/mcq-26eecd2eabd3f0f09bf062e6": {
       "issue": "oldest300/question-and-choices-disagree/mcq-26eecd2eabd3f0f09bf062e6",
-      "change": "7074b3c848ee067b6f8e26d53fca51090d813ba74945feb97d0a46a0324cb9e9"
+      "change": "9c88170fa571ad7e838802ba341ed0c86fa93756a4e867da4a1b8ee62c588eab"
     },
     "question/mcq-bd724cf112d7c33c0378e195": {
       "issue": "weakfix-batch08-wording-mcq-bd724cf112d7c33c0378e195",
@@ -272864,7 +272864,7 @@
     },
     "question/mcq-ebd3be05e63e2e3214d19abf": {
       "issue": "oldest300/dead-distractors/mcq-ebd3be05e63e2e3214d19abf",
-      "change": "512e0d1b76539f6ce96d13dbd04e65b98d7bb678c0572a870a7cc202d9f0b893"
+      "change": "0a7cfc4fe743ff5113a52bacbb592c68ee1c3b2073b2a25e12a029245d95019b"
     },
     "question/mcq-e90ba9f3a5ff4e26159342cb": {
       "issue": "meaning-meaning-b22-mcq-e90ba9f3a5ff4e26159342cb",
@@ -273060,7 +273060,7 @@
     },
     "question/mcq-8a09fbe3f5ed790cfd201a0f": {
       "issue": "oldest300/lay-wording/mcq-8a09fbe3f5ed790cfd201a0f",
-      "change": "2d0de401978e1410fdda87e2caa28b19ebf5d53ac7b14160ad36252377724a38"
+      "change": "2379a30dcc678a38a559a2a00a1f1a1cf931e56ee6045a22e5d322445367a4e7"
     },
     "question/mcq-87fd0cf73018adb564b47251": {
       "issue": "coordinator-final-B-mcq-87fd0cf73018adb564b47251",
@@ -273140,7 +273140,7 @@
     },
     "question/mcq-16e126b6ab3b5634c6c662d4": {
       "issue": "oldest300/contradicts-source/mcq-16e126b6ab3b5634c6c662d4",
-      "change": "aad836c63cdd81cd1c1f7613c20b12b548731857010b84e13cb9fdc8f72d1756"
+      "change": "a52350fd6e9237378ddfbf136a6c067b92e106d5ba736e5adb193542235bf857"
     },
     "question/mcq-7d5b9b9414c07ca5b5e8e509": {
       "issue": "weakfix-batch03-weak-rewrites-mcq-7d5b9b9414c07ca5b5e8e509",

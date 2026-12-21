@@ -23530,7 +23530,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -51132,7 +51132,7 @@
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "oldest300",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -102872,7 +102872,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -124432,7 +124432,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -154317,7 +154317,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -250018,7 +250018,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -258461,7 +258461,7 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "content_changed": true,
     "topics": [
@@ -492609,7 +492609,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -504337,7 +504337,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -504431,7 +504431,7 @@
       "outcome": "VERIFIED",
       "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -507040,16 +507040,16 @@
     "q": "A 76-year-old woman with slowly progressive lymphoma is expected to live about 5 years. Her blood pressure averages 158/80 mm Hg on one drug. She walks steadily, her standing pressure is unchanged and her kidney function is normal. Which plan fits best?",
     "o": [
       "Keep one drug, as benefit takes over 5 years",
-      "Add a second drug, as she should live to benefit",
       "Stop treatment, as limited survival favors harm",
+      "Add a second drug, as she should live to benefit",
       "Aim below 120 mm Hg, as lower targets work sooner"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version",
-    "explanation": "**Intensive blood pressure lowering suits older adults expected to live longer than 3 years. With about 5 years ahead and no postural fall or unsteadiness, treatment can be stepped up.**\n\n**A. Keep one drug, as benefit takes over 5 years.** Treating 100 older patients intensively for about 3 years prevented 1 major cardiovascular event. That lies well within her expected 5 years.\n**B. Add a second drug, as she should live to benefit.** Her expected 5 years exceed the 3-year mark. Normal kidney function, a steady gait and an unchanged standing pressure lower the concern about kidney injury, falls and hypotension.\n**C. Stop treatment, as limited survival favors harm.** Harms may outweigh the benefits of intensive control when life expectancy is below 1 year. She is expected to live about 5 years.\n**D. Aim below 120 mm Hg, as lower targets work sooner.** Trials aiming below 120 mm Hg took longer to show benefit, possibly because of early harms such as injurious falls. A lower target does not bring protection forward.\n\nTrap: Stopping treatment because limited survival favors harm is tempting, but harms may outweigh the benefits when life expectancy is below 1 year, and hers is about 5 years.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667.",
+    "explanation": "**Intensive blood pressure lowering suits older adults expected to live longer than 3 years. With about 5 years ahead and no postural fall or unsteadiness, treatment can be stepped up.**\n\n**A. Keep one drug, as benefit takes over 5 years.** Treating 100 older patients intensively for about 3 years prevented 1 major cardiovascular event. That lies well within her expected 5 years.\n**B. Stop treatment, as limited survival favors harm.** Harms may outweigh the benefits of intensive control when life expectancy is below 1 year. She is expected to live about 5 years.\n**C. Add a second drug, as she should live to benefit.** Her expected 5 years exceed the 3-year mark. Normal kidney function, a steady gait and an unchanged standing pressure lower the concern about kidney injury, falls and hypotension.\n**D. Aim below 120 mm Hg, as lower targets work sooner.** Trials aiming below 120 mm Hg took longer to show benefit, possibly because of early harms such as injurious falls. A lower target does not bring protection forward.\n\nTrap: Stopping treatment because limited survival favors harm is tempting, but harms may outweigh the benefits when life expectancy is below 1 year, and hers is about 5 years.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667.",
     "ref": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667",
     "images": [],
     "topic": 19,
@@ -507065,7 +507065,7 @@
       "source": "Chen et al.",
       "locator": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -507079,14 +507079,14 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Add a second drug, as she should live to benefit.** Her expected 5 years exceed the 3-year mark. Normal kidney function, a steady gait and an unchanged standing pressure lower the concern about kidney injury, falls and hypotension."
+          "body": ". Stop treatment, as limited survival favors harm.** Harms may outweigh the benefits of intensive control when life expectancy is below 1 year. She is expected to live about 5 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Stop treatment, as limited survival favors harm.** Harms may outweigh the benefits of intensive control when life expectancy is below 1 year. She is expected to live about 5 years."
+          "body": ". Add a second drug, as she should live to benefit.** Her expected 5 years exceed the 3-year mark. Normal kidney function, a steady gait and an unchanged standing pressure lower the concern about kidney injury, falls and hypotension."
         }
       ],
       [
@@ -535073,7 +535073,7 @@
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "oldest300",
-      "changedAt": "2026-12-21T21:04:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
