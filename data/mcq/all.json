@@ -759028,5 +759028,2795 @@
         "text": "\nTrap: Negative-pressure room with high-efficiency filtered exhaust is tempting, but her need is a protective isolation room with positive-pressure airflow.\n\nReference · Harrison 22e, Ch. 147, p. 1150."
       }
     ]
+  },
+  {
+    "id": "mcq-e950c318c7d35b2832e5b76c",
+    "sourceIndex": 45119,
+    "kind": "practice",
+    "q": "A 76-year-old woman with fever and neck stiffness is improving on empirical therapy. CSF grows Neisseria meningitidis resistant to penicillin but susceptible to third-generation cephalosporins. Her course is uncomplicated. Which definitive intravenous regimen is appropriate?",
+    "o": [
+      "Penicillin G for 7 days",
+      "Cefotaxime for 14 days",
+      "Ceftazidime for 21 days",
+      "Ceftriaxone for 7 days"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Penicillin-resistant meningococcal meningitis calls for ceftriaxone or cefotaxime. Seven days of intravenous therapy suffice in uncomplicated disease.**\n\n**A. Penicillin G for 7 days.** Penicillin G would treat a susceptible meningococcus, but her isolate is resistant to it.\n**B. Cefotaxime for 14 days.** A two-week course fits pneumococcal meningitis, whereas her cerebrospinal fluid grew meningococci.\n**C. Ceftazidime for 21 days.** Ceftazidime would target Pseudomonas aeruginosa. The longer course is used for gram-negative bacillary meningitis, which her culture excludes.\n**D. Ceftriaxone for 7 days.** The isolate remains susceptible to ceftriaxone despite penicillin resistance. The uncomplicated course makes one week adequate.\n\nTrap: Cefotaxime for 14 days uses the pneumococcal duration for a meningococcal infection.\n\nReference · Harrison 22e, Ch. 143, pp. 1122, 1123.",
+    "ref": "Harrison 22e, Ch. 143, pp. 1122, 1123",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch143",
+    "chapterTitle": "Harrison 22e ch. 143 – Acute Meningitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 143, pp. 1122, 1123",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Penicillin G for 7 days.** Penicillin G would treat a susceptible meningococcus, but her isolate is resistant to it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cefotaxime for 14 days.** A two-week course fits pneumococcal meningitis, whereas her cerebrospinal fluid grew meningococci."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ceftazidime for 21 days.** Ceftazidime would target Pseudomonas aeruginosa. The longer course is used for gram-negative bacillary meningitis, which her culture excludes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ceftriaxone for 7 days.** The isolate remains susceptible to ceftriaxone despite penicillin resistance. The uncomplicated course makes one week adequate."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Penicillin-resistant meningococcal meningitis calls for ceftriaxone or cefotaxime. Seven days of intravenous therapy suffice in uncomplicated disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cefotaxime for 14 days uses the pneumococcal duration for a meningococcal infection.\n\nReference · Harrison 22e, Ch. 143, pp. 1122, 1123."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f800638fc5e6d0f98a314925",
+    "sourceIndex": 45120,
+    "kind": "practice",
+    "q": "An 84-year-old nursing home resident with a urethral catheter develops rigors and new flank tenderness. No other focus is evident. Three weeks ago he again retained 800 mL during a voiding trial. The catheter inserted then drains freely. How should urine be collected before antibiotics?",
+    "o": [
+      "Remove it and collect a midstream specimen",
+      "Sample the existing catheter through its port",
+      "Exchange it and sample the replacement",
+      "Remove it and use in-and-out catheterization"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**When symptomatic catheter-associated infection is suspected and drainage remains necessary, replace the long-standing catheter and culture urine from its replacement.**\n\n**A. Remove it and collect a midstream specimen.** Voided urine is suitable after catheter removal, but his repeated retention argues against leaving him without drainage.\n**B. Sample the existing catheter through its port.** Free drainage does not exclude colonization of a chronic catheter. His symptoms warrant a culture from a newly placed catheter.\n**C. Exchange it and sample the replacement.** Rigors without another focus support treating a possible urinary infection. Recurrent retention makes continued drainage necessary, so the specimen should come from a fresh catheter.\n**D. Remove it and use in-and-out catheterization.** Intermittent sampling can help when incontinence prevents clean collection, but his problem is recurrent retention requiring ongoing drainage.\n\nTrap: Sampling the existing catheter seems reasonable because it drains well, but a suspected infection is itself a reason to exchange it.\n\nReference · Hazzard 8e, Ch. 106, pp. 1706, 1707, 1714.",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1706, 1707, 1714",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1706, 1707, 1714",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Remove it and collect a midstream specimen.** Voided urine is suitable after catheter removal, but his repeated retention argues against leaving him without drainage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sample the existing catheter through its port.** Free drainage does not exclude colonization of a chronic catheter. His symptoms warrant a culture from a newly placed catheter."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Exchange it and sample the replacement.** Rigors without another focus support treating a possible urinary infection. Recurrent retention makes continued drainage necessary, so the specimen should come from a fresh catheter."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Remove it and use in-and-out catheterization.** Intermittent sampling can help when incontinence prevents clean collection, but his problem is recurrent retention requiring ongoing drainage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When symptomatic catheter-associated infection is suspected and drainage remains necessary, replace the long-standing catheter and culture urine from its replacement.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sampling the existing catheter seems reasonable because it drains well, but a suspected infection is itself a reason to exchange it.\n\nReference · Hazzard 8e, Ch. 106, pp. 1706, 1707, 1714."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3237bf1181e5d5a4c73bab29",
+    "sourceIndex": 45121,
+    "kind": "practice",
+    "q": "A 74-year-old man has a persistent knee effusion after intra-articular glucocorticoid injections. Symptoms have progressed over five months. Three pretreatment aspirates show about 22,000 leukocytes/µL with 65% neutrophils. Crystal examinations, stains and bacterial, fungal and mycobacterial cultures are negative. Which investigation should come next?",
+    "o": [
+      "Repeat microscopy for crystals",
+      "Bacterial PCR on the aspirate",
+      "Synovial biopsy with tissue cultures",
+      "Repeat aspiration for bacterial culture"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Chronic monoarthritis with moderately inflammatory fluid raises suspicion for mycobacterial or fungal infection. Synovial tissue may establish the diagnosis after negative fluid studies.**\n\n**A. Repeat microscopy for crystals.** Gout and pseudogout can mimic infection, but three aspirates have already been examined for crystals during this persistent episode.\n**B. Bacterial PCR on the aspirate.** Polymerase chain reaction (PCR) can help after partial antibacterial treatment, but his samples preceded therapy and the course is indolent.\n**C. Synovial biopsy with tissue cultures.** His prolonged monoarthritis and intermediate cell count fit an indolent infection. Tissue cultures can identify fungi missed in repeated fluid samples.\n**D. Repeat aspiration for bacterial culture.** Culture of an initial aspirate is valuable in acute bacterial arthritis, but multiple pretreatment cultures are negative and the illness has evolved over months.\n\nTrap: Bacterial PCR may help in partially treated septic arthritis, but repeated pretreatment samples and the prolonged course favor looking for indolent infection in tissue.\n\nReference · Harrison 22e, Ch. 135, pp. 1055, 1057, 1058, 1059.",
+    "ref": "Harrison 22e, Ch. 135, pp. 1055, 1057, 1058, 1059",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch135",
+    "chapterTitle": "Harrison 22e ch. 135 – Infectious Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 135, pp. 1055, 1057, 1058, 1059",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat microscopy for crystals.** Gout and pseudogout can mimic infection, but three aspirates have already been examined for crystals during this persistent episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bacterial PCR on the aspirate.** Polymerase chain reaction (PCR) can help after partial antibacterial treatment, but his samples preceded therapy and the course is indolent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Synovial biopsy with tissue cultures.** His prolonged monoarthritis and intermediate cell count fit an indolent infection. Tissue cultures can identify fungi missed in repeated fluid samples."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat aspiration for bacterial culture.** Culture of an initial aspirate is valuable in acute bacterial arthritis, but multiple pretreatment cultures are negative and the illness has evolved over months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chronic monoarthritis with moderately inflammatory fluid raises suspicion for mycobacterial or fungal infection. Synovial tissue may establish the diagnosis after negative fluid studies.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bacterial PCR may help in partially treated septic arthritis, but repeated pretreatment samples and the prolonged course favor looking for indolent infection in tissue.\n\nReference · Harrison 22e, Ch. 135, pp. 1055, 1057, 1058, 1059."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9b3e39ba4c58c45d783b5035",
+    "sourceIndex": 45122,
+    "kind": "practice",
+    "q": "A 72-year-old woman has recurrent fever, elevated alkaline phosphatase and a nontender abdomen. CT shows hepatic abscesses and gallstones. Fever returned as neutrophils recovered after chemotherapy for leukemia. Which organism is most likely?",
+    "o": [
+      "Enterococcus species",
+      "Bacteroides fragilis",
+      "Candida species",
+      "Staphylococcus aureus"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Hepatic candidiasis can become clinically apparent as neutrophils recover after chemotherapy.**\n\n**A. Enterococcus species.** Enterococci suggest a biliary source, but incidental stones do not account for the timing of fever during marrow recovery.\n**B. Bacteroides fragilis.** This anaerobe points to a pelvic or other intraperitoneal source, whereas her illness coincides with neutrophil recovery.\n**C. Candida species.** Her abscesses became apparent as neutrophils returned, a characteristic presentation of hepatic seeding by Candida during chemotherapy.\n**D. Staphylococcus aureus.** Staphylococcal bacteremia could seed the liver, but the timing after neutropenia favors fungal seeding.\n\nTrap: Enterococcus species fit a biliary infection, but the stronger clue here is fever at neutrophil recovery.\n\nReference · Harrison 22e, Ch. 137, p. 1074.",
+    "ref": "Harrison 22e, Ch. 137, p. 1074",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch137",
+    "chapterTitle": "Harrison 22e ch. 137 – Intraabdominal Infections and Abscesses",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 137, p. 1074",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Enterococcus species.** Enterococci suggest a biliary source, but incidental stones do not account for the timing of fever during marrow recovery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Bacteroides fragilis.** This anaerobe points to a pelvic or other intraperitoneal source, whereas her illness coincides with neutrophil recovery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Candida species.** Her abscesses became apparent as neutrophils returned, a characteristic presentation of hepatic seeding by Candida during chemotherapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Staphylococcus aureus.** Staphylococcal bacteremia could seed the liver, but the timing after neutropenia favors fungal seeding."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hepatic candidiasis can become clinically apparent as neutrophils recover after chemotherapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Enterococcus species fit a biliary infection, but the stronger clue here is fever at neutrophil recovery.\n\nReference · Harrison 22e, Ch. 137, p. 1074."
+      }
+    ]
+  },
+  {
+    "id": "mcq-af072110807e5172c99dd322",
+    "sourceIndex": 45123,
+    "kind": "practice",
+    "q": "A 74-year-old man taking isoniazid, rifampin, ethambutol and pyrazinamide reports knee pain. The knee is hot and swollen. Synovial fluid contains needle-shaped crystals with strong negative birefringence. Platelets are normal. Aspartate aminotransferase is twice the upper limit of normal without hepatic symptoms. What should be done about his tuberculosis drugs?",
+    "o": [
+      "Interrupt the entire regimen",
+      "Withdraw rifampin",
+      "Continue the four drugs",
+      "Stop pyrazinamide"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**An attack of gout during pyrazinamide therapy warrants stopping that drug, even though isolated hyperuricemia usually permits continued treatment.**\n\n**A. Interrupt the entire regimen.** Symptomatic hepatitis could require interruption, but his modest asymptomatic enzyme elevation does not reach the threshold for stopping therapy.\n**B. Withdraw rifampin.** Rifampin must be withdrawn permanently for immune thrombocytopenia, whereas his platelet count is normal.\n**C. Continue the four drugs.** Arthralgia with hyperuricemia usually permits continuation, but he has an inflamed joint containing urate crystals.\n**D. Stop pyrazinamide.** The needle-shaped crystals indicate monosodium urate. The resulting arthritis warrants withdrawal of pyrazinamide.\n\nTrap: Continuing the four drugs would treat acute crystal-proven arthritis as uncomplicated arthralgia despite the inflamed knee.\n\nReference · Harrison 22e, Ch. 183, p. 1397; Harrison 22e, Ch. 384, p. 2959.",
+    "ref": "Harrison 22e, Ch. 183, p. 1397; Harrison 22e, Ch. 384, p. 2959",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch183",
+    "chapterTitle": "Harrison 22e ch. 183 – Tuberculosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 183, p. 1397",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Interrupt the entire regimen.** Symptomatic hepatitis could require interruption, but his modest asymptomatic enzyme elevation does not reach the threshold for stopping therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Withdraw rifampin.** Rifampin must be withdrawn permanently for immune thrombocytopenia, whereas his platelet count is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue the four drugs.** Arthralgia with hyperuricemia usually permits continuation, but he has an inflamed joint containing urate crystals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stop pyrazinamide.** The needle-shaped crystals indicate monosodium urate. The resulting arthritis warrants withdrawal of pyrazinamide."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An attack of gout during pyrazinamide therapy warrants stopping that drug, even though isolated hyperuricemia usually permits continued treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing the four drugs would treat acute crystal-proven arthritis as uncomplicated arthralgia despite the inflamed knee.\n\nReference · Harrison 22e, Ch. 183, p. 1397; Harrison 22e, Ch. 384, p. 2959."
+      }
+    ]
+  },
+  {
+    "id": "mcq-781e54e3c6ae92ebcb1c2599",
+    "sourceIndex": 45124,
+    "kind": "practice",
+    "q": "A 71-year-old man with human immunodeficiency virus infection and Pneumocystis pneumonia develops severe recurrent hyperkalemia on trimethoprim-sulfamethoxazole. He can eat and has glucose-6-phosphate dehydrogenase deficiency. His initial arterial oxygen pressure on room air was 56 mmHg. Which antimicrobial regimen should replace the current one?",
+    "o": [
+      "Intravenous pentamidine",
+      "Oral atovaquone",
+      "Clindamycin plus primaquine",
+      "Aerosolized pentamidine"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Intravenous pentamidine can replace trimethoprim-sulfamethoxazole in Pneumocystis pneumonia. Primaquine can cause hemolysis in glucose-6-phosphate dehydrogenase deficiency.**\n\n**A. Intravenous pentamidine.** Recurrent severe hyperkalemia makes first-line therapy untenable. Pentamidine provides an alternative for his hypoxemic pneumonia.\n**B. Oral atovaquone.** Atovaquone can treat mild disease when absorption is reliable. His oxygen pressure places him in the moderate to severe group.\n**C. Clindamycin plus primaquine.** This combination could treat severe disease, but his enzyme deficiency puts him at risk of hemolysis from primaquine.\n**D. Aerosolized pentamidine.** Inhaled pentamidine is used for prophylaxis, whereas he needs treatment for established pneumonia.\n\nTrap: Clindamycin plus primaquine is generally less toxic than intravenous pentamidine. The risk of hemolysis changes that choice here.\n\nReference · Harrison 22e, Ch. 227, pp. 1733, 1734, 1735.",
+    "ref": "Harrison 22e, Ch. 227, pp. 1733, 1734, 1735",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch227",
+    "chapterTitle": "Harrison 22e ch. 227 – Pneumocystis Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 227, pp. 1733, 1734, 1735",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous pentamidine.** Recurrent severe hyperkalemia makes first-line therapy untenable. Pentamidine provides an alternative for his hypoxemic pneumonia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral atovaquone.** Atovaquone can treat mild disease when absorption is reliable. His oxygen pressure places him in the moderate to severe group."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clindamycin plus primaquine.** This combination could treat severe disease, but his enzyme deficiency puts him at risk of hemolysis from primaquine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Aerosolized pentamidine.** Inhaled pentamidine is used for prophylaxis, whereas he needs treatment for established pneumonia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Intravenous pentamidine can replace trimethoprim-sulfamethoxazole in Pneumocystis pneumonia. Primaquine can cause hemolysis in glucose-6-phosphate dehydrogenase deficiency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Clindamycin plus primaquine is generally less toxic than intravenous pentamidine. The risk of hemolysis changes that choice here.\n\nReference · Harrison 22e, Ch. 227, pp. 1733, 1734, 1735."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f6d3918fcb7151179e3f7d23",
+    "sourceIndex": 45125,
+    "kind": "practice",
+    "q": "A 78-year-old woman has a perinephric abscess after recurrent urinary tract infections. Two organisms grow from catheterized urine. Urine pH is 8.6 and Proteus mirabilis grows from the drained pus. Which underlying lesion should be sought first?",
+    "o": [
+      "A bladder diverticulum",
+      "A struvite calculus",
+      "A ureteral fungal ball",
+      "A primary renal abscess"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A perinephric abscess with alkaline urine warrants a search for an obstructing calculus associated with a urea-splitting organism.**\n\n**A. A bladder diverticulum.** A diverticulum can explain polymicrobial urine, but it does not account for the specific association between Proteus and stone formation.\n**B. A struvite calculus.** Proteus splits urea, making the urine alkaline. This favors precipitation of struvite stones.\n**C. A ureteral fungal ball.** A fungal mass can obstruct the ureter in ascending candidiasis, but the abscess grew a urea-splitting bacterium.\n**D. A primary renal abscess.** A renal abscess can rupture into the perinephric space, but the alkaline urine suggests an underlying calculus as the persistent source.\n\nTrap: A bladder diverticulum could explain two urinary isolates, but the combination of Proteus and alkaline urine specifically points to struvite.\n\nReference · Harrison 22e, Ch. 137, p. 1075.",
+    "ref": "Harrison 22e, Ch. 137, p. 1075",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch137",
+    "chapterTitle": "Harrison 22e ch. 137 – Intraabdominal Infections and Abscesses",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 137, p. 1075",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A bladder diverticulum.** A diverticulum can explain polymicrobial urine, but it does not account for the specific association between Proteus and stone formation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A struvite calculus.** Proteus splits urea, making the urine alkaline. This favors precipitation of struvite stones."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A ureteral fungal ball.** A fungal mass can obstruct the ureter in ascending candidiasis, but the abscess grew a urea-splitting bacterium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A primary renal abscess.** A renal abscess can rupture into the perinephric space, but the alkaline urine suggests an underlying calculus as the persistent source."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A perinephric abscess with alkaline urine warrants a search for an obstructing calculus associated with a urea-splitting organism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A bladder diverticulum could explain two urinary isolates, but the combination of Proteus and alkaline urine specifically points to struvite.\n\nReference · Harrison 22e, Ch. 137, p. 1075."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f600c75109cfd8873e32dd34",
+    "sourceIndex": 45126,
+    "kind": "practice",
+    "q": "A 79-year-old man with diabetes and lumbar vertebral osteomyelitis remains febrile despite targeted therapy. He develops lower abdominal pain radiating to the knee, with normal knee movement and intact leg strength and sensation. Which complication best explains the new symptoms?",
+    "o": [
+      "Perinephric abscess",
+      "Spinal epidural abscess",
+      "Psoas abscess",
+      "Splenic abscess"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Contiguous spread from a lumbar vertebral infection can cause a psoas abscess with pain referred to the hip or knee.**\n\n**A. Perinephric abscess.** A renal focus can refer pain into the leg, but it usually follows a urinary infection and his known focus is vertebral.\n**B. Spinal epidural abscess.** New weakness or sensory loss would raise concern for epidural extension, whereas he has referred pain and intact neurological function.\n**C. Psoas abscess.** Infection can spread directly from the adjacent vertebrae. The combination of lower abdominal pain and pain referred to the knee fits this site.\n**D. Splenic abscess.** Persistent fever can accompany splenic infection, but pain referred from the spleen would suggest the left shoulder rather than the knee.\n\nTrap: A spinal epidural abscess can complicate vertebral infection, but lower abdominal pain referred to the knee points to the psoas compartment.\n\nReference · Harrison 22e, Ch. 137, pp. 1075, 1076; Harrison 22e, Ch. 133, p. 1039; Harrison 22e, Ch. 136, p. 1062.",
+    "ref": "Harrison 22e, Ch. 137, pp. 1075, 1076; Harrison 22e, Ch. 133, p. 1039; Harrison 22e, Ch. 136, p. 1062",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch137",
+    "chapterTitle": "Harrison 22e ch. 137 – Intraabdominal Infections and Abscesses",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 137, pp. 1075, 1076",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perinephric abscess.** A renal focus can refer pain into the leg, but it usually follows a urinary infection and his known focus is vertebral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Spinal epidural abscess.** New weakness or sensory loss would raise concern for epidural extension, whereas he has referred pain and intact neurological function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Psoas abscess.** Infection can spread directly from the adjacent vertebrae. The combination of lower abdominal pain and pain referred to the knee fits this site."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Splenic abscess.** Persistent fever can accompany splenic infection, but pain referred from the spleen would suggest the left shoulder rather than the knee."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Contiguous spread from a lumbar vertebral infection can cause a psoas abscess with pain referred to the hip or knee.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A spinal epidural abscess can complicate vertebral infection, but lower abdominal pain referred to the knee points to the psoas compartment.\n\nReference · Harrison 22e, Ch. 137, pp. 1075, 1076; Harrison 22e, Ch. 133, p. 1039; Harrison 22e, Ch. 136, p. 1062."
+      }
+    ]
+  },
+  {
+    "id": "mcq-28bc8fed0c8dd8329670244b",
+    "sourceIndex": 45127,
+    "kind": "practice",
+    "q": "A 74-year-old woman with lobular breast cancer has headache, diplopia and lumbar radicular pain. Brain and spine MRI show cranial nerve enhancement without a mass or hydrocephalus. CSF protein is elevated but initial cytology is negative. What should be arranged next?",
+    "o": [
+      "Contrast MRI of the spine",
+      "Repeat lumbar puncture for cytology",
+      "Ventriculoperitoneal shunt placement",
+      "Focal irradiation of the lumbar spine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A negative first cerebrospinal fluid (CSF) cytology does not exclude neoplastic meningitis when symptoms involve several levels of the nervous system. Repeat the lumbar puncture for cytology.**\n\n**A. Contrast MRI of the spine.** Spinal magnetic resonance imaging (MRI) can detect diagnostic intradural nodules, but her examination already included the spine.\n**B. Repeat lumbar puncture for cytology.** Cranial nerve enhancement supports meningeal spread. With both cranial and radicular symptoms, another sample is indicated despite the initial negative result.\n**C. Ventriculoperitoneal shunt placement.** A shunt may relieve symptoms of hydrocephalus from meningeal disease, but her ventricles are not enlarged.\n**D. Focal irradiation of the lumbar spine.** Radiation can target a bulky or obstructing meningeal deposit, but her spinal imaging shows no such lesion.\n\nTrap: Focal irradiation is tempting because of the radicular pain, yet there is no discrete spinal target and the first cytology can miss malignant cells.\n\nReference · Harrison 22e, Ch. 80, pp. 590, 591.",
+    "ref": "Harrison 22e, Ch. 80, pp. 590, 591",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, pp. 590, 591",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Contrast MRI of the spine.** Spinal magnetic resonance imaging (MRI) can detect diagnostic intradural nodules, but her examination already included the spine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat lumbar puncture for cytology.** Cranial nerve enhancement supports meningeal spread. With both cranial and radicular symptoms, another sample is indicated despite the initial negative result."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventriculoperitoneal shunt placement.** A shunt may relieve symptoms of hydrocephalus from meningeal disease, but her ventricles are not enlarged."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Focal irradiation of the lumbar spine.** Radiation can target a bulky or obstructing meningeal deposit, but her spinal imaging shows no such lesion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A negative first cerebrospinal fluid (CSF) cytology does not exclude neoplastic meningitis when symptoms involve several levels of the nervous system. Repeat the lumbar puncture for cytology.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Focal irradiation is tempting because of the radicular pain, yet there is no discrete spinal target and the first cytology can miss malignant cells.\n\nReference · Harrison 22e, Ch. 80, pp. 590, 591."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e2c080dc00ef0510782894e1",
+    "sourceIndex": 45128,
+    "kind": "practice",
+    "q": "An independent 76-year-old woman with breast cancer and stable extracranial disease develops headache and arm weakness. MRI shows three enhancing cerebral lesions, each under 2 cm, with surrounding edema and normal ventricles. Symptoms resolve on dexamethasone. Which local treatment is preferred?",
+    "o": [
+      "Resection followed by cavity irradiation",
+      "Whole-brain radiation therapy",
+      "Ventriculoperitoneal shunt placement",
+      "Stereotactic radiosurgery"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Stereotactic radiosurgery is recommended for a limited number of brain metastases with stable systemic disease.**\n\n**A. Resection followed by cavity irradiation.** A solitary metastasis with controlled extracranial disease could be excised and its cavity irradiated, but her scan shows three separate lesions.\n**B. Whole-brain radiation therapy.** More extensive intracranial disease would reopen this question. With three small lesions, focal treatment limits the cognitive risk of whole-brain irradiation.\n**C. Ventriculoperitoneal shunt placement.** Shunting may relieve raised intracranial pressure from hydrocephalus, but her ventricles are normal.\n**D. Stereotactic radiosurgery.** The three lesions fall within the range for focused radiation and the cancer outside her brain is stable.\n\nTrap: Whole-brain radiation may seem necessary for multiple deposits, but three lesions still fall within the recommended range for stereotactic treatment.\n\nReference · Harrison 22e, Ch. 80, p. 590.",
+    "ref": "Harrison 22e, Ch. 80, p. 590",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, p. 590",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Resection followed by cavity irradiation.** A solitary metastasis with controlled extracranial disease could be excised and its cavity irradiated, but her scan shows three separate lesions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Whole-brain radiation therapy.** More extensive intracranial disease would reopen this question. With three small lesions, focal treatment limits the cognitive risk of whole-brain irradiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ventriculoperitoneal shunt placement.** Shunting may relieve raised intracranial pressure from hydrocephalus, but her ventricles are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stereotactic radiosurgery.** The three lesions fall within the range for focused radiation and the cancer outside her brain is stable."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Stereotactic radiosurgery is recommended for a limited number of brain metastases with stable systemic disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Whole-brain radiation may seem necessary for multiple deposits, but three lesions still fall within the recommended range for stereotactic treatment.\n\nReference · Harrison 22e, Ch. 80, p. 590."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c14ab96cb93ac24055b4cdc7",
+    "sourceIndex": 45129,
+    "kind": "practice",
+    "q": "A 74-year-old man with fatty liver has a new 2.6 cm hepatic nodule. Multiphase CT shows arterial hyperenhancement with portal venous washout. Alpha-fetoprotein is elevated. He has neither cirrhosis nor chronic hepatitis B. How should the team establish the diagnosis before nonsurgical treatment?",
+    "o": [
+      "Obtain a biopsy of the nodule",
+      "Accept the contrast pattern as diagnostic",
+      "Arrange short-interval ultrasound surveillance",
+      "Confirm with a second contrast study"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The arterial enhancement and washout pattern can establish hepatocellular carcinoma in cirrhosis. Without cirrhosis or chronic hepatitis B, this patient needs tissue confirmation.**\n\n**A. Obtain a biopsy of the nodule.** Imaging criteria alone do not establish the diagnosis in his noncirrhotic liver, so pathology is required.\n**B. Accept the contrast pattern as diagnostic.** The pattern can spare a patient with cirrhosis a biopsy, but he lacks that background.\n**C. Arrange short-interval ultrasound surveillance.** Ultrasound follow-up suits a subcentimeter surveillance nodule, whereas his lesion already measures 2.6 cm.\n**D. Confirm with a second contrast study.** Another modality can clarify inconclusive imaging, but even concordant scans would leave him outside the population for imaging diagnosis alone.\n\nTrap: Accepting the contrast pattern as diagnostic overlooks the absence of cirrhosis despite the characteristic washout.\n\nReference · Harrison 22e, Ch. 87, pp. 661, 662.",
+    "ref": "Harrison 22e, Ch. 87, pp. 661, 662",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch87",
+    "chapterTitle": "Harrison 22e ch. 87 – Tumors of the Liver and Biliary Tree",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 87, pp. 661, 662",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Obtain a biopsy of the nodule.** Imaging criteria alone do not establish the diagnosis in his noncirrhotic liver, so pathology is required."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Accept the contrast pattern as diagnostic.** The pattern can spare a patient with cirrhosis a biopsy, but he lacks that background."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange short-interval ultrasound surveillance.** Ultrasound follow-up suits a subcentimeter surveillance nodule, whereas his lesion already measures 2.6 cm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Confirm with a second contrast study.** Another modality can clarify inconclusive imaging, but even concordant scans would leave him outside the population for imaging diagnosis alone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The arterial enhancement and washout pattern can establish hepatocellular carcinoma in cirrhosis. Without cirrhosis or chronic hepatitis B, this patient needs tissue confirmation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Accepting the contrast pattern as diagnostic overlooks the absence of cirrhosis despite the characteristic washout.\n\nReference · Harrison 22e, Ch. 87, pp. 661, 662."
+      }
+    ]
+  },
+  {
+    "id": "mcq-364d1885299afec5a8469b1d",
+    "sourceIndex": 45130,
+    "kind": "practice",
+    "q": "An active, asymptomatic 77-year-old man has hepatocellular carcinoma and Child-Pugh class A cirrhosis. MRI shows five discrete nodules, 3 to 4 cm each, in both lobes. Portal flow is preserved, without vascular invasion or extrahepatic spread. Which initial treatment is most appropriate?",
+    "o": [
+      "Surgical resection",
+      "Local thermal ablation",
+      "Transarterial chemoembolization",
+      "Systemic immunotherapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Multifocal hepatocellular carcinoma beyond early stage but confined to the liver favors transarterial chemoembolization when liver function and portal flow are preserved.**\n\n**A. Surgical resection.** Resection is optimal for a solitary early tumor without portal hypertension, whereas he has five tumors across both lobes.\n**B. Local thermal ablation.** Ablation can treat up to three small early tumors in nonsurgical candidates, but he has five and some measure 4 cm.\n**C. Transarterial chemoembolization.** His tumor burden and preserved function fit intermediate disease. Preserved portal flow removes an important obstacle to chemoembolization.\n**D. Systemic immunotherapy.** Systemic therapy is used for advanced disease or progression after chemoembolization, whereas his untreated tumors show neither vascular invasion nor distant spread.\n\nTrap: Local thermal ablation is tempting for liver-confined disease, but the number and size of his nodules put him beyond the early group.\n\nReference · Harrison 22e, Ch. 87, pp. 663, 664, 665, 666.",
+    "ref": "Harrison 22e, Ch. 87, pp. 663, 664, 665, 666",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch87",
+    "chapterTitle": "Harrison 22e ch. 87 – Tumors of the Liver and Biliary Tree",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 87, pp. 663, 664, 665, 666",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Surgical resection.** Resection is optimal for a solitary early tumor without portal hypertension, whereas he has five tumors across both lobes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Local thermal ablation.** Ablation can treat up to three small early tumors in nonsurgical candidates, but he has five and some measure 4 cm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Transarterial chemoembolization.** His tumor burden and preserved function fit intermediate disease. Preserved portal flow removes an important obstacle to chemoembolization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Systemic immunotherapy.** Systemic therapy is used for advanced disease or progression after chemoembolization, whereas his untreated tumors show neither vascular invasion nor distant spread."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Multifocal hepatocellular carcinoma beyond early stage but confined to the liver favors transarterial chemoembolization when liver function and portal flow are preserved.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Local thermal ablation is tempting for liver-confined disease, but the number and size of his nodules put him beyond the early group.\n\nReference · Harrison 22e, Ch. 87, pp. 663, 664, 665, 666."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9afcf0154e122faf1a6f7b4d",
+    "sourceIndex": 45131,
+    "kind": "practice",
+    "q": "A 77-year-old man with stage 3 low rectal adenocarcinoma hopes to avoid a permanent colostomy if oncologically reasonable. His tumor is microsatellite stable. Examination, endoscopy and pelvic MRI show no residual disease after total neoadjuvant therapy. Which plan best fits his situation?",
+    "o": [
+      "Checkpoint inhibitor monotherapy",
+      "Preoperative chemoradiation",
+      "Abdominoperineal resection",
+      "Intensive nonoperative surveillance"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A complete clinical response after total preoperative therapy can allow nonoperative management of locally advanced rectal cancer. The risk of local regrowth requires intensive surveillance.**\n\n**A. Checkpoint inhibitor monotherapy.** High microsatellite instability could support treatment with a checkpoint inhibitor, but his tumor is microsatellite stable.\n**B. Preoperative chemoradiation.** Preoperative treatment can reduce local recurrence in stage 3 disease, but he has completed that treatment and has no detectable residual tumor.\n**C. Abdominoperineal resection.** Resection is standard for many localized rectal cancers, but this operation requires the permanent colostomy he wants to avoid.\n**D. Intensive nonoperative surveillance.** His complete clinical response permits close observation. Surgery can still cure many patients who develop a local recurrence.\n\nTrap: Abdominoperineal resection would leave him with a permanent colostomy despite a response that permits discussion of rectal preservation.\n\nReference · Harrison 22e, Ch. 86, pp. 657, 658.",
+    "ref": "Harrison 22e, Ch. 86, pp. 657, 658",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch86",
+    "chapterTitle": "Harrison 22e ch. 86 – Colorectal Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 86, pp. 657, 658",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Checkpoint inhibitor monotherapy.** High microsatellite instability could support treatment with a checkpoint inhibitor, but his tumor is microsatellite stable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Preoperative chemoradiation.** Preoperative treatment can reduce local recurrence in stage 3 disease, but he has completed that treatment and has no detectable residual tumor."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Abdominoperineal resection.** Resection is standard for many localized rectal cancers, but this operation requires the permanent colostomy he wants to avoid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intensive nonoperative surveillance.** His complete clinical response permits close observation. Surgery can still cure many patients who develop a local recurrence."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A complete clinical response after total preoperative therapy can allow nonoperative management of locally advanced rectal cancer. The risk of local regrowth requires intensive surveillance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Abdominoperineal resection would leave him with a permanent colostomy despite a response that permits discussion of rectal preservation.\n\nReference · Harrison 22e, Ch. 86, pp. 657, 658."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fb924db5a72bea6a1a072284",
+    "sourceIndex": 45132,
+    "kind": "practice",
+    "q": "A 78-year-old woman undergoes resection of a poorly differentiated ascending colon adenocarcinoma. The tumor extends through the muscularis propria into pericolic fat. There is venous invasion, but all 16 regional nodes are negative and CT shows no distant disease. What is the pathological stage?",
+    "o": [
+      "Stage 1",
+      "Stage 2",
+      "Stage 3",
+      "Stage 4"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Invasion through the muscularis propria without nodal or distant spread places colon cancer in stage 2. Invasion of pericolic fat carries adverse prognostic weight.**\n\n**A. Stage 1.** A node-negative tumor confined to the muscularis propria could be stage 1, but hers extends into surrounding fat.\n**B. Stage 2.** The tumor extends into fat beyond the muscle wall, while negative nodes and distant staging keep it in stage 2.\n**C. Stage 3.** Regional node involvement would establish stage 3. Her 16 negative nodes exceed the minimum sampling requirement for reliable nodal staging.\n**D. Stage 4.** Venous invasion is adverse, but it does not establish a distant metastasis. Her staging scan shows no distant deposit.\n\nTrap: Stage 3 is tempting given poor differentiation and venous invasion, but these adverse findings do not substitute for a positive regional node.\n\nReference · Harrison 22e, Ch. 86, pp. 656, 657.",
+    "ref": "Harrison 22e, Ch. 86, pp. 656, 657",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch86",
+    "chapterTitle": "Harrison 22e ch. 86 – Colorectal Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 86, pp. 656, 657",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 1.** A node-negative tumor confined to the muscularis propria could be stage 1, but hers extends into surrounding fat."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stage 2.** The tumor extends into fat beyond the muscle wall, while negative nodes and distant staging keep it in stage 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 3.** Regional node involvement would establish stage 3. Her 16 negative nodes exceed the minimum sampling requirement for reliable nodal staging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stage 4.** Venous invasion is adverse, but it does not establish a distant metastasis. Her staging scan shows no distant deposit."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Invasion through the muscularis propria without nodal or distant spread places colon cancer in stage 2. Invasion of pericolic fat carries adverse prognostic weight.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 3 is tempting given poor differentiation and venous invasion, but these adverse findings do not substitute for a positive regional node.\n\nReference · Harrison 22e, Ch. 86, pp. 656, 657."
+      }
+    ]
+  },
+  {
+    "id": "mcq-53dfe63f9b1119d53519b262",
+    "sourceIndex": 45133,
+    "kind": "practice",
+    "q": "An independent 77-year-old woman is fit for surgery after removal of a pigmented calf lesion. Histology shows an ulcerated melanoma, Breslow depth 0.9 mm, with a clear deep margin. She has no systemic symptoms or palpable nodes. Which plan should be discussed with her?",
+    "o": [
+      "Wide excision without nodal staging",
+      "Wide excision with sentinel node biopsy",
+      "Whole-body CT before wide excision",
+      "Repeat primary biopsy to establish depth"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ulceration raises concern for nodal spread even in a thin melanoma. Discuss sentinel node biopsy at definitive excision with this fit older adult.**\n\n**A. Wide excision without nodal staging.** Very thin nonulcerated melanoma can be managed without nodal sampling, but this ulcerated lesion merits discussion of staging despite its small depth.\n**B. Wide excision with sentinel node biopsy.** Clinically normal nodes do not settle the risk posed by ulceration at this depth. Her age warrants discussing procedural complications alongside staging benefits.\n**C. Whole-body CT before wide excision.** Computed tomography (CT) can investigate suspected distant spread, but routine imaging is low yield in asymptomatic clinical stage 1 disease.\n**D. Repeat primary biopsy to establish depth.** Transection could make tumor thickness uncertain, whereas her biopsy reached a clear deep margin and established the depth.\n\nTrap: Wide excision without nodal staging is tempting below a millimeter, but ulceration increases the risk of regional spread in this thickness range.\n\nReference · Hazzard 8e, Ch. 93, pp. 1467, 1468, 1469.",
+    "ref": "Hazzard 8e, Ch. 93, pp. 1467, 1468, 1469",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 93, pp. 1467, 1468, 1469",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Wide excision without nodal staging.** Very thin nonulcerated melanoma can be managed without nodal sampling, but this ulcerated lesion merits discussion of staging despite its small depth."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Wide excision with sentinel node biopsy.** Clinically normal nodes do not settle the risk posed by ulceration at this depth. Her age warrants discussing procedural complications alongside staging benefits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Whole-body CT before wide excision.** Computed tomography (CT) can investigate suspected distant spread, but routine imaging is low yield in asymptomatic clinical stage 1 disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeat primary biopsy to establish depth.** Transection could make tumor thickness uncertain, whereas her biopsy reached a clear deep margin and established the depth."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ulceration raises concern for nodal spread even in a thin melanoma. Discuss sentinel node biopsy at definitive excision with this fit older adult.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Wide excision without nodal staging is tempting below a millimeter, but ulceration increases the risk of regional spread in this thickness range.\n\nReference · Hazzard 8e, Ch. 93, pp. 1467, 1468, 1469."
+      }
+    ]
+  },
+  {
+    "id": "mcq-85faa3d149330765aa6aaf26",
+    "sourceIndex": 45134,
+    "kind": "practice",
+    "q": "A 79-year-old woman has sepsis. Her serum bicarbonate has fallen to 12 mmol/L. The anion gap is 22 mmol/L, arterial pH 7.40 and arterial carbon dioxide pressure 20 mmHg. Which acid–base disturbance is present?",
+    "o": [
+      "Metabolic acidosis with appropriate compensation",
+      "Metabolic acidosis with respiratory acidosis",
+      "Metabolic acidosis with respiratory alkalosis",
+      "Respiratory alkalosis with appropriate compensation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A normal pH can conceal metabolic acidosis with respiratory alkalosis. Carbon dioxide pressure below the expected compensatory range identifies the additional respiratory process.**\n\n**A. Metabolic acidosis with appropriate compensation.** A bicarbonate of 12 mmol/L predicts an arterial carbon dioxide pressure near 26 mmHg, appreciably above her measured value.\n**B. Metabolic acidosis with respiratory acidosis.** Superimposed respiratory acidosis would raise carbon dioxide pressure above the predicted range, whereas hers lies below it.\n**C. Metabolic acidosis with respiratory alkalosis.** The low bicarbonate reflects metabolic acidosis and the fall in carbon dioxide pressure exceeds the expected respiratory compensation.\n**D. Respiratory alkalosis with appropriate compensation.** Compensation for respiratory alkalosis lowers bicarbonate, but the decrease here is too large even for a chronic respiratory disturbance.\n\nTrap: Metabolic acidosis with appropriate compensation cannot explain a carbon dioxide pressure of 20 mmHg at this bicarbonate concentration.\n\nReference · Harrison 22e, Ch. 58, pp. 367, 368, 369.",
+    "ref": "Harrison 22e, Ch. 58, pp. 367, 368, 369",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 367, 368, 369",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Metabolic acidosis with appropriate compensation.** A bicarbonate of 12 mmol/L predicts an arterial carbon dioxide pressure near 26 mmHg, appreciably above her measured value."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Metabolic acidosis with respiratory acidosis.** Superimposed respiratory acidosis would raise carbon dioxide pressure above the predicted range, whereas hers lies below it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Metabolic acidosis with respiratory alkalosis.** The low bicarbonate reflects metabolic acidosis and the fall in carbon dioxide pressure exceeds the expected respiratory compensation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Respiratory alkalosis with appropriate compensation.** Compensation for respiratory alkalosis lowers bicarbonate, but the decrease here is too large even for a chronic respiratory disturbance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A normal pH can conceal metabolic acidosis with respiratory alkalosis. Carbon dioxide pressure below the expected compensatory range identifies the additional respiratory process.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Metabolic acidosis with appropriate compensation cannot explain a carbon dioxide pressure of 20 mmHg at this bicarbonate concentration.\n\nReference · Harrison 22e, Ch. 58, pp. 367, 368, 369."
+      }
+    ]
+  },
+  {
+    "id": "mcq-762f8ff6940059539cb8af8b",
+    "sourceIndex": 45135,
+    "kind": "practice",
+    "q": "A 78-year-old man with bipolar disorder reports fatigue and back pain. Repeat measurements show sodium 138, chloride 111 and bicarbonate 26 mmol/L. Total protein is 10.2 g/dL, albumin 4.2 g/dL and lipids are normal. Lithium is undetectable. Which mechanism best explains his anion gap?",
+    "o": [
+      "Accumulation of lithium ions",
+      "Reduced circulating albumin",
+      "Underestimation of sodium from hyperlipidemia",
+      "Accumulation of cationic immunoglobulins"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A very low anion gap with preserved albumin and excess nonalbumin protein suggests positively charged immunoglobulins.**\n\n**A. Accumulation of lithium ions.** Lithium toxicity can lower the gap by adding an unmeasured cation, but there is no detectable lithium in his sample.\n**B. Reduced circulating albumin.** Loss of albumin lowers the gap by removing unmeasured anions, but his albumin concentration is preserved.\n**C. Underestimation of sodium from hyperlipidemia.** Severe lipid elevation can distort electrolyte measurements and lower the gap, but his lipids are normal.\n**D. Accumulation of cationic immunoglobulins.** Subtracting chloride and bicarbonate from sodium leaves a very small gap. Excess positively charged protein could account for it alongside the raised total protein.\n\nTrap: Reduced albumin is a familiar cause of a low gap, but his high total protein with preserved albumin points to a different protein abnormality.\n\nReference · Harrison 22e, Ch. 58, p. 368.",
+    "ref": "Harrison 22e, Ch. 58, p. 368",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, p. 368",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Accumulation of lithium ions.** Lithium toxicity can lower the gap by adding an unmeasured cation, but there is no detectable lithium in his sample."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduced circulating albumin.** Loss of albumin lowers the gap by removing unmeasured anions, but his albumin concentration is preserved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Underestimation of sodium from hyperlipidemia.** Severe lipid elevation can distort electrolyte measurements and lower the gap, but his lipids are normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Accumulation of cationic immunoglobulins.** Subtracting chloride and bicarbonate from sodium leaves a very small gap. Excess positively charged protein could account for it alongside the raised total protein."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A very low anion gap with preserved albumin and excess nonalbumin protein suggests positively charged immunoglobulins.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced albumin is a familiar cause of a low gap, but his high total protein with preserved albumin points to a different protein abnormality.\n\nReference · Harrison 22e, Ch. 58, p. 368."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f904b4af12b81b1d86a37120",
+    "sourceIndex": 45136,
+    "kind": "practice",
+    "q": "A 76-year-old woman with previous thyroid surgery develops perioral tingling and carpal spasm. Ionized calcium is low. Total calcium remains normal. Arterial pH is 7.56 with carbon dioxide pressure 24 mmHg. Magnesium and vitamin D stores are normal and parathyroid hormone elevated. What caused the acute change?",
+    "o": [
+      "Increased calcium binding to albumin",
+      "Reduced parathyroid secretion after surgery",
+      "Magnesium depletion impairing hormone release",
+      "Vitamin D deficiency with secondary hyperparathyroidism"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Acute respiratory alkalosis increases calcium binding to albumin and can lower ionized calcium without a fall in total calcium.**\n\n**A. Increased calcium binding to albumin.** Her alkalemia with low carbon dioxide pressure favors a respiratory process. Increased protein binding explains the fall in free calcium despite normal total calcium.\n**B. Reduced parathyroid secretion after surgery.** Prior neck surgery raises suspicion of hypoparathyroidism, but the elevated parathyroid hormone concentration indicates a compensatory response.\n**C. Magnesium depletion impairing hormone release.** Severe magnesium deficiency can suppress parathyroid secretion, whereas her magnesium is normal and hormone secretion has increased.\n**D. Vitamin D deficiency with secondary hyperparathyroidism.** Vitamin D depletion can provoke a compensatory parathyroid response, but her vitamin D stores are normal.\n\nTrap: Reduced parathyroid secretion after surgery is tempting, but an elevated hormone level argues against failure of secretion.\n\nReference · Harrison 22e, Ch. 58, p. 376; Harrison 22e, Ch. 57, p. 365.",
+    "ref": "Harrison 22e, Ch. 58, p. 376; Harrison 22e, Ch. 57, p. 365",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, p. 376",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Increased calcium binding to albumin.** Her alkalemia with low carbon dioxide pressure favors a respiratory process. Increased protein binding explains the fall in free calcium despite normal total calcium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduced parathyroid secretion after surgery.** Prior neck surgery raises suspicion of hypoparathyroidism, but the elevated parathyroid hormone concentration indicates a compensatory response."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Magnesium depletion impairing hormone release.** Severe magnesium deficiency can suppress parathyroid secretion, whereas her magnesium is normal and hormone secretion has increased."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vitamin D deficiency with secondary hyperparathyroidism.** Vitamin D depletion can provoke a compensatory parathyroid response, but her vitamin D stores are normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute respiratory alkalosis increases calcium binding to albumin and can lower ionized calcium without a fall in total calcium.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reduced parathyroid secretion after surgery is tempting, but an elevated hormone level argues against failure of secretion.\n\nReference · Harrison 22e, Ch. 58, p. 376; Harrison 22e, Ch. 57, p. 365."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9b01b44d3e486289cf14b4eb",
+    "sourceIndex": 45137,
+    "kind": "practice",
+    "q": "A 79-year-old man with proteinuric kidney disease has recurrent potassium levels of 5.7 mmol/L on enalapril. He takes furosemide. Magnesium remains low despite replacement. He has no edema and his blood pressure falls from 112/68 to 86/54 mmHg on standing. Which oral treatment best permits continued renin–angiotensin system blockade?",
+    "o": [
+      "Patiromer",
+      "Sodium zirconium cyclosilicate",
+      "Sodium polystyrene sulfonate",
+      "A higher furosemide dose"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A potassium binder can preserve renin–angiotensin system blockade. Persistent hypomagnesemia weighs against patiromer and favors sodium zirconium cyclosilicate.**\n\n**A. Patiromer.** Patiromer can control chronic hyperkalemia but may worsen his persistent magnesium depletion.\n**B. Sodium zirconium cyclosilicate.** This binder exchanges sodium and hydrogen for intestinal potassium, allowing potassium removal without increasing his diuretic dose.\n**C. Sodium polystyrene sulfonate.** This resin may be needed when alternatives are unavailable, but its risk of intestinal necrosis favors the newer binders offered here.\n**D. A higher furosemide dose.** A loop diuretic can increase potassium loss in a volume-replete patient, but the marked orthostatic fall argues against further diuresis.\n\nTrap: Patiromer is an effective binder, but hypomagnesemia is an important adverse effect in someone whose magnesium remains low despite replacement.\n\nReference · Harrison 22e, Ch. 56, p. 361.",
+    "ref": "Harrison 22e, Ch. 56, p. 361",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch56",
+    "chapterTitle": "Harrison 22e ch. 56 – Fluid and Electrolyte Disturbances",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 56, p. 361",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Patiromer.** Patiromer can control chronic hyperkalemia but may worsen his persistent magnesium depletion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sodium zirconium cyclosilicate.** This binder exchanges sodium and hydrogen for intestinal potassium, allowing potassium removal without increasing his diuretic dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sodium polystyrene sulfonate.** This resin may be needed when alternatives are unavailable, but its risk of intestinal necrosis favors the newer binders offered here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A higher furosemide dose.** A loop diuretic can increase potassium loss in a volume-replete patient, but the marked orthostatic fall argues against further diuresis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A potassium binder can preserve renin–angiotensin system blockade. Persistent hypomagnesemia weighs against patiromer and favors sodium zirconium cyclosilicate.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Patiromer is an effective binder, but hypomagnesemia is an important adverse effect in someone whose magnesium remains low despite replacement.\n\nReference · Harrison 22e, Ch. 56, p. 361."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0cdd1370c2c007a2dab669d1",
+    "sourceIndex": 45138,
+    "kind": "practice",
+    "q": "A 74-year-old woman with chronic hypoparathyroidism after thyroidectomy takes calcium carbonate, calcitriol and cholecalciferol. She is asymptomatic. Corrected calcium is 9.9 mg/dL (reference 8.5 to 10.2), 25-hydroxyvitamin D is normal and urinary calcium is 310 mg in 24 hours. Which adjustment is most appropriate?",
+    "o": [
+      "Continue the current doses",
+      "Reduce the calcitriol dose",
+      "Increase the cholecalciferol dose",
+      "Change to calcium citrate"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In chronic hypoparathyroidism, titrate calcitriol to low-normal serum calcium. Higher concentrations increase urinary calcium loss and stone risk.**\n\n**A. Continue the current doses.** Unchanged doses could suit low-normal serum calcium with controlled urinary losses, but her urine calcium exceeds the target for women.\n**B. Reduce the calcitriol dose.** Her serum calcium is near the upper limit and urinary calcium is excessive. Lowering the active vitamin D dose moves her toward the low-normal target.\n**C. Increase the cholecalciferol dose.** Increasing nutritional vitamin D would address depleted stores, whereas her 25-hydroxyvitamin D is normal.\n**D. Change to calcium citrate.** Citrate is preferred in intestinal malabsorption, which typically produces low urinary calcium rather than her high excretion.\n\nTrap: Continuing the current doses because serum calcium is within the laboratory range overlooks the renal cost of aiming above low normal.\n\nReference · Harrison 22e, Ch. 57, pp. 365, 366.",
+    "ref": "Harrison 22e, Ch. 57, pp. 365, 366",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch57",
+    "chapterTitle": "Harrison 22e ch. 57 – Hypercalcemia and Hypocalcemia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 57, pp. 365, 366",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continue the current doses.** Unchanged doses could suit low-normal serum calcium with controlled urinary losses, but her urine calcium exceeds the target for women."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduce the calcitriol dose.** Her serum calcium is near the upper limit and urinary calcium is excessive. Lowering the active vitamin D dose moves her toward the low-normal target."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Increase the cholecalciferol dose.** Increasing nutritional vitamin D would address depleted stores, whereas her 25-hydroxyvitamin D is normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Change to calcium citrate.** Citrate is preferred in intestinal malabsorption, which typically produces low urinary calcium rather than her high excretion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In chronic hypoparathyroidism, titrate calcitriol to low-normal serum calcium. Higher concentrations increase urinary calcium loss and stone risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing the current doses because serum calcium is within the laboratory range overlooks the renal cost of aiming above low normal.\n\nReference · Harrison 22e, Ch. 57, pp. 365, 366."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5a7e742828c49943bb7c3c39",
+    "sourceIndex": 45139,
+    "kind": "practice",
+    "q": "A 75-year-old woman with seropositive rheumatoid arthritis has persistent neutropenia and splenomegaly. Arthritis began last year, without nodules. Neutropenia preceded methotrexate. Serial blood studies show an indolent clonal lymphocyte expansion. Which diagnosis best accounts for this combination?",
+    "o": [
+      "Felty syndrome",
+      "T-cell large granular lymphocyte leukemia",
+      "Methotrexate-induced marrow suppression",
+      "Diffuse large B-cell lymphoma"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**An indolent lymphocyte clone with neutropenia and splenomegaly early in rheumatoid arthritis suggests T-cell large granular lymphocyte leukemia.**\n\n**A. Felty syndrome.** The neutropenia and splenomegaly fit, but Felty syndrome typically complicates severe, longstanding nodular disease rather than early arthritis.\n**B. T-cell large granular lymphocyte leukemia.** The persistent clone accounts for both neutropenia and splenomegaly. This disorder can appear early in the course of rheumatoid arthritis.\n**C. Methotrexate-induced marrow suppression.** Drug therapy can cause leukopenia in rheumatoid arthritis, but her neutropenia predates the first dose.\n**D. Diffuse large B-cell lymphoma.** This is the commonest lymphoma subtype associated with rheumatoid arthritis, but the indolent circulating clone with neutropenia suggests a different lymphoproliferative disorder.\n\nTrap: Felty syndrome shares the blood and splenic findings, but the early presentation favors large granular lymphocyte leukemia.\n\nReference · Harrison 22e, Ch. 370, p. 2841.",
+    "ref": "Harrison 22e, Ch. 370, p. 2841",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch370",
+    "chapterTitle": "Harrison 22e ch. 370 – Rheumatoid Arthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 370, p. 2841",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Felty syndrome.** The neutropenia and splenomegaly fit, but Felty syndrome typically complicates severe, longstanding nodular disease rather than early arthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". T-cell large granular lymphocyte leukemia.** The persistent clone accounts for both neutropenia and splenomegaly. This disorder can appear early in the course of rheumatoid arthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Methotrexate-induced marrow suppression.** Drug therapy can cause leukopenia in rheumatoid arthritis, but her neutropenia predates the first dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diffuse large B-cell lymphoma.** This is the commonest lymphoma subtype associated with rheumatoid arthritis, but the indolent circulating clone with neutropenia suggests a different lymphoproliferative disorder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An indolent lymphocyte clone with neutropenia and splenomegaly early in rheumatoid arthritis suggests T-cell large granular lymphocyte leukemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Felty syndrome shares the blood and splenic findings, but the early presentation favors large granular lymphocyte leukemia.\n\nReference · Harrison 22e, Ch. 370, p. 2841."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e382fa30650b4449c55eab84",
+    "sourceIndex": 45140,
+    "kind": "practice",
+    "q": "A 76-year-old woman with rheumatoid arthritis has mild, stable parenchymal lung disease. Kidney and liver function are normal. Synovitis involves both wrists and eight finger joints, with high disease activity. She has never received disease-modifying treatment. Which regimen is preferred for her joints?",
+    "o": [
+      "Methotrexate alone",
+      "Hydroxychloroquine alone",
+      "Methotrexate with a biologic",
+      "Sulfasalazine alone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Methotrexate monotherapy is preferred for previously untreated rheumatoid arthritis with high disease activity. Mild stable lung disease does not by itself displace that choice.**\n\n**A. Methotrexate alone.** She needs initial treatment for highly active arthritis, and the mild stable pulmonary findings still allow methotrexate.\n**B. Hydroxychloroquine alone.** Hydroxychloroquine is a preferred initial option for low activity, whereas her joint disease is highly active.\n**C. Methotrexate with a biologic.** A biologic can be added after an inadequate response to maximally tolerated methotrexate, which she has yet to try.\n**D. Sulfasalazine alone.** Sulfasalazine can take precedence over methotrexate in low-activity disease, but that preference does not extend to her extensive synovitis.\n\nTrap: Hydroxychloroquine alone is tempting given the lung history, but low joint activity is the setting that favors it as initial treatment.\n\nReference · Hazzard 8e, Ch. 101, p. 1616.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1616",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1616",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Methotrexate alone.** She needs initial treatment for highly active arthritis, and the mild stable pulmonary findings still allow methotrexate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hydroxychloroquine alone.** Hydroxychloroquine is a preferred initial option for low activity, whereas her joint disease is highly active."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Methotrexate with a biologic.** A biologic can be added after an inadequate response to maximally tolerated methotrexate, which she has yet to try."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sulfasalazine alone.** Sulfasalazine can take precedence over methotrexate in low-activity disease, but that preference does not extend to her extensive synovitis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Methotrexate monotherapy is preferred for previously untreated rheumatoid arthritis with high disease activity. Mild stable lung disease does not by itself displace that choice.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Hydroxychloroquine alone is tempting given the lung history, but low joint activity is the setting that favors it as initial treatment.\n\nReference · Hazzard 8e, Ch. 101, p. 1616."
+      }
+    ]
+  },
+  {
+    "id": "mcq-440d52b0232c4ec449e5de37",
+    "sourceIndex": 45141,
+    "kind": "practice",
+    "q": "A 78-year-old woman with dry eyes and difficulty swallowing dry food has anti-Ro antibodies and an abnormal Schirmer test. Unstimulated saliva production is 0.7 mL in 15 minutes. A persistent painless swelling has developed anterior to one ear. Which investigation would be most informative now?",
+    "o": [
+      "Minor salivary gland biopsy",
+      "Salivary gland scintigraphy",
+      "Slit-lamp conjunctival staining",
+      "Parotid gland biopsy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Persistent enlargement of a parotid gland in suspected Sjögren syndrome favors sampling that gland because the differential includes neoplasia.**\n\n**A. Minor salivary gland biopsy.** A minor gland biopsy often documents salivary involvement, but it would not sample the new focal enlargement.\n**B. Salivary gland scintigraphy.** Scintigraphy can document salivary involvement, but her measured output is already low and the asymmetric swelling needs explanation.\n**C. Slit-lamp conjunctival staining.** Staining can document ocular involvement, which the abnormal Schirmer test already supports, without assessing the new swelling.\n**D. Parotid gland biopsy.** Her new unilateral enlargement warrants direct sampling of the affected gland. Even with sicca symptoms, a neoplasm remains possible.\n\nTrap: Minor salivary gland biopsy is the customary test for gland involvement, but the focal parotid swelling changes the biopsy site.\n\nReference · Hazzard 8e, Ch. 101, p. 1622.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1622",
+    "images": [],
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 101, p. 1622",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Minor salivary gland biopsy.** A minor gland biopsy often documents salivary involvement, but it would not sample the new focal enlargement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Salivary gland scintigraphy.** Scintigraphy can document salivary involvement, but her measured output is already low and the asymmetric swelling needs explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Slit-lamp conjunctival staining.** Staining can document ocular involvement, which the abnormal Schirmer test already supports, without assessing the new swelling."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Parotid gland biopsy.** Her new unilateral enlargement warrants direct sampling of the affected gland. Even with sicca symptoms, a neoplasm remains possible."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Persistent enlargement of a parotid gland in suspected Sjögren syndrome favors sampling that gland because the differential includes neoplasia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Minor salivary gland biopsy is the customary test for gland involvement, but the focal parotid swelling changes the biopsy site.\n\nReference · Hazzard 8e, Ch. 101, p. 1622."
+      }
+    ]
+  },
+  {
+    "id": "mcq-930b8ae70b9dd50531af6ee9",
+    "sourceIndex": 45142,
+    "kind": "practice",
+    "q": "A 78-year-old woman has fatigue, anemia and a creatinine rise from 0.9 to 3.1 mg/dL. Platelets are 38,000/µL, haptoglobin is undetectable and the blood film shows fragmented erythrocytes. Which investigations should be sent urgently to distinguish causes of the renal injury?",
+    "o": [
+      "Serum immunofixation and free light chains",
+      "Complement concentrations and glomerular autoantibodies",
+      "Von Willebrand factor protease activity and stool Shiga toxin",
+      "Serum creatine kinase and uric acid"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Kidney injury with thrombocytopenia and red cell fragmentation suggests thrombotic microangiopathy. Urgent evaluation includes testing for severe deficiency of the von Willebrand factor cleaving protease and for Shiga toxin-producing bacteria.**\n\n**A. Serum immunofixation and free light chains.** Myeloma can explain anemia and renal failure, but the fragmented erythrocytes and platelet consumption point to microangiopathy.\n**B. Complement concentrations and glomerular autoantibodies.** This panel targets inflammatory glomerular disease, whereas the combination of thrombocytopenia and hemolysis directs the first tests toward microangiopathy.\n**C. Von Willebrand factor protease activity and stool Shiga toxin.** Testing the von Willebrand factor cleaving protease and looking for toxin-producing organisms helps distinguish thrombotic thrombocytopenic purpura from infection-associated hemolytic uremic syndrome.\n**D. Serum creatine kinase and uric acid.** These help distinguish muscle breakdown from tumor lysis when phosphate rises and calcium falls, but neither explains this hemolytic blood film.\n\nTrap: Complement testing may become relevant in atypical hemolytic uremic syndrome, but the blood film first calls for urgent evaluation of thrombotic microangiopathy.\n\nReference · Harrison 22e, Ch. 321, p. 2381.",
+    "ref": "Harrison 22e, Ch. 321, p. 2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, p. 2381",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum immunofixation and free light chains.** Myeloma can explain anemia and renal failure, but the fragmented erythrocytes and platelet consumption point to microangiopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Complement concentrations and glomerular autoantibodies.** This panel targets inflammatory glomerular disease, whereas the combination of thrombocytopenia and hemolysis directs the first tests toward microangiopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Von Willebrand factor protease activity and stool Shiga toxin.** Testing the von Willebrand factor cleaving protease and looking for toxin-producing organisms helps distinguish thrombotic thrombocytopenic purpura from infection-associated hemolytic uremic syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum creatine kinase and uric acid.** These help distinguish muscle breakdown from tumor lysis when phosphate rises and calcium falls, but neither explains this hemolytic blood film."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Kidney injury with thrombocytopenia and red cell fragmentation suggests thrombotic microangiopathy. Urgent evaluation includes testing for severe deficiency of the von Willebrand factor cleaving protease and for Shiga toxin-producing bacteria.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Complement testing may become relevant in atypical hemolytic uremic syndrome, but the blood film first calls for urgent evaluation of thrombotic microangiopathy.\n\nReference · Harrison 22e, Ch. 321, p. 2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-fffebbf915ef5425b0154b63",
+    "sourceIndex": 45143,
+    "kind": "practice",
+    "q": "An 82-year-old man with prostatic enlargement and chronic hesitancy has flank pain. Creatinine doubles over two days despite urine output of 1.4 L daily. Ultrasound shows new right hydroureteronephrosis, a small left kidney with a thin cortex and minimal postvoid residual. He is euvolemic. What best explains the deterioration?",
+    "o": [
+      "Urinary retention from prostate disease",
+      "Reduced renal perfusion from volume depletion",
+      "Bilateral ureteric obstruction by a pelvic tumor",
+      "Obstruction of the right ureter"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Partial ureteric obstruction can preserve urine output. Obstructing one ureter can markedly impair filtration when the other kidney is chronically damaged.**\n\n**A. Urinary retention from prostate disease.** Hesitancy supports prostate disease, but the bladder empties well and the new dilation is unilateral.\n**B. Reduced renal perfusion from volume depletion.** Fluid loss could cause prerenal azotemia, but examination indicates adequate volume and imaging shows new collecting system dilation.\n**C. Bilateral ureteric obstruction by a pelvic tumor.** A pelvic mass could compress both ureters, but dilation is confined to one side and the opposite kidney is chronically small.\n**D. Obstruction of the right ureter.** The new upstream dilation points to obstruction on the right. The small left kidney limits compensation even though urine still passes.\n\nTrap: Requiring bilateral ureteric obstruction assumes comparable function in both kidneys and overlooks the atrophic left kidney.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2380, 2381.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378, 2380, 2381",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378, 2380, 2381",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urinary retention from prostate disease.** Hesitancy supports prostate disease, but the bladder empties well and the new dilation is unilateral."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduced renal perfusion from volume depletion.** Fluid loss could cause prerenal azotemia, but examination indicates adequate volume and imaging shows new collecting system dilation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bilateral ureteric obstruction by a pelvic tumor.** A pelvic mass could compress both ureters, but dilation is confined to one side and the opposite kidney is chronically small."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obstruction of the right ureter.** The new upstream dilation points to obstruction on the right. The small left kidney limits compensation even though urine still passes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Partial ureteric obstruction can preserve urine output. Obstructing one ureter can markedly impair filtration when the other kidney is chronically damaged.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Requiring bilateral ureteric obstruction assumes comparable function in both kidneys and overlooks the atrophic left kidney.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2380, 2381."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1e09f807616061a4f54dd868",
+    "sourceIndex": 45144,
+    "kind": "practice",
+    "q": "A 76-year-old man weighing 60 kg is hospitalized with acute kidney injury. His team is planning nutritional support. He is clinically stable, without excess catabolism or dialysis. Poststroke dysphagia prevents oral feeding but he tolerates gastric feeding. Which daily protein prescription is most appropriate?",
+    "o": [
+      "Enteral feeding with 84 g",
+      "Enteral feeding with 54 g",
+      "Parenteral feeding with 60 g",
+      "Enteral feeding with 102 g"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Noncatabolic acute kidney injury without dialysis calls for 0.8 to 1.0 g/kg of protein daily. Use the enteral route when swallowing is unsafe and the gut functions.**\n\n**A. Enteral feeding with 84 g.** This amount falls in the dialysis range for his weight, but he is recovering without dialysis.\n**B. Enteral feeding with 54 g.** At 60 kg this supplies 0.9 g/kg daily, within the range for his noncatabolic state, and his stomach tolerates feeding.\n**C. Parenteral feeding with 60 g.** The amount suits his weight, but inability to swallow favors tube feeding when the gut can be used.\n**D. Enteral feeding with 102 g.** This reaches the upper target for hypercatabolic patients receiving continuous kidney replacement therapy, neither of which applies here.\n\nTrap: Parenteral feeding with 60 g meets his protein requirement, but dysphagia does not prevent enteral delivery.\n\nReference · Harrison 22e, Ch. 321, pp. 2383, 2384.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2383, 2384",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2383, 2384",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Enteral feeding with 84 g.** This amount falls in the dialysis range for his weight, but he is recovering without dialysis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Enteral feeding with 54 g.** At 60 kg this supplies 0.9 g/kg daily, within the range for his noncatabolic state, and his stomach tolerates feeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Parenteral feeding with 60 g.** The amount suits his weight, but inability to swallow favors tube feeding when the gut can be used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Enteral feeding with 102 g.** This reaches the upper target for hypercatabolic patients receiving continuous kidney replacement therapy, neither of which applies here."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Noncatabolic acute kidney injury without dialysis calls for 0.8 to 1.0 g/kg of protein daily. Use the enteral route when swallowing is unsafe and the gut functions.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Parenteral feeding with 60 g meets his protein requirement, but dysphagia does not prevent enteral delivery.\n\nReference · Harrison 22e, Ch. 321, pp. 2383, 2384."
+      }
+    ]
+  },
+  {
+    "id": "mcq-91c4790c8bb7950bd79669af",
+    "sourceIndex": 45145,
+    "kind": "practice",
+    "q": "A 72-year-old man develops urinary frequency during chemotherapy. Creatinine rises from 0.9 to 1.5 mg/dL. He received ifosfamide. Urine output is 4 L daily. Bicarbonate is 16 mmol/L, potassium 3.0 mmol/L and anion gap normal. He has normoglycemic glycosuria and phosphaturia. Where is the principal defect?",
+    "o": [
+      "Proximal tubular reabsorption",
+      "Distal urinary acidification",
+      "Glomerular filtration barrier",
+      "Bladder mucosal integrity"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Glucose and phosphate wasting together with normal-gap acidosis indicate generalized proximal tubular dysfunction, a recognized complication of ifosfamide.**\n\n**A. Proximal tubular reabsorption.** Loss of filtered glucose and phosphate localizes the injury to the proximal tubule. Ifosfamide can cause this syndrome with hypokalemia and polyuria.\n**B. Distal urinary acidification.** A distal acidification defect can cause hypokalemic normal-gap acidosis, but does not account for the combined urinary glucose and phosphate losses.\n**C. Glomerular filtration barrier.** Glomerular injury would favor substantial albumin loss, whereas this pattern involves urinary loss of glucose and phosphate.\n**D. Bladder mucosal integrity.** Ifosfamide can also cause hemorrhagic cystitis, which would explain gross hematuria rather than these solute losses.\n\nTrap: Distal acidification failure fits the potassium and bicarbonate results, but glycosuria with normal blood glucose points upstream.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2380; Harrison 22e, Ch. 58, p. 372; Harrison 22e, Ch. 80, p. 597.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2377, 2380; Harrison 22e, Ch. 58, p. 372; Harrison 22e, Ch. 80, p. 597",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2377, 2380",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Proximal tubular reabsorption.** Loss of filtered glucose and phosphate localizes the injury to the proximal tubule. Ifosfamide can cause this syndrome with hypokalemia and polyuria."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Distal urinary acidification.** A distal acidification defect can cause hypokalemic normal-gap acidosis, but does not account for the combined urinary glucose and phosphate losses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Glomerular filtration barrier.** Glomerular injury would favor substantial albumin loss, whereas this pattern involves urinary loss of glucose and phosphate."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bladder mucosal integrity.** Ifosfamide can also cause hemorrhagic cystitis, which would explain gross hematuria rather than these solute losses."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Glucose and phosphate wasting together with normal-gap acidosis indicate generalized proximal tubular dysfunction, a recognized complication of ifosfamide.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Distal acidification failure fits the potassium and bicarbonate results, but glycosuria with normal blood glucose points upstream.\n\nReference · Harrison 22e, Ch. 321, pp. 2377, 2380; Harrison 22e, Ch. 58, p. 372; Harrison 22e, Ch. 80, p. 597."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a4dda5cd34ace6993611b98e",
+    "sourceIndex": 45146,
+    "kind": "practice",
+    "q": "A 76-year-old man has daily fevers for seven weeks. Investigation including cultures and temporal artery biopsy is unrevealing. PET/CT shows increased marrow uptake. The scan was obtained during fever, uptake is diffuse and blood counts remain normal. He is stable with no new findings. What is the best next step?",
+    "o": [
+      "Plan serial clinical reassessment",
+      "Arrange a bone marrow biopsy",
+      "Repeat the metabolic scan",
+      "Start empirical antibacterial therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Fever can increase diffuse bone marrow uptake nonspecifically. After a thorough negative evaluation, a stable patient without new clues is best followed clinically.**\n\n**A. Plan serial clinical reassessment.** No new localizing features have emerged and he remains well between fevers, so follow-up can guide targeted testing if the picture changes.\n**B. Arrange a bone marrow biopsy.** Marrow sampling has low yield without a specific clinical clue, and diffuse uptake during fever can reflect cytokine activity.\n**C. Repeat the metabolic scan.** A new localizing symptom could justify repeating imaging, but his scan was already performed during active inflammation and nothing has changed.\n**D. Start empirical antibacterial therapy.** Hemodynamic instability or neutropenia could justify immediate antibiotics, but his circulation and blood counts remain normal.\n\nTrap: Bone marrow biopsy is tempting because of the scan, but fever itself can increase tracer uptake throughout the marrow.\n\nReference · Harrison 22e, Ch. 22, pp. 153, 154, 155.",
+    "ref": "Harrison 22e, Ch. 22, pp. 153, 154, 155",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch22",
+    "chapterTitle": "Harrison 22e ch. 22 – Fever of Unknown Origin",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 22, pp. 153, 154, 155",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Plan serial clinical reassessment.** No new localizing features have emerged and he remains well between fevers, so follow-up can guide targeted testing if the picture changes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange a bone marrow biopsy.** Marrow sampling has low yield without a specific clinical clue, and diffuse uptake during fever can reflect cytokine activity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the metabolic scan.** A new localizing symptom could justify repeating imaging, but his scan was already performed during active inflammation and nothing has changed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start empirical antibacterial therapy.** Hemodynamic instability or neutropenia could justify immediate antibiotics, but his circulation and blood counts remain normal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fever can increase diffuse bone marrow uptake nonspecifically. After a thorough negative evaluation, a stable patient without new clues is best followed clinically.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bone marrow biopsy is tempting because of the scan, but fever itself can increase tracer uptake throughout the marrow.\n\nReference · Harrison 22e, Ch. 22, pp. 153, 154, 155."
+      }
+    ]
+  },
+  {
+    "id": "mcq-53f29ba624a09b4ecc24a71b",
+    "sourceIndex": 45147,
+    "kind": "practice",
+    "q": "A 77-year-old woman with lung cancer becomes acutely breathless shortly after stenting for malignant superior vena cava obstruction. Her facial edema is subsiding. She develops orthopnea and bilateral crackles. Echocardiography shows normal right ventricular size and a normal pericardium. What is the most likely cause?",
+    "o": [
+      "Recurrent caval obstruction",
+      "Acute pulmonary embolism",
+      "Acute cardiogenic pulmonary edema",
+      "Malignant pericardial tamponade"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Restoring venous return abruptly after superior vena cava stenting can precipitate heart failure and pulmonary edema.**\n\n**A. Recurrent caval obstruction.** Renewed obstruction would favor increasing facial and upper limb edema, whereas her facial swelling is subsiding.\n**B. Acute pulmonary embolism.** Embolism can complicate stenting, but the diffuse crackles and orthopnea favor congestion over acute right ventricular overload.\n**C. Acute cardiogenic pulmonary edema.** Restoration of venous return can overwhelm cardiac reserve. New orthopnea and bilateral crackles fit pulmonary congestion.\n**D. Malignant pericardial tamponade.** Lung cancer can involve the pericardium, but echocardiography shows no effusion to account for her deterioration.\n\nTrap: Pulmonary embolism is a recognized complication of stenting, but sudden orthopnea and crackles as venous drainage improves favor pulmonary edema.\n\nReference · Harrison 22e, Ch. 80, pp. 585, 586, 587; Harrison 22e, Ch. 264, pp. 1982, 1983; Harrison 22e, Ch. 290, p. 2158.",
+    "ref": "Harrison 22e, Ch. 80, pp. 585, 586, 587; Harrison 22e, Ch. 264, pp. 1982, 1983; Harrison 22e, Ch. 290, p. 2158",
+    "images": [],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 80, pp. 585, 586, 587",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Recurrent caval obstruction.** Renewed obstruction would favor increasing facial and upper limb edema, whereas her facial swelling is subsiding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute pulmonary embolism.** Embolism can complicate stenting, but the diffuse crackles and orthopnea favor congestion over acute right ventricular overload."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute cardiogenic pulmonary edema.** Restoration of venous return can overwhelm cardiac reserve. New orthopnea and bilateral crackles fit pulmonary congestion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Malignant pericardial tamponade.** Lung cancer can involve the pericardium, but echocardiography shows no effusion to account for her deterioration."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Restoring venous return abruptly after superior vena cava stenting can precipitate heart failure and pulmonary edema.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pulmonary embolism is a recognized complication of stenting, but sudden orthopnea and crackles as venous drainage improves favor pulmonary edema.\n\nReference · Harrison 22e, Ch. 80, pp. 585, 586, 587; Harrison 22e, Ch. 264, pp. 1982, 1983; Harrison 22e, Ch. 290, p. 2158."
+      }
+    ]
+  },
+  {
+    "id": "mcq-5f207c8eb28e462a89c0e77c",
+    "sourceIndex": 45148,
+    "kind": "practice",
+    "q": "A 75-year-old man receives insulin and fluids for diabetic ketoacidosis after gastroenteritis. Bicarbonate remains 15 mmol/L. After several liters of isotonic saline, sodium is 140 mmol/L and chloride 115 mmol/L. Albumin, blood ketones and lactate are normal. He had vomiting without diarrhea. What best explains the persistent acidosis?",
+    "o": [
+      "Continued accumulation of ketoacids",
+      "Ongoing lactic acid production from hypoperfusion",
+      "Gastrointestinal loss of bicarbonate",
+      "Chloride loading during resuscitation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**A normal anion gap with high chloride after substantial saline administration can explain persistent acidosis during recovery from diabetic ketoacidosis.**\n\n**A. Continued accumulation of ketoacids.** Ongoing ketoacid accumulation would raise the anion gap and blood ketones, whereas both have normalized.\n**B. Ongoing lactic acid production from hypoperfusion.** Poor perfusion can raise lactate, but his lactate has normalized and there is no excess anion gap.\n**C. Gastrointestinal loss of bicarbonate.** Diarrhea could produce a normal-gap acidosis, but there has been no intestinal fluid loss.\n**D. Chloride loading during resuscitation.** Subtracting chloride and bicarbonate from sodium leaves a normal anion gap. The high chloride after large saline volumes accounts for the residual acidosis.\n\nTrap: Continued accumulation of ketoacids is tempting because bicarbonate remains low, but ketones have cleared and the gap has closed.\n\nReference · Harrison 22e, Ch. 58, pp. 368, 369, 370, 372.",
+    "ref": "Harrison 22e, Ch. 58, pp. 368, 369, 370, 372",
+    "images": [],
+    "topic": 69,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch58",
+    "chapterTitle": "Harrison 22e ch. 58 – Acidosis and Alkalosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 58, pp. 368, 369, 370, 372",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Continued accumulation of ketoacids.** Ongoing ketoacid accumulation would raise the anion gap and blood ketones, whereas both have normalized."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ongoing lactic acid production from hypoperfusion.** Poor perfusion can raise lactate, but his lactate has normalized and there is no excess anion gap."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Gastrointestinal loss of bicarbonate.** Diarrhea could produce a normal-gap acidosis, but there has been no intestinal fluid loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chloride loading during resuscitation.** Subtracting chloride and bicarbonate from sodium leaves a normal anion gap. The high chloride after large saline volumes accounts for the residual acidosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A normal anion gap with high chloride after substantial saline administration can explain persistent acidosis during recovery from diabetic ketoacidosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continued accumulation of ketoacids is tempting because bicarbonate remains low, but ketones have cleared and the gap has closed.\n\nReference · Harrison 22e, Ch. 58, pp. 368, 369, 370, 372."
+      }
+    ]
+  },
+  {
+    "id": "mcq-7c0737168014b902f78faa35",
+    "sourceIndex": 45149,
+    "kind": "practice",
+    "q": "A 78-year-old woman developed severe acute kidney injury during septic shock. She left hospital off dialysis. At three months creatinine is back to baseline, urine output is normal and she has no edema. Which urine measurement would be most helpful for assessing her kidneys now?",
+    "o": [
+      "Urine albumin-to-creatinine ratio",
+      "Fractional excretion of sodium",
+      "Urine output after intravenous furosemide",
+      "Urinary tubular epithelial cell count"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Recovery from dialysis-requiring acute kidney injury leaves substantial risk of progressive chronic kidney disease. Measuring albuminuria helps stratify that risk.**\n\n**A. Urine albumin-to-creatinine ratio.** Albuminuria after acute injury can identify higher progression risk despite apparent recovery of filtration.\n**B. Fractional excretion of sodium.** This can support prerenal physiology during an acute decline, whereas she has recovered filtration and needs long-term risk assessment.\n**C. Urine output after intravenous furosemide.** A poor diuretic response can predict worsening during oliguric acute injury, but she now has normal urine output.\n**D. Urinary tubular epithelial cell count.** Tubular cells can help gauge severity during active injury, but her creatinine has returned to baseline and the question is subsequent progression.\n\nTrap: Urine output after intravenous furosemide is prognostic during oliguria, but that phase ended before this follow-up visit.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2381, 2382, 2385.",
+    "ref": "Harrison 22e, Ch. 321, pp. 2378, 2381, 2382, 2385",
+    "images": [],
+    "topic": 83,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch321",
+    "chapterTitle": "Harrison 22e ch. 321 – Acute Kidney Injury",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 321, pp. 2378, 2381, 2382, 2385",
+      "outcome": "VERIFIED",
+      "release": "v947",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urine albumin-to-creatinine ratio.** Albuminuria after acute injury can identify higher progression risk despite apparent recovery of filtration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fractional excretion of sodium.** This can support prerenal physiology during an acute decline, whereas she has recovered filtration and needs long-term risk assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urine output after intravenous furosemide.** A poor diuretic response can predict worsening during oliguric acute injury, but she now has normal urine output."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Urinary tubular epithelial cell count.** Tubular cells can help gauge severity during active injury, but her creatinine has returned to baseline and the question is subsequent progression."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Recovery from dialysis-requiring acute kidney injury leaves substantial risk of progressive chronic kidney disease. Measuring albuminuria helps stratify that risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urine output after intravenous furosemide is prognostic during oliguria, but that phase ended before this follow-up visit.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2381, 2382, 2385."
+      }
+    ]
   }
 ]
