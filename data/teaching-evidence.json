@@ -261527,6 +261527,408 @@
       "locator": "p. 1066",
       "firstSix": "Synovial fluid cell counts are 90",
       "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
+    },
+    "question/mcq-14024c36301bd94117cfdcb6/option/1@87317dd24db6f0d3722b75167b1fb6265e6d440b10b421be07f8799c3925bf8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "If this is not possible then",
+      "sha256": "2f941c14d08d6a76310f4ec36b64353fa71f7f6ddc97eb99e3a7584f53041693"
+    },
+    "question/mcq-14024c36301bd94117cfdcb6/option/1@f2f1efce50ebdf12a8383d814cc0735bccd66c4d7cb3c73499af882dab1cea33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Elective surgery is best avoided for",
+      "sha256": "89c60a7bdb72ed4c6a841f717b116134843721bfcce724f16f77c9294e5e935b"
+    },
+    "question/mcq-14495b2b993ed80a455dcf47/trap@5bf9cb1914b2cb2c7f12c83016a5e19c9acd859370004df50ab486c95106e591": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "question/mcq-2a6291bad9a3b4e07c81b32e/option/3@b602f97511ca97f119cf320647faf0770e666f2aa9e02f289c93e55b9d23ae93": {
+      "source": "exam-cited/Dementia - Lancet Commission 2020 (corrected version - use this).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "People in more cognitively demanding jobs",
+      "sha256": "13152e0b8af2acac46891726466b3ce4f8e71227e464bdc0b5854b237cfb82ec"
+    },
+    "question/mcq-3929e741ee0d01c333a58865/option/2@4926b6a2814885931e7d83485b198f2ea3e6fc95b18c76c4f5f543bebc67aa66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "In fact there is evidence that",
+      "sha256": "1d44f9fd0c1d6854a5e6c4325e032d8da204718956ba16645555db75f7844a69"
+    },
+    "question/mcq-3929e741ee0d01c333a58865/option/2@ab94ad865d2878d8c4e64d631a2642dd5562c1b9cc2946d527b7bc49d8f80051": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "These findings also need to be",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
+    },
+    "question/mcq-3929e741ee0d01c333a58865/trap@f13e08b8c9ebbfb1693ad16cc8be1a84054c472f7265066df6b0cef88002c8ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 636",
+      "firstSix": "These findings also need to be",
+      "sha256": "6983a7b7fed8342aa0a867969c2f6944bc8119995daecb078ffcd2c523c4b756"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/opening@21ab338b02f6026aa8c845269b0ec4e7e1d3544eb30419c1a5f147186be760e2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "High-output failure is cause of heart",
+      "sha256": "7ddb629e30d407210edc7a0998509e220ba742be0c43e3cb4fa12c5b03de69bf"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/opening@e233bfa42bbd07dd00a7231a3ffd488220917800a5c5578d94ef150c076ad155": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Potential causes of high-output failure include",
+      "sha256": "40f533c024dcd68a8ad8a396b6884017192b2322c70f5efe9c2af198e44278af"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/option/0@1594be87c72ccc0397d0588062729f5a0215fa288fbe7672c3efce3951d83763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "TABLE 76-4 COMMON PRECIPITANTS OF HEART",
+      "sha256": "6ffe74e7e67cbbec80b755396664e66c85479ee2c1bbf33ec2eb2e0fc838e06b"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/option/0@d3e2612a8be140b63b8bc181515e39c647e6f443d40e5ade251c970125149830": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Potential causes of high-output failure include",
+      "sha256": "40f533c024dcd68a8ad8a396b6884017192b2322c70f5efe9c2af198e44278af"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/option/1@724489656daf5e6e567e19cd826568c933bfda44b2b7892771164c137af326f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2607",
+      "firstSix": "Wet beriberi presents primarily with cardiovascular",
+      "sha256": "7b0d04a7419c7d82a5a80e62311932c625ea8617fff3bf0aad8ff66ad2c9fd47"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/option/1@77502b0a891958a8eb6f31e5986b645ce953201daf3366f156f6d8da065f6864": {
+      "source": "Harrison 22e",
+      "locator": "p. 2605",
+      "firstSix": "Thiamine Beriberi neuropathy muscle weakness and",
+      "sha256": "6587e446b942a056ed1998bdf2078a44de5870e706f3e2f22a119ad4c3f46d42"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/option/2@f68fa7985daf43b31471f73203ea68467a74d3472a6820372a588a4c37f45c27": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1171",
+      "firstSix": "Similarly restrictive cardiomyopathy most commonly owing",
+      "sha256": "3bdf38ed52de92a68ec69a309af1e2cc4a14abcc73e00237af305898346ec1c7"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/option/3@92f537ee096b9eff85bb9d933c06cdcb1bac869de3231a101781bc90faab33d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Potential causes of high-output failure include",
+      "sha256": "40f533c024dcd68a8ad8a396b6884017192b2322c70f5efe9c2af198e44278af"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c/trap@d603196caba715abe513ae551cc2f7d2946767bc24823a6e9515c17d6645ae69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1172",
+      "firstSix": "Potential causes of high-output failure include",
+      "sha256": "40f533c024dcd68a8ad8a396b6884017192b2322c70f5efe9c2af198e44278af"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/opening@02fe127e3aa29ef73613681f17a08ac9b5cf2059e5023d5dd564caafb23602a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/opening@8b354b1c0f40c768752f598e43227bded299f9e97a5105ce09bb22d62ddaf43d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/option/0@867b6a023f2949befc5be6b9c9303ed2fcb9bea1bb3c0a4a34e6db329329d199": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/option/1@72d1ce386b70cfba844dd184a1898b33ccd11de7b25c627b88d199e2717c4b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/option/2@843bbbbc8d6ecf881825ca725e1bf80758cadf32a282d3561906e1235e0f5433": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/option/3@1966211868a2409005963389765c1a940c8d6e6532fdcdd3e963bc1b5cc9b954": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/option/3@852a0f600ab7afd758c9f82d635908314de9beeb02728977d921d4a61322e19e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "question/mcq-62e56f371adcced9c24300a2/trap@68acd5b06d4c9f7b1dae95794eb9aa24bbb5e8314d8cb6a877a04ec57756a85f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "No evidence exists for use of",
+      "sha256": "46b9c7c9bc422e8a0616f5ef8a511ac270b28831b26c8d8eed060d72c28d2967"
+    },
+    "question/mcq-7bd5c333fb742a1192c41f33/opening@6750906181bc342e74ac3f0b3eed6674ae30b3583f4f459d604f31077051e658": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1296",
+      "firstSix": "While dialysis patients should understand that",
+      "sha256": "ea9a868b51bf06166698df16cfe2ed8e89d8806a262b44e041df36ff1e13de63"
+    },
+    "question/mcq-7bd5c333fb742a1192c41f33/opening@e438a95cd4ce3c9610acc3dc5890a66e6e6bc9a12bb84f34854c0af7f08a4724": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1296",
+      "firstSix": "While dialysis patients should understand that",
+      "sha256": "ea9a868b51bf06166698df16cfe2ed8e89d8806a262b44e041df36ff1e13de63"
+    },
+    "question/mcq-7bd5c333fb742a1192c41f33/trap@81d9b33949a6f6b6a2d9492149f9369dc6a617e1197f0cbd7d58cbcafd133d47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1296",
+      "firstSix": "While dialysis patients should understand that",
+      "sha256": "ea9a868b51bf06166698df16cfe2ed8e89d8806a262b44e041df36ff1e13de63"
+    },
+    "question/mcq-7e29198920ca95a14795d359/opening@19d71b04cef27cc236c6c8c589b73781f262d8f4eab9373583df5b68f2e32e4e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-7e29198920ca95a14795d359/opening@5ef77b6e525abcad262e0f506e8de9c7f1092a3a130b04bdbd08fd5b6649c48d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-7e29198920ca95a14795d359/option/0@290b7e87d7cad96689028f2ee82cc2e83ef3749fb39b1f5fd721ff15f18d0fc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-7e29198920ca95a14795d359/option/0@2a4e6f891206720b5d76cee193f6ae582475aa349e0811429369657e047911e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-7e29198920ca95a14795d359/option/1@7b07ae22ed7805187c0ff5e1758e8d7bfac6e6a728d60083cd7abe3166c786d0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-7e29198920ca95a14795d359/option/2@1bfe59fe5976fa8c8ea341e09d56ffbb251b553283b658cedea3e982689278a1": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "TABLE 436-7 Features That Distinguish Generalized",
+      "sha256": "9210bc80a30311cf32cd6476a3ce6d72bed19ac1ce1780dc893f3ce4e1ae20c6"
+    },
+    "question/mcq-7e29198920ca95a14795d359/option/2@a1991c981646841a27019adeb9e9067dc4d7ec36ad3c3968b4e192894c7a4c25": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "TABLE 436-7 Features That Distinguish Generalized",
+      "sha256": "9210bc80a30311cf32cd6476a3ce6d72bed19ac1ce1780dc893f3ce4e1ae20c6"
+    },
+    "question/mcq-7e29198920ca95a14795d359/option/3@627eb3adcaaf8658b6c2a925e36bbd3ccd37d241c9bf209fc46dc6f6e3539779": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-7e29198920ca95a14795d359/trap@620c40b21ae2fd6c72944ddfdbb1455beb1a1c5b9aba853855c5d03d5a9c29d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3419",
+      "firstSix": "Duration of unconsciousness Minutes Seconds Duration",
+      "sha256": "eed11005923897137fbfbef92911e9c3063d8cc6959cb6857a62827c161bdd33"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79/opening@4813939b9792e1cd8c492b07b818a5c967a32870f98ff607a90536e9392ea9fe": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79/opening@ba199a69f5a6b216e518f95de0f3d10466a958e407b7a522c08be7d1cd51ae61": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א15 אינו רוצה שחייו יוארכו יש",
+      "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79/trap@ff78ad00b07e5cebcac8c4ca011eb5b5cd3b587275b4456c4ba21543c4d119e4": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
+      "sha256": "7ac99170c086d3138e9a831902608c0e4531b9d7a21f8a8bb28d4e6030ab66aa"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/opening@0218dcde9fae823eb1174f1bc8d148f476c81ccd269ca5ee3a8008c5c1c77ef2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/opening@f3bdaebcd9837fc3d0ace10032b8e0f4b0b8807872397d648c66f7cbc4ebff79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 883",
+      "firstSix": "The hypoactive form of delirium is",
+      "sha256": "2ea3188b4fc9410c07026c184b2c63f44fb44042f7956e97960968109123abea"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/option/0@34492130245f908934bebf50e0cd8cba2821d2d46b1e674c4f7ad345fcabde92": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/option/1@2ba4c60d61255150ac00ede48caf8a730d20a76d53e8e129d450745db0896b01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/option/2@5b849f6ca45aa71b877334533f605cbe6cc84ffb969bfe5d114ff2f525841a69": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/option/3@f5a513fe84090d0fdc80634f1bb6270188b69f7519dbba1793a8deda47dad72f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 886",
+      "firstSix": "TABLE 58-4 DIFFERENTIAL DIAGNOSIS OF ALTERED",
+      "sha256": "40bd47225540b078595442f956ede23a3916e0937f7a892d1d1da73f3661d27b"
+    },
+    "question/mcq-951c823a478f4026c20d4bad/trap@bb422c50ddc5440a48a132c7e30e41cbbec84aa1c16fb7268ab1b7bfe3a9f471": {
+      "source": "Hazzard 8e",
+      "locator": "p. 880",
+      "firstSix": "The CAM algorithm relies on the",
+      "sha256": "36beb1d3857076c3a359c2246077ef5193ceb1e72af16e49caada65e1f2f3f99"
+    },
+    "question/mcq-95f642a729895dc17239d748/opening@7041a423466216eecd62ed8243b2bbc9035413bb5be0d516a5423445370dcf30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Thus clinicians may misinterpret incontinence in",
+      "sha256": "73c25511349e158ec9e178a27a1d8e87f56083e98247f858e0a4deb3885faff2"
+    },
+    "question/mcq-95f642a729895dc17239d748/opening@992b7621526d25ceadcfd43b1901f2ba850baa56aa6da04fc21b0b8cdead673b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Through their effects on the autonomic",
+      "sha256": "9d7db6599f3a21114800b10cbd9389c2184cd2dbac58167d6e9969ebdc8f642e"
+    },
+    "question/mcq-95f642a729895dc17239d748/option/0@6f5bb3602e20da3430ef432ff27244c5f4b4cd9b52af963a3da6435381bcf6b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Consider potential alternatives a dose reduction",
+      "sha256": "85e92746d959623c863150dc854c2af9244d012b4c7ef90025a58a066bdc0295"
+    },
+    "question/mcq-95f642a729895dc17239d748/option/1@377bb189985a4fbcd1316fc3eb23f2c96e87ec2301666647e6d1fdefd5839311": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "In addition the use of anticholinergic",
+      "sha256": "f8e423f5c3be7136ec5eeaf19bf6c016d4dbfc55236dceceeac5f2db6c72f810"
+    },
+    "question/mcq-95f642a729895dc17239d748/option/2@6076014e2b4ea2b9027d46c120382c32fc89e869aad55485ef5cd87130a98eb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Thus clinicians may misinterpret incontinence in",
+      "sha256": "73c25511349e158ec9e178a27a1d8e87f56083e98247f858e0a4deb3885faff2"
+    },
+    "question/mcq-95f642a729895dc17239d748/option/3@eb14a9da051a3fad8151b5cc7c1883204efe29537fa75a3e6faa458902fe35d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Write a list of drugs that",
+      "sha256": "9b0e9105151074f38ef0427f47965bc85fbcd60039481544bf50e05917c808da"
+    },
+    "question/mcq-95f642a729895dc17239d748/trap@3eef854f41de7e7f7b5f1059afce19693282b166204b8408798ee15afb2709a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 306",
+      "firstSix": "Thus clinicians may misinterpret incontinence in",
+      "sha256": "73c25511349e158ec9e178a27a1d8e87f56083e98247f858e0a4deb3885faff2"
+    },
+    "question/mcq-a542a3a627e208dabd1e6265/trap@9c5d045fa3851efbd5df4e58d6a217bf03352b9fc4888e52530509498c02198b": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "In general all benzodiazepines increase the",
+      "sha256": "3aba005aae3978b0620acf619503c491571ba2ff555d78ddc0e2063f5d5b01c8"
+    },
+    "question/mcq-a7176a5f42d0f58dc5e4419b/option/2@65590ef4dcb618c1ba06c28f4b92ba7752cd5febb12695eb6a1658d90f2cc655": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Left heart failure may occur in",
+      "sha256": "aa092b7ea0ad5e54d0e8f6fbb36810ef4d6a37910bb72300ee95cd1f42af4e70"
+    },
+    "question/mcq-a7176a5f42d0f58dc5e4419b/trap@5aca94c3c13815e7a7e6721b5b5a77d57c8cf9fa429c266d41230f9773554ed4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2626",
+      "firstSix": "Left heart failure may occur in",
+      "sha256": "aa092b7ea0ad5e54d0e8f6fbb36810ef4d6a37910bb72300ee95cd1f42af4e70"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/opening@10162c351501b60b5685981916fa429f258715f7942d883ec2433d9c2976dc5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "If possible patients should be allowed",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/opening@e4d4ab08b259db254acf181dcbd29b20889d5af5c3a57ed12d431ad84df69abb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Hip Fracture The initial rehabilitation efforts",
+      "sha256": "2feb06038f16e7b32d1f1881c4cd561ccbc196bc94f5c6e367496affa6e72e32"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/option/0@d7decaeb575991cee4b8d4b8589339e9f39d73457075e0d56f3ec6c6c3eb9cd8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "Hip Fracture The initial rehabilitation efforts",
+      "sha256": "2feb06038f16e7b32d1f1881c4cd561ccbc196bc94f5c6e367496affa6e72e32"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/option/1@6db6a0bee21fd36552f432b0907836d06bd87b56f578261bbe22d9f29b448340": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "If possible patients should be allowed",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/option/2@a1eb77669ca2e7f2466c920860b0d14d819088324c0059883c2497a9e61d7ebd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "If possible patients should be allowed",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/option/3@d392494a15e18141460373a650cdaf97a9622637bebc651c4bcc23ba06e51b88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "The amount of weight that can",
+      "sha256": "119a0ea8b189d9678c0a3611906c8f3cca9992c9d0dd81df6b55b975efee6637"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/trap@1e4a852bc8481017cb8e68b6d33efa7e303cca92b2950b347e6b6c960cb8ee97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 832",
+      "firstSix": "If possible patients should be allowed",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc/option/3@0605900b7cba51c20a84abbf80aa8a8069a47a873295aab695099bc7e0a301cd": {
+      "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "א32 שבו חדל הממנה להיות מסוגל",
+      "sha256": "fe23c055e875acbf8f93b5b80ee2021ab9407cd13c6605d0278bcc2c7053a750"
+    },
+    "question/mcq-ece2bd90f12d03c630b999f9/option/3@1da2ec0bd121f57f4c6949028b8f04b5d5f94bb4d5d02bf4654ded8d2c851218": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "אדם רשאי להביע את רצונו מראש",
+      "sha256": "421878dd4866506a11b021ed8228533ac5ff9ac62fe156a5fa93a38da5bc6b5a"
+    },
+    "question/mcq-f365a90a91b0e154885b1034/opening@5524e0ce821d0bdd240b780c28e2b38eae54a87696d1c2fa4235d81894612e4e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 19",
+      "firstSix": "In such studies polymorphisms near the",
+      "sha256": "b817d952b77a5ba796b40d119f62b8fee29a42c2241001cee0fd200c3e48f448"
+    },
+    "question/mcq-f365a90a91b0e154885b1034/option/3@2d8446bf5a42361b423399a51edc31232c0455ba6813365af835b50a47933c12": {
+      "source": "Hazzard 8e",
+      "locator": "p. 19",
+      "firstSix": "In such studies polymorphisms near the",
+      "sha256": "b817d952b77a5ba796b40d119f62b8fee29a42c2241001cee0fd200c3e48f448"
     }
   },
   "corrections": {
@@ -289389,6 +289791,74 @@
     "question/mcq-6b6488b782c2b2fe03cb2ac8": {
       "issue": "officialexpl/mcq-6b6488b782c2b2fe03cb2ac8",
       "change": "0da3eb51b476166c5dc58c2555c041af7847365539123c3f7b466c0ba62b8274"
+    },
+    "question/mcq-14024c36301bd94117cfdcb6": {
+      "issue": "officialexpl2/mcq-14024c36301bd94117cfdcb6",
+      "change": "8e4d816a69a7027dbb8176e06e84b888d8b331705eace5dc8963741b564bc64e"
+    },
+    "question/mcq-14495b2b993ed80a455dcf47": {
+      "issue": "officialexpl2/mcq-14495b2b993ed80a455dcf47",
+      "change": "c8c2ae2255b0eb66ad6fe13aa25c76a5d568a8e8f849cee4eb2bfb4ab02ba032"
+    },
+    "question/mcq-2a6291bad9a3b4e07c81b32e": {
+      "issue": "officialexpl2/mcq-2a6291bad9a3b4e07c81b32e",
+      "change": "30b2aeb912f5230cdfbb20848c60188a5ed06b8ffed87510da0dc5e5874a96a5"
+    },
+    "question/mcq-3929e741ee0d01c333a58865": {
+      "issue": "officialexpl2/mcq-3929e741ee0d01c333a58865",
+      "change": "1ee5a9de3a9f1bf161581f45d2c38df2b8fb4ba1e0cc932a7b3c6010c2bab251"
+    },
+    "question/mcq-3b316d09c1a5d91bc326475c": {
+      "issue": "officialexpl2/mcq-3b316d09c1a5d91bc326475c",
+      "change": "fb9e6c198744048c4c98197068b69fc4f75bd8007079a8109670cb1896cc6769"
+    },
+    "question/mcq-62e56f371adcced9c24300a2": {
+      "issue": "officialexpl2/mcq-62e56f371adcced9c24300a2",
+      "change": "2ee7e0ead8732646d9ab74c90fee059dc9235ece931d2d58bbd88bcd9e6ef8aa"
+    },
+    "question/mcq-7bd5c333fb742a1192c41f33": {
+      "issue": "officialexpl2/mcq-7bd5c333fb742a1192c41f33",
+      "change": "2d33f467c8a28f65d535303db6c56b11753a88d2df4cfc7ac1d6a583311a0821"
+    },
+    "question/mcq-7e29198920ca95a14795d359": {
+      "issue": "officialexpl2/mcq-7e29198920ca95a14795d359",
+      "change": "2b46f992c0857fcb45e45fad03216ddf5bc06f429b15527307f222fe0ad6f769"
+    },
+    "question/mcq-8ceb825522dee040d6bc0a79": {
+      "issue": "officialexpl2/mcq-8ceb825522dee040d6bc0a79",
+      "change": "0069e65b1754b6aef525ae529cc61aa989067229da6da50137e3dfa444b289f9"
+    },
+    "question/mcq-951c823a478f4026c20d4bad": {
+      "issue": "officialexpl2/mcq-951c823a478f4026c20d4bad",
+      "change": "3c45860a6847e481f30d65fc4d32132f69f9c389149f9cd548d958cc66c8350f"
+    },
+    "question/mcq-95f642a729895dc17239d748": {
+      "issue": "officialexpl2/mcq-95f642a729895dc17239d748",
+      "change": "872657c0691ad61355ef6c17e6cbdfe95db4c3fe29fbcad6f0299483b32be8bb"
+    },
+    "question/mcq-a542a3a627e208dabd1e6265": {
+      "issue": "officialexpl2/mcq-a542a3a627e208dabd1e6265",
+      "change": "6b3d14f10b535f5850ae69c714bf60674a1a300569e9e0166560ffc512f9a1f4"
+    },
+    "question/mcq-a7176a5f42d0f58dc5e4419b": {
+      "issue": "officialexpl2/mcq-a7176a5f42d0f58dc5e4419b",
+      "change": "ec205d75570dc7273d9fa20328e497843cbf27650d0303627ba52519d6219771"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe": {
+      "issue": "officialexpl2/mcq-ae0d624a5184f046705b0afe",
+      "change": "455723f7e169b693822cc12697c8fae260c5583a2d91365bc136ccd125afec5d"
+    },
+    "question/mcq-ecd64ab60c729ac9474151bc": {
+      "issue": "officialexpl2/mcq-ecd64ab60c729ac9474151bc",
+      "change": "aa1da6da4038bcf4149d83f58ff1045cd4f1cb9cd78084234bd4f389e320551a"
+    },
+    "question/mcq-ece2bd90f12d03c630b999f9": {
+      "issue": "officialexpl2/mcq-ece2bd90f12d03c630b999f9",
+      "change": "7c79d8401b661c4a85bc6b2ceeee718e14bd361efef711a72da1715e8b2d4937"
+    },
+    "question/mcq-f365a90a91b0e154885b1034": {
+      "issue": "officialexpl2/mcq-f365a90a91b0e154885b1034",
+      "change": "d79790b0833b250a46d2e0dffd0273dcd34cf20aa5c63c2d16bf39a68f26ce42"
     }
   }
 }
