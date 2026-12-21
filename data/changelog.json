@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v953",
+      "date": "2026-12-21",
+      "changes": [
+        "Past exam explanations: 248 older ones were read again against their sources, and 13 now explain more clearly.",
+        "Delirium, Electrolytes and Infections: the Trap line now names the wrong choice that tempts and the fact that rules it out, for example why a corrected sodium goes up and not down when glucose is high.",
+        "Dementia: clearer on irritability as an early sign of depression in Alzheimer disease, and on daily independence in mild cognitive impairment.",
+        "Cancer in older adults: the explanation now opens with the step after staging, a comprehensive geriatric assessment.",
+        "Urinary infections: when to take a urine culture before a procedure in a patient without symptoms."
+      ]
+    },
+    {
       "version": "v952",
       "date": "2026-12-21",
       "changes": [
