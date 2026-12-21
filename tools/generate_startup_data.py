@@ -252,7 +252,10 @@ def generate(out, paths):
         paths.add(name)
     drug_lookup = "data/drug-lookup.json"
     (out / drug_lookup).parent.mkdir(parents=True, exist_ok=True)
-    (out / drug_lookup).write_text(json.dumps(lookup, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
+    # Parallel columns put repeated classes and field values next to each
+    # other for transport. Keep all brand and Hebrew search terms available.
+    columns = {k: [row.get(k) for row in lookup] for k in dict.fromkeys(k for row in lookup for k in row)}
+    (out / drug_lookup).write_text(json.dumps(columns, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
     paths.add(drug_lookup)
     evidence = json.loads((src / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
     collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))

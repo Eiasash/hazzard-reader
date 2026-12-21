@@ -457,7 +457,8 @@ def main():
                 name='guide/%02d%s.webp' % (number,'-dark' if theme=='dark' else '')
                 data,(w,h)=capture(page,name,height,targets)
                 pictures[name]=data
-                figures.setdefault(number,[]).append('<img class="guide-%s" src="%s" alt="%s" width="%d" height="%d" loading="lazy" decoding="async">' % (theme,name,html.escape(title),w,h))
+                source = 'src' if number == 1 else 'data-src'
+                figures.setdefault(number,[]).append('<img class="guide-%s" %s="%s" alt="%s" width="%d" height="%d" style="aspect-ratio:%d/%d" loading="lazy" decoding="async">' % (theme,source,name,html.escape(title),w,h,w,h))
                 if theme=='dark':
                     sections[number]+='<figure>'+''.join(figures.pop(number))+'</figure>'
                 print('%s %6d bytes  %s' % (name,len(data),title),flush=True)
