@@ -762692,5 +762692,95 @@
         "text": "\nTrap: Deferring imaging on the basis of her lung examination overlooks the significance of recurrent fever during profound neutropenia.\n\nReference · Harrison 22e, Ch. 79, pp. 580, 581."
       }
     ]
+  },
+  {
+    "id": "mcq-f4b0612a26a29aea9b3c1833",
+    "sourceIndex": 45159,
+    "kind": "practice",
+    "q": "An 80-year-old woman has had 4 months of pain, 5 years after hip replacement, and radiographs show loosening. She has taken no antibiotics. C-reactive protein is 6 mg/L and erythrocyte sedimentation rate 18 mm/h. Hip fluid contains 2,000 leukocytes/µL and its culture is sterile. Which assessment fits best?",
+    "o": [
+      "Her fluid count falls in the infected range",
+      "Her findings fit loosening without infection",
+      "Her loosening itself points to infection",
+      "Her diagnosis should be settled by bone scan"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The synovial cell count that suggests periprosthetic infection depends on the joint, 4,200 leukocytes/µL at the hip and 1,700 at the knee. Her hip fluid is below its threshold.**\n\n**A. Her fluid count falls in the infected range.** A count of 2,000 leukocytes/µL would exceed the 1,700 threshold used at the knee. At the hip the threshold is 4,200, so her count is below it.\n**B. Her findings fit loosening without infection.** C-reactive protein is a sensitive test for this infection, and hers is below the 10 mg/L cut-off. The low fluid count and sterile culture point the same way.\n**C. Her loosening itself points to infection.** Loosening is one of the findings in chronic periprosthetic infection. Here the blood markers and joint fluid do not support infection as its cause.\n**D. Her diagnosis should be settled by bone scan.** A three-phase bone scan is very sensitive but not specific. It does not differentiate bone remodeling from infection, so a positive result would not settle the question.\n\nTrap: The fluid count seems to fall in the infected range because 2,000 leukocytes/µL exceeds the knee threshold of 1,700, but the hip threshold is 4,200.\n\nReference · Harrison 22e, Ch. 136, p. 1066.",
+    "ref": "Harrison 22e, Ch. 136, p. 1066",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 136, p. 1066",
+      "outcome": "VERIFIED",
+      "release": "oldest300",
+      "changedAt": "2026-12-21T21:03:13+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her fluid count falls in the infected range.** A count of 2,000 leukocytes/µL would exceed the 1,700 threshold used at the knee. At the hip the threshold is 4,200, so her count is below it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her findings fit loosening without infection.** C-reactive protein is a sensitive test for this infection, and hers is below the 10 mg/L cut-off. The low fluid count and sterile culture point the same way."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her loosening itself points to infection.** Loosening is one of the findings in chronic periprosthetic infection. Here the blood markers and joint fluid do not support infection as its cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her diagnosis should be settled by bone scan.** A three-phase bone scan is very sensitive but not specific. It does not differentiate bone remodeling from infection, so a positive result would not settle the question."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The synovial cell count that suggests periprosthetic infection depends on the joint, 4,200 leukocytes/µL at the hip and 1,700 at the knee. Her hip fluid is below its threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The fluid count seems to fall in the infected range because 2,000 leukocytes/µL exceeds the knee threshold of 1,700, but the hip threshold is 4,200.\n\nReference · Harrison 22e, Ch. 136, p. 1066."
+      }
+    ]
   }
 ]

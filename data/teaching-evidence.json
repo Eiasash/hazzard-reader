@@ -261120,6 +261120,102 @@
       "firstSix": "A clinical diagnosis of definite IE",
       "sha256": "744ea583bf34eb1d15a5b3742b81b95e6c273296c58fe52b49b825595f4413b3"
     },
+    "question/mcq-0cd20cd280f46d0acf25449c/option/3@ed928232ff90fa8c076e6805b3d0002a7c705771cb74b468e0a67171663ea061": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Stroke Prevention The risk of stroke",
+      "sha256": "9b146b82e5fbd714df412ee1589a7c7b0619870a403eacd93ac8189178076779"
+    },
+    "question/mcq-169ad641559c80a2d32e67e4/trap@0652188677284070f02e7ec549e78787f39398ae8c0df0f75ad298500ae9dd8e": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "In the immediate postsplenectomy period leu",
+      "sha256": "2533eebbc45c5cfccc6c62259979378927c34d76963eb169e11910bd8adc1bf9"
+    },
+    "question/mcq-169ad641559c80a2d32e67e4/trap@bd6d18b6ca2532aaa6973e8de80a194de5bbec62a7ecbd7e8bbf7d4afbc5feb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 482",
+      "firstSix": "The chronic manifestations of splenectomy are",
+      "sha256": "432614c88d3d7b2e67cb7b42f62c13086bf3460ddcb222d8c6444a6e670c1294"
+    },
+    "question/mcq-2ef61450ff3feeb769b59483/opening@b095cc1ba53cb674c55e0fcbd6b9da4fae26b0da081c29c03fa2d57559fde930": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Early signs of depression in patients",
+      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
+    },
+    "question/mcq-2ef61450ff3feeb769b59483/trap@edf4ed978e8b21aa6314e826431ead335302e6ad2ade96323d9cc1d6501c9aab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 901",
+      "firstSix": "Early signs of depression in patients",
+      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
+    },
+    "question/mcq-3f128545fc43247949026d44/trap@f5a74242ca50d38b2810b414378963ea0fc9dcffd589cd99f5d28f4b1f24f458": {
+      "source": "Harrison 22e",
+      "locator": "p. 329",
+      "firstSix": "The most common pathogens to prevent",
+      "sha256": "66b21caf01b5ea0919e21403da33bfd163142b2120b6c3fc671f39ec191f37d9"
+    },
+    "question/mcq-4c5e3d0b0dc72c3a12baa7a7/trap@3e2c48cd7edb63060951b847b9af42b3338365166a84fdccc94f3a8fd815f142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 668",
+      "firstSix": "Postprandial physiologic changes that predispose to",
+      "sha256": "eb29d2c9cc5159afaab8dca4ab7750fd6ae0b094c4fe162e4250656e345ec697"
+    },
+    "question/mcq-6b6488b782c2b2fe03cb2ac8/trap@99f7fc2a040acf91a0e7e1364434b3051f78c414150f4d995217673416e578e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 881",
+      "firstSix": "Associated neurotransmitter abnormalities involve elevated brain",
+      "sha256": "df3307bf5948f9ff9c13490867e1f12dc6672fbf29b01cb603681c8938b2455d"
+    },
+    "question/mcq-73208d3bcb5312abed0b44aa/trap@fe8c62753d3d2cf5ac29d5fe09f759ae99796b264eb8d4090569b4bc12a60f0b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1553",
+      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
+      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
+    },
+    "question/mcq-88049e9258702f86458e6b46/opening@bfff9236832e0d5031eb8b994e947b072810012efc6e4ec6cd8cb9ddd5ac5717": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for and treatment of ASB",
+      "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
+    },
+    "question/mcq-88049e9258702f86458e6b46/trap@8f2e8b4101a1848767f072adfc2698a758aefaa6d0a9cfdfcdfde3921a046273": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1707",
+      "firstSix": "Similar to residents without a catheter",
+      "sha256": "62ce6779b48ed21c68230fe50f76de4e5e39b279fab2a12a92b334072e338d7b"
+    },
+    "question/mcq-d197b64bdd5cccc4cb77d9b4/opening@a68e8ee3da818a346fd4c61d4061b69a2dc33dbe257f4bceaa1881ba4608cebf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1387",
+      "firstSix": "The multidimensional CGA as described in",
+      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
+    },
+    "question/mcq-d197b64bdd5cccc4cb77d9b4/option/3@4517458368f5b57106a7e8e5e650fb935e9eac036e9d150bcd416195ab9d4cbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1388",
+      "firstSix": "Findings revealed that the intervention arm",
+      "sha256": "91c0873887b2d395a0c3edb63f2e75f696aa7cd72b3bbb1a2cd55354c572f2b1"
+    },
+    "question/mcq-dfd19ed053a8fd2e83f6dd49/option/3@f22c45279792e8c1c95d35cb693f820541f657822b062528176906b5b2d5c3c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1571",
+      "firstSix": "and 1 IADL impairment 3 or",
+      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/trap@0ada2915a6763eae9e01cb2fa7c0ae20fe23b0a5f4e4ec37e7fe33ba23637237": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Serum glucose should also be measured",
+      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+    },
+    "question/mcq-1c4533a4cd0e8662d06d60b3/trap@43b206ca29a2bcf47cdd9e11572010be945b7fed67288ee42ce91801947a3cd5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 896",
+      "firstSix": "The patient maintains preserved independence in",
+      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
+    },
     "question/mcq-16e126b6ab3b5634c6c662d4/opening@f75bd743c479880bd2850f6e90b40f078c71638dad11f5eff4311aa48ec108b8": {
       "source": "exam-cited/Stroke rehab handbook 2020 - 4 Upper extremity.pdf",
       "locator": "PDF p. 3",
@@ -261366,101 +261462,71 @@
       "firstSix": "Whereas younger populations sometimes suffer near-falls",
       "sha256": "c8d1b40e7688305c95eabbd4ca766cd9cec6f9cb3b4effabad0b3bdc8a136637"
     },
-    "question/mcq-88049e9258702f86458e6b46/trap@8f2e8b4101a1848767f072adfc2698a758aefaa6d0a9cfdfcdfde3921a046273": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "Similar to residents without a catheter",
-      "sha256": "62ce6779b48ed21c68230fe50f76de4e5e39b279fab2a12a92b334072e338d7b"
-    },
-    "question/mcq-169ad641559c80a2d32e67e4/trap@0652188677284070f02e7ec549e78787f39398ae8c0df0f75ad298500ae9dd8e": {
+    "question/mcq-f4b0612a26a29aea9b3c1833/opening@d8e9763b9ee78051036337da720e0b14bac97b19fa949a02e5844113f337cde0": {
       "source": "Harrison 22e",
-      "locator": "p. 482",
-      "firstSix": "In the immediate postsplenectomy period leu",
-      "sha256": "2533eebbc45c5cfccc6c62259979378927c34d76963eb169e11910bd8adc1bf9"
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
     },
-    "question/mcq-4c5e3d0b0dc72c3a12baa7a7/trap@3e2c48cd7edb63060951b847b9af42b3338365166a84fdccc94f3a8fd815f142": {
-      "source": "Hazzard 8e",
-      "locator": "p. 668",
-      "firstSix": "Postprandial physiologic changes that predispose to",
-      "sha256": "eb29d2c9cc5159afaab8dca4ab7750fd6ae0b094c4fe162e4250656e345ec697"
-    },
-    "question/mcq-6b6488b782c2b2fe03cb2ac8/trap@99f7fc2a040acf91a0e7e1364434b3051f78c414150f4d995217673416e578e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 881",
-      "firstSix": "Associated neurotransmitter abnormalities involve elevated brain",
-      "sha256": "df3307bf5948f9ff9c13490867e1f12dc6672fbf29b01cb603681c8938b2455d"
-    },
-    "question/mcq-73208d3bcb5312abed0b44aa/trap@fe8c62753d3d2cf5ac29d5fe09f759ae99796b264eb8d4090569b4bc12a60f0b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1553",
-      "firstSix": "TABLE 98-7 DRUGS/CONDITIONS AFFECTING LEVOTHYROXINE DOSAGE",
-      "sha256": "724ade91e6fff840d2e0ff87c0d8463cb8aa24d8953e2d015586eaae1ece3a85"
-    },
-    "question/mcq-d197b64bdd5cccc4cb77d9b4/opening@a68e8ee3da818a346fd4c61d4061b69a2dc33dbe257f4bceaa1881ba4608cebf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1387",
-      "firstSix": "The multidimensional CGA as described in",
-      "sha256": "5f7aa40cbccbaa25bbe27875202bbdcdc0d6a3f77500749c585990986c9cc163"
-    },
-    "question/mcq-2ef61450ff3feeb769b59483/opening@b095cc1ba53cb674c55e0fcbd6b9da4fae26b0da081c29c03fa2d57559fde930": {
-      "source": "Hazzard 8e",
-      "locator": "p. 901",
-      "firstSix": "Early signs of depression in patients",
-      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
-    },
-    "question/mcq-d197b64bdd5cccc4cb77d9b4/option/3@4517458368f5b57106a7e8e5e650fb935e9eac036e9d150bcd416195ab9d4cbe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1388",
-      "firstSix": "Findings revealed that the intervention arm",
-      "sha256": "91c0873887b2d395a0c3edb63f2e75f696aa7cd72b3bbb1a2cd55354c572f2b1"
-    },
-    "question/mcq-1c4533a4cd0e8662d06d60b3/trap@43b206ca29a2bcf47cdd9e11572010be945b7fed67288ee42ce91801947a3cd5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 896",
-      "firstSix": "The patient maintains preserved independence in",
-      "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
-    },
-    "question/mcq-88049e9258702f86458e6b46/opening@bfff9236832e0d5031eb8b994e947b072810012efc6e4ec6cd8cb9ddd5ac5717": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1703",
-      "firstSix": "Screening for and treatment of ASB",
-      "sha256": "5d67e93b74c3003a39425a1f2bc9da25420d23666c92303e4cb39bf3b7577c8a"
-    },
-    "question/mcq-ff19c1f7f610de55dfb31dfc/trap@0ada2915a6763eae9e01cb2fa7c0ae20fe23b0a5f4e4ec37e7fe33ba23637237": {
+    "question/mcq-f4b0612a26a29aea9b3c1833/opening@f21ecc3bbd308ca0fa8929adc8559ab9bdebf5ff3dfaf2e69e5d02a3fd3434ad": {
       "source": "Harrison 22e",
-      "locator": "p. 350",
-      "firstSix": "Serum glucose should also be measured",
-      "sha256": "62252edee0da5b62d984778b5eddb47f986fe42ad2e9d6601c5f395da6111bc6"
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
     },
-    "question/mcq-dfd19ed053a8fd2e83f6dd49/option/3@f22c45279792e8c1c95d35cb693f820541f657822b062528176906b5b2d5c3c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1571",
-      "firstSix": "and 1 IADL impairment 3 or",
-      "sha256": "364a014efdf492210ff7c08556f26b1aa1da58acdae4415ee1d4eb521b3158c1"
-    },
-    "question/mcq-2ef61450ff3feeb769b59483/trap@edf4ed978e8b21aa6314e826431ead335302e6ad2ade96323d9cc1d6501c9aab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 901",
-      "firstSix": "Early signs of depression in patients",
-      "sha256": "cdd518cc16d20a502014d1e0c635f550ae02331c20f60a973cd37009f9bb43c0"
-    },
-    "question/mcq-3f128545fc43247949026d44/trap@f5a74242ca50d38b2810b414378963ea0fc9dcffd589cd99f5d28f4b1f24f458": {
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/0@994316f1c89a9440cf3f0f0bbdcf1b0d60478543b3c3a0a50b1acabd7cc42758": {
       "source": "Harrison 22e",
-      "locator": "p. 329",
-      "firstSix": "The most common pathogens to prevent",
-      "sha256": "66b21caf01b5ea0919e21403da33bfd163142b2120b6c3fc671f39ec191f37d9"
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
     },
-    "question/mcq-0cd20cd280f46d0acf25449c/option/3@ed928232ff90fa8c076e6805b3d0002a7c705771cb74b468e0a67171663ea061": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Stroke Prevention The risk of stroke",
-      "sha256": "9b146b82e5fbd714df412ee1589a7c7b0619870a403eacd93ac8189178076779"
-    },
-    "question/mcq-169ad641559c80a2d32e67e4/trap@bd6d18b6ca2532aaa6973e8de80a194de5bbec62a7ecbd7e8bbf7d4afbc5feb8": {
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/0@c2b66262b0a9cbea95ee0f74cfded496cc21b3d08c8a86857c3fd05e069daaba": {
       "source": "Harrison 22e",
-      "locator": "p. 482",
-      "firstSix": "The chronic manifestations of splenectomy are",
-      "sha256": "432614c88d3d7b2e67cb7b42f62c13086bf3460ddcb222d8c6444a6e670c1294"
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/1@259eba434cf157b60d6e2f143a40e87fb6ebfee2644ade9b74ffd7e3c5d836bc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/1@80679ff5ed859984e3a27dc73c356089dfa770ed7ff0c8ea866084b2b27b7a0e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "E DIAGNOSIS Blood tests such as",
+      "sha256": "a8a1ac9c33a911c268b71e568198e42904c7b0bbfb0a457e24b31ff5f906be0e"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/2@5222902d7209e922464b869cdac418b48b9cc7f9a573e75143b346c9d8548fd8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/2@f9aa1684d77a20baf589d854e90f84b386e87557c3a4536869cbd8bbfccef424": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "Key findings in chronic PJI are",
+      "sha256": "bdbca58a54080b95f4af39afcb69a4a24ca660427d5f434130dfe3bf1199d404"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/3@58b0e05b5e9259484fe3f8e78f947626b927fe87aa10cfdc7ae6b53b946c8c70": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "As mentioned above this test does",
+      "sha256": "4ffc53ff419a03323f13b7a9dcd25c72bfe58d214550ac6fa88b0e536c0c8d83"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/option/3@719fc6651ff98c569d8fd2d30e3edea9ae6cc5f5ac940f2b49a5f93d07466a87": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "The three-phase bone scan is very",
+      "sha256": "3a857dd7acef7555c6589a5789582f224d400734e1ccc1ef17591d38c3b3dd18"
+    },
+    "question/mcq-f4b0612a26a29aea9b3c1833/trap@a6d0d8750475eb72bf8336c43f921cd8e43ebaef771c9f3f85dce9e7fe64414a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1066",
+      "firstSix": "Synovial fluid cell counts are 90",
+      "sha256": "71901c7580e20ed459d2f1ba8e0d8b78b11de5fece776c879b7f2cd4a72c519f"
     }
   },
   "corrections": {
@@ -289316,13 +289382,13 @@
       "issue": "fixleft/dead-distractor/mcq-5c50acac3e5c272362a9bc0e",
       "change": "822cb6d3b35ff9d70396cbcd64e9deaf63e92a628dbcb5c08184469bd86bd161"
     },
-    "question/mcq-6b6488b782c2b2fe03cb2ac8": {
-      "issue": "officialexpl/mcq-6b6488b782c2b2fe03cb2ac8",
-      "change": "0da3eb51b476166c5dc58c2555c041af7847365539123c3f7b466c0ba62b8274"
-    },
     "question/mcq-4c5e3d0b0dc72c3a12baa7a7": {
       "issue": "officialexpl/mcq-4c5e3d0b0dc72c3a12baa7a7",
       "change": "333dd9a580d19cc8cb67f316b2fada561fc0fcfb9019f2aa6042b699e16d1ad8"
+    },
+    "question/mcq-6b6488b782c2b2fe03cb2ac8": {
+      "issue": "officialexpl/mcq-6b6488b782c2b2fe03cb2ac8",
+      "change": "0da3eb51b476166c5dc58c2555c041af7847365539123c3f7b466c0ba62b8274"
     }
   }
 }
