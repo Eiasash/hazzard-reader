@@ -73,7 +73,7 @@ Diabetes and obesity worsen myocardial triglyceride accumulation. This accumulat
 | Tissue or pathway | Key aging change | Clinical consequence |
 | :--- | :--- | :--- |
 | Sinoatrial node | 75%–90% pacemaker loss, fat replacement | Lower threshold for conduction disease; calcium-channel blocker sensitivity |
-| Atrioventricular node | Modest loss, predominantly fibrosis | Conduction delay, fascicular block |
+| Conduction system | Modest cell loss at the atrioventricular (AV) node. Fibrosis affects the AV node, His bundle and left bundle branch. The left anterior fascicle is specifically involved. | Greater susceptibility to conduction disturbances |
 | Interstitial matrix | Diffuse collagen roughly doubles | Left ventricular stiffness, arrhythmias |
 | Epicardial fat | RV and AV groove stripes | Mimics effusion, links to AF and HFpEF |
 
@@ -329,7 +329,7 @@ Cardiovascular aging lowers the threshold for overt disorders even when some fin
 - Hazzard states sarcoplasmic reticulum Ca²⁺-ATPase (SERCA) content declines in old human hearts, then names increased SR Ca-ATPase activity in old rat hearts as partial compensation on p. 1117: different species and measures, not a contradiction.
 - Hazzard misprints mitral annular tissue Doppler velocity (e') as "relatively load-dependent" rather than relatively load-independent on p. 1123.
 - Scatter-plot panels are swapped between the resting cardiovascular figure (p. 1122) and the peak-exercise figure on p. 1128.
-- The printed vascular aging table lists mammalian target of rapamycin (mTOR) activity among decreased endothelial pathways (pp. 1129–1130), whereas the book's own Chapter 1 (p. 17) notes that mTOR signaling may increase in older individuals.
+- The vascular aging table lists decreased endothelial mammalian target of rapamycin (mTOR) activity [<a href="?chapter=73#p1129">p. 1129</a>], whereas the opening chapter suggests that mTOR signaling may increase with age [<a href="?chapter=1#p17">p. 17</a>].
 
 ## Key numbers
 

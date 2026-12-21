@@ -194,17 +194,17 @@ The **CARG-BC** score sums 8 weighted predictors for severe toxicity. Each predi
 - Abnormal liver function tests (LFTs) (3 points) and ≥1 fall in 6 months (4 points).
 - Limited walking over 1.6 km (3 points) and limited social crisis support (3 points).
 
-Delivering raw CGA results without acting on deficits does not reduce toxicity. Two landmark **randomized controlled trials (RCTs)** proved CGA-guided management lowers serious chemotherapy toxicity:
+**Randomized controlled trials (RCTs)** found that acting on CGA findings reduced serious treatment toxicity. The Geriatric Assessment-Driven Intervention (GAIN) trial enrolled adults aged ≥65 starting chemotherapy for solid tumors.
 
 - **GAP70+ (Geriatric Assessment for Patients 70 and older):** Community oncologists received CGA findings and tailored plans for adults aged ≥70 with advanced cancer and ≥1 impairment. Over 3 months, grade 3–5 toxicity fell from **71% to 51%**, with fewer falls.
-- **GAIN (Geriatric Assessment-Driven Intervention):** Adults aged ≥65 starting solid-tumor chemotherapy received multidisciplinary CGA-driven interventions versus raw CGA alone. Grade ≥3 toxicity fell by **10.1 percentage points** (50.5% vs 60.6%), and advance directive completion rose (28.4% vs 13.3%).
+- **GAIN** found that multidisciplinary CGA-guided care reduced grade ≥3 toxicity by **10.1 percentage points** compared with assessment results alone (50.5% vs 60.6%). Among patients without an advance directive on file at baseline, 28.4% in GAIN and 13.3% in usual care signed a directive during follow-up.
 
 **Workflow — geriatric oncology screening and CGA-guided management (pp. 1387–1391)**
 
 ```flow
 Do not rely on ECOG score alone (p. 1387) -> Apply a brief screen (G8 ≤ 14, GFI ≥ 4, VES-13 ≥ 3, SAOP2, or aCGA) before cancer therapy (p. 1389)
 Is the geriatric screen positive or is systemic cancer therapy planned (p. 1387)?
-yes: Perform full multidomain CGA, estimate chemotherapy risk with CARG or CRASH, and implement tailored multidisciplinary interventions (cut toxicity 10% to 20% in RCTs) (p. 1388)
+yes: Perform full multidomain CGA, estimate chemotherapy risk with CARG or CRASH, and implement tailored multidisciplinary interventions to reduce treatment toxicity [p. 1388]
 no: Proceed with standard oncologic management while monitoring for emerging functional decline or geriatric syndromes (p. 1388)
 Integrate early palliative symptom monitoring and revisit patient and caregiver goals throughout treatment (p. 1391)
 ```
@@ -314,7 +314,7 @@ Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitat
 | Benzamides | **Metoclopramide** | Dopamine D₂ antagonist; useful when gut motility is slowed |
 | Butyrophenones | **Haloperidol** | Potent D₂ antagonist acting at the chemoreceptor trigger zone |
 | Benzodiazepines | Lorazepam | Adjunct for anticipatory or refractory nausea |
-| Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron | Pooled analysis (171 adults ≥65): single intravenous (IV) palonosetron beat ondansetron and dolasetron |
+| Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron. | A post hoc pooled analysis of 171 adults aged ≥65 compared single intravenous doses before moderately emetogenic chemotherapy. Palonosetron controlled nausea and vomiting better than ondansetron or dolasetron. |
 
 > Current practice (not the book): For nausea and vomiting in advanced cancer, metoclopramide and haloperidol are first-line, with methotrimeprazine or olanzapine second-line — Multinational Association of Supportive Care in Cancer (MASCC) guideline, 2021. Highly emetogenic chemotherapy adds neurokinin-1 (NK₁) antagonists and olanzapine — Harrison 22e, p. 509.
 
@@ -332,7 +332,7 @@ Always prevent and treat **constipation** and severe obstipation using stool sof
 
 Increasing **physical activity and exercise** is among the most effective treatments. Psychosocial support, sleep therapy, and acupuncture also help. Hazzard also notes antidepressants, modafinil, corticosteroids, and methylphenidate.
 
-> Current practice (not the book): The 2024 ASCO and Society for Integrative Oncology (SIO) guideline advises exercise, cognitive behavioral therapy (CBT), and mindfulness. It rejects modafinil, L-carnitine, or antidepressants for fatigue alone, limiting steroids to end of life — Bower et al., J Clin Oncol 2024.
+> Current practice (not the book): The 2024 ASCO and Society for Integrative Oncology (SIO) guideline advises exercise, cognitive behavioral therapy (CBT), and mindfulness. For fatigue alone, it advises against modafinil, L-carnitine and antidepressants, discourages routine psychostimulants such as methylphenidate, and allows corticosteroids at the end of life — <span class="study-source-link">Bower et al., J Clin Oncol 2024</span>.
 
 ### Depression, anorexia, cachexia, and end-of-life nutrition
 
@@ -416,7 +416,7 @@ Caregivers are often older themselves. Nearly **40%** report comorbidities and f
 | aCGA GDS ≥2; cognitive ≤6 | Triggers full GDS, full ADL/IADL (any deficit), or full MMSE | — |
 | CARG 0–5 / 6–9 / 10–19 | Age ≥65 y grade 3–5 chemo toxicity: 30% / 52% / 83% | — |
 | CRASH 7%/33% vs 100%/93% | Age ≥70 y low vs high risk: hematologic/nonhematologic severe chemotherapy toxicity | — |
-| −20% / −10.1% | Severe toxicity drop with CGA-guided action (GAP70+ / GAIN) | — |
+| About 20 percentage points (Mohile). 10.1 percentage points (Li). | Absolute reductions in severe toxicity with CGA-guided management in GAP70+ and GAIN, respectively | <a class="study-source-link" href="?chapter=88#p1388">p. 1388</a> |
 | +10%–15% | Possible enhancement of normal-tissue radiation effects in older adults | — |
 | 4–6 months | Hormonal therapy plus EBRT in intermediate-risk prostate cancer | — |
 | 70%–80% | Breast tumors in older adults that are ER-positive | — |
@@ -513,7 +513,7 @@ Related organ-specific oncology past-exam questions:
 
 <details class="study-self-check" data-check-key="88s:recall-10"><summary>What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?</summary>
 
-<strong>G8 ≤14/17, Groningen Frailty Indicator (GFI) ≥4/15, and Vulnerable Elders Survey 13 (VES-13) ≥3/10 [<a href="?chapter=88#p1389">p. 1389</a>].</strong> In Mohile et al., comprehensive geriatric assessment (CGA)-guided management reduced grade 3–5 toxic effects (51% vs 71%). In GAIN (Li et al.), multidisciplinary CGA-driven intervention reduced grade 3 or higher chemotherapy toxicity (50.5% vs 60.6%; 10.1% reduction).
+<strong>G8 ≤14/17, Groningen Frailty Indicator (GFI) ≥4/15, and Vulnerable Elders Survey 13 (VES-13) ≥3/10 [<a href="?chapter=88#p1389">p. 1389</a>].</strong> In Mohile et al., comprehensive geriatric assessment (CGA)-guided management reduced grade 3–5 toxic effects (51% vs 71%). The absolute reduction was about 20 percentage points [<a href="?chapter=88#p1388">p. 1388</a>]. In GAIN (Li et al.), grade ≥3 chemotherapy toxicity fell from 60.6% to 50.5%, an absolute drop of 10.1 percentage points.
 
 </details>
 

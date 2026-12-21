@@ -91,14 +91,14 @@ Structural heart lesions, arrhythmias, and noncardiac conditions all contribute.
 
 | OH pattern | Diagnostic threshold or timing | Key clinical feature |
 | --- | --- | --- |
-| Baseline supine hypertension | Drop ≥30/≥15 mm Hg | Higher threshold needed |
+| Baseline supine hypertension | Systolic drop ≥30 mm Hg | Proposed higher cutoff for greater specificity<span class="study-source-link"> (AHA, 2024)</span> |
 | Delayed OH | Drop appears after 3 minutes | Missed on brief standing |
 | Initial OH | Fall ≥40 systolic and/or ≥20 mm Hg diastolic within 15 seconds | Rapid transient drop; symptoms within a few steps |
 | Neurogenic OH | Heart-rate rise to systolic drop ratio <0.5 beats/min per mm Hg | Weakness, falls, coat-hanger pain, platypnea |
 
 **How to read orthostatic hypotension (OH) diagnostic patterns**
 
-- **Classic vs supine hypertension:** standard OH is SBP drop **≥20** or DBP drop **≥10 mm Hg** within 3 minutes (either alone suffices); baseline supine hypertension raises the threshold to **≥30/≥15 mm Hg**.
+- **Supine hypertension:** a systolic fall of **30 mm Hg** instead of **20 mm Hg** has been proposed to increase specificity<span class="study-source-link"> (American Heart Association, 2024)</span>.
 - **Timing variants:** **initial OH** is a transient fall of **≥40 systolic and/or ≥20 mm Hg diastolic within 15 seconds** of standing; **delayed OH** appears later and is missed by brief standing checks.
 - **Neurogenic OH trigger:** blunted upright heart-rate rise (heart-rate/SBP ratio **<0.5**) with coat-hanger pain, weakness, or platypnea separates autonomic failure from volume depletion.
 
@@ -156,7 +156,7 @@ Older adults often forget losing consciousness and present with unwitnessed fall
 | Post-event recovery | Rapid (<5 minutes disorientation) | Postictal confusion and sleepiness (minutes to hours) |
 | Associated clues | Pallor, diaphoresis, upright posture, meal or pain trigger | Aura, cyanosis, muscle soreness, occasional tongue biting |
 
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a> · <a href="?chapter=77#p1194">ch. 77 pp. 1194–1195</a> · ESC Syncope Guideline 2018 · Harrison 22e, Table 436-7 (p. 3419), p. 2381 · initial OH: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8437071/">Tran et al., Age Ageing, 2021</a> · Wieling, Lancet Neurol, 2022 · supine-hypertension threshold: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13414255/">Blitshteyn et al., Front Neurol, 2026</a> · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024 · <a href="https://doi.org/10.1093/eurheartj/ehy037">European Society of Cardiology (ESC) syncope guideline</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–673</a> · <a href="?chapter=45#p667">Table 45-1 (p. 667)</a> · <a href="?chapter=77#p1194">ch. 77 pp. 1194–1195</a> · ESC Syncope Guideline 2018 · Harrison 22e, Table 436-7 (p. 3419), p. 2381 · initial OH: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8437071/">Tran et al., Age Ageing, 2021</a> · Wieling, Lancet Neurol, 2022 · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">American Heart Association statement on orthostatic hypotension in adults with hypertension, 2024</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">European Society of Cardiology (ESC) syncope guideline</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
 ## Dizziness: subtypes, timing, pathophysiology, and causes
@@ -243,11 +243,11 @@ About **10%** of ED syncope patients suffer a serious outcome within 7 to 30 day
 | --- | --- |
 | Clinical and history | Exertional or supine syncope, new dyspnea, heart failure, undiagnosed murmur, family history of sudden cardiac death (SCD) |
 | Vitals and labs | Persistent hypotension, volume depletion, GI bleeding, acute change in hematocrit to <30%, acute coronary syndrome (ACS) |
-| ECG and devices | Prolonged QT interval, bradycardia or slow AF <40 beats/min, sinus pauses, fascicular block, VT, Brugada pattern, device dysfunction |
+| ECG and devices | Prolonged QT interval, persistent bradycardia or slow AF <40 beats/min, sinus pauses, fascicular block, VT, Brugada pattern, device dysfunction |
 
 **How to read high-risk syncope admission criteria**
 
-- **Admit ≥24 h if any row triggers:** exertional/supine syncope, heart failure, murmur, family SCD, persistent hypotension, hematocrit <30%, ACS, prolonged QT, HR/AF <40/min, sinus pauses, VT, Brugada, or device dysfunction.
+- **Admission red flags** include an acute change in hematocrit to **<30%**, gastrointestinal bleeding or signs of volume depletion.
 - **Low-risk discharge vs social safety:** uncomplicated reflex or orthostatic syncope can go home after hydration/observation, unless syncope is recurrent or the patient lives alone without help.
 
 Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-prolonging drugs combine. Direct oral anticoagulants such as rivaroxaban do not prolong the QT interval. High-risk QT-prolonging culprits include six common medication groups:
@@ -259,8 +259,8 @@ Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-p
 
 ```flow
 Review 1–2 h pre-event history, obtain baseline ECG, and check 5-min supine then 1- and 3-min standing BP before IV fluids (pp. 671–672)
-High-risk ECG, hematocrit <30%, ACS, exertional syncope, or unsafe home (p. 673)?
-yes: Admit ≥24 h for telemetry, device interrogation, and urgent workup (p. 673)
+High-risk ECG, acute fall in hematocrit to <30%, ACS, exertional syncope, or unsafe home?
+yes: Arrange urgent inpatient evaluation and promptly interrogate any implanted cardiac device. [p. 673]
 no: Outpatient pathway: discharge reflex or orthostatic syncope if safe hydration and supervision exist; for unexplained recurrent syncope, favor early implantable loop recorder over 24-h Holter (pp. 672–673)
 ```
 
@@ -482,9 +482,9 @@ Past-exam questions linked to this chapter (9):
 
 </details>
 
-<details class="study-self-check" data-check-key="45s:recall-2"><summary>How does normal aging alter the baroreflex and sympathetic response to standing, and why is postural heart rate unreliable for detecting hypovolemia?</summary>
+<details class="study-self-check" data-check-key="45s:recall-2"><summary>How much blood pools on standing, and why can older adults be prone to low blood volume?</summary>
 
-<strong>Aging blunts baroreflex sensitivity and beta-adrenergic signaling</strong>, diminishing standing vasoconstriction and cardioacceleration despite higher basal sympathetic tone, making postural heart-rate rise unreliable for hypovolemia. (<a href="?chapter=45#p666">p. 666</a>)
+<strong>Standing shifts 500–1,000 mL</strong> into the legs and splanchnic circulation, reducing venous return [<a href="?chapter=45#p666">p. 666</a>]. Older kidneys waste more salt as renin and aldosterone fall and atrial natriuretic peptide rises. Thirst in response to hyperosmolality is blunted, and diuretics can compound the volume loss.
 
 </details>
 
@@ -518,9 +518,9 @@ Past-exam questions linked to this chapter (9):
 
 </details>
 
-<details class="study-self-check" data-check-key="45s:recall-8"><summary>What objective cutoffs define carotid sinus hypersensitivity (CSH) versus carotid sinus syndrome (CSS), and when is carotid sinus massage contraindicated?</summary>
+<details class="study-self-check" data-check-key="45s:recall-8"><summary>How often do other hypotensive disorders coexist with carotid sinus hypersensitivity, and how often does carotid sinus syndrome cause injury?</summary>
 
-<strong>CSH: ≥3s asystole and/or ≥50-mmHg SBP drop; CSS reproduces syncope</strong>. Avoid in carotid bruits/occlusion, heart block, or TIA/stroke/MI ≤3 months (embolic/arrest risk). (<a href="?chapter=77#p1195">p. 1195</a>)
+<strong>One-third of patients with carotid sinus hypersensitivity</strong> also have orthostatic hypotension or vasovagal syncope [<a href="?chapter=45#p669">p. 669</a>]. About half of patients with carotid sinus syndrome sustain an injury, sometimes a fracture, during a symptomatic episode.
 
 </details>
 
@@ -532,25 +532,25 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="45s:recall-10"><summary>Which diagnostic test had the highest yield in hospitalized older adults with syncope, and what cardiac biomarker thresholds predict MACE after an ED syncope visit?</summary>
 
-<strong>Postural BP measurement had the highest yield</strong> (performed in 38%); MACE predictors are abnormal troponin, BNP ≥300, and NT-proBNP >156 pg/mL, flagging myocardial injury/strain. (<a href="?chapter=45#p672">p. 672</a>)
+<strong>Postural BP measurement</strong> had the highest diagnostic yield despite being performed in only 38% of episodes in one inpatient review [<a href="?chapter=45#p672">p. 672</a>]. Abnormal troponin, BNP ≥300 pg/mL and NT-proBNP >156 pg/mL were independently associated with MACE after the emergency visit [<a href="?chapter=45#p671">p. 671</a>].
 
 </details>
 
-<details class="study-self-check" data-check-key="45s:recall-11"><summary>What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings mandate hospital admission?</summary>
+<details class="study-self-check" data-check-key="45s:recall-11"><summary>What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings favor hospital admission?</summary>
 
-<strong>~10% have serious 7–30-day outcomes</strong>; admit for unstable vitals, ACS/CHF, Hct <30%, exertional syncope, or prolonged QT, bradycardia <40/min, Brugada, VT (high short-term risk). (<a href="?chapter=45#p673">p. 673</a>)
+<strong>About 10%</strong> have a serious outcome within 7 to 30 days [<a href="?chapter=45#p673">p. 673</a>]. Consider admission for persistently abnormal vital signs, acute coronary syndrome, heart failure or an acute fall in hematocrit to &lt;30%. High-risk ECG findings include prolonged QT, persistent bradycardia or slow AF &lt;40 beats/min, ventricular arrhythmias and a Brugada pattern. Syncope during exertion or while supine also warrants admission.
 
 </details>
 
 <details class="study-self-check" data-check-key="45s:recall-12"><summary>What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?</summary>
 
-<strong>Only 1%–2% yield in unselected patients</strong>; reserve Holter for daily symptoms, and use early implantable loop recorders for unexplained syncope to capture arrhythmias. (<a href="?chapter=45#p671">p. 671</a>)
+<strong>Only 1%–2% in unselected patients.</strong> A recording without symptoms cannot exclude a causal arrhythmia. Consider an implantable loop recorder early in unexplained syncope, especially in older adults [<a href="?chapter=45#p672">p. 672</a>].
 
 </details>
 
-<details class="study-self-check" data-check-key="45s:recall-13"><summary>How do episode duration and audiometry separate BPPV, Ménière disease, recurrent vestibulopathy, and acoustic neuroma?</summary>
+<details class="study-self-check" data-check-key="45s:recall-13"><summary>Which bedside findings suggest acoustic neuroma or central vertigo, and why favor MRI when a brainstem lesion is suspected?</summary>
 
-<strong>BPPV <1 min (normal hearing); Ménière disease and recurrent vestibulopathy >120 min to 2 days</strong> (fluctuating low-frequency SNHL in Ménière vs spared hearing in recurrent vestibulopathy); acoustic neuroma causes gradual unilateral high-frequency SNHL [<a href="?chapter=45#p670">p. 670</a>].
+<strong>An absent corneal reflex</strong> suggests acoustic neuroma, especially with unilateral hearing loss, tinnitus and cerebellar signs [<a href="?chapter=45#p673">p. 673</a>]. Vertical nystagmus that visual fixation cannot suppress suggests a central lesion. MRI is more sensitive than CT for brainstem lesions [<a href="?chapter=45#p674">p. 674</a>].
 
 </details>
 
@@ -562,7 +562,7 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="45s:recall-15"><summary>What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?</summary>
 
-<strong>Withdraw culprit OH drugs first</strong>; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [<a href="?chapter=45#p675">p. 675</a>]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. Droxidopa is also used in current practice (not the book) as an approved OH pressor agent. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [<a href="?chapter=45#p675">p. 675</a>]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.
+<strong>Withdraw culprit OH drugs first</strong>; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [<a href="?chapter=45#p675">p. 675</a>]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [<a href="?chapter=45#p675">p. 675</a>]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.
 
 </details>
 

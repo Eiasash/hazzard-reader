@@ -712,8 +712,8 @@
           "Long-term PPI use carries widespread potential adverse effects. Observational studies suggest an association with community-acquired pneumonia. However, meta-analyses do not show an increased risk of hospitalization for community-acquired pneumonia with long-term use."
         ],
         [
-          "Acute interstitial nephritis and chronic kidney disease",
-          "Recognized idiosyncratic and long-term renal harms"
+          "Acute interstitial nephritis, including recurrent episodes",
+          "Older adults may have few symptoms, and PPIs are a common cause."
         ],
         [
           "Exacerbation of chronic obstructive pulmonary disease (COPD)",
@@ -1390,17 +1390,20 @@
       "chapter": "52",
       "chapterTitle": "Osteoarthritis",
       "title": "Prolonged scheduled acetaminophen 3 g/day ceiling and liver monitoring",
-      "concept": "When oral nonsteroidal anti-inflammatory drugs are unsuitable in older osteoarthritis patients, prolonged scheduled acetaminophen uses a conservative daily dose ceiling with active reassessment.",
+      "concept": "Acetaminophen may help when NSAIDs are unsuitable or short-term therapy is needed for osteoarthritis.",
       "ruleType": "list",
       "ruleItems": [
-        "Cap regular chronic acetaminophen at 1 g three times daily (3 g/day maximum), rather than 4 g/day.",
-        "Reassess analgesic benefit periodically and monitor for hepatotoxicity during prolonged use, especially at the maximum recommended daily dose."
+        "For osteoarthritis, the chapter gives an acetaminophen ceiling of 3 g/day. Monitor regularly for liver toxicity with prolonged use, especially at the maximum dose.",
+        "The general adult maximum is 4 g daily across all products. For hepatic impairment or a history of alcohol use, the daily limit is 2,000 to 3,000 mg."
       ],
-      "trap": "Prescribing 1 g every 6 hours (4 g/day) or omitting liver monitoring during prolonged daily dosing breaches geriatric osteoarthritis safety guidance.",
+      "trap": "Count acetaminophen in combination products as well as single-ingredient medicines to avoid an overdose.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 52, p. 787",
           "href": "?chapter=52&examBack=1#p787"
+        },
+        {
+          "href": "?chapter=68&examBack=1#p1062"
         }
       ],
       "questions": [
@@ -2428,13 +2431,16 @@
       "ruleItems": [
         "Early palliative care in metastatic lung and solid cancers improves both quality of life and overall survival.",
         "In depressed older cancer patients with anorexia, weight loss, and insomnia, mirtazapine addresses mood, appetite, and sleep together.",
-        "Chemotherapy-induced nausea requires scheduled preventive antiemetics, and cancer fatigue has both exercise and targeted pharmacologic options."
+        "Antiemetics are routinely given with chemotherapy. Address reversible causes of fatigue first. Exercise is among the most effective treatments. The chapter also describes drug options. Nonpharmacologic treatments are used more often."
       ],
       "trap": "Assuming palliative care helps comfort without affecting survival, or giving antiemetics only after nausea starts, contradicts standard geriatric oncology care.",
       "passages": [
         {
           "label": "Hazzard 8e · Ch. 88, p. 1392",
           "href": "?chapter=88&examBack=1#p1392"
+        },
+        {
+          "href": "?chapter=88&examBack=1#p1391"
         }
       ],
       "questions": [
@@ -3260,7 +3266,7 @@
       "concept": "In metastatic prostate cancer, gonadotropin-releasing hormone therapy plus antiandrogens is disease-controlling rather than curative and induces a multisystem androgen-deprivation syndrome.",
       "ruleType": "list",
       "ruleItems": [
-        "Counsel patients on increased risk of cognitive decline and dementia.",
+        "Memory decline is a common adverse effect. In the observational cohort studied by Jayadevappa and colleagues, androgen deprivation was associated with later dementia diagnoses in older men with prostate cancer.",
         "Monitor and prevent bone mineral loss/osteoporotic fractures, sarcopenic muscle loss, normocytic anemia (never polycythemia), weight gain, insulin resistance, and cardiovascular risk."
       ],
       "trap": "Promising a 50% cure rate in bone-metastatic prostate cancer is false, and testosterone suppression lowers erythropoiesis (causing anemia) while raising—not lowering—cardiometabolic risk.",

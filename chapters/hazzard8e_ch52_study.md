@@ -58,7 +58,7 @@ OA is divided into **primary (idiopathic)** and secondary forms (<a href="?chapt
 
 **Nodal generalized OA** usually occurs in middle-aged women with a family history. It pairs DIP, PIP, and first carpometacarpal (CMC) finger involvement with a predisposition to knee, hip, and spine OA.
 
-**Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Watch the endocrine distractor: hyperparathyroidism causes secondary OA, whereas hyperthyroidism causes secondary osteoporosis. Smoking does not cause secondary OA.
+**Secondary OA** arises from structural, metabolic, crystal, inflammatory, traumatic, or neurovascular joint insults (<a href="?chapter=52#book-table-52-1">Table 52-1</a>). Both primary hyperparathyroidism and hyperthyroidism can cause secondary osteoporosis <a class="study-source-link" href="?chapter=51#p769">(Ch. 51, Table 51-3, p. 769)</a>, but only hyperparathyroidism appears in the OA table below. Smoking does not cause secondary OA.
 
 **Causes of secondary osteoarthritis by disease category**
 
@@ -304,13 +304,13 @@ Consider surgery when **significant pain and disability persist** despite maxima
 | ≤20 min | Maximum duration per local heat or cold application | 2025 |
 | ≤30 min | Morning stiffness duration in osteoarthritis (OA) (>1 h suggests inflammatory arthritis) | 2024 |
 | Up to 2 months | Pain relief duration after intra-articular knee glucocorticoid injection | 2024 |
-| eGFR <30 mL/min/1.73 m² | Estimated glomerular filtration rate (eGFR) of chronic kidney disease (CKD) stage IV–V; avoid oral nonsteroidal anti-inflammatory drugs (NSAIDs) | 2024 |
+| eGFR <30 mL/min/1.73 m² | Estimated glomerular filtration rate (eGFR) in stages IV–V of chronic kidney disease (CKD). Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs). This includes oral and parenteral forms. | <span class="exam-chip">2024</span> |
 | <2,000 WBC/mm³ | Synovial fluid white blood cell (WBC) limit for OA (≈ <2.0 × 10⁹/L, calculated), with no crystals | — |
 | >2 MCP joints | Metacarpophalangeal (MCP) involvement suggesting a type of arthritis other than OA | — |
 | >5% weight loss | Realistic goal within 20 weeks for overweight knee/hip OA | — |
 | ≥150 / ≥75 min/wk | Weekly moderate or vigorous activity for OA prevention | — |
 | 15°–20° | Elbow flexion for opposite-hand cane at greater trochanter height | — |
-| 3 g/day | Chapter 52 osteoarthritis ceiling. The general adult limit is 4 g/day across products, lowered to 2–3 g/day for liver disease or alcohol use. | [p. 787](?chapter=52#p787), [Ch. 68 p. 1062](?chapter=68#p1062) |
+| 3 g/day | Acetaminophen ceiling for osteoarthritis. The general adult limit is 4 g daily across all products. For hepatic impairment or a history of alcohol use, the daily limit is 2,000 to 3,000 mg. | <a class="study-source-link" href="?chapter=52#p787">p. 787</a>, <a class="study-source-link" href="?chapter=68#p1062">Ch. 68 p. 1062</a> |
 | ~1/10 | Systemic plasma exposure of topical vs oral NSAIDs (Harrison 22e) | — |
 | 0.03% | Topical capsaicin concentration better tolerated than 0.08% (knee OA) | — |
 | ~30% | Greater pain relief from oral NSAIDs than high-dose acetaminophen (Harrison 22e) | — |
@@ -405,7 +405,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 <details class="study-self-check" data-check-key="52s:recall-11"><summary>Which OA drugs do the chapter's guideline figures recommend against, and where do the two figures contradict each other?</summary>
 
-<strong>All-joint glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF/IL-1 antagonists; knee/hip chondroitin, PRP, stem cells; hip hyaluronic acid</strong>; figures split conditionally (for vs against) on hand chondroitin. (<a href="?chapter=52#p786">p. 786</a>)
+The figure <strong>strongly advises against</strong> glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF inhibitors and IL-1 receptor antagonists for hand, knee and hip. The same applies to chondroitin, PRP and stem cells for knee or hip, and intra-articular hyaluronic acid for hip. It <strong>conditionally advises against</strong> non-tramadol opioids, colchicine, fish oil and vitamin D for hand, knee and hip. This tier also includes intra-articular botulinum toxin and prolotherapy for knee or hip, intra-articular hyaluronic acid for hand or knee, and topical capsaicin for hand [<a href="?chapter=52#p786">p. 786</a>]. Figure 52-4 conditionally recommends chondroitin for hand OA [<a href="?chapter=52#p785">p. 785</a>]. Figure 52-5B conditionally advises against it [<a href="?chapter=52#p786">p. 786</a>].
 
 </details>
 
@@ -415,7 +415,7 @@ Consider surgery when **significant pain and disability persist** despite maxima
 
 </details>
 
-<details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?</summary>  <strong>eGFR &lt;30 mL/min</strong> for systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that can cause nausea, dizziness, somnolence, vomiting, physical dependence with long-term use, and increased mortality risk, with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Avoid tramadol with other serotonergic drugs or a history of seizures [<a href="?chapter=68#p1061">p. 1061</a>].  </details>
+<details class="study-self-check" data-check-key="52s:recall-13"><summary>Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?</summary>  <strong>eGFR &lt;30 mL/min/1.73 m²</strong> in stages IV and V of CKD. Avoid systemic NSAIDs [<a href="?chapter=52#p788">p. 788</a>]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that can cause nausea, dizziness, somnolence, vomiting, physical dependence with long-term use, and increased mortality risk, with less constipation and respiratory depression [<a href="?chapter=52#p788">p. 788</a>]. Avoid tramadol with other serotonergic drugs or a history of seizures [<a href="?chapter=68#p1061">p. 1061</a>].  </details>
 
 <details class="study-self-check" data-check-key="52s:recall-14"><summary>How many intra-articular glucocorticoid injections are recommended within 6 months, and roughly how long does pain relief last?</summary>
 

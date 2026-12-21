@@ -69,7 +69,7 @@ Selective screening at ages 76 to 85 depends on overall health and prior screeni
 
 > Current practice (not the book): Israel offers average-risk adults annual fecal occult blood testing at ages 50–74, referring positive tests for colonoscopy.
 
-> Current practice (not the book): In COLONPREV, biennial fecal immunochemical testing was noninferior to colonoscopy for 10-year mortality. At ages 50–69, participation was 39.9% versus 31.8%.
+> Current practice (not the book): In COLONPREV, biennial fecal immunochemical testing was noninferior to colonoscopy for colorectal cancer mortality at 10 years<span class="study-source-link"> — COLONPREV, 2025</span>. At ages 50–69, participation was 39.9% versus 31.8%.
 
 ### Hearing and diabetes screening
 
@@ -102,13 +102,13 @@ False positives and harms are common. In NLST, 39% of screened participants had 
 
 Guidelines cited by Hazzard advise annual low-dose CT for smokers with ≥30 pack-years who still smoke or quit within **15 years**. Screening starts at age 55 and continues to ages 74 to 80, depending on the society. Stop after 15 smoke-free years, when comorbidities preclude curative treatment, or when life expectancy is under 10 years. Always discuss false-positive nodules, repeat scans, and invasive follow-up beforehand.
 
-> Current practice (not the book): Israel offers low-dose chest computed tomography at ages 60–74 with at least 20 pack-years. Eligible adults smoke or quit within 15 years, repeating negative scans every two years.
+> Current practice (not the book): Israel offers low-dose chest computed tomography at ages 60–74 with at least 20 pack-years. Eligible adults smoke or quit within 15 years, repeating negative scans every two years<span class="study-source-link"> — Israel Ministry of Health, circular 01/2026</span>.
 
 ### Prostate cancer
 
-Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. The USPSTF and American Cancer Society advise individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years, and recommend against screening over age 70 [pp. 162, 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
+Prostate-specific antigen (PSA) screening carries immediate harms. Elevated results trigger biopsies causing hematuria, pain, or infection, and treating indolent cancers causes incontinence or sexual dysfunction. Hazzard’s text describes individualized PSA decisions at ages 55 to 69 when life expectancy exceeds 10 to 15 years and advises against screening over age 70 [p. 164]. Any small mortality benefit takes over **10 years** to appear, so Hazzard's authors advise against routine screening.
 
-> Current practice (not the book): The Israeli Ministry of Health prostate cancer report notes professional bodies advised against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history.
+> Current practice (not the book): The Israeli Ministry of Health prostate cancer report notes professional bodies advised against routine population prostate-specific antigen screening. Clinicians should favor individualized decisions based on personal and family history<span class="study-source-link"> — ICDC, 2024</span>.
 
 ```chart
 type: bar
@@ -126,9 +126,9 @@ Lung low-dose CT (heavy smokers) | 6 | p. 163
 | Colorectal | ~10 years | Age >85 or life expectancy <10 years | Annual FOBT ages 50–74 |
 | Cervical | 2–7 years (ages 30–59) | Age >65 with adequate negative history | Not listed |
 | Lung | 6 years | 15 smoke-free years or unfit for surgery | Low-dose CT ages 60–74 (≥20 pack-years) |
-| Prostate | >10 years. | Cites USPSTF/ACS: individualized decision at 55–69 if life expectancy >10–15 years, no screening over 70 [pp. 162, 164]. Authors advise against routine screening | Routine PSA screening advised against |
+| Prostate | >10 years. | The authors advise against routine screening [p. 164]. The text attributes ages 55–69 and life expectancy >10–15 years to the ACS [p. 164]. The table assigns those criteria to the American Urological Association (AUA) [p. 162]. The AUA discourages routine screening over 70 [p. 162]. The ACS row allows discussion from age 50 with life expectancy >10 years [p. 162]. | Decide jointly based on medical and family history. |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; Israel Ministry of Health / ICDC prostate cancer report, 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>, <a href="?chapter=11#book-table-11-1">Table 11-1</a>, <a href="?chapter=11#book-figure-11-1">Figure 11-1</a>; <a href="?chapter=8#p119">pp. 119</a>, <a href="?chapter=89#p1395">1395–1396</a>, <a href="?chapter=99#p1561">1561</a>; Israel Ministry of Health / ICDC prostate cancer report, 2024. Lee et al., BMJ 2013 (time to benefit). Castells et al., Lancet 2025 (COLONPREV). Israel Ministry of Health, cancer in older adults (periodic screening), periodic checkups (September 2026) and health basket circular 01/2026 (low-dose CT).</p>
 
 ## Treating asymptomatic chronic conditions
 
@@ -200,13 +200,13 @@ Hazzard describes tetanus and diphtheria (Td) or tetanus, diphtheria, and acellu
 
 ### Zoster vaccination
 
-Herpes zoster carries a **30%** lifetime risk and can cause complications such as ophthalmic zoster and postherpetic neuralgia (PHN). Over age 50, PHN occurs in 10% to 13% of herpes zoster cases (per ACIP). At age 70 or older, two-dose recombinant zoster vaccine (RZV) prevented 91% of zoster and 89% (88.8%) of PHN.
+Herpes zoster carries a **30%** lifetime risk and can cause complications such as ophthalmic zoster and postherpetic neuralgia (PHN). Over age 50, PHN occurs in 10% to 13% of herpes zoster cases. At age 70 or older, two-dose recombinant zoster vaccine (RZV) prevented 91% of zoster and 89% (88.8%) of PHN.
 
 At ages 50 to 69, RZV efficacy is about 97%. At age 70 or older, one-dose live zoster vaccine (ZVL) prevented only **38%** of zoster and 67% of PHN (0.1% versus 0.4% PHN). Severe (grade 3) injection-site reactions occurred in 9% with RZV versus 1% with ZVL.
 
 With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%, while serious reactions were rare. Two RZV doses spaced **2 to 6 months** apart are recommended even after prior ZVL.
 
-> Current practice (not the book): Israel recommends two recombinant zoster doses from age 50 (covered from 65), replacing live vaccine. Give from age 18 with risk conditions, 2–6 months apart or 4 weeks before immunosuppression.
+> Current practice (not the book): Even on a shortened RZV schedule, the second dose is invalid if given less than **4 weeks after the first**. If immunosuppressive treatment is planned, aim to vaccinate at least **a month before treatment**<span class="study-source-link"> — Israel Ministry of Health, guide 290, April 2026, §§5.3–5.4 and 7.2.4</span>.
 
 ### Respiratory syncytial virus vaccine (not in the book)
 
@@ -223,7 +223,7 @@ With RZV, any injection-site pain occurred in 78% and myalgia or fatigue in 45%,
 | RSV | Not in book | Shared decision ≥60; eligible 18–59 if high-risk |
 | Meningococcal | Not in book; risk-based in adults (asplenia, complement, HIV, exposure) | Not among the Ministry's routine vaccines for adults 65+ |
 
-<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; ACIP zoster guidelines (Dooling et al., MMWR 2018); meningococcal indications: Harrison 22e, pp. 482, 595, 1002, 1005, 1015–1017, 1253, 1594; Ministry of Health, recommended vaccines for older adults, 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p60">pp. 60–61</a>, <a href="?chapter=81#p1255">1255–1256</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1728">1728–1729</a>; Dooling et al., MMWR 2018 (zoster); meningococcal indications: Harrison 22e, pp. 482, 595, 1002, 1005, 1015–1017, 1253, 1594; Mbaeyi et al., MMWR 2020 (meningococcal vaccination). DiazGranados et al., N Engl J Med 2014 (high-dose influenza vaccine). Israel Ministry of Health, recommended vaccines for older adults, 2024, and immunization guides for pneumococcus (330, May 2025), zoster (290, April 2026), influenza (360, August 2026) and RSV (380, August 2026).</p>
 
 ## Activity, nutrition and social health
 
@@ -285,7 +285,7 @@ Drinking above the moderate level is common after age 65. Excess intake means mo
 
 Obesity (BMI **30 kg/m²** or higher) impairs mobility, sleep, and joint pain. Overweight (BMI 25 to under 30) does not increase mortality at any age. After age 70, underweight (BMI under 19) carries higher mortality than severe obesity (BMI over 35). Weight cycling contributes to higher mortality, whereas lean body mass declines with age alongside basal metabolic rate.
 
-Counseling obese older adults to lose weight improves mobility, function, osteoarthritis, and sleep apnea. It also helps gallbladder disease, nonalcoholic fatty liver disease, and breast, endometrial, or colon cancers. Ask directly about **nonprescribed drugs**, as occasional users rarely volunteer this history. Noninjection drug use contributes to gastroduodenal ulcers, chest pain, myocardial infarction, and death.
+In older adults, obesity is a risk factor for impaired mobility, functional limitations, osteoarthritis, sleep apnea, gallbladder disease, nonalcoholic fatty liver disease and cancers of the breast, endometrium and colon. Hazzard suggests that counseling older adults with obesity about weight loss is likely to help. Ask directly about **nonprescribed drugs**, as occasional users rarely volunteer this history. Noninjection drug use contributes to gastroduodenal ulcers, chest pain, myocardial infarction, and death.
 
 ### Medication review and preventable harm
 
@@ -318,7 +318,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 ## Book quirks
 
-- Table 11-1 (pp. 161–162) misprints the American Cancer Society breast cancer screening group as "older than 55", whereas the text specifies age 55 or older.
+- For biennial mammography, the ACS entry in the screening table says older than 55 [p. 162], while the text includes age 55 [p. 161].
 - Page 165 misnames the Advisory Committee on Immunization Practices (ACIP) as the "Advisory Council".
 - Page 165 prints 91% efficacy for recombinant zoster vaccine against both herpes zoster and postherpetic neuralgia in adults aged 70 or older, whereas 91% is the postherpetic neuralgia figure from age 50 and efficacy at 70 or older was 91% against zoster and 89% (88.8%) against postherpetic neuralgia.
 - Page 165 labels 9% (recombinant zoster vaccine) and 1% (live zoster vaccine) as all local reactions, whereas those figures represent severe (grade 3) injection-site reactions (any injection-site pain occurred in 78% with recombinant vaccine).
@@ -336,7 +336,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | 6–12 months | Book interval from 13-valent conjugate (PCV13) to 23-valent polysaccharide (PPSV23) pneumococcal vaccine at ≥65. Minimum interval is 8 weeks [p. 1690] | <span class="exam-chip">2023</span> |
 | 1 / 5 / 10 years | Colorectal screening: yearly stool blood test (guaiac or immunochemical), sigmoidoscopy every 5, colonoscopy every 10 | — |
 | Age 65 (3 negative / 10 years) | Stop cervical screening after 3 consecutive negative cytologies or 2 consecutive negative human papillomavirus co-tests within 10 years, latest within 5 years | — |
-| Ages 55–74 (to 80 per USPSTF), ≥30 pack-years, current smoker or quit within 15 years | Annual low-dose computed tomography lung screening criteria. Mortality benefit appears after 6 years | — |
+| Hazzard lists annual low-dose CT for ages 55–74 (up to 80), ≥30 pack-years and current smoking or quitting within 15 years [p. 164]. | Mortality benefit emerged after 6 years [p. 163]. Israel uses ages 60–74 and ≥20 pack-years with the same smoking or quit criteria. | — |
 | 1–5 years (1–3 intensive) | Time to benefit for antihypertensive therapy | — |
 | 2.5 years (<3 months after infarction) | Time to benefit for statins (primary prevention vs after myocardial infarction) | — |
 | 8–15 years | Time to benefit for intensive glycemic control | — |
@@ -377,7 +377,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:1"><summary>What estimated life expectancy guides cancer screening decisions, and when do the authors advise against colorectal cancer screening?</summary>
 
-<strong>Screen primarily if life expectancy >10 years; avoid colorectal screening <10 years</strong> because limited survival precludes delayed mortality benefits. (<a href="?chapter=11#p157">p. 157</a>)
+Consider cancer screening mainly when life expectancy is <strong>over 10 years</strong> [<a href="?chapter=11#p157">p. 157</a>]. Avoid colorectal screening when life expectancy is <strong>under 10 years</strong> [<a href="?chapter=11#p163">p. 163</a>].
 
 </details>
 
@@ -395,7 +395,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:4"><summary>How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?</summary>
 
-<strong>Annual FOBT at ages 50–74; refer positive results for colonoscopy</strong> because noninvasive screening requires endoscopic evaluation to find and remove neoplasia. (<a href="?chapter=11#p162">pp. 162–163</a>)
+Israel offers eligible adults <strong>annual FOBT from age 50</strong> (Ministry of Health). Refer a <strong>positive result for colonoscopy</strong> [<a href="?chapter=11#p161">p. 161</a>]. Hazzard advises discussing willingness to undergo colonoscopy before testing [<a href="?chapter=11#p163">p. 163</a>].
 
 </details>
 
@@ -407,7 +407,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 <details class="study-self-check" data-check-key="11s:6"><summary>When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?</summary>
 
-<strong>Benefit emerged after 6 years; screen ages 60–74, ≥20 pack-years</strong> (smoking or quit ≤15 years; repeat Lung-RADS 1 biennially) to detect early lung cancers. (<a href="?chapter=11#p163">pp. 163–164</a>)
+Low-dose CT reduced lung cancer mortality after <strong>6 years</strong> [<a href="?chapter=11#p163">p. 163</a>]. Israel screens adults aged <strong>60–74 with ≥20 pack-years</strong> who smoke or quit within 15 years (Ministry of Health). Repeat screening biennially after a Lung-RADS 1 result.
 
 </details>
 
@@ -423,13 +423,13 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 
 </details>
 
-<details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary>  <strong>Broadly age-indicated: influenza, pneumococcal, and zoster</strong> [<a href="?chapter=11#p165">p. 165</a>]. Meningococcal vaccination is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).  </details>
+<details class="study-self-check" data-check-key="11s:9"><summary>Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?</summary>  <strong>Broadly age-indicated: influenza, pneumococcal, and zoster</strong> [<a href="?chapter=11#p165">p. 165</a>]. Indications for meningococcal vaccination include asplenia and persistent complement deficiency.  </details>
 
 <details class="study-self-check" data-check-key="11s:10"><summary>What sequential PCV13-to-PPSV23 intervals are used in older adults, and what is the Td/Tdap schedule for adults older than 65?</summary>  <strong>PCV13 then PPSV23 in 6–12 months</strong> [<a href="?chapter=11#p165">p. 165</a>]. The minimum interval is 8 weeks [<a href="?chapter=105#p1690">p. 1690</a>]. Give a one-time Tdap in place of Td if no pertussis booster was given after age 19 [<a href="?chapter=11#p165">p. 165</a>]. Continue Td or Tdap boosters every 10 years [<a href="?chapter=11#p165">p. 165</a>].  </details>
 
 <details class="study-self-check" data-check-key="11s:11"><summary>How effective is two-dose recombinant zoster vaccine (RZV) compared with one-dose live zoster vaccine (ZVL) at age ≥70?</summary>
 
-<strong>RZV: ~91% zoster, 89% PHN prevention vs ZVL 38%, 67%</strong>, providing far stronger protection from age 50 even after prior ZVL. (<a href="?chapter=11#p165">p. 165</a>)
+At age ≥70, <strong>RZV prevented 91% of zoster</strong> [<a href="?chapter=11#p165">p. 165</a>]. It reduced postherpetic neuralgia (PHN) by <strong>89%</strong> [<a href="?chapter=3#p61">p. 61</a>]. At age ≥70, <strong>ZVL prevented 38% of zoster and 67% of PHN</strong> [<a href="?chapter=11#p165">p. 165</a>]. RZV is recommended from age 50 even after prior ZVL [<a href="?chapter=11#p165">p. 165</a>].
 
 </details>
 
@@ -494,7 +494,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | **Prognostication** | ePrognosis |
 | **Smoking** | 5 As to Intervention |
 | **Safety / falls** | National Institute on Aging Home Safety Checklist |
-| **Safety / falls** | CDC Stay Independent Questionnaire |
+| **Safety / falls** | Stay Independent fall-risk questionnaire |
 | **End-of-life / care directives** | Health in Aging Advance Directives |
 | **End-of-life / care directives** | Physician Orders for Life-Sustaining Treatment (POLST) |
 | **Cognition** | Mini-Cog |

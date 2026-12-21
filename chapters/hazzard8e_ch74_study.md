@@ -66,7 +66,7 @@ By the Fourth Universal Definition, abnormal troponin is **above (>)** the 99th 
 - **Type 1 vs Type 2 MI:** **Type 1** is plaque rupture/erosion (treat with antithrombotics/catheterization); **Type 2** is supply–demand mismatch (sepsis, anemia, hypotension, tachyarrhythmia — treat the underlying stressor; about 30% of MI patients arrive with an acute noncardiac illness).
 - **Memory hook:** "**Stable** is **chronic**, **moving** is **acute**, **moving plus ischemia** is **infarction**"; Type **1** is the **1** clot, Type **2** is **too** little oxygen for the demand.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1137</a>, <a href="?chapter=74#p1139">p. 1139</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1136</a>, <a href="?chapter=74#p1139">p. 1139</a>.</p>
 
 ## Clinical presentation
 
@@ -122,13 +122,13 @@ First exclude unstable angina before stress testing. Test choice depends on exer
 | Abnormal ECG (can exercise, no prior revascularization) | Exercise stress imaging | Baseline ST depression, left bundle branch block (LBBB), LVH with strain, or paced rhythm |
 | Normal ECG, can exercise, no prior revascularization | Standard exercise ECG first | Modified slower walking protocols if deconditioned; stress imaging or pharmacologic cardiac magnetic resonance (CMR) if higher likelihood |
 
-**Algorithm — functional stress testing in stable coronary heart disease (pp. 1137–1138)**
+**Algorithm — functional stress testing in stable coronary heart disease [pp. 1137–1139]**
 
 ```flow
 Confirm stable symptoms and intermediate pretest CAD probability (20% to 70%) with resting ECG (p. 1137)
-Able to exercise with a normal interpretable baseline ECG (p. 1138)?
+Able to exercise, with a normal resting ECG and no prior PCI or CABG?
 yes: Standard exercise ECG first, using modified slower protocols if deconditioned (p. 1138)
-no: Stress imaging (nuclear perfusion or stress echo) for abnormal ECG, or pharmacologic stress if unable to exercise (p. 1138)
+no: If unable to exercise, use pharmacologic stress. If able to exercise, use stress imaging after PCI or CABG. An abnormal resting ECG also requires imaging. [pp. 1138–1139]
 ```
 
 The Prospective Multicenter Imaging Study for Evaluation of Chest Pain (PROMISE) showed functional testing stratified events at ≥65. A positive coronary CT angiography (CCTA; ≥70% stenosis or ≥50% left main) did not predict outcomes in that group. Still, CCTA likely has a role in excluding surgical CAD in asymptomatic, nonfrail older adults with low ejection fraction (EF).
@@ -160,7 +160,7 @@ During acute MI managed with PCI, pair **dual antiplatelet therapy (DAPT: aspiri
 | Agent | Dose | Geriatric & safety rules |
 | --- | --- | --- |
 | Clopidogrel | 300–600 mg load, then 75 mg daily (with fibrinolysis at >75: 75 mg first dose) | CURE: 20% relative reduction in cardiovascular death, MI, or stroke, with similar benefit in older patients |
-| Prasugrel | 60 mg load, then 10 mg daily; 5 mg daily if <60 kg, or at ≥75 if it must be used | Boxed warning at ≥75, prior stroke, or low body weight; prior stroke is a contraindication |
+| Prasugrel | 60 mg loading dose, then 10 mg daily. Use 5 mg daily if weight is <60 kg. | Bleeding risk rises at ≥75 years or with low body weight. At ≥75 years, use cautiously and give 5 mg daily only if necessary. Prior stroke is a contraindication. |
 | Ticagrelor | 180 mg load, then 90 mg twice daily | Seems safe at ≥75 on current evidence |
 | Unfractionated heparin (UFH) | 70–100 U/kg intravenous (IV) bolus, then infusion to activated partial thromboplastin time (aPTT) 60–80 s | Lowers death or MI, but older adults are prone to aPTT overdosing and bleeding |
 | Enoxaparin (low-molecular-weight heparin [LMWH]) | 1 mg/kg subcutaneous (SC) every 12 hours; creatinine clearance (CrCl) <30 mL/min: 1 mg/kg once daily; at PCI, 0.3 mg/kg IV if the last dose was >8 h before | Greater relative benefit in older ACS, but renal clearance invites excess dosing and bleeding. STEMI with fibrinolysis at ≥75: no IV bolus, 0.75 mg/kg SC every 12 hours (maximum 75 mg for the first 2 doses) |
@@ -213,7 +213,7 @@ Older CHD patients carry higher baseline risk. Therefore, absolute prevention be
 
 > Current practice (not the book): In Israel, physicians refer low-risk patients to approved institutes for intake, stress testing, and exercise or telerehabilitation — Israeli Ministry of Health telerehabilitation circular. Teams give biweekly feedback and monitor blood pressure, glucose, and lipids.
 
-<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; doses: ESC acute coronary syndrome guideline (Byrne et al., <em>Eur Heart J</em> 2023) and enoxaparin EU summary of product characteristics; ESC chronic coronary syndromes guideline (Vrints et al., <em>Eur Heart J</em> 2024); ESC/EAS dyslipidaemias focused update (Mach et al., <em>Eur Heart J</em> 2025); EPIC-CAD (<em>N Engl J Med</em> 2024); AQUATIC (<em>N Engl J Med</em> 2025); telerehabilitation: Israeli Ministry of Health Circular 11/2018; nonstatin rows: Harrison 22e pp. 2100, 3251, CLEAR Outcomes (Nissen et al., <em>N Engl J Med</em> 2023).</p>
+<p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; doses: ESC acute coronary syndrome guideline (Byrne et al., <em>Eur Heart J</em> 2023) and enoxaparin EU summary of product characteristics; ESC chronic coronary syndromes guideline (Vrints et al., <em>Eur Heart J</em> 2024); ESC/EAS dyslipidaemias focused update (Mach et al., <em>Eur Heart J</em> 2025); EPIC-CAD (<em>N Engl J Med</em> 2024); AQUATIC (<em>N Engl J Med</em> 2025); telerehabilitation: Israeli Ministry of Health Circular 11/2018; nonstatin rows: Harrison 22e pp. 2100, 3251, CLEAR Outcomes (Nissen et al., <em>N Engl J Med</em> 2023); <a href="https://pubmed.ncbi.nlm.nih.gov/32334703/">POPular AGE (Gimbel et al., <em>Lancet</em> 2020)</a>; <a href="https://doi.org/10.1056/NEJMoa2607314">STAREE (<em>N Engl J Med</em> 2026)</a>.</p>
 
 ## Catheterization and revascularization
 
@@ -248,7 +248,7 @@ Deferring catheterization is safe in stable ischemic heart disease (IHD) when LV
 | TIME (≥75 years) | Early invasive vs medical | Better symptoms and quality of life; 33% crossover, higher 6-month mortality |
 | APPROACH (ages 70–79) | CABG vs PCI vs medical | 4-year adjusted survival: CABG 87%, PCI 84%, medical 79% |
 | Fractional flow reserve (FFR) | Guiding PCI by FFR ≤0.80 | Improves outcomes; drug-eluting stents (DES) outperformed bare-metal stents (BMS) |
-| Surgical preference (CABG) | Reduced LVEF (<35%), left main CAD, or multivessel diabetes | Superior 5-year survival and fewer events than PCI |
+| Surgical preference (CABG) | LVEF <35% with viable myocardium, left main CAD or its equivalent, or diabetes with multivessel disease. | Better survival and fewer events at 5 years with CABG than PCI in multivessel disease. |
 
 Surgical risk rises sharply after age 75, where biological age outweighs chronological age. Compared with PCI, CABG carries **2 to 3 times higher mortality** and, at age ≥75, a 3%–6% stroke rate versus <1% with angioplasty. In the Society of Thoracic Surgeons (STS) database, mortality at age ≥65 averages ~4%. In octogenarians, published risk models put CABG mortality at 2% without comorbidities and less than 30% with multiple risk factors such as diabetes or prior CVD.
 
@@ -314,7 +314,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ≥75 yr | Prasugrel boxed-warning age (also prior stroke, low body mass index); for percutaneous coronary intervention (PCI) pair aspirin and heparin with ticagrelor or clopidogrel | 2024 |
+| ≥75 yr | Increased bleeding risk with prasugrel. If essential, give a maintenance dose of 5 mg daily. | <span class="exam-chip">2024</span> |
 | 100 mg/day | ASCEND aspirin in diabetes (primary prevention): fewer cardiovascular events, major bleeding 4.1% vs 3.2% | 2024 |
 | >70 yr | ASPREE primary aspirin: no disability-free survival gain, more hemorrhage; POPular AGE (≥70, non-ST-elevation acute coronary syndrome [ACS], Lancet 2020): clopidogrel bleeds less than ticagrelor or prasugrel | 2024 |
 | <2 yr PCI / <5 yr CABG | No routine repeat stress test within these if symptoms are unchanged (CABG, coronary artery bypass grafting); new symptoms 3 yr after a stent: stress imaging | 2024 |
@@ -324,7 +324,7 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 | >99th percentile | Abnormal troponin: above the 99th percentile upper reference limit | — |
 | ≤20% / >20%–70% / >70% | Low, intermediate (stress testing most useful) and high pretest probability | — |
 | 80% → 63% | A negative treadmill at 80% pretest probability still leaves 63% | — |
-| 81 mg/day (>150 mg) | Aspirin dose for every older patient; no added efficacy above 150 mg/day, more bleeding | — |
+| 81 mg daily | Aspirin when indicated for secondary prevention. Doses above 150 mg/day increase bleeding without apparent added efficacy. | — |
 | ≥2.5 yr | Statin time to benefit: 1 major cardiovascular event prevented per 100 treated (primary prevention, trials at ages 50–75) | — |
 | 1.8–4.9 mmol/L | Low-density lipoprotein cholesterol 70–189 mg/dL: moderate-intensity statin at ≥75 "may be reasonable" (2018, Class IIb) | — |
 | ≤1 yr | REACH: beta-blocker benefit concentrated in the first year after MI | — |
@@ -367,9 +367,9 @@ Inpatient palliative care use in acute MI rose from 0.2% (2002) to 3.0% (2016). 
 
 </details>
 
-<details class="study-self-check" data-check-key="74s:recall-3"><summary>How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?</summary>
+<details class="study-self-check" data-check-key="74s:recall-3"><summary>How does the bleeding warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?</summary>
 
-<strong>Prasugrel: boxed warning at ≥75y, prior stroke, or low body mass index; ticagrelor seems safe at ≥75y</strong> (ESC 2023: prior stroke contraindicates prasugrel; 5 mg if &lt;60 kg, or at ≥75y if it must be used). POPular AGE (≥70y, Lancet 2020): clopidogrel cut bleeding (18% vs 24%), noninferior. (<a href="?chapter=74#p1140">p. 1140</a>)
+<strong>Prasugrel carries a bleeding warning at ≥75 years, after stroke or with low body mass index</strong> [<a href="?chapter=74#p1140">p. 1140</a>]. The ESC lists previous stroke as a contraindication to prasugrel. Use a maintenance dose of 5 mg daily if weight is &lt;60 kg. At ≥75 years, use 5 mg daily only if necessary. Hazzard describes ticagrelor as apparently safe at ≥75 years. In POPular AGE, patients ≥70 years with NSTE-ACS received clopidogrel or ticagrelor/prasugrel. Bleeding was less frequent with clopidogrel (18% vs 24%). Net clinical benefit was noninferior.
 
 </details>
 
