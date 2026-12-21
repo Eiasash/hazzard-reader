@@ -1728,7 +1728,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        }catch(error){HazzardHealth.error('questions',error);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button></div>';}
       finally{busy=false;finishEarly();}
     }
-    function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(freshSitting()||retakes.has(q.id))retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
     listen(host,'scroll',()=>{
       clearTimeout(viewTimer);
       viewTimer=setTimeout(()=>{

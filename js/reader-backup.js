@@ -2,7 +2,7 @@ window.HazzardCreateBackup=reader=>{
 const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
 const deviceFileKeys=new Set(['hazzard-cloud-state-v1','hazzard-debug-log-v1','hazzard-whats-new-seen-v1',LAST_BACKUP_KEY,HazzardMCQ.MIGRATION_KEY]);
 const isNotebookKey=key=>HazzardStorage.owns(key)&&!deviceFileKeys.has(key);
-const isRecord=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
+const isRecord=HazzardMCQ.record;
 const validateNotebookValue=HazzardStorage.validate;
 function notebookValue(key,raw){
   if(key===CHAPTER_SORT_KEY)return raw;

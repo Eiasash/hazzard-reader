@@ -5,10 +5,8 @@ window.HazzardPlan = (() => {
   const TAGS = [['fact', 'Didn’t know it'], ['number', 'Number or cutoff'], ['law', 'Law or guideline'], ['misread', 'Misread the question']];
   const TAG_IDS = new Set(['', ...TAGS.map(([id]) => id)]);
   const SUBSPEC_PACE = 144, BASIC_PACE = 96;
-  const record = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+  const {record, questionId: idOK} = HazzardMCQ, {dateOK} = HazzardReview;
   const stamp = n => Number.isFinite(n) && n >= 0;
-  const dateOK = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && Number.isFinite(Date.parse(s)) && new Date(s).toISOString().slice(0, 10) === s;
-  const idOK = id => /^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id);
   const empty = () => ({version: 1, examDate: null, examAt: 0, errors: {}, timer: null});
   function validTimer(t) {
     return t === null || record(t) && stamp(t.paperId) && Number.isInteger(t.limit) && t.limit > 0 && stamp(t.start) && typeof t.done === 'boolean' && stamp(t.at);

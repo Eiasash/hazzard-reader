@@ -207,7 +207,6 @@ function renderBookObjects(copy,provenanceRegistry){
     caption.append(title);if(placement.mode==='reference'){const scope=document.createElement('span');scope.textContent='Reference only. '+placement.note;caption.append(scope)}const captionTarget=target.tagName==='TR'?target.closest('.table-wrap'):target;captionTarget[placement.position](caption);
   }
   // Reader-created comparisons are labelled as summaries, never as book objects.
-  const woundTitles=['','Device-related and mucosal pressure injuries','Dressing choices by wound characteristics','Pressure injury mimics','Key clinical points'];
   for(const [i,table] of [...copy.querySelectorAll('.table-wrap')].entries()){
     if(!HazzardChapterContent.isProseNode(table))continue;
     const claim=table.dataset.claim;

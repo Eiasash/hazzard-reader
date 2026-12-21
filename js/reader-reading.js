@@ -4,7 +4,7 @@ window.HazzardCreateReadingTools=host=>{
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
-    markBar, examBar, clearMarkUndo, offerMarkUndo, readerScroll,
+    markBar, clearMarkUndo, offerMarkUndo, readerScroll,
     readerActions, readingResume, markColours, readingJSON, emptyProvenance, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
@@ -351,7 +351,7 @@ function landOnMatch(target,block){
   const align=()=>{
     if(location.href!==href||!(element instanceof Range?element.startContainer:element).isConnected)return;
     const v=readerScroll.getBoundingClientRect();
-    const top=Math.max(readingTopEdge(),!examBar.hidden?examBar.getBoundingClientRect().bottom:0)+12;
+    const top=readingTopEdge()+12;
     const bottom=Math.min(v.bottom,window.visualViewport?.height+(window.visualViewport?.offsetTop||0)||innerHeight);
     const r=target.getClientRects()[0]||target.getBoundingClientRect();
     const table=element.closest('.table-wrap');if(table){const box=table.getBoundingClientRect();if(r.left<box.left+8||r.right>box.right-8)table.scrollLeft+=r.left-box.left-12}
@@ -569,20 +569,13 @@ function persistBook(saved,keptFlashIds=null){
   writeHighlights(saved,host.highlightStorageKey,saved?._baseRaw,null,keptFlashIds);resyncHighlights();
 }
 
-let lastMarkTap=null;
-function activeMarkRects(){
-  if(!activeMark)return [];
-  const {kind,id}=activeMark;
-  const nodes=kind==='answer'?[...document.querySelectorAll('[data-answer-highlight="'+CSS.escape(id)+'"]')]:unitParts(id);
-  return nodes.flatMap(n=>[...n.getClientRects()]).filter(r=>r.width>0&&r.height>0);
-}
 function positionMarkBar(){
   // CSS docks the editor against the same measured bottom inset as the main navigation.
   if(!markBar.hidden)markBar.style.setProperty('--editor-height',markBar.offsetHeight+'px');
 }
 window.visualViewport?.addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
 addEventListener('resize',()=>{if(!markBar.hidden)requestAnimationFrame(positionMarkBar);});
-function closeMark(){flushPendingNote();previewPen(null);activeMark=null;lastMarkTap=null;editor.hidden=true;noteField.hidden=true;showMarkMore(false);syncMarkingUI();}
+function closeMark(){flushPendingNote();previewPen(null);activeMark=null;editor.hidden=true;noteField.hidden=true;showMarkMore(false);syncMarkingUI();}
 function linkedCardId(kind,id){
   const ch=kind==='answer'?'bank':host.cid;
   return HazzardFlashcardReading.highlightId(ch,kind,id);
@@ -642,7 +635,7 @@ function readEditableStore(kind,id){
 }
 function editMark(kind,id,choices=[],tap=null){
   try{
-    if(tap){lastMarkTap=tap;host.lastStrokeClientY=tap.y;}
+    if(tap)host.lastStrokeClientY=tap.y;
     const {store}=readEditableStore(kind,id);
     const records=kind==='answer'?store.items:store[kind];
     if(records?.[id]){noteField.hidden=true;pickOverlappingMark(kind,id,choices);showMark(kind,id,records[id]);}
@@ -1468,7 +1461,7 @@ function cacheActiveArticle(){
   const prev=articleCache.get(host.mountedId);
   if(prev&&prev.copy!==host.copy){prev.copy._cachedInReader=false;prev.copy._disposeEvidence?.();}
   articleCache.delete(host.mountedId);
-  articleCache.set(host.mountedId,{copy:host.copy,unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,examPages:host.examPages,readingPeak:host.readingPeak,saved:localStorage.getItem(host.highlightStorageKey)});
+  articleCache.set(host.mountedId,{copy:host.copy,unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,readingPeak:host.readingPeak,saved:localStorage.getItem(host.highlightStorageKey)});
   while(articleCache.size>maxCachedArticles)evictCachedArticle(articleCache.keys().next().value);
 }
 function openingBookTail(article,id){
@@ -1562,7 +1555,7 @@ async function loadArticle(id,force,isCurrent,superseded){
   // The decorators use this shared context. Restore the visible chapter on an error or superseding navigation.
   const previous={copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,numberingKey,numbering,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
     unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,
-    examPages:host.examPages,readingPeak:host.readingPeak,contentsTargets:host.contentsTargets,syncedHighlightRaw:host.syncedHighlightRaw};
+    readingPeak:host.readingPeak,contentsTargets:host.contentsTargets,syncedHighlightRaw:host.syncedHighlightRaw};
   const wasInert=readerScroll.inert;
    let mounted=false;
   readerScroll.inert=true;
@@ -1571,7 +1564,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     host.highlightStorageKey=nextKey;numberingKey='hazzard-number-points:'+id;numbering=localStorage.getItem(numberingKey)==='1';
     host.highlightLoadFailed=false;host.highlightSaveFailed=false;
     if(reusable){
-      ({unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,examPages:host.examPages,readingPeak:host.readingPeak}=cached);
+      ({unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,readingPeak:host.readingPeak}=cached);
     }else{
       host.unitMap=new Map();placedUnits=new Map();rangeMarks=new Map();unplacedRanges=[];host.highlightHistory=[];host.readingPeak={ratio:0};
       [host.retainedMarkIds,host.provenanceRegistry]=metadata||[null,emptyProvenance];
@@ -1591,7 +1584,7 @@ async function loadArticle(id,force,isCurrent,superseded){
            manifestChapters.filter(ch=>harrisonLesson(String(ch.number))));
         if(stale())return;
       }
-      prepareImages(host.copy);identifySections();smoothPageMarkers(host.copy);host.examPages=[...host.copy.querySelectorAll('a.pg[data-exam]')];
+      prepareImages(host.copy);identifySections();smoothPageMarkers(host.copy);
       if(reading){
         await host.passages.registerUnits(host.copy,host.unitMap,host.retainedMarkIds,host.contentsTargets,true);
         if(stale())return;
@@ -1620,7 +1613,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     host.requestedChapter=id;host.chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||'Chapter unavailable'):resolvedTitle;
     if(reading)host.lastChapterContext=baseChapterId(id);
     $('#penNumbers').setAttribute('aria-checked',String(numbering));
-    host.examIndex=-1;host.lastReaderY=0;host.lastReadingAnchor=null;
+    host.lastReaderY=0;host.lastReadingAnchor=null;
     scrollPositions.delete(readerScroll);host.findMatches=[];host.findIndex=-1;clearLanding();
     host.notebook?.invalidate();
      if(reusable)chapterInfo().querySelector('.chapter-info-body').replaceChildren(...(articleInfo.get(host.copy)||[]));
@@ -1642,7 +1635,7 @@ async function loadArticle(id,force,isCurrent,superseded){
       next._disposeEvidence?.();
       ({copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,numberingKey,numbering,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
         unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,
-        examPages:host.examPages,readingPeak:host.readingPeak,contentsTargets:host.contentsTargets,syncedHighlightRaw:host.syncedHighlightRaw}=previous);
+        readingPeak:host.readingPeak,contentsTargets:host.contentsTargets,syncedHighlightRaw:host.syncedHighlightRaw}=previous);
     }
   }
   $('#studyPane').hidden=pane!==$('#studyPane');$('#readPane').hidden=pane!==$('#readPane');scrollReadingTo(0);
@@ -1662,7 +1655,6 @@ async function loadArticle(id,force,isCurrent,superseded){
   if(host.copy._pendingResync){host.copy._pendingResync=false;resyncHighlights(false);}
   if(reading)HazzardFlashcardReading.prepare(host.copy,id,(button,scope)=>{host.requestedFlashcardScope=scope;openPanel('flashcards',button);});
   host.media?.measureTables();
-  $('#examPagesToggle')?.closest('li')?.remove();
   return reading&&!reusable;
 }
 

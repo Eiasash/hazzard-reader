@@ -17,9 +17,6 @@ window.HazzardDrugs = (() => {
     return node;
   };
   const drugQuery = value => normalize(value.trim()) === 'aredia' ? 'pamidronate' : value;
-  function counts(passages,questions){
-    return 'Found on '+passages+(passages===1?' book page':' book pages')+' · '+questions+(questions===1?' linked question':' linked questions');
-  }
   function load() {
     if(pending)return pending;
     const path='data/drug-lookup.json';

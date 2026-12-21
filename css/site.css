@@ -1,30 +1,19 @@
 /* Shared editorial palette and the same proportional type scale at every size. */
 :root {
-  --page:#f7f6f1; --surface:#fffefa; --soft:#eff1e9; --ink:#101419; --muted:#465761;
-  --accent:#08699c; --on-accent:#fff; --accent-soft:#e3edf5; --rule:#ced9cf; --control:#768779;
   --focus:#935713; --deep:#174764; --on-deep:#fff; --on-deep-muted:#d6e6d9;
-  --note-bg:#fcf1db; --note-edge:#9f6922; --radius:12px;
-  --ui:"Noto Sans","Noto Sans Hebrew",Inter,Heebo,system-ui,sans-serif; --reading:var(--ui);
-  --type-body:calc(.9375rem * var(--fs,1)); --type-title:calc(var(--type-body)*1.45);
-  --type-heading:calc(var(--type-body)*1.2); --type-subhead:calc(var(--type-body)*1.08);
-  --type-control:calc(var(--type-body)*.9375); --type-label:calc(var(--type-body)*.8125);
-  --type-small:calc(var(--type-body)*.75);
-  --row-pad-inline:clamp(10px,.75em,15px); --row-pad-block:.4em;
-  --row-min:42px; --row-gap:.12em; --disclosure-size:.62em;
+  --note-bg:#fcf1db; --note-edge:#9f6922;
+  --row-pad-inline:clamp(10px,.75em,15px); --row-pad-block:.4em; --row-gap:.12em; --disclosure-size:.62em;
 }
 :root[data-theme=dark] {
-  --page:#121212; --surface:#1d1d1d; --soft:#292929; --ink:#fafafa; --muted:#d6ddd8;
-  --accent:#5594d7; --on-accent:#101419; --accent-soft:#1d252c; --rule:#777d80; --control:#a4a9ac;
   --focus:#efb969; --deep:#292d31; --on-deep:#fff; --on-deep-muted:#d6ddd8;
   --note-bg:#28231c; --note-edge:#e3b675;
   --type-small:calc(var(--type-body)*.8);
   --type-label:calc(var(--type-body)*.875);
-  --secondary-weight:500;
 }
-body {font-family:var(--ui);letter-spacing:normal}
+body {letter-spacing:normal}
 :is(input,textarea)::placeholder {color:var(--muted);opacity:1}
 :focus-visible {outline:2px solid var(--accent);outline-offset:2px}
-#chapterHeader {background:var(--surface);border-color:var(--rule);box-shadow:none;min-block-size:46px;padding-inline:4px;gap:2px}
+#chapterHeader {border-color:var(--rule);min-block-size:46px;padding-inline:4px;gap:2px}
 body #chapterHeader button.nav-trail-btn:not([hidden]) {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 44px;width:44px;min-width:44px;min-height:44px;height:44px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--accent);font:600 var(--type-heading)/1 var(--ui)}
 body #chapterHeader .nav-trail-btn:disabled {color:var(--muted);cursor:default}
 body #chapterHeader .library-header strong,body #chapterHeader .nav-page-title>strong,body #chapterHeader .flash-header strong,
@@ -33,13 +22,11 @@ body #chapterHeader .chapter-heading #chapterHeaderTitle {
 }
 #chapterHeader[data-question-search="hidden"] #findToggle {display:none!important}
 body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none!important}
-#bottomSlot #appTabs {background:var(--surface);border-top:1px solid var(--rule);padding-inline:max(4px,calc((var(--vv-width,100vw) - 760px)/2));gap:0}
-#bottomSlot #appTabs button {border:0;border-radius:0;background:transparent;color:var(--muted);box-shadow:none;font-weight:600}
-#bottomSlot #appTabs [aria-current=page] {background:var(--accent-soft);color:var(--ink);box-shadow:inset 0 3px var(--accent);font-weight:600}
-#desk [hidden] {display:none!important}
+#bottomSlot #appTabs {padding-inline:max(4px,calc((var(--vv-width,100vw) - 760px)/2));}
+#bottomSlot #appTabs button {border:0;border-radius:0;background:transparent;box-shadow:none;font-weight:600}
 body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 #settingsVersion {margin-top:2px}
-#settingsOfflineStatus {margin:2px 0;padding-inline:var(--row-pad-inline);color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
+#settingsOfflineStatus {padding-inline:var(--row-pad-inline);color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
 #panel[data-current-pane=tools][open] .settings-group>summary {list-style:none;display:flex;align-items:center;gap:.55em;min-height:var(--row-min)}
 #panel[data-current-pane=tools] .settings-group>summary::-webkit-details-marker {display:none}
 #copy ol.clinical-point-list>li:has([data-point])::marker {color:var(--accent);font-weight:600}
@@ -47,14 +34,9 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 @media(min-width:1024px) {
   #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - 960px)/2))}
 }
-@media(min-width:1200px) {
-  body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]) {
-    padding-inline:max(12px,calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter)))!important;
-  }
-}
 
 /* Chapter and practice navigation */
-#library .chapter-search-label{display:block;grid-column:1/-1;width:100%;color:var(--ink);font-weight:600}
+#library .chapter-search-label{grid-column:1/-1;width:100%;font-weight:600}
 .chapter-revision-link,#revisionBack,#redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
 .chapter-revision-link{display:inline-flex;align-items:center;padding:0 14px;margin-block:6px 12px;border:1px solid var(--rule);border-radius:8px;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
 #copy a.chapter-revision-link:has(+ #chapter-cram[open]){display:none!important}
@@ -85,7 +67,6 @@ body #chapterHeader.study-header .chapter-switch button[aria-current]{color:var(
 
 /* Daily review: no rule under the last row */
 /* v-look (coordinator, 06.12): reading font, desktop line length, Home hierarchy, switch, chapter rows, small text. */
-:root{--reading:var(--ui)}
 /* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
 #copy :is(p,li,dd,blockquote,td,th) :is(strong,em,b,i,span,a){font-family:inherit}

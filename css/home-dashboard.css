@@ -34,7 +34,7 @@ body :is(#desk,#statsViewport) .home-coverage {display:flex;align-items:center;g
 :is(#desk,#statsViewport) .home-bar .ic {width:14px;height:14px;color:var(--muted)}
 :is(#desk,#statsViewport) .home-bar [id$="Count"] {font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
 :is(#desk,#statsViewport) .home-bar .home-meter {display:block;grid-column:1/-1;max-width:none;width:100%;height:4px;line-height:0;background:var(--rule);border-radius:3px;overflow:hidden}
-:is(#desk,#statsViewport) .home-meter i {display:block;width:var(--home-fill,0%);height:100%;background:var(--accent);transform-origin:left;animation:home-bar-entry .7s ease-out}
+:is(#desk,#statsViewport) .home-meter i {display:block;width:var(--home-fill,0%);height:100%;transform-origin:left;animation:home-bar-entry .7s ease-out}
 @keyframes home-ring-entry {from {stroke-dasharray:0 100}}
 @keyframes home-bar-entry {from {transform:scaleX(0)} to {transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce) {

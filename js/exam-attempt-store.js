@@ -1,7 +1,7 @@
 /* Exam attempt schema shared by snapshot recovery and Past exams. */
 window.HazzardExamAttempts=(()=>{
   const KEY='hazzard-exam-simulation-v1';
-  const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
+  const {record}=HazzardMCQ;
   const stamp=n=>Number.isFinite(n)&&n>=0;
   const idOK=id=>/^mcq-[a-f0-9]{24}$/.test(id);
   // BEGIN GENERATED BASIC SITTINGS

@@ -18,7 +18,7 @@ window.HazzardStorage = (() => {
   const readingChapterId=id=>/^(?:\d+s?|H\d+s|laws?|articles)$/.test(id);
   const highlightKey=key=>typeof key==='string'&&key.startsWith('stage-a-highlights-v1:')&&!key.includes('-unreadable-');
   const owns=key=>typeof key==='string'&&(keys.has(key)||highlightKey(key));
-  const isRecord=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
+  const isRecord=HazzardMCQ.record;
   const stringList=value=>Array.isArray(value)&&value.every(x=>typeof x==='string');
   const colours=HazzardAnswerHighlights.highlightColours;
   const validHighlight=mark=>mark&&colours.includes(mark.colour)&&typeof mark.text==='string';
@@ -460,7 +460,7 @@ window.HazzardStorage = (() => {
     status.restored++;return true;
   }
   function recoveryHTML(reader=false,blocked=blockedKeys()){
-    const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const {escape}=HazzardMCQ;
     return blocked.filter(key=>reader===null||readerStore(key)===reader||sharedRecoveryStore(key)).map(rawKey=>{const spec=protectedStores.get(rawKey),saved=recoverySnapshots.get(rawKey),key=escape(rawKey);
       const local=saved?'<button data-storage-snapshot="'+key+'">Restore latest local snapshot ('+snapshotTime(saved.at)+')</button> ':'';
       return '<section class="mcq-recovery" role="alert"><p>'+escape(spec.label)+' could not be read.</p>'+local+'<button data-storage-file>Restore from file</button> <button data-storage-fresh="'+key+'">Start '+spec.fresh+' fresh</button><p class="meta">This history stays unchanged until you restore or start fresh; temporary changes last only in this tab.</p></section>';

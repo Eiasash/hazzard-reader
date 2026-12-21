@@ -3,7 +3,7 @@
    (data/cram-key-numbers.json, generated from the Study pages by tools/generate_startup_data.py)
    and data/memory-aids.json. The Study page's Cram panel is built by the same code. */
 window.HazzardCram = (() => {
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+  const esc = HazzardMCQ.escape;
   let numbersPromise = null, lawPromise = null, manifestPromise = null, ticket = 0;
   const json = path => {
     const early = window.HazzardEarlyFetch?.get(path);
@@ -215,7 +215,6 @@ window.HazzardCram = (() => {
     if (location.hash === '#chapter-cram') panel.open = true;
     return panel;
   }
-  function section(title, body, id) { return '<section class="cram-section" id="cram-' + id + '"><h2>' + title + '</h2>' + body + '</section>'; }
   async function render(pane, snap = null) {
     const mine = ++ticket, body = pane.querySelector('#cramBody'), countdown = pane.querySelector('#cramCountdown');
     const left = HazzardPlan.daysLeft();

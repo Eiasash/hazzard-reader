@@ -2,9 +2,7 @@
 window.HazzardMistakeCards = (() => {
   let promise = null, loaded = null;
 
-  const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({
-    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
-  }[c]));
+  const {escape} = HazzardMCQ;
 
   const normId = id => (window.HazzardMCQ?.currentId ? HazzardMCQ.currentId(id) : id);
 
