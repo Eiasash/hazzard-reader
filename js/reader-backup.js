@@ -1,5 +1,65 @@
 window.HazzardCreateBackup=reader=>{
-const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, deviceFileKeys, isNotebookKey, isRecord, validateNotebookValue, notebookValue, mergeNotebookValue, notebookStatus}=reader;
+const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
+const deviceFileKeys=new Set(['hazzard-cloud-state-v1','hazzard-debug-log-v1','hazzard-whats-new-seen-v1',LAST_BACKUP_KEY,HazzardMCQ.MIGRATION_KEY]);
+const isNotebookKey=key=>HazzardStorage.owns(key)&&!deviceFileKeys.has(key);
+const isRecord=value=>value!==null&&typeof value==='object'&&!Array.isArray(value);
+const validateNotebookValue=HazzardStorage.validate;
+function notebookValue(key,raw){
+  if(key===CHAPTER_SORT_KEY)return raw;
+  const value=JSON.parse(raw);
+  return key===PLACE_KEY?HazzardStorage.normalizePlaces(value):value;
+}
+function mergeProgress(current,incoming){
+  return {...incoming,...current,grades:{...incoming.grades,...current.grades},revealed:[...new Set([...(current.revealed||[]),...(incoming.revealed||[])])]};
+}
+function mergeNotebookValue(key,current,incoming){
+  if(key===HazzardFlashcardStore.KEY)return HazzardFlashcardStore.merge(current,incoming);
+  if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming);
+  if(key===HazzardAnswerHighlights.KEY)return HazzardAnswerHighlights.merge(current,incoming);
+  if(key===removals.key)return removals.merge(current,incoming);
+  if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
+  if(key===HazzardMCQ.SETTINGS_KEY)return HazzardMCQ.mergeSettings(current,incoming);
+  if(current===null)return incoming;
+  if(key===HazzardMCQ.KEY)return HazzardMCQ.mergeStore(current,incoming);
+  if(key===HazzardMCQ.PAPER_KEY)return HazzardMCQ.mergePaper(current,incoming);
+  if(key===HazzardMCQ.LOG_KEY)return HazzardMCQ.mergeLog(current,incoming);
+  if(key===HazzardMCQ.BAD_KEY)return HazzardMCQ.mergeBad(current,incoming);
+  if(key===HazzardMCQ.SAVED_KEY)return HazzardMCQ.mergeSaved(current,incoming);
+  if(key===HazzardMCQ.FLAGS_KEY)return HazzardMCQ.mergeFlags(current,incoming);
+  if(key===HazzardMCQ.GENERATED_FLAGS_KEY){
+    const merged=[...current];for(const flag of incoming)if(!merged.some(saved=>saved.id===flag.id&&saved.at===flag.at))merged.push(flag);return merged;
+  }
+  if(key===HazzardMCQ.SYSTEM_KEY)return HazzardMCQ.mergeSystem(current,incoming);
+  if(key===HazzardReview.KEY)return HazzardReview.merge(current,incoming);
+  if(key===HazzardMCQ.VIEW_KEY)return HazzardMCQ.mergeView(current,incoming);
+  if(key.startsWith('stage-a-highlights-v1:'))return mergeHighlights(current,incoming);
+  if(key===PLACE_KEY)return HazzardStorage.mergePlaces(current,incoming);
+  if(key===BOOKMARK_KEY){
+    const merged=[...current],same=(a,b)=>a.kind==='table'||b.kind==='table'
+      ? removals.bookmarkSignature(a)===removals.bookmarkSignature(b)
+      : a.chapter===b.chapter&&a.unit===b.unit&&a.snippet===b.snippet&&a.ratio===b.ratio;
+    for(const bookmark of incoming){const index=merged.findIndex(b=>same(b,bookmark));if(index<0)merged.push(bookmark);else if(bookmark.at>merged[index].at)merged[index]=bookmark;}
+    return merged;
+  }
+  if(key===DRILL_KEY){
+    const chapters={...current.chapters};for(const [id,progress] of Object.entries(incoming.chapters||{}))chapters[id]=Object.hasOwn(chapters,id)?mergeProgress(chapters[id],progress):progress;
+    return {...incoming,...current,chapters};
+  }
+  if(key===READING_KEY){
+    const chapters={...current.chapters};
+    for(const [id,p] of Object.entries(incoming.chapters)){
+      const old=chapters[id];if(!old){chapters[id]=p;continue;}
+      const at=Math.max(p.readAt||0,old.readAt||0);
+      let read=old.read||p.read;
+      if(at)read=p.readAt===old.readAt?old.read&&p.read:(p.readAt||0)>(old.readAt||0)?p.read:old.read;
+      chapters[id]={...old,ratio:Math.max(p.ratio,old.ratio),read,...(at?{readAt:at}:{})};
+    }
+    return {chapters};
+  }
+  if(key===MISSED_KEY){const questions={...incoming.questions};for(const [id,p] of Object.entries(current.questions))if(!questions[id]||p.at>=questions[id].at)questions[id]=p;return {questions}}
+  if(key===MOCK_KEY)return {...mergeProgress(current,incoming),ids:[...new Set([...current.ids,...incoming.ids])]};
+  return current; // Preserve a historical backup value when both copies exist.
+}
 function previousNotebookValue(key){return localStorage.getItem(key)??HazzardStorage.archivedValues()[key]??null;}
 // File backups also preserve unreadable device records verbatim.
 function recoveryFileKey(key){
@@ -396,5 +456,32 @@ function showKeptBackupItems(notes){
   }
   const host=document.getElementById('backupOverview');(host?.parentElement||document.body).append(box);
 }
-return {restoreFile};
+  function showSettings(pane,section){
+    let paneReady=null;
+    const debug=new URL(location.href).searchParams.get('debug')==='1';
+    const sectionPage=debug?$('#readerDebug'):section;
+    settingsPage.classList.toggle('settings-subpage',!!sectionPage);
+    for(const node of settingsPage.querySelectorAll('.settings-active-section,.settings-section-path'))node.classList.remove('settings-active-section','settings-section-path');
+    if(sectionPage){
+      sectionPage.classList.add('settings-active-section');
+      for(let parent=sectionPage.parentElement;parent&&parent!==settingsPage;parent=parent.parentElement){
+        parent.classList.add('settings-section-path');
+        if(parent.tagName==='DETAILS')parent.open=true;
+      }
+    }
+    $('#examDateSave').hidden=section!==settingsParts.get('exam-date');
+    HazzardPlan.syncSettings(true);
+    const diagnostics=$('#readerDebug');diagnostics.hidden=sectionPage!==diagnostics;
+    if(!diagnostics.hidden)paneReady=HazzardLoadScript('js/reader-debug-export.js').then(()=>HazzardDebug.show());
+    if(section||debug)sectionTitle.textContent=debug?'Diagnostics':section.id==='readerDebug'?'Diagnostics':section.querySelector(':scope>summary,:scope>label,:scope>h2')?.textContent||'Settings';
+    // A settings subpage is the only visible section. Scrolling that section
+    // to y=0 would hide its first row under the fixed header.
+    if(sectionPage){
+      if(sectionPage.tagName==='DETAILS')sectionPage.open=true;
+      const child=sectionPage.querySelector('[data-pane]');if(child)child.hidden=false;
+      scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});setHeaderHidden(false);
+    }
+    return paneReady;
+  }
+return {restoreFile,showSettings};
 };

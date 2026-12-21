@@ -1,5 +1,123 @@
 window.HazzardCreateChapterSearch=reader=>{
-  const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,ensureChapterRows,readingJSON,cleanSearchSnippet,searchLabel,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord}=reader;
+  const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,searchLabel,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord}=reader;
+let chapterSort=reader.preferredChapterSort;
+let chapterRowsBuilt=false;
+function ensureChapterRows(){
+  if(chapterRowsBuilt)return;
+  chapterRowsBuilt=true;
+  const frag=document.createDocumentFragment();
+  for(const entry of orderedChapters){
+    const id=String(entry.number),li=document.createElement('li');li.className='library-row';
+    const studyId=id==='law'?'laws':id==='articles'?'articles':id+'s';
+    const hasSummary=manifestChapters.some(c=>String(c.number)===studyId);
+    li.dataset.hasSummary=String(hasSummary);li.dataset.hasBook=String(!entry.studyOnly&&id!=='articles');
+    const name=document.createElement('a'),context=document.createElement('span'),label=document.createElement('strong'),info=document.createElement('span');
+    name.className='chapter-name';name.dataset.chapter=hasSummary?studyId:id;name.href='?chapter='+encodeURIComponent(name.dataset.chapter);
+    context.className='chapter-row-context';context.innerHTML='<svg class="chapter-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="mini-track" cx="20" cy="20" r="17.5"/><circle class="mini-value" cx="20" cy="20" r="17.5" pathLength="100"/></svg>';
+    const number=document.createElement('span');if(id==='law'||id==='articles')number.innerHTML=HazzardIcon(id==='law'?'book':'page');else number.textContent=id;
+    context.append(number);
+    label.className='chapter-row-title';label.textContent=id==='law'?'Israeli law':harrisonLesson(studyId)?notebookTitle(id,entry.title,false):entry.title;
+    info.className='chapter-row-body';info.append(label);
+    const status=document.createElement('small');status.className='library-status';info.append(status);
+    name.append(context,info);li.append(name);
+    li.dataset.chapterRow=id;li.dataset.readingChapter=hasSummary?studyId:id;frag.append(li);
+  }
+  $('#chapterRows').append(frag);
+  const group=document.createElement('li'),fold=document.createElement('details'),summary=document.createElement('summary'),list=document.createElement('ul');
+  group.id='offSyllabusGroup';summary.textContent=syllabusLabel;list.className='rows';list.id='offSyllabusRows';
+  fold.append(summary,list);group.append(fold);$('#chapterRows').append(group);
+  placeChapterRows($$('#chapterRows [data-chapter-row]'));
+}
+function placeChapterRows(rows){
+   const normal=$('#chapterRows'),off=$('#offSyllabusRows'),group=$('#offSyllabusGroup');
+   const unrated=$('#unratedChapterRows');
+   for(const row of rows){
+     row.hidden=chapterSort==='weak'&&!rankedChapterId(row.dataset.chapterRow);
+     if(excludedSyllabusChapters.has(row.dataset.chapterRow))off.append(row);
+     else normal.insertBefore(row,group);
+   }
+   unrated?.remove();
+}
+function routeChapterSort(){
+  chapterSort=new URL(location.href).searchParams.get('chapterSort')==='weak'?'weak':reader.preferredChapterSort;
+  paintChapterSort();
+}
+function paintChapterSort(){for(const button of $$('#chapterSortChoices button'))button.setAttribute('aria-pressed',String(button.dataset.order===chapterSort));}
+async function sortChapterRows(){
+  ensureChapterRows();
+  const mode=chapterSort,rows=$$('#chapterRows [data-chapter-row]');
+  // Exam yield and Most marks lost are ordered in refreshLibraryMarks.
+  if(mode!=='number')return;
+  rows.sort((a,b)=>chapterNumberOrder(a.dataset.chapterRow,b.dataset.chapterRow));
+  placeChapterRows(rows);
+  $('#chapterSortStatus').hidden=true;
+}
+$('#chapterSortChoices').onclick=async event=>{
+  const order=event.target.closest('button')?.dataset.order;
+  if(!order||order===chapterSort)return;
+  chapterSort=reader.preferredChapterSort=order;const url=new URL(location.href);
+  paintChapterSort();
+  if(chapterSort==='weak')url.searchParams.set('chapterSort','weak');else url.searchParams.delete('chapterSort');
+  try{const raw=localStorage.getItem(CHAPTER_SORT_KEY);if(raw!==null&&!['number','title','yield','recent','weak'].includes(raw))HazzardStorage.preserveUnreadable(CHAPTER_SORT_KEY,raw);HazzardStorage.setItem(CHAPTER_SORT_KEY,chapterSort);}catch{}
+  HazzardScreenResume.keep({},url);await sortChapterRows();refreshLibraryMarks();syncLibraryHeader();searchChapters();
+};
+async function refreshLibraryMarks(){
+  if(reader.currentView!=='library')return;
+  ensureChapterRows();
+  const rows=$$('#chapterRows [data-chapter-row]');
+  try{
+    const [,{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([
+      HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats()
+    ]);
+    if(reader.currentView!=='library')return;
+    const model=HazzardStats.model(stats),weak=chapterSort==='weak',ranked=chapterSort!=='number',weakItems=[],choice=HazzardStats.poolChoice();
+    $('#library').toggleAttribute('data-weakest',weak);
+    // The shared question pool's control shows with the rankings (Exam yield, Most marks lost); every count follows it.
+    $('#chapterPool')?.remove();
+    if(ranked){const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());pool.id='chapterPool';$('#chapterSortStatus').before(pool);}
+    // Most marks lost says what it ranks, so it is not read as Progress's or Weak spots' lowest % first.
+    $('#chapterSortStatus').hidden=!weak;
+    $('#chapterSortStatus').textContent=!weak?'':model.ready?'Expected exam questions lost: exam share × your chance of a miss.':'Question history unavailable.';
+    const counted=[];
+    for(const row of rows){
+      const key=row.dataset.chapterRow;
+      const measured=reader.chapterMeasure(key,evidence,model,law,articles,choice);
+      const firstTry=HazzardStats.firstTry(measured);
+      const status=row.querySelector('.library-status');
+      const n=measured.total;
+      const accuracy=model.ready&&firstTry.enough?' · '+firstTry.label:'';
+      status.textContent=weak
+        ? measured.answered+' / '+measured.total+' answered'+accuracy
+        : [n?n+HazzardStats.poolNoun(n,choice):'',model.ready&&firstTry.enough?firstTry.label:''].filter(Boolean).join(' · ');
+      counted.push({row,id:key,total:n});
+      const ring=row.querySelector('.chapter-row-context');
+      ring.style.setProperty('--chapter-progress',String(measured.total?100*measured.answered/measured.total:0));
+      ring.title=measured.answered+' of '+measured.total+HazzardStats.poolNoun(2,choice)+' answered';
+      const weakHere=model.ready&&firstTry.enough&&firstTry.percent<80;
+      row.toggleAttribute('data-weak',weakHere);
+      row.querySelector('.chapter-name').ariaDescription=weakHere?'Below 80% right first time':null;
+      row.hidden=weak&&!rankedChapterId(key);
+      if(weak&&!row.hidden)weakItems.push({row,id:key,answered:measured.answered,clean:measured.clean});
+    }
+    // Exam yield: the count on each row, highest first; ties by chapter number.
+    if(chapterSort==='yield')placeChapterRows(counted.sort((a,b)=>b.total-a.total||chapterNumberOrder(a.id,b.id)).map(x=>x.row));
+    if(weak&&model.ready){
+      const shares=examShares&&Object.keys(examShares).length?examShares:manifestData.examShares;
+      const shareOrder=examShareOrder?.length?examShareOrder:manifestData.shareOrder;
+       const ordered=HazzardStats.rankChapters(weakItems,shares,shareOrder);
+       placeChapterRows(ordered.map(x=>x.row));
+       const pending=ordered.filter(x=>!x.scored&&!excludedSyllabusChapters.has(x.id));
+       if(pending.length){
+         const group=document.createElement('li'),list=document.createElement('ul'),title=document.createElement('h2');
+         group.id='unratedChapterRows';list.className='rows';
+         group.append(title,list);list.append(...pending.map(x=>x.row));
+         const count=list.childElementCount;
+         title.textContent='Fewer than '+HazzardStats.MIN_FIRST_TRY+' answers · '+count+(count===1?' chapter':' chapters');
+         $('#offSyllabusGroup').before(group);
+       }
+    }
+  }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
+}
 let searchTicket=0,searchTimer;
 const chapters=new Map(manifestChapters.map(entry=>[String(entry.number),entry]));
 // Use the longest necessary run in the query and its clinical alias. A
@@ -415,6 +533,6 @@ $('#chapterSearch').oninput=()=>{
   rememberLibrarySearch();
   searchTimer=setTimeout(searchChapters,65);
 };
-  return {setLibrarySearch,searchChapters,refreshQuestionMenus,
+  return {routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
     get options(){return librarySearch;},get listY(){return chapterListY;},set listY(y){chapterListY=y;}};
 };

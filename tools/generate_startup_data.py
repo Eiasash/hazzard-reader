@@ -336,9 +336,9 @@ def generate(out, paths):
     }
     compact["columns"] = {k: [q.get(k) for q in catalog] for k in
                           ("topic", "topics", "chapter", "law", "source", "mockEligible", "studyChapter", "wording")}
-    # sourceIndex is consecutive except at gaps in the original import.
-    compact["sourceIndex"] = {i: q["sourceIndex"] for i, q in enumerate(catalog)
-                              if not i or q["sourceIndex"] != catalog[i - 1]["sourceIndex"] + 1}
+    # Keep consecutive source positions cheap even across gaps.
+    compact["sourceIndex"] = [q["sourceIndex"] - (catalog[i-1]["sourceIndex"] if i else 0)
+                              for i, q in enumerate(catalog)]
     # The initial Bank list is small. Full-text search and deeper pages may request the full catalogue.
     official = sorted((q for q in catalog if q["kind"] == "past"), key=lambda q: q.get("examNumber", 0))
     official.sort(key=lambda q: q["t"], reverse=True)
@@ -384,6 +384,13 @@ def generate(out, paths):
     dates = {qid: dated[1] for qid, dated in dates.items()}
     unique_dates = sorted(set(dates.values()))
     date_id = {date: i for i, date in enumerate(unique_dates)}
+    # Many adjacent questions share one check time. The exact text is
+    # needed for first-attempt credit and older notebooks.
+    checks = score["sourceChecked"]
+    checked_dates = list(dict.fromkeys(q["changedAt"] for q in checks if q and "changedAt" in q))
+    check_indices = {v: i for i, v in enumerate(checked_dates)}
+    score["checkedDates"] = checked_dates
+    score["sourceChecked"] = [check_indices[q["changedAt"]] if q and "changedAt" in q else q for q in checks]
     score["changeDates"] = unique_dates
     score["changed"] = [date_id.get(dates.get(q["id"])) for q in catalog]
     # Correction history for a former ID still matters if it aliases a live ID.
@@ -392,9 +399,16 @@ def generate(out, paths):
                        if qid not in positions and aliases.get(qid) in positions]
     # The ring and the sitting chooser only need official papers. Keep each record in
     # one file. Empty slots in the full sequence preserve the bank order.
+    # The exam validator already carries the exact ID sequence of every
+    # Basic sitting. Refer to that sequence instead of shipping 900 IDs twice.
+    sittings = json.loads((src / "data/mcq/exam-catalog.json").read_bytes())["basicSittings"]
+    basic = [qid for key in sorted(sittings)
+             for qid in (sittings[key] if isinstance(sittings[key], list) else sittings[key]["ids"])]
+    slots = {qid: i for i, qid in enumerate(basic)}
     past = []
     for index, question in enumerate(score["questions"]):
         if question[1]:
+            question[0] = slots.get(question[0], question[0])
             past.append([question, score["t"][index], score["c"][index], catalog[index]["examNumber"]])
             score["questions"][index] = None
             score["t"][index] = score["c"][index] = None
@@ -414,10 +428,11 @@ def generate(out, paths):
                 raise ValueError(f"Unsupported question ID: {qid}")
     score["ids"] = encode_hex(q["id"].split("-", 1)[1] for q in catalog if q["kind"] == "practice")
     tokens = compact["columns"].pop("wording")
-    compact["wordings"] = encode_hex(v for v in tokens if isinstance(v, str))
+    wordings = encode_hex(v for v in tokens if isinstance(v, str))
     compact["legacy"] = {i: value for i, value in enumerate(tokens)
                          if catalog[i]["kind"] == "practice" and not isinstance(value, str)}
-    pair = hashlib.sha256(json.dumps([past, score, compact, retired], separators=(",", ":")).encode()).hexdigest()
+    pair = hashlib.sha256(json.dumps([basic, past, score, compact, retired, wordings], separators=(",", ":")).encode()).hexdigest()
+    write("data/reader-wordings.json", {"pair": pair, "wordings": wordings})
     write("data/reader-archive.json", {"pair": pair, "rows": retired})
     for name, data in (("data/home-first.json", {"past": past}),
                        ("data/home-question-summary.json", score),

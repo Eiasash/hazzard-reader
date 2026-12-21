@@ -1,5 +1,173 @@
 window.HazzardCreateChapter=reader=>{
-const {bookContextScore, bookTextIndex, flash, installTableViewer, landOnMatch, macroYield, readHighlights, resolveRangeInIndex, restoreChapterHighlights, resyncHighlights, textIndex, updateStorageNotice, wrapIndexRange}=reader;
+const {$, readerScroll, chapterHeader, markBar, findBar, examBar, panel, currentPrimaryScroller, readingChapterId, expectUserScroll, setHeaderHidden, readingTools, bookContextScore, bookTextIndex, flash, installTableViewer, landOnMatch, macroYield, readHighlights, resolveRangeInIndex, restoreChapterHighlights, resyncHighlights, textIndex, updateStorageNotice, wrapIndexRange}=reader;
+// Fast-scroll handle on the physical right edge: hidden when still, shown while scrolling, draggable with Top/Bottom jumps.
+{
+  const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');
+  let fastScrollHideTimer=0,fastScrollDragging=false;
+  function fastScrollTarget(){
+    if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open],#chapterInfo[open]'))return null;
+    if(panel.open)return null;
+    const chapter=readingChapterId(reader.cid);
+    return chapter&&document.body.classList.contains('reader-section-mode')&&currentPrimaryScroller()===readerScroll?readerScroll:null;
+  }
+  function fastScrollMetrics(el){
+    if(!el)return null;
+    const extent=el===readerScroll?reader.readerScrollExtent:null;
+    const scrollH=extent?.height??el.scrollHeight;
+    const viewH=extent?.viewport??el.clientHeight;
+    const maxY=Math.max(0,scrollH-viewH);
+    if(maxY<120||scrollH<=viewH*1.35)return null;
+    const y=Math.max(0,Math.min(maxY,el.scrollTop));
+    return {el,maxY,y,ratio:y/maxY,viewH,scrollH};
+  }
+  function syncFastScroll(){
+    const target=fastScrollTarget(),m=fastScrollMetrics(target);
+    fastScroll.classList.toggle('scroll-inactive',!m);
+    if(!m){fastScroll.classList.remove('is-visible');return;}
+    const trackH=fastScrollTrack.clientHeight;
+    if(trackH>0){
+      const thumbH=Math.max(44,Math.min(trackH*0.5,Math.round(trackH*(m.viewH/m.scrollH))));
+      const top=Math.round(m.ratio*Math.max(0,trackH-thumbH));
+      fastScrollThumb.style.height=thumbH+'px';
+      fastScrollThumb.style.transform='translateY('+top+'px)';
+    }
+    $('#fastScrollTop').disabled=m.y<=2;
+    $('#fastScrollBottom').disabled=m.y>=m.maxY-2;
+  }
+  function showFastScroll(event){
+    if(event?.type==='scroll'&&!fastScrollDragging){
+      if(event.target!==readerScroll)return;
+      clearTimeout(fastScrollHideTimer);
+      if(fastScroll.classList.contains('is-visible'))fastScroll.classList.remove('is-visible');
+      // The handle is hidden during movement; measure its thumb only when it returns.
+      fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
+      return;
+    }
+    clearTimeout(fastScrollHideTimer);
+    if(!fastScrollDragging&&reader.scrollingByTouch){
+      fastScrollHideTimer=setTimeout(()=>showFastScroll(),160);
+      return;
+    }
+    syncFastScroll();
+    if(fastScroll.classList.contains('scroll-inactive'))return;
+    fastScroll.classList.add('is-visible');
+    if(!fastScrollDragging){
+      fastScrollHideTimer=setTimeout(()=>{if(!fastScrollDragging)fastScroll.classList.remove('is-visible');},1200);
+    }
+  }
+  function scrubFastScroll(clientY){
+    const m=fastScrollMetrics(fastScrollTarget());
+    if(!m)return;
+    const rect=fastScrollTrack.getBoundingClientRect();
+    const thumbH=fastScrollThumb.offsetHeight||44;
+    const span=Math.max(1,rect.height-thumbH);
+    const ratio=Math.max(0,Math.min(1,(clientY-rect.top-thumbH/2)/span));
+    expectUserScroll();
+    const nextY=Math.round(ratio*m.maxY);
+    m.el.scrollTop=nextY;
+    showFastScroll();
+  }
+  document.addEventListener('scroll',showFastScroll,{capture:true,passive:true});
+  document.addEventListener('reader-route-ready',()=>{clearTimeout(fastScrollHideTimer);fastScroll.classList.remove('is-visible');requestAnimationFrame(syncFastScroll);});
+  fastScrollTrack.addEventListener('pointerdown',e=>{
+    if(e.button!==0&&e.pointerType!=='touch')return;
+    fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
+    fastScrollTrack.setPointerCapture?.(e.pointerId);
+    e.preventDefault();scrubFastScroll(e.clientY);
+  });
+  fastScrollTrack.addEventListener('pointermove',e=>{
+    if(!fastScrollDragging)return;
+    e.preventDefault();scrubFastScroll(e.clientY);
+  });
+  const endFastScrollDrag=()=>{
+    if(!fastScrollDragging)return;
+    fastScrollDragging=false;
+    fastScrollHideTimer=setTimeout(()=>fastScroll.classList.remove('is-visible'),1200);
+  };
+  fastScrollTrack.addEventListener('pointerup',endFastScrollDrag);
+  fastScrollTrack.addEventListener('pointercancel',endFastScrollDrag);
+  fastScrollTrack.addEventListener('touchstart',e=>{
+    if(e.touches.length!==1)return;
+    fastScrollDragging=true;clearTimeout(fastScrollHideTimer);
+    if(e.cancelable)e.preventDefault();
+    scrubFastScroll(e.touches[0].clientY);
+  },{passive:false});
+  fastScrollTrack.addEventListener('touchmove',e=>{
+    if(!fastScrollDragging||!e.touches.length)return;
+    if(e.cancelable)e.preventDefault();
+    scrubFastScroll(e.touches[0].clientY);
+  },{passive:false});
+  fastScrollTrack.addEventListener('touchend',endFastScrollDrag,{passive:true});
+  fastScrollTrack.addEventListener('touchcancel',endFastScrollDrag,{passive:true});
+  $('#fastScrollTop').onclick=()=>{
+    const m=fastScrollMetrics(fastScrollTarget());if(!m)return;
+    expectUserScroll();m.el.scrollTop=0;
+    setHeaderHidden(false);showFastScroll();
+  };
+  $('#fastScrollBottom').onclick=()=>{
+    const m=fastScrollMetrics(fastScrollTarget());if(!m)return;
+    expectUserScroll();m.el.scrollTop=m.maxY;
+    showFastScroll();
+  };
+}
+// Horizontal swipe left/right on a chapter page to switch between Read, Study and Questions.
+{
+  let tabSwipe=null;
+  document.addEventListener('touchstart',e=>{
+    tabSwipe=null;
+    if(e.touches.length!==1||reader.currentView!=='reader'||!reader.readingPage||panel.open||$('#statsViewport')||document.querySelector('dialog[open],#mcqViewport[data-timed-exam]:not([hidden])')||!findBar.hidden||!examBar.hidden||!markBar.hidden)return;
+    if(readingTools?.readerInputState.stroke?.selecting||document.body.classList.contains('marking')||window.browserSelectsReaderText?.())return;
+    const sel=window.getSelection();
+    if(sel&&!sel.isCollapsed&&sel.toString().trim())return;
+    const t=e.touches[0],vw=window.visualViewport?.width||window.innerWidth;
+    if(t.clientX<28||t.clientX>vw-28)return;
+    const target=e.target;
+    if(!target?.closest?.('#readerViewport')||target.closest('.table-wrap,table,.rehab-table,.mcq-lab-scroll,#imageZoom,input,select,textarea,dialog,#chapterHeader,#bottomSlot,#markBar,#highlightEditor,#fastScroll'))return;
+    for(let n=target;n&&n!==readerScroll&&n!==document.body;n=n.parentElement){
+      if(n.scrollWidth>n.clientWidth+4&&getComputedStyle(n).overflowX!=='visible')return;
+    }
+    tabSwipe={x:t.clientX,y:t.clientY,at:performance.now(),aborted:false};
+  },{passive:true});
+  document.addEventListener('touchmove',e=>{
+    if(!tabSwipe)return;
+    if(e.touches.length!==1||readingTools?.readerInputState.stroke?.selecting){tabSwipe=null;return;}
+    const t=e.touches[0],dx=t.clientX-tabSwipe.x,dy=t.clientY-tabSwipe.y;
+    if(Math.abs(dy)>24&&Math.abs(dy)>Math.abs(dx))tabSwipe.aborted=true;
+  },{passive:true});
+  document.addEventListener('touchend',e=>{
+    const s=tabSwipe;tabSwipe=null;
+    if(!s||s.aborted||readingTools?.readerInputState.stroke?.selecting)return;
+    const sel=window.getSelection();
+    if(sel&&!sel.isCollapsed&&sel.toString().trim())return;
+    const t=e.changedTouches?.[0];if(!t)return;
+    const dx=t.clientX-s.x,dy=t.clientY-s.y,dt=performance.now()-s.at;
+    if(dt>650||Math.abs(dx)<60||Math.abs(dx)<=Math.abs(dy)*1.7||Math.abs(dy)>=52)return;
+    const tabs=[...chapterHeader.querySelectorAll('.chapter-switch :is(a,button)')];
+    const idx=tabs.findIndex(b=>b.hasAttribute('aria-current'));
+    if(idx<0)return;
+    const next=tabs[dx<0?idx+1:idx-1];
+    if(next)next.click();
+  },{passive:true});
+  document.addEventListener('touchcancel',()=>{tabSwipe=null;},{passive:true});
+}
+readerScroll.addEventListener('click',event=>{
+  const {copy}=reader;
+  if(event.defaultPrevented||!event.isTrusted)return;
+  const summary=event.target.closest?.('summary'),fold=summary?.parentElement;
+  if(!fold?.matches('details')||!copy.contains(fold))return;
+  if(event.target.closest('a,button,input,select,textarea,label'))return;
+  const check=readingTools.isStudyCheck(fold);
+  if(!check&&(copy.dataset.summaryMode!=='quick'||!readingTools.isRevisionFold(fold)))return;
+  const key=readingTools.disclosureKeyMap(copy).get(fold);
+  if(!key)return;
+  if(check){
+    const screen=readingTools.studyCheckScreen(copy),day=HazzardReview.day(),state=HazzardScreenResume.get(screen);
+    HazzardScreenResume.set(screen,{day,choices:{...(state?.day===day?state.choices:{}),[key]:!fold.open}});
+  }else{
+    const screen='revision:'+copy.dataset.chapterId;
+    HazzardScreenResume.set(screen,{...HazzardScreenResume.get(screen),[key]:!fold.open});
+  }
+});
 function foldFrontEditorialNotes(root=reader.copy,id=reader.cid){
   if(!/^\d+$/.test(id)||root.querySelector('.read-editorial-notes'))return;
   const firstPage=root.querySelector('a.pg[data-page]');

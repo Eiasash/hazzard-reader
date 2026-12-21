@@ -665,7 +665,7 @@ window.HazzardEvidence = (() => {
       if(end)end.before(line);else copy.append(line);
       counts.push({element:status,ids:[...ids]});
     }
-    const accepted=data.accepted||Object.fromEntries((await HazzardStudyHome.catalog()).map(q=>[q.id,q.accepted]));
+    const accepted=data.accepted||Object.fromEntries((await HazzardStudyHome.reviewContext([],false)).catalog.map(q=>[q.id,q.accepted]));
     const controller=new AbortController(),{signal}=controller;
     copy._disposeEvidence=()=>controller.abort();
     function refresh(){

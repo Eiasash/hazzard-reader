@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v952",
+      "date": "2026-12-21",
+      "changes": [
+        "If the phone closes the app while you are reading an answer in Today, reopening it brings you back to that explanation.",
+        "Home opens with less to download. Chapters and Backup load their controls when you visit them.",
+        "In What’s new, the arrow now lines up with Earlier releases. Other expandable headings use the same alignment."
+      ]
+    },
+    {
       "version": "v951",
       "date": "2026-12-21",
       "changes": [

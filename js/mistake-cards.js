@@ -285,7 +285,7 @@ window.HazzardMistakeCards = (() => {
   function renderCard(host, cardId) {
     if (!host) return Promise.resolve();
     host.innerHTML = '<p role="status">Loading concept card…</p>';
-    return Promise.all([load(), HazzardStudyHome.catalog()]).then(([data,rows]) => {
+    return Promise.all([load(), HazzardStudyHome.reviewContext([],false).then(ctx=>ctx.catalog)]).then(([data,rows]) => {
       if (host.isConnected) renderCardInto(host, data, cardId, new Map(rows.map(q=>[q.id,q])));
     });
   }

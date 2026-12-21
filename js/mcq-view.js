@@ -1,5 +1,5 @@
 /* Question directories, daily practice and test interaction. */
-window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,resumeTodayBonus,nextChapterQuestions,readOnlyChapter=false},dependencies){
+window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,resumeTodayBonus,nextChapterQuestions,readOnlyChapter=false,restoringScreen=false},dependencies){
   const {
     KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
@@ -15,9 +15,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
     // may move the scroller before the restored question is ready.
-    const reloading=dependencies.initialReloadURL===location.href;
-    let keepReloadPosition=reloading&&!!readPracticePlace();
-    dependencies.initialReloadURL=null;
+    let keepReloadPosition=restoringScreen&&!!readPracticePlace();
     const lifetime=new AbortController();
     const listen=(element,type,handler,options={})=>element.addEventListener(type,handler,{...options,signal:lifetime.signal});
     const bankMode=chapter==='bank',mockMode=chapter==='mock',reviewMode=bankMode&&new URL(location.href).searchParams.get('review')==='1';
@@ -1673,8 +1671,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else if(!weakTopic&&!todayMode&&!askedSet&&!directoryRun&&!directoryPick&&(!explicitBuilder||tabVisit?.building)&&!(mockMode&&params.get('run')==='1'&&tabVisit?.building))restoreTabView(tabVisit);
          // A completed mistakes run keeps its result on history and tab restores.
          reconcilePractice();
-         // Returning to a batch continues the work. Reload/Update keeps an open explanation.
-         const resumeBatch=!reloading&&((todayMode&&!bonusMode)||savedOnly||(directoryRun&&params.get('onlySaved')==='1'));
+         // A deliberate return continues the work. A restored screen keeps the open explanation.
+         const resumeBatch=!restoringScreen&&((todayMode&&!bonusMode)||savedOnly||(directoryRun&&params.get('onlySaved')==='1'));
          const resumedFrom=position;
          if(resumeBatch&&position<visible().length){
            const list=visible(),next=list.findIndex(q=>!doneInSet(q));

@@ -4,18 +4,162 @@ window.HazzardCreateReadingTools=host=>{
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
-    markBar, examBar, clearMarkUndo, offerMarkUndo, identifySections, readerScroll,
+    markBar, examBar, clearMarkUndo, offerMarkUndo, readerScroll,
     readerActions, readingResume, markColours, readingJSON, emptyProvenance, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
-    markReadingLanding, restoreReadingReturn, paintUnit, highlightText, readHighlights, updateStorageNotice,
+    markReadingLanding, restoreReadingReturn, readHighlights, updateStorageNotice,
     writeHighlights, searchWord, blockTextMap, mappedRange, clearLanding, updateFind,
     scrollReadingTo, revealReading, readJSON, flash, flushPendingNote, studyPlaceMove,
     landingKey, landingEdition, coordinateOnly, savedChapterPlace, savedPlaceMode, cancelPlaceSave,
     scrollPositions, setHeaderHidden, readerScrollSize, resumeReadingPlace, scrollFromReadingGutter, articleCache,
-    articleInfo, bookBuildInfo, maxCachedArticles, chapterInfo, showChapterInfo, evictCachedArticle,
-    disposeQuestions, loadReadingModules, HazzardRevisionFocus
+    articleInfo, bookBuildInfo, maxCachedArticles, evictCachedArticle,
+    disposeQuestions, loadReadingModules, HazzardRevisionFocus,
+    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, openChapter, currentPrimaryScroller, expectUserScroll, desktopPersistentBars
   }=host;
+// Chrome starts native middle-button scrolling on the page surface, but not
+// on links or inside the independently navigable Sections list.
+document.addEventListener('mousedown',event=>{
+  if(event.button!==1||!desktopPersistentBars.matches)return;
+  const target=event.target;
+  if(!target.closest('a[href],button,#readerSectionOutline')||target.closest('dialog,#chapterHeader,#bottomSlot'))return;
+  const scroll=currentPrimaryScroller();
+  if(!scroll?.matches('#readerScroll,#mcqViewport')||!scroll.contains(target))return;
+  event.preventDefault();
+  const origin=event.clientY;
+  let y=origin,frame=0,dragged=false;
+  function advance(){
+    expectUserScroll();
+    const distance=y-origin;
+    scroll.scrollTop+=Math.sign(distance)*Math.max(0,Math.abs(distance)-12)/5;
+    frame=requestAnimationFrame(advance);
+  }
+  function move(event){
+    y=event.clientY;
+    if(!dragged&&Math.abs(y-origin)>12){dragged=true;advance();}
+  }
+  function stop(){
+    cancelAnimationFrame(frame);
+    window.removeEventListener('mousemove',move);
+    window.removeEventListener('mouseup',stop);
+    window.removeEventListener('blur',stop);
+    if(dragged){
+      const prevent=event=>{if(event.button===1)event.preventDefault();};
+      document.addEventListener('auxclick',prevent,{capture:true,once:true});
+      setTimeout(()=>document.removeEventListener('auxclick',prevent,true),0);
+    }
+  }
+  window.addEventListener('mousemove',move);
+  window.addEventListener('mouseup',stop);
+  window.addEventListener('blur',stop);
+});
+function readingToggle(chapter){
+   const label=document.createElement('label'),checkbox=document.createElement('input');
+   label.className='reading-toggle';checkbox.type='checkbox';checkbox.dataset.readToggle=chapter;checkbox.checked=manualRead(chapter);
+   label.append(checkbox,'Mark as read');
+   checkbox.onchange=()=>{
+    const data=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
+    const old=data.chapters[chapter]||{ratio:0,read:false};
+    const next={...old,read:!old.read,readAt:Math.max(Date.now(),(old.readAt||0)+1)};
+     if(!writeJSON(READING_KEY,{...data,chapters:{...data.chapters,[chapter]:next}})){checkbox.checked=old.read;flash('Reading status could not be saved.',4000);return;}
+    refreshReadState(chapter);
+    offerMarkUndo(()=>{
+      const latest=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
+      const record=latest.chapters[chapter];
+      if(record?.readAt!==next.readAt||record.read!==next.read)throw Error('Reading status changed since this action.');
+      const previous={...record,read:old.read,readAt:Math.max(Date.now(),next.readAt+1)};
+      if(!writeJSON(READING_KEY,{...latest,chapters:{...latest.chapters,[chapter]:previous}}))throw Error('Reading status could not be saved.');
+      refreshReadState(chapter);
+    },next.read?'Marked as read':'Marked as unread');
+  };
+   return label;
+}
+function chapterNavigation(mcq){
+  const {cid,copy,currentMode}=host;
+  $('#reader .chapter-nav.endcap')?.remove();
+  const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
+   const title=$('#chapterHeaderTitle');
+   $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
+     const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
+     const chapterTitle=harrison?'Harrison ch. '+harrison:citation?'Harrison citation':base==='law'?'Israeli law':chapter?.title;
+     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':cid==='bank'?(new URL(location.href).searchParams.get('review')==='1'?'Review':'Question bank'):new URL(location.href).searchParams.get('simulation')==='1'?'Exam simulation':'Mock builder');
+     title.title=harrison?(copy.querySelector('h1')?.textContent||title.textContent):citation?(copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||chapterTitle):base==='law'?chapterTitle:chapter?.title||title.textContent;
+  const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
+  const findLabel=mcq?.active?'Find questions':'Find on this page';
+  $('#findToggle').setAttribute('aria-label',findLabel);$('#findToggle').title=findLabel;
+  title.disabled=!chapter||!!copy.dataset.notLoaded;
+    if(!chapter||harrison||citation){delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);return;}
+   delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);
+  const study=base==='law'?'laws':base==='articles'?'articles':base+'s',isStudy=cid==='articles'||cid!==base;
+  const viaPractice=base==='articles'&&new URLSearchParams(location.search).get('via')==='practice';
+  const views=base==='articles'?[[study,'Summary','']]:[[study,'Revision','revision'],[study,'Summary','full'],[base,'Book','']];
+  for(const [id,label,focus] of views){
+    if(!manifestChapters.some(c=>String(c.number)===id))continue;
+    const tab=document.createElement('a');
+    tab.href='?chapter='+encodeURIComponent(id)+(focus?'&focus='+focus:'')+(viaPractice?'&via=practice':'');
+    if(focus)tab.dataset.summaryMode=focus==='revision'?'quick':'full';
+    tab.innerHTML=HazzardIcon(label==='Book'?'book':label==='Revision'?'cards':'page');
+    tab.append(label);
+    if(currentMode!=='questions'&&cid===id&&(!focus||HazzardRevisionFocus.on()===(focus==='revision')))tab.setAttribute('aria-current','page');
+    modes.append(tab);
+  }
+  if(manifestChapters.some(c=>String(c.number)===study)){
+    const questions=document.createElement('button');
+    questions.innerHTML=HazzardIcon('question')+'Questions';
+    questions.dataset.chapterQuestions='';
+    questions.onclick=()=>openChapter(study,{view:'questions',...(viaPractice?{via:'practice'}:{})});if(currentMode==='questions')questions.setAttribute('aria-current','page');
+    modes.append(questions);
+  }
+  const sequence=isStudy?summaryChapters():orderedChapters;
+  if(currentMode==='questions'||copy.dataset.notLoaded)return;
+  const next=sequence[sequence.indexOf(chapter)+1];
+   HazzardReading.finish(copy,{next,readButton:readingToggle(cid),
+    nextId:next?(isStudy||next.studyOnly?summaryId(next):String(next.number)):''});
+}
+function identifySections(root=host.copy){
+  const targets=[];
+  for(const heading of root.querySelectorAll('h2,h3,h4')){
+  if(!HazzardChapterContent.isProseNode(heading))continue;
+    if(heading.textContent.trim().toLowerCase()!=='key clinical points')continue;
+    for(let block=heading.nextElementSibling;block&&!block.matches('h1,h2,h3,h4');block=block.nextElementSibling){
+      if(block.matches('ol'))block.classList.add('clinical-point-list');
+    }
+  }
+  for(const heading of root.querySelectorAll('h1,h2:not(.callout-heading),h3')){
+  if(!HazzardChapterContent.isProseNode(heading))continue;
+    targets.push({heading,target:heading.id||'reader-section-'+targets.length});
+  }
+  if(root===host.copy)host.contentsTargets=targets;
+  return targets;
+}
+function paintUnit(u){for(const p of u.parts){if(p.closest('.exam-page-badge'))continue;if(u.marked){p.dataset.marked=u.colour;p.style.setProperty('--mark-colour','var(--hl-'+u.colour+')')}else{p.removeAttribute('data-marked');p.style.removeProperty('--mark-colour')}}}
+function highlightText(u){return u.text.replace(/\s+/g,' ').trim()}
+function chapterInfo(){
+  let dialog=document.getElementById('chapterInfo');
+  if(!dialog){
+    dialog=document.createElement('dialog');dialog.id='chapterInfo';dialog.setAttribute('aria-labelledby','chapterInfoHeading');
+    dialog.innerHTML='<header><h2 id="chapterInfoHeading">Printed table notes</h2><button type="button" aria-label="Close printed table notes">Close</button></header><div class="chapter-info-body"></div><div class="provenance-content" hidden></div>';
+    dialog.querySelector('button').onclick=()=>dialog.close();
+    dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const box=dialog.getBoundingClientRect();if(e.clientX<box.left||e.clientX>box.right||e.clientY<box.top||e.clientY>box.bottom)dialog.close();});
+    dialog.addEventListener('close',()=>{if(new URL(location.href).searchParams.get('info')==='1'){if(router.canBack?.())router.back();else history.back();}});
+    document.body.append(dialog);
+  }
+  return dialog;
+}
+function showChapterInfo(){
+  const info=chapterInfo(),body=info.querySelector('.chapter-info-body');
+  info.querySelector('#chapterInfoHeading').textContent='Printed table notes';info.querySelector('header button')?.setAttribute('aria-label','Close printed table notes');info.querySelector('.provenance-content').hidden=true;
+  body.hidden=false;body.replaceChildren(...(articleInfo.get(host.copy)||[]));
+  if(!body.childElementCount||info.open)return;
+  const url=new URL(location.href);
+  if(url.searchParams.get('info')!=='1'){
+    if(host.currentView==='reader'&&host.readingPage)HazzardScreenResume.keep({hazzardReaderY:readerScroll.scrollTop,hazzardReadingAnchor:readingReturnAnchor()});
+    url.searchParams.set('info','1');
+    if(router.commitUI)router.commitUI(url,{...history.state},false);
+    else HazzardScreenResume.push({},url);
+  }
+  info.showModal();
+}
 
 function prepareImages(root){
   for(const image of root.querySelectorAll('img')){
@@ -1523,7 +1667,7 @@ async function loadArticle(id,force,isCurrent,superseded){
 }
 
   return {
-    loadReadingImage, visiblePlates, smoothPageMarkers, chapterArticle, unitParts, matchUnitEntries,
+    chapterNavigation, chapterInfo, showChapterInfo, loadReadingImage, visiblePlates, smoothPageMarkers, chapterArticle, unitParts, matchUnitEntries,
     restoreChapterHighlights, landOnMatch, editor, finishNativeSelection, dismissMarkBar, positionMarkBar,
     closeMark, paintFlashcardMarks, readEditableStore, clearEraseMode, readerInputState, bindInput,
     resyncHighlights, disclosureKeyMap, restoredFolds, setReadingFold, isRevisionFold, isStudyCheck,

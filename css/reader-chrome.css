@@ -95,6 +95,7 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
   details:not(.book-note-entry)>summary:not([hidden]),
 #desk details>summary:not([hidden]) {
   --fold-angle:-45deg;
+  align-content:center;
   position:relative;list-style:none;padding-inline-start:max(20px,1.35em);
   &::-webkit-details-marker {display:none}
   &::marker {content:""}

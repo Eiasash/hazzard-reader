@@ -177,8 +177,8 @@ window.HazzardSimulation = (() => {
     function ensureRefs(){
       if(examRefs||loadingRefs||!window.HazzardEvidence?.references)return;
       loadingRefs=true;
-      const tocReq=window.HazzardHomeSummary&&window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext().then(ctx=>ctx?.toc?.chapters||[]).catch(()=>[]):fetch('data/mcq/hazzard8e-toc.json').then(r=>r.ok?r.json():{chapters:[]}).then(t=>t.chapters||[]).catch(()=>[]);
-      const passagesReq=window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext().then(ctx=>ctx?.evidence?.studyPassages||{}).catch(()=>({})):Promise.resolve({});
+      const tocReq=window.HazzardHomeSummary&&window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext([],false).then(ctx=>ctx?.toc?.chapters||[]).catch(()=>[]):fetch('data/mcq/hazzard8e-toc.json').then(r=>r.ok?r.json():{chapters:[]}).then(t=>t.chapters||[]).catch(()=>[]);
+      const passagesReq=window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext([],false).then(ctx=>ctx?.evidence?.studyPassages||{}).catch(()=>({})):Promise.resolve({});
       Promise.all([HazzardEvidence.references(),tocReq,passagesReq,HazzardEvidence.summaryPages()]).then(([data,chapters,passages,harrison])=>{examRefs=data;tocChapters=chapters;studyPassages=passages;harrisonSummaries=harrison;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
     }
     // A shortcut must lead to another slot. Count the current one in the
