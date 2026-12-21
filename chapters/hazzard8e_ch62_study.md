@@ -128,7 +128,7 @@ A unilateral facial or cranial nerve (CN) deficit with opposite-limb weakness or
 
 ICA microemboli to the **ophthalmic artery** cause transient monocular vision loss (*amaurosis fugax*, like a descending shade). They can also cause central retinal artery occlusion. Both presentations warrant urgent evaluation for carotid stenosis and giant cell arteritis.
 
-Proximal posterior cerebral artery (PCA) or top-of-the-basilar occlusion injures the midbrain and thalamus. Bilateral ptosis, upgaze paralysis, and reduced consciousness suggest Artery of Percheron occlusion. Distal occipital PCA infarction causes contralateral homonymous hemianopia, whereas medial temporal ischemia causes memory loss or delirium. A **fetal PCA** arises directly from the ICA in 20% to 30% of people.
+Proximal posterior cerebral artery (PCA) or top-of-the-basilar occlusion injures the midbrain and thalamus. Bilateral ptosis, upgaze paralysis, and reduced consciousness suggest Artery of Percheron occlusion. Distal occipital PCA infarction causes contralateral homonymous hemianopia, whereas medial temporal ischemia causes memory loss or delirium. A **fetal PCA** arises directly from the ICA in up to 30% of people [p. 958].
 
 ### Stroke Rehabilitation Clinician Handbook: Clinical consequences and localization (Teasell et al. 2020; not from Hazzard)
 
@@ -366,7 +366,7 @@ Stop antithrombotics immediately and avoid empiric platelet transfusion unless n
 
 Above 220 mm Hg, infuse therapy targeting 140 to 160 mm Hg while avoiding abrupt drops below 140 mm Hg. Evacuate cerebellar hematomas **larger than 3 cm** with neurologic worsening, brainstem compression, or hydrocephalus. The Surgical Trial for Intracerebral Hemorrhage (STICH) showed no overall benefit from routine supratentorial surgery.
 
-> Current practice (not the book): Idarucizumab reverses dabigatran — ESO anticoagulant reversal guideline. Andexanet alfa is authorized in the EU for adults needing reversal of apixaban or rivaroxaban because of life-threatening or uncontrolled bleeding — EMA Ondexxya product information. For intracerebral hemorrhage on either drug when andexanet is unavailable, ESO gives a weak recommendation for high-dose prothrombin complex concentrate (PCC).
+> Current practice (not the book): For dabigatran-associated ICH, ESO/EANS suggests immediate idarucizumab. In acute ICH within 15 hours of the last dose of apixaban or rivaroxaban, the balance of benefits and harms of andexanet alfa remains uncertain. Consider prothrombin complex concentrate (PCC) for factor Xa inhibitor reversal only if andexanet is unavailable<span class="study-source-link"> — ESO/EANS, 2025, Table 2 and accompanying text</span>.
 
 > Current practice (not the book): For warfarin-associated intracerebral hemorrhage (ICH), use four-factor prothrombin complex concentrate (PCC) with intravenous vitamin K in preference to fresh frozen plasma at INR ≥2.0. For INR 1.3–1.9, four-factor PCC (10 IU/kg) with intravenous vitamin K is recommended by ESO/EANS<span class="study-source-link"> — ESO 2019, ESO/EANS 2025 Table 2 and AHA/ASA 2022 ICH guideline, section 5.2.1</span>.
 
@@ -396,7 +396,7 @@ In normal pressure hydrocephalus, patients present with gait or balance disturba
 
 > Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain — NICE subarachnoid hemorrhage guideline.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); EMA Ondexxya product information, section 4.1; ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH clinical update, 2022, slide 13; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH clinical update, 2022, slide 13; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
 
 ## Recovery and goals of care
 
@@ -566,7 +566,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 
 - Hazzard prints the ABCD² thresholds as age above 60 years and blood pressure above 140/90 mm Hg rather than ≥60 years and ≥140/90 mm Hg (p. 957).
 - Hazzard reports cryptogenic ischemic stroke prevalence as 25% (p. 954) and up to 30% (p. 962).
-- Hazzard states the prevalence of a fetal posterior cerebral artery as up to 30% (p. 958) and 20% (p. 960).
+- In 20% of people, one or both P1 segments are atretic and the internal carotid supplies P2 via the posterior communicating artery [p. 960].
 - For warfarin-associated intracerebral hemorrhage, Hazzard includes cryoprecipitate among printed reversal options, although cryoprecipitate alone does not replace vitamin K–dependent clotting factors (p. 977).
 
 ## Key numbers
@@ -580,7 +580,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | <3% | Proportion of all strokes affecting the anterior cerebral artery territory (Stroke Rehab Handbook) | <span class="exam-chip">2023</span> |
 | ≤72 h; days 4–14 | Subarachnoid hemorrhage (SAH) rerupture peak; vasospasm window (hydrocephalus: acute days 1–2, delayed days–weeks) | 2023 |
 | ABCD² (6–7 high) | Moderate risk 4–5, high risk 6–7 (Johnston). Score ≥4 marks elevated recurrence risk after transient ischemic attack (TIA) [[p. 957](?chapter=62#p957)]. Overall 90-day stroke risk after any TIA or minor stroke is ~10% | <span class="exam-chip">2022</span> |
-| ≥60 y; ≥140/90 mm Hg; ≥60 min | ABCD² high-risk cutoffs: age (1), blood pressure (1), duration (2) | 2022 |
+| ≥60 y, ≥140/90 mm Hg, ≥60 min | Johnston’s ABCD² cutoffs for age (1 point), blood pressure (1 point) and duration (2 points). Hazzard prints age >60 [p. 957]. Its blood pressure cutoff is >140/90 [p. 957]. | <span class="exam-chip">2022</span> |
 | >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
 | 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |
@@ -720,7 +720,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN III midbrain); Wallenbe
 
 <details class="study-self-check" data-check-key="62s:recall-15"><summary>What warning symptom suggests ophthalmic-artery embolism from carotid stenosis or giant cell arteritis, and what is the fetal PCA variant?</summary>
 
-<strong>Amaurosis fugax</strong> (transient monocular shade-like loss) or central retinal artery occlusion warrants urgent workup; fetal PCA arises directly from internal carotid artery in 20%–30%. (<a href="?chapter=62#p958">p. 958</a>)
+<strong>Amaurosis fugax</strong> is brief monocular vision loss, often described as a descending shade [<a href="?chapter=62#p958">p. 958</a>]. Persistent loss can indicate central retinal artery occlusion [<a href="?chapter=62#p958">p. 958</a>]. Evaluate urgently for carotid disease or giant cell arteritis [<a href="?chapter=62#p958">p. 958</a>]. A <strong>fetal PCA</strong> arises directly from the internal carotid artery in up to 30% of people [<a href="?chapter=62#p958">p. 958</a>]. In 20%, one or both P1 segments are atretic [<a href="?chapter=62#p960">p. 960</a>].
 
 </details>
 

@@ -358,7 +358,7 @@ Specific PPI regimens apply across gastric indications. **Steroids alone need no
 
 > Current practice (not the book): Give stress-ulcer PPI prophylaxis to critically ill patients with at least 4% bleeding risk, including mechanical ventilation without enteral feeding, cirrhosis, platelets below 50 × 10⁹/L, or international normalized ratio above 1.5. <span class="study-source-link">— Harrison 22e, ch. 51, p. 318</span>
 
-<p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331, 1334</a> (Figures 85-17 to 85-19).</p>
+<p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard p. 1329–1331</a> (Figures 85-17 to 85-19).</p>
 
 ## Upper GI bleeding: causes, presentation and first assessment
 

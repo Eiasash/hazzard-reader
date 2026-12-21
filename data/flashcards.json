@@ -4146,15 +4146,15 @@
   {
     "id": "ch74-age-and-bleeding",
     "chapter": "74",
-    "front": "Which P2Y12 inhibitor carries the FDA boxed warning for serious bleeding at age 75 or older, and what are its exact thresholds?",
-    "back": "Prasugrel is contraindicated in prior TIA or stroke and generally not recommended at age 75 or older except in high-risk diabetes or prior MI. In patients 75 or older, fatal bleeding was 1.0% versus 0.1% with clopidogrel. Consider 5 mg daily for body weight below 60 kg.",
+    "front": "Which antiplatelet drug carries a bleeding warning from age 75, and how do age, weight and prior stroke affect prescribing?",
+    "back": "Prasugrel carries a bleeding warning from age 75 [p. 1140]. Prior stroke or TIA contraindicates it. At ≥75 years, use it cautiously and use a maintenance dose of 5 mg daily only if necessary. For patients weighing <60 kg, use 5 mg daily. In patients ≥75 years old, fatal bleeding occurred in 1.0% on prasugrel 10 mg versus 0.1% on clopidogrel.",
     "page": 1140,
     "anchor": "ch74-prasugrel",
     "questionIds": [
       "mcq-50a8d3094541c315ba9859cf",
       "mcq-92fb4b43790e0815a2591e91"
     ],
-    "sourceLabel": "FDA prasugrel label & Hazzard"
+    "sourceLabel": "Hazzard, ESC and prasugrel prescribing information"
   },
   {
     "id": "ch74-pci-drugs",
@@ -8278,15 +8278,14 @@
   {
     "id": "ch45-carotid-reflex",
     "chapter": "45",
-    "page": 1195,
-    "anchor": "p1195",
+    "page": 669,
+    "anchor": "p669",
     "front": "What distinguishes carotid sinus syndrome (CSS) from carotid sinus hypersensitivity (CSH), and when is massage contraindicated?",
-    "back": "CSS reproduces syncope beyond CSH (≥3 s asystole or ≥50 mm Hg drop); avoid with bruits, heart block, or TIA, stroke, MI <3 months.",
+    "back": "During massage, carotid sinus hypersensitivity means asystole ≥3 seconds or a systolic BP fall >50 mm Hg, or both [p. 669]. Reproduction of syncope defines the syndrome. Avoid massage with a carotid bruit, carotid occlusion or heart block. Also avoid it after a TIA, stroke or MI within the past 3 months [p. 1195].",
     "questionIds": [
       "mcq-7df5e60ef29f2d2f8e77c991",
       "mcq-5effd18cca3db6887a6503c9"
     ],
-    "readChapter": "77",
     "sourceLabel": "Hazzard · carotid sinus hypersensitivity and massage"
   },
   {
@@ -9896,7 +9895,7 @@
     "id": "ch73-study-recall-14",
     "chapter": "73",
     "front": "Can a restrictive/pseudonormal filling pattern or a regional wall-motion abnormality be dismissed as normal aging?",
-    "back": "No; pseudonormal/restrictive filling is more specific for disease (pseudonormalization marks the tip into HF) and wall-motion abnormalities (0.4% F, 0.5% M) are abnormal. Delayed relaxation (S4 >75 y) is expected; e' is load-independent.",
+    "back": "Pseudonormal or restrictive filling can be more specific for disease in older adults. Pseudonormalization suggests progression to heart failure. An S4 can accompany aging after 75 years [p. 1123]. Regional wall-motion abnormalities warrant attention even in very old adults. Among people without a history or symptoms of coronary disease, unexpected abnormalities occurred in 0.4% of women and 0.5% of men [p. 1124].",
     "questionIds": [],
     "recallKeys": [
       "73s:recall-14"
@@ -9908,7 +9907,7 @@
     "id": "ch73-myocyte-hypertrophy",
     "chapter": "73",
     "front": "As total cardiomyocyte count declines by up to 50% with aging, what happens to the surviving myocytes?",
-    "back": "Surviving myocytes hypertrophy (higher afterload) with heterogeneous sizes; largest cells are most stress-vulnerable. Annual renewal slows from 1% (25 y) to 0.45% (75 y).",
+    "back": "Surviving cells enlarge in response to increased afterload. The largest cells are especially vulnerable to stress. Myocyte loss exceeds the capacity for replacement. Resident and bone marrow stem cells contribute to repopulation.",
     "questionIds": [
       "mcq-0c53b0f7cf2a143c6536201f"
     ],
@@ -9919,7 +9918,7 @@
     "id": "ch73-sigmoid-septum-hcm",
     "chapter": "73",
     "front": "Why does a sigmoid (senile) septum complicate echocardiography in older adults?",
-    "back": "Basal septal thickening mimics asymmetric hypertrophic cardiomyopathy (HCM: ≥15 mm men, ≥13 mm women) and may reflect chronic hypertension rather than pure aging.",
+    "back": "Basal septal thickening mimics asymmetric hypertrophic cardiomyopathy (HCM: ≥15 mm men, ≥13 mm women) and may reflect chronic hypertension rather than pure aging. The sex-specific thickness thresholds are from Harrison [p. 2002].",
     "questionIds": [
       "mcq-80af17de0530297934e55de3"
     ],
@@ -9930,7 +9929,7 @@
     "id": "ch73-valves-sclerosis-regurg-septum",
     "chapter": "73",
     "front": "What separates normal aging from disease in valvular regurgitation, aortic sclerosis, and the atrial septum?",
-    "back": "Aging: mild central regurgitation (90% at 80) and stiff septum. May simulate disease (questioned as normal): aortic sclerosis is independently associated with a 1.5-fold increased risk of cardiovascular mortality. Aortic valve sclerosis has a jet velocity <2.5 m/s. Likely disease: gross mitral annular calcification (MAC) occurs in up to 40% of women over age 90, and a thin, hypermobile atrial septum is linked to atrial septal aneurysm, PFO, or ASD.",
+    "back": "Normal aging can cause trivial or mild central regurgitation. By age 80, 90% of apparently healthy adults have multivalvular regurgitation. The atrial septum thickens and stiffens. A thin, hypermobile septum warrants evaluation for an atrial septal aneurysm, patent foramen ovale or atrial septal defect [p. 1120]. Aortic sclerosis may mimic disease [p. 1131]. It is independently associated with a 1.5-fold higher risk of cardiovascular death [p. 1119]. Harrison places its jet velocity below 2.5 m/s [p. 2038]. Gross mitral annular calcification likely reflects disease. It occurs in up to 40% of women over 90 [p. 1119].",
     "questionIds": [
       "mcq-e5cc2cb095584f3c6b127a3d",
       "mcq-383b8e2c7d2822050725e688",
@@ -9944,13 +9943,13 @@
   {
     "id": "ch73-pwv-reflected-waves",
     "chapter": "73",
-    "front": "How does doubling of aortic pulse-wave velocity (age 20 to 80) alter reflected pressure waves and blood pressure?",
-    "back": "Reflected waves return earlier in systole instead of diastole, raising afterload, SBP, and pulse pressure while lowering DBP and coronary perfusion (augmentation index quadruples).",
+    "front": "What does the elastic proximal aorta do during systole and diastole, and how does stiffening affect the microcirculation?",
+    "back": "In young adults the aorta and proximal arteries store half the left ventricular stroke volume in systole and release it in diastole to smooth peripheral flow. With aging the stiffer vessels expose small arteries to more pulsatile flow and pressure.",
     "questionIds": [
       "mcq-9a219f5ebe95797d50aa6763"
     ],
-    "anchor": "p1130",
-    "page": 1130
+    "anchor": "p1131",
+    "page": 1131
   },
   {
     "id": "ch96-study-1",
@@ -13029,8 +13028,8 @@
   {
     "id": "ch45-study-recall-2",
     "chapter": "45",
-    "front": "How does normal aging alter the baroreflex and sympathetic response to standing, and why is postural heart rate unreliable for detecting hypovolemia?",
-    "back": "Aging blunts baroreflex sensitivity and beta-adrenergic signaling, diminishing standing vasoconstriction and cardioacceleration despite higher basal sympathetic tone, making postural heart-rate rise unreliable for hypovolemia. (p. 666)",
+    "front": "How much blood pools on standing, and why can older adults be prone to low blood volume?",
+    "back": "Standing shifts 500–1,000 mL into the legs and splanchnic circulation, reducing venous return [p. 666]. Older kidneys waste more salt as renin and aldosterone fall and atrial natriuretic peptide rises. Thirst in response to hyperosmolality is blunted, and diuretics can compound the volume loss.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-2"
@@ -13107,16 +13106,15 @@
   {
     "id": "ch45-study-recall-8",
     "chapter": "45",
-    "front": "What objective cutoffs define carotid sinus hypersensitivity (CSH) versus carotid sinus syndrome (CSS), and when is carotid sinus massage contraindicated?",
-    "back": "CSH: ≥3s asystole and/or ≥50-mmHg SBP drop; CSS reproduces syncope. Avoid in carotid bruits/occlusion, heart block, or TIA/stroke/MI ≤3 months (embolic/arrest risk). (p. 1195)",
+    "front": "How often do other hypotensive disorders coexist with carotid sinus hypersensitivity, and how often does carotid sinus syndrome cause injury?",
+    "back": "One-third of patients with carotid sinus hypersensitivity also have orthostatic hypotension or vasovagal syncope [p. 669]. About half of patients with carotid sinus syndrome sustain an injury, sometimes a fracture, during a symptomatic episode.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-8"
     ],
     "fromRecall": true,
-    "anchor": "p1195",
-    "page": 1195,
-    "readChapter": "77"
+    "anchor": "p669",
+    "page": 669
   },
   {
     "id": "ch45-study-recall-9",
@@ -13135,7 +13133,7 @@
     "id": "ch45-study-recall-10",
     "chapter": "45",
     "front": "Which diagnostic test had the highest yield in hospitalized older adults with syncope, and what cardiac biomarker thresholds predict MACE after an ED syncope visit?",
-    "back": "Postural BP measurement had the highest yield (performed in 38%); MACE predictors are abnormal troponin, BNP ≥300, and NT-proBNP >156 pg/mL, flagging myocardial injury/strain. (p. 672)",
+    "back": "Postural BP measurement had the highest diagnostic yield despite being performed in only 38% of episodes in one inpatient review [p. 672]. Abnormal troponin, BNP ≥300 pg/mL and NT-proBNP >156 pg/mL were independently associated with MACE after the emergency visit [p. 671].",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-10"
@@ -13147,8 +13145,8 @@
   {
     "id": "ch45-study-recall-11",
     "chapter": "45",
-    "front": "What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings mandate hospital admission?",
-    "back": "~10% have serious 7–30-day outcomes; admit for unstable vitals, ACS/CHF, Hct <30%, exertional syncope, or prolonged QT, bradycardia <40/min, Brugada, VT (high short-term risk). (p. 673)",
+    "front": "What proportion of ED syncope patients suffer a serious outcome within 7 to 30 days, and what key ECG and clinical findings favor hospital admission?",
+    "back": "About 10% have a serious outcome within 7 to 30 days [p. 673]. Consider admission for persistently abnormal vital signs, acute coronary syndrome, heart failure or an acute fall in hematocrit to <30%. High-risk ECG findings include prolonged QT, persistent bradycardia or slow AF <40 beats/min, ventricular arrhythmias and a Brugada pattern. Syncope during exertion or while supine also warrants admission.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-11"
@@ -13161,27 +13159,27 @@
     "id": "ch45-study-recall-12",
     "chapter": "45",
     "front": "What is the diagnostic yield of a 24-hour ambulatory Holter monitor in an unselected syncope population, and when can longer monitoring help?",
-    "back": "Only 1%–2% yield in unselected patients; reserve Holter for daily symptoms, and use early implantable loop recorders for unexplained syncope to capture arrhythmias. (p. 671)",
+    "back": "Only 1%–2% in unselected patients. A recording without symptoms cannot exclude a causal arrhythmia. Consider an implantable loop recorder early in unexplained syncope, especially in older adults [p. 672].",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-12"
     ],
     "fromRecall": true,
-    "anchor": "p671",
-    "page": 671
+    "anchor": "p672",
+    "page": 672
   },
   {
     "id": "ch45-study-recall-13",
     "chapter": "45",
-    "front": "How do episode duration and audiometry separate BPPV, Ménière disease, recurrent vestibulopathy, and acoustic neuroma?",
-    "back": "BPPV <1 min (normal hearing); Ménière disease and recurrent vestibulopathy >120 min to 2 days (fluctuating low-frequency SNHL in Ménière vs spared hearing in recurrent vestibulopathy); acoustic neuroma causes gradual unilateral high-frequency SNHL [p. 670].",
+    "front": "Which bedside findings suggest acoustic neuroma or central vertigo, and why favor MRI when a brainstem lesion is suspected?",
+    "back": "An absent corneal reflex suggests acoustic neuroma, especially with unilateral hearing loss, tinnitus and cerebellar signs [p. 673]. Vertical nystagmus that visual fixation cannot suppress suggests a central lesion. MRI is more sensitive than CT for brainstem lesions [p. 674].",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-13"
     ],
     "fromRecall": true,
-    "anchor": "p670",
-    "page": 670
+    "anchor": "p673",
+    "page": 673
   },
   {
     "id": "ch45-study-recall-14",
@@ -13200,7 +13198,7 @@
     "id": "ch45-study-recall-15",
     "chapter": "45",
     "front": "What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?",
-    "back": "Withdraw culprit OH drugs first; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [p. 675]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. Droxidopa is also used in current practice (not the book) as an approved OH pressor agent. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [p. 675]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.",
+    "back": "Withdraw culprit OH drugs first; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [p. 675]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [p. 675]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-15"
@@ -13538,7 +13536,7 @@
     "id": "ch52-study-recall-11",
     "chapter": "52",
     "front": "Which OA drugs do the chapter's guideline figures recommend against, and where do the two figures contradict each other?",
-    "back": "All-joint glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF/IL-1 antagonists; knee/hip chondroitin, PRP, stem cells; hip hyaluronic acid; figures split conditionally (for vs against) on hand chondroitin. (p. 786)",
+    "back": "The figure strongly advises against glucosamine, bisphosphonates, hydroxychloroquine, methotrexate, TNF inhibitors and IL-1 receptor antagonists for hand, knee and hip. The same applies to chondroitin, PRP and stem cells for knee or hip, and intra-articular hyaluronic acid for hip. It conditionally advises against non-tramadol opioids, colchicine, fish oil and vitamin D for hand, knee and hip. This tier also includes intra-articular botulinum toxin and prolotherapy for knee or hip, intra-articular hyaluronic acid for hand or knee, and topical capsaicin for hand [p. 786]. Figure 52-4 conditionally recommends chondroitin for hand OA [p. 785]. Figure 52-5B conditionally advises against it [p. 786].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-11"
@@ -13564,7 +13562,7 @@
     "id": "ch52-study-recall-13",
     "chapter": "52",
     "front": "Below what eGFR should systemic NSAIDs be avoided, and what harms and mechanisms characterize tramadol?",
-    "back": "eGFR <30 mL/min for systemic NSAIDs [p. 788]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that can cause nausea, dizziness, somnolence, vomiting, physical dependence with long-term use, and increased mortality risk, with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
+    "back": "eGFR <30 mL/min/1.73 m² in stages IV and V of CKD. Avoid systemic NSAIDs [p. 788]. Tramadol is a weak μ-opioid receptor agonist and serotonin-norepinephrine reuptake inhibitor that can cause nausea, dizziness, somnolence, vomiting, physical dependence with long-term use, and increased mortality risk, with less constipation and respiratory depression [p. 788]. Avoid tramadol with other serotonergic drugs or a history of seizures [p. 1061].",
     "questionIds": [],
     "recallKeys": [
       "52s:recall-13"
@@ -16554,7 +16552,7 @@
     "id": "ch88-study-recall-10",
     "chapter": "88",
     "front": "What cut-offs define a positive brief CGA screen on G8, GFI, and VES-13, and what did GAP70+ and GAIN prove about acting on CGA results?",
-    "back": "G8 ≤14/17, Groningen Frailty Indicator (GFI) ≥4/15, and Vulnerable Elders Survey 13 (VES-13) ≥3/10 [p. 1389]. In Mohile et al., comprehensive geriatric assessment (CGA)-guided management reduced grade 3–5 toxic effects (51% vs 71%). In GAIN (Li et al.), multidisciplinary CGA-driven intervention reduced grade 3 or higher chemotherapy toxicity (50.5% vs 60.6%; 10.1% reduction).",
+    "back": "G8 ≤14/17, Groningen Frailty Indicator (GFI) ≥4/15, and Vulnerable Elders Survey 13 (VES-13) ≥3/10 [p. 1389]. In Mohile et al., comprehensive geriatric assessment (CGA)-guided management reduced grade 3–5 toxic effects (51% vs 71%). The absolute reduction was about 20 percentage points [p. 1388]. In GAIN (Li et al.), grade ≥3 chemotherapy toxicity fell from 60.6% to 50.5%, an absolute drop of 10.1 percentage points.",
     "questionIds": [],
     "recallKeys": [
       "88s:recall-10"
@@ -19706,8 +19704,8 @@
   {
     "id": "ch74-study-recall-3",
     "chapter": "74",
-    "front": "How does the boxed warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
-    "back": "Prasugrel: boxed warning at ≥75y, prior stroke, or low body mass index; ticagrelor seems safe at ≥75y (ESC 2023: prior stroke contraindicates prasugrel; 5 mg if <60 kg, or at ≥75y if it must be used). POPular AGE (≥70y, Lancet 2020): clopidogrel cut bleeding (18% vs 24%), noninferior. (p. 1140)",
+    "front": "How does the bleeding warning for prasugrel differ from ticagrelor, and what did POPular AGE show in older NSTE-ACS patients?",
+    "back": "Prasugrel carries a bleeding warning at ≥75 years, after stroke or with low body mass index [p. 1140]. The ESC lists previous stroke as a contraindication to prasugrel. Use a maintenance dose of 5 mg daily if weight is <60 kg. At ≥75 years, use 5 mg daily only if necessary. Hazzard describes ticagrelor as apparently safe at ≥75 years. In POPular AGE, patients ≥70 years with NSTE-ACS received clopidogrel or ticagrelor/prasugrel. Bleeding was less frequent with clopidogrel (18% vs 24%). Net clinical benefit was noninferior.",
     "questionIds": [],
     "recallKeys": [
       "74s:recall-3"
@@ -22386,7 +22384,7 @@
     "id": "ch11-study-1",
     "chapter": "11",
     "front": "What estimated life expectancy guides cancer screening decisions, and when do the authors advise against colorectal cancer screening?",
-    "back": "Screen primarily if life expectancy >10 years; avoid colorectal screening <10 years because limited survival precludes delayed mortality benefits. (p. 157)",
+    "back": "Consider cancer screening mainly when life expectancy is over 10 years [p. 157]. Avoid colorectal screening when life expectancy is under 10 years [p. 163].",
     "questionIds": [],
     "recallKeys": [
       "11s:1"
@@ -22425,14 +22423,14 @@
     "id": "ch11-study-4",
     "chapter": "11",
     "front": "How is an average-risk adult screened for colorectal cancer in Israel, and what follows a positive test?",
-    "back": "Annual FOBT at ages 50–74; refer positive results for colonoscopy because noninvasive screening requires endoscopic evaluation to find and remove neoplasia. (pp. 162–163)",
+    "back": "Israel offers eligible adults annual FOBT from age 50 (Ministry of Health). Refer a positive result for colonoscopy [p. 161]. Hazzard advises discussing willingness to undergo colonoscopy before testing [p. 163].",
     "questionIds": [],
     "recallKeys": [
       "11s:4"
     ],
     "fromRecall": true,
-    "anchor": "p162",
-    "page": 162
+    "anchor": "p161",
+    "page": 161
   },
   {
     "id": "ch11-study-5",
@@ -22451,7 +22449,7 @@
     "id": "ch11-study-6",
     "chapter": "11",
     "front": "When did low-dose CT show a mortality benefit in the chapter, and who qualifies for screening in Israel?",
-    "back": "Benefit emerged after 6 years; screen ages 60–74, ≥20 pack-years (smoking or quit ≤15 years; repeat Lung-RADS 1 biennially) to detect early lung cancers. (pp. 163–164)",
+    "back": "Low-dose CT reduced lung cancer mortality after 6 years [p. 163]. Israel screens adults aged 60–74 with ≥20 pack-years who smoke or quit within 15 years (Ministry of Health). Repeat screening biennially after a Lung-RADS 1 result.",
     "questionIds": [],
     "recallKeys": [
       "11s:6"
@@ -22490,7 +22488,7 @@
     "id": "ch11-study-9",
     "chapter": "11",
     "front": "Which vaccines are indicated broadly by age in older adults, and which is reserved for specific conditions like asplenia or complement deficiency?",
-    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Meningococcal vaccination is reserved for specific conditions or exposures such as asplenia and complement deficiency (Harrison/ACIP).",
+    "back": "Broadly age-indicated: influenza, pneumococcal, and zoster [p. 165]. Indications for meningococcal vaccination include asplenia and persistent complement deficiency.",
     "questionIds": [],
     "recallKeys": [
       "11s:9"
@@ -22516,7 +22514,7 @@
     "id": "ch11-study-11",
     "chapter": "11",
     "front": "How effective is two-dose recombinant zoster vaccine (RZV) compared with one-dose live zoster vaccine (ZVL) at age ≥70?",
-    "back": "RZV: ~91% zoster, 89% PHN prevention vs ZVL 38%, 67%, providing far stronger protection from age 50 even after prior ZVL. (p. 165)",
+    "back": "At age ≥70, RZV prevented 91% of zoster [p. 165]. It reduced postherpetic neuralgia (PHN) by 89% [p. 61]. At age ≥70, ZVL prevented 38% of zoster and 67% of PHN [p. 165]. RZV is recommended from age 50 even after prior ZVL [p. 165].",
     "questionIds": [],
     "recallKeys": [
       "11s:11"
@@ -23322,7 +23320,7 @@
     "id": "ch62-study-recall-15",
     "chapter": "62",
     "front": "What warning symptom suggests ophthalmic-artery embolism from carotid stenosis or giant cell arteritis, and what is the fetal PCA variant?",
-    "back": "Amaurosis fugax (transient monocular shade-like loss) or central retinal artery occlusion warrants urgent workup; fetal PCA arises directly from internal carotid artery in 20%–30%. (p. 958)",
+    "back": "Amaurosis fugax is brief monocular vision loss, often described as a descending shade [p. 958]. Persistent loss can indicate central retinal artery occlusion [p. 958]. Evaluate urgently for carotid disease or giant cell arteritis [p. 958]. A fetal PCA arises directly from the internal carotid artery in up to 30% of people [p. 958]. In 20%, one or both P1 segments are atretic [p. 960].",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-15"

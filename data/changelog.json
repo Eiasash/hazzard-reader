@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v947",
+      "date": "2026-12-21",
+      "changes": [
+        "Prevention and Screening separates Israeli lung screening criteria from the book’s figures. Cancer and Aging shows how much severe treatment toxicity fell in two trials.",
+        "Medication Prescribing and De-Prescribing clarifies when to avoid sulfonylureas. Osteoarthritis distinguishes pain medicine limits. Upper Gastrointestinal Disorders links ulcer prevention to the right figures.",
+        "Syncope and Dizziness clarifies admission signs. Cerebrovascular Disease separates two stroke risk score cutoffs from the book’s wording.",
+        "The Aging Cardiovascular System covers conduction changes. Coronary Heart Disease and Dyslipidemia explains stress testing after a stent or bypass.",
+        "Systems Physiology of Aging and Selected Disorders of Homeostasis distinguishes the stress responses of norepinephrine and cortisol."
+      ]
+    },
+    {
       "version": "v946",
       "date": "2026-12-21",
       "changes": [
