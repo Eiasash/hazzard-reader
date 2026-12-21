@@ -81,7 +81,7 @@ Repeated stress increases **allostatic load** across metabolic, cardiovascular, 
 
 Interpreting age-related changes requires separating the specific **stimulus**, resting baseline, and dynamic response. A hyperosmotic stimulus can trigger greater arginine vasopressin (AVP) release, whereas hypovolemia triggers less. Baseline serum sodium often remains normal despite smaller plasma volume and blunted thirst. Slower renal concentration and sodium retention still cause larger osmotic swings after fluid loss.
 
-Table 39-1 summarizes human findings from usual aging, where disease amplifies vulnerability. Basal sympathetic nervous system (SNS) activity and plasma norepinephrine are elevated at rest. Standing, glucose loads, isometric exercise, or mental stress provoke larger, prolonged norepinephrine and surgical cortisol surges.
+With age, the rises in norepinephrine and cortisol after mental stress last longer (Table 39-1) [p. 581]. Basal sympathetic nervous system (SNS) activity and plasma norepinephrine are elevated at rest. In older adults, standing, oral glucose, insulin infusion, isometric exercise and mental stress produce a larger rise in norepinephrine, while surgery evokes a larger cortisol response [p. 582].
 
 Negative feedback and target sensitivity also weaken across systems. Baroreceptors and clonidine damp SNS tone less effectively with age. Corticosteroids suppress the hypothalamic-pituitary-adrenal (HPA) axis less, and adrenergic receptor responses decline.
 
@@ -213,7 +213,7 @@ Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency
 
 > Current practice (not the book): Treat severe symptoms with a 3% saline bolus (100–150 mL) for a 4–6 mmol/L rise. Manage moderate or profound SIADH with fluid restriction first, then urea or a low-dose loop diuretic plus oral salt — Harrison 22e, p. 351, 2025; European hyponatraemia guideline, 2014.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587, 589</a> (Table 39-7).</p>
+<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587</a> (Table 39-7).</p>
 
 ## Hypernatremia: separate restoration of circulation from replacement of water
 
