@@ -60,5 +60,5 @@
   #chapterHeader #findToggle { min-width:48px; font-size:var(--type-title); }
   #chapterHeader .chapter-switch { flex-basis:164px; }
   body.statistics-open #readerViewport #statsViewport { padding-block-start:var(--active-header-height,52px); }
-  #findBar, #examBar { top:calc(var(--vv-top,0px) + var(--active-header-height,52px)); }
+  #findBar { top:calc(var(--vv-top,0px) + var(--active-header-height,52px)); }
 }

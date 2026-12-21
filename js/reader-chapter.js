@@ -1,5 +1,5 @@
 window.HazzardCreateChapter=reader=>{
-const {$, readerScroll, chapterHeader, markBar, findBar, examBar, panel, currentPrimaryScroller, readingChapterId, expectUserScroll, setHeaderHidden, readingTools, bookContextScore, bookTextIndex, flash, installTableViewer, landOnMatch, macroYield, readHighlights, resolveRangeInIndex, restoreChapterHighlights, resyncHighlights, textIndex, updateStorageNotice, wrapIndexRange}=reader;
+const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimaryScroller, readingChapterId, expectUserScroll, setHeaderHidden, readingTools, bookContextScore, bookTextIndex, flash, installTableViewer, landOnMatch, macroYield, readHighlights, resolveRangeInIndex, restoreChapterHighlights, resyncHighlights, textIndex, updateStorageNotice, wrapIndexRange}=reader;
 // Fast-scroll handle on the physical right edge: hidden when still, shown while scrolling, draggable with Top/Bottom jumps.
 {
   const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');
@@ -115,7 +115,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, examBar, panel, current
   let tabSwipe=null;
   document.addEventListener('touchstart',e=>{
     tabSwipe=null;
-    if(e.touches.length!==1||reader.currentView!=='reader'||!reader.readingPage||panel.open||$('#statsViewport')||document.querySelector('dialog[open],#mcqViewport[data-timed-exam]:not([hidden])')||!findBar.hidden||!examBar.hidden||!markBar.hidden)return;
+    if(e.touches.length!==1||reader.currentView!=='reader'||!reader.readingPage||panel.open||$('#statsViewport')||document.querySelector('dialog[open],#mcqViewport[data-timed-exam]:not([hidden])')||!findBar.hidden||!markBar.hidden)return;
     if(readingTools?.readerInputState.stroke?.selecting||document.body.classList.contains('marking')||window.browserSelectsReaderText?.())return;
     const sel=window.getSelection();
     if(sel&&!sel.isCollapsed&&sel.toString().trim())return;

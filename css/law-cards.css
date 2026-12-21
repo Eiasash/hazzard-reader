@@ -4,7 +4,6 @@
 .reading-copy .law-card h2,.reading-copy .law-card h3{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 8px}
 .reading-copy .law-card ul{margin:0 0 10px;padding-inline-start:20px}
 .reading-copy .law-card li{margin:0 0 6px}
-.reading-copy .law-card-source{font:400 var(--type-small)/1.5 var(--ui);margin:8px 0;unicode-bidi:plaintext}
 .law-card .exam-evidence{margin:0;gap:6px;display:flex}
 .law-card .exam-evidence a{min-height:44px}
 .law-cards button{min-height:44px}
@@ -12,7 +11,6 @@
 .law-card[dir=rtl]{text-align:right}
 .law-card li{unicode-bidi:plaintext}
 .law-card .exam-evidence{flex-wrap:wrap}
-.law-card-gap{border-inline-start:3px solid currentColor;padding-inline-start:10px;font-weight:600}
 .law-question-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .law-question-links a{min-height:44px;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
 
@@ -20,7 +18,7 @@
 .law-lesson > h2 { margin:0 0 .4em; border-top:1px solid var(--rule); padding-top:.6em; }
 .law-sources > summary,.law-source-index > summary { color:var(--accent); min-height:44px; align-content:center; cursor:pointer; font:600 var(--type-control)/1.5 var(--ui); }
 .law-sources p,.law-source-index li { margin:.3em 0; text-align:start; unicode-bidi:plaintext; }
-.law-sources p[dir="rtl"],.law-card-source[dir="rtl"] { direction:rtl; text-align:right; }
+.law-sources p[dir="rtl"] { direction:rtl; text-align:right; }
 /* Block link (not inline-flex) so the list bullet sits on the first line of a wrapped title. */
 #copy .law-source-index li a[href] { display:block;width:fit-content;max-width:100%;box-sizing:border-box;min-height:44px;padding-block:.45em;padding-block:max(0px,calc((44px - 1lh) / 2)); }
 .law-source-index > .law-source-list { margin-block:0 .4em; }

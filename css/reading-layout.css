@@ -38,14 +38,10 @@ body #chapterHeader.study-header .chapter-switch{
   background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important
 }
 :root[data-text-size] body #chapterHeader.study-header .chapter-switch button{
-  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto!important;width:auto;
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto!important;
   min-inline-size:44px!important;min-block-size:44px!important;min-height:44px!important;height:auto!important;width:auto!important;padding:0 5px;margin:0;
   color:var(--muted)!important;background:transparent!important;border:0!important;border-radius:0!important;
   box-shadow:none!important;font:400 var(--type-control)/1.35 var(--ui);text-decoration:none!important
-}
-:root[data-text-size] body #chapterHeader.study-header .chapter-switch button[aria-current]{
-  color:var(--ink)!important;font-weight:600;text-decoration-line:underline!important;
-  text-decoration-color:var(--accent)!important;text-decoration-thickness:1.5px!important;text-underline-offset:.38em
 }
 :is(#copy,#cramBody,#revisionCards) .reading-plain {font-weight:400}
 :is(#copy,#cramBody,#revisionCards) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
@@ -59,7 +55,7 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
-body #reader .chapter-nav.reading-finished {display:flex;flex-wrap:wrap;align-items:center;gap:7px 14px;margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
+body #reader .chapter-nav.reading-finished {margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
 #cramBody .cram-primary-list {display:grid;gap:.4em}
@@ -89,7 +85,6 @@ body #reader #copy .reading-source-former:not(.reading-revealed-target),
 body #panel :is(#cramBody,#revisionCards) .reading-source-former:not(.reading-revealed-target),
 body #mcqViewport .mcq-explanation .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy h1.chapter-canonical-title,body #reader #copy h1.chapter-canonical-title * {font-size:var(--type-title)!important}
-
 
 @media(max-width:480px){:root[data-text-size=large] #copy :is(p,li,td){letter-spacing:-.012em}}
 
@@ -152,6 +147,11 @@ body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.
    & > * {grid-column:1/-1}
    & > .revision-exams {grid-area:1/2;align-self:center;margin:0}
    & > .revision-exams+h1 {grid-area:1/1}
+ }
+ #copy[data-summary-mode=quick][data-exams-by-title=rtl] {
+   grid-template-columns:auto minmax(0,1fr);
+   & > .revision-exams {grid-area:1/1}
+   & > .revision-exams+h1 {grid-area:1/2}
  }
  #copy .bidi-comparison,
 

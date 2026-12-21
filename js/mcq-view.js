@@ -770,6 +770,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(retrySession)return params.has('weakConcept')?'Weak spots practice':params.has('chapterMisses')?'Practice missed':params.get('from')==='set'?'Review mistakes':'Today\u2019s mistakes';
       return reviewMode?'Review':'Questions';
     }
+    // The refusal is named at the top of the page. The tapped choice can be a screen below it.
+    const refuse=message=>{storageError=message;render();host.scrollTop=0;};
     const storageAlertHTML=()=>storageError?'<p role="alert">'+escape(storageError)+'</p>'+((pending.size||paperPending)?'<button type="button" data-mcq="save">Save again</button>':''):'';
     const statusBanners=()=>(notice?'<p class="meta" role="status">'+escape(notice)+'</p>':'');
      function header(list){
@@ -1728,7 +1730,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        }catch(error){HazzardHealth.error('questions',error);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button></div>';}
       finally{busy=false;finishEarly();}
     }
-    function commit(q,state,log){if(log)pendingLogs.set(q.id,log);state.at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(state.at||0)+1);answers.set(q.id,state);pending.set(q.id,state);if(freshSitting()||retakes.has(q.id))retryAnswers.set(q.id,state);if(mockMode){paper.answers[paperId(q)]=state;paperPending=true;}save();}
     listen(host,'scroll',()=>{
       clearTimeout(viewTimer);
       viewTimer=setTimeout(()=>{
@@ -1827,7 +1828,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          // Next questions from Today or Overdue reviews: the set still open continues, else a new one opens.
          if(todayMode&&(!bonusMode||overdueMode)){if(!(nextSetSize().open&&resumeTodayBonus?.()))HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
          try{reviewBatch=todayMode?pick('next',{items,topics:todayTopicData}):pick('review',{items,official:officialReview,more:true});}
-         catch(error){storageError=error.message;render();return;}
+         catch(error){refuse(error.message);return;}
          rememberReviewBatch();
         position=reviewDisplayPosition();
         render();host.scrollTop=0;
@@ -1992,7 +1993,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           baseStore=readStore(false);
           previousAnswer=currentAnswers(baseStore.answers)[q.id];
           previousReview=HazzardReview.withGradeTime(HazzardReview.read().items[q.id],previousAnswer);
-        }catch{storageError='The previous answer could not be read safely.';render();return;}
+        }catch{refuse('The previous answer could not be read safely.');return;}
         // A storage event can still be queued when a second tab grades this same new question.
         const inBatch=reviewMode&&inReviewBatch(q);
         const localNew=todayMode&&!inBatch?todayNewAnswers.get(q.id):null;
@@ -2026,8 +2027,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         }catch(error){
           const previousValues=[[KEY,rawStore],[HazzardReview.KEY,rawReview]];
           if(mockMode)previousValues.push([PAPER_KEY,rawPaper]);
-          storageError=rollbackAnswer(previousValues,error);
-          render();return;
+          refuse(rollbackAnswer(previousValues,error));return;
         }
         answers.set(q.id,nextState);
         if(freshSitting()||retakes.has(q.id))retryAnswers.set(q.id,nextState);
@@ -2054,7 +2054,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         revealExplanationOnAnswer();
       }
       if(todayMode&&!inReviewBatch(q)&&navigator.locks){
-        navigator.locks.request('hazzard-start-today:'+q.id,gradeChoice).catch(()=>{storageError='The answer could not be saved.';render();});
+        navigator.locks.request('hazzard-start-today:'+q.id,gradeChoice).catch(()=>refuse('The answer could not be saved.'));
       }else gradeChoice();
     });
     listen(window,'hazzard-practice-settings-change',()=>{({generatedSelected,drillSelected}=readSettings());if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});

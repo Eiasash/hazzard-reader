@@ -1,8 +1,7 @@
 /* Review scheduling is independent of answer correctness and answer storage. */
 window.HazzardReview = (() => {
   const KEY='hazzard-mcq-review-v1',STEPS=[1,3,7,16,35,60];
-  const record=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
-  const idOK=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id),stamp=n=>Number.isFinite(n)&&n>=0;
+  const {record,questionId:idOK}=HazzardMCQ,stamp=n=>Number.isFinite(n)&&n>=0;
   // The study day is the Israeli date (the exam and the ward run on Israel time), whatever zone the device is set to.
   const israel=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jerusalem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'});
   const israelParts=at=>Object.fromEntries(israel.formatToParts(new Date(at)).map(p=>[p.type,p.value]));
@@ -327,5 +326,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  return {KEY,STEPS,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
 })();

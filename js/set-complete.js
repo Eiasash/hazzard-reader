@@ -1,7 +1,7 @@
 /* The one end-of-set screen: question sets, tests, exam results and flashcard decks all finish here, each with its next steps. */
 window.HazzardSetComplete=(()=>{
   const MAX_STEPS=4;
-  const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const {escape}=HazzardMCQ;
   const WEAK='?stats=1#weak-spots',TODAY='?chapter=bank&review=1&today=1',EXAMS='?chapter=mock&simulation=1';
   // A named way back: the router returns to that screen where it was left, or opens it when it is no longer behind.
   const back=(name,href)=>({label:'Back to '+name,href,back:true});

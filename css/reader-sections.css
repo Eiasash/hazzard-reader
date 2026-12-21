@@ -114,7 +114,7 @@
   }
   #readerSectionOutline .section-nested button { font-weight: 400; }
   #readerSectionOutline .reader-section-link { flex-wrap:wrap; column-gap:8px; row-gap:2px; }
-  #readerSectionOutline .reader-section-link bdi { flex:1 1 auto; min-inline-size:0; overflow-wrap:normal; word-break:normal; }
+  #readerSectionOutline .reader-section-link bdi { min-inline-size:0; overflow-wrap:normal; word-break:normal; }
   /* Only the section being read is filled; hover underlines, so two items never look current. */
   #readerSectionOutline button:hover:not(.is-active) { background: none; text-decoration: underline; text-underline-offset: .16em; }
   #readerSectionOutline button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
@@ -126,7 +126,6 @@
 .section-group-toggle {
   flex: none;
   inline-size: 44px;
-  min-block-size: 44px;
   padding: 0;
   border: 0;
   border-radius: 0;

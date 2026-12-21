@@ -1,11 +1,5 @@
 /* Shared navigation: reserve equal space on each side of the page title. */
-body #chapterHeader {
-  --header-row: 46px;
-  --title-gutter: min(23vw, 118px);
-}
-body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
-  position:absolute; inset:0 var(--title-gutter) auto; height:var(--header-row);
-  text-align:center; align-content:center; justify-content:center; pointer-events:none;
+body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) { pointer-events:none;
 }
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header)>:is(button,h1,strong) {
   margin:0 auto; width:100%; min-width:0; text-align:center!important; color:var(--ink); opacity:1;
@@ -20,7 +14,7 @@ body #chapterHeader #navBack {left:2px}
 html body #chapterHeader #headerNotebook:not([hidden]) {right:4px;left:auto;position:absolute!important;display:inline-flex!important}
 html body #chapterHeader #headerNotebook[hidden] {display:none!important}
 html body #chapterHeader .nav-trail-btn:not([hidden]) {border:0!important;border-radius:0!important}
-body #chapterHeader #findToggle {left:auto;right:48px}
+body #chapterHeader #findToggle {left:auto;}
 body #chapterHeader #navForward {left:auto;right:4px}
 html body #chapterHeader:has(>#navForward:not([hidden])) #headerNotebook:not([hidden]) {right:48px}
 body #chapterHeader:has(>#navForward:not([hidden])) #findToggle {left:46px;right:auto}
@@ -64,8 +58,7 @@ body:has(#mcqViewport.weak-practice:not([hidden])) #chapterHeader .chapter-headi
   white-space:normal;line-height:1.15;overflow-wrap:anywhere
 }
 body:has(#mcqViewport.asked-practice:not([hidden])) #chapterHeader .chapter-heading #chapterHeaderTitle {
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
-  white-space:normal;line-height:1.15;text-wrap:balance;overflow-wrap:anywhere
+  white-space:normal;line-height:1.15;overflow-wrap:anywhere
 }
 body:has(#mcqViewport.asked-practice:not([hidden])) #chapterHeader .chapter-heading #chapterHeaderTitle {
   display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
@@ -313,11 +306,10 @@ body #mcqViewport .sim-page .sim-remove {
 #mcqViewport .sim-leave-actions [data-sim=discard-exit] {
   color:var(--mcq-wrong);background:transparent;border-color:currentColor;
 }
-#mcqViewport .sim-duration summary {border:0;box-shadow:none}
 body #mcqViewport .mock-builder .test-outline {
   display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
   padding:6px 12px;border:1px solid var(--control);border-radius:6px;
-  background:var(--surface);color:var(--ink);font:600 var(--type-label)/1.3 var(--ui);text-align:center;
+  background:var(--surface);font:600 var(--type-label)/1.3 var(--ui);text-align:center;
 }
 body #mcqViewport .mock-builder .test-outline {color:var(--accent)}
 

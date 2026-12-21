@@ -25,7 +25,7 @@
   box-sizing:border-box;max-inline-size:100%;white-space:break-spaces;overflow-wrap:anywhere;
   font-size:var(--type-control);
 }
-#copy :is(figcaption,.continuous-caption,.printed-figure-caption,.printed-table-link,.book-media-caption) {
+#copy :is(figcaption,.book-media-caption) {
   box-sizing:border-box;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;text-align:start;
 }
 
@@ -50,7 +50,7 @@ html body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer,
 }
 /* Shared captions and source lists. */
 body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
-  :is(figcaption,.continuous-caption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
+  :is(figcaption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
       .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);

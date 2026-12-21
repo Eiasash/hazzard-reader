@@ -51,8 +51,7 @@ body #chapterHeader #findToggle {right:48px}
 :where(#desk,#panel,#reader,#mcqViewport,#statsViewport) {
   --list-row-height:44px;--list-row-pad:6px;--list-row-gap:8px;
 }
-body :is(#desk #homeRecent a,#mcqViewport .test-pool-row,#mcqViewport .sim-page .sitting-row,
-  #panel .weak-card-list a,#statsViewport .weak-card-list a,#reader #drugResults summary,
+body :is(#desk #homeRecent a,#mcqViewport .sim-page .sitting-row,#reader #drugResults summary,
   #panel .settings-group>summary) {
   box-sizing:border-box;gap:var(--list-row-gap,8px);
   min-block-size:var(--list-row-height,44px);padding-block:var(--list-row-pad,6px);
@@ -84,8 +83,6 @@ body #mcqViewport .practice-directory .directory-stem,
 body #mcqViewport .practice-missed-list button > bdi {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 body #mcqViewport .directory-tools [aria-disabled=true] {color:var(--muted)}
 body #mcqViewport .directory-tools .directory-start[aria-disabled=true] {background:var(--soft)}
-.directory-exam-filter[hidden] {display:none}
-body #mcqViewport .sim-duration input[type=number] {display:inline-block;width:6ch;margin-inline-start:.4em}
 :is(#mcqViewport,#statsViewport) progress {accent-color:var(--accent)}
 #mcqViewport .question-position {flex:1;min-width:0;max-height:6px}
 #mcqViewport .question-topline:has(.question-position) {justify-content:start}
@@ -157,7 +154,6 @@ body #reader #copy #drugResults .drug-entry>summary {
   padding-inline-start:20px;
   justify-content:space-between;
 }
-body #reader #copy #drugResults .drug-row-caption {justify-content:end;text-align:end}
 
 /* Compact study lists share their row geometry and let the stem set direction. */
 body :is(#mcqViewport,#library,.question-search) .question-sitting {
@@ -214,7 +210,6 @@ body #reader #copy.drug-index {padding-block-start:0}
 body #reader #copy.drug-index #drugSearch {margin-block:4px 6px}
  .weak-concepts {padding-inline-start:var(--s3);border-block-end:1px solid var(--rule)}
  .weak-concepts>summary {display:flex;align-items:center;min-block-size:var(--tap-min);color:var(--muted);font:400 var(--type-label)/1.3 var(--ui)}
- .topic-unanswered>span {color:var(--muted)}
 #mcqViewport .mistake-heading {display:flex;align-items:center;justify-content:space-between;gap:8px}
  #mcqViewport .mistake-heading>.table-bookmark {flex:none;min-width:44px;min-height:44px}
  body #mcqViewport .mistake-foot :is(.mistake-redo-link,.mistake-sources li>a) {

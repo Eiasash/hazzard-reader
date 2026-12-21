@@ -3,7 +3,7 @@ window.HazzardTopicCategories = Object.freeze([{"id":"cognition","name":"Cogniti
 /* Progress reads validated raw values only. It never recovers or seeds stores. */
 window.HazzardStats=(()=>{
   const M=()=>HazzardMCQ;
-  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const esc=HazzardMCQ.escape;
   let active=false,openTicket=0,filesPromise,visit;
   function close(){active=false;openTicket++;visit?.abort();}
   async function json(path){const r=await fetch(path);if(!r.ok)throw Error('Question data unavailable');return r.json();}
