@@ -1,7 +1,7 @@
 /* A sitting is a frozen, ordered attempt. Normal answers change only on submit. */
 window.HazzardSimulation = (() => {
   const {KEY,valid,read,merge,storedSitting,basicIds,scoreAccepted,appealNote,sittingSize,sittingOK,scored,basicSittings,appealIds}=HazzardExamAttempts;
-  const label=s=>s.replace(/-(Subspec|Basic)$/,'').replace('-', ' ')+' · '+(basicIds(s)?'Basic track':'Subspecialty');
+  const label=s=>HazzardEvidence.sittingLabel(s)+(basicIds(s)?'':' · Subspecialty');
   const esc=HazzardMCQ.escape;
   const elapsed=ms=>{const n=Math.ceil(ms/1000);return Math.floor(n/3600)+':'+String(Math.floor(n/60)%60).padStart(2,'0')+':'+String(n%60).padStart(2,'0');};
   const date=at=>new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).format(at).replaceAll('/','.');
