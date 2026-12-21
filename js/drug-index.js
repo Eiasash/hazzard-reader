@@ -645,5 +645,22 @@ window.HazzardDrugs = (() => {
   }
   function flush(host){host?._drugsFlush?.();}
   async function restorePlace(host,openKeys){if(host?._drugsRestore)await host._drugsRestore(openKeys);}
-  return {mount,routeKey,getState,flush,restorePlace};
+  // The medicine a typed name stands for: its own name, then the brand most of its packs carry, then one wrong letter.
+  async function named(text){
+    const query=HazzardSearchTerms.compile(drugQuery(text)),wanted=query.text;
+    if(wanted.length<3)return null;
+    let best=null;
+    for(const entry of (await load()).entries){
+      if(entry.kind!=='drug')continue;
+      const [name,...brands]=[entry.name,...entry.aliases].map(HazzardSearchTerms.normalize);
+      const packs=brands.filter(brand=>(brand+' ').startsWith(wanted+' ')).length;
+      const near=()=>query.words.length===1&&[name,...brands].some(brand=>query.rank(brand.split(' ')[0])===3);
+      const score=name===wanted?1e6:packs?1e3+packs:near()?1:0;
+      if(score>(best?.score||0))best={score,entry,name};
+    }
+    if(!best)return null;
+    const {entry,score}=best;
+    return {id:entry.id,label:entry.name+(score===1e6?'':' ('+text.trim()+')')};
+  }
+  return {mount,routeKey,getState,flush,restorePlace,named};
 })();

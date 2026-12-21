@@ -130,8 +130,6 @@ Acquired coagulation disorders—**liver disease, disseminated intravascular coa
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd8a6916acbe8fc57738d783"><span>June 2026 Basic Q122</span> Preoperative hemostatic management for cataract surgery in compensated cirrhosis with prolonged PT (p. 935)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fbf319bb022a4ec65f65f7d7"><span>June 2022 Basic Q137</span> Coagulation disorder causing isolated prolongation of PT (pp. 928–929)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c696193400af18b0"><span>Harrison Review</span> Coagulation screening pattern of factor VII deficiency</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-011b81390bb3ca8c7a1bed3e"><span>Practice</span> Older adult with spontaneous soft-tissue hematomas and non-correcting aPTT mixing study (pp. 935–936)</a></p>
 
 <details class="study-self-check" data-check-key="h121:recall-1"><summary>Why does stable compensated cirrhosis with a prolonged PT and platelet count of 57,000/μL usually require no hemostatic treatment before a low-risk procedure?</summary>
 

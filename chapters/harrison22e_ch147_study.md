@@ -103,9 +103,7 @@ Indwelling devices and surgery breach host barriers; preventing these infections
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c6fc011173e3943b9fbd22"><span>June 2026 Basic Q114</span> Negative-pressure airborne isolation indications (measles vs norovirus, <em>Candida auris</em>, RSV) (p. 1148)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fedd8966ed942284ce8ca48d"><span>June 2025 Basic Q123</span> Proven CLABSI prevention: daily ICU chlorhexidine bathing vs femoral site and prophylactic antibiotics (p. 1148)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7b5c1dd727e2beae"><span>Harrison Review</span> Characteristic features of type 1 diabetic nephropathy (bank chapter cross-tag)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b76412aa2ef648cd"><span>Harrison Review</span> Inadequacy of alcohol-based hand rub after caring for a patient with <em>Clostridioides difficile</em></a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7decd9f9b1c62ea5"><span>Harrison Review</span> Effective CLABSI prevention bundle components vs routine guidewire catheter exchange</a></p>
 
 <details class="study-self-check" data-check-key="h147:recall-1"><summary>Which four pathogens require negative-pressure airborne isolation, and what airflow specifications are needed?</summary>
 

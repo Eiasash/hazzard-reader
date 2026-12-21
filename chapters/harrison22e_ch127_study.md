@@ -119,7 +119,6 @@ Secondary skin lesions (purpura, petechiae, ecchymoses) occur in **~18%** of sev
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8a2e6ef7bcd13867"><span>Harrison Review</span> Empirical antimicrobial adjustment and urgent surgery for postoperative necrotizing fasciitis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f8248ec563ae2760"><span>Harrison Review</span> Most likely pathogen causing ecthyma gangrenosum in prolonged neutropenia</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7b29da2cd4ab6398"><span>Harrison Review</span> Empirical antibiotics for <em>Vibrio vulnificus</em> bullous sepsis after raw shellfish in cirrhosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fd201976258e4ab8"><span>Harrison Review</span> Most common causative organism in overwhelming postsplenectomy sepsis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-831d1ad133b24b37"><span>Harrison Review</span> Best initial empirical antimicrobial regimen in overwhelming postsplenectomy sepsis</a></p>
 
 <details class="study-self-check" data-check-key="h127:recall-1"><summary>What is the exact empirical antimicrobial and adjunctive regimen for suspected bacterial meningitis in an adult &gt;50 years old, and when must antibiotics be given if brain CT is needed?</summary>

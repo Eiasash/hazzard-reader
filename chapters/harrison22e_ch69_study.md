@@ -107,15 +107,6 @@ No single test globally evaluates hemostasis, and laboratory assays complement�
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e0d865396bef443de4396cf"><span>September 2024 Basic Q119</span> Congenital bleeding with isolated prolonged PT and normal aPTT (factor VII deficiency) (pp. 474–475)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-018eecf946f6c4723e623f87"><span>May 2024 Basic Q116</span> Asymptomatic preoperative isolated prolonged aPTT with uneventful surgeries (factor XII deficiency) (p. 475)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ad02c00722b5838e95603651"><span>June 2023 Basic Q109</span> Coagulation defect prolonging PT without affecting aPTT (factor VII deficiency) (pp. 474–475)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4be10973b99ff8dc"><span>Harrison Review</span> Drug-induced phototoxic reaction (hydrochlorothiazide)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c79b76f8592b1daa"><span>Harrison Review</span> Typical bleeding-disorder symptoms vs. hematuria requiring local workup</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7fb6b9fc4b6d27c4"><span>Harrison Review</span> Most abundant platelet surface receptor (Gp IIb/IIIa)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d58a43e1738090ea"><span>Harrison Review</span> Postpartum hemorrhage and mucocutaneous bleeding with prolonged aPTT (VWD)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-59988b371a1816aa"><span>Harrison Review</span> Avoiding thrombophilia testing after two provoked DVTs on LMWH</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-07bc0d425df19d76"><span>Harrison Review</span> Preoperative coagulation test selection before knee arthroplasty (PT)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4bdecadc0955dc99"><span>Harrison Review</span> Risk factors for nonmelanoma skin cancer</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-9e85d3c119f75c7b"><span>Harrison Review</span> Leading risk factor associated with arterial thrombosis (atherosclerosis)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c9e970696c102d427530bd07"><span>Practice</span> Post-hip-arthroplasty DVT management without thrombophilia testing (pp. 473, 475)</a></p>
 
 <details class="study-self-check" data-check-key="h69:recall-1"><summary>How do mixing studies at 37°C distinguish a factor deficiency, lupus anticoagulant, and an acquired factor VIII inhibitor?</summary>
 

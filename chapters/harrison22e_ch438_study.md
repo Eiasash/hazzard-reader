@@ -168,7 +168,6 @@ Established ischemic stroke risk factors include older age, prior stroke/TIA, **
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e8164a43dc17f9e4"><span>Harrison Review</span> Duration of aspirin's irreversible antiplatelet effect (8 days)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4810ef5eef58ab84ed1ebf5f"><span>Practice</span> Timing and choice of carotid endarterectomy in a 77-year-old with symptomatic 80% ICA stenosis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-928f33cda63679f2aa421526"><span>Practice</span> Lowering BP below 185/110 mmHg before acute IV thrombolysis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-fb203b324e8a2bd294d852d4"><span>Practice</span> Multidisciplinary rehabilitation as the primary driver of functional recovery after severe stroke</a></p>
 
 <details class="study-self-check" data-check-key="h438:recall-1"><summary>How do acute blood pressure thresholds differ when IV thrombolysis is planned versus not planned, and which two tests are required before giving rtPA?</summary>
 

@@ -127,10 +127,6 @@ Metabolic alkalosis (high pH, high [HCO₃⁻], high PaCO₂, typically with **h
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0ba172a800956db1ad8340e2"><span>May 2024 Basic Q130</span> Hyperchloremia as hallmark of non-AG metabolic acidosis (pp. 369, 372)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7552a6dd542e23f1abd1283c"><span>June 2023 Basic Q145</span> Furosemide-induced metabolic alkalosis on blood gas (pp. 373–374)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd7ed65ce061caa70a48b6d8"><span>June 2022 Basic Q101</span> Diarrhea causing normal-AG hyperchloremic acidosis (p. 372)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-005f6c6ef89d060b"><span>Harrison Review</span> Ethylene glycol toxicity with osmolar gap, oxalate crystals, and AKI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-907ac646f872b09f"><span>Harrison Review</span> Metabolic alkalosis from small-bowel obstruction and NG suction</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eed14a6767675daed0e068b8"><span>Practice</span> Low urine chloride guiding NaCl and KCl in vomiting-induced alkalosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4ff5e408908e7409ed5ee905"><span>Practice</span> Immediate empiric fomepizole in suspected ethylene glycol ingestion</a></p>
 
 <details class="study-self-check" data-check-key="h58:recall-1"><summary>How do you correct the anion gap for hypoalbuminemia, and what other conditions lower the AG?</summary>
 

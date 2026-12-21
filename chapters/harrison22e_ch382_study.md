@@ -158,8 +158,6 @@ Order laboratory tests to **confirm a clinical suspicion—never to screen vague
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a71b7ae51235fd1aa80e4961"><span>September 2024 Q97</span> Medications causing systemic vs subacute drug-induced lupus (p. 2940)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-34619531f641d311ae985624"><span>May 2024 Q23</span> Active vs passive pain distinguishing elbow bursitis from arthritis (p. 2938)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5eb4f45ce8b5cd0fcedf42b4"><span>May 2024 Basic Q112</span> Low specificity of rheumatoid factor and aging prevalence (pp. 2941, 2945)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-17d5a4bc6d450d33"><span>Harrison Review</span> Hand joint distribution distinguishing psoriatic arthritis from OA and RA</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-91ce160508bbf1e2"><span>Harrison Review</span> Most prevalent musculoskeletal syndrome in patients older than 60 years</a></p>
 
 <details class="study-self-check" data-check-key="h382:recall-1"><summary>How do active vs passive range of motion and pain quality separate bursitis from true arthritis?</summary>
 

@@ -113,14 +113,6 @@ Perform diagnostic thoracentesis first to separate a **transudate** (altered sys
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c97d4d9e4b8d84832ba06d5f"><span>May 2024 Basic Q146</span> Complicated parapneumonic effusion with pH 7.1 and glucose 40 mg/dL (pp. 2268–2269)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6a950d5f4736fd28245f3178"><span>June 2022 Basic Q110</span> Interpreting transudative Light's ratios in bilateral heart-failure effusions (pp. 2267–2268)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e74489c7121ffb6d28b68f86"><span>June 2022 Basic Q127</span> Risk factors for spontaneous pneumothorax (pp. 2270–2271)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-1da5cf6a6c576aba"><span>Harrison Review</span> Next diagnostic step in nontraumatic chylothorax</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8e898fb3dfab9201"><span>Harrison Review</span> Intrapleural tPA plus DNase therapy for empyema</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e2abe65a0eea779c"><span>Harrison Review</span> Immediate needle decompression for tension pneumothorax</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-91be8aec281f853a"><span>Harrison Review</span> Conservative follow-up for a clinically improving undiagnosed exudate</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e2b063882c9b6a88"><span>Harrison Review</span> Heart failure effusion confirmed by pleural NT-proBNP &gt;1500 pg/mL</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-81195db5950f781b"><span>Harrison Review</span> Recognizing a diuresed heart-failure pseudoexudate using SPPG</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-20731c3ae52b93c1"><span>Harrison Review</span> Recurrence rate and surgical pleurodesis efficacy in primary spontaneous pneumothorax</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-1670cde551234f06"><span>Harrison Review</span> Ventilator-associated tension pneumothorax recognition and decompression</a></p>
 
 <details class="study-self-check" data-check-key="h305:recall-1"><summary>When Light's criteria label a heart-failure effusion as an exudate, which two gradients confirm a pseudoexudate?</summary>
 

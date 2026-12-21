@@ -116,14 +116,6 @@ In older adults, platelet and vascular disorders center on **drug-induced thromb
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-696d4aa2c30af918"><span>Harrison Review</span> Expected diagnostic laboratory finding in thrombotic thrombocytopenic purpura (p. 925)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d9f74a1a9c3a81a1"><span>Harrison Review</span> Clinical features, platelet nadir, and timing of heparin-induced thrombocytopenia (p. 923)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cba76a3417918614"><span>Harrison Review</span> Pathogenesis of idiopathic thrombotic thrombocytopenic purpura (p. 925)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-48a45d64594324a6"><span>Harrison Review</span> Best initial emergency treatment for thrombotic thrombocytopenic purpura (p. 925)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-3ca20be97578d30c"><span>Harrison Review</span> Anticoagulation management in suspected HIT with renal failure (pp. 923–924)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4622c89ed67ad52082279134"><span>Practice</span> Immediate treatment of suspected TTP in an older adult awaiting ADAMTS13 results (pp. 924–925)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7aec9718360e589f97e6c458"><span>Practice</span> Next step for suspected HIT with new DVT after hip fracture surgery (pp. 923–924)</a></p>
-
 <details class="study-self-check" data-check-key="h120:recall-1"><summary>How do you manage suspected HIT in an acutely ill patient with renal failure before antibody testing returns?</summary>
 
 <strong>Stop all heparin immediately</strong> (never switch to LMWH) and start an alternative nonheparin anticoagulant while ordering lower-extremity duplex ultrasound [p. 923]. In patients with severe kidney disease, <strong>IV argatroban</strong> is most useful because it is metabolized in the liver rather than cleared through the kidneys [p. 950]. Avoid warfarin monotherapy during acute thrombocytopenia because protein C/S depletion precipitates <strong>venous gangrene</strong> [p. 923].

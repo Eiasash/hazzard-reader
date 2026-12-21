@@ -115,7 +115,6 @@ Older adults with chronic or subacute progressive neuropathy require targeted sc
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b68785058ba8da505dadd1b0"><span>June 2023 Q78</span> Early immunotherapy to shorten GBS and reduce permanent paralysis (pp. 3620–3621)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-10e5cafe28b49b48"><span>Harrison Review</span> Evidence-based principles of first-line GBS immunotherapy</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fc7ee585337cd8f9"><span>Harrison Review</span> Most common antecedent event in acute ascending areflexic paralysis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-192bbe25e93561d2"><span>Harrison Review</span> Immune-mediated neuropathies and neuromuscular toxicities of ICIs</a></p>
 
 <details class="study-self-check" data-check-key="h458:recall-1"><summary>When is brief retreatment with IVIg or PLEX appropriate in GBS, and when is it NOT?</summary>
 

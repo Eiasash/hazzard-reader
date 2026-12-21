@@ -107,16 +107,6 @@ Although GPA, MPA, and EGPA share small-vessel necrotizing vasculitis and ANCA p
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2e6edcd872d337889103d051"><span>June 2026 Basic Q140</span> Most common cause of mortality (myocardial involvement) in EGPA with asthma, foot drop, and eosinophilia (p. 2900)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-281bb01b00f1eddf"><span>Harrison Review</span> Testing for hepatitis C RNA/PCR in cryoglobulinemic vasculitis with glomerulonephritis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-01bdbb00c9778ce3"><span>Harrison Review</span> Histologic vasculitis or pauci-immune glomerulonephritis on biopsy in microscopic polyangiitis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-21fb52feea1cc1ea"><span>Harrison Review</span> Coronary artery aneurysm thrombosis causing adult STEMI after childhood Kawasaki disease</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0bde1e693837bdf4"><span>Harrison Review</span> Checking TPMT enzyme activity before starting azathioprine maintenance in GPA</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-22196812e0c35eec"><span>Harrison Review</span> Highest-yield surgical lung biopsy in GPA with cavitating nodules and saddle nose deformity</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7e7b160b4523f099"><span>Harrison Review</span> Vasculitis syndrome in which lung biopsy offers the greatest diagnostic yield</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ac0fb3f40bad836f"><span>Harrison Review</span> Fibrinoid necrosis of small/medium arteries in HBV-associated polyarteritis nodosa</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-1c17200921cc8b7b"><span>Harrison Review</span> Immediate glucocorticoid initiation in suspected GCA with visual symptoms</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-9b14165f06638619"><span>Harrison Review</span> Arterial distribution of Takayasu arteritis (sparing of cerebral arteries)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-95c3212ae77ee0ba"><span>Harrison Review</span> Adding tocilizumab to prednisone in biopsy-proven GCA with diabetes and hypertension</a></p>
 
 <details class="study-self-check" data-check-key="h375:recall-1"><summary>What is the leading cause of death in EGPA, what baseline test is mandatory, and when is mepolizumab contraindicated?</summary>
 

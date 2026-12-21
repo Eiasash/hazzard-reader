@@ -99,7 +99,6 @@ Peptic ulcers are the **most common cause of UGIB** (~50% of UGIB hospitalizatio
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dacde8cbbb9ea6dd5829baf2"><span>June 2025 Basic Q125</span> Hemodynamically unstable hematochezia: upper endoscopy first after resuscitation (pp. 318–320)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-36b2081a17bce603a66607e3"><span>September 2024 Basic Q132</span> Bleeding visible vessel on primary-prevention aspirin: 48-hour clear liquids and stop aspirin (p. 317)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-061a9c2d5ed0ac98d4dcc4e2"><span>June 2023 Basic Q132</span> Matching UGIB endoscopic etiology to hemostatic and medical therapy (p. 317)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-a99fee6f37589e9f"><span>Harrison Review</span> Peptic ulcer rebleeding prevention, intermittent vs continuous PPI, and aspirin resumption</a></p>
 
 <details class="study-self-check" data-check-key="h51:recall-1"><summary>How does low-dose aspirin management after a bleeding peptic ulcer differ between primary and secondary cardiovascular prevention?</summary>
 

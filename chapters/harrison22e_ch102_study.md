@@ -118,9 +118,6 @@ Both anemic patients and those with **symptomatic isolated iron deficiency** sho
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c5381e8148eef525ce5f1ed3"><span>June 2022 Basic Q113</span> Primary lab test distinguishing iron-deficiency anemia from anemia of chronic inflammation (pp. 765, 767)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e8b485ecde3675dc9786a734"><span>2020 Q41</span> Normocytic anemia with high CRP, low iron/transferrin, and high ferritin in MRSA sepsis (pp. 768–769)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5555f6c0036b7f4d"><span>Harrison Review</span> Management of microcytic iron-deficiency anemia in a strict vegetarian (pp. 763, 766)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e14a0731f07309d7"><span>Harrison Review</span> Principal plasma protein responsible for iron transport (p. 762)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-41b6cfbb5f00d9723f82dc0a"><span>Practice</span> Managing microcytic anemia with ferritin 62 μg/L and high CRP in an older adult on NSAIDs (pp. 765, 767–769)</a></p>
 
 <details class="study-self-check" data-check-key="h102:recall-1"><summary>How do BMP–SMAD, IL-6, TMPRSS6, and erythroferrone control systemic iron availability via hepcidin?</summary>
 

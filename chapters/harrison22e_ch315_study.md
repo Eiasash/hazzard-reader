@@ -116,13 +116,9 @@ Note two key clinical-trial insights on fluid strategy (pp. 2322–2323): a rand
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-05325a83dcf1494486f1b6d1"><span>June 2026 Basic Q108</span> First-line vasopressor in an 81-year-old with HFrEF (EF 35%) and fluid-refractory urosepsis (pp. 2322–2323)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0a94c635538a0903727ed35c"><span>September 2024 Basic Q148</span> Identifying the parameter excluded from the formal SOFA score (pp. 2317, 2320)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b89830e04e2015a654aedb5b"><span>May 2024 Basic Q139</span> Guideline-concordant septic shock management (crystalloids, steroids, transfusion, insulin) (pp. 2322–2324)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-68d993b80375f476"><span>Harrison Review</span> Epidemiologic primary sources of sepsis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f7530b02b04af8a1"><span>Harrison Review</span> Distinguishing recommended supportive care (Hb &gt;7 g/dL) from failed sepsis therapies</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f8e370c4b8817391"><span>Harrison Review</span> First-line vasopressor selection in septic shock</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-af009b5f206fc553"><span>Harrison Review</span> Sepsis microbiology, blood culture positivity, and epidemiology</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f8d4663afac18ade"><span>Harrison Review</span> Empiric broad-spectrum antimicrobial therapy in high-risk neutropenic sepsis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-874ddd84dbab54dd"><span>Harrison Review</span> Applying Sepsis-3 categories (eliminating SIRS and severe sepsis)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-39cc1296c8564155a855e822"><span>Practice</span> Sepsis-3 classification when vasopressors are needed but serum lactate is ≤2 mmol/L</a></p>
 
 <details class="study-self-check" data-check-key="h315:recall-1"><summary>What are the six formal SOFA organ-system variables, and how does Sepsis-3 distinguish sepsis from septic shock?</summary>
 

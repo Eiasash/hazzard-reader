@@ -117,13 +117,6 @@ Suspect functional phagocyte defects in patients with recurrent deep bacterial/f
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-84e06ede8812b083fb7a09a9"><span>June 2025 Basic Q120</span> Identifying the culprit drug causing neutropenia in an 80-year-old (carbamazepine vs. neutrophilia agents) (pp. 457–458)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-590fd27e073f24bf2d056d2b"><span>September 2024 Basic Q150</span> Drug that does NOT cause neutropenia (lithium vs. clozapine, carbamazepine, chloramphenicol) (pp. 457–458)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-966284c984d29dce05cbf04e"><span>May 2024 Basic Q149</span> Distinguishing lithium (neutrophilia) from classic agranulocytosis culprits including antithyroid drugs (pp. 457–458)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-478725c0b6b806cd"><span>Harrison Review</span> Recurrent severe bacterial infections, partial albinism, and giant neutrophil granules (Chédiak-Higashi syndrome)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4791b31ce09fe1a7"><span>Harrison Review</span> Condition NOT associated with eosinophilia (acute bacterial infection causes eosinopenia)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-49c0b2a242feb62f"><span>Harrison Review</span> Immediate penicillin urticaria and angioedema immunologic mechanism (Type I IgE hypersensitivity)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4782a892f22e2829"><span>Harrison Review</span> Culprit agent for acute severe neutropenia after hospital discharge (trimethoprim-sulfamethoxazole)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cec6012fb3b1fcca"><span>Harrison Review</span> Most common cutaneous drug reaction pattern (morbilliform rash)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-531dc2c3062cf1b4"><span>Harrison Review</span> Clinical eligibility criteria for recombinant zoster vaccination</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-29eee3580e370c3cc663301c"><span>Practice</span> Managing ceftriaxone-induced severe immune neutropenia in an 83-year-old (permanent stop and class switch)</a></p>
 
 <details class="study-self-check" data-check-key="h67:recall-1"><summary>Which common drugs cause neutropenia vs. neutrophilia on the Stage A exam?</summary>
 

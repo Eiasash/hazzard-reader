@@ -147,11 +147,6 @@ Subacute meningitis presents over days to weeks with unrelenting headache, stiff
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8ba8e74d5c20b2a454883a8e"><span>June 2025 Basic Q114</span> Initial empirical regimen for suspected acute meningitis (dexamethasone, ceftriaxone, vancomycin, acyclovir) (pp. 1121–1122)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b1a4b7a2d538b16a7f2e9b81"><span>May 2024 Basic Q133</span> Timing, mechanism, and BBB vancomycin effect of adjunctive dexamethasone in bacterial meningitis (pp. 1120, 1123)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3db8f79d6c1ea4dc3c778d48"><span>May 2024 Basic Q144</span> Characteristic CSF protein, glucose, opening pressure, and RBC profile in bacterial meningitis (pp. 1120–1121)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-842f6fddd99e4172"><span>Harrison Review</span> Predisposing risk factors for <em>S. pneumoniae</em> vs <em>L. monocytogenes</em> meningitis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-357011f78c62db00"><span>Harrison Review</span> Indications and regimens for meningococcal close-contact chemoprophylaxis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-762af026d6b2ae53"><span>Harrison Review</span> Bank-linked item tagged to Ch. 143 (pretravel diarrhea prophylaxis)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-256dba30fdc9ecc0"><span>Harrison Review</span> Immediate empirical antimicrobial and dexamethasone initiation after drawing blood cultures</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-023274ce477bb37c"><span>Harrison Review</span> Very first clinical action (blood cultures) in suspected acute bacterial meningitis with altered mental status</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-41801a51f42bd3a029dbbe1f"><span>Practice</span> Optimal management sequence (blood cultures -> dexamethasone + antibiotics -> head CT -> LP) in a stuporous 79-year-old</a></p>
 
 <details class="study-self-check" data-check-key="h143:recall-1"><summary>What is the exact emergency management sequence in a 79-year-old with fever, neck stiffness, and stupor (GCS 9), and which antibiotics should be started?</summary>

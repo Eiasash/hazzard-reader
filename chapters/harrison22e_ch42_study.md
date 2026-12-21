@@ -101,13 +101,6 @@ Cyanosis is a bluish discoloration of skin and/or mucous membranes (most promine
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f32d9fb1734647649c885c9b"><span>June 2025 Basic Q109</span> Digital cyanosis and clubbing differential (central vs peripheral causes) (pp. 278–279)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-16698237bb30901d28c0e493"><span>June 2023 Basic Q122</span> Hypoxemia correcting on 100% O₂ with low-normal PaCO₂ (V/Q mismatch) (p. 277)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-dba4a6de54db5377"><span>Harrison Review</span> Central vs peripheral cyanosis involving mucosa (hereditary hemorrhagic telangiectasia)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5bae6aba82ad33a9"><span>Harrison Review</span> Absolute reduced Hb >4 g/dL explaining deepest cyanosis in polycythemia at equal SaO₂</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8cdd9c619d044468"><span>Harrison Review</span> Four exercise adaptations to increased O₂ demand (right, not left, Hb–O₂ curve shift)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5db0ac77310cf6c1"><span>Harrison Review</span> Systemic and pulmonary vascular adaptations to sustained hypoxia (increased RV afterload)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fcd83c832cefe583"><span>Harrison Review</span> Divergent systemic arteriolar dilation vs pulmonary vasoconstriction in hypoxia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-51ac1c65759e3ebb"><span>Harrison Review</span> Highest SaO₂ at PaO₂ 60 mmHg in high-altitude hyperventilation (left curve shift)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9546678e9343e409ac44eb3d"><span>Practice</span> Postoperative opioid-induced hypercapnic hypoxemia with clear lungs (alveolar hypoventilation)</a></p>
 
 <details class="study-self-check" data-check-key="h42:recall-1"><summary>How do systemic arterioles and pulmonary arteries respond differently to hypoxia, and what ion channels mediate each?</summary>
 

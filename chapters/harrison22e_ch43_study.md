@@ -94,8 +94,6 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5e224d34c3d2b7e3865cd3c8"><span>June 2025 Basic Q148</span> Drug-induced peripheral edema culprits (clonidine and α-blockers vs non-culprit therapies) (p. 282)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13523c30343d2366ceefd494"><span>September 2024 Basic Q123</span> Bedside physical signs differentiating generalized edema: periorbital edema, JVP, crackles, pulse pressure (pp. 281–282)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7ebd32ac19d610fe"><span>Harrison Review</span> Five microvascular Starling mechanisms of edema vs increased intracapillary oncotic pressure</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0e396a43639c01e9"><span>Harrison Review</span> Acute glomerulonephritis as an edematous state with normal or increased cardiac output</a></p>
 
 <details class="study-self-check" data-check-key="h43:recall-1"><summary>What five microvascular conditions promote net fluid movement from plasma to the interstitium?</summary>
 

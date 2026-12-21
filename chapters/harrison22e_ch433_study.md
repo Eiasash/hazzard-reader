@@ -140,8 +140,6 @@ Remember two closing clinical safeguards: a **completely normal neurologic exam 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-57c893ac288cd17663b1e3c3"><span>June 2025 Q62</span> Motor strength grading on the 0–5 scale after stroke (p. 3381)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ff32d387904a513e1d0cd5a1"><span>September 2024 Q37</span> Matching cranial nerve lesions (CN V, VII, IX, XI, XII) to clinical deficits (p. 3380)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2424f3d42a504ae0a13087cd"><span>May 2024 Q4</span> Peripheral CN VII palsy affecting eye closure and entire hemiface (p. 3380)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4d594209683bfdbc"><span>Harrison Review</span> First orientation domain usually impaired on mental status testing</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-534c7f882799b480"><span>Harrison Review</span> First diagnostic priority in a patient with a new focal neurologic deficit</a></p>
 
 <details class="study-self-check" data-check-key="h433:recall-1"><summary>What clinical pattern distinguishes a unilateral brainstem lesion from a cerebral hemispheric or spinal cord lesion?</summary>
 

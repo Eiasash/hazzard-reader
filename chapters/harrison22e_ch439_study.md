@@ -83,7 +83,6 @@ Focal neurologic deficits typically worsen over **30–90 min** with declining a
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-67b58c64de5c252f84b040af"><span>June 2026 Q32</span> Localizing hypertensive ICH with rapid deep coma, quadriplegia, and pinpoint reactive pupils (p. 3454)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f536b2653c9dafea"><span>Harrison Review</span> Immediate airway management in an obtunded patient with acute ICH</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0288cf4fc81fd0da"><span>Harrison Review</span> Most common clinical presentation of pontine intracerebral hemorrhage</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8e8e28e1c2c152b9"><span>Harrison Review</span> Etiologic workup (urine toxicology) of spontaneous ICH in a young adult</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04a72cdfdccf99615b887760"><span>Practice</span> Urgent surgical evacuation for cerebellar hemorrhage with drowsiness and hydrocephalus</a></p>

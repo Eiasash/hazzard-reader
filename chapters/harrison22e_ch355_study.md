@@ -132,17 +132,6 @@ Most biopsy staging schemes designate bridging fibrosis with nodularity as **sta
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-97172bb8c8b5a1c13361eeb3"><span>September 2024 Basic Q141</span> Glucocorticoid threshold (DF &gt;32) and 28-day course in alcoholic hepatitis (pp. 2709–2710)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b449356dc0715968d32c786"><span>May 2024 Basic Q125</span> Diagnosing AMA-positive primary biliary cholangitis and role of liver biopsy (p. 2711)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ef148976c34a2adcb6f4d8f2"><span>June 2022 Basic Q123</span> Acute pharmacologic therapy (IV somatostatin) for bleeding esophageal varices (p. 2714)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e5c1e9ea18e5138d"><span>Harrison Review</span> Classic cholestatic pruritus, xanthomas, and AMA-positive PBC presentation</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-65b8260e27dcf141"><span>Harrison Review</span> Initial serologic test (AMA) in an older woman with pruritus and cirrhosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d3b08473210171fa"><span>Harrison Review</span> Therapies appropriate in acute variceal hemorrhage (avoid propranolol acutely)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-411871a6359efdcf"><span>Harrison Review</span> Management of hepatorenal syndrome (stop diuretics, albumin, vasoconstrictors)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e3c4255bc7542991"><span>Harrison Review</span> Diagnosing SBP (&gt;250 PMNs/μL) in encephalopathic cirrhosis and choosing cefotaxime</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d20ec88d91d6d013"><span>Harrison Review</span> Secondary variceal bleeding prophylaxis (EVL + NSBB, not SC octreotide)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e7b5211dce1af29d"><span>Harrison Review</span> Precipitants of hepatic encephalopathy (excluding hyperkalemia)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-55bc8a0c6b480e04"><span>Harrison Review</span> Ascites therapy (2 g/d sodium restriction and diuretics, not routine fluid restriction)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-731265dee7488e9635b86fb3"><span>Practice</span> Weight-based IV albumin (day 1 and day 3) reducing AKI and mortality in SBP</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9060bbec0619867e96a863b5"><span>Practice</span> Lactulose titration without protein restriction or serial ammonia tracking in HE</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65f79a767ef3c04695da2829"><span>Practice</span> Per-liter IV 25% albumin replacement after ≥5 L large-volume paracentesis</a></p>
 
 <details class="study-self-check" data-check-key="h355:recall-1"><summary>How do PBC and PSC differ in antibody profile, definitive diagnostic test, IBD association, and response to UDCA?</summary>
 

@@ -78,11 +78,6 @@ Although **ACE inhibitors, postnasal drainage, GERD, and asthma** are classicall
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8fd0d527dc2e2c8a"><span>Harrison Review</span> Causes of impaired cough and airway clearance in an older adult with recurrent pneumonia (p. 272)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4820bad1d237d5d9"><span>Harrison Review</span> Cough reflex mechanics, flow-volume curve spikes, and Arnold's nerve innervation (p. 272)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fad5fac6b43fec34"><span>Harrison Review</span> Chronic dry cough with normal chest radiograph on lisinopril (p. 273)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4f2ab297b40ef688"><span>Harrison Review</span> High-yield history, medication, and physical exam clues in chronic cough (pp. 272–273)</a></p>
-
 <details class="study-self-check" data-check-key="h40:recall-1"><summary>How do expiratory flow spikes during cough compare with the normal maximal expiratory flow-volume curve, and why does dynamic airway narrowing help?</summary>
 
 Cough generates intrathoracic pressures up to <strong>300 mmHg</strong> behind adducted vocal cords; sudden glottic release produces expiratory flow spikes that <strong>exceed the normal maximal expiratory flow-volume envelope</strong>. Smooth-muscle contraction and dynamic compression narrow airway lumens to boost airflow velocity, because mucus-dislodging kinetic energy scales with <strong>velocity²</strong>. (Harrison 22e, p. 272)

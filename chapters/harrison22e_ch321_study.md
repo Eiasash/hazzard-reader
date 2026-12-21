@@ -173,15 +173,6 @@ AKI disrupts volume, electrolyte, acid-base, hematologic, immune, and cardiac ho
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65910adada8721d69854960e"><span>June 2023 Basic Q125</span> Urgent dialysis indications — furosemide-refractory pulmonary edema vs isolated azotemia (p. 2384)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-edb56cc276c9ff8b92f5efb3"><span>June 2023 Basic Q149</span> Combined prerenal and nephrotoxic AKI in bilateral renal artery stenosis (pp. 2374, 2377)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-385de4387a7124400a6ad214"><span>June 2022 Basic Q109</span> Supporting aminoglycoside nonoliguric ATN with granular casts vs prerenal/contrast clues (pp. 2377, 2381)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5f3d6b389a80d972"><span>Harrison Review</span> Characteristic electrolyte and acid-base abnormalities in AKI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2fdb6e6c12e5b34a"><span>Harrison Review</span> Microvascular and tubular pathophysiology of ischemic ATN</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-db381e3e6ff2b866"><span>Harrison Review</span> Highest-risk surgical procedures for postoperative AKI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-db49675f63d33eb4"><span>Harrison Review</span> Clinical course, risk factors, FeNa, and bland sediment in contrast-associated AKI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d344dd992a486fb2"><span>Harrison Review</span> Bilateral hydronephrosis from pelvic malignancy causing postrenal AKI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5b2c1bcb21389ee8"><span>Harrison Review</span> Lack of proven specific pharmacologic therapy in established ischemic/septic ATN</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a42ac982e83380e4b9345aeb"><span>Practice</span> Refractory hypokalemia from aminoglycoside-induced hypomagnesemia (pp. 354–355, 2377)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8dd7daeecd60ac34d5fbcede"><span>Practice</span> Falsely elevated FeNa and blunted urine osmolality from diuretics and CKD in prerenal AKI (pp. 2379–2381)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1d9d2757aa767e1e3c5e13dd"><span>Practice</span> Immediate withdrawal of PPI in insidious acute interstitial nephritis without fever or rash (pp. 2379–2381, 2384)</a></p>
 
 <details class="study-self-check" data-check-key="h321:recall-1"><summary>Why does an older woman's SCr rising from 0.4 to 0.8 mg/dL in 24 h already signify Stage 2 AKI?</summary>
 

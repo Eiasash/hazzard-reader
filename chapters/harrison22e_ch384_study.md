@@ -141,11 +141,6 @@ Both non-urate calcium crystals typically produce **noninflammatory synovial flu
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-39fad91c5b4510f05efdb072"><span>May 2024 Q81</span> Ascorbic acid (vitamin C) triggering calcium oxalate arthritis in dialysis patients (p. 2962)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4d0d80bd3f778a9252f39413"><span>June 2022 Q50</span> Tapered oral glucocorticoids for polyarticular acute gout in older adults (p. 2959)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3e675e33dfe397f0c65ed6b2"><span>June 2022 Basic Q126</span> Ultrasound double-contour sign of monosodium urate deposition (p. 2959)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-a5035d1fd6ee2cb9"><span>Harrison Review</span> Endocrine-metabolic conditions associated with CPPD disease</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c63e2a73d4b2a6fb"><span>Harrison Review</span> Allopurinol dosing, target serum urate, and HLA-B*5801 risk</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c63bebdcaaea00ac"><span>Harrison Review</span> Identifying strongly negatively birefringent needle-shaped MSU crystals</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2ce85cba95577182"><span>Harrison Review</span> Acute knee effusion with normal urate and chondrocalcinosis in an older woman</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-afbea367f04c17da"><span>Harrison Review</span> Second and third MCP arthropathy associated with hemochromatosis</a></p>
 
 <details class="study-self-check" data-check-key="h384:recall-1"><summary>How do polarized microscopy, typical joint sites, and imaging separate MSU, CPP, apatite, and CaOx arthropathies?</summary>
 

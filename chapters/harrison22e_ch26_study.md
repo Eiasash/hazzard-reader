@@ -84,11 +84,6 @@ Generalized **fatigability without objective weakness** may represent myalgic en
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-467063ea174c9667"><span>Harrison Review</span> Lower motor neuron weakness findings vs hyperreflexia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-a6f89051a3c03165"><span>Harrison Review</span> Psychogenic weakness features (paratonia, no atrophy/fasciculations)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b5758fd56eaa0dea"><span>Harrison Review</span> Myopathic proximal weakness with preserved reflexes</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ae18ef01bc251cac"><span>Harrison Review</span> Matching spastic tone and hyperactive reflexes to weakness origin</a></p>
-
 <details class="study-self-check" data-check-key="h26:recall-1"><summary>How do spasticity, rigidity, and paratonia differ on passive movement?</summary>
 
 <strong>Spasticity (UMN)</strong> is velocity-dependent with clasp-knife release affecting antigravity muscles; <strong>rigidity (extrapyramidal)</strong> is uniform lead-pipe/cogwheel throughout ROM in flexors and extensors equally; <strong>paratonia (frontal lobe disease)</strong> varies irregularly with relaxation across flexors and extensors throughout ROM. (Harrison 22e, p. 168)

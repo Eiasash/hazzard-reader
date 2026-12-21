@@ -98,7 +98,6 @@
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6106e05466de68c93c2de399"><span>September 2024 Basic Q115</span> Antiarrhythmic medication added to epinephrine in shock-refractory pulseless VT/VF arrest (pp. 2336–2337)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b0d463488e7bc02505400fdc"><span>June 2022 Basic Q128</span> Correct sequence of interventions in pulseless VT vs asystole, VF, and bradycardia (pp. 2336–2337)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8d363e966272961d68e299c"><span>Practice</span> Neuroprognostication timing and angiography decision after non-STEMI VF arrest with TTM (pp. 2336, 2338)</a></p>
 
 <details class="study-self-check" data-check-key="h317:recall-1"><summary>What is the exact sequence and drug dosing for shock-refractory pulseless VT or VF?</summary>
 

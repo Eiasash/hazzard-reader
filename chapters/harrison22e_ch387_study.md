@@ -91,13 +91,6 @@ In older adults, the single highest-yield bedside step is comparing **active ver
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf"><span>June 2026 Q21</span> Adhesive capsulitis with normal imaging after surgery (pp. 2974–2975)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-47185554ccf947d9"><span>Harrison Review</span> Etiologies of bursitis (non-causes)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4d1a9d5d485102ed"><span>Harrison Review</span> Adhesive capsulitis in diabetes after prior bursitis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b72c8d5c374baeec"><span>Harrison Review</span> Plantar fasciitis risk factors, heel spurs, and steroid rupture risk</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b91fc48f2eabf427"><span>Harrison Review</span> Iliotibial band syndrome and post-injection running restriction</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-3713bef624c02316"><span>Harrison Review</span> Lateral epicondylitis triggers and conservative therapy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c71d9c02fa0fe965"><span>Harrison Review</span> De Quervain's tenosynovitis and Finkelstein test</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d9dbd8f3fd188601890ea296"><span>Practice</span> Greater trochanteric pain syndrome vs hip osteoarthritis (p. 2973)</a></p>
 
 <details class="study-self-check" data-check-key="h387:recall-1"><summary>What distinguishes adhesive capsulitis from rotator cuff tear and calcific tendinitis on exam and imaging?</summary>
 

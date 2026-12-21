@@ -118,13 +118,6 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b2378c344ed1bd7ea7a2ff1e"><span>June 2025 Basic Q144</span> Initial resuscitation of acute GI hemorrhagic shock in an anticoagulated older adult with HFrEF (IV crystalloids) (pp. 2314–2315)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-db4e8050ad93439ad1ce865f"><span>June 2025 Basic Q137</span> Bedside diagnosis and treatment of hypovolemic shock (cold extremities, flat neck veins -> IV fluids) (pp. 2312–2314)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-50bd99fe129b98545fb2a618"><span>May 2024 Basic Q136</span> Characteristic hemodynamic profile of distributive shock from severe pancreatitis (high cardiac output) (p. 2311)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-68a46a87f4486dea"><span>Harrison Review</span> Obstructive shock mechanism in tension pneumothorax (compression of heart and great vessels)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-25e10309613e2853"><span>Harrison Review</span> Core neurohumoral and cellular pathophysiology of shock states</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f8d6a4d115b96516"><span>Harrison Review</span> Identifying compensated shock (preshock) with preserved BP and mild lactate/creatinine rise</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-629795221929e336"><span>Harrison Review</span> Most specific bedside physical findings for cardiogenic shock (bilateral rales and S₃ gallop)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e49f1d8da834bcb1"><span>Harrison Review</span> Primary cellular mechanism underlying severe lactic acidosis in shock (anaerobic metabolism)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-9ddbafc39dabb2c5"><span>Harrison Review</span> Pulmonary artery catheter profile in anaphylactic distributive shock (↓CVP/PCWP, ↑CO, ↓SVR)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-55cef9db8ee6fcfe7cec4e9f"><span>Practice</span> Recognizing occult post-hip-fracture hemorrhagic shock with β-blocker–blunted tachycardia (↓CVP/PCWP/CO, ↑SVR)</a></p>
 
 <details class="study-self-check" data-check-key="h314:recall-1"><summary>How do the four shock types differ across CVP, PCWP, CO, and SVR, and which single shock raises CO?</summary>
 

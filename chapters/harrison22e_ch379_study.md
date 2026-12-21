@@ -107,14 +107,6 @@ Sarcoidosis is a **multisystem inflammatory disease of unknown cause characteriz
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-81e4d8927f1ecf0631f09377"><span>June 2026 Basic Q128</span> Management of incidental asymptomatic perihilar lymphadenopathy (Stage I sarcoidosis) in a 65-year-old man (p. 2929)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-9fd0a83159cba5c2"><span>Harrison Review</span> Cutaneous telangiectasia morphology in limited systemic sclerosis (cross-referenced dermatology review)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-20b7db5e363aa5b6"><span>Harrison Review</span> Violaceous eyelid erythema and proximal muscle weakness in dermatomyositis (cross-referenced dermatology review)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-376593be0ca64265"><span>Harrison Review</span> Preferred steroid-sparing agent when unable to taper prednisone in pulmonary and hepatic sarcoidosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6c0adc2efbd05f74"><span>Harrison Review</span> Factors implicated vs NOT implicated in the immunopathogenesis of sarcoidosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b56898af8b09c861"><span>Harrison Review</span> Cardiovascular manifestation caused by granulomatous infiltration in cardiac sarcoidosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-60064c1c05880775"><span>Harrison Review</span> Radiographic distribution and pulmonary features of pulmonary sarcoidosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e31014b1ddf49014"><span>Harrison Review</span> Chronic violaceous facial plaques with bilateral hilar adenopathy (lupus pernio)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9866333ab457d2a4d94f022e"><span>Practice</span> Next step in classic Löfgren syndrome with mild ankle symptoms and normal baseline tests (pp. 2923, 2928–2929)</a></p>
 
 <details class="study-self-check" data-check-key="h379:recall-1"><summary>A 65-year-old man has incidental bilateral hilar lymphadenopathy on pre-op CXR diagnosed as Stage I sarcoidosis, with no symptoms. What baseline workup is required, and what is the treatment?</summary>
 

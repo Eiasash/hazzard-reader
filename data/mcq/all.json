@@ -368486,9 +368486,7 @@
     "sourceLine": "Harrison 22e review question · Harrison ch. 397, Thyroid Nodular Disease and Thyroid Cancer",
     "ref": "Harrison 22e, Ch. 397, pp. 3048–3049, Approach to the Patient with Thyroid Nodules and Figure 397-6",
     "explanation": "**A benign aspirate from a nodule with a highly suspicious ultrasound pattern warrants repeat ultrasound-guided aspiration because the first sample may have missed a malignancy.**\n\n**A. Ultrasound surveillance alone.** A benign specimen with a lower suspicion pattern would support surveillance, whereas this nodule remains highly suspicious.\n**B. Molecular testing of the sample.** Molecular profiling can clarify indeterminate cytology, but her sample was diagnostic and classified as benign.\n**C. Repeat image-guided aspiration.** Her nodule exceeds the 1 cm sampling threshold for the highest suspicion pattern. Discordance with the benign specimen justifies another sample.\n**D. Radionuclide thyroid imaging.** Suppression of thyroid-stimulating hormone would prompt functional imaging for an autonomous nodule, whereas her hormone result is normal.\n\nTrap: Ultrasound surveillance alone is appealing after benign cytology, but the highest suspicion imaging pattern raises the chance of a sampling error.\n\nReference · Harrison 22e, Ch. 397, pp. 3048–3049, Approach to the Patient with Thyroid Nodules and Figure 397-6.",
-    "images": [
-      "data/mcq/images/683bc379f53a23fa874f.jpg"
-    ],
+    "images": [],
     "topic": 23,
     "law": false,
     "chapter": "ima-harrison-22e-ch397",
@@ -368566,7 +368564,6 @@
       "changedAt": "2026-12-16T04:21:03+00:00"
     },
     "content_changed": true,
-    "stemImageCount": 0,
     "studyChapter": "98"
   },
   {
@@ -435847,9 +435844,7 @@
     "sourceLine": "Harrison 22e review question · Harrison ch. 459, Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
     "ref": "Harrison 22e, Ch. 459, pp. 3630–3631, Figure 459-2 and Other Immunotherapies",
     "explanation": "**Mycophenolate is a long-term steroid-sparing option for generalized myasthenia. Concurrent allopurinol makes azathioprine hazardous.**\n\n**A. Start mycophenolate.** Mycophenolate offers steroid sparing while avoiding the marrow toxicity of combining azathioprine with her essential allopurinol. It also avoids the risk of aggravating resistant hypertension with cyclosporine.\n**B. Start azathioprine.** This can reduce prednisone requirements. Allopurinol interferes with its breakdown and can precipitate severe marrow suppression.\n**C. Start cyclosporine.** A calcineurin inhibitor could suit someone with controlled pressure, but this drug can worsen her resistant hypertension.\n**D. Start rituximab.** Antibodies against muscle-specific kinase would strongly favor this drug, whereas her antibodies target the acetylcholine receptor.\n**E. Start cyclophosphamide.** This is reserved for refractory disease, whereas she has yet to try a conventional steroid-sparing agent.\n\nTrap: Azathioprine is an established way to spare prednisone, but ongoing allopurinol makes the usual regimen unsafe.\n\nReference · Harrison 22e, Ch. 459, pp. 3630–3631, Figure 459-2 and Other Immunotherapies.",
-    "images": [
-      "data/mcq/images/2fdc46a9125743384b79.jpg"
-    ],
+    "images": [],
     "topic": 56,
     "law": false,
     "chapter": "ima-harrison-22e-ch459",
@@ -435929,7 +435924,6 @@
         }
       ]
     ],
-    "stemImageCount": 0,
     "studyChapter": "63",
     "content_changed": true,
     "sourceChecked": {
@@ -436519,9 +436513,7 @@
     "sourceLine": "Harrison 22e review question · Harrison ch. 437, Introduction to Cerebrovascular Diseases",
     "ref": "Harrison 22e, Chs. 437 and 438, pp. 3429, 3437, 3440–3443, Table 438-1. Alamowitch et al., European Stroke Journal 2023, expedited recommendation on tenecteplase for large vessel occlusion",
     "explanation": "**A disabling large-vessel stroke within 4.5 hours warrants intravenous thrombolysis in an eligible patient proceeding to thrombectomy. Tenecteplase can be given as a single bolus.**\n\n**A. Give intravenous tenecteplase.** The dose is 0.25 mg/kg up to 25 mg. At 95 minutes his pressure is within the limit for thrombolysis.\n**B. Lower arterial pressure first.** Persistent pressure above 185/110 mm Hg would require correction before thrombolysis, whereas both readings are below that threshold.\n**C. Start dual antiplatelet therapy.** This could suit a minor nondisabling ischemic stroke, whereas his aphasia and hemiplegia are disabling.\n**D. Begin intravenous heparin.** Anticoagulation would fit cerebral venous thrombosis, but angiography identifies a proximal arterial occlusion.\n**E. Obtain perfusion imaging first.** Tissue selection can guide late thrombectomy decisions at 6 to 24 hours, but this patient presents early with an established target.\n\nTrap: Lowering arterial pressure first can look attractive at 182/106 mm Hg, but neither component exceeds the pretreatment limit.\n\nReference · Harrison 22e, Chs. 437 and 438, pp. 3429, 3437, 3440–3443, Table 438-1. Alamowitch et al., European Stroke Journal 2023, expedited recommendation on tenecteplase for large vessel occlusion.",
-    "images": [
-      "data/mcq/images/8e7711dd2bfa450b5f30.jpg"
-    ],
+    "images": [],
     "topic": 20,
     "law": false,
     "chapter": "ima-harrison-22e-ch437",
@@ -436611,7 +436603,6 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-16T04:13:13+00:00"
     },
-    "stemImageCount": 0,
     "studyChapter": "62"
   },
   {

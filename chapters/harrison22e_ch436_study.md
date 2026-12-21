@@ -160,13 +160,6 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-65f5eec19ad7458727bceca1"><span>June 2025 Q100</span> Medications that lower seizure threshold vs. pregabalin in an older adult with epilepsy (p. 3414)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e093e5a4b6fbeef11a52e246"><span>May 2024 Q18</span> Causes of seizures in older adults: hemorrhagic stroke, Alzheimer's disease, and electrolytes (pp. 3413–3414)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7e29198920ca95a14795d359"><span>June 2023 Q28</span> Clinical features distinguishing generalized tonic-clonic seizure from syncope (pp. 3418–3419)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-eab2fd68ca6eb643"><span>Harrison Review</span> Focal vs. generalized seizure classification and structural brain abnormalities</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d556468ae82b1270"><span>Harrison Review</span> Age-stratified causes of a first tonic-clonic seizure in adults &gt;35 years</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-583d7cddce9875ce"><span>Harrison Review</span> Predictors of recurrence when considering antiseizure drug discontinuation</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d7b51e16a01dce9d"><span>Harrison Review</span> Stepwise management of generalized convulsive status epilepticus after IV lorazepam</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-66adb06e71cc72f3"><span>Harrison Review</span> Clinical and EEG hallmarks of typical absence seizures</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e11b69704f5be91c"><span>Harrison Review</span> Cerebrovascular disease as the leading etiology of new-onset seizures in older adults</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-11e4b9245efb818043821053"><span>Practice</span> Initiating antiseizure therapy after a first unprovoked seizure with a prior ischemic stroke</a></p>
 
 <details class="study-self-check" data-check-key="h436:recall-1"><summary>Which four bedside features best favor a generalized tonic-clonic seizure over convulsive syncope?</summary>
 

@@ -145,16 +145,6 @@ Water makes up **~50% of body weight in women** and **60% in men** (**55–75% I
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-58a04b283657962e9f907d32"><span>May 2024 Basic Q126</span> Low urine sodium in euvolemic hyponatremia from poor dietary solute intake in a cachectic 90-year-old (pp. 349–350)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ff19c1f7f610de55dfb31dfc"><span>June 2023 Basic Q101</span> Upward correction of plasma sodium for hyperglycemia in hyperosmolar coma (p. 350)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2f1d2b2cbe993080e401288d"><span>June 2023 Basic Q147</span> Hypernatremia with high UOsm (700 mOsm/kg) on lithium: dehydration rather than NDI (pp. 352–353)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2ce93d9c2f2325d0"><span>Harrison Review</span> Anatomic lesion of osmotic demyelination syndrome (pons) after rapid Na+ correction</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-9fdf65491b061ab1"><span>Harrison Review</span> Physiologic renal and hypothalamic responses at plasma osmolality 285 mOsm/kg</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2fdc7662ad19995b"><span>Harrison Review</span> Paradoxically elevated urine Na+ (&gt;20 mM) in hypovolemic vomiting with metabolic alkalosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-3b0f5d3942a0412c"><span>Harrison Review</span> Calculating free-water deficit and D5W infusion rate over 72 h in lithium-induced NDI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-add4edf74d818a87"><span>Harrison Review</span> Pseudohyponatremia caused by severe hypertriglyceridemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-a4e3ea567bf8e720"><span>Harrison Review</span> Relowering plasma sodium after inadvertent overcorrection causing ODS</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2dd7f60e639715c2"><span>Harrison Review</span> Hyponatremia occurring with suppressed circulating AVP (psychogenic polydipsia)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-3b0ae00be4dc021b"><span>Harrison Review</span> Sites of AVP V2 receptor action, plasma half-life, and nonosmotic stimuli</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-9786a7f47ee97619"><span>Harrison Review</span> Hypokalemic non–anion gap metabolic acidosis with positive urine anion gap (type I RTA)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-917cb670b6d0ac659bd96143"><span>Practice</span> Rescuing overcorrected chronic thiazide/hypovolemic hyponatremia with desmopressin and D5W (pp. 350–351)</a></p>
 
 <details class="study-self-check" data-check-key="h56:recall-1"><summary>How do urine sodium and urine osmolality separate extrarenal hypovolemia, SIAD, primary polydipsia, and low solute intake in hyponatremia?</summary>
 
