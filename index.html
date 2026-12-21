@@ -263,7 +263,7 @@ function startReaderRequests(){
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v956" integrity="sha256-x4D72I4CkKNLsUIqQG3tlg62xPFE/jibze5xk4nrNh4= sha256-wTBMhbCSxM7cEvk7r9mJ0nlr0GKbzvj7tYF6MLJ9rXg="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v957" integrity="sha256-x4D72I4CkKNLsUIqQG3tlg62xPFE/jibze5xk4nrNh4= sha256-wTBMhbCSxM7cEvk7r9mJ0nlr0GKbzvj7tYF6MLJ9rXg="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -330,7 +330,7 @@ const readerBookNames=['reader-chapter',...readerAnswerNames,'study-page'];
 const readerQuestionBody=['question-explanation',...readerAnswerNames,'flashcard-reading'];
 const readerQuestionNames=params=>[
   'question-data','answer-highlight-view','search-terms','question-search','set-complete','changed-questions',
-  ...(readerFullPaper(params)?['exam-simulation']:['practice-directory','mistake-cards',
+  ...(readerFullPaper(params)?['exam-simulation','exam-evidence']:['practice-directory','mistake-cards',
     ...(readerChapterList(params)?[]:readerQuestionBody),'mcq-view'])
 ];
 // Read the saved route once for every class of preload. The application
@@ -606,7 +606,6 @@ body{padding-block-end:var(--tabs-height)}
 #chapterHeaderTitle{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 var(--type-label)/1.3 var(--ui);color:var(--ink);}
 .chapter-switch{display:flex;border-radius:8px;background:var(--soft)}
 #chapterHeader .chapter-switch button{white-space:nowrap;overflow-wrap:normal;border-radius:7px;font-weight:400}
-#chapterHeader .chapter-switch button[aria-current]{color:var(--accent);background:var(--accent-soft);font-weight:600;}
 /* Physical right edge deliberately remains right in Hebrew. */
 [data-has-flashcard]::after{content:"▣";font:var(--type-small)/1 var(--ui);vertical-align:super;margin-inline-start:.12em}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
@@ -693,7 +692,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 :root[data-theme="dark"]{--exam:#ffd27b;--exam-soft:#3e2f16}
 #chapterHeaderTitle{min-width:0;text-align:center;padding:0 2px}
 #appTabs button[aria-current]{box-shadow:inset 0 -3px var(--accent);font-weight:600}
-#chapterHeader .chapter-switch button[aria-current]{box-shadow:inset 0 0 0 1px var(--accent)}
 :root[data-theme="dark"] #appTabs{background:var(--surface);border-top-color:var(--control)}
 :root[data-theme="dark"] #chapterHeader{border-bottom-color:var(--control);box-shadow:0 2px 6px #0006}
 :root[data-theme="dark"] :is(.reading-copy img,.reading-copy figure:not(.study-diagram) svg,.mcq-image img,.mcq-mixed img){filter:brightness(.85)}
@@ -909,7 +907,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v956</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v957</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 

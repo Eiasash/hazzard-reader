@@ -1,7 +1,7 @@
 /* A sitting is a frozen, ordered attempt. Normal answers change only on submit. */
 window.HazzardSimulation = (() => {
   const {KEY,valid,read,merge,storedSitting,basicIds,scoreAccepted,appealNote,sittingSize,sittingOK,scored,basicSittings,appealIds}=HazzardExamAttempts;
-  const label=s=>s.replace(/-(Subspec|Basic)$/,'').replace('-', ' ')+' · '+(basicIds(s)?'Basic track':'Subspecialty');
+  const label=s=>HazzardEvidence.sittingLabel(s)+(basicIds(s)?'':' · Subspecialty');
   const esc=HazzardMCQ.escape;
   const elapsed=ms=>{const n=Math.ceil(ms/1000);return Math.floor(n/3600)+':'+String(Math.floor(n/60)%60).padStart(2,'0')+':'+String(n%60).padStart(2,'0');};
   const date=at=>new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).format(at).replaceAll('/','.');
@@ -615,7 +615,7 @@ window.HazzardSimulation = (() => {
          confirmAttempt=exitAttempt=null;render();return;
       }
       if(confirmAttempt||exitAttempt||gridOpen||!host.querySelector('.mcq-options'))return;
-      const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
+      const choiceIdx=HazzardMCQ.choiceKey(e.key);
       const arrow=!e.target.closest?.('.mcq-lab-scroll,.table-scroll');
       const action=e.key.toLowerCase()==='f'?'flag':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest?.('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-choice]')[choiceIdx]:action?host.querySelector('[data-sim="'+action+'"]'):null;

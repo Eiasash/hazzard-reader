@@ -679,7 +679,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         return;
       }
       if(host.hidden||!host.getClientRects().length||paperConfirm||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
-      const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
+      const choiceIdx=HazzardMCQ.choiceKey(e.key);
       const arrow=!e.target.closest('.mcq-lab-scroll,.table-scroll');
       const action=e.key.toLowerCase()==='u'?'review-later':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-option]')[choiceIdx]:action==='review-later'?host.querySelector('[data-review-later]'):action?host.querySelector('[data-mcq="'+action+'"]'):null;

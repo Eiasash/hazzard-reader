@@ -323,7 +323,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 ## Test yourself
 
-- Who may certify the need for a guardian when an inpatient needs a dialysis catheter? [December 2021 Q3 · Israeli law and guidance](?chapter=26#ch26-certificate).
+- Who may certify the need for a guardian when an inpatient needs a dialysis catheter? [December 2021 Q3 · chapter head](?chapter=26#p361) · [Related circular](?chapter=26#ch26-certificate).
 - Where must a physician report a truck driver whose judgment is impaired and who continues to drive? [June 2023 Q91 · Israeli law and guidance](?chapter=26#ch26-unsafe-driver).
 - Who may witness a health-only power of attorney, and who may prepare a financial one? [June 2025 Q91 · Israeli law and guidance](?chapter=26#ch26-medical-poa).
 - Who consents to urgent subdural drainage when the patient has appointed his wife? [June 2026 Q46 · Israeli law and guidance](?chapter=26#ch26-urgent-poa).

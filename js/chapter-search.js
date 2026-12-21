@@ -177,7 +177,7 @@ const clinicalAliases = new Map([
   ['דלקת ריאות','105','pneumonia'],['שחפת|tb','105','tuberculosis'],['uti|דלקת בדרכי השתן|זיהום בדרכי השתן|דלקת שתן|זיהום בשתן','106','urinary tract infection'],
   ['shingles|הרפס זוסטר|שלבקת חוגרת','107','herpes zoster'],['שפעת','108','influenza'],['קורונה','108','covid'],['הערכה גריאטרית|cga','8','geriatric assessment'],
   ['כשירות','10','capacity'],['בדיקות סקר','11','screening'],['חיסונים|חיסון','11','vaccin'],['מיון','15','emergency department'],
-  ['בית אבות|בתי אבות|מוסד סיעודי','16','nursing home'],['polypharmacy|ריבוי תרופות|פוליפרמציה','22','polypharmacy'],['אלכוהול','23','alcohol'],
+  ['בית אבות|בתי אבות|מוסד סיעודי','16','nursing home'],['polypharmacy|ריבוי תרופות|פוליפרמציה','22','polypharmacy'],['אלכוהול|alcohol','23','alcohol'],
   ['לפני ניתוח|טרום ניתוח','27','preoperative'],['הרדמה','28','anesthesia'],['תזונה','30','nutrition'],['תת תזונה','30','malnutrition'],['השמנה','30','obesity'],
   ['peg|גסטרוסטומיה','30','gastrostomy'],['בליעה|הפרעות בליעה|הפרעת בליעה|דיספגיה','31','dysphagia'],['בריאות הפה','32','oral health'],['ראייה|לקות ראייה','33','low vision'],
   ['קטרקט','33','cataract'],['שמיעה|ירידה בשמיעה|לקות שמיעה|ליקוי שמיעה','34','hearing'],['bph|ערמונית מוגדלת|הגדלת ערמונית','38','benign prostatic'],
@@ -424,11 +424,11 @@ function showLibrarySearch(active){
      if(entry)add({...place(entry),text,titleMatch:true,hit:{at:0,length:text.length,exact:true},heading:true,source:'Book',href:'?chapter='+chapter+'#p'+number});
    }
    // A medicine by its name or an Israeli brand, matched by the Medicines index, unless a chapter title answers the word.
-   if(!chapterOnly&&!printed&&!scopes.length&&!rows.length){
-     const medicine=await scripts(['drug-index']).then(()=>HazzardDrugs.named(query)).catch(()=>null);
-     if(ticket!==searchTicket)return;
-     if(medicine)add({chapter:'drugs',label:'Medicines',text:medicine.label,titleMatch:true,hit:{at:0,length:medicine.label.length,exact:true},heading:true,source:'Medicine',href:'?chapter=drugs&drug='+encodeURIComponent(medicine.id)});
-   }
+   const addMedicine=async slip=>{
+     const medicine=await scripts(['drug-index']).then(()=>HazzardDrugs.named(query,slip)).catch(()=>null);
+     if(medicine&&ticket===searchTicket)add({chapter:'drugs',label:'Medicines',text:medicine.label,titleMatch:true,hit:{at:0,length:medicine.label.length,exact:true},heading:true,source:'Medicine',href:'?chapter=drugs&drug='+encodeURIComponent(medicine.id)});
+   };
+   if(!chapterOnly&&!printed&&!scopes.length&&!rows.length){await addMedicine(false);if(ticket!==searchTicket)return;}
    if(!chapterOnly)showFirstMatches();
    if(!chapterOnly){
      // Let a title or clinical alias open immediately, even on a slow connection.
@@ -540,7 +540,7 @@ function showLibrarySearch(active){
        await harrison();
      }
      if(ticket!==searchTicket)return;
-     if(!rows.some(row=>!row.hit.partial))await search(true);
+     if(!rows.some(row=>!row.hit.partial)){if(!scopes.length)await addMedicine(true);await search(true);}
    }
   if(ticket!==searchTicket)return;
    rows.sort(compare);

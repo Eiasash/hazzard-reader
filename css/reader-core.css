@@ -225,7 +225,6 @@ body.nav-page-open #chapterHeader .nav-page-title {min-inline-size:0}
 
 /* Quick revision | Full summary: one two-part switch on both views; chapter tabs easier to read (v442). */
 body #chapterHeader.study-header .chapter-switch button{color:var(--muted);font:600 var(--type-control)/1.15 var(--ui)}
-body #chapterHeader.study-header .chapter-switch button[aria-current]{color:var(--accent);font-weight:600;background:var(--accent-soft);box-shadow:inset 0 -3px var(--accent)}
 
 /* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
 #copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
@@ -316,7 +315,6 @@ body.reader-section-mode #chapterHeaderTitle::before{
 }
 #chapterHeader.study-header .chapter-switch:not([hidden]) {grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:0;border-top:1px solid var(--rule);background:transparent;padding:1px 0;gap:4px;border-radius:0}
 #chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:8px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:600 var(--type-label)/1.1 var(--ui)}
-#chapterHeader.study-header .chapter-switch button[aria-current] {background:var(--accent-soft);box-shadow:inset 0 -2px var(--accent);color:var(--accent)}
 @media(min-width:600px){
   body:not(.nav-page-open):not(.flashcards-open) {
     --header-fallback-height:48px;
@@ -949,10 +947,6 @@ body #chapterHeader.study-header .chapter-switch{
   color:var(--muted)!important;background:transparent!important;border:0!important;border-radius:0!important;
   box-shadow:none!important;font:400 var(--type-control)/1.35 var(--ui);text-decoration:none!important
 }
-:root[data-text-size] body #chapterHeader.study-header .chapter-switch button[aria-current]{
-  color:var(--ink)!important;font-weight:600;text-decoration-line:underline!important;
-  text-decoration-color:var(--accent)!important;text-decoration-thickness:1.5px!important;text-underline-offset:.38em
-}
 :is(#copy,#cramBody,#revisionCards) .reading-plain {font-weight:400}
 :is(#copy,#cramBody,#revisionCards) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
 #copy .reading-section-footer:not(:has(>.reading-sources:not([hidden]))) {margin-block:0}
@@ -1058,6 +1052,11 @@ body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.
    & > .revision-exams {grid-area:1/2;align-self:center;margin:0}
    & > .revision-exams+h1 {grid-area:1/1}
  }
+ #copy[data-summary-mode=quick][data-exams-by-title=rtl] {
+   grid-template-columns:auto minmax(0,1fr);
+   & > .revision-exams {grid-area:1/1}
+   & > .revision-exams+h1 {grid-area:1/2}
+ }
  #copy .bidi-comparison,
 
 #copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}
@@ -1088,6 +1087,8 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --radius:12px; --row-min:48px; --tap-min:44px; --gutter:clamp(16px,4vw,24px);
   --mcq-right:#235b35; --mcq-right-bg:#e3f0df; --mcq-wrong:#9b352e; --mcq-wrong-bg:#fae5e0;
 }
+/* Paper is always light. */
+@media screen{
 :root[data-theme=dark]{
   --primary-blue:#256ba5;
   color-scheme:dark;
@@ -1097,7 +1098,8 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --exam-chip:#514321; --exam-chip-ink:#fff0c1; --secondary-weight:600;
   --mcq-right:#b7e8bd; --mcq-right-bg:#223c2b; --mcq-wrong:#ffb9b0; --mcq-wrong-bg:#492b2e;
 }
-@media(prefers-color-scheme:dark){
+}
+@media screen and (prefers-color-scheme:dark){
   :root:not([data-theme]){
   color-scheme:dark;
   --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
@@ -2089,6 +2091,16 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
+
+/* Printing: the whole open column, without the bars and buttons that hold it to one screen. */
+@media print {
+  #readerViewport,#readerViewport :is(#readerScroll,#mcqViewport,#statsViewport) {
+    position:static!important;display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;padding-block:0!important
+  }
+  #readerViewport #readerScroll[inert],#mcqViewport[hidden],#statsViewport[hidden],
+  :is(#chapterHeader,#bottomSlot,#appTabs,#fastScroll,#readerActions,#readerSectionOutline,.mcq-actions,.mcq-cross,.table-actions,.question-counter) {display:none!important}
+  html,body {height:auto!important;overflow:visible!important;background:none!important}
+}
 /* css/content-blocks.css */
 /* Reading content shared by chapters, explanations, references and the guide. */
 :root {

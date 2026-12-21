@@ -723,7 +723,7 @@ window.HazzardStudyPage = (() => {
         if(ch==='\n'||ch===';')return i+1;
         if(ch==='.'&&/\s/.test(text[i+1])){
           const prev=(text.slice(Math.max(0,i-6),i).match(/([A-Za-z]+)$/)?.[1]||'').toLowerCase();
-          if(['p','pp','ch','fig','ed','al','vs','e','g'].includes(prev))continue;
+          if(['p','pp','ch','chap','fig','ed','al','vs','e','g'].includes(prev))continue;
           return i+2;
         }
       }

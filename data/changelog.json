@@ -2,14 +2,29 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v957",
+      "date": "2026-12-22",
+      "changes": [
+        "Search in Chapters: type a chapter's Hebrew name or a common abbreviation (עצירות, שבץ, afib, AKI) and it comes first. A printed page number opens that page, and a medicine's Israeli brand name opens the medicine.",
+        "Harrison summaries: the lists under Test yourself now lead only to questions you can answer.",
+        "Stroke, thyroid nodules and myasthenia gravis: three outdated diagrams that contradicted the answer above them were taken out.",
+        "Chronic Kidney Disease (Harrison) and Pain Management: corrected limits for metformin and for daily acetaminophen.",
+        "Eight practice cases have harder, fairer wrong answers, among them falls, overactive bladder, carotid sinus massage and mineral oil. If you had answered one, it can come up once more.",
+        "Lung Cancer, Palliative Care and Back Pain: a table cited from Harrison no longer opens a different table in Hazzard.",
+        "On a computer, the keys A to E choose an answer."
+      ]
+    },
+    {
       "version": "v956",
       "date": "2026-12-22",
       "changes": [
         "The Aging Cardiovascular System and Rehabilitation: two past exam explanations now say plainly where the official answer and the book page differ, on heart muscle mass with age and on weight bearing after hip replacement.",
         "Gastrointestinal Bleeding: corrected which findings raise the bleeding score enough for admission.",
-        "Osteoporosis: a fracture on treatment, with a more careful line on combining drugs.",
-        "Heart Failure and Dementia: clearer wording of answer choices in two practice cases.",
-        "Home and Chapters no longer open slightly lower on some visits."
+        "Osteoporosis: a more careful line on combining two bone drugs after a fracture on treatment.",
+        "Heart Failure and Dementia: clearer answer choices in two practice cases.",
+        "Full past papers: each paper has the same name as in the question lists, for example June 2026 · Subspecialty.",
+        "If the phone is full and an answer cannot be saved, the message is now always in view, also on a long question.",
+        "Small tidying: one line under the open chapter tab, no repeated button in Flashcards, and Home and Chapters no longer open slightly lower on some visits."
       ]
     },
     {
@@ -91,7 +106,7 @@
       "date": "2026-12-21",
       "changes": [
         "Practice 9 new cases in Infections, including antibiotic selection, prolonged fever and urine cultures in catheterized patients.",
-        "Answer 8 new Cancer questions on staging, treatment of brain metastases and when a liver nodule needs a biopsy.",
+        "Answer 8 new Cancer questions on staging, treatment of brain metastases and the next step for a liver nodule.",
         "Work through 6 new cases in Electrolytes and acid-base on mixed disorders, potassium binders and calcium replacement.",
         "Study 3 new questions in Rheumatoid/Autoimmune Disease on starting treatment, neutropenia and salivary gland swelling.",
         "Practice 5 new cases in Acute kidney injury on finding the cause, prescribing protein and planning follow-up after discharge."
@@ -158,32 +173,32 @@
       "version": "v941",
       "date": "2026-12-20",
       "changes": [
-        "Cancer: new questions on pembrolizumab for mismatch-repair-deficient tumors, radiation for one painful bone metastasis, early palliative care in metastatic breast cancer, second-line immunotherapy in lung cancer and protective isolation during prolonged neutropenia",
-        "Rheumatology: new questions on prednisone for arthritis caused by cancer immunotherapy, rituximab for lung disease in Sjögren syndrome and choosing induction for granulomatosis with polyangiitis when the kidneys are weak"
+        "Cancer: new questions on treating mismatch-repair-deficient tumors, one painful bone metastasis, support in metastatic breast cancer, second-line treatment in lung cancer and room choice during prolonged neutropenia",
+        "Rheumatology: new questions on arthritis caused by cancer immunotherapy, lung disease in Sjögren syndrome and choosing induction for granulomatosis with polyangiitis when the kidneys are weak"
       ]
     },
     {
       "version": "v940",
       "date": "2026-12-20",
       "changes": [
-        "Infection: new questions on stopping prednisone before PET in unexplained fever, echocardiography after streptococcal vertebral osteomyelitis, brain imaging for a new stroke during sepsis and testing crusted zoster lesions",
-        "Rheumatology and cancer: new questions on knee replacement when rheumatoid arthritis is quiet but the joint is destroyed, and choosing chemotherapy for metastatic pancreatic cancer with chronic diarrhea"
+        "Infection: new questions on preparing for PET in unexplained fever, the next test in streptococcal vertebral osteomyelitis, new weakness during sepsis and confirming zoster late in the rash",
+        "Rheumatology and cancer: new questions on knee pain when rheumatoid arthritis is quiet, and choosing chemotherapy for metastatic pancreatic cancer with chronic diarrhea"
       ]
     },
     {
       "version": "v939",
       "date": "2026-12-20",
       "changes": [
-        "Infection: new questions on Whipple disease testing in unexplained fever, finishing vertebral osteomyelitis treatment by mouth, slow-settling pneumonia with heart failure, hospital-acquired pneumonia, short treatment of tricuspid endocarditis, Q fever on a prosthetic valve and brain biopsy in encephalitis",
-        "Electrolytes and kidneys: new questions on free water by tube, low potassium behind kidney water loss and renal tubular acidosis, alkalosis that only potassium corrects, low phosphate during refeeding, peritonitis behind kidney injury in cirrhosis and furosemide for fluid overload",
-        "Cancer and muscle: new questions on mastectomy after chest radiation, repeat lung biopsy, adrenal insufficiency on megestrol, IgG4-related disease and osteomalacia myopathy"
+        "Infection: new questions on unexplained fever with joint pain, completing vertebral osteomyelitis treatment, pneumonia that settles slowly, hospital-acquired pneumonia, how long to treat tricuspid endocarditis, Q fever on a prosthetic valve and encephalitis without a diagnosis",
+        "Electrolytes and kidneys: new questions on correcting a high sodium, low potassium behind kidney water loss and renal tubular acidosis, alkalosis that does not respond to saline, low phosphate during refeeding, peritonitis behind kidney injury in cirrhosis and furosemide for fluid overload",
+        "Cancer and muscle: new questions on breast cancer after chest radiation, repeat lung biopsy, adrenal insufficiency on megestrol, IgG4-related disease and osteomalacia myopathy"
       ]
     },
     {
       "version": "v938",
       "date": "2026-12-20",
       "changes": [
-        "Infection, cancer and kidneys: new questions on intravenous antibiotics at home, dental prophylaxis after endocarditis, calcitonin in severe hypercalcemia, bevacizumab for brain edema on immunotherapy, desmopressin for uremic bleeding, ablation for liver cancer in frailty and enzyme capsules in pancreatic cancer",
+        "Infection, cancer and kidneys: new questions on where to give intravenous antibiotics, dental prophylaxis after endocarditis, treating severe hypercalcemia, brain edema on immunotherapy, uremic bleeding, liver cancer in frailty and weight loss in pancreatic cancer",
         "Diabetes, falls, heart failure, rehabilitation and Parkinson disease: practice questions now give every deciding fact, on a fibrate raising repaglinide, symptoms of low glucose at normal readings, a defibrillator after infarction, cutting the weakest drug after falls, mood before deep brain stimulation and toilet transfers before discharge",
         "Clearer explanations in lung, joint, seizure and kidney questions"
       ]
@@ -240,8 +255,8 @@
       "version": "v933",
       "date": "2026-12-20",
       "changes": [
-        "Paget disease, heart failure and blood pressure: new questions on correcting low vitamin D before re-treating Paget disease, lowering a beta-blocker that slowed the heart, and checking standing blood pressure after falls on getting up",
-        "Fecal incontinence: a new question on when biofeedback helps after anal surgery",
+        "Paget disease, heart failure and blood pressure: new questions on preparing for another treatment of Paget disease, a slow heart rate on heart medicines, and the first check after falls on getting up",
+        "Fecal incontinence: a new question on bowel control after anal surgery",
         "Israeli law at the end of life: 12 questions on the Dying Patient Law, advance directives, guardians, temporary decision makers, driving with glaucoma and elder neglect now give every deciding fact in the case",
         "Three law questions that tested a timetable, national statistics or a disputable reporting rule were taken out",
         "Summaries made faithful to the book: Biology of Aging and Longevity, Substance Use and Disorders, Surgical Quality and Outcomes, Systems Physiology of Aging and Palliative Care"
@@ -253,7 +268,7 @@
       "changes": [
         "86 practice questions now read the way the board writes them: eGFR instead of 'filtration rate', named tests such as ambulatory blood pressure monitoring and head-up tilt testing, and named treatments instead of lay descriptions; explanations corrected where they did not teach",
         "Myeloma, ulcerative colitis and pneumonia: new questions on choosing myeloma treatment with neuropathy, bone protection when the kidneys are weak, rectal mesalamine, hospital care when medicines are not taken, and a sudden setback that is a pulmonary embolism",
-        "Heart failure and heart rhythm: new questions on chronic thromboembolic disease, simplifying a five-times-a-day regimen, dizziness not caused by slow heart rate, checking a pacemaker after a fall, and anticoagulation in mitral stenosis",
+        "Heart failure and heart rhythm: new questions on chronic thromboembolic disease, a regimen of five doses a day, dizziness not caused by slow heart rate, checking a pacemaker after a fall, and stroke prevention in mitral stenosis",
         "Paget disease and thyroid: new questions on treating Paget disease before knee replacement and a rapidly growing thyroid mass",
         "Summaries made faithful to the book: Principles of Geriatric Assessment, Mental Status and Neurologic Examination, Long-Term and Post-Acute Care, Medication Prescribing and De-Prescribing, Low Vision, Sexuality in the Aging Woman, Multiple Chronic Conditions, Syncope and Dizziness, Ethical Issues and Peripheral Vascular Disease"
       ]

@@ -320,7 +320,6 @@ window.HazzardFlashcards = (() => {
       const steps=daily?[]:[
         unseen.length?choose('Learn '+unseen.length+(unseen.length===1?' new card':' new cards'),'new',unseen):null,
         again.length?choose('Repeat cards marked Again ('+again.length+')',session.order,again):null,
-        noneDue&&inScope.length?choose('All cards','all'):null,
         origin()||(/^(?:\d+|law)$/.test(base)?back('the chapter','?chapter='+base+'s'):practice()),
         session.ids.length?choose('Repeat this deck',session.order,session.ids):null];
       const dueLabel=nextDue===HazzardReview.plus(today,1)?'tomorrow':nextDue.slice(8,10)+'.'+nextDue.slice(5,7)+'.'+nextDue.slice(0,4);

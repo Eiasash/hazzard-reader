@@ -295,7 +295,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-options{display:grid;gap:0;min-inline-size:0}
 #mcqViewport .mcq-option-row{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:stretch;min-inline-size:0;border-block-end:1px solid var(--rule);background:none}
 #mcqViewport .mcq-option-row:has(>.mcq-cross[hidden]){grid-template-columns:minmax(0,1fr)}
-#mcqViewport .mcq-options .mcq-option{overflow-wrap:break-word;display:grid;grid-template-columns:2em minmax(0,1fr);align-items:start;column-gap:.65em;inline-size:100%;min-inline-size:0;min-block-size:48px;margin:0;padding:.7em .5em;border:0;border-radius:0;background:none;box-shadow:none;color:var(--ink);direction:inherit;text-align:start;font:400 var(--type-body)/1.55 var(--reading);cursor:pointer}
+#mcqViewport .mcq-options .mcq-option{display:grid;grid-template-columns:2em minmax(0,1fr);align-items:start;column-gap:.65em;inline-size:100%;min-inline-size:0;min-block-size:48px;margin:0;padding:.7em .5em;border:0;border-radius:0;background:none;box-shadow:none;color:var(--ink);direction:inherit;text-align:start;font:400 var(--type-body)/1.55 var(--reading);cursor:pointer}
 #mcqViewport .mcq-options .mcq-option:has(>.mcq-answer-mark){grid-template-columns:2em 1.1em minmax(0,1fr);column-gap:.45em}
 #mcqViewport .mcq-options .mcq-option:disabled{opacity:1;cursor:default}
 @media (hover:hover) and (pointer:fine){#mcqViewport .mcq-options .mcq-option:disabled{pointer-events:none}}
@@ -305,7 +305,8 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-option.wrong .mcq-answer-mark{color:var(--mcq-wrong)}
 #mcqViewport .mcq-option .mcq-mixed{min-inline-size:0;color:var(--ink)}
 .mcq-option p{margin:0}
-.mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:normal;word-break:normal;hyphens:none}
+/* A word breaks only when it is longer than the whole line, such as two drug names joined by a slash. */
+.mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:break-word;word-break:normal;hyphens:none}
 .mcq-option .mcq-short-bracket{overflow-wrap:normal}
 .mcq-option .mcq-mixed[lang=en]{text-align:left}
 .mcq-option .mcq-mixed[lang=he],.mcq-options[dir=rtl] .mcq-option .mcq-mixed{text-align:right}
