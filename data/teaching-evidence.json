@@ -261966,12 +261966,6 @@
       "sha256": "f3e581ce9d6816d05e37da5c90e5b0920ecccf00ea1f33805ed6cde04728ac9b",
       "source": "Harrison 22e"
     },
-    "question/mcq-8e4f194b824645b5f684bef5/option/2@f638ab2b74e02f28e3e64b7dfc3aeef9b53473983370629d1ad7057c621c0160": {
-      "firstSix": "Melena 1 S Pre-Endoscopic Medications PPI",
-      "locator": "p. 319",
-      "sha256": "13aba45c2f3df2af433725064c9c736255f803fb42cb4165c14cf4d06eb789f6",
-      "source": "Harrison 22e"
-    },
     "question/mcq-ae0d624a5184f046705b0afe/key-note@32339c0df19de34800cc6dc7807f3fc5fda199ca0f68b1cf71c635a865e8d7a3": {
       "firstSix": "Post repair decreased weight bearing on",
       "locator": "p. 832",
@@ -287632,7 +287626,7 @@
     },
     "question/mcq-8e4f194b824645b5f684bef5": {
       "issue": "audit-today/findings#17",
-      "change": "2e80143f6a72f57d8c09bf15c011293723bd6a22dba9e8950510f433989c499c"
+      "change": "c76619e69cac5c61755ce56a0aed0bf0221df6e9f690cff6279b53634143bdce"
     },
     "flashcard/ch15-quiet-delirium": {
       "issue": "hazzard-study#ch15",

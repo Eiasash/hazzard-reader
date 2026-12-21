@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v956",
+      "date": "2026-12-22",
+      "changes": [
+        "The Aging Cardiovascular System and Rehabilitation: two past exam explanations now say plainly where the official answer and the book page differ, on heart muscle mass with age and on weight bearing after hip replacement.",
+        "Gastrointestinal Bleeding: corrected which findings raise the bleeding score enough for admission.",
+        "Osteoporosis: a fracture on treatment, with a more careful line on combining drugs.",
+        "Heart Failure and Dementia: clearer wording of answer choices in two practice cases.",
+        "Home and Chapters no longer open slightly lower on some visits."
+      ]
+    },
+    {
       "version": "v955",
       "date": "2026-12-21",
       "changes": [

@@ -3,7 +3,8 @@
    (data/cram-key-numbers.json, generated from the Study pages by tools/generate_startup_data.py)
    and data/memory-aids.json. The Study page's Cram panel is built by the same code. */
 window.HazzardCram = (() => {
-  const esc = HazzardMCQ.escape;
+  // A revision page starts this file before mcq.js, so the shared helper is looked up when it is used.
+  const esc = value => HazzardMCQ.escape(value);
   let numbersPromise = null, lawPromise = null, manifestPromise = null, ticket = 0;
   const json = path => {
     const early = window.HazzardEarlyFetch?.get(path);

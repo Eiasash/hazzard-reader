@@ -334,6 +334,7 @@ window.HazzardSimulation = (() => {
           {label:'Sit again',attrs:'data-exam-sitting="'+r.sitting+'"'}])+chapterResults(s)+appealHTML(s)+historyHTML(v);
     }
     let listBehind=null;
+    const refuse=(e,text)=>{error=HazzardHealth.plain(e,text);render();host.scrollTop=0;};
     function render(){
       notes.flush();
       const previousResult=renderedResult;
@@ -515,7 +516,7 @@ window.HazzardSimulation = (() => {
           const crossed=options[index]=!options[index];
           attempt.at=value.at=Math.max(Date.now(),value.at+1);write(value);
           HazzardMCQ.showCrossed(row,b,crossed);
-        }catch(e){error=HazzardHealth.plain(e,'Crossed-out option could not be saved.');render();}
+        }catch(e){refuse(e,'Crossed-out option could not be saved.');}
         return;
       }
        if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;host.querySelector('[data-sim-grid-filter="'+gridFilter+'"]')?.focus({preventScroll:true});return;}
@@ -604,7 +605,7 @@ window.HazzardSimulation = (() => {
           host.querySelector('.sim-confirm button')?.focus({preventScroll:true});
          }
          if(action==='cancel')host.querySelector('[data-sim=submit]')?.focus({preventScroll:true});
-      }catch(e){error=HazzardHealth.plain(e,'That did not work. Try again.');render();}finally{busy=false;}
+      }catch(e){refuse(e,'That did not work. Try again.');}finally{busy=false;}
     });
     listen(document,'keydown',e=>{
        if(!controller.active||e.defaultPrevented||host.hidden||!host.getClientRects().length||busy||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
