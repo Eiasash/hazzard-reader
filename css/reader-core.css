@@ -1087,8 +1087,6 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --radius:12px; --row-min:48px; --tap-min:44px; --gutter:clamp(16px,4vw,24px);
   --mcq-right:#235b35; --mcq-right-bg:#e3f0df; --mcq-wrong:#9b352e; --mcq-wrong-bg:#fae5e0;
 }
-/* Paper is always light. */
-@media screen{
 :root[data-theme=dark]{
   --primary-blue:#256ba5;
   color-scheme:dark;
@@ -1098,8 +1096,7 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --exam-chip:#514321; --exam-chip-ink:#fff0c1; --secondary-weight:600;
   --mcq-right:#b7e8bd; --mcq-right-bg:#223c2b; --mcq-wrong:#ffb9b0; --mcq-wrong-bg:#492b2e;
 }
-}
-@media screen and (prefers-color-scheme:dark){
+@media(prefers-color-scheme:dark){
   :root:not([data-theme]){
   color-scheme:dark;
   --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
@@ -2091,16 +2088,6 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
-
-/* Printing: the whole open column, without the bars and buttons that hold it to one screen. */
-@media print {
-  #readerViewport,#readerViewport :is(#readerScroll,#mcqViewport,#statsViewport) {
-    position:static!important;display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;padding-block:0!important
-  }
-  #readerViewport #readerScroll[inert],#mcqViewport[hidden],#statsViewport[hidden],
-  :is(#chapterHeader,#bottomSlot,#appTabs,#fastScroll,#readerActions,#readerSectionOutline,.mcq-actions,.mcq-cross,.table-actions,.question-counter) {display:none!important}
-  html,body {height:auto!important;overflow:visible!important;background:none!important}
-}
 /* css/content-blocks.css */
 /* Reading content shared by chapters, explanations, references and the guide. */
 :root {

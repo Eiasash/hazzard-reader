@@ -228,13 +228,3 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
-
-/* Printing: the whole open column, without the bars and buttons that hold it to one screen. */
-@media print {
-  #readerViewport,#readerViewport :is(#readerScroll,#mcqViewport,#statsViewport) {
-    position:static!important;display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;padding-block:0!important
-  }
-  #readerViewport #readerScroll[inert],#mcqViewport[hidden],#statsViewport[hidden],
-  :is(#chapterHeader,#bottomSlot,#appTabs,#fastScroll,#readerActions,#readerSectionOutline,.mcq-actions,.mcq-cross,.table-actions,.question-counter) {display:none!important}
-  html,body {height:auto!important;overflow:visible!important;background:none!important}
-}
