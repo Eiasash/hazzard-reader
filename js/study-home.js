@@ -67,7 +67,15 @@ window.HazzardStudyHome = (() => {
   }
   function firstScore(){
     return firstLoad ||= Promise.all([json('data/home-first.json'),HazzardLoadScript('js/changed-questions.js')])
-      .then(([data])=>({pair:data.pair,catalog:data.past.map(row=>scoreRow(...row)),changes:[]}))
+      .then(([data])=>{
+        const basic=HazzardExamAttempts.basicSittings().sort().flatMap(HazzardExamAttempts.basicIds);
+        const catalog=data.past.map(row=>{
+          const q=scoreRow(...row);
+          if(typeof q.id==='number')q.id=basic[q.id];
+          return q;
+        });
+        return {pair:data.pair,catalog,changes:[]};
+      })
       .catch(error=>{firstLoad=null;throw error;});
   }
   function score(){
@@ -83,7 +91,8 @@ window.HazzardStudyHome = (() => {
           entry[0]=(length===8?'pq-':'mcq-')+ids.read(length);
         }
         const row=entry?scoreRow(entry,data.t[i],data.c[i]):first.catalog[past++];
-        if(data.sourceChecked[i])row.sourceChecked=data.sourceChecked[i];
+        const checked=data.sourceChecked[i];
+        if(checked!=null)row.sourceChecked=typeof checked==='number'?{changedAt:data.checkedDates[checked]}:checked;
         if(data.changed[i]!=null)changes.push({id:row.id,changedAt:data.changeDates[data.changed[i]]});
         return row;
       });
@@ -93,18 +102,17 @@ window.HazzardStudyHome = (() => {
       return {catalog,changes:[...changes,...HazzardChanged.legacy()],pair:data.pair};
     }).catch(error=>{scoreLoad=null;throw error;});
   }
-  function summary(){
+  function placement(){
     return studyLoad ||= Promise.all([score(),json('data/reader-question-index.json')]).then(([home,data])=>{
       if(home.pair!==data.pair){firstLoad=scoreLoad=null;throw Error('The question indexes do not match. Reload the reader.');}
-      const {changes,catalog}=home,cols=data.columns,wordings=hexColumn(data.wordings);
-      let sourceIndex;
+      const {changes,catalog}=home,cols=data.columns;
+      let sourceIndex=0;
       for(const [i,item] of catalog.entries()){
-        sourceIndex=data.sourceIndex[i]??sourceIndex+1;
+        sourceIndex+=data.sourceIndex[i];
         Object.assign(item,{topic:cols.topic[i],chapter:cols.chapter[i],sourceIndex,law:cols.law[i]});
         for(const key of ['topics','source','mockEligible','studyChapter'])if(cols[key][i]!=null)item[key]=cols[key][i];
-        if(item.kind==='practice')item.wording=Object.hasOwn(data.legacy,i)?data.legacy[i]:wordings.read(12);
+        if(Object.hasOwn(data.legacy,i))item.wording=data.legacy[i];
       }
-      wordings.finish();
       const ids=indexes=>indexes.map(i=>catalog[i].id);
       const currentChapters=Object.fromEntries(Object.entries(data.chapters).map(([key,indexes])=>[key,ids(indexes)]));
       const questions=Object.fromEntries(Object.entries(data.sittings).map(([i,sitting])=>[catalog[i].id,{sitting,number:catalog[i].examNumber}]));
@@ -114,15 +122,29 @@ window.HazzardStudyHome = (() => {
       }
       const review={catalog,toc:{chapters:data.toc},topics:data.topics,collections:{israeliLawEthics:{ids:ids(data.law)},suppliedArticles:{enabled:data.articleFilterEnabled,ids:ids(data.articles||[])},topicFallbacks:data.topicFallbacks||{}},
         evidence:{questions:{},currentChapters,study:Object.fromEntries((data.studyIds||[]).map(ch=>[ch,true])),studyPassages}};
-      studyReady=true;
       return {pair:data.pair,catalog,review,changes,evidence:{currentChapters,study:{},questions},law:ids(data.law),articles:ids(data.articles||[]),examShares:data.examShares||{},examShareOrder:data.examShareOrder||[]};
     }).catch(error=>{studyLoad=null;throw error;});
+  }
+  // Only answer-aware callers need the full current wording. Never grade
+  // from the placement rows, or compare a shortened token with a saved one.
+  let grades;
+  function summary(){
+    return grades ||= Promise.all([placement(),json('data/reader-wordings.json')]).then(([home,data])=>{
+      if(home.pair!==data.pair)throw Error('The question indexes do not match. Reload the reader.');
+      const words=hexColumn(data.wordings);
+      const rows=home.catalog.filter(q=>q.kind==='practice'&&q.wording==null);
+      const tokens=rows.map(()=>words.read(12));
+      words.finish();
+      rows.forEach((q,i)=>q.wording=tokens[i]);
+      studyReady=true;
+      return home;
+    }).catch(error=>{grades=null;throw error;});
   }
   // The normal directory contains only active questions. Look up older
   // metadata only when a requested link or stored record is absent there.
   let archived;
-  async function reviewContext(ids=[]){
-    const home=await summary();
+  async function reviewContext(ids=[],withGrades=true){
+    const home=await (withGrades?summary():placement());
     if(!ids.length)return home.review;
     const active=new Set(home.catalog.map(q=>q.id));
     if(ids.every(id=>active.has(HazzardMCQ.currentId(id))))return home.review;

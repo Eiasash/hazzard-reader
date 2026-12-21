@@ -260,7 +260,7 @@ window.HazzardCreateNotebook=reader=>{
     }catch{problem(data,'Some bookmarks could not be read.');}
     const answers=HazzardAnswerHighlights.items(),notes=HazzardPlan.errors();
     const savedIds=[...answers.map(a=>a.questionId),...notes.map(e=>e.id)];
-    const context=savedIds.length?await HazzardStudyHome.reviewContext(savedIds).catch(()=>null):null;
+    const context=savedIds.length?await HazzardStudyHome.reviewContext(savedIds,false).catch(()=>null):null;
     const errors=notes.filter(e=>!HazzardMCQ.retired(e.id));
     const ids=[...new Set([...answers.map(a=>a.questionId),...errors.map(e=>e.id)].map(HazzardMCQ.currentId))];
     if(ids.length){

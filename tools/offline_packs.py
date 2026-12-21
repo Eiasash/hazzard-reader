@@ -12,7 +12,7 @@ import re
 from served_source import served_bytes
 
 SHELL_DATA = {'abbreviations', 'changelog', 'home-first', 'home-question-summary', 'reader-manifest',
-              'reader-question-index', 'reader-archive', 'drug-lookup',
+              'reader-question-index', 'reader-wordings', 'reader-archive', 'drug-lookup',
               'flashcard-due-index', 'cram-key-numbers', 'id-aliases', 'topics', 'collections'}
 
 
