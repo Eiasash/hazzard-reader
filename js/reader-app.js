@@ -2049,10 +2049,9 @@ function scheduleReviewRefresh(){
 function refreshReview(){
   try{
     if(HazzardMCQ.publishTodayProgress())return;
-    // The Settings screen can change the day's work. Keep the existing
-    // idle refresh there, but skip hidden study routes and Settings sheets.
-    if(!cacheTodayLine&&(!panel.open||panel.dataset.currentPane!=='practice'&&
-      (panel.dataset.currentPane!=='tools'||launchParams.has('panel'))))return;
+    // A settings visit alone has no visible count. Practice requests the
+    // current set on entry. A restore or study action still refreshes the hint.
+    if(!cacheTodayLine&&(!panel.open||panel.dataset.currentPane!=='practice'))return;
     todayProgressLoad??=Promise.all([HazzardStudyHome.catalog(),HazzardMCQ.loadAliases()])
       .then(([items])=>HazzardMCQ.publishTodayProgress(items))
       .catch(()=>paintTodayProgress(null)).finally(()=>{todayProgressLoad=null;});
@@ -2272,10 +2271,10 @@ function questionImages(){
     HazzardAnswerHighlights.items().length?HazzardLoadScript('js/answer-passage-aliases.js').catch(()=>{}):null
   ]);
 }
-function mountQuestionView(chapter,readOnlyChapter=false,resumeView=null){
+function mountQuestionView(chapter,readOnlyChapter,resumeView,restoringScreen){
   const mcqCss=document.querySelector('link[href="css/mcq.css"]');if(mcqCss&&mcqCss.media!=='all')mcqCss.media='all';
   const owner=chapter==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'?HazzardSimulation:HazzardMCQ;
-  return owner.mount({chapter,readOnlyChapter,resumeView,
+  return owner.mount({chapter,readOnlyChapter,resumeView,restoringScreen,
     preparePaper:()=>Promise.all([scripts([...readerQuestionBody,'practice-directory']),questionImages()]),viewport:$('#readerViewport'),readerScroll,onHeader:setQuestionHeader,
     resumeTodayBonus,nextChapterQuestions,
     onShow:()=>{scrollIntentUntil=0;closeStatistics();readingTools?.dismissMarkBar();setHeaderHidden(false)},
@@ -2500,6 +2499,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
    loadingRoute=true;scrollIntentUntil=0;cancelPlaceSave();userScrolled=false;placeDirty=false;
   try{
   const priorURL=activeURL;
+  const reload=!priorURL&&performance.getEntriesByType('navigation')[0]?.type==='reload';
   const activeSnap=snap||state?.hazzardSnapshot||null;
   if(media?.dialog?.open&&url.href!==media.dialogURL)media.dialog.close();
   const requested=url.href;router.canonical(url);
@@ -2663,7 +2663,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
         disposeQuestions();
         const base=routeChapter==='articles'?'articles':routeChapter.replace(/s$/,'');
         const readOnlyChapter=/^\d+$/.test(base)&&!manifestChapters.some(c=>String(c.number)===base+'s');
-         mcq=mountQuestionView(base,readOnlyChapter,activeSnap?.mcq);
+        // Reopening the installed app after process loss is a new navigation.
+        // Its saved sitting needs the same position handling as a reload.
+        const restoringScreen=reload||(!priorURL&&!!launchScreen?.state);
+        mcq=mountQuestionView(base,readOnlyChapter,activeSnap?.mcq,restoringScreen);
         questionRoute=routeKey;
       }
       if(!mcq.active)await mcq.show?.(state?.hazzardTabReturn?undefined:launchParams.get('source')||undefined);
@@ -2682,7 +2685,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       $('#findToggle').setAttribute('aria-label','Find on this page');
       if(restored.hazzardExam&&examPages.length)stepExam(examIndex<0?1:0);
       else if(!state?.hazzardTabReturn){
-          const reload=!priorURL&&performance.getEntriesByType('navigation')[0]?.type==='reload';
           await readingTools.landAtRoute(url,state,back||(revisionFocus&&activeSnap?.summaryMode==='quick'),activeSnap,reload);
       }
       else if(placeCapablePage()){

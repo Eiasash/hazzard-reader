@@ -267,7 +267,7 @@ function startReaderRequests(){
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v952" integrity="sha256-hUlMozu2zLg8bYxpqhfo/C4bMSu6M8pxshZcEU2O8Rs= sha256-DXWL7jcVRoF8DsxP+9nPvCCH8bvwnMMAXQrvs2ZcHR0="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v952" integrity="sha256-XcOWaCJblbFUiVAERbEH4yP7lkFaZcXQFdp4+EA1mms= sha256-7c277bYaqC/aEfJhpTJSusbvoCjMrmZk0S5BCCMVPU4="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
