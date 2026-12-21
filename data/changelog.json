@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v950",
+      "date": "2026-12-21",
+      "changes": [
+        "Practice 9 new Infections cases, including how to choose antibiotics for pneumonia and cystitis and when to give prophylaxis before dental work.",
+        "Infections also covers how to interpret tests for endocarditis and encephalitis, recognize a spreading hand infection and manage infection risks during cancer treatment or before transplantation."
+      ]
+    },
+    {
       "version": "v949",
       "date": "2026-12-21",
       "changes": [

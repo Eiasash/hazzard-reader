@@ -260147,6 +260147,474 @@
       "locator": "p. 2382",
       "firstSix": "In cases of oliguric AKI the",
       "sha256": "d34e7dd33e6e5d3fedaf21f6cbb5de0f8c3a01bec29f9b65e402d70ad747b284"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/0@5c50a17112003cc801a452bcc5d54764637032421fccf1c5e5047ff208be6663": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "For those without comorbidity or resistance",
+      "sha256": "3c9c19d7f99729a3337a80b7df125530cbc22efb6a2186dd462c898dc36c16e1"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/1@324979e94849ad19927b2ae8a1c43464c70ac3be9d5afb65d512766175dd7b81": {
+      "source": "Harrison 22e",
+      "locator": "p. 1178",
+      "firstSix": "Levofloxacin moxifloxacin gemifloxacin i 5 Un",
+      "sha256": "450ef68e240d784762cd7b5edf104525f48ce23d6f9789f868d54a4ef4dfafde"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/1@b23cf611a15560c6279b5252658162c1579c8c8a603979f293f7dda5acda83f3": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "The choice between these options requires",
+      "sha256": "24e1e0460192d2da997499f8ed04ab63370fcf27a5e0e4d139dcaa3c14e23ab7"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/2@f06e0311819c3fa37bcaae87647b48ce0d6e25062f4b80066c4a2cb87a190ff1": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "For outpatient adults with comorbidities such",
+      "sha256": "7b88d52e9deea86061f8d8a9bd50247c16a35fe589f927fcd125bc5c66431c6a"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/2@ac17f942b932a6a0d0b498015d1bef9955553447503e05a5c50d419db4690191": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "As a general rule if patients",
+      "sha256": "6a6e9b6e327f56825c678a57dc5820dd5367e3fef585b2de906f937a07e102d5"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/3@1946e038c96d29392ff4159c7b686c6bda0fec1a353b243326276973ecaa329f": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "For outpatient adults with comorbidities such",
+      "sha256": "7b88d52e9deea86061f8d8a9bd50247c16a35fe589f927fcd125bc5c66431c6a"
+    },
+    "question/mcq-b2e551246193afa6219869c5/option/3@2bb1dd1311b7951606866d44d8bd22e36e7396c2d0058df8b6101ab3f42b2819": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "As a general rule if patients",
+      "sha256": "6a6e9b6e327f56825c678a57dc5820dd5367e3fef585b2de906f937a07e102d5"
+    },
+    "question/mcq-b2e551246193afa6219869c5/opening@ecd8f07eb3e1935ce938b034afba50cfbd0ce9c701327be44e355c04825a2448": {
+      "source": "guidelines/PMC6812437-Metlay-2019-ATS-IDSA-CAP-guideline-fulltext.xml",
+      "locator": "section: Question 8: In the Outpatient Setting, Which Antibiotics Are Recommended for Empiric Treatment of CAP in Adults?",
+      "firstSix": "For outpatient adults with comorbidities such",
+      "sha256": "7b88d52e9deea86061f8d8a9bd50247c16a35fe589f927fcd125bc5c66431c6a"
+    },
+    "question/mcq-b2e551246193afa6219869c5/opening@a84fc76e64a7814e0d4c01227ed8a9494045988e44c30933f34a7f0232a00172": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "As a general rule if patients",
+      "sha256": "6a6e9b6e327f56825c678a57dc5820dd5367e3fef585b2de906f937a07e102d5"
+    },
+    "question/mcq-b2e551246193afa6219869c5/trap@ddca198627badbdad206f064d2e5059a760fdfd15dee565d501fdfa5bd6c9965": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "As a general rule if patients",
+      "sha256": "6a6e9b6e327f56825c678a57dc5820dd5367e3fef585b2de906f937a07e102d5"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/option/0@ccd1ad7dc9ca50adb1c65a5fc731a4e2267e132a1ecafecaea7852072998062d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Second-line antibiotics for empiric treatment of",
+      "sha256": "0aa3a47539b1a5db0fb458c0d2d0377d4cf8ce0af390916da5a6dcaf06eb7f61"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/option/1@45b5fc0c3e125b996a31c848ae726265d82dd76f4a741fc6e5f6cb66dc735b67": {
+      "source": "guidelines/FDA-label-nitrofurantoin-macrocrystals-NorthStar-2024-openFDA.json",
+      "locator": "section: results[0].microbiology",
+      "firstSix": "Resistance Nitrofurantoin is not active against",
+      "sha256": "12664a8b80d7728fbdde87244d96ff909c03cdd445f6aba115f039c8458a3593"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/option/2@f422fff1c23408fa3a1ccba423e3043df71422ed712ce0e8afd6beb3693aae42": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprimsulfamethoxazole Increased risk",
+      "sha256": "869af09de70e270ac4a01eaa5e7d91fb42487db51594c2fe181db651eb14fb2b"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/option/3@b131215a25d31fafb5f2f56572facd6843127a25d4ed8d61ba1d48545de5c08a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/opening@6b95632ad29909ee522c43fb8d8b1f9aa8239dbf28637901077fbcb25d0e5679": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1709",
+      "firstSix": "Second-line antibiotics for empiric treatment of",
+      "sha256": "0aa3a47539b1a5db0fb458c0d2d0377d4cf8ce0af390916da5a6dcaf06eb7f61"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/opening@b0bf18f5121d564945e83c446a19058f2d6082e66b54696e648bb6f8c5c86e63": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprimsulfamethoxazole Increased risk",
+      "sha256": "869af09de70e270ac4a01eaa5e7d91fb42487db51594c2fe181db651eb14fb2b"
+    },
+    "question/mcq-539d2f8acaa8bc3d3cf04eb2/trap@fb1da92fddf891db8764a37fcf4344765f763429e28762cc2c5d27142dcc7017": {
+      "source": "articles/1_AGS-Beers-2023.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "Moderate Strong Phenytoin Trimethoprimsulfamethoxazole Increased risk",
+      "sha256": "869af09de70e270ac4a01eaa5e7d91fb42487db51594c2fe181db651eb14fb2b"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/option/0@04a0c114b9812ccb9b764a453012b192285b48374f635ab0cf07dd5051567f75": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "Clarithromycin or azithromycin 500 mg PO",
+      "sha256": "4ed1c28806d54e65e4c452c5adc6d204ebde8ac34000f903a8ece63506b3271f"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/option/1@01bdbfa1d29e6613c71526c70bb3e3f954ff4778b1dd6965358044fb6eae99a5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "Do not use cephalosporins in patients",
+      "sha256": "f0e96d5ac0dabb64b254f87165d8e012218b18302df76615cec9bb6c2c024d7c"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/option/1@1c16a6c8277e52a865876a8612322ef58d998a6e03d4882d7fec4875b9d04c5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "Doxycycline 100 mg PO 1 h",
+      "sha256": "7c88a0ac879a539b3c08b82f1a721634dd76edabb5d4c3077eb1586144099eda"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/option/2@843ae55b7a90870c939e6babbbf3e90399c036781fe3a9f470ce30ca0b8f6dcc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-8 Antibiotic Regimens for Prophylaxis",
+      "sha256": "0eb7ca8a1128ca550177a167519bea92c0f60c234134c04079c361a575a34d1a"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/option/3@c5dbf991d6ec30afd89c237c3ca582d80732ac166a2775c151833d2cd200034e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "TABLE 133-9 High-Risk Cardiac Lesions for",
+      "sha256": "555fcb6ebe9b79abeda087384a4fe0b1f48149bcd0d6e62414de9f984c29d3af"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/option/3@75784b3b20dcac783306ebf9a86229bc59109082bae6317f87aa0ce99de4c884": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "In at-risk patients maintaining good dental",
+      "sha256": "d4dd1d1ee608d14eb1193f9810a9e82236cea3b00b566a72897c16258294290f"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/opening@fdd6b55c9ca7c7d3f096f501fcb3189cc6032e6de62e799d18fdf02c120017b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "Doxycycline 100 mg PO 1 h",
+      "sha256": "7c88a0ac879a539b3c08b82f1a721634dd76edabb5d4c3077eb1586144099eda"
+    },
+    "question/mcq-3d7d170a614842a7d78a151e/trap@8d977a7a3df841cf2284f12712f7d857c593c85f127f89dac415da9748b4d2e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1048",
+      "firstSix": "Clarithromycin or azithromycin 500 mg PO",
+      "sha256": "4ed1c28806d54e65e4c452c5adc6d204ebde8ac34000f903a8ece63506b3271f"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/option/0@5aa22bc7806ec317d69e612696bb85f22aa4f95b5121fefb9714fc5bf971d9fb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "Positive blood culture Microorganism that commonly",
+      "sha256": "ac032f11f51159da9695b5266533e78f3e1793f9ee734f098d8e5987b0ebc45e"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/option/0@2d45f9ab4c07e32a094d1e416c78c0ccd62a69f021a0304b3dc21dfe556ce3ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/option/1@74ef564fff2ff4099188893864c7f53e4958fbdde2683602b0938e577060b215": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/option/2@a47db4b67b534b1e242fe6469cfb4655e4cfca0ab0d2c89446f142e85685d972": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/option/3@a7db04c0a362927fa589c082103fe0a65960cf2283431d59952509bf9293bd88": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/opening@a8583be64bf2187a46fa347c29650021d8da01310fcc751cadf092d91d385e30": {
+      "source": "Harrison 22e",
+      "locator": "p. 1039",
+      "firstSix": "A clinical diagnosis of definite IE",
+      "sha256": "744ea583bf34eb1d15a5b3742b81b95e6c273296c58fe52b49b825595f4413b3"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/opening@d7dec9c84fcf155a355ed1674dba43932196d0808c7e0729be25c68aa0361fb5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-ebe90a4e6ccf069f350e8ce9/trap@e52b2173bc4bc82528fa32eb68aa5503be309f7f8dc4b7ef6f476d3bf10c7dc1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1040",
+      "firstSix": "FDG-PET/CT with abnormal metabolic activity involving",
+      "sha256": "4e130106e024797305029672e0a8e7038140101d6344922db5595d6dde0baa75"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/option/0@54284949504a3ca294465bf96b4a0f6d3ec0fa0c33b89c1d9db17820c52a6e48": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Approximately 80 of patients with proven",
+      "sha256": "9761d6e28cd6450a3a0e1b8b388228c0dd75d2b2873fea1be7db52c418197b2d"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/option/0@0204c6e73c9135d7f2e416b4c589bd92f4066e6b706368c818d27af9414d5e77": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "The CSF HSV PCR test may",
+      "sha256": "b2b82913e0ebfee91ea053585d093eb45be63be660ad7c004f0503deb6d93a13"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/option/1@89a64dc3be4f792f24c3bfe560c77369ce0f4a3270ed5a944b72fedb46720b94": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Detection of intrathecal synthesis increased CSF/serum",
+      "sha256": "037dfb630bd7aa91f4bc6b5b512eacdb71a3e19799e78f86387544a7c82ddcd5"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/option/2@6d22eb32aedd33dd3747370cdaf86bbe94d45d40b7f36218d5486c83c1c0f41f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1113",
+      "firstSix": "Demonstration of CSF WNV IgM antibodies",
+      "sha256": "03d6be0c8fffa057db258e8be1245923b4a2869618039a302ef212e914d96a32"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/option/2@7ee39a1971b1aba80a32437456f78c747e2e380a6da29592e485e6d5367b0f64": {
+      "source": "Harrison 22e",
+      "locator": "p. 1115",
+      "firstSix": "Acyclovir is of benefit in the",
+      "sha256": "cc3d48cada25dde1ce9544be3239d32c10e2131d9877b0292a522b27d3229db2"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/option/3@960a7b3dd13c8a1e5eb96973d0d2b7bc5918beed734558b40bada92aa59bb296": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Brain Biopsy Brain biopsy is now",
+      "sha256": "0c0cc6c5f8f54f4383790eac2d95727bf92670e8ffe34b71ed3a0dc18e4f955a"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/opening@2c0a26466a4d17d654b5c45afc17c4208436793de36f92956c33aac66120447f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "A repeat study should be considered",
+      "sha256": "deea9afcdeb90016ecf4b7702b4f07171fa19e9e1a9351ccf5207cbb7f8b22ca"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/opening@4a787ea9ec6b036dffb6716076b0cd13759afe5e3eaefc7cdaf5bcf9b49d1c43": {
+      "source": "Harrison 22e",
+      "locator": "p. 1114",
+      "firstSix": "Serum WNV IgM can provide evidence",
+      "sha256": "03a6b591435c47bdb1c0d96d4d40929dcfe60c008e0b32f01c2d002f8534670c"
+    },
+    "question/mcq-faf7d94416a42976519cfe84/trap@aa89ae06efe7f1cc506cb7aacd30ccfa23d860a8964b6815604aadc72a4ac2aa": {
+      "source": "Harrison 22e",
+      "locator": "p. 1113",
+      "firstSix": "Although serum and CSF IgM antibodies",
+      "sha256": "9a5c5d575a111fb0ba5cf3d5ea4940b4b2383f066f78aa49fe2333bee4e2f9bc"
+    },
+    "question/mcq-e77cf964fa727551705540cf/option/0@c0e08b59dd21fcb612172e65e58cd4afa755cef450792d7a127461f5be97aa6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "In patients in whom the transplant",
+      "sha256": "1be354bec29a653283c26edb0535135b22433dfdb68280319953dbf9f3bf0cb1"
+    },
+    "question/mcq-e77cf964fa727551705540cf/option/0@a6a0816873cdf9ef852d4eb29f8e326ec16bc0df6424e3ae2c2132a886e26a35": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "Rifampin the most used rifamycin is",
+      "sha256": "613cff82d5727a98acbe2b0c773fd25c14925a0b3420eb847bdb528d54a722ac"
+    },
+    "question/mcq-e77cf964fa727551705540cf/option/1@b271cb59246cf70c27543d621035eb9b3e3b1021388e5a813b9d0d6e19a4a9f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "In patients with a negative TST",
+      "sha256": "ba9913ce6039ef7b6fb54ab1eddb9d57fbc6718de7b2d924017d8e162674d951"
+    },
+    "question/mcq-e77cf964fa727551705540cf/option/2@00370274e804e398bb1cbdb062eadb4ccf7db116bac790bcbae5227a4ae1da1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "For liver transplant candidates or HCT",
+      "sha256": "1c01cdbd7e72dabcc1875126d6da8413fcf344806218de7a254e1c853d014a5a"
+    },
+    "question/mcq-e77cf964fa727551705540cf/option/2@7f39e75376d089116e87fa44b533c6d35ff40392fa2bfea35c799c482011b4da": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "Con sideration should be given to",
+      "sha256": "1b42fc0d20dc28f608f3bdc0507bd248e3efe3a53840ef1c1e92c03bcb2b8535"
+    },
+    "question/mcq-e77cf964fa727551705540cf/option/3@f3b48b9bc4602636a2702da179492ca7b2e666b9a47170c8aa8b82d86ab46d72": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "If the transplant is likely to",
+      "sha256": "eeb63cac9833c60907dfe0bdd6baf2e8ae54c29a914f419f7002521c57b9bef8"
+    },
+    "question/mcq-e77cf964fa727551705540cf/opening@fce20fbab0f856fd2f27648d54b93dc7f5671da66e2cbf2e707bca8d3a53debd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "If the transplant is likely to",
+      "sha256": "eeb63cac9833c60907dfe0bdd6baf2e8ae54c29a914f419f7002521c57b9bef8"
+    },
+    "question/mcq-e77cf964fa727551705540cf/opening@07f86bd6f334e554a45371e77c612888f8535bed880549ab585d53a1cf48a958": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "When possible LTBI should be treated",
+      "sha256": "9d1a009e38fbce5797ac1532f8e9a91c504e7d7f954c9fa6acd17988dde31213"
+    },
+    "question/mcq-e77cf964fa727551705540cf/trap@67c951065a69486177d9b37b462d074ce2d9cea7e7f503e1a061c32eedc223f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1163",
+      "firstSix": "Rifampin the most used rifamycin is",
+      "sha256": "613cff82d5727a98acbe2b0c773fd25c14925a0b3420eb847bdb528d54a722ac"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/0@563bbd7f63c258a0b068d8f76087adb3579d35deb968a358d3fa725581ee3d0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1416",
+      "firstSix": "Tender nodules due to M marinum",
+      "sha256": "4ce5c44c1494c98f8127161ea80f6bde7cf417d0dfe3bb6114caad87bde3bfcc"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/0@eab0674dcd2dd23c185158ada7dec5efe7d42ce154b3a541148ad4277f9838dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1417",
+      "firstSix": "It is important to note that",
+      "sha256": "723f9ca869fe0430e83d31700eda7b247b11392ee8d0826583f14a1d86544fe9"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/1@832efc6c8056fe57c49b43936887716bbcb65f4effcaa54c695e5f7f19888a09": {
+      "source": "Harrison 22e",
+      "locator": "p. 1058",
+      "firstSix": "136 which typically involves the thoracic",
+      "sha256": "f5fac7022593e0f0383f90ebf6d83feb945118720d820432f547b3c0ba63a0dd"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/1@15db4a3788f5d48418d7388aa99af3212b53e6abb966707114391e828f4bca24": {
+      "source": "Harrison 22e",
+      "locator": "p. 1417",
+      "firstSix": "It is important to note that",
+      "sha256": "723f9ca869fe0430e83d31700eda7b247b11392ee8d0826583f14a1d86544fe9"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/2@cf84d1c5c25011b9c966d21b1a430a3e51bf8a7323dffdb5fa8b61a49e85066a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1052",
+      "firstSix": "The gram-positive aerobic rod Erysipelothrix rhusiopathiae",
+      "sha256": "d3eabd7b0445f29ca626ca63cb0ad6854a41b199d062452a4b6e951f2ed59db8"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/3@9862ff25cb493ae7bd2c20c2b7d18f270ce7d41c5a3f7cd79b08c49ae8c51080": {
+      "source": "Harrison 22e",
+      "locator": "p. 1416",
+      "firstSix": "M marinum lives in many water",
+      "sha256": "7d23eb551b8c7890c41f196f28d955e970f6f09ec8f840eda803117d009debf3"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/option/3@a9fe270651958734b21fcab8a68eef24eeba9686fdc42a8e72929c24a6cab052": {
+      "source": "Harrison 22e",
+      "locator": "p. 1416",
+      "firstSix": "The typical carpal tendon involvement may",
+      "sha256": "ddcbb3b6ad5460a5e61ea48c6a35f4092e3e3046e29677049d620cb763500cd4"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/opening@ffd18a345ed0352cf15856028100a320acf70f454b9c7d1ca06908b2445e4434": {
+      "source": "Harrison 22e",
+      "locator": "p. 1416",
+      "firstSix": "This organ ism typically causes papules",
+      "sha256": "0490d6b0eeb5ef514d214adc9262d10a8cddf7bd55ecb4347e319241ff8f596c"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/opening@630a62e921eb15bb91c435ff7a6f873cf0a1ffbc72f3c80ce592c3e3efeb4e7a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1417",
+      "firstSix": "It is important to note that",
+      "sha256": "723f9ca869fe0430e83d31700eda7b247b11392ee8d0826583f14a1d86544fe9"
+    },
+    "question/mcq-2d84d29a0d46e582c972a77a/trap@8b4bc29e0c0b38ba0827c65433f5fb62672d83414fc51cb7d2530614ea9d9aaa": {
+      "source": "Harrison 22e",
+      "locator": "p. 1417",
+      "firstSix": "It is important to note that",
+      "sha256": "723f9ca869fe0430e83d31700eda7b247b11392ee8d0826583f14a1d86544fe9"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/option/0@72aadba12e5af057bc3049f122fed5187cc09111f7ba8072b657eef9ccbb5326": {
+      "source": "Harrison 22e",
+      "locator": "p. 2663",
+      "firstSix": "For preexposure prophylaxis against hepatitis B",
+      "sha256": "ccb2595a11792c5b77788c7f738112790f40372c6eda27d96421ec461f378b0e"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/option/0@d69256efb5be4c7471cc30cddd8abe4b495c5e3b04a56c2d9c99d31b596fe235": {
+      "source": "Harrison 22e",
+      "locator": "p. 2646",
+      "firstSix": "Generally in persons who have recovered",
+      "sha256": "cee9b0826f3cf820db07f53b77f2b866cb252b7fb8cf29f90cc976f8c7f8874a"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/option/1@510beb86cbedb0d20216a7975f0816e9251279b9f247d7fd3a9919389552ba6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2684",
+      "firstSix": "While generally reactivation in HBsAg-negative but",
+      "sha256": "a59bea2e4e43c3c722b3a5cfb662dd7058f4b140511f04d4e656fe782293f655"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/option/2@783f3e678e1d2d784f744b74b4f24c03aff7cd81da3e16659ae0fcd47b3ff555": {
+      "source": "Harrison 22e",
+      "locator": "p. 579",
+      "firstSix": "Antibody-based drugs such as rituximab result",
+      "sha256": "2569c9c4cfc5bb10c01de6a08299f829bc2c5e21b7e01d813e4709c4f3e172b1"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/option/2@6a6c5efcfdb4e2a03d410cdde4d98e76b8be7f2ce99cace56ea0326b7927ab22": {
+      "source": "Harrison 22e",
+      "locator": "p. 579",
+      "firstSix": "All patients who will receive B",
+      "sha256": "c037c0305081119869e3190fd64ee0a8319a1b335cd7e11217e0050e48efde8a"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/option/3@b14fa86aca2b81337dcb74dcaa734ca99b1793182e964fcc22a66fb9dba62ccf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2657",
+      "firstSix": "After immunization with hepatitis B vaccine",
+      "sha256": "f5ca59b9f67589ed78fc2b4512bd754ee64c5651f2413641796f8c08e1e6e07d"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/opening@d65f3999a6fb2bbdab109873c85fe3e3536145a16cc682613d396c71cbb2ac2e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2684",
+      "firstSix": "Thus antiviral prophylaxis is recommended in",
+      "sha256": "cb85abcda238d44de7ec8bf1e771e85ddff640974129cf16bec3e8f4e8887922"
+    },
+    "question/mcq-4d25ab7e34d22a7fcfab057d/trap@47b4c6a9420dde1d15c3bd2bb652b0692b0dfd519373b2768dcc67c2bf9d918f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2684",
+      "firstSix": "While generally reactivation in HBsAg-negative but",
+      "sha256": "a59bea2e4e43c3c722b3a5cfb662dd7058f4b140511f04d4e656fe782293f655"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/option/0@3c31b0a8b8f1faeda7e8c97a03eb7d9ac0406033261c0292047def3c01f2b5da": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "How ever fever is frequently noninfectious",
+      "sha256": "db9610c03eedad86913f8747fd4b1f71648cdc0742cf224893ac444f34e8aeda"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/option/1@bbaff2b525418c1f2c57f23cb6d48d34586e82f46ad2ea6e37928c8583db28d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "In this case as opposed to",
+      "sha256": "cd49301765c63f903dce1484d5b97af0dd5b89dd3f0b41662b956fbac889aff4"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/option/1@a090af00b94e3c875d3e1ee127308369d4741e9210353f5244d155b918857a98": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "Intensive diagnos tic procedures including CT",
+      "sha256": "3494dbc014c905463bc1bfb79a1ab9defaf7e0cd107da1150058502ac2e0ced6"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/option/2@f1f08b9435a592368ed6fb71aaa4b76eb36b1504b308207adf79553e6eda49fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "The diagnostic utility of chest imaging",
+      "sha256": "b19e4c817bc31dca3cbfe5582bda085950c204dee79cd6b3ab07a13c3dc2700f"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/option/2@66c71de41f550a9a358274bca3d39b3a807337b8766da0678dfb62af541428df": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "Intensive diagnos tic procedures including CT",
+      "sha256": "3494dbc014c905463bc1bfb79a1ab9defaf7e0cd107da1150058502ac2e0ced6"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/option/3@98967365d8c2c437a381cfecf81196c38540843b19a6050e06138f80276e4e3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 580",
+      "firstSix": "The Infectious Diseases Society of America",
+      "sha256": "6095c158453a97404334ec310832f4a6538641082227787630173365c8c08943"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/opening@aafa50f9e68ed0c989ba39241fa9cb916174333640d8292bd62092e193d7c78d": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "Recrudescent fever refers to the situation",
+      "sha256": "8de584ccdec5582a177d573fe1fef9f8a3a39b90d947e226e1c1d1e38095b1df"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/opening@1ac77f07c89c100ee77d290d435a569b93bebcdd805a693335c6762a223c4ce9": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "Intensive diagnos tic procedures including CT",
+      "sha256": "3494dbc014c905463bc1bfb79a1ab9defaf7e0cd107da1150058502ac2e0ced6"
+    },
+    "question/mcq-8470933eb8b6a063dffa1e79/trap@b06d0a0dbfde19b0d36f37329ce369d3b7bac78cb36aacb825210721feb1f9b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 581",
+      "firstSix": "Intensive diagnos tic procedures including CT",
+      "sha256": "3494dbc014c905463bc1bfb79a1ab9defaf7e0cd107da1150058502ac2e0ced6"
     }
   },
   "corrections": {
