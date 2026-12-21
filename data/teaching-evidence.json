@@ -11563,12 +11563,6 @@
       "firstSix": "Comparison with Antiresorptive Therapy In women",
       "sha256": "0d927c82805c4fdd0fab89e9c3a3c84efdab25cd98e9ae565f160973a8678006"
     },
-    "question/mcq-08ae205cabedb8c5a2e36854/option/0@22d8b26b1c5ddfb7c2ed2fd1094ca3e7e6d6dd4e3d59aab7ad04d5d8f3584111": {
-      "source": "Harrison 22e",
-      "locator": "p. 3307",
-      "firstSix": "The hip BMD effect is particularly",
-      "sha256": "b6aa6aff3ef311a44e5a5620ffb85ec4f85f9e93f3931fea6480513ffb578af8"
-    },
     "question/mcq-08ae205cabedb8c5a2e36854/option/1@8aee4872e461d17cec307802f7c7a6bc481d71b776359d3fbc4503e5c47e4ffe": {
       "source": "Harrison 22e",
       "locator": "p. 3307",
@@ -213757,12 +213751,6 @@
       "firstSix": "10.0 to 12.0 men 3 EVALUATION",
       "sha256": "bddbcd07bfa59482bd6791e80666693a3df1f547f124269307a9ea133b5ee0a6"
     },
-    "question/mcq-8e4f194b824645b5f684bef5/option/2@1f3ce5852f691743789e6b810e0b236011d420f5a480b1456a956942d6747654": {
-      "source": "Harrison 22e",
-      "locator": "p. 319",
-      "firstSix": "Discharge from the 90 3 2",
-      "sha256": "f3e581ce9d6816d05e37da5c90e5b0920ecccf00ea1f33805ed6cde04728ac9b"
-    },
     "question/mcq-93e2ca3df07d11c569a8fa74/option/0@e3bbf1e00ae6fffb4fc2bdee86c1de2489a2c4b641f0037a59638ae0b9343567": {
       "source": "Harrison 22e",
       "locator": "p. 1498",
@@ -228882,12 +228870,6 @@
       "locator": "p. 319",
       "firstSix": "Endoscopy Upper endoscopy should be performed",
       "sha256": "90aff7f4a6d1d05d90a57554723e52fc6018b725bd1878b3f49c59bc27f18a7f"
-    },
-    "question/mcq-8e4f194b824645b5f684bef5/option/2@b2d9ae06579f86ed920d7faa067ac3ec98c8746d0ad27328499ab056674b355b": {
-      "source": "Harrison 22e",
-      "locator": "p. 319",
-      "firstSix": "Discharge from the 90 3 2",
-      "sha256": "f3e581ce9d6816d05e37da5c90e5b0920ecccf00ea1f33805ed6cde04728ac9b"
     },
     "question/mcq-8e4f194b824645b5f684bef5/option/3@82bffca68ee5eb735fea818f46a0b343894e06d94565233628db4d160ca775f8": {
       "source": "Harrison 22e",
@@ -261929,6 +261911,90 @@
       "locator": "p. 19",
       "firstSix": "In such studies polymorphisms near the",
       "sha256": "b817d952b77a5ba796b40d119f62b8fee29a42c2241001cee0fd200c3e48f448"
+    },
+    "question/mcq-08ae205cabedb8c5a2e36854/option/0@575b52831fc90e2c3d0cf15beb9c6366829db0330dacfe66bf39d6a813b760d8": {
+      "firstSix": "In patients on denosumab who need",
+      "locator": "p. 3308",
+      "sha256": "c3b7a3d845972af6915cc1e42a11a3b1fd0394f6a2a2be1faf87947e41bf329e",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d/key-note@0b959a27dc73712d2eef03111472ed8999ee363341be97322e0e5a73e3c454b8": {
+      "firstSix": "No significant change in left ventricular",
+      "locator": "p. 1116",
+      "sha256": "bd7a8f94b44198dff31ea181cfa6f58db6302d6745331b9f574afb9ed23902a6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d/key-note@1e153ace2c70e5976cbde1f574cda2729b5736eb63d1b68ee39488f1701d6771": {
+      "firstSix": "No significant change in left ventricular",
+      "locator": "p. 1116",
+      "sha256": "bd7a8f94b44198dff31ea181cfa6f58db6302d6745331b9f574afb9ed23902a6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d/key-note@e43fd63cd12752f42fc55841f5624b8d85d458c7e6cc72628fe93bcd1b90a28e": {
+      "firstSix": "While atherosclerosis is a disease process",
+      "locator": "p. 1120",
+      "sha256": "51d98bb555c08d1d69daff54e0286a2a467a6992db05a5884402240cfb988161",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d/key-note@f32023ec80bfc72d25c9225ba8c80251ac54c1847a2555c2f625ca9e1d170da1": {
+      "firstSix": "However most echocardiographic studies of healthy",
+      "locator": "p. 1119",
+      "sha256": "d6684a852c259c27bb52353d2da44b2bad707aa9b8877ba37093ecc0040fb2e6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d/option/0@7fe0ff3337c1c2f8136b40e69b098277207e0028a1c248d75844c0f270b2b9e9": {
+      "firstSix": "However most echocardiographic studies of healthy",
+      "locator": "p. 1119",
+      "sha256": "d6684a852c259c27bb52353d2da44b2bad707aa9b8877ba37093ecc0040fb2e6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d/option/0@8785b9b70d7a18789905a4654baa3a7aaff042befed833beca2d23f65fcffa49": {
+      "firstSix": "Taken together there are modest effects",
+      "locator": "p. 1118",
+      "sha256": "112edb71b7db9e0e228e4e3d62fe33b1db902977f1a1ecb5fd19c8af070d5ec1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-8e4f194b824645b5f684bef5/option/2@354d51424fc4490439eaf702f1233beb9a5120d70037f3b38ead60d7e6dc96aa": {
+      "firstSix": "10.0 to 12.0 men 3 EVALUATION",
+      "locator": "p. 319",
+      "sha256": "bddbcd07bfa59482bd6791e80666693a3df1f547f124269307a9ea133b5ee0a6",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-8e4f194b824645b5f684bef5/option/2@dd08c5e49ca9127e0bd7fab376bf43750ec0bd5971ea97dfc9c4384f43c13920": {
+      "firstSix": "Discharge from the 90 3 2",
+      "locator": "p. 319",
+      "sha256": "f3e581ce9d6816d05e37da5c90e5b0920ecccf00ea1f33805ed6cde04728ac9b",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-8e4f194b824645b5f684bef5/option/2@f638ab2b74e02f28e3e64b7dfc3aeef9b53473983370629d1ad7057c621c0160": {
+      "firstSix": "Melena 1 S Pre-Endoscopic Medications PPI",
+      "locator": "p. 319",
+      "sha256": "13aba45c2f3df2af433725064c9c736255f803fb42cb4165c14cf4d06eb789f6",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/key-note@32339c0df19de34800cc6dc7807f3fc5fda199ca0f68b1cf71c635a865e8d7a3": {
+      "firstSix": "Post repair decreased weight bearing on",
+      "locator": "p. 832",
+      "sha256": "bea3cedb512af2e164831ba2f5da592abcee8b470e1c7d6fdadfae0868cd8bc9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/key-note@5054107a16e5b7ab56ea51ed696d04621914ea466360fc9f5a0402c42ab0e4e2": {
+      "firstSix": "If possible patients should be allowed",
+      "locator": "p. 832",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/key-note@8e356e78c6dd2074efb509976df78f5feb017415da28414791b51e57aba397c3": {
+      "firstSix": "Post repair decreased weight bearing on",
+      "locator": "p. 832",
+      "sha256": "bea3cedb512af2e164831ba2f5da592abcee8b470e1c7d6fdadfae0868cd8bc9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-ae0d624a5184f046705b0afe/key-note@b345dd71ad7540e2a523c10d9f77981de479e6537db2d1abfc85dd7bcb2e639e": {
+      "firstSix": "Rehabilitation after a total hip replacement",
+      "locator": "p. 832",
+      "sha256": "cf46c8f93d6746ce27bc213fb148dbcc51227406462158138c814abbfacacf44",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -271913,8 +271979,8 @@
       "change": "61eedd5c86235c2eb68d4d49802bf269a48a9c69f61546613ccc9f9d5bfca6d7"
     },
     "question/mcq-8023b573c83954b2aeddb570": {
-      "issue": "meaning-meaning-b25-mcq-8023b573c83954b2aeddb570",
-      "change": "907488bd98c5579cb56e6bb761b7380676639546de1f2f788f2bc829e266eace"
+      "issue": "audit-today/findings#376-same-class",
+      "change": "a9ec469f8add17e85159271e8681cab9c3689b0b688afd1c4e6d8074ff1773fd"
     },
     "question/mcq-899e2918beb1a16e3c52ab33": {
       "issue": "parked-unchecked-16.12.2026",
@@ -287565,8 +287631,8 @@
       "change": "4f68987d0de4ccab071aa40e871a96bb26fba309063ac4caca86303a5675b1bb"
     },
     "question/mcq-8e4f194b824645b5f684bef5": {
-      "issue": "fixleft-fixleft-b04-rows261-320-mcq-8e4f194b824645b5f684bef5",
-      "change": "e90ca696f9035978ffe3f371bccbb842d0fec6b52559210d746c30ff811d2287"
+      "issue": "audit-today/findings#17",
+      "change": "2e80143f6a72f57d8c09bf15c011293723bd6a22dba9e8950510f433989c499c"
     },
     "flashcard/ch15-quiet-delirium": {
       "issue": "hazzard-study#ch15",
@@ -287681,8 +287747,8 @@
       "change": "c94ec3f4afff677a8e6b42b44209229f139effbd33f360d07e77c56aa5719f2a"
     },
     "question/mcq-341396b1b829d3ce47e9acc7": {
-      "issue": "meaning-meaning-b03-mcq-341396b1b829d3ce47e9acc7",
-      "change": "1350769082b27bedddfa7bb41074e2512bd80b54f495596152e0576a8530641e"
+      "issue": "audit-today/findings#376",
+      "change": "a4d4582a3dbc83da1f8e6787804c4050ec66c8f30083415babdad8d96717f984"
     },
     "question/mcq-366f501934198be16a2f40f7": {
       "issue": "meaning2-meaning2-b03-mcq-366f501934198be16a2f40f7",
@@ -288201,8 +288267,8 @@
       "change": "8b434a84f2edebd65b0add7a7f82411022443ed2edee47130c5e08486fad6004"
     },
     "question/mcq-08ae205cabedb8c5a2e36854": {
-      "issue": "meaning2-meaning2-b04-mcq-08ae205cabedb8c5a2e36854",
-      "change": "9862f6a587a07cfecb9e2d307b1ea6991a300ad02cce229015f5edcc18c432b1"
+      "issue": "audit-today/findings#44",
+      "change": "a850434ef3626a64cf4b89a64d4bc19143ed86bcaa642a009dff8a7fa142c9a0"
     },
     "question/mcq-23c387ee7bebbc528cb12a62": {
       "issue": "meaning2-meaning2-b04-mcq-23c387ee7bebbc528cb12a62",
@@ -289845,8 +289911,8 @@
       "change": "ec205d75570dc7273d9fa20328e497843cbf27650d0303627ba52519d6219771"
     },
     "question/mcq-ae0d624a5184f046705b0afe": {
-      "issue": "officialexpl2/mcq-ae0d624a5184f046705b0afe",
-      "change": "455723f7e169b693822cc12697c8fae260c5583a2d91365bc136ccd125afec5d"
+      "issue": "unify-final/key-and-page#2",
+      "change": "2c818ca21155c921a2281bb6ecd29144af87fbb4055024fd3ddbd59b4726f8af"
     },
     "question/mcq-ecd64ab60c729ac9474151bc": {
       "issue": "officialexpl2/mcq-ecd64ab60c729ac9474151bc",
@@ -289859,6 +289925,10 @@
     "question/mcq-f365a90a91b0e154885b1034": {
       "issue": "officialexpl2/mcq-f365a90a91b0e154885b1034",
       "change": "d79790b0833b250a46d2e0dffd0273dcd34cf20aa5c63c2d16bf39a68f26ce42"
+    },
+    "question/mcq-5eb797ed9d3cec22b634c30d": {
+      "issue": "unify-final/key-and-page#1",
+      "change": "c37865edb5bfb5a9b58f96d844a4b766635e3244064d8685ed6e75b2749b7a6f"
     }
   }
 }

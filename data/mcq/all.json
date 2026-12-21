@@ -610708,7 +610708,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Upper gastrointestinal bleeding with a risk score of 0 or 1 can be managed as an outpatient. Only about 1% of patients who need transfusion or treatment of the bleeding, or who die, have so low a score.**\n\n**A. Discharge with outpatient gastroscopy.** Her pulse, blood pressure, hemoglobin and urea are all normal. Serious harm is very unlikely, and gastroscopy can follow in clinic.\n**B. Discharge without gastroscopy.** The cause still has to be found at her age. Omitting it would fit a frail patient near the end of life.\n**C. Admission with gastroscopy within 24 hours.** Admission suits patients with a score above 1. It would be right if her hemoglobin were below 10 g/dL, which alone adds 6 points, whereas melena alone adds only 1.\n**D. Intensive care with urgent gastroscopy.** Intensive care suits hemodynamic instability, such as tachycardia with hypotension. Her circulation is stable.\n\nTrap: Admission with gastroscopy within 24 hours is tempting after hematemesis, but every marker of risk is normal.\n\nReference · Harrison 22e, Ch. 51, p. 319.",
+    "explanation": "**Upper gastrointestinal bleeding with a risk score of 0 or 1 can be managed as an outpatient. Only about 1% of patients who need transfusion or treatment of the bleeding, or who die, have so low a score.**\n\n**A. Discharge with outpatient gastroscopy.** Her pulse, blood pressure, hemoglobin and urea are all normal. Serious harm is very unlikely, and gastroscopy can follow in clinic.\n**B. Discharge without gastroscopy.** The cause still has to be found at her age. Omitting it would fit a frail patient near the end of life.\n**C. Admission with gastroscopy within 24 hours.** Admission suits patients with a score above 1. It would be right if her hemoglobin were below 10 g/dL, which alone adds 6 points. Melena alone adds only 1.\n**D. Intensive care with urgent gastroscopy.** Intensive care suits hemodynamic instability, such as tachycardia with hypotension. Her circulation is stable.\n\nTrap: Admission with gastroscopy within 24 hours is tempting after hematemesis, but every marker of risk is normal.\n\nReference · Harrison 22e, Ch. 51, p. 319.",
     "ref": "Harrison 22e, Ch. 51, p. 319",
     "images": [],
     "topic": 57,
@@ -610744,7 +610744,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Admission with gastroscopy within 24 hours.** Admission suits patients with a score above 1. It would be right if her hemoglobin were below 10 g/dL, which alone adds 6 points, whereas melena alone adds only 1."
+          "body": ". Admission with gastroscopy within 24 hours.** Admission suits patients with a score above 1. It would be right if her hemoglobin were below 10 g/dL, which alone adds 6 points. Melena alone adds only 1."
         }
       ],
       [
