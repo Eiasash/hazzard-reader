@@ -761878,5 +761878,815 @@
         "text": "\nTrap: Urine output after intravenous furosemide is prognostic during oliguria, but that phase ended before this follow-up visit.\n\nReference · Harrison 22e, Ch. 321, pp. 2378, 2381, 2382, 2385."
       }
     ]
+  },
+  {
+    "id": "mcq-b2e551246193afa6219869c5",
+    "sourceIndex": 45150,
+    "kind": "practice",
+    "q": "An independent 76-year-old woman with diabetes has community-acquired pneumonia suitable for outpatient care. She completed clarithromycin four weeks ago and is under surveillance for an abdominal aortic aneurysm. Which oral regimen is preferred?",
+    "o": [
+      "High-dose amoxicillin",
+      "Levofloxacin",
+      "Amoxicillin-clavulanate plus azithromycin",
+      "Cefuroxime plus doxycycline"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Cefuroxime with doxycycline is an outpatient option for pneumonia in diabetes. It avoids another macrolide after recent clarithromycin treatment.**\n\n**A. High-dose amoxicillin.** Monotherapy is an option for an otherwise healthy outpatient without resistance risks, whereas she has diabetes and recent antibiotic exposure.\n**B. Levofloxacin.** Levofloxacin is a respiratory fluoroquinolone used for community-acquired pneumonia. Her aortic aneurysm weighs against this class when an alternative is available.\n**C. Amoxicillin-clavulanate plus azithromycin.** This combination would ordinarily be reasonable for an outpatient with diabetes. Recent clarithromycin use favors choosing a different antibiotic class for atypical coverage.\n**D. Cefuroxime plus doxycycline.** A cephalosporin paired with doxycycline covers the broader outpatient spectrum indicated by diabetes. This pairing avoids repeating the macrolide class within three months.\n\nTrap: Amoxicillin-clavulanate plus azithromycin fits the comorbidity, but changing from clarithromycin to azithromycin repeats the same antibiotic class.\n\nReference · Harrison 22e, Ch. 131, p. 1027; Harrison 22e, Ch. 149, p. 1178; Hazzard 8e, Ch. 105, p. 1688; Metlay et al., community-acquired pneumonia guideline (2019), Question 8, Table 3.",
+    "ref": "Harrison 22e, Ch. 131, p. 1027; Harrison 22e, Ch. 149, p. 1178; Hazzard 8e, Ch. 105, p. 1688; Metlay et al., community-acquired pneumonia guideline (2019), Question 8, Table 3",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch131",
+    "chapterTitle": "Harrison 22e ch. 131 – Pneumonia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 131, p. 1027",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". High-dose amoxicillin.** Monotherapy is an option for an otherwise healthy outpatient without resistance risks, whereas she has diabetes and recent antibiotic exposure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Levofloxacin.** Levofloxacin is a respiratory fluoroquinolone used for community-acquired pneumonia. Her aortic aneurysm weighs against this class when an alternative is available."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Amoxicillin-clavulanate plus azithromycin.** This combination would ordinarily be reasonable for an outpatient with diabetes. Recent clarithromycin use favors choosing a different antibiotic class for atypical coverage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cefuroxime plus doxycycline.** A cephalosporin paired with doxycycline covers the broader outpatient spectrum indicated by diabetes. This pairing avoids repeating the macrolide class within three months."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cefuroxime with doxycycline is an outpatient option for pneumonia in diabetes. It avoids another macrolide after recent clarithromycin treatment.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Amoxicillin-clavulanate plus azithromycin fits the comorbidity, but changing from clarithromycin to azithromycin repeats the same antibiotic class.\n\nReference · Harrison 22e, Ch. 131, p. 1027; Harrison 22e, Ch. 149, p. 1178; Hazzard 8e, Ch. 105, p. 1688; Metlay et al., community-acquired pneumonia guideline (2019), Question 8, Table 3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-539d2f8acaa8bc3d3cf04eb2",
+    "sourceIndex": 45151,
+    "kind": "practice",
+    "q": "A 79-year-old woman has dysuria, frequency and suprapubic tenderness without fever or flank pain. Urine grows Proteus mirabilis susceptible to amoxicillin-clavulanate, ceftriaxone and trimethoprim-sulfamethoxazole. She takes phenytoin for epilepsy. Which treatment is preferred?",
+    "o": [
+      "Oral amoxicillin-clavulanate",
+      "Oral nitrofurantoin",
+      "Oral trimethoprim-sulfamethoxazole",
+      "Intravenous ceftriaxone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**For cystitis with a susceptible isolate, amoxicillin-clavulanate is an alternative when first-line drugs are unsuitable. Trimethoprim-sulfamethoxazole increases the risk of phenytoin toxicity.**\n\n**A. Oral amoxicillin-clavulanate.** Her symptoms localize to the bladder and susceptibility is documented, making this oral beta-lactam a suitable alternative.\n**B. Oral nitrofurantoin.** A usual first-line drug for cystitis is a poor choice here because most Proteus strains are resistant.\n**C. Oral trimethoprim-sulfamethoxazole.** Her isolate is susceptible, but combining this antibiotic with phenytoin increases the risk of phenytoin toxicity.\n**D. Intravenous ceftriaxone.** Severe pyelonephritis with persistent vomiting could warrant parenteral therapy, but her findings are confined to the bladder.\n\nTrap: Trimethoprim-sulfamethoxazole looks attractive on the susceptibility report, but the phenytoin interaction makes another active drug preferable.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708, 1709, 1711; AGS Beers Criteria 2023, Table 5, PDF p. 19; Nitrofurantoin macrocrystals, prescribing information, Microbiology (2024).",
+    "ref": "Hazzard 8e, Ch. 106, pp. 1708, 1709, 1711; AGS Beers Criteria 2023, Table 5, PDF p. 19; Nitrofurantoin macrocrystals, prescribing information, Microbiology (2024)",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Ch. 106, pp. 1708, 1709, 1711",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral amoxicillin-clavulanate.** Her symptoms localize to the bladder and susceptibility is documented, making this oral beta-lactam a suitable alternative."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral nitrofurantoin.** A usual first-line drug for cystitis is a poor choice here because most Proteus strains are resistant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral trimethoprim-sulfamethoxazole.** Her isolate is susceptible, but combining this antibiotic with phenytoin increases the risk of phenytoin toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous ceftriaxone.** Severe pyelonephritis with persistent vomiting could warrant parenteral therapy, but her findings are confined to the bladder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For cystitis with a susceptible isolate, amoxicillin-clavulanate is an alternative when first-line drugs are unsuitable. Trimethoprim-sulfamethoxazole increases the risk of phenytoin toxicity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Trimethoprim-sulfamethoxazole looks attractive on the susceptibility report, but the phenytoin interaction makes another active drug preferable.\n\nReference · Hazzard 8e, Ch. 106, pp. 1708, 1709, 1711; AGS Beers Criteria 2023, Table 5, PDF p. 19; Nitrofurantoin macrocrystals, prescribing information, Microbiology (2024)."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3d7d170a614842a7d78a151e",
+    "sourceIndex": 45152,
+    "kind": "practice",
+    "q": "A 78-year-old man with a bioprosthetic aortic valve needs a dental extraction. Amoxicillin previously caused a delayed maculopapular rash without urticaria or systemic symptoms. After a stroke he aspirates even small sips and has no enteral access. Which prophylaxis is appropriate?",
+    "o": [
+      "Azithromycin 500 mg orally",
+      "Cefazolin 1 g intravenously",
+      "Ampicillin 2 g intravenously",
+      "No antibiotic prophylaxis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**For a patient at high risk of endocarditis who cannot take oral medication and has a nonimmediate penicillin allergy, parenteral cefazolin is an option before dental extraction.**\n\n**A. Azithromycin 500 mg orally.** Azithromycin is an oral alternative in penicillin allergy, but his swallowing impairment makes that route unsafe.\n**B. Cefazolin 1 g intravenously.** His delayed rash lacks the immediate hypersensitivity features that preclude cephalosporins. Intravenous cefazolin provides prophylaxis without oral dosing.\n**C. Ampicillin 2 g intravenously.** Ampicillin is an option for patients unable to take oral medication who tolerate penicillins, but he has a documented reaction to amoxicillin.\n**D. No antibiotic prophylaxis.** A prosthetic valve places him in a high-risk group. Extraction breaches the oral mucosa and warrants prophylaxis in this setting.\n\nTrap: Oral azithromycin addresses the drug allergy but leaves the aspiration risk unresolved.\n\nReference · Harrison 22e, Ch. 133, p. 1048.",
+    "ref": "Harrison 22e, Ch. 133, p. 1048",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, p. 1048",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Azithromycin 500 mg orally.** Azithromycin is an oral alternative in penicillin allergy, but his swallowing impairment makes that route unsafe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cefazolin 1 g intravenously.** His delayed rash lacks the immediate hypersensitivity features that preclude cephalosporins. Intravenous cefazolin provides prophylaxis without oral dosing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Ampicillin 2 g intravenously.** Ampicillin is an option for patients unable to take oral medication who tolerate penicillins, but he has a documented reaction to amoxicillin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". No antibiotic prophylaxis.** A prosthetic valve places him in a high-risk group. Extraction breaches the oral mucosa and warrants prophylaxis in this setting."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For a patient at high risk of endocarditis who cannot take oral medication and has a nonimmediate penicillin allergy, parenteral cefazolin is an option before dental extraction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral azithromycin addresses the drug allergy but leaves the aspiration risk unresolved.\n\nReference · Harrison 22e, Ch. 133, p. 1048."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ebe90a4e6ccf069f350e8ce9",
+    "sourceIndex": 45153,
+    "kind": "practice",
+    "q": "A 76-year-old man with a previous mitral valve repair has fever of 38.6°C for ten days. Echocardiography is unrevealing. He has a conjunctival hemorrhage and a positive rheumatoid factor. Which additional finding would establish definite infective endocarditis by the Duke clinical criteria?",
+    "o": [
+      "Enterococcus faecalis in one blood culture set",
+      "Roth spots on fundoscopy",
+      "A congenital bicuspid aortic valve",
+      "Janeway lesions on the palms"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Five distinct minor criteria can establish definite infective endocarditis. An isolated positive culture for a typical organism can supply the missing microbiologic criterion here.**\n\n**A. Enterococcus faecalis in one blood culture set.** A single positive set falls short of the major criterion for this organism. It adds microbiologic evidence to predisposition, fever, vascular and immunologic findings.\n**B. Roth spots on fundoscopy.** Roth spots would supply immunologic evidence if it were missing, but positive rheumatoid factor already fills that category.\n**C. A congenital bicuspid aortic valve.** A bicuspid valve is a predisposing lesion, but the previous mitral repair already supplies that criterion.\n**D. Janeway lesions on the palms.** Janeway lesions are vascular manifestations, as is the conjunctival hemorrhage already observed.\n\nTrap: Janeway lesions are tempting because they suggest endocarditis, but two vascular findings still supply one minor criterion.\n\nReference · Harrison 22e, Ch. 133, pp. 1039, 1040.",
+    "ref": "Harrison 22e, Ch. 133, pp. 1039, 1040",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 133, pp. 1039, 1040",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Enterococcus faecalis in one blood culture set.** A single positive set falls short of the major criterion for this organism. It adds microbiologic evidence to predisposition, fever, vascular and immunologic findings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Roth spots on fundoscopy.** Roth spots would supply immunologic evidence if it were missing, but positive rheumatoid factor already fills that category."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A congenital bicuspid aortic valve.** A bicuspid valve is a predisposing lesion, but the previous mitral repair already supplies that criterion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Janeway lesions on the palms.** Janeway lesions are vascular manifestations, as is the conjunctival hemorrhage already observed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Five distinct minor criteria can establish definite infective endocarditis. An isolated positive culture for a typical organism can supply the missing microbiologic criterion here.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Janeway lesions are tempting because they suggest endocarditis, but two vascular findings still supply one minor criterion.\n\nReference · Harrison 22e, Ch. 133, pp. 1039, 1040."
+      }
+    ]
+  },
+  {
+    "id": "mcq-faf7d94416a42976519cfe84",
+    "sourceIndex": 45154,
+    "kind": "practice",
+    "q": "A 77-year-old woman with fever, confusion and seizures receives intravenous acyclovir. Serum West Nile IgM is positive. MRI shows left temporal inflammation. CSF West Nile IgM and herpes simplex PCR at 18 hours are negative. Which statement best guides care?",
+    "o": [
+      "A repeat CSF herpes simplex PCR is indicated",
+      "Intrathecal herpes simplex antibody testing is preferable now",
+      "The West Nile result supports stopping acyclovir",
+      "The focal lesion warrants brain biopsy now"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**An early negative cerebrospinal fluid (CSF) polymerase chain reaction (PCR) warrants repeat testing when herpes simplex encephalitis remains likely. Serum West Nile immunoglobulin M (IgM) alone does not establish neuroinvasive disease.**\n\n**A. A repeat CSF herpes simplex PCR is indicated.** Temporal lobe inflammation supports herpes simplex encephalitis. Testing during the first 72 hours can miss the infection.\n**B. Intrathecal herpes simplex antibody testing is preferable now.** An antibody index can help when only late samples are available after the first week, but her first specimen was obtained within hours.\n**C. The West Nile result supports stopping acyclovir.** A positive West Nile antibody result in CSF would support neuroinvasive infection, whereas hers is confined to serum. The temporal lesion justifies continued empirical therapy.\n**D. The focal lesion warrants brain biopsy now.** Biopsy is generally reserved for progressive deterioration despite therapy after less invasive studies fail, not a single early negative test.\n\nTrap: Stopping acyclovir on the strength of serum West Nile IgM overlooks that this antibody can persist long after infection.\n\nReference · Harrison 22e, Ch. 142, pp. 1113, 1114, 1115.",
+    "ref": "Harrison 22e, Ch. 142, pp. 1113, 1114, 1115",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch142",
+    "chapterTitle": "Harrison 22e ch. 142 – Encephalitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 142, pp. 1113, 1114, 1115",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". A repeat CSF herpes simplex PCR is indicated.** Temporal lobe inflammation supports herpes simplex encephalitis. Testing during the first 72 hours can miss the infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intrathecal herpes simplex antibody testing is preferable now.** An antibody index can help when only late samples are available after the first week, but her first specimen was obtained within hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The West Nile result supports stopping acyclovir.** A positive West Nile antibody result in CSF would support neuroinvasive infection, whereas hers is confined to serum. The temporal lesion justifies continued empirical therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The focal lesion warrants brain biopsy now.** Biopsy is generally reserved for progressive deterioration despite therapy after less invasive studies fail, not a single early negative test."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An early negative cerebrospinal fluid (CSF) polymerase chain reaction (PCR) warrants repeat testing when herpes simplex encephalitis remains likely. Serum West Nile immunoglobulin M (IgM) alone does not establish neuroinvasive disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stopping acyclovir on the strength of serum West Nile IgM overlooks that this antibody can persist long after infection.\n\nReference · Harrison 22e, Ch. 142, pp. 1113, 1114, 1115."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e77cf964fa727551705540cf",
+    "sourceIndex": 45155,
+    "kind": "practice",
+    "q": "A 68-year-old man on dialysis awaiting kidney transplantation has a positive interferon-gamma release assay after household exposure to drug-susceptible tuberculosis. Evaluation excludes active disease. Transplantation is scheduled in five weeks, with tacrolimus planned. Liver tests are normal. Which plan is preferred?",
+    "o": [
+      "Begin four months of rifampin now",
+      "Repeat screening with a skin test",
+      "Defer treatment until after transplantation",
+      "Begin nine months of isoniazid now"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**When transplantation is imminent, nine months of isoniazid is preferred for latent tuberculosis. Transplantation need not wait for completion of preventive therapy.**\n\n**A. Begin four months of rifampin now.** A short rifampin course fits a longer wait for transplantation. His course would overlap with tacrolimus, whose metabolism rifampin accelerates.\n**B. Repeat screening with a skin test.** Repeat skin testing can reveal boosting after a negative skin test, whereas his blood assay already supports infection.\n**C. Defer treatment until after transplantation.** Deferral can be reasonable when hepatotoxicity makes pretransplant treatment difficult, particularly in liver candidates. He awaits a kidney and has normal liver tests.\n**D. Begin nine months of isoniazid now.** The operation is too close for a short rifampin course to finish beforehand, making isoniazid the preferred regimen.\n\nTrap: Four months of rifampin looks attractive, but induction of tacrolimus metabolism after transplantation can put the graft at risk.\n\nReference · Harrison 22e, Ch. 148, p. 1163.",
+    "ref": "Harrison 22e, Ch. 148, p. 1163",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch148",
+    "chapterTitle": "Harrison 22e ch. 148 – Infections in Transplant Recipients",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 148, p. 1163",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin four months of rifampin now.** A short rifampin course fits a longer wait for transplantation. His course would overlap with tacrolimus, whose metabolism rifampin accelerates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Repeat screening with a skin test.** Repeat skin testing can reveal boosting after a negative skin test, whereas his blood assay already supports infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Defer treatment until after transplantation.** Deferral can be reasonable when hepatotoxicity makes pretransplant treatment difficult, particularly in liver candidates. He awaits a kidney and has normal liver tests."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Begin nine months of isoniazid now.** The operation is too close for a short rifampin course to finish beforehand, making isoniazid the preferred regimen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When transplantation is imminent, nine months of isoniazid is preferred for latent tuberculosis. Transplantation need not wait for completion of preventive therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Four months of rifampin looks attractive, but induction of tacrolimus metabolism after transplantation can put the graft at risk.\n\nReference · Harrison 22e, Ch. 148, p. 1163."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2d84d29a0d46e582c972a77a",
+    "sourceIndex": 45156,
+    "kind": "practice",
+    "q": "A 74-year-old gardener who keeps tropical fish develops tender nodules extending from a finger up the forearm. Over six weeks wrist flexor tenosynovitis impairs his grip. An interferon-gamma release assay for tuberculosis is positive. Which organism best explains these findings?",
+    "o": [
+      "Sporothrix schenckii",
+      "Mycobacterium tuberculosis",
+      "Erysipelothrix rhusiopathiae",
+      "Mycobacterium marinum"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Mycobacterium marinum can spread up an arm and involve the wrist tendons after aquatic exposure. It can also cause a positive interferon-gamma release assay for tuberculosis.**\n\n**A. Sporothrix schenckii.** Gardening and ascending nodules fit sporotrichosis. The combination of wrist tendon disease and a reactive tuberculosis assay favors an aquatic mycobacterium.\n**B. Mycobacterium tuberculosis.** Tuberculous arthritis usually involves a large weight-bearing joint. The blood assay can also react to the organism responsible for this aquatic infection.\n**C. Erysipelothrix rhusiopathiae.** Fish handling can lead to cellulitis from this organism, but the indolent nodular spread with tendon involvement suggests a different infection.\n**D. Mycobacterium marinum.** Fish tanks are a source of infection. Extension into carpal tendons explains why his grip deteriorated as the skin lesions progressed.\n\nTrap: Sporothrix schenckii can produce the same ascending nodules, but the positive interferon-gamma release assay is a further clue to an aquatic mycobacterial infection.\n\nReference · Harrison 22e, Ch. 185, pp. 1416, 1417; Harrison 22e, Ch. 134, p. 1052; Harrison 22e, Ch. 135, p. 1058.",
+    "ref": "Harrison 22e, Ch. 185, pp. 1416, 1417; Harrison 22e, Ch. 134, p. 1052; Harrison 22e, Ch. 135, p. 1058",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch185",
+    "chapterTitle": "Harrison 22e ch. 185 – Nontuberculous Mycobacterial Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 185, pp. 1416, 1417",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sporothrix schenckii.** Gardening and ascending nodules fit sporotrichosis. The combination of wrist tendon disease and a reactive tuberculosis assay favors an aquatic mycobacterium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mycobacterium tuberculosis.** Tuberculous arthritis usually involves a large weight-bearing joint. The blood assay can also react to the organism responsible for this aquatic infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Erysipelothrix rhusiopathiae.** Fish handling can lead to cellulitis from this organism, but the indolent nodular spread with tendon involvement suggests a different infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mycobacterium marinum.** Fish tanks are a source of infection. Extension into carpal tendons explains why his grip deteriorated as the skin lesions progressed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Mycobacterium marinum can spread up an arm and involve the wrist tendons after aquatic exposure. It can also cause a positive interferon-gamma release assay for tuberculosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sporothrix schenckii can produce the same ascending nodules, but the positive interferon-gamma release assay is a further clue to an aquatic mycobacterial infection.\n\nReference · Harrison 22e, Ch. 185, pp. 1416, 1417; Harrison 22e, Ch. 134, p. 1052; Harrison 22e, Ch. 135, p. 1058."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4d25ab7e34d22a7fcfab057d",
+    "sourceIndex": 45157,
+    "kind": "practice",
+    "q": "A 75-year-old woman with follicular lymphoma is about to start rituximab. Hepatitis B surface antigen is negative. Both core and surface antibodies are positive. Aminotransferases are normal. Which hepatitis B management plan is preferred?",
+    "o": [
+      "Begin a primary vaccine series",
+      "Monitor for reactivation without prophylaxis",
+      "Start entecavir before immunotherapy",
+      "Accept the profile as vaccine immunity"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Previous hepatitis B infection warrants antiviral prophylaxis during B-cell depletion even when surface antigen is negative.**\n\n**A. Begin a primary vaccine series.** Vaccination protects susceptible patients. Her core and surface antibodies together suggest previous infection.\n**B. Monitor for reactivation without prophylaxis.** Monitoring may suffice after past infection with lower-risk therapy, but B-cell depletion carries a high risk of reactivation.\n**C. Start entecavir before immunotherapy.** Rituximab causes prolonged B-cell depletion. Entecavir provides prophylaxis against reactivation of her previous infection.\n**D. Accept the profile as vaccine immunity.** Vaccination alone produces surface antibody, whereas her core antibody indicates exposure to the virus.\n\nTrap: Monitoring without prophylaxis overlooks the risk associated with rituximab despite a negative surface antigen.\n\nReference · Harrison 22e, Ch. 79, p. 579; Harrison 22e, Ch. 350, pp. 2646, 2657, 2663; Harrison 22e, Ch. 352, p. 2684.",
+    "ref": "Harrison 22e, Ch. 79, p. 579; Harrison 22e, Ch. 350, pp. 2646, 2657, 2663; Harrison 22e, Ch. 352, p. 2684",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch79",
+    "chapterTitle": "Harrison 22e ch. 79 – Infections in Patients with Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 79, p. 579",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Begin a primary vaccine series.** Vaccination protects susceptible patients. Her core and surface antibodies together suggest previous infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Monitor for reactivation without prophylaxis.** Monitoring may suffice after past infection with lower-risk therapy, but B-cell depletion carries a high risk of reactivation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start entecavir before immunotherapy.** Rituximab causes prolonged B-cell depletion. Entecavir provides prophylaxis against reactivation of her previous infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Accept the profile as vaccine immunity.** Vaccination alone produces surface antibody, whereas her core antibody indicates exposure to the virus."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Previous hepatitis B infection warrants antiviral prophylaxis during B-cell depletion even when surface antigen is negative.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Monitoring without prophylaxis overlooks the risk associated with rituximab despite a negative surface antigen.\n\nReference · Harrison 22e, Ch. 79, p. 579; Harrison 22e, Ch. 350, pp. 2646, 2657, 2663; Harrison 22e, Ch. 352, p. 2684."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8470933eb8b6a063dffa1e79",
+    "sourceIndex": 45158,
+    "kind": "practice",
+    "q": "A 72-year-old woman receiving induction chemotherapy for leukemia has fever. Neutrophils remain at 90/µL. She is stable, with clear lungs and a normal port site. After an unexplained fever resolved on cefepime, she was afebrile for three days on unchanged therapy before fever returned. Which statement best guides management?",
+    "o": [
+      "The timing favors fever related to marrow recovery",
+      "Her fever warrants CT to seek an occult focus",
+      "Her lung examination favors deferring imaging for now",
+      "Her port warrants empirical vancomycin coverage"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Fever returning after several afebrile days on unchanged antibiotics during continued neutropenia is recrudescent fever. It warrants a renewed search for infection, including imaging.**\n\n**A. The timing favors fever related to marrow recovery.** Inflammation can cause fever as neutrophils return, but her count remains profoundly low.\n**B. Her fever warrants CT to seek an occult focus.** Fever returning during persistent neutropenia calls for reassessment of resistant bacterial and fungal coverage. Computed tomography (CT) can help locate an occult focus.\n**C. Her lung examination favors deferring imaging for now.** The value of chest imaging is uncertain at the first fever without respiratory signs. Her fever returned after an afebrile interval, warranting more intensive investigation.\n**D. Her port warrants empirical vancomycin coverage.** A clinically infected catheter site could justify adding vancomycin, but her examination does not suggest a port infection.\n\nTrap: Deferring imaging on the basis of her lung examination overlooks the significance of recurrent fever during profound neutropenia.\n\nReference · Harrison 22e, Ch. 79, pp. 580, 581.",
+    "ref": "Harrison 22e, Ch. 79, pp. 580, 581",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch79",
+    "chapterTitle": "Harrison 22e ch. 79 – Infections in Patients with Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Ch. 79, pp. 580, 581",
+      "outcome": "VERIFIED",
+      "release": "v950",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The timing favors fever related to marrow recovery.** Inflammation can cause fever as neutrophils return, but her count remains profoundly low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her fever warrants CT to seek an occult focus.** Fever returning during persistent neutropenia calls for reassessment of resistant bacterial and fungal coverage. Computed tomography (CT) can help locate an occult focus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her lung examination favors deferring imaging for now.** The value of chest imaging is uncertain at the first fever without respiratory signs. Her fever returned after an afebrile interval, warranting more intensive investigation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her port warrants empirical vancomycin coverage.** A clinically infected catheter site could justify adding vancomycin, but her examination does not suggest a port infection."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Fever returning after several afebrile days on unchanged antibiotics during continued neutropenia is recrudescent fever. It warrants a renewed search for infection, including imaging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Deferring imaging on the basis of her lung examination overlooks the significance of recurrent fever during profound neutropenia.\n\nReference · Harrison 22e, Ch. 79, pp. 580, 581."
+      }
+    ]
   }
 ]
