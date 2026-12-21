@@ -23506,17 +23506,17 @@
     "kind": "practice",
     "q": "בן 80 מרותק למיטה ומוגדר סיעודי בקביעות לאחר שבץ. בתום טיפול בזיהום מצבו יציב, אך הוא זקוק להמודיאליזה קבועה ולטיפול סיעודי מיומן. אין צפי לשיפור תפקודי ולא ניתן לטפל בו בבית. איזו מסגרת מתאימה לו?",
     "o": [
-      "למחלקה לסיעוד מורכב",
-      "למחלקה תת־אקוטית",
-      "למחלקה לשיקום גריאטרי",
-      "למחלקה סיעודית רגילה"
+      "מחלקה לסיעוד מורכב",
+      "מחלקה תת־אקוטית",
+      "מחלקה לשיקום גריאטרי",
+      "מחלקה סיעודית רגילה"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**הצורך בהמודיאליזה קבועה אצל מטופל סיעודי מצדיק סיווג כסיעודי מורכב גם כשהוא יציב בין הטיפולים.**\n\n**א. למחלקה לסיעוד מורכב.** הטיפול הקבוע בדיאליזה מצטרף לתלות הסיעודית ומחייב מסגרת המתאימה לעומס הטיפולי הנוסף.\n**ב. למחלקה תת־אקוטית.** הזיהום חלף והצורך העיקרי בטיפול מתמשך, ולא בניטור קצר לאחר מחלה חריפה.\n**ג. למחלקה לשיקום גריאטרי.** שבץ יכול להצדיק שיקום, אך כאן התלות קבועה ואין צפי לחזרה מלאה או חלקית לתפקוד.\n**ד. למחלקה סיעודית רגילה.** יציבות בין טיפולי ההמודיאליזה אינה מבטלת את הצורך הקבוע בטיפול המורכב הנוסף.\n\nמלכודת: מחלקה סיעודית רגילה אינה מספיקה רק משום שהזיהום חלף, שכן נותר צורך קבוע בהמודיאליזה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.5 ו־5, עמ׳ 2–3, ונוהל 0.2.1, הגדרות 7–9, עמ׳ 3–4.",
+    "explanation": "**הצורך בהמודיאליזה קבועה אצל מטופל סיעודי מצדיק סיווג כסיעודי מורכב גם כשהוא יציב בין הטיפולים.**\n\n**א. מחלקה לסיעוד מורכב.** הטיפול הקבוע בדיאליזה מצטרף לתלות הסיעודית ומחייב מסגרת המתאימה לעומס הטיפולי הנוסף.\n**ב. מחלקה תת־אקוטית.** הזיהום חלף והצורך העיקרי בטיפול מתמשך, ולא בניטור קצר לאחר מחלה חריפה.\n**ג. מחלקה לשיקום גריאטרי.** שבץ יכול להצדיק שיקום, אך כאן התלות קבועה ואין צפי לחזרה מלאה או חלקית לתפקוד.\n**ד. מחלקה סיעודית רגילה.** יציבות בין טיפולי ההמודיאליזה אינה מבטלת את הצורך הקבוע בטיפול המורכב הנוסף.\n\nמלכודת: מחלקה סיעודית רגילה אינה מספיקה רק משום שהזיהום חלף, שכן נותר צורך קבוע בהמודיאליזה.\n\nאסמכתא · משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.5 ו־5, עמ׳ 2–3, ונוהל 0.2.1, הגדרות 7–9, עמ׳ 3–4.",
     "ref": "משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.5 ו־5, עמ׳ 2–3, ונוהל 0.2.1, הגדרות 7–9, עמ׳ 3–4",
     "images": [],
     "topic": 35,
@@ -23528,37 +23528,37 @@
       "source": "משרד הבריאות",
       "locator": "משרד הבריאות, חוזר מינהל רפואה 4/2010, סעיפים 4.1–4.3.5 ו־5, עמ׳ 2–3, ונוהל 0.2.1, הגדרות 7–9, עמ׳ 3–4",
       "outcome": "VERIFIED",
-      "release": "practice-cover-18",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:34:48+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". למחלקה לסיעוד מורכב.** הטיפול הקבוע בדיאליזה מצטרף לתלות הסיעודית ומחייב מסגרת המתאימה לעומס הטיפולי הנוסף."
+          "body": ". מחלקה לסיעוד מורכב.** הטיפול הקבוע בדיאליזה מצטרף לתלות הסיעודית ומחייב מסגרת המתאימה לעומס הטיפולי הנוסף."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". למחלקה תת־אקוטית.** הזיהום חלף והצורך העיקרי בטיפול מתמשך, ולא בניטור קצר לאחר מחלה חריפה."
+          "body": ". מחלקה תת־אקוטית.** הזיהום חלף והצורך העיקרי בטיפול מתמשך, ולא בניטור קצר לאחר מחלה חריפה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". למחלקה לשיקום גריאטרי.** שבץ יכול להצדיק שיקום, אך כאן התלות קבועה ואין צפי לחזרה מלאה או חלקית לתפקוד."
+          "body": ". מחלקה לשיקום גריאטרי.** שבץ יכול להצדיק שיקום, אך כאן התלות קבועה ואין צפי לחזרה מלאה או חלקית לתפקוד."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". למחלקה סיעודית רגילה.** יציבות בין טיפולי ההמודיאליזה אינה מבטלת את הצורך הקבוע בטיפול המורכב הנוסף."
+          "body": ". מחלקה סיעודית רגילה.** יציבות בין טיפולי ההמודיאליזה אינה מבטלת את הצורך הקבוע בטיפול המורכב הנוסף."
         }
       ]
     ],
@@ -46720,8 +46720,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**An abrupt decline over a day in dementia is delirium, and infection in dementia often presents without fever or leukocytosis. Crackles, a respiratory rate of 24 and a saturation of 93% point first to the lungs.**\n\n**A. Lumbar puncture for meningitis.** Spinal fluid is examined when fever or meningism raises meningitis or encephalitis. She is afebrile at 36.3°C without neck stiffness.\n**B. Chest radiograph for pneumonia.** Bibasilar crackles, a respiratory rate of 24 and a saturation of 93% point to pneumonia, which often presents without fever or leukocytosis in dementia.\n**C. Electroencephalography for seizures.** Electroencephalography is kept for suspected nonconvulsive seizures, such as staring or twitching spells, or when basic tests find no cause. Her chest findings already point to a likelier cause.\n**D. Urinalysis for urinary infection.** Urine testing is targeted when there are urinary symptoms or new incontinence. She is continent as usual, and bacteriuria without symptoms is common in older women and would mislead.\n\nTrap: Urinalysis for urinary infection tempts as a routine delirium screen, but she has no urinary change, and her crackles and saturation point to the chest.\n\nReference · Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889",
+    "explanation": "**An abrupt decline over a day in dementia is delirium, and infection in dementia often presents without fever or leukocytosis. Crackles, a respiratory rate of 24 and a saturation of 93% point first to the lungs.**\n\n**A. Lumbar puncture for meningitis.** Spinal fluid is examined when fever or meningism raises meningitis or encephalitis. She is afebrile at 36.3°C without neck stiffness.\n**B. Chest radiograph for pneumonia.** Bibasilar crackles, a respiratory rate of 24 and a saturation of 93% point to pneumonia, which often presents without fever or leukocytosis in dementia.\n**C. Electroencephalography for seizures.** Electroencephalography is kept for suspected nonconvulsive seizures, such as staring or twitching spells, or when basic tests find no cause. Her chest findings already point to a likelier cause.\n**D. Urinalysis for urinary infection.** Urine testing is targeted when there are urinary symptoms or new incontinence. She is continent as usual, and bacteriuria without symptoms is common in older women and would mislead.\n\nTrap: Urinalysis for urinary infection tempts as a routine delirium screen, but she has no urinary change, and her crackles and saturation point to the chest.\n\nReference · Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889 and Hazzard 8e, Ch. 106, p. 1699.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889 and Hazzard 8e, Ch. 106, p. 1699",
     "images": [],
     "topic": 39,
     "law": false,
@@ -46730,7 +46730,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889",
+      "locator": "Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889 and Hazzard 8e, Ch. 106, p. 1699",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -46791,7 +46791,7 @@
         ]
       },
       {
-        "text": "\nTrap: Urinalysis for urinary infection tempts as a routine delirium screen, but she has no urinary change, and her crackles and saturation point to the chest.\n\nReference · Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889."
+        "text": "\nTrap: Urinalysis for urinary infection tempts as a routine delirium screen, but she has no urinary change, and her crackles and saturation point to the chest.\n\nReference · Hazzard 8e, Ch. 58, pp. 881–882, 885–886, 889 and Hazzard 8e, Ch. 106, p. 1699."
       }
     ],
     "content_changed": true
@@ -47463,8 +47463,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Capacity is specific to each decision. A person with dementia who cannot compare treatments may still understand and choose who will decide for her, and should name that person now.**\n\n**A. Defer planning until she recovers.** Deferral fits delirium, with fluctuating attention after the pneumonia. Her attention is steady, and progressing dementia may remove the chance to plan.\n**B. Have her sign a treatment directive.** A treatment-specific directive needs the ability to understand and compare the treatments it lists. She cannot compare ventilation with ward care.\n**C. Apply for a court-appointed guardian.** Guardianship fits a person who cannot understand or choose anyone to act for her. She can still choose her daughter herself, the less restrictive route.\n**D. Have her appoint a health proxy.** She understands that her daughter would speak for her and says why she trusts her, which is the capacity needed to name a proxy even though she cannot weigh treatments.\n\nTrap: Apply for a court-appointed guardian tempts because she cannot weigh treatment choices, but naming a proxy needs only that she understands the role and whom she trusts, which she shows.\n\nReference · Hazzard 8e, Ch. 7, pp. 113, 114 and Sudore et al., J Pain Symptom Manage 2017, PMID 28062339, Results.",
-    "ref": "Hazzard 8e, Ch. 7, pp. 113, 114 and Sudore et al., J Pain Symptom Manage 2017, PMID 28062339, Results",
+    "explanation": "**Capacity is specific to each decision. A person with dementia who cannot compare treatments may still understand and choose who will decide for her, and should name that person now.**\n\n**A. Defer planning until she recovers.** Deferral fits delirium, with fluctuating attention after the pneumonia. Her attention is steady, and progressing dementia may remove the chance to plan.\n**B. Have her sign a treatment directive.** A treatment-specific directive needs the ability to understand and compare the treatments it lists. She cannot compare ventilation with ward care.\n**C. Apply for a court-appointed guardian.** Guardianship fits a person who cannot understand or choose anyone to act for her. She can still choose her daughter herself, the less restrictive route.\n**D. Have her appoint a health proxy.** She understands that her daughter would speak for her and says why she trusts her, which is the capacity needed to name a proxy even though she cannot weigh treatments.\n\nTrap: Apply for a court-appointed guardian tempts because she cannot weigh treatment choices, but naming a proxy needs only that she understands the role and whom she trusts, which she shows.\n\nReference · Hazzard 8e, Ch. 7, pp. 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, and Moye et al., capacity to appoint a healthcare proxy, PMC4859336, Abstract.",
+    "ref": "Hazzard 8e, Ch. 7, pp. 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, and Moye et al., capacity to appoint a healthcare proxy, PMC4859336, Abstract",
     "images": [],
     "topic": 34,
     "law": true,
@@ -47473,7 +47473,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 7, pp. 113, 114 and Sudore et al., J Pain Symptom Manage 2017, PMID 28062339, Results",
+      "locator": "Hazzard 8e, Ch. 7, pp. 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, and Moye et al., capacity to appoint a healthcare proxy, PMC4859336, Abstract",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -47534,7 +47534,7 @@
         ]
       },
       {
-        "text": "\nTrap: Apply for a court-appointed guardian tempts because she cannot weigh treatment choices, but naming a proxy needs only that she understands the role and whom she trusts, which she shows.\n\nReference · Hazzard 8e, Ch. 7, pp. 113, 114 and Sudore et al., J Pain Symptom Manage 2017, PMID 28062339, Results."
+        "text": "\nTrap: Apply for a court-appointed guardian tempts because she cannot weigh treatment choices, but naming a proxy needs only that she understands the role and whom she trusts, which she shows.\n\nReference · Hazzard 8e, Ch. 7, pp. 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, and Moye et al., capacity to appoint a healthcare proxy, PMC4859336, Abstract."
       }
     ],
     "content_changed": true
@@ -47835,8 +47835,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A proxy's authority begins only when the patient loses capacity for the decision. She explains her options, their outcomes and her reasons, so she decides despite her dementia and her son's appointment.**\n\n**A. Her son, her appointed proxy.** Her appointment of him takes effect only once she cannot decide for herself. He would decide had she been unable to explain her options or her reasons.\n**B. The patient herself.** She understands her options, appreciates their likely outcomes and reasons about intensive care, so she has capacity for this decision and mild dementia does not remove it.\n**C. The treating physician.** The physician decides in her best interests only when she lacks capacity and no proxy or directive can be reached in time. She can decide for herself.\n**D. A court-appointed guardian.** A guardian is sought when a patient without capacity has no proxy or family able to act. She has capacity and a named proxy.\n\nTrap: Her son as her appointed proxy tempts because she named him and has dementia, but a proxy acts only after she loses capacity, and she can still explain her choice.\n\nReference · Hazzard 8e, Ch. 7, pp. 111, 113, 114 and NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14.",
-    "ref": "Hazzard 8e, Ch. 7, pp. 111, 113, 114 and NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14",
+    "explanation": "**A proxy's authority begins only when the patient loses capacity for the decision. She explains her options, their outcomes and her reasons, so she decides despite her dementia and her son's appointment.**\n\n**A. Her son, her appointed proxy.** Her appointment of him takes effect only once she cannot decide for herself. He would decide had she been unable to explain her options or her reasons.\n**B. The patient herself.** She understands her options, appreciates their likely outcomes and reasons about intensive care, so she has capacity for this decision and mild dementia does not remove it.\n**C. The treating physician.** The physician decides in her best interests only when she lacks capacity and no proxy or directive can be reached in time. She can decide for herself.\n**D. A court-appointed guardian.** A guardian is sought when a patient without capacity has no proxy or family able to act. She has capacity and a named proxy.\n\nTrap: Her son as her appointed proxy tempts because she named him and has dementia, but a proxy acts only after she loses capacity, and she can still explain her choice.\n\nReference · Hazzard 8e, Ch. 7, pp. 111, 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14, and Israeli Patient’s Rights Law 1996, section 15, p. 15.",
+    "ref": "Hazzard 8e, Ch. 7, pp. 111, 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14, and Israeli Patient’s Rights Law 1996, section 15, p. 15",
     "images": [],
     "topic": 34,
     "law": false,
@@ -47898,13 +47898,13 @@
         ]
       },
       {
-        "text": "\nTrap: Her son as her appointed proxy tempts because she named him and has dementia, but a proxy acts only after she loses capacity, and she can still explain her choice.\n\nReference · Hazzard 8e, Ch. 7, pp. 111, 113, 114 and NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14."
+        "text": "\nTrap: Her son as her appointed proxy tempts because she named him and has dementia, but a proxy acts only after she loses capacity, and she can still explain her choice.\n\nReference · Hazzard 8e, Ch. 7, pp. 111, 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14, and Israeli Patient’s Rights Law 1996, section 15, p. 15."
       }
     ],
     "content_changed": true,
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 7, pp. 111, 113, 114 and NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14",
+      "locator": "Hazzard 8e, Ch. 7, pp. 111, 113, 114, Hazzard 8e, Ch. 10, p. 152, Hazzard 8e, Ch. 26, pp. 365, 366, NICE NG197, Shared Decision Making, recommendations 1.2.3, 1.2.10 and 1.2.14, and Israeli Patient’s Rights Law 1996, section 15, p. 15",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -51107,7 +51107,7 @@
     "kind": "practice",
     "q": "An 88-year-old taking bisoprolol begins supervised treadmill exercise for deconditioning after a stroke. During comfortable walking his pulse is 72 beats/min and during demanding uphill walking it is 76 beats/min. Which measure should guide the initial aerobic workload?",
     "o": [
-      "Rated perceived effort",
+      "Rating of perceived exertion",
       "Ischemic threshold",
       "Heart rate reserve",
       "Claudication intensity"
@@ -51117,7 +51117,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Beta blockade can blunt the heart rate response to exercise. A perceived exertion scale helps adjust aerobic intensity when pulse changes poorly reflect the work performed.**\n\n**A. Rated perceived effort.** The small pulse response across different workloads limits pulse-based dosing. A scale such as the Borg scale captures the effort he experiences.\n**B. Ischemic threshold.** A reproducible workload provoking angina would establish a safety ceiling. His history gives no indication of exercise-induced ischemia.\n**C. Heart rate reserve.** This approach works when heart rate tracks the workload reliably. His pulse varies little despite a marked change in effort on bisoprolol.\n**D. Claudication intensity.** Calf discomfort can guide walking intervals for symptomatic peripheral arterial disease. The problem here is exercise dosing after deconditioning.\n\nTrap: Heart rate reserve is useful for many aerobic prescriptions, but the muted pulse response makes an effort rating more informative here.\n\nReference · Hazzard 8e, Ch. 54, pp. 813, 814 and Izquierdo et al., ICFSR Global Consensus 2025, Aerobic training, and Mytinger et al. 2020, Exercise Prescription Guidelines, sections 4.2 and 4.3.",
+    "explanation": "**Beta blockade can blunt the heart rate response to exercise. A perceived exertion scale helps adjust aerobic intensity when pulse changes poorly reflect the work performed.**\n\n**A. Rating of perceived exertion.** The small pulse response across different workloads limits pulse-based dosing. A scale such as the Borg scale captures the effort he experiences.\n**B. Ischemic threshold.** A reproducible workload provoking angina would establish a safety ceiling. His history gives no indication of exercise-induced ischemia.\n**C. Heart rate reserve.** This approach works when heart rate tracks the workload reliably. His pulse varies little despite a marked change in effort on bisoprolol.\n**D. Claudication intensity.** Calf discomfort can guide walking intervals for symptomatic peripheral arterial disease. The problem here is exercise dosing after deconditioning.\n\nTrap: Heart rate reserve is useful for many aerobic prescriptions, but the muted pulse response makes an effort rating more informative here.\n\nReference · Hazzard 8e, Ch. 54, pp. 813, 814 and Izquierdo et al., ICFSR Global Consensus 2025, Aerobic training, and Mytinger et al. 2020, Exercise Prescription Guidelines, sections 4.2 and 4.3.",
     "ref": "Hazzard 8e, Ch. 54, pp. 813, 814 and Izquierdo et al., ICFSR Global Consensus 2025, Aerobic training, and Mytinger et al. 2020, Exercise Prescription Guidelines, sections 4.2 and 4.3",
     "images": [],
     "topic": 36,
@@ -51131,15 +51131,15 @@
       "locator": "Ch. 54, pp. 813, 814 and Izquierdo et al., ICFSR Global Consensus 2025, Aerobic training, and Mytinger et al. 2020, Exercise Prescription Guidelines, sections 4.2 and 4.3",
       "outcome": "VERIFIED",
       "route": "practice-cover",
-      "release": "v806-audit",
-      "changedAt": "2026-12-16T00:39:10+00:00"
+      "release": "oldest300",
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Rated perceived effort.** The small pulse response across different workloads limits pulse-based dosing. A scale such as the Borg scale captures the effort he experiences."
+          "body": ". Rating of perceived exertion.** The small pulse response across different workloads limits pulse-based dosing. A scale such as the Borg scale captures the effort he experiences."
         }
       ],
       [
@@ -51676,8 +51676,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Peroneal stimulation lifts the foot only through an intact lower motor neuron, so denervated dorsiflexors cannot respond. With normal calf tone and a full passive range, a brace gives clearance.**\n\n**A. Peroneal nerve stimulator.** Stimulation lifts the foot when the stroke spares the peroneal nerve and its muscle. His tibialis anterior is denervated, so it cannot respond to stimulation.\n**B. Calf botulinum toxin.** Injection fits toe drag from spastic plantarflexors. His calf tone is normal, so there is no spasticity to treat.\n**C. Ankle-foot orthosis.** A brace holds the ankle up during swing whatever the state of the nerve, and his passive dorsiflexion to 10 degrees lets it fit without prior stretching.\n**D. Serial ankle casting.** Casting stretches a fixed plantarflexion contracture before a brace can fit. His passive dorsiflexion reaches 10 degrees, so there is no contracture.\n\nTrap: Peroneal nerve stimulator tempts as the modern alternative to a brace, but it needs an intact nerve, and his tibialis anterior is denervated.\n\nReference · Hazzard 8e, Ch. 55, p. 826.",
-    "ref": "Hazzard 8e, Ch. 55, p. 826",
+    "explanation": "**Peroneal stimulation lifts the foot only through an intact lower motor neuron, so denervated dorsiflexors cannot respond. With normal calf tone and a full passive range, a brace gives clearance.**\n\n**A. Peroneal nerve stimulator.** Stimulation lifts the foot when the stroke spares the peroneal nerve and its muscle. His tibialis anterior is denervated, so it cannot respond to stimulation.\n**B. Calf botulinum toxin.** Injection fits toe drag from spastic plantarflexors. His calf tone is normal, so there is no spasticity to treat.\n**C. Ankle-foot orthosis.** A brace holds the ankle up during swing whatever the state of the nerve, and his passive dorsiflexion to 10 degrees lets it fit without prior stretching.\n**D. Serial ankle casting.** Casting stretches a fixed plantarflexion contracture before a brace can fit. His passive dorsiflexion reaches 10 degrees, so there is no contracture.\n\nTrap: Peroneal nerve stimulator tempts as the modern alternative to a brace, but it needs an intact nerve, and his tibialis anterior is denervated.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 829, NICE HTG178, Functional electrical stimulation for drop foot, PDF p. 5, Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 33, and Australian stroke management guidance, contractures, PDF p. 103.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 826, 829, NICE HTG178, Functional electrical stimulation for drop foot, PDF p. 5, Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 33, and Australian stroke management guidance, contractures, PDF p. 103",
     "images": [],
     "topic": 36,
     "law": false,
@@ -51687,7 +51687,7 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 55, p. 826",
+      "locator": "Hazzard 8e, Ch. 55, pp. 826, 829, NICE HTG178, Functional electrical stimulation for drop foot, PDF p. 5, Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 33, and Australian stroke management guidance, contractures, PDF p. 103",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -51748,7 +51748,7 @@
         ]
       },
       {
-        "text": "\nTrap: Peroneal nerve stimulator tempts as the modern alternative to a brace, but it needs an intact nerve, and his tibialis anterior is denervated.\n\nReference · Hazzard 8e, Ch. 55, p. 826."
+        "text": "\nTrap: Peroneal nerve stimulator tempts as the modern alternative to a brace, but it needs an intact nerve, and his tibialis anterior is denervated.\n\nReference · Hazzard 8e, Ch. 55, pp. 826, 829, NICE HTG178, Functional electrical stimulation for drop foot, PDF p. 5, Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, PDF p. 33, and Australian stroke management guidance, contractures, PDF p. 103."
       }
     ],
     "content_changed": true
@@ -51769,8 +51769,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Weakness that appears in warm water and recovers after cooling is heat sensitivity in multiple sclerosis, so cooler water lets training continue. A pool of 26.5 to 30 °C keeps buoyancy while limiting heat load.**\n\n**A. Move sessions to a 28 °C pool.** Her weakness reverses within an hour of leaving warm water, the pattern of heat sensitivity, and 28 °C lies within the range advised for multiple sclerosis. The water still unloads her painful knees.\n**B. Keep 34 °C with 10-minute sessions.** Her legs weaken within 5 minutes, so even 10-minute sessions at 34 °C would bring on the weakness. Shorter sessions would fit if weakness appeared only late in a long session.\n**C. Replace pool work with cane walking.** Knee pain limits her to short walks on land, so land training loses the buoyancy that lets her walk. It would suit her if her knees did not limit walking on land.\n**D. Pause therapy for a relapse workup.** A relapse lasts days, whereas her weakness clears within an hour of leaving the water. A workup would fit weakness that persisted for days after a session.\n\nTrap: Keeping 34 °C with 10-minute sessions tempts, but her weakness starts within 5 minutes, so cooler water is what removes the trigger.\n\nReference · Hazzard 8e, Ch. 55, p. 826 and Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3.",
-    "ref": "Hazzard 8e, Ch. 55, p. 826 and Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3",
+    "explanation": "**Weakness that appears in warm water and recovers after cooling is heat sensitivity in multiple sclerosis, so cooler water lets training continue. A pool of 26.5 to 30 °C keeps buoyancy while limiting heat load.**\n\n**A. Move sessions to a 28 °C pool.** Her weakness reverses within an hour of leaving warm water, the pattern of heat sensitivity, and 28 °C lies within the range advised for multiple sclerosis. The water still unloads her painful knees.\n**B. Keep 34 °C with 10-minute sessions.** Her legs weaken within 5 minutes, so even 10-minute sessions at 34 °C would bring on the weakness. Shorter sessions would fit if weakness appeared only late in a long session.\n**C. Replace pool work with cane walking.** Knee pain limits her to short walks on land, so land training loses the buoyancy that lets her walk. It would suit her if her knees did not limit walking on land.\n**D. Pause therapy for a relapse workup.** A relapse lasts days, whereas her weakness clears within an hour of leaving the water. A workup would fit weakness that persisted for days after a session.\n\nTrap: Keeping 34 °C with 10-minute sessions tempts, but her weakness starts within 5 minutes, so cooler water is what removes the trigger.\n\nReference · Hazzard 8e, Ch. 55, p. 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2.",
+    "ref": "Hazzard 8e, Ch. 55, p. 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2",
     "images": [],
     "topic": 36,
     "law": false,
@@ -51779,7 +51779,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 55, p. 826 and Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3",
+      "locator": "Hazzard 8e, Ch. 55, p. 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -51840,7 +51840,7 @@
         ]
       },
       {
-        "text": "\nTrap: Keeping 34 °C with 10-minute sessions tempts, but her weakness starts within 5 minutes, so cooler water is what removes the trigger.\n\nReference · Hazzard 8e, Ch. 55, p. 826 and Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3."
+        "text": "\nTrap: Keeping 34 °C with 10-minute sessions tempts, but her weakness starts within 5 minutes, so cooler water is what removes the trigger.\n\nReference · Hazzard 8e, Ch. 55, p. 826, Aquatic Exercise Association, Standards and Guidelines for Aquatic Fitness Programming 2026, Water Temperature, p. 3, and review of multiple sclerosis relapse, PMC8780774, sections 2.1 and 2.2."
       }
     ],
     "content_changed": true
@@ -84619,8 +84619,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Home-based primary care provides longitudinal medical management for people who are effectively homebound with chronic conditions. He cannot reach a clinic without an ambulance, and his needs are ongoing rather than acute or rehabilitative.**\n\n**A. Outpatient geriatric clinic.** Clinic follow-up would be the answer if he could travel. Needing two people and an ambulance to leave home makes regular clinic attendance impractical.\n**B. Further home rehabilitation.** Another course would fit a new decline in function or continuing gains. He has plateaued, and his remaining need is medical review.\n**C. Hospital-at-home admission.** This replaces an acute hospital stay during an exacerbation such as decompensated heart failure. His heart failure is stable.\n**D. Home-based primary care.** It brings continuing review of his diuretic, weight and chronic conditions to a patient who is homebound, a long-term need that clinic follow-up cannot meet.\n\nTrap: Hospital-at-home admission also brings a physician to the home, but it serves an acute episode, and his heart failure is stable.\n\nReference · Hazzard 8e, Ch. 14, pp. 201, 202 and Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243.",
-    "ref": "Hazzard 8e, Ch. 14, pp. 201, 202 and Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243",
+    "explanation": "**Home-based primary care provides longitudinal medical management for people who are effectively homebound with chronic conditions. He cannot reach a clinic without an ambulance, and his needs are ongoing rather than acute or rehabilitative.**\n\n**A. Outpatient geriatric clinic.** Clinic follow-up would be the answer if he could travel. Needing two people and an ambulance to leave home makes regular clinic attendance impractical.\n**B. Further home rehabilitation.** Another course would fit a new decline in function or continuing gains. He has plateaued, and his remaining need is medical review.\n**C. Hospital-at-home admission.** This replaces an acute hospital stay during an exacerbation such as decompensated heart failure. His heart failure is stable.\n**D. Home-based primary care.** It brings continuing review of his diuretic, weight and chronic conditions to a patient who is homebound, a long-term need that clinic follow-up cannot meet.\n\nTrap: Hospital-at-home admission also brings a physician to the home, but it serves an acute episode, and his heart failure is stable.\n\nReference · Hazzard 8e, Ch. 14, pp. 201, 202, Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243, and Hazzard 8e, Ch. 55, p. 821.",
+    "ref": "Hazzard 8e, Ch. 14, pp. 201, 202, Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243, and Hazzard 8e, Ch. 55, p. 821",
     "images": [],
     "topic": 35,
     "law": false,
@@ -84629,7 +84629,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 14, pp. 201, 202 and Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243",
+      "locator": "Hazzard 8e, Ch. 14, pp. 201, 202, Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243, and Hazzard 8e, Ch. 55, p. 821",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -84690,7 +84690,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hospital-at-home admission also brings a physician to the home, but it serves an acute episode, and his heart failure is stable.\n\nReference · Hazzard 8e, Ch. 14, pp. 201, 202 and Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243."
+        "text": "\nTrap: Hospital-at-home admission also brings a physician to the home, but it serves an acute episode, and his heart failure is stable.\n\nReference · Hazzard 8e, Ch. 14, pp. 201, 202, Hazzard 8e, Ch. 17, pp. 238, 240, 242 and 243, and Hazzard 8e, Ch. 55, p. 821."
       }
     ],
     "content_changed": true
@@ -85081,8 +85081,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**At discharge she must reach a bed and a toilet safely without help. She cannot manage stairs alone, so sleeping and toileting must move to the floor where she walks independently.**\n\n**A. Second banister on the stairs.** A second rail would be enough if she could climb safely holding rails. She still needs a person beside her on stairs, so a rail alone does not make them safe.\n**B. Perching stool in the kitchen.** A stool suits someone who cannot stand long enough to prepare meals. Her barrier is the stairs to her bedroom and toilet, not standing tolerance.\n**C. Raised seat over the toilet.** This helps someone who cannot rise from a low toilet. She transfers independently, and her toilet is upstairs, out of her reach alone.\n**D. Downstairs bed with commode.** With a bed and commode on the ground floor she uses only level walking and transfers, which she manages alone. She can go home while stair practice continues.\n\nTrap: A second banister on the stairs looks like the direct answer to a stair problem, but she still needs another person beside her, so the stairs remain unsafe alone.\n\nReference · Hazzard 8e, Ch. 53, p. 798 and NICE NG27, recommendations 1.5.15 and 1.5.18.",
-    "ref": "Hazzard 8e, Ch. 53, p. 798 and NICE NG27, recommendations 1.5.15 and 1.5.18",
+    "explanation": "**At discharge she must reach a bed and a toilet safely without help. She cannot manage stairs alone, so sleeping and toileting must move to the floor where she walks independently.**\n\n**A. Second banister on the stairs.** A second rail would be enough if she could climb safely holding rails. She still needs a person beside her on stairs, so a rail alone does not make them safe.\n**B. Perching stool in the kitchen.** A stool suits someone who cannot stand long enough to prepare meals. Her barrier is the stairs to her bedroom and toilet, not standing tolerance.\n**C. Raised seat over the toilet.** This helps someone who cannot rise from a low toilet. She transfers independently, and her toilet is upstairs, out of her reach alone.\n**D. Downstairs bed with commode.** With a bed and commode on the ground floor she uses only level walking and transfers, which she manages alone. She can go home while stair practice continues.\n\nTrap: A second banister on the stairs looks like the direct answer to a stair problem, but she still needs another person beside her, so the stairs remain unsafe alone.\n\nReference · Hazzard 8e, Ch. 53, p. 798, Hazzard 8e, Ch. 55, p. 829, NICE NG27, recommendations 1.5.15 and 1.5.18, and American Lung Association, Learning to Live with COPD 2026, PDF p. 44.",
+    "ref": "Hazzard 8e, Ch. 53, p. 798, Hazzard 8e, Ch. 55, p. 829, NICE NG27, recommendations 1.5.15 and 1.5.18, and American Lung Association, Learning to Live with COPD 2026, PDF p. 44",
     "images": [],
     "topic": 35,
     "law": false,
@@ -85091,7 +85091,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 53, p. 798 and NICE NG27, recommendations 1.5.15 and 1.5.18",
+      "locator": "Hazzard 8e, Ch. 53, p. 798, Hazzard 8e, Ch. 55, p. 829, NICE NG27, recommendations 1.5.15 and 1.5.18, and American Lung Association, Learning to Live with COPD 2026, PDF p. 44",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -85152,7 +85152,7 @@
         ]
       },
       {
-        "text": "\nTrap: A second banister on the stairs looks like the direct answer to a stair problem, but she still needs another person beside her, so the stairs remain unsafe alone.\n\nReference · Hazzard 8e, Ch. 53, p. 798 and NICE NG27, recommendations 1.5.15 and 1.5.18."
+        "text": "\nTrap: A second banister on the stairs looks like the direct answer to a stair problem, but she still needs another person beside her, so the stairs remain unsafe alone.\n\nReference · Hazzard 8e, Ch. 53, p. 798, Hazzard 8e, Ch. 55, p. 829, NICE NG27, recommendations 1.5.15 and 1.5.18, and American Lung Association, Learning to Live with COPD 2026, PDF p. 44."
       }
     ],
     "content_changed": true
@@ -96891,8 +96891,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**When hypercalcemia persists after rehydration, intact parathyroid hormone is measured first, because whether it is suppressed decides every later test.**\n\n**A. Intact parathyroid hormone.** A high or inappropriately normal result points to a parathyroid cause, while a suppressed one sends the search to her cancer and supplements.\n**B. Parathyroid hormone-related peptide.** A suppressed intact hormone would make this the next test, given her squamous lung cancer and possible humoral hypercalcemia. Ordered first, it skips that step.\n**C. Serum 25-hydroxyvitamin D.** A suppressed intact hormone with a normal related peptide in a supplement user would make this the next test, to detect vitamin D toxicity. Ordered first, it cannot place the cause.\n**D. Urinary calcium and creatinine.** These help separate familial hypocalciuric hypercalcemia once hormone-dependent hypercalcemia is established. Her thiazide also lowers urinary calcium and would confound the result.\n\nTrap: Parathyroid hormone-related peptide is tempting given the cancer history. The normal response of the parathyroids to high calcium is suppression, which has yet to be demonstrated.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, p. 1538, evaluation of hypercalcemia and Table 97-9.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, p. 1538, evaluation of hypercalcemia and Table 97-9",
+    "explanation": "**When hypercalcemia persists after rehydration, intact parathyroid hormone is measured first, because whether it is suppressed decides every later test.**\n\n**A. Intact parathyroid hormone.** A high or inappropriately normal result points to a parathyroid cause, while a suppressed one sends the search to her cancer and supplements.\n**B. Parathyroid hormone-related peptide.** A suppressed intact hormone would make this the next test, given her squamous lung cancer and possible humoral hypercalcemia. Ordered first, it skips that step.\n**C. Serum 25-hydroxyvitamin D.** A suppressed intact hormone with a normal related peptide in a supplement user would make this the next test, to detect vitamin D toxicity. Ordered first, it cannot place the cause.\n**D. Urinary calcium and creatinine.** These help separate familial hypocalciuric hypercalcemia once hormone-dependent hypercalcemia is established. Her thiazide also lowers urinary calcium and would confound the result.\n\nTrap: Parathyroid hormone-related peptide is tempting given the cancer history. The normal response of the parathyroids to high calcium is suppression, which has yet to be demonstrated.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, pp. 1538, 1540, evaluation of hypercalcemia and Table 97-9, and FDA lisinopril and hydrochlorothiazide labeling 2026, General Precautions.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, pp. 1538, 1540, evaluation of hypercalcemia and Table 97-9, and FDA lisinopril and hydrochlorothiazide labeling 2026, General Precautions",
     "images": [],
     "topic": 5,
     "law": false,
@@ -96901,7 +96901,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, p. 1538, evaluation of hypercalcemia and Table 97-9",
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, pp. 1538, 1540, evaluation of hypercalcemia and Table 97-9, and FDA lisinopril and hydrochlorothiazide labeling 2026, General Precautions",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -96962,7 +96962,7 @@
         ]
       },
       {
-        "text": "\nTrap: Parathyroid hormone-related peptide is tempting given the cancer history. The normal response of the parathyroids to high calcium is suppression, which has yet to be demonstrated.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, p. 1538, evaluation of hypercalcemia and Table 97-9."
+        "text": "\nTrap: Parathyroid hormone-related peptide is tempting given the cancer history. The normal response of the parathyroids to high calcium is suppression, which has yet to be demonstrated.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 885 and Hazzard 8e, Ch. 97, pp. 1538, 1540, evaluation of hypercalcemia and Table 97-9, and FDA lisinopril and hydrochlorothiazide labeling 2026, General Precautions."
       }
     ],
     "content_changed": true
@@ -102846,11 +102846,11 @@
     "id": "mcq-83e959b9abab81aafbe1a48d",
     "sourceIndex": 1251,
     "kind": "practice",
-    "q": "An 82-year-old with dementia recovering from pneumonia remains intermittently delirious. She voids with daytime assistance and empties well. Overnight she becomes distressed and stays awake for hours when staff wake her every two hours for toileting. Which adjustment best balances continence and recovery?",
+    "q": "An 82-year-old nursing home resident with dementia voids with daytime prompting and empties her bladder well. Overnight, staff wake her every two hours for toileting. She is now drowsy by day, and no new illness or drug is found. Which change to her night care fits best?",
     "o": [
-      "Offer prompts when she wakes unaided",
+      "Prompt her when she is found awake",
       "Give an antimuscarinic before sleep",
-      "Wake her hourly to prevent wetting",
+      "Restrict evening fluids and keep the schedule",
       "Use an overnight indwelling catheter"
     ],
     "c": 0,
@@ -102858,7 +102858,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Routine nighttime care can disrupt sleep. Individualize nighttime assistance by checking quietly and prompting when she is already awake.**\n\n**A. Offer prompts when she wakes unaided.** Quiet checks can identify opportunities to assist her without imposing awakenings that disrupt sleep.\n**B. Give an antimuscarinic before sleep.** Medication does not address interruptions from the care schedule. Anticholinergic effects may aggravate confusion.\n**C. Wake her hourly to prevent wetting.** Checks every hour or two can be reasonable, but waking her for each attempt increases disruption.\n**D. Use an overnight indwelling catheter.** Routine catheterization to contain leakage risks infection and limits mobility despite adequate emptying.\n\nTrap: Hourly checks can support continence, but prompting at every check regardless of wakefulness perpetuates the sleep disturbance.\n\nReference · Hazzard 8e, Ch. 47, pp. 701, 707, 711, 713.",
+    "explanation": "**Routine nighttime care can disrupt sleep. Individualize nighttime assistance by checking quietly and prompting when she is already awake.**\n\n**A. Prompt her when she is found awake.** Quiet checks can identify opportunities to assist her without imposing awakenings that disrupt sleep.\n**B. Give an antimuscarinic before sleep.** Medication does not address interruptions from the care schedule. Anticholinergic effects may aggravate confusion.\n**C. Restrict evening fluids and keep the schedule.** Reducing fluids suits incontinence caused by excess intake, which is not described. The waking every two hours that disrupts her sleep would continue.\n**D. Use an overnight indwelling catheter.** Routine catheterization to contain leakage risks infection and limits mobility despite adequate emptying.\n\nTrap: Restricting evening fluids seems harmless, but prompting at every check regardless of wakefulness perpetuates the sleep disturbance.\n\nReference · Hazzard 8e, Ch. 47, pp. 701, 707, 711, 713.",
     "ref": "Hazzard 8e, Ch. 47, pp. 701, 707, 711, 713",
     "images": [],
     "topic": 11,
@@ -102870,16 +102870,16 @@
       "source": "Hazzard 8e",
       "locator": "Ch. 47, pp. 701, 707, 711, 713",
       "outcome": "VERIFIED",
-      "release": "practice-cover-12",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:59:10+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Offer prompts when she wakes unaided.** Quiet checks can identify opportunities to assist her without imposing awakenings that disrupt sleep."
+          "body": ". Prompt her when she is found awake.** Quiet checks can identify opportunities to assist her without imposing awakenings that disrupt sleep."
         }
       ],
       [
@@ -102893,7 +102893,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wake her hourly to prevent wetting.** Checks every hour or two can be reasonable, but waking her for each attempt increases disruption."
+          "body": ". Restrict evening fluids and keep the schedule.** Reducing fluids suits incontinence caused by excess intake, which is not described. The waking every two hours that disrupts her sleep would continue."
         }
       ],
       [
@@ -102929,7 +102929,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hourly checks can support continence, but prompting at every check regardless of wakefulness perpetuates the sleep disturbance.\n\nReference · Hazzard 8e, Ch. 47, pp. 701, 707, 711, 713."
+        "text": "\nTrap: Restricting evening fluids seems harmless, but prompting at every check regardless of wakefulness perpetuates the sleep disturbance.\n\nReference · Hazzard 8e, Ch. 47, pp. 701, 707, 711, 713."
       }
     ],
     "content_changed": true
@@ -111781,8 +111781,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**New drowsiness and inattention in a hospital patient are delirium until shown otherwise. When they began before a fall with minor injury, screening for delirium comes before imaging or other fall checks.**\n\n**A. Lying and standing blood pressure.** A drop on standing would lead if she had felt light-headed on rising with stable cognition. Her drowsiness and inattention began this morning, before the fall, and point first to delirium.\n**B. Bedside delirium screen.** Dozing mid-sentence and failing the months backwards are new altered arousal and inattention since this morning, the core of delirium. A positive screen, for example with the 4 A's Test (4AT), starts the search for its cause and assisted toileting.\n**C. Brain computed tomography.** Brain imaging fits a head injury, especially on an anticoagulant, or drowsiness that starts after the fall. Her drowsiness began this morning, before the fall, and she takes no anticoagulant.\n**D. Hip and pelvis radiographs.** Hip imaging would come first if she had hip pain or could not bear weight after the fall. She walks afterwards without pain.\n\nTrap: Brain computed tomography tempts in a drowsy patient after a fall, but her drowsiness began before the fall and she takes no anticoagulant.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.3.15, 1.3.19 and 1.5.2, and NICE NG232, section 1.4.",
-    "ref": "Hazzard 8e, Ch. 43, pp. 637, 641, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.3.15, 1.3.19 and 1.5.2, and NICE NG232, section 1.4",
+    "explanation": "**New drowsiness and inattention in a hospital patient are delirium until shown otherwise. When they began before a fall with minor injury, screening for delirium comes before imaging or other fall checks.**\n\n**A. Lying and standing blood pressure.** A drop on standing would lead if she had felt light-headed on rising with stable cognition. Her drowsiness and inattention began this morning, before the fall, and point first to delirium.\n**B. Bedside delirium screen.** Dozing mid-sentence and failing the months backwards are new altered arousal and inattention since this morning, the core of delirium. A positive screen, for example with the 4 A's Test (4AT), starts the search for its cause and assisted toileting.\n**C. Brain computed tomography.** Brain imaging fits a head injury, especially on an anticoagulant, or drowsiness that starts after the fall. Her drowsiness began this morning, before the fall, and she takes no anticoagulant.\n**D. Hip and pelvis radiographs.** Hip imaging would come first if she had hip pain or could not bear weight after the fall. She walks afterwards without pain.\n\nTrap: Brain computed tomography tempts in a drowsy patient after a fall, but her drowsiness began before the fall and she takes no anticoagulant.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641, Hazzard 8e, Ch. 58, pp. 880, 886, Hazzard 8e, Ch. 53, p. 794, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.2.2, 1.3.15, 1.3.19 and 1.5.2, NICE CG103, recommendation 1.6.1, and NICE NG232, recommendation 1.5.13.",
+    "ref": "Hazzard 8e, Ch. 43, pp. 637, 641, Hazzard 8e, Ch. 58, pp. 880, 886, Hazzard 8e, Ch. 53, p. 794, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.2.2, 1.3.15, 1.3.19 and 1.5.2, NICE CG103, recommendation 1.6.1, and NICE NG232, recommendation 1.5.13",
     "images": [],
     "topic": 4,
     "law": false,
@@ -111791,7 +111791,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 43, pp. 637, 641, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.3.15, 1.3.19 and 1.5.2, and NICE NG232, section 1.4",
+      "locator": "Hazzard 8e, Ch. 43, pp. 637, 641, Hazzard 8e, Ch. 58, pp. 880, 886, Hazzard 8e, Ch. 53, p. 794, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.2.2, 1.3.15, 1.3.19 and 1.5.2, NICE CG103, recommendation 1.6.1, and NICE NG232, recommendation 1.5.13",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -111852,7 +111852,7 @@
         ]
       },
       {
-        "text": "\nTrap: Brain computed tomography tempts in a drowsy patient after a fall, but her drowsiness began before the fall and she takes no anticoagulant.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.3.15, 1.3.19 and 1.5.2, and NICE NG232, section 1.4."
+        "text": "\nTrap: Brain computed tomography tempts in a drowsy patient after a fall, but her drowsiness began before the fall and she takes no anticoagulant.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641, Hazzard 8e, Ch. 58, pp. 880, 886, Hazzard 8e, Ch. 53, p. 794, World Falls Guidelines 2022, Falls in hospitals, NICE NG249, recommendations 1.2.2, 1.3.15, 1.3.19 and 1.5.2, NICE CG103, recommendation 1.6.1, and NICE NG232, recommendation 1.5.13."
       }
     ],
     "content_changed": true
@@ -119510,8 +119510,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Visually significant cataracts warrant ophthalmology referral alongside balance training and home intervention. First-eye cataract surgery can reduce falls.**\n\n**A. Limit treatment to better stair lighting.** Lighting can reduce an environmental hazard, but cataract-related impairment also matters away from the stairs.\n**B. Try another multifocal prescription first.** Prescription changes alone have inconsistent preventive effects. They do not address the lens opacity limiting vision despite refraction.\n**C. Wait for balance training to finish.** Exercise targets her balance impairment. Cataract assessment can proceed concurrently because the visual deficit remains independently treatable.\n**D. Refer for cataract surgery assessment.** Acuity remains limited despite correction. Expedite assessment for first-eye surgery while addressing the other contributors.\n\nTrap: Another multifocal prescription may seem less burdensome, but repeated refraction does not treat visually significant lens opacity.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 639, 641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions.",
-    "ref": "Hazzard 8e, Ch. 43, pp. 638, 639, 641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions",
+    "explanation": "**Visually significant cataracts warrant ophthalmology referral alongside balance training and home intervention. First-eye cataract surgery can reduce falls.**\n\n**A. Limit treatment to better stair lighting.** Lighting can reduce an environmental hazard, but cataract-related impairment also matters away from the stairs.\n**B. Try another multifocal prescription first.** Prescription changes alone have inconsistent preventive effects. They do not address the lens opacity limiting vision despite refraction.\n**C. Wait for balance training to finish.** Exercise targets her balance impairment. Cataract assessment can proceed concurrently because the visual deficit remains independently treatable.\n**D. Refer for cataract surgery assessment.** Acuity remains limited despite correction. Expedite assessment for first-eye surgery while addressing the other contributors.\n\nTrap: Another multifocal prescription may seem less burdensome, but repeated refraction does not treat visually significant lens opacity.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions.",
+    "ref": "Hazzard 8e, Ch. 43, pp. 638–641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions",
     "images": [],
     "topic": 4,
     "law": false,
@@ -119521,7 +119521,7 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e and NICE NG249",
-      "locator": "Ch. 43, pp. 638, 639, 641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions",
+      "locator": "Hazzard 8e, Ch. 43, pp. 638–641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions",
       "outcome": "VERIFIED",
       "release": "practice-cover-14",
       "route": "practice-cover",
@@ -119582,7 +119582,7 @@
         ]
       },
       {
-        "text": "\nTrap: Another multifocal prescription may seem less burdensome, but repeated refraction does not treat visually significant lens opacity.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 639, 641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions."
+        "text": "\nTrap: Another multifocal prescription may seem less burdensome, but repeated refraction does not treat visually significant lens opacity.\n\nReference · Hazzard 8e, Ch. 43, pp. 638–641 and NICE NG249, recommendations 1.3.5 to 1.3.7 and 1.3.10, and World Falls Guidelines 2022, Vision interventions."
       }
     ],
     "content_changed": true
@@ -120997,8 +120997,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Opioids are avoided after falls except for severe acute pain such as a fresh fracture. At a creatinine clearance below 30 mL/min, a low-dose opioid is preferred over an anti-inflammatory.**\n\n**A. Oxycodone 2.5 mg every 6 hours.** Severe fracture pain despite a splint and paracetamol, stopping her transfers, meets the acute-pain exception for opioids after falls. A low dose reviewed within days restores activity while limiting sedation.\n**B. Ibuprofen 400 mg three times daily.** Anti-inflammatory drugs are avoided when creatinine clearance is below 30 mL/min, and hers is 28. A short course could suit severe acute pain with adequate kidney function.\n**C. Gabapentin 300 mg three times daily.** Gabapentin adds to fall risk and treats neuropathic pain, whereas fracture pain is nociceptive, and its dose must be reduced at her clearance. It would fit neuropathic pain such as postherpetic neuralgia.\n**D. Tramadol 50 mg every 6 hours.** With sertraline, tramadol adds a risk of serotonin syndrome and hyponatremia, and below a clearance of 30 mL/min its dose must be reduced. It could serve a patient on no serotonergic drug with normal kidney function.\n\nTrap: Ibuprofen 400 mg three times daily avoids an opioid in a patient who falls, but her creatinine clearance of 28 mL/min rules out an anti-inflammatory.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, and World Guidelines for Falls Prevention 2022, Pain interventions.",
-    "ref": "Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, and World Guidelines for Falls Prevention 2022, Pain interventions",
+    "explanation": "**Opioids are avoided after falls except for severe acute pain such as a fresh fracture. At a creatinine clearance below 30 mL/min, a low-dose opioid is preferred over an anti-inflammatory.**\n\n**A. Oxycodone 2.5 mg every 6 hours.** Severe fracture pain despite a splint and paracetamol, stopping her transfers, meets the acute-pain exception for opioids after falls. A low dose reviewed within days restores activity while limiting sedation.\n**B. Ibuprofen 400 mg three times daily.** Anti-inflammatory drugs are avoided when creatinine clearance is below 30 mL/min, and hers is 28. A short course could suit severe acute pain with adequate kidney function.\n**C. Gabapentin 300 mg three times daily.** Gabapentin adds to fall risk and treats neuropathic pain, whereas fracture pain is nociceptive, and its dose must be reduced at her clearance. It would fit neuropathic pain such as postherpetic neuralgia.\n**D. Tramadol 50 mg every 6 hours.** With sertraline, tramadol adds a risk of serotonin syndrome and hyponatremia, and below a clearance of 30 mL/min its dose must be reduced. It could serve a patient on no serotonergic drug with normal kidney function.\n\nTrap: Ibuprofen 400 mg three times daily avoids an opioid in a patient who falls, but her creatinine clearance of 28 mL/min rules out an anti-inflammatory.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, World Guidelines for Falls Prevention 2022, Pain interventions, Dowell et al., opioid prescribing guideline 2022, PMC9639433, Recommendation 1, and gabapentin and tramadol prescribing information, Indications and Usage.",
+    "ref": "Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, World Guidelines for Falls Prevention 2022, Pain interventions, Dowell et al., opioid prescribing guideline 2022, PMC9639433, Recommendation 1, and gabapentin and tramadol prescribing information, Indications and Usage",
     "images": [],
     "topic": 4,
     "law": false,
@@ -121007,7 +121007,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, and World Guidelines for Falls Prevention 2022, Pain interventions",
+      "locator": "Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, World Guidelines for Falls Prevention 2022, Pain interventions, Dowell et al., opioid prescribing guideline 2022, PMC9639433, Recommendation 1, and gabapentin and tramadol prescribing information, Indications and Usage",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -121068,7 +121068,7 @@
         ]
       },
       {
-        "text": "\nTrap: Ibuprofen 400 mg three times daily avoids an opioid in a patient who falls, but her creatinine clearance of 28 mL/min rules out an anti-inflammatory.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, and World Guidelines for Falls Prevention 2022, Pain interventions."
+        "text": "\nTrap: Ibuprofen 400 mg three times daily avoids an opioid in a patient who falls, but her creatinine clearance of 28 mL/min rules out an anti-inflammatory.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639 and AGS Beers Criteria 2023, Tables 3, 4 and 6, World Guidelines for Falls Prevention 2022, Pain interventions, Dowell et al., opioid prescribing guideline 2022, PMC9639433, Recommendation 1, and gabapentin and tramadol prescribing information, Indications and Usage."
       }
     ],
     "content_changed": true
@@ -124408,17 +124408,17 @@
     "kind": "practice",
     "q": "An 82-year-old returning home after rehabilitation takes insulin for type 2 diabetes and has recurrent hypoglycemia. Hand arthritis prevents lancing and poor vision limits meter use. Her daughter lives with her and can assist. Which monitoring strategy best addresses both limitations?",
     "o": [
-      "Test quarterly glycated hemoglobin",
-      "Provide a larger meter display",
-      "Teach both to use a glucose sensor",
-      "Arrange assisted fasting tests"
+      "Quarterly glycated hemoglobin tests",
+      "A meter with a larger display",
+      "Continuous glucose monitoring",
+      "Daily fasting tests by her daughter"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Offer continuous glucose monitoring with caregiver support. Check that the patient and her daughter can recognize and treat low readings before relying on the device at home.**\n\n**A. Test quarterly glycated hemoglobin.** An average does not identify individual low readings or guide their immediate treatment.\n**B. Provide a larger meter display.** An easier display addresses vision but leaves the physical difficulty of obtaining a blood sample.\n**C. Teach both to use a glucose sensor.** Continuous monitoring can reduce hypoglycemia in insulin users, including those who require a helper to monitor glucose.\n**D. Arrange assisted fasting tests.** Assistance solves handling problems at that time but fasting measurements can miss hypoglycemia later in the day.\n\nTrap: A larger meter display looks attractive for poor vision, but it cannot restore the hand function needed to obtain a sample.\n\nReference · Hazzard 8e, Ch. 99, p. 1574 and American Diabetes Association, Standards of Care 2026, Older Adults, recommendation 13.5, pp. S281–S282.",
+    "explanation": "**Offer continuous glucose monitoring with caregiver support. Check that the patient and her daughter can recognize and treat low readings before relying on the device at home.**\n\n**A. Quarterly glycated hemoglobin tests.** An average does not identify individual low readings or guide their immediate treatment.\n**B. A meter with a larger display.** An easier display addresses vision but leaves the physical difficulty of obtaining a blood sample.\n**C. Continuous glucose monitoring.** Continuous monitoring can reduce hypoglycemia in insulin users, including those who require a helper to monitor glucose.\n**D. Daily fasting tests by her daughter.** Assistance solves handling problems at that time but fasting measurements can miss hypoglycemia later in the day.\n\nTrap: A meter with a larger display looks attractive for poor vision, but it cannot restore the hand function needed to obtain a sample.\n\nReference · Hazzard 8e, Ch. 99, p. 1574 and American Diabetes Association, Standards of Care 2026, Older Adults, recommendation 13.5, pp. S281–S282.",
     "ref": "Hazzard 8e, Ch. 99, p. 1574 and American Diabetes Association, Standards of Care 2026, Older Adults, recommendation 13.5, pp. S281–S282",
     "images": [],
     "topic": 36,
@@ -124430,37 +124430,37 @@
       "source": "Hazzard 8e and American Diabetes Association",
       "locator": "Ch. 99, p. 1574 and American Diabetes Association, Standards of Care 2026, Older Adults, recommendation 13.5, pp. S281–S282",
       "outcome": "VERIFIED",
-      "release": "practice-cover-8",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T01:03:47+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Test quarterly glycated hemoglobin.** An average does not identify individual low readings or guide their immediate treatment."
+          "body": ". Quarterly glycated hemoglobin tests.** An average does not identify individual low readings or guide their immediate treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Provide a larger meter display.** An easier display addresses vision but leaves the physical difficulty of obtaining a blood sample."
+          "body": ". A meter with a larger display.** An easier display addresses vision but leaves the physical difficulty of obtaining a blood sample."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Teach both to use a glucose sensor.** Continuous monitoring can reduce hypoglycemia in insulin users, including those who require a helper to monitor glucose."
+          "body": ". Continuous glucose monitoring.** Continuous monitoring can reduce hypoglycemia in insulin users, including those who require a helper to monitor glucose."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Arrange assisted fasting tests.** Assistance solves handling problems at that time but fasting measurements can miss hypoglycemia later in the day."
+          "body": ". Daily fasting tests by her daughter.** Assistance solves handling problems at that time but fasting measurements can miss hypoglycemia later in the day."
         }
       ]
     ],
@@ -124489,7 +124489,7 @@
         ]
       },
       {
-        "text": "\nTrap: A larger meter display looks attractive for poor vision, but it cannot restore the hand function needed to obtain a sample.\n\nReference · Hazzard 8e, Ch. 99, p. 1574 and American Diabetes Association, Standards of Care 2026, Older Adults, recommendation 13.5, pp. S281–S282."
+        "text": "\nTrap: A meter with a larger display looks attractive for poor vision, but it cannot restore the hand function needed to obtain a sample.\n\nReference · Hazzard 8e, Ch. 99, p. 1574 and American Diabetes Association, Standards of Care 2026, Older Adults, recommendation 13.5, pp. S281–S282."
       }
     ],
     "content_changed": true
@@ -130566,8 +130566,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A normal ammonia in suspected hepatic encephalopathy calls for a search for another cause. In severe lung disease on oxygen, drowsiness with a flapping tremor points first to carbon dioxide retention.**\n\n**A. Lactulose titrated to soft stools.** Lactulose is first-line treatment for overt hepatic encephalopathy and would come first if the picture were secure. His normal ammonia calls that diagnosis into question, so treating and waiting risks missing the real cause.\n**B. Arterial blood gas for carbon dioxide.** Carbon dioxide retention causes drowsiness and a flapping tremor, and his severe lung disease on home oxygen makes it the likeliest alternative once ammonia is normal. A blood gas confirms or excludes it within minutes.\n**C. Electroencephalogram for seizures.** Nonconvulsive seizures are another cause of confusion in cirrhosis, and this test would come first after observed twitching or a known seizure disorder. Neither is described, while his lung disease points to a likelier cause.\n**D. Diagnostic paracentesis for infection.** Paracentesis looks for spontaneous bacterial peritonitis, which can precipitate encephalopathy without fever when ascites is present. He has no ascites to sample.\n\nTrap: Lactulose titrated to soft stools tempts because the picture looks hepatic, but his normal ammonia calls that diagnosis into question and his lung disease offers a likelier cause.\n\nReference · Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, and Vilstrup et al., Hepatology 2014, Diagnosis.",
-    "ref": "Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, and Vilstrup et al., Hepatology 2014, Diagnosis",
+    "explanation": "**A normal ammonia in suspected hepatic encephalopathy calls for a search for another cause. In severe lung disease on oxygen, drowsiness with a flapping tremor points first to carbon dioxide retention.**\n\n**A. Lactulose titrated to soft stools.** Lactulose is first-line treatment for overt hepatic encephalopathy and would come first if the picture were secure. His normal ammonia calls that diagnosis into question, so treating and waiting risks missing the real cause.\n**B. Arterial blood gas for carbon dioxide.** Carbon dioxide retention causes drowsiness and a flapping tremor, and his severe lung disease on home oxygen makes it the likeliest alternative once ammonia is normal. A blood gas confirms or excludes it within minutes.\n**C. Electroencephalogram for seizures.** Nonconvulsive seizures are another cause of confusion in cirrhosis, and this test would come first after observed twitching or a known seizure disorder. Neither is described, while his lung disease points to a likelier cause.\n**D. Diagnostic paracentesis for infection.** Paracentesis looks for spontaneous bacterial peritonitis, which can precipitate encephalopathy without fever when ascites is present. He has no ascites to sample.\n\nTrap: Lactulose titrated to soft stools tempts because the picture looks hepatic, but his normal ammonia calls that diagnosis into question and his lung disease offers a likelier cause.\n\nReference · Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, Vilstrup et al., Hepatology 2014, Diagnosis, asterixis review 2024, PMC10972428, section 5.7, and Aithal et al., Gut 2021, PMC7788190, ascites guideline.",
+    "ref": "Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, Vilstrup et al., Hepatology 2014, Diagnosis, asterixis review 2024, PMC10972428, section 5.7, and Aithal et al., Gut 2021, PMC7788190, ascites guideline",
     "images": [],
     "topic": 5,
     "law": false,
@@ -130576,7 +130576,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, and Vilstrup et al., Hepatology 2014, Diagnosis",
+      "locator": "Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, Vilstrup et al., Hepatology 2014, Diagnosis, asterixis review 2024, PMC10972428, section 5.7, and Aithal et al., Gut 2021, PMC7788190, ascites guideline",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -130637,7 +130637,7 @@
         ]
       },
       {
-        "text": "\nTrap: Lactulose titrated to soft stools tempts because the picture looks hepatic, but his normal ammonia calls that diagnosis into question and his lung disease offers a likelier cause.\n\nReference · Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, and Vilstrup et al., Hepatology 2014, Diagnosis."
+        "text": "\nTrap: Lactulose titrated to soft stools tempts because the picture looks hepatic, but his normal ammonia calls that diagnosis into question and his lung disease offers a likelier cause.\n\nReference · Hazzard 8e, Ch. 58, p. 885, KASL clinical guideline on liver cirrhosis 2020, PMC7160350, Diagnosis of HE and Serum ammonia, Vilstrup et al., Hepatology 2014, Diagnosis, asterixis review 2024, PMC10972428, section 5.7, and Aithal et al., Gut 2021, PMC7788190, ascites guideline."
       }
     ],
     "content_changed": true
@@ -141998,7 +141998,9 @@
           "body": ". An eye test and a glasses check.** Visual correction would lead if she could not see clearly. She reads the menu easily, so her uncorrected deficit is hearing."
         }
       ]
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "Taken off 21.12.2026: it asks the same decision as live question 57bb9d26, a portable amplifier for a hospital patient with uncorrected hearing loss, against the same earwax alternative."
   },
   {
     "id": "mcq-1f3d575732789f07238370da",
@@ -143135,8 +143137,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hyponatremia that follows a new thiazide is a reversible contributor to delirium, so the thiazide is stopped alongside the antihistamine. Pyuria without urinary symptoms is not treated.**\n\n**A. Stop her thiazide diuretic.** Her sodium fell from 138 to 127 mmol/L after hydrochlorothiazide began, so stopping it removes the second reversible contributor while the antihistamine clears.\n**B. Treat the pyuria with antibiotics.** Antibiotics suit urinary infection with fever, dysuria or new urinary symptoms. She is afebrile and voids comfortably, so the pyuria is likely asymptomatic.\n**C. Arrange brain computed tomography.** Imaging fits delirium after a fall, with focal signs or on anticoagulation. She is nonfocal and has not fallen.\n**D. Check thyroid and adrenal function.** These tests belong to the work-up of hyponatremia without an evident cause. Her sodium fell after the thiazide began, which explains it.\n\nTrap: Treat the pyuria with antibiotics tempts because infection often triggers delirium, but she is afebrile and voids comfortably.\n\nReference · Hazzard 8e, Ch. 58, pp. 881, 882, 883 and Hazzard 8e, Ch. 106, p. 1703, and NICE CG103, recommendations 1.4.10 and 1.7.1.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 881, 882, 883 and Hazzard 8e, Ch. 106, p. 1703, and NICE CG103, recommendations 1.4.10 and 1.7.1",
+    "explanation": "**Hyponatremia that follows a new thiazide is a reversible contributor to delirium, so the thiazide is stopped alongside the antihistamine. Pyuria without urinary symptoms is not treated.**\n\n**A. Stop her thiazide diuretic.** Her sodium fell from 138 to 127 mmol/L after hydrochlorothiazide began, so stopping it removes the second reversible contributor while the antihistamine clears.\n**B. Treat the pyuria with antibiotics.** Antibiotics suit urinary infection with fever, dysuria or new urinary symptoms. She is afebrile and voids comfortably, so the pyuria is likely asymptomatic.\n**C. Arrange brain computed tomography.** Imaging fits delirium after a fall, with focal signs or on anticoagulation. She is nonfocal and has not fallen.\n**D. Check thyroid and adrenal function.** These tests belong to the work-up of hyponatremia without an evident cause. Her sodium fell after the thiazide began, which explains it.\n\nTrap: Treat the pyuria with antibiotics tempts because infection often triggers delirium, but she is afebrile and voids comfortably.\n\nReference · Hazzard 8e, Ch. 58, pp. 881, 882, 883, 885 and Hazzard 8e, Ch. 106, p. 1703, NICE CG103, recommendations 1.4.10 and 1.7.1, Kamel et al., Managing hyponatremia 2026, PMC13627832, and emergency department delirium evaluation 2023, PMC10719942.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 881, 882, 883, 885 and Hazzard 8e, Ch. 106, p. 1703, NICE CG103, recommendations 1.4.10 and 1.7.1, Kamel et al., Managing hyponatremia 2026, PMC13627832, and emergency department delirium evaluation 2023, PMC10719942",
     "images": [],
     "topic": 5,
     "law": false,
@@ -143145,7 +143147,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 881, 882, 883 and Hazzard 8e, Ch. 106, p. 1703, and NICE CG103, recommendations 1.4.10 and 1.7.1",
+      "locator": "Hazzard 8e, Ch. 58, pp. 881, 882, 883, 885 and Hazzard 8e, Ch. 106, p. 1703, NICE CG103, recommendations 1.4.10 and 1.7.1, Kamel et al., Managing hyponatremia 2026, PMC13627832, and emergency department delirium evaluation 2023, PMC10719942",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -143206,7 +143208,7 @@
         ]
       },
       {
-        "text": "\nTrap: Treat the pyuria with antibiotics tempts because infection often triggers delirium, but she is afebrile and voids comfortably.\n\nReference · Hazzard 8e, Ch. 58, pp. 881, 882, 883 and Hazzard 8e, Ch. 106, p. 1703, and NICE CG103, recommendations 1.4.10 and 1.7.1."
+        "text": "\nTrap: Treat the pyuria with antibiotics tempts because infection often triggers delirium, but she is afebrile and voids comfortably.\n\nReference · Hazzard 8e, Ch. 58, pp. 881, 882, 883, 885 and Hazzard 8e, Ch. 106, p. 1703, NICE CG103, recommendations 1.4.10 and 1.7.1, Kamel et al., Managing hyponatremia 2026, PMC13627832, and emergency department delirium evaluation 2023, PMC10719942."
       }
     ],
     "content_changed": true
@@ -154291,9 +154293,9 @@
     "kind": "practice",
     "q": "An 84-year-old falls again after standing. During two similar episodes, hypotension improved transiently with saline. Today sodium is 127 mEq/L, potassium 5.6 mEq/L and urine sodium 48 mEq/L before fluids. Kidney function is preserved. Which disorder should be investigated first?",
     "o": [
-      "Inappropriate antidiuresis",
-      "Loss of aldosterone action",
-      "Congestive heart failure",
+      "Syndrome of inappropriate antidiuresis",
+      "Primary adrenal insufficiency",
+      "Occult gastrointestinal sodium loss",
       "Cerebral salt wasting"
     ],
     "c": 1,
@@ -154301,7 +154303,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Recurrent saline-responsive hypotension with continued renal sodium loss suggests mineralocorticoid deficiency. The elevated potassium strengthens the indication to investigate primary adrenal insufficiency.**\n\n**A. Inappropriate antidiuresis.** This can produce hyponatremia with appreciable urine sodium, but it is typically euvolemic and poorly explains recurrent saline-responsive hypotension.\n**B. Loss of aldosterone action.** Persistent urinary sodium loss despite low pressure fits impaired aldosterone activity. Repeated improvement with saline and hyperkalemia support testing adrenal function.\n**C. Congestive heart failure.** Dilutional hyponatremia from heart failure accompanies volume excess. Repeated improvement with saline and impaired potassium excretion favor a salt-losing disorder.\n**D. Cerebral salt wasting.** Renal sodium loss with volume depletion can follow an intracranial insult. The hypotensive episodes preceded this fall and recur without a reported brain injury.\n\nTrap: Inappropriate antidiuresis fits the urine sodium concentration but misses the repeated response to volume replacement and the elevated potassium.\n\nReference · Hazzard 8e, Ch. 39, pp. 587, 589 and Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency, 2016, recommendation 1.1.",
+    "explanation": "**Recurrent saline-responsive hypotension with continued renal sodium loss suggests mineralocorticoid deficiency. The elevated potassium strengthens the indication to investigate primary adrenal insufficiency.**\n\n**A. Syndrome of inappropriate antidiuresis.** This can produce hyponatremia with appreciable urine sodium, but it is typically euvolemic and poorly explains recurrent saline-responsive hypotension.\n**B. Primary adrenal insufficiency.** Persistent urinary sodium loss despite low pressure fits impaired aldosterone activity. Repeated improvement with saline and hyperkalemia support testing adrenal function.\n**C. Occult gastrointestinal sodium loss.** Vomiting or diarrhea can also cause hypovolemic hyponatremia. The kidneys then usually conserve sodium, with a urine sodium of 20 mEq/L or less, whereas 48 mEq/L before fluids points to renal loss.\n**D. Cerebral salt wasting.** Renal sodium loss with volume depletion can follow an intracranial insult. The hypotensive episodes preceded this fall and recur without a reported brain injury.\n\nTrap: Inappropriate antidiuresis fits the urine sodium concentration but misses the repeated response to volume replacement and the elevated potassium.\n\nReference · Hazzard 8e, Ch. 39, pp. 587, 589 and Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency, 2016, recommendation 1.1.",
     "ref": "Hazzard 8e, Ch. 39, pp. 587, 589 and Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency, 2016, recommendation 1.1",
     "images": [],
     "topic": 4,
@@ -154313,30 +154315,30 @@
       "source": "Hazzard 8e and Endocrine Society",
       "locator": "Ch. 39, pp. 587, 589 and Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency, 2016, recommendation 1.1",
       "outcome": "VERIFIED",
-      "release": "practice-cover-15",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T00:49:04+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inappropriate antidiuresis.** This can produce hyponatremia with appreciable urine sodium, but it is typically euvolemic and poorly explains recurrent saline-responsive hypotension."
+          "body": ". Syndrome of inappropriate antidiuresis.** This can produce hyponatremia with appreciable urine sodium, but it is typically euvolemic and poorly explains recurrent saline-responsive hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Loss of aldosterone action.** Persistent urinary sodium loss despite low pressure fits impaired aldosterone activity. Repeated improvement with saline and hyperkalemia support testing adrenal function."
+          "body": ". Primary adrenal insufficiency.** Persistent urinary sodium loss despite low pressure fits impaired aldosterone activity. Repeated improvement with saline and hyperkalemia support testing adrenal function."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Congestive heart failure.** Dilutional hyponatremia from heart failure accompanies volume excess. Repeated improvement with saline and impaired potassium excretion favor a salt-losing disorder."
+          "body": ". Occult gastrointestinal sodium loss.** Vomiting or diarrhea can also cause hypovolemic hyponatremia. The kidneys then usually conserve sodium, with a urine sodium of 20 mEq/L or less, whereas 48 mEq/L before fluids points to renal loss."
         }
       ],
       [
@@ -157292,8 +157294,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Complex sleep behaviors can first appear after previous uneventful use of zolpidem. Performing activities while incompletely awake followed by amnesia warrants immediate discontinuation.**\n\n**A. Gabapentin 300 mg.** Drowsiness with new renal impairment would prompt dose review below a creatinine clearance of 60 mL/min. The organized nocturnal activities suggest another effect.\n**B. Doxepin 10 mg.** The dose exceeds 6 mg/day and raises concern for anticholinergic delirium. Persistent confusion with dry mouth and constipation would favor that mechanism.\n**C. Trazodone 25 mg.** Presyncope with a marked standing pressure drop would suggest trazodone-related hypotension, a poor explanation for these amnestic episodes.\n**D. Zolpidem 6.25 mg.** Preparing food and making calls without full awareness are recognized manifestations. Lack of memory afterward strengthens the attribution.\n\nTrap: Doxepin can disturb cognition at this dose, but the amnesia for specific activities performed while incompletely awake implicates a complex sleep behavior.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, and FDA trazodone labeling, section 5.4.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, and FDA trazodone labeling, section 5.4",
+    "explanation": "**Complex sleep behaviors can first appear after previous uneventful use of zolpidem. Performing activities while incompletely awake followed by amnesia warrants immediate discontinuation.**\n\n**A. Gabapentin 300 mg.** Drowsiness with new renal impairment would prompt dose review below a creatinine clearance of 60 mL/min. The organized nocturnal activities suggest another effect.\n**B. Doxepin 10 mg.** The dose exceeds 6 mg/day and raises concern for anticholinergic delirium. Persistent confusion with dry mouth and constipation would favor that mechanism.\n**C. Trazodone 25 mg.** Presyncope with a marked standing pressure drop would suggest trazodone-related hypotension, a poor explanation for these amnestic episodes.\n**D. Zolpidem 6.25 mg.** Preparing food and making calls without full awareness are recognized manifestations. Lack of memory afterward strengthens the attribution.\n\nTrap: Doxepin can disturb cognition at this dose, but the amnesia for specific activities performed while incompletely awake implicates a complex sleep behavior.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, Vanegas-Arroyave et al. 2024, PMC10980662, anticholinergic effects, and FDA trazodone labeling, section 5.4.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, Vanegas-Arroyave et al. 2024, PMC10980662, anticholinergic effects, and FDA trazodone labeling, section 5.4",
     "images": [],
     "topic": 5,
     "law": false,
@@ -157302,7 +157304,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and FDA Ambien CR labeling",
-      "locator": "Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, and FDA trazodone labeling, section 5.4",
+      "locator": "Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, Vanegas-Arroyave et al. 2024, PMC10980662, anticholinergic effects, and FDA trazodone labeling, section 5.4",
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "v806-audit",
@@ -157363,7 +157365,7 @@
         ]
       },
       {
-        "text": "\nTrap: Doxepin can disturb cognition at this dose, but the amnesia for specific activities performed while incompletely awake implicates a complex sleep behavior.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, and FDA trazodone labeling, section 5.4."
+        "text": "\nTrap: Doxepin can disturb cognition at this dose, but the amnesia for specific activities performed while incompletely awake implicates a complex sleep behavior.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885 and FDA Ambien CR labeling, section 5.1, AGS Beers Criteria 2023, Tables 2 and 6, Vanegas-Arroyave et al. 2024, PMC10980662, anticholinergic effects, and FDA trazodone labeling, section 5.4."
       }
     ],
     "content_changed": true
@@ -175262,8 +175264,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**In delirium, a newly started deliriogenic drug without dependence is stopped first. A benzodiazepine taken nightly for years is tapered later, not stopped abruptly.**\n\n**A. Stop the sedating antihistamine.** Chlorphenamine is a strongly anticholinergic antihistamine begun 2 days before his confusion, so stopping it removes the likeliest reversible trigger without any withdrawal risk.\n**B. Stop the nightly benzodiazepine.** Stopping a benzodiazepine at once suits a course of a few days. After 10 years of nightly lorazepam, abrupt cessation risks withdrawal delirium and seizures, so it is tapered gradually once he recovers.\n**C. Stop the daily antidepressant.** Sertraline would be stopped if it had caused hyponatremia or had just been started. His sodium is 139 mmol/L, and he has taken it stably for 5 years.\n**D. Start a nightly antipsychotic.** An antipsychotic is reserved for distressing psychotic symptoms or agitation that endangers the patient. He is drowsy rather than agitated, and added sedation would deepen his confusion.\n\nTrap: Stop the nightly benzodiazepine tempts because lorazepam is deliriogenic, but after 10 years of nightly use abrupt cessation risks withdrawal delirium and seizures.\n\nReference · Hazzard 8e, pp. 883, 885, Table 58-2; American Geriatrics Society 2023, Tables 4 and 7.",
-    "ref": "Hazzard 8e, pp. 883, 885, Table 58-2; American Geriatrics Society 2023, Tables 4 and 7",
+    "explanation": "**In delirium, a newly started deliriogenic drug without dependence is stopped first. A benzodiazepine taken nightly for years is tapered later, not stopped abruptly.**\n\n**A. Stop the sedating antihistamine.** Chlorphenamine is a strongly anticholinergic antihistamine begun 2 days before his confusion, so stopping it removes the likeliest reversible trigger without any withdrawal risk.\n**B. Stop the nightly benzodiazepine.** Stopping a benzodiazepine at once suits a course of a few days. After 10 years of nightly lorazepam, abrupt cessation risks withdrawal delirium and seizures, so it is tapered gradually once he recovers.\n**C. Stop the daily antidepressant.** Sertraline would be stopped if it had caused hyponatremia or had just been started. His sodium is 139 mmol/L, and he has taken it stably for 5 years.\n**D. Start a nightly antipsychotic.** An antipsychotic is reserved for distressing psychotic symptoms or agitation that endangers the patient. He is drowsy rather than agitated, and added sedation would deepen his confusion.\n\nTrap: Stop the nightly benzodiazepine tempts because lorazepam is deliriogenic, but after 10 years of nightly use abrupt cessation risks withdrawal delirium and seizures.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885, 889, Table 58-2, AGS Beers Criteria 2023, Tables 2 and 4, NICE CG103, recommendation 1.7.4, and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, The Tapering Process.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 885, 889, Table 58-2, AGS Beers Criteria 2023, Tables 2 and 4, NICE CG103, recommendation 1.7.4, and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, The Tapering Process",
     "images": [],
     "topic": 8,
     "law": false,
@@ -175272,7 +175274,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, pp. 883, 885, Table 58-2; American Geriatrics Society 2023, Tables 4 and 7",
+      "locator": "Hazzard 8e, Ch. 58, pp. 883, 885, 889, Table 58-2, AGS Beers Criteria 2023, Tables 2 and 4, NICE CG103, recommendation 1.7.4, and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, The Tapering Process",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -175333,7 +175335,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stop the nightly benzodiazepine tempts because lorazepam is deliriogenic, but after 10 years of nightly use abrupt cessation risks withdrawal delirium and seizures.\n\nReference · Hazzard 8e, pp. 883, 885, Table 58-2; American Geriatrics Society 2023, Tables 4 and 7."
+        "text": "\nTrap: Stop the nightly benzodiazepine tempts because lorazepam is deliriogenic, but after 10 years of nightly use abrupt cessation risks withdrawal delirium and seizures.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885, 889, Table 58-2, AGS Beers Criteria 2023, Tables 2 and 4, NICE CG103, recommendation 1.7.4, and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, The Tapering Process."
       }
     ],
     "content_changed": true
@@ -223266,7 +223268,9 @@
         "text": "\nTrap: Balloon expulsion testing may help characterize chronic evacuation difficulty but does not answer whether the colon is currently loaded.\n\nReference · Hazzard 8e, Ch. 47, pp. 703, 716, 717 and Hazzard 8e, Ch. 87, pp. 1363–1365, and NICE CG49, recommendations 1.2.3 and 1.3.9."
       }
     ],
-    "content_changed": true
+    "content_changed": true,
+    "retired": true,
+    "retiredReason": "Taken off 21.12.2026: it has the same frame as live question fb0f2627, a plain abdominal film for soiling with an empty rectum in a patient taking an opioid, against the same anorectal tests."
   },
   {
     "id": "mcq-8c3c56d50dcd26f5d657a721",
@@ -246838,8 +246842,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Inattention and hallucinations with tremor, sweating and tachycardia after stopping heavy drinking and a long-term benzodiazepine are withdrawal delirium. Oral lorazepam is the first-line drug.**\n\n**A. Haloperidol 0.5 mg by mouth.** An antipsychotic alone suits dangerous agitation in delirium without withdrawal. Here it leaves the alcohol and benzodiazepine withdrawal untreated.\n**B. Chlordiazepoxide 25 mg by mouth.** A long-acting benzodiazepine such as chlordiazepoxide treats uncomplicated alcohol withdrawal with tremor and sweating but intact attention. His inattention and hallucinations mark withdrawal delirium, for which lorazepam is first-line.\n**C. Lorazepam 1 mg by mouth.** Inattention, hallucinations and autonomic signs on day 3 after heavy drinking and alprazolam stopped are withdrawal delirium, which oral lorazepam treats first, with close monitoring.\n**D. Alprazolam 0.5 mg by mouth.** Restarting the usual dose and then tapering slowly suits withdrawal from a benzodiazepine alone. His heavy drinking adds alcohol withdrawal delirium, for which lorazepam is first-line.\n\nTrap: Chlordiazepoxide 25 mg by mouth tempts as the usual alcohol withdrawal drug, but his inattention and hallucinations make this withdrawal delirium, which calls for lorazepam.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 885, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations",
+    "explanation": "**Inattention and hallucinations with tremor, sweating and tachycardia after stopping heavy drinking and a long-term benzodiazepine are withdrawal delirium. Oral lorazepam is the first-line drug.**\n\n**A. Haloperidol 0.5 mg by mouth.** An antipsychotic alone suits dangerous agitation in delirium without withdrawal. Here it leaves the alcohol and benzodiazepine withdrawal untreated.\n**B. Chlordiazepoxide 25 mg by mouth.** A long-acting benzodiazepine such as chlordiazepoxide treats uncomplicated alcohol withdrawal with tremor and sweating but intact attention. His inattention and hallucinations mark withdrawal delirium, for which lorazepam is first-line.\n**C. Lorazepam 1 mg by mouth.** Inattention, hallucinations and autonomic signs on day 3 after heavy drinking and alprazolam stopped are withdrawal delirium, which oral lorazepam treats first, with close monitoring.\n**D. Alprazolam 0.5 mg by mouth.** Restarting the usual dose and then tapering slowly suits withdrawal from a benzodiazepine alone. His heavy drinking adds alcohol withdrawal delirium, for which lorazepam is first-line.\n\nTrap: Chlordiazepoxide 25 mg by mouth tempts as the usual alcohol withdrawal drug, but his inattention and hallucinations make this withdrawal delirium, which calls for lorazepam.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 888, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 885, 888, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations",
     "images": [],
     "topic": 5,
     "law": false,
@@ -246903,12 +246907,12 @@
         ]
       },
       {
-        "text": "\nTrap: Chlordiazepoxide 25 mg by mouth tempts as the usual alcohol withdrawal drug, but his inattention and hallucinations make this withdrawal delirium, which calls for lorazepam.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations."
+        "text": "\nTrap: Chlordiazepoxide 25 mg by mouth tempts as the usual alcohol withdrawal drug, but his inattention and hallucinations make this withdrawal delirium, which calls for lorazepam.\n\nReference · Hazzard 8e, Ch. 58, pp. 885, 888, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations."
       }
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 885, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations",
+      "locator": "Hazzard 8e, Ch. 58, pp. 885, 888, 889, NICE CG100, recommendation 1.1.4.1 and Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, PMC12463801, Summary of Recommendations",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -249986,9 +249990,9 @@
     "id": "mcq-2a9e9dc698a61ad525fdace2",
     "sourceIndex": 4685,
     "kind": "practice",
-    "q": "An 87-year-old care home resident with dementia can stand with support and follow a single demonstration. She loses track when the large exercise class changes tasks. Which approach best preserves the preventive benefit of exercise?",
+    "q": "An 87-year-old care home resident with dementia can stand with support and follow a single demonstration. She loses her place whenever the exercise class changes tasks. Which approach best preserves the preventive benefit of exercise?",
     "o": [
-      "Replace classes with independent walks",
+      "Replace classes with assisted walks",
       "Restrict participation to seated drills",
       "Continue the class with written cues",
       "Move to a smaller supervised group"
@@ -249998,7 +250002,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Adapt supervision to cognition and function. A resident who participates with assistance can continue tailored strength and balance work within a broader prevention plan.**\n\n**A. Replace classes with independent walks.** Her need for support while standing makes unassisted practice unsafe and removes tailored balance work.\n**B. Restrict participation to seated drills.** Supported standing is feasible, so seated activity alone would omit balance training she can undertake with help.\n**C. Continue the class with written cues.** Written material alone leaves her need for individual demonstration and supervision unmet.\n**D. Move to a smaller supervised group.** More individual supervision can make appropriately challenging work feasible despite difficulty following a large class.\n\nTrap: Independent walks may be easier to schedule, but they withdraw the supervision that allows her to participate safely.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 639, 641 and World Guidelines for Falls Prevention 2022, Falls in care homes, and NICE NG249, recommendation 1.3.25.",
+    "explanation": "**Adapt supervision to cognition and function. A resident who participates with assistance can continue tailored strength and balance work within a broader prevention plan.**\n\n**A. Replace classes with assisted walks.** Assisted walking is feasible for her, but walking alone leaves out the combined balance and strength work that prevention programs need.\n**B. Restrict participation to seated drills.** Supported standing is feasible, so seated activity alone would omit balance training she can undertake with help.\n**C. Continue the class with written cues.** Written material alone leaves her need for individual demonstration and supervision unmet.\n**D. Move to a smaller supervised group.** More individual supervision can make appropriately challenging work feasible despite difficulty following the class.\n\nTrap: Assisted walks may be easier to schedule, but they leave out the balance and strength work she can still do under closer supervision.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 639, 641 and World Guidelines for Falls Prevention 2022, Falls in care homes, and NICE NG249, recommendation 1.3.25.",
     "ref": "Hazzard 8e, Ch. 43, pp. 638, 639, 641 and World Guidelines for Falls Prevention 2022, Falls in care homes, and NICE NG249, recommendation 1.3.25",
     "images": [],
     "topic": 4,
@@ -250012,16 +250016,16 @@
       "source": "Hazzard 8e and World Guidelines for Falls Prevention 2022",
       "locator": "Ch. 43, pp. 638, 639, 641 and World Guidelines for Falls Prevention 2022, Falls in care homes, and NICE NG249, recommendation 1.3.25",
       "outcome": "VERIFIED",
-      "release": "practice-cover-14",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:11:06+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace classes with independent walks.** Her need for support while standing makes unassisted practice unsafe and removes tailored balance work."
+          "body": ". Replace classes with assisted walks.** Assisted walking is feasible for her, but walking alone leaves out the combined balance and strength work that prevention programs need."
         }
       ],
       [
@@ -250042,7 +250046,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Move to a smaller supervised group.** More individual supervision can make appropriately challenging work feasible despite difficulty following a large class."
+          "body": ". Move to a smaller supervised group.** More individual supervision can make appropriately challenging work feasible despite difficulty following the class."
         }
       ]
     ],
@@ -250071,7 +250075,7 @@
         ]
       },
       {
-        "text": "\nTrap: Independent walks may be easier to schedule, but they withdraw the supervision that allows her to participate safely.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 639, 641 and World Guidelines for Falls Prevention 2022, Falls in care homes, and NICE NG249, recommendation 1.3.25."
+        "text": "\nTrap: Assisted walks may be easier to schedule, but they leave out the balance and strength work she can still do under closer supervision.\n\nReference · Hazzard 8e, Ch. 43, pp. 638, 639, 641 and World Guidelines for Falls Prevention 2022, Falls in care homes, and NICE NG249, recommendation 1.3.25."
       }
     ],
     "content_changed": true
@@ -258371,10 +258375,10 @@
     "id": "mcq-79ebe6600cedbb9346542170",
     "sourceIndex": 4774,
     "kind": "practice",
-    "q": "A 66-year-old man with progressive ataxia and dysarthria takes a beta blocker. After 3 minutes standing, pressure falls from 144/88 to 120/76 mm Hg and pulse rises from 64 to 67 per minute. Which conclusion should guide the evaluation for multiple system atrophy?",
+    "q": "A 66-year-old man with progressive ataxia and dysarthria takes a beta blocker. After 3 minutes standing, pressure falls from 152/90 to 118/74 mm Hg and pulse rises from 64 to 68 per minute. Which conclusion should guide the evaluation for multiple system atrophy?",
     "o": [
-      "Drug effects need clarification",
-      "The systolic fall is insufficient",
+      "Beta blockade confounds the pulse response",
+      "The pattern indicates volume depletion",
       "The pulse change confirms dysautonomia",
       "The test requires 10 minutes upright"
     ],
@@ -258383,7 +258387,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Pressure falls sufficiently within 3 minutes, but beta blockade can blunt the pulse response. Review that confounder before attributing the fall to autonomic failure.**\n\n**A. Drug effects need clarification.** A beta blocker can suppress the compensatory heart rate increase used to identify a neurogenic cause.\n**B. The systolic fall is insufficient.** A fall of 24 mm Hg exceeds the current minimum of 20 despite missing the older threshold of 30.\n**C. The pulse change confirms dysautonomia.** A small increase supports autonomic failure only after alternative explanations for blunted compensation are excluded.\n**D. The test requires 10 minutes upright.** A qualifying fall can occur within 3 minutes. Extended observation can detect delayed hypotension within 10 minutes.\n\nTrap: The pulse change appears to confirm dysautonomia, but beta blockade can produce the same pattern.\n\nKey note: Hazzard gives a diagnostic systolic threshold of 30 mm Hg while recognizing smaller changes clinically. Updated criteria instead use at least 20 mm Hg with a blunted heart rate response.\n\nReference · Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure.",
+    "explanation": "**Pressure falls sufficiently within 3 minutes, but beta blockade can blunt the pulse response. Review that confounder before attributing the fall to autonomic failure.**\n\n**A. Beta blockade confounds the pulse response.** A beta blocker can suppress the compensatory heart rate increase used to identify a neurogenic cause.\n**B. The pattern indicates volume depletion.** Hypotension with tachycardia would suggest volume depletion. His pulse rose by only 4 beats/min, a response that beta blockade makes hard to interpret.\n**C. The pulse change confirms dysautonomia.** A small increase supports autonomic failure only after alternative explanations for blunted compensation are excluded.\n**D. The test requires 10 minutes upright.** A qualifying fall can occur within 3 minutes. Extended observation can detect delayed hypotension within 10 minutes.\n\nTrap: The pulse change appears to confirm dysautonomia, but beta blockade can produce the same pattern.\n\nKey note: Hazzard gives a diagnostic systolic threshold of 30 mm Hg while recognizing smaller changes clinically. Updated criteria instead use at least 20 mm Hg with a blunted heart rate response.\n\nReference · Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure.",
     "ref": "Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure",
     "images": [],
     "topic": 6,
@@ -258398,14 +258402,14 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Drug effects need clarification.** A beta blocker can suppress the compensatory heart rate increase used to identify a neurogenic cause."
+          "body": ". Beta blockade confounds the pulse response.** A beta blocker can suppress the compensatory heart rate increase used to identify a neurogenic cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The systolic fall is insufficient.** A fall of 24 mm Hg exceeds the current minimum of 20 despite missing the older threshold of 30."
+          "body": ". The pattern indicates volume depletion.** Hypotension with tachycardia would suggest volume depletion. His pulse rose by only 4 beats/min, a response that beta blockade makes hard to interpret."
         }
       ],
       [
@@ -258452,12 +258456,12 @@
       }
     ],
     "sourceChecked": {
-      "release": "practice-rewrite-4",
+      "release": "oldest300",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, p. 986 and Wenning et al., Mov Disord 2022, Cardiovascular Autonomic Failure",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T22:18:09+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "content_changed": true,
     "topics": [
@@ -474717,8 +474721,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**An adult who can weigh the options decides for herself; a proxy acts only when she cannot, and a do-not-resuscitate order covers cardiac arrest alone. She is alert and weighing the choices.**\n\n**A. Follow her own decision.** She is alert and can weigh the options despite her breathlessness, so the transfer decision is hers, made with the physician's advice.\n**B. Follow her son's decision.** A named proxy decides when the resident cannot, as when hypoxia leaves her drowsy or confused. She is alert and can weigh the options herself.\n**C. Follow her resuscitation order.** A do-not-resuscitate order applies only to cardiac arrest and says nothing about hospital transfer. A written order limiting transfer would be needed to settle it.\n**D. Follow her physician's judgment.** The physician decides on clinical grounds only in an emergency when neither she nor her proxy can be asked. She can be asked now.\n\nTrap: Follow her son's decision tempts because he is her named proxy, but a proxy decides only when she cannot, and she is alert and weighing the options.\n\nReference · Hazzard 8e, Ch. 16, pp. 228, 230, 232–235.",
-    "ref": "Hazzard 8e, Ch. 16, pp. 228, 230, 232–235",
+    "explanation": "**An adult who can weigh the options decides for herself; a proxy acts only when she cannot, and a do-not-resuscitate order covers cardiac arrest alone. She is alert and weighing the choices.**\n\n**A. Follow her own decision.** She is alert and can weigh the options despite her breathlessness, so the transfer decision is hers, made with the physician's advice.\n**B. Follow her son's decision.** A named proxy decides when the resident cannot, as when hypoxia leaves her drowsy or confused. She is alert and can weigh the options herself.\n**C. Follow her resuscitation order.** A do-not-resuscitate order applies only to cardiac arrest and says nothing about hospital transfer. A written order limiting transfer would be needed to settle it.\n**D. Follow her physician's judgment.** The physician decides on clinical grounds only in an emergency when neither she nor her proxy can be asked. She can be asked now.\n\nTrap: Follow her son's decision tempts because he is her named proxy, but a proxy decides only when she cannot, and she is alert and weighing the options.\n\nReference · Hazzard 8e, Ch. 16, pp. 228, 230, 232–235, Hazzard 8e, Ch. 72, p. 1102, and Israeli Patient’s Rights Law 1996, section 15, p. 15.",
+    "ref": "Hazzard 8e, Ch. 16, pp. 228, 230, 232–235, Hazzard 8e, Ch. 72, p. 1102, and Israeli Patient’s Rights Law 1996, section 15, p. 15",
     "images": [],
     "topic": 35,
     "law": false,
@@ -474727,7 +474731,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 16, pp. 228, 230, 232–235",
+      "locator": "Hazzard 8e, Ch. 16, pp. 228, 230, 232–235, Hazzard 8e, Ch. 72, p. 1102, and Israeli Patient’s Rights Law 1996, section 15, p. 15",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -474788,7 +474792,7 @@
         ]
       },
       {
-        "text": "\nTrap: Follow her son's decision tempts because he is her named proxy, but a proxy decides only when she cannot, and she is alert and weighing the options.\n\nReference · Hazzard 8e, Ch. 16, pp. 228, 230, 232–235."
+        "text": "\nTrap: Follow her son's decision tempts because he is her named proxy, but a proxy decides only when she cannot, and she is alert and weighing the options.\n\nReference · Hazzard 8e, Ch. 16, pp. 228, 230, 232–235, Hazzard 8e, Ch. 72, p. 1102, and Israeli Patient’s Rights Law 1996, section 15, p. 15."
       }
     ],
     "content_changed": true
@@ -475748,8 +475752,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Leakage on coughing or lifting is stress incontinence, and pelvic floor muscle training is its first-line treatment. Having quit exercise and taken to pads, she is restricted enough to treat despite calling it minor.**\n\n**A. Start an antimuscarinic drug.** Antimuscarinics treat urgency incontinence, leakage after a sudden urge to void. Her leakage comes with coughing and lifting, so they would add side effects without benefit.\n**B. Order urodynamic studies.** Urodynamic testing is not part of the initial evaluation. It is kept for when surgery is planned after conservative treatment has failed.\n**C. Start a timed voiding schedule.** Timed or prompted voiding suits urgency or functional incontinence, especially with cognitive impairment. She is cognitively intact and leaks with exertion rather than with a full bladder.\n**D. Start pelvic floor training.** Leakage on coughing and lifting marks stress incontinence, and supervised pelvic floor muscle training is first-line, with the quit class showing that treatment matters to her.\n\nTrap: Start an antimuscarinic drug is the reflex prescription for leakage, but her leakage comes with coughing and lifting, which marks stress rather than urgency incontinence.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 708.",
-    "ref": "Hazzard 8e, Ch. 47, pp. 705, 708",
+    "explanation": "**Leakage on coughing or lifting is stress incontinence, and pelvic floor muscle training is its first-line treatment. Having quit exercise and taken to pads, she is restricted enough to treat despite calling it minor.**\n\n**A. Start an antimuscarinic drug.** Antimuscarinics treat urgency incontinence, leakage after a sudden urge to void. Her leakage comes with coughing and lifting, so they would add side effects without benefit.\n**B. Order urodynamic studies.** Urodynamic testing is not part of the initial evaluation. It is kept for when surgery is planned after conservative treatment has failed.\n**C. Start a timed voiding schedule.** Timed or prompted voiding suits urgency or functional incontinence, especially with cognitive impairment. She is cognitively intact and leaks with exertion rather than with a full bladder.\n**D. Start pelvic floor training.** Leakage on coughing and lifting marks stress incontinence, and supervised pelvic floor muscle training is first-line, with the quit class showing that treatment matters to her.\n\nTrap: Start an antimuscarinic drug is the reflex prescription for leakage, but her leakage comes with coughing and lifting, which marks stress rather than urgency incontinence.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 708–710, NICE NG123, recommendation 1.4.4, and Irish national guideline on stress urinary incontinence in women 2023, PDF p. 12.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 705, 708–710, NICE NG123, recommendation 1.4.4, and Irish national guideline on stress urinary incontinence in women 2023, PDF p. 12",
     "images": [],
     "topic": 11,
     "law": false,
@@ -475758,7 +475762,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 47, pp. 705, 708",
+      "locator": "Hazzard 8e, Ch. 47, pp. 705, 708–710, NICE NG123, recommendation 1.4.4, and Irish national guideline on stress urinary incontinence in women 2023, PDF p. 12",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -475819,7 +475823,7 @@
         ]
       },
       {
-        "text": "\nTrap: Start an antimuscarinic drug is the reflex prescription for leakage, but her leakage comes with coughing and lifting, which marks stress rather than urgency incontinence.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 708."
+        "text": "\nTrap: Start an antimuscarinic drug is the reflex prescription for leakage, but her leakage comes with coughing and lifting, which marks stress rather than urgency incontinence.\n\nReference · Hazzard 8e, Ch. 47, pp. 705, 708–710, NICE NG123, recommendation 1.4.4, and Irish national guideline on stress urinary incontinence in women 2023, PDF p. 12."
       }
     ],
     "content_changed": true,
@@ -492579,20 +492583,20 @@
     "id": "mcq-ebd3be05e63e2e3214d19abf",
     "sourceIndex": 7026,
     "kind": "practice",
-    "q": "An 86-year-old woman trips on a rug, fails to regain balance and remains on the floor for hours. She takes an anticoagulant, has osteoporosis and poor trunk strength, and misidentifies passive toe movement. Which factor best explains her failure to recover from the stumble?",
+    "q": "An 86-year-old woman catches her toe on a loose rug and falls without regaining her balance. Her corrected acuity is 6/9 in each eye and her blood pressure does not fall on standing. She cannot tell which way her great toe is moved. Which factor best explains why the stumble became a fall?",
     "o": [
-      "Impaired awareness of limb position",
-      "The unstable surface underfoot",
-      "Reduced clotting from anticoagulation",
-      "Reduced mechanical strength of bone"
+      "Impaired proprioception",
+      "Orthostatic hypotension",
+      "Reduced visual acuity",
+      "The loose rug"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Impaired proprioception and weak core muscles compromise protective responses during a stumble. Distinguish these from the trigger and from factors that worsen injury after impact.**\n\n**A. Impaired awareness of limb position.** Incorrect identification of passive toe movement suggests a sensory deficit that can impair a corrective response.\n**B. The unstable surface underfoot.** The loose rug precipitated the trip but does not explain the failure of her protective reactions.\n**C. Reduced clotting from anticoagulation.** Anticoagulation raises bleeding risk after injury but does not account for ineffective postural correction.\n**D. Reduced mechanical strength of bone.** Osteoporosis increases fracture risk during impact rather than disrupting the response to a loss of balance.\n\nTrap: The unstable surface explains the initial trip, but turning that trip into a fall also depends on the ability to recover balance.\n\nReference · Hazzard 8e, Ch. 15, p. 215 and World Guidelines for Falls Prevention 2022, Multifactorial falls risk assessment.",
-    "ref": "Hazzard 8e, Ch. 15, p. 215 and World Guidelines for Falls Prevention 2022, Multifactorial falls risk assessment",
+    "explanation": "**Impaired proprioception makes a completed fall more likely than a near-fall. A hazard can start the event, while impaired reflexes, proprioception and core strength hinder recovery.**\n\n**A. Impaired proprioception.** She cannot tell which way her toe is moved, so her joint position sense is impaired. This is one of the factors that make an older person more likely to fall than to nearly fall.\n**B. Orthostatic hypotension.** A systolic fall of at least 20 mm Hg on standing would support this cause. Her pressure does not fall.\n**C. Reduced visual acuity.** Visual deficits are a risk factor present before a fall. Her corrected acuity is well preserved, so vision does not explain the failed recovery.\n**D. The loose rug.** Rugs and loose mats are environmental hazards that can start a fall. The rug does not explain why she could not regain her balance.\n\nTrap: The loose rug started the trip, but recovery from a trip depends on protective responses, which are slowed or absent in frail older people.\n\nReference · Hazzard 8e, Ch. 15, p. 215 and Hazzard 8e, Ch. 45, p. 667.",
+    "ref": "Hazzard 8e, Ch. 15, p. 215 and Hazzard 8e, Ch. 45, p. 667",
     "images": [],
     "topic": 4,
     "law": false,
@@ -492601,45 +492605,45 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and World Guidelines for Falls Prevention 2022",
-      "locator": "Ch. 15, p. 215 and World Guidelines for Falls Prevention 2022, Multifactorial falls risk assessment",
+      "locator": "Hazzard 8e, Ch. 15, p. 215 and Hazzard 8e, Ch. 45, p. 667",
       "outcome": "VERIFIED",
-      "release": "practice-cover-15",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T00:49:04+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Impaired awareness of limb position.** Incorrect identification of passive toe movement suggests a sensory deficit that can impair a corrective response."
+          "body": ". Impaired proprioception.** She cannot tell which way her toe is moved, so her joint position sense is impaired. This is one of the factors that make an older person more likely to fall than to nearly fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The unstable surface underfoot.** The loose rug precipitated the trip but does not explain the failure of her protective reactions."
+          "body": ". Orthostatic hypotension.** A systolic fall of at least 20 mm Hg on standing would support this cause. Her pressure does not fall."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Reduced clotting from anticoagulation.** Anticoagulation raises bleeding risk after injury but does not account for ineffective postural correction."
+          "body": ". Reduced visual acuity.** Visual deficits are a risk factor present before a fall. Her corrected acuity is well preserved, so vision does not explain the failed recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Reduced mechanical strength of bone.** Osteoporosis increases fracture risk during impact rather than disrupting the response to a loss of balance."
+          "body": ". The loose rug.** Rugs and loose mats are environmental hazards that can start a fall. The rug does not explain why she could not regain her balance."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Impaired proprioception and weak core muscles compromise protective responses during a stumble. Distinguish these from the trigger and from factors that worsen injury after impact.**\n"
+        "text": "**Impaired proprioception makes a completed fall more likely than a near-fall. A hazard can start the event, while impaired reflexes, proprioception and core strength hinder recovery.**\n"
       },
       {
         "options": [
@@ -492662,7 +492666,7 @@
         ]
       },
       {
-        "text": "\nTrap: The unstable surface explains the initial trip, but turning that trip into a fall also depends on the ability to recover balance.\n\nReference · Hazzard 8e, Ch. 15, p. 215 and World Guidelines for Falls Prevention 2022, Multifactorial falls risk assessment."
+        "text": "\nTrap: The loose rug started the trip, but recovery from a trip depends on protective responses, which are slowed or absent in frail older people.\n\nReference · Hazzard 8e, Ch. 15, p. 215 and Hazzard 8e, Ch. 45, p. 667."
       }
     ],
     "content_changed": true
@@ -504305,19 +504309,19 @@
     "id": "mcq-16e126b6ab3b5634c6c662d4",
     "sourceIndex": 7151,
     "kind": "practice",
-    "q": "A 75-year-old woman had a flaccid arm at stroke onset. On day 2 she can abduct the shoulder slightly and extend two fingers on command, but she cannot grasp a spoon. What should the team tell her about the hand at 6 months?",
+    "q": "A 75-year-old woman had a flaccid arm at stroke onset. On day 2 she can abduct the shoulder slightly and extend two fingers on command, but she cannot grasp a spoon. What should the team tell her to expect of the arm at 6 months?",
     "o": [
-      "Expect normal arm function",
-      "Expect partial hand dexterity",
-      "Expect proximal arm use alone",
-      "Expect no useful dexterity"
+      "Full dexterity is nearly certain",
+      "At least partial dexterity is nearly certain",
+      "Shoulder use returns without dexterity",
+      "No useful dexterity returns"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
-    "explanation": "**Any voluntary finger extension together with shoulder abduction within 72 hours of stroke predicts partial hand dexterity at 6 months. It does not predict full recovery.**\n\n**A. Expect normal arm function.** Near-normal recovery is predicted by strong shoulder and finger movement early after stroke. It would fit if she had near-full strength on day 2, but her movements are slight.\n**B. Expect partial hand dexterity.** She has both predictive movements within 72 hours, so some return of dexterity is expected despite the absent grasp.\n**C. Expect proximal arm use alone.** Proximal arm use alone fits shoulder abduction without finger extension. She already extends two fingers.\n**D. Expect no useful dexterity.** A poor outlook for dexterity fits absent finger extension and shoulder abduction at 72 hours. She has both.\n\nTrap: Expecting no useful dexterity is tempting because she cannot grasp a spoon, but early finger extension predicts recovery before grasp returns.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 4, p. 3, and Salvalaggio et al. 2023, PMC10278330, Prediction of upper limb function recovery.",
+    "explanation": "**Some finger extension with shoulder abduction on day 2 after stroke gives a 98% probability of some dexterity at 6 months. Full recovery is less assured.**\n\n**A. Full dexterity is nearly certain.** Full recovery was regained by 60% of patients with finger extension within 72 hours. It is possible for her but far from certain.\n**B. At least partial dexterity is nearly certain.** She has both predictive movements on day 2, so some return of dexterity is expected despite the absent grasp.\n**C. Shoulder use returns without dexterity.** Shoulder use alone fits shoulder abduction without finger extension. She already extends two fingers.\n**D. No useful dexterity returns.** Of patients without these movements on day 2, 25% regained some dexterity. She has both movements, so her outlook is much better.\n\nTrap: Expecting no useful dexterity is tempting because she cannot grasp a spoon, but early finger extension predicts recovery before grasp returns.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 4, p. 3, and Salvalaggio et al. 2023, PMC10278330, Prediction of upper limb function recovery.",
     "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 4, p. 3, and Salvalaggio et al. 2023, PMC10278330, Prediction of upper limb function recovery",
     "images": [],
     "topic": 36,
@@ -504331,43 +504335,43 @@
       "source": "Teasell et al.",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 4, p. 3, and Salvalaggio et al. 2023, PMC10278330, Prediction of upper limb function recovery",
       "outcome": "VERIFIED",
-      "release": "practice-cover-B4",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T02:26:34+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Expect normal arm function.** Near-normal recovery is predicted by strong shoulder and finger movement early after stroke. It would fit if she had near-full strength on day 2, but her movements are slight."
+          "body": ". Full dexterity is nearly certain.** Full recovery was regained by 60% of patients with finger extension within 72 hours. It is possible for her but far from certain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Expect partial hand dexterity.** She has both predictive movements within 72 hours, so some return of dexterity is expected despite the absent grasp."
+          "body": ". At least partial dexterity is nearly certain.** She has both predictive movements on day 2, so some return of dexterity is expected despite the absent grasp."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Expect proximal arm use alone.** Proximal arm use alone fits shoulder abduction without finger extension. She already extends two fingers."
+          "body": ". Shoulder use returns without dexterity.** Shoulder use alone fits shoulder abduction without finger extension. She already extends two fingers."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Expect no useful dexterity.** A poor outlook for dexterity fits absent finger extension and shoulder abduction at 72 hours. She has both."
+          "body": ". No useful dexterity returns.** Of patients without these movements on day 2, 25% regained some dexterity. She has both movements, so her outlook is much better."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Any voluntary finger extension together with shoulder abduction within 72 hours of stroke predicts partial hand dexterity at 6 months. It does not predict full recovery.**\n"
+        "text": "**Some finger extension with shoulder abduction on day 2 after stroke gives a 98% probability of some dexterity at 6 months. Full recovery is less assured.**\n"
       },
       {
         "options": [
@@ -504399,7 +504403,7 @@
     "id": "mcq-26eecd2eabd3f0f09bf062e6",
     "sourceIndex": 7152,
     "kind": "practice",
-    "q": "A 68-year-old stroke survivor has learned to reach a cup faster. His elbow excursion is unchanged, but he leans his torso farther forward. When his back stays against the chair he cannot reach it. Which interpretation should guide retraining?",
+    "q": "A 68-year-old stroke survivor has learned to reach a cup faster. His elbow excursion is unchanged, but he leans his torso farther forward. When his back stays against the chair he cannot reach it. How should the therapist respond?",
     "o": [
       "Measure recovery by completion time alone",
       "Train a larger forward lean for arm recovery",
@@ -504425,9 +504429,9 @@
       "source": "Teasell et al.",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 4, p. 3, and Canadian Stroke Best Practice Recommendations 2025, Rehabilitation Part Two, p. 14",
       "outcome": "VERIFIED",
-      "release": "practice-cover-8",
+      "release": "oldest300",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T01:03:47+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -507033,19 +507037,19 @@
     "id": "mcq-7cb5b9fb4ac9f4d4b43ce555",
     "sourceIndex": 7180,
     "kind": "practice",
-    "q": "A 75-year-old with chronic kidney disease has tolerated intensive hypertension treatment for 22 months. Pressure is 126/70 mm Hg without dizziness. After a new cancer diagnosis, estimated survival is 18 months. Which argument should guide his request to stop medication because prevention takes years?",
+    "q": "A 76-year-old woman with slowly progressive lymphoma is expected to live about 5 years. Her blood pressure averages 158/80 mm Hg on one drug. She walks steadily, her standing pressure is unchanged and her kidney function is normal. Which plan fits best?",
     "o": [
-      "Shorter survival warrants routine tapering",
-      "Past tolerance establishes continued safety",
-      "Withdrawal requires separate justification",
-      "Lower targets accelerate future protection"
+      "Keep one drug, as benefit takes over 5 years",
+      "Stop treatment, as limited survival favors harm",
+      "Add a second drug, as she should live to benefit",
+      "Aim below 120 mm Hg, as lower targets work sooner"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version",
-    "explanation": "**Time to benefit compares preventive strategies and does not establish when to withdraw tolerated treatment. The decision requires reassessing present risks and priorities.**\n\n**A. Shorter survival warrants routine tapering.** The favorable outlook beyond 3 years concerns intensive prevention, not a mandatory stopping point for established therapy.\n**B. Past tolerance establishes continued safety.** Uneventful treatment so far does not exclude future hypotension, electrolyte disturbances or kidney injury.\n**C. Withdrawal requires separate justification.** Current tolerance, kidney risk, prognosis and the patient's preferences all matter when reviewing ongoing treatment.\n**D. Lower targets accelerate future protection.** Targets below 120 mm Hg were associated with a longer delay to benefit despite eventual cardiovascular protection.\n\nTrap: Routine tapering because survival is shorter converts a comparison of treatment intensity into a withdrawal rule it did not establish.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667.",
+    "explanation": "**Intensive blood pressure lowering suits older adults expected to live longer than 3 years. With about 5 years ahead and no postural fall or unsteadiness, treatment can be stepped up.**\n\n**A. Keep one drug, as benefit takes over 5 years.** Treating 100 older patients intensively for about 3 years prevented 1 major cardiovascular event. That lies well within her expected 5 years.\n**B. Stop treatment, as limited survival favors harm.** Harms may outweigh the benefits of intensive control when life expectancy is below 1 year. She is expected to live about 5 years.\n**C. Add a second drug, as she should live to benefit.** Her expected 5 years exceed the 3-year mark. Normal kidney function, a steady gait and an unchanged standing pressure lower the concern about kidney injury, falls and hypotension.\n**D. Aim below 120 mm Hg, as lower targets work sooner.** Trials aiming below 120 mm Hg took longer to show benefit, possibly because of early harms such as injurious falls. A lower target does not bring protection forward.\n\nTrap: Stopping treatment because limited survival favors harm is tempting, but harms may outweigh the benefits when life expectancy is below 1 year, and hers is about 5 years.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667.",
     "ref": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667",
     "images": [],
     "topic": 19,
@@ -507056,46 +507060,46 @@
     "bookChapter": "articles",
     "suppliedArticle": true,
     "sourceChecked": {
-      "release": "practice-rewrite-12",
+      "release": "oldest300",
       "route": "practice-rewrite",
       "source": "Chen et al.",
       "locator": "Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T23:05:25+00:00"
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Shorter survival warrants routine tapering.** The favorable outlook beyond 3 years concerns intensive prevention, not a mandatory stopping point for established therapy."
+          "body": ". Keep one drug, as benefit takes over 5 years.** Treating 100 older patients intensively for about 3 years prevented 1 major cardiovascular event. That lies well within her expected 5 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Past tolerance establishes continued safety.** Uneventful treatment so far does not exclude future hypotension, electrolyte disturbances or kidney injury."
+          "body": ". Stop treatment, as limited survival favors harm.** Harms may outweigh the benefits of intensive control when life expectancy is below 1 year. She is expected to live about 5 years."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Withdrawal requires separate justification.** Current tolerance, kidney risk, prognosis and the patient's preferences all matter when reviewing ongoing treatment."
+          "body": ". Add a second drug, as she should live to benefit.** Her expected 5 years exceed the 3-year mark. Normal kidney function, a steady gait and an unchanged standing pressure lower the concern about kidney injury, falls and hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Lower targets accelerate future protection.** Targets below 120 mm Hg were associated with a longer delay to benefit despite eventual cardiovascular protection."
+          "body": ". Aim below 120 mm Hg, as lower targets work sooner.** Trials aiming below 120 mm Hg took longer to show benefit, possibly because of early harms such as injurious falls. A lower target does not bring protection forward."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Time to benefit compares preventive strategies and does not establish when to withdraw tolerated treatment. The decision requires reassessing present risks and priorities.**\n"
+        "text": "**Intensive blood pressure lowering suits older adults expected to live longer than 3 years. With about 5 years ahead and no postural fall or unsteadiness, treatment can be stepped up.**\n"
       },
       {
         "options": [
@@ -507118,7 +507122,7 @@
         ]
       },
       {
-        "text": "\nTrap: Routine tapering because survival is shorter converts a comparison of treatment intensity into a withdrawal rule it did not establish.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667."
+        "text": "\nTrap: Stopping treatment because limited survival favors harm is tempting, but harms may outweigh the benefits when life expectancy is below 1 year, and hers is about 5 years.\n\nReference · Chen et al., Time to Clinical Benefit of Intensive Blood Pressure Lowering, JAMA Internal Medicine 2022, corrected version, Introduction, Discussion and Conclusions, pp. 660–667."
       }
     ],
     "content_changed": true
@@ -535047,7 +535051,7 @@
     "o": [
       "Weighing competing outcomes",
       "Understanding the explanation",
-      "Holding information in memory",
+      "Retaining the information",
       "Communicating a preference"
     ],
     "c": 2,
@@ -535055,7 +535059,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**The patient must hold relevant information long enough to make the particular decision. An initially accurate explanation followed by repeated loss of basic facts points to impaired retention.**\n\n**A. Weighing competing outcomes.** Difficulty comparing remembered risks and benefits would suggest impaired reasoning, whereas the facts themselves are lost.\n**B. Understanding the explanation.** Failure to grasp the meaning at the outset would fit this deficit. His initial explanation is accurate.\n**C. Holding information in memory.** He initially grasps the proposal but loses the details before he can compare alternatives.\n**D. Communicating a preference.** Difficulty conveying a settled decision is different from losing the information needed to reach one.\n\nTrap: Weighing competing outcomes requires the facts to remain available first, which is the step that breaks down here.\n\nReference · Hazzard 8e, Ch. 58, pp. 889, 890 and Gan et al., Age and Ageing 2023, PMC10508978, Introduction and Delirium.",
+    "explanation": "**The patient must hold relevant information long enough to make the particular decision. An initially accurate explanation followed by repeated loss of basic facts points to impaired retention.**\n\n**A. Weighing competing outcomes.** Difficulty comparing remembered risks and benefits would suggest impaired reasoning, whereas the facts themselves are lost.\n**B. Understanding the explanation.** Failure to grasp the meaning at the outset would fit this deficit. His initial explanation is accurate.\n**C. Retaining the information.** He initially grasps the proposal but loses the details before he can compare alternatives.\n**D. Communicating a preference.** Difficulty conveying a settled decision is different from losing the information needed to reach one.\n\nTrap: Weighing competing outcomes requires the facts to remain available first, which is the step that breaks down here.\n\nReference · Hazzard 8e, Ch. 58, pp. 889, 890 and Gan et al., Age and Ageing 2023, PMC10508978, Introduction and Delirium.",
     "ref": "Hazzard 8e, Ch. 58, pp. 889, 890 and Gan et al., Age and Ageing 2023, PMC10508978, Introduction and Delirium",
     "images": [],
     "topic": 5,
@@ -535068,8 +535072,8 @@
       "locator": "Ch. 58, pp. 889, 890 and Gan et al., Age and Ageing 2023, PMC10508978, Introduction and Delirium",
       "outcome": "VERIFIED",
       "route": "practice-cover",
-      "release": "v806-audit",
-      "changedAt": "2026-12-16T00:39:10+00:00"
+      "release": "oldest300",
+      "changedAt": "2026-12-21T21:07:10+00:00"
     },
     "optionRationales": [
       [
@@ -535090,7 +535094,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Holding information in memory.** He initially grasps the proposal but loses the details before he can compare alternatives."
+          "body": ". Retaining the information.** He initially grasps the proposal but loses the details before he can compare alternatives."
         }
       ],
       [
@@ -535330,8 +535334,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**At 65 or older he is at risk of delirium, so within 24 hours of admission his risk factors are assessed and each one found is targeted.** The factor he has is impaired hearing from impacted cerumen.\n\n**A. Early mobilization with a physiotherapist.** Early mobilization targets immobility and would lead if he were confined to bed. He already walks the corridor unaided.\n**B. Encouraged fluids with an intake chart.** Encouraged fluids with a chart target dehydration and would lead if his intake were poor. He drinks well.\n**C. Oxygen titrated to a saturation target.** Oxygen therapy targets hypoxia and would lead if his saturation were low. At 96% on air he does not need it.\n**D. Ear irrigation and a hearing recheck.** Plugged canals explain why he mishears, and hearing impairment is a modifiable delirium risk factor. Removing the cerumen and rechecking hearing treats it within the 24-hour window.\n\nTrap: Oxygen titrated to a saturation target tempts in pneumonia, but his saturation of 96% on air means hypoxia is not one of his risk factors.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3 and 1.4.12.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3 and 1.4.12",
+    "explanation": "**At 65 or older he is at risk of delirium, so within 24 hours of admission his risk factors are assessed and each one found is targeted.** The factor he has is impaired hearing from impacted cerumen.\n\n**A. Early mobilization with a physiotherapist.** Early mobilization targets immobility and would lead if he were confined to bed. He already walks the corridor unaided.\n**B. Encouraged fluids with an intake chart.** Encouraged fluids with a chart target dehydration and would lead if his intake were poor. He drinks well.\n**C. Oxygen titrated to a saturation target.** Oxygen therapy targets hypoxia and would lead if his saturation were low. At 96% on air he does not need it.\n**D. Ear irrigation and a hearing recheck.** Plugged canals explain why he mishears, and hearing impairment is a modifiable delirium risk factor. Removing the cerumen and rechecking hearing treats it within the 24-hour window.\n\nTrap: Oxygen titrated to a saturation target tempts in pneumonia, but his saturation of 96% on air means hypoxia is not one of his risk factors.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 886, 888, NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3, 1.4.5, 1.4.6 and 1.4.12, and Royal Cornwall Hospitals delirium screening procedure, section 4.2.2.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 882, 886, 888, NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3, 1.4.5, 1.4.6 and 1.4.12, and Royal Cornwall Hospitals delirium screening procedure, section 4.2.2",
     "images": [],
     "topic": 5,
     "law": false,
@@ -535340,7 +535344,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3 and 1.4.12",
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 886, 888, NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3, 1.4.5, 1.4.6 and 1.4.12, and Royal Cornwall Hospitals delirium screening procedure, section 4.2.2",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -535401,7 +535405,7 @@
         ]
       },
       {
-        "text": "\nTrap: Oxygen titrated to a saturation target tempts in pneumonia, but his saturation of 96% on air means hypoxia is not one of his risk factors.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 886, 888 and NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3 and 1.4.12."
+        "text": "\nTrap: Oxygen titrated to a saturation target tempts in pneumonia, but his saturation of 96% on air means hypoxia is not one of his risk factors.\n\nReference · Hazzard 8e, Ch. 58, pp. 882, 886, 888, NICE CG103, recommendations 1.2.1, 1.4.1 to 1.4.3, 1.4.5, 1.4.6 and 1.4.12, and Royal Cornwall Hospitals delirium screening procedure, section 4.2.2."
       }
     ],
     "content_changed": true
@@ -536059,8 +536063,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Delirium superimposed on dementia can accelerate cognitive and functional decline. New dressing dependence after the episode, with attention recovered, means future needs may exceed what her earlier slow decline predicts.**\n\n**A. Ongoing delirium after pneumonia.** Ongoing delirium would show continuing inattention or fluctuating arousal. Her attention is back to baseline, so the new dependence is not ongoing delirium.\n**B. Depression after the acute illness.** Depression can reduce self-care after illness and would fit low mood or loss of interest. Her mood is back to baseline.\n**C. Her usual slow dementia course.** That reading would fit if she had needed help dressing before the pneumonia. She dressed herself until the episode, so the loss is new.\n**D. Accelerated decline after delirium.** A delirium episode can alter the course of established dementia, so care planning should allow for faster loss than her previous trajectory.\n\nTrap: Her usual slow dementia course seems to explain a dressing problem in Alzheimer disease, but she dressed herself until the delirium, so the step down is new.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 890.",
-    "ref": "Hazzard 8e, Ch. 58, pp. 883, 890",
+    "explanation": "**Delirium superimposed on dementia can accelerate cognitive and functional decline. New dressing dependence after the episode, with attention recovered, means future needs may exceed what her earlier slow decline predicts.**\n\n**A. Ongoing delirium after pneumonia.** Ongoing delirium would show continuing inattention or fluctuating arousal. Her attention is back to baseline, so the new dependence is not ongoing delirium.\n**B. Depression after the acute illness.** Depression can reduce self-care after illness and would fit low mood or loss of interest. Her mood is back to baseline.\n**C. Her usual slow dementia course.** That reading would fit if she had needed help dressing before the pneumonia. She dressed herself until the episode, so the loss is new.\n**D. Accelerated decline after delirium.** A delirium episode can alter the course of established dementia, so care planning should allow for faster loss than her previous trajectory.\n\nTrap: Her usual slow dementia course seems to explain a dressing problem in Alzheimer disease, but she dressed herself until the delirium, so the step down is new.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885, 890 and NICE NG222, Depression in adults, recommendation 1.2.1.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 885, 890 and NICE NG222, Depression in adults, recommendation 1.2.1",
     "images": [],
     "topic": 5,
     "law": false,
@@ -536069,7 +536073,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 883, 890",
+      "locator": "Hazzard 8e, Ch. 58, pp. 883, 885, 890 and NICE NG222, Depression in adults, recommendation 1.2.1",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -536130,7 +536134,7 @@
         ]
       },
       {
-        "text": "\nTrap: Her usual slow dementia course seems to explain a dressing problem in Alzheimer disease, but she dressed herself until the delirium, so the step down is new.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 890."
+        "text": "\nTrap: Her usual slow dementia course seems to explain a dressing problem in Alzheimer disease, but she dressed herself until the delirium, so the step down is new.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 885, 890 and NICE NG222, Depression in adults, recommendation 1.2.1."
       }
     ],
     "content_changed": true
@@ -536151,8 +536155,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Unaddressed hearing loss feeds delirium and blocks cooperation, and amplification restores spoken contact at once. Failing the whispered-voice test in both ears with clear canals calls for a portable amplifier.**\n\n**A. Call a medical interpreter.** An interpreter is needed when patient and staff do not share a language. She speaks the nurses' language, so the barrier is her hearing.\n**B. Remove impacted earwax.** Disimpaction comes first when otoscopy shows wax blocking the canals. Her canals are clear, so wax is not the cause of her hearing loss.\n**C. Use a pocket amplifier.** A portable amplifier with headphones lets her hear each explanation as the nurse gives it, so her off-topic answers and withdrawal ease.\n**D. Write each step on a card.** Written cards suit a patient who cannot hear even amplified speech. Amplification has not yet been tried, and her inattention makes reading harder than listening.\n\nTrap: Write each step on a card tempts as a quick way round her hearing loss, but amplification has not yet been tried and delirium makes reading hard.\n\nReference · Hazzard 8e, Ch. 58, p. 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2.",
-    "ref": "Hazzard 8e, Ch. 58, p. 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2",
+    "explanation": "**Unaddressed hearing loss feeds delirium and blocks cooperation, and amplification restores spoken contact at once. Failing the whispered-voice test in both ears with clear canals calls for a portable amplifier.**\n\n**A. Call a medical interpreter.** An interpreter is needed when patient and staff do not share a language. She speaks the nurses' language, so the barrier is her hearing.\n**B. Remove impacted earwax.** Disimpaction comes first when otoscopy shows wax blocking the canals. Her canals are clear, so wax is not the cause of her hearing loss.\n**C. Use a pocket amplifier.** A portable amplifier with headphones lets her hear each explanation as the nurse gives it, so her off-topic answers and withdrawal ease.\n**D. Write each step on a card.** Written cards suit a patient who cannot hear even amplified speech. Amplification has not yet been tried, and her inattention makes reading harder than listening.\n\nTrap: Write each step on a card tempts as a quick way round her hearing loss, but amplification has not yet been tried and delirium makes reading hard.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2.",
+    "ref": "Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2",
     "images": [],
     "topic": 5,
     "law": false,
@@ -536161,7 +536165,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, p. 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2",
+      "locator": "Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2",
       "outcome": "VERIFIED",
       "release": "practice-cover-B5",
       "route": "practice-cover",
@@ -536222,7 +536226,7 @@
         ]
       },
       {
-        "text": "\nTrap: Write each step on a card tempts as a quick way round her hearing loss, but amplification has not yet been tried and delirium makes reading hard.\n\nReference · Hazzard 8e, Ch. 58, p. 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2."
+        "text": "\nTrap: Write each step on a card tempts as a quick way round her hearing loss, but amplification has not yet been tried and delirium makes reading hard.\n\nReference · Hazzard 8e, Ch. 58, pp. 883, 888 and NICE CG103, Delirium, recommendations 1.4.1 and 1.7.2."
       }
     ],
     "content_changed": true
@@ -762686,6 +762690,96 @@
       },
       {
         "text": "\nTrap: Deferring imaging on the basis of her lung examination overlooks the significance of recurrent fever during profound neutropenia.\n\nReference · Harrison 22e, Ch. 79, pp. 580, 581."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f4b0612a26a29aea9b3c1833",
+    "sourceIndex": 45159,
+    "kind": "practice",
+    "q": "An 80-year-old woman has had 4 months of pain, 5 years after hip replacement, and radiographs show loosening. She has taken no antibiotics. C-reactive protein is 6 mg/L and erythrocyte sedimentation rate 18 mm/h. Hip fluid contains 2,000 leukocytes/µL and its culture is sterile. Which assessment fits best?",
+    "o": [
+      "Her fluid count falls in the infected range",
+      "Her findings fit loosening without infection",
+      "Her loosening itself points to infection",
+      "Her diagnosis should be settled by bone scan"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The synovial cell count that suggests periprosthetic infection depends on the joint, 4,200 leukocytes/µL at the hip and 1,700 at the knee. Her hip fluid is below its threshold.**\n\n**A. Her fluid count falls in the infected range.** A count of 2,000 leukocytes/µL would exceed the 1,700 threshold used at the knee. At the hip the threshold is 4,200, so her count is below it.\n**B. Her findings fit loosening without infection.** C-reactive protein is a sensitive test for this infection, and hers is below the 10 mg/L cut-off. The low fluid count and sterile culture point the same way.\n**C. Her loosening itself points to infection.** Loosening is one of the findings in chronic periprosthetic infection. Here the blood markers and joint fluid do not support infection as its cause.\n**D. Her diagnosis should be settled by bone scan.** A three-phase bone scan is very sensitive but not specific. It does not differentiate bone remodeling from infection, so a positive result would not settle the question.\n\nTrap: The fluid count seems to fall in the infected range because 2,000 leukocytes/µL exceeds the knee threshold of 1,700, but the hip threshold is 4,200.\n\nReference · Harrison 22e, Ch. 136, p. 1066.",
+    "ref": "Harrison 22e, Ch. 136, p. 1066",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch136",
+    "chapterTitle": "Harrison 22e ch. 136 – Osteomyelitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 136, p. 1066",
+      "outcome": "VERIFIED",
+      "release": "oldest300",
+      "changedAt": "2026-12-21T21:03:13+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Her fluid count falls in the infected range.** A count of 2,000 leukocytes/µL would exceed the 1,700 threshold used at the knee. At the hip the threshold is 4,200, so her count is below it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Her findings fit loosening without infection.** C-reactive protein is a sensitive test for this infection, and hers is below the 10 mg/L cut-off. The low fluid count and sterile culture point the same way."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Her loosening itself points to infection.** Loosening is one of the findings in chronic periprosthetic infection. Here the blood markers and joint fluid do not support infection as its cause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Her diagnosis should be settled by bone scan.** A three-phase bone scan is very sensitive but not specific. It does not differentiate bone remodeling from infection, so a positive result would not settle the question."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The synovial cell count that suggests periprosthetic infection depends on the joint, 4,200 leukocytes/µL at the hip and 1,700 at the knee. Her hip fluid is below its threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The fluid count seems to fall in the infected range because 2,000 leukocytes/µL exceeds the knee threshold of 1,700, but the hip threshold is 4,200.\n\nReference · Harrison 22e, Ch. 136, p. 1066."
       }
     ]
   }

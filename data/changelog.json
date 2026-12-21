@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v954",
+      "date": "2026-12-21",
+      "changes": [
+        "Infections: a new practice case on pain after hip replacement, using blood tests and joint fluid to tell loosening from infection.",
+        "Hypertension: a rewritten case on stepping up treatment when life expectancy is limited.",
+        "Rehab: clearer cases on arm recovery after stroke, reaching practice, treadmill exercise while taking a beta blocker, and glucose monitoring with arthritic hands.",
+        "Falls: rewritten cases on why a stumble becomes a fall, exercise classes for residents with dementia, and low sodium with low blood pressure.",
+        "Incontinence, Dementia, Delirium and Community/LTC: clearer answer choices, including a night toileting plan that protects sleep.",
+        "In 21 explanations, many of them in Delirium, the reference line now lists every page and source used. Two repeated questions were taken out."
+      ]
+    },
+    {
       "version": "v953",
       "date": "2026-12-21",
       "changes": [
