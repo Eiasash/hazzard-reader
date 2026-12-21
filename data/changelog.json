@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v948",
+      "date": "2026-12-21",
+      "changes": [
+        "Practice 9 new cases in Infections, including antibiotic selection, prolonged fever and urine cultures in catheterized patients.",
+        "Answer 8 new Cancer questions on staging, treatment of brain metastases and when a liver nodule needs a biopsy.",
+        "Work through 6 new cases in Electrolytes and acid-base on mixed disorders, potassium binders and calcium replacement.",
+        "Study 3 new questions in Rheumatoid/Autoimmune Disease on starting treatment, neutropenia and salivary gland swelling.",
+        "Practice 5 new cases in Acute kidney injury on finding the cause, prescribing protein and planning follow-up after discharge."
+      ]
+    },
+    {
       "version": "v947",
       "date": "2026-12-21",
       "changes": [
