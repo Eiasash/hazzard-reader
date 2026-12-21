@@ -15,7 +15,7 @@ window.HazzardSimulation = (() => {
   function write(v){if(!valid(v))throw Error('Exam results could not be saved.');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
   let bankPromise,checking=false,backgroundError='';
   function bank(){return bankPromise ||= HazzardStudyHome.paperCatalog().catch(e=>{bankPromise=null;throw e;});}
-  const sittingLoads=new Map(),readySittings=new Set();
+  const sittingLoads=new Map();
   function loadSitting(sitting,all){
     if(!sittingLoads.has(sitting)){
       const load=async()=>{
@@ -26,7 +26,6 @@ window.HazzardSimulation = (() => {
           const rows=await HazzardQuestionData.sittingRows(sitting);
           for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
         }else await HazzardQuestionData.hydrate(wanted,{requireAll:true});
-        readySittings.add(sitting);
       };
       sittingLoads.set(sitting,load().catch(e=>{sittingLoads.delete(sitting);throw e;}));
     }
@@ -100,7 +99,14 @@ window.HazzardSimulation = (() => {
     finally{checking=false;syncClock();}
   }
   function startClock(){check();syncClock();addEventListener('hazzard-simulation-change',syncClock);addEventListener('pageshow',()=>{check();syncClock();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){check();syncClock();}});addEventListener('storage',e=>{if(e.key===KEY||e.key===null){check();syncClock();}});}
-  function mount({viewport,readerScroll,onShow,onHeader,openImage,resumeView}){
+  function mount({viewport,readerScroll,onShow,onHeader,openImage,resumeView,preparePaper}){
+    // A background auto-submit needs the sitting data, never the display.
+    // Wait for both before starting a timer or presenting a saved question.
+    const readySittings=new Set();
+    async function showSitting(sitting){
+      await Promise.all([loadSitting(sitting,all),preparePaper()]);
+      readySittings.add(sitting);
+    }
     let displayedCrossouts={},renderedResult=null;
     const lifetime=new AbortController();
     const listen=(el,type,handler,options={})=>el.addEventListener(type,handler,{...options,signal:lifetime.signal});
@@ -375,7 +381,7 @@ window.HazzardSimulation = (() => {
         if(controller.active)onHeader?.(archived||s?.status==='submitted'&&!setup&&!reviewing?'Exam result':s&&!setup?label(s.sitting):'Full past papers',!!s&&!setup&&(s.status!=='submitted'||reviewing));
         if(s&&!setup&&!readySittings.has(s.sitting)){
           host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page" role="status"><h1 class="practice-sr-title">Full past papers</h1>'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+'Opening sitting…</div>';
-          loadSitting(s.sitting,all).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'This sitting could not be opened. Reload the reader and try again.'))+'</p><button data-sim="load">Try again</button></div>';});
+          showSitting(s.sitting).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'This sitting could not be opened. Reload the reader and try again.'))+'</p><button data-sim="load">Try again</button></div>';});
           return;
         }
         if(archived)html=scoreHTML(archived,null,'<p class="meta">'+esc(date(archived.at))+'</p>',[{label:'Sit again',attrs:'data-exam-sitting="'+archived.sitting+'"'}]);
@@ -479,7 +485,7 @@ window.HazzardSimulation = (() => {
     listen(host,'submit',async e=>{
        if(!e.target.matches('[data-sim-start]'))return;e.preventDefault();if(busy)return;busy=true;
        exitAttempt=confirmAttempt=null;delete host.dataset.exitTo;
-       try{const data=new FormData(e.target),minutes=Number(data.get('duration')),sitting=e.submitter?.value||data.get('sitting');if(!Number.isInteger(minutes)||minutes<1||minutes>1440)throw Error('Choose 1–1440 whole minutes.');await loadSitting(sitting,all);const ids=basicIds(sitting),list=ids?questions({sitting,ids},all):all.filter(q=>q.kind==='past'&&q.t===sitting).sort((a,b)=>a.examNumber-b.examNumber);if(list.length!==sittingSize(sitting)||list.some((q,i)=>q.examNumber!==i+1))throw Error('This sitting does not have all '+sittingSize(sitting)+' official slots.');const v=read();if(v.session&&v.session.status!=='submitted')throw Error('Resume and submit your current simulation first.');
+       try{const data=new FormData(e.target),minutes=Number(data.get('duration')),sitting=e.submitter?.value||data.get('sitting');if(!Number.isInteger(minutes)||minutes<1||minutes>1440)throw Error('Choose 1–1440 whole minutes.');await showSitting(sitting);const ids=basicIds(sitting),list=ids?questions({sitting,ids},all):all.filter(q=>q.kind==='past'&&q.t===sitting).sort((a,b)=>a.examNumber-b.examNumber);if(list.length!==sittingSize(sitting)||list.some((q,i)=>q.examNumber!==i+1))throw Error('This sitting does not have all '+sittingSize(sitting)+' official slots.');const v=read();if(v.session&&v.session.status!=='submitted')throw Error('Resume and submit your current simulation first.');
          // v594 and earlier kept the only answered count in the active attempt.
          if(v.session&&Object.hasOwn(v.history,v.session.id))v.history[v.session.id].answered??=Object.keys(v.session.answers).length;
           const now=Date.now();v.session={id:crypto.randomUUID(),sitting,status:'running',startedAt:now,deadline:now+minutes*60000,ids:list.map(q=>q.id),answers:{},flags:[],position:0,at:now,commit:null};v.at=now;write(v);

@@ -423,7 +423,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
       return text.replace(/^(אשה|גבר) (\d+(?:\.\d+)?-\d+(?:\.\d+)?)$/u,'$2 $1');
     return text;
   })));
-  const hash=kind+'-'+HazzardChapterContent.textKey(identity);
+  const hash=kind+'-'+HazzardTextKey(identity);
   const key=hash+'-'+(counts.get(hash)||0);
   counts.set(hash,(counts.get(hash)||0)+1);
    const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:privateTable?fallback:(title||caption||fallback)};
@@ -496,7 +496,7 @@ function foldQuestionMaterial(root){
     for(const key of ['readingFullOnly','readingQuickOnly']){
       if(node.dataset[key]!==undefined)fold.dataset[key]=node.dataset[key];
     }
-    fold.dataset.longKey=tableRecords.get(node)?.tableId||HazzardChapterContent.textKey(node.textContent);
+    fold.dataset.longKey=tableRecords.get(node)?.tableId||HazzardTextKey(node.textContent);
     node.before(fold);fold.append(node);
   }
 }

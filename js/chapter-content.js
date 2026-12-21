@@ -141,10 +141,10 @@ function smoothPageMarkers(copy){
  }
 function searchBlocks(root,allModes=false){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>(allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
-function textKey(value){
-  let hash=2166136261;
-  for(let i=0;i<value.length;i++)hash=Math.imul(hash^value.charCodeAt(i),16777619);
-  return (hash>>>0).toString(36);
+function prepareChapterText(article,id,layout){
+  applyLayout(article,layout);
+  if(/s$/.test(id)||id==='law')for(const block of article.querySelectorAll('p[dir=rtl],li[dir=rtl]'))formatHebrewReferences(block);
+  if(article.querySelector('[dir=rtl]'))isolateMixedText(article);
 }
 function applyLayout(article,layout){
   if(!layout)return;
@@ -153,7 +153,7 @@ function applyLayout(article,layout){
   for(const [path,tag] of layout.dir){const el=at(path);if(el?.tagName===tag&&isProseNode(el)){el.dir='rtl';el.lang='he';}}
   const fragment=document.createElement('template');
   for(const [node,key,markup] of runs){
-    if(node?.nodeType!==Node.TEXT_NODE||!isProseNode(node)||textKey(node.data)!==key)continue;
+    if(node?.nodeType!==Node.TEXT_NODE||!isProseNode(node)||HazzardTextKey(node.data)!==key)continue;
     fragment.innerHTML=markup;
     // The enclosing parentheses of a Latin-only phrase read with that phrase.
     for(const run of fragment.content.querySelectorAll('[data-bidi-edge="both"]')){
@@ -913,6 +913,6 @@ function decorateBlocks(root){
   }
   markTraps(root);
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,textKey,applyLayout,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

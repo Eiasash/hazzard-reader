@@ -44,6 +44,15 @@ function wrapRanges(block,ranges,reserved){
     if(!n.data.trim()&&n.parentElement.matches('ul,ol,table,thead,tbody,tfoot,tr'))continue;
     while(first<ranges.length&&ranges[first].end<=start)first++;
     if(first===ranges.length||ranges[first].start>=end)continue;
+    const full=ranges[first];
+    if(full.start<=start&&full.end>=end){
+      const span=document.createElement('span');
+      span.dataset.unit=full.unit.id;
+      full.unit.parts.push(span);
+      n.replaceWith(span);
+      span.append(n);
+      continue;
+    }
     const fragment=document.createDocumentFragment();
     let cursor=0;
     for(let i=first;i<ranges.length&&ranges[i].start<end;i++){

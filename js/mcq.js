@@ -371,8 +371,8 @@ window.HazzardMCQ = (() => {
     return JSON.stringify(value,(key,item)=>key==='at'?undefined:
       record(item)?Object.fromEntries(Object.keys(item).sort().map(k=>[k,item[k]])):item);
   }
-  // Retired IDs also stay out of due and hidden-setting counts. The question summary marks them, and a chapter's
-  // layout file lists the ones its text links to, so no screen downloads the whole list for itself.
+  // New sets use the active catalogue. Chapter layouts and archived
+  // question links identify retired records when old work is displayed.
   const retiredIds=new Set();
   function noteRetired(ids){for(const id of ids)retiredIds.add(id);}
   const retired=id=>retiredIds.has(currentId(id));

@@ -259,14 +259,14 @@ window.HazzardCreateNotebook=reader=>{
       }
     }catch{problem(data,'Some bookmarks could not be read.');}
     const answers=HazzardAnswerHighlights.items(),notes=HazzardPlan.errors();
-    // The question summary marks the retired questions.
-    if(notes.length)await HazzardStudyHome.reviewContext().catch(()=>null);
+    const savedIds=[...answers.map(a=>a.questionId),...notes.map(e=>e.id)];
+    const context=savedIds.length?await HazzardStudyHome.reviewContext(savedIds).catch(()=>null):null;
     const errors=notes.filter(e=>!HazzardMCQ.retired(e.id));
     const ids=[...new Set([...answers.map(a=>a.questionId),...errors.map(e=>e.id)].map(HazzardMCQ.currentId))];
     if(ids.length){
       let byId=new Map(),articles=new Set(),sources=new Map();
       try{
-        const context=await HazzardStudyHome.reviewContext();
+        if(!context)throw Error('Missing question index');
         byId=new Map(context.catalog.map(q=>[q.id,q]));
         articles=new Set(context.collections.suppliedArticles.ids);
         const special=ids.filter(id=>articles.has(id));

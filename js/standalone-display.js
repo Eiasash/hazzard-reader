@@ -40,6 +40,11 @@
     });
     const saved=HazzardScreenResume.get('guide');
     const target=steps.find(section=>section.id===(location.hash?location.hash.slice(1):saved));
+    const picture=(target||steps[0])?.querySelector('.guide-'+root.dataset.theme);
+    if(picture){
+      picture.fetchPriority='high';
+      picture.loading='eager';
+    }
     if(target&&!location.hash)target.scrollIntoView({block:'start',behavior:'instant'});
     let frame=0,last=saved;
     function remember(){
