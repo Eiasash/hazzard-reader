@@ -157,10 +157,6 @@ window.HazzardReview = (() => {
     const live=new Set(all.filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
     return due(v,day(now),overdue).filter(id=>live.has(id));
   }
-  function officialDue(all, now=Date.now()) {
-    const past = new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id)));
-    return catalogDue(all, now).filter(id=>past.has(id));
-  }
   // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
   // A day keeps the size it started with: today's set, built at 30, keeps 30 after its overdue questions are answered.
   const DAY_REVIEWS=15,BACKLOG_REVIEWS=30;
@@ -206,7 +202,7 @@ window.HazzardReview = (() => {
   // Served as a Bonus set (fresh, kept in its history entry); its answers count as Today review answers.
   function overdueBatch(all){
     const ids=overdueSet(all);
-    return {scope:'today',day:day(),ids,totalDue:ids.length,position:0,answers:{},extra:true,overdue:true};
+    return {day:day(),ids,totalDue:ids.length,position:0,answers:{},extra:true,overdue:true};
   }
   // The one place questions leave the reviews: Clear them (every overdue review) and Remove from reviews
   // (one question). Only this key changes; answers, the attempt log, Saved and Unsure marks stay as they are.
@@ -235,39 +231,23 @@ window.HazzardReview = (() => {
     const r=seeded(read(),all).items[HazzardMCQ.currentId(id)];
     return !!r&&scheduled(r).active;
   }
-  function nextBatch(all, official=false){
-    const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
-    const size=dailySize(all);
+  function nextBatch(all){
+    const today=day(),dueIds=catalogDue(all),size=dailySize(all);
     const fresh=yesterdayMisses(all,dueIds,today);
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);
     const selected=new Set(priority);
     const ids=priority.concat(dueIds.filter(id=>!selected.has(id))).slice(0,size);
-    return {scope,day:today,ids,totalDue:dueIds.length,position:0,answers:{}};
+    return {day:today,ids,totalDue:dueIds.length,position:0,answers:{}};
   }
-  function todayBatch(all, official=false, includeHistory=true){
-    const today=day(),dueIds=official?officialDue(all):catalogDue(all),scope=official?'official':'today';
-    const pastSet=official?new Set(all.filter(q=>q.kind==='past').map(q=>HazzardMCQ.currentId(q.id))):null;
-    let stored=null;
+  function todayBatch(all){
+    const today=day(),dueIds=catalogDue(all);
+    let saved=null;
     try{
-      const v=read();
-      if(v.batch?.day===today&&Array.isArray(v.batch.ids)&&v.batch.ids.length>0&&v.batch.ids.every(idOK)){
-        if(!official){
-          stored=v.batch;
-        }else{
-          const officialIds=v.batch.ids.filter(id=>pastSet.has(id));
-          const allDueSet=new Set(catalogDue(all));
-          const allDoneInStored=v.batch.ids.filter(id=>v.batch.answers[id]?.checked||!allDueSet.has(id)).length;
-          if(officialIds.length===v.batch.ids.length||allDoneInStored>=dailySize()){
-            stored=officialIds.length?{...v.batch,ids:officialIds,answers:cleanBatchAnswers(officialIds,v.batch.answers),position:Math.min(v.batch.position,officialIds.length)}:null;
-          }
-        }
-      }
+      const {batch}=read();
+      if(batch?.day===today&&Array.isArray(batch.ids)&&batch.ids.length>0&&batch.ids.every(idOK))saved=batch;
     }catch{}
-    const hist=includeHistory?history.state?.hazzardDueQueue:null;
-    const validHist=hist?.scope===scope&&hist?.day===today&&Array.isArray(hist.ids)&&hist.ids.length>0&&hist.ids.every(idOK)?hist:null;
-    const saved=validHist?.standalone?validHist:stored||validHist;
-    if(!saved)return nextBatch(all,official);
+    if(!saved)return nextBatch(all);
     const ids=[...new Set(saved.ids.map(HazzardMCQ.currentId))],remaining=new Set(dueIds);
     let records={};try{records=HazzardMCQ.readStore().answers;}catch{}
     const answers=cleanBatchAnswers(ids,saved.answers);
@@ -277,22 +257,16 @@ window.HazzardReview = (() => {
       }
     }
     const allDone=ids.length>0&&ids.every(id=>answers[id]?.checked||!remaining.has(id));
-    const rawPos=allDone?ids.length:(!saved.standalone&&validHist&&stored&&validHist.ids.length===stored.ids.length?Math.max(stored.position,validHist.position):saved.position);
+    const rawPos=allDone?ids.length:saved.position;
     const position=Number.isInteger(rawPos)?Math.max(0,Math.min(rawPos,ids.length)):0;
     const completedNonDue=Object.keys(answers).filter(id=>answers[id]?.checked&&!remaining.has(id)).length;
-    return {scope,day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers,...(saved.extra===true?{extra:true}:{})};
+    return {day:today,ids,totalDue:dueIds.length+completedNonDue,position,answers,...(saved.extra===true?{extra:true}:{})};
   }
-  function rememberToday(batch,standalone=false){
-    const {day:batchDay,ids:rawIds,position:rawPos,scope,answers:rawAnswers}=batch;
+  function rememberToday(batch){
+    const {day:batchDay,ids:rawIds,position:rawPos,answers:rawAnswers}=batch;
     const ids=[...new Set((rawIds||[]).map(HazzardMCQ.currentId))].filter(idOK).slice(0,50);
     const position=Math.max(0,Math.min(Number.isInteger(rawPos)?rawPos:0,ids.length));
     const extra=batch.extra===true?{extra:true}:{};
-    // The old Review queue and Review more keep their choices in this visit.
-    // They can fill a matching slot via set(), but cannot replace the daily set.
-    const queue={day:batchDay,ids,position,scope:scope||'today',...extra};
-    if(standalone)Object.assign(queue,{standalone,answers:cleanBatchAnswers(ids,rawAnswers)});
-    try{HazzardScreenResume.keep({hazzardDueQueue:queue});}catch{}
-    if(standalone)return;
     if(!ids.length)return;
     try{
       const v=read();
@@ -309,12 +283,12 @@ window.HazzardReview = (() => {
       }
     }catch(error){HazzardHealth.error('review batch save',error);}
   }
-  function nextDueDate(all, official=false, now=Date.now()){
+  function nextDueDate(all, now=Date.now()){
     let v;
     try{v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);}catch{return null;}
     const today=day(now);
     const serve=HazzardMCQ.servable();
-    const live=new Set(all.filter(q=>serve(q)&&(!official||q.kind==='past')).map(q=>HazzardMCQ.currentId(q.id)));
+    const live=new Set(all.filter(serve).map(q=>HazzardMCQ.currentId(q.id)));
     const answers=examDayAnswers(today);
     let earliest=null;
     for(const [id,r] of Object.entries(v.items)){
@@ -326,5 +300,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,officialDue,todayBatch,nextBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
 })();

@@ -1,6 +1,5 @@
 /* v41 uses the existing v39/v40 reader theme and compact controls. */
 .question-search{position:absolute;inset:var(--active-header-height,48px) 0 0;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;padding:var(--s3) max(var(--gutter),calc((100% - 760px)/2)) 12px;background:var(--page);color:var(--ink);font:var(--type-control)/1.4 var(--ui);overflow:auto}
-.question-search[hidden]{display:none}
 .question-search-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.question-search h2,.question-search p{margin:0}.question-search h2{font:600 var(--type-body) var(--ui)}
 .question-search button,.question-search input[type=search]{min-height:44px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;padding:8px}
 .question-search input[type=search]{width:100%;box-sizing:border-box}.question-search select{min-height:44px;background:var(--surface);color:var(--ink);border:1px solid var(--control);border-radius:8px}
@@ -17,7 +16,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-page{max-width:740px;margin:0 auto;padding:18px var(--gutter,16px) 24px}
 
 .mcq-question{border-top:1px solid var(--rule);padding-top:13px}.mcq-stem{font:600 var(--type-body)/1.55 var(--ui);margin:12px 0}.mcq-stem p{margin:0}.mcq-mixed{unicode-bidi:plaintext;overflow-wrap:anywhere}.mcq-mixed bdi{display:inline-block;max-width:100%;text-align:left;unicode-bidi:isolate;vertical-align:baseline}.mcq-mixed .mcq-gap-before{margin-right:.15em}.mcq-mixed .mcq-gap-after{margin-left:.15em}
-.mcq-actions{display:flex;align-items:center;gap:4px;margin-top:10px}.mcq-actions .meta{font:var(--type-small)/1.4 var(--ui);margin-left:auto}.mcq-pill{position:relative;isolation:isolate;min-height:40px;border:0;background:transparent;padding:5px 12px;font:600 var(--type-label)/1.3 var(--ui)}.mcq-pill::before{content:'';position:absolute;inset:3px 0;border:1px solid var(--control);border-radius:12px;background:var(--surface);z-index:-1}.mcq-pill:disabled{color:var(--muted);cursor:default}.mcq-result{font:600 var(--type-control)/1.5 var(--ui);margin:12px 0 6px}.mcq-result.correct{color:var(--mcq-right)}.mcq-result.wrong{color:var(--mcq-wrong)}
+.mcq-actions{display:flex;align-items:center;gap:4px;margin-top:10px}.mcq-actions .meta{font:var(--type-small)/1.4 var(--ui);margin-left:auto}.mcq-pill{position:relative;isolation:isolate;min-height:40px;border:0;background:transparent;padding:5px 12px;font:600 var(--type-label)/1.3 var(--ui)}.mcq-pill::before{content:'';position:absolute;inset:3px 0;border:1px solid var(--control);border-radius:12px;background:var(--surface);z-index:-1}.mcq-pill:disabled{color:var(--muted);cursor:default}.mcq-result.correct{color:var(--mcq-right)}
 .mcq-explanation{background:var(--soft);padding:10px 12px;border-radius:8px;font:var(--type-control)/1.65 var(--ui)}.mcq-explanation h3{font:600 var(--type-control)/1.5 var(--ui);margin:0 0 6px}.mcq-explanation p{margin:0 0 10px}.mcq-explanation p:last-child{margin-bottom:0}.mcq-source{font:var(--type-label)/1.6 var(--ui);color:var(--muted);border-top:1px solid var(--rule);padding-top:9px;margin:12px 0 0}.mcq-image{display:block;padding:0;border:0;max-width:100%;margin:10px auto}.mcq-image img{display:block;max-width:100%;max-height:320px;object-fit:contain}.mcq-page>h1{font:600 var(--type-title)/1.2 var(--ui)}.mcq-page>h2{font:600 var(--type-control) var(--ui);margin:20px 0 10px}.mcq-score-value{font:600 var(--type-title) var(--ui)}.mcq-actions{flex-wrap:nowrap}.mcq-actions .mcq-pill{padding-inline:11px}
 
 /* Respect the existing Small/Medium/Large preference for question copy. */
@@ -57,7 +56,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-explanation :is(h1,h2,h3,h4,h5,h6){font:600 var(--type-body)/1.4 var(--ui);margin:12px 0 6px}
 .exam-page-marker{font-size:0!important}
 @media (min-width:900px){
-  .mcq-page{max-width:740px;max-inline-size:740px;padding-inline:24px;box-sizing:border-box}
   #mcqViewport{scroll-padding-top:16px}
   .mcq-confidence{justify-content:flex-end;gap:8px;margin:4px 0}
   .mcq-confidence button{min-height:44px;padding:4px 12px}
@@ -65,12 +63,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 #mcqViewport .mcq-page{max-width:740px;max-inline-size:740px}
 
 /* One wrapping citation line, with only the newest sitting accented. */
-.chapter-exams{display:block;min-height:calc(40px * var(--fs,1));box-sizing:border-box;padding:calc(10px * var(--fs,1)) 0;color:var(--muted);font:400 var(--type-small)/1.65 var(--ui);white-space:normal;overflow:visible;text-overflow:clip;text-decoration:none;margin-top:3px;cursor:pointer}
-.chapter-exams span{display:inline-block;white-space:nowrap}
-.chapter-exams .chapter-exams-record{display:inline}
-.chapter-exams:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.chapter-exams-latest{color:var(--exam);background:var(--exam-soft);border-radius:4px;padding:0 3px}
-.reading-copy>.chapter-exams{margin:4px 0 14px;font-size:var(--type-label)}
 
 .mcq-mixed bdi.mcq-terminal-latin{max-width:calc(100% - 1em)}
 
@@ -110,16 +102,13 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-explanation .mcq-mixed :is(p,li,a,bdi):not(table *){overflow-wrap:anywhere}
 
 /* Compact statistics, with theme-aware score colours. */
-:root{--stats-red:#9b2c2c;--stats-red-bg:#fbe5e3;--stats-amber:#805300;--stats-amber-bg:#fff0c8;--stats-green:var(--accent);--stats-green-bg:var(--accent-soft)}
-[data-theme="dark"]{--stats-red:#ffb4ae;--stats-red-bg:#482729;--stats-amber:#f6d078;--stats-amber-bg:#42371e}
 .stats-ring,.stats-arc{fill:none;stroke-width:10}.stats-ring{stroke:var(--rule)}.stats-arc{stroke:var(--accent)}
 
 /* Per-option rationale uses the existing answer palette and unchanged type size. */
-.mcq-option-explanation[dir="rtl"]{direction:rtl;text-align:start}
 .mcq-explanation-icon{flex:0 0 1.1em;font-weight:600;text-align:center}
 .mcq-option-explanation.correct .mcq-explanation-icon{color:var(--mcq-right)}
 .mcq-option-explanation.wrong .mcq-explanation-icon{color:var(--mcq-wrong)}
-.mcq-option-reason{min-width:0;flex:1}.mcq-option-reason>p:last-child{margin-bottom:0}.mcq-option-reason>ul{list-style:none;margin:0;padding:0}
+.mcq-option-reason{min-width:0;flex:1}.mcq-option-reason>ul{list-style:none;margin:0;padding:0}
 
 .mcq-explanation .mcq-page-range,.mcq-explanation .mcq-quote-cite{white-space:nowrap}
 
@@ -132,14 +121,14 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 /* The reader range marks and toolbar also annotate visible answer keys. */
 .mcq-explanation .hl-range[data-marked]{background:var(--mark-colour);color:var(--hl-ink);border-radius:0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.mcq-explanation .hl-range[data-answer-highlight]{cursor:pointer}
+
 /* Floating #markBar never alters #mcqViewport geometry. */
 
 /* The live action row occupies flow space and follows the question viewport. */
 
 /* v298: phone controls and the question study preview. */#chapterSort{min-height:44px;min-block-size:44px;min-width:44px}
 #panel[data-current-pane="tools"][data-expanded="true"]{max-height:calc(var(--vv-height,100dvh) - 24px);max-block-size:calc(var(--vv-height,100dvh) - 24px)}
-body.statistics-open :is(#findToggle,.study-view-tabs,.chapter-switch){display:none!important}
+body.statistics-open :is(#findToggle,.chapter-switch){display:none!important}
 body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 
 /* Compact bank controls: one action row and one scrollable filter row. */
@@ -173,11 +162,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #copy .section-practice{font:400 var(--type-label)/1.55 var(--ui);margin:.4em 0 1.4em;color:var(--muted)}
 #copy .section-practice a{display:inline-flex;align-items:center;min-block-size:44px;padding-block:4px;color:var(--accent)}
 
-.chapter-exams { min-block-size: 44px; }
-.chapter-exams-reader{display:flex;align-items:center;gap:.3em;margin:0;padding-block:0;line-height:1.3}
 .mcq-citations .meta > a:only-child { display: inline-flex; align-items: center; min-block-size: 44px; }
-.mcq-page > label:has(> [data-select="track"]) { display: flex; align-items: center; gap: 8px; }
-.mcq-page > label > [data-select="track"] { min-block-size: 44px; padding: 4px 8px; background: var(--surface); color: var(--ink); border: 1px solid var(--control); border-radius: 8px; }
 
 .mcq-result { margin-block: 6px 3px; }
 .mcq-explanation { padding: 6px 8px; font-size:var(--type-label); line-height: 1.55; }
@@ -205,7 +190,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 @media (hover:hover) and (pointer:fine) {
   #mcqViewport.question-run :is(.mcq-actions>button,.sim-actions>button):disabled {pointer-events:none}
 }
-.mcq-explanation-title {font:700 var(--type-heading)/1.3 var(--ui);margin:0 0 10px}
 :root[data-theme=dark] body #mcqViewport.question-run :is(.mcq-stem,.mcq-explanation) {
   border:1px solid #626a72;border-radius:10px;padding:12px;margin-block:12px;color:#f5f7f9
 }
@@ -226,7 +210,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .question-topline .mcq-question-tools{margin-inline-start:auto}
 #mcqViewport .question-topline [data-mcq=leave-ask]{margin-inline-start:auto}
 #mcqViewport .question-topline>button.quiet{flex:none;min-block-size:44px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.2 var(--ui)}
-#mcqViewport .mcq-topic-label>.question-counter{flex:none;margin-inline-end:2px}
 #mcqViewport [data-review-later][aria-pressed=true] .ic{fill:currentColor}
 
 /* Explanations read as one column. Only source and key-note text use the caption size. */
@@ -290,32 +273,30 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 /* Answer options: the one row piece (HazzardMCQ.optionRowsHTML) on every question screen — question bank, Today, sets,
    timed tests, full past papers and their reviews. Each row: the letter in a circle, the option at reading size, the
    cross-out control at the row's end; quiet dividers between rows. After answering, the right row and a wrong pick keep
-   their fill with a tick or cross beside the letter, the picked letter is filled, every other row stays neutral.
+   their fill, a tick or cross takes the place of the cross-out control so the words never move, the picked letter is
+   filled, every other row stays neutral.
    A crossed-out row is struck through and dimmed as a whole. Sizes in em so Small and Medium scale; taps stay 44 px+. */
 #mcqViewport .mcq-options{display:grid;gap:0;min-inline-size:0}
 #mcqViewport .mcq-option-row{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:stretch;min-inline-size:0;border-block-end:1px solid var(--rule);background:none}
 #mcqViewport .mcq-option-row:has(>.mcq-cross[hidden]){grid-template-columns:minmax(0,1fr)}
 #mcqViewport .mcq-options .mcq-option{display:grid;grid-template-columns:2em minmax(0,1fr);align-items:start;column-gap:.65em;inline-size:100%;min-inline-size:0;min-block-size:48px;margin:0;padding:.7em .5em;border:0;border-radius:0;background:none;box-shadow:none;color:var(--ink);direction:inherit;text-align:start;font:400 var(--type-body)/1.55 var(--reading);cursor:pointer}
-#mcqViewport .mcq-options .mcq-option:has(>.mcq-answer-mark){grid-template-columns:2em 1.1em minmax(0,1fr);column-gap:.45em}
+#mcqViewport .mcq-options .mcq-option:has(>.mcq-answer-mark){grid-template-columns:2em minmax(0,1fr) calc(44px - .65em)}
 #mcqViewport .mcq-options .mcq-option:disabled{opacity:1;cursor:default}
 @media (hover:hover) and (pointer:fine){#mcqViewport .mcq-options .mcq-option:disabled{pointer-events:none}}
 #mcqViewport .mcq-letter{display:grid;place-items:center;box-sizing:border-box;inline-size:2.2em;block-size:2.2em;margin-block:-.24em;border:1px solid var(--control);border-radius:50%;background:none;color:var(--ink);font:700 .9em/1 var(--ui)}
-#mcqViewport .mcq-answer-mark{align-self:start;margin-block-start:.05em;text-align:center;font:700 1.25em/1 var(--ui);white-space:nowrap}
+#mcqViewport .mcq-answer-mark{grid-area:1/3;align-self:start;margin-block-start:.05em;text-align:center;font:700 1.25em/1 var(--ui);white-space:nowrap}
 #mcqViewport .mcq-option.correct .mcq-answer-mark{color:var(--mcq-right)}
 #mcqViewport .mcq-option.wrong .mcq-answer-mark{color:var(--mcq-wrong)}
-#mcqViewport .mcq-option .mcq-mixed{min-inline-size:0;color:var(--ink)}
+#mcqViewport .mcq-option .mcq-mixed{grid-area:1/2;min-inline-size:0;color:var(--ink)}
 .mcq-option p{margin:0}
 /* A word breaks only when it is longer than the whole line, such as two drug names joined by a slash. */
 .mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:break-word;word-break:normal;hyphens:none}
 .mcq-option .mcq-short-bracket{overflow-wrap:normal}
 .mcq-option .mcq-mixed[lang=en]{text-align:left}
 .mcq-option .mcq-mixed[lang=he],.mcq-options[dir=rtl] .mcq-option .mcq-mixed{text-align:right}
-/* A paired choice stays a single tappable option. The two column headings
-   share the answer grid and allow for the extra mark on a graded row. */
-#mcqViewport .mcq-tabular{--lead:3.15em;--cross:44px;border:1px solid var(--rule)}
-#mcqViewport .mcq-tabular:has(.mcq-answer-mark){--lead:4.5em}
-#mcqViewport .mcq-tabular:has(.mcq-cross[hidden]){--cross:0px}
-#mcqViewport .mcq-column-heads{padding-inline:var(--lead) calc(var(--cross) + .5em);font-weight:700;background:var(--soft);border-block-end:1px solid var(--rule)}
+/* A paired choice stays a single tappable option. The two column headings share the answer grid. */
+#mcqViewport .mcq-tabular{border:1px solid var(--rule)}
+#mcqViewport .mcq-column-heads{padding-inline:3.15em calc(44px + .5em);font-weight:700;background:var(--soft);border-block-end:1px solid var(--rule)}
 #mcqViewport .mcq-tabular :is(.mcq-column-heads>span,.mcq-option>.mcq-mixed){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;text-align:center}
 #mcqViewport .mcq-tabular :is(.mcq-column-heads,.mcq-option) bdi{padding-block:.3em;text-align:center;white-space:nowrap}
 #mcqViewport .mcq-tabular bdi+bdi{border-right:1px solid var(--rule)}

@@ -5,7 +5,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
   const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');
   let fastScrollHideTimer=0,fastScrollDragging=false;
   function fastScrollTarget(){
-    if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open],#chapterInfo[open]'))return null;
+    if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open]'))return null;
     if(panel.open)return null;
     const chapter=readingChapterId(reader.cid);
     return chapter&&document.body.classList.contains('reader-section-mode')&&currentPrimaryScroller()===readerScroll?readerScroll:null;
@@ -142,7 +142,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
     const t=e.changedTouches?.[0];if(!t)return;
     const dx=t.clientX-s.x,dy=t.clientY-s.y,dt=performance.now()-s.at;
     if(dt>650||Math.abs(dx)<60||Math.abs(dx)<=Math.abs(dy)*1.7||Math.abs(dy)>=52)return;
-    const tabs=[...chapterHeader.querySelectorAll('.chapter-switch :is(a,button)')];
+    const tabs=[...chapterHeader.querySelectorAll('.chapter-switch a')];
     const idx=tabs.findIndex(b=>b.hasAttribute('aria-current'));
     if(idx<0)return;
     const next=tabs[dx<0?idx+1:idx-1];
@@ -212,7 +212,7 @@ if(/^(?:\d+s|laws)$/.test(reader.cid)){
     }))resyncHighlights(false);
   }
 }
-if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))try{await HazzardEvidence.decorate(reader.copy,reader.cid);}catch(error){flash(error.message,6000);}
+if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))try{await HazzardEvidence.decorate(reader.copy,reader.cid);}catch(error){flash(error.message);}
 if(/^\d+s?$/.test(reader.cid)&&reader.unitMap.size>250)await macroYield();
 // Evidence has finished resolving the original printed-page boundaries.
 for(const marker of reader.copy.querySelectorAll('a.pg,.exam-page-badge')){
@@ -266,7 +266,7 @@ for(const figure of reader.copy.querySelectorAll('figure:has(img)')){
   if(!HazzardChapterContent.isProseNode(figure))continue;
   const caption=figure.querySelector('figcaption'),img=figure.querySelector('img');
   if(!img)continue;
-  const printed=window.HazzardChapterImages[(img.dataset.src||img.getAttribute('src')||'').split('/').pop()]?.[2]===1;
+  const printed=!!HazzardChapterContent.pictureInfo(img)?.[2];
   let next=figure.nextElementSibling;
   while(next?.matches('[data-reader-metadata],:is(p,span):has(>a.pg:only-child)'))next=next.nextElementSibling;
   const text=next?.matches('p')?next:next?.querySelector(':scope > p:first-child');

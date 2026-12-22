@@ -274,7 +274,7 @@ window.HazzardPracticeDirectory = (() => {
         const name=context.topics?.[tag];
         if(name==null)continue;
         const key='h'+tag;
-        if(!map.has(key))map.set(key,Object.assign(new Set(),{title:'Harrison · '+HazzardMCQ.topicName(name).replace(/^Harrison:\s*/,'')}));
+        if(!map.has(key))map.set(key,Object.assign(new Set(),{title:'Harrison · '+HazzardMCQ.topicName(name).replace(/^Harrison · /,'')}));
         map.get(key).add(q.id);
       }
     }
@@ -284,7 +284,7 @@ window.HazzardPracticeDirectory = (() => {
     const harrison=[...members||[]].filter(([key])=>/^h\d+$/.test(key)).map(([key,ids])=>['ch:'+key,ids.title])
       .sort((a,b)=>a[1].localeCompare(b[1]));
     return [
-      ...toc.map(c=>['ch:'+c.chapter,'Chapter '+c.chapter+' · '+c.title]),
+      ...toc.map(c=>['ch:'+c.chapter,HazzardChapterLabel(c.chapter,c.title)]),
       ['ch:law','Israeli law'],['ch:articles','Required articles'],...harrison
     ];
   }
@@ -359,7 +359,7 @@ window.HazzardPracticeDirectory = (() => {
       const only=topics.find(([id])=>count===1&&id===state.topics[0]);
       const chapters=state.topics.every(id=>/^ch:\d+$/.test(id));
       selection.textContent=allSelected?'All topics':state.topics.includes(NO_TOPICS)?'No topics':
-        only&&chapters?'Chapter '+only[0].slice(3):only?only[1]:
+        only&&chapters?'Ch. '+only[0].slice(3):only?only[1]:
         count+(chapters?' chapters':count===1?' topic':' topics');
       for(const {checkbox,id} of choices)checkbox.checked=allSelected||state.topics.includes(id);
     }
@@ -577,7 +577,7 @@ window.HazzardPracticeDirectory = (() => {
         return;
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
-      const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-US');
+      const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-GB');
       const open=HazzardMCQ.pick('setRows',{rows:shown,answers,...policy});
       start.href=setURL(!open.length);
       start.textContent=open.length?'Start questions':'All answered · Redo these';

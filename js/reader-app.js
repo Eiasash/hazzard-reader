@@ -18,7 +18,7 @@ const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups. A question
 // screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
 // so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
-const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','hazzardDueQueue','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
+const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
@@ -199,7 +199,7 @@ const chapterHeader=document.createElement('header');chapterHeader.id='chapterHe
 function trailButton(label){
   const button=document.createElement('button');
   button.type='button';button.id='nav'+label;button.className='quiet nav-trail-btn';
-  button.innerHTML=HazzardIcon(label.toLowerCase());
+  button.innerHTML=HazzardIcon(label.toLowerCase()); // back, forward
   button.setAttribute('aria-label',label);button.title=label;
   button.disabled=button.hidden=true;
   return button;
@@ -256,13 +256,12 @@ const libraryHeader=document.createElement('div');libraryHeader.className='libra
 let libraryTitle=document.createElement('strong');libraryHeader.append(libraryTitle);
 const flashHeader=document.createElement('div');flashHeader.className='flash-header';
 flashHeader.innerHTML='<strong>Flashcards</strong>';
-chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><span id="chapterHeaderTitle" tabindex="-1"></span><small id="chapterSyllabus"></small></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">⌕</button>';
+chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><span id="chapterHeaderTitle" tabindex="-1"></span><small id="chapterSyllabus"></small></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">'+HazzardIcon('search')+'</button>';
 const skipLink=document.createElement('a');skipLink.id='skipToContent';skipLink.className='skip-link';skipLink.href='#copy';skipLink.textContent='Skip to reading text';
 skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||copy;if(target){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}};
 chapterHeader.prepend(skipLink,navBack,libraryHeader,flashHeader);
 const readerConnection=document.createElement('div');readerConnection.id='readerConnection';readerConnection.hidden=true;readerConnection.setAttribute('role','status');
  chapterHeader.append(fab,navForward,readerConnection);document.body.prepend(chapterHeader);
-const infoButton=document.createElement('button');infoButton.id='chapterInfoButton';infoButton.type='button';infoButton.textContent='Printed table notes';infoButton.hidden=true;$('[data-pane="contents"]').append(infoButton);
 function syncLibraryHeader(){
   const page=currentView==='desk'?'home':currentView==='library'?'chapters':currentView==='reader'&&copy.dataset.chapterId==='drugs'&&!statisticsTitle?'drugs':'';
   const titleTag=page==='chapters'||page==='drugs'?'h1':'strong';
@@ -305,10 +304,10 @@ function offerMarkUndo(action,message,insideEditor=false){
   syncMarkingUI();if(insideEditor&&!markBar.hidden)readingTools.positionMarkBar();
   HazzardTransient.arm('#markUndoToast',clearMarkUndo);
 }
-undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(error.message,4000);}};
+undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(error.message);}};
 document.addEventListener('pointerdown',event=>{if(undoAction&&!undoToast.contains(event.target)&&!event.target.closest('#highlightEditor'))clearMarkUndo();},true);
 document.addEventListener('keydown',e=>{
-  if(undoAction&&(e.ctrlKey||e.metaKey)&&!e.shiftKey&&e.key.toLowerCase()==='z'&&!e.target.closest('input,textarea,[contenteditable]:not([contenteditable="false"])')){
+  if(undoAction&&(e.ctrlKey||e.metaKey)&&!e.shiftKey&&HazzardControls.letterKey(e)==='z'&&!e.target.closest('input,textarea,[contenteditable]:not([contenteditable="false"])')){
     e.preventDefault();undoToast.querySelector('button').click();
   }
 });
@@ -318,13 +317,6 @@ bottomSlot.append(appTabs);document.body.append(bottomSlot,markBar,undoToast);
 const savedTick=document.createElement('div');savedTick.id='savedTick';savedTick.setAttribute('role','status');savedTick.hidden=true;document.body.append(savedTick);
 function showSaved(message='✓ Saved'){if(panel?.open&&panel.dataset.currentPane==='notebook'&&/Removed/.test(message))return;savedTick.textContent=message;savedTick.hidden=false;HazzardTransient.arm('#savedTick',()=>savedTick.hidden=true)}
 let contentsTargets=[];
-// Display-only: book page markers become a small inline tag, and a paragraph the
-// page break cut mid-sentence is joined back into one paragraph.
-function openChapter(chapter,opts={}){
-  const url=new URL(location.href);url.search='';url.hash=opts.hash||'';url.searchParams.set('chapter',chapter);
-  for(const key of ['view','source','n','resume','via','focus'])if(opts[key])url.searchParams.set(key,opts[key]);
-  return router.go(url);
-}
 const readerScroll=$('#readerScroll');
 const readerActions=document.createElement('div');
 readerActions.id='readerActions';readerScroll.after(readerActions);
@@ -338,7 +330,7 @@ const sizes=['small','medium','large'];
 const markColours=HazzardStorage.colours;
 
 let colour='yellow',erasing=false,size='small',anchor=null;
-let closingHistory=false,queuedOpen=null,queuedChapter=null,outsideStarted=false,currentView='reader',afterReturn=null;
+let closingHistory=false,queuedOpen=null,outsideStarted=false,currentView='reader',afterReturn=null;
 let unitMap=new Map();
 // Load reading metadata only for a reading page, once per document.
 let readingPage=false;
@@ -350,7 +342,6 @@ function readingJSON(path,options){
   }
   return metadataRequests.get(path);
 }
-const emptyProvenance={bookObjects:{placements:[],objects:{}},claims:{},evidence:{},reviewStatus:{auditResults:{},pendingSources:{}}};
 async function chapterMarkUnits(id){
   if(!id||['bank','mock','home','drugs'].includes(id))return null;
   const chapter=manifestChapters.find(c=>String(c.number)===id);
@@ -362,7 +353,7 @@ async function chapterMarkUnits(id){
   try{return (await readingJSON('data/mark-unit-registry.json'))[id];}
   catch{throw Error('Chapter highlight anchors could not load. Reconnect and reload. Your saved marks are kept.');}
 }
-let retainedMarkIds=null,provenanceRegistry=emptyProvenance;
+let retainedMarkIds=null;
 let highlightStorageKey='stage-a-highlights-v1:home';
 let highlightHistory=[],highlightLoadFailed=false,highlightSaveFailed=false,displaySaveFailed=false;
 const noteFailures=new Map(); // Note drafts that cannot be applied for a reason other than a full phone.
@@ -371,10 +362,10 @@ let readingTools;
 function loadReadingTools(){
   return readingTools || HazzardLoadScript("js/reader-reading.js").then(()=>readingTools ||= HazzardCreateReadingTools({
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
-    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson,
+    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, readerScroll,
-    readerActions, readingResume, markColours, readingJSON, emptyProvenance, chapterMarkUnits,
+    readerActions, readingResume, markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
     holdReadingAnchor, saveDisplay, readingText, disableTextDrag, syncMarkingUI, readingReturnAnchor,
     markReadingLanding, restoreReadingReturn, readHighlights, updateStorageNotice,
@@ -382,9 +373,9 @@ function loadReadingTools(){
     scrollReadingTo, revealReading, readJSON, flash, flushPendingNote, studyPlaceMove,
     landingKey, landingEdition, coordinateOnly, savedChapterPlace, savedPlaceMode, cancelPlaceSave,
     scrollPositions, setHeaderHidden, readerScrollSize, resumeReadingPlace, scrollFromReadingGutter, articleCache,
-    articleInfo, bookBuildInfo, maxCachedArticles, evictCachedArticle,
+    maxCachedArticles, evictCachedArticle,
     disposeQuestions, loadReadingModules, HazzardRevisionFocus,
-    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, openChapter, currentPrimaryScroller, expectUserScroll, desktopPersistentBars,
+    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, currentPrimaryScroller, expectUserScroll, desktopPersistentBars,
     get launchParams(){return launchParams;},
     get requestedChapter(){return requestedChapter;}, set requestedChapter(value){requestedChapter=value;},
     get currentMode(){return currentMode;},
@@ -402,7 +393,6 @@ function loadReadingTools(){
     get unitMap(){return unitMap;}, set unitMap(value){unitMap=value;},
     get readingPage(){return readingPage;}, set readingPage(value){readingPage=value;},
     get retainedMarkIds(){return retainedMarkIds;}, set retainedMarkIds(value){retainedMarkIds=value;},
-    get provenanceRegistry(){return provenanceRegistry;}, set provenanceRegistry(value){provenanceRegistry=value;},
     get highlightStorageKey(){return highlightStorageKey;}, set highlightStorageKey(value){highlightStorageKey=value;},
     get highlightHistory(){return highlightHistory;}, set highlightHistory(value){highlightHistory=value;},
     get highlightLoadFailed(){return highlightLoadFailed;}, set highlightLoadFailed(value){highlightLoadFailed=value;},
@@ -435,11 +425,10 @@ function loadReadingTools(){
 let passages;
 function loadPassages(){
   return passages||Promise.all([loadReadingTools(),HazzardLoadScript('js/reader-passages.js')]).then(()=>passages ||= HazzardCreatePassages({
-    REVISION_TEXT,disableTextDrag,paintFlashcardMarks:readingTools.paintFlashcardMarks,macroYield,chapterInfo:readingTools.chapterInfo,showChapterInfo:readingTools.showChapterInfo,revealReading,
+    REVISION_TEXT,disableTextDrag,paintFlashcardMarks:readingTools.paintFlashcardMarks,macroYield,
     get cid(){return cid;},
     get copy(){return copy;},
-    get rangeMarks(){return readingTools.rangeMarks;},
-    get provenanceRegistry(){return provenanceRegistry;}
+    get rangeMarks(){return readingTools.rangeMarks;}
   }));
 }
 let viewportFrame=0;
@@ -474,12 +463,6 @@ function hidePanel(){
     requestAnimationFrame(()=>{if(target?.isConnected&&!target.closest('[hidden],[inert]'))target.focus({preventScroll:true});});
   }
 }
-$('#revisionBack').onclick=()=>{
-  const previous=router.trail().previousURL;
-  const params=previous?new URL(previous,location.href).searchParams:null;
-  if(params?.get('chapter')===cid && !params.has('panel') && params.get('view')!=='questions' && router.canBack())router.back();
-  else router.go('?chapter='+encodeURIComponent(cid)+'&resume=1',{replace:true});
-};
 function closePanel(){
   if(closingHistory)return;
   if(router.canBack?.()){router.back();return;}
@@ -504,10 +487,6 @@ settingsBackup.innerHTML='<h2 id="backupHeading">'+HazzardIcon('box')+'<span>Bac
 backupPart.hidden=false;settingsBackup.append(backupPart);settingsPage.append(settingsBackup);
 settingsParts.set('backup',settingsBackup);
  // Exam links stay on and printed-book highlighting stays off.
-const examLinkLabel=document.createElement('label'),examLinksToggle=document.createElement('input');
-examLinkLabel.className='exam-link-preference';examLinksToggle.type='checkbox';
-function showExamLinks(){document.body.classList.toggle('reading-exam-links',examLinksToggle.checked);window.HazzardEvidence?.syncCaseLabels(document);}
-examLinksToggle.checked=true;
 document.documentElement.classList.add('hide-printed-marks');
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
@@ -518,7 +497,7 @@ advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
 settingsParts.set('diagnostics',$('#readerDebug'));
 settingsPage.append(settingsPage.querySelector('.settings-exam-date'),offlineGroup,advanced,settingsBackup);
 const appearanceGroup=document.createElement('section');appearanceGroup.className='settings-appearance';
-for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.settings-controls .settings-label:first-child','text'],['.settings-exam-date label','calendar']]){
+for(const [selector,icon] of [['#themeLabel','sun'],['#fontLabel','page'],['.settings-controls .settings-label:first-child','text'],['#examDatePick','calendar']]){
   document.querySelector(selector)?.insertAdjacentHTML('afterbegin',HazzardIcon(icon)+' ');
 }
  const displayHeading=document.createElement('h2');displayHeading.textContent='Text and theme';appearanceGroup.append(displayHeading,settingsPage.querySelector('.settings-controls'));settingsPage.prepend(appearanceGroup);
@@ -577,15 +556,7 @@ function displayPane(name,snap=null){
     else if(enteringNotebook)$('#notebookSearch').value='';
     if(enteringNotebook)for(const box of $$('#notebookChapterList details[data-notebook-chapter]'))box.open=false;
     paneReady=notebook.show(snap);
-   }if(name==='practice'){refreshMissedCount();refreshReview();}
-  if(name==='revision'){
-    const base=baseChapterId(cid),chapter=orderedChapters.find(c=>String(c.number)===base);
-    $('#revisionChapter').textContent=chapter?(isSpecialChapter(base)?'':'Chapter '+base+' · ')+chapter.title:'Chapter '+base;
-    const chapterId=cid;
-    paneReady=HazzardLoadScript('js/cram.js').then(()=>{
-      if(panel.open&&panel.dataset.currentPane==='revision'&&cid===chapterId)return HazzardCram.showRevision($('#revisionCards'),chapterId);
-    });
-  }
+   }if(name==='practice')refreshReview();
   if(name==='cram')paneReady=scripts(['cram','law-cards','stats','changed-questions']).then(()=>{
     if(panel.open&&panel.dataset.currentPane==='cram')return HazzardCram.render(pane,snap?.cram||savedCramPlace());
   });
@@ -621,6 +592,14 @@ panel.addEventListener('keydown',event=>{
   if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}
   else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
 });
+// The browser tab and the phone's app list show the screen's own name.
+function setPageTitle(name){document.title=name+' — Hazzard Reader';}
+// A question screen's name until its own view gives the exact one.
+function questionScreenName(){
+  const route=new URL(location.href).searchParams;
+  if(cid==='mock')return route.get('simulation')==='1'?'Full past papers':'Create a test';
+  return route.get('today')==='1'?'Today':route.has('concepts')||route.has('concept')?'Weak spots':'Questions';
+}
 let statisticsTitle=null;
 function closeStatistics(){
   if(statisticsTitle){
@@ -635,7 +614,7 @@ function closeStatistics(){
 async function renderStatistics(pane=null,snap=null){
   await HazzardLoadScript('js/stats.js');
    const screen='Questions & progress';
-   document.title=screen+' — Hazzard Reader';
+   setPageTitle(screen);readingTools?.dismissMarkBar();
   const title=$('#chapterHeaderTitle');
   statisticsTitle||={text:title.textContent,title:title.title,label:title.getAttribute('aria-label')||'',disabled:title.disabled,panel:title.dataset.panel,controls:[...document.querySelectorAll('#findToggle')].map(n=>[n,n.hidden])};
    title.textContent=title.title=screen;title.setAttribute('aria-label',screen);title.disabled=true;title.removeAttribute('data-panel');title.removeAttribute('aria-expanded');
@@ -646,10 +625,7 @@ async function renderStatistics(pane=null,snap=null){
   for(const id of ['reader','desk','library'])$('#'+id).hidden=true;
   $('#readerViewport').hidden=false;
   findBar.hidden=true;document.body.classList.remove('finding');
-  const ready=HazzardStats.open($('#readerViewport'),snap?.stats||null);if(pane){displayPane(pane,snap);document.title=(pane==='flashcards'?'Flashcards':sectionTitle.textContent)+' — Hazzard Reader';}syncTabs();viewport();return ready;
-}
-function openStatistics(){
-  return router.go('?stats=1');
+  const ready=HazzardStats.open($('#readerViewport'),snap?.stats||null);if(pane){displayPane(pane,snap);setPageTitle(pane==='flashcards'?'Flashcards':sectionTitle.textContent);}syncTabs();viewport();return ready;
 }
 // The spot on screen when the reader is covered; Notebook's reading place and bookmark use it.
 let liveNotebookPlace=null;
@@ -676,9 +652,9 @@ function renderScreen(state,snap=null){
     if(CSS.highlights){CSS.highlights.set('page-find',new Highlight(...findMatches.map(m=>m.range)));if(findMatches[findIndex])CSS.highlights.set('page-find-current',new Highlight(findMatches[findIndex].range))}
   }
   let paneReady=state?.hazzardPane?displayPane(state.hazzardPane,snap):null;
-  const chViewTitle=currentMode==='questions'&&!['bank','mock'].includes(cid)?chapterTitle.replace(/ \(Study\)$/,'')+' (Questions)':chapterTitle;
-   const viewTitle=state?.hazzardPane==='flashcards'?flashHeader.textContent:state?.hazzardPane?sectionTitle.textContent:id==='desk'?'Home':id==='library'?'Chapters':cid==='bank'?(launchParams.get('review')==='1'?(launchParams.get('today')==='1'?'Start today':'Review'):(launchParams.get('concepts')==='1'||launchParams.has('concept'))?'Weak concepts':'Question bank'):cid==='mock'?(launchParams.get('simulation')==='1'?'Exam simulation':'Mock builder'):chViewTitle;
-  document.title=viewTitle+' — Hazzard Reader';
+  const chViewTitle=currentMode==='questions'&&!['bank','mock'].includes(cid)?chapterTitle+' · Questions':chapterTitle;
+   const viewTitle=state?.hazzardPane==='flashcards'?flashHeader.textContent:state?.hazzardPane?sectionTitle.textContent:id==='desk'?'Home':id==='library'?'Chapters':['bank','mock'].includes(cid)?questionScreenName():chViewTitle;
+  setPageTitle(viewTitle);
   if(!state?.hazzardPane&&id==='desk')refreshResume();
   if(!state?.hazzardPane&&id==='library'){
     const sortPromise=chapterSearch.sortChapterRows();
@@ -733,7 +709,7 @@ function openPanel(name,trigger){
   if(name==='contents'&&currentView!=='reader'){returnReading(()=>openPanel(name,trigger));return}
   if(panel.open&&panel.dataset.currentPane===name){if(panel.dataset.primary==='true')return;closePanel();return}
   anchor=trigger||document.activeElement;
-  const child=panel.open&&((['qbank','mock','missed','session','flashcards'].includes(name)&&panel.dataset.currentPane==='practice')||(name==='whatsNew'&&panel.dataset.currentPane==='tools')||(name==='backup'&&panel.dataset.currentPane==='notebook'));
+  const child=panel.open&&name==='backup'&&panel.dataset.currentPane==='notebook';
   navigateUI(currentView,name,false,panel.open&&!child&&!['practice','tools','notebook','flashcards'].includes(name));
 }
 function returnReading(action){
@@ -757,13 +733,6 @@ document.addEventListener('contextmenu',event=>{if(event.target.closest?.('#copy
 document.addEventListener('pointerdown',e=>{outsideStarted=panel.open&&!panel.contains(e.target)},true);
 document.addEventListener('click',e=>{if(panel.open&&panel.dataset.primary!=='true'&&!panel.contains(e.target)&&!e.target.closest('#appTabs,#chapterHeader,#findBar,#markBar,#readerUpdateButton')&&(outsideStarted||e.detail===0)){outsideStarted=false;e.preventDefault();e.stopImmediatePropagation();closePanel()}},true);
 let lastReaderY=0;
-function view(id,opts={}){
-  if(!['reader','desk','library'].includes(id))return;
-  if(opts.fromHistory){renderScreen(history.state);return}
-  if(id==='reader'){returnReading();return}
-  if(id===currentView&&!panel.open)return;
-  document.getElementById('chapterInfo')?.close();navigateUI(id,null,false,!!opts.replace);
-}
 function colourLabel(value){return value==='green'?'Red underline':value[0].toUpperCase()+value.slice(1)}
 // Record a character in the first visible text line, including its screen offset.
 let lastReadingAnchor=null,anchorFrame=0,anchorWidth=innerWidth,resizeGuardUntil=0,readerHasScrolled=false;
@@ -825,7 +794,7 @@ function rememberAnchor(){
   }
 }
 addEventListener('resize',()=>{
-  if(anchorWidth!==innerWidth){anchorWidth=innerWidth;resizeGuardUntil=performance.now()+260;viewport();syncHeaderHeight();if(!document.querySelector('dialog:modal'))holdReadingAnchor(lastReadingAnchor||(readerScroll.scrollTop>=1?visibleReadingAnchor():null));}
+  if(anchorWidth!==innerWidth){anchorWidth=innerWidth;resizeGuardUntil=performance.now()+260;viewport();syncHeaderHeight();holdReadingAnchor(lastReadingAnchor||(readerScroll.scrollTop>=1?visibleReadingAnchor():null));}
 });
 function preserveLayout(change){
   const anchor=visibleReadingAnchor()||lastReadingAnchor;
@@ -845,11 +814,17 @@ function updateDisplay(){
 }
 let fontChoice='noto',guideOpened=false;
  function saveDisplay(){try{const raw=localStorage.getItem('stage-a-display-v4');if(raw!==null){try{HazzardStorage.validate('stage-a-display-v4',JSON.parse(raw))}catch{HazzardStorage.preserveUnreadable('stage-a-display-v4',raw)}}let old=null;try{old=JSON.parse(raw||'null');}catch{old=null;}const keep=k=>old&&typeof old==='object'&&Object.hasOwn(old,k)?{[k]:old[k]}:{};HazzardStorage.setItem('stage-a-display-v4',JSON.stringify({size,colour,theme:HazzardTheme.choice,...(fontChoice==='inter'||old?.font?{font:fontChoice}:{}),...keep('showPrintedMarks'),...keep('showExamLinks'),...(guideOpened?{guideOpened:true}:keep('guideOpened')),...keep('highlightHintSeen')}));displaySaveFailed=false}catch{displaySaveFailed=true}updateStorageNotice()}
- function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');examLinksToggle.checked=true;showExamLinks();if(p){if(sizes.includes(p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}fontChoice=p?.font==='inter'?'inter':'noto';HazzardTheme.select(p?.theme)}catch{}}
+ function readDisplay(){try{const p=JSON.parse(localStorage.getItem('stage-a-display-v4')||'null');if(p){if(sizes.includes(p.size))size=p.size;if(markColours.includes(p.colour))colour=p.colour;}fontChoice=p?.font==='inter'?'inter':'noto';HazzardTheme.select(p?.theme)}catch{}}
 readDisplay();
 addEventListener('storage',event=>{if(event.key===null||event.key==='stage-a-display-v4'){readDisplay();applyDisplay();}});
 document.addEventListener('focusin',viewport);document.addEventListener('focusout',()=>setTimeout(viewport,0));
 applyDisplay();window.visualViewport?.addEventListener('resize',viewport);window.visualViewport?.addEventListener('scroll',viewport);window.addEventListener('resize',viewport);
+// The address behind a button that goes somewhere: Ctrl+click and the middle button open it in a new tab.
+function buttonHref(btn){
+  if(btn.dataset.tab)return tabRoots[btn.dataset.tab]||'';
+  if(btn.dataset.jump&&readingPage&&cid&&btn.dataset.jump!=='copy')return '?chapter='+encodeURIComponent(cid)+'#'+encodeURIComponent(btn.dataset.jump);
+  return '';
+}
 document.addEventListener('click',e=>{
   const findShortcut=e.target.closest('a[data-focus-search]');
   if(findShortcut&&!e.defaultPrevented&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){
@@ -859,28 +834,12 @@ document.addEventListener('click',e=>{
   const simulationLink=e.target.closest('a[href*="simulation=1"]:not([href*="&result="])');
   if(plainClick&&simulationLink&&cid==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'&&new URL(simulationLink.href).search===location.search){e.preventDefault();returnReading(()=>mcq?.show());return;}
   const b=e.target.closest('button');if(!b)return;
-  const buttonHref=btn=>{
-    if(btn.dataset.tab)return tabRoots[btn.dataset.tab]||'';
-    if(btn.dataset.mock)return '?chapter=mock&n='+encodeURIComponent(btn.dataset.mock);
-    if(btn.dataset.chapter)return '?chapter='+encodeURIComponent(btn.dataset.chapter)+(btn.dataset.hash?'#'+encodeURIComponent(btn.dataset.hash):'');
-    if(btn.hasAttribute('data-chapter-questions')&&cid){const base=baseChapterId(cid),st=base==='law'?'laws':base==='articles'?'articles':base+'s';return '?chapter='+encodeURIComponent(st)+'&view=questions';}
-    if(btn.dataset.panel==='missed')return '?chapter=bank#missed';
-    if(btn.id==='openStatistics')return '?stats=1';
-    if(btn.dataset.jump&&readingPage&&cid&&btn.dataset.jump!=='copy')return '?chapter='+encodeURIComponent(cid)+'#'+encodeURIComponent(btn.dataset.jump);
-    return '';
-  };
   if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey){
     const dest=buttonHref(b);
     if(dest){e.preventDefault();e.stopImmediatePropagation();window.open(new URL(dest,location.href).href,'_blank','noopener');return;}
   }
   if(b.dataset.tab){handleTab(b);return}
-  if(b.dataset.mock)openChapter('mock',{n:b.dataset.mock});
-  else if(b.dataset.chapter){
-    openChapter(b.dataset.chapter,{hash:b.dataset.hash});
-  }
-  else if(b.dataset.panel==='missed')openChapter('bank',{hash:'missed'});
-  else if(b.dataset.panel)openPanel(b.dataset.panel,b);
-  else if(b.dataset.view)view(b.dataset.view);
+  if(b.dataset.panel)openPanel(b.dataset.panel,b);
   else if(b.dataset.jump){
     const jumpId=b.dataset.jump;
     if(readingPage&&cid&&jumpId!=='copy'){
@@ -902,14 +861,19 @@ $('#closePanel').onclick=()=>{
   if(panel.open&&panel.dataset.primary!=='true')focusAfterPanelClose=(panel.dataset.currentPane==='contents'?$('#chapterHeaderTitle'):anchor)||$('#chapterHeaderTitle');
   closePanel();
 };
+// Chrome would start its own middle-button scrolling here and never report the click.
+document.addEventListener('mousedown',e=>{
+  const b=e.button===1&&e.target.closest?.('button');
+  if(b&&buttonHref(b))e.preventDefault();
+});
 document.addEventListener('auxclick',e=>{
   if(e.button!==1||e.defaultPrevented)return;
   const b=e.target.closest('button');if(!b)return;
-  const dest=b.dataset.tab?tabRoots[b.dataset.tab]:b.dataset.mock?'?chapter=mock&n='+encodeURIComponent(b.dataset.mock):b.dataset.chapter?'?chapter='+encodeURIComponent(b.dataset.chapter)+(b.dataset.hash?'#'+encodeURIComponent(b.dataset.hash):''):b.hasAttribute('data-chapter-questions')&&cid?'?chapter='+encodeURIComponent(baseChapterId(cid)==='law'?'laws':baseChapterId(cid)==='articles'?'articles':baseChapterId(cid)+'s')+'&view=questions':b.dataset.panel==='missed'?'?chapter=bank#missed':b.id==='openStatistics'?'?stats=1':b.dataset.jump&&readingPage&&cid&&b.dataset.jump!=='copy'?'?chapter='+encodeURIComponent(cid)+'#'+encodeURIComponent(b.dataset.jump):'';
+  const dest=buttonHref(b);
   if(dest){e.preventDefault();window.open(new URL(dest,location.href).href,'_blank','noopener');}
 });
 document.addEventListener('keydown',e=>{
-  if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey&&e.key.toLowerCase()==='f'){
+  if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&!e.altKey&&HazzardControls.letterKey(e)==='f'){
     if(!document.querySelector('dialog[open]:not(#panel)')&&!panel.open&&!document.querySelector('#mcqViewport[data-timed-exam]')){
       if(currentView==='library'){e.preventDefault();openFind();return;}
       if(currentView==='reader'&&cid==='drugs'){
@@ -930,7 +894,7 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
     if(document.querySelector('dialog[open]:not(#panel),#abbrTip:not([hidden])'))return;
     if(panel.open){
-      const pUrl=new URL(location.href),subPane=['whatsNew','diagnostics','backup','cram','mock','missed','revision'].includes(pUrl.searchParams.get('panel')||'')||pUrl.searchParams.get('debug')==='1';
+      const pUrl=new URL(location.href),subPane=['whatsNew','diagnostics','backup','cram'].includes(pUrl.searchParams.get('panel')||'')||pUrl.searchParams.get('debug')==='1';
       if(panel.dataset.primary!=='true'||subPane){
         e.preventDefault();
         if(panel.dataset.primary!=='true')focusAfterPanelClose=(panel.dataset.currentPane==='contents'?$('#chapterHeaderTitle'):anchor)||$('#chapterHeaderTitle');
@@ -968,7 +932,7 @@ document.addEventListener('pointerdown',e=>{
 function disableTextDrag(root){root.draggable=false;for(const link of root.querySelectorAll('a'))if(HazzardChapterContent.isProseNode(link))link.draggable=false;}
 addEventListener('hazzard-answer-highlights-ready',()=>{syncMarkingUI();});
 addEventListener('hazzard-answer-highlight-tap',()=>syncMarkingUI());
-addEventListener('hazzard-answer-highlight-error',e=>flash(e.detail,6000));
+addEventListener('hazzard-answer-highlight-error',e=>flash(e.detail));
 function syncMarkingUI(){
   const underline=!erasing&&colour==='green';document.documentElement.dataset.markStyle=erasing?'erase':underline?'underline':'fill';
   document.documentElement.style.setProperty('--current-mark',erasing||underline?'transparent':'var(--hl-'+colour+')');
@@ -1036,7 +1000,7 @@ async function restoreLibrarySnapshot(libSnap,marksPromise){
 function activeTab(){
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
   if((!pane||pane==='contents')&&currentView==='reader'&&['articles','drugs'].includes(cid)&&new URLSearchParams(location.search).get('via')==='practice')return 'practice';
-  return pane==='revision'?'chapters':pane&&pane!=='contents'?(['practice','syllabus','qbank','mock','missed','session','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':['whatsNew','cram'].includes(pane)?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':chapterScreen()?'chapters':'home';
+  return pane&&pane!=='contents'?(['practice','syllabus','flashcards'].includes(pane)?'practice':['notebook','backup'].includes(pane)?'notebook':['whatsNew','cram'].includes(pane)?'home':pane==='tools'?'tools':'reading'):$('#statsViewport')?'practice':currentView==='library'||cid==='drugs'&&currentView==='reader'?'chapters':currentView==='desk'?'home':['mock','bank'].includes(cid)?'practice':chapterScreen()?'chapters':'home';
 }
 function tabVisitKey(){
   if(!panel.open&&!document.body.classList.contains('flashcards-open')&&currentView==='reader'&&cid==='drugs'&&activeTab()!=='practice')return 'drugs';
@@ -1170,7 +1134,16 @@ function handleTab(button){
   // Every tab returns to the last screen open in it (same chapter, view and scroll; same question set, question
   // and answer state; same Settings panel). The tab already open goes to its top level.
   if(tab==='practice'&&currentTab===tab&&router.finishedSet()){router.returnTo(tabRoots[tab]);return;}
-  if(currentTab===tab){router.go(tabRoots[tab],{force:true});return;}
+  if(currentTab===tab){
+    // Already at the top level: start it afresh, from the top and without the search still open in it.
+    const atRoot=location.search===tabRoots[tab];
+    if(atRoot&&tab==='chapters'){
+      HazzardScreenResume.set('chapters',null);
+      if($('#library').hasAttribute('data-searching'))chapterSearch.listY=0;
+    }
+    router.go(tabRoots[tab],{force:true,state:atRoot?{hazzardSnapshot:null}:{}}).then(()=>{if(atRoot)window.scrollTo(0,0);});
+    return;
+  }
   if(openTabVisit(HazzardScreenResume.tabVisit(tab)))return;
   // A tab not visited yet on this device: Chapters starts from the saved reading place, as Resume does.
   const last=readJSON(PLACE_KEY,{}).last?.chapter;
@@ -1276,7 +1249,7 @@ const searchWord=/[\p{L}\p{N}\p{M}_]/u;
 let chapterSearch;
 function loadChapterSearch(){
   return chapterSearch||HazzardLoadScript('js/chapter-search.js').then(()=>chapterSearch ||= HazzardCreateChapterSearch({
-    $,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,searchLabel,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord,
+    $,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord,
     get preferredChapterSort(){return preferredChapterSort;},set preferredChapterSort(v){preferredChapterSort=v;},
     chapterMeasure:(...args)=>HazzardStats.chapterMeasure(...args),
     get currentView(){return currentView;},
@@ -1371,14 +1344,6 @@ function revealReading(el,options){
   if(!el)return;
   const label=el.closest?.('[data-table-heading-copy]');
   if(label)delete label.dataset.tableHeadingCopy;
-  const technical=el.closest('[data-book-build-source]'),sourceInfo=technical&&bookBuildInfo.get(technical);
-  if(sourceInfo&&(technical.hidden||el.closest('.book-build-wording[hidden]')||el.querySelector('.book-build-wording[hidden]'))){
-    const clone=technical.cloneNode(true);
-    clone.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));
-    clone.querySelectorAll('.book-build-wording').forEach(n=>{n.hidden=false;});
-    sourceInfo.replaceChildren(...clone.childNodes);readingTools?.showChapterInfo();sourceInfo.scrollIntoView(options);return;
-  }
-  if(document.getElementById('chapterInfo')?.contains(el))readingTools?.showChapterInfo();
   HazzardStudyPage.reveal(el);landingUntil=performance.now()+500;setHeaderHidden(false);mcq?.notes?.();
   for(let d=el.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
   el.scrollIntoView(options);
@@ -1386,19 +1351,14 @@ function revealReading(el,options){
 // ---------- storage helpers ----------
 function readJSON(k,d){try{return HazzardStorage.readProtected(k,()=>d)??d}catch{return d}}
 function writeJSON(k,v){try{HazzardStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}
-function searchLabel(entry){const id=String(entry.number);if(id==='law')return 'Israeli law';if(id==='laws')return 'Israeli law';if(id==='articles')return 'Required articles';return 'Chapter '+id.replace(/s$/,'')+' — '+entry.title.replace(/ — Study$/i,'')}
-function chapterLabel(ch){ch=String(ch);if(ch==='mock')return 'Mock paper';if(ch==='articles')return 'Required articles';if(/^laws?$/.test(ch))return 'Israeli law';const base=ch.replace(/s$/,''),entry=orderedChapters.find(c=>String(c.number)===base);
-  if(!entry)return ch==='bank'?'Question bank':ch;
-  return (base==='law'?'Israeli law':'Chapter '+base)+' · '+(ch===base?'Book':'Summary')+' — '+entry.title;
-}
 // ---------- transient notice ----------
 let transientNotice='';
 function clearTransientNotice(){transientNotice='';updateStorageNotice();}
-function flash(msg){if(/quota|setItem|storage.*(full|exceeded)/i.test(String(msg||'')))msg='Not saved: phone storage is full. Free storage, then try again.';transientNotice=msg;HazzardTransient.arm('#readerNotice,#notebookLoadNotice',clearTransientNotice);updateStorageNotice()}
+function flash(msg){if(/quota|setItem|storage.*(full|exceeded)/i.test(String(msg||'')))msg=HazzardHealth.NOTEBOOK_FULL;transientNotice=msg;HazzardTransient.arm('#readerNotice,#notebookLoadNotice',clearTransientNotice);updateStorageNotice()}
 // ---------- free-range highlights (select exact words) ----------
 // Unwritten edits belong to this tab. Keep them across navigation while local storage is full.
 const draftSessionKey=HazzardAnswerHighlights.KEY;
-const pendingNoteNotice='Note pending. Free space, then leave the note to retry, or back up the notebook.';
+const pendingNoteNotice='Note pending: your notebook is full. Remove old highlights, then leave the note to retry, or save a backup file.';
 let noteDrafts=new Map(),pendingNoteTimer=0;
 function discardFailedNotes(){
   if(!noteFailures.size||!confirm(noteFailures.size===1?'Discard the unsaved note? Its text will be lost.':'Discard '+noteFailures.size+' unsaved notes? Their text will be lost.'))return;
@@ -1441,7 +1401,7 @@ function flushPendingNote(){
       noteFailures.delete(key);
     }catch(e){
       highlightSaveFailed=true;
-      if(HazzardHealth.isQuota(e)){noteFailures.delete(key);updateStorageNotice();flash(pendingNoteNotice,6000);}
+      if(HazzardHealth.isQuota(e)){noteFailures.delete(key);updateStorageNotice();flash(pendingNoteNotice);}
       else{
         // Not a full phone: retrying cannot help. Say why, and offer Discard note (backups keep it meanwhile).
         if(!noteFailures.has(key))HazzardHealth.error('note save',e);
@@ -1462,7 +1422,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)flushPendin
 let media;
 function loadMedia(){
   return media||Promise.all([loadReadingTools(),scripts(['reader-text-key','reader-media'])]).then(()=>media ||= HazzardCreateMedia({
-    router,BOOKMARK_KEY,loadReadingImage:readingTools.loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle,
+    router,BOOKMARK_KEY,loadReadingImage:readingTools.loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readingTopEdge,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle,
     get copy(){return copy;},
     get cid(){return cid;},
     get readingPage(){return readingPage;},
@@ -1487,7 +1447,7 @@ function rememberFurthest(place){
   const ratio=Math.min(1,Math.max(old.ratio,place.ratio,readingPeak.ratio)),read=old.read;
   if(ratio===old.ratio&&read===old.read)return true;
   data.chapters={...data.chapters,[place.chapter]:{...old,ratio,read}};
-  const saved=writeJSON(READING_KEY,data);if(!saved)flash('Reading progress could not be saved.',6000);return saved;
+  const saved=writeJSON(READING_KEY,data);if(!saved)flash('Reading progress could not be saved.');return saved;
 }
 function refreshLibraryMarks(){return chapterSearch?.refreshLibraryMarks();}
 
@@ -1620,7 +1580,7 @@ function rememberPlace(force=false){
   all.chapters[cid]={...place,...readingTools.storedSheetFields(previous)};
   if(readingPage)all.last=place;
   const saved=writeJSON(PLACE_KEY,all);
-  if(!saved)flash('Reading position could not be saved. Keep this page open.',6000);
+  if(!saved)flash('Reading position could not be saved. Keep this page open.');
   else placeDirty=false;
   if(saved&&readingPage&&userScrolled){
     // Keep the existing device-only launch row in step with this actual
@@ -1986,7 +1946,7 @@ $('#bookmark').onclick=()=>{
   const place=bookmarkContext();
   if(!place||bookmarkAtPlace(place)){syncBookmark();return;}
   if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){showSaved('✓ Saved');refreshSavedPlaces();}
-  else flash('This bookmark could not be saved. Storage may be full or unavailable.',6000);
+  else flash('This bookmark could not be saved. Storage may be full or unavailable.');
 };
 // Refresh open saved places after another tab or a restored page changes storage.
 function refreshSavedPlaces(){if(panel.open&&panel.dataset.currentPane==='notebook')notebook?.renderNotebook();syncBookmark();refreshResume()}
@@ -2067,7 +2027,7 @@ function refreshResume(){
   const saved=last&&chapterExists(last.chapter)?last:places[0]||(progress?{chapter:progress[0]}:null);
   const base=saved?baseChapterId(saved.chapter):chapterExists(lastChapterContext)?baseChapterId(lastChapterContext):null;
   const homeChapterTitle=(chapter,key,fallback)=>harrisonLesson(chapter)?notebookTitle(chapter):
-    key==='law'?'Israeli law':manifestChapters.find(c=>String(c.number)===key)?.title||fallback||chapterLabel(key);
+    key==='law'?'Israeli law':manifestChapters.find(c=>String(c.number)===key)?.title||fallback||notebookTitle(key);
   const resume=$('#resume'),card=$('.dashboard-resume');card.hidden=!saved;
   if(saved){
     resume.href='?chapter='+encodeURIComponent(saved.chapter)+'&resume=1';
@@ -2075,7 +2035,7 @@ function refreshResume(){
     const mode=base==='articles'||harrisonLesson(saved.chapter)?'Summary':String(saved.chapter)===base?'Book':
       HazzardRevisionFocus.requested(new URL(resume.href),saved.chapter)?'Revision':'Summary';
     const label=card.querySelector('.eyebrow');label.hidden=!/^\d+$/.test(base);
-    label.textContent=label.hidden?'':'Chapter '+base+' · '+mode;
+    label.textContent=label.hidden?'':'Ch. '+base+' · '+mode;
     $('#resumeTitle').textContent=title;$('#resumeTitle').hidden=false;
      resume.querySelector('.resume-actions').innerHTML=HazzardIcon('play')+'<span>Resume</span>';
     resume.ariaDescription=label.hidden?mode:null;
@@ -2105,7 +2065,7 @@ const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
 const REMIND_KEY='hazzard-backup-reminder-v1', WEEK=7*86400000;
 // The last backup, read once for the Backup card: the more recent of the last sent backup
-// and the last saved file, with its kind. Display only: the weekly reminder still counts from the sent date.
+// and the last saved file, with its kind. The weekly reminder counts from it.
 function lastBackup(){
   const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0,receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
   const sent=Number(receipt?.at)||0,at=Math.max(sent,exported);
@@ -2125,13 +2085,11 @@ addEventListener('pageshow',refreshBackupStatus);
 $('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();});
 addEventListener('storage',refreshBackupStatus);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshBackupStatus()});
-function refreshMissedCount(){const n=$('#missedCount');if(n)n.textContent='';}
 // ---------- practice ----------
 
-{try{const st=HazzardMCQ.readPaper();if(st?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+st.paper.ids.length+' questions)'}}catch{}}
-refreshLibraryMarks();refreshMissedCount();
-addEventListener('pageshow',event=>{if(event.persisted){refreshLibraryMarks();refreshMissedCount()}});
-addEventListener('storage',event=>{if(event.key===READING_KEY||event.key===null)refreshReadState(cid);if([READING_KEY,DRILL_KEY,MOCK_KEY,MISSED_KEY].includes(event.key)){refreshLibraryMarks();refreshMissedCount()}});
+refreshLibraryMarks();
+addEventListener('pageshow',event=>{if(event.persisted)refreshLibraryMarks();});
+addEventListener('storage',event=>{if(event.key===READING_KEY||event.key===null)refreshReadState(cid);if([READING_KEY,DRILL_KEY,MOCK_KEY,MISSED_KEY].includes(event.key))refreshLibraryMarks();});
 syncTabs();
 // Notebook backups still round-trip legacy opaque values. No timer runs or creates a store.
 const removals=HazzardStorage.removals;
@@ -2180,7 +2138,7 @@ function notebookStatus(message){
 let backupLoaded;
 function loadBackup(){
   return backupLoaded ||= scripts(['reader-backup','reader-text-key']).then(()=>HazzardCreateBackup({
-    $, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden,
+    $, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden,
     get mcq(){return mcq;},
     get size(){return size;},
     get notebook(){return notebook;},
@@ -2257,7 +2215,7 @@ function setQuestionHeader(name,searchable){
   if(!name)return;
   const title=$('#chapterHeaderTitle');
   title.textContent=title.title=name;title.setAttribute('aria-label',name);
-  document.title=name+' — Hazzard Reader';
+  setPageTitle(name);
 }
 function questionImages(){
   return Promise.all([
@@ -2274,7 +2232,6 @@ function mountQuestionView(chapter,readOnlyChapter,resumeView,restoringScreen){
     onShow:()=>{scrollIntentUntil=0;closeStatistics();readingTools?.dismissMarkBar();setHeaderHidden(false)},
     onNotes:()=>{delete chapterHeader.dataset.questionSearch;scrollIntentUntil=0;syncMarkingUI();closeStatistics();setHeaderHidden(false);},openImage:media.openZoom});
 }
-document.getElementById('openStatistics').onclick=()=>openStatistics();
 // Updates use the existing synchronous saves and wait for their snapshot queue.
 async function prepareReaderUpdate(){
   flushPendingNote();
@@ -2297,7 +2254,7 @@ function refreshRecoveredReader(key){
   if(key===HazzardAnswerHighlights.KEY){dispatchEvent(new Event('hazzard-answer-highlights-change'));refreshSavedPlaces();readerRecovery();return;}
   if(key===HazzardMCQ.SETTINGS_KEY)HazzardMCQ.refreshSettings();
   if([DRILL_KEY,MOCK_KEY,MISSED_KEY,removals.key].includes(key)){
-    refreshMissedCount();refreshLibraryMarks();
+    refreshLibraryMarks();
   }
   if([PLACE_KEY,BOOKMARK_KEY,READING_KEY,removals.key].includes(key)||key.startsWith('stage-a-highlights-v1:')){
     readingTools?.resyncHighlights();refreshSavedPlaces();refreshLibraryMarks();
@@ -2314,11 +2271,11 @@ document.addEventListener('click',async event=>{
   if(button.hasAttribute('data-storage-snapshot')){
     setButtonUnavailable(button,'Restoring the local snapshot…');
     try{await HazzardStorage.restoreSnapshot(button.dataset.storageSnapshot);refreshRecoveredReader(button.dataset.storageSnapshot);mcq?.sync();}
-    catch(error){flash(error.message||'Could not restore local snapshot. Existing history kept.',6000);}
+    catch(error){flash(error.message||'Could not restore local snapshot. Existing history kept.');}
     finally{setButtonUnavailable(button);}
   }
   else if(button.hasAttribute('data-storage-file'))$('#notebookBackupFile').click();
-  else{try{HazzardStorage.startFresh(button.dataset.storageFresh);refreshRecoveredReader(button.dataset.storageFresh);mcq?.sync();}catch{flash('Could not start fresh. Existing history kept.',6000);}}
+  else{try{HazzardStorage.startFresh(button.dataset.storageFresh);refreshRecoveredReader(button.dataset.storageFresh);mcq?.sync();}catch{flash('Could not start fresh. Existing history kept.');}}
 });
 const wideReader=matchMedia('(min-width:1200px)');
 function syncQuestionReturn(){
@@ -2399,7 +2356,7 @@ function loadCompanion(){
   }));
 }
 
-const articleCache=new Map(),articleInfo=new WeakMap(),bookBuildInfo=new WeakMap(),maxCachedArticles=5;
+const articleCache=new Map(),maxCachedArticles=5;
 let mountedId=null,questionRoute='',activeURL='';
 function evictCachedArticle(key){
   const old=articleCache.get(key);if(!old)return;
@@ -2409,7 +2366,7 @@ function evictCachedArticle(key){
 function disposeQuestions(){
   delete chapterHeader.dataset.questionSearch;
   if(mcq){mcq.dispose?.();mcq=null;}$('#mcqViewport')?.remove();
-  $('#readerViewport').classList.remove('has-study-views');readerScroll.hidden=false;readerScroll.style.visibility='';readerScroll.inert=false;questionRoute='';
+  readerScroll.hidden=false;readerScroll.style.visibility='';readerScroll.inert=false;questionRoute='';
 }
 function leaveRoute(){
   flushPendingNote();readingTools?.finishNativeSelection();readingTools?.clearEraseMode();
@@ -2481,10 +2438,10 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
     try{
       const all=HazzardStorage.readProtected(PLACE_KEY,()=>({chapters:{}}));all.chapters||={};
       const chapter=new URL(link.href).searchParams.get('chapter');
-      const p=all.chapters[chapter]||{chapter,title:chapterLabel(chapter),unit:null,snippet:'',ratio:0,at:0};
+      const p=all.chapters[chapter]||{chapter,title:notebookTitle(baseChapterId(chapter)),unit:null,snippet:'',ratio:0,at:0};
       all.chapters[chapter]={...p,summaryMode:mode,summaryModeAt:Math.max(Date.now(),(p.summaryModeAt||0)+1)};
-      if(!writeJSON(PLACE_KEY,all))flash('Summary preference could not be saved.',4000);
-    }catch{flash('Summary preference could not be saved.',4000);}
+      if(!writeJSON(PLACE_KEY,all))flash('Summary preference could not be saved.');
+    }catch{flash('Summary preference could not be saved.');}
   },true);
   return {on,hides,sync,requested};
 })();
@@ -2553,13 +2510,13 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(questions||stats||hub)styles.push('mcq');
   if(books&&!questions||pane==='contents')styles.push('reader-sections');
   if(books&&/^(?:laws?|articles)$/.test(routeChapter)||questions)styles.push('law-cards');
-  if(books&&currentMode==='study'||pane==='revision'||pane==='cram'||pane==='flashcards'&&launchParams.has('daily'))styles.push('memory-aids');
+  if(books&&currentMode==='study'||pane==='cram'||pane==='flashcards'&&launchParams.has('daily'))styles.push('memory-aids');
   if(pane==='flashcards')styles.push('flashcards');
   if(pane==='notebook')styles.push('notebook');
   if(medicines)styles.push('drug-index');
   if(styles.length)modules.push(HazzardLoadScreenStyles(styles));
   if(questions||books||medicines)modules.push(scripts(readerContentNames));
-  if(questions||books||medicines||pane==='notebook')modules.push(loadMedia(),loadPassages());
+  if(questions||books||medicines||pane==='notebook'||pane==='cram')modules.push(loadMedia(),loadPassages());
   if(!opensOnHome&&!stats)modules.push(loadReadingTools());
   if(pane==='whatsNew'||screen[0]==='desk'&&!pane&&!stats)modules.push(HazzardLoadScript('js/reader-whats-new.js'));
   // A question's own link shows the question first and asks for the summary itself.
@@ -2571,9 +2528,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
       HazzardLoadScript('js/mistake-cards.js').then(()=>HazzardMistakeCards.load()).catch(()=>{});
     }
   }
-  if(books&&!questions||pane==='revision'||pane==='cram'){
-    modules.push(loadReadingModules(currentMode==='study'||pane==='revision'||pane==='cram'),loadChapter());
-  }
+  if(books&&!questions||pane==='cram')modules.push(loadReadingModules(currentMode==='study'||pane==='cram'),loadChapter());
   if(questions)modules.push(scripts(readerQuestionNames(launchParams)));
   if(medicines){
     const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
@@ -2597,9 +2552,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if((books||questions)&&wideReader.matches)modules.push(loadCompanion());
   if(modules.length)await Promise.all(modules);
   if(!isCurrent())return;
-  if(questions||books||medicines){
-    readingTools.bindInput();HazzardEvidence.syncCaseLabels(document);
-  }
+  if(questions||books||medicines)readingTools.bindInput();
   // A mounted chapter already sizes its outline, including when a table closes.
   if(books&&wideReader.matches&&currentMode!=='questions'&&mountedId!==routeChapter){
     document.body.classList.toggle('with-section-outline',currentMode==='read'&&!HazzardSections.panelPreference('sectionsHidden'));
@@ -2705,9 +2658,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
      if(table?.matches('img')&&!media?.zoom.open)media?.openZoom(table);
    }else if(launchParams.has('table')){const table=copy.querySelectorAll('table')[Number(launchParams.get('table'))];if(table&&!media?.dialog?.open)media.showTable(table);}
   else if(media?.dialog?.open)media.dialog.close();
-  if(launchParams.get('info')==='1')readingTools?.showChapterInfo();else document.getElementById('chapterInfo')?.close();
   if(afterReturn){const run=afterReturn;afterReturn=null;run();}
-  if(queuedChapter){const next=queuedChapter;queuedChapter=null;openChapter(next.chapter,next.opts);}
   if(queuedOpen){const next=queuedOpen;queuedOpen=null;openPanel(next.name,next.trigger);}
   if(!isCurrent())return;
   activeURL=url.href;syncQuestionReturn();syncTabs();syncMarkingUI();viewport();
@@ -2725,16 +2676,11 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     }
   }
   if(back&&panel.open&&panel.dataset.currentPane==='notebook')notebook?.restoreNotebookRow();
-  const returningToSummary=back&&priorURL&&new URL(priorURL).searchParams.get('panel')==='revision'&&!panelName&&currentMode==='study';
-   if(!returningToSummary&&state?.hazzardTabReturn&&currentView==='reader'&&activeSnap?.width!==readerScroll.clientWidth){
+   if(state?.hazzardTabReturn&&currentView==='reader'&&activeSnap?.width!==readerScroll.clientWidth){
     restoreReadingReturn(activeSnap?.readingAnchor||state?.hazzardReadingAnchor);
   }
   if(!history.state?.hazzardView)HazzardScreenResume.keep({...restored,...history.state,hazzardReaderY:readerHasScrolled&&!$('#reader').hidden?readerScroll.scrollTop:0});
-  if(returningToSummary){
-    const link=copy.querySelector('.chapter-revision-link');
-    const rect=link?.getBoundingClientRect();
-    (rect&&rect.top>=readingTopEdge()&&rect.bottom<=readerScroll.getBoundingClientRect().bottom?link:$('#chapterHeaderTitle')).focus({preventScroll:true});
-  }else if(!back && !url.hash && !launchParams.has('find') && !launchParams.has('q')){
+  if(!back && !url.hash && !launchParams.has('find') && !launchParams.has('q')){
     const heading=panelName?panel.querySelector('[data-pane="'+CSS.escape(panelName)+'"] > .route-heading'):
       screen[0]==='desk'?$('#desk h1'):screen[0]==='library'?$('#library > .route-heading'):
       readingPage&&!stats?((!mcq?.active&&copy.querySelector('h1'))||$('#chapterHeaderTitle')):null;

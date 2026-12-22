@@ -1,5 +1,5 @@
 /* Append only after existing highlight units and drill identities are allocated.
-   Memory aids show in the Study page's Cram panel and in Last-week cram, from data/memory-aids.json. */
+   Memory hooks show in a Study page's own panel and on the Key numbers page, from data/memory-aids.json. */
 window.HazzardMemoryAids = (() => {
   let pending;
   const byChapter = new Map();
@@ -120,7 +120,7 @@ window.HazzardMemoryAids = (() => {
     HazzardReading.sourceSections(content);
     box.append(content);section.replaceChildren(box);section.dir=he?'rtl':'auto';
   }
-  // One renderer for the Study page and Last-week cram.
+  // One renderer for the Study page and the Key numbers page.
   function render(chapter, aids, onStudyPage) {
     const fragment = document.createDocumentFragment();
     for (const aid of aids) {
@@ -237,11 +237,7 @@ window.HazzardMemoryAids = (() => {
     await HazzardLoadScript('js/cram.js');
     const panel = await HazzardCram.studyPanel(copy, chapter);
     if (!panel) return;
-    const aidsBox = panel.querySelector('#memory-aids');
-    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram') {
-      panel.open = true;
-      if (aidsBox) aidsBox.open = true;
-    }
+    if (history.state?.hazzardAidReturn || location.hash === '#chapter-cram') panel.open = true;
   }
   return {load, forChapter, render, decorate};
 })();

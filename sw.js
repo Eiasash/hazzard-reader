@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v961';
+const CACHE_VERSION = 'v962';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -593,7 +593,7 @@ self.addEventListener('fetch', event => {
   const appPath=new URL(self.registration.scope).pathname;
   const bootRelease=lookup.pathname===appPath+'js/reader-app.js'&&lookup.searchParams.get('release');
   if(bootRelease&&bootRelease!==CACHE_VERSION)return;
-  // The picture guide and the private question packs page are pages of their own, served from the offline copy like any listed file.
+  // The picture guide is a page of its own, served from the offline copy like any listed file.
   const guidePage=lookup.pathname===appPath+'guide.html';
   if(req.mode==='navigate'&&!guidePage&&lookup.pathname!==appPath&&lookup.pathname!==appPath+'index.html')return;
   event.respondWith((async () => {

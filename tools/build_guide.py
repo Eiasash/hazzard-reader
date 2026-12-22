@@ -163,7 +163,7 @@ def steps(page, url):
     cross=page.locator('#mcqViewport [data-cross]').nth(2)
     cross.wait_for()
     yield ('Answer a question',
-           'Tap the crossed circle to rule out a choice. Tap it again to undo. Choose your answer and scroll down to see why each choice is right or wrong. Tap Next to continue. On a computer, the keys A to E or 1 to 5 choose an answer and Enter goes on.',
+           'Tap the crossed circle to rule out a choice. Tap it again to undo. Choose your answer and scroll down to see why each choice is right or wrong. Tap Next to continue. On a computer, press the letter shown beside a choice, or its number. Enter goes on.',
            546, [cross])
 
     yield ('Save a question',

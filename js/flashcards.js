@@ -79,18 +79,13 @@ window.HazzardFlashcards = (() => {
   }
   let pane, session, requested, catalog, lookup, onResize, manifestPromise, lastUndo = null;
   let currentRequest = 0, saving = false, pendingGrade = Promise.resolve();
-  let chapterTitles = new Map();
   function chapterName(chapter) {
     if (chapter === 'all') return 'All chapters';
-    if (chapter === 'law' || chapter === 'laws') return 'Israeli law';
-    if (chapter === 'articles') return 'Required articles';
-    const title = chapterTitles.get(String(chapter));
-    return title ? 'Ch ' + chapter + ' · ' + title : 'Chapter ' + chapter;
+    return HazzardChapterLabel(String(chapter).replace(/^laws$/, 'law'));
   }
   function loadYieldOrder() {
     return manifestPromise ||= (window.HazzardManifest||fetch('manifest.json').then(response=>response.json()))
       .then(data => {
-        chapterTitles = new Map(data.chapters.map(entry => [String(entry.number), entry.title]));
         return Array.isArray(data.examShareOrder) && data.examShareOrder.length ? data.examShareOrder.map(String) : Array.isArray(data.examYieldOrder) ? data.examYieldOrder.map(String) : [];
       })
       .catch(() => { manifestPromise = null; return []; });
@@ -256,7 +251,7 @@ window.HazzardFlashcards = (() => {
       pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
       pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
-       element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + '\u00a0of\u00a0' + session.ids.length;
+       element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1).toLocaleString('en-GB') + '\u00a0of\u00a0' + session.ids.length.toLocaleString('en-GB');
       question.textContent = card.front;
       const practiceSplit=new RegExp('(?:^|\\s+)(?:>\\s*)?(?:'+HazzardChapterContent.PRACTICE_LABEL+')\\s*:\\s*','iu');
       const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(practiceSplit);
@@ -440,7 +435,7 @@ window.HazzardFlashcards = (() => {
     const active = session, id = active?.ids[active.position];
     if (!id || saving || !session.revealed) return;
     saving = true;
-    const gradeLabel = pane.querySelector('[data-flash-grade="' + value + '"]')?.textContent?.trim() || (value === 'know' ? 'Know' : 'Again');
+    const gradeLabel = pane.querySelector('[data-flash-grade="' + value + '"]')?.textContent?.trim() || (value === 'know' ? 'Got it' : 'Again');
     const buttons = [...pane.querySelectorAll('[data-flash-grade]')];
     buttons.forEach(button => {button.disabled = true;});
     try {
@@ -472,7 +467,7 @@ window.HazzardFlashcards = (() => {
       saveSession();
       render(true);
     } catch (error) {
-      showError(HazzardHealth.isQuota(error) ? 'The grade could not be saved. Free some storage and try again.' : HazzardHealth.plain(error, 'The grade could not be saved. Try again.'));
+      showError(HazzardHealth.plain(error, 'The grade could not be saved. Try again.'));
     } finally {
       saving = false;
       buttons.forEach(button => {button.disabled = !session?.revealed;});
@@ -532,13 +527,13 @@ window.HazzardFlashcards = (() => {
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div id="flashcardAnswer" hidden>' +
        '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
-       '<button type="button" class="primary" data-flash-grade="know" disabled>Know</button></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p></article>' +
+       '<button type="button" class="primary" data-flash-grade="know" disabled>Got it</button></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p></article>' +
       '<div id="flashcardCompletion" hidden></div>' +
        '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);
     document.addEventListener('keydown',e=>{
       if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable]:not([contenteditable="false"])'))return;
-      if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&e.key.toLowerCase()==='z'&&lastUndo){e.preventDefault();e.stopPropagation();element('flashcardUndoBtn')?.click();return;}
+      if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&HazzardControls.letterKey(e)==='z'&&lastUndo){e.preventDefault();e.stopPropagation();element('flashcardUndoBtn')?.click();return;}
       if(e.metaKey||e.ctrlKey)return;
       if(e.key===' '&&!e.target.closest?.('button,summary,a')){e.preventDefault();toggleAnswer();}
       if(session?.revealed&&['1','2'].includes(e.key)){e.preventDefault();pane.querySelector('[data-flash-grade="'+(e.key==='1'?'again':'know')+'"]').click();}

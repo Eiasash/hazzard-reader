@@ -40,13 +40,14 @@ for name, pattern, replacement in [
             target.write(updated)
 # Reserve image layout from the actual files, including new chapter crops.
 image_sizes = {}
-printed_captions = set(json.loads((ROOT / 'data/printed-captions.json').read_bytes()))
+# Pictures that carry their own printed caption, each with the title to show when the chapter text gives only the number.
+printed_captions = json.loads((ROOT / 'data/printed-captions.json').read_bytes())
 for image_path in sorted((ROOT / 'chapters').iterdir()):
     if image_path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.gif', '.webp'}:
         with Image.open(image_path) as image:
             dimensions = list(image.size)
             if image_path.name in printed_captions:
-                dimensions.append(1)
+                dimensions.append(printed_captions[image_path.name] or 1)
             image_sizes[image_path.name] = dimensions
 mcq_image_sizes = {}
 mcq_images_dir = ROOT / 'data/mcq/images'
@@ -61,7 +62,7 @@ dimensions_paths = {
 }
 for target, (variable, sizes) in dimensions_paths.items():
     (ROOT / target).write_text(
-        'window.' + variable + '=' + json.dumps(sizes, separators=(',', ':')) + ';\n',
+        'window.' + variable + '=' + json.dumps(sizes, ensure_ascii=False, separators=(',', ':')) + ';\n',
         encoding='utf-8', newline='\n')
 print(f'Generated dimensions for {len(image_sizes)} chapter images and {len(mcq_image_sizes)} question images')
 manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
@@ -96,7 +97,7 @@ paths.update(build_chapter_layout(manifest))
 # The full files remain inputs for the trusted rebuild and local tools.
 # Publish the query groups only, including complete stem and option data.
 paths.update(question_files.keys() - {'data/mcq/catalog.json', 'data/mcq/search-options.json'})
-paths.update({'js/question-data.js','data/verification-registry.json'})
+paths.add('js/question-data.js')
 # Only the current chapter's stable highlight IDs are needed at startup.
 registry = json.loads((ROOT / 'data/mark-unit-registry.json').read_text(encoding='utf-8'))
 manifest['markUnitFiles'] = True

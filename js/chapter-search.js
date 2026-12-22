@@ -1,5 +1,5 @@
 window.HazzardCreateChapterSearch=reader=>{
-  const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,searchLabel,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord}=reader;
+  const {$,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord}=reader;
 let chapterSort=reader.preferredChapterSort;
 let chapterRowsBuilt=false;
 function ensureChapterRows(){
@@ -299,7 +299,7 @@ function renderLibraryHits(rows,host,groups){
       fold.dataset.searchGroup=key;
       const summary=notebookElement('summary');
       const list=notebookElement('ul','rows search-hits');
-      summary.append(notebookElement('span','',hits[0].label),notebookElement('small','',String(hits.length)));
+      summary.append(notebookElement('span','',hits[0].label),notebookElement('small','',hits.length.toLocaleString('en-GB')));
       summary.lastElementChild.setAttribute('aria-label',hits.length+' matches');
       fold.append(summary,list);
       fold.open=groups?!!groups[key]:host.childElementCount<3;
@@ -309,7 +309,8 @@ function renderLibraryHits(rows,host,groups){
         for(const row of hits){
           const item=notebookElement('li'),link=notebookElement('a');
           link.href=row.href;
-          const tag=notebookElement('span','search-source',row.source);
+          // A table's own caption names it, so its tag says which view the row opens.
+          const tag=notebookElement('span','search-source',row.tableCaption&&/^Table\s+\d/i.test(row.text)?row.view:row.source);
           if(row.title){link.title=row.title;tag.setAttribute('aria-label',row.source+' · '+row.title);}
           const snippet=notebookElement('span','search-snippet');
           const {at,length}=row.hit,text=row.text;
@@ -327,8 +328,7 @@ function renderLibraryHits(rows,host,groups){
             mark.dir='auto';
             snippet.append(before,mark,after);
           }
-          if(!row.tableCaption||!/^Table\s+\d/i.test(text))link.append(tag);
-          link.append(snippet);item.append(link);batch.append(item);
+          link.append(tag,snippet);item.append(link);batch.append(item);
         }
         list.append(batch);
       };
@@ -384,7 +384,7 @@ function showLibrarySearch(active){
      if(!exact.length)return;
      earlyMatchCount=exact.length;
      renderLibraryHits(exact.sort(compare),host,groups);
-     status.textContent=earlyMatchCount+(earlyMatchCount===1?' match':' matches')+' so far';
+     status.textContent=earlyMatchCount.toLocaleString('en-GB')+(earlyMatchCount===1?' match':' matches')+' so far';
    }
   const add=row=>{
     const key=[row.chapter,row.href,row.source].join('\0');
@@ -398,7 +398,7 @@ function showLibrarySearch(active){
   if(wants('summary')||wants('book')){
     const term=HazzardSearchTerms.compile(query),preferred=aliasFor(query)?.chapter;
     for(const entry of orderedChapters){
-      const text=searchLabel(entry),base=String(entry.number),study=base==='law'?'laws':base==='articles'?base:base+'s';
+      const base=String(entry.number),text=notebookTitle(base),study=base==='law'?'laws':base==='articles'?base:base+'s';
       const exactNumber=chapterOnly&&base===String(Number(chapterNumber));
       let queryHit=exactNumber?libraryMatcher(base,false)(text,true):match(text,true);
       // Fuzzy matches apply to title words only. Never send a misspelling to a passage anchor.
@@ -491,7 +491,7 @@ function showLibrarySearch(active){
         const original=blocks[table.anchor],term=original.slice(0,70);
         const dest={q:term,excerpt:original.slice(0,160),offset:0,partial:true};
         add({...info,text,hit:captionHit&&captionHit.partial===hit.partial?captionHit:{...hit,at:0,length:0},
-          heading:true,number:true,source:'Table',href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest)),tableCaption:true});
+          heading:true,number:true,source:'Table',href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest)),tableCaption:true,view:/s$/.test(id)?'Summary':'Book'});
       }
      }
      source('Book and summary search',key=>readingJSON('data/search/'+key+'.json'),pages=>{
@@ -547,7 +547,7 @@ function showLibrarySearch(active){
    const whole=rows.filter(row=>!row.hit.partial);
    const opened=earlyMatchCount?Object.fromEntries([...host.querySelectorAll('details[data-search-group]')].map(fold=>[fold.dataset.searchGroup,fold.open])):null;
    renderLibraryHits(whole.length?whole:rows,host,opened?{...groups,...opened}:groups);
-  const count=whole.length===1?'1 match':whole.length+' matches';
+  const count=whole.length===1?'1 match':whole.length.toLocaleString('en-GB')+' matches';
   status.textContent=[whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.',...new Set(problems)].join(' ');
 }
 $('#chapterSearch').oninput=()=>{

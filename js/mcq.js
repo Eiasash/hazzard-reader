@@ -55,7 +55,9 @@ window.HazzardMCQ = (() => {
     ["Back Pain/Spinal Stenosis", "Back Pain and Spinal Stenosis"],
     ["Hepatobiliary/Gastrointestinal", "Hepatobiliary and Gastrointestinal Disorders"]
   ]);
-  const topicName = name => topicNames.get(name) || name;
+  // The one name of a topic on every screen: capitals as in the chapter titles, Harrison topics marked one way.
+  const topicName = name => (topicNames.get(name) || name || '').replace(/^Harrison:\s*/, 'Harrison · ')
+    .replace(/(^|[\s(/-])(?!(?:and|of|in|on|to|the|with|for)\b)(\p{Ll})/gu, (_, lead, letter) => lead + letter.toUpperCase());
   const KEY = 'hazzard-mcq-v1';
   let activeTrack='Subspec';
   function sessionURL(ids){
@@ -167,7 +169,8 @@ window.HazzardMCQ = (() => {
     const group=document.createElement('span');group.className='mcq-question-tools action-bar';
     if(mark)group.append(mark);
     if(note)group.append(note);
-    header.append(group);
+    // Beside a topic the tools come first, so that a long name can wrap around them.
+    if(header.matches('.mcq-topic-label'))header.prepend(group);else header.append(group);
     const emptied=page.querySelector('.mcq-confidence');
     if(emptied&&!emptied.childElementCount)emptied.remove();
   }
@@ -218,7 +221,7 @@ window.HazzardMCQ = (() => {
     return saved?.day===day?saved:entry?.day===day?entry:null;
   }
   function resetReviewBatch(session){
-    return {scope:'today',day:session.day,ids:session.reviewIds??session.dueIds,position:0,answers:{}};
+    return {day:session.day,ids:session.reviewIds??session.dueIds,position:0,answers:{}};
   }
   // A review can teach a Harrison chapter while belonging to a numbered Hazzard study set.
   const studyChapter=q=>q?.studyChapter??q?.chapter;
@@ -245,7 +248,7 @@ window.HazzardMCQ = (() => {
   const inSyllabusMix=q=>q.kind!=='practice'||!window.HazzardElectiveChapters?.has(String(studyChapter(q)));
   function dailyReviewBatch(items,session=todaySession(null)){
     const pool=items.filter(inSyllabusMix);
-    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool,false,false);
+    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool);
     if(batch.extra)return {...batch,ids:[],position:0,extra:false};
     // A saved batch can predate a syllabus change. Keep its storage untouched.
     const live=new Set(pool.map(q=>q.id));
@@ -297,8 +300,25 @@ window.HazzardMCQ = (() => {
 
   const LOG_KEY='hazzard-mcq-log-v1',BAD_KEY='hazzard-mcq-bad-v1';
   const emptyLog=()=>({version:1,items:{}}),emptyBad=()=>({version:1,items:{}});
-  // The choice a key stands for: 1 to 5, A to E or the first five Hebrew letters. -1 for any other key.
-  const choiceKey=key=>key.length===1?Math.max(...['12345','abcde','\u05d0\u05d1\u05d2\u05d3\u05d4'].map(row=>row.indexOf(key.toLowerCase()))):-1;
+  // The Hebrew letter printed on each key that carries one of the choice letters.
+  const HEBREW_CAPS={t:'\u05d0',c:'\u05d1',d:'\u05d2',s:'\u05d3',v:'\u05d4'};
+  // The keyboard of every question screen. A choice answers to its number and to the key that carries the letter shown
+  // beside it, in either keyboard language. Enter, N and the right arrow are Next, P and the left arrow are Prev,
+  // U saves and F flags. Returns the control on this screen that the key stands for.
+  function pressedControl(event,host){
+    const at=selector=>event.target.closest?.(selector);
+    if(event.repeat||event.altKey||event.ctrlKey||event.metaKey||document.querySelector('dialog[open]')||
+      at('input,textarea,select,[contenteditable]:not([contenteditable="false"])'))return null;
+    const letter=HazzardControls.letterKey(event),choices=[...host.querySelectorAll('.mcq-options .mcq-option')];
+    const shown=choices.map(choice=>choice.querySelector('.mcq-letter').textContent);
+    const number=/^[1-9]$/.test(event.key)?Number(event.key)-1:shown.findIndex(label=>label===letter.toUpperCase()||label===HEBREW_CAPS[letter]);
+    const arrow=at('.mcq-lab-scroll,.table-scroll')?'':event.key;
+    const next=letter==='n'||arrow==='ArrowRight'||event.key==='Enter'&&!at('a,button:enabled,summary');
+    const action=next?'[data-mcq=next],[data-sim=next]':letter==='p'||arrow==='ArrowLeft'?'[data-mcq=prev],[data-sim=prev]':
+      letter==='u'?'[data-review-later]':letter==='f'?'[data-sim=flag]':'';
+    const control=choices[number]||(action?host.querySelector(action):null);
+    return control&&!control.disabled&&control.getClientRects().length?control:null;
+  }
   const questionId=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id);
   function validLog(v){return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,entries])=>questionId(id)&&Array.isArray(entries)&&entries.every(e=>Array.isArray(e)&&e.length===6&&Number.isInteger(e[0])&&e[0]>=0&&['c','w','u'].includes(e[1])&&[0,1].includes(e[2])&&typeof e[3]==='string'&&e[3].length>0&&e[3].length<200&&['answer','unsure'].includes(e[4])&&typeof e[5]==='boolean'&&(e[4]!=='unsure'||e[1]==='u'&&e[2]===0)));}
   function mergeLog(a,b){
@@ -348,8 +368,8 @@ window.HazzardMCQ = (() => {
     const full=error===undefined||HazzardHealth.isQuota(error);
     if(!full)return restored?'Your answer was not saved. '+HazzardHealth.plain(error,'Something went wrong while saving.')+' Select your answer again.'
       :'The answer could not be fully restored. Check the saved question before retrying.';
-    return restored?'Your answer was not saved. Free storage, then select your answer again.'
-      :'The answer could not be fully restored. Free storage and check the saved question before retrying.';
+    return restored?HazzardHealth.NOTEBOOK_FULL+' After that, select your answer again.'
+      :'The answer could not be fully restored. Check the saved question before retrying. '+HazzardHealth.NOTEBOOK_FULL;
   }
   function persistedAnswer(id,a){try{const actual=currentAnswers(readStore(false).answers)[currentId(id)];return actual?.at===a.at&&actual?.checked===a.checked&&actual?.selected===a.selected;}catch{return false;}}
 
@@ -405,7 +425,7 @@ window.HazzardMCQ = (() => {
   }
   // Several redraws of one tap report the same place; only a changed place is written (each write costs a notebook capture).
   function rememberPractice(screen,detail){try{const raw=JSON.stringify({version:1,screen,...detail,scroll:Math.max(0,detail.scroll)});if(localStorage.getItem(PLACE_KEY)!==raw)HazzardStorage.setItem(PLACE_KEY,raw);}catch{}}
-  function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';if(screen==='saved')return '?stats=1#saved';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:p?.queue==='official'?'&review=1&queue=official':'&review=1',changed:(p?.optionalRedo?'&redo=optional':'&redo=1')+'&run=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',flags:'#flags',missed:'#missed'}[screen]||'');}
+  function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';if(screen==='saved')return '?stats=1#saved';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:'&review=1&today=1',changed:(p?.optionalRedo?'&redo=optional':'&redo=1')+'&run=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',flags:'#flags',missed:'#missed'}[screen]||'');}
   function linkedOptions(q){
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
@@ -463,9 +483,10 @@ window.HazzardMCQ = (() => {
     if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
-  function optionOrder(q,allowPast=true){
+  // The same order wherever the question opens, so a remembered letter stays right. A full past paper keeps the printed order.
+  function optionOrder(q){
     const order=q.o.map((_,i)=>i);
-    if((q.kind==='past'?(!allowPast||!shufflePastOptions):q.sourceType!=='Hazzard practice')||q.sourceOptionOrder||linkedOptions(q))return order;
+    if((q.kind==='past'?!shufflePastOptions:q.sourceType!=='Hazzard practice')||q.sourceOptionOrder||linkedOptions(q))return order;
     let seed=2166136261;
     for(const c of q.id)seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
     for(let i=order.length-1;i>0;i--){
@@ -547,10 +568,7 @@ window.HazzardMCQ = (() => {
     return q.examNumber ? HazzardEvidence.label({sitting:q.t,number:q.examNumber}) : HazzardEvidence.sittingLabel(q.t);
   }
   function chapterLabel(q,titles={},{withSource=false}={}){
-    if(withSource&&q.chapter&&window.HazzardChapterLabel){
-      const label=HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
-      return label.startsWith('Ch. ')?'Hazzard ch. '+label.slice(4):label;
-    }
+    if(withSource&&q.chapter&&window.HazzardChapterLabel)return HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
     const title=(titles[q.chapter]||q.chapterTitle||'').replace(/^Harrison \d+e ch\.?\s*\d+\s*[-–—:]\s*/i,'').trim();
     if(/^ST[- ]Segment Elevation Myocardial Infarction$/i.test(title))return 'STEMI';
     return title||({law:'Israeli law',articles:'Required articles'}[q.chapter])||'';
@@ -863,7 +881,7 @@ window.HazzardMCQ = (() => {
   const NEXT_SIZE=30;
   function nextPool(items){
     const day=HazzardReview.day(),session=todaySession(null,day);
-    const daily=todayQuestions(items,{scope:'today',day,ids:[],position:0,answers:{},extra:true,next:true},session);
+    const daily=todayQuestions(items,{day,ids:[],position:0,answers:{},extra:true,next:true},session);
     const skip=new Set([...(readCursors().next?.ids||[]),...(session?.drawnIds||session?.newIds||[]),...(session?.reviewIds||session?.dueIds||[])].map(currentId));
     return daily.candidates.filter(q=>!skip.has(currentId(q.id)));
   }
@@ -871,7 +889,7 @@ window.HazzardMCQ = (() => {
     const pool=nextPool(items),day=HazzardReview.day();
     const ids=drawTodayNew(pool,Math.min(NEXT_SIZE,pool.length),day,crypto.randomUUID(),HazzardStats.todayDrawTopics(topicData));
     if(ids.length&&!writeCursor('next',{day,ids}))throw Error('The new set could not be saved. Try again.');
-    return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
+    return {day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
   }
   // Use the same eligibility rule for counts, draws, search, menus and reviews.
   // A previously marked item can still be inspected through its own link.
@@ -890,11 +908,13 @@ window.HazzardMCQ = (() => {
     });
   }
   const noMatches='No questions match these filters.';
-  // Standalone yes/no filter for question menus without a directory.
-  function unansweredToggle(state,onChange){
+  // Standalone yes/no filter for question menus without a directory. A paper or test has its own Unanswered slots,
+  // so there the filter over the reader's whole history says so.
+  const NEVER_ANSWERED='Never answered before';
+  function unansweredToggle(state,onChange,label='Not answered'){
     const button=document.createElement('button');
     button.type='button';button.dataset.filterUnanswered='';
-    button.textContent='Not answered';
+    button.textContent=label;
     const paint=()=>button.setAttribute('aria-pressed',String(!!state.unansweredOnly));
     button.onclick=()=>{
       state.unansweredOnly=!state.unansweredOnly;
@@ -914,7 +934,7 @@ window.HazzardMCQ = (() => {
   document.addEventListener('reader-route-ready',refreshQuestionMenus);
   addEventListener('hazzard-answers-saved',refreshQuestionMenus);
   addEventListener('storage',event=>{if(!event.key||event.key===KEY)refreshQuestionMenus();});
-  function questionMenu(rows,questionOf,paint,state={}){
+  function questionMenu(rows,questionOf,paint,state={},label){
     const bar=document.createElement('span'),count=document.createElement('span');
     bar.className='question-menu-filters';
     bar.dataset.readerMetadata='question-filter';
@@ -924,7 +944,7 @@ window.HazzardMCQ = (() => {
       count.textContent=!state.unansweredOnly?'':shown.length?shown.length+(shown.length===1?' question':' questions'):noMatches;
       paint(shown);
     }
-    bar.append(unansweredToggle(state,update),count);
+    bar.append(unansweredToggle(state,update,label),count);
     menuRefresh.set(bar,update);
     update();
     return bar;
@@ -992,8 +1012,6 @@ window.HazzardMCQ = (() => {
     next:({items,topics})=>drawNext(items,topics),
     // Clear overdue: every overdue review, yesterday's misses first, then oldest due.
     overdue:({items})=>HazzardReview.overdueBatch(items),
-    // A review queue kept from an older release (Review, Review more).
-    review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
     set:options=>{
@@ -1149,7 +1167,7 @@ window.HazzardMCQ = (() => {
         const retained=failedNotes.get(id)||HazzardPlan.errorFor(id);
         rememberFailedNote(id,{tag:retained?.tag||'',rule:input.value});
         if(!HazzardHealth.isQuota(error))HazzardHealth.error('question note save',error);
-        status.setAttribute('role','alert');status.textContent=HazzardHealth.isQuota(error)?(he?'לא נשמר — האחסון מלא':'Not saved — storage full'):(he?'לא נשמר':'Not saved');
+        status.setAttribute('role','alert');status.textContent=HazzardHealth.isQuota(error)?(he?'לא נשמר — המחברת מלאה':'Not saved — notebook full'):(he?'לא נשמר':'Not saved');
         return false;
       }
     }
@@ -1252,7 +1270,7 @@ window.HazzardMCQ = (() => {
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };
-  return {escape,record,questionId,choiceKey,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {escape,record,questionId,pressedControl,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

@@ -9,9 +9,7 @@
   text-decoration:none;border:0;margin-inline:1px;
   font-size:var(--type-control);row-gap:var(--row-gap);
 }
-.practice-due strong {font:600 var(--type-body)/1.3 var(--ui)}
 .practice-due [data-practice-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
-.practice-due > [aria-hidden] {grid-column:2;grid-row:1 / span 2;font-size:var(--type-title)}
 :where(.practice-directory,.mcq-page,.stats-page) h1,#flashcardView .flash-screen-title{font:600 var(--type-title)/1.13 var(--ui);letter-spacing:-.025em;color:var(--ink);margin:0 0 .6em}
 .practice-directory {--filter-type:calc(14px * var(--fs,1))}
 .directory-search {display:block;width:100%;min-height:var(--row-min);padding:var(--row-pad-block) var(--row-pad-inline);color:var(--ink);background:var(--surface);border:1px solid var(--control);border-radius:8px;font:400 var(--filter-type,var(--type-control))/1.4 var(--ui)}
@@ -19,7 +17,6 @@
 .question-menu-filters>.meta:empty {display:none}
 .question-search .question-search-heading {flex-wrap:wrap;gap:var(--s2)}
 .directory-count{font:400 var(--type-label)/1.45 var(--ui);color:var(--muted)}
-.directory-count {margin:1em 0 .4em}
 .directory-list {list-style:none;margin:0;padding:0;border-block-start:1px solid var(--rule)}.directory-more{display:inline-flex;align-items:center;}
 .directory-more {width:100%;justify-content:center;margin:.6em 0;border-radius:8px}
 #mcqViewport .mcq-stem,.sim-page .mcq-stem {font:600 var(--type-body)/1.6 var(--ui);color:var(--ink);margin:.6em 0}
@@ -52,10 +49,12 @@ body #mcqViewport .today-reset button {
 .sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
 #flashcardView #flashcardFront {font:600 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
-#flashcardView #flashcardCount {margin:.6em 0;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
+#flashcardView #flashcardCount {margin-block:.6em;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
 #flashcardView #flashcardAnswer {border-top:1px solid var(--rule);padding-top:.15em}
-#flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent)}
-@media(min-width:720px){.practice-directory,.stats-page,.sim-page {max-width:46rem;margin-inline:auto}}
+#flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent);text-align:center}
+/* A list of questions has one width, on its own screen and in a chapter. */
+@media(min-width:720px){.practice-directory,.stats-page,.sim-page,body #mcqViewport .practice-directory>:not(.directory-tools) {max-width:46rem;margin-inline:auto}
+body #mcqViewport .practice-directory>:not(.directory-tools) {box-sizing:border-box;inline-size:100%}}
 #mcqViewport .mcq-page.practice-directory h1,#mcqViewport .mcq-page h1,#statsViewport .stats-page h1,#flashcardView .flash-screen-title {
   font-family:var(--ui);letter-spacing:-.025em;
 }
@@ -65,7 +64,6 @@ body #mcqViewport .today-reset button {
 /* Phone row rhythm shared with Chapters, Notebook and Settings. */
 body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!important}
 #flashcardView .flash-screen-title,#mcqViewport .practice-sr-title {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:0;padding:0}
-#statsViewport [data-stats-sitting] {--sitting-icon:calc(2.65 * var(--type-body));--sitting-space:calc(.55 * var(--type-body));padding-block:var(--row-pad-block)}
 
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
@@ -85,7 +83,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 }
 #statsViewport .stats-page>#questions {margin-block:var(--s2)}
 #statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1)}
-#statsViewport .question-tests a {display:flex;justify-content:center;text-align:center}
+#statsViewport .question-tests a {display:flex;justify-content:center;text-align:start}
 #statsViewport:has(#questions .directory-start:not([hidden])) {padding-block-end:70px}
 #statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
 #statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
@@ -117,7 +115,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 
 .paper-progress {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:var(--row-gap) .55em;margin:.2em 0 .45em;font:600 var(--type-control)/1.35 var(--ui)}
 .paper-progress span,.exam-countdown {color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
-.exam-countdown {white-space:nowrap}.exam-countdown strong {color:var(--ink);font-size:var(--type-control);font-variant-numeric:tabular-nums}
+.exam-countdown {white-space:nowrap}
 #mcqViewport .practice-result {padding:var(--row-pad-inline);border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 .practice-result>h2 {margin:0 0 .35em;font:600 var(--type-body)/1.4 var(--ui)}
 .practice-result .mcq-score-value {margin:.2em 0;font-variant-numeric:tabular-nums}
@@ -147,26 +145,24 @@ body:has(#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden])) #f
 @media(min-width:1000px){
   #bottomSlot #appTabs {inline-size:100%;max-inline-size:none;margin:0;}
 }
-body #chapterHeader :is(.library-header,.nav-page-title)>h1 {margin:0;color:var(--ink);font:600 var(--type-body)/1.2 var(--ui)}
 body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important}
 
 /* Keep the visual treatment compact, while allocating a complete touch cell. */
 @media(max-width:999px),(pointer:coarse){
   html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:var(--control-hit-width,36px)!important;min-block-size:var(--control-hit-height,36px)!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
-  #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
-  #panel [data-pane="practice"] a.practice-due {display:grid}
+  #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]){align-content:center}
   #chapterRows .chapter-name {align-content:center}
 }
 
-body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
-body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
+body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
+body :is(#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
 }
-body :is(#copy[data-chapter-id$="s"],#revisionCards,#cramBody) :is(p,li,details.study-self-check) a[href^="http"]:not([data-standalone-link]),
+body :is(#copy[data-chapter-id$="s"],#cramBody) :is(p,li,details.study-self-check) a[href^="http"]:not([data-standalone-link]),
 body #copy :is(.read-editorial-notes,.study-current-practice,.note) a[href^="http"]:not([data-standalone-link]) {font-size:var(--citation-size)}
 /* A cite group never breaks inside itself ("pp." alone at a line end). A long group
    (.cite-wrap, set by wrapInlineCitations) may break only between its parts. */
@@ -212,7 +208,7 @@ body #copy .tested-repeat {display:none}
   padding:3px;
 }
 #mcqViewport .sim-grid button {
-  position:relative;display:grid;place-items:center;aspect-ratio:1;
+  position:relative;display:grid;place-items:center;
   min-width:0;min-height:0;margin:0;padding:0;border:1px solid var(--control);border-radius:6px;
   background:var(--surface);color:var(--ink);font:650 max(13px,var(--type-label))/1 var(--ui);
 }
@@ -253,13 +249,10 @@ body #copy .tested-repeat {display:none}
   color: var(--muted);
   border-color: var(--control);
 }
-#panel [data-pane="practice"] button.practice-due {display:grid;inline-size:calc(100% - 2px);box-sizing:border-box;text-align:start;font-family:var(--ui);cursor:pointer}
-.practice-due [data-flash-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 /* A whole-line link the renderer split around a Hebrew locator: body size like its neighbours, flowing as one line. */
 body #copy a[data-standalone-link][data-split-link] {display:inline!important;line-height:inherit;font-size:1em}
 #copy li:has(> a[data-split-link]) {min-block-size:44px;align-content:center}
 /* v449 Slimmer controls on phones: 36-38 px instead of 44 px, text unchanged. */
 @media(max-width:999px),(pointer:coarse){
-  html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
   html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }

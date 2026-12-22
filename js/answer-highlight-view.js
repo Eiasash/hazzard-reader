@@ -5,7 +5,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
   function regionIndex(root,region,optionIndex){
     if(region==='option'&&!root.querySelector('.mcq-option-explanation[data-option-index="'+optionIndex+'"] .mcq-option-reason'))return null;
     const ix=bridge().textIndex(root,n=>{
-      if(n.parentElement.closest('.mcq-source-note,.mcq-explanation-icon,[data-answer-heading],[data-prior-excerpt],[data-reader-metadata]'))return false;
+      if(n.parentElement.closest('.mcq-source-note,.mcq-explanation-icon,[data-prior-excerpt],[data-reader-metadata]'))return false;
       const block=n.parentElement.closest('.mcq-option-explanation');
       return region==='option'?!!block&&Number(block.dataset.optionIndex)===optionIndex&&!!n.parentElement.closest('.mcq-option-reason'):!block;
     });

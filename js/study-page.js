@@ -27,7 +27,7 @@ window.HazzardStudyPage = (() => {
     const seen = new Map();
     for (const node of copy.querySelectorAll('.study-group p, .study-group li')) {
       if (node.hidden || !node.closest('.study-group') || node.closest(generated)) continue;
-      if (node.closest('.study-current-practice,.drill-q,table') || node.querySelector('p,li,details,button,input')) continue;
+      if (node.closest('.study-current-practice,table') || node.querySelector('p,li,details,button,input')) continue;
       const text = sourceText(node);
       if (text.length < 32 && !node.querySelector('a[href]')) continue;
       const kind = node.closest('.study-group').dataset.studyGroup;
@@ -103,7 +103,7 @@ window.HazzardStudyPage = (() => {
       if(el.closest('[data-reader-metadata],figure,blockquote,.note'))continue;
       const match=el.textContent.trim().match(label);if(!match)continue;
       const first=el.querySelector('strong,b');
-      const table=el.nextElementSibling?.matches('table,.table-wrap,[data-table],.table-open')||el.nextElementSibling?.querySelector('table,img');
+      const table=el.nextElementSibling?.matches('table,.table-wrap')||el.nextElementSibling?.querySelector('table,img');
       if(el.tagName!=='P'||first?.textContent.trim().match(label)||table)anchor(el,match);
     }
   }
@@ -131,19 +131,15 @@ window.HazzardStudyPage = (() => {
   function structured(copy) {
     return !!copy?.querySelector('[data-study-template="2"]');
   }
-  function hasNumbers(copy) {
-    return !!copy?.querySelector('#study-key-numbers,.study-numbers') ||
-      [...(copy?.querySelectorAll('h2') || [])].some(h => !h.closest('[data-reader-metadata]') && /^key numbers$/i.test(sourceText(h)));
-  }
   function mountNumbers(copy) {
     const numbers=[...copy.querySelectorAll(':scope > h2')].find(h=>sourceText(h)==='Key numbers');
     if(!numbers)return null;
     const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';box.id='study-key-numbers';
     numbers.before(box);summary.append(numbers);box.append(summary);
     let next=box.nextElementSibling;
-    while(next&&!next.matches('h2,.chapter-nav,.study-group,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"]')){
+    while(next&&!next.matches('h2,.chapter-nav,.study-group,.study-flashcards,.law-cards,[data-study-flashcards],.memory-aids')){
       const current=next;next=next.nextElementSibling;
-      if(current.matches('.study-current-practice,.note,blockquote,[data-current-practice]'))continue;
+      if(current.matches('.study-current-practice,.note,blockquote'))continue;
       box.append(current);
     }
     for(const cp of [...box.querySelectorAll('.study-current-practice')])box.after(cp);
@@ -160,7 +156,7 @@ window.HazzardStudyPage = (() => {
     if(test){
       const details=document.createElement('details'),summary=document.createElement('summary');
       details.className='study-test';test.before(details);summary.append(test);details.append(summary);
-      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
+      while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,[data-study-flashcards],.memory-aids,.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
     }
   }
 
@@ -181,7 +177,7 @@ window.HazzardStudyPage = (() => {
   // Israel/Hebrew sections form one block at the end of every Study page, followed by
   // any self-test sections. Moved at display time, after highlight units were registered
   // in source order, so saved marks keep their ids and the chapter files keep their sentences.
-  const TRAILING='.chapter-nav,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
+  const TRAILING='.chapter-nav,.memory-aids,.study-cram,.endcap,script,template';
   const SECTION_END='h2,.law-lessons,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,.study-flashcards,[data-study-flashcards],'+TRAILING;
   const EXAM_LIST_TITLES=new Set(['past exam questions','exam questions','past-paper questions on this chapter']);
   const TEST_TITLES=new Set(['test yourself','recall drill','recall']);
@@ -361,7 +357,7 @@ window.HazzardStudyPage = (() => {
         const details=document.createElement('details'),summary=document.createElement('summary');
         details.className='study-group';details.dataset.studyGroup=group;
         heading.before(details);summary.append(heading);details.append(summary);
-        while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.article-cards,.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
+        while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.memory-aids,.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
       }
       mountNumbers(copy);
       mergeRepeats(copy);
@@ -753,7 +749,7 @@ window.HazzardStudyPage = (() => {
       if(!root||root.nodeType===1&&!isProseNode(root)||!/^\d+$/.test(base))return;
       const ownIdx=Number(base)-1;
       if(ownIdx<0||ownIdx>=CHAPTER_RANGES.length)return;
-      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.hams-cite,.study-current-practice,.note,blockquote,.law-cards,.article-cards,.law-lessons,.memory-aid-source';
+      const skipBase='a,button,summary,code,pre,script,style,textarea,input,select,template,.pg,.sr-only,cite.study-locator,.study-current-practice,.note,blockquote,.law-cards,.law-lessons,.memory-aid-source';
       const skipSelector=options.allowCram?skipBase+',[data-reader-metadata]:not([data-reader-metadata="cram-panel"])':skipBase+',[data-reader-metadata]';
       const walker=proseWalker(root,{
         acceptNode(n){
@@ -1012,5 +1008,5 @@ window.HazzardStudyPage = (() => {
         (el.getBoundingClientRect().height>0||el.closest('details:not([open])'));
       return found.find(el=>here(el)&&shown(el))||null;
     }
-    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, chapterForPage, findStudyTarget};
+    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, chapterForPage, findStudyTarget};
   })();

@@ -76,6 +76,12 @@ window.HazzardControls=(()=>{
     dialog.setAttribute('closedby','closerequest');
     dialog.show();
   }
+  // The Latin letter on the key that was pressed, whatever language the keyboard is set to (the N key types מ in Hebrew).
+  // Every letter shortcut reads its key here.
+  function letterKey(event){
+    if(/^[a-z]$/i.test(event.key))return event.key.toLowerCase();
+    return /^Key[A-Z]$/.test(event.code)?event.code.slice(3).toLowerCase():'';
+  }
   const kinds = [['past','Past exams'],['practice','Practice']];
   // The one question-source control: each source is a toggle, one always stays on and both on is 'all'.
   function sourceToggle(rows,state,onChange){
@@ -102,5 +108,5 @@ window.HazzardControls=(()=>{
     }
     paint();return group;
   }
-  return {sheet,show,reveal,viewer,kinds,sourceToggle,filterPair};
+  return {sheet,show,reveal,viewer,letterKey,kinds,sourceToggle,filterPair};
 })();

@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v961', RELEASED = '22.12.2026';
+  const VERSION = 'v962', RELEASED = '22.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -81,6 +81,9 @@
     HazzardHealth.release(VERSION);
     let registration, complete = false, progress = null, progressVersion = VERSION, otherCopyReady = false, applying = false, applyPhase = '', saveError = '', updateError = '';
     let starting = null, preparing = false, prepareError = '', offlineUnsupported = false;
+    // True until the worker first answers whether the saved copy is whole. Not known yet is never shown as missing.
+    let checking=!!sw?.controller;
+    if(checking)setTimeout(()=>{checking=false;render();},8000);
     let metrics=null, rebuilding=false, retryRebuild=false, downloadSize=null, packSizeRequest;
     // Set when an update had to activate online before its offline copy was complete (kept across the reload in history.state).
     let fallbackNotice=updateFellBack;
@@ -128,7 +131,7 @@
       const offline=document.getElementById('readerConnection');
       if(offline){
         setFlag(offline, 'hidden', navigator.onLine);
-        const message=complete||otherCopyReady?'Offline · everything saved on this phone':'Offline · Some content may be unavailable';
+        const message=complete||otherCopyReady?'Offline · everything saved on this phone':checking?'Offline':'Offline · Some content may be unavailable';
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
       const next=waiting(), incoming=versions.get(next);
@@ -148,7 +151,7 @@
         state='downloading';
         text=progress!==null && workerIsNewer(progressVersion)?'Downloading '+progressVersion+' · '+progress+'%':'Preparing the new version…';
       }
-      else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : 'Offline copy incomplete'; }
+      else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : checking ? 'Checking the offline copy…' : 'Offline copy incomplete'; }
       else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':offlineUnsupported?'Offline copy unavailable in this browser':'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
@@ -598,6 +601,7 @@
           progress=Math.max(0,Math.min(100,Math.floor(data.progress)));progressVersion=data.version;
         }
         if (event.source === sw.controller) {
+          checking=false;
           complete = !rebuilding && data.version === VERSION && data.complete === true;
           if(complete&&!registration?.installing)progress=null;
           otherCopyReady = data.version !== VERSION && data.complete === true;

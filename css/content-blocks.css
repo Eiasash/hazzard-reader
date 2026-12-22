@@ -1,18 +1,19 @@
 /* Reading content shared by chapters, explanations, references and the guide. */
+:is(#copy,.mcq-explanation) :is([data-marked],.hl-range) {cursor:pointer}
 :root {
   --reading-inset:5px;
   --citation-size:max(10.5px,calc(var(--type-body) * .65));
   --figure-citation-size:max(calc(var(--citation-size) + 1px),calc(var(--type-body) * .8));
 }
-:is(#reader #copy, #cramBody, #revisionCards, .mcq-explanation, #syllabusContent, .guide-content) {
+:is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent, .guide-content) {
   --content-text:400 var(--type-body)/1.5 var(--reading);
   --content-caption:400 max(13px,var(--type-small))/1.5 var(--reading);
 }
-:is(#reader #copy, #cramBody, #revisionCards, .mcq-explanation, #syllabusContent, .guide-content)
+:is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent, .guide-content)
   :is(p,li):not(.meta,.reading-sources,.eyebrow,.directory-source,.mcq-source-row,.memory-aid-source) {
   line-height:1.5;
 }
-:is(#reader #copy,#cramBody,#revisionCards,.mcq-explanation,#syllabusContent,.guide-content) li {
+:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent,.guide-content) li {
   overflow-wrap:break-word;
 }
 :is(#syllabusContent,.guide-content) :is(p,li) {font:var(--content-text);margin-block:0 .55em}
@@ -21,7 +22,7 @@
 #syllabusContent :is(ul,ol) {margin-inline:0;padding-inline-start:1.5em;list-style-position:outside}
 #syllabusContent li {padding-inline:0;text-align:start}
 
-#copy pre,#cramBody pre,#revisionCards pre {
+#copy pre,#cramBody pre {
   box-sizing:border-box;max-inline-size:100%;white-space:break-spaces;overflow-wrap:anywhere;
   font-size:var(--type-control);
 }
@@ -31,9 +32,9 @@
 
 /* Inline references have one size, including their punctuation, marks and bidi spans.
    The floor keeps a 13 px paragraph's citations above 10 px. Source lists keep caption type. */
-html body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer,
+html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   #mcqViewport .mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) {
-  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.hams-cite,.study-source-cite,.book-sic):not(.reading-source-former) {
+  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former) {
     font-size:var(--citation-size)!important;vertical-align:baseline;
     & :is(a,bdi,small,sup,span) {font-size:inherit!important;vertical-align:baseline}
   }
@@ -44,27 +45,27 @@ html body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer,
   }
   & :is(p,li,td,th,dd,dt,blockquote,figcaption,h2,h3,h4,.inline-cite-group)
     a:is([href*="#book-table-"],[href*="#book-figure-"]):not([data-standalone-link],[role=button],:has(img),
-      :is(nav,.rows,.clinical-sources,.study-question-row,.reference-backlinks,.memory-aid-source,cite) a) {
+      :is(nav,.rows,.clinical-sources,.study-question-row,.memory-aid-source,cite) a) {
     font-size:var(--figure-citation-size)!important;white-space:normal!important;
   }
 }
 /* Shared captions and source lists. */
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
+body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
   :is(figcaption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
       .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);
   overflow-wrap:anywhere;
 }
-:is(#reader #copy,#cramBody,#revisionCards,.mcq-explanation,#syllabusContent,.guide-content) figcaption {
+:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent,.guide-content) figcaption {
   margin-block-start:.4em;
 }
 .guide-content figcaption {padding-inline:8px;padding-block-end:6px}
 
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#mcqViewport,#flashcardView,.guide-content,#syllabusContent)
+body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,.guide-content,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
-    .study-current-practice,.front-practice-note,.book-section-notes,.reading-sources,.clinical-sources,
+    .study-current-practice,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
   margin-block:.55em;
   padding:0;
@@ -81,7 +82,7 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#
   }
 }
 body #panel #cramNumbers>details.cram-card {margin-block:0}
-body #panel :is(#cramBody,#revisionCards) .reading-section-footer>details.reading-sources {border:0}
+body #panel :is(#cramBody) .reading-section-footer>details.reading-sources {border:0}
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
 }
@@ -90,7 +91,7 @@ body #reader #copy details>summary :is(h2,h3) {
 .memory-hook-body {padding-block:.4em}
 
 /* A single inset for each block. Inner paragraphs, lists and cells reuse it. */
-body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody,#panel #revisionCards)
+body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody)
   :is(.content-note,.reader-guidance:not(details),.mistake-trap,details.study-current-practice[open],
       .study-group[data-study-group="traps"] > :is(p,ul,ol)) {
   background:var(--note-bg);color:var(--ink);border:0;
@@ -109,7 +110,7 @@ body #reader #copy .content-note > p[data-content-block="how-to-read"] {margin:0
 body #reader #copy .content-note:has(> [data-content-block="how-to-read"]) {margin-block:.25em 1em}
 body #reader #copy details.study-current-practice[open] > :last-child,
 body #reader #copy details.study-current-practice[open] > .note > p:last-child {margin-block-end:0}
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#tableViewer)
+body :is(#reader #copy,#panel #cramBody,#tableViewer)
   a.reading-related-exams {
   display:inline-flex;align-items:center;background:none;color:var(--muted)!important;border:0;
   padding-inline:4px;min-inline-size:44px!important;min-block-size:44px!important;
@@ -119,16 +120,16 @@ body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .
 body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {display:none}
 
 /* Text tables and key-number tables use the same cell rhythm and zebra striping. */
-:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) table {
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,.guide-content) table {
   border-collapse:separate;
   border-spacing:0;
 }
-:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) :is(td,th) {
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,.guide-content) :is(td,th) {
   border-block-end:1px solid var(--rule);
   vertical-align:top;
   text-align:start;
 }
-:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,#revisionCards,.guide-content) tbody tr:nth-child(even)>* {
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,.guide-content) tbody tr:nth-child(even)>* {
   background-color:var(--soft);
 }
 @media (min-width:900px) {
@@ -151,12 +152,6 @@ body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
   > :is(.settings-appearance,.settings-exam-date,.settings-group):not(.settings-active-section) {
   margin:0;padding:8px var(--row-pad-inline);
 }
-.settings-row {
-  display:flex;
-  align-items:center;
-  min-block-size:44px;
-  color:var(--accent);
-}
 body #panel .settings-row:is(a,button),
 body #reader .reading-finished .reading-end-link {
   display:flex;align-items:center;min-block-size:44px;margin:0;padding:0;
@@ -170,6 +165,7 @@ body #reader .reading-finished .reading-end-link {
 }
 /* One quiet select everywhere (Exam sitting, sort, track, size): words, a small chevron, a hairline, no grey box. */
 body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel) select {
+  cursor:pointer;
   appearance:none!important;-webkit-appearance:none!important;box-sizing:border-box;min-block-size:var(--tap-min,44px);
   max-inline-size:100%;padding:0 1.7em 0 2px!important;border:0!important;border-block-end:1px solid var(--rule)!important;
   border-radius:0!important;color:var(--ink);font:400 var(--type-control)/1.3 var(--ui);background-color:transparent!important;
@@ -212,7 +208,7 @@ body #reader #copy.reading-copy :is(h4,h5,h6):not(summary *) {
 body #reader #copy.reading-copy :is(h2,h3,h4,h5,h6):is(summary *) {
   font:inherit!important;border:0;padding:0;margin:0;
 }
-body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.study-question-list,.law-source-list,[data-reader-metadata],table *) {
+body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.law-source-list,[data-reader-metadata],table *) {
   margin-block:.45em 1.1em;padding-inline-start:1.55em;list-style-position:outside;
   &:is(.clinical-point-list,.callout-heading + ul,.content-note > *,.memory-hook-body > *,
        .study-current-practice > *,.study-current-practice > .note > *,.read-inline-question > *,
@@ -222,7 +218,7 @@ body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.study
   }
   &:is(.content-note > *) {margin-block:.15em 0;& > li:first-child {margin-block-start:0}}
 }
-body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.study-question-list,.law-source-list,[data-reader-metadata],table *)>li {
+body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.law-source-list,[data-reader-metadata],table *)>li {
   margin-block:.32em;padding-inline-start:.18em;line-height:1.5;
 }
 body #reader #copy.reading-copy :is(ul,ol)>li::marker {color:var(--accent);font-weight:600}

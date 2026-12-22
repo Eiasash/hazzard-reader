@@ -73,7 +73,7 @@ body button[data-filter-unanswered] {justify-self:start;align-self:center}
   & svg.ic {visibility:visible}
 }
 .directory-topic-selection {flex:1;text-align:end}
-.directory-topic-actions button:last-child {margin-inline-start:auto}
+body :is(.directory-topic-actions.choice-chips>button:last-child,.note-sheet-title>button) {margin-inline-start:auto;border-color:transparent;background:none;color:var(--accent);font-weight:600}
 body #statsViewport div.topic-performance-row>span {font-weight:400;color:var(--muted)}
 
 /* The tabs occupy their own strip, including while reading, filtering or looking at a plate. */

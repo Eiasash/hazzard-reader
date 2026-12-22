@@ -1,10 +1,3 @@
-@media (max-width: 450px) {
-  /* The four icon controls already have 44px tap targets. Let their grid
-     tracks fit those controls so the label still fits at the largest size. */
-  body:has(#reader:not([hidden])) #chapterHeader:has(#chapterHeaderTitle[data-sections]):has(.study-view-tabs:not([hidden])) {
-    grid-template-columns: 44px 44px minmax(0, 1fr) calc(90px * var(--fs, 1)) 44px 44px !important;
-  }
-}
 .reader-section-link {
   display: flex;
   align-items: center;
@@ -18,13 +11,6 @@
 .section-picker-list { list-style: none; padding: 0; margin: 0; }
 #panel[data-current-pane="contents"] .dialog-head {touch-action:none}
 .section-picker-list .reader-section-link:focus-visible {outline-offset:-2px}
-.sections-chapter-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 6px 0 8px;
-  border-bottom: 1px solid var(--rule);
-}
 .section-picker-list :is(li,.section-group-head):has(> .reader-section-link.is-active),
 #readerSectionOutline .reader-section-link.is-active {
   background: var(--accent-soft);
@@ -32,39 +18,6 @@
 .section-picker-list .reader-section-link.is-active,
 #readerSectionOutline .reader-section-link.is-active {
   color: var(--accent);
-}
-.sections-recent {
-  margin-top: 10px;
-  padding-top: 8px;
-  border-top: 1px solid var(--rule);
-}
-.sections-recent h3 {
-  margin: 0 0 4px;
-  color: var(--muted);
-  font: 600 var(--type-small)/1.3 var(--ui);
-  text-transform: uppercase;
-  letter-spacing: .04em;
-}
-.sections-all-chapters {
-  padding: 6px 0 4px;
-}
-#copy .front-practice-note {
-  margin-block: 4px 8px;
-  border-inline-start: 3px solid var(--note-edge, var(--accent));
-  padding-inline-start: 10px;
-}
-#copy .front-practice-note > summary {
-  width: fit-content;
-  min-height: 44px;
-  min-block-size: 44px;
-  align-content: center;
-  cursor: pointer;
-  color: var(--note-edge, var(--accent));
-  font: 600 var(--type-label)/1.35 var(--ui);
-}
-:root[data-theme=light] #copy .front-practice-note > summary { color: var(--focus); }
-#copy .front-practice-note > .note {
-  margin-block: 4px 6px;
 }
 #readerSectionOutline { display: none; }
 @media (min-width: 1200px) {
@@ -151,7 +104,6 @@
 .section-group.is-open > .section-group-head > .section-group-toggle::before { transform: rotate(45deg); }
 .section-group-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .section-group-children { list-style: none; margin: 0; padding: 0; }
-.section-group-children[hidden] { display: none; }
 @media (min-width: 1200px) {
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
   #readerSectionOutline .section-group-toggle { inline-size: 44px; padding: 0; }

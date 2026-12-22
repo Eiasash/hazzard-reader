@@ -74,34 +74,17 @@ window.HazzardMistakeCards = (() => {
     ]).then(([data]) => {
       const cards = Array.isArray(data?.cards) ? data.cards : [];
       const byId = new Map();
-      const byQuestionId = new Map();
       for (const card of cards) {
         if (!card || !card.id) continue;
         byId.set(card.id, card);
-        for (const q of (card.questions || [])) {
-          if (!q?.id) continue;
-          byQuestionId.set(q.id, card);
-          byQuestionId.set(normId(q.id), card);
-        }
       }
-      loaded = { version: data?.version || 1, cards, byId, byQuestionId };
+      loaded = { version: data?.version || 1, cards, byId };
       return loaded;
     }).catch(error => {
       promise = null;
       throw error;
     });
     return promise;
-  }
-
-  function cachedForQuestion(qid) {
-    if (!loaded || !qid) return null;
-    return loaded.byQuestionId.get(normId(qid)) || loaded.byQuestionId.get(qid) || null;
-  }
-
-  async function forQuestion(qid) {
-    if (!qid) return null;
-    const data = await load();
-    return data.byQuestionId.get(normId(qid)) || data.byQuestionId.get(qid) || null;
   }
 
   const PRACTICE_KEY='hazzard-weak-practice-v1';
@@ -288,5 +271,5 @@ window.HazzardMistakeCards = (() => {
     });
   }
 
-  return { load, forQuestion, cachedForQuestion, savedPractice, weakSession, updatePractice, afterTopic, renderList, renderCard };
+  return { load, savedPractice, weakSession, updatePractice, afterTopic, renderList, renderCard };
 })();

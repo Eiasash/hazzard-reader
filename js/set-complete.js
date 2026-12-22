@@ -17,7 +17,6 @@ window.HazzardSetComplete=(()=>{
     if(chapter==='mock')return p.has('simulation')?'exam result':'Create a test';
     if(chapter==='bank'){
       if(p.get('today')==='1')return p.has('overdue')?'Overdue reviews':p.has('bonus')?'Next questions':'Today';
-      if(p.has('review'))return 'Review';
       if(p.has('saved')||url.hash==='#saved')return 'Saved questions';
       if(p.has('concept'))return 'the concept card';
       if(p.has('browse'))return 'Questions';

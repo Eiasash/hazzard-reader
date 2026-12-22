@@ -1,5 +1,3 @@
-/* Shared display groups; stored topic identifiers are unchanged. */
-window.HazzardTopicCategories = Object.freeze([{"id":"cognition","name":"Cognition and neurology","topics":["5","6","7","13","20","31","37","40","49","56","70"]},{"id":"cardiorespiratory","name":"Cardiovascular and respiratory","topics":["17","18","19","21","41","46","52"]},{"id":"metabolic","name":"Endocrine and metabolic","topics":["9","22","23","24","43","50","69"]},{"id":"mobility","name":"Musculoskeletal, falls and rehabilitation","topics":["4","15","16","36","47","48","54","55"]},{"id":"infection","name":"Infection","topics":["27","51"]},{"id":"law","name":"Israeli law, ethics and health system","topics":["1","29","30","32","33","34","law"]},{"id":"geriatric","name":"Geriatric syndromes and care settings","topics":["0","2","3","8","10","11","12","14","28","35","38","39","42","44","45"]},{"id":"hemonc","name":"Hematology and oncology","topics":["25","26","53"]},{"id":"sources","name":"Sources","topics":["articles"]}]);
 /* Progress reads validated raw values only. It never recovers or seeds stores. */
 window.HazzardStats=(()=>{
   const M=()=>HazzardMCQ;
@@ -137,7 +135,6 @@ window.HazzardStats=(()=>{
   }
   const number=value=>value.toLocaleString('en-GB');
   const ratio=(value,total)=>number(value)+' / '+number(total);
-  const count=(r,total=r.total)=>{const f=firstTry(r);return 'answered '+ratio(r.answered,total)+(f.enough?', first-try accuracy '+f.percent+'%':r.answered?', too few answers':'');};
   function officialCoverage(m){
     const available=officialAvailable(m),current=available.filter(q=>m.live.has(q.id));
     // A correction invalidates the old attempt, not the question's place in the exam.
@@ -288,7 +285,7 @@ window.HazzardStats=(()=>{
       ||String(a.id).localeCompare(String(b.id),'en',{numeric:true})
     );
   }
-  // Last-week cram: the same rank per chapter and for the Israeli law block (its Weakest topics collection).
+  // Key numbers page: the same rank per chapter and for the Israeli law block (its Weakest topics collection).
   // Read fresh each call.
   async function cramOrder(ids){
     const [{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
@@ -353,7 +350,6 @@ window.HazzardStats=(()=>{
       if(!signal.aborted&&host.isConnected)host.innerHTML='<div class="mcq-page">'+recovery()+'<p role="alert">Questions and progress could not be loaded.</p></div>';
     }
   }
-  async function chapter(chapter,evidence){try{const lib=window.HazzardHomeSummary?await HazzardStudyHome.libraryStats():await files().then(stats=>({stats,law:stats.collections?.israeliLawEthics?.ids||null,articles:stats.collections?.suppliedArticles?.ids||null})),m=model(lib.stats);if(!m.ready)return 'record unavailable';const r=chapterMeasure(chapter,evidence,m,lib.law,lib.articles);return count(r,r.total);}catch{return 'record unavailable';}}
   // The pool, full-list order and folds share a storage key. Folds alone do not change the ranking.
   function topicChange(event){
     if(!event.key||[M().KEY,M().LOG_KEY,M().SAVED_KEY,M().BAD_KEY,M().SETTINGS_KEY,HazzardReview.KEY,'hazzard-weak-practice-v1'].includes(event.key))return true;
@@ -365,5 +361,5 @@ window.HazzardStats=(()=>{
     if(!active||!host?.isConnected||host.hidden||!topicChange(event))return;
     open(host.parentElement,captureState());
   });
-  return {get active(){return active;},open,close,captureState,restoreState,chapter,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakSpots,topicChange,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
+  return {get active(){return active;},open,close,captureState,restoreState,firstTry,MIN_FIRST_TRY,MIN_TOPIC_MISSES,isWeak,chapterMeasure,files,snapshot,model,officialCoverage,progressCounts,weakSpots,topicChange,topicRow,summaryURL,poolChoice,poolControl,poolNoun,todayDrawTopics,rankChapters,cramOrder};
 })();

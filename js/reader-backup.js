@@ -1,5 +1,5 @@
 window.HazzardCreateBackup=reader=>{
-const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
+const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
 const deviceFileKeys=new Set(['hazzard-cloud-state-v1','hazzard-debug-log-v1','hazzard-whats-new-seen-v1',LAST_BACKUP_KEY,HazzardMCQ.MIGRATION_KEY]);
 const isNotebookKey=key=>HazzardStorage.owns(key)&&!deviceFileKeys.has(key);
 const isRecord=HazzardMCQ.record;
@@ -217,7 +217,7 @@ showPendingSend();
 function recordSentBackup(receipt,message){
   try{
     localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
-  }catch{notebookStatus('The sent date could not be saved. Free some space and confirm again.');return false}
+  }catch(error){notebookStatus(HazzardHealth.plain(error,'The sent date could not be saved. Confirm again.'));return false}
   let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
   refreshBackupStatus();refreshSentStatus();notebookStatus(message+dateNote);return true;
 }
@@ -281,7 +281,7 @@ confirmSent.onclick=()=>{
      }else{
        downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
        let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
-       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.'+kept+dateNote);return;
+       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the file somewhere safe.'+kept+dateNote);return;
      }
      const operation='Share sheet opened.';
      try{pendingSend={name:stem+'.txt',fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}
@@ -425,7 +425,7 @@ async function restoreFile(event){
     try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
     catch{
       let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
-      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. Free some storage and try again.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
+      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
     }
     HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
     if(changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
@@ -434,8 +434,7 @@ async function restoreFile(event){
     readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
      restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
      dispatchEvent(new Event('hazzard-notebook-restored'));
-    HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();refreshMissedCount();
-    const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
+    HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
@@ -450,7 +449,7 @@ function showKeptBackupItems(notes){
   const intro=document.createElement('p');intro.textContent='Copy any note you want to keep. The backup file also keeps the original text.';box.append(intro);
   for(const n of notes){
     const ch=String(n.storageKey||'').replace(/^stage-a-highlights-v1:/,'');
-    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(n.kind==='answer'?'Answer highlight':ch?(/s$/.test(ch)?'Chapter '+ch.slice(0,-1)+' Summary':ch==='law'||ch==='laws'?'Israeli law':ch==='articles'?'Articles':'Chapter '+ch+' Book text'):'Note')+': ';
+    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(n.kind==='answer'?'Answer highlight':ch?HazzardChapterLabel(ch.replace(/^laws$|(?<=\d)s$/,m=>m==='laws'?'law':''))+(/^\d+s$/.test(ch)?' · Summary':/^\d+$/.test(ch)?' · Book':''):'Note')+': ';
     const text=document.createElement('bdi');text.textContent=n.note||'(empty note)';
     p.append(label,text);box.append(p);
   }

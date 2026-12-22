@@ -6,16 +6,14 @@
 .book-heading-prefix,.book-heading-prior {display:none}
 [data-mark-key] .book-heading-prefix,.book-heading-prefix:has([data-mark-key]),.book-heading-prior:has([data-mark-key]) {display:inline}
 .book-heading-prior:has([data-mark-key])+[data-reader-metadata=canonical-title] {display:none}
-#copy :is(h2,h3,h4) {text-wrap:pretty;overflow-wrap:break-word}
 #copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
 #copy h3 {margin-block:1em .45em;font-weight:600}
-#copy li::marker {color:var(--accent)}
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
 #copy .read-references>summary h2 {font-size:var(--type-control);color:var(--accent)}
 #copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px var(--reading-inset);margin-block:1.1em}
 #copy .read-inline-question>summary {font-weight:600;min-block-size:44px;align-content:center}
-#copy .reader-plate,#copy figure:not(.point-rail) {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
+#copy .reader-plate,#copy figure {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
 #copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
 #copy .reader-plate>p {margin:0}
 #copy .reader-plate figcaption :is(p,blockquote) {border:0;padding:0;background:transparent;font:inherit;color:inherit}
@@ -23,8 +21,6 @@
 #imageZoom .zoom-bar {display:flex;gap:6px;justify-content:flex-end;align-items:center}
 #tableViewer .table-scroll {max-inline-size:100%}
 #copy img:focus-visible {outline-offset:1px}
-#reader .chapter-nav.endcap>button {flex-direction:column;justify-content:flex-start;height:auto;max-height:none;overflow:visible;
-}
 /* Chapter mode belongs to the chapter; dialogs and practice keep their own headers. */
 body:not(.nav-page-open):not(.flashcards-open) {
   --header-fallback-height:92px;
@@ -37,17 +33,7 @@ body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([
 #chapterHeader.study-header .chapter-heading {grid-row:1;grid-column:2;min-width:0;width:auto}
 #chapterHeader.study-header #findToggle {grid-row:1;grid-column:3;align-self:center}
 #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:4;justify-self:end;position:relative}
-#chapterHeader #headerNotebook {position:relative}
-#chapterHeader.study-header #chapterHeaderTitle {
-  display:block;-webkit-line-clamp:unset;overflow:hidden;width:100%;min-height:44px;height:44px;max-height:none;
-  white-space:nowrap;text-overflow:ellipsis;overflow-wrap:normal;padding:2px!important;
-  text-align:start;font:600 var(--type-control)/1.2 var(--ui);color:var(--ink);
-}
-body.reader-section-mode #chapterHeaderTitle::before{
-  content:'▾';display:inline;margin-inline-end:.42em;color:var(--accent);font-size:var(--type-label);
-}
 #chapterHeader.study-header .chapter-switch:not([hidden]) {grid-row:2;grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:0;border-top:1px solid var(--rule);background:transparent;padding:1px 0;gap:4px;border-radius:0}
-#chapterHeader.study-header .chapter-switch button {width:100%!important;min-width:0;border:0;border-radius:8px;min-block-size:44px!important;min-height:44px;height:44px;padding:2px 6px;font:600 var(--type-label)/1.1 var(--ui)}
 @media(min-width:600px){
   body:not(.nav-page-open):not(.flashcards-open) {
     --header-fallback-height:48px;
@@ -60,7 +46,6 @@ body.reader-section-mode #chapterHeaderTitle::before{
     grid-row:1;grid-column:3;display:inline-grid;grid-template-columns:repeat(3,auto);width:auto;
     border-top:0;background:var(--soft);padding:1px 2px;border-radius:8px;
   }
-  #chapterHeader.study-header .chapter-switch button {padding:4px 10px}
   #chapterHeader.study-header #findToggle {grid-row:1;grid-column:4}
   #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5}
 }
@@ -102,7 +87,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 .exam-count-list .asked-sitting {display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);align-items:center;gap:8px;padding:3px 0;border-block-start:1px solid var(--rule)}
 .exam-count-list .asked-sitting>strong {font:600 var(--type-label)/1.3 var(--ui);color:var(--ink)}
 .exam-count-list .asked-question-links {display:flex;flex-wrap:wrap;gap:0 5px}
-#copy.drug-index .drug-entry {border:0;border-bottom:1px solid var(--rule);background:transparent;padding:.45em 0}
 #copy.drug-index .drug-entry>summary {display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-size:var(--type-body);}
 /* Personal notes and Settings remain genuine reader data and controls. */
 #panel[data-primary=true] [data-pane=tools] .settings-group {
@@ -110,15 +94,12 @@ body.finding.keyboard-open #reader {padding-top:104px}
 }
 #panel[data-primary=true] .settings-group>summary {color:var(--ink);font:600 var(--type-control)/1.4 var(--ui);min-height:48px;align-content:center;cursor:pointer}
 #panel[open][data-primary=true] [data-pane=tools] .settings-appearance {display:grid;gap:9px;padding:14px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
-#panel [data-pane=tools] .settings-appearance h2 {font:600 var(--type-subhead)/1.3 var(--ui);margin:0}
 #copy .clinical-sources {margin:3px 0 0;border:0;background:transparent}
 #copy .clinical-sources a {margin-inline-end:.3em}
 
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary {display:flex;align-items:center;gap:.45em;list-style:none;min-block-size:44px;margin:0;padding:5px 0;line-height:1.22}
 #copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::-webkit-details-marker {display:none}
-#copy :is(.study-group,.study-test,.study-numbers,.chapter-exam-membership)>summary::marker {content:''}
 #copy :is(.study-group,.study-test,.study-numbers)>summary>:is(h2,h3,h4) {display:inline;min-width:0;margin:0;padding:0;border:0;font:600 var(--type-subhead)/1.24 var(--ui)}
-#copy [data-study-continuation]>summary {display:none}
 /* Where a note or search result lands: a light tint and an underline for a moment; the text keeps its own colour. */
 #copy::highlight(notebook-arrival) {background-color:color-mix(in srgb,var(--accent) 20%,transparent);text-decoration:underline 2px var(--accent)}
 #copy .notebook-arrival-fallback {background:color-mix(in srgb,var(--accent) 20%,transparent)!important;outline:2px solid var(--accent)}
@@ -131,7 +112,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #imageZoom,#imageZoom::backdrop {background:var(--surface);color:var(--ink)}
 #imageZoom .zoom-bar {background:var(--surface);border-bottom:1px solid var(--rule)}
 @media(max-width:700px){
- #copy .table-wrap {max-inline-size:100%;inline-size:100%}
  #copy .table-wrap>table {table-layout:auto;inline-size:100%;max-inline-size:none}
  #copy .table-wrap>table :is(td,th):nth-child(n) {min-inline-size:0;max-inline-size:none;padding:.4em;white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:manual;line-height:1.4}
 }

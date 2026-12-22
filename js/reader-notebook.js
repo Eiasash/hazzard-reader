@@ -629,6 +629,8 @@ window.HazzardCreateNotebook=reader=>{
   }
   function paintControls(){
     for(const b of modes.children)b.setAttribute('aria-pressed',String(b.dataset.notebookMode===mode));
+    // The search covers the open view, so its box says which.
+    search.placeholder='Search '+(mode==='places'?'saved places':mode);search.setAttribute('aria-label',search.placeholder);
     colours.hidden=mode==='places'||mode==='tables';
     pane.querySelector('.notebook-actions').hidden=mode!=='places';
     syncBookmark();

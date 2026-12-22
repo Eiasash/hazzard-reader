@@ -26,7 +26,10 @@ window.HazzardRouter=(()=>{
     return url.origin===location.origin&&path(url.pathname)===path(location.pathname);
   }
   function canonical(url){
+    // Addresses of screens that were folded into others.
     if(url.searchParams.get('panel')==='revision'){url.searchParams.delete('panel');url.searchParams.set('focus','revision');}
+    if(url.searchParams.get('panel')==='mock')url.search='?chapter=mock';
+    if(url.searchParams.get('review')==='1'){url.searchParams.set('today','1');url.searchParams.delete('queue');}
     const lawCard=url.searchParams.get('lawCard')||'';
     if(url.searchParams.get('chapter')==='laws'&&/^(?:ima-article-|cited-(?!moh-)|valve-|ima-harrison-)/.test(lawCard)){
       url.searchParams.set('chapter','articles');
@@ -344,7 +347,10 @@ window.HazzardRouter=(()=>{
     addEventListener('pagehide',event=>{
       if(!rendering)saveCurrentSnapshot(location.href);
     });
-    addEventListener('popstate',()=>restoreEntry(false));
+    addEventListener('popstate',event=>{
+      if(window.HazzardViewerPlace?.leave())event.stopImmediatePropagation();
+      else restoreEntry(false);
+    });
     addEventListener('pageshow',event=>{if(event.persisted)restoreEntry(true);});
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');

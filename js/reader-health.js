@@ -256,7 +256,8 @@ self.HazzardHealth = (() => {
     return name==='errors'?list.map(cleanError):list;
   }
   // Plain sentences for the screen. Raw browser text stays out of view; callers log the cause with error().
-  const STORAGE_FULL='Phone storage is full. This change was not saved. Download a backup, then free space.';
+  // A refused localStorage write means the browser's own limit for the notebook, whatever space the phone has.
+  const NOTEBOOK_FULL="Not saved: your notebook reached the browser's 5 MB limit. Save a backup file, then remove old highlights to make room.";
   function isQuota(e){
     const name=e?.name||e?.cause?.name;
     return name==='QuotaExceededError'||name==='NS_ERROR_DOM_QUOTA_REACHED'||e?.code===22||e?.cause?.code===22;
@@ -266,7 +267,7 @@ self.HazzardHealth = (() => {
     return e?.network===true||(e?.name==='TypeError'&&/fetch|network|load failed/i.test(message))||e?.name==='NetworkError';
   }
   function plain(e,fallback='Something went wrong. Reload the reader and try again.'){
-    if(isQuota(e))return STORAGE_FULL;
+    if(isQuota(e))return NOTEBOOK_FULL;
     if(isNetwork(e))return 'Not saved offline yet. Reconnect and try again.';
     const message=typeof e?.message==='string'?e.message.trim():'';
     // Our own Error() messages are written for the reader; script and browser errors are not.
@@ -274,5 +275,5 @@ self.HazzardHealth = (() => {
     return message;
   }
   return {errorType,pathOnly,frames,error,release,totals,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
-    isQuota,isNetwork,plain,STORAGE_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
+    isQuota,isNetwork,plain,NOTEBOOK_FULL,clear:()=>Promise.all(['errors','last'].map(k=>write(k,s=>s.clear())))};
 })();

@@ -139,7 +139,7 @@ function smoothPageMarkers(copy){
      }
    }
  }
-function searchBlocks(root,allModes=false){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,.book-caption,summary')].filter(n=>(allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
+function searchBlocks(root,allModes=false){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,summary')].filter(n=>(allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
 function prepareChapterText(article,id,layout){
   applyLayout(article,layout);
@@ -246,7 +246,7 @@ function formatSourceItem(item){
 function placeExamQuestions(copy,exam){
   if(!exam)return;
   const introduction=[],questions=[];
-  for(let el=exam.nextElementSibling;el&&!el.matches('h1,h2,h3,h4,.chapter-nav,.point-rail,.read-references');el=el.nextElementSibling){
+  for(let el=exam.nextElementSibling;el&&!el.matches('h1,h2,h3,h4,.chapter-nav,.read-references');el=el.nextElementSibling){
     const number=el.matches('p')&&/^Q(\d+)\b/.exec(el.textContent.trim());
     if(number){
       const page=el.querySelector('a[href^="#p"]')?.getAttribute('href');
@@ -323,7 +323,7 @@ function formatReadEndMatter(copy,chapter){
   const level=Number(references.tagName[1]),nodes=[];
   for(let next=references.nextSibling;next;next=next.nextSibling){
     if(next.nodeType===1){
-      if(next.matches('.chapter-nav,.point-rail'))break;
+      if(next.matches('.chapter-nav'))break;
       if(/^H[1-4]$/.test(next.tagName)&&Number(next.tagName[1])<=level){
         const title=next.textContent.trim();
         const referenceCategory=chapter==='36'&&/^(General|Breast|Pain|Vulva|Vagina|Cervix)$/i.test(title);
@@ -441,7 +441,7 @@ function presentHeadingCase(copy,chapter){
 function findFirstBookProse(copy){
   const firstPage=copy.querySelector('a.pg[data-page]');
   for(const el of copy.children){
-    if(el.matches('h1,[data-reader-metadata],.read-editorial-notes,.front-practice-note,.note,.read-opening-page-source,.printed-mark-legend'))continue;
+    if(el.matches('h1,[data-reader-metadata],.read-editorial-notes,.note,.read-opening-page-source,.printed-mark-legend'))continue;
     if(el.matches('h2,h3'))return el;
     if(!el.matches('p'))continue;
     if(firstPage&&(el.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
@@ -450,22 +450,6 @@ function findFirstBookProse(copy){
     if(clone.textContent.trim())return el;
   }
   return null;
-}
-function foldFrontNotes(copy,chapter){
-  if(!/^\d+$/.test(String(chapter))||copy.querySelector('.front-practice-note'))return;
-  const boundary=findFirstBookProse(copy)||copy.querySelector('a.pg[data-page]');
-  if(!boundary)return;
-  for(const note of [...copy.querySelectorAll(':scope > .note')]){
-    if(!(note.compareDocumentPosition(boundary)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
-    // Current-practice notes already sit in the shared fold (foldPractice); only long editorial notes remain.
-    const text=note.textContent.trim();
-    if(text.length<=140||blockLead(text))continue;
-    const details=document.createElement('details'),summary=document.createElement('summary');
-    details.className='front-practice-note';
-    summary.dataset.readerMetadata='front-note';
-    summary.textContent='Note before chapter text';
-    note.before(details);details.append(summary,note);
-  }
 }
 function presentChapter(copy,chapter,title,options={}){
   if(copy.dataset.chapterPresentation||!title)return;
@@ -561,7 +545,6 @@ function presentChapter(copy,chapter,title,options={}){
       details.open=!!details.querySelector('[data-marked],[data-mark-key]');
     }
   }
-  foldFrontNotes(copy,chapter);
 }
 // Wrap parenthetical inline citation groups like (p699) or (p895, 900-905) or (Table 55-1, p820)
 // in one span so surrounding parentheses shrink together with the 65% inline citation link.
@@ -675,8 +658,8 @@ function sizePageMarks(root,{book=false}={}){
 }
 function wrapInlineCitations(root,opts={}){
   if(!root)return;
-  const skipBlock='nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.nb-topic,.nb-question,.nb-place,.memory-aid-source';
-  const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,details.study-self-check,.mcq-option-rationale,.mcq-explanation-text,.provenance-ref,#flashcardBack,h2,h3,h4';
+  const skipBlock='nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.memory-aid-source';
+  const blockSel='p,li,td,th,dd,dt,blockquote,figcaption,details.study-self-check,.mcq-option-rationale,#flashcardBack,h2,h3,h4';
   const glueWords=/\b(?:pp?|pages?|printed|tables?|figs?\.?|figures?|box(?:es)?|ch(?:ap(?:ter)?)?\.?|sec(?:tion)?s?\.?|see|also|and|or|to|from|in|of|on|the|for|hazzard|8e|book|note|image|source|excerpt|vs\.?|companion|pdf|rec|recs|items?|review|correspondence|compare|correction)\b/giu;
   const heGlue=/(?:עמודים|עמוד|עמ|סעיפים|סעיף|חוזרים|חוזר|נוהל|נהלים|חוק|לוחות|לוח|פרק|פרקים|נספח|מיום|שנתון|אינפוגרפיקה|וראה|ראה)/gu;
   const isInlineLink=a=>isProseNode(a)&&a.matches('a[href]:not([data-standalone-link],[role=button],.study-abbr):not(:has(img))')&&!a.closest(skipBlock+',.inline-cite-group');
@@ -863,7 +846,7 @@ function foldPractice(copy,register=()=>{}){
     }
   }else for(const paragraph of copy.querySelectorAll('p,li')){
     if(!mention.test(paragraph.textContent))continue;
-    if(paragraph.closest(generatedSelector+',summary,.study-current-practice,.study-inline-body')||paragraph.querySelector('p,li'))continue;
+    if(paragraph.closest(generatedSelector+',summary,.study-current-practice')||paragraph.querySelector('p,li'))continue;
     const text=sourceText(paragraph),parent=paragraph.parentElement,inCallout=parent.matches('.note,blockquote');
     const at=inCallout&&blockLead(text)?.kind==='practice'?0:text.search(practiceInline);
     if(at<0)continue;
@@ -913,6 +896,8 @@ function decorateBlocks(root){
   }
   markTraps(root);
 }
-  return {nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+// What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
+const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
+  return {pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

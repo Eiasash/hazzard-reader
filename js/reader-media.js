@@ -1,5 +1,5 @@
 window.HazzardCreateMedia=reader=>{
-  const {router,BOOKMARK_KEY,loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle}=reader;
+  const {router,BOOKMARK_KEY,loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readingTopEdge,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle}=reader;
 // ---------- images: tap or double-tap to open a zoomable view ----------
  const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar action-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls action-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
 // zoomEntry: the URL of the same-URL history entry the viewer pushed (Back closes it); zoomEntryClosing: Close took it off.
@@ -29,21 +29,27 @@ function zAbout(px,py,factor){
   const next=Math.min(Math.max(1,zs.base*10),Math.max(Math.min(1,zs.base),zs.scale*factor));
   factor=next/zs.scale;zs.x=px-(px-zs.x)*factor;zs.y=py-(py-zs.y)*factor;zs.scale=next;zApply();
 }
-function captureViewerPlace(){
+// The line being read marks the place, or the picture or table itself when a link led straight to it.
+function captureViewerPlace(source){
   const surface=currentPrimaryScroller();
-  return surface&&{surface,y:surface.scrollTop,width:surface.clientWidth,headerHidden:reader.topBarHidden,
-    anchor:surface===readerScroll?visibleReadingAnchor():null,url:location.href};
+  let anchor=null;
+  if(surface&&surface===readerScroll){
+    const block=source?.closest?.('#copy .reading-table-frame,#copy figure')||source,box=block?.getBoundingClientRect?.();
+    anchor=visibleReadingAnchor()||(box?.height?{block,top:box.top,ratio:(readingTopEdge()-box.top)/box.height}:null);
+  }
+  return surface&&{surface,y:surface.scrollTop,width:surface.clientWidth,headerHidden:reader.topBarHidden,anchor,url:location.href};
 }
 function restoreViewerPlace(place){
   if(!place?.surface.isConnected||location.href!==place.url)return;
   const {surface,y,width,headerHidden,anchor}=place;
   setHeaderHidden(headerHidden);
-  if(surface.clientWidth!==width&&anchor)holdReadingAnchor(anchor);
+  // A turned phone or a snapped window has laid the page out again, so a pixel position no longer names the place.
+  if(anchor&&(surface.clientWidth!==width||Math.abs(surface.scrollTop-y)>1))holdReadingAnchor(anchor);
   else surface.scrollTop=y;
   if(surface===readerScroll){reader.lastReaderY=surface.scrollTop;}
   scrollPositions.set(surface,{y:surface.scrollTop,from:surface.scrollTop});
 }
-window.HazzardViewerPlace={capture:captureViewerPlace,restore:restoreViewerPlace};
+window.HazzardViewerPlace={capture:captureViewerPlace,restore:restoreViewerPlace,leave:leaveViewer};
 function openZoom(src){
    const record=tableRecords.get(src),isTable=!!record;
    const url=new URL(location.href);
@@ -54,7 +60,7 @@ function openZoom(src){
    }
    printedZoomId=isTable?record.tableId:null;zoomEntry=null;
    if(zoom.open)zoom.close();
-   zoomPlace=captureViewerPlace();
+   zoomPlace=captureViewerPlace(src);
   const stage=zoom.querySelector('.zoom-stage');stage.replaceChildren();
   const label=src.getAttribute('alt')||src.querySelector(':scope>title')?.textContent||src.getAttribute('aria-label')||'Zoomed figure';
    const title=zoom.querySelector('.zoom-title');
@@ -135,18 +141,15 @@ zoomBar.addEventListener('touchend',e=>{
   e.preventDefault();tap.button.click();
 },{passive:false});
 zoom.addEventListener('cancel',e=>{e.preventDefault();closeZoom(false)});
-// The viewer may be loaded after the router. Dismiss the previous view
-// before the router restores a destination, including on Forward.
-// Leaving the viewer's own entry (Close, the phone's Back or the back gesture) only closes the picture: no listener
-// added after this one (the router's Back-inside-a-set step, a re-render) sees it, so the same question stays at its scroll.
-addEventListener('popstate',e=>{
+// The router asks this first on every Back and Forward, before it restores a screen. True means the viewer's own entry
+// was left (Close, the phone's Back or the back gesture): only the picture closes and the page stays where it was.
+function leaveViewer(){
   const own=zoomEntry!==null&&location.href===zoomEntry&&(zoomEntryClosing||zoom.open);
   zoomEntryClosing=false;zoomEntry=null;
-  // Forward can restore a printed viewer before popstate reaches this
-  // listener. Close only the viewer belonging to the page we left.
+  // Close only the viewer belonging to the page we left.
   if(zoom.open&&(!printedZoomId||zoomPlace?.url!==location.href))closeZoom(true);
-  if(own)e.stopImmediatePropagation();
-},{capture:true});
+  return own;
+}
 addEventListener('resize',()=>{if(zoom.open){if(printedZoomId)zApply();else zFit();}});
 zoom.addEventListener('lostpointercapture',rememberPrintedZoom);
 addEventListener('pagehide',rememberPrintedZoom);
@@ -163,7 +166,7 @@ zStage.addEventListener('pointerup',e=>{const info=zPtr.get(e.pointerId);zPtr.de
 zStage.addEventListener('pointercancel',e=>{zPtr.delete(e.pointerId);zPrev=null});
 zStage.addEventListener('dblclick',e=>{if(e.target===zStage||e.sourceCapabilities?.firesTouchEvents)return;if(zs.scale>zs.base*1.05)zFit();else zAbout(e.clientX,e.clientY,2.5);});
 zStage.addEventListener('wheel',e=>{e.preventDefault();zAbout(e.clientX,e.clientY,e.deltaY<0?1.2:1/1.2)},{passive:false});
-readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary,.provenance-ref'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
+readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
  let tableDialog,tableDialogURL,tablePlace,tableScale=1,tableFit=1;
  const tableRecords=new WeakMap(),tableBookmarkRecords=new WeakMap();
  const tableHeadings=new WeakMap(),phoneTables=matchMedia('(width < 700px)');
@@ -229,9 +232,9 @@ function tableBookmarkButton(record,he=false){
     const adding=next.length===list.length;
     if(adding){
       try{next.unshift({...record,at:Math.max(Date.now(),(removals.read().bookmarks[key]??0)+1)});}
-      catch{flash('The table bookmark could not be changed.',4000);return;}
+      catch{flash('The table bookmark could not be changed.');return;}
     }
-    if(!writeJSON(BOOKMARK_KEY,next)){flash('The table bookmark could not be changed.',4000);return;}
+    if(!writeJSON(BOOKMARK_KEY,next)){flash('The table bookmark could not be changed.');return;}
     paintTableBookmarks();refreshSavedPlaces();
   };
   return button;
@@ -252,7 +255,7 @@ function reopenSavedTable(root,route){
   if(item){
     if(item.matches('img'))openZoom(item);
     else showTable(item);
-  }else if(!id.startsWith('private-')||root.matches('.private-notes'))flash('This saved table is no longer available here.',4000);
+  }else flash('This saved table is no longer available here.');
 }
 // Clinical lists such as successive drug names have no spaces at the slashes.
  // A word-break opportunity keeps each name and the saved text intact in both
@@ -271,7 +274,7 @@ function allowTableListBreaks(table){
 }
 // One title for the frame, its full-screen view and any new bookmark.
 // Ignore generated controls and locator text when identifying a caption.
-const nonTitle='[data-reader-metadata],.reading-asked,.exam-count,.pg,button,.sr-only,.reading-abbr-first,.reading-source-former,[hidden]';
+const nonTitle='[data-reader-metadata],.reading-asked,.exam-count,.pg,button,.sr-only,.reading-source-former,[hidden]';
 function titleOf(node){
   if(!node)return '';
   const title=node.querySelector('.reading-fold-label')||node;
@@ -321,7 +324,8 @@ function tableTitle(table,wrap,scan,above,chapter){
       const previousImage=previous?.matches('figure')&&previous.querySelector('details.reading-table>img');
       const previousCaption=previousImage&&printedNumber(previousImage.alt)===printedNumber(table.alt)&&tableHeadings.get(previousImage)?.caption;
       if(previousCaption)return {caption:previousCaption.replace(/\s*\(continued\)$/i,'')+' (continued)'};
-      return {caption:table.alt+' · '+(section()||notebookTitle(chapter))};
+      const title=HazzardChapterContent.pictureInfo(table)?.[2];
+      return {caption:typeof title==='string'?'Table '+printedNumber(table.alt)+': '+title:table.alt};
     }
     return {caption:name,source};
   }
@@ -344,9 +348,9 @@ function tableTitle(table,wrap,scan,above,chapter){
   const heading=context?.matches('h2,h3,h4,h5,h6,[data-repeated-table-title]')||wrap.closest('.study-numbers');
   if(heading)return {caption:fields()||section()||notebookTitle(chapter)};
   for(let node=above,i=0;node&&i<4&&!node.matches('h1,h2,h3,h4,h5,h6,figure,table,.table-wrap');node=node.previousElementSibling,i++){
-    if(!node.matches('p,.book-caption,figcaption'))continue;
+    if(!node.matches('p,figcaption'))continue;
     const title=titleOf(node);
-    if(node.matches('.book-caption')||isTableHeading(title))return {caption:title};
+    if(isTableHeading(title))return {caption:title};
   }
   const firstColumn=tableText(table.tHead?.rows[0]?.cells[0]);
   const comparison=chapter==='59'&&firstColumn==='Subtype'?'Dementia subtype comparison':chapter==='59'&&firstColumn==='Biomarker framework'?'Alzheimer disease biomarker frameworks':'';
@@ -401,6 +405,12 @@ function readingTableFrame(table,wrap,bar,caption,source,record,scan,he){
 function isTableHeading(text){
   return /^(?:table|טבלה)\s+\d+(?:[.\u2013-]\d+)?[a-z]?\s*(?:[:\u2014\u25a0.]\s*\S|[.\u2013-]\s+\S|$)/iu.test(text);
 }
+// A chapter's Key numbers, in its Revision view and on the Key numbers page: one record per row on a phone,
+// with no heading before the value when it is the only one.
+function keyNumberTable(table){
+  if([...table.tHead?.rows[0]?.cells||[]].filter(cell=>!cell.matches('.reading-source-former')).length<=2)table.classList.add('card-single-field');
+  if(!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table);
+}
 function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   if(tableRecords.has(table))return;
   const scan=kind==='scan';
@@ -409,10 +419,9 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   const above=wrap.matches('.table-wrap,figure,.mcq-lab-scroll')?neighbor(wrap,'previousElementSibling'):table.previousElementSibling;
   const resolved=reading?tableTitle(table,wrap,scan,above,chapter):null;
   const caption=resolved?.caption||tableText(table.caption)||
-    (above?.matches('.book-caption,h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
+    (above?.matches('h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
   const he=chapter==='law'||table.closest('[lang]')?.lang==='he';
   const fallback=scan?table.alt:(he?'טבלה':'Table')+' '+(counts.size+1);
-  const privateTable=table.closest('.private-study-note,.private-note,.private-table-scroll')||route.q?.startsWith('pq-');
   const identity=scan?(table.dataset.src||table.getAttribute('src')):JSON.stringify([...table.rows].map(row=>[...row.cells].map(cell=>{
     const clone=cell.cloneNode(true);
     clone.querySelectorAll('[data-reader-metadata],button,.point-badge,.exam-count').forEach(el=>el.remove());
@@ -426,18 +435,12 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   const hash=kind+'-'+HazzardTextKey(identity);
   const key=hash+'-'+(counts.get(hash)||0);
   counts.set(hash,(counts.get(hash)||0)+1);
-   const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:privateTable?fallback:(title||caption||fallback)};
+   const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:title||caption||fallback};
    tableRecords.set(table,record);
    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
    const displayCaption=reading?caption:tableDisplayTitle(record);
    tableHeadings.set(table,{chapter:context,caption:displayCaption});
-    if(!scan&&wrap.closest('.study-numbers')){
-      table.classList.add('key-number-cards');
-      const headings=[...table.tHead?.rows[0]?.cells||[]];
-      if(headings.filter(cell=>!cell.matches('.reading-source-former')).length<=2){
-         table.classList.add('card-single-field');
-      }
-    }
+    if(!scan&&wrap.closest('.study-numbers'))keyNumberTable(table);
    // Scores in a grouped comparison need shared column headings and row spans.
    if(!scan&&!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
    const bar=document.createElement('div');
@@ -462,7 +465,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    bar.append(tableBookmarkButton(record,he));
   if(reading){
     readingTableFrame(table,wrap,bar,displayCaption,resolved.source,record,scan,he);
-  }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll,.private-table-scroll')){
+  }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll')){
     const scroll=document.createElement('div');scroll.className='table-content-scroll';
     table.before(bar,scroll);scroll.append(table);
   }else table.before(bar);
@@ -471,8 +474,8 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
 function foldQuestionMaterial(root){
   if(!root?.isConnected)return;
   const limit=2*Math.min(innerHeight,800);
-  const blocks=[...root.querySelectorAll('table,ul,ol,dl,.study-cards,.memory-hooks,.cram-cards')].filter(node=>
-    !node.closest('details.reader-long,details:not([open]),nav,.mcq-options,.sim-options,.directory-list,[hidden]')&&
+  const blocks=[...root.querySelectorAll('table,ul,ol,dl')].filter(node=>
+    !node.closest('details.reader-long,details:not([open]),nav,.mcq-options,.directory-list,[hidden]')&&
     node.offsetHeight>limit);
   const targets=new Set(blocks);
   for(const node of blocks){
@@ -512,7 +515,7 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true){
   if(reopen){if(root!==reader.copy)foldQuestionMaterial(root);reopenSavedTable(root,route);}
 }
 window.HazzardTables={
-  mount:mountTables,
+  mount:mountTables,keyNumbers:keyNumberTable,
   question(root,q){
     const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
     const route={chapter:'bank',q:q.id},stem=root?.querySelector('.mcq-stem');
@@ -594,7 +597,7 @@ function showTable(table){
      const {hazzardSnapshot,...state}=history.state||{};
      router.commitUI(url,{...state,readerTable:true,tableVisit:null},false);
    }
-   tablePlace=captureViewerPlace();
+   tablePlace=captureViewerPlace(table);
   if(!tableDialog){
      tableDialog=document.createElement('dialog');tableDialog.id='tableViewer';
      tableDialog.innerHTML='<header><strong dir="auto" id="tableViewerTitle">Table</strong><div class="table-toolbar action-bar" dir="ltr"><div class="table-views choice-chips" role="group" aria-label="Table layout"><button type="button" data-layout="cards">Cards</button><button type="button" data-layout="grid">Grid</button></div><span class="table-zoom-controls action-bar"><button type="button" class="table-fit">Fit</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></span><button type="button" class="table-close">Close</button></div><small id="tableScrollCue" class="table-scroll-cue" hidden>Scroll sideways for more columns</small></header><div class="table-scroll" tabindex="0" aria-describedby="tableScrollCue"></div>';
