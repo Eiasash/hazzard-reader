@@ -448,7 +448,7 @@ function showRestored(keys){
   if(keys.includes(HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
   readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
   dispatchEvent(new Event('hazzard-notebook-restored'));
-  HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();
+  HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();
 }
 const goBackRow=$('#goBackNotebook');
 const copyName=({at,before})=>{

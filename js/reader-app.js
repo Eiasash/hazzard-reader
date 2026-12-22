@@ -2099,14 +2099,13 @@ function refreshResume(){
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
   list.replaceChildren(...rows);shelf.hidden=!rows.length;
+  refreshBackupStatus();
   HazzardStudyHome.refresh().then(rememberAfterRender);
 }
-const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
+const LAST_BACKUP_KEY='hazzard-last-backup-v1',BACKUP_SENT_KEY='hazzard-backup-sent-v1',WEEK=7*86400000;
+const homeStores=new Set([LAST_BACKUP_KEY,BACKUP_SENT_KEY,PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
 for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
-const LAST_BACKUP_KEY='hazzard-last-backup-v1';
-const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
-const WEEK=7*86400000;
 // The last backup, read once for the Backup card: the more recent of the last sent backup
 // and the last saved file, with its kind. The line on Home counts from it.
 function lastBackup(){
@@ -2126,11 +2125,7 @@ function refreshBackupStatus(){
 }
 $('#homeBackup button').onclick=()=>loadBackup().then(backup=>backup.saveFile())
   .catch(error=>notebookStatus(HazzardHealth.plain(error,'Backup tools could not load. Try again.')));
-refreshBackupStatus();
-addEventListener('pageshow',refreshBackupStatus);
 $('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();});
-addEventListener('storage',refreshBackupStatus);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshBackupStatus()});
 // ---------- practice ----------
 
 refreshLibraryMarks();
