@@ -142,7 +142,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
     const t=e.changedTouches?.[0];if(!t)return;
     const dx=t.clientX-s.x,dy=t.clientY-s.y,dt=performance.now()-s.at;
     if(dt>650||Math.abs(dx)<60||Math.abs(dx)<=Math.abs(dy)*1.7||Math.abs(dy)>=52)return;
-    const tabs=[...chapterHeader.querySelectorAll('.chapter-switch :is(a,button)')];
+    const tabs=[...chapterHeader.querySelectorAll('.chapter-switch a')];
     const idx=tabs.findIndex(b=>b.hasAttribute('aria-current'));
     if(idx<0)return;
     const next=tabs[dx<0?idx+1:idx-1];

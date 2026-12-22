@@ -253,7 +253,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v959" integrity="sha256-d2ije13nibkyN3/PgPSJ3gN9IvtieaGRcMc45ifvuEk= sha256-dHX7wU8pTiVu+h/7oquHm8kJ1zB4C6WlTVyq6ynAFe0="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v960" integrity="sha256-Z7MmR/D69olRT7uY/kUDjD0dtMovpvF8rSWbrZuxkrg= sha256-Fl4teDaAWj7D7iSBnIbjU3OMmoCHUsisZSEqdyjU8Jc="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -588,7 +588,6 @@ body{padding-block-end:var(--tabs-height)}
 #chapterHeader>.chapter-back{white-space:nowrap;color:var(--accent)}
 .chapter-heading{display:flex;align-items:center;flex:1;min-width:0;gap:0}
 .chapter-switch{display:flex;border-radius:8px;background:var(--soft)}
-#chapterHeader .chapter-switch button{white-space:nowrap;overflow-wrap:normal;border-radius:7px;font-weight:400}
 /* Physical right edge deliberately remains right in Hebrew. */
 [data-has-flashcard]::after{content:"▣";font:var(--type-small)/1 var(--ui);vertical-align:super;margin-inline-start:.12em}
 .notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
@@ -636,7 +635,7 @@ input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--a
 body.finding #findToggle,#findBar [hidden]{display:none!important}
 .finding #reader{padding-top:160px}
 :root::highlight(page-find){background:var(--hl-yellow);color:var(--hl-ink)}
-:root::highlight(page-find-current){background:var(--action-fill,var(--accent));color:var(--on-accent)}
+:root::highlight(page-find-current){background:var(--primary-blue);color:var(--primary-text)}
 #markBar{position:fixed;z-index:8;left:0;right:0;bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height));display:flex;gap:4px;padding:2px 6px;background:var(--surface);border-top:1px solid var(--rule);font:var(--type-label) var(--ui)}
 
 /* Floating #markBar never shrinks #readerViewport. */
@@ -652,8 +651,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #appTabs svg{width:18px;height:18px}
 #chapterHeader{position:fixed;top:var(--vv-top,0px);left:var(--vv-left,0px);right:auto;width:var(--vv-width,100%);}
 .chapter-switch{flex:0 0 88px}
-#chapterHeader .chapter-switch button{min-width:44px;font-size:var(--type-small);flex:1}
-#chapterHeader .chapter-switch button:first-child{flex:1}
 #desk,#library{padding-top:60px}
 .home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px}
 .home-actions a,#resume{display:inline-flex;align-items:center;min-block-size:44px;font:600 var(--type-label)/1.3 var(--ui)}
@@ -721,8 +718,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 /* Reclaim chapter-only spacing without reducing any header tap target. */
 body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])){padding-inline:0}
 body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])) .chapter-switch{flex-basis:calc(90px * var(--fs,1))}
-body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])) .chapter-switch button:first-child{flex:0 0 calc(46px * var(--fs,1))}
-body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])):has(.study-view-tabs:not([hidden])){grid-template-columns:var(--back-column,0px) minmax(0,1fr) calc(90px * var(--fs,1)) calc(44px * var(--fs,1)) calc(44px * var(--fs,1)) var(--next-column,0px)}
 
 .reading-copy h2.callout-heading{font-family:inherit;font-size:1em;font-weight:600;line-height:inherit;margin:1.33em 0;text-wrap:wrap}
 #shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
@@ -876,7 +871,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v959</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v960</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
@@ -908,7 +903,7 @@ if(window.HazzardTodayHint){
 <section data-pane="notebook" data-title="Notebook" hidden>
   <div id="notebookFilters" class="choice-chips" role="group" aria-label="Show notebook entries"></div>
   <div class="nb-search" id="notebookSearchWrap">
-    <input id="notebookSearch" type="search" aria-label="Search notebook" placeholder="Search notebook" autocomplete="off" dir="auto">
+    <input id="notebookSearch" type="search" aria-label="Search highlights" placeholder="Search highlights" autocomplete="off" dir="auto">
     <select id="notebookColour" aria-label="Highlight colour"><option value="">All colours</option></select>
   </div>
   <p id="notebookSearchStatus" class="meta" role="status" hidden></p>

@@ -1196,7 +1196,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       if(q.officialReference)evidence.questions[q.id]=q.officialReference;
       const targets=resolveReadingTargets(q);
-      const state=stateFor(q),accepted=q.accepted||[q.c],mockUnscored=mockMode&&!isScoredMockQuestion(q),correct=!mockUnscored&&state.checked&&(state.right??accepted.includes(state.selected)),script=questionScript(q),letters=script.letters,order=optionOrder(q,bankMode);
+      const state=stateFor(q),accepted=q.accepted||[q.c],mockUnscored=mockMode&&!isScoredMockQuestion(q),correct=!mockUnscored&&state.checked&&(state.right??accepted.includes(state.selected)),script=questionScript(q),letters=script.letters,order=optionOrder(q);
       const savedArrival=arrivalId&&!reviewMode&&!timedRun()&&window.HazzardAnswerHighlights.items().some(m=>m.id===arrivalId&&m.questionId===q.id);
       const paperReview=mockMode&&!!paper?.finished&&reviewingPaper;
       // A submitted paper reveals every key and explanation. Only an actual
@@ -1410,7 +1410,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const page=host.querySelector('.mcq-page');
       if(!page)return;
       page.setAttribute('aria-busy','true');
-      const options=optionRowsHTML({q,order:optionOrder(q,bankMode),crossed:i=>crossed.has(q.id,i)});
+      const options=optionRowsHTML({q,order:optionOrder(q),crossed:i=>crossed.has(q.id,i)});
       page.innerHTML='<div class="mcq-question" data-bank-id="'+escape(id)+'">'+
         questionBody(q,questionScript(q),listButton(HazzardIcon('list')+'List'),'\u00a0',options,answerActions(true,false,false,true))+'</div>';
       window.HazzardTables?.question(page.firstElementChild,q);

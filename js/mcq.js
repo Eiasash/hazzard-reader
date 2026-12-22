@@ -483,9 +483,10 @@ window.HazzardMCQ = (() => {
     if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
-  function optionOrder(q,allowPast=true){
+  // The same order wherever the question opens, so a remembered letter stays right. A full past paper keeps the printed order.
+  function optionOrder(q){
     const order=q.o.map((_,i)=>i);
-    if((q.kind==='past'?(!allowPast||!shufflePastOptions):q.sourceType!=='Hazzard practice')||q.sourceOptionOrder||linkedOptions(q))return order;
+    if((q.kind==='past'?!shufflePastOptions:q.sourceType!=='Hazzard practice')||q.sourceOptionOrder||linkedOptions(q))return order;
     let seed=2166136261;
     for(const c of q.id)seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
     for(let i=order.length-1;i>0;i--){

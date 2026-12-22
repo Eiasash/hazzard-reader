@@ -1,5 +1,5 @@
 window.HazzardCreateMedia=reader=>{
-  const {router,BOOKMARK_KEY,loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle}=reader;
+  const {router,BOOKMARK_KEY,loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readingTopEdge,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle}=reader;
 // ---------- images: tap or double-tap to open a zoomable view ----------
  const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar action-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls action-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
 // zoomEntry: the URL of the same-URL history entry the viewer pushed (Back closes it); zoomEntryClosing: Close took it off.
@@ -29,21 +29,27 @@ function zAbout(px,py,factor){
   const next=Math.min(Math.max(1,zs.base*10),Math.max(Math.min(1,zs.base),zs.scale*factor));
   factor=next/zs.scale;zs.x=px-(px-zs.x)*factor;zs.y=py-(py-zs.y)*factor;zs.scale=next;zApply();
 }
-function captureViewerPlace(){
+// The line being read marks the place, or the picture or table itself when a link led straight to it.
+function captureViewerPlace(source){
   const surface=currentPrimaryScroller();
-  return surface&&{surface,y:surface.scrollTop,width:surface.clientWidth,headerHidden:reader.topBarHidden,
-    anchor:surface===readerScroll?visibleReadingAnchor():null,url:location.href};
+  let anchor=null;
+  if(surface&&surface===readerScroll){
+    const block=source?.closest?.('#copy .reading-table-frame,#copy figure')||source,box=block?.getBoundingClientRect?.();
+    anchor=visibleReadingAnchor()||(box?.height?{block,top:box.top,ratio:(readingTopEdge()-box.top)/box.height}:null);
+  }
+  return surface&&{surface,y:surface.scrollTop,width:surface.clientWidth,headerHidden:reader.topBarHidden,anchor,url:location.href};
 }
 function restoreViewerPlace(place){
   if(!place?.surface.isConnected||location.href!==place.url)return;
   const {surface,y,width,headerHidden,anchor}=place;
   setHeaderHidden(headerHidden);
-  if(surface.clientWidth!==width&&anchor)holdReadingAnchor(anchor);
+  // A turned phone or a snapped window has laid the page out again, so a pixel position no longer names the place.
+  if(anchor&&(surface.clientWidth!==width||Math.abs(surface.scrollTop-y)>1))holdReadingAnchor(anchor);
   else surface.scrollTop=y;
   if(surface===readerScroll){reader.lastReaderY=surface.scrollTop;}
   scrollPositions.set(surface,{y:surface.scrollTop,from:surface.scrollTop});
 }
-window.HazzardViewerPlace={capture:captureViewerPlace,restore:restoreViewerPlace};
+window.HazzardViewerPlace={capture:captureViewerPlace,restore:restoreViewerPlace,leave:leaveViewer};
 function openZoom(src){
    const record=tableRecords.get(src),isTable=!!record;
    const url=new URL(location.href);
@@ -54,7 +60,7 @@ function openZoom(src){
    }
    printedZoomId=isTable?record.tableId:null;zoomEntry=null;
    if(zoom.open)zoom.close();
-   zoomPlace=captureViewerPlace();
+   zoomPlace=captureViewerPlace(src);
   const stage=zoom.querySelector('.zoom-stage');stage.replaceChildren();
   const label=src.getAttribute('alt')||src.querySelector(':scope>title')?.textContent||src.getAttribute('aria-label')||'Zoomed figure';
    const title=zoom.querySelector('.zoom-title');
@@ -135,18 +141,15 @@ zoomBar.addEventListener('touchend',e=>{
   e.preventDefault();tap.button.click();
 },{passive:false});
 zoom.addEventListener('cancel',e=>{e.preventDefault();closeZoom(false)});
-// The viewer may be loaded after the router. Dismiss the previous view
-// before the router restores a destination, including on Forward.
-// Leaving the viewer's own entry (Close, the phone's Back or the back gesture) only closes the picture: no listener
-// added after this one (the router's Back-inside-a-set step, a re-render) sees it, so the same question stays at its scroll.
-addEventListener('popstate',e=>{
+// The router asks this first on every Back and Forward, before it restores a screen. True means the viewer's own entry
+// was left (Close, the phone's Back or the back gesture): only the picture closes and the page stays where it was.
+function leaveViewer(){
   const own=zoomEntry!==null&&location.href===zoomEntry&&(zoomEntryClosing||zoom.open);
   zoomEntryClosing=false;zoomEntry=null;
-  // Forward can restore a printed viewer before popstate reaches this
-  // listener. Close only the viewer belonging to the page we left.
+  // Close only the viewer belonging to the page we left.
   if(zoom.open&&(!printedZoomId||zoomPlace?.url!==location.href))closeZoom(true);
-  if(own)e.stopImmediatePropagation();
-},{capture:true});
+  return own;
+}
 addEventListener('resize',()=>{if(zoom.open){if(printedZoomId)zApply();else zFit();}});
 zoom.addEventListener('lostpointercapture',rememberPrintedZoom);
 addEventListener('pagehide',rememberPrintedZoom);
@@ -595,7 +598,7 @@ function showTable(table){
      const {hazzardSnapshot,...state}=history.state||{};
      router.commitUI(url,{...state,readerTable:true,tableVisit:null},false);
    }
-   tablePlace=captureViewerPlace();
+   tablePlace=captureViewerPlace(table);
   if(!tableDialog){
      tableDialog=document.createElement('dialog');tableDialog.id='tableViewer';
      tableDialog.innerHTML='<header><strong dir="auto" id="tableViewerTitle">Table</strong><div class="table-toolbar action-bar" dir="ltr"><div class="table-views choice-chips" role="group" aria-label="Table layout"><button type="button" data-layout="cards">Cards</button><button type="button" data-layout="grid">Grid</button></div><span class="table-zoom-controls action-bar"><button type="button" class="table-fit">Fit</button><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></span><button type="button" class="table-close">Close</button></div><small id="tableScrollCue" class="table-scroll-cue" hidden>Scroll sideways for more columns</small></header><div class="table-scroll" tabindex="0" aria-describedby="tableScrollCue"></div>';

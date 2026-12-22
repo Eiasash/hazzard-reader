@@ -218,6 +218,8 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 :root {--app-column:100%;--app-gutter:var(--s4)}
 @media(min-width:900px) {
   :root {--app-gutter:24px}
+}
+@media(min-width:700px) {
   /* Keep the outer column and panel space. Centre the reading surface
      at a measure that scales with the selected body type. */
   body :is(.reading-copy:not(.drug-index),#cramBody,#mcqViewport .mcq-question) {

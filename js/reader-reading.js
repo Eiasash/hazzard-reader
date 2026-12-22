@@ -15,7 +15,7 @@ window.HazzardCreateReadingTools=host=>{
     scrollPositions, setHeaderHidden, readerScrollSize, resumeReadingPlace, scrollFromReadingGutter, articleCache,
     articleInfo, bookBuildInfo, maxCachedArticles, evictCachedArticle,
     disposeQuestions, loadReadingModules, HazzardRevisionFocus,
-    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, openChapter, currentPrimaryScroller, expectUserScroll, desktopPersistentBars
+    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, currentPrimaryScroller, expectUserScroll, desktopPersistentBars
   }=host;
 // Chrome starts native middle-button scrolling on the page surface, but not
 // on links or inside the independently navigable Sections list.
@@ -104,10 +104,10 @@ function chapterNavigation(mcq){
     modes.append(tab);
   }
   if(manifestChapters.some(c=>String(c.number)===study)){
-    const questions=document.createElement('button');
+    const questions=document.createElement('a');
     questions.innerHTML=HazzardIcon('question')+'Questions';
-    questions.dataset.chapterQuestions='';
-    questions.onclick=()=>openChapter(study,{view:'questions',...(viaPractice?{via:'practice'}:{})});if(currentMode==='questions')questions.setAttribute('aria-current','page');
+    questions.href='?chapter='+encodeURIComponent(study)+'&view=questions'+(viaPractice?'&via=practice':'');
+    if(currentMode==='questions')questions.setAttribute('aria-current','page');
     modes.append(questions);
   }
   const sequence=isStudy?summaryChapters():orderedChapters;

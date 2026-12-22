@@ -4,14 +4,14 @@ body #chapterHeader #headerNotebook,body #chapterHeader #findToggle {
   position:absolute; top:0; margin:0!important; height:var(--header-row)!important; border:0!important;
   border-radius:0!important; background:transparent!important; box-shadow:none!important;
 }
-body #chapterHeader #navBack {left:2px}
-html body #chapterHeader #headerNotebook:not([hidden]) {right:4px;left:auto;position:absolute!important;display:inline-flex!important}
+body #chapterHeader #navBack {left:calc(var(--bar-edge) + 2px)}
+html body #chapterHeader #headerNotebook:not([hidden]) {right:calc(var(--bar-edge) + 4px);left:auto;position:absolute!important;display:inline-flex!important}
 html body #chapterHeader #headerNotebook[hidden] {display:none!important}
 html body #chapterHeader .nav-trail-btn:not([hidden]) {border:0!important;border-radius:0!important}
 body #chapterHeader #findToggle {left:auto;}
-body #chapterHeader #navForward {left:auto;right:4px}
-html body #chapterHeader:has(>#navForward:not([hidden])) #headerNotebook:not([hidden]) {right:48px}
-body #chapterHeader:has(>#navForward:not([hidden])) #findToggle {left:46px;right:auto}
+body #chapterHeader #navForward {left:auto;right:calc(var(--bar-edge) + 4px)}
+html body #chapterHeader:has(>#navForward:not([hidden])) #headerNotebook:not([hidden]) {right:calc(var(--bar-edge) + 48px)}
+body #chapterHeader:has(>#navForward:not([hidden])) #findToggle {left:calc(var(--bar-edge) + 46px);right:auto}
 body:has(#panel[open][data-current-pane=contents]) #chapterHeader.study-header .chapter-heading {grid-area:auto}
 body #chapterHeader .nav-trail-btn:disabled {opacity:.35}
 body:not(.nav-page-open):not(.flashcards-open):not(.statistics-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]):has(.chapter-switch:not([hidden])) {
@@ -30,7 +30,7 @@ body #chapterHeader.study-header nav.chapter-switch:not([hidden]) {
   position:static;width:100%;padding:0;display:flex!important;
   align-items:stretch; justify-content:center; gap:clamp(2px,2vw,28px);
 }
-:root[data-text-size] body #chapterHeader.study-header nav.chapter-switch :is(a,button) {
+:root[data-text-size] body #chapterHeader.study-header nav.chapter-switch a {
   display:inline-flex; align-items:center; justify-content:center; gap:.3em; padding:2px 4px;
   min-height:36px!important; min-block-size:36px!important; font:500 var(--type-control)/1.25 var(--ui);
   text-decoration:none!important; background:none!important; border:0; border-radius:0; color:var(--muted)!important;
@@ -47,7 +47,7 @@ body #chapterHeader.study-header nav.chapter-switch:not([hidden]) {
     display:grid!important;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);
     gap:2px;width:100%;overflow:visible;
   }
-  :root[data-text-size] body #chapterHeader.study-header nav.chapter-switch:not([hidden]) :is(a,button){
+  :root[data-text-size] body #chapterHeader.study-header nav.chapter-switch:not([hidden]) a{
     display:flex;flex-direction:column;gap:2px;padding:0 2px;margin:0;
     width:100%!important;min-width:0!important;min-inline-size:0!important;
     min-block-size:42px!important;min-height:42px!important;font-size:var(--type-label);

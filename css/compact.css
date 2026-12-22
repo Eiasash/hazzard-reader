@@ -37,7 +37,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-explanation,.sim-page .mcq-explanation{margin:8px 0 0;padding:8px 12px 10px;border:0;border-radius:10px}
 :is(#mcqViewport,.sim-page) :is(.mcq-ref-bar,.mcq-citations){color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.7 var(--ui);overflow-wrap:anywhere}
 #mcqViewport .mcq-explanation p.mcq-ref-bar{margin:8px 0 0;padding-block-start:4px;border-block-start:1px solid var(--rule)}
-#mcqViewport .mcq-citations{margin:0;padding:0 12px;border:0}
+#mcqViewport .mcq-citations{margin:0;padding:0;border:0}
 #mcqViewport .mcq-citations>:is(p,div){margin:2px 0}
 #mcqViewport .mcq-citations .mcq-source-row{display:block}
 /* Links in the line are plain coloured text; the padding gives each a 32 px tap box without moving the line. */

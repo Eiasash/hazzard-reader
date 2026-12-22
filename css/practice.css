@@ -259,6 +259,5 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 #copy li:has(> a[data-split-link]) {min-block-size:44px;align-content:center}
 /* v449 Slimmer controls on phones: 36-38 px instead of 44 px, text unchanged. */
 @media(max-width:999px),(pointer:coarse){
-  html body #chapterHeader.study-header .chapter-switch button{min-block-size:38px!important;min-height:38px!important;height:38px!important}
   html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }

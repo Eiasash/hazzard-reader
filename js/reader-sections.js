@@ -546,7 +546,8 @@ window.HazzardSections = (() => {
         const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';
         const head=document.createElement('header');head.append(label,hide);
         outline.append(head,links);
-        outline.addEventListener('wheel',scrollFromReadingGutter,{passive:false});
+        // The wheel scrolls a list that is longer than the window. Over a short one it scrolls the text.
+        outline.addEventListener('wheel',event=>{if(links.scrollHeight<=links.clientHeight+1||!links.contains(event.target))scrollFromReadingGutter(event);},{passive:false});
         disposers.push(addPanelHandle(outline,'sections'));
         hide.onclick=()=>{setPanelPreference('sectionsHidden',true);layout();};
          outlineSlot=document.createElement('div');outlineSlot.className='section-outline-slot';

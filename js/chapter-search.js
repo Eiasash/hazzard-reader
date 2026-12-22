@@ -309,7 +309,8 @@ function renderLibraryHits(rows,host,groups){
         for(const row of hits){
           const item=notebookElement('li'),link=notebookElement('a');
           link.href=row.href;
-          const tag=notebookElement('span','search-source',row.source);
+          // A table's own caption names it, so its tag says which view the row opens.
+          const tag=notebookElement('span','search-source',row.tableCaption&&/^Table\s+\d/i.test(row.text)?row.view:row.source);
           if(row.title){link.title=row.title;tag.setAttribute('aria-label',row.source+' · '+row.title);}
           const snippet=notebookElement('span','search-snippet');
           const {at,length}=row.hit,text=row.text;
@@ -327,8 +328,7 @@ function renderLibraryHits(rows,host,groups){
             mark.dir='auto';
             snippet.append(before,mark,after);
           }
-          if(!row.tableCaption||!/^Table\s+\d/i.test(text))link.append(tag);
-          link.append(snippet);item.append(link);batch.append(item);
+          link.append(tag,snippet);item.append(link);batch.append(item);
         }
         list.append(batch);
       };
@@ -491,7 +491,7 @@ function showLibrarySearch(active){
         const original=blocks[table.anchor],term=original.slice(0,70);
         const dest={q:term,excerpt:original.slice(0,160),offset:0,partial:true};
         add({...info,text,hit:captionHit&&captionHit.partial===hit.partial?captionHit:{...hit,at:0,length:0},
-          heading:true,number:true,source:'Table',href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest)),tableCaption:true});
+          heading:true,number:true,source:'Table',href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest)),tableCaption:true,view:/s$/.test(id)?'Summary':'Book'});
       }
      }
      source('Book and summary search',key=>readingJSON('data/search/'+key+'.json'),pages=>{

@@ -37,12 +37,6 @@ body #chapterHeader.study-header .chapter-switch{
   display:flex;align-items:center;justify-content:flex-start;gap:8px;margin:0;padding:0;
   background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important
 }
-:root[data-text-size] body #chapterHeader.study-header .chapter-switch button{
-  display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto!important;
-  min-inline-size:44px!important;min-block-size:44px!important;min-height:44px!important;height:auto!important;width:auto!important;padding:0 5px;margin:0;
-  color:var(--muted)!important;background:transparent!important;border:0!important;border-radius:0!important;
-  box-shadow:none!important;font:400 var(--type-control)/1.35 var(--ui);text-decoration:none!important
-}
 :is(#copy,#cramBody) .reading-plain {font-weight:400}
 :is(#copy,#cramBody) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
 #copy .reading-section-footer:not(:has(>.reading-sources:not([hidden]))) {margin-block:0}

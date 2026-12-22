@@ -346,7 +346,10 @@ window.HazzardRouter=(()=>{
     addEventListener('pagehide',event=>{
       if(!rendering)saveCurrentSnapshot(location.href);
     });
-    addEventListener('popstate',()=>restoreEntry(false));
+    addEventListener('popstate',event=>{
+      if(window.HazzardViewerPlace?.leave())event.stopImmediatePropagation();
+      else restoreEntry(false);
+    });
     addEventListener('pageshow',event=>{if(event.persisted)restoreEntry(true);});
     document.addEventListener('click',event=>{
       const link=event.target.closest?.('a[href]');

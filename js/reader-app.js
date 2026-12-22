@@ -318,13 +318,6 @@ bottomSlot.append(appTabs);document.body.append(bottomSlot,markBar,undoToast);
 const savedTick=document.createElement('div');savedTick.id='savedTick';savedTick.setAttribute('role','status');savedTick.hidden=true;document.body.append(savedTick);
 function showSaved(message='✓ Saved'){if(panel?.open&&panel.dataset.currentPane==='notebook'&&/Removed/.test(message))return;savedTick.textContent=message;savedTick.hidden=false;HazzardTransient.arm('#savedTick',()=>savedTick.hidden=true)}
 let contentsTargets=[];
-// Display-only: book page markers become a small inline tag, and a paragraph the
-// page break cut mid-sentence is joined back into one paragraph.
-function openChapter(chapter,opts={}){
-  const url=new URL(location.href);url.search='';url.hash=opts.hash||'';url.searchParams.set('chapter',chapter);
-  for(const key of ['view','source','n','resume','via','focus'])if(opts[key])url.searchParams.set(key,opts[key]);
-  return router.go(url);
-}
 const readerScroll=$('#readerScroll');
 const readerActions=document.createElement('div');
 readerActions.id='readerActions';readerScroll.after(readerActions);
@@ -338,7 +331,7 @@ const sizes=['small','medium','large'];
 const markColours=HazzardStorage.colours;
 
 let colour='yellow',erasing=false,size='small',anchor=null;
-let closingHistory=false,queuedOpen=null,queuedChapter=null,outsideStarted=false,currentView='reader',afterReturn=null;
+let closingHistory=false,queuedOpen=null,outsideStarted=false,currentView='reader',afterReturn=null;
 let unitMap=new Map();
 // Load reading metadata only for a reading page, once per document.
 let readingPage=false;
@@ -384,7 +377,7 @@ function loadReadingTools(){
     scrollPositions, setHeaderHidden, readerScrollSize, resumeReadingPlace, scrollFromReadingGutter, articleCache,
     articleInfo, bookBuildInfo, maxCachedArticles, evictCachedArticle,
     disposeQuestions, loadReadingModules, HazzardRevisionFocus,
-    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, openChapter, currentPrimaryScroller, expectUserScroll, desktopPersistentBars,
+    READING_KEY, manualRead, refreshReadState, writeJSON, summaryChapters, summaryId, chapterHeader, currentPrimaryScroller, expectUserScroll, desktopPersistentBars,
     get launchParams(){return launchParams;},
     get requestedChapter(){return requestedChapter;}, set requestedChapter(value){requestedChapter=value;},
     get currentMode(){return currentMode;},
@@ -625,7 +618,7 @@ function closeStatistics(){
 async function renderStatistics(pane=null,snap=null){
   await HazzardLoadScript('js/stats.js');
    const screen='Questions & progress';
-   setPageTitle(screen);
+   setPageTitle(screen);readingTools?.dismissMarkBar();
   const title=$('#chapterHeaderTitle');
   statisticsTitle||={text:title.textContent,title:title.title,label:title.getAttribute('aria-label')||'',disabled:title.disabled,panel:title.dataset.panel,controls:[...document.querySelectorAll('#findToggle')].map(n=>[n,n.hidden])};
    title.textContent=title.title=screen;title.setAttribute('aria-label',screen);title.disabled=true;title.removeAttribute('data-panel');title.removeAttribute('aria-expanded');
@@ -805,7 +798,7 @@ function rememberAnchor(){
   }
 }
 addEventListener('resize',()=>{
-  if(anchorWidth!==innerWidth){anchorWidth=innerWidth;resizeGuardUntil=performance.now()+260;viewport();syncHeaderHeight();if(!document.querySelector('dialog:modal'))holdReadingAnchor(lastReadingAnchor||(readerScroll.scrollTop>=1?visibleReadingAnchor():null));}
+  if(anchorWidth!==innerWidth){anchorWidth=innerWidth;resizeGuardUntil=performance.now()+260;viewport();syncHeaderHeight();holdReadingAnchor(lastReadingAnchor||(readerScroll.scrollTop>=1?visibleReadingAnchor():null));}
 });
 function preserveLayout(change){
   const anchor=visibleReadingAnchor()||lastReadingAnchor;
@@ -833,7 +826,6 @@ applyDisplay();window.visualViewport?.addEventListener('resize',viewport);window
 // The address behind a button that goes somewhere: Ctrl+click and the middle button open it in a new tab.
 function buttonHref(btn){
   if(btn.dataset.tab)return tabRoots[btn.dataset.tab]||'';
-  if(btn.hasAttribute('data-chapter-questions')&&cid){const base=baseChapterId(cid);return '?chapter='+(base==='law'?'laws':base==='articles'?base:base+'s')+'&view=questions';}
   if(btn.dataset.jump&&readingPage&&cid&&btn.dataset.jump!=='copy')return '?chapter='+encodeURIComponent(cid)+'#'+encodeURIComponent(btn.dataset.jump);
   return '';
 }
@@ -873,6 +865,11 @@ $('#closePanel').onclick=()=>{
   if(panel.open&&panel.dataset.primary!=='true')focusAfterPanelClose=(panel.dataset.currentPane==='contents'?$('#chapterHeaderTitle'):anchor)||$('#chapterHeaderTitle');
   closePanel();
 };
+// Chrome would start its own middle-button scrolling here and never report the click.
+document.addEventListener('mousedown',e=>{
+  const b=e.button===1&&e.target.closest?.('button');
+  if(b&&buttonHref(b))e.preventDefault();
+});
 document.addEventListener('auxclick',e=>{
   if(e.button!==1||e.defaultPrevented)return;
   const b=e.target.closest('button');if(!b)return;
@@ -1428,7 +1425,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)flushPendin
 let media;
 function loadMedia(){
   return media||Promise.all([loadReadingTools(),scripts(['reader-text-key','reader-media'])]).then(()=>media ||= HazzardCreateMedia({
-    router,BOOKMARK_KEY,loadReadingImage:readingTools.loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle,
+    router,BOOKMARK_KEY,loadReadingImage:readingTools.loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readingTopEdge,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle,
     get copy(){return copy;},
     get cid(){return cid;},
     get readingPage(){return readingPage;},
@@ -2666,7 +2663,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   else if(media?.dialog?.open)media.dialog.close();
   if(launchParams.get('info')==='1')readingTools?.showChapterInfo();else document.getElementById('chapterInfo')?.close();
   if(afterReturn){const run=afterReturn;afterReturn=null;run();}
-  if(queuedChapter){const next=queuedChapter;queuedChapter=null;openChapter(next.chapter,next.opts);}
   if(queuedOpen){const next=queuedOpen;queuedOpen=null;openPanel(next.name,next.trigger);}
   if(!isCurrent())return;
   activeURL=url.href;syncQuestionReturn();syncTabs();syncMarkingUI();viewport();

@@ -166,7 +166,6 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 #chapterHeader.study-header .chapter-heading{flex:1;min-inline-size:0}
 #chapterHeader.study-header .chapter-switch:not([hidden]){flex:0 0 auto!important;width:auto;}
 body:has(dialog:modal,.question-search:not([hidden])) #chapterHeader .chapter-switch{display:none}
-#chapterHeader.study-header .chapter-switch button{flex:none!important;}
 @media(max-width:375px){
   #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){padding-inline:0!important;gap:0}
 }

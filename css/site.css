@@ -34,7 +34,7 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #library .chapter-search-label{grid-column:1/-1;width:100%;font-weight:600}
 #redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
 /* Quick revision: the Summary page showing only the exam list, the key points and the memory aids. */
-#chapterHeader .chapter-switch button:focus-visible,#desk a:focus-visible,#library :is(input,a,button):focus-visible,#panel :is(a,button,summary):focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+#desk a:focus-visible,#library :is(input,a,button):focus-visible,#panel :is(a,button,summary):focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 
 #library>.route-heading{display:block}
 
@@ -45,7 +45,6 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
    counts that never clip, matched headline tiles (Eias, 06.12). */
 
 /* Quick revision | Full summary: one two-part switch on both views; chapter tabs easier to read (v442). */
-body #chapterHeader.study-header .chapter-switch button{color:var(--muted);font:600 var(--type-control)/1.15 var(--ui)}
 
 /* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
 #copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
