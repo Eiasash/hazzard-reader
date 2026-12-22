@@ -80,6 +80,8 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#
     font:600 var(--type-control)/1.35 var(--ui)!important;cursor:pointer;overflow-wrap:anywhere;
   }
 }
+body #panel #cramNumbers>details.cram-card {margin-block:0}
+body #panel :is(#cramBody,#revisionCards) .reading-section-footer>details.reading-sources {border:0}
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
 }

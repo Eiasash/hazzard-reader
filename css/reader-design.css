@@ -117,7 +117,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   padding-block:calc(var(--active-header-height,48px) + 4px) calc(var(--tabs-height) + 14px);
 }
 #panel [data-pane=practice] .practice-due,
-#desk .practice-due {
+#desk .practice-due:not([hidden]) {
   display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
   height:auto;block-size:auto;min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
 #panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
