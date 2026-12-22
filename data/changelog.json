@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v960",
+      "date": "2026-12-22",
+      "changes": [
+        "Practice: 380 questions gave their answer away, in the last line or through choices that could not be right. They are rewritten, so the case itself has to be worked out.",
+        "Most of them are in Delirium, Incontinence, Heart Failure, Falls, Major Depression, Parkinson Disease, Diabetes Mellitus, Prescribing, Israeli law and the required articles. The rest are spread over most other chapters.",
+        "The medical point behind each answer is unchanged, and the explanations match the new cases. If you had answered one, it can come up once more.",
+        "Past exam questions are unchanged."
+      ]
+    },
+    {
       "version": "v959",
       "date": "2026-12-22",
       "changes": [
