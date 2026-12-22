@@ -109,11 +109,6 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
   font:600 var(--type-small)/1 var(--ui);font-variant-numeric:tabular-nums;vertical-align:text-bottom;
   background:var(--badge-ink);color:var(--hl-ink);user-select:none;-webkit-user-select:none}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
-.number-switch-label {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.number-switch {width:27px;height:16px;flex:none;border-radius:12px;border:1px solid var(--control);background:var(--soft);display:flex;align-items:center;padding:2px}
-.number-switch::after {content:'';width:10px;height:10px;border-radius:50%;background:var(--muted)}
-#penNumbers[aria-checked="true"] .number-switch {justify-content:flex-end;background:var(--action-fill,var(--accent));border-color:var(--accent)}
-#penNumbers[aria-checked="true"] .number-switch::after {background:var(--surface)}
 .edition-note {margin-block:var(--s2);border-block:1px solid var(--rule)}
 .edition-note>summary {padding:8px 4px;min-height:44px;align-content:center;cursor:pointer;font:600 var(--type-label)/1.35 var(--ui);color:var(--accent)}
 .edition-note>.note {margin:0 0 8px;padding:4px;border:0}
@@ -238,6 +233,8 @@ body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--v
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}
 .mcq-explanation [data-prior-excerpt] [data-marked]{background:var(--mark-colour);color:var(--hl-ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;color:var(--ink);text-decoration:underline var(--underline-red)}
+#copy>.earlier-text{margin-block:var(--s4);color:var(--muted)}
+#copy>.earlier-text>p{margin:0 0 .7em;padding-inline-start:.7em;border-inline-start:3px solid var(--mark-colour,var(--underline-red));font-size:var(--type-label)}
 body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-open #desk{display:none}
 
 [data-bidi-edge="both"]{direction:ltr;unicode-bidi:isolate}

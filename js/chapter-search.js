@@ -187,6 +187,21 @@ const clinicalAliases = new Map([
 // Hyphens and quotation marks vary in Hebrew typing: אי-ספיקת לב, מלר"ד.
 const aliasFor=query=>clinicalAliases.get(query.toLowerCase().replace(/[-\u05be\u2013]/g,' ').replace(/["'\u05f3\u05f4]/g,'').trim());
 let librarySearch,chapterListY=null,libraryQuestions;
+// A search left for this long is over: the chapter list opens instead.
+const SEARCH_KEPT=4*3600000,searchOver=at=>!(Date.now()-at<SEARCH_KEPT);
+// The library screen to restore: from this visit's snapshot, else the last search on this device.
+function savedLibrary(snapshot){
+  const saved=snapshot?.library||HazzardScreenResume.get('chapters');
+  if(!saved?.query?.trim()||!searchOver(snapshot?.library?snapshot.capturedAt:saved.at))return saved;
+  HazzardScreenResume.set('chapters',null);
+  return null;
+}
+let hiddenAt=0;
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){hiddenAt=Date.now();return;}
+  const input=$('#chapterSearch');
+  if(hiddenAt&&searchOver(hiddenAt)&&reader.currentView==='library'&&input.value.trim()){input.value='';input.oninput();}
+});
 // Keep the filter only for this search visit, including Back from a result.
 // The search query and its scopes have their own persisted snapshot.
 function libraryQuestionFilter(active){
@@ -222,7 +237,7 @@ function setLibrarySearch({scopes=[]}){
 setLibrarySearch({});
 function rememberLibrarySearch(includePosition=false){
   const query=$('#chapterSearch').value;
-  const state=query.trim()?{query,scopes:librarySearch.scopes}:null;
+  const state=query.trim()?{query,scopes:librarySearch.scopes,at:Date.now()}:null;
   if(state&&includePosition){
     state.groups=Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
     state.windowY=scrollY;state.listY=chapterListY;state.topBarHidden=reader.topBarHidden;
@@ -558,6 +573,6 @@ $('#chapterSearch').oninput=()=>{
   rememberLibrarySearch();
   searchTimer=setTimeout(searchChapters,65);
 };
-  return {routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
+  return {savedLibrary,routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
     get options(){return librarySearch;},get listY(){return chapterListY;},set listY(y){chapterListY=y;}};
 };

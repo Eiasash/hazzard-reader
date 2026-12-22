@@ -10,7 +10,6 @@ window.HazzardCreateNotebook=reader=>{
   const pane=$('[data-pane="notebook"]'),host=$('#notebookChapterList'),search=$('#notebookSearch'),
     colours=$('#notebookColour'),modes=$('#notebookFilters'),status=$('#notebookSearchStatus'),
     empty=$('#notebookEmpty'),notice=$('#notebookLoadNotice'),undo=$('#notebookUndo');
-  const archivedLabel='Saved text from an earlier version';
   const modeLabels={highlights:'Highlights',notes:'Notes',places:'Saved places',tables:'Tables'};
   const compact=s=>String(s||'').replace(/\s+/gu,' ').trim();
   const clean=s=>compact(s).replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+([.,;:])/gu,'$1');
@@ -282,7 +281,7 @@ window.HazzardCreateNotebook=reader=>{
         const [ch,title]=notebookQuestionGroup(q,articles,sources);
         const heading=description(q);
         add(ch,{kind,ch,item,id:item.id,qid:id,heading,unplaced:!!q?.retired,
-          title:kind==='note'?[item.rule,HazzardPlan.noteTag(item)].filter(Boolean).join(' · '):''},title);
+          title:kind==='note'?item.rule:''},title);
       }
       for(const item of answers)question(item.questionId,item,'answer');
       for(const item of errors)question(item.id,item,'note');
@@ -417,10 +416,10 @@ window.HazzardCreateNotebook=reader=>{
     if(r.kind==='note'){
       const prior=HazzardPlan.errorFor(r.qid);
       if(!prior||prior.at!==r.item.at)changed();
-      HazzardPlan.setError(r.qid,{tag:'',rule:''});HazzardMCQ.clearFailedErrorNote(r.qid);
+      HazzardPlan.setError(r.qid,'');HazzardMCQ.clearFailedErrorNote(r.qid);
       return ()=>{
         if(HazzardPlan.errorFor(r.qid))changed();
-        HazzardPlan.setError(r.qid,prior);
+        HazzardPlan.setError(r.qid,prior.rule);
       };
     }
     const saved=()=>HazzardStorage.readProtected(BOOKMARK_KEY,()=>[]);
@@ -572,7 +571,7 @@ window.HazzardCreateNotebook=reader=>{
     if(older.length){
       const archive=el('details','nb-originals');
       archive.id=box.id+'-originals';
-      archive.append(groupHeading(archivedLabel,older.length));
+      archive.append(groupHeading(HazzardAnswerHighlights.EARLIER_TEXT,older.length));
       appendRows(archive,older);archive.open=searching||openSections.has(archive.id);
       content.append(archive);
     }

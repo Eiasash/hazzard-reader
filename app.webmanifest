@@ -6,6 +6,18 @@
   "display": "standalone",
   "theme_color": "#f7f6f1",
   "background_color": "#f7f6f1",
+  "shortcuts": [
+    {
+      "name": "Today",
+      "url": "./?chapter=bank&review=1&today=1",
+      "icons": [{"src": "icons/hazzard-192.png", "sizes": "192x192", "type": "image/png"}]
+    },
+    {
+      "name": "Next questions",
+      "url": "./?chapter=bank&review=1&today=1&bonus=1",
+      "icons": [{"src": "icons/hazzard-192.png", "sizes": "192x192", "type": "image/png"}]
+    }
+  ],
   "icons": [
     {
       "src": "icons/hazzard-192.png",
