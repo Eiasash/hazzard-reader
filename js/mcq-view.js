@@ -1,5 +1,5 @@
 /* Question directories, daily practice and test interaction. */
-window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,resumeTodayBonus,nextChapterQuestions,readOnlyChapter=false,restoringScreen=false},dependencies){
+window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,onHeader,openImage,openNextSet,nextChapterQuestions,readOnlyChapter=false,restoringScreen=false},dependencies){
   const {
     KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
@@ -653,9 +653,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     }
     // Next questions on a finish card: the set still open (it continues), else the size of a new draw.
     function nextSetSize(){
-      const open=!bonusMode||overdueMode?resumeTodayBonus?.(true):null;
-      const givenInSet=id=>{const a=answers.get(currentId(id));return open.next&&a?.checked&&a.at>=(open.at||0);};
-      const left=open?open.ids.filter(id=>!open.answers[id]?.checked&&!givenInSet(id)).length:0;
+      const left=!bonusMode||overdueMode?openNextSet?.()?.left:0;
       return left?{count:left,open:true}:{count:Math.min(NEXT_SIZE,nextPool(items).length),open:false};
     }
     function rememberReviewPosition(index){
@@ -1005,12 +1003,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         failedEditor=notes.dirty.closest('[data-error-log]');
         notes.dirty=null;
       }
-      // A timed test this page did not start or resume, still running, was left without its pause reaching storage (the
-      // system closed the app before Chrome saved the hide-time write): it pauses at its last saved moment, so the time
-      // away is not counted and the time left matches the answers kept.
-      if(loaded&&mockMode&&paper&&!paper.finished&&HazzardMCQView.liveTimer!==HazzardPlan.paperId(paper.ids)){
-        const t=HazzardPlan.timer(),at=Math.min(Math.max(Number(paper.at)||0,Number(t?.at)||0)||Date.now(),Date.now());
-        if(t&&t.paperId===HazzardPlan.paperId(paper.ids)&&!t.done&&!t.pausedAt&&t.limit-(at-t.start)/1000>0)HazzardPlan.pauseTimer(t.paperId,true,at);
+      // A timed test this page did not start or resume stays paused where it stopped (HazzardMCQ.stoppedTest).
+      if(loaded&&mockMode&&paper){
+        const id=HazzardPlan.paperId(paper.ids),stopped=HazzardMCQ.stoppedTest(paper);
+        if(stopped&&HazzardMCQView.liveTimer!==id)HazzardPlan.pauseTimer(id,true,stopped.at);
+        // The Paused row on Practice is the reader's own resume of that one pause: the question opens with the clock going on.
+        if(stopped&&history.state?.resumePaused===stopped.at)resumeTimed();
       }
       if(loaded&&expiredTimedPaper()&&!finishError)finishTimed(false);
       if(mockMode&&finishError){
@@ -1488,6 +1486,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            if(bonusMode){
              // The set open in this entry continues (a Bonus set from before Next questions included); otherwise
              // Overdue reviews takes every overdue review and Next questions draws a new set.
+             // A link of its own (the app icon's Next questions) carries no set: the one still open goes on.
+             const open=!overdueMode&&!history.state?.bonusBatch&&openNextSet?.();
+             if(open)HazzardScreenResume.keep({bonusBatch:open.state.bonusBatch,todaySession:open.state.todaySession,reviewView:open.state.reviewView});
              const saved=history.state?.bonusBatch;
              try{
                reviewBatch=overdueMode?(saved?.day===HazzardReview.day()&&saved.overdue?saved:pick('overdue',{items})):
@@ -1746,6 +1747,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),true);
       return true;
     }
+    function resumeTimed(){
+      HazzardMCQView.liveTimer=HazzardPlan.paperId(paper.ids);
+      HazzardPlan.pauseTimer(HazzardMCQView.liveTimer,false);
+    }
     let pausedOnHide=false;
     listen(window,'pagehide',()=>{flushErrorRule();saveView();if(pauseTimed())pausedOnHide=true;});
     listen(document,'visibilitychange',()=>{
@@ -1809,7 +1814,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(action==='next-questions'&&todayMode){
          flushErrorRule();pinnedQuestionId=null;crossed.clear();
          // Next questions from Today or Overdue reviews: the set still open continues, else a new one opens.
-         if(!bonusMode||overdueMode){if(!(nextSetSize().open&&resumeTodayBonus?.()))HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
+         if(!bonusMode||overdueMode){HazzardRouter.go('?chapter=bank&review=1&today=1&bonus=1');return;}
          try{reviewBatch=pick('next',{items,topics:todayTopicData});}
          catch(error){refuse(error.message);return;}
          rememberReviewBatch();
@@ -1843,7 +1848,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(action==='start'){const count=host.querySelector('#testQuestionCount');if(count&&!count.reportValidity())return;if(count)settings.length=count.valueAsNumber;newPaper();return;}
        if(action==='builder'){flushErrorRule();building=true;reviewingPaper=false;paperConfirm=null;paperConfirmTrigger=null;const url=new URL(location.href);url.searchParams.delete('run');url.searchParams.delete('n');HazzardScreenResume.keep({mcqReviewingPaper:false},url);render();host.scrollTop=0;return;}
        // Resume on the Create a test screen is the reader's own resume: the clock restarts.
-       if(action==='resume'&&paper&&!paper.finished){HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);HazzardMCQView.liveTimer=HazzardPlan.paperId(paper.ids);}
+       if(action==='resume'&&paper&&!paper.finished)resumeTimed();
        if(action==='resume'&&building){
          const url=new URL(location.href);url.searchParams.delete('n');url.searchParams.set('run','1');
          HazzardRouter.go(url,{state:{mcqReviewingPaper:false}});return;
@@ -1904,7 +1909,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         return;
       }
       if(action==='resume-timed'){
-        HazzardPlan.pauseTimer(HazzardPlan.paperId(paper.ids),false);HazzardMCQView.liveTimer=HazzardPlan.paperId(paper.ids);render();return;
+        resumeTimed();render();return;
       }
       if(action==='leave-paper'){
         pauseTimed();

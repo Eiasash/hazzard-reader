@@ -2,8 +2,8 @@
    Nothing here reads or rewrites an older key. With no exam date, nothing is capped. */
 window.HazzardPlan = (() => {
   const KEY = 'hazzard-study-plan-v1';
-  const TAGS = [['fact', 'Didn’t know it'], ['number', 'Number or cutoff'], ['law', 'Law or guideline'], ['misread', 'Misread the question']];
-  const TAG_IDS = new Set(['', ...TAGS.map(([id]) => id)]);
+  // Older notes carry a tag. It is kept as saved and never shown or set.
+  const TAG_IDS = new Set(['', 'fact', 'number', 'law', 'misread']);
   const SUBSPEC_PACE = 144;
   const {record, questionId: idOK} = HazzardMCQ, {dateOK} = HazzardReview;
   const stamp = n => Number.isFinite(n) && n >= 0;
@@ -73,13 +73,12 @@ window.HazzardPlan = (() => {
     if (due <= last) return due;
     return last > tomorrow ? last : tomorrow;
   }
-  const noteTag=note=>TAGS.find(([id])=>id===note?.tag)?.[1]||'';
-  function errorFor(id) { const e = safeRead()?.errors[id]; return e && (e.tag || e.rule) ? e : null; }
-  function errors() { const v = safeRead(); return v ? Object.entries(v.errors).filter(([, e]) => e.tag || e.rule).map(([id, e]) => ({id, ...e})).sort((a, b) => b.at - a.at) : []; }
-  function setError(id, {tag, rule}) {
+  function errorFor(id) { const e = safeRead()?.errors[id]; return e?.rule ? e : null; }
+  function errors() { const v = safeRead(); return v ? Object.entries(v.errors).filter(([, e]) => e.rule).map(([id, e]) => ({id, ...e})).sort((a, b) => b.at - a.at) : []; }
+  function setError(id, rule) {
     const v = read(), old = v.errors[id] || {tag: '', rule: '', at: 0};
-    const next = {tag: tag ?? old.tag, rule: String(rule ?? old.rule).replace(/\s+/g, ' ').trim().slice(0, 300), at: Math.max(Date.now(), old.at + 1)};
-    if (next.tag === old.tag && next.rule === old.rule) return v;
+    const next = {tag: old.tag, rule: String(rule).replace(/\s+/g, ' ').trim().slice(0, 300), at: Math.max(Date.now(), old.at + 1)};
+    if (next.rule === old.rule) return v;
     v.errors[id] = next; return write(v);
   }
   function timer() { return safeRead()?.timer || null; }
@@ -133,6 +132,29 @@ window.HazzardPlan = (() => {
     if (reset===true || document.activeElement !== input) input.value = displayDate(value);
     clear.hidden = !value || input.form.classList.contains('settings-active-section');
     note.textContent = value ? left === null ? 'Exam date has passed' : left === 0 ? 'Exam is today' : left + (left === 1 ? ' day left' : ' days left') : '';
+    showPace(note, left);
+  }
+  // Whether the present rate reaches every question before the exam. Counted: past-exam and practice questions never
+  // answered (the two bars on Home), new questions answered per study day in the last 14 days, and the days left.
+  const PACE_DAYS = 14;
+  let paceTurn = 0;
+  async function showPace(note, left) {
+    const turn = ++paceTurn;
+    if (!left || !note.getClientRects().length) return;
+    const line = document.createElement('span');
+    line.id = 'examPace'; line.textContent = 'Working out your pace…'; note.append(line);
+    let text = '';
+    try {
+      const {past, practice} = await HazzardStudyHome.counts(), today = day(), number = n => n.toLocaleString('en-GB');
+      const unanswered = past.total - past.answered + practice.total - practice.answered;
+      const studied = Array.from({length: PACE_DAYS}, (_, i) => HazzardMCQ.answeredToday(HazzardReview.plus(today, -i))).filter(d => d.answered);
+      const rate = studied.reduce((sum, d) => sum + d.new, 0) / studied.length || 0, need = Math.ceil(unanswered / rate);
+      text = !unanswered ? 'Every question has been answered at least once.' :
+        !rate ? 'No new questions answered in the last two weeks, so there is no pace yet.' :
+        (need <= left ? 'On pace: ' : 'Behind: ') + number(unanswered) + ' questions never answered take ' + number(need) + (need === 1 ? ' study day' : ' study days') +
+          ' at your ' + number(Math.max(1, Math.round(rate))) + ' new a day.' + (need <= left ? '' : ' It takes ' + number(Math.ceil(unanswered / left)) + ' a day.');
+    } catch { /* The days left still show. */ }
+    if (turn === paceTurn) line.textContent = text;
   }
   function bindSettings(){
     const input = document.getElementById('examDateInput'); if (!input) return;
@@ -182,5 +204,5 @@ window.HazzardPlan = (() => {
   addEventListener('hazzard-storage-status', syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
-  return {KEY, TAGS, noteTag, SUBSPEC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
+  return {KEY, SUBSPEC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
 })();

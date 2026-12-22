@@ -57,7 +57,13 @@ window.HazzardExamAttempts=(()=>{
     }
     return {version:1,at:Math.max(a.at,b.at),session,history};
   }
-  return {KEY,empty,valid,read,merge,storedSitting,basicIds,scoreAccepted,appealNote,sittingSize,sittingOK,scored,
+  // The sitting left with Pause and leave, with its seconds left.
+  function paused(){
+    const s=read().session;
+    if(s?.status!=='running'||!s.pausedAt)return null;
+    return {at:s.pausedAt,left:(s.deadline-s.pausedAt)/1000,sitting:s.sitting};
+  }
+  return {KEY,empty,valid,read,merge,paused,storedSitting,basicIds,scoreAccepted,appealNote,sittingSize,sittingOK,scored,
     basicSittings:()=>Object.keys(BASIC_SITTINGS),
     appealIds:sitting=>Object.keys(BASIC_SITTINGS[sitting]?.acceptedOverrides||{})};
 })();

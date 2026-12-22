@@ -201,16 +201,22 @@ window.HazzardStudyHome = (() => {
     }
     return coverage;
   }
+  async function modelFor(load){
+    const [data]=await Promise.all([load,HazzardMCQ.hasHistory()?HazzardMCQ.loadAliases():null,HazzardLoadScript('js/stats.js')]);
+    const model=HazzardStats.model({all:data.catalog,changes:data.changes});
+    if(!model.ready)throw Error('Progress unavailable');
+    return model;
+  }
+  // The score card's own figures, for a screen that shows no card.
+  const counts=()=>modelFor(score()).then(model=>HazzardStats.progressCounts(model));
   async function refresh(){
     const host=element('homeScore'),ticket=++turn;
     placeCard(host);
     try{
       const partial=!scoreLoad;
-      const [data]=await Promise.all([partial?firstScore():score(),HazzardMCQ.hasHistory()?HazzardMCQ.loadAliases():null,HazzardLoadScript('js/stats.js')]);
+      const model=await modelFor(partial?firstScore():score());
       const current=()=>ticket===turn&&!element('desk').hidden&&card.parentNode===host;
       if(!current())return;
-      const model=HazzardStats.model({all:data.catalog,changes:data.changes});
-      if(!model.ready)throw Error('Progress unavailable');
       showProgress(host,model,partial);
       host.hidden=false;
       if(partial){
@@ -222,5 +228,5 @@ window.HazzardStudyHome = (() => {
     }
   }
 
-  return {refresh, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext};
+  return {refresh, counts, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext};
 })();

@@ -196,18 +196,17 @@ function spansTouch(text,aStart,aEnd,bStart,bEnd,sameBlock){
 }
 
 // Edit canonical character intervals once, before repainting any DOM fragments.
-// Same-kind, same-colour highlights merge when overlapping or touching in the same block;
-// opposite-kind (plain vs numbered) or different-colour highlights stay protected.
+// Plain same-colour highlights merge when overlapping or touching in the same block;
+// numbered or different-colour highlights stay protected.
 function planHighlightStroke(text,start,end,items,options={}){
   if(end<start)[start,end]=[end,start];
   const initial=trimHighlightSpan(text,start,end);
   if(!initial)return {consumed:[],create:[],openItem:null,choices:[],noChange:true};
-  const {colour,numbered=false,sameBlock=null}=options;
+  const {colour,sameBlock=null}=options;
   const sorted=items.filter(m=>m&&m.end>m.start).slice().sort((a,b)=>a.start-b.start||a.end-b.end);
   const protectedItems=[],mergeableItems=[];
   for(const item of sorted){
-    const sameKind=numbered?Boolean(item.mark?.number):!item.mark?.number;
-    if(!item.protected&&sameKind&&colour!==undefined&&item.mark?.colour===colour){
+    if(!item.protected&&!item.mark?.number&&colour!==undefined&&item.mark?.colour===colour){
       mergeableItems.push(item);
     }else{
       protectedItems.push(item);
@@ -262,8 +261,7 @@ function planHighlightStroke(text,start,end,items,options={}){
     }
     for(const item of group)consumedSet.add(item);
     const notes=[...new Set(group.map(i=>i.mark?.note).filter(n=>typeof n==='string'&&n.trim().length>0))];
-    const restart=Boolean(group[0]?.mark?.restart);
-    create.push({start:entry.start,end:entry.end,notes,group,...(restart?{restart:true}:{})});
+    create.push({start:entry.start,end:entry.end,notes,group});
   }
   if(!consumedSet.size&&!create.length){
     const openItem=unchangedMatch||hitProtected[0]||null;
@@ -314,18 +312,6 @@ function pointRunColour(items,start,end=start){
   const run=pointRunForPosition(items,start,end);
   if(!run)return null;
   return (run.prev||run.items[0])?.mark?.colour||null;
-}
-function resolvePointStrokeColour(text,start,end,regionItems,options={}){
-  const {colour,sameBlock=null,allPoints=regionItems,offset=0}=options;
-  if(end<start)[start,end]=[end,start];
-  const initial=trimHighlightSpan(text,start,end);
-  if(!initial)return colour;
-  const [s,e]=initial;
-  const numberedRegion=regionItems.filter(i=>i&&!i.protected&&i.end>i.start&&i.mark?.number);
-  if(colour!==undefined&&numberedRegion.some(i=>i.mark.colour===colour&&spansTouch(text,s,e,i.start,i.end,sameBlock))){
-    return colour;
-  }
-  return pointRunColour(allPoints,offset+s,offset+e)||colour;
 }
 function nextPointNumber(items,start,end=start){
   const sorted=orderedNumberedItems(items);

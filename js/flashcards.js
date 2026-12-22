@@ -301,6 +301,8 @@ window.HazzardFlashcards = (() => {
       if (focus) question.focus();
     } else {
       if(daily&&dailyState().done){HazzardRouter.go('?chapter=bank&review=1&today=1',{replace:true});return;}
+      // Practice offers ten new cards once a day.
+      if(session.order==='new')HazzardScreenResume.set('new-cards',session.day);
       const inScope=catalog.filter(item=>session.scope==='all'||item.chapter===session.scope);
       // A due deck with nothing left due today, whether it opened empty or was just finished.
       const today=HazzardReview.day(),graded=inScope.map(item=>records[item.id]).filter(r=>r&&!r.removed);
@@ -349,7 +351,7 @@ window.HazzardFlashcards = (() => {
     };
     const saved = requested || history.state?.hazzardFlashcards;
     const today = HazzardReview.day(), daily = dailyRoute();
-    const keepDeck = view => view && (!daily&&view.order!=='due'||view.day===today);
+    const keepDeck = view => view && (!daily&&view.order==='all'||view.day===today);
     let target = saved || urlDefault;
     if(['missed','mistakes'].includes(target.order))target=urlDefault;
     if(saved&&!keepDeck(target))target={scope:target.scope,order:target.order};

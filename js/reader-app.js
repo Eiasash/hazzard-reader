@@ -19,6 +19,10 @@ const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
 // so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
 const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
+function savedScreenState(screen){
+  const state=screen?.state;
+  return state&&typeof state==='object'?Object.fromEntries(SCREEN_STATE.filter(k=>Object.hasOwn(state,k)).map(k=>[k,state[k]])):{};
+}
 let launchScreen=null;
 if(!location.search&&!location.hash){
   const url=new URL(location.href);
@@ -29,8 +33,14 @@ if(!location.search&&!location.hash){
     if(/^(?:\d+s|laws|articles)$/.test(initialLast)&&!manualRead(initialLast))url.searchParams.set('resume','1');
   }
   else url.searchParams.set('home','1');
-  const saved=launchScreen?.state&&typeof launchScreen.state==='object'?Object.fromEntries(SCREEN_STATE.filter(k=>Object.hasOwn(launchScreen.state,k)).map(k=>[k,launchScreen.state[k]])):{};
-  HazzardScreenResume.keep(saved,url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
+  HazzardScreenResume.keep(savedScreenState(launchScreen),url);launchParams=url.searchParams;requestedChapter=url.searchParams.get('chapter');
+}
+// The app icon's Next questions can open after the system closed the app inside that set: its place is in the last screen.
+else if(launchParams.get('bonus')==='1'&&!launchParams.has('overdue')&&!history.state?.bonusBatch){
+  try{
+    const left=readerLaunchRecord(JSON.parse(HazzardScreenResume.lastScreen()||'null'));
+    if(nextSetLeft(left?.state?.bonusBatch)){launchScreen=left;HazzardScreenResume.keep(savedScreenState(left));}
+  }catch{/* A new set opens. */}
 }
 const questionScroller=()=>document.querySelector('#statsViewport:not([hidden])')||document.querySelector('#mcqViewport:not([hidden])');
 let savedReadingScreen=launchScreen;
@@ -556,7 +566,7 @@ function displayPane(name,snap=null){
     else if(enteringNotebook)$('#notebookSearch').value='';
     if(enteringNotebook)for(const box of $$('#notebookChapterList details[data-notebook-chapter]'))box.open=false;
     paneReady=notebook.show(snap);
-   }if(name==='practice')refreshReview();
+   }if(name==='practice'){refreshReview();refreshPracticeRows();}
   if(name==='cram')paneReady=scripts(['cram','law-cards','stats','changed-questions']).then(()=>{
     if(panel.open&&panel.dataset.currentPane==='cram')return HazzardCram.render(pane,snap?.cram||savedCramPlace());
   });
@@ -659,7 +669,7 @@ function renderScreen(state,snap=null){
   if(!state?.hazzardPane&&id==='library'){
     const sortPromise=chapterSearch.sortChapterRows();
     const marksPromise=refreshLibraryMarks();
-    const saved=snap?.library||HazzardScreenResume.get('chapters');
+    const saved=chapterSearch.savedLibrary(snap);
     if(saved){
       paneReady=Promise.all([sortPromise,restoreLibrarySnapshot(saved,marksPromise)]);
     }else{
@@ -1954,11 +1964,20 @@ addEventListener('storage',e=>{if(e.key===BOOKMARK_KEY||e.key===null){refreshSav
 addEventListener('pageshow',e=>{if(e.persisted)refreshSavedPlaces()});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSavedPlaces()});
 // Home follows the last chapter actually read, across chapters.
-// The Next questions set (or a Bonus set from before it) still open across day changes; peek returns it without opening it.
-function resumeTodayBonus(peek=false){
-  const visit=HazzardScreenResume.tabVisit('bonus'),batch=visit?.state?.bonusBatch;
-  const open=batch&&!batch.overdue&&(batch.next||batch.day===HazzardReview.day())&&batch.ids.some(id=>!batch.answers[id]?.checked);
-  return peek?(open?batch:null):open&&openTabVisit(visit);
+// The questions left in a Next questions set (or a Bonus set from before it): it stays open across day changes until
+// each is answered, here or on another screen since it was drawn.
+function nextSetLeft(batch){
+  if(!batch||batch.overdue||!(batch.next||batch.day===HazzardReview.day()))return 0;
+  const saved=batch.next?HazzardMCQ.readStore().answers:{};
+  return batch.ids.filter(id=>{
+    const given=saved[HazzardMCQ.currentId(id)];
+    return !batch.answers[id]?.checked&&!(given?.checked&&given.at>=(batch.at||0));
+  }).length;
+}
+// The set still open, as the screen state to go on from.
+function openNextSet(){
+  const state=HazzardScreenResume.tabVisit('bonus')?.state,left=nextSetLeft(state?.bonusBatch);
+  return left?{state,left}:null;
 }
 const TODAY_LINE_KEY='hazzard-today-line-v1';
 let cacheTodayLine=false;
@@ -1990,6 +2009,30 @@ function paintTodayProgress(daily){
 
 }
 addEventListener('hazzard-today-progress',event=>paintTodayProgress(event.detail));
+// The test or past paper stopped last opens where it was left, and its clock goes on from there.
+const timeLeftLabel=seconds=>{
+  const minutes=Math.floor(seconds/60),hours=Math.floor(minutes/60);
+  return (hours?hours+':'+String(minutes%60).padStart(2,'0'):minutes?minutes+' min':'Under 1 min')+' left';
+};
+async function refreshPracticeRows(){
+  // Once a day: gone when today's ten are done.
+  $('#practiceNewCards').hidden=HazzardScreenResume.get('new-cards')===HazzardReview.day();
+  const row=$('#practicePaused');let paused=null;
+  try{
+    const test=HazzardMCQ.stoppedTest(),paper=HazzardExamAttempts.paused();
+    if(paper&&!(test?.at>paper.at)){
+      await HazzardLoadScript('js/exam-evidence.js');
+      paused={...paper,name:HazzardEvidence.sittingLabel(paper.sitting),href:'?chapter=mock&simulation=1'};
+    }else if(test)paused={...test,name:'Timed test',href:'?chapter=mock&run=1'};
+  }catch{/* An unreadable attempt explains itself on its own page. */}
+  row.hidden=!paused;
+  if(paused){row.href=paused.href;row.dataset.pausedAt=paused.at;row.querySelector('strong>span').textContent='Paused: '+paused.name+' · '+timeLeftLabel(paused.left);}
+}
+$('#practicePaused').onclick=event=>{
+  if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();router.go(event.currentTarget.href,{state:{resumePaused:Number(event.currentTarget.dataset.pausedAt)}});
+};
+for(const name of ['focus','pageshow','storage','hazzard-review-day','hazzard-notebook-restored'])addEventListener(name,refreshPracticeRows);
 let todayProgressLoad;
 let reviewRefreshTimer=0;
 function scheduleReviewRefresh(){
@@ -2056,35 +2099,33 @@ function refreshResume(){
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
   list.replaceChildren(...rows);shelf.hidden=!rows.length;
+  refreshBackupStatus();
   HazzardStudyHome.refresh().then(rememberAfterRender);
 }
-const homeStores=new Set([PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
+const LAST_BACKUP_KEY='hazzard-last-backup-v1',BACKUP_SENT_KEY='hazzard-backup-sent-v1',WEEK=7*86400000;
+const homeStores=new Set([LAST_BACKUP_KEY,BACKUP_SENT_KEY,PLACE_KEY,BOOKMARK_KEY,READING_KEY,HazzardMCQ.KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.SETTINGS_KEY,HazzardReview.KEY,HazzardPlan.KEY]);
 addEventListener('storage',event=>{if(event.key===null||homeStores.has(event.key))refreshResume()});
 for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-practice-settings-change','hazzard-plan-change','focus'])addEventListener(name,refreshResume);
-const LAST_BACKUP_KEY='hazzard-last-backup-v1';
-const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
-const REMIND_KEY='hazzard-backup-reminder-v1', WEEK=7*86400000;
 // The last backup, read once for the Backup card: the more recent of the last sent backup
-// and the last saved file, with its kind. The weekly reminder counts from it.
+// and the last saved file, with its kind. The line on Home counts from it.
 function lastBackup(){
   const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0,receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
   const sent=Number(receipt?.at)||0,at=Math.max(sent,exported);
   return {sent,at,kind:!at?null:sent>=exported?'sent':'file',receipt};
 }
 function refreshBackupStatus(){
-  const label=$('#backupHeading span');
+  const line=$('#homeBackup');
   try{
-    const {at}=lastBackup(),now=Date.now(),deferred=Number(localStorage.getItem(REMIND_KEY))||0;
-    const grades=Object.values(readJSON(HazzardMCQ.KEY,{}).answers||{});
-    const due=grades.length>=20&&grades.some(a=>a.at>0&&now-a.at>=WEEK)&&now-Math.max(at,deferred)>=WEEK;
-    label.textContent=due?'Back up your progress':'Backup';
-  }catch{label.textContent='Check backup';}
+    const {at}=lastBackup(),now=Date.now();
+    // With no backup at all, wait until a week of real work would be lost.
+    const grades=at?[]:Object.values(readJSON(HazzardMCQ.KEY,{}).answers||{});
+    line.hidden=at?now-at<=WEEK:!(grades.length>=20&&grades.some(a=>a.at>0&&now-a.at>=WEEK));
+    line.firstElementChild.textContent=at?'Last backup file: '+HazzardReview.day(at).split('-').reverse().join('.'):'No backup file yet';
+  }catch{line.hidden=true;}
 }
-refreshBackupStatus();
-addEventListener('pageshow',refreshBackupStatus);
+$('#homeBackup button').onclick=()=>loadBackup().then(backup=>backup.saveFile())
+  .catch(error=>notebookStatus(HazzardHealth.plain(error,'Backup tools could not load. Try again.')));
 $('#homeGuide').addEventListener('click',()=>{guideOpened=true;saveDisplay();});
-addEventListener('storage',refreshBackupStatus);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshBackupStatus()});
 // ---------- practice ----------
 
 refreshLibraryMarks();
@@ -2228,7 +2269,7 @@ function mountQuestionView(chapter,readOnlyChapter,resumeView,restoringScreen){
   const owner=chapter==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'?HazzardSimulation:HazzardMCQ;
   return owner.mount({chapter,readOnlyChapter,resumeView,restoringScreen,
     preparePaper:()=>Promise.all([scripts([...readerQuestionBody,'practice-directory']),questionImages()]),viewport:$('#readerViewport'),readerScroll,onHeader:setQuestionHeader,
-    resumeTodayBonus,nextChapterQuestions,
+    openNextSet,nextChapterQuestions,
     onShow:()=>{scrollIntentUntil=0;closeStatistics();readingTools?.dismissMarkBar();setHeaderHidden(false)},
     onNotes:()=>{delete chapterHeader.dataset.questionSearch;scrollIntentUntil=0;syncMarkingUI();closeStatistics();setHeaderHidden(false);},openImage:media.openZoom});
 }

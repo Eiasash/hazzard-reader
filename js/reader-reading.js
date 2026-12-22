@@ -310,6 +310,21 @@ function* restoreHighlightSteps(){
   }catch{host.highlightLoadFailed=true}
   updateStorageNotice();
 }
+// Marks whose words this page no longer has, folded at its end. They stay unattached and unchanged (Notebook keeps them too).
+function showEarlierText(){
+  host.copy.querySelector(':scope > .earlier-text')?.remove();
+  const lost=[...unplacedRanges,...host.highlightHistory];
+  if(!lost.length)return;
+  const fold=document.createElement('details'),heading=document.createElement('summary');
+  fold.className='earlier-text';fold.dataset.readerMetadata='earlier-text';
+  heading.textContent=HazzardAnswerHighlights.EARLIER_TEXT+' · '+lost.length;fold.append(heading);
+  for(const {text,colour} of lost){
+    const line=document.createElement('p');
+    line.dir='auto';line.textContent=text;line.style.setProperty('--mark-colour','var(--hl-'+colour+')');
+    fold.append(line);
+  }
+  host.copy.append(fold);
+}
 function restoreHighlights(){
   for(const _ of restoreHighlightSteps()){ /* Keep an edit synchronous with the gesture that saved it. */ }
 }
@@ -397,9 +412,6 @@ document.addEventListener('click',event=>{
 window.addEventListener('pagehide',finishNativeSelection);
 
 let activeMark=null,stopStroke=()=>{};
-let numberingKey='hazzard-number-points:'+host.cid;
-let numbering=false;
-try{numbering=localStorage.getItem(numberingKey)==='1';}catch{}
 function bookItems(saved){
   return ['marks','ranges'].flatMap(kind=>Object.entries(saved[kind]||{}).map(([id,mark])=>({kind,id,mark})));
 }
@@ -438,8 +450,7 @@ function placedBookItems(saved,ix=host.passages.bookTextIndex(),onlyNumbered=fal
 function changeBookRange(saved,ix,start,end){
   const items=placedBookItems(saved,ix);
   const sameBlock=sameBlockForIndex(ix);
-  const strokeColour=numbering?resolvePointStrokeColour(ix.s,start,end,items,{colour:host.colour,sameBlock}):host.colour;
-  const plan=planHighlightStroke(ix.s,start,end,items,{colour:strokeColour,numbered:numbering,sameBlock});
+  const plan=planHighlightStroke(ix.s,start,end,items,{colour:host.colour,sameBlock});
   if(plan.noChange){
     if(plan.openItem){
       const choices=(plan.choices||[plan.openItem]).map(i=>[i.kind,i.id]);
@@ -447,38 +458,27 @@ function changeBookRange(saved,ix,start,end){
     }
     return {changed:false};
   }
-  const remaining=items.filter(item=>!plan.consumed.includes(item));
   const deletedAt=HazzardStorage.removals.read().highlights[host.cid]||{};
   for(const item of plan.consumed)delete saved[item.kind][item.id];
   function put(left,right,fields,id='r'+crypto.randomUUID()){
     const quote=host.passages.rangeQuote(ix,left,right);
-    if(!quote)return null;
+    if(!quote)return;
     const record={...fields,...quote};
     const signature=HazzardStorage.removals.rangeSignature(record);
     record.at=Math.max(Date.now(),(record.at||0)+1,(deletedAt[signature]||0)+1);
-    (saved.ranges||={})[id]=record;remaining.push({kind:'ranges',id,mark:record,start:left,end:right,group:bookGroup(ix,left)});
-    return id;
+    (saved.ranges||={})[id]=record;
   }
   const reusedIds=new Set();
-  const createdIds=[];
   for(const piece of plan.create){
     const group=piece.group||[];
     const chosen=group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id)&&window.HazzardFlashcardReading?.hasHighlight(HazzardFlashcardReading.highlightId(host.cid,'ranges',i.id)))
       ||group.find(i=>i.kind==='ranges'&&!reusedIds.has(i.id));
-    const fields={colour:strokeColour};
+    const fields={colour:host.colour};
     // The view it was made in, for the Notebook's grouping (notebookSource): Summary or Revision on a Summary page.
     if(host.copy.dataset.summaryMode)fields.view=host.copy.dataset.summaryMode==='quick'?'revision':'summary';
     if(chosen){fields.at=chosen.mark.at;reusedIds.add(chosen.id);}
     if(piece.notes.length)fields.note=piece.notes.join('\n');
-    if(numbering){
-      if(piece.restart)fields.restart=true;
-      fields.number=nextPointNumber(remaining,piece.start,piece.end);
-    }
-    const id=put(piece.start,piece.end,fields,chosen?.id);
-    if(id)createdIds.push(id);
-  }
-  if(numbering&&createdIds.length){
-    for(const id of createdIds)renumberPointRun(remaining,id,'at');
+    put(piece.start,piece.end,fields,chosen?.id);
   }
   const consumedFlashIds=new Set(plan.consumed.map(i=>HazzardFlashcardReading.highlightId(host.cid,i.kind,i.id)));
   return {changed:true,consumedFlashIds};
@@ -740,7 +740,7 @@ function chooseInk(next){
   if(!wasErasing)modifyMark({colour:host.colour});
   else if(activeMark)selectInk(activeMark.mark.colour);
 }
-selectInk(host.colour);$('#penNumbers').setAttribute('aria-checked',String(numbering));
+selectInk(host.colour);
 $('#markNoteToggle').onclick=()=>{
   noteField.hidden=!noteField.hidden;
   if(!noteField.hidden)showMarkMore(false);
@@ -769,14 +769,6 @@ $('#pointRestart').onclick=()=>{
 noteField.oninput=()=>{modifyMark({note:noteField.value});};
 noteField.onblur=flushPendingNote;
 noteField.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();noteField.hidden=true;positionMarkBar();$('#markNoteToggle').focus();}};
-$('#penNumbers').onclick=()=>{
-  try{
-    localStorage.setItem(numberingKey,numbering?'0':'1');
-    numbering=!numbering;
-    $('#penNumbers').setAttribute('aria-checked',String(numbering));
-    if(numbering&&activeMark&&!activeMark.mark.number)modifyMark({number:1});
-  }catch{flash('Numbering could not be saved.');}
-};
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
   const c=document.caretPositionFromPoint?.(x,y),f=!c&&document.caretRangeFromPoint?.(x,y),n=c?.offsetNode||f?.startContainer;
@@ -822,7 +814,7 @@ stopStroke=bindReaderInput({
         }
       }else{
         const quote=HazzardAnswerHighlights.selection(stroke.range);
-        const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,numbering?{...quote,number:1}:quote):null;
+        const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
         if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
         else if(result?.open)openAnswer=result;
       }
@@ -860,7 +852,7 @@ function resyncHighlights(persistOrder=true){
   clearPointBadges(host.copy);
   for(const u of host.unitMap.values())if(u.marked){u.marked=false;u.colour=null;for(const p of u.parts)delete p.dataset.savedUnit;paintUnit(u)}
   for(const id of [...rangeMarks.keys()])host.passages.unwrapRange(id);
-  host.highlightLoadFailed=false;restoreHighlights(persistOrder);
+  host.highlightLoadFailed=false;restoreHighlights(persistOrder);showEarlierText();
   if(Math.abs(readerScroll.scrollTop-prevY)>0.5)readerScroll.scrollTop=prevY;
   if(activeMark&&activeMark.kind!=='answer'){
     try{
@@ -872,8 +864,6 @@ function resyncHighlights(persistOrder=true){
 }
 function syncVisibleReaderState(forceResync=false){
   if(document.hidden)return;
-  const wantNumbering=localStorage.getItem(numberingKey)==='1';
-  if(numbering!==wantNumbering){numbering=wantNumbering;$('#penNumbers').setAttribute('aria-checked',String(numbering));}
   if(!host.readingPage||host.copy.dataset.notLoaded)return;
   const changed=localStorage.getItem(host.highlightStorageKey)!==host.syncedHighlightRaw;
   if(forceResync||changed)resyncHighlights(false);
@@ -883,7 +873,6 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncVisibl
 addEventListener('resume',()=>syncVisibleReaderState(false));
 addEventListener('focus',()=>syncVisibleReaderState(false));
 addEventListener('storage',e=>{
-  if(e.key===numberingKey){numbering=localStorage.getItem(numberingKey)==='1';$('#penNumbers').setAttribute('aria-checked',String(numbering));}
   if(e.key===host.highlightStorageKey||(host.cid==='articles'&&e.key==='stage-a-highlights-v1:laws'))resyncHighlights(false);
 });
 addEventListener('hazzard-highlight-recovered',e=>{if(e.detail===host.highlightStorageKey)resyncHighlights(false)});
@@ -1477,7 +1466,7 @@ async function loadArticle(id,force,isCurrent,superseded){
   const baseForTitle=baseChapterId(id),entryForTitle=orderedChapters.find(c=>String(c.number)===baseForTitle);
   const resolvedTitle=/^(?:law|articles|\d+|H\d+s)$/.test(baseForTitle)?HazzardChapterLabel(baseForTitle):entryForTitle?.title||next.querySelector('h1')?.textContent||'Reader';
   // The decorators use this shared context. Restore the visible chapter on an error or superseding navigation.
-  const previous={copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,numberingKey,numbering,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
+  const previous={copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
     unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,
     readingPeak:host.readingPeak,contentsTargets:host.contentsTargets,syncedHighlightRaw:host.syncedHighlightRaw};
   const wasInert=readerScroll.inert;
@@ -1485,7 +1474,7 @@ async function loadArticle(id,force,isCurrent,superseded){
   readerScroll.inert=true;
   try{
     host.copy=next;host.copy._mounting=true;host.cid=id;host.readingPage=reading;
-    host.highlightStorageKey=nextKey;numberingKey='hazzard-number-points:'+id;numbering=localStorage.getItem(numberingKey)==='1';
+    host.highlightStorageKey=nextKey;
     host.highlightLoadFailed=false;host.highlightSaveFailed=false;
     if(reusable){
       ({unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,readingPeak:host.readingPeak}=cached);
@@ -1535,7 +1524,6 @@ async function loadArticle(id,force,isCurrent,superseded){
     $('#reader .chapter-nav.endcap')?.remove();
     host.requestedChapter=id;host.chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||'Chapter unavailable'):resolvedTitle;
     if(reading)host.lastChapterContext=baseChapterId(id);
-    $('#penNumbers').setAttribute('aria-checked',String(numbering));
     host.lastReaderY=0;host.lastReadingAnchor=null;
     scrollPositions.delete(readerScroll);host.findMatches=[];host.findIndex=-1;clearLanding();
     host.notebook?.invalidate();
@@ -1555,13 +1543,16 @@ async function loadArticle(id,force,isCurrent,superseded){
       readerScroll.inert=wasInert;
       next._mounting=false;
       next._disposeEvidence?.();
-      ({copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,numberingKey,numbering,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
+      ({copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
         unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,
         readingPeak:host.readingPeak,contentsTargets:host.contentsTargets,syncedHighlightRaw:host.syncedHighlightRaw}=previous);
     }
   }
   $('#studyPane').hidden=pane!==$('#studyPane');$('#readPane').hidden=pane!==$('#readPane');scrollReadingTo(0);
-  if(!reusable)markDefaultDisclosures(host.copy);
+  if(!reusable){
+    markDefaultDisclosures(host.copy);
+    if(reading)showEarlierText();
+  }
   host.copy._mounting=false;
   if(/^(?:\d+s|laws|articles)$/.test(id)&&reading){
     const target=host.copy;
