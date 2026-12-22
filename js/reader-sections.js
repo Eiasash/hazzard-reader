@@ -150,7 +150,7 @@ window.HazzardSections = (() => {
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
-       if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-end-test,.reading-section-footer')||node.matches('h1'))return false;
+       if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
     });
   }
@@ -385,10 +385,7 @@ window.HazzardSections = (() => {
     document.body.classList.remove('with-section-outline');
     scroll.querySelector(':scope > .section-outline-slot')?.remove();
     const pane = document.querySelector('[data-pane="contents"]');
-    pane.querySelector('.sections-chapter-bar')?.remove();
     pane.querySelector('.section-picker-list')?.remove();
-    pane.querySelector('.sections-recent')?.remove();
-    pane.querySelector('.sections-all-chapters')?.remove();
     const chapter = copy.dataset.chapterId;
     if (!/^(?:\d+s?|H\d+s|laws?|articles)$/.test(chapter) || copy.dataset.notLoaded || copy.hasAttribute('data-citation-lesson')) return;
     rememberOpenedChapter(chapter);

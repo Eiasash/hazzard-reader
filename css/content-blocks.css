@@ -34,7 +34,7 @@
    The floor keeps a 13 px paragraph's citations above 10 px. Source lists keep caption type. */
 html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   #mcqViewport .mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) {
-  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.hams-cite,.study-source-cite,.book-sic):not(.reading-source-former) {
+  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former) {
     font-size:var(--citation-size)!important;vertical-align:baseline;
     & :is(a,bdi,small,sup,span) {font-size:inherit!important;vertical-align:baseline}
   }
@@ -45,7 +45,7 @@ html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   }
   & :is(p,li,td,th,dd,dt,blockquote,figcaption,h2,h3,h4,.inline-cite-group)
     a:is([href*="#book-table-"],[href*="#book-figure-"]):not([data-standalone-link],[role=button],:has(img),
-      :is(nav,.rows,.clinical-sources,.study-question-row,.reference-backlinks,.memory-aid-source,cite) a) {
+      :is(nav,.rows,.clinical-sources,.study-question-row,.memory-aid-source,cite) a) {
     font-size:var(--figure-citation-size)!important;white-space:normal!important;
   }
 }
@@ -65,7 +65,7 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,.guide-content,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
-    .study-current-practice,.front-practice-note,.book-section-notes,.reading-sources,.clinical-sources,
+    .study-current-practice,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
   margin-block:.55em;
   padding:0;

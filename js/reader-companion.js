@@ -36,10 +36,10 @@ let companionGeneration=0,companionRaf=0;
 const COMPANION_CACHE_LIMIT=12;
 const COMPANION_STRIP_SEL=HazzardChapterContent.nonProseSelector+', [data-reader-metadata]:not(.study-memory),.read-opening-page-label,a.pg,button,summary,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source';
 const STUDY_ITEM_SKIP_SEL='.chapter-nav,.section-practice,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.memory-aid-source,.printed-mark-legend,[data-study-flashcards],[data-reader-metadata]:not([data-reader-metadata="cram-panel"]):not(.study-memory)';
-const STUDY_DOC_EXCLUDED_SEL='.study-current-practice,.note,.reader-guidance,.study-test,.study-numbers,[data-study-group="exams"],[data-study-group="israel"],[data-study-group="recall"],details[data-recall-key],details.study-self-check,[data-reader-metadata],.chapter-nav';
+const STUDY_DOC_EXCLUDED_SEL='.study-current-practice,.note,.reader-guidance,.study-test,.study-numbers,[data-study-group="exams"],[data-study-group="israel"],[data-study-group="recall"],details.study-self-check,[data-reader-metadata],.chapter-nav';
 const STUDY_DOC_EXCLUDED_H2_RE=/^(?:israeli?\s+context|in\s+israel|test\s+yourself|key\s+numbers|recall|\u05ea\u05e8\u05d2\u05d5\u05dc|\u05e1\u05d9\u05db\u05d5\u05dd)\b/i;
-const READ_DOC_EXCLUDED_SEL='.note,blockquote,.read-editorial-notes,.front-practice-note,.read-references,.read-inline-question,.read-exam-source,.read-exam-key-reveal,.read-exam-options,figure,figcaption,.book-caption,.table-wrap,table,[data-reader-metadata],[data-book-build-source]';
-const READ_COPY_SKIP_SEL='.read-opening-page-source,.read-editorial-notes,.front-practice-note,.read-references,.read-inline-question,.chapter-nav,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.printed-mark-legend,.note,figure,figcaption,[data-reader-metadata]';
+const READ_DOC_EXCLUDED_SEL='.note,blockquote,.read-editorial-notes,.read-references,.read-inline-question,.read-exam-source,.read-exam-key-reveal,.read-exam-options,figure,figcaption,.table-wrap,table,[data-reader-metadata]';
+const READ_COPY_SKIP_SEL='.read-opening-page-source,.read-editorial-notes,.read-references,.read-inline-question,.chapter-nav,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources,.printed-mark-legend,.note,figure,figcaption,[data-reader-metadata]';
 const ABBR_END_RE=/(?:^|[\s(\[/])(?:pp?|ch|figs?|vol|no|ed|vs|al|dr|mr|mrs|ms|st|eg|ie|e\.g|i\.e|approx|ca|inc|corp|u\.s|[A-Z])\.["”’)\]]*$/i;
 const STUB_BODY_RE=/\b(?:paragraph\s+above|runs\s+on\s+here|carries?\s+only|carry\s+only|shown\s+as\s+an?\s+image|not\s+transcribed|reproduced\s+as\s+a\s+page\s+image|grid\s+did\s+not\s+extract|unarbitrated\s+join|line-break\s+joins|printed\s+location\s*:|transcribed\s+from\s+the\s+printed\s+page|small\s+print\s+in\s+the\s+image|editorial\s+image\s+description|question\s+wording\s+is\s+an\s+english\s+rendering)\b/i;
 const STUB_PAREN_HINT_RE=/paragraph above|runs on here|carries? only|carry only|printed on|continued|items? \d/i;
@@ -241,7 +241,7 @@ function prepareReadCompanionDoc(target,html,plates){
       continue;
     }
     if(node.tagName==='TABLE'){
-      if(node.closest('.note,blockquote,.read-editorial-notes,.front-practice-note,.read-references,.read-inline-question,[data-reader-metadata]'))continue;
+      if(node.closest('.note,blockquote,.read-editorial-notes,.read-references,.read-inline-question,[data-reader-metadata]'))continue;
       for(const tr of node.querySelectorAll('tbody tr,tr')){
         if(tr.closest('thead')||!tr.querySelector('td'))continue;
         const rowText=[...tr.children].map(c=>cleanCompanionText(c)).filter(Boolean).join(' — ');
@@ -339,17 +339,9 @@ function extractStudyLinksAndPages(el,base){
     }
     if(base==='law'&&ch==='law'&&u.hash)cites.push({type:'law',chapter:'law',anchor:u.hash.slice(1),link:a});
   }
-  const examEl=clone.querySelector('[data-exam-page]')||el.querySelector(':scope > [data-exam-page]');
   const cleanText=passageText(clone);
   const selfHe=!cites.length&&/^\d+$/.test(base)?cleanText.match(/\u05d1\u05e4\u05e8\u05e7\s+\u05d6\u05d4\s+\u05d1\u05e2\u05de[\u05f3']\s*(\d+)(?:\s*[–-]\s*(\d+))?/) :null;
-  let prevExamPage=0;
-  if(!cites.length&&!examEl&&!selfHe){
-    let prev=el.previousElementSibling||(el.tagName==='LI'?el.parentElement?.previousElementSibling:null);
-    while(prev&&prev.matches('[data-reader-metadata]:not(.study-memory),.exam-links')&&!prev.matches('[data-exam-page]'))prev=prev.previousElementSibling;
-    const pNode=prev?.matches('[data-exam-page]')?prev:prev?.querySelector('[data-exam-page]');
-    if(pNode&&!cleanCompanionText(prev))prevExamPage=Number(pNode.dataset.examPage)||0;
-  }
-  return {cites,pageLinks,examPage:Number(examEl?.dataset.examPage||0)||prevExamPage,selfHePage:selfHe?Number(selfHe[1]):0,selfHeEnd:selfHe&&selfHe[2]?Number(selfHe[2]):0,cleanText,clone};
+  return {cites,pageLinks,selfHePage:selfHe?Number(selfHe[1]):0,selfHeEnd:selfHe&&selfHe[2]?Number(selfHe[2]):0,cleanText,clone};
 }
 function collectOrderedPages(pageLinks,chapter){
   const direct=[],expanded=[],seenDirect=new Set(),seenExp=new Set();
@@ -398,7 +390,6 @@ function prepareStudyCompanionDoc(target,html){
     for(const c of info.cites){
       if(c.chapter===base&&c.type==='object')citedObjects.add(c.objectId);
     }
-    if(info.examPage){directPages.add(info.examPage);rangePages.add(info.examPage);}
     const citeClone=info.clone;
     while(citeClone.lastChild){
       const lc=citeClone.lastChild;
@@ -444,7 +435,7 @@ function studyCitationAtReadingLine(base,top){
     if(r.bottom<=top+4||r.top>=bottom||el.closest(STUDY_ITEM_SKIP_SEL)||!isVisibleReaderNode(el,reader.copy))continue;
     if(el.matches('li')&&el.querySelector(':scope>ul>li,:scope>ol>li,:scope>p:not(.note p)'))continue;
     if(el.closest('.reading-sources,.section-sources'))return null;
-    const {cites,pageLinks,cleanText:query,selfHePage,selfHeEnd,examPage}=extractStudyLinksAndPages(el,base);
+    const {cites,pageLinks,cleanText:query,selfHePage,selfHeEnd}=extractStudyLinksAndPages(el,base);
     const objects=cites.filter(c=>c.type==='object'),law=cites.find(c=>c.type==='law');
     const objectLabels=objects.map(c=>c.label);
     if(pageLinks.length){
@@ -458,7 +449,6 @@ function studyCitationAtReadingLine(base,top){
       if(selfHeEnd-selfHePage<=35)for(let page=selfHePage+1;page<=selfHeEnd;page++)locations.push({chapter:base,page});
       return {locations,query};
     }
-    if(examPage)return {locations:[{chapter:base,page:examPage}],query};
     if(law)return {locations:[law],query};
     return null;
   }

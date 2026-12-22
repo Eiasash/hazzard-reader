@@ -166,7 +166,7 @@ zStage.addEventListener('pointerup',e=>{const info=zPtr.get(e.pointerId);zPtr.de
 zStage.addEventListener('pointercancel',e=>{zPtr.delete(e.pointerId);zPrev=null});
 zStage.addEventListener('dblclick',e=>{if(e.target===zStage||e.sourceCapabilities?.firesTouchEvents)return;if(zs.scale>zs.base*1.05)zFit();else zAbout(e.clientX,e.clientY,2.5);});
 zStage.addEventListener('wheel',e=>{e.preventDefault();zAbout(e.clientX,e.clientY,e.deltaY<0?1.2:1/1.2)},{passive:false});
-readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary,.provenance-ref'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
+readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
  let tableDialog,tableDialogURL,tablePlace,tableScale=1,tableFit=1;
  const tableRecords=new WeakMap(),tableBookmarkRecords=new WeakMap();
  const tableHeadings=new WeakMap(),phoneTables=matchMedia('(width < 700px)');
@@ -255,7 +255,7 @@ function reopenSavedTable(root,route){
   if(item){
     if(item.matches('img'))openZoom(item);
     else showTable(item);
-  }else if(!id.startsWith('private-')||root.matches('.private-notes'))flash('This saved table is no longer available here.',4000);
+  }else flash('This saved table is no longer available here.',4000);
 }
 // Clinical lists such as successive drug names have no spaces at the slashes.
  // A word-break opportunity keeps each name and the saved text intact in both
@@ -274,7 +274,7 @@ function allowTableListBreaks(table){
 }
 // One title for the frame, its full-screen view and any new bookmark.
 // Ignore generated controls and locator text when identifying a caption.
-const nonTitle='[data-reader-metadata],.reading-asked,.exam-count,.pg,button,.sr-only,.reading-abbr-first,.reading-source-former,[hidden]';
+const nonTitle='[data-reader-metadata],.reading-asked,.exam-count,.pg,button,.sr-only,.reading-source-former,[hidden]';
 function titleOf(node){
   if(!node)return '';
   const title=node.querySelector('.reading-fold-label')||node;
@@ -348,9 +348,9 @@ function tableTitle(table,wrap,scan,above,chapter){
   const heading=context?.matches('h2,h3,h4,h5,h6,[data-repeated-table-title]')||wrap.closest('.study-numbers');
   if(heading)return {caption:fields()||section()||notebookTitle(chapter)};
   for(let node=above,i=0;node&&i<4&&!node.matches('h1,h2,h3,h4,h5,h6,figure,table,.table-wrap');node=node.previousElementSibling,i++){
-    if(!node.matches('p,.book-caption,figcaption'))continue;
+    if(!node.matches('p,figcaption'))continue;
     const title=titleOf(node);
-    if(node.matches('.book-caption')||isTableHeading(title))return {caption:title};
+    if(isTableHeading(title))return {caption:title};
   }
   const firstColumn=tableText(table.tHead?.rows[0]?.cells[0]);
   const comparison=chapter==='59'&&firstColumn==='Subtype'?'Dementia subtype comparison':chapter==='59'&&firstColumn==='Biomarker framework'?'Alzheimer disease biomarker frameworks':'';
@@ -419,10 +419,9 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   const above=wrap.matches('.table-wrap,figure,.mcq-lab-scroll')?neighbor(wrap,'previousElementSibling'):table.previousElementSibling;
   const resolved=reading?tableTitle(table,wrap,scan,above,chapter):null;
   const caption=resolved?.caption||tableText(table.caption)||
-    (above?.matches('.book-caption,h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
+    (above?.matches('h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
   const he=chapter==='law'||table.closest('[lang]')?.lang==='he';
   const fallback=scan?table.alt:(he?'טבלה':'Table')+' '+(counts.size+1);
-  const privateTable=table.closest('.private-study-note,.private-note,.private-table-scroll')||route.q?.startsWith('pq-');
   const identity=scan?(table.dataset.src||table.getAttribute('src')):JSON.stringify([...table.rows].map(row=>[...row.cells].map(cell=>{
     const clone=cell.cloneNode(true);
     clone.querySelectorAll('[data-reader-metadata],button,.point-badge,.exam-count').forEach(el=>el.remove());
@@ -436,7 +435,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   const hash=kind+'-'+HazzardTextKey(identity);
   const key=hash+'-'+(counts.get(hash)||0);
   counts.set(hash,(counts.get(hash)||0)+1);
-   const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:privateTable?fallback:(title||caption||fallback)};
+   const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:title||caption||fallback};
    tableRecords.set(table,record);
    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
    const displayCaption=reading?caption:tableDisplayTitle(record);
@@ -466,7 +465,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    bar.append(tableBookmarkButton(record,he));
   if(reading){
     readingTableFrame(table,wrap,bar,displayCaption,resolved.source,record,scan,he);
-  }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll,.private-table-scroll')){
+  }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll')){
     const scroll=document.createElement('div');scroll.className='table-content-scroll';
     table.before(bar,scroll);scroll.append(table);
   }else table.before(bar);
@@ -475,8 +474,8 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
 function foldQuestionMaterial(root){
   if(!root?.isConnected)return;
   const limit=2*Math.min(innerHeight,800);
-  const blocks=[...root.querySelectorAll('table,ul,ol,dl,.study-cards,.memory-hooks,.cram-cards')].filter(node=>
-    !node.closest('details.reader-long,details:not([open]),nav,.mcq-options,.sim-options,.directory-list,[hidden]')&&
+  const blocks=[...root.querySelectorAll('table,ul,ol,dl')].filter(node=>
+    !node.closest('details.reader-long,details:not([open]),nav,.mcq-options,.directory-list,[hidden]')&&
     node.offsetHeight>limit);
   const targets=new Set(blocks);
   for(const node of blocks){

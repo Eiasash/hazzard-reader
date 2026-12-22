@@ -1,7 +1,7 @@
 /* Saved quote matching uses the same unit registry on reading pages and in the Notebook. */
 window.HazzardCreatePassages=reader=>{
-  const {REVISION_TEXT,disableTextDrag,paintFlashcardMarks,macroYield,chapterInfo,showChapterInfo,revealReading}=reader;
-function unitScope(node){const base=node.closest('[data-claim]')?.dataset.claim||node.closest('[id]')?.id||node.tagName.toLowerCase();const cell=node.closest('td,th');return base+(cell?'|row:'+cell.closest('tr').querySelector('th')?.textContent.replace(/\s+/g,' ').trim()+'|'+cell.tagName:'')}
+  const {REVISION_TEXT,disableTextDrag,paintFlashcardMarks,macroYield}=reader;
+function unitScope(node){const base=node.closest('[id]')?.id||node.tagName.toLowerCase();const cell=node.closest('td,th');return base+(cell?'|row:'+cell.closest('tr').querySelector('th')?.textContent.replace(/\s+/g,' ').trim()+'|'+cell.tagName:'')}
 let sentenceSegmenter;
 function sentences(text){
   // Source line wrapping is whitespace, not a sentence break. Map normalized offsets back.
@@ -187,146 +187,6 @@ for(const old of copy.querySelectorAll('h4')){
   for(const attr of old.attributes)heading.setAttribute(attr.name,attr.value);
   heading.classList.add('callout-heading');heading.append(...old.childNodes);old.replaceWith(heading);
 }
-}
-// Add book captions after mark identities are allocated, preserving saved highlights.
-// Object identity comes only from the full TABLE/FIGURE identifier in the registry.
-function evidencePageLabel(source){
-  if(source.locatorUnconfirmed)return source.sectionLocator+'; exact printed page not supplied';
-  if(source.pageRegion)return 'printed p. '+source.printedPage+' region; publisher PDF p. '+source.pdfPage+' region (1,824-page copy)';
-  if(source.pdfCopy==='publisher-1824')return 'printed p. '+source.printedPage+'; publisher PDF p. '+source.pdfPage+' (1,824-page copy)';
-  return source.pdfPageEnd?'PDF pp. '+source.pdfPage+'–'+source.pdfPageEnd:'PDF p. '+source.pdfPage;
-}
-function renderBookObjects(copy,provenanceRegistry){
-  const registry=provenanceRegistry,data=registry.bookObjects;
-  for(const placement of data.placements){
-    const target=copy.querySelector('[data-claim="'+placement.claim+'"]');if(!target||!HazzardChapterContent.isProseNode(target))continue;
-    const object=data.objects[placement.label],caption=document.createElement('div');
-    caption.className='book-caption';caption.dataset.bookObject=object.label;caption.dataset.objectMode=placement.mode;
-    const title=document.createElement('strong');title.textContent=object.label+' — '+object.title;
-    // Ordinary source citations remain in the embedded records, not the reading flow.
-    caption.append(title);if(placement.mode==='reference'){const scope=document.createElement('span');scope.textContent='Reference only. '+placement.note;caption.append(scope)}const captionTarget=target.tagName==='TR'?target.closest('.table-wrap'):target;captionTarget[placement.position](caption);
-  }
-  // Reader-created comparisons are labelled as summaries, never as book objects.
-  for(const [i,table] of [...copy.querySelectorAll('.table-wrap')].entries()){
-    if(!HazzardChapterContent.isProseNode(table))continue;
-    const claim=table.dataset.claim;
-    if(table.dataset.md)continue;
-    if(data.placements.some(p=>p.mode==='excerpt'&&(p.claim===claim||table.querySelector('[data-claim="'+p.claim+'"]'))))continue;
-    const title=table.getAttribute('aria-label');
-    const caption=document.createElement('div');caption.className='book-caption reader-summary-caption';
-    caption.textContent='Reader summary — '+(claim==='c47-catheter-fragments'?'Chronic catheter indications (continuation of TABLE 47-13)':title||'Clinical comparison');
-    table.before(caption);
-  }
-}
-
-// Provenance records remain untouched. Only exception citations enter the reading flow.
-function claimReview(registry,id){
-  const record=registry.claims[id],refs=record?.evidenceIds||[],sources=refs.map(key=>registry.evidence[key]);
-  const negative=registry.reviewStatus.auditResults[id],pending=registry.reviewStatus.pendingSources[id];
-  const valid=refs.length&&sources.every(source=>source&&(source.kind==='primary-source-audit'?source.url&&source.publishedAt:source.locatorUnconfirmed?source.kind==='chapter-text-audit'&&source.sectionLocator&&source.locatorQualification&&!('pdfPage' in source)&&!('printedPage' in source):Number.isInteger(source.pdfPage)&&source.pdfPage>0));
-  const state=negative?.result==='unsupported'?'unsupportable':valid?(sources.some(source=>source.kind==='ocr-figure-audit')?'verified-ocr':sources.some(source=>source.kind==='rendered-page-audit'||(source.kind==='fact-index'&&source.indexType!=='NUMBER'))?'verified-page':'verified-source'):pending?'pending-source':'untouched';
-  return {record,refs,sources,negative,pending,state};
-}
-function provenanceSourceKey(source){
-  if(source.url)return 'url:'+source.url+'|'+(source.publishedAt||'');
-  return JSON.stringify(['book',source.pdfCopy||'',source.chapter||'',source.printedPage||'',source.pdfPage||'',source.pdfPageEnd||'',source.locatorUnconfirmed?source.sectionLocator:(!source.pdfPage?(source.shortSource||source.shortCitation||source.citation||''):'')]);
-}
-function renderVerification(copy,provenanceRegistry){
-  const registry=provenanceRegistry,evidence=registry.evidence,entries=new Map();
-  const foot=document.createElement('section'),heading=document.createElement('h2'),list=document.createElement('ol');
-  foot.className='provenance-references';foot.dataset.readerMetadata='references';foot.id='provenance-references-'+copy.dataset.chapterId;heading.textContent='References and source notes';foot.append(heading,list);
-  // Existing explicitly documented opposing book statements; this is presentation scope, not a new audit.
-  const opposingClaims=new Set(['c63-dlb-timing','c63-dlb-timing-chapter61','c63-dlb-timing-conflict','c61-compare-dlb']);
-  const opposingEvidence=['publisher-20260920-c61-p941','publisher-20260920-c63-p984'];
-  function reference(source,key,note,evidenceId){
-    let entry=entries.get(key);
-    if(!entry){
-      const li=document.createElement('li'),citation=document.createElement('span'),details=document.createElement('div'),backlinks=document.createElement('span');
-      const number=entries.size+1;li.id='source-note-'+copy.dataset.chapterId+'-'+number;li.dataset.sourceKey=key;li.tabIndex=-1;
-      citation.className='reference-source';citation.textContent=source.url?(source.shortSource||source.source||source.citation)+', '+(source.publishedAt||''):(source.shortSource||source.shortCitation||source.citation||'Source not yet established')+(source.pdfPage||source.locatorUnconfirmed?', '+evidencePageLabel(source):source.locator?'; '+source.locator:'');
-      if(source.url){const a=document.createElement('a');a.href=source.url;a.textContent=' Source';a.target='_blank';a.rel='noopener noreferrer';citation.append(a)}
-      details.className='reference-details';backlinks.className='reference-backlinks';li.append(citation,details,backlinks);list.append(li);
-      entry={number,li,details,backlinks,notes:new Set(),evidenceIds:new Set(),uses:0};entries.set(key,entry);
-    }
-    if(evidenceId){entry.evidenceIds.add(evidenceId);entry.li.dataset.evidenceIds=JSON.stringify([...entry.evidenceIds]);}
-    if(note&&!entry.notes.has(note)){const p=document.createElement('p');p.textContent=note;entry.details.append(p);entry.notes.add(note)}
-    return entry;
-  }
-  for(const node of copy.querySelectorAll('[data-claim]')){
-    if(!HazzardChapterContent.isProseNode(node))continue;
-    const id=node.dataset.claim,review=claimReview(registry,id),{record,refs,sources,negative,pending,state}=review;
-    node.dataset.reviewStatus=state;
-    if(registry.contextPolicy?.roles?.[id])node.classList.add('book-context');
-    const unverified=!state.startsWith('verified-'),primary=sources.some(s=>s?.kind==='primary-source-audit'),opposing=opposingClaims.has(id),superseded=sources.some(s=>s?.supersededBy)||!!pending?.supersededBy;
-    if(!unverified&&!primary&&!opposing&&!superseded)continue; // No element, text, superscript or hidden stamp for routine verified claims.
-    const selected=new Map();
-    function add(source,note,evidenceId){if(!source)return;const key=provenanceSourceKey(source),entry=reference(source,key,note,evidenceId);selected.set(key,entry)}
-    if(unverified){
-      const note=state==='unsupportable'?'UNVERIFIED — checked and unsupported. Do not learn this claim. '+negative.reason:state==='pending-source'?'UNVERIFIED — pending source. '+pending.reason:'UNVERIFIED — no claim-specific review. '+(record?.reviewBasis||'No claim-specific source search or review has been recorded.');
-      if(state==='unsupportable'&&negative.checkedSources?.length){for(const source of negative.checkedSources)add(source,note+' Audit: '+negative.reviewer+'; '+negative.checkedAt+'.')}
-      else if(pending?.source)add({...pending.source,chapter:record?.chapter},note);
-      else add({shortSource:'Source not yet established',chapter:record?.chapter},note);
-    }
-    if(primary||opposing||superseded){
-      for(const [i,source]of sources.entries()){
-        const note=source?.supersessionType==='source-discrepancy'?(source.discrepancyLabel||'Opposing source accounts.')+(source.supersessionReason?' '+source.supersessionReason:''):source?.supersededBy?'Historical source; a replacement source is cited alongside it.':opposing?'Opposing book statements are retained without reconciliation.':source?.kind==='primary-source-audit'?'Primary source.':'';
-        add(source,note,refs[i]);
-        if(source?.supersededBy)add(evidence[source.supersededBy],source.comparisonLinkLabel||'Replacement or opposing source.',source.supersededBy);
-      }
-      if(pending?.supersededBy)add(evidence[pending.supersededBy],'Correction to the historical claim; its original attribution remains pending.',pending.supersededBy);
-      if(opposing)for(const eid of opposingEvidence)add(evidence[eid],'Opposing book statements are retained without reconciliation.',eid);
-    }
-    const sup=document.createElement('sup');sup.className='provenance-ref';sup.dataset.readerMetadata='citation';sup.dataset.referenceFor=id;
-    for(const entry of selected.values()){
-      if(sup.childNodes.length)sup.append(document.createTextNode(','));
-      const a=document.createElement('a'),use=++entry.uses;a.id='source-cite-'+copy.dataset.chapterId+'-'+entry.number+'-'+use;a.href='#'+entry.li.id;a.textContent=String(entry.number);a.setAttribute('role','doc-noteref');a.setAttribute('aria-label','Source note '+entry.number);
-      a.onclick=event=>{event.preventDefault();showChapterInfo();entry.li.scrollIntoView({block:'nearest'});entry.li.focus({preventScroll:true});};
-      sup.append(a);
-      const back=document.createElement('a');back.href='#'+a.id;back.textContent='↩';back.setAttribute('aria-label','Return to citation '+entry.number+', occurrence '+use);
-      back.onclick=event=>{event.preventDefault();if(chapterInfo().open)chapterInfo().close();revealReading(a,{block:'center'});a.focus({preventScroll:true});};
-      entry.backlinks.append(document.createTextNode(' '),back);
-      const inspect=document.createElement('button');inspect.type='button';inspect.className='quiet';inspect.dataset.sourceReview=id;
-      inspect.textContent='Source details';inspect.setAttribute('aria-label','Source details for citation '+entry.number+'.'+use);
-      inspect.onclick=()=>showClaimProvenance(node);entry.backlinks.append(inspect);
-    }
-    let target=node;
-    if(node.tagName==='TR')target=node.lastElementChild;
-    else if(node.matches('table,.table-wrap'))target=[...node.querySelectorAll('td,th')].at(-1)||node;
-    else if(node.matches('ul,ol'))target=node.lastElementChild||node;
-    else if(node.tagName==='FIGURE')target=node.querySelector('figcaption')||node;
-    target.append(sup);
-  }
-  if(entries.size)copy.append(foot);
-}
-function showClaimProvenance(node){
-  const provenanceRegistry=reader.provenanceRegistry;
-  const id=node.dataset.claim,{record,sources,state,pending,negative}=claimReview(provenanceRegistry,id);
-  const info=chapterInfo(),body=info.querySelector('.provenance-content');body.replaceChildren();body.hidden=false;
-  info.querySelector('.chapter-info-body').hidden=true;
-  info.querySelector('#chapterInfoHeading').textContent='Source details';
-  info.querySelector('header button')?.setAttribute('aria-label','Close source details');
-  function line(text){const p=document.createElement('p');p.textContent=text;body.append(p)}
-  line('reviewStatus: '+state);
-  const entries=sources.filter(Boolean);
-  if(!entries.length)line('Evidence class: none recorded');
-  const list=document.createElement('ol');body.append(list);
-  function sourceEntry(source,kind){
-    const li=document.createElement('li'),label=document.createElement('div'),citation=document.createElement('div');
-    label.textContent=kind==='pending source (not verified)'?'Source awaiting verification':'Evidence class: '+(source.kind||kind);
-    const work=source.shortSource||source.shortCitation||source.citation||source.source||'Source not yet established';
-    const chapter=source.chapter||record?.chapter;
-    const location=source.url?(source.publishedAt||''):[source.pdfPage||source.locatorUnconfirmed?evidencePageLabel(source):source.locator||'',!source.printedPage&&!source.locatorUnconfirmed&&!/printed\s+p/i.test(work+' '+(source.locator||''))?'Printed page not recorded':''].filter(Boolean).join('; ');
-    citation.textContent=work+(chapter&&!source.url&&!/ch(?:apter)?\.?\s*\d/i.test(work)?', chapter '+chapter:'')+(location?'; '+location:'');
-    li.append(label,citation);
-    if(source.url){const a=document.createElement('a');a.href=source.url;a.textContent='Read source';a.target='_blank';a.rel='noopener noreferrer';li.append(a)}
-    list.append(li);
-  }
-  for(const source of entries)sourceEntry(source,'none recorded');
-  if(!entries.length&&pending?.source)sourceEntry(pending.source,'pending source (not verified)');
-  if(negative?.reason)line(negative.reason);
-  else if(pending?.reason)line(pending.reason);
-  else if(!entries.length)line(record?.reviewBasis||'No claim-specific source review recorded.');
-  if(!info.open)info.showModal();
 }
 // Keep the historical coordinate stream: quote offsets may span non-prose nodes.
 function textIndex(root=reader.copy,accept=()=>true){
@@ -641,5 +501,5 @@ function rangeQuote(ix,start,end){
   if(end<=start||!HazzardChapterContent.isProseNode(ix.nodes[start])||!HazzardChapterContent.isProseNode(ix.nodes[end-1]))return null;
   return {bookText:true,text:ix.s.slice(start,end),prefix:ix.s.slice(Math.max(0,start-48),start),suffix:ix.s.slice(end,end+48)};
 }
-  return {registerUnits,renderBookObjects,renderVerification,textIndex,textIndexSteps,wrapIndexRange,bookContextScore,annotationText,resolveRangeInIndex,nearestSavedPassage,placeRange,unwrapRange,bookTextIndex,bookOffsets,rangeQuote};
+  return {registerUnits,textIndex,textIndexSteps,wrapIndexRange,bookContextScore,annotationText,resolveRangeInIndex,nearestSavedPassage,placeRange,unwrapRange,bookTextIndex,bookOffsets,rangeQuote};
 };

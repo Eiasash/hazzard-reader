@@ -166,8 +166,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #copy .section-practice a{display:inline-flex;align-items:center;min-block-size:44px;padding-block:4px;color:var(--accent)}
 
 .mcq-citations .meta > a:only-child { display: inline-flex; align-items: center; min-block-size: 44px; }
-.mcq-page > label:has(> [data-select="track"]) { display: flex; align-items: center; gap: 8px; }
-.mcq-page > label > [data-select="track"] { min-block-size: 44px; padding: 4px 8px; background: var(--surface); color: var(--ink); border: 1px solid var(--control); border-radius: 8px; }
 
 .mcq-result { margin-block: 6px 3px; }
 .mcq-explanation { padding: 6px 8px; font-size:var(--type-label); line-height: 1.55; }

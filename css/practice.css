@@ -65,7 +65,6 @@ body #mcqViewport .today-reset button {
 /* Phone row rhythm shared with Chapters, Notebook and Settings. */
 body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!important}
 #flashcardView .flash-screen-title,#mcqViewport .practice-sr-title {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:0;padding:0}
-#statsViewport [data-stats-sitting] {padding-block:var(--row-pad-block)}
 
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
@@ -160,8 +159,8 @@ body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important
   #chapterRows .chapter-name {align-content:center}
 }
 
-body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
-body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
+body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
+body :is(#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
 }
@@ -252,8 +251,6 @@ body #copy .tested-repeat {display:none}
   color: var(--muted);
   border-color: var(--control);
 }
-#panel [data-pane="practice"] button.practice-due {display:grid;inline-size:calc(100% - 2px);box-sizing:border-box;text-align:start;font-family:var(--ui);cursor:pointer}
-.practice-due [data-flash-due] {grid-column:1;font:400 var(--type-label)/1.25 var(--ui)}
 /* A whole-line link the renderer split around a Hebrew locator: body size like its neighbours, flowing as one line. */
 body #copy a[data-standalone-link][data-split-link] {display:inline!important;line-height:inherit;font-size:1em}
 #copy li:has(> a[data-split-link]) {min-block-size:44px;align-content:center}

@@ -50,13 +50,10 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
 body #reader .chapter-nav.reading-finished {margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
-#copy .reading-end-test:not([open]) {display:none}
-#copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
 
-html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.sheet-row,.primary,[role=button],.reading-mode-link) {
+html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.sheet-row,.primary,[role=button]) {
   display:inline!important;min-width:0!important;min-height:0!important;min-inline-size:0!important;min-block-size:0!important;padding:0;margin:0
 }
-#panel .sections-recent {clear:both;margin:1em 0 0;padding:.75em 0 0;border-block-start:1px solid var(--rule);font:400 var(--type-small)/1.4 var(--ui)}
 
 #copy.reading-copy .reading-attribution {font:inherit}
 

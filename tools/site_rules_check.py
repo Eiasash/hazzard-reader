@@ -237,7 +237,7 @@ _INSPECT = r"""([view, retiredLabels]) => {
     check(tabs.map(text).join() === 'Revision,Summary,Book,Questions' && sameRow(tabs) &&
           tabs.filter(e => e.hasAttribute('aria-current')).map(text).join() === view,
           'TABS four chapter views on one row with correct selection');
-    check(!all('#copy .chapter-switch,#copy .study-view-tabs').some(visible), 'TABS duplicate switch');
+    check(!all('#copy .chapter-switch').some(visible), 'TABS duplicate switch');
   }
   if (['Revision','Summary','Book','Articles','Harrison','Law'].includes(view)) {
     const tables = all('#copy table, #copy img[alt]').filter(t => t.tagName === 'TABLE' || /^Table\b/i.test(t.alt));

@@ -280,7 +280,7 @@ window.HazzardEvidence = (() => {
       HazzardScreenResume.keep({hazzardReaderY:scroller.scrollTop,examReturn:{anchor:anchorId,offset,expanded}},url);
     });
   }
-  const EXAM_LIST_TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,#memory-aids,[data-reader-metadata="memory-aids"],.study-cram,.endcap,script,template';
+  const EXAM_LIST_TRAILING='.chapter-nav,.study-flashcards,[data-study-flashcards],.memory-aids,.study-cram,.endcap,script,template';
   const examMembership=new WeakMap();
   function chapterExams(node){
     return examMembership.get(node.closest('[data-chapter-id]'));
@@ -558,7 +558,7 @@ window.HazzardEvidence = (() => {
       }
     }
     let section,serial=0,markerStep=0;
-    const markers=study?'h2,[data-exam-page],[data-exam-ids],[data-practice-ids]':'a.pg,a[id^="p"],[data-exam-ids],[data-practice-ids]';
+    const markers=study?'h2,[data-exam-ids],[data-practice-ids]':'a.pg,a[id^="p"],[data-exam-ids],[data-practice-ids]';
     for(const marker of copy.querySelectorAll(markers)){
       if(++markerStep%120===0)await new Promise(r=>setTimeout(r,0));
       if(marker.tagName==='H2'){
@@ -567,7 +567,7 @@ window.HazzardEvidence = (() => {
         sections.push(section);
         continue;
       }
-      const page=Number(marker.dataset.examPage||marker.dataset.page||(/^p\d+$/.test(marker.id)?marker.id.slice(1):0));
+      const page=Number(marker.dataset.page||(/^p\d+$/.test(marker.id)?marker.id.slice(1):0));
       const entries=page ? byPage.get(page)||[] : (marker.dataset.examIds||'').split(/\s+/).filter(id=>data.questions[id]).map(id=>[id,data.questions[id]]);
       const practice=(marker.dataset.practiceIds||'').split(/\s+/).filter(id=>data.questions[id]);
       if(section)for(const id of [...entries.map(([id])=>id),...practice])section.ids.add(id);
@@ -737,8 +737,6 @@ window.HazzardEvidence = (() => {
     if(!refPara||!refHref)return null;
     const existing=refPara.querySelector('a.mcq-ref-link');
     if(existing){existing.href=refHref;return existing;}
-    const studyBtn=refPara.querySelector(':scope > a.mcq-ref-study');
-    if(studyBtn)studyBtn.remove();
     const split=splitReferenceLine(refPara.textContent);
     const link=document.createElement('a');
     link.className='mcq-ref-link';
@@ -782,7 +780,6 @@ window.HazzardEvidence = (() => {
       lineSpan.append(beforeFrag,link,afterFrag);
       refPara.replaceChildren(lineSpan);
     }
-    if(studyBtn)refPara.append(studyBtn);
     return link;
   }
   function parseHazzardReference(text,tocChapters=[]){

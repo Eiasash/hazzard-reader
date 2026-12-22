@@ -17,7 +17,6 @@
 .drug-body ul{list-style:none;padding:0;margin:0}
 .drug-body li{padding:0;margin:0 0 8px}
 .drug-body a{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;padding:4px 0;box-sizing:border-box}
-.drug-body .drug-aliases{font-size:var(--type-label);margin:0 0 8px;line-height:1.5;overflow-wrap:anywhere}
 .drug-sources q{display:block;font-size:var(--type-label);overflow-wrap:anywhere}
 .drug-index summary:focus-visible,.drug-index a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 

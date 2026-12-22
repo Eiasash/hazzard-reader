@@ -179,14 +179,12 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 #flashcardView .flashcard-actions button:disabled{opacity:.55}
 #flashcardView #flashcardAnswer summary{min-height:44px;align-content:center;cursor:pointer}
 .study-page{display:flex;flex-direction:column}
-.study-group[data-study-continuation]>summary{display:none}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
 #copy.study-page>h1{margin-block:0 .35em}
 #copy.study-page .study-flashcards{margin-block:4px 8px}
 #copy.study-page>.study-group{margin-block:0;border:0;border-block-end:1px solid var(--rule);border-radius:0}
 #copy.study-page>.study-group>summary{padding-block:6px}
-#copy.study-page>.study-group[data-study-continuation]{border:0}
 
 #panel[open][data-primary=true]{
   position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height));margin:0;
@@ -401,7 +399,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 /* Notebook text search across highlights, notes, bookmarks and questions. */
 /* Keep front-of-chapter opening compact so first book paragraph appears on arrival. */
 #copy h1.chapter-canonical-title { margin-block-end: .4em; }
-#copy .chapter-byline { margin-block: 0 4px; font-size: var(--type-label); color: var(--muted); }
 
 .read-references { margin-block: .6em; border-block-start:1px solid var(--rule); }
 .read-references > summary { cursor:pointer; min-block-size:44px; align-content:center; color:var(--muted); font:600 var(--type-label)/1.3 var(--ui); }
@@ -431,11 +428,9 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 #copy cite.study-locator a[href] {font-size:inherit}
 /* Ham's Primary Care Geriatrics 8e notes: end of a Study page, and the link to them at the head of Book text */
 #copy .hams-notes-intro {color:var(--muted);font:400 var(--chrome)/1.45 var(--ui)}
-#copy .hams-cite {white-space:nowrap}
 #copy .hams-notes-link {margin:.2em 0 .8em;font:600 var(--chrome)/1.3 var(--ui)}
 #copy .hams-notes-link a {color:var(--accent)}
 :is(abbr,a).study-abbr {color:inherit;text-decoration:none!important;cursor:pointer;-webkit-touch-callout:none;-webkit-user-drag:none}
-:is(abbr,a).study-abbr[data-abbr-section-first] {text-decoration:underline dotted color-mix(in srgb,var(--muted) 58%,transparent)!important;text-decoration-thickness:1px;text-underline-offset:.18em}
 body.marking :is(abbr,a).study-abbr {cursor:inherit}
 #abbrTip:not([hidden]) {position:fixed;z-index:95;max-inline-size:min(320px,calc(100vw - 16px));padding:6px 10px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);color:var(--ink);font:400 var(--type-label)/1.35 var(--ui);box-shadow:0 3px 12px rgb(0 0 0 / .22);overflow-wrap:break-word}
 #abbrTip .abbr-tip-jump {color:var(--accent);font-weight:600;text-decoration:underline;white-space:nowrap;margin-inline-start:4px}
@@ -450,4 +445,4 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept{margin-block:8px;padding:8px 10px;border:1px solid var(--rule);border-radius:12px}
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
-:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,[data-generated-status],#flashcardUndo){touch-action:pan-y pinch-zoom}
+:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}

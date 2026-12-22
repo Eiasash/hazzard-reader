@@ -253,7 +253,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v960" integrity="sha256-OvWB60aKzDFRpT+cwfAE/ouANRkNNQfM9Y7Rrk4PUjE= sha256-oy914w3kH8tWA+BoZ772XQ1HMlJ3Pw7MeTi8mAJGqsw="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v960" integrity="sha256-gUmFUF66HiuNWdGVJ6uyLvFmjYFN4XIz6KVKABL7EZQ= sha256-stGV6io1B2/7bBJyM2V8wV2ie98qAkm8CPTeIsV8Fns="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -523,8 +523,6 @@ dialog button{min-block-size:var(--tap)}
 #closePanel{margin-inline-start:auto}
 .settings-controls{display:flex;align-items:center;gap:var(--s1);flex:none}
 #panel:not([data-current-pane="tools"]) .settings-controls{display:none}
-.control-group{border:0;padding:0;margin:0 0 var(--s2);min-inline-size:0}
-.control-group legend{font:400 var(--small)/1.4 var(--ui);color:var(--muted);margin-block-end:var(--s1)}
 label{display:block;font:400 var(--label)/1.4 var(--ui);margin-block:var(--s3) var(--s2)}
 input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--control);border-radius:var(--s2);background:var(--page);padding:var(--s3)}
 /* Legacy exact-word highlights remain readable and removable. */
@@ -541,34 +539,9 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 :root{--mute:var(--muted);--stop:#a54a35;} :root[data-theme="dark"]{--stop:#e2a18e} .fig figcaption{font:400 var(--small)/1.5 var(--ui);color:var(--muted)} .fig svg{display:block;inline-size:100%}
 
-/* Only exception references enter the reading flow; audit data stays in JSON. */
-.provenance-ref{display:inline;font-size:var(--type-small);line-height:0;vertical-align:super;font-weight:400;white-space:nowrap;margin:0 0 0 .12em;padding:0;border:0;background:none;color:inherit}
-.reading-copy .provenance-ref a{color:inherit;text-decoration:none;border:0;background:none;padding:0;font:inherit}
-.provenance-ref a:focus-visible,.provenance-references a:focus-visible{outline:1px solid currentColor;outline-offset:2px}
-.reading-copy .provenance-references{margin-block-start:2em;font-size:var(--type-small);color:var(--muted);border:0;background:none;padding:0}
-.reading-copy .provenance-references h2{font-size:1em;font-weight:400;border:0;padding:0}
-.reading-copy .provenance-references li,.reading-copy .provenance-references p{font:inherit;line-height:1.5;border:0;background:none;padding:0;margin-block:.5em}
-.provenance-references a{color:inherit;overflow-wrap:anywhere}
-.reference-backlinks{white-space:normal}
-.book-caption{display:block;margin:calc(12px * var(--fs,1)) 0;color:var(--mute);font-size:var(--type-small);line-height:1.5}.book-caption strong,.book-caption span{display:block}.book-caption strong{color:var(--ink)}
-
-/* Preserve pending text without coloured panels or full-width provenance badges. */
-
-/* Country-specific book context: full text retained at lower prominence. */
-.reading-copy .book-context{color:var(--muted);border-inline-start:calc(2px*var(--fs,1)) solid var(--rule);padding-inline-start:var(--s2)}
-/* On-demand provenance and printed-table notes share a centered top-layer dialog. */
-#chapterInfo{inset:auto;top:calc(var(--vv-top,0px) + var(--s4));left:calc(var(--vv-left,0px) + max(var(--s3),(var(--vv-width,100vw) - min(calc(520px * var(--fs,1)),calc(var(--vv-width,100vw) - var(--s6)))) / 2));inline-size:min(calc(520px * var(--fs,1)),calc(var(--vv-width,100vw) - var(--s6)));max-block-size:calc(var(--vv-height) - var(--s8));overflow:auto;border:var(--line) solid var(--control);border-radius:var(--radius);padding:var(--s4);font:400 var(--small)/1.5 var(--ui);overscroll-behavior:contain;box-shadow:0 var(--s2) var(--s6) rgb(0 0 0 / .18)}
-#chapterInfo::backdrop{background:var(--veil)}
-#chapterInfo header{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);margin-block-end:var(--s3)}
-#chapterInfo h2{font-size:var(--subhead);margin:0;min-inline-size:0}
-#chapterInfo header button{flex:none}
-#chapterInfo p{margin:var(--s3) 0 0}
-#chapterInfo ol{padding-inline-start:var(--s6);margin:var(--s3) 0 0}
-#chapterInfo li+li{margin-block-start:var(--s3)}
 /* Reading headings share the app size preference. */
 .chapter-nav{flex-wrap:wrap;}
-.chapter-nav button{flex:1 1 calc(140px * var(--fs,1))}.drill-q{border-block-end:var(--line) solid var(--rule);}
-.drill-q details summary{cursor:pointer;font:600 var(--label)/1.4 var(--ui);color:var(--accent);min-block-size:var(--tap);display:flex;align-items:center}
+.chapter-nav button{flex:1 1 calc(140px * var(--fs,1))}
 #offlineReady{margin:var(--s2) 0 0}
 
 /* v34: navigation stays outside the reading area, including when a sheet is open. */
@@ -662,7 +635,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel .rows button{padding-block:8px;font-size:var(--type-label)}
 .library-row>.chapter-name{font-size:var(--type-label);padding-block:8px}
 .library-search{top:48px}
-.reading-copy .book-context{font-size:var(--body)}
 
 /* v39: phone navigation, compact self-grading and distinct exam pearls. */
 :root{--exam:#855200;--exam-soft:#fff1cc;}
@@ -674,7 +646,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 :root[data-theme="dark"] #savedTick{color:var(--page)}
 .exam-page-badge{display:inline-block;background:var(--exam-soft);color:var(--exam);border:1px solid var(--exam);border-radius:5px;padding:1px 6px;font:600 var(--type-small)/1.5 var(--ui);white-space:nowrap}
 .reading-copy a.pg[data-exam]::before{background:var(--exam-soft);border-color:var(--exam);color:var(--exam);font-weight:600}
-.drill-q{padding-block:8px}.drill-q>p{margin-bottom:6px}
 /* One settings control row; text follows the reader size. */
 #panel[data-current-pane="tools"]{--body:var(--type-body);--small:var(--type-label);--label:var(--type-control);--tap:40px;max-block-size:calc(var(--vv-height) * .25);padding:10px 12px;font:var(--type-label)/var(--type-subhead) var(--ui);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #panel[data-current-pane="tools"] *{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -710,7 +681,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #appTabs{--fs:inherit;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding-inline:2px}
 #appTabs button,#appTabs [data-tab="tools"]{position:relative;gap:2px;padding:2px 0;font:600 var(--type-label)/1.2 var(--ui);white-space:nowrap;letter-spacing:0}
 #appTabs button>span{overflow:visible;text-overflow:clip}
-/* What's new dot now lives on #settingsGear in css/reader-tools.css */
 #library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterPool,#chapterSortStatus){display:none!important}
 
 #chapterSortStatus{font:var(--type-label)/1.3 var(--ui);margin:4px 0}
@@ -721,7 +691,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
 .reading-copy h2.callout-heading{font-family:inherit;font-size:1em;font-weight:600;line-height:inherit;margin:1.33em 0;text-wrap:wrap}
 #shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
-[data-review="bank"],[data-changed="bank"],[data-stats="bank"],.mcq-page a[href="?chapter=bank"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.mcq-page a[href="?chapter=bank"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 
 /* The saved green colour is displayed as an underline. */
 .marking [data-unit] {-webkit-tap-highlight-color:transparent}

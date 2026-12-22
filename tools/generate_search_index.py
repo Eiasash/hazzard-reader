@@ -90,7 +90,7 @@ def generate():
            }
           else if(block.matches('h1,h2,h3,h4,summary'))kinds[i]='heading';
           else if(inNumbers)kinds[i]='number';
-          if(!inTest&&!block.closest('.read-inline-question,details.study-self-check,[data-recall-key]'))continue;
+          if(!inTest&&!block.closest('.read-inline-question,details.study-self-check'))continue;
           const last=ranges.at(-1);
           if(last&&last[1]===i-1)last[1]=i;
           else ranges.push([i,i]);

@@ -97,7 +97,7 @@ paths.update(build_chapter_layout(manifest))
 # The full files remain inputs for the trusted rebuild and local tools.
 # Publish the query groups only, including complete stem and option data.
 paths.update(question_files.keys() - {'data/mcq/catalog.json', 'data/mcq/search-options.json'})
-paths.update({'js/question-data.js','data/verification-registry.json'})
+paths.add('js/question-data.js')
 # Only the current chapter's stable highlight IDs are needed at startup.
 registry = json.loads((ROOT / 'data/mark-unit-registry.json').read_text(encoding='utf-8'))
 manifest['markUnitFiles'] = True

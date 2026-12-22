@@ -5,7 +5,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
   const fastScroll=$('#fastScroll'),fastScrollTrack=$('#fastScrollTrack'),fastScrollThumb=$('#fastScrollThumb');
   let fastScrollHideTimer=0,fastScrollDragging=false;
   function fastScrollTarget(){
-    if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open],#chapterInfo[open]'))return null;
+    if(document.querySelector('dialog[open]:not(#panel),#imageZoom[open],#tableViewer[open]'))return null;
     if(panel.open)return null;
     const chapter=readingChapterId(reader.cid);
     return chapter&&document.body.classList.contains('reader-section-mode')&&currentPrimaryScroller()===readerScroll?readerScroll:null;

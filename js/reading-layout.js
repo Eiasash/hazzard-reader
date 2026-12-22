@@ -124,7 +124,7 @@ window.HazzardReading = (() => {
     if(exam.size)footer.prepend(asked(exam,undefined,scope));
     return footer;
   }
-  const sourcesSelect='.inline-cite-group,.study-source-cite,.hams-cite,cite.study-locator,.study-source-link,a.cite-line,a.pg-cite,a[href^="http"]';
+  const sourcesSelect='.inline-cite-group,.study-source-cite,cite.study-locator,.study-source-link,a.cite-line,a.pg-cite,a[href^="http"]';
   const hamsPage=String.raw`\d+(?:\.e\d+)?`;
   const hamsRange=String.raw`${hamsPage}(?:\s*[\u2013\u2014\u2212-]\s*${hamsPage})?`;
   const hamsEdition=/^\(?(?:From\s+)?Ham['’]s\s+8e\b(?:,\s*|\s+)?/i;
@@ -204,7 +204,7 @@ window.HazzardReading = (() => {
   // Remove only the typography belonging to relocated citations. A snapshot of the
   // inline text lets a space, preposition and citation live in different mark spans.
   function cleanSourceGaps(root){
-    const selector='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.study-current-practice,.reader-guidance,.study-inline-body';
+    const selector='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.study-current-practice,.reader-guidance';
     const blocks=new Set();
     for(const source of root.querySelectorAll('.reading-source-former')){
       if(!HazzardChapterContent.isProseNode(source))continue;
@@ -607,10 +607,6 @@ window.HazzardReading = (() => {
     flowPassages(copy,register);
     const originals=[...copy.children];
     const late=[];
-    for(const e of copy.querySelectorAll(':scope>[data-book-quirks]')){
-      if(e.matches('details')){e.dataset.readingExtra='quirks';late.push(e);}
-      else if(!e.matches('h2')){const d=disclosure(he?'הערות לספר':'Book quirks','reading-extra');e.before(d);d.append(e);d.dataset.readingExtra='quirks';late.push(d);}
-    }
     for(const el of originals){
       if(!he&&el.parentElement===copy&&el.matches('details.study-group[data-study-group="israel"]')){
         el.dataset.readingExtra='israel';late.push(el);continue;
@@ -710,15 +706,12 @@ window.HazzardReading = (() => {
     const value=want?'quick':'full';
     if(!copy?.dataset.readingArranged)return;
     copy.dataset.summaryMode=value;
-    for(const a of copy.querySelectorAll('.reading-mode-link')){
-      if(a.dataset.summaryMode===value)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
-    }
   }
   function finish(copy,{next,nextId,readButton}){
     const nav=document.createElement('nav');nav.className='chapter-nav endcap reading-finished';nav.setAttribute('aria-label','Chapter actions');
     const box=copy.querySelector(':scope > .study-test,:scope > details[data-study-group=recall]');
     if(box){
-      const selfChecks=box.querySelector('details.study-self-check,details[data-recall-key],.drill-q,[data-marked]');
+      const selfChecks=box.querySelector('details.study-self-check,[data-marked]');
       if(!selfChecks)box.classList.add('reading-past-list');
       else for(const links of box.querySelectorAll('.study-question-row,.chapter-exam-membership'))links.classList.add('reading-past-list');
     }
@@ -742,7 +735,7 @@ window.HazzardReading = (() => {
       }
     const bylines=[];
     for(let el=title.nextElementSibling;el;el=el.nextElementSibling){
-      if(el.matches('[data-reader-metadata],.chapter-byline')){if(el.matches('.chapter-byline'))bylines.push(el);continue;}
+      if(el.matches('[data-reader-metadata]'))continue;
       if(!el.matches('p')||el.querySelector('a.pg')||clean(el.textContent).length>420)break;
       const text=clean(el.textContent);
       if(!/^(?:By\s+)?(?:[A-ZÀ-Ž][\p{L}’'.-]+\s+){1,4}(?:[A-ZÀ-Ž][\p{L}’'.-]+)(?:\s*,|\s+and\s+|$)/u.test(text))break;
@@ -753,12 +746,12 @@ window.HazzardReading = (() => {
       bylines.forEach((el,i)=>{if(i)by.append(', ');by.append(el);});
     }
     const note=copy.querySelector(':scope>.read-editorial-notes');
-    const opening=[...copy.children].find(el=>el.matches('p')&&clean(el.textContent).length>85&&!el.matches('.eyebrow,.chapter-byline,.read-opening-page-source')&&!el.closest('.reading-byline'));
+    const opening=[...copy.children].find(el=>el.matches('p')&&clean(el.textContent).length>85&&!el.matches('.eyebrow,.read-opening-page-source')&&!el.closest('.reading-byline'));
     if(note)note.hidden=true;
     const buildNotes=copy.querySelector('#chapter-notes');if(buildNotes)buildNotes.hidden=true;
     if(opening)for(const node of [...copy.children]){
       if(!(node.compareDocumentPosition(opening)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
-      if(node.matches('.exam-count,.exam-links,.front-practice-note,details.study-current-practice'))opening.after(node);
+      if(node.matches('.exam-count,.exam-links,details.study-current-practice'))opening.after(node);
     }
     const references=[...copy.querySelectorAll(':scope>.hams-notes-link')];
     const current=copy.querySelector('details[data-reader-metadata="chapter-sources"]');
@@ -945,7 +938,7 @@ window.HazzardReading = (() => {
     for(const part of copy.querySelectorAll('.law-lesson,details:not(.reading-table,.reading-sources,.law-sources,.clinical-sources,.read-references)')){
       if(!part.closest('.reading-sources,.law-sources,.clinical-sources,.read-references'))sourceSections(part);
     }
-    for(const cite of copy.querySelectorAll('.study-source-cite,cite.study-locator,.hams-cite,.pg-cite,.cite-line,.study-source-link')){
+    for(const cite of copy.querySelectorAll('.study-source-cite,cite.study-locator,.pg-cite,.cite-line,.study-source-link')){
       if(!cite.closest('[hidden],.reading-source-former,.reading-sources,.law-sources,.clinical-sources,.read-references'))collectSources(cite,pages);
     }
     for(const page of copy.querySelectorAll('a.pg[data-page][id]')){

@@ -141,7 +141,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   main.addEventListener('pointerup',event=>{if(ownsPointer(event))finish(event,event);});
   for(const type of ['pointercancel','lostpointercapture'])main.addEventListener(type,event=>{if(ownsPointer(event))cancel();});
   main.addEventListener('scroll',event=>{
-    if(!event.target.closest?.('#readerScroll,#pairedStudy,#mcqViewport'))return;
+    if(!event.target.closest?.('#readerScroll,#mcqViewport'))return;
     if(state.stroke?.type==='touch'&&!state.stroke.selecting)cancel();
   },true);
   window.addEventListener('blur',cancel);
