@@ -38941,12 +38941,6 @@
       "firstSix": "Cancer and Venous Thromboembolism For patients",
       "sha256": "f222c6aa0c7f40a57be09b98776fd9b2e3c848d093112e23295e696c7da088fc"
     },
-    "question/mcq-381c1119cf6b0ea23a5de85f/option/3@32131b48237ce5f2390c950899c6f27c1edbaeb8b66c5d0f7ec28b465e7c8fe5": {
-      "source": "Harrison 22e",
-      "locator": "p. 2163",
-      "firstSix": "Cancer and Venous Thromboembolism For patients",
-      "sha256": "f222c6aa0c7f40a57be09b98776fd9b2e3c848d093112e23295e696c7da088fc"
-    },
     "question/mcq-381c1119cf6b0ea23a5de85f/option/3@717b106b41c59c5250dee083bbfe024bc2fb240f1dfe695501f156a51f2ac658": {
       "source": "Harrison 22e",
       "locator": "p. 2163",
@@ -39685,18 +39679,6 @@
       "firstSix": "Both paid and family caregivers especially",
       "sha256": "bd07334b6eccfe8182a8a60e199c13b2e77b87fdd7ad9a7c8cc0b8772993de64"
     },
-    "question/mcq-3930432ad2e2d08988109924/option/0@3ed4bc5e735b9b44dbf0efe13f122a279d6b16d563e9b40464aae8ee17e795ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "Physical therapists can play an important",
-      "sha256": "d43bbc7590ecf6b467464a54800dcd9ae155d9a5cd2e2f136aad4cf0241f68e5"
-    },
-    "question/mcq-3930432ad2e2d08988109924/option/1@c9b992205bfd62ec58603791c5d8dab17fd1faa0525fae98876db850267c9aa5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "OTs can directly observe a patient's",
-      "sha256": "18f1646e1074c1478248c79c3ee23c8524f61c35372b353e7e101bf2bebb7e8e"
-    },
     "question/mcq-3930432ad2e2d08988109924/option/2@320c70ba86da8a79ec3a6937c2c5277107d269746aac836500e05c4b40765f73": {
       "source": "Hazzard 8e",
       "locator": "p. 1637",
@@ -39708,24 +39690,6 @@
       "locator": "p. 1637",
       "firstSix": "Finally PTs/OTs can also train caregivers",
       "sha256": "13c7652a20fcc1348ffc491a4aa031514435301b09495b51b5e43b697ca073da"
-    },
-    "question/mcq-3930432ad2e2d08988109924/option/3@8b080916404df403f27b1bdf735629f0acfababc22b618625719427911ee8bfd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "There are strongest data for patients",
-      "sha256": "c3de33d09a8d668f58cba91906a2f109d99d2b39d31357c53cd9b9e262d853b5"
-    },
-    "question/mcq-3930432ad2e2d08988109924/option/3@ec3650ce2f50fa94b942732dbce16d07caee57d552272f5453a0f6b280fc77bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "Recommending a specific nonpharmacologic modality will",
-      "sha256": "148179571a97d3e0d8b18c5ed587070307074bf1688c1787cd955a2d74f390ff"
-    },
-    "question/mcq-3930432ad2e2d08988109924/trap@73c09df44b439bba9432c187bf668ec74d9680aeab54ab3fe57c1d91198d9b9d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "Nonpharmacologic approaches include cognitive behavioral therapy",
-      "sha256": "1c196fbd7cd9ca5aea08359ee11ba1e9c84c974b21c7b0424b5a0c1715810f98"
     },
     "question/mcq-394b09b012e422c737c9189f/opening@908721500219aed941daad9cf19286cb1a40a3e207318f5935d16e34bbd300d0": {
       "source": "law/takanot-11262.pdf",
@@ -151210,12 +151174,6 @@
       "firstSix": "Finding out if the patient has",
       "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
     },
-    "question/mcq-fa5101711f10f297a625ec0b/option/3@6c76925d7574bf3fad6eaa58dd8a80f5cce7e74c45ed67efcf77c7a7c0986f29": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1018",
-      "firstSix": "This may involve contacting someone in",
-      "sha256": "0a36d0265365fa581073af5146bd5890d72b15f99b710583abb27fa6c157980e"
-    },
     "question/mcq-fa5101711f10f297a625ec0b/trap@2788cc7b8f0a7f4e22d5f4535e31710601c39a8021b79e84e772e8bf91c44f83": {
       "source": "Hazzard 8e",
       "locator": "p. 1018",
@@ -194323,18 +194281,6 @@
       "firstSix": "Generally accepted risk factors associated with",
       "sha256": "d79992c24a265f0175be8d7f76cf66167184ce4d1f57ef78c37a28bd5cbb0b38"
     },
-    "question/mcq-3930432ad2e2d08988109924/option/0@635d679a8600b15401898f405e4275acfeebaab0e6c419c53dc4168ec2ffe5f7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "Both paid and family caregivers especially",
-      "sha256": "bd07334b6eccfe8182a8a60e199c13b2e77b87fdd7ad9a7c8cc0b8772993de64"
-    },
-    "question/mcq-3930432ad2e2d08988109924/option/1@2709ef36ae5fa5ba0f41f9f1a31258f7df512edb85a787e4de339b00b5b0b3c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1637",
-      "firstSix": "Both paid and family caregivers especially",
-      "sha256": "bd07334b6eccfe8182a8a60e199c13b2e77b87fdd7ad9a7c8cc0b8772993de64"
-    },
     "question/mcq-43761011f77f560c94410e12/opening@1247e1d18bc8ca465269864c00bd5ffdf9852e8687d108afaa2bd9864ec47d26": {
       "source": "Hazzard 8e",
       "locator": "p. 886",
@@ -204643,25 +204589,7 @@
       "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
       "sha256": "b6d9154c3e33273af9e88bcc02d9491035b437cd0fe9ae4dfe9b98609cbb5ac6"
     },
-    "question/mcq-c3cc0a5c661e3335e277701e/opening@61530e06b401b68a5707628adb692f607bfe37adc1cfc8099b964e73d94e450c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
     "question/mcq-c3cc0a5c661e3335e277701e/opening@8f11faa1dd915c7e5c5df799d758bd1faa776c61ed66b97e994ee1fdcf3ba183": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/option/0@2940d07596a0555e6d0a0ffe4284e7c6165b1a5555b59b3c858721a3f8c55336": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/option/0@61fe879ad6c5d5cc3748658fb276d39daa864aeb7f6fc4730ecdcf8ddac666e8": {
       "source": "Hazzard 8e",
       "locator": "p. 1613",
       "firstSix": "Their presence does not correlate with",
@@ -204674,36 +204602,6 @@
       "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
     },
     "question/mcq-c3cc0a5c661e3335e277701e/option/1@704f2636242d87bc31cd9454e4699cbb309cebd32d848317a270c66ecc2a14fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/option/2@10ec2ff66cac7e7d6ba5c7fd4d64d675f1f9f96b925bbfec07614525c85ea8e6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/option/2@8c0d0ae54f758c043107504a1722a3a6530d4138d913079726bf666f795d5ed9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/option/3@564d2b6591b559f64e7b42f56174dc78b09ded83c1431f2db984ea2d543faa3e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/option/3@d57e71da4f08a10b55667b2a308196d2f859b9b6410f0340ea28d2d40689a790": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1613",
-      "firstSix": "Their presence does not correlate with",
-      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
-    },
-    "question/mcq-c3cc0a5c661e3335e277701e/trap@4fe2edcd113ce65cac1b1bbbcbeef8961f549f6170596d8a8f270639d695fb6d": {
       "source": "Hazzard 8e",
       "locator": "p. 1613",
       "firstSix": "Their presence does not correlate with",
@@ -218820,36 +218718,6 @@
       "locator": "p. 2115",
       "firstSix": "Although many patients have a normal",
       "sha256": "eed90ddf13761fe870f6f09eb40b9badc3b26e95fe1c8f6ad93e9349555a5a4d"
-    },
-    "question/mcq-c054667665d6bd832bbc77e4/option/2@8d43c719c1cd3f7aa683fb0223e7449cbd1a0c122855b1b21322f2321e101e7c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "A commonly employed regimen is metoprolol",
-      "sha256": "903dd866d8941fe824c1d41122f894de74778b1b519a25fe1f9b6a9bae6c1209"
-    },
-    "question/mcq-c054667665d6bd832bbc77e4/option/2@fa4037f65c80cf7676a04e4d4c96067121d35819049144431cdda0d7f260364a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "A commonly employed regimen is metoprolol",
-      "sha256": "903dd866d8941fe824c1d41122f894de74778b1b519a25fe1f9b6a9bae6c1209"
-    },
-    "question/mcq-c054667665d6bd832bbc77e4/option/3@45d6b7d1648d1b7e05da08c442bfa3fddcfa2a4df1dfd272bd5b964d4f3ddbe4": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Morphine also has a vagotonic effect",
-      "sha256": "282e8d8592dd357b6827569c7c53ec53f837651b1be01c47cbf202d00f35e0dc"
-    },
-    "question/mcq-c054667665d6bd832bbc77e4/option/3@7b3609c5bacf199818ab74fa93f861f6b8993867a4e26ac5194425aaddbc9028": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Therefore it is reasonable to use",
-      "sha256": "5c2da05ae47b6131c70d62dfc10e252e15a1e236259fe16d3f8a33d4562e9093"
-    },
-    "question/mcq-c054667665d6bd832bbc77e4/trap@065401df18f4f41b43b88da22d3058815c36e0ec21039618ae5fb22b8d296c6e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "An idiosyncratic reaction to nitrates consisting",
-      "sha256": "2371ec672a50794d6089089c9cc08dfd8cf7cc199d3fcf3c9fd81c986022944f"
     },
     "question/mcq-c1edf9cc1022a153ca1bc281/opening@d821eca6fd8cf9d89eccb2048c289227576fba06ec00e2267b13ae60c96bf6b3": {
       "source": "Hazzard 8e",
@@ -240685,12 +240553,6 @@
       "firstSix": "Older adults are at risk for",
       "sha256": "1d46c6ef910a1d65282eb9282294a0ba327ab8e484d24cdb8a75c110d8a141e4"
     },
-    "question/mcq-85565a3120bfd9f5c12c8d84/option/0@c93c91cbab9ab82cfefc4385b1a475cdffcad3a943a22770a7542929f6c0f166": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Stage 1 Intact skin with nonblanchable",
-      "sha256": "c8262c0d96167db314bfe062dbef2b4b7bd3119204b9f84853cea60a2507bcc9"
-    },
     "question/mcq-85565a3120bfd9f5c12c8d84/option/0@e791030c3408106954711e43aca6b306fab32dae49182e786edadb7c5f89a9c0": {
       "source": "Hazzard 8e",
       "locator": "p. 686",
@@ -240709,18 +240571,6 @@
       "firstSix": "Stage 1 Intact skin with nonblanchable",
       "sha256": "c8262c0d96167db314bfe062dbef2b4b7bd3119204b9f84853cea60a2507bcc9"
     },
-    "question/mcq-85565a3120bfd9f5c12c8d84/option/2@9bb12387538d65f4380270ccc5e8bc381ce275ac93bb52ccf43a92562ba696a9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "This stage of tissue injury is",
-      "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
-    },
-    "question/mcq-85565a3120bfd9f5c12c8d84/option/2@d9f2bee279a45c740096081197c4732b5aa3fb6c52a371d04a2ed9b5bb177763": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Stage 1 Intact skin with nonblanchable",
-      "sha256": "c8262c0d96167db314bfe062dbef2b4b7bd3119204b9f84853cea60a2507bcc9"
-    },
     "question/mcq-85565a3120bfd9f5c12c8d84/option/3@065c0552e430bc9850ad9d6dc9bad4ac32436228032f1dbb087b8e046d5f1458": {
       "source": "Hazzard 8e",
       "locator": "p. 686",
@@ -240732,12 +240582,6 @@
       "locator": "p. 686",
       "firstSix": "This stage of tissue injury is",
       "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
-    },
-    "question/mcq-85565a3120bfd9f5c12c8d84/trap@6f67e0894290077a653470ca20727ffd62b34f0cb04aeda79f6bb891de1b1657": {
-      "source": "Hazzard 8e",
-      "locator": "p. 686",
-      "firstSix": "Deep tissue PI Initially appears as",
-      "sha256": "8d0ebd24fce797df7cb07a6f5c4a0263317ef64dde5f98d58e677436fb98360f"
     },
     "question/mcq-87337972e3986e96274f9def/option/1@1abfcbe38e5c6e7f428f9cfbd4e0b110ddb582d08e7ddaebb3c96b670db3bc07": {
       "source": "Hazzard 8e",
@@ -262067,6 +261911,156 @@
       "locator": "p. 640",
       "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-381c1119cf6b0ea23a5de85f/option/3@31ac701f0789d845ac91c835a0c644d7ab6b85e027e6f5fc9fd87e00106c07d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2163",
+      "firstSix": "Cancer and Venous Thromboembolism For patients",
+      "sha256": "f222c6aa0c7f40a57be09b98776fd9b2e3c848d093112e23295e696c7da088fc"
+    },
+    "question/mcq-3930432ad2e2d08988109924/option/0@755eaf668fa7714017d21ee264ae864f5749e592d87fd9d8a56967d398e7bde9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "Finally PTs/OTs can also train caregivers",
+      "sha256": "13c7652a20fcc1348ffc491a4aa031514435301b09495b51b5e43b697ca073da"
+    },
+    "question/mcq-3930432ad2e2d08988109924/option/0@b7c40a11afa6b81cd4400c62a66e3760f55f8795dd2b9639bcca937d7ca0f765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "Finally PTs/OTs can also train caregivers",
+      "sha256": "13c7652a20fcc1348ffc491a4aa031514435301b09495b51b5e43b697ca073da"
+    },
+    "question/mcq-3930432ad2e2d08988109924/option/1@17cd7935ce41758cc833c4e61adfdcafdca88f5c711f00a28f77b67f3ebc6202": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "Both paid and family caregivers especially",
+      "sha256": "bd07334b6eccfe8182a8a60e199c13b2e77b87fdd7ad9a7c8cc0b8772993de64"
+    },
+    "question/mcq-3930432ad2e2d08988109924/option/1@5a538e0aa0b5ae741ad9d1607be4cacbc54e73756d27596ccc2f436b6ff7050f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "OTs can directly observe a patient's",
+      "sha256": "18f1646e1074c1478248c79c3ee23c8524f61c35372b353e7e101bf2bebb7e8e"
+    },
+    "question/mcq-3930432ad2e2d08988109924/option/3@9a6c1807ae3f39734de3e7a7ce392823c5a7ae55d511f5329ef41d4817603afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "Rehabilitative therapies including physical therapy PT",
+      "sha256": "cdca7ddde3c91561b3dd7a5734b7d7487b6457372c958ff16548b76550436167"
+    },
+    "question/mcq-3930432ad2e2d08988109924/option/3@dd929307f57d5e411899dff11b408cc6c7b048b0fec2688646502548370e6108": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "Rehabilitative therapies including physical therapy PT",
+      "sha256": "cdca7ddde3c91561b3dd7a5734b7d7487b6457372c958ff16548b76550436167"
+    },
+    "question/mcq-3930432ad2e2d08988109924/trap@f80902023e2b57fbd9a3303a56317321c4d938dc560575bb298101d470b34c7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1637",
+      "firstSix": "Nonpharmacologic approaches include cognitive behavioral therapy",
+      "sha256": "1c196fbd7cd9ca5aea08359ee11ba1e9c84c974b21c7b0424b5a0c1715810f98"
+    },
+    "question/mcq-85565a3120bfd9f5c12c8d84/option/0@3542cf2b387fe46cb62c9bc034c8c4653974d7a200650f632df6a953ebe69989": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Stage 1 Intact skin with nonblanchable",
+      "sha256": "c8262c0d96167db314bfe062dbef2b4b7bd3119204b9f84853cea60a2507bcc9"
+    },
+    "question/mcq-85565a3120bfd9f5c12c8d84/option/2@b397e80b0997e6c9ca0889938db9db41a130ed54bb26e2454bd488ca2e53148c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "This stage of tissue injury is",
+      "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
+    },
+    "question/mcq-85565a3120bfd9f5c12c8d84/option/2@f367a9092d618aa3e3cc2ce8680d5e28574af557446a6071fdc4e9962980aa95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "This stage of tissue injury is",
+      "sha256": "602830f9ce773670a0caca452e9fa65df94f4d47790512b1590c051f776e471a"
+    },
+    "question/mcq-85565a3120bfd9f5c12c8d84/trap@06129566f7f0ac9064db38fa802c5c2b4ff5a1e53dd084cd5e1a9621d4d43e21": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Deep tissue PI Initially appears as",
+      "sha256": "8d0ebd24fce797df7cb07a6f5c4a0263317ef64dde5f98d58e677436fb98360f"
+    },
+    "question/mcq-c054667665d6bd832bbc77e4/option/2@724cd54324ddb2a17b8284f72a0e205b58c93b3f804e46a21d8a0fece929fea4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2315",
+      "firstSix": "Norepinephrine is the first-choice vasopressor in",
+      "sha256": "4c6427604b9e5e468cccfd0dfe4b10b6d1c2e38ce2dfca8fffef7d312844e34e"
+    },
+    "question/mcq-c054667665d6bd832bbc77e4/option/2@a7a143aeaf232be46693d20e4d0d213d60782ce2f36106f36eef968e975d2247": {
+      "source": "Harrison 22e",
+      "locator": "p. 2315",
+      "firstSix": "Norepinephrine is the first-choice vasopressor in",
+      "sha256": "4c6427604b9e5e468cccfd0dfe4b10b6d1c2e38ce2dfca8fffef7d312844e34e"
+    },
+    "question/mcq-c054667665d6bd832bbc77e4/option/3@8c402b9413d83d179ea3ac4271e21ea8e1472ab126fb9003e7c301f938920d14": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Persistent bradycardia 40 beats/min despite atropine",
+      "sha256": "e6ec48ca6c29f62de359e66b6b28f66bac00a137bea74bf6653d4ad50a70ee6c"
+    },
+    "question/mcq-c054667665d6bd832bbc77e4/option/3@a264db5e25c4fffc6d1cbe6249588c55b4077f4395e5d09cb32bae6024531e1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "Persistent bradycardia 40 beats/min despite atropine",
+      "sha256": "e6ec48ca6c29f62de359e66b6b28f66bac00a137bea74bf6653d4ad50a70ee6c"
+    },
+    "question/mcq-c054667665d6bd832bbc77e4/trap@ee27a6c1d5f7975043c8c1c591043a2864825ad39ad17bc09dfc1a604bfa1399": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "An idiosyncratic reaction to nitrates consisting",
+      "sha256": "2371ec672a50794d6089089c9cc08dfd8cf7cc199d3fcf3c9fd81c986022944f"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/option/0@2b11d9ac4a6a65fe93e5022f8b506e79c937ebb73f44d95851b73a818497786f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1613",
+      "firstSix": "Their presence does not correlate with",
+      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/option/0@f2583c22fde6d70066732b9b2ffc3c44b79f6f9cb211a50d528f18a8f71b350d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1613",
+      "firstSix": "Their presence does not correlate with",
+      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/option/2@8c1b882ce840043af77ade6100c2a3294979142815830d0a7b53b76092028ea4": {
+      "source": "Harrison 22e",
+      "locator": "p. 404",
+      "firstSix": "Addi tional sites of tophi formation",
+      "sha256": "63d231b6213829a5c0a6ab7395f546638569cd5f36dbb3d82b807661a70db2f2"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/option/2@931361c5a5162cb40be8c8548211ebbcc57e6facb8760cc8c35c8a20f94e7fa7": {
+      "source": "Harrison 22e",
+      "locator": "p. 404",
+      "firstSix": "Addi tional sites of tophi formation",
+      "sha256": "63d231b6213829a5c0a6ab7395f546638569cd5f36dbb3d82b807661a70db2f2"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/option/3@27192883d36cbb21878b0c8367f385d3f0a46a4e9179d34f582c7441855605e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1613",
+      "firstSix": "Their presence does not correlate with",
+      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/option/3@466ec0777b2ac04f277a306a2e18d19020e48af120dbc38d9b76ca1afbcb701d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1613",
+      "firstSix": "Their presence does not correlate with",
+      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e/trap@f32e2e7649fde9183d06963a5a277e9100fb6674ec81753ac2fa05527c743381": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1613",
+      "firstSix": "Their presence does not correlate with",
+      "sha256": "2feb65e4b07451ceec18cb882dc27d70071c20f4b7941e3366b9a98f4f834632"
+    },
+    "question/mcq-fa5101711f10f297a625ec0b/option/3@b77faa442585d4bfdba48c17c54b18345731c3c1f3adb0ca28f9fa8732b19cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1018",
+      "firstSix": "Finding out if the patient has",
+      "sha256": "05b65d1007e8b0f260b5efa863e515878539a42582a875c08951d95a6c674f61"
     }
   },
   "corrections": {
@@ -280279,8 +280273,8 @@
       "change": "be0410c10881b6ba2dac0ded65b4ccaa71b6742fef81078fc12fd77ace2ce872"
     },
     "question/mcq-fa5101711f10f297a625ec0b": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "73a5e5ffad7c83ba1af71abf57fd66b57b46e844f44fe4393a5431a71fac673a"
+      "issue": "giveaway/mcq-fa5101711f10f297a625ec0b",
+      "change": "0fd98b0ed7aaed4ce849e98b499b86165efb9ba1845c055d3af20bb4fbf831a3"
     },
     "question/mcq-eb783e907cd893a4c286d317": {
       "issue": "parked-unchecked-16.12.2026",
@@ -287351,8 +287345,8 @@
       "change": "c2f915be168b077dc83104f648f8ae45b9eced023c37c972047e3696fbcfa1a4"
     },
     "question/mcq-3930432ad2e2d08988109924": {
-      "issue": "gapsB-r14",
-      "change": "a5e2e17f794bf74d662edfd8b3f5594aaceeb1be1d9845fb6e4d3d1d0ac8faee"
+      "issue": "giveaway/mcq-3930432ad2e2d08988109924",
+      "change": "5fabc408074dba3f1dd1f466c5401312cdbdbc6ab730468e2a9a2d6abb4a28f9"
     },
     "question/mcq-53f0bdd6facd6499fe3610a2": {
       "issue": "gapsB-r14",
@@ -288659,8 +288653,8 @@
       "change": "5e1e2236d6b1cf6442c80c920acc24635b3b99404837e01258ac9e4b099116ce"
     },
     "question/mcq-85565a3120bfd9f5c12c8d84": {
-      "issue": "meaning-meaning-b14-mcq-85565a3120bfd9f5c12c8d84",
-      "change": "cb4839d51842a4d7a4a4a540cbb50164c3328b2e5e3e9b1cb5132eab0ffce5e9"
+      "issue": "giveaway/mcq-85565a3120bfd9f5c12c8d84",
+      "change": "a4b61513b14160ceb7c4f84c3e53c8c4459d915355565190a34694f8cfabd401"
     },
     "question/mcq-87337972e3986e96274f9def": {
       "issue": "meaning-meaning-b14-mcq-87337972e3986e96274f9def",
@@ -289599,8 +289593,8 @@
       "change": "5daa32469a0e0f055ce6e75481824e6eef4a8fe9ce2155c8c31b616066c6f8f8"
     },
     "question/mcq-381c1119cf6b0ea23a5de85f": {
-      "issue": "meaning-meaning-b26-mcq-381c1119cf6b0ea23a5de85f",
-      "change": "ad2a1f8896fb15efae9e8e26dcb0028cda4c24b42d5a78e306c17b2066d1512a"
+      "issue": "giveaway/mcq-381c1119cf6b0ea23a5de85f",
+      "change": "178a19cec8512f01fbd27d2ca96d4fbe73f8f9fc1752502dfb14ee40a401da30"
     },
     "question/mcq-3c4f40f007e8cafe10c4ff00": {
       "issue": "meaning-meaning-b26-mcq-3c4f40f007e8cafe10c4ff00",
@@ -290005,6 +289999,14 @@
     "question/mcq-413df4f5505071603e9cb51f": {
       "issue": "audit-everything/reference-chapter#1",
       "change": "ed2dfe1306a8e3bc435c8369c5a54a92b3d6fa3f799aa59a7caa56b0bcea7e71"
+    },
+    "question/mcq-c054667665d6bd832bbc77e4": {
+      "issue": "giveaway/mcq-c054667665d6bd832bbc77e4",
+      "change": "f1c677619dd07bff3f6b7614c449e75b6eb8d883fe44aae00420f69d5b28856d"
+    },
+    "question/mcq-c3cc0a5c661e3335e277701e": {
+      "issue": "giveaway/mcq-c3cc0a5c661e3335e277701e",
+      "change": "4b100d4f7ce9e8b18d5e09edefe03c9c4094d712c94652cb355c7f5c23a7aba0"
     }
   }
 }
