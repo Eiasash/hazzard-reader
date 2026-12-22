@@ -23,8 +23,11 @@ body #bottomSlot #appTabs svg {
 }
 body #chapterHeader {
   --header-row:46px;--title-gutter:50px;
-  /* From 1,200 px the buttons stay beside the shared column, like the bottom bar, not in the far corners. */
-  --bar-edge:max(0px,(var(--vv-width,100vw) - var(--app-column))/2);
+  --bar-edge:0px;
+}
+/* The buttons stay beside the shared column, like the bottom bar, not in the far corners of a wide window. */
+@media(min-width:1200px) {
+  body #chapterHeader {--bar-edge:calc((var(--vv-width,100vw) - var(--app-column))/2)}
 }
 /* Room for two buttons on each side, where a side has two. */
 body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
@@ -42,6 +45,7 @@ body #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-
 }
 /* A chapter or topic name is long and has the least room. */
 body #chapterHeader:has(.chapter-switch:not([hidden])) #chapterHeaderTitle,
+body:has(#panel[open][data-current-pane=contents]) #chapterHeader #chapterHeaderTitle,
 body:has(#mcqViewport:is(.weak-practice,.asked-practice):not([hidden])) #chapterHeader #chapterHeaderTitle {font-size:var(--type-control)}
 body #chapterHeader #findToggle {right:calc(var(--bar-edge) + 48px)}
 .reader-standalone #chapterHeader {

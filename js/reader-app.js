@@ -2068,7 +2068,7 @@ const LAST_BACKUP_KEY='hazzard-last-backup-v1';
 const BACKUP_SENT_KEY='hazzard-backup-sent-v1';
 const REMIND_KEY='hazzard-backup-reminder-v1', WEEK=7*86400000;
 // The last backup, read once for the Backup card: the more recent of the last sent backup
-// and the last saved file, with its kind. Display only: the weekly reminder still counts from the sent date.
+// and the last saved file, with its kind. The weekly reminder counts from it.
 function lastBackup(){
   const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0,receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
   const sent=Number(receipt?.at)||0,at=Math.max(sent,exported);

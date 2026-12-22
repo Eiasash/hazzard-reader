@@ -19,6 +19,8 @@ Find every route with the same behaviour before editing. Fix the cause once, rou
 | Back and resume | `HazzardRouter`, its route snapshot and `HazzardScreenResume.keep/drop/push` in `js/reading-companion.js`. Startup belongs to `js/reader-app.js` and update handoff to `js/reader-status.js`. |
 | Header and bottom bar | One block in `css/reader-chrome.css` styles the screen title and both bars on every screen. `setPageTitle` in `js/reader-app.js` names the browser tab. |
 | Keyboard shortcuts | `HazzardControls.letterKey` in `js/reader-controls.js` and `HazzardMCQ.pressedControl` in `js/mcq.js`, by the key pressed, so they work with a Hebrew keyboard on. |
+| Order of the choices | `optionOrder` in `js/mcq.js`, one order per question on every screen and after every reload. A full past paper keeps the printed order. |
+| Picture and table viewer | `HazzardViewerPlace` in `js/reader-media.js` keeps the page’s place while a picture or table is open. Close, Escape and Back end in its `leave`. |
 
 Update rules and measurable checks in the same change. Keep one supported tool per task. Remove orphaned assets when their last caller goes.
 

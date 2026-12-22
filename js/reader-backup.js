@@ -281,7 +281,7 @@ confirmSent.onclick=()=>{
      }else{
        downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
        let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
-       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the JSON file somewhere safe.'+kept+dateNote);return;
+       refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the file somewhere safe.'+kept+dateNote);return;
      }
      const operation='Share sheet opened.';
      try{pendingSend={name:stem+'.txt',fileAt:at,groups:backupGroupFingerprints(notebook.storage)}}

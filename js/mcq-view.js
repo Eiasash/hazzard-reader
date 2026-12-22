@@ -819,19 +819,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(scored){
           const g=groups.get(id)||{title,id,total:0,right:0};g.total++;if(right)g.right++;groups.set(id,g);
         }
-        const status=!scored?'Unscored':!answer.checked?'Unanswered':right?'Correct':'Incorrect';
+        const status=!scored?'Not scored':!answer.checked?'Unanswered':right?'Correct':'Missed';
         return '<li><button data-mcq="review" data-review-position="'+i+'"><span>'+(!scored?'–':!answer.checked?'○':right?'✓':'✕')+' Q'+(i+1)+'</span> '+escape(title)+'<small>'+status+'</small></button></li>';
       }).join('');
       const chapters=[...groups.values()].sort((a,b)=>a.right/a.total-b.right/b.total||a.title.localeCompare(b.title)).map(g=>{
         const url=/^\d+$/.test(g.id)||g.id==='law'?'?chapter='+g.id+'s&amp;focus=revision':g.id==='articles'?'?chapter=articles':'';
-        return '<li><span>'+escape(g.title)+' · '+g.right+'/'+g.total+'</span>'+(url?'<a href="'+url+'">Quick revision</a>':'')+'</li>';
+        return '<li><span>'+escape(g.title)+' · '+g.right+'/'+g.total+'</span>'+(url?'<a href="'+url+'">Revision</a>':'')+'</li>';
       }).join('');
       // A timed test's time taken is the time its clock ran (pauses excluded, never more than its limit), the same clock as
       // its time left; an untimed test's is the time from start to finish.
       const clock=HazzardPlan.timer(),timed=clock&&clock.paperId===HazzardPlan.paperId(paper.ids)&&clock.start>=paper.startedAt-60000;
       const taken=timed?Math.min(clock.limit,((clock.pausedAt||paper.finishedAt)-clock.start)/1000):(paper.finishedAt-paper.startedAt)/1000;
       const elapsed=paper.startedAt&&paper.finishedAt?'<p>Time taken · '+HazzardPlan.clock(Math.max(0,Math.round(taken)))+'</p>':'';
-       return HazzardSetComplete.html({screen:'Test result',title:'Your score',score:correct+' / '+total,notes:'<p>'+pct+'% correct · '+(missedCount-blank)+' incorrect · '+blank+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
+       return HazzardSetComplete.html({screen:'Test result',title:'Your score',score:correct+' / '+total,notes:'<p>'+pct+'% correct · '+(missedCount-blank)+' missed · '+blank+' unanswered</p>'+elapsed+(unscored?'<p class="meta">'+unscored+' annulled official '+(unscored===1?'question was':'questions were')+' not scored and remain'+(unscored===1?'s':'')+' available in Review answers.</p>':''),steps:[{label:'Review answers',attrs:'data-mcq="review"'},
          missedCount?{label:(blank?'Retry missed or unanswered':'Retry missed')+' ('+missedCount+')',attrs:'data-mcq="retry-missed"'}:null,
          {label:'Make another test',attrs:'data-mcq="builder"'},HazzardSetComplete.practice()]})+'<section class="result-details"><h2>By chapter</h2><ul>'+chapters+'</ul><h2>Questions</h2><ol>'+questions+'</ol></section>';
     }
@@ -1171,7 +1171,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const rows=[...results.children];
         if(resultMenu.paper!==paper.startedAt){resultMenu.paper=paper.startedAt;resultMenu.unansweredOnly=false;}
         results.before(HazzardMCQ.questionMenu(rows,row=>list[Number(row.querySelector('button').dataset.reviewPosition)],
-          shown=>results.replaceChildren(...shown),resultMenu));
+          shown=>results.replaceChildren(...shown),resultMenu,HazzardMCQ.NEVER_ANSWERED));
         return;
       }
       pinnedQuestionId=q.id;

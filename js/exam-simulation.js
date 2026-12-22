@@ -301,7 +301,7 @@ window.HazzardSimulation = (() => {
         const group=groups.get(key),answer=s.answers[s.ids[i]],right=counts&&scoreAccepted(q,s.sitting).includes(answer),skipped=answer===undefined;
         if(skipped)group.unanswered++;
         if(counts){group.total++;if(right)group.correct++;else if(skipped)group.skipped++;}
-        group.rows.push({q,i,outcome:!counts?'Unscored':skipped?'Unanswered':right?'Correct':'Missed',href:summaryURL(q,target)});
+        group.rows.push({q,i,outcome:!counts?'Not scored':skipped?'Unanswered':right?'Correct':'Missed',href:summaryURL(q,target)});
       }
       const wrong=g=>g.total-g.correct-g.skipped;
       const scoreRate=g=>g.total?g.correct/g.total:Infinity;
@@ -310,9 +310,9 @@ window.HazzardSimulation = (() => {
       const render=g=>{
         // Keep the clinical title as the sort key when chapter names overlap across books.
         const heading=HazzardMCQ.chapterLabel(g.rows[0].q,titles,{withSource:true})||g.title;
-        const entries=g.rows.map(({q,i,outcome,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">Read summary</a>':'')+'</li>').join('');
+        const entries=g.rows.map(({q,i,outcome,href})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">Chapter summary</a>':'')+'</li>').join('');
         const quick=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s&amp;focus=revision':g.key==='articles'?'?chapter=articles':'';
-         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Quick revision</a>':'')+'<ul>'+entries+'</ul></details>';
+         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Revision</a>':'')+'<ul>'+entries+'</ul></details>';
       };
       const first=rows.filter(group=>group.total).slice(0,5),rest=rows.slice(first.length);
        return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
@@ -403,14 +403,14 @@ window.HazzardSimulation = (() => {
           const menu=HazzardMCQ.pick('menu',{rows:slots,unansweredOnly:gridOpen&&gridHistory.unansweredOnly,
             questionOf:slot=>list[slot.i]});
           const filters=[['all','All',menu.length],['flagged','Flagged',menu.filter(slot=>slot.marked).length],
-            ['unanswered','Blank in paper',menu.filter(slot=>!slot.answered).length]];
-          if(done)filters.push(['wrong','Wrong',menu.filter(slot=>slot.status==='wrong').length]);
+            ['unanswered','Unanswered',menu.filter(slot=>!slot.answered).length]];
+          if(done)filters.push(['wrong','Missed',menu.filter(slot=>slot.status==='wrong').length]);
           const visibleSlots=menu.filter(slot=>gridFilter==='flagged'?slot.marked:gridFilter==='unanswered'?!slot.answered:gridFilter==='wrong'?slot.status==='wrong':true);
-          const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+({unscored:'not scored',unanswered:'blank'}[status]||status)+(marked?', flagged for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
-          const legend=(done?[['correct','Correct'],['wrong','Wrong'],['unanswered','Blank'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Blank']])
+          const slotHTML=({i,status,marked})=>'<button type="button" data-slot="'+i+'" aria-current="'+(i===s.position?'step':'false')+'" aria-label="Question '+(i+1)+', '+({unscored:'not scored',wrong:'missed'}[status]||status)+(marked?', flagged for review':'')+'" class="sim-'+status+'">'+(i+1)+(marked?HazzardIcon('flag'):'')+'</button>';
+          const legend=(done?[['correct','Correct'],['wrong','Missed'],['unanswered','Unanswered'],['unscored','Not scored']]:[['answered','Answered'],['unanswered','Unanswered']])
             .map(([state,text])=>'<span><i class="sim-'+state+'" aria-hidden="true"></i>'+text+'</span>').join('')+'<span>'+HazzardIcon('flag')+'Flagged</span>';
           const nextFlagged=jumpButton(slots,s.position,'next-flagged','Next flagged',slot=>slot.marked);
-          const nextWrong=done?jumpButton(slots,s.position,'next-wrong','Next wrong',slot=>slot.status==='wrong'):'';
+          const nextWrong=done?jumpButton(slots,s.position,'next-wrong','Next missed',slot=>slot.status==='wrong'):'';
           html='<h1 class="practice-sr-title">'+(done?'Exam answers':'Full past papers')+'</h1><div class="sim-exam-header"><div class="sim-bar"><span>Question '+(s.position+1)+' of '+s.ids.length+' · '+count+' answered</span>'+
             (done?'':'<span class="exam-countdown">Time left <strong data-sim-clock role="timer" aria-label="Time remaining"></strong></span>')+'</div><div class="sim-tools">'+
              (done?'<button type="button" data-sim="result">Back to results</button>':'')+nextFlagged+nextWrong+(gridOpen?'':'<button type="button" class="question-counter" data-sim="grid">'+HazzardIcon('list')+'List</button>')+
@@ -433,7 +433,7 @@ window.HazzardSimulation = (() => {
           grid.append(HazzardMCQ.unansweredToggle(gridHistory,()=>{
           const top=host.scrollTop;render();host.scrollTop=top;
           host.querySelector('.sim-nav-filters [data-filter-unanswered]')?.focus({preventScroll:true});
-          }));
+          },HazzardMCQ.NEVER_ANSWERED));
         }else gridHistory.unansweredOnly=false;
         const result=host.querySelector('.sim-result-breakdown');
         if(result){
@@ -449,7 +449,7 @@ window.HazzardSimulation = (() => {
               more.hidden=!more.querySelector('.sim-result-chapter:not([hidden])');
               more.querySelector('summary').textContent='Show all ('+groups.filter(g=>!g.hidden).length+')';
             }
-          },resultHistory);
+          },resultHistory,HazzardMCQ.NEVER_ANSWERED);
           result.querySelector('h2').after(controls);
         }
         if(resultSurface)HazzardScreenResume.restoreSurface(host,resultSurface);
