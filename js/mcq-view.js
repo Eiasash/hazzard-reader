@@ -1315,7 +1315,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        function showRows(){
          const turn=++serial;
          const rows=pick('menu',{rows:list,unansweredOnly:filters.unansweredOnly});
-         dialog.querySelector('.sheet-head strong').textContent=filters.unansweredOnly?'Questions ('+rows.length+')':'Questions';
+         dialog.querySelector('.sheet-head strong').textContent=filters.unansweredOnly?'Questions ('+rows.length.toLocaleString('en-GB')+')':'Questions';
          if(!rows.length){menu.textContent=HazzardMCQ.noMatches;return;}
          const at=rows.findIndex(q=>indices.get(q.id)===position);
          directory.list(menu,rows,{limit:Math.max(20,at+1),prepare:directory.fullStems,current:()=>turn===serial&&dialog.isConnected,

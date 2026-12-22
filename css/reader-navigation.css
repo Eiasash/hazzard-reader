@@ -257,9 +257,10 @@ body #mcqViewport .mcq-option-explanation :is(h3,h4,strong) {text-indent:0}
   display:grid;grid-template-columns:minmax(0,1fr);gap:8px;
 }
 #mcqViewport .sim-submit-sheet .sim-leave-actions:has([data-sim=leave-blank]) {
-  grid-template-columns:repeat(auto-fit,minmax(min(100%,max(10.5em,40%)),1fr));
+  display:flex;flex-wrap:wrap;
+  & button {flex:1 0 auto;width:auto;white-space:nowrap}
+  & [data-sim=cancel] {flex-basis:100%}
 }
-#mcqViewport .sim-submit-sheet [data-sim=cancel] {grid-column:1/-1}
 #mcqViewport .sim-blank-row {
   display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;
   border-block-start:1px solid var(--rule);

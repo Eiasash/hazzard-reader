@@ -29,7 +29,7 @@ body #chapterHeader {--header-row:46px;--title-gutter:50px}
   body #findBar {padding-inline:calc(var(--bar-edge) + 8px)}
 }
 /* Room for two buttons on each side, where a side has two. */
-body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
+body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) .chapter-heading,
 body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:92px}
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:absolute;inset:0 var(--title-gutter) auto;height:var(--header-row);

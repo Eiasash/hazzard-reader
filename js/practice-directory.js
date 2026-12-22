@@ -577,7 +577,7 @@ window.HazzardPracticeDirectory = (() => {
         return;
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
-      const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-US');
+      const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-GB');
       const open=HazzardMCQ.pick('setRows',{rows:shown,answers,...policy});
       start.href=setURL(!open.length);
       start.textContent=open.length?'Start questions':'All answered · Redo these';

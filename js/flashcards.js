@@ -251,7 +251,7 @@ window.HazzardFlashcards = (() => {
       pane.querySelector('[data-flash-grade="know"]').textContent='Got it · '+(knowDays===0?'done today':knowDays===1?'tomorrow':knowDays+' days');
       pane.querySelector('[data-flash-grade="again"]').textContent='Again · '+(knowDays===0?'done today':'tomorrow');
       const elective = window.HazzardElectiveChapters?.has(String(card.chapter)) ? ' · Elective (outside P005)' : '';
-       element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1) + '\u00a0of\u00a0' + session.ids.length;
+       element('flashcardCount').textContent = modeLabel + chapterName(card.chapter) + elective + ' · ' + (session.position + 1).toLocaleString('en-GB') + '\u00a0of\u00a0' + session.ids.length.toLocaleString('en-GB');
       question.textContent = card.front;
       const practiceSplit=new RegExp('(?:^|\\s+)(?:>\\s*)?(?:'+HazzardChapterContent.PRACTICE_LABEL+')\\s*:\\s*','iu');
       const [printed,...practice]=isPersonal(card.id)?[card.back]:card.back.split(practiceSplit);

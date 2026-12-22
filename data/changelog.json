@@ -7,13 +7,12 @@
       "changes": [
         "Pictures in a chapter: closing one with Close now leaves you where you were reading. Before, it sent you back to the top of the chapter.",
         "Printed tables in the Book: 217 of them showed the name of a nearby section. Each now shows its own title, for example Table 39-7 on finding the cause of low sodium.",
+        "Legal Issues and Palliative Care Across Care Settings: two figures have their missing labels back, the driver safety plan and the palliative care umbrella.",
         "Settings: tap the calendar icon beside Exam date to pick the day. Typing still works.",
         "After you answer, the words of the choices stay where they are. The tick or cross appears at the end of the row.",
         "A past question shows its choices in the same order wherever you open it. Full past papers keep the printed order.",
-        "Key numbers of all chapters: the same table and question links as in each chapter's Revision.",
-        "Long topic and chapter names are shown in full, and leaving a full past paper asks the same way as leaving a timed test.",
-        "On a computer: press the letter shown beside a choice, or its number. This and the other shortcuts now also work with the keyboard set to Hebrew. The mouse wheel scrolls a long Sections list.",
-        "On a wide screen, flashcards, What's new and the Find box keep the width of the chapter text instead of running across the window.",
+        "Long topic and chapter names are shown in full. Leaving a full past paper asks the same way as leaving a timed test.",
+        "On a computer: press the letter shown beside a choice, or its number. This and the other shortcuts now also work with the keyboard set to Hebrew. On a wide screen every text keeps the width of the chapter text.",
         "Opened without signal, the reader no longer says for a moment that content may be missing when everything is saved."
       ]
     },
