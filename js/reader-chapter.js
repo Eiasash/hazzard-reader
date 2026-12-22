@@ -266,7 +266,7 @@ for(const figure of reader.copy.querySelectorAll('figure:has(img)')){
   if(!HazzardChapterContent.isProseNode(figure))continue;
   const caption=figure.querySelector('figcaption'),img=figure.querySelector('img');
   if(!img)continue;
-  const printed=window.HazzardChapterImages[(img.dataset.src||img.getAttribute('src')||'').split('/').pop()]?.[2]===1;
+  const printed=!!HazzardChapterContent.pictureInfo(img)?.[2];
   let next=figure.nextElementSibling;
   while(next?.matches('[data-reader-metadata],:is(p,span):has(>a.pg:only-child)'))next=next.nextElementSibling;
   const text=next?.matches('p')?next:next?.querySelector(':scope > p:first-child');

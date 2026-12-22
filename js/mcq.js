@@ -55,7 +55,9 @@ window.HazzardMCQ = (() => {
     ["Back Pain/Spinal Stenosis", "Back Pain and Spinal Stenosis"],
     ["Hepatobiliary/Gastrointestinal", "Hepatobiliary and Gastrointestinal Disorders"]
   ]);
-  const topicName = name => topicNames.get(name) || name;
+  // The one name of a topic on every screen: capitals as in the chapter titles, Harrison topics marked one way.
+  const topicName = name => (topicNames.get(name) || name || '').replace(/^Harrison:\s*/, 'Harrison · ')
+    .replace(/(^|[\s(/-])(?!(?:and|of|in|on|to|the|with|for)\b)(\p{Ll})/gu, (_, lead, letter) => lead + letter.toUpperCase());
   const KEY = 'hazzard-mcq-v1';
   let activeTrack='Subspec';
   function sessionURL(ids){
@@ -167,7 +169,8 @@ window.HazzardMCQ = (() => {
     const group=document.createElement('span');group.className='mcq-question-tools action-bar';
     if(mark)group.append(mark);
     if(note)group.append(note);
-    header.append(group);
+    // Beside a topic the tools come first, so that a long name can wrap around them.
+    if(header.matches('.mcq-topic-label'))header.prepend(group);else header.append(group);
     const emptied=page.querySelector('.mcq-confidence');
     if(emptied&&!emptied.childElementCount)emptied.remove();
   }
@@ -297,8 +300,25 @@ window.HazzardMCQ = (() => {
 
   const LOG_KEY='hazzard-mcq-log-v1',BAD_KEY='hazzard-mcq-bad-v1';
   const emptyLog=()=>({version:1,items:{}}),emptyBad=()=>({version:1,items:{}});
-  // The choice a key stands for: 1 to 5, A to E or the first five Hebrew letters. -1 for any other key.
-  const choiceKey=key=>key.length===1?Math.max(...['12345','abcde','\u05d0\u05d1\u05d2\u05d3\u05d4'].map(row=>row.indexOf(key.toLowerCase()))):-1;
+  // The Hebrew letter printed on each key that carries one of the choice letters.
+  const HEBREW_CAPS={t:'\u05d0',c:'\u05d1',d:'\u05d2',s:'\u05d3',v:'\u05d4'};
+  // The keyboard of every question screen. A choice answers to its number and to the key that carries the letter shown
+  // beside it, in either keyboard language. Enter, N and the right arrow are Next, P and the left arrow are Prev,
+  // U saves and F flags. Returns the control on this screen that the key stands for.
+  function pressedControl(event,host){
+    const at=selector=>event.target.closest?.(selector);
+    if(event.repeat||event.altKey||event.ctrlKey||event.metaKey||document.querySelector('dialog[open]')||
+      at('input,textarea,select,[contenteditable]:not([contenteditable="false"])'))return null;
+    const letter=HazzardControls.letterKey(event),choices=[...host.querySelectorAll('.mcq-options .mcq-option')];
+    const shown=choices.map(choice=>choice.querySelector('.mcq-letter').textContent);
+    const number=/^[1-9]$/.test(event.key)?Number(event.key)-1:shown.findIndex(label=>label===letter.toUpperCase()||label===HEBREW_CAPS[letter]);
+    const arrow=at('.mcq-lab-scroll,.table-scroll')?'':event.key;
+    const next=letter==='n'||arrow==='ArrowRight'||event.key==='Enter'&&!at('a,button:enabled,summary');
+    const action=next?'[data-mcq=next],[data-sim=next]':letter==='p'||arrow==='ArrowLeft'?'[data-mcq=prev],[data-sim=prev]':
+      letter==='u'?'[data-review-later]':letter==='f'?'[data-sim=flag]':'';
+    const control=choices[number]||(action?host.querySelector(action):null);
+    return control&&!control.disabled&&control.getClientRects().length?control:null;
+  }
   const questionId=id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id);
   function validLog(v){return record(v)&&v.version===1&&record(v.items)&&Object.entries(v.items).every(([id,entries])=>questionId(id)&&Array.isArray(entries)&&entries.every(e=>Array.isArray(e)&&e.length===6&&Number.isInteger(e[0])&&e[0]>=0&&['c','w','u'].includes(e[1])&&[0,1].includes(e[2])&&typeof e[3]==='string'&&e[3].length>0&&e[3].length<200&&['answer','unsure'].includes(e[4])&&typeof e[5]==='boolean'&&(e[4]!=='unsure'||e[1]==='u'&&e[2]===0)));}
   function mergeLog(a,b){
@@ -547,10 +567,7 @@ window.HazzardMCQ = (() => {
     return q.examNumber ? HazzardEvidence.label({sitting:q.t,number:q.examNumber}) : HazzardEvidence.sittingLabel(q.t);
   }
   function chapterLabel(q,titles={},{withSource=false}={}){
-    if(withSource&&q.chapter&&window.HazzardChapterLabel){
-      const label=HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
-      return label.startsWith('Ch. ')?'Hazzard ch. '+label.slice(4):label;
-    }
+    if(withSource&&q.chapter&&window.HazzardChapterLabel)return HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
     const title=(titles[q.chapter]||q.chapterTitle||'').replace(/^Harrison \d+e ch\.?\s*\d+\s*[-–—:]\s*/i,'').trim();
     if(/^ST[- ]Segment Elevation Myocardial Infarction$/i.test(title))return 'STEMI';
     return title||({law:'Israeli law',articles:'Required articles'}[q.chapter])||'';
@@ -1252,7 +1269,7 @@ window.HazzardMCQ = (() => {
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };
-  return {escape,record,questionId,choiceKey,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {escape,record,questionId,pressedControl,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,servable,unanswered,noMatches,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

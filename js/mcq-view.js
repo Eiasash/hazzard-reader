@@ -678,12 +678,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         host.querySelector('[data-mcq="'+restore+'"]')?.focus({preventScroll:true});
         return;
       }
-      if(host.hidden||!host.getClientRects().length||paperConfirm||e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.target.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"])')||document.querySelector('dialog[open]'))return;
-      const choiceIdx=HazzardMCQ.choiceKey(e.key);
-      const arrow=!e.target.closest('.mcq-lab-scroll,.table-scroll');
-      const action=e.key.toLowerCase()==='u'?'review-later':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
-      const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-option]')[choiceIdx]:action==='review-later'?host.querySelector('[data-review-later]'):action?host.querySelector('[data-mcq="'+action+'"]'):null;
-      if(button&&!button.disabled&&button.getClientRects().length){e.preventDefault();button.click();}
+      if(host.hidden||!host.getClientRects().length||paperConfirm)return;
+      const control=HazzardMCQ.pressedControl(e,host);
+      if(control){e.preventDefault();control.click();}
     });
     // One redraw asks for the visible list several times (the question, the answered count, the saved place).
     // It is filtered and shuffled once per redraw; nothing outside a redraw reuses a list.

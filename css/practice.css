@@ -65,7 +65,7 @@ body #mcqViewport .today-reset button {
 /* Phone row rhythm shared with Chapters, Notebook and Settings. */
 body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!important}
 #flashcardView .flash-screen-title,#mcqViewport .practice-sr-title {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;margin:0;padding:0}
-#statsViewport [data-stats-sitting] {--sitting-icon:calc(2.65 * var(--type-body));--sitting-space:calc(.55 * var(--type-body));padding-block:var(--row-pad-block)}
+#statsViewport [data-stats-sitting] {padding-block:var(--row-pad-block)}
 
 /* Keep labels and values intact while leaving room for the surrounding text to wrap. */
 .stats-figure {white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
@@ -85,7 +85,7 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
 }
 #statsViewport .stats-page>#questions {margin-block:var(--s2)}
 #statsViewport .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1)}
-#statsViewport .question-tests a {display:flex;justify-content:center;text-align:center}
+#statsViewport .question-tests a {display:flex;justify-content:center;text-align:start}
 #statsViewport:has(#questions .directory-start:not([hidden])) {padding-block-end:70px}
 #statsViewport .directory-weak summary.all-topics {min-height:var(--tap);align-items:center}
 #statsViewport .topic-performance-row small {white-space:normal;overflow-wrap:normal}
@@ -147,26 +147,25 @@ body:has(#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden])) #f
 @media(min-width:1000px){
   #bottomSlot #appTabs {inline-size:100%;max-inline-size:none;margin:0;}
 }
-body #chapterHeader :is(.library-header,.nav-page-title)>h1 {margin:0;color:var(--ink);font:600 var(--type-body)/1.2 var(--ui)}
 body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important}
 
 /* Keep the visual treatment compact, while allocating a complete touch cell. */
 @media(max-width:999px),(pointer:coarse){
   html body :is(button,select,summary,textarea,a[href]:not(.study-abbr),input:not([type=hidden],[type=checkbox],[type=radio]),[role=button]:not([data-mark-key])):not([hidden]) {min-inline-size:var(--control-hit-width,36px)!important;min-block-size:var(--control-hit-height,36px)!important;box-sizing:border-box}
   html body :is(label:has(input[type=checkbox]),label:has(input[type=radio])) {min-block-size:44px;min-inline-size:44px;align-content:center;box-sizing:border-box}
-  #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.sim-entry):not(.sections-recent-link):not(.sections-view-pill):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
+  #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #panel [data-pane="practice"] a.practice-due {display:grid}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]){align-content:center}
   #chapterRows .chapter-name {align-content:center}
 }
 
-body :is(#copy,#cramBody,#revisionCards,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
+body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4,.provenance-ref) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.reference-backlinks,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
 body :is(.mcq-explanation-text,#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
 }
-body :is(#copy[data-chapter-id$="s"],#revisionCards,#cramBody) :is(p,li,details.study-self-check) a[href^="http"]:not([data-standalone-link]),
+body :is(#copy[data-chapter-id$="s"],#cramBody) :is(p,li,details.study-self-check) a[href^="http"]:not([data-standalone-link]),
 body #copy :is(.read-editorial-notes,.study-current-practice,.note) a[href^="http"]:not([data-standalone-link]) {font-size:var(--citation-size)}
 /* A cite group never breaks inside itself ("pp." alone at a line end). A long group
    (.cite-wrap, set by wrapInlineCitations) may break only between its parts. */
@@ -212,7 +211,7 @@ body #copy .tested-repeat {display:none}
   padding:3px;
 }
 #mcqViewport .sim-grid button {
-  position:relative;display:grid;place-items:center;aspect-ratio:1;
+  position:relative;display:grid;place-items:center;
   min-width:0;min-height:0;margin:0;padding:0;border:1px solid var(--control);border-radius:6px;
   background:var(--surface);color:var(--ink);font:650 max(13px,var(--type-label))/1 var(--ui);
 }

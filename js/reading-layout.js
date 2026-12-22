@@ -758,7 +758,7 @@ window.HazzardReading = (() => {
     const buildNotes=copy.querySelector('#chapter-notes');if(buildNotes)buildNotes.hidden=true;
     if(opening)for(const node of [...copy.children]){
       if(!(node.compareDocumentPosition(opening)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
-      if(node.matches('.exam-count,.exam-links,.chapter-exams-reader,.front-practice-note,details.study-current-practice'))opening.after(node);
+      if(node.matches('.exam-count,.exam-links,.front-practice-note,details.study-current-practice'))opening.after(node);
     }
     const references=[...copy.querySelectorAll(':scope>.hams-notes-link')];
     const current=copy.querySelector('details[data-reader-metadata="chapter-sources"]');
@@ -805,7 +805,7 @@ window.HazzardReading = (() => {
     for(const block of [...copy.children]){
       if(block.matches('h1,h2'))finishExams();
       for(const marker of [block,...block.querySelectorAll('.exam-evidence,.section-practice')]){
-        if(marker.matches('.exam-evidence:not([data-case-label])')){
+        if(marker.matches('.exam-evidence:not([data-teaching-case])')){
           for(const [id] of HazzardEvidence.badgeEntries(marker)||[])entries.set(id,'');
           marker.classList.add('reading-tested-former');
         }

@@ -83,7 +83,7 @@ window.HazzardDrugs = (() => {
   function locationLabel(p) {
     const section = p.section === 'Table 59-x' ? 'Table 59-7' : p.section === 'Printed page' ? '' : p.section;
     const own=String(p.chapter).replace(/s$/,'');
-    return 'Ch '+own+(p.kind==='study'?' Summary':'')+' · '+(p.readChapter&&String(p.readChapter)!==own?'Ch '+p.readChapter+' ':'')+'p. '+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
+    return 'Ch. '+own+(p.kind==='study'?' Summary':'')+' · '+(p.readChapter&&String(p.readChapter)!==own?'Ch. '+p.readChapter+' ':'')+'p. '+p.page+(section?' · '+section:'')+(p.sourceType==='bibliography'?' · Bibliography':'');
   }
 
   function artInfo(asset){
@@ -102,7 +102,7 @@ window.HazzardDrugs = (() => {
     const titleHeading = copy.querySelector(':scope > h1');
     if (titleHeading) titleHeading.hidden = true;
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
-    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Search medicines or classes">' +
+    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Medicine or class">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
       '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>'+
       '<div class="drug-letter-rail" hidden><nav id="drugLetters" aria-label="Medicines A–Z"></nav><output class="drug-letter-bubble" aria-hidden="true" hidden></output></div>';
@@ -300,7 +300,7 @@ window.HazzardDrugs = (() => {
         const state={unansweredOnly:filtered.has(entry.id)};
         const draw=()=>{
           const rows=HazzardMCQ.pick('menu',{rows:entry.questions,unansweredOnly:state.unansweredOnly});
-          summary.textContent='Linked questions · '+rows.length;
+          summary.textContent='Related questions · '+rows.length;
           list.replaceChildren();
           if(!rows.length)list.append(el('li',HazzardMCQ.noMatches));
           for(const q of rows){
@@ -402,7 +402,7 @@ window.HazzardDrugs = (() => {
       for (const s of entry.sources) {
         const page=s.page||(/^p\d+$/.test(s.anchor)?Number(s.anchor.slice(1)):null);
         if(!page)continue;
-        const p=el('p'),link=el('a','Ch '+s.chapter+' · p. '+page);
+        const p=el('p'),link=el('a','Ch. '+s.chapter+' · p. '+page);
         link.href=passageURL(s);p.append(link,el('q',s.quote));sources.append(p);
       }
       if(sources.children.length>1)body.append(sources);
@@ -542,7 +542,7 @@ window.HazzardDrugs = (() => {
       panel.style.setProperty('--letter-columns',columns);
       letters.style.setProperty('--letter-rows',Math.ceil(groups.size/columns)||1);
       letters.replaceChildren(jumps);rail.hidden=groups.size<2;
-      status.textContent=matches.length+(matches.length===1?' entry':' entries');
+      status.textContent=matches.length.toLocaleString('en-GB')+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}
       const fragment=document.createDocumentFragment();
       const lazy=matches.length>48&&'oncontentvisibilityautostatechange' in results;

@@ -1,4 +1,4 @@
-/* Navigation shared by the app, the guide and private question packs. */
+/* Navigation shared by the app and the guide. */
 #bottomSlot #appTabs {
   box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
   height:var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom,0px)));
@@ -16,27 +16,42 @@ body #bottomSlot #appTabs svg {
   width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
 }
 :root[data-text-size=small] body #bottomSlot #appTabs svg {width:18px;height:18px}
-body #chapterHeader {
-  --header-row:46px;--title-gutter:clamp(92px,23vw,118px);
+/* Home, Practice and Settings have their own page colours. The two bars look the same on every screen. */
+:root {--bar-surface:var(--surface);--bar-ink:var(--ink);--bar-muted:var(--muted);--bar-accent:var(--accent);--bar-rule:var(--rule)}
+#chapterHeader,#bottomSlot #appTabs {
+  --surface:var(--bar-surface);--ink:var(--bar-ink);--muted:var(--bar-muted);--accent:var(--bar-accent);--rule:var(--bar-rule);
 }
+body #chapterHeader {
+  --header-row:46px;--title-gutter:50px;
+}
+/* Room for two buttons on each side, where a side has two. */
+body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
+body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:92px}
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:absolute;inset:0 var(--title-gutter) auto;height:var(--header-row);
   min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
-  align-content:center;justify-content:center;text-align:center;
+  align-content:center;justify-content:center;text-align:center;pointer-events:none;
 }
+/* The screen's title: one size on every screen, on a second line when it is long. */
+body #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  min-inline-size:0;margin:0 auto;padding:0;overflow:hidden;color:var(--ink);
+  font:600 var(--type-heading)/1.2 var(--ui);letter-spacing:normal;text-align:center;text-wrap:balance;overflow-wrap:break-word;
+}
+/* A chapter or topic name is long and has the least room. */
+body #chapterHeader:has(.chapter-switch:not([hidden])) #chapterHeaderTitle,
+body:has(#mcqViewport:is(.weak-practice,.asked-practice):not([hidden])) #chapterHeader #chapterHeaderTitle {font-size:var(--type-control)}
 body #chapterHeader #headerNotebook {right:4px}
 body #chapterHeader #findToggle {right:48px}
 .reader-standalone #chapterHeader {
-  --title-gutter:46px;
   position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:var(--header-row);
   background:var(--surface);border-block-end:1px solid var(--rule);
 }
-.reader-standalone #chapterHeader h1 {margin:0;font:600 var(--type-heading)/1.3 var(--ui)}
 .reader-standalone #navBack {
   display:grid;place-items:center;width:44px;height:var(--header-row);color:var(--accent);text-decoration:none;
 }
-#chapterHeader :is(#navBack,#navForward) svg {
-  width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+#chapterHeader>button svg {
+  display:block;margin:auto;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
 }
 .reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
 .reader-standalone #bottomSlot #appTabs > a {color:var(--muted)}
@@ -108,7 +123,7 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
   details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
 body #reader #copy .reading-sources>summary {display:block}
-body #panel :is(#cramBody,#revisionCards) .reading-sources>summary {display:block!important;padding-inline-start:20px!important}
+body #panel :is(#cramBody) .reading-sources>summary {display:block!important;padding-inline-start:20px!important}
 body #reader #copy .chapter-sources>summary {padding-inline-start:20px}
 body #reader #copy details.chapter-sources>summary:not([hidden])::before {
   position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
@@ -122,8 +137,8 @@ body #reader #copy .chapter-sources[hidden],body #reader #copy details[hidden] {
 body #reader #copy :is(.chapter-sources,.answer-sources)>summary {min-height:var(--tap-min);align-content:center}
 body #reader #copy .chapter-sources {margin-block:.8em 0}
 body #reader #copy .chapter-sources>div {margin-block:.45em}
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards) :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-body :is(#reader #copy,#panel #cramBody,#panel #revisionCards) .reading-row-year {display:block;margin-block-start:3px}
+body :is(#reader #copy,#panel #cramBody) :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+body :is(#reader #copy,#panel #cramBody) .reading-row-year {display:block;margin-block-start:3px}
 body #reader #copy[data-chapter-id^=law] :is(h2,h3,h4),
 body #reader #copy[data-chapter-id^=law] .law-lesson>h2 {
   font:600 var(--type-heading)/1.35 var(--ui);margin-block:.7em .3em;

@@ -225,7 +225,7 @@
   }
   function start(){
     const section=document.getElementById('readerDebug');if(!section)return;
-    section.insertAdjacentHTML('beforeend','<div class="debug-actions"><button type="button" data-debug="copy">Copy</button><button type="button" data-debug="save">Save as file</button><button type="button" data-debug="clear">Clear log</button></div><p role="status">Up to 64 KiB. Includes recent screens, actions and timings. No answers, notes or typed text.</p><textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>');
+    section.insertAdjacentHTML('beforeend','<div class="debug-actions"><button type="button" data-debug="copy">Copy</button><button type="button" data-debug="save">Save file</button><button type="button" data-debug="clear">Clear log</button></div><p role="status">Up to 64 KiB. Includes recent screens, actions and timings. No answers, notes or typed text.</p><textarea aria-label="Select diagnostics to copy" readonly hidden></textarea><pre></pre>');
     const status=section.querySelector('[role=status]'),pre=section.querySelector('pre'),area=section.querySelector('textarea');
     const summary=document.createElement('p');summary.className='meta';
     status.before(summary);

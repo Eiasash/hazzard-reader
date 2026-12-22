@@ -70,12 +70,26 @@ function isVisibleReaderNode(el,root=reader.copy){
   const rect=el.getBoundingClientRect();
   return rect.height>0&&rect.width>0;
 }
+// The passage as one line. A run-in heading ends before its sentence, the lines of a table cell stay apart,
+// and the notes that tie a sentence to an exam question are left out.
+function passageText(clone){
+  for(const br of clone.querySelectorAll('br'))br.replaceWith('; ');
+  const lead=clone.querySelector(':scope > :is(strong,b,em)');
+  if(lead){
+    let before='',after='';
+    for(let n=lead.previousSibling;n;n=n.previousSibling)before=n.textContent+before;
+    for(let n=lead.nextSibling;n;n=n.nextSibling)after+=n.textContent;
+    if(!before.replace(/\u0000PG:\d+\u0000/g,'').trim()&&/[\p{L}\d)]\s*$/u.test(lead.textContent)&&/^\s+["“(]?\p{Lu}/u.test(after))
+      lead.textContent=lead.textContent.trimEnd()+'.';
+  }
+  return clone.textContent.replace(/⟨20\d\d[^⟩]*⟩\s*/g,'').replace(/\s+/g,' ').trim();
+}
 function cleanCompanionText(el,extraStrip=''){
   if(!el)return '';
   const clone=el.cloneNode(true);
   const sel=extraStrip?COMPANION_STRIP_SEL+','+extraStrip:COMPANION_STRIP_SEL;
   for(const junk of clone.querySelectorAll(sel))junk.remove();
-  return clone.textContent.replace(/\s+/g,' ').trim();
+  return passageText(clone);
 }
 function splitCompanionSentences(text){
   if(!text)return [];
@@ -240,7 +254,7 @@ function prepareReadCompanionDoc(target,html,plates){
     const clone=node.cloneNode(true);
     for(const junk of clone.querySelectorAll(HazzardChapterContent.nonProseSelector+',[data-reader-metadata]:not(a.pg),.read-opening-page-label,button,summary,.exam-links,.exam-count,.chapter-exam-membership,.clinical-sources'))junk.remove();
     for(const pg of clone.querySelectorAll('a.pg[data-page]'))pg.replaceWith(document.createTextNode('\u0000PG:'+pg.dataset.page+'\u0000'));
-    let raw=clone.textContent.replace(/\s+/g,' ').trim();
+    let raw=passageText(clone);
     raw=raw.replace(/^(?:Table|Figure|Fig\.|Box)\s+\d+[-–.]\d+[a-z]?(?:,\s*printed\s+pp?\.\s*\d+(?:\s*[–-]\s*\d+)?)\.\s+/i,'').trim();
     const prefix=continuationPrefix.get(node);
     const plainHead=raw.replace(/\u0000PG:\d+\u0000\s*/g,'');
@@ -326,7 +340,7 @@ function extractStudyLinksAndPages(el,base){
     if(base==='law'&&ch==='law'&&u.hash)cites.push({type:'law',chapter:'law',anchor:u.hash.slice(1),link:a});
   }
   const examEl=clone.querySelector('[data-exam-page]')||el.querySelector(':scope > [data-exam-page]');
-  const cleanText=clone.textContent.replace(/\s+/g,' ').trim();
+  const cleanText=passageText(clone);
   const selfHe=!cites.length&&/^\d+$/.test(base)?cleanText.match(/\u05d1\u05e4\u05e8\u05e7\s+\u05d6\u05d4\s+\u05d1\u05e2\u05de[\u05f3']\s*(\d+)(?:\s*[–-]\s*(\d+))?/) :null;
   let prevExamPage=0;
   if(!cites.length&&!examEl&&!selfHe){

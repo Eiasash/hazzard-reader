@@ -1,5 +1,5 @@
 window.HazzardCreateBackup=reader=>{
-const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, refreshMissedCount, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
+const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
 const deviceFileKeys=new Set(['hazzard-cloud-state-v1','hazzard-debug-log-v1','hazzard-whats-new-seen-v1',LAST_BACKUP_KEY,HazzardMCQ.MIGRATION_KEY]);
 const isNotebookKey=key=>HazzardStorage.owns(key)&&!deviceFileKeys.has(key);
 const isRecord=HazzardMCQ.record;
@@ -434,8 +434,7 @@ async function restoreFile(event){
     readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
      restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
      dispatchEvent(new Event('hazzard-notebook-restored'));
-    HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();refreshMissedCount();
-    const savedPaper=HazzardMCQ.readPaper();if(savedPaper?.paper){$('#mockResume').hidden=false;$('#mockResume').textContent='Resume current paper ('+savedPaper.paper.ids.length+' questions)'}
+    HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
@@ -450,7 +449,7 @@ function showKeptBackupItems(notes){
   const intro=document.createElement('p');intro.textContent='Copy any note you want to keep. The backup file also keeps the original text.';box.append(intro);
   for(const n of notes){
     const ch=String(n.storageKey||'').replace(/^stage-a-highlights-v1:/,'');
-    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(n.kind==='answer'?'Answer highlight':ch?(/s$/.test(ch)?'Chapter '+ch.slice(0,-1)+' Summary':ch==='law'||ch==='laws'?'Israeli law':ch==='articles'?'Articles':'Chapter '+ch+' Book text'):'Note')+': ';
+    const p=document.createElement('p');const label=document.createElement('strong');label.textContent=(n.kind==='answer'?'Answer highlight':ch?HazzardChapterLabel(ch.replace(/^laws$|(?<=\d)s$/,m=>m==='laws'?'law':''))+(/^\d+s$/.test(ch)?' · Summary':/^\d+$/.test(ch)?' · Book':''):'Note')+': ';
     const text=document.createElement('bdi');text.textContent=n.note||'(empty note)';
     p.append(label,text);box.append(p);
   }

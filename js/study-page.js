@@ -131,10 +131,6 @@ window.HazzardStudyPage = (() => {
   function structured(copy) {
     return !!copy?.querySelector('[data-study-template="2"]');
   }
-  function hasNumbers(copy) {
-    return !!copy?.querySelector('#study-key-numbers,.study-numbers') ||
-      [...(copy?.querySelectorAll('h2') || [])].some(h => !h.closest('[data-reader-metadata]') && /^key numbers$/i.test(sourceText(h)));
-  }
   function mountNumbers(copy) {
     const numbers=[...copy.querySelectorAll(':scope > h2')].find(h=>sourceText(h)==='Key numbers');
     if(!numbers)return null;
@@ -1012,5 +1008,5 @@ window.HazzardStudyPage = (() => {
         (el.getBoundingClientRect().height>0||el.closest('details:not([open])'));
       return found.find(el=>here(el)&&shown(el))||null;
     }
-    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, hasNumbers, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, chapterForPage, findStudyTarget};
+    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, chapterForPage, findStudyTarget};
   })();

@@ -1,9 +1,8 @@
 /* Key numbers of all chapters on one read-only page, opened from Home in the last days before the exam:
    each Study page's Key numbers (data/cram-key-numbers.json, generated from the Study pages by
-   tools/generate_startup_data.py), its memory hooks and the Israeli law cards.
-   The Study page's Cram panel is built by the same code. */
+   tools/generate_startup_data.py), its memory hooks and the Israeli law cards. The tables and the question
+   chips are those of the Revision view. The Memory hooks panel of a Study page is built here too. */
 window.HazzardCram = (() => {
-  // A revision page starts this file before mcq.js, so the shared helper is looked up when it is used.
   const esc = value => HazzardMCQ.escape(value);
   let numbersPromise = null, lawPromise = null, manifestPromise = null, ticket = 0;
   const json = path => {
@@ -107,108 +106,71 @@ window.HazzardCram = (() => {
     }
     host.replaceChildren(frag);
   }
-  function parseNumbersMarkdown(md) {
-    return window.marked.parse(HazzardChapterContent.prepareMarkdown(md));
+  const chapterLink = id => '?chapter=' + encodeURIComponent(id === 'law' ? 'laws' : id + 's');
+  const abbreviate = (nodes, chapter) => {
+    for (const node of nodes) HazzardStudyPage.decorateAbbreviations(node, chapter, {allowMetadata: true});
+  };
+  // A chapter's own questions are registered first, so a chip that also reaches other chapters is named
+  // Related questions here as in the Revision view.
+  function numbersBlock(slot, chapter, row, exams) {
+    const numbers = document.createElement('div'); numbers.className = 'cram-numbers';
+    numbers.innerHTML = window.marked.parse(HazzardChapterContent.prepareMarkdown(row.md));
+    for (const link of numbers.querySelectorAll('a[href*="#p"]')) link.classList.add('pg-cite', 'cram-cite');
+    slot.append(numbers);
+    if (exams) HazzardEvidence.registerExams(slot, chapter, exams);
+    HazzardStudyPage.linkifyCitations(numbers, chapter, {allowCram: true});
+    HazzardChapterContent.wrapInlineCitations(numbers, {studySources: true});
+    HazzardReading.limitBold(numbers); HazzardReading.sourceSections(numbers);
+    for (const table of numbers.querySelectorAll('table')) HazzardTables.keyNumbers(table);
+    return numbers;
   }
-  // One chapter body for Cram and the Study page panel: Key numbers, then memory aids collapsed.
-  function renderChapterBody(host, chapter, row, aids, onStudyPage, includeNumbers = true) {
-    const frag = document.createDocumentFragment();
-    const showNumbers = !!(row && includeNumbers);
-    if (showNumbers) {
-      const numbers = document.createElement('div'); numbers.className = 'cram-numbers';
-      numbers.innerHTML = parseNumbersMarkdown(row.md);
-      for (const link of numbers.querySelectorAll('a[href*="#p"]')) {
-        link.classList.add('pg-cite', 'cram-cite');
-      }
-      frag.append(numbers);
+  // Fills an opened section once: Key numbers, the law cards or the memory hooks, and the way to the Summary.
+  async function fill(details, r, law) {
+    const slot = details.querySelector(':scope > .cram-chapter');
+    if (slot.dataset.chapterId) return;
+    slot.dataset.chapterId = r.id;
+    const exams = r.row ? await HazzardEvidence.forChapter(r.id).catch(() => null) : null;
+    if (!slot.isConnected) return;
+    const parts = r.row ? [numbersBlock(slot, r.id, r.row, exams)] : [];
+    if (r.id === 'law' && law) {
+      const cards = document.createElement('div'); cards.className = 'cram-law-cards';
+      renderLawCards(cards, law.cards, law.layout);
+      slot.append(cards); parts.push(cards);
     }
-    if (aids.length) {
-      if (onStudyPage && !showNumbers) {
-        const body = document.createElement('div'); body.className = 'memory-aids-body';
-        const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory hooks';
-        body.append(sr, HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
-        frag.append(body);
-      } else {
-        const box = document.createElement('details'); box.className = 'memory-aids';
-        if (onStudyPage) box.id = 'memory-aids';
-        const summary = document.createElement('summary'); summary.textContent = 'Memory hooks · '+aids.length;
-        const body = document.createElement('div'); body.className = 'memory-aids-body';
-        if (onStudyPage) {
-          const sr = document.createElement('h2'); sr.className = 'sr-only'; sr.dataset.readerMetadata = 'cram-heading'; sr.textContent = 'Memory hooks';
-          body.append(sr);
-        }
-        body.append(HazzardMemoryAids.render(chapter + 's', aids, onStudyPage));
-        box.append(summary, body);
-        frag.append(box);
-      }
+    if (r.aids.length) {
+      const box = document.createElement('details'), summary = document.createElement('summary'), body = document.createElement('div');
+      box.className = 'memory-aids'; body.className = 'memory-aids-body'; summary.textContent = 'Memory hooks \u00b7 ' + r.aids.length;
+      body.append(HazzardMemoryAids.render(r.study, r.aids, false));
+      box.append(summary, body); slot.append(box); parts.push(...body.querySelectorAll('section.memory-aid'));
     }
-    host.replaceChildren(frag);
-    const targets = [...host.querySelectorAll(':scope > .cram-numbers, section.memory-aid')];
-    const roots = targets.length ? targets : [host];
-    const decorate = () => {
-      if (host.dataset.cramDecorated === '1') return;
-      host.dataset.cramDecorated = '1';
-      for (const el of roots) {
-        if(el.matches('.cram-numbers')){
-          window.HazzardStudyPage?.linkifyCitations?.(el, chapter, {allowCram: true});
-          window.HazzardChapterContent?.wrapInlineCitations?.(el,{studySources:true});
-          HazzardReading.limitBold(el);HazzardReading.sourceSections(el);
-        }
-        window.HazzardStudyPage?.decorateAbbreviations?.(el, chapter, {allowMetadata: true});
-      }
-    };
-    const outerPanel = onStudyPage ? host.closest('details.study-cram') : null;
-    if (outerPanel) outerPanel._ensureCramDecorated = decorate;
-    if (outerPanel && !outerPanel.open) {
-      delete host.dataset.cramDecorated;
-      outerPanel.addEventListener('toggle', () => { if (outerPanel.open) decorate(); });
-    } else {
-      decorate();
-    }
+    if (!parts.length) { slot.innerHTML = '<p class="meta">This section could not load. Reconnect and open again.</p>'; return; }
+    abbreviate(parts, r.id);
+    slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="' + chapterLink(r.id) + '">Open chapter summary</a></p>');
   }
-  async function revisionContent(study,includeNumbers){
-    const chapter=study.replace(/s$/,'');
-    const [numbers,aids]=await Promise.all([includeNumbers?keyNumbers():null,HazzardMemoryAids.forChapter(study)]);
-    return {chapter,row:numbers?.get(chapter),aids};
-  }
-  async function showRevision(host,study){
-    const body=document.createElement('div');host.replaceChildren(body);
-    try{
-      const {chapter,row,aids}=await revisionContent(study,true);
-      if(!row&&!aids.length){body.textContent='No quick revision cards for this chapter.';return;}
-      renderChapterBody(body,chapter,row,aids,false);
-      if(row){
-        const heading=document.createElement('h2');heading.textContent='Key numbers';
-        body.prepend(heading);
-      }
-      const group=body.querySelector('details.memory-aids');if(group)group.open=false;
-    }catch{
-      body.textContent='Revision cards could not load. ';
-      const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
-      retry.onclick=()=>showRevision(host,study);body.append(retry);
-    }
-  }
-  // Study page: one collapsed panel under the title, outside the mark units (added after they exist).
-  // Every chapter in cram-key-numbers.json already has its own Key numbers section on its Study page,
-  // so avoid fetching the 588 KB all-chapters key-numbers bundle during a single Study chapter open.
+  // Study page: one Memory hooks panel under the title, outside the mark units (added after they exist).
+  // Its Key numbers are already part of the page, so the all-chapters file is not fetched here.
   async function studyPanel(copy, study) {
     const panel = HazzardReading.disclosure('Memory hooks','study-cram');
     panel.id = 'chapter-cram'; panel.dataset.readerMetadata = 'cram-panel';
     const body = document.createElement('div'); body.className = 'study-cram-body';
     panel.append(body);
-    async function fill() {
-      const {chapter,aids}=await revisionContent(study,false);
+    async function load() {
+      const aids = await HazzardMemoryAids.forChapter(study);
       if (!aids.length) return false;
-      renderChapterBody(body, chapter, null, aids, true, false);
+      const hooks = document.createElement('div'), name = document.createElement('h2');
+      hooks.className = 'memory-aids-body'; name.className = 'sr-only'; name.dataset.readerMetadata = 'cram-heading'; name.textContent = 'Memory hooks';
+      hooks.append(name, HazzardMemoryAids.render(study, aids, true)); body.replaceChildren(hooks);
+      const sections = () => abbreviate(body.querySelectorAll('section.memory-aid'), study.replace(/s$/, ''));
+      if (panel.open) sections(); else panel.addEventListener('toggle', sections, {once: true});
       return true;
     }
     try {
-      if (!(await fill())) return null;
+      if (!(await load())) return null;
     } catch {
       const message = document.createElement('p'); message.setAttribute('role', 'alert');
-      message.textContent = 'Revision cards could not load.';
+      message.textContent = 'Memory hooks could not load.';
       const retry = document.createElement('button'); retry.type = 'button'; retry.textContent = 'Retry';
-      retry.onclick = () => fill().then(found => { if (!found) panel.remove(); }).catch(() => {});
+      retry.onclick = () => load().then(found => { if (!found) panel.remove(); }).catch(() => {});
       body.replaceChildren(message, retry);
     }
     const title = copy.querySelector(':scope > h1') || copy.querySelector('h1');
@@ -218,125 +180,58 @@ window.HazzardCram = (() => {
   }
   async function render(pane, snap = null) {
     const mine = ++ticket, body = pane.querySelector('#cramBody');
-    body.innerHTML='<p class="meta" role="status">Loading Key numbers…</p>';
+    body.innerHTML='<p class="meta" role="status">Loading Key numbers\u2026</p>';
     const [lawRes,numRes,aidRes,manifestRes]=await Promise.allSettled([lawCards(),keyNumbers(),HazzardMemoryAids.load(),manifest()]);
     if (mine !== ticket) return;
-    let rows = null;
-    if (numRes.status === 'fulfilled' && aidRes.status === 'fulfilled' && manifestRes.status === 'fulfilled') {
-      const numbers = numRes.value, aids = aidRes.value.chapters || {};
-      const titles = new Map(manifestRes.value.chapters.filter(c => c.kind === 'chapter').map(c => [String(c.number), c.title]));
-      const listed = new Set([...numbers.keys(), ...Object.keys(aids).filter(k => /^\d+s$/.test(k) && aids[k].length).map(k => k.slice(0, -1))]);
-      const shareOrder = (manifestRes.value.examShareOrder || manifestRes.value.examYieldOrder || []).map(String);
-      const allowed = new Set([...listed, 'law']);
-      const ids = [...shareOrder.filter(id => allowed.has(id)), ...[...listed].filter(id => !shareOrder.includes(id)).sort((a, b) => a - b), ...(shareOrder.includes('law') ? [] : ['law'])];
-      let order;
-      try { order = await HazzardStats.cramOrder(ids); }
-      catch { order = ids.map(id => ({id})); }
-      if (mine !== ticket) return;
-      // Chapters off the 2026 syllabus come last, as in Chapters' Most marks lost.
-      const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
-      rows = [...order].sort((a, b) => offSyllabus(a) - offSyllabus(b)).map(r => ({...r, title: r.id === 'law' ? 'Israeli law' : titles.get(r.id) || 'Chapter ' + r.id, row: numbers.get(r.id), aids: aids[r.id + 's'] || []}));
+    if ([numRes, aidRes, manifestRes].some(result => result.status !== 'fulfilled')) {
+      body.textContent='Chapter summaries could not load. Reconnect and open again.';return;
     }
-    if(!rows){body.textContent='Chapter summaries could not load. Reconnect and open again.';return;}
+    const numbers = numRes.value, aids = aidRes.value.chapters || {}, law = lawRes.status === 'fulfilled' ? lawRes.value : null;
+    const listed = new Set([...numbers.keys(), ...Object.keys(aids).filter(k => /^\d+s$/.test(k) && aids[k].length).map(k => k.slice(0, -1))]);
+    const shareOrder = (manifestRes.value.examShareOrder || manifestRes.value.examYieldOrder || []).map(String);
+    const allowed = new Set([...listed, 'law']);
+    const ids = [...shareOrder.filter(id => allowed.has(id)), ...[...listed].filter(id => !shareOrder.includes(id)).sort((a, b) => a - b), ...(shareOrder.includes('law') ? [] : ['law'])];
+    let order;
+    try { order = await HazzardStats.cramOrder(ids); }
+    catch { order = ids.map(id => ({id})); }
+    if (mine !== ticket) return;
+    // Chapters off the 2026 syllabus come last, as in Chapters' Most marks lost.
+    const offSyllabus = r => Number(!!window.HazzardElectiveChapters?.has(r.id));
+    const rows = new Map([...order].sort((a, b) => offSyllabus(a) - offSyllabus(b))
+      .map(r => { const study = r.id === 'law' ? 'laws' : r.id + 's'; return [r.id, {...r, study, row: numbers.get(r.id), aids: aids[study] || []}]; }));
     function card(r){
-      const title=r.id==='law'?r.title:r.id+' · '+r.title,score=HazzardStats.firstTry(r);
-      const progress=score.enough?score.percent+'% right first time':(r.answered?r.answered+' answered':'');
-      return '<details class="cram-card" data-cram-chapter="'+esc(r.id)+'"><summary><span class="cram-head"><span dir="auto">'+esc(title)+'</span>'+
+      const score=HazzardStats.firstTry(r);
+      const progress=score.enough?score.percent+'% right first time':(r.answered?r.answered+HazzardStats.poolNoun(r.answered)+' answered':'');
+      return '<details class="cram-card" data-cram-chapter="'+esc(r.id)+'"><summary><span class="cram-head"><span dir="auto">'+esc(HazzardChapterLabel(r.id))+'</span>'+
         (progress?'<small class="cram-rank">'+esc(progress)+'</small>':'')+'</span></summary><div class="cram-chapter"></div></details>';
     }
     body.innerHTML='<p>Open a chapter to review the numbers and thresholds used in exam questions.</p>'+
-      '<section id="cramNumbers" class="cram-primary-list" aria-label="Chapters">'+rows.map(card).join('')+'</section>';
-
-    function renderLawCramSlot(slot, r) {
-      slot.replaceChildren();
-      let renderedAny = false;
-      if (r.row) {
-        const numbers = document.createElement('div');
-        numbers.className = 'cram-numbers';
-        numbers.innerHTML = parseNumbersMarkdown(r.row.md);
-        for (const link of numbers.querySelectorAll('a[href*="#p"]')) {
-          link.classList.add('pg-cite', 'cram-cite');
-        }
-        slot.append(numbers);
-        window.HazzardStudyPage?.linkifyCitations?.(numbers, 'law', {allowCram: true});
-        window.HazzardChapterContent?.wrapInlineCitations?.(numbers,{studySources:true});
-        HazzardReading.sourceSections(numbers);
-        renderedAny = true;
-      }
-      if (lawRes.status === 'fulfilled') {
-        const cardsHost = document.createElement('div');
-        cardsHost.className = 'cram-law-cards';
-        renderLawCards(cardsHost, lawRes.value.cards, lawRes.value.layout);
-        slot.append(cardsHost);
-        renderedAny = true;
-      }
-      if (renderedAny) {
-        window.HazzardStudyPage?.decorateAbbreviations?.(slot, 'law', {allowMetadata: true});
-        slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=laws">Open chapter summary</a></p>');
-      } else {
-        slot.innerHTML = '<p class="meta">Law cards could not load. Reconnect and open again.</p>';
-      }
-    }
-    const byId = new Map(rows.map(r => [r.id, r]));
+      '<section id="cramNumbers" class="cram-primary-list" aria-label="Chapters">'+[...rows.values()].map(card).join('')+'</section>';
     body.querySelector('#cramNumbers').addEventListener('toggle', event => {
-      const d = event.target;
-      if (!d.open || !d.matches?.('details[data-cram-chapter]')) return;
-      const slot = d.querySelector(':scope > .cram-chapter');
-      if (!slot || slot.dataset.rendered) return;
-      const r = byId.get(d.dataset.cramChapter);
-      if (!r) return;
-      slot.dataset.rendered = '1';
-      if (r.id === 'law') {
-        renderLawCramSlot(slot, r);
-        return;
-      }
-      renderChapterBody(slot, r.id, r.row, r.aids, false);
-      slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open chapter summary</a></p>');
+      const details = event.target;
+      if (details.open && details.matches('details[data-cram-chapter]')) fill(details, rows.get(details.dataset.cramChapter), law);
     }, true);
-    if (snap) {
-      const openIds = new Set();
-      if (Array.isArray(snap.openChapters)) for (const id of snap.openChapters) openIds.add(id);
-      if (Array.isArray(snap.open)) {
-        for (const key of snap.open) {
-          if (key.startsWith('cram:')) openIds.add(key.slice(5).split(':')[0]);
-        }
+    if (!snap) return;
+    const saved = new Set(snap.open || []), openIds = new Set([...(snap.openChapters || []), ...[...saved].map(key => key.split(':')[1])]);
+    await Promise.all([...openIds].map(async id => {
+      const details = body.querySelector('details[data-cram-chapter="' + CSS.escape(id) + '"]');
+      if (!details) return;
+      details.open = true;
+      await fill(details, rows.get(id), law);
+      if (saved.has('cram:' + id + ':aids')) for (const box of details.querySelectorAll('details.memory-aids')) box.open = true;
+      for (const sub of details.querySelectorAll('details.cram-card')) {
+        const title = sub.querySelector(':scope > summary').textContent.trim().slice(0, 48);
+        if (title && saved.has('cram:' + id + ':' + title)) sub.open = true;
       }
-      const openNested = Array.isArray(snap.open) ? new Set(snap.open) : null;
-      for (const id of openIds) {
-        const d = body.querySelector('details[data-cram-chapter="' + CSS.escape(id) + '"]');
-        if (d) {
-          d.open = true;
-          const slot = d.querySelector(':scope > .cram-chapter');
-          const r = byId.get(id);
-          if (slot && !slot.dataset.rendered && r) {
-            slot.dataset.rendered = '1';
-            if (id === 'law') {
-              renderLawCramSlot(slot, r);
-            } else {
-              renderChapterBody(slot, r.id, r.row, r.aids, false);
-              slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="?chapter=' + encodeURIComponent(r.id + 's') + '">Open chapter summary</a></p>');
-            }
-          }
-          if (openNested && slot) {
-            if (openNested.has('cram:' + id + ':aids')) {
-              const aidsBox = slot.querySelector('details.memory-aids');
-              if (aidsBox) aidsBox.open = true;
-            }
-            for (const sub of slot.querySelectorAll('details.cram-card')) {
-              const title = sub.querySelector(':scope > summary')?.textContent.trim().slice(0, 48) || '';
-              if (title && openNested.has('cram:' + id + ':' + title)) sub.open = true;
-            }
-          }
-        }
-      }
-      const applyScroll = () => {
-        if (!pane.isConnected) return;
-        if (Number.isFinite(snap.scrollTop)) pane.scrollTop = snap.scrollTop;
-        else if (Number.isFinite(snap.ratio) && snap.ratio > 0) pane.scrollTop = snap.ratio * Math.max(0, pane.scrollHeight - pane.clientHeight);
-      };
-      applyScroll();
-      requestAnimationFrame(applyScroll);
-    }
+    }));
+    if (mine !== ticket) return;
+    const applyScroll = () => {
+      if (!pane.isConnected) return;
+      if (Number.isFinite(snap.scrollTop)) pane.scrollTop = snap.scrollTop;
+      else if (Number.isFinite(snap.ratio) && snap.ratio > 0) pane.scrollTop = snap.ratio * Math.max(0, pane.scrollHeight - pane.clientHeight);
+    };
+    applyScroll();
+    requestAnimationFrame(applyScroll);
   }
-  return {render, studyPanel, showRevision};
+  return {render, studyPanel};
 })();

@@ -3,7 +3,6 @@ body {background:var(--page);color:var(--ink)}
 #chapterHeader {background:var(--surface);border-block-end:1px solid var(--panel-edge);box-shadow:none}
 
 #chapterHeader #navBack[hidden]{display:none!important}
-#chapterHeader :is(h1,strong,#chapterHeaderTitle) {font-weight:600}
 #bottomSlot #appTabs{border-top:1px solid var(--rule)}
 #bottomSlot #appTabs button {color:var(--muted);font:400 var(--type-small)/1.1 var(--ui)}
 #bottomSlot #appTabs [aria-current=page]{color:var(--accent);font-weight:600;background:transparent;box-shadow:inset 0 3px var(--accent)}
@@ -63,7 +62,6 @@ body #chapterHeader button.nav-trail-btn[hidden]{display:none!important}
 #copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:600 var(--type-body)/1.3 var(--ui)}
 #copy.drug-index #drugResults .drug-entry>summary>.drug-class{grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
 #copy.drug-index #drugSearch{margin-block:8px}
-body #panel .settings-exam-date>.exam-date-purpose{display:block;grid-column:1/-1;color:var(--muted)}
 body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 var(--ui)}
 
 /* The same labels, row heights and interactive shape on the dashboard, chapters and tests. */
@@ -75,7 +73,6 @@ body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 
 body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findToggle{display:none!important}
 
 body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!important}
-#chapterHeader :is(.chapter-heading #chapterHeaderTitle,.library-header:is(div)>h1,.library-header>strong,.nav-page-title>h1) {font:600 var(--type-heading)/1.3 var(--ui)}
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
 #reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
 
@@ -83,7 +80,6 @@ body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!im
 #chapterHeader[data-library=chapters] #findToggle,#chapterHeader[data-library=drugs] #findToggle{display:none!important}#copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
 #library .chapter-name[aria-current=page]{border-color:var(--control)}
 body #reader #copy h1,body #reader #copy h1 [data-unit] {font-size:var(--type-title)!important;font-weight:600}
-body #panel .settings-exam-date small.exam-date-purpose {font-size:var(--type-small)!important;font-weight:400}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!important}
 
 /* Settings follows the same four type roles as the text being adjusted. */
@@ -94,24 +90,20 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #panel [data-pane=tools] :is(.settings-label,.settings-exam-date>label){color:var(--ink);font:600 var(--type-body)/1.5 var(--ui);white-space:nowrap}
 #panel [data-pane=tools] h2{color:var(--ink);font:600 var(--type-heading)/1.4 var(--ui)}
 #panel [data-pane=tools] :is(.settings-controls,.settings-exam-date) :is(small,p[role=status],.meta){font:400 var(--type-small)/1.5 var(--ui)}
-#panel [data-pane=tools] .settings-exam-date #examDateInput{display:inline-block;max-width:100%;border:1px solid var(--control);border-radius:8px;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.5 var(--ui);padding:6px 10px}
-#panel [data-pane=tools] .settings-exam-date>label{display:block;margin-bottom:6px}
 #panel [data-pane=tools] :is(.exam-date-purpose,.backup-explainer){font:400 var(--type-small)/1.5 var(--ui)!important}
 
 #readerViewport .reading-sources,#cramBody .reading-sources {font-family:var(--reading)}
 #reader #copy th,#cramBody th{color:var(--muted);font-weight:600}
 
-body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title){padding-inline:0!important;margin-inline:0}
-body #chapterHeader[data-tab-root] :is(.library-header,.nav-page-title)>:is(h1,strong){margin-inline:0!important;padding-inline:0!important}
 
 /* Preserve the v556 Practice and Settings surfaces and spacing. The shared font and accessibility roles still apply. */
 body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])) {
   --page:#f7f6f1;--surface:#fffefa;--soft:#eff1e9;--rule:#7c8892;
-  --action-fill:#08699c;--on-accent:#fff;--ink:#101419;--muted:var(--ink);--accent:#08699c;--practice-meta:#404c55;
+  --action-fill:#08699c;--on-accent:#fff;--ink:#101419;--muted:var(--ink);--accent:#08699c;
 }
 :root[data-theme=dark] body:has(#panel[open]:is([data-current-pane=practice],[data-current-pane=tools])){
   --page:#121212;--surface:#1d1d1d;--soft:#292929;--rule:#78848d;
-  --action-fill:#83b6ec;--on-accent:#0b121a;--ink:#fafafa;--muted:#d8dee4;--accent:#83b6ec;--practice-meta:var(--muted);
+  --action-fill:#83b6ec;--on-accent:#0b121a;--ink:#fafafa;--muted:#d8dee4;--accent:#83b6ec;
 }
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
   padding-block:calc(var(--active-header-height,48px) + 4px) calc(var(--tabs-height) + 14px);
@@ -144,11 +136,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 @media(prefers-reduced-motion:reduce){.chapter-ring .mini-value{transition:none}}
 #panel[open][data-primary=true]>[data-pane=tools]:not([hidden]){padding-block-start:calc(var(--active-header-height,48px) + 4px);gap:12px}
 #panel [data-pane=tools] .settings-appearance>h2{margin:0;font:600 var(--type-body)/1.45 var(--ui)}
-#panel [data-pane=tools] .settings-exam-date{display:grid;align-items:center;gap:4px 8px}
-#panel [data-pane=tools] .settings-exam-date>label{margin:0}
-#panel [data-pane=tools] .settings-exam-date #examDateInput{width:100%;min-width:0;}
-#panel [data-pane=tools] .settings-exam-date :is(.exam-date-purpose,#examDateNote){grid-column:1/-1}
-#panel [data-pane=tools] .settings-exam-date #examDateNote:empty{display:none}
 #chapterHeader[data-tab-root]>:is(.library-header,.nav-page-title){flex:1}
 body #chapterHeader,
 body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]),
@@ -158,14 +145,6 @@ body.flashcards-open #chapterHeader {
 #chapterHeader #navBack{order:-3;margin:0 8px 0 0!important;justify-self:start}
 #chapterHeader #headerNotebook{order:2}
 #chapterHeader:has(#navBack:not([hidden])){--back-column:48px}
-
-body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date{
-  display:grid!important;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 8px;align-items:center
-}
-body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date :is(label,input){grid-row:1}
-body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date label{grid-column:1}
-body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateInput{grid-column:2}
-body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date #examDateClear{grid-column:3;grid-row:1}
 
 /* Practice on one screen: the Today card with its overdue line inside, Past exams and Practice questions side by side,
    then the other destinations two to a row (Flashcards last). */
@@ -181,15 +160,8 @@ body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {c
 #panel [data-pane=practice] .practice-grid>.practice-due {justify-items:center;min-height:52px!important;padding-inline:4px!important;text-align:center}
 #panel [data-pane=practice] .practice-grid>.practice-due strong {display:block}
 #panel [data-pane=practice] .practice-grid>.practice-due strong>.ic {display:block;margin:0 auto 2px}
-body #chapterHeader.study-header .chapter-heading #chapterHeaderTitle {
-  display:block;block-size:auto;min-block-size:0;white-space:nowrap;
-  overflow:hidden;overflow-wrap:normal;text-overflow:ellipsis;
-}
 #panel [data-pane=practice] .practice-due:is(a,button) {text-decoration:none}
 #library #chapterRows .library-row>.chapter-name {inline-size:100%;min-block-size:62px!important}
-#panel [data-pane=tools] .settings-exam-date {padding-block:4px;grid-template-columns:auto minmax(7em,10em) auto;justify-content:space-between}
-#panel [data-pane=tools] .settings-exam-date #examDateInput {height:36px}
-#panel [data-pane=tools] .settings-exam-date .exam-date-purpose {display:none}
 
 /* Action hierarchy across the reader, question bank and exam modes. */
 body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
@@ -241,13 +213,6 @@ body #flashcardView :is(#flashcardReveal[aria-expanded=false],[data-flash-grade=
 :root:has(#readerConnection:not([hidden])) {--reader-offline-band:22px}
 body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
 
-body #panel[open][data-current-pane=tools] [data-pane=tools]>.settings-exam-date.settings-active-section {
-  display:flex;flex-direction:column;align-items:stretch;gap:8px;
-}
-#panel .settings-exam-date.settings-active-section>#examDatePurpose {display:block;color:var(--muted);font:400 var(--type-small)/1.45 var(--ui)}
-body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examDateInput {width:100%;max-width:100%;min-height:44px}
-#panel .settings-exam-date.settings-active-section>#examDateNote:empty {display:none}
-#panel #examDateSave:not([hidden]) {min-height:44px;background:var(--primary-blue);color:var(--primary-text);border-color:var(--primary-blue);font-weight:600}
 
 /* Content has one measure. The enclosing scroll surface includes both gutters. */
 :root {--app-column:100%;--app-gutter:var(--s4)}
@@ -255,7 +220,7 @@ body #panel [data-pane=tools] .settings-exam-date.settings-active-section>#examD
   :root {--app-gutter:24px}
   /* Keep the outer column and panel space. Centre the reading surface
      at a measure that scales with the selected body type. */
-  body :is(.reading-copy:not(.drug-index),#mcqViewport .mcq-question) {
+  body :is(.reading-copy:not(.drug-index),#cramBody,#mcqViewport .mcq-question) {
     max-inline-size:calc(40 * var(--type-body));margin-inline:auto;
   }
 }

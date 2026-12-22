@@ -2,7 +2,7 @@
 window.HazzardCreateReadingTools=host=>{
   const {
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
-    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson,
+    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, readerScroll,
     readerActions, readingResume, markColours, readingJSON, emptyProvenance, chapterMarkUnits,
@@ -82,7 +82,7 @@ function chapterNavigation(mcq){
    $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
      const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
      const chapterTitle=harrison?'Harrison ch. '+harrison:citation?'Harrison citation':base==='law'?'Israeli law':chapter?.title;
-     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':cid==='bank'?(new URL(location.href).searchParams.get('review')==='1'?'Review':'Question bank'):new URL(location.href).searchParams.get('simulation')==='1'?'Exam simulation':'Mock builder');
+     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
      title.title=harrison?(copy.querySelector('h1')?.textContent||title.textContent):citation?(copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||chapterTitle):base==='law'?chapterTitle:chapter?.title||title.textContent;
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
   const findLabel=mcq?.active?'Find questions':'Find on this page';
@@ -163,7 +163,7 @@ function showChapterInfo(){
 
 function prepareImages(root){
   for(const image of root.querySelectorAll('img')){
-    const source=image.dataset.src||image.getAttribute('src')||'',dimensions=window.HazzardChapterImages[source.split('/').pop()];
+    const dimensions=HazzardChapterContent.pictureInfo(image);
     image.loading='lazy';image.decoding='async';
     if(dimensions){image.width=dimensions[0];image.height=dimensions[1]}
     if(image.dataset.src&&!image.hasAttribute('data-deferred-plate'))loadReadingImage(image);
@@ -1443,7 +1443,6 @@ function collectChapterInfo(){
 }
 
  function bindChapterTools(){
-  HazzardEvidence.syncCaseLabels(host.copy);
   const chapter=orderedChapters.find(c=>String(c.number)===baseChapterId(host.cid));
   if(host.readingPage&&chapter)HazzardChapterContent.presentChapter(host.copy,host.cid,chapter.title);
    const info=document.getElementById('chapterInfoButton'),nodes=articleInfo.get(host.copy)||[];
@@ -1558,7 +1557,7 @@ async function loadArticle(id,force,isCurrent,superseded){
   const stale=()=>Boolean(isCurrent&&!isCurrent());
   const pane=/^(?:\d+s|laws|articles)$/.test(id)?$('#studyPane'):$('#readPane'),prevCopy=host.copy;
   const baseForTitle=baseChapterId(id),entryForTitle=orderedChapters.find(c=>String(c.number)===baseForTitle);
-  const resolvedTitle=id==='law'?'Israel Law & Brookdale':id==='laws'?'Israel Law & Brookdale (Study)':id==='articles'?'Required articles':entryForTitle&&/^\d+$/.test(baseForTitle)?'Ch. '+baseForTitle+' · '+entryForTitle.title+(id!==baseForTitle?' (Study)':''):(entryForTitle?.title||next.querySelector('h1')?.textContent||'Reader');
+  const resolvedTitle=/^(?:law|articles|\d+|H\d+s)$/.test(baseForTitle)?HazzardChapterLabel(baseForTitle):entryForTitle?.title||next.querySelector('h1')?.textContent||'Reader';
   // The decorators use this shared context. Restore the visible chapter on an error or superseding navigation.
   const previous={copy:host.copy,cid:host.cid,readingPage:host.readingPage,highlightStorageKey:host.highlightStorageKey,numberingKey,numbering,highlightLoadFailed:host.highlightLoadFailed,highlightSaveFailed:host.highlightSaveFailed,
     unitMap:host.unitMap,placedUnits,rangeMarks,unplacedRanges,highlightHistory:host.highlightHistory,retainedMarkIds:host.retainedMarkIds,provenanceRegistry:host.provenanceRegistry,

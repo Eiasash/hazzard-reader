@@ -26,7 +26,9 @@ window.HazzardRouter=(()=>{
     return url.origin===location.origin&&path(url.pathname)===path(location.pathname);
   }
   function canonical(url){
+    // Addresses of two screens that were folded into others.
     if(url.searchParams.get('panel')==='revision'){url.searchParams.delete('panel');url.searchParams.set('focus','revision');}
+    if(url.searchParams.get('panel')==='mock')url.search='?chapter=mock';
     const lawCard=url.searchParams.get('lawCard')||'';
     if(url.searchParams.get('chapter')==='laws'&&/^(?:ima-article-|cited-(?!moh-)|valve-|ima-harrison-)/.test(lawCard)){
       url.searchParams.set('chapter','articles');

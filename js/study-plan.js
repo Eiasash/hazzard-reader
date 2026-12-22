@@ -4,7 +4,7 @@ window.HazzardPlan = (() => {
   const KEY = 'hazzard-study-plan-v1';
   const TAGS = [['fact', 'Didn’t know it'], ['number', 'Number or cutoff'], ['law', 'Law or guideline'], ['misread', 'Misread the question']];
   const TAG_IDS = new Set(['', ...TAGS.map(([id]) => id)]);
-  const SUBSPEC_PACE = 144, BASIC_PACE = 96;
+  const SUBSPEC_PACE = 144;
   const {record, questionId: idOK} = HazzardMCQ, {dateOK} = HazzardReview;
   const stamp = n => Number.isFinite(n) && n >= 0;
   const empty = () => ({version: 1, examDate: null, examAt: 0, errors: {}, timer: null});
@@ -169,6 +169,12 @@ window.HazzardPlan = (() => {
       else input.focus();
     });
     document.getElementById('examDateClear').addEventListener('click',()=>persist(null));
+    // The calendar button opens the device's own date picker. Its date is saved exactly as a typed one.
+    const picker=document.getElementById('examDatePicker');
+    document.getElementById('examDatePick').addEventListener('click',()=>{
+      picker.min=day();picker.value=examDate()||'';picker.showPicker();
+    });
+    picker.addEventListener('change',()=>persist(picker.value||null));
     syncSettings();
   }
   addEventListener('hazzard-plan-change', syncSettings);
@@ -176,5 +182,5 @@ window.HazzardPlan = (() => {
   addEventListener('hazzard-storage-status', syncSettings);
   addEventListener('storage', event => { if (event.key === KEY || event.key === null) dispatchEvent(new Event('hazzard-plan-change')); });
   const clock = seconds => { const s = Math.max(0, Math.round(seconds)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), r = s % 60; return (h ? h + ':' + String(m).padStart(2, '0') : m) + ':' + String(r).padStart(2, '0'); };
-  return {KEY, TAGS, noteTag, SUBSPEC_PACE, BASIC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
+  return {KEY, TAGS, noteTag, SUBSPEC_PACE, empty, valid, canonical, merge, read, write, examDate, daysLeft, setExamDate, capDue, errorFor, errors, setError, timer, paperId, startTimer, pauseTimer, stopTimer, clock, daysBetween, bindSettings, syncSettings};
 })();

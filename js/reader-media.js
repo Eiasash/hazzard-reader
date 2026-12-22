@@ -321,7 +321,8 @@ function tableTitle(table,wrap,scan,above,chapter){
       const previousImage=previous?.matches('figure')&&previous.querySelector('details.reading-table>img');
       const previousCaption=previousImage&&printedNumber(previousImage.alt)===printedNumber(table.alt)&&tableHeadings.get(previousImage)?.caption;
       if(previousCaption)return {caption:previousCaption.replace(/\s*\(continued\)$/i,'')+' (continued)'};
-      return {caption:table.alt+' · '+(section()||notebookTitle(chapter))};
+      const title=HazzardChapterContent.pictureInfo(table)?.[2];
+      return {caption:typeof title==='string'?'Table '+printedNumber(table.alt)+': '+title:table.alt};
     }
     return {caption:name,source};
   }
@@ -401,6 +402,12 @@ function readingTableFrame(table,wrap,bar,caption,source,record,scan,he){
 function isTableHeading(text){
   return /^(?:table|טבלה)\s+\d+(?:[.\u2013-]\d+)?[a-z]?\s*(?:[:\u2014\u25a0.]\s*\S|[.\u2013-]\s+\S|$)/iu.test(text);
 }
+// A chapter's Key numbers, in its Revision view and on the Key numbers page: one record per row on a phone,
+// with no heading before the value when it is the only one.
+function keyNumberTable(table){
+  if([...table.tHead?.rows[0]?.cells||[]].filter(cell=>!cell.matches('.reading-source-former')).length<=2)table.classList.add('card-single-field');
+  if(!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table);
+}
 function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   if(tableRecords.has(table))return;
   const scan=kind==='scan';
@@ -431,13 +438,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
    const displayCaption=reading?caption:tableDisplayTitle(record);
    tableHeadings.set(table,{chapter:context,caption:displayCaption});
-    if(!scan&&wrap.closest('.study-numbers')){
-      table.classList.add('key-number-cards');
-      const headings=[...table.tHead?.rows[0]?.cells||[]];
-      if(headings.filter(cell=>!cell.matches('.reading-source-former')).length<=2){
-         table.classList.add('card-single-field');
-      }
-    }
+    if(!scan&&wrap.closest('.study-numbers'))keyNumberTable(table);
    // Scores in a grouped comparison need shared column headings and row spans.
    if(!scan&&!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table,Boolean(route.concept)||chapter==='16'&&table.tHead?.rows[0]?.cells[1]?.textContent.trim()==='Representative NH problems');
    const bar=document.createElement('div');
@@ -512,7 +513,7 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true){
   if(reopen){if(root!==reader.copy)foldQuestionMaterial(root);reopenSavedTable(root,route);}
 }
 window.HazzardTables={
-  mount:mountTables,
+  mount:mountTables,keyNumbers:keyNumberTable,
   question(root,q){
     const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
     const route={chapter:'bank',q:q.id},stem=root?.querySelector('.mcq-stem');

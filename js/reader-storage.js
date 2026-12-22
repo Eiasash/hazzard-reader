@@ -777,7 +777,7 @@ window.HazzardStorage = (() => {
     notify();
   })();
   // Startup waits at most 5 s for IndexedDB; recovery still finishes in the background.
-  const readyOrTimeout=Promise.race([ready,new Promise(resolve=>setTimeout(()=>{if(!readySettled)setError('snapshot',SLOW_START);resolve();},5000))]);
+  setTimeout(()=>{if(!readySettled)setError('snapshot',SLOW_START);},5000);
   function setItem(key,raw,opts){
     if(owns(key)&&!validRaw(key,raw))throw Error('This change could not be saved. The previous value is still on this phone.');
     const study=studyValues.get(key);
@@ -822,5 +822,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,readyOrTimeout,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,removeItem,snapshot,flush,validate:validateNotebookValue,owns};
+  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,removeItem,snapshot,flush,validate:validateNotebookValue,owns};
 })();

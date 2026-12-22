@@ -57,7 +57,7 @@
   #chapterHeader button, #chapterHeader .chapter-switch button {
     min-height:48px; font-size:var(--type-control);
   }
-  #chapterHeader #findToggle { min-width:48px; font-size:var(--type-title); }
+  #chapterHeader #findToggle { min-width:48px; }
   #chapterHeader .chapter-switch { flex-basis:164px; }
   body.statistics-open #readerViewport #statsViewport { padding-block-start:var(--active-header-height,52px); }
   #findBar { top:calc(var(--vv-top,0px) + var(--active-header-height,52px)); }

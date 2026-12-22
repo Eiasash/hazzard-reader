@@ -8,9 +8,7 @@
 .reading-copy .memory-aid-note{font:400 var(--type-label)/1.45 var(--ui)}
 .memory-aids button{min-height:44px}
 .study-cram-body{padding:0 12px 12px}
-.study-cram .cram-numbers{overflow-wrap:anywhere}
-.study-cram .cram-numbers table{display:block;max-width:100%;overflow-x:auto}
-.study-cram .memory-aids,.cram-chapter .memory-aids{margin:12px 0}
+.cram-chapter .memory-aids{margin:12px 0}
 #panel #cramBody a[data-standalone-link]{display:inline-flex;align-items:center;min-block-size:40px;padding-block:4px}
 .study-cram button{min-height:44px}
 /* Inline citations follow the surrounding baseline. */
