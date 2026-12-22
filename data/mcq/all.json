@@ -548512,7 +548512,7 @@
     "id": "mcq-fa5101711f10f297a625ec0b",
     "sourceIndex": 12166,
     "kind": "practice",
-    "q": "A 78-year-old widower with major depression plans to shoot himself with the hunting rifle in his bedroom cupboard if his back pain worsens. He lives alone; his son visits weekly. Which step best lowers his immediate risk?",
+    "q": "A 78-year-old man with major depression says that he would shoot himself if his back pain became unbearable. He does not want to act now. His hunting rifle is in his cupboard. His son, with whom he lives, has come along. Treatment is started. What else should be done today?",
     "o": [
       "Refer him for ongoing mental health care",
       "Admit him to a psychiatric ward today",
@@ -548524,7 +548524,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**When a specified plan involves a firearm kept at home and is not imminent, removing the means lowers immediate risk, and this may involve contacting someone in the patient's life.**\n\n**A. Refer him for ongoing mental health care.** Referral supports ongoing assessment and care but may not be immediately available, so it leaves the rifle in the cupboard. It would lead if he voiced thoughts of death without a plan or means at hand.\n**B. Admit him to a psychiatric ward today.** Hospitalization is considered when the plan is imminent and means are readily available, but his plan depends on worsening pain, not on acting soon. It would be right if he said he intended to act tonight.\n**C. Explore his plan and access to means.** Assessing thoughts, intent, plan and access to lethal means is the minimum for every depressed older patient, but here the plan and the means are already known. It would be right if he only voiced a wish to die without details.\n**D. Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. His son visits weekly and can be contacted to help with this.\n\nTrap: Admitting him to a psychiatric ward today is tempting because a firearm is at hand, but hospitalization is for a plan that is imminent, and his plan is tied to worsening pain.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018.",
+    "explanation": "**When a specified plan involves a firearm kept at home and is not imminent, removing the means lowers immediate risk, and this may involve contacting someone in the patient's life.**\n\n**A. Refer him for ongoing mental health care.** Referral supports ongoing assessment and care but may not be immediately available, so it leaves the rifle in the cupboard. It would lead if he voiced thoughts of death without a plan or means at hand.\n**B. Admit him to a psychiatric ward today.** Hospitalization is considered when the plan is imminent and means are readily available, but his plan depends on worsening pain, not on acting soon. It would be right if he said he intended to act tonight.\n**C. Explore his plan and access to means.** Assessing thoughts, intent, plan and access to lethal means is the minimum for every depressed older patient, but here the plan and the means are already known. It would be right if he only voiced a wish to die without details.\n**D. Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. His son lives with him and can take it away today.\n\nTrap: Admitting him to a psychiatric ward today is tempting because a firearm is at hand, but hospitalization is for a plan that is imminent, and his plan is tied to worsening pain.\n\nReference · Hazzard 8e, ch. 65, pp. 1008, 1018.",
     "ref": "Hazzard 8e, ch. 65, pp. 1008, 1018",
     "images": [],
     "topic": 7,
@@ -548558,7 +548558,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. His son visits weekly and can be contacted to help with this."
+          "body": ". Ask a relative to remove the firearm.** He has a specified plan and the means at hand, and removing the firearm can decrease immediate risk. His son lives with him and can take it away today."
         }
       ]
     ],
@@ -548594,9 +548594,10 @@
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 65",
       "locator": "Hazzard 8e, ch. 65, pp. 1008, 1018",
       "outcome": "VERIFIED",
-      "release": "v846",
-      "route": "unpark",
-      "changedAt": "2026-12-17T21:12:57+00:00"
+      "release": "v960",
+      "route": "giveaway",
+      "changedAt": "2026-12-22T18:26:36+00:00",
+      "blindTest": "two-step decision"
     },
     "content_changed": true
   },
@@ -633527,7 +633528,7 @@
     "id": "mcq-381c1119cf6b0ea23a5de85f",
     "sourceIndex": 41092,
     "kind": "practice",
-    "q": "An 80-year-old man receiving chemotherapy for metastatic colon cancer has a first pulmonary embolism. Which statement best describes the drug and the duration of his anticoagulation?",
+    "q": "An 80-year-old man receives chemotherapy to shrink a colon cancer that has bled once. An operation is planned in three months. Now he has a first pulmonary embolism, with a normal blood pressure. Which anticoagulant should he take, and for how long?",
     "o": [
       "Apixaban for a fixed 6 months",
       "Low-molecular-weight heparin for a fixed 6 months",
@@ -633539,7 +633540,7 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**In cancer with venous thromboembolism, prescribe low-molecular-weight heparin as monotherapy, or a direct oral anticoagulant in the absence of a gastrointestinal cancer, and continue until declared cancer-free. His colon cancer is gastrointestinal.**\n\n**A. Apixaban for a fixed 6 months.** Apixaban is a direct oral anticoagulant, which is offered in the absence of a gastrointestinal cancer, and colon cancer is gastrointestinal. A fixed 6 months also ends too early, because anticoagulation continues until the patient is declared cancer-free.\n**B. Low-molecular-weight heparin for a fixed 6 months.** The drug is right, but extended-duration anticoagulation continues until the patient is declared cancer-free, so a fixed 6 months stops too early. It would be right if he were declared cancer-free at 6 months.\n**C. Apixaban until declared cancer-free.** The duration is right, but a direct oral anticoagulant is prescribed in the absence of a gastrointestinal cancer, and his colon cancer is gastrointestinal. It would be right if his cancer were not gastrointestinal.\n**D. Low-molecular-weight heparin until declared cancer-free.** For a patient with cancer and venous thromboembolism, low-molecular-weight heparin is prescribed as monotherapy and extended-duration anticoagulation continues until the patient is declared cancer-free. Both parts apply to his metastatic colon cancer.\n\nTrap: Apixaban until declared cancer-free is tempting because it is an accepted drug in many cancers, but a gastrointestinal tumor is an exception, and his is in the colon.\n\nReference · Harrison 22e, Ch. 290, p. 2163.",
+    "explanation": "**In cancer with venous thromboembolism, prescribe low-molecular-weight heparin as monotherapy, or a direct oral anticoagulant in the absence of a gastrointestinal cancer, and continue until declared cancer-free. His colon cancer is gastrointestinal.**\n\n**A. Apixaban for a fixed 6 months.** Apixaban is a direct oral anticoagulant, which is offered in the absence of a gastrointestinal cancer, and colon cancer is gastrointestinal. A fixed 6 months also ends too early, because anticoagulation continues until the patient is declared cancer-free.\n**B. Low-molecular-weight heparin for a fixed 6 months.** The drug is right, but extended-duration anticoagulation continues until the patient is declared cancer-free, so a fixed 6 months stops too early. It would be right if he were declared cancer-free at 6 months.\n**C. Apixaban until declared cancer-free.** The duration is right, but a direct oral anticoagulant is prescribed in the absence of a gastrointestinal cancer, and his colon cancer is gastrointestinal. It would be right if his cancer were not gastrointestinal.\n**D. Low-molecular-weight heparin until declared cancer-free.** For a patient with cancer and venous thromboembolism, low-molecular-weight heparin is prescribed as monotherapy and extended-duration anticoagulation continues until the patient is declared cancer-free. Both parts apply to his colon cancer.\n\nTrap: Apixaban until declared cancer-free is tempting because it is an accepted drug in many cancers, but a gastrointestinal tumor is an exception, and his is in the colon.\n\nReference · Harrison 22e, Ch. 290, p. 2163.",
     "ref": "Harrison 22e, Ch. 290, p. 2163",
     "images": [],
     "topic": 58,
@@ -633551,9 +633552,9 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 290, p. 2163",
       "outcome": "VERIFIED",
-      "release": "gaps1912-3",
-      "route": "gaps1912",
-      "changedAt": "2026-12-19T21:41:15+00:00",
+      "release": "v960",
+      "route": "giveaway",
+      "changedAt": "2026-12-22T18:26:36+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -633582,7 +633583,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Low-molecular-weight heparin until declared cancer-free.** For a patient with cancer and venous thromboembolism, low-molecular-weight heparin is prescribed as monotherapy and extended-duration anticoagulation continues until the patient is declared cancer-free. Both parts apply to his metastatic colon cancer."
+          "body": ". Low-molecular-weight heparin until declared cancer-free.** For a patient with cancer and venous thromboembolism, low-molecular-weight heparin is prescribed as monotherapy and extended-duration anticoagulation continues until the patient is declared cancer-free. Both parts apply to his colon cancer."
         }
       ]
     ],
@@ -633613,7 +633614,8 @@
       {
         "text": "\nTrap: Apixaban until declared cancer-free is tempting because it is an accepted drug in many cancers, but a gastrointestinal tumor is an exception, and his is in the colon.\n\nReference · Harrison 22e, Ch. 290, p. 2163."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-1915d224b1400984a2625d7a",
@@ -639471,19 +639473,19 @@
     "id": "mcq-3930432ad2e2d08988109924",
     "sourceIndex": 41084,
     "kind": "practice",
-    "q": "A 78-year-old woman with chronic low back pain lives with her daughter and takes simple analgesics. Moderate cognitive impairment limits her carryover of home safety and pacing between clinic sessions, and she continues to restrict daily activities. Which next step in management is most appropriate?",
+    "q": "A 78-year-old woman with chronic low back pain and moderate cognitive impairment lives with her daughter. An occupational therapist has adapted the home. In the clinic she paces herself and lifts safely. At home she has forgotten it by the evening. What should be arranged next?",
     "o": [
-      "Mobility-device physical therapy review",
-      "Home occupational therapy evaluation",
-      "Family caregiver therapy training",
-      "Manual spinal manipulative therapy"
+      "More clinic sessions for her",
+      "Another home visit by the therapist",
+      "Training for her daughter",
+      "Housework done by her daughter"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Training paid or family caregivers to reinforce safety, body mechanics, and pacing is essential when cognitive impairment limits an older adult's ongoing use of back pain rehabilitation techniques.**\n\n**A. Mobility-device physical therapy review.** Physical therapists inventory existing equipment such as walkers and recommend new assistive mobility devices for older adults with mobility limitations. Here the need is for her daughter, once trained, to reinforce safety and pacing between visits.\n**B. Home occupational therapy evaluation.** Occupational therapists directly observe activities of daily living in the home and recommend assistive devices to improve task performance. It can help her function at home, but the techniques she forgets between sessions still need reinforcement by a caregiver.\n**C. Family caregiver therapy training.** Engaging and empowering family caregivers of older adults with cognitive impairment helps sustain rehabilitative techniques at home. Therapists can directly train caregivers to reinforce fall risk prevention, safety, body mechanics, and pacing learned during clinic sessions.\n**D. Manual spinal manipulative therapy.** Spinal manipulation has its strongest evidence in acute low back pain without radiculopathy, and chronic back pain trials frequently exclude older adults with common comorbidities. It does not address cognitive barriers to home rehabilitation.\n\nTrap: Home occupational therapy evaluation is tempting when chronic back pain restricts daily activities, but moderate cognitive impairment limiting carryover of safety and pacing requires empowering and training her family caregiver.\n\nReference · Hazzard 8e, Ch. 102, p. 1637.",
+    "explanation": "**Training paid or family caregivers to reinforce safety, body mechanics, and pacing is essential when cognitive impairment limits an older adult's ongoing use of back pain rehabilitation techniques.**\n\n**A. More clinic sessions for her.** She does well in the clinic. What she learns there is lost between the sessions, and that is where help is needed.\n**B. Another home visit by the therapist.** Occupational therapists watch daily activities in the home and recommend aids. That has been done, and the techniques she forgets still need reinforcement by a caregiver.\n**C. Training for her daughter.** Engaging and empowering family caregivers of older adults with cognitive impairment helps sustain rehabilitative techniques at home. Therapists can directly train caregivers to reinforce fall risk prevention, safety, body mechanics, and pacing learned during clinic sessions.\n**D. Housework done by her daughter.** Rehabilitation aims to keep her independent. Work done for her takes away the activity that her training is meant to keep.\n\nTrap: Another home visit by the therapist is tempting when back pain restricts her, but with moderate cognitive impairment a trained family caregiver has to carry over safety and pacing.\n\nReference · Hazzard 8e, Ch. 102, p. 1637.",
     "explanationParts": [
       {
         "text": "**Training paid or family caregivers to reinforce safety, body mechanics, and pacing is essential when cognitive impairment limits an older adult's ongoing use of back pain rehabilitation techniques.**\n"
@@ -639509,7 +639511,7 @@
         ]
       },
       {
-        "text": "\nTrap: Home occupational therapy evaluation is tempting when chronic back pain restricts daily activities, but moderate cognitive impairment limiting carryover of safety and pacing requires empowering and training her family caregiver.\n\nReference · Hazzard 8e, Ch. 102, p. 1637."
+        "text": "\nTrap: Another home visit by the therapist is tempting when back pain restricts her, but with moderate cognitive impairment a trained family caregiver has to carry over safety and pacing.\n\nReference · Hazzard 8e, Ch. 102, p. 1637."
       }
     ],
     "optionRationales": [
@@ -639517,28 +639519,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Mobility-device physical therapy review.** Physical therapists inventory existing equipment such as walkers and recommend new assistive mobility devices for older adults with mobility limitations. Here the need is for her daughter, once trained, to reinforce safety and pacing between visits."
+          "body": ". More clinic sessions for her.** She does well in the clinic. What she learns there is lost between the sessions, and that is where help is needed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Home occupational therapy evaluation.** Occupational therapists directly observe activities of daily living in the home and recommend assistive devices to improve task performance. It can help her function at home, but the techniques she forgets between sessions still need reinforcement by a caregiver."
+          "body": ". Another home visit by the therapist.** Occupational therapists watch daily activities in the home and recommend aids. That has been done, and the techniques she forgets still need reinforcement by a caregiver."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Family caregiver therapy training.** Engaging and empowering family caregivers of older adults with cognitive impairment helps sustain rehabilitative techniques at home. Therapists can directly train caregivers to reinforce fall risk prevention, safety, body mechanics, and pacing learned during clinic sessions."
+          "body": ". Training for her daughter.** Engaging and empowering family caregivers of older adults with cognitive impairment helps sustain rehabilitative techniques at home. Therapists can directly train caregivers to reinforce fall risk prevention, safety, body mechanics, and pacing learned during clinic sessions."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Manual spinal manipulative therapy.** Spinal manipulation has its strongest evidence in acute low back pain without radiculopathy, and chronic back pain trials frequently exclude older adults with common comorbidities. It does not address cognitive barriers to home rehabilitation."
+          "body": ". Housework done by her daughter.** Rehabilitation aims to keep her independent. Work done for her takes away the activity that her training is meant to keep."
         }
       ]
     ],
@@ -639553,8 +639555,12 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 102, p. 1637",
       "outcome": "VERIFIED",
-      "blindTest": "two-step decision"
-    }
+      "blindTest": "two-step decision",
+      "release": "v960",
+      "route": "giveaway",
+      "changedAt": "2026-12-22T18:26:36+00:00"
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-41e7d88c76fb95a3e46507f9",
@@ -658433,19 +658439,19 @@
     "id": "mcq-85565a3120bfd9f5c12c8d84",
     "sourceIndex": 41171,
     "kind": "practice",
-    "q": "An 81-year-old woman in long-term care has a persistent sacral skin abnormality despite strict pressure relief and routine nursing care. At day 10, the skin remains intact, cool, and indurated with nonblanchable erythema. Which management step is most appropriate now?",
+    "q": "An 81-year-old woman in long-term care has had a patch over her sacrum for 10 days. Pressure is relieved strictly. The skin is intact, cool and firm. The patch is as pink as on the first day and does not blanch. What should be done now?",
     "o": [
-      "Treat as a deep tissue pressure injury",
+      "Treat it as a deep tissue injury",
       "Apply an antimicrobial dressing",
-      "Massage the area at each turn",
-      "Continue the present offloading"
+      "Go back to routine turning",
+      "Go on with strict offloading"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Stage 1 nonblanchable erythema over cool, indurated intact skin is reversible yet may require 1 to 3 weeks to return to normal, so day 10 falls within the expected recovery window.**\n\n**A. Treat as a deep tissue pressure injury.** Deep tissue injury looks maroon or purple and often worsens quickly. Her skin shows red, nonblanchable erythema that has not deepened.\n**B. Apply an antimicrobial dressing.** Antimicrobial dressings suit open wounds with signs of infection. Her skin is intact.\n**C. Massage the area at each turn.** Massage over a bony prominence can damage fragile tissue. Gentle cleansing and moisturizing are enough.\n**D. Continue the present offloading.** Intact skin with cool, indurated nonblanchable erythema is reversible stage 1 injury that can take 1 to 3 weeks to recover. Day 10 is within that time, so continue and inspect the skin daily.\n\nTrap: Treat as a deep tissue pressure injury is tempting because the redness persists at day 10, but its color has not darkened and the skin is intact.\n\nReference · Hazzard 8e, Ch. 46, p. 686.",
+    "explanation": "**Stage 1 nonblanchable erythema over cool, indurated intact skin is reversible yet may require 1 to 3 weeks to return to normal, so day 10 falls within the expected recovery window.**\n\n**A. Treat it as a deep tissue injury.** Deep tissue injury looks maroon or purple and often worsens quickly. Her patch is still as pink as on the first day.\n**B. Apply an antimicrobial dressing.** Antimicrobial dressings suit open wounds with signs of infection. Her skin is intact.\n**C. Go back to routine turning.** Intact skin can tempt the staff to relax. A stage 1 injury needs 1 to 3 weeks to return to normal, so pressure stays relieved until the redness has gone.\n**D. Go on with strict offloading.** Intact skin with cool, indurated nonblanchable erythema is reversible stage 1 injury that can take 1 to 3 weeks to recover. Day 10 is within that time, so continue and inspect the skin daily.\n\nTrap: Treat it as a deep tissue injury is tempting because the redness persists at day 10, but its color has not darkened and the skin is intact.\n\nReference · Hazzard 8e, Ch. 46, p. 686.",
     "explanationParts": [
       {
         "text": "**Stage 1 nonblanchable erythema over cool, indurated intact skin is reversible yet may require 1 to 3 weeks to return to normal, so day 10 falls within the expected recovery window.**\n"
@@ -658471,7 +658477,7 @@
         ]
       },
       {
-        "text": "\nTrap: Treat as a deep tissue pressure injury is tempting because the redness persists at day 10, but its color has not darkened and the skin is intact.\n\nReference · Hazzard 8e, Ch. 46, p. 686."
+        "text": "\nTrap: Treat it as a deep tissue injury is tempting because the redness persists at day 10, but its color has not darkened and the skin is intact.\n\nReference · Hazzard 8e, Ch. 46, p. 686."
       }
     ],
     "optionRationales": [
@@ -658479,7 +658485,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treat as a deep tissue pressure injury.** Deep tissue injury looks maroon or purple and often worsens quickly. Her skin shows red, nonblanchable erythema that has not deepened."
+          "body": ". Treat it as a deep tissue injury.** Deep tissue injury looks maroon or purple and often worsens quickly. Her patch is still as pink as on the first day."
         }
       ],
       [
@@ -658493,14 +658499,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Massage the area at each turn.** Massage over a bony prominence can damage fragile tissue. Gentle cleansing and moisturizing are enough."
+          "body": ". Go back to routine turning.** Intact skin can tempt the staff to relax. A stage 1 injury needs 1 to 3 weeks to return to normal, so pressure stays relieved until the redness has gone."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue the present offloading.** Intact skin with cool, indurated nonblanchable erythema is reversible stage 1 injury that can take 1 to 3 weeks to recover. Day 10 is within that time, so continue and inspect the skin daily."
+          "body": ". Go on with strict offloading.** Intact skin with cool, indurated nonblanchable erythema is reversible stage 1 injury that can take 1 to 3 weeks to recover. Day 10 is within that time, so continue and inspect the skin daily."
         }
       ]
     ],
@@ -658516,9 +658522,9 @@
       "locator": "Hazzard 8e, Ch. 46, p. 686",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision",
-      "release": "v937",
-      "route": "meaning",
-      "changedAt": "2026-12-20T14:24:08+00:00"
+      "release": "v960",
+      "route": "giveaway",
+      "changedAt": "2026-12-22T18:26:36+00:00"
     },
     "content_changed": true
   },
@@ -721028,20 +721034,20 @@
     "id": "mcq-c3cc0a5c661e3335e277701e",
     "sourceIndex": 44504,
     "kind": "practice",
-    "q": "A 76-year-old woman with seropositive rheumatoid arthritis started weekly methotrexate 8 months ago. Her joint swelling and tenderness have since resolved. Blood counts and liver tests are normal. Several new firm, painless nodules have appeared over her elbows and heels. Which is the most appropriate management?",
+    "q": "A 76-year-old woman with seropositive rheumatoid arthritis started weekly methotrexate 8 months ago. Her joints are no longer swollen or tender. Several firm, painless lumps have appeared over her elbows and heels. What are the new lumps most likely?",
     "o": [
-      "Replace methotrexate with leflunomide",
-      "Raise the weekly dose of methotrexate",
-      "Continue methotrexate and add adalimumab",
-      "Continue methotrexate at its present dose"
+      "A sign of active arthritis",
+      "A sign of too low a dose",
+      "Deposits of urate",
+      "An effect of her drug"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Rheumatoid nodules do not track disease activity and may multiply on methotrexate while synovitis improves. With her joints now quiet, methotrexate should continue unchanged.**\n\n**A. Replace methotrexate with leflunomide.** More nodules during an improving course do not show that methotrexate has failed. A switch to leflunomide, which is equal in efficacy, would suit a harmful effect such as methotrexate hypersensitivity pneumonitis.\n**B. Raise the weekly dose of methotrexate.** A higher dose would fit joints that remained swollen short of the treatment target. The number of nodules is not a measure of disease activity and is no reason to intensify treatment.\n**C. Continue methotrexate and add adalimumab.** A biologic agent would address synovitis that persisted despite methotrexate, and her positive serology would favor using it early. With her joints settled, it would add a risk of serious infection without a target.\n**D. Continue methotrexate at its present dose.** Her swelling and tenderness have resolved and her blood counts and liver tests are normal, so the drug is working without evident harm to these. The new lumps over pressure areas do not by themselves indicate active disease.\n\nTrap: Replace methotrexate with leflunomide appeals because the nodules arose during treatment, but her synovitis has resolved, and nodules can increase on methotrexate during such improvement.\n\nReference · Hazzard 8e, Ch. 101, pp. 1613, 1614.",
-    "ref": "Hazzard 8e, Ch. 101, pp. 1613, 1614",
+    "explanation": "**Rheumatoid nodules do not track disease activity and may multiply on methotrexate while synovitis improves.**\n\n**A. A sign of active arthritis.** Nodules do not follow the activity of the disease. Active arthritis would show in swollen, tender joints, and hers have settled.\n**B. A sign of too low a dose.** A higher dose would fit joints that remained swollen short of the treatment target. The number of nodules is not a measure of disease activity and is no reason to intensify treatment.\n**C. Deposits of urate.** Urate can also form lumps around the joints and over the elbow. It would fit a patient with attacks of gout.\n**D. An effect of her drug.** Rheumatoid nodules may increase in number on methotrexate while the joints improve. They are no measure of how active the disease is.\n\nTrap: A sign of active arthritis is tempting because the nodules are new, but her synovitis has resolved, and nodules can increase on methotrexate during such improvement.\n\nReference · Hazzard 8e, Ch. 101, p. 1613 and Harrison 22e, Ch. 61, p. 404.",
+    "ref": "Hazzard 8e, Ch. 101, p. 1613 and Harrison 22e, Ch. 61, p. 404",
     "images": [],
     "topic": 54,
     "law": false,
@@ -721050,43 +721056,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 101, pp. 1613, 1614",
+      "locator": "Hazzard 8e, Ch. 101, p. 1613 and Harrison 22e, Ch. 61, p. 404",
       "outcome": "VERIFIED",
-      "release": "v925"
+      "release": "v960",
+      "route": "giveaway",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-22T18:26:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace methotrexate with leflunomide.** More nodules during an improving course do not show that methotrexate has failed. A switch to leflunomide, which is equal in efficacy, would suit a harmful effect such as methotrexate hypersensitivity pneumonitis."
+          "body": ". A sign of active arthritis.** Nodules do not follow the activity of the disease. Active arthritis would show in swollen, tender joints, and hers have settled."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Raise the weekly dose of methotrexate.** A higher dose would fit joints that remained swollen short of the treatment target. The number of nodules is not a measure of disease activity and is no reason to intensify treatment."
+          "body": ". A sign of too low a dose.** A higher dose would fit joints that remained swollen short of the treatment target. The number of nodules is not a measure of disease activity and is no reason to intensify treatment."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue methotrexate and add adalimumab.** A biologic agent would address synovitis that persisted despite methotrexate, and her positive serology would favor using it early. With her joints settled, it would add a risk of serious infection without a target."
+          "body": ". Deposits of urate.** Urate can also form lumps around the joints and over the elbow. It would fit a patient with attacks of gout."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Continue methotrexate at its present dose.** Her swelling and tenderness have resolved and her blood counts and liver tests are normal, so the drug is working without evident harm to these. The new lumps over pressure areas do not by themselves indicate active disease."
+          "body": ". An effect of her drug.** Rheumatoid nodules may increase in number on methotrexate while the joints improve. They are no measure of how active the disease is."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Rheumatoid nodules do not track disease activity and may multiply on methotrexate while synovitis improves. With her joints now quiet, methotrexate should continue unchanged.**\n"
+        "text": "**Rheumatoid nodules do not track disease activity and may multiply on methotrexate while synovitis improves.**\n"
       },
       {
         "options": [
@@ -721109,9 +721118,10 @@
         ]
       },
       {
-        "text": "\nTrap: Replace methotrexate with leflunomide appeals because the nodules arose during treatment, but her synovitis has resolved, and nodules can increase on methotrexate during such improvement.\n\nReference · Hazzard 8e, Ch. 101, pp. 1613, 1614."
+        "text": "\nTrap: A sign of active arthritis is tempting because the nodules are new, but her synovitis has resolved, and nodules can increase on methotrexate during such improvement.\n\nReference · Hazzard 8e, Ch. 101, p. 1613 and Harrison 22e, Ch. 61, p. 404."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-ff61238d50c1f707259deccc",
@@ -738812,20 +738822,20 @@
     "id": "mcq-c054667665d6bd832bbc77e4",
     "sourceIndex": 45044,
     "kind": "practice",
-    "q": "A 79-year-old man with an inferior ST-elevation infarction awaits transfer. Minutes after a sublingual nitroglycerin tablet, his blood pressure falls from 112/70 to 76/48 mm Hg and his heart rate is 42/min. His chest pain persists; his lungs are clear. What should be given now?",
+    "q": "A 79-year-old man with an inferior ST-elevation infarction awaits transfer. Minutes after a nitroglycerin tablet his blood pressure falls from 112/70 to 76/48 mm Hg and his pulse from 74 to 42 per minute. Raised legs and half a liter of saline have not helped. What should he receive now?",
     "o": [
-      "Intravenous saline",
-      "Intravenous atropine",
-      "Intravenous metoprolol",
-      "Intravenous morphine"
+      "More saline",
+      "Atropine",
+      "Norepinephrine",
+      "Temporary pacing"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Harrison",
-    "explanation": "**Sudden marked hypotension just after nitroglycerin, with a slow heart rate in an inferior infarction, calls for rapid intravenous atropine.**\n\n**A. Intravenous saline.** Saline is the choice for low pressure with raised neck veins and clear lungs, which suggests right ventricular infarction. His pressure fell together with a heart rate of 42/min, so the slow rate needs correcting first.\n**B. Intravenous atropine.** His pressure dropped sharply after nitroglycerin and his heart rate is 42/min, and atropine usually reverses such a nitrate reaction promptly. Inferior infarction can also add parasympathetic overactivity, with slowing and hypotension.\n**C. Intravenous metoprolol.** A beta-blocker requires a heart rate above 60 per minute and systolic pressure above 100 mm Hg, and he meets neither. It can ease ongoing pain when rate and pressure are preserved and there is no acute heart failure.\n**D. Intravenous morphine.** Morphine can pool blood in the veins and slow the heart further, particularly in inferior infarction. It suits persisting pain when blood pressure and heart rate are adequate.\n\nTrap: Intravenous saline is tempting because nitroglycerin reduces preload and the infarct is inferior, but a heart rate of 42/min points first to atropine.\n\nReference · Harrison 22e, Ch. 286, pp. 2115, 2118",
-    "ref": "Harrison 22e, Ch. 286, pp. 2115, 2118",
+    "explanation": "**Sudden marked hypotension just after nitroglycerin, with a slow heart rate in an inferior infarction, calls for rapid intravenous atropine.**\n\n**A. More saline.** Saline is the choice for low pressure with raised neck veins and clear lungs, which suggests right ventricular infarction. His pressure fell together with a heart rate of 42/min, so the slow rate needs correcting first.\n**B. Atropine.** His pressure dropped sharply after nitroglycerin and his heart rate is 42/min, and atropine usually reverses such a nitrate reaction promptly. Inferior infarction can also add parasympathetic overactivity, with slowing and hypotension.\n**C. Norepinephrine.** Norepinephrine is the first-choice vasopressor in septic shock. It would fit fever and a fast pulse.\n**D. Temporary pacing.** Pacing is for a slow pulse that persists despite atropine. He has not had atropine yet.\n\nTrap: More saline is tempting because nitroglycerin reduces preload and the infarct is inferior, but a heart rate of 42/min points first to atropine.\n\nReference · Harrison 22e, Ch. 286, pp. 2115, 2118, 2125 and Ch. 314, p. 2315.",
+    "ref": "Harrison 22e, Ch. 286, pp. 2115, 2118, 2125 and Ch. 314, p. 2315",
     "images": [],
     "topic": 17,
     "law": false,
@@ -738834,37 +738844,40 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 286, pp. 2115, 2118",
+      "locator": "Harrison 22e, Ch. 286, pp. 2115, 2118, 2125 and Ch. 314, p. 2315",
       "outcome": "VERIFIED",
-      "release": "v930"
+      "release": "v960",
+      "route": "giveaway",
+      "blindTest": "two-step decision",
+      "changedAt": "2026-12-22T18:26:36+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Intravenous saline.** Saline is the choice for low pressure with raised neck veins and clear lungs, which suggests right ventricular infarction. His pressure fell together with a heart rate of 42/min, so the slow rate needs correcting first."
+          "body": ". More saline.** Saline is the choice for low pressure with raised neck veins and clear lungs, which suggests right ventricular infarction. His pressure fell together with a heart rate of 42/min, so the slow rate needs correcting first."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Intravenous atropine.** His pressure dropped sharply after nitroglycerin and his heart rate is 42/min, and atropine usually reverses such a nitrate reaction promptly. Inferior infarction can also add parasympathetic overactivity, with slowing and hypotension."
+          "body": ". Atropine.** His pressure dropped sharply after nitroglycerin and his heart rate is 42/min, and atropine usually reverses such a nitrate reaction promptly. Inferior infarction can also add parasympathetic overactivity, with slowing and hypotension."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Intravenous metoprolol.** A beta-blocker requires a heart rate above 60 per minute and systolic pressure above 100 mm Hg, and he meets neither. It can ease ongoing pain when rate and pressure are preserved and there is no acute heart failure."
+          "body": ". Norepinephrine.** Norepinephrine is the first-choice vasopressor in septic shock. It would fit fever and a fast pulse."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intravenous morphine.** Morphine can pool blood in the veins and slow the heart further, particularly in inferior infarction. It suits persisting pain when blood pressure and heart rate are adequate."
+          "body": ". Temporary pacing.** Pacing is for a slow pulse that persists despite atropine. He has not had atropine yet."
         }
       ]
     ],
@@ -738893,9 +738906,10 @@
         ]
       },
       {
-        "text": "\nTrap: Intravenous saline is tempting because nitroglycerin reduces preload and the infarct is inferior, but a heart rate of 42/min points first to atropine.\n\nReference · Harrison 22e, Ch. 286, pp. 2115, 2118"
+        "text": "\nTrap: More saline is tempting because nitroglycerin reduces preload and the infarct is inferior, but a heart rate of 42/min points first to atropine.\n\nReference · Harrison 22e, Ch. 286, pp. 2115, 2118, 2125 and Ch. 314, p. 2315."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-6bef1c1926a8ef0da122f755",
