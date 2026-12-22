@@ -1,10 +1,8 @@
-#appTabs [data-tab="tools"], #headerNotebook { position:relative; }
 .exam-evidence{display:inline-flex;flex-wrap:wrap;gap:3px;max-width:100%;vertical-align:middle;margin:2px 4px;font:600 var(--type-small)/1.25 var(--ui)}
 .exam-evidence a{display:inline-flex;align-items:center;min-height:44px;padding:4px 7px;border:1px solid var(--exam);border-radius:8px;background:var(--exam-soft);color:var(--exam);text-decoration:none;box-sizing:border-box}
 #appTabs [data-tab="tools"].has-new-release::after { content:""; position:absolute; inset-block-start:4px; inset-inline-start:calc(50% + 7px); width:8px; height:8px; border-radius:50%; background:var(--action-fill,var(--accent)); box-shadow:0 0 0 2px var(--surface); }
 #panel[open][data-current-pane="tools"] [data-pane="tools"] { display:grid; grid-template-columns:minmax(0,1fr) auto; align-content:start; column-gap:8px; }
 #panel[data-current-pane="tools"] .settings-controls { grid-column:1 / -1; }
-#panel[open][data-current-pane="whatsNew"] { height:auto; max-block-size:calc(var(--vv-height) * .65); }
 [data-pane="whatsNew"] { overflow-wrap:anywhere; }
 .release-entry { border-block-end:1px solid var(--rule); padding-block:8px 12px; }
 .release-entry h2,.release-entry h3 { margin-block:4px 8px; font-size:var(--type-subhead); }
@@ -19,7 +17,6 @@
 #readerUpdateProgress[role="status"]{cursor:default;pointer-events:none}
 /* The waiting-update action has its own target, separate from Text settings. */
 :is(#readerUpdateButton,#readerUpdateProgress){position:fixed;left:calc(var(--vv-left,0px) + var(--vv-width,100vw) / 2);transform:translateX(-50%);bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + 6px);z-index:90;width:min(600px,calc(var(--vv-width,100vw) - 24px));min-height:48px;padding:10px 16px;border:2px solid #287aca;border-radius:24px;background:var(--surface);color:var(--ink);font:600 var(--type-label)/1.4 var(--ui);box-shadow:0 2px 12px #0003;cursor:pointer}
-:is(#readerUpdateButton,#readerUpdateProgress)[hidden]{display:none}
 :root[data-theme="dark"] :is(#readerUpdateButton,#readerUpdateProgress){border-color:#78baff}
 /* Reserve the update action's row, including when a sheet is open. */
 /* Inside a question set the update waits: no offer over the question, no reserved gap. */
@@ -40,15 +37,10 @@ body:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])):not(:has(
 
 #panelExpand:focus:not(:focus-visible){outline:none}
 
-/* Answer-key excerpts use the existing Notebook rows and actions. */
-
-#panel[open][data-current-pane="tools"] { max-block-size:calc(var(--vv-height) * .45); }
-
 #panel[data-current-pane="notebook"] .dialog-head { grid-template-columns: minmax(0,1fr) auto 44px 44px; }
 #panel[data-current-pane="notebook"] #panelExpand { grid-column:3; }
 #panel[data-current-pane="notebook"] #closePanel { grid-column:4; }
 #panel[data-current-pane="tools"] #panelExpand { visibility:hidden; }
-#panel[open][data-current-pane="tools"] { height:auto; }
 #panel [data-pane="backup"] .notebook-backup { margin:0; border:0; padding:0; }
 #dismissRecovery { float:right; min-height:44px; }
 
@@ -181,7 +173,6 @@ body.flashcards-open #chapterHeader .flash-header{display:flex!important;align-i
 .study-page{display:flex;flex-direction:column}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
-#copy.study-page>h1{margin-block:0 .35em}
 #copy.study-page .study-flashcards{margin-block:4px 8px}
 #copy.study-page>.study-group{margin-block:0;border:0;border-block-end:1px solid var(--rule);border-radius:0}
 #copy.study-page>.study-group>summary{padding-block:6px}
@@ -220,7 +211,6 @@ body.finding{--find-clearance:var(--find-bar-height,106px);--reading-top-clearan
 #panel[data-primary=true] .settings-group>summary{box-sizing:border-box;width:100%}
 
 body.nav-page-open,body.flashcards-open{overflow:hidden}
-.settings-label{font:600 var(--type-label)/1.3 var(--ui)}
 
 /* Reserve the persistent tabs at the end of every scrolling surface. */
 body #flashcardView:not([hidden]){inset-block-end:var(--vv-bottom-gap,0px);padding-block-end:calc(20px + var(--tabs-height) + var(--update-gap,0px))}
@@ -258,19 +248,15 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 
 .reading-copy :is(p,li,h1,h2,h3,h4,h5,h6)[dir=rtl][lang=he]{direction:rtl;text-align:right}
 
-#copy.study-v2>h1{line-height:1.12;margin:0 0 .3em}
 #copy.study-v2>h1+p{margin:.2em 0 .65em}
-#copy.study-v2>h2{line-height:1.2;border-top:1px solid var(--rule);}
 #copy.study-v2>h3{margin:.8em 0 .2em}
 #copy.study-v2>p{margin:.25em 0 .6em}
 .study-v2 .study-memory{border-inline-start:2px solid var(--accent);padding-inline-start:.65em}
 .study-numbers{margin:1em 0 .2em;padding:.1em .9em;background:var(--surface);border-inline-start:3px solid var(--accent)}
 .study-numbers[open]{padding-block-end:.6em}
-.study-numbers h2,.study-test h2{font-size:var(--type-heading);line-height:1.25;margin:0}
 .study-numbers ul{margin:.35em 0 0}
 .study-test{margin-top:1em;border-block:1px solid var(--rule);padding-block:.35em}
 .study-test>summary{cursor:pointer;color:var(--accent);min-height:44px;align-content:center}
-.study-test>summary h2{display:inline}
 #copy .study-question-row:not([hidden]){display:flex;gap:.45em;align-items:baseline;justify-content:space-between;margin:0;border-bottom:1px solid var(--rule);font:400 var(--type-label)/1.4 var(--ui)}
 .study-question-row a{padding:.6em 0}
 .study-question-row a:first-child{min-width:0;flex:1}
@@ -420,7 +406,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .hide-printed-marks .printed-mark-legend {display:none}
 body>.reader-selection-hint:not([hidden]) {position:fixed;z-index:8;inset-inline:0;bottom:calc(var(--vv-bottom-gap,0px) + env(safe-area-inset-bottom,0px) + var(--tabs-height,52px) + var(--update-gap,0px));justify-content:center;background:var(--surface);color:var(--ink);border-block:1px solid var(--rule);border-bottom:1px solid var(--rule);box-shadow:0 2px 8px rgba(0,0,0,.08)}
 body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden]{display:none}
-.chapter-nav .reading-toggle {grid-column:1/-1;justify-self:start}
 
 #highlightEditor>select:not([hidden]){display:block;max-inline-size:100%;width:min(100%,32em);margin-inline:auto;font:inherit}
 

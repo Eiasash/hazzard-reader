@@ -232,9 +232,9 @@ function tableBookmarkButton(record,he=false){
     const adding=next.length===list.length;
     if(adding){
       try{next.unshift({...record,at:Math.max(Date.now(),(removals.read().bookmarks[key]??0)+1)});}
-      catch{flash('The table bookmark could not be changed.',4000);return;}
+      catch{flash('The table bookmark could not be changed.');return;}
     }
-    if(!writeJSON(BOOKMARK_KEY,next)){flash('The table bookmark could not be changed.',4000);return;}
+    if(!writeJSON(BOOKMARK_KEY,next)){flash('The table bookmark could not be changed.');return;}
     paintTableBookmarks();refreshSavedPlaces();
   };
   return button;
@@ -255,7 +255,7 @@ function reopenSavedTable(root,route){
   if(item){
     if(item.matches('img'))openZoom(item);
     else showTable(item);
-  }else flash('This saved table is no longer available here.',4000);
+  }else flash('This saved table is no longer available here.');
 }
 // Clinical lists such as successive drug names have no spaces at the slashes.
  // A word-break opportunity keeps each name and the saved text intact in both

@@ -152,12 +152,6 @@ body #panel[open][data-primary=true][data-current-pane=tools] [data-pane=tools]
   > :is(.settings-appearance,.settings-exam-date,.settings-group):not(.settings-active-section) {
   margin:0;padding:8px var(--row-pad-inline);
 }
-.settings-row {
-  display:flex;
-  align-items:center;
-  min-block-size:44px;
-  color:var(--accent);
-}
 body #panel .settings-row:is(a,button),
 body #reader .reading-finished .reading-end-link {
   display:flex;align-items:center;min-block-size:44px;margin:0;padding:0;

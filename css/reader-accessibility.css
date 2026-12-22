@@ -55,9 +55,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
   min-block-size: 44px;
 }
 #bottomSlot #appTabs button { min-height: 48px; }
-#readerViewport .mcq-stem {
-  font:400 var(--body)/1.6 var(--reading);
-}
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {
@@ -98,7 +95,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 /* Printed passages stay quiet until the reader requests their exam links. */
 #studyPane :is(.exam-links,.section-practice,.exam-missed):not([data-exam-destination]) { display:none !important; }
 
-#reader.page { padding-inline: max(var(--gutter), 50px); }
 .mcq-explanation { padding-inline: max(var(--gutter), 50px); }
 .point-badge>span {
   box-sizing:border-box; min-inline-size:21px; padding:2px 3px; border:1px solid var(--control);
@@ -135,7 +131,6 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy p.read-opening-page-source{height:0;margin:0;padding:0;border:0;line-height:0}
 #copy .read-opening-page-label{white-space:nowrap;margin-inline-start:.3em;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
 #copy .note.book-media-caption {border:0;background:transparent;padding:0;color:var(--muted)}
-#chapterRows .chapter-name::after { content:none; }
 .law-card .exam-count { display:inline-flex; flex-wrap:wrap; align-items:center; }
 .exam-count-list:not([hidden]) { display:flex; flex-direction:column; width:100%; }
 .exam-count-list[hidden] { display:none!important; }
@@ -145,7 +140,6 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy h2, #copy.study-v2>h2, #chapterCompanion h2, .mcq-page h2 { font-size:var(--type-heading); }
 #copy h3, #copy.study-v2>h3, #copy h4, .law-lesson>h2 { font-size:var(--type-subhead); }
 #chapterRows .library-row>.chapter-name, .mcq-stem, #flashcardFront { font-size:var(--type-body); }
-#bottomSlot #appTabs button, #bottomSlot #appTabs button span { font-size:var(--type-label); }
 
 /* Only explicit Home can paint before the full controller has attached.
    These are ordinary working links; numeric counts populate from the notebook. */

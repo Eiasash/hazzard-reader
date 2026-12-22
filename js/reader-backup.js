@@ -217,7 +217,7 @@ showPendingSend();
 function recordSentBackup(receipt,message){
   try{
     localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
-  }catch{notebookStatus('The sent date could not be saved. Free some space and confirm again.');return false}
+  }catch(error){notebookStatus(HazzardHealth.plain(error,'The sent date could not be saved. Confirm again.'));return false}
   let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
   refreshBackupStatus();refreshSentStatus();notebookStatus(message+dateNote);return true;
 }
@@ -425,7 +425,7 @@ async function restoreFile(event){
     try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
     catch{
       let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
-      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. Free some storage and try again.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
+      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
     }
     HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
     if(changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));

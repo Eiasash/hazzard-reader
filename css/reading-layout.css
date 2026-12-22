@@ -21,10 +21,6 @@ body :is(#mcqViewport,#panel) details.reader-long>summary {
 details.reader-long>summary bdi {
   min-inline-size:0;overflow:hidden;text-overflow:ellipsis;font-weight:400;color:var(--ink);
 }
-.study-flashcards {
-  margin-block: .4em .7em;
-  min-block-size: 44px;
-}
 
 #copy[data-summary-mode=quick] [data-reading-full-only],
 #copy[data-summary-mode=full] [data-reading-quick-only],
@@ -49,7 +45,6 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 #copy .reading-byline>p {display:inline;font:inherit;margin:0}
 #reader #copy :is(.memory-aids-body,.study-cram-body) {padding-inline:0}
 #reader #copy :is(.memory-aid,.memory-hook,.study-cram) {margin-inline:0}
-body #reader .chapter-nav.reading-finished {margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 
 html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.sheet-row,.primary,[role=button]) {
   display:inline!important;min-width:0!important;min-height:0!important;min-inline-size:0!important;min-block-size:0!important;padding:0;margin:0
@@ -62,7 +57,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
 }
 @media(max-width:899px) {
-  body #reader.page {padding-inline:16px}
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
 #reader #copy :is(h3,h4):not(summary *) {margin-block-start:1.5em}

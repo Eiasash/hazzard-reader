@@ -467,7 +467,7 @@ window.HazzardFlashcards = (() => {
       saveSession();
       render(true);
     } catch (error) {
-      showError(HazzardHealth.isQuota(error) ? 'The grade could not be saved. Free some storage and try again.' : HazzardHealth.plain(error, 'The grade could not be saved. Try again.'));
+      showError(HazzardHealth.plain(error, 'The grade could not be saved. Try again.'));
     } finally {
       saving = false;
       buttons.forEach(button => {button.disabled = !session?.revealed;});

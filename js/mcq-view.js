@@ -569,7 +569,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           paperPending=false;
         }
         storageError='';
-      }catch(error){HazzardHealth.error('answer save',error);storageError=HazzardHealth.isQuota(error)?'Your answer was not saved: phone storage is full. Free space, keep this page open and choose Save again.':'Your answer was not saved. Keep this page open and choose Save again.';if(mockMode)paperPending=true;}
+      }catch(error){HazzardHealth.error('answer save',error);storageError=HazzardHealth.isQuota(error)?HazzardHealth.NOTEBOOK_FULL+' Keep this page open and choose Save again.':'Your answer was not saved. Keep this page open and choose Save again.';if(mockMode)paperPending=true;}
     }
     function tabView(){
       if(browsing){directoryRemember?.();return {browsing:true,directory:history.state?.hazzardDirectory||null};}

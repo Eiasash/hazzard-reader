@@ -212,7 +212,7 @@ if(/^(?:\d+s|laws)$/.test(reader.cid)){
     }))resyncHighlights(false);
   }
 }
-if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))try{await HazzardEvidence.decorate(reader.copy,reader.cid);}catch(error){flash(error.message,6000);}
+if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))try{await HazzardEvidence.decorate(reader.copy,reader.cid);}catch(error){flash(error.message);}
 if(/^\d+s?$/.test(reader.cid)&&reader.unitMap.size>250)await macroYield();
 // Evidence has finished resolving the original printed-page boundaries.
 for(const marker of reader.copy.querySelectorAll('a.pg,.exam-page-badge')){

@@ -48,7 +48,6 @@ body #markBar:not([hidden]){position:fixed!important;inset:auto 0 calc(var(--vv-
 #markBar #highlightEditor{width:100%;max-width:44rem;margin:auto}
 #markBar .mark-more[hidden]{display:none!important}
 body.mark-bar-open #readerScroll{scroll-padding-block-end:calc(var(--tabs-height,48px) + 75px)}
-#copy.drug-index .drug-entry>summary {min-height:50px;align-content:center;padding-block:8px}
 #copy.drug-index .drug-entry .drug-class {color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
 @media(min-width:900px) {
   #desk.page,#library.page{padding-block-start:calc(var(--active-header-height,52px) + 28px)}
@@ -61,7 +60,6 @@ body #chapterHeader button.nav-trail-btn[hidden]{display:none!important}
 #copy.drug-index #drugResults .drug-entry>summary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px;padding-block:10px}
 #copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:600 var(--type-body)/1.3 var(--ui)}
 #copy.drug-index #drugResults .drug-entry>summary>.drug-class{grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
-#copy.drug-index #drugSearch{margin-block:8px}
 body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 var(--ui)}
 
 /* The same labels, row heights and interactive shape on the dashboard, chapters and tests. */
@@ -77,13 +75,12 @@ body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!im
 #reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
 
 #chapterHeader:has(.nav-trail-btn:not([hidden])){min-block-size:50px!important;height:auto!important}
-#chapterHeader[data-library=chapters] #findToggle,#chapterHeader[data-library=drugs] #findToggle{display:none!important}#copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
+#copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
 #library .chapter-name[aria-current=page]{border-color:var(--control)}
 body #reader #copy h1,body #reader #copy h1 [data-unit] {font-size:var(--type-title)!important;font-weight:600}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!important}
 
 /* Settings follows the same four type roles as the text being adjusted. */
-body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:column;gap:14px;padding-block-end:calc(var(--tabs-height) + 24px)}
 #panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date){
   display:block;margin:0;padding:14px 16px;border:1px solid var(--panel-edge);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.5 var(--ui)
 }
@@ -92,7 +89,6 @@ body #panel[open] [data-pane=tools]:not([hidden]){display:flex;flex-direction:co
 #panel [data-pane=tools] :is(.settings-controls,.settings-exam-date) :is(small,p[role=status],.meta){font:400 var(--type-small)/1.5 var(--ui)}
 #panel [data-pane=tools] :is(.exam-date-purpose,.backup-explainer){font:400 var(--type-small)/1.5 var(--ui)!important}
 
-#readerViewport .reading-sources,#cramBody .reading-sources {font-family:var(--reading)}
 #reader #copy th,#cramBody th{color:var(--muted);font-weight:600}
 
 
@@ -166,7 +162,6 @@ body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.s
 body :is(#panel [data-pane=practice],#desk) .practice-due[data-review-link] {
   background:var(--primary-blue)!important;border-color:var(--primary-blue)!important;color:var(--primary-text)!important
 }
-#mcqViewport [data-question-note-toggle] {display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
 #mcqViewport [data-question-note-toggle] svg {width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6}
 #mcqViewport .question-note:not([hidden]) {margin:.7em 0 1em}
 #mcqViewport .question-note textarea {width:100%;box-sizing:border-box;padding:8px 10px;border:1px solid var(--rule);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit}
@@ -181,7 +176,6 @@ body :is(#panel [data-pane=practice],#desk) .practice-due[data-review-link] {
 #mcqViewport .result-details ul > li > a {display:inline-flex;align-items:center;min-block-size:44px;white-space:nowrap;color:var(--muted);text-decoration:underline;text-underline-offset:.15em}
 #mcqViewport .result-details li button {width:100%;text-align:start;display:block;padding:.4em;border:0;background:none;color:var(--ink)}
 .result-details li small {display:block;color:var(--muted)}
-body #reader .reading-finished {display:grid;gap:8px;grid-template-columns:1fr}
 #copy .hams-notes-link a {display:inline-block;background:var(--soft);border-radius:12px;padding:5px 10px;font:500 var(--type-small)/1.4 var(--ui)}
 body #bottomSlot #appTabs button {position:relative}
 body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
@@ -206,7 +200,7 @@ body #reader #copy[data-chapter-id=laws] details[data-reading-extra]>summary{dir
 #library,[data-pane=whatsNew]{scrollbar-width:thin}
 #library::-webkit-scrollbar-button,[data-pane=whatsNew]::-webkit-scrollbar-button{display:none;height:0;width:0}
 
-body #flashcardView :is(#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue)}
+body #flashcardView :is(#flashcardReveal[aria-expanded=false],[data-flash-grade=know]:enabled){background:var(--primary-blue)!important;color:var(--primary-text)!important;border-color:var(--primary-blue);font-weight:600}
 
 :root:has(#readerConnection:not([hidden])) {--reader-offline-band:22px}
 body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:flex!important;align-items:center;justify-content:center;inset-inline:0;top:100%;height:var(--reader-offline-band);box-sizing:border-box;border-bottom:1px solid var(--rule);background:var(--surface);color:var(--muted);font:500 var(--type-small)/1.25 var(--ui);white-space:nowrap}
@@ -218,11 +212,15 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
   :root {--app-gutter:24px}
 }
 @media(min-width:700px) {
-  /* Keep the outer column and panel space. Centre the reading surface
-     at a measure that scales with the selected body type. */
-  body :is(.reading-copy:not(.drug-index),#cramBody,#mcqViewport .mcq-question) {
-    max-inline-size:calc(40 * var(--type-body));margin-inline:auto;
+  /* One line length for every text, in scale with the selected body type: centred on a reading screen, a question or a
+     card, from the start edge inside a full-width list. The outer column and the panel space stay. */
+  body {--text-measure:calc(40 * var(--type-body))}
+  body :is(.reading-copy:not(.drug-index),#cramBody,#whatsNewList,#mcqViewport .mcq-question,
+      #flashcardView>*,#reader .chapter-nav) {
+    max-inline-size:var(--text-measure);margin-inline:auto;
   }
+  :where(#flashcardView)>* {box-sizing:border-box;inline-size:100%}
+  body :is(.drug-excerpt,.nb-item .nb-link) {max-inline-size:var(--text-measure)}
 }
 /* One reading column on wide screens (Eias: about 1,100-1,200 CSS px), the same for every page. */
 @media (min-width:1200px) {

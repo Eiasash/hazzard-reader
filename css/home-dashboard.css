@@ -50,7 +50,6 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 @media (min-width:900px) {
   body #desk.page {gap:var(--s3)}
 }
-body #desk.page:not([hidden])>[hidden] {display:none}
 #desk .home-priorities {display:contents}
 #statsViewport #homeAnsweredToday {margin:4px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 
@@ -75,7 +74,7 @@ body #desk.page:not([hidden])>[hidden] {display:none}
 
 /* The first screen can navigate while the reader modules download. */
 #bottomSlot #appTabs>a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;color:var(--muted);text-decoration:none;font:400 var(--type-small)/1.1 var(--ui)}
-#readerTools{visibility:hidden}#desk .dashboard-resume[hidden]{display:none}
+#readerTools{visibility:hidden}
 
 /* The shell and the live cards use the same rows. Preserve space for Resume
    and the shelf until the notebook supplies real, usable links. */

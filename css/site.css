@@ -27,7 +27,6 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #copy ol.clinical-point-list>li:has([data-point])::marker {color:var(--accent);font-weight:600}
 :is(#copy,#tableViewer) :is(th,td) .exam-count {display:inline}
 @media(min-width:1024px) {
-  #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - 960px)/2))}
 }
 
 /* Chapter and practice navigation */

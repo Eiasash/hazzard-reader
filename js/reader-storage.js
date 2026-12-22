@@ -492,12 +492,12 @@ window.HazzardStorage = (() => {
     if(cause!==undefined)try{HazzardHealth.error('storage '+source,cause);}catch{}
     errors[source]=message||'';notify();
   }
-  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'Phone storage is full, so automatic snapshots are paused. Download a backup, then free space.':
-    'The automatic snapshot could not be saved. Your notebook is still on this phone; download a backup to be safe.';
+  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'Phone storage is full, so automatic snapshots are paused. Save a backup file, then free space.':
+    'The automatic snapshot could not be saved. Your notebook is still on this phone; save a backup file to be safe.';
   // Storage-full reaches the reader as one plain sentence; name and cause are kept for checks and logs.
   function storageFull(error){
     if(!HazzardHealth.isQuota(error))return error;
-    const plain=new Error(HazzardHealth.STORAGE_FULL,{cause:error});plain.name='QuotaExceededError';return plain;
+    const plain=new Error(HazzardHealth.NOTEBOOK_FULL,{cause:error});plain.name='QuotaExceededError';return plain;
   }
   const persistence=(async()=>{try{status.persisted=typeof navigator.storage?.persist==='function'?await navigator.storage.persist():null;}catch{status.persisted=null;}notify();return status.persisted;})();
   async function requestPersistence(){
@@ -770,7 +770,7 @@ window.HazzardStorage = (() => {
       if(restoredKeys.has(HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
       if(restoredKeys.size)dispatchEvent(new Event('hazzard-review-change'));
     }catch(error){
-      setError('recovery',snapshotsAvailable?'Automatic recovery could not finish. Your notebook is still on this phone; download a backup to be safe.':'Automatic local snapshots are unavailable. Manual backup still works.',error);
+      setError('recovery',snapshotsAvailable?'Automatic recovery could not finish. Your notebook is still on this phone; save a backup file to be safe.':'Automatic local snapshots are unavailable. Manual backup still works.',error);
       practiceRecoveryReady=true;for(const key of practiceKeys)protect(key);
     }
     readySettled=true;if(errors.snapshot===SLOW_START)errors.snapshot='';

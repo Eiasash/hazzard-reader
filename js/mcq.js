@@ -368,8 +368,8 @@ window.HazzardMCQ = (() => {
     const full=error===undefined||HazzardHealth.isQuota(error);
     if(!full)return restored?'Your answer was not saved. '+HazzardHealth.plain(error,'Something went wrong while saving.')+' Select your answer again.'
       :'The answer could not be fully restored. Check the saved question before retrying.';
-    return restored?'Your answer was not saved. Free storage, then select your answer again.'
-      :'The answer could not be fully restored. Free storage and check the saved question before retrying.';
+    return restored?HazzardHealth.NOTEBOOK_FULL+' After that, select your answer again.'
+      :'The answer could not be fully restored. Check the saved question before retrying. '+HazzardHealth.NOTEBOOK_FULL;
   }
   function persistedAnswer(id,a){try{const actual=currentAnswers(readStore(false).answers)[currentId(id)];return actual?.at===a.at&&actual?.checked===a.checked&&actual?.selected===a.selected;}catch{return false;}}
 
@@ -1167,7 +1167,7 @@ window.HazzardMCQ = (() => {
         const retained=failedNotes.get(id)||HazzardPlan.errorFor(id);
         rememberFailedNote(id,{tag:retained?.tag||'',rule:input.value});
         if(!HazzardHealth.isQuota(error))HazzardHealth.error('question note save',error);
-        status.setAttribute('role','alert');status.textContent=HazzardHealth.isQuota(error)?(he?'לא נשמר — האחסון מלא':'Not saved — storage full'):(he?'לא נשמר':'Not saved');
+        status.setAttribute('role','alert');status.textContent=HazzardHealth.isQuota(error)?(he?'לא נשמר — המחברת מלאה':'Not saved — notebook full'):(he?'לא נשמר':'Not saved');
         return false;
       }
     }

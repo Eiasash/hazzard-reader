@@ -149,7 +149,7 @@ window.HazzardPlan = (() => {
       }
       try { setExamDate(value); } catch (err) {
         if (!HazzardHealth.isQuota(err)) HazzardHealth.error('exam date save', err);
-        note.textContent = HazzardHealth.isQuota(err) ? 'Not saved — storage full.' : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
+        note.textContent = HazzardHealth.isQuota(err) ? HazzardHealth.NOTEBOOK_FULL : 'Not saved — ' + HazzardHealth.plain(err, 'something went wrong while saving.');
         note.setAttribute('role','alert');
         return false;
       }

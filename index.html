@@ -253,7 +253,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v960" integrity="sha256-gUmFUF66HiuNWdGVJ6uyLvFmjYFN4XIz6KVKABL7EZQ= sha256-stGV6io1B2/7bBJyM2V8wV2ie98qAkm8CPTeIsV8Fns="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v960" integrity="sha256-32ohURtKrIy6Nug1/40iJCJaa7N76xS+eASiRFklAzY= sha256-au7BTFtFDeaEGgCGlHv+xi60b/n8mz8mFCNVfXJDs+Y="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -479,7 +479,6 @@ th{font:600 var(--label)/1.4 var(--ui);background:var(--soft)}
 td:first-child{min-inline-size:calc(88px * var(--fs,1))}
 figure{margin:var(--s6) 0} img,svg{max-inline-size:100%;block-size:auto}
 .note{padding-inline-start:var(--s4);border-inline-start:calc(3px * var(--fs,1)) solid var(--accent);margin-block:var(--s6)}
-.endcap{margin-block-start:var(--s8);padding-block-start:var(--s4);border-block-start:var(--line) solid var(--rule)}
 /* Reader navigation and practice tools remain outside the reading text. */
 .card{background:var(--surface);border:var(--line) solid var(--rule);border-radius:var(--radius);padding:var(--s4)}
 .full{inline-size:100%}
@@ -493,9 +492,7 @@ figure{margin:var(--s6) 0} img,svg{max-inline-size:100%;block-size:auto}
 /* Settings fit their content. List/search panes scroll below a persistent header. */
 dialog{position:fixed;z-index:10;inset:auto;margin:0;top:var(--sheet-top);left:var(--sheet-left,0);inline-size:min(calc(480px * var(--fs,1)),var(--vv-width,100%));max-block-size:calc(var(--vv-height) - var(--s4));padding:var(--s2) var(--s3) max(var(--s2),env(safe-area-inset-bottom));overflow:hidden;border:var(--line) solid var(--control);border-block-end:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--surface);color:var(--ink);box-shadow:0 calc(-4px * var(--fs,1)) var(--s6) rgb(0 0 0 / .12)}
 dialog[open]{display:flex;flex-direction:column}
-dialog[data-current-pane="tools"]{max-block-size:none;overflow:visible}
 dialog [data-pane]{min-block-size:0;overflow:auto;overscroll-behavior:contain}
-dialog [data-pane="tools"]{flex:none;overflow:visible}
 dialog button{min-block-size:var(--tap)}
 .reader-tools{position:fixed;z-index:6;inset-inline-end:max(var(--s3),env(safe-area-inset-right));inset-block-end:calc(var(--vv-bottom-gap,0px) + max(var(--s3),env(safe-area-inset-bottom)));inline-size:calc(44px * var(--fs,1));block-size:calc(44px * var(--fs,1));min-block-size:calc(44px * var(--fs,1));padding:calc(10px * var(--fs,1));display:grid;place-items:center;border-radius:50%;border:var(--line) solid var(--rule);background:var(--soft);color:var(--muted)}
 #readerTools{transform:translateY(calc(-52px * var(--fs,1)))}
@@ -503,7 +500,6 @@ dialog button{min-block-size:var(--tap)}
 #readerViewport{position:fixed;inset-block-start:var(--vv-top,0px);inset-block-end:var(--reader-bottom);inset-inline-start:var(--vv-left,0px);inline-size:var(--vv-width,100%);display:flex;flex-direction:column;overflow:hidden}
 #readerScroll{flex:1;min-block-size:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:none}
 #pullRefresh{position:fixed;inset-block-start:calc(var(--vv-top,0px) + var(--s3));inset-inline-start:50%;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--ink);font:var(--small)/1.4 var(--ui);pointer-events:none}
-#pullRefresh[hidden]{display:none}
 #pullRefresh::before{content:"";inline-size:12px;block-size:12px;border:2px solid var(--rule);border-block-start-color:var(--accent);border-radius:50%;animation:pullRefreshSpin .8s linear infinite}
 @keyframes pullRefreshSpin{to{transform:rotate(1turn)}}
 @media (prefers-reduced-motion:reduce){#pullRefresh::before{animation:none}}
@@ -535,13 +531,9 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 #imageZoom .zoom-img{position:absolute;left:0;top:0;transform-origin:0 0;max-inline-size:none;max-block-size:none;user-select:none;-webkit-user-select:none}
 #imageZoom .zoom-bar{inset-inline:0;inset-block-start:0;padding:max(var(--s2),env(safe-area-inset-top)) var(--s3) var(--s2);}
 #imageZoom .zoom-bar .meta{color:#ccc}
-#imageZoom .zoom-bar button{background:#222;color:#eee;border-color:#666}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 :root{--mute:var(--muted);--stop:#a54a35;} :root[data-theme="dark"]{--stop:#e2a18e} .fig figcaption{font:400 var(--small)/1.5 var(--ui);color:var(--muted)} .fig svg{display:block;inline-size:100%}
 
-/* Reading headings share the app size preference. */
-.chapter-nav{flex-wrap:wrap;}
-.chapter-nav button{flex:1 1 calc(140px * var(--fs,1))}
 #offlineReady{margin:var(--s2) 0 0}
 
 /* v34: navigation stays outside the reading area, including when a sheet is open. */
@@ -551,11 +543,9 @@ body{padding-block-end:var(--tabs-height)}
 #appTabs{position:fixed;z-index:20;inset-inline:0;bottom:var(--vv-bottom-gap,0px);height:calc(52px + env(safe-area-inset-bottom,0px));display:grid;padding:2px 6px max(2px,env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--rule);font-family:var(--ui)}
 #appTabs button{transform:none;inset:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:auto;border:0;background:transparent;color:var(--muted);}
 #appTabs button[aria-current]{background:var(--accent-soft);color:var(--accent)}
-#appTabs svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 #chapterHeader{text-size-adjust:100%;-webkit-text-size-adjust:100%;z-index:6;inset:0 0 auto;height:48px;display:flex;align-items:center;padding:2px 4px;border-bottom:1px solid var(--rule);color:var(--muted);font:600 var(--type-label)/1.3 var(--ui);transform:translateY(0);transition:transform 200ms ease;will-change:transform}
 #chapterHeader.is-collapsed{transform:translateY(-100%);pointer-events:none}
 #readerScroll{overflow-anchor:none}
-#reader{padding-top:calc(48px + var(--s4))}
 #readerNotice{position:absolute;z-index:5;top:var(--reading-top-clearance,var(--active-header-height,48px));left:0;right:0}
 #chapterHeader button{min-height:44px;height:44px;min-width:0;padding:0;border:0;border-radius:7px;color:var(--muted);font:600 var(--type-label)/1.3 var(--ui);background:transparent}
 #chapterHeader>.chapter-back{white-space:nowrap;color:var(--accent)}
@@ -563,8 +553,6 @@ body{padding-block-end:var(--tabs-height)}
 .chapter-switch{display:flex;border-radius:8px;background:var(--soft)}
 /* Physical right edge deliberately remains right in Hebrew. */
 [data-has-flashcard]::after{content:"▣";font:var(--type-small)/1 var(--ui);vertical-align:super;margin-inline-start:.12em}
-.notebook-backup{margin-top:24px;padding-top:16px;border-top:1px solid var(--rule)}
-#backupStatus{margin:8px 0 0}
  :is(#backupNoteWarning,#keepFlashcards){inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line) solid var(--control);border-radius:var(--radius)}
 :is(#backupNoteWarning,#keepFlashcards)::backdrop{background:var(--veil)}
 :is(#backupNoteWarning,#keepFlashcards) p{margin:0 0 var(--s3)}
@@ -574,9 +562,6 @@ body{padding-block-end:var(--tabs-height)}
 #backupDropHint{position:fixed;inset:0;margin:auto;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;padding:16px 24px;border:2px dashed var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:600 var(--body)/1.4 var(--ui);pointer-events:none}
 #backupDropHint::backdrop{background:var(--veil);pointer-events:none}
 @media(prefers-reduced-motion:reduce){#chapterHeader{transition:none}}
-.chapter-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:6px;direction:ltr;margin-block:8px}
-.chapter-nav button{display:grid;align-content:center;min-width:0;min-height:44px;padding:3px 7px;font:600 var(--type-label)/1.18 var(--ui);text-align:left}
-.chapter-nav button:last-child{grid-column:2;text-align:right}
 .library-search{position:sticky;background:var(--page);z-index:1;padding-bottom:12px}
 .library-search label{margin-top:0}
 .library-row{display:grid;gap:4px;align-items:center;}
@@ -591,7 +576,6 @@ body{padding-block-end:var(--tabs-height)}
 #panel .mark-state{display:none}
 #panel .settings-controls{display:flex;flex-direction:column;align-items:stretch;}
 #panel .settings-controls label{font-size:var(--type-label)}
-#panel .meta{font-size:var(--type-label)}
 #panel .rows small{font-size:var(--type-label)}
 #panel [data-pane="practice"]>p{font:400 var(--type-control)/1.5 var(--ui);color:var(--muted)}
 #offlineReady{color:var(--accent);font-size:var(--type-label)}
@@ -621,15 +605,11 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 /* v38: compact controls retain 44px touch targets independently of reading size. */
 :root{--label:var(--type-control);--small:var(--type-label);--title:var(--type-title);--heading:var(--type-heading);--subhead:var(--type-subhead);--s4:12px;--s6:18px;--s8:24px}
 #appTabs button{min-width:44px;min-height:44px;font-size:var(--type-small);border-radius:7px}
-#appTabs svg{width:18px;height:18px}
 #chapterHeader{position:fixed;top:var(--vv-top,0px);left:var(--vv-left,0px);right:auto;width:var(--vv-width,100%);}
 .chapter-switch{flex:0 0 88px}
 #desk,#library{padding-top:60px}
 .home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px}
 .home-actions a,#resume{display:inline-flex;align-items:center;min-block-size:44px;font:600 var(--type-label)/1.3 var(--ui)}
-#panel,#panel[data-current-pane]{max-block-size:calc(var(--vv-height) * .5);padding:8px 12px}
-#panel .dialog-head h2,#panel[data-current-pane="tools"] #panelTitle{font-size:var(--type-subhead)}
-#panel .dialog-head{margin-bottom:4px}
 #panel .settings-controls{gap:8px;margin-bottom:8px}
 #panel .settings-controls label{margin:0}
 #panel .rows button{padding-block:8px;font-size:var(--type-label)}
@@ -639,8 +619,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 /* v39: phone navigation, compact self-grading and distinct exam pearls. */
 :root{--exam:#855200;--exam-soft:#fff1cc;}
 :root[data-theme="dark"]{--exam:#ffd27b;--exam-soft:#3e2f16}
-#appTabs button[aria-current]{box-shadow:inset 0 -3px var(--accent);font-weight:600}
-:root[data-theme="dark"] #appTabs{background:var(--surface);border-top-color:var(--control)}
 :root[data-theme="dark"] #chapterHeader{border-bottom-color:var(--control);box-shadow:0 2px 6px #0006}
 :root[data-theme="dark"] :is(.reading-copy img,.reading-copy figure:not(.study-diagram) svg,.mcq-image img,.mcq-mixed img){filter:brightness(.85)}
 :root[data-theme="dark"] #savedTick{color:var(--page)}
@@ -652,14 +630,12 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel[data-current-pane="tools"] .dialog-head{flex:none;height:36px;margin:0 0 6px}
 #panel[data-current-pane="tools"] #panelTitle{font:600 var(--type-control)/var(--type-subhead) var(--ui)}
 #panel[data-current-pane="tools"] [data-pane="tools"]{flex:1;overflow:auto;padding:0;min-width:0}
-#panel[data-current-pane="tools"] .settings-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:0}
 #panel[data-current-pane="tools"] .settings-controls button:focus-visible{outline-offset:-3px}
 #panel[data-current-pane="tools"] button:not(.choice-chips>button,.settings-row){min-height:44px;min-block-size:44px;height:44px;font:400 var(--type-label)/var(--type-subhead) var(--ui);padding:0 8px}
 #panel[data-current-pane="tools"] #closePanel{min-width:44px;min-height:44px;min-block-size:44px;width:44px;height:44px;padding:0;font:var(--type-title)/var(--type-title) var(--ui)}
 #panel[data-current-pane="tools"] .meta{font:var(--type-label)/var(--type-body) var(--ui);margin:6px 0}
 #panel #closePanel{min-width:44px;min-height:44px;font:var(--type-title)/1 var(--ui);padding:4px}
 /* v50: status shares the existing Text tab; no extra reading row. */
-#appTabs [data-tab="tools"]{font-size:var(--type-small)}
 #panel #offlineReady{display:none}
 
 /* v53: one S/M/L scale for reading and UI; fixed reachability controls. */
@@ -675,7 +651,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel:not([data-current-pane="tools"]) .rows button{min-height:calc(44px * var(--fs,1));min-block-size:44px;padding:calc(4px * var(--fs,1)) 0;font-size:var(--type-control);line-height:1.2}
 #panel:not([data-current-pane="tools"]) .rows small{font-size:var(--type-label);line-height:1.25;margin-top:0}
 #panel:not([data-current-pane="tools"]) .meta{font-size:var(--type-label);margin:calc(4px * var(--fs,1)) 0}
-#panel .notebook-backup{margin-top:calc(6px * var(--fs,1));padding-top:calc(6px * var(--fs,1))}
 
 /* v90: equal-width icon + label navigation, with status on the icons. */
 #appTabs{--fs:inherit;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding-inline:2px}
@@ -683,11 +658,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #appTabs button>span{overflow:visible;text-overflow:clip}
 #library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterPool,#chapterSortStatus){display:none!important}
 
-#chapterSortStatus{font:var(--type-label)/1.3 var(--ui);margin:4px 0}
-
-/* Reclaim chapter-only spacing without reducing any header tap target. */
-body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])){padding-inline:0}
-body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterHeader:has(.chapter-switch:not([hidden])) .chapter-switch{flex-basis:calc(90px * var(--fs,1))}
 
 .reading-copy h2.callout-heading{font-family:inherit;font-size:1em;font-weight:600;line-height:inherit;margin:1.33em 0;text-wrap:wrap}
 #shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
@@ -710,7 +680,6 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 #panel[open][data-current-pane="tools"] .dialog-head {grid-template-columns:minmax(0,1fr) 44px 44px}
 #panel[open][data-current-pane="tools"] #panelTitle {white-space:nowrap}
 @media(min-width:1024px) {
-  #readerScroll>.page {max-inline-size:min(90vw,calc(860px * var(--fs,1)))}
   .page:has(#chapterRows),.mcq-page {max-inline-size:min(92vw,1180px);max-width:1180px}
 }
 </style>

@@ -61,7 +61,7 @@ function readingToggle(chapter){
     const data=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
     const old=data.chapters[chapter]||{ratio:0,read:false};
     const next={...old,read:!old.read,readAt:Math.max(Date.now(),(old.readAt||0)+1)};
-     if(!writeJSON(READING_KEY,{...data,chapters:{...data.chapters,[chapter]:next}})){checkbox.checked=old.read;flash('Reading status could not be saved.',4000);return;}
+     if(!writeJSON(READING_KEY,{...data,chapters:{...data.chapters,[chapter]:next}})){checkbox.checked=old.read;flash('Reading status could not be saved.');return;}
     refreshReadState(chapter);
     offerMarkUndo(()=>{
       const latest=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
@@ -619,7 +619,7 @@ function editMark(kind,id,choices=[],tap=null){
     const {store}=readEditableStore(kind,id);
     const records=kind==='answer'?store.items:store[kind];
     if(records?.[id]){noteField.hidden=true;pickOverlappingMark(kind,id,choices);showMark(kind,id,records[id]);}
-  }catch(e){flash(e.message,6000);}
+  }catch(e){flash(e.message);}
 }
 function clearEraseMode(){
   if(!host.erasing)return;
@@ -640,7 +640,7 @@ function createBook(range,tap=null){
     }else if(result?.openItem){
       openItem=result.openItem;
     }
-  }catch(e){flash(e.message,6000);}finally{if(wasErasing)clearEraseMode();closeMark();}
+  }catch(e){flash(e.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
   if(openItem)editMark(openItem.kind,openItem.id,openItem.choices||[],tap);
 }
 function modifyMark(fields){
@@ -706,7 +706,7 @@ function modifyMark(fields){
     }
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before&&!Object.hasOwn(fields,'colour'))offerMarkUndo(undoBookChange(before,saved),'Numbering changed',true);
-  }catch(e){flash(e.message,6000);closeMark();}
+  }catch(e){flash(e.message);closeMark();}
 }
 function selectInk(value){for(const b of $$('#highlightEditor [data-ink]'))b.setAttribute('aria-pressed',String(b.dataset.ink===value));}
 for(const value of [...markColours.filter(c=>c!=='green'),...markColours.filter(c=>c==='green')]){
@@ -764,7 +764,7 @@ $('#pointRestart').onclick=()=>{
     restartPointsFrom(placedBookItems(saved),id,'at');
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before)offerMarkUndo(undoBookChange(before,saved),'Numbering restarted',true);
-  }catch(e){flash(e.message,6000);closeMark();}
+  }catch(e){flash(e.message);closeMark();}
 };
 noteField.oninput=()=>{modifyMark({note:noteField.value});};
 noteField.onblur=flushPendingNote;
@@ -775,7 +775,7 @@ $('#penNumbers').onclick=()=>{
     numbering=!numbering;
     $('#penNumbers').setAttribute('aria-checked',String(numbering));
     if(numbering&&activeMark&&!activeMark.mark.number)modifyMark({number:1});
-  }catch{flash('Numbering could not be saved.',3000);}
+  }catch{flash('Numbering could not be saved.');}
 };
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
@@ -826,7 +826,7 @@ stopStroke=bindReaderInput({
         if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
         else if(result?.open)openAnswer=result;
       }
-    }catch(error){flash(error.message,6000);}finally{if(wasErasing)clearEraseMode();closeMark();}
+    }catch(error){flash(error.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
     if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
   },
   begin(event){
