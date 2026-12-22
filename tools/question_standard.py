@@ -700,12 +700,53 @@ def item_rules(q, reference=None, *, revision=True):
         if published(q):
             if converges(q["o"], q["c"]):
                 rules.add("choices.convergence")
+        elif q.get("examForm") in EXAM_FORMS:
+            # A fact or statement question follows its own section in place of the case screens.
+            rules.update(form_rules(q) | choice_rules(q))
         else:
             screens = stem_rules(q["q"]) | choice_rules(q)
             if blind_test_passed(q):
                 screens -= BLIND_TEST_SCREENS
             rules.update(screens)
     return rules
+
+
+# Fact and statement questions (docs/QUESTION_STANDARD.md). One field on a practice record marks the kind.
+EXAM_FORMS = frozenset({"fact", "statement"})
+NAMED_SOURCE = re.compile(
+    r"\b(?:19|20)\d{2}\b|\b(?:guidelines?|criteria|classification|scale|score|index|trial|study|commission|"
+    r"law|act|circular|yearbook|society|association)\b"
+    r"|חוק|תקנות|חוזר|נוהל|שנתון|ברוקדייל|ביטוח לאומי|משרד הבריאות|ועדת|מחקר|קריטריונ", re.I)
+
+
+def form_rules(q):
+    """The measurable rules of a marked item: the stem, the patient, the choice lengths and the true-statement ask."""
+    stem, opts, key = q["q"], q["o"], q["c"]
+    faults = set()
+    words = [len(t.split()) for t in opts]
+    chars = [len(t.strip()) for t in opts]
+    wrong = [n for i, n in enumerate(chars) if i != key] or [1]
+    mean_words, mean_wrong = sum(words) / len(words), sum(wrong) / len(wrong)
+    patient = bool(AGE.search(stem))
+    count = len(stem.split())
+    if len(opts) != 4:
+        faults.add("form.choices")
+    if q["examForm"] == "fact" and patient:
+        faults.add("form.patient")
+    if not stem.rstrip().endswith("?") or count > 60 or (not patient and (
+            sentence_count(stem) != 1 or not 4 <= count <= (28 if NAMED_SOURCE.search(stem) else 16))):
+        faults.add("form.stem")
+    if q["examForm"] == "fact":
+        if (not 1 <= mean_words <= 12 or max(words) - min(words) > 6
+                or (mean_words > 3 and chars[key] >= 1.5 * mean_wrong)):
+            faults.add("form.choice-length")
+    else:
+        if (min(words) < 4 or not 6 <= mean_words <= 15 or max(words) - min(words) > 8
+                or chars[key] >= 1.5 * mean_wrong):
+            faults.add("form.choice-length")
+        if NEGATIVE_ASK.search(re.split(r"(?<=[.!?])\s+", stem.strip())[-1]):
+            faults.add("form.negative")
+    return faults
 
 
 BLIND_TEST_SCREENS = frozenset({
@@ -772,6 +813,8 @@ def validate_bank(bank):
         seen.add(qid)
         if q.get("kind") not in {"past", "practice"}:
             raise ValueError(f"{qid}: invalid kind")
+        if "examForm" in q and (q["kind"] != "practice" or q["examForm"] not in EXAM_FORMS):
+            raise ValueError(f"{qid}: examForm marks a practice fact or statement question")
         if q.get("retired"):
             continue
         options = q.get("o")
@@ -1039,6 +1082,9 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     issues.extend(filing_errors(bank, read_json(root / "data/mcq/chapter-topics.json"),
                                 read_json(root / "data/mcq/topics.json")))
     issues.extend(compare(old, bank, observed, approvals=approvals, additions=additions))
+    facts = [q["q"] for q in bank if q.get("examForm") == "fact" and not q.get("retired")]
+    if 100 * sum(bool(NEGATIVE_ASK.search(stem)) for stem in facts) > 12 * len(facts):
+        issues.append("fact questions: more than 12% ask for the exception")
     # First deployment: derive the ceiling from the trusted base, never
     # from a candidate-provided pending file.
     if previous is None:
