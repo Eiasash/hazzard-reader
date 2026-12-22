@@ -217,9 +217,9 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 /* Quick revision: memory-aid source and Tested lines at the citation size of the Full summary (65% of body), not 65% of the smaller card text. */
 /* Quick revision switch: the Full summary half is one full-height tap target, like the other half. */
 /* Home small print never under 12 px. */
-/* Search boxes: no browser blue clear button beside the app's own close button; the chapter search keeps a clear button in the app colour. */
+/* Search boxes: while a box holds text its × is there, not only while the box is touched. Find has its own close button. */
+input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto;filter:grayscale(1)}
 #findText::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
-#chapterSearch::-webkit-search-cancel-button{filter:grayscale(1) brightness(.6)}
 /* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
 #readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
 /* Exam simulation: Submit exam set apart from Prev / Next (it still asks for confirmation). */

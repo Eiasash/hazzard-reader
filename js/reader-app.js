@@ -1134,7 +1134,16 @@ function handleTab(button){
   // Every tab returns to the last screen open in it (same chapter, view and scroll; same question set, question
   // and answer state; same Settings panel). The tab already open goes to its top level.
   if(tab==='practice'&&currentTab===tab&&router.finishedSet()){router.returnTo(tabRoots[tab]);return;}
-  if(currentTab===tab){router.go(tabRoots[tab],{force:true});return;}
+  if(currentTab===tab){
+    // Already at the top level: start it afresh, from the top and without the search still open in it.
+    const atRoot=location.search===tabRoots[tab];
+    if(atRoot&&tab==='chapters'){
+      HazzardScreenResume.set('chapters',null);
+      if($('#library').hasAttribute('data-searching'))chapterSearch.listY=0;
+    }
+    router.go(tabRoots[tab],{force:true,state:atRoot?{hazzardSnapshot:null}:{}}).then(()=>{if(atRoot)window.scrollTo(0,0);});
+    return;
+  }
   if(openTabVisit(HazzardScreenResume.tabVisit(tab)))return;
   // A tab not visited yet on this device: Chapters starts from the saved reading place, as Resume does.
   const last=readJSON(PLACE_KEY,{}).last?.chapter;
