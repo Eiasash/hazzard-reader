@@ -73,7 +73,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 
 **Read. The blind test (Eias, 16.12.2026).** The writer runs three passes on every item before a batch is posted, and redrafts any item that fails one. Passes 1 and 2 are solved by someone who has not seen the key or the explanation, such as a helper given only the choices and then the stem without its deciding fact; the item fails when that solver finds the key. An item a fix pass changes goes through all three passes again before the fix is posted.
 
-1. **Choices alone.** Cover the stem. If form, certainty, length, category or wording alone picks the key, the item fails.
+1. **Choices alone.** Cover the stem. If form, certainty, length, category or wording alone picks the key, the item fails. Then uncover only the last line of the stem: if it and the choices together let the solver commit to the key without the case, the item fails.
 2. **Stem without its deciding fact.** Remove the one fact the key turns on. If the key is still the only sensible answer, that fact is not doing the work and the item fails.
 3. **Near-miss.** For each distractor, write the single change to the stem that would make it the key. A distractor with no such change is dead and is replaced. That change is what its option block teaches.
 
