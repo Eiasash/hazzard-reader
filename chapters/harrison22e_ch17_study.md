@@ -108,9 +108,6 @@ Headache is responsible globally for more disability than any other neurologic d
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-46adf59b2d4bb0b09587a2b3"><span>June 2026 Basic Q123</span> Identifying serious headache red flags in the ED (pain worsened by coughing vs rhinorrhea) (p. 114)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2dec739bd9d3b24028f380a4"><span>June 2025 Basic Q105</span> Natural history, infectious triggers, and normal exam/MRI in posttraumatic headache (p. 117)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3d25d4b678f4cbcbc23c62"><span>June 2023 Basic Q108</span> Characteristic headache features of temporal arteritis in an older adult (marked scalp tenderness) (pp. 114–115)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d0c46915390474f5"><span>Harrison Review</span> Confirming temporal arteritis with temporal artery biopsy in a 77-year-old with PMR and jaw claudication</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d9b9e9e48a6cb506"><span>Harrison Review</span> Best initial test (noncontrast head CT) for afebrile thunderclap headache with stiff neck</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-45bf1116dbceacb2"><span>Harrison Review</span> Recognizing headache present immediately upon awakening as a red flag for serious underlying disease</a></p>
 
 <details class="study-self-check" data-check-key="h17:recall-1"><summary>Which headache pain characteristics point toward temporal (giant cell) arteritis rather than migraine or SAH, and why is a prednisone trial NOT diagnostic?</summary>
 

@@ -114,8 +114,6 @@ In older adults, managing **nausea, vomiting, and indigestion** hinges on three 
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-dd3266a0bf3da1788c4b0063"><span>May 2024 Basic Q142</span> Antiemetic acting via a prokinetic mechanism to enhance gut motility (p. 299)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-1eb5e37da57504b4"><span>Harrison Review</span> Scleroderma patient with vomiting within 1 hour of meals containing days-old food (pp. 297–298)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0cb388903be296d8"><span>Harrison Review</span> GERD alarm features, age &gt;60 endoscopy rule, and long-term PPI complications (pp. 300–301)</a></p>
 
 <details class="study-self-check" data-check-key="h48:recall-1"><summary>How do receptor pathways differ across vestibular emesis, acute vs delayed chemotherapy emesis, and anticipatory nausea?</summary>
 

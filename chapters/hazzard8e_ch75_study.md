@@ -544,7 +544,6 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e4cde6058ec0e9998ca3d55c"><span>2020 Q47</span> Selecting which aortic stenosis patient meets criteria for valve replacement</a> <a class="study-source-link" href="?chapter=75#p1152" aria-label="exam reference, p1152">p1152</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4b12b2b09f6a219dc0a66d76"><span>Practice</span> Role and limitations of balloon aortic valvuloplasty</a> <a class="study-source-link" href="?chapter=75#p1152" aria-label="exam reference, p1152">p1152</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-92f1bc01da4974c018371e81"><span>June 2026 Q94</span> Predictors of surgical mortality versus favorable sex in surgical aortic valve replacement</a> <a class="study-source-link" href="?chapter=75#p1152" aria-label="exam reference, p1152">p1152</a></p>
 
@@ -554,7 +553,6 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6773688c3c44df05d7ecb0b5"><span>September 2024 Basic Q131</span> Procedural complication differences between TAVR and SAVR</a> <a class="study-source-link" href="?chapter=75#p1153" aria-label="exam reference, p1153">p1153</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8b52ce59675a85ee8879d616"><span>Practice</span> Comparing recovery and procedural complications between TAVR and SAVR</a> <a class="study-source-link" href="?chapter=75#p1153" aria-label="exam reference, p1153">p1153</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1ca54bc9605d926030d7d932"><span>December 2021 Q70</span> Physical examination pulse finding in severe aortic regurgitation (Corrigan pulse)</a> <a class="study-source-link" href="?chapter=75#p1154" aria-label="exam reference, p1154">p1154</a></p>
 

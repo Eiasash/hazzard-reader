@@ -109,8 +109,6 @@ Osteomyelitis arises via **three mechanisms** (p. 1061):
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ed2a0da2f8ae215035e5f7ec"><span>June 2026 Basic Q101</span> Diagnostic sensitivity of CRP, WBC, blood cultures, and MRI in acute vertebral osteomyelitis (p. 1062)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5d5e6bceb2d9ff0127364f73"><span>June 2025 Basic Q102</span> Withholding empirical antibiotics pending culture results in stable vertebral osteomyelitis (pp. 1062–1063)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9f42d74bd26f15ffdb55fe39"><span>May 2024 Basic Q134</span> First-line initial IV β-lactam therapy for <em>Pseudomonas aeruginosa</em> vertebral osteomyelitis (p. 1064)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-89626256c797d954"><span>Harrison Review</span> Immediate diagnostic and surgical requests in early postoperative hip PJI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7cd9083b1a41a1ee7712ea06"><span>Practice</span> Next management step in diabetic foot ulcer with positive probe-to-bone test and normal X-ray</a></p>
 
 <details class="study-self-check" data-check-key="h136:recall-1"><summary>Why does a normal CRP strongly argue against acute vertebral osteomyelitis, and when should antibiotics be started before culture results?</summary>
 

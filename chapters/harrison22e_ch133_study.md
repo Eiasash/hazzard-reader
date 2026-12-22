@@ -153,7 +153,6 @@ In patients with **aortic/mitral regurgitation or a prosthetic valve**, treating
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-80eed129e94991d5ae264cf6"><span>May 2024 Basic Q135</span> Definite IE diagnosis via two major criteria without fever (<em>C. burnetii</em> + echo) (p. 1040)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2a44e79a3f2ef60a79e535cf"><span>June 2023 Basic Q148</span> Definite IE with one <em>Coxiella burnetii</em> culture plus three minor criteria (p. 1040)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-acdd092d3ca3895068d78bf9"><span>June 2022 Basic Q130</span> Completing definite Duke criteria in aortic stenosis with echo vegetation and fever (p. 1040)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-36cee7f0e47e8bbe"><span>Harrison Review</span> Most common organism causing non-IDU community-acquired NVE</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d133c03d652a1ea53a4e91fc"><span>Practice</span> 2023 Duke-ISCVID scoring in afebrile late bioprosthetic PVE with CoNS and FDG-PET/CT</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4aab481a895706866b3e0388"><span>Practice</span> Nephrotoxicity-sparing regimen for susceptible <em>E. faecalis</em> NVE in CKD</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-29f0937ec839e073e672b689"><span>Practice</span> Identifying urgent surgical indications (new AV block) in aortic MSSA NVE</a></p>

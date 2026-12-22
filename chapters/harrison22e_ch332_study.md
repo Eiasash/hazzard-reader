@@ -82,11 +82,6 @@ Evaluating gastrointestinal (GI) complaints starts with separating **organic str
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4951f5b9e67db85f0a9ae213"><span>September 2024 Basic Q117</span> Most common cause of small-bowel obstruction in a 70-year-old (p. 2459)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e8a2f3d678417598"><span>Harrison Review</span> Referred ear pain, GERD, neuropathic syndromes, and temporal arteritis in adults &gt;50</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f5388d680c693876"><span>Harrison Review</span> Conditions with gastric acid hypersecretion vs reduced acid in pernicious anemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e7bb8f77ff9d0586"><span>Harrison Review</span> Noninflammatory visceral abdominal pain vs painful inflammatory GI diseases</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fd2bce0daca54f99"><span>Harrison Review</span> Regional gut functions and colonic dehydration of stool volume</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-dbb93dfc7e589f88"><span>Harrison Review</span> Fasting response in malabsorptive vs secretory diarrhea and organic pain clues</a></p>
 
 <details class="study-self-check" data-check-key="h332:recall-1"><summary>What is the most common cause of small-bowel obstruction vs colonic obstruction, and which diseases cause gastric acid hypersecretion vs hypochlorhydria?</summary>
 

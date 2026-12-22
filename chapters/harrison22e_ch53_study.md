@@ -115,13 +115,6 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-904f270b9ec501a587e9861b"><span>June 2025 Basic Q103</span> SAAG ≥1.1 g/dL with ascitic protein ≥2.5 g/dL identifying cardiac ascites (pp. 328–329)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3f128545fc43247949026d44"><span>June 2025 Basic Q113</span> Refractory cirrhotic ascites pharmacotherapy: clonidine vs vasodilators and beta blockers (p. 329)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-aaf51ceb70488796bdcb790d"><span>June 2026 Basic Q137</span> SBP screening without tenderness and third-generation cephalosporin therapy (pp. 329–330)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bba6c68a3e828bba"><span>Harrison Review</span> Symptomatic tense ascites after excluding SBP: LVP with IV albumin</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4b4cbe6a200fc9f3"><span>Harrison Review</span> High-SAAG, low-protein cirrhotic ascites: spironolactone and furosemide</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b9b38f575ac30a9c"><span>Harrison Review</span> Imaging for abdominal swelling: ultrasound sensitivity, CT for malignancy, and MRI not required</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b5a47e812c0dd8ff"><span>Harrison Review</span> Constitutional symptoms and Virchow's node signaling metastatic abdominal malignancy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-364edbf2685e29d7"><span>Harrison Review</span> Right heart failure with pulsatile liver and Kussmaul's sign: venous pressure elevations</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c6567a674151d4f4"><span>Harrison Review</span> Low-SAAG (&lt;1.1 g/dL) ascites identifying peritoneal carcinomatosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c3476b24d5d1d8d2"><span>Harrison Review</span> Gum-chewing aerophagia increasing swallowed nitrogen gas</a></p>
 
 <details class="study-self-check" data-check-key="h53:recall-1"><summary>How do SAAG and ascitic total protein separate cirrhosis, heart failure, and peritoneal carcinomatosis?</summary>
 

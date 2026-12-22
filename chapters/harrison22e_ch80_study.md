@@ -116,15 +116,6 @@
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8089be13ac1cd692bafd6352"><span>June 2023 Basic Q139</span> Initial local radiotherapy for SVCS due to non-small-cell lung cancer (p. 586)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1dc986e49fd4e512f9a3ad6b"><span>June 2022 Basic Q114</span> Neutropenic enterocolitis (typhlitis) with cecal pneumatosis after 5-FU (p. 597)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2c7d999fca2f3dbc8f8a510d"><span>June 2022 Basic Q140</span> Hyperkalemia signaling tumor lysis syndrome after R-CHOP (p. 593)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7184d76ad4ce6a6d"><span>Harrison Review</span> Immediate pericardiocentesis for malignant cardiac tamponade</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2cb5a3f4a6f8bec1"><span>Harrison Review</span> Avoiding urinary alkalinization in tumor lysis syndrome prophylaxis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e118c3e04e6739ef"><span>Harrison Review</span> Enlarged cardiac silhouette in malignant pericardial tamponade</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-acc1a667735c7eed"><span>Harrison Review</span> Immediate IV dexamethasone as first step in acute paraplegia from MSCC</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-1cb7c95b4c713456"><span>Harrison Review</span> Levetiracetam first-line (non-CYP450) for seizures from brain metastases</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-18ba01a6c6374e40"><span>Harrison Review</span> Metabolic complications of tumor lysis syndrome in ALL</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9d844d9c341eccfb2fc429f9"><span>Practice</span> Whole-spine MRI after dexamethasone in suspected MSCC (pp. 588–589)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-11a2da2e1060f41a17b455c1"><span>Practice</span> Saline plus allopurinol when G6PD deficiency contraindicates rasburicase (pp. 593–594)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-473b9b1e1e9390c25646d296"><span>Practice</span> EBUS-guided biopsy before empiric therapy in stable SVCS without known cancer (pp. 585–586)</a></p>
 
 <details class="study-self-check" data-check-key="h80:recall-1"><summary>How does initial management of SVCS differ between NSCLC, SCLC/lymphoma, and a stable patient with no known cancer?</summary>
 

@@ -113,11 +113,6 @@ After excluding hypoalbuminemia, obtain **albumin, phosphorus, magnesium, and in
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-542fe25caa15084e7a906818"><span>May 2024 Basic Q137</span> Post-neck-radiation hypocalcemia with Trousseau's sign and ECG QTc prolongation (pp. 363, 365)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ff19c1f7f610de55dfb31dfc"><span>June 2023 Basic Q101</span> Albumin correction of serum calcium in sepsis and hypoalbuminemia (p. 364)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-628243869b61e797288d9b73"><span>June 2022 Basic Q103</span> Interpreting suppressed vs inappropriately normal PTH and phosphate in hypercalcemia (p. 364)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cb14bd17ee05e7b4"><span>Harrison Review</span> Differentiating low-PTH vs high-PTH causes of hypocalcemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-966bc52e69e60613"><span>Harrison Review</span> Identifying pseudohypocalcemia due to severe hypoalbuminemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-916dfbe67b7c8267"><span>Harrison Review</span> Osteolytic bone metastases with suppressed PTH, undetectable PTHrP, and normal 1,25(OH)₂D</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8b6975463653eb13"><span>Harrison Review</span> Immediate IV saline hydration as first-line management of symptomatic hypercalcemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-be64e4bc498f69d88e22b586"><span>Practice</span> Long-term PPI-induced hypomagnesemia blocking PTH secretion and causing tetany (pp. 363, 365)</a></p>
 
 <details class="study-self-check" data-check-key="h57:recall-1"><summary>How do you distinguish primary hyperparathyroidism, FHH, malignancy, and sarcoidosis on initial hypercalcemia labs?</summary>
 

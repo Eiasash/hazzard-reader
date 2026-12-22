@@ -151,13 +151,6 @@ Evaluating kidney or urinary tract disease begins by **matching the history, phy
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-719f2a5a1968c48e7786228a"><span>May 2024 Basic Q138</span> Next diagnostic step in a 74-year-old woman with NSAID-associated nephrotic syndrome (pp. 2357, 2359)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-eb614b5593e8c7ae"><span>Harrison Review</span> Mechanism of elevated BUN-to-creatinine ratio in prerenal AKI</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7959dc1a8f7f9976"><span>Harrison Review</span> Characteristic urinalysis findings in poststreptococcal glomerulonephritis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7b5c1dd727e2beae"><span>Harrison Review</span> Classic clinical feature accompanying type 1 diabetic nephropathy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-eb5240cb56673455"><span>Harrison Review</span> Major extrarenal vascular association in autosomal dominant polycystic kidney disease</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-099b20eeb36ac198"><span>Harrison Review</span> Condition NOT classically associated with secondary membranous nephropathy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-696d4aa2c30af918"><span>Harrison Review</span> Expected diagnostic laboratory abnormality in thrombotic thrombocytopenic purpura</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e55475f0e9149297"><span>Harrison Review</span> Most likely glomerular diagnosis in obesity-related nephrotic-range proteinuria</a></p>
 
 <details class="study-self-check" data-check-key="h319:recall-1"><summary>A 74-year-old woman develops periorbital and leg edema with albumin 2.1 g/dL, hyperlipidemia, and 3+ dipstick proteinuria after ibuprofen and diclofenac. What is the next diagnostic step, and why?</summary>
 

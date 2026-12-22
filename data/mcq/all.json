@@ -74161,16 +74161,16 @@
     "q": "בן 84 עם קיהיון ופרקינסוניזם נקבע כחולה הנוטה למות. הוא משתעל בארוחות ואוכל כמחצית מהמנה הרגילה. הבליעה טרם נבדקה ומשקלו יציב. לפני החלטה על שינוי דרך ההזנה, מה נדרש מהצוות?",
     "o": [
       "הערכת בליעה והערכת הצרכים התזונתיים",
-      "חישוב החסר לפי גודל המנה שהוגשה",
-      "הסתמכות על יציבות המשקל להמשך כרגיל",
-      "מעבר למחית המקובלת במחלקה"
+      "הערכה תזונתית והערכת בריאות הפה",
+      "הערכה תזונתית ומעקב אחר המשקל",
+      "הערכת בליעה ומעבר מיידי למחית"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**שיעור המנה שנאכל אינו מלמד לבדו אם הצרכים התזונתיים מתמלאים. יש להעריך גם את בטיחות הבליעה ולהתאים את אופן ההאכלה למטופל.**\n\n**א. הערכת בליעה והערכת הצרכים התזונתיים.** קלינאית תקשורת תעריך את הבליעה ותזונאית תעריך את כמות המזון והנוזלים הדרושה, כדי להתאים את ההאכלה.\n**ב. חישוב החסר לפי גודל המנה שהוגשה.** גם מנות קטנות עשויות לספק את הצריכה הנדרשת, ולכן כמות האוכל שנשארה בצלחת אינה מדד מספק.\n**ג. הסתמכות על יציבות המשקל להמשך כרגיל.** משקל יציב אינו מברר אם השיעול קשור לקושי בבליעה ואינו מחליף הערכת בליעה מקצועית.\n**ד. מעבר למחית המקובלת במחלקה.** מרקם המזון נקבע לפי מצבו של כל מטופל, ולכן תפריט אחיד אינו תחליף לבירור אישי.\n\nמלכודת: יציבות המשקל עשויה להרגיע את הצוות, אבל היא אינה מספקת מידע על בטיחות הבליעה בעת שיעול בארוחה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 4–6 והחלטות ה׳–ז׳, עמ׳ 3, 5.",
+    "explanation": "**שיעור המנה שנאכל אינו מלמד לבדו אם הצרכים התזונתיים מתמלאים. יש להעריך גם את בטיחות הבליעה ולהתאים את אופן ההאכלה למטופל.**\n\n**א. הערכת בליעה והערכת הצרכים התזונתיים.** קלינאית תקשורת תעריך את הבליעה ותזונאית תעריך את כמות המזון והנוזלים הדרושה, כדי להתאים את ההאכלה.\n**ב. הערכה תזונתית והערכת בריאות הפה.** השיעול בארוחות מחייב גם הערכת בליעה של קלינאית תקשורת, והיא חסרה כאן.\n**ג. הערכה תזונתית ומעקב אחר המשקל.** משקל יציב אינו מברר אם השיעול קשור לקושי בבליעה ואינו מחליף הערכת בליעה מקצועית.\n**ד. הערכת בליעה ומעבר מיידי למחית.** מרקם המזון נקבע לפי מצבו של כל מטופל, ולכן תפריט אחיד אינו תחליף לבירור אישי.\n\nמלכודת: יציבות המשקל עשויה להרגיע את הצוות, אבל היא אינה מספקת מידע על בטיחות הבליעה בעת שיעול בארוחה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 4–6 והחלטות ה׳–ז׳, עמ׳ 3, 5.",
     "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 4–6 והחלטות ה׳–ז׳, עמ׳ 3, 5",
     "images": [],
     "topic": 34,
@@ -74182,9 +74182,9 @@
       "source": "משרד הבריאות",
       "locator": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 4–6 והחלטות ה׳–ז׳, עמ׳ 3, 5",
       "outcome": "VERIFIED",
-      "release": "practice-cover-17",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:30:19+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "optionRationales": [
       [
@@ -74198,21 +74198,21 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". חישוב החסר לפי גודל המנה שהוגשה.** גם מנות קטנות עשויות לספק את הצריכה הנדרשת, ולכן כמות האוכל שנשארה בצלחת אינה מדד מספק."
+          "body": ". הערכה תזונתית והערכת בריאות הפה.** השיעול בארוחות מחייב גם הערכת בליעה של קלינאית תקשורת, והיא חסרה כאן."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". הסתמכות על יציבות המשקל להמשך כרגיל.** משקל יציב אינו מברר אם השיעול קשור לקושי בבליעה ואינו מחליף הערכת בליעה מקצועית."
+          "body": ". הערכה תזונתית ומעקב אחר המשקל.** משקל יציב אינו מברר אם השיעול קשור לקושי בבליעה ואינו מחליף הערכת בליעה מקצועית."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". מעבר למחית המקובלת במחלקה.** מרקם המזון נקבע לפי מצבו של כל מטופל, ולכן תפריט אחיד אינו תחליף לבירור אישי."
+          "body": ". הערכת בליעה ומעבר מיידי למחית.** מרקם המזון נקבע לפי מצבו של כל מטופל, ולכן תפריט אחיד אינו תחליף לבירור אישי."
         }
       ]
     ],
@@ -76483,17 +76483,17 @@
     "kind": "practice",
     "q": "An 84-year-old with recurrent falls has reduced her nightly lorazepam dose by half. Further reductions repeatedly provoke severe withdrawal despite slowing the taper. She is stable at this dose and declines another reduction. She also gets dizzy on standing. Which plan is reasonable?",
     "o": [
-      "Replace lorazepam with bedtime zolpidem",
-      "Restore the original dose for stability",
-      "Continue reductions despite the symptoms",
-      "Maintain the lower dose and review risks"
+      "Hold this dose and add bedtime zolpidem",
+      "Return to the full dose and taper more slowly",
+      "Switch to diazepam and resume the taper",
+      "Hold this dose and review her dizziness"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**A partial taper can be maintained when further reductions cause disproportionate harm. Reassess the remaining drug risk and address postural symptoms now.**\n\n**A. Replace lorazepam with bedtime zolpidem.** Zolpidem also increases fall risk and does not address her postural symptoms or the difficulty of benzodiazepine withdrawal.\n**B. Restore the original dose for stability.** She is already stable at the reduced dose. Returning to the original amount increases exposure without a current withdrawal indication.\n**C. Continue reductions despite the symptoms.** Repeated severe symptoms despite slowing justify reconsidering the goal of complete withdrawal. A partial taper is a legitimate outcome.\n**D. Maintain the lower dose and review risks.** The tolerated lower dose preserves progress without forcing further withdrawal. Review medicines and volume status as contributors to dizziness.\n\nTrap: Restoring the original dose sacrifices a tolerated reduction when the problem arose only during attempts to taper further.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639, 641 and AGS Beers Criteria 2023, Table 2, Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, Adjusting the Taper Strategy, and AHA scientific statement 2024, Practical Steps to Manage Orthostatic Hypotension.",
+    "explanation": "**A partial taper can be maintained when further reductions cause disproportionate harm. Reassess the remaining drug risk and address postural symptoms now.**\n\n**A. Hold this dose and add bedtime zolpidem.** Zolpidem also increases fall risk and does not address her postural symptoms or the difficulty of benzodiazepine withdrawal.\n**B. Return to the full dose and taper more slowly.** She is already stable at the reduced dose. Returning to the original amount increases exposure without a current withdrawal indication.\n**C. Switch to diazepam and resume the taper.** A longer-acting drug can be considered for a taper, but she declines another reduction. Older adults also clear long-acting agents more slowly.\n**D. Hold this dose and review her dizziness.** The tolerated lower dose preserves progress without forcing further withdrawal. Review medicines and volume status as contributors to dizziness.\n\nTrap: Restoring the original dose sacrifices a tolerated reduction when the problem arose only during attempts to taper further.\n\nReference · Hazzard 8e, Ch. 43, pp. 634, 639, 641 and AGS Beers Criteria 2023, Table 2, Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, Adjusting the Taper Strategy, and AHA scientific statement 2024, Practical Steps to Manage Orthostatic Hypotension.",
     "ref": "Hazzard 8e, Ch. 43, pp. 634, 639, 641 and AGS Beers Criteria 2023, Table 2, Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, Adjusting the Taper Strategy, and AHA scientific statement 2024, Practical Steps to Manage Orthostatic Hypotension",
     "images": [],
     "topic": 4,
@@ -76505,37 +76505,37 @@
       "source": "Hazzard 8e and AGS Beers Criteria 2023",
       "locator": "Ch. 43, pp. 634, 639, 641 and AGS Beers Criteria 2023, Table 2, Joint Clinical Practice Guideline on Benzodiazepine Tapering 2025, Adjusting the Taper Strategy, and AHA scientific statement 2024, Practical Steps to Manage Orthostatic Hypotension",
       "outcome": "VERIFIED",
-      "release": "practice-cover-14",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:11:06+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Replace lorazepam with bedtime zolpidem.** Zolpidem also increases fall risk and does not address her postural symptoms or the difficulty of benzodiazepine withdrawal."
+          "body": ". Hold this dose and add bedtime zolpidem.** Zolpidem also increases fall risk and does not address her postural symptoms or the difficulty of benzodiazepine withdrawal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Restore the original dose for stability.** She is already stable at the reduced dose. Returning to the original amount increases exposure without a current withdrawal indication."
+          "body": ". Return to the full dose and taper more slowly.** She is already stable at the reduced dose. Returning to the original amount increases exposure without a current withdrawal indication."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue reductions despite the symptoms.** Repeated severe symptoms despite slowing justify reconsidering the goal of complete withdrawal. A partial taper is a legitimate outcome."
+          "body": ". Switch to diazepam and resume the taper.** A longer-acting drug can be considered for a taper, but she declines another reduction. Older adults also clear long-acting agents more slowly."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Maintain the lower dose and review risks.** The tolerated lower dose preserves progress without forcing further withdrawal. Review medicines and volume status as contributors to dizziness."
+          "body": ". Hold this dose and review her dizziness.** The tolerated lower dose preserves progress without forcing further withdrawal. Review medicines and volume status as contributors to dizziness."
         }
       ]
     ],
@@ -111216,15 +111216,15 @@
     "o": [
       "Plan help before leaving the table",
       "Seat her in a low reclining chair",
-      "Fasten the belt during busy shifts",
-      "Keep her seated until she calls"
+      "Use a chair alarm during busy shifts",
+      "Keep her frame beside her chair"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Avoid physical restraints for fall prevention. Plan supported opportunities to stand and walk within her daily routine, addressing the predictable circumstances of her falls.**\n\n**A. Plan help before leaving the table.** Predictable staff support can preserve mobility while addressing risk at the time she tends to rise. Incorporate supervised activity into her routine.\n**B. Seat her in a low reclining chair.** Choosing seating deliberately difficult to leave can function as a restraint. It does not provide safe opportunities to stand or walk.\n**C. Fasten the belt during busy shifts.** A lap belt used to prevent standing is a physical restraint. Staffing pressure does not establish a fall-prevention indication.\n**D. Keep her seated until she calls.** Her impulsive rising makes reliance on a request for help unreliable. Planned assistance offers a safer way to remain active.\n\nTrap: A low reclining chair may seem less restrictive than a belt, but deliberately preventing her from getting up also limits independent movement.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641 and World Falls Guidelines 2022, Falls in care homes, and NICE NG249, recommendations 1.3.24 and 1.3.25.",
+    "explanation": "**Avoid physical restraints for fall prevention. Plan supported opportunities to stand and walk within her daily routine, addressing the predictable circumstances of her falls.**\n\n**A. Plan help before leaving the table.** Predictable staff support can preserve mobility while addressing risk at the time she tends to rise. Incorporate supervised activity into her routine.\n**B. Seat her in a low reclining chair.** Choosing seating deliberately difficult to leave can function as a restraint. It does not provide safe opportunities to stand or walk.\n**C. Use a chair alarm during busy shifts.** Research does not support chair alarms for preventing falls, and she needs a helper beside her before she stands up.\n**D. Keep her frame beside her chair.** She walks safely with a helper, so a frame within reach would not make rising alone safe. Planned assistance offers a safer way to remain active.\n\nTrap: A low reclining chair may seem less restrictive than a belt, but deliberately preventing her from getting up also limits independent movement.\n\nReference · Hazzard 8e, Ch. 43, pp. 637, 641 and World Falls Guidelines 2022, Falls in care homes, and NICE NG249, recommendations 1.3.24 and 1.3.25.",
     "ref": "Hazzard 8e, Ch. 43, pp. 637, 641 and World Falls Guidelines 2022, Falls in care homes, and NICE NG249, recommendations 1.3.24 and 1.3.25",
     "images": [],
     "topic": 4,
@@ -111236,9 +111236,9 @@
       "source": "Hazzard 8e and World Falls Guidelines 2022",
       "locator": "Ch. 43, pp. 637, 641 and World Falls Guidelines 2022, Falls in care homes, and NICE NG249, recommendations 1.3.24 and 1.3.25",
       "outcome": "VERIFIED",
-      "release": "practice-cover-14",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T01:03:47+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "optionRationales": [
       [
@@ -111259,14 +111259,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Fasten the belt during busy shifts.** A lap belt used to prevent standing is a physical restraint. Staffing pressure does not establish a fall-prevention indication."
+          "body": ". Use a chair alarm during busy shifts.** Research does not support chair alarms for preventing falls, and she needs a helper beside her before she stands up."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Keep her seated until she calls.** Her impulsive rising makes reliance on a request for help unreliable. Planned assistance offers a safer way to remain active."
+          "body": ". Keep her frame beside her chair.** She walks safely with a helper, so a frame within reach would not make rising alone safe. Planned assistance offers a safer way to remain active."
         }
       ]
     ],
@@ -114834,17 +114834,17 @@
     "kind": "practice",
     "q": "A 77-year-old has recurrent unexplained falls with brief loss of consciousness during head turning. Carotid sinus massage is proposed. He had a transient ischemic attack 6 weeks ago. He has recovered fully and has a normal neck examination. What should the team do?",
     "o": [
-      "Dismiss a reflex mechanism altogether",
-      "Proceed if carotid imaging is normal",
-      "Postpone this test and assess further",
-      "Proceed using continuous monitoring"
+      "Defer the massage if a bruit is heard",
+      "Perform the massage if carotid imaging is normal",
+      "Defer the massage until 3 months have passed",
+      "Perform the massage with continuous monitoring"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**A transient ischemic attack or stroke within the preceding 3 months is a contraindication to carotid sinus massage. Continue the syncope evaluation without this maneuver for now.**\n\n**A. Dismiss a reflex mechanism altogether.** Head turning remains a plausible trigger even though the provocative maneuver should be deferred.\n**B. Proceed if carotid imaging is normal.** Reassuring arterial imaging would not erase the transient ischemic attack within the preceding 3 months.\n**C. Postpone this test and assess further.** Six weeks falls within the 3-month exclusion period despite complete clinical recovery.\n**D. Proceed using continuous monitoring.** Monitoring is normally necessary but does not remove the recent cerebrovascular contraindication.\n\nTrap: Continuous monitoring can detect the reflex response but cannot remove the contraindication imposed by a recent transient ischemic attack.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM.",
+    "explanation": "**A transient ischemic attack or stroke within the preceding 3 months is a contraindication to carotid sinus massage. Continue the syncope evaluation without this maneuver for now.**\n\n**A. Defer the massage if a bruit is heard.** A bruit calls for a careful assessment of stroke risk. A normal neck examination does not cancel an attack 6 weeks ago.\n**B. Perform the massage if carotid imaging is normal.** Reassuring arterial imaging would not erase the transient ischemic attack within the preceding 3 months.\n**C. Defer the massage until 3 months have passed.** Six weeks falls within the 3-month exclusion period despite complete clinical recovery.\n**D. Perform the massage with continuous monitoring.** Monitoring is normally necessary but does not remove the recent cerebrovascular contraindication.\n\nTrap: Continuous monitoring can detect the reflex response but cannot remove the contraindication imposed by a recent transient ischemic attack.\n\nReference · Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM.",
     "ref": "Hazzard 8e, Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM",
     "images": [],
     "topic": 4,
@@ -114859,37 +114859,37 @@
       "source": "Hazzard 8e and de Lange et al.",
       "locator": "Ch. 45, pp. 669, 672 and de Lange et al., Carotid sinus massage scientific statement 2026, PMC13461681, Contraindications to CSM",
       "outcome": "VERIFIED",
-      "release": "practice-cover-15",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:15:22+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Dismiss a reflex mechanism altogether.** Head turning remains a plausible trigger even though the provocative maneuver should be deferred."
+          "body": ". Defer the massage if a bruit is heard.** A bruit calls for a careful assessment of stroke risk. A normal neck examination does not cancel an attack 6 weeks ago."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Proceed if carotid imaging is normal.** Reassuring arterial imaging would not erase the transient ischemic attack within the preceding 3 months."
+          "body": ". Perform the massage if carotid imaging is normal.** Reassuring arterial imaging would not erase the transient ischemic attack within the preceding 3 months."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Postpone this test and assess further.** Six weeks falls within the 3-month exclusion period despite complete clinical recovery."
+          "body": ". Defer the massage until 3 months have passed.** Six weeks falls within the 3-month exclusion period despite complete clinical recovery."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Proceed using continuous monitoring.** Monitoring is normally necessary but does not remove the recent cerebrovascular contraindication."
+          "body": ". Perform the massage with continuous monitoring.** Monitoring is normally necessary but does not remove the recent cerebrovascular contraindication."
         }
       ]
     ],
@@ -222446,19 +222446,19 @@
     "id": "mcq-b2e7909ca027f47ca334c142",
     "sourceIndex": 3529,
     "kind": "practice",
-    "q": "A 78-year-old with dysphagia after stroke develops passive oily soiling after adding oral mineral oil for constipation. She passes soft formed stools and examination and imaging exclude impaction. Which interpretation should guide the bowel regimen?",
+    "q": "A 78-year-old with dysphagia after stroke develops passive oily soiling after adding oral mineral oil for constipation. She passes soft formed stools and examination and imaging exclude impaction. What is the best next step?",
     "o": [
-      "A smaller oral dose resolves the risk",
-      "The lubricant warrants withdrawal",
-      "Soiling supports increasing laxatives",
-      "The stroke warrants continued lubrication"
+      "Halve the mineral oil dose",
+      "Stop the mineral oil",
+      "Increase the laxative dose",
+      "Search for fecal impaction"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Oral mineral oil can contribute to fecal leakage and carries an aspiration risk. Discontinue it and review safer options for constipation.**\n\n**A. A smaller oral dose resolves the risk.** Reducing exposure may improve soiling but does not remove the risk of aspirating mineral oil.\n**B. The lubricant warrants withdrawal.** The temporal association and absence of loading favor a laxative effect, with additional pulmonary risk from swallowing the oil.\n**C. Soiling supports increasing laxatives.** Escalation could address overflow from impaction, which the examination and imaging have excluded here.\n**D. The stroke warrants continued lubrication.** Neurological impairment can contribute to leakage, but dysphagia increases concern about aspiration of an oral lubricant.\n\nTrap: Increasing laxatives might help true overflow, but the absence of impaction and onset after starting a lubricant point toward a medication effect.\n\nReference · Hazzard 8e, Ch. 87, pp. 1363, 1374 and American Geriatrics Society Beers Criteria 2023, Table 2, oral mineral oil.",
+    "explanation": "**Oral mineral oil can contribute to fecal leakage and carries an aspiration risk. Discontinue it and review safer options for constipation.**\n\n**A. Halve the mineral oil dose.** Reducing exposure may improve soiling but does not remove the risk of aspirating mineral oil.\n**B. Stop the mineral oil.** The temporal association and absence of loading favor a laxative effect, with additional pulmonary risk from swallowing the oil.\n**C. Increase the laxative dose.** Escalation could address overflow from impaction, which the examination and imaging have excluded here.\n**D. Search for fecal impaction.** Overflow from impaction can cause passive leakage and must be ruled out. Examination and imaging have already done that here.\n\nTrap: Increasing laxatives might help true overflow, but the absence of impaction and onset after starting a lubricant point toward a medication effect.\n\nReference · Hazzard 8e, Ch. 87, pp. 1363, 1374 and American Geriatrics Society Beers Criteria 2023, Table 2, oral mineral oil.",
     "ref": "Hazzard 8e, Ch. 87, pp. 1363, 1374 and American Geriatrics Society Beers Criteria 2023, Table 2, oral mineral oil",
     "images": [],
     "topic": 11,
@@ -222470,37 +222470,38 @@
       "source": "Hazzard 8e and American Geriatrics Society Beers Criteria 2023",
       "locator": "Ch. 87, pp. 1363, 1374 and American Geriatrics Society Beers Criteria 2023, Table 2, oral mineral oil",
       "outcome": "VERIFIED",
-      "release": "practice-cover-13",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:07:07+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". A smaller oral dose resolves the risk.** Reducing exposure may improve soiling but does not remove the risk of aspirating mineral oil."
+          "body": ". Halve the mineral oil dose.** Reducing exposure may improve soiling but does not remove the risk of aspirating mineral oil."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The lubricant warrants withdrawal.** The temporal association and absence of loading favor a laxative effect, with additional pulmonary risk from swallowing the oil."
+          "body": ". Stop the mineral oil.** The temporal association and absence of loading favor a laxative effect, with additional pulmonary risk from swallowing the oil."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Soiling supports increasing laxatives.** Escalation could address overflow from impaction, which the examination and imaging have excluded here."
+          "body": ". Increase the laxative dose.** Escalation could address overflow from impaction, which the examination and imaging have excluded here."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The stroke warrants continued lubrication.** Neurological impairment can contribute to leakage, but dysphagia increases concern about aspiration of an oral lubricant."
+          "body": ". Search for fecal impaction.** Overflow from impaction can cause passive leakage and must be ruled out. Examination and imaging have already done that here."
         }
       ]
     ],
@@ -251005,19 +251006,19 @@
     "id": "mcq-2e93d7899b1c2036b45aa3c5",
     "sourceIndex": 4696,
     "kind": "practice",
-    "q": "A 74-year-old has sudden compelling urges, frequent small voids and nocturia but reaches the toilet dry. She drinks strong coffee throughout the day. Urinalysis is normal and an effortless void leaves 30 mL. Which statement best guides initial care?",
+    "q": "A 74-year-old has sudden compelling urges, frequent small voids and nocturia but reaches the toilet dry. She drinks strong coffee throughout the day. Urinalysis is normal and an effortless void leaves 30 mL. What is the best first step?",
     "o": [
-      "Treatment can wait until urine loss",
-      "Reducing caffeine is reasonable",
-      "Retention best explains her frequency",
-      "Urodynamic confirmation comes first"
+      "Arrange urodynamic testing",
+      "Cut back on her coffee",
+      "Treat a urinary infection",
+      "Teach intermittent catheterization"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Overactive bladder can cause disabling urgency without leakage. A trial of caffeine reduction and bladder training is appropriate after an uncomplicated assessment.**\n\n**A. Treatment can wait until urine loss.** Bothersome urgency and frequency merit attention despite preserved continence.\n**B. Reducing caffeine is reasonable.** Caffeine can aggravate bladder symptoms and reducing it can help even when urgency occurs without leakage.\n**C. Retention best explains her frequency.** A residual of 30 mL after voiding without straining is below 100 mL and generally indicates adequate emptying.\n**D. Urodynamic confirmation comes first.** The clinical syndrome does not require routine urodynamics in an uncomplicated presentation.\n\nTrap: Waiting for urine loss overlooks that urgency itself can cause substantial disability before accidents begin.\n\nReference · Hazzard 8e, Ch. 47, pp. 699, 703, 704, 707 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statements 5, 6 and 11, and NICE NG123, recommendation 1.4.1.",
+    "explanation": "**Overactive bladder can cause disabling urgency without leakage. A trial of caffeine reduction and bladder training is appropriate after an uncomplicated assessment.**\n\n**A. Arrange urodynamic testing.** An uncomplicated presentation does not need routine urodynamic testing. It has a place when the diagnosis is uncertain.\n**B. Cut back on her coffee.** Caffeine can aggravate bladder symptoms and reducing it can help even when urgency occurs without leakage.\n**C. Treat a urinary infection.** Her normal urinalysis argues against infection. Nitrites or leukocyte esterase would call for a culture and treatment of a confirmed infection.\n**D. Teach intermittent catheterization.** A residual of 30 mL after voiding without straining is below 100 mL and generally indicates adequate emptying.\n\nTrap: Urodynamic testing looks thorough, but an uncomplicated presentation can start with behavioral treatment without it.\n\nReference · Hazzard 8e, Ch. 47, pp. 699, 703, 704, 707 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statements 5, 6 and 11, and NICE NG123, recommendation 1.4.1.",
     "ref": "Hazzard 8e, Ch. 47, pp. 699, 703, 704, 707 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statements 5, 6 and 11, and NICE NG123, recommendation 1.4.1",
     "images": [],
     "topic": 11,
@@ -251031,9 +251032,9 @@
       "source": "Hazzard 8e and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024",
       "locator": "Ch. 47, pp. 699, 703, 704, 707 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statements 5, 6 and 11, and NICE NG123, recommendation 1.4.1",
       "outcome": "VERIFIED",
-      "release": "practice-cover-13",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:07:07+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "content_changed": true,
     "optionRationales": [
@@ -251041,28 +251042,28 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Treatment can wait until urine loss.** Bothersome urgency and frequency merit attention despite preserved continence."
+          "body": ". Arrange urodynamic testing.** An uncomplicated presentation does not need routine urodynamic testing. It has a place when the diagnosis is uncertain."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Reducing caffeine is reasonable.** Caffeine can aggravate bladder symptoms and reducing it can help even when urgency occurs without leakage."
+          "body": ". Cut back on her coffee.** Caffeine can aggravate bladder symptoms and reducing it can help even when urgency occurs without leakage."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Retention best explains her frequency.** A residual of 30 mL after voiding without straining is below 100 mL and generally indicates adequate emptying."
+          "body": ". Treat a urinary infection.** Her normal urinalysis argues against infection. Nitrites or leukocyte esterase would call for a culture and treatment of a confirmed infection."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Urodynamic confirmation comes first.** The clinical syndrome does not require routine urodynamics in an uncomplicated presentation."
+          "body": ". Teach intermittent catheterization.** A residual of 30 mL after voiding without straining is below 100 mL and generally indicates adequate emptying."
         }
       ]
     ],
@@ -251091,7 +251092,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting for urine loss overlooks that urgency itself can cause substantial disability before accidents begin.\n\nReference · Hazzard 8e, Ch. 47, pp. 699, 703, 704, 707 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statements 5, 6 and 11, and NICE NG123, recommendation 1.4.1."
+        "text": "\nTrap: Urodynamic testing looks thorough, but an uncomplicated presentation can start with behavioral treatment without it.\n\nReference · Hazzard 8e, Ch. 47, pp. 699, 703, 704, 707 and AUA/SUFU Guideline on Idiopathic Overactive Bladder 2024, statements 5, 6 and 11, and NICE NG123, recommendation 1.4.1."
       }
     ]
   },
@@ -368486,9 +368487,7 @@
     "sourceLine": "Harrison 22e review question · Harrison ch. 397, Thyroid Nodular Disease and Thyroid Cancer",
     "ref": "Harrison 22e, Ch. 397, pp. 3048–3049, Approach to the Patient with Thyroid Nodules and Figure 397-6",
     "explanation": "**A benign aspirate from a nodule with a highly suspicious ultrasound pattern warrants repeat ultrasound-guided aspiration because the first sample may have missed a malignancy.**\n\n**A. Ultrasound surveillance alone.** A benign specimen with a lower suspicion pattern would support surveillance, whereas this nodule remains highly suspicious.\n**B. Molecular testing of the sample.** Molecular profiling can clarify indeterminate cytology, but her sample was diagnostic and classified as benign.\n**C. Repeat image-guided aspiration.** Her nodule exceeds the 1 cm sampling threshold for the highest suspicion pattern. Discordance with the benign specimen justifies another sample.\n**D. Radionuclide thyroid imaging.** Suppression of thyroid-stimulating hormone would prompt functional imaging for an autonomous nodule, whereas her hormone result is normal.\n\nTrap: Ultrasound surveillance alone is appealing after benign cytology, but the highest suspicion imaging pattern raises the chance of a sampling error.\n\nReference · Harrison 22e, Ch. 397, pp. 3048–3049, Approach to the Patient with Thyroid Nodules and Figure 397-6.",
-    "images": [
-      "data/mcq/images/683bc379f53a23fa874f.jpg"
-    ],
+    "images": [],
     "topic": 23,
     "law": false,
     "chapter": "ima-harrison-22e-ch397",
@@ -368566,7 +368565,6 @@
       "changedAt": "2026-12-16T04:21:03+00:00"
     },
     "content_changed": true,
-    "stemImageCount": 0,
     "studyChapter": "98"
   },
   {
@@ -435847,9 +435845,7 @@
     "sourceLine": "Harrison 22e review question · Harrison ch. 459, Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
     "ref": "Harrison 22e, Ch. 459, pp. 3630–3631, Figure 459-2 and Other Immunotherapies",
     "explanation": "**Mycophenolate is a long-term steroid-sparing option for generalized myasthenia. Concurrent allopurinol makes azathioprine hazardous.**\n\n**A. Start mycophenolate.** Mycophenolate offers steroid sparing while avoiding the marrow toxicity of combining azathioprine with her essential allopurinol. It also avoids the risk of aggravating resistant hypertension with cyclosporine.\n**B. Start azathioprine.** This can reduce prednisone requirements. Allopurinol interferes with its breakdown and can precipitate severe marrow suppression.\n**C. Start cyclosporine.** A calcineurin inhibitor could suit someone with controlled pressure, but this drug can worsen her resistant hypertension.\n**D. Start rituximab.** Antibodies against muscle-specific kinase would strongly favor this drug, whereas her antibodies target the acetylcholine receptor.\n**E. Start cyclophosphamide.** This is reserved for refractory disease, whereas she has yet to try a conventional steroid-sparing agent.\n\nTrap: Azathioprine is an established way to spare prednisone, but ongoing allopurinol makes the usual regimen unsafe.\n\nReference · Harrison 22e, Ch. 459, pp. 3630–3631, Figure 459-2 and Other Immunotherapies.",
-    "images": [
-      "data/mcq/images/2fdc46a9125743384b79.jpg"
-    ],
+    "images": [],
     "topic": 56,
     "law": false,
     "chapter": "ima-harrison-22e-ch459",
@@ -435929,7 +435925,6 @@
         }
       ]
     ],
-    "stemImageCount": 0,
     "studyChapter": "63",
     "content_changed": true,
     "sourceChecked": {
@@ -436519,9 +436514,7 @@
     "sourceLine": "Harrison 22e review question · Harrison ch. 437, Introduction to Cerebrovascular Diseases",
     "ref": "Harrison 22e, Chs. 437 and 438, pp. 3429, 3437, 3440–3443, Table 438-1. Alamowitch et al., European Stroke Journal 2023, expedited recommendation on tenecteplase for large vessel occlusion",
     "explanation": "**A disabling large-vessel stroke within 4.5 hours warrants intravenous thrombolysis in an eligible patient proceeding to thrombectomy. Tenecteplase can be given as a single bolus.**\n\n**A. Give intravenous tenecteplase.** The dose is 0.25 mg/kg up to 25 mg. At 95 minutes his pressure is within the limit for thrombolysis.\n**B. Lower arterial pressure first.** Persistent pressure above 185/110 mm Hg would require correction before thrombolysis, whereas both readings are below that threshold.\n**C. Start dual antiplatelet therapy.** This could suit a minor nondisabling ischemic stroke, whereas his aphasia and hemiplegia are disabling.\n**D. Begin intravenous heparin.** Anticoagulation would fit cerebral venous thrombosis, but angiography identifies a proximal arterial occlusion.\n**E. Obtain perfusion imaging first.** Tissue selection can guide late thrombectomy decisions at 6 to 24 hours, but this patient presents early with an established target.\n\nTrap: Lowering arterial pressure first can look attractive at 182/106 mm Hg, but neither component exceeds the pretreatment limit.\n\nReference · Harrison 22e, Chs. 437 and 438, pp. 3429, 3437, 3440–3443, Table 438-1. Alamowitch et al., European Stroke Journal 2023, expedited recommendation on tenecteplase for large vessel occlusion.",
-    "images": [
-      "data/mcq/images/8e7711dd2bfa450b5f30.jpg"
-    ],
+    "images": [],
     "topic": 20,
     "law": false,
     "chapter": "ima-harrison-22e-ch437",
@@ -436611,7 +436604,6 @@
       "outcome": "VERIFIED",
       "changedAt": "2026-12-16T04:13:13+00:00"
     },
-    "stemImageCount": 0,
     "studyChapter": "62"
   },
   {
@@ -500645,17 +500637,17 @@
     "kind": "practice",
     "q": "An 84-year-old care home resident who normally transfers independently suddenly needs two helpers. Glucose readings since breakfast were 276, 165 and 282 mg/dL. He is alert, afebrile and eating normally. What should the nurse do about this pattern?",
     "o": [
-      "Report the functional decline now",
-      "Call if food intake deteriorates",
-      "Wait for sustained hyperglycemia",
-      "Await a higher peak before reporting"
+      "Call the treating clinician promptly",
+      "Recheck his glucose before dinner",
+      "Give a correction dose of insulin",
+      "Arrange a physiotherapy review"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-    "explanation": "**Promptly notify the treating clinician when repeated hyperglycemia accompanies a significant clinical change. Two readings above 250 mg/dL within 24 hours qualify even with an intervening normal result.**\n\n**A. Report the functional decline now.** The loss of transfer ability is significant and accompanies two values above 250 mg/dL within a day.\n**B. Call if food intake deteriorates.** Poor intake can justify a call, but the change in mobility already meets the clinical part of the alert.\n**C. Wait for sustained hyperglycemia.** Consistent elevation is a separate trigger, whereas the new functional decline warrants action despite the intervening reading.\n**D. Await a higher peak before reporting.** The criterion above 300 mg/dL on two consecutive days is unnecessary when clinical status has changed.\n\nTrap: Waiting for sustained hyperglycemia overlooks a resident whose change in function warrants prompt medical review.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15.",
+    "explanation": "**Promptly notify the treating clinician when repeated hyperglycemia accompanies a significant clinical change. Two readings above 250 mg/dL within 24 hours qualify even with an intervening normal result.**\n\n**A. Call the treating clinician promptly.** The loss of transfer ability is significant and accompanies two values above 250 mg/dL within a day.\n**B. Recheck his glucose before dinner.** A recheck suits a high reading without a change in clinical status. Two values above 250 mg/dL within 24 hours with a functional decline call for contact.\n**C. Give a correction dose of insulin.** Insulin could lower the next reading but would leave the significant change in his clinical status unreported.\n**D. Arrange a physiotherapy review.** Therapy may help him later, but a sudden decline with two values above 250 mg/dL calls for medical contact first.\n\nTrap: Rechecking his glucose before dinner seems enough, but a change in function with two values above 250 mg/dL warrants prompt medical review.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15",
     "images": [],
     "topic": 22,
@@ -500669,37 +500661,37 @@
       "source": "American Diabetes Association",
       "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15",
       "outcome": "VERIFIED",
-      "release": "practice-cover-11",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:56:57+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Report the functional decline now.** The loss of transfer ability is significant and accompanies two values above 250 mg/dL within a day."
+          "body": ". Call the treating clinician promptly.** The loss of transfer ability is significant and accompanies two values above 250 mg/dL within a day."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Call if food intake deteriorates.** Poor intake can justify a call, but the change in mobility already meets the clinical part of the alert."
+          "body": ". Recheck his glucose before dinner.** A recheck suits a high reading without a change in clinical status. Two values above 250 mg/dL within 24 hours with a functional decline call for contact."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Wait for sustained hyperglycemia.** Consistent elevation is a separate trigger, whereas the new functional decline warrants action despite the intervening reading."
+          "body": ". Give a correction dose of insulin.** Insulin could lower the next reading but would leave the significant change in his clinical status unreported."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Await a higher peak before reporting.** The criterion above 300 mg/dL on two consecutive days is unnecessary when clinical status has changed."
+          "body": ". Arrange a physiotherapy review.** Therapy may help him later, but a sudden decline with two values above 250 mg/dL calls for medical contact first."
         }
       ]
     ],
@@ -500728,7 +500720,7 @@
         ]
       },
       {
-        "text": "\nTrap: Waiting for sustained hyperglycemia overlooks a resident whose change in function warrants prompt medical review.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15."
+        "text": "\nTrap: Rechecking his glucose before dinner seems enough, but a change in function with two values above 250 mg/dL warrants prompt medical review.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15."
       }
     ],
     "content_changed": true
@@ -500836,14 +500828,14 @@
       "Reduce basal insulin and monitor",
       "Stop insulin until meals resume",
       "Keep basal insulin at its current dose",
-      "Use rapid insulin for symptoms alone"
+      "Reduce basal insulin and add mealtime doses"
     ],
     "c": 0,
     "accepted": [
       0
     ],
     "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
-    "explanation": "**Prevent hypoglycemia first in organ failure. With declining intake, reduce insulin in type 1 diabetes while preserving basal coverage.**\n\n**A. Reduce basal insulin and monitor.** Morning readings below 70 mg/dL justify reducing the dose while retaining insulin to prevent acute complications.\n**B. Stop insulin until meals resume.** Even when intake falls, type 1 diabetes with organ failure requires continued insulin at a suitable reduced dose.\n**C. Keep basal insulin at its current dose.** Repeated readings of 65 mg/dL cross the 70 mg/dL hypoglycemia threshold and call for adjustment.\n**D. Use rapid insulin for symptoms alone.** Intermittent treatment of symptomatic highs would remove the ongoing basal coverage needed in type 1 diabetes.\n\nTrap: Stopping insulin until meals resume seems protective against further lows but exposes a person with type 1 diabetes to acute metabolic complications.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, End-of-Life Care, PDF p. 16, and Hazzard 8e, p. 1586.",
+    "explanation": "**Prevent hypoglycemia first in organ failure. With declining intake, reduce insulin in type 1 diabetes while preserving basal coverage.**\n\n**A. Reduce basal insulin and monitor.** Morning readings below 70 mg/dL justify reducing the dose while retaining insulin to prevent acute complications.\n**B. Stop insulin until meals resume.** Even when intake falls, type 1 diabetes with organ failure requires continued insulin at a suitable reduced dose.\n**C. Keep basal insulin at its current dose.** Repeated readings of 65 mg/dL cross the 70 mg/dL hypoglycemia threshold and call for adjustment.\n**D. Reduce basal insulin and add mealtime doses.** He eats very little, so added mealtime insulin would raise the risk of the hypoglycemia this plan must prevent.\n\nTrap: Stopping insulin until meals resume seems protective against further lows but exposes a person with type 1 diabetes to acute metabolic complications.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2026, End-of-Life Care, PDF p. 16, and Hazzard 8e, p. 1586.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2026, End-of-Life Care, PDF p. 16, and Hazzard 8e, p. 1586",
     "images": [],
     "topic": 22,
@@ -500857,9 +500849,9 @@
       "source": "American Diabetes Association",
       "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, End-of-Life Care, PDF p. 16, and Hazzard 8e, p. 1586",
       "outcome": "VERIFIED",
-      "release": "practice-cover-11",
+      "release": "v957",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T22:56:57+00:00"
+      "changedAt": "2026-12-21T23:05:57+00:00"
     },
     "optionRationales": [
       [
@@ -500887,7 +500879,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Use rapid insulin for symptoms alone.** Intermittent treatment of symptomatic highs would remove the ongoing basal coverage needed in type 1 diabetes."
+          "body": ". Reduce basal insulin and add mealtime doses.** He eats very little, so added mealtime insulin would raise the risk of the hypoglycemia this plan must prevent."
         }
       ]
     ],
@@ -748695,7 +748687,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**A high coronary calcium score is less specific after the age of 75. In an active older man with no previous cardiovascular event, it justifies neither aspirin nor stress imaging.**\n\n**A. Continue atorvastatin and stop aspirin.** He has no cardiovascular event that aspirin would be preventing from recurring. A calcium score is less specific after the age of 75, so it does not change this balance.\n**B. Continue atorvastatin and aspirin.** Aspirin would be right for secondary prevention, for example after a myocardial infarction. He has had no event, and in healthy older adults it caused more major bleeding without prolonging disability-free survival.\n**C. Continue both drugs and arrange stress imaging.** Testing for silent coronary disease in older people who feel well is not generally recommended. Aspirin also adds bleeding risk without a clear benefit for him.\n**D. Stop aspirin and arrange stress imaging.** Stopping aspirin is right, but stress imaging is most useful when symptoms give an intermediate probability of coronary disease. He walks briskly for an hour every day with no discomfort.\n\nTrap: Continue both drugs and arrange stress imaging is tempting because the calcium score is high, but testing for silent coronary disease is not generally recommended in an older man who walks briskly for an hour a day without discomfort.\n\nReference · Hazzard 8e, Ch. 73, pp. 1120, 1137, 1140.",
+    "explanation": "**A high coronary calcium score is less specific after the age of 75. In an active older man with no previous cardiovascular event, it justifies neither aspirin nor stress imaging.**\n\n**A. Continue atorvastatin and stop aspirin.** He has no cardiovascular event that aspirin would be preventing from recurring. A calcium score is less specific after the age of 75, so it does not change this balance.\n**B. Continue atorvastatin and aspirin.** Aspirin would be right for secondary prevention, for example after a myocardial infarction. He has had no event, and in healthy older adults it caused more major bleeding without prolonging disability-free survival.\n**C. Continue both drugs and arrange stress imaging.** Testing for silent coronary disease in older people who feel well is not generally recommended. Aspirin also adds bleeding risk without a clear benefit for him.\n**D. Stop aspirin and arrange stress imaging.** Stopping aspirin is right, but stress imaging is most useful when symptoms give an intermediate probability of coronary disease. He walks briskly for an hour every day with no discomfort.\n\nTrap: Continue both drugs and arrange stress imaging is tempting because the calcium score is high, but testing for silent coronary disease is not generally recommended in an older man who walks briskly for an hour a day without discomfort.\n\nReference · Hazzard 8e, Ch. 73, p. 1120 and Ch. 74, pp. 1137, 1139–1140.",
     "ref": "Hazzard 8e, Ch. 73, p. 1120; Ch. 74, pp. 1137, 1139–1140",
     "images": [],
     "topic": 81,
@@ -748764,7 +748756,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continue both drugs and arrange stress imaging is tempting because the calcium score is high, but testing for silent coronary disease is not generally recommended in an older man who walks briskly for an hour a day without discomfort.\n\nReference · Hazzard 8e, Ch. 73, pp. 1120, 1137, 1140."
+        "text": "\nTrap: Continue both drugs and arrange stress imaging is tempting because the calcium score is high, but testing for silent coronary disease is not generally recommended in an older man who walks briskly for an hour a day without discomfort.\n\nReference · Hazzard 8e, Ch. 73, p. 1120 and Ch. 74, pp. 1137, 1139–1140."
       }
     ]
   },

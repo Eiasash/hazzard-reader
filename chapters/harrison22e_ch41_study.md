@@ -90,9 +90,6 @@ In life-threatening hemoptysis, **protect the airway and the nonbleeding lung fi
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a38c34c51c5e040a331dd488"><span>September 2024 Basic Q138</span> Preferred next intervention after airway protection in massive hemoptysis (p. 276)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-3d120d60b44ebbce0e55c23d"><span>May 2024 Basic Q117</span> Initial diagnostic test in febrile wheezing patient with small-volume hemoptysis and normal CXR (pp. 274, 276)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ee73ea858c1d1c10cde961d1"><span>June 2023 Basic Q129</span> Imaging workup in a stable 70-year-old nonsmoker with 120 mL/24 h hemoptysis and normal CXR (pp. 275–276)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8cd30f052b0be72e"><span>Harrison Review</span> Cyclical hemoptysis coinciding with menses (catamenial hemoptysis)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4ca9d5ef23e506f9"><span>Harrison Review</span> Lateral decubitus positioning and emergency management in right-lung massive hemoptysis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4328611ce004e88a"><span>Harrison Review</span> Culprit arterial circulation in cystic fibrosis and bronchiectasis hemoptysis</a></p>
 
 <details class="study-self-check" data-check-key="h41:recall-1"><summary>Which circulation causes most hemoptysis, and why does it determine the procedure of choice in massive bleeding?</summary>
 

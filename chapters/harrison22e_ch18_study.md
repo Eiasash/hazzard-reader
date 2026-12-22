@@ -123,16 +123,6 @@ Management follows a **biopsychosocial, stepped model** prioritizing nonpharmaco
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7593edb2a1e3694c0322514e"><span>May 2024 Basic Q148</span> Red-flag and structural compromise risk factors in a 75-year-old with walking-provoked radicular back pain (pp. 120, 126)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f4c1162dd8da850f"><span>Harrison Review</span> Diagnosing lumbar spinal stenosis from neurogenic claudication relieved by sitting</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-48c15466195b8e11"><span>Harrison Review</span> Identifying multiple red flags for serious spinal pathology in an older man with cancer history</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-70cd1254ddcc5734"><span>Harrison Review</span> Evidence-based first-line NSAID therapy for acute uncomplicated mechanical LBP</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-566997d2c02709ba"><span>Harrison Review</span> Avoiding bed rest in acute lumbar disk herniation with radiculopathy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-61cabc20418e5290"><span>Harrison Review</span> Resuming normal activities without routine imaging in acute uncomplicated LBP</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d550c7d9202b7b56"><span>Harrison Review</span> Localizing L5/S1 nerve root impingement via a positive straight leg raising test</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d5c6af8b216d9376"><span>Harrison Review</span> First-line pharmacotherapy in acute nonradicular LBP without red flags</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cfa6526edcef3a6c"><span>Harrison Review</span> Conservative management and activity resumption in first-episode L5/S1 sciatica</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-dd53130855906370"><span>Harrison Review</span> Reasonable nonpharmacologic treatments vs spinal manipulation in nonradicular neck pain</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-64bbb64fddb70eea"><span>Harrison Review</span> Conservative, surgical, and epidural injection roles in lumbar spinal stenosis</a></p>
 
 <details class="study-self-check" data-check-key="h18:recall-1"><summary>How do sitting and forward flexion differentiate lumbar spinal stenosis, facet joint arthritis, and discogenic pain?</summary>
 

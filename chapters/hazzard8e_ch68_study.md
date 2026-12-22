@@ -619,7 +619,7 @@ Hazzard notes patients with either HLA-B*1502 or HLA-A*3101 (most common in Sout
 
 <details class="study-self-check" data-check-key="68s:recall-11"><summary>What are the daily acetaminophen ceilings in older adults, and which NSAIDs are outright avoided?</summary>
 
-<strong>Acetaminophen maximum daily dose is 4,000 mg across all sources.</strong> Lower the daily maximum to <strong>2,000–3,000 mg</strong> in hepatic impairment or alcohol use, and <strong>avoid indomethacin and ketorolac</strong>. Per AGS Beers Criteria, avoid systemic and COX-2 NSAIDs if CrCl &lt;30 mL/min. [pp. <a href="?chapter=68#p1062">1062</a>, <a href="?chapter=68#p1063">1063</a>]
+<strong>Acetaminophen maximum daily dose is 4,000 mg, counting every product that contains it.</strong> For osteoarthritis the limit is 3 g/day. Lower the daily maximum to <strong>2,000–3,000 mg</strong> in hepatic impairment or alcohol use, and <strong>avoid indomethacin and ketorolac</strong>. Per AGS Beers Criteria, avoid systemic and COX-2 NSAIDs if CrCl &lt;30 mL/min. [pp. <a href="?chapter=68#p1062">1062</a>, <a href="?chapter=68#p1063">1063</a>]
 
 </details>
 

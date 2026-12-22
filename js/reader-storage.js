@@ -330,6 +330,20 @@ window.HazzardStorage = (() => {
       return value;
     }catch{return null;}
   }
+  // The newest safety copy still holds this record and no window removed it: the phone dropped it while the page was
+  // open. Put it back, with everything dropped alongside it, before a read or a new answer builds on an empty record.
+  let latestCopy={};
+  const removedKeys=new Set();
+  function putBack(key){
+    const dropped=name=>Object.hasOwn(latestCopy,name)&&!removedKeys.has(name)&&!retiredKeys.has(name)&&name!==HazzardMCQ.SETTINGS_KEY&&
+      localStorage.getItem(name)===null&&validRaw(name,latestCopy[name]);
+    if(!dropped(key))return null;
+    for(const name of Object.keys(latestCopy).filter(dropped)){
+      try{localStorage.setItem(name,latestCopy[name]);}catch{continue;}
+      invalidateStudyValues(name);status.restored++;
+    }
+    return localStorage.getItem(key);
+  }
   function protect(key){
     const spec=protectedStore(key);if(!spec)return false;
     const raw=localStorage.getItem(key);
@@ -337,7 +351,7 @@ window.HazzardStorage = (() => {
     if(practiceKeys.includes(key)){
       try{if(recoverPractice(key,raw))return false;}catch{/* Keep an unreadable primary when storage is full. */}
     }
-    if(raw===null){unreadable.delete(key);return false;}
+    if(raw===null){putBack(key);unreadable.delete(key);return false;}
     if(key===PLACE_KEY){
       const fixed=repairPlace(raw);
       if(fixed){
@@ -375,7 +389,7 @@ window.HazzardStorage = (() => {
   // cross-tab storage event has run.
   function readStudy(key,fallback,protectedRead=false){
     if(protectedRead&&protect(key))return structuredClone(unreadable.get(key).value);
-    const raw=localStorage.getItem(key);
+    const raw=localStorage.getItem(key)??putBack(key);
     if(raw===null)return fallback();
     if(!validRaw(key,raw))throw Error('Unavailable store: '+key);
     return studyValues.get(key).value;
@@ -704,7 +718,7 @@ window.HazzardStorage = (() => {
         store.add({version:1,at,storage,hash:digest});
         const request=store.getAll();request.onsuccess=()=>{const ordered=request.result.filter(snapshotRow).sort((a,b)=>b.at-a.at||b.id-a.id);for(const row of ordered.slice(KEEP))store.delete(row.id);};
       });
-      await indexSnapshots();
+      latestCopy=(await indexSnapshots())?.storage||{};
       status.snapshotAt=at;errors.snapshot='';notify();
     };
     try{
@@ -749,6 +763,7 @@ window.HazzardStorage = (() => {
           if(key!==HazzardMCQ.SETTINGS_KEY&&!protect(key)&&!validRaw(key,localStorage.getItem(key))){localStorage.setItem(key,raw);status.restored++;restoredKeys.add(key);}
           if(++count%8===0)await new Promise(r=>setTimeout(r,0));
         }
+        latestCopy=latest.storage;
       }
       await new Promise(r=>setTimeout(r,0));
       snapshot(); // Recovery is complete. The queued safety copy is still awaited by flush().
@@ -782,12 +797,18 @@ window.HazzardStorage = (() => {
     const protectedRemovals=change!==null&&protect(REMOVALS_KEY),previous=localStorage.getItem(REMOVALS_KEY),previousValue=protectedRemovals?structuredClone(unreadable.get(REMOVALS_KEY).value):null;
     if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=JSON.parse(change);else try{localStorage.setItem(REMOVALS_KEY,change);}catch(error){throw storageFull(error);}}
     try{localStorage.setItem(key,raw);}catch(error){if(change!==null){if(protectedRemovals)unreadable.get(REMOVALS_KEY).value=previousValue;else if(previous===null)localStorage.removeItem(REMOVALS_KEY);else localStorage.setItem(REMOVALS_KEY,previous);}throw storageFull(error);}
+    removedKeys.delete(key);
     if(study){studyValues.set(key,study);validatedRaw.set(key,raw);}
     if(owns(key))snapshot();
   }
-  function removeItem(key){if(protect(key))return;localStorage.removeItem(key);if(owns(key))snapshot();}
+  function removeItem(key){if(protect(key))return;removedKeys.add(key);localStorage.removeItem(key);if(owns(key))snapshot();}
   addEventListener('storage',async event=>{
-    if(event.storageArea===localStorage)invalidateStudyValues(event.key);
+    if(event.storageArea===localStorage){
+      invalidateStudyValues(event.key);
+      // Another window removed it on purpose; a null key is a clear.
+      if(event.newValue===null)for(const key of event.key===null?Object.keys(latestCopy):[event.key])removedKeys.add(key);
+      else removedKeys.delete(event.key);
+    }
     if(event.storageArea!==localStorage||!owns(event.key))return;
     if(event.key===PLACE_KEY&&protect(PLACE_KEY)){
       try{if(await recoverLocalPlace()){if(errors.recovery)setError('recovery','');dispatchEvent(new Event('hazzard-place-recovered'));}}

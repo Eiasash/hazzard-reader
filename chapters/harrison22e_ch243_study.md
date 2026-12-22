@@ -85,9 +85,6 @@ Evaluate every murmur across its major attributes (**timing, duration, intensity
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cc9fbd135e122510"><span>Harrison Review</span> Sex differences in cardiovascular mortality, risk factors, and exercise ECG accuracy (p. 1841)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5aa2db34b782a1c5"><span>Harrison Review</span> Next diagnostic step for an asymptomatic grade II diastolic heart murmur (pp. 1842–1843)</a></p>
-
 <details class="study-self-check" data-check-key="h243:recall-1"><summary>How do CVD mortality trends, coronary pathophysiology, and exercise ECG accuracy differ between women and men?</summary>
 
 CVD is the leading cause of death in both sexes, but absolute CVD deaths have <strong>risen in women</strong> while declining in men; <strong>inflammation, obesity, T2DM, and metabolic syndrome</strong> play larger roles in women; women more often have <strong>coronary microvascular dysfunction</strong>; and <strong>exercise ECG has lower diagnostic accuracy</strong> for epicardial obstruction in women. (Harrison 22e, p. 1841)

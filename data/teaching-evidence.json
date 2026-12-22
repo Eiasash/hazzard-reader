@@ -4075,12 +4075,6 @@
       "firstSix": "Physical dependence is indicated by symptoms",
       "sha256": "a31aa34f9a8418576d69714bb3ac874533b9d6e3a70f2ecd4a3dae5ad1580140"
     },
-    "flashcard/ch68-study-recall-11@263f32f069972251568231fa289ac8664686e09f4819bb5b97e3744ca557980f": {
-      "firstSix": "The maximum total daily dose of",
-      "locator": "p. 1062",
-      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch68-study-recall-11@4271edd098f39ded77d7da353e64ea9a4f6570b399a44bf93c6d38318d8e5a52": {
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
       "locator": "section: TABLE 6",
@@ -7541,12 +7535,6 @@
       "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
       "locator": "PDF p. 5",
       "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-0170aa2aaf8181644a16cc60/option/1@b4ffba44e1522ca0074b6df2585190f1dbf26ec74d4a3cf81e6fa545adf7e368": {
-      "firstSix": "בחולה עם קיהיון שתיאבונו ירוד ניתן",
-      "locator": "PDF p. 3",
-      "sha256": "60c2e0945f6025261875bd40379771ef13372c6ca529a3d09794e47c7bb1b48b",
       "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
     },
     "question/mcq-0170aa2aaf8181644a16cc60/option/2@bd495f3a7fdc31a94b406f68bf80893a6c3c36d837b25eadc03155731b306422": {
@@ -32881,35 +32869,11 @@
       "sha256": "94342463c089147fb09c6e348840c7d34fad23cdb3cb239345ed9bdebe546743",
       "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
     },
-    "question/mcq-2e93d7899b1c2036b45aa3c5/option/0@17e7069e45ca89e0bf95c6b1e5176c711fbcea4091e8945663ad856b6d17857b": {
-      "firstSix": "In addition many older people who",
-      "locator": "p. 699",
-      "sha256": "8272e2fc704b92e487b639da8c88d2fdc6ec08c3aaae9078d185689979ed7930",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-2e93d7899b1c2036b45aa3c5/option/1@8be87be14e53144615745335a358da13a7cc2fe530b9944b9d7b36f592020458": {
       "firstSix": "Review of fluid intake is recommended",
       "locator": "PDF p. 21",
       "sha256": "94342463c089147fb09c6e348840c7d34fad23cdb3cb239345ed9bdebe546743",
       "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
-    },
-    "question/mcq-2e93d7899b1c2036b45aa3c5/option/2@ed7bae3d5a6070f3fda901ad531777607658dafd3b9d0a985ee38bc4ec35fff0": {
-      "firstSix": "PVR values of less than 100",
-      "locator": "p. 707",
-      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-2e93d7899b1c2036b45aa3c5/option/3@47ef3565f30d82d4a8013291ff276620ce8633820c7e4424c8af0ecebd35ab4d": {
-      "firstSix": "Clinicians should not routinely perform urodynamics",
-      "locator": "PDF p. 2",
-      "sha256": "d95bb7ac57ff61d8a0cc1c2f705e78e679fc88dac425b48fb25a78ada10bc1f7",
-      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
-    },
-    "question/mcq-2e93d7899b1c2036b45aa3c5/trap@7a8ab70caf1904f149791dda44c5bc5d2f2fd6d6d204bbb8145a790285dd6509": {
-      "firstSix": "In addition many older people who",
-      "locator": "p. 699",
-      "sha256": "8272e2fc704b92e487b639da8c88d2fdc6ec08c3aaae9078d185689979ed7930",
-      "source": "Hazzard 8e"
     },
     "question/mcq-2ea805f1f3bcb2411282f7b7/opening@48a163720697a9515468d62bd58a9e95551894308946acca838ce5fc442a35e0": {
       "source": "Hazzard 8e",
@@ -61575,12 +61539,6 @@
       "locator": "section: Contraindications to CSM",
       "sha256": "f0c08b77d1477647f98ddb9da8f57ecdcafcbf3f449c50b5296249b047c161ca",
       "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml"
-    },
-    "question/mcq-5effd18cca3db6887a6503c9/option/0@8c73e57bb40c2123f8bef88169224733be3aa2e0e396b607784454ce594dd582": {
-      "firstSix": "Syncope may be precipitated by mechanical",
-      "locator": "p. 669",
-      "sha256": "7f0d8cb1e1cc1cbae18b1758b03ef558e8452dd28686a97766527d23650d84f5",
-      "source": "Hazzard 8e"
     },
     "question/mcq-5effd18cca3db6887a6503c9/option/1@4cad3c028819f368f8606875ccc2dd8775381561e0e2ab2a054f2a48b9d2a8ae": {
       "firstSix": "CSM should not be performed in",
@@ -110382,12 +110340,6 @@
       "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670",
       "source": "Hazzard 8e"
     },
-    "question/mcq-b2e7909ca027f47ca334c142/option/3@ca1daf88f605f160f78edb62bd8efe37099197934836e89b04d1b4b0ae841462": {
-      "firstSix": "Avoid Moderate Strong Mineral oil given",
-      "locator": "section: TABLE 2",
-      "sha256": "8476db4584df5ab6540b9be9eae28bdf15197a29dc7553695f7832b2ee307217",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
     "question/mcq-b2e7909ca027f47ca334c142/trap@da0c59a714d7fcb31c9662841b2b2e7df6db02c28e3dee3733c715d0d05e373a": {
       "firstSix": "Fecal impaction must be ruled out",
       "locator": "p. 1363",
@@ -117766,25 +117718,7 @@
       "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
       "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
     },
-    "question/mcq-bf2d0132ed3e486603bae1b6/option/2@a99a9969cf0428ddea3d9c2bae4bc70fc3bb3b2afc38423e6ffad75b42d60f33": {
-      "firstSix": "Do not use of physical restraints",
-      "locator": "section: Falls in care homes",
-      "sha256": "bb0e82bb8578a95331bbb3ae7c7b3855d0d45d9e73bc1b9bdf1ed66c80ca9d0c",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
-    "question/mcq-bf2d0132ed3e486603bae1b6/option/2@ffb7eace5e3bfc291ba37cb9f26e571703df51a273a60d46316381ca709adcc0": {
-      "firstSix": "The focus of implementation interventions should",
-      "locator": "section: Falls in care homes",
-      "sha256": "1ad7d5cf36183ce4840d2d7cb64bbe3043fa640c3b0e7533bad7ec9d5dd64f66",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
     "question/mcq-bf2d0132ed3e486603bae1b6/option/3@a4fe652769674325a0170e1fd2d5d8bc899b6d6733636ae91aba1b6c4c738fe6": {
-      "firstSix": "Encourage people to remain active by",
-      "locator": "section: 1.3.24",
-      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
-      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
-    },
-    "question/mcq-bf2d0132ed3e486603bae1b6/option/3@b533f8e9f436b5342eb1d160caf8d7c5209754a8d154e3974f9f249cbf71f8e0": {
       "firstSix": "Encourage people to remain active by",
       "locator": "section: 1.3.24",
       "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
@@ -118745,12 +118679,6 @@
       "firstSix": "Glycemic goals should aim to prevent",
       "locator": "PDF p. 16",
       "sha256": "d2767dd43b126bf6b9a1bfa7a4c9eb0d58f287da1ff480eb94df36c743c1b1e3",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-c1a8fd097fb099da9ed5856e/option/3@5ae56df95f8d471c7a99d80a278a39b7adfecb347dddb343cf3ca5b57c08d1f2": {
-      "firstSix": "In people with type 1 diabetes",
-      "locator": "PDF p. 16",
-      "sha256": "8d9cd488aae2bc941aef9a7eb56eb318a6f43b97dec9cd18f02a4e2b3a4b836e",
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
     },
     "question/mcq-c1a8fd097fb099da9ed5856e/trap@59258905a13ef0e19420b77736ad80aa7e54f299d83c2a982769a208bd1245f4": {
@@ -136100,30 +136028,6 @@
       "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
     },
-    "question/mcq-e16a461e40e2548ae3a99adb/option/1@bd00cbb5b453c4f6f655890940288c9ca0109e558f6b2cae9b2bd226defa26df": {
-      "firstSix": "the individual is sick with symp",
-      "locator": "PDF p. 15",
-      "sha256": "8c7219047d4b20252c881925c3b92262054483e67580a35ff1518749bd172ca9",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-e16a461e40e2548ae3a99adb/option/2@94bcb10652e6f9030dc3629879729d4a671b16c5f5638acf27b33d15476ab19e": {
-      "firstSix": "glucose values are consistently 250 mg/dL",
-      "locator": "PDF p. 15",
-      "sha256": "1d66553c1c0c285aab748fbcbab32405c7e51aafbaef1f2a1988304e86fd72ae",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-e16a461e40e2548ae3a99adb/option/3@46d0a2a26710261605306e2dfd523e573e14d6c6d6889082b126afe2b697627c": {
-      "firstSix": "glucose values are consistently 300 mg/dL",
-      "locator": "PDF p. 15",
-      "sha256": "5ef29c31791eae1ffd38a7dc772f9e595b8d53501ad37e1c58e1030be58b3b88",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
-    "question/mcq-e16a461e40e2548ae3a99adb/trap@d952a20ee7b9c5fd5eb53d68e2bcbd87b6336be1faca1731aa607baa55624953": {
-      "firstSix": "two or more blood glucose val",
-      "locator": "PDF p. 15",
-      "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
     "question/mcq-e18676d21b0ab30b7a7e2180/option/1@5c5ee576ed5e126aa86090d6517c8b67f8432464b42221dc736beea7ba777aba": {
       "source": "Hazzard 8e",
       "locator": "p. 941",
@@ -152612,18 +152516,6 @@
       "firstSix": "The CGC noted that clinicians should",
       "locator": "section: Adjusting the Taper Strategy",
       "sha256": "f6d4ceb1e1825e6e15b224aa56dd8929c0d43b12117d85a96e14659cbce48835",
-      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
-    },
-    "question/mcq-fc89e56274e02da369c46c1b/option/2@13e3cb6a75ffacec01c2b447c9ed3c8c73f7030101b327f1770bf97e813ba657": {
-      "firstSix": "This may occur when the risks",
-      "locator": "section: Adjusting the Taper Strategy",
-      "sha256": "c9245306b3142b840d62890d4bbea34951f97d366acdb0d2049373988c3e64c9",
-      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
-    },
-    "question/mcq-fc89e56274e02da369c46c1b/option/2@5f5938fb86460f6ca3eb23ee3091b14fbe603eca140353cd0234cd2ff1492b6c": {
-      "firstSix": "This may occur when the risks",
-      "locator": "section: Adjusting the Taper Strategy",
-      "sha256": "c9245306b3142b840d62890d4bbea34951f97d366acdb0d2049373988c3e64c9",
       "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
     },
     "question/mcq-fc89e56274e02da369c46c1b/option/3@4148e44cdae912ba3a17cc4a76525cd08a762185c34f4ae7e76dab2d9a2fae18": {
@@ -261989,6 +261881,150 @@
       "locator": "p. 832",
       "sha256": "cf46c8f93d6746ce27bc213fb148dbcc51227406462158138c814abbfacacf44",
       "source": "Hazzard 8e"
+    },
+    "flashcard/ch68-study-recall-11@b18b7736ced998f491686d1c8f617a4b6b27dc69c73f195209cbb4fd576ec9fd": {
+      "firstSix": "The maximum total daily dose of",
+      "locator": "p. 1062",
+      "sha256": "3edc1db13087aa111b5bb44c2d1345d18e564fabd3051ded622b2ecb453e0cc0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-0170aa2aaf8181644a16cc60/option/1@dbfe68db07a493829779b4139ce2caee431d10dec30bf257aafe57a727e9315c": {
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "locator": "PDF p. 5",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-2e93d7899b1c2036b45aa3c5/option/0@91baabfa5e923d912704d5013c927ff74e6d139f3161b6ec653ff9f3898dd721": {
+      "firstSix": "Clinicians may perform advanced testing such",
+      "locator": "PDF p. 2",
+      "sha256": "9a829094920053a4edc9abaa05e9f3b12021d98a217752ca649e4d59b94eb9b7",
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
+    },
+    "question/mcq-2e93d7899b1c2036b45aa3c5/option/0@9ce25d6d6018f30efb2e7837115e1273f09b9ee313819cb4372915045b4259dc": {
+      "firstSix": "Clinicians should not routinely perform urodynamics",
+      "locator": "PDF p. 2",
+      "sha256": "d95bb7ac57ff61d8a0cc1c2f705e78e679fc88dac425b48fb25a78ada10bc1f7",
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
+    },
+    "question/mcq-2e93d7899b1c2036b45aa3c5/option/2@390630c54a1ebe1ce8fd1740c1119859b1a6ecdc5c56dff4a41d76fb416695d4": {
+      "firstSix": "Urine culture should be performed in",
+      "locator": "PDF p. 14",
+      "sha256": "d572664c597534e186c81c27f088a3d89f9403efbe6479da7ae6b5e22828d6ca",
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
+    },
+    "question/mcq-2e93d7899b1c2036b45aa3c5/option/2@ae1d122dcb553d7fa4b76b37279dea3cbead2fdaa567df057b2d0c5c7669706a": {
+      "firstSix": "Urine culture should be performed in",
+      "locator": "PDF p. 14",
+      "sha256": "d572664c597534e186c81c27f088a3d89f9403efbe6479da7ae6b5e22828d6ca",
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf"
+    },
+    "question/mcq-2e93d7899b1c2036b45aa3c5/option/3@ed7bae3d5a6070f3fda901ad531777607658dafd3b9d0a985ee38bc4ec35fff0": {
+      "firstSix": "PVR values of less than 100",
+      "locator": "p. 707",
+      "sha256": "d8f01d101894d954fde5bcbe2f765d75bb79a244a666010e1bc9cc0a6391e328",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-2e93d7899b1c2036b45aa3c5/trap@039157fb3ba8e9408dd351be47667836233698d85e1e85349c284ba69d3aec94": {
+      "firstSix": "Many patients can be treated with",
+      "locator": "p. 707",
+      "sha256": "abda64ecf1b576c9639304c93d53c46f0ecbdd435536385dc446900abd034d70",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-5effd18cca3db6887a6503c9/option/0@5803b52403ab1e632a92bd76b2a45377943361733c192c39b396d1dfc303999d": {
+      "firstSix": "Thus history of carotid stenosis or",
+      "locator": "section: Contraindications to CSM",
+      "sha256": "4bc307a6bb0fcea77112d9b15a858c8d56c52891c11d2c3c28582ab6527dc520",
+      "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml"
+    },
+    "question/mcq-5effd18cca3db6887a6503c9/option/0@e4b165f185282b90f8d6626b6a52c932b05ee8f205a03ab802bd35958ed459b2": {
+      "firstSix": "CSM should not be performed in",
+      "locator": "section: Contraindications to CSM",
+      "sha256": "f0c08b77d1477647f98ddb9da8f57ecdcafcbf3f449c50b5296249b047c161ca",
+      "source": "guidelines/PMC13461681-deLange-2026-carotid-sinus-massage-consortium-statement-ClinAutonRes-fulltext.xml"
+    },
+    "question/mcq-b2e7909ca027f47ca334c142/option/3@4388a1d034fdc593dc5ea49a2f9a5ea7fa2c740bcb872602e5616acf492b045a": {
+      "firstSix": "Fecal impaction must be ruled out",
+      "locator": "p. 1363",
+      "sha256": "d3d7f254d71d79ca58e15f3d49292a16f32ccaf8947ffa3896cf94cc5e16cf12",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b2e7909ca027f47ca334c142/option/3@d102fb13195bcaf8968e110c1f21d2c6e31f3feb51cf0cff83c7ee745d3d8294": {
+      "firstSix": "Fecal impaction must be ruled out",
+      "locator": "p. 1363",
+      "sha256": "d3d7f254d71d79ca58e15f3d49292a16f32ccaf8947ffa3896cf94cc5e16cf12",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/2@5802d2c4de9e0007a7a8734767d817f646ecb019e9deeb2f6bea0ef3cf6e9d75": {
+      "firstSix": "Use of several education modes e.g",
+      "locator": "section: Falls in hospitals",
+      "sha256": "edce548c6142a8203840480af4670413f252c0284bda5fcbf52a33e1374ab990",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-bf2d0132ed3e486603bae1b6/option/3@07ee707c893982aaeb595cd106a2241f5fc25120290e85d68875f7aef08d772c": {
+      "firstSix": "Encourage people to remain active by",
+      "locator": "section: 1.3.24",
+      "sha256": "062acc9c964bc4b6e342593cf6dae6362855116070db8c39ad2a84c50d6eace6",
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html"
+    },
+    "question/mcq-c1a8fd097fb099da9ed5856e/option/3@70e8110fa0bb49a1a5edec6f23d00630b1f7f58bae924894bb28ee8f29a662dd": {
+      "firstSix": "In people with type 1 diabetes",
+      "locator": "PDF p. 16",
+      "sha256": "8d9cd488aae2bc941aef9a7eb56eb318a6f43b97dec9cd18f02a4e2b3a4b836e",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e16a461e40e2548ae3a99adb/option/1@5a3a957f9d7e8f8d65e8db5ae411f48b11eb05b19a51ae2f2ded1c7ba49672c7": {
+      "firstSix": "two or more blood glucose val",
+      "locator": "PDF p. 15",
+      "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e16a461e40e2548ae3a99adb/option/1@cc15a2d7abfd66b0575dbcd791242435e18ad1623f2724ef54897cbc2d71d8d5": {
+      "firstSix": "two or more blood glucose val",
+      "locator": "PDF p. 15",
+      "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e16a461e40e2548ae3a99adb/option/2@ca623194a4e7896b69b187278da69e329a8a2738ebccb83dc63267e69c5a9e8b": {
+      "firstSix": "two or more blood glucose val",
+      "locator": "PDF p. 15",
+      "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e16a461e40e2548ae3a99adb/option/3@2da70d1513c582934d92a087d439a9ef81c3513d894af1ee35b0fb1730d24615": {
+      "firstSix": "two or more blood glucose val",
+      "locator": "PDF p. 15",
+      "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-e16a461e40e2548ae3a99adb/trap@0813fc06a6def11b4e723ab6edb927625a0bbbca978ca6580f332719078824f2": {
+      "firstSix": "two or more blood glucose val",
+      "locator": "PDF p. 15",
+      "sha256": "4edd8beb19d10cac5443aca22cd3b443403b00c2d58bd0f87b5c0de35f8530cf",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/2@206984f79b829a0a5f233567fa00387ee559d1055f0df7b3e215dc9b20aa287e": {
+      "firstSix": "As discussed in The Tapering Process",
+      "locator": "section: Transitioning Older Adults to a Longer-Acting Benzodiazepine for Tapering",
+      "sha256": "6df4ad28211adf8b047d6f00fcafc8ce86c0315bb1a8ec23a66febdae1dc7852",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "question/mcq-fc89e56274e02da369c46c1b/option/2@deb4755c0d2624b54fbd290e2e8699c6f1c9792e6ce94497bae4a1f40ca591c8": {
+      "firstSix": "However metabolic changes associated with aging",
+      "locator": "section: Transitioning Older Adults to a Longer-Acting Benzodiazepine for Tapering",
+      "sha256": "2dec14b2524708753d287505429cf076c4b2d36d9394424d275c51d851088d17",
+      "source": "guidelines/PMC12463801-ASAM-2025-JGIM-benzodiazepine-tapering-guideline-fulltext.xml"
+    },
+    "study/H322s/sentence/f28812a12b895c627bdf@f28812a12b895c627bdf36c94c125599a278ebaf72a90e85a284d5daa41a8adb": {
+      "firstSix": "Metformin should not be used in",
+      "locator": "p. 3212",
+      "sha256": "12c35ef50cfecaffebe792ed26d0e7e29a09bb848fbe85068675caadfa1171a3",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch68-study-recall-11@a7ece795de12ee33f16e38c90f5d8eaf9f5f89addc7eea71e42e3216d89734e7": {
+      "firstSix": "The FDA has reduced the maximum",
+      "locator": "p. 787",
+      "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -262549,8 +262585,8 @@
       "change": "067a874b7fd5b66c4b20f6de2e8fd92afe4b7bf95f4a2f1f60842763a846c032"
     },
     "question/mcq-2e93d7899b1c2036b45aa3c5": {
-      "issue": "cover-13/clinical-decision-mcq-2e93d7899b1c2036b45aa3c5",
-      "change": "c5cff54207a0fa54b64aa7fa2ce262f9eb486fcab34acb360e3d06d5ccf9bc68"
+      "issue": "audit-everything/giveaway#2",
+      "change": "4ffc98b2e274a8578a4ca854c495787cfe522773aecb5df6c029d253a3def742"
     },
     "question/mcq-2f3031e84498cec76f67ede4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -263125,8 +263161,8 @@
       "change": "69ee940dae694686a35848bbab123427f454b3cf521b00fa5d46274f50e6a3ff"
     },
     "question/mcq-fc89e56274e02da369c46c1b": {
-      "issue": "cover-14/clinical-decision-mcq-fc89e56274e02da369c46c1b",
-      "change": "a5feba61478bae603654d0c310a7484a810fdf60de4e97e9bbc4b73fd0419d87"
+      "issue": "audit-everything/giveaway#8",
+      "change": "a8fe38e424efaa50e90f3ecebdd2a629fd9da539a5c2deb8f4d24195ccd1a57c"
     },
     "question/mcq-fd42d172bdbbbb55b8141a92": {
       "issue": "A5-b24/fix-new-genital-ulcer-treatment",
@@ -264285,8 +264321,8 @@
       "change": "91766cd3e26500f0f12d944dbbcc9a2bf87a1a112a2ce5687beafbfe66ef6058"
     },
     "question/mcq-5effd18cca3db6887a6503c9": {
-      "issue": "cover-15/clinical-decision-mcq-5effd18cca3db6887a6503c9",
-      "change": "247c72861247b1077e34e9cf33b3862578126b55a9937be7b835aecb1659cb21"
+      "issue": "audit-everything/giveaway#3",
+      "change": "50c21747a69c948ffcdd6fb8dfa2e541c090ef38864ccd8ab4a7f9b25d86b26a"
     },
     "question/mcq-5f6e9931b003fdb524b16043": {
       "issue": "parked-unchecked-16.12.2026",
@@ -265737,8 +265773,8 @@
       "change": "ce00390870d0699dcc0cdfef0e8c0504ebb67018397ceea62002780c0ae8ef72"
     },
     "study/H322s": {
-      "issue": "r2-pg6#87/88/r2fix",
-      "change": "83a5db4301d3ad512642ddee91df03ef558b238c1b725892573e0a08371e46c0"
+      "issue": "audit-everything/metformin#1",
+      "change": "30bf3e8ca8fdc90ecf03a0cb69d7122e016eb59b28bb7c686ddb1abf3754e294"
     },
     "study/H379s": {
       "issue": "r2-pg3#95",
@@ -265861,8 +265897,8 @@
       "issue": "numbers-n2#50"
     },
     "flashcard/ch68-study-recall-11": {
-      "change": "ed22519888babae0686c7670e39a9579fa09f73de534d4169a4430402d41c09e",
-      "issue": "numbers-n2#53"
+      "issue": "audit-everything/acetaminophen#1",
+      "change": "d8ac616925aca808f58b476dfa01a902a4d963f91bb92a991ebb0039feb8858a"
     },
     "flashcard/ch68-study-recall-12": {
       "change": "5f0ce2034d87b3018674258863161522a4f7c135d9830f976151acb65fa9a64c",
@@ -273317,16 +273353,16 @@
       "change": "31beff32166307c8582f31c6856b7a5ec8672c70767c273ee55acfc77905bac1"
     },
     "question/mcq-e16a461e40e2548ae3a99adb": {
-      "issue": "cover-11/clinical-decision-mcq-e16a461e40e2548ae3a99adb",
-      "change": "76be11f11e506ad30ba696e8fab7ab56184ef28d7ce78ee6f98bf74b7871a4be"
+      "issue": "audit-everything/giveaway#7",
+      "change": "af8d134c92b0843c4c7e08183341987a840510891730c090a88fd5b665baaf65"
     },
     "question/mcq-931ef31dad6f26ea675e52e5": {
       "issue": "cover-11/clinical-decision-mcq-931ef31dad6f26ea675e52e5",
       "change": "e1269b348c399baddec5222f7649509acb5d3adcf718af38a0093d8f93bbe9ab"
     },
     "question/mcq-c1a8fd097fb099da9ed5856e": {
-      "issue": "cover-11/clinical-decision-mcq-c1a8fd097fb099da9ed5856e",
-      "change": "bf69919807d53f3660c8cdce43c08214168fd94366263f6dda7375fe787cea8a"
+      "issue": "audit-everything/giveaway#6",
+      "change": "d90af26b6b40ae3055b0f443f21d63921ddba2460407b00b705a7c7eda43cef5"
     },
     "question/mcq-2f6b9ac1952da0a7c857e26d": {
       "issue": "review-B7-mcq-2f6b9ac1952da0a7c857e26d",
@@ -273381,8 +273417,8 @@
       "change": "aa126ec8c2a80e9ca9449281abaa67f7fcd6d26c87ddf3a0e6671cc084370ad6"
     },
     "question/mcq-b2e7909ca027f47ca334c142": {
-      "issue": "cover-13/clinical-decision-mcq-b2e7909ca027f47ca334c142",
-      "change": "280b219cc77f024ccaad2cb355755d70fa8325f95ed0bc8d75463f16cd7918a3"
+      "issue": "audit-everything/giveaway#4",
+      "change": "5ffb56eec2716566e635648ff6ccf46aad519b32f354e90e9d5584ac87672338"
     },
     "question/mcq-0c89e4620e4b0ee397959201": {
       "issue": "cover-13/clinical-decision-mcq-0c89e4620e4b0ee397959201",
@@ -273409,8 +273445,8 @@
       "change": "1cc815150b243a2749a95ac4371ccfffbd51063eddbb182082ed1bd03a33874d"
     },
     "question/mcq-bf2d0132ed3e486603bae1b6": {
-      "issue": "cover-14/clinical-decision-mcq-bf2d0132ed3e486603bae1b6",
-      "change": "c2ccd5efe4e8b1176e51e4ce246b894db8a2459fe688da8e05dc1c2616157c03"
+      "issue": "audit-everything/giveaway#5",
+      "change": "85871d2817973db79262464e6e7724e6f891c822bb6138bb321de0dbc17b0a94"
     },
     "question/mcq-3c3d1e09c1e9b32d1f73f820": {
       "issue": "meaning-meaning-b28-mcq-3c3d1e09c1e9b32d1f73f820",
@@ -273561,8 +273597,8 @@
       "change": "dcaf272b508efb8971a2272aee9468ed8223c31337a86d63b31743a2386a470b"
     },
     "question/mcq-0170aa2aaf8181644a16cc60": {
-      "issue": "cover-17/clinical-decision-mcq-0170aa2aaf8181644a16cc60",
-      "change": "6a8cfa082311f9f3e1b2375c34f6c257b4eb35b743fe12a43cf80ce0109c355a"
+      "issue": "audit-everything/giveaway#1",
+      "change": "48e15acf5bfda8eb304ac765d3c3ee03775c5c58c2586298ae0e6b9275673c48"
     },
     "question/mcq-3ffe3f29746e517bee296144": {
       "issue": "cover-17/clinical-decision-mcq-3ffe3f29746e517bee296144",
@@ -276789,12 +276825,12 @@
       "change": "62e5f0933ebb9943aea05768fd0b7450018743ef53c0b8003eedb0aeba31f42e"
     },
     "question/pq-8d86858d2e339756": {
-      "issue": "coordinator-34/steroid-sparing-selection",
-      "change": "92201f520a521d63afdc89b016062c124bcd2a67a7e930761d3ee33ae6026d52"
+      "issue": "audit-everything/old-diagram#3",
+      "change": "c2c975ffc67f9a4222d2eca87ad9ca51a0f41258a3f813cf2e36391955783724"
     },
     "question/pq-8dda8eeb979cfd98": {
-      "issue": "rewrite-31/discordant-cytology-and-imaging",
-      "change": "f1cb84d1bce023575fa8d9a84056575dd5131c49022233b5abb7d945ef5ed291"
+      "issue": "audit-everything/old-diagram#2",
+      "change": "48dd7c63e5d64fb0fd3c7ec7a82b8cc5327be71a46880708934e93216c77e431"
     },
     "question/pq-8e481601801fbe5f": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -277461,8 +277497,8 @@
       "change": "8be767c339c267bd0423511eede7304e0bda46cee3c8b7115f22930e9875f026"
     },
     "question/pq-d8a6151f2c5974b1": {
-      "issue": "rewrite-29/urgent-reperfusion-before-transfer",
-      "change": "c02f89cd5bdcbf643c8acc1b24303b5c931d516602c9d82defd92f62fef3ce27"
+      "issue": "audit-everything/old-diagram#1",
+      "change": "35ab03626d615cb8bffbb32d1fb94f5c9a7632e4d9bdaab6bcf9bbb425ac6bf1"
     },
     "question/pq-d8b0cf3c1414682d": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -289923,6 +289959,10 @@
     "question/mcq-5eb797ed9d3cec22b634c30d": {
       "issue": "unify-final/key-and-page#1",
       "change": "c37865edb5bfb5a9b58f96d844a4b766635e3244064d8685ed6e75b2749b7a6f"
+    },
+    "question/mcq-413df4f5505071603e9cb51f": {
+      "issue": "audit-everything/reference-chapter#1",
+      "change": "ed2dfe1306a8e3bc435c8369c5a54a92b3d6fa3f799aa59a7caa56b0bcea7e71"
     }
   }
 }

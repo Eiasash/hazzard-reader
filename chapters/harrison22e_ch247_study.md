@@ -127,17 +127,6 @@ Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage ca
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-542fe25caa15084e7a906818"><span>May 2024 Basic Q137</span> Post-radiation hypocalcemia prolonging the QT interval (ST-segment lengthening) (pp. 1874–1875)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-8af38ea7cc6ef7cd16c20dde"><span>June 2023 Basic Q105</span> Hypokalemia causing flat T waves, ST depression, and prominent U waves (pp. 1870, 1874–1875)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-6cdbfa9491aed8865e110cf1"><span>June 2023 Basic Q143</span> Left ventricular hypertrophy with lateral repolarization strain in uncontrolled hypertension (p. 1871)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-dd5f401ffab47391"><span>Harrison Review</span> Progressive hyperkalemia sequence from tented T waves to QRS widening and sine wave</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d7b11785d8401bfb"><span>Harrison Review</span> Matching ECG waveforms (P, QRS, ST-T-U) to cardiac depolarization and repolarization</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ceddf09f2a0b2d79"><span>Harrison Review</span> Temporal ECG progression of acute ST-elevation myocardial infarction</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ef5d1ddebc0ee98d"><span>Harrison Review</span> Frontal plane QRS axis ranges on the hexaxial diagram</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4ed42cc3adcb5302"><span>Harrison Review</span> Osborn wave (convex J-point hump) in systemic hypothermia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7ed9557562a299ab"><span>Harrison Review</span> Normal cardiac conduction pathway from SA node to ventricular myocardium</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4ecfaf95f7c1e150"><span>Harrison Review</span> High-voltage QRS criteria for left ventricular hypertrophy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ec70a0dd89d6caaf"><span>Harrison Review</span> Shortened ventricular repolarization and ST segment in hypercalcemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5950f8c9c6ee9ed6"><span>Harrison Review</span> Low voltage, sinus tachycardia, and electrical alternans in cardiac tamponade</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5f624b5cde93e025"><span>Harrison Review</span> Localization of myocardial ischemia including posterior reciprocal V1–V3 depressions</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-625584221195a549"><span>Harrison Review</span> Right atrial and right ventricular overload with low limb voltage in COPD cor pulmonale</a></p>
 
 <details class="study-self-check" data-check-key="h247:recall-1"><summary>How do hypercalcemia and hypocalcemia alter the QT interval, and which drug also shortens QT?</summary>
 

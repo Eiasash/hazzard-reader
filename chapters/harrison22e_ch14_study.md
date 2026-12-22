@@ -99,7 +99,6 @@ Chronic pain can persist as a disease unto itself via central sensitization even
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0561690866f9e58a"><span>Harrison Review</span> Mechanism of pain evoked by a warm shower on sunburned skin (peripheral sensitization) (p. 93)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e755615da61509b7"><span>Harrison Review</span> Immediate reversal agent for postoperative oxycodone overdose with respiratory depression (p. 98)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-046e33686e978917"><span>Harrison Review</span> Biological activities of substance P released from primary afferent nociceptors (p. 94)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-776699acc211474b"><span>Harrison Review</span> Preferred first-line analgesic for diabetic peripheral neuropathy in a 75-year-old man (pp. 97, 99–101)</a></p>

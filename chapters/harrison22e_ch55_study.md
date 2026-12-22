@@ -127,9 +127,6 @@ Patients often confuse small-volume **urinary frequency** with true **polyuria (
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ad5e40222d6e98cf8f064436"><span>September 2024 Basic Q133</span> Polyuria (3.5 L/d) with dilute urine (200 mosmol/L) in metastatic small-cell lung cancer (p. 343)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f850554c658892bf"><span>Harrison Review</span> Hemodynamic mechanism of AKI/ATN from combined naproxen and lisinopril (p. 340)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-845370471b025689"><span>Harrison Review</span> Steady-state requirement and limitations of GFR assessment methods including cystatin C (pp. 337–339)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4a3ff0e4881e8769"><span>Harrison Review</span> Positive urine dipstick for blood with absent RBCs on microscopy in a statin user (pp. 342–343)</a></p>
 
 <details class="study-self-check" data-check-key="h55:recall-1"><summary>Why do NSAIDs combined with ACE inhibitors or ARBs precipitate severe AKI, and which patients are most vulnerable?</summary>
 

@@ -136,14 +136,6 @@ Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9a0eec1f9659eda83a93a932"><span>June 2025 Basic Q127</span> SOFA mortality predictor—mildly elevated creatinine 1.7 mg/dL (p. 2291)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-db4e8050ad93439ad1ce865f"><span>June 2025 Basic Q137</span> Hypovolemic shock management (cold extremities, flat JVP, orthostasis) (p. 2293)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0ef5e6301b0ed69bac58a18d"><span>May 2024 Basic Q141</span> Post–hip fracture cardiogenic shock—evaluate for myocardial ischemia (p. 2293)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6a61e13b1286df1b"><span>Harrison Review</span> Interpreting qSOFA criteria as risk screen vs. sepsis diagnosis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-aeed13a77147e670"><span>Harrison Review</span> Mechanisms of acute post-intubation hypotension vs. late GI bleeding</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-36e7d9912f0fa8c8"><span>Harrison Review</span> Spontaneous breathing trial (SBT) failure criteria</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bc6c502f02e68a2c"><span>Harrison Review</span> Determinants of systemic oxygen delivery (negligible role of PaO2)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-485394ad827f62d9"><span>Harrison Review</span> Population vs. individual utility of APACHE II severity scores</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e86de08845b530b3"><span>Harrison Review</span> Hemodynamic mechanism of warm distributive shock (decreased SVR)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e869635a8aad1e66"><span>Harrison Review</span> Recognizing dynamic hyperinflation and auto-PEEP on ventilator waveforms</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5e664b858d4329ed"><span>Harrison Review</span> Brain death confirmation and exclusion of confounding factors</a></p>
 
 <details class="study-self-check" data-check-key="h311:recall-1"><summary>How do SOFA and qSOFA differ in sepsis evaluation, and which bedside exam sign is omitted from GCS?</summary>
 

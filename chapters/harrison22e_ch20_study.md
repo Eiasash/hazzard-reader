@@ -93,10 +93,6 @@ In older adults, baseline oral temperature drops by **0.02°C per decade**, seri
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e0d6bd00a19aa326"><span>Harrison Review</span> Appropriate antipyretic selection in a child with prior febrile seizure (pp. 136–137)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f6c7d51855a4c733"><span>Harrison Review</span> Distinguishing hyperthermia from fever by set point, skin findings, and antipyretic response (p. 134)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5e2da7ad1108bd73"><span>Harrison Review</span> Acute lymphoblastic leukemia diagnostic evaluation (cross-listed)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0bd0d8ae4332edfc"><span>Harrison Review</span> Antimicrobial regimen for uncomplicated gonorrhea in pregnancy (cross-listed)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-65b99b96b3c507cf"><span>Harrison Review</span> Malaria chemoprophylaxis selection for chloroquine-resistant travel (cross-listed)</a></p>
 
 <details class="study-self-check" data-check-key="h20:recall-1"><summary>How do you distinguish hyperthermia from fever (including hyperpyrexia) on pathophysiology, exam, and treatment response?</summary>

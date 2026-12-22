@@ -107,8 +107,6 @@ When hyperbilirubinemia accompanies other liver test abnormalities, **history** 
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-348c8c04d2fba9a6387eecb4"><span>June 2023 Basic Q131</span> Best initial diagnostic test in an 84-year-old man with acute cholestatic hyperbilirubinemia (pp. 322, 324)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2b9ce97e46f08580"><span>Harrison Review</span> Distinguishing benign carotenoderma from true jaundice in a vegan patient (p. 320)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-b4e87c3f9e93032e"><span>Harrison Review</span> Next management step in painless cholestatic jaundice when ultrasound does not visualize the CBD (pp. 324–325)</a></p>
 
 <details class="study-self-check" data-check-key="h52:recall-1"><summary>Why can a recovering cholestatic patient have persistent direct hyperbilirubinemia yet a negative urine bilirubin dipstick?</summary>
 

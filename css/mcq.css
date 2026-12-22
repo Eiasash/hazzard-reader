@@ -92,7 +92,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .mcq-confidence{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
 
 /* Inline Latin phrases share one bidi context across bold/italic text. */
-.mcq-mixed bdi.mcq-latin-run{display:inline;overflow-wrap:normal;word-break:normal}
+.mcq-mixed bdi.mcq-latin-run{display:inline;overflow-wrap:break-word;word-break:normal}
 .mcq-stem bdi.mcq-prefix-run{white-space:nowrap}
 .mcq-source-locator{white-space:nowrap;unicode-bidi:isolate}
 .mcq-mixed :is(ul,ol){padding-left:0;padding-right:0;padding-inline-start:1.5em;margin-inline:0}
@@ -305,7 +305,8 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-option.wrong .mcq-answer-mark{color:var(--mcq-wrong)}
 #mcqViewport .mcq-option .mcq-mixed{min-inline-size:0;color:var(--ink)}
 .mcq-option p{margin:0}
-.mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:normal;word-break:normal;hyphens:none}
+/* A word breaks only when it is longer than the whole line, such as two drug names joined by a slash. */
+.mcq-option :is(.mcq-mixed,bdi.mcq-latin-run){overflow-wrap:break-word;word-break:normal;hyphens:none}
 .mcq-option .mcq-short-bracket{overflow-wrap:normal}
 .mcq-option .mcq-mixed[lang=en]{text-align:left}
 .mcq-option .mcq-mixed[lang=he],.mcq-options[dir=rtl] .mcq-option .mcq-mixed{text-align:right}

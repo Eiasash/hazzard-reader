@@ -95,9 +95,6 @@ Almost no abdominal emergency justifies abandoning an orderly evaluation—the *
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-edfbfe84e4b3ce4f"><span>Harrison Review</span> Evaluating mild afebrile abdominal pain with preserved appetite in a posttransplant patient (pp. 109–111)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ddd9531233c306a2"><span>Harrison Review</span> Differential diagnosis of acute right upper quadrant abdominal pain in an older adult (p. 112)</a></p>
-
 <details class="study-self-check" data-check-key="h16:recall-1"><summary>Why can an immunocompromised or very old patient with visceral perforation have mild pain, normal temperature, and preserved hunger?</summary>
 
 Normal physiologic responses (pain, fever, reflex muscle spasm) are frequently <strong>absent or masked</strong> in very old, debilitated, or immunosuppressed patients; pain intensity does not correlate with underlying severity, and <strong>hunger</strong> is unreliable as an indicator of intraabdominal disease severity. (Harrison 22e, pp. 109–111)

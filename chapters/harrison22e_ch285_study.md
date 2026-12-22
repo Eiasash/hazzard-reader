@@ -142,7 +142,6 @@ Coronary angiography timing is driven strictly by hemodynamic/clinical stability
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87e574345e234de9dc82baf0"><span>June 2022 Basic Q129</span> Exact TIMI Risk Score criteria and thresholds in UA/NSTEMI (p. 2107)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-50aafbd32856e093"><span>Harrison Review</span> TIMI Risk Score factors conferring poor prognosis in a 75-year-old with NSTEMI</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-54c6d89c6f52f344"><span>Harrison Review</span> Distinguishing nonischemic myocardial injury from NSTEMI in missed dialysis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-64cdad91baf1a903"><span>Harrison Review</span> Contraindication to nitroglycerin in NSTEMI with daily tadalafil use</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-54a8c388c03d3607"><span>Harrison Review</span> Pharmacologic therapy to avoid in pure vasospastic (Prinzmetal) angina</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e4c1ab1ede68e438"><span>Harrison Review</span> Role of cardiac troponin in separating unstable angina from NSTEMI</a></p>
 

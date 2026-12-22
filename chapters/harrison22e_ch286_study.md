@@ -138,14 +138,9 @@ Most arrhythmic deaths occur in the first hours of ischemia; timely reperfusion,
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-795a696d9c7f471710b9b997"><span>May 2024 Basic Q123</span> Post-discharge walking, sexual activity, and return-to-work guidance after PCI (p. 2126)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7f4e6fbffc0b9d2c1534e39f"><span>May 2024 Basic Q147</span> Right-sided ECG (V4R) for hypotension, JVD, and clear lungs in inferior STEMI (p. 2123)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e18382ed19c0f2fa67ea791d"><span>June 2022 Basic Q104</span> Recognizing right ventricular infarction complicating inferior STEMI (p. 2123)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-783de901a716c43a"><span>Harrison Review</span> Door-to-needle time target for fibrinolytic therapy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-662a44f3a7ac4048"><span>Harrison Review</span> Most rapid diagnostic triage test in acute ischemic chest pain</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-58a70b607874f2be"><span>Harrison Review</span> Clear contraindications to IV fibrinolytic therapy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-743ba41e21bb6740"><span>Harrison Review</span> Glucocorticoids and NSAIDs avoided in acute STEMI</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6418f8ac4a830d91"><span>Harrison Review</span> Observation for reperfusion accelerated idioventricular rhythm (AIVR)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-741d8f0ac683d2e4"><span>Harrison Review</span> Mechanisms of acute STEMI drugs (nitroglycerin preload reduction)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d4ae8a59b396df43"><span>Harrison Review</span> Initial bed rest duration after STEMI revascularization</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fd25227a55ada4fb"><span>Harrison Review</span> Biomarker release kinetics (CK-MB vs cardiac troponin)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-39b7ea05209e7f427e2004bf"><span>Practice</span> Right-heart catheterization step-up in ventricular septal rupture (pp. 2122–2123)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c9af5c52cf0104e9b13bda58"><span>Practice</span> Urgent rescue PCI for failed fibrinolysis at 90 minutes (pp. 2119–2120)</a></p>
 

@@ -122,7 +122,6 @@ Harrison divides coma into **three clinical categories (Table 30-1, p. 191)**:
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2fe2599fffb8850de97c2d42"><span>September 2024 Basic Q147</span> Separating brainstem reflexes in coma from spinal deep tendon reflexes (pp. 190–192)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ff32d387904a513e1d0cd5a1"><span>September 2024 Q37</span> Cranial nerve afferent pathway of the corneal reflex (CN V) (pp. 190–191)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d158b3d453ec914cde1d144f"><span>June 2023 Basic Q104</span> Diagnostic criteria for brain death vs non-criteria findings (p. 192)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b3ba89790b296567866f662d"><span>Practice</span> Bedside test demonstrating consciousness in locked-in syndrome (pp. 187, 190–191)</a></p>
 
 <details class="study-self-check" data-check-key="h30:recall-1"><summary>How do you distinguish locked-in syndrome, akinetic mutism, and catatonia at the bedside?</summary>
 

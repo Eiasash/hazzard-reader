@@ -120,17 +120,7 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d75a307e471d0d03bd330fc5"><span>June 2025 Basic Q111</span> Iron-study profile in anemia of chronic disease (pp. 449–450)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-49f4f88ebfc9a6a8c45bfc43"><span>September 2024 Basic Q127</span> Vitamin B12 deficiency marrow and smear findings (pp. 447, 449)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-785a4230600c05c8a0444ab0"><span>May 2024 Basic Q102</span> Low EPO and JAK2 mutation in polycythemia vera (p. 452)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7e17585c46b8da52"><span>Harrison Review</span> Smoker's polycythemia (RBC mass, high EPO, normal O₂ saturation)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-1c3bbee427802292"><span>Harrison Review</span> Reticulocyte correction and marrow response in anemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fdfe89f6f6068015"><span>Harrison Review</span> Howell-Jolly bodies in functional asplenia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-24374e4e493fc74a"><span>Harrison Review</span> 2,3-DPG and EPO compensation in iron-deficiency anemia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-a02fc2bd015342ad"><span>Harrison Review</span> Hypoproliferative iron-deficiency anemia prevalence and iron panel</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-27ba24fa4c58f2a5"><span>Harrison Review</span> Pemphigus vulgaris mucocutaneous blistering (cross-tagged in bank)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-4dd2020f435baa18"><span>Harrison Review</span> Dermatitis herpetiformis treatment (cross-tagged in bank)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-deccd6240ab26a47"><span>Harrison Review</span> Discoid lupus erythematosus biopsy findings (cross-tagged in bank)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-20b7db5e363aa5b6"><span>Harrison Review</span> Dermatomyositis cutaneous and muscle presentation (cross-tagged in bank)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cdd8d001fb6c0d07"><span>Harrison Review</span> First recurrence of C. difficile infection therapy (cross-tagged in bank)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d1db14e4cbbb8b19"><span>Harrison Review</span> Diagnostic criteria for C. difficile infection (cross-tagged in bank)</a></p>
 
 <details class="study-self-check" data-check-key="h66:recall-1"><summary>What are the three physiologic compensations for anemia and their respective timelines?</summary>
 

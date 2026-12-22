@@ -135,7 +135,7 @@ async function searchParts(read,query,partial){
       if(word.includes(key))for(const i of part[word])found.add(i);
     }
   }else{
-    const alias=clinicalAliases.get(query)?.term;
+    const alias=aliasFor(query)?.term;
     for(const word of [key,alias&&anchor(alias)]){
       if(!word)continue;
       const group=(word.charCodeAt(0)+word.charCodeAt(word.length-1)+word.length)%buckets;
@@ -145,37 +145,47 @@ async function searchParts(read,query,partial){
   }
   return [...found];
 }
-// The heading and the term to search in the text for each clinical alias.
+// Chapter names a reader types: Hebrew names and spellings, abbreviations. One row per chapter term, names split by |;
+// the term is what the same subject is called in the text.
 const clinicalAliases = new Map([
-  ['שבריריות','42','frailty'],
-  ['נפילות','43','falls'],
-  ['פצעי לחץ','46','pressure injuries'],
-  ['אי נקיטת שתן','47','urinary incontinence'],
-  ['אוסטאופורוזיס','51','osteoporosis'],
-  ['דליריום','58','delirium'],
-  ['דמנציה','59','dementia'],
-  ['פרקינסון','61','parkinson'],
-  ['אי ספיקת לב','76','heart failure'],
-  ['יתר לחץ דם','79','hypertension'],
-  ['סוכרת','99','diabetes'],
-  ['tug','43','timed up and go'],
-  ['fim','55','functional independence measure'],
-  ['cam','58','confusion assessment method'],
-  ['dlb','59','dementia with lewy bodies'],
-  ['bpsd','60','behavioral and psychological symptoms of dementia'],
-  ['chf','76','heart failure'],
-  ['af','77','atrial fibrillation'],
-  ['aredia',null,'pamidronate'],
-  ['חוק','law'],
-  ['ישראל','law'],
-  ['ברוקדייל','law'],
-  ['מאמרים','articles'],
-  ['p005','articles'],
-  ['beers','articles'],
-  ['aa iwg','articles'],
-  ['vascog','articles'],
-  ['normal pressure hydrocephalus','59']
-].map(([name,chapter,term])=>[name,{chapter,term}]));
+  ['שבריריות|שברירי|שבירות','42','frailty'],['נפילות|נפילה','43','falls'],['tug','43','timed up and go'],['הפרעות שינה|הפרעת שינה|נדודי שינה|אינסומניה','44','insomnia'],
+  ['שינה','44','sleep'],['דום נשימה בשינה|osa','44','sleep apnea'],['סינקופה|עילפון|התעלפות','45','syncope'],['סחרחורת|סחרחורות','45','dizziness'],
+  ['פצעי לחץ|פצע לחץ|כיבי לחץ|כיב לחץ|bedsore|bedsores','46','pressure injuries'],
+  ['אי נקיטת שתן|אי שליטה|אי שליטה על שתן|אי שליטה במתן שתן|דליפת שתן|בריחת שתן','47','urinary incontinence'],
+  ['התעללות|התעללות בקשישים|התעללות בזקנים|elder abuse','48','elder mistreatment'],['סרקופניה','49','sarcopenia'],['ניידות|הליכה','50','mobility'],
+  ['אוסטאופורוזיס|אוסטיאופורוזיס|בריחת סידן','51','osteoporosis'],['אוסטאוארטריטיס|אוסטיאוארטריטיס|שחיקת סחוס|שחיקת מפרקים|oa','52','osteoarthritis'],
+  ['שבר ירך|שבר בירך|שברי ירך|שבר צוואר הירך|שבר בצוואר הירך','53','hip fracture'],['פעילות גופנית|התעמלות','54','exercise'],['שיקום','55','rehabilitation'],
+  ['fim','55','functional independence measure'],['mci|ירידה קוגניטיבית|ירידה קוגניטיבית קלה','57','mild cognitive impairment'],
+  ['דליריום|בלבול|בלבול חריף|מצב בלבולי חריף','58','delirium'],['cam','58','confusion assessment method'],['דמנציה|שיטיון|קיהיון','59','dementia'],
+  ['אלצהיימר|מחלת אלצהיימר','59','alzheimer'],['dlb','59','dementia with lewy bodies'],['normal pressure hydrocephalus','59'],
+  ['bpsd|הפרעות התנהגות|תסמינים התנהגותיים','60','behavioral and psychological symptoms of dementia'],['פרקינסון|מחלת פרקינסון','61','parkinson'],
+  ['שבץ|שבץ מוחי|אירוע מוחי|cva','62','stroke'],['tia','62','transient ischemic attack'],['tbi|חבלת ראש','64','traumatic brain injury'],['דיכאון|דכאון|mdd','65','depression'],
+  ['חרדה|חרדות','66','anxiety'],['אובדנות','66','suicide'],['טיפול פליאטיבי|פליאטיבי|סוף החיים','67','palliative'],['הוספיס','70','hospice'],
+  ['כאב|כאבים|טיפול בכאב|שיכוך כאב','68','pain'],['אתיקה','72','ethics'],['מחלת לב כלילית|מחלה כלילית|cad|ihd','74','coronary'],
+  ['מסתמים|מחלות מסתמים|מחלת מסתמים','75','valvular'],['היצרות אאורטלית|היצרות מסתם אאורטלי|tavi|tavr','75','aortic stenosis'],
+  ['אי ספיקת לב|chf|hfpef|hfref','76','heart failure'],['פרפור פרוזדורים|פרפור עליות|פרפור פרוזדורי|af|afib|a fib','77','atrial fibrillation'],
+  ['הפרעות קצב|הפרעת קצב','77','arrhythmia'],['מחלת כלי דם היקפית|pad|pvd','78','peripheral arter'],['יתר לחץ דם|לחץ דם גבוה|htn','79','hypertension'],
+  ['copd|קופד|מחלת ריאות חסימתית','81','chronic obstructive pulmonary disease'],['אי ספיקת כליות|אי ספיקת כליה|מחלת כליות','83','kidney disease'],
+  ['aki','83','acute kidney injury'],['ckd','83','chronic kidney disease'],['דיברטיקוליטיס','84','diverticulitis'],['gerd|צרבת|רפלוקס','85','gastroesophageal reflux'],
+  ['כיב פפטי|כיב קיבה','85','peptic ulcer'],['עצירות','87','constipation'],['סרטן','88','cancer'],['סרטן שד|סרטן השד','89','breast cancer'],
+  ['סרטן ערמונית|סרטן הערמונית','90','prostate cancer'],['סרטן ריאה|סרטן הריאה|סרטן ריאות','91','lung cancer'],['סרטן מעי|סרטן המעי הגס|סרטן מעי גס','92','colorectal'],
+  ['סרטן עור|סרטן העור','93','skin cancer'],['מלנומה','93','melanoma'],['אנמיה','94','anemia'],['מיאלומה|מיאלומה נפוצה','95','myeloma'],
+  ['dvt|vte|פקקת|תסחיף ריאתי','96','venous thromboembolism'],['בלוטת התריס|בלוטת המגן|תירואיד','98','thyroid'],
+  ['underactive thyroid|תת פעילות בלוטת התריס|תת תריסיות','98','hypothyroidism'],['סוכרת|סכרת|dm|t2dm','99','diabetes'],['pmr','100','polymyalgia rheumatica'],
+  ['gca','100','giant cell arteritis'],['דלקת מפרקים שגרונית|ra','101','rheumatoid arthritis'],['כאב גב|כאבי גב','102','back pain'],
+  ['היצרות תעלת השדרה','102','spinal stenosis'],['פיברומיאלגיה','103','fibromyalgia'],['זיהומים|זיהום','104','infection'],['אנטיביוטיקה','104','antibiotic'],
+  ['דלקת ריאות','105','pneumonia'],['שחפת|tb','105','tuberculosis'],['uti|דלקת בדרכי השתן|זיהום בדרכי השתן|דלקת שתן|זיהום בשתן','106','urinary tract infection'],
+  ['shingles|הרפס זוסטר|שלבקת חוגרת','107','herpes zoster'],['שפעת','108','influenza'],['קורונה','108','covid'],['הערכה גריאטרית|cga','8','geriatric assessment'],
+  ['כשירות','10','capacity'],['בדיקות סקר','11','screening'],['חיסונים|חיסון','11','vaccin'],['מיון','15','emergency department'],
+  ['בית אבות|בתי אבות|מוסד סיעודי','16','nursing home'],['polypharmacy|ריבוי תרופות|פוליפרמציה','22','polypharmacy'],['אלכוהול|alcohol','23','alcohol'],
+  ['לפני ניתוח|טרום ניתוח','27','preoperative'],['הרדמה','28','anesthesia'],['תזונה','30','nutrition'],['תת תזונה','30','malnutrition'],['השמנה','30','obesity'],
+  ['peg|גסטרוסטומיה','30','gastrostomy'],['בליעה|הפרעות בליעה|הפרעת בליעה|דיספגיה','31','dysphagia'],['בריאות הפה','32','oral health'],['ראייה|לקות ראייה','33','low vision'],
+  ['קטרקט','33','cataract'],['שמיעה|ירידה בשמיעה|לקות שמיעה|ליקוי שמיעה','34','hearing'],['bph|ערמונית מוגדלת|הגדלת ערמונית','38','benign prostatic'],
+  ['היפונתרמיה','39','hyponatremia'],['aredia',null,'pamidronate'],['חוק|ישראל|ברוקדייל|אפוטרופוס|אפוטרופסות|ייפוי כוח|ייפוי כוח מתמשך|הנחיות מקדימות','law'],
+  ['מאמרים|p005|beers|aa iwg|vascog','articles']
+].flatMap(([names,chapter,term])=>names.split('|').map(name=>[name,{chapter,term}])));
+// Hyphens and quotation marks vary in Hebrew typing: אי-ספיקת לב, מלר"ד.
+const aliasFor=query=>clinicalAliases.get(query.toLowerCase().replace(/[-\u05be\u2013]/g,' ').replace(/["'\u05f3\u05f4]/g,'').trim());
 let librarySearch,chapterListY=null,libraryQuestions;
 // Keep the filter only for this search visit, including Back from a result.
 // The search query and its scopes have their own persisted snapshot.
@@ -238,7 +248,7 @@ $('#librarySearchScope').onclick=e=>{
   searchChapters();
 };
 function libraryMatcher(query,includePartial){
-  const literal=query.toLowerCase(),alias=clinicalAliases.get(literal)?.term,words=literal.split(' ');
+  const literal=query.toLowerCase(),alias=aliasFor(literal)?.term,words=literal.split(' ');
   function match(text,title=false){
     if(!text)return null;
     const lower=text.toLowerCase();
@@ -386,7 +396,7 @@ function showLibrarySearch(active){
     return {chapter,label:notebookTitle(chapter)};
   };
   if(wants('summary')||wants('book')){
-    const term=HazzardSearchTerms.compile(query),preferred=clinicalAliases.get(term.text)?.chapter;
+    const term=HazzardSearchTerms.compile(query),preferred=aliasFor(query)?.chapter;
     for(const entry of orderedChapters){
       const text=searchLabel(entry),base=String(entry.number),study=base==='law'?'laws':base==='articles'?base:base+'s';
       const exactNumber=chapterOnly&&base===String(Number(chapterNumber));
@@ -404,6 +414,21 @@ function showLibrarySearch(active){
       }
     }
    }
+   // The printed page itself comes before the places that mention it.
+   const printed=!chapterOnly&&wants('book')&&/^(?:(?:pp?|page|\u05e2\u05de\u05d5\u05d3|\u05e2\u05de['\u05f3]?)\.?\s*(\d{1,4})|(\d{3,4}))$/iu.exec(query);
+   if(printed){
+     await scripts(['study-page']);
+     if(ticket!==searchTicket)return;
+     const number=Number(printed[1]||printed[2]),chapter=HazzardStudyPage.chapterForPage(number),text='Page '+number;
+     const entry=orderedChapters.find(row=>String(row.number)===chapter);
+     if(entry)add({...place(entry),text,titleMatch:true,hit:{at:0,length:text.length,exact:true},heading:true,source:'Book',href:'?chapter='+chapter+'#p'+number});
+   }
+   // A medicine by its name or an Israeli brand, matched by the Medicines index, unless a chapter title answers the word.
+   const addMedicine=async slip=>{
+     const medicine=await scripts(['drug-index']).then(()=>HazzardDrugs.named(query,slip)).catch(()=>null);
+     if(medicine&&ticket===searchTicket)add({chapter:'drugs',label:'Medicines',text:medicine.label,titleMatch:true,hit:{at:0,length:medicine.label.length,exact:true},heading:true,source:'Medicine',href:'?chapter=drugs&drug='+encodeURIComponent(medicine.id)});
+   };
+   if(!chapterOnly&&!printed&&!scopes.length&&!rows.length){await addMedicine(false);if(ticket!==searchTicket)return;}
    if(!chapterOnly)showFirstMatches();
    if(!chapterOnly){
      // Let a title or clinical alias open immediately, even on a slow connection.
@@ -515,7 +540,7 @@ function showLibrarySearch(active){
        await harrison();
      }
      if(ticket!==searchTicket)return;
-     if(!rows.some(row=>!row.hit.partial))await search(true);
+     if(!rows.some(row=>!row.hit.partial)){if(!scopes.length)await addMedicine(true);await search(true);}
    }
   if(ticket!==searchTicket)return;
    rows.sort(compare);

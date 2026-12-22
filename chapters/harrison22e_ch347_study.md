@@ -132,10 +132,6 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-313c055dd99194f3657961dc"><span>June 2026 Basic Q129</span> Serologic workup for suspected autoimmune hepatitis in a 77-year-old woman (p. 2630)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-65838368bc19171f"><span>Harrison Review</span> Most common and most characteristic symptom of liver disease</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e7d048532e5d9dcc"><span>Harrison Review</span> Advantages of MRCP over ERCP vs where ERCP remains superior</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6ed59a06dced98c4"><span>Harrison Review</span> Classifying liver biochemical abnormalities into hepatocellular, cholestatic, or mixed patterns</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6585c1ff4dd6dff1"><span>Harrison Review</span> Identifying the four components of the CAGE alcohol screening questionnaire</a></p>
 
 <details class="study-self-check" data-check-key="h347:recall-1"><summary>How do the autoantibody and immunoglobulin profiles distinguish autoimmune hepatitis, primary biliary cholangitis, primary sclerosing cholangitis, and alcoholic liver disease?</summary>
 

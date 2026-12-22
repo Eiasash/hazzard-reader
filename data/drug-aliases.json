@@ -22163,7 +22163,9 @@
     {
       "name": "Furosemide",
       "class": "Loop diuretics",
-      "aliases": [],
+      "aliases": [
+        "Lasix"
+      ],
       "sources": [
         {
           "chapter": "76",

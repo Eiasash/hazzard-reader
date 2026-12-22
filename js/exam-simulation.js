@@ -615,7 +615,7 @@ window.HazzardSimulation = (() => {
          confirmAttempt=exitAttempt=null;render();return;
       }
       if(confirmAttempt||exitAttempt||gridOpen||!host.querySelector('.mcq-options'))return;
-      const index='12345'.indexOf(e.key),letter='\u05d0\u05d1\u05d2\u05d3\u05d4'.indexOf(e.key),choiceIdx=Math.max(index,letter);
+      const choiceIdx=HazzardMCQ.choiceKey(e.key);
       const arrow=!e.target.closest?.('.mcq-lab-scroll,.table-scroll');
       const action=e.key.toLowerCase()==='f'?'flag':e.key.toLowerCase()==='n'||(arrow&&e.key==='ArrowRight')||(e.key==='Enter'&&!e.target.closest?.('a,button:enabled,summary'))?'next':e.key.toLowerCase()==='p'||(arrow&&e.key==='ArrowLeft')?'prev':null;
       const button=choiceIdx>=0?host.querySelectorAll('.mcq-options [data-choice]')[choiceIdx]:action?host.querySelector('[data-sim="'+action+'"]'):null;

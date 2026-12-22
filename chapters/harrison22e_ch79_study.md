@@ -123,8 +123,6 @@
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-798e5135a26163ef6dffd071"><span>May 2024 Basic Q119</span> Features of post-splenectomy infections (pp. 578–579)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-25fade3bda9f47fba53505e6"><span>June 2023 Basic Q111</span> PICC-related staphylococcal bacteremia in neutropenic septic shock (pp. 580–581)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e5168b95f3fad04e"><span>Harrison Review</span> Catheter exit-site erythema without tunnel involvement or bacteremia</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-2eead04bd9fb8835"><span>Harrison Review</span> Management of Sweet syndrome mimicking catheter infection</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bc4233e337281463"><span>Harrison Review</span> Skin biopsy histopathology in Sweet syndrome</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7211595edceb90b2"><span>Harrison Review</span> Contraindicated live vaccination after allogeneic transplant with chronic GVHD</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bee5a2cd620d8d20"><span>Harrison Review</span> Inpatient IV therapy for hemodynamically unstable neutropenic fever</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bef4ad571a906050"><span>Harrison Review</span> <em>Pneumocystis jirovecii</em> pneumonia after prolonged steroids for checkpoint-inhibitor pneumonitis</a></p>

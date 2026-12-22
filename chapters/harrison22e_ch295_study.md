@@ -84,8 +84,6 @@ Evaluate **acute** respiratory presentations with multiple simultaneous tests to
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-99f116fb26b48e73ef681993"><span>September 2024 Basic Q111</span> Clinical condition associated with pulsus paradoxus (severe COPD) (p. 2200)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-6a2f29526e115eaa"><span>Harrison Review</span> Using the (A–a)DO₂ difference on ABG to identify hypoventilation from narcotic overdose (pp. 2201, 2275)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ea29e2a42ff8aee6"><span>Harrison Review</span> Distinguishing RA-associated interstitial lung disease from kyphoscoliosis using TLC and DLCO (p. 2200)</a></p>
 
 <details class="study-self-check" data-check-key="h295:recall-1"><summary>What causes pulsus paradoxus in obstructive lung disease, and what does its appearance signify?</summary>
 

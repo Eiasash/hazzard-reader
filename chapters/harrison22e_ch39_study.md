@@ -109,10 +109,6 @@ Treatment begins by correcting all reversible underlying conditions—often requ
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-381c2473e6c6cba4"><span>Harrison Review</span> CPET findings distinguishing pulmonary from cardiac etiology of dyspnea (p. 271)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-3a399c125d2abb44"><span>Harrison Review</span> Matching dyspnea descriptors to afferent and efferent signaling pathways (pp. 267–268)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-c916f888c719c41a"><span>Harrison Review</span> Multisystem etiologies underlying chronic dyspnea (pp. 268–269)</a></p>
-
 <details class="study-self-check" data-check-key="h39:recall-1"><summary>How do afferent chemoreceptors, mechanoreceptors, and efferent corollary discharge map to distinct dyspnea sensations?</summary>
 
 <strong>Central (medulla) and peripheral (carotid body/aortic arch) chemoreceptors</strong> respond to hypoxemia, hypercapnia, or acidemia to cause <strong>air hunger</strong>; <strong>mechanoreceptors</strong> in airways, lungs, and chest wall respond to ↑ resistance or ↓ compliance to cause <strong>chest tightness</strong>; and <strong>efferent motor signals</strong> from motor cortex/brainstem sent via <strong>corollary discharge</strong> to the sensory cortex underlie <strong>work of breathing (effort)</strong> and may contribute to air hunger. (Harrison 22e, pp. 267–268; Fig. 39-1)
