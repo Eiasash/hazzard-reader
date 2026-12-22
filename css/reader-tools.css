@@ -280,7 +280,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .study-test{margin-top:1em;border-block:1px solid var(--rule);padding-block:.35em}
 .study-test>summary{cursor:pointer;color:var(--accent);min-height:44px;align-content:center}
 .study-test>summary h2{display:inline}
-#copy .study-question-row{display:flex;gap:.45em;align-items:baseline;justify-content:space-between;margin:0;border-bottom:1px solid var(--rule);font:400 var(--type-label)/1.4 var(--ui)}
+#copy .study-question-row:not([hidden]){display:flex;gap:.45em;align-items:baseline;justify-content:space-between;margin:0;border-bottom:1px solid var(--rule);font:400 var(--type-label)/1.4 var(--ui)}
 .study-question-row a{padding:.6em 0}
 .study-question-row a:first-child{min-width:0;flex:1}
 #copy .study-question-row:has(.study-source-link ~ .study-source-link){flex-wrap:wrap}

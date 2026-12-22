@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v958",
+      "date": "2026-12-22",
+      "changes": [
+        "Falls: the practice case about a home visit after a hip fracture has a clearer story and harder, fairer choices.",
+        "Israeli law: two practice cases on feeding a patient with dementia, during an infection and after it, have harder, fairer choices, and each explanation says when the other choices would fit.",
+        "If you had answered one of these three, it can come up once more.",
+        "Test yourself lists: a question taken out of practice no longer stays in the list."
+      ]
+    },
+    {
       "version": "v957",
       "date": "2026-12-22",
       "changes": [

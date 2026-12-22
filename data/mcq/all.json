@@ -72670,20 +72670,20 @@
     "id": "mcq-d3390289fc2a7b07d4824f8f",
     "sourceIndex": 926,
     "kind": "practice",
-    "q": "A 77-year-old has fallen on her stairs and fractured her hip. Before discharge an occupational therapist visits her home, observes stair use and identifies several hazards. Which next step best translates this assessment into effective fall prevention?",
+    "q": "A 77-year-old fell on her stairs and fractured her hip. Before discharge an occupational therapist visits her home. It is uncluttered and well lit, with rails on both sides of the stairs. Her habit is to climb them in loose slippers, carrying laundry in both hands. Which intervention best lowers her risk of another fall?",
     "o": [
-      "Send the family a general safety guide",
-      "Arrange routine fittings without review",
-      "Agree priorities and check adaptations",
-      "Rank hazards by standard checklist alone"
+      "Clear loose rugs and clutter",
+      "Fit brighter lights and stair rails",
+      "Coach her in safer stair use",
+      "Supply padded hip protectors"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Effective home interventions involve the patient in selecting priorities and include advice on safer movement. Follow-up helps her put the changes into practice.**\n\n**A. Send the family a general safety guide.** General advice misses the opportunity to tailor changes to the observed problems in her home.\n**B. Arrange routine fittings without review.** Changing the environment can prevent injury, but installation alone omits follow-up and support for safe use.\n**C. Agree priorities and check adaptations.** A shared plan links her abilities and usual behavior to specific changes and provides support after installation.\n**D. Rank hazards by standard checklist alone.** A checklist can identify hazards but cannot determine her priorities or address how she negotiates them.\n\nTrap: Routine fittings address physical hazards but leave open whether she has adapted her behavior and can use them safely.\n\nReference · Hazzard 8e, Ch. 43, pp. 639, 640 and World Guidelines for Falls Prevention 2022, Environmental interventions.",
-    "ref": "Hazzard 8e, Ch. 43, pp. 639, 640 and World Guidelines for Falls Prevention 2022, Environmental interventions",
+    "explanation": "**Home safety work after a fall depends on safe mobility advice and changed behavior rather than purely on changing the house. Match the measure to the risk seen in her own home.**\n\n**A. Clear loose rugs and clutter.** Removing trip hazards helps when the visit finds them. Her home is already uncluttered, so this leaves her actual risk unchanged.\n**B. Fit brighter lights and stair rails.** Poor light or a missing rail would call for this. Her stairs already have good light and two rails, but she cannot hold one with both hands full.\n**C. Coach her in safer stair use.** Her risk lies in how she uses the stairs. Practice with secure shoes and a free hand on the rail changes the behavior that puts her at risk.\n**D. Supply padded hip protectors.** Protectors are meant to reduce hip fractures, not falls. In randomized studies they offered little or no benefit.\n\nTrap: Better lights and rails sound like the fix for a stair fall, but both were already in place and she was not using the rails.\n\nReference · Hazzard 8e, Ch. 43, p. 640 and Ch. 53, p. 802 and World Guidelines for Falls Prevention 2022, Environmental interventions.",
+    "ref": "Hazzard 8e, Ch. 43, p. 640 and Ch. 53, p. 802 and World Guidelines for Falls Prevention 2022, Environmental interventions",
     "images": [],
     "topic": 36,
     "law": false,
@@ -72693,45 +72693,45 @@
     "topics": [],
     "sourceChecked": {
       "source": "Hazzard 8e and World Guidelines for Falls Prevention 2022",
-      "locator": "Ch. 43, pp. 639, 640 and World Guidelines for Falls Prevention 2022, Environmental interventions",
+      "locator": "Ch. 43, p. 640 and Ch. 53, p. 802 and World Guidelines for Falls Prevention 2022, Environmental interventions",
       "outcome": "VERIFIED",
-      "release": "practice-cover-8",
+      "release": "v958",
       "route": "practice-cover",
-      "changedAt": "2026-12-16T01:03:47+00:00"
+      "changedAt": "2026-12-22T00:20:37+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Send the family a general safety guide.** General advice misses the opportunity to tailor changes to the observed problems in her home."
+          "body": ". Clear loose rugs and clutter.** Removing trip hazards helps when the visit finds them. Her home is already uncluttered, so this leaves her actual risk unchanged."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Arrange routine fittings without review.** Changing the environment can prevent injury, but installation alone omits follow-up and support for safe use."
+          "body": ". Fit brighter lights and stair rails.** Poor light or a missing rail would call for this. Her stairs already have good light and two rails, but she cannot hold one with both hands full."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Agree priorities and check adaptations.** A shared plan links her abilities and usual behavior to specific changes and provides support after installation."
+          "body": ". Coach her in safer stair use.** Her risk lies in how she uses the stairs. Practice with secure shoes and a free hand on the rail changes the behavior that puts her at risk."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Rank hazards by standard checklist alone.** A checklist can identify hazards but cannot determine her priorities or address how she negotiates them."
+          "body": ". Supply padded hip protectors.** Protectors are meant to reduce hip fractures, not falls. In randomized studies they offered little or no benefit."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Effective home interventions involve the patient in selecting priorities and include advice on safer movement. Follow-up helps her put the changes into practice.**\n"
+        "text": "**Home safety work after a fall depends on safe mobility advice and changed behavior rather than purely on changing the house. Match the measure to the risk seen in her own home.**\n"
       },
       {
         "options": [
@@ -72754,7 +72754,7 @@
         ]
       },
       {
-        "text": "\nTrap: Routine fittings address physical hazards but leave open whether she has adapted her behavior and can use them safely.\n\nReference · Hazzard 8e, Ch. 43, pp. 639, 640 and World Guidelines for Falls Prevention 2022, Environmental interventions."
+        "text": "\nTrap: Better lights and rails sound like the fix for a stair fall, but both were already in place and she was not using the rails.\n\nReference · Hazzard 8e, Ch. 43, p. 640 and Ch. 53, p. 802 and World Guidelines for Falls Prevention 2022, Environmental interventions."
       }
     ],
     "content_changed": true
@@ -98368,20 +98368,20 @@
     "id": "mcq-972ad99b7102d74b69ff7d96",
     "sourceIndex": 1203,
     "kind": "practice",
-    "q": "בן 87 עם קיהיון נקבע כחולה הנוטה למות שאינו בשלב הסופי. עד שחלה בדלקת ריאות אכל בעזרה. כעת יש לו חום וצריכתו דרך הפה כמעט אפסית. בנו מבקש פיום קיבה עוד היום. כיצד ינהג הצוות?",
+    "q": "בן 87 עם קיהיון נקבע כחולה הנוטה למות שאינו בשלב הסופי. עד שחלה בדלקת ריאות אכל בעזרה. כעת יש לו חום, צריכתו דרך הפה כמעט אפסית ואין הוריית נגד למתן מזון ונוזלים. בנו מבקש פיום קיבה עוד היום. מהי דרך ההזנה המתאימה כעת?",
     "o": [
-      "לבצע פיום כעת למניעת התייבשות",
-      "להמתין לחזרת התיאבון לפני מתן נוזלים",
-      "לבחור בזונדה כפתרון קבוע כבר כעת",
-      "לדחות את הפיום ולהתאים הזנה זמנית"
+      "הזנה דרך פיום שיותקן היום",
+      "האכלה בפה במנות קטנות",
+      "מתן נוזלים בעירוי ללא מזון",
+      "הזנה זמנית בזונדה"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**אין לבצע פיום קיבה בזמן מחלה חריפה בחולה עם קיהיון הנוטה למות. בזמן הבירור יש להבטיח אספקת מזון ונוזלים בדרך מתאימה ולמנוע התייבשות.**\n\n**א. לבצע פיום כעת למניעת התייבשות.** מניעת התייבשות חיונית, אך אינה מצדיקה את הסיכון הכרוך בביצוע פיום קיבה במהלך מחלה חריפה.\n**ב. להמתין לחזרת התיאבון לפני מתן נוזלים.** גם כאשר ממתינים לבירור מצבו הרפואי ולהחלטה על דרך ההזנה, יש להקפיד על מניעת התייבשות.\n**ג. לבחור בזונדה כפתרון קבוע כבר כעת.** זונדה יכולה לשמש פתרון זמני, אך אי הנוחות והסיבוכים מגבילים את השימוש בה כדרך הזנה קבועה.\n**ד. לדחות את הפיום ולהתאים הזנה זמנית.** הזיהום החריף מונע כעת את ביצוע הפיום. אפשר לשקול זונדה לזמן קצר בהתאם למצבו הרפואי.\n\nמלכודת: הצורך למנוע התייבשות מחייב מענה מיידי אך אינו מצדיק ביצוע פיום בזמן דלקת ריאות חריפה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, החלטות א׳, ח׳–ט׳, עמ׳ 5–6.",
-    "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, החלטות א׳, ח׳–ט׳, עמ׳ 5–6",
+    "explanation": "**אין לבצע פיום קיבה בזמן מחלה חריפה בחולה עם קיהיון הנוטה למות. בזמן הבירור יש להבטיח אספקת מזון ונוזלים בדרך מתאימה ולמנוע התייבשות.**\n\n**א. הזנה דרך פיום שיותקן היום.** הפיום עדיף מבחינת הנוחות לאורך זמן, אך אין להתקין אותו בזמן מחלה חריפה משום שהדבר מסכן את חייו.\n**ב. האכלה בפה במנות קטנות.** זו הדרך המועדפת כל עוד היא מספקת את צרכיו. כשהצריכה דרך הפה כמעט אפסית הוא זקוק לדרך חלופית.\n**ג. מתן נוזלים בעירוי ללא מזון.** בשלב הסופי יש חובה לתת נוזלים אך לא מזון. הוא אינו בשלב הסופי, ולכן יש לספק לו גם מזון.\n**ד. הזנה זמנית בזונדה.** זונדה לזמן קצר מספקת מזון ונוזלים עד לקבלת החלטה על הדרך הקבועה, ואין להשתמש בה כתחליף קבוע.\n\nמלכודת: עירוי נוזלים מונע התייבשות, אך נוזלים ללא מזון מתאימים לחולה בשלב הסופי ולא לו.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק א׳ סעיף 5, פרק ב׳ סעיפים 3, 9 והחלטות א׳, ח׳–ט׳, עמ׳ 2–6.",
+    "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק א׳ סעיף 5, פרק ב׳ סעיפים 3, 9 והחלטות א׳, ח׳–ט׳, עמ׳ 2–6",
     "images": [],
     "topic": 34,
     "law": true,
@@ -98390,39 +98390,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, החלטות א׳, ח׳–ט׳, עמ׳ 5–6",
+      "locator": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק א׳ סעיף 5, פרק ב׳ סעיפים 3, 9 והחלטות א׳, ח׳–ט׳, עמ׳ 2–6",
       "outcome": "VERIFIED",
-      "release": "practice-cover-17",
+      "release": "v958",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:30:19+00:00"
+      "changedAt": "2026-12-22T00:20:37+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לבצע פיום כעת למניעת התייבשות.** מניעת התייבשות חיונית, אך אינה מצדיקה את הסיכון הכרוך בביצוע פיום קיבה במהלך מחלה חריפה."
+          "body": ". הזנה דרך פיום שיותקן היום.** הפיום עדיף מבחינת הנוחות לאורך זמן, אך אין להתקין אותו בזמן מחלה חריפה משום שהדבר מסכן את חייו."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להמתין לחזרת התיאבון לפני מתן נוזלים.** גם כאשר ממתינים לבירור מצבו הרפואי ולהחלטה על דרך ההזנה, יש להקפיד על מניעת התייבשות."
+          "body": ". האכלה בפה במנות קטנות.** זו הדרך המועדפת כל עוד היא מספקת את צרכיו. כשהצריכה דרך הפה כמעט אפסית הוא זקוק לדרך חלופית."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לבחור בזונדה כפתרון קבוע כבר כעת.** זונדה יכולה לשמש פתרון זמני, אך אי הנוחות והסיבוכים מגבילים את השימוש בה כדרך הזנה קבועה."
+          "body": ". מתן נוזלים בעירוי ללא מזון.** בשלב הסופי יש חובה לתת נוזלים אך לא מזון. הוא אינו בשלב הסופי, ולכן יש לספק לו גם מזון."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". לדחות את הפיום ולהתאים הזנה זמנית.** הזיהום החריף מונע כעת את ביצוע הפיום. אפשר לשקול זונדה לזמן קצר בהתאם למצבו הרפואי."
+          "body": ". הזנה זמנית בזונדה.** זונדה לזמן קצר מספקת מזון ונוזלים עד לקבלת החלטה על הדרך הקבועה, ואין להשתמש בה כתחליף קבוע."
         }
       ]
     ],
@@ -98451,7 +98451,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: הצורך למנוע התייבשות מחייב מענה מיידי אך אינו מצדיק ביצוע פיום בזמן דלקת ריאות חריפה.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, החלטות א׳, ח׳–ט׳, עמ׳ 5–6."
+        "text": "\nמלכודת: עירוי נוזלים מונע התייבשות, אך נוזלים ללא מזון מתאימים לחולה בשלב הסופי ולא לו.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק א׳ סעיף 5, פרק ב׳ סעיפים 3, 9 והחלטות א׳, ח׳–ט׳, עמ׳ 2–6."
       }
     ],
     "content_changed": true
@@ -126822,20 +126822,20 @@
     "id": "mcq-b05da4df5691426eedd44d74",
     "sourceIndex": 1509,
     "kind": "practice",
-    "q": "לבת 83 עם קיהיון שנקבעה כחולה הנוטה למות הותקן בעבר פיום קיבה. לאחר החלמה מזיהום היא שוב אוכלת ברצון. הערכת בליעה עדכנית מאפשרת אכילה זהירה במרקם מותאם, אך התזונאית מצאה שהכמות אינה מספקת. כיצד נכון לשלב את דרכי ההזנה?",
+    "q": "לבת 83 עם קיהיון שנקבעה כחולה הנוטה למות הותקן בעבר פיום קיבה. לאחר החלמה מזיהום היא שוב אוכלת ברצון. הערכת בליעה עדכנית מאפשרת אכילה זהירה במרקם מותאם, אך התזונאית מצאה שגם עם תוספי מזון הכמות אינה מספקת. איזו תוכנית הזנה מתאימה לה?",
     "o": [
-      "לעבור להזנה דרך הפיום בכל הארוחות",
-      "להנהיג מרקם אחיד כמקובל במחלקה",
-      "להאכיל בזהירות ולהשלים דרך הפיום",
-      "להפסיק את השימוש בפיום עם שובה לאכול"
+      "הזנה בפיום וטעימות בפה",
+      "אכילה בפה והשלמה בתוספי מזון",
+      "אכילה בפה והשלמה דרך הפיום",
+      "אכילה בפה ומעקב אחר המשקל"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**פיום קיבה אינו מחייב לוותר על אכילה דרך הפה כשהיא אפשרית. יש להתאים את ההאכלה לבליעה ולהשלים את החסר לפי הערכת הצרכים האישית.**\n\n**א. לעבור להזנה דרך הפיום בכל הארוחות.** עצם קיום הפיום אינו מחייב להפסיק אכילה דרך הפה כשההערכה הרפואית מאפשרת אותה.\n**ב. להנהיג מרקם אחיד כמקובל במחלקה.** מרקם המזון ושיטת ההאכלה צריכים להיקבע לפי הערכה אישית של מצבה ושל כושר הבליעה שלה.\n**ג. להאכיל בזהירות ולהשלים דרך הפיום.** אפשר להמשיך להאכיל בזהירות לפי הערכת הבליעה. הפיום מאפשר להשלים את צרכיה כשאינה מקבלת די מזון דרך הפה.\n**ד. להפסיק את השימוש בפיום עם שובה לאכול.** חזרת התיאבון אינה מבטיחה מענה לצרכים התזונתיים, וכאן נמצא במפורש שהכמות דרך הפה אינה מספקת.\n\nמלכודת: הפסקת השימוש בפיום עם שובה לאכול מתעלמת מהפער בין היכולת לבלוע בבטחה לבין היכולת לקבל כמות מספקת.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 5–6 והחלטות ו׳–ז׳, ט׳, עמ׳ 3, 5–6.",
-    "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 5–6 והחלטות ו׳–ז׳, ט׳, עמ׳ 3, 5–6",
+    "explanation": "**פיום קיבה אינו מחייב לוותר על אכילה דרך הפה כשהיא אפשרית. יש להתאים את ההאכלה לבליעה ולהשלים את החסר לפי הערכת הצרכים האישית.**\n\n**א. הזנה בפיום וטעימות בפה.** פיום קיים אינו מחייב לוותר על הארוחות. הדרך המועדפת היא דרך הפה, והערכת הבליעה מאפשרת לה לאכול.\n**ב. אכילה בפה והשלמה בתוספי מזון.** תוכנית כזו מתאימה כשהתוספים מכסים את צרכיה. כאן התזונאית מצאה שגם איתם הכמות אינה מספקת.\n**ג. אכילה בפה והשלמה דרך הפיום.** היא ממשיכה לאכול בזהירות במרקם המותאם, והפיום מספק את המזון והנוזלים שאינה מקבלת במידה הראויה דרך הפה.\n**ד. אכילה בפה ומעקב אחר המשקל.** מעקב לבדו מתאים כשהכמות שנאכלת מספיקה. כאן החסר כבר נקבע, ויש לספק לה את המזון והנוזלים החסרים.\n\nמלכודת: תוספי מזון נראים כפתרון הטבעי לאכילה מועטה, אבל ההערכה כבר הראתה שאינם סוגרים את החסר.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 3, 5–6 והחלטות א׳, ו׳–ט׳, עמ׳ 3, 5–6.",
+    "ref": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 3, 5–6 והחלטות א׳, ו׳–ט׳, עמ׳ 3, 5–6",
     "images": [],
     "topic": 34,
     "law": true,
@@ -126844,39 +126844,39 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "משרד הבריאות",
-      "locator": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 5–6 והחלטות ו׳–ז׳, ט׳, עמ׳ 3, 5–6",
+      "locator": "משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 3, 5–6 והחלטות א׳, ו׳–ט׳, עמ׳ 3, 5–6",
       "outcome": "VERIFIED",
-      "release": "practice-cover-17",
+      "release": "v958",
       "route": "practice-cover",
-      "changedAt": "2026-12-15T23:30:19+00:00"
+      "changedAt": "2026-12-22T00:20:37+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לעבור להזנה דרך הפיום בכל הארוחות.** עצם קיום הפיום אינו מחייב להפסיק אכילה דרך הפה כשההערכה הרפואית מאפשרת אותה."
+          "body": ". הזנה בפיום וטעימות בפה.** פיום קיים אינו מחייב לוותר על הארוחות. הדרך המועדפת היא דרך הפה, והערכת הבליעה מאפשרת לה לאכול."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". להנהיג מרקם אחיד כמקובל במחלקה.** מרקם המזון ושיטת ההאכלה צריכים להיקבע לפי הערכה אישית של מצבה ושל כושר הבליעה שלה."
+          "body": ". אכילה בפה והשלמה בתוספי מזון.** תוכנית כזו מתאימה כשהתוספים מכסים את צרכיה. כאן התזונאית מצאה שגם איתם הכמות אינה מספקת."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". להאכיל בזהירות ולהשלים דרך הפיום.** אפשר להמשיך להאכיל בזהירות לפי הערכת הבליעה. הפיום מאפשר להשלים את צרכיה כשאינה מקבלת די מזון דרך הפה."
+          "body": ". אכילה בפה והשלמה דרך הפיום.** היא ממשיכה לאכול בזהירות במרקם המותאם, והפיום מספק את המזון והנוזלים שאינה מקבלת במידה הראויה דרך הפה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". להפסיק את השימוש בפיום עם שובה לאכול.** חזרת התיאבון אינה מבטיחה מענה לצרכים התזונתיים, וכאן נמצא במפורש שהכמות דרך הפה אינה מספקת."
+          "body": ". אכילה בפה ומעקב אחר המשקל.** מעקב לבדו מתאים כשהכמות שנאכלת מספיקה. כאן החסר כבר נקבע, ויש לספק לה את המזון והנוזלים החסרים."
         }
       ]
     ],
@@ -126905,7 +126905,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: הפסקת השימוש בפיום עם שובה לאכול מתעלמת מהפער בין היכולת לבלוע בבטחה לבין היכולת לקבל כמות מספקת.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 5–6 והחלטות ו׳–ז׳, ט׳, עמ׳ 3, 5–6."
+        "text": "\nמלכודת: תוספי מזון נראים כפתרון הטבעי לאכילה מועטה, אבל ההערכה כבר הראתה שאינם סוגרים את החסר.\n\nאסמכתא · משרד הבריאות, המלצות מותב הוועדה הארצית בעניין פיום קיבה לחולה עם קיהיון הנוטה למות, 11.8.2016, פרק ב׳ סעיפים 3, 5–6 והחלטות א׳, ו׳–ט׳, עמ׳ 3, 5–6."
       }
     ],
     "content_changed": true
