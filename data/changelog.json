@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v960",
+      "date": "2026-12-22",
+      "changes": [
+        "Practice: six cases allowed a second answer. Each case now has one fact more, or a clearer question, so that one answer is left: a rifle at home in major depression, new lumps on methotrexate, low blood pressure after nitroglycerin in an infarction, back pain with cognitive impairment, a pulmonary embolism with colon cancer, and a red patch over the sacrum.",
+        "26 other questions were checked against their sources for the same reason, and their answers are right.",
+        "If you had answered one of the six, it can come up once more."
+      ]
+    },
+    {
       "version": "v959",
       "date": "2026-12-22",
       "changes": [
