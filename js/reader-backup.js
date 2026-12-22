@@ -218,16 +218,23 @@ function recordSentBackup(receipt,message){
   try{
     localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
   }catch(error){notebookStatus(HazzardHealth.plain(error,'The sent date could not be saved. Confirm again.'));return false}
-  let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
+  let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so Home may still ask for one.';}
   refreshBackupStatus();refreshSentStatus();notebookStatus(message+dateNote);return true;
 }
 confirmSent.onclick=()=>{
   if(!pendingSend||exportBusy||!recordSentBackup(pendingSend,'Backup marked as sent.'))return;
   pendingSend=null;try{sessionStorage.removeItem(BACKUP_SENT_KEY)}catch{}showPendingSend();
 };
+ // The one question Backup asks before it goes on.
+ function ask(action,run,...question){
+  const dialog=$('#backupNoteWarning'),proceed=$('#backupNoteProceed');
+  $('#backupNoteQuestion').replaceChildren(...question);proceed.textContent=action;
+  proceed.onclick=()=>{dialog.close();run()};
+  dialog.showModal();
+ }
  function confirmFailedNotes(send,ids){
-  const dialog=$('#backupNoteWarning'),warning=$('#backupNoteQuestion'),proceed=$('#backupNoteProceed');
-  warning.replaceChildren(ids.length===1?"A question note didn't save (":"Question notes didn't save (");
+  const dialog=$('#backupNoteWarning'),warning=document.createElement('span');
+  warning.append(ids.length===1?"A question note didn't save (":"Question notes didn't save (");
   const links=new Map();
   for(const id of ids){
     const link=document.createElement('a');link.href=HazzardEvidence.questionURL(id);link.dir='auto';
@@ -235,9 +242,8 @@ confirmSent.onclick=()=>{
     if(links.size)warning.append(', ');warning.append(link);links.set(id,link);
   }
   const action=send?'Send anyway':'Export anyway';
-  warning.append('). '+action+'?');proceed.textContent=action;
-   proceed.onclick=()=>{dialog.close();exportBackup(send,true)};
-  dialog.showModal();
+  warning.append('). '+action+'?');
+  ask(action,()=>exportBackup(send,true),warning);
   // Links and confirmation work immediately, including when the catalogue is unavailable.
   HazzardQuestionData.catalog().then(rows=>{
     for(const q of rows){
@@ -280,7 +286,7 @@ confirmSent.onclick=()=>{
        }catch(error){notebookStatus(error.name==='AbortError'?'Sharing canceled.':'Could not share the backup. Use Save file.');return;}
      }else{
        downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
-       let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so the reminder may still show.';}
+       let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' The backup date could not be saved on this phone, so Home may still ask for one.';}
        refreshBackupStatus();refreshSentStatus();notebookStatus('Backup download requested. Keep the file somewhere safe.'+kept+dateNote);return;
      }
      const operation='Share sheet opened.';
@@ -428,18 +434,60 @@ async function restoreFile(event){
       throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
     }
     HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
-    if(changes.some(change=>change.key===HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
-    if(changes.some(change=>change.key===HazzardFlashcardStore.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
-    if(changes.some(change=>change.key===HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
-    readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
      restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
-     dispatchEvent(new Event('hazzard-notebook-restored'));
-    HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();
+    showRestored(changes.map(change=>change.key));
     notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}
 };
+// Every open screen reads the notebook again after a restore or a return to an earlier copy.
+function showRestored(keys){
+  if(keys.includes(HazzardAnswerHighlights.KEY))dispatchEvent(new Event('hazzard-answer-highlights-change'));
+  if(keys.includes(HazzardFlashcardStore.KEY))dispatchEvent(new Event('hazzard-flashcards-change'));
+  if(keys.includes(HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
+  readDisplay();applyDisplay();window.HazzardWhatsNewRefresh?.();
+  dispatchEvent(new Event('hazzard-notebook-restored'));
+  HazzardMCQ.refreshSettings();reader.mcq?.sync();refreshResume();refreshBackupStatus();refreshSentStatus();reader.notebook?.renderNotebook();refreshLibraryMarks();
+}
+const goBackRow=$('#goBackNotebook');
+const copyName=({at,before})=>{
+  const day=HazzardReview.day(at),away=HazzardPlan.daysBetween(day,HazzardReview.day()),label=backupDate(at).label;
+  const name=away===0?'today':away===1?'yesterday':new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Jerusalem',weekday:'long'}).format(at);
+  return name+', '+label+(before?' (before you went back)':'');
+};
+async function refreshHeldCopies(){
+  await HazzardStorage.ready;
+  const held=await HazzardStorage.heldCopies().catch(()=>[]);
+  goBackRow.hidden=!held.length;
+  return held;
+}
+goBackRow.onclick=async()=>{
+  const held=await refreshHeldCopies();if(!held.length)return;
+  const sheet=HazzardControls.sheet('Go back to the copy of'),list=document.createElement('div');
+  list.className='sheet-list';
+  for(const copy of held){
+    const row=document.createElement('button');row.type='button';row.className='sheet-row';
+    const name=copyName(copy);row.textContent=name[0].toUpperCase()+name.slice(1);
+    row.onclick=()=>{
+      sheet.close();
+      ask('Go back',()=>goBackTo(copy),'Go back to the copy of '+name+'? It replaces your whole notebook: answers, highlights, notes and places. What you have now is kept as a copy, so you can undo this.');
+    };
+    list.append(row);
+  }
+  sheet.append(list);document.body.append(sheet);sheet.onclose=()=>sheet.remove();
+  HazzardControls.show(sheet);
+};
+async function goBackTo(copy){
+  setButtonUnavailable(goBackRow,'Going back…');notebookStatus('Going back…');
+  try{
+    flushPendingNote();reader.mcq?.flushErrorRule?.();
+    if(reader.mcq?.hasUnsaved||reader.noteDrafts.size)throw Error('Some changes are not saved yet. Nothing was changed.');
+    showRestored(await HazzardStorage.goBack(copy));
+    notebookStatus('Your notebook is now the copy of '+copyName({at:copy.at})+'. To undo, tap Go back again and choose the first copy.');
+  }catch(error){notebookStatus(HazzardHealth.plain(error,'Going back failed. Nothing was changed.'))}
+  finally{setButtonUnavailable(goBackRow);refreshHeldCopies();}
+}
 function showKeptBackupItems(notes){
   document.getElementById('backupKeptItems')?.remove();
   if(!notes.length)return;
@@ -469,6 +517,7 @@ function showKeptBackupItems(notes){
       }
     }
     $('#examDateSave').hidden=section!==settingsParts.get('exam-date');
+    refreshHeldCopies();
     HazzardPlan.syncSettings(true);
     const diagnostics=$('#readerDebug');diagnostics.hidden=sectionPage!==diagnostics;
     if(!diagnostics.hidden)paneReady=HazzardLoadScript('js/reader-debug-export.js').then(()=>HazzardDebug.show());
@@ -482,5 +531,5 @@ function showKeptBackupItems(notes){
     }
     return paneReady;
   }
-return {restoreFile,showSettings};
+return {restoreFile,showSettings,saveFile:()=>exportBackup(false)};
 };

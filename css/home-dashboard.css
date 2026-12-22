@@ -53,6 +53,8 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 #desk .home-priorities {display:contents}
 #statsViewport #homeAnsweredToday {margin:4px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 
+#desk #homeBackup {display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0;padding-inline:var(--row-pad-inline);color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
+#desk #homeBackup button {min-block-size:44px;padding-inline:0;font:600 var(--type-label)/1.4 var(--ui)}
 #desk .home-help {display:flex;justify-content:space-between;align-items:center;gap:8px;
   padding:0 12px}
 #desk .home-help a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);

@@ -2,6 +2,21 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v963",
+      "date": "2026-12-22",
+      "changes": [
+        "Practice: a timed test or past paper you paused has its own row there, with the time left. Tap it to go on from the same question.",
+        "Practice: Learn 10 new cards, once a day, so Flashcards has something due even if you have never graded a card.",
+        "Home: when your last backup file is older than a week, one line says so. Tap Save a backup file beside it.",
+        "Settings, Backup: you can go back to the notebook as it was on any of the past 7 days. The present notebook is kept first, so you can undo it.",
+        "Settings, Exam date: under the days left, one line says whether you will reach every question before the exam at your present pace.",
+        "On the phone: hold the reader's icon to open Today or Next questions directly.",
+        "Chapters: a search you left more than 4 hours ago is cleared, and the chapter list opens.",
+        "Highlights whose sentence was rewritten: the words you marked are shown at the end of that chapter, as well as in Notebook.",
+        "Removed: Auto-number for highlights and the labels on question notes. Add number still works, and highlights you already numbered look the same."
+      ]
+    },
+    {
       "version": "v962",
       "date": "2026-12-22",
       "changes": [

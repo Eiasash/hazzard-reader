@@ -220,7 +220,7 @@ window.HazzardSimulation = (() => {
         const session=viewed(v);
          const resume=place?.screen==='simulation'&&place.sessionId===(session?.id||null);
           if(linkedResult){HazzardRouter.ensureParent(HazzardSetComplete.EXAMS);setup=false;reviewing=false;}
-          else if(session?.status==='running'&&!session.pausedAt){setup=false;reviewing=false;gridOpen=false;}
+          else if(session?.status==='running'&&(!session.pausedAt||history.state?.resumePaused===session.pausedAt)){setup=false;reviewing=false;gridOpen=false;}
           else if(session?.status==='submitted'&&resumeView?.simulationResult===session.id){setup=false;reviewing=resumeView.reviewing===true;}
           else if(resume&&new URL(location.href).searchParams.has('practiceResume')){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}
         if(resultPlace&&resultPlace.session===session?.id){reviewing=history.state?.hazzardExamReview===resultPlace.session;setup=false;}

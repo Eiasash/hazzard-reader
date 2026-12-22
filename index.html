@@ -101,7 +101,6 @@ const HAZZARD_ICONS = {
   sliders: '<path d="M5 7h9M18 7h1M5 17h1M10 17h9"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
   play: '<path d="M8 5l11 7-11 7z"/>',
   pill: '<rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/>',
-  tag: '<path d="M4 4h7l9 9-7 7-9-9zM8 8v.01"/>',
   link: '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
   filter: '<path d="M4 5h16l-6 7.5V19l-4-2v-4.5z"/>',
   text: '<path d="M9 5h6M12 5v14M9 19h6"/>',
@@ -254,7 +253,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v962" integrity="sha256-GLxabr56STOie/5F8n8RCROpGKz3F0xOQjExAGV+XQk= sha256-WohxG+KZLwkS8Jhj5sFhKUMOInGFJv/aZJSzCF2fNDA="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v963" integrity="sha256-f98QGPl9CALy0LmfZtHvYWovf0Ox/mqblPjcri3DHBM= sha256-kX0ku3PcEVk/XAsp5PgNw9i+cWzYXTlPXRrLApgYb5k="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -742,6 +741,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <a id="homeKeyNumbers" class="practice-due" href="?home=1&amp;panel=cram" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Key numbers<span aria-hidden="true"> · </span><span data-exam-days></span></strong><span aria-hidden="true">›</span></a>
   <a id="homeScore" href="?stats=1" aria-description="Open Progress"><div class="home-progress-card" id="progressCard"><div class="home-coverage" id="homeCoverage"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homePracticeLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg><span>Practice questions</span><span id="homePracticeCount">…</span><span class="home-meter" id="homePractice" role="progressbar" aria-label="Practice questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></div></div></a>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
+  <p id="homeBackup" hidden><span></span><button type="button" class="quiet">Save a backup file</button></p>
   <div class="home-help"><span class="home-guide-line"><a id="homeGuide" href="guide.html">How to use this site</a></span><a id="whatsNewButton" href="?home=1&amp;panel=whatsNew">What’s new</a></div>
 </div>
 <template id="progressDetails">
@@ -779,7 +779,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
     <button type="button" id="markNoteToggle" aria-label="Edit note"></button>
     <button type="button" id="markDelete" aria-label="Remove highlight"></button>
   </div>
-  <div id="markMoreList" class="mark-more action-bar" hidden><div id="inkStyle" role="group" aria-label="Highlight colour"></div><button type="button" id="markErase" aria-label="Erase highlights by dragging across them"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20h14M9 17l-3.5-3.5a1.4 1.4 0 0 1 0-2l7-7a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2L12 17z"/></svg><span>Erase</span></button><button type="button" data-select-reader-text aria-label="Select text to copy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5h6M12 5v14M9 19h6"/></svg><span>Select text</span></button><button type="button" id="pointChip" aria-pressed="false" aria-label="Add number" title="Add number"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10.5 9l2-1.5V17"/></svg><span>Add number</span></button><button type="button" id="penNumbers" role="switch" aria-checked="false" aria-label="Auto-number future highlights"><span class="number-switch" aria-hidden="true"></span><span class="number-switch-label">Auto-number</span></button><button type="button" id="pointRestart" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4"/></svg><span>Restart at 1</span></button></div>
+  <div id="markMoreList" class="mark-more action-bar" hidden><div id="inkStyle" role="group" aria-label="Highlight colour"></div><button type="button" id="markErase" aria-label="Erase highlights by dragging across them"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20h14M9 17l-3.5-3.5a1.4 1.4 0 0 1 0-2l7-7a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2L12 17z"/></svg><span>Erase</span></button><button type="button" data-select-reader-text aria-label="Select text to copy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5h6M12 5v14M9 19h6"/></svg><span>Select text</span></button><button type="button" id="pointChip" aria-pressed="false" aria-label="Add number" title="Add number"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10.5 9l2-1.5V17"/></svg><span>Add number</span></button><button type="button" id="pointRestart" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4"/></svg><span>Restart at 1</span></button></div>
   <textarea id="markNote" aria-label="Highlight note" placeholder="Note" rows="2" maxlength="500" hidden></textarea>
 </div>
 
@@ -811,7 +811,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v962</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v963</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
@@ -833,12 +833,14 @@ if(window.HazzardTodayHint){
   delete window.HazzardTodayHint;
 }
 </script>
+<a class="practice-due" id="practicePaused" href="?chapter=mock" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span></span></strong><span aria-hidden="true">›</span></a>
 <div class="practice-grid">
 <a class="practice-due" id="openStatistics" href="?stats=1"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 20h16M7 16v-5M12 16V8M17 16v-2"/></svg>Questions &amp; progress</strong></a>
 <a class="practice-due" href="?tab=flashcards&amp;order=due"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg>Flashcards</strong></a>
 <a class="practice-due" href="?chapter=drugs&amp;via=practice"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="8.5" width="16" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg>Medicines</strong></a>
 <a id="practiceSyllabus" class="practice-due" href="?practice=1&amp;panel=syllabus"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Required syllabus</strong></a>
 </div>
+<a class="practice-due" id="practiceNewCards" href="?tab=flashcards&amp;order=new" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="7" width="13" height="10" rx="2"/><path d="M7.5 4h11a2 2 0 0 1 2 2v8"/></svg>Learn 10 new cards</strong><span aria-hidden="true">›</span></a>
 </section><section tabindex="0" data-pane="syllabus" data-title="Required syllabus" hidden><article class="reading-copy" id="syllabusContent" aria-live="polite"></article></section><section data-pane="cram" data-title="Key numbers" hidden><div id="cramBody"></div></section>
 <section data-pane="notebook" data-title="Notebook" hidden>
   <div id="notebookFilters" class="choice-chips" role="group" aria-label="Show notebook entries"></div>
@@ -856,6 +858,7 @@ if(window.HazzardTodayHint){
 </section>
 <section data-pane="backup" data-title="Backup" hidden>
 <div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span><button type="button" class="tip" popovertarget="tipBackup" aria-label="About backups"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg></button></p><div class="card-actions"><button id="backupNotebook" aria-label="Save file: back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="tipBackup" popover class="tip-text">Your notebook is saved on this phone only. Save a copy of your highlights, places and practice progress. Restore a .txt or .json backup to add its saved items and keep your existing ones. The change count groups edits by chapter or notebook section.</p><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
+<button id="goBackNotebook" type="button" class="settings-row" hidden>Go back to the copy of an earlier day</button>
 <p class="meta backup-explainer">Your progress is saved on this phone. Save a backup file now and then.</p><div id="backupRecovery"></div>
 <button id="keepOnPhone" type="button" class="settings-row" hidden>Keep offline files on this phone</button><p id="storageProtectionHelp" class="meta" role="status" hidden></p>
 </section></dialog>

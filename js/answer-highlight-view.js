@@ -91,7 +91,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
          let archive=host.querySelector(':scope > [data-prior-excerpt]');
          if(!archive){
            archive=document.createElement('div');archive.dataset.priorExcerpt='';archive.dataset.readerMetadata='highlight';
-           const caption=document.createElement('small');caption.dir='ltr';caption.lang='en';caption.textContent='Saved from an earlier explanation';
+           const caption=document.createElement('small');caption.dir='ltr';caption.lang='en';caption.textContent=HazzardAnswerHighlights.EARLIER_TEXT;
            archive.append(caption);host.append(archive);
          }
          const excerpt=document.createElement('p');
@@ -151,13 +151,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       if(found&&found.option===option)items.push({id,mark:item,start:found.start,end:found.end});
     }
     const sameBlock=sameBlockForIndex(regionIx);
-    let pts=null,regionOffset=0;
-    if(mark.number){
-      pts=questionPoints(value);
-      for(const opt of [null,...current.order]){if(opt===option)break;const r=source.find(x=>x.option===opt)?.ix;if(r)regionOffset+=r.s.length+1;}
-    }
-    const strokeColour=mark.number?resolvePointStrokeColour(text,start,end,items,{colour,sameBlock,allPoints:pts,offset:regionOffset}):colour;
-    const plan=planHighlightStroke(text,start,end,items,{colour:strokeColour,numbered:Boolean(mark.number),sameBlock}),now=Date.now();
+    const plan=planHighlightStroke(text,start,end,items,{colour,sameBlock}),now=Date.now();
     if(plan.noChange){
       if(plan.openItem){
         const choices=(plan.choices||[plan.openItem]).map(i=>['answer',i.id]);
@@ -180,29 +174,12 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       value.items[id]={...rest,questionId:mark.questionId,region:option===null?'main':'option',...(option===null?{}:{optionIndex:option}),
         text:text.slice(left,right),prefix:text.slice(Math.max(0,left-48),left),suffix:text.slice(right,right+48),
         at:fields.at??now,updatedAt:Math.max(now,(value.items[id]?.updatedAt||0)+1),removed:false};
-      return id;
     }
-    if(mark.number){
-      const consumedIds=new Set(plan.consumed.map(i=>i.id));
-      pts=pts.filter(p=>!consumedIds.has(p.id));
-    }
-    const createdIds=[];
     for(const piece of plan.create){
-      const fields={colour:strokeColour};
+      const fields={colour};
       if(piece.reuseAt!==undefined)fields.at=piece.reuseAt;
       if(piece.notes.length)fields.note=piece.notes.join('\n');
-      if(mark.number){
-        if(piece.restart)fields.restart=true;
-        fields.number=nextPointNumber(pts,regionOffset+piece.start,regionOffset+piece.end);
-      }
-      const id=put(piece.start,piece.end,fields,piece.reuseId);
-      if(mark.number){
-        pts.push({id,mark:value.items[id],start:regionOffset+piece.start,end:regionOffset+piece.end});
-        createdIds.push(id);
-      }
-    }
-    if(mark.number&&createdIds.length){
-      for(const id of createdIds)renumberPointRun(pts,id,'updatedAt');
+      put(piece.start,piece.end,fields,piece.reuseId);
     }
     return {changed:true,consumedIds:new Set(plan.consumed.map(i=>i.id))};
   }

@@ -11,6 +11,7 @@ body #panel #examDateInput {
 }
 body #panel .settings-exam-date>:is(.exam-date-purpose,#examDateNote) {flex:0 0 100%;order:1;margin:0;color:var(--muted)}
 body #panel .settings-exam-date:not(.settings-active-section)>.exam-date-purpose,#examDateNote:empty {display:none}
+#examPace {display:block}
 body #panel #examDateSave {order:2;inline-size:88px;min-block-size:44px;border-color:var(--primary-blue);background:var(--primary-blue);color:var(--primary-text);font-weight:600}
 
 .mcq-result-saved{margin:10px 0}

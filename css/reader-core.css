@@ -654,6 +654,7 @@ body #panel #examDateInput {
 }
 body #panel .settings-exam-date>:is(.exam-date-purpose,#examDateNote) {flex:0 0 100%;order:1;margin:0;color:var(--muted)}
 body #panel .settings-exam-date:not(.settings-active-section)>.exam-date-purpose,#examDateNote:empty {display:none}
+#examPace {display:block}
 body #panel #examDateSave {order:2;inline-size:88px;min-block-size:44px;border-color:var(--primary-blue);background:var(--primary-blue);color:var(--primary-text);font-weight:600}
 
 .mcq-result-saved{margin:10px 0}
@@ -1151,6 +1152,8 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 }
 #desk .practice-due {margin:0;text-decoration:none}
 #desk #homeKeyNumbers[hidden] {display:none!important}
+#panel [data-pane=practice] .practice-due[hidden] {display:none!important}
+#panel [data-pane=practice] #practicePaused {margin-block-end:8px}
 :is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
@@ -1189,7 +1192,6 @@ body .today-overdue button {margin:0;padding-block:0;border:0;border-radius:0;ba
 body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {color:inherit;font-weight:600}
 #panel [data-pane=practice] .practice-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-block:0 8px}
 #panel [data-pane=practice] .practice-grid>.practice-due {grid-template-columns:minmax(0,1fr);margin:0}
-#panel [data-pane=practice] .practice-grid>.practice-due[hidden] {display:none!important}
 #panel [data-pane=practice] .practice-grid>.practice-due {justify-items:center;min-height:52px!important;padding-inline:4px!important;text-align:center}
 #panel [data-pane=practice] .practice-grid>.practice-due strong {display:block}
 #panel [data-pane=practice] .practice-grid>.practice-due strong>.ic {display:block;margin:0 auto 2px}
@@ -1349,6 +1351,8 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 #desk .home-priorities {display:contents}
 #statsViewport #homeAnsweredToday {margin:4px 0;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 
+#desk #homeBackup {display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0;padding-inline:var(--row-pad-inline);color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
+#desk #homeBackup button {min-block-size:44px;padding-inline:0;font:600 var(--type-label)/1.4 var(--ui)}
 #desk .home-help {display:flex;justify-content:space-between;align-items:center;gap:8px;
   padding:0 12px}
 #desk .home-help a {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);
