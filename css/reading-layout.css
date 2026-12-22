@@ -58,7 +58,6 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 body #reader .chapter-nav.reading-finished {margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
-#cramBody .cram-primary-list {display:grid;gap:.4em}
 
 html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.sheet-row,.primary,[role=button],.reading-mode-link) {
   display:inline!important;min-width:0!important;min-height:0!important;min-inline-size:0!important;min-block-size:0!important;padding:0;margin:0

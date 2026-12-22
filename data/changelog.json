@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v959",
+      "date": "2026-12-22",
+      "changes": [
+        "Last days before the exam: Home shows one row, Key numbers, from 3 days before your exam date through the exam day. It opens the key numbers of all chapters and Israeli law on one page, and works offline. The rest of the time the row is hidden.",
+        "It needs your exam date, saved in Settings.",
+        "The page itself reads better on a phone: whole words in the first column, closer rows, and it returns to the chapter and line where you stopped."
+      ]
+    },
+    {
       "version": "v958",
       "date": "2026-12-22",
       "changes": [

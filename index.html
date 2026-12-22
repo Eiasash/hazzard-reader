@@ -263,7 +263,7 @@ function startReaderRequests(){
 <!-- Portable reading specimen. Inline CSS and script; no runtime dependencies. -->
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v958" integrity="sha256-x4D72I4CkKNLsUIqQG3tlg62xPFE/jibze5xk4nrNh4= sha256-wTBMhbCSxM7cEvk7r9mJ0nlr0GKbzvj7tYF6MLJ9rXg="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v959" integrity="sha256-BpWXvW7TCrD4uZ2e5d8f1za6MIar1yicBziG3Nd3vaI= sha256-lX1uPyvtVYTPp4sTy0uF9NJu0O9eZuNgar7nTsExCWM="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -836,6 +836,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
 
   </div>
 
+  <a id="homeKeyNumbers" class="practice-due" href="?home=1&amp;panel=cram" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Key numbers<span aria-hidden="true"> · </span><span data-exam-days></span></strong><span aria-hidden="true">›</span></a>
   <a id="homeScore" href="?stats=1" aria-description="Open Progress"><div class="home-progress-card" id="progressCard"><div class="home-coverage" id="homeCoverage"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homePracticeLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg><span>Practice questions</span><span id="homePracticeCount">…</span><span class="home-meter" id="homePractice" role="progressbar" aria-label="Practice questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></div></div></a>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
   <div class="home-help"><span class="home-guide-line"><a id="homeGuide" href="guide.html">How to use this site</a></span><a id="whatsNewButton" href="?home=1&amp;panel=whatsNew">What’s new</a></div>
@@ -907,7 +908,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   <form class="settings-exam-date" novalidate><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v958</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v959</small></section>
 
 <p id="offlineReady" class="meta" role="status" hidden></p>
 
@@ -920,7 +921,7 @@ body:has(#reader:not([hidden])):not(:has(#panel[open],#statsViewport)) #chapterH
   const homeToday=document.querySelector('.practice-today [data-review-link]').cloneNode(true);
   homeToday.querySelector('[data-practice-due]').previousElementSibling.remove();
   homeToday.querySelector('[data-practice-due]').remove();
-  document.getElementById('homeScore').before(homeToday);
+  document.getElementById('homeKeyNumbers').before(homeToday);
 }
 if(window.HazzardTodayHint){
   const link=document.querySelector('.practice-today [data-review-link]');
@@ -935,7 +936,7 @@ if(window.HazzardTodayHint){
 <a class="practice-due" href="?chapter=drugs&amp;via=practice"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="8.5" width="16" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></svg>Medicines</strong></a>
 <a id="practiceSyllabus" class="practice-due" href="?practice=1&amp;panel=syllabus"><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M4 12h16M4 19h16"/></svg>Required syllabus</strong></a>
 </div>
-</section><section tabindex="0" data-pane="syllabus" data-title="Required syllabus" hidden><article class="reading-copy" id="syllabusContent" aria-live="polite"></article></section><section data-pane="revision" data-title="Summary" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Key numbers" hidden><p class="cram-countdown" id="cramCountdown" hidden></p><div id="cramBody"></div></section><section data-pane="mock" data-title="Practice exam" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section>
+</section><section tabindex="0" data-pane="syllabus" data-title="Required syllabus" hidden><article class="reading-copy" id="syllabusContent" aria-live="polite"></article></section><section data-pane="revision" data-title="Summary" hidden><h1 class="sr-only route-heading" tabindex="-1">Quick revision</h1><p id="revisionChapter" class="meta"></p><button type="button" id="revisionBack">Back to chapter summary</button><div id="revisionCards" class="study-cram-body"></div></section><section data-pane="cram" data-title="Key numbers" hidden><div id="cramBody"></div></section><section data-pane="mock" data-title="Practice exam" hidden><button data-mock="builder">Build a paper</button><button id="mockResume" data-mock="resume" hidden>Resume current paper</button></section>
 <section data-pane="notebook" data-title="Notebook" hidden>
   <div id="notebookFilters" class="choice-chips" role="group" aria-label="Show notebook entries"></div>
   <div class="nb-search" id="notebookSearchWrap">

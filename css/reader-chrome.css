@@ -108,6 +108,7 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
   details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
 body #reader #copy .reading-sources>summary {display:block}
+body #panel :is(#cramBody,#revisionCards) .reading-sources>summary {display:block!important;padding-inline-start:20px!important}
 body #reader #copy .chapter-sources>summary {padding-inline-start:20px}
 body #reader #copy details.chapter-sources>summary:not([hidden])::before {
   position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
@@ -121,8 +122,8 @@ body #reader #copy .chapter-sources[hidden],body #reader #copy details[hidden] {
 body #reader #copy :is(.chapter-sources,.answer-sources)>summary {min-height:var(--tap-min);align-content:center}
 body #reader #copy .chapter-sources {margin-block:.8em 0}
 body #reader #copy .chapter-sources>div {margin-block:.45em}
-body #reader #copy :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-body #reader #copy .reading-row-year {display:block;margin-block-start:3px}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards) :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards) .reading-row-year {display:block;margin-block-start:3px}
 body #reader #copy[data-chapter-id^=law] :is(h2,h3,h4),
 body #reader #copy[data-chapter-id^=law] .law-lesson>h2 {
   font:600 var(--type-heading)/1.35 var(--ui);margin-block:.7em .3em;

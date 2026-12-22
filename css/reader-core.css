@@ -716,15 +716,15 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 
 .stats-more>summary{cursor:pointer;padding:8px 0;font-family:var(--ui);font-weight:400}
 
-.cram-countdown{margin:0 0 8px;font:600 var(--type-control,1rem)/1.3 var(--ui)}
 .cram-card[data-cram-chapter]>summary{direction:ltr}
 .cram-card[dir="rtl"]>summary{direction:rtl;text-align:right}
 .cram-card>summary>bdi{min-width:0;text-align:start;unicode-bidi:plaintext}
 .cram-card li{overflow-wrap:anywhere}
-.cram-numbers{overflow-wrap:anywhere}
 .cram-card>summary>.cram-head{display:flex;flex-direction:column;gap:2px;min-width:0;text-align:start}
 .cram-rank{color:var(--muted);font-weight:400;font-size:var(--type-small)}
-.cram-numbers table{display:block;max-width:100%;overflow-x:auto}
+/* The first column is as wide as its longest word. Whole words wrap, never letters. */
+body #panel .cram-numbers table:not(.phone-records){table-layout:auto;inline-size:100%}
+body #panel .cram-numbers table:not(.phone-records) :is(td,th):first-child{overflow-wrap:break-word}
 /* css/compact.css */
 /* v487 (Eias, 07.12): everything around the reading text is scaled to the reading text.
    The reading text itself (#copy paragraphs, lists and tables in Book text, Summary, Quick revision and the law block)
@@ -962,7 +962,6 @@ body #reader #copy p:has(>.reading-source-former:only-child):not(:has(.reading-r
 body #reader .chapter-nav.reading-finished {margin:1.5em 0 .7em;padding:1em 0 .3em;border-block-start:1px solid var(--rule);direction:inherit}
 #copy .reading-end-test:not([open]) {display:none}
 #copy .reading-end-test[open]>summary {color:var(--ink);font-weight:600}
-#cramBody .cram-primary-list {display:grid;gap:.4em}
 
 html body :is(#copy,#cramBody,#revisionCards,.mcq-explanation) :is(p,li,td,dd,blockquote) a[href]:not([data-standalone-link],.reading-asked,.sheet-row,.primary,[role=button],.reading-mode-link) {
   display:inline!important;min-width:0!important;min-height:0!important;min-inline-size:0!important;min-block-size:0!important;padding:0;margin:0
@@ -1244,6 +1243,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
 }
 #desk .practice-due {margin:0;text-decoration:none}
+#desk #homeKeyNumbers[hidden] {display:none!important}
 :is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
@@ -1968,6 +1968,7 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
   details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
 body #reader #copy .reading-sources>summary {display:block}
+body #panel :is(#cramBody,#revisionCards) .reading-sources>summary {display:block!important;padding-inline-start:20px!important}
 body #reader #copy .chapter-sources>summary {padding-inline-start:20px}
 body #reader #copy details.chapter-sources>summary:not([hidden])::before {
   position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
@@ -1981,8 +1982,8 @@ body #reader #copy .chapter-sources[hidden],body #reader #copy details[hidden] {
 body #reader #copy :is(.chapter-sources,.answer-sources)>summary {min-height:var(--tap-min);align-content:center}
 body #reader #copy .chapter-sources {margin-block:.8em 0}
 body #reader #copy .chapter-sources>div {margin-block:.45em}
-body #reader #copy :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
-body #reader #copy .reading-row-year {display:block;margin-block-start:3px}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards) :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
+body :is(#reader #copy,#panel #cramBody,#panel #revisionCards) .reading-row-year {display:block;margin-block-start:3px}
 body #reader #copy[data-chapter-id^=law] :is(h2,h3,h4),
 body #reader #copy[data-chapter-id^=law] .law-lesson>h2 {
   font:600 var(--type-heading)/1.35 var(--ui);margin-block:.7em .3em;
@@ -2171,6 +2172,8 @@ body :is(#reader #copy,#panel #cramBody,#panel #revisionCards,#dailyMemoryHook,#
     font:600 var(--type-control)/1.35 var(--ui)!important;cursor:pointer;overflow-wrap:anywhere;
   }
 }
+body #panel #cramNumbers>details.cram-card {margin-block:0}
+body #panel :is(#cramBody,#revisionCards) .reading-section-footer>details.reading-sources {border:0}
 body #reader #copy details>summary :is(h2,h3) {
   display:inline;margin:0;padding:0;border:0;font:inherit!important;
 }

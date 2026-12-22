@@ -1,7 +1,7 @@
-/* Last-week cram: one read-only page built from data the reader already has —
-   missed official questions, the error log, Israeli law cards, each Study page's Key numbers
-   (data/cram-key-numbers.json, generated from the Study pages by tools/generate_startup_data.py)
-   and data/memory-aids.json. The Study page's Cram panel is built by the same code. */
+/* Key numbers of all chapters on one read-only page, opened from Home in the last days before the exam:
+   each Study page's Key numbers (data/cram-key-numbers.json, generated from the Study pages by
+   tools/generate_startup_data.py), its memory hooks and the Israeli law cards.
+   The Study page's Cram panel is built by the same code. */
 window.HazzardCram = (() => {
   // A revision page starts this file before mcq.js, so the shared helper is looked up when it is used.
   const esc = value => HazzardMCQ.escape(value);
@@ -217,10 +217,7 @@ window.HazzardCram = (() => {
     return panel;
   }
   async function render(pane, snap = null) {
-    const mine = ++ticket, body = pane.querySelector('#cramBody'), countdown = pane.querySelector('#cramCountdown');
-    const left = HazzardPlan.daysLeft();
-    countdown.hidden = left === null;
-    if (left !== null) countdown.textContent = left === 0 ? 'Exam is today.' : 'Exam in ' + left + (left === 1 ? ' day' : ' days') + '.';
+    const mine = ++ticket, body = pane.querySelector('#cramBody');
     body.innerHTML='<p class="meta" role="status">Loading Key numbers…</p>';
     const [lawRes,numRes,aidRes,manifestRes]=await Promise.allSettled([lawCards(),keyNumbers(),HazzardMemoryAids.load(),manifest()]);
     if (mine !== ticket) return;
@@ -248,7 +245,7 @@ window.HazzardCram = (() => {
         (progress?'<small class="cram-rank">'+esc(progress)+'</small>':'')+'</span></summary><div class="cram-chapter"></div></details>';
     }
     body.innerHTML='<p>Open a chapter to review the numbers and thresholds used in exam questions.</p>'+
-      '<section id="cramNumbers" class="cram-primary-list"><h2>High-yield chapters</h2>'+rows.map(card).join('')+'</section>';
+      '<section id="cramNumbers" class="cram-primary-list" aria-label="Chapters">'+rows.map(card).join('')+'</section>';
 
     function renderLawCramSlot(slot, r) {
       slot.replaceChildren();
