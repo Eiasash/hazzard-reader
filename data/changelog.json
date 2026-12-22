@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v965",
+      "date": "2026-12-23",
+      "changes": [
+        "400 new practice questions of the two kinds the exam prints beside its cases: 300 short fact questions (one sentence, no patient, four short choices) and 100 questions that ask which of four statements is true.",
+        "They cover 54 chapters by their weight in the exam, most of all Delirium, Dementia Including Alzheimer Disease, Pressure Injuries, Parkinson Disease and Related Disorders, Incontinence, Behavioral Symptoms of Dementia and Diabetes Mellitus.",
+        "Israeli law and the health system, in Hebrew: 20 questions on the Patient's Rights Law, the Dying Patient Law, legal capacity and guardianship and Ministry of Health circulars, and 20 on the figures of the Brookdale statistical yearbook 2025.",
+        "Each new question rests on one cited page, and its explanation gives that page's reason for every choice."
+      ]
+    },
+    {
       "version": "v964",
       "date": "2026-12-22",
       "changes": [
