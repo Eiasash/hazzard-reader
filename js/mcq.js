@@ -221,7 +221,7 @@ window.HazzardMCQ = (() => {
     return saved?.day===day?saved:entry?.day===day?entry:null;
   }
   function resetReviewBatch(session){
-    return {scope:'today',day:session.day,ids:session.reviewIds??session.dueIds,position:0,answers:{}};
+    return {day:session.day,ids:session.reviewIds??session.dueIds,position:0,answers:{}};
   }
   // A review can teach a Harrison chapter while belonging to a numbered Hazzard study set.
   const studyChapter=q=>q?.studyChapter??q?.chapter;
@@ -248,7 +248,7 @@ window.HazzardMCQ = (() => {
   const inSyllabusMix=q=>q.kind!=='practice'||!window.HazzardElectiveChapters?.has(String(studyChapter(q)));
   function dailyReviewBatch(items,session=todaySession(null)){
     const pool=items.filter(inSyllabusMix);
-    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool,false,false);
+    const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool);
     if(batch.extra)return {...batch,ids:[],position:0,extra:false};
     // A saved batch can predate a syllabus change. Keep its storage untouched.
     const live=new Set(pool.map(q=>q.id));
@@ -425,7 +425,7 @@ window.HazzardMCQ = (() => {
   }
   // Several redraws of one tap report the same place; only a changed place is written (each write costs a notebook capture).
   function rememberPractice(screen,detail){try{const raw=JSON.stringify({version:1,screen,...detail,scroll:Math.max(0,detail.scroll)});if(localStorage.getItem(PLACE_KEY)!==raw)HazzardStorage.setItem(PLACE_KEY,raw);}catch{}}
-  function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';if(screen==='saved')return '?stats=1#saved';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:p?.queue==='official'?'&review=1&queue=official':'&review=1',changed:(p?.optionalRedo?'&redo=optional':'&redo=1')+'&run=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',flags:'#flags',missed:'#missed'}[screen]||'');}
+  function practiceURL(){const p=readPracticePlace(),screen=p?.screen||'bank';if(screen==='saved')return '?stats=1#saved';return '?chapter='+(['mock','simulation'].includes(screen)?'mock':'bank')+'&practiceResume=1'+({review:'&review=1&today=1',changed:(p?.optionalRedo?'&redo=optional':'&redo=1')+'&run=1','saved-practice':'&saved=1',simulation:'&simulation=1',mock:p?.building?'&n=builder':'&run=1',flags:'#flags',missed:'#missed'}[screen]||'');}
   function linkedOptions(q){
     return q.o.some(o=>/(?:\b(?:all|none) of (?:the )?(?:above|these)|\bboth\s+[A-D]\s+(?:and|&)\s+[A-D]\b|כל (?:התשובות|האפשרויות|האמור לעיל|הנ["״']ל)|אף (?:אחת|אחד) (?:מהתשובות|מהאפשרויות|מהנ["״']ל)|(?:תשובות|אפשרויות)\s+[א-דA-D]['׳״"]?\s*(?:ו[- ]?|and|&)\s*[א-דA-D](?![\p{L}\p{N}]))/iu.test(o));
   }
@@ -881,7 +881,7 @@ window.HazzardMCQ = (() => {
   const NEXT_SIZE=30;
   function nextPool(items){
     const day=HazzardReview.day(),session=todaySession(null,day);
-    const daily=todayQuestions(items,{scope:'today',day,ids:[],position:0,answers:{},extra:true,next:true},session);
+    const daily=todayQuestions(items,{day,ids:[],position:0,answers:{},extra:true,next:true},session);
     const skip=new Set([...(readCursors().next?.ids||[]),...(session?.drawnIds||session?.newIds||[]),...(session?.reviewIds||session?.dueIds||[])].map(currentId));
     return daily.candidates.filter(q=>!skip.has(currentId(q.id)));
   }
@@ -889,7 +889,7 @@ window.HazzardMCQ = (() => {
     const pool=nextPool(items),day=HazzardReview.day();
     const ids=drawTodayNew(pool,Math.min(NEXT_SIZE,pool.length),day,crypto.randomUUID(),HazzardStats.todayDrawTopics(topicData));
     if(ids.length&&!writeCursor('next',{day,ids}))throw Error('The new set could not be saved. Try again.');
-    return {scope:'today',day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
+    return {day,ids,position:0,answers:{},extra:true,next:true,at:Date.now()};
   }
   // Use the same eligibility rule for counts, draws, search, menus and reviews.
   // A previously marked item can still be inspected through its own link.
@@ -1012,8 +1012,6 @@ window.HazzardMCQ = (() => {
     next:({items,topics})=>drawNext(items,topics),
     // Clear overdue: every overdue review, yesterday's misses first, then oldest due.
     overdue:({items})=>HazzardReview.overdueBatch(items),
-    // A review queue kept from an older release (Review, Review more).
-    review:({items,official=false,more=false})=>more?HazzardReview.nextBatch(items,official):HazzardReview.todayBatch(items,official),
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
     set:options=>{
