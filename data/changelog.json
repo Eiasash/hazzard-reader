@@ -2,7 +2,7 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v961",
+      "version": "v962",
       "date": "2026-12-22",
       "changes": [
         "Pictures in a chapter: closing one with Close now leaves you where you were reading. Before, it sent you back to the top of the chapter.",
@@ -15,6 +15,17 @@
         "Long topic and chapter names are shown in full. Leaving a full past paper asks the same way as leaving a timed test.",
         "On a computer: press the letter shown beside a choice, or its number. This and the other shortcuts now also work with the keyboard set to Hebrew. On a wide screen every text keeps the width of the chapter text.",
         "Opened without signal, the reader no longer says for a moment that content may be missing when everything is saved."
+      ]
+    },
+    {
+      "version": "v961",
+      "date": "2026-12-22",
+      "changes": [
+        "Practice: 385 questions gave their answer away, in the last line or through choices that could not be right. They are rewritten, so the case itself has to be worked out.",
+        "The cases and choices are in the medical terms the exam prints, and every explanation was read again against its new case.",
+        "Most of them are in Delirium, Incontinence, Heart Failure, Falls, Major Depression, Parkinson Disease, Diabetes Mellitus, Prescribing, Israeli law and the required articles. The rest are spread over most other chapters.",
+        "The medical point behind each answer is unchanged. If you had answered one, it can come up once more.",
+        "Past exam questions are unchanged."
       ]
     },
     {
