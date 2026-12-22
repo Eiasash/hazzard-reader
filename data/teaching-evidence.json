@@ -95339,42 +95339,6 @@
       "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
       "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
     },
-    "question/mcq-972ad99b7102d74b69ff7d96/option/0@a97157c5abeb99ac0e4538f72098436437a9b31e3523a49b69da827d89f246e4": {
-      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
-      "locator": "PDF p. 6",
-      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-972ad99b7102d74b69ff7d96/option/1@d866e35dab2712ee419ed020ac3554453bbf92e0be684cf324bbaf375d2c4181": {
-      "firstSix": "בתקופת ההמתנה יש להקפיד על מניעת",
-      "locator": "PDF p. 6",
-      "sha256": "ed8e44d97d3c44e691e51c2b4659530b6602d16f71a129c9271b41d063595ff0",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-972ad99b7102d74b69ff7d96/option/2@6759ffc22775fcc7de54fe60d8a4f5d1f203a1e4646951d204a2f34b8c3f3278": {
-      "firstSix": "אין להשתמש בזונדה כתחליף קבוע למתן",
-      "locator": "PDF p. 6",
-      "sha256": "6def8305b40658aa22c169a5bf063b3cdcef956f8d3640a0a4dec3d44c1bc154",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-972ad99b7102d74b69ff7d96/option/3@673f5e7432b6693bff48d773cc200902d1d8cd9827da18a24400baa7af732b34": {
-      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
-      "locator": "PDF p. 6",
-      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-972ad99b7102d74b69ff7d96/option/3@f840608b5615379f237302e8088de532df44cec011d872b99b6b4aa8e2e52f12": {
-      "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
-      "locator": "PDF p. 6",
-      "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-972ad99b7102d74b69ff7d96/trap@5f262ea5959cedfc359d745d07f95f7a35292c0ad79ad68f997cdafc348cf1a7": {
-      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
-      "locator": "PDF p. 6",
-      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
     "question/mcq-9740a21f415b3ae25344cff5/opening@03f80669bb67dd0785ab0d240c97f1afb55d1b4212e8b91084270ebef687530f": {
       "source": "guidelines/NICE-NG145-2023-thyroid-disease-recommendations.html",
       "locator": "section: 1.5.3",
@@ -108835,42 +108799,6 @@
       "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
     },
     "question/mcq-b05da4df5691426eedd44d74/opening@db630abfd20daa6bf65e195033a2284113cff7180e4dc0c8ec669b0d5ac16fc1": {
-      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
-      "locator": "PDF p. 6",
-      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-b05da4df5691426eedd44d74/option/0@47e8fbb02143358eb0e60532f7a0e27ba5fa2306a4371180ca36a0c8f457cede": {
-      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
-      "locator": "PDF p. 6",
-      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-b05da4df5691426eedd44d74/option/1@3d061a80c36bcd878b775ef4748f539f35ef37ba7bad7080a5817eb1cac5e5cc": {
-      "firstSix": "על מנת להצליח בהאכלה דרך הפה",
-      "locator": "PDF p. 5",
-      "sha256": "6b2cb91403ca4bdae007164eea7c2de08dd8413f27606049c3412e3ec6d07227",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-b05da4df5691426eedd44d74/option/2@02260dfca29e713c6c2ee0a832602b8fcb8da39e588abe2ceaacbcc4f4a599c6": {
-      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
-      "locator": "PDF p. 5",
-      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-b05da4df5691426eedd44d74/option/2@6121e3012291ac67ceef94305d26c1caf185a17a7ee14ab277b5854ac1e908b1": {
-      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
-      "locator": "PDF p. 6",
-      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-b05da4df5691426eedd44d74/option/3@a27d33dfedf23ffa7ad64aa7cf68192480d943e2f6bd1473d01f23ec1233d77f": {
-      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
-      "locator": "PDF p. 6",
-      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f",
-      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
-    },
-    "question/mcq-b05da4df5691426eedd44d74/trap@89ce75fce0f90f886724630990dfe90c14db407acdcf641daaef948afdfb0c92": {
       "firstSix": "במצבים כאלה אין הכרח לזנוח את",
       "locator": "PDF p. 6",
       "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
@@ -128009,48 +127937,6 @@
       "firstSix": "External catheters should be used only",
       "locator": "p. 715",
       "sha256": "bd2977127334ada7510d2d06ad824b811a207b8003f11be24ba8266b87577b91",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/opening@423cd17c1b4966db9ceb0d6060152de9718e341b6f129981c0bc8c3a3e712c05": {
-      "firstSix": "These interventions included a comprehensive evaluation",
-      "locator": "p. 640",
-      "sha256": "582279aa7330598e61b177763135d15bb4def0282038c7c9acff41c324433500",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/opening@b4c6cf57c219599c071809d4b31260dec9b4de569b1ef6131d3db969c8c83022": {
-      "firstSix": "It is also more likely effective",
-      "locator": "section: Environmental interventions",
-      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/option/0@0e3505b15d4d5ccc826df19eeea8a49497ea4161b52ecf9f4a20ca67c628b5a2": {
-      "firstSix": "Recommendations for modifications of an older",
-      "locator": "section: Environmental interventions",
-      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/option/1@413a1a70f7316262a833637dbb7a20b8e71f545207a696483d5e42e32420c91f": {
-      "firstSix": "It is also more likely effective",
-      "locator": "section: Environmental interventions",
-      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/option/2@5df9573413f6755b8b837681e7ee8ca41edb433081892d2b3ec6c3f17e45e99d": {
-      "firstSix": "It is also more likely effective",
-      "locator": "section: Environmental interventions",
-      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/option/3@6839412bb205534c23e6d19c525fb7c7bc34a2f8eaec769ac9181b0e9948773f": {
-      "firstSix": "It is also more likely effective",
-      "locator": "section: Environmental interventions",
-      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
-      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
-    },
-    "question/mcq-d3390289fc2a7b07d4824f8f/trap@629963ac77a840f794d07d02266f194ec13f37ba8fd10c5b3a90321d194bb90e": {
-      "firstSix": "The effectiveness of home safety interventions",
-      "locator": "p. 640",
-      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924",
       "source": "Hazzard 8e"
     },
     "question/mcq-d33ac86e05fc22384fc94b8e/opening@20102a40ccdc223981d686c6e4ed65df7f2ac9f89d6c1015d53fd982175533ec": {
@@ -262025,6 +261911,162 @@
       "locator": "p. 787",
       "sha256": "f92ea7411442cf54e5a270cd2e6ecefea81623ba896f3d158b90eb3fdbee0a95",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/option/0@ef264d649238937b18d0893cf5298e6b81c7d723b6879d64ad24b39df4e33878": {
+      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
+      "locator": "PDF p. 6",
+      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/option/1@d5725402819ed0e1987f72eb2793d15e5e292f9ca2bb0fe4e8d36769f19f8637": {
+      "firstSix": "חולה עם קיהיון הנוטה למות שהגיע",
+      "locator": "PDF p. 4",
+      "sha256": "16ff990791b5acf33cb22bad531c103773cb008d860d558dce348906f2e61db6",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/option/1@e337e78b7d1cb143ef8790f008485b588a6abc03f0fc948a87eeb5cebb9fc398": {
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "locator": "PDF p. 5",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/option/2@3c1f2ea2f2960bde1d609dc9b4b3474729002a1d009d48dfed29d72ce8e07b6e": {
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "locator": "PDF p. 5",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/option/2@cb5b045769ffbbf06dc0a6be0a16cca6ae0adfd93a78759f7bd787185219f419": {
+      "firstSix": "על פי חוק החולה הנוטה למות",
+      "locator": "PDF p. 2",
+      "sha256": "8d580a22776a99035774c0a758dee5bdc3e80f2ca2118ca9e44a8621f7370027",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/option/3@1c2b6ffd21024553d0b3392e848d474ad9e351e7eaabf8870a4ec69cf10651a1": {
+      "firstSix": "שימוש בזונדה באופן זמני וקצר עד",
+      "locator": "PDF p. 6",
+      "sha256": "344dd237dc5b13496b83c5b97aa20514418092ac5d7bceb24d900138be4d02fe",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-972ad99b7102d74b69ff7d96/trap@72af37def94266259aea0d44c6ee9091ec18d6739262d08161789bca35681787": {
+      "firstSix": "על פי חוק החולה הנוטה למות",
+      "locator": "PDF p. 2",
+      "sha256": "8d580a22776a99035774c0a758dee5bdc3e80f2ca2118ca9e44a8621f7370027",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/0@c10d7f05a86c5b8bb4dd3a3004ec6a310f617ed69e5b48c378aa4e521f5b2e1e": {
+      "firstSix": "במצבים כאלה אין הכרח לזנוח את",
+      "locator": "PDF p. 6",
+      "sha256": "4b12b38cd00948ded1ad70b4222a733299d2240c774239d0002b10e2ee9b126c",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/0@f4b5c6521b65d0fd550181a2865eef6bbda6764c2ea2a86c6378d83874c96cfd": {
+      "firstSix": "הדרך המועדפת למתן המזון והנוזלים היא",
+      "locator": "PDF p. 5",
+      "sha256": "9d1acb45807639428b4cfd646182f15baf4201b3bb2b99f89e76a9f87889fb40",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/1@2047a0e1fc020d3db02f6e376d546c31d1bb9dd535c1b8aa14a4ed1f5c071e86": {
+      "firstSix": "שיטת האכלה זו דורשת הערכה תזונתית",
+      "locator": "PDF p. 3",
+      "sha256": "663685b26d4d5da0c029e1054b582090c44ab829396bacd77707a1c6d93ce00d",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/1@ff7d784db52b2e2e97081a6d849f386dfce337ffc1edc4f59566fbb3518bd372": {
+      "firstSix": "שיטת האכלה זו דורשת הערכה תזונתית",
+      "locator": "PDF p. 3",
+      "sha256": "663685b26d4d5da0c029e1054b582090c44ab829396bacd77707a1c6d93ce00d",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/2@9b9544ec3b9dd66f850ede8abc3d84e4033b80fc4f97d092ef3471a7bb367b47": {
+      "firstSix": "חולה עם קיהיון שהוא נוטה למות",
+      "locator": "PDF p. 6",
+      "sha256": "57f9b50d17dc99ceceda370e520829a92bc78bd4f6deaa9a8bf278f651d3d72f",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/3@fbc5a5c2776c8cb6f799560eee70b45f353c7bce7eaf00e0d2bd79785c661c83": {
+      "firstSix": "חולה עם קיהיון דמנציה המוגדר כחולה",
+      "locator": "PDF p. 5",
+      "sha256": "f5e423d499623d502ae6cc7e28ef1df8ebdf722690201e7d0ffc2e8ace2775e7",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/option/3@fda570fed70a8451ed2f02aa77e35a42e5203cf4d2b77e627b7347d637fea2e6": {
+      "firstSix": "שיטת האכלה זו דורשת הערכה תזונתית",
+      "locator": "PDF p. 3",
+      "sha256": "663685b26d4d5da0c029e1054b582090c44ab829396bacd77707a1c6d93ce00d",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-b05da4df5691426eedd44d74/trap@eb8e71f9cb593abdbeee83e8d378df2d29531612d1b73acd470cef995e7798ae": {
+      "firstSix": "שיטת האכלה זו דורשת הערכה תזונתית",
+      "locator": "PDF p. 3",
+      "sha256": "663685b26d4d5da0c029e1054b582090c44ab829396bacd77707a1c6d93ce00d",
+      "source": "guidelines/MoH-national-panel-PEG-feeding-dementia-dying-patient-recommendations-Hebrew.pdf"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/opening@1d978134da63634923e15c86fbc217fa2528069b155460bb3ee745052503ba7b": {
+      "firstSix": "Recommendations for modifications of an older",
+      "locator": "section: Environmental interventions",
+      "sha256": "c3961ba2a832c256eee78523fc0600f53b209f80bfc38fe9f6411d96d5bc864e",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/opening@6551c6214795cd7506adfac81ff55c50e5bbd9255c7ff3e92a0bf8b1aaee485b": {
+      "firstSix": "The effectiveness of home safety interventions",
+      "locator": "p. 640",
+      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/0@bb23d122efb5056c767317676c6661b9940d870547ec48a0870b0aa82dca399e": {
+      "firstSix": "It is also more likely effective",
+      "locator": "section: Environmental interventions",
+      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/0@d207afc706b5d103197651879d114b0b2a3d5c75a8422e8963bb78054c939d3f": {
+      "firstSix": "It is also more likely effective",
+      "locator": "section: Environmental interventions",
+      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/1@4ac26e16f783ac3e6dbe8f3dd42f4fc60cdf37490e6193dda47a51885ea09f92": {
+      "firstSix": "It is also more likely effective",
+      "locator": "section: Environmental interventions",
+      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/1@b27fbed3e23ac72c2ee719a0d2ceac3bf438965d6da95ffc2cd924fde8fd936c": {
+      "firstSix": "It is also more likely effective",
+      "locator": "section: Environmental interventions",
+      "sha256": "81640c36add782b17ec6c911893f755d54c3d8ea5e752af5c9eee4d87a814075",
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/2@7d907eb813332112c1e20e08a2c4a2fd383f7264fe86cf23f264130898ac8137": {
+      "firstSix": "The effectiveness of home safety interventions",
+      "locator": "p. 640",
+      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/2@e55105919bda43d5a7fe08d8f8418f3e173ec3aa1d055061712b7dad73cb3f27": {
+      "firstSix": "The effectiveness of home safety interventions",
+      "locator": "p. 640",
+      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/3@db6a11ad103507da8b6e685ac0d9abd9f3b818b303d09c26b795777ae1401ec3": {
+      "firstSix": "Although hip protectors have received attention",
+      "locator": "p. 802",
+      "sha256": "7b26dddc2c153f78208d22926f5fb592b8d5d9cfec9b0668854084dec8a4c109",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/option/3@dbf28cc11ad46114b55946b9e236d7917e16b25365529c14bb23fde26726b8f8": {
+      "firstSix": "Although hip protectors have received attention",
+      "locator": "p. 802",
+      "sha256": "7b26dddc2c153f78208d22926f5fb592b8d5d9cfec9b0668854084dec8a4c109",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d3390289fc2a7b07d4824f8f/trap@78ec4b407f1975f0c8c9272e949431c00e44653ff6066bb82bab58871d1cf8e9": {
+      "firstSix": "The effectiveness of home safety interventions",
+      "locator": "p. 640",
+      "sha256": "a13d9f7367dcacfb95b3dc5d645df07e4e12a495fa0f44c91982a2fe9b8fc924",
+      "source": "Hazzard 8e"
     }
   },
   "corrections": {
@@ -263025,8 +263067,8 @@
       "change": "5c45efed235fb40c248aa3afce55e5d9dbe2bf1eed136bc39df101a3cbac0b79"
     },
     "question/mcq-d3390289fc2a7b07d4824f8f": {
-      "issue": "cover-8/clinical-decision-mcq-d3390289fc2a7b07d4824f8f",
-      "change": "2a6be1117138a139988b62a7e7737a44135f98f1e3b09fb9140ec4ca594059ac"
+      "issue": "lastopen/giveaway-choices#d3390289fc2a7b07d4824f8f",
+      "change": "f531f0a1bc942e4c1c45fe5db09a11fa7e608a086c3e4a4f152158cf9607a4ec"
     },
     "question/mcq-d5142a000a9fb66c452625c0": {
       "issue": "parked-unchecked-16.12.2026",
@@ -264489,8 +264531,8 @@
       "change": "911d35f9c196bbf474196556c39f4bca1a00f75cc318e3c76e90bcbdf12d96b2"
     },
     "question/mcq-972ad99b7102d74b69ff7d96": {
-      "issue": "cover-17/clinical-decision-mcq-972ad99b7102d74b69ff7d96",
-      "change": "f8a394e46f1a8258c047b92cee4783581f8fcca12fd9d08137818ebc1d7895ca"
+      "issue": "lastopen/giveaway-choices#972ad99b7102d74b69ff7d96",
+      "change": "3d638b19da2bbe273211b29b09b0bfc1cac1fe408d94dbdce6e1434a5a1856d1"
     },
     "question/mcq-984f0179b0c73b772c9fc507": {
       "issue": "coordinator-final-B-mcq-984f0179b0c73b772c9fc507",
@@ -273625,8 +273667,8 @@
       "change": "bfcb7610fcb90bfa23a02c72005b5c0aee4efddc6543299f967cafabdd7994ce"
     },
     "question/mcq-b05da4df5691426eedd44d74": {
-      "issue": "cover-17/clinical-decision-mcq-b05da4df5691426eedd44d74",
-      "change": "51c8c544e06e440969ead7f9d8ebb2c12274ca4ca79053b33a567735d2dc8b60"
+      "issue": "lastopen/giveaway-choices#b05da4df5691426eedd44d74",
+      "change": "c77d5c100793789c53fa89e40ad693dcef629d4cb1966b0b14aa620b2846f661"
     },
     "question/mcq-6c5e7fb57bcb951de0f439e2": {
       "issue": "meaning2-meaning2-b06-mcq-6c5e7fb57bcb951de0f439e2",

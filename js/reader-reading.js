@@ -186,6 +186,13 @@ const visiblePlates=new IntersectionObserver(entries=>{
 // --- manifest-driven chapter loader (future .md files; no code change per chapter) ---
 const smoothPageMarkers=(...args)=>HazzardChapterContent.smoothPageMarkers(...args);
 
+// A question retired since the page was written keeps its row in the text and never shows it.
+function hideRetiredRows(article){
+  for(const link of article.querySelectorAll('.study-question-row a[href*="chapter=bank"]')){
+    if(HazzardMCQ.retired(new URLSearchParams(link.search).get('q')))link.closest('.study-question-row').hidden=true;
+  }
+  return article;
+}
 async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   const id=String(chapter),entry=manifestChapters.find(e=>String(e.number)===id);
   if(!entry)throw Error('Chapter unavailable');
@@ -195,7 +202,7 @@ async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
     if(!layout?.html)throw Error('Chapter layout does not match this release');
     const article=document.createElement('article');
     article.innerHTML=layout.html;
-    return article;
+    return hideRetiredRows(article);
   }
   let html=HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages);
   // The browser's lazy-load lookahead can fetch an entire Ham's gallery before
@@ -209,7 +216,7 @@ async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
     HazzardChapterContent.prepareChapterText(article,id,layout);
     if(yieldSteps&&text.length>8000)await macroYield();
   }
-  return article;
+  return hideRetiredRows(article);
 }
 window.HazzardStudyPreview={async html(chapter){
   return (await buildChapterElement(chapter,false)).innerHTML;
