@@ -199,7 +199,7 @@ const chapterHeader=document.createElement('header');chapterHeader.id='chapterHe
 function trailButton(label){
   const button=document.createElement('button');
   button.type='button';button.id='nav'+label;button.className='quiet nav-trail-btn';
-  button.innerHTML=HazzardIcon(label.toLowerCase());
+  button.innerHTML=HazzardIcon(label.toLowerCase()); // back, forward
   button.setAttribute('aria-label',label);button.title=label;
   button.disabled=button.hidden=true;
   return button;

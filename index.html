@@ -73,6 +73,7 @@ window.HazzardTransient = (() => {
 // a sprite with <use> made a hidden copy of every icon and slowed Home's first style pass.
 const HAZZARD_ICONS = {
   back: '<path d="m15 4-8 8 8 8"/>',
+  forward: '<path d="m9 4 8 8-8 8"/>',
   list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
@@ -253,7 +254,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v961" integrity="sha256-32ohURtKrIy6Nug1/40iJCJaa7N76xS+eASiRFklAzY= sha256-au7BTFtFDeaEGgCGlHv+xi60b/n8mz8mFCNVfXJDs+Y="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v961" integrity="sha256-32ohURtKrIy6Nug1/40iJCJaa7N76xS+eASiRFklAzY= sha256-vCWYOwDN+V0pAC+Qq2MZ8msjo3WC44cVTpZCf4ZnMMs="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
