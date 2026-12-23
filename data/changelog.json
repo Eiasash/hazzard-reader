@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v966",
+      "date": "2026-12-23",
+      "changes": [
+        "34 of the short fact and statement questions were settled, because another choice could be argued or sources give different figures: 7 have clearer wording or clearer wrong choices, and 27 were replaced by new questions on another fact from the same chapter.",
+        "Most of the new questions are in Incontinence, Pressure Injuries, Osteoarthritis, Muscle Aging and Sarcopenia, Other Neurodegenerative Disorders, Behavioral Symptoms of Dementia and Thyroid Diseases. Two are on Israeli law, in Hebrew: guardianship and the Patient's Rights Law.",
+        "Your earlier answers on the reworded questions still count."
+      ]
+    },
+    {
       "version": "v965",
       "date": "2026-12-23",
       "changes": [

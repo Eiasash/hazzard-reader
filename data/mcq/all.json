@@ -764633,7 +764633,9 @@
         "text": "\nTrap: Advanced chronological age is the reflex answer, but poor cardiorespiratory fitness predicts mortality and length of stay more strongly than age alone.\n\nReference · Hazzard 8e, Ch. 27, p. 374."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-96805f0a90d87cb307ef3c53: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-b181f0b486626beed7f0c3b2",
@@ -765363,7 +765365,7 @@
     "o": [
       "Stronger renin response to upright posture",
       "Higher circulating aldosterone level",
-      "Weaker renal response to atrial natriuretic peptide",
+      "Weaker atrial natriuretic peptide response to a sodium load",
       "Higher circulating atrial natriuretic peptide level"
     ],
     "c": 3,
@@ -765371,7 +765373,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Although older people tend to retain sodium, their atrial natriuretic peptide levels are higher and the kidney responds to the peptide more strongly.**\n\n**A. Stronger renin response to upright posture.** The direction is reversed: the renin response to the upright position is dampened in older adults.\n**B. Higher circulating aldosterone level.** The direction is reversed: aldosterone levels tend to be lower in older adults, although sodium is retained.\n**C. Weaker renal response to atrial natriuretic peptide.** The direction is reversed: the renal natriuretic response to the peptide is more pronounced in older individuals.\n**D. Higher circulating atrial natriuretic peptide level.** Levels of this peptide are higher in older individuals, despite their overall tendency to retain sodium.\n\nTrap: Weaker renal response to atrial natriuretic peptide would seem to explain sodium retention, but the renal natriuretic response to it is more pronounced in older individuals.\n\nReference · Hazzard 8e, Ch. 39, p. 588.",
+    "explanation": "**Although older people tend to retain sodium, their atrial natriuretic peptide levels are higher and the kidney responds to the peptide more strongly.**\n\n**A. Stronger renin response to upright posture.** The direction is reversed: the renin response to the upright position is dampened in older adults.\n**B. Higher circulating aldosterone level.** The direction is reversed: aldosterone levels tend to be lower in older adults, although sodium is retained.\n**C. Weaker atrial natriuretic peptide response to a sodium load.** The direction is reversed: the rise in this peptide after a sodium load is more pronounced in older individuals.\n**D. Higher circulating atrial natriuretic peptide level.** Levels of this peptide are higher in older individuals, despite their overall tendency to retain sodium.\n\nTrap: Weaker atrial natriuretic peptide response to a sodium load would seem to explain sodium retention, but in older individuals the response is more pronounced.\n\nReference · Hazzard 8e, Ch. 39, p. 588.",
     "ref": "Hazzard 8e, Ch. 39, p. 588",
     "images": [],
     "topic": 76,
@@ -765383,7 +765385,8 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 39, p. 588",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
@@ -765404,7 +765407,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Weaker renal response to atrial natriuretic peptide.** The direction is reversed: the renal natriuretic response to the peptide is more pronounced in older individuals."
+          "body": ". Weaker atrial natriuretic peptide response to a sodium load.** The direction is reversed: the rise in this peptide after a sodium load is more pronounced in older individuals."
         }
       ],
       [
@@ -765440,10 +765443,11 @@
         ]
       },
       {
-        "text": "\nTrap: Weaker renal response to atrial natriuretic peptide would seem to explain sodium retention, but the renal natriuretic response to it is more pronounced in older individuals.\n\nReference · Hazzard 8e, Ch. 39, p. 588."
+        "text": "\nTrap: Weaker atrial natriuretic peptide response to a sodium load would seem to explain sodium retention, but in older individuals the response is more pronounced.\n\nReference · Hazzard 8e, Ch. 39, p. 588."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-6dc37103e822b4d01d47ff3d",
@@ -767963,7 +767967,9 @@
         "text": "\nTrap: Orthostatic fall in blood pressure tempts because it is typical of multiple system atrophy, but it is also a common manifestation of Parkinson disease.\n\nReference · Hazzard 8e, Ch. 45, p. 668."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-615b478c8c170d19faf18175: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-bc801ca345fdacc2a0b356f5",
@@ -768413,7 +768419,9 @@
         "text": "\nTrap: Both friction and pressure is the reflex answer because the device covers the heel, but a covered heel resting on the bed is still under pressure.\n\nReference · Hazzard 8e, Ch. 46, p. 685."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-ae05bab8ea557b70b092ef5c: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-1df509963da00007f9ed8024",
@@ -768593,7 +768601,9 @@
         "text": "\nTrap: 6 hours may seem right if high risk is reserved for very long surgery, but the limit is an operation exceeding 3 hours.\n\nReference · Hazzard 8e, Ch. 46, p. 684."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-69d973bda6a758e118746761: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-23bf3bc7c87a117700a5a203",
@@ -768683,7 +768693,9 @@
         "text": "\nTrap: Spinal cord injury also removes protective sensation, but its characteristic site is the ischium during prolonged sitting.\n\nReference · Hazzard 8e, Ch. 46, p. 682."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-0562ae67ba6ba1de143d8959: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-4302aa6b5fd46dc6723f51e5",
@@ -770393,7 +770405,9 @@
         "text": "\nTrap: 1 to 2 weeks seems a fair trial, but some patients have not yet responded at 2 weeks.\n\nReference · Hazzard 8e, Ch. 47, pp. 711, 714."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-685100e7ab69296a4812ba42: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-42847f6d8e362c82ad6a8b28",
@@ -770753,7 +770767,9 @@
         "text": "\nTrap: Burch colposuspension succeeds often at first, but that early success is not matched by the strongest subjective outcomes.\n\nReference · Hazzard 8e, Ch. 47, p. 714."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-da2f1797380c0721dd9c5164: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-88a5a4e2160ec4d5913b972f",
@@ -770843,7 +770859,9 @@
         "text": "\nTrap: Sacral neuromodulation achieves durable benefit, but its cure rates fall in older adults and in those with several medical conditions.\n\nReference · Hazzard 8e, Ch. 47, pp. 714–715."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-9570e0fc78c6ddd6d685d270: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-beaedd798c4277b69f2a1f14",
@@ -771293,7 +771311,9 @@
         "text": "\nTrap: About 8% per decade is the well-known figure for muscle mass, but strength is lost much faster than mass.\n\nReference · Hazzard 8e, Ch. 49, p. 729."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-f73b990963abfb0658d4810b: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-ca572b1852d984f93b4de772",
@@ -771383,7 +771403,9 @@
         "text": "\nTrap: A myostatin antibody may increase muscle mass, but some measures of physical performance improved as well.\n\nReference · Hazzard 8e, Ch. 49, pp. 737-738."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-a78224bffa943e040d6432c0: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-e65a7a774b1f022ae37b952a",
@@ -772103,7 +772125,9 @@
         "text": "\nTrap: Meloxicam is remembered as a safer drug because it is selective, but that advantage concerns the gastrointestinal tract and not the kidney.\n\nReference · Hazzard 8e, Ch. 52, p. 788."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-4c08f69c642e1120eaa67add: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-49b9fe2eb757163d40f98a8a",
@@ -772193,7 +772217,9 @@
         "text": "\nTrap: Interleukin-1 and growth factor both increased seems right if every cytokine rises in a damaged joint, but the anabolic cytokines are decreased.\n\nReference · Hazzard 8e, Ch. 52, p. 781."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-626cf8312e8c517519182e48: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-787b192488dadbff34f0a4fe",
@@ -772741,7 +772767,7 @@
     "kind": "practice",
     "q": "Under which component does the International Classification of Functioning, Disability, and Health (ICF) place physical fitness?",
     "o": [
-      "Body functions and structures",
+      "Participation",
       "Environmental factors",
       "Personal factors",
       "Health conditions"
@@ -772751,7 +772777,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**In the International Classification of Functioning, Disability, and Health (ICF), fitness is a personal factor: a characteristic of the individual that is not part of the health condition.**\n\n**A. Body functions and structures.** This domain covers physiologic functions and anatomic parts of the body. Fitness is classed instead as a contextual characteristic of the person.\n**B. Environmental factors.** These are the physical, social, and attitudinal surroundings in which people live, such as furniture placement or building access policies. Fitness belongs to the individual, not to the surroundings.\n**C. Personal factors.** Fitness, gender, and coping styles are characteristics of the individual that lie outside the illness itself. They form one of the two categories of contextual factors.\n**D. Health conditions.** This component holds diseases, disorders, injuries, and aging. Fitness is a characteristic of the person that is not part of the health condition.\n\nTrap: Body functions and structures seems right because fitness sounds physiologic, but the model lists fitness with gender and coping styles as a personal contextual factor.\n\nReference · Hazzard 8e, Ch. 55, p. 818.",
+    "explanation": "**In the International Classification of Functioning, Disability, and Health (ICF), fitness is a personal factor: a characteristic of the individual that is not part of the health condition.**\n\n**A. Participation.** Participation is a domain of function: carrying a task or action over into real life. Fitness is a characteristic of the person, so it is classed as a personal factor instead.\n**B. Environmental factors.** These are the physical, social, and attitudinal surroundings in which people live, such as furniture placement or building access policies. Fitness belongs to the individual, not to the surroundings.\n**C. Personal factors.** Fitness, gender, and coping styles are characteristics of the individual that lie outside the illness itself. They form one of the two categories of contextual factors.\n**D. Health conditions.** This component holds diseases, disorders, injuries, and aging. Fitness is a characteristic of the person that is not part of the health condition.\n\nTrap: Health conditions seems right because poor fitness often accompanies illness, but a personal factor is by definition not part of the health condition.\n\nReference · Hazzard 8e, Ch. 55, p. 818.",
     "ref": "Hazzard 8e, Ch. 55, p. 818",
     "images": [],
     "topic": 36,
@@ -772763,14 +772789,15 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 55, p. 818",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Body functions and structures.** This domain covers physiologic functions and anatomic parts of the body. Fitness is classed instead as a contextual characteristic of the person."
+          "body": ". Participation.** Participation is a domain of function: carrying a task or action over into real life. Fitness is a characteristic of the person, so it is classed as a personal factor instead."
         }
       ],
       [
@@ -772820,10 +772847,11 @@
         ]
       },
       {
-        "text": "\nTrap: Body functions and structures seems right because fitness sounds physiologic, but the model lists fitness with gender and coping styles as a personal contextual factor.\n\nReference · Hazzard 8e, Ch. 55, p. 818."
+        "text": "\nTrap: Health conditions seems right because poor fitness often accompanies illness, but a personal factor is by definition not part of the health condition.\n\nReference · Hazzard 8e, Ch. 55, p. 818."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-9f7821e2bc6a19fdd737c515",
@@ -773012,7 +773040,7 @@
     "q": "Why may rehabilitation need to be delayed during an acute inflammatory rheumatologic disease?",
     "o": [
       "Weight bearing may cause a fracture",
-      "Joint instability may preclude certain exercises",
+      "Cooperation and learning may be lacking",
       "Hypotension and confusion may develop",
       "Resistive exercise may impair recovery"
     ],
@@ -773021,7 +773049,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In acute inflammatory rheumatologic or neuromuscular disease, resistive exercise may impair recovery, so rehabilitation may need to wait until the acute phase resolves.**\n\n**A. Weight bearing may cause a fracture.** This is the concern with occult fracture and bony metastasis. In acute inflammatory disease the concern is impaired recovery after resistive exercise.\n**B. Joint instability may preclude certain exercises.** An unstable joint delays rehabilitation in acute orthopedic conditions, where functional goals may also be limited. In acute inflammatory disease the exercise itself is the hazard, because work against resistance may impair recovery.\n**C. Hypotension and confusion may develop.** These effects, together with fatigue, are the reason for delay in acute infections such as pneumonia or bladder infection. Acute inflammatory disease delays rehabilitation through the effect of resistive exercise.\n**D. Resistive exercise may impair recovery.** Working the muscles against resistance during the acute phase may hold back recovery, so rehabilitation may need to wait because of the exercise itself. The same caution applies to certain acute neuromuscular conditions.\n\nTrap: Joint instability may preclude certain exercises after an acute orthopedic problem, but in acute inflammatory disease the stated danger is that resistive exercise impairs recovery.\n\nReference · Hazzard 8e, Ch. 55, p. 821.",
+    "explanation": "**In acute inflammatory rheumatologic or neuromuscular disease, resistive exercise may impair recovery, so rehabilitation may need to wait until the acute phase resolves.**\n\n**A. Weight bearing may cause a fracture.** This is the concern with occult fracture and bony metastasis. In acute inflammatory disease the concern is impaired recovery after resistive exercise.\n**B. Cooperation and learning may be lacking.** Inability to cooperate or learn is the reason for delay in delirium or an altered level of consciousness. In acute inflammatory disease the patient can take part, but resistive exercise may impair recovery.\n**C. Hypotension and confusion may develop.** These effects, together with fatigue, are the reason for delay in acute infections such as pneumonia or bladder infection. Acute inflammatory disease delays rehabilitation through the effect of resistive exercise.\n**D. Resistive exercise may impair recovery.** Working the muscles against resistance during the acute phase may hold back recovery, so rehabilitation may need to wait because of the exercise itself. The same caution applies to certain acute neuromuscular conditions.\n\nTrap: Weight bearing may cause a fracture when there is an occult fracture or bony metastasis, but in acute inflammatory disease the danger is that resistive exercise impairs recovery.\n\nReference · Hazzard 8e, Ch. 55, p. 821.",
     "ref": "Hazzard 8e, Ch. 55, p. 821",
     "images": [],
     "topic": 36,
@@ -773033,7 +773061,8 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 55, p. 821",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
@@ -773047,7 +773076,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Joint instability may preclude certain exercises.** An unstable joint delays rehabilitation in acute orthopedic conditions, where functional goals may also be limited. In acute inflammatory disease the exercise itself is the hazard, because work against resistance may impair recovery."
+          "body": ". Cooperation and learning may be lacking.** Inability to cooperate or learn is the reason for delay in delirium or an altered level of consciousness. In acute inflammatory disease the patient can take part, but resistive exercise may impair recovery."
         }
       ],
       [
@@ -773090,10 +773119,11 @@
         ]
       },
       {
-        "text": "\nTrap: Joint instability may preclude certain exercises after an acute orthopedic problem, but in acute inflammatory disease the stated danger is that resistive exercise impairs recovery.\n\nReference · Hazzard 8e, Ch. 55, p. 821."
+        "text": "\nTrap: Weight bearing may cause a fracture when there is an occult fracture or bony metastasis, but in acute inflammatory disease the danger is that resistive exercise impairs recovery.\n\nReference · Hazzard 8e, Ch. 55, p. 821."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-06b07990d485f55e20813eb0",
@@ -773999,19 +774029,19 @@
     "id": "mcq-33e05a15737f134c19c77192",
     "sourceIndex": 45279,
     "kind": "practice",
-    "q": "Which subtype of mild cognitive impairment is most likely to progress to Alzheimer disease?",
+    "q": "Which feature makes amnestic mild cognitive impairment more likely to progress to Alzheimer disease?",
     "o": [
-      "Nonamnestic single-domain",
-      "Nonamnestic multi-domain",
-      "Amnestic single-domain",
-      "Amnestic multi-domain"
+      "Younger age at diagnosis",
+      "Negative biomarker findings for amyloid β",
+      "Few other medical conditions",
+      "Impairment of several cognitive domains"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Mild cognitive impairment is more likely to progress to Alzheimer disease when memory is impaired and when multiple cognitive domains are affected.**\n\n**A. Nonamnestic single-domain.** Nonamnestic forms, such as executive or language forms, are less likely to progress to Alzheimer disease than amnestic forms.\n**B. Nonamnestic multi-domain.** Involvement of multiple domains makes progression more likely, but nonamnestic forms progress to Alzheimer disease less often than amnestic forms.\n**C. Amnestic single-domain.** Memory impairment makes progression more likely, but the likelihood is higher still when multiple cognitive domains are affected.\n**D. Amnestic multi-domain.** This subtype combines both features, because memory is impaired and multiple cognitive domains are affected.\n\nTrap: Amnestic single-domain is tempting because memory loss is the typical early sign of Alzheimer disease, but progression is more likely when multiple cognitive domains are affected.\n\nReference · Hazzard 8e, Ch. 57, p. 869.",
+    "explanation": "**Mild cognitive impairment is more likely to progress to Alzheimer disease when memory is impaired and when multiple cognitive domains are affected.**\n\n**A. Younger age at diagnosis.** The direction is reversed: people who are younger are more likely to revert to normal performance.\n**B. Negative biomarker findings for amyloid β.** The direction is reversed: people without positive biomarkers are more likely to revert, and their absence makes Alzheimer disease an unlikely cause.\n**C. Few other medical conditions.** Having fewer medical conditions goes with reverting to normal, not with progression.\n**D. Impairment of several cognitive domains.** Progression is more likely when impairment of memory is joined by impairment in other domains, the amnestic multi-domain form.\n\nTrap: Few other medical conditions seems to leave Alzheimer disease as the only explanation, but it is linked with reverting to normal.\n\nReference · Hazzard 8e, Ch. 57, p. 869.",
     "ref": "Hazzard 8e, Ch. 57, p. 869",
     "images": [],
     "topic": 75,
@@ -774023,35 +774053,36 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 57, p. 869",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Nonamnestic single-domain.** Nonamnestic forms, such as executive or language forms, are less likely to progress to Alzheimer disease than amnestic forms."
+          "body": ". Younger age at diagnosis.** The direction is reversed: people who are younger are more likely to revert to normal performance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Nonamnestic multi-domain.** Involvement of multiple domains makes progression more likely, but nonamnestic forms progress to Alzheimer disease less often than amnestic forms."
+          "body": ". Negative biomarker findings for amyloid β.** The direction is reversed: people without positive biomarkers are more likely to revert, and their absence makes Alzheimer disease an unlikely cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amnestic single-domain.** Memory impairment makes progression more likely, but the likelihood is higher still when multiple cognitive domains are affected."
+          "body": ". Few other medical conditions.** Having fewer medical conditions goes with reverting to normal, not with progression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Amnestic multi-domain.** This subtype combines both features, because memory is impaired and multiple cognitive domains are affected."
+          "body": ". Impairment of several cognitive domains.** Progression is more likely when impairment of memory is joined by impairment in other domains, the amnestic multi-domain form."
         }
       ]
     ],
@@ -774080,10 +774111,11 @@
         ]
       },
       {
-        "text": "\nTrap: Amnestic single-domain is tempting because memory loss is the typical early sign of Alzheimer disease, but progression is more likely when multiple cognitive domains are affected.\n\nReference · Hazzard 8e, Ch. 57, p. 869."
+        "text": "\nTrap: Few other medical conditions seems to leave Alzheimer disease as the only explanation, but it is linked with reverting to normal.\n\nReference · Hazzard 8e, Ch. 57, p. 869."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-4d7011e57329e012b235a043",
@@ -776513,7 +776545,9 @@
         "text": "\nTrap: Fourfold is the figure for a carrier of one ε4 allele, but the question asks about two copies.\n\nReference · Hazzard 8e, Ch. 59, p. 898."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-d2d9f54c1cce9c019ad61b9d: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-08a3eb4c63a260ac3e76715e",
@@ -777863,7 +777897,9 @@
         "text": "\nTrap: Delusions tempt because psychotic symptoms are among the highest determinants of institutionalization, but that reflects their impact and not their frequency.\n\nReference · Hazzard 8e, Ch. 60, p. 919."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-ac8c193351ec45f538bc204c: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-85796da3ea3cc0dc74b40e9c",
@@ -777953,7 +777989,9 @@
         "text": "\nTrap: 5 to 10 mg is a tempting full dose, but it exceeds the low starting range of 1.25 to 2.5 mg used in delirium.\n\nReference · Hazzard 8e, Ch. 60, p. 923."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-4eb38671f9064f24a5a575c9: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-cd501ba1da725a049d08d0d3",
@@ -778853,7 +778891,9 @@
         "text": "\nTrap: Lower plasma uric acid level sounds protective, but it is high plasma uric acid that has an inverse relationship with Parkinson disease risk.\n\nReference · Hazzard 8e, Ch. 61, p. 937."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-98894d16a6f826d9c9c7b08f: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-5436aee1d734af51cb0e03ed",
@@ -780383,7 +780423,9 @@
         "text": "\nTrap: Progressive supranuclear palsy is a true cause of this aphasia, but it follows corticobasal degeneration in frequency.\n\nReference · Hazzard 8e, Ch. 63, p. 988."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-ed2896ec96f921a89a3f02dd: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-12e7b686ece7195d01487ae0",
@@ -780923,7 +780965,9 @@
         "text": "\nTrap: Apathy tempts because it is common in progressive supranuclear palsy, but frontotemporal dementia shows the same symptom.\n\nReference · Hazzard 8e, Ch. 63, p. 992."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-ae66d92fbc41f4ee71cd7f14: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-ec63c261769fc6738a865822",
@@ -782003,7 +782047,9 @@
         "text": "\nTrap: Several months is tempting as the more cautious plan, but that slow taper belongs to the tricyclics and not to mirtazapine.\n\nReference · Hazzard 8e, Ch. 65, p. 1016."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-68dcda77a8c2d644c2ff9d0d: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-995c0cd72d2f69b30ead44ef",
@@ -782183,7 +782229,9 @@
         "text": "\nTrap: Multimorbidity is tempting because its interacting illnesses look hardest to help, but the least promising trials were those in dementia.\n\nReference · Hazzard 8e, Ch. 67, p. 1047."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-8c222fa02919192ba288f9f0: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-3ab95948cc6617916b1b6322",
@@ -784531,7 +784579,7 @@
     "kind": "practice",
     "q": "What mainly explains the aging heart's reduced response to beta-adrenergic stimulation?",
     "o": [
-      "Fewer beta-receptors on the cardiac myocytes",
+      "Receptor desensitization from falling catecholamine levels",
       "Weaker myocyte response to intracellular calcium",
       "Receptor desensitization from raised catecholamine levels",
       "Lower sympathetic activity with falling catecholamine levels"
@@ -784541,7 +784589,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**With age, sympathetic activity and circulating catecholamines rise, and the beta-adrenergic receptors become desensitized, so the heart responds less to stimulation.**\n\n**A. Fewer beta-receptors on the cardiac myocytes.** The fault lies in receptors that respond poorly, not in a lower receptor density on the myocytes.\n**B. Weaker myocyte response to intracellular calcium.** Responsiveness to intracellular calcium is not what changes here, because the defect is desensitization of the receptor itself.\n**C. Receptor desensitization from raised catecholamine levels.** Long exposure to increased sympathetic activity and catecholamines desensitizes the receptors, which limits the rise in heart rate and contractility under stress.\n**D. Lower sympathetic activity with falling catecholamine levels.** The direction is reversed: sympathetic activity and circulating catecholamine levels increase with age.\n\nTrap: Fewer beta-receptors on the myocytes sounds like the natural cause of a weak response, but the receptors are desensitized rather than reduced in density.\n\nReference · Hazzard 8e, Ch. 76, p. 1167.",
+    "explanation": "**With age, sympathetic activity and circulating catecholamines rise, and the beta-adrenergic receptors become desensitized, so the heart responds less to stimulation.**\n\n**A. Receptor desensitization from falling catecholamine levels.** The receptors are desensitized, but the cause is reversed, because circulating catecholamine levels increase with age.\n**B. Weaker myocyte response to intracellular calcium.** Responsiveness to intracellular calcium is not what changes here, because the defect is desensitization of the receptor itself.\n**C. Receptor desensitization from raised catecholamine levels.** Long exposure to increased sympathetic activity and catecholamines desensitizes the receptors, which limits the rise in heart rate and contractility under stress.\n**D. Lower sympathetic activity with falling catecholamine levels.** The direction is reversed: sympathetic activity and circulating catecholamine levels increase with age.\n\nTrap: Weaker myocyte response to intracellular calcium sounds like the natural cause of weaker contraction, but the fault is desensitization of the receptors.\n\nReference · Hazzard 8e, Ch. 76, p. 1167.",
     "ref": "Hazzard 8e, Ch. 76, p. 1167",
     "images": [],
     "topic": 18,
@@ -784553,14 +784601,15 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 76, p. 1167",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Fewer beta-receptors on the cardiac myocytes.** The fault lies in receptors that respond poorly, not in a lower receptor density on the myocytes."
+          "body": ". Receptor desensitization from falling catecholamine levels.** The receptors are desensitized, but the cause is reversed, because circulating catecholamine levels increase with age."
         }
       ],
       [
@@ -784610,10 +784659,11 @@
         ]
       },
       {
-        "text": "\nTrap: Fewer beta-receptors on the myocytes sounds like the natural cause of a weak response, but the receptors are desensitized rather than reduced in density.\n\nReference · Hazzard 8e, Ch. 76, p. 1167."
+        "text": "\nTrap: Weaker myocyte response to intracellular calcium sounds like the natural cause of weaker contraction, but the fault is desensitization of the receptors.\n\nReference · Hazzard 8e, Ch. 76, p. 1167."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-6e5cfda455c74e75d716e834",
@@ -787673,7 +787723,9 @@
         "text": "\nTrap: Conventional contrast renal angiography is the gold standard for finding the stenosis, but its pathophysiologic significance is a separate second step.\n\nReference · Hazzard 8e, Ch. 83, p. 1288."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-343ec151726f3da5b6945773: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-d61e6fe1c1bc600517cf3e1b",
@@ -788761,7 +788813,7 @@
     "kind": "practice",
     "q": "Which statement about laxatives for chronic constipation in older people is correct?",
     "o": [
-      "Polyethylene glycol is more potent than lactulose and causes fewer liquid stools.",
+      "Magnesium citrate is more potent than magnesium hydroxide and has fewer side effects.",
       "Docusate softens stool less than psyllium but increases stool frequency more.",
       "Magnesium hydroxide is contraindicated long term in kidney disease but safe with normal creatinine.",
       "Lactulose and sorbitol are equally effective, and sorbitol is the cheaper option."
@@ -788771,7 +788823,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Lactulose and sorbitol are equally effective for chronic constipation in older people, and sorbitol costs less.**\n\n**A. Polyethylene glycol is more potent than lactulose and causes fewer liquid stools.** The greater potency is true, but the price is a higher mean number of liquid stools than with lactulose.\n**B. Docusate softens stool less than psyllium but increases stool frequency more.** Docusate was inferior to psyllium on both counts, stool softening and bowel movement frequency.\n**C. Magnesium hydroxide is contraindicated long term in kidney disease but safe with normal creatinine.** Hypermagnesemia can occur even when serum creatinine is normal, so magnesium levels need monitoring in regular users.\n**D. Lactulose and sorbitol are equally effective, and sorbitol is the cheaper option.** Both agents work in chronic constipation in every health care setting, and cost favors sorbitol.\n\nTrap: Magnesium hydroxide is contraindicated long term in kidney disease, yet a normal creatinine does not exclude hypermagnesemia in an older user.\n\nReference · Hazzard 8e, Ch. 87, p. 1376.",
+    "explanation": "**Lactulose and sorbitol are equally effective for chronic constipation in older people, and sorbitol costs less.**\n\n**A. Magnesium citrate is more potent than magnesium hydroxide and has fewer side effects.** The greater potency is true, but magnesium citrate carries an even greater risk of side effects, including colonic pseudo-obstruction.\n**B. Docusate softens stool less than psyllium but increases stool frequency more.** Docusate was inferior to psyllium on both counts, stool softening and bowel movement frequency.\n**C. Magnesium hydroxide is contraindicated long term in kidney disease but safe with normal creatinine.** Hypermagnesemia can occur even when serum creatinine is normal, so magnesium levels need monitoring in regular users.\n**D. Lactulose and sorbitol are equally effective, and sorbitol is the cheaper option.** Both agents work in chronic constipation in every health care setting, and cost favors sorbitol.\n\nTrap: Magnesium hydroxide is contraindicated long term in kidney disease, yet a normal creatinine does not exclude hypermagnesemia in an older user.\n\nReference · Hazzard 8e, Ch. 87, p. 1376.",
     "ref": "Hazzard 8e, Ch. 87, p. 1376",
     "images": [],
     "topic": 12,
@@ -788783,14 +788835,15 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 87, p. 1376",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Polyethylene glycol is more potent than lactulose and causes fewer liquid stools.** The greater potency is true, but the price is a higher mean number of liquid stools than with lactulose."
+          "body": ". Magnesium citrate is more potent than magnesium hydroxide and has fewer side effects.** The greater potency is true, but magnesium citrate carries an even greater risk of side effects, including colonic pseudo-obstruction."
         }
       ],
       [
@@ -788843,7 +788896,8 @@
         "text": "\nTrap: Magnesium hydroxide is contraindicated long term in kidney disease, yet a normal creatinine does not exclude hypermagnesemia in an older user.\n\nReference · Hazzard 8e, Ch. 87, p. 1376."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "content_changed": true
   },
   {
     "id": "mcq-396c1fd42de29b81f35060bf",
@@ -790202,7 +790256,7 @@
     "q": "What most commonly causes an isolated prolonged activated partial thromboplastin time in hospitalized patients?",
     "o": [
       "Von Willebrand disease",
-      "Lupus anticoagulant",
+      "Acquired hemophilia A",
       "Reduced dietary intake of vitamin K",
       "Subcutaneous heparin prophylaxis"
     ],
@@ -790211,7 +790265,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**In hospitalized patients, subcutaneous heparin given to prevent venous thromboembolism is the most common cause of an isolated prolonged activated partial thromboplastin time.**\n\n**A. Von Willebrand disease.** Von Willebrand disease is the most common inherited bleeding disorder and can prolong this test, but in hospital heparin is the more frequent cause.\n**B. Lupus anticoagulant.** Lupus anticoagulant is the most common acquired inhibitor that prolongs this test, and it causes thrombosis instead of bleeding, but it is not the leading cause in hospital.\n**C. Reduced dietary intake of vitamin K.** Poor intake of vitamin K is common in older hospitalized patients, but it prolongs the prothrombin time while the activated partial thromboplastin time stays normal.\n**D. Subcutaneous heparin prophylaxis.** Subcutaneous heparin is given to prevent venous thromboembolism, and it is the leading cause of this isolated finding in hospital.\n\nTrap: Reduced dietary intake of vitamin K is frequent in older inpatients, but it prolongs the prothrombin time, not the activated partial thromboplastin time in isolation.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
+    "explanation": "**In hospitalized patients, subcutaneous heparin given to prevent venous thromboembolism is the most common cause of an isolated prolonged activated partial thromboplastin time.**\n\n**A. Von Willebrand disease.** Von Willebrand disease is the most common inherited bleeding disorder and can prolong this test, but in hospital heparin is the more frequent cause.\n**B. Acquired hemophilia A.** Autoantibodies against a clotting factor can prolong this test, but the disorder is rare, with about 1.5 cases per million per year.\n**C. Reduced dietary intake of vitamin K.** Poor intake of vitamin K is common in older hospitalized patients, but it prolongs the prothrombin time while the activated partial thromboplastin time stays normal.\n**D. Subcutaneous heparin prophylaxis.** Subcutaneous heparin is given to prevent venous thromboembolism, and it is the leading cause of this isolated finding in hospital.\n\nTrap: Reduced dietary intake of vitamin K is frequent in older inpatients, but it prolongs the prothrombin time, not the activated partial thromboplastin time in isolation.\n\nReference · Hazzard 8e, Ch. 96, p. 1512.",
     "ref": "Hazzard 8e, Ch. 96, p. 1512",
     "images": [],
     "topic": 80,
@@ -790223,7 +790277,8 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 96, p. 1512",
       "outcome": "VERIFIED",
-      "release": "examstyle2212"
+      "release": "v966",
+      "changedAt": "2026-12-23T10:48:03+00:00"
     },
     "optionRationales": [
       [
@@ -790237,7 +790292,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Lupus anticoagulant.** Lupus anticoagulant is the most common acquired inhibitor that prolongs this test, and it causes thrombosis instead of bleeding, but it is not the leading cause in hospital."
+          "body": ". Acquired hemophilia A.** Autoantibodies against a clotting factor can prolong this test, but the disorder is rare, with about 1.5 cases per million per year."
         }
       ],
       [
@@ -790283,7 +790338,8 @@
         "text": "\nTrap: Reduced dietary intake of vitamin K is frequent in older inpatients, but it prolongs the prothrombin time, not the activated partial thromboplastin time in isolation.\n\nReference · Hazzard 8e, Ch. 96, p. 1512."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "content_changed": true
   },
   {
     "id": "mcq-85b3af1c82cb6473a9279ec8",
@@ -791183,7 +791239,9 @@
         "text": "\nTrap: In 1 to 3 months is the interval for most mildly raised results, but it applies up to 14.9 mIU/L.\n\nReference · Hazzard 8e, Ch. 98, p. 1554."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-eb48e1981927ffb64cc4e69f: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-fd943b7f2d26a0df545c9cfe",
@@ -791363,7 +791421,9 @@
         "text": "\nTrap: Thyrotropin of 10 mIU/L or higher predicts heart failure and fractures begins with a true risk, but fractures are not associated with this condition.\n\nReference · Hazzard 8e, Ch. 98, p. 1553."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-a773ba0df554f946eb021e78: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-63a3729e011fbe3951094d82",
@@ -793703,7 +793763,9 @@
         "text": "\nTrap: Infective endocarditis is the reflex answer for prolonged unexplained fever, but at about 10% of cases it falls just below intra-abdominal abscess.\n\nReference · Hazzard 8e, Ch. 104, p. 1675."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-ce25b0324e227e9a968c0bc4: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-598f144670415c055b49afc1",
@@ -794963,7 +795025,9 @@
         "text": "\nTrap: Klebsiella species are a familiar second choice, but in long-term care residents they follow Proteus.\n\nReference · Hazzard 8e, Ch. 106, p. 1707."
       }
     ],
-    "examForm": "fact"
+    "examForm": "fact",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-0eab495affdb128b986a7fc2: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-4b889e042763375fce9f63c3",
@@ -797303,7 +797367,9 @@
         "text": "\nמלכודת: לחתום עליהן בפני רופא או עובד סוציאלי נראה מספיק כשהן עוסקות בעניינים רפואיים, אך גם אז נדרשת חתימה בפני עורך דין.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיף 35א(א)–(ג), עמ׳ 48."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-cef7310880d2c382a26a2751: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-22da1112fdce24a1f0ac6396",
@@ -797483,7 +797549,9 @@
         "text": "\nמלכודת: הגבלה רצופה מעבר ל־24 שעות אכן טעונה אישור נוסף, אך הוא ניתן בידי מנהל המחלקה ולא בידי הרופא המטפל.\n\nאסמכתא · חוזר מינהל רפואה 15/2009, סעיפים 5.4–5.5 ו־6.1–6.2, עמ׳ 3."
       }
     ],
-    "examForm": "statement"
+    "examForm": "statement",
+    "retired": true,
+    "retiredReason": "Replaced 23.12.2026 by mcq-a0193bee104b8f3fb3244670: another choice could be argued, or other sources differ."
   },
   {
     "id": "mcq-2d9ee6c0729c4d62fc3e69d7",
@@ -799304,5 +799372,2435 @@
     ],
     "examForm": "statement",
     "studyChapter": "13"
+  },
+  {
+    "id": "mcq-96805f0a90d87cb307ef3c53",
+    "sourceIndex": 45560,
+    "kind": "practice",
+    "q": "Why can acute blood loss during surgery markedly lower systolic pressure in older adults?",
+    "o": [
+      "Reduced preload to a stiffened ventricle",
+      "Raised filling pressure in a stiffened ventricle",
+      "Excess compliance of the aging vessels",
+      "Faster relaxation of the aging ventricle"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Acute blood loss reduces preload to the stiffened ventricle of an older adult, which can markedly lower systolic blood pressure.**\n\n**A. Reduced preload to a stiffened ventricle.** The stiffened ventricle tolerates shifts in intravascular volume poorly, so a loss of volume quickly lowers the pressure.\n**B. Raised filling pressure in a stiffened ventricle.** Filling pressure rises when intravenous fluids are given in excess, and the risk is then pulmonary congestion and not hypotension.\n**C. Excess compliance of the aging vessels.** The direction is reversed: vascular compliance is lost with age, and the left ventricle becomes stiffer.\n**D. Faster relaxation of the aging ventricle.** The direction is reversed: diastolic relaxation of the left ventricle is impaired with age.\n\nTrap: Raised filling pressure in a stiffened ventricle follows a volume load, whereas blood loss lowers preload.\n\nReference · Hazzard 8e, Ch. 27, p. 374.",
+    "ref": "Hazzard 8e, Ch. 27, p. 374",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "27",
+    "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, p. 374",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reduced preload to a stiffened ventricle.** The stiffened ventricle tolerates shifts in intravascular volume poorly, so a loss of volume quickly lowers the pressure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Raised filling pressure in a stiffened ventricle.** Filling pressure rises when intravenous fluids are given in excess, and the risk is then pulmonary congestion and not hypotension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Excess compliance of the aging vessels.** The direction is reversed: vascular compliance is lost with age, and the left ventricle becomes stiffer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Faster relaxation of the aging ventricle.** The direction is reversed: diastolic relaxation of the left ventricle is impaired with age."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Acute blood loss reduces preload to the stiffened ventricle of an older adult, which can markedly lower systolic blood pressure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Raised filling pressure in a stiffened ventricle follows a volume load, whereas blood loss lowers preload.\n\nReference · Hazzard 8e, Ch. 27, p. 374."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-615b478c8c170d19faf18175",
+    "sourceIndex": 45561,
+    "kind": "practice",
+    "q": "How do plasma norepinephrine levels behave in multiple system atrophy?",
+    "o": [
+      "Low resting level that rises on standing",
+      "Normal resting level that fails to rise",
+      "Low resting level that fails to rise",
+      "Normal resting level that rises on standing"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In multiple system atrophy, resting plasma norepinephrine is usually within the normal range but fails to rise on standing or tilting.**\n\n**A. Low resting level that rises on standing.** Both parts are reversed: the resting level is usually normal, and it fails to rise on standing.\n**B. Normal resting level that fails to rise.** The missing rise on standing fits the orthostatic hypotension of this disease, although the resting level looks normal.\n**C. Low resting level that fails to rise.** The missing rise is right, but the resting level in this disease is usually within the normal range.\n**D. Normal resting level that rises on standing.** The resting level is right, but it fails to rise on standing or tilting.\n\nTrap: Normal resting level that rises on standing is the healthy response, but in multiple system atrophy no increase follows on standing or tilting.\n\nReference · Hazzard 8e, Ch. 45, p. 668.",
+    "ref": "Hazzard 8e, Ch. 45, p. 668",
+    "images": [],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 45, p. 668",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Low resting level that rises on standing.** Both parts are reversed: the resting level is usually normal, and it fails to rise on standing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Normal resting level that fails to rise.** The missing rise on standing fits the orthostatic hypotension of this disease, although the resting level looks normal."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Low resting level that fails to rise.** The missing rise is right, but the resting level in this disease is usually within the normal range."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Normal resting level that rises on standing.** The resting level is right, but it fails to rise on standing or tilting."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In multiple system atrophy, resting plasma norepinephrine is usually within the normal range but fails to rise on standing or tilting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Normal resting level that rises on standing is the healthy response, but in multiple system atrophy no increase follows on standing or tilting.\n\nReference · Hazzard 8e, Ch. 45, p. 668."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-ae05bab8ea557b70b092ef5c",
+    "sourceIndex": 45562,
+    "kind": "practice",
+    "q": "Why should reddened skin over a bony prominence not be massaged?",
+    "o": [
+      "It can spread an infection",
+      "It can macerate the skin",
+      "It can impair tissue perfusion",
+      "It can hide a color change"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reddened skin over a bony prominence is not massaged, because massage can further impair the perfusion of the tissue.**\n\n**A. It can spread an infection.** The harm of massage is poorer perfusion of tissue already under pressure, not the spread of an infection.\n**B. It can macerate the skin.** Moisture from incontinence harms the skin in another way, which is why prompt cleansing and protective ointments are used.\n**C. It can impair tissue perfusion.** The tissue under reddened skin has already been under pressure, so a further fall in perfusion adds to the damage.\n**D. It can hide a color change.** Daily inspection looks for reddened areas, but the reason to avoid massage is perfusion and not the skin color.\n\nTrap: It can hide a color change sounds practical for staff who inspect the skin, but the harm of massage is to tissue perfusion.\n\nReference · Hazzard 8e, Ch. 46, p. 685.",
+    "ref": "Hazzard 8e, Ch. 46, p. 685",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 685",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". It can spread an infection.** The harm of massage is poorer perfusion of tissue already under pressure, not the spread of an infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". It can macerate the skin.** Moisture from incontinence harms the skin in another way, which is why prompt cleansing and protective ointments are used."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It can impair tissue perfusion.** The tissue under reddened skin has already been under pressure, so a further fall in perfusion adds to the damage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It can hide a color change.** Daily inspection looks for reddened areas, but the reason to avoid massage is perfusion and not the skin color."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reddened skin over a bony prominence is not massaged, because massage can further impair the perfusion of the tissue.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: It can hide a color change sounds practical for staff who inspect the skin, but the harm of massage is to tissue perfusion.\n\nReference · Hazzard 8e, Ch. 46, p. 685."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-4eb38671f9064f24a5a575c9",
+    "sourceIndex": 45563,
+    "kind": "practice",
+    "q": "Which deficit best explains delusions of theft in dementia?",
+    "o": [
+      "Agnosia",
+      "Memory loss",
+      "Inattention",
+      "Disorganized thinking"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Delusions in dementia can stem from cognitive deficits: with memory loss, a misplaced item is believed to have been stolen.**\n\n**A. Agnosia.** Agnosia leads to misidentifying familiar people or objects, whereas a belief in theft comes from forgetting where an item was put.\n**B. Memory loss.** The person forgets having moved the item, so theft becomes the fixed explanation for its absence.\n**C. Inattention.** Inattention is typical of delirium, whereas a fixed belief in theft in dementia comes from memory loss.\n**D. Disorganized thinking.** Disorganized thinking points to delirium, whereas a fixed belief in theft in dementia comes from memory loss.\n\nTrap: Agnosia also produces false beliefs in dementia, but they concern the identity of people or objects and not theft.\n\nReference · Hazzard 8e, Ch. 60, p. 923.",
+    "ref": "Hazzard 8e, Ch. 60, p. 923",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 923",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Agnosia.** Agnosia leads to misidentifying familiar people or objects, whereas a belief in theft comes from forgetting where an item was put."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Memory loss.** The person forgets having moved the item, so theft becomes the fixed explanation for its absence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inattention.** Inattention is typical of delirium, whereas a fixed belief in theft in dementia comes from memory loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Disorganized thinking.** Disorganized thinking points to delirium, whereas a fixed belief in theft in dementia comes from memory loss."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Delusions in dementia can stem from cognitive deficits: with memory loss, a misplaced item is believed to have been stolen.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Agnosia also produces false beliefs in dementia, but they concern the identity of people or objects and not theft.\n\nReference · Hazzard 8e, Ch. 60, p. 923."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-ed2896ec96f921a89a3f02dd",
+    "sourceIndex": 45564,
+    "kind": "practice",
+    "q": "Which ability is maintained in nonfluent variant primary progressive aphasia?",
+    "o": [
+      "Understanding of single words",
+      "Understanding of complex syntax",
+      "Building of grammatical sentences",
+      "Articulation of multisyllabic words"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**People with nonfluent variant primary progressive aphasia maintain single-word comprehension and semantic knowledge, unlike those with the semantic variant.**\n\n**A. Understanding of single words.** Knowledge of what words mean is preserved, whereas its loss is the hallmark of the semantic variant.\n**B. Understanding of complex syntax.** Complex syntax is difficult for these patients, although they understand single words.\n**C. Building of grammatical sentences.** Errors in grammar are typical of this variant, together with labored speech.\n**D. Articulation of multisyllabic words.** Speech apraxia distorts sounds, and the problem is usually worse for multisyllabic words.\n\nTrap: Understanding of complex syntax seems safe because the disorder affects speech output, but these patients have difficulty with it.\n\nReference · Hazzard 8e, Ch. 63, p. 988.",
+    "ref": "Hazzard 8e, Ch. 63, p. 988",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 988",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Understanding of single words.** Knowledge of what words mean is preserved, whereas its loss is the hallmark of the semantic variant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Understanding of complex syntax.** Complex syntax is difficult for these patients, although they understand single words."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Building of grammatical sentences.** Errors in grammar are typical of this variant, together with labored speech."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Articulation of multisyllabic words.** Speech apraxia distorts sounds, and the problem is usually worse for multisyllabic words."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**People with nonfluent variant primary progressive aphasia maintain single-word comprehension and semantic knowledge, unlike those with the semantic variant.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Understanding of complex syntax seems safe because the disorder affects speech output, but these patients have difficulty with it.\n\nReference · Hazzard 8e, Ch. 63, p. 988."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-ae66d92fbc41f4ee71cd7f14",
+    "sourceIndex": 45565,
+    "kind": "practice",
+    "q": "Which cognitive domain is typically retained in progressive supranuclear palsy?",
+    "o": [
+      "Memory",
+      "Verbal fluency",
+      "Executive function",
+      "Processing speed"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Progressive supranuclear palsy slows cognition and impairs verbal fluency and executive function, typically with retained verbal and visual memory.**\n\n**A. Memory.** The dysfunction localizes to frontal, temporal and subcortical structures, yet performance on memory tests is typically retained.\n**B. Verbal fluency.** Verbal fluency is often below expectation in this disease, whereas memory performance is typically retained.\n**C. Executive function.** Performance on executive tasks is often below expectation, in keeping with the frontal pattern of this disease.\n**D. Processing speed.** Slowing of cognitive performance is often documented, whereas memory performance is typically retained.\n\nTrap: Verbal fluency may be mistaken for preserved language, but it is often below expectation in this disease.\n\nReference · Hazzard 8e, Ch. 63, p. 992.",
+    "ref": "Hazzard 8e, Ch. 63, p. 992",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 992",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Memory.** The dysfunction localizes to frontal, temporal and subcortical structures, yet performance on memory tests is typically retained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Verbal fluency.** Verbal fluency is often below expectation in this disease, whereas memory performance is typically retained."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Executive function.** Performance on executive tasks is often below expectation, in keeping with the frontal pattern of this disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Processing speed.** Slowing of cognitive performance is often documented, whereas memory performance is typically retained."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Progressive supranuclear palsy slows cognition and impairs verbal fluency and executive function, typically with retained verbal and visual memory.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Verbal fluency may be mistaken for preserved language, but it is often below expectation in this disease.\n\nReference · Hazzard 8e, Ch. 63, p. 992."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-8c222fa02919192ba288f9f0",
+    "sourceIndex": 45566,
+    "kind": "practice",
+    "q": "In which setting are most feeding tubes inserted in patients with advanced dementia?",
+    "o": [
+      "Nursing homes",
+      "Outpatient clinics",
+      "Inpatient hospices",
+      "Acute care hospitals"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Most feeding tubes in patients with advanced dementia are inserted during an acute hospitalization.**\n\n**A. Nursing homes.** Many of these patients live in nursing homes, but most of the tubes are inserted during an acute hospitalization.\n**B. Outpatient clinics.** An elective outpatient insertion is not the usual route, because most tubes are inserted during an acute hospitalization.\n**C. Inpatient hospices.** Hospice is considered in end-stage dementia because families are more satisfied with care, not as a place for inserting tubes.\n**D. Acute care hospitals.** Tubes are inserted there even though they do not increase survival or prevent aspiration pneumonia in advanced dementia.\n\nTrap: Nursing homes seem likely because weight loss and dysphagia are followed there, but most tubes are inserted during an acute hospitalization.\n\nReference · Hazzard 8e, Ch. 67, p. 1048.",
+    "ref": "Hazzard 8e, Ch. 67, p. 1048",
+    "images": [],
+    "topic": 28,
+    "law": false,
+    "chapter": "67",
+    "chapterTitle": "Palliative Care and Special Management Issues",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 67, p. 1048",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Nursing homes.** Many of these patients live in nursing homes, but most of the tubes are inserted during an acute hospitalization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Outpatient clinics.** An elective outpatient insertion is not the usual route, because most tubes are inserted during an acute hospitalization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Inpatient hospices.** Hospice is considered in end-stage dementia because families are more satisfied with care, not as a place for inserting tubes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute care hospitals.** Tubes are inserted there even though they do not increase survival or prevent aspiration pneumonia in advanced dementia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Most feeding tubes in patients with advanced dementia are inserted during an acute hospitalization.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nursing homes seem likely because weight loss and dysphagia are followed there, but most tubes are inserted during an acute hospitalization.\n\nReference · Hazzard 8e, Ch. 67, p. 1048."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-a773ba0df554f946eb021e78",
+    "sourceIndex": 45567,
+    "kind": "practice",
+    "q": "Which statement about the microscopic structure of the aging thyroid gland is correct?",
+    "o": [
+      "Fibrosis is more frequent in younger people than in older people.",
+      "Colloid is less plentiful in younger people than in older people.",
+      "Follicles are larger in younger people than in older people.",
+      "Lymphocyte infiltration is more frequent in younger people than in older people."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**With age, the thyroid gland shows more lymphocyte infiltration and fibrosis, whereas colloid and follicle size are diminished.**\n\n**A. Fibrosis is more frequent in younger people than in older people.** The comparison is reversed: fibrosis becomes more frequent with age, whereas follicle size falls.\n**B. Colloid is less plentiful in younger people than in older people.** The comparison is reversed: colloid is diminished with age, because the gland of an older person holds less of it.\n**C. Follicles are larger in younger people than in older people.** Follicle size is diminished in older people, so the larger follicles belong to the younger gland.\n**D. Lymphocyte infiltration is more frequent in younger people than in older people.** The comparison is reversed: lymphocytes enter the gland more frequently with age, whereas colloid is lost.\n\nTrap: Lymphocyte infiltration suggests an active disease of younger people, but it becomes more frequent with age.\n\nReference · Hazzard 8e, Ch. 98, p. 1554.",
+    "ref": "Hazzard 8e, Ch. 98, p. 1554",
+    "images": [],
+    "topic": 23,
+    "law": false,
+    "chapter": "98",
+    "chapterTitle": "Thyroid Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 98, p. 1554",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fibrosis is more frequent in younger people than in older people.** The comparison is reversed: fibrosis becomes more frequent with age, whereas follicle size falls."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Colloid is less plentiful in younger people than in older people.** The comparison is reversed: colloid is diminished with age, because the gland of an older person holds less of it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Follicles are larger in younger people than in older people.** Follicle size is diminished in older people, so the larger follicles belong to the younger gland."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lymphocyte infiltration is more frequent in younger people than in older people.** The comparison is reversed: lymphocytes enter the gland more frequently with age, whereas colloid is lost."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With age, the thyroid gland shows more lymphocyte infiltration and fibrosis, whereas colloid and follicle size are diminished.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lymphocyte infiltration suggests an active disease of younger people, but it becomes more frequent with age.\n\nReference · Hazzard 8e, Ch. 98, p. 1554."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-cef7310880d2c382a26a2751",
+    "sourceIndex": 45568,
+    "kind": "practice",
+    "q": "מה נכון לגבי החתימה וההפקדה של הנחיות מקדימות לצורך מינוי אפוטרופוס לפי חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962?",
+    "o": [
+      "הן נחתמות בפני שופט ומופקדות אצל האפוטרופוס הכללי.",
+      "הן נחתמות בפני עורך דין ומופקדות בבית המשפט לענייני משפחה.",
+      "הן נחתמות בפני שופט ומופקדות בבית המשפט לענייני משפחה.",
+      "הן נחתמות בפני עורך דין ומופקדות אצל האפוטרופוס הכללי."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**הנחיות מקדימות לצורך מינוי אפוטרופוס נערכות בכתב ונחתמות בפני עורך דין. הן נכנסות לתוקף רק לאחר שהופקדו אצל האפוטרופוס הכללי.**\n\n**א. הן נחתמות בפני שופט ומופקדות אצל האפוטרופוס הכללי.** מקום ההפקדה נכון, אך החתימה נעשית בפני עורך דין ולא בפני שופט.\n**ב. הן נחתמות בפני עורך דין ומופקדות בבית המשפט לענייני משפחה.** החתימה בפני עורך דין נכונה, אך ההפקדה נעשית אצל האפוטרופוס הכללי ולא בבית המשפט.\n**ג. הן נחתמות בפני שופט ומופקדות בבית המשפט לענייני משפחה.** שני החלקים שגויים: עורך הדין הוא שבפניו חותמים, וההפקדה נעשית אצל האפוטרופוס הכללי ולא בבית המשפט.\n**ד. הן נחתמות בפני עורך דין ומופקדות אצל האפוטרופוס הכללי.** עורך הדין שבפניו נחתמו ההנחיות רשאי גם להפקיד אותן, והן אינן תקפות לפני ההפקדה.\n\nמלכודת: הפקדה בבית המשפט לענייני משפחה נראית מתבקשת כי הוא ממנה אפוטרופוס, אך ההנחיות מופקדות אצל האפוטרופוס הכללי.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיף 35א(ב)–(ג), עמ׳ 48.",
+    "ref": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיף 35א(ב)–(ג), עמ׳ 48",
+    "images": [],
+    "topic": 29,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק הכשרות המשפטית והאפוטרופסות",
+      "locator": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיף 35א(ב)–(ג), עמ׳ 48",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הן נחתמות בפני שופט ומופקדות אצל האפוטרופוס הכללי.** מקום ההפקדה נכון, אך החתימה נעשית בפני עורך דין ולא בפני שופט."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הן נחתמות בפני עורך דין ומופקדות בבית המשפט לענייני משפחה.** החתימה בפני עורך דין נכונה, אך ההפקדה נעשית אצל האפוטרופוס הכללי ולא בבית המשפט."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הן נחתמות בפני שופט ומופקדות בבית המשפט לענייני משפחה.** שני החלקים שגויים: עורך הדין הוא שבפניו חותמים, וההפקדה נעשית אצל האפוטרופוס הכללי ולא בבית המשפט."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". הן נחתמות בפני עורך דין ומופקדות אצל האפוטרופוס הכללי.** עורך הדין שבפניו נחתמו ההנחיות רשאי גם להפקיד אותן, והן אינן תקפות לפני ההפקדה."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**הנחיות מקדימות לצורך מינוי אפוטרופוס נערכות בכתב ונחתמות בפני עורך דין. הן נכנסות לתוקף רק לאחר שהופקדו אצל האפוטרופוס הכללי.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הפקדה בבית המשפט לענייני משפחה נראית מתבקשת כי הוא ממנה אפוטרופוס, אך ההנחיות מופקדות אצל האפוטרופוס הכללי.\n\nאסמכתא · חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיף 35א(ב)–(ג), עמ׳ 48."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-a0193bee104b8f3fb3244670",
+    "sourceIndex": 45569,
+    "kind": "practice",
+    "q": "מה נכון לגבי מי שפונה לחדר מיון לפי חוק זכויות החולה, התשנ\"ו-1996?",
+    "o": [
+      "הוא זכאי לבדיקה של רופא, והעברתו למוסד אחר היא באחריות רופא חדר המיון.",
+      "הוא זכאי לבדיקה של רופא, והעברתו למוסד אחר היא באחריות קופת החולים.",
+      "הוא זכאי לבדיקה של רופא מומחה, והעברתו למוסד אחר היא באחריות רופא חדר המיון.",
+      "הוא זכאי לבדיקה של רופא מומחה, והעברתו למוסד אחר היא באחריות קופת החולים."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מי שפונה לחדר מיון זכאי לבדיקה רפואית בידי רופא. אם הטיפול הדחוף אינו אפשרי במקום, רופא חדר המיון מפנה אותו למוסד מתאים ומבטיח כמיטב יכולתו את העברתו.**\n\n**א. הוא זכאי לבדיקה של רופא, והעברתו למוסד אחר היא באחריות רופא חדר המיון.** הבדיקה קובעת אם נדרש טיפול שאינו סובל דיחוי, ולכן הרופא הבודק הוא גם מי שמפנה למוסד מתאים.\n**ב. הוא זכאי לבדיקה של רופא, והעברתו למוסד אחר היא באחריות קופת החולים.** הזכות לבדיקה נכונה, אך את ההפניה ואת ההעברה מבטיח רופא חדר המיון ולא הקופה.\n**ג. הוא זכאי לבדיקה של רופא מומחה, והעברתו למוסד אחר היא באחריות רופא חדר המיון.** האחריות להעברה נכונה, אך הזכות היא לבדיקה בידי רופא ואין דרישה לתואר מומחה.\n**ד. הוא זכאי לבדיקה של רופא מומחה, והעברתו למוסד אחר היא באחריות קופת החולים.** שני החלקים שגויים: די בבדיקה של רופא, וההעברה אינה מוטלת על הקופה אלא על רופא חדר המיון.\n\nמלכודת: באחריות קופת החולים נשמע סביר משום שהקופה מממנת את הטיפול, אך החוק אינו מטיל עליה את ההפניה.\n\nאסמכתא · חוק זכויות החולה, התשנ\"ו-1996, סעיף 12(א)–(ב), עמ׳ 7.",
+    "ref": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 12(א)–(ב), עמ׳ 7",
+    "images": [],
+    "topic": 29,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוק זכויות החולה",
+      "locator": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 12(א)–(ב), עמ׳ 7",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הוא זכאי לבדיקה של רופא, והעברתו למוסד אחר היא באחריות רופא חדר המיון.** הבדיקה קובעת אם נדרש טיפול שאינו סובל דיחוי, ולכן הרופא הבודק הוא גם מי שמפנה למוסד מתאים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הוא זכאי לבדיקה של רופא, והעברתו למוסד אחר היא באחריות קופת החולים.** הזכות לבדיקה נכונה, אך את ההפניה ואת ההעברה מבטיח רופא חדר המיון ולא הקופה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הוא זכאי לבדיקה של רופא מומחה, והעברתו למוסד אחר היא באחריות רופא חדר המיון.** האחריות להעברה נכונה, אך הזכות היא לבדיקה בידי רופא ואין דרישה לתואר מומחה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". הוא זכאי לבדיקה של רופא מומחה, והעברתו למוסד אחר היא באחריות קופת החולים.** שני החלקים שגויים: די בבדיקה של רופא, וההעברה אינה מוטלת על הקופה אלא על רופא חדר המיון."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**מי שפונה לחדר מיון זכאי לבדיקה רפואית בידי רופא. אם הטיפול הדחוף אינו אפשרי במקום, רופא חדר המיון מפנה אותו למוסד מתאים ומבטיח כמיטב יכולתו את העברתו.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: באחריות קופת החולים נשמע סביר משום שהקופה מממנת את הטיפול, אך החוק אינו מטיל עליה את ההפניה.\n\nאסמכתא · חוק זכויות החולה, התשנ\"ו-1996, סעיף 12(א)–(ב), עמ׳ 7."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-ce25b0324e227e9a968c0bc4",
+    "sourceIndex": 45570,
+    "kind": "practice",
+    "q": "Which inflammatory cause of fever of unknown origin is essentially absent in older adults?",
+    "o": [
+      "Polymyalgia rheumatica",
+      "Systemic lupus erythematosus",
+      "Temporal arteritis",
+      "Polyarteritis nodosa"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Systemic lupus erythematosus is the most common autoimmune cause of fever of unknown origin in young adults, but it is essentially absent in older adults.**\n\n**A. Polymyalgia rheumatica.** Together with temporal arteritis it explains about 19% of cases in older patients, the largest inflammatory group.\n**B. Systemic lupus erythematosus.** Lupus leads the autoimmune causes in young adults, whereas in older adults giant cell arteritis and polyarteritis nodosa take its place.\n**C. Temporal arteritis.** This arteritis replaces lupus in older adults and, with polymyalgia rheumatica, explains about 19% of cases.\n**D. Polyarteritis nodosa.** It is less frequent than temporal arteritis but still explains about 6% of cases in older patients.\n\nTrap: Polyarteritis nodosa seems too rare to matter, but it explains about 6% of cases in older patients.\n\nReference · Hazzard 8e, Ch. 104, p. 1675.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1675",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "104",
+    "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 104, p. 1675",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Polymyalgia rheumatica.** Together with temporal arteritis it explains about 19% of cases in older patients, the largest inflammatory group."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Systemic lupus erythematosus.** Lupus leads the autoimmune causes in young adults, whereas in older adults giant cell arteritis and polyarteritis nodosa take its place."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Temporal arteritis.** This arteritis replaces lupus in older adults and, with polymyalgia rheumatica, explains about 19% of cases."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Polyarteritis nodosa.** It is less frequent than temporal arteritis but still explains about 6% of cases in older patients."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Systemic lupus erythematosus is the most common autoimmune cause of fever of unknown origin in young adults, but it is essentially absent in older adults.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Polyarteritis nodosa seems too rare to matter, but it explains about 6% of cases in older patients.\n\nReference · Hazzard 8e, Ch. 104, p. 1675."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-0eab495affdb128b986a7fc2",
+    "sourceIndex": 45571,
+    "kind": "practice",
+    "q": "For what purpose were the McGeer criteria for urinary infection in long-term care developed?",
+    "o": [
+      "Surveillance of infections",
+      "Starting of empiric antibiotics",
+      "Active monitoring of vague symptoms",
+      "Collection of urine specimens"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The McGeer criteria were developed for infection surveillance in long-term care facilities, whereas the Loeb criteria guide the start of empiric antibiotics.**\n\n**A. Surveillance of infections.** These criteria serve to count infections in nursing homes, so they are not recommended for clinical decisions about a resident.\n**B. Starting of empiric antibiotics.** This is the purpose of the Loeb minimum criteria, which were made for clinical decisions and require localizing signs and symptoms.\n**C. Active monitoring of vague symptoms.** Active monitoring is a separate protocol of orders for vital signs, hydration and symptoms, not a set of criteria for infection.\n**D. Collection of urine specimens.** Both sets of criteria concern the definition of an infection, whereas a midstream sample is a matter of collection technique.\n\nTrap: Starting of empiric antibiotics is the purpose of the Loeb criteria, which are easily confused with the McGeer criteria.\n\nReference · Hazzard 8e, Ch. 106, p. 1705.",
+    "ref": "Hazzard 8e, Ch. 106, p. 1705",
+    "images": [],
+    "topic": 27,
+    "law": false,
+    "chapter": "106",
+    "chapterTitle": "Urinary Tract Infections",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 106, p. 1705",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Surveillance of infections.** These criteria serve to count infections in nursing homes, so they are not recommended for clinical decisions about a resident."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Starting of empiric antibiotics.** This is the purpose of the Loeb minimum criteria, which were made for clinical decisions and require localizing signs and symptoms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Active monitoring of vague symptoms.** Active monitoring is a separate protocol of orders for vital signs, hydration and symptoms, not a set of criteria for infection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Collection of urine specimens.** Both sets of criteria concern the definition of an infection, whereas a midstream sample is a matter of collection technique."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The McGeer criteria were developed for infection surveillance in long-term care facilities, whereas the Loeb criteria guide the start of empiric antibiotics.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting of empiric antibiotics is the purpose of the Loeb criteria, which are easily confused with the McGeer criteria.\n\nReference · Hazzard 8e, Ch. 106, p. 1705."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-69d973bda6a758e118746761",
+    "sourceIndex": 45572,
+    "kind": "practice",
+    "q": "At what side-lying angle should a bedbound patient be positioned to protect the sacrum?",
+    "o": [
+      "30 degrees",
+      "50 degrees",
+      "70 degrees",
+      "90 degrees"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**A 30-degree side-lying position, with the upper leg forward of the lower leg, keeps the patient from falling back onto the sacrum.**\n\n**A. 30 degrees.** This angle to the support surface avoids direct pressure on the sacrum, and a pillow between the legs reduces pressure there.\n**B. 50 degrees.** This turn is larger than needed, because an angle of 30 degrees to the support surface already keeps the patient off the sacrum.\n**C. 70 degrees.** So steep a turn goes well past the recommended 30 degrees to the support surface.\n**D. 90 degrees.** Ninety degrees is the hip flexion wanted when the patient sits in a chair, not the side-lying angle in bed.\n\nTrap: 90 degrees looks like the most complete turn off the sacrum, but the recommended side-lying angle is 30 degrees.\n\nReference · Hazzard 8e, Ch. 46, p. 684.",
+    "ref": "Hazzard 8e, Ch. 46, p. 684",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 684",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 30 degrees.** This angle to the support surface avoids direct pressure on the sacrum, and a pillow between the legs reduces pressure there."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 50 degrees.** This turn is larger than needed, because an angle of 30 degrees to the support surface already keeps the patient off the sacrum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 70 degrees.** So steep a turn goes well past the recommended 30 degrees to the support surface."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 90 degrees.** Ninety degrees is the hip flexion wanted when the patient sits in a chair, not the side-lying angle in bed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A 30-degree side-lying position, with the upper leg forward of the lower leg, keeps the patient from falling back onto the sacrum.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: 90 degrees looks like the most complete turn off the sacrum, but the recommended side-lying angle is 30 degrees.\n\nReference · Hazzard 8e, Ch. 46, p. 684."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-0562ae67ba6ba1de143d8959",
+    "sourceIndex": 45573,
+    "kind": "practice",
+    "q": "Which risk factor is a necessary condition for a pressure injury to develop?",
+    "o": [
+      "Loss of protective sensation",
+      "Long-standing malnutrition",
+      "Severely restricted mobility",
+      "Persistent skin moisture"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Severely restricted mobility is the most important risk factor for pressure injury in all populations and a necessary condition for its development.**\n\n**A. Loss of protective sensation.** Lack of sensation raises the risk because the patient does not feel the need to move, but it is not a necessary condition.\n**B. Long-standing malnutrition.** Malnutrition lowers the tolerance of tissue for pressure, so it adds to the risk without being necessary for the injury.\n**C. Severely restricted mobility.** Among patients with more than 50 movements a night none developed an injury, against 90% of those with 20 or fewer.\n**D. Persistent skin moisture.** Moisture weakens the epidermis and lowers its tolerance for pressure and shear, but it adds to the risk and is not a necessary condition.\n\nTrap: Loss of protective sensation often leads to an injury because the patient does not move, but the restricted movement itself is the necessary condition.\n\nReference · Hazzard 8e, Ch. 46, p. 682.",
+    "ref": "Hazzard 8e, Ch. 46, p. 682",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 682",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Loss of protective sensation.** Lack of sensation raises the risk because the patient does not feel the need to move, but it is not a necessary condition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Long-standing malnutrition.** Malnutrition lowers the tolerance of tissue for pressure, so it adds to the risk without being necessary for the injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Severely restricted mobility.** Among patients with more than 50 movements a night none developed an injury, against 90% of those with 20 or fewer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Persistent skin moisture.** Moisture weakens the epidermis and lowers its tolerance for pressure and shear, but it adds to the risk and is not a necessary condition."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Severely restricted mobility is the most important risk factor for pressure injury in all populations and a necessary condition for its development.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Loss of protective sensation often leads to an injury because the patient does not move, but the restricted movement itself is the necessary condition.\n\nReference · Hazzard 8e, Ch. 46, p. 682."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-685100e7ab69296a4812ba42",
+    "sourceIndex": 45574,
+    "kind": "practice",
+    "q": "What is the goal of prompted voiding and other caregiver-dependent toileting programs?",
+    "o": [
+      "Restoring a normal voiding pattern",
+      "Preventing incontinence episodes",
+      "Relaxing the bladder muscle",
+      "Lowering the residual volume"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Prompted voiding, habit training and scheduled toileting aim to prevent incontinence episodes, not to restore normal voiding or complete continence.**\n\n**A. Restoring a normal voiding pattern.** This is the objective of bladder retraining after an indwelling catheter is removed, not of caregiver-dependent programs.\n**B. Preventing incontinence episodes.** Success depends on motivated caregivers and cooperative patients, because regular help keeps the patient dry without curing the bladder problem.\n**C. Relaxing the bladder muscle.** This is how drugs for urgency incontinence act, whereas toileting programs work through regular help from a caregiver.\n**D. Lowering the residual volume.** Residual volumes are followed in bladder retraining after catheter removal, until they are at or below 200 mL, not in prompted voiding.\n\nTrap: Restoring a normal voiding pattern sounds like the natural aim, but these programs are meant to prevent episodes of incontinence.\n\nReference · Hazzard 8e, Ch. 47, p. 711.",
+    "ref": "Hazzard 8e, Ch. 47, p. 711",
+    "images": [],
+    "topic": 11,
+    "law": false,
+    "chapter": "47",
+    "chapterTitle": "Incontinence",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 47, p. 711",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Restoring a normal voiding pattern.** This is the objective of bladder retraining after an indwelling catheter is removed, not of caregiver-dependent programs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Preventing incontinence episodes.** Success depends on motivated caregivers and cooperative patients, because regular help keeps the patient dry without curing the bladder problem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Relaxing the bladder muscle.** This is how drugs for urgency incontinence act, whereas toileting programs work through regular help from a caregiver."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Lowering the residual volume.** Residual volumes are followed in bladder retraining after catheter removal, until they are at or below 200 mL, not in prompted voiding."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prompted voiding, habit training and scheduled toileting aim to prevent incontinence episodes, not to restore normal voiding or complete continence.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Restoring a normal voiding pattern sounds like the natural aim, but these programs are meant to prevent episodes of incontinence.\n\nReference · Hazzard 8e, Ch. 47, p. 711."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-da2f1797380c0721dd9c5164",
+    "sourceIndex": 45575,
+    "kind": "practice",
+    "q": "Which step is unnecessary in bladder retraining after an indwelling catheter?",
+    "o": [
+      "Treating a urinary infection if present",
+      "Toileting every 4 hours at night",
+      "Clamping the catheter before removal",
+      "Recording the volume of each void"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In bladder retraining the indwelling catheter is simply removed, because clamping it first is not necessary.**\n\n**A. Treating a urinary infection if present.** Treating an infection belongs to the protocol, because it comes directly after the catheter is removed.\n**B. Toileting every 4 hours at night.** The toileting schedule continues through the night at intervals of 4 hours, so this step is required.\n**C. Clamping the catheter before removal.** Clamping adds nothing, because the training of the bladder starts with scheduled toileting once the catheter is out.\n**D. Recording the volume of each void.** The record covers the frequency, timing and amount of continent voids, so the volume is part of monitoring.\n\nTrap: Toileting every 4 hours at night seems dispensable because it disturbs sleep, but it is a listed step of the protocol.\n\nReference · Hazzard 8e, Ch. 47, p. 711.",
+    "ref": "Hazzard 8e, Ch. 47, p. 711",
+    "images": [],
+    "topic": 11,
+    "law": false,
+    "chapter": "47",
+    "chapterTitle": "Incontinence",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 47, p. 711",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Treating a urinary infection if present.** Treating an infection belongs to the protocol, because it comes directly after the catheter is removed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Toileting every 4 hours at night.** The toileting schedule continues through the night at intervals of 4 hours, so this step is required."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Clamping the catheter before removal.** Clamping adds nothing, because the training of the bladder starts with scheduled toileting once the catheter is out."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Recording the volume of each void.** The record covers the frequency, timing and amount of continent voids, so the volume is part of monitoring."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In bladder retraining the indwelling catheter is simply removed, because clamping it first is not necessary.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Toileting every 4 hours at night seems dispensable because it disturbs sleep, but it is a listed step of the protocol.\n\nReference · Hazzard 8e, Ch. 47, p. 711."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-9570e0fc78c6ddd6d685d270",
+    "sourceIndex": 45576,
+    "kind": "practice",
+    "q": "Which statement about procedures for refractory urgency incontinence is correct?",
+    "o": [
+      "Sacral neuromodulation is performed in two stages and implants a generator near the hip.",
+      "Percutaneous tibial nerve stimulation is given in daily sessions for up to 12 weeks.",
+      "Sacral neuromodulation achieves equal cure rates in older and younger adults.",
+      "Botulinum toxin A is injected at cystoscopy into a single site in the bladder."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sacral neuromodulation is a two-stage operation under general anesthesia that implants a generator near the hip and leads at the sacral nerves.**\n\n**A. Sacral neuromodulation is performed in two stages and implants a generator near the hip.** The implanted generator works like a pacemaker, because its sacral leads stimulate the pudendal and sacral nerves.\n**B. Percutaneous tibial nerve stimulation is given in daily sessions for up to 12 weeks.** The course does last up to 12 weeks, but the 30-minute sessions are weekly.\n**C. Sacral neuromodulation achieves equal cure rates in older and younger adults.** Cure rates have been lower in older adults and in people with several medical conditions than in younger, healthier people.\n**D. Botulinum toxin A is injected at cystoscopy into a single site in the bladder.** The injection is given under direct vision at cystoscopy, but it goes into multiple sites in the bladder.\n\nTrap: Percutaneous tibial nerve stimulation is indeed given for up to 12 weeks, but the sessions are weekly and not daily.\n\nReference · Hazzard 8e, Ch. 47, pp. 714–715.",
+    "ref": "Hazzard 8e, Ch. 47, pp. 714–715",
+    "images": [],
+    "topic": 11,
+    "law": false,
+    "chapter": "47",
+    "chapterTitle": "Incontinence",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 47, pp. 714–715",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sacral neuromodulation is performed in two stages and implants a generator near the hip.** The implanted generator works like a pacemaker, because its sacral leads stimulate the pudendal and sacral nerves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Percutaneous tibial nerve stimulation is given in daily sessions for up to 12 weeks.** The course does last up to 12 weeks, but the 30-minute sessions are weekly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sacral neuromodulation achieves equal cure rates in older and younger adults.** Cure rates have been lower in older adults and in people with several medical conditions than in younger, healthier people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Botulinum toxin A is injected at cystoscopy into a single site in the bladder.** The injection is given under direct vision at cystoscopy, but it goes into multiple sites in the bladder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sacral neuromodulation is a two-stage operation under general anesthesia that implants a generator near the hip and leads at the sacral nerves.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Percutaneous tibial nerve stimulation is indeed given for up to 12 weeks, but the sessions are weekly and not daily.\n\nReference · Hazzard 8e, Ch. 47, pp. 714–715."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-f73b990963abfb0658d4810b",
+    "sourceIndex": 45577,
+    "kind": "practice",
+    "q": "When does aged muscle take up protein most avidly?",
+    "o": [
+      "Shortly before exercise",
+      "Immediately after exercise",
+      "During overnight sleep",
+      "At rest between meals"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Aged muscle takes up protein most avidly immediately after exercise. A timed boost of protein therefore seems better than more protein spread over the day.**\n\n**A. Shortly before exercise.** Protein taken before the session misses the best moment, because uptake is most avid immediately after exercise.\n**B. Immediately after exercise.** Muscle in older people incorporates protein for a limited time and at a higher threshold than in younger adults, which favors a boost at this moment.\n**C. During overnight sleep.** Uptake peaks immediately after exercise, not during a long period of inactivity.\n**D. At rest between meals.** More protein spread over the day seems less effective than a timed boost, because incorporation into muscle is limited in time.\n\nTrap: Shortly before exercise seems logical, as fuel for the session, but aged muscle takes up protein most avidly once the exercise is done.\n\nReference · Hazzard 8e, Ch. 49, p. 737.",
+    "ref": "Hazzard 8e, Ch. 49, p. 737",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, p. 737",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Shortly before exercise.** Protein taken before the session misses the best moment, because uptake is most avid immediately after exercise."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Immediately after exercise.** Muscle in older people incorporates protein for a limited time and at a higher threshold than in younger adults, which favors a boost at this moment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". During overnight sleep.** Uptake peaks immediately after exercise, not during a long period of inactivity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". At rest between meals.** More protein spread over the day seems less effective than a timed boost, because incorporation into muscle is limited in time."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Aged muscle takes up protein most avidly immediately after exercise. A timed boost of protein therefore seems better than more protein spread over the day.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Shortly before exercise seems logical, as fuel for the session, but aged muscle takes up protein most avidly once the exercise is done.\n\nReference · Hazzard 8e, Ch. 49, p. 737."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-a78224bffa943e040d6432c0",
+    "sourceIndex": 45578,
+    "kind": "practice",
+    "q": "Which statement about drugs studied for muscle loss in older people is correct?",
+    "o": [
+      "Testosterone improves physical function more than muscle mass in men with low levels.",
+      "Pioglitazone increases muscle mass and improves gait speed in older people.",
+      "Bimagrumab increases muscle mass and reduces adiposity in patients with diabetes.",
+      "Myostatin stimulates muscle growth and increases protein synthesis in aged muscle."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Bimagrumab increases muscle mass and reduces adiposity in patients with diabetes, but its effect on physical performance seems limited.**\n\n**A. Testosterone improves physical function more than muscle mass in men with low levels.** The order is reversed: muscle mass may increase in men with low levels, but physical function does not seem to improve.\n**B. Pioglitazone increases muscle mass and improves gait speed in older people.** This drug has been explored for muscle loss, but the results were negative, as they were for angiotensin-converting enzyme inhibitors.\n**C. Bimagrumab increases muscle mass and reduces adiposity in patients with diabetes.** Both changes in body composition were shown in diabetic patients, although gains in muscle function seem limited.\n**D. Myostatin stimulates muscle growth and increases protein synthesis in aged muscle.** The effect is reversed: myostatin inhibits the growth of muscle cells, which is why antibodies against it are being tested.\n\nTrap: Testosterone improves physical function is the hope behind its use, but the gain in men with low levels is in muscle mass.\n\nReference · Hazzard 8e, Ch. 49, p. 738.",
+    "ref": "Hazzard 8e, Ch. 49, p. 738",
+    "images": [],
+    "topic": 47,
+    "law": false,
+    "chapter": "49",
+    "chapterTitle": "MUSCLE AGING AND SARCOPENIA",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 49, p. 738",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Testosterone improves physical function more than muscle mass in men with low levels.** The order is reversed: muscle mass may increase in men with low levels, but physical function does not seem to improve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pioglitazone increases muscle mass and improves gait speed in older people.** This drug has been explored for muscle loss, but the results were negative, as they were for angiotensin-converting enzyme inhibitors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bimagrumab increases muscle mass and reduces adiposity in patients with diabetes.** Both changes in body composition were shown in diabetic patients, although gains in muscle function seem limited."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Myostatin stimulates muscle growth and increases protein synthesis in aged muscle.** The effect is reversed: myostatin inhibits the growth of muscle cells, which is why antibodies against it are being tested."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bimagrumab increases muscle mass and reduces adiposity in patients with diabetes, but its effect on physical performance seems limited.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Testosterone improves physical function is the hope behind its use, but the gain in men with low levels is in muscle mass.\n\nReference · Hazzard 8e, Ch. 49, p. 738."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-4c08f69c642e1120eaa67add",
+    "sourceIndex": 45579,
+    "kind": "practice",
+    "q": "What do American College of Rheumatology guidelines recommend about glucosamine and chondroitin in knee osteoarthritis?",
+    "o": [
+      "Against both",
+      "For both",
+      "Against glucosamine, for chondroitin",
+      "For glucosamine, against chondroitin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The American College of Rheumatology recommends against both glucosamine and chondroitin sulfate for osteoarthritis of the knee or hip.**\n\n**A. Against both.** The trials that showed benefit were mostly sponsored by industry, whereas the best data show no advantage over placebo.\n**B. For both.** Many patients use these supplements, but they were no more effective than placebo in the best available data.\n**C. Against glucosamine, for chondroitin.** The advice on glucosamine is right, but chondroitin sulfate is recommended against as well.\n**D. For glucosamine, against chondroitin.** The advice on chondroitin is right, but glucosamine is recommended against as well.\n\nTrap: Against glucosamine, for chondroitin seems a fair compromise because the substances differ, but chondroitin sulfate is recommended against as well.\n\nReference · Hazzard 8e, Ch. 52, p. 788.",
+    "ref": "Hazzard 8e, Ch. 52, p. 788",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, p. 788",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Against both.** The trials that showed benefit were mostly sponsored by industry, whereas the best data show no advantage over placebo."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". For both.** Many patients use these supplements, but they were no more effective than placebo in the best available data."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Against glucosamine, for chondroitin.** The advice on glucosamine is right, but chondroitin sulfate is recommended against as well."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". For glucosamine, against chondroitin.** The advice on chondroitin is right, but glucosamine is recommended against as well."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The American College of Rheumatology recommends against both glucosamine and chondroitin sulfate for osteoarthritis of the knee or hip.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Against glucosamine, for chondroitin seems a fair compromise because the substances differ, but chondroitin sulfate is recommended against as well.\n\nReference · Hazzard 8e, Ch. 52, p. 788."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-626cf8312e8c517519182e48",
+    "sourceIndex": 45580,
+    "kind": "practice",
+    "q": "Where does cartilage fibrillation begin in the earliest stage of osteoarthritis?",
+    "o": [
+      "In its calcified layer",
+      "In its superficial layer",
+      "In its middle layer",
+      "In its deepest layer"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In the earliest stage of osteoarthritis, fibrillation appears in the superficial layer of the articular cartilage, with loss of glycosaminoglycan there.**\n\n**A. In its calcified layer.** The calcified zone lies next to the bone, whereas fibrillation starts at the joint surface and reaches the subchondral bone only eventually.\n**B. In its superficial layer.** The surface loses glycosaminoglycan and frays first, before the cartilage fragments and the matrix degrades.\n**C. In its middle layer.** This layer is involved later, because the fibrillation extends from the surface toward the bone.\n**D. In its deepest layer.** The deepest cartilage is reached last, because the process extends from the surface down to the subchondral bone.\n\nTrap: In its deepest layer seems right because the bone below also changes, but fibrillation starts at the surface and only eventually extends to the bone.\n\nReference · Hazzard 8e, Ch. 52, p. 781.",
+    "ref": "Hazzard 8e, Ch. 52, p. 781",
+    "images": [],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 52, p. 781",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". In its calcified layer.** The calcified zone lies next to the bone, whereas fibrillation starts at the joint surface and reaches the subchondral bone only eventually."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". In its superficial layer.** The surface loses glycosaminoglycan and frays first, before the cartilage fragments and the matrix degrades."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". In its middle layer.** This layer is involved later, because the fibrillation extends from the surface toward the bone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". In its deepest layer.** The deepest cartilage is reached last, because the process extends from the surface down to the subchondral bone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In the earliest stage of osteoarthritis, fibrillation appears in the superficial layer of the articular cartilage, with loss of glycosaminoglycan there.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: In its deepest layer seems right because the bone below also changes, but fibrillation starts at the surface and only eventually extends to the bone.\n\nReference · Hazzard 8e, Ch. 52, p. 781."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-d2d9f54c1cce9c019ad61b9d",
+    "sourceIndex": 45581,
+    "kind": "practice",
+    "q": "What surrounds the dense amyloid core of some plaques in Alzheimer disease but not diffuse plaques?",
+    "o": [
+      "Neurofibrillary tangles",
+      "Dystrophic neurites",
+      "Prefibrillary amyloid β",
+      "Amyloid-laden vessels"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Dense-core plaques in Alzheimer disease are surrounded by dystrophic neurites and activated glia, which diffuse plaques lack.**\n\n**A. Neurofibrillary tangles.** Tangles are a separate hallmark of the disease, found exclusively in the cytoplasm of neurons and not around plaques.\n**B. Dystrophic neurites.** These damaged processes mark the plaques that are closely associated with neuronal injury.\n**C. Prefibrillary amyloid β.** This earlier form of the peptide makes up the diffuse plaque itself, whereas the dense core consists of aggregated fibrils.\n**D. Amyloid-laden vessels.** Amyloid in vessel walls is cerebral amyloid angiopathy, which often accompanies plaques but is a different lesion.\n\nTrap: Neurofibrillary tangles are the other hallmark of Alzheimer disease, but they lie inside neurons and not around plaques.\n\nReference · Hazzard 8e, Ch. 59, p. 898.",
+    "ref": "Hazzard 8e, Ch. 59, p. 898",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, p. 898",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Neurofibrillary tangles.** Tangles are a separate hallmark of the disease, found exclusively in the cytoplasm of neurons and not around plaques."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dystrophic neurites.** These damaged processes mark the plaques that are closely associated with neuronal injury."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prefibrillary amyloid β.** This earlier form of the peptide makes up the diffuse plaque itself, whereas the dense core consists of aggregated fibrils."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Amyloid-laden vessels.** Amyloid in vessel walls is cerebral amyloid angiopathy, which often accompanies plaques but is a different lesion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Dense-core plaques in Alzheimer disease are surrounded by dystrophic neurites and activated glia, which diffuse plaques lack.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Neurofibrillary tangles are the other hallmark of Alzheimer disease, but they lie inside neurons and not around plaques.\n\nReference · Hazzard 8e, Ch. 59, p. 898."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-ac8c193351ec45f538bc204c",
+    "sourceIndex": 45582,
+    "kind": "practice",
+    "q": "At which stage of Alzheimer disease do hallucinations tend to occur?",
+    "o": [
+      "Before any cognitive decline",
+      "Mild cognitive impairment",
+      "Moderate to severe dementia",
+      "Mild dementia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**In Alzheimer disease, hallucinations tend to occur in the moderate to severe stages and are more likely to be visual than auditory.**\n\n**A. Before any cognitive decline.** Hallucinations belong to the later stages, so their appearance before any cognitive decline does not fit this disease.\n**B. Mild cognitive impairment.** This stage comes before dementia, whereas hallucinations tend to occur once dementia is moderate to severe.\n**C. Moderate to severe dementia.** Psychotic symptoms affect 20% to 30% of patients with Alzheimer disease, and hallucinations appear mainly at this stage.\n**D. Mild dementia.** Depression is one of the most common psychiatric symptoms in early dementia, whereas hallucinations tend to come later.\n\nTrap: Mild dementia tempts because psychiatric symptoms such as depression are common early, but hallucinations tend to wait for the moderate to severe stages.\n\nReference · Hazzard 8e, Ch. 60, p. 923.",
+    "ref": "Hazzard 8e, Ch. 60, p. 923",
+    "images": [],
+    "topic": 49,
+    "law": false,
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 60, p. 923",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Before any cognitive decline.** Hallucinations belong to the later stages, so their appearance before any cognitive decline does not fit this disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mild cognitive impairment.** This stage comes before dementia, whereas hallucinations tend to occur once dementia is moderate to severe."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Moderate to severe dementia.** Psychotic symptoms affect 20% to 30% of patients with Alzheimer disease, and hallucinations appear mainly at this stage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mild dementia.** Depression is one of the most common psychiatric symptoms in early dementia, whereas hallucinations tend to come later."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In Alzheimer disease, hallucinations tend to occur in the moderate to severe stages and are more likely to be visual than auditory.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mild dementia tempts because psychiatric symptoms such as depression are common early, but hallucinations tend to wait for the moderate to severe stages.\n\nReference · Hazzard 8e, Ch. 60, p. 923."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-98894d16a6f826d9c9c7b08f",
+    "sourceIndex": 45583,
+    "kind": "practice",
+    "q": "Which of these is associated with a lower risk of Parkinson disease?",
+    "o": [
+      "Low caffeinated coffee consumption",
+      "Exposure to industrial solvents",
+      "Drinking water from rural wells",
+      "High plasma uric acid level"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**A high plasma uric acid level has a consistent inverse relationship with Parkinson disease risk, as do cigarette smoking and caffeinated coffee.**\n\n**A. Low caffeinated coffee consumption.** The direction is reversed: coffee has an inverse relationship with risk, so it is high consumption that goes with a lower risk.\n**B. Exposure to industrial solvents.** Industrial solvents have been linked to a higher risk of Parkinson disease, as have pesticides and manganese.\n**C. Drinking water from rural wells.** Drinking well water has been associated with the higher incidence of the disease in rural areas.\n**D. High plasma uric acid level.** Risk falls as plasma uric acid rises, although the biology behind this link is incompletely understood.\n\nTrap: Low caffeinated coffee consumption sounds healthy, but it is higher consumption that goes with a lower risk of the disease.\n\nReference · Hazzard 8e, Ch. 61, p. 937.",
+    "ref": "Hazzard 8e, Ch. 61, p. 937",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, p. 937",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Low caffeinated coffee consumption.** The direction is reversed: coffee has an inverse relationship with risk, so it is high consumption that goes with a lower risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Exposure to industrial solvents.** Industrial solvents have been linked to a higher risk of Parkinson disease, as have pesticides and manganese."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Drinking water from rural wells.** Drinking well water has been associated with the higher incidence of the disease in rural areas."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High plasma uric acid level.** Risk falls as plasma uric acid rises, although the biology behind this link is incompletely understood."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A high plasma uric acid level has a consistent inverse relationship with Parkinson disease risk, as do cigarette smoking and caffeinated coffee.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Low caffeinated coffee consumption sounds healthy, but it is higher consumption that goes with a lower risk of the disease.\n\nReference · Hazzard 8e, Ch. 61, p. 937."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-68dcda77a8c2d644c2ff9d0d",
+    "sourceIndex": 45584,
+    "kind": "practice",
+    "q": "What does item 9 of the nine-item Patient Health Questionnaire (PHQ-9) ask about?",
+    "o": [
+      "Thoughts of death or self-harm",
+      "Feelings of failure or guilt",
+      "Trouble with concentration",
+      "Loss of interest or pleasure in activities"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Item 9 of the nine-item Patient Health Questionnaire (PHQ-9) asks about thoughts of being better off dead or of hurting oneself.**\n\n**A. Thoughts of death or self-harm.** It is the last symptom item and screens for suicidal thoughts, unlike the items on mood, sleep or energy.\n**B. Feelings of failure or guilt.** Feeling bad about oneself, or a failure, has its own item, whereas the last symptom item concerns death.\n**C. Trouble with concentration.** Trouble concentrating, for example on reading or television, is a separate item, not the one on thoughts of death.\n**D. Loss of interest or pleasure in activities.** Little interest or pleasure opens the questionnaire, whereas the item on thoughts of death closes the list of symptoms.\n\nTrap: Loss of interest or pleasure in activities is a core symptom of depression, but it is the first item of the questionnaire.\n\nReference · Hazzard 8e, Ch. 65, p. 1010.",
+    "ref": "Hazzard 8e, Ch. 65, p. 1010",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "65",
+    "chapterTitle": "Major Depression",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 65, p. 1010",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Thoughts of death or self-harm.** It is the last symptom item and screens for suicidal thoughts, unlike the items on mood, sleep or energy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Feelings of failure or guilt.** Feeling bad about oneself, or a failure, has its own item, whereas the last symptom item concerns death."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Trouble with concentration.** Trouble concentrating, for example on reading or television, is a separate item, not the one on thoughts of death."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of interest or pleasure in activities.** Little interest or pleasure opens the questionnaire, whereas the item on thoughts of death closes the list of symptoms."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Item 9 of the nine-item Patient Health Questionnaire (PHQ-9) asks about thoughts of being better off dead or of hurting oneself.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Loss of interest or pleasure in activities is a core symptom of depression, but it is the first item of the questionnaire.\n\nReference · Hazzard 8e, Ch. 65, p. 1010."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-343ec151726f3da5b6945773",
+    "sourceIndex": 45585,
+    "kind": "practice",
+    "q": "Which test for renal artery stenosis is unaffected by medications and by kidney function?",
+    "o": [
+      "Magnetic resonance angiography",
+      "Computed tomographic angiography",
+      "Duplex ultrasound scanning",
+      "Radionuclide scan with an angiotensin-converting enzyme inhibitor"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Duplex ultrasound scans the renal arteries and measures kidney size, and neither medications nor the level of kidney function affects it.**\n\n**A. Magnetic resonance angiography.** Kidney function limits this test, because gadolinium has been followed by nephrogenic systemic fibrosis in chronic kidney disease.\n**B. Computed tomographic angiography.** Kidney function limits this test too, because its contrast carries a risk of nephropathy in chronic kidney disease.\n**C. Duplex ultrasound scanning.** Its drawback is different, because the scan is technically demanding and each center has a steep learning curve.\n**D. Radionuclide scan with an angiotensin-converting enzyme inhibitor.** This scan has not been evaluated in patients with azotemia, so reduced kidney function limits its use.\n\nTrap: Magnetic resonance angiography is less invasive than an arteriogram, but gadolinium restricts its use in chronic kidney disease.\n\nReference · Hazzard 8e, Ch. 83, p. 1288.",
+    "ref": "Hazzard 8e, Ch. 83, p. 1288",
+    "images": [],
+    "topic": 24,
+    "law": false,
+    "chapter": "83",
+    "chapterTitle": "Kidney Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 83, p. 1288",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Magnetic resonance angiography.** Kidney function limits this test, because gadolinium has been followed by nephrogenic systemic fibrosis in chronic kidney disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Computed tomographic angiography.** Kidney function limits this test too, because its contrast carries a risk of nephropathy in chronic kidney disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Duplex ultrasound scanning.** Its drawback is different, because the scan is technically demanding and each center has a steep learning curve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Radionuclide scan with an angiotensin-converting enzyme inhibitor.** This scan has not been evaluated in patients with azotemia, so reduced kidney function limits its use."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Duplex ultrasound scans the renal arteries and measures kidney size, and neither medications nor the level of kidney function affects it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Magnetic resonance angiography is less invasive than an arteriogram, but gadolinium restricts its use in chronic kidney disease.\n\nReference · Hazzard 8e, Ch. 83, p. 1288."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-eb48e1981927ffb64cc4e69f",
+    "sourceIndex": 45586,
+    "kind": "practice",
+    "q": "Which condition or treatment lowers the level of thyroid-binding globulin?",
+    "o": [
+      "Acute hepatitis",
+      "Nephrotic syndrome",
+      "Estrogen treatment",
+      "Celiac disease"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Nephrotic syndrome lowers thyroid-binding globulin, as do progressive liver failure, severe systemic illness and androgens, and this can change the levothyroxine dose needed.**\n\n**A. Acute hepatitis.** The direction is reversed: hepatitis raises the globulin, whereas progressive liver failure lowers it.\n**B. Nephrotic syndrome.** Nephrotic syndrome belongs to the conditions with a low globulin, whereas hepatitis and estrogens raise it.\n**C. Estrogen treatment.** The direction is reversed: estrogens raise the globulin, whereas androgens lower it.\n**D. Celiac disease.** This disease of the small intestine changes the dose in another way, because it reduces the absorption of levothyroxine.\n\nTrap: Acute hepatitis suggests a failing liver that makes less protein, but hepatitis raises this globulin.\n\nReference · Hazzard 8e, Ch. 98, p. 1553.",
+    "ref": "Hazzard 8e, Ch. 98, p. 1553",
+    "images": [],
+    "topic": 23,
+    "law": false,
+    "chapter": "98",
+    "chapterTitle": "Thyroid Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 98, p. 1553",
+      "outcome": "VERIFIED",
+      "release": "arguable1223"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute hepatitis.** The direction is reversed: hepatitis raises the globulin, whereas progressive liver failure lowers it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Nephrotic syndrome.** Nephrotic syndrome belongs to the conditions with a low globulin, whereas hepatitis and estrogens raise it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Estrogen treatment.** The direction is reversed: estrogens raise the globulin, whereas androgens lower it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Celiac disease.** This disease of the small intestine changes the dose in another way, because it reduces the absorption of levothyroxine."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Nephrotic syndrome lowers thyroid-binding globulin, as do progressive liver failure, severe systemic illness and androgens, and this can change the levothyroxine dose needed.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute hepatitis suggests a failing liver that makes less protein, but hepatitis raises this globulin.\n\nReference · Hazzard 8e, Ch. 98, p. 1553."
+      }
+    ],
+    "examForm": "fact"
   }
 ]
