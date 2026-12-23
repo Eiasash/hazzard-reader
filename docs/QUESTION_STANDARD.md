@@ -4,7 +4,9 @@ Use this standard for the bank, the build, push and review. **Check** identifies
 
 ## Scope and source order
 
-Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. Use batches small enough for an individual read, usually 40–45. Apply this standard to Harrison review practice questions, including the case, choices and explanation. Preserve the original format of other published reviews.
+Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. When deepening explanations, take calculation, scoring and multiple-answer questions first, then every thin one. Use batches small enough for an individual read, usually 40–45. Apply this standard to Harrison review practice questions, including the case, choices and explanation. Preserve the original format of other published reviews.
+
+**Read. How many questions a topic needs.** A topic needs at least four excellent active practice questions for each subspecialty past-exam question on it. Leave it short rather than add a weak one. Write from Hazzard, the other subspecialty sources and the required reading first. Harrison-sourced and basic-track questions come last. A topic with more than it needs keeps the best up to that number and retires the rest. Earlier answers to them stay in the history.
 
 1. Read Hazzard 8e using `%USERPROFILE%/tools/hazzard/book.py` only. Use its printed page numbers.
 2. Check the IMA 2026 subspecialty syllabus and P005 required reading.
@@ -194,7 +196,7 @@ Only `mcq-1b9947447ef263b529e44bd0` (2020 Q62) and `mcq-3d120d60b44ebbce0e55c23d
 
 A previous date without a time covers that whole date in Israel. A replacement timestamp must fall on a later Israeli date. When the previous value includes a time zone, compare the two instants.
 
-**Read.** Record VERIFIED when checked. For CONTRADICTED, record the evidence locator and re-key or retire the practice item. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A reviewer reads every changed item before merge for difficulty, plausibility, scope, factual support and actual teaching value.
+**Read.** Record VERIFIED when checked. For CONTRADICTED, record the evidence locator and re-key or retire the practice item. Give every retired item its reason in `retiredReason`. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A reviewer reads every changed item before merge for difficulty, plausibility, scope, factual support and actual teaching value.
 
 **Check.** The generator runs the repository check against the base. Push and vet use the trusted copy from main, with the independent official guard pinned in `ext_write.py`. A branch cannot relax its own gate. Changing a protected checker or its allowlist requires coordinator approval of the exact base and head.
 
