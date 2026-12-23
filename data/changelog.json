@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v967",
+      "date": "2026-12-24",
+      "changes": [
+        "Notes, Trap lines, Current practice and How to read boxes now use the full width of the line, in every chapter and in question explanations. The coloured bar sits in the margin, so the box no longer makes its lines shorter than the text around it.",
+        "In a question's explanation, the reason given for each choice also runs the full width of the screen.",
+        "List inside a question now opens on the question you are on, with the questions just before and after it. Scroll up or down and more appear, twenty at a time."
+      ]
+    },
+    {
       "version": "v966",
       "date": "2026-12-23",
       "changes": [

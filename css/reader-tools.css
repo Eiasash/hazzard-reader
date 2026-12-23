@@ -111,7 +111,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
 .edition-note {margin-block:var(--s2);border-block:1px solid var(--rule)}
 .edition-note>summary {padding:8px 4px;min-height:44px;align-content:center;cursor:pointer;font:600 var(--type-label)/1.35 var(--ui);color:var(--accent)}
-.edition-note>.note {margin:0 0 8px;padding:4px;border:0}
+.edition-note>.note {margin:0 0 8px;padding:4px 0;border:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;}
 body:not(:has(#mcqViewport:not([hidden]),:is(#readerUpdateButton,#readerUpdateProgress):not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}

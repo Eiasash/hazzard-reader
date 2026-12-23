@@ -131,7 +131,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy .read-opening-page-source a.pg::before{content:none}
 #copy p.read-opening-page-source{height:0;margin:0;padding:0;border:0;line-height:0}
 #copy .read-opening-page-label{white-space:nowrap;margin-inline-start:.3em;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
-#copy .note.book-media-caption {border:0;background:transparent;padding:0;color:var(--muted)}
+#copy .note.book-media-caption {border:0;background:transparent;padding:0;margin-inline:0;color:var(--muted)}
 .law-card .exam-count { display:inline-flex; flex-wrap:wrap; align-items:center; }
 .exam-count-list:not([hidden]) { display:flex; flex-direction:column; width:100%; }
 .exam-count-list[hidden] { display:none!important; }
@@ -1956,7 +1956,7 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 /* Reading content shared by chapters, explanations, references and the guide. */
 :is(#copy,.mcq-explanation) :is([data-marked],.hl-range) {cursor:pointer}
 :root {
-  --reading-inset:5px;
+  --reading-inset:5px;--note-bar:3px;
   --citation-size:max(10.5px,calc(var(--type-body) * .65));
   --figure-citation-size:max(calc(var(--citation-size) + 1px),calc(var(--type-body) * .8));
 }
@@ -2045,13 +2045,17 @@ body #reader #copy details>summary :is(h2,h3) {
 .memory-hook .memory-aid-label[hidden] {display:none}
 .memory-hook-body {padding-block:.4em}
 
-/* A single inset for each block. Inner paragraphs, lists and cells reuse it. */
+/* A single inset for each block. Inner paragraphs, lists and cells reuse it.
+   A boxed block keeps the full line: its bar, tint and padding lie outside the text, in the gutter or
+   the indent beside it, so the first and last letters stay on the line of the text around the box at
+   every width: its start margin takes back the bar and the inset, its end margin the inset. */
 body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody)
   :is(.content-note,.reader-guidance:not(details),.mistake-trap,details.study-current-practice[open],
       .study-group[data-study-group="traps"] > :is(p,ul,ol)) {
   background:var(--note-bg);color:var(--ink);border:0;
   border-inline-start:3px solid var(--note-edge);padding:.55em var(--reading-inset);
-  margin-inline:0;font:var(--content-text,400 var(--type-body)/1.5 var(--reading));
+  margin-inline:calc(-1 * var(--reading-inset) - 3px) calc(-1 * var(--reading-inset));
+  font:var(--content-text,400 var(--type-body)/1.5 var(--reading));
   &:is(details) {
     padding-block:0 .35em;
     & > :not(summary) {background:none;border:0;padding:0;margin:0 0 .35em}
@@ -2059,7 +2063,11 @@ body :is(#reader #copy,#mcqViewport,#flashcardView,#panel #cramBody)
 }
 body #mcqViewport .mistake-trap p {margin:0;font:inherit}
 body #reader #copy :is(.content-note,.study-group[data-study-group="traps"]) .mistake-trap {
-  background:none;border:0;padding:0;
+  background:none;border:0;padding:0;margin-inline:0;
+}
+/* The question set into a Book page has a hairline on its end side as well. */
+body #reader #copy .read-inline-question {
+  margin-inline:calc(-1 * var(--reading-inset) - 3px) calc(-1 * var(--reading-inset) - 1px);
 }
 body #reader #copy .content-note > p[data-content-block="how-to-read"] {margin:0}
 body #reader #copy .content-note:has(> [data-content-block="how-to-read"]) {margin-block:.25em 1em}
@@ -2171,6 +2179,8 @@ body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.law-s
     padding-inline-start:0;list-style-position:inside;
     & > li {padding-inline-start:0}
   }
+  /* A list of traps is the box itself and keeps the box's inset. */
+  &:is(.study-group[data-study-group="traps"] > *) {padding-inline-start:var(--reading-inset)}
   &:is(.content-note > *) {margin-block:.15em 0;& > li:first-child {margin-block-start:0}}
 }
 body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.law-source-list,[data-reader-metadata],table *)>li {
@@ -2240,14 +2250,13 @@ body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) 
   min-inline-size:0;padding:7px 9px;vertical-align:top;
 }
 @media (width < 700px) {
-  /* The frame may use the gutter, but the first and last letters stay
+  :root {--note-bar:2px}
+  /* A table's frame may use the gutter as the boxes do, and the first and last letters stay
      aligned to the page text and clear of the phone's Back gesture. */
   body #reader #copy.reading-copy :is(.content-note,.mistake-trap:not(li),details.study-current-practice[open],
       .read-inline-question,.reading-table-frame:not([hidden])) {
-    --frame-start:3px;--frame-end:0px;
     inline-size:auto;max-inline-size:none;
-    margin-inline:calc(-1 * var(--reading-inset) - var(--frame-start)) calc(-1 * var(--reading-inset) - var(--frame-end));
-    &.reading-table-frame {--frame-start:1px;--frame-end:1px}
+    &.reading-table-frame {margin-inline:calc(-1 * var(--reading-inset) - 1px)}
   }
   body #reader #copy.reading-copy details.reading-table:not(.fit-cards)>table.phone-records {
     padding:0 var(--reading-inset) 6px;

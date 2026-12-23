@@ -227,9 +227,11 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-explanation .mcq-answer-declaration > strong[style] :is(b,strong){font-weight:inherit}
 /* Each option's explanation is its own block: a bold header line (tick or cross, letter, option text) a step above the
    body text, the tick or cross and the letter larger again, its reasons below at body size. A thin bar marks the right
-   option (green) and the option he picked, if wrong (red); the other blocks keep the same indent. */
+   option (green) and the option he picked, if wrong (red). The bar and its inset lie in the gutter, as every boxed
+   block's do (css/content-blocks.css), so each block's lines are as wide as the lines above the blocks. */
 #mcqViewport .mcq-explanation .mcq-option-explanation{
-  display:block;padding:0;padding-inline-start:.7em;margin:0 0 1.15em;background:transparent;
+  display:block;padding:0;padding-inline-start:var(--reading-inset);margin:0 0 1.15em;
+  margin-inline-start:calc(-1 * var(--reading-inset) - 3px);background:transparent;
   border:0;border-inline-start:3px solid transparent;border-radius:0;box-shadow:none;
   color:var(--ink);font:inherit;text-align:start
 }
