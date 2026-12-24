@@ -282874,6 +282874,54 @@
       "locator": "p. 911",
       "firstSix": "In patients with moderate-to-severe AD combined",
       "sha256": "027461f70cfc2a66baa6a52de08cb0a43c74ae2aa25a188808799d53eba2f1ab"
+    },
+    "study/52s/sentence/62a46f330627d6b89f62@62a46f330627d6b89f628af60f5eaaa13b1e49d384812162093bc3c3c8c9756e": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Do not use if you have",
+      "sha256": "9c78e84eeb2b9317935674268f72569928dac7533232c6aadb1788a42aa35ee0"
+    },
+    "study/52s/sentence/a16ed3b6ed80b68f49ad@a16ed3b6ed80b68f49ad288b39089e19ee8e9d5ca183f4d850f4b262f2bd1cf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+    },
+    "study/55s/sentence/37f75401a31d609c2148@37f75401a31d609c2148c36050ff85faa1aa1758fd988263cfeea836bbaba44f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Studies have also demonstrated equal effectiveness",
+      "sha256": "7f1946463a0e2ffe354d90ecc31936b16b9349996ad99c17a61b5ca1f9406a49"
+    },
+    "study/55s/sentence/929b572937794c92b203@929b572937794c92b203da2066a299060bd0ca4f4fca5318ce0c03d244cc4bd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "In low-risk individuals with heart failure",
+      "sha256": "4ecc2238d71cb6acf6c0ea3ff90396cdc027312ae4ff9b5fd1e3fdc496553114"
+    },
+    "study/57s/sentence/9832f541054f6b42c0f6@9832f541054f6b42c0f6167234923683d80ee805e8d172776030b53b1a67344d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "The neuropathologic basis for nearly one-half",
+      "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
+    },
+    "study/58s/sentence/369655fb5e65b46ddce0@369655fb5e65b46ddce016edc4db5c93a34532146f2f2c0d52eec0c416adf0bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "The first step in evaluation should",
+      "sha256": "8bbbfb6c9a76ad9be940012375b2402db3eec662fa345d2d56172637ea24152d"
+    },
+    "study/62s/sentence/10ff94558e222b9d7c85@10ff94558e222b9d7c851582b435023f78e38a04226f92f5179e3fecedb1d7da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/85s/sentence/865cec73c71119f73e03@865cec73c71119f73e0355dff96fa249c9ed05ccb473375c5860157090079719": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1287",
+      "firstSix": "Even though virtually any drug can",
+      "sha256": "d3877dc80d78dedaf2da106a03c5a157c44e323b57576adba61a4ac4008d36ad"
     }
   },
   "corrections": {
