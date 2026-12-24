@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v991",
+      "date": "2026-12-25",
+      "changes": [
+        "In Practice, open Harrison review and tap By chapter. Find a chapter by number or title, see how many questions it has and tap to start."
+      ]
+    },
+    {
       "version": "v990",
       "date": "2026-12-25",
       "changes": [
