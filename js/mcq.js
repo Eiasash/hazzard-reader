@@ -483,10 +483,58 @@ window.HazzardMCQ = (() => {
     if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
-  // The same order wherever the question opens, so a remembered letter stays right. A full past paper keeps the printed order.
+  // Compare values, never the rendered letter. The returned permutation still
+  // points into the published choices, including on a resumed test or review.
+  const durationMinutes={minute:1,hour:60,day:1440,week:10080};
+  function numericChoices(choices,order,past){
+    if(!choices.every(text=>/\d/.test(text)))return null;
+    const rows=choices.map(raw=>{
+      const text=raw.replace(/[\u200e\u200f\u2060]/g,'').trim().replace(/\s+/g,' ').toLowerCase();
+      const values=[];
+      const frame=text.replace(/(?<!\d)[−-]?\d+(?:,\d{3})*(?:\.\d+)?/g,token=>{
+        values.push(Number(token.replaceAll(',','').replace('−','-')));
+        return '#';
+      });
+      return {frame,values};
+    });
+    if(!rows.every(r=>r.frame===rows[0].frame)){
+      // Mixed durations are comparable even when the unit changes. A
+      // calendar month need not be 30 days. Leave overlapping bounds alone.
+      const units=rows.map(r=>r.frame.match(/^(in )?# (minute|hour|day|week|month|year)s?$/));
+      if(units.every(match=>match&&match[1]===units[0][1])){
+        const periods=rows.map(({values:[n]},i)=>{
+          const unit=units[i][2],minutes=durationMinutes[unit];
+          if(minutes)return [n*minutes,n*minutes];
+          const months=unit==='year'?12*n:n;
+          return [months*28*1440,months*31*1440];
+        });
+        if(past)return order;
+        const ranked=order.slice().sort((a,b)=>periods[a][0]-periods[b][0]);
+        return ranked.some((id,i)=>i&&periods[ranked[i-1]][1]>periods[id][0])?order:ranked;
+      }
+      // Bare numbers, limits and ranges may share a unit printed only once.
+      // Compound ages and mixed bounds need the supplied order when ambiguous.
+      const measures=rows.map(r=>r.frame.match(/^(?:(?:פחות מ|מעל|עד|מתחת ל|כ|below|above|under|over|up to)\s*[-־]?\s*|[~<>≤≥]\s*)?#\s*%?(?:\s*(?:to|עד|[-–])\s*#\s*%?)?\s*(גרם\/ק"ג|שעות|ימים|חודשים|שנים|mg|kg|g|ml|mm hg)?$/u));
+      if(!measures.every(Boolean)){
+        if(rows.every(r=>r.frame==='#'||r.frame==='# ו־# חודשים'))return order;
+        return null;
+      }
+      if(new Set(measures.map(m=>m[1])).size>1||rows.some(r=>/^(?:פחות|מעל|עד|מתחת|below|above|under|over|up to|[<>≤≥])/.test(r.frame)))return order;
+    }
+    if(past||rows.some(r=>!r.values.every(Number.isFinite)))return order;
+    return order.sort((a,b)=>{
+      const left=rows[a].values,right=rows[b].values;
+      for(let i=0;i<Math.min(left.length,right.length);i++)if(left[i]!==right[i])return left[i]-right[i];
+      return 0;
+    });
+  }
+  // The same order wherever the question opens. A full past paper keeps the printed order.
   function optionOrder(q){
     const order=q.o.map((_,i)=>i);
-    if((q.kind==='past'?!shufflePastOptions:q.sourceType!=='Hazzard practice')||q.sourceOptionOrder||linkedOptions(q))return order;
+    if(q.sourceOptionOrder||linkedOptions(q)||q.kind==='past'&&!shufflePastOptions)return order;
+    const numeric=numericChoices(q.o,order,q.kind==='past');
+    if(numeric)return numeric;
+    if(q.kind!=='past'&&q.sourceType!=='Hazzard practice')return order;
     let seed=2166136261;
     for(const c of q.id)seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
     for(let i=order.length-1;i>0;i--){
