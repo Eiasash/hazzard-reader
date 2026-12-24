@@ -419,9 +419,13 @@ function bookGroup(ix,start){
   return low?ix.sections[low-1].heading:null;
 }
 function placedBookItems(saved,ix=host.passages.bookTextIndex(),onlyNumbered=false){
-  const items=[];
+  // Only trust misses from this page's last paint of this exact store.
+  // A legacy range used a different index and still needs a lookup here.
+  const items=[],missing=saved._baseRaw===host.syncedHighlightRaw&&!host.highlightLoadFailed
+    ?new Set([...unplacedRanges,...host.highlightHistory.slice(saved.history?.length||0)]
+      .filter(mark=>mark.bookText===true).map(mark=>mark.id)):null;
   for(const item of bookItems(saved)){
-    if(onlyNumbered&&!item.mark.number)continue;
+    if(onlyNumbered&&!item.mark.number||missing?.has(item.id))continue;
     const parts=item.kind==='marks'?unitParts(item.id):rangeMarks.get(item.id)?.spans;
     const nodes=parts?.filter(node=>host.copy.contains(node)&&!node.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),.exam-page-badge'));
     if(nodes?.length){

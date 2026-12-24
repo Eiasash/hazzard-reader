@@ -305,6 +305,14 @@ function inSavedView(mark,node){
 }
 function resolveRangeInIndex(mark,index,chapterId){
   if(!index||!mark?.text||index.root.dataset.chapterId!==chapterId)return null;
+  // Every saved record still gets its own spans. Identical quotes in this
+  // index share only the search for offsets, including an unsuccessful search.
+  const key=JSON.stringify([mark.text,mark.prefix,mark.suffix,mark.view,mark.readingLayout]);
+  const matches=index.quoteOffsets||=new Map();
+  if(!matches.has(key))matches.set(key,findRange(mark,index));
+  return matches.get(key);
+}
+function findRange(mark,index){
   const context=wordRuns(mark.text).length<5?Math.min(8,(mark.prefix?.length||0)+(mark.suffix?.length||0)):0;
   const boundary=(start,end)=>{
     if(context&&bookContextScore(index.s,start,{...mark,text:index.s.slice(start,end)})<context)return false;
