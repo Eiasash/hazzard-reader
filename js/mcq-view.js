@@ -2010,7 +2010,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(!persistedAnswer(q.id,nextState))throw Error('Answer not persisted');
           if(!annulledMock){
             // Next keeps the normal schedule. A rewrite retains its earlier review history.
-            HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next}),inBatch?nextState:null,overdueMode?items:null);
+            HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next&&!todayRun}),inBatch?nextState:null,overdueMode?items:null);
           }
           if(mockMode&&paper){
             const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
