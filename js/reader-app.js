@@ -1939,7 +1939,7 @@ document.addEventListener('pointerup',event=>{
 addEventListener('pagehide',()=>{copy._drugsRemember?.();rememberPlace();rememberCramPlace();});
 readerScroll.addEventListener('scrollend',()=>copy._drugsRemember?.());
 document.addEventListener('visibilitychange',()=>{if(document.hidden){rememberPlace();rememberCramPlace();}else readingTools?.resyncHighlights()});
-function bookmarkAtPlace(p){return readJSON(BOOKMARK_KEY,[]).find(b=>b.kind!=='table'&&b.chapter===p.chapter&&(p.unit?b.unit===p.unit:Math.abs(b.ratio-p.ratio)<0.001))}
+function bookmarkAtPlace(p){return readJSON(BOOKMARK_KEY,[]).find(b=>b.kind!=='table'&&b.chapter===p.chapter&&(p.unit?b.unit===p.unit&&(!b.snippet||b.snippet===p.snippet):Math.abs(b.ratio-p.ratio)<0.001))}
 function bookmarkContext(){
   if(!$('#reader').hidden&&readingPage&&!copy.dataset.notLoaded)return readingTools.currentPlace();
   if(liveNotebookPlace&&liveNotebookPlace.chapter===cid&&readingPage)return liveNotebookPlace;
