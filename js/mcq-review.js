@@ -110,9 +110,10 @@ window.HazzardReview = (() => {
       const {removed,...kept}=previous;previous=kept;
     }
     const r={...scheduled(previous||blank()),unsure,gradedAt:now,at};
-    if(!correct)return {...r,active:true,step:advance(r.step,false),due:window.HazzardPlan?.capDue(plus(day(now),1),day(now)) || plus(day(now),1)};
-    // With an exam date set, a longer interval stops just before the exam.
-    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
+    // Store the normal interval. The exam cap belongs to the current plan
+    // and must move with the exam date, including when it is cleared.
+    if(!correct)return {...r,active:true,step:advance(r.step,false),due:plus(day(now),1)};
+    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=plus(day(now),STEPS[r.step]);}
     return r;
   }
   function set(id,value,batchAnswer=null,overdueItems=null){

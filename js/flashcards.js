@@ -450,8 +450,7 @@ window.HazzardFlashcards = (() => {
         const at = Math.max(Date.now(), (saved.cards[id]?.at || 0) + 1);
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
         const dayStr=HazzardReview.day(at);
-        const rawDue=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
-        const due=window.HazzardPlan?HazzardPlan.capDue(rawDue,dayStr):rawDue;
+        const due=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
         HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{...prior,grade:value,at,step,due}}})));
         return {id, position: active.position, label: gradeLabel, prior, writtenAt: at};
       };
