@@ -1086,7 +1086,7 @@ function captureRouteSnapshot(explicitUrl){
     notebookRow:history.state?.notebookRow||null,
     library:currentView==='library'&&!paneName?{
       query:$('#chapterSearch').value,...chapterSearch.options,topBarHidden,listY:chapterSearch.listY,
-      groups:Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open])),
+      groups:chapterSearch.libraryGroups(),
       askedOpen:$$('#chapterRows [data-chapter-row]').filter(r=>r.querySelector('.exam-count-toggle[aria-expanded="true"]')).map(r=>r.dataset.chapterRow),
       windowY:window.scrollY
     }:null,
