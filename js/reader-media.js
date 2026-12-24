@@ -451,11 +451,8 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    }
    const openLabel=he?'פתיחת '+displayCaption+' במסך מלא':'Open '+displayCaption+' in full screen';
    if(scan){
-     table.tabIndex=0;table.setAttribute('role','button');table.setAttribute('aria-label',openLabel);
-     table.onkeydown=event=>{
-       if(event.key!=='Enter'&&event.key!==' ')return;
-       event.preventDefault();openZoom(table);
-     };
+     // Chapter images already activate through their shared Enter and Space handler.
+     table.setAttribute('aria-label',openLabel);
    }else{
      const open=document.createElement('button');
      open.type='button';open.className='open-table';open.textContent='Open table';open.dir='ltr';open.lang='en';
