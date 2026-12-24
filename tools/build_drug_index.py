@@ -254,7 +254,7 @@ class Names:
             end = start+1
             while node is not None:
                 if '' in node and (end==len(text) or not adjoining_word(text[end],text[end-1])):
-                    for identity in node['']:
+                    for identity in sorted(node['']):
                         if drug_sense(identity,text[start:end],text,start,end,page,context):
                             hits[identity].append((start,end))
                 if end==len(text):
