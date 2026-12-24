@@ -207,7 +207,9 @@ window.HazzardMCQ = (() => {
         }
       }
     }
-     if(bar.matches('.sim-actions'))page.querySelector('.mcq-options')?.after(bar);
+    // Keep one footer outside the changing question body, in the same
+    // scroll container as the question and inside its event delegation.
+    host.append(bar);
   }
   const CURSORS_KEY='hazzard-question-cursors-v1';
   function readCursors(){

@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v986';
+const CACHE_VERSION = 'v987';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -89,9 +89,16 @@ function currentOrOlderShell(name) {
   const match = /^hazzard-shell-v(\d+)(?:-|$)/.exec(name);
   return match && Number(match[1]) <= Number(CACHE_VERSION.slice(1));
 }
-async function pruneOldCaches() {
+async function pruneOldCaches(emptyOnly=false) {
   const keys = await caches.keys();
-  await Promise.all(keys.filter(k => currentOrOlderShell(k) && k !== SHELL_CACHE && k !== OTHER_SHELL_CACHE).map(k => caches.delete(k)));
+  await Promise.all(keys.filter(k => currentOrOlderShell(k) && k !== SHELL_CACHE && k !== OTHER_SHELL_CACHE).map(async key=>{
+    if(emptyOnly){
+      const older=/^hazzard-shell-v(\d+)-sources(?:-alternate)?$/.exec(key);
+      if(!older||Number(older[1])>=Number(CACHE_VERSION.slice(1)))return;
+      if((await (await caches.open(key)).keys()).length)return;
+    }
+    await caches.delete(key);
+  }));
 }
 async function fingerprintBuffer(buffer) {
   const digest = await crypto.subtle.digest('SHA-256', buffer);
@@ -403,7 +410,14 @@ async function offlineStatus() {
   if(verifiedCopy&&!(await caches.match(READY_URL,{cacheName:await activeShellName()}))?.ok)verifiedCopy=null;
   if (!verifiedCopy || Date.now() - verifiedAt > 120000) {
     verifiedAt = Date.now();
-    verifiedCopy = checkOfflineCopy().catch(error => { verifiedCopy = null; throw error; });
+    verifiedCopy = checkOfflineCopy().then(async receipt=>{
+      // A late caches.open from an older client can recreate a deleted name.
+      // Only the verified, activated worker may tidy those empty shells.
+      if(self.serviceWorker?.state==='activated'&&self.registration?.active===self.serviceWorker){
+        await pruneOldCaches(true).catch(()=>{});
+      }
+      return receipt;
+    }).catch(error => { verifiedCopy = null; throw error; });
   }
   return verifiedCopy;
 }

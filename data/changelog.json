@@ -2,11 +2,19 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v986",
+      "version": "v987",
       "date": "2026-12-24",
       "changes": [
         "Notebook opens with your newest highlights first. Tap a mark to return to it, or choose By chapter to see the full passages together.",
-        "Harrison chapter numbers now come with their titles in Notebook and in sources."
+        "Harrison chapter numbers now come with their titles in Notebook and in sources.",
+        "Prev and Next now stay with the question above the tabs as you scroll through the explanation."
+      ]
+    },
+    {
+      "version": "v986",
+      "date": "2026-12-24",
+      "changes": [
+        "Explanations of 336 more practice questions, 74 of them case questions, now say for each wrong answer when it would be the right one and name the tempting wrong answer in a Trap line. In 10 questions a wrong answer or a detail of the question that could not stand was replaced."
       ]
     },
     {
