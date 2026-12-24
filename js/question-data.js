@@ -157,6 +157,7 @@ window.HazzardQuestionData = (() => {
   }
   // One question's own text, before the summary of the whole bank is here.
   async function body(id){
+    if(!HazzardMCQ.questionId(id))return null;
     await loadBodies([{id}]);
     return bodies.get(id)||null;
   }
