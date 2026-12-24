@@ -375,7 +375,7 @@
       if(!sw||!navigator.onLine||document.hidden||applying)return;
       if(reloadOnly()||rollover&&waiting()){
         // Never replace an answer screen or an editor under the reader.
-        if(document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]),#markBar:not([hidden]),#highlightEditor:not([hidden])')||
+        if(window.HazzardBusyReading?.()||document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]),#markBar:not([hidden])')||
            document.activeElement?.matches('input,textarea,[contenteditable=true]')){
           retryWhenVisible(5000);
           return;
