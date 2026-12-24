@@ -2,7 +2,7 @@
 window.HazzardCreateReadingTools=host=>{
   const {
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
-    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson, questionScreenName,
+    searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, readerScroll,
     readerActions, readingResume, markColours, chapterMarkUnits,
@@ -357,7 +357,7 @@ function landOnMatch(target,block){
 
 async function revealSearch(payload,url){
   let target;try{target=JSON.parse(payload);}catch{return false;}
-  if(!target?.q||!target.excerpt)return false;
+  if(typeof target?.q!=='string'||!target.q||typeof target.excerpt!=='string'||!target.excerpt)return false;
   const root=host.copy;
   const expected=target.excerpt.toLowerCase(),query=target.q.toLowerCase();
   const offset=Number.isInteger(target.offset)?target.offset:expected.indexOf(query);
@@ -1206,7 +1206,7 @@ function goToPlace(p,exact=false){
 }
 
 async function landAtRoute(url,state,back,snap=null,reload=false){
-  const h=decodeURIComponent(url.hash.slice(1));let done=url.searchParams.get('chapterTop')==='1';
+  const h=routeAnchor(url);let done=url.searchParams.get('chapterTop')==='1';
    if(host.cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
    if(host.copy.hasAttribute('data-citation-lesson'))done=true;
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===host.cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
@@ -1319,6 +1319,10 @@ async function landAtRoute(url,state,back,snap=null,reload=false){
     }
   }
   if(!done){
+    const lesson=url.searchParams.get('lawCard');
+    const missing=lesson&&!document.getElementById('law-card-'+lesson);
+    if((url.hash||missing||url.searchParams.has('studyQ')||url.searchParams.has('studyP'))&&
+      !host.copy.dataset.notLoaded&&location.href===url.href)flash('The passage in this link could not be found.');
     const saved=savedChapterPlace(url);
     const p=host.copy.dataset.summaryMode&&savedPlaceMode(saved)!==host.copy.dataset.summaryMode?null:saved;
     if(host.cid==='drugs'){

@@ -370,10 +370,13 @@ let highlightHistory=[],highlightLoadFailed=false,highlightSaveFailed=false,disp
 const noteFailures=new Map(); // Note drafts that cannot be applied for a reason other than a full phone.
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 let readingTools;
+function routeAnchor(url){
+  try{return decodeURIComponent(url.hash.slice(1));}catch{return '';}
+}
 function loadReadingTools(){
   return readingTools || HazzardLoadScript("js/reader-reading.js").then(()=>readingTools ||= HazzardCreateReadingTools({
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
-    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson, questionScreenName,
+    searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, readerScroll,
     readerActions, readingResume, markColours, chapterMarkUnits,
@@ -2449,7 +2452,7 @@ const HazzardRevisionFocus=window.HazzardRevisionFocus=(()=>{
    function requested(url,chapter){
      if(!/^(?:\d+s|laws)$/.test(chapter)||url.searchParams.get('view')==='questions')return false;
      if(String(copy?.dataset.chapterId)===chapter){
-       const hash=decodeURIComponent(url.hash.slice(1)),mark=hash.startsWith('hl-')?readingTools.unitParts(hash.slice(3))[0]:null;
+       const hash=routeAnchor(url),mark=hash.startsWith('hl-')?readingTools.unitParts(hash.slice(3))[0]:null;
        const target=mark||(hash?copy.querySelector('#'+CSS.escape(hash)):null);
        if(target?.closest('[data-reading-quick-only]'))return true;
        if(mark?.closest('[data-reading-full-only]'))return false;
