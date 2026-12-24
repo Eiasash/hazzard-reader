@@ -297,9 +297,16 @@ function tableQuoteRange(mark,index){
 function annotationFigures(text){
   return text.replace(/\bone[ -]third\b/gi,'1/3').match(/[<>≤≥±+%−]|\d+(?:[.:,/-]\d+)*/gu)?.join(' ')||'';
 }
+const signature=s=>[annotationFigures(s),s.toLowerCase().match(/\b(?:no|not|never|without|except|avoid|increase\w*|decrease\w*|low\w*|high\w*|more|less|before|after|first|last|only|always|must)\b|[↑↓]/gu)?.join(' ')||''].join('|');
+function inSavedView(mark,node){
+  if(!mark.view&&!mark.readingLayout)return true;
+  const revision=mark.view==='revision'||mark.readingLayout==='quick';
+  return !node?.parentElement?.closest(revision?'[data-reading-full-only]':REVISION_TEXT);
+}
 function resolveRangeInIndex(mark,index,chapterId){
   if(!index||!mark?.text||index.root.dataset.chapterId!==chapterId)return null;
   const boundary=(start,end)=>{
+    if(!inSavedView(mark,index.nodes[start])||!inSavedView(mark,index.nodes[end-1]))return false;
     if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return false;
     const word=c=>c&&/[\p{L}\p{N}]/u.test(c);
     if(mark.prefix&&word(mark.text[0])&&!word(mark.prefix.at(-1))&&word(index.s[start-1]))return false;
@@ -308,7 +315,7 @@ function resolveRangeInIndex(mark,index,chapterId){
   };
   const quote=mark.text.replace(/\s+/g,' ').trim();
   const pos=quote?index.s.indexOf(quote):-1;
-  if(pos>=0&&index.s.indexOf(quote,pos+1)<0&&HazzardChapterContent.isProseNode(index.nodes[pos])&&HazzardChapterContent.isProseNode(index.nodes[pos+quote.length-1]))
+  if(pos>=0&&index.s.indexOf(quote,pos+1)<0&&boundary(pos,pos+quote.length))
     return {start:pos,end:pos+quote.length,relocated:false};
   const literal=uniqueAnnotationOffset(index.s,mark,p=>boundary(p,p+mark.text.length));
   if(literal>=0)return {start:literal,end:literal+mark.text.length,relocated:false};
@@ -353,10 +360,10 @@ function rewordedQuoteRange(mark,index){
   }
   const revision=mark.view==='revision'||mark.readingLayout==='quick';
   const inView=hit=>{const el=index.nodes[words[hit.first].start]?.parentElement;return revision?!el?.closest('[data-reading-full-only]'):!el?.closest(REVISION_TEXT);};
-  const here=found.length>1?found.filter(inView):found;
+  const here=found.length>1||mark.view||mark.readingLayout?found.filter(inView):found;
   if(here.length!==1)return null;
   const start=words[here[0].first].start,end=words[here[0].last].end;
-  if(annotationFigures(mark.text)!==annotationFigures(index.s.slice(start,end)))return null;
+  if(!inSavedView(mark,index.nodes[end-1])||signature(mark.text)!==signature(index.s.slice(start,end)))return null;
   if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return null;
   return {start,end,relocated:true};
 }
@@ -382,7 +389,6 @@ function nearestSavedPassage(mark,index,answer=false){
   const terms=new Set(quote.map(t=>t.word).filter(content));
   const context=new Set(near.map(t=>t.word).filter(content));
   const revision=mark.view==='revision'||mark.readingLayout==='quick';
-  const signature=s=>[annotationFigures(s),s.toLowerCase().match(/\b(?:no|not|never|without|except|avoid|increase\w*|decrease\w*|low\w*|high\w*|more|less|before|after|first|last|only|always|must)\b|[↑↓]/gu)?.join(' ')||''].join('|');
   if(!index.savedSentences){
     const groups=[];
     let block;
