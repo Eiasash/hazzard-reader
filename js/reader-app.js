@@ -2106,7 +2106,7 @@ for(const name of ['hazzard-review-day','hazzard-review-change','hazzard-practic
 // The last backup, read once for the Backup card: the more recent of the last sent backup
 // and the last saved file, with its kind. The line on Home counts from it.
 function lastBackup(){
-  const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0,receipt=JSON.parse(localStorage.getItem(BACKUP_SENT_KEY));
+  const exported=Number(localStorage.getItem(LAST_BACKUP_KEY))||0,receipt=readJSON(BACKUP_SENT_KEY,null);
   const sent=Number(receipt?.at)||0,at=Math.max(sent,exported);
   return {sent,at,kind:!at?null:sent>=exported?'sent':'file',receipt};
 }
