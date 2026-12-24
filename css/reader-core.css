@@ -140,7 +140,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy h1, .mcq-page h1, #desk h1, #panelTitle{ font-size:var(--type-title); }
 #copy h2, #copy.study-v2>h2, #chapterCompanion h2, .mcq-page h2 { font-size:var(--type-heading); }
 #copy h3, #copy.study-v2>h3, #copy h4, .law-lesson>h2 { font-size:var(--type-subhead); }
-#chapterRows .library-row>.chapter-name, .mcq-stem, #flashcardFront { font-size:var(--type-body); }
+.mcq-stem, #flashcardFront { font-size:var(--type-body); }
 
 /* Only explicit Home can paint before the full controller has attached.
    These are ordinary working links; numeric counts populate from the notebook. */
@@ -175,24 +175,13 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #panel[data-current-pane=tools] .settings-group>summary::-webkit-details-marker {display:none}
 #copy ol.clinical-point-list>li:has([data-point])::marker {color:var(--accent);font-weight:600}
 :is(#copy,#tableViewer) :is(th,td) .exam-count {display:inline}
-@media(min-width:1024px) {
-}
 
 /* Chapter and practice navigation */
 #library .chapter-search-label{grid-column:1/-1;width:100%;font-weight:600}
 #redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
-/* Quick revision: the Summary page showing only the exam list, the key points and the memory aids. */
 #desk a:focus-visible,#library :is(input,a,button):focus-visible,#panel :is(a,button,summary):focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 
 #library>.route-heading{display:block}
-
-
-
-
-/* Home, v442: one card style for Daily review and Exam coverage, a row of three shortcut tiles,
-   counts that never clip, matched headline tiles (Eias, 06.12). */
-
-/* Quick revision | Full summary: one two-part switch on both views; chapter tabs easier to read (v442). */
 
 /* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
 #copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
@@ -201,28 +190,14 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #copy details.study-self-check[open]>summary{margin-block-end:4px}
 #copy details.study-self-check:not([open])+details.study-self-check,#copy details.study-self-check+details.study-self-check{margin-block-start:0}
 
-/* Daily review: no rule under the last row */
-/* v-look (coordinator, 06.12): reading font, desktop line length, Home hierarchy, switch, chapter rows, small text. */
 /* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
 #copy :is(p,li,dd,blockquote,td,th) :is(strong,em,b,i,span,a){font-family:inherit}
-/* Quick revision | Full summary: both halves the same height and alignment; selected half clearly selected. */
-/* Chapters list: Read, Asked N and Mark read sit together on one line. */
-/* Small print never under 12 px. */
-/* Home: today's work first. Daily review leads; shortcuts and coverage are quieter. */
-/* v447 Chapters list: compact pills drawn inside the full 44 px touch cell, text matching the row. */
-/* Chapters list rows are styled in css/compact.css (v487): a title line and one small grey line. */
-
-/* v451 final pass (06.12). */
-/* Quick revision: memory-aid source and Tested lines at the citation size of the Full summary (65% of body), not 65% of the smaller card text. */
-/* Quick revision switch: the Full summary half is one full-height tap target, like the other half. */
-/* Home small print never under 12 px. */
 /* Search boxes: while a box holds text its × is there, not only while the box is touched. Find has its own close button. */
 input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto;filter:grayscale(1)}
 #findText::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 /* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
 #readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
-/* Exam simulation: Submit exam set apart from Prev / Next (it still asks for confirmation). */
 
 /* Compact icons and type keep their independent hit areas. */
 @media(max-width:899px){
@@ -233,9 +208,7 @@ input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto
   :root[data-text-size="small"] #bottomSlot #appTabs svg{width:18px;height:18px}
 }
 /* css/reader-overhaul.css */
-/* Reading surfaces share the palette and text-size settings of the app shell. */.chapter-row-context{
-  display:block;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);letter-spacing:.035em;
-}
+/* Reading surfaces share the palette and text-size settings of the app shell. */
 /* v487: the chapter title sits about one step above the section headings (it was 1.45 times the reading text). */
 #copy h1.chapter-canonical-title {font:600 var(--type-title)/1.2 var(--ui);letter-spacing:-.01em;margin:2px 0 4px;text-wrap:pretty}
 .book-heading-prefix,.book-heading-prior {display:none}
@@ -301,24 +274,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #library .library-search {padding-top:12px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
 #library #chapterSearch {min-inline-size:0;max-inline-size:100%;margin:0;}
 #library .chapter-sort-field {display:flex;align-items:center;gap:8px;min-height:36px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;}
-#chapterRows .library-row {margin:0;background:transparent;border:0;border-block-end:1px solid var(--rule);
-  line-height:1.45;overflow-wrap:normal;
-}
-#library #chapterRows .library-row>.chapter-name {min-width:0;width:100%;text-align:start;
-  white-space:normal;overflow:visible;color:var(--ink);
-}
-/* The chapter number is printed like its title, on the same line: "46 Pressure Injuries". */
-#chapterRows .chapter-row-context {display:inline;margin-inline-end:.4em;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
-#chapterRows .chapter-row-context:empty {display:none}
-#chapterRows .chapter-row-title {display:inline;white-space:normal;overflow-wrap:break-word;word-break:normal;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
-#chapterRows .chapter-name:hover .chapter-row-title,#chapterRows .chapter-name:focus-visible .chapter-row-title {text-decoration:none}#chapterRows .exam-count{display:contents}#library #chapterRows .exam-count>button.exam-count-toggle{
-  display:inline-flex;vertical-align:baseline;align-items:center;justify-content:center;min-width:44px;min-inline-size:44px;width:auto;min-height:44px;
-  min-block-size:44px;height:auto;margin:0;padding:2px 0;border:0;border-radius:0;background:transparent;box-shadow:none;
-  color:var(--accent);font:600 var(--type-label)/1.2 var(--ui);text-decoration:none;white-space:nowrap;
-}
-#chapterRows .library-row>.library-status {white-space:normal;overflow-wrap:break-word}
-#chapterRows .library-status:empty {display:block;min-block-size:1lh}
-#chapterRows .exam-count-list:not([hidden]) {display:block;width:100%;margin:3px 0}
 .exam-count-list .asked-sitting {display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);align-items:center;gap:8px;padding:3px 0;border-block-start:1px solid var(--rule)}
 .exam-count-list .asked-sitting>strong {font:600 var(--type-label)/1.3 var(--ui);color:var(--ink)}
 .exam-count-list .asked-question-links {display:flex;flex-wrap:wrap;gap:0 5px}
@@ -538,7 +493,6 @@ body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important
   #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]){align-content:center}
-  #chapterRows .chapter-name {align-content:center}
 }
 
 body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),
@@ -701,7 +655,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport :is(.mcq-stem,.mcq-explanation),.sim-page :is(.mcq-stem,.mcq-explanation){font:400 var(--type-body)/1.65 var(--reading)}
 #mcqViewport .mcq-page{padding-block-start:6px}
 #mcqViewport .mcq-question{border-block-start:0;padding-block-start:0}
-/* Tag line: sitting, topic and chapter in one small grey line, with Unsure, Save and the menu at its end. */
+/* Tag line: sitting, topic and chapter in one small grey line, with Save and Note at its end. */
 #mcqViewport .mcq-topic-label{display:flow-root;min-block-size:var(--tap-min);margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui)}
 #mcqViewport .mcq-topic-label>.question-counter{float:inline-start;margin-inline-end:8px}
 #mcqViewport .mcq-topic-label>.mcq-question-tools{float:inline-end;margin-inline-start:8px}
@@ -723,9 +677,6 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-ref-links{white-space:normal}
 #mcqViewport .mcq-citations .law-question-links{display:flex;flex-wrap:wrap;gap:0 12px;margin:0;font:inherit}
 #mcqViewport .mcq-citations .law-question-links a{border:0;background:none}
-/* Why did you miss it? stays folded and small; chips without boxes, one slim line for the rule. */
-/* Question actions sit directly above the main navigation. */
-/* Header on a question: back, title, search and Notebook. */
 
 /* ---------- Question bank list ---------- */
 #mcqViewport .practice-directory{padding-block-start:6px}
@@ -737,30 +688,16 @@ button.tip:active{background:var(--tint)}
 #statsViewport,#mcqViewport.is-directory{scrollbar-width:none}
 #statsViewport::-webkit-scrollbar,#mcqViewport.is-directory::-webkit-scrollbar{display:none}
 
-/* ---------- Practice filters: one compact panel ---------- */
-/* An open Topic or Year list takes the panel's width and grows with it: no box scrolling inside the page. */
-
-/* ---------- Home: continue, daily review, one row of shortcuts, one coverage line ---------- */
 /* ---------- Chapters list (all sort orders, Most marks lost included) ---------- */
 #library .chapter-search-label{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%)}
 #library .chapter-sort-field{margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
 #library #chapterSearch{min-block-size:var(--tap-min)!important;block-size:34px!important;border-color:var(--rule);}
 #library #chapterSortStatus{margin:2px 0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.4 var(--ui)}
-/* One compact row: number and title on a line, then one small grey line (Asked, Mark read, the first-try record). */
-#chapterRows .library-row{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;min-block-size:0;min-height:0;padding:3px 0 4px}
-#chapterRows .library-row>.chapter-name{flex:1 0 100%;min-block-size:var(--tap-min)!important}
-#chapterRows .library-row>.library-status{flex:1 1 auto;display:block;margin:0;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.3 var(--ui)}
-#chapterRows .library-row>.exam-count-list{flex:1 0 100%}
-#chapterRows .chapter-name :is(.chapter-row-context,.chapter-row-title){display:inline!important}
-
 /* ---------- Chapter pages: head and end scaled to the reading text (the text itself is not styled here) ---------- */
 /* Title: about one step above the section headings (set where it was defined, css/reader-overhaul.css). */
 #copy.study-page>h1.chapter-canonical-title{margin-block:2px 4px}
 /* Flashcards: a small link. */
 #copy>button.study-flashcards{display:inline-flex;align-items:center;inline-size:auto;min-block-size:var(--tap-min)!important;margin:0;padding:0;border:0;background:none;color:var(--accent);font:600 var(--chrome-strong)/1.2 var(--ui);text-align:start}
-/* Quick revision | Full summary: a slim switch. */
-/* ---------- Statistics ---------- */
-/* What Home used to show under Exam coverage. */
 
 /* ---------- Buttons, site-wide: one filled main action per screen; the rest are plain links or borderless chips ---------- */
 /* Practice: Daily review is the main action; Flashcards is a plain row like the tools under it. */
@@ -794,7 +731,6 @@ button.tip:active{background:var(--tint)}
 @media (max-width:480px){
   #reader.page{padding-right:max(34px,var(--gutter),env(safe-area-inset-right,0px))}
 }
-/* My notes results: the whole row is the tap; no underlines, the matched word stays marked. */
 /* Drugs: fold-out sections are the one control; rows are the tap, without underlines or gaps. */
 #copy.drug-index details.drug-entry>summary{min-block-size:var(--tap-min)!important;min-height:0;padding-block:5px}
 #copy.drug-index .drug-body :is(.drug-links>summary,a)>.ic{margin-inline-end:6px}
@@ -802,8 +738,6 @@ button.tip:active{background:var(--tint)}
 #copy.drug-index .drug-body a{display:block;min-block-size:var(--tap-min)!important;min-height:0;padding:7px 0;border:0;color:var(--accent);font:400 var(--chrome-strong)/1.4 var(--ui);text-decoration:none;align-content:center}
 #copy.drug-index .drug-more-passages{min-block-size:var(--tap-min)!important;min-height:0;margin:0;padding:0;border:0;background:none;color:var(--accent);font:600 var(--chrome-strong)/1.3 var(--ui)}
 #copy.drug-index .drug-letter-heading{margin:10px 0 0}
-
-/* ---------- Inline unplaced saved-highlights notice ---------- */
 
 /* ---------- Weak concepts, Mistake cards & Start today ---------- */
 #mcqViewport .weak-concepts-page{display:grid;gap:8px;min-inline-size:0}
@@ -894,8 +828,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
 /* Reserve the right edge for the scroll controls on wide screens. */
 @media(min-width:1200px) {
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
-}
-@media(max-width:899px) {
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
 #reader #copy :is(h3,h4):not(summary *) {margin-block-start:1.5em}
@@ -1066,17 +998,38 @@ body {background:var(--page);color:var(--ink)}
 #library .search-snippet mark{color:var(--hl-ink);background:var(--hl-yellow)}
 #library .search-table-caption{white-space:normal;overflow-wrap:anywhere}
 #library #chapterRows,#library #offSyllabusRows{padding:0;margin:0;list-style:none;background:transparent;border:0;box-shadow:none}
-#library :is(#chapterRows,#offSyllabusRows) .library-row{display:block;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent}
-#library :is(#chapterRows,#offSyllabusRows) .library-row[hidden]{display:none}
-#library #chapterRows .library-row>.chapter-name{display:grid!important;align-items:center;gap:10px;
-  box-sizing:border-box;padding:12px 0!important;line-height:1.35;border:0;background:transparent;box-shadow:none;text-decoration:none}
-#library .chapter-name .chapter-row-context{min-inline-size:0;color:var(--muted);font:400 var(--type-small)/1.3 var(--ui);font-variant-numeric:tabular-nums}
-#library .chapter-name .chapter-row-context:empty{display:none}
-#library .chapter-name:has(.chapter-row-context:empty){grid-template-columns:minmax(0,1fr) auto!important}
-#library .chapter-name .chapter-row-body{display:grid;gap:5px}
-#library #chapterRows .chapter-row-title{display:block;color:var(--ink);font:600 var(--type-body)/1.35 var(--ui)}
-#library #chapterRows .library-status{margin:0;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
-#library #chapterRows [data-weak] .library-status::before{display:inline-block;inline-size:6px;block-size:6px;margin-inline-end:6px;border-radius:50%;background:currentColor;vertical-align:middle}
+/* Chapters, including the rows inside the off-syllabus group. */
+#library #chapterRows{height:auto;max-height:none;overflow:visible}
+#library #chapterRows .library-row{
+  display:block;position:relative;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);
+  border-radius:0;background:transparent;line-height:1.45;overflow-wrap:normal;align-items:center
+}
+#library #chapterRows .library-row[hidden]{display:none}
+#library #chapterRows .library-row[data-current-chapter]{background:var(--accent-soft)}
+#library #chapterRows .library-row>.chapter-name{
+  display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;align-self:stretch;gap:10px;
+  box-sizing:border-box;min-inline-size:0;inline-size:100%;padding:12px 0;border:0;background:transparent;
+  font:600 var(--type-body)/1.35 var(--ui);color:var(--ink);text-align:start;text-decoration:none;
+  white-space:normal;overflow:visible;box-shadow:none
+}
+@media(max-width:999px),(pointer:coarse){
+  #chapterRows .chapter-name{align-content:center}
+}
+#library #chapterRows .chapter-row-context{
+  position:relative;display:grid;place-items:center;min-inline-size:0;width:38px;height:38px;
+  color:var(--ink);font:600 var(--type-small)/1 var(--ui);font-variant-numeric:tabular-nums;letter-spacing:.035em
+}
+#library #chapterRows .chapter-row-body{display:grid;gap:5px}
+#library #chapterRows .chapter-row-title{
+  display:block;white-space:normal;overflow-wrap:break-word;word-break:normal;
+  color:var(--ink);font:600 var(--type-body)/1.35 var(--ui)
+}
+#library #chapterRows .library-status{display:block;margin:0;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
+#library #chapterRows .library-status:empty{min-block-size:1lh}
+.chapter-row-context .chapter-ring{position:absolute;inset:0;width:100%;height:100%}
+.chapter-ring .mini-value{stroke-dasharray:var(--chapter-progress,0) 100;transition:stroke-dasharray .65s ease-out}
+.chapter-row-context>span{display:inline-grid;place-items:center}.chapter-row-context>span>.ic{width:15px;height:15px}
+@media(prefers-reduced-motion:reduce){.chapter-ring .mini-value{transition:none}}
 #library #offSyllabusGroup{display:block;list-style:none}
 #library #offSyllabusGroup[hidden]{display:none}
 #library #offSyllabusGroup>details>summary{min-height:48px;align-content:center;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui)}
@@ -1091,23 +1044,15 @@ body.mark-bar-open #readerScroll{scroll-padding-block-end:calc(var(--tabs-height
 #copy.drug-index .drug-entry .drug-class {color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
 @media(min-width:900px) {
   #desk.page,#library.page{padding-block-start:calc(var(--active-header-height,52px) + 28px)}
-  #library #chapterRows .chapter-name{min-height:68px!important}
 }
 
 body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 12px)}
-#library #chapterRows .library-row .chapter-row-context{float:none;}
 body #chapterHeader button.nav-trail-btn[hidden]{display:none!important}
 #copy.drug-index #drugResults .drug-entry>summary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px;padding-block:10px}
 #copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:600 var(--type-body)/1.3 var(--ui)}
 #copy.drug-index #drugResults .drug-entry>summary>.drug-class{grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
 body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 var(--ui)}
 
-/* The same labels, row heights and interactive shape on the dashboard, chapters and tests. */
-#library #chapterRows .library-row>.chapter-name{grid-template-columns:38px minmax(0,1fr)!important}
-#library #chapterRows .library-row .chapter-row-context{margin:0;color:var(--ink);font:600 var(--type-small)/1 var(--ui)}
-#library #chapterRows .library-row>.chapter-name::before,#library #chapterRows .library-row>.chapter-name::after{content:none!important}
-#library #chapterRows .chapter-name :is(.chapter-row-context,.chapter-row-body){grid-row:1}
-#library #chapterRows .chapter-row-body{grid-column:2}
 body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findToggle{display:none!important}
 
 body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!important}
@@ -1116,7 +1061,6 @@ body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!im
 
 #chapterHeader:has(.nav-trail-btn:not([hidden])){min-block-size:50px!important;height:auto!important}
 #copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
-#library .chapter-name[aria-current=page]{border-color:var(--control)}
 body #reader #copy h1,body #reader #copy h1 [data-unit] {font-size:var(--type-title)!important;font-weight:600}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!important}
 
@@ -1148,7 +1092,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #desk .practice-due {
   display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
   height:auto;block-size:auto;min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
-#panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
 }
 #desk .practice-due {margin:0;text-decoration:none}
 #desk #homeKeyNumbers[hidden] {display:none!important}
@@ -1165,11 +1108,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 .mini-track,.mini-value{fill:none;stroke-width:2}
 .mini-track{stroke:var(--control);opacity:.55}
 .mini-value{stroke:var(--accent);stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
-#library #chapterRows .library-row .chapter-row-context{position:relative;width:38px;height:38px;display:grid!important;place-items:center;background:transparent;border-radius:50%}
-.chapter-row-context .chapter-ring{position:absolute;inset:0;width:100%;height:100%}
-.chapter-ring .mini-value{stroke-dasharray:var(--chapter-progress,0) 100;transition:stroke-dasharray .65s ease-out}
-.chapter-row-context>span{display:inline-grid;place-items:center}.chapter-row-context>span>.ic{width:15px;height:15px}
-@media(prefers-reduced-motion:reduce){.chapter-ring .mini-value{transition:none}}
 #panel[open][data-primary=true]>[data-pane=tools]:not([hidden]){padding-block-start:calc(var(--active-header-height,48px) + 4px);gap:12px}
 #panel [data-pane=tools] .settings-appearance>h2{margin:0;font:600 var(--type-body)/1.45 var(--ui)}
 #chapterHeader[data-tab-root]>:is(.library-header,.nav-page-title){flex:1}
@@ -1196,7 +1134,6 @@ body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {c
 #panel [data-pane=practice] .practice-grid>.practice-due strong {display:block}
 #panel [data-pane=practice] .practice-grid>.practice-due strong>.ic {display:block;margin:0 auto 2px}
 #panel [data-pane=practice] .practice-due:is(a,button) {text-decoration:none}
-#library #chapterRows .library-row>.chapter-name {inline-size:100%;min-block-size:62px!important}
 
 /* Action hierarchy across the reader, question bank and exam modes. */
 body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
@@ -1222,7 +1159,6 @@ body #bottomSlot #appTabs button {position:relative}
 body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
 
 body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
-body #chapterRows{height:auto;max-height:none;overflow:visible}
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport .topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}
@@ -1521,7 +1457,6 @@ body #panel[open][data-primary=true] .settings-controls {
 }
 body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
 #whatsNewList {width:100%}
-#library #chapterRows [data-weak] .library-status::before {content:none}
  #tableViewer .table-scroll {touch-action:pan-x pan-y;min-block-size:0;padding:8px}
  #tableViewer header {flex:none}
  #tableViewer[data-layout=grid] thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
@@ -1953,25 +1888,25 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
 /* css/content-blocks.css */
-/* Reading content shared by chapters, explanations, references and the guide. */
+/* Reading content shared by chapters, explanations, references and the syllabus. */
 :is(#copy,.mcq-explanation) :is([data-marked],.hl-range) {cursor:pointer}
 :root {
   --reading-inset:5px;--note-bar:3px;
   --citation-size:max(10.5px,calc(var(--type-body) * .65));
   --figure-citation-size:max(calc(var(--citation-size) + 1px),calc(var(--type-body) * .8));
 }
-:is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent, .guide-content) {
+:is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent) {
   --content-text:400 var(--type-body)/1.5 var(--reading);
   --content-caption:400 max(13px,var(--type-small))/1.5 var(--reading);
 }
-:is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent, .guide-content)
+:is(#reader #copy, #cramBody, .mcq-explanation, #syllabusContent)
   :is(p,li):not(.meta,.reading-sources,.eyebrow,.directory-source,.mcq-source-row,.memory-aid-source) {
   line-height:1.5;
 }
-:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent,.guide-content) li {
+:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent) li {
   overflow-wrap:break-word;
 }
-:is(#syllabusContent,.guide-content) :is(p,li) {font:var(--content-text);margin-block:0 .55em}
+#syllabusContent :is(p,li) {font:var(--content-text);margin-block:0 .55em}
 #syllabusContent {padding-block:8px 16px}
 #syllabusContent :is(h2,h3) {font:600 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
 #syllabusContent :is(ul,ol) {margin-inline:0;padding-inline-start:1.5em;list-style-position:outside}
@@ -2005,20 +1940,19 @@ html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   }
 }
 /* Shared captions and source lists. */
-body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusContent,.guide-content)
+body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusContent)
   :is(figcaption,.book-media-caption,.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
       .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
   font:var(--content-caption)!important;
   color:var(--muted);
   overflow-wrap:anywhere;
 }
-:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent,.guide-content) figcaption {
+:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent) figcaption {
   margin-block-start:.4em;
 }
-.guide-content figcaption {padding-inline:8px;padding-block-end:6px}
 
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
-body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,.guide-content,#syllabusContent)
+body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
@@ -2083,16 +2017,16 @@ body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .
 body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {display:none}
 
 /* Text tables and key-number tables use the same cell rhythm and zebra striping. */
-:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,.guide-content) table {
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody) table {
   border-collapse:separate;
   border-spacing:0;
 }
-:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,.guide-content) :is(td,th) {
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody) :is(td,th) {
   border-block-end:1px solid var(--rule);
   vertical-align:top;
   text-align:start;
 }
-:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody,.guide-content) tbody tr:nth-child(even)>* {
+:is(.reading-copy,.mcq-explanation,#tableViewer,#cramBody) tbody tr:nth-child(even)>* {
   background-color:var(--soft);
 }
 @media (min-width:900px) {
@@ -2121,10 +2055,6 @@ body #reader .reading-finished .reading-end-link {
   border:0;border-radius:0;background:none;box-shadow:none;color:var(--accent);
   font:500 var(--type-control)/1.35 var(--ui);text-align:start;text-decoration:underline;
   text-underline-offset:.16em;
-}
-#guideSectionsButton .ic {
-  inline-size:22px;block-size:22px;fill:none;stroke:currentColor;stroke-width:1.7;
-  stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;
 }
 /* One quiet select everywhere (Exam sitting, sort, track, size): words, a small chevron, a hairline, no grey box. */
 body :is(#mcqViewport,#statsViewport,#reader,#library,#flashcardView,#panel) select {
