@@ -1059,11 +1059,12 @@ window.HazzardMCQ = (() => {
   // Count a committed attempt once by event ID. Repeating a question adds a review, never another first answer.
   // All practice today, Progress and the day's set read the same Israeli-day entries.
   let attemptsCache;
-  function dayAttempts(day){
+  const noAttempts=()=>({answered:0,new:0,firstRight:0,reviews:0});
+  function dayAttempts(day,countsOnly=false){
     const log=rawValue(LOG_KEY,validLog,emptyLog);
-    if(attemptsCache?.log===log&&attemptsCache.day===day&&attemptsCache.aliases===aliases)return attemptsCache;
-    const today=new Map(),attempted=new Set(),undone=new Set();
-    let n=0,fresh=0,firstRight=0;
+    if(attemptsCache?.log===log&&(countsOnly||attemptsCache.day===day)&&attemptsCache.aliases===aliases)return attemptsCache;
+    // Pace needs counts across several days. Only the open day needs the individual attempts.
+    const today=new Map(),attempted=new Set(),undone=new Set(),byDay=new Map();
     for(const [id,entries] of Object.entries(mergeLog(emptyLog(),log).items)){
       // A fixed Today set contains reviews. The daily first-try score instead
       // follows the first committed answer per ID, across all sets and retries.
@@ -1072,16 +1073,20 @@ window.HazzardMCQ = (() => {
         if(e[4]!=='answer')continue;
         if(e[5]){undone.add(id);continue;}
         attempted.add(id);
-        if(HazzardReview.day(e[0]*60000)!==day)continue;
+        const date=HazzardReview.day(e[0]*60000);
+        if(!byDay.has(date))byDay.set(date,noAttempts());
+        const counts=byDay.get(date);
+        counts.answered++;
+        if(e===first){counts.new++;if(e[1]==='c')counts.firstRight++;}
+        else counts.reviews++;
+        if(date!==day)continue;
         if(!today.has(id))today.set(id,[]);
         today.get(id).push(e);
-        if(e===first){fresh++;if(e[1]==='c')firstRight++;}
-        n++;
       }
     }
-    return attemptsCache={log,day,aliases,today,attempted,undone,counts:{answered:n,new:fresh,firstRight,reviews:n-fresh}};
+    return attemptsCache={log,day,aliases,today,attempted,undone,byDay,counts:byDay.get(day)||noAttempts()};
   }
-  const answeredToday=(day=HazzardReview.day())=>dayAttempts(day).counts;
+  const answeredToday=(day=HazzardReview.day())=>dayAttempts(day,true).byDay.get(day)||noAttempts();
   function dailyScore(counts){
     // A damaged history should not prevent the completed set itself from opening.
     if(counts===undefined)try{counts=answeredToday();}catch{return '';}
