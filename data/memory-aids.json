@@ -10193,7 +10193,8 @@
           {
             "title": "",
             "items": [
-              "Trap: brisk walking or cycling does not raise bone density; progressive lower-limb resistance training does."
+              "Trap: brisk walking or cycling does not raise bone density; progressive lower-limb resistance training does.",
+              "Severe vitamin D deficiency may be treated with vitamin D2 50,000 IU weekly for 8 to 12 weeks, then vitamin D3 800 to 1000 IU daily. Supplements should raise 25-hydroxyvitamin D to approximately 30 ng/mL (75 nmol/L) and maintain it at this level."
             ]
           }
         ],
@@ -19873,7 +19874,8 @@
               "STARS/ROSEL trap: SBRT beat lobectomy on 3-year survival in operable patients, but the trials were small and the gap may reflect surgical deaths; surgery stays standard ([p. 1426](?chapter=91#p1426)).",
               "Adjuvant chemotherapy helps stage II most; its trials had median age 60–65 and excluded people ≥75; given late after a slow recovery it still works; there are no data for it after SBRT ([p. 1426](?chapter=91#p1426)).",
               "Postoperative radiation only for a positive margin; in N2 disease Lung ART showed more cardiopulmonary toxicity and no survival gain ([p. 1426](?chapter=91#p1426)).",
-              "Stage III: chest-wall T3 → assess for surgery; N2 → usually no upfront surgery; concurrent chemoradiation for the fit, with more esophagitis and neutropenia ([p. 1426](?chapter=91#p1426))."
+              "Stage III: chest-wall T3 → assess for surgery; N2 → usually no upfront surgery; concurrent chemoradiation for the fit, with more esophagitis and neutropenia ([p. 1426](?chapter=91#p1426)).",
+              "Trap: with contralateral hilar or mediastinal nodal disease, more functionally fit patients are usually offered definitive concurrent chemoradiation, not surgery."
             ]
           }
         ],
@@ -21362,7 +21364,8 @@
             "items": [
               "Amiodarone can cause destructive thyroiditis (corticosteroids) or excess synthesis in nodular or Graves glands (methimazole); because the two are hard to separate, both may be started while amiodarone usually continues.",
               "Dopamine, glucocorticoids, octreotide, and bexarotene lower pituitary thyroid-stimulating hormone (TSH) secretion, whereas lithium alters gland secretion, tamoxifen raises thyroxine-binding globulin (TBG), and sertraline speeds hepatic clearance.",
-              "In nonthyroidal illness, low triiodothyronine (T3) comes first (reverse T3 rises but need not be measured), then low free thyroxine (T4) and mildly low TSH; withhold hormone replacement and recheck as an outpatient after recovery, when a transient TSH rise is expected."
+              "In nonthyroidal illness, low triiodothyronine (T3) comes first (reverse T3 rises but need not be measured), then low free thyroxine (T4) and mildly low TSH; withhold hormone replacement and recheck as an outpatient after recovery, when a transient TSH rise is expected.",
+              "Estrogens, tamoxifen and acute hepatitis raise thyroxine-binding globulin. A normally functioning thyroid compensates and keeps free hormones stable, but total thyroxine (T4) may change."
             ]
           }
         ],
@@ -21745,7 +21748,8 @@
               "Avoid glyburide (long half-life); no sulfonylurea in kidney or liver failure; thiazide plus sulfonylurea risks hyponatremia; never repaglinide with gemfibrozil; no thiazolidinedione in heart failure.",
               "Linagliptin is the dipeptidyl peptidase-4 inhibitor with no renal dose change; glucagon-like peptide-1 agonists and SGLT-2 inhibitors carry heart and kidney benefit (2023, 2024 exams).",
               "Postoperative confusion on an SGLT-2 inhibitor: think drug-related ketoacidosis (2020 exam).",
-              "Symptomatic hyperglycemia in dementia: start once-daily basal insulin; age or dementia is no reason to withhold it (2023 exam)."
+              "Symptomatic hyperglycemia in dementia: start once-daily basal insulin; age or dementia is no reason to withhold it (2023 exam).",
+              "Simplifying mealtime insulin in older patients with type 2 diabetes: at 10 units a dose or less, stop it and add a noninsulin agent. Above 10 units a dose, cut the dose by 50% and add a noninsulin agent."
             ]
           }
         ],
@@ -24091,7 +24095,8 @@
               "סדר הייצוג: מיופה כוח שנכנס לתוקף או אפוטרופוס קודמים; מקבל החלטות זמני רק בהיעדרם ובטיפול דחוף.",
               "קדימות למקבל החלטות זמני: בן זוג, ילד, הורה, אח — אלא אם נקוב שם בייפוי כוח שהופקד וטרם נכנס לתוקף או בהנחיות מקדימות.",
               "מלכודת (נשאל 2024, 2026): בטיפול דחוף בבית חולים לא מחכים לאישור האפוטרופוס הכללי — מיופה הכוח מציג את המסמך ומתחייב לפעול מולו.",
-              "מלכודת: ייפוי כוח מתמשך אינו מסמיך לפעול לפי חוק החולה הנוטה למות, ומקבל החלטות זמני אינו מסמיך לאשפוז פסיכיאטרי."
+              "מלכודת: ייפוי כוח מתמשך אינו מסמיך לפעול לפי חוק החולה הנוטה למות, ומקבל החלטות זמני אינו מסמיך לאשפוז פסיכיאטרי.",
+              "בני המשפחה רשאים להסכים על מקבל החלטות זמני שלא לפי סדר הקדימויות, ובלבד שהסכימו הקודמים לו בסדר ובני המשפחה באותו מדרג."
             ]
           }
         ]
@@ -24108,7 +24113,8 @@
               "ייפוי כוח לפי חוק זה הוא מסמך נפרד מייפוי כוח מתמשך; העדים אינם מיופי הכוח ואין להם עניין בממנה.",
               "מלכודת: הנחיות מקדימות שפג תוקפן אינן מחייבות, אך הרופא האחראי חייב לעיין בהן.",
               "רציף — לא מפסיקים; מחזורי — רשאים לא לחדש; הקלת כאב וסבל מותרת גם בסיכון סביר לחיים.",
-              "בקיהיון אין מונעים הזנה בגלל הירידה הקוגניטיבית לבדה: האכלה פומית איטית קודמת, PEG (גסטרוסטומיה אנדוסקופית מלעורית) עדיף על זונדה קבועה, ולא מתקינים PEG במחלה חריפה או בשלב סופי."
+              "בקיהיון אין מונעים הזנה בגלל הירידה הקוגניטיבית לבדה: האכלה פומית איטית קודמת, PEG (גסטרוסטומיה אנדוסקופית מלעורית) עדיף על זונדה קבועה, ולא מתקינים PEG במחלה חריפה או בשלב סופי.",
+              "במצב חירום רפואי של חולה בשלב סופי מותר להימנע מטיפול רפואי מציל חיים, אלא אם נודע למטפל כי נקבע שרצון החולה לקבל טיפול כזה. חולה בשלב סופי הוא מי שכשלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף אם יינתן לו טיפול, אינה עולה על שבועיים."
             ]
           }
         ]
@@ -24124,7 +24130,8 @@
             "items": [
               "מלכודת: ירידה תפקודית זמנית אינה סיווג סיעודי קבוע; במחלוקת על סיווג (למעט שיקומי) מכריע הגריאטר המחוזי.",
               "מלכודת: פצע לחץ, עיכוב דריכה זמני, זונדה או PEG וירידה קוגניטיבית עם יכולת לשתף פעולה אינם שוללים שיקום.",
-              "גמלת סיעוד (ביטוח לאומי): שש רמות; כ־392,000 מקבלים בסוף 2025, 95% מהסיעודיים מטופלים בבית, והקרן צפויה להתרוקן ב־2035 (מבקר המדינה, 2026)."
+              "גמלת סיעוד (ביטוח לאומי): שש רמות; כ־392,000 מקבלים בסוף 2025, 95% מהסיעודיים מטופלים בבית, והקרן צפויה להתרוקן ב־2035 (מבקר המדינה, 2026).",
+              "לסיעוד מורכב נדרש מטופל המוגדר סיעודי או תשוש נפש באופן קבוע. פצע לחץ בדרגה 3 או 4 הוא מצב מזכה. מזכים גם: עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך, בעיות נשימתיות הדורשות, למשל, טיפול קבוע בטרכאוסטומיה או הנשמה במכשיר (BIPAP) ללא טרכאוסטומיה, דיאליזה קבועה, ממאירות הדורשת טיפול אקטיבי ועירויי דם חוזרים לתקופה ממושכת בתדירות העולה על פעם בחודש. מזכה גם מצב בלתי יציב הדורש טיפול וניטור רפואי רצוף, כשלא נדרש אשפוז בבית חולים כללי. מטופל הזקוק להנשמה ממושכת במכשיר אינו מתאים."
             ]
           }
         ]
@@ -24155,7 +24162,8 @@
             "title": "",
             "items": [
               "עדכני (למ״ס, סוף 2025): כ־1,316,700 בני 65 ומעלה (13.3%); 83.3% מהנפטרים; כ־24% גרים לבד (נשים כ־32%, גברים כ־14%); 45.2% מהולכי הרגל שנהרגו.",
-              "שנות בריאות בגיל 65: נשים 11.0, גברים 11.7 — הנשים חיות יותר, הגברים בריאים יותר שנים."
+              "שנות בריאות בגיל 65: נשים 11.0, גברים 11.7 — הנשים חיות יותר, הגברים בריאים יותר שנים.",
+              "בגיל 85 ומעלה זכאים לגמלת סיעוד 70.2%: 63.0% מהגברים ו־74.6% מהנשים (סוף 2022). במוסד לטיפול ממושך שוהים רק 6.5% מבני 85 ומעלה."
             ]
           }
         ]
