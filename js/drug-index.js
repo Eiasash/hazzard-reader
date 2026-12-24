@@ -561,7 +561,11 @@ window.HazzardDrugs = (() => {
           fragment.append(batch);
         }
       }
-      if(selectedID)prepareJump(batchFor.get(selectedID));
+      if(selectedID){
+        const target=batchFor.get(selectedID);
+        if(target)prepareJump(target);
+        else status.textContent='This medicine could not be found in the list. '+status.textContent;
+      }
       results.replaceChildren(fragment);
       if(selected&&!restoreDrug)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
     }
