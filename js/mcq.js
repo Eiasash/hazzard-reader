@@ -1329,10 +1329,10 @@ window.HazzardAnswerHighlights = (() => {
       catch(error){HazzardHealth.error('highlight merge',error);throw Error('Answer highlights changed in another tab. Reopen the question.');}
     }
     HazzardStorage.setItem(KEY,JSON.stringify(out));
-    if(liveRaw&&localStorage.getItem(HazzardFlashcardReading.KEY)){
+    if(liveRaw&&localStorage.getItem(HazzardFlashcardStore.KEY)){
       const before=JSON.parse(liveRaw).items;
-      HazzardFlashcardReading.askKeep(Object.keys(before).filter(id=>!before[id].removed&&out.items[id]?.removed&&!keptIds?.has(id))
-        .map(id=>HazzardFlashcardReading.highlightId('bank','answer',id)));
+      window.HazzardFlashcardReading?.askKeep(Object.keys(before).filter(id=>!before[id].removed&&out.items[id]?.removed&&!keptIds?.has(id))
+        .map(id=>HazzardFlashcardStore.highlightId('bank','answer',id)));
     }
     dispatchEvent(new Event('hazzard-answer-highlights-change'));
   }

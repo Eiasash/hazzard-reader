@@ -1234,8 +1234,8 @@ function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,o
   Object.defineProperty(saved,'_baseRaw',{value:localStorage.getItem(key),configurable:true});
   if(!opts&&liveRaw&&localStorage.getItem(HazzardFlashcardStore.KEY)&&!HazzardStorage.blockedKeys().includes(key)){
     const before=JSON.parse(liveRaw),ch=key.slice('stage-a-highlights-v1:'.length);
-    const removed=['marks','ranges'].flatMap(kind=>Object.keys(before[kind]||{}).filter(id=>!out[kind]?.[id]).map(id=>HazzardFlashcardReading.highlightId(ch,kind,id))).filter(id=>!keptFlashIds?.has(id));
-    HazzardFlashcardReading.askKeep(removed);
+    const removed=['marks','ranges'].flatMap(kind=>Object.keys(before[kind]||{}).filter(id=>!out[kind]?.[id]).map(id=>HazzardFlashcardStore.highlightId(ch,kind,id))).filter(id=>!keptFlashIds?.has(id));
+    if(removed.length)window.HazzardFlashcardReading?.askKeep(removed);
   }
 }
 let syncedHighlightRaw=null;
