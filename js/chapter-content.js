@@ -139,6 +139,144 @@ function smoothPageMarkers(copy){
      }
    }
  }
+const COMP_STOP_WORDS=new Set([
+  'the','and','for','with','that','this','from','are','was','were','have','has','had','not','but','can','may','will','been','being',
+  'into','than','then','when','where','which','who','whom','whose','what','why','how','all','any','both','each','more','most','other',
+  'some','such','only','same','also','very','over','under','between','after','before','during','without','within','about','above',
+  'below','through','against','among','because','while','since','until','unless','though','although','however','therefore',
+  'patient','patients','older','adult','adults','person','persons','people','individual','individuals','clinical','study','studies',
+  'risk','disease','diseases','disorder','disorders','treatment','therapy','management','hazzard','chapter','page','pages'
+]);
+const compStem=w=>w.length<5?w:w.replace(/(?:ies|ied)$/,'y').replace(/(?:ing|ed|es|s|ly|tion|ment|ness)$/,'');
+function extractCompanionTokens(text,stripCites=false){
+  let clean=(text||'').replace(/(\d),(\d)/g,'$1$2');
+  if(stripCites)clean=clean.replace(/\b(?:ch(?:apter)?\.?\s*\d+|pp?\.?\s*\d+(?:\s*[–-]\s*\d+)?|\bp\d+\b)/gi,' ');
+  const nums=new Set(),rangeParts=new Set();
+  for(const m of clean.matchAll(/\b\d+(?:\.\d+)?\s*[–-]\s*\d+(?:\.\d+)?%?|\b\d+(?:\.\d+)?%?/g)){
+    const norm=m[0].replace(/\s*[–-]\s*/g,'-');
+    nums.add(norm);
+    if(norm.includes('-')){
+      for(const part of norm.replace(/%$/,'').split('-')){
+        if(part)rangeParts.add(part);
+        if(norm.endsWith('%'))rangeParts.add(part+'%');
+      }
+    }
+  }
+  const words=new Set(),strongWords=new Set(),stems=new Set();
+  for(const m of clean.matchAll(/[A-Za-z\u05d0-\u05ea]{3,}/gu)){
+    const raw=m[0],w=raw.toLowerCase();
+    if(COMP_STOP_WORDS.has(w))continue;
+    words.add(w);
+    if(w.length>=7||/^[A-Z]{2,}$/.test(raw))strongWords.add(w);
+    const st=compStem(w);
+    if(st.length>=4)stems.add(st);
+  }
+  return {nums,rangeParts,words,strongWords,stems};
+}
+function scoreCompanionCandidate(candText,candTokens,queryTokens,objRegexes){
+  let score=0;
+  for(const n of queryTokens.nums){
+    if(candTokens.nums.has(n)||candTokens.rangeParts.has(n))score+=6;
+  }
+  for(const rp of queryTokens.rangeParts){
+    if(!queryTokens.nums.has(rp)&&(candTokens.nums.has(rp)||candTokens.rangeParts.has(rp)))score+=2.5;
+  }
+  for(const w of queryTokens.words){
+    if(candTokens.words.has(w))score+=((queryTokens.strongWords.has(w)||candTokens.strongWords.has(w))?4:2);
+    else if(candTokens.stems.has(compStem(w)))score+=1.5;
+  }
+  for(const re of objRegexes)if(re.test(candText))score+=4;
+  return score;
+}
+
+// A printed page may contain several unrelated sections. Search only between
+// its two markers, with the same words and figures used by the desktop preview.
+function pagePassage(root,page,card,unit){
+  const walk=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT);
+  walk.currentNode=page;
+  const blocks=new Map();
+  while(walk.nextNode()){
+    const n=walk.currentNode;
+    if(n.matches('a.pg[data-page]'))break;
+    if(!n.matches('[data-unit],figure,.reading-table-frame,table')||
+       n.closest('[hidden],[data-reader-metadata],.read-references,.chapter-nav,.reading-source-former'))continue;
+    const block=n.closest('tr')||n.closest('p,li,h1,h2,h3,h4')||n;
+    if(card&&block.matches('table,.reading-table-frame:has(table)'))continue;
+    if(!blocks.has(block))blocks.set(block,n);
+    if(!card)break;
+  }
+  const first=blocks.values().next().value||page;
+  if(!card)return first;
+  const end=walk.currentNode.matches('a.pg')?walk.currentNode:null;
+  const inside=unit&&(page.compareDocumentPosition(unit)&Node.DOCUMENT_POSITION_FOLLOWING)&&
+    (!end||(unit.compareDocumentPosition(end)&Node.DOCUMENT_POSITION_FOLLOWING));
+  return bestCardBlock(blocks,card,inside?unit:null,page,end)||(inside?unit:first);
+}
+function bestCardBlock(blocks,card,unit,page,end){
+  const prompt=extractCompanionTokens(card.front,true),answer=extractCompanionTokens(card.back,true);
+  const lead=extractCompanionTokens(card.back.split(/[.;]/)[0],true);
+  let best=null,score=0;
+  for(const [block,start] of blocks){
+    // Do not use the other half of a paragraph spanning a print boundary.
+    const text=document.createRange();text.selectNodeContents(block);
+    if(page&&block.contains(page))text.setStartAfter(page);
+    if(end&&block.contains(end))text.setEndBefore(end);
+    const fragment=text.cloneContents();
+    for(const meta of fragment.querySelectorAll('[data-reader-metadata],button,.reading-source-former'))meta.remove();
+    for(const cell of fragment.querySelectorAll('td,th,br'))cell.after(' ');
+    const words=fragment.textContent,tokens=extractCompanionTokens(words);
+    const match=query=>scoreCompanionCandidate(words,tokens,query,[]);
+    const front=match(prompt),back=match(answer);
+    if(front+back<8||(!front&&back<12))continue;
+    const original=unit&&block.contains(unit);
+    // In a comparison table, discriminating terms on the front can name
+    // both choices. Match the lead of the answer as well as the question.
+    const rank=front*2+back+match(lead)+(original?1:0);
+    if(rank>score){score=rank;best=original?unit:start;}
+  }
+  return best;
+}
+function passageTarget(root,anchor,card=null){
+  if(!anchor)return null;
+  const byId=id=>root.querySelector('#'+CSS.escape(id));
+  // Published unit links work even if this reader never highlighted the unit.
+  // Personal marks have their own saved quote and are resolved before this.
+  const unit=card&&/^hl-u\d+$/.test(anchor)?root.querySelector('[data-unit="'+anchor.slice(3)+'"]'):null;
+  if(card?.studyReference&&root.dataset.chapterId===card.chapter+'s'&&!byId(anchor)){
+    if(unit)return unit;
+    // The edition of a study reference matters. Never infer a missing
+    // locator from a similar drug, condition or year elsewhere in Summary.
+    const label=card.studyReference.label.toLowerCase();
+    return searchBlocks(root,true).find(n=>!n.closest('[hidden],.study-test,.reading-sources,.reading-source-former,.section-sources,[data-reading-quick-only]')&&searchText(n).toLowerCase().includes(label))||null;
+  }
+  if(card&&/^hl-u\d+$/.test(anchor)){
+    const page=card.page&&byId('p'+card.page);
+    return page?pagePassage(root,page,card,unit):unit;
+  }
+  let target=byId(anchor);
+  if(!target&&/^book-(?:table|figure)-\d+-\d+[a-z]$/i.test(anchor))target=byId(anchor.slice(0,-1));
+  if(!target&&/^book-(?:table|figure)-\d+-\d+$/i.test(anchor))target=byId(anchor+'a');
+  if(!target&&anchor.startsWith('exam-')){
+    const page=anchor.match(/(?:^|-)p(\d+)(?:-|$)/);
+    if(page)target=byId('p'+page[1]);
+  }
+  if(!target)return null;
+  if(target.matches('a.pg'))return pagePassage(root,target,card);
+  if(target.matches('.law-lesson'))return target.querySelector('h2')||target;
+  if(target.matches('span[id]:empty,[data-reader-metadata="exam"],[data-reader-metadata="navigation"],[data-reader-metadata="alias"],.exam-passage-target')&&!target.textContent.trim()){
+    const parent=target.closest('[data-unit],figure,td,th');
+    if(parent)return parent;
+    if(target.previousElementSibling?.matches('a.pg'))return pagePassage(root,target.previousElementSibling,card);
+    const walk=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT);
+    walk.currentNode=target;
+    while(walk.nextNode()){
+      const node=walk.currentNode;
+      if(node.matches('a.pg'))break;
+      if(node.matches('[data-unit],figure,table')&&!node.closest('[data-reader-metadata],[hidden]'))return node;
+    }
+  }
+  return target;
+}
 function searchBlocks(root,allModes=false){return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,summary')].filter(n=>(allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])')&&!n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n))}
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
 function prepareChapterText(article,id,layout){
@@ -1032,6 +1170,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

@@ -11,7 +11,8 @@
 .section-picker-list { list-style: none; padding: 0; margin: 0; }
 #panel[data-current-pane="contents"] .dialog-head {touch-action:none}
 .section-picker-list .reader-section-link:focus-visible {outline-offset:-2px}
-.section-picker-list :is(li,.section-group-head):has(> .reader-section-link.is-active),
+.section-picker-list .section-group-head:has(> .reader-section-link.is-active),
+.section-picker-list .reader-section-link.is-active,
 #readerSectionOutline .reader-section-link.is-active {
   background: var(--accent-soft);
 }
@@ -104,9 +105,8 @@
 .section-group.is-open > .section-group-head > .section-group-toggle::before { transform: rotate(45deg); }
 .section-group-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .section-group-children { list-style: none; margin: 0; padding: 0; }
-.section-group-children .reader-section-link > bdi {
-  margin-inline-start:1.2em;
-}
+.section-group-children .reader-section-link > bdi,
+:is(#panel,#readerSectionOutline) .section-group-children .section-group-children {margin-inline-start:1.2em}
 @media (min-width: 1200px) {
   #readerSectionOutline .section-group-children { overflow: visible; padding: 0; min-height: auto; }
   #readerSectionOutline .section-group-toggle { inline-size: 44px; padding: 0; }

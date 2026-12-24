@@ -871,7 +871,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   function sourceLinkLabel(label,he){
     const text=String(label||'Book passage');
     if(!he)return text.replace(/^Open (?:book passage · )?/,'').replace(/^[a-z]/,c=>c.toUpperCase());
-    return text.replace(/^Open law text$/,'טקסט המקור').replace(/^Open cited source$/,'המקור המצוטט')
+    return text.replace(/^Open cited source$/,'המקור המצוטט')
       .replace(/^Chapter summary$/,'סיכום הפרק').replace(/^Read chapter (\d+)$/,'לקריאה בפרק $1')
       .replace(/^(?:Open (?:book passage · )?|Teaching passage · )?p\. /,'עמ׳ ').replace(/^Teaching passage · /,'קטע מהספר · ')
       .replace(/^Open Table /,'טבלה ').replace(/^Open Figure /,'איור ')

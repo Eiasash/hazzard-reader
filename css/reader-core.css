@@ -922,7 +922,8 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
 /* A chapter behind Questions keeps its original nodes but needs no layout. */
 #readerViewport:has(>#mcqViewport:not([hidden])) > #readerScroll > #reader,
 #readerScroll[data-pending-layout] > #reader {content-visibility:hidden}
-#readerScroll #copy[data-restoring-place] {opacity:0;pointer-events:none}
+/* Keep hit testing available to the saved-line resolver during layout. */
+#readerScroll #copy[data-restoring-place] {opacity:0}
 /* css/reader-theme.css */
 /* One scale for the reader and its standalone pages, including text-size preferences. */
 :root{

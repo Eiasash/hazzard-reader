@@ -700,7 +700,9 @@ function renderScreen(state,snap=null){
     if(id==='reader'&&!readerScroll.hasAttribute('data-pending-layout'))scrollReadingTo(lastReaderY);
     if(id!=='library')window.scrollTo(0,snap?.windowY??state?.hazzardWindowY??0);
   }
-  syncTabs();syncMarkingUI();updateStorageNotice();viewport();return paneReady;
+  syncTabs();
+  if(changed&&id!=='reader')syncHeaderHeight();
+  syncMarkingUI();updateStorageNotice();viewport();return paneReady;
 }
 function navigateUI(id,pane=null,find=false,replace=false,extraState={}){
   if(closingHistory)return;
@@ -1129,7 +1131,7 @@ function rememberTabVisit(snapshot){
   const rememberNext=!panel.open&&cid==='bank'&&batch&&!batch.overdue&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem');
   HazzardScreenResume.rememberTab(key,snapshot,rememberNext);
 }
-function restoreTabViewport(visit){
+function restoreTabViewport(visit,snapshot){
   if(!visit)return;
   const pane=tabSurface();
   if(pane&&visit.openGroups?.length)for(const el of pane.querySelectorAll('details')){
@@ -1143,7 +1145,7 @@ function restoreTabViewport(visit){
   // Resuming a saved position is navigation, not a downward swipe.
   if(pane)scrollPositions.set(pane,{y:pane.scrollTop,from:pane.scrollTop});
   scrollPositions.set(document.scrollingElement,{y:scrollY,from:scrollY});
-  setHeaderHidden(false);
+  setHeaderHidden(pane===readerScroll&&pane.scrollTop>0&&snapshot?.topBarHidden===true);
 }
 function openTabVisit(visit){
   if(typeof visit?.href!=='string')return false;
@@ -1670,6 +1672,9 @@ document.addEventListener('keydown',event=>{
 },true);
 let lastHeaderHeight=0,lastFindBarHeight=0;
 function syncHeaderHeight(entries){
+  // Sections hides the chapter tabs temporarily. Leave the reading inset
+  // alone so neither opening the sheet nor Back displaces the paragraph.
+  if(lastHeaderHeight&&panel.open&&panel.dataset.currentPane==='contents')return;
   const entryH=Array.isArray(entries)&&entries[0]?.borderBoxSize?.[0]?.blockSize;
   const h=Math.round(Number.isFinite(entryH)?entryH:chapterHeader.offsetHeight);
   if(h>0&&h!==lastHeaderHeight){lastHeaderHeight=h;document.documentElement.style.setProperty('--active-header-height','calc('+h+'px + var(--reader-offline-band,0px))');}
@@ -2626,7 +2631,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(readingChapterId(context))lastChapterContext=baseChapterId(context);
   const screen=settings?tabDestinations.settings:tabDestinations[tab]||[opensOnHome?'desk':'reader',hub?'practice':null];
    currentMode=launchParams.get('view')==='questions'?'questions':/^(?:\d+s|laws|articles)$/.test(routeChapter)||harrisonLesson(routeChapter)?'study':'read';
-  chapterHeader.classList.toggle('study-header',!opensOnHome&&!stats&&/^(?:\d+s?|laws?|articles)$/.test(routeChapter));
   const pane=launchParams.get('panel')||screen[1];
   const questions=!opensOnHome&&!stats&&(currentMode==='questions'||['bank','mock'].includes(routeChapter));
   const books=!opensOnHome&&!stats&&readingChapterId(routeChapter);
@@ -2814,7 +2818,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   activeURL=url.href;syncQuestionReturn();syncTabs();syncMarkingUI();viewport();
   if(state?.hazzardTabReturn){
     const question=activeSnap?.mcq?.question;
-    if(!question||question===$('#mcqViewport [data-bank-id]')?.dataset.bankId)restoreTabViewport(state.hazzardTabReturn);
+    if(!question||question===$('#mcqViewport [data-bank-id]')?.dataset.bankId)restoreTabViewport(state.hazzardTabReturn,activeSnap);
     HazzardScreenResume.drop('hazzardTabReturn');
   }
   delete readerScroll.dataset.pendingLayout;

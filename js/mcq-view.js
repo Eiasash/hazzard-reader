@@ -428,7 +428,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!q)return null;
       const ref=evidence.questions[q.id],practice=practicePage(q);
       const resolved=HazzardEvidence.resolveReferenceTarget(q,ref,bookChapters,practice);
-      let {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks}=resolved;
+      const {readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks}=resolved;
       const assigned=ref?.chapters?.length?ref.chapters.map(String):(q.chapter!=null?[String(q.chapter)]:[]);
       const isArticleItem=q.source!=='harrison-rq'&&(q.chapter==='articles'||/^ima-harrison-/.test(String(q.chapter||''))||(articleIds.has(q.id)&&!(ref?.chapters?.length)&&!(q.kind==='practice'&&/^\d+$/.test(String(q.chapter??'')))));
       const parsedChapters=(parsed?.ranges||[]).map(r=>r.chapter).filter(Boolean);
@@ -436,10 +436,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       let studyHref=HazzardEvidence.summaryTarget(q,{chapters:studyCandidates,readPage,pages:[...new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet||[])])],
         passages:evidence.studyPassages||{},harrison:harrisonSummaries,ref});
       let studyLabel=studyHref.includes('#study-target')?'Summary passage':'Chapter summary';
-      if(!readHref&&(q.chapter==='law'||lawIds.has(q.id))){
-        readHref='?chapter=law&examBack=1';refLinkHref=readHref;readLabel='Open law text';
-        if(!studyHref){studyHref='?chapter=laws&examBack=1';studyLabel='Chapter summary';}
-      }
+      // Keep the directory for Saved reading. Only questionLinks can identify
+      // the law or article lesson behind an otherwise unanchored reference.
+      if(!studyHref&&!readHref&&(q.chapter==='law'||lawIds.has(q.id)))studyHref='?chapter=laws&examBack=1';
       if(!studyHref&&isArticleItem){studyHref='?chapter=articles&examBack=1';studyLabel='Chapter summary';}
       return {sourceChapter:q.chapter,readHref,refLinkHref,readChapter,readPage,readAnchor,readLabel,isBookPage,isChapterOnly,hasRelatedTeaching,parsed,extraReadLinks,studyHref,studyLabel,supportOnly:!!practice?.support};
     }
