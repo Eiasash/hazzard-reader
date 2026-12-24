@@ -331,12 +331,20 @@ const readerQuestionNames=url=>{
 };
 // Read the saved route once for every class of preload. The application
 // validates the durable record by the same rule after storage is ready.
-const readerLaunchRecord=record=>typeof record?.url==='string'&&/^\?[^#]*[a-z]/i.test(record.url)&&!/[?&]panel=/.test(record.url)?record:null;
+// A killed sheet should reopen its underlying screen, even when the last reading place is a different tab.
+function readerLaunchRecord(record){
+  if(typeof record?.url!=='string'||!/^\?[^#]*[a-z]/i.test(record.url))return null;
+  const saved=new URL(record.url,location.href);
+  if(!saved.searchParams.has('panel'))return record;
+  saved.searchParams.delete('panel');
+  saved.searchParams.delete('find');
+  return {...record,url:(saved.search||'?home=1')+saved.hash};
+}
 const readerEntry=new URL(location.href);
 if(!location.search&&!location.hash){
   try{
-    const last=JSON.parse(localStorage.getItem('hazzard-last-screen-v1')||'null');
-    if(readerLaunchRecord(last)){
+    const last=readerLaunchRecord(JSON.parse(localStorage.getItem('hazzard-last-screen-v1')||'null'));
+    if(last){
       const saved=new URL(last.url,readerEntry);
       readerEntry.search=saved.search;readerEntry.hash=saved.hash;
     }
