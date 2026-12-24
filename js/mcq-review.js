@@ -60,8 +60,8 @@ window.HazzardReview = (() => {
   function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error('Review queue could not be saved');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
   // Older review rows have no grade timestamp. Their checked answer supplies it.
-  function withGradeTime(r,answer){
-    if(!r)return null;
+  function withGradeTime(r,answer,q){
+    if(!r||q&&HazzardChanged.rewritten(q,answer))return null;
     return r.gradedAt!==undefined?r:{...r,gradedAt:answer?.checked?answer.at:0};
   }
   function examDayAnswers(today,exam=window.HazzardPlan?.examDate()){
@@ -92,8 +92,8 @@ window.HazzardReview = (() => {
   }
   // overdue: only the questions due before today.
   function due(v=read(),today=day(),overdue=false){
-    const exam=window.HazzardPlan?.examDate(),answers=examDayAnswers(today,exam),serve=HazzardMCQ.servable();
-    return Object.entries(v.items).map(([id,r])=>{
+    const exam=window.HazzardPlan?.examDate(),answers=HazzardMCQ.readStore().answers,serve=HazzardMCQ.servable();
+    return Object.entries(v.items).filter(([id])=>!window.HazzardChanged?.rewritten({id},answers[id])).map(([id,r])=>{
       const s=scheduled(r);
       return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
     }).filter(([id,r])=>serve({id})&&r.active&&(overdue?r.due<today:r.due<=today))

@@ -920,7 +920,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             const committed=prior.previouslyMissed?state:grade(q,prior.selected,at,prevAns);
             grades[id]=committed;draft.answers[rawId]=committed;
             if(!isScoredMockQuestion(q))continue;
-            const prevRev=HazzardReview.withGradeTime(review.items[id],prevAns),correct=(q.accepted||[q.c]).includes(prior.selected);
+            const prevRev=HazzardReview.withGradeTime(review.items[id],prevAns,q),correct=(q.accepted||[q.c]).includes(prior.selected);
             const unsure=!!prevRev?.unsure;
             review.items[id]=HazzardReview.result(prevRev,{correct,unsure},at);
             const log=logAction(q,'answer',crypto.randomUUID(),at,previousAnswers);
@@ -1999,7 +1999,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         try{
           baseStore=readStore(false);
           previousAnswer=currentAnswers(baseStore.answers)[q.id];
-          previousReview=HazzardReview.withGradeTime(HazzardReview.read().items[q.id],previousAnswer);
+          previousReview=HazzardReview.withGradeTime(HazzardReview.read().items[q.id],previousAnswer,q);
         }catch{refuse('The previous answer could not be read safely.');return;}
         // A storage event can still be queued when a second tab grades this same new question.
         const inBatch=inReviewBatch(q);
@@ -2017,7 +2017,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           HazzardStorage.setItem(KEY,JSON.stringify(merged));
           if(!persistedAnswer(q.id,nextState))throw Error('Answer not persisted');
           if(!annulledMock){
-            // Next keeps the normal schedule. A rewrite retains its earlier review history.
+            // A first grade on new wording starts with no earlier review interval.
             HazzardReview.set(q.id,HazzardReview.result(previousReview,{correct:isCorrect,unsure,review:inBatch&&!reviewBatch.next&&!todayRun}),inBatch?nextState:null,overdueMode?items:null);
           }
           if(mockMode&&paper){
