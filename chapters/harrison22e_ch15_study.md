@@ -121,7 +121,7 @@ Integrated **clinical decision pathways (CDPs)** combining clinical variables (t
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-891ca11c27d0cfbbf3df0573"><span>June 2026 Basic Q118</span> Chest-pain history feature lowering AMI likelihood (sharp/stabbing vs arm radiation or nausea) (pp. 105–106)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-869dc3c1df55e49dcae5adad"><span>June 2023 Basic Q144</span> Matching pain pattern to diagnosis (sudden back radiation + pulse deficit = acute aortic syndrome) (p. 103)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5d5cd6e47ac2df06"><span>Harrison Review</span> Feature decreasing AMI likelihood on Figure 15-2 (inframammary location)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-5d5cd6e47ac2df06"><span>Harrison Review</span> Exercise echocardiography for intermediate-risk chest pain with known obstructive CAD (pp. 108–109)</a></p>
 
 <details class="study-self-check" data-check-key="h15:recall-1"><summary>Why is pericarditis pain pleuritic and often referred to the trapezius ridge, and how does its ECG differ from STEMI?</summary>
 

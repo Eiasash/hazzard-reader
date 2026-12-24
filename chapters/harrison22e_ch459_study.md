@@ -109,8 +109,8 @@ In older patients receiving oncology immunotherapy, **immune checkpoint inhibito
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f2448541fe026f7c28b9ebe5"><span>June 2025 Q78</span> First-line test for chewing fatigue, dysphagia, weight loss, and diplopia (pp. 3626–3627)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-533583412fa06778cad38886"><span>September 2024 Q95</span> Initial diagnostic test for fatigable ptosis, diplopia, and jaw weakness (p. 3627)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5ca3f594502cdce2347b4070"><span>June 2023 Q27</span> Recommended assay for ptosis, dysarthria, and proximal weakness with normal brain CT (p. 3627)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8d86858d2e339756"><span>Harrison Review</span> Next-line thymectomy in generalized AChR-positive MG on pyridostigmine</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-848438cb54c8aaee"><span>Harrison Review</span> Most sensitive and specific initial diagnostic test for generalized MG</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8d86858d2e339756"><span>Harrison Review</span> Steroid-sparing mycophenolate when allopurinol and resistant hypertension limit alternatives in AChR-positive MG (pp. 3630–3631)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-848438cb54c8aaee"><span>Harrison Review</span> Adding rituximab in refractory anti-MuSK generalized myasthenia gravis (pp. 3628–3631)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7881e750d22ed130"><span>Harrison Review</span> Autoimmune and thymic conditions associated with MG</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0ee51d4a247f848307fd9442"><span>Practice</span> Acute management of infection-triggered myasthenic crisis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-82d61e0e418769831b235e55"><span>Practice</span> Antibody and tumor association in presynaptic LEMS</a></p>

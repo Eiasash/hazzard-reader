@@ -9,7 +9,7 @@
 Severity-of-illness (SOI) scores are derived from patients already admitted to the ICU and are validated for **populations** (clinical trial comparison, epidemiology, ICU quality monitoring, and staffing)—their ability to predict **individual** bedside outcomes or direct individual care is limited (p. 2291).
 
 - **SOFA score (Table 311-1):** Grades dysfunction across **six organ systems** from **0 to 4**, accounts for clinical interventions, and is repeated daily (rising scores correlate with rising mortality). An **increase of ≥2 SOFA points from baseline** in suspected or documented infection **defines sepsis** (pp. 2291, 2297).
-- **qSOFA (quick SOFA):** Identifies patients outside the ICU (out-of-hospital, ED, hospital wards) at high risk of **poor sepsis outcomes** when **≥2 of 3** bedside criteria are present: **respiratory rate ≥22 breaths/min**, **altered mental status**, or **systolic BP ≤100 mmHg**. **qSOFA is NOT a diagnostic test for sepsis** and does not replace SOFA (pp. 2291–2292).
+- **qSOFA (quick SOFA):** Identifies patients outside the ICU (out-of-hospital, ED, hospital wards) at high risk of **poor sepsis outcomes** when **≥2** bedside criteria are present: **respiratory rate >22 breaths/min**, **altered mental status**, or **systolic BP <100 mmHg**. **qSOFA is NOT a diagnostic test for sepsis** and does not replace SOFA (pp. 2291–2292).
 
 | SOFA System (Table 311-1, p. 2291) | 0 | 1 | 2 | 3 | 4 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -24,7 +24,7 @@ Severity-of-illness (SOI) scores are derived from patients already admitted to t
 
 * **What it is for:** scores organ dysfunction in critically ill patients across six systems, each 0–4 (total 0–24); an acute rise of 2 or more with infection defines sepsis (Sepsis-3).
 * **The six systems:** respiration (PaO₂/FiO₂ ratio, under 200 or 100 with respiratory support for 3 or 4); coagulation (platelets ×10³/µL: under 150, 100, 50, 20); liver (bilirubin mg/dL: 1.2–1.9, 2.0–5.9, 6.0–11.9, over 12); cardiovascular (mean arterial pressure under 70 mm Hg, then rising vasopressor doses); central nervous system (Glasgow Coma Scale 13–14, 10–12, 6–9, under 6); kidney (creatinine mg/dL 1.2–1.9, 2.0–3.4, 3.5–4.9, over 5, or urine under 500 or 200 mL a day).
-* **What it means:** higher totals mean higher mortality across a population; the score tracks change over time but cannot predict the outcome of one patient. Outside the intensive care unit, quick SOFA (respiratory rate 22 or more, altered mentation, systolic pressure 100 mm Hg or less; 2 of 3) flags risk.
+* **What it means:** higher totals mean higher mortality across a population; the score tracks change over time but cannot predict the outcome of one patient. Outside the intensive care unit, quick SOFA (respiratory rate above 22, altered mentation, systolic pressure below 100 mm Hg; 2 criteria) flags risk.
 * **Exam trap:** respiratory rate is a quick SOFA item, not a SOFA item; SOFA rates breathing by oxygenation.
 * **Memory hook:** SOFA's six are the six organs that fail: "**Brain, Breath, Blood pressure, Blood (platelets), Bile (bilirubin), Bladder (kidney)**".
 
@@ -115,7 +115,7 @@ Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Sepsis SOFA threshold / renal 1-point cutoff | ≥2-point rise in SOFA; Cr 1.2–1.9 mg/dL = 1 pt | p. 2291 · 2025 |
-| qSOFA poor-outcome screen (≥2 of 3) | RR ≥22/min, altered mentation, SBP ≤100 mmHg | pp. 2291, 2297 |
+| qSOFA poor-outcome screen (≥2 criteria) | RR >22/min, altered mentation, SBP <100 mmHg | [pp. 2291, 2297] |
 | Glasgow Coma Scale domains & range | Eye (1–4) + Verbal (1–5) + Motor (1–6) = 3–15 (no pupils) | p. 2292 · 2026 |
 | APACHE II age ≥75 points / physiologic window | 6 points; worst values in first 24 h | p. 2292 |
 | ARDS low-tidal-volume target & trial mortality | 6 mL/kg IBW (31% vs. 39.8% at 12 mL/kg) | p. 2294 |
@@ -139,7 +139,7 @@ Respiratory failure is a leading reason for ICU admission (in some ICUs, **≥75
 
 <details class="study-self-check" data-check-key="h311:recall-1"><summary>How do SOFA and qSOFA differ in sepsis evaluation, and which bedside exam sign is omitted from GCS?</summary>
 
-<strong>SOFA</strong> scores six organ systems (0–4 each), and a <strong>≥2-point rise</strong> with infection defines sepsis; <strong>qSOFA</strong> (≥2 of RR ≥22/min, altered mentation, SBP ≤100 mmHg) screens for poor sepsis outcomes outside the ICU and is <strong>not a diagnostic replacement for SOFA</strong>. <strong>Pupillary light reactivity</strong> is omitted from the GCS (Eye 1–4 + Verbal 1–5 + Motor 1–6). (Harrison 22e, pp. 2291–2292)
+<strong>SOFA</strong> grades multi-organ dysfunction to define sepsis, whereas <strong>qSOFA</strong> (≥2 of RR >22/min, altered mentation, SBP <100 mmHg) screens for poor sepsis outcomes outside the ICU and is <strong>not a diagnostic replacement for SOFA</strong>. <strong>Pupillary light reactivity</strong> is omitted from the GCS (Eye 1–4 + Verbal 1–5 + Motor 1–6). (Harrison 22e, pp. 2291–2292)
 
 </details>
 

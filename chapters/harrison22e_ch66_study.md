@@ -120,7 +120,6 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d75a307e471d0d03bd330fc5"><span>June 2025 Basic Q111</span> Iron-study profile in anemia of chronic disease (pp. 449–450)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-49f4f88ebfc9a6a8c45bfc43"><span>September 2024 Basic Q127</span> Vitamin B12 deficiency marrow and smear findings (pp. 447, 449)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-785a4230600c05c8a0444ab0"><span>May 2024 Basic Q102</span> Low EPO and JAK2 mutation in polycythemia vera (p. 452)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-cdd8d001fb6c0d07"><span>Harrison Review</span> First recurrence of C. difficile infection therapy (cross-tagged in bank)</a></p>
 
 <details class="study-self-check" data-check-key="h66:recall-1"><summary>What are the three physiologic compensations for anemia and their respective timelines?</summary>
 

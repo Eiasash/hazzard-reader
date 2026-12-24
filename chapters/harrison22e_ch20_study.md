@@ -93,8 +93,6 @@ In older adults, baseline oral temperature drops by **0.02°C per decade**, seri
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-65b99b96b3c507cf"><span>Harrison Review</span> Malaria chemoprophylaxis selection for chloroquine-resistant travel (cross-listed)</a></p>
-
 <details class="study-self-check" data-check-key="h20:recall-1"><summary>How do you distinguish hyperthermia from fever (including hyperpyrexia) on pathophysiology, exam, and treatment response?</summary>
 
 <strong>Hyperthermia</strong> has an <strong>unchanged hypothalamic set point</strong>, involves <strong>no pyrogenic molecules</strong>, presents with <strong>hot, dry skin</strong> (in heat stroke or anticholinergic drug toxicity), and <strong>does not respond to antipyretics</strong>. In contrast, <strong>fever and hyperpyrexia (&gt;41.5°C)</strong> reflect a raised set point, often cause cold vasoconstricted skin during the rise, and usually decline with adequate acetaminophen or aspirin. (Harrison 22e, p. 134)

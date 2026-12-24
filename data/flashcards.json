@@ -597,7 +597,7 @@
     "chapter": "59",
     "front": "What does FAST stage 7c plus a serious complication contribute to hospice assessment in advanced dementia?",
     "back": "Supports hospice eligibility, though individual prognosis remains uncertain. Hospice criteria require FAST stage 7c (unable to walk independently) plus one of six specified complications in the past year.",
-    "page": 1048,
+    "page": null,
     "anchor": "hl-u130",
     "questionIds": [
       "mcq-14495b2b993ed80a455dcf47",
@@ -610,7 +610,7 @@
       "anchor": "hl-u206",
       "label": "Mitchell hospice criteria, Table 1"
     },
-    "sourceLabel": "Mitchell hospice criteria & Hazzard"
+    "sourceLabel": "Mitchell hospice criteria (NEJM) · advanced dementia"
   },
   {
     "id": "ch59-advanced-complications",
@@ -2022,8 +2022,8 @@
     "chapter": "99",
     "front": "Which diabetic mononeuropathy explains diplopia and ptosis, and how does this differ from the early retinopathy finding?",
     "back": "Third-nerve palsy impairs eye movement and lid elevation; evaluate acute onset. Retinopathy precedes diagnosis ≤7 years; neuropathy occurs at diagnosis without fixed lead time.",
-    "page": 1563,
-    "anchor": "p1563",
+    "page": 1573,
+    "anchor": "p1573",
     "questionIds": [
       "mcq-d3d6c26e0d495cd5b61653e7"
     ]
@@ -3406,28 +3406,28 @@
     "chapter": "83",
     "front": "What supplement can increase the risk of calcium oxalate arthritis in a dialysis patient?",
     "back": "Vitamin C, which metabolizes into oxalate. Impaired renal excretion and limited dialysis clearance allow oxalate accumulation and intra-articular crystal deposition.",
-    "page": 2867,
+    "page": null,
     "anchor": "ch83-harrison-oxalate",
     "questionIds": [
       "mcq-39fad91c5b4510f05efdb072"
     ],
-    "sourceLabel": "Teaching passage · Harrison 21e, ch. 372, p. 2867"
+    "sourceLabel": "Teaching passage · Harrison (vitamin C and calcium oxalate crystal arthritis)"
   },
   {
     "id": "ch83-uremic-burr-cells",
     "chapter": "83",
     "front": "What red-cell shape on a peripheral smear is associated with uremia?",
     "back": "Burr cells (echinocytes). They show small, regularly spaced surface spines in uremia, distinguishing them from acanthocytes, which display irregular projections.",
-    "page": 434,
+    "page": null,
     "anchor": "ch83-harrison-burr",
     "questionIds": [
       "mcq-28b6d2af7cf87462379ebe90"
     ],
-    "sourceLabel": "Teaching passage · Harrison 21e, ch. 63, p. 434"
+    "sourceLabel": "Teaching passage · Harrison (burr cells in uremia)"
   },
   {
     "id": "ch83-aging-fev1",
-    "chapter": "83",
+    "chapter": "80",
     "front": "What happens to FEV1 as the lungs age, and how do residual volume and gas transfer change?",
     "back": "FEV1 and gas transfer decline, while residual volume rises. Age-related loss of elastic recoil promotes air trapping.",
     "page": 1231,
@@ -6746,7 +6746,7 @@
   {
     "id": "ch79-post-infarction",
     "chapter": "79",
-    "page": 2122,
+    "page": null,
     "anchor": "ch79-ace-inhibitor",
     "front": "What makes an ACE inhibitor an appropriate pressure-lowering choice after myocardial infarction?",
     "back": "It reduces later heart failure and may reduce reinfarction. Continue indefinitely for heart failure, reduced LV function, or hypertension; monitor creatinine and potassium.",
@@ -6897,7 +6897,7 @@
     "id": "ch26-oxygen-driving",
     "chapter": "26",
     "front": "איזה פרט בחולה עם פיברוזיס ריאתי הוא עילה לדיווח למרב״ד?",
-    "back": "אי־ספיקה נשימתית המחייבת חמצן בזמן נהיגה (טופס מעודכן). ישנוניות תרופתית זמנית מחייבת אזהרה עד התייצבות; צניחת כף רגל: בימין, או בשמאל בפגיעה משמעותית.",
+    "back": "אי־ספיקה נשימתית המחייבת חמצן בזמן נהיגה (טופס מעודכן). ישנוניות תרופתית זמנית מחייבת אזהרה עד התייצבות; חולשה קבועה בגפה ימנית או שמאלית (כולל צניחת כף רגל) מדווחת רק כשהיא גורמת להפרעה תפקודית משמעותית בהפעלת הרכב או מחייבת הערכה להתאמת הרכב.",
     "page": 3,
     "anchor": "ch26-oxygen-driving",
     "questionIds": [
@@ -7513,7 +7513,7 @@
   },
   {
     "id": "ch30-uremic-smear",
-    "chapter": "30",
+    "chapter": "83",
     "page": 446,
     "anchor": "ch83-harrison-burr",
     "front": "An 80-year-old has advanced renal failure. What peripheral smear finding distinguishes uremia from a splenic disorder?",
@@ -10320,8 +10320,8 @@
   {
     "id": "ch93-study-7",
     "chapter": "93",
-    "front": "How do FDA-approved indications differ between vismodegib, sonidegib, and cemiplimab for advanced keratinocyte carcinomas?",
-    "back": "Vismodegib treats metastatic/locally advanced BCC; sonidegib only locally advanced BCC; cemiplimab treats advanced/adjuvant cSCC (47% ORR, HR 0.32) and post-hedgehog BCC after local-therapy failure.",
+    "front": "How do indications differ between vismodegib, sonidegib, and cemiplimab for advanced keratinocyte carcinomas?",
+    "back": "Vismodegib and sonidegib treat metastatic or locally advanced inoperable BCC; cemiplimab treats unresectable or adjuvant high-risk cSCC and post-hedgehog BCC after local-therapy failure.",
     "questionIds": [
       "mcq-18c32735090147ca21409515"
     ],
@@ -10331,7 +10331,7 @@
     ],
     "anchor": "p1462",
     "page": 1462,
-    "sourceLabel": "Hazzard, Harrison & FDA labels · keratinocyte carcinoma"
+    "sourceLabel": "Hazzard & Harrison · keratinocyte carcinoma"
   },
   {
     "id": "ch93-study-8",
@@ -11337,14 +11337,14 @@
     "id": "ch47-study-recall-6",
     "chapter": "47",
     "front": "How do ACE inhibitors, cholinesterase inhibitors, and antimuscarinics each worsen urinary continence?",
-    "back": "ACE inhibitors: cough stress leakage; cholinesterase inhibitors: urgency; antimuscarinics: retention. Switch ACE inhibitors; cholinergic detrusor tone causes urgency; BPH increases overflow and stool impaction. (p. 702)",
+    "back": "ACE inhibitors: cough stress leakage; cholinesterase inhibitors: urgency; antimuscarinics: retention. Switch ACE inhibitors; cholinergic detrusor tone causes urgency; BPH increases overflow and stool impaction. [p. 703]",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p702",
-    "page": 702
+    "anchor": "p703",
+    "page": 703
   },
   {
     "id": "ch47-study-recall-7",
@@ -11363,7 +11363,7 @@
     "id": "ch47-study-recall-8",
     "chapter": "47",
     "front": "What are the postvoid residual (PVR) interpretation cutoffs and key specialist referral criteria?",
-    "back": "PVR <100 mL adequate, 100–200 symptom-guided, >200 abnormal. Refer: ≥200, difficult 14-Fr catheter, noninfectious ≥3 RBC/HPF, ≥2 UTIs/12mo, surgery/radiation 6–12mo, prolapse, prostate cancer, failed therapy. (p. 707)",
+    "back": "PVR <100 mL adequate, 100–200 symptom-guided, >200 abnormal. Refer: ≥200, difficult 14-Fr catheter, noninfectious ≥3 RBC/HPF, ≥2 UTIs/12mo, surgery/radiation 6–12mo, prolapse, prostate cancer, failed therapy. [pp. 707–708]",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-8"
@@ -11454,7 +11454,7 @@
     "id": "ch47-study-recall-15",
     "chapter": "47",
     "front": "What are the targets for intermittent catheterization, the removal interval for an external penile clamp, and the key behavioral rule for fecal incontinence in dependent patients?",
-    "back": "Catheterize 2–4+ times/day (<300–400 mL), unclamp q2h, toilet after meals. Postprandial toileting uses the gastrocolic reflex (fecal UI affects 30%–50% of institutionalized frequent-UI residents). (p. 715)",
+    "back": "Catheterize 2–4+ times/day (<300–400 mL), unclamp q2h, toilet after meals. Postprandial toileting uses the gastrocolic reflex (fecal UI affects 30%–50% of institutionalized frequent-UI residents). [pp. 715–717]",
     "questionIds": [],
     "recallKeys": [
       "47s:recall-15"
@@ -13211,7 +13211,7 @@
     "id": "ch51-study-recall-1",
     "chapter": "51",
     "front": "How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?",
-    "back": "World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal >−1, osteopenia ≤−1 but >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [p. 760]. T-scores compare bone mineral density (BMD) with the young-adult peak, revealing age-related bone loss [p. 759]. A Z-score can mask that loss because it compares people with peers of the same age and sex. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [p. 759].",
+    "back": "World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal ≥−1.0, osteopenia <−1.0 to >−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture (Hazzard Table 51-1 prints >−1 and ≤−1) [p. 760]. T-scores compare bone mineral density (BMD) with the young-adult peak, revealing age-related bone loss [p. 759]. A Z-score can mask that loss because it compares people with peers of the same age and sex. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [p. 759].",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-1"
@@ -16201,7 +16201,7 @@
     "id": "ch77-study-recall-13",
     "chapter": "77",
     "front": "Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?",
-    "back": "Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding. Andexxa sales ended in December 2025 for safety. Use 4-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. 1202, 1205]",
+    "back": "Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding. US commercial sales of Andexxa ended December 22, 2025 for thromboembolic risk (Ondexxya remains EU-authorized). Use andexanet alfa where available or four-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. 1202, 1205]",
     "questionIds": [],
     "recallKeys": [
       "77s:recall-13"
@@ -21955,14 +21955,14 @@
     "id": "ch30-study-2",
     "chapter": "30",
     "front": "What do serum albumin and prealbumin mainly indicate?",
-    "back": "They reflect inflammatory status, disease severity, and morbidity risk, making them unreliable markers of nutritional status. (p. 405)",
+    "back": "They reflect inflammatory status, disease severity, and morbidity risk, making them unreliable markers of nutritional status. [p. 406]",
     "questionIds": [],
     "recallKeys": [
       "30s:2"
     ],
     "fromRecall": true,
-    "anchor": "p405",
-    "page": 405
+    "anchor": "p406",
+    "page": 406
   },
   {
     "id": "ch30-study-3",
@@ -27145,14 +27145,14 @@
     "id": "ch33-study-7",
     "chapter": "33",
     "front": "Which chart does the chapter recommend for contrast sensitivity testing?",
-    "back": "The Pelli-Robson chart is recommended alongside a logarithmic visual acuity chart because it is easy to use and reliable. (p. 474)",
+    "back": "The Pelli-Robson chart is recommended alongside a logarithmic visual acuity chart because it is easy to use and reliable. [pp. 474–475]",
     "questionIds": [],
     "recallKeys": [
       "33s:7"
     ],
     "fromRecall": true,
-    "anchor": "p474",
-    "page": 474
+    "anchor": "p475",
+    "page": 475
   },
   {
     "id": "ch33-study-8",
@@ -27171,14 +27171,14 @@
     "id": "ch33-study-9",
     "chapter": "33",
     "front": "What should the initial functional interview and assessment establish?",
-    "back": "Priority daily tasks (medications, meals, walking) plus target size, distance, lighting, and visual/nonvisual skills in their daily environment to tailor rehabilitation. (p. 475)",
+    "back": "Priority daily tasks (medications, meals, walking) plus target size, distance, lighting, and visual/nonvisual skills in their daily environment to tailor rehabilitation. [pp. 476–477]",
     "questionIds": [],
     "recallKeys": [
       "33s:9"
     ],
     "fromRecall": true,
-    "anchor": "p475",
-    "page": 475
+    "anchor": "p476",
+    "page": 476
   },
   {
     "id": "ch33-study-10",
@@ -27210,14 +27210,14 @@
     "id": "ch33-study-12",
     "chapter": "33",
     "front": "How can kitchen controls and pantry items be made easier and safer to use?",
-    "back": "Add bright tactile dial dots, colored can bands, fixed placement, high contrast, and stove flame-tamer plates to prevent errors without fine vision. (p. 483)",
+    "back": "Add bright tactile dial dots, colored can bands, fixed placement, high contrast, and stove flame-tamer plates to prevent errors without fine vision. [p. 484]",
     "questionIds": [],
     "recallKeys": [
       "33s:12"
     ],
     "fromRecall": true,
-    "anchor": "p483",
-    "page": 483
+    "anchor": "p484",
+    "page": 484
   },
   {
     "id": "ch33-study-13",

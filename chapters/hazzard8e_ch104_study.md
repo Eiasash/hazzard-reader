@@ -209,7 +209,7 @@ Prophylaxis around dental, gastrointestinal, or genitourinary procedures is reco
 
 In hospital-acquired pneumonia (HAP), **vancomycin route is pharmacologically decisive**. Intravenous vancomycin treats methicillin-resistant *Staphylococcus aureus* (MRSA) pneumonia in the lung but is ineffective for CDI because it does not reach the colonic lumen in useful amounts. Conversely, oral vancomycin is barely absorbed, so it stays in the gut lumen and does not treat the lung.
 
-Recently hospitalized patients with severe pneumonia and prior CDI without diarrhea need dual-route vancomycin. Give IV vancomycin plus piperacillin-tazobactam, cefepime, or meropenem for the lung infection. Add oral vancomycin separately for [secondary CDI prevention](#cdi-recurrence-prevention).
+In Hazzard, recently hospitalized patients with severe pneumonia and prior CDI without diarrhea receive dual-route vancomycin. Give IV vancomycin plus piperacillin-tazobactam, cefepime, or meropenem for the lung infection. Hazzard adds oral vancomycin separately for [secondary CDI prevention](#cdi-recurrence-prevention), whereas current American Gastroenterological Association practice advises against routine vancomycin prophylaxis during systemic antibiotics.
 
 **Empiric pneumonia antibiotic regimens and geriatric considerations**
 

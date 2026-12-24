@@ -51,7 +51,7 @@ Focal neurologic deficits typically worsen over **30–90 min** with declining a
 - **Blood pressure:** Maintain initial BP until CT confirms ICH. In spontaneous ICH presenting with SBP **150–220 mmHg**, INTERACT2 (SBP <140 vs. <180 mmHg within 6 h) showed 52% vs. 55.6% 90-day death/major disability (*p* = .06) with a favorable functional shift and similar mortality, whereas ATACH2 showed no outcome benefit and higher renal adverse events (p. 3453). Current ICH guidelines endorse a target **SBP of 130–150 mmHg** using IV non-cerebral-vasodilators (**nicardipine, clevidipine, labetalol, or esmolol**) to avoid hypoperfusion (p. 3453). With ICP monitoring, maintain **CPP (MAP − ICP) 60 to ≥70 mmHg** (pp. 3453, 3456).
 - **Rapid coagulopathy reversal (ideally within 1 h, pp. 3453, 3455–3456):**
   - *Vitamin K antagonists:* **Prothrombin complex concentrate (PCC) + IV vitamin K** (preferred over FFP, which is slower and larger volume).
-  - *Dabigatran:* **Idarucizumab** (2 doses). *Apixaban / rivaroxaban:* **Andexanet alfa** (or PCC if unavailable).
+  - *Dabigatran:* **Idarucizumab** (2 doses). *Apixaban / rivaroxaban:* **Andexanet alfa** (or PCC if unavailable; US commercial sales ended for thromboembolic risk while EU Ondexxya authorization continues).
   - *Thrombocytopenia:* Transfuse fresh platelets if **platelets <50,000/µL**. **Do NOT transfuse platelets** for antiplatelet-associated ICH with normal platelet counts (trial showed no benefit and possible harm).
   - *Non-coagulopathic ICH:* Neither **recombinant factor VIIa** (cut expansion without clinical benefit) nor **tranexamic acid** is recommended (p. 3456).
 - **ICP & care bundles:** ICP is surprisingly often normal even with large clots; for herniation/midline shift/hydrocephalus, elevate head of bed, intubate/sedate, give **mannitol or hypertonic saline**, and consider ICP monitoring/CSF drainage. Limit induced hyperventilation to acute resuscitation only (risk of vasoconstrictive ischemia). **Glucocorticoids are NOT recommended** for ICH (pp. 3453, 3456). Multicomponent **care bundles** (coagulopathy reversal, BP, glucose, temperature control — INTERACT-3) improve functional outcomes (p. 3456).
@@ -83,8 +83,8 @@ Focal neurologic deficits typically worsen over **30–90 min** with declining a
 ## Test yourself
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-67b58c64de5c252f84b040af"><span>June 2026 Q32</span> Localizing hypertensive ICH with rapid deep coma, quadriplegia, and pinpoint reactive pupils (p. 3454)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0288cf4fc81fd0da"><span>Harrison Review</span> Most common clinical presentation of pontine intracerebral hemorrhage</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8e8e28e1c2c152b9"><span>Harrison Review</span> Etiologic workup (urine toxicology) of spontaneous ICH in a young adult</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-0288cf4fc81fd0da"><span>Harrison Review</span> Thalamic intracerebral hemorrhage localization: profound hemisensory loss and vertical gaze palsy (pp. 3453–3454)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-8e8e28e1c2c152b9"><span>Harrison Review</span> Therapeutic-dose heparin for cerebral venous sinus thrombosis with hemorrhagic venous infarction (pp. 3453, 3455–3456)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04a72cdfdccf99615b887760"><span>Practice</span> Urgent surgical evacuation for cerebellar hemorrhage with drowsiness and hydrocephalus</a></p>
 
 <details class="study-self-check" data-check-key="h439:recall-1"><summary>What classic bedside triad localizes a hypertensive hemorrhage to the pons rather than the thalamus or cerebellum?</summary>
@@ -95,7 +95,7 @@ Focal neurologic deficits typically worsen over **30–90 min** with declining a
 
 <details class="study-self-check" data-check-key="h439:recall-2"><summary>How do you reverse warfarin, dabigatran, factor Xa inhibitors, and antiplatelet-associated ICH?</summary>
 
-<strong>Warfarin: PCC + IV vitamin K</strong> (preferred over FFP); <strong>dabigatran: idarucizumab</strong>; <strong>apixaban/rivaroxaban: andexanet alfa</strong> (PCC if unavailable); <strong>thrombocytopenia &lt;50,000/µL: platelets</strong>—but <strong>do not transfuse platelets</strong> for antiplatelet use with a normal platelet count (no benefit, possible harm). (Harrison 22e, pp. 3455–3456)
+<strong>Warfarin: PCC + IV vitamin K</strong> (preferred over FFP); <strong>dabigatran: idarucizumab</strong>; <strong>apixaban/rivaroxaban: andexanet alfa</strong> (or PCC if unavailable; US sales ended while EU Ondexxya authorization continues); <strong>thrombocytopenia &lt;50,000/µL: platelets</strong>—but <strong>do not transfuse platelets</strong> for antiplatelet use with a normal platelet count (no benefit, possible harm). <span class="study-source-link">(Harrison 22e, pp. 3455–3456)</span>
 
 </details>
 

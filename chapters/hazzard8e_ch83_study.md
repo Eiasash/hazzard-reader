@@ -340,7 +340,7 @@ Acute interstitial nephritis (AIN) causes tubulointerstitial inflammation, tubul
 
 Older adults usually present nonspecifically with nausea, vomiting, malaise, or an isolated creatinine rise. Allergic features such as fever, rash, peripheral eosinophilia, or rare **bronchospasm** can also appear. Hematuria is uncommon and proteinuria is typically mild, except NSAID-induced AIN can cause nephrotic syndrome.
 
-Urine sediment shows white cells, red cells, and white-cell casts. Glucosuria, fractional excretion of sodium (FENa) above 1%, and RTA also occur, whereas eosinophiluria lacks accuracy. **Stopping the offending drug** is the single most important intervention, including reviewing unneeded long-term PPIs. Pursue biopsy when histology alters care, and consider corticosteroids within 14 days after first symptoms using the lowest effective dose.
+Urine sediment shows white cells, red cells, and white-cell casts. Glucosuria, fractional excretion of sodium (FENa) above 1%, and RTA also occur, whereas eosinophilia lacks sensitivity and specificity and urine eosinophils have a limited diagnostic role. **Stopping the offending drug** is the single most important intervention, including reviewing unneeded long-term PPIs. Pursue biopsy when histology alters care, and consider corticosteroids within 14 days after first symptoms using the lowest effective dose.
 
 ### Renovascular disease clues and diagnosis
 
@@ -375,7 +375,7 @@ In bilateral non-occlusive or solitary-kidney stenosis, surgery improves functio
 
 Nearly half of occluded cases with creatinine below 3 mg/dL (265 µmol/L) achieve over 20% creatinine reduction. Collateral clues include retrograde angiographic filling, preserved glomeruli, and scintigraphic uptake. Use percutaneous transluminal renal angioplasty (PTRA) with stenting for ostial lesions. Reserve surgery for complex anatomy or failed angioplasty.
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1287">p. 1287–1289</a>, <a href="?chapter=83#book-table-83-3">Table 83-3</a></p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1287">p. 1287–1289</a>, <a href="?chapter=83#book-table-83-3">Table 83-3</a>; Harrison 22e, p. 2381</p>
 
 ## Dialysis, complications and goals of care
 

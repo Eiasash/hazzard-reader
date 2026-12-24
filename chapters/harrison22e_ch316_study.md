@@ -133,7 +133,7 @@ Initial resuscitation targets **MAP 60–65 mmHg** (or SBP ~90 mmHg), **fluid ch
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-125cbe852f9fa44d57dadc49"><span>June 2025 Basic Q128</span> Pulmonary edema medication with direct positive inotropic (contractility) effect (p. 2331)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9c45c2dfe9afcd77d15bccc5"><span>September 2024 Basic Q109</span> Characteristic ECG, biomarker, and angiographic findings of Takotsubo syndrome (pp. 2325, 2331)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-87501c1baf743b01"><span>Harrison Review</span> Pulmonary artery catheter findings in acute cardiogenic shock from viral myocarditis (pp. 2326, 2329–2330)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-87501c1baf743b01"><span>Harrison Review</span> Urgent echocardiography for papillary muscle rupture after inferior myocardial infarction (pp. 2326, 2330)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-801818eab30bbc1eb3808f93"><span>Practice</span> Mortality-reducing revascularization strategy in anterior STEMI with cardiogenic shock (pp. 2327–2329)</a></p>
 
 <details class="study-self-check" data-check-key="h316:recall-1"><summary>Which pulmonary edema agents reduce preload/afterload versus directly increase myocardial contractility?</summary>

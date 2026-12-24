@@ -382,10 +382,6 @@ An arm's-length **hospital triage team**—ideally an intensivist, geriatrician,
 
 </details>
 
-In <strong>secular bioethics</strong>, withholding and withdrawing are <strong>ethically equivalent</strong> (though withdrawing may be psychologically harder) (<a href="?chapter=72#p1103">p1103</a>). In <strong>Israel</strong>, Dying Patient Law section 21 prohibits stopping <strong>continuous</strong> life-sustaining treatment when stopping could cause death, while permitting withholding initiation and not renewing <strong>cyclic</strong> treatment (such as dialysis or future ICD shocks).
-
-</details>
-
 <details class="study-self-check" data-check-key="72s:recall-6"><summary>What is moral distress, and what does the crescendo of moral residue lead to?</summary>
 
 <strong>Preventing clinicians from doing what is right</strong> causes moral distress; rising baseline moral residue crescendos into burnout and clinicians leaving positions or professions. (<a href="?chapter=72#p1100">p. 1100</a>)

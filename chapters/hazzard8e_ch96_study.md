@@ -322,9 +322,9 @@ Use bleeding scores to **correct modifiable risks rather than withhold anticoagu
 | UFH / LMWH | Protamine sulfate | Fully reverses UFH; partially reverses LMWH |
 | Warfarin | Vitamin K + four-factor prothrombin complex concentrate (4F-PCC) | Vitamin K reverses over ~24 h. In vitamin K deficiency, 10 mg of parenteral vitamin K restores clotting-factor levels within 8–10 h, as in Harrison [p. 935]. Treatment with vitamin K is supplemented with 4F-PCC. Serious bleeding needs 5–10 mg of vitamin K by slow IV infusion, as in Harrison [p. 952] |
 | Dabigatran | Idarucizumab | Humanized monoclonal antibody fragment for rapid neutralization in emergency bleeding or surgery |
-| Factor Xa inhibitors | 4F-PCC (the book lists andexanet alfa, since withdrawn) | See current practice update below |
+| Factor Xa inhibitors | Andexanet alfa (or four-factor PCC if unavailable). US commercial sales ended December 22, 2025 (EU-authorized) | See current practice update below |
 
-> Current practice (not the book): In ANNEXA-I, andexanet alfa improved hematoma control in factor Xa inhibitor intracerebral hemorrhage versus usual care (mostly 4F-PCC). However, it increased thrombosis without improving 30-day mortality or functional outcomes — Connolly et al., N Engl J Med, 2024. Andexanet alfa was withdrawn in December 2025 for thromboembolic risk, so give 4F-PCC (25–50 U/kg) for a life-threatening or critical-site bleed on a factor Xa inhibitor — FDA safety communication, December 2025; European Society of Cardiology atrial fibrillation guideline, 2024; Harrison 22e p. 954.
+> Current practice (not the book): In ANNEXA-I, andexanet alfa improved hematoma control in factor Xa inhibitor intracerebral hemorrhage versus usual care (mostly 4F-PCC). However, it increased thrombosis without improving 30-day mortality or functional outcomes — Connolly et al., N Engl J Med, 2024. Give four-factor PCC (25–50 units/kg) for a life-threatening or critical-site bleed on a factor Xa inhibitor when andexanet alfa is unavailable (US commercial sales ended for thromboembolic risk while European Union authorization continues) <span class="study-source-link">— Harrison 22e, p. 954; EMA Ondexxya SmPC</span>.
 
 ### Primary VTE prophylaxis
 

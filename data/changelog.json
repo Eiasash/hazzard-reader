@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v985",
+      "date": "2026-12-24",
+      "changes": [
+        "More fixes from the whole-site content check: about 65 corrections on Summary and Revision pages, flashcards and key numbers, each against its page, and nine question explanations whose notes on newer guidance now rest on the source itself."
+      ]
+    },
+    {
       "version": "v984",
       "date": "2026-12-24",
       "changes": [

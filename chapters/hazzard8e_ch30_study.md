@@ -481,7 +481,7 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 
 <details class="study-self-check" data-check-key="30s:2"><summary>What do serum albumin and prealbumin mainly indicate?</summary>
 
-They reflect <strong>inflammatory status, disease severity, and morbidity risk</strong>, making them unreliable markers of nutritional status. (<a href="?chapter=30#p405">p. 405</a>)
+They reflect <strong>inflammatory status, disease severity, and morbidity risk</strong>, making them unreliable markers of nutritional status. [<a href="?chapter=30#p406">p. 406</a>]
 
 </details>
 
