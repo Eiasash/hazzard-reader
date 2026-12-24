@@ -278,19 +278,21 @@ function passageTarget(root,anchor,card=null){
   return target;
 }
 const editorial=/^(?:status\b|source and method\b|checked against the book\b|fast build\b|\d{4} exam\b|terminology\.|clinical scope\.|reading guide\.|P005\b|(?:not cited|cited) in the \d{4}|excluded from the IMA\b|official questions linked to this chapter\b|(?:three|six) past[- ]exam questions\b|six past questions\b|September \d{4} Q\d+ cites\b)/i;
-// Source paragraphs move into the final Sources fold, while the editorial
-// preface and the former Further Reading heading are hidden in the reader.
+// Only list search hits the reader can show. The index is also used by
+// older releases and includes build notes and superseded exam links.
+function searchableHit(text,kind){
+  if(kind==='link'||editorial.test(text))return false;
+  if(kind==='heading'&&/^(?:further reading|test yourself)$/i.test(text))return false;
+  if(kind==='table'&&/^Hazzard$/i.test(text))return false;
+  return !/^(?:Asked\s+\d+\s*[×x]|(?:No )?Past-exam questions (?:are |linked )|The \w+ \w+ \d{4} questions are linked at chapter level|(?:[A-Z][a-z]+ )?20\d\d (?:Basic )?Q\d+ [—–])/i.test(text);
+}
+// Bibliography entries move into the final Sources fold. Its original
+// paragraphs and links are still searchable after that move.
 const searchMetadata='[data-reader-metadata]:not([data-reader-metadata="cram-panel"],[data-reader-metadata="chapter-sources"])';
 function searchBlocks(root,allModes=false){
-  const firstPage=/^\d+$/.test(root.dataset.chapterId)?root.querySelector('a.pg'):null;
-  return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,summary')].filter(n=>{
-    if(!allModes&&window.HazzardRevisionFocus?.hides(n))return false;
-    if(n.closest(searchMetadata+',.read-references>summary,.read-editorial-notes')||
-       n.querySelector('p,li,td,th,details,h1,h2,h3,h4')||!searchText(n))return false;
-    if(n.matches('p:has(>.exam-chip:only-child)')&&n.textContent===n.firstElementChild.textContent)return false;
-    const note=n.closest('blockquote,.note');
-    return !note||!firstPage||!(note.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING)||!editorial.test(searchText(note));
-  });
+  return [...root.querySelectorAll('h1,h2,h3,h4,p,li,td,th,caption,figcaption,summary,.chapter-sources>div>a')].filter(n=>
+    (allModes||!window.HazzardRevisionFocus?.hides(n))&&!n.closest(searchMetadata)&&
+    !n.querySelector('p,li,td,th,details,h1,h2,h3,h4')&&searchText(n));
 }
 // Only build-listed nodes are visited. Personal markup and user gestures never trigger a bidi scan.
 function prepareChapterText(article,id,layout){
@@ -1184,6 +1186,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {editorial,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

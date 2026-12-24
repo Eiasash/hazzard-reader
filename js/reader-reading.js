@@ -384,7 +384,8 @@ async function revealSearch(payload,url){
   if(offset<0)return false;
   let best=null;
   for(const block of searchBlocks(root,true)){
-    if(!block.textContent.toLowerCase().includes(query))continue;
+    // Generated inline labels can split an otherwise exact phrase.
+    if(!query.includes(' ')&&!block.textContent.toLowerCase().includes(query))continue;
     const map=blockTextMap(block),text=map.text.toLowerCase();
     for(let at=text.indexOf(query);at>=0;at=text.indexOf(query,at+query.length)){
       if(target.partial===false&&(searchWord.test(text[at-1]||'')||searchWord.test(text[at+query.length]||'')))continue;
