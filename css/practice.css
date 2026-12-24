@@ -154,7 +154,6 @@ body.flashcards-open :is(#desk,#library,#readerViewport) {display:none!important
   #copy:not(.drug-index) a[href]:not(.study-abbr),#panel a[href]:not([hidden]):not(.practice-due,.practice-due>a):not(.study-abbr),#flashcardView a[href]:not(.study-abbr),.mcq-page a[href]:not(.study-abbr,.directory-question) {display:inline-block;align-content:center;vertical-align:middle;max-inline-size:100%;overflow-wrap:anywhere}
   #copy a[href]:has(img){padding:0}
   #desk a[href]:not([hidden]){align-content:center}
-  #chapterRows .chapter-name {align-content:center}
 }
 
 body :is(#copy,#cramBody,.mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) :is(p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,h2,h3,h4) a[href]:not(:is(nav,.rows,.clinical-sources,.exam-count-list,.study-question-row,.law-source-index,.drug-index,.memory-aid-source,.answer-sources,cite) a):not([data-standalone-link],[role=button],.study-abbr,.reading-asked,.sheet-row):not(:has(img)),

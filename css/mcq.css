@@ -12,7 +12,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 .sim-actions{display:flex;gap:6px;margin:14px 0}.sim-actions button{flex:1;padding:6px}.sim-history{margin-top:20px}.sim-history summary{display:flex;align-items:center;cursor:pointer}.sim-history ul{padding-left:20px}.sim-history li{margin-bottom:12px}.sim-page [data-sim-warning]{padding:8px;border:2px solid var(--exam);color:var(--ink);background:var(--exam-soft)}
 .mcq-citations .meta:empty{display:none}
 .mcq-page-unavailable{font:var(--type-label)/1.5 var(--ui);color:var(--muted)}
-:where(#readerViewport)>#mcqViewport{position:absolute;inset:var(--question-top,var(--active-header-height,48px)) 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}
+:where(#readerViewport)>#mcqViewport{position:absolute;inset:var(--active-header-height,48px) 0 0;overflow:auto;z-index:4;background:var(--page);font:var(--type-control)/1.5 var(--ui);overscroll-behavior:contain}
 .mcq-page{max-width:740px;margin:0 auto;padding:18px var(--gutter,16px) 24px}
 
 .mcq-question{border-top:1px solid var(--rule);padding-top:13px}.mcq-stem{font:600 var(--type-body)/1.55 var(--ui);margin:12px 0}.mcq-stem p{margin:0}.mcq-mixed{unicode-bidi:plaintext;overflow-wrap:anywhere}.mcq-mixed bdi{display:inline-block;max-width:100%;text-align:left;unicode-bidi:isolate;vertical-align:baseline}.mcq-mixed .mcq-gap-before{margin-right:.15em}.mcq-mixed .mcq-gap-after{margin-left:.15em}

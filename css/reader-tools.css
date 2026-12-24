@@ -68,8 +68,7 @@ body :is(.table-actions,#tableViewer header) :is(.open-table,.table-bookmark) {
 #tableViewer table :is(td,th) { min-inline-size:10em; }
 #tableViewer[dir="rtl"] table :is(td,th) { min-inline-size:0; padding-inline:var(--s2); }
 
-/* One fixed footer. Question actions stay in their question, so the six
-   destinations (including Text and Notebook) remain reachable there. */
+/* Question actions sit above the persistent tabs. */
 #bottomSlot {position:fixed;inset-inline:0;bottom:var(--vv-bottom-gap,0px);z-index:9;background:var(--surface)}
 #bottomSlot #appTabs {position:static;inset:auto;margin:0;width:100%;transform:none}
 #bottomSlot [hidden],#markBar[hidden] {display:none!important}
@@ -114,9 +113,6 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;}
 body:not(:has(#mcqViewport:not([hidden]),:is(#readerUpdateButton,#readerUpdateProgress):not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
-#readerViewport:has(>#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) {
-  --question-top:var(--active-header-height,48px);
-}
 body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
 
@@ -143,10 +139,6 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 .library-header input{flex:1;min-inline-size:0;min-height:44px;margin:0;padding:7px 10px;border:1px solid var(--control);border-radius:8px;background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.2 var(--ui)}
 #library>.eyebrow,#library>h1,.drug-index>h1{display:none}
 #library .library-search{position:static;}
-#chapterRows .library-row{position:relative;grid-template-columns:minmax(0,1fr) auto;}
-#chapterRows .library-row>.chapter-name{border:0;background:transparent;padding:6px 0;text-align:start;align-self:stretch;color:var(--ink);font:600 var(--type-control)/1.3 var(--ui)}
-#chapterRows .chapter-name::after{position:absolute;inset:0}
-.library-status{display:block;margin-block-start:3px;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
 
 #chapterHeader.study-header:not([data-library=home]):not([data-library=chapters]):not([data-library=drugs]){display:flex!important;height:52px!important;gap:4px;padding-inline:8px!important}
 #chapterHeader.study-header .chapter-heading{flex:1;min-inline-size:0}
@@ -374,12 +366,6 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   overflow-wrap: anywhere;
 }
 
-/* Current chapter highlight in Chapters list. */
-#library #chapterRows .library-row[data-current-chapter] {
-  background:var(--accent-soft);
-}
-
-/* Notebook text search across highlights, notes, bookmarks and questions. */
 /* Keep front-of-chapter opening compact so first book paragraph appears on arrival. */
 #copy h1.chapter-canonical-title { margin-block-end: .4em; }
 

@@ -559,10 +559,6 @@ body{padding-block-end:var(--tabs-height)}
 @media(prefers-reduced-motion:reduce){#chapterHeader{transition:none}}
 .library-search{position:sticky;background:var(--page);z-index:1;padding-bottom:12px}
 .library-search label{margin-top:0}
-.library-row{display:grid;gap:4px;align-items:center;}
-.library-row>.chapter-name{font:600 var(--type-control)/1.4 var(--ui);padding:12px 4px 12px 0}
-#chapterRows .library-row button{padding:6px 2px;text-align:center;color:var(--accent);background:var(--surface);border:1px solid var(--control);font-size:var(--type-label);border-radius:8px}
-#chapterRows button[aria-current]{background:var(--accent-soft);border-color:var(--accent)}
 #panel{border-radius:16px 16px 0 0;border-bottom:1px solid var(--rule)}
 #panel[data-current-pane="tools"]{overflow:hidden}
 #panel [data-pane]{flex:1;overflow:auto;min-height:0;padding-bottom:8px}
@@ -605,7 +601,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel .settings-controls{gap:8px;margin-bottom:8px}
 #panel .settings-controls label{margin:0}
 #panel .rows button{padding-block:8px;font-size:var(--type-label)}
-.library-row>.chapter-name{font-size:var(--type-label);padding-block:8px}
 .library-search{top:48px}
 
 /* v39: phone navigation, compact self-grading and distinct exam pearls. */
@@ -628,9 +623,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 /* v53: one S/M/L scale for reading and UI; fixed reachability controls. */
 #panel[data-current-pane="tools"],#appTabs{--s1:4px;--s2:8px;--s3:12px;--s4:12px;--s6:18px;--s8:24px;--gutter:12px;--radius:12px;--line:1px;letter-spacing:.1px}
 #appTabs{--tap:44px}
-.library-row{grid-template-columns:minmax(0,1fr) calc(48px * var(--fs,1)) calc(52px * var(--fs,1));min-height:calc(64px * var(--fs,1))}
-.library-row>.chapter-name{min-width:0}
-#chapterRows .library-row button{min-height:calc(44px * var(--fs,1))}
 #panel:not([data-current-pane="tools"]){height:auto;max-block-size:calc(var(--vv-height) * .30 * var(--fs,1));padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1));font:400 var(--type-label)/1.35 var(--ui)}
 #panel:not([data-current-pane="tools"]) .dialog-head{min-height:40px;margin-bottom:0}
 #panel:not([data-current-pane="tools"]) #panelTitle{font:600 var(--type-body)/1.25 var(--ui)}

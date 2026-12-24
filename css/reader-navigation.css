@@ -122,7 +122,6 @@ body #panel[open][data-primary=true] .settings-controls {
 }
 body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
 #whatsNewList {width:100%}
-#library #chapterRows [data-weak] .library-status::before {content:none}
  #tableViewer .table-scroll {touch-action:pan-x pan-y;min-block-size:0;padding:8px}
  #tableViewer header {flex:none}
  #tableViewer[data-layout=grid] thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
