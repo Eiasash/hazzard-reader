@@ -393,8 +393,13 @@ if(reader.unplacedRanges.length||reader.highlightHistory.length){
     if(record.number){head.dataset.point=record.number;head.dataset.pointInk=record.colour;}
     return true;
   }
-  reader.unplacedRanges=reader.unplacedRanges.filter(item=>!recover(item,'ranges'));
-  reader.highlightHistory=reader.highlightHistory.filter(item=>!recover(item,'marks'));
+  // These are the mounted chapter's lists, exposed by read-only getters.
+  // A recovered record belongs in its passage, never in the old-text fold as well.
+  for(const [items,kind] of [[reader.unplacedRanges,'ranges'],[reader.highlightHistory,'marks']]){
+    let kept=0;
+    for(const item of items)if(!recover(item,kind))items[kept++]=item;
+    items.length=kept;
+  }
   updateStorageNotice();
 }
 installTableViewer();
