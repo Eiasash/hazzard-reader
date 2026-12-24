@@ -50,7 +50,7 @@ window.HazzardSimulation = (() => {
       const incoming=HazzardMCQ.migrateValue(HazzardMCQ.KEY,{version:1,answers});
       HazzardStorage.setItem(HazzardMCQ.KEY,JSON.stringify(HazzardMCQ.mergeStore(normal,incoming)));
     }
-    for(const action of s.commit.logs||[])if(attempted.has(HazzardMCQ.currentId(action.id)))HazzardMCQ.appendLog(action);
+    HazzardMCQ.appendLog((s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id))));
     const reviewItems=Object.fromEntries(Object.entries(s.commit.review.items).filter(([id])=>attempted.has(HazzardMCQ.currentId(id))));
     if(Object.keys(reviewItems).length)HazzardReview.write(HazzardReview.merge(HazzardReview.read(),{...s.commit.review,items:reviewItems}));
     s.status='submitted';s.at=Math.max(Date.now(),s.at+1);v.at=s.at;
@@ -73,12 +73,12 @@ window.HazzardSimulation = (() => {
     if(s.status!=='running'||s.pausedAt||!all)return finish(v);
     const list=questions(s,all),now=Date.now(),ended=Math.min(now,s.deadline),normal=HazzardMCQ.readStore(),review=HazzardReview.read(),answerUpdates={};
     // Store only changed review records; preserve the user's daily batch/settings.
-    const reviewUpdates={...review,items:{}};const logs=[];
+    const reviewUpdates={...review,items:{}},logs=[],prior=HazzardMCQ.currentAnswers(normal.answers);
     let correct=0,total=0;
     list.forEach((q,i)=>{
       const id=s.ids[i],selected=s.answers[id]??null,at=Math.max(ended,(normal.answers[q.id]?.at||0)+1,(review.items[q.id]?.at||0)+1);
       answerUpdates[id]={selected,checked:selected!==null,at};
-      if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.id+':'+HazzardMCQ.currentId(id),ended);if(action){action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
+      if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.id+':'+HazzardMCQ.currentId(id),ended,prior);if(action){action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
       if(!scored(q,s.sitting))return;
       total++;const right=selected!==null&&q.accepted.includes(selected);if(selected!==null&&scoreAccepted(q,s.sitting).includes(selected))correct++;
       const previous=HazzardReview.withGradeTime(review.items[q.id],normal.answers[q.id]);

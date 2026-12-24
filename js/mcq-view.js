@@ -915,7 +915,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             const prevRev=HazzardReview.withGradeTime(review.items[id],prevAns),correct=(q.accepted||[q.c]).includes(prior.selected);
             const unsure=!!prevRev?.unsure;
             review.items[id]=HazzardReview.result(prevRev,{correct,unsure},at);
-            const log=logAction(q,'answer',crypto.randomUUID(),at);
+            const log=logAction(q,'answer',crypto.randomUUID(),at,previousAnswers);
             if(!log)throw Error('Attempt history unavailable.');
             log.entry[1]=correct?'c':'w';
             (attempts.items[id]||=[]).push(log.entry);

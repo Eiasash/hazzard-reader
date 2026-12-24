@@ -343,15 +343,15 @@ window.HazzardMCQ = (() => {
   function readBad(){const value=HazzardStorage.readProtected(BAD_KEY,emptyBad);if(!validBad(value))throw Error('Unavailable store: '+BAD_KEY);return mergeBad(emptyBad(),value);}
   function badItems(){try{return readBad().items;}catch{return {};}}
   function bad(id){return !!badItems()[currentId(id)]?.bad;}
-  function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now()){
+  function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now(),prior){
     if(kind==='answer'&&!eventId.includes(':'))eventId='outside:'+eventId;
-    try{const before=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers)[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&!(before?.checked===true&&Number.isInteger(before.selected))?1:0,eventId,kind,false]};}catch{return null;}
+    try{const before=(prior??currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers))[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&!(before?.checked===true&&Number.isInteger(before.selected))?1:0,eventId,kind,false]};}catch{return null;}
   }
   function appendLog(action){
-    if(!action)return;
+    if(!action||Array.isArray(action)&&!action.length)return;
     if(HazzardStorage.blocked(LOG_KEY))throw Error('Attempt history is unreadable.');
     const value=rawValue(LOG_KEY,validLog,emptyLog),incoming=emptyLog();
-    incoming.items[action.id]=[action.entry];
+    for(const {id,entry} of Array.isArray(action)?action:[action])(incoming.items[id]||=[]).push(entry);
     HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
   }
   function rollbackAnswer(previousValues,error){
