@@ -224,7 +224,11 @@ window.HazzardFlashcards = (() => {
       element('flashcardArticle').hidden=true;
       element('flashcardCount').textContent='Opening card…';
       cardText(card).then(()=>{if(current())render(focus,missingCard);})
-        .catch(error=>{if(current())showError(error.message||'Reopen the deck to retry.');});
+        .catch(error=>{
+          if(!current())return;
+          element('flashcardCount').textContent='';
+          showError(HazzardHealth.plain(error,'Flashcard unavailable. Reconnect and reopen the deck.'));
+        });
       return;
     }
     if(card)cardText(lookup.get(session.ids[session.position+1])).catch(()=>{});
@@ -424,7 +428,8 @@ window.HazzardFlashcards = (() => {
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
       element('flashcardCount').textContent = '';
-      showError(error.message || 'Flashcards could not load. Reopen the deck to retry.');
+      element('flashcardCount').textContent='';
+      showError(HazzardHealth.plain(error,'Flashcards could not load. Reconnect and reopen the deck.'));
     }
   }
 
