@@ -378,7 +378,7 @@ window.HazzardCreateNotebook=reader=>{
     };
     const save=data=>{
       writeHighlights(data,key);
-      if(chapter===reader.cid)resyncHighlights(false);
+      if(chapter===reader.cid)resyncHighlights();
     };
     const data=current(),m=r.item,kind=m.kind;
     const matches=x=>x&&x.text===m.text&&x.note===m.note&&x.prefix===m.prefix&&x.suffix===m.suffix&&x.at===m.at;

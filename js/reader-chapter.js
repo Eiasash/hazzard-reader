@@ -209,7 +209,7 @@ if(/^(?:\d+s|laws)$/.test(reader.cid)){
         if(before.endsWith(lead)&&after.startsWith(tail))return true;
       }
       return false;
-    }))resyncHighlights(false);
+    }))resyncHighlights();
   }
 }
 if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))try{await HazzardEvidence.decorate(reader.copy,reader.cid);}catch(error){flash(error.message);}
