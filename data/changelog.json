@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v970",
+      "date": "2026-12-24",
+      "changes": [
+        "Twenty-one new practice questions for topics that were short: Israeli population figures for 2025, dementia, stroke syndromes, the aging kidney, lung and heart, frailty, Parkinson disease, hypothermia and epilepsy."
+      ]
+    },
+    {
       "version": "v969",
       "date": "2026-12-24",
       "changes": [
