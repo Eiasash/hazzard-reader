@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v974",
+      "date": "2026-12-24",
+      "changes": [
+        "129 practice questions now use the drug names, units and blood-count figures the exam papers print, and seven no longer hinge on British waiting times; two questions that asked only about a British rule are retired."
+      ]
+    },
+    {
       "version": "v973",
       "date": "2026-12-24",
       "changes": [
