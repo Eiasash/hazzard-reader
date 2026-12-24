@@ -20,6 +20,14 @@ function mergeNotebookValue(key,current,incoming,paper){
   if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
   if(key===HazzardMCQ.SETTINGS_KEY)return HazzardMCQ.mergeSettings(current,incoming);
   if(current===null)return incoming;
+  if(key===HazzardStorage.explanationFlags.key){
+    const items={...current.items};
+    for(const [id,entry] of Object.entries(incoming.items)){
+      const old=items[id];
+      if(!old||entry.updatedAt>old.updatedAt||(entry.updatedAt===old.updatedAt&&entry.removed))items[id]=entry;
+    }
+    return {...current,items};
+  }
   if(key===HazzardMCQ.KEY)return HazzardMCQ.mergeStore(current,incoming);
   if(key===HazzardMCQ.PAPER_KEY)return HazzardMCQ.mergePaper(current,incoming);
   if(key===HazzardMCQ.LOG_KEY)return HazzardMCQ.mergeLog(current,incoming);

@@ -7,6 +7,8 @@ window.HazzardStorage = (() => {
   const keys=new Set([PLACE_KEY,BOOKMARK_KEY,MOCK_KEY,DRILL_KEY,READING_KEY,MISSED_KEY,'hazzard-timer-v2','hazzard-timer-v1','stage-a-display-v4','hazzard-chapters-sort-v1',HazzardMCQ.KEY,HazzardMCQ.PAPER_KEY,HazzardMCQ.FLAGS_KEY,HazzardMCQ.GENERATED_FLAGS_KEY,HazzardMCQ.SAVED_KEY,HazzardMCQ.LOG_KEY,HazzardMCQ.BAD_KEY,HazzardMCQ.SYSTEM_KEY,'hazzard-last-backup-v1']);
   keys.add('hazzard-removals-v1');
   keys.add(HazzardAnswerHighlights.KEY);
+  const explanationFlagsKey='hazzard-explanation-flags-v1';
+  keys.add(explanationFlagsKey);
   keys.add(HazzardMCQ.MIGRATION_KEY);
   keys.add(HazzardMCQ.VIEW_KEY);
   keys.add(HazzardMCQ.SETTINGS_KEY);
@@ -81,6 +83,39 @@ window.HazzardStorage = (() => {
     return changed?JSON.stringify(mergeRemovals(out,null)):null;
   }
   const removals={key:REMOVALS_KEY,empty:emptyRemovals,valid:validRemovals,read:readRemovals,merge:mergeRemovals,apply:applyRemovals,bookmarkSignature,rangeSignature,addTime};
+  // The question ID is the map key. A removal keeps its timestamp so an older
+  // backup cannot restore the flag or its note.
+  const emptyFlags=()=>({version:1,items:{}});
+  const flagNoteLimit=240;
+  function validExplanationFlags(value){
+    return isRecord(value)&&value.version===1&&isRecord(value.items)&&Object.entries(value.items).every(([id,item])=>
+      HazzardMCQ.questionId(id)&&isRecord(item)&&Number.isSafeInteger(item.flaggedAt)&&item.flaggedAt>0&&
+      Number.isSafeInteger(item.updatedAt)&&item.updatedAt>=item.flaggedAt&&typeof item.removed==='boolean'&&
+      typeof item.release==='string'&&/^v\d+$/.test(item.release)&&typeof item.note==='string'&&
+      item.note.length<=flagNoteLimit&&!/[\r\n]/.test(item.note)&&(!item.removed||!item.note));
+  }
+  const explanationFlags={
+    key:explanationFlagsKey,noteLimit:flagNoteLimit,
+    get(id){return readProtected(explanationFlagsKey,emptyFlags).items[id];},
+    change(id,enabled,note){
+      return withWriteLock(()=>{
+        const store=readProtected(explanationFlagsKey,emptyFlags),old=store.items[id];
+        if(unreadable.has(explanationFlagsKey))throw Error('Restore the notebook before changing flags.');
+        const now=Math.max(Date.now(),(old?.updatedAt||0)+1);
+        if(note!==undefined){
+          if(!old||old.removed||old.note===note)return;
+          store.items[id]={...old,note,updatedAt:now};
+        }else if(enabled){
+          if(old&&!old.removed)return;
+          store.items[id]={flaggedAt:now,release:HazzardRelease.version,note:'',updatedAt:now,removed:false};
+        }else{
+          if(!old||old.removed)return;
+          store.items[id]={...old,note:'',updatedAt:now,removed:true};
+        }
+        setItem(explanationFlagsKey,JSON.stringify(store));
+      });
+    }
+  };
   function validateNotebookValue(key,value){
   const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed))&&(p.sheetOpen===undefined||stringList(p.sheetOpen))&&(p.sheetClosed===undefined||stringList(p.sheetClosed))&&(p.sheetAt===undefined||Number.isFinite(p.sheetAt))&&(p.sheetTimes===undefined||isRecord(p.sheetTimes)&&Object.values(p.sheetTimes).every(Number.isFinite));
   const progress=p=>isRecord(p)&&(p.grades===undefined||isRecord(p.grades)&&Object.values(p.grades).every(g=>g===0||g===1))&&(p.revealed===undefined||stringList(p.revealed))&&(p.retryIds==null||stringList(p.retryIds));
@@ -101,6 +136,7 @@ window.HazzardStorage = (() => {
   else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws|articles)$/.test(id)&&progress(p)));
   else if(key===READING_KEY)valid=isRecord(value)&&isRecord(value.chapters)&&Object.values(value.chapters).every(p=>isRecord(p)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&typeof p.read==='boolean'&&(p.readAt===undefined||Number.isSafeInteger(p.readAt)&&p.readAt>=0));
   else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws|articles):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
+  else if(key===explanationFlagsKey)valid=validExplanationFlags(value);
   else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value)&&Object.values(value.items).every(validNote);
   else if(key===HazzardFlashcardStore.KEY)valid=HazzardFlashcardStore.valid(value);
   else if(key===HazzardPlan.KEY)valid=HazzardPlan.valid(value);
@@ -149,6 +185,7 @@ window.HazzardStorage = (() => {
   const sharedRecoveryStore=key=>key===DRILL_KEY||key===MOCK_KEY||key===MISSED_KEY||key===REMOVALS_KEY||key===HazzardFlashcardStore.KEY||key===HazzardPlan.KEY;
   const readerStore=key=>key===PLACE_KEY||key===BOOKMARK_KEY||key===READING_KEY||sharedRecoveryStore(key)||key===HazzardAnswerHighlights.KEY||highlightKey(key);
   const protectedStores=new Map([
+    [explanationFlagsKey,{label:'Explanation flags',fresh:'explanation flags',empty:emptyFlags}],
     [HazzardFlashcardStore.KEY,{label:'Flashcard progress',fresh:'flashcard progress',empty:HazzardFlashcardStore.empty}],
     [HazzardAnswerHighlights.KEY,{label:'Answer-key highlights',fresh:'answer-key highlights',empty:HazzardAnswerHighlights.empty}],
     [PLACE_KEY,{label:'Reading place',fresh:'reading place',empty:()=>({chapters:{}})}],
@@ -358,6 +395,13 @@ window.HazzardStorage = (() => {
     const spec=protectedStore(key);if(!spec)return false;
     const raw=localStorage.getItem(key);
     if(validRaw(key,raw)){unreadable.delete(key);return false;}
+    if(key===explanationFlagsKey&&raw!==null){
+      const copy=latestCopy[key]??recoverySnapshots.get(key)?.raw;
+      if(validRaw(key,copy))try{
+        preserveUnreadable(key,raw);
+        localStorage.setItem(key,copy);unreadable.delete(key);return false;
+      }catch{/* Leave the primary untouched if its side copy does not fit. */}
+    }
     if(practiceKeys.includes(key)){
       try{if(recoverPractice(key,raw))return false;}catch{/* Keep an unreadable primary when storage is full. */}
     }
@@ -929,5 +973,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
+  return {explanationFlags,get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();

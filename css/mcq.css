@@ -206,6 +206,14 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
   padding:0;margin:.9em 0;border:0;border-radius:0;background:transparent;box-shadow:none;
   color:var(--ink);font:400 var(--type-body)/1.5 var(--reading)
 }
+#mcqViewport .explanation-flag{margin-block-start:var(--s1)}
+#mcqViewport .explanation-flag input{
+  flex:1 1 8em;min-inline-size:0;min-block-size:var(--tap-min);box-sizing:border-box;
+  padding:4px 8px;font:inherit;background:var(--page);color:var(--ink);
+  border:1px solid var(--control);border-radius:7px;text-align:start;
+}
+#mcqViewport .explanation-flag [aria-pressed=true] .ic{fill:currentColor}
+#mcqViewport .explanation-flag [role=alert]{flex-basis:100%;font-size:var(--type-label)}
 #mcqViewport .mcq-explanation .mcq-mixed>p{margin:0 0 .75em;line-height:1.5}
 #mcqViewport .mcq-explanation :is(b,strong){font-weight:500}
 #mcqViewport .mcq-explanation .answer-lead{font-weight:700}

@@ -1134,6 +1134,52 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       explanationHTML(q,order)+'</div>'+questionImagesHTML(q,true)+explanationReviewHTML(q)+
       (q.imageCredit?'<p class="mcq-source-note" data-answer-citation dir="auto">'+escape(q.imageCredit)+'</p>':'')+'</section>';
   }
+  // Keep this tool out of the prose and the offsets used for answer marks.
+  function mountExplanationFlag(section,id){
+    const flags=HazzardStorage.explanationFlags;
+    const bar=document.createElement('div');
+    bar.className='action-bar explanation-flag';
+    bar.dataset.readerMetadata='explanation-flag';
+    bar.dir='ltr';bar.lang='en';
+    bar.innerHTML='<button type="button" aria-label="Flag this explanation">'+HazzardIcon('flag')+'<span>Flag</span></button>'+
+      '<input type="text" dir="auto" aria-label="What is off?" placeholder="What is off?" autocomplete="off" hidden>'+
+      '<span role="alert" hidden></span>';
+    const [button,input,error]=bar.children;
+    input.maxLength=flags.noteLimit;
+    function refresh(){
+      const entry=flags.get(id),on=!!entry&&!entry.removed;
+      button.setAttribute('aria-pressed',String(on));
+      button.lastElementChild.textContent=on?'Flagged':'Flag';
+      input.hidden=!on;
+      const note=on?entry.note:'';
+      if(input.value!==note)input.value=note;
+    }
+    let pending=0;
+    async function save(enabled,note){
+      const turn=++pending;
+      try{
+        await flags.change(id,enabled,note);
+        if(turn!==pending)return;
+        error.hidden=true;
+        refresh();
+      }catch{
+        error.textContent='Flag change not saved. Check Backup in Settings and try again.';
+        error.hidden=false;
+      }
+    }
+    button.onclick=()=>save(input.hidden);
+    input.oninput=()=>save(true,input.value);
+    bar.addEventListener('refresh-flag',refresh);
+    refresh();
+    section.append(bar);
+  }
+  function refreshFlags(){
+    for(const bar of document.querySelectorAll('.explanation-flag'))bar.dispatchEvent(new Event('refresh-flag'));
+  }
+  addEventListener('hazzard-notebook-restored',refreshFlags);
+  addEventListener('storage',event=>{
+    if(event.key===null||event.key===HazzardStorage.explanationFlags.key)refreshFlags();
+  });
   function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false}={}){
     if(!section)return;
     const question=section.closest('.mcq-question');
@@ -1142,6 +1188,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     answerOverview(section,q,order,accepted);summaryPassage(section,summary);
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
+    mountExplanationFlag(section,q.id);
   }
   return {rich, stemHTML, questionImagesHTML, explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
 };
