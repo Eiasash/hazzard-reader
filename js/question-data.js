@@ -207,21 +207,11 @@ window.HazzardQuestionData = (() => {
       searchOptions(),
       fetch('data/mcq/search-text.json').then(r=>r.ok?r.json():null).catch(()=>null)
     ]).then(([items,options,extra])=>{
-      const extraById=new Map();
-      if(Array.isArray(extra)){
-        for(const row of extra)if(row?.id)extraById.set(row.id,typeof row.text==='string'?row.text:[row.q,...(row.o||[]),row.explanation].filter(Boolean).join(' '));
-      }else if(extra&&typeof extra==='object'){
-        for(const [id,val] of Object.entries(extra)){
-          if(typeof val==='string')extraById.set(id,val);
-          else if(Array.isArray(val))extraById.set(id,val.join(' '));
-          else if(val&&typeof val==='object')extraById.set(id,typeof val.text==='string'?val.text:[val.q,...(val.o||[]),val.explanation].filter(Boolean).join(' '));
-        }
-      }
       const map=new Map();
       for(const q of items){
         if(q.retired)continue;
         const opts=options?.[q.id]||(Array.isArray(q.o)&&q.o.every(x=>typeof x==='string')?q.o:[]);
-        const ext=extraById.get(q.id)||q.explanation||'';
+        const ext=extra?.[q.id]||q.explanation||'';
         map.set(q.id,{stem:q.q||'',options:opts,extra:ext});
       }
       return map;

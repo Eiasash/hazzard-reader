@@ -1,6 +1,5 @@
 /* Question search owns only transient browser-history state, never answer stores. */
 window.HazzardQuestionSearch = (() => {
-  const normalize = value => String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s+/g,' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   let instance=0;
   function mount({host,getItems,openQuestion,allowAll=true}) {
@@ -106,5 +105,5 @@ window.HazzardQuestionSearch = (() => {
     }
     return false;
   }
-  return {mount,normalize,land};
+  return {mount,land};
 })();
