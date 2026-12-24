@@ -1495,6 +1495,7 @@
   "ima-harrison-22e-ch57": {
     "topic": 60,
     "allowed": [
+      59,
       60,
       69
     ]
@@ -4289,6 +4290,7 @@
   "ima-harrison-22e-ch427": {
     "topic": 90,
     "allowed": [
+      59,
       90
     ]
   },
@@ -4646,6 +4648,18 @@
       88,
       44,
       45
+    ]
+  },
+  "ima-harrison-22e-ch420": {
+    "topic": 22,
+    "allowed": [
+      22
+    ]
+  },
+  "ima-harrison-22e-ch469": {
+    "topic": 91,
+    "allowed": [
+      91
     ]
   }
 }

@@ -304,7 +304,32 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     return output+text.slice(end);
   }
+  // The printed reviews use merged cells, scientific notation and inline
+  // plates. Numbers consume characters from the same plain text used in
+  // search and saved work. Never interpret the source text as markup.
+  function reviewHTML(q,text,layout,feedback=false){
+    let at=0;
+    return layout.map(part=>{
+      if(typeof part==='number'){
+        const start=at;
+        at+=part;
+        // The export leaves two separator bars from its table toolbar.
+        return escape(text.slice(start,at).replaceAll('||',''));
+      }
+      const image=/^image(\d+)$/.exec(part);
+      if(image){
+        const i=Number(image[1]);
+        return q.images[i]&&(i>=q.stemImageCount)===feedback?questionImageHTML(q.images[i],i,feedback):'';
+      }
+      if(part==='table')return '<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="Review table"><table class="mcq-lab-table" dir="ltr">';
+      if(part==='/table')return '</table></div>';
+      const cell=/^(th|td):(\d+):(\d+)$/.exec(part);
+      if(cell)return '<'+cell[1]+' rowspan="'+cell[2]+'" colspan="'+cell[3]+'">';
+      return /^\/?(p|i|strong|sup|sub|ul|ol|li|thead|tbody|tr|td|th)$/.test(part)?'<'+part+'>':'';
+    }).join('');
+  }
   function stemHTML(q){
+    if(q.reviewLayout)return reviewHTML(q,q.q,q.reviewLayout.stem);
     const table=q.labTable;
     const stem=text=>{
       if(!text.includes('•'))return rich(text,{stem:true});
@@ -329,6 +354,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   // the diagnostic images belong above the choices. Teaching figures follow
   // the graded explanation on every route that can show it.
   function questionImagesHTML(q,feedback=false){
+    if(q.reviewLayout)return ''; // Already placed within the stem or the explanation.
     const images=q.images||[],cut=q.stemImageCount??images.length;
     return images.flatMap((url,i)=>(i>=cut)===feedback?[questionImageHTML(url,i,feedback)]:[]).join('');
   }
@@ -861,7 +887,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const body=section.querySelector(':scope > .mcq-mixed');
     if(!body)return;
     section.dataset.answerLayout='flow';
-    const sources=explanationSources(body,String(q.sourceLine||'').match(/^(?:Harrison|Ham[’']s)\s+\d+e\b/u)?.[0]);
+    // The printed review and the 22e reading link can use different chapter numbers.
+    const sources=explanationSources(body,q.reviewLayout?'Printed review':String(q.sourceLine||'').match(/^(?:Harrison|Ham[’']s)\s+\d+e\b/u)?.[0]);
     let concept=[...body.children].find(p=>p.matches('p:not(.mcq-ref-bar,.answer-original-reference,.answer-key-note,.mistake-trap)'));
     // A whole-sentence answer ("The answer is C.") is the first line by itself; the text after it is the concept.
     const verdict=concept?.matches('.mcq-answer-declaration')&&concept.querySelector(':scope > strong[style]');
@@ -967,6 +994,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
   }
   function explanationHTML(q,order=optionOrder(q)){
+    if(q.reviewLayout)return reviewHTML(q,q.explanation,q.reviewLayout.explanation,true);
     const box=document.createElement('div');
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c],script=questionScript(q);
     // Each labelled line (Trap, Current practice) starts its own paragraph so the shared block renderer can set it apart.
@@ -1190,5 +1218,5 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
     mountExplanationFlag(section,q.id);
   }
-  return {rich, stemHTML, questionImagesHTML, explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
+  return {rich, reviewHTML, stemHTML, questionImagesHTML, explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
 };

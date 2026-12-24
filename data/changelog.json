@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v989",
+      "date": "2026-12-24",
+      "changes": [
+        "The 1,574 Harrison review questions are back with their original choices, explanations, tables and figures. In Topics, choose Harrison review for the whole book or one of its seven sections."
+      ]
+    },
+    {
       "version": "v988",
       "date": "2026-12-24",
       "changes": [
