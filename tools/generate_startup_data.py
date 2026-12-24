@@ -102,9 +102,27 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
 def _reading_files(src, catalog, collections, evidence, manifest, write):
     # Descriptions are for indexing and publishing. Every route uses the
     # same chapter metadata and exam ranking without those long snippets.
-    write("data/reader-manifest.json", {**manifest, "chapters": [
-        {k: v for k, v in row.items() if k != "description"} for row in manifest["chapters"]
-    ]})
+    # An interrupted download can leave perfectly readable Markdown ending halfway through the lesson.
+    # Give the first visit the same lengths as the offline copy, including on a CRLF checkout.
+    if __package__:
+        from .served_source import served_bytes
+    else:
+        from served_source import served_bytes
+
+    def text_size(filename):
+        path = src / "chapters" / filename
+        return len(served_bytes(path.name, path.read_bytes()))
+
+    chapters = []
+    for row in manifest["chapters"]:
+        item = {k: v for k, v in row.items() if k != "description"}
+        if not item.get("preparedText"):
+            item["textBytes"] = text_size(row["file"])
+        chapters.append(item)
+    projected = {**manifest, "chapters": chapters}
+    if (src / "chapters/required_syllabus.md").is_file():
+        projected["syllabusBytes"] = text_size("required_syllabus.md")
+    write("data/reader-manifest.json", projected)
 
     # Reading needs Asked years and the special chapters' own tooltips, not the
     # Home statistics and the dictionary of all 108 chapters.

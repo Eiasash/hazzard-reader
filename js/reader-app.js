@@ -5,7 +5,7 @@ function routeFetch(url,options){const early=window.HazzardEarlyFetch?.get(url);
 const manifestRequest=(window.HazzardManifest||fetch('manifest.json',{cache:'no-store'}).then(r=>{
   if(!r.ok)throw Error('Chapter list unavailable');
   return r.json();
-})).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
+})).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,syllabusBytes:m.syllabusBytes,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
 await HazzardStorage.ready;
 HazzardPlan.bindSettings();
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
@@ -139,7 +139,22 @@ const MOCK_KEY='hazzard-mock-v1',DRILL_KEY='hazzard-drills-v1',MISSED_KEY='hazza
 // Text shown only on a Summary's Revision view (Key numbers, cram and memory hooks); the Notebook files it under Revision.
 const REVISION_TEXT='[data-reading-quick-only],.study-numbers,#chapter-cram';
 const chapterTextPromises=new Map();
-function loadChapterText(entry,options){if(!chapterTextPromises.has(entry.file))chapterTextPromises.set(entry.file,routeFetch('chapters/'+entry.file,options).then(r=>{if(!r.ok)throw Object.assign(new Error('Chapter unavailable'),{network:true});return r.text()}).catch(e=>{chapterTextPromises.delete(entry.file);throw e}));return chapterTextPromises.get(entry.file)}
+function loadChapterText({file,textBytes},options){
+  if(!chapterTextPromises.has(file)){
+    const request=routeFetch('chapters/'+file,options).then(async response=>{
+      if(!response.ok)throw Error('Chapter unavailable');
+      const bytes=await response.arrayBuffer(),text=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+      // Direct checkouts can contain CRLF. The published text and its byte count use LF.
+      if(textBytes!=null&&bytes.byteLength!==textBytes&&bytes.byteLength-(text.match(/\r\n/g)?.length||0)!==textBytes)throw Error('Incomplete chapter');
+      return text;
+    }).catch(error=>{
+      chapterTextPromises.delete(file);
+      throw Object.assign(Error('Chapter unavailable',{cause:error}),{network:true});
+    });
+    chapterTextPromises.set(file,request);
+  }
+  return chapterTextPromises.get(file);
+}
 function chapterSource(entry,options){
   return Promise.all([
     entry.preparedText?null:loadChapterText(entry,options),
@@ -549,9 +564,8 @@ function displayPane(name,snap=null){
     const content=$('#syllabusContent');
     if($('#practiceSyllabus').hidden)content.textContent='Required syllabus is not available in this release.';
     else if(!content.dataset.loaded){
-      paneReady=Promise.all([HazzardLoadScript('js/marked.min.js'),fetch('chapters/required_syllabus.md')]).then(async ([,response])=>{
-        if(!response.ok)throw Error('Syllabus unavailable');
-        const source=await response.text();
+      const syllabus=loadChapterText({file:'required_syllabus.md',textBytes:manifestData.syllabusBytes});
+      paneReady=Promise.all([HazzardLoadScript('js/marked.min.js'),syllabus]).then(([,source])=>{
         const template=document.createElement('template');template.innerHTML=marked.parse(source);
         template.content.querySelector('h1')?.remove();
         for(const link of template.content.querySelectorAll('a'))link.replaceWith(...link.childNodes);
