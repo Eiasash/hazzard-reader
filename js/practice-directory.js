@@ -26,7 +26,7 @@ window.HazzardPracticeDirectory = (() => {
     const myPrep=++prepSerial;
     optionsRequest ||= HazzardQuestionData.searchOptions()
       .then(data=>{optionText=data;}).catch(error=>{optionsRequest=null;throw error;});
-    await Promise.all([fullStems(rows),optionsRequest]);
+    await Promise.all([fullStems(rows),optionsRequest,HazzardSearchTerms.ready()]);
     if(myPrep!==prepSerial)return;
     await yieldSlice();
     if(myPrep!==prepSerial)return;
@@ -56,8 +56,7 @@ window.HazzardPracticeDirectory = (() => {
       }
       const rank=query.rank(text);if(Number.isFinite(rank))ranked.push({q,rank});
     }
-    const literal=ranked.some(row=>row.rank<3);
-    return ranked.filter(row=>!literal||row.rank<3).sort((a,b)=>a.rank-b.rank).map(row=>row.q);
+    return HazzardSearchTerms.pick(ranked).map(row=>row.q);
   }
   let firstStems;
   function addStems(rows, stems){

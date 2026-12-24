@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v975",
+      "date": "2026-12-24",
+      "changes": [
+        "Search: a word with one wrong letter now finds what the right spelling finds, in English and in Hebrew (atrial fibrilation, delerium, דלריום). Places that match exactly as typed stay on top.",
+        "Search: a medicine's brand name finds the medicine in the book, the summaries and the questions, in English and in Hebrew (Eliquis, Aricept, אקמול).",
+        "Search in Hebrew: a clinical term typed with an attached letter or another small word finds what the plain term finds (אי שליטה בשתן, בדליריום), and the term is also found where the text prints it with a letter in front.",
+        "Search: a score typed without its digits or hyphens is found (chadsvasc, hasbled). While the search is still counting the line says Searching; a count without that word is the final one."
+      ]
+    },
+    {
       "version": "v974",
       "date": "2026-12-24",
       "changes": [

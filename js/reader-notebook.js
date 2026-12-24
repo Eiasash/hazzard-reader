@@ -646,9 +646,11 @@ window.HazzardCreateNotebook=reader=>{
     }
     const views=data.list.map(group=>({group,records:group.rows.filter(inView)})).filter(v=>v.records.length);
     if(query){
+      status.textContent='Searching…';status.hidden=false;
+      await HazzardSearchTerms.ready();
+      if(turn!==drawId)return;
       const compiled=HazzardSearchTerms.compile(query),needle=query.toLowerCase();
       const test=t=>String(t).toLowerCase().includes(needle)||compiled.test(String(t));
-      status.textContent='Searching…';status.hidden=false;
       if(views.some(v=>v.records.some(r=>r.qid))&&!data.stems){
         data.stems=loadNotebookChunks(data.questionIds).then(found=>{
           for(const chapter of data.list)for(const r of chapter.rows)if(r.qid)r.stem=found.get(r.qid)?.q;
