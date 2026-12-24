@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v973",
+      "date": "2026-12-24",
+      "changes": [
+        "Explanations of 31 questions re-read against their pages, with sharper opening rules and Traps, and 14 new lines on Revision pages for the rules behind them."
+      ]
+    },
+    {
       "version": "v972",
       "date": "2026-12-24",
       "changes": [
