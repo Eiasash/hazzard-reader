@@ -17703,12 +17703,6 @@
       "sha256": "eff4b6f8a9e8cf26dab827ea2cb2c2e313badd3b55c4123b50bfa683887cbf23",
       "source": "required-reading/7Temporarydecision.pdf"
     },
-    "question/mcq-17a08e9b59afdac951469d08/option/2@fd13de65a446a4b043e69a7dce1c8f9776ec3b443c9ff248be10367ff2dd5699": {
-      "firstSix": "א14 בגיר של המטופל לפי סדר",
-      "locator": "PDF p. 12",
-      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54",
-      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
-    },
     "question/mcq-17a08e9b59afdac951469d08/option/3@9f7a74a7d534396eafba9ea32ba9591df68a9ef3ce180b760c50243752ebdb0f": {
       "firstSix": "א14 בגיר של המטופל לפי סדר",
       "locator": "PDF p. 12",
@@ -23958,12 +23952,6 @@
       "locator": "p. 2270",
       "firstSix": "Hemothorax When a diagnostic thoracentesis reveals",
       "sha256": "1e25c2c90b88afae1f0eb2fbb291eb006e33a616b854f4f2430433bd4f9e39d9"
-    },
-    "question/mcq-22d40531496157bf89367a14/option/2@31aed72c01f11590b53c87d05df6937cd318fe06188219f5997c59c1a1e77504": {
-      "source": "Harrison 22e",
-      "locator": "p. 2270",
-      "firstSix": "Thoracentesis usually reveals milky fluid and",
-      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
     },
     "question/mcq-22d40531496157bf89367a14/option/2@f50f248d3d403f0344b7bcf41e36d1eac33f15c080752acdce6653f72d7aa20b": {
       "source": "Harrison 22e",
@@ -33289,18 +33277,6 @@
       "firstSix": "A drug holiday may be considered",
       "sha256": "7de12b655d0f9d58092303d1dbbb6a584ff2697dec8ea5920067490a3b4c3b35"
     },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@20bdcdcfeeb8c90517439fbb44f4cd67a1e2f08d0945e3bcc0cbcedfcd8254fa": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "In general as anabolic agents both",
-      "sha256": "b6cc8fb8e0f504eff10425f7050a4b15e49a9ddcd357ee9cedac8f2e7b32088b"
-    },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@27a91fd4ae4b735938e691b0ee39a5632b22c8779265f8ebc43128433eb57d97": {
-      "source": "Hazzard 8e",
-      "locator": "p. 778",
-      "firstSix": "Anabolic agents such as teriparatide abaloparatide",
-      "sha256": "90a45a64589f4de3259e0c7456e011a200872498d6db9645cf6445b3c84fb2ac"
-    },
     "question/mcq-349720c7eb9ae5ec75966c6c/option/2@132828511bcd921eae502c7dee25cf7b0d0bec18565da2c0c3bad906eecfff01": {
       "source": "Hazzard 8e",
       "locator": "p. 777",
@@ -33312,18 +33288,6 @@
       "locator": "p. 777",
       "firstSix": "Romosozumab was compared with alendronate in",
       "sha256": "072e0a625fd443785f73d2401f58ea4ce125ad39c56bd076ad040ffb40bbd1f1"
-    },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@7e4d9dee15b4ebfcb916226645679c3a12d93f703b27a4c76bfe6395bdad45dd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "Its use is currently restricted to",
-      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
-    },
-    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@8dedcc50a01e31a5d03c8ae4376948d79b5fb66d23834f261fe0bccb25097186": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "More importantly however the number of",
-      "sha256": "1ae356d956978fa92b771acb526ee95d3ca3fb707abf032e0ffb6bd0d40b4c21"
     },
     "question/mcq-349720c7eb9ae5ec75966c6c/trap@9dfd4c176f444eb7dd190118dba69f63fadb2c936a0ec9463adb920b7091913d": {
       "source": "Hazzard 8e",
@@ -37272,12 +37236,6 @@
       "locator": "p. 885",
       "sha256": "63d647b225be790eb7205e3a9fb9f08d06b6d61ee7d8a9182e1ca58a291ff48a",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-3c78cf9dfafcaef9e0c48cf7/option/0@6be6c66c78606af6551cd6da6622eb1f433d87f3495a7a282eb50cc74f4aa8d4": {
-      "firstSix": "Organ system therapeutic category drug s",
-      "locator": "section: TABLE 2",
-      "sha256": "f56991a2ac5b48ccb9db1e499712086c246f0207b1facffe99cb9ae633b28dc3",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
     },
     "question/mcq-3c78cf9dfafcaef9e0c48cf7/option/1@20498efca186681dcf8a68384437e705643e64f45cfea4b5e6a8097e06be0b3a": {
       "firstSix": "However physical dependence can develop within",
@@ -42955,12 +42913,6 @@
       "firstSix": "Instrumental activities of daily living refer",
       "sha256": "668e2c33d256ec479ae5bb50ce9c0e23f18b3ef47a80cd3e2e4da6e2efb61a41"
     },
-    "question/mcq-466122170df1c2890b1355b3/option/2@4bfbfbc8c92cecfe1e44b01a0c8aa712568f61e87a0392ac71d4168cca7ba7eb": {
-      "firstSix": "Most pressor agents used in OH",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "sha256": "cced604ef5395fa0d3e1f6a381ed28e168d03bfc78d6ab635dd7eaaab4c57cc1",
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml"
-    },
     "question/mcq-46644f55b2fbd697efeaa5d0/opening@708c27e107a14e0f90da3104605ee9b255359ff73339aea84c3dfe4646607b5b": {
       "source": "Hazzard 8e",
       "locator": "p. 882",
@@ -47826,12 +47778,6 @@
       "locator": "p. 1247",
       "firstSix": "For example a postmortem examination of",
       "sha256": "346d47dde748d02197d931c19f218b690add496b142298ced896da2b5073df48"
-    },
-    "question/mcq-5246ac527e9c88418e062ad9/option/0@d866676dba11ab58eef3017e64a4c7ec190b7495cc2a74fa20ce1fc3a1496931": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1248",
-      "firstSix": "Common side effects of SABAs are",
-      "sha256": "255a4d4291e0c0f32fd6f84cab923b6d994314bcf9f45f4d63536e14850bfd1b"
     },
     "question/mcq-5246ac527e9c88418e062ad9/option/1@957e5009f9296e87603c032b3a9e43ada8c6830de1a52e3f5ffd5af875e75563": {
       "source": "Hazzard 8e",
@@ -52872,12 +52818,6 @@
       "firstSix": "3 הוא מתהלך בקושי רק עקב",
       "locator": "PDF p. 2",
       "sha256": "b41a86e587eca697236957978e7efd2b5448aef7fd703a903bea936feb203c85",
-      "source": "law/ng-0-2-1.pdf"
-    },
-    "question/mcq-5acee2d958c3195d8016f799/option/2@89272328b072deec6fd98287facb8e676efc4ec39cd2deb5aae2156edcca49ed": {
-      "firstSix": "8 מטופל שיקומי מטופל הזקוק לטיפול",
-      "locator": "PDF p. 3",
-      "sha256": "981f87479963442129540be6324a2ed573ddb45bf1bc457ff0e0b142eff916c3",
       "source": "law/ng-0-2-1.pdf"
     },
     "question/mcq-5acee2d958c3195d8016f799/option/3@9a6e5c22d05d7b8fdf826df026994988e48d43c1c3063e8843bf969bb2f0305f": {
@@ -61450,12 +61390,6 @@
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
     },
     "question/mcq-6bb7a472ee4fa80389615d51/opening@a5dff2a9e66f52b3e381223d259f9391c91ee13188e4446f361161fc49b5fa18": {
-      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
-      "locator": "PDF p. 7",
-      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
-      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
-    },
-    "question/mcq-6bb7a472ee4fa80389615d51/option/0@776deab192d7a8b2214c92ff4dc07cc80a9f33800530e7543545318f2d95872f": {
       "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
       "locator": "PDF p. 7",
       "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6",
@@ -71854,12 +71788,6 @@
       "firstSix": "Benzodiazepines have a long history of",
       "sha256": "73debf100abddf8738ef658b08cba65f45a15242bc21a69be09e21eca595da67"
     },
-    "question/mcq-7d49ade42676d681f447d1c1/trap@3640a0c88a94fb6ce346128e39014681ef2d3535d771a9569213b17902a8df5d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 653",
-      "firstSix": "Only gabapentin enacarbil is FDA approved",
-      "sha256": "25edd9ffbbdef246db0d285bbdffa8b2fb3c589f02013134aa5de1718081f80e"
-    },
     "question/mcq-7d51b68442cb67468a8f5a03/opening@7f8663dcde4ce33a937e8873da0d0bb07f62f19aa915ba30413d0c2c10ef266e": {
       "source": "Hazzard 8e",
       "locator": "p. 832",
@@ -73442,12 +73370,6 @@
       "firstSix": "The commonly used definition of postural",
       "locator": "p. 1222",
       "sha256": "1215d61fe1606fee5504951081b25cf541191694c91692ac0359cf9142f2f60d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-816a79a1791517b190352ff2/option/3@26ed8eee9cfbefa701a0828387d7aede70fa120eb191a753c1fb84f445369324": {
-      "firstSix": "Peripheral edema constipation heart block",
-      "locator": "p. 1226",
-      "sha256": "22c31a45e04a32d5beb0de1d1ee5685efaef0b52207cca9151c7c3d53e030502",
       "source": "Hazzard 8e"
     },
     "question/mcq-816a79a1791517b190352ff2/option/3@5b81d99fe90012de518acecde5c383994d8e1ff3a637f6e809311f8394aff35a": {
@@ -82993,12 +82915,6 @@
       "sha256": "8e2b2f3bc9e42bb3e1bd3201f33fc68d184a2a2a526b2c299b41e128cbae1bf5",
       "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
     },
-    "question/mcq-931ef31dad6f26ea675e52e5/option/3@0593b6a178147fdd0ca2af22c7f2ea2ff409b4f57bf5c7efb8eb6b3bccb30a8c": {
-      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
-      "locator": "PDF p. 10",
-      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
-      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
-    },
     "question/mcq-931ef31dad6f26ea675e52e5/trap@a0e54de0ad5b9f0cbfff199ed09d357bc18e6210cc2e61c086d3b4a0ba540125": {
       "firstSix": "Stop correction scale when not needed",
       "locator": "PDF p. 13",
@@ -83346,60 +83262,6 @@
       "locator": "p. 825",
       "firstSix": "For example going up and down",
       "sha256": "a34b8886b6c59856f6ebf29797302963183a90b397b0b22e94a8499f9d9fa2ce"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/opening@1830c97a5d778d39720ee32e0c7fd508aec94b494a61d684fcd46ab6413df8d6": {
-      "source": "guidelines/FDA-2019-04-30-complex-sleep-behaviors-hypnotics-warning.html",
-      "locator": "section: Certain Prescription Insomnia Medicines: New Boxed Warning - Due to Risk of Serious Injuries Caused by Sleepwalking, Sleep Driving and Engaging in Other Activities While Not Fully Awake",
-      "firstSix": "Healthcare professionals should not prescribe eszopiclone",
-      "sha256": "76411fbe026736b353bc38429c0d7436a869ffbef8a171cc5864ba8ece97ce02"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/opening@88bf5d24fe189a6d961794ae021def7d593de9c6c86d74871fe86c0a17b2aeef": {
-      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
-      "locator": "section: results[0].indications_and_usage",
-      "firstSix": "BELSOMRA is an orexin receptor antagonist",
-      "sha256": "b945af5809b3163be56721922e47c23c7c6f61aa50a23ccd8a7a5137e4c01f77"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/0@63511d37433841c19a258b87bc779cb8a74df481468e4c175900fdc0140ce00c": {
-      "source": "guidelines/FDA-label-Belsomra-suvorexant-2025-openFDA.json",
-      "locator": "section: results[0].contraindications",
-      "firstSix": "4 CONTRAINDICATIONS BELSOMRA is contraindicated in",
-      "sha256": "f147171177c3c3a1ecd11bff5531bae1457d7697346df12824bb7741a34a1271"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/1@f83da44664a1c130760711af16cbf313516c5bb50bd249a0ee349b5873a34b24": {
-      "source": "guidelines/FDA-label-Silenor-doxepin-openFDA.json",
-      "locator": "section: results[0].contraindications",
-      "firstSix": "Glaucoma and Urinary Retention SILENOR is",
-      "sha256": "e26dbac43ae806d732554a64f420d16aeff3dedcc22d42bea92f6da444ff5c3c"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/2@35c7d37ab88052c9662ca955b533f6208fa9332b0c54f4db8f29841bffbff0a7": {
-      "source": "guidelines/FDA-label-Rozerem-ramelteon-2026-openFDA.json",
-      "locator": "section: results[0].indications_and_usage",
-      "firstSix": "1 INDICATIONS AND USAGE ROZEREM is",
-      "sha256": "b7d08147951cfcbe3d0dddf2f18af0a83dfee31eeacc07e66aebc823fdd8911f"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/2@a61b367372e2908add1a15518a47efcfac49ba5d920dec0389c7ad62236846f6": {
-      "source": "guidelines/FDA-label-Rozerem-ramelteon-2026-openFDA.json",
-      "locator": "section: results[0].indications_and_usage",
-      "firstSix": "1 INDICATIONS AND USAGE ROZEREM is",
-      "sha256": "b7d08147951cfcbe3d0dddf2f18af0a83dfee31eeacc07e66aebc823fdd8911f"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/3@76f3cf717cbb2b9e5f60d0444e557571e724afda5ff00d9002982fa5981b8188": {
-      "source": "guidelines/FDA-2019-04-30-complex-sleep-behaviors-hypnotics-warning.html",
-      "locator": "section: Certain Prescription Insomnia Medicines: New Boxed Warning - Due to Risk of Serious Injuries Caused by Sleepwalking, Sleep Driving and Engaging in Other Activities While Not Fully Awake",
-      "firstSix": "Healthcare professionals should not prescribe eszopiclone",
-      "sha256": "76411fbe026736b353bc38429c0d7436a869ffbef8a171cc5864ba8ece97ce02"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/option/3@c502b381ef84046f8bd52c1f51c7aa528efb7e1447e4813b03016c37f7f324a2": {
-      "source": "guidelines/FDA-label-Lunesta-eszopiclone-openFDA.json",
-      "locator": "section: results[0].indications_and_usage",
-      "firstSix": "In controlled outpatient and sleep laboratory",
-      "sha256": "8c34f43c41b64a01e470d7333d0962ab50b9950170372ff3e43913b2923d273a"
-    },
-    "question/mcq-93b284dfc4d5668ada0aa526/trap@71bc4f1d6b28ba04b8125226e86a58049ca8681f51485789bab765ef0c1a214b": {
-      "source": "guidelines/FDA-label-Silenor-doxepin-openFDA.json",
-      "locator": "section: results[0].contraindications",
-      "firstSix": "Glaucoma and Urinary Retention SILENOR is",
-      "sha256": "e26dbac43ae806d732554a64f420d16aeff3dedcc22d42bea92f6da444ff5c3c"
     },
     "question/mcq-93d3456b5595260525992482/opening@733f498ec193334a2ab01aa424907839a3ddf61ee2649a776f1817fc627575a2": {
       "source": "Hazzard 8e",
@@ -85286,12 +85148,6 @@
       "firstSix": "Clinicians should recommend exercise CBT mindfulness-based",
       "sha256": "c847e79d9d88750328b776517a09241341f2214f894a7fb4c333879cc2e2e8dc"
     },
-    "question/mcq-96cf6cb8687fb05d9e05b4c3/option/1@887bdcb9a42ab7797526e9922d24976397fb430fd977da51102d1fed550b409c": {
-      "source": "guidelines/PubMed-28402245-Stott-2017-TRUST-levothyroxine-subclinical-hypothyroidism-older-adults-abstract.txt",
-      "locator": "section: CONCLUSIONS",
-      "firstSix": "Levothyroxine provided no apparent benefits in",
-      "sha256": "7458f0c1430ed5bd8a69a14f64e3bd3dda6871adbaffc7508d626dbea2512fe1"
-    },
     "question/mcq-96cf6cb8687fb05d9e05b4c3/option/2@6647c121b19ec3102418c2b903b91b01dcd186cf89a243e85288a5020e508927": {
       "source": "Hazzard 8e",
       "locator": "p. 1073",
@@ -86900,12 +86756,6 @@
       "locator": "p. 2270",
       "firstSix": "The diagnosis is suggested by dem",
       "sha256": "91af93635fe90f950d623f6978a4d8e2677d21d4ca29950f6bdfe4649c128a8d"
-    },
-    "question/mcq-9a41599b7a161d886eab3ba0/option/1@544131d0fdc0d87ab640e5101ebbd073581fd2afe9f0bb4d9e4479adeda8972b": {
-      "source": "Harrison 22e",
-      "locator": "p. 2270",
-      "firstSix": "Thoracentesis usually reveals milky fluid and",
-      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a"
     },
     "question/mcq-9a41599b7a161d886eab3ba0/option/1@d3ea1610cb4d8608ed409edc98e396af2bd6adba1a64cae3c92fbe266456f2c4": {
       "source": "Harrison 22e",
@@ -90842,18 +90692,6 @@
       "locator": "PDF p. 67",
       "sha256": "de7e336526c15b694d83abd7cb7259d0bcd0fa85a3883038c20b5117c5ab601d",
       "source": "law/חוק הכשרות המשפטית והאפוטרופסות, תשכ_ב-1962.pdf"
-    },
-    "question/mcq-a1628ee74f701a26fa407632/key-note@087f8814b6fc74867b08136c1f16c21bed774cd499cf38244fe9acf809ec1484": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1159",
-      "firstSix": "Asymptomatic patients with normal blood pressure",
-      "sha256": "f9e31119a0be5ab731a11a32112b75c02fca5f3cf2bb7d069982e24f7e3c78ef"
-    },
-    "question/mcq-a1628ee74f701a26fa407632/key-note@74e81ebff53711249b0b160f9ba34e71d38db2d53b942ecdab3dbd3ab5bde15e": {
-      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
-      "locator": "PDF p. 14",
-      "firstSix": "In patients at intermediate risk of",
-      "sha256": "929ff74b3a5f5671b4994a3fc0605e83ddca5fd0b1ab48f3a9fa68f92e3dee94"
     },
     "question/mcq-a1628ee74f701a26fa407632/opening@c26ac4a93fa3ba0c9e1c56e96e22953c94f9cf8a66cb88b7bfbfdd3150e7a77c": {
       "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
@@ -96986,12 +96824,6 @@
       "locator": "section: Diagnostic paracentesis in new-onset ascites",
       "firstSix": "Table 1Grouping of aetiology of ascites",
       "sha256": "8f3809c29b82e41b9306d928f7f24f43fbabafff9dc26081f40cd43b8eaf423e"
-    },
-    "question/mcq-aea652bf81788c6adfc302f7/opening@b8c937ebbddcdd828907e720798c466bdbb9bdf9b94c9e00a45790e32397661c": {
-      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
-      "locator": "section: 1.6.2",
-      "firstSix": "For people 16 and over who",
-      "sha256": "7a55496dc1676ac3cd74b621f4fee3dd3a218537aa2d9d9624e43bf27460dca5"
     },
     "question/mcq-aea652bf81788c6adfc302f7/option/0@6b0c30bafed9cf44a38efc32d79a790010972930295a2dfdf864fe984ce591f5": {
       "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
@@ -115522,12 +115354,6 @@
       "firstSix": "Hypokalemia can result from poor intake",
       "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
     },
-    "question/mcq-d4695618f3c44a2bb123cb1d/option/1@980b78a9ed138b456b7d55ebdc5e57b81e79dcc6ad9176be9849fa7ab6c81439": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Intravenous insulin inhaled β-agonists and if",
-      "sha256": "17683a8e3b81bec4117fa88d38b0578ee1cc69bd54eaa1a50dd3923777e624a6"
-    },
     "question/mcq-d4695618f3c44a2bb123cb1d/option/1@9b164cda5409ec4213f0f21d8d88fb01459393e67764ce6b43b47bfafa69c1de": {
       "source": "Hazzard 8e",
       "locator": "p. 1270",
@@ -115557,12 +115383,6 @@
       "locator": "p. 1270",
       "firstSix": "Hypokalemia can result from poor intake",
       "sha256": "6092aafc4328be5b59bd2ad2b129375146d5c926081c97abf82e16f134056965"
-    },
-    "question/mcq-d4695618f3c44a2bb123cb1d/trap@f2709688ee0d778236818bcb3157cf64190451072844a73a500c109fd01f0329": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1270",
-      "firstSix": "An isolated urine potassium of greater",
-      "sha256": "d98b6baa3934a790418bfeb45187d82a17adf1b5d1ba56adf4b3d66068409c5e"
     },
     "question/mcq-d470730d53d9dc2d11e6c3fb/opening@385442d46f4471aaa64bfa4f8d1408d0b2ea8e0fc26bfcc90a0243bc1f2887dc": {
       "source": "Hazzard 8e",
@@ -148363,12 +148183,6 @@
       "firstSix": "Normeperidine accumulation is increased in patients",
       "sha256": "00249ab2de996dbb09b002de7aa9e371edff0b2ab371f16c32aa2edd83e2a45e"
     },
-    "question/pq-e755615da61509b7/opening@f10b6932c8bcb52d741b5bcbcec9ee90df756e90666d817537e95e4f3664604b": {
-      "source": "Harrison 22e",
-      "locator": "p. 98",
-      "firstSix": "At higher doses of meperidine typically",
-      "sha256": "ca712e212ce945c87a194842344b20737255d2cc2ab2f9b3b86d5c2164213cb7"
-    },
     "question/pq-e755615da61509b7/option/0@99ee02c2ca6997d0e23c701ecba4136d67897acff221c78d43b3b994303c2d11": {
       "source": "Harrison 22e",
       "locator": "p. 3691",
@@ -179902,12 +179716,6 @@
       "firstSix": "Although no difference in efficacy was",
       "sha256": "9b2c66a237f439a083bb414e0a34b0e15193cad3d68a3ccf07b93f1155df5252"
     },
-    "question/mcq-73e136b917bcc1a1691fc9c9/option/3@f6323e67bc8367ca694ab46fd0926dadbad6fbf4f674d1c2c574daee2d1cb9bc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1463",
-      "firstSix": "locally advanced BCC with sonidegib similarly",
-      "sha256": "cded8688c10d060ad5c90737388bcc2e8332d5c64e71050643566a53291c263c"
-    },
     "question/mcq-73e136b917bcc1a1691fc9c9/trap@cf5aacaeb527d0ab5af6a3cc6b78542ca1dd80cc78d24d627350f695f79ecf60": {
       "source": "Hazzard 8e",
       "locator": "p. 1463",
@@ -205012,18 +204820,6 @@
       "firstSix": "JJ 5.1.3 J JJ Jמטופל שהוגדרJכחולהJ",
       "sha256": "3e30df38a2c21d442c6734d64cb8472828c294c6a9592473208f4b7d9870dcd7"
     },
-    "question/mcq-b31f74bd706d5a94f93a8823/opening@2ac33028876aeffdf0fd36563bf32dd3e518f4c07acccca7b8cd52f51e10929e": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
-      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a"
-    },
-    "question/mcq-b31f74bd706d5a94f93a8823/option/0@24cdebcb2270660dba381ec3e255dcb4943f546c2731cfb947f4f47a7347bc1e": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
-      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a"
-    },
     "question/mcq-b31f74bd706d5a94f93a8823/option/0@c5d4ce6a7c7efd99bd6da55615dfc79892d178a8a287e4716e2f757efa784ad2": {
       "source": "required-reading/2MedicalDirectorCircular.pdf",
       "locator": "PDF p. 4",
@@ -205048,12 +204844,6 @@
       "firstSix": "JJ 5 J J JשחרורJמביתJחוליםJכללי JJJ",
       "sha256": "e57fabd2f765be52867a75aedb03b8264554097ac9665852c1c2eae3d067c211"
     },
-    "question/mcq-b31f74bd706d5a94f93a8823/option/2@c215d7ca5ba49fa20e7b8920ba2540dbe7c8ab81c381f1959f5f9120ee8c7a2e": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "JJ 5 J J JשחרורJמביתJחוליםJכללי JJJ",
-      "sha256": "e57fabd2f765be52867a75aedb03b8264554097ac9665852c1c2eae3d067c211"
-    },
     "question/mcq-b31f74bd706d5a94f93a8823/option/3@0b2e3e5c9f7332bf8f227635014d5dbc9d842fb12d3336470203f30d828cc493": {
       "source": "law/ng-0-2-1.pdf",
       "locator": "PDF p. 2",
@@ -205065,12 +204855,6 @@
       "locator": "PDF p. 2",
       "firstSix": "4 מטופל תשוש אדם אשר מפאת",
       "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
-    },
-    "question/mcq-b31f74bd706d5a94f93a8823/trap@5959abfe7b4a80262455e4f6416e7aefd9b0fc38957bbce38ea34dcc31c41670": {
-      "source": "required-reading/2MedicalDirectorCircular.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
-      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a"
     },
     "question/mcq-debe08fc8098ed2678f6a8dc/opening@3f5a44810bc91b2ddfe87810e1bcfc83b4376415abbf6621987b29c36e4334f1": {
       "source": "Hazzard 8e",
@@ -219034,12 +218818,6 @@
       "firstSix": "3770 echocardiography and end-tidal carbon dioxide",
       "sha256": "4386a2b63f0df89eb4197421eff5d9ea5b5bade60a8d248867d7d8447d637ed5"
     },
-    "question/mcq-7ba2a5b5cfd978a8b3a8ffed/option/2@0db1e2f6f7b57c0353c92aa926ae9fe4202c05a7477e33e4ecbcf07f76d462cb": {
-      "source": "Harrison 22e",
-      "locator": "p. 3769",
-      "firstSix": "Other findings that may preclude continuing",
-      "sha256": "8001483a00a9c64bda7f4a1cf38069c60b1fef5981eff051077bd434afb26083"
-    },
     "question/mcq-7ba2a5b5cfd978a8b3a8ffed/option/2@fc11341b8ea935c89815031107e3600ba1f5aa8e2b6d54a969dcd357e0bbc810": {
       "source": "Harrison 22e",
       "locator": "p. 3769",
@@ -221079,12 +220857,6 @@
       "locator": "p. 3480",
       "firstSix": "Cholinesterase inhibitors are easy to administer",
       "sha256": "08f6faeea9b4b8467c076ead912a996196e4423d98dd57b4a94d86aca6dc6ae9"
-    },
-    "question/mcq-97479f9bf5102677a9afd054/option/3@58a5a186f889806a1679dfc475910808c6c24f27acae42475b3fe9d716cbcba5": {
-      "source": "Harrison 22e",
-      "locator": "p. 2260",
-      "firstSix": "Known causes of ILD include occupational",
-      "sha256": "6164612f74256012bcc212a1b9bb77f9617879949c66141e4ed9ff9d03beba22"
     },
     "question/mcq-97479f9bf5102677a9afd054/option/3@fc9a1edc2887b8217bb18415c751134f8d15889c89c5aac05f99d0823bd57c1b": {
       "source": "Harrison 22e",
@@ -226444,12 +226216,6 @@
       "firstSix": "1C Guideline 16.3.1 Hyperkalaemia STEP 2",
       "sha256": "f65d8ca7fe04318d09acd3e9174ddc400035dd321f6ccae6b21af5757094df69"
     },
-    "question/mcq-13ff254c43952e57fd220faf/option/2@e4dc99c727204ee3b6187685a6b01643c812041a57753c4d4535afc1b91ef5fe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1271",
-      "firstSix": "Insulin works fastest within 15 minutes",
-      "sha256": "700f03482242e2aaa9a27fd110bf4cd4d36e1b9f2e9adddfad89b46ba9da14a2"
-    },
     "question/mcq-13ff254c43952e57fd220faf/option/3@c314e9c17187b3ce9aa01a84b1a66b1c5d246293716379339984e2c160b32f14": {
       "source": "Hazzard 8e",
       "locator": "p. 1271",
@@ -229305,12 +229071,6 @@
       "locator": "p. 889",
       "firstSix": "Trials of the sedative dexmedetomidine in",
       "sha256": "4a329314a9aa5b8ad062b95c53b7c6bcfd6bd1c37a3a680f450af50cee6adf16"
-    },
-    "question/mcq-9c8a6d3e223cbda36911f861/option/2@a34bbc46ab3ebe18096b155871a9f9a7e333d2f3d2be6dbab4ba5a5a596ac298": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Antipsychotics As a last resort antipsychotics",
-      "sha256": "0c51965e9d0902201c18997752648c13dc8bf942cdccc6e7be12fad0ec6fbc9b"
     },
     "question/mcq-9c8a6d3e223cbda36911f861/option/2@b88169ed62e2cf1fd518f2627221de0bf062bc418db21b24c587cdbd50bfbde6": {
       "source": "Hazzard 8e",
@@ -254414,12 +254174,6 @@
       "firstSix": "As such active metabolites are produced",
       "sha256": "8890ecb0fc718cb2f54a1f6540aa014bf59c45fc31a93b1fd0a378343b3e4d60"
     },
-    "question/mcq-d84fad091b9595eb8a034c32/opening@666370affc200728e56a7bfd095e36e7f1236b08e8e1d194e40a1987169d745c": {
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 9",
-      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
-      "sha256": "d1d4eb75eb5e33508e069f9bf295d21cda1450c9d25f04d8ae44a9a310f5da8d"
-    },
     "question/mcq-d84fad091b9595eb8a034c32/option/0@344145a85341e510bbdc8ac82b10dee6afc5e1d861930e682a93135fb2a89948": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
       "locator": "PDF p. 10",
@@ -254450,25 +254204,7 @@
       "firstSix": "DPP-4 Inhibitors Dipeptidyl peptidase 4 DPP-4",
       "sha256": "ae91926ffe0d90ae6c2522bcb20ed127babeae7c079d0569b9279ec2208d4b0c"
     },
-    "question/mcq-d84fad091b9595eb8a034c32/option/2@4816afcb12aee0c278348c35e2c4f5026cbe755dd7376411f5b6cc36e79b4c3d": {
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
-      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602"
-    },
     "question/mcq-d84fad091b9595eb8a034c32/option/3@162e1c62f1e326d49f1276838b95e52b66f1f7adfdceb8837733df91528ba635": {
-      "source": "guidelines/ADA-2026-S13-older-adults.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "If used sulfonylureas with a shorter",
-      "sha256": "93bc14cfdb40106c7088b8e002b20a466c3e3e3426eeafc6729295e3ad5e3e5b"
-    },
-    "question/mcq-d84fad091b9595eb8a034c32/option/3@cf5ebcf693d116f6f81dabf975fff341e484a31965df5833ab54e70db0ff4680": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1579",
-      "firstSix": "Glipizide may be safer to use",
-      "sha256": "2af4e8cb037017946447db2d856b1cf7a5169f2c68bf43a3d809e47a2303307b"
-    },
-    "question/mcq-d84fad091b9595eb8a034c32/trap@bdeaa945bcd4df55b8544b5166d2ba126f5d3a958841fe1980a09f5a71edd6f7": {
       "source": "guidelines/ADA-2026-S13-older-adults.pdf",
       "locator": "PDF p. 10",
       "firstSix": "If used sulfonylureas with a shorter",
@@ -300629,6 +300365,373 @@
       "locator": "p. 1552",
       "sha256": "8ea3b365a52852b2f221fb0c2cb2384de9ac3bee3f305e37b49b5eca47a5b974",
       "source": "Hazzard 8e"
+    },
+    "question/mcq-13ff254c43952e57fd220faf/option/2@680838a8412cc2534ca89c126ed63a93038845ec3cc7d95a10e00c0208ee38e9": {
+      "source": "guidelines/UKKA-2026-July-hyperkalaemia-in-adults-guideline.pdf",
+      "locator": "PDF p. 132",
+      "firstSix": "Amended blood glucose monitoring schedule which",
+      "sha256": "9efcdf67e04bd5ca07c38e02b04220152c18caf395caad2423590b0bedaa7a94"
+    },
+    "question/mcq-17a08e9b59afdac951469d08/option/2@292a5149b4250d484dcc890e502181ae83d3d54fb0c770648dec5a3185b99638": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-17a08e9b59afdac951469d08/option/2@809528506767db64551c0ee4f23be28803dae756c5df0e26f285fd0fa26b7558": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "א14 בגיר של המטופל לפי סדר",
+      "sha256": "0ec7a253e01c20e6c1e1c438861bcdec71e9679aedbc0804ae97ea3b7607de54"
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@781a5a111b1104ff142b28769d474a8bc13c953b485c45c228914ab8b59573c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "In general as anabolic agents both",
+      "sha256": "b6cc8fb8e0f504eff10425f7050a4b15e49a9ddcd357ee9cedac8f2e7b32088b"
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/1@78796c58b988f12bb0670f2a1ea231b808128b6a12e053a8b641e77d78f1da0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "In addition patients who continue to",
+      "sha256": "f7bb353a53c34c1e5d5761ea554749398fdd16509eadd0261b689a314877d74b"
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@9e9f3d369138d2dd5e56f293f016de180dce0043a14923067ec5cb5e3a71a6fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Its use is currently restricted to",
+      "sha256": "ece26263e9123a25d937d746d3102a2ae7c7aba1a581d0d4f405f6147561862e"
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c/option/3@b6be3f75c48376c78d8c231b39a0e2628951380c8b98b829828f1ec7314643a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 778",
+      "firstSix": "Anabolic agents such as teriparatide abaloparatide",
+      "sha256": "90a45a64589f4de3259e0c7456e011a200872498d6db9645cf6445b3c84fb2ac"
+    },
+    "question/mcq-466122170df1c2890b1355b3/option/2@1465a0b76fc03172733bc3ba98f8acf3cc446b289e393ab7dab71b4749de8edb": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "It is a synthetic mineralocorticoid frequently",
+      "sha256": "48bec913835da7f6ff0206729157110a305906d1ad8976ee0a4bf294e41a235b"
+    },
+    "question/mcq-466122170df1c2890b1355b3/option/2@d428153a3357669dc8839c7689ad82a649701f1f302b03a3c936404cab4ada2e": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Most pressor agents used in OH",
+      "sha256": "cced604ef5395fa0d3e1f6a381ed28e168d03bfc78d6ab635dd7eaaab4c57cc1"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/option/2@05130291b110cb8256102bdb435c2b9025c359ef91ae96b86e0492b9265929d5": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "4 מטופל תשוש אדם אשר מפאת",
+      "sha256": "cebc02824f803ad4281fbe8babeefd1e84ba51d07936a050e67fe016f4f80dee"
+    },
+    "question/mcq-5acee2d958c3195d8016f799/option/2@bf3cadd35cb1327ad3e0d50c4f35c978e76f119a4347bb937f172ee9b57e30d8": {
+      "source": "law/ng-0-2-1.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "8 מטופל שיקומי מטופל הזקוק לטיפול",
+      "sha256": "981f87479963442129540be6324a2ed573ddb45bf1bc457ff0e0b142eff916c3"
+    },
+    "question/mcq-5d25492e4bad818e73945cf6/key-note@7ae35fcfac92bec0e16af2012912d1beba70f280b7b6a0ee56a43017066638bf": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "The resulting translocational hyponatraemia is often",
+      "sha256": "f8b4c11d79a771398d0f9e739ec3f7c5a3d115b080fcbaae2f3ce7eb8f50095e"
+    },
+    "question/mcq-5d25492e4bad818e73945cf6/key-note@82c48ba39aba6584ae8eaccc611f5ec2bff82a8e6d9f391e914f6ccaacbe3d3a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "In contrast to true hypo-osmolar hyponatremia",
+      "sha256": "fcc17c6dc671d9570f9ba117ff97f1b2e10da6cee08535bcaa454ab86eabe5c0"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/option/0@666dc1446111d096e810857b583e5bc9f96bdcc1ed61435ef993c17881dbdab4": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "א8 הנוטה למות אם נוכח כי",
+      "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
+    },
+    "question/mcq-6bb7a472ee4fa80389615d51/option/0@acdcacc5fce0fa373abb0c8cd8df3036104fe3ab263afba59395331137197e75": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/opening@7f49d6e0febff178165e22c9a11e0ac8b991ca182e05f7daa9981b2385e5eb32": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 288",
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/opening@8212576c487a7626e752e6bb6ac5b357f85255305e2dd133bcad749d6d67302a": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 288",
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/0@d42155a5ccb271461a089176a01868c3af72c6bb3f339ef570fd46e40b481b35": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 288",
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/1@b0a7d3458b1f2a2421df2da1333ebeb3537a31f632db4cad9addcc4bf7cc7682": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 270",
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/2@f57854cd4c6e983590a35beee722baad12fb422cddfcc0c5893c8682d0798514": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 134",
+      "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
+      "sha256": "910a44fabad25b400f8b3d1a6f4c8258591a090b5d6e233bc4491864eed1f421"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/option/3@64d6ee9f2899b61ff7e8453d404fc48407fb597dcad5ca6898ea38e7b78e56d8": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 288",
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18/trap@fdf913e2e27cf0a8f3d3b5666234dc5db01ed940e4eee9184f0ad9f4e7d255ec": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "PDF p. 270",
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98"
+    },
+    "question/mcq-73e136b917bcc1a1691fc9c9/option/3@8542e6319f52e1c11377c2cb751a2621523b084d57db0c29678745738993b1f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "question/mcq-7d49ade42676d681f447d1c1/trap@be6af3aa63fa5d71c35e98948f228f5347133c84f928631af69d9bd6088a4275": {
+      "source": "Hazzard 8e",
+      "locator": "p. 652",
+      "firstSix": "Recently more of a role has",
+      "sha256": "020950e16934c9bdba5fe20f67274579d8c21dd4f8a121d3e1971b0e7edbc655"
+    },
+    "question/mcq-816a79a1791517b190352ff2/option/3@913ad6e05df2619f0d373c287b267988fc6ef90a3e0e488b8295655cb9abe20d": {
+      "firstSix": "3 convoluted tubule long half-life and",
+      "locator": "p. 2144",
+      "sha256": "f469939b16b1ca62e7868019931da00323551fcc68138f276f8bec65d50b8ebf",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-9c8a6d3e223cbda36911f861/option/2@9823fda2c7449938a260c3590fc9145e98489cfd086cc5cf9db7f97d552c5ef6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 888",
+      "firstSix": "In selected cases such strategies must",
+      "sha256": "d0242903df3a9d024d06f805f5d0662b3c3730701a8a28ae346d9fc36a292495"
+    },
+    "question/mcq-a1628ee74f701a26fa407632/key-note@b5a5dbcd2ff97d269c089fec8bea51169ffb50edb69778adb1b7add618ee2b30": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "In patients at intermediate risk of",
+      "sha256": "929ff74b3a5f5671b4994a3fc0605e83ddca5fd0b1ab48f3a9fa68f92e3dee94"
+    },
+    "question/mcq-a1628ee74f701a26fa407632/key-note@c7329942388f3b0b4cd85238335abc3c30d7a995b36b55048ddfda8f805cfb04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1159",
+      "firstSix": "Asymptomatic patients with normal blood pressure",
+      "sha256": "f9e31119a0be5ab731a11a32112b75c02fca5f3cf2bb7d069982e24f7e3c78ef"
+    },
+    "question/mcq-aea652bf81788c6adfc302f7/opening@a61fbe23210307b834d3945005b2ab6a9f0fd261be2c1c18a0e852a29923a524": {
+      "source": "guidelines/NICE-NG232-2023-head-injury-recommendations.html",
+      "locator": "section: 1.6.2",
+      "firstSix": "For people 16 and over who",
+      "sha256": "7a55496dc1676ac3cd74b621f4fee3dd3a218537aa2d9d9624e43bf27460dca5"
+    },
+    "question/mcq-c22fe3e92df4ec6916d47d2e/option/0@c63c2c793718d766e029c07b1baa60c4ec831a64ce3a18bf1c68ec4a290953f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 710",
+      "firstSix": "TABLE 47-10 EXAMPLES OF BEHAVIORAL INTERVENTIONS",
+      "sha256": "4e2a042bb6c2a66c34667550ae514b9114d8d1953e886cdac8832ebf82426593"
+    },
+    "question/mcq-e38a159784baf82abc35df47/option/1@598d09109cac575695b80c367563790fac3137cc0ed457e65c840eb45ee7ae43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "Indications for teriparatide include a T-score",
+      "sha256": "dc7a69d0e0db4a6407ece5f4198c41bda252500a7378f88cfc8d6eaf2d0bf7eb"
+    },
+    "question/mcq-22d40531496157bf89367a14/option/2@0c5ec834f01b5bdd12884e3553cfce2c90bd671e9f059ef6577b23160039cc0e": {
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "locator": "p. 2270",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-3c78cf9dfafcaef9e0c48cf7/option/0@41ce315540484ac641872bd53091d421db32e230c578b5324a4d6f26c931e85a": {
+      "firstSix": "Organ system therapeutic category drug s",
+      "locator": "section: TABLE 2",
+      "sha256": "f56991a2ac5b48ccb9db1e499712086c246f0207b1facffe99cb9ae633b28dc3",
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+    },
+    "question/mcq-5246ac527e9c88418e062ad9/option/0@d03bda102f0984fd49efafb525c2878b7b12fde7ac0c47b750c0da6e09b81de8": {
+      "firstSix": "Common side effects of SABAs are",
+      "locator": "p. 1248",
+      "sha256": "255a4d4291e0c0f32fd6f84cab923b6d994314bcf9f45f4d63536e14850bfd1b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7ba2a5b5cfd978a8b3a8ffed/option/2@92d9bcca3108944c0cb1539bca6e07fb2b8d5494d37681adca16c70cd8443cba": {
+      "firstSix": "Other findings that may preclude continuing",
+      "locator": "p. 3769",
+      "sha256": "8001483a00a9c64bda7f4a1cf38069c60b1fef5981eff051077bd434afb26083",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-931ef31dad6f26ea675e52e5/option/3@cb9e997ed060358f79f7970e124ce3a7953cbd05ac12192eb70d5dd953c7ed6f": {
+      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
+      "locator": "PDF p. 10",
+      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
+      "source": "exam-cited/Diabetes - ADA Older Adults 2026 (NEWEST).pdf"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/opening@788896166348fbd5919ec59ecb838272f1e036f9c2bfbe210206bb9d1956a124": {
+      "firstSix": "Furthermore the prescription of benzodiazepines z-drugs",
+      "locator": "p. 639",
+      "sha256": "07a1ce14a6632bdb02edf175fe8c77127645650691e3cc9bfea7f3fa8ef3e48f",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/opening@c16c6a4abc3855613cab60be98b0b48b6ae909b9936e6e1499cf2e46233fb5fd": {
+      "firstSix": "They should unwind prior to going",
+      "locator": "p. 662",
+      "sha256": "3aa082b135098c7a4b68dc29e2cb8d263c155ab319100fe61f4c63125fe2ec61",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/0@6417bcbd8aa58d490590754b0ce49c774754901f35c28c69819f877fe6df9a38": {
+      "firstSix": "Evening light exposure may be useful",
+      "locator": "p. 662",
+      "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/0@72a5ba95fd77661b36560a609bbe363c9cc03e0f581efdef83752e81d588fb8b": {
+      "firstSix": "Evening light exposure may be useful",
+      "locator": "p. 662",
+      "sha256": "4a69fe93a042986e8e2a115b3871b6f9dfda97dc699446ba50613b5d81c563ae",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/1@1be2e1c37888fa6d95266fbd809f4b7a4373bddabefe7b894b80c88a061eb799": {
+      "firstSix": "If the patient cannot fall asleep",
+      "locator": "p. 662",
+      "sha256": "4775024ff4346126b873c11502114fc9d64672b2e29063b999f5bb7447d5e4a0",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/1@e70f745b038b89745adf11e593bcb0517f7c48b5006d988a13b07e759332dfd7": {
+      "firstSix": "Nonpharmacological approaches to the management of",
+      "locator": "p. 639",
+      "sha256": "ad05feaed1dae546740e520685e76ec293d33b1ac50bbb5786aae502acccbfa4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/2@3d8421003622fe9b703b25fdc01397c45fe89a49ed6a00b465fe6cc913f27838": {
+      "firstSix": "In fact a study in the",
+      "locator": "p. 661",
+      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/2@8b0cc95fee0c9dda6250cca233a09fcc5686b66bb93534173c00b6df45261b54": {
+      "firstSix": "However if there is comorbid depression",
+      "locator": "p. 661",
+      "sha256": "c125c258c6f2f13f0a9a9ddeace0e37727ba78b8642e93bd9f02cba6752273a4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/3@2ed2dcaf76848c3567c41b530fc9ccfec894dbe98cd4ce6bb720ea8884828c3f": {
+      "firstSix": "Concerns remain regarding the risks of",
+      "locator": "p. 659",
+      "sha256": "fd7f05b30e072d003ecb6516e5aae5883b66f0ef7e4af1ef5237e3ea24550d16",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/option/3@afd5e76a3e91150a9607aafe50db49f8ff67ba6c2e1dea1a66f68fe320e04299": {
+      "firstSix": "Pharmacotherapy can be considered when insomnia",
+      "locator": "p. 659",
+      "sha256": "6b2f594f79971fa420b8ba5f5883979e30c6ccc48b9cda9e56b7f7e4f89cb45e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-93b284dfc4d5668ada0aa526/trap@7646847503ad2ef4fd789a0aec9af253c906980d65fc7a23f6e10384ea4b0e3d": {
+      "firstSix": "In fact a study in the",
+      "locator": "p. 661",
+      "sha256": "36fe8bd337eedae72ddab05af65b023baa8f85aea4e6d5061e328745ddb26c71",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-96cf6cb8687fb05d9e05b4c3/option/1@7df1813aefe4dd1da7e24fad887baf9c557c5fd73ebeee1a7af58571c51d2db3": {
+      "firstSix": "Levothyroxine provided no apparent benefits in",
+      "locator": "section: CONCLUSIONS",
+      "sha256": "7458f0c1430ed5bd8a69a14f64e3bd3dda6871adbaffc7508d626dbea2512fe1",
+      "source": "guidelines/PubMed-28402245-Stott-2017-TRUST-levothyroxine-subclinical-hypothyroidism-older-adults-abstract.txt"
+    },
+    "question/mcq-97479f9bf5102677a9afd054/option/3@814bd1fdc7c8077a1e38ac1911fb67bc684b7b2453696f0632d497e2dbb83cfa": {
+      "continues": true,
+      "firstSix": "It is important to note that",
+      "locator": "p. 2264",
+      "sha256": "2b0b127025c9b4938a4272df148604778dcaaea89dad098ac790c6ffd7730fec",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-9a41599b7a161d886eab3ba0/option/1@0a5fad930502a80e7dc70c078c7ae901c65c1f2b20a5eb5c95cc2c37746f0b13": {
+      "firstSix": "Thoracentesis usually reveals milky fluid and",
+      "locator": "p. 2270",
+      "sha256": "c27b1601a80ec68dde86106cb7f6303d9bbed68235701f99b1e7ce63f9c0656a",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-b31f74bd706d5a94f93a8823/opening@4d04c0cdb9f35c9caaa796afb514e497b2b80e4c725b2668fecb0b009c7585da": {
+      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
+      "locator": "PDF p. 4",
+      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a",
+      "source": "required-reading/2MedicalDirectorCircular.pdf"
+    },
+    "question/mcq-b31f74bd706d5a94f93a8823/option/0@e38db4b65964f06b63241ca8bb56c92298f7ef6c5d826e34f991fa7f231a02ea": {
+      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
+      "locator": "PDF p. 4",
+      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a",
+      "source": "required-reading/2MedicalDirectorCircular.pdf"
+    },
+    "question/mcq-b31f74bd706d5a94f93a8823/option/2@da7fcf470d6adda196b4abec0a2cf3ef8051dfc2e19cf51cba65bbf43e12d461": {
+      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
+      "locator": "PDF p. 4",
+      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a",
+      "source": "required-reading/2MedicalDirectorCircular.pdf"
+    },
+    "question/mcq-b31f74bd706d5a94f93a8823/trap@106d5d8e76f696e071a5cb766014d98cfd074a739c06e6075bfddab0f0e15eca": {
+      "firstSix": "4 ולהמנע Jמהחזרתו Jלמוסד J חוזר",
+      "locator": "PDF p. 4",
+      "sha256": "c037eee9721cb09fb9b1abeeb69fe4d89aeefed239e5a5a1739a6befb724eb0a",
+      "source": "required-reading/2MedicalDirectorCircular.pdf"
+    },
+    "question/mcq-d4695618f3c44a2bb123cb1d/option/1@23b0765148c8a3aea0375c70f84b5b5318ab55f8578ac80434a86de6c8fb1799": {
+      "firstSix": "Intravenous insulin inhaled β-agonists and if",
+      "locator": "p. 1271",
+      "sha256": "17683a8e3b81bec4117fa88d38b0578ee1cc69bd54eaa1a50dd3923777e624a6",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d4695618f3c44a2bb123cb1d/trap@3c293c4da1a4c611aaf91c2097fe8b6cb68f12fedbfc7b3165194c0639047304": {
+      "firstSix": "An isolated urine potassium of greater",
+      "locator": "p. 1270",
+      "sha256": "d98b6baa3934a790418bfeb45187d82a17adf1b5d1ba56adf4b3d66068409c5e",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/opening@e350931a4fb6f37e1c251f60d2ecc63b83cdd52d0c02f1fce52111f6f09595c3": {
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "locator": "PDF p. 9",
+      "sha256": "d1d4eb75eb5e33508e069f9bf295d21cda1450c9d25f04d8ae44a9a310f5da8d",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/2@9cb6fffeafd00a8b158fed4766d5946c153396771267bf52f4e895861a08b3b9": {
+      "firstSix": "Glyburide is a longer-acting sulfonylurea with",
+      "locator": "PDF p. 10",
+      "sha256": "98fc594eef3486583dcc954a2b3d4da1d3a620e8e86e6a6b4c7ea33baeafb602",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/option/3@b91292765c7610c9fcfbc8ac4ad3652558417aaeede95705a8aadc4554c1aba8": {
+      "firstSix": "Glipizide may be safer to use",
+      "locator": "p. 1579",
+      "sha256": "2af4e8cb037017946447db2d856b1cf7a5169f2c68bf43a3d809e47a2303307b",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d84fad091b9595eb8a034c32/trap@c33c69d34859037107d8a9d833e5f9db5abf4d48ff8a103354ff85ce3dd84960": {
+      "firstSix": "If used sulfonylureas with a shorter",
+      "locator": "PDF p. 10",
+      "sha256": "93bc14cfdb40106c7088b8e002b20a466c3e3e3426eeafc6729295e3ad5e3e5b",
+      "source": "guidelines/ADA-2026-S13-older-adults.pdf"
+    },
+    "question/pq-e755615da61509b7/opening@847fc64853025668a82934af5191d1b7166eb1d8fbac38c5c3009791ceb6d2d2": {
+      "firstSix": "At higher doses of meperidine typically",
+      "locator": "p. 98",
+      "sha256": "ca712e212ce945c87a194842344b20737255d2cc2ab2f9b3b86d5c2164213cb7",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -301149,8 +301252,8 @@
       "change": "dae245b0046eb602f8f22730ab845b10cccd6182a1bc563104956708b702588e"
     },
     "question/mcq-21655115594c8fb8b74ecb68": {
-      "issue": "cover-15/clinical-decision-mcq-21655115594c8fb8b74ecb68",
-      "change": "15fccf61e7c4ccebf6841f7e0883fc3b73cac3988ce4ea68646f256fa3687651"
+      "change": "4a673881ef7a7f2777334afde3b1df59885f2a6fa949c13fb57dc4f2079e640d",
+      "issue": "fix-agy-2412/mcq-21655115594c8fb8b74ecb68"
     },
     "question/mcq-22f162fd1a7df7479fe1bdb8": {
       "issue": "B6-reviewed-mcq-22f162fd1a7df7479fe1bdb8",
@@ -301257,8 +301360,8 @@
       "change": "19a0f6507604fb88a3c53565e664e5f71a19eb1fffa49c352c999236d277be2a"
     },
     "question/mcq-466122170df1c2890b1355b3": {
-      "issue": "closeout2212/mcq-466122170df1c2890b1355b3",
-      "change": "94f0557951519f055bc6d7b160a4f076354a9f6584bb4a39ef1b5099edfcbc83"
+      "change": "22b451274c33d4340326b7d217c9567ed488e62131a374128f4c415bb8bfdc31",
+      "issue": "fix-agy-2412/mcq-466122170df1c2890b1355b3"
     },
     "question/mcq-4a67daf896618faf079e1cb0": {
       "issue": "cover-13/clinical-decision-mcq-4a67daf896618faf079e1cb0",
@@ -301485,8 +301588,8 @@
       "change": "07b27225e62486d4cedcaeb5a9b7fc909d830dbbe6cbaa35aca846b9c14660f1"
     },
     "question/mcq-91c67fa287c0724b8c8c181e": {
-      "issue": "review-B7-mcq-91c67fa287c0724b8c8c181e",
-      "change": "b03e980a96eaec33902406a4acb3e500564814980ab2b2bac493b342d1d0bd70"
+      "change": "a560e11abb3d3a6dbaef4fe5e8e5926eb5e0e057bc8a304d3b4507ffb32cbc71",
+      "issue": "fix-agy-2412/mcq-91c67fa287c0724b8c8c181e"
     },
     "question/mcq-9386b060b5facc28a475ae60": {
       "issue": "oldest300/duplicate/mcq-9386b060b5facc28a475ae60",
@@ -301745,8 +301848,8 @@
       "change": "80b2e8477ae40ce4473bb2011c3b019c8b23f63725058b916f36ff22a502a548"
     },
     "question/mcq-f63ee6f470a294e257ad3c07": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "564fcb1b9c910a55c24db329231de8237b9e1b7f4381d7d05f295ae5699b8bff"
+      "change": "c54037550b90cfcc2d46781cd68e01e33f26488e960c614fd6e1ae8a9b327d1a",
+      "issue": "fix-agy-2412/mcq-f63ee6f470a294e257ad3c07"
     },
     "question/mcq-f87b9a32e87bcf0674ec722c": {
       "issue": "coordinator-28/external-collection",
@@ -302213,8 +302316,8 @@
       "change": "e0806d186ae8845130a2eb6b91afb0b79abefab5fa7917780b0bb4e89fc22d32"
     },
     "question/mcq-9c8a6d3e223cbda36911f861": {
-      "issue": "closeout2212/mcq-9c8a6d3e223cbda36911f861",
-      "change": "2425fa5bc2d45377a4410c69e98fe5f20f42ddcd6b516dd0c005578337bc0aec"
+      "change": "b7f8abcf18e9ee7f62bdac7e5dbf792b09ce324ddc7d2793a9f23cfbfcbf4d36",
+      "issue": "fix-agy-2412/mcq-9c8a6d3e223cbda36911f861"
     },
     "question/mcq-9c8e1cf01c5a17bbddfa202f": {
       "issue": "meaning-meaning-b06-mcq-9c8e1cf01c5a17bbddfa202f",
@@ -302265,16 +302368,16 @@
       "change": "65d3f1d6ab936e67efae27cf4df55d7f3a6594b2855a18a63a40854b55576972"
     },
     "question/mcq-aaf72918324cc9c0d0edb406": {
-      "issue": "meaning-meaning-b05-mcq-aaf72918324cc9c0d0edb406",
-      "change": "30f3885092bed0677d757735138d8b04be9003aee286c3bd2e87a5d95ea155c9"
+      "change": "f46309782dc7c5cb662cb569a19fb9b1153b8339861d648af6bb197bdae4847a",
+      "issue": "fix-agy-2412/mcq-aaf72918324cc9c0d0edb406"
     },
     "question/mcq-ab72006e3e7d075045bdfef5": {
       "issue": "reread-2412/mcq-ab72006e3e7d075045bdfef5",
       "change": "406418066d356ffcc06c8a4995474c7fdaa36520658a63a9070a90f2c61860b4"
     },
     "question/mcq-ac463d5cca925f4ddacb4509": {
-      "issue": "coord-evfix-A4/11",
-      "change": "eee12c5e6c0157dd2911eb03f206181b6638dd5016b160d553355666310bd899"
+      "change": "b6fb362cce5762ad71205eb8bace59f9e60292991b43e9615387e836860f1b09",
+      "issue": "fix-agy-2412/mcq-ac463d5cca925f4ddacb4509"
     },
     "question/mcq-ac73d9abee3cf7cd64d43860": {
       "issue": "parked-unchecked-16.12.2026",
@@ -302365,8 +302468,8 @@
       "change": "0e17966fe8e29b4fb67eb12bd36f5cdcc63c1ece2605dfa5e65c0ed1e928c85a"
     },
     "question/mcq-c3fddc2dc78844cbab2818cb": {
-      "issue": "B6-reviewed-mcq-c3fddc2dc78844cbab2818cb",
-      "change": "b3c5008b2dcf6e0c2be41907d11c4dbc874908a02c6731f2c90b27a5dc1979b6"
+      "change": "93cba0c1efcf540af00825b469abb4dcd1b4b91cce9e344cd05271a55de333ce",
+      "issue": "fix-agy-2412/mcq-c3fddc2dc78844cbab2818cb"
     },
     "question/mcq-c468d3ea8f9e110240f6aaf2": {
       "issue": "parked-unchecked-16.12.2026",
@@ -302377,8 +302480,8 @@
       "change": "82b1441d801351bdf4826120184fd019fa8db10a1894a1fa24b7e01328ee81c0"
     },
     "question/mcq-c5a00bbe977c93453b987289": {
-      "issue": "reread-2412/mcq-c5a00bbe977c93453b987289",
-      "change": "0e8adc2bef491b9a01c6df0ccd8c0a70e973e6e85f514b769cedd7e9939f09ad"
+      "change": "620461f70189fbc1e1cd4c9c26bf359fcdaca87c36a5a07f8287ac7f161c6441",
+      "issue": "fix-agy-2412/mcq-c5a00bbe977c93453b987289"
     },
     "question/mcq-c8011072b9bc4a0d8d109047": {
       "issue": "B6-reviewed-mcq-c8011072b9bc4a0d8d109047",
@@ -302641,8 +302744,8 @@
       "change": "df756a64e4ab4254bb927b2fbfa46a96453c0fc0caee8bc3b45becd10eaa6495"
     },
     "question/mcq-19bcc26548b5f8512045b40e": {
-      "issue": "oldest300/reference-incomplete/mcq-19bcc26548b5f8512045b40e",
-      "change": "9125b1b6135afb3268c591622a3e382cc6b80e781bb5d1a144f4958d654dc37d"
+      "change": "b7e81401784eb9134f8ed68bd1c97e6e72b057063d8334c8fe4a4c70c58f1cf0",
+      "issue": "fix-agy-2412/mcq-19bcc26548b5f8512045b40e"
     },
     "question/mcq-1beb6d0b3c8c582ec4890d73": {
       "issue": "parked-unchecked-16.12.2026",
@@ -303021,8 +303124,8 @@
       "change": "9484b01624d707dd048994007727ff9b6c28d8af033bfa94644d7e902c32d130"
     },
     "question/mcq-816a79a1791517b190352ff2": {
-      "issue": "cover-15/clinical-decision-mcq-816a79a1791517b190352ff2",
-      "change": "33e7de9ea6d9dc925c21511e10433cdc0bd2eb7574f288db5b0623bb5aa32f88"
+      "change": "d06a7726e9b861e7b888c0cee3000fa7b5030c11be96beddbc96c1f2024c9bed",
+      "issue": "fix-agy-2412/mcq-816a79a1791517b190352ff2"
     },
     "question/mcq-8522129fa92613c5c12b561c": {
       "issue": "parked-unchecked-16.12.2026",
@@ -303285,8 +303388,8 @@
       "change": "1ae47379ba3a40b0b3bec070e4423fe834dc14bdb58cdbbc9eb87260f7a76dc6"
     },
     "question/mcq-d84fad091b9595eb8a034c32": {
-      "issue": "closeout2212/mcq-d84fad091b9595eb8a034c32",
-      "change": "e817e0356eb03ed59e39feaa06dd1f6c5263485eb96553c326696302459e6952"
+      "change": "caf7dcc8575c7fc2d0d783e6164516df90219e5dd7550bbd506c9ab3d60b1882",
+      "issue": "fix-agy-2412/mcq-d84fad091b9595eb8a034c32"
     },
     "question/mcq-d9918949f3e9ed39a2c71970": {
       "issue": "closeout2212/mcq-d9918949f3e9ed39a2c71970",
@@ -307137,8 +307240,8 @@
       "issue": "blocks-2412/mcq-37ef49b08af5012046c10790"
     },
     "question/mcq-3c78cf9dfafcaef9e0c48cf7": {
-      "issue": "oldest300/reference-incomplete/mcq-3c78cf9dfafcaef9e0c48cf7",
-      "change": "95eb94c9c1b3322b904680a1b2aa811bfe5c3b96c0df01135bc9b06b1aedf345"
+      "change": "4f74770ef399966186c55b79abf97e731afeaba65f70d652335f02090ad36e0f",
+      "issue": "fix-agy-2412/mcq-3c78cf9dfafcaef9e0c48cf7"
     },
     "question/mcq-444c15e90f9f516f44875745": {
       "issue": "parked-unchecked-16.12.2026",
@@ -307797,8 +307900,8 @@
       "change": "79b668f873637deac5295aa2bcc9f617c0219613bf2215961732d57f108a9051"
     },
     "question/mcq-a912eb506f691dd06c69c737": {
-      "issue": "B6-reviewed-mcq-a912eb506f691dd06c69c737",
-      "change": "128c3cf9bf15f8ca077ea433cacc5a576d22cfa771f9b28aa452f437f5496c68"
+      "change": "2409e90b00cb2fa09b9bb79e8f020a04b1ca581d7d0add3da350bb69684e514c",
+      "issue": "fix-agy-2412/mcq-a912eb506f691dd06c69c737"
     },
     "question/mcq-b0830837aa5b57c0f1e2f3e2": {
       "change": "5985089b47600f535458b830a990ca2a0c0678ac46886bdbca0a5ab43253de6d",
@@ -308401,8 +308504,8 @@
       "change": "c5614a41f370692925136046ee91f8f25dada598d8467141ce6bee57e16d3ae9"
     },
     "question/mcq-13ff254c43952e57fd220faf": {
-      "issue": "meaning-meaning-b17-mcq-13ff254c43952e57fd220faf",
-      "change": "d0e20abe7d0fb79ecd57cfc3226bb0201cf9be5a062a69be7335ed41404f218f"
+      "change": "c4054e3e08ad99ff11af01d238726ec37ed4b4ff97f6e671e75daad9985f061d",
+      "issue": "fix-agy-2412/mcq-13ff254c43952e57fd220faf"
     },
     "question/mcq-193057b77e1f7e15b1cea8b9": {
       "issue": "approved-surplus-mcq-193057b77e1f7e15b1cea8b9",
@@ -308453,8 +308556,8 @@
       "change": "428c3271c46278ab91eac7c30ea3ec5130816afccb90a9ec87f56c9bb260161f"
     },
     "question/mcq-90b45cef87dd370bbec69f19": {
-      "issue": "agy-v806-section-1-row-22",
-      "change": "29bfa3883ccee3484937d4668077b417ca2ac0848ac1ecff82c3deb6af042bfd"
+      "change": "fc6d31fab52bc7ce3a22f77e78018db8a28d77acbb0245d6d3e49185106118bb",
+      "issue": "fix-agy-2412/mcq-90b45cef87dd370bbec69f19"
     },
     "question/mcq-96e73d093ad671f5ad7ae40e": {
       "change": "3af0e89aac708b8b6483bdf5a9160101b401013ba9afbf07934f8bfe1c88a991",
@@ -308633,8 +308736,8 @@
       "change": "f8af36eae4086185010b76b24ee7094909b4c2122b123eab43534e233ee33c20"
     },
     "question/mcq-76743951dcf78baa540db9ff": {
-      "issue": "review-B7-mcq-76743951dcf78baa540db9ff",
-      "change": "fb0418a83e9b65da030fed8a6b50237a838466e1c2ccbbcf29f75a602d012889"
+      "change": "b6f26d8bb2cef5a5b235e8ebdddc0de11cab22bc45728ebf27d6013edf4e89f4",
+      "issue": "fix-agy-2412/mcq-76743951dcf78baa540db9ff"
     },
     "question/mcq-76fb4ce0edbbab9f1ac529f2": {
       "change": "db6491235970d0af3d60ad98f8fa18786c3276d87cb296e367c19521efc4a1ff",
@@ -308669,8 +308772,8 @@
       "change": "81fae6ccdd81255185b143fd3e994ebc7bf8ba0184a96863ed1ffe2ca76bafa8"
     },
     "question/mcq-9ffc14a126e730d4cbf47c96": {
-      "issue": "givefix/mcq-9ffc14a126e730d4cbf47c96",
-      "change": "c1c57ff583deb0173beb51fe9b29675c3db2b95ac4452de7313962be79b477b0"
+      "change": "ad37befa4eb8b5462b61c052d1df7e3809ee6b15b8a7083987bed88b2dc819ed",
+      "issue": "fix-agy-2412/mcq-9ffc14a126e730d4cbf47c96"
     },
     "question/mcq-aaf51ceb70488796bdcb790d": {
       "change": "f409f113baedab28b204999d9abf1c29ae8afd0456347e1e25ed07a9c8aa191e",
@@ -308981,8 +309084,8 @@
       "issue": "blocks-2412/mcq-2035d983cbbeddc401646b0e"
     },
     "question/mcq-2f13693cc42719415193c0c4": {
-      "issue": "closeout2212/mcq-2f13693cc42719415193c0c4",
-      "change": "cd33e758d0d8f077a6b8b1b9e0e11883e8cef4dc79263bde93e72c85dc741fb0"
+      "change": "a39109c93a2c23a2cdafa183b700d2b8dca4c52c472375b3b74cdc4b1c896f8a",
+      "issue": "fix-agy-2412/mcq-2f13693cc42719415193c0c4"
     },
     "question/mcq-36258ead3f0abd7bfd8d5f68": {
       "issue": "weakfix-r1",
@@ -310637,8 +310740,8 @@
       "change": "454dadd7dd02e91fd5a6e2fc9c2d77070520c13d7b5a9002c8f06199bde2ecfd"
     },
     "question/mcq-94d8d083a8c02aada8820fe9": {
-      "issue": "weakfix-batch08-wording-mcq-94d8d083a8c02aada8820fe9",
-      "change": "50b93d30fec6b580469830dd7c0b374b8b555a79c69c21f2bdee7b6383314c15"
+      "change": "22a33418f3fcd5da400ef6dc863591ca577ae434ec6e7fa8c76c2365ac5dc25c",
+      "issue": "fix-agy-2412/mcq-94d8d083a8c02aada8820fe9"
     },
     "question/mcq-9f63cc6cc65463643f15d415": {
       "issue": "parked-unchecked-16.12.2026",
@@ -310757,8 +310860,8 @@
       "change": "2b54131b0413e70b1624ac0caebd38a9fe5f6067c8aa1873ec1b74158566edfb"
     },
     "question/mcq-205f2e055b214351f057a5f3": {
-      "issue": "givefix/mcq-205f2e055b214351f057a5f3",
-      "change": "83573121a23dc6097e48d306272c90c8848aedb30d0497f38d58dce7201a445d"
+      "change": "cd3f008b9371f63872e3b210c97809fdf57ac26948b4aa8f5e018b044886b8f8",
+      "issue": "fix-agy-2412/mcq-205f2e055b214351f057a5f3"
     },
     "question/mcq-229bda334363647ed0270231": {
       "issue": "rewrite-5/exam-case-focus",
@@ -311125,8 +311228,8 @@
       "change": "763c240994d72fa8932b07f3f9749a9e69ae9fdaf418e37b4a1398ee7913f681"
     },
     "question/mcq-a9ae2356d3d02bc98927b82a": {
-      "issue": "givefix/mcq-a9ae2356d3d02bc98927b82a",
-      "change": "d566830b187f49e0416e3eb9b2db4a21e05e96d04715402dee63ebec6c5ea87c"
+      "change": "e36ba12d53252315f8b3479cb6bf74bcd50d224bdadedb858552e87ef8201b33",
+      "issue": "fix-agy-2412/mcq-a9ae2356d3d02bc98927b82a"
     },
     "question/mcq-af1ecb535265e406bb7e4833": {
       "issue": "exam-2412/mcq-af1ecb535265e406bb7e4833",
@@ -311161,8 +311264,8 @@
       "change": "a11d44b8791f0e00999bb0473d429bc2ca42a13b3f705bbdf67ac1e32732fd18"
     },
     "question/mcq-f6625a4a01d8ceb3e99e5c06": {
-      "issue": "agy-live-delirium-rehab-mcq-f6625a4a01d8ceb3e99e5c06",
-      "change": "8014ff85473c0a92f686a5a485f6a9ed97cc34c60d7e805e794aa027e8221326"
+      "change": "ee3a62c6ca8f557e55aa05a71d52e0e521f477e2729858e6e4997769e674cb81",
+      "issue": "fix-agy-2412/mcq-f6625a4a01d8ceb3e99e5c06"
     },
     "question/mcq-3ee13517fb25c7db1b3e744d": {
       "issue": "agy-v806-section-1-row-23",
@@ -311181,8 +311284,8 @@
       "change": "9d1537f27b17d2015c2290842773e4ae6db9a956930c306214170b0afdc04bfc"
     },
     "question/mcq-05f45a8e8aa646d680352777": {
-      "issue": "cover-6/clinical-decision-mcq-05f45a8e8aa646d680352777",
-      "change": "2f28aef767b96cc271b69a29ff43a07e4c413672d31c8a1147f457443bfc0624"
+      "change": "4a974720db106cdd09032339261c19415f8cf2e08acd49e52ca1fe850639366b",
+      "issue": "fix-agy-2412/mcq-05f45a8e8aa646d680352777"
     },
     "question/mcq-ad9d83be9e99900482b72838": {
       "issue": "meaning-meaning-b16-mcq-ad9d83be9e99900482b72838",
@@ -311317,16 +311420,16 @@
       "change": "7436bb41345ca88453c235c77b01c8ccf0e6bbff8e5c48504500b9e65151bf97"
     },
     "question/mcq-03f6dd740e3e68a98e2bbca4": {
-      "issue": "review-B7-mcq-03f6dd740e3e68a98e2bbca4",
-      "change": "4daa556a8da57bad7dc83441df38a282f144620abf15c6245fd229d44de5fdcb"
+      "change": "4eddf5130e2daaaedb0c54195bfde4fad136b2f7a5dff54c82f87761d5c513fb",
+      "issue": "fix-agy-2412/mcq-03f6dd740e3e68a98e2bbca4"
     },
     "question/mcq-05d7a2d28b1e5c308f933d53": {
       "issue": "rewrite-11/remission-clinical-impact",
       "change": "21704def97de5a89bb27d21fc5fbbc002904f7095dc4556a3459d508044b96e0"
     },
     "question/mcq-066d55054e0b23318fd3b852": {
-      "change": "942f0176fd214733fd937e2c1df4eb958a9163d0281af2e4685debbc63442291",
-      "issue": "oldest150#93"
+      "change": "d990ae34e649d27225cf709522b4277f82edde4f7938c94a8ef0a671c2cf0dc6",
+      "issue": "fix-agy-2412/mcq-066d55054e0b23318fd3b852"
     },
     "question/mcq-06904073587afdefa921b1d9": {
       "issue": "closeout2212/mcq-06904073587afdefa921b1d9",
@@ -311485,8 +311588,8 @@
       "change": "a9327184a08178cdcf8e8825d8002ae11372e7e904ce20480c2a3f561c319f4a"
     },
     "question/mcq-4fdd5fdf5c49f8ed80df1462": {
-      "change": "fd314f92dd0f79234914f15e3698751dce9d2506d43c21c30df5312dc1770f5a",
-      "issue": "oldest150#136"
+      "change": "c931aa8f01d42d451a36a6a06a817e0427b1dcb04b213dfac31a4b11bfb17a84",
+      "issue": "fix-agy-2412/mcq-4fdd5fdf5c49f8ed80df1462"
     },
     "question/mcq-51b0504c81f09a84645a6645": {
       "issue": "exam-2412/mcq-51b0504c81f09a84645a6645",
@@ -311893,8 +311996,8 @@
       "change": "c7fb9f049c8067374611669d6c99939f089c2693097476d887df3352330768c9"
     },
     "question/mcq-8dc74638def55747d6e44c4a": {
-      "issue": "cover-8/clinical-decision-mcq-8dc74638def55747d6e44c4a",
-      "change": "caa579765c4f6c12b7d206bb1a54fa1c9b80648a25bffc84daa448ea38811714"
+      "change": "d805e81c2b52f12f177e9e9f2eb5cf786209a0db083e4afbc5cea49b70e2e3d6",
+      "issue": "fix-agy-2412/mcq-8dc74638def55747d6e44c4a"
     },
     "question/mcq-5e8fdc7b0a711207cdfdfb0f": {
       "issue": "meaning2-meaning2-b01-mcq-5e8fdc7b0a711207cdfdfb0f",
@@ -311937,8 +312040,8 @@
       "change": "37e578bc7d61077a647404b54c3f0d578942718c3a9fec6444d0756b95e9e5fd"
     },
     "question/mcq-0147c39573ff333a2a38b385": {
-      "issue": "meaning-meaning-b03-mcq-0147c39573ff333a2a38b385",
-      "change": "190579f9b4a2e64019e65655d08e663d63aa1afba0810355a09fe93a0e69aee7"
+      "change": "b5eb26734a7b8bfad12c57b4997a81dfecae5be1eede7afc966ca851274fba6d",
+      "issue": "fix-agy-2412/mcq-0147c39573ff333a2a38b385"
     },
     "question/mcq-282773ae37a35e73746c4224": {
       "issue": "closeout2212/mcq-282773ae37a35e73746c4224",
@@ -311961,16 +312064,16 @@
       "change": "af8d134c92b0843c4c7e08183341987a840510891730c090a88fd5b665baaf65"
     },
     "question/mcq-931ef31dad6f26ea675e52e5": {
-      "issue": "cover-11/clinical-decision-mcq-931ef31dad6f26ea675e52e5",
-      "change": "e1269b348c399baddec5222f7649509acb5d3adcf718af38a0093d8f93bbe9ab"
+      "change": "088a51c3f151c6a75c25497a1b3693d6d686037d2c6490c5201ec56676c9c6e0",
+      "issue": "fix-agy-2412/mcq-931ef31dad6f26ea675e52e5"
     },
     "question/mcq-c1a8fd097fb099da9ed5856e": {
       "issue": "closeout2212/mcq-c1a8fd097fb099da9ed5856e",
       "change": "d94c914791c83445a1fd9bde53205582cf2fab9424ec7efa90f65831a7b553f3"
     },
     "question/mcq-2f6b9ac1952da0a7c857e26d": {
-      "issue": "review-B7-mcq-2f6b9ac1952da0a7c857e26d",
-      "change": "589c25458d76ef45bd3c04322d22743c3932c00db0f61d15f747d2e475b9d358"
+      "change": "e4fa7e257aaeeeb4c8527e94d3c2676d38f188b0ca749ba18f433c891c5c805d",
+      "issue": "fix-agy-2412/mcq-2f6b9ac1952da0a7c857e26d"
     },
     "question/mcq-672b280a117b5b818c51546a": {
       "issue": "closeout2212/mcq-672b280a117b5b818c51546a",
@@ -312009,8 +312112,8 @@
       "change": "858893dc8bb0ada8763be0a911c51fd571ab1f10903190c15cd2cd236d2f03a8"
     },
     "question/mcq-c22fe3e92df4ec6916d47d2e": {
-      "issue": "meaning2-meaning2-b01-mcq-c22fe3e92df4ec6916d47d2e",
-      "change": "588bc044b12be4af1171f234f8866b442d03f715d344707b7b9cfaa12f5b3cf4"
+      "change": "cc992815817c81ae9584ed58fdc2ee7e79c010d3dd28d8b315ceae14841243f6",
+      "issue": "fix-agy-2412/mcq-c22fe3e92df4ec6916d47d2e"
     },
     "question/mcq-69e03b307316b91224925641": {
       "issue": "closeout2212/mcq-69e03b307316b91224925641",
@@ -312069,8 +312172,8 @@
       "change": "b189ce64c0fbdfb22d6077cc2f405d274056c9aedce873207fff5646570f4122"
     },
     "question/mcq-aea652bf81788c6adfc302f7": {
-      "issue": "meaning-meaning-b11-mcq-aea652bf81788c6adfc302f7",
-      "change": "4608c75b03c930cc26b6bae68e044a52dd03502696e06a5605abe589651ac47e"
+      "change": "f95453818fdcf7667ef3a24d89e01c991afd1e3670578ae13de3b5564757d7b6",
+      "issue": "fix-agy-2412/mcq-aea652bf81788c6adfc302f7"
     },
     "question/mcq-b6044b05ab6f0de0afb98f4d": {
       "issue": "closeout2212/mcq-b6044b05ab6f0de0afb98f4d",
@@ -312137,8 +312240,8 @@
       "change": "adb5281ce80baa535f0be9f44dd0808621551bd67183a78f3300f4f633a8f502"
     },
     "question/mcq-6bb7a472ee4fa80389615d51": {
-      "issue": "agyaudit-v862-part1-9",
-      "change": "5bfa44c003761e53412f1160c94da4538e9d72844f18d6c2a8c5c3a490330a07"
+      "change": "1697367a06e2bd4c4c69d0438f2fec498e5d1b5a7b3335849a13a94897ab18f0",
+      "issue": "fix-agy-2412/mcq-6bb7a472ee4fa80389615d51"
     },
     "question/mcq-837f9818968d2dc7da0bc96e": {
       "issue": "weakfix-batch04-rejects-and-sweep-mcq-837f9818968d2dc7da0bc96e",
@@ -312173,12 +312276,12 @@
       "change": "053873a204fed55d8ccdc10f7ba5d3feca7d740b77e74698f049fd0c043ac35b"
     },
     "question/mcq-a6ef404e839df0a1e4270c4f": {
-      "issue": "closeout2212/mcq-a6ef404e839df0a1e4270c4f",
-      "change": "f7b41f55cf2e43906a59011e99149733ba8a80f75be35582003d45ccbfd032be"
+      "change": "1f5c6228adf9997bb7c245b9d75b949d8df53a96271ae568388a9305c2e2baa8",
+      "issue": "fix-agy-2412/mcq-a6ef404e839df0a1e4270c4f"
     },
     "question/mcq-17a08e9b59afdac951469d08": {
-      "issue": "giveaway/mcq-17a08e9b59afdac951469d08",
-      "change": "5c80b1f2e3716d6b722db965a07976d081adc6068cbc276d169107f74019a958"
+      "change": "684edc133f2d34ee5582e23fbf0acbd6978b29faaece278a24a8e630adf2df35",
+      "issue": "fix-agy-2412/mcq-17a08e9b59afdac951469d08"
     },
     "question/mcq-d06e285df0048bcdb6e98522": {
       "issue": "meaning2-meaning2-b06-mcq-d06e285df0048bcdb6e98522",
@@ -312249,8 +312352,8 @@
       "change": "5a30eb67c2c6141e95292f1f71b7900de425595d1202991653252ca06001b54e"
     },
     "question/mcq-5acee2d958c3195d8016f799": {
-      "issue": "cover-18/clinical-decision-mcq-5acee2d958c3195d8016f799",
-      "change": "093d3ca242a8fcefbefadd2f670207b7aa9b3385149aad90387c836947e8f2d3"
+      "change": "446f95a3f7f05671932a62676606877c39069638558ac5b10588c14b86252002",
+      "issue": "fix-agy-2412/mcq-5acee2d958c3195d8016f799"
     },
     "question/mcq-ea8f5269c97d6b96aeee7a74": {
       "issue": "cover-18/clinical-decision-mcq-ea8f5269c97d6b96aeee7a74",
@@ -312309,12 +312412,12 @@
       "change": "6119474b308ac695c163e1568006d36dfea2a8c312da37365dc9a8931c2e8aaa"
     },
     "question/mcq-93b284dfc4d5668ada0aa526": {
-      "issue": "coordinator-final-B-mcq-93b284dfc4d5668ada0aa526",
-      "change": "32f06f516585461fb3480e33c1ca089f1597f9e414dc6720f7ab0f9d8815b18a"
+      "change": "6c58e15f3375ffce9e8cdd0b4c101ac31c8b69917270e9592b2125bd7dc50bc2",
+      "issue": "fix-agy-2412/mcq-93b284dfc4d5668ada0aa526"
     },
     "question/mcq-a43a185659e0ae9a0c4b978c": {
-      "issue": "coordinator-final-B-mcq-a43a185659e0ae9a0c4b978c",
-      "change": "2f1293f76761088d6d4fc82d5165043f54fe13192a5af8e7e4a11aa4badc6021"
+      "change": "22e18fc4540d13918699cc20ba88ed44e835e38c4539d33f61797040ca54d834",
+      "issue": "fix-agy-2412/mcq-a43a185659e0ae9a0c4b978c"
     },
     "question/mcq-e28447616f635d907504906c": {
       "change": "4dba6e0125570a87b1786c3e498ec80321265942ad846154495dea3e9782f808",
@@ -312333,8 +312436,8 @@
       "change": "2b9c99ea140ac484e0286798adac1ce93c44a0f674874fa2f4624750a01413f9"
     },
     "question/mcq-0b812c0afd5b8fbafd89d885": {
-      "issue": "closeout2212/mcq-0b812c0afd5b8fbafd89d885",
-      "change": "4f1b52176a608e8f73381251c878697dadce6d813e0210ed991d43aa99e00d0d"
+      "change": "e5f02952a20600a809085812fa058584d6d2a4b7f47dc589ad63b858f4c3a1bf",
+      "issue": "fix-agy-2412/mcq-0b812c0afd5b8fbafd89d885"
     },
     "question/mcq-459fa7697d693f0f39f662e0": {
       "issue": "oldest300/reference-incomplete/mcq-459fa7697d693f0f39f662e0",
@@ -312565,8 +312668,8 @@
       "change": "2613302b409a661e0cff5a5d270ff7fef672fa810070de2126646b17fdfbf957"
     },
     "question/mcq-d4695618f3c44a2bb123cb1d": {
-      "issue": "B6-reviewed-mcq-d4695618f3c44a2bb123cb1d",
-      "change": "f15e8f3aeb83e6cfc01832ee8ea889156f0e4eacf5ef0c2aa3df652432c34176"
+      "change": "a19c03a3f7a016a484e9f803cef0bcf55ad750fa2718f72725316e691f2fa4ca",
+      "issue": "fix-agy-2412/mcq-d4695618f3c44a2bb123cb1d"
     },
     "question/mcq-df5d41f539edd7a15b86fb89": {
       "issue": "weakfix-batch02-mcq-df5d41f539edd7a15b86fb89",
@@ -312597,8 +312700,8 @@
       "change": "a04111109ddc09dd248c529f33a92516141e6edd4e8ff522b6d8d3303058f194"
     },
     "question/mcq-79476ca3236e86af5b00e399": {
-      "issue": "B6-reviewed-mcq-79476ca3236e86af5b00e399",
-      "change": "eefc2fa300679704c05f9b5e65198768bb85052b1fcdd5214dde699e536e953e"
+      "change": "e1bbc27a50a0854c88cd589d120f69ee22c700796975befe64bb34502303a497",
+      "issue": "fix-agy-2412/mcq-79476ca3236e86af5b00e399"
     },
     "question/mcq-fc6b29a0e85cdaed184dd0ac": {
       "issue": "closeout2212/mcq-fc6b29a0e85cdaed184dd0ac",
@@ -312901,8 +313004,8 @@
       "change": "4b62d3ec89d475a11d87a093411e6d1276679701fd316dd47b2583173fe3610c"
     },
     "question/mcq-6e25b4e577a28afb4e4b15c3": {
-      "issue": "reread-2412/mcq-6e25b4e577a28afb4e4b15c3",
-      "change": "0e548ff879aa883a567d189a78fd6536b15ef832652bd68dd973011e6890b04f"
+      "change": "bd21ddb9250d9396cd094dfcce7d32d53ac5d4ffdc8f22af3b88d156763592b7",
+      "issue": "fix-agy-2412/mcq-6e25b4e577a28afb4e4b15c3"
     },
     "question/mcq-3149978808b821bcc43a230e": {
       "issue": "review-B7-mcq-3149978808b821bcc43a230e",
@@ -312929,8 +313032,8 @@
       "change": "0f267048005edbde669647f1877e9556d7b8a5df90f53c8f3555241ff62b8224"
     },
     "question/mcq-bde73315aa0256a83557b4c9": {
-      "issue": "review-B7-mcq-bde73315aa0256a83557b4c9",
-      "change": "47cfc0045aba04f8fbe30678325d4860222ab0c10d138e03202edf5022fa24bc"
+      "change": "6948f9810030ff5e40cd5b5f90a73e4729a5a77c8d13932198a40a91c94029f2",
+      "issue": "fix-agy-2412/mcq-bde73315aa0256a83557b4c9"
     },
     "question/mcq-33c500aadbee2b4e641b06a1": {
       "issue": "review-B7-mcq-33c500aadbee2b4e641b06a1",
@@ -313193,8 +313296,8 @@
       "change": "66241e23c3df6d52105c5ce6dcb8611260a6a9d2eb3a8181103ba4128a41e223"
     },
     "question/mcq-2419bd5ba0b534032b695c72": {
-      "issue": "rewrite-21/consent-for-palliative-radiation",
-      "change": "611385cc2092b79d854e522cbc72e5c81d1ab3ddcaa071c0c652289817f9e0e4"
+      "change": "978cd539661c92a6ff85cd50d67468fc7956176335e27327b7a81d74dc948507",
+      "issue": "fix-agy-2412/mcq-2419bd5ba0b534032b695c72"
     },
     "question/mcq-245d1039fd5c5aa9a6f9a295": {
       "issue": "coord-agy809-A/15",
@@ -313317,8 +313420,8 @@
       "change": "c658f2038a09651045ac2c622e9fa3ff35dfefa5e987fb82367f69751d99674f"
     },
     "question/mcq-643a1146e490e42a4b43e430": {
-      "issue": "closeout2212/mcq-643a1146e490e42a4b43e430",
-      "change": "07b70290cc5b5cb2eea74c82b1cbc24bf294ac438d3a09cfa31a35c63747c452"
+      "change": "a4be5ab5574dca4417b60a53e5d8e0f756d3fff1e80a370455ba7ffce1470c13",
+      "issue": "fix-agy-2412/mcq-643a1146e490e42a4b43e430"
     },
     "question/mcq-65798d7c19b330460279d4e8": {
       "issue": "rewrite-22/apathetic-presentation",
@@ -313985,8 +314088,8 @@
       "change": "4a46e29052699ad2f17f73300c19ee79d3c3fa43e8bda2de3d409a4e262b0c22"
     },
     "question/mcq-96cf6cb8687fb05d9e05b4c3": {
-      "issue": "rewrite-28/fatigue-during-treatment",
-      "change": "5609eb0248c986c9e54711283fb654279e0215d266a0da5d4d66b31a8242cade"
+      "change": "56acaaf4fbe233d201a6863aefa79735aa31921beebe967612a7419cefb0a60b",
+      "issue": "fix-agy-2412/mcq-96cf6cb8687fb05d9e05b4c3"
     },
     "question/mcq-9a219f5ebe95797d50aa6763": {
       "issue": "meaning-meaning-b29-mcq-9a219f5ebe95797d50aa6763",
@@ -314001,8 +314104,8 @@
       "change": "8494920c019f5e256b9a792241320c29f56e8d973f67174722197147f08c8918"
     },
     "question/mcq-a1628ee74f701a26fa407632": {
-      "issue": "rewrite-27/followup-and-dental-extraction",
-      "change": "3395d1a8023226f64c3eca9d17ee2003f20c119bd29022ae88ee7e405b3e16ee"
+      "change": "3591cf0e441be840c06c8e2c77bc54c403ca15d0aad9e96e53733b7f6304c34b",
+      "issue": "fix-agy-2412/mcq-a1628ee74f701a26fa407632"
     },
     "question/mcq-a477e30992a8ebf79aab96e2": {
       "issue": "lane-A/over-coverage-later",
@@ -314397,8 +314500,8 @@
       "change": "46aaaa3a43f18047b8ac9c8c5ffda9b40ed9678f360a720dba2760acdebca920"
     },
     "question/pq-18dc8a29884fd273": {
-      "issue": "meaning2-meaning2-b01-pq-18dc8a29884fd273",
-      "change": "bdb44c9dba1c5b58c00fa9a4ae87f72adf7bea6fe53ceda7490329ed3e852e7b"
+      "change": "33fe727d8240ac751f76e7b563b0115fe556da6f11e58bb92fda6b3e70d6ecc5",
+      "issue": "fix-agy-2412/pq-18dc8a29884fd273"
     },
     "question/pq-1901010faef94e78": {
       "issue": "rewrite-29/progressive-communication-errors",
@@ -314745,8 +314848,8 @@
       "change": "bf9a6cbe1682f53b18bf6fe6666a8dfc12418ac0e67a65ae2519b2a3e72da026"
     },
     "question/pq-3f13304a0164f8d2": {
-      "issue": "rewrite-31/rapid-irregular-tachycardia",
-      "change": "04d425269010666afc00d424a23cfff8aae1bb7efab77a27dc71a95ccbd0d78b"
+      "change": "d31fceebe67e5e12fca1ed1330c5a4ec2c9d3fb840bcb35edd71b87d5053f5b1",
+      "issue": "fix-agy-2412/pq-3f13304a0164f8d2"
     },
     "question/pq-40295cbd2cb77ecd": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -314885,8 +314988,8 @@
       "change": "f758db4a3bf7f57484a2a37ef74b6db27cd6de8919f3bc17e2e4fce839672869"
     },
     "question/pq-4e83656ecba0d8aa": {
-      "issue": "rewrite-31/persistent-atrial-activity",
-      "change": "4a06601a5b787839482bc6c6fc6e47c56cef4347caf1f6e6eb8aa88b3066d0e1"
+      "change": "5c898f8aff4725bb6d4c830e2d66d7c2281ec0705aa516e279d76f1433540018",
+      "issue": "fix-agy-2412/pq-4e83656ecba0d8aa"
     },
     "question/pq-4eb3eceadafa1d4d": {
       "issue": "rewrite-34/radiographic-disease",
@@ -315073,8 +315176,8 @@
       "change": "fe92edd9467d3cd7f2003873cf4097a7b3e2d881c855e00b207cef653a531764"
     },
     "question/pq-6486f7cb5b802240": {
-      "issue": "rewrite-31/recurrent-palpitations",
-      "change": "836cdd459942285bb809c66dbad3b095f284a0a7f8a412124d2ff3539cb70201"
+      "change": "6b9ea637811ae2a307f9d90e08aa8fd54a1040f6d6c30cd130b51dfb73e06dff",
+      "issue": "fix-agy-2412/pq-6486f7cb5b802240"
     },
     "question/pq-64cdad91baf1a903": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -315669,8 +315772,8 @@
       "change": "5aba469690e174606c6b3ae9a791b581451ac9162bd9617f6e69c321735340ed"
     },
     "question/pq-aaa3bcc77f7e4d23": {
-      "issue": "rewrite-31/febrile-syncope",
-      "change": "f06a283dfca41a3d126d28d93a8e0c0d273475faa2e9320e710b1eb26fa59efb"
+      "change": "99429e6e7ca83fdc7d259864f000d68ac575420cf71d0bce1d8242605859b601",
+      "issue": "fix-agy-2412/pq-aaa3bcc77f7e4d23"
     },
     "question/pq-aae39a4dd6d9020c": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -315789,8 +315892,8 @@
       "change": "a693692e365589f195c7c33deacd9d662736f0c449dacde065407efb608f03b9"
     },
     "question/pq-b970c3f3217fc5fc": {
-      "issue": "rewrite-31/early-infarction-arrest",
-      "change": "cfabe3feece23ff95e21fd91140139d8a0d85889c94f68677c7008b019f6aea4"
+      "change": "fe7ec5294cf86445a7f449c4b4fa198d3605e1e21143ffe46c216d27ed90cf0f",
+      "issue": "fix-agy-2412/pq-b970c3f3217fc5fc"
     },
     "question/pq-b98a4a7c787613b6": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -316061,8 +316164,8 @@
       "change": "199208faf4305eb1a2b0ba247ef1b95c21915635ef2fc65453b49297b18b2c16"
     },
     "question/pq-d58199803ff7de13": {
-      "issue": "closeout2212/pq-d58199803ff7de13",
-      "change": "b8f567df9e28f750104af685322cfd9b974b8e4e84a02f7019af6c7f9401be35"
+      "change": "f97dfc51ee2d7f9de412dcbd6c922d0206d7dc75f58cb119ff5a4a4d4fc0ec6d",
+      "issue": "fix-agy-2412/pq-d58199803ff7de13"
     },
     "question/pq-d5b09537240fabd0": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -316277,8 +316380,8 @@
       "change": "ada23903cc89122945f155fb353dbdd3186b8f00a70c91aa0b6478d1ede56949"
     },
     "question/pq-e755615da61509b7": {
-      "issue": "coordinator-34/persistent-neurotoxicity",
-      "change": "ee265f0b2eb8a1dc8ba2ff517fed09799bfd930fc34bcc4fa8f707c88f48a520"
+      "change": "687090fe7320cba67f59632a2ce8b79b68a5c7b9ca04865cf396315513c33209",
+      "issue": "fix-agy-2412/pq-e755615da61509b7"
     },
     "question/pq-e7faf799748c3d73": {
       "issue": "lane-A/approved-Harrison-basic-retirement",
@@ -318301,8 +318404,8 @@
       "change": "f0ebf95515482d75b760ed1d92556406569cf5def48ed30993201d34a78ccd3b"
     },
     "question/mcq-c27e7a31e944deedbcd0750e": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "bc82bb2e0ccd7b6eb57627356ecc428cea492edcda478cda7cfeccc4ab709080"
+      "change": "65c2a36bb6ad310d00170029fc08975f3908fe166ee974e61727312a11659117",
+      "issue": "fix-agy-2412/mcq-c27e7a31e944deedbcd0750e"
     },
     "question/mcq-8c0ef9e41d0df2e9565c9aab": {
       "issue": "parked-unchecked-16.12.2026",
@@ -319277,8 +319380,8 @@
       "change": "26bc79ab80204c4bc78e0392be72ddfcaccfe53abb16f7c27eeea42ce2cbeb8c"
     },
     "question/mcq-8dd0646eccf7a21e5c1d5ad6": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "fab1d35744011a71f23fb25af8fcce91773ee50656819e9468e0e85b5dd82355"
+      "change": "9808b51b7cfbc2ad896c9dc159946db3fa50773f8c9ab450c92385eb181696ab",
+      "issue": "fix-agy-2412/mcq-8dd0646eccf7a21e5c1d5ad6"
     },
     "question/pq-a6cbb447d375f4a9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -319673,8 +319776,8 @@
       "change": "22cfa8282134d0de84bd4f084ab1a8baceec0a8148c9631069f3126860f5a179"
     },
     "question/mcq-ed093188788b9cde66b841a0": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "666f9d814b307c20a452ab79aca7b6f700795958b14ed7acc652989ee5efca32"
+      "change": "b82c5153c32e45b673e6e9497982b028c12dceeca574dd5cd1d92c41d6080c8b",
+      "issue": "fix-agy-2412/mcq-ed093188788b9cde66b841a0"
     },
     "question/mcq-e5c5254e7779bf98b5272109": {
       "issue": "parked-unchecked-16.12.2026",
@@ -321533,8 +321636,8 @@
       "change": "b3d0bc9c06578ee1cbf0cfd1abb8d846adf4d1e9f01605b1a838a07683eead91"
     },
     "question/mcq-7dd9867c9bb8c886e5e93bbc": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "0df18ed8d3de69879f1a5af9820c621750e19c10a45d1a2283c4b493a4692b63"
+      "change": "99f3844d6aab616efe55344c58e697f65ea5323ebcf9d7388ea3de40083c2084",
+      "issue": "fix-agy-2412/mcq-7dd9867c9bb8c886e5e93bbc"
     },
     "question/mcq-0c5cda2a5fce0756ed45bda4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -322913,8 +323016,8 @@
       "change": "876b3f8d1e0532fad5457e5247e932259ab141c47d98b0b1a4d2244275e676db"
     },
     "question/mcq-7d49ade42676d681f447d1c1": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "16798474b820367108d0314b4c592a174dbba9da6a8502f5fd5c623677a29757"
+      "change": "b4d79afcebe837ab6b7bba734931f4ca4210e5029bb854d3e128d10e68c2baf7",
+      "issue": "fix-agy-2412/mcq-7d49ade42676d681f447d1c1"
     },
     "question/mcq-b7970bf364786fcb184aace4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -325177,8 +325280,8 @@
       "change": "94e68c9d0179b7056b25c22a2db2eda3b1d5eb78c6ee56dc453cc5905d976015"
     },
     "question/mcq-65787d0b3cf396198fbda2f4": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "e20791a8f45af2560182412e517f3139e26fb5dfb222eed3806e9e3f3588e637"
+      "change": "965544627d54d6c52d7cb20381cad6fbf232fac0d989467b806409e48ac2a1f5",
+      "issue": "fix-agy-2412/mcq-65787d0b3cf396198fbda2f4"
     },
     "question/pq-0313a916dd2ac062": {
       "issue": "parked-unchecked-16.12.2026",
@@ -325353,8 +325456,8 @@
       "change": "82bd97dd7a19b5b1d548bf8511d153b0921c312c531567b6bff1658d56b54446"
     },
     "question/mcq-5d25492e4bad818e73945cf6": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "f08c74c643cbfbb51bb6f5396352c2733beaa52f8daf6039e297a59816cc34a3"
+      "change": "eb2d8d91a3892480a2043df8c273d0971e8d9a79f948bd56126ed3b91c93a22f",
+      "issue": "fix-agy-2412/mcq-5d25492e4bad818e73945cf6"
     },
     "question/mcq-079f632fa35e9504ff8b3163": {
       "issue": "parked-unchecked-16.12.2026",
@@ -325437,8 +325540,8 @@
       "change": "afef1f6610c5638f19eb684c0a7847302e9505cf1159def6af683d503fdf8a67"
     },
     "question/mcq-978889445ccf722b32023c22": {
-      "issue": "meaning-meaning-b15-mcq-978889445ccf722b32023c22",
-      "change": "b2c2248cb73198ef8a8e5b386f024055ea52f65059cedca5d57bfbfda24bc9ca"
+      "change": "2c43d7cc88d225c44e8ac0509808b3187890fb8b01830482b71502da278808de",
+      "issue": "fix-agy-2412/mcq-978889445ccf722b32023c22"
     },
     "question/pq-e3c4255bc7542991": {
       "issue": "parked-unchecked-16.12.2026",
@@ -326709,8 +326812,8 @@
       "change": "d2c0f547f93e5bc3ec93c280c12da49af32d45d042fc01eb3cf3419e982746c0"
     },
     "question/mcq-203977ca3727eb24f2127172": {
-      "issue": "meaning-meaning-b12-mcq-203977ca3727eb24f2127172",
-      "change": "d74fca7c0e4505caf6d2f962ca673e4a74b82495620bac19d5fe9e6062aee96b"
+      "change": "b93ad4480e391fa830b50533af8be789d4d8e49fbb2cc9a9ae15211fe4b70832",
+      "issue": "fix-agy-2412/mcq-203977ca3727eb24f2127172"
     },
     "question/mcq-239a460498209d02ac9a39da": {
       "issue": "meaning-meaning-b12-mcq-239a460498209d02ac9a39da",
@@ -326769,8 +326872,8 @@
       "change": "bda2cb23759a2262199fbf0195c0e3786c0cfd966af7a7cfb98dceaae1b9d3b2"
     },
     "question/mcq-7ba2a5b5cfd978a8b3a8ffed": {
-      "issue": "meaning-meaning-b12-mcq-7ba2a5b5cfd978a8b3a8ffed",
-      "change": "9ebee87135fe15b8e2f05734e26286b68a1ac6d13d87a99b2fad5451ed7e17f2"
+      "change": "53f749c59dedcf06963c2f13ab529301d91114e066d6fc5b693a143d8ca2b885",
+      "issue": "fix-agy-2412/mcq-7ba2a5b5cfd978a8b3a8ffed"
     },
     "question/mcq-811eb39f216948d33993fb43": {
       "issue": "meaning-meaning-b12-mcq-811eb39f216948d33993fb43",
@@ -327057,8 +327160,8 @@
       "change": "aad0cf90b4fc9caee873e5d493d76690ae66f5a3e2473dc8a2889a52ca1255b7"
     },
     "question/mcq-97479f9bf5102677a9afd054": {
-      "issue": "meaning2-meaning2-b05-mcq-97479f9bf5102677a9afd054",
-      "change": "7e7a631cf390c5c394f5532e9adb486be147bb2e7e7afefe12f2c4b68a156070"
+      "change": "a41ac0e3cca5343e257f745a5cc67012ebbce6bc55a20bf38d515dc431eed132",
+      "issue": "fix-agy-2412/mcq-97479f9bf5102677a9afd054"
     },
     "question/mcq-a56890221e24a265894c37bd": {
       "issue": "meaning-meaning-b28-mcq-a56890221e24a265894c37bd",
@@ -327281,8 +327384,8 @@
       "change": "c7465fb2237fcbc8d7d3357f34768707fe115b2f11f6b049ffcb0d1711309b88"
     },
     "question/mcq-04417c208d04f29d98f77b77": {
-      "issue": "fixleft-fixleft-b01-rows001-100-mcq-04417c208d04f29d98f77b77",
-      "change": "c6687b5a3fea922adcc2cd5dc82ba18d03cdce9b040f6d183800c63655961265"
+      "change": "be3b75a85872ff3861327b973b93c11f745c857269f6a0dd41bd93b103ace887",
+      "issue": "fix-agy-2412/mcq-04417c208d04f29d98f77b77"
     },
     "question/mcq-05e6f6a793a25081a4d1802a": {
       "issue": "meaning-meaning-b15-mcq-05e6f6a793a25081a4d1802a",
@@ -327693,8 +327796,8 @@
       "change": "71a0ee5d3859ff9214be11190602d1d478979d3034091fc913be5c3902d7046b"
     },
     "question/mcq-79385fbd8a270db9ae5c88ef": {
-      "issue": "meaning-meaning-b17-mcq-79385fbd8a270db9ae5c88ef",
-      "change": "3abc485a53059a8b9db7a66cf84418941958e84470465f3c40a509d2605a9868"
+      "change": "7812d6b0ea53237667cd4f37f22a13c6f6199b868beb64c56e98c0f3fef0c12b",
+      "issue": "fix-agy-2412/mcq-79385fbd8a270db9ae5c88ef"
     },
     "question/mcq-80cc947668d001526974c853": {
       "issue": "meaning-meaning-b17-mcq-80cc947668d001526974c853",
@@ -327785,8 +327888,8 @@
       "change": "2525b3b930e5a68d94317569c8e2e1012b3730c4ab87f2a7bd048e0ccbcaec95"
     },
     "question/mcq-da9aa58405e2699ebfa6a2f6": {
-      "issue": "meaning-meaning-b17-mcq-da9aa58405e2699ebfa6a2f6",
-      "change": "a0a5aa57aa394d871606c56ac514f4936184a97da3c7711022872f272241d4db"
+      "change": "41ae3dd09ed9e87337e201d0b8a1401afa723a30250a03237322add2d0e45892",
+      "issue": "fix-agy-2412/mcq-da9aa58405e2699ebfa6a2f6"
     },
     "question/mcq-dab406d7d1b72255c764472d": {
       "issue": "meaning-meaning-b17-mcq-dab406d7d1b72255c764472d",
@@ -328005,8 +328108,8 @@
       "change": "d7a81bb0b6e5a8e998b9540e645484351952ce7e0293158a78829cb9ec15fa53"
     },
     "question/mcq-78c2de9f12c3b2dd8364db07": {
-      "issue": "closeout2212/mcq-78c2de9f12c3b2dd8364db07",
-      "change": "26f422ae775263f312c6409755d10943f01a0dae2871ccfbbff302df43d5771a"
+      "change": "e7e224e69b5eed0c74e7505724516a6d50c0648a2f3f0032bb1c3a3e8565e73a",
+      "issue": "fix-agy-2412/mcq-78c2de9f12c3b2dd8364db07"
     },
     "question/mcq-92f442f88b21e22b4e44e6da": {
       "issue": "closeout2212/mcq-92f442f88b21e22b4e44e6da",
@@ -328077,8 +328180,8 @@
       "change": "5ff38195a02e47a8db91dfa779eec0ca231012e94e183988af99d618a20ceb13"
     },
     "question/mcq-9a41599b7a161d886eab3ba0": {
-      "issue": "meaning-meaning-b25-mcq-9a41599b7a161d886eab3ba0",
-      "change": "7486da95ffb25ec82d2f7f68aee7c891cf613f859c997e7f483744ccf7262c4a"
+      "change": "005a7a9277d64453dd8a7be08af54c660971222a27a521fa3112afeb265b41ca",
+      "issue": "fix-agy-2412/mcq-9a41599b7a161d886eab3ba0"
     },
     "question/mcq-aebf4d4773771675dbb56f5c": {
       "issue": "meaning-meaning-b25-mcq-aebf4d4773771675dbb56f5c",
@@ -328249,8 +328352,8 @@
       "change": "b495617eabc47294ef4f18885183c04211feb95d2e1336451cdb59b9e4c3c774"
     },
     "question/mcq-2baaa3acde972ce792dd444a": {
-      "issue": "meaning-meaning-b27-mcq-2baaa3acde972ce792dd444a",
-      "change": "24eb8054cab0fa1b8f1c6e70d8e0f8fbae8556726da57fef7c3522dd339f61d3"
+      "change": "458313ffdb99362bbe4cfadf47c87f8e617d52c00bebee43593ed9c807519a78",
+      "issue": "fix-agy-2412/mcq-2baaa3acde972ce792dd444a"
     },
     "question/mcq-2bd576a6059459128ad1e87f": {
       "issue": "meaning-meaning-b27-mcq-2bd576a6059459128ad1e87f",
@@ -330427,6 +330530,58 @@
     "question/mcq-f6c1d45922e1027bb5ab4324": {
       "change": "8ca121e8f89050a7778dc7fec8a2f25bde63b9cc515c041ca23b35038618f7d0",
       "issue": "blocks-2412/mcq-f6c1d45922e1027bb5ab4324"
+    },
+    "question/mcq-1216c9001d504ac89bb48238": {
+      "change": "483b927becc48c959b27e98a17d4ba91040ad17780920238f9c9d85629125abf",
+      "issue": "fix-agy-2412/mcq-1216c9001d504ac89bb48238"
+    },
+    "question/mcq-349720c7eb9ae5ec75966c6c": {
+      "change": "d06cf14539c8685bf55408c87e342e26fbc87f5d2e7cffc4b93399f688c0ddef",
+      "issue": "fix-agy-2412/mcq-349720c7eb9ae5ec75966c6c"
+    },
+    "question/mcq-420e45d36b4c335fd335a3fa": {
+      "change": "fab24bd108235b21533590bd224723828d0bb969b4ba3e46fba7d8553da71c37",
+      "issue": "fix-agy-2412/mcq-420e45d36b4c335fd335a3fa"
+    },
+    "question/mcq-5e930bc211403cc4c5eefb00": {
+      "change": "e9377059ebb54bbb136e3c357d49b21de449b6b0070814fdddcaa29fb8c994e5",
+      "issue": "fix-agy-2412/mcq-5e930bc211403cc4c5eefb00"
+    },
+    "question/mcq-6f21fad051c4bdf45e220b18": {
+      "change": "d8e8f0efad8d5c98c0cf25fb2074ae075df47afa1ec94e855bf1306b50bc004e",
+      "issue": "fix-agy-2412/mcq-6f21fad051c4bdf45e220b18"
+    },
+    "question/mcq-73e136b917bcc1a1691fc9c9": {
+      "change": "a66686f4798df5cac0b29e745290eb48f683e51968440caca913685e4aba16e9",
+      "issue": "fix-agy-2412/mcq-73e136b917bcc1a1691fc9c9"
+    },
+    "question/mcq-e38a159784baf82abc35df47": {
+      "change": "f9c0340deed964c4e278195261681a5bc345d3eb69b6ad5e471e9346fb597880",
+      "issue": "fix-agy-2412/mcq-e38a159784baf82abc35df47"
+    },
+    "question/mcq-22d40531496157bf89367a14": {
+      "change": "68bcf174282b7f8364b97ca891fef7d80a2cd14b106597a0eb0d55395ae1851f",
+      "issue": "fix-agy-2412/mcq-22d40531496157bf89367a14"
+    },
+    "question/mcq-5246ac527e9c88418e062ad9": {
+      "change": "08b3b3ce4ea58963685b9911fecd0edb1b3f5824d04170bab795b49054990346",
+      "issue": "fix-agy-2412/mcq-5246ac527e9c88418e062ad9"
+    },
+    "question/mcq-9685e62dabe9c7e784242a49": {
+      "change": "5256883f9910ffa174d11c42a962e581e64661d8794b5e627b270045628d04f3",
+      "issue": "fix-agy-2412/mcq-9685e62dabe9c7e784242a49"
+    },
+    "question/mcq-afe2625d3a06431d774d5deb": {
+      "change": "9debbf5e0d8e8231275fbd3bf0fa235d60bc6582702f49f79a389dc542cd1040",
+      "issue": "fix-agy-2412/mcq-afe2625d3a06431d774d5deb"
+    },
+    "question/mcq-b31f74bd706d5a94f93a8823": {
+      "change": "dcd2d9cf55d647ea3314ffb5a3015d0848aa0db272b26e536991a1d71d42704e",
+      "issue": "fix-agy-2412/mcq-b31f74bd706d5a94f93a8823"
+    },
+    "question/mcq-b4289e92839b573eb8efa2cf": {
+      "change": "315ed714a61f52a4ca9d3f7c7792e134a8a1ce00c37704dd8aa48afb7942695a",
+      "issue": "fix-agy-2412/mcq-b4289e92839b573eb8efa2cf"
     }
   }
 }
