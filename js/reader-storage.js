@@ -886,6 +886,7 @@ window.HazzardStorage = (() => {
     if(study){studyValues.set(key,study);validatedRaw.set(key,raw);}
     if(owns(key))snapshot();
   }
+  let peerSnapshot;
   addEventListener('storage',async event=>{
     if(event.storageArea===localStorage){
       invalidateStudyValues(event.key);
@@ -907,7 +908,10 @@ window.HazzardStorage = (() => {
       try{if(await recoverLocalHighlight(event.key)){if(errors.recovery)setError('recovery','');dispatchEvent(new CustomEvent('hazzard-highlight-recovered',{detail:event.key}));}}
       catch(error){setError('recovery','Highlights could not be recovered automatically. Use Restore in Settings > Backup.',error);}
     }
-    if(!document.hidden)snapshot();
+    // One answer arrives in separate storage events for answers, reviews
+    // and attempts. Keep a fallback after the burst, never a copy per field.
+    clearTimeout(peerSnapshot);
+    if(!document.hidden)peerSnapshot=setTimeout(()=>{if(!document.hidden)snapshot();},300);
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
