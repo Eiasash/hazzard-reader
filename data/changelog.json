@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v969",
+      "date": "2026-12-24",
+      "changes": [
+        "Nothing you study changes: the 1,749 practice questions that stay off the site now carry their final reason in the question bank."
+      ]
+    },
+    {
       "version": "v968",
       "date": "2026-12-24",
       "changes": [
