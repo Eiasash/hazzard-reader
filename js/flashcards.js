@@ -428,7 +428,6 @@ window.HazzardFlashcards = (() => {
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
       element('flashcardCount').textContent = '';
-      element('flashcardCount').textContent='';
       showError(HazzardHealth.plain(error,'Flashcards could not load. Reconnect and reopen the deck.'));
     }
   }
