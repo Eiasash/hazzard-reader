@@ -269,6 +269,16 @@ window.HazzardPracticeDirectory = (() => {
       context.collections.israeliLawEthics?.ids,context.collections.suppliedArticles?.ids);
     for(const q of context.catalog){
       if(!harrisonFiled(q)||q.retired||HazzardMCQ.retired(q.id))continue;
+      // A section of the review book is an exact set. A text search for
+      // Cardiovascular also finds cases from the other six sections.
+      if(q.source==='harrison-rq'){
+        const section=q.t.split(' · ')[1];
+        for(const name of ['All questions',section].filter(Boolean)){
+          const key='review-'+name.toLowerCase().replace(/[^a-z]+/g,'-');
+          if(!map.has(key))map.set(key,Object.assign(new Set(),{title:'Harrison review · '+name}));
+          map.get(key).add(q.id);
+        }
+      }
       for(const tag of HazzardMCQ.membership(q)){
         const name=context.topics?.[tag];
         if(name==null)continue;
@@ -280,11 +290,13 @@ window.HazzardPracticeDirectory = (() => {
     return map;
   }
   function topicOptions(toc,members){
+    const reviews=[...members||[]].filter(([key])=>key.startsWith('review-')).map(([key,ids])=>['ch:'+key,ids.title])
+      .sort((a,b)=>a[1].localeCompare(b[1]));
     const harrison=[...members||[]].filter(([key])=>/^h\d+$/.test(key)).map(([key,ids])=>['ch:'+key,ids.title])
       .sort((a,b)=>a[1].localeCompare(b[1]));
     return [
       ...toc.map(c=>['ch:'+c.chapter,HazzardChapterLabel(c.chapter,c.title)]),
-      ['ch:law','Israeli law'],['ch:articles','Required articles'],...harrison
+      ['ch:law','Israeli law'],['ch:articles','Required articles'],...reviews,...harrison
     ];
   }
   // Chapter study sets can also include Harrison reviews, official questions
@@ -295,7 +307,7 @@ window.HazzardPracticeDirectory = (() => {
       if(String(q.chapter)===chapter)own++;
       else if(harrisonFiled(q))harrison++;
     }
-    if(own===rows.length||/^h\d+$/.test(chapter))return '';
+    if(own===rows.length||chapter.startsWith('review-')||/^h\d+$/.test(chapter))return '';
     const related=rows.length-own-harrison;
     const source=chapter==='law'?'in law':chapter==='articles'?'in articles':'in chapter';
     return [own&&own+' '+source,harrison&&harrison+' Harrison',related&&related+' related'].filter(Boolean).join(' · ');
