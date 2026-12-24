@@ -668,10 +668,22 @@ def explanation_rules(q, reference=None, *, revision=True):
     return {"explanation." + rule for rule in bad}
 
 
+def harrison_review(q):
+    return q.get("kind") == "practice" and q.get("source") == "harrison-rq"
+
+
 def item_rules(q, reference=None, *, revision=True):
     if q.get("retired"):
         return set()
     rules = explanation_rules(q, reference, revision=revision)
+    if harrison_review(q):
+        # Original reviews can have prose instead of one block per choice.
+        # If blocks exist, the rendered text must still agree with the record.
+        keep = {"explanation.rendered-copy", "explanation.header", "explanation.bold",
+                "explanation.forbidden-source", "explanation.source-field"}
+        if q.get("optionRationales") or q.get("explanationParts"):
+            keep.update(("explanation.blocks", "explanation.reference", "explanation.order"))
+        return rules & keep
     if q["kind"] == "practice":
         material = "\n".join([q["q"], *q["o"]])
         key = q["o"][q["c"]]
@@ -826,6 +838,8 @@ def validate_bank(bank):
                 or type(q.get("c")) is not int or q.get("c") not in q["accepted"]
                 or any(type(i) is not int or not 0 <= i < len(options) for i in q["accepted"])):
             raise ValueError(f"{qid}: invalid question, options, explanation or answer")
+        if harrison_review(q) and (not all(o.strip() for o in options) or not q["explanation"].strip()):
+            raise ValueError(f"{qid}: empty published choice or explanation")
         if q["kind"] == "past" and ("sourceChecked" in q or "content_changed" in q):
             raise ValueError(f"{qid}: official question has practice revision metadata")
 
@@ -895,6 +909,14 @@ def revision_errors(previous, q):
 
 def reference_chapters(q):
     """Source identifiers in the teaching reference, preserving book boundaries."""
+    if harrison_review(q):
+        # The review's own filing survives multiple teaching citations and
+        # original prose explanations with no separate final Reference line.
+        n = q.get("harrisonChapter")
+        if (type(n) is int and n in q.get("harrisonChapters", [])
+                and q.get("sourceLine", "").startswith(f"Harrison 22e review question · Harrison ch. {n}, ")):
+            return {f"ima-harrison-22e-ch{n}"}
+        return set()
     line = q["explanation"].strip().splitlines()[-1]
     text = REFERENCE.fullmatch(line)
     if not text:
@@ -926,6 +948,8 @@ def filing_errors(bank, chapters, topics):
                 type(t) is not int or t not in allowed or not 0 <= t < len(topics) for t in assigned):
             yield f"{q['id']}: topic {assigned} outside chapter {key}"
         cited = reference_chapters(q)
+        if harrison_review(q) and not cited:
+            yield f"{q['id']}: missing or inconsistent Harrison review chapter"
         if cited and key not in cited:
             yield f"{q['id']}: chapter {key} outside reference {sorted(cited)}"
         # A page-only Harrison citation still identifies the book.
@@ -990,13 +1014,18 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
                 protected -= paper_fields(former, q, approvals)
             if protected:
                 issues.append(f"{qid}: official question changed {sorted(protected)}")
+        if harrison_review(former) or harrison_review(q):
+            fixed = WORDING | EXPLANATION | {"source", "packQuestionId", "sourceLine", "ref",
+                                             "harrisonChapter", "harrisonChapters", "topic", "topics"}
+            if fields & fixed:
+                issues.append(f"{qid}: preserve the published Harrison review question and answer")
         if q.get("retired"):
             continue
         if q["kind"] == "practice":
             edited[qid].update(("choices.convergence", "choices.hedge"))
         if fields & EXPLANATION:
             edited[qid].add("explanation")
-        if q["kind"] == "practice" and (fields & WORDING or former.get("retired")):
+        if q["kind"] == "practice" and (fields & WORDING or (former.get("retired") and not harrison_review(q))):
             edited[qid].update(("stem", "choices"))
             issues.extend(f"{qid}: {msg}" for msg in revision_errors(former, q))
             if not published(q):
@@ -1079,6 +1108,12 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     validate_bank(old)
     observed = scan(bank, refs, previous=old)
     issues = []
+    for q in bank:
+        if harrison_review(q) and not q.get("retired"):
+            for image in q.get("images", []):
+                if (not isinstance(image, str) or Path(image).parent != Path("data/mcq/images")
+                        or not (root / image).is_file()):
+                    issues.append(f"{q['id']}: missing Harrison review image {image}")
     issues.extend(filing_errors(bank, read_json(root / "data/mcq/chapter-topics.json"),
                                 read_json(root / "data/mcq/topics.json")))
     issues.extend(compare(old, bank, observed, approvals=approvals, additions=additions))

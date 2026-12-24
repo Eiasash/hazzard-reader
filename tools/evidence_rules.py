@@ -249,8 +249,12 @@ def claim_map(key, text):
 
 
 def changes(base, root, *, question_inputs=None):
-    before, old_items = evidence_units.snapshot(base)
     after, new_items = evidence_units.snapshot(root, question_inputs=question_inputs)
+    # Compare returning textbook reviews with their actual published originals.
+    # This keeps new records, changed claims and correction digests in scope.
+    reviews = {row["id"] for key, row in new_items.items()
+               if key.startswith("practice/") and row.get("source") == "harrison-rq"}
+    before, old_items = evidence_units.snapshot(base, returning_reviews=reviews)
     required, expired = {}, set()
     for key in before.keys() | after.keys():
         if before.get(key) == after.get(key):
