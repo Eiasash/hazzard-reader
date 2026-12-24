@@ -13,11 +13,14 @@ function zApply(){
   zEl.style.transform='translate('+zs.x+'px,'+zs.y+'px) scale('+zs.scale+')';
   caption.style.top=(stage.offsetTop+Math.min(space,Math.max(0,zs.y+h)))+'px';
 }
-function zFit(){
+function zFit(preserveZoom=false){
   if(!zEl)return;
   const stage=zoom.querySelector('.zoom-stage'),available=Math.max(1,stage.clientHeight-zoom.querySelector('.zoom-caption').offsetHeight);
   const base=Math.min(stage.clientWidth/Math.max(1,zEl._w),available/Math.max(1,zEl._h));
-  zs={scale:base,base,x:0,y:0};zApply();
+  if(preserveZoom&&zs.scale>zs.base*1.01){
+    zs.base=base;zs.scale=Math.max(base,zs.scale);
+  }else zs={scale:base,base,x:0,y:0};
+  zApply();
 }
 function rememberPrintedZoom(){
   if(!printedZoomId||!zoom.open)return;
@@ -150,7 +153,7 @@ function leaveViewer(){
   if(zoom.open&&(!printedZoomId||zoomPlace?.url!==location.href))closeZoom(true);
   return own;
 }
-addEventListener('resize',()=>{if(zoom.open){if(printedZoomId)zApply();else zFit();}});
+addEventListener('resize',()=>{if(zoom.open)zFit(!!printedZoomId);});
 zoom.addEventListener('lostpointercapture',rememberPrintedZoom);
 addEventListener('pagehide',rememberPrintedZoom);
 const zStage=zoom.querySelector('.zoom-stage');let zMulti=false;
