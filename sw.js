@@ -399,7 +399,10 @@ async function verifyCoreHashes(cache) {
 }
 // The startup burst of status requests shares one check (4.7 MB of hashing) for two minutes; a download clears it.
 let verifiedCopy = null, verifiedAt = 0;
-function offlineStatus() {
+async function offlineStatus() {
+  // Chrome can evict the origin's cache without stopping the worker. Reuse
+  // the expensive verification only while its serving receipt still exists.
+  if(verifiedCopy&&!(await caches.match(READY_URL,{cacheName:await activeShellName()}))?.ok)verifiedCopy=null;
   if (!verifiedCopy || Date.now() - verifiedAt > 120000) {
     verifiedAt = Date.now();
     verifiedCopy = checkOfflineCopy().catch(error => { verifiedCopy = null; throw error; });
