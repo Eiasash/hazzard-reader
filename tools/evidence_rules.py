@@ -249,15 +249,22 @@ def claim_map(key, text):
 
 
 def changes(base, root, *, question_inputs=None):
-    before, old_items = evidence_units.snapshot(base)
     after, new_items = evidence_units.snapshot(root, question_inputs=question_inputs)
+    # Only complete published records approved on main have a source of
+    # their own. Keep the addition and correction checks for those records.
+    approved = read_object(base / APPROVALS, {"additions": {}})["additions"]
+    reviews = {row["id"] for key, row in new_items.items()
+               if key.startswith("practice/") and row.get("source") == "harrison-rq"
+               and row.get("reviewLayout") and approved.get(key) == digest(row)}
+    before, old_items = evidence_units.snapshot(base, returning_reviews=reviews)
     required, expired = {}, set()
     for key in before.keys() | after.keys():
         if before.get(key) == after.get(key):
             continue
         old = claim_map(key, before.get(key, ""))
         new = claim_map(key, after.get(key, ""))
-        required.update((k, new[k]) for k in new.keys() - old.keys())
+        if not (key.startswith("question/") and key.split("/")[1] in reviews):
+            required.update((k, new[k]) for k in new.keys() - old.keys())
         expired.update(old.keys() - new.keys())
     additions = {key: digest(new_items[key]) for key in evidence_units.additions(old_items, new_items)}
     fixes = {}

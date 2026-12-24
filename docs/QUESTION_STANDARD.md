@@ -4,7 +4,9 @@ Use this standard for the bank, the build, push and review. **Check** identifies
 
 ## Scope and source order
 
-Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. When deepening explanations, take calculation, scoring and multiple-answer questions first, then every thin one. Use batches small enough for an individual read, usually 40–45. Apply this standard to Harrison review practice questions, including the case, choices and explanation. Preserve the original format of other published reviews.
+Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. When deepening explanations, take calculation, scoring and multiple-answer questions first, then every thin one. Use batches small enough for an individual read, usually 40–45. Preserve the original format of published reviews.
+
+**Harrison textbook review questions (Eias, 24.12.2026).** Keep the published questions with `source: harrison-rq` active in their original wording and choice order, with their keys, explanations, tables and figures, under their own Harrison chapters. Do not rewrite them to this standard or retire them for failing it or because a topic has enough questions.
 
 **Read. How many questions a topic needs.** A topic needs at least four excellent active practice questions for each subspecialty past-exam question on it. Leave it short rather than add a weak one. A topic whose sources hold no further decision the papers ask stays as it is: the number is not a reason to write, and no lane is launched to fill it. Write from Hazzard, the other subspecialty sources and the required reading first. Harrison-sourced and basic-track questions come last. A topic with more than it needs keeps the best up to that number and retires the rest. Earlier answers to them stay in the history.
 

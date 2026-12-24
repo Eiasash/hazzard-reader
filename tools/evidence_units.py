@@ -320,13 +320,15 @@ def _study_pages(root):
         raise ValueError("Study pages missing from manifest: " + ", ".join(sorted(expected)))
 
 
-def snapshot(root: Path, *, question_inputs=None) -> tuple[dict[str, str], dict[str, object]]:
+def snapshot(root: Path, *, question_inputs=None, returning_reviews=()) -> tuple[dict[str, str], dict[str, object]]:
     """Return teaching text and freeze identities for the same on-disk tree."""
     root = Path(root)
     index = _Index()
     data = root / "data"
     for q in _read(data / "mcq/all.json"):
-        if q.get("retired"):
+        if q.get("retired") and not (
+                q.get("kind") == "practice" and q.get("source") == "harrison-rq"
+                and q["id"] in returning_reviews):
             continue
         if question_inputs is not None:
             question_inputs[q["id"]] = (q["q"], *q["o"])
