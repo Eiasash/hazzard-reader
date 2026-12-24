@@ -170,7 +170,10 @@ window.HazzardStudyHome = (() => {
   let card,turn=0;
   function placeCard(host){
     card ||= element('progressCard');
-    if(card.parentNode!==host)host.prepend(card);
+    if(card.parentNode!==host){
+      if(host.id==='homeScore')host.replaceChildren(card);
+      else host.prepend(card);
+    }
   }
   function showProgress(host,model,partial=false){
     placeCard(host);
@@ -220,7 +223,11 @@ window.HazzardStudyHome = (() => {
         if(current())showProgress(host,HazzardStats.model({all:full.catalog,changes:full.changes},model.s));
       }
     }catch{
-      if(ticket===turn)host.hidden=true;
+      if(ticket!==turn||element('desk').hidden||card.parentNode!==host)return;
+      const status=document.createElement('span');
+      status.setAttribute('role','status');
+      status.textContent='Progress could not load. Reconnect and reopen Home.';
+      host.replaceChildren(status);host.hidden=false;
     }
   }
 
