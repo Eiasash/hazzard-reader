@@ -314,8 +314,8 @@ if(!new URLSearchParams(location.search).has('readerRetry')){
 <script>
 const readerModuleNames=Array.from(document.querySelector('#readerModules').content.querySelectorAll('script[defer]'),script=>script.getAttribute('src').slice(3,-3));
 const readerContentNames=['reader-text-key','reader-media','reader-passages','chapter-content','exam-evidence','reader-sections','reader-input'];
-const readerAnswerNames=['marked.min','reader-markdown','reading-layout'];
-const readerBookNames=['reader-chapter',...readerAnswerNames,'study-page'];
+const readerAnswerNames=['marked.min','reader-markdown'];
+const readerBookNames=['reader-chapter',...readerAnswerNames,'reading-layout','study-page'];
 // Starting a paper needs the same answer renderer as an ordinary question.
 // The directory of sittings needs only its score rows and controls.
 const readerQuestionBody=['question-explanation',...readerAnswerNames,'flashcard-reading'];
