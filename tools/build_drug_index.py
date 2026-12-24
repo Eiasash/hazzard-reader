@@ -284,16 +284,7 @@ def rendered_chapters():
     texts = [(ROOT/'chapters'/e['file']).read_text(encoding='utf-8') for e in entries]
     script = "const fs=require('fs'),m=require('./js/reader-markdown.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(x=>m.parse(x))));"
     rendered = json.loads(subprocess.run(['node','-e',script],cwd=ROOT,input=json.dumps(texts),capture_output=True,text=True,encoding='utf-8',check=True).stdout)
-    shell = (ROOT/'index.html').read_text(encoding='utf-8')
-    embedded = dict(re.findall(r'<template\b[^>]*id="chapter(\d+)Template"[^>]*>([\s\S]*?)</template>',shell))
-    opening = re.search(r'<article\b[^>]*\bid="copy"[^>]*\bdata-chapter-id="46"[^>]*>([\s\S]*?)</article>',shell)
-    if opening:
-        embedded['46']=opening[1]
     for entry, html in zip(entries, rendered):
-        chapter=entry['number']
-        if chapter in embedded:
-            yield entry, embedded[chapter]
-            continue
         used=set()
         def heading(m):
             slug=re.sub(r'[^a-z0-9]+','-',re.sub(r'<[^>]+>','',m[2]).lower()).strip('-') or 'section'
