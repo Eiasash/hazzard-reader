@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v991",
+      "date": "2026-12-25",
+      "changes": [
+        "51 new practice questions on topics that were short: movement disorders, stroke rehabilitation, pressure injuries, clotting, dementia, skin disease, epilepsy and frailty scales."
+      ]
+    },
+    {
       "version": "v990",
       "date": "2026-12-25",
       "changes": [

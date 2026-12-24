@@ -825029,7 +825029,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 60, pp. 384–385",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps-2412",
       "changedAt": "2026-12-24T20:05:09+00:00",
       "blindTest": "two-step decision"
@@ -825121,7 +825121,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 290, pp. 2162–2163, and Ch. 123, p. 953",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps-2412",
       "changedAt": "2026-12-24T20:05:09+00:00",
       "blindTest": "two-step decision"
@@ -825213,7 +825213,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 123, pp. 952–954",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps-2412",
       "changedAt": "2026-12-24T20:05:09+00:00",
       "blindTest": "two-step decision"
@@ -825305,7 +825305,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps-2412",
       "changedAt": "2026-12-24T20:05:09+00:00"
     },
@@ -825397,7 +825397,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 459, p. 3627; Hazzard 8e, Ch. 105, p. 1688",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps-2412",
       "changedAt": "2026-12-24T20:05:09+00:00"
     },
@@ -825489,7 +825489,7 @@
       "source": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024",
       "locator": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024, Key messages, PDF p. 3",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps-2412",
       "changedAt": "2026-12-24T20:05:09+00:00"
     },
@@ -825581,7 +825581,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 62, pp. 410–412, 414, and Ch. 63, pp. 419–420, 423",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00",
       "blindTest": "two-step decision"
@@ -825673,7 +825673,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 16, p. 233, Figure 16-3",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00"
     },
@@ -825765,7 +825765,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 30, p. 419",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00"
     },
@@ -825857,7 +825857,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 46, pp. 684–685",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00"
     },
@@ -825949,7 +825949,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 61, pp. 936–937",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00"
     },
@@ -826041,7 +826041,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 436, pp. 3420, 3423",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00"
     },
@@ -826133,7 +826133,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 364, p. 2813, Ch. 63, p. 420, and Ch. 288, p. 2143; Hazzard 8e, Ch. 60, p. 929",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00",
       "blindTest": "two-step decision"
@@ -826225,7 +826225,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 363, pp. 2807–2808",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:36:47+00:00",
       "blindTest": "two-step decision"
@@ -826317,7 +826317,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 447, pp. 3513, 3515, and Ch. 446, p. 3497",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:40:31+00:00"
     },
@@ -826409,7 +826409,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 463, pp. 3664, 3668, and Ch. 56, p. 352",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:40:31+00:00",
       "blindTest": "two-step decision"
@@ -826501,7 +826501,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 457, p. 3606, and Ch. 459, p. 3626",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:43:33+00:00",
       "blindTest": "two-step decision"
@@ -826593,7 +826593,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 447, p. 3516",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:40:31+00:00",
       "blindTest": "two-step decision"
@@ -826685,7 +826685,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 447, pp. 3510, 3512, 3515, and Ch. 459, p. 3626",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00",
       "blindTest": "two-step decision"
@@ -826777,7 +826777,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 73, pp. 1121–1122",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00"
     },
@@ -826869,7 +826869,7 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF p. 8",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00"
     },
@@ -826961,7 +826961,7 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00"
     },
@@ -827053,7 +827053,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 42, p. 621, Table 42-3",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00",
       "blindTest": "two-step decision"
@@ -827145,7 +827145,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 42, pp. 621, 623",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00"
     },
@@ -827237,7 +827237,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 46, pp. 683, 688–689",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:47:33+00:00"
     },
@@ -827329,7 +827329,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 123, pp. 951, 952–953",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:58:05+00:00"
     },
@@ -827421,7 +827421,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 1, p. 20",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:58:05+00:00"
     },
@@ -827513,7 +827513,7 @@
       "source": "Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020",
       "locator": "Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020, PDF pp. 12–13",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:58:05+00:00",
       "blindTest": "two-step decision"
@@ -827605,7 +827605,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 442, p. 3480",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:01:41+00:00"
     },
@@ -827697,7 +827697,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 463, p. 3665",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:58:05+00:00"
     },
@@ -827789,7 +827789,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 28, pp. 386, 388, 390",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:01:41+00:00"
     },
@@ -827881,7 +827881,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 28, pp. 385–387",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:01:41+00:00"
     },
@@ -827973,7 +827973,7 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF p. 15",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:58:05+00:00",
       "blindTest": "two-step decision"
@@ -828065,7 +828065,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 447, pp. 3513–3514; Hazzard 8e, Ch. 61, p. 936",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:01:41+00:00",
       "blindTest": "two-step decision"
@@ -828157,7 +828157,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 59, p. 378; Ch. 60, p. 385; Ch. 61, p. 401; Ch. 62, p. 411; Ch. 228, p. 1748",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T20:58:05+00:00",
       "blindTest": "two-step decision"
@@ -828249,7 +828249,7 @@
       "source": "מכון מאיירס־ג׳וינט־ברוקדייל",
       "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 183",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:05:16+00:00"
     },
@@ -828341,7 +828341,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 442, pp. 3479–3480",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:01:41+00:00"
     },
@@ -828433,7 +828433,7 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:05:16+00:00"
     },
@@ -828525,7 +828525,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 46, pp. 683–684",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:05:16+00:00"
     },
@@ -828617,7 +828617,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 1, pp. 15–16",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:05:16+00:00"
     },
@@ -828709,7 +828709,7 @@
       "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
       "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:05:16+00:00"
     },
@@ -828801,7 +828801,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 442, p. 3479",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:11:29+00:00"
     },
@@ -828893,7 +828893,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 436, pp. 3414, 3426",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:11:29+00:00"
     },
@@ -828985,7 +828985,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 364, p. 2813",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:14:12+00:00"
     },
@@ -829077,7 +829077,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 447, pp. 3510, 3512",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:14:12+00:00"
     },
@@ -829169,7 +829169,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 463, p. 3668",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:14:12+00:00"
     },
@@ -829261,7 +829261,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 73, pp. 1117, 1121",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:11:29+00:00"
     },
@@ -829353,7 +829353,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 46, p. 696",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:16:35+00:00"
     },
@@ -829445,7 +829445,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 39, p. 585",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:16:35+00:00"
     },
@@ -829537,7 +829537,7 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 42, pp. 621–623",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:14:12+00:00"
     },
@@ -829629,7 +829629,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, Ch. 121, p. 935",
       "outcome": "VERIFIED",
-      "release": "stage-2512",
+      "release": "v991",
       "route": "gaps2-2412",
       "changedAt": "2026-12-24T21:14:12+00:00"
     },
