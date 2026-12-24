@@ -2070,7 +2070,7 @@ harrisonButton.onclick=async()=>{
   HazzardControls.show(sheet);
   try{
     const [context]=await Promise.all([HazzardStudyHome.reviewContext(),HazzardLoadScript('js/practice-directory.js')]);
-    if(sheet.open)list.replaceChildren(...HazzardPracticeDirectory.reviewLinks(context));
+    if(sheet.open)HazzardPracticeDirectory.mountReview(list,context);
   }catch{if(sheet.open)list.textContent='Questions could not load. Close and try again.';}
 };
 async function refreshPracticeRows(){
