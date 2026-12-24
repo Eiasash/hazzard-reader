@@ -18,6 +18,14 @@ window.HazzardPracticeDirectory = (() => {
     ).catch(error=>{memberships=null;throw error;});
     return (await memberships).get(chapter)||new Set();
   }
+  function searchText(q){
+    if(!prepared.has(q.id)){
+      const chapter=HazzardMCQ.studyChapter(q);
+      const fields=[q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,chapter&&'Chapter '+chapter];
+      prepared.set(q.id,HazzardSearchTerms.prepare(fields.filter(Boolean).map(clean).join(' ')));
+    }
+    return prepared.get(q.id);
+  }
   const settledChapterIds=new Map();
   async function prepareSearch(rows,term){
     const query=HazzardSearchTerms.compile(term);
@@ -32,10 +40,7 @@ window.HazzardPracticeDirectory = (() => {
     if(myPrep!==prepSerial)return;
     let sliceStart=performance.now();
     for(const q of rows){
-      if(!prepared.has(q.id)){
-        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,HazzardMCQ.studyChapter(q)&&'Chapter '+HazzardMCQ.studyChapter(q)].filter(Boolean).map(clean).join(' '));
-        prepared.set(q.id,text);
-      }
+      searchText(q);
       if(performance.now()-sliceStart>=8){
         await yieldSlice();
         if(myPrep!==prepSerial)return;
@@ -49,12 +54,7 @@ window.HazzardPracticeDirectory = (() => {
     if(!query.text)return pool;
     const ranked=[];
     for(const q of pool){
-      let text=prepared.get(q.id);
-      if(!text){
-        text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,HazzardMCQ.studyChapter(q)&&'Chapter '+HazzardMCQ.studyChapter(q)].filter(Boolean).map(clean).join(' '));
-        prepared.set(q.id,text);
-      }
-      const rank=query.rank(text);if(Number.isFinite(rank))ranked.push({q,rank});
+      const rank=query.rank(searchText(q));if(Number.isFinite(rank))ranked.push({q,rank});
     }
     return HazzardSearchTerms.pick(ranked).map(row=>row.q);
   }
