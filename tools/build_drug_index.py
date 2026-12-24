@@ -5,6 +5,7 @@ edit chapters, questions, answers or highlight identities.
 """
 from collections import defaultdict
 from difflib import SequenceMatcher
+from functools import cache
 import argparse
 from hashlib import blake2s,sha256
 from bisect import bisect_right
@@ -86,16 +87,24 @@ def bank_text(value):
     return plain(re.sub(r'\*{1,2}','',value))
 
 
+DROP_FOOTNOTES = str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠ')
+DASHES = str.maketrans('‐‑–—−','     ')
+
+
 def norm(value):
-    value=value.translate(str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠ'))
-    return unicodedata.normalize('NFKC', value).translate(str.maketrans('‐‑–—−','     ')).casefold().replace('-',' ')
+    value = value.translate(DROP_FOOTNOTES)
+    return unicodedata.normalize('NFKC', value).translate(DASHES).casefold().replace('-', ' ')
+
+
+# Cache only the individual characters projected by folded, never full passages.
+norm_char = cache(norm)
 
 
 def folded(value):
     """Character projection for excerpts, including NFKC expansions and Greek names."""
     text, indexes = [], []
     for i, char in enumerate(value):
-        normalized = norm(char)
+        normalized = norm_char(char)
         text.append(normalized)
         indexes.extend([i]*len(normalized))
     return ''.join(text), indexes + [len(value)]
