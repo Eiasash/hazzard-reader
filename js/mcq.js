@@ -628,6 +628,11 @@ window.HazzardMCQ = (() => {
     return left>0?{at,left}:null;
   }
   const testAnswerCount=paper=>Object.values(paper.answers).filter(a=>a.selected!=null).length;
+  // Pause adjusts the timer's start, never the sitting's startedAt.
+  // A retry can contain exactly the same questions as the original test.
+  function samePaper(a,b){
+    return !!(a&&b&&a.startedAt===b.startedAt&&a.ids.length===b.ids.length&&a.ids.every((id,i)=>id===b.ids[i]));
+  }
   function mergePaperAnswers(a={},b={}){
     const out={...a};
     for(const [id,ans] of Object.entries(b)){
@@ -638,7 +643,7 @@ window.HazzardMCQ = (() => {
   function mergePaper(current,incoming){
     if(!current)return incoming;if(!incoming)return current;
     const newer=current.at>=incoming.at?current:incoming,older=newer===current?incoming:current;
-    if(newer.paper&&older.paper&&newer.paper.ids.length===older.paper.ids.length&&newer.paper.ids.every((id,i)=>id===older.paper.ids[i])){
+    if(samePaper(newer.paper,older.paper)){
       return {...newer,paper:{...newer.paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
     }
     return newer;
@@ -1281,7 +1286,7 @@ window.HazzardMCQ = (() => {
     KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
-    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
+    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,samePaper,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,

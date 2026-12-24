@@ -4,7 +4,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
-    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
+    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,samePaper,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
@@ -36,7 +36,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        has:(id,index)=>!!paper?.crossed?.[id]?.[index],
        toggle(id,index){
          const stored=readPaper()?.paper;
-         if(!stored||stored.startedAt!==paper?.startedAt||stored.finished)throw Error('The active test changed');
+         if(!samePaper(stored,paper)||stored.finished)throw Error('The active test changed');
          const options={...stored.crossed?.[id]};
          const marked=options[index]=!options[index];
          paper={...stored,answers:mergePaperAnswers(stored.answers,paper.answers),
@@ -565,7 +565,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(mockMode){
           if(paper&&!building)paper.position=position;
           const stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
-          if(paper&&stored?.paper&&stored.paper.ids.length===paper.ids.length&&stored.paper.ids.every((id,i)=>id===paper.ids[i])&&!paperPending){
+          if(!paperPending&&samePaper(stored?.paper,paper)){
             paper=stored.paper.finished?stored.paper:{...paper,answers:mergePaperAnswers(stored.paper.answers,paper.answers)};
           }
           const value={version:1,settings,paper};
@@ -872,7 +872,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let finishError='';
     function currentTimedPaper(){
       const stored=readPaper()?.paper;
-      if(!stored||stored.ids.length!==paper.ids.length||stored.ids.some((id,i)=>id!==paper.ids[i]))throw Error('The saved paper changed. Reopen Create a test.');
+      if(!samePaper(stored,paper))throw Error('The saved paper changed. Reopen Create a test.');
       return {...stored,answers:mergePaperAnswers(paper.answers,stored.answers)};
     }
     function saveTimedChoice(q,change){
@@ -2017,7 +2017,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           }
           if(mockMode&&paper){
             const pid=paperId(q),now=Date.now(),stored=HazzardStorage.readProtected(PAPER_KEY,()=>null);
-            const baseAns=stored?.paper&&stored.paper.ids.length===paper.ids.length&&stored.paper.ids.every((x,i)=>x===paper.ids[i])?mergePaperAnswers(stored.paper.answers,paper.answers):paper.answers;
+            const baseAns=samePaper(stored?.paper,paper)?mergePaperAnswers(stored.paper.answers,paper.answers):paper.answers;
             const nextPaper={...paper,position,at:now,answers:{...baseAns,[pid]:nextState}};
             HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper:nextPaper,at:now}));
             // Publish the in-memory paper only when all answer writes succeed.
