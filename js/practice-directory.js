@@ -598,8 +598,9 @@ window.HazzardPracticeDirectory = (() => {
     // calls refresh whenever it re-reads them (an answer saved in another window, a return to the page).
     let shown=null;
     function count(){
+      const line=text=>selection.term.trim()?HazzardSearchTerms.resultLine(text):text;
       if(!shown.length){
-        status.textContent=HazzardMCQ.noMatches;
+        status.textContent=line(HazzardMCQ.noMatches);
         return;
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
@@ -609,8 +610,8 @@ window.HazzardPracticeDirectory = (() => {
       start.textContent=open.length?'Start questions':'All answered · Redo these';
       start.hidden=false;
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      status.textContent=selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
-        countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet');
+      status.textContent=line(selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
+        countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet'));
     }
     function refresh(){
       if(!shown||signal.aborted||status.textContent==='Searching…')return;

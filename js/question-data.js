@@ -202,8 +202,8 @@ window.HazzardQuestionData = (() => {
     return available;
   }
   let searchTextPromise;
-  function loadSearchText(){
-    return searchTextPromise ||= Promise.all([
+  async function loadSearchText(report){
+    const result=await (searchTextPromise ||= Promise.all([
       catalog(),
       searchOptions(),
       fetch('data/mcq/search-text.json').then(r=>r.ok?r.json():null).catch(()=>null)
@@ -215,8 +215,12 @@ window.HazzardQuestionData = (() => {
         const ext=extra?.[q.id]||q.explanation||'';
         map.set(q.id,{stem:q.q||'',options:opts,extra:ext});
       }
-      return map;
-    }).catch(e=>{searchTextPromise=null;throw e;});
+      // Keep stems and options searchable. Retry the missing explanations on the next search.
+      if(!extra)searchTextPromise=null;
+      return {map,partial:!extra};
+    }).catch(e=>{searchTextPromise=null;throw e;}));
+    if(result.partial)report?.('Explanations unavailable. Reconnect and search again.');
+    return result.map;
   }
   async function full(){return hydrate(await catalog(),{requireAll:true});}
   return {catalog,body,searchOptions,searchPart,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems,chapterStems};

@@ -669,8 +669,8 @@ window.HazzardCreateNotebook=reader=>{
     const boxes=visible.map(v=>buildBox(v.group,v.records,opened,!!query,turn));
     const total=visible.reduce((n,v)=>n+v.records.length,0);
     host.replaceChildren(...boxes.map(b=>b.box));
-    status.textContent=query?total+(total===1?' match':' matches'):'';
-    status.hidden=!query||!total;
+    status.textContent=query?HazzardSearchTerms.resultLine(total?total+(total===1?' match':' matches'):''):'';
+    status.hidden=!status.textContent;
     empty.hidden=!!total;
     if(!total)empty.firstElementChild.textContent=query||(!colours.hidden&&colours.value)?'No matching entries.':
       ({highlights:'Highlight a passage while reading to find it here.',notes:'Notes on highlights and questions appear here.',

@@ -602,7 +602,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       notes(){if(bankMode||mockMode)return;flushErrorRule();HazzardScreenResume.keep({hazzardStudyMode:"notes"});saveView();controller.active=false;displayedQuestionId=null;host.hidden=true;window.HazzardAnswerHighlights?.attach(null);readerScroll.style.visibility='';readerScroll.inert=false;onNotes();document.dispatchEvent(new CustomEvent('hazzard-question-change'));}
     };
     const search=HazzardQuestionSearch.mount({host,
-      getItems:async (all,chapterQuery)=>{
+      getItems:async (all,chapterQuery,report)=>{
         if(!loaded)throw Error('Questions are still loading. Try again.');
         let pool=items;
         if(!all){
@@ -612,7 +612,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         // Scoped searches use only the questions present in this queue.
         if(chapterQuery){const members=await HazzardPracticeDirectory.chapterIds(chapterQuery);pool=pool.filter(q=>members.has(q.id));}
         const activePool=pool.filter(servable());
-        const textMap=activePool.some(q=>!HazzardQuestionData.ready(q))?await HazzardQuestionData.loadSearchText():null;
+        const textMap=activePool.some(q=>!HazzardQuestionData.ready(q))?await HazzardQuestionData.loadSearchText(report):null;
         const saved=readSaved().questions;
         return activePool.map(q=>{
           const entry=textMap?.get(q.id);
@@ -1362,7 +1362,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(term)await HazzardPracticeDirectory.prepareSearch(items,term);
         const weak=draft.mode==='weak'?await HazzardPracticeDirectory.weakSpots(items.filter(servable()),draft,directoryMembers):null;
         if(turn!==searchTurn||!status.isConnected||lifetime.signal.aborted)return;
-        weakPool=weak?.ids;poolTerm=term;status.textContent='';updateBuilderCount();
+        weakPool=weak?.ids;poolTerm=term;status.textContent=term?HazzardSearchTerms.resultLine(''):'';updateBuilderCount();
       }catch{
         if(turn===searchTurn&&status.isConnected)status.textContent='Question text could not load. Try the search again.';
       }

@@ -133,7 +133,7 @@ window.HazzardSearchTerms = (() => {
   }
 
   // The medicines' lookup, read once for the Medicines screen and for every search field.
-  let lookup,shown=[],names=[],printedAs=[],mixed=[],firsts=[],byFirst=new Map(),brands=new Map(),strict=new Map(),own=new Set();
+  let lookup,lookupFailed=false,shown=[],names=[],printedAs=[],mixed=[],firsts=[],byFirst=new Map(),brands=new Map(),strict=new Map(),own=new Set();
   // A brand counts alone, before a strength, before the form it comes in or before its maker, so blood or sodium names no medicine.
   const FORMS=new Set(('tablets caplets capsules injection syrup suspension solution drops cream gel emulgel ointment suppositories spray patch '+
     'dragees dispersible chewable modutab velotab flashtab diskus inhaler turbuhaler respimat ellipta maintena depot once '+
@@ -194,10 +194,15 @@ window.HazzardSearchTerms = (() => {
         }
         return first;
       });
+      lookupFailed=false;
       return rows;
-    }).catch(error => { lookup = null; throw error; });
+    }).catch(error => { lookup = null; lookupFailed=true; throw error; });
   }
-  // Search fields wait for the medicines' names, and work without them when the lookup cannot be read.
+  // A failed lookup leaves the typed places usable. The count tells the reader what is missing.
+  function resultLine(line,problems=[]){
+    const extra=lookupFailed?[...problems,'Medicine names unavailable. Reconnect and search again.']:problems;
+    return [line,...new Set(extra)].filter(Boolean).join(' ');
+  }
   const ready=()=>medicines().then(()=>true,()=>false);
   // The medicine a typed name stands for: its own name, then the brand most of its packs carry (the combination itself
   // before one of its ingredients). An ordinary word names one only alone or before a strength. One wrong letter is allowed
@@ -559,5 +564,5 @@ window.HazzardSearchTerms = (() => {
     const typed=ranked.some(row=>row.rank<=2);
     return ranked.filter(row=>!typed||row.rank<3).sort((a,b)=>a.rank-b.rank);
   }
-  return {normalize,prepare,compile,pick,named,medicines,medicine,ready};
+  return {normalize,prepare,compile,pick,named,medicines,medicine,ready,resultLine};
 })();

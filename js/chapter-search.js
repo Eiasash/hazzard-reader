@@ -384,7 +384,7 @@ async function searchChapters(groups){
   status.hidden=!query;status.textContent=query?'Searching…':'';
   showLibrarySearch(!!query);
   if(!query)return;
-  const sections=chapterOnly?null:readingJSON('data/search-sections.json').catch(()=>({}));
+  const sections=chapterOnly?null:readingJSON('data/search-sections.json').catch(()=>null);
   await scripts(['chapter-content','search-terms']);
   if(ticket!==searchTicket)return;
    // What the reader typed with its other names, from the shared search terms: a listed name is known at once, a medicine
@@ -465,6 +465,7 @@ async function searchChapters(groups){
      if(earlyMatchCount)await macroYield();
      const tasks=[],indexes=[readingIndex,...(wants('question')?[questionIndex]:[])];
      const testSections=await sections;
+     if(!testSections)problems.push('Search sections unavailable. Reconnect and search again.');
      if(ticket!==searchTicket)return;
      function source(name,index,read,scan){
        const visited=new Set();
@@ -490,7 +491,7 @@ async function searchChapters(groups){
      }
      function scanChapter({entry,blocks,kinds,tables}){
        const id=String(entry.number),info=place(entry),summary=entry.kind==='study'||id==='articles';
-       const hasText=wants(summary?'summary':'book'),tests=testSections[id]||[];
+       const hasText=wants(summary?'summary':'book'),tests=testSections?.[id]||[];
        if(!hasText&&!wants('table')&&!tests.length)return;
       const found=new Set(),tableByBlock=new Map(),tableHits=new Map();
       for(const table of tables)if(table.caption)for(const i of table.blocks)tableByBlock.set(i,table);
@@ -564,7 +565,10 @@ async function searchChapters(groups){
      const ready=await names;
      if(ticket!==searchTicket)return;
      const typed=HazzardSearchTerms.compile(query);
-     const complete=await spelt(typed,indexes).catch(()=>typed);
+     const complete=await spelt(typed,indexes).catch(()=>{
+       problems.push('Spelling suggestions unavailable. Reconnect and search again.');
+       return typed;
+     });
      if(direct)await direct;
      if(ticket!==searchTicket)return;
      const reuse=direct&&!typed.branded&&complete===typed;
@@ -615,7 +619,8 @@ async function searchChapters(groups){
   const how=kinds.size>1?'by another name or spelling':kinds.has('name')?'by another name':'with another spelling';
   const count=(whole.length===1?'1 match':number(whole.length)+' matches')+
     (!guessed.length?'':guessed.length===whole.length?' '+how:' · '+number(guessed.length)+' '+how);
-  status.textContent=[whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.',...new Set(problems)].join(' ');
+  const result=whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.';
+  status.textContent=chapterOnly?result:HazzardSearchTerms.resultLine(result,problems);
 }
 // The reader is about to type: the shared search terms and the medicines' names are read beside the first letters.
 $('#chapterSearch').addEventListener('focus',()=>{
