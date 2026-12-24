@@ -498,7 +498,7 @@ window.HazzardMCQ = (() => {
     const rows=choices.map(raw=>{
       const text=raw.replace(/[\u200e\u200f\u2060]/g,'').trim().replace(/\s+/g,' ').toLowerCase();
       const values=[];
-      const frame=text.replace(/(?<!\d)[−-]?\d+(?:,\d{3})*(?:\.\d+)?/g,token=>{
+      const frame=text.replace(/(?:(?<![\d%])[−-])?\d+(?:,\d{3})*(?:\.\d+)?/g,token=>{
         values.push(Number(token.replaceAll(',','').replace('−','-')));
         return '#';
       });
