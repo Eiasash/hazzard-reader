@@ -26,24 +26,13 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #panel[data-current-pane=tools] .settings-group>summary::-webkit-details-marker {display:none}
 #copy ol.clinical-point-list>li:has([data-point])::marker {color:var(--accent);font-weight:600}
 :is(#copy,#tableViewer) :is(th,td) .exam-count {display:inline}
-@media(min-width:1024px) {
-}
 
 /* Chapter and practice navigation */
 #library .chapter-search-label{grid-column:1/-1;width:100%;font-weight:600}
 #redownloadOffline{box-sizing:border-box;min-block-size:44px;min-inline-size:44px}
-/* Quick revision: the Summary page showing only the exam list, the key points and the memory aids. */
 #desk a:focus-visible,#library :is(input,a,button):focus-visible,#panel :is(a,button,summary):focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
 
 #library>.route-heading{display:block}
-
-
-
-
-/* Home, v442: one card style for Daily review and Exam coverage, a row of three shortcut tiles,
-   counts that never clip, matched headline tiles (Eias, 06.12). */
-
-/* Quick revision | Full summary: one two-part switch on both views; chapter tabs easier to read (v442). */
 
 /* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
 #copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
@@ -52,28 +41,14 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #copy details.study-self-check[open]>summary{margin-block-end:4px}
 #copy details.study-self-check:not([open])+details.study-self-check,#copy details.study-self-check+details.study-self-check{margin-block-start:0}
 
-/* Daily review: no rule under the last row */
-/* v-look (coordinator, 06.12): reading font, desktop line length, Home hierarchy, switch, chapter rows, small text. */
 /* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
 #copy :is(p,li,dd,blockquote,td,th) :is(strong,em,b,i,span,a){font-family:inherit}
-/* Quick revision | Full summary: both halves the same height and alignment; selected half clearly selected. */
-/* Chapters list: Read, Asked N and Mark read sit together on one line. */
-/* Small print never under 12 px. */
-/* Home: today's work first. Daily review leads; shortcuts and coverage are quieter. */
-/* v447 Chapters list: compact pills drawn inside the full 44 px touch cell, text matching the row. */
-/* Chapters list rows are styled in css/compact.css (v487): a title line and one small grey line. */
-
-/* v451 final pass (06.12). */
-/* Quick revision: memory-aid source and Tested lines at the citation size of the Full summary (65% of body), not 65% of the smaller card text. */
-/* Quick revision switch: the Full summary half is one full-height tap target, like the other half. */
-/* Home small print never under 12 px. */
 /* Search boxes: while a box holds text its × is there, not only while the box is touched. Find has its own close button. */
 input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto;filter:grayscale(1)}
 #findText::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 /* Desktop Sections outline: the first entry is never cut under the "Sections" heading. */
 #readerSectionOutline ul{scroll-padding-block-start:8px;padding-block-start:4px}
-/* Exam simulation: Submit exam set apart from Prev / Next (it still asks for confirmation). */
 
 /* Compact icons and type keep their independent hit areas. */
 @media(max-width:899px){
