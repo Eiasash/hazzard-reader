@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v993",
+      "date": "2026-12-25",
+      "changes": [
+        "29 new picture questions: 6 ECG and rhythm tracings, hip, knee, spine, chest and abdominal X-rays, brain and chest CT, blood smears, joint crystals, skin and wounds, and the Dix-Hallpike test."
+      ]
+    },
+    {
       "version": "v992",
       "date": "2026-12-25",
       "changes": [

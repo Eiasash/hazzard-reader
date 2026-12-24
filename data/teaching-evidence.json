@@ -303706,6 +303706,1056 @@
       "locator": "p. 3426",
       "firstSix": "The selective serotonin reuptake inhibitors SSRIs",
       "sha256": "17e37cbbe30ae389771d7bdd88ce2734acdc4874fc63aaadbe1fe4cada1fead2"
+    },
+    "question/mcq-0bdad62b353d1fb1d79b28f6/opening@c86f3e3c2b43ecac2d7d00d810f13374b4cc1e81cc3ce1d59638579d165e9dd7": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "FIGURE 18-3 In this T2-weighted sagittal",
+      "sha256": "c2d4e47f0efb39a5e42a6461a48b2926b320380c24471dff8dec55b4ccfd68d0"
+    },
+    "question/mcq-0bdad62b353d1fb1d79b28f6/option/0@1d119aa39b81e2a6bc660eacdb4252718b346c19b6ffbbfd429f392d20032eaf": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "Plain films can be used to",
+      "sha256": "f0a43651076eb2d8e2ca27ce9e4b7b010f36855a73250dd51e1566f9d48e43ce"
+    },
+    "question/mcq-0bdad62b353d1fb1d79b28f6/option/1@c8e28a77d74ea182e52345fea57cc892166b47b4ac6b7509f9ebc2283b50e3a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "MRI is considered the gold standard",
+      "sha256": "cbdf2a9ccfc9aa7bf2f92ad05300fafb038e0f2c8a9236237125fbdeb5b9fb6d"
+    },
+    "question/mcq-0bdad62b353d1fb1d79b28f6/option/2@4939e9ba2cc5223c1c1d9659b039d790608adb4faf0dab08b1f7e76fa68291ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "FIGURE 18-3 In this T2-weighted sagittal",
+      "sha256": "c2d4e47f0efb39a5e42a6461a48b2926b320380c24471dff8dec55b4ccfd68d0"
+    },
+    "question/mcq-0bdad62b353d1fb1d79b28f6/option/3@b69b41d7dd43625b15cc65aad8254e915883fd7d442bb169b1796dff369e1fe0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1633",
+      "firstSix": "Spinal involvement is characterized by the",
+      "sha256": "9ff9c529790d95e7eab373deef1f294da34e823772767b75957c17726019c52c"
+    },
+    "question/mcq-0bdad62b353d1fb1d79b28f6/trap@baba44aefb78253745de0509b2304f6c8e08384606aed9df69c228134fbde0ea": {
+      "source": "Harrison 22e",
+      "locator": "p. 122",
+      "firstSix": "FIGURE 18-3 In this T2-weighted sagittal",
+      "sha256": "c2d4e47f0efb39a5e42a6461a48b2926b320380c24471dff8dec55b4ccfd68d0"
+    },
+    "question/mcq-214ae5d0d743b7aec2b0413b/opening@68f98bf97abcc6a2ae367bd46173cdf0c93445faf7f413f3082b5a59b0866257": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Dilatation of the colon 6.5 cm",
+      "sha256": "e79e8d53c5dd0ca207849210d5434957c2dbf62bbc4174afe1e0bc55eff9d324"
+    },
+    "question/mcq-214ae5d0d743b7aec2b0413b/option/0@7d6560456a601261af4841790edbe432b0225b19d3fae25aa38057abf392c524": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal loading with a clear colon",
+      "sha256": "861c236b50a05372c0d2c147b545e4d90575545c50bfe658dd072002362b825b"
+    },
+    "question/mcq-214ae5d0d743b7aec2b0413b/option/1@c5cb748c9cc519a9fcc42ffe204a55a1be628b972f822be716bbdead9f39adf4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Marked fecal loading in the ascending",
+      "sha256": "0d313667dea3731ed00f7d7e22d4605154085d2a5b978814600f5bea9f72ddd0"
+    },
+    "question/mcq-214ae5d0d743b7aec2b0413b/option/2@5503e33d4708bd1f7ce16fa5a55a739143f3314c7afa0118ce96b2d15323aa2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Dilatation of the colon 6.5 cm",
+      "sha256": "e79e8d53c5dd0ca207849210d5434957c2dbf62bbc4174afe1e0bc55eff9d324"
+    },
+    "question/mcq-214ae5d0d743b7aec2b0413b/option/3@aab382fb131b552b404c74481d03f873aba3e44c0eea8e84a7c2eeef65430d99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1367",
+      "firstSix": "B Large amount of fecal material",
+      "sha256": "c8bdf4168885af6ac4d00b53370c0a8ef28b495daf10b94693fe09c3683e5182"
+    },
+    "question/mcq-214ae5d0d743b7aec2b0413b/trap@0de537a122337768168f0a91f68810619f11550017c2def280fd0d6063ec1662": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Dilatation of the colon 6.5 cm",
+      "sha256": "e79e8d53c5dd0ca207849210d5434957c2dbf62bbc4174afe1e0bc55eff9d324"
+    },
+    "question/mcq-2bdb05be3a316901273f4fda/opening@5d2ed75579576163992a2e515ca65329ef4a21d4b014528e30386a0391ea4329": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal air with marked fecal loading",
+      "sha256": "3a6e2ad33b1a5387db452998b8286edcd291920213368e997a963a042082bf2c"
+    },
+    "question/mcq-2bdb05be3a316901273f4fda/option/0@56141079bbc5ef1945ffb9659285ce3358c12f64fb606e1499353f369bdc8cf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Marked fecal loading in the ascending",
+      "sha256": "0d313667dea3731ed00f7d7e22d4605154085d2a5b978814600f5bea9f72ddd0"
+    },
+    "question/mcq-2bdb05be3a316901273f4fda/option/1@5d00d4a84303898004d90fd2e7f5a5d28d11682a01b430c53ff467d9f930cd6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Dilatation of the colon 6.5 cm",
+      "sha256": "e79e8d53c5dd0ca207849210d5434957c2dbf62bbc4174afe1e0bc55eff9d324"
+    },
+    "question/mcq-2bdb05be3a316901273f4fda/option/2@e307f583bf762f87ffa349baa02fd0b1a9d002de80e1c798aac31825d6e82b1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Finally in patients with abdominal distension",
+      "sha256": "f7b5795223d11a65601dc3c43502d1e4dcb37e040bc71529a89a114be164c73b"
+    },
+    "question/mcq-2bdb05be3a316901273f4fda/option/3@d291b6dd57c2299ebaf47412ab86c3c8221bfc6332b7ea48b73c5b98a7bbb9e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal air with marked fecal loading",
+      "sha256": "3a6e2ad33b1a5387db452998b8286edcd291920213368e997a963a042082bf2c"
+    },
+    "question/mcq-2bdb05be3a316901273f4fda/trap@e8943e13498b85d4a1ef0cb7a987bbdad0acf3e526fdafbf6fca7c22e442c2a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Marked fecal loading in the ascending",
+      "sha256": "0d313667dea3731ed00f7d7e22d4605154085d2a5b978814600f5bea9f72ddd0"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/0@b4f1e7b7ff55fe2d2454f234db67db26e11e156e19d1a826fad5794f43c8dba1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Stage 3 Full-thickness loss of skin",
+      "sha256": "62aad336ce560f2b049e14ce15ba8a0d28472dee7a533a94a5d58e0ad5f10a61"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/1@21e6d64272d112082cf364f9cebfd6af78a58c0ce371544d3a436e06265f8b7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/2@4543b89d84375facbe0066db04deec3236f4496826ade7e241aa3134d5c442ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 688",
+      "firstSix": "Stage 4 Full-thickness skin and tissue",
+      "sha256": "309ba40a928ea72117099f14a06da7559d7811638223114f43e99fe5307fbd6c"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/option/3@fb3a176ae524703b52f762eba0300b6112d4334315058c90487d28201aa30e0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 686",
+      "firstSix": "Deep tissue PI Initially appears as",
+      "sha256": "8d0ebd24fce797df7cb07a6f5c4a0263317ef64dde5f98d58e677436fb98360f"
+    },
+    "question/mcq-3da7ad5fdd4f04dc0a499390/opening@02893077b6768ab71db81397567f7fff57d39afca691bfcbe4c1ca522a1371c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3292",
+      "firstSix": "However even asymptomatic vertebral fractures are",
+      "sha256": "7f3c81fd37c5c4eb931c8b25bf4dcfa493ef36d4eeb2613ea7900467fc5fde73"
+    },
+    "question/mcq-3da7ad5fdd4f04dc0a499390/option/0@b8ba593ab0f0136d6781db478273799530b038bc71cb5ef9b2791dcaa18a3cdd": {
+      "source": "Harrison 22e",
+      "locator": "p. 3292",
+      "firstSix": "The occurrence of the first fracture",
+      "sha256": "37525c8287b7066aa49a71a6bf43fa08107299c239e6c1159b49e5ab1910b25e"
+    },
+    "question/mcq-3da7ad5fdd4f04dc0a499390/option/1@c6ffdcbff28541d96cf9c571471e01c39c45520fc8e497a1403785542eea5fcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "onset back pain may suggest retropulsed",
+      "sha256": "917ad5feb8d736522c8af37415d9a6deb84b9722e14a3391f4a83435a4b86016"
+    },
+    "question/mcq-3da7ad5fdd4f04dc0a499390/option/2@9e49cb7e50d4e824463232b4b4c2d9961565c6739a46f5c0506d2ff9af9cf8a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1635",
+      "firstSix": "onset back pain may suggest retropulsed",
+      "sha256": "917ad5feb8d736522c8af37415d9a6deb84b9722e14a3391f4a83435a4b86016"
+    },
+    "question/mcq-3da7ad5fdd4f04dc0a499390/option/3@03993410a601cebf09e1593cacbc6fdc2cd1c47c1c1083409e0bf82bf3585d4d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3292",
+      "firstSix": "The vast majority are clinically silent",
+      "sha256": "0a9565b4aa3b4b54fedda2ec0fe5ad113abd096cc023039912c1b773247d0c3c"
+    },
+    "question/mcq-3da7ad5fdd4f04dc0a499390/trap@fb11f31937b632b958f4b4cc91723460ef3c44369fa2a7567a2050ef448f6184": {
+      "source": "Harrison 22e",
+      "locator": "p. 3292",
+      "firstSix": "However even asymptomatic vertebral fractures are",
+      "sha256": "7f3c81fd37c5c4eb931c8b25bf4dcfa493ef36d4eeb2613ea7900467fc5fde73"
+    },
+    "question/mcq-3feb8cbfa558509982d1b811/opening@6dc6a2e74b2a8dff17d3065eb1bc0e0b3573f3060d5baad97430a484cd570ab8": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-3feb8cbfa558509982d1b811/option/0@46f00971458b84234dc95e6976c5c0d125e81d492818e5edb02fa12fc16d62c8": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Inadequate fracture reduction is a risk",
+      "sha256": "ab5287d93e285132fd5f5d03b3fba6c3144fe0af79df8cf6bee5b8396e48dd08"
+    },
+    "question/mcq-3feb8cbfa558509982d1b811/option/1@40d008f0c8053541573163327331abe36ee0598bf2761e521e7d4bfe44cda36f": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-3feb8cbfa558509982d1b811/option/2@38b50c8bcd47af7de2173b01bc1cbf5903c065817b6c7b73eb505eee0e03f5a3": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Surgical decision making must account for",
+      "sha256": "bfcd4d5d46cd63ff87e42ef9c7b864a3f6432d6afe1f5ba0fb9530e830aaa1c2"
+    },
+    "question/mcq-3feb8cbfa558509982d1b811/option/3@bf246ce50ccfbbda14432aadb3be10abe8e6da0f5f1de6ee51d9ac7ef35cb446": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-3feb8cbfa558509982d1b811/trap@518e7c87c3d24a57c62b456831a2f29e8373fe888523084fcabb9983158f6235": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-9877a18609909acbcf78082a/opening@f3f2bcf939bda4e3b48ef45d154b3b32d38199b8bfb29033dab9e9498a4c0798": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Marked fecal loading in the ascending",
+      "sha256": "0d313667dea3731ed00f7d7e22d4605154085d2a5b978814600f5bea9f72ddd0"
+    },
+    "question/mcq-9877a18609909acbcf78082a/option/0@d611d2d01bd735fda640b19b6d5e4cf2cb8ea2eae1e63d5ace31c2a938d5191d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "No stool patient may require education",
+      "sha256": "7c1a30801aa28d6b5bbdfa36b065e96b2302ee4c3a38257cff6a32bfab8650e9"
+    },
+    "question/mcq-9877a18609909acbcf78082a/option/1@1917f4c617432734ae6516825cd5c5ff79fa508dc2e8a7b46500d8b4e7493e8c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Marked fecal loading in the ascending",
+      "sha256": "0d313667dea3731ed00f7d7e22d4605154085d2a5b978814600f5bea9f72ddd0"
+    },
+    "question/mcq-9877a18609909acbcf78082a/option/2@50e7bf1df5df0366174607f44bd47476205439cac3b07a79760800b69275a78c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal loading with a clear colon",
+      "sha256": "861c236b50a05372c0d2c147b545e4d90575545c50bfe658dd072002362b825b"
+    },
+    "question/mcq-9877a18609909acbcf78082a/option/3@31730959a18b008406092e8352aa0e567b34aede3d78255d980a6baafa39e4c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1367",
+      "firstSix": "B Large amount of fecal material",
+      "sha256": "c8bdf4168885af6ac4d00b53370c0a8ef28b495daf10b94693fe09c3683e5182"
+    },
+    "question/mcq-9877a18609909acbcf78082a/trap@9fd549e589d79243976484b184e2a6700d49c916b955b5eb0b5688554dd13a24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1365",
+      "firstSix": "Rectal loading with a clear colon",
+      "sha256": "861c236b50a05372c0d2c147b545e4d90575545c50bfe658dd072002362b825b"
+    },
+    "question/mcq-9ead2f2846b025fe39b7a024/opening@809c07368c8169f94f28361dbcb64ad753956c0aa3262e00d02b59ea8cfd2a16": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "question/mcq-9ead2f2846b025fe39b7a024/option/0@176ba5da1dbfd1dd4f4b661392739d0322d58bc8dd0b3ad725f9f813604f4a51": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "question/mcq-9ead2f2846b025fe39b7a024/option/1@35cba345886237b8cad44256ac0aa73f72804ca3be6d81cbbb9be7eb4d7b875c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "question/mcq-9ead2f2846b025fe39b7a024/option/2@3ff854c6c08a9d9d475fcf1df5c5510638d01849b9f22448052abf66bc2fa143": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "question/mcq-9ead2f2846b025fe39b7a024/option/3@c6a397ce0c6af379c1a6e9230640cf7fb340ff602e4d01cd63998ed9dbdbe8cc": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-9ead2f2846b025fe39b7a024/trap@73f1af5fd1d453e8b13962c1de30fcb2e637d0b910c48b1668e34809d77cc1f2": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "A meta-analysis showed a higher risk",
+      "sha256": "d56228b5f01db1cb6e2d069722782c8e50ac219e3caa0de9645a9f0dc4c75fa0"
+    },
+    "question/mcq-bb54107b4e39b2174e6d16df/opening@949e5b264ec2678b12805f28a82896b5b4957fbd04744f52d6fc4169ba5a776c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Knee x-ray anteroposterior view showing severe",
+      "sha256": "546d8ae2398186d60970aad6ae91c27b95cd1678075c7a575a53a09c9075f412"
+    },
+    "question/mcq-bb54107b4e39b2174e6d16df/option/0@225a8a2433f60fb0bf6dcee7c90fb211dd3b57f289d08ecb12a7a91724ddda41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lateral joint space narrowing may also",
+      "sha256": "faa2a746d919a7cf44f35ec6eae597543db5adce7c75a437e7e247c58158886d"
+    },
+    "question/mcq-bb54107b4e39b2174e6d16df/option/1@3c4898ed39ee44a62f65ee09509b7190c0076917e1aeaa958428d4101cdde419": {
+      "source": "Hazzard 8e",
+      "locator": "p. 783",
+      "firstSix": "Knee x-ray anteroposterior view showing severe",
+      "sha256": "546d8ae2398186d60970aad6ae91c27b95cd1678075c7a575a53a09c9075f412"
+    },
+    "question/mcq-bb54107b4e39b2174e6d16df/option/2@149f067e454145f46264e058e2e084d5a5c49ab9a381d750abc2d8183e0b053c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "At the very least OA should",
+      "sha256": "aaf3a13d380064cc81be0c3bbe73f570a4d251b3cf16baa18b4d2fd384ba9cde"
+    },
+    "question/mcq-bb54107b4e39b2174e6d16df/option/3@27bdf12f5d76f579069b7deccaba4a3d65d4c67ae40a365bc76b941f3034732a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "X-rays may also show calcification of",
+      "sha256": "2a282e30b2b85a6962cbf418e9577a94677efda541d5b0c01725571e12f6788a"
+    },
+    "question/mcq-bb54107b4e39b2174e6d16df/trap@3ef41f04be9d146fedebf2e600e7b049d89eacc430de63a9bd9c6531cdac2544": {
+      "source": "Hazzard 8e",
+      "locator": "p. 782",
+      "firstSix": "Lateral joint space narrowing may also",
+      "sha256": "faa2a746d919a7cf44f35ec6eae597543db5adce7c75a437e7e247c58158886d"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/opening@967c79a9358be792afd7d51a93fc717f8d028175abf336f2fa9bd577bddc1ead": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
+    },
+    "question/mcq-31ffd5c95f21bfdd5a71b1dd/trap@8ed6effee1e8b1bc72b42cf4728454bb1cbd0514927789a8c4ba0a9c359ff85c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 687",
+      "firstSix": "Unstageable A PI that is most",
+      "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
+    },
+    "question/mcq-0c93fb04b0ff1d9c1bcd761a/opening@3daaaa2a2d473ab376a6fc9b5df658ba531ae4a1ccf797d55fdf5353cec75fd1": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-0c93fb04b0ff1d9c1bcd761a/option/0@a49e1fcc13c7b7945c5b67e4bf0fd7f66e3bdc581f9094047f1eba580407b358": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Inadequate fracture reduction is a risk",
+      "sha256": "ab5287d93e285132fd5f5d03b3fba6c3144fe0af79df8cf6bee5b8396e48dd08"
+    },
+    "question/mcq-0c93fb04b0ff1d9c1bcd761a/option/1@beeff04e35be002c523106a1977a4babca7f617564116fdcf572cc440d0f985d": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Femoral-neck fracture 60 yr of age",
+      "sha256": "56f292a27ac46565c529ccad4e51142cfc3fa83a2d0610aae31f7832cf251146"
+    },
+    "question/mcq-0c93fb04b0ff1d9c1bcd761a/option/2@6eee969ae52b92871ccd3c316f0fe46f97c7578f4ef48c4b11b8e0adacf0a026": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Surgical decision making must account for",
+      "sha256": "bfcd4d5d46cd63ff87e42ef9c7b864a3f6432d6afe1f5ba0fb9530e830aaa1c2"
+    },
+    "question/mcq-0c93fb04b0ff1d9c1bcd761a/option/3@d53bbb004281f2b33a1961d8031bfdd5e9a9f6d5771b7541066dfba6ed3a7d79": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-0c93fb04b0ff1d9c1bcd761a/trap@2c5f5cf4ef67f07bc306a9f71a3c552e325de292ccaeb0778389a82680b58d8c": {
+      "source": "exam-cited/Hip fracture - Management NEJM 2017.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "For fractures that are deemed to",
+      "sha256": "a09651c2c3b432b9085494c203ad765017804ff6c2ba21b4baf3ce30ea26676d"
+    },
+    "question/mcq-137a3b19243b6871e3a895c5/opening@5a0cb14dfa03b4b0f8a180de262b6ebf78d90cc1ec8d9d7752b9fb4f4a1b4923": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Randomized controlled trials indicate that oral",
+      "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+    },
+    "question/mcq-137a3b19243b6871e3a895c5/option/0@c2e78ddea09b155f84a7da9784007c56c06218f3cb9c6b2fb876effa66ca8da6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1726",
+      "firstSix": "When VZV reaches the dermis and",
+      "sha256": "adc5456dac33d0edad072807e8e7179d4c8c16358b223e7b78e97f33ed7c74dd"
+    },
+    "question/mcq-137a3b19243b6871e3a895c5/option/1@7e57ced479d9c2d41f4a8a63486f9d5cde4dc346ee0bad42f4fb6113e0a9a2bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1728",
+      "firstSix": "These findings the risk of VZV",
+      "sha256": "2942c8ee0a35ab847c0e1377723119f07147875e161589ad45e532171527dcd0"
+    },
+    "question/mcq-137a3b19243b6871e3a895c5/option/2@d651e31dc18cec309b9e854757e087428724cb82dc1762049f73237e461b8a30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Topical antiviral therapy is not an",
+      "sha256": "ac91bc18b31820bc7989a21e7802471fbb526b11a21611294fcd2a447be81309"
+    },
+    "question/mcq-137a3b19243b6871e3a895c5/option/3@ec3c8eec921425e148e6c489a636868aeb3b167096e1ec7c08d988a8f902eb4f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Randomized controlled trials indicate that oral",
+      "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+    },
+    "question/mcq-137a3b19243b6871e3a895c5/trap@b4d8b9f400832d725bb36d9045ab1965d5454ad61b79520ac654ab99072ca142": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1727",
+      "firstSix": "Randomized controlled trials indicate that oral",
+      "sha256": "f7bb1f03f89158324a1e41ae8d10b4c437519e2a7b2ece661e38d7f63056b666"
+    },
+    "question/mcq-2729df99277594e5fa154b44/opening@4376da63d65a57210cc942226e1985ff5a4b4a5ad3ada94c014e119a7831f7d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz type II AVB P waves",
+      "sha256": "b863b53f2ec0ea9696f3fa4b7d10e9b4708e57f3606029286064e19221193c11"
+    },
+    "question/mcq-2729df99277594e5fa154b44/option/0@0efd35cd2930f19bc4d68542debd368c48eb13d7bc1e31e50c1078824f74ca7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz type II AVB P waves",
+      "sha256": "b863b53f2ec0ea9696f3fa4b7d10e9b4708e57f3606029286064e19221193c11"
+    },
+    "question/mcq-2729df99277594e5fa154b44/option/1@a487f65bdd75e038e1ad3cf3ea6306c11021e41275176ab87d4b2107e33d82c6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "PPM for symptomatic acquired second-degree Mobitz",
+      "sha256": "ff96c7430d687bc8ba85e17ed8bab4bf755742dccc1adb1cdf9ab60462fb8e87"
+    },
+    "question/mcq-2729df99277594e5fa154b44/option/2@8cc743cd95e0d1325f46004fdbe74c7206b3d303f8c07d10916639ec5e7f2688": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz 1 AVB P waves with",
+      "sha256": "d4a3d459df38f3b107f41a0e3eddd5b230e4b973825aa8a659aed2e5c6471a0e"
+    },
+    "question/mcq-2729df99277594e5fa154b44/option/3@af0bc290ec706c3be4a0b8f7cb9419b1df884724739f15fc4d0a0d2c7b1c2c86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "First-degree AVB P waves associated with",
+      "sha256": "f47dfaa0d539f84ff6db2d5ddeef73b5db169ce7f7c47404a2f5d0e7ca112146"
+    },
+    "question/mcq-2729df99277594e5fa154b44/trap@3318c9821a3b62f72f60b2831b84f001d97d4d3f8e16e171af7ecd89cef238ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz type II AVB P waves",
+      "sha256": "b863b53f2ec0ea9696f3fa4b7d10e9b4708e57f3606029286064e19221193c11"
+    },
+    "question/mcq-4e435caa3754d59795a69c77/opening@d876bf11a78aff5192722806af9c822b1c23b789ac09c71e621ab629ffefe55f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "In contrast pure repolarization Hyperkalemia Mild-Moderate",
+      "sha256": "6d664bc826ab2d1e1d7c7fdcc5dc6a411b99381f15b56bb6dbc2d0f20c212dec"
+    },
+    "question/mcq-4e435caa3754d59795a69c77/option/0@0dce1f55455cc48479cfe10a0cd03eab92d220b9030d5c608aedaad290e8ba78": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Calcium raises the action potential threshold",
+      "sha256": "62bb559efc148f1d4d573b6562f5f091eb2fed33eedd915239b6f7c4be117dd4"
+    },
+    "question/mcq-4e435caa3754d59795a69c77/option/1@6e78fffcb3c09680900149752587969bd110f2f3097bc863be85fd93fb841d93": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1-2 g of",
+      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
+    },
+    "question/mcq-4e435caa3754d59795a69c77/option/2@cb2b95ca75f3bf8002dc6e5984ef0d9a7276d77dfdbe897b56cb1d444471500f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Fur ther elevation of extracellular K",
+      "sha256": "29e65fb7b1e88258acc4274c8e1b978e565aa3e33ac9417a5cd932ad9a089bfd"
+    },
+    "question/mcq-4e435caa3754d59795a69c77/option/3@cdcb00e270b094ad41f2b976485ef9c84317a5425cec070d64cbfd89e2b0cec3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "With further increases in the serum",
+      "sha256": "40525abb83e87e846a43a7d230db84a48a272482ce7607a88870189f9c1b4677"
+    },
+    "question/mcq-4e435caa3754d59795a69c77/trap@6f20e6a7be320a9cd268185c42d7b4d2d1497ab28551d6d6f74a13ed7dee8278": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Fur ther elevation of extracellular K",
+      "sha256": "29e65fb7b1e88258acc4274c8e1b978e565aa3e33ac9417a5cd932ad9a089bfd"
+    },
+    "question/mcq-4e745db4f8bdd4f3fa8ebc56/opening@dfe41be06a72e01197f94e268b7f741c0cf279e4dafe9d06638e1e196fb90b25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Complete AVB P waves with constant",
+      "sha256": "2c01879aeec159017caeb38adfe2f08124ad37c7f8a4f5a983efd5325a5074a8"
+    },
+    "question/mcq-4e745db4f8bdd4f3fa8ebc56/option/0@1b8558e6a0942ab28a28a734aa929ea53f00832ddddc3cfbed46fc44474ef512": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "First-degree AVB P waves associated with",
+      "sha256": "f47dfaa0d539f84ff6db2d5ddeef73b5db169ce7f7c47404a2f5d0e7ca112146"
+    },
+    "question/mcq-4e745db4f8bdd4f3fa8ebc56/option/1@594727275994d7c18fdc4949af1372593e6db338d38fd528dc0b9807fba71a5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Mobitz 1 AVB P waves with",
+      "sha256": "d4a3d459df38f3b107f41a0e3eddd5b230e4b973825aa8a659aed2e5c6471a0e"
+    },
+    "question/mcq-4e745db4f8bdd4f3fa8ebc56/option/2@fe956be29ec09ca6365820b98f87872ea965ecf61e557cf644f8160d2e9149e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Complete AVB P waves with constant",
+      "sha256": "2c01879aeec159017caeb38adfe2f08124ad37c7f8a4f5a983efd5325a5074a8"
+    },
+    "question/mcq-4e745db4f8bdd4f3fa8ebc56/option/3@61379c67baf37f8f5b54311c9ecf57c04812962a93ff853f7393838e7101c77b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Complete AVB P waves with constant",
+      "sha256": "2c01879aeec159017caeb38adfe2f08124ad37c7f8a4f5a983efd5325a5074a8"
+    },
+    "question/mcq-4e745db4f8bdd4f3fa8ebc56/trap@62f3c8aba131814d12a366f1081b28e801eb2eec3555178d84f3e974d59e83be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "Complete AVB P waves with constant",
+      "sha256": "2c01879aeec159017caeb38adfe2f08124ad37c7f8a4f5a983efd5325a5074a8"
+    },
+    "question/mcq-9a2adc06b812cd613394f708/opening@98407d6aa873ba38720201f9afcfe345aa57ed7f0ee2ca62910a01b74073d109": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-9a2adc06b812cd613394f708/option/0@3b95e5e8889fe25df5a9fade704a300877400257ba2eb58d524a90430de79e9b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-9a2adc06b812cd613394f708/option/1@a8071b190601ece73c937a9dd1566df53785c127a8e4ca4be623ea15e87b4fa7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-9a2adc06b812cd613394f708/option/2@da84efc7068a2cf40220811091b14a8d76ccccc2bb567599bee1961cc601a153": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-9a2adc06b812cd613394f708/option/3@ef5f867a52c94a4e6d90ce0261d8f73a1c491b4e375ded32ecf4858c1afee9dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Tension pneumothorax must be treated as",
+      "sha256": "f4daa2d2f2cefe6f068ce5c5a9390d4fc39d404273c6820fdab2a328d59d9151"
+    },
+    "question/mcq-9a2adc06b812cd613394f708/trap@09e234ed5a5467dfb86f4940c476a29f93604573f10a965f0030cb9f490f4fa5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/opening@4be17951827c5192fff6b1ab6885a1bb8eaf24472e4332d841de8f0980f27d1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+      "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/option/0@d51568c0bf2db2fc303a87157b94f4ee540d996c8c018595823682db0614889d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1199",
+      "firstSix": "LVEF 35 sinus rhythm LBBB QRS",
+      "sha256": "d31284dabda11866288fbcb17a14d2b1d157f8573c91deaa7803a3041e7a409a"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/option/1@6a1cd9d7217649c4f725c697ed18d891211e15da652a7d4fbfb3e098ea54ca26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "Rate Control β-Blockers BB and non-dihydropyridine",
+      "sha256": "f57cd3b6683d5d6a0ad18e35bc1e216567eb80eb9e28db4675efb17b549e978c"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/option/2@6dcc1e0c6afcc9729544298e02595900f844da75ff93d3a3f85ba6135370647f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "CCB are related to higher mortality",
+      "sha256": "023a2596025a2177b79065138585d390dcff7cffe0f7c57867c42d1b33a570a0"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/option/3@6b941ee035f9564b006e440bc743f6bbdef80ed1d23389599d07a3a728552529": {
+      "source": "Harrison 22e",
+      "locator": "p. 1938",
+      "firstSix": "Although AT is often a precursor",
+      "sha256": "af613a76aceae5d8accf0fc94a7fa309ee6c8931e8dd65055261cb0a1cb2e591"
+    },
+    "question/mcq-b59555b19a9283b66e9184b2/trap@6ab63595a56a57c566eb0ae11c8789278fd7ee41664596433734613dd3db47c1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "CCB are related to higher mortality",
+      "sha256": "023a2596025a2177b79065138585d390dcff7cffe0f7c57867c42d1b33a570a0"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/opening@61d4b2377f403635b80344f36d51ddb9f44a064d6f4461b46b776ea9431a1de3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "amoxicillin/clavulanate or a cephalosporinf either a",
+      "sha256": "f445348ddd8dc35106913c0ec74b95d58c9f16b75c109580d45798fb845a4ddf"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/option/0@2378abd23e95614a78a145983d0d74cba7610bf0ac3f6530fb137494df896adc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "INITIAL ANTIBIOTIC MANAGEMENT Since the etiology",
+      "sha256": "a8db51fc4305f691f6114b191c937c015c330ed95e0b919c009593a35b358753"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/option/1@309878c1888a4542f6401162d3ddebdff268383190f7202acffc559e593d1ebe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "amoxicillin/clavulanate or a cephalosporinf either a",
+      "sha256": "f445348ddd8dc35106913c0ec74b95d58c9f16b75c109580d45798fb845a4ddf"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/option/1@7cfe75d957a5e29fa0ab567caa228914fc7b4991e335d94ab0847cca11c7e828": {
+      "source": "Harrison 22e",
+      "locator": "p. 1026",
+      "firstSix": "In general if a patient is",
+      "sha256": "fa93747e68a6053b300e69fd0d62c51fbe89bbbc991d577b31d6cf911873806b"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/option/2@a0c1f1fad1ed4a24c4deddc8d9978b69d376aaa0c748d4ef2c6229ebf5f94dee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1026",
+      "firstSix": "In general if a patient is",
+      "sha256": "fa93747e68a6053b300e69fd0d62c51fbe89bbbc991d577b31d6cf911873806b"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/option/3@20200b81ef4234e3097661f4bfadd91dd1b221bfd5155d464adcb6bcc02f9e32": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "With comorbidities Combination therapy with risk",
+      "sha256": "b9399c60f173c6d16bd124642c19e4568e0757561a7de333f4ff2a3782ffbcbc"
+    },
+    "question/mcq-cd3c27e84e9c9c723b2f0648/trap@f36eb099ef1b62b4b2a5d5908e7fb32b3820b902d373e9da386930c247457f48": {
+      "source": "Harrison 22e",
+      "locator": "p. 1027",
+      "firstSix": "amoxicillin/clavulanate or a cephalosporinf either a",
+      "sha256": "f445348ddd8dc35106913c0ec74b95d58c9f16b75c109580d45798fb845a4ddf"
+    },
+    "question/mcq-d49c09e3bf0c75d1958c0952/opening@fe8688e57e323e654cc5f8cd8d819a7d53bb7b9b9471bc161cbfe3e0b938b934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1196",
+      "firstSix": "Sinus arrest of 4.2 seconds in",
+      "sha256": "f0db5983cce324c8c81f55e602d39d54a7622649d5cbc724fb19dfefd72ab69b"
+    },
+    "question/mcq-d49c09e3bf0c75d1958c0952/option/1@e0cdb22ddeb165b61d1fa2c08d062799422e432fb3e12e9c75d1a0779289297f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1196",
+      "firstSix": "Sinus arrest of 4.2 seconds in",
+      "sha256": "f0db5983cce324c8c81f55e602d39d54a7622649d5cbc724fb19dfefd72ab69b"
+    },
+    "question/mcq-d49c09e3bf0c75d1958c0952/option/2@f13a197f1ba297110d984b789823ff4a8c81e38226849cf2a62ee9a4aba76d9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1196",
+      "firstSix": "Sinus arrest of 4.2 seconds in",
+      "sha256": "f0db5983cce324c8c81f55e602d39d54a7622649d5cbc724fb19dfefd72ab69b"
+    },
+    "question/mcq-d49c09e3bf0c75d1958c0952/option/3@bd53b4cbfaff51aa0466ac4bda7053264495460d90a2fd01325e1bf209adcae1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1196",
+      "firstSix": "Sinus arrest of 4.2 seconds in",
+      "sha256": "f0db5983cce324c8c81f55e602d39d54a7622649d5cbc724fb19dfefd72ab69b"
+    },
+    "question/mcq-f314e03f30867a0b31561488/opening@000de3401db4c10810cdb9659ec71cb9f9510cfb02ef26817284079cec5501ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "This is the classic pause-dependent mode",
+      "sha256": "e2c3bf199d82dbd51990f4ea41b9ad7da1302944f322ae32405638bc621dcd93"
+    },
+    "question/mcq-f314e03f30867a0b31561488/option/0@a6b9f75ea0e2cd5c17bad48d2c7021e4f10aa812bca9ce000ed5d78ec7395ebb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "This is the classic pause-dependent mode",
+      "sha256": "e2c3bf199d82dbd51990f4ea41b9ad7da1302944f322ae32405638bc621dcd93"
+    },
+    "question/mcq-f314e03f30867a0b31561488/option/1@18176530b13e08d57d251c1d5c02dc045fc82660f7e2fdac6fbe83dee880eb16": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "These maneuvers allow time for correction",
+      "sha256": "f6f748b93e7ca3f109c421aa58c047046489e64a306282d137739b9e66fc71dc"
+    },
+    "question/mcq-f314e03f30867a0b31561488/option/2@00027697f54e2dd1ae8f201dce6a2276f6ff25461bef18d0b8d563abc8f643b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1-2 g of",
+      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
+    },
+    "question/mcq-f314e03f30867a0b31561488/option/3@11708a307c040d90d1a6d88d9217400d01397a7d1a04fcf21d0f2f5cc771a1b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Sustained polymorphic VT usually degenerates into",
+      "sha256": "c53fb83a1ec569fabf7f64a9aac8929c0cda008c0bae68c705f8d5898958c9fc"
+    },
+    "question/mcq-f314e03f30867a0b31561488/trap@a8aa49db2c5ce90858b29346f22a1c2094111c0028b1810b7d4ec91026558d9a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "This is the classic pause-dependent mode",
+      "sha256": "e2c3bf199d82dbd51990f4ea41b9ad7da1302944f322ae32405638bc621dcd93"
+    },
+    "question/mcq-d49c09e3bf0c75d1958c0952/trap@f07eba2deec4ac1b75fe708d8f76b1434bf3f7cd16a27c4522dfb8170b1ba191": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1196",
+      "firstSix": "Sinus arrest of 4.2 seconds in",
+      "sha256": "f0db5983cce324c8c81f55e602d39d54a7622649d5cbc724fb19dfefd72ab69b"
+    },
+    "question/mcq-d49c09e3bf0c75d1958c0952/option/0@25c25a282e5aeee4c57b747101b49c00f70282c7c83f46e5f16dc6540cb1fcbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1198",
+      "firstSix": "First-degree AVB P waves associated with",
+      "sha256": "f47dfaa0d539f84ff6db2d5ddeef73b5db169ce7f7c47404a2f5d0e7ca112146"
+    },
+    "question/mcq-07454eb3d28978c13890fb92/opening@0d602e0189c3b372fe8cb15a9cc9385143f026e8136c86bb8a70922315fecf2a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "These crystals are strongly negative birefringent",
+      "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
+    },
+    "question/mcq-07454eb3d28978c13890fb92/option/0@1da7cd342491477888f570c70f35b56ebee6001a417562fce9e07158c95760c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For chronic CPP crystal arthritis there",
+      "sha256": "6f4763c646f4c51f46fa7cfe8feaac68c95bca86284f3c78b8ab180ca926e81f"
+    },
+    "question/mcq-07454eb3d28978c13890fb92/option/1@c565a5c8f7f371f43b671cad6b1a00c088270ea8f1905e8557d4d5329f01826b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "See S x Ka fof i",
+      "sha256": "210bb646c0884972aad5da12e6e5beccdc52bd62c4aef6a596c4f739e9cc5fe8"
+    },
+    "question/mcq-07454eb3d28978c13890fb92/option/2@15512602686c1a3d4889371b6e13d84ac66a2f66479faeeb4a49190332ad38c7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "Allopurinol can be given in a",
+      "sha256": "681cbe303d2f3a097176fe19e9aaf1bc3f26923a1f8fd50beff73eb90ca58e78"
+    },
+    "question/mcq-07454eb3d28978c13890fb92/option/3@782c88d8074444b10d4aee4507fbf30d36b2f3aec9c654bb90920d7c7506ca15": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "These crystals are strongly negative birefringent",
+      "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
+    },
+    "question/mcq-07454eb3d28978c13890fb92/trap@f064bcea0cf06c0786c948a241f5eef575005f039b169eee8c7f9fd0f0c9bc25": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "These crystals are strongly negative birefringent",
+      "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/opening@fe8446b16e867d2b2062622d3bd80e9e5d85d851acf495b9846ee9da719bd313": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "While the specific optimal target remains",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/0@5d6928b61804afe7ea2abff89f9aa6b3b1d3f350e5d12f79609b2d1381939b7f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "While the specific optimal target remains",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/1@4a33695e116d689b086dda0b5ccd8f395f3900c9e91d5a7c9d293e37f03c744b": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "Transaxial noncontrast telangiectasias computed tomography scan",
+      "sha256": "370ed6589fac83380137bf3220c154fe1fdf62c18a7e35df4f81560a10bc31b5"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/2@5459d4481efa3948fc9ee1e49377bc4d663f17bda7a51c38a069a4302c08ac9e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "Aspirin is the only antiplatelet agent",
+      "sha256": "e2b5770f084fb50ed782c04cebd569f8d7c1faa87be8a2c039d9560b0814121d"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/3@fca127628811770f17134ef02786cd93db434200f51036aabed27adff69d8b5c": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "Patients with radiographic evidence of hydrocephalus",
+      "sha256": "3fbbec6a1813a53867be26820cae779b5c551c44904161516132add8b587ea0a"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/trap@14027c0696c8cad57fdd3659eb73590b752b8bb30bca4c21994b5fad0073a7f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3453",
+      "firstSix": "Transaxial noncontrast telangiectasias computed tomography scan",
+      "sha256": "370ed6589fac83380137bf3220c154fe1fdf62c18a7e35df4f81560a10bc31b5"
+    },
+    "question/mcq-20cb532063214b7901196923/opening@c3bc2f74f70f6dff9321322f2fc14f348bc508aab0b8a2fe130ceb6a96b3cde5": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "FIGURE 65-11 Fragmented red cells",
+      "sha256": "1a8a75fe7d17499d7236ee85bbaeea63df6947e0c2e26ce70e153868777d0e71"
+    },
+    "question/mcq-20cb532063214b7901196923/option/0@51a5993c5268ee3d91c6d1fd48903ddb0306b7e23692c5c9a7e165a83fb1c044": {
+      "source": "Harrison 22e",
+      "locator": "p. 438",
+      "firstSix": "6 0 2 TAREA ek S0",
+      "sha256": "a7617717846ea8e426aac23955f074b9efe4d8976651f528ed62e5f6311280e5"
+    },
+    "question/mcq-20cb532063214b7901196923/option/1@21ce87dcdf17bc273ca67eeef4c2b048bcef373859cb0a03663a8fa543321b37": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "These red cells align themselves in",
+      "sha256": "3604fda104fa50be3eed17acd5648a6171b8405af8a2e6de5b51bb4e723670c0"
+    },
+    "question/mcq-20cb532063214b7901196923/option/2@84f1f6eb11ff11ff8bc805b418a885b2b8155d4d9414a661b1a7ebcf9126f449": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "Howell-Jolly bodies are tiny nuclear remnants",
+      "sha256": "21a2cf831d75b9c32fc5c0ee6c0f4941b1573cfb6ea4b87787df782fa2d65a7b"
+    },
+    "question/mcq-20cb532063214b7901196923/option/3@da793bdc8c27f7f6ebb334334ca0e21e9bed1dce5f50264e2fec151b0a006412": {
+      "source": "Harrison 22e",
+      "locator": "p. 446",
+      "firstSix": "Red cells may become fragmented in",
+      "sha256": "5171e266790312aef1386fbf63728a32fedf47bf041f77613bb5ac7193177040"
+    },
+    "question/mcq-20cb532063214b7901196923/trap@94521f8cf3cacd42aa7038af969cf6c4ac9fac33640f86ecdcab0ef9f4ffb5fa": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "FIGURE 65-11 Fragmented red cells",
+      "sha256": "1a8a75fe7d17499d7236ee85bbaeea63df6947e0c2e26ce70e153868777d0e71"
+    },
+    "question/mcq-35c3397a609aedc40810e103/opening@03dd721e26f7ce3e420a555284e20aa0f10a69186ac9af6813400d42c66b293d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "In addition to the history and",
+      "sha256": "15ecf88971c1c06ca04952eb023affb54ceead447a253eb576a7dd80c7e366fe"
+    },
+    "question/mcq-35c3397a609aedc40810e103/option/0@ed66f86066054789da71c1772ff901a44a4e2a7b32169eb52232ce4064dafe0c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 673",
+      "firstSix": "In addition to the history and",
+      "sha256": "15ecf88971c1c06ca04952eb023affb54ceead447a253eb576a7dd80c7e366fe"
+    },
+    "question/mcq-35c3397a609aedc40810e103/option/1@8ab72c1c363f9e6e0499504c6e5c49305a1fd41523f7acc16495edc376b38b89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Patients diagnosed with BPPV can be",
+      "sha256": "c926aefddedf78c363938ec3e5abe79c658680b7cd25e47923e53d23626e4d70"
+    },
+    "question/mcq-35c3397a609aedc40810e103/option/2@6f2a2aa2fa4b9102b2f99a1eead23ac7ccaff320232ac3fea74c66f6b5396783": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1194",
+      "firstSix": "Pharmacologic therapy includes midodrine or fludrocortisone",
+      "sha256": "e9b8ba785e5e7d65e97ad34cbb24b2aac3f479ed65b30eca09610795bec3db59"
+    },
+    "question/mcq-35c3397a609aedc40810e103/option/3@9a2c106d66deaaa5af5d63bba718562bbfd73073405a9a74109dd4cc41b1737c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Some patients may also benefit from",
+      "sha256": "232cf0209e0415de0b7484ed6d3af30305d7cc7f4d68759de19fe53916bbde9a"
+    },
+    "question/mcq-35c3397a609aedc40810e103/trap@358388043ad880db54526a403f0f39ab47294794c333f9103d611873b3c847f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "Patients diagnosed with BPPV can be",
+      "sha256": "c926aefddedf78c363938ec3e5abe79c658680b7cd25e47923e53d23626e4d70"
+    },
+    "question/mcq-3ec2c071ba01965b54968ca2/opening@aab4b2b2b329ed9c910b6b3c85cabfcd8442a19cf2d89410c2319563e7065449": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "A teardrop-shaped red blood cell eft",
+      "sha256": "9b664bb3e27386479e0a28d2720a30b2e58d9c896588456a4ab5b280b9026878"
+    },
+    "question/mcq-3ec2c071ba01965b54968ca2/option/0@b1f1f5441d80ef0e27460e10b7d3bb47e9e088cc6cb9bcbb20b10223e672208c": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "A teardrop-shaped red blood cell eft",
+      "sha256": "9b664bb3e27386479e0a28d2720a30b2e58d9c896588456a4ab5b280b9026878"
+    },
+    "question/mcq-3ec2c071ba01965b54968ca2/option/1@176507b41a0fc6d6345c39c09ae4226879d89e67e5fd36a16fc99cb6e7a39cf7": {
+      "source": "Harrison 22e",
+      "locator": "p. 438",
+      "firstSix": "6 0 2 TAREA ek S0",
+      "sha256": "a7617717846ea8e426aac23955f074b9efe4d8976651f528ed62e5f6311280e5"
+    },
+    "question/mcq-3ec2c071ba01965b54968ca2/option/2@de6d03a081102a0dff2e3318eec12fc49557879f337643808c20cc5e3ed33e8c": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "FIGURE 65-11 Fragmented red cells",
+      "sha256": "1a8a75fe7d17499d7236ee85bbaeea63df6947e0c2e26ce70e153868777d0e71"
+    },
+    "question/mcq-3ec2c071ba01965b54968ca2/option/3@f1ca2d421103e8b82356854bb6f8ab9ced7a6d2795302d11030f03368f285cd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "These red cells align themselves in",
+      "sha256": "3604fda104fa50be3eed17acd5648a6171b8405af8a2e6de5b51bb4e723670c0"
+    },
+    "question/mcq-3ec2c071ba01965b54968ca2/trap@aefc6af9eaeeb735c0e651972e719162548002d31f0ab9da2dac475593bde1de": {
+      "source": "Harrison 22e",
+      "locator": "p. 440",
+      "firstSix": "A teardrop-shaped red blood cell eft",
+      "sha256": "9b664bb3e27386479e0a28d2720a30b2e58d9c896588456a4ab5b280b9026878"
+    },
+    "question/mcq-562c70317f4b5af852016fcb/opening@77bded42f245d6e12ab693a8f172456350d9e014f4f9715b7bece163bdb340be": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A Computed tomography scan of a",
+      "sha256": "2a7b07bca2d07983f35a22389ce0adc6ea3e9b0903d9b229c3c5dbfa90f18122"
+    },
+    "question/mcq-562c70317f4b5af852016fcb/option/0@65f3a2b3b56b83b101d3302464fb21b2f7edd2627d0e103c097f7d9e49cfb289": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "For more distal obstructions particularly intrinsic",
+      "sha256": "2fced8722c27a0e758f56c481649e0cc4f6fe4474ab0db1aca5fd6457264ce92"
+    },
+    "question/mcq-562c70317f4b5af852016fcb/option/1@f54976b8c83b09974c83a8507592a50acc8ab857ff529543cf99c933537b5411": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A Computed tomography scan of a",
+      "sha256": "2a7b07bca2d07983f35a22389ce0adc6ea3e9b0903d9b229c3c5dbfa90f18122"
+    },
+    "question/mcq-562c70317f4b5af852016fcb/option/2@135334f8b6d6559a647c8b2ba768b414445549702fc4a63c58aed4c324ffcd17": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "Symptomatic extrinsic compression may be palliated",
+      "sha256": "d3b067bd8f0d8f0599ab68e45226e47d21fba89deefc3589783855bc4870cfab"
+    },
+    "question/mcq-562c70317f4b5af852016fcb/option/3@b356d9506510df615b352d9ad1ba3cd031dce9bfdd74ca3f58b0838092237b61": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "It may result either from intraluminal",
+      "sha256": "9795a6a2757b1257ae66ebb435cb19946a2b372c191e1947af03e58d417d7fd1"
+    },
+    "question/mcq-562c70317f4b5af852016fcb/trap@f379e56f4759c205a9399b574ee5bd8ebf7200a71b5b5c215e8129d2e2fc8d6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 592",
+      "firstSix": "A Computed tomography scan of a",
+      "sha256": "2a7b07bca2d07983f35a22389ce0adc6ea3e9b0903d9b229c3c5dbfa90f18122"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/opening@25d6b560b2c5743c03a7746455bad8632bf4cef28245764cc2cd0662eeddfc5d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "C CT perfusion performed immediately following",
+      "sha256": "09dd01e3b0a6d8c54c43b053df14116bc6a8d9f5e40611101a2de52511dddfb1"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/option/0@0c26f6aabb057f3383ed64b1f38ea8dbbe34511ac2247a51d740207f7838f28a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "The head CT shows no intracerebral",
+      "sha256": "69cd8cbf2c7cc744c4b3c75303f080ce532064f265e1f6d70f637d5e87b60970"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/option/1@1247369a67d6ee6345d6d51ff68bc9014d906a56f76b60934435a8461a9d6683": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "Extending the time window beyond 6",
+      "sha256": "77b0d96f4c0e537f21675426946a8ebde75b6897e4e6d57836a869db9254db66"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/option/2@b6f9bd206e124ab840463f7ddbbc5b4ebf950f992c4fe6cdb22e92e3936e7a5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "C CT perfusion performed immediately following",
+      "sha256": "09dd01e3b0a6d8c54c43b053df14116bc6a8d9f5e40611101a2de52511dddfb1"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/option/3@7c30f3ba13ca2172d073248a288b51ba6784b5498676c34892255f66693cf3a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 3443",
+      "firstSix": "Therefore the routine use of heparin",
+      "sha256": "3bdcd89d7b6e42e0793cd6722aaaef864437dcf20868db68f0d4261bb3694801"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075/trap@eaa11103661c10367536f793adcb0fa538bfc75bca66c891dafcfa487939f065": {
+      "source": "Harrison 22e",
+      "locator": "p. 3442",
+      "firstSix": "C CT perfusion performed immediately following",
+      "sha256": "09dd01e3b0a6d8c54c43b053df14116bc6a8d9f5e40611101a2de52511dddfb1"
+    },
+    "question/mcq-c07e9fd4cbb50c3c8dce5775/opening@468faaf3cbac68c55aab77a7b220cebebdcc11f5c2e911b40936564e17acff4f": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "These red cells align themselves in",
+      "sha256": "3604fda104fa50be3eed17acd5648a6171b8405af8a2e6de5b51bb4e723670c0"
+    },
+    "question/mcq-c07e9fd4cbb50c3c8dce5775/option/0@5ec6da174a8173e00f47ca8693b528449621986561b9ef273f0e53316da9496c": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "Heart valve hemolysis",
+      "sha256": "5c011738dd460c796cdf37cdba12f081dde4412344d2d0dea1750003a78776bb"
+    },
+    "question/mcq-c07e9fd4cbb50c3c8dce5775/option/1@be3b792736cd91ae08846972e38fac61399edcc0a8695e43c2607874427d3b15": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "FIGURE 65-7 Hypersegmented neutrophils",
+      "sha256": "31355c6728eaca4ba50fbaf7adda5d1cc9fb48737d6393df8675ef25a2c872af"
+    },
+    "question/mcq-c07e9fd4cbb50c3c8dce5775/option/2@726f8402e2795d19b179f0dbf44d002d3b9ff75e31c1d48158822166cff6ad92": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "These red cells align themselves in",
+      "sha256": "3604fda104fa50be3eed17acd5648a6171b8405af8a2e6de5b51bb4e723670c0"
+    },
+    "question/mcq-c07e9fd4cbb50c3c8dce5775/option/3@0c5c04baf485875210203acae0cba687cc5481cdd654fece11a0c5f9e656012d": {
+      "source": "Harrison 22e",
+      "locator": "p. 438",
+      "firstSix": "6 0 2 TAREA ek S0",
+      "sha256": "a7617717846ea8e426aac23955f074b9efe4d8976651f528ed62e5f6311280e5"
+    },
+    "question/mcq-c07e9fd4cbb50c3c8dce5775/trap@a81c4484f34041c18621dac28aff3105a3b65001aa294d32a3341b134a1f389d": {
+      "source": "Harrison 22e",
+      "locator": "p. 439",
+      "firstSix": "Heart valve hemolysis",
+      "sha256": "5c011738dd460c796cdf37cdba12f081dde4412344d2d0dea1750003a78776bb"
+    },
+    "question/mcq-c97340018f7548dd44e5103e/opening@f5280a38ce4edd43e67660949f8e35766789eecbbfc226a65fd91fd335e41049": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "B Intracellular and extracellular calcium pyrophosphate",
+      "sha256": "c73ab0705a6f6471305000cc3a60e09971dfeccfc24ccb2de400a446b0859915"
+    },
+    "question/mcq-c97340018f7548dd44e5103e/option/0@da7cc3a9505c3de3ef8064b69c66da019e4653bb57e6f7b82542aed01a5b0517": {
+      "source": "Harrison 22e",
+      "locator": "p. 2959",
+      "firstSix": "These crystals are strongly negative birefringent",
+      "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
+    },
+    "question/mcq-c97340018f7548dd44e5103e/option/1@c164daa73598212f97d8581f3b6ea56ff0ea45cfb58d7dbad9136c827f2ab376": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For chronic CPP crystal arthritis there",
+      "sha256": "6f4763c646f4c51f46fa7cfe8feaac68c95bca86284f3c78b8ab180ca926e81f"
+    },
+    "question/mcq-c97340018f7548dd44e5103e/option/2@3d78eb9fbcc9191e033fa328357a43a64b8609f75b5617e07e5585114f8e692f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2962",
+      "firstSix": "CaOx DEPOSITION DISEASE E PATHOGENESIS In",
+      "sha256": "daa25353d025d7395f783e6b5ad1fe0bd174f17c72be9b5f89cf4081b34b2c30"
+    },
+    "question/mcq-c97340018f7548dd44e5103e/option/3@2e1d3f54db02ddc2e0b5c790929762b45d46de07c6de5fec2c6794fd84c39e47": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "Clumps of crystals may appear as",
+      "sha256": "f3f021a2564d190ae32fff55d11a08b4eb2ec9373ba457a94c0e022a947f843f"
+    },
+    "question/mcq-c97340018f7548dd44e5103e/trap@8bcb85e8d485a359c2c8f48e9bb8d6433027f20a90c7bc99fbb57ae243402b94": {
+      "source": "Harrison 22e",
+      "locator": "p. 2961",
+      "firstSix": "For chronic CPP crystal arthritis there",
+      "sha256": "6f4763c646f4c51f46fa7cfe8feaac68c95bca86284f3c78b8ab180ca926e81f"
+    },
+    "question/mcq-f487e12afc5f1049c441d112/opening@b3d7f755a16de4606e8abd6f9cf5786530777d9be488f2478f23e6191e17d859": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "A thorough description of prognosis based",
+      "sha256": "d67ad1fc4db21bf6ae9b7c656946ca44883a51e02b544ad328240c9c5a50bb8e"
+    },
+    "question/mcq-f487e12afc5f1049c441d112/option/0@17ee54df9278963b8f15c4c3ab2990a9b782d600ce80c638d77b28013144ede0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1455",
+      "firstSix": "Malignant melanoma and MCC are more",
+      "sha256": "6806cae4603f386bd0b6f05971275b28216fbea79b27c025351cb16ade5d6e0d"
+    },
+    "question/mcq-f487e12afc5f1049c441d112/option/1@5bcaa795864e1d2b3a10dab2d5ca7a6c6e5c03c8c1778570cf8ef3c06f737bce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "The goal of biopsy is to",
+      "sha256": "126fb6648126fb325e6806f646827d4eeea880fbd4b57aab166c3c3f20849eac"
+    },
+    "question/mcq-f487e12afc5f1049c441d112/option/2@d202ad8847a96778d20cd5ca9476933c8777094171d448577f2034dcfeb291c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "A thorough description of prognosis based",
+      "sha256": "d67ad1fc4db21bf6ae9b7c656946ca44883a51e02b544ad328240c9c5a50bb8e"
+    },
+    "question/mcq-f487e12afc5f1049c441d112/option/3@c7cad533cf30f568802769b097c9002ea3e8ea42a3325be074f81409c4138d50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "The goal of biopsy is to",
+      "sha256": "126fb6648126fb325e6806f646827d4eeea880fbd4b57aab166c3c3f20849eac"
+    },
+    "question/mcq-f487e12afc5f1049c441d112/trap@acbd0249063dc81344d074c9d6aa5c8fbd1ee7e20b3056eb30ad0f826adccc2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1467",
+      "firstSix": "A thorough description of prognosis based",
+      "sha256": "d67ad1fc4db21bf6ae9b7c656946ca44883a51e02b544ad328240c9c5a50bb8e"
     }
   },
   "corrections": {
