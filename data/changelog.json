@@ -2,10 +2,17 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v991",
+      "version": "v992",
       "date": "2026-12-25",
       "changes": [
         "In Practice, open Harrison review and tap By chapter. Find a chapter by number or title, see how many questions it has and tap to start."
+      ]
+    },
+    {
+      "version": "v991",
+      "date": "2026-12-25",
+      "changes": [
+        "51 new practice questions on topics that were short: movement disorders, stroke rehabilitation, pressure injuries, clotting, dementia, skin disease, epilepsy and frailty scales."
       ]
     },
     {
