@@ -239,7 +239,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // lastTimes holds the answer each new attempt replaced, for the Last time line.
     const freshSitting=()=>practiceSetRun||retrySession||savedOnly;
     const retakes=new Set(history.state?.questionSitting?.retakes||[]),lastTimes=new Map(history.state?.questionSitting?.last||[]);
-    function rememberSitting(){try{HazzardScreenResume.keep({questionSitting:{retakes:[...retakes],last:[...lastTimes]}});}catch{}}
+    for(const [id,answer] of history.state?.questionSitting?.retryAnswers||[]){
+      if(retakes.has(id))retryAnswers.set(id,answer);
+    }
+    function rememberSitting(){
+      const sitting={retakes:[...retakes],last:[...lastTimes]};
+      if(retakes.size)sitting.retryAnswers=[...retryAnswers].filter(([id])=>retakes.has(id));
+      try{HazzardScreenResume.keep({questionSitting:sitting});}catch{}
+    }
     let reviewingPaper=mockMode&&!!history.state?.mcqReviewingPaper,pinnedQuestionId=null,paperConfirmTrigger=null;
     const notes=questionNotes(host,listen);
     const flushErrorRule=notes.flush;
