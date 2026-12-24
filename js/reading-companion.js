@@ -410,13 +410,42 @@ window.HazzardScreenResume = (() => {
     }
     return entries;
   }
+  // A late row (the pace line, a daily copy, a loaded list) can leave the saved
+  // position below today's scroll range. Follow growth only until it fits or the
+  // reader moves on. Programmatic scroll events do not count as input.
+  const pendingScroll=new WeakMap();
+  function restoreScroll(host,wanted){
+    if(!host||!Number.isFinite(wanted))return;
+    pendingScroll.get(host)?.();
+    host.scrollTop=wanted;
+    if(wanted<=host.scrollTop+1)return;
+    const stop=new AbortController(),url=location.href;
+    function cancel(){
+      stop.abort();clearTimeout(timer);
+      resize.disconnect();changes.disconnect();
+      pendingScroll.delete(host);
+    }
+    function retry(){
+      if(stop.signal.aborted)return;
+      if(!host.isConnected||location.href!==url){cancel();return;}
+      host.scrollTop=wanted;
+      if(wanted<=host.scrollTop+1)cancel();
+    }
+    const timer=setTimeout(cancel,5000),resize=new ResizeObserver(retry),changes=new MutationObserver(retry);
+    pendingScroll.set(host,cancel);
+    for(const event of ['pointerdown','touchstart','wheel','keydown','pagehide','popstate','hazzard-trail-change'])
+      addEventListener(event,cancel,{capture:true,passive:true,signal:stop.signal});
+    resize.observe(host);
+    for(const child of host.children)resize.observe(child);
+    changes.observe(host,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['hidden','open']});
+  }
   return {
     // The one writer of a screen's place in its history entry (Back, reload and a tab return read it): keep merges fields
     // into the current entry (url: also replace the address), drop removes fields, push adds an entry over this one.
     keep(fields={},url){history.replaceState({...history.state,...fields},'',url);},
     drop(...names){const state={...history.state};for(const name of names)delete state[name];history.replaceState(state,'');},
     push(fields={},url){history.pushState({...history.state,...fields},'',url);},
-    rememberTab,
+    rememberTab,restoreScroll,
     tabVisit(name){return visits[name];},
     lastScreen(){return HazzardStorage.launchValue||localStorage.getItem(last);},
     rememberScreen(record){
@@ -459,7 +488,7 @@ window.HazzardScreenResume = (() => {
         const saved=Object.hasOwn(snapshot.details,id)?id:label;
         if(Object.hasOwn(snapshot.details,saved)&&detail.open!==snapshot.details[saved])detail.open=snapshot.details[saved];
       }
-      if(Number.isFinite(snapshot.scrollTop))host.scrollTop=snapshot.scrollTop;
+      restoreScroll(host,snapshot.scrollTop);
     }
   };
 })();

@@ -75,7 +75,7 @@ if(launchScreen?.scroll>0)addEventListener('hazzard-reader-ready',()=>{
   Promise.resolve(window.HazzardRouter?.settled?.()).then(()=>setTimeout(()=>{
     const host=questionScroller(),state=launchScreen.state;
     const id=state?.sessionView?.id||state?.savedDrill?.id||state?.reviewView?.id;
-    if(host&&(!id||host.querySelector('[data-bank-id]')?.dataset.bankId===id))host.scrollTop=launchScreen.scroll;
+    if(host&&(!id||host.querySelector('[data-bank-id]')?.dataset.bankId===id))HazzardScreenResume.restoreScroll(host,launchScreen.scroll);
   },400));
 },{once:true});
 try{
@@ -1118,7 +1118,7 @@ function restoreTabViewport(visit){
     if(visit.openGroups.includes(el.id||el.querySelector('summary')?.textContent.trim()))el.open=true;
   }
   if(pane){
-    pane.scrollTop=visit.inner||0;
+    HazzardScreenResume.restoreScroll(pane,visit.inner||0);
     window.HazzardDebug?.expectScroll(pane,visit.inner,'tab');
   }
   window.scrollTo(0,visit.y||0);
@@ -2687,7 +2687,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   const restoreSurfaceY=Number.isFinite(activeSnap?.surfaceY)?activeSnap.surfaceY:state?.hazzardSurfaceY;
    if(back&&panelName!=='notebook'&&Number.isFinite(restoreSurfaceY)){
     const surface=tabSurface();if(surface&&surface!==readerScroll){
-      surface.scrollTop=restoreSurfaceY;
+      HazzardScreenResume.restoreScroll(surface,restoreSurfaceY);
       scrollPositions.set(surface,{y:surface.scrollTop,from:surface.scrollTop});
     }
   }
