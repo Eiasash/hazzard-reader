@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v982",
+      "date": "2026-12-24",
+      "changes": [
+        "Fixes from the whole-site content check: wrong numbers, doses and time limits corrected in about 60 question explanations, each against its page, and 25 questions moved to the chapter or topic they belong to."
+      ]
+    },
+    {
       "version": "v981",
       "date": "2026-12-24",
       "changes": [
