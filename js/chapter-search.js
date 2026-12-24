@@ -5,6 +5,14 @@ let chapterRowsBuilt=false;
 function ensureChapterRows(){
   if(chapterRowsBuilt)return;
   chapterRowsBuilt=true;
+  if(!manifestChapters.length){
+    // The chapter list and its derived indexes are built together at startup.
+    const row=notebookElement('li','','The chapter list is unavailable. Reconnect and try again. ');
+    const retry=notebookElement('button','','Retry');
+    retry.type='button';retry.dataset.retry='';retry.onclick=()=>location.reload();
+    row.append(retry);$('#chapterRows').append(row);
+    return;
+  }
   const frag=document.createDocumentFragment();
   for(const entry of orderedChapters){
     const id=String(entry.number),li=document.createElement('li');li.className='library-row';

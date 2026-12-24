@@ -220,13 +220,14 @@ function startReaderRequests(){
   };
   if(requiredReading)HazzardStartRequiredReading(id,query);
   urls.forEach(start);
-  window.HazzardManifest=early.get(routeIndex).then(response=>{
+  async function chapterList(response){
     if(!response.ok)throw Error('Chapter list unavailable');
-    return response.json();
-  }).catch(()=>fetch('manifest.json',{cache:'no-store'}).then(response=>{
-    if(!response.ok)throw Error('Chapter list unavailable');
-    return response.json();
-  }));
+    const book=await response.json();
+    if(!Array.isArray(book?.chapters)||!book.chapters.length||book.chapters.some(c=>!c?.number||!c.title))throw Error('Chapter list unavailable');
+    return book;
+  }
+  window.HazzardManifest=early.get(routeIndex).then(chapterList)
+    .catch(()=>fetch('manifest.json',{cache:'no-store'}).then(chapterList));
   window.HazzardManifest.catch(()=>{});
   if(readingRoute){
     window.HazzardManifest.then(manifest=>{

@@ -227,7 +227,7 @@ async function chapterArticle(id,yieldSteps=false,questionsOnly=false){
   if(!unknown){
     const actions=document.createElement('div');actions.className='home-actions';
     const retry=document.createElement('button');retry.type='button';retry.textContent='Retry chapter';
-    retry.onclick=()=>router.go(location.href,{force:true});
+    retry.onclick=()=>manifestLoaded?router.go(location.href,{force:true}):location.reload();
     actions.append(retry,home);article.append(title,message,actions);
   }else article.append(title,message,home);
   if(unknown&&navigator.onLine)fetch('manifest.json?check-newer=1',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(latest=>{
