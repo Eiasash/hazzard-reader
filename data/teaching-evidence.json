@@ -281554,6 +281554,918 @@
       "locator": "p. 411",
       "firstSix": "Initial lesions may consist of urticarial",
       "sha256": "6a04e5e85b5543684d543afec01fc1fbdc1837a03649d7e62c103a4557057e53"
+    },
+    "question/mcq-2b7f62383effeb37f964020a/opening@8315824f79cc8f49f0d4997addba7884163c305765fecc7a6a312b6bd18f2a2e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-2b7f62383effeb37f964020a/option/0@fb68f02af99dde2fa513ca234b413e29fad2758825bd046a0d29e13301804fb1": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-2b7f62383effeb37f964020a/option/1@aa5eb811f2f3e7e449c25088f6bb6f425c150f0312135b74e23a9ebe06fd3d89": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-2b7f62383effeb37f964020a/option/2@4cb334ff7dbaf134cff07526bdde6a77280e901aaa8c6a8b6ac58c5ba464799c": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-2b7f62383effeb37f964020a/option/3@d284f89fbeffaeabeffe012a69f7ec8314a5708004764298d5d468e11fc64687": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 14.4 מכלל המורשים לנהוג היו",
+      "sha256": "c54110817f3ba687c27d83044ea1480163bb61757e9b6512ffd0b418b6e827d8"
+    },
+    "question/mcq-2b7f62383effeb37f964020a/trap@5aef0fd225b08715124c8815c151e0c3cfbad46612f072d38709349f087915b9": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "בשנת2025 21.8 מבני65 ומעלה השתתפו בכוח",
+      "sha256": "d764a2faba6ae233c60cdbcca77411cbdc1e7472532bf22e2836b74f7999e4e0"
+    },
+    "question/mcq-3c17f909088ae847d3709dab/opening@3ddbfca6cabfa3bb609114e9b4bf1a2818f4302099b01c545f5769d1e75bd143": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "question/mcq-3c17f909088ae847d3709dab/option/0@9db6cd6e808cf922a6f670689cf473821c66dd776aa48cb6165e8374a54ae88d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "In the CHS both frail and",
+      "sha256": "f8ffd7a3f86f21443a768c08517b5072b2078d55999592a738ea27b9f13f308e"
+    },
+    "question/mcq-3c17f909088ae847d3709dab/option/1@af6f6af08e14c5dc6aa250f5cd06abca43ac9142cfb8881523f66e567f504183": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "question/mcq-3c17f909088ae847d3709dab/option/2@6ddf0a232bbd9f91c91ca5c03a1966fea526611126b5f554988aaac9e5039fcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Thus there is no doubt that",
+      "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
+    },
+    "question/mcq-3c17f909088ae847d3709dab/option/3@350b52753249735739ec61c47f8d8ad3ebdbfb6cd4eff575bb394222f7d05a98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Increased expression of inflammatory markers in",
+      "sha256": "7a9ed0e4aae96122c738935641c66a35e594f5235f095d1364548dc7c8db00a3"
+    },
+    "question/mcq-3c17f909088ae847d3709dab/trap@c2113c0892f6aa4da2b1933ed0dab2c0fea85bc9b916673cc9b440eeb73a9ced": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Thus there is no doubt that",
+      "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
+    },
+    "question/mcq-4b02f9a5cd421a94c3ef0ac9/opening@b0e4083fc3ef44159879eac3e2e6f1f73e59218133b97765c256cc4806fe60d4": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בשנת2025 היו רשומים במשרד הרווחה והביטחון",
+      "sha256": "8f5a7db012fc06495cede55340b9207d35ae290187f75c14012c2c453ac2fb53"
+    },
+    "question/mcq-4b02f9a5cd421a94c3ef0ac9/option/0@27acebbb0741fccb5a179d0b5f466e3281046a97f0b6257388b76d6603d9d826": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בשנת2025 הושמו במסגרות רווחה כ 65.9",
+      "sha256": "c3bc46a9fdf0e45cdfb8b14d7e0d80a81c154ee64e2974f1c30a8429570523ae"
+    },
+    "question/mcq-4b02f9a5cd421a94c3ef0ac9/option/1@6ab46408db95dfce81da926d24451c0cceff7a84c0ec9898aec8dacbd6c471b1": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בשנת2025 היו רשומים במשרד הרווחה והביטחון",
+      "sha256": "8f5a7db012fc06495cede55340b9207d35ae290187f75c14012c2c453ac2fb53"
+    },
+    "question/mcq-4b02f9a5cd421a94c3ef0ac9/option/2@29bcf8cada30506acb9f441221ef58a0ff1f2e38cca4795664f59fd32c34e835": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "ל 90.3 מהרשומים כ 181.6 אלף",
+      "sha256": "599009534be7175ffc07665f0eb8d91b5deaf97cacbefe778b0ccfd5b8c4f27f"
+    },
+    "question/mcq-4b02f9a5cd421a94c3ef0ac9/option/3@a90bd04fd5c0d4b2f138e1753a85eedc444f5fecb230f1f10fcd1d7509b35e96": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "בשנת2025 היו במרשם אנשים עם מוגבלות",
+      "sha256": "0f5f892a44222706cdae124c31d3fd4c09a5409fe27163949abf6de2143430b3"
+    },
+    "question/mcq-4b02f9a5cd421a94c3ef0ac9/trap@e027bde70684cc08ecd4947c354c71ab83083cb2a506c0649db8c7e9187db308": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "ל 90.3 מהרשומים כ 181.6 אלף",
+      "sha256": "599009534be7175ffc07665f0eb8d91b5deaf97cacbefe778b0ccfd5b8c4f27f"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/opening@174994e0fbf34239bd9ec161e75cee573392b859394e2365c49ac950fb3758f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/option/0@a67229af875369ac21a37d758757615e1de7db54316f36f4d8aac78ce18d7130": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/option/1@5f249110c274610699d7355c5a4d0856448e225fe23f6053ec6b8de6ea94649f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/option/2@5139d3adfd884c39831af691ad81a309b4c3ab9f98d5ea7d15ac8a1b5d54ca6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/option/2@cf8cc6a1bc21a639004f68a2e36fa16e5f49e29a80ac871c51301dc59ff5edcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Depression and visual hallucinations may increase",
+      "sha256": "cf8cc6a1bc21a639004f68a2e36fa16e5f49e29a80ac871c51301dc59ff5edcd"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/option/3@49fd21233427f1cc0eeee33e11bd4c7cf46ecf0114cb180b7133049907f9ca79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "question/mcq-82255963e94d29c8e38c29db/trap@7f04643f3caf646f861eead13f7ba54619d87d4c6b65217a3b0db6d903ba311e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 985",
+      "firstSix": "Possible predictors for dementia in Parkinson",
+      "sha256": "c5d6bbf6d39e51ce5f23cbff084e0d13ab2cc591044dcbba59ea962fa9cf11a6"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/opening@cfbfebca652f309fdeb086e93a02dcbc9ebc7d36b757e55a8ac64fe6fa9bbce9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/0@38d5cce3308ac316a6094d5d8bceec5c071cd95bb3af4d1909f331c0b98e1938": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/0@48125102959604c56390f1e57dd9d2b1a8958016955c7afbd3613fa7cc8a8960": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/1@0b1b88f985b5eae337af8ac8fd7b96a3aad93e4fedc5a1bf8782a8b11da5c20d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/1@9fe4071626d4ec4310d9d0543f88d9bec9bf08b505509096cce5082e5e721f2d": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/2@30cc7570870755846061f081929d4f4592925fd1a930e322070c92efaffda8a8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/3@2627c6c0a859082fc19144a3fedfbcefda1adb7e36dbd03a242e30a9b2b70e6b": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/option/3@b3d35846fce36de8cfc414f5d7d64a99a378e7a1410234b64e37c14e3b9f38b8": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-960ca99d3f3a6cd6cdf2bb46/trap@75927ee94557123cf922fe99b55c647dd6543d2a8172f4843e24f98c0e7e4e82": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/opening@67168a32a9cba310a61458122e533485de3ce1f7426aed131c83eb220ab3d256": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/0@0af884eb5fdcfcd3fb70a1574952ab0a46a6b95c5194ee5a3714dfbfcd48f3e9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/0@db45b58967fa2d29cd73cecc60b8d3c5a960751b9500a21523d5f76645323d80": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/1@9e5cb4d741332bbe76005bf22e26b820c62363aa51d78210e36d178fcf3a66d9": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/1@d97b9199fff4516b8eed1b22e83f5f1fda239347aab2d0e95393ebfeab50daa4": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 17",
+      "firstSix": "17 of 27 www.ebrsr.com Classic Brainstem",
+      "sha256": "6e6c5455d1a75add7e47eee6b97d7fcb5a18a386832eec21a9297f4656d4f25b"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/2@31d64c3f9adc5ed5cfbc1cd20eb13cf92b7e3c73f0d14be805d1fa8e98cbc657": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/2@c8ebfb01daa2f34be3a87557abfeab9e93a3c4e7e7c8d694fcbeebb03f1efe3a": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/option/3@066b92974f2156213f6a89e0dab361c4c49410b0de620860a8d060a9791639a3": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-a75d518b1fafe0ce689a84ab/trap@ce651977b161b4bb21195bf7b0e7e9e959ebe18ca23e308d13506a6a7e4e1f39": {
+      "source": "exam-cited/Stroke rehab handbook 2020 - 1 Clinical consequences.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Sites of Lacunar Infarcts Lacunar Lesions",
+      "sha256": "01fb68f30a5bb8631eed4da5ffe5527c8b414e02cf9e35fdecb2b59b5a1e8e2c"
+    },
+    "question/mcq-aed965e4e6e3c74ddcb245c9/opening@d0bb7849f4426f623faf68389475628fc834b15b2df05026ae45c0471dd33a55": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב אותה שנה נפגעו בתאונות דרכים",
+      "sha256": "e90bcb291558fc18a1a703bed8369a40c5a9822398c5027216f27a49242fb046"
+    },
+    "question/mcq-aed965e4e6e3c74ddcb245c9/option/0@ef59431156966e6afa695c0bb135353a4ab43935cfca069c450486a2efc0e0e0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב אותה שנה נפגעו בתאונות דרכים",
+      "sha256": "e90bcb291558fc18a1a703bed8369a40c5a9822398c5027216f27a49242fb046"
+    },
+    "question/mcq-aed965e4e6e3c74ddcb245c9/option/1@05264bb42a24cbca51f484410652a3eacdac54b72d2db81e08ed0d81c19ceb0b": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב אותה שנה נפגעו בתאונות דרכים",
+      "sha256": "e90bcb291558fc18a1a703bed8369a40c5a9822398c5027216f27a49242fb046"
+    },
+    "question/mcq-aed965e4e6e3c74ddcb245c9/option/2@77cf68e139f049d6c629426c178eb697597c3861ed49a69fd04f28dbc4df4533": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב אותה שנה נפגעו בתאונות דרכים",
+      "sha256": "e90bcb291558fc18a1a703bed8369a40c5a9822398c5027216f27a49242fb046"
+    },
+    "question/mcq-aed965e4e6e3c74ddcb245c9/option/3@c28c5918140b57c6f55572759cd73de1c630361a1cc3ba712bd5ababadb734e8": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב אותה שנה נפגעו בתאונות דרכים",
+      "sha256": "e90bcb291558fc18a1a703bed8369a40c5a9822398c5027216f27a49242fb046"
+    },
+    "question/mcq-aed965e4e6e3c74ddcb245c9/trap@829b847d47a157e1a734b6368cbe8ad0a128956cc61ef1764b73e6799428f35c": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "ב אותה שנה נפגעו בתאונות דרכים",
+      "sha256": "e90bcb291558fc18a1a703bed8369a40c5a9822398c5027216f27a49242fb046"
+    },
+    "question/mcq-b5a97d50ff851a1a0cdaca6b/opening@16f8baa56ddaca5d9553bf8f6fb2e0ca3628e53f3baa2b55e45270349df46d0c": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "חלקם של האזרחים הוותיקים עולה בהדרגה",
+      "sha256": "8e86a5c3a1651c4c697afbc9c1d3ea026fffb8d1c6034557dbf9e6ad50771f0e"
+    },
+    "question/mcq-b5a97d50ff851a1a0cdaca6b/option/0@26263b914fa6501aecc36bb7248bb3477d54d7d624d98e5c6638816d27e1c0e5": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-b5a97d50ff851a1a0cdaca6b/option/1@8d1feb588f8ae86f546830279298a63a148b1849fc6d9b86d6d7dc5424efa43a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-b5a97d50ff851a1a0cdaca6b/option/2@95cd45aa32e5e93ef7bf2b5bbf25489b7ab0ec634da41054421b37cab407559e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "הסיבה לכך נעוצה בעיקר ב אחוז",
+      "sha256": "114acbce2890cbc25e467054601719c4b34a7918db71841748f9f15d90e7141a"
+    },
+    "question/mcq-b5a97d50ff851a1a0cdaca6b/option/3@8b1a01683979ec9c0ba6066274d8330f1b29c2020b1c21fad3fa3f34f1c453df": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "חלקם של האזרחים הוותיקים עולה בהדרגה",
+      "sha256": "8e86a5c3a1651c4c697afbc9c1d3ea026fffb8d1c6034557dbf9e6ad50771f0e"
+    },
+    "question/mcq-b5a97d50ff851a1a0cdaca6b/trap@d40d3579df329e1101413283949006f7269b5e57a361f31d9b55f7f3739c6275": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-ba9fe38a66dcebe83bf5bca3/opening@e271c6656e2b0d8eae92381663fba21f912aad2db9ca1130a2d8ab9411276362": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "While vertical gaze palsy can be",
+      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
+    },
+    "question/mcq-ba9fe38a66dcebe83bf5bca3/option/0@dcfe60636e675eec428e935950d23511baf04c616d4da8e4556cc8c29fb57b2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "While vertical gaze palsy can be",
+      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
+    },
+    "question/mcq-ba9fe38a66dcebe83bf5bca3/option/1@5e5a6a43d1b592034e669eba2413c378e57981725f63a485eef972e289396b2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Eye movement abnormalities are the hallmark",
+      "sha256": "80524b01342f4d2b88d8b446f2ae7ed2a78685f9183f20938cc257fbe2462840"
+    },
+    "question/mcq-ba9fe38a66dcebe83bf5bca3/option/2@af0245ac46be9cc5a877e1d25bd7df191eb3ed5a18dda48bca21cc9b4fa6d5a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "Close evaluation of eye movements will",
+      "sha256": "69287e2722922c05ed09ad58f93b98ba261e1a06568d41bcf1a2fe98a332a46b"
+    },
+    "question/mcq-ba9fe38a66dcebe83bf5bca3/option/3@a47e9b69cae9211831395f5a40af4bc6eb6854251e241924320dd0ca31ec0550": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "The oculocephalic reflex for vertical movement",
+      "sha256": "cc2ce3e91aabe0856e3990a6755093d656a912bf06e036a1e060a28c464ddea3"
+    },
+    "question/mcq-ba9fe38a66dcebe83bf5bca3/trap@3fe3f5a1d6bd8e81a7fd10f4c3993ae54790186c6dd459f39a4799543b451df1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 992",
+      "firstSix": "While vertical gaze palsy can be",
+      "sha256": "d9f2caab3d70eab79f15712b8cf50624662e1f8eee65c686734b33de08d56827"
+    },
+    "question/mcq-ee38f9fb0dd5ce1c6aee2144/opening@08b7376d2df2f1c76b5205d6c67f7533b7286c4b395a810e19c2501decce0def": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-ee38f9fb0dd5ce1c6aee2144/option/0@68c3c34827b3c4daa761f8398c35561e29d455a2902a4d2f74e1975feeee3589": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-ee38f9fb0dd5ce1c6aee2144/option/1@47c0da55a4e7922daaea8af963bd22431dbf1d4b17fc2d5a5a5025186ce23d99": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-ee38f9fb0dd5ce1c6aee2144/option/2@4bd600baab2929c20d7bcd73018d22c2386b8537a4ec5c47823b136fe15afe99": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-ee38f9fb0dd5ce1c6aee2144/option/3@a572c17d8a6cb6d0cd4197e747c676fa5dccfa0fde0c0f7fb69d15e764e19035": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-ee38f9fb0dd5ce1c6aee2144/trap@f57e4537c1045956aba42885d737333be8c216ee9e2d2d399e71e34b44fcf5d2": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כ 292 אלף בני65 ומעלה כ",
+      "sha256": "14698180013585f44610395d6bb4b5ed518c32c271a12667d986ef254322bb41"
+    },
+    "question/mcq-48441f75d38fbc2549b8bd5f/opening@b20b0a1e841abc43660b4249aeedc261578c038b74bbfde5ab1896936f6a13e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "question/mcq-48441f75d38fbc2549b8bd5f/option/0@777d76c6a285c1c295894537d92a92689db7b627ce41fee64c8d8f4570cbee41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "question/mcq-48441f75d38fbc2549b8bd5f/option/1@b54ed17b2aa910580a00d5fbf38146cb6aa3e0b9cf246e0097d47cd61cc41159": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "question/mcq-48441f75d38fbc2549b8bd5f/option/2@03e0cb7b25475abbf622e48fc59b602eda1bbb541a4e18ff32c45bb8e2af0c35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "question/mcq-48441f75d38fbc2549b8bd5f/option/3@fca97a10dbcd98ebdd32508a5ab3d7b754db0bb83b65a0235eeb0cbd7003f8dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "question/mcq-48441f75d38fbc2549b8bd5f/trap@9124f691402886f0bac93a0193a3b021e19a2b2172b1a89e4dc4cae9a899eeda": {
+      "source": "Hazzard 8e",
+      "locator": "p. 583",
+      "firstSix": "TABLE 39-3 CLINICAL FEATURES OF HYPOTHERMIA",
+      "sha256": "9903b9b4c510eb21434276eb90f40e44a0eb6b9df338448e8322909ff9dc0a77"
+    },
+    "question/mcq-4f9fedddde9c4e703248e6cf/opening@1ac75ba78a8feb728ca1b0ade887d16d3bde9ce5772ecdc817b5d3d2efbe7087": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "question/mcq-4f9fedddde9c4e703248e6cf/option/0@db28bfd2f82e34cdab1c345e74d0e13a9de6bf9d5a5adba259731db7947545d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "question/mcq-4f9fedddde9c4e703248e6cf/option/1@fb2641d27b6a47e66ab8e282bba55c2f4fd0feab7dcf384208dfe5d7ce0598aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "question/mcq-4f9fedddde9c4e703248e6cf/option/2@862dd559cc9220d4b55e30ba4f9b88b56c268da3b43795fa18dfe8d4fcdbf561": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "question/mcq-4f9fedddde9c4e703248e6cf/option/3@f60d15c207c351f4e3238f1dfefe8e58cab0b7df67078f7898878fcb71640ab3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "question/mcq-4f9fedddde9c4e703248e6cf/trap@bd37708c7d3e71324eba1bffa89f6c392c00888485a0b66d3eac72a415d502e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "TABLE 73-1 AGE-RELATED CHANGES IN THE",
+      "sha256": "6c721c43b349005572310f4405ae1b6a38742ca3c711a147586d0fed4407ec11"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/opening@248daf00e8f8c7ce4165d1d56495e3dde16563a806b59ba33469b9a82e6ae169": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "Cerebrovascular disease may account for 50",
+      "sha256": "557fd9deb05eb7ba11ef342fe97c01e982581c6cdeeb85bb668398e0d62df94d"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/option/0@1564c8d66bb58db42e0fcd2b7fa7b2cdceac884b0e13111d4fd5567000482a01": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "Cerebrovascular disease may account for 50",
+      "sha256": "557fd9deb05eb7ba11ef342fe97c01e982581c6cdeeb85bb668398e0d62df94d"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/option/0@ecf11b4f1bab83762141eb23459c37de1abbbb00a3c16b33c36733c3c9bacf6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "Chronic seizures typically appear months to",
+      "sha256": "8460672fdfd1ea720101fa9060f9cc8ed6910a6e8f3af1cc8bb2d4c8f061f2fe"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/option/1@25c9dfe3c6bd3e7d5b501342809268a73310e22cd2bf6d55fa995fa56c55426e": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "The causes of seizures in older",
+      "sha256": "7b485dc68fa349c4b5e0af4972ad5c38ef4cf1ae2fdf176a615819367662daff"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/option/1@c584952533a79d699c182d43528fd377b00f32a3d6e535212d810452249f9056": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "Head trauma is a common cause",
+      "sha256": "c584952533a79d699c182d43528fd377b00f32a3d6e535212d810452249f9056"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/option/2@1f99b03a03f8e8c7d78a5cb0d5f4e81bdbd885cd3c758fb52734d76a12cf49ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "The causes of seizures in older",
+      "sha256": "7b485dc68fa349c4b5e0af4972ad5c38ef4cf1ae2fdf176a615819367662daff"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/option/3@63a5182e8c39e34f442899ec436849f805afc34c75628bed089627e570eb2459": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "The causes of seizures in older",
+      "sha256": "7b485dc68fa349c4b5e0af4972ad5c38ef4cf1ae2fdf176a615819367662daff"
+    },
+    "question/mcq-5ff76ebf0148dc791607d31d/trap@f3410117df3804dfcc2a548a8dea8e70d5a13c4cf4de4414f7d2a4b6d71427f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 3414",
+      "firstSix": "Cerebrovascular disease may account for 50",
+      "sha256": "557fd9deb05eb7ba11ef342fe97c01e982581c6cdeeb85bb668398e0d62df94d"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/opening@74a92d032768ff03062453a0b8c068e86895dd7911e497e533d554fed0ea562c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Although there is an age-related decline",
+      "sha256": "ddc49f89cef8275f73bc075f3b2a2134db0706e0b0fba1e001c9ab5daab144a6"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/option/0@fca1c8182cee567ffc9756accb96a38ba21b0028661678437e188e8077b5d5ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Although there is an age-related decline",
+      "sha256": "ddc49f89cef8275f73bc075f3b2a2134db0706e0b0fba1e001c9ab5daab144a6"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/option/1@616603155d2d2b51c7f5cb5b9813c149e431f348e74164fa893c90c39b583a64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Studies have also demonstrated impaired capacity",
+      "sha256": "d6e3961b43137b346f087886be285166d9d1a6a4e08c88e1180a2880f5ad082b"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/option/2@4bcbcb655358f59b44cfb81b09922c74c0841a073619f787d584b60ab510cbfb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Although there is an age-related decline",
+      "sha256": "ddc49f89cef8275f73bc075f3b2a2134db0706e0b0fba1e001c9ab5daab144a6"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/option/3@a686bc6b3ad41b000ae481953cbf09ffc116b058d660afcc107ed1140abb7b9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Older individuals are also more sensitive",
+      "sha256": "3ce6cd9bff4598c27225be05989c0c74a4d00cea6e7fc6714220bcc3ff106a53"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/option/3@ffb66badee2479c4747e7f07ef8b4f904d1a453a5ca56f1ba588bb4d45350397": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Careful thought should be given to",
+      "sha256": "daaf03dee4cc6a8cf1ae10948f291be1094d7e352ad586677fde9e933e10001e"
+    },
+    "question/mcq-67c0fe3a016b9e6f5a304144/trap@ce36b9046e99e1a369e6fef5b3a08f674b8161d80bd4bea6345dacec2768fb9a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1270",
+      "firstSix": "Although there is an age-related decline",
+      "sha256": "ddc49f89cef8275f73bc075f3b2a2134db0706e0b0fba1e001c9ab5daab144a6"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/opening@b05d08d98908742117f998590d7ec86b8f529b1964515dd792b16202fb26a3e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The inward pole of the lung",
+      "sha256": "386e14867bd6f3e434fb71f5e340a38b1cef88d7814a969b63b47f8a170ad58d"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/0@2d7fa40e3cb3679f1f05742ef286a2ad09724f3468a07184b6c3f1c3fa6c2ed9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "At the same time however the",
+      "sha256": "f16e3705d5f6bb6c761b42bab9c8ccbd8a459958493f837c87924f4d9e337a4b"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/0@4fb84712d8777097c83d6e5260bc9c6c82b62fdaa8898f89970763380f2785fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "These processes reduce TLC with age",
+      "sha256": "06e9f938dbd73689da7ae1efdfdbcf161271740dd1ab6836313936c30965cc3f"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/1@11df0f467aa7996a71163670edcb04b4567a71d2dcd0fa750f04e74fbf904375": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The net result is that with",
+      "sha256": "253d320ac2bd614f32080193644dce106cfae3b1e2b1a6b0cb93b93cb1ec8ec6"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/1@3e2d73a3945ee5b76a7be24741b548c515d29d6f8a525b53678f1ae8ca88238f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The inward pole of the lung",
+      "sha256": "386e14867bd6f3e434fb71f5e340a38b1cef88d7814a969b63b47f8a170ad58d"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/2@41faf0cc666b1c3a27baf8220cab785115b2ac07b3c39cb160e7e6188ecfacb5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "At the same time however the",
+      "sha256": "f16e3705d5f6bb6c761b42bab9c8ccbd8a459958493f837c87924f4d9e337a4b"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/2@4fb84712d8777097c83d6e5260bc9c6c82b62fdaa8898f89970763380f2785fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "These processes reduce TLC with age",
+      "sha256": "06e9f938dbd73689da7ae1efdfdbcf161271740dd1ab6836313936c30965cc3f"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/option/3@5416013c7025a16e42527a5b4681283520bc61f3b00cd20b515e31d540a2c428": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "In addition diaphragmatic weakness progresses with",
+      "sha256": "5c686e7abfd39fc823e05155c8c9044eac9889b3745fbb08b50a6b5051c23af8"
+    },
+    "question/mcq-8a113fa0ec4c073812a92aa8/trap@0a58feb179822c832997837b18172d81b3d4a406eababfa5de01ad41edb9dfa0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "At the same time however the",
+      "sha256": "f16e3705d5f6bb6c761b42bab9c8ccbd8a459958493f837c87924f4d9e337a4b"
+    },
+    "question/mcq-a2709bbf9b5782fac6cb569b/opening@705a8dfd54ba8a6a26d2295ad597f7463a198b233fe001d467d22491d0b6a2b3": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "question/mcq-a2709bbf9b5782fac6cb569b/option/0@cb355520ddc21dbf99ffc0944e4d4b606acee83f2b26912d0a992e13c048e705": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "question/mcq-a2709bbf9b5782fac6cb569b/option/1@1f5bd31f78a20c28759392d05594b6559b412eddd6d6beccba18bc3cf43f16d6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "question/mcq-a2709bbf9b5782fac6cb569b/option/2@fde8f6e2ca9312501f853d403983563130dcead8254e5df0b18d1d077a42512d": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "question/mcq-a2709bbf9b5782fac6cb569b/option/3@b8c92810d08552bb76a92cb7bc4727a1eee7979d8ad753645a08525a06d3a317": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "question/mcq-a2709bbf9b5782fac6cb569b/trap@931b8728d35f1a6b660cdea6377c9faa3b83611f24cebd51f945c0baa76d026b": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "באותה שנה תוחלת החיים בגיל 65",
+      "sha256": "d4378470202563bbb434230b08e47cfa7463c622a30e7b7451f05e0e391adf5e"
+    },
+    "question/mcq-a4b242f199e009217750d17d/opening@15ff2287141485e907f8fd180d31f471beb0bbb85010c47edc29dbbcd281aa2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "This results in greater amounts of",
+      "sha256": "15ff2287141485e907f8fd180d31f471beb0bbb85010c47edc29dbbcd281aa2d"
+    },
+    "question/mcq-a4b242f199e009217750d17d/opening@8d55fa8d2dac4b80fb0d1d556e2ccd3e49f589346c1091b86549d24cbcd0a6aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Additionally reduced elasticity of the lung",
+      "sha256": "5b2f36cb058bba2e3f3be75f0a5cae0bd9706e51179c5a020f0f3d7d24282439"
+    },
+    "question/mcq-a4b242f199e009217750d17d/option/0@3e073f2cfc0e7179aae8b4a1e01887880ffb7061184afccde55aefbc56fe1ead": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Blood flow which is greatest at",
+      "sha256": "e64de3d793262a4b4a413d0250b5a005478a8949484c379b674885807fc16fd6"
+    },
+    "question/mcq-a4b242f199e009217750d17d/option/1@367f788713d212225ac8aa38f7a4fc8ecfc073c508eeeef1828b68b518e2ccd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "With aging and the progressive accumulation",
+      "sha256": "be0b12f0e3b1b6784c186efd3226d1de91279d874eefb67630dd59607794761e"
+    },
+    "question/mcq-a4b242f199e009217750d17d/option/1@b2712b7b7801bce291bc76634de5733e7aca2f0b5c2bf48c2a3be3494a3bf36d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "This results in a reduced body",
+      "sha256": "c6e978db422b5ca11dbf9e9598b10d8c52159930ebae75331bc6808f324e3bed"
+    },
+    "question/mcq-a4b242f199e009217750d17d/option/2@acf3f6d63f624d8507ca71a087a874124ff3eda6350113c16fcd19005859f3c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Additionally reduced elasticity of the lung",
+      "sha256": "5b2f36cb058bba2e3f3be75f0a5cae0bd9706e51179c5a020f0f3d7d24282439"
+    },
+    "question/mcq-a4b242f199e009217750d17d/option/3@85ab8268f6cb8ca9389e1b6c552f70c6040a19bb2523d7be5acdf77e161c8636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "The cumulative result of this is",
+      "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
+    },
+    "question/mcq-a4b242f199e009217750d17d/trap@5f61429e9a6c047b29a29a201b152cbbb4e7625c13a09edbfcb294d30d4d6306": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1231",
+      "firstSix": "Blood flow which is greatest at",
+      "sha256": "e64de3d793262a4b4a413d0250b5a005478a8949484c379b674885807fc16fd6"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/opening@363307ca8517a412f249ab708d1d5fa942d6e3f2616111b66d48d0404af9094f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "Age-related glomerulosclerosis Sclerotic glomeruli typically first",
+      "sha256": "de0f504da204f267d4928ce7397d54fecfe5f0e08d3bfeff3dde7fe662a1c736"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/opening@40cd786bc7f2bf53419f208a3ee41388a05d9c99ea06f79c672e16f249ac9d85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "There is a steady decline in",
+      "sha256": "ab3bead4adf40533674b86339fd769c16bffae717c67c42a8f5546a44f73d06d"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/option/0@08b6855764c0ab306f3e5abe65e084aeaed080bb73028c48146832db0a80a82a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "There is a steady decline in",
+      "sha256": "ab3bead4adf40533674b86339fd769c16bffae717c67c42a8f5546a44f73d06d"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/option/1@fd389486b1743d7df5bbf1ca6b7739d1fdd4f325eac60c848d5880c36c6b0d6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "By age 50 all subjects examined",
+      "sha256": "161bf9e9b8a8ec266306eff4cd94ea756aeb515498a81ca0d01fed5fb71b55b9"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/option/2@542f08fbf30c6621cf1ae050e4d9eed52eb96cdc23cffb0502386503b2fb9a2a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "By age 50 all subjects examined",
+      "sha256": "161bf9e9b8a8ec266306eff4cd94ea756aeb515498a81ca0d01fed5fb71b55b9"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/option/3@7854ac48e35030daec780b39f101f0ce9a44d35edc761552d61a8bd9cf8a5330": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "This starts as a segmental process",
+      "sha256": "5e27da1b4330eaacf4262f8d9fa884a11a0342fbcdda7a86503f396b0207070a"
+    },
+    "question/mcq-d06f97294cbb4a8d9c842656/trap@889bdb3f46d1f90f105c65fbac788e19a7b5a3a823fad90e81c772fc720df2c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1272",
+      "firstSix": "By age 50 all subjects examined",
+      "sha256": "161bf9e9b8a8ec266306eff4cd94ea756aeb515498a81ca0d01fed5fb71b55b9"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/opening@12be99ed8701ee3f7b7c1fa02e098ea1a98c33c907feb28ea26681f1dfdf706c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "This observation was further strengthened by",
+      "sha256": "3a838c62f810bd10e7ac5e5879a072094a8c4756d6335ba03becc8d1ce382948"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/opening@5b5bf8910ed6e1e8a540c443dd48168d9030de8b8b3125cb84c33f34c5b7483b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "The most critical clinical link between",
+      "sha256": "9e746a83c8e670ff1a4fc069a77e602efebee57b7188e6bc68ac69c30281048a"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/0@2eb135901cea60738627a5b110ebbe77abee91d56610fad7058342b9524fcc04": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "Familial AD is characterized by younger",
+      "sha256": "ca337ca061aee91b7f38bbb334b4f83a76be04b6aa86173897246776e9e08138"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/0@ca4b85276c968755c4a8a0e017a77790db370d06116fada91a67fd8f9be78509": {
+      "source": "Hazzard 8e",
+      "locator": "p. 897",
+      "firstSix": "Most of the mutations 200 are",
+      "sha256": "c2c5b84f2189118ec0441f02eaa05f86e66d300a4e8a48c7c3a784934546f8a8"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/1@0cd028f787381eeb48f736b08cdbcf85d5a6282f98cdd16f4de099c96438e79c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "APOE is the only established susceptibility",
+      "sha256": "388f61c3606bc55f078066adb2ea8eb1f9a35b37dff2ad287477dc0a3e1f2a46"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/1@3298428ede9916aad8788be10512f427428c7c768a25355f1cc61acb803ee99a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "However unlike genetic mutations associated with",
+      "sha256": "6d9fd228a2eefc969fb2fadf95153a40b98359a2388a3d0860b4bc85b8e0684b"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/2@0289bac159f17cf90df51a455ad6782aa49fe43bf9ad53cf4d32d13f143fde88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "Given that the duplication of the",
+      "sha256": "9061ef072f58acdfea4601a4c0d38bba15ac726fb043bbdb1d2ad0edba8f700b"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/3@9faa8757f6887d9db06c2cd19de5dd6688f3422e24071731ed100dc32ff14840": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 1998 it was discovered that",
+      "sha256": "e03eca2f4647ffc9f5423590fcbdb3de5ad89388aaa2a60603ecc023f9695ae9"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/option/3@c705f50598a304ecf430c5f9a2bcfb8752d83cf2e899348b5ab49d7d5c3fa3a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 1998 it was discovered that",
+      "sha256": "e03eca2f4647ffc9f5423590fcbdb3de5ad89388aaa2a60603ecc023f9695ae9"
+    },
+    "question/mcq-eb381de4d87d833e451dfe40/trap@71e0789203e18218ab810d4ab1a0b1ecc8947f4e538dc6efd5cd617eb30cfcad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 900",
+      "firstSix": "This observation was further strengthened by",
+      "sha256": "3a838c62f810bd10e7ac5e5879a072094a8c4756d6335ba03becc8d1ce382948"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/opening@220b84d434a81066c32738f9f1602c3538fadba052c6bfe466d43c6d03e5d9f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "They may demonstrate disinhibition impulsivity and",
+      "sha256": "ba6fe2a6a48ec26f07158f8454c29ef1467676707775e95c922a8834ae036bc2"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/opening@c89489a6a84cb9ca3d372d0ac0ed817bd42bf50e9d5d8641427885fe6baf5d6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "These behaviors can falsely lower verbal",
+      "sha256": "c89489a6a84cb9ca3d372d0ac0ed817bd42bf50e9d5d8641427885fe6baf5d6c"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/option/0@9c60c72f0745f4498194a6738178fec2cee92af3a2498e25f96293bd06040d4b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Consequently the MMSE score can be",
+      "sha256": "10534285fc3c6475130a4d4336353f043ca37e07937683047488032bfdb50190"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/option/1@26b488978c88abfabdc182e397171e535015bb51bd8e3661a1a43456783e011b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "When closely scrutinized poor scores on",
+      "sha256": "5c4f3f0b950f0ea605db9098533f7a79da7aa3bd1362e99ec0d906634d0e55f1"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/option/2@ce6f1b628b6b037c9d83cd3e0ca452b898b26afc46ac2e65489751436f16a2af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Thus executive function tests should not",
+      "sha256": "d0c2725de59954754a1cf6a7dd8a5c6109e096ff3539cbd707ddec339bcc454c"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/option/2@e21266963cd9ac45cb962b98d0700e48237995758418e5531811cbb3ea2d6693": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Although poor performance on executive function",
+      "sha256": "6e739ef30167ec2d2b13964f1c1c32158fa7c2e8aa384f983824b76db123e6e7"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/option/3@57b99d3ac9e2d14ee4c96bc371b2f8b23a5c73d4862022a3d27f16e3eeb37219": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Neuropsychological testing demonstrates abnormalities in executive",
+      "sha256": "b84a0096a327ef9c2cb9eb7b8a53db477faa31f5c694ba4c9c5745f830bb77ac"
+    },
+    "question/mcq-ec7600684f0b566d8deae272/trap@354424d4084663f0bd67c5a730e3113b17b167679e06f5565bb7492cb7a3d5fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Thus executive function tests should not",
+      "sha256": "d0c2725de59954754a1cf6a7dd8a5c6109e096ff3539cbd707ddec339bcc454c"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/opening@08e215c9ca8c76733a5b301a018ba2b43e4e90c6ea758b95cc9122647d74e9a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/0@1077b3c796940d1a351dbc60bfdc4fa80ab8f5c67441e01ce94b358359b66d06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/0@93fa2d2d29b045ae94c70562e73cc1a3c14db264750bd990aeb6afd5c7abf865": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/1@14f595df40d9b86158af053e1584992261499f929655ddc2b6a75bf10518f759": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/1@b600e0e2b3e0266dd622acee73d4d59a5f7b71dd2d7fefef3eeff05c6cc9ff16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/2@459b9d3cc675165396decaedd57a38d3897bdb8583cf1b98166d550c542aa7ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 827",
+      "firstSix": "One advantage of a quad cane",
+      "sha256": "3d6e55d2e4445a3a61a9fff455c1a2b42214285982c1163f67ad03a401174de8"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/2@a14eba4ce0528984622d4116467b2d02eb73d974be3e46492fbed5dd276927e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/3@4da6416813a4659a9b912dc1ffae2cf19cfbd34d747c8a6e13af6a834e5e7851": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/option/3@cfc5e469a86a24f29daf2ce96ad45fe1b61b59d3fc7cda4edcc3fa8273659566": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "Rollator or 4-wheeled walker Bilateral Allows",
+      "sha256": "7c303ab9cf8d2eff46148cf7819d76e84a4cab7bd3fde1b1804e354e7b38988d"
+    },
+    "question/mcq-f90f16bbdf89988585d9f0a2/trap@4bd8fe58fcbec56ba802afcec401f2d57b4ed64ebe023b79dbd98292262fc2f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 828",
+      "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
+      "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
     }
   },
   "corrections": {
