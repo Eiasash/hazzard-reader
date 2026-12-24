@@ -612,13 +612,21 @@ async function searchChapters(groups){
 $('#chapterSearch').addEventListener('focus',()=>{
   scripts(['chapter-content','search-terms']).then(()=>HazzardSearchTerms.ready()).catch(()=>{});
 },{once:true});
+let lastInput=0;
 $('#chapterSearch').oninput=()=>{
-  ++searchTicket;clearTimeout(searchTimer);
+  ++searchTicket;clearTimeout(searchTimer);previewGroups=null;
   $('#chapterResults').replaceChildren();
   $('#chapterSearchStatus').hidden=true;
-  showLibrarySearch(!!$('#chapterSearch').value.trim());
+  const query=$('#chapterSearch').value.trim();
+  showLibrarySearch(!!query);
   rememberLibrarySearch();
-  searchTimer=setTimeout(searchChapters,65);
+  if(!query){lastInput=0;return;}
+  // A single letter can ask for nearly the whole book. Give the next keystroke a chance to cancel that
+  // request, then follow the reader's typing pace. A paste or quick typing keeps the short delay.
+  const now=performance.now(),gap=now-lastInput;
+  const delay=query.length===1?200:lastInput&&gap>=60&&gap<250?Math.min(250,gap+45):65;
+  lastInput=now;
+  searchTimer=setTimeout(searchChapters,delay);
 };
   return {savedLibrary,libraryGroups,routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
     get options(){return librarySearch;},get listY(){return chapterListY;},set listY(y){chapterListY=y;}};
