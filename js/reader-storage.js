@@ -542,11 +542,23 @@ window.HazzardStorage = (() => {
   }
   let launchValue=null;
   function saveLaunch(value){
-    if(!installed||!snapshotsAvailable||value===launchValue)return;
+    // The browser tab shares its position with an installed app on this
+    // origin. Update an existing mirror, creating one only in the app.
+    if(!snapshotsAvailable||(!installed&&launchValue===null)||value===launchValue)return;
+    const previous=launchValue;
     launchValue=value;
     transaction('readwrite',store=>{
       if(launchValue===value)store.put({id:screenId,value});
-    }).catch(()=>{if(launchValue===value)launchValue=null;});
+    }).catch(()=>{
+      if(launchValue!==value)return;
+      launchValue=null;
+      // If the mirror cannot grow, let the newer primary position win.
+      // Never discard a position another window saved in the meantime.
+      if(previous!==null)transaction('readwrite',store=>{
+        const old=store.get(screenId);
+        old.onsuccess=()=>{if(old.result?.value===previous)store.delete(screenId);};
+      }).catch(()=>{});
+    });
   }
   // Chrome can lose an entire grade turn on process death while retaining
   // three well-formed older stores. Only a published grade may authorize
@@ -670,11 +682,13 @@ window.HazzardStorage = (() => {
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
   async function rows(){
-    if(installed&&!readySettled){
-      const screen=await transaction('readonly',store=>store.get(screenId));
-      if(typeof screen?.value==='string')launchValue=screen.value;
-    }
-    return transaction('readonly',store=>store.getAll(newestRows()));
+    return transaction('readonly',store=>{
+      if(!readySettled){
+        const screen=store.get(screenId);
+        screen.onsuccess=()=>{if(typeof screen.result?.value==='string')launchValue=screen.result.value;};
+      }
+      return store.getAll(newestRows());
+    });
   }
   async function usable(row){
     if(!(row?.version===1&&Number.isFinite(row.at)&&isRecord(row.storage)&&typeof row.hash==='string'))return false;
@@ -915,5 +929,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
+  return {get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();
