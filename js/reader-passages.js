@@ -314,18 +314,21 @@ function resolveRangeInIndex(mark,index,chapterId){
 }
 function findRange(mark,index){
   const context=wordRuns(mark.text).length<5?Math.min(8,(mark.prefix?.length||0)+(mark.suffix?.length||0)):0;
-  const boundary=(start,end)=>{
-    if(context&&bookContextScore(index.s,start,{...mark,text:index.s.slice(start,end)})<context)return false;
+  const boundary=(start,end,uniqueExact=false)=>{
+    const word=c=>c&&/[\p{L}\p{N}]/u.test(c);
+    // A mark without a recorded view kept its single exact, whole-word
+    // occurrence in earlier editions, even when nearby prose was edited.
+    const keepExact=uniqueExact&&!mark.view&&!mark.readingLayout&&!word(index.s[start-1])&&!word(index.s[end]);
+    if(context&&!keepExact&&bookContextScore(index.s,start,{...mark,text:index.s.slice(start,end)})<context)return false;
     if(!inSavedView(mark,index.nodes[start])||!inSavedView(mark,index.nodes[end-1]))return false;
     if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return false;
-    const word=c=>c&&/[\p{L}\p{N}]/u.test(c);
     if(mark.prefix&&word(mark.text[0])&&!word(mark.prefix.at(-1))&&word(index.s[start-1]))return false;
     if(mark.suffix&&word(mark.text.at(-1))&&!word(mark.suffix[0])&&word(index.s[end]))return false;
     return true;
   };
   const quote=mark.text.replace(/\s+/g,' ').trim();
   const pos=quote?index.s.indexOf(quote):-1;
-  if(pos>=0&&index.s.indexOf(quote,pos+1)<0&&boundary(pos,pos+quote.length))
+  if(pos>=0&&index.s.indexOf(quote,pos+1)<0&&boundary(pos,pos+quote.length,true))
     return {start:pos,end:pos+quote.length,relocated:false};
   const literal=uniqueAnnotationOffset(index.s,mark,p=>boundary(p,p+mark.text.length));
   if(literal>=0)return {start:literal,end:literal+mark.text.length,relocated:false};
