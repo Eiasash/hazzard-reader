@@ -1824,6 +1824,11 @@ document.addEventListener('scroll',event=>{
 window.visualViewport?.addEventListener('scroll',()=>followScroll(document.scrollingElement,true),{passive:true});
 document.addEventListener('reader-scroll-bars',event=>setHeaderHidden(event.detail===true));
 document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();if(questionScreenOpen())setHeaderHidden(false);});
+// Pull-down and automatic updates both wait for the same gestures, editors and open dialogs.
+window.HazzardBusyReading=()=>readingTools?.readerInputState.stroke?.selecting || window.browserSelectsReaderText?.() ||
+  !window.getSelection()?.isCollapsed || !!document.querySelector(
+    'dialog[open]:not(#panel),.list-sheet[open],[popover]:popover-open,#highlightEditor:not([hidden]),.note-sheet-open,'+
+    '#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden]),body.marking');
 // Pull down at the top of any screen to reload, in the installed reader and in a browser tab alike.
 // Chrome's own pull-to-refresh stays off (html,body overscroll-behavior-y:none), so one pull reloads once.
 if(matchMedia('(pointer: coarse)').matches){
@@ -1834,12 +1839,7 @@ if(matchMedia('(pointer: coarse)').matches){
   document.body.append(indicator);
   const threshold=70;
   let pull=null,blockedAtContact=false,refreshing=false,swallowClick=false;
-  function blocked(){
-    return refreshing || readingTools?.readerInputState.stroke?.selecting || window.browserSelectsReaderText?.() ||
-      !window.getSelection()?.isCollapsed || !!document.querySelector(
-        'dialog[open]:not(#panel),.list-sheet[open],[popover]:popover-open,#highlightEditor:not([hidden]),.note-sheet-open,'+
-        '#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden]),body.marking');
-  }
+  const blocked=()=>refreshing||HazzardBusyReading();
   // The screen's own scroller: the nearest ancestor that scrolls vertically, then the page itself.
   function atTop(target){
     for(let element=target;element&&element!==document.body;element=element.parentElement){
