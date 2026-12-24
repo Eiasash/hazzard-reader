@@ -61,11 +61,11 @@ window.HazzardSimulation = (() => {
   async function submit(automatic=false,expectedAttempt=null){
     let v=read(),s=v.session;
     if(expectedAttempt&&s?.id!==expectedAttempt)return v;
-    if(!s||s.status!=='running')return finish(v);
+    if(!s||s.status!=='running'||s.pausedAt)return finish(v);
     const attempt=s.id,all=await bank();await loadSitting(s.sitting,all);
     v=read();s=v.session;
     if(!s||s.id!==attempt)return v;
-    if(s.status!=='running')return finish(v);
+    if(s.status!=='running'||s.pausedAt)return finish(v);
     const list=questions(s,all),now=Date.now(),ended=Math.min(now,s.deadline),normal=HazzardMCQ.readStore(),review=HazzardReview.read(),answerUpdates={};
     // Store only changed review records; preserve the user's daily batch/settings.
     const reviewUpdates={...review,items:{}};const logs=[];
@@ -210,6 +210,14 @@ window.HazzardSimulation = (() => {
         else window.HazzardLoadScript?.('js/law-cards.js').then(()=>{if(qEl.isConnected)window.HazzardLawCards?.questionLinks?.(qEl,q.id,q,false);}).catch(()=>{});
       }
     }
+    // Only Resume (on the paper or the Practice card) may restart a paused clock.
+    function resumePaper(v){
+      const s=v.session;
+      if(s?.status!=='running'||!s.pausedAt)return;
+      const elapsed=Math.max(0,Date.now()-s.pausedAt);
+      s.startedAt+=elapsed;s.deadline+=elapsed;delete s.pausedAt;
+      s.at=v.at=Math.max(Date.now(),v.at+1);write(v);
+    }
     async function load(){
       host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';
       try{
@@ -220,7 +228,7 @@ window.HazzardSimulation = (() => {
         const session=viewed(v);
          const resume=place?.screen==='simulation'&&place.sessionId===(session?.id||null);
           if(linkedResult){HazzardRouter.ensureParent(HazzardSetComplete.EXAMS);setup=false;reviewing=false;}
-          else if(session?.status==='running'&&(!session.pausedAt||history.state?.resumePaused===session.pausedAt)){setup=false;reviewing=false;gridOpen=false;}
+          else if(session?.status==='running'&&(!session.pausedAt||history.state?.resumePaused===session.pausedAt)){if(!lifetime.signal.aborted)resumePaper(v);setup=false;reviewing=false;gridOpen=false;}
           else if(session?.status==='submitted'&&resumeView?.simulationResult===session.id){setup=false;reviewing=resumeView.reviewing===true;}
           else if(resume&&new URL(location.href).searchParams.has('practiceResume')){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}
         if(resultPlace&&resultPlace.session===session?.id){reviewing=history.state?.hazzardExamReview===resultPlace.session;setup=false;}
@@ -346,6 +354,9 @@ window.HazzardSimulation = (() => {
       try{
         const v=read(),archived=linkedResult&&linkedResult!==v.session?.id&&!archive?v.history[linkedResult]:null;
         const s=archived?null:viewed(v);let html='';
+        if(s?.status==='running'&&s.pausedAt){
+          setup=true;reviewing=gridOpen=false;confirmAttempt=exitAttempt=null;
+        }
         if(s?.status!=='running'||s.id!==confirmAttempt)confirmAttempt=null;
         if(s?.status==='running'&&!setup)listBehind=s.id;
         // A paper this screen showed running is now scored (Finish exam or the deadline), or a scored paper's row was
@@ -371,10 +382,6 @@ window.HazzardSimulation = (() => {
           }
         }
         const wasTimed=host.hasAttribute('data-timed-exam');
-        if(s?.status==='running'&&s.pausedAt&&!setup){
-          const elapsed=Math.max(0,Date.now()-s.pausedAt);
-          s.startedAt+=elapsed;s.deadline+=elapsed;delete s.pausedAt;s.at=v.at=Math.max(Date.now(),v.at+1);write(v);
-        }
         displayedCrossouts=s?.crossed||{};
         if(s?.status==='running'&&!setup)host.dataset.timedExam=location.href;
         else delete host.dataset.timedExam;
@@ -477,7 +484,7 @@ window.HazzardSimulation = (() => {
       try{const s=read().session;if(s?.status!=='running')return;const left=Math.max(0,s.deadline-Date.now()),clock=host.querySelector('[data-sim-clock]'),warning=host.querySelector('[data-sim-warning]');if(clock)clock.textContent=elapsed(left);if(warning){warning.hidden=left>300000;warning.textContent=left?'5 minutes or less remaining. The exam will submit automatically.':'Time expired. Submitting…';}}catch{}
     }
     // Re-read before each edit so a stale tab cannot unlock a submitted attempt.
-    function edit(change,allowSubmitted=false){const v=read(),s=viewed(v);if(s&&s===archive){if(allowSubmitted)change(s);return;}if(!s)return;if(s.status==='running'&&Date.now()>=s.deadline){check();return;}if(s.status!=='running'&&!(allowSubmitted&&s.status==='submitted'))return;change(s);s.at=Math.max(Date.now(),s.at+1);v.at=s.at;write(v);}
+    function edit(change,allowSubmitted=false){const v=read(),s=viewed(v);if(s&&s===archive){if(allowSubmitted)change(s);return;}if(!s||s.status==='running'&&s.pausedAt)return;if(s.status==='running'&&Date.now()>=s.deadline){check();return;}if(s.status!=='running'&&!(allowSubmitted&&s.status==='submitted'))return;change(s);s.at=Math.max(Date.now(),s.at+1);v.at=s.at;write(v);}
     listen(window,'hazzard-saved-change',()=>{if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
     listen(host,'change',e=>{
       if(e.target.name==='duration'&&e.target.validity.valid)
@@ -556,7 +563,7 @@ window.HazzardSimulation = (() => {
           if(historyOpen&&host.querySelector('.sim-history'))host.querySelector('.sim-history').open=true;
           host.scrollTop=y;return;
         }
-        else if(action==='resume'){setup=false;reviewing=false;const s=read().session;if(s?.status==='submitted')listBehind=s.id;await check();}
+        else if(action==='resume'){setup=false;reviewing=false;const v=read(),s=v.session;resumePaper(v);if(s?.status==='submitted')listBehind=s.id;await check();}
         else if(action==='practice-missed'){const ids=practiceIds(viewed(read()));if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
         else if(action==='papers'){HazzardRouter.leaveSet(HazzardSetComplete.EXAMS);return;}
         else if(action==='review'){enterReview(0);}
