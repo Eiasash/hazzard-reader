@@ -2464,6 +2464,14 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
    window.HazzardDebug?.begin(url);
    loadingRoute=true;scrollIntentUntil=0;cancelPlaceSave();userScrolled=false;placeDirty=false;
   try{
+  // Back or another tab can win while a list or question is still loading. Stop waiting for that view
+  // and abort its listeners. Shared requests remain available to the next visit.
+  async function waitForView(work,discard){
+    await Promise.race([work,superseded]);
+    if(isCurrent())return true;
+    discard?.();
+    return false;
+  }
   const priorURL=activeURL;
   const reload=!priorURL&&performance.getEntriesByType('navigation')[0]?.type==='reload';
   const activeSnap=snap||state?.hazzardSnapshot||null;
@@ -2566,7 +2574,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(pane==='backup'||pane==='tools'||settingsParts.has(pane))modules.push(loadBackup());
   if(pane==='syllabus')modules.push(scripts(['chapter-content']));
   if((books||questions)&&wideReader.matches)modules.push(loadCompanion());
-  if(modules.length)await Promise.all(modules);
+  if(modules.length&&!await waitForView(Promise.all(modules)))return;
   if(!isCurrent())return;
   if(questions||books||medicines)readingTools.bindInput();
   // A mounted chapter already sizes its outline, including when a table closes.
@@ -2592,7 +2600,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   // before laying out that same article, just as on a fresh chapter open.
   const revealReadingPage=books&&!panelName&&currentView!=='reader'&&readingPage&&currentMode!=='questions';
   if(revealReadingPage||books&&questions)readerScroll.dataset.pendingLayout='';
-  await renderScreen(restored,activeSnap);
+  const surfaceReady=renderScreen(restored,activeSnap);
+  if(stats){
+    if(!await waitForView(surfaceReady,closeStatistics))return;
+  }else await surfaceReady;
   if(!isCurrent())return;
   const revisionFocus=!opensOnHome&&!stats&&!panelName&&currentMode==='study'&&showShort&&!copy.dataset.notLoaded;
   HazzardRevisionFocus.sync(revisionFocus);
@@ -2631,8 +2642,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
         mcq=mountQuestionView(base,readOnlyChapter,activeSnap?.mcq,restoringScreen);
         questionRoute=routeKey;
       }
-      if(!mcq.active)await mcq.show?.(state?.hazzardTabReturn?undefined:launchParams.get('source')||undefined);
-      else if((back||state?.hazzardTabReturn)&&activeSnap?.mcq){
+      if(!mcq.active){
+        const ready=mcq.show?.(state?.hazzardTabReturn?undefined:launchParams.get('source')||undefined);
+        if(!await waitForView(ready,disposeQuestions))return;
+      }else if((back||state?.hazzardTabReturn)&&activeSnap?.mcq){
         mcq.restoreTabView?.(activeSnap.mcq);
       }
        if(activeSnap?.mcq&&!activeSnap.mcq.browsing&&!activeSnap.mcq.simulationResult){

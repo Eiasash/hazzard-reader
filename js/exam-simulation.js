@@ -226,7 +226,10 @@ window.HazzardSimulation = (() => {
     async function load(){
       host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';
       try{
-        await HazzardMCQ.loadAliases();all=await bank();loaded=true;await check();
+        await HazzardMCQ.loadAliases();all=await bank();
+        if(lifetime.signal.aborted)return;
+        loaded=true;await check();
+        if(lifetime.signal.aborted)return;
         const v=read();
         if(!linkedResult||!Object.hasOwn(v.history,linkedResult))linkedResult=null;
         archive=linkedResult&&linkedResult!==v.session?.id?storedSitting(linkedResult,v.history[linkedResult]):null;

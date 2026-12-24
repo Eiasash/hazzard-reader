@@ -1498,9 +1498,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const ids=new Set(HazzardEvidence.studyIds(evidence,chapter)),all=await HazzardQuestionData.catalog();
           items=[...new Map([...all.filter(q=>ids.has(q.id)||drillTier(q)&&String(studyChapter(q))===chapter),...items.filter(q=>q.kind==='practice'&&(!q.sourceChecked||String(studyChapter(q))===chapter))].map(q=>[q.id,q])).values()];
         }
+        if(lifetime.signal.aborted)return;
         if(todayMode){
            // Today and Next questions draw new questions by topic (the weak half, then fewest answered topics).
            if(!overdueMode){await HazzardLoadScript('js/stats.js');todayTopicData=await HazzardStats.files();}
+           if(lifetime.signal.aborted)return;
            if(bonusMode){
              // The set open in this entry continues (a Bonus set from before Next questions included); otherwise
              // Overdue reviews takes every overdue review and Next questions draws a new set.
@@ -1697,6 +1699,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             openingFailure={id:first.id,error};
           }
         }
+        if(lifetime.signal.aborted)return;
         loaded=true;restoringView=restored;search.restore();
         if(early){
           early.scroll=host.scrollTop;
@@ -1729,7 +1732,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           else if(restoringView&&sessionViewState&&Number.isFinite(sessionViewState.scroll))restoreScroll(sessionViewState);
           else if(restoringView&&savedDrillState&&Number.isFinite(savedDrillState.scroll))restoreScroll(savedDrillState);
         }
-       }catch(error){HazzardHealth.error('questions',error);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button></div>';}
+       }catch(error){if(lifetime.signal.aborted)return;HazzardHealth.error('questions',error);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+escape(HazzardHealth.plain(error,'Questions could not be loaded. Reload the reader and try again.'))+'</p><button data-mcq="load">Reload questions</button></div>';}
       finally{busy=false;finishEarly();}
     }
     listen(host,'scroll',()=>{
