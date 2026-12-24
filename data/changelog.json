@@ -5,6 +5,7 @@
       "version": "v976",
       "date": "2026-12-24",
       "changes": [
+        "Your progress may be lower because rewritten practice questions count as unanswered until you answer them again. Your earlier attempts are still in your history.",
         "Mark several choices and their explanations with one drag. Undo takes back the whole stroke.",
         "Number choices in practice now run from smallest to largest. Past papers keep their printed order.",
         "Restore keeps the readable parts of a damaged backup and tells you what it skipped.",
