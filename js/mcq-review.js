@@ -154,9 +154,15 @@ window.HazzardReview = (() => {
     const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
     return initialQueue(v,all,HazzardMCQ.currentAnswers(saved.answers),now);
   }
+  // Retain old schedules in the notebook, but never count or serve an
+  // earlier wording as a review of a question that has not been answered.
+  function currentPool(all){
+    const answers=HazzardMCQ.readStore().answers;
+    return all.filter(q=>!HazzardChanged.rewritten(q,answers[HazzardMCQ.currentId(q.id)]));
+  }
   function catalogDue(all, now=Date.now(), overdue=false){
     const v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);
-    const live=new Set(all.filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
+    const live=new Set(currentPool(all).filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
     return due(v,day(now),overdue).filter(id=>live.has(id));
   }
   // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
@@ -231,6 +237,7 @@ window.HazzardReview = (() => {
   }
   // In the reviews: scheduled now or later, not removed.
   function inReviews(id, all){
+    if(HazzardChanged.rewritten({id},HazzardMCQ.readStore().answers[id]))return false;
     const r=seeded(read(),all).items[HazzardMCQ.currentId(id)];
     return !!r&&scheduled(r).active;
   }
@@ -291,7 +298,7 @@ window.HazzardReview = (() => {
     try{v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);}catch{return null;}
     const today=day(now);
     const serve=HazzardMCQ.servable();
-    const live=new Set(all.filter(serve).map(q=>HazzardMCQ.currentId(q.id)));
+    const live=new Set(currentPool(all).filter(serve).map(q=>HazzardMCQ.currentId(q.id)));
     const answers=examDayAnswers(today);
     let earliest=null;
     for(const [id,r] of Object.entries(v.items)){
@@ -303,5 +310,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
 })();

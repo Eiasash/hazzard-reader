@@ -110,12 +110,21 @@ window.HazzardChanged = (() => {
   // A practice grade identifies the wording the reader saw. Legacy grades
   // only have a date. Numbers are release times in ms, strings identify
   // later stems and choices that no legacy grade could have answered.
+  // Compact menus and the attempt log can supply just an ID. The release
+  // index holds the same practice wording identifiers used by full questions.
+  let practice=new Map();
+  function indexPractice(rows){
+    practice=new Map(rows.filter(q=>q.kind==='practice'&&q.wording!=null).map(q=>[q.id,q]));
+  }
+  function current(q){return q.wording==null&&q.kind!=='past'?practice.get(q.id)||q:q;}
   function rewritten(q, answer) {
+    q=current(q);
     if (q.kind !== 'practice' || q.wording == null || !answer?.checked) return false;
     if (answer.wording != null) return answer.wording !== q.wording;
     return typeof q.wording === 'string' || answer.at < q.wording;
   }
   function priorAnswer(q, answer) {
+    q=current(q);
     if (q.wording != null) return rewritten(q, answer) ? {...answer,checked:false,olderVersion:true} : answer;
     // Compact chapter annotations carry only IDs and accepted indexes.
     const changedAt = q.sourceChecked?.changedAt ? Date.parse(q.sourceChecked.changedAt)
@@ -141,5 +150,5 @@ window.HazzardChanged = (() => {
       return data;
     }).catch(error => { data = null; loading = null; throw error; });
   }
-  return {legacy, priorAnswer, rewritten, wordingOnly, load};
+  return {legacy, priorAnswer, rewritten, wordingOnly, load, indexPractice, get practice(){return practice;}};
 })();

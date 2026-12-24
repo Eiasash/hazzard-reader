@@ -136,6 +136,7 @@ window.HazzardStudyHome = (() => {
       const tokens=rows.map(()=>words.read(12));
       words.finish();
       rows.forEach((q,i)=>q.wording=tokens[i]);
+      HazzardChanged.indexPractice(home.catalog);
       studyReady=true;
       return home;
     }).catch(error=>{grades=null;throw error;});
@@ -207,19 +208,22 @@ window.HazzardStudyHome = (() => {
     return model;
   }
   // The score card's own figures, for a screen that shows no card.
-  const counts=()=>modelFor(score()).then(model=>HazzardStats.progressCounts(model));
+  // Even the first Home visit needs wording identifiers before it can
+  // count saved practice answers. An empty notebook needs only the totals.
+  const scoredCatalog=()=>HazzardMCQ.hasHistory()?summary():score();
+  const counts=()=>modelFor(scoredCatalog()).then(model=>HazzardStats.progressCounts(model));
   async function refresh(){
     const host=element('homeScore'),ticket=++turn;
     placeCard(host);
     try{
       const partial=!scoreLoad;
-      const model=await modelFor(partial?firstScore():score());
+      const model=await modelFor(partial?firstScore():scoredCatalog());
       const current=()=>ticket===turn&&!element('desk').hidden&&card.parentNode===host;
       if(!current())return;
       showProgress(host,model,partial);
       host.hidden=false;
       if(partial){
-        const full=await score();
+        const full=await scoredCatalog();
         if(current())showProgress(host,HazzardStats.model({all:full.catalog,changes:full.changes},model.s));
       }
     }catch{

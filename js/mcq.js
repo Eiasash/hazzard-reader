@@ -255,7 +255,7 @@ window.HazzardMCQ = (() => {
     const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool);
     if(batch.extra)return {...batch,ids:[],position:0,extra:false};
     // A saved batch can predate a syllabus change. Keep its storage untouched.
-    const live=new Set(pool.map(q=>q.id));
+    const live=new Set(HazzardReview.currentPool(pool).map(q=>q.id));
     return {...batch,ids:batch.ids.filter(id=>live.has(currentId(id)))};
   }
   function revisionMessage(message){
@@ -352,7 +352,7 @@ window.HazzardMCQ = (() => {
   function bad(id){return !!badItems()[currentId(id)]?.bad;}
   function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now(),prior){
     if(kind==='answer'&&!eventId.includes(':'))eventId='outside:'+eventId;
-    try{const before=(prior??currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers))[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&!(before?.checked===true&&Number.isInteger(before.selected))?1:0,eventId,kind,false]};}catch{return null;}
+    try{const before=(prior??currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers))[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&(!before?.checked||!Number.isInteger(before.selected)||HazzardChanged.rewritten(q,before))?1:0,eventId,kind,false]};}catch{return null;}
   }
   function appendLog(action){
     if(!action||Array.isArray(action)&&!action.length)return;
@@ -707,23 +707,16 @@ window.HazzardMCQ = (() => {
     }
     return newer;
   }
-  // The one answered rule: a recorded answer, also one given before the question was reworded (it still counts; the
-  // question itself opens blank, HazzardChanged.priorAnswer). Counts, ticks and practice sets use it.
-  function answered(q,answer,currentWording=false){
+  // A changed stem or choice is a fresh practice question. Keep the
+  // legacy display rules for records outside the practice wording index.
+  function answered(q,answer){
     const a=HazzardChanged.priorAnswer(q,answer);
-    return a?.checked===true||(a?.olderVersion===true&&(!currentWording||q.wording==null));
+    return a?.checked===true||a?.olderVersion===true&&q.wording==null&&!HazzardChanged.practice.has(q.id);
   }
-  // Stamp only a newly committed practice grade or a timed choice.
-  function grade(q,selected,at,previous,review,entries){
+  function grade(q,selected,at,previous){
     const value={selected,checked:true,at};
     if(q.wording!=null)value.wording=q.wording;
-    // Some saved grades predate the attempt log. Preserve exactly the
-    // existing coverage result before the new grade replaces the old one.
-    if(previous?.legacyFirst)value.legacyFirst=previous.legacyFirst;
-    else if(HazzardChanged.rewritten(q,previous)){
-      entries??=rawValue(LOG_KEY,validLog,emptyLog).items[q.id]||[];
-      if(!firstAttempt(entries))value.legacyFirst=legacyCredit(q,standing(q,previous,entries),review,entries);
-    }
+    if(previous?.legacyFirst&&!HazzardChanged.rewritten(q,previous))value.legacyFirst=previous.legacyFirst;
     return value;
   }
   function legacyCredit(q,a,r,entries,changed){
@@ -737,7 +730,7 @@ window.HazzardMCQ = (() => {
   // For counts and scores only. Never put the selected option of an earlier wording on today's question.
   function standing(q,raw,entries){
     const a=HazzardChanged.priorAnswer(q,raw);
-    if(!a?.olderVersion)return a;
+    if(!a?.olderVersion||!answered(q,raw))return a;
     const log=entries??rawValue(LOG_KEY,validLog,emptyLog).items[currentId(q.id)]??[];
     const minute=Math.floor(a.at/60000);
     const grade=log.findLast(e=>e[4]==='answer'&&!e[5]&&e[0]<=minute);
@@ -876,7 +869,11 @@ window.HazzardMCQ = (() => {
     const reviewAttempt='today:review:'+(run?run+':':'');
     const oldNew=new Set((oldSession?.newIds||[]).map(currentId));
     const earlier=new Set((oldSession?.earlierNewIds||[]).map(currentId));
-    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds:null;
+    const currentReview=id=>{
+      const q=byId.get(currentId(id));
+      return q&&!HazzardChanged.rewritten(q,answers[currentId(id)]);
+    };
+    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds.filter(currentReview):null;
     const scheduled=new Set((fixedReviews??batch.ids).map(currentId));
     // The device set fixes the slots. A matching grade from any screen fills its slot once.
     // After Start today again, earlier grades from today must not prefill the new run.
@@ -891,7 +888,7 @@ window.HazzardMCQ = (() => {
       const q=byId.get(id),a=answers[id];
       if(q&&answered(q,a)&&HazzardReview.day(a.at)===batch.day)ownedNew.add(id);
     }
-    if(run)for(const id of scheduled)if(oldSession.answers?.[id]?.checked)ownedDue.add(id);
+    if(run)for(const id of scheduled)if(byId.has(id)&&answered(byId.get(id),oldSession.answers?.[id]))ownedDue.add(id);
     const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize(items);
     // Reviews cleared in the Overdue set count as Today's, up to the day's review slots.
     // A restored notebook has the scheduled batch but no device cursor. Never let
@@ -908,20 +905,21 @@ window.HazzardMCQ = (() => {
     const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
     const {elsewhere,pending}=attemptedElsewhere();
-    // Next also admits an earlier practice grade once for its current
-    // wording. Unsubmitted choices and Today's assigned slots keep priority.
+    // Both new-question draws admit a rewritten practice item once.
+    // A pending timed choice and the current sitting's assignments still win.
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
       if(!available(q))return false;
-      if(batch.next&&HazzardChanged.rewritten(q,answers[id]))return !pending.has(id);
+      if(HazzardChanged.rewritten(q,answers[id]))return !pending.has(id)&&!include.has(id)&&!earlier.has(id);
       return q.kind==='past'&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&
         (oldNew.has(id)||!undone.has(id)&&!elsewhere.has(id))&&!answered(q,answers[id])&&answers[id]?.selected==null;
     });
     // Another practice attempt can replace the bank answer. Keep this run's own
     // choices for both its question screens and its score on every Today card.
     function answerFor(id){
-      if(batch.answers[id]?.checked)return batch.answers[id];
-      if(oldSession?.answers?.[id]?.checked)return oldSession.answers[id];
+      const q=byId.get(id);
+      if(q&&answered(q,batch.answers[id]))return batch.answers[id];
+      if(q&&answered(q,oldSession?.answers?.[id]))return oldSession.answers[id];
       const answer=answers[id],events=today.get(id);
       // A backup can retain the outcome of Today's new question but only the
       // latest choice. Never present a later retry as the original choice.
@@ -968,15 +966,13 @@ window.HazzardMCQ = (() => {
   function servable({flags=badItems(),inspect=null}={}){
     return q=>!!q&&!q.retired&&!retired(q.id)&&(q.id===inspect||!flags[currentId(q.id)]?.bad);
   }
-  // Only the explicit Not answered filter includes practice rewrites.
-  // Ordinary starts, coverage, Saved and Weak spots keep lifetime credit.
-  function unanswered(rows,answers,questionOf=row=>row,currentWording=false){
+  function unanswered(rows,answers,questionOf=row=>row){
     const grades=answers??readStore().answers;
     return rows.filter(row=>{
       const item=questionOf(row),q=typeof item==='string'?{id:item}:item;
       const id=currentId(q.id);
       const a=grades instanceof Map?grades.get(id):grades[id];
-      return !answered(q,a,currentWording);
+      return !answered(q,a);
     });
   }
   const noMatches='No questions match these filters.';
@@ -1023,9 +1019,12 @@ window.HazzardMCQ = (() => {
   }
   // A set's questions not answered right: stateOf gives this sitting's answer; with the attempt log, a question's first try
   // decides (a later right answer does not hide a first-try miss).
-  // First-try credit is attached to the stable ID, even when the current
-  // wording must be opened without showing the old choice.
-  const firstAttempt=entries=>entries?.find(e=>e[4]==='answer'&&e[2]===1&&!e[5]);
+  // The existing first-answer flag restarts only when a newly graded
+  // wording replaces a prior one. Earlier attempts stay in the log.
+  function firstAttempt(entries,q,a){
+    const first=e=>e[4]==='answer'&&e[2]===1&&!e[5];
+    return q?.kind==='practice'&&a?.wording!=null?entries?.findLast(first):entries?.find(first);
+  }
   // One pass over the selected questions for both coverage and sitting scores.
   // The caller supplies this sitting's grade, or the first-try rule for coverage.
   // Unanswered slots affect a test score but are never first-try misses.
@@ -1036,7 +1035,7 @@ window.HazzardMCQ = (() => {
       const answer=stateOf(q);
       if(!answered(q,answer)){pending.push(q);continue;}
       done++;
-      const first=firstAttempt(log?.[q.id]);
+      const first=firstAttempt(log?.[q.id],q,answer);
       const correct=firstRight?firstRight(q):first?first[1]==='c':
         (standing(q,answer)?.right??accepted(q).includes(answer.selected));
       if(correct)right++;
@@ -1045,15 +1044,16 @@ window.HazzardMCQ = (() => {
     return {total:list.length,done,right,misses,pending};
   }
   // A save or a stale list is not permission to repeat a correct answer.
-  // A closed mistake stays closed. The explicit wording filter is a separate choice.
+  // A closed mistake stays closed on the wording that was graded.
   function readyForPractice({rows,answers,allowDue=true,redo=false,unansweredOnly=false}){
     if(redo)return rows;
-    if(unansweredOnly)return unanswered(rows,answers,undefined,true);
+    if(unansweredOnly)return unanswered(rows,answers);
     const grades=answers??readStore().answers;
     const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
     const log=mergeLog(emptyLog(),rawValue(LOG_KEY,validLog,emptyLog)).items;
     return rows.filter(q=>{
       const id=currentId(q.id),raw=grades instanceof Map?grades.get(id):grades[id];
+      if(HazzardChanged.rewritten(q,raw))return true;
       const entries=log[id]||[],a=standing(q,raw,entries);
       const last=entries.findLast(e=>e[4]==='answer'&&!e[5]&&e[1]!=='u');
       // A logged grade survives changed choices and old backups with no answer row.
@@ -1067,14 +1067,14 @@ window.HazzardMCQ = (() => {
   function setRows({rows,answers,redo=false,retry=false,allowDue=false,unansweredOnly=false,weakDrill=false}){
     if(weakDrill)rows=rows.filter(inSyllabusMix);
     if(redo)return rows;
-    return retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers,undefined,unansweredOnly);
+    return retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers);
   }
   const pickers={
     setRows,
     ready:readyForPractice,
     // Keep the menu order and row identities, even for grouped and linked questions.
-    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf,true):rows,
-    // Today draws never-attempted past questions.
+    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
+    // A current wording without a grade is eligible for Today and Next.
     todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates.filter(inSyllabusMix),count,day,run,topics,weakSlots),
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
     todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions.filter(inSyllabusMix),day,run,previous),
@@ -1117,14 +1117,19 @@ window.HazzardMCQ = (() => {
   const noAttempts=()=>({answered:0,new:0,firstRight:0,reviews:0});
   function dayAttempts(day,countsOnly=false){
     const log=rawValue(LOG_KEY,validLog,emptyLog);
-    if(attemptsCache?.log===log&&(countsOnly||attemptsCache.day===day)&&attemptsCache.aliases===aliases)return attemptsCache;
+    const store=rawValue(KEY,validStore,()=>({version:1,answers:{}})),practice=window.HazzardChanged?.practice;
+    if(attemptsCache?.log===log&&attemptsCache.store===store&&attemptsCache.practice===practice&&
+       (countsOnly||attemptsCache.day===day)&&attemptsCache.aliases===aliases)return attemptsCache;
+    const answers=currentAnswers(store.answers);
     // Pace needs counts across several days. Only the open day needs the individual attempts.
     const today=new Map(),attempted=new Set(),undone=new Set(),byDay=new Map();
     for(const [id,entries] of Object.entries(mergeLog(emptyLog(),log).items)){
-      // A fixed Today set contains reviews. The daily first-try score instead
-      // follows the first committed answer per ID, across all sets and retries.
-      const first=firstAttempt(entries);
-      for(const e of entries){
+      const q=practice?.get(id),a=answers[id];
+      if(q&&HazzardChanged.rewritten(q,a))continue;
+      const first=firstAttempt(entries,q,a);
+      const start=q&&first&&a?.wording!=null?entries.indexOf(first):0;
+      for(let i=start;i<entries.length;i++){
+        const e=entries[i];
         if(e[4]!=='answer')continue;
         if(e[5]){undone.add(id);continue;}
         attempted.add(id);
@@ -1139,7 +1144,7 @@ window.HazzardMCQ = (() => {
         today.get(id).push(e);
       }
     }
-    return attemptsCache={log,day,aliases,today,attempted,undone,byDay,counts:byDay.get(day)||noAttempts()};
+    return attemptsCache={log,store,practice,day,aliases,today,attempted,undone,byDay,counts:byDay.get(day)||noAttempts()};
   }
   const answeredToday=(day=HazzardReview.day())=>dayAttempts(day,true).byDay.get(day)||noAttempts();
   function dailyScore(counts){

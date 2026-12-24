@@ -108,7 +108,7 @@ window.HazzardPracticeDirectory = (() => {
   // A row's tick, cross, saved mark or empty circle.
   function statusMark(q,{answer,saved,timed=false}){
     // A grade from an earlier wording counts in Progress. The present choices are blank.
-    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer,true)?saved?['bookmark','Saved']:['','Unanswered']:
+    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer)?saved?['bookmark','Saved']:['','Unanswered']:
       answer.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:['done','Answered'];
     const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
     mark.title=status[1];

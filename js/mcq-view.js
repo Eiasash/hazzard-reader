@@ -917,7 +917,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
             const prior=HazzardChanged.priorAnswer(q,state);
             if(!prior.checked)continue;
             const prevAns=previousAnswers[id],at=Math.max(Date.now(),(prevAns?.at||0)+1,state.at+1);
-            const committed=prior.previouslyMissed?state:grade(q,prior.selected,at,prevAns,review.items[id],history.items[id]||[]);
+            const committed=prior.previouslyMissed?state:grade(q,prior.selected,at,prevAns);
             grades[id]=committed;draft.answers[rawId]=committed;
             if(!isScoredMockQuestion(q))continue;
             const prevRev=HazzardReview.withGradeTime(review.items[id],prevAns),correct=(q.accepted||[q.c]).includes(prior.selected);
@@ -2007,7 +2007,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(todayMode&&!inBatch&&HazzardChanged.priorAnswer(q,previousAnswer)?.checked&&previousAnswer.at>=(localNew?.at||0)){sync();return;}
         const unsure=!!previousReview?.unsure;
         const at=Math.max(Date.now(),(answers.get(q.id)?.at||0)+1,(previousAnswer?.at||0)+1,(localNew?.at||0)+1);
-        const nextState=grade(q,chosenIndex,at,previousAnswer,previousReview);
+        const nextState=grade(q,chosenIndex,at,previousAnswer);
          const todayTag=overdueMode?'review:'+(todaySession()?.run?todaySession().run+':':''):(bonusMode?'bonus:':inBatch?'review:':'new:')+(todayRun?todayRun.run+':':'');
          const eventId=(todayMode&&!priorDay()?'today:'+todayTag:'')+crypto.randomUUID();
         const log=annulledMock?null:logAction(q,'answer',eventId,at);
