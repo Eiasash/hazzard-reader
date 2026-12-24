@@ -1260,7 +1260,7 @@ const searchWord=/[\p{L}\p{N}\p{M}_]/u;
 let chapterSearch;
 function loadChapterSearch(){
   return chapterSearch||HazzardLoadScript('js/chapter-search.js').then(()=>chapterSearch ||= HazzardCreateChapterSearch({
-    $,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,searchWord,
+    $,$$,examYieldRank,manifestChapters,macroYield,baseChapterId,orderedChapters,harrisonLesson,syllabusLabel,rankedChapterId,excludedSyllabusChapters,chapterNumberOrder,CHAPTER_SORT_KEY,syncLibraryHeader,readingJSON,cleanSearchSnippet,scrollPositions,snippetDirection,notebookElement,notebookTitle,notebookQuestionGroup,scripts,
     get preferredChapterSort(){return preferredChapterSort;},set preferredChapterSort(v){preferredChapterSort=v;},
     chapterMeasure:(...args)=>HazzardStats.chapterMeasure(...args),
     get currentView(){return currentView;},
@@ -2574,7 +2574,8 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(questions)modules.push(scripts(readerQuestionNames(launchParams)));
   if(medicines){
     const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
-    if(!window.HazzardDrugs&&early&&!early.has(path)){
+    // The shared search terms read the lookup themselves once they are loaded (a search may already hold it).
+    if(!window.HazzardDrugs&&!window.HazzardSearchTerms&&early&&!early.has(path)){
       const request=fetch(path,{priority:'high'});request.catch(()=>{});early.set(path,request);
     }
     modules.push(scripts(['search-terms','drug-index','changed-questions']));

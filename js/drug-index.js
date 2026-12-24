@@ -16,28 +16,13 @@ window.HazzardDrugs = (() => {
     if (className) node.className = className;
     return node;
   };
-  const drugQuery = value => normalize(value.trim()) === 'aredia' ? 'pamidronate' : value;
+  // The shared search terms read the medicines' lookup once, for this screen and for every search field.
   function load() {
-    if(pending)return pending;
-    const path='data/drug-lookup.json';
-    const early=window.HazzardEarlyFetch?.get(path);window.HazzardEarlyFetch?.delete(path);
-    return pending=(early||fetch(path)).then(response => {
-      if (!response.ok) throw Object.assign(Error('Drug index unavailable. Reconnect and retry.'),{network:true});
-      return response.json().catch(error => { throw Error('The drug index could not be read. Reload the reader and try again.', {cause:error}); });
-    }).then(columns=>{
-      const fields=Object.entries(columns);
-      if(!columns.id?.length||fields.some(([,values])=>values.length!==columns.id.length))throw Error('Incomplete medicine index');
-      const data=columns.id.map((_,i)=>{
-        const row={};
-        for(const [key,values] of fields)if(values[i]!=null)row[key]=values[i];
-        return row;
-      });
-      return {
-        entries:data.filter(entry=>entry.passages>0||entry.questions>0),
-        // An unlisted class can still contribute search names to its members.
-        classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
-      };
-    }).catch(error => { pending = null; throw error; });
+    return pending ||= HazzardSearchTerms.medicines().then(data=>({
+      entries:data.filter(entry=>entry.passages>0||entry.questions>0),
+      // An unlisted class can still contribute search names to its members.
+      classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
+    })).catch(error => { pending = null; throw error; });
   }
   async function loadEntry(entry){
     const file=entry.detailFile;
@@ -414,12 +399,13 @@ window.HazzardDrugs = (() => {
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       name.dir='auto';meta.dir='auto';summary.append(name,meta);
-      if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.name,entry.class].join(' ')))){
+      // The brand a row was found by is named when the typed words themselves are not in its name or class.
+      if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.name,entry.class].join(' ')),true)){
         loadEntry(entry).then(detail=>{
           const names=(detail.israeliBrands||[]).flatMap(brand=>[brand.name,brand.hebrewName]).filter(Boolean);
           const exact=entry.aliases.find(name=>normalize(name)===query.text);
           const matched=exact&&names.some(name=>normalize(name).startsWith(normalize(exact)))?[exact]:
-            [...new Set(names.filter(name=>query.test(HazzardSearchTerms.prepare(name))))];
+            [...new Set(names.filter(name=>query.test(HazzardSearchTerms.prepare(name),true)))];
           if(!matched.length||!summary.isConnected)return;
           const brand=el('small','Matched brand: ','drug-brand-match'),label=el('bdi',matched.join(' · '));
           brand.append(label);summary.append(brand);
@@ -523,8 +509,9 @@ window.HazzardDrugs = (() => {
     }
     function render(){
       if(!data)return;
-      const query=HazzardSearchTerms.compile(drugQuery(input.value)),index=query.text?terms():null;
-      const matches=data.entries.filter(e=>(selectedKind==='all'||selectedKind===e.kind)&&(!index||query.test(index.get(e.id))));
+      // Every row carries its own brands, so the typed words count alone here; a listed name (Aredia) still stands for its medicine.
+      const query=HazzardSearchTerms.compile(input.value),index=query.text?terms():null;
+      const matches=data.entries.filter(e=>(selectedKind==='all'||selectedKind===e.kind)&&(!index||query.test(index.get(e.id),!query.named)));
       const selectedID=new URL(location.href).searchParams.get('drug');
       const restoreDrug=history.state?.hazzardDrugState?.drugId===selectedID?history.state.hazzardDrugState:null;
       const groups=new Map(),jumps=document.createDocumentFragment();
@@ -645,23 +632,5 @@ window.HazzardDrugs = (() => {
   }
   function flush(host){host?._drugsFlush?.();}
   async function restorePlace(host,openKeys){if(host?._drugsRestore)await host._drugsRestore(openKeys);}
-  // The medicine a typed name stands for: its own name, then the brand most of its packs carry. A brand counts alone
-  // or before a strength, so blood or sodium names no medicine. One wrong letter is allowed only on request.
-  async function named(text,slip=false){
-    const query=HazzardSearchTerms.compile(drugQuery(text)),wanted=query.text;
-    if(wanted.length<3)return null;
-    let best=null;
-    for(const entry of (await load()).entries){
-      if(entry.kind!=='drug')continue;
-      const [name,...brands]=[entry.name,...entry.aliases].map(HazzardSearchTerms.normalize);
-      const packs=brands.filter(brand=>brand===wanted||brand.startsWith(wanted+' ')&&/\d/.test(brand[wanted.length+1])).length;
-      const near=()=>slip&&query.words.length===1&&[name,...brands].some(brand=>query.rank(brand.split(' ')[0])===3);
-      const score=name===wanted?1e6:packs?1e3+packs:near()?1:0;
-      if(score>(best?.score||0))best={score,entry,name};
-    }
-    if(!best)return null;
-    const {entry,score}=best;
-    return {id:entry.id,label:entry.name+(score===1e6?'':' ('+text.trim()+')')};
-  }
-  return {mount,routeKey,getState,flush,restorePlace,named};
+  return {mount,routeKey,getState,flush,restorePlace};
 })();

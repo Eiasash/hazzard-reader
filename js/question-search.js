@@ -22,14 +22,16 @@ window.HazzardQuestionSearch = (() => {
     function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)HazzardScreenResume.keep({hazzardQuestionSearch:{query:input.value,scope:scope.value,unansweredOnly:filters.unansweredOnly,scroll:results.scrollTop,outer:screen.scrollTop,groups}});}
     async function render(scroll=0,outer=0){
       clearTimeout(timer);
-      const turn=++serial,query=HazzardSearchTerms.compile(input.value);let matches=[];results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
+      const turn=++serial;let query=HazzardSearchTerms.compile(input.value),matches=[];results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
       scope.hidden=!allowAll||!query.text;toggle.hidden=!query.text;
       if(!query.text)return;
       try{
         let sliceStart=performance.now();
-        const selected=allowAll?scope.value:'current',pool=await getItems(selected!=='current',query.chapter);
+        const selected=allowAll?scope.value:'current',[pool]=await Promise.all([getItems(selected!=='current',query.chapter),HazzardSearchTerms.ready()]);
         const items=['past','practice'].includes(selected)?pool.filter(q=>q.kind===selected):pool;
         if(turn!==serial||screen.hidden)return;
+        // The medicines' names are in: a typed brand now stands for its medicine.
+        query=HazzardSearchTerms.compile(input.value);
         if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
         if(query.chapter)matches=items;
         else{
@@ -41,8 +43,7 @@ window.HazzardQuestionSearch = (() => {
             if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;sliceStart=performance.now();}
           }
           if(performance.now()-sliceStart>=8){await yieldSlice();if(turn!==serial||screen.hidden)return;}
-          const literal=ranked.some(row=>row.rank<3);
-          matches=ranked.filter(row=>!literal||row.rank<3).sort((a,b)=>a.rank-b.rank).map(row=>row.q);
+          matches=HazzardSearchTerms.pick(ranked).map(row=>row.q);
         }
         matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
         status.textContent=matches.length?matches.length+(matches.length===1?' matching question':' matching questions'):HazzardMCQ.noMatches;
