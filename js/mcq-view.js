@@ -1069,10 +1069,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(conceptCardId){
         syncCompanionMetadata(null);
         content.innerHTML='<p role="status">Loading weak concepts…</p>';
-         const renderTarget=()=>HazzardMistakeCards.renderCard(content,conceptCardId);
         Promise.resolve(window.HazzardMistakeCards?null:window.HazzardLoadScript?.('js/mistake-cards.js'))
-          .then(()=>window.HazzardMistakeCards.load())
-          .then(()=>{if(turn===bodyTurn&&!lifetime.signal.aborted)renderTarget();})
+          .then(()=>{if(turn===bodyTurn&&!lifetime.signal.aborted)return HazzardMistakeCards.renderCard(content,conceptCardId);})
           .catch(error=>{if(turn===bodyTurn&&!lifetime.signal.aborted)content.innerHTML='<p role="alert">'+escape(HazzardHealth.plain(error,'Weak concepts could not be loaded. Reconnect and try again.'))+'</p><button type="button" data-mcq="retry-body">Try again</button>';});
         return;
       }
