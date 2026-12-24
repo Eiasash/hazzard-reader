@@ -12,9 +12,9 @@ function notebookValue(key,raw){
 function mergeProgress(current,incoming){
   return {...incoming,...current,grades:{...incoming.grades,...current.grades},revealed:[...new Set([...(current.revealed||[]),...(incoming.revealed||[])])]};
 }
-function mergeNotebookValue(key,current,incoming){
+function mergeNotebookValue(key,current,incoming,paper){
   if(key===HazzardFlashcardStore.KEY)return HazzardFlashcardStore.merge(current,incoming);
-  if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming);
+  if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming,paper);
   if(key===HazzardAnswerHighlights.KEY)return HazzardAnswerHighlights.merge(current,incoming);
   if(key===removals.key)return removals.merge(current,incoming);
   if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
@@ -390,7 +390,11 @@ async function restoreFile(event){
       });
       const restoreAppearance=Object.hasOwn(backup.storage,LAST_BACKUP_KEY)&&
         !hasActiveSaved&&localStorage.getItem('stage-a-display-v4')===null;
-      for(const [key,raw] of Object.entries(backup.storage)){
+      // Merge a timer against the selected test even if the file lists its
+      // study plan first. Never replace a paused clock with another test's.
+      let paper;
+      const entries=Object.entries(backup.storage).sort(([a],[b])=>Number(b===HazzardMCQ.PAPER_KEY)-Number(a===HazzardMCQ.PAPER_KEY));
+      for(const [key,raw] of entries){
         if(!incomingValues.has(key)){
           const existing=localStorage.getItem(key);
           // An import can fill a missing device setting, but never replace a newer local value.
@@ -404,7 +408,8 @@ async function restoreFile(event){
         if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
-        const merged=mergeNotebookValue(key,current,incoming);
+        const merged=mergeNotebookValue(key,current,incoming,paper);
+        if(key===HazzardMCQ.PAPER_KEY)paper=merged.paper;
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
         mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
       }

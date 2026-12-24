@@ -18,12 +18,17 @@ window.HazzardPlan = (() => {
       (v.timer === undefined || validTimer(v.timer));
   }
   function canonical(v) { return {...empty(), ...v, errors: {...v.errors}, timer: v.timer ?? null}; }
-  function merge(a, b) {
+  function merge(a, b, paper) {
     a = canonical(a); b = canonical(b);
     const errors = {...b.errors};
     for (const [id, e] of Object.entries(a.errors)) if (!errors[id] || e.at >= errors[id].at) errors[id] = e;
     const exam = a.examAt >= b.examAt ? a : b;
-    const timer = !a.timer ? b.timer : !b.timer ? a.timer : a.timer.at >= b.timer.at ? a.timer : b.timer;
+    let timer = !a.timer ? b.timer : !b.timer ? a.timer : a.timer.at >= b.timer.at ? a.timer : b.timer;
+    if (paper && !paper.finished) {
+      const id = paperId(paper.ids);
+      const active = t => t && !t.done && t.paperId === id;
+      if (!active(timer)) timer = active(a.timer) ? a.timer : active(b.timer) ? b.timer : timer;
+    }
     return {version: 1, examDate: exam.examDate, examAt: exam.examAt, errors, timer};
   }
   function checkReadable() {

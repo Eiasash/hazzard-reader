@@ -644,7 +644,11 @@ window.HazzardMCQ = (() => {
     if(!current)return incoming;if(!incoming)return current;
     const newer=current.at>=incoming.at?current:incoming,older=newer===current?incoming:current;
     if(samePaper(newer.paper,older.paper)){
-      return {...newer,paper:{...newer.paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
+      const paper=older.paper.finished&&!newer.paper.finished?older.paper:newer.paper;
+      return {...newer,paper:{...paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
+    }
+    if(older.paper&&!older.paper.finished&&testAnswerCount(older.paper)&&(!newer.paper||newer.paper.finished)){
+      return {...newer,paper:older.paper};
     }
     return newer;
   }
