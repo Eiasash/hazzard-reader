@@ -832,7 +832,8 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
-      await recoverInterruptedGrades();
+      try{await recoverInterruptedGrades();}
+      catch(error){setError('recovery','The last answers could not be checked. Save a backup file and check your recent questions.',error);}
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
