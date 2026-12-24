@@ -40,9 +40,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 [data-theme="dark"] .mcq-confidence button[aria-pressed="true"]{background:#534318;color:#fff0bc;border-color:#b69a4d}
 [data-review-link]{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600}
 
-/* Native checkboxes retain large phone targets at every reading size. */
-@keyframes mcq-status-fade{0%,70%{opacity:1}100%{opacity:0;visibility:hidden}}
-
 /* Verified source tables replace only their exact flattened display span. */
 .mcq-lab-scroll{overflow-x:auto;max-width:100%;margin:12px 0;direction:ltr}
 .mcq-lab-table{border-collapse:collapse;font:400 var(--type-label)/1.45 var(--ui);text-align:left;white-space:normal;width:100%;max-width:100%;overflow-wrap:normal;word-break:normal}
@@ -61,8 +58,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
   .mcq-confidence button{min-height:44px;padding:4px 12px}
 }
 #mcqViewport .mcq-page{max-width:740px;max-inline-size:740px}
-
-/* One wrapping citation line, with only the newest sitting accented. */
 
 .mcq-mixed bdi.mcq-terminal-latin{max-width:calc(100% - 1em)}
 
@@ -122,16 +117,9 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 /* The reader range marks and toolbar also annotate visible answer keys. */
 .mcq-explanation .hl-range[data-marked]{background:var(--mark-colour);color:var(--hl-ink);border-radius:0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 
-/* Floating #markBar never alters #mcqViewport geometry. */
-
-/* The live action row occupies flow space and follows the question viewport. */
-
-/* v298: phone controls and the question study preview. */#chapterSort{min-height:44px;min-block-size:44px;min-width:44px}
 #panel[data-current-pane="tools"][data-expanded="true"]{max-height:calc(var(--vv-height,100dvh) - 24px);max-block-size:calc(var(--vv-height,100dvh) - 24px)}
 body.statistics-open :is(#findToggle,.chapter-switch){display:none!important}
 body.statistics-open #readerViewport #statsViewport{padding-top:48px}
-
-/* Compact bank controls: one action row and one scrollable filter row. */
 
 /* Keep the bank focused on the question and its answer options. */
 .mcq-question-tools{display:inline-flex;flex:none;margin-inline-start:auto}
@@ -139,8 +127,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .sim-tools:has(.mcq-question-tools){flex-wrap:wrap}
 .sim-tools>.mcq-question-tools{margin-inline-start:0}
 .mcq-harrison-study a,.law-question-links a{min-height:44px;display:inline-flex;align-items:center}
-
-/* Compact bank filter controls and a single-line topic label. */
 
 .mcq-explanation {block-size:auto;max-block-size:none;overflow:visible}
 
@@ -172,8 +158,6 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 .read-exam-key-reveal { margin:8px 0 4px; }
 .read-exam-key-reveal>summary { display:inline-flex; align-items:center; min-height:44px; padding:4px 10px; border:1px solid var(--control); border-radius:8px; background:var(--surface); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); cursor:pointer; }
 .read-exam-attempt-link { display:inline-flex; align-items:center; min-height:44px; margin-inline-start:8px; padding:4px 10px; border:1px solid var(--accent); border-radius:8px; background:var(--accent-soft); color:var(--accent); font:600 var(--type-label)/1.3 var(--ui); text-decoration:none; }
-
-/* Saved-question list inside the bank. */
 
 /* Mock builder keeps Start paper visible above the bottom tabs at Large text. */
 #mcqViewport .mcq-page.mock-builder { padding-top:calc(10px * var(--fs,1)); padding-bottom:0; }

@@ -739,18 +739,6 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
         path.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8',newline='\n')
     result=json.loads(path.read_bytes())
     current_sig=evidence_signature(catalog['entries'],blocks)
-    if (not book and result['signature']=='2b46d602063379c8c398a38a00a94fa384744f847b7dc65db5ed0937563c513c'
-            and current_sig=='b01d1b02b9aa0d67e52659d629d4a8e669a18a26246f4c7ce6bc05913708c0f9'):
-        # Reordered page-break anchors in Ch 2, 3, 28, 43, 51 now tag p388/p775 prose with its printed page directly.
-        result['signature']=current_sig
-        result['verbatim']['f724dfbe27cd5649f3c6']={'risedronate':'For nonvertebral fractures, the reduction in the cumulative incidence over 3 years was not statistically different between the risedronate group and placebo in the same cohort.'}
-        result['supplemental']=[
-            r for r in result['supplemental']
-            if not (r['type']=='print-only' and (
-                (r['chapter']=='28' and r['page']==388 and r['block'] in {'3.0','6.0','7.0'}) or
-                (r['chapter']=='51' and r['page']==775 and r['block']=='28.0')
-            ))
-        ]
     if result['signature']!=current_sig:
         raise ValueError('The book or checked names changed. Refresh printed evidence with --book before shipping the drug index.')
     for b in blocks:
