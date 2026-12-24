@@ -523,6 +523,14 @@ window.HazzardStorage = (() => {
   // The newest snapshots have number keys. Everything else, a day's last copy included, has a name.
   const newestRows=()=>IDBKeyRange.upperBound(Infinity),dayId=day=>'day:'+day;
   const firstDay=()=>HazzardReview.plus(HazzardReview.day(),-KEEP_DAYS);
+  const undoPrefix=beforeId+':';
+  function pruneUndo(store){
+    const first=firstDay();
+    store.delete(IDBKeyRange.bound(undoPrefix,undoPrefix+first,false,true));
+    // Older versions had a single fixed slot.
+    const legacy=store.get(beforeId);
+    legacy.onsuccess=()=>{if(legacy.result&&HazzardReview.day(legacy.result.at)<first)store.delete(beforeId);};
+  }
   let launchValue=null;
   function saveLaunch(value){
     if(!installed||!snapshotsAvailable||value===launchValue)return;
@@ -624,6 +632,7 @@ window.HazzardStorage = (() => {
       if(raw!==null)active[key]=raw;
     }
     await transaction('readwrite',store=>{
+      pruneUndo(store);
       const get=store.get(archiveId);
       get.onsuccess=()=>{
         const values={...get.result?.values};
@@ -728,6 +737,7 @@ window.HazzardStorage = (() => {
             store.delete(row.id);
           }
           store.delete(IDBKeyRange.bound(dayId(''),dayId(first),false,true));
+          store.delete(IDBKeyRange.bound(undoPrefix,undoPrefix+first,false,true));
         };
       });
       latestCopy=(await indexSnapshots())?.storage||{};
@@ -741,28 +751,34 @@ window.HazzardStorage = (() => {
       if(!snapshotsAvailable)setError('snapshot',error.message);else setError('snapshot',snapshotFailure(error),error);
     }
   }
-  // The copies the reader can go back to, newest first: the state the last going-back replaced, then the last
-  // copy of each earlier day held.
+  // Keep the immediate undo first and the seven day choices in their usual
+  // positions. Older undo copies follow, so trying another day is reversible.
   async function heldCopies(){
-    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.day(),first=firstDay(),days=new Map();
+    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.day(),first=firstDay(),days=new Map(),undo=[];
     for(const {id,at} of all){
-      if(typeof id!=='number'&&!String(id).startsWith(dayId('')))continue;
+      if(!Number.isFinite(at))continue;
       const day=HazzardReview.day(at);
-      if(day>=first&&day<today&&!(days.get(day)?.at>at))days.set(day,{at});
+      if(day<first)continue;
+      if(id===beforeId||String(id).startsWith(undoPrefix)){undo.push({id,at,before:true});continue;}
+      if(typeof id!=='number'&&!String(id).startsWith(dayId('')))continue;
+      if(day<today&&!(days.get(day)?.at>at))days.set(day,{at});
     }
-    const before=all.find(row=>row.id===beforeId);
-    return [...(before&&HazzardReview.day(before.at)>=first?[{at:before.at,before:true}]:[]),...[...days.values()].sort((a,b)=>b.at-a.at)];
+    undo.sort((a,b)=>b.at-a.at);
+    return [...undo.slice(0,1),...[...days.values()].sort((a,b)=>b.at-a.at),...undo.slice(1)];
   }
   // Replace the notebook with one held copy. The present state is kept first, so going back can itself be undone.
   // This device's appearance and the date of its last backup file are not part of the notebook. Returns the changed keys.
-  async function goBack({at,before=false}){
+  async function goBack({id,at,before=false}){
     await flush();
     if(errors.snapshot)throw Error(errors.snapshot);
-    const row=(await transaction('readonly',store=>store.getAll())).find(row=>row.at===at&&row.storage&&(row.id===beforeId)===before);
-    if(!row||!await usable(row))throw Error('That copy could not be read. Nothing was changed.');
+    const row=before?await transaction('readonly',store=>store.get(id||beforeId)):
+      (await transaction('readonly',store=>store.getAll())).find(row=>row.at===at&&(typeof row.id==='number'||String(row.id).startsWith(dayId(''))));
+    if(!row||row.at!==at||HazzardReview.day(at)<firstDay()||!await usable(row))throw Error('That copy could not be read. Nothing was changed.');
     const storage=capture(false,new Set(blockedKeys())),kept={version:1,at:Date.now(),storage,hash:await hash(storage)};
     // The last grade must not be replayed over the older notebook after a restart.
-    await transaction('readwrite',store=>{store.put({id:beforeId,...kept});store.delete(gradeId);});
+    await transaction('readwrite',store=>{
+      store.add({id:undoPrefix+HazzardReview.day(kept.at)+':'+kept.at,...kept});store.delete(gradeId);
+    });
     graded=null;gradeBases=[];
     const stays=key=>key==='stage-a-display-v4'||key==='hazzard-last-backup-v1'||retiredKeys.has(key);
     const wanted=key=>Object.hasOwn(row.storage,key)?row.storage[key]:null;
