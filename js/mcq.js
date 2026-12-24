@@ -847,7 +847,7 @@ window.HazzardMCQ = (() => {
       if(completedDue.size>=dueCount)break;
       if(available(byId.get(id)))completedDue.add(id);
     }
-    const dueOrder=[...new Set((fixedReviews??[...batch.ids,...completedDue,...fullDue]).map(currentId))].filter(id=>available(byId.get(id)));
+    const dueOrder=[...new Set((fixedReviews??[...batch.ids,...completedDue,...(batch.extra?[]:fullDue)]).map(currentId))].filter(id=>available(byId.get(id)));
     const pendingDue=fixedReviews?dueOrder.filter(id=>!ownedDue.has(id)):
       dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
     const include=new Set([...completedDue,...pendingDue]);
