@@ -1183,6 +1183,15 @@ window.HazzardMCQ = (() => {
         return false;
       }
     }
+     // Normal edits share a lock with other windows. The synchronous flush
+     // remains available on pagehide, before disposal and during update.
+     function saveNote(work=flush){
+       if(!dirty){work();return;}
+       HazzardStorage.withWriteLock(work).catch(error=>{
+         HazzardHealth.error('question note save',error);
+         if(dirty)flush();
+       });
+     }
      const handledArrival=new Set();
      let notePlace;
      function toggle(button,open){
@@ -1215,17 +1224,17 @@ window.HazzardMCQ = (() => {
         const done=event.target.closest('[data-note-done]');
         const b=done?host.querySelector('[data-question-note-toggle]'):event.target.closest('[data-question-note-toggle]');if(!b)return;
         event.stopPropagation();
-        if(toggle(b,!done&&b.getAttribute('aria-expanded')!=='true')&&done)b.focus({preventScroll:true});
+        saveNote(()=>{if(b.isConnected&&toggle(b,!done&&b.getAttribute('aria-expanded')!=='true')&&done)b.focus({preventScroll:true});});
     },{capture:true});
     listen(host,'input',event=>{
       const input=event.target.closest('[data-error-rule]');if(!input)return;
-      if(/[\r\n]/.test(input.value))input.value=input.value.replace(/[\r\n]+/g,' ');dirty=input;clearTimeout(timer);timer=setTimeout(flush,300);
+      if(/[\r\n]/.test(input.value))input.value=input.value.replace(/[\r\n]+/g,' ');dirty=input;clearTimeout(timer);timer=setTimeout(saveNote,300);
     });
-    listen(host,'change',event=>{if(event.target.matches('[data-error-rule]'))flush();});
+    listen(host,'change',event=>{if(event.target.matches('[data-error-rule]'))saveNote();});
     listen(host,'keydown',event=>{
        if(!['Enter','Escape'].includes(event.key)||!event.target.matches('[data-error-rule]'))return;
       event.preventDefault();const b=host.querySelector('[data-question-note-toggle]');
-       if(b&&toggle(b,false))b.focus({preventScroll:true});
+       if(b)saveNote(()=>{if(b.isConnected&&toggle(b,false))b.focus({preventScroll:true});});
     });
     return {html,flush,get dirty(){return dirty;},set dirty(input){dirty=input;}};
   }

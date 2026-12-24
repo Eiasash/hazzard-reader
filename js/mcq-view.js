@@ -244,7 +244,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let reviewingPaper=mockMode&&!!history.state?.mcqReviewingPaper,pinnedQuestionId=null,paperConfirmTrigger=null;
     const notes=questionNotes(host,listen);
     const flushErrorRule=notes.flush;
-    let displayedQuestionId=null;
+    let displayedQuestionId=null,grading=false;
     let reviewBatch=null,hiddenTarget=null;
     const tick=setInterval(()=>{
       if(host.hidden||!loaded)return;
@@ -1984,7 +1984,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const saved=saveTimedChoice(q,grade(q,chosenIndex));
         const y=host.scrollTop;render(saved?'answer':false);host.scrollTop=y;return;
       }
-       if(state.checked)return;
+      if(state.checked||grading)return;
       const accepted=q.accepted||[q.c],annulledMock=mockMode&&!isScoredMockQuestion(q),isCorrect=!annulledMock&&accepted.includes(chosenIndex);
       function gradeChoice(){
         if(lifetime.signal.aborted||displayedQuestionId!==q.id)return;
@@ -2053,9 +2053,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});
         revealExplanationOnAnswer();
       }
-      if(todayMode&&!inReviewBatch(q)&&navigator.locks){
-        navigator.locks.request('hazzard-start-today:'+q.id,gradeChoice).catch(()=>refuse('The answer could not be saved.'));
-      }else gradeChoice();
+      grading=true;
+      HazzardStorage.withWriteLock(gradeChoice)
+        .catch(()=>refuse('The answer could not be saved.'))
+        .finally(()=>{grading=false;});
     });
     listen(window,'hazzard-practice-settings-change',()=>{({generatedSelected,drillSelected}=readSettings());if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
     listen(window,'hazzard-saved-change',()=>{

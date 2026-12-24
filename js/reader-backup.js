@@ -425,22 +425,25 @@ async function restoreFile(event){
       for(const [key,next]of Object.entries(mergedStorage)){const previous=previousNotebookValue(key);if(next!==previous)changes.push({key,previous,next});}
       return {changes,invalid,keptNotes};
     };
-    let result=plan();
-    if(result.changes.length||result.invalid.length){
-      await HazzardStorage.snapshot({preserveInvalid:true});
-      if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
-      // Answers saved while the snapshot was pending belong in both merge and rollback.
-      result=plan();
-    }
-    const {changes,invalid,keptNotes}=result;
-    const written=[];
-    try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
-    catch{
-      let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
-      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
-    }
-    HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
-     restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
+    const {changes,invalid,keptNotes}=await HazzardStorage.withWriteLock(async()=>{
+      let result=plan();
+      if(result.changes.length||result.invalid.length){
+        await HazzardStorage.snapshot({preserveInvalid:true});
+        if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
+        // Answers saved while the snapshot was pending belong in both merge and rollback.
+        result=plan();
+      }
+      const {changes}=result;
+      const written=[];
+      try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
+      catch{
+        let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
+        throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
+      }
+      HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
+      return result;
+    });
+    restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
     showRestored(changes.map(change=>change.key));
     const skipped=[...new Set([...unreadableInFile].map(key=>{
       if(deviceFileKeys.has(key)||recoveryFileKey(key))return 'Device settings';

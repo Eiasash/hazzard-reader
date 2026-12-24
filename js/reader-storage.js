@@ -502,6 +502,12 @@ window.HazzardStorage = (() => {
   const notebook=HazzardDatabase(DB_NAME,connection=>{
     connection.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});
   },'Automatic snapshots are blocked by another tab.',()=>{queuedPayload=null;});
+  // Different questions still write the same answer, schedule and attempt
+  // stores. Hold one origin-wide lock across the read and every related write.
+  // Snapshot commits use their own lock, so a restore can await them here.
+  async function withWriteLock(work){
+    return navigator.locks?.request?navigator.locks.request('hazzard-notebook-write',()=>work()):work();
+  }
   function transaction(mode,work){
     return notebook.run(STORE,mode,tx=>work(tx.objectStore(STORE)),{durability:'strict'});
   }
@@ -884,5 +890,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,snapshot,flush,heldCopies,goBack,validate:validateNotebookValue,owns};
+  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();

@@ -655,7 +655,7 @@ function modifyMark(fields){
       const prior=host.noteDrafts.get(key)?.prior || structuredClone(mark);
       host.noteDrafts.set(key,{kind,id,storageKey,note:fields.note,prior,at:Date.now()});
       activeMark.mark={...mark,note:fields.note};
-      clearTimeout(host.pendingNoteTimer);host.pendingNoteTimer=setTimeout(flushPendingNote,200);
+      clearTimeout(host.pendingNoteTimer);host.pendingNoteTimer=setTimeout(saveHighlightNote,200);
       return;
     }
     if(kind==='answer'){
@@ -767,7 +767,10 @@ $('#pointRestart').onclick=()=>{
   }catch(e){flash(e.message);closeMark();}
 };
 noteField.oninput=()=>{modifyMark({note:noteField.value});};
-noteField.onblur=flushPendingNote;
+function saveHighlightNote(){
+  if(host.noteDrafts.size)HazzardStorage.withWriteLock(flushPendingNote).catch(()=>flushPendingNote());
+}
+noteField.onblur=saveHighlightNote;
 noteField.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();noteField.hidden=true;positionMarkBar();$('#markNoteToggle').focus();}};
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
@@ -798,28 +801,32 @@ installPointRail(document.querySelector('main'),editMark);
 stopStroke=bindReaderInput({
   state:readerInputState,
   main:document.querySelector('main'),wordAt:caretWord,paint:previewPen,edit:editMark,close:dismissMarkBar,
-  commit(stroke){
+  async commit(stroke){
     if(!stroke.range||!HazzardChapterContent.isProseRange(stroke.range))return;
-    const rect=stroke.range?.getBoundingClientRect?.();
-    host.lastStrokeClientY=rect?.bottom||stroke.y||null;
-    const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
-    if(stroke.book){createBook(stroke.range,tap);return;}
-    let openAnswer=null;
-    const wasErasing=host.erasing;
-    try{
-      if(wasErasing){
-        const result=HazzardAnswerHighlights.eraseRange(stroke.range);
-        if(result?.count&&typeof result.undo==='function'){
-          offerMarkUndo(result.undo,result.count===1?'1 highlight removed':result.count+' highlights removed');
+    const chapter=host.highlightStorageKey;
+    try{await HazzardStorage.withWriteLock(()=>{
+      if(!stroke.range.startContainer.isConnected||chapter!==host.highlightStorageKey)return;
+      const rect=stroke.range?.getBoundingClientRect?.();
+      host.lastStrokeClientY=rect?.bottom||stroke.y||null;
+      const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
+      if(stroke.book){createBook(stroke.range,tap);return;}
+      let openAnswer=null;
+      const wasErasing=host.erasing;
+      try{
+        if(wasErasing){
+          const result=HazzardAnswerHighlights.eraseRange(stroke.range);
+          if(result?.count&&typeof result.undo==='function'){
+            offerMarkUndo(result.undo,result.count===1?'1 highlight removed':result.count+' highlights removed');
+          }
+        }else{
+          const quote=HazzardAnswerHighlights.selection(stroke.range);
+          const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
+          if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
+          else if(result?.open)openAnswer=result;
         }
-      }else{
-        const quote=HazzardAnswerHighlights.selection(stroke.range);
-        const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
-        if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
-        else if(result?.open)openAnswer=result;
-      }
-    }catch(error){flash(error.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
-    if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
+      }catch(error){flash(error.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
+      if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
+    });}catch(error){flash(HazzardHealth.plain(error,'The highlight was not saved. Please try again.'));}
   },
   begin(event){
     const root=event.target.closest(readingText);
