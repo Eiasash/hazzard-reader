@@ -396,11 +396,18 @@ window.HazzardSearchTerms = (() => {
     }
     // A text can match only when it holds the first typed word or another name in its place.
     const probes=first?[plain[0],...[...first.others,...together].map(other=>other.joined?other.probe:other.all?other.all[0].text:other.text)]:[];
+    // Reject ordinary misses before allocating a lower-case copy of an entire paragraph. Probe only literal
+    // letters and digits. Dotted capital I expands when lower-cased, so leave it to the full matcher.
+    const leads=probes.map(probe=>probe.split(' ',1)[0]);
+    const quick=leads.length&&leads.every(word=>/^[a-z0-9\u05d0-\u05ea]{1,80}$/.test(word))
+      ?new RegExp(leads.join('|')+'|\u0130','iu'):null;
+    const possible=text=>!quick||quick.test(text);
+    const fragment=plain.length===1?term(literal):null;
     // Where a text matches, as whole words and in this order: the typed phrase; a certain other name for all of it; every
     // typed word; a likely other name for all of it; every typed word or another name in its place. Parts of words count
     // only on request, when nothing matches whole.
     function match(text,title=false,partial=true){
-      if(!text||!first)return null;
+      if(!text||!first||!possible(text))return null;
       const lower=text.toLowerCase();
       if(!probes.some(probe=>lower.includes(probe)))return null;
       const whole=needle=>occurrence(lower,text,needle,false);
@@ -446,7 +453,7 @@ window.HazzardSearchTerms = (() => {
       const hit=occurrence(lower,text,all,false,exactly)||any(sure)||plain.length>1&&each(false)||any(likely)||slots.length>1&&each(true);
       if(hit)return hit;
       if(!partial)return null;
-      if(plain.length===1)return occurrence(lower,text,term(literal),true);
+      if(fragment)return occurrence(lower,text,fragment,true);
       const hits=slots.flatMap(slot=>slot.own).map(word=>whole(word)||occurrence(lower,text,word,true));
       return hits.every(Boolean)?hits.find(found=>found.partial)||null:null;
     }
@@ -490,7 +497,8 @@ window.HazzardSearchTerms = (() => {
         }else if((printed.get(doubt.word)||0)<=2){
           const nearby=[],known=printed.has(doubt.word);
           let typing=false;
-          for(const [candidate,parts] of printed){
+          for(const candidate of printed.keys()){
+            const parts=printed.get(candidate);
             // The beginning of a word that three parts or more print, or letters that nothing prints alone and a printed
             // word holds (cillin in penicillin, preop in preoperative).
             if(candidate.length>doubt.word.length&&(parts>2&&candidate.startsWith(doubt.word)||!known&&candidate.includes(doubt.word))){typing=true;break;}
@@ -533,7 +541,7 @@ window.HazzardSearchTerms = (() => {
       if(whole.length)extra.set('all',whole);
       return extra.size?{...understood(query,extra),named:query.named||name||undefined}:compiled;
     }
-    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,keys,doubts,respelt};
+    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,keys,doubts,respelt};
     return compiled;
   }
   function compile(value) {

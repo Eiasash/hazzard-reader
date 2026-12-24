@@ -134,10 +134,11 @@ function searchIndex(read){
   const words=()=>printed ||= read('parts').then(({buckets})=>Promise.all(Array.from({length:buckets},(_,i)=>read('terms-'+i)))).then(groups=>{
     const map=new Map();
     for(const group of groups)for(const word in group)map.set(word,group[word]);
-    for(const [word,parts] of [...map]){
-      if(!/\d/.test(word))continue;
+    // Added runs contain no digits, so visiting them cannot yield another run.
+    map.forEach((parts,word)=>{
+      if(!/\d/.test(word))return;
       for(const run of word.match(/[a-z\u05d0-\u05ea]{2,}/g)||[])map.set(run,[...new Set([...(map.get(run)||[]),...parts])]);
-    }
+    });
     return map;
   }).catch(error=>{printed=null;throw error;});
   // The parts to read for the looked-up words. A plain word needs its own group of words only; a Hebrew word with its
@@ -157,7 +158,7 @@ function searchIndex(read){
           for(const i of lists[0])if(lists.every(list=>list.includes(i)))found.add(i);
         }
       }else if(key.stem&&map){
-        for(const [word,list] of map)if(word.startsWith(key.word))add(list);
+        map.forEach((list,word)=>{if(word.startsWith(key.word))add(list);});
       }else if(map)for(const word of [key.word,...(key.also||[])])add(map.get(word));
       else add(await holding(key.word));
     }
@@ -167,7 +168,7 @@ function searchIndex(read){
   async function inside(key){
     if(!key)return every();
     const found=new Set();
-    for(const [word,list] of await words())if(word.includes(key))for(const i of list)found.add(i);
+    (await words()).forEach((list,word)=>{if(word.includes(key))for(const i of list)found.add(i);});
     return [...found];
   }
   return {read,holding,words,parts,inside};
@@ -180,7 +181,7 @@ function printedWords(indexes){
   const id=indexes.length;
   if(!spread.has(id))spread.set(id,Promise.all(indexes.map(index=>index.words())).then(maps=>{
     const count=new Map();
-    for(const map of maps)for(const [word,parts] of map)count.set(word,(count.get(word)||0)+parts.length);
+    for(const map of maps)map.forEach((parts,word)=>count.set(word,(count.get(word)||0)+parts.length));
     return count;
   }).catch(error=>{spread.delete(id);throw error;}));
   return spread.get(id);
@@ -483,11 +484,13 @@ async function searchChapters(groups){
        const id=String(entry.number),info=place(entry),summary=entry.kind==='study'||id==='articles';
        const hasText=wants(summary?'summary':'book'),tests=testSections[id]||[];
        if(!hasText&&!wants('table')&&!tests.length)return;
-      const found=new Set(),tableByBlock=new Map(tables.filter(t=>t.caption).flatMap(t=>t.blocks.map(i=>[i,t]))),tableHits=new Map();
-      for(const [i,original] of blocks.entries()){
+      const found=new Set(),tableByBlock=new Map(),tableHits=new Map();
+      for(const table of tables)if(table.caption)for(const i of table.blocks)tableByBlock.set(i,table);
+      for(let i=0;i<blocks.length;i++){
+        const original=blocks[i];
         const kind=kinds[i],table=kind?.startsWith('table'),heading=kind==='heading'||kind==='table-title';
         if(kind==='link')continue;
-        const question=tests.some(([from,to])=>i>=from&&i<=to);
+        const question=tests.length&&tests.some(([from,to])=>i>=from&&i<=to);
         if(question?!wants('question'):!hasText&&!(table&&wants('table')))continue;
         const tableInfo=tableByBlock.get(i);
         const hit=match(original,heading);
@@ -502,7 +505,7 @@ async function searchChapters(groups){
         found.add(text);
         const lo=Math.max(0,hit.at-65),hi=Math.min(original.length,hit.at+hit.length+100);
         const dest={q:hit.term,excerpt:original.slice(lo,hi),offset:hit.at-lo,partial:hit.partial};
-        const cleanedHit=match(text,heading);
+        const cleanedHit=text===original?hit:match(text,heading);
         add({...info,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
           source:table?'Table':question?'Question':summary?'Summary':'Book',
           href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest))});
@@ -529,7 +532,10 @@ async function searchChapters(groups){
          for(const [item,choices] of HazzardMCQ.pick('menu',{rows,unansweredOnly,questionOf:row=>row[0]})){
            if(item.retired||!choices)continue;
            let best=null;
-           for(const value of [item.q,...choices,item.id]){
+           for(let i=-1;i<=choices.length;i++){
+             const value=i<0?item.q:i===choices.length?item.id:choices[i];
+             // A removed page label can join two parts of a word. Otherwise an absent probe stays absent.
+             if(!term.possible(value)&&!value.includes('('))continue;
              const text=cleanSearchSnippet(value),hit=match(text);
              // The text that prints the typed name itself comes before one that prints it with a letter attached in front.
              if(hit&&(!best||best.hit.partial&&!hit.partial||!hit.partial&&(hit.exact&&!best.hit.exact||!hit.guess&&(best.hit.guess||best.hit.attached&&!hit.attached))))best={text,hit};
