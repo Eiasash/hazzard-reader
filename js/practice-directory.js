@@ -426,26 +426,53 @@ window.HazzardPracticeDirectory = (() => {
     }
     return {form,input,showPool:topicList?.showPool};
   }
-  function list(host,questions,{renderRow,prepare,limit=PAGE,current=()=>true}){
+  // One list of question rows, twenty at a time. The directory opens at the top and grows by its button.
+  // A sheet passes the row it is on (around) and its scrolling box (scroller): the list opens on the rows
+  // around that one and brings twenty more whenever the reader scrolls near either end.
+  function list(host,questions,{renderRow,prepare,limit=PAGE,current=()=>true,around=-1,scroller}){
     const entries=element('ul','directory-list'),more=element('button','directory-more','Show more questions');
-    more.type='button';more.hidden=true;
+    const earlier=element('button','directory-more','Show earlier questions');
+    more.type=earlier.type='button';more.hidden=earlier.hidden=true;
     host.replaceChildren(entries,more);
-    let count=0;
-    async function append(size){
-      const batch=questions.slice(count,count+size);
-      more.disabled=true;
+    let first=around<0?0:Math.max(0,Math.min(around-(limit>>1)+1,questions.length-limit)),count=first,busy=false;
+    if(first)entries.before(earlier);
+    const failed=new Set();
+    async function add(size,before){
+      if(busy)return false;
+      const from=before?Math.max(0,first-size):count,batch=questions.slice(from,before?first:count+size);
+      const button=before?earlier:more;
+      busy=true;button.disabled=true;
       try{
         if(prepare)await prepare(batch);
-        if(!entries.isConnected||!current())return;
-        entries.append(...batch.map(renderRow));
-        count+=batch.length;
-        more.hidden=count>=questions.length;more.textContent='Show more questions';
+        if(!entries.isConnected||!current())return false;
+        const rows=batch.map(renderRow);
+        if(before){
+          // The row he was looking at stays where it is while earlier rows arrive above it.
+          const held=entries.firstElementChild,top=held?.getBoundingClientRect().top;
+          entries.prepend(...rows);first=from;
+          const moved=held&&scroller?held.getBoundingClientRect().top-top:0;
+          if(Math.abs(moved)>.5)scroller.scrollTop+=moved;
+        }else{entries.append(...rows);count+=batch.length;}
+        earlier.hidden=first<=0;more.hidden=count>=questions.length;
+        button.textContent=before?'Show earlier questions':'Show more questions';
+        failed.delete(button);
+        return true;
       }catch{
-        more.hidden=false;more.textContent='Try again';
-      }finally{more.disabled=false;}
+        button.hidden=false;button.textContent='Try again';failed.add(button);
+        return false;
+      }finally{busy=false;button.disabled=false;}
     }
-    more.onclick=()=>append(PAGE);
-    return append(limit);
+    function near(){
+      if(busy||!entries.isConnected||!entries.childElementCount)return;
+      const reach=3*entries.scrollHeight/entries.childElementCount;
+      const side=first>0&&!failed.has(earlier)&&scroller.scrollTop<reach?earlier:
+        count<questions.length&&!failed.has(more)&&scroller.scrollHeight-scroller.scrollTop-scroller.clientHeight<reach?more:null;
+      if(side)add(PAGE,side===earlier).then(done=>{if(done)near();});
+    }
+    more.onclick=()=>add(PAGE);
+    earlier.onclick=()=>add(PAGE,true);
+    if(scroller)scroller.onscroll=near;
+    return add(limit);
   }
   function restoreFilters(chapter,params,prior){
     const state=filterState(params,prior||{});

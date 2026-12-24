@@ -111,7 +111,7 @@ body.mark-bar-open #mcqViewport {padding-bottom:0}
 .point-badge[data-ink="green"] {color:var(--underline-red);background:var(--surface);border-color:var(--underline-red)}
 .edition-note {margin-block:var(--s2);border-block:1px solid var(--rule)}
 .edition-note>summary {padding:8px 4px;min-height:44px;align-content:center;cursor:pointer;font:600 var(--type-label)/1.35 var(--ui);color:var(--accent)}
-.edition-note>.note {margin:0 0 8px;padding:4px;border:0}
+.edition-note>.note {margin:0 0 8px;padding:4px 0;border:0}
 
 #chapterHeader.is-collapsed {visibility:hidden;}
 body:not(:has(#mcqViewport:not([hidden]),:is(#readerUpdateButton,#readerUpdateProgress):not([hidden]))) #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
@@ -229,12 +229,13 @@ body>#markUndoToast[data-place="top"]:not([hidden]){bottom:auto;top:calc(var(--v
 @media(max-width:280px){
   #bottomSlot #appTabs button,#bottomSlot #appTabs button>span{font-size:var(--type-small);white-space:normal;line-height:1.05}
 }
-.mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:.7em;margin-block:.7em}
+/* Saved words of an earlier version keep the full line as every boxed block does (css/content-blocks.css): the bar and its inset lie in the gutter. */
+.mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:var(--reading-inset);margin-block:.7em;margin-inline-start:calc(-1 * var(--reading-inset) - 2px)}
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}
 .mcq-explanation [data-prior-excerpt] [data-marked]{background:var(--mark-colour);color:var(--hl-ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;color:var(--ink);text-decoration:underline var(--underline-red)}
 #copy>.earlier-text{margin-block:var(--s4);color:var(--muted)}
-#copy>.earlier-text>p{margin:0 0 .7em;padding-inline-start:.7em;border-inline-start:3px solid var(--mark-colour,var(--underline-red));font-size:var(--type-label)}
+#copy>.earlier-text>p{margin:0 0 .7em;margin-inline-start:calc(-1 * var(--reading-inset) - 3px);padding-inline-start:var(--reading-inset);border-inline-start:3px solid var(--mark-colour,var(--underline-red));font-size:var(--type-label)}
 body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-open #desk{display:none}
 
 [data-bidi-edge="both"]{direction:ltr;unicode-bidi:isolate}

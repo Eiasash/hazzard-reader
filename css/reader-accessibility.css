@@ -130,7 +130,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy .read-opening-page-source a.pg::before{content:none}
 #copy p.read-opening-page-source{height:0;margin:0;padding:0;border:0;line-height:0}
 #copy .read-opening-page-label{white-space:nowrap;margin-inline-start:.3em;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
-#copy .note.book-media-caption {border:0;background:transparent;padding:0;color:var(--muted)}
+#copy .note.book-media-caption {border:0;background:transparent;padding:0;margin-inline:0;color:var(--muted)}
 .law-card .exam-count { display:inline-flex; flex-wrap:wrap; align-items:center; }
 .exam-count-list:not([hidden]) { display:flex; flex-direction:column; width:100%; }
 .exam-count-list[hidden] { display:none!important; }
