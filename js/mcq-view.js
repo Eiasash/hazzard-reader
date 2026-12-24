@@ -31,6 +31,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      const attemptParams=new URLSearchParams(params);
      for(const name of ['q','practiceResume','askedTitle','askedRelated','findText'])attemptParams.delete(name);
      attemptParams.sort();
+     // A Notebook note or highlight identifies the landing, not another attempt. Keep old routes readable.
+     const notebookLink=bankMode&&!todayMode&&(params.has('errorNote')||params.has('answerHighlight'));
+     const previousRoute=notebookLink?attemptParams.toString():null;
+     if(notebookLink){attemptParams.delete('errorNote');attemptParams.delete('answerHighlight');}
      const attemptRoute=attemptParams.toString();
      const crossed=mockMode?{
        has:(id,index)=>!!paper?.crossed?.[id]?.[index],
@@ -47,7 +51,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        },
        clear(){if(paper)delete paper.crossed;}
      }:crossouts(()=>weakTopic?'weak:'+weakTopic+':'+(weakSession?.token||params.get('weakRun')||''):
-       attemptRoute+(todayMode?':'+(reviewBatch?.day||HazzardReview.day()):''));
+       attemptRoute+(todayMode?':'+(reviewBatch?.day||HazzardReview.day()):''),previousRoute);
      const directoryRun=!mockMode&&!todayMode&&params.has('startPractice');
     let preferredVariant=params.get('q');
      const bonusMode=todayMode&&params.get('bonus')==='1';

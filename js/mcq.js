@@ -5,18 +5,22 @@ window.HazzardMCQ = (() => {
   const isProseRange=(...args)=>HazzardChapterContent.isProseRange(...args);
   const proseWalker=(...args)=>HazzardChapterContent.proseWalker(...args);
   // The attempt keeps its existing device-local cross-out records.
-  function crossouts(scope){
+  function crossouts(scope,previousRoute){
     const key='hazzard-attempt-crossouts-v1';
+    const previous=previousRoute&&HazzardScreenResume.get(previousRoute,key);
     let active,options={};
     function load(){
       active=scope();
       options=HazzardScreenResume.get(active,key)||{};
     }
     return {
-      has(id,index){if(active!==scope())load();return !!options[id]?.[index];},
+      has(id,index){if(active!==scope())load();return !!(options[id]??previous?.[id])?.[index];},
       toggle(id,index){
         active=scope();
-        options=HazzardScreenResume.update(key,active,40,state=>({...state,[id]:{...state[id],[index]:!state[id]?.[index]}}));
+        options=HazzardScreenResume.update(key,active,40,state=>{
+          const existing=state[id]??previous?.[id];
+          return {...state,[id]:{...existing,[index]:!existing?.[index]}};
+        });
         return options[id][index];
       },
       clear(){load();if(!Object.keys(options).length)return;try{options=HazzardScreenResume.update(key,active,40,()=>({}));}catch{}}
