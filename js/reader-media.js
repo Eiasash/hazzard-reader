@@ -53,14 +53,24 @@ function restoreViewerPlace(place){
   scrollPositions.set(surface,{y:surface.scrollTop,from:surface.scrollTop});
 }
 window.HazzardViewerPlace={capture:captureViewerPlace,restore:restoreViewerPlace,leave:leaveViewer};
+// A restored viewer may have no chapter entry under it. Give Close, Escape and
+// system Back the same destination even after a cold reopen or a tab switch.
+function tableRoute(url,key,value,state){
+  if(url.searchParams.has('savedTable'))return;
+  if(url.searchParams.get(key)===value){
+    const parent=new URL(url);
+    parent.searchParams.delete(key);
+    router.ensureParent(parent);
+    return;
+  }
+  url.searchParams.set(key,value);
+  const {hazzardSnapshot,...current}=history.state||{};
+  router.commitUI(url,{...current,...state},false);
+}
 function openZoom(src){
    const record=tableRecords.get(src),isTable=!!record;
    const url=new URL(location.href);
-   if(isTable&&reader.copy.contains(src)&&!url.searchParams.has('savedTable')&&url.searchParams.get('printedTable')!==record.tableId){
-     url.searchParams.set('printedTable',record.tableId);
-     const {hazzardSnapshot,...state}=history.state||{};
-     router.commitUI(url,{...state,hazzardZoom:1,printedZoom:null},false);
-   }
+   if(isTable&&reader.copy.contains(src))tableRoute(url,'printedTable',record.tableId,{hazzardZoom:1,printedZoom:null});
    printedZoomId=isTable?record.tableId:null;zoomEntry=null;
    if(zoom.open)zoom.close();
    zoomPlace=captureViewerPlace(src);
@@ -103,10 +113,8 @@ function closeZoom(fromPop){
    zoom.close();zPtr.clear();printedZoomId=null;
    restoreViewerPlace(place);
   if(!fromPop&&!closeSavedTableRoute()){
-    if(history.state?.hazzardZoom){zoomEntryClosing=zoomEntry===location.href;history.back();}
-    else if(new URL(location.href).searchParams.has('printedTable')){
-      const url=new URL(location.href);url.searchParams.delete('printedTable');
-      router.go(url,{replace:true});
+    if(history.state?.hazzardZoom||new URL(location.href).searchParams.has('printedTable')){
+      zoomEntryClosing=zoomEntry===location.href;history.back();
     }
   }
 }
@@ -592,11 +600,7 @@ function rememberTable(){
 }
 function showTable(table){
    const url=new URL(location.href),position=[...reader.copy.querySelectorAll('table')].indexOf(table);
-   if(position>=0&&!url.searchParams.has('savedTable')&&url.searchParams.get('table')!==String(position)){
-     url.searchParams.set('table',position);
-     const {hazzardSnapshot,...state}=history.state||{};
-     router.commitUI(url,{...state,readerTable:true,tableVisit:null},false);
-   }
+   if(position>=0)tableRoute(url,'table',String(position),{tableVisit:null});
    tablePlace=captureViewerPlace(table);
   if(!tableDialog){
      tableDialog=document.createElement('dialog');tableDialog.id='tableViewer';
