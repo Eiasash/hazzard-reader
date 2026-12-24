@@ -102,7 +102,7 @@ self.HazzardHealth = (() => {
   function current(){
     try{return context?.()||{};}catch{return {};}
   }
-  const reasons=['Wrong offline file list','Missing offline file','Invalid offline file','Hash mismatch','Update incomplete','Offline repair timed out','Offline repair cancelled','Update did not activate','Update download timed out','Offline download interrupted','Failed to fetch','Failed to register a ServiceWorker','Release changed','Download failed','Network request failed','HTTP error','ResizeObserver loop','Script error','An offline download is already running in another tab'];
+  const reasons=['Wrong offline file list','Missing offline file','Invalid offline file','Hash mismatch','Update incomplete','Offline download interrupted','Failed to fetch','Failed to register a ServiceWorker','Release changed','Download failed','Network request failed','HTTP error','ResizeObserver loop','Script error','An offline download is already running in another tab'];
   // Only worker install errors carry messages. Keep known browser/installer
   // diagnostics, never arbitrary exception strings or request parameters.
   const installMessages=[...reasons,'Invalid offline pack','Incomplete offline pack index',

@@ -367,8 +367,6 @@ self.addEventListener('install', event => {
         }
       });
       await trace('update ready',{ready:true});
-      // Workers before v50 had no explicit update button.
-      if ((await caches.keys()).includes('hazzard-shell-v49-r1')) await self.skipWaiting();
     } else {
       await prepareCoreShell(scope);
       activationMethod='initial installation';
