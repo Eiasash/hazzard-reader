@@ -56,7 +56,12 @@ window.HazzardPlan = (() => {
   }
   const day = (at = Date.now()) => HazzardReview.day(at);
   const daysBetween = (from, to) => Math.round((Date.parse(to + 'T12:00:00Z') - Date.parse(from + 'T12:00:00Z')) / 86400000);
-  function examDate() { return safeRead()?.examDate || null; }
+  function examDate() {
+    // Read only the date from storage's validated copy. A caller editing
+    // notes or a timer still gets its own copy from read().
+    try { return HazzardStorage.readStudy(KEY, empty, true).examDate || null; }
+    catch { return null; }
+  }
   // Days left returns 0 on exam day; null when no date is set or the exam is past.
   function daysLeft(now = Date.now()) {
     const exam = examDate(); if (!exam) return null;

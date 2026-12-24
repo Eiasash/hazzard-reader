@@ -122,7 +122,7 @@ window.HazzardStorage = (() => {
   if(!valid)throw new Error('This backup contains unreadable notebook data. Nothing was restored.');
 }
   const validatedRaw=new Map();
-  const studyKeys=new Set([HazzardMCQ.KEY,HazzardReview.KEY,HazzardMCQ.LOG_KEY]);
+  const studyKeys=new Set([HazzardMCQ.KEY,HazzardReview.KEY,HazzardMCQ.LOG_KEY,HazzardPlan.KEY]);
   const studyValues=new Map();
   function invalidateStudyValues(key){
     if(key!=null){
