@@ -496,7 +496,7 @@ window.HazzardStorage = (() => {
     if(cause!==undefined)try{HazzardHealth.error('storage '+source,cause);}catch{}
     errors[source]=message||'';notify();
   }
-  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'Phone storage is full, so automatic snapshots are paused. Save a backup file, then free space.':
+  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'The browser has no room for another automatic copy. Save a backup file now. Keep the reader data when freeing space.':
     'The automatic snapshot could not be saved. Your notebook is still on this phone; save a backup file to be safe.';
   // Storage-full reaches the reader as one plain sentence; name and cause are kept for checks and logs.
   function storageFull(error){
