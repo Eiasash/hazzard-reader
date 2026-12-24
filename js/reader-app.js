@@ -19,7 +19,7 @@ const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // screen's place lives in its history entry (the set's order, question and answers given; the list behind a question
 // opened from a link), which an app kill loses, so the record keeps those entries too and a plain reopen puts them back:
 // the same set, question and answers.
-const SCREEN_STATE=['practiceSet','linkedSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
+const SCREEN_STATE=['practiceSet','linkedSet','directorySession','sessionView','savedQuestionIds','savedDrill','reviewView','todaySession','bonusBatch','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
 function savedScreenState(screen){
   const state=screen?.state;
   return state&&typeof state==='object'?Object.fromEntries(SCREEN_STATE.filter(k=>Object.hasOwn(state,k)).map(k=>[k,state[k]])):{};
