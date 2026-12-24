@@ -377,7 +377,8 @@ function landOnMatch(target,block){
 async function revealSearch(payload,url){
   let target;try{target=JSON.parse(payload);}catch{return false;}
   if(typeof target?.q!=='string'||!target.q||typeof target.excerpt!=='string'||!target.excerpt)return false;
-  const root=host.copy;
+  const syllabus=panel.open&&panel.dataset.currentPane==='syllabus';
+  const root=syllabus?$('#syllabusContent'):host.copy;
   const expected=target.excerpt.toLowerCase(),query=target.q.toLowerCase();
   const offset=Number.isInteger(target.offset)?target.offset:expected.indexOf(query);
   if(offset<0)return false;
@@ -396,12 +397,18 @@ async function revealSearch(payload,url){
   }
   if(!best)return false;
   const {block,at}=best;
-  if(HazzardRevisionFocus.hides(block))HazzardRevisionFocus.sync(!!block.closest('[data-reading-quick-only]'));
-  HazzardStudyPage.reveal(block);
-  await root._abbrReady;
-  if(host.copy!==root||!block.isConnected||location.href!==url.href)return true;
+  if(!syllabus){
+    if(HazzardRevisionFocus.hides(block))HazzardRevisionFocus.sync(!!block.closest('[data-reading-quick-only]'));
+    HazzardStudyPage.reveal(block);
+    await root._abbrReady;
+    if(host.copy!==root)return true;
+  }
+  if(!block.isConnected||location.href!==url.href)return true;
   const map=blockTextMap(block),range=mappedRange(map,at,query.length);
-  await landOnMatch(range||block,block);
+  if(syllabus){
+    block.scrollIntoView({block:'center',behavior:'instant'});
+    if(range&&CSS.highlights)CSS.highlights.set('page-find-current',new Highlight(range));
+  }else await landOnMatch(range||block,block);
   if(range)setTimeout(()=>{if(CSS.highlights?.get('page-find-current')?.has(range))CSS.highlights.delete('page-find-current');},3500);
   return true;
 }
@@ -1588,7 +1595,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     closeMark, paintFlashcardMarks, readEditableStore, clearEraseMode, readerInputState, bindInput,
     resyncHighlights, disclosureKeyMap, restoredFolds, setReadingFold, isRevisionFold, isStudyCheck,
     studyCheckScreen, restoreStudyChecks, restoreRevisionDisclosures, captureReadingDisclosures, restoreOpenDisclosures, currentPlace,
-    storedSheetFields, showResumeNotice, placeUnit, goToPlace, landAtRoute, bindChapterSections,
+    storedSheetFields, showResumeNotice, placeUnit, goToPlace, landAtRoute, revealSearch, bindChapterSections,
     openingBookTail, appendBookTail, differentLesson, loadArticle, get rangeMarks(){return rangeMarks;}, get unplacedRanges(){return unplacedRanges;},
     get activeMark(){return activeMark;}
   };

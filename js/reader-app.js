@@ -1320,7 +1320,7 @@ function wordStart(text,q,from=0){
   while((at=lower.indexOf(q,at))!==-1){if(at===0||!/[\p{L}\p{N}\p{M}_]/u.test(lower[at-1]))return at;at+=1}return -1;
 }
 function blockTextMap(block){
-  const walker=HazzardChapterContent.proseWalker(block,{acceptNode:n=>n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const walker=HazzardChapterContent.proseWalker(block,{acceptNode:n=>n.parentElement.closest(HazzardChapterContent.searchMetadata+',button')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
   let text='',points=[],node,space=false;
   while(node=walker.nextNode())for(let i=0;i<node.length;i++){const c=node.data[i],blank=/\s/.test(c);if(blank&&space)continue;text+=blank?' ':c;points.push({node,offset:i});space=blank}
   return {text,points};
@@ -2697,7 +2697,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(books&&launchParams.has('cardSource'))modules.push(scripts(['flashcard-reading','flashcards']));
   if(pane==='flashcards')modules.push(scripts(['chapter-content','flashcard-reading','set-complete','flashcards']));
   if(pane==='backup'||pane==='tools'||settingsParts.has(pane))modules.push(loadBackup());
-  if(pane==='syllabus')modules.push(scripts(['chapter-content']));
+  if(pane==='syllabus')modules.push(scripts(['chapter-content']),loadReadingTools());
   if((books||questions)&&wideReader.matches)modules.push(loadCompanion());
   if(modules.length&&!await waitForView(Promise.all(modules)))return;
   if(!isCurrent())return;
@@ -2730,6 +2730,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(!await waitForView(surfaceReady,closeStatistics))return;
   }else await surfaceReady;
   if(!isCurrent())return;
+  if(panelName==='syllabus'&&url.hash.startsWith('#search-')&&!back){
+    await readingTools.revealSearch(routeAnchor(url).slice(7),url);
+    if(!isCurrent())return;
+  }
   const revisionFocus=!opensOnHome&&!stats&&!panelName&&currentMode==='study'&&showShort&&!copy.dataset.notLoaded;
   HazzardRevisionFocus.sync(revisionFocus);
   if(!opensOnHome&&!stats){

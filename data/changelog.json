@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v995",
+      "date": "2026-12-25",
+      "changes": [
+        "Sections follows the line you are reading. Subsections are indented and Asked links have more space.",
+        "Book opens at your saved place. Source links mark the passage, including the Rockwood Frailty Index in Frailty.",
+        "Search can take you to the matching reference or syllabus entry."
+      ]
+    },
+    {
       "version": "v994",
       "date": "2026-12-25",
       "changes": [
