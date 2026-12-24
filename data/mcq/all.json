@@ -825000,5 +825000,4697 @@
         "/p"
       ]
     }
+  },
+  {
+    "id": "mcq-27efb20732667e19f726bbe8",
+    "sourceIndex": 45665,
+    "kind": "practice",
+    "q": "An 84-year-old woman is referred for three weeks of leg redness. Both shins are itchy, red, scaly and crusted, equally on the two sides, with brown discoloration above the ankles. She has no fever, and foot pulses are strong. What is the best treatment?",
+    "o": [
+      "Intravenous cefazolin with leg elevation",
+      "Moisturizer with fewer hot baths",
+      "Oral prednisone with cool compresses",
+      "Firm compression with a topical steroid"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Symmetrical, itchy, scaling redness of both lower legs is stasis dermatitis, treated with leg elevation and compression stockings of at least 30 to 40 mm Hg.**\n\n**A. Intravenous cefazolin with leg elevation.** Symmetrical, bilateral involvement makes stasis dermatitis more likely than cellulitis. An antibiotic would be right if one leg alone were affected, which may represent cellulitis.\n**B. Moisturizer with fewer hot baths.** Moisturizer and less bathing treat asteatotic eczema, which shows fine cracks and scale on very dry shins. Overbathing and harsh soaps make that eczema worse, but her disease comes from the veins.\n**C. Oral prednisone with cool compresses.** Oral prednisone is for contact dermatitis that requires systemic therapy. It would be right if a widespread, blistering reaction had followed a new ointment or plant contact.\n**D. Firm compression with a topical steroid.** Compression with a gradient of at least 30 to 40 mm Hg treats the venous cause. A mid-potency topical glucocorticoid or an emollient treats the inflamed skin.\n\nTrap: Intravenous cefazolin is tempting because acutely inflamed, crusted stasis dermatitis is easily confused with cellulitis.\n\nReference · Harrison 22e, Ch. 60, pp. 384–385.",
+    "ref": "Harrison 22e, Ch. 60, pp. 384–385",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch60",
+    "chapterTitle": "Harrison 22e ch. 60 – Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 60, pp. 384–385",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps-2412",
+      "changedAt": "2026-12-24T20:05:09+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous cefazolin with leg elevation.** Symmetrical, bilateral involvement makes stasis dermatitis more likely than cellulitis. An antibiotic would be right if one leg alone were affected, which may represent cellulitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Moisturizer with fewer hot baths.** Moisturizer and less bathing treat asteatotic eczema, which shows fine cracks and scale on very dry shins. Overbathing and harsh soaps make that eczema worse, but her disease comes from the veins."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral prednisone with cool compresses.** Oral prednisone is for contact dermatitis that requires systemic therapy. It would be right if a widespread, blistering reaction had followed a new ointment or plant contact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Firm compression with a topical steroid.** Compression with a gradient of at least 30 to 40 mm Hg treats the venous cause. A mid-potency topical glucocorticoid or an emollient treats the inflamed skin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symmetrical, itchy, scaling redness of both lower legs is stasis dermatitis, treated with leg elevation and compression stockings of at least 30 to 40 mm Hg.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous cefazolin is tempting because acutely inflamed, crusted stasis dermatitis is easily confused with cellulitis.\n\nReference · Harrison 22e, Ch. 60, pp. 384–385."
+      }
+    ]
+  },
+  {
+    "id": "mcq-89b5b07103ba5e1261e21dac",
+    "sourceIndex": 45666,
+    "kind": "practice",
+    "q": "An 80-year-old woman has had a pulmonary embolism with thigh vein thrombosis, and heparin was started yesterday. Blood pressure is 128/70 mm Hg. A duodenal ulcer is now bleeding, and two endoscopic attempts have not stopped it. Heparin is held. What should be done about the thrombosis?",
+    "o": [
+      "Subcutaneous fondaparinux",
+      "Systemic thrombolysis",
+      "Oral apixaban",
+      "Vena cava filter"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Active bleeding that precludes anticoagulation is one of the two principal indications for an inferior vena cava filter in venous thromboembolism.**\n\n**A. Subcutaneous fondaparinux.** Fondaparinux is itself an anticoagulant, and her bleeding rules anticoagulants out for now. It would be right if she had suspected or proven heparin-induced thrombocytopenia without bleeding.\n**B. Systemic thrombolysis.** Thrombolysis is added when the embolism causes hypotension, and her blood pressure is normal. It would be right if she were in shock from the embolism and not bleeding.\n**C. Oral apixaban.** Apixaban alone can treat an embolism from the first day, but not during active bleeding. It would be right if she were stable and had no bleeding.\n**D. Vena cava filter.** The filter usually prevents a further embolism while anticoagulants cannot be given. A retrievable filter is preferred to a permanent one in most situations.\n\nTrap: An oral anticoagulant seems gentler than heparin, but active bleeding precludes every anticoagulant, and that is when a filter is indicated.\n\nReference · Harrison 22e, Ch. 290, pp. 2162–2163, and Ch. 123, p. 953.",
+    "ref": "Harrison 22e, Ch. 290, pp. 2162–2163, and Ch. 123, p. 953",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch290",
+    "chapterTitle": "Harrison 22e ch. 290 – Deep-Venous Thrombosis and Pulmonary Thromboembolism",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 290, pp. 2162–2163, and Ch. 123, p. 953",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps-2412",
+      "changedAt": "2026-12-24T20:05:09+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Subcutaneous fondaparinux.** Fondaparinux is itself an anticoagulant, and her bleeding rules anticoagulants out for now. It would be right if she had suspected or proven heparin-induced thrombocytopenia without bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Systemic thrombolysis.** Thrombolysis is added when the embolism causes hypotension, and her blood pressure is normal. It would be right if she were in shock from the embolism and not bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral apixaban.** Apixaban alone can treat an embolism from the first day, but not during active bleeding. It would be right if she were stable and had no bleeding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vena cava filter.** The filter usually prevents a further embolism while anticoagulants cannot be given. A retrievable filter is preferred to a permanent one in most situations."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Active bleeding that precludes anticoagulation is one of the two principal indications for an inferior vena cava filter in venous thromboembolism.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An oral anticoagulant seems gentler than heparin, but active bleeding precludes every anticoagulant, and that is when a filter is indicated.\n\nReference · Harrison 22e, Ch. 290, pp. 2162–2163, and Ch. 123, p. 953."
+      }
+    ]
+  },
+  {
+    "id": "mcq-54394cf0f33a709acee6a695",
+    "sourceIndex": 45667,
+    "kind": "practice",
+    "q": "An 82-year-old man with atrial fibrillation needs emergency surgery for a perforated bowel. He took his anticoagulant 3 hours ago, and nobody knows its name. Activated partial thromboplastin time is 71 seconds (upper limit 35), and anti-factor Xa activity is undetectable. Which agent should reverse the anticoagulant?",
+    "o": [
+      "Idarucizumab",
+      "Andexanet alfa",
+      "Prothrombin complex concentrate",
+      "Vitamin K"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A long activated partial thromboplastin time without anti-factor Xa activity points to dabigatran, and idarucizumab is its reversal agent before urgent surgery.**\n\n**A. Idarucizumab.** The activated partial thromboplastin time screens for dabigatran, and the prothrombin time for factor Xa inhibitors. Idarucizumab is licensed for patients on dabigatran who require urgent surgery or intervention.\n**B. Andexanet alfa.** Andexanet reverses rivaroxaban and apixaban, and undetectable anti-factor Xa activity excludes them. It is often reserved for life-threatening bleeds such as intracranial hemorrhage on those drugs.\n**C. Prothrombin complex concentrate.** The four-factor concentrate contains the vitamin K-dependent clotting proteins that warfarin depletes, so it would be right beside vitamin K for serious bleeding on warfarin.\n**D. Vitamin K.** Vitamin K administration is of no benefit against a direct oral anticoagulant. It would be right, by slow intravenous infusion, for serious bleeding with a raised ratio on warfarin.\n\nTrap: Prothrombin complex concentrate is the familiar emergency choice, but the laboratory pattern identifies dabigatran, which has its own rapid reversal agent.\n\nReference · Harrison 22e, Ch. 123, pp. 952–954.",
+    "ref": "Harrison 22e, Ch. 123, pp. 952–954",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, pp. 952–954",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps-2412",
+      "changedAt": "2026-12-24T20:05:09+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Idarucizumab.** The activated partial thromboplastin time screens for dabigatran, and the prothrombin time for factor Xa inhibitors. Idarucizumab is licensed for patients on dabigatran who require urgent surgery or intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Andexanet alfa.** Andexanet reverses rivaroxaban and apixaban, and undetectable anti-factor Xa activity excludes them. It is often reserved for life-threatening bleeds such as intracranial hemorrhage on those drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Prothrombin complex concentrate.** The four-factor concentrate contains the vitamin K-dependent clotting proteins that warfarin depletes, so it would be right beside vitamin K for serious bleeding on warfarin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Vitamin K.** Vitamin K administration is of no benefit against a direct oral anticoagulant. It would be right, by slow intravenous infusion, for serious bleeding with a raised ratio on warfarin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A long activated partial thromboplastin time without anti-factor Xa activity points to dabigatran, and idarucizumab is its reversal agent before urgent surgery.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prothrombin complex concentrate is the familiar emergency choice, but the laboratory pattern identifies dabigatran, which has its own rapid reversal agent.\n\nReference · Harrison 22e, Ch. 123, pp. 952–954."
+      }
+    ]
+  },
+  {
+    "id": "mcq-31afa36dbbb04bc3af37e848",
+    "sourceIndex": 45668,
+    "kind": "practice",
+    "q": "Warfarin-induced skin necrosis is associated with deficiency of which protein?",
+    "o": [
+      "Antithrombin",
+      "Protein C",
+      "Factor XI",
+      "Factor XII"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Warfarin-induced skin necrosis occurs in patients with congenital or acquired deficiency of protein C or protein S, whose levels fall precipitously when warfarin is started.**\n\n**A. Antithrombin.** Antithrombin deficiency leads to a lifelong predisposition to venous thromboembolism, not to skin necrosis on warfarin. Antithrombin is the protein whose activity heparin accelerates.\n**B. Protein C.** Its rapid fall removes a natural anticoagulant before warfarin has lowered factor X and prothrombin. The result is thrombosis in the skin, usually 2 to 5 days after the first dose.\n**C. Factor XI.** Deficiency of this factor causes bleeding, typically after surgery or trauma, and is highly prevalent in Ashkenazi and Iraqi Jews.\n**D. Factor XII.** Deficiency of this factor prolongs the activated partial thromboplastin time but causes no bleeding or necrosis.\n\nTrap: Antithrombin deficiency also causes thrombosis, but in the veins and for life, while the skin lesions follow a sudden fall in protein C or S.\n\nReference · Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162.",
+    "ref": "Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps-2412",
+      "changedAt": "2026-12-24T20:05:09+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Antithrombin.** Antithrombin deficiency leads to a lifelong predisposition to venous thromboembolism, not to skin necrosis on warfarin. Antithrombin is the protein whose activity heparin accelerates."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Protein C.** Its rapid fall removes a natural anticoagulant before warfarin has lowered factor X and prothrombin. The result is thrombosis in the skin, usually 2 to 5 days after the first dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Factor XI.** Deficiency of this factor causes bleeding, typically after surgery or trauma, and is highly prevalent in Ashkenazi and Iraqi Jews."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Factor XII.** Deficiency of this factor prolongs the activated partial thromboplastin time but causes no bleeding or necrosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Warfarin-induced skin necrosis occurs in patients with congenital or acquired deficiency of protein C or protein S, whose levels fall precipitously when warfarin is started.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Antithrombin deficiency also causes thrombosis, but in the veins and for life, while the skin lesions follow a sudden fall in protein C or S.\n\nReference · Harrison 22e, Ch. 123, p. 952; Ch. 69, p. 470; Ch. 121, p. 932; Ch. 290, p. 2162."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-0bf62d2467eff3f6afa258a9",
+    "sourceIndex": 45669,
+    "kind": "practice",
+    "q": "Which antibiotic is the safest choice for pneumonia in a patient with myasthenia gravis?",
+    "o": [
+      "Levofloxacin",
+      "Amikacin",
+      "Azithromycin",
+      "Ceftriaxone"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**In myasthenia gravis, aminoglycoside, quinolone and macrolide antibiotics can worsen weakness, so a drug outside these classes, such as ceftriaxone, is preferred.**\n\n**A. Levofloxacin.** Levofloxacin is a quinolone, a class that can exacerbate myasthenic weakness. Without myasthenia, a fluoroquinolone alone would be an option for early hospital-acquired pneumonia.\n**B. Amikacin.** Amikacin is an aminoglycoside, and in very large doses such drugs can weaken even normal people. Without myasthenia, it would be an option beside an antipseudomonal drug in Pseudomonas pneumonia.\n**C. Azithromycin.** Azithromycin is a macrolide, the third class that can bring on an exacerbation. Without myasthenia, it is the usual partner of a beta-lactam in community-acquired pneumonia.\n**D. Ceftriaxone.** Ceftriaxone is a cephalosporin, which is not among the classes known to exacerbate myasthenia. It is a recommended drug for pneumonia in older adults.\n\nTrap: Azithromycin is tempting because it is routinely added in community-acquired pneumonia, but macrolides can worsen myasthenia.\n\nReference · Harrison 22e, Ch. 459, p. 3627; Hazzard 8e, Ch. 105, p. 1688.",
+    "ref": "Harrison 22e, Ch. 459, p. 3627; Hazzard 8e, Ch. 105, p. 1688",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch459",
+    "chapterTitle": "Harrison 22e ch. 459 – Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 459, p. 3627; Hazzard 8e, Ch. 105, p. 1688",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps-2412",
+      "changedAt": "2026-12-24T20:05:09+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Levofloxacin.** Levofloxacin is a quinolone, a class that can exacerbate myasthenic weakness. Without myasthenia, a fluoroquinolone alone would be an option for early hospital-acquired pneumonia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Amikacin.** Amikacin is an aminoglycoside, and in very large doses such drugs can weaken even normal people. Without myasthenia, it would be an option beside an antipseudomonal drug in Pseudomonas pneumonia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Azithromycin.** Azithromycin is a macrolide, the third class that can bring on an exacerbation. Without myasthenia, it is the usual partner of a beta-lactam in community-acquired pneumonia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ceftriaxone.** Ceftriaxone is a cephalosporin, which is not among the classes known to exacerbate myasthenia. It is a recommended drug for pneumonia in older adults."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In myasthenia gravis, aminoglycoside, quinolone and macrolide antibiotics can worsen weakness, so a drug outside these classes, such as ceftriaxone, is preferred.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Azithromycin is tempting because it is routinely added in community-acquired pneumonia, but macrolides can worsen myasthenia.\n\nReference · Harrison 22e, Ch. 459, p. 3627; Hazzard 8e, Ch. 105, p. 1688."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-25dca0781092474b7f6441ec",
+    "sourceIndex": 45670,
+    "kind": "practice",
+    "q": "Which two risk factors for dementia were added in the 2024 report of the Lancet Commission?",
+    "o": [
+      "Hearing impairment and hypertension",
+      "Air pollution and social isolation",
+      "Depression and diabetes",
+      "High LDL cholesterol and visual impairment"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024",
+    "explanation": "**The 2024 Lancet Commission added uncorrected visual impairment and high low-density lipoprotein (LDL) cholesterol, bringing the modifiable risk factors to 14.**\n\n**A. Hearing impairment and hypertension.** Hearing impairment and hypertension were already among the factors modelled in the earlier reports. What is new about hearing is stronger evidence that treating the loss lowers the risk.\n**B. Air pollution and social isolation.** Air pollution and social isolation were already modelled, so this pair would be right if the question asked for factors listed before 2024.\n**C. Depression and diabetes.** Depression and diabetes were already in the earlier model. The new evidence is that treating depression may reduce the risk.\n**D. High LDL cholesterol and visual impairment.** Both were added because new, compelling evidence showed that uncorrected visual impairment and high LDL cholesterol are risk factors for dementia.\n\nTrap: Air pollution is the pair that feels recent, but it was already modelled before the 2024 report.\n\nReference · Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024, Key messages, PDF p. 3.",
+    "ref": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024, Key messages, PDF p. 3",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024",
+      "locator": "Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024, Key messages, PDF p. 3",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps-2412",
+      "changedAt": "2026-12-24T20:05:09+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hearing impairment and hypertension.** Hearing impairment and hypertension were already among the factors modelled in the earlier reports. What is new about hearing is stronger evidence that treating the loss lowers the risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Air pollution and social isolation.** Air pollution and social isolation were already modelled, so this pair would be right if the question asked for factors listed before 2024."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Depression and diabetes.** Depression and diabetes were already in the earlier model. The new evidence is that treating depression may reduce the risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High LDL cholesterol and visual impairment.** Both were added because new, compelling evidence showed that uncorrected visual impairment and high LDL cholesterol are risk factors for dementia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The 2024 Lancet Commission added uncorrected visual impairment and high low-density lipoprotein (LDL) cholesterol, bringing the modifiable risk factors to 14.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Air pollution is the pair that feels recent, but it was already modelled before the 2024 report.\n\nReference · Livingston et al., Dementia prevention, intervention, and care, The Lancet 2024, Key messages, PDF p. 3."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-a376379ab85d259bddec6181",
+    "sourceIndex": 45671,
+    "kind": "practice",
+    "q": "An 82-year-old man started four new drugs within the past year. For three weeks he has had itchy urticarial plaques, and now tense blisters on his groin and the flexor surfaces of his arms. Which drug is the likely trigger?",
+    "o": [
+      "Allopurinol",
+      "Enalapril",
+      "Sitagliptin",
+      "Hydrochlorothiazide"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Itchy urticarial plaques followed by tense blisters are bullous pemphigoid, which dipeptidyl peptidase-4 inhibitors such as sitagliptin can trigger.**\n\n**A. Allopurinol.** Allopurinol is linked to drug-induced hypersensitivity syndrome and Stevens–Johnson syndrome, not to tense blisters on urticarial plaques. It would be the suspect if fever had preceded an extensive rash involving the face.\n**B. Enalapril.** Enalapril is among the drugs most commonly associated with drug-induced pemphigus, the wrong blistering disease for him. It would be the suspect if the blisters were flaccid, with sores in the mouth and denuded skin.\n**C. Sitagliptin.** Tense blisters on urticarial, erythematous skin in an older patient are the picture of bullous pemphigoid. Known triggers include dipeptidyl peptidase-4 inhibitors, furosemide and immune checkpoint inhibitors.\n**D. Hydrochlorothiazide.** Thiazides can induce subacute cutaneous lupus erythematosus. That is a widespread photosensitive eruption, so it would be the suspect if a scaly rash followed sun exposure.\n\nTrap: Enalapril is tempting because it too causes a blistering disease, but that disease is pemphigus, while his tense blisters fit bullous pemphigoid.\n\nReference · Harrison 22e, Ch. 62, pp. 410–412, 414, and Ch. 63, pp. 419–420, 423.",
+    "ref": "Harrison 22e, Ch. 62, pp. 410–412, 414, and Ch. 63, pp. 419–420, 423",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch62",
+    "chapterTitle": "Harrison 22e ch. 62 – Immunologically Mediated Skin Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 62, pp. 410–412, 414, and Ch. 63, pp. 419–420, 423",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Allopurinol.** Allopurinol is linked to drug-induced hypersensitivity syndrome and Stevens–Johnson syndrome, not to tense blisters on urticarial plaques. It would be the suspect if fever had preceded an extensive rash involving the face."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Enalapril.** Enalapril is among the drugs most commonly associated with drug-induced pemphigus, the wrong blistering disease for him. It would be the suspect if the blisters were flaccid, with sores in the mouth and denuded skin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Sitagliptin.** Tense blisters on urticarial, erythematous skin in an older patient are the picture of bullous pemphigoid. Known triggers include dipeptidyl peptidase-4 inhibitors, furosemide and immune checkpoint inhibitors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hydrochlorothiazide.** Thiazides can induce subacute cutaneous lupus erythematosus. That is a widespread photosensitive eruption, so it would be the suspect if a scaly rash followed sun exposure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Itchy urticarial plaques followed by tense blisters are bullous pemphigoid, which dipeptidyl peptidase-4 inhibitors such as sitagliptin can trigger.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Enalapril is tempting because it too causes a blistering disease, but that disease is pemphigus, while his tense blisters fit bullous pemphigoid.\n\nReference · Harrison 22e, Ch. 62, pp. 410–412, 414, and Ch. 63, pp. 419–420, 423."
+      }
+    ]
+  },
+  {
+    "id": "mcq-01b54b2de221856b90405e96",
+    "sourceIndex": 45672,
+    "kind": "practice",
+    "q": "In a nursing home resident, which finding with a new cough calls for immediate physician notification?",
+    "o": [
+      "Respiratory rate of 30 per minute",
+      "Heart rate of 96 per minute",
+      "Systolic pressure of 98 mm Hg",
+      "Oxygen saturation of 92%"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In a resident with new respiratory symptoms, a respiratory rate over 28 per minute calls for immediate notification of the physician.**\n\n**A. Respiratory rate of 30 per minute.** Thirty breaths per minute is over the limit of 28.\n**B. Heart rate of 96 per minute.** A heart rate calls for notification when it is over 100 or under 50 per minute.\n**C. Systolic pressure of 98 mm Hg.** Systolic pressure calls for notification when it is under 90 or over 200 mm Hg.\n**D. Oxygen saturation of 92%.** Oxygen saturation calls for notification when it is under 90%.\n\nTrap: A saturation of 92% looks worrying in a coughing resident, but the limit for immediate notification is under 90%.\n\nReference · Hazzard 8e, Ch. 16, p. 233, Figure 16-3.",
+    "ref": "Hazzard 8e, Ch. 16, p. 233, Figure 16-3",
+    "images": [],
+    "topic": 35,
+    "law": false,
+    "chapter": "16",
+    "chapterTitle": "Institutional Long-Term and Post-Acute Care",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 16, p. 233, Figure 16-3",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Respiratory rate of 30 per minute.** Thirty breaths per minute is over the limit of 28."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Heart rate of 96 per minute.** A heart rate calls for notification when it is over 100 or under 50 per minute."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Systolic pressure of 98 mm Hg.** Systolic pressure calls for notification when it is under 90 or over 200 mm Hg."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oxygen saturation of 92%.** Oxygen saturation calls for notification when it is under 90%."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In a resident with new respiratory symptoms, a respiratory rate over 28 per minute calls for immediate notification of the physician.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A saturation of 92% looks worrying in a coughing resident, but the limit for immediate notification is under 90%.\n\nReference · Hazzard 8e, Ch. 16, p. 233, Figure 16-3."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-46c015418853e66124f7eb1c",
+    "sourceIndex": 45673,
+    "kind": "practice",
+    "q": "Which condition can raise methylmalonic acid without vitamin B12 deficiency?",
+    "o": [
+      "Renal failure",
+      "Low folate",
+      "Low gastric acid",
+      "Ileal disease"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Methylmalonic acid rises in vitamin B12 deficiency but may also be elevated in renal failure, which limits its use as a confirmatory test.**\n\n**A. Renal failure.** In a patient with poor kidney function a high level therefore does not by itself prove deficiency.\n**B. Low folate.** Folate status affects homocysteine, the other secondary test. It would be the answer if the question were about a raised homocysteine.\n**C. Low gastric acid.** Stomach acid helps release the vitamin from food, so low acid raises the level by causing true deficiency.\n**D. Ileal disease.** Ileal disease interferes with reabsorption and leads to true deficiency faster than low intake does.\n\nTrap: Low folate also causes megaloblastic anemia, but of the two secondary tests it is homocysteine that it affects.\n\nReference · Hazzard 8e, Ch. 30, p. 419.",
+    "ref": "Hazzard 8e, Ch. 30, p. 419",
+    "images": [],
+    "topic": 9,
+    "law": false,
+    "chapter": "30",
+    "chapterTitle": "NUTRITION DISORDERS, OBESITY , AND ENTERAL/PARENTERAL ALIMENTATION",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 30, p. 419",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Renal failure.** In a patient with poor kidney function a high level therefore does not by itself prove deficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Low folate.** Folate status affects homocysteine, the other secondary test. It would be the answer if the question were about a raised homocysteine."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Low gastric acid.** Stomach acid helps release the vitamin from food, so low acid raises the level by causing true deficiency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Ileal disease.** Ileal disease interferes with reabsorption and leads to true deficiency faster than low intake does."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Methylmalonic acid rises in vitamin B12 deficiency but may also be elevated in renal failure, which limits its use as a confirmatory test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Low folate also causes megaloblastic anemia, but of the two secondary tests it is homocysteine that it affects.\n\nReference · Hazzard 8e, Ch. 30, p. 419."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-0ad8f299c0d9e806e64092da",
+    "sourceIndex": 45674,
+    "kind": "practice",
+    "q": "Which heel device lowers friction on the skin but leaves the pressure unchanged?",
+    "o": [
+      "Heel suspension boot",
+      "Pillow under the calf",
+      "Padded heel protector",
+      "Foam ring above the ankle"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Heel, ankle and elbow protectors do nothing to reduce or relieve pressure; they are effective only against friction.**\n\n**A. Heel suspension boot.** A suspension device offloads the heel completely, so it does relieve pressure. It is preferable to pillows for long-term use.\n**B. Pillow under the calf.** A pillow under the calf spreads the pressure to the lower leg and frees the heel.\n**C. Padded heel protector.** The protector covers the heel but leaves it resting on the bed.\n**D. Foam ring above the ankle.** Foam rings placed above the ankles elevate the heel off the bed.\n\nTrap: A foam ring above the ankle is as simple as a protector, but it lifts the heel off the bed, whereas under a protector the heel still bears the load.\n\nReference · Hazzard 8e, Ch. 46, pp. 684–685.",
+    "ref": "Hazzard 8e, Ch. 46, pp. 684–685",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 684–685",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Heel suspension boot.** A suspension device offloads the heel completely, so it does relieve pressure. It is preferable to pillows for long-term use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pillow under the calf.** A pillow under the calf spreads the pressure to the lower leg and frees the heel."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Padded heel protector.** The protector covers the heel but leaves it resting on the bed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Foam ring above the ankle.** Foam rings placed above the ankles elevate the heel off the bed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Heel, ankle and elbow protectors do nothing to reduce or relieve pressure; they are effective only against friction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A foam ring above the ankle is as simple as a protector, but it lifts the heel off the bed, whereas under a protector the heel still bears the load.\n\nReference · Hazzard 8e, Ch. 46, pp. 684–685."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-5a57b09974a107c693951184",
+    "sourceIndex": 45675,
+    "kind": "practice",
+    "q": "Which statement about the epidemiology of Parkinson disease is correct?",
+    "o": [
+      "Most cases follow a single inherited mutation.",
+      "Cigarette smoking is associated with a higher risk.",
+      "It is more common in men than in women.",
+      "It is the direct cause of most deaths among patients."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Parkinson disease is about 1.5 times more common in men than in women, perhaps through differences in biological susceptibility.**\n\n**A. Most cases follow a single inherited mutation.** Over 90% of cases are considered sporadic, although inherited forms are increasingly recognized. The inherited forms, dominant or recessive, are the minority, and some show variable penetrance.\n**B. Cigarette smoking is associated with a higher risk.** The association is inverse, as it also is for coffee, high uric acid and estrogen exposure. Pesticides, industrial solvents and manganese are the exposures suggested to associate with a higher risk.\n**C. It is more common in men than in women.** Men have about 1.5 times the frequency seen in women, and in both sexes the risk rises with each decade of life.\n**D. It is the direct cause of most deaths among patients.** In most cases it is not the direct cause of death and is often missing from the death certificate. Deaths are occasionally due to complications of immobility such as aspiration pneumonia, falls and pulmonary embolism.\n\nTrap: Smoking harms almost every organ, so the statement is tempting, but its association with Parkinson disease is consistently inverse.\n\nReference · Hazzard 8e, Ch. 61, pp. 936–937.",
+    "ref": "Hazzard 8e, Ch. 61, pp. 936–937",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "61",
+    "chapterTitle": "Parkinson Disease and Related Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 61, pp. 936–937",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Most cases follow a single inherited mutation.** Over 90% of cases are considered sporadic, although inherited forms are increasingly recognized. The inherited forms, dominant or recessive, are the minority, and some show variable penetrance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cigarette smoking is associated with a higher risk.** The association is inverse, as it also is for coffee, high uric acid and estrogen exposure. Pesticides, industrial solvents and manganese are the exposures suggested to associate with a higher risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". It is more common in men than in women.** Men have about 1.5 times the frequency seen in women, and in both sexes the risk rises with each decade of life."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". It is the direct cause of most deaths among patients.** In most cases it is not the direct cause of death and is often missing from the death certificate. Deaths are occasionally due to complications of immobility such as aspiration pneumonia, falls and pulmonary embolism."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Parkinson disease is about 1.5 times more common in men than in women, perhaps through differences in biological susceptibility.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Smoking harms almost every organ, so the statement is tempting, but its association with Parkinson disease is consistently inverse.\n\nReference · Hazzard 8e, Ch. 61, pp. 936–937."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-81aa6b15e45e2c3673d9c9a4",
+    "sourceIndex": 45676,
+    "kind": "practice",
+    "q": "With which antiseizure drug can a small dose increase cause marked toxicity because of nonlinear kinetics?",
+    "o": [
+      "Phenytoin",
+      "Carbamazepine",
+      "Levetiracetam",
+      "Oxcarbazepine"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Phenytoin has nonlinear kinetics: a small dose increase above the usual maintenance dose can bring on marked toxicity.**\n\n**A. Phenytoin.** This is one of the main causes of acute phenytoin toxicity, with dizziness, diplopia and ataxia.\n**B. Carbamazepine.** Carbamazepine follows first-order pharmacokinetics, so dose, serum level and toxicity rise in a linear relationship. It is the drug that would fit if the question asked for a predictable response to a dose change.\n**C. Levetiracetam.** Levetiracetam stands out for something else: it has no known clinically relevant drug interactions, which suits the elderly.\n**D. Oxcarbazepine.** Oxcarbazepine has fewer drug interactions than carbamazepine, which is a different advantage.\n\nTrap: Carbamazepine is also an old drug whose level is measured, but its kinetics are first-order, so a small step in dose gives a small step in level.\n\nReference · Harrison 22e, Ch. 436, pp. 3420, 3423.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3420, 3423",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, pp. 3420, 3423",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Phenytoin.** This is one of the main causes of acute phenytoin toxicity, with dizziness, diplopia and ataxia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Carbamazepine.** Carbamazepine follows first-order pharmacokinetics, so dose, serum level and toxicity rise in a linear relationship. It is the drug that would fit if the question asked for a predictable response to a dose change."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Levetiracetam.** Levetiracetam stands out for something else: it has no known clinically relevant drug interactions, which suits the elderly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oxcarbazepine.** Oxcarbazepine has fewer drug interactions than carbamazepine, which is a different advantage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Phenytoin has nonlinear kinetics: a small dose increase above the usual maintenance dose can bring on marked toxicity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Carbamazepine is also an old drug whose level is measured, but its kinetics are first-order, so a small step in dose gives a small step in level.\n\nReference · Harrison 22e, Ch. 436, pp. 3420, 3423."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-1ec0bb834b548f78bacfe640",
+    "sourceIndex": 45677,
+    "kind": "practice",
+    "q": "A 76-year-old woman with hypertension takes sertraline, hydrochlorothiazide, bisoprolol and amlodipine. Last week a wasp sting caused hives, wheezing and collapse, and she now carries an epinephrine injector. Sodium is 133 mmol/L (lower limit 135), as it was last year. Which of her drugs most needs to be replaced?",
+    "o": [
+      "The antidepressant",
+      "The thiazide",
+      "The beta blocker",
+      "The calcium channel blocker"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A beta blocker may blunt the response to epinephrine, so another antihypertensive may be considered in a patient at high risk of needing it in an emergency.**\n\n**A. The antidepressant.** Sertraline can cause hyponatremia, but hers is mild and unchanged for a year. It would be the one to replace if her sodium had fallen since it was started.\n**B. The thiazide.** Thiazides can cause photosensitivity, so this drug would be the one to replace if a rash appeared on sun-exposed skin.\n**C. The beta blocker.** Epinephrine relieves anaphylaxis through both alpha and beta receptors, and bisoprolol blocks the beta part. She takes it for hypertension, so another drug can take its place.\n**D. The calcium channel blocker.** Amlodipine does not act on the receptors that epinephrine needs, and she has no side effect from it. It would be reduced or replaced if troublesome peripheral edema had developed.\n\nTrap: The mildly low sodium draws attention to the thiazide and sertraline, but only the beta blocker weakens the rescue treatment she now depends on.\n\nReference · Harrison 22e, Ch. 364, p. 2813, Ch. 63, p. 420, and Ch. 288, p. 2143; Hazzard 8e, Ch. 60, p. 929.",
+    "ref": "Harrison 22e, Ch. 364, p. 2813, Ch. 63, p. 420, and Ch. 288, p. 2143; Hazzard 8e, Ch. 60, p. 929",
+    "images": [],
+    "topic": 51,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch364",
+    "chapterTitle": "Harrison 22e ch. 364 – Anaphylaxis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 364, p. 2813, Ch. 63, p. 420, and Ch. 288, p. 2143; Hazzard 8e, Ch. 60, p. 929",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The antidepressant.** Sertraline can cause hyponatremia, but hers is mild and unchanged for a year. It would be the one to replace if her sodium had fallen since it was started."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The thiazide.** Thiazides can cause photosensitivity, so this drug would be the one to replace if a rash appeared on sun-exposed skin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The beta blocker.** Epinephrine relieves anaphylaxis through both alpha and beta receptors, and bisoprolol blocks the beta part. She takes it for hypertension, so another drug can take its place."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The calcium channel blocker.** Amlodipine does not act on the receptors that epinephrine needs, and she has no side effect from it. It would be reduced or replaced if troublesome peripheral edema had developed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A beta blocker may blunt the response to epinephrine, so another antihypertensive may be considered in a patient at high risk of needing it in an emergency.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The mildly low sodium draws attention to the thiazide and sertraline, but only the beta blocker weakens the rescue treatment she now depends on.\n\nReference · Harrison 22e, Ch. 364, p. 2813, Ch. 63, p. 420, and Ch. 288, p. 2143; Hazzard 8e, Ch. 60, p. 929."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3c9479c7a0cb9e60b52c92e3",
+    "sourceIndex": 45678,
+    "kind": "practice",
+    "q": "A 78-year-old woman has had four attacks of lip and tongue swelling this year. Each lasted two days, with crampy abdominal pain but no itch or wheals. She has taken enalapril for six years. Complement C4 is low between attacks. No relative is affected. What is the most likely cause?",
+    "o": [
+      "Reaction to enalapril",
+      "Acquired C1 inhibitor deficiency",
+      "Chronic spontaneous urticaria",
+      "Repeated food allergy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Swelling without itch or wheals points to bradykinin, and a low C4 between attacks points to C1 inhibitor deficiency rather than to the angiotensin-converting enzyme (ACE) inhibitor.**\n\n**A. Reaction to enalapril.** An ACE inhibitor causes the same picture by delaying the breakdown of bradykinin. It would be the cause if complement were normal, because it is C1 inhibitor deficiency that depletes C4.\n**B. Acquired C1 inhibitor deficiency.** The acquired form looks like the hereditary one but has no family history. It can accompany a lymphoproliferative or autoimmune disease, which should be looked for.\n**C. Chronic spontaneous urticaria.** Urticaria is distinctly pruritic, and she has had no wheals or itch. It would fit itchy wheals that last less than 24 h and move around the body.\n**D. Repeated food allergy.** Food is a common trigger of acute urticaria, so it would fit itchy hives that follow a particular meal.\n\nTrap: Enalapril is the usual suspect in an older patient with a swollen tongue, but it does not explain a C4 that stays low between attacks.\n\nReference · Harrison 22e, Ch. 363, pp. 2807–2808.",
+    "ref": "Harrison 22e, Ch. 363, pp. 2807–2808",
+    "images": [],
+    "topic": 51,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch363",
+    "chapterTitle": "Harrison 22e ch. 363 – Urticaria, Angioedema, and Allergic Rhinitis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 363, pp. 2807–2808",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:36:47+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reaction to enalapril.** An ACE inhibitor causes the same picture by delaying the breakdown of bradykinin. It would be the cause if complement were normal, because it is C1 inhibitor deficiency that depletes C4."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acquired C1 inhibitor deficiency.** The acquired form looks like the hereditary one but has no family history. It can accompany a lymphoproliferative or autoimmune disease, which should be looked for."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Chronic spontaneous urticaria.** Urticaria is distinctly pruritic, and she has had no wheals or itch. It would fit itchy wheals that last less than 24 h and move around the body."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Repeated food allergy.** Food is a common trigger of acute urticaria, so it would fit itchy hives that follow a particular meal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Swelling without itch or wheals points to bradykinin, and a low C4 between attacks points to C1 inhibitor deficiency rather than to the angiotensin-converting enzyme (ACE) inhibitor.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Enalapril is the usual suspect in an older patient with a swollen tongue, but it does not explain a C4 that stays low between attacks.\n\nReference · Harrison 22e, Ch. 363, pp. 2807–2808."
+      }
+    ]
+  },
+  {
+    "id": "mcq-94c894ba8935b5c5dd2f75e0",
+    "sourceIndex": 45679,
+    "kind": "practice",
+    "q": "A stroke in which structure is the most common cause of hemiballism?",
+    "o": [
+      "Caudate nucleus",
+      "Subthalamic nucleus",
+      "Putamen",
+      "Substantia nigra"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Hemiballism, violent flinging movements of the limbs on one side, is most often caused by a small infarct or hemorrhage in the subthalamic nucleus.**\n\n**A. Caudate nucleus.** Atrophy of the head of the caudate nucleus is the imaging sign of Huntington disease, which causes chorea on both sides.\n**B. Subthalamic nucleus.** The movements are usually self-limiting and tend to resolve within weeks or months, and dopamine-blocking drugs help meanwhile.\n**C. Putamen.** The putamen, thalamus or parietal cortex holds the lesion in only 30% to 40% of cases.\n**D. Substantia nigra.** A stroke here gives the opposite picture, slowness and rigidity much like Parkinson disease.\n\nTrap: The putamen is a true site of the lesion in some patients, but the subthalamic nucleus is the commonest one.\n\nReference · Harrison 22e, Ch. 447, pp. 3513, 3515, and Ch. 446, p. 3497.",
+    "ref": "Harrison 22e, Ch. 447, pp. 3513, 3515, and Ch. 446, p. 3497",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch447",
+    "chapterTitle": "Harrison 22e ch. 447 – Tremor, Chorea, and Other Movement Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 447, pp. 3513, 3515, and Ch. 446, p. 3497",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:40:31+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Caudate nucleus.** Atrophy of the head of the caudate nucleus is the imaging sign of Huntington disease, which causes chorea on both sides."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Subthalamic nucleus.** The movements are usually self-limiting and tend to resolve within weeks or months, and dopamine-blocking drugs help meanwhile."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Putamen.** The putamen, thalamus or parietal cortex holds the lesion in only 30% to 40% of cases."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Substantia nigra.** A stroke here gives the opposite picture, slowness and rigidity much like Parkinson disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hemiballism, violent flinging movements of the limbs on one side, is most often caused by a small infarct or hemorrhage in the subthalamic nucleus.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The putamen is a true site of the lesion in some patients, but the subthalamic nucleus is the commonest one.\n\nReference · Harrison 22e, Ch. 447, pp. 3513, 3515, and Ch. 446, p. 3497."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-c503b511fe6dbacf8bf6cf32",
+    "sourceIndex": 45680,
+    "kind": "practice",
+    "q": "A 74-year-old woman has had low mood, guilt and early waking for six weeks. At the age of 48 she slept two hours a night for ten days, gave away her savings and was admitted to hospital. Estimated glomerular filtration rate is 34 mL/min. Which drug is the best choice now?",
+    "o": [
+      "Sertraline",
+      "Quetiapine",
+      "Lithium",
+      "Mirtazapine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**A past manic episode makes this bipolar depression, for which quetiapine is an approved treatment and an antidepressant may precipitate mania.**\n\n**A. Sertraline.** An antidepressant can worsen the course and speed up the cycles in a patient with a bipolar illness. Sertraline would be right if she had never had a manic episode.\n**B. Quetiapine.** Quetiapine is approved for acute depressive episodes in bipolar disorder and also for maintenance.\n**C. Lithium.** Lithium is the mainstay of bipolar treatment and works well in acute mania, but it protects less against depression. Prolonged use scars the kidney, and her filtration rate is already low.\n**D. Mirtazapine.** Mirtazapine is an antidepressant too, so it carries the same risk of precipitating mania. It would be reasonable for the same symptoms if her depression were unipolar.\n\nTrap: Sertraline is the usual first drug for depression in old age, but ten days without sleep and reckless giving at 48 were a manic episode.\n\nReference · Harrison 22e, Ch. 463, pp. 3664, 3668, and Ch. 56, p. 352.",
+    "ref": "Harrison 22e, Ch. 463, pp. 3664, 3668, and Ch. 56, p. 352",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch463",
+    "chapterTitle": "Harrison 22e ch. 463 – Psychiatric Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 463, pp. 3664, 3668, and Ch. 56, p. 352",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:40:31+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sertraline.** An antidepressant can worsen the course and speed up the cycles in a patient with a bipolar illness. Sertraline would be right if she had never had a manic episode."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Quetiapine.** Quetiapine is approved for acute depressive episodes in bipolar disorder and also for maintenance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Lithium.** Lithium is the mainstay of bipolar treatment and works well in acute mania, but it protects less against depression. Prolonged use scars the kidney, and her filtration rate is already low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mirtazapine.** Mirtazapine is an antidepressant too, so it carries the same risk of precipitating mania. It would be reasonable for the same symptoms if her depression were unipolar."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A past manic episode makes this bipolar depression, for which quetiapine is an approved treatment and an antidepressant may precipitate mania.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Sertraline is the usual first drug for depression in old age, but ten days without sleep and reckless giving at 48 were a manic episode.\n\nReference · Harrison 22e, Ch. 463, pp. 3664, 3668, and Ch. 56, p. 352."
+      }
+    ]
+  },
+  {
+    "id": "mcq-266010b4282eb26c3746598a",
+    "sourceIndex": 45681,
+    "kind": "practice",
+    "q": "A 76-year-old woman with sepsis and multiple organ failure cannot be weaned from the ventilator after three weeks. Her limbs are flaccid with reduced reflexes. Creatine kinase is normal, and nerve conduction shows very low motor and sensory amplitudes. What is the most likely cause of the weakness?",
+    "o": [
+      "Critical illness myopathy",
+      "Guillain–Barré syndrome",
+      "Myasthenia gravis",
+      "Critical illness polyneuropathy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Weakness that develops in intensive care with low motor and sensory amplitudes and a normal creatine kinase points to critical illness polyneuropathy rather than myopathy.**\n\n**A. Critical illness myopathy.** In the myopathy sensory studies are relatively preserved, and hers are not. It would be the answer if creatine kinase were raised and the sensory amplitudes were kept.\n**B. Guillain–Barré syndrome.** Guillain–Barré syndrome is a leading cause of the weakness that brings a patient to intensive care, not of weakness that begins there.\n**C. Myasthenia gravis.** Myasthenia, too, is a cause of weakness that leads to admission. It leaves the tendon reflexes and sensation intact.\n**D. Critical illness polyneuropathy.** The polyneuropathy damages motor and sensory axons, so both amplitudes fall. It develops as a complication of sepsis and multiple organ failure.\n\nTrap: Critical illness myopathy arises in the same patients and also reduces the reflexes, but it spares the sensory amplitudes.\n\nReference · Harrison 22e, Ch. 457, p. 3606, and Ch. 459, p. 3626.",
+    "ref": "Harrison 22e, Ch. 457, p. 3606, and Ch. 459, p. 3626",
+    "images": [],
+    "topic": 56,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch457",
+    "chapterTitle": "Harrison 22e ch. 457 – Peripheral Neuropathy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 457, p. 3606, and Ch. 459, p. 3626",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:43:33+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Critical illness myopathy.** In the myopathy sensory studies are relatively preserved, and hers are not. It would be the answer if creatine kinase were raised and the sensory amplitudes were kept."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Guillain–Barré syndrome.** Guillain–Barré syndrome is a leading cause of the weakness that brings a patient to intensive care, not of weakness that begins there."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Myasthenia gravis.** Myasthenia, too, is a cause of weakness that leads to admission. It leaves the tendon reflexes and sensation intact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Critical illness polyneuropathy.** The polyneuropathy damages motor and sensory axons, so both amplitudes fall. It develops as a complication of sepsis and multiple organ failure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Weakness that develops in intensive care with low motor and sensory amplitudes and a normal creatine kinase points to critical illness polyneuropathy rather than myopathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Critical illness myopathy arises in the same patients and also reduces the reflexes, but it spares the sensory amplitudes.\n\nReference · Harrison 22e, Ch. 457, p. 3606, and Ch. 459, p. 3626."
+      }
+    ]
+  },
+  {
+    "id": "mcq-8fb0277d8e5a4b0ba8648665",
+    "sourceIndex": 45682,
+    "kind": "practice",
+    "q": "A 75-year-old woman has taken haloperidol since a psychotic illness 20 years ago. Her tongue and lips now move constantly, which she did not notice until friends remarked on it. Two past attempts to come off treatment ended in psychotic relapse. What is the best change?",
+    "o": [
+      "Taper haloperidol and stop it",
+      "Add benztropine to haloperidol",
+      "Replace haloperidol with clozapine",
+      "Raise the haloperidol dose"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**In tardive dyskinesia the offending drug is tapered and withdrawn; when withdrawal is not possible, an atypical antipsychotic such as clozapine should replace it.**\n\n**A. Taper haloperidol and stop it.** Tapering and withdrawal is the main treatment when the patient can do without the drug. Her two relapses show that she cannot.\n**B. Add benztropine to haloperidol.** Benztropine relieves acute dystonia, which appears soon after exposure and not after 20 years. Added to a dopamine blocker, an anticholinergic brings cognitive side effects and might increase the risk of tardive movements.\n**C. Replace haloperidol with clozapine.** Atypical drugs are thought to carry a lower risk of tardive dyskinesia than traditional ones, although not none.\n**D. Raise the haloperidol dose.** A higher dose can quiet the movements for a time, but it continues the exposure that caused them.\n\nTrap: Tapering haloperidol to a stop is the usual rule in tardive dyskinesia, but it applies only when the psychosis allows it.\n\nReference · Harrison 22e, Ch. 447, p. 3516.",
+    "ref": "Harrison 22e, Ch. 447, p. 3516",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch447",
+    "chapterTitle": "Harrison 22e ch. 447 – Tremor, Chorea, and Other Movement Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 447, p. 3516",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:40:31+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Taper haloperidol and stop it.** Tapering and withdrawal is the main treatment when the patient can do without the drug. Her two relapses show that she cannot."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Add benztropine to haloperidol.** Benztropine relieves acute dystonia, which appears soon after exposure and not after 20 years. Added to a dopamine blocker, an anticholinergic brings cognitive side effects and might increase the risk of tardive movements."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Replace haloperidol with clozapine.** Atypical drugs are thought to carry a lower risk of tardive dyskinesia than traditional ones, although not none."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Raise the haloperidol dose.** A higher dose can quiet the movements for a time, but it continues the exposure that caused them."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In tardive dyskinesia the offending drug is tapered and withdrawn; when withdrawal is not possible, an atypical antipsychotic such as clozapine should replace it.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tapering haloperidol to a stop is the usual rule in tardive dyskinesia, but it applies only when the psychosis allows it.\n\nReference · Harrison 22e, Ch. 447, p. 3516."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3ed6b1227e4061c13afea8e2",
+    "sourceIndex": 45683,
+    "kind": "practice",
+    "q": "For a year a 71-year-old woman's eyelids have squeezed shut on both sides many times a minute, so that she has stopped reading and driving. She cannot hold the spasms back. Between them the lids open fully, even late in the day. What is the most likely diagnosis?",
+    "o": [
+      "Ocular myasthenia gravis",
+      "Hemifacial spasm",
+      "Blepharospasm",
+      "Adult tic disorder"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Repeated involuntary closure of both eyes that interferes with reading and driving is blepharospasm, a focal dystonia of adult onset.**\n\n**A. Ocular myasthenia gravis.** Myasthenia weakens the lids, so they droop, and the weakness often worsens late in the day. Hers open fully between spasms, even in the evening.\n**B. Hemifacial spasm.** Hemifacial spasm follows injury to a cranial nerve and so affects the muscles of one side of the face. It would fit twitching of the lid and mouth on one side.\n**C. Blepharospasm.** The contractions are dystonic, and botulinum toxin is the preferred treatment when small muscles such as these are involved.\n**D. Adult tic disorder.** Tics can appear in adulthood and may also cause blinking, but they can be held back by will. Hers cannot be held back.\n\nTrap: Ocular myasthenia is the familiar cause of closing eyes in old age, but there the lid falls from weakness and is not squeezed shut.\n\nReference · Harrison 22e, Ch. 447, pp. 3510, 3512, 3515, and Ch. 459, p. 3626.",
+    "ref": "Harrison 22e, Ch. 447, pp. 3510, 3512, 3515, and Ch. 459, p. 3626",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch447",
+    "chapterTitle": "Harrison 22e ch. 447 – Tremor, Chorea, and Other Movement Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 447, pp. 3510, 3512, 3515, and Ch. 459, p. 3626",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ocular myasthenia gravis.** Myasthenia weakens the lids, so they droop, and the weakness often worsens late in the day. Hers open fully between spasms, even in the evening."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hemifacial spasm.** Hemifacial spasm follows injury to a cranial nerve and so affects the muscles of one side of the face. It would fit twitching of the lid and mouth on one side."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Blepharospasm.** The contractions are dystonic, and botulinum toxin is the preferred treatment when small muscles such as these are involved."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Adult tic disorder.** Tics can appear in adulthood and may also cause blinking, but they can be held back by will. Hers cannot be held back."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Repeated involuntary closure of both eyes that interferes with reading and driving is blepharospasm, a focal dystonia of adult onset.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ocular myasthenia is the familiar cause of closing eyes in old age, but there the lid falls from weakness and is not squeezed shut.\n\nReference · Harrison 22e, Ch. 447, pp. 3510, 3512, 3515, and Ch. 459, p. 3626."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e76c36ed1553337a7eb370c4",
+    "sourceIndex": 45684,
+    "kind": "practice",
+    "q": "Which change in heart rate or rhythm is typical of healthy aging?",
+    "o": [
+      "More frequent atrial ectopic beats",
+      "A slower resting heart rate",
+      "Greater heart rate variability",
+      "A stronger rate response to atropine"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Ectopic beats of atrial and ventricular origin increase with age and are considered a normal aging process.**\n\n**A. More frequent atrial ectopic beats.** Atrial premature beats were found in up to 88% of highly screened older adults on 24-hour monitoring. They carry no added cardiac risk over the next decade.\n**B. A slower resting heart rate.** Resting heart rate does not change with healthy aging. What slows is the intrinsic rate, seen when both autonomic inputs are blocked.\n**C. Greater heart rate variability.** The direction is reversed: variability decreases significantly, perhaps because autonomic input and the response to it both weaken.\n**D. A stronger rate response to atropine.** The rise after atropine is smaller in older adults than in the young.\n\nTrap: A slower resting heart rate sounds natural in old age, but it is the maximum rate on exercise that falls.\n\nReference · Hazzard 8e, Ch. 73, pp. 1121–1122.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1121–1122",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 73, pp. 1121–1122",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". More frequent atrial ectopic beats.** Atrial premature beats were found in up to 88% of highly screened older adults on 24-hour monitoring. They carry no added cardiac risk over the next decade."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A slower resting heart rate.** Resting heart rate does not change with healthy aging. What slows is the intrinsic rate, seen when both autonomic inputs are blocked."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Greater heart rate variability.** The direction is reversed: variability decreases significantly, perhaps because autonomic input and the response to it both weaken."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A stronger rate response to atropine.** The rise after atropine is smaller in older adults than in the young."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Ectopic beats of atrial and ventricular origin increase with age and are considered a normal aging process.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A slower resting heart rate sounds natural in old age, but it is the maximum rate on exercise that falls.\n\nReference · Hazzard 8e, Ch. 73, pp. 1121–1122."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-5c580f16740e58986d6db3f7",
+    "sourceIndex": 45685,
+    "kind": "practice",
+    "q": "Which statement compares inpatient rehabilitation after hemorrhagic and after ischemic stroke correctly?",
+    "o": [
+      "Hemorrhage patients start with a higher functional score and gain more.",
+      "Hemorrhage patients start with a higher functional score and gain less.",
+      "Hemorrhage patients start with a lower functional score and gain more.",
+      "Hemorrhage patients start with a lower functional score and gain less."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**Patients with a hemorrhagic stroke enter rehabilitation with lower functional scores but gain more than those with an ischemic stroke.**\n\n**A. Hemorrhage patients start with a higher functional score and gain more.** The larger gain is true, but the starting score is lower, 51 against 59 on the Functional Independence Measure (FIM) in one study.\n**B. Hemorrhage patients start with a higher functional score and gain less.** Both halves are reversed, because ischemic strokes are usually less severe at the start.\n**C. Hemorrhage patients start with a lower functional score and gain more.** The extra gain is attributed to better neurological recovery as compression of the brain resolves. By discharge the scores of the two groups no longer differed significantly.\n**D. Hemorrhage patients start with a lower functional score and gain less.** The low starting score is true, but the gain was 28 points after hemorrhage against 23.3 after ischemia.\n\nTrap: A lower functional score at the start suggests that they will also gain less, but hemorrhage patients catch up during rehabilitation.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF p. 8.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF p. 8",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF p. 8",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hemorrhage patients start with a higher functional score and gain more.** The larger gain is true, but the starting score is lower, 51 against 59 on the Functional Independence Measure (FIM) in one study."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hemorrhage patients start with a higher functional score and gain less.** Both halves are reversed, because ischemic strokes are usually less severe at the start."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Hemorrhage patients start with a lower functional score and gain more.** The extra gain is attributed to better neurological recovery as compression of the brain resolves. By discharge the scores of the two groups no longer differed significantly."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hemorrhage patients start with a lower functional score and gain less.** The low starting score is true, but the gain was 28 points after hemorrhage against 23.3 after ischemia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients with a hemorrhagic stroke enter rehabilitation with lower functional scores but gain more than those with an ischemic stroke.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A lower functional score at the start suggests that they will also gain less, but hemorrhage patients catch up during rehabilitation.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF p. 8."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-35d8fb6576d610da5511921e",
+    "sourceIndex": 45686,
+    "kind": "practice",
+    "q": "About what share of patients develop dementia after a recurrent stroke?",
+    "o": [
+      "10%",
+      "18%",
+      "33%",
+      "66%"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**Approximately one-third of patients experience dementia after a recurrent stroke, against 10% after a first one.**\n\n**A. 10%.** Ten percent is the share after a first-ever stroke, and also the share who already have dementia when the stroke occurs.\n**B. 18%.** Approximately 16% to 20% is the share of patients with cognitive impairment after stroke who improve.\n**C. 33%.** This jump is one more reason to prevent a second stroke.\n**D. 66%.** As many as two-thirds have some cognitive impairment or decline after stroke, but most of it falls short of dementia.\n\nTrap: The figure of 66% is true of any cognitive impairment or decline after stroke, but most of these patients do not have dementia.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 10%.** Ten percent is the share after a first-ever stroke, and also the share who already have dementia when the stroke occurs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 18%.** Approximately 16% to 20% is the share of patients with cognitive impairment after stroke who improve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 33%.** This jump is one more reason to prevent a second stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 66%.** As many as two-thirds have some cognitive impairment or decline after stroke, but most of it falls short of dementia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Approximately one-third of patients experience dementia after a recurrent stroke, against 10% after a first one.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The figure of 66% is true of any cognitive impairment or decline after stroke, but most of these patients do not have dementia.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 5, PDF p. 7."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-2f065ad1b64332daa43c4d42",
+    "sourceIndex": 45687,
+    "kind": "practice",
+    "q": "An 84-year-old man walks slowly but unaided and is not ill at present. His daughter does his shopping, cooking and banking. A caregiver helps him to bathe; he dresses, eats and uses the toilet alone. What is his score on the seven-level Clinical Frailty Scale?",
+    "o": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Help with both instrumental and basic activities of daily living makes a person moderately frail, level 6 on the Clinical Frailty Scale.**\n\n**A. 4.** Level 4 is apparently vulnerable: not dependent, but slowed up or with symptoms of disease.\n**B. 5.** Level 5, mildly frail, is limited dependence for instrumental activities such as shopping and banking. It would be his level if he also bathed alone.\n**C. 6.** Bathing is a basic activity, so his need for help there takes him past level 5.\n**D. 7.** Level 7, severely frail, means complete dependence for the activities of daily living, or terminal illness. He still dresses, eats and uses the toilet alone.\n\nTrap: Level 5 is tempting because most of his help is with shopping, cooking and money, but help with bathing adds a basic activity.\n\nReference · Hazzard 8e, Ch. 42, p. 621, Table 42-3.",
+    "ref": "Hazzard 8e, Ch. 42, p. 621, Table 42-3",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 621, Table 42-3",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4.** Level 4 is apparently vulnerable: not dependent, but slowed up or with symptoms of disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 5.** Level 5, mildly frail, is limited dependence for instrumental activities such as shopping and banking. It would be his level if he also bathed alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 6.** Bathing is a basic activity, so his need for help there takes him past level 5."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 7.** Level 7, severely frail, means complete dependence for the activities of daily living, or terminal illness. He still dresses, eats and uses the toilet alone."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Help with both instrumental and basic activities of daily living makes a person moderately frail, level 6 on the Clinical Frailty Scale.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Level 5 is tempting because most of his help is with shopping, cooking and money, but help with bathing adds a basic activity.\n\nReference · Hazzard 8e, Ch. 42, p. 621, Table 42-3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-097a3bdd5a95a5bdd8b70445",
+    "sourceIndex": 45688,
+    "kind": "practice",
+    "q": "Which domain does the Edmonton Frail Scale add to the physical frailty phenotype?",
+    "o": [
+      "Mood",
+      "Weight loss",
+      "Exhaustion",
+      "Gait speed"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The Edmonton Frail Scale covers nine domains of a geriatric assessment, including mood, social support and continence, which the physical phenotype leaves out.**\n\n**A. Mood.** Its domains are organized like those of a comprehensive geriatric assessment, so it looks beyond physical function to mood, cognition and medication use.\n**B. Weight loss.** Weight loss is itself a criterion of the phenotype, which counts from 0 to 5.\n**C. Exhaustion.** Exhaustion is a criterion of the phenotype, beside weight loss and low physical activity, so the Edmonton scale does not add it.\n**D. Gait speed.** Gait speed, like grip strength, is how the phenotype itself measures physical function, so it is not an addition.\n\nTrap: Weight loss seems shared because the Edmonton scale includes nutrition, but it is a named criterion of the phenotype.\n\nReference · Hazzard 8e, Ch. 42, pp. 621, 623.",
+    "ref": "Hazzard 8e, Ch. 42, pp. 621, 623",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 621, 623",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Mood.** Its domains are organized like those of a comprehensive geriatric assessment, so it looks beyond physical function to mood, cognition and medication use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Weight loss.** Weight loss is itself a criterion of the phenotype, which counts from 0 to 5."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Exhaustion.** Exhaustion is a criterion of the phenotype, beside weight loss and low physical activity, so the Edmonton scale does not add it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Gait speed.** Gait speed, like grip strength, is how the phenotype itself measures physical function, so it is not an addition."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The Edmonton Frail Scale covers nine domains of a geriatric assessment, including mood, social support and continence, which the physical phenotype leaves out.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Weight loss seems shared because the Edmonton scale includes nutrition, but it is a named criterion of the phenotype.\n\nReference · Hazzard 8e, Ch. 42, pp. 621, 623."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-5c0073f591c2ae9a820c423d",
+    "sourceIndex": 45689,
+    "kind": "practice",
+    "q": "Which tool follows the healing of a pressure injury by rating 13 wound characteristics?",
+    "o": [
+      "Pressure Ulcer Scale for Healing",
+      "Braden scale",
+      "Six-stage classification system",
+      "Bates-Jensen tool"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The Bates-Jensen Wound Assessment Tool rates 13 wound characteristics from best to worst on a five-point scale and sums them.**\n\n**A. Pressure Ulcer Scale for Healing.** The Pressure Ulcer Scale for Healing also follows healing, but it uses only surface area, exudate and tissue type.\n**B. Braden scale.** The Braden scale is scored in six areas of risk and is meant for a patient whose skin is still to be protected. It guides prevention, not the follow-up of a wound.\n**C. Six-stage classification system.** Staging records how deep the tissue damage goes, not whether the wound is improving.\n**D. Bates-Jensen tool.** Its characteristics include size, depth, edges, undermining, necrotic tissue and the surrounding skin.\n\nTrap: The Pressure Ulcer Scale for Healing is quicker and better known, but it scores only size, exudate and tissue type.\n\nReference · Hazzard 8e, Ch. 46, pp. 683, 688–689.",
+    "ref": "Hazzard 8e, Ch. 46, pp. 683, 688–689",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 683, 688–689",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:47:33+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Pressure Ulcer Scale for Healing.** The Pressure Ulcer Scale for Healing also follows healing, but it uses only surface area, exudate and tissue type."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Braden scale.** The Braden scale is scored in six areas of risk and is meant for a patient whose skin is still to be protected. It guides prevention, not the follow-up of a wound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Six-stage classification system.** Staging records how deep the tissue damage goes, not whether the wound is improving."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bates-Jensen tool.** Its characteristics include size, depth, edges, undermining, necrotic tissue and the surrounding skin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The Bates-Jensen Wound Assessment Tool rates 13 wound characteristics from best to worst on a five-point scale and sums them.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The Pressure Ulcer Scale for Healing is quicker and better known, but it scores only size, exudate and tissue type.\n\nReference · Hazzard 8e, Ch. 46, pp. 683, 688–689."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-307635a0963bf122ef5e08cc",
+    "sourceIndex": 45690,
+    "kind": "practice",
+    "q": "Which oral anticoagulant depends most on the kidneys for its elimination?",
+    "o": [
+      "Apixaban",
+      "Rivaroxaban",
+      "Dabigatran",
+      "Warfarin"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**About 80% of dabigatran is excreted by the kidneys, more than any other direct oral anticoagulant.**\n\n**A. Apixaban.** Apixaban has the lowest renal excretion of these drugs, 25%. It is therefore the one named when the question asks for the least dependence on the kidney.\n**B. Rivaroxaban.** About 33% of rivaroxaban is excreted by the kidneys, so its share is far smaller, although reduced kidney function still lowers its dose.\n**C. Dabigatran.** If the kidneys fail it accumulates, so its dose is reduced or it is avoided.\n**D. Warfarin.** Warfarin is metabolized in the liver by the enzyme CYP2C9.\n\nTrap: Rivaroxaban also needs a lower dose in kidney disease, but only 33% of it leaves through the kidneys.\n\nReference · Harrison 22e, Ch. 123, pp. 951, 952–953.",
+    "ref": "Harrison 22e, Ch. 123, pp. 951, 952–953",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch123",
+    "chapterTitle": "Harrison 22e ch. 123 – Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 123, pp. 951, 952–953",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:58:05+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Apixaban.** Apixaban has the lowest renal excretion of these drugs, 25%. It is therefore the one named when the question asks for the least dependence on the kidney."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Rivaroxaban.** About 33% of rivaroxaban is excreted by the kidneys, so its share is far smaller, although reduced kidney function still lowers its dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dabigatran.** If the kidneys fail it accumulates, so its dose is reduced or it is avoided."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Warfarin.** Warfarin is metabolized in the liver by the enzyme CYP2C9."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**About 80% of dabigatran is excreted by the kidneys, more than any other direct oral anticoagulant.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Rivaroxaban also needs a lower dose in kidney disease, but only 33% of it leaves through the kidneys.\n\nReference · Harrison 22e, Ch. 123, pp. 951, 952–953."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-829219ad1a40f8cdd3f1a9f0",
+    "sourceIndex": 45691,
+    "kind": "practice",
+    "q": "Which disease of old age is not seen in people with Werner syndrome?",
+    "o": [
+      "Osteoporosis",
+      "Diabetes",
+      "Atherosclerosis",
+      "Alzheimer disease"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Werner syndrome copies only part of normal aging: these patients do not show signs of Alzheimer disease, hypertension or immune failure.**\n\n**A. Osteoporosis.** Osteoporosis is part of the syndrome and often develops by the early thirties, decades before its usual age.\n**B. Diabetes.** Diabetes often develops by the early thirties, which makes these patients resemble older people.\n**C. Atherosclerosis.** Early atherosclerosis is typical, beside cataracts and premature graying of the hair.\n**D. Alzheimer disease.** The missing diseases are a reason to doubt that the syndrome is simply accelerated aging.\n\nTrap: Atherosclerosis and diabetes might seem to need decades to develop, but in this syndrome they often appear by the early thirties.\n\nReference · Hazzard 8e, Ch. 1, p. 20.",
+    "ref": "Hazzard 8e, Ch. 1, p. 20",
+    "images": [],
+    "topic": 0,
+    "law": false,
+    "chapter": "1",
+    "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 1, p. 20",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:58:05+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Osteoporosis.** Osteoporosis is part of the syndrome and often develops by the early thirties, decades before its usual age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Diabetes.** Diabetes often develops by the early thirties, which makes these patients resemble older people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Atherosclerosis.** Early atherosclerosis is typical, beside cataracts and premature graying of the hair."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alzheimer disease.** The missing diseases are a reason to doubt that the syndrome is simply accelerated aging."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Werner syndrome copies only part of normal aging: these patients do not show signs of Alzheimer disease, hypertension or immune failure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atherosclerosis and diabetes might seem to need decades to develop, but in this syndrome they often appear by the early thirties.\n\nReference · Hazzard 8e, Ch. 1, p. 20."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-fc9c0ddc4225c189503cb81a",
+    "sourceIndex": 45692,
+    "kind": "practice",
+    "q": "A 73-year-old man with Parkinson disease speaks so softly that his wife keeps asking him to repeat himself. He insists that his voice is normal and that her hearing has failed. Her hearing test is normal. He swallows safely and walks well on levodopa. What should be offered?",
+    "o": [
+      "Training with visual floor cues",
+      "Intensive voice training",
+      "A four-wheeled walker",
+      "High-amplitude movement training"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020",
+    "explanation": "**In the soft speech of Parkinson disease the patient comes to perceive a low volume as normal, and intensive voice training recalibrates that perception.**\n\n**A. Training with visual floor cues.** Visual cues such as floor stripes improve stride length. They would be right for short steps or freezing, and he walks well.\n**B. Intensive voice training.** It strengthens the breathing muscles and improves vocal volume and intelligibility. Practice must go on after the course to keep the gains.\n**C. A four-wheeled walker.** A four-wheeled walker can give steadier proprioceptive feedback when gait freezes, although the effect varies.\n**D. High-amplitude movement training.** High-amplitude movement training applies the same idea to the limbs and trunk, for rigidity and slowness of movement.\n\nTrap: High-amplitude movement training is the sister program, but it retrains the size of movements, whereas his problem is the volume of his voice.\n\nReference · Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020, PDF pp. 12–13.",
+    "ref": "Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020, PDF pp. 12–13",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020",
+      "locator": "Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020, PDF pp. 12–13",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:58:05+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Training with visual floor cues.** Visual cues such as floor stripes improve stride length. They would be right for short steps or freezing, and he walks well."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intensive voice training.** It strengthens the breathing muscles and improves vocal volume and intelligibility. Practice must go on after the course to keep the gains."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". A four-wheeled walker.** A four-wheeled walker can give steadier proprioceptive feedback when gait freezes, although the effect varies."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". High-amplitude movement training.** High-amplitude movement training applies the same idea to the limbs and trunk, for rigidity and slowness of movement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In the soft speech of Parkinson disease the patient comes to perceive a low volume as normal, and intensive voice training recalibrates that perception.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: High-amplitude movement training is the sister program, but it retrains the size of movements, whereas his problem is the volume of his voice.\n\nReference · Swanson and Robinson, Geriatric Rehabilitation: Gait in the Elderly, Fall Prevention and Parkinson Disease, Med Clin North Am 2020, PDF pp. 12–13."
+      }
+    ]
+  },
+  {
+    "id": "mcq-04344240502778868329cc84",
+    "sourceIndex": 45693,
+    "kind": "practice",
+    "q": "Compared with lecanemab in the phase 3 trials, how did the side effects of donanemab differ?",
+    "o": [
+      "More infusion reactions, more brain edema",
+      "Fewer infusion reactions, more brain edema",
+      "More infusion reactions, less brain edema",
+      "Fewer infusion reactions, less brain edema"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**In the phase 3 trials donanemab caused fewer infusion reactions than lecanemab but more amyloid-related edema and hemorrhage.**\n\n**A. More infusion reactions, more brain edema.** More edema is right, but infusion reactions were fewer, 9% against 26%.\n**B. Fewer infusion reactions, more brain edema.** Edema was seen in 24% against 13%, so the schedule of surveillance scans matters with either drug.\n**C. More infusion reactions, less brain edema.** Both halves describe lecanemab, whose rate of infusion reactions was 26% against 9% with donanemab.\n**D. Fewer infusion reactions, less brain edema.** Fewer infusion reactions is right, but amyloid-related edema was more frequent, 24% against 13%.\n\nTrap: Fewer infusion reactions with less brain edema would make donanemab the gentler drug in every way, but edema and hemorrhage were both more frequent with it.\n\nReference · Harrison 22e, Ch. 442, p. 3480.",
+    "ref": "Harrison 22e, Ch. 442, p. 3480",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch442",
+    "chapterTitle": "Harrison 22e ch. 442 – Alzheimer’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 442, p. 3480",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:01:41+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". More infusion reactions, more brain edema.** More edema is right, but infusion reactions were fewer, 9% against 26%."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Fewer infusion reactions, more brain edema.** Edema was seen in 24% against 13%, so the schedule of surveillance scans matters with either drug."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". More infusion reactions, less brain edema.** Both halves describe lecanemab, whose rate of infusion reactions was 26% against 9% with donanemab."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fewer infusion reactions, less brain edema.** Fewer infusion reactions is right, but amyloid-related edema was more frequent, 24% against 13%."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In the phase 3 trials donanemab caused fewer infusion reactions than lecanemab but more amyloid-related edema and hemorrhage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fewer infusion reactions with less brain edema would make donanemab the gentler drug in every way, but edema and hemorrhage were both more frequent with it.\n\nReference · Harrison 22e, Ch. 442, p. 3480."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-325801696f2afabfbb8e7c07",
+    "sourceIndex": 45694,
+    "kind": "practice",
+    "q": "In a bereaved patient, which feature points to a major depressive episode rather than grief?",
+    "o": [
+      "Waves of deep sadness",
+      "A wish to join the deceased",
+      "Persistent feelings of worthlessness",
+      "Regret over not visiting the deceased"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Self-esteem is generally preserved in grief, whereas feelings of worthlessness and self-loathing are common in a major depressive episode.**\n\n**A. Waves of deep sadness.** The sadness of grief comes in waves and is likely to ease over days to weeks. In a depressive episode it is persistent and not tied to specific thoughts.\n**B. A wish to join the deceased.** Thoughts about death in grief are focused on the deceased and possibly about joining that person. In depression they are focused on ending a life that feels undeserved or unbearable.\n**C. Persistent feelings of worthlessness.** Self-critical or pessimistic ruminations support depression as well, whereas grief is preoccupied with the deceased.\n**D. Regret over not visiting the deceased.** Self-criticism in grief typically concerns perceived failings toward the deceased, such as not visiting often enough. In depression the self-criticism is general, with a sense of being worthless.\n\nTrap: A wish to join the deceased sounds suicidal and must be explored, but it belongs to grief when it is not about being unworthy of life.\n\nReference · Harrison 22e, Ch. 463, p. 3665.",
+    "ref": "Harrison 22e, Ch. 463, p. 3665",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch463",
+    "chapterTitle": "Harrison 22e ch. 463 – Psychiatric Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 463, p. 3665",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:58:05+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Waves of deep sadness.** The sadness of grief comes in waves and is likely to ease over days to weeks. In a depressive episode it is persistent and not tied to specific thoughts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". A wish to join the deceased.** Thoughts about death in grief are focused on the deceased and possibly about joining that person. In depression they are focused on ending a life that feels undeserved or unbearable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Persistent feelings of worthlessness.** Self-critical or pessimistic ruminations support depression as well, whereas grief is preoccupied with the deceased."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Regret over not visiting the deceased.** Self-criticism in grief typically concerns perceived failings toward the deceased, such as not visiting often enough. In depression the self-criticism is general, with a sense of being worthless."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Self-esteem is generally preserved in grief, whereas feelings of worthlessness and self-loathing are common in a major depressive episode.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A wish to join the deceased sounds suicidal and must be explored, but it belongs to grief when it is not about being unworthy of life.\n\nReference · Harrison 22e, Ch. 463, p. 3665."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-0d5e43e05179dc192d804f19",
+    "sourceIndex": 45695,
+    "kind": "practice",
+    "q": "Which intraoperative drug has lowered the rate of delirium after noncardiac surgery in older patients?",
+    "o": [
+      "Ketamine",
+      "Gabapentin",
+      "Dexmedetomidine",
+      "Midazolam"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Intraoperative dexmedetomidine lowered the incidence of postoperative delirium in older noncardiac surgical patients in several meta-analyses, with a possible increase in bradycardia.**\n\n**A. Ketamine.** Ketamine was tested in randomized trials for this purpose and did not reduce delirium. It remains useful for induction when blood pressure is low.\n**B. Gabapentin.** Gabapentin was tested as an opioid-sparing adjuvant in randomized trials, and no reduction of delirium was reported.\n**C. Dexmedetomidine.** The benefit applies to noncardiac surgery, because in older cardiac surgery patients the evidence is still insufficient.\n**D. Midazolam.** Midazolam is a benzodiazepine, a class to be avoided in older surgical patients because it raises the risk of neurocognitive dysfunction.\n\nTrap: Ketamine is attractive because it spares opioids, but trials showed no role for it in preventing delirium.\n\nReference · Hazzard 8e, Ch. 28, pp. 386, 388, 390.",
+    "ref": "Hazzard 8e, Ch. 28, pp. 386, 388, 390",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "28",
+    "chapterTitle": "Anesthesia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 28, pp. 386, 388, 390",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:01:41+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Ketamine.** Ketamine was tested in randomized trials for this purpose and did not reduce delirium. It remains useful for induction when blood pressure is low."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Gabapentin.** Gabapentin was tested as an opioid-sparing adjuvant in randomized trials, and no reduction of delirium was reported."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Dexmedetomidine.** The benefit applies to noncardiac surgery, because in older cardiac surgery patients the evidence is still insufficient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Midazolam.** Midazolam is a benzodiazepine, a class to be avoided in older surgical patients because it raises the risk of neurocognitive dysfunction."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Intraoperative dexmedetomidine lowered the incidence of postoperative delirium in older noncardiac surgical patients in several meta-analyses, with a possible increase in bradycardia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ketamine is attractive because it spares opioids, but trials showed no role for it in preventing delirium.\n\nReference · Hazzard 8e, Ch. 28, pp. 386, 388, 390."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-00c0751f44dc1245aa5cad4c",
+    "sourceIndex": 45696,
+    "kind": "practice",
+    "q": "A small residual effect of which anesthetic drug most predisposes an older patient to aspiration pneumonia?",
+    "o": [
+      "Rocuronium",
+      "Propofol",
+      "Fentanyl",
+      "Etomidate"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Even a small residue of neuromuscular blockade weakens the pharyngeal muscles and predisposes an older patient to aspiration pneumonia.**\n\n**A. Rocuronium.** Rocuronium is a neuromuscular blocker, so its effect is monitored with a nerve stimulator and fully reversed before extubation. Neostigmine or sugammadex reverses it.\n**B. Propofol.** Propofol is an induction drug whose main hazard is hypotension, so its dose is reduced in older patients.\n**C. Fentanyl.** Fentanyl is an opioid whose main hazard is respiratory depression. Naloxone reverses it.\n**D. Etomidate.** Etomidate suits patients with a low ejection fraction, but it inhibits cortisol production, which is a drawback in sepsis.\n\nTrap: Fentanyl depresses breathing and is often blamed for chest complications, but it is weakness of the pharynx that lets material into the airway.\n\nReference · Hazzard 8e, Ch. 28, pp. 385–387.",
+    "ref": "Hazzard 8e, Ch. 28, pp. 385–387",
+    "images": [],
+    "topic": 38,
+    "law": false,
+    "chapter": "28",
+    "chapterTitle": "Anesthesia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 28, pp. 385–387",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:01:41+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rocuronium.** Rocuronium is a neuromuscular blocker, so its effect is monitored with a nerve stimulator and fully reversed before extubation. Neostigmine or sugammadex reverses it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Propofol.** Propofol is an induction drug whose main hazard is hypotension, so its dose is reduced in older patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fentanyl.** Fentanyl is an opioid whose main hazard is respiratory depression. Naloxone reverses it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Etomidate.** Etomidate suits patients with a low ejection fraction, but it inhibits cortisol production, which is a drawback in sepsis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Even a small residue of neuromuscular blockade weakens the pharyngeal muscles and predisposes an older patient to aspiration pneumonia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fentanyl depresses breathing and is often blamed for chest complications, but it is weakness of the pharynx that lets material into the airway.\n\nReference · Hazzard 8e, Ch. 28, pp. 385–387."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-306a93661cab031b1c850675",
+    "sourceIndex": 45697,
+    "kind": "practice",
+    "q": "A 78-year-old man in stroke rehabilitation has mild dysphagia and is on the recommended soft diet. He sits upright for meals and his mouth is clean. His left hand is strong, but an aide spoons every meal into his mouth to save time. What would best lower his risk of aspiration pneumonia?",
+    "o": [
+      "Let him feed himself",
+      "Give mouth care before meals",
+      "Keep him upright after meals",
+      "Offer drinks in a cut-down cup"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**The risk of aspiration pneumonia after a stroke increases 20-fold when the patient is fed by someone else, so self-feeding should be encouraged.**\n\n**A. Let him feed himself.** A helper usually sets a faster rate than the patient would choose. Hand-over-hand support at eye level can be added if it is needed.\n**B. Give mouth care before meals.** Mouth care before each meal removes bacteria from the oral mucosa, and his mouth is already clean.\n**C. Keep him upright after meals.** Patients should stay upright for at least 30 minutes after a meal, which reduces reflux. It would be the first change if he were laid down straight after eating.\n**D. Offer drinks in a cut-down cup.** A wide or cut-down cup keeps the head from bending back during drinking, which reduces aspiration. It would help if he tipped his head back to drink, but his problem is being fed.\n\nTrap: Mouth care before meals is part of every safe feeding plan, but in him the avoidable risk is being fed by another person.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF p. 15.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF p. 15",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF p. 15",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:58:05+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Let him feed himself.** A helper usually sets a faster rate than the patient would choose. Hand-over-hand support at eye level can be added if it is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Give mouth care before meals.** Mouth care before each meal removes bacteria from the oral mucosa, and his mouth is already clean."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Keep him upright after meals.** Patients should stay upright for at least 30 minutes after a meal, which reduces reflux. It would be the first change if he were laid down straight after eating."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Offer drinks in a cut-down cup.** A wide or cut-down cup keeps the head from bending back during drinking, which reduces aspiration. It would help if he tipped his head back to drink, but his problem is being fed."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The risk of aspiration pneumonia after a stroke increases 20-fold when the patient is fed by someone else, so self-feeding should be encouraged.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mouth care before meals is part of every safe feeding plan, but in him the avoidable risk is being fed by another person.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 6, PDF p. 15."
+      }
+    ]
+  },
+  {
+    "id": "mcq-13d1c196366e9bc9da3db92c",
+    "sourceIndex": 45698,
+    "kind": "practice",
+    "q": "Over two years a 71-year-old woman has developed restless, dance-like movements of the face and all limbs. She drops things and has become irritable. Her father died in his seventies in a psychiatric hospital, with similar movements. She takes no regular medicines. Which test is most likely to confirm the diagnosis?",
+    "o": [
+      "Blood glucose",
+      "Huntingtin gene test",
+      "Free thyroxine",
+      "Dopamine transporter imaging"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Chorea with a positive family history strongly suggests Huntington disease, and genetic testing gives the ultimate confirmation.**\n\n**A. Blood glucose.** Chorea can occur with high or low blood glucose, but that would not explain two years of progression or her father. Glucose would be the first test if the movements had come on within days.\n**B. Huntingtin gene test.** The test looks for more than 40 repeats in the huntingtin gene. It must be done with trained counselors, because a positive result can worsen depression and has consequences for the family.\n**C. Free thyroxine.** Hyperthyroidism is another cause of chorea, so free thyroxine would come first if she had lost weight and had a fast pulse.\n**D. Dopamine transporter imaging.** Dopamine transporter imaging helps to diagnose Parkinson disease, a disorder of slowness and rest tremor.\n\nTrap: Free thyroxine is a sensible screen in any new chorea, but irritability, slow progression and an affected father point to the inherited disease.\n\nReference · Harrison 22e, Ch. 447, pp. 3513–3514; Hazzard 8e, Ch. 61, p. 936.",
+    "ref": "Harrison 22e, Ch. 447, pp. 3513–3514; Hazzard 8e, Ch. 61, p. 936",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch447",
+    "chapterTitle": "Harrison 22e ch. 447 – Tremor, Chorea, and Other Movement Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 447, pp. 3513–3514; Hazzard 8e, Ch. 61, p. 936",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:01:41+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Blood glucose.** Chorea can occur with high or low blood glucose, but that would not explain two years of progression or her father. Glucose would be the first test if the movements had come on within days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Huntingtin gene test.** The test looks for more than 40 repeats in the huntingtin gene. It must be done with trained counselors, because a positive result can worsen depression and has consequences for the family."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Free thyroxine.** Hyperthyroidism is another cause of chorea, so free thyroxine would come first if she had lost weight and had a fast pulse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Dopamine transporter imaging.** Dopamine transporter imaging helps to diagnose Parkinson disease, a disorder of slowness and rest tremor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Chorea with a positive family history strongly suggests Huntington disease, and genetic testing gives the ultimate confirmation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Free thyroxine is a sensible screen in any new chorea, but irritability, slow progression and an affected father point to the inherited disease.\n\nReference · Harrison 22e, Ch. 447, pp. 3513–3514; Hazzard 8e, Ch. 61, p. 936."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ee64875ef22d485640562344",
+    "sourceIndex": 45699,
+    "kind": "practice",
+    "q": "An 84-year-old woman has itched for five weeks. There are excoriated papules between the fingers, in the armpits and in the groin. Her roommate and an aide have begun to itch too. Her medicines have not changed this year. What is the most likely diagnosis?",
+    "o": [
+      "Asteatotic eczema",
+      "Scabies",
+      "Early bullous pemphigoid",
+      "Drug eruption"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Itchy excoriated papules between the fingers, in the axillae and in the groin are typical of scabies, an infestation that spreads to people in close contact.**\n\n**A. Asteatotic eczema.** Asteatotic eczema also itches in old age, but it gives fine cracks and scale, especially on the anterior surfaces of the lower legs. It would fit dry winter shins without affected contacts.\n**B. Scabies.** Burrows between the fingers should be looked for. Scabies is among the infestations for which ivermectin is the drug of choice.\n**C. Early bullous pemphigoid.** Bullous pemphigoid can begin with itchy urticarial plaques, but it then forms tense blisters. It is not contagious, so it does not explain the roommate and the aide.\n**D. Drug eruption.** A drug eruption is an acute generalized rash of red macules and papules. She has had no new medicine this year.\n\nTrap: Asteatotic eczema is the commonest thought when an old person itches, but it spares the finger webs and does not pass to others.\n\nReference · Harrison 22e, Ch. 59, p. 378; Ch. 60, p. 385; Ch. 61, p. 401; Ch. 62, p. 411; Ch. 228, p. 1748.",
+    "ref": "Harrison 22e, Ch. 59, p. 378; Ch. 60, p. 385; Ch. 61, p. 401; Ch. 62, p. 411; Ch. 228, p. 1748",
+    "images": [],
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch59",
+    "chapterTitle": "Harrison 22e ch. 59 – Approach to the Patient with a Skin Disorder",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 59, p. 378; Ch. 60, p. 385; Ch. 61, p. 401; Ch. 62, p. 411; Ch. 228, p. 1748",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T20:58:05+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Asteatotic eczema.** Asteatotic eczema also itches in old age, but it gives fine cracks and scale, especially on the anterior surfaces of the lower legs. It would fit dry winter shins without affected contacts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Scabies.** Burrows between the fingers should be looked for. Scabies is among the infestations for which ivermectin is the drug of choice."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Early bullous pemphigoid.** Bullous pemphigoid can begin with itchy urticarial plaques, but it then forms tense blisters. It is not contagious, so it does not explain the roommate and the aide."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Drug eruption.** A drug eruption is an acute generalized rash of red macules and papules. She has had no new medicine this year."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Itchy excoriated papules between the fingers, in the axillae and in the groin are typical of scabies, an infestation that spreads to people in close contact.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Asteatotic eczema is the commonest thought when an old person itches, but it spares the finger webs and does not pass to others.\n\nReference · Harrison 22e, Ch. 59, p. 378; Ch. 60, p. 385; Ch. 61, p. 401; Ch. 62, p. 411; Ch. 228, p. 1748."
+      }
+    ]
+  },
+  {
+    "id": "mcq-e684643f357998a41ecbf2b4",
+    "sourceIndex": 45700,
+    "kind": "practice",
+    "q": "מהו מקור ההכנסה הגדול ביותר של משקי בית שבהם גרים בני 65 ומעלה, בשנתון ברוקדייל 2025?",
+    "o": [
+      "עבודה",
+      "קצבאות ותמיכות",
+      "פנסיות וקופות גמל",
+      "הכנסות מהון"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**עבודה היא מקור ההכנסה הגדול ביותר, 39.1% מהכנסות משקי הבית שבהם גרים בני 65 ומעלה.**\n\n**א. עבודה.** החישוב הוא לפי משק הבית כולו, ולכן הוא כולל גם שכר של בני בית צעירים יותר ולא רק של האדם הזקן.\n**ב. קצבאות ותמיכות.** קצבאות ותמיכות הן המקור השני, 28.2% מההכנסות, ורובן מהמוסד לביטוח לאומי.\n**ג. פנסיות וקופות גמל.** פנסיות וקופות גמל הן המקור השלישי, 24.2% מההכנסות.\n**ד. הכנסות מהון.** ההון הוא המקור הקטן ביותר, 8.5% מההכנסות.\n\nמלכודת: קצבאות ותמיכות נראות המקור המרכזי בזקנה, אך במשק הבית כולו העבודה מכניסה יותר.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 183.",
+    "ref": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 183",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "מכון מאיירס־ג׳וינט־ברוקדייל",
+      "locator": "מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 183",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:05:16+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". עבודה.** החישוב הוא לפי משק הבית כולו, ולכן הוא כולל גם שכר של בני בית צעירים יותר ולא רק של האדם הזקן."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". קצבאות ותמיכות.** קצבאות ותמיכות הן המקור השני, 28.2% מההכנסות, ורובן מהמוסד לביטוח לאומי."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". פנסיות וקופות גמל.** פנסיות וקופות גמל הן המקור השלישי, 24.2% מההכנסות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". הכנסות מהון.** ההון הוא המקור הקטן ביותר, 8.5% מההכנסות."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**עבודה היא מקור ההכנסה הגדול ביותר, 39.1% מהכנסות משקי הבית שבהם גרים בני 65 ומעלה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: קצבאות ותמיכות נראות המקור המרכזי בזקנה, אך במשק הבית כולו העבודה מכניסה יותר.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל, שנתון סטטיסטי 2025, עמ׳ 183."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-bd2c96c6e5c711b7edccb43e",
+    "sourceIndex": 45701,
+    "kind": "practice",
+    "q": "With which condition is an association of the apolipoprotein E ε4 allele uncertain?",
+    "o": [
+      "Frontotemporal dementia",
+      "Dementia with Lewy bodies",
+      "Cerebral amyloid angiopathy",
+      "Alzheimer dementia"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The apolipoprotein E ε4 allele raises the risk of Alzheimer disease, dementia with Lewy bodies and cerebral amyloid angiopathy, but its link with frontotemporal dementia is uncertain.**\n\n**A. Frontotemporal dementia.** Its presence therefore says little when behavior or language fails first.\n**B. Dementia with Lewy bodies.** The risk of dementia with Lewy bodies is increased in carriers, so the allele is not specific to Alzheimer disease.\n**C. Cerebral amyloid angiopathy.** Carriers have a higher risk of cerebral amyloid angiopathy. This matters before anti-amyloid treatment, whose brain edema and hemorrhage are thought to be related to angiopathy.\n**D. Alzheimer dementia.** The allele is the most important genetic risk factor for sporadic Alzheimer disease. It is neither necessary nor sufficient to cause it.\n\nTrap: Dementia with Lewy bodies seems unrelated to an Alzheimer gene, but carriers have a higher risk of it as well.\n\nReference · Harrison 22e, Ch. 442, pp. 3479–3480.",
+    "ref": "Harrison 22e, Ch. 442, pp. 3479–3480",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch442",
+    "chapterTitle": "Harrison 22e ch. 442 – Alzheimer’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 442, pp. 3479–3480",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:01:41+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Frontotemporal dementia.** Its presence therefore says little when behavior or language fails first."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dementia with Lewy bodies.** The risk of dementia with Lewy bodies is increased in carriers, so the allele is not specific to Alzheimer disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cerebral amyloid angiopathy.** Carriers have a higher risk of cerebral amyloid angiopathy. This matters before anti-amyloid treatment, whose brain edema and hemorrhage are thought to be related to angiopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Alzheimer dementia.** The allele is the most important genetic risk factor for sporadic Alzheimer disease. It is neither necessary nor sufficient to cause it."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The apolipoprotein E ε4 allele raises the risk of Alzheimer disease, dementia with Lewy bodies and cerebral amyloid angiopathy, but its link with frontotemporal dementia is uncertain.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dementia with Lewy bodies seems unrelated to an Alzheimer gene, but carriers have a higher risk of it as well.\n\nReference · Harrison 22e, Ch. 442, pp. 3479–3480."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-bee352ad51f7cc5c55f1db03",
+    "sourceIndex": 45702,
+    "kind": "practice",
+    "q": "Below which Berg Balance Scale score is balance considered impaired, with a risk of falling?",
+    "o": [
+      "14",
+      "45",
+      "50",
+      "56"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**A Berg Balance Scale score of less than 45 out of 56 indicates balance impairment or a risk of falling.**\n\n**A. 14.** Fourteen is the number of items in the scale, covering balance in sitting and standing.\n**B. 45.** The patient keeps balance during tasks of increasing difficulty, each scored from 0 to 4.\n**C. 50.** A score of 50 lies above the limit of 45, so it does not by itself indicate impaired balance.\n**D. 56.** Fifty-six is the maximum, reached with a full score of 4 on every item.\n\nTrap: A score of 50 leaves several points lost and looks abnormal, but the limit is 45.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:05:16+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 14.** Fourteen is the number of items in the scale, covering balance in sitting and standing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 45.** The patient keeps balance during tasks of increasing difficulty, each scored from 0 to 4."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 50.** A score of 50 lies above the limit of 45, so it does not by itself indicate impaired balance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 56.** Fifty-six is the maximum, reached with a full score of 4 on every item."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A Berg Balance Scale score of less than 45 out of 56 indicates balance impairment or a risk of falling.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 50 leaves several points lost and looks abnormal, but the limit is 45.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 3, PDF p. 10."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-c05bf99712ce2c5b11971abe",
+    "sourceIndex": 45703,
+    "kind": "practice",
+    "q": "With high-density foam mattresses, how does turning every 4 hours compare with every 2 hours?",
+    "o": [
+      "Fewer pressure injuries",
+      "Similar injury rates",
+      "Twice as many injuries",
+      "More injuries in high-risk residents"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**On high-density foam mattresses, turning nursing home residents every 2, 3 or 4 hours gave no significant difference in pressure injuries.**\n\n**A. Fewer pressure injuries.** Injuries were not fewer: they developed in 3.1% with turning every 4 hours and in 2.5% with turning every 2 hours.\n**B. Similar injury rates.** With a good support surface the interval can therefore often be longer than 2 hours. Turning less often also spares the resident disturbed sleep.\n**C. Twice as many injuries.** The rates of 3.1% and 2.5% were close, and the difference was not significant.\n**D. More injuries in high-risk residents.** Injury rates did not differ between the high-risk and the moderate-risk residents.\n\nTrap: Twice as many injuries is what the old rule of turning every 2 hours would predict, but that rule has long lacked data to support it.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684.",
+    "ref": "Hazzard 8e, Ch. 46, pp. 683–684",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, pp. 683–684",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:05:16+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fewer pressure injuries.** Injuries were not fewer: they developed in 3.1% with turning every 4 hours and in 2.5% with turning every 2 hours."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Similar injury rates.** With a good support surface the interval can therefore often be longer than 2 hours. Turning less often also spares the resident disturbed sleep."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Twice as many injuries.** The rates of 3.1% and 2.5% were close, and the difference was not significant."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". More injuries in high-risk residents.** Injury rates did not differ between the high-risk and the moderate-risk residents."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On high-density foam mattresses, turning nursing home residents every 2, 3 or 4 hours gave no significant difference in pressure injuries.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Twice as many injuries is what the old rule of turning every 2 hours would predict, but that rule has long lacked data to support it.\n\nReference · Hazzard 8e, Ch. 46, pp. 683–684."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-30ac2103ec69252d3f8faa62",
+    "sourceIndex": 45704,
+    "kind": "practice",
+    "q": "Compared with short people, how does mortality differ in tall people?",
+    "o": [
+      "More cancer deaths, fewer cardiovascular deaths",
+      "More deaths of both kinds, cancer and cardiovascular",
+      "Fewer deaths of both kinds, cancer and cardiovascular",
+      "Fewer cancer deaths, more cardiovascular deaths"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**Tall stature is associated with lower mortality from cardiovascular disease but higher mortality from a wide range of cancers.**\n\n**A. More cancer deaths, fewer cardiovascular deaths.** The cancer finding fits the longer life of animals with weak growth signals.\n**B. More deaths of both kinds, cancer and cardiovascular.** The cancer half is right, but cardiovascular mortality is lower in tall people.\n**C. Fewer deaths of both kinds, cancer and cardiovascular.** The cardiovascular half is right, but mortality from many cancers is higher in tall people.\n**D. Fewer cancer deaths, more cardiovascular deaths.** Both halves are reversed: this pattern describes short people.\n\nTrap: Fewer deaths of both kinds seem natural because tall people are often wealthier, but cancer mortality does not follow that pattern.\n\nReference · Hazzard 8e, Ch. 1, pp. 15–16.",
+    "ref": "Hazzard 8e, Ch. 1, pp. 15–16",
+    "images": [],
+    "topic": 0,
+    "law": false,
+    "chapter": "1",
+    "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 1, pp. 15–16",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:05:16+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". More cancer deaths, fewer cardiovascular deaths.** The cancer finding fits the longer life of animals with weak growth signals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". More deaths of both kinds, cancer and cardiovascular.** The cancer half is right, but cardiovascular mortality is lower in tall people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Fewer deaths of both kinds, cancer and cardiovascular.** The cardiovascular half is right, but mortality from many cancers is higher in tall people."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fewer cancer deaths, more cardiovascular deaths.** Both halves are reversed: this pattern describes short people."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Tall stature is associated with lower mortality from cardiovascular disease but higher mortality from a wide range of cancers.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Fewer deaths of both kinds seem natural because tall people are often wealthier, but cancer mortality does not follow that pattern.\n\nReference · Hazzard 8e, Ch. 1, pp. 15–16."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-b0d1008127188e7072edf47a",
+    "sourceIndex": 45705,
+    "kind": "practice",
+    "q": "By when have 95% of stroke survivors reached their best daily function?",
+    "o": [
+      "4.5 weeks",
+      "6 weeks",
+      "12.5 weeks",
+      "26 weeks"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**Best function in activities of daily living (ADL) was reached within 12.5 weeks by 95% of stroke survivors, so most recovery falls in the first three months.**\n\n**A. 4.5 weeks.** Within 4.5 weeks 80% of patients had their best neurological recovery, which comes before function.\n**B. 6 weeks.** By 6 weeks only 80% had reached their best daily function.\n**C. 12.5 weeks.** Function lags slightly behind neurological recovery, which peaked by 11 weeks in the same share of patients.\n**D. 26 weeks.** Recovery may continue at a slower pace for 6 months, but few patients gain much after the first three.\n\nTrap: The figure of 6 weeks belongs to the same study, but it marks the point reached by 80% of patients, not 95%.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:05:16+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4.5 weeks.** Within 4.5 weeks 80% of patients had their best neurological recovery, which comes before function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 6 weeks.** By 6 weeks only 80% had reached their best daily function."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 12.5 weeks.** Function lags slightly behind neurological recovery, which peaked by 11 weeks in the same share of patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 26 weeks.** Recovery may continue at a slower pace for 6 months, but few patients gain much after the first three."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Best function in activities of daily living (ADL) was reached within 12.5 weeks by 95% of stroke survivors, so most recovery falls in the first three months.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The figure of 6 weeks belongs to the same study, but it marks the point reached by 80% of patients, not 95%.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 2, PDF pp. 2, 6."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-19e4766fc6661fd34f9e98fe",
+    "sourceIndex": 45706,
+    "kind": "practice",
+    "q": "Compared with presenilin 2 mutations, what course does Alzheimer disease take with presenilin 1 mutations?",
+    "o": [
+      "Earlier onset, slower progression",
+      "Earlier onset, faster progression",
+      "Later onset, slower progression",
+      "Later onset, faster progression"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Presenilin 1 mutations bring Alzheimer disease on earlier, at a mean of 45 years, and with a shorter, more rapidly progressive course.**\n\n**A. Earlier onset, slower progression.** Earlier onset is right, but the course is shorter, 6 to 7 years against 11.\n**B. Earlier onset, faster progression.** The mean onset is 45 years with presenilin 1 and 53 years with presenilin 2.\n**C. Later onset, slower progression.** Both halves describe presenilin 2, whose carriers may even fall ill after the age of 70.\n**D. Later onset, faster progression.** Faster progression is right, but the onset is earlier, at a mean of 45 years against 53.\n\nTrap: Later onset with slower progression is the presenilin 2 pattern, and the two genes are easily exchanged.\n\nReference · Harrison 22e, Ch. 442, p. 3479.",
+    "ref": "Harrison 22e, Ch. 442, p. 3479",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch442",
+    "chapterTitle": "Harrison 22e ch. 442 – Alzheimer’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 442, p. 3479",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:11:29+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Earlier onset, slower progression.** Earlier onset is right, but the course is shorter, 6 to 7 years against 11."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Earlier onset, faster progression.** The mean onset is 45 years with presenilin 1 and 53 years with presenilin 2."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Later onset, slower progression.** Both halves describe presenilin 2, whose carriers may even fall ill after the age of 70."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Later onset, faster progression.** Faster progression is right, but the onset is earlier, at a mean of 45 years against 53."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Presenilin 1 mutations bring Alzheimer disease on earlier, at a mean of 45 years, and with a shorter, more rapidly progressive course.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Later onset with slower progression is the presenilin 2 pattern, and the two genes are easily exchanged.\n\nReference · Harrison 22e, Ch. 442, p. 3479."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-fb8c498c6ad9bdb25d5be353",
+    "sourceIndex": 45707,
+    "kind": "practice",
+    "q": "Which antidepressant is least likely to provoke seizures in a patient with epilepsy?",
+    "o": [
+      "Bupropion",
+      "Sertraline",
+      "Amitriptyline",
+      "Nortriptyline"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Selective serotonin reuptake inhibitors such as sertraline typically have minimal effect on seizures, whereas tricyclic antidepressants may lower the seizure threshold.**\n\n**A. Bupropion.** Bupropion is listed among the drugs that can cause seizures.\n**B. Sertraline.** Depression occurs in about 20% to 30% of patients with epilepsy, so it should be looked for and treated.\n**C. Amitriptyline.** Amitriptyline is a tricyclic, a class that may lower the seizure threshold. It would be a choice for neuropathic pain only in a patient without epilepsy.\n**D. Nortriptyline.** Nortriptyline is a tricyclic too, so its milder anticholinergic effect does not remove the risk of seizures.\n\nTrap: Nortriptyline is the tricyclic best tolerated in old age, but like the others it may lower the seizure threshold.\n\nReference · Harrison 22e, Ch. 436, pp. 3414, 3426.",
+    "ref": "Harrison 22e, Ch. 436, pp. 3414, 3426",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, pp. 3414, 3426",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:11:29+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bupropion.** Bupropion is listed among the drugs that can cause seizures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sertraline.** Depression occurs in about 20% to 30% of patients with epilepsy, so it should be looked for and treated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Amitriptyline.** Amitriptyline is a tricyclic, a class that may lower the seizure threshold. It would be a choice for neuropathic pain only in a patient without epilepsy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nortriptyline.** Nortriptyline is a tricyclic too, so its milder anticholinergic effect does not remove the risk of seizures."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Selective serotonin reuptake inhibitors such as sertraline typically have minimal effect on seizures, whereas tricyclic antidepressants may lower the seizure threshold.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Nortriptyline is the tricyclic best tolerated in old age, but like the others it may lower the seizure threshold.\n\nReference · Harrison 22e, Ch. 436, pp. 3414, 3426."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-7a8b562924bf399ced5e9171",
+    "sourceIndex": 45708,
+    "kind": "practice",
+    "q": "When after the onset of anaphylaxis is a serum tryptase sample most informative?",
+    "o": [
+      "Within 10 minutes",
+      "At 1 to 2 hours",
+      "At 12 to 24 hours",
+      "At 1 to 2 weeks"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Serum tryptase peaks 60 to 90 minutes after the onset of anaphylaxis, so a sample at 1 to 2 hours best supports the diagnosis.**\n\n**A. Within 10 minutes.** So early a sample would suit histamine, whose level is measurable only within the first hour.\n**B. At 1 to 2 hours.** The level stays measurable for as long as 5 h, so a patient seen late in the afternoon of a reaction at noon can still be tested.\n**C. At 12 to 24 hours.** Tryptase can be measured only up to 5 h after the onset, so by then a normal level excludes nothing.\n**D. At 1 to 2 weeks.** A sample taken when the patient is stable is a second test: it gives the baseline with which the acute level is compared.\n\nTrap: Within 10 minutes the enzyme has not yet reached its peak, although an immediate sample seems the natural choice.\n\nReference · Harrison 22e, Ch. 364, p. 2813.",
+    "ref": "Harrison 22e, Ch. 364, p. 2813",
+    "images": [],
+    "topic": 51,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch364",
+    "chapterTitle": "Harrison 22e ch. 364 – Anaphylaxis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 364, p. 2813",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:14:12+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Within 10 minutes.** So early a sample would suit histamine, whose level is measurable only within the first hour."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". At 1 to 2 hours.** The level stays measurable for as long as 5 h, so a patient seen late in the afternoon of a reaction at noon can still be tested."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". At 12 to 24 hours.** Tryptase can be measured only up to 5 h after the onset, so by then a normal level excludes nothing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". At 1 to 2 weeks.** A sample taken when the patient is stable is a second test: it gives the baseline with which the acute level is compared."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Serum tryptase peaks 60 to 90 minutes after the onset of anaphylaxis, so a sample at 1 to 2 hours best supports the diagnosis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Within 10 minutes the enzyme has not yet reached its peak, although an immediate sample seems the natural choice.\n\nReference · Harrison 22e, Ch. 364, p. 2813."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-22b0b987640dd5dab830fba7",
+    "sourceIndex": 45709,
+    "kind": "practice",
+    "q": "Which form of adult-onset focal dystonia is the most common?",
+    "o": [
+      "Blepharospasm",
+      "Hand dystonia",
+      "Cervical dystonia",
+      "Spasmodic dysphonia"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Cervical dystonia, which turns or tilts the head, is the most common focal dystonia, at about 40% of patients.**\n\n**A. Blepharospasm.** Blepharospasm comes second, at about 15%, and interferes with reading and driving.\n**B. Hand dystonia.** Hand or leg dystonia accounts for about 10% and is often brought out by one task, such as writing.\n**C. Cervical dystonia.** The neck muscles may pull the head to one side, forward or backward. Botulinum toxin is the preferred treatment.\n**D. Spasmodic dysphonia.** Spasmodic dysphonia is rare, at about 2%, and gives the voice a choking or strained quality.\n\nTrap: Blepharospasm is well known in older women because it disables them, but it is less common than dystonia of the neck.\n\nReference · Harrison 22e, Ch. 447, pp. 3510, 3512.",
+    "ref": "Harrison 22e, Ch. 447, pp. 3510, 3512",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch447",
+    "chapterTitle": "Harrison 22e ch. 447 – Tremor, Chorea, and Other Movement Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 447, pp. 3510, 3512",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:14:12+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Blepharospasm.** Blepharospasm comes second, at about 15%, and interferes with reading and driving."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Hand dystonia.** Hand or leg dystonia accounts for about 10% and is often brought out by one task, such as writing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cervical dystonia.** The neck muscles may pull the head to one side, forward or backward. Botulinum toxin is the preferred treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Spasmodic dysphonia.** Spasmodic dysphonia is rare, at about 2%, and gives the voice a choking or strained quality."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cervical dystonia, which turns or tilts the head, is the most common focal dystonia, at about 40% of patients.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Blepharospasm is well known in older women because it disables them, but it is less common than dystonia of the neck.\n\nReference · Harrison 22e, Ch. 447, pp. 3510, 3512."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-e11320aa7fb8dcf63b380d7c",
+    "sourceIndex": 45710,
+    "kind": "practice",
+    "q": "Which mood stabilizer has been shown to reduce the risk of suicide?",
+    "o": [
+      "Lamotrigine",
+      "Lithium",
+      "Valproic acid",
+      "Carbamazepine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Lithium at a sustained adequate level has been shown to reduce the risk of suicide, a finding not yet apparent for other mood stabilizers.**\n\n**A. Lamotrigine.** Lamotrigine is approved for maintenance treatment, but no such effect on suicide has been shown.\n**B. Lithium.** The benefit comes at a price: therapeutic levels lie close to toxic levels, so close monitoring is needed.\n**C. Valproic acid.** Valproic acid may be more effective than lithium in rapid cycling or in mixed mania, which is a different advantage.\n**D. Carbamazepine.** Carbamazepine is approved for acute mania, not for a proven effect on suicide.\n\nTrap: Valproic acid often replaces lithium in old age because it seems easier to use, but it has not been shown to lower the risk of suicide.\n\nReference · Harrison 22e, Ch. 463, p. 3668.",
+    "ref": "Harrison 22e, Ch. 463, p. 3668",
+    "images": [],
+    "topic": 7,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch463",
+    "chapterTitle": "Harrison 22e ch. 463 – Psychiatric Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 463, p. 3668",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:14:12+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lamotrigine.** Lamotrigine is approved for maintenance treatment, but no such effect on suicide has been shown."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lithium.** The benefit comes at a price: therapeutic levels lie close to toxic levels, so close monitoring is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Valproic acid.** Valproic acid may be more effective than lithium in rapid cycling or in mixed mania, which is a different advantage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Carbamazepine.** Carbamazepine is approved for acute mania, not for a proven effect on suicide."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Lithium at a sustained adequate level has been shown to reduce the risk of suicide, a finding not yet apparent for other mood stabilizers.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Valproic acid often replaces lithium in old age because it seems easier to use, but it has not been shown to lower the risk of suicide.\n\nReference · Harrison 22e, Ch. 463, p. 3668."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-dbfbeaa3276cbce61766f0b9",
+    "sourceIndex": 45711,
+    "kind": "practice",
+    "q": "Which electrocardiographic change is expected with normal aging?",
+    "o": [
+      "Shorter QT interval",
+      "Right axis deviation",
+      "Longer PR interval",
+      "Narrower QRS complex"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**With normal aging the PR and QT intervals lengthen, the QRS (ventricular complex) widens and the axis shifts to the left.**\n\n**A. Shorter QT interval.** The QT interval becomes longer with age, so a short one needs another explanation.\n**B. Right axis deviation.** The axis deviates to the left with age, so a rightward axis is not explained by aging.\n**C. Longer PR interval.** Collagen deposited in the atria with age changes their electrical properties, so conduction from atrium to ventricle takes longer.\n**D. Narrower QRS complex.** The QRS complex widens with age instead, so narrowing is not an aging change.\n\nTrap: Right axis deviation may be passed over as a harmless shift, but the shift of normal aging is to the left.\n\nReference · Hazzard 8e, Ch. 73, pp. 1117, 1121.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1117, 1121",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 73, pp. 1117, 1121",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:11:29+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Shorter QT interval.** The QT interval becomes longer with age, so a short one needs another explanation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Right axis deviation.** The axis deviates to the left with age, so a rightward axis is not explained by aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Longer PR interval.** Collagen deposited in the atria with age changes their electrical properties, so conduction from atrium to ventricle takes longer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Narrower QRS complex.** The QRS complex widens with age instead, so narrowing is not an aging change."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**With normal aging the PR and QT intervals lengthen, the QRS (ventricular complex) widens and the axis shifts to the left.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Right axis deviation may be passed over as a harmless shift, but the shift of normal aging is to the left.\n\nReference · Hazzard 8e, Ch. 73, pp. 1117, 1121."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-eac24048a7def7c09351e72f",
+    "sourceIndex": 45712,
+    "kind": "practice",
+    "q": "Which debridement method cleared pressure injuries completely more often than standard debridement in controlled studies?",
+    "o": [
+      "Maggot therapy",
+      "Autolytic dressings",
+      "Wet-to-dry gauze",
+      "Collagenase ointment"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**In controlled studies maggot therapy achieved complete debridement of pressure injuries more often than standard debridement, 80% against 48%.**\n\n**A. Maggot therapy.** Disinfected fly larvae are placed on the wound at a density of 5 to 8 per square centimeter.\n**B. Autolytic dressings.** Autolytic debridement is slower than the other methods to achieve a clean wound bed, and it suits wounds that are not acutely infected.\n**C. Wet-to-dry gauze.** Wet-to-dry gauze removes viable as well as dead tissue and causes pain.\n**D. Collagenase ointment.** Enzymatic ointments work consistently and faster than autolysis, and they are often used after sharp debridement.\n\nTrap: Collagenase ointment is the familiar non-surgical choice, but the comparison with a higher rate of complete debridement was made with maggots.\n\nReference · Hazzard 8e, Ch. 46, p. 696.",
+    "ref": "Hazzard 8e, Ch. 46, p. 696",
+    "images": [],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 46, p. 696",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:16:35+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Maggot therapy.** Disinfected fly larvae are placed on the wound at a density of 5 to 8 per square centimeter."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Autolytic dressings.** Autolytic debridement is slower than the other methods to achieve a clean wound bed, and it suits wounds that are not acutely infected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Wet-to-dry gauze.** Wet-to-dry gauze removes viable as well as dead tissue and causes pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Collagenase ointment.** Enzymatic ointments work consistently and faster than autolysis, and they are often used after sharp debridement."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In controlled studies maggot therapy achieved complete debridement of pressure injuries more often than standard debridement, 80% against 48%.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Collagenase ointment is the familiar non-surgical choice, but the comparison with a higher rate of complete debridement was made with maggots.\n\nReference · Hazzard 8e, Ch. 46, p. 696."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-2364e414fd28a97bf2e684bf",
+    "sourceIndex": 45713,
+    "kind": "practice",
+    "q": "Which complication is more common in exertional heatstroke than in the heatstroke of older adults?",
+    "o": [
+      "Dry skin",
+      "Confusion",
+      "Core temperature above 40 °C",
+      "Rhabdomyolysis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rhabdomyolysis, disseminated intravascular coagulation and acute renal failure can occur in older adults but are more common in the exertional heatstroke of younger athletes.**\n\n**A. Dry skin.** Hot, dry skin is part of the definition of heatstroke in older adults, whose sweating response is reduced.\n**B. Confusion.** Major central nervous system abnormalities, such as confusion, are required for the diagnosis of heatstroke in either form.\n**C. Core temperature above 40 °C.** A core temperature above 40 °C defines heatstroke, so it is present in both forms.\n**D. Rhabdomyolysis.** Muscle that has worked hard in the heat breaks down, whereas older adults are usually struck at rest.\n\nTrap: Dry skin seems a sign of the most severe form, but it is a defining feature of the heatstroke seen in older adults.\n\nReference · Hazzard 8e, Ch. 39, p. 585.",
+    "ref": "Hazzard 8e, Ch. 39, p. 585",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "HOMEOSTASIS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 39, p. 585",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:16:35+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dry skin.** Hot, dry skin is part of the definition of heatstroke in older adults, whose sweating response is reduced."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Confusion.** Major central nervous system abnormalities, such as confusion, are required for the diagnosis of heatstroke in either form."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Core temperature above 40 °C.** A core temperature above 40 °C defines heatstroke, so it is present in both forms."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rhabdomyolysis.** Muscle that has worked hard in the heat breaks down, whereas older adults are usually struck at rest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rhabdomyolysis, disseminated intravascular coagulation and acute renal failure can occur in older adults but are more common in the exertional heatstroke of younger athletes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Dry skin seems a sign of the most severe form, but it is a defining feature of the heatstroke seen in older adults.\n\nReference · Hazzard 8e, Ch. 39, p. 585."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-98b5e7a8811d3459f5435e93",
+    "sourceIndex": 45714,
+    "kind": "practice",
+    "q": "Which frailty tool is scored from the physician's overall impression, without measurements or a checklist?",
+    "o": [
+      "Clinical Frailty Scale",
+      "Frailty Index",
+      "Physical frailty phenotype",
+      "FRAIL scale"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The Clinical Frailty Scale grades a person from very fit to severely frail by the overall impression of the clinician.**\n\n**A. Clinical Frailty Scale.** It predicts institutionalization and death about as well as the Frailty Index.\n**B. Frailty Index.** The Frailty Index is a ratio: the deficits present divided by all the deficits considered.\n**C. Physical frailty phenotype.** The physical phenotype needs measurements, such as gait speed and grip strength.\n**D. FRAIL scale.** The scale named for Fatigue, Resistance, Ambulation, Illnesses and Loss of weight (FRAIL) counts five yes-or-no items.\n\nTrap: An index of deficits also describes the whole person, but it needs a long count of variables, which makes it unwieldy at the bedside.\n\nReference · Hazzard 8e, Ch. 42, pp. 621–623.",
+    "ref": "Hazzard 8e, Ch. 42, pp. 621–623",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, pp. 621–623",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:14:12+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Clinical Frailty Scale.** It predicts institutionalization and death about as well as the Frailty Index."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Frailty Index.** The Frailty Index is a ratio: the deficits present divided by all the deficits considered."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Physical frailty phenotype.** The physical phenotype needs measurements, such as gait speed and grip strength."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". FRAIL scale.** The scale named for Fatigue, Resistance, Ambulation, Illnesses and Loss of weight (FRAIL) counts five yes-or-no items."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The Clinical Frailty Scale grades a person from very fit to severely frail by the overall impression of the clinician.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: An index of deficits also describes the whole person, but it needs a long count of variables, which makes it unwieldy at the bedside.\n\nReference · Hazzard 8e, Ch. 42, pp. 621–623."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-188f24d7a4477d82bf6f6e1d",
+    "sourceIndex": 45715,
+    "kind": "practice",
+    "q": "Which blood test best separates vitamin K deficiency from liver failure?",
+    "o": [
+      "Protein C level",
+      "Factor VII level",
+      "Factor V level",
+      "Prothrombin time"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Factor V is made in the liver without vitamin K, so a normal level beside a low factor VII (an extrinsic pathway factor) suggests vitamin K deficiency rather than liver failure.**\n\n**A. Protein C level.** Synthesis of protein C falls with hepatocyte failure and with vitamin K deficiency alike.\n**B. Factor VII level.** Factor VII depends on vitamin K and is made in the liver, so it falls in both conditions.\n**C. Factor V level.** Factor V is synthesized only in the hepatocyte and does not depend on vitamin K.\n**D. Prothrombin time.** The prothrombin time is prolonged in both, and in vitamin K deficiency it is the earliest sign because factor VII has a short half-life.\n\nTrap: The prothrombin time is what raises the question, but it is long in both conditions and cannot answer it.\n\nReference · Harrison 22e, Ch. 121, p. 935.",
+    "ref": "Harrison 22e, Ch. 121, p. 935",
+    "images": [],
+    "topic": 58,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch121",
+    "chapterTitle": "Harrison 22e ch. 121 – Coagulation Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 121, p. 935",
+      "outcome": "VERIFIED",
+      "release": "v991",
+      "route": "gaps2-2412",
+      "changedAt": "2026-12-24T21:14:12+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Protein C level.** Synthesis of protein C falls with hepatocyte failure and with vitamin K deficiency alike."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Factor VII level.** Factor VII depends on vitamin K and is made in the liver, so it falls in both conditions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Factor V level.** Factor V is synthesized only in the hepatocyte and does not depend on vitamin K."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prothrombin time.** The prothrombin time is prolonged in both, and in vitamin K deficiency it is the earliest sign because factor VII has a short half-life."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Factor V is made in the liver without vitamin K, so a normal level beside a low factor VII (an extrinsic pathway factor) suggests vitamin K deficiency rather than liver failure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The prothrombin time is what raises the question, but it is long in both conditions and cannot answer it.\n\nReference · Harrison 22e, Ch. 121, p. 935."
+      }
+    ],
+    "examForm": "fact"
   }
 ]
