@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v980",
+      "date": "2026-12-24",
+      "changes": [
+        "Tap Flag below an explanation that seems wrong or unclear. Add a note if you like. Your next notebook backup includes both."
+      ]
+    },
+    {
       "version": "v979",
       "date": "2026-12-24",
       "changes": [

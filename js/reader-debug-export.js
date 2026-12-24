@@ -15,7 +15,7 @@
     const result=[];
     for(let i=0;i<store.length;i++){
       const key=store.key(i);
-      if(!/^(?:(?:stage-a-highlights-v1|hazzard-number-points):(?:H?\d{1,3}s?|laws?|articles|bank|mock)|stage-a-display-v4|hazzard-(?:answer-highlights|attempt-crossouts|backup-reminder|backup-sent|bookmarks|chapters-sort|cloud-state|debug-log|drills|exam-simulation|failed-error-notes|flashcard-decks|flashcards|generated-flags|last-backup|last-screen|mcq(?:-bad|-flags|-id-aliases|-israeli-system|-log|-papers|-review|-saved|-view)?|missed|mock|place|practice-place|practice-settings|question-cursors|reading-progress|recent-chapters|removals|screen-resume|study-plan|timer|today-line|unplaced-seen|weak-practice|whats-new-seen)-v\d{1,3}(?:-r\d+)?)(?:-unreadable-[0-9-]+)?$/.test(key))continue;
+      if(!/^(?:(?:stage-a-highlights-v1|hazzard-number-points):(?:H?\d{1,3}s?|laws?|articles|bank|mock)|stage-a-display-v4|hazzard-(?:answer-highlights|explanation-flags|attempt-crossouts|backup-reminder|backup-sent|bookmarks|chapters-sort|cloud-state|debug-log|drills|exam-simulation|failed-error-notes|flashcard-decks|flashcards|generated-flags|last-backup|last-screen|mcq(?:-bad|-flags|-id-aliases|-israeli-system|-log|-papers|-review|-saved|-view)?|missed|mock|place|practice-place|practice-settings|question-cursors|reading-progress|recent-chapters|removals|screen-resume|study-plan|timer|today-line|unplaced-seen|weak-practice|whats-new-seen)-v\d{1,3}(?:-r\d+)?)(?:-unreadable-[0-9-]+)?$/.test(key))continue;
       const raw=store.getItem(key)||'',record={key,bytes:bytes(raw)};
       const schema=/-v(\d+)/.exec(key);
       if(schema)record.keyVersion=Number(schema[1]);
@@ -65,6 +65,7 @@
     });
     for(const m of values(read('hazzard-answer-highlights-v1')?.items))qrows(m.questionId).forEach(r=>mark(r,m));
     for(const [id,entry] of Object.entries(read('hazzard-study-plan-v1')?.errors||{}))if(entry?.rule?.trim())qrows(id).forEach(r=>r.notes++);
+    const explanationFlags=values(read(HazzardStorage.explanationFlags.key)?.items).filter(item=>item?.removed===false).length;
     const flags=new Set();
     for(const [id,f] of Object.entries(read(HazzardMCQ.BAD_KEY)?.items||{}))if(f.bad)flags.add(id);
     for(const f of read('hazzard-generated-flags-v1')||[])flags.add(f.id);
@@ -73,7 +74,7 @@
       for(const id of HazzardReview.due())qrows(id).forEach(r=>r.due++);
       return 'available';
     });
-    return {chapters:rows,questionMapping:mapping,dueState,unreadableKeys:invalid};
+    return {chapters:rows,explanationFlags,questionMapping:mapping,dueState,unreadableKeys:invalid};
   }
   function workerInfo(worker){
     if(!worker)return null;
