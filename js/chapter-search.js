@@ -325,7 +325,8 @@ function renderLibraryHits(rows,host,groups){
             snippet.textContent=text;
           }else{
             const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
-            snippet.dir=snippetDirection(text.slice(start,at+length));
+            // Include the words following a Latin medicine name in a Hebrew sentence.
+            snippet.dir=snippetDirection(text.slice(start,end));
             // Isolate context so bidi reordering cannot move the match behind the ellipsis.
             const before=notebookElement('bdi','',(start?'…':'')+text.slice(start,at));
             const after=notebookElement('bdi','',text.slice(at+length,end)+(end<text.length?'…':''));

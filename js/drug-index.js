@@ -353,7 +353,7 @@ window.HazzardDrugs = (() => {
           link.append(el('bdi',brand.name));
           if(brand.hebrewName){
             const hebrew=el('bdi',brand.hebrewName);
-            hebrew.dir='rtl';hebrew.lang='he';link.append(' ',hebrew);
+            hebrew.dir=HazzardChapterContent.textDir(brand.hebrewName);hebrew.lang='he';link.append(' ',hebrew);
           }
           row.append(link);
           if(brand.registrations?.length>1){
