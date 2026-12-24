@@ -1208,7 +1208,7 @@ function updateStorageNotice(){
   if(hasReaderNotice){
     const span=document.createElement('span');span.className='notice-text';span.textContent=readerParts.join(' ');
     notice.append(span);
-    if(routeFailure){
+    if(routeFailure&&!routeFailure.missing){
       const issue=routeFailure,retry=document.createElement('button');
       retry.type='button';retry.className='notice-link';retry.textContent='Retry';
       retry.onclick=async()=>{
@@ -2516,18 +2516,21 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(params.get('tab')==='flashcards'&&['missed','mistakes'].includes(params.get('order'))){
     params.set('order','due');params.delete('card');
   }
+  let missingPage=false;
+  const useHome=()=>{missingPage=true;url.search='?home=1';url.hash='';};
   const requestedTab=url.searchParams.get('tab'),requestedPanel=url.searchParams.get('panel');
   if(requestedTab==='home'||requestedTab==='practice'){url.searchParams.delete('tab');url.searchParams.set(requestedTab,'1');}
-  else if(requestedTab&&!Object.hasOwn(tabDestinations,requestedTab))url.search='?home=1';
-  if(requestedPanel&&requestedPanel!=='flashcards'&&!settingsParts.has(requestedPanel)&&!document.querySelector('[data-pane="'+CSS.escape(requestedPanel)+'"]'))url.search='?home=1';
+  else if(requestedTab&&!Object.hasOwn(tabDestinations,requestedTab))useHome();
+  if(requestedPanel&&requestedPanel!=='flashcards'&&!settingsParts.has(requestedPanel)&&!document.querySelector('[data-pane="'+CSS.escape(requestedPanel)+'"]'))useHome();
   if(url.href!==requested)HazzardScreenResume.keep({},url);
   launchParams=url.searchParams;
   const tab=launchParams.get('tab'),settings=launchParams.get('debug')==='1',hub=launchParams.get('practice')==='1';
   const stats=launchParams.get('stats')==='1';opensOnHome=settings||!!tab||hub||launchParams.get('home')==='1';
   let routeChapter=launchParams.get('chapter')||(!opensOnHome&&!stats&&launchParams.has('q')?'bank':'home');
   if(!stats&&!settings&&!hub&&!Object.hasOwn(tabDestinations,tab)&&!launchParams.has('panel')&&(routeChapter==='home'||!['bank','mock','drugs'].includes(routeChapter)&&!manifestChapters.some(c=>String(c.number)===routeChapter)&&(manifestLoaded||!/^\d+s?$/.test(routeChapter))&&!['laws','law','articles'].includes(routeChapter))){
+    if(routeChapter!=='home'){useHome();HazzardScreenResume.keep({},url);}
+    else if(!launchParams.has('home')){url.search='?home=1';HazzardScreenResume.keep({},url);}
     routeChapter='home';opensOnHome=true;
-    if(!launchParams.has('home')){url.search='?home=1';launchParams=url.searchParams;HazzardScreenResume.keep({},url);}
   }
   if(!launchParams.has('chapter')&&routeChapter==='bank'){url.searchParams.set('chapter','bank');HazzardScreenResume.keep({},url);launchParams=url.searchParams;}
   // A direct Chapters visit can follow an unscrolled chapter with no saved place.
@@ -2772,7 +2775,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
     },600);
   }
-  setRouteFailure(styleFailure);
+  setRouteFailure(styleFailure||(missingPage?{missing:true,message:'This link could not be found. Home is open.'}:null));
   document.dispatchEvent(new CustomEvent('reader-route-ready',{detail:{chapter:mountedId,mode:currentMode,url:url.href}}));
   }finally{
      if(isCurrent()){
