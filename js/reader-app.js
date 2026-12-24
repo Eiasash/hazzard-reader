@@ -1574,7 +1574,7 @@ function savedPlaceMode(p){
   return moved?.parts.some(el=>el.closest('[data-reading-full-only]'))?'full':'quick';
 }
 function rememberPlace(force=false){
-  if((!userScrolled&&!placeDirty&&force!==true)||loadingRoute||copy._mounting||!placeCapablePage()||currentMode==='questions'||$('#statsViewport')||mcq?.active||$('#reader').hidden||panel.open||media?.zoom.open)return true;
+  if((!userScrolled&&!placeDirty&&force!==true)||loadingRoute||copy._mounting||!placeCapablePage()||currentMode==='questions'||$('#statsViewport')||mcq?.active||$('#reader').hidden||panel.open||media?.zoom.open||media?.dialog?.open)return true;
   const all=readJSON(PLACE_KEY,{});all.chapters||={};
   const previous=all.chapters[cid];
   const place=readingTools.currentPlace(previous);
