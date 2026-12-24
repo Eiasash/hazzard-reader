@@ -300,38 +300,40 @@ confirmSent.onclick=()=>{
 }
 $('#backupNotebook').onclick=()=>exportBackup(false);
  sendNotebook.onclick=()=>exportBackup(true);
-// Unsaved practice records use the same timestamped merge as their regular stores.
-function includeUnsavedPractice(backup,unreadableInFile){
-  const drafts=backup.unsaved;
-  if(drafts==null)return;
-  if(!isRecord(drafts))throw Error('The unsaved practice data could not be read. Keep the backup file.');
-  function include(key,value){
-    validateNotebookValue(key,value);
-    const raw=backup.storage[key];
-    let current=null;
-    if(raw!==undefined){
-      try{const value=notebookValue(key,raw);validateNotebookValue(key,value);current=value;}
-      catch{unreadableInFile.add(key);}
+// Validate the separate drafts before combining them with any regular store.
+function practiceDrafts(drafts){
+  const entries=[];
+  if(drafts==null)return entries;
+  try{
+    if(!isRecord(drafts)||Object.keys(drafts).some(key=>!['answers','paper','errorNotes'].includes(key)))throw Error();
+    if(drafts.answers!=null)entries.push([HazzardMCQ.KEY,{version:1,answers:drafts.answers}]);
+    if(drafts.paper!=null){
+      const {settings,paper}=drafts.paper;
+      entries.push([HazzardMCQ.PAPER_KEY,{version:1,settings,paper,at:paper.at}]);
     }
-    backup.storage[key]=JSON.stringify(mergeNotebookValue(key,current,value));
-  }
-  if(drafts.answers)include(HazzardMCQ.KEY,{version:1,answers:drafts.answers});
-  if(drafts.paper){
-    const {settings,paper}=drafts.paper;
-    include(HazzardMCQ.PAPER_KEY,{version:1,settings,paper,at:Math.max(paper.at,...Object.values(paper.answers).map(a=>a.at))});
-  }
-  if(drafts.errorNotes)include(HazzardPlan.KEY,{...HazzardPlan.empty(),errors:drafts.errorNotes});
+    if(drafts.errorNotes!=null)entries.push([HazzardPlan.KEY,{...HazzardPlan.empty(),errors:drafts.errorNotes}]);
+    for(const [key,value] of entries){
+      validateNotebookValue(key,value);
+      if(key===HazzardMCQ.PAPER_KEY)value.at=Math.max(value.at,...Object.values(value.paper.answers).map(a=>a.at));
+    }
+    return entries;
+  }catch{throw Error('The unsaved practice data could not be read. Keep the backup file.');}
+}
+const bookNoteKey=key=>typeof key==='string'&&key.startsWith('stage-a-highlights-v1:')&&HazzardStorage.readingChapterId(key.slice('stage-a-highlights-v1:'.length));
+function validDraft(draft){
+  if(!isRecord(draft)||typeof draft.note!=='string'||typeof draft.id!=='string'||!Number.isFinite(draft.at)||draft.at<0)return false;
+  const {storageKey:key,kind,id,prior}=draft;
+  if(prior!=null&&(!isRecord(prior)||typeof prior.text!=='string'))return false;
+  if(kind==='answer')return key===HazzardAnswerHighlights.KEY&&/^a[\w-]+$/.test(id);
+  return bookNoteKey(key)&&(kind==='marks'?/^u\d+$/.test(id):kind==='ranges'&&/^r[\w-]*$/.test(id));
 }
 // Apply only to a surviving mark. Missing, changed or newer targets stay in the recovery view.
 function restorePendingNotes(notes,storage){
   const kept=[];
   for(const draft of notes||[]){
-    if(!draft||typeof draft.note!=='string')throw Error('A pending note could not be read. Keep the backup file.');
-    const {storageKey:key,kind,id,prior}=draft;
-    const answer=kind==='answer'&&key===HazzardAnswerHighlights.KEY;
-    const book=['marks','ranges'].includes(kind)&&/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key);
+    const {storageKey:key,kind,id,prior}=draft,answer=kind==='answer';
     let applied=false;
-    if((answer||book)&&typeof id==='string'&&Number.isFinite(draft.at)&&draft.at>=0&&Object.hasOwn(storage,key)){
+    if(Object.hasOwn(storage,key)){
       try{
         const store=JSON.parse(storage[key]);validateNotebookValue(key,store);
         const entries=answer?store.items:store[kind];
@@ -362,8 +364,8 @@ async function restoreFile(event){
     await HazzardMCQ.loadAliases();
     HazzardStorage.invalidateStudyValues();
     const unreadableInFile=new Set();
-    if(backup.pendingNotes!=null&&!Array.isArray(backup.pendingNotes))throw Error('The pending notes could not be read. Keep the backup file.');
-    includeUnsavedPractice(backup,unreadableInFile);
+    if(backup.pendingNotes!=null&&(!Array.isArray(backup.pendingNotes)||!backup.pendingNotes.every(validDraft)))throw Error('The pending notes could not be read. Keep the backup file.');
+    const drafts=practiceDrafts(backup.unsaved);
     // Parse the file once, before either merge plan. Skipped records must also
     // count as absent when applying removals or recovering damaged local data.
     const incomingValues=new Map();
@@ -375,10 +377,15 @@ async function restoreFile(event){
         try{
           if(typeof raw!=='string')throw Error();
           const value=notebookValue(key,raw);validateNotebookValue(key,value);
+          if(key.startsWith('stage-a-highlights-v1:')&&!bookNoteKey(key)&&!['home','bank','mock','drugs','cram'].includes(value.chapterId))throw Error();
           incomingValues.set(key,value);continue;
         }catch{/* Keep every readable store, even when this one is damaged. */}
       }
       unreadableInFile.add(key);delete backup.storage[key];
+    }
+    for(const [key,draft] of drafts){
+      const merged=mergeNotebookValue(key,incomingValues.get(key)??null,draft);
+      incomingValues.set(key,merged);backup.storage[key]=JSON.stringify(merged);
     }
     const plan=()=>{
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];

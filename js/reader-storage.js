@@ -22,7 +22,8 @@ window.HazzardStorage = (() => {
   const isRecord=HazzardMCQ.record;
   const stringList=value=>Array.isArray(value)&&value.every(x=>typeof x==='string');
   const colours=HazzardAnswerHighlights.highlightColours;
-  const validHighlight=mark=>mark&&colours.includes(mark.colour)&&typeof mark.text==='string';
+  const validNote=mark=>mark.note==null||typeof mark.note==='string';
+  const validHighlight=mark=>mark&&colours.includes(mark.colour)&&typeof mark.text==='string'&&validNote(mark);
   const sizes={small:12,medium:13.5,large:15};
 
   const REMOVALS_KEY='hazzard-removals-v1',REMOVALS_MAX=5000,REMOVALS_AGE=365*86400000;
@@ -100,7 +101,7 @@ window.HazzardStorage = (() => {
   else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws|articles)$/.test(id)&&progress(p)));
   else if(key===READING_KEY)valid=isRecord(value)&&isRecord(value.chapters)&&Object.values(value.chapters).every(p=>isRecord(p)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&typeof p.read==='boolean'&&(p.readAt===undefined||Number.isSafeInteger(p.readAt)&&p.readAt>=0));
   else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws|articles):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
-  else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value);
+  else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value)&&Object.values(value.items).every(validNote);
   else if(key===HazzardFlashcardStore.KEY)valid=HazzardFlashcardStore.valid(value);
   else if(key===HazzardPlan.KEY)valid=HazzardPlan.valid(value);
   else if(key===HazzardMCQ.KEY)valid=HazzardMCQ.validStore(value);
