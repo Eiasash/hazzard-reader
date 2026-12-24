@@ -319,11 +319,16 @@ const readerBookNames=['reader-chapter',...readerAnswerNames,'reading-layout','s
 // Starting a paper needs the same answer renderer as an ordinary question.
 // The directory of sittings needs only its score rows and controls.
 const readerQuestionBody=['question-explanation',...readerAnswerNames,'flashcard-reading'];
-const readerQuestionNames=params=>[
-  'question-data','answer-highlight-view','search-terms','question-search','set-complete','changed-questions',
-  ...(readerFullPaper(params)?['exam-simulation','exam-evidence']:['practice-directory','mistake-cards',
-    ...(readerChapterList(params)?[]:readerQuestionBody),'mcq-view'])
-];
+const readerQuestionNames=url=>{
+  const params=url.searchParams;
+  // A direct question can show its choices, explanation and list without building Weak spots.
+  return [
+    'question-data','answer-highlight-view','search-terms','question-search','set-complete','changed-questions',
+    ...(readerFullPaper(params)?['exam-simulation','exam-evidence']:['practice-directory',
+      ...(readerOwnQuestion(url)?[]:['mistake-cards']),
+      ...(readerChapterList(params)?[]:readerQuestionBody),'mcq-view'])
+  ];
+};
 // Read the saved route once for every class of preload. The application
 // validates the durable record by the same rule after storage is ready.
 const readerLaunchRecord=record=>typeof record?.url==='string'&&/^\?[^#]*[a-z]/i.test(record.url)&&!/[?&]panel=/.test(record.url)?record:null;
@@ -349,7 +354,7 @@ const readerOpensQuestions=!readerDirectory&&['bank','mock'].includes(readerChap
 const readerOpensBook=/^(?:\d+s?|laws?|articles|H\d+s)$/.test(readerChapter)&&!readerTab;
 const readerOpensNotebook=readerTab==='notebook'||readerParams.get('panel')==='notebook';
 const readerRouteNames=readerOpensQuestions?
-  [...readerContentNames,...readerQuestionNames(readerParams)]:
+  [...readerContentNames,...readerQuestionNames(readerEntry)]:
   readerOpensBook?[...readerContentNames,...readerBookNames,'flashcard-reading','changed-questions',
     ...(/^(?:\d+s|laws|articles)$/.test(readerChapter)?['memory-aids','cram']:[])]:
   readerOpensNotebook?['reader-notebook','reader-media','reader-passages','exam-evidence','search-terms','changed-questions']:

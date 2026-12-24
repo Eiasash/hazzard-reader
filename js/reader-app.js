@@ -2600,7 +2600,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     }
   }
   if(books&&!questions||pane==='cram')modules.push(loadReadingModules(currentMode==='study'||pane==='cram'),loadChapter());
-  if(questions)modules.push(scripts(readerQuestionNames(launchParams)));
+  if(questions)modules.push(scripts(readerQuestionNames(url)));
   if(medicines){
     const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
     // The shared search terms read the lookup themselves once they are loaded (a search may already hold it).
