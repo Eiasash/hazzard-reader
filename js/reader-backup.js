@@ -363,8 +363,23 @@ async function restoreFile(event){
     HazzardStorage.invalidateStudyValues();
     const unreadableInFile=new Set();
     if(backup.pendingNotes!=null&&!Array.isArray(backup.pendingNotes))throw Error('The pending notes could not be read. Keep the backup file.');
-    const noteKeys=new Set((backup.pendingNotes||[]).map(n=>n?.storageKey));
     includeUnsavedPractice(backup,unreadableInFile);
+    // Parse the file once, before either merge plan. Skipped records must also
+    // count as absent when applying removals or recovering damaged local data.
+    const incomingValues=new Map();
+    for(const [key,raw] of Object.entries(backup.storage)){
+      if(deviceFileKeys.has(key)||recoveryFileKey(key)){
+        if(validDeviceFileValue(key,raw))continue;
+      }else{
+        if(!isNotebookKey(key))throw Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
+        try{
+          if(typeof raw!=='string')throw Error();
+          const value=notebookValue(key,raw);validateNotebookValue(key,value);
+          incomingValues.set(key,value);continue;
+        }catch{/* Keep every readable store, even when this one is damaged. */}
+      }
+      unreadableInFile.add(key);delete backup.storage[key];
+    }
     const plan=()=>{
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
       // A complete file can recover appearance after device storage is cleared.
@@ -376,8 +391,7 @@ async function restoreFile(event){
       const restoreAppearance=Object.hasOwn(backup.storage,LAST_BACKUP_KEY)&&
         !hasActiveSaved&&localStorage.getItem('stage-a-display-v4')===null;
       for(const [key,raw] of Object.entries(backup.storage)){
-        if(deviceFileKeys.has(key)||recoveryFileKey(key)){
-          if(!validDeviceFileValue(key,raw))throw Error('This backup contains unreadable device settings. Nothing was restored.');
+        if(!incomingValues.has(key)){
           const existing=localStorage.getItem(key);
           // An import can fill a missing device setting, but never replace a newer local value.
           if(existing===null){saved[key]=null;mergedStorage[key]=raw;}
@@ -385,14 +399,7 @@ async function restoreFile(event){
           else if(key==='hazzard-whats-new-seen-v1'&&Number(raw.slice(1))>Number(existing.slice(1)))mergedStorage[key]=raw;
           continue;
         }
-        if(!isNotebookKey(key))throw new Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
-        let incoming;
-        try{if(typeof raw!=='string')throw Error();incoming=notebookValue(key,raw);validateNotebookValue(key,incoming);}
-        catch{
-          // The unreadable source can be the very reason the exporter kept its note separately.
-          if(noteKeys.has(key)&&(key===HazzardAnswerHighlights.KEY||/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key))){unreadableInFile.add(key);continue;}
-          throw Error('This backup contains unreadable notebook data. Nothing was restored.');
-        }
+        const incoming=incomingValues.get(key);
         // A file restores study data. Keep this device's appearance, including its implicit defaults.
         if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
@@ -435,7 +442,15 @@ async function restoreFile(event){
     HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
      restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
     showRestored(changes.map(change=>change.key));
-    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
+    const skipped=[...new Set([...unreadableInFile].map(key=>{
+      if(deviceFileKeys.has(key)||recoveryFileKey(key))return 'Device settings';
+      if(key==='stage-a-display-v4')return 'Appearance';
+      if(key==='hazzard-chapters-sort-v1')return 'Chapter order';
+      if(key===HazzardMCQ.VIEW_KEY)return 'Question view';
+      if(/^hazzard-timer-v[12]$/.test(key))return 'Timer';
+      return HazzardStorage.storeLabel(key);
+    }))];
+    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}
