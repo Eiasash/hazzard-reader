@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v979",
+      "date": "2026-12-24",
+      "changes": [
+        "Explanations of 161 more questions, 160 of them from past exams (among them Israeli law, pain, Parkinson disease, thyroid disease, heart valves and incontinence), now say for each wrong answer when it would be the right one and name the tempting wrong answer in a Trap line. One sarcopenia question whose answer could be guessed from the choices is taken out."
+      ]
+    },
+    {
       "version": "v978",
       "date": "2026-12-24",
       "changes": [
