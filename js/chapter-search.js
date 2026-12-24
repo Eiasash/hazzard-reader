@@ -234,8 +234,7 @@ function libraryQuestionFilter(active){
 }
 function refreshQuestionMenus(){
   if(reader.currentView==='library'&&libraryQuestions?.state.unansweredOnly&&libraryQuestions.button.isConnected){
-    const groups=Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
-    searchChapters(groups);
+    searchChapters(libraryGroups());
   }
 }
 function setLibrarySearch({scopes=[]}){
@@ -247,11 +246,14 @@ function setLibrarySearch({scopes=[]}){
   }
 }
 setLibrarySearch({});
+function libraryGroups(){
+  return Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
+}
 function rememberLibrarySearch(includePosition=false){
   const query=$('#chapterSearch').value;
   const state=query.trim()?{query,scopes:librarySearch.scopes,at:Date.now()}:null;
   if(state&&includePosition){
-    state.groups=Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
+    state.groups=libraryGroups();
     state.windowY=scrollY;state.listY=chapterListY;state.topBarHidden=reader.topBarHidden;
   }
   HazzardScreenResume.set('chapters',state);
@@ -274,6 +276,7 @@ $('#librarySearchScope').onclick=e=>{
   rememberLibrarySearch();
   searchChapters();
 };
+const groupOpen=(groups,key,index)=>groups?!!groups[key]:index===0;
 function renderLibraryHits(rows,host,groups){
     // Each render shows the whole current result: the early matches are replaced, never listed twice.
     host.replaceChildren();
@@ -301,7 +304,7 @@ function renderLibraryHits(rows,host,groups){
       summary.append(notebookElement('span','',hits[0].label),notebookElement('small','',hits.length.toLocaleString('en-GB')));
       summary.lastElementChild.setAttribute('aria-label',hits.length+' matches');
       fold.append(summary,list);
-      fold.open=groups?!!groups[key]:host.childElementCount<3;
+      fold.open=groupOpen(groups,key,host.childElementCount);
       const fill=()=>{
         if(!fold.open||list.childElementCount)return;
         const batch=document.createDocumentFragment();
@@ -355,7 +358,8 @@ function showLibrarySearch(active){
     if(reader.currentView==='library'&&!library.hasAttribute('data-searching'))restore();
   });
 }
- async function searchChapters(groups){
+async function searchChapters(groups){
+  if(groups&&!Object.keys(groups).length)groups=null;
   clearTimeout(searchTimer);
   ensureChapterRows();
   const ticket=++searchTicket,input=$('#chapterSearch'),query=input.value.trim().replace(/\s+/g,' ');
@@ -566,8 +570,11 @@ function showLibrarySearch(active){
   if(ticket!==searchTicket)return;
    rows.sort(compare);
    const whole=rows.filter(row=>!row.hit.partial),guessed=whole.filter(row=>row.hit.guess);
-   const opened=earlyMatchCount?Object.fromEntries([...host.querySelectorAll('details[data-search-group]')].map(fold=>[fold.dataset.searchGroup,fold.open])):null;
-   renderLibraryHits(whole.length?whole:rows,host,opened?{...groups,...opened}:groups);
+   // Keep an explicit fold choice or a restored visit. A provisional first hit may rank much lower once all parts arrive.
+   if(earlyMatchCount&&[...host.children].some((fold,i)=>fold.open!==groupOpen(groups,fold.dataset.searchGroup,i))){
+     groups={...groups,...libraryGroups()};
+   }
+   renderLibraryHits(whole.length?whole:rows,host,groups);
   // The count says how many of the places were not found as typed: by another name, or with another spelling.
   const number=n=>n.toLocaleString('en-GB'),kinds=new Set(guessed.map(row=>row.hit.guess));
   const how=kinds.size>1?'by another name or spelling':kinds.has('name')?'by another name':'with another spelling';
@@ -587,6 +594,6 @@ $('#chapterSearch').oninput=()=>{
   rememberLibrarySearch();
   searchTimer=setTimeout(searchChapters,65);
 };
-  return {savedLibrary,routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
+  return {savedLibrary,libraryGroups,routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
     get options(){return librarySearch;},get listY(){return chapterListY;},set listY(y){chapterListY=y;}};
 };
