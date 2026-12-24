@@ -402,17 +402,15 @@ window.HazzardDrugs = (() => {
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       name.dir='auto';meta.dir='auto';summary.append(name,meta);
-      // The brand a row was found by is named when the typed words themselves are not in its name or class.
+      // The compact lookup already includes generic names, registered brands and combination names.
+      // Keep the large references file for the moment the reader opens this medicine.
       if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.name,entry.class].join(' ')),true)){
-        loadEntry(entry).then(detail=>{
-          const names=(detail.israeliBrands||[]).flatMap(brand=>[brand.name,brand.hebrewName]).filter(Boolean);
-          const exact=entry.aliases.find(name=>normalize(name)===query.text);
-          const matched=exact&&names.some(name=>normalize(name).startsWith(normalize(exact)))?[exact]:
-            [...new Set(names.filter(name=>query.test(HazzardSearchTerms.prepare(name),true)))];
-          if(!matched.length||!summary.isConnected)return;
-          const brand=el('small','Matched brand: ','drug-brand-match'),label=el('bdi',matched.join(' · '));
-          brand.append(label);summary.append(brand);
-        }).catch(()=>{});
+        const exact=entry.aliases.find(name=>HazzardSearchTerms.normalize(name)===query.text);
+        const matched=exact?[exact]:entry.aliases.filter(name=>query.test(HazzardSearchTerms.prepare(name),true));
+        if(matched.length){
+          const label=el('small','Matched name: ','drug-brand-match');
+          label.append(el('bdi',matched.join(' · ')));summary.append(label);
+        }
       }
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       if (entry.id === selected || (entry.previousId && entry.previousId === selected)) { row.open = true; populateRow(row); }
