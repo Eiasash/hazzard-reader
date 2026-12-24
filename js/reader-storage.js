@@ -303,11 +303,19 @@ window.HazzardStorage = (() => {
       else{const old=merged.marks[id];if(addTime(mark)>addTime(old)){merged.marks[id]=mark;if(old.text!==mark.text)keepHistory({id,...old});}else if(old.text!==mark.text)keepHistory({id,...mark});}
     }
     for(const mark of incoming.history||[])keepHistory(mark);
-    for(const [id,mark] of Object.entries(incoming.ranges||{})){
-      const same=Object.keys(merged.ranges).find(k=>rangeSignature(merged.ranges[k])===rangeSignature(mark));
+    if(!incoming.ranges)return merged;
+    // A backup can contain thousands of marks. Index each saved passage
+    // once, keeping the first match just as the ordered lookup did.
+    const rangesByText=new Map();
+    for(const [id,mark] of Object.entries(merged.ranges)){
+      const signature=rangeSignature(mark);
+      if(!rangesByText.has(signature))rangesByText.set(signature,id);
+    }
+    for(const [id,mark] of Object.entries(incoming.ranges)){
+      const signature=rangeSignature(mark),same=rangesByText.get(signature);
       if(same!==undefined){if(addTime(mark)>addTime(merged.ranges[same]))merged.ranges[same]=mark;continue;}
       let target=id,n=1;while(Object.hasOwn(merged.ranges,target))target=id+'-restored-'+n++;
-      merged.ranges[target]=mark;
+      merged.ranges[target]=mark;rangesByText.set(signature,target);
     }
     return merged;
   }
