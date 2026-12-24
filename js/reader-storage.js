@@ -552,6 +552,9 @@ window.HazzardStorage = (() => {
   // three well-formed older stores. Only a published grade may authorize
   // recovery. Checkpoint the three stores together without waiting behind
   // a whole-notebook snapshot. Only the latest checkpoint is retained.
+  // Keep enough prior fingerprints for a rapid sitting while Chrome delays
+  // its disk flush. Only one full checkpoint is stored, as before.
+  const GRADE_HISTORY=100;
   const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
   const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
   const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
@@ -573,7 +576,7 @@ window.HazzardStorage = (() => {
     const after=gradeBytes();
     if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
     const prior=graded&&graded[0]===beforeGrade[0]&&graded[1]===beforeGrade[1]?gradeBases:[];
-    gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-KEEP);
+    gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-GRADE_HISTORY);
     graded=after;
     checkpointGrade(after,gradeBases).catch(error=>setError('snapshot',snapshotFailure(error),error));
   });
@@ -607,7 +610,7 @@ window.HazzardStorage = (() => {
     // A second kill can precede Chrome's flush of this recovery itself.
     // Carry the verified chain until the browser starts with the same bytes.
     graded=after;
-    gradeBases=previous.slice(-KEEP);
+    gradeBases=previous.slice(-GRADE_HISTORY);
     invalidateStudyValues();
     status.restored+=written.length;
   }
