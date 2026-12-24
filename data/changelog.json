@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v976",
+      "date": "2026-12-24",
+      "changes": [
+        "Explanations of 58 questions, 20 of them from past exams (among them frailty screening, delirium, Parkinson disease, urinary incontinence and dementia), now say for each wrong answer when it would be the right one. One Alzheimer disease question is taken out."
+      ]
+    },
+    {
       "version": "v975",
       "date": "2026-12-24",
       "changes": [
