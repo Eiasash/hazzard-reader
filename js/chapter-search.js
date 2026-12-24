@@ -118,7 +118,7 @@ async function refreshLibraryMarks(){
     }
   }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
 }
-let searchTicket=0,searchTimer;
+let searchTicket=0,searchTimer,previewGroups;
 const chapters=new Map(manifestChapters.map(entry=>[String(entry.number),entry]));
 // One index per searched collection (the reading pages, the questions): its parts, and the parts that hold each printed
 // word. The shared search terms say which words to look up; a candidate part still has to pass their matcher.
@@ -248,7 +248,9 @@ function setLibrarySearch({scopes=[]}){
 }
 setLibrarySearch({});
 function libraryGroups(){
-  return Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
+  const folds=$$('#chapterResults details[data-search-group]');
+  if(previewGroups&&!folds.some((fold,i)=>fold.open!==groupOpen(previewGroups.saved,fold.dataset.searchGroup,i)))return previewGroups.saved;
+  return {...previewGroups?.saved,...Object.fromEntries(folds.map(d=>[d.dataset.searchGroup,d.open]))};
 }
 function rememberLibrarySearch(includePosition=false){
   const query=$('#chapterSearch').value;
@@ -361,6 +363,7 @@ function showLibrarySearch(active){
 }
 async function searchChapters(groups){
   if(groups&&!Object.keys(groups).length)groups=null;
+  previewGroups=null;
   clearTimeout(searchTimer);
   ensureChapterRows();
   const ticket=++searchTicket,input=$('#chapterSearch'),query=input.value.trim().replace(/\s+/g,' ');
@@ -394,6 +397,7 @@ async function searchChapters(groups){
      if(!found)return;
      if(!earlyMatchCount){
        earlyMatchCount=found;
+       previewGroups={saved:groups};
        renderLibraryHits(rows.filter(row=>!row.hit.partial).sort(compare),host,groups);
      }else if(found===countShown||performance.now()-countAt<150)return;
      countShown=found;countAt=performance.now();
@@ -445,23 +449,18 @@ async function searchChapters(groups){
      const medicine=await HazzardSearchTerms.medicine(query,slip).catch(()=>null);
      if(medicine&&ticket===searchTicket)add({chapter:'drugs',label:'Medicines',text:medicine.label,titleMatch:true,hit:{at:0,length:medicine.label.length,exact:true,guess:slip?'spelling':undefined},heading:true,source:'Medicine',href:'?chapter=drugs&drug='+encodeURIComponent(medicine.id)});
    };
-   if(!chapterOnly&&!printed&&!scopes.length&&!rows.length){await addMedicine(false);if(ticket!==searchTicket)return;}
-   if(!chapterOnly)showFirstMatches();
    if(!chapterOnly){
-     // Let a title or clinical alias open immediately, even on a slow connection.
+     let waiting=true;
+     const names=HazzardSearchTerms.ready().then(ready=>{waiting=false;return ready;});
+     showFirstMatches();
      if(earlyMatchCount)await macroYield();
-     if(ticket!==searchTicket)return;
      const tasks=[],indexes=[readingIndex,...(wants('question')?[questionIndex]:[])];
-     const [testSections]=await Promise.all([sections,HazzardSearchTerms.ready()]);
+     const testSections=await sections;
      if(ticket!==searchTicket)return;
-     // The medicines' names are in: read the typed words again, then let a rare or marked word stand for its neighbours.
-     // A listed name found through another spelling opens its chapter too.
-     term=await spelt(HazzardSearchTerms.compile(query),indexes).catch(()=>HazzardSearchTerms.compile(query));
-     if(ticket!==searchTicket)return;
-     titles();
      function source(name,index,read,scan){
        const visited=new Set();
        const run=async partial=>{
+         if(!partial)visited.clear();
          const ids=await (partial?index.inside(term.keys[0]?.word):index.parts(term.keys));
          const consume=async()=>{
            let slice=performance.now();
@@ -549,6 +548,27 @@ async function searchChapters(groups){
        });
      }
      const search=partial=>Promise.all(tasks.map(task=>task(partial)));
+     // Read the typed words while the medicine list is in flight. Reuse that pass unless a brand or another
+     // spelling actually changed the matcher. In that case the file owners already hold the downloaded parts.
+     const initial=waiting?rows.slice():null;
+     const direct=initial&&search(false);
+     const ready=await names;
+     if(ticket!==searchTicket)return;
+     const typed=HazzardSearchTerms.compile(query);
+     const complete=await spelt(typed,indexes).catch(()=>typed);
+     if(direct)await direct;
+     if(ticket!==searchTicket)return;
+     const reuse=direct&&!typed.branded&&complete===typed;
+     if(direct&&!reuse){
+       rows.length=0;seen.clear();initial.forEach(add);
+     }
+     if(ready&&!printed&&!scopes.length&&!(initial||rows).length){
+       await addMedicine(false);
+       if(ticket!==searchTicket)return;
+       showFirstMatches();
+     }
+     term=complete;
+     titles();
      const harrison=async()=>{
        if(!wants('book'))return;
        try{
@@ -561,7 +581,8 @@ async function searchChapters(groups){
      };
      // Give the top matching book or question group the connection
      // first when the title did not already answer the query.
-     if(earlyMatchCount)await Promise.all([search(false),harrison()]);
+     if(reuse)await harrison();
+     else if(earlyMatchCount)await Promise.all([search(false),harrison()]);
      else{
        await search(false);
        if(ticket!==searchTicket)return;
@@ -569,7 +590,7 @@ async function searchChapters(groups){
      }
      if(ticket!==searchTicket)return;
      // Nothing matches as typed: a medicine one letter away opens in Medicines. Nothing matches whole: parts of words count.
-     if(!scopes.length&&!rows.some(row=>!row.hit.partial&&!row.hit.guess))await addMedicine(true);
+     if(ready&&!scopes.length&&!rows.some(row=>!row.hit.partial&&!row.hit.guess))await addMedicine(true);
      if(ticket!==searchTicket)return;
      if(!rows.some(row=>!row.hit.partial))await search(true);
    }
@@ -577,9 +598,8 @@ async function searchChapters(groups){
    rows.sort(compare);
    const whole=rows.filter(row=>!row.hit.partial),guessed=whole.filter(row=>row.hit.guess);
    // Keep an explicit fold choice or a restored visit. A provisional first hit may rank much lower once all parts arrive.
-   if(earlyMatchCount&&[...host.children].some((fold,i)=>fold.open!==groupOpen(groups,fold.dataset.searchGroup,i))){
-     groups={...groups,...libraryGroups()};
-   }
+   if(earlyMatchCount)groups=libraryGroups();
+   previewGroups=null;
    renderLibraryHits(whole.length?whole:rows,host,groups);
   // The count says how many of the places were not found as typed: by another name, or with another spelling.
   const number=n=>n.toLocaleString('en-GB'),kinds=new Set(guessed.map(row=>row.hit.guess));

@@ -254,7 +254,8 @@ window.HazzardSearchTerms = (() => {
     const entry=named(span),found=[];
     if(entry?.loose)found.push(term(entry.name,{attached:hebrew(entry.name),loose:true,guess:entry.guess}));
     if(entry?.term)found.push(begins(entry.term,entry.loose?{loose:true,guess:entry.guess}:undefined));
-    return {entry,found:[...found,...generics(normalize(span),false)]};
+    const medicines=generics(normalize(span),false);
+    return {entry,found:[...found,...medicines],branded:medicines.length>0};
   }
   // A name printed with digits, hyphens or other marks between its letters (CHA₂DS₂-VASc, HAS-BLED, T-score), found by its
   // letters in the lower-case text. Typed digits must be printed; without them the marks between the letters may be digits
@@ -334,6 +335,7 @@ window.HazzardSearchTerms = (() => {
     // The typed words in their places: a run of words that is a listed name or a medicine keeps its other names beside it.
     // A listed Hebrew name typed letter for letter, and a medicine's Hebrew name, are also found with a letter attached in front.
     const slots=[];
+    let branded=false;
     for(let i=0;i<plain.length;){
       let size=Math.min(5,plain.length-i),known={found:[]};
       for(;size>1;size--){
@@ -341,6 +343,7 @@ window.HazzardSearchTerms = (() => {
         if(known.found.length||known.entry)break;
       }
       if(size===1)known=others(plain[i]);
+      branded ||= known.branded;
       const typed=plain.slice(i,i+size).join(' '),attached=hebrew(typed)&&(known.entry?!known.entry.loose:known.found.length>0);
       slots.push({typed,listed:!!known.entry,phrase:term(typed,{attached}),own:plain.slice(i,i+size).map(word=>term(word,{attached:attached&&size===1})),
         others:[...known.found,...(fixes?.get(slots.length)||[])],words:normalize(typed).split(' ').filter(Boolean)});
@@ -541,7 +544,7 @@ window.HazzardSearchTerms = (() => {
       if(whole.length)extra.set('all',whole);
       return extra.size?{...understood(query,extra),named:query.named||name||undefined}:compiled;
     }
-    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,keys,doubts,respelt};
+    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,branded,keys,doubts,respelt};
     return compiled;
   }
   function compile(value) {
