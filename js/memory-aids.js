@@ -16,10 +16,13 @@ window.HazzardMemoryAids = (() => {
       const early = window.HazzardEarlyFetch?.get(path);
       window.HazzardEarlyFetch?.delete(path);
       const req = (early || fetch(path)).then(response => {
-        if (response.status === 404) return [];
         if (!response.ok) throw Error('Memory aids unavailable. Reconnect and retry.');
         return response.json();
-      }).catch(error => { byChapter.delete(chapter); throw error; });
+      }).catch(() => {
+        // Every Study page has a file, including pages with no hooks. Recover its rows from the complete index.
+        byChapter.delete(chapter);
+        return load().then(data => data.chapters[chapter] || []);
+      });
       byChapter.set(chapter, req);
     }
     return byChapter.get(chapter);
