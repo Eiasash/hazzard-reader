@@ -160,19 +160,19 @@ def practice_wording(q):
     return hashlib.sha256(data.encode('utf-8')).hexdigest()[:24]
 
 
-def generate(root=ROOT):
+def generate():
     # Check the source bank before sanitising paths or writing any release output.
-    faults = question_standard.check(root)
+    faults = question_standard.check(ROOT)
     if faults:
         raise ValueError(f'Question standard failed ({len(faults)}):\n' + '\n'.join(faults[:30]))
     print('Question standard PASS')
-    bank = json.loads((root / 'data/mcq/all.json').read_text(encoding='utf-8'))
+    bank = json.loads((ROOT / 'data/mcq/all.json').read_text(encoding='utf-8'))
     # Before the reader recorded wording on a grade, the only comparable
     # value was its date. The frozen release history maps each old wording
     # to the main merge that last changed its stem or choices (0 for the
     # original). Later wordings use their own fingerprint, including when
     # a source check only changes the explanation or was done days earlier.
-    history = json.loads((root / 'tools/practice-wording.json').read_bytes())
+    history = json.loads((ROOT / 'tools/practice-wording.json').read_bytes())
     previous = {key: int(at) for at, keys in history['releases'].items() for key in keys}
     wording = {}
     for q in bank:
@@ -182,8 +182,8 @@ def generate(root=ROOT):
     titles = review_titles(bank)
     all_questions = [clean_question(align_review(q, titles)) for q in bank]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.
-    sittings = json.loads((root / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
-    simulation = root / 'js/exam-attempt-store.js'
+    sittings = json.loads((ROOT / 'data/mcq/exam-catalog.json').read_text(encoding='utf-8')).get('basicSittings', {})
+    simulation = ROOT / 'js/exam-attempt-store.js'
     original = simulation.read_text(encoding='utf-8')
     updated, count = re.subn(r'(  // BEGIN GENERATED BASIC SITTINGS\n).*?(\n  // END GENERATED BASIC SITTINGS)',
                              lambda m: m[1] + '  const BASIC_SITTINGS = ' + json.dumps(sittings, separators=(',', ':')) + ';' + m[2], original, flags=re.S)
@@ -192,8 +192,8 @@ def generate(root=ROOT):
     if updated != original:
         simulation.write_text(updated, encoding='utf-8', newline='\n')
     catalog, chunks = [], {}
-    references = build_exam_references(write=(root == ROOT))['questions']
-    chapters = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))['chapters']
+    references = build_exam_references(write=True)['questions']
+    chapters = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))['chapters']
     chapter_titles = {str(c['number']): c['title'] for c in chapters}
     reader_chapters = {}
     for q in all_questions:
@@ -220,7 +220,7 @@ def generate(root=ROOT):
     outputs['data/mcq/search-text.json'] = {q['id']: re.sub(r'\s+', ' ', q.get('explanation') or '').strip() for q in all_questions if not q.get('retired')}
     outputs.update({f'data/mcq/chunks/{key}.json': value for key, value in sorted(chunks.items())})
     for name, value in outputs.items():
-        path = root / name
+        path = ROOT / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(value, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8', newline='\n')
     return outputs
