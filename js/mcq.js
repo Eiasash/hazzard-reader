@@ -1110,7 +1110,7 @@ window.HazzardMCQ = (() => {
   function publishTodayProgress(items=todayCatalog){
     if(!items)return null;
     const keys=[CURSORS_KEY,KEY,LOG_KEY,BAD_KEY,SETTINGS_KEY,HazzardReview.KEY];
-    const stamp=[HazzardReview.day(),...keys.map(key=>localStorage.getItem(key))];
+    const stamp=[HazzardReview.day(),window.HazzardPlan?.examDate(),...keys.map(key=>localStorage.getItem(key))];
     if(items!==todayCatalog||!todayProgressStamp||stamp.some((value,i)=>value!==todayProgressStamp[i])){
       // Every surface uses the device's run and the current grades, independent of its history entry.
       const session=todaySession(null,stamp[0]),batch=dailyReviewBatch(items,session);
