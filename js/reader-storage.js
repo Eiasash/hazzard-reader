@@ -891,7 +891,12 @@ window.HazzardStorage = (() => {
       invalidateStudyValues(event.key);
       // Another window removed it on purpose; a null key is a clear.
       if(event.newValue===null)for(const key of event.key===null?Object.keys(latestCopy):[event.key])removedKeys.add(key);
-      else removedKeys.delete(event.key);
+      else{
+        removedKeys.delete(event.key);
+        // A hidden window will not take its own snapshot. Keep the last
+        // value it saw, even there, for putBack to validate if it vanishes.
+        if(owns(event.key))latestCopy[event.key]=event.newValue;
+      }
     }
     if(event.storageArea!==localStorage||!owns(event.key))return;
     if(event.key===PLACE_KEY&&protect(PLACE_KEY)){
