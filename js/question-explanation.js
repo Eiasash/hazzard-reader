@@ -502,7 +502,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       .replace(/\bch(?:apter)?\.?\s*(?=\d)/g,'ch. ')
       .replace(/[·,;]+/g,' ').replace(/\s+/g,' ').replace(/[\s.]+$/,'').trim();
   }
-  function answerSourceLine(section,body,sources,he){
+  function answerSourceLine(section,body,sources,he,sitting){
     const references=body.querySelectorAll('p.answer-original-reference,p.mcq-ref-bar');
     const citations=section.querySelector('.mcq-citations'),fallback=section.querySelector('.mcq-source');
     const order=section.querySelector('.mcq-official-order'),sourceLabels=section.querySelectorAll('[data-answer-citation]');
@@ -675,7 +675,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       }
       if(!group.textContent.trim())group.remove();
     }
-    for(const row of fold.querySelectorAll('p')){labelPageOwners(row);linkRow(row);}
+    for(const row of fold.querySelectorAll('p')){labelPageOwners(row);HazzardChapterLabel.references(row,sitting);linkRow(row);}
     section.append(fold);
   }
 
@@ -939,7 +939,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
     }
-    answerSourceLine(section,body,sources,he);
+    answerSourceLine(section,body,sources,he,q.t);
   }
 
   function explanationReviewHTML(q){

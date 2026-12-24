@@ -938,6 +938,7 @@ window.HazzardReading = (() => {
         button.replaceWith(replacement);box.remove();
       }
       arrangeSources(final);
+      for(const row of final.querySelectorAll('.source-item'))HazzardChapterLabel.references(row);
       copy.append(final);
     }
     HazzardChapterContent.cleanSourceGaps(copy);

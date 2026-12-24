@@ -8,7 +8,7 @@ import re
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
-from generate_question_data import generate
+from generate_question_data import generate, review_titles
 question_files = generate()
 from build_drug_index import build as build_drug_index
 build_drug_index()
@@ -66,6 +66,76 @@ for target, (variable, sizes) in dimensions_paths.items():
         encoding='utf-8', newline='\n')
 print(f'Generated dimensions for {len(image_sizes)} chapter images and {len(mcq_image_sizes)} question images')
 manifest = json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))
+
+
+# Chapter names belong to the edition. The compact question catalogue omits
+# chapterTitle, and only the required chapters have their own Summary.
+def harrison_titles():
+    # Additional citations with no chapter heading in the reader. Taken from
+    # the numbered contents of Harrison's Principles of Internal Medicine.
+    names = {
+        "22": {
+            "5": "Precision Medicine and Clinical Care",
+            "8": "The Value of the Physical Examination in Modern Medicine",
+            "19": "Neck Pain",
+            "33": "Sleep Disorders",
+            "71": "Principles of Clinical Pharmacology",
+            "95": "Primary and Metastatic Tumors of the Nervous System",
+            "99": "Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis",
+            "114": "Hodgkin’s Lymphoma",
+            "128": "Principles of Immunization",
+            "155": "Diphtheria and Other Corynebacterial Infections",
+            "172": "Shigellosis",
+            "186": "Antimycobacterial Agents",
+            "196": "Antiviral Chemotherapy, Excluding Antiretroviral Drugs",
+            "217": "Pathogenesis, Diagnosis, and Treatment of Fungal Infections",
+            "226": "Uncommon Disseminated Fungal Infections",
+            "228": "Introduction to Parasitic Infections",
+            "229": "Agents Used to Treat Parasitic Infections",
+            "230": "Amebiasis and Infection with Free-Living Amebae",
+            "237": "Introduction to Helminthic Infections",
+            "266": "Classification of Cardiomyopathy",
+            "310": "Interventional Pulmonary Medicine",
+            "346": "Enteral and Parenteral Nutrition",
+            "389": "Mechanisms of Hormone Action",
+            "414": "Evaluation and Management of Obesity",
+            "422": "Disorders of the Parathyroid Gland and Calcium Homeostasis",
+            "454": "Concussion and Other Traumatic Brain Injuries",
+            "466": "Cannabis and Cannabis Use Disorder",
+            "469": "Heavy Metal Poisoning",
+            "472": "Ectoparasite Infestations and Arthropod Injuries",
+            "476": "Hyperbaric and Diving Medicine",
+            "485": "Global Issues in Medicine",
+            "491": "Medical Disorders During Pregnancy"
+        },
+        "21": {
+            "17": "Back and Neck Pain",
+            "59": "Immunologically Mediated Skin Diseases",
+            "106": "Acute Lymphoid Leukemia",
+            "298": "Lung Transplantation",
+            "422": "Approach to the Patient with Neurologic Disease",
+            "447": "Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+            "448": "Myasthenia Gravis and Other Diseases of the Neuromuscular Junction"
+        }
+    }
+    for chapter in manifest['chapters']:
+        match = re.fullmatch(r'Harrison 22e · Ch (\d+): (.+)', chapter['title'])
+        if match:
+            names['22'][match[1]] = match[2]
+    for card in json.loads((ROOT / 'data/law-cards.json').read_bytes())['cards']:
+        match = re.fullmatch(r'Harrison (2[12])e ch\. (\d+) [-–] (.+)', card['title'])
+        if match:
+            names[match[1]][match[2]] = match[3]
+    bank = json.loads((ROOT / 'data/mcq/all.json').read_bytes())
+    for question in bank:
+        match = re.fullmatch(r'Harrison 22e ch\. (\d+) [-–] (.+)', question.get('chapterTitle') or '')
+        if match:
+            names['22'][match[1]] = match[2]
+    names['22'].update({str(n): title for n, title in review_titles(bank).items()})
+    return {ed: dict(sorted(rows.items(), key=lambda row: int(row[0]))) for ed, rows in names.items()}
+
+
+manifest['harrisonTitles'] = harrison_titles()
 references = json.loads((ROOT / 'data/mcq/exam-references.json').read_text(encoding='utf-8'))
 collections = json.loads((ROOT / 'data/mcq/collections.json').read_text(encoding='utf-8'))
 from build_exam_references import compute_exam_shares

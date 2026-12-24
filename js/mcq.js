@@ -624,7 +624,8 @@ window.HazzardMCQ = (() => {
   }
   function chapterLabel(q,titles={},{withSource=false}={}){
     if(withSource&&q.chapter&&window.HazzardChapterLabel)return HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
-    const title=(titles[q.chapter]||q.chapterTitle||'').replace(/^Harrison \d+e ch\.?\s*\d+\s*[-–—:]\s*/i,'').trim();
+    const supplied=titles[q.chapter]||q.chapterTitle||'';
+    const title=window.HazzardChapterLabel?.harrison(q.chapter,supplied)?.name||supplied.trim();
     if(/^ST[- ]Segment Elevation Myocardial Infarction$/i.test(title))return 'STEMI';
     return title||({law:'Israeli law',articles:'Required articles'}[q.chapter])||'';
   }

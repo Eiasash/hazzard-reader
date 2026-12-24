@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v986",
+      "date": "2026-12-24",
+      "changes": [
+        "Notebook opens with your newest highlights first. Tap a mark to return to it, or choose By chapter to see the full passages together.",
+        "Harrison chapter numbers now come with their titles in Notebook and in sources."
+      ]
+    },
+    {
       "version": "v985",
       "date": "2026-12-24",
       "changes": [

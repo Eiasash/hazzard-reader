@@ -10,6 +10,8 @@ window.HazzardCreateNotebook=reader=>{
   const pane=$('[data-pane="notebook"]'),host=$('#notebookChapterList'),search=$('#notebookSearch'),
     colours=$('#notebookColour'),modes=$('#notebookFilters'),status=$('#notebookSearchStatus'),
     empty=$('#notebookEmpty'),notice=$('#notebookLoadNotice'),undo=$('#notebookUndo');
+  const orderControl=$('#notebookOrder');
+  let order='recent';
   const modeLabels={highlights:'Highlights',notes:'Notes',places:'Saved places',tables:'Tables'};
   const compact=s=>String(s||'').replace(/\s+/gu,' ').trim();
   const clean=s=>compact(s).replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+([.,;:])/gu,'$1');
@@ -325,7 +327,7 @@ window.HazzardCreateNotebook=reader=>{
     await Promise.all(tasks);
   }
   function filters(){
-    return {mode,colour:colours.value};
+    return {mode,colour:colours.value,order};
   }
   function rememberNotebookRow(row,record){
     const top=Math.max(pane.getBoundingClientRect().top,chapterHeader.getBoundingClientRect().bottom);
@@ -496,14 +498,18 @@ window.HazzardCreateNotebook=reader=>{
     const href=destination(r);
     link.href=href;
     link.onclick=e=>openRow(e,body,r,href);
+    if(order==='recent'){
+      const source=r.qid&&r.heading!=='Practice question'?r.heading:r.group.title+' · '+(r.qid?r.heading:typeOf(r));
+      const label=el('small','nb-source',source);label.dir='auto';link.append(label);
+    }
     if(r.unplaced){
       link.classList.add('nb-original-place');
       link.dataset.originalPlace=r.kind==='answer'?'answer':r.nearby?'section':'chapter';
-      link.append(el('small','nb-source',r.kind==='answer'?r.heading:typeOf(r)));
+      if(order==='chapter')link.append(el('small','nb-source',r.kind==='answer'?r.heading:typeOf(r)));
     }else link.classList.add('nb-quote');
     const line=el('span','nb-line');line.dir='auto';
     if(highlight){
-      const context=r.context||savedContext(m,[m]);
+      const context=order==='recent'?{quote:m.text}:r.context||savedContext(m,[m]);
       const original=r.unplaced?m.text:context.quote||m.text;
       const quote=el('span','nb-quote-text');
       let offset=0;
@@ -513,7 +519,8 @@ window.HazzardCreateNotebook=reader=>{
       }
       quote.append(original.slice(offset));
       if(compact(context.left)||compact(context.right))quote.classList.add('nb-selection');
-      line.append(context.left,quote,context.right);
+      if(m.number)line.append(el('bdi','nb-number',m.number+'. '));
+      line.append(context.left||'',quote,context.right||'');
     }else{
       line.append(el('span','nb-quote-text',clean(r.title)));
     }
@@ -535,7 +542,9 @@ window.HazzardCreateNotebook=reader=>{
     for(const record of records)list.append(row(record));
     parent.append(list);
   }
-  function fillChapter(box,records,openSections,searching){
+  // Both orders use the same chapter/view/section sequence. Stable ties and
+  // undated marks therefore retain the order of the book, even across views.
+  function chapterSections(records){
     const buckets=new Map(),older=[];
     for(const r of records){
       if(r.unplaced){older.push(r);continue;}
@@ -546,19 +555,26 @@ window.HazzardCreateNotebook=reader=>{
       if(!sections.has(key))sections.set(key,{heading,items:[]});
       sections.get(key).items.push(r);
     }
-    const content=document.createDocumentFragment();
+    const groups=[];
     for(const view of ['Book','Summary','Revision','Questions','Medicines','Saved','Tables']){
       const parts=buckets.get(view);
       if(!parts)continue;
       const sections=[...parts.values()];
       const offset=s=>Math.min(...s.items.map(r=>r.start??Infinity));
       if(view!=='Questions')sections.sort((a,b)=>offset(a)-offset(b));
+      for(const s of sections)s.items.sort((x,y)=>(x.start??0)-(y.start??0));
+      groups.push({view,sections});
+    }
+    return {groups,older};
+  }
+  function fillChapter(box,records,openSections,searching){
+    const {groups,older}=chapterSections(records),content=document.createDocumentFragment();
+    for(const {view,sections} of groups){
       const count=sections.reduce((n,s)=>n+s.items.length,0);
       const wrap=el('section','nb-view');
       const title=el('h2','nb-view-title',view);
       title.append(el('small','nb-counts',String(count)));wrap.append(title);
       for(const s of sections){
-        s.items.sort((x,y)=>(x.start??0)-(y.start??0));
         if(!s.heading){appendRows(wrap,s.items);continue;}
         const fold=el('details','nb-reading-section');
         fold.id=box.id+'-'+view+'-'+encodeURIComponent(s.items[0].qid||s.heading);
@@ -578,6 +594,25 @@ window.HazzardCreateNotebook=reader=>{
     box.replaceChildren(box.firstElementChild,content);
   }
 
+  // Keep each row inside its chapter for navigation and recovery. In Recent,
+  // the chapter wrappers have no box and the rows share one reading order.
+  function recentRows(box,records,ranks){
+    const {groups,older}=chapterSections(records),list=el('ul','nb-list');
+    const append=r=>{
+      const li=row(r);
+      li.style.order=ranks.get(r.item.at)||0;
+      if(r.unplaced){
+        const archive=el('details','nb-originals');
+        archive.open=true;
+        archive.append(groupHeading(HazzardAnswerHighlights.EARLIER_TEXT,1),li.firstElementChild);
+        li.append(archive);
+      }
+      list.append(li);
+    };
+    for(const {sections} of groups)for(const s of sections)s.items.forEach(append);
+    older.forEach(append);
+    box.replaceChildren(box.firstElementChild,list);
+  }
   function inView(record){
     const highlight=record.kind==='reading'||record.kind==='answer';
     if(mode==='tables')return record.kind==='table';
@@ -591,30 +626,42 @@ window.HazzardCreateNotebook=reader=>{
     return [group.title,title,heading,typeOf(record),item.text,item.note,stem,
       context&&context.left+context.quote+context.right].some(t=>t&&test(t));
   }
-  function buildBox(group,records,opened,searching,turn){
+  function buildBox(group,records,opened,searching,turn,ranks){
     const box=el('details','nb-chapter nb-group'),summary=groupHeading(group.title,records.length);
     box.id='nb-chapter-'+encodeURIComponent(group.id);
     summary.className='nb-chapter-summary';
     box.dataset.notebookChapter=group.id;
     box.dataset.highlightCount=String(records.filter(r=>r.kind==='reading'||r.kind==='answer').length);
     box.append(summary);
+    if(ranks){
+      summary.hidden=true;
+      // The newest saved words and their source are already in the index.
+      // Show a screenful while the reader resolves places and earlier text.
+      if(!searching&&!model.placed){
+        const first=records.filter(r=>ranks.get(r.item.at)<12-ranks.size);
+        if(first.length)recentRows(box,first,ranks);
+      }
+    }
     let ready;
     function fill(){
       if(!box.open||ready||!box.isConnected)return ready;
       working(true);
-      box.append(el('p','nb-loading','Opening…'));
+      if(!ranks)box.append(el('p','nb-loading','Opening…'));
       ready=prepare(model,records).then(()=>{
         if(turn!==drawId||!box.isConnected)return;
-        fillChapter(box,records,opened,searching);
+        if(ranks)recentRows(box,records,ranks);
+        else fillChapter(box,records,opened,searching);
         if(history.state?.notebookRow)restoreNotebookRow();
       }).catch(error=>{
         ready=null;
-        if(box.isConnected)box.lastElementChild.textContent=HazzardHealth.plain(error,'Close and reopen the chapter to try again.');
+        if(turn!==drawId||!box.isConnected)return;
+        if(ranks)problem(model,'Some saved text could not be loaded. Reopen Notebook to try again.');
+        else box.lastElementChild.textContent=HazzardHealth.plain(error,'Close and reopen the chapter to try again.');
       }).finally(()=>working(false));
       return ready;
     }
     box.ontoggle=fill;
-    box.open=opened.has(box.id)||opened.has(String(group.id))||history.state?.notebookRow?.chapter===group.id;
+    box.open=!!ranks||opened.has(box.id)||opened.has(String(group.id))||history.state?.notebookRow?.chapter===group.id;
     return {box,fill};
   }
   function inputState(){
@@ -627,6 +674,7 @@ window.HazzardCreateNotebook=reader=>{
     else if(HazzardScreenResume.get('notebook')?.notebookQuery)HazzardScreenResume.set('notebook',null);
   }
   function paintControls(){
+    for(const b of orderControl.children)b.setAttribute('aria-pressed',String(b.dataset.order===order));
     for(const b of modes.children)b.setAttribute('aria-pressed',String(b.dataset.notebookMode===mode));
     // The search covers the open view, so its box says which.
     search.placeholder='Search '+(mode==='places'?'saved places':mode);search.setAttribute('aria-label',search.placeholder);
@@ -634,13 +682,19 @@ window.HazzardCreateNotebook=reader=>{
     pane.querySelector('.notebook-actions').hidden=mode!=='places';
     syncBookmark();
   }
+  function recentOrder(views){
+    // Use creation time, never a later change of colour, number or note.
+    const dates=new Set();
+    for(const {records} of views)for(const {item} of records)if(Number.isFinite(item.at)&&item.at>0)dates.add(item.at);
+    return new Map([...dates].sort((a,b)=>a-b).map((at,i)=>[at,-i-1]));
+  }
   async function draw(snap=null){
     const data=model;if(!data)return;
     const turn=++drawId;
     paintControls();
     const query=compact(search.value);
     const surface=snap?.surface||{scrollTop:snap?.surfaceY??pane.scrollTop,details:Object.fromEntries((snap?.panelOpenDetails||[]).map(id=>[id,true]))};
-    const opened=new Set([...host.querySelectorAll('details[open]')].map(d=>d.id));
+    const opened=new Set(host.classList.contains('nb-recent')?[]:[...host.querySelectorAll('details[open]')].map(d=>d.id));
     for(const [key,value]of Object.entries(surface.details||{})){
       if(value)opened.add(key);else opened.delete(key);
     }
@@ -666,7 +720,9 @@ window.HazzardCreateNotebook=reader=>{
     if(turn!==drawId)return;
     const visible=views.filter(v=>v.records.length);
     if(query&&visible.length===1&&!snap)opened.add(String(visible[0].group.id));
-    const boxes=visible.map(v=>buildBox(v.group,v.records,opened,!!query,turn));
+    const ranks=order==='recent'?recentOrder(visible):null;
+    host.classList.toggle('nb-recent',!!ranks);
+    const boxes=visible.map(v=>buildBox(v.group,v.records,opened,!!query,turn,ranks));
     const total=visible.reduce((n,v)=>n+v.records.length,0);
     host.replaceChildren(...boxes.map(b=>b.box));
     status.textContent=query?HazzardSearchTerms.resultLine(total?total+(total===1?' match':' matches'):''):'';
@@ -680,7 +736,7 @@ window.HazzardCreateNotebook=reader=>{
     try{
       await Promise.all(boxes.map(b=>b.fill()));
       if(turn!==drawId)return;
-      HazzardScreenResume.restoreSurface(pane,surface);
+      HazzardScreenResume.restoreSurface(pane,ranks?{scrollTop:surface.scrollTop}:surface);
       restoreNotebookRow();
       viewport();
     }finally{working(false);}
@@ -697,6 +753,12 @@ window.HazzardCreateNotebook=reader=>{
     modes.append(b);
   }
   for(const key of markColours)colours.add(new Option(colourLabel(key),key));
+  for(const b of orderControl.children)b.onclick=()=>{
+    if(order===b.dataset.order)return;
+    order=b.dataset.order;
+    HazzardScreenResume.set('notebookOrder',order);
+    select();
+  };
   colours.onchange=select;
   search.oninput=()=>{clearTimeout(typing);drawId++;typing=setTimeout(select,120);};
   search.onkeydown=e=>{if(e.key==='Escape'&&search.value){e.preventDefault();e.stopPropagation();search.value='';select();}};
@@ -708,6 +770,7 @@ window.HazzardCreateNotebook=reader=>{
     const previous=history.state?.notebookRow||snap?.notebookRow;
     if(previous&&!history.state?.notebookRow)HazzardScreenResume.keep({notebookRow:previous});
     const selected=previous?.filters||snap?.notebookFilters||history.state?.notebookFilters;
+    order=(previous?.filters?.order||HazzardScreenResume.get('notebookOrder'))==='chapter'?'chapter':'recent';
     if(selected){
       mode=Object.hasOwn(modeLabels,selected.mode)?selected.mode:'highlights';
       colours.value=markColours.includes(selected.colour)?selected.colour:'';
