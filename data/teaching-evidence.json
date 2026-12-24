@@ -12577,12 +12577,6 @@
       "firstSix": "In some cases amyloid deposition occurs",
       "sha256": "af95a424abcb617b2f89dcddeb0c369e9bd08602a8e9fc96e72a7bda2652927a"
     },
-    "question/mcq-0c53b0f7cf2a143c6536201f/opening@bc1543e2f34a9bdcfe116eed76ccf356191c88cd867a9cddc28b67254cf20adf": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 85",
-      "firstSix": "with unexplained LVH or HFpEF at",
-      "sha256": "0fc63865873bb31d021b47df79cdd088a7c901bf3d5e0faba172361b6c98c891"
-    },
     "question/mcq-0c53b0f7cf2a143c6536201f/option/2@5a6b556c6d64e854001b3eb121b5a12f98ade10db129f1801ef43a257ae6ff5e": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 32",
@@ -59907,12 +59901,6 @@
       "firstSix": "In patients with HFimpEF after treatment",
       "sha256": "04430c66e23f4fbbb05300e91a6cd08b36794fb1ca014c330301623ce9c1e582"
     },
-    "question/mcq-6ba9a615646163dee9cae392/opening@d10dcf4388dbc74a1f0a9bd8f4f4f42374b22c52a74ca1295e734f0096b19b10": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "Of note patients with a history",
-      "sha256": "00f9d3ca33491b9eb5e745ad5c41602a794eada692f568a1ab7ee6346c77cb5d"
-    },
     "question/mcq-6bb7a472ee4fa80389615d51/opening@9cbc1b944e2880e9da97b436367232b5f92def0f1343806a5fc54c63cb118656": {
       "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
       "locator": "PDF p. 7",
@@ -93428,35 +93416,17 @@
       "firstSix": "A satisfactory diuretic response can be",
       "sha256": "74cbe320961652d77eac88895f2a1b80315b2d379f81e835304c8746f290c21b"
     },
-    "question/mcq-ae24b03900ad737e8c8645cb/option/0@c23dea2eb4bafa8c0f3ead0f672892bccaadf96a5ad3b100c741235066ee4c95": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 56",
-      "firstSix": "Nitrates are generally administered with an",
-      "sha256": "e71fbda06a83be22a194042d038c261138dee2e6c47ac5df37d66c1b87c948a3"
-    },
     "question/mcq-ae24b03900ad737e8c8645cb/option/1@ee62b2d44d0fbe54c14962e6a2f8ac268ee9e369836d3cd11d3f914785df8525": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 56",
       "firstSix": "Nitrates are generally administered with an",
       "sha256": "e71fbda06a83be22a194042d038c261138dee2e6c47ac5df37d66c1b87c948a3"
     },
-    "question/mcq-ae24b03900ad737e8c8645cb/option/2@66e940dc969e6251c22af01742c5561751091c66312a597e6ce9683fc0dbc51c": {
-      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
-      "locator": "PDF p. 33",
-      "firstSix": "For patients with HF and congestive",
-      "sha256": "2ee1f605f32e79fec96c225a51d453fbfae0a8abe0d468a7cd973981f5422bae"
-    },
     "question/mcq-ae24b03900ad737e8c8645cb/option/3@4cbef19df4b66e1c3dab1fc2805f081c072a2f43da6ceb2a6178c27a7e735508": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 56",
       "firstSix": "It is recommended that after achievement",
       "sha256": "297587b0783cc22864fc1e7f4ba28990b2917f8f8583b5f1ad51f04260423b82"
-    },
-    "question/mcq-ae24b03900ad737e8c8645cb/trap@a019d1fa68247e33a0dded14dac6a8c510b51f5fabbecfc78f0f14eb12f92cf6": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 55",
-      "firstSix": "A satisfactory diuretic response can be",
-      "sha256": "74cbe320961652d77eac88895f2a1b80315b2d379f81e835304c8746f290c21b"
     },
     "question/mcq-ae4763a1cd720c26e825adc5/opening@4bc13faf1caf6b28c8d629cd3892fd73fc3aee1acb691f585e9f952705125ec7": {
       "source": "Hazzard 8e",
@@ -222757,12 +222727,6 @@
       "firstSix": "Commonly Used Oral Diuretics in Treatment",
       "sha256": "bf9081ad7c79e6ae5c85f0361a1d74ebddfab0189a841953ba1c1281617fa507"
     },
-    "question/mcq-4fdd5fdf5c49f8ed80df1462/option/0@b68cbc5e84a3684ed5c5832f50647bc08fc10c0652f7266b77c6e2afdeed7640": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 89",
-      "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
-      "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
-    },
     "question/mcq-4fdd5fdf5c49f8ed80df1462/option/0@87fae456b2bf3026f88f196dcb56525c4c56a86042bc89e8bfa5272a75955a8c": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 89",
@@ -232765,12 +232729,6 @@
       "firstSix": "Even if symptoms or LVEF improve",
       "sha256": "8d291d79609de87f6f8851bb134b3e081681ed5995db8c33f70f78d491e4d682"
     },
-    "question/mcq-6ba9a615646163dee9cae392/option/2@84c6b7bc53fc1ebbb4489db9fb00e7eef3f5f8791419499db4bc1b4f856bf98c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "Treatment of Heart Failure With Preserved",
-      "sha256": "04c43d1755dd2ea4328b8c8bc0ee8c98f8be049edd2b45564fda63712979fa72"
-    },
     "question/mcq-6ba9a615646163dee9cae392/option/2@8d22fc1ed979f74d3f2727a92ed9f59071cbe95c44154a3a58c1af9a5fe7192c": {
       "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
       "locator": "PDF p. 33",
@@ -233490,18 +233448,6 @@
       "locator": "p. 1119",
       "firstSix": "A frequent finding at autopsy and",
       "sha256": "001ca31e6cfac9fb2f40c3c909b32fe6d6da5eda0ff9773c4ec0bc4526caeb21"
-    },
-    "question/mcq-80af17de0530297934e55de3/option/2@5f3b577c8236f492d39cde8f6cedf22d587d2ca00d50335e31a8a6c289dc8318": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 85",
-      "firstSix": "with unexplained LVH or HFpEF at",
-      "sha256": "0fc63865873bb31d021b47df79cdd088a7c901bf3d5e0faba172361b6c98c891"
-    },
-    "question/mcq-80af17de0530297934e55de3/option/2@e1acaec7ceafe3c726eed1506067409e9e3e0e71997b92d040bf3886295d8527": {
-      "source": "guidelines/ESC-2021-heart-failure-guideline-McDonagh-fulltext.pdf",
-      "locator": "PDF p. 85",
-      "firstSix": "with unexplained LVH or HFpEF at",
-      "sha256": "0fc63865873bb31d021b47df79cdd088a7c901bf3d5e0faba172361b6c98c891"
     },
     "question/mcq-80af17de0530297934e55de3/option/3@2650ac54d74337c89a9acc5a2447e91ebeed2249440c4ff1a562791bdc70174b": {
       "source": "guidelines/ACC-AHA-2020-valvular-heart-disease-guideline-Otto-Circulation-143-e72.pdf",
@@ -277386,23 +277332,11 @@
       "sha256": "094ea1c716e74320b9b58c227c216f2dc41b334ee7ff2178be6033df3e5da2fd",
       "source": "Harrison 22e"
     },
-    "question/mcq-84d3d5742962924755e8f0b3/current-practice@1295caf706b820f3681be4b33d839511a9826f6f11ae3db3a5bfc31155384c51": {
-      "firstSix": "2023 Focused Update of the 2021",
-      "locator": "PDF p. 1",
-      "sha256": "ee4696e3e200b780d9f735ab2ea348c5fc388f7b6aa0e32247532d769e1f1888",
-      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf"
-    },
     "question/mcq-84d3d5742962924755e8f0b3/current-practice@259a399e0e118148e97fa2ac108ac023ac75d6d1e4293487ed914db67d56a133": {
       "firstSix": "SGLT2 inhibitors can be considered to",
       "locator": "p. 1188",
       "sha256": "4441065f49b643661086075b94f287ee188092d579edfed61c3464fb89e1ab19",
       "source": "Hazzard 8e"
-    },
-    "question/mcq-84d3d5742962924755e8f0b3/current-practice@89fd56ecb922b63394e15aef2694d579985bd840216e5663c44f2e93e84f47fd": {
-      "firstSix": "Recommendation Table 2 Recommendation for the",
-      "locator": "PDF p. 7",
-      "sha256": "9a429becafa2fe1be8b423e652dd3e1e0fd89757a12fe0f82188088468766660",
-      "source": "guidelines/ESC-2023-heart-failure-focused-update-fulltext.pdf"
     },
     "question/mcq-84d3d5742962924755e8f0b3/option/0@378dfb355f8f5eabe9cb57651ca31e914a5b417346d49b4b10aa2c95bd3dce7a": {
       "firstSix": "Among the many β-blockers on the",
@@ -304756,6 +304690,120 @@
       "locator": "p. 1467",
       "firstSix": "A thorough description of prognosis based",
       "sha256": "d67ad1fc4db21bf6ae9b7c656946ca44883a51e02b544ad328240c9c5a50bb8e"
+    },
+    "question/mcq-0c53b0f7cf2a143c6536201f/opening@7f79883f855b2a547430e0965dd03037baf8d0ae3c7b0b2c8750a6a5dab2ec90": {
+      "firstSix": "Transthyretin amyloidosis includes the wild-type 90",
+      "locator": "PDF p. 74",
+      "sha256": "0432a56552281aa0b1ad3fff97fefde07a8d3a3d6a73375172536c316ffbd583",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/current-practice@88b4297b3c77d1b8df1262249750cab65d5c8f639bd289e7620191e0e5af7d15": {
+      "firstSix": "2026 ESC Guidelines for the management",
+      "locator": "PDF p. 1",
+      "sha256": "e75105ca4d4fa8a69e673bb8a0477479c67a52a0e9ce5e8a664cdd57026e8cfa",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/current-practice@925734e3d31462a69136507dc842530da47cb3c487e516d4ff14f0f591b6beb4": {
+      "firstSix": "In selected patients with HFpEF MRAs",
+      "locator": "PDF p. 55",
+      "sha256": "58aaf56f66886a1f5a1831bb09be91aa699204bb0998615e744dab35ced00b56",
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf"
+    },
+    "question/mcq-0e0f6104914f1574748f70fe/current-practice@c383f444e46ad90a7bceb0408a3615f3fd8b569cbcc29176d3183bd5c4cc0688": {
+      "firstSix": "Foundational medical therapy in all patients",
+      "locator": "PDF p. 32",
+      "sha256": "6b27a3805a324c4070ad008e707ea0d5ae8d8b24295e1c529c36575f8b1c89c8",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/current-practice@46201878b1521109a00e040ddc2199c14513613f7c9ace3532bafa993e4aa441": {
+      "firstSix": "Recommendation Table 28 Recommendations for cardiac",
+      "locator": "PDF p. 77",
+      "sha256": "96b16dd51edbe8aafd6cc414f7fcbc532b99e2376cad030638665de88a47fd01",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/current-practice@764c4a4fd56075ea0c40fd5e060657b3f8effc676e3545b87142e77d745f7577": {
+      "firstSix": "Other agents For patients diagnosed with",
+      "locator": "p. 1188",
+      "sha256": "d8800895d8a6482c2be061255228479842195ce3b5a4a2ec971706eba095a8ed",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/current-practice@88b4297b3c77d1b8df1262249750cab65d5c8f639bd289e7620191e0e5af7d15": {
+      "firstSix": "2026 ESC Guidelines for the management",
+      "locator": "PDF p. 1",
+      "sha256": "e75105ca4d4fa8a69e673bb8a0477479c67a52a0e9ce5e8a664cdd57026e8cfa",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-4fdd5fdf5c49f8ed80df1462/option/0@e58f52628f02fc9b596819f41206abb2fb9ca8aaefe29a243a584154e529ecdf": {
+      "firstSix": "dDiagnosis will be based on the",
+      "locator": "PDF p. 76",
+      "sha256": "e8b7d2c9eba68068e8df7e8d88cbfa97fe4471d8b5f1df8c12301451a6841ea6",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/opening@929bcd8bc729c2d09f769c21b7001b8a61ca166826bae68427f34d7c2446bf84": {
+      "firstSix": "The current definition of improved LVEF",
+      "locator": "PDF p. 16",
+      "sha256": "ccf1faabd1ab4aa905c4edef9ef5bcc5ac8ba44364500b600e6844d62a862708",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-6ba9a615646163dee9cae392/option/2@70f378772f4904ee926286a62df4f414913cf7a5d46dc0f7d7f3a5e5071d1dc6": {
+      "firstSix": "Pharmacological therapy for heart failure with",
+      "locator": "PDF p. 35",
+      "sha256": "af3926136ee048e35233dee26c4ec82facb0b5cc7a1a532fa8805441ecbb0f73",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-80af17de0530297934e55de3/option/2@5251da11e6950451963a9f449247813bedb38a3cf6a35a19d77d1db832b96b4f": {
+      "firstSix": "Transthyretin amyloidosis includes the wild-type 90",
+      "locator": "PDF p. 74",
+      "sha256": "0432a56552281aa0b1ad3fff97fefde07a8d3a3d6a73375172536c316ffbd583",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-80af17de0530297934e55de3/option/2@a30d2c8d969a8872a9d63009344221d3412cdc166acc14ad30f39275b4f01283": {
+      "firstSix": "Transthyretin amyloidosis includes the wild-type 90",
+      "locator": "PDF p. 74",
+      "sha256": "0432a56552281aa0b1ad3fff97fefde07a8d3a3d6a73375172536c316ffbd583",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-84d3d5742962924755e8f0b3/current-practice@732af70096bc553de1aebcd52d706f42e2f6d6ebb679d04153e00557a2b4d829": {
+      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
+      "locator": "PDF p. 37",
+      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-84d3d5742962924755e8f0b3/current-practice@88b4297b3c77d1b8df1262249750cab65d5c8f639bd289e7620191e0e5af7d15": {
+      "firstSix": "2026 ESC Guidelines for the management",
+      "locator": "PDF p. 1",
+      "sha256": "e75105ca4d4fa8a69e673bb8a0477479c67a52a0e9ce5e8a664cdd57026e8cfa",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-84d3d5742962924755e8f0b3/current-practice@b254a5bbe13b10926c56bb7ea5a7c16c8d29fdfed9f070b7943ff91bfa2856c9": {
+      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
+      "locator": "PDF p. 37",
+      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/0@071ffd3f43c0d812e6332547a2b415f8d1a4adea6822b917de45788c8d5e906d": {
+      "firstSix": "A satisfactory diuretic response can be",
+      "locator": "PDF p. 48",
+      "sha256": "2e739f1e3e9b90ccf1174e64bf42e2d0a34642016e9e9e912f3a79660ebb2143",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/2@4814d6aefe54f9f6d663d8b958e3131660d79792428a1caf56c3865eba9da1d8": {
+      "firstSix": "There is no evidence indicating differential",
+      "locator": "PDF p. 48",
+      "sha256": "163ebc6b696c0102c3360e0e4deecc211fa3029a52f27e80270b5c6ffe074ab2",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/option/2@a31fac0d8830de517a9e1c2f8c82da15979bd42524d96792960ea968dc8cd034": {
+      "firstSix": "Thiazide-like diuretics particularly oral metolazone 2.5",
+      "locator": "PDF p. 48",
+      "sha256": "87186e78fa52beba9d016f640582522b16fa3c47c7b5b43a8788dc96cf602c49",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
+    },
+    "question/mcq-ae24b03900ad737e8c8645cb/trap@f410b8417e8ca300a741b7f6bd3140fd9e6a4e0d7665a86c0c726b1921598366": {
+      "firstSix": "A satisfactory diuretic response can be",
+      "locator": "PDF p. 48",
+      "sha256": "2e739f1e3e9b90ccf1174e64bf42e2d0a34642016e9e9e912f3a79660ebb2143",
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf"
     }
   },
   "corrections": {
@@ -305940,8 +305988,8 @@
       "change": "9f7ac1d55146a067580bcd4740567ae5a670603601003cb0da4b98fda1b5b775"
     },
     "question/mcq-0e0f6104914f1574748f70fe": {
-      "issue": "rewrite-15/preserved-function-admission-risk",
-      "change": "4a9c6b80914b3e0a1b8f1ad3bb931e2c0e6e7f72c1932dfb64ef8825468d7557"
+      "issue": "editions-2512/mcq-0e0f6104914f1574748f70fe",
+      "change": "a2dc4f9de01abe18213beee43e0cae1073348a67b7b136cc69f16162c37bb2ec"
     },
     "question/mcq-0e29c83fa4e034cec7a58761": {
       "change": "c7053fb686edee75ea991294b376527040cf20769eeed545254b0a5c14e8a435",
@@ -306252,8 +306300,8 @@
       "change": "407df13238ad409777258a13647049e6011fae1322ae229fef1123c534ddbd4f"
     },
     "question/mcq-80af17de0530297934e55de3": {
-      "issue": "reread-2412/mcq-80af17de0530297934e55de3",
-      "change": "1ea733ffd0cbd092fc464bb4e51fd9c6920d542da4b0dedd01d0108a3e240f15"
+      "issue": "editions-2512/mcq-80af17de0530297934e55de3",
+      "change": "723e39bf28b15fdf4683c8c4cbf1e851ad5df447f85b2a99dd88380fbf636acb"
     },
     "question/mcq-818d09d80455265cecac677b": {
       "issue": "polypharmacy-over-coverage-mcq-818d09d80455265cecac677b",
@@ -308004,8 +308052,8 @@
       "issue": "blocks-2412/mcq-825df84a1ac736a4d39649d1"
     },
     "question/mcq-84d3d5742962924755e8f0b3": {
-      "change": "fc030b38ce41acdfd55e3b2e60fdd2d7fdab33360b84aaa99d955bd23d55810b",
-      "issue": "blocks-2412/mcq-84d3d5742962924755e8f0b3"
+      "issue": "editions-2512/mcq-84d3d5742962924755e8f0b3",
+      "change": "76f106f90bdeaede9eb45ec721135e7660bf82cc264b5a911bd1c6cfd5532b96"
     },
     "question/mcq-85190c8c8b3e355b84d145cd": {
       "change": "8da4935f3c81a6ce6f5ffaa4d386809563f993605dcc977692c78cf576d2baae",
@@ -313136,8 +313184,8 @@
       "change": "a02495e487017cddb2ff9d2ca7c8ebe01824d543166ccf35c12d04f30401d199"
     },
     "question/mcq-5e470139bcdc2e5f9113aff5": {
-      "issue": "rewrite-26/secondary-prevention",
-      "change": "80e5d51f8193d948c75a9c4331b023cd6dc98b7ea027aad86628192328947f9b"
+      "issue": "editions-2512/mcq-5e470139bcdc2e5f9113aff5",
+      "change": "772de9dc57512525edd16a3561becf9ad229d5d3d6efe4a8ca56c0e0a4a0d300"
     },
     "question/mcq-5e98e5b4f20aeaa91b485dcd": {
       "change": "c20ddfc3aba8059b06343c0175761161685e7342b1deff19c979e5a3a44e07b8",
@@ -315456,8 +315504,8 @@
       "issue": "fix-agy-2412/mcq-066d55054e0b23318fd3b852"
     },
     "question/mcq-06904073587afdefa921b1d9": {
-      "issue": "closeout2212/mcq-06904073587afdefa921b1d9",
-      "change": "caabe54eeebbfe8ad0d7937b412526565d9de38206762d66b74435e34eaf4e9b"
+      "issue": "editions-2512/mcq-06904073587afdefa921b1d9",
+      "change": "ac740f6ecfa89140751f0835ec51c68146c3e266e0b7fb1df32492cea688acd9"
     },
     "question/mcq-07fe2e1a5ab3a4dfc9a75e19": {
       "change": "5aecf2bc2cb9933742a4626b4faa153fffec5f3dbe2ba01a5e58fce8552a8584",
@@ -315612,8 +315660,8 @@
       "change": "a9327184a08178cdcf8e8825d8002ae11372e7e904ce20480c2a3f561c319f4a"
     },
     "question/mcq-4fdd5fdf5c49f8ed80df1462": {
-      "change": "c931aa8f01d42d451a36a6a06a817e0427b1dcb04b213dfac31a4b11bfb17a84",
-      "issue": "fix-agy-2412/mcq-4fdd5fdf5c49f8ed80df1462"
+      "issue": "editions-2512/mcq-4fdd5fdf5c49f8ed80df1462",
+      "change": "5cd33b8439e844288a0121576c8651ce4cde70a18e48e25df47f2da6e50a680f"
     },
     "question/mcq-51b0504c81f09a84645a6645": {
       "issue": "exam-2412/mcq-51b0504c81f09a84645a6645",
@@ -315692,8 +315740,8 @@
       "change": "fd85d5710a053b3451a9e94590dcf61adfabfda5b2798a087165d2c0723c9691"
     },
     "question/mcq-6ba9a615646163dee9cae392": {
-      "issue": "closeout2212/mcq-6ba9a615646163dee9cae392",
-      "change": "89f3634ea2a0c29c0a65a2734d5d981cb6a2929fd540210562b560631bcaef94"
+      "issue": "editions-2512/mcq-6ba9a615646163dee9cae392",
+      "change": "7f02b0d7c4d1012f3093896d6ba239963bf94d1fb6a8cd191b10ae3e884e9aeb"
     },
     "question/mcq-6c7c47d3052ed97a7deeb55d": {
       "issue": "rewrite-19/confirmed-outlet-disorder",
@@ -315832,8 +315880,8 @@
       "change": "b3b1eb3e3e5ef1e6d6d27d9e481344e4ed3074bff969ef1810ec3184aa66f04a"
     },
     "question/mcq-ae24b03900ad737e8c8645cb": {
-      "issue": "rewrite-15/inadequate-early-diuresis",
-      "change": "6c4d5bce4f628f42f2db33d267e1e71a16b96b7562474523f8f68a4bac52160e"
+      "issue": "editions-2512/mcq-ae24b03900ad737e8c8645cb",
+      "change": "c8148fe35115806d9a3efa83cdbc7bd306533fb4dad34244ae15451e5ea6ba58"
     },
     "question/mcq-ae86b347f3e0b410ccbd4ae6": {
       "issue": "rewrite-13/chronic-mood-decision",
@@ -317284,8 +317332,8 @@
       "change": "7aef63af08bf9bb74888049dc15969d7c7c31e34938ac387b3bbb43c06c09132"
     },
     "question/mcq-19863623854a6a984e5a3ab9": {
-      "issue": "coord-agy809-A/13",
-      "change": "ebe8464f87ddf477d305d609e1e0eb385508d75f7082a06acf684c68b5e5544a"
+      "issue": "editions-2512/mcq-19863623854a6a984e5a3ab9",
+      "change": "537e26c322531bd8319a63d8813ef84913ad507a99191a50309191d8e8f133c3"
     },
     "question/mcq-1aeddaca181579855e4070d2": {
       "issue": "rewrite-20/analgesic-titration",
@@ -317812,8 +317860,8 @@
       "change": "0e2736fc9e8a04cecb3ef6f49cd307ea12089be923f14d6d239c9fa461afb6bd"
     },
     "question/mcq-0c53b0f7cf2a143c6536201f": {
-      "change": "9d98f7ef66016fe5f51c60d54a77f6786e023fb4bab5c09b81bf5ae4867683ab",
-      "issue": "blocks-2412/mcq-0c53b0f7cf2a143c6536201f"
+      "issue": "editions-2512/mcq-0c53b0f7cf2a143c6536201f",
+      "change": "c59daba643fb64a14110f518850b9371c43b57c97a4e4d0133c45b9539b35396"
     },
     "question/mcq-0ceadf0d4044aa67db827f93": {
       "issue": "meaning-meaning-b20-mcq-0ceadf0d4044aa67db827f93",

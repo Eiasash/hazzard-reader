@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v994",
+      "date": "2026-12-25",
+      "changes": [
+        "Heart failure explanations now follow the 2026 European guideline: mineralocorticoid antagonists with preserved ejection fraction, new targets for the response to intravenous diuretics, and three drugs for transthyretin amyloidosis."
+      ]
+    },
+    {
       "version": "v993",
       "date": "2026-12-25",
       "changes": [

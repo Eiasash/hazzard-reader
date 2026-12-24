@@ -80145,8 +80145,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Both early measurements indicate inadequate response. Double the intravenous loop dose to 80 mg and reassess urine output.**\n\n**A. Give 80 mg intravenously.** Urine sodium is below 50 mmol/L at 2 hours and output is below 100 mL/h, supporting a larger dose.\n**B. Repeat 40 mg intravenously.** Repeating the initial dose fits satisfactory sodium excretion or urine output, neither of which occurred.\n**C. Add metolazone immediately.** Combination therapy is generally reserved for an inadequate response to moderate or high loop doses because electrolyte losses can be severe.\n**D. Resume oral maintenance dosing.** Persistent congestion and inadequate output argue against stepping down to the outpatient regimen.\n\nTrap: Repeating 40 mg is tempting because some urine was produced, but 65 mL/h falls below even the lower benchmark of 100 mL/h.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1186. McDonagh et al., Eur Heart J 2021, section 11.3.3, Figure 13, PDF pp. 55–56 and Heidenreich et al., Circulation 2022, p. e927.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1182, 1186. McDonagh et al., Eur Heart J 2021, section 11.3.3, Figure 13, PDF pp. 55–56 and Heidenreich et al., Circulation 2022, p. e927",
+    "explanation": "**Both early measurements indicate inadequate response. Double the intravenous loop dose to 80 mg and reassess urine output.**\n\n**A. Give 80 mg intravenously.** Urine sodium is below 70 mmol/L at 2 hours and output is below 100 mL/h over the first 6 hours, so the dose is doubled.\n**B. Repeat 40 mg intravenously.** Repeating the initial dose fits satisfactory sodium excretion or urine output, neither of which occurred.\n**C. Add metolazone immediately.** Metolazone fits advanced heart failure that resists diuretics. She has had 40 mg by vein, only half the dose advised for someone who takes 40 mg by mouth.\n**D. Resume oral maintenance dosing.** Persistent congestion and inadequate output argue against stepping down to the outpatient regimen.\n\nTrap: Repeating 40 mg is tempting because some urine was produced, but 65 mL/h falls below the benchmark of 100 mL/h.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1186. Køber et al., Eur Heart J 2026, section 7.5.3, Figure 15, PDF pp. 48–49 and Heidenreich et al., Circulation 2022, p. e927.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1182, 1186. Køber et al., Eur Heart J 2026, section 7.5.3, Figure 15, PDF pp. 48–49 and Heidenreich et al., Circulation 2022, p. e927",
     "images": [],
     "topic": 18,
     "law": false,
@@ -80166,7 +80166,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Give 80 mg intravenously.** Urine sodium is below 50 mmol/L at 2 hours and output is below 100 mL/h, supporting a larger dose."
+          "body": ". Give 80 mg intravenously.** Urine sodium is below 70 mmol/L at 2 hours and output is below 100 mL/h over the first 6 hours, so the dose is doubled."
         }
       ],
       [
@@ -80180,7 +80180,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Add metolazone immediately.** Combination therapy is generally reserved for an inadequate response to moderate or high loop doses because electrolyte losses can be severe."
+          "body": ". Add metolazone immediately.** Metolazone fits advanced heart failure that resists diuretics. She has had 40 mg by vein, only half the dose advised for someone who takes 40 mg by mouth."
         }
       ],
       [
@@ -80216,7 +80216,7 @@
         ]
       },
       {
-        "text": "\nTrap: Repeating 40 mg is tempting because some urine was produced, but 65 mL/h falls below even the lower benchmark of 100 mL/h.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1186. McDonagh et al., Eur Heart J 2021, section 11.3.3, Figure 13, PDF pp. 55–56 and Heidenreich et al., Circulation 2022, p. e927."
+        "text": "\nTrap: Repeating 40 mg is tempting because some urine was produced, but 65 mL/h falls below the benchmark of 100 mL/h.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1186. Køber et al., Eur Heart J 2026, section 7.5.3, Figure 15, PDF pp. 48–49 and Heidenreich et al., Circulation 2022, p. e927."
       }
     ],
     "content_changed": true
@@ -87365,8 +87365,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Painful gynecomastia can necessitate stopping spironolactone. Eplerenone preserves aldosterone blockade with less effect on other steroid receptors.**\n\n**A. Metolazone.** Adding this diuretic helps resistant congestion, whereas he is euvolemic and needs a replacement for aldosterone blockade.\n**B. Eplerenone.** This agent retains the benefit of aldosterone blockade in symptomatic systolic heart failure. His potassium and estimated glomerular filtration rate (eGFR) permit treatment.\n**C. Torsemide.** A loop diuretic is useful for fluid retention. It does not replace the survival benefit of the discontinued treatment.\n**D. Digoxin.** Digoxin can help persistent symptoms despite appropriate background treatment, but it does not replace a tolerated aldosterone antagonist.\n\nTrap: Torsemide can replace a diuretic effect, but relief of edema is not the cardiac benefit being lost.\n\nReference · Hazzard 8e, ch. 76, pp. 1181–1182, McDonagh et al., European Heart Journal 2021, PDF p. 23, and Heidenreich et al., Circulation 2022, PDF p. 37.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1181–1182, McDonagh et al., European Heart Journal 2021, PDF p. 23, and Heidenreich et al., Circulation 2022, PDF p. 37",
+    "explanation": "**Painful gynecomastia can necessitate stopping spironolactone. Eplerenone preserves aldosterone blockade with less effect on other steroid receptors.**\n\n**A. Metolazone.** Adding this diuretic helps resistant congestion, whereas he is euvolemic and needs a replacement for aldosterone blockade.\n**B. Eplerenone.** This agent retains the benefit of aldosterone blockade in symptomatic systolic heart failure. His potassium and estimated glomerular filtration rate (eGFR) permit treatment.\n**C. Torsemide.** A loop diuretic is useful for fluid retention. It does not replace the survival benefit of the discontinued treatment.\n**D. Digoxin.** Digoxin can help persistent symptoms despite appropriate background treatment, but it does not replace a tolerated aldosterone antagonist.\n\nTrap: Torsemide can replace a diuretic effect, but relief of edema is not the cardiac benefit being lost.\n\nReference · Hazzard 8e, ch. 76, pp. 1181–1182, Køber et al., European Heart Journal 2026, PDF p. 32, and Heidenreich et al., Circulation 2022, PDF p. 37.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1181–1182, Køber et al., European Heart Journal 2026, PDF p. 32, and Heidenreich et al., Circulation 2022, PDF p. 37",
     "images": [],
     "topic": 18,
     "law": false,
@@ -87438,7 +87438,7 @@
         ]
       },
       {
-        "text": "\nTrap: Torsemide can replace a diuretic effect, but relief of edema is not the cardiac benefit being lost.\n\nReference · Hazzard 8e, ch. 76, pp. 1181–1182, McDonagh et al., European Heart Journal 2021, PDF p. 23, and Heidenreich et al., Circulation 2022, PDF p. 37."
+        "text": "\nTrap: Torsemide can replace a diuretic effect, but relief of edema is not the cardiac benefit being lost.\n\nReference · Hazzard 8e, ch. 76, pp. 1181–1182, Køber et al., European Heart Journal 2026, PDF p. 32, and Heidenreich et al., Circulation 2022, PDF p. 37."
       }
     ],
     "content_changed": true
@@ -150238,8 +150238,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Empagliflozin reduces heart failure admissions in symptomatic disease with preserved ejection fraction. Diabetes is not required for benefit.**\n\n**A. Sacubitril–valsartan.** A possible benefit in women is relevant, but the evidence across preserved ejection fractions is less consistent.\n**B. Daily empagliflozin.** Prevention of hospitalization is the main demonstrated benefit and matches her recurrent decompensations.\n**C. Metoprolol succinate.** The benefits established in systolic failure do not extend reliably to ejection fractions of at least 50%.\n**D. Low-dose digoxin.** Its limited role in this phenotype is primarily additional rate control for atrial fibrillation, whereas she is in sinus rhythm.\n\nTrap: Sacubitril–valsartan is appealing given her sex, but the more consistent reduction in admissions favors empagliflozin.\n\nReference · Hazzard 8e, ch. 76, pp. 1187–1188 and McDonagh et al., Eur Heart J 2023, focused update, pp. 3632–3633, Recommendation Table 2.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1187–1188 and McDonagh et al., Eur Heart J 2023, focused update, pp. 3632–3633, Recommendation Table 2",
+    "explanation": "**Empagliflozin reduces heart failure admissions in symptomatic disease with preserved ejection fraction. Diabetes is not required for benefit.**\n\n**A. Sacubitril–valsartan.** A possible benefit in women is relevant, but the evidence across preserved ejection fractions is less consistent.\n**B. Daily empagliflozin.** Prevention of hospitalization is the main demonstrated benefit and matches her recurrent decompensations.\n**C. Metoprolol succinate.** The benefits established in systolic failure do not extend reliably to ejection fractions of at least 50%.\n**D. Low-dose digoxin.** Its limited role in this phenotype is primarily additional rate control for atrial fibrillation, whereas she is in sinus rhythm.\n\nTrap: Sacubitril–valsartan is appealing given her sex, but the more consistent reduction in admissions favors empagliflozin.\n\nCurrent practice: Mineralocorticoid receptor antagonists were taught as drugs that may be considered in selected patients with preserved ejection fraction. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends them, together with dapagliflozin or empagliflozin, in all symptomatic patients whatever the ejection fraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1187–1188 and Heidenreich et al., Circulation 2022, PDF p. 55, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1187–1188 and Heidenreich et al., Circulation 2022, PDF p. 55, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65",
     "images": [],
     "topic": 18,
     "law": false,
@@ -150309,7 +150309,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sacubitril–valsartan is appealing given her sex, but the more consistent reduction in admissions favors empagliflozin.\n\nReference · Hazzard 8e, ch. 76, pp. 1187–1188 and McDonagh et al., Eur Heart J 2023, focused update, pp. 3632–3633, Recommendation Table 2."
+        "text": "\nTrap: Sacubitril–valsartan is appealing given her sex, but the more consistent reduction in admissions favors empagliflozin.\n\nCurrent practice: Mineralocorticoid receptor antagonists were taught as drugs that may be considered in selected patients with preserved ejection fraction. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends them, together with dapagliflozin or empagliflozin, in all symptomatic patients whatever the ejection fraction.\n\nReference · Hazzard 8e, ch. 76, pp. 1187–1188 and Heidenreich et al., Circulation 2022, PDF p. 55, and Køber et al., Eur Heart J 2026, PDF pp. 32, 37, 65."
       }
     ],
     "content_changed": true
@@ -151167,8 +151167,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Grade 3 myocardial tracer uptake with negative monoclonal studies supports transthyretin cardiac amyloidosis. Tafamidis stabilizes transthyretin and reduces mortality in symptomatic disease.**\n\n**A. Obtain an endomyocardial biopsy.** Grade 1 uptake would require histological confirmation. Grade 3 uptake with negative monoclonal studies permits a noninvasive diagnosis.\n**B. Request cardiac magnetic resonance imaging.** Magnetic resonance imaging can help when scintigraphy is negative despite clinical suspicion. His scan already shows grade 3 uptake.\n**C. Offer treatment with patisiran.** Patisiran can slow neuropathy in hereditary transthyretin amyloidosis. His presentation calls for treatment of symptomatic cardiac disease.\n**D. Offer treatment with tafamidis.** Stabilizing the precursor limits further deposition, supporting treatment while limitation remains exertional.\n\nTrap: An endomyocardial biopsy could resolve equivocal uptake. Strong uptake with negative monoclonal studies already identifies the subtype here.\n\nReference · Hazzard 8e, ch. 76, pp. 1171, 1174, 1188. McDonagh et al., Eur Heart J 2021, Figure 21, PDF p. 89. Heidenreich et al., Circulation 2022, pp. e952–e954.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1171, 1174, 1188. McDonagh et al., Eur Heart J 2021, Figure 21, PDF p. 89. Heidenreich et al., Circulation 2022, pp. e952–e954",
+    "explanation": "**Grade 3 myocardial tracer uptake with negative monoclonal studies supports transthyretin cardiac amyloidosis. Tafamidis stabilizes transthyretin and reduces mortality in symptomatic disease.**\n\n**A. Obtain an endomyocardial biopsy.** Grade 1 uptake would call for an individualized work-up, in which a biopsy is one of the tests. Grade 3 uptake with negative monoclonal studies permits a noninvasive diagnosis.\n**B. Request cardiac magnetic resonance imaging.** Magnetic resonance imaging can help when scintigraphy is negative despite clinical suspicion. His scan already shows grade 3 uptake.\n**C. Offer treatment with patisiran.** Patisiran can slow neuropathy in hereditary transthyretin amyloidosis. His presentation calls for treatment of symptomatic cardiac disease.\n**D. Offer treatment with tafamidis.** Stabilizing the precursor limits further deposition, supporting treatment while limitation remains exertional.\n\nTrap: An endomyocardial biopsy could resolve equivocal uptake. Strong uptake with negative monoclonal studies already identifies the subtype here.\n\nCurrent practice: Tafamidis was taught as the approved drug for transthyretin cardiac amyloidosis. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends any one of tafamidis, acoramidis or vutrisiran.\n\nReference · Hazzard 8e, ch. 76, pp. 1171, 1174, 1188. Køber et al., Eur Heart J 2026, Figure 23, PDF pp. 74–77. Heidenreich et al., Circulation 2022, pp. e952–e954.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1171, 1174, 1188. Køber et al., Eur Heart J 2026, Figure 23, PDF pp. 74–77. Heidenreich et al., Circulation 2022, pp. e952–e954",
     "images": [],
     "topic": 18,
     "law": false,
@@ -151189,7 +151189,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Obtain an endomyocardial biopsy.** Grade 1 uptake would require histological confirmation. Grade 3 uptake with negative monoclonal studies permits a noninvasive diagnosis."
+          "body": ". Obtain an endomyocardial biopsy.** Grade 1 uptake would call for an individualized work-up, in which a biopsy is one of the tests. Grade 3 uptake with negative monoclonal studies permits a noninvasive diagnosis."
         }
       ],
       [
@@ -151239,7 +151239,7 @@
         ]
       },
       {
-        "text": "\nTrap: An endomyocardial biopsy could resolve equivocal uptake. Strong uptake with negative monoclonal studies already identifies the subtype here.\n\nReference · Hazzard 8e, ch. 76, pp. 1171, 1174, 1188. McDonagh et al., Eur Heart J 2021, Figure 21, PDF p. 89. Heidenreich et al., Circulation 2022, pp. e952–e954."
+        "text": "\nTrap: An endomyocardial biopsy could resolve equivocal uptake. Strong uptake with negative monoclonal studies already identifies the subtype here.\n\nCurrent practice: Tafamidis was taught as the approved drug for transthyretin cardiac amyloidosis. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends any one of tafamidis, acoramidis or vutrisiran.\n\nReference · Hazzard 8e, ch. 76, pp. 1171, 1174, 1188. Køber et al., Eur Heart J 2026, Figure 23, PDF pp. 74–77. Heidenreich et al., Circulation 2022, pp. e952–e954."
       }
     ],
     "content_changed": true
@@ -151447,8 +151447,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Improvement from an ejection fraction below 40% to above 50% represents heart failure with improved systolic function. Continue effective therapy to reduce relapse.**\n\n**A. Continue the four drugs at the same doses.** Her normal ejection fraction and natriuretic peptide on treatment reflect remission rather than sustained recovery, so the treatment has to be maintained.\n**B. Continue the four drugs at half the doses.** Beta blocker target doses should be maintained even when the ejection fraction improves. A severe adverse effect could justify a dose reduction, but she tolerates her drugs well.\n**C. Continue dapagliflozin alone.** In heart failure with preserved ejection fraction, sodium-glucose cotransporter 2 (SGLT2) inhibitors such as dapagliflozin are the only drugs with a clearly shown major benefit. Her ejection fraction was once 28%, so this is heart failure with an improved ejection fraction, and treatment for reduced ejection fraction continues.\n**D. Withdraw the four drugs stepwise, guided by natriuretic peptide levels.** Phased withdrawal in patients with previous dilated cardiomyopathy, no symptoms and an improved ejection fraction led to relapse in 40% within 6 months.\n\nTrap: Stepwise withdrawal guided by natriuretic peptide levels is tempting because her level is normal, but many patients with improved levels relapse after withdrawal of treatment.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1181, 1184, McDonagh et al., European Heart Journal 2021, PDF p. 33, and Heidenreich et al., Circulation 2022, PDF pp. 37, 55.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1179–1181, 1184, McDonagh et al., European Heart Journal 2021, PDF p. 33, and Heidenreich et al., Circulation 2022, PDF pp. 37, 55",
+    "explanation": "**A rise in ejection fraction of at least 10 percentage points, to above 40%, defines heart failure with improved ejection fraction. Continue effective therapy to reduce relapse.**\n\n**A. Continue the four drugs at the same doses.** Her normal ejection fraction and natriuretic peptide on treatment reflect remission rather than sustained recovery, so the treatment has to be maintained.\n**B. Continue the four drugs at half the doses.** Beta blocker target doses should be maintained even when the ejection fraction improves. A severe adverse effect could justify a dose reduction, but she tolerates her drugs well.\n**C. Continue dapagliflozin alone.** Leaving out enalapril and bisoprolol would fit heart failure with preserved ejection fraction, where a sodium-glucose cotransporter 2 inhibitor such as dapagliflozin and a mineralocorticoid receptor antagonist are the foundation. Her ejection fraction was once 28%, so this is heart failure with an improved ejection fraction, and treatment for reduced ejection fraction continues.\n**D. Withdraw the four drugs stepwise, guided by natriuretic peptide levels.** Phased withdrawal in patients with previous dilated cardiomyopathy, no symptoms and an improved ejection fraction led to relapse in 40% within 6 months.\n\nTrap: Stepwise withdrawal guided by natriuretic peptide levels is tempting because her level is normal, but many patients with improved levels relapse after withdrawal of treatment.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1181, 1184, Køber et al., European Heart Journal 2026, PDF pp. 16, 35, 37, and Heidenreich et al., Circulation 2022, PDF pp. 37, 55.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1179–1181, 1184, Køber et al., European Heart Journal 2026, PDF pp. 16, 35, 37, and Heidenreich et al., Circulation 2022, PDF pp. 37, 55",
     "images": [],
     "topic": 18,
     "law": false,
@@ -151483,7 +151483,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Continue dapagliflozin alone.** In heart failure with preserved ejection fraction, sodium-glucose cotransporter 2 (SGLT2) inhibitors such as dapagliflozin are the only drugs with a clearly shown major benefit. Her ejection fraction was once 28%, so this is heart failure with an improved ejection fraction, and treatment for reduced ejection fraction continues."
+          "body": ". Continue dapagliflozin alone.** Leaving out enalapril and bisoprolol would fit heart failure with preserved ejection fraction, where a sodium-glucose cotransporter 2 inhibitor such as dapagliflozin and a mineralocorticoid receptor antagonist are the foundation. Her ejection fraction was once 28%, so this is heart failure with an improved ejection fraction, and treatment for reduced ejection fraction continues."
         }
       ],
       [
@@ -151496,7 +151496,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Improvement from an ejection fraction below 40% to above 50% represents heart failure with improved systolic function. Continue effective therapy to reduce relapse.**\n"
+        "text": "**A rise in ejection fraction of at least 10 percentage points, to above 40%, defines heart failure with improved ejection fraction. Continue effective therapy to reduce relapse.**\n"
       },
       {
         "options": [
@@ -151519,7 +151519,7 @@
         ]
       },
       {
-        "text": "\nTrap: Stepwise withdrawal guided by natriuretic peptide levels is tempting because her level is normal, but many patients with improved levels relapse after withdrawal of treatment.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1181, 1184, McDonagh et al., European Heart Journal 2021, PDF p. 33, and Heidenreich et al., Circulation 2022, PDF pp. 37, 55."
+        "text": "\nTrap: Stepwise withdrawal guided by natriuretic peptide levels is tempting because her level is normal, but many patients with improved levels relapse after withdrawal of treatment.\n\nReference · Hazzard 8e, ch. 76, pp. 1179–1181, 1184, Køber et al., European Heart Journal 2026, PDF pp. 16, 35, 37, and Heidenreich et al., Circulation 2022, PDF pp. 37, 55."
       }
     ],
     "content_changed": true
@@ -152654,8 +152654,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Survival of ventricular fibrillation without a reversible cause supports a secondary prevention defibrillator when meaningful survival exceeds one year.**\n\n**A. His ejection fraction favors deferral.** The 35% threshold applies to primary prevention in symptomatic ischemic cardiomyopathy, whereas he has already survived an arrest.\n**B. His arrest establishes eligibility.** The old scar does not explain the event as a transient complication of acute infarction, so the arrest itself supports implantation.\n**C. His infarct makes the event transient.** Ventricular fibrillation within 48 hours of an acute infarction would change the recommendation, but his event came three years later.\n**D. Induced tachycardia determines eligibility.** Induction can establish an arrhythmic cause of unexplained syncope, whereas the rhythm causing his arrest has already been documented.\n\nTrap: An ejection fraction of 42% looks reassuring against the primary prevention threshold of 35%, but that threshold does not govern secondary prevention.\n\nReference · Hazzard 8e, ch. 77, p. 1206, prevention of sudden cardiac death, and McDonagh et al., European Heart Journal 2021, section 6.1.1 and recommendations for implantable cardioverter-defibrillators.",
-    "ref": "Hazzard 8e, ch. 77, p. 1206, prevention of sudden cardiac death, and McDonagh et al., European Heart Journal 2021, section 6.1.1 and recommendations for implantable cardioverter-defibrillators",
+    "explanation": "**Survival of ventricular fibrillation without a reversible cause supports a secondary prevention defibrillator when meaningful survival exceeds one year.**\n\n**A. His ejection fraction favors deferral.** The 35% threshold applies to primary prevention in symptomatic ischemic cardiomyopathy, whereas he has already survived an arrest.\n**B. His arrest establishes eligibility.** The old scar does not explain the event as a transient complication of acute infarction, so the arrest itself supports implantation.\n**C. His infarct makes the event transient.** Ventricular fibrillation within 48 hours of an acute infarction would change the recommendation, but his event came three years later.\n**D. Induced tachycardia determines eligibility.** Induction can establish an arrhythmic cause of unexplained syncope, whereas the rhythm causing his arrest has already been documented.\n\nTrap: An ejection fraction of 42% looks reassuring against the primary prevention threshold of 35%, but that threshold does not govern secondary prevention.\n\nReference · Hazzard 8e, ch. 77, p. 1206, prevention of sudden cardiac death, and Køber et al., European Heart Journal 2026, recommendations for implantable cardioverter-defibrillators, PDF p. 39.",
+    "ref": "Hazzard 8e, ch. 77, p. 1206, prevention of sudden cardiac death, and Køber et al., European Heart Journal 2026, recommendations for implantable cardioverter-defibrillators, PDF p. 39",
     "images": [],
     "topic": 41,
     "law": false,
@@ -152725,7 +152725,7 @@
         ]
       },
       {
-        "text": "\nTrap: An ejection fraction of 42% looks reassuring against the primary prevention threshold of 35%, but that threshold does not govern secondary prevention.\n\nReference · Hazzard 8e, ch. 77, p. 1206, prevention of sudden cardiac death, and McDonagh et al., European Heart Journal 2021, section 6.1.1 and recommendations for implantable cardioverter-defibrillators."
+        "text": "\nTrap: An ejection fraction of 42% looks reassuring against the primary prevention threshold of 35%, but that threshold does not govern secondary prevention.\n\nReference · Hazzard 8e, ch. 77, p. 1206, prevention of sudden cardiac death, and Køber et al., European Heart Journal 2026, recommendations for implantable cardioverter-defibrillators, PDF p. 39."
       }
     ],
     "content_changed": true
@@ -186672,7 +186672,7 @@
       1
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**The credited digoxin choice calls the reduction in admissions proven. In heart failure with preserved ejection fraction, the trend toward fewer admissions for worsening heart failure fell short of statistical significance.**\n\n**A. כל חוסמי הבטא הוכחו כמפחיתים תמותה (class effect ).** Trials in patients with ejection fraction of at least 50% did not establish a survival benefit for the class. Even in heart failure with reduced ejection fraction, only three beta-blockers (carvedilol, bisoprolol and metoprolol succinate) were studied and shown to improve outcomes.\n**B. טיפול ב- DIGOXIN הוכח כמפחית אשפוזים, אך לא מפחית תמותה.** Digoxin had no effect on mortality. There was a trend toward fewer admissions for worsening heart failure and more for unstable angina.\n**C. טיפול ב- FUROSEMIDE הוכח כמפחית אשפוזים ומאריך חיים.** No data suggest that diuretics such as furosemide lower mortality; what they do is reduce symptoms such as edema and dyspnea. They are an essential component of therapy for relieving pulmonary and systemic venous congestion in most patients with preserved ejection fraction.\n**D. מעכבי SGLT2 הוכחו כמפחיתים תמותה בחולי סוכרת בלבד.** Empagliflozin improved a combined outcome mainly through fewer heart-failure admissions, with similar effects with and without diabetes.\n\nTrap: Sodium-glucose cotransporter 2 inhibitors are tempting because they can be considered to reduce the risk of hospitalization for heart failure. Fewer admissions are not fewer deaths: with preserved ejection fraction, all-cause mortality was not significantly reduced in any of the drug trials compared with placebo.\n\nKey note: The credited answer calls the fall in admissions proven, but the trial estimate for heart failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nCurrent practice: Sodium-glucose cotransporter 2 inhibitors were taught as drugs that can be considered to reduce the risk of hospitalization for heart failure. The current guidance is the 2023 Focused Update of the European Society of Cardiology guidelines on heart failure. It recommends dapagliflozin or empagliflozin in heart failure with preserved ejection fraction, to reduce the risk of heart failure hospitalization or cardiovascular death.\n\nReference · Hazzard 8e, Ch. 76, pp. 1179, 1182, 1185–1188, Table 76-11 and Digoxin. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results. European Society of Cardiology, 2023 Focused Update of the heart failure guidelines, Recommendation Table 2.",
+    "explanation": "**The credited digoxin choice calls the reduction in admissions proven. In heart failure with preserved ejection fraction, the trend toward fewer admissions for worsening heart failure fell short of statistical significance.**\n\n**A. כל חוסמי הבטא הוכחו כמפחיתים תמותה (class effect ).** Trials in patients with ejection fraction of at least 50% did not establish a survival benefit for the class. Even in heart failure with reduced ejection fraction, only three beta-blockers (carvedilol, bisoprolol and metoprolol succinate) were studied and shown to improve outcomes.\n**B. טיפול ב- DIGOXIN הוכח כמפחית אשפוזים, אך לא מפחית תמותה.** Digoxin had no effect on mortality. There was a trend toward fewer admissions for worsening heart failure and more for unstable angina.\n**C. טיפול ב- FUROSEMIDE הוכח כמפחית אשפוזים ומאריך חיים.** No data suggest that diuretics such as furosemide lower mortality; what they do is reduce symptoms such as edema and dyspnea. They are an essential component of therapy for relieving pulmonary and systemic venous congestion in most patients with preserved ejection fraction.\n**D. מעכבי SGLT2 הוכחו כמפחיתים תמותה בחולי סוכרת בלבד.** Empagliflozin improved a combined outcome mainly through fewer heart-failure admissions, with similar effects with and without diabetes.\n\nTrap: Sodium-glucose cotransporter 2 inhibitors are tempting because they can be considered to reduce the risk of hospitalization for heart failure. Fewer admissions are not fewer deaths: with preserved ejection fraction, all-cause mortality was not significantly reduced in any of the drug trials compared with placebo.\n\nKey note: The credited answer calls the fall in admissions proven, but the trial estimate for heart failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nCurrent practice: Sodium-glucose cotransporter 2 inhibitors were taught as drugs that can be considered to reduce the risk of hospitalization for heart failure. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends dapagliflozin or empagliflozin in symptomatic heart failure, whatever the ejection fraction, to reduce the risk of heart failure hospitalization or cardiovascular death. It now recommends a mineralocorticoid receptor antagonist on the same terms.\n\nReference · Hazzard 8e, Ch. 76, pp. 1179, 1182, 1185–1188, Table 76-11 and Digoxin. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results. European Society of Cardiology, heart failure guideline, 2026, Recommendation Table 5, PDF p. 37.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -186739,7 +186739,7 @@
         ]
       },
       {
-        "text": "\nTrap: Sodium-glucose cotransporter 2 inhibitors are tempting because they can be considered to reduce the risk of hospitalization for heart failure. Fewer admissions are not fewer deaths: with preserved ejection fraction, all-cause mortality was not significantly reduced in any of the drug trials compared with placebo.\n\nKey note: The credited answer calls the fall in admissions proven, but the trial estimate for heart failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nCurrent practice: Sodium-glucose cotransporter 2 inhibitors were taught as drugs that can be considered to reduce the risk of hospitalization for heart failure. The current guidance is the 2023 Focused Update of the European Society of Cardiology guidelines on heart failure. It recommends dapagliflozin or empagliflozin in heart failure with preserved ejection fraction, to reduce the risk of heart failure hospitalization or cardiovascular death.\n\nReference · Hazzard 8e, Ch. 76, pp. 1179, 1182, 1185–1188, Table 76-11 and Digoxin. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results. European Society of Cardiology, 2023 Focused Update of the heart failure guidelines, Recommendation Table 2."
+        "text": "\nTrap: Sodium-glucose cotransporter 2 inhibitors are tempting because they can be considered to reduce the risk of hospitalization for heart failure. Fewer admissions are not fewer deaths: with preserved ejection fraction, all-cause mortality was not significantly reduced in any of the drug trials compared with placebo.\n\nKey note: The credited answer calls the fall in admissions proven, but the trial estimate for heart failure admissions has a confidence interval of 0.59–1.04, which includes 1.\n\nCurrent practice: Sodium-glucose cotransporter 2 inhibitors were taught as drugs that can be considered to reduce the risk of hospitalization for heart failure. The current guidance is the 2026 guideline of the European Society of Cardiology on heart failure. It recommends dapagliflozin or empagliflozin in symptomatic heart failure, whatever the ejection fraction, to reduce the risk of heart failure hospitalization or cardiovascular death. It now recommends a mineralocorticoid receptor antagonist on the same terms.\n\nReference · Hazzard 8e, Ch. 76, pp. 1179, 1182, 1185–1188, Table 76-11 and Digoxin. Ahmed et al., Circulation 2006, PMID 16864724, Methods and Results. European Society of Cardiology, heart failure guideline, 2026, Recommendation Table 5, PDF p. 37."
       }
     ]
   },
@@ -191224,7 +191224,7 @@
       3
     ],
     "t": "2022-Jun-Subspec",
-    "explanation": "**Carpal tunnel syndrome is an extracardiac red flag for transthyretin cardiac amyloidosis, though this question was cancelled on appeal and all choices receive credit.**\n\n**A. ממצא של EJECTION FRACTION 40% באקו.** All choices receive credit from the appeal cancellation; clinically, an ejection fraction of 40% is in the reduced range, below 45%. Prior myocardial infarction favors reduced ejection fraction, whereas amyloidosis is a feature that favors preserved ejection fraction.\n**B. היותה אישה.** All choices receive credit from the appeal cancellation; clinically, men are almost 20 times more likely than women to be diagnosed with wild-type transthyretin amyloidosis. Female sex favors heart failure with preserved ejection fraction in general, without pointing to its cause.\n**C. CARPAL TUNNEL SYNDROME.** Bilateral carpal tunnel syndrome, alongside lumbar spinal stenosis or ruptured biceps tendon, is a recognized extracardiac warning sign of transthyretin amyloid deposition.\n**D. חוסר עליה של BNP.** All choices receive credit from the appeal cancellation; clinically, the laboratory red flag is a natriuretic peptide level disproportionately high for the degree of heart failure. A normal B-type natriuretic peptide level, below 100 pg/mL, makes heart failure itself much less likely in a nonobese older adult.\n\nTrap: Focusing only on cardiac findings can miss extracardiac red flags of transthyretin amyloidosis, such as bilateral carpal tunnel syndrome, lumbar spinal stenosis or a ruptured biceps tendon.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Carpal tunnel syndrome, especially if bilateral, is an extracardiac red flag for transthyretin amyloidosis. A normal B-type natriuretic peptide level, below 100 pg/mL, makes heart failure much less likely in a nonobese older adult.\n\nReference · European Society of Cardiology, Heart Failure Guidelines 2021, PDF p. 88, Table 35; Hazzard 8e, Ch. 76, pp. 1174–1175; Harrison 22e, p. 2022.",
+    "explanation": "**Carpal tunnel syndrome is an extracardiac red flag for transthyretin cardiac amyloidosis, though this question was cancelled on appeal and all choices receive credit.**\n\n**A. ממצא של EJECTION FRACTION 40% באקו.** All choices receive credit from the appeal cancellation; clinically, an ejection fraction of 40% is in the reduced range, below 45%. Prior myocardial infarction favors reduced ejection fraction, whereas amyloidosis is a feature that favors preserved ejection fraction.\n**B. היותה אישה.** All choices receive credit from the appeal cancellation; clinically, men are almost 20 times more likely than women to be diagnosed with wild-type transthyretin amyloidosis. Female sex favors heart failure with preserved ejection fraction in general, without pointing to its cause.\n**C. CARPAL TUNNEL SYNDROME.** Bilateral carpal tunnel syndrome, alongside lumbar spinal stenosis or ruptured biceps tendon, is a recognized extracardiac warning sign of transthyretin amyloid deposition.\n**D. חוסר עליה של BNP.** All choices receive credit from the appeal cancellation; clinically, the laboratory red flag is a natriuretic peptide level disproportionately high for the degree of heart failure. A normal B-type natriuretic peptide level, below 100 pg/mL, makes heart failure itself much less likely in a nonobese older adult.\n\nTrap: Focusing only on cardiac findings can miss extracardiac red flags of transthyretin amyloidosis, such as bilateral carpal tunnel syndrome, lumbar spinal stenosis or a ruptured biceps tendon.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Carpal tunnel syndrome, especially if bilateral, is an extracardiac red flag for transthyretin amyloidosis. A normal B-type natriuretic peptide level, below 100 pg/mL, makes heart failure much less likely in a nonobese older adult.\n\nReference · European Society of Cardiology, heart failure guideline, 2026, PDF p. 75, Table 20; Hazzard 8e, Ch. 76, pp. 1174–1175; Harrison 22e, p. 2022.",
     "ref": "GRS — Heart Failure",
     "images": [],
     "topic": 18,
@@ -191291,7 +191291,7 @@
         ]
       },
       {
-        "text": "\nTrap: Focusing only on cardiac findings can miss extracardiac red flags of transthyretin amyloidosis, such as bilateral carpal tunnel syndrome, lumbar spinal stenosis or a ruptured biceps tendon.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Carpal tunnel syndrome, especially if bilateral, is an extracardiac red flag for transthyretin amyloidosis. A normal B-type natriuretic peptide level, below 100 pg/mL, makes heart failure much less likely in a nonobese older adult.\n\nReference · European Society of Cardiology, Heart Failure Guidelines 2021, PDF p. 88, Table 35; Hazzard 8e, Ch. 76, pp. 1174–1175; Harrison 22e, p. 2022."
+        "text": "\nTrap: Focusing only on cardiac findings can miss extracardiac red flags of transthyretin amyloidosis, such as bilateral carpal tunnel syndrome, lumbar spinal stenosis or a ruptured biceps tendon.\n\nKey note: The key accepts א, ב, ג, ד. Question cancelled on appeal. Carpal tunnel syndrome, especially if bilateral, is an extracardiac red flag for transthyretin amyloidosis. A normal B-type natriuretic peptide level, below 100 pg/mL, makes heart failure much less likely in a nonobese older adult.\n\nReference · European Society of Cardiology, heart failure guideline, 2026, PDF p. 75, Table 20; Hazzard 8e, Ch. 76, pp. 1174–1175; Harrison 22e, p. 2022."
       }
     ]
   },
@@ -260994,8 +260994,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Myocardial amyloid can cause progressive heart failure. In a patient over 65 with heart failure and wall thickness above 12 mm, low electrical voltage strengthens suspicion.**\n\n**A. Hypertrophic cardiomyopathy.** It usually shows left ventricular hypertrophy on the electrocardiogram, so thick walls with that pattern would fit it, not the small voltages here. Age alone does not exclude it, as it has been increasingly recognized in adults older than 65 years.\n**B. Hypertensive hypertrophy.** This is usually associated with left ventricular hypertrophy on the electrocardiogram, not small voltages, and it takes several years of severe uncontrolled hypertension to thicken the walls as much as amyloidosis does. The severe form is most commonly seen in older women and is often accompanied by calcification of the mitral valve annulus.\n**C. Cardiac amyloidosis.** Low voltage despite thick walls and low-normal pressure after previous hypertension point to infiltration.\n**D. Calcific aortic stenosis.** A high gradient across restricted aortic leaflets would support valvular pressure overload, whereas the voltage discrepancy suggests an infiltrative process.\n\nTrap: Hypertensive hypertrophy is tempting because of his history, but a low-normal pressure in a man with previous hypertension is a red flag for cardiac amyloidosis, as is his bilateral carpal tunnel syndrome.\n\nReference · Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2021, PDF pp. 32, 85. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20.",
-    "ref": "Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2021, PDF pp. 32, 85. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20",
+    "explanation": "**Myocardial amyloid can cause progressive heart failure. In a patient over 65 with heart failure and thickened walls, low electrical voltage should raise suspicion of it.**\n\n**A. Hypertrophic cardiomyopathy.** It usually shows left ventricular hypertrophy on the electrocardiogram, so thick walls with that pattern would fit it, not the small voltages here. Age alone does not exclude it, as it has been increasingly recognized in adults older than 65 years.\n**B. Hypertensive hypertrophy.** This is usually associated with left ventricular hypertrophy on the electrocardiogram, not small voltages, and it takes several years of severe uncontrolled hypertension to thicken the walls as much as amyloidosis does. The severe form is most commonly seen in older women and is often accompanied by calcification of the mitral valve annulus.\n**C. Cardiac amyloidosis.** Low voltage despite thick walls and low-normal pressure after previous hypertension point to infiltration.\n**D. Calcific aortic stenosis.** A high gradient across restricted aortic leaflets would support valvular pressure overload, whereas the voltage discrepancy suggests an infiltrative process.\n\nTrap: Hypertensive hypertrophy is tempting because of his history, but a low-normal pressure in a man with previous hypertension is a red flag for cardiac amyloidosis, as is his bilateral carpal tunnel syndrome.\n\nReference · Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2026, PDF pp. 74–75. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20.",
+    "ref": "Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2026, PDF pp. 74–75. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20",
     "images": [],
     "topic": 17,
     "law": false,
@@ -261036,7 +261036,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Myocardial amyloid can cause progressive heart failure. In a patient over 65 with heart failure and wall thickness above 12 mm, low electrical voltage strengthens suspicion.**\n"
+        "text": "**Myocardial amyloid can cause progressive heart failure. In a patient over 65 with heart failure and thickened walls, low electrical voltage should raise suspicion of it.**\n"
       },
       {
         "options": [
@@ -261059,7 +261059,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hypertensive hypertrophy is tempting because of his history, but a low-normal pressure in a man with previous hypertension is a red flag for cardiac amyloidosis, as is his bilateral carpal tunnel syndrome.\n\nReference · Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2021, PDF pp. 32, 85. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20."
+        "text": "\nTrap: Hypertensive hypertrophy is tempting because of his history, but a low-normal pressure in a man with previous hypertension is a red flag for cardiac amyloidosis, as is his bilateral carpal tunnel syndrome.\n\nReference · Hazzard 8e, ch. 73, pp. 1117, 1119, ch. 76, p. 1171. Harrison 22e, p. 2021. European Society of Cardiology, heart failure guideline, 2026, PDF pp. 74–75. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20."
       }
     ],
     "content_changed": true,
@@ -261089,8 +261089,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Mild thickening confined to the basal septum in an older patient without apparent heart disease is a sigmoid septum. It can be mistaken for hypertrophic cardiomyopathy.**\n\n**A. A sigmoid contour is likely.** Only the basal septum is thickened, at 12 mm against 9 mm elsewhere, and she has no symptoms. Her longstanding hypertension may contribute to this septal thickening.\n**B. Dynamic obstruction is likely.** The outflow obstruction that suggests hypertrophic cardiomyopathy has a pressure gradient of at least 30 mm Hg at rest or on exercise. The gradient can usually be calculated as four times the square of the velocity in meters per second, so her 1.4 m/s gives a far lower one.\n**C. Amyloid infiltration is likely.** Heart failure with a wall thickness above 12 mm after age 65 would raise this suspicion. She has no symptoms, and even her thickest segment does not exceed 12 mm.\n**D. Aortic stenosis is likely.** Even mild aortic stenosis has a peak aortic velocity of at least 2.0 m/s, with reduced leaflet motion. Her 1.4 m/s lies below that range.\n\nTrap: Dynamic obstruction is tempting because a small ventricular cavity worsens it and hypertensive hearts can develop it, but her peak outflow velocity is only 1.4 m/s.\n\nReference · Hazzard 8e, ch. 73, p. 1119, ch. 76, p. 1171. Harrison 22e, ch. 248, p. 1876, ch. 267, p. 2006. European Society of Cardiology, heart failure guideline, 2021, PDF pp. 82, 85. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20.",
-    "ref": "Hazzard 8e, ch. 73, p. 1119, ch. 76, p. 1171. Harrison 22e, ch. 248, p. 1876, ch. 267, p. 2006. European Society of Cardiology, heart failure guideline, 2021, PDF pp. 82, 85. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20",
+    "explanation": "**Mild thickening confined to the basal septum in an older patient without apparent heart disease is a sigmoid septum. It can be mistaken for hypertrophic cardiomyopathy.**\n\n**A. A sigmoid contour is likely.** Only the basal septum is thickened, at 12 mm against 9 mm elsewhere, and she has no symptoms. Her longstanding hypertension may contribute to this septal thickening.\n**B. Dynamic obstruction is likely.** The outflow obstruction that suggests hypertrophic cardiomyopathy has a pressure gradient of at least 30 mm Hg at rest or on exercise. The gradient can usually be calculated as four times the square of the velocity in meters per second, so her 1.4 m/s gives a far lower one.\n**C. Amyloid infiltration is likely.** Heart failure with thickened walls and a red flag such as low voltage would raise this suspicion, above all after age 65. She has no symptoms, and only her basal septum is thickened.\n**D. Aortic stenosis is likely.** Even mild aortic stenosis has a peak aortic velocity of at least 2.0 m/s, with reduced leaflet motion. Her 1.4 m/s lies below that range.\n\nTrap: Dynamic obstruction is tempting because a small ventricular cavity worsens it and hypertensive hearts can develop it, but her peak outflow velocity is only 1.4 m/s.\n\nReference · Hazzard 8e, ch. 73, p. 1119, ch. 76, p. 1171. Harrison 22e, ch. 248, p. 1876, ch. 267, p. 2006. European Society of Cardiology, heart failure guidelines, 2021, PDF p. 82, and 2026, PDF p. 74. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20.",
+    "ref": "Hazzard 8e, ch. 73, p. 1119, ch. 76, p. 1171. Harrison 22e, ch. 248, p. 1876, ch. 267, p. 2006. European Society of Cardiology, heart failure guidelines, 2021, PDF p. 82, and 2026, PDF p. 74. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20",
     "images": [],
     "topic": 17,
     "law": false,
@@ -261126,7 +261126,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Amyloid infiltration is likely.** Heart failure with a wall thickness above 12 mm after age 65 would raise this suspicion. She has no symptoms, and even her thickest segment does not exceed 12 mm."
+          "body": ". Amyloid infiltration is likely.** Heart failure with thickened walls and a red flag such as low voltage would raise this suspicion, above all after age 65. She has no symptoms, and only her basal septum is thickened."
         }
       ],
       [
@@ -261162,7 +261162,7 @@
         ]
       },
       {
-        "text": "\nTrap: Dynamic obstruction is tempting because a small ventricular cavity worsens it and hypertensive hearts can develop it, but her peak outflow velocity is only 1.4 m/s.\n\nReference · Hazzard 8e, ch. 73, p. 1119, ch. 76, p. 1171. Harrison 22e, ch. 248, p. 1876, ch. 267, p. 2006. European Society of Cardiology, heart failure guideline, 2021, PDF pp. 82, 85. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20."
+        "text": "\nTrap: Dynamic obstruction is tempting because a small ventricular cavity worsens it and hypertensive hearts can develop it, but her peak outflow velocity is only 1.4 m/s.\n\nReference · Hazzard 8e, ch. 73, p. 1119, ch. 76, p. 1171. Harrison 22e, ch. 248, p. 1876, ch. 267, p. 2006. European Society of Cardiology, heart failure guidelines, 2021, PDF p. 82, and 2026, PDF p. 74. Otto et al., Circulation 2021, valvular heart disease guideline, PDF p. 20."
       }
     ],
     "content_changed": true
@@ -573209,8 +573209,8 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Abrupt pulmonary edema during severe hypertension suggests fluid redistribution. Add intravenous nitroglycerin to reduce filling pressure and afterload.**\n\n**A. Nitroglycerin infusion.** Venodilation lowers pulmonary filling pressure while her markedly elevated blood pressure allows monitored vasodilator treatment.\n**B. Oral metolazone dose.** Sequential diuretic therapy targets a poor loop response, whereas furosemide already produced brisk diuresis.\n**C. Intravenous dobutamine.** Inotropic support fits low cardiac output with hypotension, whereas she remains severely hypertensive.\n**D. Intravenous labetalol.** Beta blockade depresses contractility and is avoided in acute pulmonary edema. It suits a hypertensive emergency without heart failure.\n\nTrap: Adding metolazone treats apparent diuretic resistance, but the brisk response and unchanged weight point to pressure-driven redistribution.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1187. McDonagh et al., Eur Heart J 2021, sections 11.2.2 and 11.3, PDF pp. 49, 56–58 and Heidenreich et al., Circulation 2022, p. e927.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1182, 1187. McDonagh et al., Eur Heart J 2021, sections 11.2.2 and 11.3, PDF pp. 49, 56–58 and Heidenreich et al., Circulation 2022, p. e927",
+    "explanation": "**Abrupt pulmonary edema during severe hypertension suggests fluid redistribution. Add intravenous nitroglycerin to reduce filling pressure and afterload.**\n\n**A. Nitroglycerin infusion.** Venodilation lowers pulmonary filling pressure while her markedly elevated blood pressure allows monitored vasodilator treatment.\n**B. Oral metolazone dose.** Sequential diuretic therapy targets a poor loop response, whereas furosemide already produced brisk diuresis.\n**C. Intravenous dobutamine.** Inotropic support fits low cardiac output with hypotension, whereas she remains severely hypertensive.\n**D. Intravenous labetalol.** Beta blockade depresses contractility and is avoided in acute pulmonary edema. It suits a hypertensive emergency without heart failure.\n\nTrap: Adding metolazone treats apparent diuretic resistance, but the brisk response and unchanged weight point to pressure-driven redistribution.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1187. Køber et al., Eur Heart J 2026, sections 7.3.3 and 7.5, PDF pp. 44, 50 and Heidenreich et al., Circulation 2022, p. e927.",
+    "ref": "Hazzard 8e, ch. 76, pp. 1182, 1187. Køber et al., Eur Heart J 2026, sections 7.3.3 and 7.5, PDF pp. 44, 50 and Heidenreich et al., Circulation 2022, p. e927",
     "images": [],
     "topic": 18,
     "law": false,
@@ -573272,7 +573272,7 @@
         ]
       },
       {
-        "text": "\nTrap: Adding metolazone treats apparent diuretic resistance, but the brisk response and unchanged weight point to pressure-driven redistribution.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1187. McDonagh et al., Eur Heart J 2021, sections 11.2.2 and 11.3, PDF pp. 49, 56–58 and Heidenreich et al., Circulation 2022, p. e927."
+        "text": "\nTrap: Adding metolazone treats apparent diuretic resistance, but the brisk response and unchanged weight point to pressure-driven redistribution.\n\nReference · Hazzard 8e, ch. 76, pp. 1182, 1187. Køber et al., Eur Heart J 2026, sections 7.3.3 and 7.5, PDF pp. 44, 50 and Heidenreich et al., Circulation 2022, p. e927."
       }
     ],
     "sourceChecked": {
