@@ -282466,6 +282466,414 @@
       "locator": "p. 828",
       "firstSix": "TABLE 55-5 KEY FEATURES AND CLINICAL",
       "sha256": "db89db41851939a4e3d213abdec5b613cfd3709e7b27f97437f208c437587460"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/opening@afaf2388e56f7cd8e4178db107d4fbf827a29f17486ac20f9541160f452a3d26": {
+      "source": "Harrison 22e",
+      "locator": "p. 3530",
+      "firstSix": "E DIAGNOSIS The constellation of a",
+      "sha256": "dfe1150f6c068e1b679a1b26044780b85dcebd4f6cee2f3eed984b1e5d8678d1"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/opening@fc7ab96bd16501bbd99fb7211a84c0a11bd90cf694d6c154f50d4c5cda1f7169": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Given the generally rapid course of",
+      "sha256": "3c61cccb70735d34e603334f3bedefe87ab32c3318cadcf66a70b484a0d793b3"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/0@2db7e709316acd74b752cd2f0d1bf10ca33015337be808bfefdad2a30b12782f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "In addition to antiepileptic drugs treatment",
+      "sha256": "a692f48a362e33d00e9c4e293ce1aef45ad8035a36b258db41a4b99ff8269866"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/0@68e78bdfd795e9833d62566b367f738ccb047fe4b5f62f96d9b313060da679c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Encephalitis due to underlying autoimmune or",
+      "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/1@6800f0c82d2af212c711e4435ac2c60bac2d5ea385fb608538c05547a33c5c88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Given the early vague symptoms and",
+      "sha256": "e0bfe9dd611eb9b3ca639216fc1b1de522b2bfda89cc83eebe487ac285809bd9"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/1@f67934333922c0e1d773e0b46b7718525d3528e3688943deda8c608348679ccf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Palliative care may involve inpatient and",
+      "sha256": "5ef449e6f1cc25b7d9a11d7085df5185bb26809dd94fcc5b8a398fb18662bd4d"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/2@194543b8eb21a40b4dc3a270f4affb5f3e35debb15e08d8167441b8b78ed6edf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 910",
+      "firstSix": "Drug Therapy and Nonpharmacologic Therapy Acetylcholinesterase",
+      "sha256": "1bfd1e81c92cc00989fc12aee4baa4c9a106d9f6505796c658a61dc542d5882f"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/2@c1141029b6f315c03529a456b1462334db860462f1cced5ef3fc8acd2dcf7855": {
+      "source": "Harrison 22e",
+      "locator": "p. 3532",
+      "firstSix": "The absence of abnormalities on diffusion",
+      "sha256": "eda64e7f3aee9a64ddc540c4893fc5b1b7a32ccd82a87610e91232226a01d5f2"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/3@0d59186beb41e446160752e8c329bf8115e03aa32757cc83cbbc9b68a2dfba0d": {
+      "source": "Harrison 22e",
+      "locator": "p. 3531",
+      "firstSix": "EEG can be useful in the",
+      "sha256": "c33b1f5afa61e46eda7e5cfc5e02be5421935469f89222bef1fb33d22c3a03c1"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/option/3@fa24d790c24e86816ce9b14ec88fc949d9f7692ac3a264bf1df20ff83c9e32f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 3532",
+      "firstSix": "E CARE OF CJD PATIENTS There",
+      "sha256": "b24319ce5a862ff45d519347bf306c66c42cbfca746a821f17b41ba5cbce107c"
+    },
+    "question/mcq-03b6455d73b741eaa49e262a/trap@f93e16dda2dea188ff102c00027b59c069fe224a972d557ad4f4c310bdccefa6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 994",
+      "firstSix": "Encephalitis due to underlying autoimmune or",
+      "sha256": "cdc8e36bf3f4a5f328d7b212a0b1c95c3a9f7014851acbbe2f80b8500d725398"
+    },
+    "question/mcq-6e1a877a39ba4ab33b43da6b/opening@edfffcfe7deca27cafe2a1a06be53b2ce5d3f7f9d0aaf46796b24b5ff5391312": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "The inheritance of the ε4 allele",
+      "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+    },
+    "question/mcq-6e1a877a39ba4ab33b43da6b/option/0@01a78208af7ea8c75566f519fdac23b09c75f415e2f8ee7d20d37fc6f90fb544": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "The inheritance of the ε4 allele",
+      "sha256": "fbd31f5ca4390a1ce5b6abd90e50eb7cd694d1503b427c8793f9d0abedb9bb4a"
+    },
+    "question/mcq-6e1a877a39ba4ab33b43da6b/option/1@ead40cc69c2ee55cf3eaa3e664e29f664ee034bc420fa41117d7e41f56fbc444": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "APOE maps to chromosome 19 in",
+      "sha256": "a444dca261ab16ca9bf48e2409fa32ab22cefe17354cbb3e791725fb4a6151f3"
+    },
+    "question/mcq-6e1a877a39ba4ab33b43da6b/option/2@43dfdb4bed897db5517f08966aad6cdf226b9a309526092fb3059d012d0b2298": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-6e1a877a39ba4ab33b43da6b/option/3@8656ed9138e9b0fe788c610a1f4e420f684d010b0d94016c132164cc9ca69873": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "However unlike genetic mutations associated with",
+      "sha256": "6d9fd228a2eefc969fb2fadf95153a40b98359a2388a3d0860b4bc85b8e0684b"
+    },
+    "question/mcq-6e1a877a39ba4ab33b43da6b/trap@337352ea7c14f96445221c66aff825ef97175b03e730748d954a3d090e4af718": {
+      "source": "Hazzard 8e",
+      "locator": "p. 898",
+      "firstSix": "For example presence of one copy",
+      "sha256": "b005de7164dadab30b683b0eee17a6802d97a3a68d5810b0b4bee1c3d51091b4"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/opening@85716bb5d04af414e9dfa898b3257186675a98196de79b2cdc47bc02f40369f5": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/0@4ad7a48d23fd2cfbcadcfebd1c8f575367d1e1f137dbd61690b5945ab39128df": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "III 9 DESCRIPTION OF THE LEVELS",
+      "sha256": "ed80139331f89e01f4acd612318eb2c793149192c4ef2789ac0929ced82a0f0f"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/0@bca95f2f52e93f8ae74183f994afd5c0d067a4f18527e38dfe7a8773dbc4780c": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "6 Modified Independence One or more",
+      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/1@90123f9be2e0f0d7f8c44236f2daec43450be70e76310e009dc9432c275264e9": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/1@de0acf0617ae0b6ded325ed7bd8aad824bea92c0635ef14fda7ce68f4d6a524f": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/2@432caf8beb8b896bf5103d9241c821b287b2f16c74515f4537ff8fc403ef56df": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/3@03478edc8565b49d6168424119ff14918247a20f2fc8dabb308c956d94095351": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "Complete Dependence The patient expends less",
+      "sha256": "d010f0ac91d9eb49ff815b9c19880b9eb6997a6206b461af6a7a99879db55e91"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/option/3@cc5ad1c73222f6df4c4a49682b41b6e2ac9fb2f2489254b37ffe9522802577c2": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7"
+    },
+    "question/mcq-7f9940fce334df01e560b5ee/trap@ee616fd3dc2be85ab926aa07c0b7398ec77d9985b68004eb8612cda31c2aa22a": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "5 Supervision or Setup The patient",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b"
+    },
+    "question/mcq-8bc99a935852b0be449e0260/opening@006c425cf4e82c7076a3a21992e4e315ff189619a606a36b7f229be7d1518489": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "question/mcq-8bc99a935852b0be449e0260/option/0@badcbc8fb8cda80af5e16c680442db107b04df3ffe3ab43643ab4de8852658e9": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "question/mcq-8bc99a935852b0be449e0260/option/1@be6f9d9a3d5d48639fc17e83de3c111d290b931de4f68f0689208106fe085aa3": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "question/mcq-8bc99a935852b0be449e0260/option/2@9318700b029f077da105adf1493460fa103b3ba600d60a08d93ff0ef71da6ea3": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "18 Functional Independence Measure Items Motor",
+      "sha256": "6daf7e07006641a5416c4068c07866af39f836b094bc68be02cc74b9b8ef921e"
+    },
+    "question/mcq-8bc99a935852b0be449e0260/option/3@7aba77be778b789a4d71c7c5b674a89dce1eb3c5dd410fd1e82596d01abeaf3c": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "In 1996 Version 5 of the",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e"
+    },
+    "question/mcq-8bc99a935852b0be449e0260/trap@3ddda985aa36c2f9e6396ec90b709fb0c898cc568d31772626af577d6676eaa7": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "This index has 10 items feeding",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/opening@5d04697f9c0fe1196e283f9ba8ed3d1361650be673d20bcd8b0de4dd6321ed9c": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "For example to score walk any",
+      "sha256": "29134173d1dc57081bd91dbe5677b1e9e712fa0f7e6c22ae23253432c8b34c79"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/0@03c338839060f6e81c363c6608b60845120f660efbc30085c5d7365e0425642b": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "This patient can now walk 10",
+      "sha256": "a0bcf1a616e3e20d549d17042b3aaddf0b44dcfe1f72c40a41e856d2a8decb3f"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/0@6ec4c7babe2bef0b1430e87a694227fa6ed05d7a225c2aa125348a5d061106e0": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 80",
+      "firstSix": "Does Patient walk a minimum of",
+      "sha256": "0836ff7dbbde8db8edca65e595ab712271c237a31b668f104b889f95c916c495"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/1@2b50a5de822bf90fc6915acbe47ffdcc72530f9508b278764f2fc314f8b7870b": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "This patient can now walk 10",
+      "sha256": "a0bcf1a616e3e20d549d17042b3aaddf0b44dcfe1f72c40a41e856d2a8decb3f"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/1@ac02e55e80fd51de28299862913a2385863f2352d3e70f168cb89544bd192055": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "Rehabilitation professionals must consider that the",
+      "sha256": "cdbf0038526155858b215c1851ce1544f90397d2e0cb220fc2859d64bbc925ee"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/2@15c6b74c8b8e1e5d30baa23f4c9532835783be649de605cf97b444e3931e93a6": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 80",
+      "firstSix": "Does Patient need only supervision cuing",
+      "sha256": "42552e9d2772a96bf5bb6bb7b4e03fbd6081e7c0e28ba9ac665369b79b054a8a"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/3@1efc822b5d9271256f59a90c7d3d056683d1801969b9a5ae110ed8f27082ace3": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 80",
+      "firstSix": "Start No SCORE 7 No SCORE",
+      "sha256": "b586fd5489bf4a8e3c6145444a05a043f4755d15e57d495fe66202df2febd0a5"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/option/3@2bb361ff2250e7271b95f577fe86b30d86d2fbeb1ef84d7ef0f4547710e80c5b": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 80",
+      "firstSix": "Start No SCORE 7 No SCORE",
+      "sha256": "b586fd5489bf4a8e3c6145444a05a043f4755d15e57d495fe66202df2febd0a5"
+    },
+    "question/mcq-947a51a2e24cda2c8e1d83da/trap@f89a1278201342af175b363ade7e7373357adde27b9468ee6fee031f1e75fb46": {
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "In all other scoring categories a",
+      "sha256": "8e7adfadc7b50b2484c182a9ee812b2cd077e3a12164d5d4f4070107096af415"
+    },
+    "question/mcq-d049cecc50722a728d305752/opening@9b10165123a138f09c9f62fa2c69a67d40f025ad8f8d94892a77d259c2e48ece": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "העלייה המשמעותית בשיעור זה הייתה בין",
+      "sha256": "90d0cb976e618297ddc870d3f30982d0b1fce951a90a0b729b84e3d89a4e8bf4"
+    },
+    "question/mcq-d049cecc50722a728d305752/option/0@9c755df9868b1eac95eef2525d25fd41a616c73bdda680e1e986eeffbc879e1f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "העלייה המשמעותית בשיעור זה הייתה בין",
+      "sha256": "90d0cb976e618297ddc870d3f30982d0b1fce951a90a0b729b84e3d89a4e8bf4"
+    },
+    "question/mcq-d049cecc50722a728d305752/option/1@4c8461933333025994de6a718b677d333a6231beec5788a2a7610dd411e78be3": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "העלייה המשמעותית בשיעור זה הייתה בין",
+      "sha256": "90d0cb976e618297ddc870d3f30982d0b1fce951a90a0b729b84e3d89a4e8bf4"
+    },
+    "question/mcq-d049cecc50722a728d305752/option/2@d143477a46e4ba46fe5cc6cad9b9d501dc0fabd950bb423420208cc7ece6627a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-d049cecc50722a728d305752/option/3@01a5cde58a63dd14997b08f92eac36aef03023f9e038efea84a0cf281f33dabc": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "בקבוצת הגיל 79-65 היה השיעור567.8 ל",
+      "sha256": "3ce1ae5f0b76bd66e44d3176fd04e3eaadf056370d39b22c31a7683ffbf94c5d"
+    },
+    "question/mcq-d049cecc50722a728d305752/trap@a938ff7faff2d8e0fcdee7f301306b841b792c7e99f60cf3ea7f6f68ed9c1c47": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "העלייה המשמעותית בשיעור זה הייתה בין",
+      "sha256": "90d0cb976e618297ddc870d3f30982d0b1fce951a90a0b729b84e3d89a4e8bf4"
+    },
+    "question/mcq-f5efdbfeb1f7f06c8117f07e/opening@c9d9df29d423726d3252ccc235a7ec66e7d0e0ba78d47be4b306a6926448c979": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בסוף שנת2023 היו362 119 זכאים לגמלת",
+      "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776"
+    },
+    "question/mcq-f5efdbfeb1f7f06c8117f07e/option/0@4e962f590a24411d2fc8a091ff1c41bec4008cbe1dd90632c43ce33d2ee6577f": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בחינת תכנית הטיפול שניתנת לזכאים לגמלת",
+      "sha256": "638ac224a66d584a7dbcbada8b0672f73190e57eea1bdd3f48c4f40079a9bebf"
+    },
+    "question/mcq-f5efdbfeb1f7f06c8117f07e/option/1@d2c13e88f53f3c70281f6a000931533433d9d05fef2c8002fbdd15085951b8a3": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בסוף שנת2023 היו362 119 זכאים לגמלת",
+      "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776"
+    },
+    "question/mcq-f5efdbfeb1f7f06c8117f07e/option/2@6a15d2928719fcea487c5853730d5cd5cc3839aa717f6f535ed4a1859fcccee2": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "אחוז הזכאים עולה עם הגיל ומגיע",
+      "sha256": "f13946df726c8bf302bdbd45655f6d9d77d9d60b5f063ccdd29ac377b63f5676"
+    },
+    "question/mcq-f5efdbfeb1f7f06c8117f07e/option/3@dbbd066357cbf9b6804eca56c43570b60bf3fd5927ce1e76adfc4e2fd5a4ff44": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "בחינת תכנית הטיפול שניתנת לזכאים לגמלת",
+      "sha256": "638ac224a66d584a7dbcbada8b0672f73190e57eea1bdd3f48c4f40079a9bebf"
+    },
+    "question/mcq-f5efdbfeb1f7f06c8117f07e/trap@a60d538f4a4cc1d1de20d1169e7c847babbd976c9ecf55880790b35aa055ab2b": {
+      "source": "law/shnaton-2025.pdf",
+      "locator": "p. 265",
+      "firstSix": "אחוז הזכאים עולה עם הגיל ומגיע",
+      "sha256": "f13946df726c8bf302bdbd45655f6d9d77d9d60b5f063ccdd29ac377b63f5676"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/key-note@17ba4dcc49c0c3345118b0e508b7baf6c2b46adee23c9601860bc3c6c3c0def0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/key-note@a09ab0874af03e80f519e56110e584459f72d06b392f176ebabf36717d92a765": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/key-note@cf4ee06e68c66048c5ef17e64af952165e16bb8637682d95e37c6c58dd194271": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "If one core feature without any",
+      "sha256": "93d61972a748cb507b83bc38bca594316090b5b535b676da1da1e104b1ce3ad5"
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@085bdc34c934fc44232278bbdf2d9ca913fb9c5610e34f4db00ad5089f5a6052": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@910c3b6fd85a1c1b4f098c0aa3db8a77fadbfe5332c6e277cb73d4ec8d59528c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In the revised schema core features",
+      "sha256": "1b27d9a347b24c9432ac16411ae9df253ebba08fcf08164f536d10bbd17824ca"
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@ae43eac96acd6317ef112f1717b6cb11ed25a7f4b69dc69fe7c036bdc74c4678": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
+    },
+    "question/mcq-220af0ce42a5a8e6b5aa8ccc/key-note@b195ab0560ab6ac1b8a71ee23063ecc4ac4d470bf72e516c39b9b0ed6204df62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-5bf331fde8ae2c6f9f86f24b/key-note@32514319e37621624c6a961d32a334553e69ccdaa6213943d15cc9aa3f6245f2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-5bf331fde8ae2c6f9f86f24b/key-note@964981f8632c283accf5f611ec24d092db057984dc8be3bafa1fca2a1c890498": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "To meet diagnostic criteria for probable",
+      "sha256": "858246115fd3b6f7641aa29211e7da0c4db526176a85d35a95b5d9b76ba0084c"
+    },
+    "question/mcq-5bf331fde8ae2c6f9f86f24b/key-note@b6bd94386753130a17c3a3d10f0034a7dd87277f670fae99656ea55954e56787": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-75f20a243f65f847ffef005f/key-note@d1dfcb03d4968e6c330e4878d76598d4d1e1eb925be88fb0501322ac6ec6697a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "In the DLB diagnostic criteria RBD",
+      "sha256": "eaf4308d4f1bf89d888596e49dc60ee67fe6c5e60cc0752754565993cfa09873"
+    },
+    "question/mcq-75f20a243f65f847ffef005f/key-note@dff39092b7674aa95a3f7752e262c5ad345d4799a7d6fb9ea47e6f8d972a4792": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-75f20a243f65f847ffef005f/key-note@fccc19ed5c069ba6c63bf79be027bcad12db92e9c3e9c7e004a4b1d2f08427ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-96a77bacd0cdf88dab58838a/key-note@6a285f4ba5636008e9e5eb6dd4d7ff70115d32f3ce03110c9d1f1e1052481af9": {
+      "source": "Harrison 22e",
+      "locator": "p. 3480",
+      "firstSix": "A com mon approach to AD",
+      "sha256": "b926fe9944e68eeef3dcb28f9384ce8a31a15ce6b9bbb59c8d6db29bee033504"
+    },
+    "question/mcq-96a77bacd0cdf88dab58838a/key-note@f0e56213c83c752b9f12ab2d0deed466aa7ff43959a865e7ab4d52223115846a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "In patients with moderate-to-severe AD combined",
+      "sha256": "027461f70cfc2a66baa6a52de08cb0a43c74ae2aa25a188808799d53eba2f1ab"
     }
   },
   "corrections": {
@@ -282498,8 +282906,8 @@
       "change": "b318b53517e6c4536458597a575b130622f8ad7e3fb613f9990f2586bf978e7d"
     },
     "question/mcq-220af0ce42a5a8e6b5aa8ccc": {
-      "change": "c12b53c300a5750402a98b5e9a2e0b446d2bd214ba5a161a94fdaea2dcabf2f1",
-      "issue": "explain-x4#20"
+      "issue": "short2-2412/mcq-220af0ce42a5a8e6b5aa8ccc",
+      "change": "0fe73cce5deba91fae3e1220b3bc44e78058a795a429267a5901fa5a4e7edb36"
     },
     "question/mcq-2375b0f8bb50a6874cdcb40d": {
       "issue": "depth-d6#8",
@@ -285638,8 +286046,8 @@
       "issue": "explain-x2#46"
     },
     "question/mcq-5bf331fde8ae2c6f9f86f24b": {
-      "change": "6bb283b8e422176c6eb6bb16c77e408b7de7685b5e2da047bde9fbb318d76a91",
-      "issue": "depth-w19#11"
+      "issue": "short2-2412/mcq-5bf331fde8ae2c6f9f86f24b",
+      "change": "e7e7b35e9c3c42789fd48beb6ff8152489c121619023ad3efd0609e0d3f926b4"
     },
     "question/mcq-5f5bd52885b3e44f366df72b": {
       "change": "13c20290cb1a521885d7a3f020fd891ce4757b09356fd3c1c353db936f9a83b8",
@@ -285670,8 +286078,8 @@
       "change": "1228fb504e7c0cb75e09d65df351e830325515a695ff85fdd1339aaf16b063c1"
     },
     "question/mcq-75f20a243f65f847ffef005f": {
-      "change": "b3f499ccc2dca1c55f7f40dec052b2957311395e59f05450b6c93e4c7ac90c9e",
-      "issue": "depth-w18#11"
+      "issue": "short2-2412/mcq-75f20a243f65f847ffef005f",
+      "change": "ac738ed2bbe161a7c99f71948334195d1fc7013d54ad726c9aac36da97f87a37"
     },
     "question/mcq-77b00818873a0ab6f67a6a08": {
       "issue": "closeout2212/mcq-77b00818873a0ab6f67a6a08",
@@ -303490,8 +303898,8 @@
       "change": "1744a8da87291c3163d5f5210f22ae58f953de185ccabe1a97670184982eba49"
     },
     "question/mcq-0f5980839fdcf9136b86fb63": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "bd85602a94354e6143afd305d87f320ec41de722a25a3cb1c4309b12614f5c94"
+      "issue": "short2-2412/mcq-0f5980839fdcf9136b86fb63",
+      "change": "82c3cc82124eccf175581ce5f7a7ef24bcf5c6e64c66705bfc5a12bfb4059654"
     },
     "question/pq-ece7edd2f504ada9": {
       "issue": "parked-unchecked-16.12.2026",
@@ -308890,8 +309298,8 @@
       "change": "39d006fbeeb81213ae1b372d6fe460a797ac5874fc69f540a3286581bbdfa790"
     },
     "question/mcq-96a77bacd0cdf88dab58838a": {
-      "issue": "meaning2-meaning2-b05-mcq-96a77bacd0cdf88dab58838a",
-      "change": "27e933899158e12a593bda57eec61bfd0caaa1abb6b6519934b483858aae9368"
+      "issue": "short2-2412/mcq-96a77bacd0cdf88dab58838a",
+      "change": "aad0cf90b4fc9caee873e5d493d76690ae66f5a3e2473dc8a2889a52ca1255b7"
     },
     "question/mcq-97479f9bf5102677a9afd054": {
       "issue": "meaning2-meaning2-b05-mcq-97479f9bf5102677a9afd054",
