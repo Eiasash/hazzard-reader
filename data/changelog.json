@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v990",
+      "date": "2026-12-25",
+      "changes": [
+        "In Practice, tap Harrison review to start all 1,574 questions or choose any of the seven sections."
+      ]
+    },
+    {
       "version": "v989",
       "date": "2026-12-24",
       "changes": [

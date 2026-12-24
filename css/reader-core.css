@@ -1099,6 +1099,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #desk #homeKeyNumbers[hidden] {display:none!important}
 #panel [data-pane=practice] .practice-due[hidden] {display:none!important}
 #panel [data-pane=practice] #practicePaused {margin-block-end:8px}
+#panel [data-pane=practice] #practiceHarrison {width:100%;margin-block-end:8px;text-align:start}
 :is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:600 var(--type-body)/1.3 var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-body)/1.3 var(--ui);color:inherit}
@@ -2335,6 +2336,11 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
     margin:0;padding:5px 2px;border:0;border-radius:0;background:none;
     box-shadow:none;text-align:start;text-decoration:none;
     color:var(--ink);font:500 calc(15px * var(--fs,1))/1.32 var(--ui);
+  }
+  &.harrison-review-sheet .sheet-row {
+    gap:12px;min-block-size:var(--tap-min);
+    &:first-child {color:var(--accent);font-weight:600}
+    & small {margin-inline-start:auto;color:var(--muted);font-variant-numeric:tabular-nums;font-size:var(--type-label)}
   }
   & :is(li,.sheet-row) {list-style:none;margin:0;padding-inline:0;border-block-end:1px solid var(--sheet-edge)}
   & :is(.sheet-row,.reader-section-link,.directory-question)[aria-current]:not([aria-current=false]) {
