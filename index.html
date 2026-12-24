@@ -508,6 +508,7 @@ dialog button{min-block-size:var(--tap)}
 #readerNotice:has(+ #readerRecovery:not([hidden])){display:none}
 #reader{padding-block-end:max(var(--s8),var(--s2))}
 #readerNotice{flex:none;max-inline-size:calc(640px * var(--fs,1));inline-size:100%;margin:0 auto;padding:var(--s1) var(--gutter);font:400 var(--small)/1.4 var(--ui);color:var(--ink);background:var(--surface);border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+body>#readerNotice{position:fixed;z-index:11}
 #readerNotice .notice-text{flex:1 1 12em;min-inline-size:0}
 #readerNotice .notice-actions{display:inline-flex;align-items:center;gap:4px;flex:none}
 #readerNotice .notice-link{min-height:44px;min-width:44px;padding:4px 8px;border:0;background:transparent;color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);text-decoration:none}
@@ -695,8 +696,8 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
     if(!styles.has(name)){
       const link=document.querySelector('link[data-screen-href="css/'+name+'.css"]');
       const loaded=new Promise(resolve=>{
-        link.onload=resolve;
-        link.onerror=()=>{styles.delete(name);link.removeAttribute('href');resolve();};
+        link.onload=()=>resolve(true);
+        link.onerror=()=>{styles.delete(name);link.removeAttribute('href');resolve(false);};
         link.href=link.dataset.screenHref;
       });
       styles.set(name,loaded);
