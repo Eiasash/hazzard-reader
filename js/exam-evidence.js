@@ -19,7 +19,7 @@ window.HazzardEvidence = (() => {
   const chapters=new Map();
   function forChapter(id){
     const chapter=id==='articles'?id:String(id).replace(/s$/,'');
-    if(!window.HazzardHomeSummary||!/^(?:\d+|law|articles)$/.test(chapter))return references();
+    if(!/^(?:\d+|law|articles)$/.test(chapter))return references();
     const path='data/reader-references/'+chapter+'.json';
     if(!chapters.has(chapter)){
       const request=window.HazzardEarlyFetch?.get(path)||fetch(path);

@@ -22,7 +22,8 @@ window.HazzardStorage = (() => {
   const isRecord=HazzardMCQ.record;
   const stringList=value=>Array.isArray(value)&&value.every(x=>typeof x==='string');
   const colours=HazzardAnswerHighlights.highlightColours;
-  const validHighlight=mark=>mark&&colours.includes(mark.colour)&&typeof mark.text==='string';
+  const validNote=mark=>mark.note==null||typeof mark.note==='string';
+  const validHighlight=mark=>mark&&colours.includes(mark.colour)&&typeof mark.text==='string'&&validNote(mark);
   const sizes={small:12,medium:13.5,large:15};
 
   const REMOVALS_KEY='hazzard-removals-v1',REMOVALS_MAX=5000,REMOVALS_AGE=365*86400000;
@@ -100,7 +101,7 @@ window.HazzardStorage = (() => {
   else if(key===DRILL_KEY)valid=isRecord(value)&&(value.chapters===undefined||isRecord(value.chapters)&&Object.entries(value.chapters).every(([id,p])=>/^(?:\d+s|laws|articles)$/.test(id)&&progress(p)));
   else if(key===READING_KEY)valid=isRecord(value)&&isRecord(value.chapters)&&Object.values(value.chapters).every(p=>isRecord(p)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&typeof p.read==='boolean'&&(p.readAt===undefined||Number.isSafeInteger(p.readAt)&&p.readAt>=0));
   else if(key===MISSED_KEY)valid=isRecord(value)&&isRecord(value.questions)&&Object.entries(value.questions).every(([id,p])=>/^(?:\d+s|laws|articles):(?:recall-)?\d+$/.test(id)&&isRecord(p)&&(p.grade===0||p.grade===1)&&Number.isFinite(p.at));
-  else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value);
+  else if(key===HazzardAnswerHighlights.KEY)valid=HazzardAnswerHighlights.valid(value)&&Object.values(value.items).every(validNote);
   else if(key===HazzardFlashcardStore.KEY)valid=HazzardFlashcardStore.valid(value);
   else if(key===HazzardPlan.KEY)valid=HazzardPlan.valid(value);
   else if(key===HazzardMCQ.KEY)valid=HazzardMCQ.validStore(value);
@@ -122,7 +123,7 @@ window.HazzardStorage = (() => {
   if(!valid)throw new Error('This backup contains unreadable notebook data. Nothing was restored.');
 }
   const validatedRaw=new Map();
-  const studyKeys=new Set([HazzardMCQ.KEY,HazzardReview.KEY,HazzardMCQ.LOG_KEY]);
+  const studyKeys=new Set([HazzardMCQ.KEY,HazzardReview.KEY,HazzardMCQ.LOG_KEY,HazzardPlan.KEY]);
   const studyValues=new Map();
   function invalidateStudyValues(key){
     if(key!=null){
@@ -302,11 +303,19 @@ window.HazzardStorage = (() => {
       else{const old=merged.marks[id];if(addTime(mark)>addTime(old)){merged.marks[id]=mark;if(old.text!==mark.text)keepHistory({id,...old});}else if(old.text!==mark.text)keepHistory({id,...mark});}
     }
     for(const mark of incoming.history||[])keepHistory(mark);
-    for(const [id,mark] of Object.entries(incoming.ranges||{})){
-      const same=Object.keys(merged.ranges).find(k=>rangeSignature(merged.ranges[k])===rangeSignature(mark));
+    if(!incoming.ranges)return merged;
+    // A backup can contain thousands of marks. Index each saved passage
+    // once, keeping the first match just as the ordered lookup did.
+    const rangesByText=new Map();
+    for(const [id,mark] of Object.entries(merged.ranges)){
+      const signature=rangeSignature(mark);
+      if(!rangesByText.has(signature))rangesByText.set(signature,id);
+    }
+    for(const [id,mark] of Object.entries(incoming.ranges)){
+      const signature=rangeSignature(mark),same=rangesByText.get(signature);
       if(same!==undefined){if(addTime(mark)>addTime(merged.ranges[same]))merged.ranges[same]=mark;continue;}
       let target=id,n=1;while(Object.hasOwn(merged.ranges,target))target=id+'-restored-'+n++;
-      merged.ranges[target]=mark;
+      merged.ranges[target]=mark;rangesByText.set(signature,target);
     }
     return merged;
   }
@@ -353,19 +362,12 @@ window.HazzardStorage = (() => {
       try{if(recoverPractice(key,raw))return false;}catch{/* Keep an unreadable primary when storage is full. */}
     }
     if(raw===null){putBack(key);unreadable.delete(key);return false;}
-    if(key===PLACE_KEY){
-      const fixed=repairPlace(raw);
-      if(fixed){
-        try{preserveUnreadable(key,raw);}catch{}
-        try{localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;}catch{}
-      }
-    }
-    if(highlightKey(key)){
-      const fixed=repairHighlight(key,raw);
-      if(fixed){
-        try{preserveUnreadable(key,raw);}catch{}
-        try{localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;}catch{}
-      }
+    const fixed=key===PLACE_KEY?repairPlace(raw):highlightKey(key)?repairHighlight(key,raw):null;
+    if(fixed){
+      try{
+        preserveUnreadable(key,raw);
+        localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;
+      }catch{/* Leave the damaged original intact when its side copy does not fit. */}
     }
     if(unreadable.get(key)?.raw!==raw){
       try{preserveUnreadable(key,raw);}catch{/* The original remains intact even if storage is full. */}
@@ -434,7 +436,8 @@ window.HazzardStorage = (() => {
     const row=await snapshotFor(key);
     if(!row||!validRaw(key,row.storage[key]))return false;
     const blocked=unreadable.get(key);
-    try{preserveUnreadable(key,blocked.raw);}catch{}
+    if(!blocked||localStorage.getItem(key)!==blocked.raw)return false;
+    try{preserveUnreadable(key,blocked.raw);}catch{return false;}
     const merged=mergeHighlightStore(blocked.value,JSON.parse(row.storage[key]));
     validateNotebookValue(key,merged);
     localStorage.setItem(key,JSON.stringify(merged));
@@ -493,7 +496,7 @@ window.HazzardStorage = (() => {
     if(cause!==undefined)try{HazzardHealth.error('storage '+source,cause);}catch{}
     errors[source]=message||'';notify();
   }
-  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'Phone storage is full, so automatic snapshots are paused. Save a backup file, then free space.':
+  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'The browser has no room for another automatic copy. Save a backup file now. Keep the reader data when freeing space.':
     'The automatic snapshot could not be saved. Your notebook is still on this phone; save a backup file to be safe.';
   // Storage-full reaches the reader as one plain sentence; name and cause are kept for checks and logs.
   function storageFull(error){
@@ -508,6 +511,12 @@ window.HazzardStorage = (() => {
   const notebook=HazzardDatabase(DB_NAME,connection=>{
     connection.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});
   },'Automatic snapshots are blocked by another tab.',()=>{queuedPayload=null;});
+  // Different questions still write the same answer, schedule and attempt
+  // stores. Hold one origin-wide lock across the read and every related write.
+  // Snapshot commits use their own lock, so a restore can await them here.
+  async function withWriteLock(work){
+    return navigator.locks?.request?navigator.locks.request('hazzard-notebook-write',()=>work()):work();
+  }
   function transaction(mode,work){
     return notebook.run(STORE,mode,tx=>work(tx.objectStore(STORE)),{durability:'strict'});
   }
@@ -523,18 +532,41 @@ window.HazzardStorage = (() => {
   // The newest snapshots have number keys. Everything else, a day's last copy included, has a name.
   const newestRows=()=>IDBKeyRange.upperBound(Infinity),dayId=day=>'day:'+day;
   const firstDay=()=>HazzardReview.plus(HazzardReview.day(),-KEEP_DAYS);
+  const undoPrefix=beforeId+':';
+  function pruneUndo(store){
+    const first=firstDay();
+    store.delete(IDBKeyRange.bound(undoPrefix,undoPrefix+first,false,true));
+    // Older versions had a single fixed slot.
+    const legacy=store.get(beforeId);
+    legacy.onsuccess=()=>{if(legacy.result&&HazzardReview.day(legacy.result.at)<first)store.delete(beforeId);};
+  }
   let launchValue=null;
   function saveLaunch(value){
-    if(!installed||!snapshotsAvailable||value===launchValue)return;
+    // The browser tab shares its position with an installed app on this
+    // origin. Update an existing mirror, creating one only in the app.
+    if(!snapshotsAvailable||(!installed&&launchValue===null)||value===launchValue)return;
+    const previous=launchValue;
     launchValue=value;
     transaction('readwrite',store=>{
       if(launchValue===value)store.put({id:screenId,value});
-    }).catch(()=>{if(launchValue===value)launchValue=null;});
+    }).catch(()=>{
+      if(launchValue!==value)return;
+      launchValue=null;
+      // If the mirror cannot grow, let the newer primary position win.
+      // Never discard a position another window saved in the meantime.
+      if(previous!==null)transaction('readwrite',store=>{
+        const old=store.get(screenId);
+        old.onsuccess=()=>{if(old.result?.value===previous)store.delete(screenId);};
+      }).catch(()=>{});
+    });
   }
   // Chrome can lose an entire grade turn on process death while retaining
   // three well-formed older stores. Only a published grade may authorize
   // recovery. Checkpoint the three stores together without waiting behind
   // a whole-notebook snapshot. Only the latest checkpoint is retained.
+  // Keep enough prior fingerprints for a rapid sitting while Chrome delays
+  // its disk flush. Only one full checkpoint is stored, as before.
+  const GRADE_HISTORY=100;
   const gradeKeys=[HazzardMCQ.KEY,HazzardMCQ.LOG_KEY,HazzardReview.KEY];
   const gradeBytes=()=>gradeKeys.map(key=>localStorage.getItem(key));
   const matchesGrades=(values,other)=>values?.every((raw,i)=>raw===other[i]);
@@ -548,15 +580,18 @@ window.HazzardStorage = (() => {
   let beforeGrade=null,graded=null,gradeBases=[];
   function rememberGradeBase(){
     if(beforeGrade)return;
-    beforeGrade=gradeBytes();
+    const before=gradeBytes();
+    // Validate while the pre-grade values are still in the read cache.
+    if(!before.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
+    beforeGrade=before;
     queueMicrotask(()=>{beforeGrade=null;});
   }
   if(installed)addEventListener('hazzard-answers-saved',()=>{
-    if(!beforeGrade||!beforeGrade.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
+    if(!beforeGrade)return;
     const after=gradeBytes();
     if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
     const prior=graded&&graded[0]===beforeGrade[0]&&graded[1]===beforeGrade[1]?gradeBases:[];
-    gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-KEEP);
+    gradeBases=[...prior,gradeBase(beforeGrade).catch(()=>null)].slice(-GRADE_HISTORY);
     graded=after;
     checkpointGrade(after,gradeBases).catch(error=>setError('snapshot',snapshotFailure(error),error));
   });
@@ -590,7 +625,7 @@ window.HazzardStorage = (() => {
     // A second kill can precede Chrome's flush of this recovery itself.
     // Carry the verified chain until the browser starts with the same bytes.
     graded=after;
-    gradeBases=previous.slice(-KEEP);
+    gradeBases=previous.slice(-GRADE_HISTORY);
     invalidateStudyValues();
     status.restored+=written.length;
   }
@@ -624,6 +659,7 @@ window.HazzardStorage = (() => {
       if(raw!==null)active[key]=raw;
     }
     await transaction('readwrite',store=>{
+      pruneUndo(store);
       const get=store.get(archiveId);
       get.onsuccess=()=>{
         const values={...get.result?.values};
@@ -646,11 +682,13 @@ window.HazzardStorage = (() => {
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
   async function rows(){
-    if(installed&&!readySettled){
-      const screen=await transaction('readonly',store=>store.get(screenId));
-      if(typeof screen?.value==='string')launchValue=screen.value;
-    }
-    return transaction('readonly',store=>store.getAll(newestRows()));
+    return transaction('readonly',store=>{
+      if(!readySettled){
+        const screen=store.get(screenId);
+        screen.onsuccess=()=>{if(typeof screen.result?.value==='string')launchValue=screen.result.value;};
+      }
+      return store.getAll(newestRows());
+    });
   }
   async function usable(row){
     if(!(row?.version===1&&Number.isFinite(row.at)&&isRecord(row.storage)&&typeof row.hash==='string'))return false;
@@ -728,6 +766,7 @@ window.HazzardStorage = (() => {
             store.delete(row.id);
           }
           store.delete(IDBKeyRange.bound(dayId(''),dayId(first),false,true));
+          store.delete(IDBKeyRange.bound(undoPrefix,undoPrefix+first,false,true));
         };
       });
       latestCopy=(await indexSnapshots())?.storage||{};
@@ -741,28 +780,34 @@ window.HazzardStorage = (() => {
       if(!snapshotsAvailable)setError('snapshot',error.message);else setError('snapshot',snapshotFailure(error),error);
     }
   }
-  // The copies the reader can go back to, newest first: the state the last going-back replaced, then the last
-  // copy of each earlier day held.
+  // Keep the immediate undo first and the seven day choices in their usual
+  // positions. Older undo copies follow, so trying another day is reversible.
   async function heldCopies(){
-    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.day(),first=firstDay(),days=new Map();
+    const all=await transaction('readonly',store=>store.getAll()),today=HazzardReview.day(),first=firstDay(),days=new Map(),undo=[];
     for(const {id,at} of all){
-      if(typeof id!=='number'&&!String(id).startsWith(dayId('')))continue;
+      if(!Number.isFinite(at))continue;
       const day=HazzardReview.day(at);
-      if(day>=first&&day<today&&!(days.get(day)?.at>at))days.set(day,{at});
+      if(day<first)continue;
+      if(id===beforeId||String(id).startsWith(undoPrefix)){undo.push({id,at,before:true});continue;}
+      if(typeof id!=='number'&&!String(id).startsWith(dayId('')))continue;
+      if(day<today&&!(days.get(day)?.at>at))days.set(day,{at});
     }
-    const before=all.find(row=>row.id===beforeId);
-    return [...(before&&HazzardReview.day(before.at)>=first?[{at:before.at,before:true}]:[]),...[...days.values()].sort((a,b)=>b.at-a.at)];
+    undo.sort((a,b)=>b.at-a.at);
+    return [...undo.slice(0,1),...[...days.values()].sort((a,b)=>b.at-a.at),...undo.slice(1)];
   }
   // Replace the notebook with one held copy. The present state is kept first, so going back can itself be undone.
   // This device's appearance and the date of its last backup file are not part of the notebook. Returns the changed keys.
-  async function goBack({at,before=false}){
+  async function goBack({id,at,before=false}){
     await flush();
     if(errors.snapshot)throw Error(errors.snapshot);
-    const row=(await transaction('readonly',store=>store.getAll())).find(row=>row.at===at&&row.storage&&(row.id===beforeId)===before);
-    if(!row||!await usable(row))throw Error('That copy could not be read. Nothing was changed.');
+    const row=before?await transaction('readonly',store=>store.get(id||beforeId)):
+      (await transaction('readonly',store=>store.getAll())).find(row=>row.at===at&&(typeof row.id==='number'||String(row.id).startsWith(dayId(''))));
+    if(!row||row.at!==at||HazzardReview.day(at)<firstDay()||!await usable(row))throw Error('That copy could not be read. Nothing was changed.');
     const storage=capture(false,new Set(blockedKeys())),kept={version:1,at:Date.now(),storage,hash:await hash(storage)};
     // The last grade must not be replayed over the older notebook after a restart.
-    await transaction('readwrite',store=>{store.put({id:beforeId,...kept});store.delete(gradeId);});
+    await transaction('readwrite',store=>{
+      store.add({id:undoPrefix+HazzardReview.day(kept.at)+':'+kept.at,...kept});store.delete(gradeId);
+    });
     graded=null;gradeBases=[];
     const stays=key=>key==='stage-a-display-v4'||key==='hazzard-last-backup-v1'||retiredKeys.has(key);
     const wanted=key=>Object.hasOwn(row.storage,key)?row.storage[key]:null;
@@ -801,7 +846,8 @@ window.HazzardStorage = (() => {
       await archiveRetired(latest?.storage);
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
-      await recoverInterruptedGrades();
+      try{await recoverInterruptedGrades();}
+      catch(error){setError('recovery','The last answers could not be checked. Save a backup file and check your recent questions.',error);}
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
@@ -854,13 +900,18 @@ window.HazzardStorage = (() => {
     if(study){studyValues.set(key,study);validatedRaw.set(key,raw);}
     if(owns(key))snapshot();
   }
-  function removeItem(key){if(protect(key))return;removedKeys.add(key);localStorage.removeItem(key);if(owns(key))snapshot();}
+  let peerSnapshot;
   addEventListener('storage',async event=>{
     if(event.storageArea===localStorage){
       invalidateStudyValues(event.key);
       // Another window removed it on purpose; a null key is a clear.
       if(event.newValue===null)for(const key of event.key===null?Object.keys(latestCopy):[event.key])removedKeys.add(key);
-      else removedKeys.delete(event.key);
+      else{
+        removedKeys.delete(event.key);
+        // A hidden window will not take its own snapshot. Keep the last
+        // value it saw, even there, for putBack to validate if it vanishes.
+        if(owns(event.key))latestCopy[event.key]=event.newValue;
+      }
     }
     if(event.storageArea!==localStorage||!owns(event.key))return;
     if(event.key===PLACE_KEY&&protect(PLACE_KEY)){
@@ -871,9 +922,12 @@ window.HazzardStorage = (() => {
       try{if(await recoverLocalHighlight(event.key)){if(errors.recovery)setError('recovery','');dispatchEvent(new CustomEvent('hazzard-highlight-recovered',{detail:event.key}));}}
       catch(error){setError('recovery','Highlights could not be recovered automatically. Use Restore in Settings > Backup.',error);}
     }
-    if(!document.hidden)snapshot();
+    // One answer arrives in separate storage events for answers, reviews
+    // and attempts. Keep a fallback after the burst, never a copy per field.
+    clearTimeout(peerSnapshot);
+    if(!document.hidden)peerSnapshot=setTimeout(()=>{if(!document.hidden)snapshot();},300);
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,removeItem,snapshot,flush,heldCopies,goBack,validate:validateNotebookValue,owns};
+  return {get launchValue(){return installed?launchValue:null;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,withWriteLock,snapshot,flush,heldCopies,goBack:copy=>withWriteLock(()=>goBack(copy)),validate:validateNotebookValue,owns};
 })();

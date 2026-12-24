@@ -487,7 +487,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         if(a.matches('[href^="http"]')&&!/source|label|guid|guideline|study|trial|recommend|Harrison|Hazzard|et al|20\d{2}|MoH|Brookdale|ברוקדייל|משרד הבריאות|למ״ס|מקור/i.test(a.textContent))continue;
         add(a.textContent,a.getAttribute('href'));hide(a);
       }
-      if(p.querySelector('.reading-source-former'))HazzardReading.cleanSourceGaps(p);
+      if(p.querySelector('.reading-source-former'))HazzardChapterContent.cleanSourceGaps(p);
     }
     return sources;
   }

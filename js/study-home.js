@@ -1,6 +1,6 @@
-window.HazzardHomeSummary ||= 'data/home-question-summary.json';
 /* Shared catalog, chapter coverage and reading meters for Progress. */
 window.HazzardStudyHome = (() => {
+  const summaryPath='data/home-question-summary.json';
   const element = id => document.getElementById(id);
 
   function meter(id,count,total){
@@ -79,7 +79,7 @@ window.HazzardStudyHome = (() => {
       .catch(error=>{firstLoad=null;throw error;});
   }
   function score(){
-    return scoreLoad ||= Promise.all([firstScore(),json(window.HazzardHomeSummary)]).then(([first,data])=>{
+    return scoreLoad ||= Promise.all([firstScore(),json(summaryPath)]).then(([first,data])=>{
       if(first.pair!==data.pair){firstLoad=null;throw Error('The score files do not match. Reload the reader.');}
       const changes=[];
       const ids=hexColumn(data.ids);
@@ -136,6 +136,7 @@ window.HazzardStudyHome = (() => {
       const tokens=rows.map(()=>words.read(12));
       words.finish();
       rows.forEach((q,i)=>q.wording=tokens[i]);
+      HazzardChanged.indexPractice(home.catalog);
       studyReady=true;
       return home;
     }).catch(error=>{grades=null;throw error;});
@@ -155,26 +156,25 @@ window.HazzardStudyHome = (() => {
     }).catch(error=>{archived=null;throw error;}));
     return {...home.review,catalog:home.catalog.concat(rows).sort((a,b)=>a.sourceIndex-b.sourceIndex)};
   }
-  function catalog(){return window.HazzardHomeSummary?summary().then(x=>x.catalog):HazzardQuestionData.catalog();}
+  function catalog(){return summary().then(x=>x.catalog);}
   // A sitting fills its rows from that paper on demand. Keep the score
   // rows separate so a visit cannot overwrite chapter or progress data.
   async function paperCatalog(){
-    if(!window.HazzardHomeSummary)return (await catalog()).filter(q=>q.kind==='past');
     return (await firstScore()).catalog.map(q=>({...q}));
   }
   async function libraryStats(){
-    if(window.HazzardHomeSummary){
-      const home=await summary();
-      return {stats:{all:home.catalog,changes:home.changes},evidence:home.evidence,law:home.law,articles:home.articles,examShares:home.examShares,examShareOrder:home.examShareOrder};
-    }
-    const stats=await HazzardStats.files();
-    return {stats,evidence:stats.evidence,law:stats.lawIds,articles:stats.articleIds};
+    const {catalog,changes,review,evidence,law,articles,examShares,examShareOrder}=await summary();
+    const {toc,topics,collections}=review;
+    return {stats:{all:catalog,changes,topics,collections},toc,evidence,law,articles,examShares,examShareOrder};
   }
   // One card moves between the two routes. Never duplicate its IDs or compute a second score.
   let card,turn=0;
   function placeCard(host){
     card ||= element('progressCard');
-    if(card.parentNode!==host)host.prepend(card);
+    if(card.parentNode!==host){
+      if(host.id==='homeScore')host.replaceChildren(card);
+      else host.prepend(card);
+    }
   }
   function showProgress(host,model,partial=false){
     placeCard(host);
@@ -208,25 +208,32 @@ window.HazzardStudyHome = (() => {
     return model;
   }
   // The score card's own figures, for a screen that shows no card.
-  const counts=()=>modelFor(score()).then(model=>HazzardStats.progressCounts(model));
+  // Even the first Home visit needs wording identifiers before it can
+  // count saved practice answers. An empty notebook needs only the totals.
+  const scoredCatalog=()=>HazzardMCQ.hasHistory()?summary():score();
+  const counts=()=>modelFor(scoredCatalog()).then(model=>HazzardStats.progressCounts(model));
   async function refresh(){
     const host=element('homeScore'),ticket=++turn;
     placeCard(host);
     try{
       const partial=!scoreLoad;
-      const model=await modelFor(partial?firstScore():score());
+      const model=await modelFor(partial?firstScore():scoredCatalog());
       const current=()=>ticket===turn&&!element('desk').hidden&&card.parentNode===host;
       if(!current())return;
       showProgress(host,model,partial);
       host.hidden=false;
       if(partial){
-        const full=await score();
+        const full=await scoredCatalog();
         if(current())showProgress(host,HazzardStats.model({all:full.catalog,changes:full.changes},model.s));
       }
     }catch{
-      if(ticket===turn)host.hidden=true;
+      if(ticket!==turn||element('desk').hidden||card.parentNode!==host)return;
+      const status=document.createElement('span');
+      status.setAttribute('role','status');
+      status.textContent='Progress could not load. Reconnect and reopen Home.';
+      host.replaceChildren(status);host.hidden=false;
     }
   }
 
-  return {refresh, counts, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext};
+  return {refresh, counts, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},reviewContext};
 })();

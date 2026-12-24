@@ -215,7 +215,7 @@ window.HazzardFlashcards = (() => {
     if(!session||!isShowing())return;
     setRevealed(!session.revealed);saveSession();onResize();
   }
-  function render(focus = false) {
+  function render(focus = false, missingCard = false) {
     if (!session || !catalog) return;
     const card = lookup.get(session.ids[session.position]), records = gradesFor(catalog);
     if(card&&card.front==null){
@@ -223,8 +223,12 @@ window.HazzardFlashcards = (() => {
       const current=()=>active===session&&position===active.position&&isShowing();
       element('flashcardArticle').hidden=true;
       element('flashcardCount').textContent='Opening card…';
-      cardText(card).then(()=>{if(current())render(focus);})
-        .catch(error=>{if(current())showError(error.message||'Reopen the deck to retry.');});
+      cardText(card).then(()=>{if(current())render(focus,missingCard);})
+        .catch(error=>{
+          if(!current())return;
+          element('flashcardCount').textContent='';
+          showError(HazzardHealth.plain(error,'Flashcard unavailable. Reconnect and reopen the deck.'));
+        });
       return;
     }
     if(card)cardText(lookup.get(session.ids[session.position+1])).catch(()=>{});
@@ -239,6 +243,7 @@ window.HazzardFlashcards = (() => {
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
     element('flashcardError').hidden = true;
+    if(missingCard)showError('This flashcard could not be found in the deck.');
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
       article.dataset.cardId = card.id;
@@ -416,14 +421,14 @@ window.HazzardFlashcards = (() => {
       session = {scope: next.scope, order: next.order, day:today, ids,
         position, revealed: !!next.revealed};
       saveSession();
-      render(true);
+      render(true,!!cardId&&!lookup.has(cardId));
       if (Number.isFinite(next.scrollTop)) requestAnimationFrame(() => {
         if (isShowing()) HazzardScreenResume.restoreSurface(pane,next);
       });
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
       element('flashcardCount').textContent = '';
-      showError(error.message || 'Flashcards could not load. Reopen the deck to retry.');
+      showError(HazzardHealth.plain(error,'Flashcards could not load. Reconnect and reopen the deck.'));
     }
   }
 
@@ -450,8 +455,7 @@ window.HazzardFlashcards = (() => {
         const at = Math.max(Date.now(), (saved.cards[id]?.at || 0) + 1);
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
         const dayStr=HazzardReview.day(at);
-        const rawDue=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
-        const due=window.HazzardPlan?HazzardPlan.capDue(rawDue,dayStr):rawDue;
+        const due=HazzardReview.plus(dayStr,value==='again'?1:HazzardReview.STEPS[step]);
         HazzardStorage.setItem(KEY,JSON.stringify(merge(saved,{cards:{[id]:{...prior,grade:value,at,step,due}}})));
         return {id, position: active.position, label: gradeLabel, prior, writtenAt: at};
       };

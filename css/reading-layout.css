@@ -56,8 +56,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
 @media(min-width:1200px) {
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
 }
-@media(max-width:899px) {
-}
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
 #reader #copy :is(h3,h4):not(summary *) {margin-block-start:1.5em}
 body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}

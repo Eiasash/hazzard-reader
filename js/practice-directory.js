@@ -18,6 +18,14 @@ window.HazzardPracticeDirectory = (() => {
     ).catch(error=>{memberships=null;throw error;});
     return (await memberships).get(chapter)||new Set();
   }
+  function searchText(q){
+    if(!prepared.has(q.id)){
+      const chapter=HazzardMCQ.studyChapter(q);
+      const fields=[q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,chapter&&'Chapter '+chapter];
+      prepared.set(q.id,HazzardSearchTerms.prepare(fields.filter(Boolean).map(clean).join(' ')));
+    }
+    return prepared.get(q.id);
+  }
   const settledChapterIds=new Map();
   async function prepareSearch(rows,term){
     const query=HazzardSearchTerms.compile(term);
@@ -32,10 +40,7 @@ window.HazzardPracticeDirectory = (() => {
     if(myPrep!==prepSerial)return;
     let sliceStart=performance.now();
     for(const q of rows){
-      if(!prepared.has(q.id)){
-        const text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,HazzardMCQ.studyChapter(q)&&'Chapter '+HazzardMCQ.studyChapter(q)].filter(Boolean).map(clean).join(' '));
-        prepared.set(q.id,text);
-      }
+      searchText(q);
       if(performance.now()-sliceStart>=8){
         await yieldSlice();
         if(myPrep!==prepSerial)return;
@@ -49,12 +54,7 @@ window.HazzardPracticeDirectory = (() => {
     if(!query.text)return pool;
     const ranked=[];
     for(const q of pool){
-      let text=prepared.get(q.id);
-      if(!text){
-        text=HazzardSearchTerms.prepare([q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,HazzardMCQ.studyChapter(q)&&'Chapter '+HazzardMCQ.studyChapter(q)].filter(Boolean).map(clean).join(' '));
-        prepared.set(q.id,text);
-      }
-      const rank=query.rank(text);if(Number.isFinite(rank))ranked.push({q,rank});
+      const rank=query.rank(searchText(q));if(Number.isFinite(rank))ranked.push({q,rank});
     }
     return HazzardSearchTerms.pick(ranked).map(row=>row.q);
   }
@@ -67,7 +67,7 @@ window.HazzardPracticeDirectory = (() => {
     const data=HazzardQuestionData;
     // A short list can span several papers. Use the paper previews and
     // existing chapter previews, then fetch just the missing bodies.
-    if(missing.length<=PAGE&&window.HazzardHomeSummary){
+    if(missing.length<=PAGE){
       const papers=new Set(missing.filter(q=>q.kind==='past').map(q=>data.sittingKey(q.t)));
       if(papers.size){
         const previews=await Promise.all([...papers].map(data.sittingStems));
@@ -108,7 +108,7 @@ window.HazzardPracticeDirectory = (() => {
   // A row's tick, cross, saved mark or empty circle.
   function statusMark(q,{answer,saved,timed=false}){
     // A grade from an earlier wording counts in Progress. The present choices are blank.
-    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer,true)?saved?['bookmark','Saved']:['','Unanswered']:
+    const status=timed&&answer?.selected!=null?['done','Answered']:!HazzardMCQ.answered(q,answer)?saved?['bookmark','Saved']:['','Unanswered']:
       answer.checked?q.accepted.includes(answer.selected)?['done','Correct']:['missed','Missed']:['done','Answered'];
     const mark=element('span','directory-mark directory-'+(status[0]||'unanswered'));
     mark.title=status[1];
@@ -598,8 +598,9 @@ window.HazzardPracticeDirectory = (() => {
     // calls refresh whenever it re-reads them (an answer saved in another window, a return to the page).
     let shown=null;
     function count(){
+      const line=text=>selection.term.trim()?HazzardSearchTerms.resultLine(text):text;
       if(!shown.length){
-        status.textContent=HazzardMCQ.noMatches;
+        status.textContent=line(HazzardMCQ.noMatches);
         return;
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
@@ -609,8 +610,8 @@ window.HazzardPracticeDirectory = (() => {
       start.textContent=open.length?'Start questions':'All answered · Redo these';
       start.hidden=false;
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      status.textContent=selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
-        countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet');
+      status.textContent=line(selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
+        countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet'));
     }
     function refresh(){
       if(!shown||signal.aborted||status.textContent==='Searching…')return;

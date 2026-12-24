@@ -10,7 +10,17 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def _extract_cram_key_numbers(src, manifest, evidence, yield_order):
+def _writer(out, paths):
+    def write(name, data, *, ascii_only=False, end="\n"):
+        path = out / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        text = json.dumps(data, ensure_ascii=ascii_only, separators=(",", ":"))
+        path.write_text(text + end, encoding="utf-8", newline="\n")
+        paths.add(name)
+    return write
+
+
+def _extract_cram_key_numbers(src, manifest, yield_order):
     titles = {str(c["number"]): c["title"] for c in manifest["chapters"] if c.get("kind") == "chapter"}
     studies = {str(c["number"]): c["file"] for c in manifest["chapters"] if c.get("kind") == "study"}
     cram_rows = []
@@ -92,9 +102,27 @@ def _extract_study_passages(src, manifest, toc_chapters, positions):
 def _reading_files(src, catalog, collections, evidence, manifest, write):
     # Descriptions are for indexing and publishing. Every route uses the
     # same chapter metadata and exam ranking without those long snippets.
-    write("data/reader-manifest.json", {**manifest, "chapters": [
-        {k: v for k, v in row.items() if k != "description"} for row in manifest["chapters"]
-    ]})
+    # An interrupted download can leave perfectly readable Markdown ending halfway through the lesson.
+    # Give the first visit the same lengths as the offline copy, including on a CRLF checkout.
+    if __package__:
+        from .served_source import served_bytes
+    else:
+        from served_source import served_bytes
+
+    def text_size(filename):
+        path = src / "chapters" / filename
+        return len(served_bytes(path.name, path.read_bytes()))
+
+    chapters = []
+    for row in manifest["chapters"]:
+        item = {k: v for k, v in row.items() if k != "description"}
+        if not item.get("preparedText"):
+            item["textBytes"] = text_size(row["file"])
+        chapters.append(item)
+    projected = {**manifest, "chapters": chapters}
+    if (src / "chapters/required_syllabus.md").is_file():
+        projected["syllabusBytes"] = text_size("required_syllabus.md")
+    write("data/reader-manifest.json", projected)
 
     # Reading needs Asked years and the special chapters' own tooltips, not the
     # Home statistics and the dictionary of all 108 chapters.
@@ -220,6 +248,7 @@ def generate(out, paths):
         from generate_question_data import clean_question
         from build_exam_references import compute_exam_shares
 
+    write = _writer(out, paths)
     src = out if (out / "data/mcq/catalog.json").exists() and (out / "manifest.json").exists() else ROOT
     # Question menus in Medicines use the same revision tokens as the directory.
     catalog = json.loads((src / "data/mcq/catalog.json").read_text(encoding="utf-8"))
@@ -246,42 +275,24 @@ def generate(out, paths):
                        "kind": drug["kind"], "aliases": dedup_aliases,
                        "bookPages": len({(p["chapter"], p["page"]) for p in drug["passages"] if p["kind"] == "chapter" and p.get("page")}), "passages": len(drug["passages"]), "questions": len(drug["questions"])})
     for name, entries in buckets.items():
-        path = out / name
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(entries, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-        paths.add(name)
-    drug_lookup = "data/drug-lookup.json"
-    (out / drug_lookup).parent.mkdir(parents=True, exist_ok=True)
+        write(name, entries)
     # Parallel columns put repeated classes and field values next to each
     # other for transport. Keep all brand and Hebrew search terms available.
     columns = {k: [row.get(k) for row in lookup] for k in dict.fromkeys(k for row in lookup for k in row)}
-    (out / drug_lookup).write_text(json.dumps(columns, ensure_ascii=False, separators=(",", ":"))+"\n", encoding="utf-8", newline="\n")
-    paths.add(drug_lookup)
+    write("data/drug-lookup.json", columns)
     evidence = json.loads((src / "data/mcq/exam-references.json").read_text(encoding="utf-8"))
     collections = json.loads((src / "data/mcq/collections.json").read_text(encoding="utf-8"))
     assignments = json.loads((src / "data/mcq/reader-chapters.json").read_bytes())
     manifest = json.loads((src / "manifest.json").read_text(encoding="utf-8"))
     exam_shares, exam_share_order, exam_yield_order = compute_exam_shares(manifest, evidence, collections)
-    cram_file = "data/cram-key-numbers.json"
-    cram_rows = _extract_cram_key_numbers(src, manifest, evidence, exam_yield_order)
-    (out / cram_file).write_text(json.dumps(cram_rows, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-    paths.add(cram_file)
+    write("data/cram-key-numbers.json", _extract_cram_key_numbers(src, manifest, exam_yield_order))
     memory_aids = json.loads((src / "data/memory-aids.json").read_text(encoding="utf-8")).get("chapters", {})
     for chapter in manifest["chapters"]:
         if chapter.get("kind") == "study":
             memory_aids.setdefault(str(chapter["number"]), [])
     for study_id, items in sorted(memory_aids.items()):
-        aid_part = f"data/memory-aids/{study_id}.json"
-        (out / aid_part).parent.mkdir(parents=True, exist_ok=True)
-        (out / aid_part).write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-        paths.add(aid_part)
+        write(f"data/memory-aids/{study_id}.json", items)
     catalog = [dict(q, chapter=assignments[q["id"]][0], chapterTitle=assignments[q["id"]][1]) if q["id"] in assignments else q for q in catalog]
-
-    def write(name, data):
-        path = out / name
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-        paths.add(name)
 
     _reading_files(src, catalog, collections, evidence, manifest, write)
     _search_parts(src, catalog, write)
@@ -344,10 +355,7 @@ def generate(out, paths):
     official.sort(key=lambda q: q["t"], reverse=True)
     practice = sorted((q for q in catalog if q["kind"] == "practice"), key=lambda q: q["sourceIndex"])
     first = {q["id"]: q["q"] for q in official[:48] + practice[:48]}
-    directory_file = "data/mcq/directory-start.json"
-    (out / directory_file).parent.mkdir(parents=True, exist_ok=True)
-    (out / directory_file).write_text(json.dumps(first, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
-    paths.add(directory_file)
+    write("data/mcq/directory-start.json", first)
     compact["articleFilterEnabled"] = collections["suppliedArticles"]["enabled"]
     compact["topicFallbacks"] = collections["topicFallbacks"]
     compact["topics"] = json.loads((src / "data/mcq/topics.json").read_bytes())
@@ -365,10 +373,7 @@ def generate(out, paths):
             sitting = question["t"].rsplit("-", 1)[0]
             sittings.setdefault(sitting, []).append(clean_question(question))
     for sitting, questions in sittings.items():
-        name = f"data/mcq/sittings/{sitting}.json"
-        (out / name).parent.mkdir(parents=True, exist_ok=True)
-        (out / name).write_text(json.dumps(questions, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
-        paths.add(name)
+        write(f"data/mcq/sittings/{sitting}.json", questions, end="")
     history = json.loads((src / "data/redo-history.json").read_text(encoding="utf-8"))["questions"]
     changes = json.loads((src / "data/mcq/content-changes.json").read_text(encoding="utf-8"))
     # Home needs the last correction date to score first attempts, not the
@@ -438,12 +443,12 @@ def generate(out, paths):
                        ("data/home-question-summary.json", score),
                        ("data/reader-question-index.json", compact)):
         data["pair"] = pair
-        (out / name).write_text(json.dumps(data, separators=(",", ":")), encoding="utf-8", newline=chr(10))
-        paths.add(name)
+        write(name, data, ascii_only=True, end="")
     generate_flashcard_data(src, out, paths)
 
 
 def generate_flashcard_data(src, out, paths):
+    write = _writer(out, paths)
     cards = json.loads((src/'data/flashcards.json').read_bytes())
     # The due index drives every deck. Fetch text only for the visible card and the next one.
     parts = {}
@@ -451,10 +456,7 @@ def generate_flashcard_data(src, out, paths):
         part = hashlib.sha256(card["id"].encode()).hexdigest()[0]
         parts.setdefault(part, {})[card["id"]] = card
     for part, rows in parts.items():
-        name = f"data/flashcard-text/{part}.json"
-        (out / name).parent.mkdir(parents=True, exist_ok=True)
-        (out / name).write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + chr(10), encoding="utf-8", newline=chr(10))
-        paths.add(name)
+        write(f"data/flashcard-text/{part}.json", rows)
     index = {
         "chapters": sorted({str(c["chapter"]) for c in cards}),
         "scope": [c["chapter"] for c in cards],
@@ -462,6 +464,4 @@ def generate_flashcard_data(src, out, paths):
         "ids": [c["id"] for c in cards],
         "legacy": {c["id"]: c["recallKeys"] for c in cards if c.get("recallKeys")},
     }
-    name = "data/flashcard-due-index.json"
-    (out/name).write_text(json.dumps(index, ensure_ascii=False, separators=(",",":"))+"\n",encoding="utf-8",newline="\n")
-    paths.add(name)
+    write("data/flashcard-due-index.json", index)

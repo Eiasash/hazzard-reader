@@ -26,17 +26,38 @@ body {background:var(--page);color:var(--ink)}
 #library .search-snippet mark{color:var(--hl-ink);background:var(--hl-yellow)}
 #library .search-table-caption{white-space:normal;overflow-wrap:anywhere}
 #library #chapterRows,#library #offSyllabusRows{padding:0;margin:0;list-style:none;background:transparent;border:0;box-shadow:none}
-#library :is(#chapterRows,#offSyllabusRows) .library-row{display:block;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);border-radius:0;background:transparent}
-#library :is(#chapterRows,#offSyllabusRows) .library-row[hidden]{display:none}
-#library #chapterRows .library-row>.chapter-name{display:grid!important;align-items:center;gap:10px;
-  box-sizing:border-box;padding:12px 0!important;line-height:1.35;border:0;background:transparent;box-shadow:none;text-decoration:none}
-#library .chapter-name .chapter-row-context{min-inline-size:0;color:var(--muted);font:400 var(--type-small)/1.3 var(--ui);font-variant-numeric:tabular-nums}
-#library .chapter-name .chapter-row-context:empty{display:none}
-#library .chapter-name:has(.chapter-row-context:empty){grid-template-columns:minmax(0,1fr) auto!important}
-#library .chapter-name .chapter-row-body{display:grid;gap:5px}
-#library #chapterRows .chapter-row-title{display:block;color:var(--ink);font:600 var(--type-body)/1.35 var(--ui)}
-#library #chapterRows .library-status{margin:0;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
-#library #chapterRows [data-weak] .library-status::before{display:inline-block;inline-size:6px;block-size:6px;margin-inline-end:6px;border-radius:50%;background:currentColor;vertical-align:middle}
+/* Chapters, including the rows inside the off-syllabus group. */
+#library #chapterRows{height:auto;max-height:none;overflow:visible}
+#library #chapterRows .library-row{
+  display:block;position:relative;margin:0;padding:0;border:0;border-block-end:1px solid var(--rule);
+  border-radius:0;background:transparent;line-height:1.45;overflow-wrap:normal;align-items:center
+}
+#library #chapterRows .library-row[hidden]{display:none}
+#library #chapterRows .library-row[data-current-chapter]{background:var(--accent-soft)}
+#library #chapterRows .library-row>.chapter-name{
+  display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;align-self:stretch;gap:10px;
+  box-sizing:border-box;min-inline-size:0;inline-size:100%;padding:12px 0;border:0;background:transparent;
+  font:600 var(--type-body)/1.35 var(--ui);color:var(--ink);text-align:start;text-decoration:none;
+  white-space:normal;overflow:visible;box-shadow:none
+}
+@media(max-width:999px),(pointer:coarse){
+  #chapterRows .chapter-name{align-content:center}
+}
+#library #chapterRows .chapter-row-context{
+  position:relative;display:grid;place-items:center;min-inline-size:0;width:38px;height:38px;
+  color:var(--ink);font:600 var(--type-small)/1 var(--ui);font-variant-numeric:tabular-nums;letter-spacing:.035em
+}
+#library #chapterRows .chapter-row-body{display:grid;gap:5px}
+#library #chapterRows .chapter-row-title{
+  display:block;white-space:normal;overflow-wrap:break-word;word-break:normal;
+  color:var(--ink);font:600 var(--type-body)/1.35 var(--ui)
+}
+#library #chapterRows .library-status{display:block;margin:0;color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
+#library #chapterRows .library-status:empty{min-block-size:1lh}
+.chapter-row-context .chapter-ring{position:absolute;inset:0;width:100%;height:100%}
+.chapter-ring .mini-value{stroke-dasharray:var(--chapter-progress,0) 100;transition:stroke-dasharray .65s ease-out}
+.chapter-row-context>span{display:inline-grid;place-items:center}.chapter-row-context>span>.ic{width:15px;height:15px}
+@media(prefers-reduced-motion:reduce){.chapter-ring .mini-value{transition:none}}
 #library #offSyllabusGroup{display:block;list-style:none}
 #library #offSyllabusGroup[hidden]{display:none}
 #library #offSyllabusGroup>details>summary{min-height:48px;align-content:center;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui)}
@@ -51,23 +72,15 @@ body.mark-bar-open #readerScroll{scroll-padding-block-end:calc(var(--tabs-height
 #copy.drug-index .drug-entry .drug-class {color:var(--muted);font:400 var(--type-small)/1.35 var(--ui)}
 @media(min-width:900px) {
   #desk.page,#library.page{padding-block-start:calc(var(--active-header-height,52px) + 28px)}
-  #library #chapterRows .chapter-name{min-height:68px!important}
 }
 
 body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 12px)}
-#library #chapterRows .library-row .chapter-row-context{float:none;}
 body #chapterHeader button.nav-trail-btn[hidden]{display:none!important}
 #copy.drug-index #drugResults .drug-entry>summary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px;padding-block:10px}
 #copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:600 var(--type-body)/1.3 var(--ui)}
 #copy.drug-index #drugResults .drug-entry>summary>.drug-class{grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
 body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 var(--ui)}
 
-/* The same labels, row heights and interactive shape on the dashboard, chapters and tests. */
-#library #chapterRows .library-row>.chapter-name{grid-template-columns:38px minmax(0,1fr)!important}
-#library #chapterRows .library-row .chapter-row-context{margin:0;color:var(--ink);font:600 var(--type-small)/1 var(--ui)}
-#library #chapterRows .library-row>.chapter-name::before,#library #chapterRows .library-row>.chapter-name::after{content:none!important}
-#library #chapterRows .chapter-name :is(.chapter-row-context,.chapter-row-body){grid-row:1}
-#library #chapterRows .chapter-row-body{grid-column:2}
 body:has(#library:not([hidden])) #findToggle,body:has(#copy.drug-index) #findToggle{display:none!important}
 
 body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!important}
@@ -76,7 +89,6 @@ body #bottomSlot #appTabs :is(button,button>span){font-size:var(--type-small)!im
 
 #chapterHeader:has(.nav-trail-btn:not([hidden])){min-block-size:50px!important;height:auto!important}
 #copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
-#library .chapter-name[aria-current=page]{border-color:var(--control)}
 body #reader #copy h1,body #reader #copy h1 [data-unit] {font-size:var(--type-title)!important;font-weight:600}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!important}
 
@@ -108,7 +120,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #desk .practice-due {
   display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:2px 8px;
   height:auto;block-size:auto;min-height:48px!important;margin:0 0 4px;padding:5px 12px!important;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink)
-#panel [data-pane=practice] .practice-due[data-review-link]{background:var(--action-fill);border-color:var(--action-fill);color:var(--on-accent)}
 }
 #desk .practice-due {margin:0;text-decoration:none}
 #desk #homeKeyNumbers[hidden] {display:none!important}
@@ -125,11 +136,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 .mini-track,.mini-value{fill:none;stroke-width:2}
 .mini-track{stroke:var(--control);opacity:.55}
 .mini-value{stroke:var(--accent);stroke-linecap:round;transform:rotate(-90deg);transform-origin:center}
-#library #chapterRows .library-row .chapter-row-context{position:relative;width:38px;height:38px;display:grid!important;place-items:center;background:transparent;border-radius:50%}
-.chapter-row-context .chapter-ring{position:absolute;inset:0;width:100%;height:100%}
-.chapter-ring .mini-value{stroke-dasharray:var(--chapter-progress,0) 100;transition:stroke-dasharray .65s ease-out}
-.chapter-row-context>span{display:inline-grid;place-items:center}.chapter-row-context>span>.ic{width:15px;height:15px}
-@media(prefers-reduced-motion:reduce){.chapter-ring .mini-value{transition:none}}
 #panel[open][data-primary=true]>[data-pane=tools]:not([hidden]){padding-block-start:calc(var(--active-header-height,48px) + 4px);gap:12px}
 #panel [data-pane=tools] .settings-appearance>h2{margin:0;font:600 var(--type-body)/1.45 var(--ui)}
 #chapterHeader[data-tab-root]>:is(.library-header,.nav-page-title){flex:1}
@@ -156,7 +162,6 @@ body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {c
 #panel [data-pane=practice] .practice-grid>.practice-due strong {display:block}
 #panel [data-pane=practice] .practice-grid>.practice-due strong>.ic {display:block;margin:0 auto 2px}
 #panel [data-pane=practice] .practice-due:is(a,button) {text-decoration:none}
-#library #chapterRows .library-row>.chapter-name {inline-size:100%;min-block-size:62px!important}
 
 /* Action hierarchy across the reader, question bank and exam modes. */
 body #mcqViewport :is(button.primary,[data-sim-start] button[type=submit]:not(.sitting-row),[data-mcq=next],[data-sim=next]):not(:disabled),
@@ -182,7 +187,6 @@ body #bottomSlot #appTabs button {position:relative}
 body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
 
 body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
-body #chapterRows{height:auto;max-height:none;overflow:visible}
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport .topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}

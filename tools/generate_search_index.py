@@ -122,10 +122,11 @@ def generate():
         finally:
             browser.close()
     sections = {chapter: ranges for chapter, _, _, _, ranges, _, _ in rows if ranges}
-    (ROOT / "data/search-sections.json").write_text(
-        json.dumps(sections, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
+    # A rejected recall card must leave both chapter search files on the last successful build.
     publish([row for _,_,prompts,_,_,_,_ in rows for row in prompts],
             {chapter: set(pages) for chapter,_,_,pages,_,_,_ in rows if chapter.isdigit()})
+    (ROOT / "data/search-sections.json").write_text(
+        json.dumps(sections, separators=(",", ":")) + "\n", encoding="utf-8", newline="\n")
     rows = [[chapter, blocks, kinds, tables] for chapter, blocks, _, _, _, kinds, tables in rows]
     output = ROOT / "data/search-index.json"
     text = json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + "\n"

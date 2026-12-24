@@ -1,6 +1,5 @@
 /* Question search owns only transient browser-history state, never answer stores. */
 window.HazzardQuestionSearch = (() => {
-  const normalize = value => String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/\s+/g,' ').trim();
   const yieldSlice = () => new Promise(resolve => setTimeout(resolve, 0));
   let instance=0;
   function mount({host,getItems,openQuestion,allowAll=true}) {
@@ -27,7 +26,8 @@ window.HazzardQuestionSearch = (() => {
       if(!query.text)return;
       try{
         let sliceStart=performance.now();
-        const selected=allowAll?scope.value:'current',[pool]=await Promise.all([getItems(selected!=='current',query.chapter),HazzardSearchTerms.ready()]);
+        const problems=[];
+        const selected=allowAll?scope.value:'current',[pool]=await Promise.all([getItems(selected!=='current',query.chapter,message=>problems.push(message)),HazzardSearchTerms.ready()]);
         const items=['past','practice'].includes(selected)?pool.filter(q=>q.kind===selected):pool;
         if(turn!==serial||screen.hidden)return;
         // The medicines' names are in: a typed brand now stands for its medicine.
@@ -46,7 +46,8 @@ window.HazzardQuestionSearch = (() => {
           matches=HazzardSearchTerms.pick(ranked).map(row=>row.q);
         }
         matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
-        status.textContent=matches.length?matches.length+(matches.length===1?' matching question':' matching questions'):HazzardMCQ.noMatches;
+        const line=matches.length?matches.length+(matches.length===1?' matching question':' matching questions'):HazzardMCQ.noMatches;
+        status.textContent=HazzardSearchTerms.resultLine(line,problems);
         await HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
@@ -106,5 +107,5 @@ window.HazzardQuestionSearch = (() => {
     }
     return false;
   }
-  return {mount,normalize,land};
+  return {mount,land};
 })();

@@ -1,5 +1,5 @@
 window.HazzardCreateBackup=reader=>{
-const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
+const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
 const deviceFileKeys=new Set(['hazzard-cloud-state-v1','hazzard-debug-log-v1','hazzard-whats-new-seen-v1',LAST_BACKUP_KEY,HazzardMCQ.MIGRATION_KEY]);
 const isNotebookKey=key=>HazzardStorage.owns(key)&&!deviceFileKeys.has(key);
 const isRecord=HazzardMCQ.record;
@@ -12,9 +12,9 @@ function notebookValue(key,raw){
 function mergeProgress(current,incoming){
   return {...incoming,...current,grades:{...incoming.grades,...current.grades},revealed:[...new Set([...(current.revealed||[]),...(incoming.revealed||[])])]};
 }
-function mergeNotebookValue(key,current,incoming){
+function mergeNotebookValue(key,current,incoming,paper){
   if(key===HazzardFlashcardStore.KEY)return HazzardFlashcardStore.merge(current,incoming);
-  if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming);
+  if(key===HazzardPlan.KEY)return current===null?incoming:HazzardPlan.merge(current,incoming,paper);
   if(key===HazzardAnswerHighlights.KEY)return HazzardAnswerHighlights.merge(current,incoming);
   if(key===removals.key)return removals.merge(current,incoming);
   if(key===HazzardExamAttempts.KEY)return HazzardExamAttempts.merge(current,incoming);
@@ -32,7 +32,7 @@ function mergeNotebookValue(key,current,incoming){
   if(key===HazzardMCQ.SYSTEM_KEY)return HazzardMCQ.mergeSystem(current,incoming);
   if(key===HazzardReview.KEY)return HazzardReview.merge(current,incoming);
   if(key===HazzardMCQ.VIEW_KEY)return HazzardMCQ.mergeView(current,incoming);
-  if(key.startsWith('stage-a-highlights-v1:'))return mergeHighlights(current,incoming);
+  if(key.startsWith('stage-a-highlights-v1:'))return HazzardStorage.mergeHighlightStore(current,incoming);
   if(key===PLACE_KEY)return HazzardStorage.mergePlaces(current,incoming);
   if(key===BOOKMARK_KEY){
     const merged=[...current],same=(a,b)=>a.kind==='table'||b.kind==='table'
@@ -117,9 +117,8 @@ function captureNotebook(allowUnsaved=false){
 const sortedNotebookValue=value=>Array.isArray(value)?value.map(sortedNotebookValue):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sortedNotebookValue(value[key])])):value;
 // Compare notebook values as JSON; serialization order is not a change.
 function equalNotebookStorage(a,b){
-  const sorted=value=>Array.isArray(value)?value.map(sorted):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sorted(value[key])])):value;
   const value=(key,raw)=>{try{return key===CHAPTER_SORT_KEY?raw:JSON.parse(raw)}catch{return raw}};
-  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sorted(value(key,storage[key]))]));
+  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sortedNotebookValue(value(key,storage[key]))]));
   return JSON.stringify(normalized(a))===JSON.stringify(normalized(b));
 }
 // Keep raw unreadable preferences in the pre-restore copy, including absent incoming keys.
@@ -301,38 +300,40 @@ confirmSent.onclick=()=>{
 }
 $('#backupNotebook').onclick=()=>exportBackup(false);
  sendNotebook.onclick=()=>exportBackup(true);
-// Unsaved practice records use the same timestamped merge as their regular stores.
-function includeUnsavedPractice(backup,unreadableInFile){
-  const drafts=backup.unsaved;
-  if(drafts==null)return;
-  if(!isRecord(drafts))throw Error('The unsaved practice data could not be read. Keep the backup file.');
-  function include(key,value){
-    validateNotebookValue(key,value);
-    const raw=backup.storage[key];
-    let current=null;
-    if(raw!==undefined){
-      try{const value=notebookValue(key,raw);validateNotebookValue(key,value);current=value;}
-      catch{unreadableInFile.add(key);}
+// Validate the separate drafts before combining them with any regular store.
+function practiceDrafts(drafts){
+  const entries=[];
+  if(drafts==null)return entries;
+  try{
+    if(!isRecord(drafts)||Object.keys(drafts).some(key=>!['answers','paper','errorNotes'].includes(key)))throw Error();
+    if(drafts.answers!=null)entries.push([HazzardMCQ.KEY,{version:1,answers:drafts.answers}]);
+    if(drafts.paper!=null){
+      const {settings,paper}=drafts.paper;
+      entries.push([HazzardMCQ.PAPER_KEY,{version:1,settings,paper,at:paper.at}]);
     }
-    backup.storage[key]=JSON.stringify(mergeNotebookValue(key,current,value));
-  }
-  if(drafts.answers)include(HazzardMCQ.KEY,{version:1,answers:drafts.answers});
-  if(drafts.paper){
-    const {settings,paper}=drafts.paper;
-    include(HazzardMCQ.PAPER_KEY,{version:1,settings,paper,at:Math.max(paper.at,...Object.values(paper.answers).map(a=>a.at))});
-  }
-  if(drafts.errorNotes)include(HazzardPlan.KEY,{...HazzardPlan.empty(),errors:drafts.errorNotes});
+    if(drafts.errorNotes!=null)entries.push([HazzardPlan.KEY,{...HazzardPlan.empty(),errors:drafts.errorNotes}]);
+    for(const [key,value] of entries){
+      validateNotebookValue(key,value);
+      if(key===HazzardMCQ.PAPER_KEY)value.at=Math.max(value.at,...Object.values(value.paper.answers).map(a=>a.at));
+    }
+    return entries;
+  }catch{throw Error('The unsaved practice data could not be read. Keep the backup file.');}
+}
+const bookNoteKey=key=>typeof key==='string'&&key.startsWith('stage-a-highlights-v1:')&&HazzardStorage.readingChapterId(key.slice('stage-a-highlights-v1:'.length));
+function validDraft(draft){
+  if(!isRecord(draft)||typeof draft.note!=='string'||typeof draft.id!=='string'||!Number.isFinite(draft.at)||draft.at<0)return false;
+  const {storageKey:key,kind,id,prior}=draft;
+  if(prior!=null&&(!isRecord(prior)||typeof prior.text!=='string'))return false;
+  if(kind==='answer')return key===HazzardAnswerHighlights.KEY&&/^a[\w-]+$/.test(id);
+  return bookNoteKey(key)&&(kind==='marks'?/^u\d+$/.test(id):kind==='ranges'&&/^r[\w-]*$/.test(id));
 }
 // Apply only to a surviving mark. Missing, changed or newer targets stay in the recovery view.
 function restorePendingNotes(notes,storage){
   const kept=[];
   for(const draft of notes||[]){
-    if(!draft||typeof draft.note!=='string')throw Error('A pending note could not be read. Keep the backup file.');
-    const {storageKey:key,kind,id,prior}=draft;
-    const answer=kind==='answer'&&key===HazzardAnswerHighlights.KEY;
-    const book=['marks','ranges'].includes(kind)&&/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key);
+    const {storageKey:key,kind,id,prior}=draft,answer=kind==='answer';
     let applied=false;
-    if((answer||book)&&typeof id==='string'&&Number.isFinite(draft.at)&&draft.at>=0&&Object.hasOwn(storage,key)){
+    if(Object.hasOwn(storage,key)){
       try{
         const store=JSON.parse(storage[key]);validateNotebookValue(key,store);
         const entries=answer?store.items:store[kind];
@@ -363,9 +364,29 @@ async function restoreFile(event){
     await HazzardMCQ.loadAliases();
     HazzardStorage.invalidateStudyValues();
     const unreadableInFile=new Set();
-    if(backup.pendingNotes!=null&&!Array.isArray(backup.pendingNotes))throw Error('The pending notes could not be read. Keep the backup file.');
-    const noteKeys=new Set((backup.pendingNotes||[]).map(n=>n?.storageKey));
-    includeUnsavedPractice(backup,unreadableInFile);
+    if(backup.pendingNotes!=null&&(!Array.isArray(backup.pendingNotes)||!backup.pendingNotes.every(validDraft)))throw Error('The pending notes could not be read. Keep the backup file.');
+    const drafts=practiceDrafts(backup.unsaved);
+    // Parse the file once, before either merge plan. Skipped records must also
+    // count as absent when applying removals or recovering damaged local data.
+    const incomingValues=new Map();
+    for(const [key,raw] of Object.entries(backup.storage)){
+      if(deviceFileKeys.has(key)||recoveryFileKey(key)){
+        if(validDeviceFileValue(key,raw))continue;
+      }else{
+        if(!isNotebookKey(key))throw Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
+        try{
+          if(typeof raw!=='string')throw Error();
+          const value=notebookValue(key,raw);validateNotebookValue(key,value);
+          if(key.startsWith('stage-a-highlights-v1:')&&!bookNoteKey(key)&&!['home','bank','mock','drugs','cram'].includes(value.chapterId))throw Error();
+          incomingValues.set(key,value);continue;
+        }catch{/* Keep every readable store, even when this one is damaged. */}
+      }
+      unreadableInFile.add(key);delete backup.storage[key];
+    }
+    for(const [key,draft] of drafts){
+      const merged=mergeNotebookValue(key,incomingValues.get(key)??null,draft);
+      incomingValues.set(key,merged);backup.storage[key]=JSON.stringify(merged);
+    }
     const plan=()=>{
       const {previous:saved,invalid}=restoreNotebookState(),mergedStorage={...saved},changes=[];
       // A complete file can recover appearance after device storage is cleared.
@@ -376,9 +397,12 @@ async function restoreFile(event){
       });
       const restoreAppearance=Object.hasOwn(backup.storage,LAST_BACKUP_KEY)&&
         !hasActiveSaved&&localStorage.getItem('stage-a-display-v4')===null;
-      for(const [key,raw] of Object.entries(backup.storage)){
-        if(deviceFileKeys.has(key)||recoveryFileKey(key)){
-          if(!validDeviceFileValue(key,raw))throw Error('This backup contains unreadable device settings. Nothing was restored.');
+      // Merge a timer against the selected test even if the file lists its
+      // study plan first. Never replace a paused clock with another test's.
+      let paper;
+      const entries=Object.entries(backup.storage).sort(([a],[b])=>Number(b===HazzardMCQ.PAPER_KEY)-Number(a===HazzardMCQ.PAPER_KEY));
+      for(const [key,raw] of entries){
+        if(!incomingValues.has(key)){
           const existing=localStorage.getItem(key);
           // An import can fill a missing device setting, but never replace a newer local value.
           if(existing===null){saved[key]=null;mergedStorage[key]=raw;}
@@ -386,19 +410,13 @@ async function restoreFile(event){
           else if(key==='hazzard-whats-new-seen-v1'&&Number(raw.slice(1))>Number(existing.slice(1)))mergedStorage[key]=raw;
           continue;
         }
-        if(!isNotebookKey(key))throw new Error('This file contains data outside the Hazzard notebook. Nothing was restored.');
-        let incoming;
-        try{if(typeof raw!=='string')throw Error();incoming=notebookValue(key,raw);validateNotebookValue(key,incoming);}
-        catch{
-          // The unreadable source can be the very reason the exporter kept its note separately.
-          if(noteKeys.has(key)&&(key===HazzardAnswerHighlights.KEY||/^stage-a-highlights-v1:(?:\d+s?|laws?|articles)$/.test(key))){unreadableInFile.add(key);continue;}
-          throw Error('This backup contains unreadable notebook data. Nothing was restored.');
-        }
+        const incoming=incomingValues.get(key);
         // A file restores study data. Keep this device's appearance, including its implicit defaults.
         if(key==='stage-a-display-v4'&&!restoreAppearance&&!invalid.includes(key)&&!HazzardStorage.blockedKeys().includes(key))continue;
         const previous=previousNotebookValue(key);let current=null;
         if(previous!==null){try{current=key===CHAPTER_SORT_KEY?previous:JSON.parse(previous);validateNotebookValue(key,current)}catch{if(invalid.includes(key)||HazzardStorage.blockedKeys().includes(key))current=null;else throw new Error('Existing notebook data could not be read safely. Nothing was restored.')}}
-        const merged=mergeNotebookValue(key,current,incoming);
+        const merged=mergeNotebookValue(key,current,incoming,paper);
+        if(key===HazzardMCQ.PAPER_KEY)paper=merged.paper;
         const next=key===CHAPTER_SORT_KEY?merged:JSON.stringify(HazzardMCQ.migrateValue(key,merged));
         mergedStorage[key]=previous===null&&equalNotebookStorage({[key]:next},{[key]:raw})?raw:next;
       }
@@ -419,24 +437,35 @@ async function restoreFile(event){
       for(const [key,next]of Object.entries(mergedStorage)){const previous=previousNotebookValue(key);if(next!==previous)changes.push({key,previous,next});}
       return {changes,invalid,keptNotes};
     };
-    let result=plan();
-    if(result.changes.length||result.invalid.length){
-      await HazzardStorage.snapshot({preserveInvalid:true});
-      if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
-      // Answers saved while the snapshot was pending belong in both merge and rollback.
-      result=plan();
-    }
-    const {changes,invalid,keptNotes}=result;
-    const written=[];
-    try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
-    catch{
-      let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
-      throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
-    }
-    HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
-     restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
+    const {changes,invalid,keptNotes}=await HazzardStorage.withWriteLock(async()=>{
+      let result=plan();
+      if(result.changes.length||result.invalid.length){
+        await HazzardStorage.snapshot({preserveInvalid:true});
+        if(HazzardStorage.status.snapshotError&&HazzardStorage.snapshotsAvailable!==false)throw new Error(HazzardStorage.status.snapshotError);
+        // Answers saved while the snapshot was pending belong in both merge and rollback.
+        result=plan();
+      }
+      const {changes}=result;
+      const written=[];
+      try{for(const change of changes){localStorage.setItem(change.key,change.next);written.push(change)}}
+      catch{
+        let rolledBack=true;for(const change of written.reverse()){try{if(change.previous===null)localStorage.removeItem(change.key);else localStorage.setItem(change.key,change.previous)}catch{rolledBack=false}}
+        throw new Error(rolledBack?'Restore could not be saved. Your previous data is unchanged. The browser allows about 5 MB for the notebook, and the two together need more.':'Restore stopped because storage is unavailable. Some items were restored; keep this backup and try again.');
+      }
+      HazzardStorage.blockedKeys();await HazzardStorage.snapshot();
+      return result;
+    });
+    restoredBackupFile=Date.parse(backup.exportedAt)||Number(backup.storage[LAST_BACKUP_KEY])||0;
     showRestored(changes.map(change=>change.key));
-    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(unreadableInFile.size?' Some records could not be read. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
+    const skipped=[...new Set([...unreadableInFile].map(key=>{
+      if(deviceFileKeys.has(key)||recoveryFileKey(key))return 'Device settings';
+      if(key==='stage-a-display-v4')return 'Appearance';
+      if(key==='hazzard-chapters-sort-v1')return 'Chapter order';
+      if(key===HazzardMCQ.VIEW_KEY)return 'Question view';
+      if(/^hazzard-timer-v[12]$/.test(key))return 'Timer';
+      return HazzardStorage.storeLabel(key);
+    }))];
+    notebookStatus((changes.length?'Backup merged. Existing highlights, grades and saved places were kept.':keptNotes.length||unreadableInFile.size?'Saved items checked.':'Everything in this backup is already saved.')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(error.message||'Restore failed. Keep the backup file and try again.')}
   finally{setButtonUnavailable(restoreButton);event.target.value=''}

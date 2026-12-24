@@ -1,6 +1,4 @@
-/* Reading surfaces share the palette and text-size settings of the app shell. */.chapter-row-context{
-  display:block;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);letter-spacing:.035em;
-}
+/* Reading surfaces share the palette and text-size settings of the app shell. */
 /* v487: the chapter title sits about one step above the section headings (it was 1.45 times the reading text). */
 #copy h1.chapter-canonical-title {font:600 var(--type-title)/1.2 var(--ui);letter-spacing:-.01em;margin:2px 0 4px;text-wrap:pretty}
 .book-heading-prefix,.book-heading-prior {display:none}
@@ -66,24 +64,6 @@ body.finding.keyboard-open #reader {padding-top:104px}
 #library .library-search {padding-top:12px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
 #library #chapterSearch {min-inline-size:0;max-inline-size:100%;margin:0;}
 #library .chapter-sort-field {display:flex;align-items:center;gap:8px;min-height:36px;min-inline-size:0;max-inline-size:100%;box-sizing:border-box;}
-#chapterRows .library-row {margin:0;background:transparent;border:0;border-block-end:1px solid var(--rule);
-  line-height:1.45;overflow-wrap:normal;
-}
-#library #chapterRows .library-row>.chapter-name {min-width:0;width:100%;text-align:start;
-  white-space:normal;overflow:visible;color:var(--ink);
-}
-/* The chapter number is printed like its title, on the same line: "46 Pressure Injuries". */
-#chapterRows .chapter-row-context {display:inline;margin-inline-end:.4em;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
-#chapterRows .chapter-row-context:empty {display:none}
-#chapterRows .chapter-row-title {display:inline;white-space:normal;overflow-wrap:break-word;word-break:normal;color:var(--ink);font:600 var(--type-body)/1.3 var(--ui)}
-#chapterRows .chapter-name:hover .chapter-row-title,#chapterRows .chapter-name:focus-visible .chapter-row-title {text-decoration:none}#chapterRows .exam-count{display:contents}#library #chapterRows .exam-count>button.exam-count-toggle{
-  display:inline-flex;vertical-align:baseline;align-items:center;justify-content:center;min-width:44px;min-inline-size:44px;width:auto;min-height:44px;
-  min-block-size:44px;height:auto;margin:0;padding:2px 0;border:0;border-radius:0;background:transparent;box-shadow:none;
-  color:var(--accent);font:600 var(--type-label)/1.2 var(--ui);text-decoration:none;white-space:nowrap;
-}
-#chapterRows .library-row>.library-status {white-space:normal;overflow-wrap:break-word}
-#chapterRows .library-status:empty {display:block;min-block-size:1lh}
-#chapterRows .exam-count-list:not([hidden]) {display:block;width:100%;margin:3px 0}
 .exam-count-list .asked-sitting {display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);align-items:center;gap:8px;padding:3px 0;border-block-start:1px solid var(--rule)}
 .exam-count-list .asked-sitting>strong {font:600 var(--type-label)/1.3 var(--ui);color:var(--ink)}
 .exam-count-list .asked-question-links {display:flex;flex-wrap:wrap;gap:0 5px}

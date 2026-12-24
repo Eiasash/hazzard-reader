@@ -5,6 +5,7 @@ edit chapters, questions, answers or highlight identities.
 """
 from collections import defaultdict
 from difflib import SequenceMatcher
+from functools import cache
 import argparse
 from hashlib import blake2s,sha256
 from bisect import bisect_right
@@ -86,16 +87,24 @@ def bank_text(value):
     return plain(re.sub(r'\*{1,2}','',value))
 
 
+DROP_FOOTNOTES = str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠ')
+DASHES = str.maketrans('‐‑–—−','     ')
+
+
 def norm(value):
-    value=value.translate(str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠ'))
-    return unicodedata.normalize('NFKC', value).translate(str.maketrans('‐‑–—−','     ')).casefold().replace('-',' ')
+    value = value.translate(DROP_FOOTNOTES)
+    return unicodedata.normalize('NFKC', value).translate(DASHES).casefold().replace('-', ' ')
+
+
+# Cache only the individual characters projected by folded, never full passages.
+norm_char = cache(norm)
 
 
 def folded(value):
     """Character projection for excerpts, including NFKC expansions and Greek names."""
     text, indexes = [], []
     for i, char in enumerate(value):
-        normalized = norm(char)
+        normalized = norm_char(char)
         text.append(normalized)
         indexes.extend([i]*len(normalized))
     return ''.join(text), indexes + [len(value)]
@@ -245,7 +254,7 @@ class Names:
             end = start+1
             while node is not None:
                 if '' in node and (end==len(text) or not adjoining_word(text[end],text[end-1])):
-                    for identity in node['']:
+                    for identity in sorted(node['']):
                         if drug_sense(identity,text[start:end],text,start,end,page,context):
                             hits[identity].append((start,end))
                 if end==len(text):
@@ -284,16 +293,7 @@ def rendered_chapters():
     texts = [(ROOT/'chapters'/e['file']).read_text(encoding='utf-8') for e in entries]
     script = "const fs=require('fs'),m=require('./js/reader-markdown.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(x=>m.parse(x))));"
     rendered = json.loads(subprocess.run(['node','-e',script],cwd=ROOT,input=json.dumps(texts),capture_output=True,text=True,encoding='utf-8',check=True).stdout)
-    shell = (ROOT/'index.html').read_text(encoding='utf-8')
-    embedded = dict(re.findall(r'<template\b[^>]*id="chapter(\d+)Template"[^>]*>([\s\S]*?)</template>',shell))
-    opening = re.search(r'<article\b[^>]*\bid="copy"[^>]*\bdata-chapter-id="46"[^>]*>([\s\S]*?)</article>',shell)
-    if opening:
-        embedded['46']=opening[1]
     for entry, html in zip(entries, rendered):
-        chapter=entry['number']
-        if chapter in embedded:
-            yield entry, embedded[chapter]
-            continue
         used=set()
         def heading(m):
             slug=re.sub(r'[^a-z0-9]+','-',re.sub(r'<[^>]+>','',m[2]).lower()).strip('-') or 'section'
@@ -739,18 +739,6 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
         path.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8',newline='\n')
     result=json.loads(path.read_bytes())
     current_sig=evidence_signature(catalog['entries'],blocks)
-    if (not book and result['signature']=='2b46d602063379c8c398a38a00a94fa384744f847b7dc65db5ed0937563c513c'
-            and current_sig=='b01d1b02b9aa0d67e52659d629d4a8e669a18a26246f4c7ce6bc05913708c0f9'):
-        # Reordered page-break anchors in Ch 2, 3, 28, 43, 51 now tag p388/p775 prose with its printed page directly.
-        result['signature']=current_sig
-        result['verbatim']['f724dfbe27cd5649f3c6']={'risedronate':'For nonvertebral fractures, the reduction in the cumulative incidence over 3 years was not statistically different between the risedronate group and placebo in the same cohort.'}
-        result['supplemental']=[
-            r for r in result['supplemental']
-            if not (r['type']=='print-only' and (
-                (r['chapter']=='28' and r['page']==388 and r['block'] in {'3.0','6.0','7.0'}) or
-                (r['chapter']=='51' and r['page']==775 and r['block']=='28.0')
-            ))
-        ]
     if result['signature']!=current_sig:
         raise ValueError('The book or checked names changed. Refresh printed evidence with --book before shipping the drug index.')
     for b in blocks:

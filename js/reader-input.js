@@ -11,8 +11,9 @@ function isStandaloneControl(target){
 }
 function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close}) {
   const holdDelay=450;
-  let timer;
+  let timer,scrollFrame;
   function cancel(){
+    cancelAnimationFrame(scrollFrame);
     clearTimeout(timer);state.stroke=null;paint(null);
   }
   function start(event,point,type){
@@ -40,6 +41,27 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     else range.setEnd(end.endContainer,end.endOffset);
     s.range=range;paint(range);
   }
+  // A held stroke can span more than one screen. Move the current reading
+  // surface only while the pointer is held at its edge and moving away
+  // from the stroke origin. Keep the last word when crossing blank space.
+  function follow(s,x,y){
+    cancelAnimationFrame(scrollFrame);
+    const box=s.scroller.getBoundingClientRect();
+    const top=Math.max(0,box.top),bottom=Math.min(innerHeight,box.bottom);
+    const speed=y>s.y+12?Math.max(0,y-bottom+44):y<s.y-12?Math.min(0,y-top-44):0;
+    if(!speed)return;
+    let previous=performance.now();
+    const step=now=>{
+      if(state.stroke!==s||!s.root.isConnected)return;
+      const from=s.scroller.scrollTop,elapsed=Math.min(50,now-previous);
+      previous=now;
+      s.scroller.scrollTop+=Math.sign(speed)*Math.max(1,Math.min(.65,Math.abs(speed)/60)*elapsed);
+      if(s.scroller.scrollTop===from)return;
+      extend(s,x,Math.max(top+5,Math.min(bottom-5,y)));
+      scrollFrame=requestAnimationFrame(step);
+    };
+    scrollFrame=requestAnimationFrame(step);
+  }
   function move(event,point){
     const s=state.stroke;
     if(!s)return;
@@ -49,7 +71,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
         if(!event.cancelable){cancel();return;}
         event.preventDefault();
       }
-      extend(s,point.clientX,point.clientY);return;
+      extend(s,point.clientX,point.clientY);follow(s,point.clientX,point.clientY);return;
     }
     if(s.type==='mouse'){
       if(Math.hypot(dx,dy)<5)return;

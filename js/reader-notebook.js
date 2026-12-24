@@ -299,7 +299,7 @@ window.HazzardCreateNotebook=reader=>{
     for(const v of new Set(records.map(r=>r.v).filter(Boolean))){
       if(!v.ready)v.ready=notebookSections(v.ch,v.marks).then(placed=>{
         for(const r of data.chapters.get(notebookBaseChapter(v.ch)).rows){
-          if(r.v===v)Object.assign(r,placed.get(r.id)||{unplaced:true});
+          if(r.v===v)Object.assign(r,{unplaced:false,nearby:false},placed.get(r.id)||{unplaced:true});
         }
       }).catch(()=>{
         for(const r of data.chapters.get(notebookBaseChapter(v.ch)).rows)if(r.v===v)r.unplaced=true;
@@ -378,7 +378,7 @@ window.HazzardCreateNotebook=reader=>{
     };
     const save=data=>{
       writeHighlights(data,key);
-      if(chapter===reader.cid)resyncHighlights(false);
+      if(chapter===reader.cid)resyncHighlights();
     };
     const data=current(),m=r.item,kind=m.kind;
     const matches=x=>x&&x.text===m.text&&x.note===m.note&&x.prefix===m.prefix&&x.suffix===m.suffix&&x.at===m.at;
@@ -444,9 +444,9 @@ window.HazzardCreateNotebook=reader=>{
     const start=()=>{
       if(!active())return;
       undo.querySelector('span').textContent=name+' removed';
-      undo.querySelector('button').onclick=()=>{
+      undo.querySelector('button').onclick=async()=>{
         hideUndo();
-        try{restore();refresh();}catch(error){notebookStatus(error.message);}
+        try{await HazzardStorage.withWriteLock(restore);refresh();}catch(error){notebookStatus(error.message);}
       };
       undo.hidden=false;undoTimer=setTimeout(hideUndo,6000);
     };
@@ -470,9 +470,9 @@ window.HazzardCreateNotebook=reader=>{
       const list=el('div','sheet-list'),remove=el('button','sheet-row');
       remove.type='button';remove.dataset.remove='';
       remove.innerHTML=HazzardIcon('trash');remove.append('Remove '+label.toLowerCase());
-      remove.onclick=()=>{
+      remove.onclick=async()=>{
         menu.close();
-        try{const restore=removeEntry(r);refresh();allowUndo(label,restore);}
+        try{const restore=await HazzardStorage.withWriteLock(()=>removeEntry(r));refresh();allowUndo(label,restore);}
         catch(error){notebookStatus(error.message);}
       };
       list.append(remove);menu.append(list);HazzardControls.show(menu);
@@ -669,8 +669,8 @@ window.HazzardCreateNotebook=reader=>{
     const boxes=visible.map(v=>buildBox(v.group,v.records,opened,!!query,turn));
     const total=visible.reduce((n,v)=>n+v.records.length,0);
     host.replaceChildren(...boxes.map(b=>b.box));
-    status.textContent=query?total+(total===1?' match':' matches'):'';
-    status.hidden=!query||!total;
+    status.textContent=query?HazzardSearchTerms.resultLine(total?total+(total===1?' match':' matches'):''):'';
+    status.hidden=!status.textContent;
     empty.hidden=!!total;
     if(!total)empty.firstElementChild.textContent=query||(!colours.hidden&&colours.value)?'No matching entries.':
       ({highlights:'Highlight a passage while reading to find it here.',notes:'Notes on highlights and questions appear here.',

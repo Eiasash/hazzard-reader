@@ -13,11 +13,14 @@ function zApply(){
   zEl.style.transform='translate('+zs.x+'px,'+zs.y+'px) scale('+zs.scale+')';
   caption.style.top=(stage.offsetTop+Math.min(space,Math.max(0,zs.y+h)))+'px';
 }
-function zFit(){
+function zFit(preserveZoom=false){
   if(!zEl)return;
   const stage=zoom.querySelector('.zoom-stage'),available=Math.max(1,stage.clientHeight-zoom.querySelector('.zoom-caption').offsetHeight);
   const base=Math.min(stage.clientWidth/Math.max(1,zEl._w),available/Math.max(1,zEl._h));
-  zs={scale:base,base,x:0,y:0};zApply();
+  if(preserveZoom&&zs.scale>zs.base*1.01){
+    zs.base=base;zs.scale=Math.max(base,zs.scale);
+  }else zs={scale:base,base,x:0,y:0};
+  zApply();
 }
 function rememberPrintedZoom(){
   if(!printedZoomId||!zoom.open)return;
@@ -50,14 +53,24 @@ function restoreViewerPlace(place){
   scrollPositions.set(surface,{y:surface.scrollTop,from:surface.scrollTop});
 }
 window.HazzardViewerPlace={capture:captureViewerPlace,restore:restoreViewerPlace,leave:leaveViewer};
+// A restored viewer may have no chapter entry under it. Give Close, Escape and
+// system Back the same destination even after a cold reopen or a tab switch.
+function tableRoute(url,key,value,state){
+  if(url.searchParams.has('savedTable'))return;
+  if(url.searchParams.get(key)===value){
+    const parent=new URL(url);
+    parent.searchParams.delete(key);
+    router.ensureParent(parent);
+    return;
+  }
+  url.searchParams.set(key,value);
+  const {hazzardSnapshot,...current}=history.state||{};
+  router.commitUI(url,{...current,...state},false);
+}
 function openZoom(src){
    const record=tableRecords.get(src),isTable=!!record;
    const url=new URL(location.href);
-   if(isTable&&reader.copy.contains(src)&&!url.searchParams.has('savedTable')&&url.searchParams.get('printedTable')!==record.tableId){
-     url.searchParams.set('printedTable',record.tableId);
-     const {hazzardSnapshot,...state}=history.state||{};
-     router.commitUI(url,{...state,hazzardZoom:1,printedZoom:null},false);
-   }
+   if(isTable&&reader.copy.contains(src))tableRoute(url,'printedTable',record.tableId,{hazzardZoom:1,printedZoom:null});
    printedZoomId=isTable?record.tableId:null;zoomEntry=null;
    if(zoom.open)zoom.close();
    zoomPlace=captureViewerPlace(src);
@@ -100,10 +113,8 @@ function closeZoom(fromPop){
    zoom.close();zPtr.clear();printedZoomId=null;
    restoreViewerPlace(place);
   if(!fromPop&&!closeSavedTableRoute()){
-    if(history.state?.hazzardZoom){zoomEntryClosing=zoomEntry===location.href;history.back();}
-    else if(new URL(location.href).searchParams.has('printedTable')){
-      const url=new URL(location.href);url.searchParams.delete('printedTable');
-      router.go(url,{replace:true});
+    if(history.state?.hazzardZoom||new URL(location.href).searchParams.has('printedTable')){
+      zoomEntryClosing=zoomEntry===location.href;history.back();
     }
   }
 }
@@ -150,7 +161,7 @@ function leaveViewer(){
   if(zoom.open&&(!printedZoomId||zoomPlace?.url!==location.href))closeZoom(true);
   return own;
 }
-addEventListener('resize',()=>{if(zoom.open){if(printedZoomId)zApply();else zFit();}});
+addEventListener('resize',()=>{if(zoom.open)zFit(!!printedZoomId);});
 zoom.addEventListener('lostpointercapture',rememberPrintedZoom);
 addEventListener('pagehide',rememberPrintedZoom);
 const zStage=zoom.querySelector('.zoom-stage');let zMulti=false;
@@ -168,7 +179,7 @@ zStage.addEventListener('dblclick',e=>{if(e.target===zStage||e.sourceCapabilitie
 zStage.addEventListener('wheel',e=>{e.preventDefault();zAbout(e.clientX,e.clientY,e.deltaY<0?1.2:1/1.2)},{passive:false});
 readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
  let tableDialog,tableDialogURL,tablePlace,tableScale=1,tableFit=1;
- const tableRecords=new WeakMap(),tableBookmarkRecords=new WeakMap();
+ const tableRecords=new WeakMap(),tableBookmarkRecords=new WeakMap(),tableRoots=new WeakMap();
  const tableHeadings=new WeakMap(),phoneTables=matchMedia('(width < 700px)');
 const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
  function tableDisplayTitle(record){
@@ -211,25 +222,45 @@ const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
      }else group=label?{label,first,section:row.parentElement}:null;
    }
  }
+// Cell edits change the content hash. Reuse an old bookmark only for a
+// unique named text table on its original route. Never guess from a position.
+function matchesSavedTable(record,saved){
+  return record&&record.route===saved.route&&record.chapter===saved.chapter&&record.title===saved.title&&
+    record.tableId.split('-')[0]===saved.tableId.split('-')[0];
+}
+function tableById(root,id,saved){
+  const nodes=[...root.querySelectorAll('table,img')];
+  const exact=nodes.find(node=>tableRecords.get(node)?.tableId===id);
+  if(exact||!saved||!/^(?:table|stem)-/.test(id)||bareTitle.test(saved.title)||/^(?:Table|טבלה)$/i.test(saved.title))return exact;
+  const named=nodes.filter(node=>matchesSavedTable(tableRecords.get(node),saved));
+  return named.length===1?named[0]:null;
+}
+function savedTableRecord(record,list){
+  const match=list.find(item=>item.kind==='table'&&item.route===record.route&&item.tableId===record.tableId);
+  if(match)return match;
+  const root=tableRoots.get(record);
+  return list.find(item=>item.kind==='table'&&matchesSavedTable(record,item)&&
+    tableRecords.get(tableById(root,item.tableId,item))===record);
+}
 function paintTableBookmarks(root=document){
-  const saved=new Set(readJSON(BOOKMARK_KEY,[]).map(removals.bookmarkSignature));
+  const saved=readJSON(BOOKMARK_KEY,[]);
   for(const button of root.querySelectorAll('.table-bookmark')){
     const record=tableBookmarkRecords.get(button);
-    if(record)button.setAttribute('aria-pressed',String(saved.has(removals.bookmarkSignature(record))));
+    if(record)button.setAttribute('aria-pressed',String(!!savedTableRecord(record,saved)));
   }
 }
-function tableBookmarkButton(record,he=false){
+function tableBookmarkButton(record,he=false,list=readJSON(BOOKMARK_KEY,[])){
   const button=document.createElement('button');
   button.type='button';button.className='table-bookmark';
   button.innerHTML=HazzardIcon('bookmark');
   button.setAttribute('aria-label',he?'שמירת טבלה במחברת':'Bookmark table');
   button.title=button.getAttribute('aria-label');
-  const key=removals.bookmarkSignature(record);
   tableBookmarkRecords.set(button,record);
-  button.setAttribute('aria-pressed',String(readJSON(BOOKMARK_KEY,[]).some(b=>removals.bookmarkSignature(b)===key)));
+  if(list)button.setAttribute('aria-pressed',String(!!savedTableRecord(record,list)));
   button.onclick=()=>{
-    const list=readJSON(BOOKMARK_KEY,[]),next=list.filter(b=>removals.bookmarkSignature(b)!==key);
-    const adding=next.length===list.length;
+    const list=readJSON(BOOKMARK_KEY,[]),saved=savedTableRecord(record,list);
+    const adding=!saved;
+    const key=removals.bookmarkSignature(saved||record),next=list.filter(b=>removals.bookmarkSignature(b)!==key);
     if(adding){
       try{next.unshift({...record,at:Math.max(Date.now(),(removals.read().bookmarks[key]??0)+1)});}
       catch{flash('The table bookmark could not be changed.');return;}
@@ -245,13 +276,12 @@ function closeSavedTableRoute(){
   else router.go('?tab=notebook',{replace:true});
   return true;
 }
-function tableById(root,id){
-  return [...root.querySelectorAll('table,img')].find(node=>tableRecords.get(node)?.tableId===id);
-}
 function reopenSavedTable(root,route){
   const params=new URL(location.href).searchParams,id=params.get('savedTable');
   if(!id||!Object.entries(route).every(([key,value])=>(key==='q'?HazzardMCQ.currentId(params.get(key)):params.get(key))===value)||tableDialog?.open||zoom.open)return;
-  const item=tableById(root,id);
+  const address=new URLSearchParams(route).toString();
+  const saved=readJSON(BOOKMARK_KEY,[]).find(b=>b.kind==='table'&&b.tableId===id&&b.route===address);
+  const item=tableById(root,id,saved);
   if(item){
     if(item.matches('img'))openZoom(item);
     else showTable(item);
@@ -436,7 +466,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
   const key=hash+'-'+(counts.get(hash)||0);
   counts.set(hash,(counts.get(hash)||0)+1);
    const record={kind:'table',chapter,route:new URLSearchParams(route).toString(),tableId:key,title:title||caption||fallback};
-   tableRecords.set(table,record);
+   tableRecords.set(table,record);tableRoots.set(record,root);
    const context=readingChapterId(chapter)?notebookTitle(chapter):'';
    const displayCaption=reading?caption:tableDisplayTitle(record);
    tableHeadings.set(table,{chapter:context,caption:displayCaption});
@@ -451,18 +481,15 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal){
    }
    const openLabel=he?'פתיחת '+displayCaption+' במסך מלא':'Open '+displayCaption+' in full screen';
    if(scan){
-     table.tabIndex=0;table.setAttribute('role','button');table.setAttribute('aria-label',openLabel);
-     table.onkeydown=event=>{
-       if(event.key!=='Enter'&&event.key!==' ')return;
-       event.preventDefault();openZoom(table);
-     };
+     // Chapter images already activate through their shared Enter and Space handler.
+     table.setAttribute('aria-label',openLabel);
    }else{
      const open=document.createElement('button');
      open.type='button';open.className='open-table';open.textContent='Open table';open.dir='ltr';open.lang='en';
      open.setAttribute('aria-label',open.textContent+' \u00b7 '+displayCaption);open.onclick=()=>showTable(table);
      bar.append(open);
    }
-   bar.append(tableBookmarkButton(record,he));
+   bar.append(tableBookmarkButton(record,he,null));
   if(reading){
     readingTableFrame(table,wrap,bar,displayCaption,resolved.source,record,scan,he);
   }else if(!scan&&!root.matches('#copy')&&!wrap.matches('.mcq-lab-scroll')){
@@ -512,6 +539,8 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true){
     if(root===reader.copy&&!HazzardChapterContent.isProseNode(table))continue;
     addTableControls(table,root,group,route,title,kind,counts,++ordinal);
   }
+  // Wait for sibling tables before deciding whether a title is unique.
+  if(ordinal)paintTableBookmarks(root);
   if(reopen){if(root!==reader.copy)foldQuestionMaterial(root);reopenSavedTable(root,route);}
 }
 window.HazzardTables={
@@ -592,11 +621,7 @@ function rememberTable(){
 }
 function showTable(table){
    const url=new URL(location.href),position=[...reader.copy.querySelectorAll('table')].indexOf(table);
-   if(position>=0&&!url.searchParams.has('savedTable')&&url.searchParams.get('table')!==String(position)){
-     url.searchParams.set('table',position);
-     const {hazzardSnapshot,...state}=history.state||{};
-     router.commitUI(url,{...state,readerTable:true,tableVisit:null},false);
-   }
+   if(position>=0)tableRoute(url,'table',String(position),{tableVisit:null});
    tablePlace=captureViewerPlace(table);
   if(!tableDialog){
      tableDialog=document.createElement('dialog');tableDialog.id='tableViewer';

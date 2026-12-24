@@ -4,22 +4,11 @@ window.HazzardStats=(()=>{
   const esc=HazzardMCQ.escape;
   let active=false,openTicket=0,filesPromise,visit;
   function close(){active=false;openTicket++;visit?.abort();}
-  async function json(path){const r=await fetch(path);if(!r.ok)throw Error('Question data unavailable');return r.json();}
   function files(){
-    if(!filesPromise){
-      const summary=window.HazzardHomeSummary&&window.HazzardStudyHome;
-      const fetchData=summary
-        ? Promise.all([HazzardStudyHome.statsData(),M().loadAliases()]).then(([data])=>data)
-        : Promise.all([HazzardQuestionData.catalog(),json('data/mcq/topics.json'),json('data/mcq/collections.json'),HazzardChanged.load(),M().loadAliases()]).then(([all,topics,collections,changes])=>({all,topics,collections,changes}));
-      // Chapter membership and titles, so a topic named after a book chapter counts as the Chapters list does.
-      const chapters=HazzardLoadScript('js/exam-evidence.js').then(()=>Promise.all([
-        summary?HazzardStudyHome.libraryStats():HazzardEvidence.load().then(evidence=>({evidence})),summary?HazzardStudyHome.reviewContext().then(ctx=>ctx.toc):json('data/mcq/hazzard8e-toc.json')]));
-      filesPromise=Promise.all([fetchData,chapters]).then(async([data,[lib,toc]])=>({...data,evidence:lib.evidence,toc,
-        lawIds:lib.law||data.collections?.israeliLawEthics?.ids||[],articleIds:lib.articles||data.collections?.suppliedArticles?.ids||[],
-        examShares:lib.examShares||(await window.HazzardManifest)?.examShares||{}}))
-        .catch(error=>{filesPromise=null;throw error;});
-    }
-    return filesPromise;
+    // Chapter membership, coverage and the directory all use the same loaded summary.
+    return filesPromise ||= Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases(),HazzardLoadScript('js/exam-evidence.js')])
+      .then(([{stats,evidence,toc,law,articles,examShares}])=>({...stats,evidence,toc,lawIds:law,articleIds:articles,examShares}))
+      .catch(error=>{filesPromise=null;throw error;});
   }
   function raw(key,valid,empty){try{return {ok:true,value:M().rawValue(key,valid,empty)};}catch{return {ok:false,value:null};}}
   function snapshot(){
@@ -84,7 +73,7 @@ window.HazzardStats=(()=>{
     const ready=s.answers.ok&&s.review.ok&&s.bad.ok&&s.settings.ok;
     const eligible=M().servable({flags:s.bad.value||{}});
     const all=[...new Map(data.all.map(q=>[M().currentId(q.id),{...q,id:M().currentId(q.id)}])).values()];
-    // Wording gates which choice may be shown, not the outcome logged on the first try.
+    // Credit and first tries follow the current practice wording.
     // A revision timestamp matters only for a legacy record without a first grade.
     const changedAt=q=>{
       const at=changes.get(q.id),a=s.answers.value?.[q.id];
@@ -98,18 +87,18 @@ window.HazzardStats=(()=>{
       const a=standing(q),r=s.review.value[q.id],changed=changedAt(q);
       if(!a?.checked)return false;
       const rawEvents=s.log.ok?s.log.value?.[q.id]||[]:[];
-      const first=M().firstAttempt(rawEvents);
+      const first=M().firstAttempt(rawEvents,q,a);
       if(first){
         const index=rawEvents.indexOf(first);
         const next=rawEvents.findIndex((e,i)=>i>index&&e[4]==='answer'&&!e[5]);
-        const unsure=rawEvents.some((e,i)=>!e[5]&&e[4]==='unsure'&&(next<0||i<next));
+        const unsure=rawEvents.some((e,i)=>!e[5]&&e[4]==='unsure'&&(next<0||i<next)&&(!a.wording||i>=index));
         return first[1]==='c'&&!unsure;
       }
       return M().legacyCredit(q,a,r,rawEvents,changed)==='c';
     };
     const live=new Set(questions.map(q=>q.id));
     // The shared count for Chapters, Progress, Weak spots and exam tracks: total is every question in
-    // the list; answered and right first time count every recorded answer (HazzardMCQ.answered), one from before a rewording included.
+    // the list. Only a grade on the current wording counts as answered.
     const measure=list=>{
       const {total,done,right,misses}=M().measure(list,q=>live.has(q.id)?s.answers.value?.[q.id]:null,
         {firstRight:ready?clean:()=>null});
@@ -117,7 +106,7 @@ window.HazzardStats=(()=>{
     };
     const missedFirst=q=>{
       if(!answered(q))return false;
-      const first=M().firstAttempt(s.log.value?.[q.id]);
+      const first=M().firstAttempt(s.log.value?.[q.id],q,s.answers.value?.[q.id]);
       if(first)return first[1]==='w';
       const a=standing(q);
       return a.legacyFirst?a.legacyFirst==='w':!rightNow(q,a);

@@ -60,8 +60,8 @@ window.HazzardReview = (() => {
   function merge(a,b){a=canonical(a);b=canonical(b);const items={...b.items};for(const[id,r]of Object.entries(a.items))if(!items[id]||changed(r)>=changed(items[id]))items[id]=r;const newest=a.batchAt>=b.batchAt?a:b;return {version:1,items,seed:!a.seed?b.seed:!b.seed?a.seed:a.seed.at<=b.seed.at?a.seed:b.seed,settings:a.settings.at>=b.settings.at?a.settings:b.settings,batch:newest.batch,batchAt:newest.batchAt};}
   function write(v){if(!valid(v))throw Error('Review queue could not be saved');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-review-change'));return v;}
   // Older review rows have no grade timestamp. Their checked answer supplies it.
-  function withGradeTime(r,answer){
-    if(!r)return null;
+  function withGradeTime(r,answer,q){
+    if(!r||q&&HazzardChanged.rewritten(q,answer))return null;
     return r.gradedAt!==undefined?r:{...r,gradedAt:answer?.checked?answer.at:0};
   }
   function examDayAnswers(today,exam=window.HazzardPlan?.examDate()){
@@ -92,8 +92,8 @@ window.HazzardReview = (() => {
   }
   // overdue: only the questions due before today.
   function due(v=read(),today=day(),overdue=false){
-    const exam=window.HazzardPlan?.examDate(),answers=examDayAnswers(today,exam),serve=HazzardMCQ.servable();
-    return Object.entries(v.items).map(([id,r])=>{
+    const exam=window.HazzardPlan?.examDate(),answers=HazzardMCQ.readStore().answers,serve=HazzardMCQ.servable();
+    return Object.entries(v.items).filter(([id])=>!window.HazzardChanged?.rewritten({id},answers[id])).map(([id,r])=>{
       const s=scheduled(r);
       return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
     }).filter(([id,r])=>serve({id})&&r.active&&(overdue?r.due<today:r.due<=today))
@@ -110,22 +110,24 @@ window.HazzardReview = (() => {
       const {removed,...kept}=previous;previous=kept;
     }
     const r={...scheduled(previous||blank()),unsure,gradedAt:now,at};
-    if(!correct)return {...r,active:true,step:advance(r.step,false),due:window.HazzardPlan?.capDue(plus(day(now),1),day(now)) || plus(day(now),1)};
-    // With an exam date set, a longer interval stops just before the exam.
-    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=window.HazzardPlan?HazzardPlan.capDue(plus(day(now),STEPS[r.step]),day(now)):plus(day(now),STEPS[r.step]);}
+    // Store the normal interval. The exam cap belongs to the current plan
+    // and must move with the exam date, including when it is cleared.
+    if(!correct)return {...r,active:true,step:advance(r.step,false),due:plus(day(now),1)};
+    if(counts&&(r.active||!previous)){r.active=true;r.step=advance(r.step,true);r.due=plus(day(now),STEPS[r.step]);}
     return r;
+  }
+  // The first action can be grading an overdue question or clearing the
+  // backlog. Keep the day's allowance with that same write, before it shrinks.
+  function keepDailyBatch(v,items){
+    if(v.batch?.day===day())return;
+    const {day:date,ids}=HazzardMCQ.pick('todayBatch',{items,session:null});
+    if(!ids.length)return;
+    v.batch={day:date,ids,position:0,answers:{}};
+    v.batchAt=Math.max(Date.now(),v.batchAt+1);
   }
   function set(id,value,batchAnswer=null,overdueItems=null){
     const v=read();id=HazzardMCQ.currentId(id);
-    // Clear them can be the first study action of the day. Save the normal
-    // schedule with that grade, before the last overdue item leaves the queue.
-    if(overdueItems&&batchAnswer&&v.batch?.day!==day()){
-      const {day:date,ids}=HazzardMCQ.pick('todayBatch',{items:overdueItems,session:null});
-      if(ids.length){
-        v.batch={day:date,ids,position:0,answers:{}};
-        v.batchAt=Math.max(Date.now(),v.batchAt+1);
-      }
-    }
+    if(overdueItems&&batchAnswer)keepDailyBatch(v,overdueItems);
     v.items[id]={...(value||blank()),at:Math.max(Date.now(),(v.items[id]?changed(v.items[id]):0)+1)};
     if(batchAnswer && v.batch?.day===day() && v.batch.ids.includes(id) && !v.batch.answers[id]?.checked){
       v.batch.answers[id]=batchAnswer;v.batchAt=Math.max(Date.now(),v.batchAt+1);
@@ -152,9 +154,15 @@ window.HazzardReview = (() => {
     const saved=HazzardMCQ.rawValue(HazzardMCQ.KEY,HazzardMCQ.validStore,()=>({version:1,answers:{}}));
     return initialQueue(v,all,HazzardMCQ.currentAnswers(saved.answers),now);
   }
+  // Retain old schedules in the notebook, but never count or serve an
+  // earlier wording as a review of a question that has not been answered.
+  function currentPool(all){
+    const answers=HazzardMCQ.readStore().answers;
+    return all.filter(q=>!HazzardChanged.rewritten(q,answers[HazzardMCQ.currentId(q.id)]));
+  }
   function catalogDue(all, now=Date.now(), overdue=false){
     const v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);
-    const live=new Set(all.filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
+    const live=new Set(currentPool(all).filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
     return due(v,day(now),overdue).filter(id=>live.has(id));
   }
   // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
@@ -212,6 +220,7 @@ window.HazzardReview = (() => {
     let at=Date.now();
     ids=[...new Set(ids.map(HazzardMCQ.currentId))].filter(id=>v.items[id]&&scheduled(v.items[id]).active);
     if(!ids.length)return null;
+    if(ids.some(id=>isDue(v.items[id])))keepDailyBatch(v,all);
     for(const id of ids){before[id]=v.items[id];at=Math.max(at,changed(v.items[id])+1);}
     for(const id of ids)v.items[id]={...v.items[id],removed:at};
     write(v);
@@ -228,6 +237,7 @@ window.HazzardReview = (() => {
   }
   // In the reviews: scheduled now or later, not removed.
   function inReviews(id, all){
+    if(HazzardChanged.rewritten({id},HazzardMCQ.readStore().answers[id]))return false;
     const r=seeded(read(),all).items[HazzardMCQ.currentId(id)];
     return !!r&&scheduled(r).active;
   }
@@ -288,7 +298,7 @@ window.HazzardReview = (() => {
     try{v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);}catch{return null;}
     const today=day(now);
     const serve=HazzardMCQ.servable();
-    const live=new Set(all.filter(serve).map(q=>HazzardMCQ.currentId(q.id)));
+    const live=new Set(currentPool(all).filter(serve).map(q=>HazzardMCQ.currentId(q.id)));
     const answers=examDayAnswers(today);
     let earliest=null;
     for(const [id,r] of Object.entries(v.items)){
@@ -300,5 +310,5 @@ window.HazzardReview = (() => {
     }
     return earliest;
   }
-  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
+  return {KEY,STEPS,dateOK,advance,day,plus,blank,withGradeTime,valid,canonical,read,merge,write,due,isDue,effectiveDue,dailySize,currentPool,catalogDue,todayBatch,overdueSet,overdueBatch,remove,clearOverdue,restore,inReviews,rememberToday,nextDueDate,result,set};
 })();

@@ -214,6 +214,12 @@ window.HazzardDrugs = (() => {
       if(row.open){if(!suppressRemember)remember(id);populateRow(row);}
       else if(!suppressRemember&&new URL(location.href).searchParams.get('drug')===id)remember('');
     },true);
+    // Keep the fold's text as its saved key. Refreshing the question count keeps the same icon and focus.
+    function foldLabel(label,icon,summary=el('summary')){
+      summary.textContent=label;
+      summary.insertAdjacentHTML('afterbegin',HazzardIcon(icon));
+      return summary;
+    }
     function detailsFor(entry, body, saved = null, titleOf = new Map()) {
       const chapterPassages = byRelevance(entry, entry.passages.filter(p => p.kind === 'chapter'), titleOf);
       const studyPassages = byRelevance(entry, entry.passages.filter(p => p.kind === 'study'), titleOf);
@@ -285,7 +291,7 @@ window.HazzardDrugs = (() => {
         const state={unansweredOnly:filtered.has(entry.id)};
         const draw=()=>{
           const rows=HazzardMCQ.pick('menu',{rows:entry.questions,unansweredOnly:state.unansweredOnly});
-          summary.textContent='Related questions · '+rows.length;
+          foldLabel('Related questions · '+rows.length,'question',summary);
           list.replaceChildren();
           if(!rows.length)list.append(el('li',HazzardMCQ.noMatches));
           for(const q of rows){
@@ -315,7 +321,7 @@ window.HazzardDrugs = (() => {
         const subclasses=subNames.length?data.entries.filter(item=>item.kind==='class'&&subNames.includes(item.name)):[];
         if(subclasses.length){
           const subPanel=el('details','','drug-links'),subList=el('ul');subPanel.open=true;
-          subPanel.append(el('summary','Included subclasses · '+subclasses.length),subList);
+          subPanel.append(foldLabel('Included subclasses · '+subclasses.length,'pill'),subList);
           for(const sub of subclasses){
             const row=el('li'),link=el('a',sub.name);
             link.href='?chapter=drugs&drug='+encodeURIComponent(sub.id);row.append(link);subList.append(row);
@@ -330,7 +336,7 @@ window.HazzardDrugs = (() => {
         const members=[...memberMap.values()].sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
         if(members.length){
           const panel=el('details','','drug-links'),list=el('ul');panel.open=true;
-          panel.append(el('summary','Drugs in this class · '+members.length),list);
+          panel.append(foldLabel('Drugs in this class · '+members.length,'pill'),list);
           for(const member of members){
             const row=el('li'),link=el('a',member.name);
             link.href='?chapter=drugs&drug='+encodeURIComponent(member.id);row.append(link);list.append(row);
@@ -347,7 +353,7 @@ window.HazzardDrugs = (() => {
           link.append(el('bdi',brand.name));
           if(brand.hebrewName){
             const hebrew=el('bdi',brand.hebrewName);
-            hebrew.dir='rtl';hebrew.lang='he';link.append(' ',hebrew);
+            hebrew.dir=HazzardChapterContent.textDir(brand.hebrewName);hebrew.lang='he';link.append(' ',hebrew);
           }
           row.append(link);
           if(brand.registrations?.length>1){
@@ -365,19 +371,19 @@ window.HazzardDrugs = (() => {
       }
       if(entry.israeliBrands?.length){
         const panel=el('details','','drug-links drug-brands');
-        panel.append(el('summary','Israeli brands · '+entry.israeliBrands.length),brandRows(entry.israeliBrands));body.prepend(panel);
+        panel.append(foldLabel('Israeli brands · '+entry.israeliBrands.length,'tag'),brandRows(entry.israeliBrands));body.prepend(panel);
         panel.open=entry.israeliBrands.length<=3;
       }
       if(entry.israeliCombinations?.length){
         const panel=el('details','','drug-links drug-brands');
-        panel.append(el('summary','Israeli combination products'));
+        panel.append(foldLabel('Israeli combination products','tag'));
         for(const product of entry.israeliCombinations){
           panel.append(el('strong',product.ingredients.join(' + ')),brandRows(product.brands));
         }
         body.append(panel);
       }
       const sources = el('details', '', 'drug-links drug-sources');
-      sources.append(el('summary', 'References'));
+      sources.append(foldLabel('References','link'));
       if(entry.classSource){
         const link=el('a',entry.classSource.label);
         link.href=entry.classSource.url;
@@ -391,25 +397,20 @@ window.HazzardDrugs = (() => {
         link.href=passageURL(s);p.append(link,el('q',s.quote));sources.append(p);
       }
       if(sources.children.length>1)body.append(sources);
-      // One icon per fold; the fold's own words (its key for remembering what was open) are unchanged.
-      const icons={'Book passages':'book','Chapter summaries':'page','Questions':'question','Israeli brands':'tag','Israeli combination products':'tag','References':'link','Included subclasses':'pill','Drugs in this class':'pill'};
-      for(const fold of body.querySelectorAll('.drug-links>summary')){const icon=icons[summaryKey(fold)];if(icon)fold.insertAdjacentHTML('afterbegin',HazzardIcon(icon));}
     }
     function entryRow(entry,selected,query){
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
       const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       name.dir='auto';meta.dir='auto';summary.append(name,meta);
-      // The brand a row was found by is named when the typed words themselves are not in its name or class.
+      // The compact lookup already includes generic names, registered brands and combination names.
+      // Keep the large references file for the moment the reader opens this medicine.
       if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.name,entry.class].join(' ')),true)){
-        loadEntry(entry).then(detail=>{
-          const names=(detail.israeliBrands||[]).flatMap(brand=>[brand.name,brand.hebrewName]).filter(Boolean);
-          const exact=entry.aliases.find(name=>normalize(name)===query.text);
-          const matched=exact&&names.some(name=>normalize(name).startsWith(normalize(exact)))?[exact]:
-            [...new Set(names.filter(name=>query.test(HazzardSearchTerms.prepare(name),true)))];
-          if(!matched.length||!summary.isConnected)return;
-          const brand=el('small','Matched brand: ','drug-brand-match'),label=el('bdi',matched.join(' · '));
-          brand.append(label);summary.append(brand);
-        }).catch(()=>{});
+        const exact=entry.aliases.find(name=>HazzardSearchTerms.normalize(name)===query.text);
+        const matched=exact?[exact]:entry.aliases.filter(name=>query.test(HazzardSearchTerms.prepare(name),true));
+        if(matched.length){
+          const label=el('small','Matched name: ','drug-brand-match');
+          label.append(el('bdi',matched.join(' · ')));summary.append(label);
+        }
       }
       const body = el('div', '', 'drug-body'); row.append(summary, body);
       if (entry.id === selected || (entry.previousId && entry.previousId === selected)) { row.open = true; populateRow(row); }
@@ -560,7 +561,11 @@ window.HazzardDrugs = (() => {
           fragment.append(batch);
         }
       }
-      if(selectedID)prepareJump(batchFor.get(selectedID));
+      if(selectedID){
+        const target=batchFor.get(selectedID);
+        if(target)prepareJump(target);
+        else status.textContent='This medicine could not be found in the list. '+status.textContent;
+      }
       results.replaceChildren(fragment);
       if(selected&&!restoreDrug)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
     }

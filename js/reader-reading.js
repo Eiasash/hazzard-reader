@@ -2,7 +2,7 @@
 window.HazzardCreateReadingTools=host=>{
   const {
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
-    searchBlocks, manifestChapters, manifestLoaded, chapterSource, macroYield, harrisonLesson, questionScreenName,
+    searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
     readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, readerScroll,
     readerActions, readingResume, markColours, chapterMarkUnits,
@@ -87,9 +87,8 @@ function chapterNavigation(mcq){
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
   const findLabel=mcq?.active?'Find questions':'Find on this page';
   $('#findToggle').setAttribute('aria-label',findLabel);$('#findToggle').title=findLabel;
-  title.disabled=!chapter||!!copy.dataset.notLoaded;
-    if(!chapter||harrison||citation){delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);return;}
-   delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);
+  delete title.dataset.panel;title.disabled=true;title.setAttribute('aria-label',title.title);
+  if(!chapter||harrison||citation)return;
   const study=base==='law'?'laws':base==='articles'?'articles':base+'s',isStudy=cid==='articles'||cid!==base;
   const viaPractice=base==='articles'&&new URLSearchParams(location.search).get('via')==='practice';
   const views=base==='articles'?[[study,'Summary','']]:[[study,'Revision','revision'],[study,'Summary','full'],[base,'Book','']];
@@ -227,7 +226,7 @@ async function chapterArticle(id,yieldSteps=false,questionsOnly=false){
   if(!unknown){
     const actions=document.createElement('div');actions.className='home-actions';
     const retry=document.createElement('button');retry.type='button';retry.textContent='Retry chapter';
-    retry.onclick=()=>router.go(location.href,{force:true});
+    retry.onclick=()=>manifestLoaded?router.go(location.href,{force:true}):location.reload();
     actions.append(retry,home);article.append(title,message,actions);
   }else article.append(title,message,home);
   if(unknown&&navigator.onLine)fetch('manifest.json?check-newer=1',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(latest=>{
@@ -304,7 +303,6 @@ function* restoreHighlightSteps(){
       yield;
     }
     paintFlashcardMarks(host.copy);
-    refreshBookNumbers(saved,false);
     syncPointBadges(host.copy);
     host.syncedHighlightRaw=localStorage.getItem(host.highlightStorageKey);
   }catch{host.highlightLoadFailed=true}
@@ -359,7 +357,7 @@ function landOnMatch(target,block){
 
 async function revealSearch(payload,url){
   let target;try{target=JSON.parse(payload);}catch{return false;}
-  if(!target?.q||!target.excerpt)return false;
+  if(typeof target?.q!=='string'||!target.q||typeof target.excerpt!=='string'||!target.excerpt)return false;
   const root=host.copy;
   const expected=target.excerpt.toLowerCase(),query=target.q.toLowerCase();
   const offset=Number.isInteger(target.offset)?target.offset:expected.indexOf(query);
@@ -420,20 +418,14 @@ function bookGroup(ix,start){
   while(low<high){const mid=(low+high)>>>1;if(ix.sections[mid].offset<=start)low=mid+1;else high=mid;}
   return low?ix.sections[low-1].heading:null;
 }
-function refreshBookNumbers(saved){
-  if(!host.copy.querySelector('[data-mark-key][data-point]'))return false;
-  const byId=new Map(bookItems(saved).map(item=>[item.id,item]));
-  for(const marker of host.copy.querySelectorAll('[data-mark-key][data-point]')){
-    const item=byId.get(marker.dataset.markKey);
-    if(!item?.mark.number)continue;
-    marker.dataset.point=String(item.mark.number);
-  }
-  return false;
-}
-function placedBookItems(saved,ix=host.passages.bookTextIndex(),onlyNumbered=false){
-  const items=[];
+function placedBookItems(saved,ix=host.passages.bookTextIndex()){
+  // Only trust misses from this page's last paint of this exact store.
+  // A legacy range used a different index and still needs a lookup here.
+  const items=[],missing=saved._baseRaw===host.syncedHighlightRaw&&!host.highlightLoadFailed
+    ?new Set([...unplacedRanges,...host.highlightHistory.slice(saved.history?.length||0)]
+      .filter(mark=>mark.bookText===true).map(mark=>mark.id)):null;
   for(const item of bookItems(saved)){
-    if(onlyNumbered&&!item.mark.number)continue;
+    if(missing?.has(item.id))continue;
     const parts=item.kind==='marks'?unitParts(item.id):rangeMarks.get(item.id)?.spans;
     const nodes=parts?.filter(node=>host.copy.contains(node)&&!node.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),.exam-page-badge'));
     if(nodes?.length){
@@ -513,7 +505,7 @@ function writeBookChanges(changes){
     }
     throw error;
   }
-  resyncHighlights(false);
+  resyncHighlights();
   if(localStorage.getItem(HazzardFlashcardStore.KEY))HazzardFlashcardReading.askKeep(removedCards);
 }
 function undoBookChanges(changes){
@@ -655,7 +647,7 @@ function modifyMark(fields){
       const prior=host.noteDrafts.get(key)?.prior || structuredClone(mark);
       host.noteDrafts.set(key,{kind,id,storageKey,note:fields.note,prior,at:Date.now()});
       activeMark.mark={...mark,note:fields.note};
-      clearTimeout(host.pendingNoteTimer);host.pendingNoteTimer=setTimeout(flushPendingNote,200);
+      clearTimeout(host.pendingNoteTimer);host.pendingNoteTimer=setTimeout(saveHighlightNote,200);
       return;
     }
     if(kind==='answer'){
@@ -672,7 +664,7 @@ function modifyMark(fields){
       const prevItems=mark.number?pointItems():null;
       delete saved[kind][id];
       if(prevItems)renumberAfterPointRemoval(prevItems,id,'at');
-      writeHighlights(saved,targetKey);resyncHighlights(false);closeMark();
+      writeHighlights(saved,targetKey);resyncHighlights();closeMark();
       offerMarkUndo(undoBookChange(before,saved),'Highlight removed');return;
     }
     const before=(Object.hasOwn(fields,'colour')||Object.hasOwn(fields,'number'))?structuredClone(saved):null;
@@ -767,7 +759,10 @@ $('#pointRestart').onclick=()=>{
   }catch(e){flash(e.message);closeMark();}
 };
 noteField.oninput=()=>{modifyMark({note:noteField.value});};
-noteField.onblur=flushPendingNote;
+function saveHighlightNote(){
+  if(host.noteDrafts.size)HazzardStorage.withWriteLock(flushPendingNote).catch(()=>flushPendingNote());
+}
+noteField.onblur=saveHighlightNote;
 noteField.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();noteField.hidden=true;positionMarkBar();$('#markNoteToggle').focus();}};
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
@@ -798,28 +793,32 @@ installPointRail(document.querySelector('main'),editMark);
 stopStroke=bindReaderInput({
   state:readerInputState,
   main:document.querySelector('main'),wordAt:caretWord,paint:previewPen,edit:editMark,close:dismissMarkBar,
-  commit(stroke){
+  async commit(stroke){
     if(!stroke.range||!HazzardChapterContent.isProseRange(stroke.range))return;
-    const rect=stroke.range?.getBoundingClientRect?.();
-    host.lastStrokeClientY=rect?.bottom||stroke.y||null;
-    const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
-    if(stroke.book){createBook(stroke.range,tap);return;}
-    let openAnswer=null;
-    const wasErasing=host.erasing;
-    try{
-      if(wasErasing){
-        const result=HazzardAnswerHighlights.eraseRange(stroke.range);
-        if(result?.count&&typeof result.undo==='function'){
-          offerMarkUndo(result.undo,result.count===1?'1 highlight removed':result.count+' highlights removed');
+    const chapter=host.highlightStorageKey;
+    try{await HazzardStorage.withWriteLock(()=>{
+      if(!stroke.range.startContainer.isConnected||chapter!==host.highlightStorageKey)return;
+      const rect=stroke.range?.getBoundingClientRect?.();
+      host.lastStrokeClientY=rect?.bottom||stroke.y||null;
+      const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
+      if(stroke.book){createBook(stroke.range,tap);return;}
+      let openAnswer=null;
+      const wasErasing=host.erasing;
+      try{
+        if(wasErasing){
+          const result=HazzardAnswerHighlights.eraseRange(stroke.range);
+          if(result?.count&&typeof result.undo==='function'){
+            offerMarkUndo(result.undo,result.count===1?'1 highlight removed':result.count+' highlights removed');
+          }
+        }else{
+          const quote=HazzardAnswerHighlights.selection(stroke.range);
+          const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
+          if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
+          else if(result?.open)openAnswer=result;
         }
-      }else{
-        const quote=HazzardAnswerHighlights.selection(stroke.range);
-        const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
-        if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
-        else if(result?.open)openAnswer=result;
-      }
-    }catch(error){flash(error.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
-    if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
+      }catch(error){flash(error.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
+      if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
+    });}catch(error){flash(HazzardHealth.plain(error,'The highlight was not saved. Please try again.'));}
   },
   begin(event){
     const root=event.target.closest(readingText);
@@ -841,7 +840,7 @@ stopStroke=bindReaderInput({
 });
 }
 let inputBound=false;
-function resyncHighlights(persistOrder=true){
+function resyncHighlights(){
   if(!host.readingPage||host.copy.dataset.notLoaded)return;
   if(host.copy._mounting){host.copy._pendingResync=true;return;}
   if(host.copy.querySelector('[data-study-phrase]')){
@@ -852,7 +851,7 @@ function resyncHighlights(persistOrder=true){
   clearPointBadges(host.copy);
   for(const u of host.unitMap.values())if(u.marked){u.marked=false;u.colour=null;for(const p of u.parts)delete p.dataset.savedUnit;paintUnit(u)}
   for(const id of [...rangeMarks.keys()])host.passages.unwrapRange(id);
-  host.highlightLoadFailed=false;restoreHighlights(persistOrder);showEarlierText();
+  host.highlightLoadFailed=false;restoreHighlights();showEarlierText();
   if(Math.abs(readerScroll.scrollTop-prevY)>0.5)readerScroll.scrollTop=prevY;
   if(activeMark&&activeMark.kind!=='answer'){
     try{
@@ -866,16 +865,16 @@ function syncVisibleReaderState(forceResync=false){
   if(document.hidden)return;
   if(!host.readingPage||host.copy.dataset.notLoaded)return;
   const changed=localStorage.getItem(host.highlightStorageKey)!==host.syncedHighlightRaw;
-  if(forceResync||changed)resyncHighlights(false);
+  if(forceResync||changed)resyncHighlights();
 }
 addEventListener('pageshow',e=>{syncVisibleReaderState(e.persisted);});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncVisibleReaderState(false);});
 addEventListener('resume',()=>syncVisibleReaderState(false));
 addEventListener('focus',()=>syncVisibleReaderState(false));
 addEventListener('storage',e=>{
-  if(e.key===host.highlightStorageKey||(host.cid==='articles'&&e.key==='stage-a-highlights-v1:laws'))resyncHighlights(false);
+  if(e.key===host.highlightStorageKey||(host.cid==='articles'&&e.key==='stage-a-highlights-v1:laws'))resyncHighlights();
 });
-addEventListener('hazzard-highlight-recovered',e=>{if(e.detail===host.highlightStorageKey)resyncHighlights(false)});
+addEventListener('hazzard-highlight-recovered',e=>{if(e.detail===host.highlightStorageKey)resyncHighlights()});
 
 function disclosureBaseKey(d){
   if(!d||d.tagName!=='DETAILS')return null;
@@ -1211,7 +1210,7 @@ function goToPlace(p,exact=false){
 }
 
 async function landAtRoute(url,state,back,snap=null,reload=false){
-  const h=decodeURIComponent(url.hash.slice(1));let done=url.searchParams.get('chapterTop')==='1';
+  const h=routeAnchor(url);let done=url.searchParams.get('chapterTop')==='1';
    if(host.cid==='drugs'&&(url.searchParams.get('drug')||url.searchParams.get('drugSearch')))done=true;
    if(host.copy.hasAttribute('data-citation-lesson'))done=true;
   const savedReaderY=Number.isFinite(snap?.readerY)&&snap?.cid===host.cid?snap.readerY:(Number.isFinite(state?.hazzardReaderY)?state.hazzardReaderY:null);
@@ -1248,31 +1247,22 @@ async function landAtRoute(url,state,back,snap=null,reload=false){
     done=true;
   }
   else if(h.startsWith('hl-')){
-    const id=h.slice(3),savedParts=unitParts(id),rawParts=savedParts,cardId=url.searchParams.get('cardSource');
-    if(savedParts.length||(!cardId&&rawParts.length)){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);done=true;}
+    const id=h.slice(3),savedParts=unitParts(id),cardId=url.searchParams.get('cardSource');
+    if(savedParts.length){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(savedParts);},60);done=true;}
     else if(cardId){
       done=true;
       HazzardFlashcards.card?.(cardId).then(card=>{
         if(location.href!==url.href)return;
-        if(!rawParts.length&&cardId.startsWith('hl:')&&host.chapterReader.revealKeptPassage(card))return;
+        if(cardId.startsWith('hl:')&&host.chapterReader.revealKeptPassage(card))return;
         const pg=!host.cid.endsWith('s')&&card?.page?document.getElementById('p'+card.page):null;
-        if(rawParts.length&&pg){
-          const unitBlock=rawParts[0].closest('p,li,td,th');
-          const sameBlockAsPage=!!(unitBlock&&unitBlock===pg.closest('p,li,td,th'));
-          const markers=[...host.copy.querySelectorAll('.pg[data-page]')].filter(m=>m.compareDocumentPosition(rawParts[0])&Node.DOCUMENT_POSITION_FOLLOWING);
-          const unitPage=Number(markers.at(-1)?.dataset.page||0);
-          if(sameBlockAsPage||unitPage===Number(card.page)){setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);return;}
-        }else if(rawParts.length&&!pg){
-          setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);return;
-        }
         if(pg){setTimeout(()=>{if(location.href===url.href)landOnMatch(pg);},60);return;}
         const label=host.cid.endsWith('s')&&card?.studyReference?.label;
         if(label){
           const block=searchBlocks(host.copy).find(n=>searchText(n).toLowerCase().includes(label.toLowerCase()));
           if(block){setTimeout(()=>{if(location.href===url.href)landOnMatch(block);},60);return;}
         }
-        if(rawParts.length)setTimeout(()=>{if(location.href===url.href)showNotebookArrival(rawParts);},60);
-      }).catch(()=>{if(rawParts.length&&location.href===url.href)setTimeout(()=>showNotebookArrival(rawParts),60);});
+        flash('This saved passage is no longer available. The chapter is open.');
+      }).catch(()=>{if(location.href===url.href)flash('The saved passage could not load. Reconnect and try again.');});
     }
   }
   else if(h.startsWith('bm-')){const bm=readJSON(BOOKMARK_KEY,[]).find(b=>b.kind!=='table'&&String(b.at)===h.slice(3));if(bm){setTimeout(()=>{if(location.href===url.href)openNotebookBookmark(bm);},60);done=true}}
@@ -1324,6 +1314,10 @@ async function landAtRoute(url,state,back,snap=null,reload=false){
     }
   }
   if(!done){
+    const lesson=url.searchParams.get('lawCard');
+    const missing=lesson&&!document.getElementById('law-card-'+lesson);
+    if((url.hash||missing||url.searchParams.has('studyQ')||url.searchParams.has('studyP'))&&
+      !host.copy.dataset.notLoaded&&location.href===url.href)flash('The passage in this link could not be found.');
     const saved=savedChapterPlace(url);
     const p=host.copy.dataset.summaryMode&&savedPlaceMode(saved)!==host.copy.dataset.summaryMode?null:saved;
     if(host.cid==='drugs'){
@@ -1565,7 +1559,7 @@ async function loadArticle(id,force,isCurrent,superseded){
       });
     window.HazzardAbbrReady=target._abbrReady;
   }
-  if(host.copy._pendingResync){host.copy._pendingResync=false;resyncHighlights(false);}
+  if(host.copy._pendingResync){host.copy._pendingResync=false;resyncHighlights();}
   if(reading)HazzardFlashcardReading.prepare(host.copy,id,(button,scope)=>{host.requestedFlashcardScope=scope;openPanel('flashcards',button);});
   host.media?.measureTables();
   return reading&&!reusable;

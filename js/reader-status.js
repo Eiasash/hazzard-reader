@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v976', RELEASED = '24.12.2026';
+  const VERSION = 'v977', RELEASED = '24.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -74,7 +74,7 @@
     updateProgress.id = 'readerUpdateProgress'; updateProgress.hidden = true;
     updateProgress.setAttribute('role','status');
     document.body.append(updateButton, updateProgress);
-    const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
+    const detail = document.getElementById('releaseStatus');
     detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
     // Also prune at startup after a previously installed worker updates offline.
@@ -203,9 +203,6 @@
           download.setAttribute('aria-label',action==='Retry'?'Retry offline download':'Download for offline');
         }
       }
-      // Home already observes this element; keep one status source for both views.
-      if (legacy.textContent !== text) legacy.textContent = text;
-      setFlag(legacy, 'hidden', false);
     }
     function requestStatus() {
       const message={type:'HAZZARD_OFFLINE_STATUS'};
@@ -378,7 +375,7 @@
       if(!sw||!navigator.onLine||document.hidden||applying)return;
       if(reloadOnly()||rollover&&waiting()){
         // Never replace an answer screen or an editor under the reader.
-        if(document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]),#markBar:not([hidden]),#highlightEditor:not([hidden])')||
+        if(window.HazzardBusyReading?.()||document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]),#markBar:not([hidden])')||
            document.activeElement?.matches('input,textarea,[contenteditable=true]')){
           retryWhenVisible(5000);
           return;
@@ -490,7 +487,7 @@
       } catch (error) {
         HazzardHealth.error('update save',error);
         console.error('Update save failed:', error);
-        applying = false; applyPhase = ''; saveError = HazzardHealth.plain(error, 'Could not save before update.');
+        applying = false; applyPhase = ''; saveError = pull ? '' : HazzardHealth.plain(error, 'Could not save before update.');
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
         if(pull)throw error;
@@ -505,10 +502,15 @@
           activated = await new Promise((resolve, reject) => {
             const channel = typeof MessageChannel === 'function' ? new MessageChannel() : null;
             if (reloadWorker && !channel) { resolve(false); return; }
-            let settled = false;
+            let settled = false, timer;
+            const restartTimer=()=>{
+              clearTimeout(timer);
+              timer=setTimeout(()=>done(reject,Error('The update stopped responding. Tap Update to try again.')),60000);
+            };
             const done = (fn, arg) => {
               if (settled) return;
               settled = true;
+              clearTimeout(timer);
               worker.removeEventListener('statechange', changed);
               sw.removeEventListener('controllerchange', changed);
               channel?.port1.close();
@@ -518,6 +520,7 @@
               if(sw.controller===worker)done(resolve,true);
               else if(worker.state==='redundant')done(resolve,false);
             }
+            restartTimer();
             worker.addEventListener('statechange', changed);
             sw.addEventListener('controllerchange', changed);
             if(worker.state==='activating')return;
@@ -529,6 +532,7 @@
                 if (data.phase === 'skipped') {
                   done(resolve, false);
                 } else if (data.phase === 'downloading') {
+                  restartTimer();
                   applyPhase = 'downloading';
                   if (Number.isFinite(data.progress)) progress = data.progress;
                   if (data.error) console.warn('Waiting update incomplete; re-downloading:', data.error);

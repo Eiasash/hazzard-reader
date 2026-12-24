@@ -133,7 +133,7 @@ window.HazzardSearchTerms = (() => {
   }
 
   // The medicines' lookup, read once for the Medicines screen and for every search field.
-  let lookup,shown=[],names=[],printedAs=[],mixed=[],firsts=[],byFirst=new Map(),brands=new Map(),strict=new Map(),own=new Set();
+  let lookup,lookupFailed=false,shown=[],names=[],printedAs=[],mixed=[],firsts=[],byFirst=new Map(),brands=new Map(),strict=new Map(),own=new Set();
   // A brand counts alone, before a strength, before the form it comes in or before its maker, so blood or sodium names no medicine.
   const FORMS=new Set(('tablets caplets capsules injection syrup suspension solution drops cream gel emulgel ointment suppositories spray patch '+
     'dragees dispersible chewable modutab velotab flashtab diskus inhaler turbuhaler respimat ellipta maintena depot once '+
@@ -194,10 +194,15 @@ window.HazzardSearchTerms = (() => {
         }
         return first;
       });
+      lookupFailed=false;
       return rows;
-    }).catch(error => { lookup = null; throw error; });
+    }).catch(error => { lookup = null; lookupFailed=true; throw error; });
   }
-  // Search fields wait for the medicines' names, and work without them when the lookup cannot be read.
+  // A failed lookup leaves the typed places usable. The count tells the reader what is missing.
+  function resultLine(line,problems=[]){
+    const extra=lookupFailed?[...problems,'Medicine names unavailable. Reconnect and search again.']:problems;
+    return [line,...new Set(extra)].filter(Boolean).join(' ');
+  }
   const ready=()=>medicines().then(()=>true,()=>false);
   // The medicine a typed name stands for: its own name, then the brand most of its packs carry (the combination itself
   // before one of its ingredients). An ordinary word names one only alone or before a strength. One wrong letter is allowed
@@ -254,7 +259,8 @@ window.HazzardSearchTerms = (() => {
     const entry=named(span),found=[];
     if(entry?.loose)found.push(term(entry.name,{attached:hebrew(entry.name),loose:true,guess:entry.guess}));
     if(entry?.term)found.push(begins(entry.term,entry.loose?{loose:true,guess:entry.guess}:undefined));
-    return {entry,found:[...found,...generics(normalize(span),false)]};
+    const medicines=generics(normalize(span),false);
+    return {entry,found:[...found,...medicines],branded:medicines.length>0};
   }
   // A name printed with digits, hyphens or other marks between its letters (CHA₂DS₂-VASc, HAS-BLED, T-score), found by its
   // letters in the lower-case text. Typed digits must be printed; without them the marks between the letters may be digits
@@ -334,6 +340,7 @@ window.HazzardSearchTerms = (() => {
     // The typed words in their places: a run of words that is a listed name or a medicine keeps its other names beside it.
     // A listed Hebrew name typed letter for letter, and a medicine's Hebrew name, are also found with a letter attached in front.
     const slots=[];
+    let branded=false;
     for(let i=0;i<plain.length;){
       let size=Math.min(5,plain.length-i),known={found:[]};
       for(;size>1;size--){
@@ -341,6 +348,7 @@ window.HazzardSearchTerms = (() => {
         if(known.found.length||known.entry)break;
       }
       if(size===1)known=others(plain[i]);
+      branded ||= known.branded;
       const typed=plain.slice(i,i+size).join(' '),attached=hebrew(typed)&&(known.entry?!known.entry.loose:known.found.length>0);
       slots.push({typed,listed:!!known.entry,phrase:term(typed,{attached}),own:plain.slice(i,i+size).map(word=>term(word,{attached:attached&&size===1})),
         others:[...known.found,...(fixes?.get(slots.length)||[])],words:normalize(typed).split(' ').filter(Boolean)});
@@ -396,11 +404,18 @@ window.HazzardSearchTerms = (() => {
     }
     // A text can match only when it holds the first typed word or another name in its place.
     const probes=first?[plain[0],...[...first.others,...together].map(other=>other.joined?other.probe:other.all?other.all[0].text:other.text)]:[];
+    // Reject ordinary misses before allocating a lower-case copy of an entire paragraph. Probe only literal
+    // letters and digits. Dotted capital I expands when lower-cased, so leave it to the full matcher.
+    const leads=probes.map(probe=>probe.split(' ',1)[0]);
+    const quick=leads.length&&leads.every(word=>/^[a-z0-9\u05d0-\u05ea]{1,80}$/.test(word))
+      ?new RegExp(leads.join('|')+'|\u0130','iu'):null;
+    const possible=text=>!quick||quick.test(text);
+    const fragment=plain.length===1?term(literal):null;
     // Where a text matches, as whole words and in this order: the typed phrase; a certain other name for all of it; every
     // typed word; a likely other name for all of it; every typed word or another name in its place. Parts of words count
     // only on request, when nothing matches whole.
     function match(text,title=false,partial=true){
-      if(!text||!first)return null;
+      if(!text||!first||!possible(text))return null;
       const lower=text.toLowerCase();
       if(!probes.some(probe=>lower.includes(probe)))return null;
       const whole=needle=>occurrence(lower,text,needle,false);
@@ -446,7 +461,7 @@ window.HazzardSearchTerms = (() => {
       const hit=occurrence(lower,text,all,false,exactly)||any(sure)||plain.length>1&&each(false)||any(likely)||slots.length>1&&each(true);
       if(hit)return hit;
       if(!partial)return null;
-      if(plain.length===1)return occurrence(lower,text,term(literal),true);
+      if(fragment)return occurrence(lower,text,fragment,true);
       const hits=slots.flatMap(slot=>slot.own).map(word=>whole(word)||occurrence(lower,text,word,true));
       return hits.every(Boolean)?hits.find(found=>found.partial)||null:null;
     }
@@ -490,7 +505,8 @@ window.HazzardSearchTerms = (() => {
         }else if((printed.get(doubt.word)||0)<=2){
           const nearby=[],known=printed.has(doubt.word);
           let typing=false;
-          for(const [candidate,parts] of printed){
+          for(const candidate of printed.keys()){
+            const parts=printed.get(candidate);
             // The beginning of a word that three parts or more print, or letters that nothing prints alone and a printed
             // word holds (cillin in penicillin, preop in preoperative).
             if(candidate.length>doubt.word.length&&(parts>2&&candidate.startsWith(doubt.word)||!known&&candidate.includes(doubt.word))){typing=true;break;}
@@ -533,7 +549,7 @@ window.HazzardSearchTerms = (() => {
       if(whole.length)extra.set('all',whole);
       return extra.size?{...understood(query,extra),named:query.named||name||undefined}:compiled;
     }
-    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,keys,doubts,respelt};
+    const compiled={...query,rank,test:(source,alone)=>Number.isFinite(rank(source,alone)),match,possible,branded,keys,doubts,respelt};
     return compiled;
   }
   function compile(value) {
@@ -548,5 +564,5 @@ window.HazzardSearchTerms = (() => {
     const typed=ranked.some(row=>row.rank<=2);
     return ranked.filter(row=>!typed||row.rank<3).sort((a,b)=>a.rank-b.rank);
   }
-  return {normalize,prepare,compile,pick,named,medicines,medicine,ready};
+  return {normalize,prepare,compile,pick,named,medicines,medicine,ready,resultLine};
 })();

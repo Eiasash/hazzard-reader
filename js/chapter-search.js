@@ -5,6 +5,14 @@ let chapterRowsBuilt=false;
 function ensureChapterRows(){
   if(chapterRowsBuilt)return;
   chapterRowsBuilt=true;
+  if(!manifestChapters.length){
+    // The chapter list and its derived indexes are built together at startup.
+    const row=notebookElement('li','','The chapter list is unavailable. Reconnect and try again. ');
+    const retry=notebookElement('button','','Retry');
+    retry.type='button';retry.dataset.retry='';retry.onclick=()=>location.reload();
+    row.append(retry);$('#chapterRows').append(row);
+    return;
+  }
   const frag=document.createDocumentFragment();
   for(const entry of orderedChapters){
     const id=String(entry.number),li=document.createElement('li');li.className='library-row';
@@ -118,7 +126,7 @@ async function refreshLibraryMarks(){
     }
   }catch{for(const row of rows)row.querySelector('.library-status').textContent='Question history unavailable';}
 }
-let searchTicket=0,searchTimer;
+let searchTicket=0,searchTimer,previewGroups;
 const chapters=new Map(manifestChapters.map(entry=>[String(entry.number),entry]));
 // One index per searched collection (the reading pages, the questions): its parts, and the parts that hold each printed
 // word. The shared search terms say which words to look up; a candidate part still has to pass their matcher.
@@ -134,10 +142,11 @@ function searchIndex(read){
   const words=()=>printed ||= read('parts').then(({buckets})=>Promise.all(Array.from({length:buckets},(_,i)=>read('terms-'+i)))).then(groups=>{
     const map=new Map();
     for(const group of groups)for(const word in group)map.set(word,group[word]);
-    for(const [word,parts] of [...map]){
-      if(!/\d/.test(word))continue;
+    // Added runs contain no digits, so visiting them cannot yield another run.
+    map.forEach((parts,word)=>{
+      if(!/\d/.test(word))return;
       for(const run of word.match(/[a-z\u05d0-\u05ea]{2,}/g)||[])map.set(run,[...new Set([...(map.get(run)||[]),...parts])]);
-    }
+    });
     return map;
   }).catch(error=>{printed=null;throw error;});
   // The parts to read for the looked-up words. A plain word needs its own group of words only; a Hebrew word with its
@@ -157,7 +166,7 @@ function searchIndex(read){
           for(const i of lists[0])if(lists.every(list=>list.includes(i)))found.add(i);
         }
       }else if(key.stem&&map){
-        for(const [word,list] of map)if(word.startsWith(key.word))add(list);
+        map.forEach((list,word)=>{if(word.startsWith(key.word))add(list);});
       }else if(map)for(const word of [key.word,...(key.also||[])])add(map.get(word));
       else add(await holding(key.word));
     }
@@ -167,7 +176,7 @@ function searchIndex(read){
   async function inside(key){
     if(!key)return every();
     const found=new Set();
-    for(const [word,list] of await words())if(word.includes(key))for(const i of list)found.add(i);
+    (await words()).forEach((list,word)=>{if(word.includes(key))for(const i of list)found.add(i);});
     return [...found];
   }
   return {read,holding,words,parts,inside};
@@ -180,7 +189,7 @@ function printedWords(indexes){
   const id=indexes.length;
   if(!spread.has(id))spread.set(id,Promise.all(indexes.map(index=>index.words())).then(maps=>{
     const count=new Map();
-    for(const map of maps)for(const [word,parts] of map)count.set(word,(count.get(word)||0)+parts.length);
+    for(const map of maps)map.forEach((parts,word)=>count.set(word,(count.get(word)||0)+parts.length));
     return count;
   }).catch(error=>{spread.delete(id);throw error;}));
   return spread.get(id);
@@ -234,8 +243,7 @@ function libraryQuestionFilter(active){
 }
 function refreshQuestionMenus(){
   if(reader.currentView==='library'&&libraryQuestions?.state.unansweredOnly&&libraryQuestions.button.isConnected){
-    const groups=Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
-    searchChapters(groups);
+    searchChapters(libraryGroups());
   }
 }
 function setLibrarySearch({scopes=[]}){
@@ -247,11 +255,16 @@ function setLibrarySearch({scopes=[]}){
   }
 }
 setLibrarySearch({});
+function libraryGroups(){
+  const folds=$$('#chapterResults details[data-search-group]');
+  if(previewGroups&&!folds.some((fold,i)=>fold.open!==groupOpen(previewGroups.saved,fold.dataset.searchGroup,i)))return previewGroups.saved;
+  return {...previewGroups?.saved,...Object.fromEntries(folds.map(d=>[d.dataset.searchGroup,d.open]))};
+}
 function rememberLibrarySearch(includePosition=false){
   const query=$('#chapterSearch').value;
   const state=query.trim()?{query,scopes:librarySearch.scopes,at:Date.now()}:null;
   if(state&&includePosition){
-    state.groups=Object.fromEntries($$('#chapterResults details[data-search-group]').map(d=>[d.dataset.searchGroup,d.open]));
+    state.groups=libraryGroups();
     state.windowY=scrollY;state.listY=chapterListY;state.topBarHidden=reader.topBarHidden;
   }
   HazzardScreenResume.set('chapters',state);
@@ -274,6 +287,7 @@ $('#librarySearchScope').onclick=e=>{
   rememberLibrarySearch();
   searchChapters();
 };
+const groupOpen=(groups,key,index)=>groups?!!groups[key]:index===0;
 function renderLibraryHits(rows,host,groups){
     // Each render shows the whole current result: the early matches are replaced, never listed twice.
     host.replaceChildren();
@@ -301,7 +315,7 @@ function renderLibraryHits(rows,host,groups){
       summary.append(notebookElement('span','',hits[0].label),notebookElement('small','',hits.length.toLocaleString('en-GB')));
       summary.lastElementChild.setAttribute('aria-label',hits.length+' matches');
       fold.append(summary,list);
-      fold.open=groups?!!groups[key]:host.childElementCount<3;
+      fold.open=groupOpen(groups,key,host.childElementCount);
       const fill=()=>{
         if(!fold.open||list.childElementCount)return;
         const batch=document.createDocumentFragment();
@@ -319,7 +333,8 @@ function renderLibraryHits(rows,host,groups){
             snippet.textContent=text;
           }else{
             const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
-            snippet.dir=snippetDirection(text.slice(start,at+length));
+            // Include the words following a Latin medicine name in a Hebrew sentence.
+            snippet.dir=snippetDirection(text.slice(start,end));
             // Isolate context so bidi reordering cannot move the match behind the ellipsis.
             const before=notebookElement('bdi','',(start?'…':'')+text.slice(start,at));
             const after=notebookElement('bdi','',text.slice(at+length,end)+(end<text.length?'…':''));
@@ -355,7 +370,9 @@ function showLibrarySearch(active){
     if(reader.currentView==='library'&&!library.hasAttribute('data-searching'))restore();
   });
 }
- async function searchChapters(groups){
+async function searchChapters(groups){
+  if(groups&&!Object.keys(groups).length)groups=null;
+  previewGroups=null;
   clearTimeout(searchTimer);
   ensureChapterRows();
   const ticket=++searchTicket,input=$('#chapterSearch'),query=input.value.trim().replace(/\s+/g,' ');
@@ -367,7 +384,7 @@ function showLibrarySearch(active){
   status.hidden=!query;status.textContent=query?'Searching…':'';
   showLibrarySearch(!!query);
   if(!query)return;
-  const sections=chapterOnly?null:readingJSON('data/search-sections.json').catch(()=>({}));
+  const sections=chapterOnly?null:readingJSON('data/search-sections.json').catch(()=>null);
   await scripts(['chapter-content','search-terms']);
   if(ticket!==searchTicket)return;
    // What the reader typed with its other names, from the shared search terms: a listed name is known at once, a medicine
@@ -389,6 +406,7 @@ function showLibrarySearch(active){
      if(!found)return;
      if(!earlyMatchCount){
        earlyMatchCount=found;
+       previewGroups={saved:groups};
        renderLibraryHits(rows.filter(row=>!row.hit.partial).sort(compare),host,groups);
      }else if(found===countShown||performance.now()-countAt<150)return;
      countShown=found;countAt=performance.now();
@@ -440,23 +458,19 @@ function showLibrarySearch(active){
      const medicine=await HazzardSearchTerms.medicine(query,slip).catch(()=>null);
      if(medicine&&ticket===searchTicket)add({chapter:'drugs',label:'Medicines',text:medicine.label,titleMatch:true,hit:{at:0,length:medicine.label.length,exact:true,guess:slip?'spelling':undefined},heading:true,source:'Medicine',href:'?chapter=drugs&drug='+encodeURIComponent(medicine.id)});
    };
-   if(!chapterOnly&&!printed&&!scopes.length&&!rows.length){await addMedicine(false);if(ticket!==searchTicket)return;}
-   if(!chapterOnly)showFirstMatches();
    if(!chapterOnly){
-     // Let a title or clinical alias open immediately, even on a slow connection.
+     let waiting=true;
+     const names=HazzardSearchTerms.ready().then(ready=>{waiting=false;return ready;});
+     showFirstMatches();
      if(earlyMatchCount)await macroYield();
-     if(ticket!==searchTicket)return;
      const tasks=[],indexes=[readingIndex,...(wants('question')?[questionIndex]:[])];
-     const [testSections]=await Promise.all([sections,HazzardSearchTerms.ready()]);
+     const testSections=await sections;
+     if(!testSections)problems.push('Search sections unavailable. Reconnect and search again.');
      if(ticket!==searchTicket)return;
-     // The medicines' names are in: read the typed words again, then let a rare or marked word stand for its neighbours.
-     // A listed name found through another spelling opens its chapter too.
-     term=await spelt(HazzardSearchTerms.compile(query),indexes).catch(()=>HazzardSearchTerms.compile(query));
-     if(ticket!==searchTicket)return;
-     titles();
      function source(name,index,read,scan){
        const visited=new Set();
        const run=async partial=>{
+         if(!partial)visited.clear();
          const ids=await (partial?index.inside(term.keys[0]?.word):index.parts(term.keys));
          const consume=async()=>{
            let slice=performance.now();
@@ -477,13 +491,15 @@ function showLibrarySearch(active){
      }
      function scanChapter({entry,blocks,kinds,tables}){
        const id=String(entry.number),info=place(entry),summary=entry.kind==='study'||id==='articles';
-       const hasText=wants(summary?'summary':'book'),tests=testSections[id]||[];
+       const hasText=wants(summary?'summary':'book'),tests=testSections?.[id]||[];
        if(!hasText&&!wants('table')&&!tests.length)return;
-      const found=new Set(),tableByBlock=new Map(tables.filter(t=>t.caption).flatMap(t=>t.blocks.map(i=>[i,t]))),tableHits=new Map();
-      for(const [i,original] of blocks.entries()){
+      const found=new Set(),tableByBlock=new Map(),tableHits=new Map();
+      for(const table of tables)if(table.caption)for(const i of table.blocks)tableByBlock.set(i,table);
+      for(let i=0;i<blocks.length;i++){
+        const original=blocks[i];
         const kind=kinds[i],table=kind?.startsWith('table'),heading=kind==='heading'||kind==='table-title';
         if(kind==='link')continue;
-        const question=tests.some(([from,to])=>i>=from&&i<=to);
+        const question=tests.length&&tests.some(([from,to])=>i>=from&&i<=to);
         if(question?!wants('question'):!hasText&&!(table&&wants('table')))continue;
         const tableInfo=tableByBlock.get(i);
         const hit=match(original,heading);
@@ -498,7 +514,7 @@ function showLibrarySearch(active){
         found.add(text);
         const lo=Math.max(0,hit.at-65),hi=Math.min(original.length,hit.at+hit.length+100);
         const dest={q:hit.term,excerpt:original.slice(lo,hi),offset:hit.at-lo,partial:hit.partial};
-        const cleanedHit=match(text,heading);
+        const cleanedHit=text===original?hit:match(text,heading);
         add({...info,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
           source:table?'Table':question?'Question':summary?'Summary':'Book',
           href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest))});
@@ -525,7 +541,10 @@ function showLibrarySearch(active){
          for(const [item,choices] of HazzardMCQ.pick('menu',{rows,unansweredOnly,questionOf:row=>row[0]})){
            if(item.retired||!choices)continue;
            let best=null;
-           for(const value of [item.q,...choices,item.id]){
+           for(let i=-1;i<=choices.length;i++){
+             const value=i<0?item.q:i===choices.length?item.id:choices[i];
+             // A removed page label can join two parts of a word. Otherwise an absent probe stays absent.
+             if(!term.possible(value)&&!value.includes('('))continue;
              const text=cleanSearchSnippet(value),hit=match(text);
              // The text that prints the typed name itself comes before one that prints it with a letter attached in front.
              if(hit&&(!best||best.hit.partial&&!hit.partial||!hit.partial&&(hit.exact&&!best.hit.exact||!hit.guess&&(best.hit.guess||best.hit.attached&&!hit.attached))))best={text,hit};
@@ -539,6 +558,30 @@ function showLibrarySearch(active){
        });
      }
      const search=partial=>Promise.all(tasks.map(task=>task(partial)));
+     // Read the typed words while the medicine list is in flight. Reuse that pass unless a brand or another
+     // spelling actually changed the matcher. In that case the file owners already hold the downloaded parts.
+     const initial=waiting?rows.slice():null;
+     const direct=initial&&search(false);
+     const ready=await names;
+     if(ticket!==searchTicket)return;
+     const typed=HazzardSearchTerms.compile(query);
+     const complete=await spelt(typed,indexes).catch(()=>{
+       problems.push('Spelling suggestions unavailable. Reconnect and search again.');
+       return typed;
+     });
+     if(direct)await direct;
+     if(ticket!==searchTicket)return;
+     const reuse=direct&&!typed.branded&&complete===typed;
+     if(direct&&!reuse){
+       rows.length=0;seen.clear();initial.forEach(add);
+     }
+     if(ready&&!printed&&!scopes.length&&!(initial||rows).length){
+       await addMedicine(false);
+       if(ticket!==searchTicket)return;
+       showFirstMatches();
+     }
+     term=complete;
+     titles();
      const harrison=async()=>{
        if(!wants('book'))return;
        try{
@@ -551,7 +594,8 @@ function showLibrarySearch(active){
      };
      // Give the top matching book or question group the connection
      // first when the title did not already answer the query.
-     if(earlyMatchCount)await Promise.all([search(false),harrison()]);
+     if(reuse)await harrison();
+     else if(earlyMatchCount)await Promise.all([search(false),harrison()]);
      else{
        await search(false);
        if(ticket!==searchTicket)return;
@@ -559,34 +603,45 @@ function showLibrarySearch(active){
      }
      if(ticket!==searchTicket)return;
      // Nothing matches as typed: a medicine one letter away opens in Medicines. Nothing matches whole: parts of words count.
-     if(!scopes.length&&!rows.some(row=>!row.hit.partial&&!row.hit.guess))await addMedicine(true);
+     if(ready&&!scopes.length&&!rows.some(row=>!row.hit.partial&&!row.hit.guess))await addMedicine(true);
      if(ticket!==searchTicket)return;
      if(!rows.some(row=>!row.hit.partial))await search(true);
    }
   if(ticket!==searchTicket)return;
    rows.sort(compare);
    const whole=rows.filter(row=>!row.hit.partial),guessed=whole.filter(row=>row.hit.guess);
-   const opened=earlyMatchCount?Object.fromEntries([...host.querySelectorAll('details[data-search-group]')].map(fold=>[fold.dataset.searchGroup,fold.open])):null;
-   renderLibraryHits(whole.length?whole:rows,host,opened?{...groups,...opened}:groups);
+   // Keep an explicit fold choice or a restored visit. A provisional first hit may rank much lower once all parts arrive.
+   if(earlyMatchCount)groups=libraryGroups();
+   previewGroups=null;
+   renderLibraryHits(whole.length?whole:rows,host,groups);
   // The count says how many of the places were not found as typed: by another name, or with another spelling.
   const number=n=>n.toLocaleString('en-GB'),kinds=new Set(guessed.map(row=>row.hit.guess));
   const how=kinds.size>1?'by another name or spelling':kinds.has('name')?'by another name':'with another spelling';
   const count=(whole.length===1?'1 match':number(whole.length)+' matches')+
     (!guessed.length?'':guessed.length===whole.length?' '+how:' · '+number(guessed.length)+' '+how);
-  status.textContent=[whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.',...new Set(problems)].join(' ');
+  const result=whole.length?count:rows.length?'No exact matches - showing partial matches':'No matches.';
+  status.textContent=chapterOnly?result:HazzardSearchTerms.resultLine(result,problems);
 }
 // The reader is about to type: the shared search terms and the medicines' names are read beside the first letters.
 $('#chapterSearch').addEventListener('focus',()=>{
   scripts(['chapter-content','search-terms']).then(()=>HazzardSearchTerms.ready()).catch(()=>{});
 },{once:true});
+let lastInput=0;
 $('#chapterSearch').oninput=()=>{
-  ++searchTicket;clearTimeout(searchTimer);
+  ++searchTicket;clearTimeout(searchTimer);previewGroups=null;
   $('#chapterResults').replaceChildren();
   $('#chapterSearchStatus').hidden=true;
-  showLibrarySearch(!!$('#chapterSearch').value.trim());
+  const query=$('#chapterSearch').value.trim();
+  showLibrarySearch(!!query);
   rememberLibrarySearch();
-  searchTimer=setTimeout(searchChapters,65);
+  if(!query){lastInput=0;return;}
+  // A single letter can ask for nearly the whole book. Give the next keystroke a chance to cancel that
+  // request, then follow the reader's typing pace. A paste or quick typing keeps the short delay.
+  const now=performance.now(),gap=now-lastInput;
+  const delay=query.length===1?200:lastInput&&gap>=60&&gap<250?Math.min(250,gap+45):65;
+  lastInput=now;
+  searchTimer=setTimeout(searchChapters,delay);
 };
-  return {savedLibrary,routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
+  return {savedLibrary,libraryGroups,routeChapterSort,sortChapterRows,refreshLibraryMarks,get sort(){return chapterSort;},setLibrarySearch,searchChapters,refreshQuestionMenus,
     get options(){return librarySearch;},get listY(){return chapterListY;},set listY(y){chapterListY=y;}};
 };

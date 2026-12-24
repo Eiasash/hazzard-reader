@@ -21,11 +21,9 @@ window.HazzardSimulation = (() => {
       const load=async()=>{
         const ids=basicIds(sitting);
         const wanted=ids?questions({sitting,ids},all):all.filter(q=>q.t===sitting);
-        if(window.HazzardHomeSummary){
-          await HazzardLoadScript('js/question-data.js');
-          const rows=await HazzardQuestionData.sittingRows(sitting);
-          for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
-        }else await HazzardQuestionData.hydrate(wanted,{requireAll:true});
+        await HazzardLoadScript('js/question-data.js');
+        const rows=await HazzardQuestionData.sittingRows(sitting);
+        for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
       };
       sittingLoads.set(sitting,load().catch(e=>{sittingLoads.delete(sitting);throw e;}));
     }
@@ -50,7 +48,7 @@ window.HazzardSimulation = (() => {
       const incoming=HazzardMCQ.migrateValue(HazzardMCQ.KEY,{version:1,answers});
       HazzardStorage.setItem(HazzardMCQ.KEY,JSON.stringify(HazzardMCQ.mergeStore(normal,incoming)));
     }
-    for(const action of s.commit.logs||[])if(attempted.has(HazzardMCQ.currentId(action.id)))HazzardMCQ.appendLog(action);
+    HazzardMCQ.appendLog((s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id))));
     const reviewItems=Object.fromEntries(Object.entries(s.commit.review.items).filter(([id])=>attempted.has(HazzardMCQ.currentId(id))));
     if(Object.keys(reviewItems).length)HazzardReview.write(HazzardReview.merge(HazzardReview.read(),{...s.commit.review,items:reviewItems}));
     s.status='submitted';s.at=Math.max(Date.now(),s.at+1);v.at=s.at;
@@ -59,21 +57,26 @@ window.HazzardSimulation = (() => {
     return v;
   }
   async function submit(automatic=false,expectedAttempt=null){
-    let v=read(),s=v.session;
-    if(expectedAttempt&&s?.id!==expectedAttempt)return v;
-    if(!s||s.status!=='running')return finish(v);
-    const attempt=s.id,all=await bank();await loadSitting(s.sitting,all);
-    v=read();s=v.session;
-    if(!s||s.id!==attempt)return v;
-    if(s.status!=='running')return finish(v);
+    const prior=read(),attempt=prior.session;
+    if(!attempt||expectedAttempt&&attempt.id!==expectedAttempt)return prior;
+    let all;
+    if(attempt.status==='running'&&!attempt.pausedAt){
+      all=await bank();await loadSitting(attempt.sitting,all);
+    }
+    return HazzardStorage.withWriteLock(()=>commitSubmission(attempt.id,automatic,all));
+  }
+  function commitSubmission(id,automatic,all){
+    const v=read(),s=v.session;
+    if(s?.id!==id)return v;
+    if(s.status!=='running'||s.pausedAt||!all)return finish(v);
     const list=questions(s,all),now=Date.now(),ended=Math.min(now,s.deadline),normal=HazzardMCQ.readStore(),review=HazzardReview.read(),answerUpdates={};
     // Store only changed review records; preserve the user's daily batch/settings.
-    const reviewUpdates={...review,items:{}};const logs=[];
+    const reviewUpdates={...review,items:{}},logs=[],prior=HazzardMCQ.currentAnswers(normal.answers);
     let correct=0,total=0;
     list.forEach((q,i)=>{
       const id=s.ids[i],selected=s.answers[id]??null,at=Math.max(ended,(normal.answers[q.id]?.at||0)+1,(review.items[q.id]?.at||0)+1);
       answerUpdates[id]={selected,checked:selected!==null,at};
-      if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.id+':'+HazzardMCQ.currentId(id),ended);if(action){action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
+      if(selected!==null){const action=HazzardMCQ.logAction(q,'answer',s.id+':'+HazzardMCQ.currentId(id),ended,prior);if(action){action.entry[1]=review.items[q.id]?.unsure?'u':q.accepted.includes(selected)?'c':'w';logs.push(action);}}
       if(!scored(q,s.sitting))return;
       total++;const right=selected!==null&&q.accepted.includes(selected);if(selected!==null&&scoreAccepted(q,s.sitting).includes(selected))correct++;
       const previous=HazzardReview.withGradeTime(review.items[q.id],normal.answers[q.id]);
@@ -177,9 +180,9 @@ window.HazzardSimulation = (() => {
     function ensureRefs(){
       if(examRefs||loadingRefs||!window.HazzardEvidence?.references)return;
       loadingRefs=true;
-      const tocReq=window.HazzardHomeSummary&&window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext([],false).then(ctx=>ctx?.toc?.chapters||[]).catch(()=>[]):fetch('data/mcq/hazzard8e-toc.json').then(r=>r.ok?r.json():{chapters:[]}).then(t=>t.chapters||[]).catch(()=>[]);
-      const passagesReq=window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext([],false).then(ctx=>ctx?.evidence?.studyPassages||{}).catch(()=>({})):Promise.resolve({});
-      Promise.all([HazzardEvidence.references(),tocReq,passagesReq,HazzardEvidence.summaryPages()]).then(([data,chapters,passages,harrison])=>{examRefs=data;tocChapters=chapters;studyPassages=passages;harrisonSummaries=harrison;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
+      const context=HazzardStudyHome.reviewContext([],false).catch(()=>null);
+      Promise.all([HazzardEvidence.references(),context,HazzardEvidence.summaryPages()]).then(([data,ctx,harrison])=>{
+        examRefs=data;tocChapters=ctx?.toc?.chapters||[];studyPassages=ctx?.evidence?.studyPassages||{};harrisonSummaries=harrison;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
     }
     // A shortcut must lead to another slot. Count the current one in the
     // list and submission totals, but never offer it as its own next step.
@@ -210,17 +213,31 @@ window.HazzardSimulation = (() => {
         else window.HazzardLoadScript?.('js/law-cards.js').then(()=>{if(qEl.isConnected)window.HazzardLawCards?.questionLinks?.(qEl,q.id,q,false);}).catch(()=>{});
       }
     }
+    // Only Resume (on the paper or the Practice card) may restart a paused clock.
+    function resumePaper(v){
+      const s=v.session;
+      if(s?.status!=='running'||!s.pausedAt)return;
+      const elapsed=Math.max(0,Date.now()-s.pausedAt);
+      s.startedAt+=elapsed;s.deadline+=elapsed;delete s.pausedAt;
+      s.at=v.at=Math.max(Date.now(),v.at+1);write(v);
+    }
     async function load(){
       host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';
       try{
-        await HazzardMCQ.loadAliases();all=await bank();loaded=true;await check();
+        await HazzardMCQ.loadAliases();all=await bank();
+        if(lifetime.signal.aborted)return;
+        loaded=true;await check();
+        if(lifetime.signal.aborted)return;
         const v=read();
-        if(!linkedResult||!Object.hasOwn(v.history,linkedResult))linkedResult=null;
+        if(linkedResult&&!Object.hasOwn(v.history,linkedResult)){
+          error='This saved result could not be found on this device.';
+          linkedResult=null;
+        }
         archive=linkedResult&&linkedResult!==v.session?.id?storedSitting(linkedResult,v.history[linkedResult]):null;
         const session=viewed(v);
          const resume=place?.screen==='simulation'&&place.sessionId===(session?.id||null);
           if(linkedResult){HazzardRouter.ensureParent(HazzardSetComplete.EXAMS);setup=false;reviewing=false;}
-          else if(session?.status==='running'&&(!session.pausedAt||history.state?.resumePaused===session.pausedAt)){setup=false;reviewing=false;gridOpen=false;}
+          else if(session?.status==='running'&&(!session.pausedAt||history.state?.resumePaused===session.pausedAt)){if(!lifetime.signal.aborted)resumePaper(v);setup=false;reviewing=false;gridOpen=false;}
           else if(session?.status==='submitted'&&resumeView?.simulationResult===session.id){setup=false;reviewing=resumeView.reviewing===true;}
           else if(resume&&new URL(location.href).searchParams.has('practiceResume')){setup=!!place.setup;reviewing=!!place.reviewing;gridOpen=!!place.gridOpen;}
         if(resultPlace&&resultPlace.session===session?.id){reviewing=history.state?.hazzardExamReview===resultPlace.session;setup=false;}
@@ -346,6 +363,9 @@ window.HazzardSimulation = (() => {
       try{
         const v=read(),archived=linkedResult&&linkedResult!==v.session?.id&&!archive?v.history[linkedResult]:null;
         const s=archived?null:viewed(v);let html='';
+        if(s?.status==='running'&&s.pausedAt){
+          setup=true;reviewing=gridOpen=false;confirmAttempt=exitAttempt=null;
+        }
         if(s?.status!=='running'||s.id!==confirmAttempt)confirmAttempt=null;
         if(s?.status==='running'&&!setup)listBehind=s.id;
         // A paper this screen showed running is now scored (Finish exam or the deadline), or a scored paper's row was
@@ -371,10 +391,6 @@ window.HazzardSimulation = (() => {
           }
         }
         const wasTimed=host.hasAttribute('data-timed-exam');
-        if(s?.status==='running'&&s.pausedAt&&!setup){
-          const elapsed=Math.max(0,Date.now()-s.pausedAt);
-          s.startedAt+=elapsed;s.deadline+=elapsed;delete s.pausedAt;s.at=v.at=Math.max(Date.now(),v.at+1);write(v);
-        }
         displayedCrossouts=s?.crossed||{};
         if(s?.status==='running'&&!setup)host.dataset.timedExam=location.href;
         else delete host.dataset.timedExam;
@@ -477,7 +493,7 @@ window.HazzardSimulation = (() => {
       try{const s=read().session;if(s?.status!=='running')return;const left=Math.max(0,s.deadline-Date.now()),clock=host.querySelector('[data-sim-clock]'),warning=host.querySelector('[data-sim-warning]');if(clock)clock.textContent=elapsed(left);if(warning){warning.hidden=left>300000;warning.textContent=left?'5 minutes or less remaining. The exam will submit automatically.':'Time expired. Submitting…';}}catch{}
     }
     // Re-read before each edit so a stale tab cannot unlock a submitted attempt.
-    function edit(change,allowSubmitted=false){const v=read(),s=viewed(v);if(s&&s===archive){if(allowSubmitted)change(s);return;}if(!s)return;if(s.status==='running'&&Date.now()>=s.deadline){check();return;}if(s.status!=='running'&&!(allowSubmitted&&s.status==='submitted'))return;change(s);s.at=Math.max(Date.now(),s.at+1);v.at=s.at;write(v);}
+    function edit(change,allowSubmitted=false){const v=read(),s=viewed(v);if(s&&s===archive){if(allowSubmitted)change(s);return;}if(!s||s.status==='running'&&s.pausedAt)return;if(s.status==='running'&&Date.now()>=s.deadline){check();return;}if(s.status!=='running'&&!(allowSubmitted&&s.status==='submitted'))return;change(s);s.at=Math.max(Date.now(),s.at+1);v.at=s.at;write(v);}
     listen(window,'hazzard-saved-change',()=>{if(loaded){const y=host.scrollTop;render();host.scrollTop=y;}});
     listen(host,'change',e=>{
       if(e.target.name==='duration'&&e.target.validity.valid)
@@ -556,7 +572,7 @@ window.HazzardSimulation = (() => {
           if(historyOpen&&host.querySelector('.sim-history'))host.querySelector('.sim-history').open=true;
           host.scrollTop=y;return;
         }
-        else if(action==='resume'){setup=false;reviewing=false;const s=read().session;if(s?.status==='submitted')listBehind=s.id;await check();}
+        else if(action==='resume'){setup=false;reviewing=false;const v=read(),s=v.session;resumePaper(v);if(s?.status==='submitted')listBehind=s.id;await check();}
         else if(action==='practice-missed'){const ids=practiceIds(viewed(read()));if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
         else if(action==='papers'){HazzardRouter.leaveSet(HazzardSetComplete.EXAMS);return;}
         else if(action==='review'){enterReview(0);}

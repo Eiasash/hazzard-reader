@@ -226,14 +226,12 @@ window.HazzardSections = (() => {
     }
   }
 
-  function makeList(rows, existing = new Map(), copyLang = '') {
+  function makeList(rows, copyLang) {
     const flat = document.createDocumentFragment();
-    const chapterTitle=rows.find(row=>row.heading.tagName==='H1');
     const items = [];
     for (const row of rows) {
-      if(row===chapterTitle){existing.get(row.heading.id)?.remove();continue;}
-      const item = existing.get(row.heading.id) || document.createElement('li');
-      const button = item.querySelector('button') || document.createElement('button');
+      const item = document.createElement('li');
+      const button = document.createElement('button');
       const name = document.createElement('bdi');
       name.textContent = row.heading.id==='hams-8e'?"Ham's":row.title;
       const isHe = copyLang === 'he' || /^[^A-Za-z]*[\u05d0-\u05ea]/.test(row.title);
@@ -403,17 +401,13 @@ window.HazzardSections = (() => {
       const name = heading.cloneNode(true);
       name.querySelectorAll('[data-reader-metadata]').forEach(node => node.remove());
       const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
-      return {heading, level, title: level===1?name.textContent.trim():HazzardChapterContent.headingLabel(name.textContent.trim(),chapter)};
+      return {heading, level, title: HazzardChapterContent.headingLabel(name.textContent.trim(),chapter)};
     });
     const list = pane.querySelector('.rows');
-    const existing = new Map();
-    for (const button of list.querySelectorAll('button[data-jump]')) {
-      if (targets.has(button.dataset.jump)) existing.set(button.dataset.jump, button.closest('li'));
-    }
     loadGroupState(chapter, title);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
-    picker.append(makeList(rows, existing, copy.lang));
+    picker.append(makeList(rows,copy.lang));
     picker.addEventListener('click', toggleGroup);
     list.before(picker);
 
@@ -537,7 +531,7 @@ window.HazzardSections = (() => {
         label.id='readerSectionOutlineTitle';
         label.textContent='Sections';
         outline.setAttribute('aria-labelledby',label.id);
-        links.append(makeList(rows,new Map(),copy.lang));
+        links.append(makeList(rows,copy.lang));
         applyGroups(links);
         links.addEventListener('click',toggleGroup);
         const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';

@@ -1,12 +1,8 @@
 /* Reading presentation. Original passages, test prompts and mark units stay in the DOM. */
 window.HazzardReading = (() => {
-  const clean=text=>String(text||'').replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+/g,' ').trim();
+  const clean=text=>HazzardChapterContent.layoutText(text);
   const rtl=node=>node.closest('[dir]')?.dir==='rtl'||HazzardChapterContent.textDir(clean(node.textContent))==='rtl';
-  function meta(tag,cls,text){
-    const e=document.createElement(tag);e.className=cls;e.dataset.readerMetadata='reading-layout';e.dir='auto';
-    if(text!==undefined)e.textContent=text;
-    return e;
-  }
+  const meta=(tag,cls,text)=>HazzardChapterContent.layoutElement(tag,cls,text);
   function makeLink(label,href,cls){
     const a=meta('a',cls,label);a.href=href;
     if(a.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer';}
@@ -201,134 +197,6 @@ window.HazzardReading = (() => {
       cite.classList.add('reading-source-former');
     }
   }
-  // Remove only the typography belonging to relocated citations. A snapshot of the
-  // inline text lets a space, preposition and citation live in different mark spans.
-  function cleanSourceGaps(root){
-    const selector='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.study-current-practice,.reader-guidance';
-    const blocks=new Set();
-    for(const source of root.querySelectorAll('.reading-source-former')){
-      if(!HazzardChapterContent.isProseNode(source))continue;
-      const block=source.closest(selector);
-      if(block&&(block===root||root.contains(block)))blocks.add(block);
-    }
-    for(const block of blocks)cleanBlock(block,selector);
-  }
-  function cleanBlock(block,selector){
-    const bare='\ue000',aside='\ue001',boundary='\ue002';
-    const chars=[],locations=[],sourceNodes=new Map(),hidden=new Set(),walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
-    let lastSource=null;
-    for(let node;node=walker.nextNode();){
-      const el=node.parentElement;
-      if(!HazzardChapterContent.isProseNode(el)||el.closest(selector)!==block){if(chars.at(-1)!==boundary){chars.push(boundary);locations.push(null);}lastSource=null;continue;}
-      const source=el.closest('.reading-source-former');
-      if(source){
-        if(source!==lastSource){
-          const literal=clean(source.textContent);
-          if(literal){sourceNodes.set(chars.length,source);chars.push(/^[([]/.test(literal)?aside:bare);locations.push(null);}
-        }
-        lastSource=source;continue;
-      }
-      if(el.closest('.reading-cite-gap,[hidden],.sr-only,.reading-section-footer,.reading-tested-former,button,script,style'))continue;
-      lastSource=null;
-      for(let i=0;i<node.length;i++){
-        if(/[\u200c-\u200f\u2060\ufeff]/u.test(node.data[i]))continue;
-        chars.push(node.data[i]);locations.push([node,i]);
-      }
-    }
-    function view(withSources){
-      const positions=[];let text='';
-      for(let i=0;i<chars.length;i++){
-        if(hidden.has(i)||!withSources&&(chars[i]===bare||chars[i]===aside))continue;
-        text+=chars[i];positions.push(i);
-      }
-      return {text,positions};
-    }
-    function erase(v,from,to){
-      for(let j=from;j<to;j++){const i=v.positions[j];if(locations[i])hidden.add(i);}
-    }
-    function eraseMatches(v,pattern,filter=()=>true){
-      for(const m of v.text.matchAll(pattern))if(filter(m,v.text))erase(v,m.index,m.index+m[0].length);
-    }
-    // A bare printed page is the object of "on p. 890"; in "pass on (p. 890)"
-    // the preposition belongs to the sentence and the bracketed citation stands alone.
-    let v=view(true);
-    let addedSubject=false;
-    for(const [offset,source] of sourceNodes){
-      const edition=clean(source.textContent).match(/^(Harrison|Hazzard|Ham[’']s)\b/i);
-      const at=v.positions.indexOf(offset);
-      if(!edition||chars[offset]!==bare||at<0||source.dataset.readingSubject||source.parentElement.closest('.reading-source-former'))continue;
-      const before=v.text.slice(Math.max(0,at-90),at),after=v.text.slice(at+1,at+100);
-      // In edition comparisons the *name* is teaching: "fourfold in Hazzard;
-      // Harrison: threefold". Strip the edition locator, retain the attribution.
-      if(!(/\b(?:in|by|from|according to|per)\s*$/i.test(before)||/^\s*(?::\s*[\p{L}\p{N}]|(?:gives?|prints?|describes?|reports?)\b)/iu.test(after)))continue;
-      if(source.nextElementSibling?.matches('.reading-attribution')||source.previousSibling?.classList?.contains('reading-attribution'))continue;
-      const name=edition[1],estimate=/\b(?:thousand|million|billion)\s+in\s*$/i.test(before);
-      source.before(meta('span','reading-attribution',name+(estimate?'’s estimate':'')));
-      source.dataset.readingSubject='1';addedSubject=true;
-    }
-    if(addedSubject){cleanBlock(block,selector);return;}
-    v=view(true);
-    eraseMatches(v,/\b(?:(?:as\s+)?(?:shown|illustrated|outlined|detailed|listed|described|noted|reported)\s+(?:on|in)|(?:according|refer)\s+to|see(?:\s+also)?|cf\.?|(?:on|in|at|from|per))\s*(?=\ue000)/gi);
-    v=view(true);
-    // A reference can be the subject of a clinical assertion. Keep its role when its locator moves.
-    for(const m of v.text.matchAll(/\ue000(?=\s*(?:gives?|says?|prints?|lists?|states?|recommends?|reports?|shows?|describes?|uses?|sets?|defines?|compares?)\b)/gi)){
-      const source=sourceNodes.get(v.positions[m.index]);
-      const left=v.text.slice(0,m.index).replace(/[\ue000\ue001]/g,'').trimEnd();
-      if(!source||source.nextElementSibling?.classList.contains('reading-attribution')||!/(?:^|[.!?;:(\[—–]|\bwhile|\bwhereas|\bbut)\s*$/i.test(left))continue;
-      const label=clean(source.textContent),noun=/^table/i.test(label)?'table':/^fig/i.test(label)?'figure':
-        /^(?:Harrison|Hazzard|Ham[’'])/i.test(label)?'textbook':'source';
-      const subject=(!left||/[.!?]$/.test(left)?'The ':'the ')+noun;
-      if(!source.dataset.readingSubject){
-        source.after(meta('span','reading-attribution',' '+subject+' '));
-        source.dataset.readingSubject='1';addedSubject=true;
-      }
-    }
-    if(addedSubject){cleanBlock(block,selector);return;}
-    const stack=[];
-    for(let i=0;i<v.text.length;i++){
-      const c=v.text[i];
-      if(c==='('||c==='['){stack.push(i);continue;}
-      if(c===boundary){stack.length=0;continue;}
-      if(c!==')'&&c!==']'||!stack.length)continue;
-      const j=stack.pop(),body=v.text.slice(j+1,i);
-      if(!/[\ue000\ue001]/.test(body))continue;
-      const residue=body.replace(/[\ue000\ue001]/g,'').replace(/\b(?:see|also|and|or|cf|fig(?:ure)?s?|tables?|pp?|pages?|chapter|section)\b/gi,'');
-      if(/^[\s,;:.·–—()[\]-]*$/.test(residue))erase(v,j,i+1);
-    }
-    v=view(true);
-    // Punctuation before the first fact or after the last fact in a mixed citation bracket.
-    for(const m of v.text.matchAll(/([([])\s*(?:[\ue000\ue001]\s*[,;·:]\s*)+/g))erase(v,m.index+1,m.index+m[0].length);
-    for(const m of v.text.matchAll(/[,;·]\s*(?:(?:and|or)\s+)?(?:[\ue000\ue001][\s,;·]*)+(?=[)\]])/gi))erase(v,m.index,m.index+m[0].length);
-    eraseMatches(v,/\s+[—–·]\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*(?:[.,;:)\]]|$))/g);
-    eraseMatches(v,/,\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*\.(?:\s|$))/g);
-    // Two neighbouring references may have comma, dash or conjunction separators in separate nodes.
-    for(const m of v.text.matchAll(/(?<=[\ue000\ue001])\s*(?:[,;·–—-]\s*)?(?:and\s+|or\s+)?(?=[\ue000\ue001])/gi))erase(v,m.index,m.index+m[0].length);
-    v=view(false);
-    // A removed reference may already have been hidden inside a nested emphasis or abbreviation span.
-    eraseMatches(v,/(?<=[(\[])[ \t\u00a0,;:·]+(?=[^\s])/g);
-    eraseMatches(v,/[;,·][ \t\u00a0]*(?=[)\]])/g);
-    v=view(false);
-    eraseMatches(v,/[ \t\u00a0]+(?=[.,;:!?)\]])/g,(m,t)=>{
-      const next=t.slice(m.index+m[0].length);
-      return !/^\.\d/.test(next); // Don't turn "dose .5 mg" into "dose.5 mg".
-    });
-    eraseMatches(v,/(?<=[(\[])[ \t\u00a0]+/g);
-    eraseMatches(v,/(?<=[ \t\u00a0])[ \t\u00a0]+/g);
-    // Original characters stay in their original units for saved quotations.
-    const byNode=new Map();
-    for(const i of hidden){const [node,offset]=locations[i];if(!byNode.has(node))byNode.set(node,[]);byNode.get(node).push(offset);}
-    for(const [node,offsets] of byNode){
-      const spans=[];
-      for(const offset of offsets.sort((a,b)=>a-b)){
-        const last=spans.at(-1);if(last&&last[1]===offset)last[1]++;else spans.push([offset,offset+1]);
-      }
-      for(const [start,end] of spans.reverse()){
-        if(end<node.length)node.splitText(end);
-        const removed=start?node.splitText(start):node,wrap=document.createElement('span');
-        wrap.className='reading-cite-gap';wrap.hidden=true;removed.before(wrap);wrap.append(removed);
-      }
-    }
-  }
   const sourceLine=/^(?:Sources?|References?|מקור(?:ות)?)\s*:/iu;
   const tested=/^(?:Tested|Asked|נשאל(?:ו)?)\s*:/i;
   function askedYears(text){
@@ -443,7 +311,7 @@ window.HazzardReading = (() => {
         HazzardChapterContent.withoutCitationAsides(prose,text=>addSource(sources,text));
         for(const cells of chart)if(cells.length===3)addSource(sources,cells[2]);
       }
-      if(node.querySelector('.reading-source-former'))cleanSourceGaps(node);
+      if(node.querySelector('.reading-source-former'))HazzardChapterContent.cleanSourceGaps(node);
     }
     for(const fold of folds){
       for(const a of fold.querySelectorAll('a[href]')){
@@ -700,7 +568,7 @@ window.HazzardReading = (() => {
       fallback.dataset.readingQuickOnly='1';
       copy.append(fallback);
     }
-    cleanSourceGaps(copy);
+    HazzardChapterContent.cleanSourceGaps(copy);
   }
   function mode(copy,want){
     const value=want?'quick':'full';
@@ -932,7 +800,7 @@ window.HazzardReading = (() => {
           if(linked.length)labelAsked(link,linked,byId);
         }).catch(()=>{});
       }
-      cleanSourceGaps(copy);
+      HazzardChapterContent.cleanSourceGaps(copy);
     }
     sourceSections(copy);
     for(const part of copy.querySelectorAll('.law-lesson,details:not(.reading-table,.reading-sources,.law-sources,.clinical-sources,.read-references)')){
@@ -1072,7 +940,7 @@ window.HazzardReading = (() => {
       arrangeSources(final);
       copy.append(final);
     }
-    cleanSourceGaps(copy);
+    HazzardChapterContent.cleanSourceGaps(copy);
   }
-  return {arrange,mode,finish,prepareBook,prepareLawSources,finishSources,cleanSourceGaps,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,limitBold,disclosure};
+  return {arrange,mode,finish,prepareBook,prepareLawSources,finishSources,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,limitBold,disclosure};
 })();

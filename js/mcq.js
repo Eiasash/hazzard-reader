@@ -5,18 +5,22 @@ window.HazzardMCQ = (() => {
   const isProseRange=(...args)=>HazzardChapterContent.isProseRange(...args);
   const proseWalker=(...args)=>HazzardChapterContent.proseWalker(...args);
   // The attempt keeps its existing device-local cross-out records.
-  function crossouts(scope){
+  function crossouts(scope,previousRoute){
     const key='hazzard-attempt-crossouts-v1';
+    const previous=previousRoute&&HazzardScreenResume.get(previousRoute,key);
     let active,options={};
     function load(){
       active=scope();
       options=HazzardScreenResume.get(active,key)||{};
     }
     return {
-      has(id,index){if(active!==scope())load();return !!options[id]?.[index];},
+      has(id,index){if(active!==scope())load();return !!(options[id]??previous?.[id])?.[index];},
       toggle(id,index){
         active=scope();
-        options=HazzardScreenResume.update(key,active,40,state=>({...state,[id]:{...state[id],[index]:!state[id]?.[index]}}));
+        options=HazzardScreenResume.update(key,active,40,state=>{
+          const existing=state[id]??previous?.[id];
+          return {...state,[id]:{...existing,[index]:!existing?.[index]}};
+        });
         return options[id][index];
       },
       clear(){load();if(!Object.keys(options).length)return;try{options=HazzardScreenResume.update(key,active,40,()=>({}));}catch{}}
@@ -251,7 +255,7 @@ window.HazzardMCQ = (() => {
     const batch=session?.run?resetReviewBatch(session):HazzardReview.todayBatch(pool);
     if(batch.extra)return {...batch,ids:[],position:0,extra:false};
     // A saved batch can predate a syllabus change. Keep its storage untouched.
-    const live=new Set(pool.map(q=>q.id));
+    const live=new Set(HazzardReview.currentPool(pool).map(q=>q.id));
     return {...batch,ids:batch.ids.filter(id=>live.has(currentId(id)))};
   }
   function revisionMessage(message){
@@ -271,27 +275,30 @@ window.HazzardMCQ = (() => {
     }catch{return '';}
   }
   function revisionStatus(){return (revisionNotice?'<p class="meta mcq-revision-status" role="status">'+escape(revisionNotice)+(revisionUndo?' <button data-revision="undo">Undo</button>':'')+'</p>':'');}
-  document.addEventListener('click',event=>{
+  function changeRevision(button){
+    const kind=button.dataset.revision;
+    if(kind==='undo'&&revisionUndo?.review){
+      if(!HazzardReview.restore(revisionUndo.review))throw Error('Reviews changed in another tab.');
+      revisionUndo=null;revisionMessage('Change undone.');
+    }else if(kind==='review'){
+      // Remove from reviews: the question leaves the reviews; its answers and marks stay.
+      const undo=HazzardReview.remove(button.dataset.revisionIds.split(','),reviewCatalog);
+      revisionUndo=undo&&{review:undo};revisionMessage(undo?'Removed from reviews.':'Not in your reviews.');
+    }else if(kind==='undo'){
+      if(!revisionUndo)return;
+      const value=readSaved(),{kind,previous,at}=revisionUndo;
+      if(previous.some(([id])=>value[kind][id]?.at!==at))throw Error('Saved items changed in another tab.');
+      const now=Math.max(Date.now(),at+1);for(const[id,saved]of previous)value[kind][id]={saved,at:now};
+      HazzardStorage.setItem(SAVED_KEY,JSON.stringify(value));revisionUndo=null;revisionMessage('Change undone.');
+    }else{
+      const ids=button.dataset.revisionIds.split(','),value=readSaved();
+      setSaved(kind,ids,button.hasAttribute('data-revision-remove')?false:!ids.every(id=>kind==='questions'?isSaved(id,value.questions,HazzardReview.read().items):value[kind][id]?.saved),!(kind==='questions'&&button.closest('.mcq-page')?.querySelector('.mcq-options')));
+    }
+  }
+  document.addEventListener('click',async event=>{
     const button=event.target.closest('[data-revision]');if(!button||button.disabled)return;
     try{
-      const kind=button.dataset.revision;
-      if(kind==='undo'&&revisionUndo?.review){
-        if(!HazzardReview.restore(revisionUndo.review))throw Error('Reviews changed in another tab.');
-        revisionUndo=null;revisionMessage('Change undone.');
-      }else if(kind==='review'){
-        // Remove from reviews: the question leaves the reviews; its answers and marks stay.
-        const undo=HazzardReview.remove(button.dataset.revisionIds.split(','),reviewCatalog);
-        revisionUndo=undo&&{review:undo};revisionMessage(undo?'Removed from reviews.':'Not in your reviews.');
-      }else if(kind==='undo'){
-        if(!revisionUndo)return;
-        const value=readSaved(),{kind,previous,at}=revisionUndo;
-        if(previous.some(([id])=>value[kind][id]?.at!==at))throw Error('Saved items changed in another tab.');
-        const now=Math.max(Date.now(),at+1);for(const[id,saved]of previous)value[kind][id]={saved,at:now};
-        HazzardStorage.setItem(SAVED_KEY,JSON.stringify(value));revisionUndo=null;revisionMessage('Change undone.');
-      }else{
-        const ids=button.dataset.revisionIds.split(','),value=readSaved();
-        setSaved(kind,ids,button.hasAttribute('data-revision-remove')?false:!ids.every(id=>kind==='questions'?isSaved(id,value.questions,HazzardReview.read().items):value[kind][id]?.saved),!(kind==='questions'&&button.closest('.mcq-page')?.querySelector('.mcq-options')));
-      }
+      await HazzardStorage.withWriteLock(()=>changeRevision(button));
     }catch(error){revisionUndo=null;revisionMessage('Could not save revision changes. '+error.message);}
     const host=button.closest('.mcq-page')?.parentElement,kind=button.dataset.revision;
     dispatchEvent(new Event('hazzard-saved-change'));
@@ -343,15 +350,15 @@ window.HazzardMCQ = (() => {
   function readBad(){const value=HazzardStorage.readProtected(BAD_KEY,emptyBad);if(!validBad(value))throw Error('Unavailable store: '+BAD_KEY);return mergeBad(emptyBad(),value);}
   function badItems(){try{return readBad().items;}catch{return {};}}
   function bad(id){return !!badItems()[currentId(id)]?.bad;}
-  function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now()){
+  function logAction(q,kind='answer',eventId=crypto.randomUUID(),at=Date.now(),prior){
     if(kind==='answer'&&!eventId.includes(':'))eventId='outside:'+eventId;
-    try{const before=currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers)[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&!(before?.checked===true&&Number.isInteger(before.selected))?1:0,eventId,kind,false]};}catch{return null;}
+    try{const before=(prior??currentAnswers(rawValue(KEY,validStore,()=>({version:1,answers:{}})).answers))[currentId(q.id)];return {id:currentId(q.id),entry:[Math.floor(at/60000),'u',kind==='answer'&&(!before?.checked||!Number.isInteger(before.selected)||HazzardChanged.rewritten(q,before))?1:0,eventId,kind,false]};}catch{return null;}
   }
   function appendLog(action){
-    if(!action)return;
+    if(!action||Array.isArray(action)&&!action.length)return;
     if(HazzardStorage.blocked(LOG_KEY))throw Error('Attempt history is unreadable.');
     const value=rawValue(LOG_KEY,validLog,emptyLog),incoming=emptyLog();
-    incoming.items[action.id]=[action.entry];
+    for(const {id,entry} of Array.isArray(action)?action:[action])(incoming.items[id]||=[]).push(entry);
     HazzardStorage.setItem(LOG_KEY,JSON.stringify(mergeLog(value,incoming)));
   }
   function rollbackAnswer(previousValues,error){
@@ -483,10 +490,58 @@ window.HazzardMCQ = (() => {
     if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
   }
-  // The same order wherever the question opens, so a remembered letter stays right. A full past paper keeps the printed order.
+  // Compare values, never the rendered letter. The returned permutation still
+  // points into the published choices, including on a resumed test or review.
+  const durationMinutes={minute:1,hour:60,day:1440,week:10080};
+  function numericChoices(choices,order,past){
+    if(!choices.every(text=>/\d/.test(text)))return null;
+    const rows=choices.map(raw=>{
+      const text=raw.replace(/[\u200e\u200f\u2060]/g,'').trim().replace(/\s+/g,' ').toLowerCase();
+      const values=[];
+      const frame=text.replace(/(?:(?<![\d%])[−-])?\d+(?:,\d{3})*(?:\.\d+)?/g,token=>{
+        values.push(Number(token.replaceAll(',','').replace('−','-')));
+        return '#';
+      });
+      return {frame,values};
+    });
+    if(!rows.every(r=>r.frame===rows[0].frame)){
+      // Mixed durations are comparable even when the unit changes. A
+      // calendar month need not be 30 days. Leave overlapping bounds alone.
+      const units=rows.map(r=>r.frame.match(/^(in )?# (minute|hour|day|week|month|year)s?$/));
+      if(units.every(match=>match&&match[1]===units[0][1])){
+        const periods=rows.map(({values:[n]},i)=>{
+          const unit=units[i][2],minutes=durationMinutes[unit];
+          if(minutes)return [n*minutes,n*minutes];
+          const months=unit==='year'?12*n:n;
+          return [months*28*1440,months*31*1440];
+        });
+        if(past)return order;
+        const ranked=order.slice().sort((a,b)=>periods[a][0]-periods[b][0]);
+        return ranked.some((id,i)=>i&&periods[ranked[i-1]][1]>periods[id][0])?order:ranked;
+      }
+      // Bare numbers, limits and ranges may share a unit printed only once.
+      // Compound ages and mixed bounds need the supplied order when ambiguous.
+      const measures=rows.map(r=>r.frame.match(/^(?:(?:פחות מ|מעל|עד|מתחת ל|כ|below|above|under|over|up to)\s*[-־]?\s*|[~<>≤≥]\s*)?#\s*%?(?:\s*(?:to|עד|[-–])\s*#\s*%?)?\s*(גרם\/ק"ג|שעות|ימים|חודשים|שנים|mg|kg|g|ml|mm hg)?$/u));
+      if(!measures.every(Boolean)){
+        if(rows.every(r=>r.frame==='#'||r.frame==='# ו־# חודשים'))return order;
+        return null;
+      }
+      if(new Set(measures.map(m=>m[1])).size>1||rows.some(r=>/^(?:פחות|מעל|עד|מתחת|below|above|under|over|up to|[<>≤≥])/.test(r.frame)))return order;
+    }
+    if(past||rows.some(r=>!r.values.every(Number.isFinite)))return order;
+    return order.sort((a,b)=>{
+      const left=rows[a].values,right=rows[b].values;
+      for(let i=0;i<Math.min(left.length,right.length);i++)if(left[i]!==right[i])return left[i]-right[i];
+      return 0;
+    });
+  }
+  // The same order wherever the question opens. A full past paper keeps the printed order.
   function optionOrder(q){
     const order=q.o.map((_,i)=>i);
-    if((q.kind==='past'?!shufflePastOptions:q.sourceType!=='Hazzard practice')||q.sourceOptionOrder||linkedOptions(q))return order;
+    if(q.sourceOptionOrder||linkedOptions(q)||q.kind==='past'&&!shufflePastOptions)return order;
+    const numeric=numericChoices(q.o,order,q.kind==='past');
+    if(numeric)return numeric;
+    if(q.kind!=='past'&&q.sourceType!=='Hazzard practice')return order;
     let seed=2166136261;
     for(const c of q.id)seed=Math.imul(seed^c.charCodeAt(0),16777619)>>>0;
     for(let i=order.length-1;i>0;i--){
@@ -628,6 +683,11 @@ window.HazzardMCQ = (() => {
     return left>0?{at,left}:null;
   }
   const testAnswerCount=paper=>Object.values(paper.answers).filter(a=>a.selected!=null).length;
+  // Pause adjusts the timer's start, never the sitting's startedAt.
+  // A retry can contain exactly the same questions as the original test.
+  function samePaper(a,b){
+    return !!(a&&b&&a.startedAt===b.startedAt&&a.ids.length===b.ids.length&&a.ids.every((id,i)=>id===b.ids[i]));
+  }
   function mergePaperAnswers(a={},b={}){
     const out={...a};
     for(const [id,ans] of Object.entries(b)){
@@ -638,28 +698,25 @@ window.HazzardMCQ = (() => {
   function mergePaper(current,incoming){
     if(!current)return incoming;if(!incoming)return current;
     const newer=current.at>=incoming.at?current:incoming,older=newer===current?incoming:current;
-    if(newer.paper&&older.paper&&newer.paper.ids.length===older.paper.ids.length&&newer.paper.ids.every((id,i)=>id===older.paper.ids[i])){
-      return {...newer,paper:{...newer.paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
+    if(samePaper(newer.paper,older.paper)){
+      const paper=older.paper.finished&&!newer.paper.finished?older.paper:newer.paper;
+      return {...newer,paper:{...paper,answers:mergePaperAnswers(older.paper.answers,newer.paper.answers)}};
+    }
+    if(older.paper&&!older.paper.finished&&testAnswerCount(older.paper)&&(!newer.paper||newer.paper.finished)){
+      return {...newer,paper:older.paper};
     }
     return newer;
   }
-  // The one answered rule: a recorded answer, also one given before the question was reworded (it still counts; the
-  // question itself opens blank, HazzardChanged.priorAnswer). Counts, ticks and practice sets use it.
-  function answered(q,answer,currentWording=false){
+  // A changed stem or choice is a fresh practice question. Keep the
+  // legacy display rules for records outside the practice wording index.
+  function answered(q,answer){
     const a=HazzardChanged.priorAnswer(q,answer);
-    return a?.checked===true||(a?.olderVersion===true&&(!currentWording||q.wording==null));
+    return a?.checked===true||a?.olderVersion===true&&q.wording==null&&!HazzardChanged.practice.has(q.id);
   }
-  // Stamp only a newly committed practice grade or a timed choice.
-  function grade(q,selected,at,previous,review,entries){
+  function grade(q,selected,at,previous){
     const value={selected,checked:true,at};
     if(q.wording!=null)value.wording=q.wording;
-    // Some saved grades predate the attempt log. Preserve exactly the
-    // existing coverage result before the new grade replaces the old one.
-    if(previous?.legacyFirst)value.legacyFirst=previous.legacyFirst;
-    else if(HazzardChanged.rewritten(q,previous)){
-      entries??=rawValue(LOG_KEY,validLog,emptyLog).items[q.id]||[];
-      if(!firstAttempt(entries))value.legacyFirst=legacyCredit(q,standing(q,previous,entries),review,entries);
-    }
+    if(previous?.legacyFirst&&!HazzardChanged.rewritten(q,previous))value.legacyFirst=previous.legacyFirst;
     return value;
   }
   function legacyCredit(q,a,r,entries,changed){
@@ -673,7 +730,7 @@ window.HazzardMCQ = (() => {
   // For counts and scores only. Never put the selected option of an earlier wording on today's question.
   function standing(q,raw,entries){
     const a=HazzardChanged.priorAnswer(q,raw);
-    if(!a?.olderVersion)return a;
+    if(!a?.olderVersion||!answered(q,raw))return a;
     const log=entries??rawValue(LOG_KEY,validLog,emptyLog).items[currentId(q.id)]??[];
     const minute=Math.floor(a.at/60000);
     const grade=log.findLast(e=>e[4]==='answer'&&!e[5]&&e[0]<=minute);
@@ -812,7 +869,11 @@ window.HazzardMCQ = (() => {
     const reviewAttempt='today:review:'+(run?run+':':'');
     const oldNew=new Set((oldSession?.newIds||[]).map(currentId));
     const earlier=new Set((oldSession?.earlierNewIds||[]).map(currentId));
-    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds:null;
+    const currentReview=id=>{
+      const q=byId.get(currentId(id));
+      return q&&!HazzardChanged.rewritten(q,answers[currentId(id)]);
+    };
+    const fixedReviews=!batch.extra&&Array.isArray(oldSession?.reviewIds)?oldSession.reviewIds.filter(currentReview):null;
     const scheduled=new Set((fixedReviews??batch.ids).map(currentId));
     // The device set fixes the slots. A matching grade from any screen fills its slot once.
     // After Start today again, earlier grades from today must not prefill the new run.
@@ -827,7 +888,7 @@ window.HazzardMCQ = (() => {
       const q=byId.get(id),a=answers[id];
       if(q&&answered(q,a)&&HazzardReview.day(a.at)===batch.day)ownedNew.add(id);
     }
-    if(run)for(const id of scheduled)if(oldSession.answers?.[id]?.checked)ownedDue.add(id);
+    if(run)for(const id of scheduled)if(byId.has(id)&&answered(byId.get(id),oldSession.answers?.[id]))ownedDue.add(id);
     const dueCount=batch.extra?batch.ids.length:oldSession?.dueLimit??HazzardReview.dailySize(items);
     // Reviews cleared in the Overdue set count as Today's, up to the day's review slots.
     // A restored notebook has the scheduled batch but no device cursor. Never let
@@ -838,26 +899,27 @@ window.HazzardMCQ = (() => {
       if(completedDue.size>=dueCount)break;
       if(available(byId.get(id)))completedDue.add(id);
     }
-    const dueOrder=[...new Set((fixedReviews??[...batch.ids,...completedDue,...fullDue]).map(currentId))].filter(id=>available(byId.get(id)));
+    const dueOrder=[...new Set((fixedReviews??[...batch.ids,...completedDue,...(batch.extra?[]:fullDue)]).map(currentId))].filter(id=>available(byId.get(id)));
     const pendingDue=fixedReviews?dueOrder.filter(id=>!ownedDue.has(id)):
       dueOrder.filter(id=>alreadyDue.has(id)&&!ownedDue.has(id)).slice(0,Math.max(0,dueCount-completedDue.size));
     const include=new Set([...completedDue,...pendingDue]);
     const dueIds=dueOrder.filter(id=>include.has(id));
     const {elsewhere,pending}=attemptedElsewhere();
-    // Next also admits an earlier practice grade once for its current
-    // wording. Unsubmitted choices and Today's assigned slots keep priority.
+    // Both new-question draws admit a rewritten practice item once.
+    // A pending timed choice and the current sitting's assignments still win.
     const candidates=items.filter(q=>{
       const id=currentId(q.id);
       if(!available(q))return false;
-      if(batch.next&&HazzardChanged.rewritten(q,answers[id]))return !pending.has(id);
+      if(HazzardChanged.rewritten(q,answers[id]))return !pending.has(id)&&!include.has(id)&&!earlier.has(id);
       return q.kind==='past'&&!alreadyDue.has(id)&&!include.has(id)&&!earlier.has(id)&&!attempted.has(id)&&
         (oldNew.has(id)||!undone.has(id)&&!elsewhere.has(id))&&!answered(q,answers[id])&&answers[id]?.selected==null;
     });
     // Another practice attempt can replace the bank answer. Keep this run's own
     // choices for both its question screens and its score on every Today card.
     function answerFor(id){
-      if(batch.answers[id]?.checked)return batch.answers[id];
-      if(oldSession?.answers?.[id]?.checked)return oldSession.answers[id];
+      const q=byId.get(id);
+      if(q&&answered(q,batch.answers[id]))return batch.answers[id];
+      if(q&&answered(q,oldSession?.answers?.[id]))return oldSession.answers[id];
       const answer=answers[id],events=today.get(id);
       // A backup can retain the outcome of Today's new question but only the
       // latest choice. Never present a later retry as the original choice.
@@ -904,15 +966,13 @@ window.HazzardMCQ = (() => {
   function servable({flags=badItems(),inspect=null}={}){
     return q=>!!q&&!q.retired&&!retired(q.id)&&(q.id===inspect||!flags[currentId(q.id)]?.bad);
   }
-  // Only the explicit Not answered filter includes practice rewrites.
-  // Ordinary starts, coverage, Saved and Weak spots keep lifetime credit.
-  function unanswered(rows,answers,questionOf=row=>row,currentWording=false){
+  function unanswered(rows,answers,questionOf=row=>row){
     const grades=answers??readStore().answers;
     return rows.filter(row=>{
       const item=questionOf(row),q=typeof item==='string'?{id:item}:item;
       const id=currentId(q.id);
       const a=grades instanceof Map?grades.get(id):grades[id];
-      return !answered(q,a,currentWording);
+      return !answered(q,a);
     });
   }
   const noMatches='No questions match these filters.';
@@ -959,9 +1019,12 @@ window.HazzardMCQ = (() => {
   }
   // A set's questions not answered right: stateOf gives this sitting's answer; with the attempt log, a question's first try
   // decides (a later right answer does not hide a first-try miss).
-  // First-try credit is attached to the stable ID, even when the current
-  // wording must be opened without showing the old choice.
-  const firstAttempt=entries=>entries?.find(e=>e[4]==='answer'&&e[2]===1&&!e[5]);
+  // The existing first-answer flag restarts only when a newly graded
+  // wording replaces a prior one. Earlier attempts stay in the log.
+  function firstAttempt(entries,q,a){
+    const first=e=>e[4]==='answer'&&e[2]===1&&!e[5];
+    return q?.kind==='practice'&&a?.wording!=null?entries?.findLast(first):entries?.find(first);
+  }
   // One pass over the selected questions for both coverage and sitting scores.
   // The caller supplies this sitting's grade, or the first-try rule for coverage.
   // Unanswered slots affect a test score but are never first-try misses.
@@ -972,7 +1035,7 @@ window.HazzardMCQ = (() => {
       const answer=stateOf(q);
       if(!answered(q,answer)){pending.push(q);continue;}
       done++;
-      const first=firstAttempt(log?.[q.id]);
+      const first=firstAttempt(log?.[q.id],q,answer);
       const correct=firstRight?firstRight(q):first?first[1]==='c':
         (standing(q,answer)?.right??accepted(q).includes(answer.selected));
       if(correct)right++;
@@ -981,15 +1044,16 @@ window.HazzardMCQ = (() => {
     return {total:list.length,done,right,misses,pending};
   }
   // A save or a stale list is not permission to repeat a correct answer.
-  // A closed mistake stays closed. The explicit wording filter is a separate choice.
+  // A closed mistake stays closed on the wording that was graded.
   function readyForPractice({rows,answers,allowDue=true,redo=false,unansweredOnly=false}){
     if(redo)return rows;
-    if(unansweredOnly)return unanswered(rows,answers,undefined,true);
+    if(unansweredOnly)return unanswered(rows,answers);
     const grades=answers??readStore().answers;
     const review=allowDue?HazzardReview.read().items:null,today=HazzardReview.day();
     const log=mergeLog(emptyLog(),rawValue(LOG_KEY,validLog,emptyLog)).items;
     return rows.filter(q=>{
       const id=currentId(q.id),raw=grades instanceof Map?grades.get(id):grades[id];
+      if(HazzardChanged.rewritten(q,raw))return true;
       const entries=log[id]||[],a=standing(q,raw,entries);
       const last=entries.findLast(e=>e[4]==='answer'&&!e[5]&&e[1]!=='u');
       // A logged grade survives changed choices and old backups with no answer row.
@@ -1003,14 +1067,14 @@ window.HazzardMCQ = (() => {
   function setRows({rows,answers,redo=false,retry=false,allowDue=false,unansweredOnly=false,weakDrill=false}){
     if(weakDrill)rows=rows.filter(inSyllabusMix);
     if(redo)return rows;
-    return retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers,undefined,unansweredOnly);
+    return retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers);
   }
   const pickers={
     setRows,
     ready:readyForPractice,
     // Keep the menu order and row identities, even for grouped and linked questions.
-    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf,true):rows,
-    // Today draws never-attempted past questions.
+    menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
+    // A current wording without a grade is eligible for Today and Next.
     todayNew:({candidates,count,day,run,topics,weakSlots})=>drawTodayNew(candidates.filter(inSyllabusMix),count,day,run,topics,weakSlots),
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
     todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions.filter(inSyllabusMix),day,run,previous),
@@ -1050,29 +1114,39 @@ window.HazzardMCQ = (() => {
   // Count a committed attempt once by event ID. Repeating a question adds a review, never another first answer.
   // All practice today, Progress and the day's set read the same Israeli-day entries.
   let attemptsCache;
-  function dayAttempts(day){
+  const noAttempts=()=>({answered:0,new:0,firstRight:0,reviews:0});
+  function dayAttempts(day,countsOnly=false){
     const log=rawValue(LOG_KEY,validLog,emptyLog);
-    if(attemptsCache?.log===log&&attemptsCache.day===day&&attemptsCache.aliases===aliases)return attemptsCache;
-    const today=new Map(),attempted=new Set(),undone=new Set();
-    let n=0,fresh=0,firstRight=0;
+    const store=rawValue(KEY,validStore,()=>({version:1,answers:{}})),practice=window.HazzardChanged?.practice;
+    if(attemptsCache?.log===log&&attemptsCache.store===store&&attemptsCache.practice===practice&&
+       (countsOnly||attemptsCache.day===day)&&attemptsCache.aliases===aliases)return attemptsCache;
+    const answers=currentAnswers(store.answers);
+    // Pace needs counts across several days. Only the open day needs the individual attempts.
+    const today=new Map(),attempted=new Set(),undone=new Set(),byDay=new Map();
     for(const [id,entries] of Object.entries(mergeLog(emptyLog(),log).items)){
-      // A fixed Today set contains reviews. The daily first-try score instead
-      // follows the first committed answer per ID, across all sets and retries.
-      const first=firstAttempt(entries);
-      for(const e of entries){
+      const q=practice?.get(id),a=answers[id];
+      if(q&&HazzardChanged.rewritten(q,a))continue;
+      const first=firstAttempt(entries,q,a);
+      const start=q&&first&&a?.wording!=null?entries.indexOf(first):0;
+      for(let i=start;i<entries.length;i++){
+        const e=entries[i];
         if(e[4]!=='answer')continue;
         if(e[5]){undone.add(id);continue;}
         attempted.add(id);
-        if(HazzardReview.day(e[0]*60000)!==day)continue;
+        const date=HazzardReview.day(e[0]*60000);
+        if(!byDay.has(date))byDay.set(date,noAttempts());
+        const counts=byDay.get(date);
+        counts.answered++;
+        if(e===first){counts.new++;if(e[1]==='c')counts.firstRight++;}
+        else counts.reviews++;
+        if(date!==day)continue;
         if(!today.has(id))today.set(id,[]);
         today.get(id).push(e);
-        if(e===first){fresh++;if(e[1]==='c')firstRight++;}
-        n++;
       }
     }
-    return attemptsCache={log,day,aliases,today,attempted,undone,counts:{answered:n,new:fresh,firstRight,reviews:n-fresh}};
+    return attemptsCache={log,store,practice,day,aliases,today,attempted,undone,byDay,counts:byDay.get(day)||noAttempts()};
   }
-  const answeredToday=(day=HazzardReview.day())=>dayAttempts(day).counts;
+  const answeredToday=(day=HazzardReview.day())=>dayAttempts(day,true).byDay.get(day)||noAttempts();
   function dailyScore(counts){
     // A damaged history should not prevent the completed set itself from opening.
     if(counts===undefined)try{counts=answeredToday();}catch{return '';}
@@ -1101,7 +1175,7 @@ window.HazzardMCQ = (() => {
   function publishTodayProgress(items=todayCatalog){
     if(!items)return null;
     const keys=[CURSORS_KEY,KEY,LOG_KEY,BAD_KEY,SETTINGS_KEY,HazzardReview.KEY];
-    const stamp=[HazzardReview.day(),...keys.map(key=>localStorage.getItem(key))];
+    const stamp=[HazzardReview.day(),window.HazzardPlan?.examDate(),...keys.map(key=>localStorage.getItem(key))];
     if(items!==todayCatalog||!todayProgressStamp||stamp.some((value,i)=>value!==todayProgressStamp[i])){
       // Every surface uses the device's run and the current grades, independent of its history entry.
       const session=todaySession(null,stamp[0]),batch=dailyReviewBatch(items,session);
@@ -1183,6 +1257,15 @@ window.HazzardMCQ = (() => {
         return false;
       }
     }
+     // Normal edits share a lock with other windows. The synchronous flush
+     // remains available on pagehide, before disposal and during update.
+     function saveNote(work=flush){
+       if(!dirty){work();return;}
+       HazzardStorage.withWriteLock(work).catch(error=>{
+         HazzardHealth.error('question note save',error);
+         if(dirty)flush();
+       });
+     }
      const handledArrival=new Set();
      let notePlace;
      function toggle(button,open){
@@ -1215,17 +1298,17 @@ window.HazzardMCQ = (() => {
         const done=event.target.closest('[data-note-done]');
         const b=done?host.querySelector('[data-question-note-toggle]'):event.target.closest('[data-question-note-toggle]');if(!b)return;
         event.stopPropagation();
-        if(toggle(b,!done&&b.getAttribute('aria-expanded')!=='true')&&done)b.focus({preventScroll:true});
+        saveNote(()=>{if(b.isConnected&&toggle(b,!done&&b.getAttribute('aria-expanded')!=='true')&&done)b.focus({preventScroll:true});});
     },{capture:true});
     listen(host,'input',event=>{
       const input=event.target.closest('[data-error-rule]');if(!input)return;
-      if(/[\r\n]/.test(input.value))input.value=input.value.replace(/[\r\n]+/g,' ');dirty=input;clearTimeout(timer);timer=setTimeout(flush,300);
+      if(/[\r\n]/.test(input.value))input.value=input.value.replace(/[\r\n]+/g,' ');dirty=input;clearTimeout(timer);timer=setTimeout(saveNote,300);
     });
-    listen(host,'change',event=>{if(event.target.matches('[data-error-rule]'))flush();});
+    listen(host,'change',event=>{if(event.target.matches('[data-error-rule]'))saveNote();});
     listen(host,'keydown',event=>{
        if(!['Enter','Escape'].includes(event.key)||!event.target.matches('[data-error-rule]'))return;
       event.preventDefault();const b=host.querySelector('[data-question-note-toggle]');
-       if(b&&toggle(b,false))b.focus({preventScroll:true});
+       if(b)saveNote(()=>{if(b.isConnected&&toggle(b,false))b.focus({preventScroll:true});});
     });
     return {html,flush,get dirty(){return dirty;},set dirty(input){dirty=input;}};
   }
@@ -1272,7 +1355,7 @@ window.HazzardMCQ = (() => {
     KEY,LOG_KEY,PAPER_KEY,PLACE_KEY,SAVED_KEY,VIEW_KEY,appendLog,bad,badItems,chapterLabel,choicesOf,
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
-    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
+    grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,samePaper,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
@@ -1306,10 +1389,10 @@ window.HazzardAnswerHighlights = (() => {
       catch(error){HazzardHealth.error('highlight merge',error);throw Error('Answer highlights changed in another tab. Reopen the question.');}
     }
     HazzardStorage.setItem(KEY,JSON.stringify(out));
-    if(liveRaw&&localStorage.getItem(HazzardFlashcardReading.KEY)){
+    if(liveRaw&&localStorage.getItem(HazzardFlashcardStore.KEY)){
       const before=JSON.parse(liveRaw).items;
-      HazzardFlashcardReading.askKeep(Object.keys(before).filter(id=>!before[id].removed&&out.items[id]?.removed&&!keptIds?.has(id))
-        .map(id=>HazzardFlashcardReading.highlightId('bank','answer',id)));
+      window.HazzardFlashcardReading?.askKeep(Object.keys(before).filter(id=>!before[id].removed&&out.items[id]?.removed&&!keptIds?.has(id))
+        .map(id=>HazzardFlashcardStore.highlightId('bank','answer',id)));
     }
     dispatchEvent(new Event('hazzard-answer-highlights-change'));
   }

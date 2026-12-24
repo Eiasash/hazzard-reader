@@ -157,6 +157,7 @@ window.HazzardQuestionData = (() => {
   }
   // One question's own text, before the summary of the whole bank is here.
   async function body(id){
+    if(!HazzardMCQ.questionId(id))return null;
     await loadBodies([{id}]);
     return bodies.get(id)||null;
   }
@@ -172,7 +173,7 @@ window.HazzardQuestionData = (() => {
     if(/^\d+$/.test(chapter))return HazzardEvidence.forChapter(chapter);
     // The Law and Articles directories carry only sitting and number.
     // Use the complete records for this ID group in the shared reader.
-    if(!window.HazzardHomeSummary||!/^mcq-[a-f0-9]/.test(item.id))return HazzardEvidence.preload();
+    if(!/^mcq-[a-f0-9]/.test(item.id))return HazzardEvidence.preload();
     const key=parseInt(item.id[4],16)>>2;
     if(!otherReferences.has(key)){
       const request=json('data/reader-references/other-'+key+'.json')
@@ -201,31 +202,25 @@ window.HazzardQuestionData = (() => {
     return available;
   }
   let searchTextPromise;
-  function loadSearchText(){
-    return searchTextPromise ||= Promise.all([
+  async function loadSearchText(report){
+    const result=await (searchTextPromise ||= Promise.all([
       catalog(),
       searchOptions(),
       fetch('data/mcq/search-text.json').then(r=>r.ok?r.json():null).catch(()=>null)
     ]).then(([items,options,extra])=>{
-      const extraById=new Map();
-      if(Array.isArray(extra)){
-        for(const row of extra)if(row?.id)extraById.set(row.id,typeof row.text==='string'?row.text:[row.q,...(row.o||[]),row.explanation].filter(Boolean).join(' '));
-      }else if(extra&&typeof extra==='object'){
-        for(const [id,val] of Object.entries(extra)){
-          if(typeof val==='string')extraById.set(id,val);
-          else if(Array.isArray(val))extraById.set(id,val.join(' '));
-          else if(val&&typeof val==='object')extraById.set(id,typeof val.text==='string'?val.text:[val.q,...(val.o||[]),val.explanation].filter(Boolean).join(' '));
-        }
-      }
       const map=new Map();
       for(const q of items){
         if(q.retired)continue;
         const opts=options?.[q.id]||(Array.isArray(q.o)&&q.o.every(x=>typeof x==='string')?q.o:[]);
-        const ext=extraById.get(q.id)||q.explanation||'';
+        const ext=extra?.[q.id]||q.explanation||'';
         map.set(q.id,{stem:q.q||'',options:opts,extra:ext});
       }
-      return map;
-    }).catch(e=>{searchTextPromise=null;throw e;});
+      // Keep stems and options searchable. Retry the missing explanations on the next search.
+      if(!extra)searchTextPromise=null;
+      return {map,partial:!extra};
+    }).catch(e=>{searchTextPromise=null;throw e;}));
+    if(result.partial)report?.('Explanations unavailable. Reconnect and search again.');
+    return result.map;
   }
   async function full(){return hydrate(await catalog(),{requireAll:true});}
   return {catalog,body,searchOptions,searchPart,hydrate,ready,full,loadStems,loadSearchText,sittingKey,sittingRows,sittingStems,chapterStems};

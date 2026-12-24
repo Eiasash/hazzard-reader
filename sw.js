@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v976';
+const CACHE_VERSION = 'v977';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -348,7 +348,7 @@ async function prepareCoreShell(scope){
 // A deployment can replace the content-addressed pack between the list and pack requests.
 // Only a confirmed different release is superseded. A missing file on this release is a real failure.
 async function replacementVersion(error){
-  if(error?.code!=='Wrong offline file list'&&!(error?.status===404&&error?.asset?.startsWith('./offline-packs/')))return;
+  if(error&&error.code!=='Wrong offline file list'&&!(error.status===404&&error.asset?.startsWith('./offline-packs/')))return;
   try{
     const bytes=await downloadBytes(LIST_URL,null,'auto','no-store');
     const {version,packs,files}=JSON.parse(new TextDecoder().decode(bytes));
@@ -367,8 +367,6 @@ self.addEventListener('install', event => {
         }
       });
       await trace('update ready',{ready:true});
-      // Workers before v50 had no explicit update button.
-      if ((await caches.keys()).includes('hazzard-shell-v49-r1')) await self.skipWaiting();
     } else {
       await prepareCoreShell(scope);
       activationMethod='initial installation';
@@ -399,7 +397,10 @@ async function verifyCoreHashes(cache) {
 }
 // The startup burst of status requests shares one check (4.7 MB of hashing) for two minutes; a download clears it.
 let verifiedCopy = null, verifiedAt = 0;
-function offlineStatus() {
+async function offlineStatus() {
+  // Chrome can evict the origin's cache without stopping the worker. Reuse
+  // the expensive verification only while its serving receipt still exists.
+  if(verifiedCopy&&!(await caches.match(READY_URL,{cacheName:await activeShellName()}))?.ok)verifiedCopy=null;
   if (!verifiedCopy || Date.now() - verifiedAt > 120000) {
     verifiedAt = Date.now();
     verifiedCopy = checkOfflineCopy().catch(error => { verifiedCopy = null; throw error; });
@@ -542,13 +543,23 @@ async function runtimeIndex(cache){
   }
   return runtimeFiles;
 }
-async function keepVisited(cache,url,response){
-  try{
-    const file=(await runtimeIndex(cache))?.get(url);
-    if(!file)return;
-    const bytes=await response.arrayBuffer();
-    if(bytes.byteLength===file.bytes && await fingerprintBuffer(bytes)===file.sha256)await putOriginal(cache,{...file,absolute:url},bytes);
-  }catch{ /* A foreground read can finish even if the device cannot cache it. */ }
+let replacementNotice;
+async function checkedVisit(event,cache,url,response){
+  const file=(await runtimeIndex(cache))?.get(url);
+  if(!file)return response;
+  const bytes=await response.clone().arrayBuffer();
+  if(bytes.byteLength!==file.bytes||await fingerprintBuffer(bytes)!==file.sha256){
+    // Never grade a new question under an old wording or combine a new
+    // chapter with an older layout. A hash mismatch alone proves no update.
+    replacementNotice??=replacementVersion().then(nextVersion=>{
+      if(nextVersion&&Number(nextVersion.slice(1))>Number(CACHE_VERSION.slice(1)))
+        return notifyPages({type:'HAZZARD_RELEASE_CHANGED',nextVersion});
+    }).catch(()=>{});
+    event.waitUntil(replacementNotice);
+    return new Response(null,{status:409,statusText:'Reader file changed'});
+  }
+  event.waitUntil(putOriginal(cache,{...file,absolute:url},bytes).catch(()=>{}));
+  return response;
 }
 // After an update activated online before its copy was complete, a missing file may still sit,
 // byte-identical, in an older hazzard- release cache. Only a hash match from the current list is served.
@@ -612,7 +623,7 @@ self.addEventListener('fetch', event => {
     if(!resp.ok)await workerError('worker fetch',downloadError('HTTP error',req.url,resp.status));
     if(resp.ok && resp.type==='basic' && req.mode!=='navigate' &&
        (lookup.pathname.startsWith(appPath+'chapters/')||lookup.pathname.startsWith(appPath+'data/'))){
-      event.waitUntil(keepVisited(cache,cacheKey,resp.clone()));
+      return checkedVisit(event,cache,cacheKey,resp);
     }
     return resp;
   })());
