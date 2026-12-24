@@ -1171,7 +1171,20 @@ function readHighlights(key=highlightStorageKey){
   Object.defineProperty(saved,'_baseRaw',{value:raw,configurable:true});
   return saved;
 }
-// Resolve saved records for this rendering without changing their storage keys.
+// A failed route can leave Home, a panel or a chapter visible. Keep the same notice and retry action
+// above that screen, outside its hidden or inert viewport, until this load succeeds or the reader moves on.
+let routeFailure=null;
+function setRouteFailure(issue){
+  if(!issue&&!routeFailure)return;
+  routeFailure=issue;
+  const notice=$('#readerNotice');
+  const page=issue&&!panel.open&&!document.body.classList.contains('flashcards-open')&&$('#desk:not([hidden]),#library:not([hidden])');
+  notice.style.position=page?'sticky':'';
+  if(page)page.prepend(notice);
+  else if(issue)document.body.append(notice);
+  else $('#readerRecovery').before(notice);
+  updateStorageNotice();
+}
 function updateStorageNotice(){
   const storageMessages=[];
   if(highlightLoadFailed)storageMessages.push('Saved highlights could not be read. The saved data has not been replaced.');
@@ -1184,13 +1197,25 @@ function updateStorageNotice(){
   if(noteFailures.size)$('#highlightStorageStatus').append(' ',discardButton());
   const notice=$('#readerNotice');
   const readerParts=[];
-  if(transientNotice)readerParts.push(transientNotice);
+  if(routeFailure)readerParts.push(routeFailure.message);
+  else if(transientNotice)readerParts.push(transientNotice);
   if(storageText)readerParts.push(storageText);
-  const hasReaderNotice=readerParts.length>0&&!panel.open&&!$('#reader').hidden;
+  const hasReaderNotice=!!routeFailure||readerParts.length>0&&!panel.open&&!$('#reader').hidden;
   notice.replaceChildren();
   if(hasReaderNotice){
     const span=document.createElement('span');span.className='notice-text';span.textContent=readerParts.join(' ');
     notice.append(span);
+    if(routeFailure){
+      const issue=routeFailure,retry=document.createElement('button');
+      retry.type='button';retry.className='notice-link';retry.textContent='Retry';
+      retry.onclick=async()=>{
+        if(!issue.styles)return router.go(location.href,{force:true});
+        retry.disabled=true;
+        const loaded=await HazzardLoadScreenStyles(issue.styles);
+        if(routeFailure===issue)setRouteFailure(loaded.every(Boolean)?null:issue);
+      };
+      notice.append(retry);
+    }
     if(noteFailures.size){const actions=document.createElement('span');actions.className='notice-actions';actions.append(discardButton());notice.append(actions);}
   }
   notice.hidden=!hasReaderNotice;
@@ -2537,7 +2562,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
   if(pane==='flashcards')styles.push('flashcards');
   if(pane==='notebook')styles.push('notebook');
   if(medicines)styles.push('drug-index');
-  if(styles.length)modules.push(HazzardLoadScreenStyles(styles));
+  let styleFailure=null;
+  if(styles.length)modules.push(HazzardLoadScreenStyles(styles).then(loaded=>{
+    if(loaded.includes(false))styleFailure={styles,message:'The page layout did not load. Reconnect and try again.'};
+  }));
   if(questions||books||medicines)modules.push(scripts(readerContentNames));
   if(questions||books||medicines||pane==='notebook'||pane==='cram')modules.push(loadMedia(),loadPassages());
   if(!opensOnHome&&!stats)modules.push(loadReadingTools());
@@ -2741,6 +2769,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        if(book.markUnits)readingJSON(book.markUnits,low).catch(()=>{});
     },600);
   }
+  setRouteFailure(styleFailure);
   document.dispatchEvent(new CustomEvent('reader-route-ready',{detail:{chapter:mountedId,mode:currentMode,url:url.href}}));
   }finally{
      if(isCurrent()){
@@ -2751,10 +2780,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
 }
 document.addEventListener('reader-route-error',event=>{
   delete document.documentElement.dataset.resolvingRoot;
-  const message=event.detail?.message||'Reader view could not load';flash(message);
-  const notice=$('#readerNotice');notice.hidden=false;notice.textContent=message;
-  const retry=document.createElement('button');retry.type='button';retry.textContent='Retry chapter';
-  retry.onclick=()=>router.go(location.href,{force:true});notice.append(' ',retry);
+  setRouteFailure({message:'This page could not open. Reconnect and try again.'});
   console.error('Reader navigation:',event.detail);
 });
 
