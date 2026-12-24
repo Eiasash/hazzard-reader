@@ -502,10 +502,15 @@
           activated = await new Promise((resolve, reject) => {
             const channel = typeof MessageChannel === 'function' ? new MessageChannel() : null;
             if (reloadWorker && !channel) { resolve(false); return; }
-            let settled = false;
+            let settled = false, timer;
+            const restartTimer=()=>{
+              clearTimeout(timer);
+              timer=setTimeout(()=>done(reject,Error('The update stopped responding. Tap Update to try again.')),60000);
+            };
             const done = (fn, arg) => {
               if (settled) return;
               settled = true;
+              clearTimeout(timer);
               worker.removeEventListener('statechange', changed);
               sw.removeEventListener('controllerchange', changed);
               channel?.port1.close();
@@ -515,6 +520,7 @@
               if(sw.controller===worker)done(resolve,true);
               else if(worker.state==='redundant')done(resolve,false);
             }
+            restartTimer();
             worker.addEventListener('statechange', changed);
             sw.addEventListener('controllerchange', changed);
             if(worker.state==='activating')return;
@@ -526,6 +532,7 @@
                 if (data.phase === 'skipped') {
                   done(resolve, false);
                 } else if (data.phase === 'downloading') {
+                  restartTimer();
                   applyPhase = 'downloading';
                   if (Number.isFinite(data.progress)) progress = data.progress;
                   if (data.error) console.warn('Waiting update incomplete; re-downloading:', data.error);
