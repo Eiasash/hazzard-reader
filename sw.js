@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v989';
+const CACHE_VERSION = 'v990';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.

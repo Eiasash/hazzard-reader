@@ -146,7 +146,7 @@ def steps(page, url):
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
     yield ('Start Today',
-           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews.',
+           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or one section.',
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
@@ -293,13 +293,15 @@ def steps(page, url):
 
     go('?tab=notebook')
     page.locator('#notebookSearch').wait_for()
+    control('#notebookOrder [data-order=chapter]').click()
+    page.locator('#notebookChapterList .nb-chapter-summary:visible').first.wait_for()
     for group in page.locator('#notebookChapterList>details[open]>summary').all():
         group.click()
     control('#notebookChapterList .nb-chapter-summary').click()
     mark=control('#notebookChapterList .nb-highlight a.nb-quote')
     mark.wait_for()
     yield ('Find a highlight',
-           'Tap the notebook icon at the top. In Highlights, search for a word or choose a colour. Open the chapter and tap the text to return to the passage.',
+           'Tap the notebook icon at the top. In Highlights, search for a word or choose a colour. Tap the text to return to the passage. Choose By chapter to browse by chapter.',
            390, [(mark,'below-right')])
 
     go('?chapter=drugs&via=practice')

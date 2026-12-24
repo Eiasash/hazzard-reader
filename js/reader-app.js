@@ -2053,6 +2053,26 @@ const timeLeftLabel=seconds=>{
   const minutes=Math.floor(seconds/60),hours=Math.floor(minutes/60);
   return (hours?hours+':'+String(minutes%60).padStart(2,'0'):minutes?minutes+' min':'Under 1 min')+' left';
 };
+const harrisonButton=$('#practiceHarrison');
+harrisonButton.querySelector('strong').insertAdjacentHTML('afterbegin',HazzardIcon('book'));
+harrisonButton.onclick=async()=>{
+  if(harrisonButton.getAttribute('aria-expanded')==='true')return;
+  const sheet=HazzardControls.sheet('Harrison review','harrison-review-sheet');
+  const list=document.createElement('div');
+  list.className='sheet-list';list.textContent='Loading questions…';
+  sheet.append(list);document.body.append(sheet);
+  harrisonButton.setAttribute('aria-expanded','true');
+  sheet.onclose=()=>{
+    sheet.remove();harrisonButton.setAttribute('aria-expanded','false');
+    if(document.activeElement===document.body&&harrisonButton.getClientRects().length)harrisonButton.focus({preventScroll:true});
+  };
+  list.onclick=event=>{if(event.target.closest('a'))sheet.close();};
+  HazzardControls.show(sheet);
+  try{
+    const [context]=await Promise.all([HazzardStudyHome.reviewContext(),HazzardLoadScript('js/practice-directory.js')]);
+    if(sheet.open)list.replaceChildren(...HazzardPracticeDirectory.reviewLinks(context));
+  }catch{if(sheet.open)list.textContent='Questions could not load. Close and try again.';}
+};
 async function refreshPracticeRows(){
   // Once a day: gone when today's ten are done.
   $('#practiceNewCards').hidden=HazzardScreenResume.get('new-cards')===HazzardReview.day();

@@ -131,6 +131,11 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
     box-shadow:none;text-align:start;text-decoration:none;
     color:var(--ink);font:500 calc(15px * var(--fs,1))/1.32 var(--ui);
   }
+  &.harrison-review-sheet .sheet-row {
+    gap:12px;min-block-size:var(--tap-min);
+    &:first-child {color:var(--accent);font-weight:600}
+    & small {margin-inline-start:auto;color:var(--muted);font-variant-numeric:tabular-nums;font-size:var(--type-label)}
+  }
   & :is(li,.sheet-row) {list-style:none;margin:0;padding-inline:0;border-block-end:1px solid var(--sheet-edge)}
   & :is(.sheet-row,.reader-section-link,.directory-question)[aria-current]:not([aria-current=false]) {
     font-weight:700;color:var(--accent);background:var(--accent-soft)
