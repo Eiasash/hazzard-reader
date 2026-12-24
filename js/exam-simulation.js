@@ -59,13 +59,18 @@ window.HazzardSimulation = (() => {
     return v;
   }
   async function submit(automatic=false,expectedAttempt=null){
-    let v=read(),s=v.session;
-    if(expectedAttempt&&s?.id!==expectedAttempt)return v;
-    if(!s||s.status!=='running'||s.pausedAt)return finish(v);
-    const attempt=s.id,all=await bank();await loadSitting(s.sitting,all);
-    v=read();s=v.session;
-    if(!s||s.id!==attempt)return v;
-    if(s.status!=='running'||s.pausedAt)return finish(v);
+    const prior=read(),attempt=prior.session;
+    if(!attempt||expectedAttempt&&attempt.id!==expectedAttempt)return prior;
+    let all;
+    if(attempt.status==='running'&&!attempt.pausedAt){
+      all=await bank();await loadSitting(attempt.sitting,all);
+    }
+    return HazzardStorage.withWriteLock(()=>commitSubmission(attempt.id,automatic,all));
+  }
+  function commitSubmission(id,automatic,all){
+    const v=read(),s=v.session;
+    if(s?.id!==id)return v;
+    if(s.status!=='running'||s.pausedAt||!all)return finish(v);
     const list=questions(s,all),now=Date.now(),ended=Math.min(now,s.deadline),normal=HazzardMCQ.readStore(),review=HazzardReview.read(),answerUpdates={};
     // Store only changed review records; preserve the user's daily batch/settings.
     const reviewUpdates={...review,items:{}};const logs=[];
