@@ -854,7 +854,6 @@ window.HazzardStorage = (() => {
     if(study){studyValues.set(key,study);validatedRaw.set(key,raw);}
     if(owns(key))snapshot();
   }
-  function removeItem(key){if(protect(key))return;removedKeys.add(key);localStorage.removeItem(key);if(owns(key))snapshot();}
   addEventListener('storage',async event=>{
     if(event.storageArea===localStorage){
       invalidateStudyValues(event.key);
@@ -875,5 +874,5 @@ window.HazzardStorage = (() => {
   });
   // One store's state without re-checking every other store (a question redraw only needs its own place).
   const blocked=key=>protect(key);
-  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,removeItem,snapshot,flush,heldCopies,goBack,validate:validateNotebookValue,owns};
+  return {get launchValue(){return launchValue;},saveLaunch,readingChapterId,archivedValues,colours,normalizePlaces,mergePlaces,mergeHighlightStore,removals,preserveUnreadable,readProtected,readStudy,invalidateStudyValues,blockedKeys,blocked,storeLabel:key=>protectedStore(key)?.label||key,recoveryHTML,startFresh,restoreSnapshot,requestPersistence,ready,persistence,status,setError,get snapshotsAvailable(){return snapshotsAvailable;},setItem,snapshot,flush,heldCopies,goBack,validate:validateNotebookValue,owns};
 })();

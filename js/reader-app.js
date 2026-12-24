@@ -326,7 +326,7 @@ const bottomSlot=$('#bottomSlot');
 bottomSlot.append(appTabs);document.body.append(bottomSlot,markBar,undoToast);
 {let lastTabsH=0;new ResizeObserver(()=>{const zoomFactor=parseFloat(getComputedStyle(document.documentElement).zoom)||1;const height=Math.round(bottomSlot.getBoundingClientRect().height/zoomFactor);if(height&&height!==lastTabsH){lastTabsH=height;document.documentElement.style.setProperty('--tabs-height',height+'px');}}).observe(bottomSlot,{box:'border-box'});}
 const savedTick=document.createElement('div');savedTick.id='savedTick';savedTick.setAttribute('role','status');savedTick.hidden=true;document.body.append(savedTick);
-function showSaved(message='✓ Saved'){if(panel?.open&&panel.dataset.currentPane==='notebook'&&/Removed/.test(message))return;savedTick.textContent=message;savedTick.hidden=false;HazzardTransient.arm('#savedTick',()=>savedTick.hidden=true)}
+function showSaved(){savedTick.textContent='✓ Saved';savedTick.hidden=false;HazzardTransient.arm('#savedTick',()=>savedTick.hidden=true)}
 let contentsTargets=[];
 const readerScroll=$('#readerScroll');
 const readerActions=document.createElement('div');
@@ -837,10 +837,6 @@ function buttonHref(btn){
   return '';
 }
 document.addEventListener('click',e=>{
-  const findShortcut=e.target.closest('a[data-focus-search]');
-  if(findShortcut&&!e.defaultPrevented&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){
-    e.preventDefault();navigateUI('library',null,false,false,{hazzardFocusSearch:true});$('#chapterSearch').focus({preventScroll:true});return;
-  }
   const plainClick=!e.defaultPrevented&&e.button===0&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey;
   const simulationLink=e.target.closest('a[href*="simulation=1"]:not([href*="&result="])');
   if(plainClick&&simulationLink&&cid==='mock'&&new URL(location.href).searchParams.get('simulation')==='1'&&new URL(simulationLink.href).search===location.search){e.preventDefault();returnReading(()=>mcq?.show());return;}
@@ -1213,7 +1209,7 @@ function writeHighlights(saved,key=highlightStorageKey,baseRaw=saved?._baseRaw,o
       const delMarks=new Set(Object.keys(base.marks||{}).filter(id=>!Object.hasOwn(saved.marks||{},id)));
       const keepSigs=new Set(Object.values(saved.ranges||{}).map(HazzardStorage.removals.rangeSignature));
       const delSigs=new Set(Object.values(base.ranges||{}).map(HazzardStorage.removals.rangeSignature).filter(sig=>!keepSigs.has(sig)));
-      const merged=mergeHighlights(saved,live);
+      const merged=HazzardStorage.mergeHighlightStore(saved,live);
       for(const id of delMarks){
         if((live.marks?.[id]?.at||0)<=(base.marks?.[id]?.at||0))delete merged.marks[id];
       }
@@ -1956,7 +1952,7 @@ function syncBookmark(){
 $('#bookmark').onclick=()=>{
   const place=bookmarkContext();
   if(!place||bookmarkAtPlace(place)){syncBookmark();return;}
-  if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){showSaved('✓ Saved');refreshSavedPlaces();}
+  if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){showSaved();refreshSavedPlaces();}
   else flash('This bookmark could not be saved. Storage may be full or unavailable.');
 };
 // Refresh open saved places after another tab or a restored page changes storage.
@@ -2135,29 +2131,6 @@ addEventListener('storage',event=>{if(event.key===READING_KEY||event.key===null)
 syncTabs();
 // Notebook backups still round-trip legacy opaque values. No timer runs or creates a store.
 const removals=HazzardStorage.removals;
-function mergeHighlights(current,incoming){
-  const merged={...incoming,...current,marks:{...current.marks}};
-  // Keep optional fields absent in notebooks that have never used them.
-  if(current.ranges||incoming.ranges)merged.ranges={...current.ranges};
-  if(current.history||incoming.history)merged.history=[...(current.history||[])];
-  const keepHistory=m=>{
-    if(merged.marks[m.id]?.text===m.text)return;
-    const history=merged.history??=[],i=history.findIndex(x=>x.id===m.id&&x.text===m.text);
-    if(i<0)history.push(m);else if(removals.addTime(m)>removals.addTime(history[i]))history[i]=m;
-  };
-  for(const [id,mark] of Object.entries(incoming.marks)){
-    if(!Object.hasOwn(merged.marks,id))merged.marks[id]=mark;
-    else{const old=merged.marks[id];if(removals.addTime(mark)>removals.addTime(old)){merged.marks[id]=mark;if(old.text!==mark.text)keepHistory({id,...old});}else if(old.text!==mark.text)keepHistory({id,...mark});}
-  }
-  for(const mark of incoming.history||[])keepHistory(mark);
-  for(const [id,mark] of Object.entries(incoming.ranges||{})){
-    const same=Object.keys(merged.ranges).find(key=>removals.rangeSignature(merged.ranges[key])===removals.rangeSignature(mark));if(same!==undefined){if(removals.addTime(mark)>removals.addTime(merged.ranges[same]))merged.ranges[same]=mark;continue;}
-    let target=id,n=1;while(Object.hasOwn(merged.ranges,target))target=id+'-restored-'+n++;
-    merged.ranges[target]=mark;
-  }
-  // Numbers belong to their records, including when offline devices used the same number.
-  return merged;
-}
 const backupPopovers=typeof HTMLElement.prototype.showPopover==='function'&&typeof HTMLElement.prototype.hidePopover==='function';
 const dropHint=$('#backupDropHint'),backupNotice=$('#backupNotice');
 if(backupPopovers){for(const el of [dropHint,backupNotice]){el.setAttribute('popover','manual');el.hidden=false}}
@@ -2180,7 +2153,7 @@ function notebookStatus(message){
 let backupLoaded;
 function loadBackup(){
   return backupLoaded ||= scripts(['reader-backup','reader-text-key']).then(()=>HazzardCreateBackup({
-    $, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden,
+    $, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden,
     get mcq(){return mcq;},
     get size(){return size;},
     get notebook(){return notebook;},

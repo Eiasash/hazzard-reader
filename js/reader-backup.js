@@ -1,5 +1,5 @@
 window.HazzardCreateBackup=reader=>{
-const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, mergeHighlights, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
+const {$, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden}=reader;
 const deviceFileKeys=new Set(['hazzard-cloud-state-v1','hazzard-debug-log-v1','hazzard-whats-new-seen-v1',LAST_BACKUP_KEY,HazzardMCQ.MIGRATION_KEY]);
 const isNotebookKey=key=>HazzardStorage.owns(key)&&!deviceFileKeys.has(key);
 const isRecord=HazzardMCQ.record;
@@ -32,7 +32,7 @@ function mergeNotebookValue(key,current,incoming){
   if(key===HazzardMCQ.SYSTEM_KEY)return HazzardMCQ.mergeSystem(current,incoming);
   if(key===HazzardReview.KEY)return HazzardReview.merge(current,incoming);
   if(key===HazzardMCQ.VIEW_KEY)return HazzardMCQ.mergeView(current,incoming);
-  if(key.startsWith('stage-a-highlights-v1:'))return mergeHighlights(current,incoming);
+  if(key.startsWith('stage-a-highlights-v1:'))return HazzardStorage.mergeHighlightStore(current,incoming);
   if(key===PLACE_KEY)return HazzardStorage.mergePlaces(current,incoming);
   if(key===BOOKMARK_KEY){
     const merged=[...current],same=(a,b)=>a.kind==='table'||b.kind==='table'
@@ -117,9 +117,8 @@ function captureNotebook(allowUnsaved=false){
 const sortedNotebookValue=value=>Array.isArray(value)?value.map(sortedNotebookValue):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sortedNotebookValue(value[key])])):value;
 // Compare notebook values as JSON; serialization order is not a change.
 function equalNotebookStorage(a,b){
-  const sorted=value=>Array.isArray(value)?value.map(sorted):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sorted(value[key])])):value;
   const value=(key,raw)=>{try{return key===CHAPTER_SORT_KEY?raw:JSON.parse(raw)}catch{return raw}};
-  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sorted(value(key,storage[key]))]));
+  const normalized=storage=>Object.fromEntries(Object.keys(storage).sort().map(key=>[key,sortedNotebookValue(value(key,storage[key]))]));
   return JSON.stringify(normalized(a))===JSON.stringify(normalized(b));
 }
 // Keep raw unreadable preferences in the pre-restore copy, including absent incoming keys.
