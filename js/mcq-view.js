@@ -309,7 +309,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const view=viewState();if(!view)return;
       try{
         const url=new URL(location.href);if(bankMode&&url.searchParams.has('q'))url.searchParams.set('q',view.id);
-        HazzardScreenResume.keep({mcqView:{...view,retryAnswers:[...retryAnswers]},linkedSet},url);
+        HazzardScreenResume.keep({mcqView:{...view,retryAnswers:[...retryAnswers]},...(linkedSet?{linkedSet}:null)},url);
         // Restoring a legacy view must not migrate or overwrite its saved bytes.
         if(bankMode&&!keepReloadPosition&&!restoredViewUnchanged&&savedContent(view)!==savedContent(HazzardStorage.readProtected(VIEW_KEY,()=>null)))HazzardStorage.setItem(VIEW_KEY,JSON.stringify(view));
       }catch{notice='Your progress could not be saved. Keep this page open.';}
