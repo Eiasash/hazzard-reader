@@ -234179,7 +234179,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**אישה שהגיעה לגיל 65 צפויה לחיות בממוצע עוד 22.0 שנים, כלומר עד גיל 87.0.** תוחלת חיים בגיל מבוגר מודדת את השנים שנותרו למי ששרד עד אותו גיל, ולכן הגיל הצפוי בה גבוה מתוחלת החיים בלידה.\n\n**א. תינוק זכר צפוי לחיות בממוצע עד גיל 85.** תוחלת החיים בלידה של גברים הייתה 80.7 שנים ב־2022, ואילו ערך של כ־85 שנים מתאים לנשים, 84.8.\n**ב. אישה בת 65 צפויה לחיות בממוצע עד גיל 87.** לאישה בת 65 נותרות בממוצע 22.0 שנות חיים, ולכן הגיל הצפוי שלה הוא 87.0.\n**ג. אישה בת 75 צפויה לחיות בממוצע עד גיל 85.** לאישה בת 75 נותרות בממוצע 13.7 שנים, ולכן הגיל הצפוי הוא כ־88.7, גבוה מ־85 כי היא כבר שרדה עשור נוסף.\n**ד. גבר בן 65 צפוי לחיות בממוצע עד גיל 80.** לגבר בן 65 נותרות בממוצע 19.4 שנים, עד גיל 84.4; גיל של כ־80 מתאים לתוחלת החיים של גבר בלידה.\n\nמלכודת: גבר בן 65 שצפוי לחיות עד גיל 80 מפתה, כי 80.7 היא תוחלת החיים של גברים בלידה; אך מי שכבר הגיע לגיל 65 צפוי לחיות עוד 19.4 שנים, עד 84.4.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל — שנתון סטטיסטי 2024, עמ׳ 131–132, לוחות 2.1–2.3.",
+    "explanation": "**בשנים 2018–2022 אישה שהגיעה לגיל 65 הייתה צפויה לחיות בממוצע עוד 22.0 שנים, כלומר עד גיל 87.0.** תוחלת החיים בגיל מסוים היא המספר הממוצע של שנות החיים הצפויות לאדם שהגיע לאותו גיל.\n\n**א. תינוק זכר צפוי לחיות בממוצע עד גיל 85.** בשנת 2022 הגיעה תוחלת החיים בלידה ל־80.7 שנים לגברים ול־84.8 שנים לנשים, כך שערך סביב 85 שנים בלידה מתאים לנשים ולא לתינוק זכר.\n**ב. אישה בת 65 צפויה לחיות בממוצע עד גיל 87.** בשנים 2018–2022 עמדה תוחלת החיים בגיל 65 לנשים על 22.0 שנים, כלומר עד גיל 87.0 בממוצע.\n**ג. אישה בת 75 צפויה לחיות בממוצע עד גיל 85.** בשנים 2018–2022 עמדה תוחלת החיים בגיל 75 על 13.7 שנים לנשים ועל 12.1 שנים לגברים, ולכן הגיל הצפוי לאישה בת 75 הוא 88.7 שנים ולא 85.\n**ד. גבר בן 65 צפוי לחיות בממוצע עד גיל 80.** בשנים 2018–2022 עמדה תוחלת החיים בגיל 65 לגברים על 19.4 שנים, כלומר עד גיל 84.4 בממוצע, ואילו גיל סביב 80 מתאים לתוחלת החיים בלידה.\n\nמלכודת: גבר בן 65 שצפוי לחיות עד גיל 80 מפתה משום שתוחלת החיים בלידה של גברים הגיעה ל־80.7 שנים בשנת 2022. עם זאת, בשנים 2018–2022 גבר שהגיע לגיל 65 היה צפוי לחיות עוד 19.4 שנים, עד גיל 84.4 בממוצע.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל — שנתון סטטיסטי 2024, עמ׳ 131–132, 138, 141–143, לוחות 2.1–2.3.",
     "ref": "Brookdale statistical yearbook · p. 132",
     "images": [],
     "topic": 1,
@@ -234199,34 +234199,34 @@
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". תינוק זכר צפוי לחיות בממוצע עד גיל 85.** תוחלת החיים בלידה של גברים הייתה 80.7 שנים ב־2022, ואילו ערך של כ־85 שנים מתאים לנשים, 84.8."
+          "body": ". תינוק זכר צפוי לחיות בממוצע עד גיל 85.** בשנת 2022 הגיעה תוחלת החיים בלידה ל־80.7 שנים לגברים ול־84.8 שנים לנשים, כך שערך סביב 85 שנים בלידה מתאים לנשים ולא לתינוק זכר."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". אישה בת 65 צפויה לחיות בממוצע עד גיל 87.** לאישה בת 65 נותרות בממוצע 22.0 שנות חיים, ולכן הגיל הצפוי שלה הוא 87.0."
+          "body": ". אישה בת 65 צפויה לחיות בממוצע עד גיל 87.** בשנים 2018–2022 עמדה תוחלת החיים בגיל 65 לנשים על 22.0 שנים, כלומר עד גיל 87.0 בממוצע."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". אישה בת 75 צפויה לחיות בממוצע עד גיל 85.** לאישה בת 75 נותרות בממוצע 13.7 שנים, ולכן הגיל הצפוי הוא כ־88.7, גבוה מ־85 כי היא כבר שרדה עשור נוסף."
+          "body": ". אישה בת 75 צפויה לחיות בממוצע עד גיל 85.** בשנים 2018–2022 עמדה תוחלת החיים בגיל 75 על 13.7 שנים לנשים ועל 12.1 שנים לגברים, ולכן הגיל הצפוי לאישה בת 75 הוא 88.7 שנים ולא 85."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". גבר בן 65 צפוי לחיות בממוצע עד גיל 80.** לגבר בן 65 נותרות בממוצע 19.4 שנים, עד גיל 84.4; גיל של כ־80 מתאים לתוחלת החיים של גבר בלידה."
+          "body": ". גבר בן 65 צפוי לחיות בממוצע עד גיל 80.** בשנים 2018–2022 עמדה תוחלת החיים בגיל 65 לגברים על 19.4 שנים, כלומר עד גיל 84.4 בממוצע, ואילו גיל סביב 80 מתאים לתוחלת החיים בלידה."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**אישה שהגיעה לגיל 65 צפויה לחיות בממוצע עוד 22.0 שנים, כלומר עד גיל 87.0.** תוחלת חיים בגיל מבוגר מודדת את השנים שנותרו למי ששרד עד אותו גיל, ולכן הגיל הצפוי בה גבוה מתוחלת החיים בלידה.\n"
+        "text": "**בשנים 2018–2022 אישה שהגיעה לגיל 65 הייתה צפויה לחיות בממוצע עוד 22.0 שנים, כלומר עד גיל 87.0.** תוחלת החיים בגיל מסוים היא המספר הממוצע של שנות החיים הצפויות לאדם שהגיע לאותו גיל.\n"
       },
       {
         "options": [
@@ -234249,7 +234249,7 @@
         ]
       },
       {
-        "text": "\nמלכודת: גבר בן 65 שצפוי לחיות עד גיל 80 מפתה, כי 80.7 היא תוחלת החיים של גברים בלידה; אך מי שכבר הגיע לגיל 65 צפוי לחיות עוד 19.4 שנים, עד 84.4.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל — שנתון סטטיסטי 2024, עמ׳ 131–132, לוחות 2.1–2.3."
+        "text": "\nמלכודת: גבר בן 65 שצפוי לחיות עד גיל 80 מפתה משום שתוחלת החיים בלידה של גברים הגיעה ל־80.7 שנים בשנת 2022. עם זאת, בשנים 2018–2022 גבר שהגיע לגיל 65 היה צפוי לחיות עוד 19.4 שנים, עד גיל 84.4 בממוצע.\n\nאסמכתא · מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל — שנתון סטטיסטי 2024, עמ׳ 131–132, 138, 141–143, לוחות 2.1–2.3."
       }
     ],
     "sourceOptionOrder": true
@@ -480624,8 +480624,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**An ejection fraction below 30% counts as a risk factor, so a mechanical aortic valve needs a target ratio of 2.5 to 3.5 with aspirin instead of the usual 2 to 3.**\n\n**A. Warfarin to ratio 1.5 to 2.0 with aspirin.** This lower range is allowed only for certain mechanical valves such as On-X after 3 months; a standard bileaflet valve does not qualify, so it would be right only if his prosthesis were of that type.\n**B. Warfarin to ratio 2 to 3 with aspirin.** This is the usual mechanical aortic range and his ratio of 2.2 lies inside it, but an ejection fraction of 27% is below 30%; it would be right if his ventricular function were normal and he had no other risk factor.\n**C. Warfarin to ratio 2.5 to 3.5 with aspirin.** Left ventricular dysfunction with an ejection fraction below 30% is a listed risk factor, so his target rises to 2.5 to 3.5 together with aspirin 75 to 325 mg daily, even though he is in sinus rhythm.\n**D. Warfarin 3 months to ratio 2 to 3, then aspirin alone.** Stopping warfarin after 3 months applies to a bioprosthetic aortic valve without risk factors; mechanical valves need lifelong warfarin, so it would be right only for a bioprosthesis in a patient with a normal ejection fraction.\n\nTrap: Warfarin to ratio 2 to 3 with aspirin is tempting because it is the usual aortic range and his ratio of 2.2 already sits in it, but an ejection fraction of 27% is below 30% and moves the target to 2.5 to 3.5.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162.",
-    "ref": "Hazzard 8e, Ch. 75, pp. 1161, 1162",
+    "explanation": "**An ejection fraction below 30% counts as a risk factor, so a mechanical aortic valve needs a target ratio of 2.5 to 3.5 with aspirin instead of the usual 2 to 3.**\n\n**A. Warfarin to ratio 1.5 to 2.0 with aspirin.** This lower range is allowed only for certain mechanical valves such as On-X after 3 months; a standard bileaflet valve does not qualify, so it would be right only if his prosthesis were of that type.\n**B. Warfarin to ratio 2 to 3 with aspirin.** This is the usual mechanical aortic range and his ratio of 2.2 lies inside it, but an ejection fraction of 27% is below 30%; it would be right if his ventricular function were normal and he had no other risk factor.\n**C. Warfarin to ratio 2.5 to 3.5 with aspirin.** Left ventricular dysfunction with an ejection fraction below 30% is a listed risk factor, so his target rises to 2.5 to 3.5 together with aspirin 75 to 325 mg daily, even though he is in sinus rhythm.\n**D. Warfarin 3 months to ratio 2 to 3, then aspirin alone.** Stopping warfarin after 3 months applies to a bioprosthetic aortic valve without risk factors; mechanical valves need lifelong warfarin, so it would be right only for a bioprosthesis in a patient with a normal ejection fraction.\n\nTrap: Warfarin to ratio 2 to 3 with aspirin is tempting because it is the usual aortic range and his ratio of 2.2 already sits in it, but an ejection fraction of 27% is below 30% and moves the target to 2.5 to 3.5.\n\nCurrent practice: Hazzard pairs mechanical valve warfarin therapy with aspirin 75 to 325 mg daily and defines left ventricular dysfunction as an ejection fraction below 30%. The European Society of Cardiology and European Association for Cardio-Thoracic Surgery published updated valvular heart disease guidelines in 2025. They specify first-line treatment for a mechanical heart valve with a vitamin K antagonist alone. Adding low-dose aspirin at 75 to 100 mg/day to a vitamin K antagonist should be considered in selected patients with concomitant symptomatic atherosclerotic disease after weighing individual bleeding risk. They define left ventricular dysfunction as a left ventricular ejection fraction below 35%.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162, Table 75-15; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, Recommendation Table 14 and Table 10, PDF pp. 1, 59.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1161, 1162, Table 75-15; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, Recommendation Table 14 and Table 10, PDF pp. 1, 59",
     "images": [],
     "topic": 52,
     "law": false,
@@ -480695,7 +480695,7 @@
         ]
       },
       {
-        "text": "\nTrap: Warfarin to ratio 2 to 3 with aspirin is tempting because it is the usual aortic range and his ratio of 2.2 already sits in it, but an ejection fraction of 27% is below 30% and moves the target to 2.5 to 3.5.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162."
+        "text": "\nTrap: Warfarin to ratio 2 to 3 with aspirin is tempting because it is the usual aortic range and his ratio of 2.2 already sits in it, but an ejection fraction of 27% is below 30% and moves the target to 2.5 to 3.5.\n\nCurrent practice: Hazzard pairs mechanical valve warfarin therapy with aspirin 75 to 325 mg daily and defines left ventricular dysfunction as an ejection fraction below 30%. The European Society of Cardiology and European Association for Cardio-Thoracic Surgery published updated valvular heart disease guidelines in 2025. They specify first-line treatment for a mechanical heart valve with a vitamin K antagonist alone. Adding low-dose aspirin at 75 to 100 mg/day to a vitamin K antagonist should be considered in selected patients with concomitant symptomatic atherosclerotic disease after weighing individual bleeding risk. They define left ventricular dysfunction as a left ventricular ejection fraction below 35%.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161, 1162, Table 75-15; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, Recommendation Table 14 and Table 10, PDF pp. 1, 59."
       }
     ],
     "content_changed": true
@@ -511418,8 +511418,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**In adults with advanced chronic kidney disease who are well nourished, aim for 0.8 g/kg of protein a day. High intake adds to the risk of progression.**\n\n**A. 0.3 g/kg with ketoacid analogues.** A very low-protein diet needs supplements and close supervision. It would fit a motivated patient at risk of kidney failure who chose it.\n**B. 0.8 g/kg from mixed sources.** Her kidney function is falling while her muscle strength is good. This target reduces the load without endangering nutrition.\n**C. 1.2 g/kg with added supplements.** Higher protein targets are considered in frailty or sarcopenia. They would fit if she had lost weight and strength.\n**D. 1.5 g/kg as at present.** An intake above 1.3 g/kg should be avoided when kidney disease is at risk of progressing. Hers has progressed over a year.\n\nTrap: 1.2 g/kg with added supplements is tempting because older people need muscle, but she is strong and her kidney function is falling.\n\nReference · Hazzard 8e, Ch. 83, pp. 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Figure 19, section 3.3.1, Older adults.",
-    "ref": "Hazzard 8e, Ch. 83, pp. 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Figure 19, section 3.3.1, Older adults",
+    "explanation": "**In adults with advanced chronic kidney disease who are well nourished, aim for 0.8 g/kg of protein a day. High intake adds to the risk of progression.**\n\n**A. 0.3 g/kg with ketoacid analogues.** A very low-protein diet needs supplements and close supervision. It would fit a motivated patient at risk of kidney failure who chose it.\n**B. 0.8 g/kg from mixed sources.** Her kidney function is falling while her muscle strength is good. This target reduces the load without endangering nutrition.\n**C. 1.2 g/kg with added supplements.** Higher protein targets are considered in frailty or sarcopenia. They would fit if she had lost weight and strength.\n**D. 1.5 g/kg as at present.** An intake above 1.3 g/kg should be avoided when kidney disease is at risk of progressing. Hers has progressed over a year.\n\nTrap: 1.2 g/kg with added supplements is tempting because older people need muscle, but she is strong and her kidney function is falling.\n\nKey note: Hazzard notes some evidence that low-protein diets of 0.5 to 0.6 g/kg per day or very low-protein diets of 0.3 to 0.4 g/kg per day may reduce progression to end-stage kidney disease in chronic kidney disease stage 4 or 5. Kidney Disease: Improving Global Outcomes guidance instead suggests maintaining a protein intake of 0.8 g/kg body weight per day in adults with chronic kidney disease stages G3 to G5.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280, 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Recommendation 3.3.1.1, Figure 19, section 3.3.1, Older adults.",
+    "ref": "Hazzard 8e, Ch. 83, pp. 1280, 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Recommendation 3.3.1.1, Figure 19, section 3.3.1, Older adults",
     "images": [],
     "topic": 24,
     "law": false,
@@ -511490,7 +511490,7 @@
         ]
       },
       {
-        "text": "\nTrap: 1.2 g/kg with added supplements is tempting because older people need muscle, but she is strong and her kidney function is falling.\n\nReference · Hazzard 8e, Ch. 83, pp. 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Figure 19, section 3.3.1, Older adults."
+        "text": "\nTrap: 1.2 g/kg with added supplements is tempting because older people need muscle, but she is strong and her kidney function is falling.\n\nKey note: Hazzard notes some evidence that low-protein diets of 0.5 to 0.6 g/kg per day or very low-protein diets of 0.3 to 0.4 g/kg per day may reduce progression to end-stage kidney disease in chronic kidney disease stage 4 or 5. Kidney Disease: Improving Global Outcomes guidance instead suggests maintaining a protein intake of 0.8 g/kg body weight per day in adults with chronic kidney disease stages G3 to G5.\n\nReference · Hazzard 8e, Ch. 83, pp. 1280, 1291, 1295. KDIGO 2024 chronic kidney disease guideline, Recommendation 3.3.1.1, Figure 19, section 3.3.1, Older adults."
       }
     ],
     "content_changed": true
@@ -543840,8 +543840,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**An itchy red patch that follows the dressing border points to sensitivity to the adhesive backing. With scant drainage, a hydrogel sheet suits the wound because it is nonadhesive and absorbs low to moderate drainage.**\n\n**A. Hydrocolloid wafer.** Hydrocolloids carry a possible sensitivity to the adhesive backing, so reapplying one repeats the exposure that produced the patch. It would be right if the skin at the border were unaffected and the wound needed a semi-occlusive dressing.\n**B. Calcium alginate sheet.** Alginates absorb moderate to large drainage and may dry out, so they should not be used on wounds with low exudate. It would be right if the wound drained heavily.\n**C. Transparent film.** Film is self-adhesive and may reinjure the area on removal, so it adds adhesive contact to irritated skin. It would be right for minimal drainage, with no border reaction, when protection from friction and a visible wound are wanted.\n**D. Plain hydrogel sheet.** Hydrogel absorbs low to moderate drainage, is nonadhesive and does not cause reinjury on removal, which fits scant drainage and irritated border skin. It needs a secondary dressing or tape to stay in place.\n\nTrap: Hydrocolloid wafer is the usual choice for a shallow wound with scant drainage, but its adhesive backing is the likely cause of the patch at the border.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2.",
-    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2",
+    "explanation": "**An itchy red patch that follows the dressing border points to sensitivity to the adhesive backing. With scant drainage, a hydrogel sheet suits the wound because it is nonadhesive and absorbs low to moderate drainage.**\n\n**A. Hydrocolloid wafer.** Hydrocolloids carry a possible sensitivity to the adhesive backing, so reapplying one repeats the exposure that produced the patch. It would be right if the skin at the border were unaffected and the wound needed a semi-occlusive dressing.\n**B. Calcium alginate sheet.** Alginates absorb moderate to large drainage and may dry out, so they should not be used on wounds with low exudate. It would be right if the wound drained heavily.\n**C. Transparent film.** Film is self-adhesive and may reinjure the area on removal, so it adds adhesive contact to irritated skin. It would be right for minimal drainage, with no border reaction, when protection from friction and a visible wound are wanted.\n**D. Plain hydrogel sheet.** Hydrogel absorbs low to moderate drainage, is nonadhesive and does not cause reinjury on removal, which fits scant drainage and irritated border skin. It needs a secondary dressing or tape to stay in place.\n\nTrap: Hydrocolloid wafer is the usual choice for a shallow wound with scant drainage, but its adhesive backing is the likely cause of the patch at the border.\n\nKey note: Hazzard classifies hydrogels as high-water dressings that absorb low to moderate drainage. Harrison instead describes hydrogel as a nonabsorbent dressing comprising more than 80% water or glycerin that moisturizes wounds.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2; Harrison 22e, Ch. 293, p. 2181.",
+    "ref": "Hazzard 8e, ch. 46, pp. 693–694, Table 46-2; Harrison 22e, Ch. 293, p. 2181",
     "images": [],
     "topic": 10,
     "law": false,
@@ -543903,7 +543903,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hydrocolloid wafer is the usual choice for a shallow wound with scant drainage, but its adhesive backing is the likely cause of the patch at the border.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2."
+        "text": "\nTrap: Hydrocolloid wafer is the usual choice for a shallow wound with scant drainage, but its adhesive backing is the likely cause of the patch at the border.\n\nKey note: Hazzard classifies hydrogels as high-water dressings that absorb low to moderate drainage. Harrison instead describes hydrogel as a nonabsorbent dressing comprising more than 80% water or glycerin that moisturizes wounds.\n\nReference · Hazzard 8e, ch. 46, pp. 693–694, Table 46-2; Harrison 22e, Ch. 293, p. 2181."
       }
     ],
     "sourceChecked": {
@@ -617726,8 +617726,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Earlier Clostridioides difficile infection (CDI) puts this older woman at high risk during another antibiotic course. Oral vancomycin prophylaxis is effective for preventing a further episode.**\n\n**A. A tapering course of oral vancomycin.** A prolonged taper is used to treat relapse, whereas her stools are now formed. It would fit if diarrhea from CDI had returned after treatment.\n**B. Observation with prompt stool testing.** Waiting offers no protection during the new antibiotic exposure despite her two earlier episodes. It would be reasonable if she had never had CDI.\n**C. Fecal microbiota transplantation.** Transplantation is used for refractory relapse, and she has no active relapse now. It would become relevant if the infection kept returning despite a prolonged vancomycin taper.\n**D. Prophylactic oral vancomycin.** She is older, has had CDI twice and now needs ceftriaxone, so prevention should start with this new course.\n\nTrap: A tapering course of oral vancomycin is tempting after repeated infection, but her formed stools show that the present task is prevention rather than treatment of relapse.\n\nReference · Hazzard 8e, Ch. 104, p. 1675.",
-    "ref": "Hazzard 8e, Ch. 104, p. 1675",
+    "explanation": "**Earlier Clostridioides difficile infection (CDI) puts this older woman at high risk during another antibiotic course. Oral vancomycin prophylaxis is effective for preventing a further episode.**\n\n**A. A tapering course of oral vancomycin.** A prolonged taper is used to treat relapse, whereas her stools are now formed. It would fit if diarrhea from CDI had returned after treatment.\n**B. Observation with prompt stool testing.** Waiting offers no protection during the new antibiotic exposure despite her two earlier episodes. It would be reasonable if she had never had CDI.\n**C. Fecal microbiota transplantation.** Transplantation is used for refractory relapse, and she has no active relapse now. It would become relevant if the infection kept returning despite a prolonged vancomycin taper.\n**D. Prophylactic oral vancomycin.** She is older, has had CDI twice and now needs ceftriaxone, so prevention should start with this new course.\n\nTrap: A tapering course of oral vancomycin is tempting after repeated infection, but her formed stools show that the present task is prevention rather than treatment of relapse.\n\nCurrent practice: Hazzard states that vancomycin prophylaxis is effective in high-risk older adults who require another course of antibiotics. The American Gastroenterological Association Institute published this update in 2026. Its best practice advice instead states that use of vancomycin is not advised during systemic antibiotic administration to prevent Clostridioides difficile infection.\n\nReference · Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 12.",
+    "ref": "Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 12",
     "images": [],
     "topic": 27,
     "law": false,
@@ -617795,7 +617795,7 @@
         ]
       },
       {
-        "text": "\nTrap: A tapering course of oral vancomycin is tempting after repeated infection, but her formed stools show that the present task is prevention rather than treatment of relapse.\n\nReference · Hazzard 8e, Ch. 104, p. 1675."
+        "text": "\nTrap: A tapering course of oral vancomycin is tempting after repeated infection, but her formed stools show that the present task is prevention rather than treatment of relapse.\n\nCurrent practice: Hazzard states that vancomycin prophylaxis is effective in high-risk older adults who require another course of antibiotics. The American Gastroenterological Association Institute published this update in 2026. Its best practice advice instead states that use of vancomycin is not advised during systemic antibiotic administration to prevent Clostridioides difficile infection.\n\nReference · Hazzard 8e, Ch. 104, p. 1675; AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults, 2026, Best Practice Advice 12."
       }
     ]
   },
@@ -627844,8 +627844,8 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Clonal marrow plasma cells above 60% define multiple myeloma requiring treatment, even without organ damage. In an older patient, lenalidomide is paired with weekly low-dose dexamethasone rather than a high-dose schedule.**\n\n**A. Start lenalidomide as a single agent.** Lenalidomide can delay progression in intermediate-risk or high-risk smoldering myeloma. Her 64% plasma cells already place her in multiple myeloma, where corticosteroids are part of essentially every regimen.\n**B. Start lenalidomide with weekly dexamethasone.** Her 64% marrow involvement calls for systemic therapy despite normal organ findings. With lenalidomide, weekly dexamethasone gave better survival than the more toxic high-dose schedule.\n**C. Review clinical and blood findings every 3 months.** This follow-up suits smoldering myeloma, with 10% to 60% clonal plasma cells and no organ damage. Her 64% lies above that range.\n**D. Review clinical and blood findings every 12 months.** Follow-up at 6 to 12 months suits monoclonal gammopathy of undetermined significance, with protein below 30 g/L and plasma cells below 10%. Both of her values exceed those limits.\n\nTrap: \"Review clinical and blood findings every 3 months\" is tempting because she is well and her organ tests are normal, but 64% clonal plasma cells already defines myeloma requiring treatment.\n\nReference · Hazzard 8e, Ch. 95, pp. 1502–1504.",
-    "ref": "Hazzard 8e, Ch. 95, pp. 1502–1504",
+    "explanation": "**Clonal marrow plasma cells above 60% define multiple myeloma requiring treatment, even without organ damage. In an older patient, lenalidomide is paired with weekly low-dose dexamethasone rather than a high-dose schedule.**\n\n**A. Start lenalidomide as a single agent.** Lenalidomide can delay progression in intermediate-risk or high-risk smoldering myeloma. Her 64% plasma cells already place her in multiple myeloma, where corticosteroids are part of essentially every regimen.\n**B. Start lenalidomide with weekly dexamethasone.** Her 64% marrow involvement calls for systemic therapy despite normal organ findings. With lenalidomide, weekly dexamethasone gave better survival than the more toxic high-dose schedule.\n**C. Review clinical and blood findings every 3 months.** This follow-up suits smoldering myeloma, with 10% to 60% clonal plasma cells and no organ damage. Her 64% lies above that range.\n**D. Review clinical and blood findings every 12 months.** Follow-up at 6 to 12 months suits monoclonal gammopathy of undetermined significance, with protein below 30 g/L and plasma cells below 10%. Both of her values exceed those limits.\n\nTrap: \"Review clinical and blood findings every 3 months\" is tempting because she is well and her organ tests are normal, but 64% clonal plasma cells already defines myeloma requiring treatment.\n\nKey note: Hazzard defines smoldering myeloma by clonal bone marrow plasma cells of 10% to 60% without end-organ damage. Hazzard defines patients with more than 60% bone marrow plasma cells as having multiple myeloma for which treatment is indicated. Harrison diagnostic criteria instead set the myeloma-defining clonal bone marrow plasma cell percentage at 60% or more.\n\nReference · Hazzard 8e, Ch. 95, pp. 1502–1504; Harrison 22e, Ch. 116, p. 888, Table 116-1.",
+    "ref": "Hazzard 8e, Ch. 95, pp. 1502–1504; Harrison 22e, Ch. 116, p. 888, Table 116-1",
     "images": [],
     "topic": 26,
     "law": false,
@@ -627913,7 +627913,7 @@
         ]
       },
       {
-        "text": "\nTrap: \"Review clinical and blood findings every 3 months\" is tempting because she is well and her organ tests are normal, but 64% clonal plasma cells already defines myeloma requiring treatment.\n\nReference · Hazzard 8e, Ch. 95, pp. 1502–1504."
+        "text": "\nTrap: \"Review clinical and blood findings every 3 months\" is tempting because she is well and her organ tests are normal, but 64% clonal plasma cells already defines myeloma requiring treatment.\n\nKey note: Hazzard defines smoldering myeloma by clonal bone marrow plasma cells of 10% to 60% without end-organ damage. Hazzard defines patients with more than 60% bone marrow plasma cells as having multiple myeloma for which treatment is indicated. Harrison diagnostic criteria instead set the myeloma-defining clonal bone marrow plasma cell percentage at 60% or more.\n\nReference · Hazzard 8e, Ch. 95, pp. 1502–1504; Harrison 22e, Ch. 116, p. 888, Table 116-1."
       }
     ]
   },
@@ -659017,7 +659017,7 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Hydrogels absorb only low-to-moderate drainage and can macerate surrounding tissues once exudate becomes heavy. Switching to a hydrofiber pad handles heavy drainage while reducing pain and avoiding reinjury on removal in a flat wound.**\n\n**A. Continue the current hydrogel sheet dressing.** Hydrogel sheets provide cooling pain relief and absorb low-to-moderate drainage without reinjury on removal. Once drainage crosses to heavy with periwound maceration, continuing hydrogel worsens maceration and risks candidiasis.\n**B. Pack the bed with dextranomer filler beads.** Dextranomer wound fillers absorb moderate-to-large drainage and are designed to fill cavities, pockets, or undermining. In a painful, flat wound, fillers are unnecessary for cavity packing and can cause a burning sensation on application.\n**C. Pack the bed with calcium alginate rope.** Alginate ropes absorb moderate-to-large drainage and are useful for filling deep cavities, pockets, or undermining. A flat, shallow bed does not require rope packing, whereas a soft hydrofiber pad conforms directly while absorbing heavy fluid.\n**D. Switch to a hydrofiber pad dressing.** Hydrofiber pads absorb moderate-to-large exudate, promote autolysis, provide thermal insulation, reduce wound pain, and cause no reinjury upon removal. Moving to a hydrofiber pad with a secondary dressing addresses heavy drainage and periwound maceration safely.\n\nTrap: Continuing the current hydrogel sheet dressing is tempting for a painful, clean stage 3 pressure injury, but heavy drainage with periwound maceration exceeds hydrogel capacity and calls for a hydrofiber pad dressing.\n\nReference · Hazzard 8e, Ch. 46, p. 694.",
+    "explanation": "**Hydrogels absorb only low-to-moderate drainage and can macerate surrounding tissues once exudate becomes heavy. Switching to a hydrofiber pad handles heavy drainage while reducing pain and avoiding reinjury on removal in a flat wound.**\n\n**A. Continue the current hydrogel sheet dressing.** Hydrogel sheets provide cooling pain relief and absorb low-to-moderate drainage without reinjury on removal. Once drainage crosses to heavy with periwound maceration, continuing hydrogel worsens maceration and risks candidiasis.\n**B. Pack the bed with dextranomer filler beads.** Dextranomer wound fillers absorb moderate-to-large drainage and are designed to fill cavities, pockets, or undermining. In a painful, flat wound, fillers are unnecessary for cavity packing and can cause a burning sensation on application.\n**C. Pack the bed with calcium alginate rope.** Alginate ropes absorb moderate-to-large drainage and are useful for filling deep cavities, pockets, or undermining. A flat, shallow bed does not require rope packing, whereas a soft hydrofiber pad conforms directly while absorbing heavy fluid.\n**D. Switch to a hydrofiber pad dressing.** Hydrofiber pads absorb moderate-to-large exudate, promote autolysis, provide thermal insulation, reduce wound pain, and cause no reinjury upon removal. Moving to a hydrofiber pad with a secondary dressing addresses heavy drainage and periwound maceration safely.\n\nTrap: Continuing the current hydrogel sheet dressing is tempting for a painful, clean stage 3 pressure injury, but heavy drainage with periwound maceration exceeds hydrogel capacity and calls for a hydrofiber pad dressing.\n\nKey note: Hazzard classifies hydrogels as high-water dressings that absorb low to moderate drainage. Harrison instead describes hydrogel as a nonabsorbent dressing comprising more than 80% water or glycerin that moisturizes wounds.\n\nReference · Hazzard 8e, Ch. 46, p. 694, Table 46-2; Harrison 22e, Ch. 293, p. 2181.",
     "explanationParts": [
       {
         "text": "**Hydrogels absorb only low-to-moderate drainage and can macerate surrounding tissues once exudate becomes heavy. Switching to a hydrofiber pad handles heavy drainage while reducing pain and avoiding reinjury on removal in a flat wound.**\n"
@@ -659043,7 +659043,7 @@
         ]
       },
       {
-        "text": "\nTrap: Continuing the current hydrogel sheet dressing is tempting for a painful, clean stage 3 pressure injury, but heavy drainage with periwound maceration exceeds hydrogel capacity and calls for a hydrofiber pad dressing.\n\nReference · Hazzard 8e, Ch. 46, p. 694."
+        "text": "\nTrap: Continuing the current hydrogel sheet dressing is tempting for a painful, clean stage 3 pressure injury, but heavy drainage with periwound maceration exceeds hydrogel capacity and calls for a hydrofiber pad dressing.\n\nKey note: Hazzard classifies hydrogels as high-water dressings that absorb low to moderate drainage. Harrison instead describes hydrogel as a nonabsorbent dressing comprising more than 80% water or glycerin that moisturizes wounds.\n\nReference · Hazzard 8e, Ch. 46, p. 694, Table 46-2; Harrison 22e, Ch. 293, p. 2181."
       }
     ],
     "optionRationales": [
@@ -659076,7 +659076,7 @@
         }
       ]
     ],
-    "ref": "Hazzard 8e, Ch. 46, p. 694",
+    "ref": "Hazzard 8e, Ch. 46, p. 694, Table 46-2; Harrison 22e, Ch. 293, p. 2181",
     "images": [],
     "topic": 10,
     "law": false,
@@ -684542,8 +684542,8 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**His tracing shows atrial fibrillation, a high-risk factor, so interrupting warfarin with his mechanical aortic valve needs heparin bridging once the international normalized ratio (INR) falls below 2.**\n\n**A. Hold warfarin without heparin and restart it after surgery.** His atrial fibrillation rules out an unbridged interruption. This plan would suit a mechanical aortic valve without risk factors, with warfarin held 48 to 72 hours before surgery and restarted within 24 hours after it.\n**B. Hold warfarin, give oral vitamin K and check the ratio daily.** His INR of 2.8 does not call for vitamin K, which can also complicate restarting anticoagulation. Holding warfarin, giving 1 to 2.5 mg of oral vitamin K and checking daily would suit an INR between 5 and 10.\n**C. Hold warfarin and start heparin when the ratio falls below 2.** The irregular rhythm without P waves is atrial fibrillation, so heparin should cover the interruption of his warfarin. Heparin may be held 4 to 6 hours before surgery and restarted as soon as the bleeding risk allows.\n**D. Hold warfarin and give fresh frozen plasma before surgery.** Fresh frozen plasma is preferred for reversing warfarin before an emergency procedure. His repair is booked 2 weeks ahead, which allows a planned interruption with bridging.\n\nTrap: Hold warfarin without heparin and restart it after surgery is the familiar plan for a mechanical aortic valve, but his atrial fibrillation places him in the group that needs bridging.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162.",
-    "ref": "Hazzard 8e, Ch. 75, pp. 1161–1162",
+    "explanation": "**His tracing shows atrial fibrillation, a high-risk factor, so interrupting warfarin with his mechanical aortic valve needs heparin bridging once the international normalized ratio (INR) falls below 2.**\n\n**A. Hold warfarin without heparin and restart it after surgery.** His atrial fibrillation rules out an unbridged interruption. This plan would suit a mechanical aortic valve without risk factors, with warfarin held 48 to 72 hours before surgery and restarted within 24 hours after it.\n**B. Hold warfarin, give oral vitamin K and check the ratio daily.** His INR of 2.8 does not call for vitamin K, which can also complicate restarting anticoagulation. Holding warfarin, giving 1 to 2.5 mg of oral vitamin K and checking daily would suit an INR between 5 and 10.\n**C. Hold warfarin and start heparin when the ratio falls below 2.** The irregular rhythm without P waves is atrial fibrillation, so heparin should cover the interruption of his warfarin. Heparin may be held 4 to 6 hours before surgery and restarted as soon as the bleeding risk allows.\n**D. Hold warfarin and give fresh frozen plasma before surgery.** Fresh frozen plasma is preferred for reversing warfarin before an emergency procedure. His repair is booked 2 weeks ahead, which allows a planned interruption with bridging.\n\nTrap: Hold warfarin without heparin and restart it after surgery is the familiar plan for a mechanical aortic valve, but his atrial fibrillation places him in the group that needs bridging.\n\nCurrent practice: Hazzard treats an international normalized ratio between 5 and 10 by holding warfarin and giving 1 to 2.5 mg of vitamin K orally. For emergency procedures, Hazzard prefers fresh frozen plasma to reverse warfarin. The European Society of Cardiology and European Association for Cardio-Thoracic Surgery published updated valvular heart disease guidelines in 2025. In non-bleeding patients with a supratherapeutic ratio of 4.5 to 10.0, trials did not show a benefit from adding oral vitamin K1 to temporary vitamin K antagonist cessation. For urgent major invasive procedures, four-factor prothrombin complex concentrate should be administered when needed to correct the ratio in time for the intervention.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, sections 14.3.1.2–14.3.1.3, PDF pp. 1, 59.",
+    "ref": "Hazzard 8e, Ch. 75, pp. 1161–1162; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, sections 14.3.1.2–14.3.1.3, PDF pp. 1, 59",
     "images": [],
     "topic": 17,
     "law": false,
@@ -684614,7 +684614,7 @@
         ]
       },
       {
-        "text": "\nTrap: Hold warfarin without heparin and restart it after surgery is the familiar plan for a mechanical aortic valve, but his atrial fibrillation places him in the group that needs bridging.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162."
+        "text": "\nTrap: Hold warfarin without heparin and restart it after surgery is the familiar plan for a mechanical aortic valve, but his atrial fibrillation places him in the group that needs bridging.\n\nCurrent practice: Hazzard treats an international normalized ratio between 5 and 10 by holding warfarin and giving 1 to 2.5 mg of vitamin K orally. For emergency procedures, Hazzard prefers fresh frozen plasma to reverse warfarin. The European Society of Cardiology and European Association for Cardio-Thoracic Surgery published updated valvular heart disease guidelines in 2025. In non-bleeding patients with a supratherapeutic ratio of 4.5 to 10.0, trials did not show a benefit from adding oral vitamin K1 to temporary vitamin K antagonist cessation. For urgent major invasive procedures, four-factor prothrombin complex concentrate should be administered when needed to correct the ratio in time for the intervention.\n\nReference · Hazzard 8e, Ch. 75, pp. 1161–1162; 2025 ESC/EACTS Guidelines for the management of valvular heart disease, p. 4693, sections 14.3.1.2–14.3.1.3, PDF pp. 1, 59."
       }
     ],
     "content_changed": true
@@ -751707,8 +751707,8 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Androgen deprivation lowers bone density by about 2% to 3% a year at first. A man who already has osteoporosis should be considered for an oral bisphosphonate as well as calcium and vitamin D.**\n\n**A. Yearly bone densitometry.** Densitometry follows bone health but does not treat bone loss, and monitoring on supplements would suit a man with normal density. He already has osteoporosis, so drug treatment is due now.\n**B. Monthly intravenous zoledronic acid.** Zoledronic acid has a demonstrated effect on bone metastases, and monthly treatment is aimed at that problem. His cancer is locally advanced, so this would be right if it had spread to bone.\n**C. Monthly subcutaneous denosumab.** This regimen is for preventing skeletal events in castration-resistant disease that has reached bone, which he does not have. It would be a good choice in that setting if his kidney function were poor.\n**D. Weekly oral alendronate.** He has osteoporosis as androgen deprivation begins, and an oral bisphosphonate such as this is advised for low bone density. Treatment matters because fractures are more frequent during androgen deprivation.\n\nTrap: Yearly bone densitometry is tempting because he already takes calcium and vitamin D, but he has osteoporosis before treatment has even begun.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418.",
-    "ref": "Hazzard 8e, Ch. 90, pp. 1417, 1418",
+    "explanation": "**Androgen deprivation lowers bone density by about 2% to 3% a year at first. A man who already has osteoporosis should be considered for an oral bisphosphonate as well as calcium and vitamin D.**\n\n**A. Yearly bone densitometry.** Densitometry follows bone health but does not treat bone loss, and monitoring on supplements would suit a man with normal density. He already has osteoporosis, so drug treatment is due now.\n**B. Monthly intravenous zoledronic acid.** Zoledronic acid has a demonstrated effect on bone metastases, and monthly treatment is aimed at that problem. His cancer is locally advanced, so this would be right if it had spread to bone.\n**C. Monthly subcutaneous denosumab.** This regimen is for preventing skeletal events in castration-resistant disease that has reached bone, which he does not have. In that setting no dose adjustment is required in renal impairment, with regular monitoring of calcium levels advised.\n**D. Weekly oral alendronate.** He has osteoporosis as androgen deprivation begins, and an oral bisphosphonate such as this is advised for low bone density. Treatment matters because fractures are more frequent during androgen deprivation.\n\nTrap: Yearly bone densitometry is tempting because he already takes calcium and vitamin D, but he has osteoporosis before treatment has even begun.\n\nKey note: Hazzard states that subcutaneous denosumab can be used safely in patients with renal insufficiency. Prescribing guidance instead warns that patients with severe renal impairment (creatinine clearance below 30 mL/min) or receiving dialysis are at greater risk of developing hypocalcemia.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418; European Medicines Agency, Xgeva (denosumab) product information, sections 4.2 and 4.4, PDF pp. 3–4.",
+    "ref": "Hazzard 8e, Ch. 90, pp. 1417, 1418; European Medicines Agency, Xgeva (denosumab) product information, sections 4.2 and 4.4, PDF pp. 3–4",
     "images": [],
     "topic": 26,
     "law": false,
@@ -751740,7 +751740,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Monthly subcutaneous denosumab.** This regimen is for preventing skeletal events in castration-resistant disease that has reached bone, which he does not have. It would be a good choice in that setting if his kidney function were poor."
+          "body": ". Monthly subcutaneous denosumab.** This regimen is for preventing skeletal events in castration-resistant disease that has reached bone, which he does not have. In that setting no dose adjustment is required in renal impairment, with regular monitoring of calcium levels advised."
         }
       ],
       [
@@ -751776,7 +751776,7 @@
         ]
       },
       {
-        "text": "\nTrap: Yearly bone densitometry is tempting because he already takes calcium and vitamin D, but he has osteoporosis before treatment has even begun.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418."
+        "text": "\nTrap: Yearly bone densitometry is tempting because he already takes calcium and vitamin D, but he has osteoporosis before treatment has even begun.\n\nKey note: Hazzard states that subcutaneous denosumab can be used safely in patients with renal insufficiency. Prescribing guidance instead warns that patients with severe renal impairment (creatinine clearance below 30 mL/min) or receiving dialysis are at greater risk of developing hypocalcemia.\n\nReference · Hazzard 8e, Ch. 90, pp. 1417, 1418; European Medicines Agency, Xgeva (denosumab) product information, sections 4.2 and 4.4, PDF pp. 3–4."
       }
     ]
   },

@@ -210435,12 +210435,6 @@
       "firstSix": "Denosumab was shown to be noninferior",
       "sha256": "aeb85d0ae88d9f6932bd8e6e7ceadf25d725623d674b9b142e5331970720c4b0"
     },
-    "question/mcq-b4599465efe05cd85a5bf94c/option/2@dd84117162078064bd841e5a4bb6f5b119b29aaf051bb05dd73c29bac487a536": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1418",
-      "firstSix": "Denosumab can be administered as a",
-      "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd"
-    },
     "question/mcq-b4599465efe05cd85a5bf94c/option/3@cc6e6d1cdaf3e2626cc9fc7577090eec2e87e96d0ffd485d6ee5c4d20f2e1d25": {
       "source": "Hazzard 8e",
       "locator": "p. 1417",
@@ -309354,6 +309348,204 @@
       "locator": "PDF p. 15",
       "sha256": "61c20db00bd19418079a4a6daf6105fdd61174e8ce2d24eacb90d118b36fba9c",
       "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/opening@11062e2e1416839dd4811d9c422d0996c20584ddc551029945933ecbdb0aeecd": {
+      "firstSix": "138 בני65 בישר אל 2024 תוחלת",
+      "locator": "PDF p. 140",
+      "sha256": "1fc7d3a723e0a950eafa7fc6d8c5111653b3d77501ee962d2bfb8d64b4cd6f32",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/opening@b6407b2dc889acb2ce9dced91ed2866f70425ddcacadfe55dfefb7780ae9d41c": {
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "locator": "PDF p. 134",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/0@269d55a34038406e78d48f41c8c783fc88d5a027e7c2585787b8c362c951d7f9": {
+      "firstSix": "מידע זה חשוב לתכנון ולבחינה של",
+      "locator": "PDF p. 133",
+      "sha256": "67c6b19da59bdda63b248b93c2c01b570033758081a8b03961c1bf991757b7a0",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/1@f2546ffbca544d989a24c9c0567fc184f165e34a3abb68d346799e3824c23cac": {
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "locator": "PDF p. 134",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/2@6673ec2f9e717947ccbe549c7ab78db9576dfdca646deac963636d682b313a72": {
+      "firstSix": "2014-2010 11.8 13.1 8.8 9.6 6.7",
+      "locator": "PDF p. 145",
+      "sha256": "ddfc89bb3d6f684c340e9354486614ad9bb27015d811d5e379f320bfb77887fc",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/option/3@b2c5cf70cce415075b6a1325306a1b5a4f22cc4af8dc67220c58f377e6a45a00": {
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "locator": "PDF p. 134",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/trap@031bc9a46f295c1056d654f40e52714fd394b23c3623ca1a2d7eea7709343dec": {
+      "firstSix": "תוחלת החיים בגיל65 בשנים2022-2018 א הי",
+      "locator": "PDF p. 134",
+      "sha256": "658adfd216bfa8fd33113ad9b2f1e33219060fc7e813cf7aca57aa053c5f1ace",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-180704b480f1812b1672abc2/trap@1418b31da0827516ef952381fc9ee5a42d0084566cbe66437444d3ad22054fff": {
+      "firstSix": "מידע זה חשוב לתכנון ולבחינה של",
+      "locator": "PDF p. 133",
+      "sha256": "67c6b19da59bdda63b248b93c2c01b570033758081a8b03961c1bf991757b7a0",
+      "source": "law/shnaton-2024.pdf"
+    },
+    "question/mcq-1c09720da724c448454914ad/key-note@8e660c5eb22bd649c18b95b9ae9da6b679e68aa626053cb3e0f440a42474a235": {
+      "firstSix": "There is some evidence that low-protein",
+      "locator": "p. 1280",
+      "sha256": "e40ab78a61f6e5deac78faabd8a98dcffc8299ca97dd12eea76b6304218cb0ba",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-1c09720da724c448454914ad/key-note@d4c3812109e8ee5fb2ce64d84595c9f0e25d9e974e9965f66c8e657fb231b136": {
+      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
+      "locator": "PDF p. 42",
+      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81",
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf"
+    },
+    "question/mcq-239deaf53621452949dbb2f8/key-note@631e537f3c7c69cdac6481686a97f778cd7516ec1bf754f05be44f2ca7231450": {
+      "firstSix": "Other types of dressings include hydrocolloid",
+      "locator": "p. 2181",
+      "sha256": "e74d5f4bf7a93451472b0002cdb7ce2218f5a6e246ca541114dc4292857946ab",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-239deaf53621452949dbb2f8/key-note@97034266d72b084cad7c2b5d9ef52346662e90ab521b1888cee95f97b8eecaf8": {
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "locator": "p. 694",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4ea763ce281881b338490628/current-practice@15e51d385a83a8482e560ea92de892e09d0075907965131a854c6be9d1f72bfd": {
+      "firstSix": "2025 ESC/EACTS Guidelines for the management",
+      "locator": "PDF p. 1",
+      "sha256": "9ebed79a081bcf943f34ea684ddf09147ec87ed80e3680fd8f112c2f1b3537fe",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-4ea763ce281881b338490628/current-practice@65aab7c63ac2333f1b7678a71f52e274ee62f5c2bf86d77a821a2de0948d3835": {
+      "firstSix": "Patients with an INR between 5",
+      "locator": "p. 1161",
+      "sha256": "8ae71fdab770b5a234a6a70f268b35e0f09b55f1a023d47951c4b1d5029f62ed",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4ea763ce281881b338490628/current-practice@a52a46d2c7c0ed3449d906b84cbefe1560e0953709b31f12adfd217131269ae4": {
+      "firstSix": "For emergency procedures it is preferable",
+      "locator": "p. 1162",
+      "sha256": "0b5bdbd5cfdd175faf7926924f3c8ec4f7b4fe6b6e0d2a3664caf0ea4632ad55",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-4ea763ce281881b338490628/current-practice@beb00fbcdc84892ba64886cb09c4d95a5cb7d4bda68f068021b7a8f93e3cee9a": {
+      "firstSix": "Randomized controlled trials and a meta-analysis",
+      "locator": "PDF p. 59",
+      "sha256": "2e690eb365797e2b7d119f9ea3f0733f1c6a12383463e36743f86da07d3d0c33",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-4ea763ce281881b338490628/current-practice@d08d5a8cb69677d2befe66bff498c0cc278d84a81151f31fa6c171da49278a0f": {
+      "firstSix": "Management of anticoagulation therapy before and",
+      "locator": "PDF p. 59",
+      "sha256": "aa84e121fe5298ededaf9c51d493c135f339790fa39b7817252c25fab1d5e29e",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/current-practice@0d054dd9c702728c35939a24aed115516e0bef55a6886a0a12cf61d783631265": {
+      "firstSix": "Copyright 2026 American Gastroenterological Association Institute",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "sha256": "82bb5c288dd4edaa84902412880d4224b8843833ac58a1348b708908c0cc1dfe",
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/current-practice@1268c735cc3325362ca7e9dde2684ed07834b178fecec01eef4ec613fe852026": {
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9/current-practice@a2d8798ee079927f42b96365cc98e0501b7f100e569b5de88acb3f44d548d4bd": {
+      "firstSix": "Vancomycin prophylaxis is also be effective",
+      "locator": "p. 1675",
+      "sha256": "0ceaff72d2bb3dd777fb98ea583f66d727d65d15d07d05aa7a1cd2e02ebde9f7",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-931333cc3fd23da0c84ed044/key-note@631e537f3c7c69cdac6481686a97f778cd7516ec1bf754f05be44f2ca7231450": {
+      "firstSix": "Other types of dressings include hydrocolloid",
+      "locator": "p. 2181",
+      "sha256": "e74d5f4bf7a93451472b0002cdb7ce2218f5a6e246ca541114dc4292857946ab",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-931333cc3fd23da0c84ed044/key-note@97034266d72b084cad7c2b5d9ef52346662e90ab521b1888cee95f97b8eecaf8": {
+      "firstSix": "TABLE 46-2 GENERAL CHARACTERISTICS OF MOISTURE",
+      "locator": "p. 694",
+      "sha256": "21e958c6e5f9db269ae28a4c226c44ee0969af555005c099bf919f9e7dfbd664",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-a137f6d97b3ee01aa90f21b4/current-practice@15e51d385a83a8482e560ea92de892e09d0075907965131a854c6be9d1f72bfd": {
+      "firstSix": "2025 ESC/EACTS Guidelines for the management",
+      "locator": "PDF p. 1",
+      "sha256": "9ebed79a081bcf943f34ea684ddf09147ec87ed80e3680fd8f112c2f1b3537fe",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-a137f6d97b3ee01aa90f21b4/current-practice@3526e14cbbdeb33d5507515ee1f177bb304f2f29e9d978130c721c4e3af1f691": {
+      "firstSix": "Table 10 International normalized ratio targets",
+      "locator": "PDF p. 59",
+      "sha256": "e9bf71f93faf03fe0c599aabc6c380840804e566178a6f4fcd1131bc8e622f39",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-a137f6d97b3ee01aa90f21b4/current-practice@a4c1539f438cb15866c61d19e5d5c699a6b1117c8d18a09c9e73ef7273cb67f0": {
+      "firstSix": "For the management of antithrombotic drugs",
+      "locator": "PDF p. 59",
+      "sha256": "2778b2f4289ef08a2947ae15c45d4b2114f8e54a8774e48e858fd3fb65d2e9fc",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-a137f6d97b3ee01aa90f21b4/current-practice@af15761012b6074b214b83ad14abcd627e3d323f7871850b6c7c0c8ad815096f": {
+      "firstSix": "aInherited or acquired hypercoagulable state LV",
+      "locator": "PDF p. 59",
+      "sha256": "a9a823c2fd9fd099aef9d5c31f0b6a76970fcb30ebe79e439d81e85281a570c8",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
+    },
+    "question/mcq-a137f6d97b3ee01aa90f21b4/current-practice@eb16fd9c2fdf10afe814d755f4cedbf140f21db37e64cfa93e1227acf5048257": {
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "locator": "p. 1161",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/key-note@b5f534d168b6387b949ff9361eab6bc604e3589d4611b3f9ff1b5dca948f7c27": {
+      "firstSix": "Denosumab can be administered as a",
+      "locator": "p. 1418",
+      "sha256": "51a53fbccd9d52cdc30506f005f9a908115a6dd98b262c24d100555d70c85ccd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/key-note@ff0f44d8cd8a7f1f44603262e493d43d2da09f645a9b0e333fa3c5b4db488e62": {
+      "firstSix": "Renal impairment Patients with severe renal",
+      "locator": "PDF p. 4",
+      "sha256": "70c2be5a15a906148c409f6ad54533f5452b359f990967eb1a5d646b5b4f83f6",
+      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf"
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c/option/2@c8a4bd8db8cbb463dcadf9287a227b986f2576d16ebfa3c5dc749278939113f0": {
+      "firstSix": "Renal impairment No dose adjustment is",
+      "locator": "PDF p. 3",
+      "sha256": "29e9e35c37b4e96b2d28c3c9c8ddacb10a96170dc55b3a703c6ac9370f563fe1",
+      "source": "guidelines/EMA-Xgeva-denosumab-EPAR-product-information.pdf"
+    },
+    "question/mcq-efbfbc947bdf200716a4a929/key-note@08947c2d4253974883c149d07ac25e2bf022aa5cac4a4e8f1e5640f1d03dfc0f": {
+      "firstSix": "Smoldering Myeloma Definition Smoldering myeloma is",
+      "locator": "p. 1503",
+      "sha256": "f2eb7d5081e52a62043dc0d7c5fc2c71562eb2a6461fd55e69c648ec5d41f472",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-efbfbc947bdf200716a4a929/key-note@1656944811c7e334bf1cd0377455ecfa28f62aad6fdd36bac37c447e5fcaf584": {
+      "firstSix": "About 90 of patients with more",
+      "locator": "p. 1503",
+      "sha256": "f06195320009c8500ef2d7797f72b596e9e2846f2bc27c76ef728b3ef16ad5c3",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-efbfbc947bdf200716a4a929/key-note@2608cfca5775cf82e716d6f2a993a91a456fcdbedbab1ecc71420674a0666ac9": {
+      "firstSix": "TABLE 116-1 Diagnostic Criteria for Multiple",
+      "locator": "p. 888",
+      "sha256": "38ea363c9320b08b889a56df80079b99745516cc644f6e884b6944b444cf33a9",
+      "source": "Harrison 22e"
     }
   },
   "corrections": {
@@ -325882,8 +326074,8 @@
       "change": "1ff103d49bc50e432ffd53bce8d32b306134e2041f3b9bbe0c253ba8a428e4ca"
     },
     "question/mcq-1c09720da724c448454914ad": {
-      "issue": "meaning-meaning-b03-mcq-1c09720da724c448454914ad",
-      "change": "458bed29603ade374d42eae9d28dc41845ddf2e945cb36db9e1f66dc6edfdced"
+      "change": "c8bd89d70dc6a46c462eb8a18dddf0bb6e5559f39ffdf9b3cea30d231a9e8eae",
+      "issue": "fix-agy-2412/mcq-1c09720da724c448454914ad"
     },
     "question/mcq-1fe337b10d1224a6d320cfd3": {
       "issue": "rewrite-39/serious-infection-with-drug-allergy",
@@ -331262,8 +331454,8 @@
       "change": "822ed87784844c6a20af7a3edc2be073f5d5a5b2ea63889ef76e0850f50421e4"
     },
     "question/mcq-239deaf53621452949dbb2f8": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "ba3f6d00e3c7bc2b86e58050964fa1a97ff17376b47c3ea9bc950b3f51204d27"
+      "change": "325322a0feb51ee0536b9e2b1e70c4b56af610fe9b65d321d4ead4a911ee85f3",
+      "issue": "fix-agy-2412/mcq-239deaf53621452949dbb2f8"
     },
     "question/pq-1670cde551234f06": {
       "issue": "parked-unchecked-16.12.2026",
@@ -331926,8 +332118,8 @@
       "change": "ac8c9edbdd178b4e2f063340a4ee0d56fbe947a49b9221d1fc27ce997e861ceb"
     },
     "question/mcq-a137f6d97b3ee01aa90f21b4": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "42bcf82c942a4d31e527fe42a115e5d29b2229c87d76212690dbd5da65eb0265"
+      "change": "43fabdfa007819d2ebf93104de82fcdecc768750a42ae10424aa9ec72cd34c44",
+      "issue": "fix-agy-2412/mcq-a137f6d97b3ee01aa90f21b4"
     },
     "question/mcq-0ccb63b2ae3d5fe7b83bb2d4": {
       "issue": "parked-unchecked-16.12.2026",
@@ -335470,8 +335662,8 @@
       "change": "8509ddf224dd027e1fd507d88e1c24262a2e9e60da55cd9ff9f40a8e1832e62e"
     },
     "question/mcq-4ea763ce281881b338490628": {
-      "issue": "meaning-meaning-b12-mcq-4ea763ce281881b338490628",
-      "change": "d3b54dbe2ee4c3b8c10ccee59c9f31d3a5aada8e99ebad5169bcb4903dcae74b"
+      "change": "2a6cc506f7e02143d414173cc1249afa486ef73de10fc80e0c2a1cde7aa9d132",
+      "issue": "fix-agy-2412/mcq-4ea763ce281881b338490628"
     },
     "question/mcq-53812c51f9d0abb59e878e76": {
       "issue": "meaning-meaning-b12-mcq-53812c51f9d0abb59e878e76",
@@ -340148,6 +340340,26 @@
     "flashcard/ch30-study-2": {
       "change": "083d00f783cf6611c9c8d98e8448a420fa104bd8044ea2279978c24791c43566",
       "issue": "fix-agy-2412/ch30-study-2"
+    },
+    "question/mcq-180704b480f1812b1672abc2": {
+      "change": "0d993f0c06021b291ad21bd759b7c0a35855b3fdba7f87e10b7303c9904f22aa",
+      "issue": "fix-agy-2412/mcq-180704b480f1812b1672abc2"
+    },
+    "question/mcq-8cbe1a726835bcd14067cdf9": {
+      "change": "efab36fb7b81b7abe226c4871e8d8ac4e8ad25d4ce2e77ed68dc799b0794352f",
+      "issue": "fix-agy-2412/mcq-8cbe1a726835bcd14067cdf9"
+    },
+    "question/mcq-931333cc3fd23da0c84ed044": {
+      "change": "9a1a52fe14e1cc0aa574ae440342abbd16e9250bf2039b372cf5ad629f72dd98",
+      "issue": "fix-agy-2412/mcq-931333cc3fd23da0c84ed044"
+    },
+    "question/mcq-b4599465efe05cd85a5bf94c": {
+      "change": "2a95657cbbaeaf73c6884856c92d6fe16d41b20a5dc71a722be6078b2c9be84d",
+      "issue": "fix-agy-2412/mcq-b4599465efe05cd85a5bf94c"
+    },
+    "question/mcq-efbfbc947bdf200716a4a929": {
+      "change": "10f02dd07218ae3d17318da9eff9f25e8b4f81e979f2ecd0bca67ba63694230c",
+      "issue": "fix-agy-2412/mcq-efbfbc947bdf200716a4a929"
     }
   }
 }
