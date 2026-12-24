@@ -229,7 +229,10 @@ window.HazzardSimulation = (() => {
         loaded=true;await check();
         if(lifetime.signal.aborted)return;
         const v=read();
-        if(!linkedResult||!Object.hasOwn(v.history,linkedResult))linkedResult=null;
+        if(linkedResult&&!Object.hasOwn(v.history,linkedResult)){
+          error='This saved result could not be found on this device.';
+          linkedResult=null;
+        }
         archive=linkedResult&&linkedResult!==v.session?.id?storedSitting(linkedResult,v.history[linkedResult]):null;
         const session=viewed(v);
          const resume=place?.screen==='simulation'&&place.sessionId===(session?.id||null);
