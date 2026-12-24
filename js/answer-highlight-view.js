@@ -116,37 +116,40 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     if(!available()||!bridge())return null;
     if(!range){const sel=getSelection();if(!sel||sel.isCollapsed||sel.rangeCount!==1)return null;range=sel.getRangeAt(0);}
     if(!current.root.contains(range.startContainer)||!current.root.contains(range.endContainer))return null;
-    const parent=n=>n.nodeType===Node.ELEMENT_NODE?n:n.parentElement;
-    const a=parent(range.startContainer).closest('.mcq-option-explanation'),b=parent(range.endContainer).closest('.mcq-option-explanation');
-    if(a!==b)return null;
-    const region=a?'option':'main',optionIndex=a?Number(a.dataset.optionIndex):undefined,shown=regionIndex(current.root,region,optionIndex),canonical=regionIndex(canonicalRoot(current.q),region,optionIndex);
-    if(!shown||!canonical||shown.s.length!==canonical.s.length)return null;
-    const selected=[];for(let i=0;i<shown.nodes.length;i++){const n=shown.nodes[i],o=shown.offs[i];if(range.comparePoint(n,o)>=0&&range.comparePoint(n,o+1)<=0)selected.push(i);}
-    if(!selected.length)return null;let start=selected[0],end=selected[selected.length-1]+1;
-    while(start<end&&/\s/.test(canonical.s[start]))start++;while(end>start&&/\s/.test(canonical.s[end-1]))end--;if(start===end)return null;
-    return {questionId:current.q.id,region,...(a?{optionIndex}:{}),text:canonical.s.slice(start,end),prefix:canonical.s.slice(Math.max(0,start-48),start),suffix:canonical.s.slice(end,end+48)};
+    // Main prose can start above the choices and continue below them. Intersect
+    // the same drag with each region, in the displayed order, before repainting.
+    const source=indexedRegions(canonicalRoot(current.q),current.q),parts=[];
+    for(const {option,ix} of indexedRegions(current.root,current.q)){
+      const {start,end}=bridge().bookOffsets(ix,range);
+      if(end<=start)continue;
+      const canonical=source.find(r=>r.option===option)?.ix;
+      if(!canonical||canonical.s.length!==ix.s.length)return null;
+      const span=trimHighlightSpan(canonical.s,start,end);
+      if(span)parts.push({option,start:span[0],end:span[1],node:ix.nodes[span[0]]});
+    }
+    parts.sort((a,b)=>a.node===b.node?a.start-b.start:a.node.compareDocumentPosition(b.node)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1);
+    return parts.length?{questionId:current.q.id,source,parts}:null;
   }
   function questionPoints(value){
     if(!current)return [];
     const source=indexedRegions(canonicalRoot(current.q),current.q),points=[];
-    let base=0;const bases=new Map();
-    for(const option of [null,...current.order]){
-      const ix=source.find(r=>r.option===option)?.ix;if(!ix)continue;
-      bases.set(option,base);base+=ix.s.length+1;
-    }
+    // A Trap in the main region follows the options. Number by the first
+    // painted character on this screen, independent of the saved option index.
+    const shown=indexedRegions(current.root,current.q),positions=bridge().textIndex(current.root);
     for(const [id,mark] of Object.entries(value.items)){
       if(mark.removed||!mark.number||mark.questionId!==current.q.id)continue;
       const hit=locatePassage(current.q,source,mark);if(!hit)continue;
-      const offset=bases.get(hit.option);points.push({id,mark,start:offset+hit.start,end:offset+hit.end});
+      const ix=shown.find(r=>r.option===hit.option)?.ix;
+      if(!ix?.nodes[hit.start])continue;
+      const position=i=>positions.first.get(ix.nodes[i])+i-ix.first.get(ix.nodes[i]);
+      points.push({id,mark,start:position(hit.start),end:position(hit.end-1)+1});
     }
     return points;
   }
-  function changeRegion(value,mark,colour){
-    const source=indexedRegions(canonicalRoot(current.q),current.q),hit=locatePassage(current.q,source,mark);
-    if(!hit)return {changed:false};
-    const {start,end,option}=hit,regionIx=source.find(r=>r.option===option).ix,text=regionIx.s,items=[];
+  function changeRegion(value,source,{option,start,end},colour){
+    const regionIx=source.find(r=>r.option===option).ix,text=regionIx.s,items=[];
     for(const [id,item] of Object.entries(value.items)){
-      if(item.removed||item.questionId!==mark.questionId)continue;
+      if(item.removed||item.questionId!==current.q.id)continue;
       const found=locatePassage(current.q,source,item);
       if(found&&found.option===option)items.push({id,mark:item,start:found.start,end:found.end});
     }
@@ -171,7 +174,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     }
     function put(left,right,fields,id='a'+crypto.randomUUID()){
       const {optionIndex:previousOption,...rest}=fields;
-      value.items[id]={...rest,questionId:mark.questionId,region:option===null?'main':'option',...(option===null?{}:{optionIndex:option}),
+      value.items[id]={...rest,questionId:current.q.id,region:option===null?'main':'option',...(option===null?{}:{optionIndex:option}),
         text:text.slice(left,right),prefix:text.slice(Math.max(0,left-48),left),suffix:text.slice(right,right+48),
         at:fields.at??now,updatedAt:Math.max(now,(value.items[id]?.updatedAt||0)+1),removed:false};
     }
@@ -183,40 +186,32 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     }
     return {changed:true,consumedIds:new Set(plan.consumed.map(i=>i.id))};
   }
-  function saveSelection(colour,mark){
-    if(!mark||!available()||mark.questionId!==current.q.id)return false;
-    const value=read(),before=structuredClone(value.items),res=changeRegion(value,mark,colour);
-    if(!res?.changed)return res?.open?{open:res.open,choices:res.choices}:false;
-    write(value,res.consumedIds);return undoAnswerChange(before,value);
+  function saveSelection(colour,stroke){
+    if(!stroke||!available()||stroke.questionId!==current.q.id)return false;
+    const value=read(),before=structuredClone(value.items),consumed=new Set();
+    let changed=false,existing;
+    for(const part of stroke.parts){
+      const result=changeRegion(value,stroke.source,part,colour);
+      if(result.open)existing??=result;
+      if(!result.changed)continue;
+      changed=true;
+      for(const id of result.consumedIds)consumed.add(id);
+    }
+    if(!changed)return existing||false;
+    write(value,consumed);
+    return undoAnswerChange(before,value);
   }
   function eraseRange(range){
-    if(!range||!available()||!bridge())return null;
-    if(!current.root.contains(range.startContainer)||!current.root.contains(range.endContainer))return null;
-    const source=indexedRegions(canonicalRoot(current.q),current.q),displayed=indexedRegions(current.root,current.q);
-    const spansByOption=new Map();
-    for(const {option,ix:shown} of displayed){
-      const canonical=source.find(r=>r.option===option)?.ix;
-      if(!canonical||shown.s.length!==canonical.s.length)continue;
-      let first=-1,last=-1;
-      for(let i=0;i<shown.nodes.length;i++){
-        const n=shown.nodes[i],o=shown.offs[i];
-        if(range.comparePoint(n,o)>=0&&range.comparePoint(n,o+1)<=0){
-          if(first<0)first=i;
-          last=i;
-        }
-      }
-      if(first<0)continue;
-      const span=trimHighlightSpan(canonical.s,first,last+1);
-      if(span)spansByOption.set(option,span);
-    }
-    if(!spansByOption.size)return null;
+    const stroke=selection(range);
+    if(!stroke)return null;
+    const {source,parts}=stroke;
     const value=read(),before=structuredClone(value.items),hitIds=[];
     for(const [id,item] of Object.entries(value.items)){
       if(item.removed||item.questionId!==current.q.id)continue;
       const found=locatePassage(current.q,source,item);
       if(!found)continue;
-      const span=spansByOption.get(found.option);
-      if(span&&found.start<span[1]&&found.end>span[0])hitIds.push(id);
+      const span=parts.find(p=>p.option===found.option);
+      if(span&&found.start<span.end&&found.end>span.start)hitIds.push(id);
     }
     if(!hitIds.length)return {count:0,undo:null};
     const prevPts=questionPoints(value),now=Date.now();

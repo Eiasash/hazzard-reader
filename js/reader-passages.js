@@ -240,7 +240,7 @@ function wrapIndexRange(ix,start,end,id,colour,pieces=new Map()){
   }
   return spans;
 }
-window.HazzardHighlighter={disableTextDrag,textIndex,wrapIndexRange,sentences,paintFlashcardMarks,nearestSavedPassage};
+window.HazzardHighlighter={disableTextDrag,textIndex,bookOffsets,wrapIndexRange,sentences,paintFlashcardMarks,nearestSavedPassage};
 function bookContextScore(text,at,m){
   const prefix=m.prefix||'',suffix=m.suffix||'';
   let score=0;
