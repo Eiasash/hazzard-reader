@@ -280672,6 +280672,888 @@
       "locator": "p. 737",
       "firstSix": "Basic research has shown that aged",
       "sha256": "60826d29717d22d4b1778839617edc00a8d7143b6538ae410beaede0975fc98e"
+    },
+    "question/mcq-075934150905206a93ff7f1d/opening@8d032d4bd4a93708fceb14ae9cf22bd69805ca431be659fc032d6859be9bb1e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "For one thing heritability calculations show",
+      "sha256": "d1d2ee7cb7d367c055157a8ff47629c0745ac60585875e1a6bfdfef17021b398"
+    },
+    "question/mcq-075934150905206a93ff7f1d/option/0@2bc277e2a56df80a5de8cbabe14e96be9c1d13e17229fe3e9d3ee57ff8d6e563": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "For one thing heritability calculations show",
+      "sha256": "d1d2ee7cb7d367c055157a8ff47629c0745ac60585875e1a6bfdfef17021b398"
+    },
+    "question/mcq-075934150905206a93ff7f1d/option/1@0afaca54b6130ff37e5b8854cce5693d55ea04ff47329e4f9501f38f8f49188c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "However the magnitude of the influence",
+      "sha256": "fc7154010bdb1a5c26cad4f58c7d5c2538330665373a25b44a976986bfcddca3"
+    },
+    "question/mcq-075934150905206a93ff7f1d/option/1@c605a43254d05af4672356c8bfbac0f95da08d0ba08f3f09e2cf92ecab99bf3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "For one thing heritability calculations show",
+      "sha256": "d1d2ee7cb7d367c055157a8ff47629c0745ac60585875e1a6bfdfef17021b398"
+    },
+    "question/mcq-075934150905206a93ff7f1d/option/2@95541324d5e269f2deb300a5e102f97d419afc6ca67b24844cb7e913ddce703e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Furthermore an unknown but potentially large",
+      "sha256": "ce7405669dbe1e5eed338336edebe7658a3f7eae1ab0cfafa58d030b6b5b3c4a"
+    },
+    "question/mcq-075934150905206a93ff7f1d/option/3@18d962a7180110f5112229f418425d43a01e36ef4ec376359fcd0327b25fcd2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 19",
+      "firstSix": "Thus genetic variants that mold lifespan",
+      "sha256": "1d5b87158452144b035bdb27aa41c1543dc9bf727b58ebb5c11e7a1fcd1f55f5"
+    },
+    "question/mcq-075934150905206a93ff7f1d/trap@72213e9f97f6865612f17a7598373e9e1935bac72eeba45eff1f285559cb4ce4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "For one thing heritability calculations show",
+      "sha256": "d1d2ee7cb7d367c055157a8ff47629c0745ac60585875e1a6bfdfef17021b398"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/opening@0d10c492840a1938b8a469db787d2d72fd20ccb6af4e3e22d33ab129b8fdf907": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Probable DLB should not be based",
+      "sha256": "c74af837f0068420e9319b905fae9bbb467179077986bd432ad931a173ee6ff8"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/opening@7400c0d63731d869c28ac7ecacb03df2c93453a38f5050046910bf3e279eadf3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "If one core feature without any",
+      "sha256": "93d61972a748cb507b83bc38bca594316090b5b535b676da1da1e104b1ce3ad5"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/0@b5efc8c06b98c72229d1cb50e3e677a94e0d25c14abffe8f1e9487d0edcf3f8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/0@ff9668c6aa86396ee475d63a4e110138e7ec3d23b71456b8dfac0cabe2f9f21b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/1@1fc872365c13133d1b77188597a3e83cde6a5a9660607fe6ae3a44257a46ff3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Possible DLB requires one or more",
+      "sha256": "2e0ded9cf8221732b05870e69314951de75a12c433c76d89631494db2d89e83f"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/2@4e799101a379b78938ba49b9a671150aabbab42c2218983efed70e2d4482ff20": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "In PDD cognitive deterioration occurs in",
+      "sha256": "6d58f7eab2eb2b71c907550a74c92233eb31d2d64711a4c1b07ccd17f8fbf571"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/3@4607c0620194baf9182ece14ff5cffbf0ba67524adea93ff5b71f3bc319cb5e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "In DLB there is typically better",
+      "sha256": "ad3a31f8bf7bb305c744e8a9a6188d0d71c841024c688f4489723412c293575a"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/option/3@f667fe756afd6d049abb101725d5d3275f8cce7da4ceca93d1fb5025436a3a42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "DLB often involves early executive dysfunction",
+      "sha256": "ca457f32a24e236ec475b163afce3f11fcde67e8bf0eaf4aca708ca04f4806eb"
+    },
+    "question/mcq-0f5980839fdcf9136b86fb63/trap@7c4ec40de921a8e70f23c207ab40a7bbffda2a155e71b2593b04171f4f7e8cfa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "Probable DLB should not be based",
+      "sha256": "c74af837f0068420e9319b905fae9bbb467179077986bd432ad931a173ee6ff8"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/opening@bc854bed914944cbd82b717cc9498a4836ced42b62d3b499ee9c48deb5c3b76b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 16",
+      "firstSix": "Individuals with a genetic abnormality in",
+      "sha256": "9fe8aa7cd5e7d6e702c1bcc034b113a8bcfa5206016b9aa4d0f5f2c49bd433f5"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/0@685969bfc3e9f644ea9732f185571acecf117b7eddbab9f9459f47af4e2262ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 16",
+      "firstSix": "Individuals with a genetic abnormality in",
+      "sha256": "9fe8aa7cd5e7d6e702c1bcc034b113a8bcfa5206016b9aa4d0f5f2c49bd433f5"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/1@155315cd399128baa5004b6261216401e7a59e48da77ba5edf9e017c80f637fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 5",
+      "firstSix": "In 1996 Bartke and his colleagues",
+      "sha256": "175b496bbf5e8429f9b4e955623eb0e4c5dfd5db6c6cfb9f78a00d0363e39c40"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/2@28bc15d5eba2c183e19648a884d6addd79f8f6ad7d6a86be062666068db88aca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 16",
+      "firstSix": "Individuals with a genetic abnormality in",
+      "sha256": "9fe8aa7cd5e7d6e702c1bcc034b113a8bcfa5206016b9aa4d0f5f2c49bd433f5"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/option/3@339110b1c4bc277b0d498f86b281ec8a55c948dc6da550aa0372de6e52546494": {
+      "source": "Hazzard 8e",
+      "locator": "p. 5",
+      "firstSix": "Since then studies of this mutant",
+      "sha256": "33ccf1d311fc53b903ebd7247226587da0ab8efb628d38f8cb35da0e7b259fec"
+    },
+    "question/mcq-1beb6d0b3c8c582ec4890d73/trap@19ad2569e5534b7149237d30a62d4b36a2fdc367cedb5513d298ff1c92af3514": {
+      "source": "Hazzard 8e",
+      "locator": "p. 5",
+      "firstSix": "In 1996 Bartke and his colleagues",
+      "sha256": "175b496bbf5e8429f9b4e955623eb0e4c5dfd5db6c6cfb9f78a00d0363e39c40"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/opening@2356a1fbe7551764a04acfaadf7a9f9f21da082d1eb6452fb654fc62c3e71804": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "Avoid arguing or trying to reason",
+      "sha256": "49e7bf438f0adc47db71c7036b43f6249f31a2c211406d62abf9a9955438c6cb"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/opening@7daa06873f8b434c765af9c849df8f0938a947b6cf4eaba49275853aaafdfc8d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/0@01bd3fb73da41804ecd1b4b3648c3dc6a72b3cd3bc30cb49a3d9037d91236002": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "The highest risk of mortality occurs",
+      "sha256": "71fcc51624b5cdac47b6d2d3b6c867340409441797e83455bcb8bf9087c05d1b"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/0@6bb5496ca3a587986144d455d6392b80aeeabd0f40ad32377eaf7ffd4af35bbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/1@ff816d92fe88a13ed8b295b59fa6114cfc32ba7ba0e383909df5b052a131f2f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+      "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/2@cc4a70250f9ba3a8a51a957ce299cb2736088613ae1db656f9fe37de69e7a1ba": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "They also recommend that if there",
+      "sha256": "a6394fe76192639ae3d1cf9ed9352eade7fe3ca0cb6a1375e3cba5a21cca1160"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/3@8a0e05155d4130fe969b907e74a04ec2cb9c24a9d5d0e296e045765e2ce694b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "Psychotropic use particularly antipsychotics should be",
+      "sha256": "82c1c8b275351a24094ca9529096e3d19c8d85199bfe2e9f153341df1f52df28"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/option/3@f414d2a87f7bb590707ec906a58cc034346e4ade3211d47dee8cb12f5944b84b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "If a risk/benefit assessment favors the",
+      "sha256": "0cd1782fd9c1c86f35308f1da97a685f2f01b87e9bd4700df0308a19af29e700"
+    },
+    "question/mcq-542eb20ceaf650cfd003d162/trap@a92852b89ccc588aa888122b7aa6dde1d7e3d465fd165cc0ccd19ff9c28e0461": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "The highest risk of mortality occurs",
+      "sha256": "71fcc51624b5cdac47b6d2d3b6c867340409441797e83455bcb8bf9087c05d1b"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/opening@a8714cb75330148f34fd77c554bc12834faa19791deceb273e8608734fdad9d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Asymmetry is common sometimes with one",
+      "sha256": "7a1251869b8be1b2c2509f0d2edde15a0bbafd87bac78665a385760d58741431"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/opening@ec15da4d97697701671d05666cd9d548a1bbae403e38cd6aaaa07d750fc32c35": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Disease onset tends to be later",
+      "sha256": "7031d3d7a5ef1003b4be580ea35d89be306aaed216c96e259278251b93dcb1cb"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/0@7ddb49edde86922aff9f036b2c9bd12ab76a4e74237dfc301712bfe3664683ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 1998 it was discovered that",
+      "sha256": "e03eca2f4647ffc9f5423590fcbdb3de5ad89388aaa2a60603ecc023f9695ae9"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/0@bb9beb1e521e969b7f6b34d625a53c04a2ee072b9d0992344e9496ba21458747": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Mean disease onset is approximately 52",
+      "sha256": "451220aa2198133c2d4718580a1851674d662ae34551a4539e3e374f0efbe715"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/1@6a9c069fc1b5846b79d887531ecf075ff2310700b486d1bd600e6ade1b5eeb7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Asymmetry is common sometimes with one",
+      "sha256": "7a1251869b8be1b2c2509f0d2edde15a0bbafd87bac78665a385760d58741431"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/1@73509add6755fa71a5661bcc2721809dca61ecd09fd6d1749711d39a1aee0d5a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "This mutation appears to account for",
+      "sha256": "3fd6101640272d9982c06ad94a3c92d99b31fffff52f80e83e6afa8413ef17df"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/2@76e301d4527e6a187d87576bf6f7f5cfd765a31413e44e49d3e3edf5547450c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Similarly whether a mutation carrier is",
+      "sha256": "cfd6321f1cddb3a5e871208b0873375c7c1a38ede13c876a38cf45dffd4bcec5"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/2@8e468beb7c7362f9ed1da0225e28b882ea05dd2dcb4396fb3ab7a6ff6f7fe0ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "In 2011 a mutation in the",
+      "sha256": "7be6f0faaf28b7c03b3cf7e1952ab74f5fdbe38451f7fa94b9ae8cf71c51fc06"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/option/3@1df61bcfaa325f609af4264f54dd0010d337a95ef61c254375b4e06137aff636": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Patients with the VCP mutation develop",
+      "sha256": "f8a881bff28283ddc66ff43feff23976b59d2dd8182053341c53a67ba2e61569"
+    },
+    "question/mcq-b6931bbcf22032132037ce77/trap@f78d507c9a0b80019c14ab7d3fa2bb7d8ece999fe14e47bd388580562f7b4e95": {
+      "source": "Hazzard 8e",
+      "locator": "p. 990",
+      "firstSix": "Mean disease onset is approximately 52",
+      "sha256": "451220aa2198133c2d4718580a1851674d662ae34551a4539e3e374f0efbe715"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/opening@c488243e48cdadee146bed3cd102b4cef281eb0fb52436c33756e0c5a085b495": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Rapamycin an inhibitor of the intracellular",
+      "sha256": "664f2ded43ee5c9d9820b4d78b0ff2fd680b88a022136f23bbb491f29be8ab1d"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/opening@f3f8fbb2d8f19a4e7c293897c18bc801f5749b0f000a41cb17d49ae8b3011f84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "The benefits of rapamycin on lifespan",
+      "sha256": "25324cef59bb978f772565220a403a05b4c95d3e825ef0b75ebda29dbbb55b32"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/option/0@5532ecf994afbb33a7ea22cfe0933cb404244ed9f5103a89251a25b17ea123c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Similarly canagliflozin a widely prescribed drug",
+      "sha256": "8e39cdfcfd94b0d9e64e1762bfcbbbbfa2ff3fdcda325a3785f6d1fb52396a35"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/option/1@8ba0130842464a7465bc9c8d8d6575265b9480e27152cbbf9114f5813bd76f99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "17-α-Estradiol a nonfeminizing isoform of estrogen",
+      "sha256": "2b79d251141f4fe97af5544b77d10545ca67ba594226f12d179e1c693420c752"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/option/2@b3f2714694759e0ae811b721fecf7b515547cd6f1c856efe6264da84434e502e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Rapamycin an inhibitor of the intracellular",
+      "sha256": "664f2ded43ee5c9d9820b4d78b0ff2fd680b88a022136f23bbb491f29be8ab1d"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/option/3@bdeec0ab72e2cf0d784b1ed03709939a380a4cbbeb67a2a9e6c0bfa324ccef3f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Another agent nordihydroguaiaretic acid NDGA which",
+      "sha256": "51b495b3179cd0143f923346e47cee82b9b8994f13e538fdabf72b09b738127e"
+    },
+    "question/mcq-db9b1331baf343ee2354792c/trap@b17bda3c23dfba43ca8db670add92b3d8790e0daa16f8b843cb0baa16befc1a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Similarly canagliflozin a widely prescribed drug",
+      "sha256": "8e39cdfcfd94b0d9e64e1762bfcbbbbfa2ff3fdcda325a3785f6d1fb52396a35"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/opening@ff354dd290461d07107554626e6589abb9b3c6f4fd3717f9cf37bf6f73a39fc1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 599",
+      "firstSix": "A randomized controlled trial of 25",
+      "sha256": "f09ce76924465d53bbd73fadc49882f7c792152424071095a4e7217755bc75f5"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/option/0@7e14c9a44f39652fb985b60b0fc28f2d344656fede801b963d5d894a77d289ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 6",
+      "firstSix": "Whether or not DR without malnutrition",
+      "sha256": "1da0cf8dba207da6ef7dd2a184eceb39daebb81f5a116f4677e0978169024ec1"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/option/1@3d4f401b8631d9e80a9274bf094bd908db633607cef758524744c005291e7128": {
+      "source": "Hazzard 8e",
+      "locator": "p. 599",
+      "firstSix": "A randomized controlled trial of 25",
+      "sha256": "f09ce76924465d53bbd73fadc49882f7c792152424071095a4e7217755bc75f5"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/option/1@4c8b0aeedb00f625ef7d8e879b07507baf2d4f4b414e55cb6a543c4ad6c653e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 594",
+      "firstSix": "It was first observed in the",
+      "sha256": "4fe42fb9cf8a68a5c2bdc40de4a0b209daef3abc745e35d64151bbe63d3ab7d1"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/option/2@7e7809957a22edf98a96b0a92a2d9aa47795ef95e58d6675e1b76ae2d37477ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 602",
+      "firstSix": "This method was used in a",
+      "sha256": "f3a8b49453b5e2c27be436da610c2749a0b7defb9072a94dc6652aa1676b74ae"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/option/3@8f26796f4d895e3cdb994131b7e785a699a41be7671fd8f2dc7b58b16044ed07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 599",
+      "firstSix": "A randomized controlled trial of 25",
+      "sha256": "f09ce76924465d53bbd73fadc49882f7c792152424071095a4e7217755bc75f5"
+    },
+    "question/mcq-09ecca0e1748ff46c7421680/trap@fbb0fb75fa9614416ee4193eec64fc3653465d88a00259cc4bbbacde3e8994f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 599",
+      "firstSix": "A randomized controlled trial of 25",
+      "sha256": "f09ce76924465d53bbd73fadc49882f7c792152424071095a4e7217755bc75f5"
+    },
+    "question/mcq-2fd2e00cfbe34e92b1a69a72/opening@4c6eb1631a99baba192ca282228b10e75134fc177bd9eff88956fbb70705866e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-2fd2e00cfbe34e92b1a69a72/option/0@55c64e91cd191657fd67b489af0a591a089a9c2ea00b84a53ee0c370bea430e4": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "ני ב 85 ומעלה כ היו",
+      "sha256": "c625169bd80fe21a203f7cb5886d0c1a58333b9be1b4cc1c65a61de8705ad6f7"
+    },
+    "question/mcq-2fd2e00cfbe34e92b1a69a72/option/1@f8479a02b0cec88609bec44643904361382de6cd361920c300c497aa08c025d6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-2fd2e00cfbe34e92b1a69a72/option/2@bd9fd2c92cc01fd0299120cd1b6957eadb346ca67ce248e36b5944febbf9fa31": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לוח ב בני65 ע ומ לה",
+      "sha256": "e22e40a6522c616c711c4416d35d8fd0825482f1716c5e507e1d34d005bcb54d"
+    },
+    "question/mcq-2fd2e00cfbe34e92b1a69a72/option/3@f32fa3daf834c88c54f7488b35ce7f41abe1f9a3232c4d5fbf20295cb9c56aea": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-2fd2e00cfbe34e92b1a69a72/trap@b47d73560aa3fc10cf7bede646239b4a7833d383371dd2454c63f1cf36e8ce07": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לוח ב בני65 ע ומ לה",
+      "sha256": "e22e40a6522c616c711c4416d35d8fd0825482f1716c5e507e1d34d005bcb54d"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/opening@c57b9a19e5afdbd97176b7e07d0fac27d2a0ad1af2e45d95c08d193a4100e5cb": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חלקם של בני65 ומעלה באוכלוסיי ת",
+      "sha256": "a251a295bce88d955ddc5cf85bf543121eb2bbce4c0dae78df2bc75bbdef77e3"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/option/0@33ccaaf8bc4328e73d3a0df2948b575ee3c6478b418f7e364fe889dbfaa3ed5a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חלקם של בני65 ומעלה באוכלוסיי ת",
+      "sha256": "a251a295bce88d955ddc5cf85bf543121eb2bbce4c0dae78df2bc75bbdef77e3"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/option/0@6bfcf2de4b85acf670c623eecd498f8980d763e2c0b34b46ad12c2ac3c388280": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "נתונים אלו הם ביטוי מובהק למבנה",
+      "sha256": "035b1e1de27b88498e3e165dee1fcf96b371ce321fc69b1e82d24826ccbd8992"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/option/1@e9e8ad8fcc088a816b882b2396fc2e16e7964d561f71fc254784acc49cf605aa": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "5 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "007b6129b4a04ae9c8deb812d7c489a665fcfed77a1c043ece81367dc19d795d"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/option/2@3bc08847769740f6bb134570934856b8e6c499b9dd3d2e5b4a4d3c7516f8ff08": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/option/3@b729c31a682d62394d0a55f4320fea6c94fa2e975b4f73e3cb1cbec4c82ad528": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "חלקם של בני65 ומעלה באוכלוסיי ת",
+      "sha256": "a251a295bce88d955ddc5cf85bf543121eb2bbce4c0dae78df2bc75bbdef77e3"
+    },
+    "question/mcq-66da304773c7eb8e49c5af43/trap@1d0f16079afaad7734e81ff9d5ae54d8dd2ae4d276b0e69c55d6d0b22d1315b6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "5 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "007b6129b4a04ae9c8deb812d7c489a665fcfed77a1c043ece81367dc19d795d"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/opening@0367c175aba2ff14063fda2b00f3dfbc2d7f2aa4480276fc7662e2fdaa498c63": {
+      "source": "Hazzard 8e",
+      "locator": "p. 927",
+      "firstSix": "The choice of antipsychotic should be",
+      "sha256": "493b8d9d8f8026bce9b11c306fc396e0a58b3289c5c59cbd0de68a7195c2a7ac"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/opening@165a1ef632719e77c9643e54665c472303a99c58a4d67e19557422848d0a088a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 5 10 mg",
+      "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/0@058469a85ce4ce84eba91e73025ec200715754f05dd81db91cb3397d239e2efe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Due to its low risk for",
+      "sha256": "4348220df71e17370d419cafcef72c474d5500e4c5589b38bf82118fe94fb921"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/0@9b001f298e5ad5bc1649b64db695560f5c0608853b7f24abd77e10d4f7256bdd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral tablet 6.25 75 mg Excessive",
+      "sha256": "f7e8ba9206367b7ae5429a661233ff377bb01b68cea1557410b8df66f4809828"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/1@3ba11f4ed83771d109a4c16acfa14994f31ca2165faf453f1f81f1e79c84cc3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+      "sha256": "e28cde20ca802190bdec2535e56c0902b27160d7a44fb651904db72d70680bd8"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/1@ab4677da9fab8850914f0e467e778dde1dac4a879d47ec2f161ee437b7ac7a5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Clozapine and quetiapine though not specifically",
+      "sha256": "2136898bfbdd1838f049793e0e8124c52d8aa40ea7f64e35dea54eb2549daf6e"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/2@03ba11c5b3285240386071c227ef6055246a939dfc3377799687b737a94be816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Oral disintegrating tablets 5 10 mg",
+      "sha256": "05fbb26de60a20d0ca88e8fac67a3718c54b73d1221aba0ce5f23314fba5e78a"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/2@64d538426773091f729e590e9cc589adc8e9c9a95fefc06c992a7661da177dc0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Similarly an Agency for Healthcare Research",
+      "sha256": "5cb340d7fc122db0167ad93a1f1667c2f184669f949f4fa94f152674fe8ea40c"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/3@6e0b064f691a5af8a171e58c935e33533c4730697a8f40c4d3d1c73b375047d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Due to the elevated risk of",
+      "sha256": "2083f1e695780affd442a79ceb4328e98d8d85a41de0ff9aeaf2716d4054380b"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/option/3@74c4a66381f6ac6ff969e358491f476505dc149fa7a349c1d329e92054caff3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Due to the elevated risk of",
+      "sha256": "2083f1e695780affd442a79ceb4328e98d8d85a41de0ff9aeaf2716d4054380b"
+    },
+    "question/mcq-6e01f03eded3d2e73e472d19/trap@fd13dc14b7542db4b6c52ccfa5c4ad5b825d09049f108b57444283bf9ed8ab6d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 928",
+      "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+      "sha256": "e28cde20ca802190bdec2535e56c0902b27160d7a44fb651904db72d70680bd8"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/opening@14a4578f191a43432a66ce43086cafef3614662403526cf59e83356bed8740ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Symptoms include sleep disturbance reduced energy",
+      "sha256": "b7586a56a3ec468f1689dcb18bc04a4cb8590854e35ba2444574c82602e14f26"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/opening@a8790fcb034c2bd89facc552678a429506c5f144a406c2636b0906787b1064cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Up to 45 of patients will",
+      "sha256": "cd6dd4eb73a7f2221cc1ccd673b3be854564504d08a5213df5bf0b473179833b"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/option/0@c3353bece0e58ed50a87639053724102e9207180cf26db7603dd61f355a77050": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Symptoms include sleep disturbance reduced energy",
+      "sha256": "b7586a56a3ec468f1689dcb18bc04a4cb8590854e35ba2444574c82602e14f26"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/option/1@1792478dc7a64591f970b8c08632d8bca78a59163e47cb1e04862a28479c9174": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Up to 45 of patients will",
+      "sha256": "cd6dd4eb73a7f2221cc1ccd673b3be854564504d08a5213df5bf0b473179833b"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/option/2@baedc688fe26554c420d3ffefa0814d8434edb6f2019acebd92016594f3f82b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Many patients have symptoms of a",
+      "sha256": "bc4c784118c2e405a5cf2ed8b9a9f9ebc285d5d0faf55e817454f3e1f973791a"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/option/3@a240186b8f5cebfbbbac87a1ca9268de347e333e9ab0fe89d6c313175d22900a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 991",
+      "firstSix": "Similarly about 50 of ALS patients",
+      "sha256": "ba32bc76871bf30752af9bdf1e18bb735eb6802eeb057166559ef1eda2fcdb2a"
+    },
+    "question/mcq-6fd5e1c5704db03766daa5d7/trap@24b7596cf4ae2e683f05e371195178f554258c8cb84fe08ce1475479da01ebbf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Symptoms include sleep disturbance reduced energy",
+      "sha256": "b7586a56a3ec468f1689dcb18bc04a4cb8590854e35ba2444574c82602e14f26"
+    },
+    "question/mcq-93354becb4215261814175fc/opening@190ee496b4501b67b5c185c5ee8e9f395bdc6540c107c5b181259b779c2c7247": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "As the syndrome progresses patients presenting",
+      "sha256": "b9373056c3c99624e6ee978cfa8908b74a3add25e5ea4e826e88fc6a93bcdd9d"
+    },
+    "question/mcq-93354becb4215261814175fc/opening@f452a5a1e807d53aa1c0e91894e8b2468b62c74562458507c6736c92e4090958": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Thus careful attention to the development",
+      "sha256": "36d52ea90ed108f5926a61e4f6979f9b6188fde073e9c5fbc54474d4339e86b4"
+    },
+    "question/mcq-93354becb4215261814175fc/option/0@0d64a74e88353bae0f55f74dfbfe0deaf0fc3cb4060357e8b0a126ad869d7b78": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Other behavioral problems are uncommon in",
+      "sha256": "410d4e1e3c8ff9426db9307d7ef98a50def3897de2c5d9d132ceb8aa9bb78012"
+    },
+    "question/mcq-93354becb4215261814175fc/option/0@b7f047d2ac9e22e70f62de735866c84e6f41c7212cb2fafbce4b9cb24353d66e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "As with FTD the behavioral issues",
+      "sha256": "1e00b41ae69e74a30969d9593348c26dbb7682b5861dc7310cbb30144fec9ae5"
+    },
+    "question/mcq-93354becb4215261814175fc/option/1@78253b2ec9d5d0fac20b2cb47b2d717c08274827a6b9932979fed2a9d9773509": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Clinical genetic and imaging studies have",
+      "sha256": "8e1802bf94e043deb6f650beea40cb0015be16ccc727ca209a0f0725fb5edabf"
+    },
+    "question/mcq-93354becb4215261814175fc/option/2@7ed25f7d9b11ecf683bc6d54673455f58dcb2319bf84657e81e4df76067455d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Most patients show tau pathology at",
+      "sha256": "1536370058da01dd741262180ed73c193ef40500940841c5f034bed77fb346dc"
+    },
+    "question/mcq-93354becb4215261814175fc/option/2@d1d012a193efa3e0b989b19fd644e776b5b216c588cc429e8ebafa3ad2ac528e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Nonfluent Variant Primary Progressive Aphasia Patients",
+      "sha256": "ccab07f662bcab7cedfbc034375c11137febefe19a018ecd2a71a8019ebe09a1"
+    },
+    "question/mcq-93354becb4215261814175fc/option/3@a63ae1fd45c9190e84247d75c2e5a6bee89d38c0114e08e2b880a56a6f483d9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "The core features of DLB are",
+      "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
+    },
+    "question/mcq-93354becb4215261814175fc/trap@6e5788d6cc053e0b7d3de17416d1336fb93ab79dd333131cbb1af87284a914a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "Called logopenic aphasia by Gorno-Tempini and",
+      "sha256": "28dd61025777de8ba69af52ecdd4ffbf82f459931ee32f8e7986a9bc2259743b"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/opening@14d788a17a70043b4c2c15eda8ae8989ac46c1414c86b0d5b1d5e554185d308b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "The importance of the first symptom",
+      "sha256": "bd383a86bfeab0214492c6196ec3d76b67397ac40b9d5cb56323e08b069a37f2"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/opening@52cefea9faa951dc8d66d175c9ba6edf38f93f0adac69deb3f7fcfe14421f263": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Behavioral symptoms are a common late",
+      "sha256": "52cefea9faa951dc8d66d175c9ba6edf38f93f0adac69deb3f7fcfe14421f263"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/0@ec0f1acdff48de90829549d3ef6a8f9b6668e3e6bd6d43444dfa987ddd13af99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "When cognitive testing is completed suspicion",
+      "sha256": "a8905afd7ebdee515fd987a99896de4cc99f5cb5073a8ff09c44e677a2742ec1"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/1@2b11983b51c75beb64b6c85e1ad05919859cbe533049d002669ac323d0a92794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Thus the emergence of behavior and",
+      "sha256": "860da8d28d8f29b5cdc18d02746ad804747b6cb8d0be2c47a7216bd8ab46ae66"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/1@588712c9e7d049b189a24b306824060a3b9ea384703a2abbcfc0e0546c710c40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Behavioral Variant Frontotemporal Dementia bvFTD presents",
+      "sha256": "ce64bf10b5edc9643d4def9c0134e9f2d53cb5e86c8cd099ea2fdc9255161221"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/2@36d5175e10633ec4169a95c678920c0b815bc3a4b9e329dc2530471cef6cff8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "Approximately 20 show TDP pathology usually",
+      "sha256": "c5441ce82099d35caf76fd46c260dda16149ae4cb6867b129dde1def8280ee6a"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/2@a7ce1c6d76bfde18fdec0f7dc17019f194e636c4539b6b7207feabf7a8249118": {
+      "source": "Hazzard 8e",
+      "locator": "p. 988",
+      "firstSix": "As with FTD the behavioral issues",
+      "sha256": "1e00b41ae69e74a30969d9593348c26dbb7682b5861dc7310cbb30144fec9ae5"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/option/3@1d4f9717b25782977f11a3c428d254811a1eb464a810a545d376cfb82b6092fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "The core features of DLB are",
+      "sha256": "bfe771c0db107f672f70b8483b362f79b963b99c9d474a62aca834eb1e1ebc92"
+    },
+    "question/mcq-9db5505a98b0c7907a908379/trap@3bc24a179e982a77d16358f5f431e0d6770087cb41ca2d57a07b4c6c4bc56e06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 989",
+      "firstSix": "Thus the emergence of behavior and",
+      "sha256": "860da8d28d8f29b5cdc18d02746ad804747b6cb8d0be2c47a7216bd8ab46ae66"
+    },
+    "question/mcq-b0168a7cb8699f91008f983e/opening@df81cfee1e15f290dbbca0e6d9300685bb0c1ec76ac9b263c19be3326d46cb19": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-b0168a7cb8699f91008f983e/option/0@636c9c5c2e83943ee9da0c1edcfe1293c364a13573c2c7a736f40ee3152fb515": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "6 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "2caf9dea7e58688d07eb5094e6b0c666d7187731b07f9106ed32b96ef0c903f6"
+    },
+    "question/mcq-b0168a7cb8699f91008f983e/option/1@37c33a5d4311859d70eac4450b571aa4f61feadfe133d3c29c6cf78cfbeb5f3e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני 75 ומעלה כ 57.6",
+      "sha256": "60c8ebfac5539ac13d4dac53f74aa6265b2ae4800c40f762da5f42837c9e7813"
+    },
+    "question/mcq-b0168a7cb8699f91008f983e/option/2@d9ca5a4519aba775fb0b8a81943620d79a47fafb7769f461778c657a7faf3100": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "בקרב בני85 ומעלה כ 61.6 הן",
+      "sha256": "69b159cf226da98cad8569f7d19b361d7807ef4385be611a87cff3a528632426"
+    },
+    "question/mcq-b0168a7cb8699f91008f983e/option/3@0d249884b5a8d033360553e39b64d92233a958db0aac96fbbf0071acc11a6773": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "לוח ג בני65 ומעלה לפי מין",
+      "sha256": "dc37db853b527cb0503462f89528d7c328d2f65a90883fba1cc8d4855fcbaa19"
+    },
+    "question/mcq-b0168a7cb8699f91008f983e/trap@aee31e1028f310d695408052f9c84cdc98f3669e6e381b88875576a90078c923": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "6 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "2caf9dea7e58688d07eb5094e6b0c666d7187731b07f9106ed32b96ef0c903f6"
+    },
+    "question/mcq-c6b6b33185b6ebc90183608f/opening@dc535fb59d2e06c9688409ba20f8d42a6f4335f3cfb7136dd9a6ffce5257a2eb": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "7 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "c4590d77f9c7f9e46cb5bc5928ffd7759ce5a5a88dad8092fbe2e86cbc015514"
+    },
+    "question/mcq-c6b6b33185b6ebc90183608f/option/0@dc427aaad2fa349d2c02fbd118e08badd334ae95cd33dece48e45b87471bbf7e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "חלקם של האזרחים הוותיקים עולה בהדרגה",
+      "sha256": "8e86a5c3a1651c4c697afbc9c1d3ea026fffb8d1c6034557dbf9e6ad50771f0e"
+    },
+    "question/mcq-c6b6b33185b6ebc90183608f/option/1@1c2fb57502476791f852b4a5591b447afe6d4203123286a0759ff54aee5ee80a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "7 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "c4590d77f9c7f9e46cb5bc5928ffd7759ce5a5a88dad8092fbe2e86cbc015514"
+    },
+    "question/mcq-c6b6b33185b6ebc90183608f/option/2@d4fd378c0ce120f59cf4d69da647bae188394ba5787aa1632fb8d6fdcf2b9862": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "בשנת2065 צפויים להיות כ 3.043 מיליון",
+      "sha256": "7b634a3f541eb63913d93ed9699227b2dbf920b30b8954045f1b58448929a580"
+    },
+    "question/mcq-c6b6b33185b6ebc90183608f/option/3@effc1f6fc5f1d3827a00f6392dbd4118cc7fa63d2c432405374ea42e6915205f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "בשנת2065 צפויים להיות כ 3.043 מיליון",
+      "sha256": "7b634a3f541eb63913d93ed9699227b2dbf920b30b8954045f1b58448929a580"
+    },
+    "question/mcq-c6b6b33185b6ebc90183608f/trap@fd7416d25a21fa36b866573db532d3fa9178426f28097aa50ce8d1acb4361cf0": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "חלקם של האזרחים הוותיקים עולה בהדרגה",
+      "sha256": "8e86a5c3a1651c4c697afbc9c1d3ea026fffb8d1c6034557dbf9e6ad50771f0e"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/opening@36ef9efc4d7476ee654d47b34536b2ee51391e7368e20df1871ea3baa9dc77fc": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/option/0@99e779f6c3429abd09fed9d64d480f6fed7a6b3b756a81ccf5282fdafe42d008": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "אחוז ה נשים בנות 65 ומעלה",
+      "sha256": "f86e5fc76243fcd635cf200948c59c927dc8e9e4f2740948ba5ccdd5b6b7d623"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/option/1@186701afea7b443edc00e47d73cc08ee26bb6a9a56ea223b152ca663c83377fb": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "בקרב הנשים כמחצית 48 נשואות כ",
+      "sha256": "476de26bff0f53b929018a86382638d1112fafc1931348670d8060ed40564bcb"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/option/1@e87d7dc80f0fd85e0db39b0488cc7bcec161b2ccdc3d4e1a6a6bea846ec9f377": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/option/2@3df7b0ddabd70c9c6200fea83f33dd4dea1fb6e674b259af9218993387f81bb7": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "בשנת2065 צפויים להיות כ 3.043 מיליון",
+      "sha256": "7b634a3f541eb63913d93ed9699227b2dbf920b30b8954045f1b58448929a580"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/option/3@8b1564aacf466732b80bfb277f13496ea1c7b93c14a42fcda73e86fd7210d944": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-d6fbd41f63e521838a114bc7/trap@31a10f03a8b39391b30c734526074e57f3093e0ea13b06fd0f5fa7138bb4709e": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "ל מטא דאטה הגדרות ו הסברים",
+      "sha256": "7c90940fb8e148d2dcf796cf5045049e1a64a03df94c6c414096d0d2950e77ad"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/opening@0adb7ca21c185761bc3b6a8cdffa2e5c3bc996f2d021aa5f27f6cfb2a6791b60": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/option/0@5283853e78c675b1fd6f16337c65a4d2d0314be08cc59268146164cd397b88b8": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/option/0@6469a5f0502aa70858920a264c5341586255c2019f2659b4311af98905f071c3": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "מחלוקת בין אפוטרופוס לבין קטין חולה",
+      "sha256": "acfca9518ebc781c1472b39346aab361e79546f46dc92ae2ab3e348e199468e1"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/option/1@8d5c66631de2148679afe42b2b076e37f42ccfa1116b36e4c56bdff739653c5f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/option/1@fa7ef21dd15ca313684dc80c9ffbe95d452fcbcd86da8209f0509b5b6904fcbe": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/option/2@bbdd6bd4f79d4c7ca41ff394ee89423c62b678005f24eafe35155c83963211ed": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "א51 חילוקי דעות בין חברי הוועדה",
+      "sha256": "c0b675c6349c08ac6fdcb51d2fa36d12f2509157dbdecb3286e14cac50c178c7"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/option/3@df4638d125ad3be9b098b13f97db68046bb7861e318ee0ac03f28bab3585fdc5": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "מחלוקת בין אפוטרופוס לבין קטין חולה",
+      "sha256": "acfca9518ebc781c1472b39346aab361e79546f46dc92ae2ab3e348e199468e1"
+    },
+    "question/mcq-dad8db9b16ac617b37d7f2e8/trap@c908204a9f3c662c9c927ebaede76c0834afe6cac6ea9720f7fcaa6a927a72dc": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "שאינם רופאים החלטות הוועדה יתקבלו ברוב",
+      "sha256": "9339971a51a2f750a253f171a487e194b2228c8ca235ec40b3c434eb690f9686"
+    },
+    "question/mcq-f2dca2721395c791023099bd/opening@ef344908e58dd3271e9e0b0c35287f2ac72595cd77189c7cd9aa84d7b1c76c47": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-f2dca2721395c791023099bd/option/0@161fff073e9fad9d623668a1abcdd84e07078046b6d33dde30e01830821a41a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-f2dca2721395c791023099bd/option/1@47788fb20ab2adc54156b0dfbd172aa36a62d8fce489c95fd19fb3d6093bc92a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-f2dca2721395c791023099bd/option/2@52c5775962795801bba2ff34911e57684e34406e7021b3301dde439727e9a0a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-f2dca2721395c791023099bd/option/3@3fb78c767094f747217f7ba87d9691ea7a6a24e99065c46b1439270579b851ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/mcq-f2dca2721395c791023099bd/trap@f4eeeaa60f0db10c6c725c5178600f74e1533d41da25c416b358b25554b86438": {
+      "source": "Hazzard 8e",
+      "locator": "p. 926",
+      "firstSix": "TABLE 60-6 GENERAL BEHAVIORAL STRATEGIES FOR",
+      "sha256": "37f96d7d9e6773156a9062ba08605d1e300eef0f9eac9887c2318154576ffacb"
+    },
+    "question/pq-27ba24fa4c58f2a5/opening@6c21bfca5228e0f70d5b1b34362c59ca755e9d83aedac12aa8fcf9bbde7a4961": {
+      "source": "Harrison 22e",
+      "locator": "p. 409",
+      "firstSix": "PV typically begins on mucosal surfaces",
+      "sha256": "dd57d9f4548f06edee1ff37067e04891a6c3d2a9e4760322fbb705b470a2da2f"
+    },
+    "question/pq-27ba24fa4c58f2a5/opening@db9759fb5ffcaf384c03bc0f49aff2a3493e4d8787669d4351c6453f74c5d7a6": {
+      "source": "Harrison 22e",
+      "locator": "p. 409",
+      "firstSix": "This dis ease is characterized by",
+      "sha256": "091f36c5a6e7a20c126bacab93ebf0d2b3b2598d7d8ce39015abe6407cd10eeb"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/0@13d5e6e3f84ba6ecb2cd5b2b5c093dd1d47d5f6ef725fbe2fbe3b7db0b37c115": {
+      "source": "Harrison 22e",
+      "locator": "p. 410",
+      "firstSix": "Patients with PF rarely have intact",
+      "sha256": "86ed11ec38f4f371340aacdb3156ac3bb816cf44eeced9c61125e36500af0b74"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/0@7f54bc3073b03ceb20a4f32536ab58cf81e249d86a107e1a98614386a3f7a7d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 410",
+      "firstSix": "The distribution of lesions in the",
+      "sha256": "66920d565dd499e43a731cbda3e814e3e4eff505d48f664dc8cd4371dd4af94e"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/1@d70dff62ce37b089c4e13dcc2e03f660589c77be8468dfcbeada8ffb90f76b6a": {
+      "source": "Harrison 22e",
+      "locator": "p. 412",
+      "firstSix": "E DERMATITIS HERPETIFORMIS Dermatitis herpetiformis DH",
+      "sha256": "9e4935b215d98aad4dbe74de8474a0560db34c026ce419ff818baf8438199ecc"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/2@542639b06602da8faf51b394206002d459f7dca11b3a73f46a828090cf7b541c": {
+      "source": "Harrison 22e",
+      "locator": "p. 411",
+      "firstSix": "Initial lesions may consist of urticarial",
+      "sha256": "6a04e5e85b5543684d543afec01fc1fbdc1837a03649d7e62c103a4557057e53"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/2@a4b6cddd16431e575bf51d6c89cc647f03374684b8a8d797166bb62f8151d545": {
+      "source": "Harrison 22e",
+      "locator": "p. 411",
+      "firstSix": "The lesions are usually distributed over",
+      "sha256": "6cebfd5734df6e0dd43cbe5f609da2d384e8310c78795b90d3393c5b81244f7a"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/3@8adf8d4872aea394843018894a93c98125f7a1a0912e232b3a3e932f79dca66b": {
+      "source": "Harrison 22e",
+      "locator": "p. 409",
+      "firstSix": "PV typically begins on mucosal surfaces",
+      "sha256": "dd57d9f4548f06edee1ff37067e04891a6c3d2a9e4760322fbb705b470a2da2f"
+    },
+    "question/pq-27ba24fa4c58f2a5/option/3@bc35a6b78b648e6e582243f0d81604789feb3bcd5822221fdcbe8cc81b57511a": {
+      "source": "Harrison 22e",
+      "locator": "p. 409",
+      "firstSix": "Manual pressure to the skin of",
+      "sha256": "aa361264c6e552938985425983a1a54d6877233bd587dd5f04714458b7674a6f"
+    },
+    "question/pq-27ba24fa4c58f2a5/trap@464f4b61e252f29d88c6f9b24ffb59b93681e3b04fdbabddec2526b673760ff8": {
+      "source": "Harrison 22e",
+      "locator": "p. 411",
+      "firstSix": "Initial lesions may consist of urticarial",
+      "sha256": "6a04e5e85b5543684d543afec01fc1fbdc1837a03649d7e62c103a4557057e53"
     }
   },
   "corrections": {

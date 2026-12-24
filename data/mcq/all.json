@@ -35149,67 +35149,59 @@
     "id": "mcq-db9b1331baf343ee2354792c",
     "sourceIndex": 523,
     "kind": "practice",
-    "q": "A healthy 70-year-old man who cycles daily asks his geriatrician to prescribe rapamycin to slow his aging. He read that it lengthened life in mice of both sexes, even when started late in life. His fasting glucose and glycated hemoglobin are normal. How should his geriatrician respond?",
+    "q": "Which drug has extended lifespan in mice of both sexes, even when started late in life?",
     "o": [
-      "Prescribe rapamycin, as mice gained life even when started late",
-      "Prescribe no drug yet, as benefit in people is untested",
-      "Prescribe metformin, as it prevents age-related disease in people",
-      "Recommend resveratrol, as a supplement with fewer side effects"
+      "Canagliflozin",
+      "17-α-estradiol",
+      "Rapamycin",
+      "Nordihydroguaiaretic acid"
     ],
-    "c": 1,
+    "c": 2,
     "accepted": [
-      1
+      2
     ],
     "t": "Hazzard",
-    "explanation": "**No drug has yet been shown to slow aging in people: rapamycin's lifespan gains are in mice, and a trial is only now testing whether metformin delays age-related diseases in healthy older people.** Testing whether an agent safely extends human life would need treatment of young or middle-aged adults for many decades. An agent active in those already old could in principle be tested over 5 to 10 years.\n\n**A. Prescribe rapamycin, as mice gained life even when started late.** Mouse lifespan gains, even from late starts, give hope but have not been tested in people, where inhibiting the mammalian target of rapamycin has so far improved influenza vaccine responses rather than shown longer life.\n**B. Prescribe no drug yet, as benefit in people is untested.** Benefit in people is untested, because showing that an agent safely extends human life would need treatment of young or middle-aged adults for many decades. An agent active in those already old could in principle be tested over 5 to 10 years.\n**C. Prescribe metformin, as it prevents age-related disease in people.** A trial is only now testing whether metformin delays dementia, cancer, heart disease and diabetes in healthy older people, and his normal glucose gives no other reason to prescribe it.\n**D. Recommend resveratrol, as a supplement with fewer side effects.** No supplement promoted against aging, resveratrol included, has been shown to retard, delay or reverse aging in humans, and supplement labeling exempts such products from drug laws.\n\nTrap: Prescribing rapamycin tempts because mice gained life even when treatment began late, but that benefit has not been tested in people, where it has so far improved vaccine responses.\n\nReference · Hazzard 8e, pp. 17, 21.",
-    "ref": "Hazzard 8e, pp. 17, 21",
+    "explanation": "**Rapamycin increases lifespan in both male and female mice. Its benefit seems to be equivalent whether it is started in young adult mice or in mice already past half the median survival age.**\n\n**A. Canagliflozin.** Canagliflozin extends the median lifespan of male mice by 14% but had no benefit in females.\n**B. 17-α-estradiol.** This nonfeminizing estrogen increases the lifespan of male mice by 19% but does not extend lifespan in females.\n**C. Rapamycin.** Rapamycin, an inhibitor of the enzyme mTOR, increases lifespan in both males and females, by as much as 26% at the highest dose tested.\n**D. Nordihydroguaiaretic acid.** Nordihydroguaiaretic acid improves the lifespan of male mice but not of females.\n\nTrap: Canagliflozin is tempting as a familiar diabetes drug with a survival benefit in mice, but that benefit was confined to males.\n\nReference · Hazzard 8e, ch. 1, p. 17.",
+    "ref": "Hazzard 8e, ch. 1, p. 17",
     "images": [],
     "topic": 0,
     "law": false,
     "chapter": "1",
     "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "release": "v739",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 1",
-      "locator": "pp. 17, 21",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T22:30:00+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prescribe rapamycin, as mice gained life even when started late.** Mouse lifespan gains, even from late starts, give hope but have not been tested in people, where inhibiting the mammalian target of rapamycin has so far improved influenza vaccine responses rather than shown longer life."
+          "body": ". Canagliflozin.** Canagliflozin extends the median lifespan of male mice by 14% but had no benefit in females."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Prescribe no drug yet, as benefit in people is untested.** Benefit in people is untested, because showing that an agent safely extends human life would need treatment of young or middle-aged adults for many decades. An agent active in those already old could in principle be tested over 5 to 10 years."
+          "body": ". 17-α-estradiol.** This nonfeminizing estrogen increases the lifespan of male mice by 19% but does not extend lifespan in females."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Prescribe metformin, as it prevents age-related disease in people.** A trial is only now testing whether metformin delays dementia, cancer, heart disease and diabetes in healthy older people, and his normal glucose gives no other reason to prescribe it."
+          "body": ". Rapamycin.** Rapamycin, an inhibitor of the enzyme mTOR, increases lifespan in both males and females, by as much as 26% at the highest dose tested."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Recommend resveratrol, as a supplement with fewer side effects.** No supplement promoted against aging, resveratrol included, has been shown to retard, delay or reverse aging in humans, and supplement labeling exempts such products from drug laws."
+          "body": ". Nordihydroguaiaretic acid.** Nordihydroguaiaretic acid improves the lifespan of male mice but not of females."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**No drug has yet been shown to slow aging in people: rapamycin's lifespan gains are in mice, and a trial is only now testing whether metformin delays age-related diseases in healthy older people.** Testing whether an agent safely extends human life would need treatment of young or middle-aged adults for many decades. An agent active in those already old could in principle be tested over 5 to 10 years.\n"
+        "text": "**Rapamycin increases lifespan in both male and female mice. Its benefit seems to be equivalent whether it is started in young adult mice or in mice already past half the median survival age.**\n"
       },
       {
         "options": [
@@ -35232,12 +35224,19 @@
         ]
       },
       {
-        "text": "\nTrap: Prescribing rapamycin tempts because mice gained life even when treatment began late, but that benefit has not been tested in people, where it has so far improved vaccine responses.\n\nReference · Hazzard 8e, pp. 17, 21."
+        "text": "\nTrap: Canagliflozin is tempting as a familiar diabetes drug with a survival benefit in mice, but that benefit was confined to males.\n\nReference · Hazzard 8e, ch. 1, p. 17."
       }
     ],
+    "examForm": "fact",
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 1",
+      "locator": "Hazzard 8e, ch. 1, p. 17",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:50+00:00"
+    }
   },
   {
     "id": "mcq-74a0305090fcc330100088db",
@@ -63907,67 +63906,59 @@
     "id": "mcq-075934150905206a93ff7f1d",
     "sourceIndex": 832,
     "kind": "practice",
-    "q": "Two sisters aged 82 and 84 attend a geriatric clinic. Both parents lived past 95, yet the older sister has heart failure, diabetes and arthritis while the younger has none of these. The younger sister asks whether their parents' long lives mean she can count on reaching 95. Which statement best guides counseling?",
+    "q": "What share of the variation in human lifespan is attributed to genetic factors?",
     "o": [
-      "Her parents' longevity predicts 70% to 80% of her own lifespan",
-      "Her sister's illnesses show that the family ages at a fast rate",
-      "Both parents past 95 assure her of the same longevity",
-      "Genes account for about 15% to 20% of variation in lifespan"
+      "5% to 10%",
+      "15% to 20%",
+      "30% to 40%",
+      "50% to 60%"
     ],
-    "c": 3,
+    "c": 1,
     "accepted": [
-      3
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Heritability estimates attribute only 15% to 20% of the variation in human lifespan to genetic factors, so long-lived parents predict little, and the sisters' divergent health is expected.**\n\n**A. Her parents' longevity predicts 70% to 80% of her own lifespan.** Heritability calculations attribute about 15% to 20%, not 70% to 80%, of lifespan variation among humans to genetic factors.\n**B. Her sister's illnesses show that the family ages at a fast rate.** Part of the measured heritability reflects variants raising the risk of specific illnesses, which alter mortality from one disease rather than the rate of aging.\n**C. Both parents past 95 assure her of the same longevity.** With genetic factors explaining about 15% to 20% of lifespan variation, parental survival past 95 cannot assure hers.\n**D. Genes account for about 15% to 20% of variation in lifespan.** Only 15% to 20% of the variation in human lifespan is attributable to genetic factors, though genetic influence on longevity may rise at the oldest ages.\n\nTrap: Long-lived parents assuring her the same longevity tempts because both reached 95, but genetic factors explain only about 15% to 20% of lifespan variation.\n\nReference · Hazzard 8e, pp. 17, 19.",
-    "ref": "Hazzard 8e, pp. 17, 19",
+    "explanation": "**Heritability calculations attribute 15% to 20% of the variation in lifespan among humans to genetic factors.**\n\n**A. 5% to 10%.** Heritability calculations give 15% to 20%, so 5% to 10% understates the genetic share.\n**B. 15% to 20%.** Only 15% to 20% of the variation in lifespan among humans can be attributed to genetic factors. The influence of genetics on longevity may rise with increasing age.\n**C. 30% to 40%.** This overstates the share, and a large fraction of the genetic variation probably reflects susceptibility to specific diseases rather than aging itself.\n**D. 50% to 60%.** A share this large is unsupported, and variants that act on aging itself are likely to influence only a small fraction of the variation in how long people live.\n\nTrap: 30% to 40% is tempting because long life seems to run in families, but heritability accounts for 15% to 20% of the variation.\n\nReference · Hazzard 8e, ch. 1, pp. 17, 19.",
+    "ref": "Hazzard 8e, ch. 1, pp. 17, 19",
     "images": [],
     "topic": 0,
     "law": false,
     "chapter": "1",
     "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "release": "v739",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 1",
-      "locator": "pp. 17, 19",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:54:47+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her parents' longevity predicts 70% to 80% of her own lifespan.** Heritability calculations attribute about 15% to 20%, not 70% to 80%, of lifespan variation among humans to genetic factors."
+          "body": ". 5% to 10%.** Heritability calculations give 15% to 20%, so 5% to 10% understates the genetic share."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her sister's illnesses show that the family ages at a fast rate.** Part of the measured heritability reflects variants raising the risk of specific illnesses, which alter mortality from one disease rather than the rate of aging."
+          "body": ". 15% to 20%.** Only 15% to 20% of the variation in lifespan among humans can be attributed to genetic factors. The influence of genetics on longevity may rise with increasing age."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Both parents past 95 assure her of the same longevity.** With genetic factors explaining about 15% to 20% of lifespan variation, parental survival past 95 cannot assure hers."
+          "body": ". 30% to 40%.** This overstates the share, and a large fraction of the genetic variation probably reflects susceptibility to specific diseases rather than aging itself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Genes account for about 15% to 20% of variation in lifespan.** Only 15% to 20% of the variation in human lifespan is attributable to genetic factors, though genetic influence on longevity may rise at the oldest ages."
+          "body": ". 50% to 60%.** A share this large is unsupported, and variants that act on aging itself are likely to influence only a small fraction of the variation in how long people live."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Heritability estimates attribute only 15% to 20% of the variation in human lifespan to genetic factors, so long-lived parents predict little, and the sisters' divergent health is expected.**\n"
+        "text": "**Heritability calculations attribute 15% to 20% of the variation in lifespan among humans to genetic factors.**\n"
       },
       {
         "options": [
@@ -63990,12 +63981,19 @@
         ]
       },
       {
-        "text": "\nTrap: Long-lived parents assuring her the same longevity tempts because both reached 95, but genetic factors explain only about 15% to 20% of lifespan variation.\n\nReference · Hazzard 8e, pp. 17, 19."
+        "text": "\nTrap: 30% to 40% is tempting because long life seems to run in families, but heritability accounts for 15% to 20% of the variation.\n\nReference · Hazzard 8e, ch. 1, pp. 17, 19."
       }
     ],
+    "examForm": "fact",
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 1",
+      "locator": "Hazzard 8e, ch. 1, pp. 17, 19",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:50+00:00"
+    }
   },
   {
     "id": "mcq-52b5b64f0fdb2a8b735c0dd8",
@@ -64285,67 +64283,59 @@
     "id": "mcq-1beb6d0b3c8c582ec4890d73",
     "sourceIndex": 836,
     "kind": "practice",
-    "q": "A 73-year-old woman with knee osteoarthritis, early lens opacity and stage 3 chronic kidney disease brings a private clinic's offer of daily growth hormone injections to slow all three problems together. Her pituitary history is unremarkable, and her insulin-like growth factor (IGF-1) level sits at the low end of the adult range. How should her physician respond?",
+    "q": "Which finding is reported in people with the Laron growth hormone receptor mutation?",
     "o": [
-      "Start growth hormone, as her IGF-1 level is low for an adult",
-      "Start dehydroepiandrosterone, as a milder hormone treatment",
-      "Order pituitary stimulation testing before deciding on injections",
-      "Advise against it, as low growth hormone signals favor long life"
+      "Low cancer mortality and little adult-onset diabetes",
+      "A lifespan more than 40% longer than in controls",
+      "High serum levels of insulin-like growth factors",
+      "Early cataracts and early cognitive decline"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Growth hormone to slow aging should be declined: in long-lived dwarf mice, loss of growth hormone and insulin-like growth factor (IGF-1) signals delays kidney disease, arthritis and cataracts together.** People with a defective growth hormone receptor and very low IGF-1 are much less likely to die of cancer or develop adult-onset diabetes.\n\n**A. Start growth hormone, as her IGF-1 level is low for an adult.** A low IGF-1 level with age is not a deficit to correct: longevity in dwarf and receptor-deficient mice comes mainly from loss of growth hormone and IGF-1 signals, and early growth hormone injections cancel it.\n**B. Start dehydroepiandrosterone, as a milder hormone treatment.** Requests for testosterone, growth hormone or dehydroepiandrosterone as a rejuvenation remedy rest on a myth, and no agent touted against aging has been shown to retard, delay or reverse it in humans.\n**C. Order pituitary stimulation testing before deciding on injections.** Her pituitary history is unremarkable, and even proven growth hormone deficiency is generally not worth treating in older people.\n**D. Advise against it, as low growth hormone signals favor long life.** Loss of growth hormone and IGF-1 signals underlies the long life and delayed kidney, joint and lens disease of dwarf mice, so geriatricians dispel the rejuvenation myth rather than prescribe the hormone.\n\nTrap: Starting growth hormone tempts because her IGF-1 is at the low end of the adult range, but lower growth hormone and IGF-1 signaling marks long-lived mice, and hormone rejuvenation is a myth to dispel.\n\nReference · Hazzard 8e, ch. 1, pp. 5, 7, 16, 21, and ch. 97, pp. 1526–1527, 1529.",
-    "ref": "Hazzard 8e, ch. 1, pp. 5, 7, 16, 21, and ch. 97, pp. 1526–1527, 1529",
+    "explanation": "**People with the Laron mutation of the growth hormone receptor were much less likely than control subjects to die of cancer or to be diagnosed with adult-onset diabetes.**\n\n**A. Low cancer mortality and little adult-onset diabetes.** Carriers in an Ecuadorian community were much less likely than controls to die of cancer or to be diagnosed with adult-onset diabetes.\n**B. A lifespan more than 40% longer than in controls.** An increase of more than 40% in mean and maximal lifespan was reported in Ames dwarf mice, not in people.\n**C. High serum levels of insulin-like growth factors.** Their serum levels of insulin-like growth factors were very low, as expected when the growth hormone receptor is abnormal.\n**D. Early cataracts and early cognitive decline.** In dwarf mice with low growth hormone signals, cataracts and cognitive decline are delayed, the reverse of this choice.\n\nTrap: A lifespan more than 40% longer is tempting because it is the best-known result of low growth hormone signaling, but it was measured in dwarf mice.\n\nReference · Hazzard 8e, ch. 1, pp. 5, 16.",
+    "ref": "Hazzard 8e, ch. 1, pp. 5, 16",
     "images": [],
     "topic": 0,
     "law": false,
     "chapter": "1",
     "chapterTitle": "BIOLOGY OF AGING AND LONGEVITY",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "release": "v739",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Chs. 1 and 97",
-      "locator": "Hazzard pp. 5, 7, 16, 21, 1526–1527, 1529",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T22:30:00+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start growth hormone, as her IGF-1 level is low for an adult.** A low IGF-1 level with age is not a deficit to correct: longevity in dwarf and receptor-deficient mice comes mainly from loss of growth hormone and IGF-1 signals, and early growth hormone injections cancel it."
+          "body": ". Low cancer mortality and little adult-onset diabetes.** Carriers in an Ecuadorian community were much less likely than controls to die of cancer or to be diagnosed with adult-onset diabetes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Start dehydroepiandrosterone, as a milder hormone treatment.** Requests for testosterone, growth hormone or dehydroepiandrosterone as a rejuvenation remedy rest on a myth, and no agent touted against aging has been shown to retard, delay or reverse it in humans."
+          "body": ". A lifespan more than 40% longer than in controls.** An increase of more than 40% in mean and maximal lifespan was reported in Ames dwarf mice, not in people."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Order pituitary stimulation testing before deciding on injections.** Her pituitary history is unremarkable, and even proven growth hormone deficiency is generally not worth treating in older people."
+          "body": ". High serum levels of insulin-like growth factors.** Their serum levels of insulin-like growth factors were very low, as expected when the growth hormone receptor is abnormal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Advise against it, as low growth hormone signals favor long life.** Loss of growth hormone and IGF-1 signals underlies the long life and delayed kidney, joint and lens disease of dwarf mice, so geriatricians dispel the rejuvenation myth rather than prescribe the hormone."
+          "body": ". Early cataracts and early cognitive decline.** In dwarf mice with low growth hormone signals, cataracts and cognitive decline are delayed, the reverse of this choice."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Growth hormone to slow aging should be declined: in long-lived dwarf mice, loss of growth hormone and insulin-like growth factor (IGF-1) signals delays kidney disease, arthritis and cataracts together.** People with a defective growth hormone receptor and very low IGF-1 are much less likely to die of cancer or develop adult-onset diabetes.\n"
+        "text": "**People with the Laron mutation of the growth hormone receptor were much less likely than control subjects to die of cancer or to be diagnosed with adult-onset diabetes.**\n"
       },
       {
         "options": [
@@ -64368,12 +64358,19 @@
         ]
       },
       {
-        "text": "\nTrap: Starting growth hormone tempts because her IGF-1 is at the low end of the adult range, but lower growth hormone and IGF-1 signaling marks long-lived mice, and hormone rejuvenation is a myth to dispel.\n\nReference · Hazzard 8e, ch. 1, pp. 5, 7, 16, 21, and ch. 97, pp. 1526–1527, 1529."
+        "text": "\nTrap: A lifespan more than 40% longer is tempting because it is the best-known result of low growth hormone signaling, but it was measured in dwarf mice.\n\nReference · Hazzard 8e, ch. 1, pp. 5, 16."
       }
     ],
+    "examForm": "fact",
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 1",
+      "locator": "Hazzard 8e, ch. 1, pp. 5, 16",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:50+00:00"
+    }
   },
   {
     "id": "mcq-fb7876f48837c2cd5f94c43d",
@@ -67942,67 +67939,59 @@
     "id": "mcq-09ecca0e1748ff46c7421680",
     "sourceIndex": 875,
     "kind": "practice",
-    "q": "A 77-year-old woman with a body mass index of 18 kg/m2 has lost 4 kg over 6 months and walks more slowly. She read that a 2-year randomized trial of 25% calorie restriction in nonobese adults slowed the advance of a calculated physiologic age, and she asks to start the same diet. What should the physician advise?",
+    "q": "Which statement about the 2-year randomized trial of calorie restriction in nonobese adults is correct?",
     "o": [
-      "Cut her intake by 25% for 2 years, matching the trial",
-      "Hold off the full 25% and begin with a 10% cut instead",
-      "Hold off dieting and assess the cause of her weight loss",
-      "Cut her intake by 40%, the cut that extended rodent lifespan"
+      "It found restriction safe, and it showed that restriction extends human lifespan.",
+      "It found restriction safe, and it tested a 40% cut in calorie intake.",
+      "It found restriction safe, and its later analysis showed faster advance of physiologic age.",
+      "It found restriction safe, and it improved clinical measures of aging-related diseases."
     ],
-    "c": 2,
+    "c": 3,
     "accepted": [
-      2
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**A trial of 25% calorie restriction in nonobese adults was safe and can improve clinical measures and biomarkers of aging. Benefits were shown without malnutrition, so they do not carry over to an underweight woman losing weight.** In rodents, restriction without malnutrition extended lifespan by up to 40%.\n\n**A. Cut her intake by 25% for 2 years, matching the trial.** That regimen was tested in nonobese adults, and she is already underweight and losing weight. Restriction benefits came without malnutrition, which her weight loss already threatens.\n**B. Hold off the full 25% and begin with a 10% cut instead.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition.\n**C. Hold off dieting and assess the cause of her weight loss.** Her low body mass index and unintended weight loss point to undernutrition, the opposite of restriction without malnutrition, and older adults are at greater risk of harm from unproven interventions.\n**D. Cut her intake by 40%, the cut that extended rodent lifespan.** Rodents fed about 30% or 40% less food lived up to 40% longer. That benefit came from restriction without malnutrition, unlike her, as she is already underweight and losing weight.\n\nTrap: Cutting her intake to match the trial tempts, but that trial enrolled nonobese adults, so its results do not carry over to an underweight woman losing weight.\n\nReference · Hazzard 8e, pp. 5, 593–594, 599, 602–603.",
-    "ref": "Hazzard 8e, pp. 5, 593–594, 599, 602–603",
+    "explanation": "**The randomized trial of 25% calorie restriction in nonobese adults showed that dietary restriction is safe and well tolerated and can improve clinical measures of aging-related diseases as well as biomarkers of aging.**\n\n**A. It found restriction safe, and it showed that restriction extends human lifespan.** The trial measured clinical measures and biomarkers, and whether dietary restriction without malnutrition would extend human longevity is unknown.\n**B. It found restriction safe, and it tested a 40% cut in calorie intake.** The trial tested 25% calorie restriction. Up to 40% is the lifespan extension seen in laboratory rodents on restricted intake.\n**C. It found restriction safe, and its later analysis showed faster advance of physiologic age.** A post-hoc analysis showed that caloric restriction for 2 years reduced the advancement of physiologic age compared with control participants.\n**D. It found restriction safe, and it improved clinical measures of aging-related diseases.** Restriction was safe and well tolerated, and it improved clinical measures of aging-related diseases as well as biomarkers of aging.\n\nTrap: A 40% cut in calorie intake is tempting because 40% is the famous rodent figure, but the trial tested 25% calorie restriction.\n\nReference · Hazzard 8e, ch. 1, p. 6, and ch. 40, pp. 594, 599, 602.",
+    "ref": "Hazzard 8e, ch. 1, p. 6, and ch. 40, pp. 594, 599, 602",
     "images": [],
     "topic": 0,
     "law": false,
     "chapter": "40",
     "chapterTitle": "Applied Clinical Geroscience",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "release": "v735",
-      "route": "fix78-harden",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 40",
-      "locator": "pp. 5, 593–594, 599, 602–603",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-13T21:53:35+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Cut her intake by 25% for 2 years, matching the trial.** That regimen was tested in nonobese adults, and she is already underweight and losing weight. Restriction benefits came without malnutrition, which her weight loss already threatens."
+          "body": ". It found restriction safe, and it showed that restriction extends human lifespan.** The trial measured clinical measures and biomarkers, and whether dietary restriction without malnutrition would extend human longevity is unknown."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hold off the full 25% and begin with a 10% cut instead.** A smaller cut still restricts intake in someone already losing weight, while animal benefits came from restriction without malnutrition."
+          "body": ". It found restriction safe, and it tested a 40% cut in calorie intake.** The trial tested 25% calorie restriction. Up to 40% is the lifespan extension seen in laboratory rodents on restricted intake."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Hold off dieting and assess the cause of her weight loss.** Her low body mass index and unintended weight loss point to undernutrition, the opposite of restriction without malnutrition, and older adults are at greater risk of harm from unproven interventions."
+          "body": ". It found restriction safe, and its later analysis showed faster advance of physiologic age.** A post-hoc analysis showed that caloric restriction for 2 years reduced the advancement of physiologic age compared with control participants."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cut her intake by 40%, the cut that extended rodent lifespan.** Rodents fed about 30% or 40% less food lived up to 40% longer. That benefit came from restriction without malnutrition, unlike her, as she is already underweight and losing weight."
+          "body": ". It found restriction safe, and it improved clinical measures of aging-related diseases.** Restriction was safe and well tolerated, and it improved clinical measures of aging-related diseases as well as biomarkers of aging."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A trial of 25% calorie restriction in nonobese adults was safe and can improve clinical measures and biomarkers of aging. Benefits were shown without malnutrition, so they do not carry over to an underweight woman losing weight.** In rodents, restriction without malnutrition extended lifespan by up to 40%.\n"
+        "text": "**The randomized trial of 25% calorie restriction in nonobese adults showed that dietary restriction is safe and well tolerated and can improve clinical measures of aging-related diseases as well as biomarkers of aging.**\n"
       },
       {
         "options": [
@@ -68025,12 +68014,19 @@
         ]
       },
       {
-        "text": "\nTrap: Cutting her intake to match the trial tempts, but that trial enrolled nonobese adults, so its results do not carry over to an underweight woman losing weight.\n\nReference · Hazzard 8e, pp. 5, 593–594, 599, 602–603."
+        "text": "\nTrap: A 40% cut in calorie intake is tempting because 40% is the famous rodent figure, but the trial tested 25% calorie restriction.\n\nReference · Hazzard 8e, ch. 1, p. 6, and ch. 40, pp. 594, 599, 602."
       }
     ],
+    "examForm": "statement",
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 40",
+      "locator": "Hazzard 8e, ch. 1, p. 6, and ch. 40, pp. 594, 599, 602",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:50+00:00"
+    }
   },
   {
     "id": "mcq-5745d0b2997faaeeffccb6fc",
@@ -76887,20 +76883,20 @@
     "id": "mcq-6e01f03eded3d2e73e472d19",
     "sourceIndex": 971,
     "kind": "practice",
-    "q": "An 86-year-old with Alzheimer dementia remains dangerously aggressive despite individualized care. A nonemergency antipsychotic trial is agreed. He accepts dissolving tablets but pockets ordinary ones. Diabetes is poorly controlled and previous risperidone caused rigidity. Which low daily dose best fits the formulation and adverse effect constraints?",
+    "q": "An 86-year-old man with Alzheimer dementia remains dangerously aggressive despite individualized care, and a time-limited antipsychotic trial is agreed. He has poorly controlled diabetes and orthostatic hypotension with falls. Risperidone caused rigidity last year. Which drug best fits his risks?",
     "o": [
-      "Olanzapine 2.5 mg orally",
-      "Quetiapine 12.5 mg orally",
-      "Aripiprazole 5 mg orally",
-      "Haloperidol 0.5 mg orally"
+      "Clozapine",
+      "Quetiapine",
+      "Aripiprazole",
+      "Haloperidol"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Aripiprazole is available as a disintegrating tablet and has a low risk of extrapyramidal effects. Use the lowest effective dose.**\n\n**A. Olanzapine 2.5 mg orally.** A disintegrating tablet is available, but the high risk of hyperglycemia is a particular disadvantage with his poor diabetic control.\n**B. Quetiapine 12.5 mg orally.** The dose is at the low end of the range, but its conventional tablet fails the administration requirement.\n**C. Aripiprazole 5 mg orally.** The disintegrating formulation meets his administration needs and 5 mg is the lower end of the dementia dosing range.\n**D. Haloperidol 0.5 mg orally.** This drug has a high risk of extrapyramidal effects. It is unsuitable as initial nonemergency treatment for dementia-related aggression.\n\nTrap: Olanzapine offers a dissolving tablet. Its metabolic effects still pose a substantial risk in poorly controlled diabetes.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3.",
-    "ref": "Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3",
+    "explanation": "**The choice of antipsychotic is guided by the target symptoms, the side-effect profile and the formulation. Aripiprazole carries a lower risk of extrapyramidal symptoms, and its listed effects include neither diabetes nor orthostatic hypotension.**\n\n**A. Clozapine.** Clozapine has a low risk of extrapyramidal symptoms and is a good option for psychotic symptoms in dementia with Lewy bodies. Its effects include orthostatic hypotension, weight gain and diabetes mellitus, the hazards he already has.\n**B. Quetiapine.** Quetiapine causes sedation and orthostatic hypotension and carries a moderate risk of diabetes mellitus, so it would aggravate his falls. It suits a patient with parkinsonism, because it is less likely than other antipsychotics to worsen parkinsonian symptoms.\n**C. Aripiprazole.** Its listed effects are sedation, nausea and weight gain, with a lower risk of extrapyramidal symptoms, so it avoids his diabetic, orthostatic and extrapyramidal hazards. It is among the most effective agents for overall neuropsychiatric symptoms.\n**D. Haloperidol.** Haloperidol has an elevated risk of extrapyramidal side effects and should not be a first-line neuroleptic in nonemergent situations. He has already become rigid on risperidone.\n\nTrap: Quetiapine is tempting after rigidity on risperidone because it spares movement, but it causes orthostatic hypotension and carries a moderate risk of diabetes mellitus.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Table 60-8.",
+    "ref": "Hazzard 8e, ch. 60, pp. 927–928, Table 60-8",
     "images": [],
     "topic": 6,
     "law": false,
@@ -76910,47 +76906,39 @@
     "topics": [
       49
     ],
-    "sourceChecked": {
-      "release": "practice-rewrite-3",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:55:43+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Olanzapine 2.5 mg orally.** A disintegrating tablet is available, but the high risk of hyperglycemia is a particular disadvantage with his poor diabetic control."
+          "body": ". Clozapine.** Clozapine has a low risk of extrapyramidal symptoms and is a good option for psychotic symptoms in dementia with Lewy bodies. Its effects include orthostatic hypotension, weight gain and diabetes mellitus, the hazards he already has."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Quetiapine 12.5 mg orally.** The dose is at the low end of the range, but its conventional tablet fails the administration requirement."
+          "body": ". Quetiapine.** Quetiapine causes sedation and orthostatic hypotension and carries a moderate risk of diabetes mellitus, so it would aggravate his falls. It suits a patient with parkinsonism, because it is less likely than other antipsychotics to worsen parkinsonian symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Aripiprazole 5 mg orally.** The disintegrating formulation meets his administration needs and 5 mg is the lower end of the dementia dosing range."
+          "body": ". Aripiprazole.** Its listed effects are sedation, nausea and weight gain, with a lower risk of extrapyramidal symptoms, so it avoids his diabetic, orthostatic and extrapyramidal hazards. It is among the most effective agents for overall neuropsychiatric symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Haloperidol 0.5 mg orally.** This drug has a high risk of extrapyramidal effects. It is unsuitable as initial nonemergency treatment for dementia-related aggression."
+          "body": ". Haloperidol.** Haloperidol has an elevated risk of extrapyramidal side effects and should not be a first-line neuroleptic in nonemergent situations. He has already become rigid on risperidone."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Aripiprazole is available as a disintegrating tablet and has a low risk of extrapyramidal effects. Use the lowest effective dose.**\n"
+        "text": "**The choice of antipsychotic is guided by the target symptoms, the side-effect profile and the formulation. Aripiprazole carries a lower risk of extrapyramidal symptoms, and its listed effects include neither diabetes nor orthostatic hypotension.**\n"
       },
       {
         "options": [
@@ -76973,12 +76961,18 @@
         ]
       },
       {
-        "text": "\nTrap: Olanzapine offers a dissolving tablet. Its metabolic effects still pose a substantial risk in poorly controlled diabetes.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Tables 60-7 and 60-8, and Reus et al., American Journal of Psychiatry 2016, statements 8 and 14, PDF p. 3."
+        "text": "\nTrap: Quetiapine is tempting after rigidity on risperidone because it spares movement, but it causes orthostatic hypotension and carries a moderate risk of diabetes mellitus.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Table 60-8."
       }
     ],
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
+      "locator": "Hazzard 8e, ch. 60, pp. 927–928, Table 60-8",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-7b58f76782234650b2b31fd8",
@@ -97304,7 +97298,8 @@
     "retiredReason": "The key combines two solutions to two explicit clues. Both medication review and help with meals have dedicated cases."
   },
   {
-    "id": "mcq-db0d77e3eba4ee45af9ed027", "retired": true,
+    "id": "mcq-db0d77e3eba4ee45af9ed027",
+    "retired": true,
     "sourceIndex": 1191,
     "kind": "practice",
     "q": "An 81-year-old with malnutrition, heart failure and chronic obstructive pulmonary disease has a daily fluid limit that leaves 250 mL for oral supplements. Which daily serving meets the minimum energy and protein goals for oral supplementation within that allowance?",
@@ -228263,67 +228258,59 @@
     "id": "mcq-f2dca2721395c791023099bd",
     "sourceIndex": 3680,
     "kind": "practice",
-    "q": "A 78-year-old woman with moderate dementia resists dressing four mornings a week. At a home visit she moves both arms freely and recognizes her clothes. Her daughter lays out two outfits in a quiet room and waits for a choice. She then says, “Pick up the shirt, put your arms through and fasten the buttons.” Her mother stops and pushes the shirt away. The daughter has begun missing work. Which change should the nurse rehearse with her first?",
+    "q": "A 78-year-old woman with moderate dementia resists dressing most mornings. She recognizes her clothes and moves her arms freely. In a quiet room her daughter offers two outfits, then says, \"Pick up the shirt, put your arms in and fasten the buttons.\" Her mother pushes the shirt away. Which change should come first?",
     "o": [
-      "Lay out a single outfit before breakfast",
-      "Put a picture of a shirt on the drawer",
-      "Pause after giving the first instruction",
-      "Allow extra time for choosing the outfit"
+      "Offer a single outfit",
+      "Give one or two steps at a time",
+      "Label the drawer with a picture",
+      "Move her to a quieter room"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**A choice between two outfits is reasonable, but a sequence of three actions overloads the task. Give one or two steps at a time.**\n\n**A. Lay out a single outfit before breakfast.** The current two options already meet the limit for simultaneous choices, and the breakdown follows selection.\n**B. Put a picture of a shirt on the drawer.** Visual cues help with object recognition, which is preserved when she selects her clothes.\n**C. Pause after giving the first instruction.** Separating the actions brings each command within the recommended limit of one or two steps.\n**D. Allow extra time for choosing the outfit.** Extra time helps when decisions are rushed, but the daughter already waits until the choice is complete.\n\nTrap: A single outfit reduces the choice load, but it leaves the three-step command that actually interrupts dressing.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 60, pp. 925–926, Table 60-6. NICE guideline NG97, recommendation 1.11.1, pp. 33–34.",
-    "ref": "Hazzard 8e, ch. 59, p. 915 and ch. 60, pp. 925–926, Table 60-6. NICE guideline NG97, recommendation 1.11.1, pp. 33–34",
+    "explanation": "**A person overwhelmed by a task needs simple verbal commands of one or two steps at a time.**\n\n**A. Offer a single outfit.** A choice between two outfits is within the advice to offer simple choices, no more than two at a time.\n**B. Give one or two steps at a time.** Her daughter strings several actions into a single command, whereas simple verbal commands should carry one or two steps at a time.\n**C. Label the drawer with a picture.** Pictures and other visual reminders help when the person no longer recognizes objects, and she recognizes her clothes.\n**D. Move her to a quieter room.** Eliminating noise and distractions helps a person overwhelmed by a task, but she is already being dressed in a quiet room.\n\nTrap: Offering a single outfit is tempting because choice seems to be the burden, but two options are within the limit, and the overload lies in the multistep command.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6.",
+    "ref": "Hazzard 8e, ch. 60, p. 926, Table 60-6",
     "images": [],
     "topic": 6,
     "law": false,
-    "chapter": "59",
-    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "chapter": "60",
+    "chapterTitle": "Behavioral Symptoms of Dementia and Psychoactive Drug Therapy",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "release": "practice-rewrite-1",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, ch. 59, p. 915 and ch. 60, pp. 925–926, Table 60-6. NICE guideline NG97, recommendation 1.11.1, pp. 33–34",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:24:27+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Lay out a single outfit before breakfast.** The current two options already meet the limit for simultaneous choices, and the breakdown follows selection."
+          "body": ". Offer a single outfit.** A choice between two outfits is within the advice to offer simple choices, no more than two at a time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Put a picture of a shirt on the drawer.** Visual cues help with object recognition, which is preserved when she selects her clothes."
+          "body": ". Give one or two steps at a time.** Her daughter strings several actions into a single command, whereas simple verbal commands should carry one or two steps at a time."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pause after giving the first instruction.** Separating the actions brings each command within the recommended limit of one or two steps."
+          "body": ". Label the drawer with a picture.** Pictures and other visual reminders help when the person no longer recognizes objects, and she recognizes her clothes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Allow extra time for choosing the outfit.** Extra time helps when decisions are rushed, but the daughter already waits until the choice is complete."
+          "body": ". Move her to a quieter room.** Eliminating noise and distractions helps a person overwhelmed by a task, but she is already being dressed in a quiet room."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A choice between two outfits is reasonable, but a sequence of three actions overloads the task. Give one or two steps at a time.**\n"
+        "text": "**A person overwhelmed by a task needs simple verbal commands of one or two steps at a time.**\n"
       },
       {
         "options": [
@@ -228346,12 +228333,18 @@
         ]
       },
       {
-        "text": "\nTrap: A single outfit reduces the choice load, but it leaves the three-step command that actually interrupts dressing.\n\nReference · Hazzard 8e, ch. 59, p. 915 and ch. 60, pp. 925–926, Table 60-6. NICE guideline NG97, recommendation 1.11.1, pp. 33–34."
+        "text": "\nTrap: Offering a single outfit is tempting because choice seems to be the burden, but two options are within the limit, and the overload lies in the multistep command.\n\nReference · Hazzard 8e, ch. 60, p. 926, Table 60-6."
       }
     ],
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
+      "locator": "Hazzard 8e, ch. 60, p. 926, Table 60-6",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-1ef9317d38505c47a9f03c80",
@@ -248319,20 +248312,20 @@
     "id": "mcq-542eb20ceaf650cfd003d162",
     "sourceIndex": 4666,
     "kind": "practice",
-    "q": "An 83-year-old with Alzheimer dementia repeatedly struck his wife despite behavioral interventions for delusions of intruders. After 4 weeks of risperidone 0.5 mg daily he still mentions intruders, but distress and assaults have stopped. He tolerates treatment. Which statement best guides dose review?",
+    "q": "An 83-year-old man with Alzheimer dementia struck his wife repeatedly, distressed by a belief that intruders entered the house. After 4 weeks of risperidone 0.5 mg daily the distress and assaults have stopped. He still mentions intruders calmly, and he tolerates the drug. What is the best plan?",
     "o": [
-      "The belief warrants 1 mg daily",
-      "His current response is adequate",
-      "Nonresponse warrants withdrawal",
-      "A different antipsychotic is indicated"
+      "Increase risperidone to 1 mg daily",
+      "Switch to olanzapine",
+      "Taper and withdraw risperidone",
+      "Continue risperidone 0.5 mg daily"
     ],
-    "c": 1,
+    "c": 3,
     "accepted": [
-      1
+      3
     ],
     "t": "Hazzard",
-    "explanation": "**Resolution of distress and associated aggression is a meaningful response despite a residual delusion. Further escalation can add toxicity without meeting another clinical need.**\n\n**A. The belief warrants 1 mg daily.** The residual belief is no longer distressing, so increasing exposure solely to suppress it adds unnecessary risk.\n**B. His current response is adequate.** He has achieved the target response on a low dose. Plan an attempt to taper within 4 months of starting treatment.\n**C. Nonresponse warrants withdrawal.** The 4-week withdrawal rule applies to lack of clinically significant benefit, whereas the dangerous behavior has stopped.\n**D. A different antipsychotic is indicated.** A switch can be considered when severe, dangerous or distressing symptoms persist, none of which describes his current state.\n\nTrap: Withdrawal for nonresponse mistakes a persistent belief for continued distress or aggression.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Table 60-8 and American Psychiatric Association dementia antipsychotic guideline 2016, PDF pp. 12, 27.",
-    "ref": "Hazzard 8e, ch. 60, pp. 927–928, Table 60-8 and American Psychiatric Association dementia antipsychotic guideline 2016, PDF pp. 12, 27",
+    "explanation": "**An antipsychotic is started at a low dose and titrated to the minimum effective dose as tolerated. Symptoms that are not distressing the person can be ignored.**\n\n**A. Increase risperidone to 1 mg daily.** The risk of death with antipsychotics appears to rise with the dose. His distress and assaults have already resolved at 0.5 mg, so a higher dose adds risk without a target.\n**B. Switch to olanzapine.** Olanzapine adds a high risk of weight gain and hyperglycemia, and a calm residual belief gives no reason to change the drug.\n**C. Taper and withdraw risperidone.** Tapering and withdrawal after 4 weeks applies when there has been no significant response, whereas he has responded.\n**D. Continue risperidone 0.5 mg daily.** The targets of treatment, his distress and assaults, have resolved, so 0.5 mg is the minimum effective dose. Use should stay time-limited, because the symptoms may resolve.\n\nTrap: Raising risperidone to 1 mg is tempting because the belief persists, but a belief that no longer distresses him is not a target, and risk rises with the dose.\n\nReference · Hazzard 8e, ch. 60, pp. 926–928, Tables 60-6 to 60-8.",
+    "ref": "Hazzard 8e, ch. 60, pp. 926–928, Tables 60-6 to 60-8",
     "images": [],
     "topic": 6,
     "law": false,
@@ -248341,47 +248334,39 @@
     "sourceType": "Hazzard practice",
     "source": "drill",
     "drillNumber": 12,
-    "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
-      "locator": "Hazzard 8e, ch. 60, pp. 927–928, Table 60-8 and American Psychiatric Association dementia antipsychotic guideline 2016, PDF pp. 12, 27",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The belief warrants 1 mg daily.** The residual belief is no longer distressing, so increasing exposure solely to suppress it adds unnecessary risk."
+          "body": ". Increase risperidone to 1 mg daily.** The risk of death with antipsychotics appears to rise with the dose. His distress and assaults have already resolved at 0.5 mg, so a higher dose adds risk without a target."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His current response is adequate.** He has achieved the target response on a low dose. Plan an attempt to taper within 4 months of starting treatment."
+          "body": ". Switch to olanzapine.** Olanzapine adds a high risk of weight gain and hyperglycemia, and a calm residual belief gives no reason to change the drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Nonresponse warrants withdrawal.** The 4-week withdrawal rule applies to lack of clinically significant benefit, whereas the dangerous behavior has stopped."
+          "body": ". Taper and withdraw risperidone.** Tapering and withdrawal after 4 weeks applies when there has been no significant response, whereas he has responded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". A different antipsychotic is indicated.** A switch can be considered when severe, dangerous or distressing symptoms persist, none of which describes his current state."
+          "body": ". Continue risperidone 0.5 mg daily.** The targets of treatment, his distress and assaults, have resolved, so 0.5 mg is the minimum effective dose. Use should stay time-limited, because the symptoms may resolve."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Resolution of distress and associated aggression is a meaningful response despite a residual delusion. Further escalation can add toxicity without meeting another clinical need.**\n"
+        "text": "**An antipsychotic is started at a low dose and titrated to the minimum effective dose as tolerated. Symptoms that are not distressing the person can be ignored.**\n"
       },
       {
         "options": [
@@ -248404,15 +248389,21 @@
         ]
       },
       {
-        "text": "\nTrap: Withdrawal for nonresponse mistakes a persistent belief for continued distress or aggression.\n\nReference · Hazzard 8e, ch. 60, pp. 927–928, Table 60-8 and American Psychiatric Association dementia antipsychotic guideline 2016, PDF pp. 12, 27."
+        "text": "\nTrap: Raising risperidone to 1 mg is tempting because the belief persists, but a belief that no longer distresses him is not a target, and risk rises with the dose.\n\nReference · Hazzard 8e, ch. 60, pp. 926–928, Tables 60-6 to 60-8."
       }
     ],
-    "content_changed": true,
     "topics": [
       49
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 60",
+      "locator": "Hazzard 8e, ch. 60, pp. 926–928, Tables 60-6 to 60-8",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-af65114b1a5bad5efb987a9d",
@@ -317983,11 +317974,11 @@
     "id": "pq-27ba24fa4c58f2a5",
     "sourceIndex": 5389,
     "kind": "practice",
-    "q": "A 50-year-old man seeks medical attention for progressive mucosal and skin issues. He reports initially experiencing blistering of his buccal mucosa followed by severely painful blistering lesions on neck, axilla, and trunk. The lesions are also sometimes itchy (figure below). You also note that manual pressure on his skin can lead to separation of the epidermis. He points out areas of previous lesions that have healed with hyperpigmentation but no scarring. Which of the following is the most likely diagnosis?\n\n**Figure**\n\nCourtesy of Robert Swerlick, MD.",
+    "q": "A 72-year-old man has had painful erosions of the gums and palate for 2 months. Flaccid blisters have now appeared on his chest and rupture easily, leaving raw areas, and gentle pressure on nearby skin separates its surface. Which diagnosis fits best?",
     "o": [
-      "Bullous pemphigoid",
-      "Dermatitis herpetiformis",
       "Pemphigus foliaceus",
+      "Dermatitis herpetiformis",
+      "Bullous pemphigoid",
       "Pemphigus vulgaris"
     ],
     "c": 3,
@@ -317997,8 +317988,8 @@
     "t": "Harrison 22e review question",
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 62, Immunologically Mediated Skin Diseases",
-    "ref": "Harrison 22e review question · Harrison ch. 62, Immunologically Mediated Skin Diseases",
-    "explanation": "**Painful blisters and erosions that begin in the mouth and spread to the skin, with epidermis that peels under pressure (Nikolsky's sign), are pemphigus vulgaris.** The photograph shows a raw, red tongue with a thick whitish coating, in keeping with oral erosions. The disease can be fatal, so systemic glucocorticoids are started early, often with rituximab.\n\n**A. Bullous pemphigoid.** Bullous pemphigoid blisters form below the epidermis, so they are tense, and they usually appear on the lower abdomen, groin and flexor surfaces of older people. Mouth lesions occur in only some patients.\n**B. Dermatitis herpetiformis.** Dermatitis herpetiformis causes intensely itchy small papules and vesicles on elbows, knees, buttocks and scalp, tied to gluten sensitivity. It does not begin as painful mouth blisters.\n**C. Pemphigus foliaceus.** Pemphigus foliaceus splits the skin higher in the epidermis and almost always spares mucous membranes. It shows shallow, crusted erosions rather than mouth disease.\n**D. Pemphigus vulgaris.** Antibodies to desmoglein break the bonds between epidermal cells, giving fragile blisters of mouth, neck, axilla and trunk. Lesions usually heal without scarring, and the healed sites stay hyperpigmented for some time.\n\nTrap: Pemphigus foliaceus tempts because it has the same cell separation and skin distribution, but it almost always spares the mouth, where this illness started.\n\nReference · Harrison 22e, Ch. 62, pp. 409, 410, 411, 412, Figure 62-1.",
+    "ref": "Harrison 22e, ch. 62, pp. 409–412, Table 62-1",
+    "explanation": "**Pemphigus vulgaris typically begins on mucosal surfaces and often progresses to involve the skin. Its blisters are fragile and flaccid and rupture to leave extensive denudation.**\n\n**A. Pemphigus foliaceus.** In pemphigus foliaceus the mucous membranes are almost always spared. Patients rarely have intact blisters and show shallow erosions with erythema, scale and crust.\n**B. Dermatitis herpetiformis.** Dermatitis herpetiformis is an intensely pruritic papulovesicular disease with lesions symmetrically distributed over extensor surfaces.\n**C. Bullous pemphigoid.** Bullous pemphigoid is usually seen in the elderly, but most patients display tense vesicles or blisters, often after urticarial plaques. Its oral mucosal lesions are found in some patients.\n**D. Pemphigus vulgaris.** His disease began in the mouth and spread to the skin as flaccid blisters that rupture, the typical course of pemphigus vulgaris. Separation of the epidermis under manual pressure is Nikolsky's sign.\n\nTrap: Bullous pemphigoid is tempting because it is the blistering disease of old age, but its blisters are tense, whereas his are flaccid and followed 2 months of oral erosions.\n\nReference · Harrison 22e, ch. 62, pp. 409–412, Table 62-1.",
     "images": [
       "data/mcq/images/32be5574573e69af2dcf.jpg"
     ],
@@ -318017,34 +318008,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Bullous pemphigoid.** Bullous pemphigoid blisters form below the epidermis, so they are tense, and they usually appear on the lower abdomen, groin and flexor surfaces of older people. Mouth lesions occur in only some patients."
+          "body": ". Pemphigus foliaceus.** In pemphigus foliaceus the mucous membranes are almost always spared. Patients rarely have intact blisters and show shallow erosions with erythema, scale and crust."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Dermatitis herpetiformis.** Dermatitis herpetiformis causes intensely itchy small papules and vesicles on elbows, knees, buttocks and scalp, tied to gluten sensitivity. It does not begin as painful mouth blisters."
+          "body": ". Dermatitis herpetiformis.** Dermatitis herpetiformis is an intensely pruritic papulovesicular disease with lesions symmetrically distributed over extensor surfaces."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Pemphigus foliaceus.** Pemphigus foliaceus splits the skin higher in the epidermis and almost always spares mucous membranes. It shows shallow, crusted erosions rather than mouth disease."
+          "body": ". Bullous pemphigoid.** Bullous pemphigoid is usually seen in the elderly, but most patients display tense vesicles or blisters, often after urticarial plaques. Its oral mucosal lesions are found in some patients."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Pemphigus vulgaris.** Antibodies to desmoglein break the bonds between epidermal cells, giving fragile blisters of mouth, neck, axilla and trunk. Lesions usually heal without scarring, and the healed sites stay hyperpigmented for some time."
+          "body": ". Pemphigus vulgaris.** His disease began in the mouth and spread to the skin as flaccid blisters that rupture, the typical course of pemphigus vulgaris. Separation of the epidermis under manual pressure is Nikolsky's sign."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Painful blisters and erosions that begin in the mouth and spread to the skin, with epidermis that peels under pressure (Nikolsky's sign), are pemphigus vulgaris.** The photograph shows a raw, red tongue with a thick whitish coating, in keeping with oral erosions. The disease can be fatal, so systemic glucocorticoids are started early, often with rituximab.\n"
+        "text": "**Pemphigus vulgaris typically begins on mucosal surfaces and often progresses to involve the skin. Its blisters are fragile and flaccid and rupture to leave extensive denudation.**\n"
       },
       {
         "options": [
@@ -318067,21 +318058,19 @@
         ]
       },
       {
-        "text": "\nTrap: Pemphigus foliaceus tempts because it has the same cell separation and skin distribution, but it almost always spares the mouth, where this illness started.\n\nReference · Harrison 22e, Ch. 62, pp. 409, 410, 411, 412, Figure 62-1."
+        "text": "\nTrap: Bullous pemphigoid is tempting because it is the blistering disease of old age, but its blisters are tense, whereas his are flaccid and followed 2 months of oral erosions.\n\nReference · Harrison 22e, ch. 62, pp. 409–412, Table 62-1."
       }
     ],
+    "studyChapter": "94",
     "content_changed": true,
     "sourceChecked": {
-      "release": "v771",
-      "route": "fix78-harden",
+      "release": "parked-2412",
+      "route": "parked-rewrite",
       "source": "Harrison's Principles of Internal Medicine, 22nd ed., Ch. 62",
-      "locator": "pp. 409, 410, 411, 412",
+      "locator": "Harrison 22e, ch. 62, pp. 409–412, Table 62-1",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-14T13:27:35+02:00"
-    },
-    "studyChapter": "94",
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+      "changedAt": "2026-12-23T23:17:52+00:00"
+    }
   },
   {
     "id": "pq-0e396a43639c01e9",
@@ -517973,67 +517962,59 @@
     "id": "mcq-93354becb4215261814175fc",
     "sourceIndex": 7296,
     "kind": "practice",
-    "q": "A 70-year-old woman has progressive speech difficulty over 2 years. She repeats long simple sentences but misinterprets short passive constructions. Writing omits articles and verb endings. Multisyllabic words are distorted inconsistently. Object recognition and single-word comprehension are intact. Where would atrophy support this aphasia variant?",
+    "q": "A 70-year-old woman has 2 years of effortful, halting speech with inconsistent sound errors and dropped articles. She understands single words and knows what objects are. Her insight is preserved. Which later development should her physician watch for?",
     "o": [
-      "Right anterior temporal pole",
-      "Left anterior temporal cortex",
-      "Left posterior frontal cortex",
-      "Left temporoparietal junction"
+      "Hyperorality with disinhibition",
+      "Early loss of memory for recent events",
+      "Vertical gaze palsy with backward falls",
+      "Recurrent well-formed visual hallucinations"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Grammar and speech programming are impaired despite preserved word meaning. The expected focus is the left posterior frontal and insular region.**\n\n**A. Right anterior temporal pole.** Right temporal disease more often affects person recognition and social behavior than grammar.\n**B. Left anterior temporal cortex.** This pattern favors semantic loss, whereas she understands individual words and recognizes objects.\n**C. Left posterior frontal cortex.** This region supports the nonfluent variant suggested by grammatical omissions and distorted speech sounds.\n**D. Left temporoparietal junction.** The logopenic pattern here would favor impaired sentence repetition and difficulty driven by length.\n\nTrap: The left temporoparietal junction is tempting because she struggles with sentences, but grammatical complexity matters more than length.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, clinical descriptions of the three aphasia variants.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, clinical descriptions of the three aphasia variants",
+    "explanation": "**Patients who present with the nonfluent variant of primary progressive aphasia go on to develop features of progressive supranuclear palsy, corticobasal degeneration or amyotrophic lateral sclerosis. Careful attention to emerging motor symptoms is therefore necessary.**\n\n**A. Hyperorality with disinhibition.** Hyperorality and disinhibition are the behavioral issues of the semantic variant. In the nonfluent variant, behavioral problems other than depression are uncommon in the early stages.\n**B. Early loss of memory for recent events.** Early memory loss would follow a logopenic aphasia, which is usually a language presentation of Alzheimer disease.\n**C. Vertical gaze palsy with backward falls.** Apraxic, labored speech with errors in grammar marks the nonfluent variant. Most such patients have tau pathology, corticobasal degeneration being most common and progressive supranuclear palsy next, so a gaze palsy with falls is an expected turn.\n**D. Recurrent well-formed visual hallucinations.** Recurrent well-formed visual hallucinations are a core feature of dementia with Lewy bodies, a disease that this aphasia does not herald.\n\nTrap: Early loss of recent memory is tempting, but Alzheimer pathology usually underlies the logopenic form of aphasia, with its word-finding pauses, and her speech is apraxic and agrammatic.\n\nReference · Hazzard 8e, ch. 63, pp. 983, 987–988.",
+    "ref": "Hazzard 8e, ch. 63, pp. 983, 987–988",
     "images": [],
     "topic": 6,
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "release": "practice-rewrite-4",
-      "route": "practice-rewrite",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, clinical descriptions of the three aphasia variants",
-      "outcome": "VERIFIED",
-      "changedAt": "2026-12-15T21:58:22+00:00"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Right anterior temporal pole.** Right temporal disease more often affects person recognition and social behavior than grammar."
+          "body": ". Hyperorality with disinhibition.** Hyperorality and disinhibition are the behavioral issues of the semantic variant. In the nonfluent variant, behavioral problems other than depression are uncommon in the early stages."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left anterior temporal cortex.** This pattern favors semantic loss, whereas she understands individual words and recognizes objects."
+          "body": ". Early loss of memory for recent events.** Early memory loss would follow a logopenic aphasia, which is usually a language presentation of Alzheimer disease."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Left posterior frontal cortex.** This region supports the nonfluent variant suggested by grammatical omissions and distorted speech sounds."
+          "body": ". Vertical gaze palsy with backward falls.** Apraxic, labored speech with errors in grammar marks the nonfluent variant. Most such patients have tau pathology, corticobasal degeneration being most common and progressive supranuclear palsy next, so a gaze palsy with falls is an expected turn."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Left temporoparietal junction.** The logopenic pattern here would favor impaired sentence repetition and difficulty driven by length."
+          "body": ". Recurrent well-formed visual hallucinations.** Recurrent well-formed visual hallucinations are a core feature of dementia with Lewy bodies, a disease that this aphasia does not herald."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Grammar and speech programming are impaired despite preserved word meaning. The expected focus is the left posterior frontal and insular region.**\n"
+        "text": "**Patients who present with the nonfluent variant of primary progressive aphasia go on to develop features of progressive supranuclear palsy, corticobasal degeneration or amyotrophic lateral sclerosis. Careful attention to emerging motor symptoms is therefore necessary.**\n"
       },
       {
         "options": [
@@ -518056,12 +518037,18 @@
         ]
       },
       {
-        "text": "\nTrap: The left temporoparietal junction is tempting because she struggles with sentences, but grammatical complexity matters more than length.\n\nReference · Hazzard 8e, Ch. 63, pp. 987, 988 and Gorno-Tempini et al., Neurology 2011, PMC3059138, clinical descriptions of the three aphasia variants."
+        "text": "\nTrap: Early loss of recent memory is tempting, but Alzheimer pathology usually underlies the logopenic form of aphasia, with its word-finding pauses, and her speech is apraxic and agrammatic.\n\nReference · Hazzard 8e, ch. 63, pp. 983, 987–988."
       }
     ],
     "content_changed": true,
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "Hazzard 8e, ch. 63, pp. 983, 987–988",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-f430df552bfb4db219e67c06",
@@ -531972,64 +531959,59 @@
     "id": "mcq-0f5980839fdcf9136b86fb63",
     "sourceIndex": 7443,
     "kind": "practice",
-    "q": "A 78-year-old woman with dementia has recurrent falls, marked constipation and a fixed belief that her husband has been replaced by an impostor. Her only hallucinations are voices. Attention remains steady, sleep history is unremarkable and examination shows normal movement and tone. Striatal dopamine transporter uptake and cardiac sympathetic tracer uptake are both reduced without identified confounders. Which level of certainty meets the clinical criteria for dementia with Lewy bodies?",
+    "q": "A 78-year-old woman has progressive dementia with early visuospatial and attentional deficits and fairly good recall. She has had no hallucinations, her alertness is steady and her tone and gait are normal. Low-dose risperidone caused severe rigidity. Dopamine transporter imaging shows low uptake in the basal ganglia. Which diagnosis do the criteria support?",
     "o": [
-      "Probable disease on the two scans",
-      "Probable disease on the reported voices",
-      "Possible disease on biomarker evidence",
-      "Below threshold without parkinsonism"
+      "Probable dementia with Lewy bodies",
+      "Possible dementia with Lewy bodies",
+      "Parkinson disease dementia",
+      "Alzheimer disease"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Hazzard",
-    "explanation": "**Two indicative biomarkers in a person with dementia but no core clinical feature support possible disease. Biomarkers alone cannot establish probable disease.**\n\n**A. Probable disease on the two scans.** A probable diagnosis by the biomarker route also requires at least one core clinical feature.\n**B. Probable disease on the reported voices.** Auditory hallucinations are supportive, whereas the core hallucination criterion concerns recurrent well-formed visual experiences.\n**C. Possible disease on biomarker evidence.** Even two indicative abnormalities without a core clinical feature leave her in the possible category.\n**D. Below threshold without parkinsonism.** Parkinsonism is a core feature, but an indicative biomarker with dementia suffices for possible disease even without it.\n\nTrap: Probable disease on the two scans would give independent investigations the same diagnostic weight as two core clinical features.\n\nKey note: Hazzard lists reduced cardiac tracer uptake as supportive. The revised criteria instead classify it as indicative, while retaining the need for a core feature for probable disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1",
+    "explanation": "**Suggestive features without any core feature support possible dementia with Lewy bodies. Probable disease should not be based on suggestive features alone.**\n\n**A. Probable dementia with Lewy bodies.** Probable disease requires two core features, or one core feature and at least one suggestive feature. She has no fluctuation, visual hallucinations or spontaneous parkinsonism, so the core count is empty.\n**B. Possible dementia with Lewy bodies.** Neuroleptic sensitivity and low dopamine transporter uptake in the basal ganglia are suggestive features, and one or more of them is what possible disease requires.\n**C. Parkinson disease dementia.** In Parkinson disease dementia the cognitive decline arises in well-established Parkinson disease, typically years after the motor signs, whereas her tone and gait are normal.\n**D. Alzheimer disease.** Early executive and more severe visuospatial dysfunction is the profile of dementia with Lewy bodies. Episodic memory is typically better than in Alzheimer disease, as her fairly good recall shows.\n\nTrap: Probable dementia with Lewy bodies is tempting because the drug reaction and the scan seem to add up, but neither is a core feature.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3.",
+    "ref": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3",
     "images": [],
     "topic": 6,
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e and McKeith et al.",
-      "locator": "Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Probable disease on the two scans.** A probable diagnosis by the biomarker route also requires at least one core clinical feature."
+          "body": ". Probable dementia with Lewy bodies.** Probable disease requires two core features, or one core feature and at least one suggestive feature. She has no fluctuation, visual hallucinations or spontaneous parkinsonism, so the core count is empty."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Probable disease on the reported voices.** Auditory hallucinations are supportive, whereas the core hallucination criterion concerns recurrent well-formed visual experiences."
+          "body": ". Possible dementia with Lewy bodies.** Neuroleptic sensitivity and low dopamine transporter uptake in the basal ganglia are suggestive features, and one or more of them is what possible disease requires."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Possible disease on biomarker evidence.** Even two indicative abnormalities without a core clinical feature leave her in the possible category."
+          "body": ". Parkinson disease dementia.** In Parkinson disease dementia the cognitive decline arises in well-established Parkinson disease, typically years after the motor signs, whereas her tone and gait are normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Below threshold without parkinsonism.** Parkinsonism is a core feature, but an indicative biomarker with dementia suffices for possible disease even without it."
+          "body": ". Alzheimer disease.** Early executive and more severe visuospatial dysfunction is the profile of dementia with Lewy bodies. Episodic memory is typically better than in Alzheimer disease, as her fairly good recall shows."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Two indicative biomarkers in a person with dementia but no core clinical feature support possible disease. Biomarkers alone cannot establish probable disease.**\n"
+        "text": "**Suggestive features without any core feature support possible dementia with Lewy bodies. Probable disease should not be based on suggestive features alone.**\n"
       },
       {
         "options": [
@@ -532052,11 +532034,18 @@
         ]
       },
       {
-        "text": "\nTrap: Probable disease on the two scans would give independent investigations the same diagnostic weight as two core clinical features.\n\nKey note: Hazzard lists reduced cardiac tracer uptake as supportive. The revised criteria instead classify it as indicative, while retaining the need for a core feature for probable disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 983, 984 and McKeith et al., Neurology 2017, PMC5496518, Indicative biomarkers, and Erskine and Taylor 2025, PMC12220670, Table 1."
+        "text": "\nTrap: Probable dementia with Lewy bodies is tempting because the drug reaction and the scan seem to add up, but neither is a core feature.\n\nReference · Hazzard 8e, ch. 63, pp. 983–984, Table 63-3."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "Hazzard 8e, ch. 63, pp. 983–984, Table 63-3",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-53d8f08da3906e365c714b11",
@@ -532334,64 +532323,59 @@
     "id": "mcq-9db5505a98b0c7907a908379",
     "sourceIndex": 7447,
     "kind": "practice",
-    "q": "A 68-year-old man develops progressively inappropriate behavior over four years. In the first year he repeatedly told offensive jokes in public, lost table manners and made reckless purchases. In the second year he developed a persistent craving for sweets and began binge eating. At month 43 he lost interest in his usual activities. Neuropsychological testing is normal. How many independent symptom domains count toward possible behavioral variant frontotemporal dementia using the first three years to define early change?",
+    "q": "A 68-year-old woman has had 6 years of progressive forgetfulness and now needs help dressing. She still knows what words mean and recognizes her family. In the past 4 months she has begun insulting visitors and craving sweets. Which diagnosis best fits?",
     "o": [
-      "4 domains",
-      "5 domains",
-      "3 domains",
-      "2 domains"
+      "Alzheimer disease",
+      "Behavioral variant frontotemporal dementia",
+      "Semantic variant primary progressive aphasia",
+      "Dementia with Lewy bodies"
     ],
-    "c": 3,
+    "c": 0,
     "accepted": [
-      3
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Disinhibition and dietary change contribute two domains. The later loss of interest falls outside the early window, leaving him below the 3-domain threshold.**\n\n**A. 4 domains.** Counting each of the three disinhibited behaviors separately inflates the count because they are alternatives within one domain.\n**B. 5 domains.** Neither the three disinhibited behaviors nor the two dietary manifestations score separately within their respective domains.\n**C. 3 domains.** Apathy could add a third domain if early, but it appeared at month 43 beyond the first 3 years.\n**D. 2 domains.** The social and financial behaviors cluster under disinhibition and both eating changes count under a single dietary criterion.\n\nTrap: A total of 3 domains would be plausible if the apathy had begun within the early window, but it emerged after the third year.\n\nReference · Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1.",
-    "ref": "Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1",
+    "explanation": "**Behavioral symptoms are a common late finding in most dementia syndromes. The first symptom, here years of forgetfulness, carries the most weight in naming the disease.**\n\n**A. Alzheimer disease.** Her illness began with memory loss and stayed amnestic for 6 years, and prominent amnestic complaints argue against a frontotemporal syndrome.\n**B. Behavioral variant frontotemporal dementia.** New behavior and personality change in well-established dementia should be viewed with caution before the diagnosis is changed to the behavioral variant. It would fit if a change in personality and inappropriate behavior had opened the illness.\n**C. Semantic variant primary progressive aphasia.** Semantic variant aphasia often brings hyperorality and disinhibition. Its hallmark is loss of semantic knowledge with fluent speech, whereas she still knows what words mean.\n**D. Dementia with Lewy bodies.** Dementia with Lewy bodies is recognized by fluctuating attention, spontaneous parkinsonism, dream enactment and recurrent visual hallucinations, and her history holds none of them.\n\nTrap: Behavioral variant frontotemporal dementia is tempting because disinhibition and sweet craving are typical of it, but here they followed 6 years of amnestic dementia.\n\nReference · Hazzard 8e, ch. 63, pp. 983, 987–989.",
+    "ref": "Hazzard 8e, ch. 63, pp. 983, 987–989",
     "images": [],
     "topic": 6,
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e and Rascovsky et al.",
-      "locator": "Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 4 domains.** Counting each of the three disinhibited behaviors separately inflates the count because they are alternatives within one domain."
+          "body": ". Alzheimer disease.** Her illness began with memory loss and stayed amnestic for 6 years, and prominent amnestic complaints argue against a frontotemporal syndrome."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 5 domains.** Neither the three disinhibited behaviors nor the two dietary manifestations score separately within their respective domains."
+          "body": ". Behavioral variant frontotemporal dementia.** New behavior and personality change in well-established dementia should be viewed with caution before the diagnosis is changed to the behavioral variant. It would fit if a change in personality and inappropriate behavior had opened the illness."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 3 domains.** Apathy could add a third domain if early, but it appeared at month 43 beyond the first 3 years."
+          "body": ". Semantic variant primary progressive aphasia.** Semantic variant aphasia often brings hyperorality and disinhibition. Its hallmark is loss of semantic knowledge with fluent speech, whereas she still knows what words mean."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". 2 domains.** The social and financial behaviors cluster under disinhibition and both eating changes count under a single dietary criterion."
+          "body": ". Dementia with Lewy bodies.** Dementia with Lewy bodies is recognized by fluctuating attention, spontaneous parkinsonism, dream enactment and recurrent visual hallucinations, and her history holds none of them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Disinhibition and dietary change contribute two domains. The later loss of interest falls outside the early window, leaving him below the 3-domain threshold.**\n"
+        "text": "**Behavioral symptoms are a common late finding in most dementia syndromes. The first symptom, here years of forgetfulness, carries the most weight in naming the disease.**\n"
       },
       {
         "options": [
@@ -532414,74 +532398,76 @@
         ]
       },
       {
-        "text": "\nTrap: A total of 3 domains would be plausible if the apathy had begun within the early window, but it emerged after the third year.\n\nReference · Hazzard 8e, Ch. 63, p. 989 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1."
+        "text": "\nTrap: Behavioral variant frontotemporal dementia is tempting because disinhibition and sweet craving are typical of it, but here they followed 6 years of amnestic dementia.\n\nReference · Hazzard 8e, ch. 63, pp. 983, 987–989."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "Hazzard 8e, ch. 63, pp. 983, 987–989",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-b6931bbcf22032132037ce77",
     "sourceIndex": 7448,
     "kind": "practice",
-    "q": "A 67-year-old woman has two years of progressive loss of empathy, repetitive rituals and impulsive public behavior. Her family reports major functional decline. Imaging shows a markedly atrophic left frontal lobe with relative preservation of the right. Her mother had similar behavioral changes. Which further finding would establish the highest level of diagnostic certainty for this behavioral syndrome during life?",
+    "q": "A 67-year-old woman has 2 years of lost empathy, rituals and impulsive behavior, as her mother did from age 70. Strength and reflexes are normal. Brain MRI shows a massively atrophic left hemisphere and a nearly normal right hemisphere. Which gene is most likely mutated?",
     "o": [
-      "Progression to bilateral frontal atrophy",
-      "A disease-causing progranulin variant",
-      "A second affected first-degree relative",
-      "Anterior temporal hypometabolism"
+      "Microtubule-associated protein tau",
+      "Progranulin",
+      "Chromosome 9 open reading frame 72",
+      "Valosin-containing protein"
     ],
     "c": 1,
     "accepted": [
       1
     ],
     "t": "Hazzard",
-    "explanation": "**A verified pathogenic progranulin mutation together with a qualifying behavioral syndrome establishes definite frontotemporal lobar degeneration. Marked asymmetry can accompany this genetic form.**\n\n**A. Progression to bilateral frontal atrophy.** More extensive atrophy still supplies imaging evidence and cannot replace pathology or a verified genetic cause.\n**B. A disease-causing progranulin variant.** The clinical syndrome plus a known pathogenic mutation meets the definite category even without tissue confirmation.\n**C. A second affected first-degree relative.** A stronger pedigree increases suspicion but does not demonstrate a pathogenic mutation in this patient.\n**D. Anterior temporal hypometabolism.** Regional metabolic loss supports the probable category and does not identify a causal mutation or supply histology.\n\nTrap: Progression to bilateral frontal atrophy may look more typical, but marked asymmetry can itself accompany progranulin disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation.",
-    "ref": "Hazzard 8e, Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation",
+    "explanation": "**Progranulin mutations commonly cause asymmetric disease, sometimes with one hemisphere massively atrophic and the other relatively normal. Their onset tends to be later than with tau mutations.**\n\n**A. Microtubule-associated protein tau.** Tau gene mutations cause a familial form associated with Parkinson disease. Their mean onset is about 52 years, earlier than in this family.\n**B. Progranulin.** Her left hemisphere is massively atrophic while the right is nearly normal, the asymmetry common with progranulin mutations. These account for up to 25% of familial cases.\n**C. Chromosome 9 open reading frame 72.** A C9orf72 expansion is the major cause of familial frontotemporal dementia, amyotrophic lateral sclerosis and their combination. It would lead the list if she or a relative had motor neuron signs.\n**D. Valosin-containing protein.** Valosin-containing protein mutations cause a rare disease that combines inclusion body myopathy, early Paget disease of bone and frontotemporal dementia, whereas her strength is normal.\n\nTrap: Microtubule-associated protein tau is tempting as the classic familial cause, but its mean onset is about 52 years, well before this family's.\n\nReference · Hazzard 8e, ch. 63, p. 990.",
+    "ref": "Hazzard 8e, ch. 63, p. 990",
     "images": [],
     "topic": 6,
     "law": false,
     "chapter": "63",
     "chapterTitle": "Other Neurodegenerative Disorders",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "Hazzard 8e and Rascovsky et al.",
-      "locator": "Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Progression to bilateral frontal atrophy.** More extensive atrophy still supplies imaging evidence and cannot replace pathology or a verified genetic cause."
+          "body": ". Microtubule-associated protein tau.** Tau gene mutations cause a familial form associated with Parkinson disease. Their mean onset is about 52 years, earlier than in this family."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". A disease-causing progranulin variant.** The clinical syndrome plus a known pathogenic mutation meets the definite category even without tissue confirmation."
+          "body": ". Progranulin.** Her left hemisphere is massively atrophic while the right is nearly normal, the asymmetry common with progranulin mutations. These account for up to 25% of familial cases."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". A second affected first-degree relative.** A stronger pedigree increases suspicion but does not demonstrate a pathogenic mutation in this patient."
+          "body": ". Chromosome 9 open reading frame 72.** A C9orf72 expansion is the major cause of familial frontotemporal dementia, amyotrophic lateral sclerosis and their combination. It would lead the list if she or a relative had motor neuron signs."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Anterior temporal hypometabolism.** Regional metabolic loss supports the probable category and does not identify a causal mutation or supply histology."
+          "body": ". Valosin-containing protein.** Valosin-containing protein mutations cause a rare disease that combines inclusion body myopathy, early Paget disease of bone and frontotemporal dementia, whereas her strength is normal."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A verified pathogenic progranulin mutation together with a qualifying behavioral syndrome establishes definite frontotemporal lobar degeneration. Marked asymmetry can accompany this genetic form.**\n"
+        "text": "**Progranulin mutations commonly cause asymmetric disease, sometimes with one hemisphere massively atrophic and the other relatively normal. Their onset tends to be later than with tau mutations.**\n"
       },
       {
         "options": [
@@ -532504,11 +532490,18 @@
         ]
       },
       {
-        "text": "\nTrap: Progression to bilateral frontal atrophy may look more typical, but marked asymmetry can itself accompany progranulin disease.\n\nReference · Hazzard 8e, Ch. 63, pp. 989, 990 and Rascovsky et al., Brain 2011, PMC3170532, Table 3 and Appendix 1, Presence of a known pathogenic mutation."
+        "text": "\nTrap: Microtubule-associated protein tau is tempting as the classic familial cause, but its mean onset is about 52 years, well before this family's.\n\nReference · Hazzard 8e, ch. 63, p. 990."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
+      "locator": "Hazzard 8e, ch. 63, p. 990",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-f05fc2bc946aeb3d5b29ad18",
@@ -569396,64 +569389,59 @@
     "id": "mcq-dad8db9b16ac617b37d7f2e8",
     "sourceIndex": 7627,
     "kind": "practice",
-    "q": "בת 89 הנוטה למות מטופלת בביתה באופן פרטי. מנהל היחידה בבית החולים ששחרר אותה ממשיך לשמש הרופא האחראי בעניינה. הגריאטר המטפל מבקש הכרעה ראשונה במחלוקת על פירוש הנחיותיה להנשמה. למי עליו לפנות?",
+    "q": "בת 89, חולה הנוטה למות, מטופלת בביתה. מנהל היחידה בבית החולים ששחרר אותה ממשיך לשמש הרופא האחראי בעניינה. בינו לבין בתה התגלעה מחלוקת על פירוש ההנחיות הרפואיות המקדימות שנתנה לגבי הנשמה. איזו ועדה תדון במחלוקת תחילה?",
     "o": [
-      "לוועדה הארצית לחולים הנוטים למות",
-      "לוועדה המוסדית במרכז הרפואי",
-      "לוועדה המוסדית בקופת החולים",
-      "לוועדת האתיקה לפי חוק זכויות החולה"
+      "הוועדה המוסדית של בית החולים",
+      "הוועדה המוסדית של קופת החולים שלה",
+      "הוועדה הארצית לפי חוק החולה הנוטה למות",
+      "ועדת האתיקה לפי חוק זכויות החולה"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Israeli law / MoH",
-    "explanation": "**גם לאחר השחרור מוסמכת הוועדה המוסדית של המרכז שמעסיק את הרופא האחראי לדון בעניינה. מקום הטיפול לבדו אינו קובע את הכתובת.**\n\n**א. לוועדה הארצית לחולים הנוטים למות.** ערר על החלטה מוסדית שייך לוועדה הארצית, ואילו המחלוקת טרם הוכרעה לראשונה.\n**ב. לוועדה המוסדית במרכז הרפואי.** הרופא האחראי עודנו מועסק במוסד הרפואי. סמכות הוועדה שלו חלה גם על מי שאינה מטופלת בו כעת.\n**ג. לוועדה המוסדית בקופת החולים.** זוהי הכתובת כשאחראי לטיפול רופא מחוזי בקופה או מי שמינה בתנאים שבחוק. כאן מנהל היחידה נשאר הרופא האחראי.\n**ד. לוועדת האתיקה לפי חוק זכויות החולה.** ועדת האתיקה דנה בין היתר בטיפול חרף התנגדות מטופל בסכנה חמורה, אך כאן נדרשת פרשנות של הנחיות מקדימות.\n\nמלכודת: הוועדה המוסדית בקופת החולים אינה נקבעת לפי כתובת המגורים, אלא לפי זהות הרופא האחראי ומסגרת העסקתו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 46, 47(א)(4), 47(ו) ו־51(א), עמ׳ 4, 24–26 ו־28, וחוק זכויות החולה, סעיף 15(2), עמ׳ 15.",
-    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 46, 47(א)(4), 47(ו) ו־51(א), עמ׳ 4, 24–26 ו־28, וחוק זכויות החולה, סעיף 15(2), עמ׳ 15",
+    "explanation": "**ועדה מוסדית במוסד רפואי דנה גם בעניינו של חולה שאינו מטופל במוסד רפואי, אם הרופא האחראי בעניינו מועסק באותו מוסד.**\n\n**א. הוועדה המוסדית של בית החולים.** הרופא האחראי בעניינה הוא מנהל יחידה המועסק בבית החולים, ולכן הוועדה המוסדית של בית החולים דנה בעניינה אף שהיא מטופלת בביתה. בירור רצונו של חולה מתוך הנחיות רפואיות מקדימות שנתן נמנה עם העניינים שוועדה מוסדית מכריעה בהם.\n**ב. הוועדה המוסדית של קופת החולים שלה.** ועדה מוסדית בקופת חולים דנה בעניינו של חולה שהרופא האחראי בעניינו הוא רופא מחוזי של הקופה או מי שמונה על ידו. כאן הרופא האחראי הוא מנהל יחידה בבית החולים.\n**ג. הוועדה הארצית לפי חוק החולה הנוטה למות.** הוועדה הארצית דנה במקרים שוועדה מוסדית העבירה להכרעתה ובערר על החלטותיה, ולא במחלוקת המובאת בפנייה ראשונה.\n**ד. ועדת האתיקה לפי חוק זכויות החולה.** מחלוקת על בירור רצונו של חולה הנוטה למות מתוך הנחיותיו המקדימות היא עניין לוועדה מוסדית לפי חוק החולה הנוטה למות, ולא לוועדת האתיקה.\n\nמלכודת: הוועדה המוסדית של קופת החולים מפתה כי המטופלת בביתה, אבל היא דנה כשהרופא האחראי הוא רופא מחוזי של הקופה או מי שמונה על ידו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 47(א)(4), 47(ו) ו־51(א), עמ׳ 25–26, 28.",
+    "ref": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 47(א)(4), 47(ו) ו־51(א), עמ׳ 25–26, 28",
     "images": [],
     "topic": 34,
     "law": true,
     "chapter": "law",
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
-    "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
-      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 46, 47(א)(4), 47(ו) ו־51(א), עמ׳ 4, 24–26 ו־28, וחוק זכויות החולה, סעיף 15(2), עמ׳ 15",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". לוועדה הארצית לחולים הנוטים למות.** ערר על החלטה מוסדית שייך לוועדה הארצית, ואילו המחלוקת טרם הוכרעה לראשונה."
+          "body": ". הוועדה המוסדית של בית החולים.** הרופא האחראי בעניינה הוא מנהל יחידה המועסק בבית החולים, ולכן הוועדה המוסדית של בית החולים דנה בעניינה אף שהיא מטופלת בביתה. בירור רצונו של חולה מתוך הנחיות רפואיות מקדימות שנתן נמנה עם העניינים שוועדה מוסדית מכריעה בהם."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". לוועדה המוסדית במרכז הרפואי.** הרופא האחראי עודנו מועסק במוסד הרפואי. סמכות הוועדה שלו חלה גם על מי שאינה מטופלת בו כעת."
+          "body": ". הוועדה המוסדית של קופת החולים שלה.** ועדה מוסדית בקופת חולים דנה בעניינו של חולה שהרופא האחראי בעניינו הוא רופא מחוזי של הקופה או מי שמונה על ידו. כאן הרופא האחראי הוא מנהל יחידה בבית החולים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". לוועדה המוסדית בקופת החולים.** זוהי הכתובת כשאחראי לטיפול רופא מחוזי בקופה או מי שמינה בתנאים שבחוק. כאן מנהל היחידה נשאר הרופא האחראי."
+          "body": ". הוועדה הארצית לפי חוק החולה הנוטה למות.** הוועדה הארצית דנה במקרים שוועדה מוסדית העבירה להכרעתה ובערר על החלטותיה, ולא במחלוקת המובאת בפנייה ראשונה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". לוועדת האתיקה לפי חוק זכויות החולה.** ועדת האתיקה דנה בין היתר בטיפול חרף התנגדות מטופל בסכנה חמורה, אך כאן נדרשת פרשנות של הנחיות מקדימות."
+          "body": ". ועדת האתיקה לפי חוק זכויות החולה.** מחלוקת על בירור רצונו של חולה הנוטה למות מתוך הנחיותיו המקדימות היא עניין לוועדה מוסדית לפי חוק החולה הנוטה למות, ולא לוועדת האתיקה."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**גם לאחר השחרור מוסמכת הוועדה המוסדית של המרכז שמעסיק את הרופא האחראי לדון בעניינה. מקום הטיפול לבדו אינו קובע את הכתובת.**\n"
+        "text": "**ועדה מוסדית במוסד רפואי דנה גם בעניינו של חולה שאינו מטופל במוסד רפואי, אם הרופא האחראי בעניינו מועסק באותו מוסד.**\n"
       },
       {
         "options": [
@@ -569476,11 +569464,19 @@
         ]
       },
       {
-        "text": "\nמלכודת: הוועדה המוסדית בקופת החולים אינה נקבעת לפי כתובת המגורים, אלא לפי זהות הרופא האחראי ומסגרת העסקתו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 3, 46, 47(א)(4), 47(ו) ו־51(א), עמ׳ 4, 24–26 ו־28, וחוק זכויות החולה, סעיף 15(2), עמ׳ 15."
+        "text": "\nמלכודת: הוועדה המוסדית של קופת החולים מפתה כי המטופלת בביתה, אבל היא דנה כשהרופא האחראי הוא רופא מחוזי של הקופה או מי שמונה על ידו.\n\nאסמכתא · חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 47(א)(4), 47(ו) ו־51(א), עמ׳ 25–26, 28."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 47(א)(4), 47(ו) ו־51(א), עמ׳ 25–26, 28",
+      "locator": "חוק החולה הנוטה למות, התשס״ו–2005, סעיפים 47(א)(4), 47(ו) ו־51(א), עמ׳ 25–26, 28",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:56:01+00:00",
+      "blindTest": "two-step decision"
+    }
   },
   {
     "id": "mcq-09af6a3a8dc0f959c384de9e",
@@ -576287,64 +576283,59 @@
     "id": "mcq-2fd2e00cfbe34e92b1a69a72",
     "sourceIndex": 12335,
     "kind": "practice",
-    "q": "מרפאה בישראל מזמינה את כל המטופלים מגיל 65 לבדיקת תרופות. לבני 75 עד 84 יועד מסלול נפרד. בהנחה שהרכב הגילים במרפאה דומה להרכב הארצי בסוף 2025, איזה חלק מהתורים יש לייעד למסלול זה?",
+    "q": "מה היה חלקם של בני 75 ומעלה בקרב בני 65 ומעלה בישראל בסוף 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
     "o": [
-      "כ־54% מהתורים",
-      "כ־46% מהתורים",
-      "כ־13% מהתורים",
-      "כ־33% מהתורים"
+      "כ־7%",
+      "כ־13%",
+      "כ־34%",
+      "כ־46%"
     ],
     "c": 3,
     "accepted": [
       3
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**מכלל בני 65 ומעלה, כ־46% כבר בני 75 ומעלה וכ־13% בני 85 ומעלה. ההפרש, כ־33%, הוא חלקם של בני 75 עד 84.**\n\n**א. כ־54% מהתורים.** החלק המשלים ל־46% שייך לבני 65 עד 74, שעדיין לא הגיעו לגיל הכניסה למסלול.\n**ב. כ־46% מהתורים.** נתון זה כולל את כל מי שמלאו להם 75, גם את בני 85 ומעלה המשובצים מחוץ למסלול.\n**ג. כ־13% מהתורים.** זה חלקם של בני 85 ומעלה ברשימת המטופלים מגיל 65, והם מעל גיל היעד.\n**ד. כ־33% מהתורים.** חיסור 13% מ־46% משאיר את קבוצת הגיל שמלאו לה 75 אך טרם מלאו לה 85.\n\nמלכודת: הקצאה של כ־46% מהתורים מתאימה למסלול ללא גבול גיל עליון. כאן יש להפחית את חלקם של בני 85 ומעלה.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, אוכלוסיית בני 65 ומעלה ותרשים 1.",
-    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, אוכלוסיית בני 65 ומעלה ותרשים 1",
+    "explanation": "**בסוף 2025 היו כ־46% מהאזרחים הוותיקים בני 75 ומעלה, וכ־13% מהם בני 85 ומעלה.**\n\n**א. כ־7%.** כ־7% הוא חלקם של בני 85 ומעלה בקרב האזרחים הוותיקים באוכלוסייה הערבית.\n**ב. כ־13%.** כ־13% הוא חלקם של בני 85 ומעלה בקרב כלל האזרחים הוותיקים.\n**ג. כ־34%.** כ־34% הוא חלקם של בני 75 ומעלה בקרב האזרחים הוותיקים באוכלוסייה הערבית, הצעירה יותר.\n**ד. כ־46%.** כ־46% מהאזרחים הוותיקים הם בני 75 ומעלה, כלומר כמעט מחצית מבני 65 ומעלה.\n\nמלכודת: כ־34% מפתה כי גם הוא מתאר בני 75 ומעלה, אבל הוא נכון לאוכלוסייה הערבית ולא לכלל בני 65 ומעלה.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5",
     "images": [],
     "topic": 1,
     "law": false,
     "chapter": "law",
     "chapterTitle": "Israeli demographic and health statistics",
     "sourceType": "Yearbook",
-    "sourceChecked": {
-      "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, אוכלוסיית בני 65 ומעלה ותרשים 1",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". כ־54% מהתורים.** החלק המשלים ל־46% שייך לבני 65 עד 74, שעדיין לא הגיעו לגיל הכניסה למסלול."
+          "body": ". כ־7%.** כ־7% הוא חלקם של בני 85 ומעלה בקרב האזרחים הוותיקים באוכלוסייה הערבית."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". כ־46% מהתורים.** נתון זה כולל את כל מי שמלאו להם 75, גם את בני 85 ומעלה המשובצים מחוץ למסלול."
+          "body": ". כ־13%.** כ־13% הוא חלקם של בני 85 ומעלה בקרב כלל האזרחים הוותיקים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". כ־13% מהתורים.** זה חלקם של בני 85 ומעלה ברשימת המטופלים מגיל 65, והם מעל גיל היעד."
+          "body": ". כ־34%.** כ־34% הוא חלקם של בני 75 ומעלה בקרב האזרחים הוותיקים באוכלוסייה הערבית, הצעירה יותר."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". כ־33% מהתורים.** חיסור 13% מ־46% משאיר את קבוצת הגיל שמלאו לה 75 אך טרם מלאו לה 85."
+          "body": ". כ־46%.** כ־46% מהאזרחים הוותיקים הם בני 75 ומעלה, כלומר כמעט מחצית מבני 65 ומעלה."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**מכלל בני 65 ומעלה, כ־46% כבר בני 75 ומעלה וכ־13% בני 85 ומעלה. ההפרש, כ־33%, הוא חלקם של בני 75 עד 84.**\n"
+        "text": "**בסוף 2025 היו כ־46% מהאזרחים הוותיקים בני 75 ומעלה, וכ־13% מהם בני 85 ומעלה.**\n"
       },
       {
         "options": [
@@ -576367,74 +576358,77 @@
         ]
       },
       {
-        "text": "\nמלכודת: הקצאה של כ־46% מהתורים מתאימה למסלול ללא גבול גיל עליון. כאן יש להפחית את חלקם של בני 85 ומעלה.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, אוכלוסיית בני 65 ומעלה ותרשים 1."
+        "text": "\nמלכודת: כ־34% מפתה כי גם הוא מתאר בני 75 ומעלה, אבל הוא נכון לאוכלוסייה הערבית ולא לכלל בני 65 ומעלה.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "examForm": "fact",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:56:02+00:00"
+    }
   },
   {
     "id": "mcq-66da304773c7eb8e49c5af43",
     "sourceIndex": 12336,
     "kind": "practice",
-    "q": "במרפאה ביישוב ערבי בישראל מתכננים לאתר סיכון לנפילות בקרב כל בני 65 ומעלה. לצורך תכנון ראשוני הצוות מניח שהתפלגות הגילים ביישוב זהה לזו של כלל האוכלוסייה הערבית בסוף 2025. איזה שיעור מתושבי היישוב צפוי להיכלל בסקירה?",
+    "q": "מה היה אחוז בני 65 ומעלה באוכלוסייה הערבית בישראל בסוף 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
     "o": [
-      "כ־13.3% מהתושבים",
-      "כ־6.1% מהתושבים",
-      "כ־15.3% מהתושבים",
-      "כ־10.0% מהתושבים"
+      "6.1%",
+      "10.0%",
+      "13.3%",
+      "15.3%"
     ],
-    "c": 1,
+    "c": 0,
     "accepted": [
-      1
+      0
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בסוף 2025 היו בני 65 ומעלה 6.1% מהאוכלוסייה הערבית. חלקם של ערבים בקרב כלל האזרחים הוותיקים מחושב ממכנה אחר.**\n\n**א. כ־13.3% מהתושבים.** זה שיעור בני 65 ומעלה באוכלוסיית ישראל כולה, כולל קבוצות בעלות הרכב גילים שונה.\n**ב. כ־6.1% מהתושבים.** המכנה הדרוש הוא כלל התושבים הערבים בכל הגילים, ומתוכם 6.1% הגיעו לגיל הסקירה.\n**ג. כ־15.3% מהתושבים.** שיעור זה מתייחס ליהודים ואחרים, שבקרבם חלקם של בני 65 ומעלה גבוה יותר.\n**ד. כ־10.0% מהתושבים.** זה שיעור הערבים בקרב בני 65 ומעלה בישראל. בחישוב המבוקש קבוצת האוכלוסייה כבר נקבעה והשאלה היא על הגיל.\n\nמלכודת: האומדן של כ־10.0% מתאר את הרכב האוכלוסייה המבוגרת לפי קבוצת אוכלוסייה, אך אינו מודד את שיעור המבוגרים ביישוב הערבי.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 5, לוח ב.",
-    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 5, לוח ב",
+    "explanation": "**בסוף 2025 היו בני 65 ומעלה 6.1% מהאוכלוסייה הערבית, לעומת 15.3% מאוכלוסיית היהודים והאחרים.**\n\n**א. 6.1%.** אחוז בני 65 ומעלה באוכלוסייה הערבית היה 6.1%. הנתון משקף את מבנה הגילים הצעיר יותר של האוכלוסייה הערבית.\n**ב. 10.0%.** זהו חלקם של הערבים מכלל בני 65 ומעלה, ולא חלקם של בני 65 ומעלה בתוך האוכלוסייה הערבית.\n**ג. 13.3%.** זהו אחוז בני 65 ומעלה מכלל תושבי המדינה.\n**ד. 15.3%.** זהו אחוז בני 65 ומעלה באוכלוסיית היהודים והאחרים.\n\nמלכודת: 10.0% מפתה כי גם הוא מתאר ערבים בני 65 ומעלה, אבל המכנה שלו הוא כלל בני 65 ומעלה ולא האוכלוסייה הערבית.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, לוח ב.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, לוח ב",
     "images": [],
     "topic": 1,
     "law": false,
     "chapter": "law",
     "chapterTitle": "Israeli demographic and health statistics",
     "sourceType": "Yearbook",
-    "sourceChecked": {
-      "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 5, לוח ב",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". כ־13.3% מהתושבים.** זה שיעור בני 65 ומעלה באוכלוסיית ישראל כולה, כולל קבוצות בעלות הרכב גילים שונה."
+          "body": ". 6.1%.** אחוז בני 65 ומעלה באוכלוסייה הערבית היה 6.1%. הנתון משקף את מבנה הגילים הצעיר יותר של האוכלוסייה הערבית."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". כ־6.1% מהתושבים.** המכנה הדרוש הוא כלל התושבים הערבים בכל הגילים, ומתוכם 6.1% הגיעו לגיל הסקירה."
+          "body": ". 10.0%.** זהו חלקם של הערבים מכלל בני 65 ומעלה, ולא חלקם של בני 65 ומעלה בתוך האוכלוסייה הערבית."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". כ־15.3% מהתושבים.** שיעור זה מתייחס ליהודים ואחרים, שבקרבם חלקם של בני 65 ומעלה גבוה יותר."
+          "body": ". 13.3%.** זהו אחוז בני 65 ומעלה מכלל תושבי המדינה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". כ־10.0% מהתושבים.** זה שיעור הערבים בקרב בני 65 ומעלה בישראל. בחישוב המבוקש קבוצת האוכלוסייה כבר נקבעה והשאלה היא על הגיל."
+          "body": ". 15.3%.** זהו אחוז בני 65 ומעלה באוכלוסיית היהודים והאחרים."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**בסוף 2025 היו בני 65 ומעלה 6.1% מהאוכלוסייה הערבית. חלקם של ערבים בקרב כלל האזרחים הוותיקים מחושב ממכנה אחר.**\n"
+        "text": "**בסוף 2025 היו בני 65 ומעלה 6.1% מהאוכלוסייה הערבית, לעומת 15.3% מאוכלוסיית היהודים והאחרים.**\n"
       },
       {
         "options": [
@@ -576457,11 +576451,19 @@
         ]
       },
       {
-        "text": "\nמלכודת: האומדן של כ־10.0% מתאר את הרכב האוכלוסייה המבוגרת לפי קבוצת אוכלוסייה, אך אינו מודד את שיעור המבוגרים ביישוב הערבי.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 5, לוח ב."
+        "text": "\nמלכודת: 10.0% מפתה כי גם הוא מתאר ערבים בני 65 ומעלה, אבל המכנה שלו הוא כלל בני 65 ומעלה ולא האוכלוסייה הערבית.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, לוח ב."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "examForm": "fact",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, לוח ב",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4–5, לוח ב",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:56:02+00:00"
+    }
   },
   {
     "id": "mcq-9f40af42f5d1fd7397d915b5",
@@ -576647,64 +576649,59 @@
     "id": "mcq-c6b6b33185b6ebc90183608f",
     "sourceIndex": 12339,
     "kind": "practice",
-    "q": "צוות גריאטרי בקהילה בוחן תוכנית ארצית לסקירת תרופות בישראל בשנת 2045. התוכנית מתוקצבת ל־2 מיליון ביקורים בשנה, ביקור אחד לכל תושב בן 65 ומעלה. מה צפוי לפי תחזית האוכלוסייה לאותה שנה?",
+    "q": "כמה בני 65 ומעלה צפויים לחיות בישראל בשנת 2045, לפי תחזית הלמ״ס בהודעה לחודש האזרח הוותיק 2026?",
     "o": [
-      "יישארו 220 אלף ביקורים",
-      "יישארו 100 אלף ביקורים",
-      "יחסרו 123 אלף ביקורים",
-      "יחסרו 1.043 מיליון ביקורים"
+      "כ־1.9 מיליון",
+      "כ־2.123 מיליון",
+      "כ־2.407 מיליון",
+      "כ־3.043 מיליון"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**בשנת 2045 צפויים בישראל 2.123 מיליון בני 65 ומעלה. תקציב ל־2 מיליון ביקורים משאיר מחסור של 123 אלף ביקורים.**\n\n**א. יישארו 220 אלף ביקורים.** אומדן של 1.780 מיליון מתייחס ליהודים ואחרים באותה שנה. הוא משמיט כ־343 אלף מבוגרים ערבים.\n**ב. יישארו 100 אלף ביקורים.** קיבולת של 2 מיליון עולה בכ־100 אלף על התחזית של 1.9 מיליון לשנת 2040, חמש שנים לפני שנת היעד.\n**ג. יחסרו 123 אלף ביקורים.** ההפרש בין 2.123 מיליון בני 65 ומעלה לבין הקיבולת של 2 מיליון ביקורים הוא 123 אלף.\n**ד. יחסרו 1.043 מיליון ביקורים.** תחזית של 3.043 מיליון בני 65 ומעלה שייכת לשנת 2065, ולכן היא מפריזה בביקוש לשנת התוכנית.\n\nמלכודת: האומדן שלפיו יישארו 220 אלף ביקורים מתאים לקבוצת אוכלוסייה אחת. הקצאה ארצית צריכה לכלול גם את 343 אלף המבוגרים הערבים.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4 ו־7, תחזית אוכלוסיית האזרחים הוותיקים.",
-    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4 ו־7, תחזית אוכלוסיית האזרחים הוותיקים",
+    "explanation": "**בשנת 2045 צפויים לחיות בישראל כ־2.123 מיליון אזרחים ותיקים.**\n\n**א. כ־1.9 מיליון.** כ־1.9 מיליון הוא המספר הצפוי עד שנת 2040, שבה חלקם באוכלוסייה יגיע ל־14%.\n**ב. כ־2.123 מיליון.** התחזית לשנת 2045 היא כ־2.123 מיליון אזרחים ותיקים, מהם כ־343 אלף ערבים.\n**ג. כ־2.407 מיליון.** כ־2.407 מיליון הוא מספר היהודים והאחרים בקרב האזרחים הוותיקים הצפוי בשנת 2065.\n**ד. כ־3.043 מיליון.** כ־3.043 מיליון הוא מספר האזרחים הוותיקים הצפוי בשנת 2065.\n\nמלכודת: כ־1.9 מיליון מפתה כי גם הוא תחזית, אבל הוא מתייחס לשנת 2040 ולא לשנת 2045.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7",
     "images": [],
     "topic": 1,
     "law": false,
     "chapter": "law",
     "chapterTitle": "Israeli demographic and health statistics",
     "sourceType": "Yearbook",
-    "sourceChecked": {
-      "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4 ו־7, תחזית אוכלוסיית האזרחים הוותיקים",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". יישארו 220 אלף ביקורים.** אומדן של 1.780 מיליון מתייחס ליהודים ואחרים באותה שנה. הוא משמיט כ־343 אלף מבוגרים ערבים."
+          "body": ". כ־1.9 מיליון.** כ־1.9 מיליון הוא המספר הצפוי עד שנת 2040, שבה חלקם באוכלוסייה יגיע ל־14%."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". יישארו 100 אלף ביקורים.** קיבולת של 2 מיליון עולה בכ־100 אלף על התחזית של 1.9 מיליון לשנת 2040, חמש שנים לפני שנת היעד."
+          "body": ". כ־2.123 מיליון.** התחזית לשנת 2045 היא כ־2.123 מיליון אזרחים ותיקים, מהם כ־343 אלף ערבים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". יחסרו 123 אלף ביקורים.** ההפרש בין 2.123 מיליון בני 65 ומעלה לבין הקיבולת של 2 מיליון ביקורים הוא 123 אלף."
+          "body": ". כ־2.407 מיליון.** כ־2.407 מיליון הוא מספר היהודים והאחרים בקרב האזרחים הוותיקים הצפוי בשנת 2065."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". יחסרו 1.043 מיליון ביקורים.** תחזית של 3.043 מיליון בני 65 ומעלה שייכת לשנת 2065, ולכן היא מפריזה בביקוש לשנת התוכנית."
+          "body": ". כ־3.043 מיליון.** כ־3.043 מיליון הוא מספר האזרחים הוותיקים הצפוי בשנת 2065."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**בשנת 2045 צפויים בישראל 2.123 מיליון בני 65 ומעלה. תקציב ל־2 מיליון ביקורים משאיר מחסור של 123 אלף ביקורים.**\n"
+        "text": "**בשנת 2045 צפויים לחיות בישראל כ־2.123 מיליון אזרחים ותיקים.**\n"
       },
       {
         "options": [
@@ -576727,11 +576724,19 @@
         ]
       },
       {
-        "text": "\nמלכודת: האומדן שלפיו יישארו 220 אלף ביקורים מתאים לקבוצת אוכלוסייה אחת. הקצאה ארצית צריכה לכלול גם את 343 אלף המבוגרים הערבים.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4 ו־7, תחזית אוכלוסיית האזרחים הוותיקים."
+        "text": "\nמלכודת: כ־1.9 מיליון מפתה כי גם הוא תחזית, אבל הוא מתייחס לשנת 2040 ולא לשנת 2045.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "examForm": "fact",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4, 7",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:56:02+00:00"
+    }
   },
   {
     "id": "mcq-ae942c3a480e41efdbf25272",
@@ -576827,64 +576832,59 @@
     "id": "mcq-b0168a7cb8699f91008f983e",
     "sourceIndex": 12341,
     "kind": "practice",
-    "q": "במחלקה גריאטרית בודקים אם הרכב המשתתפים במחקר דומה לאוכלוסיית ישראל בסוף 2025. נכללו מטופלים מגיל 85, מהם 56% נשים. מה עולה מהשוואת שיעור הנשים במחקר לשיעור הארצי בגילים המתאימים?",
+    "q": "מה היה חלקן של הנשים בקרב בני 85 ומעלה בישראל בסוף 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
     "o": [
-      "חסר של 5.6 נקודות אחוז",
-      "עודף של 17.6 נקודות אחוז",
-      "עודף של 0.6 נקודות אחוז",
-      "חסר של 1.6 נקודות אחוז"
+      "55.4%",
+      "57.6%",
+      "61.6%",
+      "69.6%"
     ],
-    "c": 0,
+    "c": 2,
     "accepted": [
-      0
+      2
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**נשים היו 61.6% מבני 85 ומעלה. שיעור של 56% במחקר משקף ייצוג חסר של 5.6 נקודות אחוז.**\n\n**א. חסר של 5.6 נקודות אחוז.** הפער בין 61.6% באוכלוסיית היעד ל־56% במחקר הוא 5.6 נקודות אחוז.\n**ב. עודף של 17.6 נקודות אחוז.** שיעור של 38.4% מתייחס לגברים בגיל היעד. ההשוואה נדרשת לנשים באותו גיל.\n**ג. עודף של 0.6 נקודות אחוז.** השוואה ל־55.4% נותנת עודף כזה משום שנכללים בה כל בני 65 ומעלה.\n**ד. חסר של 1.6 נקודות אחוז.** השוואה ל־57.6% נותנת חסר כזה, אך נתון זה שייך לבני 75 ומעלה.\n\nמלכודת: עודף של 0.6 נקודות אחוז מתקבל מול שיעור הנשים בקרב בני 65 ומעלה, אך המחקר כלל קבוצה מבוגרת יותר.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6, התפלגות לפי מין וגיל.",
-    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6, התפלגות לפי מין וגיל",
+    "explanation": "**בקרב בני 85 ומעלה כ־61.6% הן נשים, וחלקן של הנשים גדל עם העלייה בגיל.**\n\n**א. 55.4%.** 55.4% הוא חלקן של הנשים בקרב כלל בני 65 ומעלה.\n**ב. 57.6%.** 57.6% הוא חלקן של הנשים בקרב בני 75 ומעלה.\n**ג. 61.6%.** 61.6% מבני 85 ומעלה הן נשים, בגלל תוחלת החיים הגבוהה יותר שלהן.\n**ד. 69.6%.** 69.6% הוא אחוז האלמנות בקרב נשים בנות 85 ומעלה, ולא חלקן של הנשים בקבוצת הגיל.\n\nמלכודת: 55.4% מפתה כי זהו הנתון המוכר על נשים בקרב בני 65 ומעלה, אבל בקרב בני 85 ומעלה חלקן גבוה יותר.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6–7, לוח ג.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6–7, לוח ג",
     "images": [],
     "topic": 1,
     "law": false,
     "chapter": "law",
     "chapterTitle": "Israeli demographic and health statistics",
     "sourceType": "Yearbook",
-    "sourceChecked": {
-      "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6, התפלגות לפי מין וגיל",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". חסר של 5.6 נקודות אחוז.** הפער בין 61.6% באוכלוסיית היעד ל־56% במחקר הוא 5.6 נקודות אחוז."
+          "body": ". 55.4%.** 55.4% הוא חלקן של הנשים בקרב כלל בני 65 ומעלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". עודף של 17.6 נקודות אחוז.** שיעור של 38.4% מתייחס לגברים בגיל היעד. ההשוואה נדרשת לנשים באותו גיל."
+          "body": ". 57.6%.** 57.6% הוא חלקן של הנשים בקרב בני 75 ומעלה."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". עודף של 0.6 נקודות אחוז.** השוואה ל־55.4% נותנת עודף כזה משום שנכללים בה כל בני 65 ומעלה."
+          "body": ". 61.6%.** 61.6% מבני 85 ומעלה הן נשים, בגלל תוחלת החיים הגבוהה יותר שלהן."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". חסר של 1.6 נקודות אחוז.** השוואה ל־57.6% נותנת חסר כזה, אך נתון זה שייך לבני 75 ומעלה."
+          "body": ". 69.6%.** 69.6% הוא אחוז האלמנות בקרב נשים בנות 85 ומעלה, ולא חלקן של הנשים בקבוצת הגיל."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**נשים היו 61.6% מבני 85 ומעלה. שיעור של 56% במחקר משקף ייצוג חסר של 5.6 נקודות אחוז.**\n"
+        "text": "**בקרב בני 85 ומעלה כ־61.6% הן נשים, וחלקן של הנשים גדל עם העלייה בגיל.**\n"
       },
       {
         "options": [
@@ -576907,11 +576907,19 @@
         ]
       },
       {
-        "text": "\nמלכודת: עודף של 0.6 נקודות אחוז מתקבל מול שיעור הנשים בקרב בני 65 ומעלה, אך המחקר כלל קבוצה מבוגרת יותר.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6, התפלגות לפי מין וגיל."
+        "text": "\nמלכודת: 55.4% מפתה כי זהו הנתון המוכר על נשים בקרב בני 65 ומעלה, אבל בקרב בני 85 ומעלה חלקן גבוה יותר.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6–7, לוח ג."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "examForm": "fact",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6–7, לוח ג",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 6–7, לוח ג",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:56:02+00:00"
+    }
   },
   {
     "id": "mcq-62198f444612476ab8ba7333",
@@ -577457,64 +577465,59 @@
     "id": "mcq-d6fbd41f63e521838a114bc7",
     "sourceIndex": 12350,
     "kind": "practice",
-    "q": "במרפאה גריאטרית בישראל מתכננים ארבע תוכניות לקהלים שונים. בבדיקת נתוני 2025 לבני 65 ומעלה נמצא פער של כ־29 נקודות אחוז בין גברים לנשים בקהל היעד של אחת התוכניות. איזו תוכנית מתאימה לנתון?",
+    "q": "איזה אחוז מהנשים בנות 65 ומעלה בישראל גרו עם בן זוג בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
     "o": [
-      "ליווי לגרים עם משפחת ילדיהם בלי בן זוג",
-      "תורים למי שממשיכים לעבוד בגיל מבוגר",
-      "הדרכה למי שמתגוררים עם בני זוגם",
-      "ביקורי בית אצל מי שמתגוררים בגפם"
+      "כ־32%",
+      "כ־51%",
+      "כ־61%",
+      "כ־80%"
     ],
-    "c": 2,
+    "c": 1,
     "accepted": [
-      2
+      1
     ],
     "t": "Israeli statistical yearbook",
-    "explanation": "**כ־80% מהגברים בני 65 ומעלה גרו עם בת זוג לעומת כ־51% מהנשים שגרו עם בן זוג. הפרש השיעורים הוא כ־29 נקודות אחוז.**\n\n**א. ליווי לגרים עם משפחת ילדיהם בלי בן זוג.** ללא בן זוג גרו עם משפחת ילדיהם כ־4% מהנשים וכ־1% מהגברים. הפער היה כ־3 נקודות אחוז.\n**ב. תורים למי שממשיכים לעבוד בגיל מבוגר.** שיעור התעסוקה היה 28.8% בגברים ו־15.7% בנשים. הפער היה 13.1 נקודות אחוז.\n**ג. הדרכה למי שמתגוררים עם בני זוגם.** ההפרש בין 80% ל־51% הוא כ־29 נקודות אחוז. בשתי הקבוצות נבדקו מגורים בפועל עם בן או בת זוג.\n**ד. ביקורי בית אצל מי שמתגוררים בגפם.** כ־32% מהנשים וכ־14% מהגברים גרו לבדם, כך שהפער היה כ־18 נקודות אחוז.\n\nמלכודת: ביקורי בית אצל מי שמתגוררים בגפם נוגעים לקבוצה שבה שיעור הנשים גבוה מפי שניים משיעור הגברים, אבל ההפרש המוחלט הוא כ־18 נקודות אחוז.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ' 9 ו־16, נתוני 2025.",
-    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ' 9 ו־16, נתוני 2025",
+    "explanation": "**כ־51% מהנשים בנות 65 ומעלה גרו עם בן זוג, לעומת כ־80% מהגברים בגיל זה שגרו עם בת זוג.**\n\n**א. כ־32%.** כ־32% הוא אחוז הנשים בנות 65 ומעלה שגרו בגפן, יותר מפי 2 מאחוז הגברים.\n**ב. כ־51%.** כ־51% בלבד מהנשים בגיל זה גרו עם בן זוג. כשליש מהנשים בנות 65 ומעלה אלמנות.\n**ג. כ־61%.** כ־61% הוא אחוז הנשואים בקרב כלל האזרחים הוותיקים, גברים ונשים יחד.\n**ד. כ־80%.** כ־80% הוא אחוז הגברים בני 65 ומעלה שגרו עם בת זוג.\n\nמלכודת: כ־80% מפתה כי זהו הנתון על מגורים עם בן זוג, אבל הוא נכון לגברים, ובקרב הנשים האחוז הוא כ־51%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9",
     "images": [],
     "topic": 1,
     "law": false,
     "chapter": "law",
     "chapterTitle": "Israeli demographic and health statistics",
     "sourceType": "Yearbook",
-    "sourceChecked": {
-      "source": "הלשכה המרכזית לסטטיסטיקה",
-      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ' 9 ו־16, נתוני 2025",
-      "outcome": "VERIFIED"
-    },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "א",
-          "body": ". ליווי לגרים עם משפחת ילדיהם בלי בן זוג.** ללא בן זוג גרו עם משפחת ילדיהם כ־4% מהנשים וכ־1% מהגברים. הפער היה כ־3 נקודות אחוז."
+          "body": ". כ־32%.** כ־32% הוא אחוז הנשים בנות 65 ומעלה שגרו בגפן, יותר מפי 2 מאחוז הגברים."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". תורים למי שממשיכים לעבוד בגיל מבוגר.** שיעור התעסוקה היה 28.8% בגברים ו־15.7% בנשים. הפער היה 13.1 נקודות אחוז."
+          "body": ". כ־51%.** כ־51% בלבד מהנשים בגיל זה גרו עם בן זוג. כשליש מהנשים בנות 65 ומעלה אלמנות."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ג",
-          "body": ". הדרכה למי שמתגוררים עם בני זוגם.** ההפרש בין 80% ל־51% הוא כ־29 נקודות אחוז. בשתי הקבוצות נבדקו מגורים בפועל עם בן או בת זוג."
+          "body": ". כ־61%.** כ־61% הוא אחוז הנשואים בקרב כלל האזרחים הוותיקים, גברים ונשים יחד."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "ד",
-          "body": ". ביקורי בית אצל מי שמתגוררים בגפם.** כ־32% מהנשים וכ־14% מהגברים גרו לבדם, כך שהפער היה כ־18 נקודות אחוז."
+          "body": ". כ־80%.** כ־80% הוא אחוז הגברים בני 65 ומעלה שגרו עם בת זוג."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**כ־80% מהגברים בני 65 ומעלה גרו עם בת זוג לעומת כ־51% מהנשים שגרו עם בן זוג. הפרש השיעורים הוא כ־29 נקודות אחוז.**\n"
+        "text": "**כ־51% מהנשים בנות 65 ומעלה גרו עם בן זוג, לעומת כ־80% מהגברים בגיל זה שגרו עם בת זוג.**\n"
       },
       {
         "options": [
@@ -577537,11 +577540,19 @@
         ]
       },
       {
-        "text": "\nמלכודת: ביקורי בית אצל מי שמתגוררים בגפם נוגעים לקבוצה שבה שיעור הנשים גבוה מפי שניים משיעור הגברים, אבל ההפרש המוחלט הוא כ־18 נקודות אחוז.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ' 9 ו־16, נתוני 2025."
+        "text": "\nמלכודת: כ־80% מפתה כי זהו הנתון על מגורים עם בן זוג, אבל הוא נכון לגברים, ובקרב הנשים האחוז הוא כ־51%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9."
       }
     ],
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+    "examForm": "fact",
+    "content_changed": true,
+    "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 7, 9",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:56:02+00:00"
+    }
   },
   {
     "id": "mcq-13ec837d5d1d2185d165b744",
@@ -583796,20 +583807,20 @@
     "id": "mcq-6fd5e1c5704db03766daa5d7",
     "sourceIndex": 12345,
     "kind": "practice",
-    "q": "A 72-year-old woman with amyotrophic lateral sclerosis cries during rehabilitation, sometimes when praised. She says the tears embarrass her and soon resumes the task with enthusiasm. Similar brief episodes occur during pleasant visits. Which interpretation best guides the team's response?",
+    "q": "A 72-year-old woman with amyotrophic lateral sclerosis cries during therapy on most days. For 3 weeks she has woken at 4 a.m., eaten little, lost interest in her grandchildren's visits and called herself a burden. Her crying lasts as long as these thoughts do. Which explanation fits best?",
     "o": [
-      "She has a depressive episode",
-      "She has prominent apathy",
-      "She has pseudobulbar affect",
-      "She has frontal disinhibition"
+      "Major depressive disorder",
+      "Pseudobulbar affect",
+      "Apathy of a behavioral syndrome",
+      "Frontotemporal disinhibition"
     ],
-    "c": 2,
+    "c": 0,
     "accepted": [
-      2
+      0
     ],
     "t": "Hazzard",
-    "explanation": "**Pseudobulbar affect can cause involuntary tears out of proportion to the person's underlying mood in amyotrophic lateral sclerosis.**\n\n**A. She has a depressive episode.** Persistent loss of pleasure or feelings of guilt would strengthen this explanation, whereas she remains enthusiastic immediately after the tears.\n**B. She has prominent apathy.** Loss of initiative and interest would suggest apathy, whereas she returns eagerly to the activity after each episode.\n**C. She has pseudobulbar affect.** Brief crying during pleasant encounters with rapid return to engagement suggests impaired control of emotional expression.\n**D. She has frontal disinhibition.** A pattern of impulsive acts and loss of social restraint would favor disinhibition over isolated episodes of crying.\n\nTrap: A depressive episode is tempting after a disabling diagnosis, but the brief spells bear little relation to how she describes the visit or task.\n\nReference · Hazzard 8e, pp. 921, 923, 989, 991 and Larson et al., American Family Physician 2020, Table 1.",
-    "ref": "Hazzard 8e, pp. 921, 923, 989, 991 and Larson et al., American Family Physician 2020, Table 1",
+    "explanation": "**Major depressive disorder brings sleep disturbance, reduced energy, anhedonia, guilt and suicidal ideation. Pseudobulbar affect, which up to 45% of patients with this disease develop, is uncontrolled laughter or crying, often in inappropriate settings.**\n\n**A. Major depressive disorder.** Early waking, poor appetite, loss of interest in visits and a sense of being a burden for 3 weeks are the sleep, anhedonia and guilt symptoms of major depression.\n**B. Pseudobulbar affect.** Pseudobulbar affect is uncontrolled crying or laughter, often in inappropriate settings, whereas her tears accompany sustained sad thoughts.\n**C. Apathy of a behavioral syndrome.** Apathy belongs to the slowly progressive behavioral syndrome with lack of insight and loss of empathy, whereas she is distressed and blames herself.\n**D. Frontotemporal disinhibition.** About 50% of patients develop cognitive and behavioral symptoms of frontotemporal degeneration, but disinhibition is socially inappropriate conduct, not sustained sadness with guilt.\n\nTrap: Pseudobulbar affect is tempting because crying is so common in this disease, but her tears come with 3 weeks of lost interest, poor sleep and guilt.\n\nReference · Hazzard 8e, ch. 60, p. 923, and ch. 63, p. 991.",
+    "ref": "Hazzard 8e, ch. 60, p. 923, and ch. 63, p. 991",
     "images": [],
     "topic": 56,
     "law": false,
@@ -583821,34 +583832,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". She has a depressive episode.** Persistent loss of pleasure or feelings of guilt would strengthen this explanation, whereas she remains enthusiastic immediately after the tears."
+          "body": ". Major depressive disorder.** Early waking, poor appetite, loss of interest in visits and a sense of being a burden for 3 weeks are the sleep, anhedonia and guilt symptoms of major depression."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". She has prominent apathy.** Loss of initiative and interest would suggest apathy, whereas she returns eagerly to the activity after each episode."
+          "body": ". Pseudobulbar affect.** Pseudobulbar affect is uncontrolled crying or laughter, often in inappropriate settings, whereas her tears accompany sustained sad thoughts."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". She has pseudobulbar affect.** Brief crying during pleasant encounters with rapid return to engagement suggests impaired control of emotional expression."
+          "body": ". Apathy of a behavioral syndrome.** Apathy belongs to the slowly progressive behavioral syndrome with lack of insight and loss of empathy, whereas she is distressed and blames herself."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". She has frontal disinhibition.** A pattern of impulsive acts and loss of social restraint would favor disinhibition over isolated episodes of crying."
+          "body": ". Frontotemporal disinhibition.** About 50% of patients develop cognitive and behavioral symptoms of frontotemporal degeneration, but disinhibition is socially inappropriate conduct, not sustained sadness with guilt."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pseudobulbar affect can cause involuntary tears out of proportion to the person's underlying mood in amyotrophic lateral sclerosis.**\n"
+        "text": "**Major depressive disorder brings sleep disturbance, reduced energy, anhedonia, guilt and suicidal ideation. Pseudobulbar affect, which up to 45% of patients with this disease develop, is uncontrolled laughter or crying, often in inappropriate settings.**\n"
       },
       {
         "options": [
@@ -583871,16 +583882,18 @@
         ]
       },
       {
-        "text": "\nTrap: A depressive episode is tempting after a disabling diagnosis, but the brief spells bear little relation to how she describes the visit or task.\n\nReference · Hazzard 8e, pp. 921, 923, 989, 991 and Larson et al., American Family Physician 2020, Table 1."
+        "text": "\nTrap: Pseudobulbar affect is tempting because crying is so common in this disease, but her tears come with 3 weeks of lost interest, poor sleep and guilt.\n\nReference · Hazzard 8e, ch. 60, p. 923, and ch. 63, p. 991."
       }
     ],
+    "content_changed": true,
     "sourceChecked": {
+      "release": "parked-2412",
+      "route": "parked-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
-      "locator": "Hazzard 8e, pp. 921, 923, 989, 991 and Larson et al., American Family Physician 2020, Table 1",
-      "outcome": "VERIFIED"
-    },
-    "retired": true,
-    "retiredReason": "Parked 16.12.2026 by Eias: not yet re-checked under the raised question standard; returns once rewritten."
+      "locator": "Hazzard 8e, ch. 60, p. 923, and ch. 63, p. 991",
+      "outcome": "VERIFIED",
+      "changedAt": "2026-12-23T23:17:51+00:00"
+    }
   },
   {
     "id": "mcq-1713fbe09c6197c58a52889a",
