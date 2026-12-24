@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v968",
+      "date": "2026-12-24",
+      "changes": [
+        "Nineteen practice questions that had been set aside are back, rewritten and checked against their sources: dementia, the biology of aging, Israeli population figures for 2025, the Dying Patient Law, blistering skin disease and depression in ALS."
+      ]
+    },
+    {
       "version": "v967",
       "date": "2026-12-24",
       "changes": [
