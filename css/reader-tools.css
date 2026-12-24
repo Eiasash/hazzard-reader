@@ -29,7 +29,6 @@ body:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])):not(:has(
 #panel[open] .dialog-head{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center;gap:0;flex:none;height:auto;min-height:44px}
 #panel[open] #panelTitle{grid-column:1;min-width:0;overflow-wrap:anywhere}
 #panel[open] #closePanel{grid-column:3;justify-self:end}
-#panel[open][data-current-pane=contents] .mark-state {display:none}
 #panel[open] #panelExpand{grid-column:2;grid-row:1;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;min-block-size:44px;padding:0;border:0;background:transparent;cursor:pointer}
 #panelExpand span{width:24px;height:4px;border-radius:2px;background:var(--muted);pointer-events:none}
 #panel[open] [data-pane]{overscroll-behavior:contain}

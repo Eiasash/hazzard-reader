@@ -495,9 +495,7 @@ dialog{position:fixed;z-index:10;inset:auto;margin:0;top:var(--sheet-top);left:v
 dialog[open]{display:flex;flex-direction:column}
 dialog [data-pane]{min-block-size:0;overflow:auto;overscroll-behavior:contain}
 dialog button{min-block-size:var(--tap)}
-.reader-tools{position:fixed;z-index:6;inset-inline-end:max(var(--s3),env(safe-area-inset-right));inset-block-end:calc(var(--vv-bottom-gap,0px) + max(var(--s3),env(safe-area-inset-bottom)));inline-size:calc(44px * var(--fs,1));block-size:calc(44px * var(--fs,1));min-block-size:calc(44px * var(--fs,1));padding:calc(10px * var(--fs,1));display:grid;place-items:center;border-radius:50%;border:var(--line) solid var(--rule);background:var(--soft);color:var(--muted)}
-#readerTools{transform:translateY(calc(-52px * var(--fs,1)))}
-.reader-tools svg{inline-size:100%;block-size:100%}
+#readerTools{position:fixed}
 #readerViewport{position:fixed;inset-block-start:var(--vv-top,0px);inset-block-end:var(--reader-bottom);inset-inline-start:var(--vv-left,0px);inline-size:var(--vv-width,100%);display:flex;flex-direction:column;overflow:hidden}
 #readerScroll{flex:1;min-block-size:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:none}
 #pullRefresh{position:fixed;inset-block-start:calc(var(--vv-top,0px) + var(--s3));inset-inline-start:50%;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--ink);font:var(--small)/1.4 var(--ui);pointer-events:none}
@@ -515,9 +513,6 @@ body>#readerNotice{position:fixed;z-index:11}
 .dialog-head{display:flex;flex:none;align-items:center;gap:var(--s1);margin-block-end:0;min-inline-size:0}
 .dialog-head h2{flex:1;font-size:var(--subhead);margin:0}
 .dialog-head button{flex:none;padding-inline:var(--s1);white-space:nowrap}
-.dialog-head .mark-state{flex:none;inline-size:calc(16px * var(--fs,1));block-size:calc(22px * var(--fs,1))}
-#markingIndicator{display:grid;place-items:center;inline-size:100%;block-size:100%;border-radius:var(--s1);background:var(--current-mark);color:var(--hl-ink)}
-#markingIndicator svg{inline-size:calc(13px * var(--fs,1));block-size:calc(16px * var(--fs,1))}
 #closePanel{margin-inline-start:auto}
 .settings-controls{display:flex;align-items:center;gap:var(--s1);flex:none}
 #panel:not([data-current-pane="tools"]) .settings-controls{display:none}
@@ -532,11 +527,9 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 #imageZoom .zoom-stage{overflow:hidden;touch-action:none}
 #imageZoom .zoom-img{position:absolute;left:0;top:0;transform-origin:0 0;max-inline-size:none;max-block-size:none;user-select:none;-webkit-user-select:none}
 #imageZoom .zoom-bar{inset-inline:0;inset-block-start:0;padding:max(var(--s2),env(safe-area-inset-top)) var(--s3) var(--s2);}
-#imageZoom .zoom-bar .meta{color:#ccc}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 :root{--mute:var(--muted);--stop:#a54a35;} :root[data-theme="dark"]{--stop:#e2a18e} .fig figcaption{font:400 var(--small)/1.5 var(--ui);color:var(--muted)} .fig svg{display:block;inline-size:100%}
 
-#offlineReady{margin:var(--s2) 0 0}
 
 /* v34: navigation stays outside the reading area, including when a sheet is open. */
 :root{--tabs-height:calc(52px + env(safe-area-inset-bottom));}
@@ -573,14 +566,11 @@ body{padding-block-end:var(--tabs-height)}
 #panel{border-radius:16px 16px 0 0;border-bottom:1px solid var(--rule)}
 #panel[data-current-pane="tools"]{overflow:hidden}
 #panel [data-pane]{flex:1;overflow:auto;min-height:0;padding-bottom:8px}
-#panel[data-current-pane="notebook"],#panel[data-current-pane="qbank"]{height:calc(var(--vv-height) - var(--tabs-height) - 16px)}
-#panel .dialog-head h2,#panel[data-current-pane="tools"] #panelTitle{position:static;clip-path:none;overflow:visible;inline-size:auto;block-size:auto;font:600 var(--type-heading)/1.3 var(--reading)}
-#panel .mark-state{display:none}
+#panel .dialog-head h2{position:static;clip-path:none;overflow:visible;inline-size:auto;block-size:auto;font:600 var(--type-heading)/1.3 var(--reading)}
 #panel .settings-controls{display:flex;flex-direction:column;align-items:stretch;}
 #panel .settings-controls label{font-size:var(--type-label)}
 #panel .rows small{font-size:var(--type-label)}
 #panel [data-pane="practice"]>p{font:400 var(--type-control)/1.5 var(--ui);color:var(--muted)}
-#offlineReady{color:var(--accent);font-size:var(--type-label)}
 
 /* v37: paired controls and text-only settings. */
 input[type="search"]{appearance:none;-webkit-appearance:none;box-shadow:none;border:1px solid var(--control)}
@@ -629,16 +619,11 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 /* One settings control row; text follows the reader size. */
 #panel[data-current-pane="tools"]{--body:var(--type-body);--small:var(--type-label);--label:var(--type-control);--tap:40px;max-block-size:calc(var(--vv-height) * .25);padding:10px 12px;font:var(--type-label)/var(--type-subhead) var(--ui);-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #panel[data-current-pane="tools"] *{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-#panel[data-current-pane="tools"] .dialog-head{flex:none;height:36px;margin:0 0 6px}
-#panel[data-current-pane="tools"] #panelTitle{font:600 var(--type-control)/var(--type-subhead) var(--ui)}
 #panel[data-current-pane="tools"] [data-pane="tools"]{flex:1;overflow:auto;padding:0;min-width:0}
 #panel[data-current-pane="tools"] .settings-controls button:focus-visible{outline-offset:-3px}
 #panel[data-current-pane="tools"] button:not(.choice-chips>button,.settings-row){min-height:44px;min-block-size:44px;height:44px;font:400 var(--type-label)/var(--type-subhead) var(--ui);padding:0 8px}
-#panel[data-current-pane="tools"] #closePanel{min-width:44px;min-height:44px;min-block-size:44px;width:44px;height:44px;padding:0;font:var(--type-title)/var(--type-title) var(--ui)}
 #panel[data-current-pane="tools"] .meta{font:var(--type-label)/var(--type-body) var(--ui);margin:6px 0}
 #panel #closePanel{min-width:44px;min-height:44px;font:var(--type-title)/1 var(--ui);padding:4px}
-/* v50: status shares the existing Text tab; no extra reading row. */
-#panel #offlineReady{display:none}
 
 /* v53: one S/M/L scale for reading and UI; fixed reachability controls. */
 #panel[data-current-pane="tools"],#appTabs{--s1:4px;--s2:8px;--s3:12px;--s4:12px;--s6:18px;--s8:24px;--gutter:12px;--radius:12px;--line:1px;letter-spacing:.1px}
@@ -662,7 +647,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 
 
 .reading-copy h2.callout-heading{font-family:inherit;font-size:1em;font-weight:600;line-height:inherit;margin:1.33em 0;text-wrap:wrap}
-#shufflePastOptions{min-height:44px;min-block-size:44px;min-width:44px}
 .mcq-page a[href="?chapter=bank"]{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
 
 /* The saved green colour is displayed as an underline. */
@@ -679,8 +663,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   outline:none;
   box-shadow:0 2px var(--underline-red);
 }
-#panel[open][data-current-pane="tools"] .dialog-head {grid-template-columns:minmax(0,1fr) 44px 44px}
-#panel[open][data-current-pane="tools"] #panelTitle {white-space:nowrap}
 @media(min-width:1024px) {
   .page:has(#chapterRows),.mcq-page {max-inline-size:min(92vw,1180px);max-width:1180px}
 }
@@ -792,7 +774,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 <div id="backupDropHint" hidden role="status">Drop a notebook backup to merge it</div>
 <dialog id="panel" data-current-pane="tools" aria-labelledby="panelTitle">
 <div class="dialog-head sheet-head">
-  <span class="mark-state"><span id="markingIndicator" role="status" aria-label="Marking on" title="Marking on" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4 16 12-12 4 4L8 20H4zM13 7l4 4M4 16l4 4"/></svg></span></span>
   <h2 id="panelTitle">Reading tools</h2>
   <button id="panelExpand" type="button" aria-label="Expand panel" title="Expand panel" aria-expanded="false" aria-controls="panel"><span aria-hidden="true"></span></button>
   <button id="closePanel" class="sheet-close" aria-label="Close panel">×</button>
@@ -815,7 +796,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 
 <div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v975</small></section>
 
-<p id="offlineReady" class="meta" role="status" hidden></p>
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section class="sheet-list" data-pane="contents" data-title="Sections" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>
 <h1 class="sr-only route-heading" tabindex="-1">Practice</h1>

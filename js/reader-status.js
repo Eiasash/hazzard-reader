@@ -74,7 +74,7 @@
     updateProgress.id = 'readerUpdateProgress'; updateProgress.hidden = true;
     updateProgress.setAttribute('role','status');
     document.body.append(updateButton, updateProgress);
-    const detail = document.getElementById('releaseStatus'), legacy = document.getElementById('offlineReady');
+    const detail = document.getElementById('releaseStatus');
     detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
     // Also prune at startup after a previously installed worker updates offline.
@@ -203,9 +203,6 @@
           download.setAttribute('aria-label',action==='Retry'?'Retry offline download':'Download for offline');
         }
       }
-      // Home already observes this element; keep one status source for both views.
-      if (legacy.textContent !== text) legacy.textContent = text;
-      setFlag(legacy, 'hidden', false);
     }
     function requestStatus() {
       const message={type:'HAZZARD_OFFLINE_STATUS'};
