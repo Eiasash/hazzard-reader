@@ -16,9 +16,10 @@ const tabDestinations={chapters:['library',null],notebook:['desk','notebook'],se
 let requestedChapter=launchParams.get('chapter'),currentMode='read',opensOnHome=false;
 const initialLast=readJSON(PLACE_KEY,{}).last?.chapter;
 // The screen open when the page was last hidden (lock, app switch, kill): device-local, never in backups. A question
-// screen's place lives in its history entry (the set's order, question and answers given), which an app kill loses,
-// so the record keeps those entries too and a plain reopen puts them back: the same set, question and answers.
-const SCREEN_STATE=['practiceSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
+// screen's place lives in its history entry (the set's order, question and answers given; the list behind a question
+// opened from a link), which an app kill loses, so the record keeps those entries too and a plain reopen puts them back:
+// the same set, question and answers.
+const SCREEN_STATE=['practiceSet','linkedSet','directorySession','sessionView','savedDrill','reviewView','todaySession','bonusBatch','questionSitting','hazzardFreshAttempt','hazzardDirectory'];
 function savedScreenState(screen){
   const state=screen?.state;
   return state&&typeof state==='object'?Object.fromEntries(SCREEN_STATE.filter(k=>Object.hasOwn(state,k)).map(k=>[k,state[k]])):{};

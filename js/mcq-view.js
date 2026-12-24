@@ -5,7 +5,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
     grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
-    newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
+    newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
@@ -257,6 +257,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return position+1<list.length?position+1:-1;
     }
     let answeredIds=new Set();
+    // The list behind a question opened from a link (the bank without the questions answered by then, shuffled) is built
+    // once per opening by the picker ('linked') and kept in this history entry, as a started set is (practiceSet). List,
+    // Next and Prev give the same questions after a reload, an update, Back, a tab return and a reopen by the system.
+    let linkedSet=bankMode&&Array.isArray(history.state?.linkedSet?.ids)?history.state.linkedSet:null;
      const ordinaryShuffled=()=>bankMode&&!specialScope()&&sort==='shuffled'&&!savedOnly&&!todayMode;
     function rebuildAnswered(){if(ordinaryShuffled())answeredIds=new Set(items.filter(doneInSet).map(q=>currentId(q.id)));}
     function answeredHidden(){return ordinaryShuffled()?visible(true).filter(q=>answeredIds.has(currentId(q.id))).length:0;}
@@ -305,7 +309,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const view=viewState();if(!view)return;
       try{
         const url=new URL(location.href);if(bankMode&&url.searchParams.has('q'))url.searchParams.set('q',view.id);
-        HazzardScreenResume.keep({mcqView:{...view,retryAnswers:[...retryAnswers]}},url);
+        HazzardScreenResume.keep({mcqView:{...view,retryAnswers:[...retryAnswers]},...(linkedSet?{linkedSet}:null)},url);
         // Restoring a legacy view must not migrate or overwrite its saved bytes.
         if(bankMode&&!keepReloadPosition&&!restoredViewUnchanged&&savedContent(view)!==savedContent(HazzardStorage.readProtected(VIEW_KEY,()=>null)))HazzardStorage.setItem(VIEW_KEY,JSON.stringify(view));
       }catch{notice='Your progress could not be saved. Keep this page open.';}
@@ -338,7 +342,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       track=dependencies.activeTrack=items.find(q=>q.id===currentId(id))?.t.endsWith('-Basic')?'Basic':'Subspec';
       restoredViewUnchanged=false;filter=topic='all';year=[];level=[];sort=bankMode?'shuffled':'source';if(sort==='shuffled'&&seed===undefined)seed=newSeed();savedOnly=false;
       if(!wasOrdinary)rebuildAnswered();
-      id=currentId(id);answeredIds.delete(id);hiddenTarget=null;if(bad(id))hiddenTarget=id;dismissed.delete(id);position=Math.max(0,visible().findIndex(q=>q.id===id));
+      id=currentId(id);
+      // An entry that already holds this question's list goes on with it; any other opening builds one.
+      if(!linkedSet?.ids.some(kept=>currentId(kept)===id))linkedSet=null;
+      answeredIds.delete(id);hiddenTarget=null;if(bad(id))hiddenTarget=id;dismissed.delete(id);position=Math.max(0,visible().findIndex(q=>q.id===id));
       const url=new URL(location.href);url.searchParams.set('q',id);url.hash='';HazzardScreenResume.keep({mcqView:null},url);
       render();host.scrollTop=0;saveView();
       host.querySelector('.mcq-question')?.scrollIntoView({block:'start'});
@@ -712,7 +719,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       // Everything the bank's filter, order and shuffle depend on. A tap that changes none of it reuses the list
       // instead of filtering and shuffling the whole bank again (about half a second a tap on a mid-range phone).
       const stamp=JSON.stringify([includeAnswered,sitting,track,filter,year,level,topic,sort,seed,preferredVariant,hiddenTarget,badFlags,[...dismissed]]);
-      const parts=[items,items.length,answeredIds,answeredIds.size,lawIds,articleIds];
+      const parts=[items,items.length,answeredIds,answeredIds.size,lawIds,articleIds,linkedSet];
       const kept=bankLists.get(stamp),reuse=!!kept&&kept.parts.every((part,i)=>part===parts[i]);
       if(reuse&&!window.HazzardCheckLists)return kept.list;
       const list=bankList(includeAnswered,allowed);
@@ -723,16 +730,23 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return list;
     }
     function bankList(includeAnswered,allowed){
+      const linked=ordinaryShuffled()&&!includeAnswered;
+      if(linked&&linkedSet)return linkedRows(allowed);
       let list=items.filter(q=>(!sitting||q.t===sitting)&&matchesTrack(q)&&allowed(q)&&!dismissed.has(q.id)&&(filter==='all'||filter==='law'&&lawIds.has(q.id)||filter==='articles'&&articleIds.has(q.id)||filter==='drill'&&drillTier(q)||q.kind===filter)&&matchesYear(q,year)&&(bankMode||matchesLevel(q,level))&&topicMatches(q));
-      if(ordinaryShuffled()&&!includeAnswered)list=list.filter(q=>!answeredIds.has(currentId(q.id)));
       if(sitting)return list.sort((a,b)=>(a.examNumber-b.examNumber)||(a.sourceIndex-b.sourceIndex));
-      if(bankMode&&sort==='shuffled'){
-        const ordered=shuffledBank(list,seed,filter==='law');
-        return ordinaryShuffled()&&!includeAnswered?onePerDecision(ordered,preferredVariant):ordered;
+      if(linked){
+        linkedSet={ids:pick('linked',{rows:list,answered:answeredIds,seed,law:filter==='law',preferred:preferredVariant})};
+        return linkedRows(allowed);
       }
+      if(bankMode&&sort==='shuffled')return shuffledBank(list,seed,filter==='law');
       if(bankMode)list.sort((a,b)=>Number(generated(a))-Number(generated(b))||(filter==='law'?(a.kind!=='past')-(b.kind!=='past'):0)||(sort==='topic'?(topics[a.topic]||'').localeCompare(topics[b.topic]||'')||a.t.localeCompare(b.t)||a.sourceIndex-b.sourceIndex:a.t.localeCompare(b.t)||a.topic-b.topic||a.sourceIndex-b.sourceIndex));
       if(!bankMode)list.sort((a,b)=>Number(generated(a))-Number(generated(b)));
       return list;
+    }
+    // The kept list's questions as this release serves them: a question since retired drops out, the others keep their order.
+    function linkedRows(allowed){
+      const byId=new Map(items.map(q=>[q.id,q]));
+      return [...new Set(linkedSet.ids.map(id=>byId.get(currentId(id))))].filter(q=>q&&allowed(q)&&!dismissed.has(q.id));
     }
     function topicMatches(q){
       const selected=topicChoicesOf(topic);
@@ -1842,7 +1856,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       restoredViewUnchanged=false;
       if(['next','prev','next-unanswered'].includes(action)){pinnedQuestionId=null;flushErrorRule();hiddenTarget=null;}
-      if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];savedOnly=false;position=0;rebuildAnswered();const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q'])url.searchParams.delete(k);HazzardScreenResume.keep({},url);render();saveView();host.scrollTop=0;return;}
+      if(action==='clear-filters'){pinnedQuestionId=null;flushErrorRule();filter='all';topic='all';year=[];level=[];savedOnly=false;position=0;rebuildAnswered();linkedSet=null;const url=new URL(location.href);url.hash='';for(const k of ['source','focus','quick','saved','q'])url.searchParams.delete(k);HazzardScreenResume.keep({},url);render();saveView();host.scrollTop=0;return;}
       if(action==='retry-body'){render();return;}
       if(action==='retry-finish'){finishTimed();return;}if(action==='load'){load();return;}if(action==='save'){save();render();return;}
        if(action==='start'){const count=host.querySelector('#testQuestionCount');if(count&&!count.reportValidity())return;if(count)settings.length=count.valueAsNumber;newPaper();return;}

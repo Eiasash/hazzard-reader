@@ -1038,6 +1038,10 @@ window.HazzardMCQ = (() => {
       const list=savedQuestions(items);
       return order==='shuffled'?shuffledBank(list,seed,false):list.sort((a,b)=>Number(generated(a))-Number(generated(b))||a.t.localeCompare(b.t)||a.topic-b.topic||a.sourceIndex-b.sourceIndex);
     },
+    // The list behind a question opened from a link: the questions not answered by then, in the opening's seeded
+    // order, one per decision group (of its group, the question opened). Built once per opening: the question screen
+    // keeps the ids in its history entry, as it keeps a started set, and never draws them again.
+    linked:({rows,answered,seed,law,preferred})=>onePerDecision(shuffledBank(rows.filter(q=>!answered.has(currentId(q.id))),seed,law),preferred).map(q=>q.id),
     // Create a test: size questions from the builder's pool, one per decision group, in a fresh order.
     testCount:({rows})=>onePerDecision(rows).length,
     test:({pool,size,redo=false,unansweredOnly=false})=>onePerDecision(shuffle(readyForPractice({rows:pool,redo,unansweredOnly}))).slice(0,size).map(q=>q.id)
@@ -1269,7 +1273,7 @@ window.HazzardMCQ = (() => {
     clearFailedErrorNote,crossHint,showCrossed,optionRowsHTML,crossouts,currentAnswers,currentId,defaultSettings,
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
     grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,mergePaperAnswers,mergeStore,migrateSaved,
-    newSeed,normalizeSource,onePerDecision,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
+    newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
     preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,

@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v971",
+      "date": "2026-12-24",
+      "changes": [
+        "Dark mode: a question, its choices and its explanation now use the full width of the screen, the same as in light mode. The three panels stay apart, and their frames sit in the margin.",
+        "A question opened from a link (an Asked question, a search result, a chapter page, Notebook) keeps one order. List, Next and Prev give the same questions after a reload, after an update and when you come back to it."
+      ]
+    },
+    {
       "version": "v970",
       "date": "2026-12-24",
       "changes": [

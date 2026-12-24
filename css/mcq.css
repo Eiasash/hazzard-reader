@@ -190,12 +190,16 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 @media (hover:hover) and (pointer:fine) {
   #mcqViewport.question-run :is(.mcq-actions>button,.sim-actions>button):disabled {pointer-events:none}
 }
-:root[data-theme=dark] body #mcqViewport.question-run :is(.mcq-stem,.mcq-explanation) {
-  border:1px solid #626a72;border-radius:10px;padding:12px;margin-block:12px;color:#f5f7f9
+/* Dark mode sets the stem, the choices and the explanation apart as three panels. A panel keeps the full line, as every
+   boxed block does (css/content-blocks.css): its edge and padding lie in the gutter, so the lines inside are as wide as
+   in light mode at every width and text size, and its padding holds the bar and inset of a box inside it. */
+:root[data-theme=dark] body #mcqViewport.question-run :is(.mcq-stem,.mcq-options,.mcq-explanation) {
+  border:1px solid #626a72;border-radius:10px;color:#f5f7f9;
+  padding:12px calc(var(--reading-inset) + 3px);margin:12px calc(-1 * var(--reading-inset) - 4px)
 }
 :root[data-theme=dark] body #mcqViewport.question-run .mcq-stem {background:#191f25}
 :root[data-theme=dark] body #mcqViewport.question-run .mcq-explanation {background:#222b33}
-:root[data-theme=dark] body #mcqViewport.question-run .mcq-result {color:#f5f7f9;padding:8px 10px}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-result {color:#f5f7f9;padding-block:8px}
 #mcqViewport .mcq-image img{max-height:none}
 #mcqViewport .mcq-stem .mcq-stem-points{padding-inline-start:1.45em}
 #mcqViewport .mcq-stem-points li{margin-block:.35em}.mock-builder details>summary{min-block-size:44px;align-content:center;cursor:pointer}
@@ -324,7 +328,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #mcqViewport .mcq-cross svg{inline-size:1.35em;block-size:1.35em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 #mcqViewport .mcq-cross[aria-pressed=true]{color:var(--accent)}
 #mcqViewport .mcq-cross[aria-pressed=true] svg{border-radius:3px;background:var(--accent-soft)}
-:root[data-theme=dark] body #mcqViewport.question-run .mcq-options{margin-block:12px;padding:6px;border:1px solid #626a72;border-radius:10px;background:#11171c;color:#f5f7f9}
+:root[data-theme=dark] body #mcqViewport.question-run .mcq-options{padding-block:6px;background:#11171c}
 :root[data-theme=dark] #mcqViewport .mcq-option-row:last-child{border-block-end:0}
 
 body #mcqViewport table.mcq-lab-table:has(th[scope=rowgroup]){table-layout:auto}
