@@ -4455,6 +4455,16 @@
       "locator": "PDF p. 2",
       "record": "c3616369b021efc99f248301767838bf1f685ee5621f01a57f81887c3c781318"
     },
+    "question/mcq-632ba530eb4611e16d60adfe/opening@eef1345d5710218f80ca64e25224528428ae022f4880c06e84de2b052cb10d2e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/option/1@b0a334964571e21995b57deb181726fb113ccbb5ea32e4388b5784435ca62339": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
+    },
     "question/mcq-6efa24d560c4df1b871e045b/opening@548153279a57a8778843d6a70da70a18d34c9114a0a142b7752016029233c79d": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 9",
@@ -4769,6 +4779,16 @@
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 9",
       "record": "54a60f3de946b72dcb59094a52b86e7c914771dfc5c518d6b106d8305793493d"
+    },
+    "study/11s/row/d7ef8b2f033809bf7a50@d7ef8b2f033809bf7a509d0ff3ddfdd368d87b8ee725ee8b5508616b7db5833c": {
+      "locator": "section: גילוי דם סמוי בצואה",
+      "record": "08d132000613e6397ed9ba726b0c9e21c2d3a4b9432ad1d6ecaf6e85c90f6b5b",
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
+    },
+    "study/11s/sentence/f06e80ccfa4d863db841@f06e80ccfa4d863db841f2af8402d8f63396aa2260f94e26eecd50c874dedb98": {
+      "locator": "section: גילוי דם סמוי בצואה",
+      "record": "08d132000613e6397ed9ba726b0c9e21c2d3a4b9432ad1d6ecaf6e85c90f6b5b",
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
     }
   }
 }
