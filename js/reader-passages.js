@@ -240,7 +240,7 @@ function wrapIndexRange(ix,start,end,id,colour,pieces=new Map()){
   }
   return spans;
 }
-window.HazzardHighlighter={disableTextDrag,textIndex,bookOffsets,wrapIndexRange,sentences,paintFlashcardMarks,nearestSavedPassage};
+window.HazzardHighlighter={disableTextDrag,textIndex,bookOffsets,uniqueAnnotationOffset,wrapIndexRange,sentences,paintFlashcardMarks,nearestSavedPassage};
 function bookContextScore(text,at,m){
   const prefix=m.prefix||'',suffix=m.suffix||'';
   let score=0;
@@ -305,7 +305,9 @@ function inSavedView(mark,node){
 }
 function resolveRangeInIndex(mark,index,chapterId){
   if(!index||!mark?.text||index.root.dataset.chapterId!==chapterId)return null;
+  const context=wordRuns(mark.text).length<5?Math.min(8,(mark.prefix?.length||0)+(mark.suffix?.length||0)):0;
   const boundary=(start,end)=>{
+    if(context&&bookContextScore(index.s,start,{...mark,text:index.s.slice(start,end)})<context)return false;
     if(!inSavedView(mark,index.nodes[start])||!inSavedView(mark,index.nodes[end-1]))return false;
     if(!HazzardChapterContent.isProseNode(index.nodes[start])||!HazzardChapterContent.isProseNode(index.nodes[end-1]))return false;
     const word=c=>c&&/[\p{L}\p{N}]/u.test(c);

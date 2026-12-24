@@ -20,15 +20,14 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
   }
   function canonicalRoot(q){const root=document.createElement('div');root.innerHTML=HazzardMCQ.explanationHTML(q,q.o.map((_,i)=>i));return root;}
   function findAnchor(text,m){
-    let best=-1,score=-1,from=0,at;
-    while((at=text.indexOf(m.text,from))!==-1){let n=0;const pre=text.slice(Math.max(0,at-m.prefix.length),at),suf=text.slice(at+m.text.length,at+m.text.length+m.suffix.length);for(let i=1;i<=pre.length&&pre[pre.length-i]===m.prefix[m.prefix.length-i];i++)n++;for(let i=0;i<suf.length&&suf[i]===m.suffix[i];i++)n++;if(n>score){best=at;score=n;}from=at+1;}
-    return best;
+    return bridge().uniqueAnnotationOffset(text,m);
   }
   function clearPaint(root){clearPointBadges(root);root.querySelectorAll('[data-prior-excerpt]').forEach(e=>e.remove());for(const span of root.querySelectorAll('[data-answer-highlight]')){const parent=span.parentNode;span.replaceWith(...span.childNodes);parent.normalize();}}
   function quoteOnPage(ix,m){
     if(!ix)return null;
     const exact=findAnchor(ix.s,m);
     if(exact>=0)return {start:exact,end:exact+m.text.length};
+    if(ix.s.includes(m.text))return null;
     // Earlier exports include invisible word joiners and direction marks.
     // Only accept a unique match after removing those layout characters.
     const layout=/[\u2060\u200e\u200f]/g,needle=m.text.replace(layout,'');
@@ -55,6 +54,9 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     const original=regions.find(r=>r.option===option);
     const match=quoteOnPage(original?.ix,mark)||previousLeadMatch(original?.ix,mark);
     if(match)return {option,...match};
+    // Equal matches in the original region must never fall through to an
+    // unrelated option or be resolved by the first match in reading order.
+    if(original?.ix.s.includes(mark.text))return null;
     const rules=window.HazzardAnswerPassageAliases?.[q.id]?.[option??'main']||[];
     const clean=text=>text.replace(/[\u2060\u200e\u200f]/g,'');
     const alias=rules.find(rule=>rule.from===clean(mark.text));
