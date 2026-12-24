@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v972",
+      "date": "2026-12-24",
+      "changes": [
+        "Seven new practice questions on the Functional Independence Measure, prion disease, apolipoprotein E, disability rates and long-term care benefits in Israel, and a Key note on five dementia questions where the book disagrees with itself or with Harrison."
+      ]
+    },
+    {
       "version": "v971",
       "date": "2026-12-24",
       "changes": [
