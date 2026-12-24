@@ -5456,7 +5456,7 @@
               "Delirium is the commonest surgical complication of older adults and is underrecognized; even without a surgical complication it lengthens stay and raises institutional discharge and readmission.",
               "Screen for delirium and for surgical complications separately, from a baseline cognitive check.",
               "Delirium raised postoperative cognitive dysfunction at 1 month but not at 2 or 6 months; after cancer surgery more patients improved (53%) than declined (12%) at 3 months.",
-              "Current practice: test for delirium at least daily for 3 days, starting in the recovery room; no drug is suggested for routine prevention (European Society of Anaesthesiology and Intensive Care, 2023)."
+              "Current practice: evaluate postoperative delirium with a validated tool (monitoring at least daily for 3 days starting in the recovery room was an ESAIC study-inclusion criterion rather than a formal guideline recommendation); no drug is suggested for routine prevention (European Society of Anaesthesiology and Intensive Care guideline)."
             ]
           }
         ],
@@ -8484,7 +8484,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Figure 44-1, p643–644, p947; Harrison 22e, p. 210",
+        "source": "Hazzard 8e, Figure 44-1, p643–644; Harrison 22e, p. 210",
         "tested": [
           {
             "sitting": "2023-Jun",
@@ -8913,7 +8913,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, pp. 682–685, 690, 692; Harrison 22e, p. 385",
+        "source": "Hazzard 8e, pp. 682–685, 690, 692; AHRQ Pressure Ulcer Toolkit (Tool 3E: Norton Scale)",
         "tested": [
           {
             "sitting": "2020",
@@ -13691,18 +13691,18 @@
       },
       {
         "title": "Older-adult head trauma",
-        "mnemonic": "Older head hit: Beat the clock, Block the bleed, Ban steroids",
+        "mnemonic": "Older head hit: Scan the risk, Stop the bleed, Skip steroids",
         "groups": [
           {
             "title": "",
             "items": [
-              "Obtain head computed tomography within 8 hours (1 hour if >8 hours late) for loss of consciousness or amnesia at age ≥65, and consider it on the same timeline for anticoagulants (or non-aspirin antiplatelets) alone.",
-              "Reverse dabigatran with idarucizumab, and factor Xa inhibitors with four-factor prothrombin complex concentrate because andexanet alfa was withdrawn for excess thrombosis.",
+              "Head computed tomography after head trauma is justified by older age (>65 years), underlying coagulopathy, two or more episodes of vomiting, >30 minutes of retrograde or persistent anterograde amnesia, seizure, or drug/alcohol intoxication.",
+              "Reverse dabigatran with idarucizumab, and factor Xa inhibitors with andexanet alfa or four-factor prothrombin complex concentrate (25–50 units/kg) if unavailable (US commercial sales of andexanet alfa ended for thrombosis risk, while Ondexxya remains EU-authorized).",
               "Chronic subdural hematoma turns isodense at 2 to 6 weeks; avoid dexamethasone (worse outcomes in trials), and give 7-day seizure prophylaxis after severe injury."
             ]
           }
         ],
-        "source": "Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa, 22.12.2025; Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864",
+        "source": "Harrison 22e, pp. 953–954, 3571–3576; FDA safety communication on Andexxa, 22.12.2025; EMA Ondexxya SmPC; Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864",
         "revisionGroup": "TBI & later-life disease"
       }
     ],
@@ -16381,7 +16381,7 @@
       },
       {
         "title": "DOAC dosing and reversal",
-        "mnemonic": "Apixaban Needs Two, Edoxaban One; Retire Rivaroxaban, Andexxa Is Gone.",
+        "mnemonic": "Apixaban Needs Two, Edoxaban One; Retire Rivaroxaban, 4F-PCC Gets It Done.",
         "page": "1202–1205",
         "groups": [
           {
@@ -18001,11 +18001,11 @@
           {
             "title": "",
             "items": [
-              "Trap: eosinophiluria lacks sensitivity and specificity; NSAID-induced interstitial nephritis can bring nephrotic syndrome."
+              "Trap: blood eosinophilia and urine eosinophils both lack diagnostic accuracy for acute interstitial nephritis; NSAID-induced interstitial nephritis can bring nephrotic syndrome."
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 83-3, pp. 1287–1289",
+        "source": "Hazzard 8e, Table 83-3, pp. 1287–1289; Harrison 22e, p. 2381",
         "tested": [],
         "revisionGroup": "Interstitial and renovascular disease"
       },
@@ -20348,7 +20348,7 @@
       },
       {
         "title": "Advanced keratinocyte therapy and follow-up",
-        "mnemonic": "Hedgehog pills are for basal cell only: vismodegib for metastatic or locally advanced, sonidegib for locally advanced only.",
+        "mnemonic": "Hedgehog pills (vismodegib, sonidegib) are for metastatic or locally advanced inoperable basal cell carcinoma, not squamous cell or melanoma.",
         "page": "1462–1463",
         "groups": [
           {
@@ -24163,7 +24163,7 @@
             "items": [
               "עדכני (למ״ס, סוף 2025): כ־1,316,700 בני 65 ומעלה (13.3%); 83.3% מהנפטרים; כ־24% גרים לבד (נשים כ־32%, גברים כ־14%); 45.2% מהולכי הרגל שנהרגו.",
               "שנות בריאות בגיל 65: נשים 11.0, גברים 11.7 — הנשים חיות יותר, הגברים בריאים יותר שנים.",
-              "בגיל 85 ומעלה זכאים לגמלת סיעוד 70.2%: 63.0% מהגברים ו־74.6% מהנשים (סוף 2022). במוסד לטיפול ממושך שוהים רק 6.5% מבני 85 ומעלה."
+              "בגיל 85 ומעלה זכאים לגמלת סיעוד 75.2%: 68.4% מהגברים ו־79.4% מהנשים (סוף 2023, שנתון 2025). במוסד לטיפול ממושך שוהים רק 5.9% מבני 85 ומעלה."
             ]
           }
         ]

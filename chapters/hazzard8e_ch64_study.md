@@ -247,11 +247,11 @@ After minor head injury with full alertness, observe the patient for several hou
 
 ### Anticoagulants and their reversal
 
-Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. Factor Xa inhibitors (rivaroxaban and apixaban) require four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg.
+Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. For life-threatening bleeding on factor Xa inhibitors (rivaroxaban and apixaban), Harrison lists andexanet alfa, or four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg when andexanet alfa is unavailable.
 
 > Current practice (not the book): Consider head CT for any injured patient taking anticoagulants or non-aspirin antiplatelets. Even without other indications, NICE advises scanning within 8 hours, or 1 hour if delayed.
 
-> Current practice (not the book): US commercial sales of andexanet alfa ended on December 22, 2025 after the FDA judged risks to outweigh benefits and AstraZeneca requested US BLA withdrawal for commercial reasons, though Ondexxya remains authorised in the European Union. Thrombosis hit 14.6% vs 6.9% at day 30; use four-factor PCC instead.
+> Current practice (not the book): US commercial sales of andexanet alfa ended on December 22, 2025 after the FDA judged risks to outweigh benefits and AstraZeneca requested US BLA withdrawal for commercial reasons, though Ondexxya remains authorised in the European Union. Thrombosis hit 14.6% vs 6.9% at day 30; many local protocols therefore use four-factor PCC.
 
 ### Chronic subdural hematoma
 

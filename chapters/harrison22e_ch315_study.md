@@ -13,11 +13,11 @@
 | **Sepsis (Sepsis-3)** | Suspected or confirmed infection **plus acute SOFA score increase ≥2** from baseline (p. 2320) | Operationalizes infection-triggered organ dysfunction; replaces "severe sepsis" (pp. 2316, 2320) |
 | **Septic shock (Sepsis-3)** | Sepsis requiring **vasopressor therapy to maintain MAP >65 mmHg** **AND** **serum lactate >2 mmol/L** despite adequate fluid resuscitation (p. 2320) | Identifies highest-mortality subset (up to **40%**) with circulatory and cellular/metabolic failure (pp. 2316, 2320) |
 | **Formal SOFA score (6 organ systems)** | **Neurologic** (GCS), **Cardiovascular** (MAP or vasoactive agents), **Respiratory** (PaO₂/FiO₂ or mechanical ventilation), **Hepatic** (bilirubin), **Renal** (creatinine), **Coagulation** (platelets) (p. 2317) | Tracks population-level mortality risk; cannot accurately predict individual patient outcomes (p. 2317) |
-| **qSOFA (3 bedside items)** | **RR ≥22 breaths/min**, **GCS <15**, **SBP ≤100 mmHg** (score ≥2 signals poor outcome) (p. 2320) | **More specific but less sensitive** than SIRS; 2021 Surviving Sepsis Campaign (SSC) guidelines endorse **no single screening tool** preferentially over NEWS, MEWS, or AI alerts (p. 2320) |
+| **qSOFA bedside items** | **RR >22 breaths/min**, **GCS <15**, **SBP <100 mmHg** (elevated score signals poor outcome) [p. 2320]. | **More specific but less sensitive** than SIRS; 2021 Surviving Sepsis Campaign (SSC) guidelines endorse **no single screening tool** preferentially over NEWS, MEWS, or AI alerts [p. 2320] |
 
 <p data-content-block="how-to-read"><strong>How to apply Sepsis-3 and SOFA on exam vignettes</strong></p>
 
-- **SOFA excludes respiratory rate:** Respiratory rate (≥22/min) is a **qSOFA** item, whereas formal **SOFA** grades respiratory failure by **PaO₂/FiO₂ or mechanical ventilation** (pp. 2317, 2320).
+- **SOFA excludes respiratory rate:** Respiratory rate (>22/min) is a **qSOFA** item, whereas formal **SOFA** grades respiratory oxygenation and mechanical ventilation [pp. 2317, 2320].
 - **Both criteria are mandatory for septic shock:** Vasopressor dependence for MAP ≥65 mmHg with a **normal lactate (≤2 mmol/L)** classifies as **sepsis without septic shock** under Sepsis-3 (p. 2320).
 
 - **Global burden and risk factors (pp. 2316–2317).** Annual estimates are **48.9 million cases and 11 million deaths**, about one in five deaths worldwide. About 85% of these deaths occur in low- and middle-income countries. Risk rises with age and with diabetes, obesity, neurologic, respiratory or cardiac disease, kidney or liver impairment, cancer or other immunosuppression. Hospital admission for any reason was associated with **three times the risk of developing sepsis in the following 90 days**. A retrospective analysis using the first six hours of clinical data identified four groups (α, β, γ, δ) with mortality of 2%, 5%, 15% and 32%, respectively.
@@ -25,7 +25,7 @@
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not confuse <strong>qSOFA</strong> with <strong>SOFA</strong>—<strong>respiratory rate</strong> is NOT in the formal SOFA score (p. 2317). Equally, never select "severe sepsis" under Sepsis-3, and do not diagnose septic shock unless <strong>both</strong> vasopressor requirement (MAP &gt;65 mmHg) <strong>and</strong> lactate <strong>&gt;2 mmol/L</strong> are present (pp. 2316, 2320).</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>SOFA 6 vs qSOFA 3</strong></summary><div class="memory-hook-body"><ul><li><strong>Formal SOFA (6 labs/supports):</strong> GCS, MAP/pressors, PaO₂/FiO₂, Bilirubin, Creatinine, Platelets—<em>no respiratory rate, no temperature, no WBC</em> (p. 2317).</li><li><strong>qSOFA (3 quick vitals):</strong> <strong>R</strong>R ≥22/min, <strong>G</strong>CS &lt;15, <strong>S</strong>BP ≤100 mmHg (p. 2320).</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>SOFA 6 vs qSOFA 3</strong></summary><div class="memory-hook-body"><ul><li><strong>Formal SOFA (6 labs/supports):</strong> GCS, MAP/pressors, PaO₂/FiO₂, Bilirubin, Creatinine, Platelets—<em>no respiratory rate, no temperature, no WBC</em> (p. 2317).</li><li><strong>qSOFA quick vitals:</strong> <strong>R</strong>R &gt;22/min, <strong>G</strong>CS &lt;15, <strong>S</strong>BP &lt;100 mmHg [p. 2320].</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 315, pp. 2316–2317, 2320.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0a94c635538a0903727ed35c">Asked 1x · 2024</a></p>
@@ -95,7 +95,7 @@ Note two key clinical-trial insights on fluid strategy (pp. 2322–2323): a rand
 | Community-onset (≤48 h) vs hospital-onset (>48 h) sepsis | ~88% vs ~12% | p. 2316 |
 | Sepsis risk within 90 d after any hospitalization | 3-fold increase | p. 2317 |
 | Sepsis-3 diagnostic thresholds | Infection + SOFA rise ≥2 from baseline; shock = vasopressor to keep MAP >65 mmHg + lactate >2 mmol/L despite fluid resuscitation | [p. 2320] · <span class="exam-chip">2024</span> |
-| qSOFA bedside cutoffs | RR ≥22/min, GCS <15, SBP ≤100 mmHg (≥2 = high risk) | p. 2320 · 2024 |
+| qSOFA bedside cutoffs | RR >22/min, GCS <15, SBP <100 mmHg (elevated score = high risk) | [p. 2320] · <span class="exam-chip">2024</span> |
 | ICU suspected-sepsis mimics rate | 25% (mainly cardiovascular & respiratory) | p. 2320 |
 | Antibiotic timing & mortality penalty in septic shock | Within 1 h (7–8% mortality rise per 1-h delay); ≤3 h if uncertain without shock | p. 2320 |
 | ICU transfer target for critically ill / shock patients | Within 6 h | p. 2320 |
@@ -116,9 +116,8 @@ Note two key clinical-trial insights on fluid strategy (pp. 2322–2323): a rand
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-05325a83dcf1494486f1b6d1"><span>June 2026 Basic Q108</span> First-line vasopressor in an 81-year-old with HFrEF (EF 35%) and fluid-refractory urosepsis (pp. 2322–2323)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0a94c635538a0903727ed35c"><span>September 2024 Basic Q148</span> Identifying the parameter excluded from the formal SOFA score (pp. 2317, 2320)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b89830e04e2015a654aedb5b"><span>May 2024 Basic Q139</span> Guideline-concordant septic shock management (crystalloids, steroids, transfusion, insulin) (pp. 2322–2324)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f7530b02b04af8a1"><span>Harrison Review</span> Distinguishing recommended supportive care (Hb &gt;7 g/dL) from failed sepsis therapies</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f8d4663afac18ade"><span>Harrison Review</span> Empiric broad-spectrum antimicrobial therapy in high-risk neutropenic sepsis</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-874ddd84dbab54dd"><span>Harrison Review</span> Applying Sepsis-3 categories (eliminating SIRS and severe sepsis)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f7530b02b04af8a1"><span>Harrison Review</span> Supportive-care thresholds in stabilized sepsis: red cell transfusion at Hb &lt;7 g/dL (pp. 2323–2324)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-874ddd84dbab54dd"><span>Harrison Review</span> Sepsis-induced nonobstructive cholestasis from impaired bile flow (p. 2323)</a></p>
 
 <details class="study-self-check" data-check-key="h315:recall-1"><summary>What are the six formal SOFA organ-system variables, and how does Sepsis-3 distinguish sepsis from septic shock?</summary>
 

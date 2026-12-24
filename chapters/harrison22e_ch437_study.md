@@ -129,8 +129,8 @@ Imaging immediately differentiates hemorrhage from ischemia, identifies large-ve
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e99c30e151c2dfdafec0020e"><span>May 2024 Q82</span> Crossed brainstem localization: left ptosis, diplopia, and right hemiparesis (pp. 3431–3433, 3436)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b46cd8ffb128f21dac24b95e"><span>June 2022 Q44</span> Anterior cerebral artery syndrome: abulia, urinary incontinence, and leg weakness (pp. 3430–3431)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-959b2f7d4e884127feb5dee5"><span>May 2024 Basic Q121</span> Post-anterior MI ischemic stroke: brain CT first and cardiac source workup (p. 3429)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d8a6151f2c5974b1"><span>Harrison Review</span> Immediate brain CT after clinical diagnosis of acute stroke</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e5c8bbd8c79790dd"><span>Harrison Review</span> Pneumonia unmasking a prior MCA stroke deficit (stroke recrudescence)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d8a6151f2c5974b1"><span>Harrison Review</span> Intravenous tenecteplase before thrombectomy transfer in acute proximal MCA occlusion (pp. 3429, 3440–3443)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e5c8bbd8c79790dd"><span>Harrison Review</span> Postictal Todd paralysis after focal motor seizure versus stroke recrudescence (pp. 3428–3429, 3437)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-68ab74fd6f55c627"><span>Harrison Review</span> Key surgical factor when counseling symptomatic high-grade carotid stenosis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a6ac8bf36485e45e55879218"><span>Practice</span> Lateral medullary (Wallenberg) syndrome localization</a></p>
 

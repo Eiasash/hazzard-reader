@@ -413,7 +413,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <details class="study-self-check" data-check-key="33s:7"><summary>Which chart does the chapter recommend for contrast sensitivity testing?</summary>
 
-<strong>The Pelli-Robson chart</strong> is recommended alongside a logarithmic visual acuity chart because it is easy to use and reliable. (<a href="?chapter=33#p474">p. 474</a>)
+<strong>The Pelli-Robson chart</strong> is recommended alongside a logarithmic visual acuity chart because it is easy to use and reliable. [<a href="?chapter=33#p475">pp. 474–475</a>]
 
 </details>
 
@@ -425,7 +425,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <details class="study-self-check" data-check-key="33s:9"><summary>What should the initial functional interview and assessment establish?</summary>
 
-<strong>Priority daily tasks</strong> (medications, meals, walking) plus target size, distance, lighting, and visual/nonvisual skills in their daily environment to tailor rehabilitation. (<a href="?chapter=33#p475">p. 475</a>)
+<strong>Priority daily tasks</strong> (medications, meals, walking) plus target size, distance, lighting, and visual/nonvisual skills in their daily environment to tailor rehabilitation. [<a href="?chapter=33#p476">pp. 476–477</a>]
 
 </details>
 
@@ -443,7 +443,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 <details class="study-self-check" data-check-key="33s:12"><summary>How can kitchen controls and pantry items be made easier and safer to use?</summary>
 
-<strong>Add bright tactile dial dots, colored can bands, fixed placement, high contrast, and stove flame-tamer plates</strong> to prevent errors without fine vision. (<a href="?chapter=33#p483">p. 483</a>)
+<strong>Add bright tactile dial dots, colored can bands, fixed placement, high contrast, and stove flame-tamer plates</strong> to prevent errors without fine vision. [<a href="?chapter=33#p484">p. 484</a>]
 
 </details>
 

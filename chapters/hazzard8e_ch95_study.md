@@ -95,7 +95,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 
 **Azacitidine** is the hypomethylating agent with proven survival benefit. Compared with placebo or supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
 
-> Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (60% vs 35% transfusion independence vs epoetin alfa) — Della Porta et al., Lancet Haematol; EMA Reblozyl SmPC. Oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) are US FDA-approved for MDS, whereas EMA approves them only for AML (Inaqovi; Tibsovo SmPCs).
+> Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (60% vs 35% transfusion independence vs epoetin alfa) — Della Porta et al., Lancet Haematol; EMA Reblozyl SmPC. Among myeloid neoplasms, EMA approves oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) for AML rather than MDS, with ivosidenib also EMA-approved for *IDH1*-mutated cholangiocarcinoma (Inaqovi; Tibsovo SmPCs).
 
 <div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 

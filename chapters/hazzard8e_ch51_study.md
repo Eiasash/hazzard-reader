@@ -470,7 +470,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 
 <details class="study-self-check" data-check-key="51s:recall-1"><summary>How does the WHO classify DXA T-scores, why is the T-score (not Z-score) used in older adults, and what share of hip fractures occur above the osteoporosis threshold?</summary>
 
-<strong>World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal &gt;−1, osteopenia ≤−1 but &gt;−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture [<a href="?chapter=51#p760">p. 760</a>].</strong> T-scores compare bone mineral density (BMD) with the young-adult peak, revealing age-related bone loss [<a href="?chapter=51#p759">p. 759</a>]. A Z-score can mask that loss because it compares people with peers of the same age and sex. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [<a href="?chapter=51#p759">p. 759</a>].
+<strong>World Health Organization (WHO) dual-energy x-ray absorptiometry (DXA) T-score categories: normal ≥−1.0, osteopenia &lt;−1.0 to &gt;−2.5, osteoporosis ≤−2.5, and severe osteoporosis ≤−2.5 plus a fragility fracture (Hazzard Table 51-1 prints &gt;−1 and ≤−1) [<a href="?chapter=51#p760">p. 760</a>].</strong> T-scores compare bone mineral density (BMD) with the young-adult peak, revealing age-related bone loss [<a href="?chapter=51#p759">p. 759</a>]. A Z-score can mask that loss because it compares people with peers of the same age and sex. Greater than 50% of all hip fractures occur at T-scores better than −2.5 [<a href="?chapter=51#p759">p. 759</a>].
 
 </details>
 
