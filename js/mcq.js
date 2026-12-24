@@ -275,27 +275,30 @@ window.HazzardMCQ = (() => {
     }catch{return '';}
   }
   function revisionStatus(){return (revisionNotice?'<p class="meta mcq-revision-status" role="status">'+escape(revisionNotice)+(revisionUndo?' <button data-revision="undo">Undo</button>':'')+'</p>':'');}
-  document.addEventListener('click',event=>{
+  function changeRevision(button){
+    const kind=button.dataset.revision;
+    if(kind==='undo'&&revisionUndo?.review){
+      if(!HazzardReview.restore(revisionUndo.review))throw Error('Reviews changed in another tab.');
+      revisionUndo=null;revisionMessage('Change undone.');
+    }else if(kind==='review'){
+      // Remove from reviews: the question leaves the reviews; its answers and marks stay.
+      const undo=HazzardReview.remove(button.dataset.revisionIds.split(','),reviewCatalog);
+      revisionUndo=undo&&{review:undo};revisionMessage(undo?'Removed from reviews.':'Not in your reviews.');
+    }else if(kind==='undo'){
+      if(!revisionUndo)return;
+      const value=readSaved(),{kind,previous,at}=revisionUndo;
+      if(previous.some(([id])=>value[kind][id]?.at!==at))throw Error('Saved items changed in another tab.');
+      const now=Math.max(Date.now(),at+1);for(const[id,saved]of previous)value[kind][id]={saved,at:now};
+      HazzardStorage.setItem(SAVED_KEY,JSON.stringify(value));revisionUndo=null;revisionMessage('Change undone.');
+    }else{
+      const ids=button.dataset.revisionIds.split(','),value=readSaved();
+      setSaved(kind,ids,button.hasAttribute('data-revision-remove')?false:!ids.every(id=>kind==='questions'?isSaved(id,value.questions,HazzardReview.read().items):value[kind][id]?.saved),!(kind==='questions'&&button.closest('.mcq-page')?.querySelector('.mcq-options')));
+    }
+  }
+  document.addEventListener('click',async event=>{
     const button=event.target.closest('[data-revision]');if(!button||button.disabled)return;
     try{
-      const kind=button.dataset.revision;
-      if(kind==='undo'&&revisionUndo?.review){
-        if(!HazzardReview.restore(revisionUndo.review))throw Error('Reviews changed in another tab.');
-        revisionUndo=null;revisionMessage('Change undone.');
-      }else if(kind==='review'){
-        // Remove from reviews: the question leaves the reviews; its answers and marks stay.
-        const undo=HazzardReview.remove(button.dataset.revisionIds.split(','),reviewCatalog);
-        revisionUndo=undo&&{review:undo};revisionMessage(undo?'Removed from reviews.':'Not in your reviews.');
-      }else if(kind==='undo'){
-        if(!revisionUndo)return;
-        const value=readSaved(),{kind,previous,at}=revisionUndo;
-        if(previous.some(([id])=>value[kind][id]?.at!==at))throw Error('Saved items changed in another tab.');
-        const now=Math.max(Date.now(),at+1);for(const[id,saved]of previous)value[kind][id]={saved,at:now};
-        HazzardStorage.setItem(SAVED_KEY,JSON.stringify(value));revisionUndo=null;revisionMessage('Change undone.');
-      }else{
-        const ids=button.dataset.revisionIds.split(','),value=readSaved();
-        setSaved(kind,ids,button.hasAttribute('data-revision-remove')?false:!ids.every(id=>kind==='questions'?isSaved(id,value.questions,HazzardReview.read().items):value[kind][id]?.saved),!(kind==='questions'&&button.closest('.mcq-page')?.querySelector('.mcq-options')));
-      }
+      await HazzardStorage.withWriteLock(()=>changeRevision(button));
     }catch(error){revisionUndo=null;revisionMessage('Could not save revision changes. '+error.message);}
     const host=button.closest('.mcq-page')?.parentElement,kind=button.dataset.revision;
     dispatchEvent(new Event('hazzard-saved-change'));
