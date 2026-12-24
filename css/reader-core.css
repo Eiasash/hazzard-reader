@@ -438,16 +438,18 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   min-block-size:var(--tap-min);color:var(--accent);font:600 var(--type-control)/1.3 var(--ui);text-decoration:none;
 }
 #mcqViewport .test-config-link .ic {width:1.15em;height:1.15em}
-/* Give question navigation its own strip outside the scrollport. */
-#mcqViewport:has(:is(.mcq-actions,.sim-actions)) {
+/* The reader frame already ends at the tabs, including the safe area.
+   Keep the buttons in the scrollport even when an explanation makes it scroll.
+   The last in-flow row reserves its own space after the final line. */
+#mcqViewport.question-run:not([hidden]) {
+  display:flex;flex-direction:column;
   --question-actions-height:calc(49px + 2 * var(--s1));
-  inset-block-end:var(--question-actions-height);
+  scroll-padding-block-end:var(--question-actions-height);
 }
-#mcqViewport.question-run :is(.mcq-actions,.sim-actions) {
-  position:fixed;z-index:1;
-  inset:auto auto var(--reader-bottom) var(--vv-left,0px);
-  inline-size:var(--vv-width,100%);block-size:var(--question-actions-height);
-  margin:0;padding-block:var(--s1);
+#mcqViewport.question-run>.mcq-page {flex:none;box-sizing:border-box;inline-size:100%}
+#mcqViewport.question-run>:is(.mcq-actions,.sim-actions) {
+  position:sticky;inset-block-end:0;z-index:2;flex:none;
+  min-block-size:var(--question-actions-height);margin:auto 0 0;padding-block:var(--s1);
   padding-inline:max(var(--app-gutter),calc((100% - var(--app-column)) / 2 + var(--app-gutter)));
   border-block-start:1px solid var(--rule);background:var(--page);
 }

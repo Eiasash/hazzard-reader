@@ -81,7 +81,7 @@ function chapterNavigation(mcq){
    const title=$('#chapterHeaderTitle');
    $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
      const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
-     const chapterTitle=harrison?'Harrison ch. '+harrison:citation?'Harrison citation':base==='law'?'Israeli law':chapter?.title;
+     const chapterTitle=harrison?HazzardChapterLabel(cid,chapter?.title):citation?copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||'Harrison citation':base==='law'?'Israeli law':chapter?.title;
      title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
      title.title=harrison?(copy.querySelector('h1')?.textContent||title.textContent):citation?(copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||chapterTitle):base==='law'?chapterTitle:chapter?.title||title.textContent;
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();

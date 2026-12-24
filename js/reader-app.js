@@ -5,7 +5,7 @@ function routeFetch(url,options){const early=window.HazzardEarlyFetch?.get(url);
 const manifestRequest=(window.HazzardManifest||fetch('manifest.json',{cache:'no-store'}).then(r=>{
   if(!r.ok)throw Error('Chapter list unavailable');
   return r.json();
-})).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,syllabusBytes:m.syllabusBytes,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
+})).then(m=>({markUnitFiles:m.markUnitFiles===true,chapters:m.chapters,harrisonTitles:m.harrisonTitles,syllabusBytes:m.syllabusBytes,order:m.examYieldOrder||[],shareOrder:m.examShareOrder||m.examYieldOrder||[],examShares:m.examShares||{},loaded:true})).catch(()=>({chapters:[],order:[],shareOrder:[],examShares:{},loaded:false}));
 await HazzardStorage.ready;
 HazzardPlan.bindSettings();
 const PLACE_KEY='hazzard-place-v1',BOOKMARK_KEY='hazzard-bookmarks-v1',READING_KEY='hazzard-reading-progress-v1';
@@ -2350,21 +2350,68 @@ function notebookElement(tag,className,text){
   if(text!==undefined)result.textContent=text;
   return result;
 }
-// The one chapter label: "Ch. 53 · Hip Fractures" for Hazzard and "Harrison ch. 23 · Syncope" for Harrison, from the
-// chapter id (53, H23s, ima-harrison-22e-ch23) or a stored Harrison title ("Harrison 22e ch. 23 – Syncope").
+// Summary IDs, question assignments, lessons and citations share one
+// edition-aware lookup. A topic tag is not a chapter number.
+function harrisonChapter(ch,title=''){
+  const id=/^(?:H(\d+)s?|ima-harrison-(\d+)e-ch(\d+)(?:-cited-pages)?)$/i.exec(ch);
+  const named=/^Harrison\s+(?:(\d+)e\s*(?:·\s*)?)?ch\.?\s*(\d+)(?:\s*[-–—:·,]\s*(.+))?$/i.exec(title.trim());
+  if(!id&&!named)return null;
+  const edition=id?.[2]||named?.[1]||'22',number=id?.[1]||id?.[3]||named[2];
+  const name=manifestData.harrisonTitles?.[edition]?.[number]||named?.[3];
+  return {edition,number,name};
+}
 function notebookTitle(ch,title='',includeNumber=true){
   ch=String(ch);
   if(ch==='law')return 'Israeli law';
   if(ch==='articles')return 'Required articles';
   if(ch==='unassigned')return 'Without a chapter';
-  const harrison=/^(?:H|ima-harrison-\d+e-ch)(\d+)s?$/i.exec(ch)?.[1];
-  const named=/^Harrison\s+(?:\d+e|edition unconfirmed)\s*(?:·\s*)?ch\.?\s*(\d+)\s*(?:[-–—:]\s*(.*))?$/i.exec(String(title||(harrison?orderedChapters.find(c=>String(c.number)==='H'+harrison)?.title:'')||'').trim());
-  if(!includeNumber&&named?.[2])return named[2].trim();
-  if(harrison||named)return 'Harrison ch. '+(harrison||named[1])+(named?.[2]?' · '+named[2].trim():'');
+  const h=harrisonChapter(ch,title||'');
+  if(h){
+    if(!includeNumber&&h.name)return h.name;
+    return (h.edition==='22'?'Harrison':'Harrison '+h.edition+'e')+' ch. '+h.number+(h.name?' · '+h.name:'');
+  }
   const chapter=orderedChapters.find(c=>String(c.number)===ch);
   return chapter?'Ch. '+ch+' · '+chapter.title:title||ch;
 }
+// Add names only to the displayed source, after citation deduplication.
+// Positions in the stored reference, the mark index and links stay intact.
+function nameHarrisonReferences(row,sitting=''){
+  const text=row.textContent;
+  if(!/Harrison/i.test(text)||row.querySelector('[data-reader-metadata="chapter-name"]'))return;
+  const additions=[];
+  let edition;
+  for(const m of text.matchAll(/\b(Harrison|Hazzard|Ham[’']s)(?:[’']s Principles of Internal Medicine,?)?(?:\s+(2\d)(?:e|nd ed\.?|st ed\.?|th ed\.?))?|\bCh(?:ap(?:ter)?)?s?\.?\s*(\d{1,3}(?:(?:,\s*|\s+(?:and|\+|&)\s+)\d{1,3}(?!\d))*)(?!\d)/gi)){
+    if(m[1]){
+      // The unversioned 2024 and 2025 paper locators use the earlier numbering.
+      edition=m[1].toLowerCase()==='harrison'?m[2]||(/^202[45]-/.test(sitting)?'21':'22'):null;
+      continue;
+    }
+    if(!edition)continue;
+    for(const n of m[3].matchAll(/\d+/g)){
+      const name=manifestData.harrisonTitles?.[edition]?.[n[0]];
+      const end=m.index+m[0].length-m[3].length+n.index+n[0].length;
+      if(!name||text.slice(end).replace(/^[\s·,–—:(-]+/,'').startsWith(name))continue;
+      additions.push({end,name});
+    }
+  }
+  if(!additions.length)return;
+  const walker=document.createTreeWalker(row,NodeFilter.SHOW_TEXT);
+  let offset=0;
+  while(walker.nextNode()){
+    const node=walker.currentNode;
+    for(const entry of additions)if(entry.end>offset&&entry.end<=offset+node.length){
+      entry.node=node;entry.index=entry.end-offset;
+    }
+    offset+=node.length;
+  }
+  for(const {node,index,name} of additions.reverse()){
+    const label=notebookElement('bdi','',' ('+name+')');
+    label.dataset.readerMetadata='chapter-name';label.dir='ltr';
+    node.splitText(index).before(label);
+  }
+}
 window.HazzardChapterLabel=Object.assign(notebookTitle,{
+  harrison:harrisonChapter,references:nameHarrisonReferences,
   syllabus:chapter=>excludedSyllabusChapters.has(baseChapterId(chapter))?syllabusLabel:''
 });
 function notebookQuestionGroup(q,articles,sources){

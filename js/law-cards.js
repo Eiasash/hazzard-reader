@@ -128,7 +128,7 @@ window.HazzardLawCards = (() => {
         const line = document.createElement('p'); line.className = 'meta mcq-harrison-study'; line.dataset.harrisonCard = card.id;
         const link = document.createElement('a');
         link.href = sourceURL(card.id, true, true);
-        link.textContent = (he ? 'לקריאה: ' : 'Study: ') + card.title;
+        link.textContent = (he ? 'לקריאה: ' : 'Study: ') + HazzardChapterLabel(card.id,card.title);
         line.append(link); citations.append(line);
       }
       if (studyOnly || host.querySelector('.law-question-links,.mcq-source-text a[data-law-source]')) return;
@@ -419,7 +419,7 @@ window.HazzardLawCards = (() => {
       harrisonIndex = cards.filter(c => isHarrisonCard(c) && teaches(c)).map(card => {
         const bullets = card.bullets.map(b => formatBulletPart(b.replace(/<[^>]+>/g, ''), true));
         // Listed under "Harrison lessons" with the one chapter label (HazzardChapterLabel, reader-app.js).
-        return {title:HazzardChapterLabel('', card.studyTitle || card.title), href:sourceURL(card.id, true),
+        return {title:HazzardChapterLabel(card.id, card.studyTitle || card.title), href:sourceURL(card.id, true),
            passages:[...new Set([card.studyTitle || card.title,card.title,...bullets])]};
       });
     }

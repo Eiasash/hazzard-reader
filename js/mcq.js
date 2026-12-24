@@ -207,7 +207,9 @@ window.HazzardMCQ = (() => {
         }
       }
     }
-     if(bar.matches('.sim-actions'))page.querySelector('.mcq-options')?.after(bar);
+    // Keep one footer outside the changing question body, in the same
+    // scroll container as the question and inside its event delegation.
+    host.append(bar);
   }
   const CURSORS_KEY='hazzard-question-cursors-v1';
   function readCursors(){
@@ -624,7 +626,10 @@ window.HazzardMCQ = (() => {
   }
   function chapterLabel(q,titles={},{withSource=false}={}){
     if(withSource&&q.chapter&&window.HazzardChapterLabel)return HazzardChapterLabel(q.chapter,q.chapterTitle||titles[q.chapter]);
-    const title=(titles[q.chapter]||q.chapterTitle||'').replace(/^Harrison \d+e ch\.?\s*\d+\s*[-–—:]\s*/i,'').trim();
+    const supplied=titles[q.chapter]||q.chapterTitle||'';
+    const harrison=window.HazzardChapterLabel?.harrison(q.chapter,supplied);
+    if(harrison?.name)return harrison.name;
+    const title=supplied.trim();
     if(/^ST[- ]Segment Elevation Myocardial Infarction$/i.test(title))return 'STEMI';
     return title||({law:'Israeli law',articles:'Required articles'}[q.chapter])||'';
   }

@@ -505,7 +505,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const hr=headerEl.getBoundingClientRect();
           if(hr.height>0&&hr.bottom>visibleTop&&hr.top<hostRect.bottom)visibleTop=Math.max(visibleTop,hr.bottom);
         }
-        let visibleBottom=hostRect.bottom;
+        const footer=host.querySelector(':scope > .mcq-actions');
+        let visibleBottom=footer?.getBoundingClientRect().top??hostRect.bottom;
         const vv=window.visualViewport;
         if(vv)visibleBottom=Math.min(visibleBottom,vv.offsetTop+vv.height);
         const tabs=document.getElementById('appTabs');
@@ -1244,12 +1245,12 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           if(count)count.textContent=HazzardMCQ.measure(list,stateFor).done+' answered';
         }
         content.querySelector('.mcq-options').outerHTML=answerOptions();
-        const actions=content.querySelector('.mcq-actions');
+        const actions=host.querySelector(':scope > .mcq-actions');
         actions.querySelector('[data-mcq="next"]').disabled=nextDisabled;
         // Leave the stem, images, notes and navigation in place when the
         // selected option and its feedback are the only changed content.
         for(const node of content.querySelectorAll(':scope > .mcq-result,:scope > .mcq-result-saved,:scope > .mcq-explanation,:scope > .mcq-citations,:scope > .mcq-official-order,:scope > [data-answer-citation],:scope > [data-mcq="next-unanswered"],:scope > .mcq-last-time,:scope > [data-mcq="try-again"]'))node.remove();
-        actions.insertAdjacentHTML('afterend',answerFeedback);
+        content.querySelector('.mcq-options').insertAdjacentHTML('afterend',answerFeedback);
       }else{
         content.innerHTML=questionBody(q,script,navigator,topicLabel,answerOptions(),
           answerActions(nextDisabled,paperReview,position===list.length-1),answerFeedback);
@@ -2075,7 +2076,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(!todayMode||!controller.active||!loaded||reviewBatch?.day===HazzardReview.day())return;
       if(priorDay()){
         todayResetConfirm=false;
-        const old=host.querySelector('.review-session'),next=host.querySelector('.mcq-question [data-mcq=next]');
+        const old=host.querySelector('.review-session'),next=host.querySelector('.mcq-actions [data-mcq=next]');
         if(old)old.outerHTML=header(visible());
         if(next)next.textContent='Start today';
       }else if(!bonusMode)sync();
