@@ -1947,7 +1947,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          }
         if(action==='next'&&fixedPractice){
           const remaining=list.findIndex(item=>!doneInSet(item));
-          if(remaining<0||position===list.length-1){
+          if((remaining<0&&!directoryPick)||position===list.length-1){
             // A jump to the last question does not complete the set. Return to the first gap.
             position=remaining<0||directoryPick?list.length:remaining;
             if(todayMode){
