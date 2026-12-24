@@ -487,7 +487,7 @@
       } catch (error) {
         HazzardHealth.error('update save',error);
         console.error('Update save failed:', error);
-        applying = false; applyPhase = ''; saveError = HazzardHealth.plain(error, 'Could not save before update.');
+        applying = false; applyPhase = ''; saveError = pull ? '' : HazzardHealth.plain(error, 'Could not save before update.');
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
         if(pull)throw error;
