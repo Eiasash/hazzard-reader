@@ -801815,5 +801815,1937 @@
       }
     ],
     "examForm": "fact"
+  },
+  {
+    "id": "mcq-ba9fe38a66dcebe83bf5bca3",
+    "sourceIndex": 45587,
+    "kind": "practice",
+    "q": "Which eye-movement finding has the greatest specificity for progressive supranuclear palsy?",
+    "o": [
+      "Upward gaze palsy",
+      "Downward gaze palsy",
+      "Horizontal saccadic latency with normal velocity",
+      "Loss of the vertical oculocephalic reflex"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Downward gaze palsy has greater specificity for progressive supranuclear palsy than upward gaze palsy, because mild vertical gaze limitation is normal with aging.**\n\n**A. Upward gaze palsy.** The vertical gaze palsy of this disease can be upward or downward, but mild vertical gaze limitation is normal with aging, so limited upgaze is the less specific finding.\n**B. Downward gaze palsy.** Vertical supranuclear palsy is a critical feature for the diagnosis, and its downward form has the greater specificity.\n**C. Horizontal saccadic latency with normal velocity.** This belongs to corticobasal degeneration, in which close evaluation of eye movements often reveals saccadic latency with normal velocity, often in the horizontal plane.\n**D. Loss of the vertical oculocephalic reflex.** The direction is reversed: the oculocephalic reflex for vertical movement is preserved early in the disease despite the vertical gaze palsy.\n\nTrap: Upward gaze palsy is tempting because any vertical palsy suggests the disease, but mild vertical gaze limitation is normal with aging.\n\nReference · Hazzard 8e, Ch. 63, p. 992.",
+    "ref": "Hazzard 8e, Ch. 63, p. 992",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 992",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T00:56:58+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Upward gaze palsy.** The vertical gaze palsy of this disease can be upward or downward, but mild vertical gaze limitation is normal with aging, so limited upgaze is the less specific finding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Downward gaze palsy.** Vertical supranuclear palsy is a critical feature for the diagnosis, and its downward form has the greater specificity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Horizontal saccadic latency with normal velocity.** This belongs to corticobasal degeneration, in which close evaluation of eye movements often reveals saccadic latency with normal velocity, often in the horizontal plane."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Loss of the vertical oculocephalic reflex.** The direction is reversed: the oculocephalic reflex for vertical movement is preserved early in the disease despite the vertical gaze palsy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Downward gaze palsy has greater specificity for progressive supranuclear palsy than upward gaze palsy, because mild vertical gaze limitation is normal with aging.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Upward gaze palsy is tempting because any vertical palsy suggests the disease, but mild vertical gaze limitation is normal with aging.\n\nReference · Hazzard 8e, Ch. 63, p. 992."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-82255963e94d29c8e38c29db",
+    "sourceIndex": 45589,
+    "kind": "practice",
+    "q": "Which feature is a possible predictor of dementia in Parkinson disease?",
+    "o": [
+      "Tremor-prominent disease",
+      "Unilateral onset of motor signs",
+      "Older age at onset of motor symptoms",
+      "A sustained response to levodopa"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Possible predictors of dementia in Parkinson disease include older age at onset of motor symptoms, bradykinesia, nontremor-prominent disease, bilateral onset of motor signs and a declining response to levodopa.**\n\n**A. Tremor-prominent disease.** The direction is reversed: nontremor-prominent Parkinson disease is the possible predictor, so prominent tremor does not point to dementia.\n**B. Unilateral onset of motor signs.** The direction is reversed: bilateral onset of motor signs is the possible predictor, not onset confined to a single side.\n**C. Older age at onset of motor symptoms.** Older age at onset of motor symptoms heads the possible predictors, alongside bradykinesia. Depression and visual hallucinations may increase the risk as well.\n**D. A sustained response to levodopa.** The direction is reversed: a declining response to levodopa is the possible predictor.\n\nTrap: Tremor-prominent disease is tempting because tremor is the best-known sign, but it is nontremor-prominent disease, with bradykinesia, that is a possible predictor of dementia.\n\nReference · Hazzard 8e, Ch. 63, p. 985.",
+    "ref": "Hazzard 8e, Ch. 63, p. 985",
+    "images": [],
+    "topic": 40,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 985",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:06:28+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Tremor-prominent disease.** The direction is reversed: nontremor-prominent Parkinson disease is the possible predictor, so prominent tremor does not point to dementia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Unilateral onset of motor signs.** The direction is reversed: bilateral onset of motor signs is the possible predictor, not onset confined to a single side."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Older age at onset of motor symptoms.** Older age at onset of motor symptoms heads the possible predictors, alongside bradykinesia. Depression and visual hallucinations may increase the risk as well."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". A sustained response to levodopa.** The direction is reversed: a declining response to levodopa is the possible predictor."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Possible predictors of dementia in Parkinson disease include older age at onset of motor symptoms, bradykinesia, nontremor-prominent disease, bilateral onset of motor signs and a declining response to levodopa.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Tremor-prominent disease is tempting because tremor is the best-known sign, but it is nontremor-prominent disease, with bradykinesia, that is a possible predictor of dementia.\n\nReference · Hazzard 8e, Ch. 63, p. 985."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-960ca99d3f3a6cd6cdf2bb46",
+    "sourceIndex": 45590,
+    "kind": "practice",
+    "q": "A 77-year-old woman has sudden weakness of the right arm and leg. Her left eyelid droops, the left pupil is dilated, and the left eye moves only outward. Sensation and coordination are normal. Where is the infarct?",
+    "o": [
+      "Lateral medulla",
+      "Lower pons",
+      "Midbrain",
+      "Internal capsule"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**A midbrain infarct gives contralateral hemiparesis with ipsilateral oculomotor paralysis: a dilated pupil, ptosis and an eye that keeps lateral gaze only.**\n\n**A. Lateral medulla.** A lateral medullary infarct gives ipsilateral Horner syndrome with vertigo, hoarseness, dysphagia and ipsilateral limb ataxia. Her dilated pupil and normal coordination do not fit it.\n**B. Lower pons.** A lower pontine infarct gives abducens nerve palsy with contralateral hemiparesis, so the eye would fail to move outward. Her left eye moves only outward.\n**C. Midbrain.** Contralateral hemiparesis with ipsilateral oculomotor paralysis, a dilated pupil, ptosis and lateral gaze only, is the midbrain syndrome.\n**D. Internal capsule.** A lacune in the posterior limb of the internal capsule gives pure motor hemiparesis, contralateral weakness of face, arm and leg. It would fit her weakness without the eye signs.\n\nTrap: The lower pons is the near-miss, because it also pairs an eye palsy with contralateral hemiparesis, but there the palsy is of the abducens nerve.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:06:28+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lateral medulla.** A lateral medullary infarct gives ipsilateral Horner syndrome with vertigo, hoarseness, dysphagia and ipsilateral limb ataxia. Her dilated pupil and normal coordination do not fit it."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower pons.** A lower pontine infarct gives abducens nerve palsy with contralateral hemiparesis, so the eye would fail to move outward. Her left eye moves only outward."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Midbrain.** Contralateral hemiparesis with ipsilateral oculomotor paralysis, a dilated pupil, ptosis and lateral gaze only, is the midbrain syndrome."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Internal capsule.** A lacune in the posterior limb of the internal capsule gives pure motor hemiparesis, contralateral weakness of face, arm and leg. It would fit her weakness without the eye signs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A midbrain infarct gives contralateral hemiparesis with ipsilateral oculomotor paralysis: a dilated pupil, ptosis and an eye that keeps lateral gaze only.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The lower pons is the near-miss, because it also pairs an eye palsy with contralateral hemiparesis, but there the palsy is of the abducens nerve.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a75d518b1fafe0ce689a84ab",
+    "sourceIndex": 45591,
+    "kind": "practice",
+    "q": "A 73-year-old man with hypertension suddenly becomes clumsy on the right. His right arm and leg are mildly weak, and the same limbs are ataxic on finger-to-nose and heel-to-shin testing. He has no vertigo, headache or sensory loss. Where is the lesion most likely?",
+    "o": [
+      "Cerebellar hemisphere",
+      "Lateral medulla",
+      "Thalamus",
+      "Upper pons"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+    "explanation": "**Hemiparesis and limb ataxia on the same side make up ataxic hemiparesis, a common lacunar syndrome whose lesion site is the upper pons.**\n\n**A. Cerebellar hemisphere.** A cerebellar lesion gives unilateral limb ataxia and truncal ataxia with vertigo and headache. It would fit ataxia without weakness, and his ataxic limbs are also weak.\n**B. Lateral medulla.** A lateral medullary lesion gives ipsilateral limb ataxia with vertigo and sensory loss of the ipsilateral face and contralateral limb. He has no vertigo or sensory loss.\n**C. Thalamus.** A lacune in the sensory nucleus of the thalamus gives pure sensory stroke, with sensory signs on the contralateral half of the body. He has no sensory loss.\n**D. Upper pons.** Ataxic hemiparesis, hemiparesis and limb ataxia on the same side, has its lesion site in the upper pons, in the basis pontis.\n\nTrap: A cerebellar hemisphere lesion is the reflex for limb ataxia, but weakness of the same limbs makes this ataxic hemiparesis.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24.",
+    "ref": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24",
+    "images": [],
+    "topic": 20,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020",
+      "locator": "Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:06:28+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cerebellar hemisphere.** A cerebellar lesion gives unilateral limb ataxia and truncal ataxia with vertigo and headache. It would fit ataxia without weakness, and his ataxic limbs are also weak."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lateral medulla.** A lateral medullary lesion gives ipsilateral limb ataxia with vertigo and sensory loss of the ipsilateral face and contralateral limb. He has no vertigo or sensory loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thalamus.** A lacune in the sensory nucleus of the thalamus gives pure sensory stroke, with sensory signs on the contralateral half of the body. He has no sensory loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Upper pons.** Ataxic hemiparesis, hemiparesis and limb ataxia on the same side, has its lesion site in the upper pons, in the basis pontis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Hemiparesis and limb ataxia on the same side make up ataxic hemiparesis, a common lacunar syndrome whose lesion site is the upper pons.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A cerebellar hemisphere lesion is the reflex for limb ataxia, but weakness of the same limbs makes this ataxic hemiparesis.\n\nReference · Teasell et al., Stroke Rehabilitation Clinician Handbook 2020, Part 1, Classic brainstem syndromes and Lacunar infarcts, PDF pp. 17, 24."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3c17f909088ae847d3709dab",
+    "sourceIndex": 45592,
+    "kind": "practice",
+    "q": "Which statement about frailty and diabetes is correct?",
+    "o": [
+      "Frail subjects had higher rates of diabetes than nonfrail subjects, but prefrail subjects did not.",
+      "Insulin resistance predicts incident frailty, and diabetes accelerates the loss of muscle strength.",
+      "Diabetes and frailty are closely interrelated, and frailty is established as the cause of the glucose disorder.",
+      "Frail older adults have increased inflammatory markers, which may improve late-life glucose tolerance."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength, an important component of frailty.**\n\n**A. Frail subjects had higher rates of diabetes than nonfrail subjects, but prefrail subjects did not.** Both frail and prefrail subjects had higher rates of diabetes than nonfrail subjects.\n**B. Insulin resistance predicts incident frailty, and diabetes accelerates the loss of muscle strength.** Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength.\n**C. Diabetes and frailty are closely interrelated, and frailty is established as the cause of the glucose disorder.** What is uncertain is whether frailty leads to glucose disorders, glucose disorders lead to frailty, or both are related to other common factors.\n**D. Frail older adults have increased inflammatory markers, which may improve late-life glucose tolerance.** The direction is reversed: increased expression of inflammatory markers in frail older adults may negatively influence late-life glucose tolerance, leading to the development of diabetes.\n\nTrap: Frailty as the established cause is tempting because diabetes and frailty are closely interrelated, but which leads to the other is uncertain.\n\nReference · Hazzard 8e, Ch. 42, p. 628.",
+    "ref": "Hazzard 8e, Ch. 42, p. 628",
+    "images": [],
+    "topic": 3,
+    "law": false,
+    "chapter": "42",
+    "chapterTitle": "Frailty",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 42, p. 628",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Frail subjects had higher rates of diabetes than nonfrail subjects, but prefrail subjects did not.** Both frail and prefrail subjects had higher rates of diabetes than nonfrail subjects."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Insulin resistance predicts incident frailty, and diabetes accelerates the loss of muscle strength.** Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Diabetes and frailty are closely interrelated, and frailty is established as the cause of the glucose disorder.** What is uncertain is whether frailty leads to glucose disorders, glucose disorders lead to frailty, or both are related to other common factors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Frail older adults have increased inflammatory markers, which may improve late-life glucose tolerance.** The direction is reversed: increased expression of inflammatory markers in frail older adults may negatively influence late-life glucose tolerance, leading to the development of diabetes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Insulin resistance predicts incident frailty, and diabetes accelerates the loss of skeletal muscle strength, an important component of frailty.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Frailty as the established cause is tempting because diabetes and frailty are closely interrelated, but which leads to the other is uncertain.\n\nReference · Hazzard 8e, Ch. 42, p. 628."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-ee38f9fb0dd5ce1c6aee2144",
+    "sourceIndex": 45593,
+    "kind": "practice",
+    "q": "איזה אחוז מבני 65 ומעלה בישראל גרו בגפם במשק הבית בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
+    "o": [
+      "כ־24%",
+      "כ־7%",
+      "כ־32%",
+      "כ־14%"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**בשנת 2025 גרו בגפם במשק הבית כ־24% מבני 65 ומעלה, כ־292 אלף איש, לעומת כ־7% בקרב בני 18–64.**\n\n**א. כ־24%.** כ־292 אלף בני 65 ומעלה, כ־24%, גרו בגפם במשק הבית.\n**ב. כ־7%.** כ־7% הוא שיעור הגרים בגפם בקרב בני 18–64, ולא בקרב בני 65 ומעלה.\n**ג. כ־32%.** כ־32% הוא שיעור הגרות בגפן בקרב הנשים בנות 65 ומעלה, לעומת כ־14% בקרב הגברים.\n**ד. כ־14%.** כ־14% הוא שיעור הגרים בגפם בקרב הגברים בני 65 ומעלה, לעומת כ־32% בקרב הנשים.\n\nמלכודת: כ־32% מפתה כי נשים הן רוב בני 65 ומעלה, אבל זהו שיעור הגרות בגפן בקרב הנשים בלבד, ולא בקרב כלל בני 65 ומעלה.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". כ־24%.** כ־292 אלף בני 65 ומעלה, כ־24%, גרו בגפם במשק הבית."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". כ־7%.** כ־7% הוא שיעור הגרים בגפם בקרב בני 18–64, ולא בקרב בני 65 ומעלה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". כ־32%.** כ־32% הוא שיעור הגרות בגפן בקרב הנשים בנות 65 ומעלה, לעומת כ־14% בקרב הגברים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". כ־14%.** כ־14% הוא שיעור הגרים בגפם בקרב הגברים בני 65 ומעלה, לעומת כ־32% בקרב הנשים."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**בשנת 2025 גרו בגפם במשק הבית כ־24% מבני 65 ומעלה, כ־292 אלף איש, לעומת כ־7% בקרב בני 18–64.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: כ־32% מפתה כי נשים הן רוב בני 65 ומעלה, אבל זהו שיעור הגרות בגפן בקרב הנשים בלבד, ולא בקרב כלל בני 65 ומעלה.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-2b7f62383effeb37f964020a",
+    "sourceIndex": 45594,
+    "kind": "practice",
+    "q": "איזה אחוז מבני 65 ומעלה בישראל השתתפו בכוח העבודה בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
+    "o": [
+      "29.2%",
+      "21.8%",
+      "15.8%",
+      "12.9%"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה: 29.2% מהגברים ו־15.8% מהנשים.**\n\n**א. 29.2%.** 29.2% הוא שיעור ההשתתפות בכוח העבודה בקרב הגברים בני 65 ומעלה, ולא בקרב כלל בני 65 ומעלה.\n**ב. 21.8%.** 21.8% מבני 65 ומעלה השתתפו בכוח העבודה בשנת 2025.\n**ג. 15.8%.** 15.8% הוא שיעור ההשתתפות בכוח העבודה בקרב הנשים בנות 65 ומעלה, לעומת 29.2% בקרב הגברים.\n**ד. 12.9%.** 12.9% הוא חלקם של בני 65 ומעלה באוכלוסייה, ולא שיעור השתתפותם בכוח העבודה.\n\nמלכודת: 29.2% מפתה כי הוא שיעור השתתפות אמיתי, אבל הוא מתאר את הגברים בלבד; בקרב כלל בני 65 ומעלה השיעור הוא 21.8%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". 29.2%.** 29.2% הוא שיעור ההשתתפות בכוח העבודה בקרב הגברים בני 65 ומעלה, ולא בקרב כלל בני 65 ומעלה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". 21.8%.** 21.8% מבני 65 ומעלה השתתפו בכוח העבודה בשנת 2025."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". 15.8%.** 15.8% הוא שיעור ההשתתפות בכוח העבודה בקרב הנשים בנות 65 ומעלה, לעומת 29.2% בקרב הגברים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". 12.9%.** 12.9% הוא חלקם של בני 65 ומעלה באוכלוסייה, ולא שיעור השתתפותם בכוח העבודה."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה: 29.2% מהגברים ו־15.8% מהנשים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: 29.2% מפתה כי הוא שיעור השתתפות אמיתי, אבל הוא מתאר את הגברים בלבד; בקרב כלל בני 65 ומעלה השיעור הוא 21.8%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-aed965e4e6e3c74ddcb245c9",
+    "sourceIndex": 45595,
+    "kind": "practice",
+    "q": "מה היה חלקם של בני 65 ומעלה בקרב ההרוגים בתאונות דרכים בישראל בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
+    "o": [
+      "12.9%",
+      "13.8%",
+      "22.0%",
+      "20.1%"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**בשנת 2025 היו בני 65 ומעלה 22.0% מכלל ההרוגים בתאונות דרכים ו־20.1% מכלל הפצועים קשה, לעומת 12.9% מהאוכלוסייה.**\n\n**א. 12.9%.** 12.9% הוא חלקם של בני 65 ומעלה באוכלוסייה, וחלקם בקרב ההרוגים גבוה ממנו.\n**ב. 13.8%.** 13.8% הוא חלקם של בני 65 ומעלה בקרב כלל הנפגעים בתאונות דרכים, 1,866 מתוך 13,479, ולא בקרב ההרוגים.\n**ג. 22.0%.** 101 בני 65 ומעלה נהרגו בתאונות דרכים, והם היו 22.0% מכלל ההרוגים.\n**ד. 20.1%.** 20.1% הוא חלקם של בני 65 ומעלה בקרב הפצועים קשה, 554 איש, ולא בקרב ההרוגים.\n\nמלכודת: 13.8% מפתה כי הוא חלקם בקרב כלל הנפגעים, הקרוב לחלקם באוכלוסייה, אבל בקרב ההרוגים חלקם עולה ל־22.0%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". 12.9%.** 12.9% הוא חלקם של בני 65 ומעלה באוכלוסייה, וחלקם בקרב ההרוגים גבוה ממנו."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". 13.8%.** 13.8% הוא חלקם של בני 65 ומעלה בקרב כלל הנפגעים בתאונות דרכים, 1,866 מתוך 13,479, ולא בקרב ההרוגים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". 22.0%.** 101 בני 65 ומעלה נהרגו בתאונות דרכים, והם היו 22.0% מכלל ההרוגים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". 20.1%.** 20.1% הוא חלקם של בני 65 ומעלה בקרב הפצועים קשה, 554 איש, ולא בקרב ההרוגים."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**בשנת 2025 היו בני 65 ומעלה 22.0% מכלל ההרוגים בתאונות דרכים ו־20.1% מכלל הפצועים קשה, לעומת 12.9% מהאוכלוסייה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: 13.8% מפתה כי הוא חלקם בקרב כלל הנפגעים, הקרוב לחלקם באוכלוסייה, אבל בקרב ההרוגים חלקם עולה ל־22.0%.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-4b02f9a5cd421a94c3ef0ac9",
+    "sourceIndex": 45596,
+    "kind": "practice",
+    "q": "כמה בני 65 ומעלה היו רשומים במשרד הרווחה והביטחון החברתי בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
+    "o": [
+      "כ־65.9 אלף",
+      "כ־201.2 אלף",
+      "כ־181.6 אלף",
+      "כ־583.7 אלף"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**בשנת 2025 היו רשומים במשרד הרווחה והביטחון החברתי כ־201.2 אלף בני 65 ומעלה.**\n\n**א. כ־65.9 אלף.** כ־65.9 אלף הוא מספר בני 65 ומעלה שהושמו במסגרות רווחה בשנת 2025, ולא מספר הרשומים.\n**ב. כ־201.2 אלף.** כ־201.2 אלף בני 65 ומעלה היו רשומים במשרד הרווחה והביטחון החברתי בשנת 2025.\n**ג. כ־181.6 אלף.** כ־181.6 אלף הוא מספר הרשומים שהייתה להם נזקקות מוגדרת, 90.3% מהרשומים.\n**ד. כ־583.7 אלף.** כ־583.7 אלף הוא מספר בני 65 ומעלה במרשם אנשים עם מוגבלות, 42.2% מכלל האנשים עם מוגבלות.\n\nמלכודת: כ־181.6 אלף מפתה כי גם הוא מתאר את הרשומים, אבל הוא סופר רק את מי שהייתה להם נזקקות מוגדרת.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 3.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 3",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 3",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 3",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". כ־65.9 אלף.** כ־65.9 אלף הוא מספר בני 65 ומעלה שהושמו במסגרות רווחה בשנת 2025, ולא מספר הרשומים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". כ־201.2 אלף.** כ־201.2 אלף בני 65 ומעלה היו רשומים במשרד הרווחה והביטחון החברתי בשנת 2025."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". כ־181.6 אלף.** כ־181.6 אלף הוא מספר הרשומים שהייתה להם נזקקות מוגדרת, 90.3% מהרשומים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". כ־583.7 אלף.** כ־583.7 אלף הוא מספר בני 65 ומעלה במרשם אנשים עם מוגבלות, 42.2% מכלל האנשים עם מוגבלות."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**בשנת 2025 היו רשומים במשרד הרווחה והביטחון החברתי כ־201.2 אלף בני 65 ומעלה.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: כ־181.6 אלף מפתה כי גם הוא מתאר את הרשומים, אבל הוא סופר רק את מי שהייתה להם נזקקות מוגדרת.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 3."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-b5a97d50ff851a1a0cdaca6b",
+    "sourceIndex": 45597,
+    "kind": "practice",
+    "q": "לאיזה אחוז מאוכלוסיית ישראל צפויים בני 65 ומעלה להגיע עד שנת 2040, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
+    "o": [
+      "13.3%",
+      "4%",
+      "27.2%",
+      "14%"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**לפי תחזיות האוכלוסייה, חלקם של האזרחים הוותיקים יגיע עד שנת 2040 ל־14%, והם ימנו כ־1.9 מיליון איש.**\n\n**א. 13.3%.** 13.3% הוא חלקם של בני 65 ומעלה מתושבי המדינה בסוף שנת 2025, כ־1.317 מיליון תושבים.\n**ב. 4%.** 4% בלבד היה חלקם של בני 65 ומעלה מכלל אוכלוסיית המדינה עם קום המדינה.\n**ג. 27.2%.** 27.2% הוא אחוז הילדים עד גיל 14 בישראל, הגבוה לעומת מדינות אחרות.\n**ד. 14%.** עד שנת 2040 יגיע חלקם של האזרחים הוותיקים ל־14%, והם ימנו כ־1.9 מיליון איש.\n\nמלכודת: 13.3% מפתה כי הוא קרוב מאוד לתחזית, אבל הוא חלקם של בני 65 ומעלה בסוף שנת 2025, ולא החלק הצפוי.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". 13.3%.** 13.3% הוא חלקם של בני 65 ומעלה מתושבי המדינה בסוף שנת 2025, כ־1.317 מיליון תושבים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". 4%.** 4% בלבד היה חלקם של בני 65 ומעלה מכלל אוכלוסיית המדינה עם קום המדינה."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". 27.2%.** 27.2% הוא אחוז הילדים עד גיל 14 בישראל, הגבוה לעומת מדינות אחרות."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". 14%.** עד שנת 2040 יגיע חלקם של האזרחים הוותיקים ל־14%, והם ימנו כ־1.9 מיליון איש."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**לפי תחזיות האוכלוסייה, חלקם של האזרחים הוותיקים יגיע עד שנת 2040 ל־14%, והם ימנו כ־1.9 מיליון איש.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: 13.3% מפתה כי הוא קרוב מאוד לתחזית, אבל הוא חלקם של בני 65 ומעלה בסוף שנת 2025, ולא החלק הצפוי.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 4."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-eb381de4d87d833e451dfe40",
+    "sourceIndex": 45598,
+    "kind": "practice",
+    "q": "A 52-year-old man with Down syndrome has had 18 months of progressive forgetfulness and can no longer manage his job as a kitchen assistant. Thyroid function and vitamin B12 are normal, and his mood is good. Which gene best explains his dementia?",
+    "o": [
+      "Presenilin 1",
+      "Apolipoprotein E",
+      "Amyloid precursor protein",
+      "Microtubule-associated protein tau"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients with Down syndrome (trisomy 21) have a higher propensity for a clinical and pathologic phenotype resembling Alzheimer disease. The amyloid precursor protein gene lies on chromosome 21, close to the obligate Down syndrome region.**\n\n**A. Presenilin 1.** Most of the mutations of familial Alzheimer disease are found in this gene. Familial disease typically begins in the late 40s or early 50s, so it would fit a man of 52 without Down syndrome whose parent was affected at that age.\n**B. Apolipoprotein E.** This is the susceptibility gene consistently associated with late-onset disease. The presence of its ε4 allele alone is insufficient to cause Alzheimer disease without additional factors.\n**C. Amyloid precursor protein.** Duplication of the amyloid precursor protein locus can result in early Alzheimer disease, and patients with partial trisomy 21 developed it only when the trisomy was proximal to that locus.\n**D. Microtubule-associated protein tau.** A mutation in this gene is responsible for a familial form of frontotemporal dementia associated with Parkinson disease. It would fit early behavior change with parkinsonism in a family, not forgetfulness in Down syndrome.\n\nTrap: Presenilin 1 is tempting for dementia at 52, but in Down syndrome the link runs through chromosome 21, where the amyloid precursor protein gene lies.\n\nReference · Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990.",
+    "ref": "Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "59",
+    "chapterTitle": "Dementia Including Alzheimer Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T00:56:58+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Presenilin 1.** Most of the mutations of familial Alzheimer disease are found in this gene. Familial disease typically begins in the late 40s or early 50s, so it would fit a man of 52 without Down syndrome whose parent was affected at that age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Apolipoprotein E.** This is the susceptibility gene consistently associated with late-onset disease. The presence of its ε4 allele alone is insufficient to cause Alzheimer disease without additional factors."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Amyloid precursor protein.** Duplication of the amyloid precursor protein locus can result in early Alzheimer disease, and patients with partial trisomy 21 developed it only when the trisomy was proximal to that locus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Microtubule-associated protein tau.** A mutation in this gene is responsible for a familial form of frontotemporal dementia associated with Parkinson disease. It would fit early behavior change with parkinsonism in a family, not forgetfulness in Down syndrome."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients with Down syndrome (trisomy 21) have a higher propensity for a clinical and pathologic phenotype resembling Alzheimer disease. The amyloid precursor protein gene lies on chromosome 21, close to the obligate Down syndrome region.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Presenilin 1 is tempting for dementia at 52, but in Down syndrome the link runs through chromosome 21, where the amyloid precursor protein gene lies.\n\nReference · Hazzard 8e, Ch. 59, pp. 897–898, 900, and Ch. 63, p. 990."
+      }
+    ]
+  },
+  {
+    "id": "mcq-ec7600684f0b566d8deae272",
+    "sourceIndex": 45599,
+    "kind": "practice",
+    "q": "Which statement about neuropsychological testing in behavioral variant frontotemporal dementia is correct?",
+    "o": [
+      "The MMSE score falls early, before functional disability appears.",
+      "Disinhibition during testing can falsely lower verbal memory scores.",
+      "Poor executive test performance is mandatory for the diagnosis.",
+      "Visuospatial skills can be impaired early, with sparing of executive function."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Patients with behavioral variant frontotemporal dementia may demonstrate disinhibition, impulsivity and poor judgment during testing. These behaviors can falsely lower verbal memory scores.**\n\n**A. The MMSE score falls early, before functional disability appears.** The direction is reversed: the Mini-Mental State Examination (MMSE) score can be quite high even among patients with marked functional disability.\n**B. Disinhibition during testing can falsely lower verbal memory scores.** Such poor scores are accompanied by frequent intrusions of novel words and by false positives on recognition testing, which mark impulsive responding.\n**C. Poor executive test performance is mandatory for the diagnosis.** Poor performance on executive function tasks may not be present in early cases, and it can also be a feature of other dementias. Thus executive function tests should not be considered mandatory for the diagnosis.\n**D. Visuospatial skills can be impaired early, with sparing of executive function.** The direction is reversed: testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory.\n\nTrap: A mandatory executive deficit is tempting because executive abnormalities are typical, but they may not be present in early cases and should not be the main reason for the diagnosis.\n\nReference · Hazzard 8e, Ch. 63, p. 989.",
+    "ref": "Hazzard 8e, Ch. 63, p. 989",
+    "images": [],
+    "topic": 6,
+    "law": false,
+    "chapter": "63",
+    "chapterTitle": "Other Neurodegenerative Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 63, p. 989",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T00:56:58+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The MMSE score falls early, before functional disability appears.** The direction is reversed: the Mini-Mental State Examination (MMSE) score can be quite high even among patients with marked functional disability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Disinhibition during testing can falsely lower verbal memory scores.** Such poor scores are accompanied by frequent intrusions of novel words and by false positives on recognition testing, which mark impulsive responding."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Poor executive test performance is mandatory for the diagnosis.** Poor performance on executive function tasks may not be present in early cases, and it can also be a feature of other dementias. Thus executive function tests should not be considered mandatory for the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Visuospatial skills can be impaired early, with sparing of executive function.** The direction is reversed: testing shows abnormalities in executive functioning, working memory and social cognition, with general sparing of visuospatial skills and verbal memory."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Patients with behavioral variant frontotemporal dementia may demonstrate disinhibition, impulsivity and poor judgment during testing. These behaviors can falsely lower verbal memory scores.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A mandatory executive deficit is tempting because executive abnormalities are typical, but they may not be present in early cases and should not be the main reason for the diagnosis.\n\nReference · Hazzard 8e, Ch. 63, p. 989."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-f90f16bbdf89988585d9f0a2",
+    "sourceIndex": 45600,
+    "kind": "practice",
+    "q": "A 77-year-old man is unsteady with a straight cane and needs more support. He had a stroke 3 months ago and has a right hemiparesis, and he holds the cane in his left hand. His home has no stairs. Which device should be prescribed?",
+    "o": [
+      "Two-wheeled rolling walker",
+      "Standard pick-up walker",
+      "Quad cane",
+      "Rollator"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**A quad cane gives unilateral support, is more stable than a straight cane and allows greater weight bearing on the device, which suits stroke with hemiparesis.**\n\n**A. Two-wheeled rolling walker.** Its support is bilateral, so both arms must hold and advance it, which his hemiparesis does not allow. It would suit deconditioning or Parkinson disease, where it is easier to advance than a standard walker.\n**B. Standard pick-up walker.** Its support is bilateral too, and it must be lifted and advanced, requiring strength and coordination. It would suit a hip fracture where non-weight-bearing is needed.\n**C. Quad cane.** It is more stable than a straight cane and allows greater weight bearing on the device, while the support stays unilateral, in his good hand. A quad cane also does not fall if he releases the handle.\n**D. Rollator.** Its support is bilateral, and it is less stable than a standard or rolling walker and requires increased coordination because of its brakes. It would suit cardiopulmonary disease, since it has a seat for resting.\n\nTrap: A two-wheeled rolling walker is the reflex when a cane gives too little support, but its support is bilateral, and the device listed for stroke with hemiparesis is the quad cane.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828, Table 55-5.",
+    "ref": "Hazzard 8e, Ch. 55, pp. 827–828, Table 55-5",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 55, pp. 827–828, Table 55-5",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:02:05+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Two-wheeled rolling walker.** Its support is bilateral, so both arms must hold and advance it, which his hemiparesis does not allow. It would suit deconditioning or Parkinson disease, where it is easier to advance than a standard walker."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Standard pick-up walker.** Its support is bilateral too, and it must be lifted and advanced, requiring strength and coordination. It would suit a hip fracture where non-weight-bearing is needed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Quad cane.** It is more stable than a straight cane and allows greater weight bearing on the device, while the support stays unilateral, in his good hand. A quad cane also does not fall if he releases the handle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rollator.** Its support is bilateral, and it is less stable than a standard or rolling walker and requires increased coordination because of its brakes. It would suit cardiopulmonary disease, since it has a seat for resting."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A quad cane gives unilateral support, is more stable than a straight cane and allows greater weight bearing on the device, which suits stroke with hemiparesis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A two-wheeled rolling walker is the reflex when a cane gives too little support, but its support is bilateral, and the device listed for stroke with hemiparesis is the quad cane.\n\nReference · Hazzard 8e, Ch. 55, pp. 827–828, Table 55-5."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a2709bbf9b5782fac6cb569b",
+    "sourceIndex": 45601,
+    "kind": "practice",
+    "q": "מה היו שנות החיים הבריאים בגיל 65 בקרב נשים בישראל בשנת 2025, לפי הודעת הלמ״ס לחודש האזרח הוותיק 2026?",
+    "o": [
+      "11.7 שנים",
+      "23.0 שנים",
+      "11.0 שנים",
+      "20.2 שנים"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Israeli statistical yearbook",
+    "explanation": "**בשנת 2025 היו שנות החיים הבריאים בגיל 65 11.0 בנשים ו־11.7 בגברים, אף שתוחלת החיים בגיל 65 ארוכה יותר בנשים: 23.0 שנים לעומת 20.2.**\n\n**א. 11.7 שנים.** 11.7 הן שנות החיים הבריאים בגיל 65 בגברים, ולא בנשים.\n**ב. 23.0 שנים.** 23.0 שנים הן תוחלת החיים הכוללת של נשים בגיל 65, ולא שנות החיים הבריאים שלהן.\n**ג. 11.0 שנים.** שנות החיים הבריאים בגיל 65 היו 11.0 בנשים, פחות מאשר בגברים, 11.7.\n**ד. 20.2 שנים.** 20.2 שנים הן תוחלת החיים של גברים בגיל 65, ולא שנות החיים הבריאים של נשים.\n\nמלכודת: 11.7 שנים מפתה כי נשים חיות יותר שנים מגברים, אבל שנות החיים הבריאים שלהן בגיל 65 מעטות יותר: 11.0 לעומת 11.7.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2.",
+    "ref": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+    "images": [],
+    "topic": 1,
+    "law": false,
+    "chapter": "law",
+    "chapterTitle": "Israeli demographic and health statistics",
+    "sourceType": "Yearbook",
+    "sourceChecked": {
+      "source": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "locator": "הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:11:32+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". 11.7 שנים.** 11.7 הן שנות החיים הבריאים בגיל 65 בגברים, ולא בנשים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". 23.0 שנים.** 23.0 שנים הן תוחלת החיים הכוללת של נשים בגיל 65, ולא שנות החיים הבריאים שלהן."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". 11.0 שנים.** שנות החיים הבריאים בגיל 65 היו 11.0 בנשים, פחות מאשר בגברים, 11.7."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". 20.2 שנים.** 20.2 שנים הן תוחלת החיים של גברים בגיל 65, ולא שנות החיים הבריאים של נשים."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**בשנת 2025 היו שנות החיים הבריאים בגיל 65 11.0 בנשים ו־11.7 בגברים, אף שתוחלת החיים בגיל 65 ארוכה יותר בנשים: 23.0 שנים לעומת 20.2.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: 11.7 שנים מפתה כי נשים חיות יותר שנים מגברים, אבל שנות החיים הבריאים שלהן בגיל 65 מעטות יותר: 11.0 לעומת 11.7.\n\nאסמכתא · הלשכה המרכזית לסטטיסטיקה, חודש האזרח הוותיק 2026, הודעה 344/2026, עמ׳ 2."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-4f9fedddde9c4e703248e6cf",
+    "sourceIndex": 45602,
+    "kind": "practice",
+    "q": "Which statement about the anatomy of the aging heart is correct?",
+    "o": [
+      "Left ventricular mass shows no significant change, and the long axis lengthens.",
+      "The aorta shifts to the right, and it narrows with age.",
+      "The left anterior fascicle becomes fibrotic, and the sinoatrial node keeps 75% of its pacemaker cells.",
+      "Left ventricular mass shows no significant change, and the cavity size decreases."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In the aging heart left ventricular mass shows no significant change, the cavity size decreases and the long axis shortens.**\n\n**A. Left ventricular mass shows no significant change, and the long axis lengthens.** The direction is reversed: the long axis of the left ventricle shortens with age.\n**B. The aorta shifts to the right, and it narrows with age.** The direction is reversed: the aorta shifts rightward and dilates with age.\n**C. The left anterior fascicle becomes fibrotic, and the sinoatrial node keeps 75% of its pacemaker cells.** The fascicle does become fibrotic, but 75% of the pacemaker cells in the sinoatrial node are lost.\n**D. Left ventricular mass shows no significant change, and the cavity size decreases.** No significant change in left ventricular mass and a decrease in left ventricular cavity size are both among the age-related changes in the anatomy of the heart.\n\nTrap: A long axis that lengthens is tempting beside an unchanged mass, but the cavity becomes smaller and its long axis shortens.\n\nReference · Hazzard 8e, Ch. 73, p. 1116, Table 73-1.",
+    "ref": "Hazzard 8e, Ch. 73, p. 1116, Table 73-1",
+    "images": [],
+    "topic": 81,
+    "law": false,
+    "chapter": "73",
+    "chapterTitle": "The Aging Cardiovascular System",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 73, p. 1116, Table 73-1",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:26:10+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Left ventricular mass shows no significant change, and the long axis lengthens.** The direction is reversed: the long axis of the left ventricle shortens with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The aorta shifts to the right, and it narrows with age.** The direction is reversed: the aorta shifts rightward and dilates with age."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The left anterior fascicle becomes fibrotic, and the sinoatrial node keeps 75% of its pacemaker cells.** The fascicle does become fibrotic, but 75% of the pacemaker cells in the sinoatrial node are lost."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Left ventricular mass shows no significant change, and the cavity size decreases.** No significant change in left ventricular mass and a decrease in left ventricular cavity size are both among the age-related changes in the anatomy of the heart."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In the aging heart left ventricular mass shows no significant change, the cavity size decreases and the long axis shortens.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A long axis that lengthens is tempting beside an unchanged mass, but the cavity becomes smaller and its long axis shortens.\n\nReference · Hazzard 8e, Ch. 73, p. 1116, Table 73-1."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-d06f97294cbb4a8d9c842656",
+    "sourceIndex": 45603,
+    "kind": "practice",
+    "q": "In which decade of life do sclerotic glomeruli typically first appear?",
+    "o": [
+      "Third",
+      "Sixth",
+      "Eighth",
+      "Fourth"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Sclerotic glomeruli typically first appear in the fourth decade of life. The steady decline in nephron number with age starts around the same decade.**\n\n**A. Third.** This is too early: the steady decline in nephron number with age starts around the fourth decade.\n**B. Sixth.** This is too late: by age 50, all subjects examined had some evidence of sclerosis.\n**C. Eighth.** This is too late: the percentage of sclerotic glomeruli increases steadily with age, and by age 50 every subject examined already had some.\n**D. Fourth.** Age-related glomerulosclerosis begins in this decade, as a segmental process in which part of a glomerulus becomes acellular.\n\nTrap: The sixth decade is tempting because kidney function is seen to fall in later life, but by age 50 all subjects examined already had some sclerosis.\n\nReference · Hazzard 8e, Ch. 82, p. 1272.",
+    "ref": "Hazzard 8e, Ch. 82, p. 1272",
+    "images": [],
+    "topic": 73,
+    "law": false,
+    "chapter": "82",
+    "chapterTitle": "Aging of the Kidney",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 82, p. 1272",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:26:10+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Third.** This is too early: the steady decline in nephron number with age starts around the fourth decade."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Sixth.** This is too late: by age 50, all subjects examined had some evidence of sclerosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Eighth.** This is too late: the percentage of sclerotic glomeruli increases steadily with age, and by age 50 every subject examined already had some."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Fourth.** Age-related glomerulosclerosis begins in this decade, as a segmental process in which part of a glomerulus becomes acellular."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Sclerotic glomeruli typically first appear in the fourth decade of life. The steady decline in nephron number with age starts around the same decade.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: The sixth decade is tempting because kidney function is seen to fall in later life, but by age 50 all subjects examined already had some sclerosis.\n\nReference · Hazzard 8e, Ch. 82, p. 1272."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-67c0fe3a016b9e6f5a304144",
+    "sourceIndex": 45604,
+    "kind": "practice",
+    "q": "Which statement about tubular function in the aging kidney is correct?",
+    "o": [
+      "Glucose and amino acid transport fall faster than GFR, reflecting aging of the tubule.",
+      "The capacity to acidify urine is impaired, with increased excretion of an acid load.",
+      "Glucose and amino acid transport fall in parallel with GFR, reflecting loss of nephrons.",
+      "Sensitivity to nephrotoxic injury is reduced, allowing fuller doses of antibiotics."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The age-related decline in tubular glucose and amino acid transport closely parallels the decline in glomerular filtration rate (GFR) and is believed to correlate with the loss of nephrons rather than age effects in the tubule.**\n\n**A. Glucose and amino acid transport fall faster than GFR, reflecting aging of the tubule.** The declines closely parallel the decline in filtration rate, and they are believed to correlate with the loss of nephrons rather than age effects in the tubule.\n**B. The capacity to acidify urine is impaired, with increased excretion of an acid load.** The direction is reversed: impaired capacity to acidify urine shows clinically as reduced excretion of an acid load.\n**C. Glucose and amino acid transport fall in parallel with GFR, reflecting loss of nephrons.** These declines closely parallel the decline in filtration rate and are believed to correlate with the loss of nephrons.\n**D. Sensitivity to nephrotoxic injury is reduced, allowing fuller doses of antibiotics.** The direction is reversed: older individuals are more sensitive to nephrotoxic injury. Careful thought should be given to the choice and dosing of antibiotics and other nephrotoxic drugs.\n\nTrap: A faster fall than GFR from aging of the tubule is tempting, but the declines closely parallel GFR and follow the loss of nephrons.\n\nReference · Hazzard 8e, Ch. 82, p. 1270.",
+    "ref": "Hazzard 8e, Ch. 82, p. 1270",
+    "images": [],
+    "topic": 73,
+    "law": false,
+    "chapter": "82",
+    "chapterTitle": "Aging of the Kidney",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 82, p. 1270",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:26:10+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Glucose and amino acid transport fall faster than GFR, reflecting aging of the tubule.** The declines closely parallel the decline in filtration rate, and they are believed to correlate with the loss of nephrons rather than age effects in the tubule."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The capacity to acidify urine is impaired, with increased excretion of an acid load.** The direction is reversed: impaired capacity to acidify urine shows clinically as reduced excretion of an acid load."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Glucose and amino acid transport fall in parallel with GFR, reflecting loss of nephrons.** These declines closely parallel the decline in filtration rate and are believed to correlate with the loss of nephrons."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sensitivity to nephrotoxic injury is reduced, allowing fuller doses of antibiotics.** The direction is reversed: older individuals are more sensitive to nephrotoxic injury. Careful thought should be given to the choice and dosing of antibiotics and other nephrotoxic drugs."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The age-related decline in tubular glucose and amino acid transport closely parallels the decline in glomerular filtration rate (GFR) and is believed to correlate with the loss of nephrons rather than age effects in the tubule.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A faster fall than GFR from aging of the tubule is tempting, but the declines closely parallel GFR and follow the loss of nephrons.\n\nReference · Hazzard 8e, Ch. 82, p. 1270."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-8a113fa0ec4c073812a92aa8",
+    "sourceIndex": 45605,
+    "kind": "practice",
+    "q": "Which age-related change tends to increase total lung capacity?",
+    "o": [
+      "Loss of vertebral height",
+      "Reduced inward pull of the lung tissue",
+      "Calcification of the rib joint articulations",
+      "Diaphragmatic weakness"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The inward pull of the lung tissues is reduced with aging, which gives the lungs an increased tendency to rest at a large volume and tends to increase total lung capacity.**\n\n**A. Loss of vertebral height.** The chest wall becomes smaller with loss of vertebral height, which increases the force required to expand the chest. This process reduces total lung capacity.\n**B. Reduced inward pull of the lung tissue.** Less inward pull lets the lungs rest at a larger volume. Because the chest wall changes pull the other way, total lung capacity remains relatively constant with aging.\n**C. Calcification of the rib joint articulations.** Calcification within the rib joint articulations increases the force required to expand the chest. This process reduces total lung capacity.\n**D. Diaphragmatic weakness.** Diaphragmatic weakness progresses with aging, and it reduces the maximal intake of air.\n\nTrap: Loss of vertebral height is tempting because it changes the chest, but it makes the chest wall smaller and raises the force required to expand it.\n\nReference · Hazzard 8e, Ch. 80, p. 1231.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, p. 1231",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:26:10+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Loss of vertebral height.** The chest wall becomes smaller with loss of vertebral height, which increases the force required to expand the chest. This process reduces total lung capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Reduced inward pull of the lung tissue.** Less inward pull lets the lungs rest at a larger volume. Because the chest wall changes pull the other way, total lung capacity remains relatively constant with aging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Calcification of the rib joint articulations.** Calcification within the rib joint articulations increases the force required to expand the chest. This process reduces total lung capacity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diaphragmatic weakness.** Diaphragmatic weakness progresses with aging, and it reduces the maximal intake of air."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The inward pull of the lung tissues is reduced with aging, which gives the lungs an increased tendency to rest at a large volume and tends to increase total lung capacity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Loss of vertebral height is tempting because it changes the chest, but it makes the chest wall smaller and raises the force required to expand it.\n\nReference · Hazzard 8e, Ch. 80, p. 1231."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-a4b242f199e009217750d17d",
+    "sourceIndex": 45606,
+    "kind": "practice",
+    "q": "Which statement about gas exchange in the aging lung is correct?",
+    "o": [
+      "Blood flow is greatest at the apices, where the most air lies.",
+      "Capillaries multiply over time, which enlarges the bed that absorbs oxygen.",
+      "Reduced elasticity stretches the apices more, so more air lies at the top.",
+      "Diffusion capacity for carbon monoxide rises as ventilation and perfusion match better."
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Reduced elasticity of the lung results in greater stretching of the lung at the apices due to the pull of gravity. This results in greater amounts of air being at the top of the lung.**\n\n**A. Blood flow is greatest at the apices, where the most air lies.** Blood flow is greatest at the bases of the lung, so it goes to the regions with the least amount of air, a ventilation–perfusion mismatch.\n**B. Capillaries multiply over time, which enlarges the bed that absorbs oxygen.** The direction is reversed: with aging, capillary destruction occurs over time. This leaves a reduced body of small blood vessels that could absorb oxygen from the air.\n**C. Reduced elasticity stretches the apices more, so more air lies at the top.** With less elasticity the apices stretch more under the pull of gravity, and greater amounts of air come to lie at the top of the lung.\n**D. Diffusion capacity for carbon monoxide rises as ventilation and perfusion match better.** The direction is reversed: with aging, diffusion capacity for carbon monoxide declines, as the cumulative result of these changes.\n\nTrap: Greatest blood flow at the apices is tempting because that is where the air goes, but blood flow is greatest at the bases, and the mismatch follows.\n\nReference · Hazzard 8e, Ch. 80, p. 1231.",
+    "ref": "Hazzard 8e, Ch. 80, p. 1231",
+    "images": [],
+    "topic": 72,
+    "law": false,
+    "chapter": "80",
+    "chapterTitle": "Respiratory System and Selected Pulmonary Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 80, p. 1231",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:26:10+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Blood flow is greatest at the apices, where the most air lies.** Blood flow is greatest at the bases of the lung, so it goes to the regions with the least amount of air, a ventilation–perfusion mismatch."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Capillaries multiply over time, which enlarges the bed that absorbs oxygen.** The direction is reversed: with aging, capillary destruction occurs over time. This leaves a reduced body of small blood vessels that could absorb oxygen from the air."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reduced elasticity stretches the apices more, so more air lies at the top.** With less elasticity the apices stretch more under the pull of gravity, and greater amounts of air come to lie at the top of the lung."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diffusion capacity for carbon monoxide rises as ventilation and perfusion match better.** The direction is reversed: with aging, diffusion capacity for carbon monoxide declines, as the cumulative result of these changes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Reduced elasticity of the lung results in greater stretching of the lung at the apices due to the pull of gravity. This results in greater amounts of air being at the top of the lung.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Greatest blood flow at the apices is tempting because that is where the air goes, but blood flow is greatest at the bases, and the mismatch follows.\n\nReference · Hazzard 8e, Ch. 80, p. 1231."
+      }
+    ],
+    "examForm": "statement"
+  },
+  {
+    "id": "mcq-48441f75d38fbc2549b8bd5f",
+    "sourceIndex": 45607,
+    "kind": "practice",
+    "q": "Which finding belongs to early rather than advanced hypothermia?",
+    "o": [
+      "Hypopnea",
+      "Slurred speech",
+      "Cold and cyanotic skin",
+      "Slowing of neurologic reflexes"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Early hypothermia, at a core temperature of 32°C to 35°C, shows fatigue, lethargy, apathy, slow gait, slurred speech, confusion and cool skin.**\n\n**A. Hypopnea.** Hypopnea belongs to advanced hypothermia, at a core temperature of 28°C to 32°C.\n**B. Slurred speech.** Slurred speech is listed with fatigue, lethargy, apathy, slow gait, confusion and cool skin among the features of early hypothermia.\n**C. Cold and cyanotic skin.** Skin that is cold and cyanotic belongs to advanced hypothermia, whereas in early hypothermia the skin is cool.\n**D. Slowing of neurologic reflexes.** Slowing of neurologic reflexes belongs to advanced hypothermia, and the reflexes are absent near death, below 28°C.\n\nTrap: Cold and cyanotic skin is tempting because cool skin is an early feature, but cold and cyanotic skin marks advanced hypothermia.\n\nReference · Hazzard 8e, Ch. 39, p. 583, Table 39-3.",
+    "ref": "Hazzard 8e, Ch. 39, p. 583, Table 39-3",
+    "images": [],
+    "topic": 76,
+    "law": false,
+    "chapter": "39",
+    "chapterTitle": "HOMEOSTASIS",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 39, p. 583, Table 39-3",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:35:25+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hypopnea.** Hypopnea belongs to advanced hypothermia, at a core temperature of 28°C to 32°C."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Slurred speech.** Slurred speech is listed with fatigue, lethargy, apathy, slow gait, confusion and cool skin among the features of early hypothermia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cold and cyanotic skin.** Skin that is cold and cyanotic belongs to advanced hypothermia, whereas in early hypothermia the skin is cool."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Slowing of neurologic reflexes.** Slowing of neurologic reflexes belongs to advanced hypothermia, and the reflexes are absent near death, below 28°C."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Early hypothermia, at a core temperature of 32°C to 35°C, shows fatigue, lethargy, apathy, slow gait, slurred speech, confusion and cool skin.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cold and cyanotic skin is tempting because cool skin is an early feature, but cold and cyanotic skin marks advanced hypothermia.\n\nReference · Hazzard 8e, Ch. 39, p. 583, Table 39-3."
+      }
+    ],
+    "examForm": "fact"
+  },
+  {
+    "id": "mcq-5ff76ebf0148dc791607d31d",
+    "sourceIndex": 45608,
+    "kind": "practice",
+    "q": "What is the leading cause of new-onset epilepsy in patients older than 65 years?",
+    "o": [
+      "Cerebrovascular disease",
+      "Head trauma",
+      "Degenerative diseases",
+      "Central nervous system tumors"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Cerebrovascular disease may account for about 50% of new cases of epilepsy in patients older than 65 years.**\n\n**A. Cerebrovascular disease.** It may account for about 50% of new cases of epilepsy after 65. Chronic seizures typically appear months to years after the stroke and are associated with all forms of stroke.\n**B. Head trauma.** Trauma, including subdural hematoma, is among the causes of seizures in older adults, but it does not hold the largest share. Head trauma is a common cause of epilepsy in adolescents and adults.\n**C. Degenerative diseases.** Degenerative diseases are among the causes of seizures in older adults, behind cerebrovascular disease.\n**D. Central nervous system tumors.** Tumors of the central nervous system are among the causes of seizures in older adults, behind cerebrovascular disease.\n\nTrap: Degenerative diseases are tempting because dementia is so common after 65, but cerebrovascular disease may account for about 50% of the new cases.\n\nReference · Harrison 22e, Ch. 436, p. 3414.",
+    "ref": "Harrison 22e, Ch. 436, p. 3414",
+    "images": [],
+    "topic": 79,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch436",
+    "chapterTitle": "Harrison 22e ch. 436 – Seizures and Epilepsy",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, Ch. 436, p. 3414",
+      "outcome": "VERIFIED",
+      "release": "v970",
+      "route": "short-2412",
+      "changedAt": "2026-12-24T01:32:33+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cerebrovascular disease.** It may account for about 50% of new cases of epilepsy after 65. Chronic seizures typically appear months to years after the stroke and are associated with all forms of stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Head trauma.** Trauma, including subdural hematoma, is among the causes of seizures in older adults, but it does not hold the largest share. Head trauma is a common cause of epilepsy in adolescents and adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Degenerative diseases.** Degenerative diseases are among the causes of seizures in older adults, behind cerebrovascular disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Central nervous system tumors.** Tumors of the central nervous system are among the causes of seizures in older adults, behind cerebrovascular disease."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Cerebrovascular disease may account for about 50% of new cases of epilepsy in patients older than 65 years.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Degenerative diseases are tempting because dementia is so common after 65, but cerebrovascular disease may account for about 50% of the new cases.\n\nReference · Harrison 22e, Ch. 436, p. 3414."
+      }
+    ],
+    "examForm": "fact"
   }
 ]
