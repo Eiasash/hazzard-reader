@@ -299,7 +299,7 @@ window.HazzardCreateNotebook=reader=>{
     for(const v of new Set(records.map(r=>r.v).filter(Boolean))){
       if(!v.ready)v.ready=notebookSections(v.ch,v.marks).then(placed=>{
         for(const r of data.chapters.get(notebookBaseChapter(v.ch)).rows){
-          if(r.v===v)Object.assign(r,placed.get(r.id)||{unplaced:true});
+          if(r.v===v)Object.assign(r,{unplaced:false,nearby:false},placed.get(r.id)||{unplaced:true});
         }
       }).catch(()=>{
         for(const r of data.chapters.get(notebookBaseChapter(v.ch)).rows)if(r.v===v)r.unplaced=true;
