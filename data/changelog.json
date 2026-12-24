@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v983",
+      "date": "2026-12-24",
+      "changes": [
+        "Explanations of 210 more past-exam questions now say for each wrong answer when it would be the right one and name the tempting wrong answer in a Trap line. Forty questions released earlier get small corrections that their reading asked for."
+      ]
+    },
+    {
       "version": "v982",
       "date": "2026-12-24",
       "changes": [
