@@ -67,7 +67,7 @@ window.HazzardPracticeDirectory = (() => {
     const data=HazzardQuestionData;
     // A short list can span several papers. Use the paper previews and
     // existing chapter previews, then fetch just the missing bodies.
-    if(missing.length<=PAGE&&window.HazzardHomeSummary){
+    if(missing.length<=PAGE){
       const papers=new Set(missing.filter(q=>q.kind==='past').map(q=>data.sittingKey(q.t)));
       if(papers.size){
         const previews=await Promise.all([...papers].map(data.sittingStems));

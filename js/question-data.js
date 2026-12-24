@@ -172,7 +172,7 @@ window.HazzardQuestionData = (() => {
     if(/^\d+$/.test(chapter))return HazzardEvidence.forChapter(chapter);
     // The Law and Articles directories carry only sitting and number.
     // Use the complete records for this ID group in the shared reader.
-    if(!window.HazzardHomeSummary||!/^mcq-[a-f0-9]/.test(item.id))return HazzardEvidence.preload();
+    if(!/^mcq-[a-f0-9]/.test(item.id))return HazzardEvidence.preload();
     const key=parseInt(item.id[4],16)>>2;
     if(!otherReferences.has(key)){
       const request=json('data/reader-references/other-'+key+'.json')

@@ -4,22 +4,11 @@ window.HazzardStats=(()=>{
   const esc=HazzardMCQ.escape;
   let active=false,openTicket=0,filesPromise,visit;
   function close(){active=false;openTicket++;visit?.abort();}
-  async function json(path){const r=await fetch(path);if(!r.ok)throw Error('Question data unavailable');return r.json();}
   function files(){
-    if(!filesPromise){
-      const summary=window.HazzardHomeSummary&&window.HazzardStudyHome;
-      const fetchData=summary
-        ? Promise.all([HazzardStudyHome.statsData(),M().loadAliases()]).then(([data])=>data)
-        : Promise.all([HazzardQuestionData.catalog(),json('data/mcq/topics.json'),json('data/mcq/collections.json'),HazzardChanged.load(),M().loadAliases()]).then(([all,topics,collections,changes])=>({all,topics,collections,changes}));
-      // Chapter membership and titles, so a topic named after a book chapter counts as the Chapters list does.
-      const chapters=HazzardLoadScript('js/exam-evidence.js').then(()=>Promise.all([
-        summary?HazzardStudyHome.libraryStats():HazzardEvidence.load().then(evidence=>({evidence})),summary?HazzardStudyHome.reviewContext().then(ctx=>ctx.toc):json('data/mcq/hazzard8e-toc.json')]));
-      filesPromise=Promise.all([fetchData,chapters]).then(async([data,[lib,toc]])=>({...data,evidence:lib.evidence,toc,
-        lawIds:lib.law||data.collections?.israeliLawEthics?.ids||[],articleIds:lib.articles||data.collections?.suppliedArticles?.ids||[],
-        examShares:lib.examShares||(await window.HazzardManifest)?.examShares||{}}))
-        .catch(error=>{filesPromise=null;throw error;});
-    }
-    return filesPromise;
+    // Chapter membership, coverage and the directory all use the same loaded summary.
+    return filesPromise ||= Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases(),HazzardLoadScript('js/exam-evidence.js')])
+      .then(([{stats,evidence,toc,law,articles,examShares}])=>({...stats,evidence,toc,lawIds:law,articleIds:articles,examShares}))
+      .catch(error=>{filesPromise=null;throw error;});
   }
   function raw(key,valid,empty){try{return {ok:true,value:M().rawValue(key,valid,empty)};}catch{return {ok:false,value:null};}}
   function snapshot(){

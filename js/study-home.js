@@ -1,6 +1,6 @@
-window.HazzardHomeSummary ||= 'data/home-question-summary.json';
 /* Shared catalog, chapter coverage and reading meters for Progress. */
 window.HazzardStudyHome = (() => {
+  const summaryPath='data/home-question-summary.json';
   const element = id => document.getElementById(id);
 
   function meter(id,count,total){
@@ -79,7 +79,7 @@ window.HazzardStudyHome = (() => {
       .catch(error=>{firstLoad=null;throw error;});
   }
   function score(){
-    return scoreLoad ||= Promise.all([firstScore(),json(window.HazzardHomeSummary)]).then(([first,data])=>{
+    return scoreLoad ||= Promise.all([firstScore(),json(summaryPath)]).then(([first,data])=>{
       if(first.pair!==data.pair){firstLoad=null;throw Error('The score files do not match. Reload the reader.');}
       const changes=[];
       const ids=hexColumn(data.ids);
@@ -155,20 +155,16 @@ window.HazzardStudyHome = (() => {
     }).catch(error=>{archived=null;throw error;}));
     return {...home.review,catalog:home.catalog.concat(rows).sort((a,b)=>a.sourceIndex-b.sourceIndex)};
   }
-  function catalog(){return window.HazzardHomeSummary?summary().then(x=>x.catalog):HazzardQuestionData.catalog();}
+  function catalog(){return summary().then(x=>x.catalog);}
   // A sitting fills its rows from that paper on demand. Keep the score
   // rows separate so a visit cannot overwrite chapter or progress data.
   async function paperCatalog(){
-    if(!window.HazzardHomeSummary)return (await catalog()).filter(q=>q.kind==='past');
     return (await firstScore()).catalog.map(q=>({...q}));
   }
   async function libraryStats(){
-    if(window.HazzardHomeSummary){
-      const home=await summary();
-      return {stats:{all:home.catalog,changes:home.changes},evidence:home.evidence,law:home.law,articles:home.articles,examShares:home.examShares,examShareOrder:home.examShareOrder};
-    }
-    const stats=await HazzardStats.files();
-    return {stats,evidence:stats.evidence,law:stats.lawIds,articles:stats.articleIds};
+    const {catalog,changes,review,evidence,law,articles,examShares,examShareOrder}=await summary();
+    const {toc,topics,collections}=review;
+    return {stats:{all:catalog,changes,topics,collections},toc,evidence,law,articles,examShares,examShareOrder};
   }
   // One card moves between the two routes. Never duplicate its IDs or compute a second score.
   let card,turn=0;
@@ -228,5 +224,5 @@ window.HazzardStudyHome = (() => {
     }
   }
 
-  return {refresh, counts, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},statsData:()=>summary().then(x=>({all:x.catalog,topics:x.review.topics,collections:x.review.collections,changes:x.changes})),reviewContext};
+  return {refresh, counts, showProgress, catalog, paperCatalog, libraryStats, readingCounts, set readingSource(source){readingSource=source;},get ready(){return studyReady;},reviewContext};
 })();

@@ -1463,10 +1463,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          let toc,context;
          const lawChapter=chapter==='law',articleChapter=chapter==='articles';
          const crossChapter=bankMode&&(browsing||directoryPick&&params.has('topics'));
-        const [chapterData,previews]=window.HazzardHomeSummary&&(/^\d+$/.test(chapter)||(lawChapter||articleChapter)&&(browsing||directoryPick||directoryRun))?await Promise.all([
+        const [chapterData,previews]=(/^\d+$/.test(chapter)||(lawChapter||articleChapter)&&(browsing||directoryPick||directoryRun))?await Promise.all([
           HazzardEvidence.forChapter(chapter),browsing||directoryPick||directoryRun?HazzardQuestionData.chapterStems(chapter):null
         ]):[];
-        const compactBank=(bankMode||mockMode||lawChapter||articleChapter)&&window.HazzardHomeSummary;
+        const compactBank=bankMode||mockMode||lawChapter||articleChapter;
         const chapterIds=chapterData?.currentChapters?.[chapter];
         if(chapterIds||compactBank){
            const requested=params.get('q');
@@ -1479,19 +1479,16 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            items=crossChapter||!assigned?context.catalog:context.catalog.filter(q=>assigned.has(q.id));
           // Each hydrated official item carries the same bibliography as the full reference map.
           evidence={study:context.evidence.study,studyPassages:context.evidence.studyPassages||{},questions:{...chapterData?.questions}};
-        }else if(todayMode){
-          [toc,topics,collections,items,evidence]=await Promise.all([json('data/mcq/hazzard8e-toc.json'),json('data/mcq/topics.json'),json('data/mcq/collections.json'),HazzardStudyHome.catalog(),HazzardEvidence.preload(),loadAliases()]);
-           if(window.HazzardHomeSummary)try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
         }else{
           [toc,topics,collections]=await preload();
           evidence=await HazzardEvidence.load();
-           if(window.HazzardHomeSummary)try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
+           try{context=await HazzardStudyHome.reviewContext();if(context?.evidence?.studyPassages)evidence.studyPassages=context.evidence.studyPassages;}catch{}
          }
         bookChapters=toc.chapters;harrisonSummaries=await HazzardEvidence.summaryPages();
         chapterTitles=Object.fromEntries(bookChapters.map(c=>[c.chapter,c.title]));
         const studyOnly=!!evidence.study[chapter]?.studyOnly;
-        if(!chapterIds&&!compactBank&&!todayMode)[items]=await Promise.all([studyOnly||readOnlyChapter?Promise.resolve([]):(bankMode||mockMode||lawChapter||/^\d+$/.test(chapter)?HazzardQuestionData.catalog():json('data/mcq/'+chapter+'.json')),loadAliases()]);
-        if(!chapterIds&&!compactBank&&!bankMode&&!mockMode){const all=await HazzardQuestionData.catalog(),canonical=new Map(all.map(q=>[q.id,q])),lawSet=lawChapter?new Set(collections.israeliLawEthics.ids):null;items=lawChapter?all.filter(q=>String(q.chapter)==='law'||lawSet.has(q.id)):/^\d+$/.test(chapter)?all.filter(q=>String(studyChapter(q))===chapter):items.map(q=>canonical.get(q.id)||q);}
+        if(!chapterIds&&!compactBank)[items]=await Promise.all([studyOnly||readOnlyChapter?Promise.resolve([]):(/^\d+$/.test(chapter)?HazzardQuestionData.catalog():json('data/mcq/'+chapter+'.json')),loadAliases()]);
+        if(!chapterIds&&!compactBank){const all=await HazzardQuestionData.catalog(),canonical=new Map(all.map(q=>[q.id,q]));items=/^\d+$/.test(chapter)?all.filter(q=>String(studyChapter(q))===chapter):items.map(q=>canonical.get(q.id)||q);}
         if(!chapterIds&&!compactBank&&(evidence.study[chapter]||readOnlyChapter)){
           const ids=new Set(HazzardEvidence.studyIds(evidence,chapter)),all=await HazzardQuestionData.catalog();
           items=[...new Map([...all.filter(q=>ids.has(q.id)||drillTier(q)&&String(studyChapter(q))===chapter),...items.filter(q=>q.kind==='practice'&&(!q.sourceChecked||String(studyChapter(q))===chapter))].map(q=>[q.id,q])).values()];

@@ -21,11 +21,9 @@ window.HazzardSimulation = (() => {
       const load=async()=>{
         const ids=basicIds(sitting);
         const wanted=ids?questions({sitting,ids},all):all.filter(q=>q.t===sitting);
-        if(window.HazzardHomeSummary){
-          await HazzardLoadScript('js/question-data.js');
-          const rows=await HazzardQuestionData.sittingRows(sitting);
-          for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
-        }else await HazzardQuestionData.hydrate(wanted,{requireAll:true});
+        await HazzardLoadScript('js/question-data.js');
+        const rows=await HazzardQuestionData.sittingRows(sitting);
+        for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
       };
       sittingLoads.set(sitting,load().catch(e=>{sittingLoads.delete(sitting);throw e;}));
     }
@@ -182,9 +180,9 @@ window.HazzardSimulation = (() => {
     function ensureRefs(){
       if(examRefs||loadingRefs||!window.HazzardEvidence?.references)return;
       loadingRefs=true;
-      const tocReq=window.HazzardHomeSummary&&window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext([],false).then(ctx=>ctx?.toc?.chapters||[]).catch(()=>[]):fetch('data/mcq/hazzard8e-toc.json').then(r=>r.ok?r.json():{chapters:[]}).then(t=>t.chapters||[]).catch(()=>[]);
-      const passagesReq=window.HazzardStudyHome?.reviewContext?HazzardStudyHome.reviewContext([],false).then(ctx=>ctx?.evidence?.studyPassages||{}).catch(()=>({})):Promise.resolve({});
-      Promise.all([HazzardEvidence.references(),tocReq,passagesReq,HazzardEvidence.summaryPages()]).then(([data,chapters,passages,harrison])=>{examRefs=data;tocChapters=chapters;studyPassages=passages;harrisonSummaries=harrison;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
+      const context=HazzardStudyHome.reviewContext([],false).catch(()=>null);
+      Promise.all([HazzardEvidence.references(),context,HazzardEvidence.summaryPages()]).then(([data,ctx,harrison])=>{
+        examRefs=data;tocChapters=ctx?.toc?.chapters||[];studyPassages=ctx?.evidence?.studyPassages||{};harrisonSummaries=harrison;if(loaded&&!lifetime.signal.aborted&&read().session?.status==='submitted'){const y=host.scrollTop;render();host.scrollTop=y;}}).catch(()=>{}).finally(()=>{loadingRefs=false;});
     }
     // A shortcut must lead to another slot. Count the current one in the
     // list and submission totals, but never offer it as its own next step.
