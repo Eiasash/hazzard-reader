@@ -282874,6 +282874,156 @@
       "locator": "p. 911",
       "firstSix": "In patients with moderate-to-severe AD combined",
       "sha256": "027461f70cfc2a66baa6a52de08cb0a43c74ae2aa25a188808799d53eba2f1ab"
+    },
+    "study/52s/sentence/62a46f330627d6b89f62@62a46f330627d6b89f628af60f5eaaa13b1e49d384812162093bc3c3c8c9756e": {
+      "source": "guidelines/FDA-label-Voltaren-Arthritis-Pain-diclofenac-gel-OTC-Haleon-2025-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Do not use if you have",
+      "sha256": "9c78e84eeb2b9317935674268f72569928dac7533232c6aadb1788a42aa35ee0"
+    },
+    "study/52s/sentence/a16ed3b6ed80b68f49ad@a16ed3b6ed80b68f49ad288b39089e19ee8e9d5ca183f4d850f4b262f2bd1cf9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1061",
+      "firstSix": "Avoid in patients with other serotonergic",
+      "sha256": "8c2e6f4a018524bdbb58927a56a6612d4b5e690dd9f1b10c36dca190588113e8"
+    },
+    "study/55s/sentence/37f75401a31d609c2148@37f75401a31d609c2148c36050ff85faa1aa1758fd988263cfeea836bbaba44f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "Studies have also demonstrated equal effectiveness",
+      "sha256": "7f1946463a0e2ffe354d90ecc31936b16b9349996ad99c17a61b5ca1f9406a49"
+    },
+    "study/55s/sentence/929b572937794c92b203@929b572937794c92b203da2066a299060bd0ca4f4fca5318ce0c03d244cc4bd4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 830",
+      "firstSix": "In low-risk individuals with heart failure",
+      "sha256": "4ecc2238d71cb6acf6c0ea3ff90396cdc027312ae4ff9b5fd1e3fdc496553114"
+    },
+    "study/57s/sentence/9832f541054f6b42c0f6@9832f541054f6b42c0f6167234923683d80ee805e8d172776030b53b1a67344d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 987",
+      "firstSix": "The neuropathologic basis for nearly one-half",
+      "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
+    },
+    "study/58s/sentence/369655fb5e65b46ddce0@369655fb5e65b46ddce016edc4db5c93a34532146f2f2c0d52eec0c416adf0bd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 885",
+      "firstSix": "The first step in evaluation should",
+      "sha256": "8bbbfb6c9a76ad9be940012375b2402db3eec662fa345d2d56172637ea24152d"
+    },
+    "study/62s/sentence/10ff94558e222b9d7c85@10ff94558e222b9d7c851582b435023f78e38a04226f92f5179e3fecedb1d7da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 138",
+      "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
+      "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
+    },
+    "study/85s/sentence/865cec73c71119f73e03@865cec73c71119f73e0355dff96fa249c9ed05ccb473375c5860157090079719": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1287",
+      "firstSix": "Even though virtually any drug can",
+      "sha256": "d3877dc80d78dedaf2da106a03c5a157c44e323b57576adba61a4ac4008d36ad"
+    },
+    "study/51s/sentence/93939141114a7db3cee5@93939141114a7db3cee5d0d806ad277cfec10a02b14f4555af9c3c7c7704d76f": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "Supplemental vitamin D should be administered",
+      "sha256": "b4223a79f6ef7c3f653346abc5f2f6c489cfe4978ed7988ef3dea91b61dcd135"
+    },
+    "study/51s/sentence/96270430c182069ad99f@96270430c182069ad99fedeee104cd9e9b9c7f6ed530794c19f645ce6e430367": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1540",
+      "firstSix": "Alternatively severely vitamin D deficient patients",
+      "sha256": "50f7ab6446debe199baf2fdf2cb0e7dbf127273fad7e98976fb998a239f07791"
+    },
+    "study/91s/sentence/4d9256afd791f9c738fc@4d9256afd791f9c738fcdf07de1e6219a294c2c43c2a77a825dc4392f9a99a70": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1426",
+      "firstSix": "For unresectable IIIA disease or stage",
+      "sha256": "c554ab73c73d323beffcd2e3ee3244b3ec42c1c209bb4b4149adc09f4379f1ba"
+    },
+    "study/98s/sentence/379963c27b74db43fad7@379963c27b74db43fad7c3b9cf9095f45cc5007a4f164de0963d29a957bf9972": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "Estrogens tamoxifen and acute hepatitis increase",
+      "sha256": "864ebc8e21dde158b26ed031eb0c074d46037fa1e054e6ab303ff3de548802bc"
+    },
+    "study/98s/sentence/5bdd28f946f1dcd2c883@5bdd28f946f1dcd2c8832eac16f85a903cf29968af302e0e36f5ccf06e243f59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1548",
+      "firstSix": "This effect is compensated by increased",
+      "sha256": "24c15352cd1dc2781bd9bf5ca22179ab7dd65b667f95df5f3956799ee390d566"
+    },
+    "study/99s/sentence/2eb702d36021956097b4@2eb702d36021956097b4920c1cf80e5986edcfc228ceb71dfedb2345692b703d": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Older adults in assisted living facilities",
+      "sha256": "a3554b94404417d51efb9875df68535540bfe1beb295d10971e22927c0fc59e3"
+    },
+    "study/99s/sentence/857ca637856022cd744a@857ca637856022cd744a363794075a4e8c5f10502705322994cfcba223529844": {
+      "source": "exam-cited/Diabetes - ADA Older Adults 2022.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Older adults in assisted living facilities",
+      "sha256": "a3554b94404417d51efb9875df68535540bfe1beb295d10971e22927c0fc59e3"
+    },
+    "study/laws/sentence/0470c5615ada243a98ff@0470c5615ada243a98ff30c6dbff6d388b01aea07f71a54b9f13383cb1aaeb94": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "אמותJמידהJלאשפוזJמ טופלJבמחלקהJלסיעודJמורכבJ JJ 4.1 ה מטופלJמוגדרJכסיעודיJאוJתשושJנפשJ",
+      "sha256": "dec658a49909d43560d96f96d8881c2ccf8e27543fdf5b10ca052f24933a82c7"
+    },
+    "study/laws/sentence/638a46f6ce87ebb9319f@638a46f6ce87ebb9319f9350a188cb8e39a63a2861e021de2321dc78188b870f": {
+      "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "על אף האמור בסעיף קטן א",
+      "sha256": "1f199f21fd56e1f786cd84bd8e3693799843e220b0ecbf9ab1ee3b4f72a67c69"
+    },
+    "study/laws/sentence/6dae8f01cc1e4842e057@6dae8f01cc1e4842e05774b23fbb347b53af02a4d61fb488831de67c44de325f": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "א18 לחוק זכויות החולה אלא3 15",
+      "sha256": "19124a3918a951611645ddbd0f3a49e8160039c90b6fb1ec85d1c7aef665dbd5"
+    },
+    "study/laws/sentence/73789a1ff77873c2117b@73789a1ff77873c2117b58a8904211d7f55d8fd3d5429c541dc95eb9346fdf2a": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מטופל J הזקוקJלהנשמהJממושכתJ הנשמהJמלאכותיתJע יJמכשיר J",
+      "sha256": "de6f5df3650abd2fe173ad8e64f313ec721bcaf6ce764f9fc415ad6671c2cc43"
+    },
+    "study/laws/sentence/d7a050f45008a7432ba4@d7a050f45008a7432ba4e37c57dd24f5b75344a919ee763682d719f88f796589": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 292",
+      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
+      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
+    },
+    "study/laws/sentence/deefaa9066cbeb5292dd@deefaa9066cbeb5292dd97b68479807e727c9eb11ba9b0cb31a69b0f88ad013a": {
+      "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "רופא אחראי מוסמך לקבוע כי חולה",
+      "sha256": "381dbce15f9b067034015622ade3f4e7d63b883f0d5f78afd85a25622a1eddd6"
+    },
+    "study/laws/sentence/e51bdd43537fddaee4e6@e51bdd43537fddaee4e6a81df1cb882bc8c1499a7234cb4b69f64f17c7117f1c": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.3.3 צורךJבמתןJעירויJנוזליםJו אוJטיפולJתרופתיJתוךJורידיJלזמןJממושך JJJJJJJJ JJ",
+      "sha256": "8b484c64307dec5e6d2be0ce672e3d9d4ffcc831cac667619d5a3aa19106a702"
+    },
+    "study/laws/sentence/e9a14cda27caf801bdc8@e9a14cda27caf801bdc8e062604ffaf03058f1c4cb13db00e341ffe79f5a0b7e": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4"
+    },
+    "study/laws/sentence/ecd30efaf663379f0819@ecd30efaf663379f081900b9fb7d8bb381c7a93d2025b6717d2d95df4b18e797": {
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "JJ 4.2 J Jבנוסף Jקיים Jעומס",
+      "sha256": "1af3fb105d0240135b2bafb21950559cecf4c6d8a22beba0ba92ce5e5f1eb5f7"
+    },
+    "study/laws/sentence/fa4875dfda9b205a6c06@fa4875dfda9b205a6c06b35c75416fcc3b5659174696c3fd7dacbefd539f7046": {
+      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
+      "locator": "PDF p. 274",
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "sha256": "e8c853fa05ac9b1a01edb432a629e98bf87cb5bb2469e995d658d3b41f813890"
     }
   },
   "corrections": {
