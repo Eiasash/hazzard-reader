@@ -343,9 +343,10 @@ function readerLaunchRecord(record){
 const readerEntry=new URL(location.href);
 if(!location.search&&!location.hash){
   try{
-    const last=readerLaunchRecord(JSON.parse(localStorage.getItem('hazzard-last-screen-v1')||'null'));
-    if(last){
-      const saved=new URL(last.url,readerEntry);
+    const last=JSON.parse(localStorage.getItem('hazzard-last-screen-v1')||'null');
+    const launch=readerLaunchRecord(last);
+    if(launch){
+      const saved=new URL(launch.url,readerEntry);
       readerEntry.search=saved.search;readerEntry.hash=saved.hash;
     }
   }catch{}
