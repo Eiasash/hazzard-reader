@@ -1261,7 +1261,8 @@ async function landAtRoute(url,state,back,snap=null,reload=false){
           const block=searchBlocks(host.copy).find(n=>searchText(n).toLowerCase().includes(label.toLowerCase()));
           if(block){setTimeout(()=>{if(location.href===url.href)landOnMatch(block);},60);return;}
         }
-      }).catch(()=>{});
+        flash('This saved passage is no longer available. The chapter is open.');
+      }).catch(()=>{if(location.href===url.href)flash('The saved passage could not load. Reconnect and try again.');});
     }
   }
   else if(h.startsWith('bm-')){const bm=readJSON(BOOKMARK_KEY,[]).find(b=>b.kind!=='table'&&String(b.at)===h.slice(3));if(bm){setTimeout(()=>{if(location.href===url.href)openNotebookBookmark(bm);},60);done=true}}
