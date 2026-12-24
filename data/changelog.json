@@ -2,6 +2,41 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v993",
+      "date": "2026-12-25",
+      "changes": [
+        "29 new picture questions: 6 ECG and rhythm tracings, hip, knee, spine, chest and abdominal X-rays, brain and chest CT, blood smears, joint crystals, skin and wounds, and the Dix-Hallpike test."
+      ]
+    },
+    {
+      "version": "v992",
+      "date": "2026-12-25",
+      "changes": [
+        "In Practice, open Harrison review and tap By chapter. Find a chapter by number or title, see how many questions it has and tap to start."
+      ]
+    },
+    {
+      "version": "v991",
+      "date": "2026-12-25",
+      "changes": [
+        "51 new practice questions on topics that were short: movement disorders, stroke rehabilitation, pressure injuries, clotting, dementia, skin disease, epilepsy and frailty scales."
+      ]
+    },
+    {
+      "version": "v990",
+      "date": "2026-12-25",
+      "changes": [
+        "In Practice, tap Harrison review to start all 1,574 questions or choose any of the seven sections."
+      ]
+    },
+    {
+      "version": "v989",
+      "date": "2026-12-24",
+      "changes": [
+        "The 1,574 Harrison review questions are back with their original choices, explanations, tables and figures. In Topics, choose Harrison review for the whole book or one of its seven sections."
+      ]
+    },
+    {
       "version": "v988",
       "date": "2026-12-24",
       "changes": [

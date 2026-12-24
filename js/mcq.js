@@ -464,6 +464,10 @@ window.HazzardMCQ = (() => {
   // Isolate each Latin group, keeping both the DOM and copied text in paper order.
   function optionHTML(q,i){
     const text=q.o[i]||'';
+    if(q.reviewLayout){
+      const layout=q.reviewLayout.choices[i];
+      return layout.length?questionExplanationAPI().reviewHTML(q,text,layout):escape(text);
+    }
     const pair=/^([A-Z][A-Z-]+(?: (?:IM|IV|PO))?) (\([A-Z][A-Z-]+\))$/.exec(text);
     if(!pair||q.kind!=='past'||questionScript(q).dir!=='rtl')return rich(text);
     return '<p dir="rtl"><bdi dir="ltr">'+escape(pair[1])+'</bdi> <bdi dir="ltr" class="mcq-short-bracket">'+escape(pair[2])+'</bdi></p>';

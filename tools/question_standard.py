@@ -668,8 +668,16 @@ def explanation_rules(q, reference=None, *, revision=True):
     return {"explanation." + rule for rule in bad}
 
 
+def harrison_review(q):
+    return q.get("kind") == "practice" and q.get("source") == "harrison-rq"
+
+
 def item_rules(q, reference=None, *, revision=True):
     if q.get("retired"):
+        return set()
+    # A printed review carries its own key and prose. compare() binds every
+    # imported field to the exact record approved on the trusted base.
+    if harrison_review(q) and q.get("reviewLayout"):
         return set()
     rules = explanation_rules(q, reference, revision=revision)
     if q["kind"] == "practice":
@@ -826,6 +834,8 @@ def validate_bank(bank):
                 or type(q.get("c")) is not int or q.get("c") not in q["accepted"]
                 or any(type(i) is not int or not 0 <= i < len(options) for i in q["accepted"])):
             raise ValueError(f"{qid}: invalid question, options, explanation or answer")
+        if harrison_review(q) and (not all(o.strip() for o in options) or not q["explanation"].strip()):
+            raise ValueError(f"{qid}: empty published choice or explanation")
         if q["kind"] == "past" and ("sourceChecked" in q or "content_changed" in q):
             raise ValueError(f"{qid}: official question has practice revision metadata")
 
@@ -895,6 +905,14 @@ def revision_errors(previous, q):
 
 def reference_chapters(q):
     """Source identifiers in the teaching reference, preserving book boundaries."""
+    if harrison_review(q):
+        # The review's own filing survives multiple teaching citations and
+        # original prose explanations with no separate final Reference line.
+        n = q.get("harrisonChapter")
+        if (type(n) is int and n in q.get("harrisonChapters", [])
+                and q.get("sourceLine", "").startswith(f"Harrison 22e review question · Harrison ch. {n}, ")):
+            return {f"ima-harrison-22e-ch{n}"}
+        return set()
     line = q["explanation"].strip().splitlines()[-1]
     text = REFERENCE.fullmatch(line)
     if not text:
@@ -926,6 +944,8 @@ def filing_errors(bank, chapters, topics):
                 type(t) is not int or t not in allowed or not 0 <= t < len(topics) for t in assigned):
             yield f"{q['id']}: topic {assigned} outside chapter {key}"
         cited = reference_chapters(q)
+        if harrison_review(q) and not cited:
+            yield f"{q['id']}: missing or inconsistent Harrison review chapter"
         if cited and key not in cited:
             yield f"{q['id']}: chapter {key} outside reference {sorted(cited)}"
         # A page-only Harrison citation still identifies the book.
@@ -990,6 +1010,13 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
                 protected -= paper_fields(former, q, approvals)
             if protected:
                 issues.append(f"{qid}: official question changed {sorted(protected)}")
+        if harrison_review(former) or harrison_review(q):
+            data = json.dumps(q, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+            if (not harrison_review(former) or not harrison_review(q)
+                    or former["packQuestionId"] != q.get("packQuestionId") or q.get("retired")
+                    or (additions or {}).get("practice/" + qid) != hashlib.sha256(data).hexdigest()):
+                issues.append(f"{qid}: preserve the approved Harrison review and its identity")
+            continue
         if q.get("retired"):
             continue
         if q["kind"] == "practice":
@@ -1079,6 +1106,17 @@ def check(root=ROOT, *, base_root=None, base_ref=None, write_pending=False):
     validate_bank(old)
     observed = scan(bank, refs, previous=old)
     issues = []
+    for q in bank:
+        if harrison_review(q) and q.get("reviewLayout") and not q.get("retired"):
+            answer = re.match(r"\s*The answer is ([A-J])\b", q["explanation"])
+            if (not answer or ord(answer[1]) - ord("A") != q["c"]
+                    or q["accepted"] != [q["c"]] or q.get("sourceOptionOrder") is not True):
+                issues.append(f"{q['id']}: printed answer disagrees with the key or choice order")
+            for image in q["images"]:
+                if (not re.fullmatch(r"data/mcq/images/[0-9a-f]{20}\.(jpg|png)", image)
+                        or not (root / image).is_file()
+                        or hashlib.sha256((root / image).read_bytes()).hexdigest()[:20] != Path(image).stem):
+                    issues.append(f"{q['id']}: missing or changed Harrison review image {image}")
     issues.extend(filing_errors(bank, read_json(root / "data/mcq/chapter-topics.json"),
                                 read_json(root / "data/mcq/topics.json")))
     issues.extend(compare(old, bank, observed, approvals=approvals, additions=additions))

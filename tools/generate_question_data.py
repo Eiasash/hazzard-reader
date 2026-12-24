@@ -128,7 +128,7 @@ def review_titles(bank):
 
 def clean_question(question):
     cleaned = dict(question)
-    if cleaned.get('source') == 'harrison-rq' and cleaned.get('images'):
+    if cleaned.get('source') == 'harrison-rq' and cleaned.get('images') and not cleaned.get('reviewLayout'):
         # Captions naming the source can also name the disease. Keep every
         # attribution, but put it in Sources only, including in preview lists.
         blocks = []
