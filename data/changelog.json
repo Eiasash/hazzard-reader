@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v976",
+      "date": "2026-12-24",
+      "changes": [
+        "Mark several choices and their explanations with one drag. Undo takes back the whole stroke.",
+        "Number choices in practice now run from smallest to largest. Past papers keep their printed order.",
+        "Restore keeps the readable parts of a damaged backup and tells you what it skipped.",
+        "Search starts with the words you typed while medicine names load."
+      ]
+    },
+    {
       "version": "v975",
       "date": "2026-12-24",
       "changes": [
