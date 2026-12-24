@@ -353,19 +353,12 @@ window.HazzardStorage = (() => {
       try{if(recoverPractice(key,raw))return false;}catch{/* Keep an unreadable primary when storage is full. */}
     }
     if(raw===null){putBack(key);unreadable.delete(key);return false;}
-    if(key===PLACE_KEY){
-      const fixed=repairPlace(raw);
-      if(fixed){
-        try{preserveUnreadable(key,raw);}catch{}
-        try{localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;}catch{}
-      }
-    }
-    if(highlightKey(key)){
-      const fixed=repairHighlight(key,raw);
-      if(fixed){
-        try{preserveUnreadable(key,raw);}catch{}
-        try{localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;}catch{}
-      }
+    const fixed=key===PLACE_KEY?repairPlace(raw):highlightKey(key)?repairHighlight(key,raw):null;
+    if(fixed){
+      try{
+        preserveUnreadable(key,raw);
+        localStorage.setItem(key,JSON.stringify(fixed));unreadable.delete(key);return false;
+      }catch{/* Leave the damaged original intact when its side copy does not fit. */}
     }
     if(unreadable.get(key)?.raw!==raw){
       try{preserveUnreadable(key,raw);}catch{/* The original remains intact even if storage is full. */}
@@ -434,7 +427,8 @@ window.HazzardStorage = (() => {
     const row=await snapshotFor(key);
     if(!row||!validRaw(key,row.storage[key]))return false;
     const blocked=unreadable.get(key);
-    try{preserveUnreadable(key,blocked.raw);}catch{}
+    if(!blocked||localStorage.getItem(key)!==blocked.raw)return false;
+    try{preserveUnreadable(key,blocked.raw);}catch{return false;}
     const merged=mergeHighlightStore(blocked.value,JSON.parse(row.storage[key]));
     validateNotebookValue(key,merged);
     localStorage.setItem(key,JSON.stringify(merged));
