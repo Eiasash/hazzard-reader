@@ -122,9 +122,9 @@
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d7c7ad0bb2f24dee0567b3f7"><span>May 2024 Basic Q108</span> Proven PJP prophylaxis with TMP-SMX during prolonged corticosteroid therapy (pp. 578–579)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-798e5135a26163ef6dffd071"><span>May 2024 Basic Q119</span> Features of post-splenectomy infections (pp. 578–579)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-25fade3bda9f47fba53505e6"><span>June 2023 Basic Q111</span> PICC-related staphylococcal bacteremia in neutropenic septic shock (pp. 580–581)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e5168b95f3fad04e"><span>Harrison Review</span> Catheter exit-site erythema without tunnel involvement or bacteremia</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e5168b95f3fad04e"><span>Harrison Review</span> Persistent <em>Staphylococcus aureus</em> port bacteremia requiring port removal (pp. 580–581)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7211595edceb90b2"><span>Harrison Review</span> Contraindicated live vaccination after allogeneic transplant with chronic GVHD</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bee5a2cd620d8d20"><span>Harrison Review</span> Inpatient IV therapy for hemodynamically unstable neutropenic fever</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bee5a2cd620d8d20"><span>Harrison Review</span> Inpatient IV antibiotics for clinically stable neutropenic fever with expected neutropenia &gt;7 days (pp. 580–581)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-bef4ad571a906050"><span>Harrison Review</span> <em>Pneumocystis jirovecii</em> pneumonia after prolonged steroids for checkpoint-inhibitor pneumonitis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ed4d4d852ff7e9ad76b212f7"><span>Practice</span> Managing stable persistent neutropenic fever at 72 hours</a></p>
 

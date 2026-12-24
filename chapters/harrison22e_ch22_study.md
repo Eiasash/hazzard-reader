@@ -131,7 +131,7 @@ When PDC-guided tests fail to establish a diagnosis, **18F-FDG-PET/CT** is the p
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d79d36476fe3e232ef569c3b"><span>May 2024 Basic Q122</span> Criteria defining inflammation of unknown origin (3 negative blood cultures, ≥3 weeks, immunocompetent) (p. 149)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4bed59ae3cf1737ee204e0c1"><span>June 2023 Basic Q112</span> Next step in an 84-year-old with unexplained inflammatory FUO and normal CT (temporal artery biopsy) (p. 153)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-710ddcd816a70973a65005c0"><span>June 2022 Basic Q102</span> Non-metastatic solid tumor most likely to present as FUO (hepatocellular carcinoma) (p. 151)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-88a1db7643ee42ab"><span>Harrison Review</span> PDC-driven biopsy of enlarged abdominal/retroperitoneal lymph nodes in prolonged FUO</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-88a1db7643ee42ab"><span>Harrison Review</span> Evaluating recurrent unexplained fever during an active febrile episode (pp. 152–155)</a></p>
 
 <details class="study-self-check" data-check-key="h22:recall-1"><summary>How does inflammation of unknown origin (IUO) differ from FUO, and what imaging/cultures are obligatory at baseline?</summary>
 

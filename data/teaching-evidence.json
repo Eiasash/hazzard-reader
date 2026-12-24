@@ -2539,12 +2539,6 @@
       "firstSix": "In defining BMD criteria for osteoporosis",
       "sha256": "b2ea49a997e86bd2495b57ee02ea1dcf05b3628bc767a2547f33ee4b61ef6554"
     },
-    "flashcard/ch51-study-recall-1@4f7c27b6ffe97012d282c4830ca8d0aec937b166eb769d15f028eb0b4d0a4a67": {
-      "source": "Hazzard 8e",
-      "locator": "p. 760",
-      "firstSix": "TABLE 51-1 WORLD HEALTH ORGANIZATION CRITERIA",
-      "sha256": "70a59631a7cb5ceb191f362c0dce60a52c1463aaf78f5f178cfa120dea2fe505"
-    },
     "flashcard/ch51-study-recall-1@842c065125ab4310c6db83a8401e908c15054a3513ee1ff9ed872ce4ec79e25e": {
       "source": "Harrison 22e",
       "locator": "p. 3297",
@@ -3260,12 +3254,6 @@
       "sha256": "2b1eb9323f8d13674cfa30b4692bfa3c3ffc16ca466c7197e35b474ad3941367"
     },
     "flashcard/ch59-hospice-criteria@2931a3f22a6608ffa9f881be6a2c3067fdf62ee0f2a7d6b2ed6eaa4ba2cc68c7": {
-      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
-      "locator": "section: THE CLINICAL PROBLEM",
-      "firstSix": "Estimating life expectancy in cases of",
-      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
-    },
-    "flashcard/ch59-hospice-criteria@bc78b04499fcbd8cafb8d7954f35299b3f91bc48857972e001d6ba5b844b78d3": {
       "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
       "locator": "section: THE CLINICAL PROBLEM",
       "firstSix": "Estimating life expectancy in cases of",
@@ -4663,23 +4651,11 @@
       "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
       "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
     },
-    "flashcard/ch77-study-recall-13@07f0c6f74bfb69034f874f8c40adfdd56f593f78a045ce2c2540166d900dbdc8": {
-      "firstSix": "If andexanet is unavailable the results",
-      "locator": "p. 954",
-      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
-      "source": "Harrison 22e"
-    },
     "flashcard/ch77-study-recall-13@1a93df7678e1efea41bd684fd86c6089a54d1e9d8b1e1b3a0d2b88d9cd980302": {
       "firstSix": "For patients 75 years or older",
       "locator": "p. 1202",
       "sha256": "e32201d38984b314cca46b290f5f8672f56e60efa00447dd3c80fbbfed6014f0",
       "source": "Hazzard 8e"
-    },
-    "flashcard/ch77-study-recall-13@d72e708c607b260f18ecf97cbc9d10bf9cfc244129180ab21772409626bbdfae": {
-      "firstSix": "Andexxa will no longer be manufactured",
-      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
-      "sha256": "9a4b9f5c96974b7344b154ffcf1731cb52584a1b326ca982e646d883c0e8cba8",
-      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
     },
     "flashcard/ch77-study-recall-15@355891a50d8e6bea6fb33fcdd0725354b6c15fe1e1c0aa7610b56f6b9bbc7bff": {
       "firstSix": "Prevention of Sudden Cardiac Death Indications",
@@ -6072,12 +6048,6 @@
       "locator": "p. 1459",
       "firstSix": "Although they may spontaneously involute excision",
       "sha256": "a9998ec84ee03c15d5287306fb85ef3165f0f751224bf5390aac3bb336110704"
-    },
-    "flashcard/ch93-study-7@958cd82225376e5425dc76e0159098e4368048a93505b4aa9ad26024629bed2a": {
-      "source": "Harrison 22e",
-      "locator": "p. 608",
-      "firstSix": "Checkpoint immunotherapy using cemiplimab can be",
-      "sha256": "815c822d6548bd372dde7c85852adbec7a5fc4f3e9aee06bb13ee15c8bf6379c"
     },
     "flashcard/ch93-study-8@0b30023203b1e12b4d169c5dd0fb150fc6ce4cebe5edae6a2328ac73456c22a7": {
       "source": "Hazzard 8e",
@@ -149779,24 +149749,6 @@
       "sha256": "7a40968c874b4d28e26ffb09bd0224ccc55cd8b5169172bf4eaee419e9737c47",
       "source": "Hazzard 8e"
     },
-    "study/101s/row/2dff78eb99494ac1143a@1cdfb2852af4ded897f8432d9183ae5c00de9acf625e009661b34d7a4b004aa8": {
-      "firstSix": "Methotrexate recommended over alterative DMARDs With",
-      "locator": "p. 1616",
-      "sha256": "f61315289f462b0e9305fc42364a43a8e59e4d359fab531bd2a8f47af478acf4",
-      "source": "Hazzard 8e"
-    },
-    "study/101s/row/2dff78eb99494ac1143a@bf5bcefc408881150cb28817d0439ac10a302cc3f4dfa6101606e75d7e9bcf4a": {
-      "firstSix": "TABLE 101-5 2021 ACR GUIDELINES FOR",
-      "locator": "p. 1616",
-      "sha256": "7a40968c874b4d28e26ffb09bd0224ccc55cd8b5169172bf4eaee419e9737c47",
-      "source": "Hazzard 8e"
-    },
-    "study/101s/row/2dff78eb99494ac1143a@cc4cfa7a60731fb44a4e0725a7a36b9311d60d115074663fae109fc1d909b869": {
-      "firstSix": "Continuation of rituximab for patients at",
-      "locator": "p. 1616",
-      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
-      "source": "Hazzard 8e"
-    },
     "study/101s/row/89d7e48e8de3d5e640ba@2461f594c3db2d3e410c95ef1535237cbf101bb2ae816b3266541ba4e9f59a95": {
       "firstSix": "Assessment prophylaxis and treatment of osteoporosis",
       "locator": "p. 1618",
@@ -154883,42 +154835,6 @@
       "sha256": "28dc45933f2be7d690c9c77ef148704272f319b62145a388f23e50718b833409",
       "source": "Harrison 22e"
     },
-    "study/81s/row/5dc6d944664f87f22c3a@28f08439b3e1dec479f227f91ae28755158d16783b8377f93e7ce15bf33e77f3": {
-      "firstSix": "The US Advisory Council on Immunization",
-      "locator": "p. 165",
-      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
-      "source": "Hazzard 8e"
-    },
-    "study/81s/row/5dc6d944664f87f22c3a@2a673fdeeead943cf0600e6f8608aaba2ba5e24b237142ecb903d3cafca01fde": {
-      "firstSix": "Pneumococcal conjugate PCV20 or PCV15 Prevnar",
-      "locator": "PDF p. 15",
-      "sha256": "ea11b104c232be97e3a85d147ef2d63486fb694e1f556aa81ebcb2fe59352ccb",
-      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
-    },
-    "study/81s/row/5dc6d944664f87f22c3a@a805f89af407e017eaf18d555b9c22b26c8f08ee182987ebd06c691d07695ac4": {
-      "firstSix": "Ideally PCV20 should be administered first",
-      "locator": "PDF p. 15",
-      "sha256": "8a12b35c752faaa76118adc8965e53667830c5c7cb7a04e8e564c50deb83f167",
-      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
-    },
-    "study/81s/row/5dc6d944664f87f22c3a@b0651d150ec4c996ab6b3ab5fb241cf416a3478712c64c8aca42e6d11e7ce26b": {
-      "firstSix": "A second immunization of PPSV23 can",
-      "locator": "PDF p. 15",
-      "sha256": "b4ba06e0a0b991536cfb521cf49a2bd915feb9e0c009b63e6fd0b7ddd0fff285",
-      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
-    },
-    "study/81s/row/5dc6d944664f87f22c3a@c9b40e4c1b77a96faf9ab1900bfa97a6a90dc14e3a40717c1c0fe0e7b06fbe19": {
-      "firstSix": "RSV vaccination is also recommended for",
-      "locator": "PDF p. 15",
-      "sha256": "c82e1c65945e663387023989bf3ac9425ac3fe91bf5f484583ea5370f3e59c78",
-      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
-    },
-    "study/81s/row/5dc6d944664f87f22c3a@cdfb8d628da8f8269fda85e3ecc5ac0296b7ed71fc63ce4460fbc5e881928640": {
-      "firstSix": "Two vaccinations against COVID-19 separated by",
-      "locator": "PDF p. 15",
-      "sha256": "878e1a76cd501e2e2cbe224c58fdd5d8e942d7415c68ce9c01473f2c221a8879",
-      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
-    },
     "study/81s/row/9202e92ed1b594855711@19b75a118427c30a5a2c567734300a9ef6846cdcc2181dc63f773a8714b8fe20": {
       "source": "Hazzard 8e",
       "locator": "p. 1263",
@@ -156022,12 +155938,6 @@
       "locator": "p. 1501",
       "sha256": "af6eebebed13db24d299b471f9b97fa9932cdb6ec09a4337d4281386bf459065",
       "source": "Hazzard 8e"
-    },
-    "study/95s/sentence/7522655bfbdc3c8ab5c2@7522655bfbdc3c8ab5c2fde8e23404906690d5d71700dcdeda07b29b6bc5d96a": {
-      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
-      "locator": "PDF p. 2",
-      "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf",
-      "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf"
     },
     "study/95s/sentence/7e900860de946e4e4ecc@7e900860de946e4e4eccc180a484682017dcc2944a17534e42f3c4d8fa1b0405": {
       "firstSix": "Monitoring of calcium levels should be",
@@ -158660,12 +158570,6 @@
       "locator": "PDF p. 12",
       "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
       "sha256": "fb6f14a118927d6dba4a126888f9b7dcc5c20eb806cc32ee6500154fbf1ebc75"
-    },
-    "study/articles/sentence/925e0c060a516503bc02@925e0c060a516503bc02cd4b340a083991297212cf71f434592ee5b0ab0e95ab": {
-      "firstSix": "Additionally the company has confirmed that",
-      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
-      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
-      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
     },
     "study/articles/sentence/a4cef32d15a69053aede@a4cef32d15a69053aede729bfcc0fd79b5f32cf785d4bc0811dca8a493ae8abe": {
       "source": "Harrison 22e",
@@ -203092,12 +202996,6 @@
       "firstSix": "Large scale studies have reported no",
       "sha256": "c6f97709cae3af2c8d7a67aa64c29d8b19075d1a0b3255857685f452246e1877"
     },
-    "study/93s/sentence/cd6ea7845d9552f67002@cd6ea7845d9552f6700264b167f866328bf243ac28feff89c54ace694269f3f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1462",
-      "firstSix": "Vismodegib's reported objective response rates approach",
-      "sha256": "7cea2d9cdb11ed29d25809a5df15eeb4173af52de8d305eeee657eff4b73f83b"
-    },
     "study/10s/sentence/658da45299ce414ec02e@658da45299ce414ec02eba763c18a505f742e5fe3e1199ce7d6a05b3244d0755": {
       "source": "Hazzard 8e",
       "locator": "p. 153",
@@ -207675,12 +207573,6 @@
       "locator": "PDF p. 1",
       "firstSix": "For treatment-naive patients with H pylori",
       "sha256": "af31daf1ce5766906b09efe77b03a65e3d6ce02d623d39ee4c87f8f490e3751e"
-    },
-    "study/68s/row/9271e44026b0d750980b@b1f533581046620ef4fc09ea5dd14c4dd983068d190090cf58f397a2024753c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1063",
-      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
-      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb"
     },
     "study/61s/row/5e57227b22c5c7407510@5e57227b22c5c7407510544b7c1bd99b3040927ebf2d1fb3191d0c778c2f18e3": {
       "source": "Hazzard 8e",
@@ -273446,12 +273338,6 @@
       "firstSix": "מטופל J הזקוקJלהנשמהJממושכתJ הנשמהJמלאכותיתJע יJמכשיר J",
       "sha256": "de6f5df3650abd2fe173ad8e64f313ec721bcaf6ce764f9fc415ad6671c2cc43"
     },
-    "study/laws/sentence/d7a050f45008a7432ba4@d7a050f45008a7432ba4e37c57dd24f5b75344a919ee763682d719f88f796589": {
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
-      "locator": "PDF p. 292",
-      "firstSix": "290 בני65 בישראל 2024 לוח4.5 זכאים",
-      "sha256": "fddd3a0fe0e0933271f4a3e58c606ba6c2e47ccc4d0e1d52848f2926c106310b"
-    },
     "study/laws/sentence/deefaa9066cbeb5292dd@deefaa9066cbeb5292dd97b68479807e727c9eb11ba9b0cb31a69b0f88ad013a": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 7",
@@ -273475,12 +273361,6 @@
       "locator": "PDF p. 2",
       "firstSix": "JJ 4.2 J Jבנוסף Jקיים Jעומס",
       "sha256": "1af3fb105d0240135b2bafb21950559cecf4c6d8a22beba0ba92ce5e5f1eb5f7"
-    },
-    "study/laws/sentence/fa4875dfda9b205a6c06@fa4875dfda9b205a6c06b35c75416fcc3b5659174696c3fd7dacbefd539f7046": {
-      "source": "required-reading/13StatisticalYearbookfor65YearOlds.pdf",
-      "locator": "PDF p. 274",
-      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
-      "sha256": "e8c853fa05ac9b1a01edb432a629e98bf87cb5bb2469e995d658d3b41f813890"
     },
     "question/mcq-1c216c76c7ca78a420618afe/opening@aff931189308dad082891f962ad1978cad58b555df3fcaf2bf33fee542e81e99": {
       "source": "Harrison 22e",
@@ -300629,6 +300509,511 @@
       "locator": "p. 1552",
       "sha256": "8ea3b365a52852b2f221fb0c2cb2384de9ac3bee3f305e37b49b5eca47a5b974",
       "source": "Hazzard 8e"
+    },
+    "flashcard/ch26-oxygen-driving@d1255d04e008a7ac12bf217893b2511c5385b5ec9b30790396b85f27621c4f51": {
+      "firstSix": "שבץ מוחי שיתוק חולשה קבועים בגפה/יים",
+      "locator": "section: עצבים שריר- שלד",
+      "sha256": "0c5c0831ecf66503d3fcb0d5851edd486018ff2c1e930ef2f79be446df15605c",
+      "source": "guidelines/MoH-MRBD-2026-12-live-manual-driving-risk-report-form-12B-Hebrew-text-export.md"
+    },
+    "flashcard/ch51-study-recall-1@177b5ac42abe52a85b74f81a71fde53e03ba365acdb190c8b1cb99c54c047c07": {
+      "firstSix": "BMD Criteria for Osteoporosis Diagnosis in",
+      "locator": "PDF p. 10",
+      "sha256": "cb1c76b63721869b13d7d597cac58cffbcc7e53d069df157151519305277abdb",
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf"
+    },
+    "flashcard/ch59-hospice-criteria@0e7c1c6422329a81096fdafbd41b58ef52ba2a7418192ec4c3d0d8ec51851d4a": {
+      "source": "exam-cited/Dementia - Advanced dementia NEJM 2015.xml",
+      "locator": "section: THE CLINICAL PROBLEM",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "flashcard/ch77-study-recall-13@8ebef18e4cbde2e4171f2b9ad5509228bbbab7f987891f8cff3b17e2e6a42e88": {
+      "firstSix": "Additionally the company has confirmed that",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
+    },
+    "flashcard/ch77-study-recall-13@e4770a07029f1782c9438bfe82ef5e38b67c3f9f7ade5085a77d20835c104cc6": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch83-uremic-burr-cells@66b1fbc83eb7177449c3a51b534cceae302e2e9b4d731f1d4cf02f72c0b6b5d6": {
+      "firstSix": "E BURR CELLS Also called echinocytes",
+      "locator": "p. 445",
+      "sha256": "1d77d6bf40a8fcca37129b9fd600afee0a512d7b4bcd27150f8558c249c4c7e7",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch83-vitamin-c-oxalate@fbda1f427fb589adf3e33f70404132df083af4abb916dbefeeee723fc6a55ff1": {
+      "firstSix": "Ascorbic acid is metabolized to oxalate",
+      "locator": "p. 2962",
+      "sha256": "2362311ff097b205936e2b8e02fcba2e90b83fb02f23d566bdac6cb2f8b9fbc2",
+      "source": "Harrison 22e"
+    },
+    "flashcard/ch93-study-7@1955b7f0536199e6f88bf31cfd015032618538b3c2843764f42b3bf4169974bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "flashcard/ch93-study-7@75dd4f7a81c34ac73b7a1f50c14254b3a7a61747390ff08026c9b63f0c70e04a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "flashcard/ch93-study-7@cc355f5bd88a8e954c733e69377e6945b7ff92f7c648b2a09136f65060550824": {
+      "source": "Harrison 22e",
+      "locator": "p. 608",
+      "firstSix": "Checkpoint immunotherapy using cemiplimab can be",
+      "sha256": "815c822d6548bd372dde7c85852adbec7a5fc4f3e9aee06bb13ee15c8bf6379c"
+    },
+    "study/101s/row/936fad915517aaf0862c@bf5bcefc408881150cb28817d0439ac10a302cc3f4dfa6101606e75d7e9bcf4a": {
+      "firstSix": "TABLE 101-5 2021 ACR GUIDELINES FOR",
+      "locator": "p. 1616",
+      "sha256": "aa656d1fb70daeb00f6a1d4f6a99a55c66771a5ae896b84c8f4e12004d692b96",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/936fad915517aaf0862c@cc4cfa7a60731fb44a4e0725a7a36b9311d60d115074663fae109fc1d909b869": {
+      "firstSix": "Continuation of rituximab for patients at",
+      "locator": "p. 1616",
+      "sha256": "da0e7532e436f706d020029c008389129fa92340c05849fddeb900dfea982fdd",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/936fad915517aaf0862c@ee80a5bc424c7cc4dd981b5f49fe2053f1853033171f79c0ee2bbd78955a2a02": {
+      "firstSix": "1616 CHAPTER 101 RHEUMATOID ARTHRITIS AND",
+      "locator": "p. 1616",
+      "sha256": "f9c835e7440b8b647cebdd2290fae29a397f49b2fee856383021f2b1e4684b9e",
+      "source": "Hazzard 8e"
+    },
+    "study/101s/row/936fad915517aaf0862c@fe82fc200913be764e52b3d29cdcae730fa244a4649ea18ed1eb495d41b34cfe": {
+      "firstSix": "Methotrexate recommended over alterative DMARDs With",
+      "locator": "p. 1616",
+      "sha256": "f61315289f462b0e9305fc42364a43a8e59e4d359fab531bd2a8f47af478acf4",
+      "source": "Hazzard 8e"
+    },
+    "study/104s/sentence/1180c664f059fc3cb7dd@1180c664f059fc3cb7dd1c5e1618a94830a73606e9dd2d1ffa6648694de932e7": {
+      "firstSix": "BEST PRACTICE ADVICE 12 Use of",
+      "locator": "section: BEST PRACTICE ADVICE 7",
+      "sha256": "daca57a05f8502f51fd9d31d7ad85ec62a6e232991dc71ff9d9ef2b4637d1035",
+      "source": "guidelines/PubMed-42383946-AGA-2026-CPU-Cdifficile-adults-abstract.txt"
+    },
+    "study/104s/sentence/9ce11321b8606cde6856@9ce11321b8606cde6856844ed1ec97a976cd2b47a61295c455ef7c11bed058a7": {
+      "firstSix": "Vancomycin prophylaxis is also be effective",
+      "locator": "p. 1675",
+      "sha256": "0ceaff72d2bb3dd777fb98ea583f66d727d65d15d07d05aa7a1cd2e02ebde9f7",
+      "source": "Hazzard 8e"
+    },
+    "study/11s/row/7c0caf8a1fb6e1ed01d2@7c0caf8a1fb6e1ed01d24b7e7b8a0ca9cf1307453b179da20d727b5e8d8cebc7": {
+      "firstSix": "Vitamin D 600 IU age 9",
+      "locator": "p. 418",
+      "sha256": "8c3420e6d23a09df434e7d6919ebbe6374faf9657212628b843df1618d5685a6",
+      "source": "Hazzard 8e"
+    },
+    "study/29s/sentence/0317fb040c828a3b4b46@0317fb040c828a3b4b4605172028937a4dddbe66878daeb15f89259850bca24f": {
+      "firstSix": "Definition of POD For recommendations and",
+      "locator": "section: General approach for all working groups",
+      "sha256": "54d6ea8769d59358d8d862e00fa1819b6e6c22c4f6b5112014e9b7ec73f4ae54",
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
+    },
+    "study/36s/sentence/0970873b7e51c79ae1d4@0970873b7e51c79ae1d409fe1ce443a10e5c6ab055c35a970b403e4f9cde2cf9": {
+      "firstSix": "Patients 65 and older account for",
+      "locator": "p. 537",
+      "sha256": "95cc704fd768742b29507871c104ba4a858182985ade1fdeae334076d45f7ebb",
+      "source": "Hazzard 8e"
+    },
+    "study/36s/sentence/f7dbd5f53d9aac4d793a@f7dbd5f53d9aac4d793a1d1ca6a0a76d10f8110693e895175afba61f2bc6f7db": {
+      "firstSix": "The average age of diagnosis is",
+      "locator": "p. 532",
+      "sha256": "01ef5caa7068a970e5a744580c03c4b0498f613c625298aae9cf4394b0ce8be0",
+      "source": "Hazzard 8e"
+    },
+    "study/46s/sentence/4a6e8587de58dad8e467@4a6e8587de58dad8e46778c43ba9dc2ba034cf1498fcfdd219ec99853213cc6d": {
+      "firstSix": "JJ 4.3.2 פ צעJלחץJ פצעיםJבדרגהJ3-4 J",
+      "locator": "PDF p. 2",
+      "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4",
+      "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
+    },
+    "study/55s/row/64c94642a177d4935771@64c94642a177d493577104e697e9cd09d86e2a5ac9a1ffae6e22f7b69d23cca1": {
+      "firstSix": "2-6 mins No PHQ-9 9 Multiple",
+      "locator": "PDF p. 15",
+      "sha256": "61c20db00bd19418079a4a6daf6105fdd61174e8ce2d24eacb90d118b36fba9c",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
+    },
+    "study/55s/sentence/28b616b3e84afe95f14e@28b616b3e84afe95f14eb32266aae7ba9e651e070b57d569d7f0244f05102224": {
+      "firstSix": "Aphasic Depression Rating Scale ADRS Summary",
+      "locator": "PDF p. 15",
+      "sha256": "55792da37559509aab7cc17bf4abc3660a1b60946c642284569de506e9c6a421",
+      "source": "exam-cited/Stroke rehab handbook 2020 - 7 Depression and community.pdf"
+    },
+    "study/55s/sentence/cc37f8473218e4a734d4@cc37f8473218e4a734d4e6b84e3e31e1efb5abe654a63722b368bcbe22aad147": {
+      "firstSix": "In persons with stroke admitted to",
+      "locator": "PDF p. 17",
+      "sha256": "ee0ef0ac489aca165ae1661c2c140db6429bde4f10cce3eba812924abc7b5213",
+      "source": "errata/richards-2026-aha-asa-adult-stroke-rehabilitation-guideline.pdf"
+    },
+    "study/64s/sentence/0ec30d0563f84d49282e@0ec30d0563f84d49282edfd0b427c4a6654e68d49ae430257b9f16808fb92c97": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "study/64s/sentence/48edfbba444b7f9b2450@48edfbba444b7f9b2450fa185c3297242cb8e77e30fdb1e1cdc5a6b24a974038": {
+      "firstSix": "The major safety findings discussed at",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "777e6c5dcc35c201a357cd19906de357a7039033f54dfb460aab196c746f18d3",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
+    },
+    "study/64s/sentence/6db3a5d5f8ed382cf1be@6db3a5d5f8ed382cf1bedf0a449d7167c4702f6b5ee8096a5036f8b8bb7c9603": {
+      "firstSix": "Guidelines have also indicated that older",
+      "locator": "p. 3574",
+      "sha256": "792997cb26487d4a4aa2eb95d81ed44c5bbbc2f79f998bf05bb4887f16daa301",
+      "source": "Harrison 22e"
+    },
+    "study/64s/sentence/dbc4271d8eb2547330d5@dbc4271d8eb2547330d571c471d4021f62e2a2507561f3cdb723bcc59c0a8635": {
+      "firstSix": "Guidelines have also indicated that older",
+      "locator": "p. 3574",
+      "sha256": "792997cb26487d4a4aa2eb95d81ed44c5bbbc2f79f998bf05bb4887f16daa301",
+      "source": "Harrison 22e"
+    },
+    "study/64s/sentence/eb5e03a088b6fa38b1e3@eb5e03a088b6fa38b1e3c8dd7e480426e45710976b9ad54b4da5367e048d7911": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "study/68s/row/48140d66bc71615d16bf@036439cbac9e4928aa8b2f4d51d9e1954309aecdb98a12015242475744bbf2c8": {
+      "firstSix": "Pregabalin Lyrica 100 mg QHS up",
+      "locator": "p. 1063",
+      "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/sentence/9ae2fb3abd11a0366c94@9ae2fb3abd11a0366c94e99d1d7a99ae7a64cf67c0c941f7c9a9ba4cd60cc5b0": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "study/77s/sentence/a1444364f660f88bcfc2@a1444364f660f88bcfc2ba026ccda9e141c217da170fadd189f9b21b90cba11f": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "study/77s/sentence/a94c47eecabc981b1fd7@a94c47eecabc981b1fd7c83e85574fd6d8d715f7197db655400c23eb5802abdd": {
+      "firstSix": "Additionally the company has confirmed that",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
+    },
+    "study/81s/row/5322d023afb847e63233@20285e9ea8ca351e89400f5c84547b8c7104462597258ccd626db70c2f097040": {
+      "firstSix": "Pneumococcal conjugate PCV20 or PCV15 Prevnar",
+      "locator": "PDF p. 15",
+      "sha256": "ea11b104c232be97e3a85d147ef2d63486fb694e1f556aa81ebcb2fe59352ccb",
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
+    },
+    "study/81s/row/5322d023afb847e63233@28f08439b3e1dec479f227f91ae28755158d16783b8377f93e7ce15bf33e77f3": {
+      "firstSix": "The US Advisory Council on Immunization",
+      "locator": "p. 165",
+      "sha256": "83092090751b85b9d6ccb2aae0bfd1e8d74d8f10f08b67cd8675151acdbb37f4",
+      "source": "Hazzard 8e"
+    },
+    "study/81s/row/5322d023afb847e63233@53a88d415c7bbbbf726831a69b982d1ed05a704916b58e901d7b45e7ed2761fc": {
+      "firstSix": "מומלץ על מתן תרכיבPCV20 לפחות שבועיים",
+      "locator": "PDF p. 7",
+      "sha256": "e83c533daec2465b0c01eff1e55af5c931ef95331bf72b07a61cd41f4435eb46",
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf"
+    },
+    "study/81s/row/5322d023afb847e63233@b0651d150ec4c996ab6b3ab5fb241cf416a3478712c64c8aca42e6d11e7ce26b": {
+      "firstSix": "A second immunization of PPSV23 can",
+      "locator": "PDF p. 15",
+      "sha256": "b4ba06e0a0b991536cfb521cf49a2bd915feb9e0c009b63e6fd0b7ddd0fff285",
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
+    },
+    "study/81s/row/5322d023afb847e63233@b5d2143bb6153614d9353c4ea5bf8b068e82a21025183f997c399545e8cda5dc": {
+      "firstSix": "Ideally PCV20 should be administered first",
+      "locator": "PDF p. 15",
+      "sha256": "8a12b35c752faaa76118adc8965e53667830c5c7cb7a04e8e564c50deb83f167",
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
+    },
+    "study/81s/row/5322d023afb847e63233@c9b40e4c1b77a96faf9ab1900bfa97a6a90dc14e3a40717c1c0fe0e7b06fbe19": {
+      "firstSix": "RSV vaccination is also recommended for",
+      "locator": "PDF p. 15",
+      "sha256": "c82e1c65945e663387023989bf3ac9425ac3fe91bf5f484583ea5370f3e59c78",
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
+    },
+    "study/81s/row/5322d023afb847e63233@cdfb8d628da8f8269fda85e3ecc5ac0296b7ed71fc63ce4460fbc5e881928640": {
+      "firstSix": "Two vaccinations against COVID-19 separated by",
+      "locator": "PDF p. 15",
+      "sha256": "878e1a76cd501e2e2cbe224c58fdd5d8e942d7415c68ce9c01473f2c221a8879",
+      "source": "hams/Hams8e-ch55-Pulmonary-Disease.pdf"
+    },
+    "study/83s/sentence/06c224a8a2c505d60718@06c224a8a2c505d607187242098987e956198e542fea320fd924759c7ebe4bea": {
+      "firstSix": "Eosinophilia may be present but lacks",
+      "locator": "p. 1287",
+      "sha256": "db6dc997bab90736025732e6df987d81fa91875f401e76b275872b9cd4f06750",
+      "source": "Hazzard 8e"
+    },
+    "study/83s/sentence/5e12ce27a51cb66bf9d2@5e12ce27a51cb66bf9d2527f9d21d842624f393cda9fb1ac763f60d8835cf737": {
+      "firstSix": "Glucosuria high fractional excretion of sodium",
+      "locator": "p. 1287",
+      "sha256": "c63d47311827c1c86bc8e07538606e516c121255dca7a9610c5f6ae0d4080934",
+      "source": "Hazzard 8e"
+    },
+    "study/93s/row/1d500c66d01be2aa5ba3@1d500c66d01be2aa5ba3dcc541a1fa10469df4d06f79cef0e688e727f112d2e6": {
+      "firstSix": "2.2 Recommended Dosage The recommended dosage",
+      "locator": "section: results[0].dosage_and_administration",
+      "sha256": "0ef8d414885df42daba58aff907123ca534c235d5fdac286574145ed969b2e86",
+      "source": "guidelines/FDA-label-Odomzo-sonidegib-openFDA.json"
+    },
+    "study/93s/sentence/3ae5f7147d9e70bc47b1@3ae5f7147d9e70bc47b1797f55112314333a859805fd4e32fe8632ac88cda084": {
+      "continues": true,
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Vismodegib's reported objective response rates approach",
+      "sha256": "6871585138042684f4f9b07893c1d604869f2c4936b6aa8a3c8265b155d941fa"
+    },
+    "study/93s/sentence/8296bd190e33469f6785@8296bd190e33469f67857b81b7a57536db224f6f2f3f951fc602b6dc5e0cdfdc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1463",
+      "firstSix": "Although sonidegib is not noted to",
+      "sha256": "82705b9e8b988d84cfa2d39f068f8490e87a81bcb3e203a1e75b853364dcd29a"
+    },
+    "study/93s/sentence/ca3dcd220e28e2a4d407@ca3dcd220e28e2a4d4078d9f93f82c1abd88d7b511586ce4fb4494a1800e82f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "study/93s/sentence/f9b497203c95ebd57879@f9b497203c95ebd578794b9c06a2f9e6108cdc01621e69871ef786bc7ce76c2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Both drugs are indicated for the",
+      "sha256": "cd97e706d9584f3dabeeee27cbfddbf22ed2c1e553b0881e9a93c30900d802d1"
+    },
+    "study/93s/sentence/fcb18d61c73455df5ca5@fcb18d61c73455df5ca595d0d5f1231ee9dc259a9dfd6c66694ba2002ef963cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1462",
+      "firstSix": "Vismodegib's reported objective response rates approach",
+      "sha256": "7cea2d9cdb11ed29d25809a5df15eeb4173af52de8d305eeee657eff4b73f83b"
+    },
+    "study/95s/sentence/a6e4a6633e48c0633f8c@a6e4a6633e48c0633f8cbe4903c29eae1e981d41d3b6674db05ca834a8250492": {
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Tibsovo",
+      "locator": "PDF p. 2",
+      "sha256": "05d0301d2c2e8263a3d068600fd24b01771cb1593962bc806a98e8946799f2bf",
+      "source": "guidelines/EMA-Tibsovo-ivosidenib-EPAR-product-information.pdf"
+    },
+    "study/96s/row/696972f0b5f98800c194@bffc9cf3a8f90eacd47621aae2693cd663bf0ea9b84b1aad498fa358f7d5d8d9": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "study/96s/row/696972f0b5f98800c194@de653914fd46eec5c305a6ab9f3ef7e1f507d304ac2ac11a2ad210861079f615": {
+      "firstSix": "Additionally the company has confirmed that",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
+    },
+    "study/96s/sentence/6ade6227610f35115ace@6ade6227610f35115ace32ab1247bf70b3bcea38c6fdfc5f99ac800d8b044884": {
+      "firstSix": "If andexanet is unavailable the results",
+      "locator": "p. 954",
+      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
+      "source": "Harrison 22e"
+    },
+    "study/H311s/row/e31770d8c2daa36499c8@491e228826b25ff698ae0c6fadbc27189f1ce14d78664940032817a3f51a6edc": {
+      "firstSix": "Patients with suspected infection can be",
+      "locator": "p. 2291",
+      "sha256": "3e49d92c688575f0b86bc8b972af290e0e06c993a5dd102572af55432f8373cf",
+      "source": "Harrison 22e"
+    },
+    "study/H311s/sentence/611fa1e9ee90c554bb36@611fa1e9ee90c554bb3697f3b19235c7ce0741de468dac628ca22d1b5045cb06": {
+      "firstSix": "Patients with suspected infection can be",
+      "locator": "p. 2291",
+      "sha256": "3e49d92c688575f0b86bc8b972af290e0e06c993a5dd102572af55432f8373cf",
+      "source": "Harrison 22e"
+    },
+    "study/H311s/sentence/6a2664470e63aa33f5d1@6a2664470e63aa33f5d18422cdb83d9b833d191c7c515d9c3dda3054ec5a2200": {
+      "firstSix": "Patients with suspected infection can be",
+      "locator": "p. 2291",
+      "sha256": "3e49d92c688575f0b86bc8b972af290e0e06c993a5dd102572af55432f8373cf",
+      "source": "Harrison 22e"
+    },
+    "study/H311s/sentence/d608a9195ca8ba2f4d77@d608a9195ca8ba2f4d775ceb0984a831dc4556632246ea73a0916b7793016893": {
+      "firstSix": "Patients with suspected infection can be",
+      "locator": "p. 2291",
+      "sha256": "3e49d92c688575f0b86bc8b972af290e0e06c993a5dd102572af55432f8373cf",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/row/06b4b483ce829a39f9ad@06b4b483ce829a39f9ad5e4f8d62b279ab1150ce68a097376b44656b19ff61be": {
+      "firstSix": "To more rapidly screen patients for",
+      "locator": "p. 2320",
+      "sha256": "08ac02b1ddfe02fa7a3e6a3ad5e33e3234441db9ff9950ab70f94aaae9449483",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/row/092f2ec76d7923460469@35fe3f5f3933738bfe4c75966a2b31d2632ba2746c7b2835b7924339adc2d2de": {
+      "firstSix": "Given that each screening tool has",
+      "locator": "p. 2320",
+      "sha256": "170be134a855d0b8522b915184900012734d007a328483d111c35c96670d9239",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/row/092f2ec76d7923460469@527f6f9142b61229e330ec56cb25ff357ed4edc2dec9754247019200f1236d26": {
+      "firstSix": "To more rapidly screen patients for",
+      "locator": "p. 2320",
+      "sha256": "08ac02b1ddfe02fa7a3e6a3ad5e33e3234441db9ff9950ab70f94aaae9449483",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/sentence/9c250885aeea7e351315@9c250885aeea7e3513155c9d999aab6a54ea3ea2a7d7c85f058408df7f5a973b": {
+      "firstSix": "To more rapidly screen patients for",
+      "locator": "p. 2320",
+      "sha256": "08ac02b1ddfe02fa7a3e6a3ad5e33e3234441db9ff9950ab70f94aaae9449483",
+      "source": "Harrison 22e"
+    },
+    "study/H315s/sentence/e815b095155baa5b8b7b@e815b095155baa5b8b7b8203f75e1b703ecc85506028765a1c83ad27e9d3dba0": {
+      "firstSix": "To more rapidly screen patients for",
+      "locator": "p. 2320",
+      "sha256": "08ac02b1ddfe02fa7a3e6a3ad5e33e3234441db9ff9950ab70f94aaae9449483",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/row/978370c76e117ebb3f8d@5f6a6f354ddbb990d214dddc04fb9d6ed20a0a3902ccc3db43410e59a4c266e1": {
+      "firstSix": "By contrast short-lived or intermittent stiffness",
+      "locator": "p. 2938",
+      "sha256": "eabc6654ad9ac0901cddcd0e7c0ad16b90570c6ca37c92545a53913abb6c9876",
+      "source": "Harrison 22e"
+    },
+    "study/H382s/sentence/12d0567525b87d60ffa9@12d0567525b87d60ffa9489b5c1341759c589b91b4aeb3a3302576fb627dd7f9": {
+      "firstSix": "By contrast short-lived or intermittent stiffness",
+      "locator": "p. 2938",
+      "sha256": "eabc6654ad9ac0901cddcd0e7c0ad16b90570c6ca37c92545a53913abb6c9876",
+      "source": "Harrison 22e"
+    },
+    "study/H436s/row/2605408bdcca6f2aa9a4@0a49f407502a1b8bdd7a77962ed07c721bcf8fd07936f1d3d1e196f5e2ebfb24": {
+      "firstSix": "The EEG shows a generalized slow",
+      "locator": "p. 3410",
+      "sha256": "31dd1713589f0eba592e759dba58250f4e9c03664315b83edf1c98c3645b3dc2",
+      "source": "Harrison 22e"
+    },
+    "study/H436s/row/2605408bdcca6f2aa9a4@39cb934e37568a1f4aba7a5e25e435d5069e8cfe0790d2e656de75964c1a33a6": {
+      "firstSix": "Typical absence seizures are associated with",
+      "locator": "p. 3410",
+      "sha256": "1644f3dccfc65188afc9dc77fc06c5365998778ce9f4edad1accd07bd1c595d4",
+      "source": "Harrison 22e"
+    },
+    "study/H436s/row/2605408bdcca6f2aa9a4@7bc0c350a868d4168c2475988ec4a2c95c1f842e8a32846da0a5d43538b7aeeb": {
+      "firstSix": "The electrophysiologic hallmark of typical absence",
+      "locator": "p. 3410",
+      "sha256": "a5cb3179a716b00b9cf3dea443950207cfbed4b94dd4a73b25c251912cf3ae34",
+      "source": "Harrison 22e"
+    },
+    "study/H439s/sentence/59b50118da91323968c1@59b50118da91323968c1f46365f43ab7ec61a7e89b8350d193422f726180ae1d": {
+      "firstSix": "The oral Xa inhibitors apixaban and",
+      "locator": "p. 3456",
+      "sha256": "92e1e13214ec8421f351f3d39276e1ebe558926974ae65c7206f723448658e7e",
+      "source": "Harrison 22e"
+    },
+    "study/H439s/sentence/f4bf32def28178944d4b@41eef09654e30c4ca7d2fbbea102b732b354f5a91048bae397e5facb9a34e0cb": {
+      "firstSix": "When ICH is associated with thrombocytopenia",
+      "locator": "p. 3456",
+      "sha256": "17c0c5784620692edd6eb70a05958ff7a13c25cd8997ea5c7af30fb6713b690c",
+      "source": "Harrison 22e"
+    },
+    "study/H458s/sentence/dc3d88cb350e1322816b@dc3d88cb350e1322816b31e123e2df6adfb3940416f88fc230f5450c361c7f4c": {
+      "firstSix": "A transient increase in the CSF",
+      "locator": "p. 3619",
+      "sha256": "60283c69a4a65ca9530473d7caddf3ebade26711dfbed042a4d5437d196c9bcb",
+      "source": "Harrison 22e"
+    },
+    "study/articles/sentence/25ca2a5dce7fff036e94@25ca2a5dce7fff036e944738c97366b2b92b7ddc99058e1635ff106e8be5a641": {
+      "firstSix": "Additionally the company has confirmed that",
+      "locator": "section: Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+      "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
+      "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
+    },
+    "study/law/sentence/bda92df0f725ae0e65e0@bda92df0f725ae0e65e0d5b95605e712672758acc0555b5ec61045ddc9888781": {
+      "firstSix": "220 בני65 בישראל 2025 לוח3.18 מקבלי",
+      "locator": "PDF p. 222",
+      "sha256": "4937aaf2551784472c4d8e6ccdd06afa1d3c9ed30b52fc019a5c645436ec58da",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/law/sentence/d1efbec285877004220c@d1efbec285877004220c1afcdd5394532445469a1dd97949f2e4f4963dff073c": {
+      "firstSix": "220 בני65 בישראל 2025 לוח3.18 מקבלי",
+      "locator": "PDF p. 222",
+      "sha256": "4937aaf2551784472c4d8e6ccdd06afa1d3c9ed30b52fc019a5c645436ec58da",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/c5b7ab3bfd91880891f6@0be8ef06f12ff9510c8fcfa22572b247fe1a5c0fca4162f813aca6724c5ca7d0": {
+      "firstSix": "134 בני65 בישר אל 2025 בבחינת",
+      "locator": "PDF p. 136",
+      "sha256": "2c30339d78f689c9dd8dee4cc6a04a41a06e2ab3e7de80881a6aec3225fae4b9",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/c5b7ab3bfd91880891f6@607042afccaef8f611089480ca787ef20111d4995761d87d63ffa266a48fad38": {
+      "firstSix": "שיעור הביקורים לאלף נפש עולה עם",
+      "locator": "PDF p. 135",
+      "sha256": "5aa75e47a3a9603fb47a951a3d3f1a7d9b5297810134b03dfbc1d16379c42ea0",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/c5b7ab3bfd91880891f6@962d825c46a2e2dfab165f5933650c633c0c4f0350b3092715c184e7686d5b55": {
+      "firstSix": "מתוך כלל הביקורים במחלקות לרפואה דחופה",
+      "locator": "PDF p. 135",
+      "sha256": "e811ef1d4f7d08633a1b9d94409735b8ee8cfdc7e960095bb31dd30683586d85",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/c5b7ab3bfd91880891f6@9e40d3f2034490e58e1eed68659687a3c42d23203d0cc9b8994356fb249b508a": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "57 הולכי רגל בני 65 ומעלה",
+      "sha256": "3be68360dc2dbb0f9e70bdad3d7b2bcd82e41dc3b2d33d35344cdb1eef986d82"
+    },
+    "study/laws/row/f0ffc9f3ef06106190c0@3fe5312ca3e62c5b7794e7352be9dd8d76a3f99359b5dfe1b18b9219abb3a324": {
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "locator": "PDF p. 270",
+      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/f0ffc9f3ef06106190c0@5d9a97e91fd4a95e7082fa8a42a433cfb9873964d06119d2a057b04645412d1f": {
+      "firstSix": "220 בני65 בישראל 2025 לוח3.18 מקבלי",
+      "locator": "PDF p. 222",
+      "sha256": "4937aaf2551784472c4d8e6ccdd06afa1d3c9ed30b52fc019a5c645436ec58da",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/f0ffc9f3ef06106190c0@cc7ad10ff11a91111dd8b6ace331cef5fc1f7267481f5a5e90f07fb07673f6a9": {
+      "firstSix": "בסוף שנת2023 שהו1.7 מבני65 במוסד לטיפול",
+      "locator": "PDF p. 270",
+      "sha256": "c1d212fa27c515fdd6666546819c3bb89dd2e4cdd31ac6dde37f55afd37d821d",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/f0ffc9f3ef06106190c0@d5cbf6073ab0a617a971664ab65b84fae8034d9f51e1dac75b8174ad1b73b03e": {
+      "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
+      "locator": "PDF p. 134",
+      "sha256": "910a44fabad25b400f8b3d1a6f4c8258591a090b5d6e233bc4491864eed1f421",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/row/f0ffc9f3ef06106190c0@d8663da0cd6cc9bbf6d801dbc0eaffefd90c0a0ddf1f5a19a39bbe744dd5b9f9": {
+      "firstSix": "שיעור המוגבלים בביצוע פעולות אלו עולה",
+      "locator": "PDF p. 134",
+      "sha256": "e55e0dd185c0cdd812cb62e5b8fe29d23cd285381a630c08812412def58e3f93",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/sentence/12c78deed5d7df29b8be@12c78deed5d7df29b8be4e9acacbbb2ec3e072bb603f8770776c268c435831a5": {
+      "firstSix": "220 בני65 בישראל 2025 לוח3.18 מקבלי",
+      "locator": "PDF p. 222",
+      "sha256": "4937aaf2551784472c4d8e6ccdd06afa1d3c9ed30b52fc019a5c645436ec58da",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/sentence/99f7c21c5a8bd1901a3d@99f7c21c5a8bd1901a3dbf9e1783b27dddd7007b0cdc94b40ed36e898f55b408": {
+      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
+      "locator": "PDF p. 288",
+      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "study/laws/sentence/da876b504ed3e2479f71@da876b504ed3e2479f71108ba975fccac7a8c5db24e6042c6cd1c471edbe92d2": {
+      "firstSix": "בקרב בני85 אחוז זה גבוה יותר",
+      "locator": "PDF p. 270",
+      "sha256": "c0f44c7e341761d81b856ed68967e170a6dd42bf561a6bf1c2d0b8030c55ea98",
+      "source": "law/shnaton-2025.pdf"
     }
   },
   "corrections": {
@@ -304281,8 +304666,8 @@
       "issue": "numbers-n1#106"
     },
     "study/46s": {
-      "change": "ec9b3cecf735fc27007485fae88aff2203644c8b05b1b613f71ee3359e6b0562",
-      "issue": "numbers-n1#31/107/109"
+      "change": "f5cb670333437ecbe26241840c22589a0053ad3a720c3bd6203318856185f5ba",
+      "issue": "fix-agy-2412/46s"
     },
     "study/49s": {
       "issue": "hazzard-study#ch49",
@@ -304293,8 +304678,8 @@
       "change": "7bcf427ff6d409390460f2df075c7f9fcebaec3189b17d7be2af55e64754758a"
     },
     "study/55s": {
-      "issue": "agy-area6#1-2",
-      "change": "c382ff1d628a501c74ac707b4229795e6cd6bc85b165f8a14930740458583b4f"
+      "change": "9230202c819bb9bdcbf7be4f828fb9243b01e2216bb19408711b10819725fc30",
+      "issue": "fix-agy-2412/55s"
     },
     "study/58s": {
       "change": "29eaf292ca39c2604c8501b2bd6f338f33a6adc6969ac3f16810cf52f1330786",
@@ -304385,8 +304770,8 @@
       "change": "91b907e25bdebff70553e8ff942269919da7727163579021f8d8920c0cb7c438"
     },
     "study/H436s": {
-      "issue": "r2-pg8#96",
-      "change": "5adb1236680d73ec009fba6910f0900c9aabdf426489ef9d6cd41193bb651134"
+      "change": "d55ad6991228d3b38fce85c7a5273bc437658feaec22242fc34bc638c92e1215",
+      "issue": "fix-agy-2412/H436s"
     },
     "study/H459s": {
       "change": "ad49e4dd97adb70ce83a7dacf31c88512f589d1e115558935089f22d28ce9acd",
@@ -304401,8 +304786,8 @@
       "issue": "numbers-n1#11/12/92/159/160"
     },
     "study/laws": {
-      "issue": "r4-guide#164",
-      "change": "5357e5a1648ae2a47131f4afa4c45058106eb78e2f2bd7afd149294dee411bff"
+      "change": "9ddcb96bb0ffb4e815795fa01bd75b7e1115329ed09930b50661e55f0ab0408a",
+      "issue": "fix-agy-2412/laws"
     },
     "flashcard/ch101-study-recall-7": {
       "change": "b601b26148e204e4d81f97d07322d924b7e8b3d380b708844f1e2934429b8c03",
@@ -304517,8 +304902,8 @@
       "issue": "numbers-n2#120"
     },
     "flashcard/ch77-study-recall-13": {
-      "change": "3efb9daba71cd736cd6331df7b5437b40f46e7e76355e6ddd7816eeba675cceb",
-      "issue": "numbers-n2#123"
+      "change": "596773cfb74b8d5372e5a5147b7b81476b73565844990b59b7bd73f959162e61",
+      "issue": "fix-agy-2412/ch77-study-recall-13"
     },
     "flashcard/ch77-study-recall-15": {
       "change": "7c16b8d005e404f1a87bb759e60e068e61de13f3c87b1be9d015c6824286abfd",
@@ -304561,20 +304946,20 @@
       "issue": "numbers-n2#64"
     },
     "study/101s": {
-      "issue": "hazzard-study#ch101",
-      "change": "91186bfa2496730a3f89175d2384eed5db1e187c21b5985b029206dec80938d2"
+      "change": "46b2cae792291098fd82614d104e5ddc0b76c54af8e9264ef85ec0b4072eab52",
+      "issue": "fix-agy-2412/101s"
     },
     "study/104s": {
-      "issue": "hazzard-study#ch104",
-      "change": "7c95d871e0c7c40b00377b83c396ee8728a6e2efc893174ed7699e752da6954d"
+      "change": "c73f632143cf58885f86522c8bd344afff518b7dea0001e4e98f03145e8927e9",
+      "issue": "fix-agy-2412/104s"
     },
     "study/107s": {
       "issue": "hazzard-study#ch107",
       "change": "57f3c4dfcaf1c155207ae1893266569cfb836403dc333c1bea50f76ccebabb6b"
     },
     "study/11s": {
-      "issue": "agystudy-6/ch11-screening-vaccine-timing-counseling",
-      "change": "459f30bedba76cc1bc5fe78d8569b85f931eb749b4c3d738f08a047cc39d4b10"
+      "change": "33bb833ee1e6c445ad4aab5f165cc15e46b568cfc589953bf4ad103da3a4cddf",
+      "issue": "fix-agy-2412/11s"
     },
     "study/14s": {
       "change": "c820f52862d694718824a5122b5d559a432b1ca43b0a51bcf6f47ed66a45941a",
@@ -304645,8 +305030,8 @@
       "change": "93cce9282d2fd2676ae5a994357abac43f3be7ed9f306baa556a5e1adc6d0021"
     },
     "study/68s": {
-      "issue": "hazzard-study#ch68",
-      "change": "f9df12ad85820f7c5671beb3dd8e415e975cc053986cc8f7302ca82d6e97bcae"
+      "change": "9cdc509b66f8f495e646d8faacab1cb3701781b8f51f05f1c734ae45d7c17aeb",
+      "issue": "fix-agy-2412/68s"
     },
     "study/71s": {
       "issue": "r5-held/follow#3",
@@ -304657,16 +305042,16 @@
       "change": "2dd69547a67c5e0d1cc33ba8b4316b5637607f9648011cd70de4f10ccfc4ce04"
     },
     "study/77s": {
-      "issue": "hazzard-study#ch77",
-      "change": "cb3fe8d8f3c002d4010b94b198d02c73734be75d57f67ba79b82d99840025a1b"
+      "change": "efcc1a70b6d30859f8e949cf215ada170de3cff986e60e6d87cd16af22d6f3ef",
+      "issue": "fix-agy-2412/77s"
     },
     "study/80s": {
       "change": "2456b64e676702847ad3743532d2fb13d11d0bb420a7e15d81666445362b8e0a",
       "issue": "numbers-n2#57/125/126"
     },
     "study/83s": {
-      "issue": "hazzard-study#ch83",
-      "change": "aa0b1d448c68a1464cdb15d6b2092c307aee423659286beb7da989e8424a3feb"
+      "change": "306a9f2a3bd18bc8a2299ffbf38b5e63c8e26a747db2c0ab76143118257789a9",
+      "issue": "fix-agy-2412/83s"
     },
     "study/86s": {
       "issue": "hazzard-study#ch86",
@@ -304681,8 +305066,8 @@
       "change": "8f4ab535d2d92d2afc2947c3cca4d600be5ab05f933822529fb24f09b8082855"
     },
     "study/95s": {
-      "issue": "hazzard-study#ch95",
-      "change": "d291ebcd4450943f43745c9f8ac61b8afe5257b4b312ac60e0b4c7e2d1a12b7c"
+      "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
+      "issue": "fix-agy-2412/95s"
     },
     "study/98s": {
       "issue": "r4-guide#152/r4-guide#153/r4-guide#154",
@@ -304705,16 +305090,16 @@
       "change": "f56e9efd81079e6da9f4bcb6e447cddba5ec99784e9a9daa5d2ffc14c773ae9d"
     },
     "study/H315s": {
-      "issue": "r4-guide#49",
-      "change": "315f79ac220f3231eb925477249de5b61a4560abfa906b6eaef1ea79c10ba8ab"
+      "change": "0dc1e99d9db20aa453bfa03bc336ab485b477a4ff44c6f5ae3e1ca8cdadfcba9",
+      "issue": "fix-agy-2412/H315s"
     },
     "study/H355s": {
       "issue": "r4-guide#65",
       "change": "77788de60542b7753a1ff98c755a730fc4a60a7346b340e3b5051acbbef3afa9"
     },
     "study/H382s": {
-      "issue": "r5-held/A6",
-      "change": "27d0029d8fc83f8af355442cf9fa39593bd8b4a6d7f0d6ede1a35375f66a3f08"
+      "change": "c9540739ba5a24502b285f097aaeb7b6d0fb73084dff926f262cec8fa56f7b5d",
+      "issue": "fix-agy-2412/H382s"
     },
     "study/H40s": {
       "change": "43a37b243a93ed9a087f281048acaf1d59212cc83ebdb473d32734843b200719",
@@ -305005,8 +305390,8 @@
       "change": "889193e612f01fb7b16574de9e35ac0a3cff83fd3eb6c7115d71d608f959a041"
     },
     "study/36s": {
-      "issue": "hazzard-study#ch36",
-      "change": "ace87063f4fc776fa82cf6646344c008d99622fb0e518b7dbfd421e8b1bb0b3f"
+      "change": "e9de69131cad1d512501e1a7a5b0e33502b3aa96b61205f49a53b7cff60c8299",
+      "issue": "fix-agy-2412/36s"
     },
     "study/42s": {
       "change": "6177f67036bae2b57ceae41bf3d345866c9d12fa0fcecb122434972cb43e62d8",
@@ -305045,8 +305430,8 @@
       "change": "1901b790ad9016e75acf87361015edad18b50da4e45068bce848007f075525bd"
     },
     "study/81s": {
-      "issue": "hazzard-study#ch81",
-      "change": "fa6919e4ed3a9563af9302f916ccb263b52c9716321d1e3779a158979a5a4991"
+      "change": "001f61ea1038aa3423cd0227886b2073d3a90c504d2d422b7ec8242486959bd9",
+      "issue": "fix-agy-2412/81s"
     },
     "study/84s": {
       "issue": "hazzard-study#ch84",
@@ -305061,12 +305446,12 @@
       "change": "d7bf30e8c5826a2c928f6d9f46540a7909d7ec4cc7926c688d86af3c2fdc6a4f"
     },
     "study/93s": {
-      "issue": "hazzard-study#ch93",
-      "change": "f9098334c39b5bc5e02669bbc7e30a5f556ee65dade6db487866ce6a4430747c"
+      "change": "6b0654e0e21ec2858a3ab57c34df319d80d6d401341facc383d96be5d8b8b15c",
+      "issue": "fix-agy-2412/93s"
     },
     "study/96s": {
-      "change": "f3073b57c94f6b291630724b39d91f69d897f0bd948362c83999102b73233094",
-      "issue": "numbers-n3#141/142/143/144/145/146/147/148"
+      "change": "45252dc77b4a9dbe38bcf4aa2832f6637a6fc8e82ef6b834cd88acd3f388ae4b",
+      "issue": "fix-agy-2412/96s"
     },
     "study/99s": {
       "change": "ddbacf1a1df823d898b9621cd02441b7aa7555bee3b8a1365b980ce6a9c37db4",
@@ -305117,8 +305502,8 @@
       "issue": "numbers-n3#198/199/200/201"
     },
     "study/H458s": {
-      "issue": "r4-guide#162",
-      "change": "a3782020278a04ff7069597b2c680676bc6f1436e329fdbc055df783cc5b9fd2"
+      "change": "5fcfee480bcb37d5d8304715a0691e7a091ec113f84ec17aabbcfb53e5860796",
+      "issue": "fix-agy-2412/H458s"
     },
     "study/H49s": {
       "issue": "r2-pg1#87/88",
@@ -305205,8 +305590,8 @@
       "change": "787366c3e4ac280d762c8f27c8e7f3edb3e2651724d9f7414bac61d3478123d2"
     },
     "flashcard/ch30-uremic-smear": {
-      "issue": "r2-fc#98/99",
-      "change": "35111c84e7919e0e3740f01a040910e7d5dca01ae60b60c44521f11b22a2992d"
+      "change": "5a43842a34278d94e396ecc9e2d1f1744c563b61702710e7ab0f4ea80a130745",
+      "issue": "fix-agy-2412/ch30-uremic-smear"
     },
     "flashcard/ch31-fatigable-chewing": {
       "issue": "r2-fc#75",
@@ -305429,8 +305814,8 @@
       "change": "345f898e373ae28263af599741be46c9ebb511cce955ed6e1fbb671bcf049060"
     },
     "flashcard/ch59-hospice-criteria": {
-      "issue": "r2-fc#10/r2fix3",
-      "change": "788d6546d7adcab7911f2452a18247e1a61debc9c1745f84d82501b38aba05e8"
+      "change": "d6677fe968b9cfec652e3808343524962d470a46d60ac00351e3011692525b09",
+      "issue": "fix-agy-2412/ch59-hospice-criteria"
     },
     "flashcard/ch60-lithium-thiazide": {
       "issue": "r2-fc#92",
@@ -305561,8 +305946,8 @@
       "change": "6a8d8828c8e56aae77ce6727c9dcb5525f8150d8681e43278fb9891738d85fe3"
     },
     "flashcard/ch79-post-infarction": {
-      "issue": "r2-fc#85",
-      "change": "da4851cdcc6a639d62ba80d694b648a1b4ead17e22cace166e9beb5aaaae818a"
+      "change": "c054da06253b06584496de028461520ff9768be85644f2cc6ce10ff34cc6dfea",
+      "issue": "fix-agy-2412/ch79-post-infarction"
     },
     "flashcard/ch79-sprint-eligibility": {
       "issue": "r2-fc#88",
@@ -305641,8 +306026,8 @@
       "change": "d0f8c3332ad6f183298329b43f62a9ec72847142c73f6a1eeca0ed3a7175d2ca"
     },
     "flashcard/ch93-study-7": {
-      "issue": "r2-fc#149",
-      "change": "c171ed7bcf149cd0013204b001505e1e3dc1ba9ac1284fe2bc58c06102d23650"
+      "change": "eecd1ac98b3e465184e728c9361613d6471cec8fd0eefda1594e74643a54b284",
+      "issue": "fix-agy-2412/ch93-study-7"
     },
     "flashcard/ch93-study-8": {
       "issue": "r2-fc#1",
@@ -305733,8 +306118,8 @@
       "change": "e9f9ea037e761b40dbd1daac6eab06e1974056517d47cc1aefd4cacf53e34172"
     },
     "flashcard/ch99-focal-neuropathy": {
-      "issue": "r2-fc#22",
-      "change": "d66cdffebc73483d88f8355b626edfac471d48fac791168f20c94be9a288b1fe"
+      "change": "84700af371f73fd629fcff4afd8da65bf96a2231f87420f71bf00ba7ed28eaa9",
+      "issue": "fix-agy-2412/ch99-focal-neuropathy"
     },
     "flashcard/ch99-healthy-ada2020": {
       "issue": "r2-fc#20",
@@ -305953,8 +306338,8 @@
       "change": "4f0d16f664fbe3c58bea1878ffcd009586ed9ddab4b783a958fe9e327fa39148"
     },
     "study/64s": {
-      "issue": "hazzard-study#ch64",
-      "change": "c8ad52fb5476f896c444e4acf30d5478f5b6352bd8b2924662b315a66d3be82b"
+      "change": "fd9c2f151b25c86d6fdaa472dc8ed9bb09ab2edef193eaf097301c302bcd83ee",
+      "issue": "fix-agy-2412/64s"
     },
     "study/H55s": {
       "change": "d615cfbdc054e23508a664ee3b33ff4b1e4fe28e5481f0b503f50940231c1c7f",
@@ -306125,8 +306510,8 @@
       "change": "1585ce1651d8c667977ff1c3d82a113f62ec98be7b8b0f94852053e8312746c9"
     },
     "study/H311s": {
-      "issue": "r4-guide#92",
-      "change": "42ef4e77216ea7246d7f48e2f309f4a37e2b145c751eb15ff43bd731ba7ab3fa"
+      "change": "d3508f3251a41e31ea5569dc0729fd36a73d070df44d6a67604faa495b618a64",
+      "issue": "fix-agy-2412/H311s"
     },
     "flashcard/ch1-study-6": {
       "issue": "r4-minor#51",
@@ -306201,8 +306586,8 @@
       "change": "cce2bb0864f7426de599490a50506ec42afc496c1c3e5a0a45652905ca1b68fb"
     },
     "study/H439s": {
-      "issue": "r2-pg8#88/89",
-      "change": "16567648196be4d79cbc8eeee68c2ff50ab7946850ac9c036e6064f47a884a58"
+      "change": "6772d7ba9f5c3f22ba4fd7efda1946eebe34f96c5b7cb3c6d14984d66ece20e6",
+      "issue": "fix-agy-2412/H439s"
     },
     "flashcard/ch62-study-clinical-dwi": {
       "issue": "r2-pg9#29",
@@ -306953,8 +307338,8 @@
       "change": "8bf624335ef7c4372dfd0ba1c172f0fedbbf3bb0c59184a53b3d2a6fad2a2b2f"
     },
     "study/articles": {
-      "issue": "srccheck#P1-B19-ch439-andexanet",
-      "change": "dcc795407ff87febee5e569108f1a1b3199c1eb3d65fe293771bd1455253da7e"
+      "change": "72746044cbb39997fec0d899acc53cd74ba902190087cb1186acfb6c9a379fa1",
+      "issue": "fix-agy-2412/articles"
     },
     "study/40s": {
       "issue": "hazzard-study#ch40",
@@ -307069,16 +307454,16 @@
       "change": "7a9ddc11a96c961f485ec107c5b923d48a06697ee55a23944435c8a9e7561542"
     },
     "study/29s": {
-      "issue": "hazzard-study#ch29",
-      "change": "fbf9a4d70bdca691809067d294668dd4e6dc66a9e2d298e96b7c9b1aea256f1a"
+      "change": "09e78f203e984138910209983fab0d229fd45eb50ccfc07b8222beeae90c72be",
+      "issue": "fix-agy-2412/29s"
     },
     "study/9s": {
       "issue": "hazzard-study#ch9",
       "change": "9b89773034126cfb4078b3616ddb6c891d646e921466e8b8bec24bebfa500360"
     },
     "study/72s": {
-      "issue": "hazzard-study#ch72",
-      "change": "eb383a4e02086a85540cc315e34ee827390605689e264e8ac0d93f13a5e9f0d3"
+      "change": "63e13491be49bbccd7b9fef64818d932c66fe15e25a318e0096e48feaf4306f0",
+      "issue": "fix-agy-2412/72s"
     },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a": {
       "issue": "meaning-meaning-b14-mcq-0798a3cfc1e1166c2c6e7d8a",
@@ -310257,8 +310642,8 @@
       "change": "b41dee286083f3a209d76458600bf4ecd071b003191b9afdaece395b93d4b751"
     },
     "flashcard/ch51-study-recall-1": {
-      "issue": "r5-held.flashcard.ch51-study-recall-1",
-      "change": "43ca45d713084a099b510d2445ad589b38e93e3423e0e47b0c7abf624f14b4ef"
+      "change": "96e58e74fa80638ebeb29a1c739bf4fb84394cbf1c8407975c1c779ed2ca038f",
+      "issue": "fix-agy-2412/ch51-study-recall-1"
     },
     "flashcard/ch51-study-recall-14": {
       "issue": "r5-held.flashcard.ch51-study-recall-14",
@@ -313661,8 +314046,8 @@
       "issue": "blocks-2412/mcq-b057a2ce63d661c48b469edf"
     },
     "study/law": {
-      "issue": "srccheck#P1-A11-driving-form-foot-drop",
-      "change": "ea775233a263c2e3131c3054d64bf37be71c7662338ec408d7dc5ca00f934964"
+      "change": "036554b69253f88e589601de5b7c72fd43a3cf96571bafb1169e8865ccf8ccf9",
+      "issue": "fix-agy-2412/law"
     },
     "question/mcq-018b194a17841693760716bc": {
       "issue": "lane-A/over-coverage-later",
@@ -330427,6 +330812,50 @@
     "question/mcq-f6c1d45922e1027bb5ab4324": {
       "change": "8ca121e8f89050a7778dc7fec8a2f25bde63b9cc515c041ca23b35038618f7d0",
       "issue": "blocks-2412/mcq-f6c1d45922e1027bb5ab4324"
+    },
+    "flashcard/ch26-oxygen-driving": {
+      "change": "fce68806d7cc827184f1e85b6d53c98789efa5761f28fbdb22d94ec33cb6b76b",
+      "issue": "fix-agy-2412/ch26-oxygen-driving"
+    },
+    "flashcard/ch30-study-2": {
+      "change": "083d00f783cf6611c9c8d98e8448a420fa104bd8044ea2279978c24791c43566",
+      "issue": "fix-agy-2412/ch30-study-2"
+    },
+    "flashcard/ch33-study-12": {
+      "change": "5c4c38c810053bf369422e2e8b6f8a42ccab652ada7ff71cf433f658a060f1d6",
+      "issue": "fix-agy-2412/ch33-study-12"
+    },
+    "flashcard/ch33-study-7": {
+      "change": "8919d37cc42b4519132e138d4075bbbd135b4ce51b5f06a977fa1b98b4a18e3a",
+      "issue": "fix-agy-2412/ch33-study-7"
+    },
+    "flashcard/ch33-study-9": {
+      "change": "b2bde239c4de052aceb5b8f1c833a27e0d229aa60b86aec0016cad38ca892e84",
+      "issue": "fix-agy-2412/ch33-study-9"
+    },
+    "flashcard/ch47-study-recall-15": {
+      "change": "ea165ade5718160c5fa9a1fbc954258929b6c446feb4972b7a696fa2d4d121c5",
+      "issue": "fix-agy-2412/ch47-study-recall-15"
+    },
+    "flashcard/ch47-study-recall-6": {
+      "change": "c582c88bedcfbd6bb46b49a98c51608b17e458fa366a548a6f50d98f81260465",
+      "issue": "fix-agy-2412/ch47-study-recall-6"
+    },
+    "flashcard/ch47-study-recall-8": {
+      "change": "d460d864990be447de5e2a6702f747ad52f038d7655a4ae1f1b1e7ddb1e33e82",
+      "issue": "fix-agy-2412/ch47-study-recall-8"
+    },
+    "flashcard/ch83-aging-fev1": {
+      "change": "9605d555c14857d4e7ea9df76acbfdd74b9cbcef8e4a95a942af57037f101862",
+      "issue": "fix-agy-2412/ch83-aging-fev1"
+    },
+    "flashcard/ch83-uremic-burr-cells": {
+      "change": "e9c73291d99a1f56a476d9d93f72e9b74134e0b4c63493debebbff6afe60fadd",
+      "issue": "fix-agy-2412/ch83-uremic-burr-cells"
+    },
+    "flashcard/ch83-vitamin-c-oxalate": {
+      "change": "8c76a85a18fcd1d7fa1e5957b9f06de3d11f4f282038ef94b93194c3cfeecc43",
+      "issue": "fix-agy-2412/ch83-vitamin-c-oxalate"
     }
   }
 }

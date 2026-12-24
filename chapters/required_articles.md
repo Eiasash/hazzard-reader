@@ -184,7 +184,7 @@ The clinical distinction matters because a premature diagnosis can cause psychol
 
 **Exam trap:** A cognitively normal 72-year-old with positive CSF p-tau is **not** presymptomatic AD under IWG 2024 — even combined amyloid + fluid p-tau (`T1`) carries only modest progression risk (HR 1.08–1.31) and stays in **asymptomatic at risk**. Likewise, combined amyloid + unstratified tau-PET positivity yields 35% progression at 7 years; only **neocortical** tau-PET spread (with amyloid PET+) or near-deterministic genetics qualifies as presymptomatic AD.
 
-<p class="section-sources">Sources: Dubois et al., International Working Group (JAMA Neurol, Nov 1, 2024; doi:10.1001/jamaneurol.2024.3770, pp. E1–E5, Box, Table)</p>
+<p class="section-sources">Sources: Dubois et al., International Working Group (JAMA Neurol. 2024;81(12):1304–1311; doi:10.1001/jamaneurol.2024.3770, Box, Table)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-892f3ac99385c931f627310d">Asked 1x · 2026</a></p>
 
 ## Alzheimer's Association 2024: revised criteria for AD diagnosis and staging

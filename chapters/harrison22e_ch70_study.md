@@ -100,7 +100,7 @@ Splenectomy is infrequently performed purely for diagnosis (**10%** in a tertiar
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-ec6a8c1e79c5bc694523e012"><span>May 2024 Basic Q110</span> Characteristic blood finding in splenomegaly with hypersplenism (thrombocytopenia) (p. 480)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-798e5135a26163ef6dffd071"><span>May 2024 Basic Q119</span> Polymicrobial infections and non-viral profile after splenectomy (p. 482)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a81ff753d6439a0b7f790cde"><span>June 2023 Basic Q135</span> Pneumococcal sepsis mortality (&gt;50%) and penicillin prophylaxis after splenectomy (p. 482)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-87c5d11e0e2b84e2"><span>Harrison Review</span> Dominant node ≥2 cm as the non-benign feature in young-adult cervical adenopathy</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-87c5d11e0e2b84e2"><span>Harrison Review</span> Prioritizing biopsy of a suspicious tongue-base mucosal lesion over node excision in cervical adenopathy (pp. 476–478)</a></p>
 
 <details class="study-self-check" data-check-key="h70:recall-1"><summary>When is fine-needle aspiration (FNA) acceptable in lymphadenopathy, and when are glucocorticoids allowed?</summary>
 

@@ -114,7 +114,7 @@ Older adults with chronic or subacute progressive neuropathy require targeted sc
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b002fbac7995c3f45565f22f"><span>May 2024 Q96</span> Therapy that is NOT indicated in Guillain-Barré syndrome (p. 3621)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b68785058ba8da505dadd1b0"><span>June 2023 Q78</span> Early immunotherapy to shorten GBS and reduce permanent paralysis (pp. 3620–3621)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-10e5cafe28b49b48"><span>Harrison Review</span> Evidence-based principles of first-line GBS immunotherapy</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fc7ee585337cd8f9"><span>Harrison Review</span> Most common antecedent event in acute ascending areflexic paralysis</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-fc7ee585337cd8f9"><span>Harrison Review</span> Intensive care transfer for weak cough and FVC 19 mL/kg in Guillain-Barré syndrome (pp. 3620–3622)</a></p>
 
 <details class="study-self-check" data-check-key="h458:recall-1"><summary>When is brief retreatment with IVIg or PLEX appropriate in GBS, and when is it NOT?</summary>
 
@@ -124,7 +124,7 @@ Older adults with chronic or subacute progressive neuropathy require targeted sc
 
 <details class="study-self-check" data-check-key="h458:recall-2"><summary>Which clinical and CSF features argue against GBS and point toward spinal cord disease or an infectious mimic?</summary>
 
-<strong>Fever or constitutional symptoms at onset, a sensory level, or early prominent bladder dysfunction</strong> point to acute myelopathy or another mimic, and <strong>sustained CSF pleocytosis</strong> (≥50 WBC/μL) should prompt evaluation for viral/acute flaccid myelitis, HIV, lymphoma/leukemia, Lyme/CMV polyradiculitis, or neurosarcoidosis. (Harrison 22e, pp. 3617, 3619, 3621)
+<strong>Fever or constitutional symptoms at onset, a sensory level, or early prominent bladder dysfunction</strong> point to acute myelopathy or another mimic, and <strong>sustained CSF pleocytosis</strong> (beyond an occasional transient 10–100 WBC/μL rise, or exceeding the Brighton mononuclear cutoff) should prompt evaluation for viral/acute flaccid myelitis, HIV, lymphoma/leukemia, Lyme/CMV polyradiculitis, or neurosarcoidosis. <span class="study-source-link">(Harrison 22e, pp. 3617, 3619, 3621)</span>
 
 </details>
 

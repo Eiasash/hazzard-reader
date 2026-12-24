@@ -160,12 +160,12 @@ Established ischemic stroke risk factors include older age, prior stroke/TIA, **
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-08ad58cb588514eb5cb52bcb"><span>June 2026 Basic Q107</span> Recurrent ischemic strokes with thrombocytopenia suggesting antiphospholipid syndrome (pp. 3444, 3447)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c659381a9b8442881efcb5a1"><span>June 2022 Q91</span> Estimating 3-month stroke risk after TIA using the ABCD² score (p. 3448)</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f02561652cd7ef26"><span>Harrison Review</span> Ischemic stroke risk factors: HDL cholesterol exception</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d8a6151f2c5974b1"><span>Harrison Review</span> Immediate brain CT after clinical diagnosis of acute stroke</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ee18924ce97fbc27"><span>Harrison Review</span> Choosing apixaban for nonvalvular atrial fibrillation with CHA₂DS₂-VASc ≥2</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-772025bc6c8e9c0e"><span>Harrison Review</span> Contraindications to IV rtPA: sustained BP >185/110 mmHg</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-f02561652cd7ef26"><span>Harrison Review</span> High-intensity atorvastatin 80 mg for secondary prevention after atherosclerotic ischemic stroke (pp. 3448–3451)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-d8a6151f2c5974b1"><span>Harrison Review</span> Intravenous tenecteplase before thrombectomy transfer in acute proximal MCA occlusion (pp. 3440–3443)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-ee18924ce97fbc27"><span>Harrison Review</span> Single antiplatelet therapy for embolic-appearing stroke in sinus rhythm without atrial fibrillation (pp. 3450–3451)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-772025bc6c8e9c0e"><span>Harrison Review</span> Urgent mechanical thrombectomy in late-window wake-up proximal MCA stroke with salvageable tissue (pp. 3440–3443)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=pq-7d1df097e94f106b"><span>Harrison Review</span> Only antiplatelet agent proven effective in acute ischemic stroke</a></p>
-<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e8164a43dc17f9e4"><span>Harrison Review</span> Duration of aspirin's irreversible antiplatelet effect (8 days)</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=pq-e8164a43dc17f9e4"><span>Harrison Review</span> Dual antiplatelet therapy for severe symptomatic intracranial MCA atherosclerosis (pp. 3449–3452)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4810ef5eef58ab84ed1ebf5f"><span>Practice</span> Timing and choice of carotid endarterectomy in a 77-year-old with symptomatic 80% ICA stenosis</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-928f33cda63679f2aa421526"><span>Practice</span> Lowering BP below 185/110 mmHg before acute IV thrombolysis</a></p>
 

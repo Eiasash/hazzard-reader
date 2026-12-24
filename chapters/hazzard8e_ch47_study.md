@@ -307,7 +307,7 @@ Table 47-9 (p. 709): first treatments for each type of incontinence.
 
 <details class="study-self-check" data-check-key="47s:recall-6"><summary>How do ACE inhibitors, cholinesterase inhibitors, and antimuscarinics each worsen urinary continence?</summary>
 
-<strong>ACE inhibitors: cough stress leakage; cholinesterase inhibitors: urgency; antimuscarinics: retention.</strong> Switch ACE inhibitors; cholinergic detrusor tone causes urgency; BPH increases overflow and stool impaction. (<a href="?chapter=47#p702">p. 702</a>)
+<strong>ACE inhibitors: cough stress leakage; cholinesterase inhibitors: urgency; antimuscarinics: retention.</strong> Switch ACE inhibitors; cholinergic detrusor tone causes urgency; BPH increases overflow and stool impaction. [<a href="?chapter=47#p703">p. 703</a>]
 
 </details>
 
@@ -319,7 +319,7 @@ Table 47-9 (p. 709): first treatments for each type of incontinence.
 
 <details class="study-self-check" data-check-key="47s:recall-8"><summary>What are the postvoid residual (PVR) interpretation cutoffs and key specialist referral criteria?</summary>
 
-<strong>PVR &lt;100 mL adequate, 100–200 symptom-guided, &gt;200 abnormal.</strong> Refer: ≥200, difficult 14-Fr catheter, noninfectious ≥3 RBC/HPF, ≥2 UTIs/12mo, surgery/radiation 6–12mo, prolapse, prostate cancer, failed therapy. (<a href="?chapter=47#p707">p. 707</a>)
+<strong>PVR &lt;100 mL adequate, 100–200 symptom-guided, &gt;200 abnormal.</strong> Refer: ≥200, difficult 14-Fr catheter, noninfectious ≥3 RBC/HPF, ≥2 UTIs/12mo, surgery/radiation 6–12mo, prolapse, prostate cancer, failed therapy. [<a href="?chapter=47#p707">pp. 707–708</a>]
 
 </details>
 
@@ -361,7 +361,7 @@ Table 47-9 (p. 709): first treatments for each type of incontinence.
 
 <details class="study-self-check" data-check-key="47s:recall-15"><summary>What are the targets for intermittent catheterization, the removal interval for an external penile clamp, and the key behavioral rule for fecal incontinence in dependent patients?</summary>
 
-<strong>Catheterize 2–4+ times/day (&lt;300–400 mL), unclamp q2h, toilet after meals.</strong> Postprandial toileting uses the gastrocolic reflex (fecal UI affects 30%–50% of institutionalized frequent-UI residents). (<a href="?chapter=47#p715">p. 715</a>)
+<strong>Catheterize 2–4+ times/day (&lt;300–400 mL), unclamp q2h, toilet after meals.</strong> Postprandial toileting uses the gastrocolic reflex (fecal UI affects 30%–50% of institutionalized frequent-UI residents). [<a href="?chapter=47#p715">pp. 715–717</a>]
 
 </details>
 

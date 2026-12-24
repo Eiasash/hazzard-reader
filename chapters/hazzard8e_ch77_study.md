@@ -341,7 +341,7 @@ Under Beers guidance, avoid starting warfarin in NVAF when DOACs are feasible. C
 
 ### Reversal, occlusion, and occult AF
 
-Reverse dabigatran with **idarucizumab**, hemodialysis, or prothrombin complex concentrate (PCC). For factor Xa inhibitors, use 4-factor PCC (25–50 units/kg) or activated PCC. Andexanet alfa was withdrawn in December 2025 following serious thromboembolic events.
+Reverse dabigatran with **idarucizumab**, hemodialysis, or prothrombin complex concentrate (PCC). For factor Xa inhibitors, use andexanet alfa for life-threatening bleeds or four-factor PCC (25–50 units/kg) if unavailable (or activated PCC). AstraZeneca ended US commercial sales of andexanet alfa on December 22, 2025 following serious thromboembolic events, while Ondexxya remains authorized in the European Union.
 
 For patients who cannot take long-term OAC but can tolerate short-term warfarin, the **Watchman** left atrial appendage occlusion (LAAO) device is an option. Its protocol gives warfarin (INR 2–3) for 45 days until transesophageal echocardiography (TEE) confirms closure. Give aspirin plus clopidogrel for 6 months afterward, then lifelong aspirin. Surgical left atrial appendage (LAA) ligation can accompany cardiac surgery.
 
@@ -551,7 +551,7 @@ Age alone should not bar an ICD, though octogenarian survival data remain limite
 
 <details class="study-self-check" data-check-key="77s:recall-13"><summary>Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?</summary>
 
-<strong>Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding.</strong> Andexxa sales ended in December 2025 for safety. Use 4-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. <a href="?chapter=77#p1202">1202</a>, <a href="?chapter=77#p1205">1205</a>]
+<strong>Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding.</strong> US commercial sales of Andexxa ended December 22, 2025 for thromboembolic risk (Ondexxya remains EU-authorized). Use andexanet alfa where available or four-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. <a href="?chapter=77#p1202">1202</a>, <a href="?chapter=77#p1205">1205</a>]
 
 </details>
 

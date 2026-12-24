@@ -167,7 +167,7 @@ Antiviral agents speed lesion healing. Also consider syphilis, autoimmune or bli
 
 ### Vulvar neoplasia
 
-Vulvar carcinoma represents under 5% of female genital tract cancers. Average age at diagnosis is 68.7 years, with 70% occurring after age 60. SCC accounts for **90%** of cases and commonly presents as vulvar burning or pruritus.
+Vulvar carcinoma represents under 5% of female genital tract cancers. It predominantly affects older women, with most diagnoses occurring after age 60. SCC accounts for **90%** of cases and commonly presents as vulvar burning or pruritus.
 
 VIN refers only to high-grade precursors along two pathways. Human papillomavirus (HPV)-associated VIN affects younger women, links mainly to HPV 16, and progresses slowly. **HPV-independent (differentiated) VIN affects older women and arises from chronic inflammation in LS or lichen planus.** This differentiated pathway is more likely to progress rapidly to invasive SCC.
 
@@ -323,7 +323,7 @@ no: Continue screening until criteria met, for at least 25 years after CIN 2+, o
 
 Both the uterus and leiomyomas normally shrink after menopause. A palpably enlarged uterus warrants prior records or ultrasound comparison. Uterine tenderness is likewise unusual. Rare bacterial endometritis can occur without instrumentation and causes purulent discharge or bleeding.
 
-Endometrial cancer is the most common gynecologic malignancy in developed nations and causes 90% of uterine cancers. **Women aged 65 and older represent 44.3% of diagnoses and 66.6% of deaths.** Three-fourths are type I endometrioid adenocarcinomas linked to unopposed estrogen:
+Endometrial cancer is the most common gynecologic malignancy in developed nations and causes 90% of uterine cancers. **Patients aged 65 and older account for a large share of new endometrial cancer diagnoses and most endometrial cancer deaths.** Three-fourths are type I endometrioid adenocarcinomas linked to unopposed estrogen:
 
 - Risk factors: obesity, early menarche, late menopause, diabetes, and nulliparity
 - Protective factors: pregnancy, lactation, hormonal contraceptives, and continuous progestin therapy

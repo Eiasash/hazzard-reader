@@ -455,7 +455,7 @@ The right hemisphere dominates visuospatial orientation, constructional praxis, 
 - **Dysphagia and silent aspiration:** Aspiration is silent in up to one-third of dysphagic patients (not all stroke survivors). Absent coughing never confirms safe swallowing.
 - **Bladder incontinence:** Incontinence affects 50% to 70% during month 1 and normalizes by 6 months. Manage with timed voiding and postvoid residual checks.
 
-> Current practice (not the book): Incontinence affects 25% at discharge and 16% at 1 year. Measure postvoid residual for retention. In those admitted to post-acute rehabilitation with an indwelling catheter, remove it within 24 hours of admission — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
+> Current practice (not the book): Incontinence affects 25% at discharge and 16% at 1 year. Measure postvoid residual for retention. In those admitted to post-acute rehabilitation with an indwelling catheter, remove it within 24 hours after placement (prompt removal on admission) <span class="study-source-link">— AHA/ASA adult stroke rehabilitation guideline (Richards et al., 2026)</span>.
 
 - **Hemiplegic shoulder pain:** Pain affects 34% to 84% poststroke, driven by age and tone changes. Use supportive slings or trays for subluxation and early ROM to prevent contractures. Electrical stimulation may ease pain for up to 6 months.
 
@@ -470,14 +470,14 @@ The right hemisphere dominates visuospatial orientation, constructional praxis, 
 | PSD screening tool | Target stroke group | Positive cutoff |
 |---|---|---|
 | **GDS-30** (Geriatric Depression Scale-30) | Verbal patients | >11 |
-| **PHQ-9** (Patient Health Questionnaire-9) | Verbal patients | >10 |
+| **PHQ-9** (Patient Health Questionnaire) | Verbal patients | ≥10 (Stroke Handbook prints >10 for PSD) |
 | **HADS** (Hospital Anxiety and Depression Scale) | Verbal patients | Depression subscale 8/9 (high sensitivity) or 10/11 (high specificity) |
 | **SAD-Q** (Stroke Aphasic Depression Questionnaire) | Patients with aphasia | >15 |
 | **ADRS** (Aphasic Depression Rating Scale) | Patients with aphasia | >9 |
 
 **How to read poststroke depression (PSD) screens**
 
-- **Verbal stroke survivors:** **GDS-30 >11**, **PHQ-9 >10**, or elevated **HADS** flags PSD.
+- **Verbal stroke survivors:** **30-item GDS >11**, **PHQ ≥10** (Stroke Handbook prints >10 for PSD), or elevated **HADS** flags PSD.
 - **Patients with aphasia:** use observational tools — **SAD-Q >15** or **ADRS >9** — because verbal questionnaires fail in aphasia.
 - **Clinical rule:** screen routinely (3 days to 3 months and periodically) because PSD affects nearly one-third of survivors and is missed in over half of cases, but avoid prophylactic antidepressants.
 

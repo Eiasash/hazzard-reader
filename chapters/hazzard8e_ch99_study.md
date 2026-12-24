@@ -590,7 +590,7 @@ Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, 
 
 **אבחון והיפוגליקמיה (משרד הבריאות):** אבחון ב־HbA1c ≥6.5%, צום ≥126, העמסת 75 ג׳ שעתיים ≥200 או אקראי ≥200 עם תסמינים. מתחת ל־**70 מ״ג/ד״ל** כשהמטופל ער ובולע בבטחה — **15 ג׳ פחמימה מהירה ובדיקה אחרי 15 דקות**; בהפרעת הכרה/בליעה — אפס דרך הפה ועזרה דחופה.
 
-<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (24.11.2026)</a></p>
+<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (26.11.2026)</a></p>
 
 ## Test yourself
 

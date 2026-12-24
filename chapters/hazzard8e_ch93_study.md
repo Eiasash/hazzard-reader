@@ -156,7 +156,7 @@ Incomplete standard excision requires further treatment or MMS re-excision. Regi
 
 ### Systemic therapy and follow-up
 
-For advanced BCC, **vismodegib** (150 mg orally daily) is indicated for both metastatic and locally advanced disease. Its reported objective response rates approach 33% for metastatic and 48% for locally advanced disease. Sonidegib (200 mg daily on an empty stomach) is indicated only for locally advanced BCC; it yielded 15% metastatic and 43% locally advanced trial responses.
+For advanced BCC, **vismodegib** and **sonidegib** (dosed daily, with sonidegib taken on an empty stomach; see Key numbers) are both indicated for metastatic or locally advanced inoperable disease when radiotherapy is unsuitable. Vismodegib's reported objective response rates approach 33% for metastatic and 48% for locally advanced disease. Sonidegib yielded 15% metastatic and 43% locally advanced trial responses.
 
 In sonidegib's BOLT trial, 54% of patients were ≥65 years old. Older adults showed similar efficacy but more serious adverse events. Common Hedgehog inhibitor toxicities include:
 - Muscle spasms, alopecia, and weight loss
@@ -295,7 +295,6 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 ## Book quirks
 
 - Hazzard p. 1461 lists once-daily 5-fluorouracil for up to 4 weeks for AKs, whereas the product label for the 5% cream gives twice daily for 2–4 weeks.
-- Hazzard p. 1462 groups both vismodegib and sonidegib for metastatic and locally advanced basal cell carcinoma, whereas sonidegib is indicated only for locally advanced disease.
 - Hazzard p. 1463 misprints "creatine kinase" as "creatinine kinase" when discussing sonidegib monitoring.
 - Hazzard p. 1465 states that invasion in superficial spreading melanoma is typically not seen until the lesion is 2.5 cm across, while its own ABCDE rule (p. 1464) treats >6 mm as a warning sign and dermal invasion can occur at ≤6 mm.
 - Hazzard p. 1470 prints AJCC 8th-edition stage I Merkel cell carcinoma as "<2 cm" rather than "≤2 cm" (T1N0M0).
@@ -312,7 +311,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | 4–10 mm / 1–3 mm | Standard keratinocyte carcinoma excision margin / Mohs surgery stage width | — |
 | >15 yr | Keratinocyte carcinoma radiation therapy not ideal if life expectancy exceeds this | — |
 | 150 mg daily | Vismodegib dose for locally advanced or metastatic BCC | — |
-| 200 mg fasting daily | Sonidegib dose for locally advanced BCC (monitor creatine kinase) | — |
+| 200 mg fasting daily | Sonidegib dose for locally advanced or metastatic inoperable BCC (monitor creatine kinase) | — |
 | Years 1–2; 5 yr | Peak SCC recurrence window; horizon for 30%–50% second keratinocyte carcinoma | — |
 | 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no superficial shave) | — |
 | 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision: in situ; ≤1.0; >1.0–2.0; >2.0 mm thick (NCCN; Harrison 22e) | — |
@@ -351,7 +350,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <details class="study-self-check" data-check-key="93s:recall-3"><summary>How do systemic therapy indications, monitoring, and drug interactions compare across vismodegib, sonidegib, and cemiplimab for keratinocyte carcinoma?</summary>
 
-<strong>Vismodegib covers metastatic and locally advanced BCC</strong> (acid-suppressor and macrolide interactions); sonidegib covers only locally advanced BCC (monitor CK; avoid CYP3A inhibitors); in current practice cemiplimab treats advanced cSCC (47% response) and BCC after Hedgehog inhibitors (31%) and cuts recurrence as adjuvant therapy (hazard ratio 0.32). (<a href="?chapter=93#p1462">pp. 1462–1463</a>; EMPOWER-CSCC-1, 2018; EMPOWER-BCC-1, 2021; C-POST, 2025)
+<strong>Vismodegib and sonidegib cover metastatic or locally advanced inoperable BCC</strong> (vismodegib: acid-suppressor and macrolide interactions; sonidegib: monitor CK and avoid CYP3A inhibitors), while in current practice cemiplimab treats unresectable or adjuvant high-risk cSCC and BCC after Hedgehog inhibitor failure. [<a href="?chapter=93#p1462">pp. 1462–1463</a>] <span class="study-source-link">(Harrison 22e, p. 608; C-POST, 2025)</span>
 
 </details>
 
