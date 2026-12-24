@@ -922,6 +922,7 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
 /* A chapter behind Questions keeps its original nodes but needs no layout. */
 #readerViewport:has(>#mcqViewport:not([hidden])) > #readerScroll > #reader,
 #readerScroll[data-pending-layout] > #reader {content-visibility:hidden}
+#readerScroll #copy[data-restoring-place] {opacity:0;pointer-events:none}
 /* css/reader-theme.css */
 /* One scale for the reader and its standalone pages, including text-size preferences. */
 :root{
@@ -2262,7 +2263,9 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
 }
 body :is(#copy,#tableViewer) :is(.reading-asked,.exam-count-toggle,.asked-question-links a) {
   font:500 var(--toggle-type)/1.25 var(--ui)!important;
-  margin-inline-start:.28em;
+}
+body :is(#copy,#tableViewer) :is(a.reading-asked,.exam-count-toggle,.asked-question-links a):not([hidden]) {
+  margin-inline-start:.5em;
 }
 body button[data-filter-unanswered] {justify-self:start;align-self:center}
 /* A checked row has the same visible mark in light and dark themes.

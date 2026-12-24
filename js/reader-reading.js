@@ -1358,7 +1358,7 @@ function capitalizePracticeNotes(){
  }
  function bindChapterSections(){
   const list=$('[data-pane="contents"] .rows');list.replaceChildren();
-  HazzardSections.mount({copy:host.copy,scroll:readerScroll,scrollFromReadingGutter,title:()=>host.chapterTitle,questions:()=>host.currentMode==='questions',landOnHeading:heading=>{
+  HazzardSections.mount({copy:host.copy,scroll:readerScroll,scrollFromReadingGutter,readingTopEdge,title:()=>host.chapterTitle,questions:()=>host.currentMode==='questions',landOnHeading:heading=>{
     revealReading(heading,{block:'nearest',inline:'nearest'});
     const align=()=>{if(heading.isConnected&&!readerScroll.inert)readerScroll.scrollTop+=heading.getBoundingClientRect().top-(readingTopEdge()+8);};
     align();requestAnimationFrame(()=>requestAnimationFrame(align));

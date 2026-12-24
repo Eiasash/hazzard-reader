@@ -2,7 +2,7 @@
 window.HazzardSections = (() => {
   const headings = 'h1,h2,h3,h4,h5,h6';
   const cardTitles = '.law-cards > summary,.law-card > summary,#chapter-cram > summary,.chapter-exam-membership[data-exam-list-standalone] > summary';
-  let targets, land, refreshHeading = () => {}, gesturesInstalled = false, dragState = null;
+  let targets, land, refreshHeading = () => {}, captureHeading = () => {}, gesturesInstalled = false, dragState = null;
 
   function setSheetExpanded(panel, expanded) {
     if (!panel) return;
@@ -377,9 +377,9 @@ window.HazzardSections = (() => {
     return ()=>observer.disconnect();
   }
   let release=()=>{};
-  function mount({copy, scroll, scrollFromReadingGutter, landOnHeading, title, questions}) {
+  function mount({copy, scroll, scrollFromReadingGutter, readingTopEdge, landOnHeading, title, questions}) {
     installSheetGestures();
-    release();release=()=>{};targets=new Map();refreshHeading=()=>{};
+    release();release=()=>{};targets=new Map();refreshHeading=()=>{};captureHeading=()=>{};
     document.body.classList.remove('with-section-outline');
     scroll.querySelector(':scope > .section-outline-slot')?.remove();
     const pane = document.querySelector('[data-pane="contents"]');
@@ -420,7 +420,7 @@ window.HazzardSections = (() => {
     // A separate strip occupies its own space only after the main chapter header scrolls away.
 
     const sections=rows.filter(row=>row.level>1);
-    let frame=0,cachedOffsets=null,cachedViewHeight=0,activeHeadingId=null;
+    let frame=0,cachedOffsets=null,activeHeadingId=null,captured=false;
     function markActiveButtons(headingId) {
       activeHeadingId = headingId;
       let groupNow = null;
@@ -467,24 +467,18 @@ window.HazzardSections = (() => {
       frame=0;if(!copy.isConnected||scroll.inert)return;
       if(!cachedOffsets){
         const view=scroll.getBoundingClientRect(),y=scroll.scrollTop;
-        cachedViewHeight=view.height;
         cachedOffsets=[];
         for(const row of sections){
           const h=row.heading,box=h.getBoundingClientRect();
           if(!box.width||!box.height||(h.checkVisibility&&!h.checkVisibility({visibilityProperty:true})))continue;
-          cachedOffsets.push({row,top:box.top-view.top+y,bottom:box.bottom-view.top+y});
+          cachedOffsets.push({row,top:box.top-view.top+y});
         }
       }
-      const scrollY=scroll.scrollTop,lead=Math.min(96,cachedViewHeight/4);
-      let previous=null,leading=null;
-      for(const item of cachedOffsets){
-        if(item.bottom<=scrollY){previous=item.row;continue;}
-        // Prefer the heading already visible at the start of the reading area,
-        // even before its top passes the strip. Otherwise stay with the prose.
-        if(item.top<=scrollY+lead)leading=item.row;
-        break;
-      }
-      const selected=leading||previous||cachedOffsets[0]?.row,active=selected?.title;
+      // Use the live reading edge, including Find and a collapsed header.
+      // A jump places its heading eight pixels below that edge.
+      const line=scroll.scrollTop+readingTopEdge()-scroll.getBoundingClientRect().top+8+0.5;
+      const selected=(cachedOffsets.findLast(item=>item.top<=line)||cachedOffsets[0])?.row;
+      const active=selected?.title;
       const headingId=selected?.heading?.id||null;
       if(headingId!==activeHeadingId)markActiveButtons(headingId);
       const description=active?'Sections · '+active:'Sections';
@@ -498,6 +492,12 @@ window.HazzardSections = (() => {
       }
     }
     refreshHeading=invalidate;
+    // Opening the phone sheet brings the header back and hides the tab strip.
+    // Capture the line being read before either action moves the page.
+    captureHeading=()=>{
+      cancelAnimationFrame(frame);
+      invalidate();update();captured=true;
+    };
     scroll.addEventListener('scrollend',queue,{passive:true});copy.addEventListener('toggle',invalidate,true);copy.addEventListener('load',invalidate,true);
     const sizing=new ResizeObserver(invalidate);sizing.observe(copy);sizing.observe(scroll);
     disposers.push(()=>{sizing.disconnect();cancelAnimationFrame(frame);scroll.removeEventListener('scrollend',queue);copy.removeEventListener('toggle',invalidate,true);copy.removeEventListener('load',invalidate,true);});
@@ -507,8 +507,8 @@ window.HazzardSections = (() => {
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
         if (openNow && !wasContentsOpen) {
-          invalidate();
-          update();
+          if(!captured){invalidate();update();}
+          captured=false;
           applyGroups(picker);
           HazzardControls.reveal(panelEl);
         }
@@ -569,5 +569,5 @@ window.HazzardSections = (() => {
       layout();
     }
   }
-  return {addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),refresh:()=>refreshHeading(),mount,jump};
+  return {addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),refresh:()=>refreshHeading(),capture:()=>captureHeading(),mount,jump};
 })();

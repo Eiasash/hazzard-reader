@@ -736,6 +736,7 @@ function openPanel(name,trigger){
   if(closingHistory){queuedOpen={name,trigger};return}
   if(name==='contents'&&currentView!=='reader'){returnReading(()=>openPanel(name,trigger));return}
   if(panel.open&&panel.dataset.currentPane===name){if(panel.dataset.primary==='true')return;closePanel();return}
+  if(name==='contents')HazzardSections.capture();
   anchor=trigger||document.activeElement;
   const child=panel.open&&name==='backup'&&panel.dataset.currentPane==='notebook';
   navigateUI(currentView,name,false,panel.open&&!child&&!['practice','tools','notebook','flashcards'].includes(name));
@@ -2257,11 +2258,16 @@ async function resumeReadingPlace(place){
     // On cold open the first font swap can move the saved line after
     // it was measured. Wait only for an actual position restoration.
     const article=copy,href=location.href;
-    await new Promise(requestAnimationFrame);
-    await document.fonts.ready;
-    if(article!==copy||location.href!==href)return;
-    await readingTools.goToPlace(place,true);
-    if(readerScroll.scrollTop>0)readingTools.showResumeNotice();
+    // Lay out the actual saved passage and fonts without first painting the
+    // chapter opening. The old article must never unmask a later navigation.
+    article.dataset.restoringPlace='';
+    try{
+      await new Promise(requestAnimationFrame);
+      await document.fonts.ready;
+      if(article!==copy||location.href!==href)return;
+      await readingTools.goToPlace(place,true);
+      if(readerScroll.scrollTop>0)readingTools.showResumeNotice();
+    }finally{delete article.dataset.restoringPlace;}
   }else{scrollReadingTo(0);landedScrollTop=0;}
 }
 
