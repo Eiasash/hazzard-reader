@@ -1266,8 +1266,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       for(const image of content.querySelectorAll(keepQuestion?'.mcq-explanation img':'img'))image.onerror=()=>{image.parentElement.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to finish downloading the reader.'}));for(const b of content.querySelectorAll('[data-option]'))b.disabled=true;};
       sourceLine(content,targets);
-      if(showExplanation)finishExplanation(content.querySelector('.mcq-explanation'),q,order,{accepted,summary:targets?.studyHref});
-       if((state.checked||savedArrival)&&!mockMode)window.HazzardAnswerHighlights?.attach(content.querySelector('.mcq-explanation'),q,order);
+      if(showExplanation)finishExplanation(content.querySelector('.mcq-explanation'),q,order,{accepted,summary:targets?.studyHref,highlights:true});
        window.HazzardTables?.question(content,q);
         restoreSourceLink(content,q);
       const query=params.get('findText');
