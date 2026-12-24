@@ -444,9 +444,9 @@ window.HazzardCreateNotebook=reader=>{
     const start=()=>{
       if(!active())return;
       undo.querySelector('span').textContent=name+' removed';
-      undo.querySelector('button').onclick=()=>{
+      undo.querySelector('button').onclick=async()=>{
         hideUndo();
-        try{restore();refresh();}catch(error){notebookStatus(error.message);}
+        try{await HazzardStorage.withWriteLock(restore);refresh();}catch(error){notebookStatus(error.message);}
       };
       undo.hidden=false;undoTimer=setTimeout(hideUndo,6000);
     };
@@ -470,9 +470,9 @@ window.HazzardCreateNotebook=reader=>{
       const list=el('div','sheet-list'),remove=el('button','sheet-row');
       remove.type='button';remove.dataset.remove='';
       remove.innerHTML=HazzardIcon('trash');remove.append('Remove '+label.toLowerCase());
-      remove.onclick=()=>{
+      remove.onclick=async()=>{
         menu.close();
-        try{const restore=removeEntry(r);refresh();allowUndo(label,restore);}
+        try{const restore=await HazzardStorage.withWriteLock(()=>removeEntry(r));refresh();allowUndo(label,restore);}
         catch(error){notebookStatus(error.message);}
       };
       list.append(remove);menu.append(list);HazzardControls.show(menu);
