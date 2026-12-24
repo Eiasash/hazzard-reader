@@ -568,11 +568,14 @@ window.HazzardStorage = (() => {
   let beforeGrade=null,graded=null,gradeBases=[];
   function rememberGradeBase(){
     if(beforeGrade)return;
-    beforeGrade=gradeBytes();
+    const before=gradeBytes();
+    // Validate while the pre-grade values are still in the read cache.
+    if(!before.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
+    beforeGrade=before;
     queueMicrotask(()=>{beforeGrade=null;});
   }
   if(installed)addEventListener('hazzard-answers-saved',()=>{
-    if(!beforeGrade||!beforeGrade.every((raw,i)=>validRaw(gradeKeys[i],raw)))return;
+    if(!beforeGrade)return;
     const after=gradeBytes();
     if(after[0]===beforeGrade[0]||after[1]===beforeGrade[1])return;
     const prior=graded&&graded[0]===beforeGrade[0]&&graded[1]===beforeGrade[1]?gradeBases:[];
