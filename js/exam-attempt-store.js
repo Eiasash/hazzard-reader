@@ -45,7 +45,8 @@ window.HazzardExamAttempts=(()=>{
       const prior=history[id];
       if(!prior||r.at>prior.at||r.at===prior.at&&(r.answered!==undefined||prior.answered===undefined))history[id]=r;
     }
-    let session=(a.at>=b.at?a:b).session;
+    const [latest,earlier]=a.at>=b.at?[a,b]:[b,a];
+    let session=latest.session;
     if(a.session&&b.session&&a.session.id===b.session.id){
       const rank={running:0,submitting:1,submitted:2};
       const newer=rank[a.session.status]===rank[b.session.status]?(a.session.at>=b.session.at?a.session:b.session):rank[a.session.status]>rank[b.session.status]?a.session:b.session;
@@ -54,6 +55,11 @@ window.HazzardExamAttempts=(()=>{
         const idSet=new Set(newer.ids);
         session={...newer,answers:{...older.answers,...newer.answers},flags:[...new Set([...older.flags,...newer.flags])].filter(id=>idSet.has(id))};
       }else session=newer;
+    }else if(session?.status==='submitted'&&earlier.session?.status==='running'&&
+             earlier.session.pausedAt&&!Object.hasOwn(history,earlier.session.id)){
+      // The submitted sitting reopens from history. The paused one has no
+      // other home. An explicit discard (null session) must still win.
+      session=earlier.session;
     }
     return {version:1,at:Math.max(a.at,b.at),session,history};
   }
