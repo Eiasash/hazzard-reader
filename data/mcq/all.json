@@ -829692,5 +829692,2731 @@
       }
     ],
     "examForm": "fact"
+  },
+  {
+    "id": "mcq-31ffd5c95f21bfdd5a71b1dd",
+    "sourceIndex": 45716,
+    "kind": "practice",
+    "q": "An 86-year-old nursing home resident is evaluated for the sacral pressure injury shown in the photograph. How should this pressure injury be classified?",
+    "o": [
+      "Stage 3 pressure injury",
+      "Unstageable pressure injury",
+      "Stage 4 pressure injury",
+      "Deep tissue pressure injury"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Adherent yellow slough completely obscures the base of this sacral ulcer, making it an unstageable pressure injury because full-thickness depth cannot be determined.**\n\n**A. Stage 3 pressure injury.** Stage 3 pressure injury requires visible subcutaneous adipose tissue without slough or eschar obscuring the extent of tissue loss.\n**B. Unstageable pressure injury.** When slough or eschar covers the wound bed so it cannot be determined whether the full-thickness loss is stage 3 or stage 4, the injury is classified as unstageable.\n**C. Stage 4 pressure injury.** Stage 4 pressure injury requires exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone rather than an obscured wound base.\n**D. Deep tissue pressure injury.** Deep tissue pressure injury presents as localized persistent nonblanchable deep red, maroon, or purple discoloration of intact skin or a blood-filled blister.\n\nTrap: Stage 3 pressure injury is tempting because the ulcer appears deep, yet adherent slough obscures the wound bed so stage 3 cannot be distinguished from stage 4.\n\nReference · Hazzard 8e, ch. 46, pp. 686–687.",
+    "ref": "Hazzard 8e, ch. 46, pp. 686–687",
+    "images": [
+      "data/mcq/images/f1ac14f29fa84384352d.png"
+    ],
+    "topic": 10,
+    "law": false,
+    "chapter": "46",
+    "chapterTitle": "Pressure Injuries",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 46, pp. 686–687",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T22:18:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stage 3 pressure injury.** Stage 3 pressure injury requires visible subcutaneous adipose tissue without slough or eschar obscuring the extent of tissue loss."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Unstageable pressure injury.** When slough or eschar covers the wound bed so it cannot be determined whether the full-thickness loss is stage 3 or stage 4, the injury is classified as unstageable."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stage 4 pressure injury.** Stage 4 pressure injury requires exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone rather than an obscured wound base."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Deep tissue pressure injury.** Deep tissue pressure injury presents as localized persistent nonblanchable deep red, maroon, or purple discoloration of intact skin or a blood-filled blister."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Adherent yellow slough completely obscures the base of this sacral ulcer, making it an unstageable pressure injury because full-thickness depth cannot be determined.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stage 3 pressure injury is tempting because the ulcer appears deep, yet adherent slough obscures the wound bed so stage 3 cannot be distinguished from stage 4.\n\nReference · Hazzard 8e, ch. 46, pp. 686–687."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9877a18609909acbcf78082a",
+    "sourceIndex": 45717,
+    "kind": "practice",
+    "q": "An 83-year-old woman reports persistent constipation despite regular oral laxatives. Her plain abdominal radiograph is shown. Which management adjustment does this film support?",
+    "o": [
+      "Educate on normal bowel habit and reduce laxatives",
+      "Adjust oral laxative class or raise the dose",
+      "Use suppositories or enemas without raising oral laxatives",
+      "Request urgent surgical review for acute obstruction"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Extensive fecal loading throughout the ascending, transverse, and descending colon without obstruction points to slow-transit colonic loading requiring lifestyle education and a laxative change or dose increase.**\n\n**A. Educate on normal bowel habit and reduce laxatives.** Education on normal bowel habit with laxative reduction applies when the abdominal radiograph shows no retained stool, whereas this film shows heavy stool throughout the colon.\n**B. Adjust oral laxative class or raise the dose.** Marked fecal loading in the ascending and transverse colon with feces in the cecum correlates with slow-transit constipation and calls for lifestyle measures plus changing laxative type or increasing the dose.\n**C. Use suppositories or enemas without raising oral laxatives.** Suppositories or enemas without increasing oral laxatives are indicated when the film shows rectal loading with a clear proximal colon, not pan-colonic loading.\n**D. Request urgent surgical review for acute obstruction.** No free intraperitoneal air or bowel obstruction is present on this film, so urgent operative intervention is not indicated.\n\nTrap: Use suppositories or enemas without raising oral laxatives is tempting in older adults with refractory symptoms, yet the film shows stool packing the entire proximal colon rather than the rectum alone.\n\nReference · Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4B.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4B",
+    "images": [
+      "data/mcq/images/6ce5cd5e0ff9472fee6c.png"
+    ],
+    "topic": 12,
+    "law": false,
+    "chapter": "87",
+    "chapterTitle": "Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4B",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Educate on normal bowel habit and reduce laxatives.** Education on normal bowel habit with laxative reduction applies when the abdominal radiograph shows no retained stool, whereas this film shows heavy stool throughout the colon."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Adjust oral laxative class or raise the dose.** Marked fecal loading in the ascending and transverse colon with feces in the cecum correlates with slow-transit constipation and calls for lifestyle measures plus changing laxative type or increasing the dose."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Use suppositories or enemas without raising oral laxatives.** Suppositories or enemas without increasing oral laxatives are indicated when the film shows rectal loading with a clear proximal colon, not pan-colonic loading."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Request urgent surgical review for acute obstruction.** No free intraperitoneal air or bowel obstruction is present on this film, so urgent operative intervention is not indicated."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Extensive fecal loading throughout the ascending, transverse, and descending colon without obstruction points to slow-transit colonic loading requiring lifestyle education and a laxative change or dose increase.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Use suppositories or enemas without raising oral laxatives is tempting in older adults with refractory symptoms, yet the film shows stool packing the entire proximal colon rather than the rectum alone.\n\nReference · Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4B."
+      }
+    ]
+  },
+  {
+    "id": "mcq-214ae5d0d743b7aec2b0413b",
+    "sourceIndex": 45718,
+    "kind": "practice",
+    "q": "An 81-year-old nursing home resident with long-standing constipation undergoes a plain abdominal radiograph (shown) during evaluation of progressive abdominal fullness. Which radiographic pattern is demonstrated?",
+    "o": [
+      "Rectal fecal loading with a clear proximal colon",
+      "Pan-colonic fecal loading without colonic dilatation",
+      "Nonobstructive megacolon with colonic dilatation",
+      "Pneumoperitoneum from stercoral perforation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The plain radiograph shows marked colonic dilatation exceeding 6.5 cm in maximum diameter without acute obstruction, which indicates megacolon.**\n\n**A. Rectal fecal loading with a clear proximal colon.** Rectal loading with a clear proximal colon shows stool confined to the rectum and calls for suppositories or enemas, whereas this film shows massive colonic gas dilatation.\n**B. Pan-colonic fecal loading without colonic dilatation.** Pan-colonic fecal loading without dilatation shows mottled stool filling the ascending and transverse colon rather than wide gas-filled colonic loops.\n**C. Nonobstructive megacolon with colonic dilatation.** Dilatation of the colon beyond 6.5 cm maximum diameter in the absence of acute obstruction points toward megacolon, a recognized radiographic pattern in chronic constipation.\n**D. Pneumoperitoneum from stercoral perforation.** Pneumoperitoneum produces free intraperitoneal air outside the bowel lumen rather than gas confined within a markedly dilated colon.\n\nTrap: Pan-colonic fecal loading without colonic dilatation is tempting in chronic constipation with abdominal fullness, yet the film demonstrates wide colonic gas dilatation exceeding 6.5 cm rather than solid stool impaction.\n\nReference · Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4C.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4C",
+    "images": [
+      "data/mcq/images/d1b809b4713c2d31c75f.png"
+    ],
+    "topic": 12,
+    "law": false,
+    "chapter": "87",
+    "chapterTitle": "Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4C",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Rectal fecal loading with a clear proximal colon.** Rectal loading with a clear proximal colon shows stool confined to the rectum and calls for suppositories or enemas, whereas this film shows massive colonic gas dilatation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pan-colonic fecal loading without colonic dilatation.** Pan-colonic fecal loading without dilatation shows mottled stool filling the ascending and transverse colon rather than wide gas-filled colonic loops."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Nonobstructive megacolon with colonic dilatation.** Dilatation of the colon beyond 6.5 cm maximum diameter in the absence of acute obstruction points toward megacolon, a recognized radiographic pattern in chronic constipation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Pneumoperitoneum from stercoral perforation.** Pneumoperitoneum produces free intraperitoneal air outside the bowel lumen rather than gas confined within a markedly dilated colon."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The plain radiograph shows marked colonic dilatation exceeding 6.5 cm in maximum diameter without acute obstruction, which indicates megacolon.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Pan-colonic fecal loading without colonic dilatation is tempting in chronic constipation with abdominal fullness, yet the film demonstrates wide colonic gas dilatation exceeding 6.5 cm rather than solid stool impaction.\n\nReference · Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4C."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2bdb05be3a316901273f4fda",
+    "sourceIndex": 45719,
+    "kind": "practice",
+    "q": "A 78-year-old woman reports persistent constipation despite dietary fiber supplementation. Her plain abdominal radiograph is shown. Which underlying pattern does this film most support?",
+    "o": [
+      "Slow-transit constipation with cecal loading",
+      "Megacolon with severe colonic dilatation",
+      "Small-bowel obstruction from fecal impaction",
+      "Evacuation disorder with normal-transit pattern"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Rectal air paired with marked descending-colon fecal retention and air in the cecum correlates with normal-transit constipation or an evacuation disorder.**\n\n**A. Slow-transit constipation with cecal loading.** Slow-transit constipation correlates with marked fecal loading in the ascending and transverse colon and feces rather than air in the cecum.\n**B. Megacolon with severe colonic dilatation.** Megacolon is identified by colonic dilatation exceeding 6.5 cm maximum diameter in the absence of acute obstruction, which is absent here.\n**C. Small-bowel obstruction from fecal impaction.** Small-bowel obstruction produces distended central bowel loops in patients with acute distension or pain rather than distal descending-colon stool with rectal and cecal air.\n**D. Evacuation disorder with normal-transit pattern.** Rectal air accompanied by marked fecal retention in the descending colon and air in the cecum correlates with normal-transit constipation or a rectal evacuation disorder.\n\nTrap: Slow-transit constipation with cecal loading is tempting whenever stool is visible on an abdominal film, yet air rather than stool in the cecum with distal loading points to normal transit or an evacuation disorder.\n\nReference · Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4A.",
+    "ref": "Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4A",
+    "images": [
+      "data/mcq/images/4b6b384dcb770109b81c.png"
+    ],
+    "topic": 12,
+    "law": false,
+    "chapter": "87",
+    "chapterTitle": "Constipation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4A",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Slow-transit constipation with cecal loading.** Slow-transit constipation correlates with marked fecal loading in the ascending and transverse colon and feces rather than air in the cecum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Megacolon with severe colonic dilatation.** Megacolon is identified by colonic dilatation exceeding 6.5 cm maximum diameter in the absence of acute obstruction, which is absent here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Small-bowel obstruction from fecal impaction.** Small-bowel obstruction produces distended central bowel loops in patients with acute distension or pain rather than distal descending-colon stool with rectal and cecal air."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evacuation disorder with normal-transit pattern.** Rectal air accompanied by marked fecal retention in the descending colon and air in the cecum correlates with normal-transit constipation or a rectal evacuation disorder."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Rectal air paired with marked descending-colon fecal retention and air in the cecum correlates with normal-transit constipation or an evacuation disorder.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Slow-transit constipation with cecal loading is tempting whenever stool is visible on an abdominal film, yet air rather than stool in the cecum with distal loading points to normal transit or an evacuation disorder.\n\nReference · Hazzard 8e, ch. 87, pp. 1365, 1367, Figure 87-4A."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9ead2f2846b025fe39b7a024",
+    "sourceIndex": 45720,
+    "kind": "practice",
+    "q": "A healthy, cognitively intact 72-year-old man who walks independently falls at home and presents with left hip pain. His pelvic radiograph is shown. Which operation best fits this patient and fracture?",
+    "o": [
+      "Total hip arthroplasty",
+      "Internal fixation with multiple cancellous screws",
+      "Bipolar hemiarthroplasty",
+      "Intramedullary nail fixation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017",
+    "explanation": "**The radiograph shows a displaced left femoral-neck fracture, for which total hip arthroplasty is recommended in a healthy, cognitively intact, independently ambulating older adult.**\n\n**A. Total hip arthroplasty.** Displaced femoral-neck fractures in adults older than 60 warrant arthroplasty because disrupted femoral-head perfusion raises nonunion and avascular necrosis risk, and total hip arthroplasty is favored when the patient is healthy, cognitively intact, and walks independently.\n**B. Internal fixation with multiple cancellous screws.** Internal fixation with multiple cancellous screws is the treatment of choice for nondisplaced femoral-neck fractures rather than displaced fractures in older adults.\n**C. Bipolar hemiarthroplasty.** Hemiarthroplasty is preferred over total hip arthroplasty for displaced femoral-neck fractures when the patient has cognitive impairment or limitations in ambulation.\n**D. Intramedullary nail fixation.** Intramedullary nail fixation is indicated for unstable intertrochanteric or subtrochanteric fractures rather than a displaced intracapsular femoral-neck fracture.\n\nTrap: Bipolar hemiarthroplasty is tempting for any older adult with a displaced femoral-neck fracture, yet total hip arthroplasty provides better hip function for a healthy, cognitively intact independent walker.\n\nReference · Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2B and Figure 3, PDF pp. 3–4, 7.",
+    "ref": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2B and Figure 3, PDF pp. 3–4, 7",
+    "images": [
+      "data/mcq/images/c385fd0591cf7c026147.png"
+    ],
+    "topic": 48,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Bhandari & Swiontkowski, NEJM 2017",
+      "locator": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2B and Figure 3, PDF pp. 3–4, 7",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Total hip arthroplasty.** Displaced femoral-neck fractures in adults older than 60 warrant arthroplasty because disrupted femoral-head perfusion raises nonunion and avascular necrosis risk, and total hip arthroplasty is favored when the patient is healthy, cognitively intact, and walks independently."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Internal fixation with multiple cancellous screws.** Internal fixation with multiple cancellous screws is the treatment of choice for nondisplaced femoral-neck fractures rather than displaced fractures in older adults."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bipolar hemiarthroplasty.** Hemiarthroplasty is preferred over total hip arthroplasty for displaced femoral-neck fractures when the patient has cognitive impairment or limitations in ambulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intramedullary nail fixation.** Intramedullary nail fixation is indicated for unstable intertrochanteric or subtrochanteric fractures rather than a displaced intracapsular femoral-neck fracture."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The radiograph shows a displaced left femoral-neck fracture, for which total hip arthroplasty is recommended in a healthy, cognitively intact, independently ambulating older adult.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bipolar hemiarthroplasty is tempting for any older adult with a displaced femoral-neck fracture, yet total hip arthroplasty provides better hip function for a healthy, cognitively intact independent walker.\n\nReference · Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2B and Figure 3, PDF pp. 3–4, 7."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3feb8cbfa558509982d1b811",
+    "sourceIndex": 45721,
+    "kind": "practice",
+    "q": "A 79-year-old woman falls onto her right side and cannot bear weight. Her pelvic radiograph is shown. Which surgical strategy is recommended for this fracture pattern?",
+    "o": [
+      "Total hip arthroplasty",
+      "Intramedullary nail fixation",
+      "Internal fixation with multiple cancellous screws",
+      "Internal fixation with a sliding hip screw"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017",
+    "explanation": "**The radiograph demonstrates a displaced right subtrochanteric femur fracture below the lesser trochanter, which is typically managed with intramedullary nail fixation.**\n\n**A. Total hip arthroplasty.** Total hip arthroplasty is indicated for displaced intracapsular femoral-neck fractures in healthy independent walkers, whereas subtrochanteric fractures preserve femoral-head blood supply and require internal fixation.\n**B. Intramedullary nail fixation.** Subtrochanteric fractures experience high mechanical stresses below the lesser trochanter and are typically managed with intramedullary nails rather than extramedullary implants.\n**C. Internal fixation with multiple cancellous screws.** Multiple cancellous screws are recommended for nondisplaced intracapsular femoral-neck fractures, not a displaced subtrochanteric shaft fracture.\n**D. Internal fixation with a sliding hip screw.** Sliding hip screws are recommended for stable intertrochanteric fractures, whereas subtrochanteric and unstable reverse-oblique intertrochanteric fractures are managed with intramedullary nails.\n\nTrap: Internal fixation with a sliding hip screw is tempting for an extracapsular proximal femur fracture, yet a fracture extending below the lesser trochanter is subtrochanteric and requires intramedullary nail fixation.\n\nReference · Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2E and Figure 3, PDF pp. 3–4, 7.",
+    "ref": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2E and Figure 3, PDF pp. 3–4, 7",
+    "images": [
+      "data/mcq/images/ead7f62a4fc424723e5d.png"
+    ],
+    "topic": 48,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Bhandari & Swiontkowski, NEJM 2017",
+      "locator": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2E and Figure 3, PDF pp. 3–4, 7",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Total hip arthroplasty.** Total hip arthroplasty is indicated for displaced intracapsular femoral-neck fractures in healthy independent walkers, whereas subtrochanteric fractures preserve femoral-head blood supply and require internal fixation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intramedullary nail fixation.** Subtrochanteric fractures experience high mechanical stresses below the lesser trochanter and are typically managed with intramedullary nails rather than extramedullary implants."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Internal fixation with multiple cancellous screws.** Multiple cancellous screws are recommended for nondisplaced intracapsular femoral-neck fractures, not a displaced subtrochanteric shaft fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Internal fixation with a sliding hip screw.** Sliding hip screws are recommended for stable intertrochanteric fractures, whereas subtrochanteric and unstable reverse-oblique intertrochanteric fractures are managed with intramedullary nails."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The radiograph demonstrates a displaced right subtrochanteric femur fracture below the lesser trochanter, which is typically managed with intramedullary nail fixation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Internal fixation with a sliding hip screw is tempting for an extracapsular proximal femur fracture, yet a fracture extending below the lesser trochanter is subtrochanteric and requires intramedullary nail fixation.\n\nReference · Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2E and Figure 3, PDF pp. 3–4, 7."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3da7ad5fdd4f04dc0a499390",
+    "sourceIndex": 45722,
+    "kind": "practice",
+    "q": "A 76-year-old woman with a femoral-neck T-score of minus 1.9 undergoes the lateral spine radiograph shown during evaluation of persistent mid-back discomfort. She has no neurologic deficit. What is the best next step?",
+    "o": [
+      "Repeat bone densitometry in 2 years without drugs",
+      "Obtain urgent spine magnetic resonance imaging for tumor",
+      "Refer for surgical stabilization of the thoracic spine",
+      "Initiate pharmacologic osteoporosis therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The lateral radiograph shows severe osteopenia and an anterior wedge vertebral compression fracture, which signals skeletal fragility and warrants pharmacologic osteoporosis therapy despite an osteopenic T-score.**\n\n**A. Repeat bone densitometry in 2 years without drugs.** Deferred repeat bone densitometry fits low-risk osteopenia without a fragility fracture, whereas an anterior vertebral wedge fracture already establishes high refracture risk.\n**B. Obtain urgent spine magnetic resonance imaging for tumor.** Urgent spinal imaging for tumor or canal compromise is warranted for progressive nonpositional night pain or new focal neurologic deficits, not an uncomplicated osteoporotic wedge deformity.\n**C. Refer for surgical stabilization of the thoracic spine.** Surgical stabilization is reserved for unstable vertebral injuries or retropulsed fragments compressing the spinal canal, whereas this stable anterior wedge fracture without neurologic deficit is managed medically.\n**D. Initiate pharmacologic osteoporosis therapy.** Even clinically silent vertebral compression fractures detected incidentally on spinal radiography greatly increase subsequent fracture risk and warrant pharmacologic osteoporosis therapy.\n\nTrap: Repeat bone densitometry in 2 years without drugs is tempting given the femoral-neck T-score of minus 1.9, yet the radiograph reveals a severe anterior wedge vertebral fracture that warrants pharmacologic therapy.\n\nReference · Hazzard 8e, ch. 51, p. 770; Harrison 22e, ch. 423, p. 3292, Figure 423-2.",
+    "ref": "Hazzard 8e, ch. 51, p. 770; Harrison 22e, ch. 423, p. 3292, Figure 423-2",
+    "images": [
+      "data/mcq/images/416837eea698bd57ac08.png"
+    ],
+    "topic": 15,
+    "law": false,
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 51, p. 770; Harrison 22e, ch. 423, p. 3292, Figure 423-2",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Repeat bone densitometry in 2 years without drugs.** Deferred repeat bone densitometry fits low-risk osteopenia without a fragility fracture, whereas an anterior vertebral wedge fracture already establishes high refracture risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Obtain urgent spine magnetic resonance imaging for tumor.** Urgent spinal imaging for tumor or canal compromise is warranted for progressive nonpositional night pain or new focal neurologic deficits, not an uncomplicated osteoporotic wedge deformity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Refer for surgical stabilization of the thoracic spine.** Surgical stabilization is reserved for unstable vertebral injuries or retropulsed fragments compressing the spinal canal, whereas this stable anterior wedge fracture without neurologic deficit is managed medically."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Initiate pharmacologic osteoporosis therapy.** Even clinically silent vertebral compression fractures detected incidentally on spinal radiography greatly increase subsequent fracture risk and warrant pharmacologic osteoporosis therapy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The lateral radiograph shows severe osteopenia and an anterior wedge vertebral compression fracture, which signals skeletal fragility and warrants pharmacologic osteoporosis therapy despite an osteopenic T-score.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Repeat bone densitometry in 2 years without drugs is tempting given the femoral-neck T-score of minus 1.9, yet the radiograph reveals a severe anterior wedge vertebral fracture that warrants pharmacologic therapy.\n\nReference · Hazzard 8e, ch. 51, p. 770; Harrison 22e, ch. 423, p. 3292, Figure 423-2."
+      }
+    ]
+  },
+  {
+    "id": "mcq-bb54107b4e39b2174e6d16df",
+    "sourceIndex": 45723,
+    "kind": "practice",
+    "q": "A 78-year-old woman has chronic right knee pain and progressive joint-alignment change without fever or constitutional symptoms. Her anteroposterior knee radiograph is shown. Which radiographic pattern is demonstrated?",
+    "o": [
+      "Medial compartment narrowing with genu varus",
+      "Lateral compartment narrowing with genu valgus",
+      "Uniform pan-compartment loss with marginal erosions",
+      "Isolated meniscal chondrocalcinosis with preserved joint space"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The anteroposterior radiograph demonstrates severe lateral tibiofemoral joint-space narrowing with genu valgus and joint effusion, a less common pattern of knee osteoarthritis.**\n\n**A. Medial compartment narrowing with genu varus.** Medial tibiofemoral narrowing with genu varus is the more common knee osteoarthritis alignment, whereas here the lateral compartment adjacent to the fibular head is collapsed.\n**B. Lateral compartment narrowing with genu valgus.** Complete collapse of the lateral joint space above the fibular head with outward valgus angulation and osteophyte formation represents lateral-compartment knee osteoarthritis.\n**C. Uniform pan-compartment loss with marginal erosions.** Uniform joint-space narrowing with marginal erosions and periarticular osteopenia characterizes inflammatory arthritis such as rheumatoid arthritis rather than asymmetric osteoarthritic collapse.\n**D. Isolated meniscal chondrocalcinosis with preserved joint space.** Chondrocalcinosis shows linear cartilage calcification in pseudogout, whereas this radiograph shows severe lateral bony narrowing and valgus alignment.\n\nTrap: Medial compartment narrowing with genu varus is tempting because medial involvement is the commonest pattern in knee osteoarthritis, yet the collapse lies on the lateral side above the fibular head.\n\nReference · Hazzard 8e, ch. 52, pp. 782–783, Figure 52-1.",
+    "ref": "Hazzard 8e, ch. 52, pp. 782–783, Figure 52-1",
+    "images": [
+      "data/mcq/images/ae31046fd81ee32252b0.png"
+    ],
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 52, pp. 782–783, Figure 52-1",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Medial compartment narrowing with genu varus.** Medial tibiofemoral narrowing with genu varus is the more common knee osteoarthritis alignment, whereas here the lateral compartment adjacent to the fibular head is collapsed."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lateral compartment narrowing with genu valgus.** Complete collapse of the lateral joint space above the fibular head with outward valgus angulation and osteophyte formation represents lateral-compartment knee osteoarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Uniform pan-compartment loss with marginal erosions.** Uniform joint-space narrowing with marginal erosions and periarticular osteopenia characterizes inflammatory arthritis such as rheumatoid arthritis rather than asymmetric osteoarthritic collapse."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Isolated meniscal chondrocalcinosis with preserved joint space.** Chondrocalcinosis shows linear cartilage calcification in pseudogout, whereas this radiograph shows severe lateral bony narrowing and valgus alignment."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The anteroposterior radiograph demonstrates severe lateral tibiofemoral joint-space narrowing with genu valgus and joint effusion, a less common pattern of knee osteoarthritis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Medial compartment narrowing with genu varus is tempting because medial involvement is the commonest pattern in knee osteoarthritis, yet the collapse lies on the lateral side above the fibular head.\n\nReference · Hazzard 8e, ch. 52, pp. 782–783, Figure 52-1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0bdad62b353d1fb1d79b28f6",
+    "sourceIndex": 45724,
+    "kind": "practice",
+    "q": "A 78-year-old man undergoes sagittal T2-weighted lumbar magnetic resonance imaging (shown) for persistent low back pain. Which structural diagnosis is demonstrated on this scan?",
+    "o": [
+      "Acute osteoporotic vertebral compression fracture",
+      "Infectious spondylodiscitis with endplate destruction",
+      "Severe central canal stenosis from disc herniation",
+      "Diffuse idiopathic skeletal hyperostosis"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The sagittal T2-weighted magnetic resonance imaging (MRI) scan shows a posterior L4–5 intervertebral disc herniation causing severe central lumbar canal stenosis, while vertebral heights and marrow signal remain intact.**\n\n**A. Acute osteoporotic vertebral compression fracture.** An acute vertebral compression fracture causes vertebral body height collapse and marrow edema on MRI, whereas all lumbar vertebral bodies maintain normal height here.\n**B. Infectious spondylodiscitis with endplate destruction.** Infectious spondylodiscitis produces bright fluid-like marrow and disc inflammation with endplate destruction, neither of which is seen on this scan.\n**C. Severe central canal stenosis from disc herniation.** Posterior protrusion of the L4–5 disc narrows the bright cerebrospinal fluid column to a pinpoint, demonstrating severe central canal stenosis on T2-weighted MRI.\n**D. Diffuse idiopathic skeletal hyperostosis.** Diffuse idiopathic skeletal hyperostosis produces flowing anterolateral ossification across contiguous vertebrae with preserved discs rather than focal posterior disc extrusion into the canal.\n\nTrap: Acute osteoporotic vertebral compression fracture is tempting in an older adult with persistent low back pain, yet the vertebral bodies retain normal height while the L4–5 disc extrudes posteriorly into the central canal.\n\nReference · Hazzard 8e, ch. 102, pp. 1633–1635; Harrison 22e, ch. 18, p. 122, Figure 18-3.",
+    "ref": "Hazzard 8e, ch. 102, pp. 1633–1635; Harrison 22e, ch. 18, p. 122, Figure 18-3",
+    "images": [
+      "data/mcq/images/cd11e27b63350819681d.png"
+    ],
+    "topic": 55,
+    "law": false,
+    "chapter": "102",
+    "chapterTitle": "Back Pain and Spinal Stenosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 102, pp. 1633–1635; Harrison 22e, ch. 18, p. 122, Figure 18-3",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T20:34:08+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute osteoporotic vertebral compression fracture.** An acute vertebral compression fracture causes vertebral body height collapse and marrow edema on MRI, whereas all lumbar vertebral bodies maintain normal height here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Infectious spondylodiscitis with endplate destruction.** Infectious spondylodiscitis produces bright fluid-like marrow and disc inflammation with endplate destruction, neither of which is seen on this scan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Severe central canal stenosis from disc herniation.** Posterior protrusion of the L4–5 disc narrows the bright cerebrospinal fluid column to a pinpoint, demonstrating severe central canal stenosis on T2-weighted MRI."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diffuse idiopathic skeletal hyperostosis.** Diffuse idiopathic skeletal hyperostosis produces flowing anterolateral ossification across contiguous vertebrae with preserved discs rather than focal posterior disc extrusion into the canal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The sagittal T2-weighted magnetic resonance imaging (MRI) scan shows a posterior L4–5 intervertebral disc herniation causing severe central lumbar canal stenosis, while vertebral heights and marrow signal remain intact.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute osteoporotic vertebral compression fracture is tempting in an older adult with persistent low back pain, yet the vertebral bodies retain normal height while the L4–5 disc extrudes posteriorly into the central canal.\n\nReference · Hazzard 8e, ch. 102, pp. 1633–1635; Harrison 22e, ch. 18, p. 122, Figure 18-3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4e435caa3754d59795a69c77",
+    "sourceIndex": 45725,
+    "kind": "practice",
+    "q": "An 81-year-old man on multiple chronic medications presents to the emergency department with acute generalized weakness and lightheadedness. His electrocardiogram tracing is shown. Which immediate intravenous medication is indicated?",
+    "o": [
+      "Intravenous calcium gluconate",
+      "Intravenous magnesium sulfate",
+      "Intravenous atropine sulfate",
+      "Intravenous amiodarone bolus"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The tracing shows tall peaked T waves, flattened P waves, and widened ventricular depolarization (QRS) complexes typical of moderate-to-severe hyperkalemia, requiring immediate intravenous calcium gluconate to stabilize cardiac membranes.**\n\n**A. Intravenous calcium gluconate.** Intravenous calcium gluconate rapidly raises the action potential threshold and reverses depolarization blockade from hyperkalemia while definitive potassium-lowering therapies are prepared.\n**B. Intravenous magnesium sulfate.** Intravenous magnesium sulfate is the acute therapy for torsades de pointes with QT prolongation rather than hyperkalemic conduction toxicity.\n**C. Intravenous atropine sulfate.** Intravenous atropine treats vagally mediated sinus bradycardia or atrioventricular nodal block and does not reverse hyperkalemic membrane depolarization.\n**D. Intravenous amiodarone bolus.** Intravenous amiodarone treats ventricular or atrial tachyarrhythmias and does not protect against hyperkalemic sine-wave arrest.\n\nTrap: Intravenous amiodarone or atropine is tempting for a wide-complex abnormal tracing, yet peaked T waves with flattened P waves and ventricular complex widening signal hyperkalemia requiring immediate membrane stabilization with intravenous calcium.\n\nReference · Harrison 22e, ch. 247, p. 1874, Figure 247-14; ch. 56, p. 361.",
+    "ref": "Harrison 22e, ch. 247, p. 1874, Figure 247-14; ch. 56, p. 361",
+    "images": [
+      "data/mcq/images/dbf4243faa8fed0e55fe.png"
+    ],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 247, p. 1874, Figure 247-14; ch. 56, p. 361",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T22:18:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous calcium gluconate.** Intravenous calcium gluconate rapidly raises the action potential threshold and reverses depolarization blockade from hyperkalemia while definitive potassium-lowering therapies are prepared."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous magnesium sulfate.** Intravenous magnesium sulfate is the acute therapy for torsades de pointes with QT prolongation rather than hyperkalemic conduction toxicity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous atropine sulfate.** Intravenous atropine treats vagally mediated sinus bradycardia or atrioventricular nodal block and does not reverse hyperkalemic membrane depolarization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous amiodarone bolus.** Intravenous amiodarone treats ventricular or atrial tachyarrhythmias and does not protect against hyperkalemic sine-wave arrest."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The tracing shows tall peaked T waves, flattened P waves, and widened ventricular depolarization (QRS) complexes typical of moderate-to-severe hyperkalemia, requiring immediate intravenous calcium gluconate to stabilize cardiac membranes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous amiodarone or atropine is tempting for a wide-complex abnormal tracing, yet peaked T waves with flattened P waves and ventricular complex widening signal hyperkalemia requiring immediate membrane stabilization with intravenous calcium.\n\nReference · Harrison 22e, ch. 247, p. 1874, Figure 247-14; ch. 56, p. 361."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f314e03f30867a0b31561488",
+    "sourceIndex": 45726,
+    "kind": "practice",
+    "q": "A 79-year-old hospitalized woman develops sudden episodes of lightheadedness and palpitations on the medical ward. Her cardiac telemetry strip is shown. Which immediate intravenous medication is indicated?",
+    "o": [
+      "Intravenous adenosine rapid push",
+      "Intravenous atropine sulfate",
+      "Intravenous magnesium sulfate",
+      "Intravenous diltiazem infusion"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The telemetry strip shows pause-dependent polymorphic ventricular tachycardia with twisting ventricular depolarization (QRS) complexes (torsades de pointes), for which intravenous magnesium sulfate is the immediate first-line therapy to suppress recurrences.**\n\n**A. Intravenous adenosine rapid push.** Intravenous adenosine terminates atrioventricular-nodal-dependent supraventricular tachycardia and does not suppress pause-dependent polymorphic ventricular tachycardia.\n**B. Intravenous atropine sulfate.** Intravenous atropine treats vagal bradycardia, whereas torsades de pointes is treated first with intravenous magnesium sulfate alongside removal of offending QT-prolonging drugs.\n**C. Intravenous magnesium sulfate.** Intravenous administration of 1 to 2 g of magnesium sulfate usually suppresses recurrent episodes of torsades de pointes while QT-prolonging drugs are stopped and electrolyte deficits are corrected.\n**D. Intravenous diltiazem infusion.** Intravenous diltiazem slows atrioventricular nodal conduction in atrial fibrillation or atrial flutter and is inappropriate for polymorphic ventricular tachycardia.\n\nTrap: Intravenous adenosine or diltiazem is tempting for rapid bursts on telemetry, yet the long-short pause initiation and twisting polymorphic ventricular morphology define torsades de pointes requiring intravenous magnesium sulfate.\n\nReference · Harrison 22e, ch. 262, pp. 1969–1970, Figure 262-1B.",
+    "ref": "Harrison 22e, ch. 262, pp. 1969–1970, Figure 262-1B",
+    "images": [
+      "data/mcq/images/4d27fbf43254bc5c0178.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch262",
+    "chapterTitle": "Harrison 22e ch. 262 – Polymorphic Ventricular Tachycardia and Ventricular Fibrillation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 262, pp. 1969–1970, Figure 262-1B",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intravenous adenosine rapid push.** Intravenous adenosine terminates atrioventricular-nodal-dependent supraventricular tachycardia and does not suppress pause-dependent polymorphic ventricular tachycardia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous atropine sulfate.** Intravenous atropine treats vagal bradycardia, whereas torsades de pointes is treated first with intravenous magnesium sulfate alongside removal of offending QT-prolonging drugs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous magnesium sulfate.** Intravenous administration of 1 to 2 g of magnesium sulfate usually suppresses recurrent episodes of torsades de pointes while QT-prolonging drugs are stopped and electrolyte deficits are corrected."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous diltiazem infusion.** Intravenous diltiazem slows atrioventricular nodal conduction in atrial fibrillation or atrial flutter and is inappropriate for polymorphic ventricular tachycardia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The telemetry strip shows pause-dependent polymorphic ventricular tachycardia with twisting ventricular depolarization (QRS) complexes (torsades de pointes), for which intravenous magnesium sulfate is the immediate first-line therapy to suppress recurrences.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous adenosine or diltiazem is tempting for rapid bursts on telemetry, yet the long-short pause initiation and twisting polymorphic ventricular morphology define torsades de pointes requiring intravenous magnesium sulfate.\n\nReference · Harrison 22e, ch. 262, pp. 1969–1970, Figure 262-1B."
+      }
+    ]
+  },
+  {
+    "id": "mcq-d49c09e3bf0c75d1958c0952",
+    "sourceIndex": 45727,
+    "kind": "practice",
+    "q": "An 84-year-old man is evaluated for two episodes of unexplained syncope. Routine blood tests are normal and he takes no cardiac medications. His 12-lead electrocardiogram is shown. Which diagnosis and management plan best apply?",
+    "o": [
+      "First-degree block managed with clinical observation",
+      "Ventricular tachycardia managed with defibrillator evaluation",
+      "Supraventricular tachycardia managed with catheter ablation",
+      "Sinus arrest managed with permanent pacemaker implantation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The tracing demonstrates a prolonged sinus arrest of 4.2 seconds without P waves or escape activity, representing symptomatic sinus node dysfunction that warrants permanent pacemaker implantation.**\n\n**A. First-degree block managed with clinical observation.** First-degree atrioventricular block shows 1 to 1 conduction with a prolonged PR interval exceeding 200 ms rather than a prolonged flatline pause without P waves.\n**B. Ventricular tachycardia managed with defibrillator evaluation.** Ventricular tachycardia presents with rapid wide ventricular beats rather than complete electrical standstill during a prolonged sinus pause.\n**C. Supraventricular tachycardia managed with catheter ablation.** Supraventricular tachycardia produces rapid regular atrial-driven contractions rather than abrupt cessation of sinus node depolarization.\n**D. Sinus arrest managed with permanent pacemaker implantation.** Permanent pacemaker implantation is indicated for symptomatic sinus node dysfunction, including prolonged sinus arrest, when not attributable to reversible or physiologic causes.\n\nTrap: Ventricular tachycardia managed with defibrillator evaluation is tempting in an older adult presenting with abrupt unexplained syncope, yet the tracing shows a prolonged 4.2-second flatline pause without P waves confirming sinus arrest requiring permanent pacing.\n\nReference · Hazzard 8e, ch. 77, pp. 1196–1199, Figure 77-1B, Table 77-3.",
+    "ref": "Hazzard 8e, ch. 77, pp. 1196–1199, Figure 77-1B, Table 77-3",
+    "images": [
+      "data/mcq/images/f6658246a6710eb083c5.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 77, pp. 1196–1199, Figure 77-1B, Table 77-3",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T22:18:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". First-degree block managed with clinical observation.** First-degree atrioventricular block shows 1 to 1 conduction with a prolonged PR interval exceeding 200 ms rather than a prolonged flatline pause without P waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Ventricular tachycardia managed with defibrillator evaluation.** Ventricular tachycardia presents with rapid wide ventricular beats rather than complete electrical standstill during a prolonged sinus pause."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Supraventricular tachycardia managed with catheter ablation.** Supraventricular tachycardia produces rapid regular atrial-driven contractions rather than abrupt cessation of sinus node depolarization."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sinus arrest managed with permanent pacemaker implantation.** Permanent pacemaker implantation is indicated for symptomatic sinus node dysfunction, including prolonged sinus arrest, when not attributable to reversible or physiologic causes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The tracing demonstrates a prolonged sinus arrest of 4.2 seconds without P waves or escape activity, representing symptomatic sinus node dysfunction that warrants permanent pacemaker implantation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ventricular tachycardia managed with defibrillator evaluation is tempting in an older adult presenting with abrupt unexplained syncope, yet the tracing shows a prolonged 4.2-second flatline pause without P waves confirming sinus arrest requiring permanent pacing.\n\nReference · Hazzard 8e, ch. 77, pp. 1196–1199, Figure 77-1B, Table 77-3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-2729df99277594e5fa154b44",
+    "sourceIndex": 45728,
+    "kind": "practice",
+    "q": "An 80-year-old woman is evaluated after two episodes of lightheadedness. Routine laboratory tests are normal and she takes no cardiac medications. Her 12-lead electrocardiogram is shown. Which rhythm diagnosis and plan best fit?",
+    "o": [
+      "Atrial fibrillation requiring oral anticoagulation",
+      "Mobitz type II block requiring permanent pacing",
+      "Mobitz type I block requiring clinical observation",
+      "Sinus tachycardia requiring noncardiac evaluation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The electrocardiogram shows periodic single nonconducted P waves with a constant PR interval before and after each dropped beat, diagnostic of Mobitz type II atrioventricular block requiring permanent pacemaker implantation.**\n\n**A. Atrial fibrillation requiring oral anticoagulation.** Atrial fibrillation lacks organized sinus P waves, whereas regular P waves with intermittent dropped ventricular beats are clearly present here.\n**B. Mobitz type II block requiring permanent pacing.** Symptomatic acquired second-degree Mobitz type II atrioventricular block not attributable to reversible causes is a direct indication for permanent pacemaker implantation.\n**C. Mobitz type I block requiring clinical observation.** Mobitz type I block shows progressive PR interval prolongation before the nonconducted P wave, whereas the PR interval remains fixed here.\n**D. Sinus tachycardia requiring noncardiac evaluation.** Sinus tachycardia presents with a rapid regular sinus rhythm with 1 to 1 conduction rather than dropped ventricular beats.\n\nTrap: Mobitz type I block requiring clinical observation is tempting when seeing intermittent dropped beats, yet measuring the PR intervals before and after the nonconducted P wave confirms they remain constant, establishing Mobitz type II block.\n\nReference · Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4C, Table 77-4.",
+    "ref": "Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4C, Table 77-4",
+    "images": [
+      "data/mcq/images/7dfd231e772a344a0326.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4C, Table 77-4",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Atrial fibrillation requiring oral anticoagulation.** Atrial fibrillation lacks organized sinus P waves, whereas regular P waves with intermittent dropped ventricular beats are clearly present here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Mobitz type II block requiring permanent pacing.** Symptomatic acquired second-degree Mobitz type II atrioventricular block not attributable to reversible causes is a direct indication for permanent pacemaker implantation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Mobitz type I block requiring clinical observation.** Mobitz type I block shows progressive PR interval prolongation before the nonconducted P wave, whereas the PR interval remains fixed here."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Sinus tachycardia requiring noncardiac evaluation.** Sinus tachycardia presents with a rapid regular sinus rhythm with 1 to 1 conduction rather than dropped ventricular beats."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The electrocardiogram shows periodic single nonconducted P waves with a constant PR interval before and after each dropped beat, diagnostic of Mobitz type II atrioventricular block requiring permanent pacemaker implantation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mobitz type I block requiring clinical observation is tempting when seeing intermittent dropped beats, yet measuring the PR intervals before and after the nonconducted P wave confirms they remain constant, establishing Mobitz type II block.\n\nReference · Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4C, Table 77-4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-4e745db4f8bdd4f3fa8ebc56",
+    "sourceIndex": 45729,
+    "kind": "practice",
+    "q": "An 83-year-old woman presents with fatigue and presyncope. Serum potassium, troponin, and thyroid studies are normal, and she takes no negative chronotropic drugs. Her 12-lead electrocardiogram is shown. Which rhythm diagnosis is demonstrated?",
+    "o": [
+      "First-degree atrioventricular block",
+      "Second-degree Mobitz type I block",
+      "Third-degree complete atrioventricular block",
+      "Atrial fibrillation with slow ventricular response"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Regular P waves march independently across a slow, regular wide ventricular escape rhythm with complete atrioventricular dissociation, establishing third-degree complete atrioventricular block.**\n\n**A. First-degree atrioventricular block.** First-degree atrioventricular block shows 1 to 1 conduction with a fixed prolonged PR interval exceeding 200 ms, whereas here the P waves and ventricular complexes are completely dissociated.\n**B. Second-degree Mobitz type I block.** Second-degree Mobitz type I block conducts most P waves with progressive PR prolongation before a periodic dropped beat, rather than complete absence of atrioventricular conduction.\n**C. Third-degree complete atrioventricular block.** Third-degree complete atrioventricular block is defined by P waves at a constant rate and ventricular complexes at a constant slower rate with no evidence of conduction, warranting permanent pacing.\n**D. Atrial fibrillation with slow ventricular response.** Atrial fibrillation lacks organized regular P waves and produces an irregularly irregular ventricular rhythm rather than a regular escape rhythm with marching P waves.\n\nTrap: Atrial fibrillation with slow ventricular response is tempting when seeing slow wide ventricular complexes, yet organized regular P waves march through the rhythm strip completely dissociated from the regular escape beats.\n\nReference · Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4D, Table 77-4.",
+    "ref": "Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4D, Table 77-4",
+    "images": [
+      "data/mcq/images/e30236d66937d91c7ebe.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4D, Table 77-4",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". First-degree atrioventricular block.** First-degree atrioventricular block shows 1 to 1 conduction with a fixed prolonged PR interval exceeding 200 ms, whereas here the P waves and ventricular complexes are completely dissociated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Second-degree Mobitz type I block.** Second-degree Mobitz type I block conducts most P waves with progressive PR prolongation before a periodic dropped beat, rather than complete absence of atrioventricular conduction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Third-degree complete atrioventricular block.** Third-degree complete atrioventricular block is defined by P waves at a constant rate and ventricular complexes at a constant slower rate with no evidence of conduction, warranting permanent pacing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Atrial fibrillation with slow ventricular response.** Atrial fibrillation lacks organized regular P waves and produces an irregularly irregular ventricular rhythm rather than a regular escape rhythm with marching P waves."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Regular P waves march independently across a slow, regular wide ventricular escape rhythm with complete atrioventricular dissociation, establishing third-degree complete atrioventricular block.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Atrial fibrillation with slow ventricular response is tempting when seeing slow wide ventricular complexes, yet organized regular P waves march through the rhythm strip completely dissociated from the regular escape beats.\n\nReference · Hazzard 8e, ch. 77, pp. 1198–1199, Figure 77-4D, Table 77-4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-b59555b19a9283b66e9184b2",
+    "sourceIndex": 45730,
+    "kind": "practice",
+    "q": "A 79-year-old man with chronic heart failure (left ventricular ejection fraction 30 percent) and hypertension attends a routine follow-up visit. He is clinically stable with no volume overload on examination, and blood pressure is 124/74 mmHg. His 12-lead electrocardiogram is shown. Which management step is most appropriate?",
+    "o": [
+      "Refer for cardiac resynchronization pacemaker implantation",
+      "Initiate oral beta-blocker and direct oral anticoagulant",
+      "Initiate oral diltiazem for ventricular rate control",
+      "Perform urgent coronary angiography for acute ischemia"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The 12-lead electrocardiogram shows irregularly irregular narrow ventricular complexes without discrete P waves, confirming atrial fibrillation; with left ventricular ejection fraction 30 percent, beta-blocker rate control and oral anticoagulation are indicated while diltiazem must be avoided.**\n\n**A. Refer for cardiac resynchronization pacemaker implantation.** Cardiac resynchronization therapy benefits patients with reduced ejection fraction and sinus rhythm with wide left bundle branch block, whereas this tracing shows narrow-complex atrial fibrillation.\n**B. Initiate oral beta-blocker and direct oral anticoagulant.** Beta-blockers are first-line for rate control in atrial fibrillation with reduced ejection fraction, and older adults with heart failure and hypertension have a high stroke risk requiring oral anticoagulation.\n**C. Initiate oral diltiazem for ventricular rate control.** Non-dihydropyridine calcium channel blockers such as diltiazem are associated with higher mortality in patients with left ventricular ejection fraction below 40 percent.\n**D. Perform urgent coronary angiography for acute ischemia.** No acute ST-segment elevation myocardial infarction is present on this 12-lead tracing to warrant emergent coronary angiography.\n\nTrap: Oral diltiazem is tempting as a standard rate-control agent for atrial fibrillation, yet non-dihydropyridine calcium channel blockers increase mortality when left ventricular ejection fraction is below 40 percent.\n\nReference · Hazzard 8e, ch. 77, pp. 1199, 1201–1202; Harrison 22e, ch. 258, p. 1938, Figure 258-1.",
+    "ref": "Hazzard 8e, ch. 77, pp. 1199, 1201–1202; Harrison 22e, ch. 258, p. 1938, Figure 258-1",
+    "images": [
+      "data/mcq/images/da0d5ff0b752c902423d.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "77",
+    "chapterTitle": "Cardiac Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 77, pp. 1199, 1201–1202; Harrison 22e, ch. 258, p. 1938, Figure 258-1",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T22:18:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Refer for cardiac resynchronization pacemaker implantation.** Cardiac resynchronization therapy benefits patients with reduced ejection fraction and sinus rhythm with wide left bundle branch block, whereas this tracing shows narrow-complex atrial fibrillation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Initiate oral beta-blocker and direct oral anticoagulant.** Beta-blockers are first-line for rate control in atrial fibrillation with reduced ejection fraction, and older adults with heart failure and hypertension have a high stroke risk requiring oral anticoagulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate oral diltiazem for ventricular rate control.** Non-dihydropyridine calcium channel blockers such as diltiazem are associated with higher mortality in patients with left ventricular ejection fraction below 40 percent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform urgent coronary angiography for acute ischemia.** No acute ST-segment elevation myocardial infarction is present on this 12-lead tracing to warrant emergent coronary angiography."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The 12-lead electrocardiogram shows irregularly irregular narrow ventricular complexes without discrete P waves, confirming atrial fibrillation; with left ventricular ejection fraction 30 percent, beta-blocker rate control and oral anticoagulation are indicated while diltiazem must be avoided.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral diltiazem is tempting as a standard rate-control agent for atrial fibrillation, yet non-dihydropyridine calcium channel blockers increase mortality when left ventricular ejection fraction is below 40 percent.\n\nReference · Hazzard 8e, ch. 77, pp. 1199, 1201–1202; Harrison 22e, ch. 258, p. 1938, Figure 258-1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-137a3b19243b6871e3a895c5",
+    "sourceIndex": 45731,
+    "kind": "practice",
+    "q": "A 76-year-old woman presents to clinic 2 days after noticing the chest wall rash shown in the photograph. She has no systemic illness or immune compromise. What is the most appropriate initial pharmacologic treatment?",
+    "o": [
+      "Oral cephalexin therapy",
+      "Topical triamcinolone cream",
+      "Topical clotrimazole cream",
+      "Oral valacyclovir therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The photograph shows grouped erythematous vesicles distributed along a unilateral thoracic dermatome, diagnostic of acute herpes zoster within 72 hours of rash onset and best treated with oral valacyclovir or famciclovir.**\n\n**A. Oral cephalexin therapy.** Oral cephalexin treats bacterial cellulitis, whereas grouped vesicles confined to a single unilateral dermatome establish viral reactivation of herpes zoster.\n**B. Topical triamcinolone cream.** Topical corticosteroids do not inhibit varicella-zoster virus replication, and routine corticosteroid use is discouraged because of adverse effects and dissemination risk.\n**C. Topical clotrimazole cream.** Topical antifungals treat superficial dermatophyte or Candida infections rather than grouped dermatomal vesicles of herpes zoster.\n**D. Oral valacyclovir therapy.** Oral valacyclovir or famciclovir started within 72 hours of rash onset inhibits viral replication, shortens acute healing, and reduces acute and chronic zoster pain in older adults.\n\nTrap: Oral cephalexin therapy or topical triamcinolone cream is tempting for a painful erythematous trunk rash, yet grouped vesicles restricted to a unilateral thoracic dermatome confirm herpes zoster needing early oral antiviral therapy.\n\nReference · Hazzard 8e, ch. 107, pp. 1726–1728, Figure 107-3, Table 107-1.",
+    "ref": "Hazzard 8e, ch. 107, pp. 1726–1728, Figure 107-3, Table 107-1",
+    "images": [
+      "data/mcq/images/6ba1d9e0e9b0e68bb664.png"
+    ],
+    "topic": 27,
+    "law": false,
+    "chapter": "107",
+    "chapterTitle": "Other Viruses: Human Immunodeficiency Virus Infection and Herpes Zoster",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 107, pp. 1726–1728, Figure 107-3, Table 107-1",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral cephalexin therapy.** Oral cephalexin treats bacterial cellulitis, whereas grouped vesicles confined to a single unilateral dermatome establish viral reactivation of herpes zoster."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topical triamcinolone cream.** Topical corticosteroids do not inhibit varicella-zoster virus replication, and routine corticosteroid use is discouraged because of adverse effects and dissemination risk."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Topical clotrimazole cream.** Topical antifungals treat superficial dermatophyte or Candida infections rather than grouped dermatomal vesicles of herpes zoster."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral valacyclovir therapy.** Oral valacyclovir or famciclovir started within 72 hours of rash onset inhibits viral replication, shortens acute healing, and reduces acute and chronic zoster pain in older adults."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows grouped erythematous vesicles distributed along a unilateral thoracic dermatome, diagnostic of acute herpes zoster within 72 hours of rash onset and best treated with oral valacyclovir or famciclovir.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral cephalexin therapy or topical triamcinolone cream is tempting for a painful erythematous trunk rash, yet grouped vesicles restricted to a unilateral thoracic dermatome confirm herpes zoster needing early oral antiviral therapy.\n\nReference · Hazzard 8e, ch. 107, pp. 1726–1728, Figure 107-3, Table 107-1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-cd3c27e84e9c9c723b2f0648",
+    "sourceIndex": 45732,
+    "kind": "practice",
+    "q": "A 72-year-old man with type 2 diabetes presents to an outpatient clinic with 3 days of cough and low-grade fever. Blood pressure is 128/76 mmHg, respiratory rate is 18 breaths/min, and room-air oxygen saturation is 96 percent. His chest radiograph is shown. What is the best initial management?",
+    "o": [
+      "Symptomatic care and follow-up for viral bronchitis",
+      "Oral amoxicillin-clavulanate plus azithromycin",
+      "Urgent emergency referral for pleural tube drainage",
+      "Oral furosemide escalation for pulmonary congestion"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The chest radiograph reveals right lower-zone consolidation confirming community-acquired pneumonia; because his vital signs and oxygenation are stable, outpatient oral amoxicillin-clavulanate plus a macrolide fits his diabetes comorbidity.**\n\n**A. Symptomatic care and follow-up for viral bronchitis.** A dense right lower-zone opacity confirms community-acquired pneumonia requiring empirical antibacterial therapy rather than symptomatic care alone.\n**B. Oral amoxicillin-clavulanate plus azithromycin.** With stable vitals and room-air oxygen saturation at 92 percent or above, hospitalization may not be necessary. Comorbid diabetes warrants outpatient combination therapy with amoxicillin-clavulanate plus a macrolide or doxycycline.\n**C. Urgent emergency referral for pleural tube drainage.** No visceral pleural line or collapsed lung margin is present on the radiograph to indicate a pneumothorax requiring tube thoracostomy.\n**D. Oral furosemide escalation for pulmonary congestion.** Unilateral focal right lower-zone airspace consolidation points to bacterial pneumonia rather than diffuse bilateral vascular congestion of heart failure.\n\nTrap: Symptomatic care and follow-up for viral bronchitis is tempting in a well-appearing outpatient with normal vital signs and 3 days of cough, yet the chest radiograph confirms right lower-zone pneumonia requiring combination oral antibiotics in a patient with diabetes.\n\nReference · Harrison 22e, ch. 131, pp. 1026–1027, Table 131-4.",
+    "ref": "Harrison 22e, ch. 131, pp. 1026–1027, Table 131-4",
+    "images": [
+      "data/mcq/images/4b9c9677f6c738863c9e.png"
+    ],
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch131",
+    "chapterTitle": "Harrison 22e ch. 131 – Pneumonia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 131, pp. 1026–1027, Table 131-4",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Symptomatic care and follow-up for viral bronchitis.** A dense right lower-zone opacity confirms community-acquired pneumonia requiring empirical antibacterial therapy rather than symptomatic care alone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Oral amoxicillin-clavulanate plus azithromycin.** With stable vitals and room-air oxygen saturation at 92 percent or above, hospitalization may not be necessary. Comorbid diabetes warrants outpatient combination therapy with amoxicillin-clavulanate plus a macrolide or doxycycline."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urgent emergency referral for pleural tube drainage.** No visceral pleural line or collapsed lung margin is present on the radiograph to indicate a pneumothorax requiring tube thoracostomy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral furosemide escalation for pulmonary congestion.** Unilateral focal right lower-zone airspace consolidation points to bacterial pneumonia rather than diffuse bilateral vascular congestion of heart failure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The chest radiograph reveals right lower-zone consolidation confirming community-acquired pneumonia; because his vital signs and oxygenation are stable, outpatient oral amoxicillin-clavulanate plus a macrolide fits his diabetes comorbidity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Symptomatic care and follow-up for viral bronchitis is tempting in a well-appearing outpatient with normal vital signs and 3 days of cough, yet the chest radiograph confirms right lower-zone pneumonia requiring combination oral antibiotics in a patient with diabetes.\n\nReference · Harrison 22e, ch. 131, pp. 1026–1027, Table 131-4."
+      }
+    ]
+  },
+  {
+    "id": "mcq-9a2adc06b812cd613394f708",
+    "sourceIndex": 45733,
+    "kind": "practice",
+    "q": "A 76-year-old man with chronic obstructive pulmonary disease presents to the emergency department with worsening dyspnea and chest discomfort. Blood pressure is 126/78 mmHg and room-air oxygen saturation is 90 percent. His chest radiograph is shown. What is the most appropriate immediate intervention?",
+    "o": [
+      "Inhaled bronchodilators and systemic corticosteroids",
+      "Intravenous ceftriaxone plus azithromycin",
+      "Tube thoracostomy for pleural air drainage",
+      "Intravenous furosemide and noninvasive ventilation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The chest radiograph shows a large right pneumothorax with a visible visceral pleural line and absent peripheral lung markings in a patient with chronic obstructive pulmonary disease (COPD), requiring immediate tube thoracostomy drainage.**\n\n**A. Inhaled bronchodilators and systemic corticosteroids.** Bronchodilators and systemic corticosteroids treat an uncomplicated exacerbation of chronic obstructive pulmonary disease, whereas this radiograph demonstrates a large secondary spontaneous pneumothorax requiring pleural drainage.\n**B. Intravenous ceftriaxone plus azithromycin.** No lobar parenchymal consolidation is present to support community-acquired pneumonia as the cause of acute dyspnea and chest discomfort.\n**C. Tube thoracostomy for pleural air drainage.** Nearly all patients with secondary spontaneous pneumothorax due to underlying lung disease such as chronic obstructive pulmonary disease should be treated with tube drainage because of reduced pulmonary reserve.\n**D. Intravenous furosemide and noninvasive ventilation.** Positive-pressure noninvasive ventilation would worsen air trapping and risk tension physiology in an undrained pneumothorax.\n\nTrap: Inhaled bronchodilators and systemic corticosteroids are tempting for worsening dyspnea in a patient with chronic obstructive pulmonary disease, yet the chest radiograph reveals a large right secondary spontaneous pneumothorax requiring tube drainage.\n\nReference · Harrison 22e, ch. 305, p. 2271.",
+    "ref": "Harrison 22e, ch. 305, p. 2271",
+    "images": [
+      "data/mcq/images/geri_2022jun_basic_q127.webp"
+    ],
+    "topic": 63,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch305",
+    "chapterTitle": "Harrison 22e ch. 305 – Disorders of the Pleura",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 305, p. 2271",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Inhaled bronchodilators and systemic corticosteroids.** Bronchodilators and systemic corticosteroids treat an uncomplicated exacerbation of chronic obstructive pulmonary disease, whereas this radiograph demonstrates a large secondary spontaneous pneumothorax requiring pleural drainage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous ceftriaxone plus azithromycin.** No lobar parenchymal consolidation is present to support community-acquired pneumonia as the cause of acute dyspnea and chest discomfort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Tube thoracostomy for pleural air drainage.** Nearly all patients with secondary spontaneous pneumothorax due to underlying lung disease such as chronic obstructive pulmonary disease should be treated with tube drainage because of reduced pulmonary reserve."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous furosemide and noninvasive ventilation.** Positive-pressure noninvasive ventilation would worsen air trapping and risk tension physiology in an undrained pneumothorax."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The chest radiograph shows a large right pneumothorax with a visible visceral pleural line and absent peripheral lung markings in a patient with chronic obstructive pulmonary disease (COPD), requiring immediate tube thoracostomy drainage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inhaled bronchodilators and systemic corticosteroids are tempting for worsening dyspnea in a patient with chronic obstructive pulmonary disease, yet the chest radiograph reveals a large right secondary spontaneous pneumothorax requiring tube drainage.\n\nReference · Harrison 22e, ch. 305, p. 2271."
+      }
+    ]
+  },
+  {
+    "id": "mcq-0c93fb04b0ff1d9c1bcd761a",
+    "sourceIndex": 45734,
+    "kind": "practice",
+    "q": "An 84-year-old woman with moderate dementia falls at home and cannot bear weight on her right leg. Her pelvic radiograph is shown. Which surgical procedure is most appropriate for this fracture pattern?",
+    "o": [
+      "Bipolar hemiarthroplasty of the right hip",
+      "Total hip arthroplasty of the right hip",
+      "Internal fixation with multiple cancellous screws",
+      "Internal fixation with an intramedullary nail"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017",
+    "explanation": "**The pelvic radiograph shows a displaced, unstable right intertrochanteric hip fracture with a detached lesser trochanter, which is managed with internal fixation using an intramedullary nail rather than arthroplasty.**\n\n**A. Bipolar hemiarthroplasty of the right hip.** Bipolar hemiarthroplasty is indicated for displaced intracapsular femoral-neck fractures in patients with cognitive impairment, whereas extracapsular intertrochanteric fractures preserve femoral-head blood supply and heal with internal fixation.\n**B. Total hip arthroplasty of the right hip.** Total hip arthroplasty is reserved for displaced femoral-neck fractures in healthy, cognitively intact independent walkers rather than intertrochanteric fractures.\n**C. Internal fixation with multiple cancellous screws.** Multiple cancellous screws are recommended for nondisplaced intracapsular femoral-neck fractures and lack the biomechanical strength required for an unstable intertrochanteric fracture.\n**D. Internal fixation with an intramedullary nail.** Unstable intertrochanteric fractures with a large posteromedial fragment involving the lesser trochanter are typically managed with intramedullary nail fixation.\n\nTrap: Bipolar hemiarthroplasty is tempting for an 84-year-old woman with dementia and a displaced hip fracture, yet the fracture line crosses the intertrochanteric region rather than the femoral neck, requiring internal fixation with an intramedullary nail.\n\nReference · Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2C and Figure 3, PDF pp. 3–4, 7.",
+    "ref": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2C and Figure 3, PDF pp. 3–4, 7",
+    "images": [
+      "data/mcq/images/446a37af61e273ca2948.png"
+    ],
+    "topic": 48,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Bhandari & Swiontkowski, NEJM 2017",
+      "locator": "Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2C and Figure 3, PDF pp. 3–4, 7",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:02:06+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Bipolar hemiarthroplasty of the right hip.** Bipolar hemiarthroplasty is indicated for displaced intracapsular femoral-neck fractures in patients with cognitive impairment, whereas extracapsular intertrochanteric fractures preserve femoral-head blood supply and heal with internal fixation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Total hip arthroplasty of the right hip.** Total hip arthroplasty is reserved for displaced femoral-neck fractures in healthy, cognitively intact independent walkers rather than intertrochanteric fractures."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Internal fixation with multiple cancellous screws.** Multiple cancellous screws are recommended for nondisplaced intracapsular femoral-neck fractures and lack the biomechanical strength required for an unstable intertrochanteric fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Internal fixation with an intramedullary nail.** Unstable intertrochanteric fractures with a large posteromedial fragment involving the lesser trochanter are typically managed with intramedullary nail fixation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The pelvic radiograph shows a displaced, unstable right intertrochanteric hip fracture with a detached lesser trochanter, which is managed with internal fixation using an intramedullary nail rather than arthroplasty.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Bipolar hemiarthroplasty is tempting for an 84-year-old woman with dementia and a displaced hip fracture, yet the fracture line crosses the intertrochanteric region rather than the femoral neck, requiring internal fixation with an intramedullary nail.\n\nReference · Bhandari & Swiontkowski, Management of Acute Hip Fracture, NEJM 2017, Figure 2C and Figure 3, PDF pp. 3–4, 7."
+      }
+    ]
+  },
+  {
+    "id": "mcq-1665e519dc610003d952ba9d",
+    "sourceIndex": 45735,
+    "kind": "practice",
+    "q": "A 77-year-old man with hypertension arrives in the emergency department 90 minutes after sudden onset of right-sided weakness and slurred speech. Blood pressure is 196/104 mmHg and fingerstick glucose is normal. His noncontrast head computed tomography scan is shown. What is the best immediate management?",
+    "o": [
+      "Lower systolic blood pressure to 130 to 150 mmHg and avoid thrombolysis",
+      "Lower blood pressure below 185/110 mmHg and give intravenous thrombolysis",
+      "Withhold blood pressure lowering and start oral aspirin monotherapy",
+      "Perform urgent posterior-fossa surgical hematoma evacuation"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The noncontrast head computed tomography (CT) scan demonstrates an acute left putaminal hypertensive intracerebral hemorrhage (ICH), which contraindicates thrombolysis and warrants acute blood pressure lowering to a systolic target of 130 to 150 mmHg.**\n\n**A. Lower systolic blood pressure to 130 to 150 mmHg and avoid thrombolysis.** In spontaneous intracerebral hemorrhage with elevated systolic blood pressure, acute lowering to a target of 130 to 150 mmHg with titratable intravenous agents is endorsed while avoiding thrombolytics or antiplatelets.\n**B. Lower blood pressure below 185/110 mmHg and give intravenous thrombolysis.** Intravenous thrombolysis is strictly contraindicated once noncontrast head imaging confirms acute intraparenchymal hemorrhage rather than ischemic stroke.\n**C. Withhold blood pressure lowering and start oral aspirin monotherapy.** Aspirin is used for acute ischemic stroke after hemorrhage is excluded and would worsen bleeding in an acute putaminal hematoma.\n**D. Perform urgent posterior-fossa surgical hematoma evacuation.** Urgent posterior-fossa evacuation is reserved for cerebellar hemorrhage with depressed mental status or brainstem compression, whereas this hematoma is located in the supratentorial left putamen.\n\nTrap: Lowering blood pressure below 185/110 mmHg and giving intravenous thrombolysis is tempting at 90 minutes after sudden hemiparesis, yet the head scan shows a bright left putaminal hemorrhage where thrombolysis is contraindicated.\n\nReference · Harrison 22e, ch. 439, pp. 3453–3454, Figure 439-1.",
+    "ref": "Harrison 22e, ch. 439, pp. 3453–3454, Figure 439-1",
+    "images": [
+      "data/mcq/images/4881d99c555e53d7c544.png"
+    ],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch439",
+    "chapterTitle": "Harrison 22e ch. 439 – Intracerebral Hemorrhage",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 439, pp. 3453–3454, Figure 439-1",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower systolic blood pressure to 130 to 150 mmHg and avoid thrombolysis.** In spontaneous intracerebral hemorrhage with elevated systolic blood pressure, acute lowering to a target of 130 to 150 mmHg with titratable intravenous agents is endorsed while avoiding thrombolytics or antiplatelets."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Lower blood pressure below 185/110 mmHg and give intravenous thrombolysis.** Intravenous thrombolysis is strictly contraindicated once noncontrast head imaging confirms acute intraparenchymal hemorrhage rather than ischemic stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Withhold blood pressure lowering and start oral aspirin monotherapy.** Aspirin is used for acute ischemic stroke after hemorrhage is excluded and would worsen bleeding in an acute putaminal hematoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform urgent posterior-fossa surgical hematoma evacuation.** Urgent posterior-fossa evacuation is reserved for cerebellar hemorrhage with depressed mental status or brainstem compression, whereas this hematoma is located in the supratentorial left putamen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The noncontrast head computed tomography (CT) scan demonstrates an acute left putaminal hypertensive intracerebral hemorrhage (ICH), which contraindicates thrombolysis and warrants acute blood pressure lowering to a systolic target of 130 to 150 mmHg.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lowering blood pressure below 185/110 mmHg and giving intravenous thrombolysis is tempting at 90 minutes after sudden hemiparesis, yet the head scan shows a bright left putaminal hemorrhage where thrombolysis is contraindicated.\n\nReference · Harrison 22e, ch. 439, pp. 3453–3454, Figure 439-1."
+      }
+    ]
+  },
+  {
+    "id": "mcq-a5cac48fc04ebfcf54a18075",
+    "sourceIndex": 45736,
+    "kind": "practice",
+    "q": "A 78-year-old man with untreated atrial fibrillation wakes up with right hemiparesis and expressive aphasia; he was last known well 8 hours ago. His emergency brain imaging studies are shown. What is the most appropriate immediate intervention?",
+    "o": [
+      "Lower systolic blood pressure to 130 to 150 mmHg",
+      "Proceed with urgent endovascular mechanical thrombectomy",
+      "Start oral aspirin and supportive stroke-unit care alone",
+      "Start therapeutic intravenous anticoagulation for venous thrombosis"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The scans exclude hemorrhage and show a left middle cerebral artery (MCA) occlusion with a large salvageable perfusion mismatch, making urgent endovascular mechanical thrombectomy the indicated intervention despite the 8-hour window.**\n\n**A. Lower systolic blood pressure to 130 to 150 mmHg.** Noncontrast head imaging shows no intracerebral hemorrhage and instead reveals a hyperdense left middle cerebral artery sign indicating acute arterial occlusion.\n**B. Proceed with urgent endovascular mechanical thrombectomy.** Extending the endovascular thrombectomy window beyond 6 hours improves functional outcomes when perfusion imaging demonstrates good vascular collaterals and salvageable tissue with minimal core infarction.\n**C. Start oral aspirin and supportive stroke-unit care alone.** Aspirin and supportive care alone miss the large salvageable ischemic penumbra on perfusion imaging, where mechanical thrombectomy substantially increases functional independence.\n**D. Start therapeutic intravenous anticoagulation for venous thrombosis.** Routine therapeutic heparin has no proven benefit in acute arterial ischemic stroke and increases the risk of hemorrhage, being reserved for dural venous sinus thrombosis rather than arterial occlusion.\n\nTrap: Starting oral aspirin and supportive care alone is tempting at 8 hours after last known well outside the intravenous thrombolysis window, yet perfusion imaging demonstrates a large salvageable mismatch amenable to urgent mechanical thrombectomy.\n\nReference · Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3.",
+    "ref": "Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3",
+    "images": [
+      "data/mcq/images/6716d561845701ca6933.png"
+    ],
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower systolic blood pressure to 130 to 150 mmHg.** Noncontrast head imaging shows no intracerebral hemorrhage and instead reveals a hyperdense left middle cerebral artery sign indicating acute arterial occlusion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Proceed with urgent endovascular mechanical thrombectomy.** Extending the endovascular thrombectomy window beyond 6 hours improves functional outcomes when perfusion imaging demonstrates good vascular collaterals and salvageable tissue with minimal core infarction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start oral aspirin and supportive stroke-unit care alone.** Aspirin and supportive care alone miss the large salvageable ischemic penumbra on perfusion imaging, where mechanical thrombectomy substantially increases functional independence."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start therapeutic intravenous anticoagulation for venous thrombosis.** Routine therapeutic heparin has no proven benefit in acute arterial ischemic stroke and increases the risk of hemorrhage, being reserved for dural venous sinus thrombosis rather than arterial occlusion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The scans exclude hemorrhage and show a left middle cerebral artery (MCA) occlusion with a large salvageable perfusion mismatch, making urgent endovascular mechanical thrombectomy the indicated intervention despite the 8-hour window.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting oral aspirin and supportive care alone is tempting at 8 hours after last known well outside the intravenous thrombolysis window, yet perfusion imaging demonstrates a large salvageable mismatch amenable to urgent mechanical thrombectomy.\n\nReference · Harrison 22e, ch. 438, pp. 3442–3443, Figure 438-3."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c07e9fd4cbb50c3c8dce5775",
+    "sourceIndex": 45737,
+    "kind": "practice",
+    "q": "A 79-year-old man is evaluated for fatigue and newly detected normocytic anemia. His peripheral blood smear is shown. Which diagnostic test most directly evaluates the underlying abnormality demonstrated on this smear?",
+    "o": [
+      "Serum haptoglobin and lactate dehydrogenase",
+      "Serum vitamin B12 and methylmalonic acid",
+      "Serum protein electrophoresis and free light chains",
+      "Serum iron studies and ferritin concentration"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The blood smear shows red blood cells aligned in linear coin-like stacks (rouleaux formation), which is linked to elevated serum protein levels and prompts evaluation with serum protein electrophoresis and free light chains.**\n\n**A. Serum haptoglobin and lactate dehydrogenase.** Haptoglobin and lactate dehydrogenase evaluate hemolytic anemia with spherocytes or fragmented red cells rather than stacked red cell columns.\n**B. Serum vitamin B12 and methylmalonic acid.** Vitamin B12 and methylmalonic acid evaluate macroovalocytes and hypersegmented neutrophils of megaloblastic anemia rather than normocytic rouleaux formation.\n**C. Serum protein electrophoresis and free light chains.** Rouleaux formation reflects increased serum protein concentrations such as monoclonal immunoglobulins in multiple myeloma, making serum protein electrophoresis and free light chains the direct next test.\n**D. Serum iron studies and ferritin concentration.** Iron studies and ferritin evaluate hypochromic microcytic red blood cells of iron deficiency rather than stacked normocytic erythrocytes.\n\nTrap: Serum haptoglobin and lactate dehydrogenase are tempting because the clumped red cells mimic agglutination, yet orderly linear stacks indicate rouleaux from elevated serum proteins rather than immune agglutination or hemolysis.\n\nReference · Harrison 22e, ch. 65, p. 439, Figure 65-9.",
+    "ref": "Harrison 22e, ch. 65, p. 439, Figure 65-9",
+    "images": [
+      "data/mcq/images/ac4a341fc7f2e3bf2514.png"
+    ],
+    "topic": 85,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch65",
+    "chapterTitle": "Harrison 22e ch. 65 – Interpreting Peripheral Blood Smears",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 65, p. 439, Figure 65-9",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum haptoglobin and lactate dehydrogenase.** Haptoglobin and lactate dehydrogenase evaluate hemolytic anemia with spherocytes or fragmented red cells rather than stacked red cell columns."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum vitamin B12 and methylmalonic acid.** Vitamin B12 and methylmalonic acid evaluate macroovalocytes and hypersegmented neutrophils of megaloblastic anemia rather than normocytic rouleaux formation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum protein electrophoresis and free light chains.** Rouleaux formation reflects increased serum protein concentrations such as monoclonal immunoglobulins in multiple myeloma, making serum protein electrophoresis and free light chains the direct next test."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum iron studies and ferritin concentration.** Iron studies and ferritin evaluate hypochromic microcytic red blood cells of iron deficiency rather than stacked normocytic erythrocytes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The blood smear shows red blood cells aligned in linear coin-like stacks (rouleaux formation), which is linked to elevated serum protein levels and prompts evaluation with serum protein electrophoresis and free light chains.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum haptoglobin and lactate dehydrogenase are tempting because the clumped red cells mimic agglutination, yet orderly linear stacks indicate rouleaux from elevated serum proteins rather than immune agglutination or hemolysis.\n\nReference · Harrison 22e, ch. 65, p. 439, Figure 65-9."
+      }
+    ]
+  },
+  {
+    "id": "mcq-20cb532063214b7901196923",
+    "sourceIndex": 45738,
+    "kind": "practice",
+    "q": "A 76-year-old woman presents to clinic with progressive fatigue and new-onset anemia. Her peripheral blood smear is shown. Which underlying mechanism best explains the red cell morphology demonstrated?",
+    "o": [
+      "Impaired iron incorporation into hemoglobin",
+      "Elevated serum monoclonal immunoglobulin levels",
+      "Defective splenic culling of nuclear remnants",
+      "Mechanical intravascular red cell fragmentation"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The peripheral blood smear demonstrates fragmented red blood cells (schistocytes) with sharp helmet and crescent shapes, indicating mechanical intravascular red cell shearing such as heart valve hemolysis or microangiopathy.**\n\n**A. Impaired iron incorporation into hemoglobin.** Impaired iron incorporation produces small pale microcytic hypochromic erythrocytes rather than sharp sheared red cell fragments.\n**B. Elevated serum monoclonal immunoglobulin levels.** Elevated serum protein levels cause erythrocytes to align in linear stacks (rouleaux) rather than shearing into fragmented helmet cells.\n**C. Defective splenic culling of nuclear remnants.** Defective splenic culling leaves small round blue nuclear inclusions (Howell-Jolly bodies) inside intact red blood cells rather than creating fragmented erythrocytes.\n**D. Mechanical intravascular red cell fragmentation.** Fragmented red cells arise when erythrocytes undergo physical shearing across mechanical heart valves or foreign bodies in the circulation, producing intravascular hemolysis.\n\nTrap: Impaired iron incorporation is tempting because of variation in red cell size and shape, yet sharp triangular and helmet-shaped fragments specifically reflect mechanical red cell fragmentation rather than iron deficiency.\n\nReference · Harrison 22e, ch. 65, p. 439, Figure 65-11; ch. 66, p. 446, Figure 66-9.",
+    "ref": "Harrison 22e, ch. 65, p. 439, Figure 65-11; ch. 66, p. 446, Figure 66-9",
+    "images": [
+      "data/mcq/images/d5552ec22d129ea66d59.png"
+    ],
+    "topic": 25,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch65",
+    "chapterTitle": "Harrison 22e ch. 65 – Interpreting Peripheral Blood Smears",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 65, p. 439, Figure 65-11; ch. 66, p. 446, Figure 66-9",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Impaired iron incorporation into hemoglobin.** Impaired iron incorporation produces small pale microcytic hypochromic erythrocytes rather than sharp sheared red cell fragments."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Elevated serum monoclonal immunoglobulin levels.** Elevated serum protein levels cause erythrocytes to align in linear stacks (rouleaux) rather than shearing into fragmented helmet cells."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Defective splenic culling of nuclear remnants.** Defective splenic culling leaves small round blue nuclear inclusions (Howell-Jolly bodies) inside intact red blood cells rather than creating fragmented erythrocytes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Mechanical intravascular red cell fragmentation.** Fragmented red cells arise when erythrocytes undergo physical shearing across mechanical heart valves or foreign bodies in the circulation, producing intravascular hemolysis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The peripheral blood smear demonstrates fragmented red blood cells (schistocytes) with sharp helmet and crescent shapes, indicating mechanical intravascular red cell shearing such as heart valve hemolysis or microangiopathy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Impaired iron incorporation is tempting because of variation in red cell size and shape, yet sharp triangular and helmet-shaped fragments specifically reflect mechanical red cell fragmentation rather than iron deficiency.\n\nReference · Harrison 22e, ch. 65, p. 439, Figure 65-11; ch. 66, p. 446, Figure 66-9."
+      }
+    ]
+  },
+  {
+    "id": "mcq-3ec2c071ba01965b54968ca2",
+    "sourceIndex": 45739,
+    "kind": "practice",
+    "q": "A 74-year-old man presents with progressive fatigue and normocytic anemia. His peripheral blood smear is shown. Which hematologic condition is most characteristic of these red cell findings?",
+    "o": [
+      "Myelofibrosis with extramedullary hematopoiesis",
+      "Iron deficiency from chronic gastrointestinal bleeding",
+      "Intravascular hemolysis from a mechanical heart valve",
+      "Hyperproteinemia from a plasma cell disorder"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The blood smear shows a teardrop-shaped red blood cell and a circulating nucleated red blood cell, classic peripheral findings of myelofibrosis and extramedullary hematopoiesis.**\n\n**A. Myelofibrosis with extramedullary hematopoiesis.** Teardrop erythrocytes and nucleated red blood cells in the peripheral blood are characteristic of bone marrow fibrosis and extramedullary hematopoiesis in myelofibrosis.\n**B. Iron deficiency from chronic gastrointestinal bleeding.** Iron deficiency anemia presents with microcytic, hypochromic red blood cells with wide central pallor rather than teardrop and nucleated red blood cells.\n**C. Intravascular hemolysis from a mechanical heart valve.** Mechanical heart valve hemolysis produces sheared schistocytes (fragmented red cells) rather than a teardrop erythrocyte paired with a nucleated red cell.\n**D. Hyperproteinemia from a plasma cell disorder.** Plasma cell hyperproteinemia causes red blood cells to stack in linear rouleaux formations rather than releasing teardrop and nucleated red blood cells.\n\nTrap: Iron deficiency from chronic gastrointestinal bleeding is tempting when noticing poikilocytosis on a smear, yet the combination of a teardrop erythrocyte and a circulating nucleated red cell points specifically to myelofibrosis.\n\nReference · Harrison 22e, ch. 65, p. 440, Figure 65-18; ch. 66, p. 446, Figure 66-7.",
+    "ref": "Harrison 22e, ch. 65, p. 440, Figure 65-18; ch. 66, p. 446, Figure 66-7",
+    "images": [
+      "data/mcq/images/e72f7bf38124a760ddaa.png"
+    ],
+    "topic": 85,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch65",
+    "chapterTitle": "Harrison 22e ch. 65 – Interpreting Peripheral Blood Smears",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 65, p. 440, Figure 65-18; ch. 66, p. 446, Figure 66-7",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Myelofibrosis with extramedullary hematopoiesis.** Teardrop erythrocytes and nucleated red blood cells in the peripheral blood are characteristic of bone marrow fibrosis and extramedullary hematopoiesis in myelofibrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Iron deficiency from chronic gastrointestinal bleeding.** Iron deficiency anemia presents with microcytic, hypochromic red blood cells with wide central pallor rather than teardrop and nucleated red blood cells."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravascular hemolysis from a mechanical heart valve.** Mechanical heart valve hemolysis produces sheared schistocytes (fragmented red cells) rather than a teardrop erythrocyte paired with a nucleated red cell."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hyperproteinemia from a plasma cell disorder.** Plasma cell hyperproteinemia causes red blood cells to stack in linear rouleaux formations rather than releasing teardrop and nucleated red blood cells."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The blood smear shows a teardrop-shaped red blood cell and a circulating nucleated red blood cell, classic peripheral findings of myelofibrosis and extramedullary hematopoiesis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Iron deficiency from chronic gastrointestinal bleeding is tempting when noticing poikilocytosis on a smear, yet the combination of a teardrop erythrocyte and a circulating nucleated red cell points specifically to myelofibrosis.\n\nReference · Harrison 22e, ch. 65, p. 440, Figure 65-18; ch. 66, p. 446, Figure 66-7."
+      }
+    ]
+  },
+  {
+    "id": "mcq-c97340018f7548dd44e5103e",
+    "sourceIndex": 45740,
+    "kind": "practice",
+    "q": "An 82-year-old woman develops an acutely swollen, painful right knee with low-grade fever. Synovial fluid Gram stain is negative; the polarized light micrograph is shown. Which diagnosis and long-term implication apply?",
+    "o": [
+      "Gouty arthritis requiring long-term urate-lowering therapy",
+      "Calcium pyrophosphate arthritis with no deposit-clearing drug",
+      "Calcium oxalate arthropathy requiring dietary oxalate restriction",
+      "Basic calcium phosphate arthritis managed with surgical synovectomy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The micrograph shows rectangular and rhomboid crystals that are weakly positively birefringent under polarized light, confirming calcium pyrophosphate (CPP) crystal arthritis, for which no effective drug removes cartilage crystal deposits.**\n\n**A. Gouty arthritis requiring long-term urate-lowering therapy.** Gouty arthritis is caused by needle-shaped strongly negatively birefringent monosodium urate crystals, whereas these crystals are short, rhomboid, and weakly positively birefringent.\n**B. Calcium pyrophosphate arthritis with no deposit-clearing drug.** Definitive diagnosis of calcium pyrophosphate deposition disease rests on rhomboid weakly positively birefringent crystals, and unlike gout, no effective therapy clears crystal deposits from cartilage and synovium.\n**C. Calcium oxalate arthropathy requiring dietary oxalate restriction.** Calcium oxalate arthropathy displays bipyramidal crystals under ordinary light microscopy rather than rhomboid weakly positively birefringent crystals.\n**D. Basic calcium phosphate arthritis managed with surgical synovectomy.** Basic calcium phosphate (apatite) crystals are submicroscopic individually and form nonbirefringent shiny globules rather than rhomboid birefringent crystals.\n\nTrap: Gouty arthritis requiring long-term urate-lowering therapy is tempting for an acute crystal-proven knee flare, yet rhomboid weakly positively birefringent crystals confirm calcium pyrophosphate disease where urate-lowering drugs do not clear deposits.\n\nReference · Harrison 22e, ch. 384, pp. 2959–2962, Figure 384-3B.",
+    "ref": "Harrison 22e, ch. 384, pp. 2959–2962, Figure 384-3B",
+    "images": [
+      "data/mcq/images/a73e46d13cda43556271.png"
+    ],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 384, pp. 2959–2962, Figure 384-3B",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Gouty arthritis requiring long-term urate-lowering therapy.** Gouty arthritis is caused by needle-shaped strongly negatively birefringent monosodium urate crystals, whereas these crystals are short, rhomboid, and weakly positively birefringent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Calcium pyrophosphate arthritis with no deposit-clearing drug.** Definitive diagnosis of calcium pyrophosphate deposition disease rests on rhomboid weakly positively birefringent crystals, and unlike gout, no effective therapy clears crystal deposits from cartilage and synovium."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Calcium oxalate arthropathy requiring dietary oxalate restriction.** Calcium oxalate arthropathy displays bipyramidal crystals under ordinary light microscopy rather than rhomboid weakly positively birefringent crystals."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Basic calcium phosphate arthritis managed with surgical synovectomy.** Basic calcium phosphate (apatite) crystals are submicroscopic individually and form nonbirefringent shiny globules rather than rhomboid birefringent crystals."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The micrograph shows rectangular and rhomboid crystals that are weakly positively birefringent under polarized light, confirming calcium pyrophosphate (CPP) crystal arthritis, for which no effective drug removes cartilage crystal deposits.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Gouty arthritis requiring long-term urate-lowering therapy is tempting for an acute crystal-proven knee flare, yet rhomboid weakly positively birefringent crystals confirm calcium pyrophosphate disease where urate-lowering drugs do not clear deposits.\n\nReference · Harrison 22e, ch. 384, pp. 2959–2962, Figure 384-3B."
+      }
+    ]
+  },
+  {
+    "id": "mcq-07454eb3d28978c13890fb92",
+    "sourceIndex": 45741,
+    "kind": "practice",
+    "q": "A 78-year-old man presents with his third episode in a year of acute monoarticular knee swelling and pain. Synovial fluid Gram stain is negative; the polarized light micrograph is shown. After the acute flare resolves, which long-term preventive plan is most appropriate?",
+    "o": [
+      "Daily low-dose colchicine prophylaxis without urate-lowering therapy",
+      "Weekly oral methotrexate for chronic inflammatory synovitis",
+      "Daily allopurinol titrated to keep serum urate below 6 mg/dL",
+      "Prolonged intravenous beta-lactam therapy for joint infection"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The micrograph shows needle-shaped, strongly negatively birefringent monosodium urate crystals confirming recurrent gout, for which long-term allopurinol titrated to maintain serum urate below 6 mg/dL prevents future attacks.**\n\n**A. Daily low-dose colchicine prophylaxis without urate-lowering therapy.** Prophylactic daily colchicine without urate-lowering therapy fits frequent recurrent calcium pyrophosphate attacks where no deposit-clearing drug exists, whereas recurrent gout requires urate lowering.\n**B. Weekly oral methotrexate for chronic inflammatory synovitis.** Methotrexate treats autoimmune inflammatory synovitis such as rheumatoid arthritis rather than needle-shaped monosodium urate crystal deposition.\n**C. Daily allopurinol titrated to keep serum urate below 6 mg/dL.** Allopurinol is the first-line urate-lowering drug for recurrent gout, started at a low dose after flare resolution and titrated up to achieve a target serum urate level below 5 to 6 mg/dL.\n**D. Prolonged intravenous beta-lactam therapy for joint infection.** Prolonged intravenous antibiotics treat septic arthritis, whereas the negative Gram stain and intracellular needle-shaped negatively birefringent crystals confirm gout.\n\nTrap: Daily low-dose colchicine prophylaxis without urate-lowering therapy is tempting if the joint crystals are misread as calcium pyrophosphate, yet needle-shaped strongly negatively birefringent crystals establish gout requiring allopurinol.\n\nReference · Harrison 22e, ch. 384, pp. 2959–2961, Figure 384-3A.",
+    "ref": "Harrison 22e, ch. 384, pp. 2959–2961, Figure 384-3A",
+    "images": [
+      "data/mcq/images/2208173dd6c088dad85a.png"
+    ],
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 384, pp. 2959–2961, Figure 384-3A",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Daily low-dose colchicine prophylaxis without urate-lowering therapy.** Prophylactic daily colchicine without urate-lowering therapy fits frequent recurrent calcium pyrophosphate attacks where no deposit-clearing drug exists, whereas recurrent gout requires urate lowering."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Weekly oral methotrexate for chronic inflammatory synovitis.** Methotrexate treats autoimmune inflammatory synovitis such as rheumatoid arthritis rather than needle-shaped monosodium urate crystal deposition."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Daily allopurinol titrated to keep serum urate below 6 mg/dL.** Allopurinol is the first-line urate-lowering drug for recurrent gout, started at a low dose after flare resolution and titrated up to achieve a target serum urate level below 5 to 6 mg/dL."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Prolonged intravenous beta-lactam therapy for joint infection.** Prolonged intravenous antibiotics treat septic arthritis, whereas the negative Gram stain and intracellular needle-shaped negatively birefringent crystals confirm gout."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The micrograph shows needle-shaped, strongly negatively birefringent monosodium urate crystals confirming recurrent gout, for which long-term allopurinol titrated to maintain serum urate below 6 mg/dL prevents future attacks.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Daily low-dose colchicine prophylaxis without urate-lowering therapy is tempting if the joint crystals are misread as calcium pyrophosphate, yet needle-shaped strongly negatively birefringent crystals establish gout requiring allopurinol.\n\nReference · Harrison 22e, ch. 384, pp. 2959–2961, Figure 384-3A."
+      }
+    ]
+  },
+  {
+    "id": "mcq-562c70317f4b5af852016fcb",
+    "sourceIndex": 45742,
+    "kind": "practice",
+    "q": "A 73-year-old man with known metastatic carcinoma presents to the emergency department with worsening dyspnea. His axial chest computed tomography scan is shown. What is the most appropriate urgent intervention?",
+    "o": [
+      "Urgent bronchoscopy with airway debulking or stenting",
+      "Urgent therapeutic thoracentesis with pleural drainage",
+      "Urgent echocardiographic-guided pericardiocentesis",
+      "Immediate therapeutic anticoagulation for embolism"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The chest computed tomography (CT) scan demonstrates a paratracheal tumor mass invading and critically narrowing the tracheal lumen, an oncologic airway emergency best relieved promptly by bronchoscopy with debulking, dilation, or stenting.**\n\n**A. Urgent bronchoscopy with airway debulking or stenting.** For malignant central airway obstruction below the larynx, bronchoscopy with mechanical debulking, dilation, ablational therapy, or endobronchial stenting provides immediate symptomatic relief.\n**B. Urgent therapeutic thoracentesis with pleural drainage.** Therapeutic thoracentesis relieves large malignant pleural effusions, whereas both pleural spaces here are clear and the obstruction is within the central trachea.\n**C. Urgent echocardiographic-guided pericardiocentesis.** Pericardiocentesis relieves malignant cardiac tamponade, whereas this upper mediastinal scan shows critical paratracheal tumor compression of the trachea.\n**D. Immediate therapeutic anticoagulation for embolism.** Anticoagulation treats pulmonary thromboembolism and does not open a fixed malignant mass obstructing the tracheal lumen.\n\nTrap: Urgent therapeutic thoracentesis is tempting in a breathless patient with metastatic cancer, yet the arrow highlights a paratracheal tumor compressing the tracheal lumen itself, requiring bronchoscopic debulking or stenting.\n\nReference · Harrison 22e, ch. 80, p. 592, Figure 80-3A.",
+    "ref": "Harrison 22e, ch. 80, p. 592, Figure 80-3A",
+    "images": [
+      "data/mcq/images/a5b7582c34c3968c5030.png"
+    ],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 80, p. 592, Figure 80-3A",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Urgent bronchoscopy with airway debulking or stenting.** For malignant central airway obstruction below the larynx, bronchoscopy with mechanical debulking, dilation, ablational therapy, or endobronchial stenting provides immediate symptomatic relief."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Urgent therapeutic thoracentesis with pleural drainage.** Therapeutic thoracentesis relieves large malignant pleural effusions, whereas both pleural spaces here are clear and the obstruction is within the central trachea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urgent echocardiographic-guided pericardiocentesis.** Pericardiocentesis relieves malignant cardiac tamponade, whereas this upper mediastinal scan shows critical paratracheal tumor compression of the trachea."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Immediate therapeutic anticoagulation for embolism.** Anticoagulation treats pulmonary thromboembolism and does not open a fixed malignant mass obstructing the tracheal lumen."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The chest computed tomography (CT) scan demonstrates a paratracheal tumor mass invading and critically narrowing the tracheal lumen, an oncologic airway emergency best relieved promptly by bronchoscopy with debulking, dilation, or stenting.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urgent therapeutic thoracentesis is tempting in a breathless patient with metastatic cancer, yet the arrow highlights a paratracheal tumor compressing the tracheal lumen itself, requiring bronchoscopic debulking or stenting.\n\nReference · Harrison 22e, ch. 80, p. 592, Figure 80-3A."
+      }
+    ]
+  },
+  {
+    "id": "mcq-f487e12afc5f1049c441d112",
+    "sourceIndex": 45743,
+    "kind": "practice",
+    "q": "A 74-year-old man is evaluated during a skin examination for the dark trunk lesion shown in the photograph. Which management step is recommended?",
+    "o": [
+      "Reassure and observe clinically",
+      "Apply topical fluorouracil cream",
+      "Perform full-thickness excisional biopsy",
+      "Perform liquid nitrogen cryotherapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The asymmetric pigmented plaque with irregular borders and varied pink, brown, and dark hues is clinically concerning for superficial spreading melanoma and requires full-thickness excisional biopsy with narrow 2-mm margins.**\n\n**A. Reassure and observe clinically.** Observation without tissue sampling risks delayed diagnosis of invasive melanoma, which carries substantial metastatic potential when untreated.\n**B. Apply topical fluorouracil cream.** Topical fluorouracil treats superficial actinic keratoses rather than a suspicious melanocytic plaque requiring complete histologic staging.\n**C. Perform full-thickness excisional biopsy.** All lesions clinically concerning for melanoma should be biopsied via full-thickness excision with narrow 2-mm margins rather than superficial shave biopsy, which transects the tumor and prevents accurate Breslow thickness measurement.\n**D. Perform liquid nitrogen cryotherapy.** Destructive liquid nitrogen cryotherapy destroys tissue architecture and prevents histologic diagnosis and staging of suspected melanoma.\n\nTrap: Reassure and observe clinically is tempting if the lesion is misread as a benign seborrheic keratosis, yet asymmetry, irregular borders, and color variegation demand full-thickness excisional biopsy for suspected melanoma.\n\nReference · Hazzard 8e, ch. 93, pp. 1455, 1465–1467, Figure 93-13.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1455, 1465–1467, Figure 93-13",
+    "images": [
+      "data/mcq/images/e729d4c4dec076018749.png"
+    ],
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1455, 1465–1467, Figure 93-13",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Reassure and observe clinically.** Observation without tissue sampling risks delayed diagnosis of invasive melanoma, which carries substantial metastatic potential when untreated."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Apply topical fluorouracil cream.** Topical fluorouracil treats superficial actinic keratoses rather than a suspicious melanocytic plaque requiring complete histologic staging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Perform full-thickness excisional biopsy.** All lesions clinically concerning for melanoma should be biopsied via full-thickness excision with narrow 2-mm margins rather than superficial shave biopsy, which transects the tumor and prevents accurate Breslow thickness measurement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Perform liquid nitrogen cryotherapy.** Destructive liquid nitrogen cryotherapy destroys tissue architecture and prevents histologic diagnosis and staging of suspected melanoma."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The asymmetric pigmented plaque with irregular borders and varied pink, brown, and dark hues is clinically concerning for superficial spreading melanoma and requires full-thickness excisional biopsy with narrow 2-mm margins.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Reassure and observe clinically is tempting if the lesion is misread as a benign seborrheic keratosis, yet asymmetry, irregular borders, and color variegation demand full-thickness excisional biopsy for suspected melanoma.\n\nReference · Hazzard 8e, ch. 93, pp. 1455, 1465–1467, Figure 93-13."
+      }
+    ]
+  },
+  {
+    "id": "mcq-35c3397a609aedc40810e103",
+    "sourceIndex": 45744,
+    "kind": "practice",
+    "q": "A 77-year-old woman with episodic dizziness undergoes the bedside evaluation shown in the diagram. When this assessment is abnormal, which targeted intervention directly treats the identified disorder?",
+    "o": [
+      "Permanent pacemaker implantation",
+      "Epley canalith repositioning procedure",
+      "Midodrine and lower-limb compression stockings",
+      "Cervical collar immobilization and traction"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The diagram depicts the Dix-Hallpike maneuver testing for benign paroxysmal positional vertigo (BPPV) of the posterior semicircular canal, which is directly treated by the Epley canalith repositioning procedure.**\n\n**A. Permanent pacemaker implantation.** Permanent pacemaker implantation treats symptomatic bradyarrhythmias or cardioinhibitory carotid sinus syncope rather than posterior semicircular canal otolith displacement.\n**B. Epley canalith repositioning procedure.** Once benign paroxysmal positional vertigo is confirmed by the Dix-Hallpike maneuver, the Epley canalith repositioning procedure uses gravity to move free-floating particles from the posterior semicircular canal into the utricle.\n**C. Midodrine and lower-limb compression stockings.** Midodrine and compression stockings treat orthostatic hypotension rather than positional vertigo provoked by head hanging.\n**D. Cervical collar immobilization and traction.** Cervical collars and traction are considered for cervicogenic dizziness with neck pain rather than free-floating posterior-canal otolith particles.\n\nTrap: Midodrine and lower-limb compression stockings are tempting for episodic dizziness in older adults, yet the diagram depicts the Dix-Hallpike maneuver for posterior-canal vertigo treated with the Epley procedure.\n\nReference · Hazzard 8e, ch. 45, pp. 673–674, 676, Figure 45-1; ch. 77, p. 1194.",
+    "ref": "Hazzard 8e, ch. 45, pp. 673–674, 676, Figure 45-1; ch. 77, p. 1194",
+    "images": [
+      "data/mcq/images/182054a7928dd9bfb46f.png"
+    ],
+    "topic": 46,
+    "law": false,
+    "chapter": "45",
+    "chapterTitle": "Syncope and Dizziness",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 45, pp. 673–674, 676, Figure 45-1; ch. 77, p. 1194",
+      "outcome": "VERIFIED",
+      "release": "figq-agy-2412",
+      "route": "figq-agy-2412",
+      "changedAt": "2026-12-24T21:22:22+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Permanent pacemaker implantation.** Permanent pacemaker implantation treats symptomatic bradyarrhythmias or cardioinhibitory carotid sinus syncope rather than posterior semicircular canal otolith displacement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Epley canalith repositioning procedure.** Once benign paroxysmal positional vertigo is confirmed by the Dix-Hallpike maneuver, the Epley canalith repositioning procedure uses gravity to move free-floating particles from the posterior semicircular canal into the utricle."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Midodrine and lower-limb compression stockings.** Midodrine and compression stockings treat orthostatic hypotension rather than positional vertigo provoked by head hanging."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cervical collar immobilization and traction.** Cervical collars and traction are considered for cervicogenic dizziness with neck pain rather than free-floating posterior-canal otolith particles."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The diagram depicts the Dix-Hallpike maneuver testing for benign paroxysmal positional vertigo (BPPV) of the posterior semicircular canal, which is directly treated by the Epley canalith repositioning procedure.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Midodrine and lower-limb compression stockings are tempting for episodic dizziness in older adults, yet the diagram depicts the Dix-Hallpike maneuver for posterior-canal vertigo treated with the Epley procedure.\n\nReference · Hazzard 8e, ch. 45, pp. 673–674, 676, Figure 45-1; ch. 77, p. 1194."
+      }
+    ]
   }
 ]
