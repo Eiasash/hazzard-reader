@@ -543,22 +543,24 @@ function cellList(cell){
   const value=line=>line.map(n=>n.textContent).join('').trim();
   if(!lines.some(line=>/^•/.test(value(line))))return;
   cell.replaceChildren();
-  let list,nested;
-  for(const [i,line] of lines.entries()){
+  const levels='•◦▪';
+  let lists=[];
+  for(const line of lines){
     if(!value(line))continue;
-    if(!/^[•◦]/.test(value(line))){
-      const title=document.createElement('div');title.className='row-band';title.append(...line);cell.append(title);continue;
+    const level=levels.indexOf(value(line)[0]);
+    if(level<0){
+      const title=document.createElement('div');title.className='row-band';title.append(...line);cell.append(title);lists=[];continue;
     }
-    if(!list){list=document.createElement('ul');cell.append(list);}
-    const level=value(line)[0];
+    const depth=Math.min(level,lists.length);
+    if(depth===lists.length){
+      const list=document.createElement('ul');
+      (depth?lists[depth-1].lastElementChild:cell).append(list);lists.push(list);
+    }
+    lists.length=depth+1;
     const li=document.createElement('li');li.append(...line);
     const first=document.createTreeWalker(li,NodeFilter.SHOW_TEXT).nextNode();
-    if(first)first.data=first.data.replace(/^\s*[•◦]\s*/,'');
-    const child=level==='◦'||/^◦/.test(value(lines[i+1]||[]))&&!nested;
-    if(child&&list.lastElementChild){
-      if(!nested){nested=document.createElement('ul');list.lastElementChild.append(nested);}
-      nested.append(li);
-    }else{nested=null;list.append(li);}
+    if(first)first.data=first.data.replace(/^\s*[•◦▪]\s*/,'');
+    lists[depth].append(li);
   }
 }
 function layoutGrid(table){
