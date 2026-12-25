@@ -93,7 +93,31 @@ window.HazzardFlashcardReading=(()=>{
     button.setAttribute('aria-controls','flashcardView');button.onclick=()=>open(button,scope);
     return button;
   }
+  // Recall questions still printed in the reader (including Harrison) have
+  // an explicit answer control. Move the registered nodes, never copy a mark.
+  function prepareAnswers(copy){
+    for(const fold of copy.querySelectorAll('details.study-self-check,.study-saved-recall')){
+      const prompt=fold.querySelector(':scope > summary'),button=document.createElement('button');
+      const group=document.createElement('div'),answer=document.createElement('div');
+      group.className='study-self-check';button.type='button';
+      if(prompt){
+        button.append(...prompt.childNodes);prompt.remove();
+      }else{
+        button.textContent='Show saved answer';button.dataset.readerMetadata='answer';
+      }
+      if(fold.id)group.id=fold.id;
+      if(fold.lang)group.lang=fold.lang;
+      if(fold.dir)group.dir=fold.dir;
+      if(fold.dataset.checkKey)group.dataset.checkKey=fold.dataset.checkKey;
+      answer.className='study-answer';
+      answer.append(...fold.childNodes);
+      const show=open=>{answer.hidden=!open;button.setAttribute('aria-expanded',String(open));};
+      button.onclick=()=>show(answer.hidden);
+      show(false);group.append(button,answer);fold.replaceWith(group);
+    }
+  }
   function prepare(copy,chapter,open){
+    prepareAnswers(copy);
     if(/^(?:\d+|law)s$/.test(chapter)&&!copy.querySelector('.study-flashcards')){
       const entry=buttonFor(chapter.slice(0,-1),open);entry.className='study-flashcards';
       entry.dataset.readerMetadata='flashcards';entry.textContent=chapter==='laws'?'Practice law flashcards':'Practice chapter flashcards';

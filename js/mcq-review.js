@@ -91,13 +91,14 @@ window.HazzardReview = (() => {
     return last;
   }
   // overdue: only the questions due before today.
-  function due(v=read(),today=day(),overdue=false){
+  function due(v=read(),today=day(),overdue=false,misses=null){
     const exam=window.HazzardPlan?.examDate(),answers=HazzardMCQ.readStore().answers,serve=HazzardMCQ.servable();
     return Object.entries(v.items).filter(([id])=>!window.HazzardChanged?.rewritten({id},answers[id])).map(([id,r])=>{
       const s=scheduled(r);
       return [id,s.active?{...s,due:capReviewDate(s.due,s.at,today,withGradeTime(s,answers[id]).gradedAt,exam)}:s];
     }).filter(([id,r])=>serve({id})&&r.active&&(overdue?r.due<today:r.due<=today))
-      .sort((a,b)=>a[1].due.localeCompare(b[1].due)||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);
+      .sort((a,b)=>a[1].due.localeCompare(b[1].due)||
+        (misses&&Number(misses.has(b[0]))-Number(misses.has(a[0])))||a[1].at-b[1].at||a[0].localeCompare(b[0])).map(([id])=>id);
   }
   // A due question answered right outside Review counts as its review.
   function isDue(record,today=day()){if(!record)return false;const r=scheduled(record);return !!r.active&&typeof r.due==='string'&&effectiveDue(r.due,r.at,today,r.gradedAt??0)<=today;}
@@ -160,10 +161,10 @@ window.HazzardReview = (() => {
     const answers=HazzardMCQ.readStore().answers;
     return all.filter(q=>!HazzardChanged.rewritten(q,answers[HazzardMCQ.currentId(q.id)]));
   }
-  function catalogDue(all, now=Date.now(), overdue=false){
+  function catalogDue(all, now=Date.now(), overdue=false, misses=null){
     const v=seeded(canonical(HazzardMCQ.rawValue(KEY,valid,empty)),all,now);
     const live=new Set(currentPool(all).filter(q=>!q.retired).map(q=>HazzardMCQ.currentId(q.id)));
-    return due(v,day(now),overdue).filter(id=>live.has(id));
+    return due(v,day(now),overdue,misses).filter(id=>live.has(id));
   }
   // Reviews a day: 15, or 30 while reviews are overdue (due before today), so a backlog clears 30 a day, oldest first.
   // A day keeps the size it started with: today's set, built at 30, keeps 30 after its overdue questions are answered.
@@ -189,7 +190,7 @@ window.HazzardReview = (() => {
     }
     return out;
   }
-  // Due questions answered wrong yesterday: every review set serves them first.
+  // Yesterday's due misses keep their priority in the ordinary Today mix.
   function yesterdayMisses(all, dueIds, today=day()){
     const yesterday=plus(today,-1), review=read();
     const answers=HazzardMCQ.readStore().answers, byId=new Map(all.map(q=>[q.id,q]));
@@ -200,17 +201,24 @@ window.HazzardReview = (() => {
       return a?.checked&&!q.accepted.includes(a.selected);
     });
   }
-  // Clear overdue: while any review is overdue, every overdue review plus yesterday's misses (first), then oldest due
-  // first, no daily cap. One list for the set and for N on Today's line, so each answer in the set takes N down by one.
+  // Keep the same uncapped membership, including yesterday's due misses
+  // while a backlog exists. Only this set breaks due-date ties by grade.
   function overdueSet(all){
     all=all.filter(HazzardMCQ.dailyEligible);
-    const today=day(),overdue=catalogDue(all,Date.now(),true);
-    return overdue.length?HazzardMCQ.separateReviews([...new Set([...yesterdayMisses(all,catalogDue(all),today),...overdue])]):[];
+    const now=Date.now(),today=day(now),overdue=catalogDue(all,now,true);
+    // Oldest first can leave yesterday's misses until after the last older
+    // item. Keep counting them on return, only for a set opened this day.
+    if(!overdue.length&&HazzardScreenResume.get('overdue-day')!==today)return [];
+    const misses=new Set(HazzardMCQ.pick('menu',{rows:all,lastWrong:true}).map(q=>q.id));
+    const ordered=catalogDue(all,now,false,misses);
+    const included=new Set([...overdue,...yesterdayMisses(all,ordered,today)]);
+    return HazzardMCQ.separateReviews(ordered.filter(id=>included.has(id)));
   }
   // Served as a Bonus set (fresh, kept in its history entry); its answers count as Today review answers.
   function overdueBatch(all){
-    const ids=overdueSet(all);
-    return {day:day(),ids,totalDue:ids.length,position:0,answers:{},extra:true,overdue:true};
+    const ids=overdueSet(all),today=day();
+    if(ids.length)HazzardScreenResume.set('overdue-day',today);
+    return {day:today,ids,totalDue:ids.length,position:0,answers:{},extra:true,overdue:true};
   }
   // The one place questions leave the reviews: Clear them (every overdue review) and Remove from reviews
   // (one question). Only this key changes; answers, the attempt log, Saved and Unsure marks stay as they are.

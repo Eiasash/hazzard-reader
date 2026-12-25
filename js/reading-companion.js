@@ -289,6 +289,17 @@ window.HazzardRouter=(()=>{
     }
     return render(url,activeState,false,force,activeState?.hazzardSnapshot||null);
   }
+  // A tab visit may have intervening screens. Keep the actual Revision
+  // entry, whose snapshot owns its folds, line and header position.
+  function revisionReturn(chapter){
+    const saved=history.state?.revisionOrigin;
+    const index=saved?trailIndex(saved):trail.cursor-1;
+    const entry=trail.entries[index],prior=entry?.snapshot;
+    if(index<0||index>=trail.cursor||prior?.view!=='reader'||prior.mode!=='study'||
+      prior.cid!==chapter||prior.pane||prior.summaryMode!=='quick')return null;
+    if(!saved)HazzardScreenResume.keep({revisionOrigin:{sessionId:trail.sessionId,id:entry.id}});
+    return ()=>stepTo(index);
+  }
   function canBack(){
     if(document.querySelector('#mcqViewport[data-timed-exam]:not([hidden])'))return false;
     return trail.cursor>0;
@@ -372,7 +383,7 @@ window.HazzardRouter=(()=>{
     const initialSnap=trail.entries[trail.cursor]?.snapshot||history.state?.hazzardSnapshot||null;
     return render(new URL(location.href),history.state,false,false,initialSnap);
   }
-  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,returnTo,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
+  return {go,start,settled:()=>tail,owns,canonical,commitUI,canBack,canForward,revisionReturn,back,forward,stepBackInsideSet,finishedSet,ensureParent,leaveSet,returnTo,startedFrom,saveCurrentSnapshot,trail:()=>({cursor:trail.cursor,length:trail.entries.length,previousURL:trail.entries[trail.cursor-1]?.url})};
 })();
 // Device-local reading UI; kept out of notebook exports and snapshots.
 window.HazzardScreenResume = (() => {

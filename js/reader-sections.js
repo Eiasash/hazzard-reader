@@ -147,6 +147,36 @@ window.HazzardSections = (() => {
     return true;
   }
 
+  // Section jumps stop eight pixels below the reading edge.
+  const sectionAt=(rows,top)=>Math.max(0,rows.findLastIndex(item=>item.top<=top+8.5));
+  // Pin one return to the section where this history entry opened. Scrolling
+  // through the Summary must not move it to the next section.
+  function revisionReturn(copy,anchor){
+    if(copy.dataset.summaryMode!=='full')return;
+    const back=HazzardRouter.revisionReturn(copy.dataset.chapterId);
+    if(!back)return;
+    const view=visible();
+    if(!view)return;
+    const {rows,top}=view,target=document.getElementById(anchor);
+    const saved=history.state?.revisionSection;
+    let index=rows.findIndex(({row})=>row.heading.id===saved);
+    if(index<0){
+      index=target&&copy.contains(target)?rows.findLastIndex(({row:{heading}})=>
+        heading.contains(target)||heading.compareDocumentPosition(target)&Node.DOCUMENT_POSITION_FOLLOWING):
+        sectionAt(rows,top);
+      index=Math.max(0,index);
+      if(rows[index])HazzardScreenResume.keep({revisionSection:rows[index].row.heading.id});
+    }
+    const link=document.createElement('button');
+    link.type='button';link.className='revision-return';link.dataset.readerMetadata='navigation';
+    link.textContent='Back to Revision';link.onclick=back;
+    // A heading inside the next disclosure starts that whole disclosure.
+    let next=rows[index+1]?.row.heading;
+    if(!next){copy.append(link);return;}
+    while(next.parentElement!==copy&&!next.parentElement.contains(rows[index].row.heading))next=next.parentElement;
+    next.before(link);
+  }
+
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
@@ -501,10 +531,8 @@ window.HazzardSections = (() => {
     function update(){
       frame=0;if(!copy.isConnected||scroll.inert)return;
       offsets();
-      // Use the live reading edge, including Find and a collapsed header.
-      // A jump places its heading eight pixels below that edge.
-      const line=scroll.scrollTop+readingTopEdge()-scroll.getBoundingClientRect().top+8+0.5;
-      const selected=(cachedOffsets.findLast(item=>item.top<=line)||cachedOffsets[0])?.row;
+      const top=scroll.scrollTop+readingTopEdge()-scroll.getBoundingClientRect().top;
+      const selected=cachedOffsets[sectionAt(cachedOffsets,top)]?.row;
       const active=selected?.title;
       const headingId=selected?.heading?.id||null;
       if(headingId!==activeHeadingId)markActiveButtons(headingId);
@@ -592,5 +620,5 @@ window.HazzardSections = (() => {
       layout();
     }
   }
-  return {visible:()=>visible(),headingFor:node=>headingFor(node),addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),refresh:()=>refreshHeading(),capture:()=>captureHeading(),mount,jump};
+  return {visible:()=>visible(),headingFor:node=>headingFor(node),addPanelHandle,panelPreference,setPanelPreference,recentChapterIds:()=>recentChapters('').map(item=>item.base),refresh:()=>refreshHeading(),capture:()=>captureHeading(),mount,jump,revisionReturn};
 })();

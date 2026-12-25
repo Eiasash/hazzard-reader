@@ -2,6 +2,19 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1018",
+      "date": "2026-12-25",
+      "changes": [
+        "Overdue reviews start with the oldest date. On the same date, questions you missed come first.",
+        "In Questions & progress, Last try wrong includes questions you got right before. With picture keeps questions that show an image before you answer.",
+        "All and Asked open the full number shown, starting with unanswered questions. Choose Not answered to leave out earlier attempts.",
+        "Book keeps exam questions, answer keys and notes about the print out of the way while you read.",
+        "Flashcards shows how many cards are due, done and left today. Tap the line to review up to ten.",
+        "Open Summary from Revision and use Back to Revision at the end of the section to return to your line.",
+        "In Summary, the part from Ham’s and the Sources start closed. Undo after a highlight stands at the bottom, off the text."
+      ]
+    },
+    {
       "version": "v1017",
       "date": "2026-12-25",
       "changes": [

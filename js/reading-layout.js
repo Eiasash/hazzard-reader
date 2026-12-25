@@ -40,10 +40,13 @@ window.HazzardReading = (() => {
     link.title=years;
     link.setAttribute('aria-label',[HazzardEvidence.askedDescription(ids.length,related),years].filter(Boolean).join(' \u00b7 '));
   }
+  function readingIds(ids){
+    const eligible=HazzardMCQ.servable();
+    return [...new Set([...ids].map(HazzardMCQ.currentId))].filter(id=>eligible({id}));
+  }
   function asked(map,years,scope){
-    const ids=[...new Set([...map.keys()].map(HazzardMCQ.currentId))]
-      .filter(id=>!HazzardMCQ.retired(id));
-    const a=makeLink('Exam questions',HazzardMCQ.setURL(ids),'reading-asked');a.dir='ltr';a.lang='en';
+    const ids=readingIds(map.keys());
+    const a=makeLink('Exam questions',HazzardMCQ.setURL(ids)+'&asked=1','reading-asked');a.dir='ltr';a.lang='en';
     if(ids.length)labelAsked(a,ids,new Map(),scope);
     sittings().then(byId=>{
       const session=years?.size?ids.filter(id=>years.has(byId.get(id))):ids;
@@ -499,8 +502,10 @@ window.HazzardReading = (() => {
       }
       if(el.id==='hams-8e'||!he&&(HazzardStudyPage.israelHeading(el)||/^(?:israeli? context|in israel)/i.test(text))){
         const d=foldRun(el,'reading-extra');d.dataset.readingExtra=el.id==='hams-8e'?'hams':'israel';late.push(d);
+        // A second book beside the chapter: closed until asked for.
+        if(el.id==='hams-8e')d.classList.add('reading-guide');
       }else if(/^(?:book quirks|quirks (?:in|of) the book|הערות לספר)/iu.test(text)){
-        const d=foldRun(el,'reading-extra');d.dataset.readingExtra='quirks';late.push(d);
+        const d=foldRun(el,'reading-extra');d.classList.add('reading-guide');d.dataset.readingExtra='quirks';late.push(d);
       }
     }
     const numbers=copy.querySelector(':scope > #study-key-numbers');
@@ -624,8 +629,8 @@ window.HazzardReading = (() => {
     }
     const note=copy.querySelector(':scope>.read-editorial-notes');
     const opening=[...copy.children].find(el=>el.matches('p')&&clean(el.textContent).length>85&&!el.matches('.eyebrow,.read-opening-page-source')&&!el.closest('.reading-byline'));
-    if(note)note.hidden=true;
-    const buildNotes=copy.querySelector('#chapter-notes');if(buildNotes)buildNotes.hidden=true;
+    if(note)note.classList.add('reading-guide');
+    const buildNotes=copy.querySelector('#chapter-notes:not(.read-editorial-notes)');if(buildNotes)buildNotes.hidden=true;
     if(opening)for(const node of [...copy.children]){
       if(!(node.compareDocumentPosition(opening)&Node.DOCUMENT_POSITION_FOLLOWING))continue;
       if(node.matches('.exam-count,.exam-links,details.study-current-practice'))opening.after(node);
@@ -643,7 +648,8 @@ window.HazzardReading = (() => {
       if(!notes.length)return;
       const group=notes;notes=[];
       const labels=[...new Set(group.map(d=>clean(d.querySelector(':scope>summary').textContent)))];
-      const fold=disclosure(labels.join(' · '),'book-section-notes'),summary=fold.firstElementChild;
+      const teaching=group[0].matches('.study-current-practice');
+      const fold=disclosure(labels.join(' · '),teaching?'book-section-notes':'book-section-notes reading-guide'),summary=fold.firstElementChild;
       group[0].before(fold);
       for(const note of group){
         note.classList.add('book-note-entry');note.id||='book-'+ch+'-note-'+(++noteNumber);
@@ -656,11 +662,15 @@ window.HazzardReading = (() => {
     }
     for(const el of [...copy.children]){
       if(el.matches('h1,h2,h3'))finishNotes();
-      else if(el.matches('details.edition-note,details.study-current-practice'))notes.push(el);
+      else if(el.matches('details.edition-note,details.study-current-practice')){
+        // Print notes fold away independently of Current practice.
+        if(notes.length&&notes[0].matches('.edition-note')!==el.matches('.edition-note'))finishNotes();
+        notes.push(el);
+      }
     }
     finishNotes();
     const quirks=[...copy.children].find(e=>e.matches('h2')&&/^book quirks\b/i.test(clean(e.textContent)));
-    if(quirks){const fold=foldRun(quirks,'reading-extra');fold.dataset.readingExtra='quirks';copy.append(fold);}
+    if(quirks){const fold=foldRun(quirks,'reading-extra reading-guide');fold.dataset.readingExtra='quirks';copy.append(fold);}
     // Keep printed page anchors and complete case controls. Other exam links
     // share one section footer; their original anchors still accept old deep links.
     let entries=new Map(),last=null,section=0;
@@ -675,7 +685,7 @@ window.HazzardReading = (() => {
     for(const block of [...copy.children]){
       if(block.matches('h1,h2'))finishExams();
       for(const marker of [block,...block.querySelectorAll('.exam-evidence,.section-practice')]){
-        if(marker.matches('.exam-evidence:not([data-teaching-case])')){
+        if(marker.matches('.exam-evidence')){
           for(const [id] of HazzardEvidence.badgeEntries(marker)||[])entries.set(id,'');
           marker.classList.add('reading-tested-former');
         }
@@ -780,10 +790,16 @@ window.HazzardReading = (() => {
       for(const link of copy.querySelectorAll('a.exam-chip')){
         link.classList.replace('exam-chip','reading-asked');
         const params=new URL(link.href).searchParams;
-        const ids=params.get('q')?[params.get('q')]:(params.get('session')||'').split(',');
+        const ids=readingIds(params.get('q')?[params.get('q')]:(params.get('session')||'').split(','));
+        if(!ids.length){link.remove();continue;}
+        link.href=HazzardMCQ.setURL(ids);
         sittings().then(byId=>{
           const linked=ids.filter(id=>byId.has(id));
-          if(linked.length)labelAsked(link,linked,byId);
+          if(!linked.length){link.remove();return;}
+          const url=new URL(link.href);
+          url.searchParams.set('session',linked.join(','));
+          link.href=url;
+          labelAsked(link,linked,byId);
         }).catch(()=>{});
       }
       HazzardChapterContent.cleanSourceGaps(copy);
@@ -804,6 +820,7 @@ window.HazzardReading = (() => {
       .filter(fold=>!fold.closest('[hidden]'));
     const references=sourceFooter(pages,new Map(),false);
     const final=references.querySelector('details')||disclosure('Sources','reading-sources');
+    final.classList.add('reading-guide'); // starts closed, like every note about the text
     final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';
     if(copy.dataset.readingArranged)final.dataset.readingFullOnly='1';
     const seen=new Set(),hams={pages:new Map(),locators:new Set(),cited:false};
@@ -832,7 +849,7 @@ window.HazzardReading = (() => {
     }
     const title=clean(chapterTitle||copy.querySelector('h1')?.textContent);
     let index=0;
-    for(const node of harrison?[]:copy.querySelectorAll('a.reading-asked')){
+    for(const node of copy.querySelectorAll('a.reading-asked')){
       const url=new URL(node.href);
       url.searchParams.set('asked',ch+':'+(++index));
       if(title)url.searchParams.set('askedTitle',title.slice(0,120));

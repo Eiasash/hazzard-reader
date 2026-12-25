@@ -65,7 +65,7 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
-    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
+    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card) {
   margin-block:.55em;
   padding:0;
   border:0;
@@ -192,15 +192,15 @@ body #reader #copy.reading-copy :is(h2,h3,h4,h5,h6) {
   color:var(--ink);text-align:start;text-wrap:pretty;overflow-wrap:anywhere;
 }
 body #reader #copy.reading-copy h2:not(summary *),
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test)>summary:not([hidden]) {
   font:var(--section-title)!important;
   border:0;border-block-start:2px solid var(--rule);border-radius:0;
   margin-block:var(--section-space) .55em;padding-block:.72em 0;background:none;
 }
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test) {
   border:0;padding:0;margin-block:0;
 }
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test)>summary:not([hidden]) {
   min-block-size:44px;align-content:center;
 }
 body #reader #copy.reading-copy h3:not(summary *) {
@@ -288,10 +288,6 @@ body #reader #copy.reading-copy .with-plate .table-actions>button {padding-inlin
 #imageZoom .zoom-pages {
   flex:1 0 100%;display:flex;justify-content:center;align-items:center;gap:.75em;
   font:600 var(--type-control)/1.35 var(--ui);
-}
-body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) thead {
-  position:sticky;inset-block-start:var(--reading-top-clearance,var(--active-header-height,0px));
-  z-index:1;background:var(--surface);box-shadow:0 1px var(--rule);
 }
 /* Let the longest word in each column set its minimum, then share the
    remaining width. Unlike anywhere, break-word preserves intrinsic widths.

@@ -324,11 +324,12 @@ function offerMarkUndo(action,message,insideEditor=false,stroke=null){
   (insideEditor?readingTools.editor:document.body).append(undoToast);
   undoToast.querySelector('[role=status]').textContent=message;
   undoAction=action;undoToast.hidden=false;
-  if(stroke&&!insideEditor){
+  if(!insideEditor){
     const box=undoToast.getBoundingClientRect();
     const footer=document.querySelector('#mcqViewport:not([hidden]) > :is(.mcq-actions,.sim-actions)');
     const bottom=Math.min($('#appTabs').getBoundingClientRect().top,footer?.getBoundingClientRect().top??Infinity);
-    if(stroke.top<box.bottom+4&&stroke.bottom>box.top&&bottom-box.height>stroke.bottom+10){
+    // Above the bottom tabs, off the lines being read. At the top only when the mark itself is down there.
+    if(!stroke||stroke.bottom<bottom-box.height-10){
       undoToast.dataset.place='bottom';
       undoToast.style.setProperty('--undo-floor',(innerHeight-bottom)+'px');
     }
@@ -1417,8 +1418,7 @@ function revealReading(el,options){
   if(!el)return;
   const label=el.closest?.('[data-table-heading-copy]');
   if(label)delete label.dataset.tableHeadingCopy;
-  HazzardStudyPage.reveal(el);landingUntil=performance.now()+500;setHeaderHidden(false);mcq?.notes?.();
-  for(let d=el.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
+  el=HazzardStudyPage.reveal(el);landingUntil=performance.now()+500;setHeaderHidden(false);mcq?.notes?.();
   el.scrollIntoView(options);
 }
 // ---------- storage helpers ----------
@@ -2775,7 +2775,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
      }
      const tail=freshArticle&&!revisionFocus&&!back&&!activeSnap?.readerY&&!state?.hazzardTabReturn?
        readingTools.openingBookTail(copy,routeChapter):null;
-     if(!questions)delete readerScroll.dataset.pendingLayout;
+     if(!questions){
+       delete readerScroll.dataset.pendingLayout;
+       if(readingPage)media?.fitReadingTables();
+     }
      if(tail){
        await readingTools.appendBookTail(tail,isCurrent);
        if(!isCurrent())return;
@@ -2825,6 +2828,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
         else readingTools.restoreStudyChecks(copy);
       }
       if(!isCurrent())return;
+      if(!panelName&&currentMode==='study')HazzardSections.revisionReturn(copy,routeAnchor(url));
       if(routeChapter==='drugs'){
          if(Number.isFinite(activeSnap?.drugs?.scrollTop)){
           await HazzardLoadScript('js/drug-index.js');

@@ -416,12 +416,17 @@ function placeExamQuestions(copy,exam){
   if(!questions.length)return;
   const lastAtPage=new Map();
   const source=document.createElement('details'),caption=document.createElement('summary');
-  caption.append(exam);source.className='read-exam-source';source.append(caption,...introduction);
+  caption.append(exam);source.className='read-exam-source';source.hidden=true;source.append(caption,...introduction);
   for(const [i,{number,page,anchor,nodes}] of questions.entries()){
     const question=document.createElement('details'),summary=document.createElement('summary');
     question.className='read-inline-question';question.dataset.examNumber=number;question.dataset.printedPage=page;summary.dataset.readerMetadata='exam-heading';
-    summary.textContent='2026 exam · Q'+number;
+    question.id='inline-exam-'+page+'-q'+number;
+    summary.textContent='2026 exam, Q'+number;
     question.append(summary,...nodes);
+    // Keep the original support text and mark units, but reveal it only with the key.
+    const key=question.querySelector('.read-exam-key-reveal');
+    // Retain the order of spelling notes and support for search and saved places.
+    if(key)while(key.nextElementSibling)key.append(key.nextElementSibling);
     if(i===0)question.append(source);
     (lastAtPage.get(anchor)||anchor).after(question);
     lastAtPage.set(anchor,question);
@@ -464,10 +469,11 @@ function formatReadEndMatter(copy,chapter){
         }
       }
       if(displayKeys.length){
-        const reveal=document.createElement('details');reveal.className='read-exam-key-reveal';reveal.dataset.readerMetadata='exam-key';
+        const reveal=document.createElement('details');reveal.className='read-exam-key-reveal';
         const sum=document.createElement('summary');sum.textContent=lang==='he'?'הצג תשובה':'Show answer key';
         const key=document.createElement('p');key.className='read-exam-key';key.lang=lang;key.dir=dir;
         key.textContent=(lang==='he'?'תשובה: ':'Key: ')+displayKeys.join(', ');
+        sum.dataset.readerMetadata=key.dataset.readerMetadata='exam-key';
         reveal.append(sum,key);
         node.after(reveal);
       }

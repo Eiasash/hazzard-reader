@@ -128,8 +128,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy .read-editorial-notes>summary{width:fit-content;min-height:44px;min-block-size:44px;align-content:center;cursor:pointer;color:var(--accent);font:600 var(--type-label)/1.4 var(--ui)}
 #copy .read-editorial-notes>.note{margin:4px 0;padding:4px 0;border:0;background:transparent;font-size:var(--type-body)}
 #copy .exam-reference-annotation {display:block;margin-block:3px;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
-#copy .read-inline-question[data-integrated-exam]:not([open]),
-#copy .read-inline-question[data-integrated-exam]>summary {display:none}
+#reader #copy .read-inline-question:not([open]),#reader #copy .read-exam-source {display:none}
 #copy .read-opening-page-source a.pg::before{content:none}
 #copy p.read-opening-page-source{height:0;margin:0;padding:0;border:0;line-height:0}
 #copy .read-opening-page-label{white-space:nowrap;margin-inline-start:.3em;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
@@ -186,11 +185,14 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #library>.route-heading{display:block}
 
 /* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
-#copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
-#copy details.study-self-check>summary{font-weight:600;padding-block:6px}
-#copy details.study-self-check[open]{padding-block-end:10px}
-#copy details.study-self-check[open]>summary{margin-block-end:4px}
-#copy details.study-self-check:not([open])+details.study-self-check,#copy details.study-self-check+details.study-self-check{margin-block-start:0}
+#copy .study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
+#reader #copy .study-self-check>button{
+  display:block;width:100%;min-height:44px;padding:6px 0;text-align:start;font:inherit;font-weight:600;
+  border:0;background:none;color:inherit;
+}
+#copy .study-self-check>button::before{content:"›";display:inline-block;margin-inline-end:.55em;color:var(--accent)}
+#copy .study-self-check>button[aria-expanded=true]::before{transform:rotate(90deg)}
+
 
 /* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
@@ -370,6 +372,11 @@ body #mcqViewport .today-reset button {
 .sim-confirm button+button {margin-inline-start:8px}
 .mcq-page:has([data-mcq="start"]) h2 {margin:1em 0 .4em;font:600 var(--type-control)/1.4 var(--ui)}
 #flashcardView #flashcardFront {font:600 var(--type-body)/1.45 var(--ui);margin:.2em 0 .8em}
+#flashcardView #flashcardToday {
+  align-self:flex-start;flex:none;min-height:44px;padding:0;border:0;background:none;
+  font:500 var(--type-label)/1.4 var(--ui);color:var(--accent);text-align:start;
+}
+#flashcardView #flashcardToday:disabled {color:var(--muted);opacity:1}
 #flashcardView #flashcardCount {margin-block:.6em;color:var(--muted);font:400 var(--type-label)/1.45 var(--ui)}
 #flashcardView #flashcardAnswer {border-top:1px solid var(--rule);padding-top:.15em}
 #flashcardView [data-flash-grade=know]:enabled,.sim-page button[type=submit]:not(.sitting-row),.mcq-page [data-mcq=start] {color:var(--on-accent);background:var(--action-fill,var(--accent));border-color:var(--accent);text-align:center}
@@ -500,7 +507,7 @@ body :is(#flashcardBack,#flashcardBack .study-current-practice) > a[href] {
   display:inline!important;vertical-align:baseline;line-height:inherit;font-size:inherit;
   padding-block:2px;padding-inline:0;margin:0;border:0;min-inline-size:0!important;min-block-size:0!important;white-space:normal;overflow-wrap:break-word;
 }
-body :is(#copy[data-chapter-id$="s"],#cramBody) :is(p,li,details.study-self-check) a[href^="http"]:not([data-standalone-link]),
+body :is(#copy[data-chapter-id$="s"],#cramBody) :is(p,li,.study-self-check) a[href^="http"]:not([data-standalone-link]),
 body #copy :is(.read-editorial-notes,.study-current-practice,.note) a[href^="http"]:not([data-standalone-link]) {font-size:var(--citation-size)}
 /* A cite group never breaks inside itself ("pp." alone at a line end). A long group
    (.cite-wrap, set by wrapInlineCitations) may break only between its parts. */
@@ -1538,6 +1545,11 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
 @media(width < 700px){
   .cram-numbers table.phone-records.card-single-field tr>[data-field]::before {content:none}
 }
+#reader #copy .revision-return {
+  display:block;min-height:44px;margin:0;padding:0;border:0;background:none;color:var(--accent);
+  font:500 var(--type-label)/1.4 var(--ui);text-align:start;text-decoration:underline;text-underline-offset:.16em;
+}
+#questions .question-modes .directory-count {flex:1 1 10em;margin:0;text-align:end;text-wrap:balance}
  .question-filters {display:grid;gap:2px;margin-block:var(--s1)}
  .directory-sitting,.test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
  .directory-sitting {justify-content:space-between;font:600 var(--filter-type)/1.3 var(--ui)}
@@ -1690,10 +1702,10 @@ body #chapterHeader {--header-row:46px;--title-gutter:50px;border-block-start:en
   body #findBar {padding-inline:calc(var(--bar-edge) + 8px)}
 }
 /* Room for two buttons on each side, where a side has two. */
-body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) .chapter-heading,
-body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:92px}
+body #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
+body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:96px}
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
-  position:absolute;inset:0 calc(var(--title-gutter) + var(--safe-side)) auto;height:var(--header-row);
+  position:absolute;inset:0 calc(var(--title-gutter) + var(--bar-edge)) auto;height:var(--header-row);
   min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
   align-content:center;justify-content:center;text-align:center;pointer-events:none;
 }
@@ -1975,7 +1987,7 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
-    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
+    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card) {
   margin-block:.55em;
   padding:0;
   border:0;
@@ -2102,15 +2114,15 @@ body #reader #copy.reading-copy :is(h2,h3,h4,h5,h6) {
   color:var(--ink);text-align:start;text-wrap:pretty;overflow-wrap:anywhere;
 }
 body #reader #copy.reading-copy h2:not(summary *),
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test)>summary:not([hidden]) {
   font:var(--section-title)!important;
   border:0;border-block-start:2px solid var(--rule);border-radius:0;
   margin-block:var(--section-space) .55em;padding-block:.72em 0;background:none;
 }
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test) {
   border:0;padding:0;margin-block:0;
 }
-body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
+body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test)>summary:not([hidden]) {
   min-block-size:44px;align-content:center;
 }
 body #reader #copy.reading-copy h3:not(summary *) {
@@ -2199,10 +2211,6 @@ body #reader #copy.reading-copy .with-plate .table-actions>button {padding-inlin
   flex:1 0 100%;display:flex;justify-content:center;align-items:center;gap:.75em;
   font:600 var(--type-control)/1.35 var(--ui);
 }
-body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) thead {
-  position:sticky;inset-block-start:var(--reading-top-clearance,var(--active-header-height,0px));
-  z-index:1;background:var(--surface);box-shadow:0 1px var(--rule);
-}
 /* Let the longest word in each column set its minimum, then share the
    remaining width. Unlike anywhere, break-word preserves intrinsic widths.
    Cards can still wrap a URL that is longer than the whole record. */
@@ -2256,7 +2264,7 @@ body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table:no
   display:flex;align-items:center;flex-wrap:wrap;gap:0 4px;
   min-inline-size:0;max-inline-size:100%;padding:0;border:0;background:none;
 }
-body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],
+body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswered],button[data-picture],
   .directory-topic-line,.reading-toggle,
   a.reading-asked,.exam-count-toggle,.asked-question-links a,#companionReopen,
   #tableViewer .table-views button):not([hidden]) {

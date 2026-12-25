@@ -127,8 +127,7 @@ html.browser-text-selection :is(#copy,.mcq-explanation) :is(button,summary) {
 #copy .read-editorial-notes>summary{width:fit-content;min-height:44px;min-block-size:44px;align-content:center;cursor:pointer;color:var(--accent);font:600 var(--type-label)/1.4 var(--ui)}
 #copy .read-editorial-notes>.note{margin:4px 0;padding:4px 0;border:0;background:transparent;font-size:var(--type-body)}
 #copy .exam-reference-annotation {display:block;margin-block:3px;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
-#copy .read-inline-question[data-integrated-exam]:not([open]),
-#copy .read-inline-question[data-integrated-exam]>summary {display:none}
+#reader #copy .read-inline-question:not([open]),#reader #copy .read-exam-source {display:none}
 #copy .read-opening-page-source a.pg::before{content:none}
 #copy p.read-opening-page-source{height:0;margin:0;padding:0;border:0;line-height:0}
 #copy .read-opening-page-label{white-space:nowrap;margin-inline-start:.3em;color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
