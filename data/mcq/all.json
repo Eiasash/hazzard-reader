@@ -833778,7 +833778,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 285, pp. 2108, 2111, Figure 285-4; ch. 247, p. 1872",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -833873,7 +833873,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 247, p. 1870",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -833968,7 +833968,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -834063,7 +834063,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 303, p. 2255; ch. 305, p. 2271",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -834158,7 +834158,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 80, p. 596",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -834253,7 +834253,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 334, p. 2505; ch. 131, p. 1029",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -834348,7 +834348,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 304, pp. 2260, 2262",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -834444,7 +834444,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 379, pp. 2923, 2927–2928",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T00:20:00+00:00",
       "blindTest": "two-step decision"
@@ -834539,7 +834539,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873; ch. 281, p. 2080; ch. 290, p. 2161",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:08:00+00:00",
       "blindTest": "two-step decision"
@@ -834634,7 +834634,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 247, p. 1873; ch. 285, pp. 2108, 2111; ch. 281, p. 2080; ch. 290, p. 2161",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:08:00+00:00",
       "blindTest": "two-step decision"
@@ -834729,7 +834729,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 247, pp. 1872–1873; ch. 286, pp. 2118–2119; ch. 281, p. 2079; ch. 290, p. 2160",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:08:00+00:00",
       "blindTest": "two-step decision"
@@ -834824,7 +834824,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 256, pp. 1941–1943; ch. 262, p. 1969",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:08:00+00:00",
       "blindTest": "two-step decision"
@@ -834919,7 +834919,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 253, pp. 1933–1934; ch. 255, p. 1938; ch. 256, p. 1943; ch. 261, p. 1964; Hazzard 8e, ch. 77, p. 1206, Table 77-10",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:12:00+00:00",
       "blindTest": "two-step decision"
@@ -835014,7 +835014,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 56, pp. 358–360; ch. 251, p. 1922; ch. 252, p. 1930; Hazzard 8e, ch. 77, p. 1197, Table 77-3",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:12:00+00:00",
       "blindTest": "two-step decision"
@@ -835109,7 +835109,7 @@
       "source": "Harrison 22e",
       "locator": "Harrison 22e, ch. 262, pp. 1969–1970, Table 262-1; ch. 247, p. 1875; ch. 56, pp. 356–357",
       "outcome": "VERIFIED",
-      "release": "ecgq-agy-2512",
+      "release": "v1002",
       "route": "ecgq-agy-2512",
       "changedAt": "2026-12-25T01:15:00+00:00",
       "blindTest": "two-step decision"
