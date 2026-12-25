@@ -72,13 +72,13 @@ Over 90% of sporadic and hereditary BCCs harbor uncontrolled Hedgehog (Hh) pathw
 | --- | --- | --- |
 | Nodular (most common) | Translucent, waxy flesh-colored or pink pearly papule with arborizing telangiectatic vessels and rolled border, often on head and neck | Can ulcerate centrally; most commonly shows pigment |
 | Superficial (second most common) | Ill-defined pink-to-red scaly plaque, sometimes with thread-like translucent border and central clearing, mainly on trunk | Wide subclinical spread; mimics eczema or psoriasis (biopsy persistent rashes) |
-| Morpheaform (infiltrating, sclerosing) | Flat, firm pale white-to-yellow "scar-like" plaque with indistinct borders and ulceration | Projections may extend >1 cm beyond visible borders; higher recurrence |
+| Morpheaform (infiltrating, sclerosing) | Flat, firm pale white-to-yellow "scar-like" plaque with indistinct borders and ulceration | Its projections may reach more than 1 cm beyond the visible borders. It recurs more often. |
 
 Other mimics include sebaceous hyperplasia (yellow papule with central pore and telangiectasias), skin-colored nevi, and benign follicular tumors. **Any lesion suspicious for cutaneous carcinoma must be biopsied** to distinguish BCC, SCC, and melanoma.
 
 BCC usually grows indolently for years. Left untreated, it causes local destruction, bleeding, infection, or functional damage to the eye, nose, or ear. Older adults face higher risk when functional, cognitive, or social barriers delay care.
 
-Metastasis is rare (0.0028% to 0.55%), occurring mainly in head or neck lesions >2 cm invading beyond fat. Local recurrence is more common and often late, with **56%** appearing ≥5 years after definitive treatment. New primary skin cancers are even more frequent. Because 28% of men with SCC develop a BCC, annual skin exams are justified.
+Metastasis is rare (0.0028% to 0.55%), occurring mainly in head or neck lesions >2 cm invading beyond fat. Local recurrence is more common and often late, with **56%** appearing 5 years or more after definitive treatment. New primary skin cancers are even more frequent. Because 28% of men with SCC develop a BCC, annual skin exams are justified.
 
 ### Squamous cell carcinoma
 
@@ -97,23 +97,23 @@ About 80% of cSCCs arise on sun-exposed head and neck skin. Lesions form firm, s
 ### Metastatic risk and prognosis in cSCC
 
 Several tumor and host features increase metastatic risk. Key predictors of spread include:
-- Diameter >2 cm, deep invasion, or perineural involvement
+- Diameter over 2 cm, deep invasion, or perineural involvement
 - Recurrence, scarred skin, or immunosuppression
 - High-risk sites such as the ear or lips
 
-**Regional lymph nodes** are the first metastatic site in 85% to 90% of metastatic cases. Distant spread to lung, liver, brain, bone, or skin occurs in 10% to 15%. Ten-year survival is <20% for advanced nodal disease and <10% for distant metastases.
+**Regional lymph nodes** are the first metastatic site in 85% to 90% of metastatic cases. Distant spread to lung, liver, brain, bone, or skin occurs in 10% to 15%. Ten-year survival is under 20% for advanced nodal disease and under 10% for distant metastases.
 
 ### Treatment and follow-up of actinic keratoses and keratinocyte carcinoma
 
-Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk BCC and SCC achieve >90% local control across several modalities. Cure rates drop sharply when **high-risk factors for subclinical invasion and recurrence** exist. High-risk size thresholds depend on anatomic zone:
+Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk BCC and SCC achieve more than 90% local control across several modalities. Cure rates drop sharply when **high-risk factors for subclinical invasion and recurrence** exist. High-risk size thresholds depend on anatomic zone:
 
 **Skin cancer risk zones by anatomic site**
 
 | Risk zone | Anatomic sites | High-risk size |
 | --- | --- | --- |
-| High risk ("mask areas" & special sites) | Eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular, genitalia, hands, feet | >5 mm |
-| Medium risk | Cheeks, forehead, scalp, neck | >9 mm |
-| Low risk | Trunk and extremities (excluding pretibial, hands, feet, ankles) | >19 mm |
+| High risk ("mask areas" & special sites) | Eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular, genitalia, hands, feet | Over 5 mm |
+| Medium risk | Cheeks, forehead, scalp, neck | Over 9 mm |
+| Low risk | Trunk and extremities (excluding pretibial, hands, feet, ankles) | Over 19 mm |
 
 **How to read skin cancer anatomic risk zones**
 
@@ -123,7 +123,7 @@ Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk B
 Several features signal high risk for recurrence or invasion in both BCC and SCC. Aggressive histology also differs by tumor type:
 - Shared BCC and SCC risks: recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
 - Aggressive BCC histology: morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
-- **SCC-specific high-risk features:** poor differentiation, depth ≥2 mm or Clark level IV–V, rapid growth, and neurologic symptoms. Aggressive SCC subtypes include adenoid, adenosquamous, and desmoplastic.
+- **SCC-specific high-risk features:** poor differentiation, depth at least 2 mm or Clark level IV–V, rapid growth, and neurologic symptoms. Aggressive SCC subtypes include adenoid, adenosquamous, and desmoplastic.
 
 **Algorithm — keratinocyte carcinoma biopsy and local management (p. 1460)**
 
@@ -139,18 +139,18 @@ Regular skin exams, sun protection, and monthly self-checks; close node checks f
 
 | Modality | Regimen or technique | Cure rate and geriatric notes |
 | --- | --- | --- |
-| Cryotherapy | Liquid nitrogen (−196°C), ~10-second spray, thaw, repeat | Gold standard for isolated AKs; timed with local anesthesia or thermocouples for selected BCC/SCC |
-| Topical 5-fluorouracil (5-FU) 5% | Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>]. FDA label for AK: apply twice daily. Usual AK duration is 2–4 weeks. Superficial BCC (FDA label): at least 3–6 weeks. Up to 10–12 weeks may be required. | Inhibits thymidylate synthetase; thought to outperform imiquimod for AKs; same efficacy and safety in older adults |
-| Topical imiquimod 5% | AK (face/scalp): 2×/week × 16 weeks; superficial BCC (≤2.0 cm trunk/neck/extremities): 5×/week × 6 weeks | Toll-like receptor-7 (TLR-7) agonist; local irritation common; equivalent older-adult safety |
-| Photodynamic therapy (PDT) | 5-aminolevulinic acid (ALA) converted to porphyrins, then visible-light + oxygen activation | Good cosmesis for nonsurgical patients; head/scalp pain drives discontinuation (offer cold air/analgesia) |
-| Electrodesiccation & curettage (ED&C) | Curettage plus electrodesiccation × 2–4 cycles | 91%–97% 5-year cure for low-risk BCC/SCC, thick AKs, SCC in situ; for low-risk tumors in low-risk areas |
-| Fractionated radiation therapy (RT) | Hypofractionated: 3–4 Gy × 2–3 weeks, or 5–7 Gy × 5–6 fractions | 90%–96% 5-year cure; not ideal if life expectancy >15 years (secondary skin cancers) |
-| Standard surgical excision | 4–10 mm lateral margins to mid fat | 5-year disease-free: 98% low-risk BCC, >91% low-risk SCC; provides margin histology |
-| Mohs micrographic surgery (MMS) | Serial 1–3 mm tangential stages; ~100% en face horizontal frozen margins | Up to 96% cure (high-risk cSCC); 1% BCC recurrence; rare adjuvant RT for perineural spread |
+| Cryotherapy | At –196°C, liquid nitrogen is sprayed straight onto the lesion. Spray for about 10 seconds. Let it thaw, and repeat the freeze. | The gold standard for isolated AKs. For selected BCC or SCC, time it under local anesthesia or use thermocouples. |
+| Topical 5-fluorouracil (5-FU) 5% | Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>]. FDA label for AK: apply twice daily. Usual AK duration is 2–4 weeks. Superficial BCC (FDA label): at least 3–6 weeks. Up to 10–12 weeks may be required. | It inhibits thymidylate synthetase. It is thought to work better than imiquimod for AKs. Efficacy and safety are similar in older adults. |
+| Topical imiquimod 5% | Besides AKs, it can treat select low-risk superficial BCCs. For AKs of the face or scalp, use it twice a week for 16 weeks. For a superficial BCC of 2.0 cm or less on the trunk, neck or limbs, use it 5 times a week for 6 weeks. | A toll-like receptor-7 (TLR-7) agonist. It can cause significant local irritation. Safety is similar in older adults. |
+| Photodynamic therapy (PDT) | 5-aminolevulinic acid (ALA) is a traditional photosensitizer. It is converted into porphyrins. Visible light then activates them in the presence of oxygen. | It can give a better cosmetic result than surgery. It suits older adults who are not surgical candidates. Pain often makes older patients stop, so offer analgesia or cold air, especially on the head. |
+| Electrodesiccation & curettage (ED&C) | Curettage plus electrodesiccation, for two to four cycles. | It suits thick AKs and low-risk tumors in low-risk areas. For low-risk BCC and SCC the 5-year cure rate is 91% to 97%. It can also treat SCC in situ. |
+| Fractionated radiation therapy (RT) | Older adults can get 3 to 4 Gy over 2 to 3 weeks. Another option is 5 to 7 Gy in 5 to 6 fractions. | The 5-year cure rate is 90% to 96%. It is not ideal if life expectancy is over 15 years, because of secondary skin cancers. |
+| Standard surgical excision | Lateral margins of 4 to 10 mm, with the deep margin in mid fat. | Five-year disease-free rates are 98% for low-risk BCC and over 91% for low-risk SCC. The histology shows whether the excision was complete. |
+| Mohs micrographic surgery (MMS) | Each stage takes a 1 to 3 mm margin, and the whole true margin is examined on en face horizontal sections. Nearly 100% of the margin is seen. | It cures up to 96% of high-risk primary SCC. Primary BCC recurs in only 1%. Adjuvant RT is rarely needed, for example for extensive perineural spread. |
 
 When many AKs cover a large area and freezing is impractical, treat the whole area with topical fluorouracil or imiquimod. Nicotinamide 500 mg twice daily may be added in patients with large numbers of AKs and SCCs<span class="study-source-link"> (Harrison 22e, p. 609, 2025)</span>.
 
-MMS is safe in older adults, with identical 7% complication rates at age ≥80 and <80. In one study, adults <66 reported higher postoperative pain. **Extensive reconstruction**, rather than the staged excisions, often drives morbidity. Physical or cognitive limits can hinder long awake procedures and wound care.
+MMS is safe in older adults, with identical 7% complication rates at age 80 or older and under 80. In one study, adults under 66 reported higher postoperative pain. **Extensive reconstruction**, rather than the staged excisions, often drives morbidity. Physical or cognitive limits can hinder long awake procedures and wound care.
 
 Incomplete standard excision requires further treatment or MMS re-excision. Regional nodal metastasis, mainly from cSCC, requires complete lymph node dissection. Add adjuvant local RT when dictated by node count or extranodal extension; in cSCC at high risk of recurrence, cemiplimab after surgery and RT lowers recurrence<span class="study-source-link"> (NEJM, 2025)</span>.
 
@@ -182,11 +182,11 @@ Incidence has been rising in adults over 50 while falling in younger adults, and
 
 Major melanoma risk factors span UV exposure and hereditary susceptibility. Key risk factors include:
 - UV exposure, blistering sunburns, and fair skin
-- **Large congenital nevi (≥20 cm)**
+- **Large congenital nevi (20 cm or more)**
 - Family history (5%–15% of cases)
 - Personal melanoma history (5%–10% develop a second primary)
 
-Predisposition genes include *CDKN2A*, *CDK4*, *BAP1*, and *TERT*. Together, *CDKN2A* and *CDK4* drive 45% of familial cases. Germline *CDKN2A* mutations cause familial atypical multiple mole-melanoma (FAMMM) syndrome: melanoma in ≥1 first- or second-degree relative plus >50 total nevi with multiple atypical nevi. Dysplastic nevi are risk markers rather than obligate precursors.
+Predisposition genes include *CDKN2A*, *CDK4*, *BAP1*, and *TERT*. Together, *CDKN2A* and *CDK4* drive 45% of familial cases. Germline *CDKN2A* mutations cause familial atypical multiple mole-melanoma (FAMMM) syndrome. Its criteria are melanoma in at least one first- or second-degree relative and more than 50 total nevi, with multiple atypical nevi. Dysplastic nevi are risk markers rather than obligate precursors.
 
 In the **mitogen-activated protein kinase (MAPK)** pathway, somatic *BRAF* mutations occur in 50% to 70% of melanomas, 90% of them V600E. They are less common in melanomas from chronically sun-damaged skin, that is, in older patients (Harrison 22e, p. 601). One-third arise in a preexisting nevus and two-thirds de novo, so prophylactic nevus removal is unnecessary.
 
@@ -198,7 +198,7 @@ Warning signs follow the **ABCDE rule**. Expanded criteria improve detection sen
 - Asymmetry: non-mirror lesion halves
 - Border irregularity: ragged or notched edges
 - Color variegation: mottled tan, brown, black, red, white, or blue
-- Diameter >6 mm: insensitive alone, so expand to Difference (ugly duckling sign) and Dark
+- Diameter over 6 mm: insensitive alone, so expand to Difference (ugly duckling sign) and Dark
 - Evolution: change in size, shape, or color
 
 Four major melanoma subtypes occur. They differ in sun-damage pattern, growth phase, and prognosis:
@@ -218,25 +218,25 @@ The **American Joint Committee on Cancer (AJCC)** tumor-node-metastasis (TNM) sy
 
 Biopsy suspicious lesions via full-thickness 2-mm excision parallel to lymphatics (or deep saucerization) for permanent Breslow depth. Never perform a superficial shave biopsy, which destroys depth staging. For very large lesions, perform a deep full-thickness incisional biopsy.
 
-Definitive wide excision reaches deep fat or fascia using depth-based radial margins. Because **lentigo maligna** spreads subclinically, 5-mm margins often leave residual tumor. Margin-controlled (modified Mohs) excision has <2% recurrence in many studies; one comparison found 1.9% versus 5.9% after wide local excision.
+Definitive wide excision reaches deep fat or fascia using depth-based radial margins. Because **lentigo maligna** spreads subclinically, 5-mm margins often leave residual tumor. Margin-controlled (modified Mohs) excision has under 2% recurrence in many studies. One comparison found 1.9% versus 5.9% after wide local excision.
 
-Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. Options include imiquimod 5 times/week for ≥12 weeks to inflammation, RT, or documented observation for limited life expectancy.
+Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. Options include imiquimod 5 times a week for 12 or more weeks to the point of inflammation, or RT. With limited life expectancy, the lesion can instead be observed and documented.
 
 **Recommended melanoma excision margins by tumor thickness**
 
 | Melanoma Breslow thickness | Recommended radial excision margin |
 | --- | --- |
 | Melanoma in situ | 0.5 to 1.0 cm |
-| Invasive ≤1.0 mm | 1 cm |
-| Invasive >1.0 to 2.0 mm | 1 to 2 cm |
-| Invasive >2.0 mm | 2 cm |
+| Invasive, 1.0 mm or less | 1 cm |
+| Invasive, over 1.0 and up to 2.0 mm | 1 to 2 cm |
+| Invasive, over 2.0 mm | 2 cm |
 
 **How to read melanoma Breslow excision margins and SLNB cutoffs**
 
 - **Margin ladder (NCCN; Harrison 22e, p. 603):** **in situ** = 0.5–1.0 cm; **≤1.0 mm** = 1 cm; **>1.0–2.0 mm** = 1–2 cm; **>2.0 mm** = 2 cm (never do a superficial shave biopsy, which destroys Breslow staging).
 - **Sentinel lymph node biopsy (SLNB) thresholds:** Hazzard: consider it for stage IB with depth **>1 mm** or **0.76–1.0 mm** plus a high-risk feature, and for stage II; not for stage 0 or very thin stage IA–IB [<a href="?chapter=93#p1468">p. 1468</a>]. Today: **recommend** it for melanoma **>1.0 mm** (T2) or an ulcerated T1 tumor (T1b); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it below that without high-risk features (NCCN; Harrison [p. 603]).
 
-Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5%–10% complications (infection, seroma, lymphedema) yet remains appropriate in fit adults aged ≥75. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). Today, also discuss SLNB for every tumor of 0.8–1.0 mm, and for a thinner one (<0.8 mm) if it is ulcerated<span class="study-source-link"> (ESMO, 2025)</span>.
+Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5% to 10% complications (infection, seroma, lymphedema). It is still appropriate in fit adults aged 75 or older. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). Today, also discuss SLNB for every tumor of 0.8 to 1.0 mm, and for a thinner one (under 0.8 mm) if it is ulcerated<span class="study-source-link"> (ESMO, 2025)</span>.
 
 > Current practice (not the book): Exam: after a positive sentinel node, completion lymph node dissection (CLND). Now: no routine dissection, but node checks by examination and ultrasound or CT every 4–6 months for about 3 years. <span class="study-source-link">— ESMO, 2025; Harrison 22e, p. 603, 2025</span>
 
@@ -254,7 +254,7 @@ no: Omit sentinel node biopsy for stage 0 or very thin (≤0.75 mm) stage IA to 
 
 Consider adjuvant RT for desmoplastic or neurotropic melanoma and selected high-risk nodal cases; interferon-α is obsolete. Confirm **BRAF V600** status before targeted therapy. Pair vemurafenib, dabrafenib, or encorafenib with a mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: trametinib, cobimetinib, or binimetinib; in metastatic disease, nivolumab plus ipilimumab usually comes before this pair unless a rapid response is needed<span class="study-source-link"> (ESMO, 2025)</span>.
 
-Dabrafenib plus trametinib preserves efficacy in older adults. However, older patients have more peripheral edema (26% vs 12%) and anorexia (21% vs 9%). Because dabrafenib lowers warfarin exposure, monitor the international normalized ratio (INR) closely at start and stop.
+Dabrafenib plus trametinib preserves efficacy in older adults. However, older patients have more peripheral edema (26% versus 12%) and anorexia (21% versus 9%). Because dabrafenib lowers warfarin exposure, monitor the international normalized ratio (INR) closely at start and stop.
 
 Checkpoint inhibitors maintain efficacy and safety in older trial enrollees. **Ipilimumab** blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4). Nivolumab and pembrolizumab block programmed cell death receptor 1 (PD-1). Monitor closely for severe or fatal immune-mediated hepatitis, pneumonitis, colitis, endocrinopathies, and nephritis.
 
@@ -270,21 +270,21 @@ Imaging in asymptomatic stage III is discretionary. Stage IV requires tissue con
 
 **Merkel cell carcinoma (MCC)** is a rare, aggressive neuroendocrine skin cancer with a predilection for older adults. Five-year overall survival is 51% in localized disease and falls to 14% with distant metastases. Major risks are UV exposure, chronic immunosuppression, and Merkel cell polyomavirus (MCPyV) in 8 of 10 tumors.
 
-In older adults, MCC typically arises on sun-exposed head and neck skin (versus the trunk in younger adults). It forms a painless, rapidly growing red-to-purple nodule over ~3 months. The **AEIOU mnemonic** summarizes features: Asymptomatic, Expanding rapidly, Immune suppression, Older age (>50), and UV-exposed site (Harrison [p. 607]). Lesions are often mistaken initially for cysts, boils, or inflamed follicles.
+In older adults, MCC typically arises on sun-exposed head and neck skin (versus the trunk in younger adults). It forms a painless, rapidly growing red-to-purple nodule over about 3 months. The **AEIOU mnemonic** summarizes features: Asymptomatic, Expanding rapidly, Immune suppression, Older age (>50), and UV-exposed site (Harrison [p. 607]). Lesions are often mistaken initially for cysts, boils, or inflamed follicles.
 
 Under AJCC 8th edition, **stage I** is local disease with a primary ≤2 cm. Stage II is local disease with a larger tumor. Stage III is regional nodal disease, and stage IV is distant spread.
 
-Even small primaries carry ≥15%–20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and nodes, and a sentinel node biopsy at excision if the nodes are clinically negative<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>. Nonsurgical patients receive RT alone. Distant metastases can be treated with chemotherapy or a checkpoint inhibitor; start with the checkpoint inhibitor, such as avelumab or pembrolizumab<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>.
+Even small primaries have at least a 15% to 20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and nodes, and a sentinel node biopsy at excision if the nodes are clinically negative<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>. Nonsurgical patients receive RT alone. Distant metastases can be treated with chemotherapy or a checkpoint inhibitor; start with the checkpoint inhibitor, such as avelumab or pembrolizumab<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a>; Harrison 22e, pp. 607, 609.</p>
 
 ## Nuances in treatment and geriatric principles
 
-Site selection strongly dictates cure. A 5-mm well-demarcated nodular BCC on the back achieves ~99% cure with nearly any local method. In contrast, a **6-mm ulcerated nodular BCC on the lower nose** yields <50% cure with ED&C. Multi-visit RT reaches 90% cure.
+Site selection strongly dictates cure. A 5-mm well-demarcated nodular BCC on the back achieves ~99% cure with nearly any local method. In contrast, take a **6-mm ulcerated nodular BCC on the lower nose**. ED&C cures under 50% there. Multi-visit RT reaches 90% cure.
 
-One-stage excision (≥4-mm margin to fascia) achieves >95% cure, while single-day MMS reaches 98% with a smaller defect. Always biopsy lesions concerning for high-risk SCC, melanoma, or MCC. Counsel patients and families explicitly about surgery, reconstruction, and wound recovery.
+One-stage excision with a margin of at least 4 mm, down to fascia, achieves more than 95% cure. Single-day MMS reaches 98% with a smaller defect. Always biopsy lesions concerning for high-risk SCC, melanoma, or MCC. Counsel patients and families explicitly about surgery, reconstruction, and wound recovery.
 
-Definitive skin cancer treatments are generally well tolerated in older adults. Triage every lesion by **mortality risk** (melanoma or MCC vs superficial BCC) and morbidity risk. Compare a bleeding 2-cm BCC with an asymptomatic 5-mm lesion. Weigh life expectancy, functional status, and lag time to benefit.
+Definitive skin cancer treatments are generally well tolerated in older adults. Triage every lesion by **mortality risk** (melanoma or MCC versus superficial BCC) and morbidity risk. Compare a bleeding 2-cm BCC with an asymptomatic 5-mm lesion. Weigh life expectancy, functional status, and lag time to benefit.
 
 Near the end of life, **active nonintervention** can reasonably be considered for asymptomatic low-risk lesions. However, palliative surgery remains valuable for painful, bleeding, or malodorous tumors in low-functioning patients. Collaborate across dermatology and geriatrics to weigh overall status and patient preferences over chronological age.
 
@@ -301,18 +301,18 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| >6 mm | Melanoma ABCDE diameter warning cutoff | — |
-| >5 / >9 / >19 mm | High-risk keratinocyte carcinoma diameter: mask/genital/acral; cheek/neck/scalp; trunk/limbs | — |
-| −196°C (~10 s × 2) | Liquid nitrogen cryotherapy for isolated actinic keratoses | — |
+| Over 6 mm | The diameter cutoff in the ABCDE warning signs for melanoma. | — |
+| Over 5, 9 or 19 mm | Keratinocyte carcinoma is high risk over 5 mm on mask areas, genitals, hands and feet, over 9 mm on cheek, neck and scalp, and over 19 mm on trunk and limbs. | — |
+| –196°C | Liquid nitrogen cryotherapy for isolated actinic keratoses. Spray for about 10 seconds, let it thaw, and repeat. | — |
 | Twice daily, 2–4 wk (FDA label). Hazzard [<a href="?chapter=93#p1461">p. 1461</a>]: once daily up to 4 wk | Topical 5-fluorouracil 5% cream for AKs | — |
-| 2×/wk × 16 wk; 5×/wk × 6 wk | Imiquimod 5% for AKs; superficial BCC ≤2.0 cm | — |
-| 4–10 mm / 1–3 mm | Standard keratinocyte carcinoma excision margin / Mohs surgery stage width | — |
-| >15 yr | Keratinocyte carcinoma radiation therapy not ideal if life expectancy exceeds this | — |
+| Twice a week for 16 weeks | Imiquimod 5% for actinic keratoses. A superficial BCC of 2.0 cm or less gets it 5 times a week for 6 weeks. | — |
+| 4 to 10 mm | Standard excision margin for keratinocyte carcinoma. A Mohs stage takes a 1 to 3 mm margin. | — |
+| Over 15 years | Radiation is not ideal for keratinocyte carcinoma if life expectancy is longer than this. | — |
 | 150 mg daily | Vismodegib dose for locally advanced or metastatic BCC | — |
 | 200 mg fasting daily | Sonidegib dose for locally advanced or metastatic inoperable BCC (monitor creatine kinase) | — |
-| Years 1–2; 5 yr | Peak SCC recurrence window; horizon for 30%–50% second keratinocyte carcinoma | — |
+| First 2 years | SCC recurs most often in this window. Within 5 years, 30% to 50% develop another keratinocyte carcinoma. | — |
 | 2 mm | Narrow full-thickness biopsy margin for suspected melanoma (no superficial shave) | — |
-| 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision: in situ; ≤1.0; >1.0–2.0; >2.0 mm thick (NCCN; Harrison 22e) | — |
+| 0.5–1.0 / 1 / 1–2 / 2 cm | Melanoma wide excision margins, in the same order: in situ, up to 1.0 mm thick, over 1.0 to 2.0 mm, and over 2.0 mm<span class="study-source-link"> (NCCN; Harrison 22e)</span>. | — |
 | >1 mm, or 0.76–1.0 mm with a high-risk feature | Consider melanoma SLNB (Hazzard [<a href="?chapter=93#p1468">p. 1468</a>]). Today: recommended for >1 mm or an ulcerated T1 tumor (NCCN; Harrison [p. 603]). AJCC eighth-edition T1b is 0.8–1.0 mm or ulcerated <0.8 mm | — |
 | Stage IIB–III | Adjuvant anti-PD-1 immunotherapy today (Harrison 22e; Hazzard: often considered in stage II) | — |
 | ≤2 cm | Stage I Merkel cell carcinoma primary diameter (AJCC 8th) | — |
