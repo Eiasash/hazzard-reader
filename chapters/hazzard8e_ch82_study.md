@@ -77,12 +77,12 @@ Each method for calculating estimated glomerular filtration rate (eGFR) or measu
 | --- | --- | --- |
 | Cockcroft–Gault | Weight-based CrCl for drug dosing | Probably overestimates GFR in frail women |
 | Modification of Diet in Renal Disease (MDRD, 1999) | Automated laboratory eGFR | Derived in ages 18–70, unvalidated in frail elderly |
-| Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI, 2009) | Improved accuracy over MDRD | Still relies on muscle-dependent creatinine |
+| Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI, 2009) | Improved accuracy over MDRD; the 2021 version leaves race out<span class="study-source-link"> (KDIGO, 2024)</span> | Still relies on muscle-dependent creatinine |
 | 24-hour urine CrCl | Book's best routine frail-adult check | Overestimates GFR via tubular secretion |
 | Iothalamate clearance | Gold-standard GFR measurement | Expensive and impractical routinely |
 | Cystatin C | Independent of muscle mass | Circumvents falling creatinine production |
 
-> Current practice (not the book): Laboratories now report race-free 2021 CKD-EPI equations. Use combined creatinine–cystatin C eGFR when sarcopenia clouds creatinine, or measured GFR if treatment changes. Timed urine collections are error-prone and are kept for when measured GFR is unavailable. — KDIGO CKD guideline, 2024.
+> Current practice (not the book): Exam: 24-hour creatinine clearance is the most reliable routine test, above all in the very old and frail. Now: eGFR from creatinine plus cystatin C, or measured GFR if the decision needs precision; timed urine only as a last resort. <span class="study-source-link">— KDIGO, 2024</span>
 
 **Assessing serum creatinine and estimating GFR flow**
 
@@ -130,11 +130,9 @@ Declining GFR brings nine major complications shown in Table 82-2:
 
 ![Table 82-2: Complications of chronic kidney disease (p. 1269)](hazzard8e_ch82_table-82-2_p1269.webp)
 
-Refer to a nephrologist at stage 4 CKD. Nephrology manages acidosis, phosphorus retention, and anemia and plans replacement options.
+Refer to a nephrologist at stage 4 CKD. Nephrology manages acidosis, phosphorus retention, and anemia and plans replacement options; refer also for a urine albumin-to-creatinine ratio (ACR) above 700 mg/g (70 mg/mmol), refractory hypertension, or a persistently abnormal potassium<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-Exam trap: eGFR 51 mL/min/1.73 m² is stage 3A (45–59), not stage 2 (60–89). Repeat an isolated low eGFR to confirm the 3-month chronicity.
-
-> Current practice (not the book): Classify CKD by cause, GFR (G1–G5), and urine albumin-to-creatinine ratio (ACR, confirmed on a first-morning sample). Categories are A1 <30, A2 30–300, and A3 >300 mg/g (<3, 3–30, >30 mg/mmol). Refer for eGFR <30, ACR >700 mg/g (>70 mg/mmol), refractory hypertension, persistent potassium abnormality, or >3%–5% 5-year failure risk. — KDIGO CKD guideline, 2024.
+Exam trap: eGFR 51 mL/min/1.73 m² is stage 3A (45–59), not stage 2 (60–89). Repeat an isolated low eGFR to confirm the 3-month chronicity. Add the albuminuria category to the stage: A1 is an ACR below 30 mg/g (3 mg/mmol), A2 is 30–300 mg/g (3–30 mg/mmol), and A3 is above 300 mg/g (30 mg/mmol)<span class="study-source-link"> (KDIGO, 2024)</span>. Confirm a random ACR of 30 mg/g or more on a first-morning sample<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ### Proteinuria is not normal aging
 
@@ -153,7 +151,7 @@ Aging also impairs urine concentration and acid excretion. Whether impaired conc
 
 Declining glucose and amino acid transport parallels nephron loss rather than intrinsic tubular aging. Animal defects in atrial natriuretic peptide (ANP), acetylcholine, and beta-adrenergic cyclic adenosine monophosphate (cAMP) remain unconfirmed in humans. Clinically, select and dose antibiotics, nonsteroidal anti-inflammatory drugs (NSAIDs), and iodinated contrast carefully.
 
-> Current practice (not the book): Intravenous (IV) iodinated contrast AKI risk was historically overstated. Give prophylactic IV normal saline for AKI or eGFR <30 mL/min/1.73 m² not on dialysis. Consider saline at eGFR 30–44 in high-risk patients. — ACR/NKF contrast consensus, 2020.
+> Current practice (not the book): Exam: with reduced kidney function, take great care to avoid radiocontrast. Now: IV contrast carries minimal risk at eGFR above 30; give saline first only in AKI or below 30 off dialysis. <span class="study-source-link">— ACR–NKF, 2020; Harrison 22e, p. 3386, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard pp. 1269–1270</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; normal limit and benign patterns: Harrison 22e, ch. 55 and p. 2414</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-9d2304f27d614fa4907fbfd2,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb">Asked 5x · 2025, 2024, 2023, 2022, 2020</a></p>
@@ -200,7 +198,7 @@ Exam trap: severely malnourished patients (such as with alcoholism) may show dec
 
 ### Hyperkalemia: susceptibility and triggers
 
-Hazzard defines hyperkalemia as serum potassium **above 5.3 mEq/L (5.3 mmol/L)**. It affects up to 10% of inpatients, and five factors predispose older adults:
+Hazzard defines hyperkalemia as serum potassium **above 5.3 mEq/L (5.3 mmol/L)**. Today's cutoff is 5.5 mmol/L<span class="study-source-link"> (Harrison 22e, p. 358, 2025)</span>; hyperkalemia affects up to 10% of inpatients, and five factors predispose older adults:
 
 - Reduced GFR and lower muscle mass
 - Glucose intolerance
@@ -244,7 +242,7 @@ Second exam trap: **a normal ECG never excludes dangerous hyperkalemia**. Classi
 
 ### Treating hyperkalemia
 
-Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and reversing kidney insults. Severe hyperkalemia with conduction delay or bradycardia requires immediate three-stage treatment.
+Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and reversing kidney insults. Severe hyperkalemia with conduction delay or bradycardia requires immediate three-stage treatment; from 6.5 mmol/L also give insulin, 10 units in 25 g of glucose, and monitor blood glucose<span class="study-source-link"> (UKKA, 2026)</span>.
 
 **Stepwise emergency treatment of acute hyperkalemia**
 
@@ -254,11 +252,11 @@ Outpatient mild hyperkalemia responds to stopping culprit drugs, hydrating, and 
 | 2. Shift into cells | IV insulin (fastest, <15 min), inhaled beta-agonists, IV bicarbonate if acidotic | Insulin acts faster than beta-agonists, but more briefly |
 | 3. Remove potassium | Loop-diuretic diuresis, sodium polystyrene sulfonate (SPS), dialysis | Forced diuresis works best when GFR is preserved |
 
-> Current practice (not the book): Hyperkalemia is commonly ≥5.5 mmol/L (mild 5.5–5.9, moderate 6.0–6.4, severe ≥6.5). Manage CKD RAAS-inhibitor hyperkalemia with dietary counseling, kaliuretic diuretics, or binders instead of routinely stopping therapy. — UKKA hyperkalaemia guideline, 2026; KDIGO CKD guideline, 2024.
+> Current practice (not the book): Exam: stop the medications that cause hyperkalemia. Now: in CKD keep the ACE inhibitor or ARB and lower potassium with diet, a diuretic or a binder; reduce or stop it only if that fails. <span class="study-source-link">— KDIGO, 2024</span>
 
-> Current practice (not the book): Do not use IV bicarbonate routinely in acute hyperkalemia. Give 10 units IV insulin plus 25 g glucose and monitor glucose. Prefer patiromer or sodium zirconium cyclosilicate (SZC) over SPS (intestinal necrosis risk). — UKKA hyperkalaemia guideline, 2026; KDIGO CKD guideline, 2024.
+> Current practice (not the book): Exam: IV bicarbonate shifts potassium into cells if there is also metabolic acidosis. Now: it has no role in acute treatment, because it acts over hours; a past basic question also excludes the bolus. <span class="study-source-link">— Harrison 22e, p. 361, 2025; UKKA, 2026</span>
 
-> Current practice (not the book): Avoid routine calcium resonium. Give SZC emergently at ≥6.5 mmol/L. In CKD stage 3b–5 or heart failure on suboptimal RAAS inhibitors, lower thresholds apply. Start SZC at ≥5.5 mmol/L or patiromer at ≥6.0 mmol/L. — UKKA hyperkalaemia guideline, 2026.
+> Current practice (not the book): Exam: sodium polystyrene sulfonate (SPS) removes potassium. Now: sodium zirconium cyclosilicate (SZC) or patiromer instead of a resin; SPS can cause fatal intestinal necrosis. <span class="study-source-link">— UKKA, 2026; Harrison 22e, p. 361, 2025</span>
 
 **Hyperkalemia evaluation and urgent management flow**
 
@@ -314,11 +312,9 @@ In cohort data, family history strongly multiplies risk. Consider a patient of A
 
 Hypertension and diabetes are by far the commonest diseases accelerating glomerulosclerosis. In rodents, **restricting intake to two-thirds of ad libitum calories abolishes kidney aging**. Lifespan also rises by one-third. By contrast, isocaloric protein restriction and vitamin E offer little or disappointing protection.
 
-One observational study included adults up to age 80. Vegetarians eating 30 g/day of protein matched nonvegetarians eating 100 g/day in kidney function. Protein restriction eases uremia in established CKD, not normal aging. Lipid control is reasonable when kidney function declines.
+One observational study included adults up to age 80. Vegetarians eating 30 g/day of protein matched nonvegetarians eating 100 g/day in kidney function. Protein restriction eases uremia in established CKD, not normal aging; in stages G3–G5 aim for 0.8 g/kg of body weight a day, and consider more with frailty or sarcopenia<span class="study-source-link"> (KDIGO, 2024)</span>. Lipid control is reasonable when kidney function declines.
 
 **Hyperfiltration** (intraglomerular pressure injury) remains an injury hypothesis rather than normal aging. Living kidney donors followed over 20 years showed no accelerated decline despite compensatory hypertrophy. ACE inhibitors slow established CKD by dilating the efferent arteriole, though benefit in normal aging is unproven.
-
-> Current practice (not the book): Suggest 0.8 g/kg/day protein in stage 3–5 CKD and avoid >1.3 g/kg/day. Consider higher protein and calorie targets in older adults with frailty or sarcopenia. — KDIGO CKD guideline, 2024.
 
 **Structural kidney aging timeline across lifespan**
 
@@ -346,16 +342,12 @@ Preserving residual kidney function confers a vastly better prognosis. Four core
 
 | Pillar | Hazzard target | Clinical key |
 | --- | --- | --- |
-| Blood pressure and RAAS | Systolic blood pressure (SBP) <120 mm Hg with ACE inhibitor or ARB | Neither drug protects well without controlled pressure |
+| Blood pressure and RAAS | Systolic blood pressure (SBP) <120 mm Hg with ACE inhibitor or ARB | Neither drug protects well without controlled pressure; do not combine them, and aim less strictly with frailty, falls, postural hypotension, or very limited life expectancy<span class="study-source-link"> (KDIGO, 2024)</span> |
 | Metabolic and SGLT2 care | Sodium–glucose cotransporter-2 (SGLT2) inhibitors, lipids, glucose, weight | Slows diabetic CKD already on an ACE inhibitor |
 | Nephrotoxin avoidance | Avoid aminoglycosides, NSAIDs, unnecessary contrast | Adjust dose and interval of renally cleared drugs |
 | GFR assessment | Estimate GFR in every older adult | Guides early therapy, drug dosing, and contrast use |
 
-> Current practice (not the book): Target SBP <120 mm Hg only when tolerated, relaxing in frailty, fall risk, limited life expectancy, or orthostasis. Use an ACE inhibitor or ARB for albuminuria without dual RAAS or direct renin blockade. — KDIGO CKD guideline, 2024.
-
-> Current practice (not the book): Give SGLT2 inhibitors at eGFR ≥20 for type 2 diabetes, heart failure, or ACR ≥200 mg/g (20 mg/mmol). Continue below 20. Consider finerenone in diabetes with eGFR >25, normal potassium, and ACR >30 mg/g. — KDIGO CKD guideline, 2024.
-
-> Current practice (not the book): Population CKD screening remains debated; KDIGO favors testing people at high risk. — KDIGO CKD guideline, 2024.
+Start an SGLT2 inhibitor at eGFR 20 mL/min/1.73 m² or more, also without diabetes when the ACR is 200 mg/g (20 mg/mmol) or more or there is heart failure<span class="study-source-link"> (KDIGO, 2024)</span>. Once started, continue it below an eGFR of 20 until dialysis<span class="study-source-link"> (KDIGO, 2024)</span>. In type 2 diabetes with eGFR above 25 and normal potassium, consider adding finerenone if the ACR stays above 30 mg/g on a full-dose ACE inhibitor or ARB<span class="study-source-link"> (KDIGO, 2024)</span>.
 
 ### Kidney donation and transplantation in older adults
 
