@@ -9777,7 +9777,7 @@
     "sourceLabel": "Hazzard · Frailty Index",
     "answerSource": {
       "label": "Searle et al. · Choosing deficits",
-      "href": "https://link.springer.com/article/10.1186/1471-2318-8-24#:~:text=Deficits%20should%20be%20added%20until%20there%20are%20at%20least%2030%E2%80%9340%20total%20deficits"
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2573877/#:~:text=Deficits%20should%20be%20added%20until%20there%20are%20at%20least%2030%E2%80%9340%20total%20deficits"
     }
   },
   {
@@ -10501,8 +10501,7 @@
     "recallKeys": [
       "42s:recall-1"
     ],
-    "fromRecall": true,
-    "anchor": "p617",
+    "anchor": "ch42-consensus-definition",
     "page": 617
   },
   {
@@ -10600,7 +10599,7 @@
     "id": "ch42-study-recall-9",
     "chapter": "42",
     "front": "What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?",
-    "back": "The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17. Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey (VES-13) runs from 0 to 10 and uses a cutoff of 3. [pp. 621, 622]",
+    "back": "The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17. Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey runs from 0 to 10 and uses a cutoff of 3. [pp. 621, 622]",
     "questionIds": [],
     "recallKeys": [
       "42s:recall-9"

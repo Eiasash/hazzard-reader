@@ -147,12 +147,6 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-709d9ab5d0c401eb1452d6ac"><span>June 2022 Q12</span> Frailty at dialysis initiation</a> <a class="study-source-link" href="?chapter=42#p628" aria-label="Related teaching, p628">p628</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d50163430af0b0650aca37fe"><span>May 2024 Q54</span> Cognitive frailty and MCI</a> <a class="study-source-link" href="?chapter=42#p627" aria-label="exam reference, p627">p627</a></p>
 
-<details class="study-self-check" data-check-key="42s:recall-1"><summary>How did the December 2012 international consensus define frailty, what boundaries did it set, and at what age did it support screening?</summary>
-
-<strong>Frailty is a syndrome of reduced strength, endurance and physiological function that increases the risk of dependence or death.</strong> It is distinct from disability, and sarcopenia or multiple chronic diseases alone cannot define it. The panel supported screening everyone aged 70 or older. (<a href="?chapter=42#p617">p. 617</a>)
-
-</details>
-
 <details class="study-self-check" data-check-key="42s:recall-2"><summary>What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?</summary>
 
 <strong>The criteria are unintentional weight loss, weakness, exhaustion, slow walking and low physical activity.</strong> One or two criteria indicate prefrailty, and three or more indicate frailty. Someone who meets none is robust. [<a href="?chapter=42#p619">pp. 619</a>, <a href="?chapter=42#p621">621</a>]
