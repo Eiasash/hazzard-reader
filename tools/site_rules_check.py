@@ -148,7 +148,7 @@ def _teaching(root):
 
 # Inspect the real DOM after routing and font layout. HTML tables have a
 # measurable row count. A printed image has a title but no machine-readable rows.
-_INSPECT = r"""([view, retiredLabels, shortTables]) => {
+_INSPECT = r"""([view, retiredLabels]) => {
   const retired = new RegExp("^(?:" + retiredLabels + "|Unsure|Practice settings|More|Less|…|[.]{3})$", "i");
   const all = selector => [...document.querySelectorAll(selector)];
   const visible = e => e.checkVisibility({visibilityProperty: true}) && e.offsetWidth && e.offsetHeight;
@@ -242,36 +242,34 @@ _INSPECT = r"""([view, retiredLabels, shortTables]) => {
   if (['Revision','Summary','Book','Articles','Harrison','Law'].includes(view)) {
     const tables = all('#copy table, #copy img[alt]').filter(t => t.tagName === 'TABLE' || /^Table\b/i.test(t.alt));
     check(tables.length > 0, 'TABLES expected a real reading table');
-    for (const fold of all('#copy details:not(.reading-table)')) {
-      const guide = shortTables && fold.matches('.reading-guide');
-      check(fold.open === !guide, 'TABLES only How to read starts closed outside tables');
+    for (const fold of all('#copy details').filter(visible)) {
+      check(fold.matches('[data-reading-extra=hams],.chapter-sources,.chapter-misprints') && !fold.open,
+            'TABLES only closed end disclosures in the reading column');
     }
-    if (shortTables) {
-      for (const title of all('#copy [data-content-block="how-to-read"]')) {
-        check(title.closest('details.reading-guide > summary') && text(title),
-              'TABLES How to read has a named disclosure');
-      }
+    for (const guide of all('#copy [data-content-block="how-to-read"]')) {
+      check(!visible(guide) || guide.matches('button') && text(guide),
+            'TABLES guidance opens from a control, not an inline fold');
     }
     for (const table of tables) {
-      const fold = table.closest('details.reading-table'), box = fold?.closest('.reading-table-frame');
-      const title = fold?.querySelector(':scope > summary .reading-table-subject');
-      check(box && title && text(title) && box.querySelector('.open-table,.open-printed-table'),
-            'TABLES frame, title and full-screen action');
+      const box = table.closest('.reading-table-frame');
+      const title = box?.querySelector('.reading-table-subject');
+      check(box && title && text(title) && (title.compareDocumentPosition(table) & Node.DOCUMENT_POSITION_FOLLOWING) &&
+            box.querySelector('.open-table,.open-printed-table'),
+            'TABLES title before content and full-screen action');
       if (!box) continue;
-      // A plate and its transcription share the transcription's row count.
-      const grid = fold.querySelector('table');
-      const rows = grid ? [...grid.tBodies].reduce((n, body) => n + body.rows.length, 0) : 0;
-      check(fold.open === (shortTables && rows > 0 && rows <= 6),
-            'TABLES start by body row count, image alone closed');
       if (visible(box)) {
-        check(visible(title) && parseFloat(getComputedStyle(box).borderTopWidth) > 0,
+        check(visible(title) && parseFloat(getComputedStyle(box).borderTopWidth) >= 2,
               'TABLES visible title and frame');
       }
-      if (table.tagName === 'TABLE') {
-        const n = [...table.tBodies].reduce((total, body) => total + body.rows.length, 0);
-        const count = fold.querySelector(':scope > summary .reading-table-count')?.textContent.trim() || '';
-        check(n > 0 && (parseInt(count, 10) === n || (n === 1 && count === '\u05e9\u05d5\u05e8\u05d4 \u05d0\u05d7\u05ea')),
-              'TABLES title-bar row count matches table body');
+      if (table.tagName !== 'TABLE') continue;
+      const rows = [...table.tBodies].flatMap(body => [...body.rows]);
+      const more = box.querySelector('.reading-more-rows');
+      check(rows.length > 0 && !table.closest('details.reading-table') &&
+            (rows.length <= 8 || more && text(more).includes(String(rows.length))),
+            'TABLES open table with full count on longer tables');
+      if (visible(box)) {
+        check(visible(table) && rows.every((row,i) => !!visible(row) === (rows.length <= 8 || i < 6)),
+              'TABLES show all through eight rows, otherwise six');
       }
     }
   }
@@ -305,7 +303,7 @@ class _LocalReader(SimpleHTTPRequestHandler):
         pass
 
 
-def _views(page, size, short_tables):
+def _views(page, size):
     faults = []
 
     def visit(view, url=None, ready=None):
@@ -318,7 +316,7 @@ def _views(page, size, short_tables):
             }""", url)
         if ready:
             page.locator(ready).first.wait_for(state="visible")
-        faults.extend(f"{message} ({size})" for message in page.evaluate(_INSPECT, [view, RETIRED_LABELS, short_tables]))
+        faults.extend(f"{message} ({size})" for message in page.evaluate(_INSPECT, [view, RETIRED_LABELS]))
 
     visit("Settings", "?tab=settings", "#sizeChoices")
     page.locator(f'#sizeChoices [data-size="{size}"]').click()
@@ -519,10 +517,7 @@ def _browser(root, *, headings=False, headings_only=False):
                     elif case == "counts":
                         faults.extend(page.evaluate(fixture))
                     else:
-                        # The trusted checker lands before the reader. Honour the old
-                        # specification only while main still carries that exact rule.
-                        old_rule = "Every reading table starts collapsed in the same"
-                        faults.extend(_views(page, case, old_rule not in (root / "CLAUDE.md").read_text(encoding="utf-8")))
+                        faults.extend(_views(page, case))
                 except Exception as exc:
                     faults.append(f"RUNTIME {case} {exc}" + (f" Not loaded: {lost[:4]}" if lost else ""))
                 finally:
