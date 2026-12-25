@@ -318742,12 +318742,6 @@
       "firstSix": "It is estimated that about 50",
       "sha256": "f9f7a963d3ed95b2b0caf289252bfbbc0224aae17aaf9c803fcad221dee587e1"
     },
-    "study/61s/row/aabc7cc1a3ca0275fa2f@d5b1b8c1749b2fa17dfac00801f5016b03b15a5fc8a35099db3769b0e5190995": {
-      "source": "Hazzard 8e",
-      "locator": "p. 942",
-      "firstSix": "It is estimated that about 50",
-      "sha256": "f9f7a963d3ed95b2b0caf289252bfbbc0224aae17aaf9c803fcad221dee587e1"
-    },
     "study/61s/row/ecdc521daa2e1fedf822@5b28f7e9d715991f5313be445f9ce35b7423924203f810331c208d3cb435d48b": {
       "source": "Hazzard 8e",
       "locator": "p. 944",
@@ -318801,18 +318795,6 @@
       "locator": "p. 946",
       "firstSix": "These medications could even be withdrawn",
       "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
-    },
-    "study/61s/row/aabc7cc1a3ca0275fa2f@e987aadc0c4a121ec811a8ba9a1285032ab2a93636e1c06b182596b78ef91c79": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "PDD is clinically defined by the",
-      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
-    },
-    "study/61s/row/aabc7cc1a3ca0275fa2f@00289bebc458ee7c8821ac806d61875f91ada26f3ccb4e73b2105c55c96024d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 939",
-      "firstSix": "PDD is clinically defined by the",
-      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
     },
     "study/61s/row/450546aad5c05f962a2b@1204da7349f2774ee57db067c701f74de0692bff15a4bc32debea8152188aa39": {
       "source": "Hazzard 8e",
@@ -319024,36 +319006,6 @@
       "firstSix": "The patient maintains preserved independence in",
       "sha256": "be7aa1579d0c5b795b465cd7ed9a866e4c835f1e0b8bcd260b38c76983fc2885"
     },
-    "study/59s/row/4cf9ddd2f17033ff610e@c60bd317db270e5f70aa30de761500729f51888d0053799a700f28cc3fb61006": {
-      "source": "Hazzard 8e",
-      "locator": "p. 908",
-      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
-      "sha256": "ad3caa7eac3f4c1c8f24570579a3404e0cad3f65fc7fb64345f7e98f4618a576"
-    },
-    "study/59s/row/4cf9ddd2f17033ff610e@77d00e95991c7c46d200536d0362b808ce6e2fe6294ce92f7b75a654e8c0c813": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
-      "firstSix": "Guidance The test performance is typically",
-      "sha256": "6737493145379aa0afea0537e11345a87ee67226affa88f02f0e3faf605be9a1"
-    },
-    "study/59s/row/4cf9ddd2f17033ff610e@fb62aac57fde834f637336e685b731ed7e77a39616ea62f653d8169f24e54363": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: Dementia (Both A and B Are Necessary)",
-      "firstSix": "Guidance Test performance typically falls 2",
-      "sha256": "78d0412163b39240bacbe94a3731a1b4d1344d5188bf9c6f1db15190c9073ec7"
-    },
-    "study/59s/row/4cf9ddd2f17033ff610e@6ed3cb0df3b573992f935b5c950f74fcd9fc96bb40bb6c1eafc4621121d34266": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Multiple lacunes 2 outside the brainstem",
-      "sha256": "6465ac051a9a9f4c4340305e66a454a17390b63802409bd3965d76ae3bf315fd"
-    },
-    "study/59s/row/4cf9ddd2f17033ff610e@ca438fb4b3540b0a49b9f478677781e236092c45de6674adb88191db5b30e743": {
-      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
-      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
-      "firstSix": "Guidance Extensive and confluent may correspond",
-      "sha256": "4b83e0afbd9902d87e22c0f1fd1e9e4b35db48ebe7a96b0f9b5033b4b6d6043e"
-    },
     "study/59s/sentence/c9f0bee3a03fe285adb2@c9f0bee3a03fe285adb2d241f35ed39901d198f9dc367fcb9a38af00486f43aa": {
       "source": "guidelines/PMC12306682-Alzheimer-blood-biomarker-guideline-2025-fulltext.xml",
       "locator": "section: Formulating recommendations",
@@ -319251,24 +319203,6 @@
       "locator": "p. 898",
       "firstSix": "Late-onset AD also called sporadic AD",
       "sha256": "8dc2f0646f1d0727d704111f0b4f6b9fc251fbee1c34eb5f0409fa454b518a82"
-    },
-    "study/59s/row/15e9eb94715e16238cdc@c0525867026aec3cbb2606a0aaba49a8b3967507b179485e5794836a92ded270": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "Estimating life expectancy in cases of",
-      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
-    },
-    "study/59s/row/15e9eb94715e16238cdc@8976e017a53fa8bf0a79a8479541f4eefdabc3560cf87b5a80e636e90eda191c": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "The most common clinical complications were",
-      "sha256": "297c3b30ce1927c13754c5ef0ed2b2a25de0334d26e78bdea6a4e9abe02ee67d"
-    },
-    "study/59s/row/15e9eb94715e16238cdc@1823f9b49db554140f32f2bbdc3d20896ee40075a71adce79551b08dfe8e8a32": {
-      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
-      "locator": "section: The Clinical Problem",
-      "firstSix": "The clinical course of advanced dementia",
-      "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
     },
     "study/43s/sentence/9ee58d69233048674cd7@9ee58d69233048674cd7038b03cbb42907c40cbf22ec82110e0fe3c4ff77c284": {
       "source": "Hazzard 8e",
@@ -322066,12 +322000,6 @@
       "firstSix": "Impaction may cause mechanical distension of",
       "sha256": "de79fbdecb641b88cd576d6e01be9172f5f9008704e5709c50ebe60d509838a7"
     },
-    "study/47s/sentence/5068af43a7ab4a9bbb90@5068af43a7ab4a9bbb90034e30bfb89547ed33903096b431695afc77abf84b04": {
-      "source": "Hazzard 8e",
-      "locator": "p. 717",
-      "firstSix": "This fluid leaks around the mass",
-      "sha256": "72a07980c1507e484caeb75eef9932b8775ede918ec4ae4bea6023d945bb6afa"
-    },
     "study/47s/sentence/f390b9c114fb4bf9b714@f390b9c114fb4bf9b714aea9f14e41dc6d42fb518b03d2974732b0990240a7ab": {
       "source": "Hazzard 8e",
       "locator": "p. 702",
@@ -322359,12 +322287,6 @@
       "locator": "p. 707",
       "firstSix": "Indwelling catheters may be appropriate in",
       "sha256": "56f6c15b0d6e36f78b188af0bc7e4eece310101d2bbb18a9d9cbc82ba74c6c40"
-    },
-    "study/47s/sentence/7aa09d8eebb5f6bafe30@7aa09d8eebb5f6bafe30a7bd718b18fd414a474d0ae16dcd5c043d71735b52e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 708",
-      "firstSix": "Education environmental manipulations appropriate use of",
-      "sha256": "07608c0ef082d7b13c04edb7102651487aa15801b334deca37a90b9f044b670a"
     },
     "study/47s/sentence/33244b5bf488deae584e@33244b5bf488deae584eaa1dc24f0e51749c4da22194ec1c8a9e0ba7c033ef32": {
       "source": "Hazzard 8e",
@@ -324039,6 +323961,132 @@
       "locator": "p. 1870",
       "firstSix": "Right ventricular hypertrophy due to a",
       "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "study/61s/row/9d10ea0dab3f6ccd2f0c@d5b1b8c1749b2fa17dfac00801f5016b03b15a5fc8a35099db3769b0e5190995": {
+      "source": "Hazzard 8e",
+      "locator": "p. 942",
+      "firstSix": "It is estimated that about 50",
+      "sha256": "f9f7a963d3ed95b2b0caf289252bfbbc0224aae17aaf9c803fcad221dee587e1"
+    },
+    "study/61s/sentence/39fe429e8bb06352290b@39fe429e8bb06352290bde16175c5b29fc5189437dcb911724c4f79bd5fce755": {
+      "source": "hams/Hams8e-ch53-Parkinson-s-Disease.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Taking this medication with meals can",
+      "sha256": "37235fc9f849b4ef2b649e589038684da51a771ad05ab281c4ff87dde6e34efb"
+    },
+    "study/61s/row/9d10ea0dab3f6ccd2f0c@e987aadc0c4a121ec811a8ba9a1285032ab2a93636e1c06b182596b78ef91c79": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "PDD is clinically defined by the",
+      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
+    },
+    "study/61s/row/9d10ea0dab3f6ccd2f0c@00289bebc458ee7c8821ac806d61875f91ada26f3ccb4e73b2105c55c96024d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 939",
+      "firstSix": "PDD is clinically defined by the",
+      "sha256": "ae75711c50a26a8639f898f686177ed6d80aa85189f6056de80e53cd6d50d863"
+    },
+    "study/61s/row/9d10ea0dab3f6ccd2f0c@b78ab0190b9d6c58508711f57b02bf907e92a42746431f9546899d4ef1e144b8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 948",
+      "firstSix": "Cholinesterase inhibitors including donepezil and rivastigmine",
+      "sha256": "68a2f3aa71498d2b960a3da9ed100c0382868026d396263038e52d0d07e97c94"
+    },
+    "study/47s/sentence/3de01a6c651ce898fa17@3de01a6c651ce898fa1723f7ec247b3be0132a5f176e52cc13d2cfca0b6ff787": {
+      "source": "Hazzard 8e",
+      "locator": "p. 635",
+      "firstSix": "TABLE 43-1 RISK FACTORS FOR FALLS",
+      "sha256": "14b9a2a4c75e251832ec0afa47d122a34b81c64e80d43123052235dbb171589b"
+    },
+    "study/47s/sentence/8551f1b9c2307bfb9a33@8551f1b9c2307bfb9a33a1ce002632760146b3ab3301015f0c0a0d5534eccb8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 717",
+      "firstSix": "This fluid leaks around the mass",
+      "sha256": "72a07980c1507e484caeb75eef9932b8775ede918ec4ae4bea6023d945bb6afa"
+    },
+    "study/47s/sentence/0d6646c691dcdad043d4@0d6646c691dcdad043d403a1b1729df5520e224173409c8d4ca68666d94747fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 702",
+      "firstSix": "Dosage reduction or modification eg flexible",
+      "sha256": "72e50c2579c3f1bf017dc8bb9da908e50bec0068440b2fc570541d05151292c3"
+    },
+    "study/47s/sentence/19465b8946e5eefdd9a9@19465b8946e5eefdd9a9bc6df9349e99735c492eb7108289abbdb632e4bfbdbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Education environmental manipulations appropriate use of",
+      "sha256": "07608c0ef082d7b13c04edb7102651487aa15801b334deca37a90b9f044b670a"
+    },
+    "study/47s/sentence/78674e7cd8d4a8c90333@78674e7cd8d4a8c9033315f5fbe90b2e35885d8fab5247ebc86d6ae7e5dd8467": {
+      "source": "guidelines/AUA-SUFU-2024-overactive-bladder-guideline-unabridged.pdf",
+      "locator": "PDF p. 33",
+      "firstSix": "Clinical Principle Patients should have a",
+      "sha256": "77055ffb6a8c4af9c0f12ee15621905622cff06b921e0073fb109d5daad5a1c5"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@c60bd317db270e5f70aa30de761500729f51888d0053799a700f28cc3fb61006": {
+      "source": "Hazzard 8e",
+      "locator": "p. 908",
+      "firstSix": "TABLE 59-5 CLINICAL FEATURES OF COMMON",
+      "sha256": "ad3caa7eac3f4c1c8f24570579a3404e0cad3f65fc7fb64345f7e98f4618a576"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@77d00e95991c7c46d200536d0362b808ce6e2fe6294ce92f7b75a654e8c0c813": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
+      "firstSix": "Guidance The test performance is typically",
+      "sha256": "6737493145379aa0afea0537e11345a87ee67226affa88f02f0e3faf605be9a1"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@fb62aac57fde834f637336e685b731ed7e77a39616ea62f653d8169f24e54363": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Dementia (Both A and B Are Necessary)",
+      "firstSix": "Guidance Test performance typically falls 2",
+      "sha256": "78d0412163b39240bacbe94a3731a1b4d1344d5188bf9c6f1db15190c9073ec7"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@6ed3cb0df3b573992f935b5c950f74fcd9fc96bb40bb6c1eafc4621121d34266": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
+      "firstSix": "Multiple lacunes 2 outside the brainstem",
+      "sha256": "6465ac051a9a9f4c4340305e66a454a17390b63802409bd3965d76ae3bf315fd"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@ca438fb4b3540b0a49b9f478677781e236092c45de6674adb88191db5b30e743": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
+      "firstSix": "Guidance Extensive and confluent may correspond",
+      "sha256": "4b83e0afbd9902d87e22c0f1fd1e9e4b35db48ebe7a96b0f9b5033b4b6d6043e"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@0e6f4dfa07eb9cac0bb9c1daf41013bee4231cac95c980d806da3edee3ba187b": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
+      "firstSix": "Multiple infarcts or a single extensive",
+      "sha256": "2716c278e1614397a098fec250b14cafac3d2c0a3bcf7a06a8656a9fce138195"
+    },
+    "study/59s/row/22adfacef43ce2e1b906@04cfefead368476cbea0773c7afd6e2bdf150f86246308f7c3ea7f2646372a06": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: B. Presence of Significant Neuroimaging Magnetic Resonance Imaging (MRI) (Preferable) or Computed Tomography (CT) Evidence of Cerebrovascular Disease (at Least 1 of the Following)",
+      "firstSix": "Intracerebral hemorrhage one may be sufficient",
+      "sha256": "07b7291aa7e8543930f0afbd45158c3d8e938c7fe55d16c1bef91103369894b7"
+    },
+    "study/59s/row/d0bdc7c0475b39bfd535@ddf31eeb50e97e3c653ce89ebea750d5ae606e6e375c240df2d59ac7e5b42059": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/59s/row/d0bdc7c0475b39bfd535@21e2a6e83caaf6110cb26b1077ab84afe96ed00b2c65fe460e981ebd43bb5e86": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "Estimating life expectancy in cases of",
+      "sha256": "e1f13502cbbdfcb2a68cb8325ba01e0c386e5e45801e91531e2035629deaeffb"
+    },
+    "study/59s/row/d0bdc7c0475b39bfd535@8976e017a53fa8bf0a79a8479541f4eefdabc3560cf87b5a80e636e90eda191c": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "The most common clinical complications were",
+      "sha256": "297c3b30ce1927c13754c5ef0ed2b2a25de0334d26e78bdea6a4e9abe02ee67d"
+    },
+    "study/59s/row/d0bdc7c0475b39bfd535@1823f9b49db554140f32f2bbdc3d20896ee40075a71adce79551b08dfe8e8a32": {
+      "source": "guidelines/PMC4539157-Mitchell-2015-NEJM-advanced-dementia-clinical-practice-fulltext.xml",
+      "locator": "section: The Clinical Problem",
+      "firstSix": "The clinical course of advanced dementia",
+      "sha256": "068e7b7dea983148f7d39f0f4f80b5492413019a1297fde5b90786b7aa93d6bc"
     }
   },
   "corrections": {
@@ -330782,6 +330830,10 @@
       "issue": "closeout2212/mcq-2d12f304278b7cb3f4bc7930",
       "change": "69c9476d473d54bff9cab9c83929c9bef7555051fab0a87082a4b75e9691b6e5"
     },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
+      "issue": "ecgcase-2512/e02",
+      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
+    },
     "question/mcq-2d1f257e976c4c4c7b6fc86c": {
       "change": "405f4931c0f6d440d46018ba05b14de33abcc595cceebcc19d374b33a40e121f",
       "issue": "blocks-2412/mcq-2d1f257e976c4c4c7b6fc86c"
@@ -331141,6 +331193,10 @@
     "question/mcq-31782ec7576d24363ccf2c35": {
       "issue": "reread-2412/mcq-31782ec7576d24363ccf2c35",
       "change": "0f02b97205acc5ef26b2bfd3b89f754c2a290bb6894063abae9178de039db178"
+    },
+    "question/mcq-317abff84486577428639876": {
+      "issue": "ecgcase-2512/e01",
+      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
     },
     "question/mcq-317dc58d5836c99bb41439fe": {
       "issue": "closeout2212/mcq-317dc58d5836c99bb41439fe",
@@ -333898,6 +333954,10 @@
       "issue": "editions-2512/mcq-4fdd5fdf5c49f8ed80df1462",
       "change": "5cd33b8439e844288a0121576c8651ce4cde70a18e48e25df47f2da6e50a680f"
     },
+    "question/mcq-4fe048330eaffd128c17c261": {
+      "issue": "ecgcase-2512/e02",
+      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
+    },
     "question/mcq-4feee85da63fad736f0ca5d5": {
       "issue": "arguable1223/mcq-4feee85da63fad736f0ca5d5",
       "change": "7959408805c6f34eb2fae82979a0cf4bf5e52ace7b7402fe0957aaa2fb4134f9"
@@ -335497,6 +335557,10 @@
     "question/mcq-60194757a18f459f8c5fc711": {
       "issue": "meaning-meaning-b13-mcq-60194757a18f459f8c5fc711",
       "change": "5d1b09f96ee9894d0e838710cae70fc7c79046ae9f889ddb8dc273e53eff071e"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c": {
+      "issue": "ecgcase-2512/e01",
+      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
     },
     "question/mcq-6026177b662e97325466bd52": {
       "issue": "parked-unchecked-16.12.2026",
@@ -339605,6 +339669,10 @@
     "question/mcq-8d9e81938b00004038e5148f": {
       "change": "23aa43bd07fe5c65bd78d73633f25d832fe13f781d8fb2ee64c0046d2557a983",
       "issue": "blocks-2412/mcq-8d9e81938b00004038e5148f"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce": {
+      "issue": "ecgcase-2512/e01",
+      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
     },
     "question/mcq-8dc6ad6e3dad26549ca6e5d3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -344530,6 +344598,10 @@
       "change": "38c6d84d68bd4c0eaa476613035f4c8597f083f8b6db85aaf8a41393d697a905",
       "issue": "blocks-2412/mcq-c622f6dc6695bd6f14ccb4fc"
     },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
+      "issue": "ecgcase-2512/e02",
+      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
+    },
     "question/mcq-c63ca22222dd103d94280246": {
       "issue": "meaning2-meaning2-b02-mcq-c63ca22222dd103d94280246",
       "change": "25f0e13c2c494aef83cdcc25af476eef4bdd69701728156d8fa641c4afcad152"
@@ -346145,6 +346217,10 @@
     "question/mcq-d8f17719b6f86881747faa74": {
       "change": "cb072b41c49dafe4755c9b9dfd4ac7804874248f51908be67633c288ed71d1bc",
       "issue": "leftq-agy-2512-b03-mcq-d8f17719b6f86881747faa74"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8": {
+      "issue": "ecgcase-2512/e02",
+      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
     },
     "question/mcq-d916d6ad3dc4260447e9cfc6": {
       "change": "d73795dc6ca508704f3cb1673e39c24a65ed4bdb562e0a29e10ebed7f9b88b45",
@@ -348270,6 +348346,10 @@
       "change": "c10c79c0acbe12747781e153a131acfa750d76ea40283b47a28a51b845634afe",
       "issue": "blocks-2412/mcq-ef77c3f440fa29a46ca59282"
     },
+    "question/mcq-ef7b060d2fd9671ef12f94fa": {
+      "issue": "ecgcase-2512/e02",
+      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
+    },
     "question/mcq-ef7ef05db46ea9b5640e1705": {
       "change": "618e5180e485d0cac1b32d52613276a47b4f43d22e2b25b783bc2396919ffa9e",
       "issue": "oldest150#88"
@@ -349249,6 +349329,10 @@
     "question/mcq-fb2e6ab4bc516c4e52c1001d": {
       "issue": "parked-unchecked-16.12.2026",
       "change": "69ee940dae694686a35848bbab123427f454b3cf521b00fa5d46274f50e6a3ff"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
+      "issue": "ecgcase-2512/e01",
+      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
     },
     "question/mcq-fb34425c12df7c5402abe4fa": {
       "issue": "meaning-meaning-b16-mcq-fb34425c12df7c5402abe4fa",
@@ -355879,8 +355963,8 @@
       "change": "923c25eb2464e499f46413b2cb3212a1a672406841c0a8d3629c601de7b3fa37"
     },
     "study/47s": {
-      "issue": "prose-2512/s1/47s",
-      "change": "c3a71d8ca8757eba84efe6574644a2a4caf6a043e8782145717baedeb7566c97"
+      "issue": "prose-2512/s8a/47s",
+      "change": "9ea78e40e3e7b39c483a4c5994c9a9e36a3ea118760683e5e6e3da02bc9a498d"
     },
     "study/48s": {
       "issue": "onefact-2512",
@@ -355931,8 +356015,8 @@
       "change": "846d1af528fc4f6b4e07796aace9c0539b7af3113a199ed4beb4f8531535a6b7"
     },
     "study/59s": {
-      "issue": "prose-2512/s1/59s",
-      "change": "4ab453c388735f40287a0b31a95e464c6b262a9d46b74ce0a225e168e1304561"
+      "issue": "prose-2512/s8a/59s",
+      "change": "713969287d3de057967626bd20cb8e1e31c3aebb9d46b0f1cb5f0998c5225ee9"
     },
     "study/5s": {
       "issue": "hazzard-lastwalk-agy-2512/W03-05",
@@ -355943,8 +356027,8 @@
       "change": "a2e73a534943ca3af5f103abace0d4bc36a141ad3ec25d72a3b5f9b38ba1e1b9"
     },
     "study/61s": {
-      "issue": "prose-2512/s1/61s",
-      "change": "422fff90034a698660f2a9d9a16b6039c278d840e4541c5850eee8ebf23ef675"
+      "issue": "prose-2512/s8a/61s",
+      "change": "f866b7adec091144243b0c3e1ccf06618dab4769422c028938eb0006e7cf54d1"
     },
     "study/62s": {
       "issue": "hazzard-lastwalk-agy-2512/W04-15",
@@ -356341,42 +356425,6 @@
     "study/laws": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04-W04-12",
       "change": "55fdbe64d80932de10693acb96d25b1777fed631eed98e4786f990b5c1a342d7"
-    },
-    "question/mcq-317abff84486577428639876": {
-      "issue": "ecgcase-2512/e01",
-      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c": {
-      "issue": "ecgcase-2512/e01",
-      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce": {
-      "issue": "ecgcase-2512/e01",
-      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
-      "issue": "ecgcase-2512/e01",
-      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
-      "issue": "ecgcase-2512/e02",
-      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
-    },
-    "question/mcq-4fe048330eaffd128c17c261": {
-      "issue": "ecgcase-2512/e02",
-      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
-      "issue": "ecgcase-2512/e02",
-      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8": {
-      "issue": "ecgcase-2512/e02",
-      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa": {
-      "issue": "ecgcase-2512/e02",
-      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
     }
   }
 }
