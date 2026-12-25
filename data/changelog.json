@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1024",
+      "date": "2026-12-25",
+      "changes": [
+        "Reading pages: clearer book order, tables and print corrections.",
+        "Timed tests, question lists and highlights: simpler controls and clearer counts."
+      ]
+    },
+    {
       "version": "v1023",
       "date": "2026-12-25",
       "changes": [

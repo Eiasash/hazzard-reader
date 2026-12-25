@@ -118,7 +118,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   function row(q,{href,open,answer,saved,note,grouped=false,timed=false,current=false}={}){
     const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
-    const stem=clean(HazzardMCQ.displayQuestion(q).q),script=HazzardMCQ.questionScript({q:stem});
+    const stem=clean(HazzardMCQ.displayQuestion(q).q).replace(/\s*\|\s*/g,' ').replace(/[.,:;]*\.{2,}$/,'…'),script=HazzardMCQ.questionScript({q:stem});
     control.dir='ltr';control.lang=script.lang;control.dataset.questionId=q.id;
     if(href)control.href=href;else control.type='button';
     if(current)control.setAttribute('aria-current','step');
@@ -130,7 +130,7 @@ window.HazzardPracticeDirectory = (() => {
     meta.dir=script.dir;meta.lang=script.lang;
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
       q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
-    const source=element('span','directory-source',label);source.title=label;meta.append(source);
+    const source=element('span','directory-source',label);source.dir='ltr';source.title=label;meta.append(source);
     meta.append(statusMark(q,{answer,saved,timed}));
     if(note)meta.append(element('span','directory-source',note));
     control.append(text,meta);
@@ -703,15 +703,15 @@ window.HazzardPracticeDirectory = (() => {
       delete results._groupTurn;
       start.hidden=true;
       status.textContent='Searching…';
-      status.hidden=selection.mode==='weak'&&!selection.term;
+      status.classList.remove('sr-only');status.hidden=false;
       let weak=null;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
-      catch{if(ticket===drawTurn&&!signal.aborted)status.textContent=HazzardHealth.trouble.searchQuestions;return;}
+      catch{if(ticket===drawTurn&&!signal.aborted){status.textContent=HazzardHealth.trouble.searchQuestions;status.classList.remove('sr-only');}return;}
       try{if(selection.mode==='wrong')weak=await weakSpots(rows,selection,members,answers);}
       catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent=HazzardHealth.trouble.weakLoad;}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
-      const matches=selected(rows,selection,members,pool=>filters.showPool?.(pool,weak?.preview),answers,weak?.ids);
+      const matches=selected(rows,selection,members,pool=>filters.showPool?.(pool),answers,weak?.ids);
       const prepare=async batch=>{
         if(batch.some(q=>q.q==null)){
           addStems(batch,await startStems());
@@ -750,9 +750,11 @@ window.HazzardPracticeDirectory = (() => {
       const line=text=>selection.term.trim()?HazzardSearchTerms.resultLine(text):text;
       filters.count(shown.length);
       if(!shown.length){
-        status.textContent=line(HazzardMCQ.noMatches);
+        status.classList.remove('sr-only');
+        status.textContent=line(selection.mode==='saved'&&!selection.term?'No saved questions. Tap Save on a question to keep it here.':HazzardMCQ.noMatches+' Change the filters or search again.');
         return;
       }
+      status.classList.add('sr-only');
       const number=n=>n.toLocaleString('en-GB');
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
       start.href=setURL(chapter,selection);

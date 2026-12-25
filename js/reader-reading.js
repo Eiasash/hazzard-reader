@@ -696,6 +696,8 @@ function showMark(kind,id,mark){
   const draft=host.noteDrafts.get([readEditableStore(kind,id).storageKey,kind,id].join('|'));
   const note=draft?.note ?? mark.note ?? '';
   if(noteField.value!==note)noteField.value=note;
+  noteField.hidden=!note;
+  $("#markNoteToggle").setAttribute("aria-expanded",String(!!note));
   positionMarkBar();requestAnimationFrame(positionMarkBar);
 }
 const overlappingMarks=document.createElement('select');overlappingMarks.hidden=true;overlappingMarks.setAttribute('aria-label','Choose a highlight here');

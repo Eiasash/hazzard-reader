@@ -82,7 +82,7 @@ function smoothPageMarkers(copy){
 }
 
  const searchText=node=>node.textContent.replace(/\s+/g,' ').trim();
- const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
+ const mixedRuns=/(?:\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*|(?:[<>≤≥±≈][ \t]*)?\d+(?:[.,/]\d+)*[%‰+]?)(?:(?:[ \t]*[–—−:&/’'<>≤≥±≈→←↑↓↔+-][ \t]*|[ \t]+(?=\p{Script=Latin})|,[ \t]+(?=\p{Script=Latin}))[\p{Script=Latin}\d][\p{Script=Latin}\p{M}\d]*[%‰+]?)*/gu;
  // Display only: no space just inside a bracket ("( Rheumatoid arthritis )" shows "(Rheumatoid arthritis)"); the stored
  // text is unchanged. The one rule for question text (rich in js/mcq.js) and Hebrew blocks (isolateMixedText).
  const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
@@ -99,8 +99,7 @@ function smoothPageMarkers(copy){
      const fragment=document.createDocumentFragment();let at=0;
      for(const match of node.data.matchAll(mixedRuns)){
        const end=match.index+match[0].length;
-       const questionMark=stem&&node===root.lastChild&&/\p{Script=Latin}[\p{Script=Latin}\p{M}\d]*$/u.test(match[0])
-         ? node.data.slice(end).match(/^[ \t]*\?(?=\s*$)/u)?.[0]||'' : '';
+       const questionMark='';
        const run=document.createElement('bdi');run.dir='ltr';run.textContent=match[0]+questionMark;
        fragment.append(node.data.slice(at,match.index),run);at=end+questionMark.length;
      }
@@ -1043,7 +1042,7 @@ function cleanBlock(block,selector){
   // Punctuation before the first fact or after the last fact in a mixed citation bracket.
   for(const m of v.text.matchAll(/([([])\s*(?:[\ue000\ue001]\s*[,;·:]\s*)+/g))erase(v,m.index+1,m.index+m[0].length);
   for(const m of v.text.matchAll(/[,;·]\s*(?:(?:and|or)\s+)?(?:[\ue000\ue001][\s,;·]*)+(?=[)\]])/gi))erase(v,m.index,m.index+m[0].length);
-  eraseMatches(v,/\s+[—–·]\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*(?:[.,;:)\]]|$))/g);
+  eraseMatches(v,/\s*[—–·]\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*(?:[.,;:)\]]|$))/g);
   eraseMatches(v,/,\s*(?=[\ue000\ue001](?:\s*[\ue000\ue001])*\s*\.(?:\s|$))/g);
   // Two neighbouring references may have comma, dash or conjunction separators in separate nodes.
   for(const m of v.text.matchAll(/(?<=[\ue000\ue001])\s*(?:[,;·–—-]\s*)?(?:and\s+|or\s+)?(?=[\ue000\ue001])/gi))erase(v,m.index,m.index+m[0].length);
