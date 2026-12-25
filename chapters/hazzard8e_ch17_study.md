@@ -154,9 +154,7 @@ Controlled trials, systematic reviews, and meta-analyses demonstrate meaningful 
 | **Community Aging in Place, Advancing Better Living for Elders (CAPABLE)** | Older adults with ADL impairment | Five-month intervention improved ADLs and reduced hospital use, LTC use, and overall costs |
 | **Maximizing Independence (MIND) at Home** | Older adults with cognitive disorders | Delayed transition from home, reduced unmet needs, improved QoL, and lowered inpatient and LTSS costs |
 
-> Current practice (not the book): For older people, admission-avoidance hospital at home probably makes little or no difference to 6-month mortality (risk ratio [RR] 0.88, 95% confidence interval [CI] 0.68–1.13) or to readmission within 3–12 months. It probably reduces living in residential care at 6 months (RR 0.53) and probably reduces health-service costs — Edgar et al., Cochrane Database Syst Rev, 2024.
-
-In one retrospective study of rehabilitation-eligible patients, home-based post-acute care was feasible and associated with functional improvement. A comparative review found similar clinical outcomes between assisted living and nursing home residents. However, harms differed between home- and community-based services recipients and nursing home residents, and cost evidence remained insufficient.
+In older people, hospital at home in place of admission probably lowers costs and later moves to residential care, with little or no difference in mortality or readmission<span class="study-source-link"> (Cochrane review, 2024)</span>. In one retrospective study of rehabilitation-eligible patients, home-based post-acute care was feasible and associated with functional improvement. A comparative review found similar clinical outcomes between assisted living and nursing home residents. However, harms differed between home- and community-based services recipients and nursing home residents, and cost evidence remained insufficient.
 
 ### Targeting, the woodwork effect, and late-loss ADLs
 

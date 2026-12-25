@@ -187,9 +187,7 @@ Perform a consensual gynecologic exam. A vulvar cotton-swab test maps localized 
 
 American College of Obstetricians and Gynecologists (ACOG) Practice Bulletin 213 and the International Menopause Society (IMS) White Paper guide care. Combine medical care with **pelvic physical therapy** for vaginismus or dyspareunia with pelvic, abdominal, or low-back components. Psychotherapy includes cognitive-behavioral therapy (CBT), mindfulness, sensate focus, couples therapy, and sex therapy. Note that few trials enroll women aged ≥65.
 
-A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women with microvascular disease. Vaginal lasers are not approved for vulvovaginal atrophy (VVA); despite promising short-term benefit, placebo-controlled trials are insufficient, and the US Food and Drug Administration warned of laser injuries in 2018.
-
-> Current practice (not the book): Do not offer vaginal laser treatment for genitourinary symptoms of menopause outside a randomized controlled trial — National Institute for Health and Care Excellence (NICE) menopause guideline NG23, 2024.
+A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women with microvascular disease. Vaginal lasers are not approved for vulvovaginal atrophy (VVA); despite promising short-term benefit, placebo-controlled trials are insufficient, and the US Food and Drug Administration warned of laser injuries in 2018. Do not offer laser treatment outside a randomized trial<span class="study-source-link"> (NICE, 2024)</span>.
 
 **Vaginal lubricant types, properties, and condom compatibility**
 

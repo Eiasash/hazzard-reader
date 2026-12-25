@@ -3205,12 +3205,6 @@
       "sha256": "77b02e6c89177a5d8c0f3bfd79de803402e0b33313cd9ddacc8c2e39c9830803",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch58-terminal-sedation@a0f59b5cf521822eb2a745aad924562711fb85e07d2de71fdb111813a838240e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 890",
-      "firstSix": "Lorazepam starting dose 0.5 1.0 mg",
-      "sha256": "a79f91b9f4c448be71f8ee5aeb22b0fb0054c89ca2db02f38e5208c2b9398219"
-    },
     "flashcard/ch59-clinical-staging@ca823e1a0c75093f5489be32514e67e66fff4ca4ccf58e69d0481780ccac1aa7": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
@@ -3649,11 +3643,11 @@
       "sha256": "419ae05ea3ea2c5c61cfcdfba5ef477578c73c37647b0346a0a59511b2ceabb8",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch63-study-recall-12@c751d5e18286b911fa4fac677a80010242546ebbc03c28276b5241544569f82b": {
-      "firstSix": "A second drug edaravone has also",
+    "flashcard/ch63-study-recall-12@b3a2c2f936075d8853c9767d661b614883208ec5b4bcdb5729d4dce55b3ac393": {
+      "source": "Harrison 22e",
       "locator": "p. 3524",
-      "sha256": "1ef0fb5ead077853ff54f1ee3700c9b854d10bc40357e8dae990900888e74771",
-      "source": "Harrison 22e"
+      "firstSix": "A second drug edaravone has also",
+      "sha256": "1ef0fb5ead077853ff54f1ee3700c9b854d10bc40357e8dae990900888e74771"
     },
     "flashcard/ch63-study-recall-4@474c2b011dce8f3483e795d1b2c587533c7c61eb6fb523339e2e6006146fcadd": {
       "firstSix": "Stridor is associated with decreased survival",
@@ -3661,17 +3655,17 @@
       "sha256": "9ade68b010455d608f011cf99b277e0cdc873c1d3b9e892b3d0ab8ed265d4b13",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch63-study-recall-4@8765f9b6dcfd77f4a0f13d07b2752b62f65eab461f8d2506b33504ee7bb792cd": {
-      "firstSix": "Diagnostic criteria for the orthostatic component",
+    "flashcard/ch63-study-recall-4@16313d84c10f03ff0994693be7ded6c4a513855a290b318af79a50d25066ad11": {
+      "source": "Hazzard 8e",
       "locator": "p. 986",
-      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54",
-      "source": "Hazzard 8e"
+      "firstSix": "Diagnostic criteria for the orthostatic component",
+      "sha256": "6f0737ff7aee110e8a0b4b6ff0d12053881c4770d0c5cb0202316b505e7dff54"
     },
-    "flashcard/ch63-study-recall-4@fcbf165b94d64e7476178e30b2cd4c57bd5921b3253634ac55f34f5ff81924ca": {
-      "firstSix": "Non neurogenic causes such as previous",
+    "flashcard/ch63-study-recall-4@86f8c9ddf26cd12794c29023f739af5e8b33ae753825be3181c830b343763289": {
+      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml",
       "locator": "section: MDS Diagnostic Criteria for MSA",
-      "sha256": "579a67cefaac7f1660600bcc9aba374a69e69afb96451fc672a7483d07a0cdb1",
-      "source": "guidelines/PMC9321158-Wenning-2022-MDS-MSA-diagnostic-criteria-fulltext.xml"
+      "firstSix": "Non neurogenic causes such as previous",
+      "sha256": "579a67cefaac7f1660600bcc9aba374a69e69afb96451fc672a7483d07a0cdb1"
     },
     "flashcard/ch63-study-recall-5@0679c72418d571617ea7018b5a1e4cfcf436e74b81365cbef7a92db699a430cc": {
       "source": "Hazzard 8e",
@@ -5592,18 +5586,6 @@
       "locator": "p. 3509",
       "sha256": "5cfe75d0b3b5408068dd6de8fbb0b5e431c0e00586b52c7c31b290f2fc15fe53",
       "source": "Harrison 22e"
-    },
-    "flashcard/ch9-study-21@28284bf01a39b4edd48b31ce98ffffd39fb510efa2b09db80b0861fdb0f70d1c": {
-      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
-      "locator": "section: Exclusion criteria for ET and ET plus",
-      "firstSix": "Intention tremor syndromes consist of intention",
-      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
-    },
-    "flashcard/ch9-study-21@b53b4e7cbd62d1bf66baf81ea1fccd9a41e15b96d4619d1a61ce35b39b9d5a1a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 137",
-      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
-      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
     },
     "flashcard/ch9-study-22@3cbea93f5d5110c4d15884e0b5efb030b7773cfd2aaf9b37e80bb12c932c2895": {
       "firstSix": "Symptoms of delirium are often worse",
@@ -133746,6 +133728,24 @@
       "sha256": "e06e8f33b9d44b8c2ca42f108e3cbfb9f8e2564fff16ca074246035b6bffbefd",
       "source": "hams/Hams8e-ch09-Hospital-Care.pdf"
     },
+    "study/14s/sentence/2a91de7eb726c82fccb9@2a91de7eb726c82fccb93736c57655f0970de357029dfe01bfccbedfdae92ec1": {
+      "source": "guidelines/PubMed-38438116-Edgar-2024-Cochrane-admission-avoidance-hospital-at-home-update-abstract.txt",
+      "locator": "section: MAIN RESULTS",
+      "firstSix": "The intervention probably makes little or",
+      "sha256": "fd51d906a4008e1515a5c7f4096af0aa3b0bbdc6d6982581618750298bc90060"
+    },
+    "study/14s/sentence/41de53023029a5957fe8@41de53023029a5957fe8289fba3fa8e64fa4df15611847b8805b5fb18ed083f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 200",
+      "firstSix": "and safe and program participants were",
+      "sha256": "1ddd02577f38f2afca84cbfc7e33b298c2940cd2c9c8b5fd73191b040b35dd63"
+    },
+    "study/14s/sentence/c8db68adc6985325f89d@c8db68adc6985325f89d999d9dc835c2cd52a4f53788951224326f860879e094": {
+      "source": "guidelines/PubMed-37276590-Hastings-2023-AnnInternMed-STRIDE-stepped-wedge-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "There were no differences in LOS",
+      "sha256": "611ba4db083630bbba28b494d134a53fb1ef2157bb2da19780bfafcbad1f8283"
+    },
     "study/15s/sentence/b5b781a8f9668a54c98c@b5b781a8f9668a54c98c6076d4499bd4647bba32d5dd8d7e146e386a7d4402de": {
       "firstSix": "None of these instruments significantly increased",
       "locator": "section: RESULTS",
@@ -133757,6 +133757,30 @@
       "locator": "p. 884",
       "firstSix": "Delirium symptoms generally persist for a",
       "sha256": "0e7c73f6cfbd42021eb9f0c18aa7a82e66a7faf46229ea5b2e2806a8c2141b49"
+    },
+    "study/15s/sentence/1eb5d416ef0723a2b46d@1eb5d416ef0723a2b46d998639b60e4fface0a7b2e3b3959602b40a00c6fe483": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.7.4",
+      "firstSix": "If a person with delirium is",
+      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83"
+    },
+    "study/15s/sentence/9d355e1a289ab3a64955@9d355e1a289ab3a64955d6a0d20df348a0ab296a1ea220a0302303583e81ffc6": {
+      "source": "guidelines/PMC12448428-AGS-2025-Alternatives-to-Beers-Criteria-medications-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "The list includes pharmacologic alternatives to",
+      "sha256": "9fd587a05ef9773bedba4633c8d71c2d3876aa5e47fde919e52ca1c7fcd87717"
+    },
+    "study/15s/sentence/b5a10fd7cd2bdffa5235@b5a10fd7cd2bdffa52357da233f58b32113c071f6592dc8601cd8554e08cef1a": {
+      "source": "guidelines/PubMed-32828327-Platts-Mills-2020-ED-Senior-AID-validation-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The ED Senior AID tool had",
+      "sha256": "badac1a952f4c76a3fc4b79ed2a32a2b844a46657fa61c936e745cb1f0dbf119"
+    },
+    "study/15s/sentence/f142e5cbef9b2b3399cd@f142e5cbef9b2b3399cd430dc21430d86358089d69cfcf8fd31a80d2372f4e5f": {
+      "source": "guidelines/PMC12875304-2026-geriatric-ED-delirium-GRADE-fulltext.xml",
+      "locator": "section: ABSTRACT",
+      "firstSix": "For diagnostic imaging there is very",
+      "sha256": "ad267a0a7b2b98faad80238784d9ab11bebdf88c673a45d943124440c1e91147"
     },
     "study/16s/diagram/e4388bbe6b5eb204ba90@e4388bbe6b5eb204ba90b5ae6dac773e3c7a104f7c70f8555b1c8732164f2443": {
       "source": "Hazzard 8e",
@@ -133835,6 +133859,12 @@
       "locator": "p. 251",
       "sha256": "0ca95935b75e7a83621f3ff84ff2d396105eccf748545acfd8d5b5f1c4a86045",
       "source": "Hazzard 8e"
+    },
+    "study/18s/sentence/f1ebca87afea0655ac3a@f1ebca87afea0655ac3a209ce0054757b575e37186a911e010f09a017a6bbce6": {
+      "source": "guidelines/PubMed-28672291-Kane-2017-JAMAInternMed-INTERACT-RCT-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Training and support for INTERACT implementation",
+      "sha256": "b7f3a9baf7a3dc916d4f76949310dcc25c2eb586b2ea658e4769e61ac13aa74b"
     },
     "study/19s/row/3d370cd8592576a27f0d@3d370cd8592576a27f0d5ade9e7a4d7c35f6a17245a06cb1f2a902e3010920d7": {
       "firstSix": "There are several studies that find",
@@ -134256,12 +134286,6 @@
       "sha256": "336fe0c19265e50f48fa65ed9858ffc1d030b7d5a2c5a8ceb4fe99d7b816b8cd",
       "source": "Hazzard 8e"
     },
-    "study/29s/sentence/f7f53154ff1d4d1e8779@f7f53154ff1d4d1e8779268d75290a2d1dc77719fb23798e4452dd86b7207a6f": {
-      "firstSix": "Recommendation 2.1 Quality of the evidence",
-      "locator": "section: Executive summary",
-      "sha256": "279f73a75be22bbc40419822f1c48bdde407071a7d3a62978930bf64d72678d5",
-      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
-    },
     "study/2s/row/12abe428fd51029c3a62@3b76ab95159052e2ef151fef10fdea864ed0e9e213037fb457050948ca372198": {
       "firstSix": "166 בני65 בישר אל 2025 לוח2.25",
       "locator": "PDF p. 168",
@@ -134520,11 +134544,11 @@
       "firstSix": "TABLE 77-1 TYPES OF ORTHOSTATIC HYPOTENSION",
       "sha256": "0dcdfe0294f99de64545ba5acc5ce38173ab03fd37b60089ed0fe0b8d359c65f"
     },
-    "study/3s/sentence/170b0dec699a006ccf7d@170b0dec699a006ccf7dbf724d92503d8ccfb3ef9d0a85af77fa658a037b021c": {
-      "firstSix": "This study evaluated whether IIV3-HD also",
-      "locator": "section: BACKGROUND",
-      "sha256": "e5fa4b596e62509c7937b0b47798935f73518418637f2b900290ecc77d0e0d78",
-      "source": "guidelines/PubMed-25119609-DiazGranados-2014-high-dose-influenza-abstract.xml"
+    "study/3s/sentence/9175911c1d9a83ce0969@9175911c1d9a83ce096904a044cd2a07d5bc3c31b9768754d5a723b765e5bd05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 60",
+      "firstSix": "An example of this possibility came",
+      "sha256": "84d2e9f4ff276bee241775316cf86b9c2cae7c920360b99f0a470bfb1e832d2a"
     },
     "study/40s/sentence/23969c73d6a9d2c79041@23969c73d6a9d2c79041f9b034858e581b417e954505b4c964f424e97bba2231": {
       "source": "Harrison 22e",
@@ -134957,12 +134981,6 @@
       "locator": "p. 746",
       "firstSix": "In a pooled analysis of over",
       "sha256": "c1dbbdb4a12d8ece8c1b389287135a30e1f375eabf04aa7a4ad1620955a6327a"
-    },
-    "study/50s/sentence/887b3bc29db4d6eda832@887b3bc29db4d6eda832ac283ca7b57ada3a3132c854e95522119bbfbe3e0bf4": {
-      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-      "locator": "p. 744",
-      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0",
-      "source": "Hazzard 8e"
     },
     "study/50s/sentence/9693bdf6bd7fdb5ce389@9693bdf6bd7fdb5ce389473f49475a4d3a756659968118e7e958eb29b4adab44": {
       "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
@@ -135906,6 +135924,30 @@
       "firstSix": "Use with caution in adults 75",
       "sha256": "d69e9fbdf9511d7c7f4281c4819ac5c29ab28cc3143037c68475b414f343d007"
     },
+    "study/60s/sentence/27a03989dac2eae68cc5@27a03989dac2eae68cc5625600444467dfef0e7a685fa15f65626f99fa432845": {
+      "source": "guidelines/APA-2016-antipsychotics-dementia-guideline-fulltext.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "APA recommends that in patients with",
+      "sha256": "fe1530e4152e33e409aeb6436c890bbf7337aa76e8966c575424e7d12578a3a8"
+    },
+    "study/60s/sentence/875546e5553087ec712b@875546e5553087ec712b868bf966afc48412420e1016cac7eaf40cf8661d69b8": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Atrial fibrillation heart failure low Dosage",
+      "sha256": "df11459d086dc98d552dd80f6bd8b4a3aa3c0b0afd0bb66ae8107f9da40dafaa"
+    },
+    "study/60s/sentence/a524bec833779dbb8859@a524bec833779dbb8859ba36a682752d85e72330cb68f084455d5d749d800b76": {
+      "source": "guidelines/FDA-label-haloperidol-lactate-injection-2026-openFDA.json",
+      "locator": "section: results[0].warnings",
+      "firstSix": "If haloperidol is administered intravenously the",
+      "sha256": "fd7ca8d500d4e624532331b08d8879b0a855c35c69919235f77447e3e9a02801"
+    },
+    "study/60s/sentence/e9bd9742dc3d1280765e@e9bd9742dc3d1280765ecef91eba1b52f363d6000c83b4b1e32c642d99c0de2c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+    },
     "study/61s/row/c55ce07d60f57558d1c8@547d763947d4aa02370c65c31bedef718259df7a63dbb2cde90c0c685038afb0": {
       "firstSix": "Freezing of gait developing within 3",
       "locator": "p. 941",
@@ -136139,12 +136181,6 @@
       "locator": "p. 1014",
       "firstSix": "Appreciating this point is especially important",
       "sha256": "7956ff86c1473db0bd8215fafe20549e5ea7ebf860269cc11ee9541852e72df3"
-    },
-    "study/65s/sentence/8bff2b16f333bb1ef808@8bff2b16f333bb1ef80822cff0e15ef386a6caf776f11111d9ea969e1b7379a4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1014",
-      "firstSix": "The placebo effect is powerful In",
-      "sha256": "286e8e0ac17439b1dc390e0720075909bbebff0bf1a1b6de409f66b7ff47b344"
     },
     "study/65s/sentence/981c5fd94520349283f8@981c5fd94520349283f84a8c5719358262062274b78002ba90f557f33cebfafa": {
       "source": "Hazzard 8e",
@@ -137172,12 +137208,6 @@
       "sha256": "14cbfbd9bd711d6152e9ebc67f2fdc9fc45fb326e475711c20ccac5b0da26d78",
       "source": "guidelines/PubMed-9515998-Whelton-1998-JAMA-TONE-sodium-reduction-weight-loss-older-abstract.txt"
     },
-    "study/79s/sentence/dbed873ceba39a63e893@dbed873ceba39a63e89380d863820c0d28d24d44ee41c29a77acd17cf5c27236": {
-      "firstSix": "PATHWAY-2 established spironolactone as the most",
-      "locator": "section: Resistant Hypertension and Renal Denervation",
-      "sha256": "6b700b4d9efc4027bd2870522a70469d72961f0c6969cbf2a3cc4e3cc93b9cdd",
-      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml"
-    },
     "study/7s/sentence/38fc6e18533d62601f95@38fc6e18533d62601f95eeb929d651b9cbc839a9aceedde5937f8fc3f421188d": {
       "firstSix": "א16 ב5 סבל משמעותי שנקבע לגביו",
       "locator": "PDF p. 10",
@@ -137189,6 +137219,18 @@
       "locator": "PDF p. 10",
       "sha256": "85bc448a0255f5f50ef4af0ffd2f420f11efb5f0b51b21f28699b08a931bc1a8",
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf"
+    },
+    "study/7s/sentence/0e960dc00d7e5a963b5b@0e960dc00d7e5a963b5b4153601f3f0267ffde1b3763e7a6faf190f4a2c8e002": {
+      "source": "guidelines/ESVS-2023-carotid-vertebral-guideline-Naylor-EJVES-fulltext.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Class Level References ToE I B",
+      "sha256": "a3dcc89ae92d351812926d9100a6469e5f83d958211b4269df8a79ed96556729"
+    },
+    "study/7s/sentence/d8b13aebaa245198f979@d8b13aebaa245198f979e6038a034456ccebd639121091fb5ca9c63de38573c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "Patients should be made aware that",
+      "sha256": "f76fca49d7fac19d40bfd5036aabb3effa95d62da2e7480025ed151a7673f510"
     },
     "study/80s/row/68c300cff8cb48df8d6b@0c71e5bc5ff7683b136b3d7e2961da57e12e3dadf75fc73104dc22f36cb0e89f": {
       "firstSix": "The estimated rate of decline in",
@@ -150070,30 +150112,6 @@
       "locator": "p. 705",
       "sha256": "1cc4d94b8efe14fcfdaee3590ccf418606bbdf1d87aa3d191055c934b4753587",
       "source": "Hazzard 8e"
-    },
-    "study/47s/sentence/77ae196d75196619025e@77ae196d75196619025e3e5036349dfdd3269643020936e5fec81478fd0b6b84": {
-      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "Systemic antimuscarinic drugs e.g oxybutynin tolterodine",
-      "sha256": "75afdc649899ceddc4742271216baa6404ef951b89729cebaa464f778ccc4475"
-    },
-    "study/47s/sentence/89d8a1449789737cf770@89d8a1449789737cf77009625b6ab80f292750ead27ff38be762b007286fe9ec": {
-      "source": "Harrison 22e",
-      "locator": "p. 1086",
-      "firstSix": "Two exceptions to the general rule",
-      "sha256": "b6b9ed7b9e49041b777cd485a770c19a8b89e70c1973532d31bafcb01123cc98"
-    },
-    "study/47s/sentence/aeb62e256b7e22380b57@aeb62e256b7e22380b575e0dbcf38c5a5e59b45fa7d994ae58bd3ee4f44b4421": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Evidence indicates that vaginal estrogens for",
-      "sha256": "20b78e33c84cac443fd1e40df7d6c0f8943cc554fcb668e7be1a1a517e744444"
-    },
-    "study/47s/sentence/e9b08665cb077c2206dd@e9b08665cb077c2206dd5284f79ef114a933995a85cf951f6bae60edeb593526": {
-      "source": "guidelines/PMC11287483-SHEA-IDSA-APIC-2022-CAUTI-prevention-update-fulltext.xml",
-      "locator": "section: Insertion of indwelling catheters",
-      "firstSix": "Quality of evidence LOW Insert catheters",
-      "sha256": "6bf20057b465bb8d2911de6f621b37a41fee980919a94f30e93aabbd5f086610"
     },
     "flashcard/ch72-surrogate-standards@7533a327bd617dc3806bae6ca62b3783967f7223a33477343d2b03ed66914f02": {
       "firstSix": "In deciding what satisfies a person's",
@@ -179369,6 +179387,12 @@
       "firstSix": "Post-acute home health care homebased primary",
       "sha256": "dee0713eff46dbd43745742ebc9e21f9e1b52474398f789606cf2aa757c7b41a"
     },
+    "study/17s/sentence/072b02dfb59741ae0bad@072b02dfb59741ae0badac518c0305eefbb239d567e2b1730f070126c6925fd8": {
+      "source": "guidelines/PubMed-38438116-Edgar-2024-Cochrane-admission-avoidance-hospital-at-home-update-abstract.txt",
+      "locator": "section: MAIN RESULTS",
+      "firstSix": "For an older population admission avoidance",
+      "sha256": "4dbac5fe0ae2143de3023c62a52d3f317f04c3b6f49b13427fa65264deb1908b"
+    },
     "flashcard/ch15-quiet-delirium@7eb348ea36ae6db82685e8beebb69227719d3be7da9c0d328c3b14d78e54d406": {
       "source": "Hazzard 8e",
       "locator": "p. 209",
@@ -179410,6 +179434,30 @@
       "locator": "p. 176",
       "firstSix": "In the fifth edition of the",
       "sha256": "1a7ba7773132b1b863056d7a9326c05580bdde62d9855577717816651f1f986c"
+    },
+    "study/12s/sentence/342040e7287764a78dac@342040e7287764a78dacfbfabe72137959f49797f6c89941672d375134ce39df": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Baclofen has been added with a",
+      "sha256": "d717ab62bb8cadbd99a2c7f4151277029ec1e44bf108ae8ec528a84613cccb1a"
+    },
+    "study/12s/sentence/522884fba4990dda099a@522884fba4990dda099a49d739d157711efc63fcaf5dbc9511d587b4e59034fc": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.7.4",
+      "firstSix": "If a person with delirium is",
+      "sha256": "d6abc13ce0476765fbb95614080e8a41b2e7d7962a7b871d0fda286426945d83"
+    },
+    "study/12s/sentence/c83a5a9ebc8fe6e15213@c83a5a9ebc8fe6e152132ce7e5103068147863209cec9d2b106cff8d2f9449a9": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.4.2",
+      "firstSix": "Give a tailored multicomponent intervention package",
+      "sha256": "879cf3a8032b4d2d149f9de9ebc4816a7e42f60c49146114ce95ef47523b0e58"
+    },
+    "study/12s/sentence/d551f695c15975c4a12e@d551f695c15975c4a12e84ee446541d5b7601ed8d13ba0e35d3e072d4c1481e8": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid sulfonylureas as first or second-line",
+      "sha256": "1bf3470c74c9520cd4cf098c0443f5c40a542e3738b0ac2efaf27d3eeba3956f"
     },
     "flashcard/ch108-study-recall-15@6d2d39d0e65eee87a62dd72a5f094f8d98841e0d1ba81e5e05f2ecfbcc596813": {
       "source": "Hazzard 8e",
@@ -183941,48 +183989,6 @@
       "firstSix": "This can also be seen in",
       "sha256": "2bd6fd2fb16f25a02f949eaba5454346af047090ad7684a8219771ed47c2fa25"
     },
-    "study/9s/sentence/039e7c7098d833326583@039e7c7098d83332658376b69a5b4475d4c863611fb1484a2385e44514166571": {
-      "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
-      "locator": "section: ME16 9QQ, UK.",
-      "firstSix": "Clinical assessment should consider delirium neurodegenerative",
-      "sha256": "c50445ea92fa387d55092893da8b175b2bf5579ee3da43f0c75abe9434bea616"
-    },
-    "study/9s/sentence/2835480801e62c9873de@2835480801e62c9873de48db2db9a8e1b3bcbb428c0e5c53b828785e05a75983": {
-      "source": "Harrison 22e",
-      "locator": "p. 3509",
-      "firstSix": "ET is characterized by a high-frequency",
-      "sha256": "5cfe75d0b3b5408068dd6de8fbb0b5e431c0e00586b52c7c31b290f2fc15fe53"
-    },
-    "study/9s/sentence/625fe7d795c69a6899b9@625fe7d795c69a6899b9314737925aac4bce6b991eb2a95a053a28625a5daa3f": {
-      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
-      "locator": "section: Exclusion criteria for ET and ET plus",
-      "firstSix": "Intention tremor syndromes consist of intention",
-      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
-    },
-    "study/9s/sentence/66efd0de14cf0c709080@66efd0de14cf0c7090801800c7ad7e6744d1e2364ea3e18fce1d3935ab9026e5": {
-      "source": "guidelines/MoH-cognitive-decline-dementia-2025-families-Hebrew.html",
-      "locator": "section: אבחון ירידה קוגניטיבית ודמנציה",
-      "firstSix": "אם אתם מרגישים שיש לכם ירידה",
-      "sha256": "5bcc3847ac2466be74e90da8a902c63050d869d9a8957ec7c274a99a5c2ad9bf"
-    },
-    "study/9s/sentence/6cfb930efcd854fb3128@6cfb930efcd854fb3128cec5e0c4e428529d4161147691fe44b20a4d90d14843": {
-      "source": "Hazzard 8e",
-      "locator": "p. 137",
-      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
-      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
-    },
-    "study/9s/sentence/8d70c5ab1b4de4d61aeb@8d70c5ab1b4de4d61aeb5095fc17a362264150e306943f4902e48bb6f73c2913": {
-      "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
-      "locator": "section: ME16 9QQ, UK.",
-      "firstSix": "Direct enquiry a clear explanation treatment",
-      "sha256": "836da982accc2d61fa9a953618ccf2568a677e699a9d653a5d4ed49ea6e13c57"
-    },
-    "study/9s/sentence/e176e9b86ef8debd7c76@e176e9b86ef8debd7c769bc19b4700ea5a2c8276e096565455b993c7b9de12d8": {
-      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
-      "locator": "section: What are the severity levels for the MoCA?",
-      "firstSix": "The moderate and severe groups were",
-      "sha256": "39aca119241a75f4aeded1c872fa3395dc3af81e9ff61a0a07ab08ca709e9281"
-    },
     "flashcard/ch78-study-recall-12@307c153e8e1aaad8f6cf575f07e80d8bd14abd3936fc8978a1f4c4caeed3ee32": {
       "source": "Hazzard 8e",
       "locator": "p. 1215",
@@ -184019,29 +184025,17 @@
       "firstSix": "Some of the more detailed directives",
       "sha256": "7410b0a3cf7f4fb97dbc273adfbe6a3e7f6f8cdd59467db48afd1a5185e14010"
     },
-    "study/72s/sentence/1ed30549b40eabadedb9@1ed30549b40eabadedb901fc8554319c104149d640da6b9170db8b4753f3848b": {
-      "source": "guidelines/Israel-Knesset-2005-Dying-Patient-Law-2039.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "אין בהוראות חוק זה כדי להתיר",
-      "sha256": "80508cdc58ef4490d15ea2e15245dfa16e1847629dde65dbf198f80f07b7543d"
-    },
-    "study/72s/sentence/45d10d20edb63a5cfda5@45d10d20edb63a5cfda5ebc8208697704bbf245382fc98758e898047b9593052": {
-      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "מתן הטיפול הר פואי והתמיכתי לרבות",
-      "sha256": "bba4e094f1993aef6bcad37b0ebde83aea9c6d150fe20d13a1ee06ebdb0b62d1"
-    },
-    "study/72s/sentence/75d4156a54f4f15c9892@75d4156a54f4f15c9892c8cd3f2483ea5edb94861e5fd179be6be4f73a14771f": {
-      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "הסטנדרט הרפואי המקובל לביצוע סדציה פליאטיבית",
-      "sha256": "25bdbecbff5630d10c4e12030cbfd823c5ee9ec783aa0a0b022b4c186e2db75d"
-    },
     "study/35s/sentence/6b534cf485546301d4d0@6b534cf485546301d4d0e6619f0009e9fb7860da0af2acbeb41b1310a68fff08": {
       "source": "Hazzard 8e",
       "locator": "p. 523",
       "firstSix": "Neither drug has been approved for",
       "sha256": "f1d34385b1e63a9bfd2b46c3462dbe738e003368b7f928bef5e34833da65335b"
+    },
+    "study/35s/sentence/f3e923923349a8c63376@f3e923923349a8c633764c85e4946d0fadb936db8e6a6fa5f1a6e8ecb51c76bc": {
+      "source": "guidelines/NICE-NG23-2024-menopause-recommendations.html",
+      "locator": "section: 1.5.20",
+      "firstSix": "Do not offer vaginal laser treatment",
+      "sha256": "8557aa9bf07d4b4bfc6be3e81920fe1a2b1e9b1a0bec448b8064daadcf510cb1"
     },
     "study/16s/sentence/6b38c087f2b2dfbceb82@6b38c087f2b2dfbceb8293474770b0654457b282f7112388477de23ac82de7bd": {
       "source": "Hazzard 8e",
@@ -184139,42 +184133,6 @@
       "firstSix": "Family and Social Support In a",
       "sha256": "4dc96d7995537f0968f7686956b39169f2679d258e0cda196e515243b6aed2e3"
     },
-    "study/33s/sentence/10148fbf5418870bec45@10148fbf5418870bec456e8c31362f2f73f691c9073012c0761ecada1bfda3f8": {
-      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "A significant increase in outside falls",
-      "sha256": "8783dc3cdeb3547e82211082ca66543e3efd8920268042b80592ba309d8d36ff"
-    },
-    "study/33s/sentence/7e0152757df7430f362f@7e0152757df7430f362f4335b9e51e4a0ea9ec4218d3f2b40c4a187ad3bfcff8": {
-      "source": "guidelines/Livingston-2024-Lancet-dementia-commission-accepted-manuscript-UCL.pdf",
-      "locator": "PDF p. 32",
-      "firstSix": "258 Decision increasing evidence supports an",
-      "sha256": "66d4b7dae7bbf1482e067fed16550ca4e99cac57ed354c3910da0ae7b58ef214"
-    },
-    "study/33s/sentence/81eaff62359593a5dd86@81eaff62359593a5dd8615c7ca661271ec2b14bc95c26a2f5bf2e361e0c9ced6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "This visual intervention involved counseling as",
-      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
-    },
-    "study/33s/sentence/b34e41308e49f862194d@b34e41308e49f862194df28ad1d6d47a4d63008039991c15067b3079600063e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 473",
-      "firstSix": "Individuals with central scotomas in both",
-      "sha256": "356dd2e19164e85f56ee7bcc6e177761c70470c2cc25deb8dd307617d34553ea"
-    },
-    "study/33s/sentence/e71e9eac331172c78b11@e71e9eac331172c78b1102d85b43cf18b647aa51b4cb8d10ec47164331de58fd": {
-      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "מתי בודקים פעם בשנתיים",
-      "sha256": "0cf9ac7ef1815f475df7f070978de98ef34a8af9a89b17cec80fc97fc6491be5"
-    },
-    "study/33s/sentence/ff825df059788af00bcc@ff825df059788af00bcce1da5c32bd7a60e5a76e1da37e5caf386b625dfdc7b2": {
-      "source": "guidelines/PubMed-35653117-Chew-2022-AREDS2-report-28-lutein-zeaxanthin-beta-carotene-JAMAOphthalmol-abstract.txt",
-      "locator": "section: CONCLUSIONS AND RELEVANCE",
-      "firstSix": "Beta carotene usage nearly doubled the",
-      "sha256": "30587776cf12fe945b06274ce95be3d1ab034e916336188326e20945a9bd050d"
-    },
     "concept/long-term-ppi-adverse-effects@fe820e69de6d68225f1cbc8670b413468d47433bbc2a5695e3ba7e9de853be94": {
       "source": "Hazzard 8e",
       "locator": "p. 1323",
@@ -184252,6 +184210,18 @@
       "locator": "p. 594",
       "firstSix": "Providers and consumers should remember that",
       "sha256": "a87f2a99e450f82458ca66ab49847c578b7a2a85b807e1faea96a4b1a88a1048"
+    },
+    "study/40s/row/8a2981c31b023624bb6f@8a2981c31b023624bb6f007802a82fa2c9d0991896289dcdb0866f0a433830b1": {
+      "source": "guidelines/PubMed-33977284-Mannick-2021-LancetHealthyLongev-RTB101-phase2b-phase3-abstract.txt",
+      "locator": "section: FINDINGS",
+      "firstSix": "In the full analysis set of",
+      "sha256": "33b81d61176b6b2b158b1a74b9c25e4f6b3e275955c883f4196803ec80801201"
+    },
+    "study/40s/row/b0549ef96024b3b4aac4@b0549ef96024b3b4aac4902625e1da2e285aace81684c8a3904f9e10d87b0f75": {
+      "source": "guidelines/PubMed-26187233-Ravussin-2015-JGerontolA-CALERIE2-feasibility-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "To determine CR's feasibility safety and",
+      "sha256": "6970c9bb0337638846efaf44a845e3b60bedb6652e081dcd4c2e518e9b2c65a1"
     },
     "study/37s/sentence/75389f7362258c08ae9d@75389f7362258c08ae9d75c66841b75e8657bab2cad43911cddd7697e3fce329": {
       "source": "Hazzard 8e",
@@ -184427,6 +184397,12 @@
       "firstSix": "After violent or abusive episode Recognize",
       "sha256": "b895da7307f1cca4493f9f5673b0e4080fd03105cd7ebcfcce32dbf09452fb9b"
     },
+    "study/48s/sentence/dc6d7fbd7e6e0374c815@dc6d7fbd7e6e0374c815820d9947b044abe438e5e6837ab020e445e36b6c6f6e": {
+      "source": "guidelines/MoH-circular-20-2012-DG-suspected-violence-against-helpless-persons-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "כל חשד לפגיעה במאושפז במחלקות אלה",
+      "sha256": "40d7aea7e1e70686240384296350081bff40787edbf9a56694b7783383d4d014"
+    },
     "study/90s/sentence/55d901267d54174c45c0@55d901267d54174c45c0b1ba7c3072130533dae8897e9c47c0ec55e16daf31a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1415",
@@ -184468,6 +184444,42 @@
       "locator": "p. 749",
       "firstSix": "Thus mobility can be affected when",
       "sha256": "61c072fa057993e3c18c8bad4dba4cca50f57a4b0cb8e843b3f848b9557d938a"
+    },
+    "study/50s/sentence/47f730dc72582ae3b827@47f730dc72582ae3b827fdd739ff8bac23fd0af6d1434336ddb952e32724bd57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/9604faf028caf0c148af@9604faf028caf0c148af9fb691b51c91a00798a70f80af4c136787787ef83a28": {
+      "source": "guidelines/NICE-NG249-2025-falls-assessment-prevention-recommendations.html",
+      "locator": "section: 1.1.5",
+      "firstSix": "For people who have fallen in",
+      "sha256": "8124456c5dab9c7142de0c5ab5e961425c3580998511568608e46fe09552c642"
+    },
+    "study/50s/sentence/992b1706d95a8fbe0215@992b1706d95a8fbe02156aa7511a591479b9ecbbbb4778369690cdd1fdbfc0f2": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Falls risk stratification and algorithm",
+      "firstSix": "Resources with simple instructions on how",
+      "sha256": "35a514c32fc70748e3a41eeecb9a348e637c8d6dba5ee648b7db5522c3623a0c"
+    },
+    "study/50s/sentence/b15afcd85a269c7e08d0@b15afcd85a269c7e08d0ca7ea2b7053a1cc633cd164e23961d2d92ff8ed02cbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 744",
+      "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+      "sha256": "968c923b57960d7befc52e8d46e34468b32ed323284a6737c8c9ddd2ab7315d0"
+    },
+    "study/50s/sentence/c2c9bd360b7426572110@c2c9bd360b7426572110b857d714357e9397882c7b61d2f8d1cbc39d4b098052": {
+      "source": "guidelines/PMC4266388-Pahor-2014-JAMA-LIFE-study-NIH-manuscript-fulltext.xml",
+      "locator": "section: SUMMARY",
+      "firstSix": "Main Outcomes and MeasuresThe primary outcome",
+      "sha256": "8e99826b9b3f33d8031979c9049199e17b897a4c3c34e57a08e23febffb1061d"
+    },
+    "study/50s/sentence/d67d84be2d820c5113ea@d67d84be2d820c5113eae57de4f8315bcc18746086c3bc481a3cb623a90b8c1e": {
+      "source": "guidelines/PMC9523684-World-Falls-Guidelines-2022-AgeAgeing-fulltext.xml",
+      "locator": "section: Assessment details for individual components",
+      "firstSix": "The 7-item Short FES-I can be",
+      "sha256": "a319b7723d412ca5d22637274a3ba622ec45740d43a55a56b7cef0b8b1733c69"
     },
     "study/2s/sentence/253a3e6e84601a226374@253a3e6e84601a226374cce6da89da004e104d24bbc0e3329a658f23aaf9077e": {
       "source": "Hazzard 8e",
@@ -188831,6 +188843,24 @@
       "firstSix": "These medications could even be withdrawn",
       "sha256": "e15868fc48fc8842abf92d495b3b82b20a408e2e8f4d1e86d113726b3c55b218"
     },
+    "study/61s/sentence/43c0c8f7e0e323b48667@43c0c8f7e0e323b4866738c2223993d3b8b8290092ea39327ae790596b1a7e16": {
+      "source": "Hazzard 8e",
+      "locator": "p. 944",
+      "firstSix": "It is used to provide faster",
+      "sha256": "c59e8855040bab6c1ba633abaac9f6f44284ff2e4c28314552b08dc8c555b497"
+    },
+    "study/61s/sentence/5f221675657504a1b42e@5f221675657504a1b42e218c507d2aff981f47f87f508d18ee03595a8a829d76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 946",
+      "firstSix": "Adjunctive treatment can begin with the",
+      "sha256": "0c2d8ebee82a923723f90d8ef4e4731bd7bdc99fa6620e85dc60e1d0702a07f8"
+    },
+    "study/61s/sentence/f909bc9d4fa04eb1ab38@f909bc9d4fa04eb1ab38399c0a9bdf020b846ce5724f2fcdf22029aaa13c221f": {
+      "source": "guidelines/FDA-label-Nuplazid-pimavanserin-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.2 2.1 Recommended Dosage The recommended",
+      "sha256": "01d1f000d2105ca09322fd78e740fdcfdb40f1fdddc4c4d0def1e6e49ab5c587"
+    },
     "study/106s/row/8c159cdc201d35cfd96a@27fe922f2dd2e0f726fb9454d3de3ecdb0a8bb20d08785f1f38a8029aa3c9e1e": {
       "source": "Hazzard 8e",
       "locator": "p. 1706",
@@ -188932,6 +188962,18 @@
       "locator": "p. 1014",
       "firstSix": "The average initial course involves three",
       "sha256": "dde1f75afedfea0c6becc3fb84600b78ead50d2d1005375700436add53d1f41a"
+    },
+    "study/65s/sentence/08ddf82b88ab418feecb@08ddf82b88ab418feecbd318d5386e7713a408709db5b3cae4d34b7cf50cfafa": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: 1.4.18",
+      "firstSix": "When reducing a person's dose of",
+      "sha256": "993ea130f57f63f45c3559562e2d655f4208ef51f6db511582a66e02011dc4f9"
+    },
+    "study/65s/sentence/8a4e71258a6ad9d26e86@8a4e71258a6ad9d26e86a917d58f1276e82dbd720db5092d5e2fae1c3c2ca96c": {
+      "source": "guidelines/NICE-NG222-2022-depression-in-adults-full-recommendations.html",
+      "locator": "section: Table 1",
+      "firstSix": "Group exercise A group physical activity",
+      "sha256": "b04dd09fba675442aacf72a3288bc1ad572cec250409a7d012d7fc0b4cb1ca93"
     },
     "flashcard/ch100-gca-1990-criteria@021d4020b91e92e87c27a038a37a4b03144ca3371c926ca24caf3332c2075fff": {
       "source": "Hazzard 8e",
@@ -189226,18 +189268,6 @@
       "locator": "p. 1048",
       "firstSix": "Antibiotic therapy for aspiration pneumonia in",
       "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510"
-    },
-    "study/67s/sentence/10925c66a4f5c4ad1dc8@10925c66a4f5c4ad1dc8ccf5e327093304cefed0c1de607d635b0e99e585d9ef": {
-      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "reassess the person at least every",
-      "sha256": "a0911ab8c8c6aa621acc608a12b2152b4f3477285789949e23555eaedf416664"
-    },
-    "study/67s/sentence/b4262ad7cf3f6717c811@b4262ad7cf3f6717c8110e488539339d0e650bc5501b9c553f79b08a9c8ed77e": {
-      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
-      "locator": "PDF p. 1",
-      "firstSix": "ניתן ליישום מוקדם בשלבי המחלה בשילוב",
-      "sha256": "6e89f7b29738c339aea0ab5f140d05654b96ad58a3358b6a313919807a0065fc"
     },
     "study/39s/row/e947dc8302a826b5d035@e947dc8302a826b5d035a2f7ad44fcb6f462b3368c05bf187cda17348575ab4a": {
       "source": "Hazzard 8e",
@@ -217623,29 +217653,11 @@
       "firstSix": "Avoid routinely using 2 or more",
       "sha256": "728ce4ce6d7207d20fc7cd186178b3666113e2f5e23412306dfcd145d3fcf1b1"
     },
-    "study/22s/sentence/7cdf12555b84d6bdd05e@7cdf12555b84d6bdd05e4b4c35178c4d49999c56c6037f0c896cf81588320c9f": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Low In people with hand",
-      "sha256": "ca09be23cb8ca01dbe55b8fe66566d72f26d61f8ee18d69ce7214d8d14c86632"
-    },
-    "study/22s/sentence/7d17ac4c81d2ca70d3e7@7d17ac4c81d2ca70d3e7002bd283d979c11ab7e0679e27b12a6f831caa91161b": {
-      "source": "exam-cited/Medications - Beers 2023 safer alternatives 2025 (NEWEST).pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "Instead of skeletal muscle relaxants or",
-      "sha256": "64297270659e69512d1483d56bddf160d7f2d6b993fb4d132a62993b55d67bbf"
-    },
     "study/22s/sentence/adddc8b275d9377ce74b@adddc8b275d9377ce74b5f11b8c28d030c6b15d1c759294a516bb3ac8d176aeb": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: RESULTS",
       "firstSix": "The recommendation for sulfonylureas has been",
       "sha256": "eef2a9129b193cd0a9b06f0fd1d6aac528525c3c24bd85e04df7616826079d83"
-    },
-    "study/22s/sentence/c29e62d8fd448d906abc@c29e62d8fd448d906abccdfe38a060802593449e0249ba66caffbb454598e652": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Conditional Low Pharmacologic Approaches In people",
-      "sha256": "4bcbbf629c52bcea7a439129603ea12d6b0354260282c74cdfde531e4b4894c3"
     },
     "study/39s/sentence/1d43eba0ca43eb3ae75f@1d43eba0ca43eb3ae75f61956aafab94ee8021e4032337bd15643b4dbc65e6f9": {
       "source": "Hazzard 8e",
@@ -217658,60 +217670,6 @@
       "locator": "p. 581",
       "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
       "sha256": "b4ed2f3cfe1407f131e160dd2ddc787ac2c3a17f6822328dbe8818dcceb5d2ec"
-    },
-    "study/39s/sentence/20664463fce34f751b1a@20664463fce34f751b1a7718c35a9c3ca5b12ece50c1b86a81f07ecb4d523236": {
-      "source": "Harrison 22e",
-      "locator": "p. 351",
-      "firstSix": "Treatment of acute symptomatic hyponatremia should",
-      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
-    },
-    "study/39s/sentence/35ecfdf9b50b81da802a@35ecfdf9b50b81da802a2b0c8333014400f1e031b3808a6f3e9d470a4e1648e8": {
-      "source": "Harrison 22e",
-      "locator": "p. 3775",
-      "firstSix": "The safety of immersion cooling is",
-      "sha256": "04265e7ef07d0bd2065992574e3133e41ac7f41a71539e963c2e53bea3d70395"
-    },
-    "study/39s/sentence/48c9d99e52b2f59e9190@48c9d99e52b2f59e91902f444ddc35b26afd60249e66fa5343592ef5f6e7a0b2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 587",
-      "firstSix": "Patients afflicted with SIADH with a",
-      "sha256": "fb2dccef54c25ee01f637062226b2e6f05a514bc485369280f2bb0caf6e6221f"
-    },
-    "study/39s/sentence/55267d6027c9028cc64a@55267d6027c9028cc64a285d4a2e9e7118687530b66e22b71da719f8eb83088a": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 28",
-      "firstSix": "We recommend prompt i.v infusion of",
-      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
-    },
-    "study/39s/sentence/8044a917356bb4792407@8044a917356bb4792407a0ec19e8a5549a2561af68fef6fa72a842effbeeb775": {
-      "source": "Hazzard 8e",
-      "locator": "p. 584",
-      "firstSix": "For individuals in more severe hypothermia",
-      "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
-    },
-    "study/39s/sentence/b5c867d039b925418e16@b5c867d039b925418e163c5476dc93921dcf8ca714741c86133ad8e68efa31d4": {
-      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
-      "locator": "PDF p. 34",
-      "firstSix": "In moderate or profound hyponatraemia we",
-      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba"
-    },
-    "study/39s/sentence/c0b0d5cbdfdc5d9042f2@c0b0d5cbdfdc5d9042f24b10f77ac9e8dae8107ee582dbe65208d091f13db094": {
-      "source": "Hazzard 8e",
-      "locator": "p. 585",
-      "firstSix": "Other effective cooling techniques include ice",
-      "sha256": "252aba5be47540200c0b411d24ab1ad777102782f2aed79f9458f51d3dcf326a"
-    },
-    "study/39s/sentence/ca8c902b8cdcd6bb49f4@ca8c902b8cdcd6bb49f47214b88ea091ee36ec8e8b4b59effdc8d82be9cd6a59": {
-      "source": "Harrison 22e",
-      "locator": "p. 3774",
-      "firstSix": "Aggressive cooling of non responders is",
-      "sha256": "5f996596d445ff500e8c45585893941050cadb043777d1be79c4a4a00471aaef"
-    },
-    "study/39s/sentence/f1550f4c9f9fb8c2261f@f1550f4c9f9fb8c2261f7b13a8e9044404f8b94788516f224b70a30fcce60575": {
-      "source": "Harrison 22e",
-      "locator": "p. 3770",
-      "firstSix": "Active rewarming is necessary under the",
-      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
     },
     "study/45s/diagram/0867f19124d353c25f01@0867f19124d353c25f0192dd978ae1f30f47fc7a09a789c8f3d4da486a7c7615": {
       "source": "Hazzard 8e",
@@ -247262,24 +247220,6 @@
       "locator": "p. 885",
       "firstSix": "The first step in evaluation should",
       "sha256": "8bbbfb6c9a76ad9be940012375b2402db3eec662fa345d2d56172637ea24152d"
-    },
-    "study/58s/sentence/2aa25a45fe4b33ba5286@2aa25a45fe4b33ba528648373b8d4707f89617a81bac1584ff573c385e15a08e": {
-      "source": "guidelines/SCCM-PADIS-2025-focused-update-recommendations-page.html",
-      "locator": "section: A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
-      "firstSix": "hide Anxiety Benzodiazepines We suggest using",
-      "sha256": "c7bdf94046e437014f8b6ef3401f190fc9b3869ed835810504d7bfad503954a8"
-    },
-    "study/58s/sentence/478a42658ab0c9c8cd35@478a42658ab0c9c8cd3524e9690433d36202b604aa562cb98e6f3f24dcf1bbca": {
-      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
-      "locator": "section: 1.6.1",
-      "firstSix": "In critical care or in the",
-      "sha256": "c72e2455d99149b73f35acfcfcb7b03c84b835a4a5d302eaf116ba59f489235c"
-    },
-    "study/58s/sentence/c9086821b323c3e9916b@c9086821b323c3e9916b83e76b1edbc2a1f0f1e55a2d49108feed6315684809b": {
-      "source": "guidelines/PMC10865771-EAPC-2024-palliative-sedation-framework-fulltext.xml",
-      "locator": "section: Results of the Delphi procedure",
-      "firstSix": "It can be adjusted every 1",
-      "sha256": "bb74273d7d30e8c16140fccd13b4316e604c8cc96a1977eeb5487bb715092fc2"
     },
     "study/62s/sentence/10ff94558e222b9d7c85@10ff94558e222b9d7c851582b435023f78e38a04226f92f5179e3fecedb1d7da": {
       "source": "Hazzard 8e",
@@ -287384,6 +287324,30 @@
       "sha256": "99b800be7b395bbbe4648382ee2755b4f3664635f0d17a3a3ca2c6d1ffb6f2d4",
       "source": "law/MoH-MR-04-2010-complex-nursing-geriatric-ward-standards-Hebrew.pdf"
     },
+    "study/46s/sentence/3b10d6d7eece82e84e67@3b10d6d7eece82e84e67c0745c274dbdba10f22a191ec083ebdc158cc408e96e": {
+      "source": "guidelines/IPIG-4th-ed-web-Nutrition-section.html",
+      "locator": "section: Implementation considerations (for all supplementation for promoting PI healing)",
+      "firstSix": "If indirect calorimetry is unavailable use",
+      "sha256": "1f134dde2147e1a9ccee54acc4854c10eb6918880cbd86ade527732eecee9158"
+    },
+    "study/46s/sentence/c3f9f82cedc0ceb153f6@c3f9f82cedc0ceb153f6d5f6441e8b817528652372e8ad62d53679cd272626ea": {
+      "source": "guidelines/NPIAP-EPUAP-PPPIA-Quick-Reference-Guide-4th-ed-Sept-2026.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Modifying to a 40-degree lateral position",
+      "sha256": "6a4cd97d67a6d4fcb898c451eb37d8729cee2082d1de8dc68dcbd4b1130df8b4"
+    },
+    "study/46s/sentence/e32a1051f1052ddf7640@e32a1051f1052ddf7640dcb172e35e80561fd4427a8210bce2518ffbdaee288f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "High energy high protein supplements are",
+      "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
+    },
+    "study/46s/sentence/fc17b7105898e8dbee17@fc17b7105898e8dbee17e4600f48f0e169267c8be21bbbe4ab42f2111716e7d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "Providing 30 to 35 kcal/kg of",
+      "sha256": "950116a40dd8a7228e559f0509cece04030615de3edb46f1736ec3897251b74a"
+    },
     "study/77s/sentence/a1444364f660f88bcfc2@a1444364f660f88bcfc2ba026ccda9e141c217da170fadd189f9b21b90cba11f": {
       "firstSix": "If andexanet is unavailable the results",
       "locator": "p. 954",
@@ -287732,11 +287696,29 @@
       "sha256": "c1d212fa27c515fdd6666546819c3bb89dd2e4cdd31ac6dde37f55afd37d821d",
       "source": "law/shnaton-2025.pdf"
     },
-    "study/29s/sentence/0317fb040c828a3b4b46@0317fb040c828a3b4b4605172028937a4dddbe66878daeb15f89259850bca24f": {
-      "firstSix": "Definition of POD For recommendations and",
-      "locator": "section: General approach for all working groups",
-      "sha256": "54d6ea8769d59358d8d862e00fa1819b6e6c22c4f6b5112014e9b7ec73f4ae54",
-      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json"
+    "study/29s/sentence/2149bb8dad03fa373215@2149bb8dad03fa3732155f1bc256006e57140378c3a10bd774528c08daa48da9": {
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json",
+      "locator": "section: PICO 16: Should antipsychotics be used for the treatment of POD?",
+      "firstSix": "Recommendation 6.1 Quality of the Evidence",
+      "sha256": "4442f4f37a479233bcfd0e66c7cb807e7abbc8d0988110bb6e44d124d5a783ba"
+    },
+    "study/29s/sentence/ad26ffacdd7787d8a221@ad26ffacdd7787d8a221e6d58ec9dd485acbb9b87b7836abeb24f968aa6d14ca": {
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json",
+      "locator": "section: Executive summary",
+      "firstSix": "Recommendation 3.1 Quality of the evidence",
+      "sha256": "d99a6237b78c0f7ae2799ba54181785faac0e02a7d7677471b29a1e11f1cf1be"
+    },
+    "study/29s/sentence/cf19e0eac82c5114df86@cf19e0eac82c5114df8658fb21f9d25c162d9f6f407724cc9c6981ff351f4755": {
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json",
+      "locator": "section: Meta-analyses",
+      "firstSix": "Recommendation 2.1 Quality of the evidence",
+      "sha256": "23ac6afde41b101af2306e0822cb29fb69588c006241faab502aa8d289771978"
+    },
+    "study/29s/sentence/ebae7c9e07b3e5ea4fb7@ebae7c9e07b3e5ea4fb7a10cf392db9539f3e93ba5f9b23120cb14e71b80dd24": {
+      "source": "guidelines/PMC10763721-Aldecoa-2024-ESAIC-postoperative-delirium-guideline-fulltext-BioC.json",
+      "locator": "section: PICO 13: Which nonpharmacological multicomponent or single interventions can be recommended to prevent POD?",
+      "firstSix": "Recommendation 4.3 Quality of the evidence",
+      "sha256": "49c7622461ed535454f89c2631980c22bb45dc6f72f42279ac39fd8cd95d6524"
     },
     "study/laws/row/f0ffc9f3ef06106190c0@d5cbf6073ab0a617a971664ab65b84fae8034d9f51e1dac75b8174ad1b73b03e": {
       "firstSix": "שיעור המוגבלים בהליכה או בעלייה במדרגות",
@@ -302173,11 +302155,29 @@
       "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
       "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
     },
-    "study/25s/sentence/7f109a35f5200ec4dc40@7f109a35f5200ec4dc409a3e8cba802eff9e21245021d405adbf3f2723391034": {
-      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+    "study/22s/sentence/c6d819e031f15aca969a@c6d819e031f15aca969add7b9a7229ab9d95f475b5fb61fdc5d5583b73108c84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 787",
+      "firstSix": "Topical NSAIDs Topical NSAIDs such as",
+      "sha256": "95703e1533638c35ac9c233486301573e215732967506b13ffd6d4df903f263b"
+    },
+    "study/22s/sentence/f2a25e6715109c506f7f@f2a25e6715109c506f7fdd9f590facb07f8f3fa09651fa0af26ea7ce7eac5338": {
+      "source": "exam-cited/Medications - Beers 2023 safer alternatives 2025 (NEWEST).pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Instead of skeletal muscle relaxants or",
+      "sha256": "64297270659e69512d1483d56bddf160d7f2d6b993fb4d132a62993b55d67bbf"
+    },
+    "study/25s/sentence/455321955df65f455f4f@455321955df65f455f4f04bfc1a1bd8e11f66ccd1487f3413afed0f7f257dd76": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
       "locator": "PDF p. 10",
-      "sha256": "fd36b4e798fbfeec8d67252497c21509c755fc2f0301fe0f27b7f5f6053b3e61",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "sha256": "fd36b4e798fbfeec8d67252497c21509c755fc2f0301fe0f27b7f5f6053b3e61"
+    },
+    "study/25s/sentence/61593ddc05aabe94d5d4@61593ddc05aabe94d5d4200ee1fd4b2f4dd4c07111c7ecda87810abacf90d325": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Among sulfonylureas long-acting agents e.g glyburide",
+      "sha256": "4994a4d49caae3e0b8d93f37e3882efad71f6b0318cf346c0d24701ea2fec85f"
     },
     "study/78s/row/7fac24f9681b5ce5b6d4@3fb869a5e799882b11c680c4fc2423c0d405c9e12d24cf24053b26df0287e808": {
       "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
@@ -303217,12 +303217,6 @@
       "sha256": "895d9112a86ab16b68ef4222293df4b7f1c85699879c4f3361abeb1070c1e61b",
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
     },
-    "study/34s/sentence/ca975e3cf6379ae1cecb@ca975e3cf6379ae1cecb68649469f851dab715516e8a478baa9b8d791ed49110": {
-      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "Persons who have hearing loss of",
-      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
-    },
     "study/53s/row/e4315b224e9cb2b9e95e@e4315b224e9cb2b9e95e3b3e46b8cb32ea99a27b6e6747306d3474e7d6e03894": {
       "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
       "locator": "PDF p. 8",
@@ -303900,6 +303894,12 @@
       "locator": "PDF p. 8",
       "firstSix": "או יותר80 גיל בתלות בשבריריות ובמחלות",
       "sha256": "964388dd8900753ce4222257e88d547a9d836f11b413d9785e996735ad7a9ff7"
+    },
+    "study/79s/sentence/dfe903784821206e4321@dfe903784821206e4321b2470242b0043a150f91b76f8d3a3b55be03cff63429": {
+      "source": "guidelines/PMC13550040-Giacona-Vongpatanasin-2026-2025-AHA-ACC-hypertension-guideline-key-updates-CurrCardiolRep-fulltext.xml",
+      "locator": "section: Resistant Hypertension and Renal Denervation",
+      "firstSix": "PATHWAY-2 established spironolactone as the most",
+      "sha256": "6b700b4d9efc4027bd2870522a70469d72961f0c6969cbf2a3cc4e3cc93b9cdd"
     },
     "study/80s/row/0aec0ff89340a0c2d95b@0aec0ff89340a0c2d95ba4645b2a59bdfb7bd9a3234bff89aeae186ff7e6ec1e": {
       "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
@@ -306672,6 +306672,30 @@
       "locator": "section: Table 2.",
       "firstSix": "Quality of evidence Very low Strength",
       "sha256": "e7344becf66a6b2b53a96cd942298c5288af2cdbce2e5c4c452236a1e16a1a48"
+    },
+    "study/63s/sentence/a741f11cb8e9dbcfc7f7@a741f11cb8e9dbcfc7f72ba378e71b7cfe61a6c9bf2dfdc7459dc68d0f937770": {
+      "source": "Harrison 22e",
+      "locator": "p. 3524",
+      "firstSix": "Tofersen an ASO that suppresses SOD1",
+      "sha256": "e9ac342de9a5c2d96a8a104210a61a680412479912aecdf9e41b048cacf56a5d"
+    },
+    "study/63s/sentence/a9a79dec38dceabb07c6@a9a79dec38dceabb07c6fb3ec945677018d07c793f19484b2ca0072bc26ae53d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
+    },
+    "study/63s/sentence/be8dcafe8b2f9d234018@be8dcafe8b2f9d23401802bdeb8404ffe8b7b48968cbd6aaa5e3d88f768271ff": {
+      "source": "guidelines/PMC5496518-McKeith-2017-DLB-fourth-consensus-fulltext.xml",
+      "locator": "section: Biomarkers.",
+      "firstSix": "Indicative biomarkers.If one or more of",
+      "sha256": "7b11b4032c345ad32b05eb2c7a2022de365472e3d75a360518d0de74008d23ad"
+    },
+    "study/63s/sentence/e0a648cc2ea8143228a1@e0a648cc2ea8143228a1983196eb7985e633643ebd7f966f1ff959071f90302a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 984",
+      "firstSix": "TABLE 63-3 MCKEITH CRITERIA FOR DLBa",
+      "sha256": "355c9ae835afc99591838eba2c6d8a7b75177da37866b1397e52c733c147bd3c"
     },
     "study/87s/sentence/064ad65b66ee56f9c04f@064ad65b66ee56f9c04f843b2774433d9e7b626abfdf902582b4dfff3a67c68e": {
       "source": "Hazzard 8e",
@@ -311200,6 +311224,234 @@
       "locator": "p. 265",
       "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776",
       "source": "law/shnaton-2025.pdf"
+    },
+    "flashcard/ch58-terminal-sedation@a0f59b5cf521822eb2a745aad924562711fb85e07d2de71fdb111813a838240e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 890",
+      "firstSix": "Lorazepam starting dose 0.5 1.0 mg",
+      "sha256": "a79f91b9f4c448be71f8ee5aeb22b0fb0054c89ca2db02f38e5208c2b9398219"
+    },
+    "flashcard/ch9-study-21@28284bf01a39b4edd48b31ce98ffffd39fb510efa2b09db80b0861fdb0f70d1c": {
+      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
+      "locator": "section: Exclusion criteria for ET and ET plus",
+      "firstSix": "Intention tremor syndromes consist of intention",
+      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
+    },
+    "flashcard/ch9-study-21@b53b4e7cbd62d1bf66baf81ea1fccd9a41e15b96d4619d1a61ce35b39b9d5a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/47s/sentence/77ae196d75196619025e@77ae196d75196619025e3e5036349dfdd3269643020936e5fec81478fd0b6b84": {
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Systemic antimuscarinic drugs e.g oxybutynin tolterodine",
+      "sha256": "75afdc649899ceddc4742271216baa6404ef951b89729cebaa464f778ccc4475"
+    },
+    "study/47s/sentence/89d8a1449789737cf770@89d8a1449789737cf77009625b6ab80f292750ead27ff38be762b007286fe9ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1086",
+      "firstSix": "Two exceptions to the general rule",
+      "sha256": "b6b9ed7b9e49041b777cd485a770c19a8b89e70c1973532d31bafcb01123cc98"
+    },
+    "study/47s/sentence/aeb62e256b7e22380b57@aeb62e256b7e22380b575e0dbcf38c5a5e59b45fa7d994ae58bd3ee4f44b4421": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Evidence indicates that vaginal estrogens for",
+      "sha256": "20b78e33c84cac443fd1e40df7d6c0f8943cc554fcb668e7be1a1a517e744444"
+    },
+    "study/47s/sentence/e9b08665cb077c2206dd@e9b08665cb077c2206dd5284f79ef114a933995a85cf951f6bae60edeb593526": {
+      "source": "guidelines/PMC11287483-SHEA-IDSA-APIC-2022-CAUTI-prevention-update-fulltext.xml",
+      "locator": "section: Insertion of indwelling catheters",
+      "firstSix": "Quality of evidence LOW Insert catheters",
+      "sha256": "6bf20057b465bb8d2911de6f621b37a41fee980919a94f30e93aabbd5f086610"
+    },
+    "study/9s/sentence/039e7c7098d833326583@039e7c7098d83332658376b69a5b4475d4c863611fb1484a2385e44514166571": {
+      "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
+      "locator": "section: ME16 9QQ, UK.",
+      "firstSix": "Clinical assessment should consider delirium neurodegenerative",
+      "sha256": "c50445ea92fa387d55092893da8b175b2bf5579ee3da43f0c75abe9434bea616"
+    },
+    "study/9s/sentence/2835480801e62c9873de@2835480801e62c9873de48db2db9a8e1b3bcbb428c0e5c53b828785e05a75983": {
+      "source": "Harrison 22e",
+      "locator": "p. 3509",
+      "firstSix": "ET is characterized by a high-frequency",
+      "sha256": "5cfe75d0b3b5408068dd6de8fbb0b5e431c0e00586b52c7c31b290f2fc15fe53"
+    },
+    "study/9s/sentence/625fe7d795c69a6899b9@625fe7d795c69a6899b9314737925aac4bce6b991eb2a95a053a28625a5daa3f": {
+      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
+      "locator": "section: Exclusion criteria for ET and ET plus",
+      "firstSix": "Intention tremor syndromes consist of intention",
+      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
+    },
+    "study/9s/sentence/66efd0de14cf0c709080@66efd0de14cf0c7090801800c7ad7e6744d1e2364ea3e18fce1d3935ab9026e5": {
+      "source": "guidelines/MoH-cognitive-decline-dementia-2025-families-Hebrew.html",
+      "locator": "section: אבחון ירידה קוגניטיבית ודמנציה",
+      "firstSix": "אם אתם מרגישים שיש לכם ירידה",
+      "sha256": "5bcc3847ac2466be74e90da8a902c63050d869d9a8957ec7c274a99a5c2ad9bf"
+    },
+    "study/9s/sentence/6cfb930efcd854fb3128@6cfb930efcd854fb3128cec5e0c4e428529d4161147691fe44b20a4d90d14843": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/8d70c5ab1b4de4d61aeb@8d70c5ab1b4de4d61aeb5095fc17a362264150e306943f4902e48bb6f73c2913": {
+      "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
+      "locator": "section: ME16 9QQ, UK.",
+      "firstSix": "Direct enquiry a clear explanation treatment",
+      "sha256": "836da982accc2d61fa9a953618ccf2568a677e699a9d653a5d4ed49ea6e13c57"
+    },
+    "study/9s/sentence/e176e9b86ef8debd7c76@e176e9b86ef8debd7c769bc19b4700ea5a2c8276e096565455b993c7b9de12d8": {
+      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
+      "locator": "section: What are the severity levels for the MoCA?",
+      "firstSix": "The moderate and severe groups were",
+      "sha256": "39aca119241a75f4aeded1c872fa3395dc3af81e9ff61a0a07ab08ca709e9281"
+    },
+    "study/72s/sentence/1ed30549b40eabadedb9@1ed30549b40eabadedb901fc8554319c104149d640da6b9170db8b4753f3848b": {
+      "source": "guidelines/Israel-Knesset-2005-Dying-Patient-Law-2039.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "אין בהוראות חוק זה כדי להתיר",
+      "sha256": "80508cdc58ef4490d15ea2e15245dfa16e1847629dde65dbf198f80f07b7543d"
+    },
+    "study/72s/sentence/45d10d20edb63a5cfda5@45d10d20edb63a5cfda5ebc8208697704bbf245382fc98758e898047b9593052": {
+      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "מתן הטיפול הר פואי והתמיכתי לרבות",
+      "sha256": "bba4e094f1993aef6bcad37b0ebde83aea9c6d150fe20d13a1ee06ebdb0b62d1"
+    },
+    "study/72s/sentence/75d4156a54f4f15c9892@75d4156a54f4f15c9892c8cd3f2483ea5edb94861e5fd179be6be4f73a14771f": {
+      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הסטנדרט הרפואי המקובל לביצוע סדציה פליאטיבית",
+      "sha256": "25bdbecbff5630d10c4e12030cbfd823c5ee9ec783aa0a0b022b4c186e2db75d"
+    },
+    "study/33s/sentence/10148fbf5418870bec45@10148fbf5418870bec456e8c31362f2f73f691c9073012c0761ecada1bfda3f8": {
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A significant increase in outside falls",
+      "sha256": "8783dc3cdeb3547e82211082ca66543e3efd8920268042b80592ba309d8d36ff"
+    },
+    "study/33s/sentence/7e0152757df7430f362f@7e0152757df7430f362f4335b9e51e4a0ea9ec4218d3f2b40c4a187ad3bfcff8": {
+      "source": "guidelines/Livingston-2024-Lancet-dementia-commission-accepted-manuscript-UCL.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "258 Decision increasing evidence supports an",
+      "sha256": "66d4b7dae7bbf1482e067fed16550ca4e99cac57ed354c3910da0ae7b58ef214"
+    },
+    "study/33s/sentence/81eaff62359593a5dd86@81eaff62359593a5dd8615c7ca661271ec2b14bc95c26a2f5bf2e361e0c9ced6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This visual intervention involved counseling as",
+      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
+    },
+    "study/33s/sentence/b34e41308e49f862194d@b34e41308e49f862194df28ad1d6d47a4d63008039991c15067b3079600063e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 473",
+      "firstSix": "Individuals with central scotomas in both",
+      "sha256": "356dd2e19164e85f56ee7bcc6e177761c70470c2cc25deb8dd307617d34553ea"
+    },
+    "study/33s/sentence/e71e9eac331172c78b11@e71e9eac331172c78b1102d85b43cf18b647aa51b4cb8d10ec47164331de58fd": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מתי בודקים פעם בשנתיים",
+      "sha256": "0cf9ac7ef1815f475df7f070978de98ef34a8af9a89b17cec80fc97fc6491be5"
+    },
+    "study/33s/sentence/ff825df059788af00bcc@ff825df059788af00bcce1da5c32bd7a60e5a76e1da37e5caf386b625dfdc7b2": {
+      "source": "guidelines/PubMed-35653117-Chew-2022-AREDS2-report-28-lutein-zeaxanthin-beta-carotene-JAMAOphthalmol-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Beta carotene usage nearly doubled the",
+      "sha256": "30587776cf12fe945b06274ce95be3d1ab034e916336188326e20945a9bd050d"
+    },
+    "study/67s/sentence/10925c66a4f5c4ad1dc8@10925c66a4f5c4ad1dc8ccf5e327093304cefed0c1de607d635b0e99e585d9ef": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "reassess the person at least every",
+      "sha256": "a0911ab8c8c6aa621acc608a12b2152b4f3477285789949e23555eaedf416664"
+    },
+    "study/67s/sentence/b4262ad7cf3f6717c811@b4262ad7cf3f6717c8110e488539339d0e650bc5501b9c553f79b08a9c8ed77e": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "ניתן ליישום מוקדם בשלבי המחלה בשילוב",
+      "sha256": "6e89f7b29738c339aea0ab5f140d05654b96ad58a3358b6a313919807a0065fc"
+    },
+    "study/39s/sentence/20664463fce34f751b1a@20664463fce34f751b1a7718c35a9c3ca5b12ece50c1b86a81f07ecb4d523236": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "study/39s/sentence/35ecfdf9b50b81da802a@35ecfdf9b50b81da802a2b0c8333014400f1e031b3808a6f3e9d470a4e1648e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3775",
+      "firstSix": "The safety of immersion cooling is",
+      "sha256": "04265e7ef07d0bd2065992574e3133e41ac7f41a71539e963c2e53bea3d70395"
+    },
+    "study/39s/sentence/48c9d99e52b2f59e9190@48c9d99e52b2f59e91902f444ddc35b26afd60249e66fa5343592ef5f6e7a0b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Patients afflicted with SIADH with a",
+      "sha256": "fb2dccef54c25ee01f637062226b2e6f05a514bc485369280f2bb0caf6e6221f"
+    },
+    "study/39s/sentence/55267d6027c9028cc64a@55267d6027c9028cc64a285d4a2e9e7118687530b66e22b71da719f8eb83088a": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend prompt i.v infusion of",
+      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
+    },
+    "study/39s/sentence/8044a917356bb4792407@8044a917356bb4792407a0ec19e8a5549a2561af68fef6fa72a842effbeeb775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "For individuals in more severe hypothermia",
+      "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
+    },
+    "study/39s/sentence/b5c867d039b925418e16@b5c867d039b925418e163c5476dc93921dcf8ca714741c86133ad8e68efa31d4": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate or profound hyponatraemia we",
+      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba"
+    },
+    "study/39s/sentence/c0b0d5cbdfdc5d9042f2@c0b0d5cbdfdc5d9042f24b10f77ac9e8dae8107ee582dbe65208d091f13db094": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Other effective cooling techniques include ice",
+      "sha256": "252aba5be47540200c0b411d24ab1ad777102782f2aed79f9458f51d3dcf326a"
+    },
+    "study/39s/sentence/ca8c902b8cdcd6bb49f4@ca8c902b8cdcd6bb49f47214b88ea091ee36ec8e8b4b59effdc8d82be9cd6a59": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "Aggressive cooling of non responders is",
+      "sha256": "5f996596d445ff500e8c45585893941050cadb043777d1be79c4a4a00471aaef"
+    },
+    "study/39s/sentence/f1550f4c9f9fb8c2261f@f1550f4c9f9fb8c2261f7b13a8e9044404f8b94788516f224b70a30fcce60575": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active rewarming is necessary under the",
+      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
+    },
+    "study/58s/sentence/2aa25a45fe4b33ba5286@2aa25a45fe4b33ba528648373b8d4707f89617a81bac1584ff573c385e15a08e": {
+      "source": "guidelines/SCCM-PADIS-2025-focused-update-recommendations-page.html",
+      "locator": "section: A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+      "firstSix": "hide Anxiety Benzodiazepines We suggest using",
+      "sha256": "c7bdf94046e437014f8b6ef3401f190fc9b3869ed835810504d7bfad503954a8"
+    },
+    "study/58s/sentence/478a42658ab0c9c8cd35@478a42658ab0c9c8cd3524e9690433d36202b604aa562cb98e6f3f24dcf1bbca": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.6.1",
+      "firstSix": "In critical care or in the",
+      "sha256": "c72e2455d99149b73f35acfcfcb7b03c84b835a4a5d302eaf116ba59f489235c"
+    },
+    "study/58s/sentence/c9086821b323c3e9916b@c9086821b323c3e9916b83e76b1edbc2a1f0f1e55a2d49108feed6315684809b": {
+      "source": "guidelines/PMC10865771-EAPC-2024-palliative-sedation-framework-fulltext.xml",
+      "locator": "section: Results of the Delphi procedure",
+      "firstSix": "It can be adjusted every 1",
+      "sha256": "bb74273d7d30e8c16140fccd13b4316e604c8cc96a1977eeb5487bb715092fc2"
+    },
+    "study/34s/sentence/ca975e3cf6379ae1cecb@ca975e3cf6379ae1cecb68649469f851dab715516e8a478baa9b8d791ed49110": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Persons who have hearing loss of",
+      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
     },
     "flashcard/ch78-study-recall-2@04170007b83dfc252d20ee38217d95a0d9b96df40cf6095780022dd9b37d52b8": {
       "source": "guidelines/PMC12782132-Gornik-2024-ACC-AHA-PAD-guideline-Circulation-fulltext.xml",
@@ -316805,10 +317057,6 @@
       "change": "b36f936e54ea7b85212f2fb5d419c0ce5c31d462996c0201707522a1ae67a731",
       "issue": "numbers-n1#41"
     },
-    "flashcard/ch58-terminal-sedation": {
-      "change": "4671db7cf0e6ae65a3ed9403ab7ad827d240cc7fe700c8a116c34efe184fe786",
-      "issue": "caveats-2512/s8/ch58-terminal-sedation"
-    },
     "flashcard/ch61-study-recall-12": {
       "issue": "r2-pg8#47",
       "change": "110c951e03d8fcc4222442d6bba44762139a57e218a27c76e1eeb813336e81eb"
@@ -316974,8 +317222,8 @@
       "issue": "caveats-2512/s8/10s"
     },
     "study/22s": {
-      "issue": "editions-2512/study-22s",
-      "change": "849307ec07df8d93bb52f22f748af1dd499cebafd31ea898e2dbb431e6199138"
+      "change": "fd1c2259af41e52238178aada94940a222b1fcc0fe9105bb2060a6d74b6942fd",
+      "issue": "caveats-2512/s9/22s"
     },
     "study/28s": {
       "change": "5fe9ddac43e12b05c15722fe3b29c43c0bf869bd803681c81b4dbda9f22a16ca",
@@ -316986,8 +317234,8 @@
       "issue": "caveats-2512/s6/43s"
     },
     "study/46s": {
-      "change": "f5cb670333437ecbe26241840c22589a0053ad3a720c3bd6203318856185f5ba",
-      "issue": "fix-agy-2412/46s"
+      "change": "60ba2f5041b8b6c9314ecb0f5c3f38c049d2270a7d1cfe98fc8aa4675fefad32",
+      "issue": "caveats-2512/s9/46s"
     },
     "study/49s": {
       "change": "53ed9640847de97f32fc942a72bc5bada80c93928437c68d3b5ab43cf2f02fe4",
@@ -317006,16 +317254,16 @@
       "issue": "caveats-2512/s8/58s"
     },
     "study/61s": {
-      "issue": "hazzard-study#ch61",
-      "change": "c8a2fd824f473efcbc5ac97de3349e61302fe9369512a2f1086e80a43e999c11"
+      "change": "5dbab5ad9ca828db4f4ca0ee59e563fa93496e7fcd93bf984f8de5faab8eda28",
+      "issue": "caveats-2512/s9/61s"
     },
     "study/67s": {
       "change": "b8aef3eb9757d3a4f9f57bc6b709febb929aa6e41b2a21cd14849413d678d9aa",
       "issue": "caveats-2512/s8/67s"
     },
     "study/70s": {
-      "issue": "hazzard-study#ch70",
-      "change": "39d14f9fe724fd739a9094a21e128ac9e213ec4ed90296ce0b4c62c81dc2c267"
+      "change": "38f4fe6f3c66faa113e19e49e1657662cf186fd1e896e0fe6d45b6084463bf32",
+      "issue": "caveats-2512/s9/70s"
     },
     "study/73s": {
       "change": "b33a526b217ff868d58dcbd10f89d7c32886fac6e10228315e84beffba5d3411",
@@ -317026,12 +317274,12 @@
       "issue": "caveats-2512/s4/76s"
     },
     "study/79s": {
-      "change": "0f758aa7b0f3c5a1643d0910f5857ccff6099770e4fa6216341891a73311b1ad",
-      "issue": "caveats-2512/s5/79s"
+      "change": "977ab40ae0f9f296bbe65e9abf2c3ce43e0530f231e6ef9a7b4d7669fcb15662",
+      "issue": "caveats-2512/s9/79s"
     },
     "study/7s": {
-      "change": "9119dce1ed17e318dbe84bb4d38ca042bd294adf5876b11032047b39f30f7357",
-      "issue": "numbers-n1#98/100"
+      "change": "6650e9c8fe5bbbb4b37838437973104a2a2c8eb061698f87c6dea7cb9f77ed99",
+      "issue": "caveats-2512/s9/7s"
     },
     "study/85s": {
       "change": "d80e8f38074b230ec083336422d25cb054808883dc39cc4bc5461176d5ab14a4",
@@ -317282,12 +317530,12 @@
       "issue": "caveats-2512/s2/11s"
     },
     "study/14s": {
-      "change": "c820f52862d694718824a5122b5d559a432b1ca43b0a51bcf6f47ed66a45941a",
-      "issue": "numbers-n2#86"
+      "change": "2038871bde9ded3cf1f461192f5888ff3451c06db1becd74407888853613625d",
+      "issue": "caveats-2512/s9/14s"
     },
     "study/17s": {
-      "issue": "hazzard-study#ch17",
-      "change": "0007c47bc4b318a39d3137c4f10b0ee294ea9bdbd7ec953f12fd5b69aab21750"
+      "change": "4398b4ecc7315749cd732adad9867d6d896d89baf374cb751233f500db8b4db5",
+      "issue": "caveats-2512/s9/17s"
     },
     "study/20s": {
       "issue": "hazzard-study#ch20",
@@ -317310,8 +317558,8 @@
       "issue": "caveats-2512/s4/32s"
     },
     "study/35s": {
-      "issue": "hazzard-study#ch35",
-      "change": "f1cc4de9625002a2d60bd6ea1c3edbb5ed2754e334b75ddf3a6f3ca25845a589"
+      "change": "5051029486ed943c7684bbbfe2a9729cce8e19f87f5770a5c1572724cee11a84",
+      "issue": "caveats-2512/s9/35s"
     },
     "study/38s": {
       "change": "9cfc8fe7d60bb636a15e6a1d87bbfb505b5a9055b9ace2934e8057a68e21414f",
@@ -317330,8 +317578,8 @@
       "issue": "caveats-2512/s8/47s"
     },
     "study/50s": {
-      "issue": "hazzard-study#ch50",
-      "change": "113bd8fd9193fdb08079a5cacc896afb3f6128efbe288970740a43dbd45f59ab"
+      "change": "89977082805abbee46d9975bb20b6e7d00eb1a60f8c27edf3f8fd4ae235d8897",
+      "issue": "caveats-2512/s9/50s"
     },
     "study/53s": {
       "change": "11c9ceb423d1aaecd620f1bb9e9e06dc725932246de83084cbe6a3ddfd9a47fd",
@@ -317345,9 +317593,13 @@
       "change": "92c8b67e42fce715e9474d4f0b1d4ff813a326dc15bdde2ed76c6e5eba5c743b",
       "issue": "caveats-2512/s3/62s"
     },
+    "study/63s": {
+      "change": "49d7f27a20ab16b57ed99eb580b5271f6d1b3f1c5a6364d97fe76a36bb42354b",
+      "issue": "caveats-2512/s9/63s"
+    },
     "study/65s": {
-      "issue": "hazzard-study#ch65",
-      "change": "93cce9282d2fd2676ae5a994357abac43f3be7ed9f306baa556a5e1adc6d0021"
+      "change": "5c076251f6bbe74495a9fe95df7ade7808c5cc4c0547882039cc6f4eb9c013d5",
+      "issue": "caveats-2512/s9/65s"
     },
     "study/68s": {
       "change": "89fe2a5af844f581db628e183ad0011bada20199da439efb98974cd0f39dc4cb",
@@ -317574,12 +317826,12 @@
       "issue": "numbers-n3#77/78/79"
     },
     "flashcard/ch63-study-recall-12": {
-      "change": "c3ad4e3f95c67a938d8b7d7d4ec4f0ee8a0a1a1a16e5a59e6ae484270a32b3e8",
-      "issue": "numbers-n3#80/81/82/83"
+      "change": "fa6183700c80caf8ee680c78210d16049ca6cebf94a96738db27a52946528046",
+      "issue": "caveats-2512/s9/ch63-study-recall-12"
     },
     "flashcard/ch63-study-recall-4": {
-      "change": "617d39b06abf3349a3aebbdfe2486f6ac6626791891f28671b076668aa071ca6",
-      "issue": "numbers-n3#80/81/82/83"
+      "change": "08b1236fd83bf5533dd4c7c879ce5ee736caea02be10005f26dbc8ec8ce0223f",
+      "issue": "caveats-2512/s9/ch63-study-recall-4"
     },
     "flashcard/ch63-study-recall-7": {
       "change": "5733d50fcf987f2e924d869128df6181847879001a6731d7dde50341b775a1a8",
@@ -317682,16 +317934,16 @@
       "issue": "caveats-2512/s5/108s"
     },
     "study/12s": {
-      "issue": "hazzard-study#ch12",
-      "change": "7fca5e2f756e943536b4934ddfcc7002b0d5ce6d7d5ca03b2e0c176df95c2bbb"
+      "change": "62ebcbcae06f8f21693dee4cc4e6e3212c1e9f4e2daf97269fdb7d1f326a7bfe",
+      "issue": "caveats-2512/s9/12s"
     },
     "study/15s": {
-      "issue": "r4-guide#159",
-      "change": "5fa8034342e1bd54c1a3c23ea4f46d2bb907c18fdc4fc0d0777f48cf5be44ffc"
+      "change": "6d38b76e8e63dc1e9ba3909a11c389960b3471b6c1117c0a0f471fc1516c34c9",
+      "issue": "caveats-2512/s9/15s"
     },
     "study/18s": {
-      "change": "2b7c363e20a60f97451f939df1e63d4d60a25d58c4c6e40917c79d92e6bbfa73",
-      "issue": "numbers-n3#9/10/11/12"
+      "change": "d6be8cedc1fbfaa112a5b3734dae7cd3e531622956282b55d5659df6900330e7",
+      "issue": "caveats-2512/s9/18s"
     },
     "study/24s": {
       "change": "9c2f7bffd4bd663a35d016acc243737373c489e4ceec2dd1f0069bf922c5d693",
@@ -318822,8 +319074,8 @@
       "issue": "caveats-2512/s8/13s"
     },
     "study/60s": {
-      "issue": "r2-pg6#43/44/45/46/47/48/49/50/51/r3-mem#0",
-      "change": "31488a3553586b87bc4df3f20c1c113b982a67a9d7d79f118d89acd7e92ea2b1"
+      "change": "5b3c592bf14035879ac7ea870bee78a4c52af2f2c39bfcfbea4bf66b31fbeba1",
+      "issue": "caveats-2512/s9/60s"
     },
     "study/91s": {
       "change": "a390fecd3a22f3a62354d201cdf22cc024a52cfdc396f6a69576379c6ae4868f",
@@ -318898,8 +319150,8 @@
       "change": "cd971e7f7729a6cb0361567374979fc20e1b3c16a0065b22d1f5fc88d4680d8d"
     },
     "study/25s": {
-      "issue": "editions-2512/study-25s",
-      "change": "66c15134742db39343000f48bbaa4570c5fa767d436d7023f2df764cc5e25d4b"
+      "change": "0829557b192d8288b4af85b3139777c3da35f5c18dac401e7efd9ba9ea6bd6b7",
+      "issue": "caveats-2512/s9/25s"
     },
     "study/H375s": {
       "issue": "r2-pg8#81",
@@ -319662,8 +319914,8 @@
       "change": "20d94951b944238b652954b27fe286b73d2dd2cf481268e2eaef41cffd670627"
     },
     "study/40s": {
-      "issue": "hazzard-study#ch40",
-      "change": "92bc5e325e0b04db9484ce7f521532dec92fff5b69a9b96da36fc2aa2728b177"
+      "change": "deb36e7ffbbdf4c48b1c0e4dd321876aff8378130b6bd41600f30a97b8ed7fc8",
+      "issue": "caveats-2512/s9/40s"
     },
     "flashcard/ch15-study-recall-10": {
       "issue": "r4-held#16",
@@ -319770,12 +320022,12 @@
       "change": "3479ba971b2318577fdab65febe2e1dd894ccd560548842796247e11f5f12c3a"
     },
     "study/3s": {
-      "issue": "r4-guide#48",
-      "change": "7a9ddc11a96c961f485ec107c5b923d48a06697ee55a23944435c8a9e7561542"
+      "change": "fb5b04819b6b88a777841c705208362fa558e0ea5c870b69925be7bf4af97797",
+      "issue": "caveats-2512/s9/3s"
     },
     "study/29s": {
-      "change": "09e78f203e984138910209983fab0d229fd45eb50ccfc07b8222beeae90c72be",
-      "issue": "fix-agy-2412/29s"
+      "change": "796f3d930d69ad44897c7ae66b8bb3662a92a9b59e4f12da8be9d915042fad92",
+      "issue": "caveats-2512/s9/29s"
     },
     "study/9s": {
       "change": "34736dbee0a058f945e297da9eb485ed975010cc0648d4097c061f909deceb3e",
@@ -323194,8 +323446,8 @@
       "change": "ecf76d8a03ed5d33453a371f9ef551159272850afae81ab54a2358586f475f6b"
     },
     "study/48s": {
-      "issue": "hazzard-study#ch48",
-      "change": "d5a7ceb4940694eff2c73693364a122d6e4c544b0aadb3a4154be336d476de8e"
+      "change": "6b37091bfd6ad6ea9a1fe2b2434d8308c1b45a96be4514076ff5edc31bf5047d",
+      "issue": "caveats-2512/s9/48s"
     },
     "question/mcq-615da4372f3d7cd89c632fe0": {
       "change": "09b34e820e413aa522811a87a54dd860fde1100d3bc6bf093ed3a3e75939e071",
@@ -345520,6 +345772,10 @@
     "question/mcq-bee352ad51f7cc5c55f1db03": {
       "change": "2af8e5fba2b50a0f72e3aab83c744d74c2f23afa01ef7b6cb0e32922eba04cd0",
       "issue": "leftq-agy-2512/mcq-bee352ad51f7cc5c55f1db03"
+    },
+    "flashcard/ch58-terminal-sedation": {
+      "change": "4671db7cf0e6ae65a3ed9403ab7ad827d240cc7fe700c8a116c34efe184fe786",
+      "issue": "caveats-2512/s8/ch58-terminal-sedation"
     },
     "flashcard/ch78-study-recall-2": {
       "change": "e6112a4a52eca80cca2b437f109c979e4e5f2107172ba83f9e6e05d5d3fb5730",

@@ -12473,7 +12473,7 @@
     "id": "ch63-study-recall-4",
     "chapter": "63",
     "front": "What are the orthostatic blood pressure thresholds and the prognostic significance of nocturnal stridor in MSA?",
-    "back": "≥20 mmHg SBP or ≥10 mmHg DBP drop (30 classic). Nocturnal stridor predicts lower survival and sudden death [p. 986]. The MDS criteria add ΔHR/ΔSBP <0.5 within 3 minutes (clinically established MSA) or within 10 minutes (clinically probable MSA).",
+    "back": "Exam: a 30 mmHg SBP drop in the criteria; in practice 20 mmHg SBP or 10 mmHg DBP. Nocturnal stridor predicts lower survival and sudden death [p. 986]. Now: the MDS criteria require a ≥20 mmHg SBP drop with ΔHR/ΔSBP <0.5 within 3 minutes (clinically established MSA) or within 10 minutes (clinically probable MSA).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-4"
@@ -12577,7 +12577,7 @@
     "id": "ch63-study-recall-12",
     "chapter": "63",
     "front": "How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?",
-    "back": "~15% of FTLD develops ALS. ~50% of ALS develops cognitive and behavioral symptoms of FTLD. The same protein, TDP-43, is found in FTLD-ALS and pure FTLD [p. 991]. Testing finds subtle cognitive impairment in ~15% of clinically pure ALS (Harrison [p. 3523]). Use riluzole. Edaravone is also approved. Tofersen is approved for SOD1 ALS (Harrison [p. 3524]).",
+    "back": "~15% of FTLD develops ALS. ~50% of ALS develops cognitive and behavioral symptoms of FTLD. The same protein, TDP-43, is found in FTLD-ALS and pure FTLD [p. 991]. Testing finds subtle cognitive impairment in ~15% of clinically pure ALS (Harrison [p. 3523]). Use riluzole. Edaravone is approved in some countries, but its trial did not test survival. Tofersen is approved for SOD1 ALS (Harrison [p. 3524]).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-12"
