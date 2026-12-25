@@ -12,7 +12,7 @@ window.HazzardSimulation = (() => {
   const blankResult=(r,session)=>r.answered===0||r.answered===undefined&&blankSubmission(session);
   const resultLabel=(r,session)=>blankResult(r,session)?'Submitted blank · 0 answered':'Score '+r.correct+' of '+r.total;
   const currentSession=v=>v.session?.status==='submitted'&&!Object.hasOwn(v.history,v.session.id)?null:v.session;
-  function write(v){if(!valid(v))throw Error('Exam results could not be saved.');HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
+  function write(v){if(!valid(v))throw Error(HazzardHealth.trouble.examSave);HazzardStorage.setItem(KEY,JSON.stringify(v));dispatchEvent(new Event('hazzard-simulation-change'));return v;}
   let bankPromise,checking=false,backgroundError='';
   function bank(){return bankPromise ||= HazzardStudyHome.paperCatalog().catch(e=>{bankPromise=null;throw e;});}
   const sittingLoads=new Map();
@@ -23,19 +23,19 @@ window.HazzardSimulation = (() => {
         const wanted=ids?questions({sitting,ids},all):all.filter(q=>q.t===sitting);
         await HazzardLoadScript('js/question-data.js');
         const rows=await HazzardQuestionData.sittingRows(sitting);
-        for(const q of wanted){if(!rows.has(q.id))throw Error('Incomplete paper. Your attempt is saved.');Object.assign(q,rows.get(q.id));}
+        for(const q of wanted){if(!rows.has(q.id))throw Error(HazzardHealth.trouble.examIncomplete);Object.assign(q,rows.get(q.id));}
       };
       sittingLoads.set(sitting,load().catch(e=>{sittingLoads.delete(sitting);throw e;}));
     }
     return sittingLoads.get(sitting);
   }
-  function questions(s,all){const byId=new Map(all.map(q=>[q.id,q])),expected=basicIds(s.sitting);const list=s.ids.map(id=>byId.get(HazzardMCQ.currentId(id)));if(expected&&s.ids.length!==expected.length||list.some((q,i)=>!q||q.examNumber!==i+1||(expected?expected[i]!==s.ids[i]||q.kind!=='past':q.t!==s.sitting)))throw Error('This sitting is incomplete. The saved attempt has been kept.');return list;}
+  function questions(s,all){const byId=new Map(all.map(q=>[q.id,q])),expected=basicIds(s.sitting);const list=s.ids.map(id=>byId.get(HazzardMCQ.currentId(id)));if(expected&&s.ids.length!==expected.length||list.some((q,i)=>!q||q.examNumber!==i+1||(expected?expected[i]!==s.ids[i]||q.kind!=='past':q.t!==s.sitting)))throw Error(HazzardHealth.trouble.examIncomplete);return list;}
   function finish(v,list){
     const s=v.session;if(s?.status!=='submitting')return v;
     // The journal is durable before either legacy store changes. Timestamp merges
     // make replay safe after a failed write, reload, restore or another tab.
     const blocked=new Set(HazzardStorage.blockedKeys());
-    if(blocked.has(HazzardMCQ.KEY)||blocked.has(HazzardMCQ.LOG_KEY)||blocked.has(HazzardReview.KEY))throw Error('Saved answers, weekly log or review history could not be read. Your completed simulation is safe and will finish saving once storage is restored.');
+    if(blocked.has(HazzardMCQ.KEY)||blocked.has(HazzardMCQ.LOG_KEY)||blocked.has(HazzardReview.KEY))throw Error(HazzardHealth.trouble.examHistorySave);
     // Old journals contain 100 or 150 slots, including unchecked placeholders.
     // Only the choices actually made belong in the shared bank and review log.
     const attempted=new Set(Object.keys(s.answers).map(HazzardMCQ.currentId));
@@ -102,7 +102,7 @@ window.HazzardSimulation = (() => {
   async function check(){
     if(checking)return;checking=true;
     try{const s=read().session;if(s?.status==='submitting'||s?.status==='running'&&!s.pausedAt&&Date.now()>=s.deadline)await submit(true);backgroundError='';}
-    catch(e){const text=HazzardHealth.plain(e,'The exam could not be submitted yet. It will retry; keep this page open.');if(text!==backgroundError)HazzardHealth.error('simulation submit',e);backgroundError=text;dispatchEvent(new Event('hazzard-simulation-error'));}
+    catch(e){const text=HazzardHealth.plain(e,HazzardHealth.trouble.examPending);if(text!==backgroundError)HazzardHealth.error('simulation submit',e);backgroundError=text;dispatchEvent(new Event('hazzard-simulation-error'));}
     finally{checking=false;syncClock();}
   }
   function startClock(){check();syncClock();addEventListener('hazzard-simulation-change',syncClock);addEventListener('pageshow',()=>{check();syncClock();});document.addEventListener('visibilitychange',()=>{if(!document.hidden){check();syncClock();}});addEventListener('storage',e=>{if(e.key===KEY||e.key===null){check();syncClock();}});}
@@ -226,7 +226,7 @@ window.HazzardSimulation = (() => {
       s.at=v.at=Math.max(Date.now(),v.at+1);write(v);
     }
     async function load(){
-      host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Loading exam simulation…</div>';
+      host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page">Opening full past papers…</div>';
       try{
         await HazzardMCQ.loadAliases();all=await bank();
         if(lifetime.signal.aborted)return;
@@ -234,7 +234,7 @@ window.HazzardSimulation = (() => {
         if(lifetime.signal.aborted)return;
         const v=read();
         if(linkedResult&&!Object.hasOwn(v.history,linkedResult)){
-          error='This saved result could not be found on this device.';
+          error=HazzardHealth.trouble.examMissing;
           linkedResult=null;
         }
         archive=linkedResult&&linkedResult!==v.session?.id?storedSitting(linkedResult,v.history[linkedResult]):null;
@@ -253,10 +253,10 @@ window.HazzardSimulation = (() => {
           else if(resume&&!linkedResult)host.scrollTop=place.scroll;
           restoringPlace=false;remember();
         });
-      }catch(e){error=HazzardHealth.plain(e,'The exam simulation could not be opened. Reload the reader and try again.');host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}
+      }catch(e){error=HazzardHealth.plain(e,HazzardHealth.trouble.examOpen);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(error)+'</p><button data-sim="load">Try again</button></div>';}
     }
     const search=HazzardQuestionSearch.mount({host,allowAll:false,
-      getItems:async(_all,chapterQuery)=>{const s=currentSession(read());if(!loaded||!s)throw Error('Start or resume a simulation to search its paper.');const byId=new Map(all.map(q=>[q.id,q])),members=chapterQuery?await HazzardPracticeDirectory.chapterIds(chapterQuery):null;return s.ids.map(id=>byId.get(id)).filter(q=>q&&(!members||String(q.chapter)===chapterQuery||members.has(q.id))).map(q=>({id:q.id,kind:'past',t:s.sitting,examNumber:q.examNumber,stem:q.q,text:[label(s.sitting),'Q'+q.examNumber,s.sitting,q.q,...q.o].join(' ')}));},
+      getItems:async(_all,chapterQuery)=>{const s=currentSession(read());if(!loaded||!s)throw Error(HazzardHealth.trouble.examSearch);const byId=new Map(all.map(q=>[q.id,q])),members=chapterQuery?await HazzardPracticeDirectory.chapterIds(chapterQuery):null;return s.ids.map(id=>byId.get(id)).filter(q=>q&&(!members||String(q.chapter)===chapterQuery||members.has(q.id))).map(q=>({id:q.id,kind:'past',t:s.sitting,examNumber:q.examNumber,stem:q.q,text:[label(s.sitting),'Q'+q.examNumber,s.sitting,q.q,...q.o].join(' ')}));},
       openQuestion:(id,leave)=>{const s=currentSession(read()),index=s?.ids.indexOf(id);if(index===undefined||index<0)return;edit(v=>{v.position=index;},true);setup=false;reviewing=s.status==='submitted';gridOpen=false;leave();HazzardScreenResume.keep({hazzardSimulationSearch:s.status==='submitted'});render();host.scrollTop=0;}
     });
     // The papers that can be sat, newest first.
@@ -400,7 +400,7 @@ window.HazzardSimulation = (() => {
         if(controller.active)onHeader?.(archived||s?.status==='submitted'&&!setup&&!reviewing?'Exam result':s&&!setup?label(s.sitting):'Full past papers',!!s&&!setup&&(s.status!=='submitted'||reviewing));
         if(s&&!setup&&!readySittings.has(s.sitting)){
           host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page" role="status"><h1 class="practice-sr-title">Full past papers</h1>'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+'Opening sitting…</div>';
-          showSitting(s.sitting).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'This sitting could not be opened. Reload the reader and try again.'))+'</p><button data-sim="load">Try again</button></div>';});
+          showSitting(s.sitting).then(render).catch(e=>{if(!lifetime.signal.aborted)host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,HazzardHealth.trouble.examOpen))+'</p><button data-sim="load">Try again</button></div>';});
           return;
         }
         if(archived)html=scoreHTML(archived,null,'<p class="meta">'+esc(date(archived.at))+'</p>',[{label:'Sit again',attrs:'data-exam-sitting="'+archived.sitting+'"'}]);
@@ -444,6 +444,8 @@ window.HazzardSimulation = (() => {
             (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+unansweredCount+' of '+s.ids.length+' questions unanswered.'+(flaggedCount?' '+flaggedCount+' flagged.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
         }
         host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page sim-page">'+(error||backgroundError?'<p role="alert">'+esc(error||backgroundError)+'</p>':'')+html+'</div>';
+        const duration=host.querySelector('[data-sim-start] input[name=duration]');
+        if(duration)HazzardControls.field(duration);
         const grid=host.querySelector('.sim-nav-filters');
         if(grid){
           const dialog=HazzardControls.sheet('Questions','sim-navigator',grid.closest('dialog'));
@@ -473,7 +475,7 @@ window.HazzardSimulation = (() => {
         }
         if(resultSurface)HazzardScreenResume.restoreSurface(host,resultSurface);
         if(wasTimed!==isTimed)requestAnimationFrame(()=>dispatchEvent(new Event('resize')));
-        for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:'Question image unavailable. Reconnect to download it.'}));};
+        for(const img of host.querySelectorAll('img'))img.onerror=()=>{img.replaceWith(Object.assign(document.createElement('p'),{textContent:HazzardHealth.trouble.questionImage}));};
         if(s?.status==='submitted'&&host.querySelector('.mcq-explanation')){
           const q=questions(s,all)[s.position],target=reviewTargetFor(q);
           linkifyReviewReferences(q,target);
@@ -489,7 +491,7 @@ window.HazzardSimulation = (() => {
           confirm.showModal();
         }
         tick();requestAnimationFrame(remember);
-      }catch(e){HazzardHealth.error('simulation render',e);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,'The exam simulation could not be shown. Reload the reader and try again.'))+'</p></div>';}
+      }catch(e){HazzardHealth.error('simulation render',e);host.innerHTML=HazzardStorage.recoveryHTML()+'<div class="mcq-page"><p role="alert">'+esc(HazzardHealth.plain(e,HazzardHealth.trouble.examOpen))+'</p></div>';}
     }
     function tick(){
       if(!controller.active)return;
@@ -505,12 +507,12 @@ window.HazzardSimulation = (() => {
     listen(host,'submit',async e=>{
        if(!e.target.matches('[data-sim-start]'))return;e.preventDefault();if(busy)return;busy=true;
        exitAttempt=confirmAttempt=null;delete host.dataset.exitTo;
-       try{const data=new FormData(e.target),minutes=Number(data.get('duration')),sitting=e.submitter?.value||data.get('sitting');if(!Number.isInteger(minutes)||minutes<1||minutes>1440)throw Error('Choose 1–1440 whole minutes.');await showSitting(sitting);const ids=basicIds(sitting),list=ids?questions({sitting,ids},all):all.filter(q=>q.kind==='past'&&q.t===sitting).sort((a,b)=>a.examNumber-b.examNumber);if(list.length!==sittingSize(sitting)||list.some((q,i)=>q.examNumber!==i+1))throw Error('This sitting does not have all '+sittingSize(sitting)+' official slots.');const v=read();if(v.session&&v.session.status!=='submitted')throw Error('Resume and submit your current simulation first.');
+       try{const data=new FormData(e.target),minutes=Number(data.get('duration')),sitting=e.submitter?.value||data.get('sitting');if(!Number.isInteger(minutes)||minutes<1||minutes>1440)throw Error(HazzardHealth.trouble.duration);await showSitting(sitting);const ids=basicIds(sitting),list=ids?questions({sitting,ids},all):all.filter(q=>q.kind==='past'&&q.t===sitting).sort((a,b)=>a.examNumber-b.examNumber);if(list.length!==sittingSize(sitting)||list.some((q,i)=>q.examNumber!==i+1))throw Error('This sitting does not have all '+sittingSize(sitting)+' official slots.');const v=read();if(v.session&&v.session.status!=='submitted')throw Error(HazzardHealth.trouble.examRunning);
          // v594 and earlier kept the only answered count in the active attempt.
          if(v.session&&Object.hasOwn(v.history,v.session.id))v.history[v.session.id].answered??=Object.keys(v.session.answers).length;
           const now=Date.now();v.session={id:crypto.randomUUID(),sitting,status:'running',startedAt:now,deadline:now+minutes*60000,ids:list.map(q=>q.id),answers:{},flags:[],position:0,at:now,commit:null};v.at=now;write(v);
           HazzardScreenResume.keep({hazzardSittingSetup:null,hazzardExamEntry:v.session.id});selectedSitting='';
-          setup=reviewing=gridOpen=false;gridFilter='all';resultPlace=null;error='';host.scrollTop=0;}catch(e){error=HazzardHealth.plain(e,'The exam could not start. Try again.');}finally{busy=false;render();}
+          setup=reviewing=gridOpen=false;gridFilter='all';resultPlace=null;error='';host.scrollTop=0;}catch(e){error=HazzardHealth.plain(e,HazzardHealth.trouble.examStart);}finally{busy=false;render();}
     });
     listen(host,'click',async e=>{
       const b=e.target.closest('button');if(!b||b.disabled||busy)return;const action=b.dataset.sim,y=host.scrollTop;
@@ -535,7 +537,7 @@ window.HazzardSimulation = (() => {
           const crossed=options[index]=!options[index];
           attempt.at=value.at=Math.max(Date.now(),value.at+1);write(value);
           HazzardMCQ.showCrossed(row,b,crossed);
-        }catch(e){refuse(e,'Crossed-out option could not be saved.');}
+        }catch(e){refuse(e,HazzardHealth.trouble.cross);}
         return;
       }
        if(b.dataset.simGridFilter){gridFilter=b.dataset.simGridFilter;render();host.scrollTop=y;host.querySelector('[data-sim-grid-filter="'+gridFilter+'"]')?.focus({preventScroll:true});return;}
@@ -623,7 +625,7 @@ window.HazzardSimulation = (() => {
            if(stem){stem.tabIndex=-1;stem.focus({preventScroll:true});}
          }
          if(action==='cancel')host.querySelector('[data-sim=submit]')?.focus({preventScroll:true});
-      }catch(e){refuse(e,'That did not work. Try again.');}finally{busy=false;}
+      }catch(e){refuse(e,HazzardHealth.trouble.retry);}finally{busy=false;}
     });
     listen(document,'keydown',e=>{
        if(!controller.active||e.defaultPrevented||host.hidden||!host.getClientRects().length||busy||document.querySelector('dialog[open]'))return;

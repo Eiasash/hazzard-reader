@@ -147,10 +147,6 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     bridge()?.paintFlashcardMarks(current.root);
     syncPointBadges(current.root);
   }
-  function regions(){
-    if(!current||!bridge())return [];
-    return indexedRegions(canonicalRoot(current.q),current.q).map(({option,ix})=>({...anchor(current.q,option,ix,0),text:ix.s}));
-  }
   function selection(range){
     if(!available()||!bridge())return null;
     if(!range){const sel=getSelection();if(!sel||sel.isCollapsed||sel.rangeCount!==1)return null;range=sel.getRangeAt(0);}
@@ -322,7 +318,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
   addEventListener('resume',resumeAnswerPaint);
   function edit(id,fields,original){
     const value=read(),mark=value.items[id];
-    if(!mark||mark.removed||mark.updatedAt!==original.updatedAt)throw Error('This highlight changed. Open it again.');
+    if(!mark||mark.removed||mark.updatedAt!==original.updatedAt)throw Error(HazzardHealth.trouble.changedHighlight);
     const before=(!fields||Object.hasOwn(fields,'colour')||Object.hasOwn(fields,'number'))?structuredClone(value.items):null;
     if(fields){
       const prevPts=Object.hasOwn(fields,'number')&&!fields.number&&mark.number?questionPoints(value):null;
@@ -362,7 +358,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
   }
   function restartAtOne(id,original){
     const value=read(),mark=value.items[id];
-    if(!mark||mark.removed||mark.updatedAt!==original.updatedAt)throw Error('This highlight changed. Open it again.');
+    if(!mark||mark.removed||mark.updatedAt!==original.updatedAt)throw Error(HazzardHealth.trouble.changedHighlight);
     const before=structuredClone(value.items);
     restartPointsFrom(questionPoints(value),id,'updatedAt');
     write(value);return undoAnswerChange(before,value);
@@ -373,7 +369,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
 
     return ()=>{
       const latest=read();
-      if(keys.some(key=>JSON.stringify(latest.items[key])!==JSON.stringify(value.items[key])))throw Error('Highlights changed. Undo is no longer available.');
+      if(keys.some(key=>JSON.stringify(latest.items[key])!==JSON.stringify(value.items[key])))throw Error(HazzardHealth.trouble.undoHighlight);
       for(const key of keys){
         latest.items[key]={...(before[key]||{...latest.items[key],removed:true}),updatedAt:Math.max(Date.now(),latest.items[key].updatedAt+1)};
       }
@@ -381,5 +377,5 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       window.HazzardDebug?.study?.changed(value.items,latest.items,keys);
     };
   }
-  return {available, regions, selection, saveSelection, eraseRange, attach, notebookItems, edit, restartAtOne};
+  return {selection, saveSelection, eraseRange, attach, notebookItems, edit, restartAtOne};
 };

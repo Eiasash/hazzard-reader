@@ -398,9 +398,6 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     return lines;
   }
-  function explanationText(q,order=optionOrder(q)){
-    return explanationLines(q,order).map(item=>item.line).join('\n');
-  }
   // Keep the displayed order of Hebrew option letters in an English sentence.
   // The rich text renderer may already have isolated the final letter with its period.
   function isolateAnswerLabels(p,text){
@@ -1186,9 +1183,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     bar.dataset.readerMetadata='explanation-flag';
     bar.dir='ltr';bar.lang='en';
     bar.innerHTML='<button type="button" aria-label="Flag this explanation">'+HazzardIcon('flag')+'<span>Flag</span></button>'+
-      '<input type="text" dir="auto" aria-label="What is off?" placeholder="What is off?" autocomplete="off" hidden>'+
+      '<input type="text" dir="auto" aria-label="What is off?" placeholder="What is off?" hidden>'+
       '<span role="alert" hidden></span>';
     const [button,input,error]=bar.children;
+    HazzardControls.field(input);
     input.maxLength=flags.noteLimit;
     function refresh(){
       const entry=flags.get(id),on=!!entry&&!entry.removed;
@@ -1208,10 +1206,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         refresh();
         if(restore)HazzardControls.offerUndo(async()=>{
           try{await restore();refreshFlags()}
-          catch{error.textContent='Could not restore the flag. Check the latest change.';error.hidden=false}
+          catch{error.textContent=HazzardHealth.trouble.flagUndo;error.hidden=false}
         },'Flag removed');
       }catch{
-        error.textContent='Flag change not saved. Check Backup in Settings and try again.';
+        error.textContent=HazzardHealth.trouble.flagSave;
         error.hidden=false;
       }
     }
@@ -1238,5 +1236,5 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
     mountExplanationFlag(section,q.id);
   }
-  return {rich, reviewHTML, stemHTML, questionImagesHTML, explanationText, summaryPassage, sourceLine, revealAnswerMark, answerOverview, explanationReviewHTML, explanationHTML, explanationSection, finishExplanation};
+  return {rich, reviewHTML, stemHTML, questionImagesHTML, sourceLine, revealAnswerMark, explanationSection, finishExplanation};
 };

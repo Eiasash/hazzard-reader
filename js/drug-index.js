@@ -17,9 +17,11 @@ window.HazzardDrugs = (() => {
     return node;
   };
   // The shared search terms read the medicines' lookup once, for this screen and for every search field.
+  const compareNames=new Intl.Collator('en',{sensitivity:'base'});
+  const byName=(a,b)=>compareNames.compare(a.displayName,b.displayName);
   function load() {
     return pending ||= HazzardSearchTerms.medicines().then(data=>({
-      entries:data.filter(entry=>entry.passages>0||entry.questions>0),
+      entries:data.filter(entry=>entry.passages>0||entry.questions>0).sort(byName),
       // An unlisted class can still contribute search names to its members.
       classAliases:new Map(data.filter(e=>e.kind==='class').map(e=>[HazzardSearchTerms.normalize(e.name),e.aliases.join(' ')]))
     })).catch(error => { pending = null; throw error; });
@@ -28,13 +30,13 @@ window.HazzardDrugs = (() => {
     const file=entry.detailFile;
     if(!buckets.has(file)){
       const request=fetch(file).then(response=>{
-        if(!response.ok)throw Object.assign(Error('Drug references unavailable. Reconnect and retry.'),{network:true});
-        return response.json().catch(error=>{throw Error('Drug references could not be read. Reload the reader and try again.',{cause:error});});
+        if(!response.ok)throw Object.assign(Error(HazzardHealth.trouble.references),{network:true});
+        return response.json().catch(error=>{throw Error(HazzardHealth.trouble.references,{cause:error});});
       }).catch(error=>{buckets.delete(file);throw error;});
       buckets.set(file,request);
     }
     const item=(await buckets.get(file))[entry.id];
-    if(!item)throw Error('Drug references unavailable.');
+    if(!item)throw Error(HazzardHealth.trouble.references);
     return item;
   }
   let titles;
@@ -87,7 +89,7 @@ window.HazzardDrugs = (() => {
     const titleHeading = copy.querySelector(':scope > h1');
     if (titleHeading) titleHeading.hidden = true;
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
-    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" autocomplete="off" placeholder="Medicine or class">' +
+    panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" placeholder="Medicine or class">' +
       '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
       '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>'+
       '<div class="drug-letter-rail" hidden><nav id="drugLetters" aria-label="Medicines A–Z"></nav><output class="drug-letter-bubble" aria-hidden="true" hidden></output></div>';
@@ -100,7 +102,7 @@ window.HazzardDrugs = (() => {
     let selectedKind = ['drug', 'class'].includes(params.get('drugKind')) ? params.get('drugKind') : 'all';
     function remember(id) {
       const url = new URL(location.href);
-      for (const [key, value] of [['drugSearch', input.value.trim()], ['drugKind', selectedKind === 'all' ? '' : selectedKind], ['drug', id || '']]) {
+      for (const [key, value] of [['drugSearch', input.value], ['drugKind', selectedKind === 'all' ? '' : selectedKind], ['drug', id || '']]) {
         if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
       }
       copy.dataset.drugRoute=routeKey(url.searchParams);
@@ -194,7 +196,7 @@ window.HazzardDrugs = (() => {
           }
           restorePosition(row,saved);
         }
-      }).catch(error=>{populatedRows.delete(row);rowPromises.delete(row);if(row.isConnected)body.textContent=HazzardHealth.plain(error,'Drug references could not be shown. Reload the reader and try again.');});
+      }).catch(error=>{populatedRows.delete(row);rowPromises.delete(row);if(row.isConnected)body.textContent=HazzardHealth.plain(error,HazzardHealth.trouble.references);});
       rowPromises.set(row,promise);
       return promise;
     }
@@ -333,12 +335,12 @@ window.HazzardDrugs = (() => {
           if(item.kind!=='drug')continue;
           if(item.class===entry.name||subNames.includes(item.class)||extraNames.includes(item.name))memberMap.set(item.id,item);
         }
-        const members=[...memberMap.values()].sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
+        const members=[...memberMap.values()].sort(byName);
         if(members.length){
           const panel=el('details','','drug-links'),list=el('ul');panel.open=true;
           panel.append(foldLabel('Drugs in this class · '+members.length,'pill'),list);
           for(const member of members){
-            const row=el('li'),link=el('a',member.name);
+            const row=el('li'),link=el('a',member.displayName);
             link.href='?chapter=drugs&drug='+encodeURIComponent(member.id);row.append(link);list.append(row);
           }
           body.append(panel);
@@ -400,13 +402,14 @@ window.HazzardDrugs = (() => {
     }
     function entryRow(entry,selected,query){
       const row = el('details', '', 'drug-entry'); row.id = 'drug-' + entry.id; row.dataset.drugId = entry.id;
-      const summary = el('summary'), name = el('strong', entry.name), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
+      const summary = el('summary'), name = el('strong', entry.displayName), meta = el('span', entry.kind === 'class' ? 'Drug class' : entry.class || (entry.bankOnly?'Question bank only':''), 'drug-class');
       name.dir='auto';meta.dir='auto';summary.append(name,meta);
       // The compact lookup already includes generic names, registered brands and combination names.
       // Keep the large references file for the moment the reader opens this medicine.
-      if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.name,entry.class].join(' ')),true)){
-        const exact=entry.aliases.find(name=>HazzardSearchTerms.normalize(name)===query.text);
-        const matched=exact?[exact]:entry.aliases.filter(name=>query.test(HazzardSearchTerms.prepare(name),true));
+      if(query.text&&entry.kind==='drug'&&!query.test(HazzardSearchTerms.prepare([entry.displayName,entry.class].join(' ')),true)){
+        const aliases=entry.displayName===entry.name?entry.aliases:[entry.name,...entry.aliases];
+        const exact=aliases.find(name=>HazzardSearchTerms.normalize(name)===query.text);
+        const matched=exact?[exact]:aliases.filter(name=>query.test(HazzardSearchTerms.prepare(name),true));
         if(matched.length){
           const label=el('small','Matched name: ','drug-brand-match');
           label.append(el('bdi',matched.join(' · ')));summary.append(label);
@@ -504,7 +507,7 @@ window.HazzardDrugs = (() => {
       // Build the search text once, only if the reader types a query.
       searchIndex=new Map(data.entries.map(e=>{
         const aliases=(e.class||'').split(' / ').map(name=>data.classAliases.get(HazzardSearchTerms.normalize(name))||'');
-        return [e.id,HazzardSearchTerms.prepare([e.name,e.class||'',...e.aliases,...aliases].join(' '))];
+        return [e.id,HazzardSearchTerms.prepare([e.displayName,e.displayName===e.name?'':e.name,e.class||'',...e.aliases,...aliases].join(' '))];
       }));
       return searchIndex;
     }
@@ -518,10 +521,18 @@ window.HazzardDrugs = (() => {
       const groups=new Map(),jumps=document.createDocumentFragment();
       batchFor.clear();
       for(const entry of matches){
-        const letter=initial(/^\d+-valent\s/i.test(entry.name)?entry.name.replace(/^\d+-valent\s+/i,''):entry.name);if(!groups.has(letter))groups.set(letter,[]);
+        const letter=initial(entry.displayName.replace(/^\d+-valent\s+/i,''));if(!groups.has(letter))groups.set(letter,[]);
         groups.get(letter).push(entry);
       }
+      // A short brand may be the first word of several combination
+      // products. Put the exact medicine first and retain the A–Z rail.
       const sortedLetters=[...groups.keys()].sort();
+      const exact=query.text&&HazzardSearchTerms.medicineMatch(input.value)?.id;
+      const leading=exact&&sortedLetters.find(letter=>groups.get(letter).some(e=>e.id===exact));
+      if(leading){
+        const group=groups.get(leading),at=group.findIndex(e=>e.id===exact);
+        if(at>0)group.unshift(...group.splice(at,1));
+      }
       for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
@@ -535,7 +546,8 @@ window.HazzardDrugs = (() => {
       const fragment=document.createDocumentFragment();
       const lazy=matches.length>48&&'oncontentvisibilityautostatechange' in results;
       let selected=null;
-      for(const letter of sortedLetters){
+      const displayOrder=leading?[leading,...sortedLetters.filter(letter=>letter!==leading)]:sortedLetters;
+      for(const letter of displayOrder){
         const heading=el('h2',letter,'drug-letter-heading');
         heading.id='drug-letter-'+letter;heading.tabIndex=-1;
         fragment.append(heading);
@@ -564,13 +576,13 @@ window.HazzardDrugs = (() => {
       if(selectedID){
         const target=batchFor.get(selectedID);
         if(target)prepareJump(target);
-        else status.textContent='This medicine could not be found in the list. '+status.textContent;
+        else status.textContent=HazzardHealth.trouble.medicineMissing+' '+status.textContent;
       }
       results.replaceChildren(fragment);
       if(selected&&!restoreDrug)requestAnimationFrame(()=>{if(selected.isConnected)selected.scrollIntoView({block:'start'});});
     }
     async function open(){
-      status.textContent='Loading drug index…';
+      status.textContent='Loading medicines…';
       try{
         data=await load();entriesById.clear();
         for(const entry of data.entries)entriesById.set(entry.id,entry);
@@ -582,8 +594,8 @@ window.HazzardDrugs = (() => {
         }
       }
       catch(error){
-        status.textContent=HazzardHealth.plain(error,'Drug index could not be loaded. Reload the reader and try again.');
-        const retry=el('button','Retry drug index');retry.onclick=open;results.replaceChildren(retry);
+        status.textContent=HazzardHealth.plain(error,HazzardHealth.trouble.medicines);
+        const retry=el('button','Retry');retry.onclick=open;results.replaceChildren(retry);
       }
     }
     function paintFilter(){for(const chip of kind.querySelectorAll('[data-kind]'))chip.setAttribute('aria-pressed',String(chip.dataset.kind===selectedKind));}
@@ -592,7 +604,7 @@ window.HazzardDrugs = (() => {
       if(!input.value.trim())filtered.clear();
       clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);
     };
-    input.addEventListener('keydown',event=>{if(event.key==='Enter')flushSearch();});
+    HazzardControls.field(input,flushSearch);
     paintFilter();
     copy._drugsRemember=rememberOpenDrug;
     copy._drugsFlush=flushSearch;

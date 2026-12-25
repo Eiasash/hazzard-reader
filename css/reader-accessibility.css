@@ -11,7 +11,8 @@
   }
   #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
   #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
-  :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button) {min-inline-size:var(--control-hit-width,44px)!important}
+  :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button,
+         .settings-exam-date button,.today-reset button,.question-topline>button) {min-inline-size:var(--control-hit-width,44px)!important}
   :where(#chapterHeader) {min-block-size:calc(46px + env(safe-area-inset-top,0px))!important}
   :where(.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
 }

@@ -249,6 +249,7 @@ def steps(page, url):
     go('?tab=chapters')
     page.locator('#chapterSearch').fill('Falls')
     page.locator('#chapterResults .search-source').first.wait_for()
+    page.wait_for_function("()=>{const s=document.querySelector('#chapterSearchStatus');return !s.hidden&&s.textContent.includes('matches')&&!s.textContent.includes('Searching')}")
     yield ('Search the reader',
            'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open the passage. Use the filters to search in the book, summaries, questions or tables.',
            420, [control('#chapterSearch')])

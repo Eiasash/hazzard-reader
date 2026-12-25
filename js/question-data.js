@@ -4,8 +4,8 @@ window.HazzardQuestionData = (() => {
   const chunks=new Map(), bodies=new Map();
   function unavailable(cause){
     return navigator.onLine===false
-      ? Object.assign(Error('Not saved offline yet. Reconnect and try again.',{cause}),{network:true})
-      : Error('Question data could not be loaded.',{cause});
+      ? Object.assign(Error(HazzardHealth.trouble.question,{cause}),{network:true})
+      : Error(HazzardHealth.trouble.question,{cause});
   }
   async function json(path,options){
     const early=window.HazzardEarlyFetch?.get(path);
@@ -223,7 +223,7 @@ window.HazzardQuestionData = (() => {
       if(!extra)searchTextPromise=null;
       return {map,partial:!extra};
     }).catch(e=>{searchTextPromise=null;throw e;}));
-    if(result.partial)report?.('Explanations unavailable. Reconnect and search again.');
+    if(result.partial)report?.(HazzardHealth.trouble.searchExplanation);
     return result.map;
   }
   async function full(){return hydrate(await catalog(),{requireAll:true});}

@@ -4,6 +4,21 @@
    brings its own texts. A chapter request is resolved against the actual chapter ID by each screen, independently of numbers
    in its prose. */
 window.HazzardSearchTerms = (() => {
+  // Fold spelling only for lookups. Keep the original glyphs and offsets for
+  // marks and links, including accents typed as a separate combining character.
+  const accents=/[\u00c0-\u024f\u0300-\u036f\u0591-\u05c7\u1e00-\u1eff]/;
+  const fold=value=>(accents.test(value)?value.normalize('NFD').replace(/\p{M}/gu,''):value).toLowerCase();
+  function originalRange(text,lower,at,length){
+    if(text.length===lower.length)return {at,length};
+    let from=0,end=0,pos=0;
+    for(const ch of text){
+      const n=fold(ch).length;
+      if(n&&pos>=at+length)break;
+      if(n&&pos===at)from=end;
+      end+=ch.length;pos+=n;
+    }
+    return {at:from,length:end-from};
+  }
   function normalize(value) {
     return String(value ?? '').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase()
       .replace(/[^\p{L}\p{N}]+/gu,' ').trim();
@@ -147,14 +162,17 @@ window.HazzardSearchTerms = (() => {
     const path='data/drug-lookup.json';
     const early=window.HazzardEarlyFetch?.get(path);window.HazzardEarlyFetch?.delete(path);
     return lookup=(early||fetch(path)).then(response => {
-      if (!response.ok) throw Object.assign(Error('Drug index unavailable. Reconnect and retry.'),{network:true});
-      return response.json().catch(error => { throw Error('The drug index could not be read. Reload the reader and try again.', {cause:error}); });
+      if (!response.ok) throw Object.assign(Error(HazzardHealth.trouble.medicines),{network:true});
+      return response.json().catch(error => { throw Error(HazzardHealth.trouble.medicines, {cause:error}); });
     }).then(columns=>{
       const fields=Object.entries(columns);
-      if(!columns.id?.length||fields.some(([,values])=>values.length!==columns.id.length))throw Error('Incomplete medicine index');
+      if(!columns.id?.length||fields.some(([,values])=>values.length!==columns.id.length))throw Error(HazzardHealth.trouble.medicines);
       const rows=columns.id.map((_,i)=>{
         const row={};
         for(const [key,values] of fields)if(values[i]!=null)row[key]=values[i];
+        // The local name leads in the directory. Keep the source spelling
+        // and stable IDs for evidence, classes and previously saved links.
+        row.displayName=row.name.replace(/\bacetaminophen\b/gi,(_,at)=>at?'paracetamol':'Paracetamol');
         return row;
       });
       shown=rows.filter(entry=>entry.kind==='drug'&&(entry.passages>0||entry.questions>0));
@@ -200,7 +218,7 @@ window.HazzardSearchTerms = (() => {
   }
   // A failed lookup leaves the typed places usable. The count tells the reader what is missing.
   function resultLine(line,problems=[]){
-    const extra=lookupFailed?[...problems,'Medicine names unavailable. Reconnect and search again.']:problems;
+    const extra=lookupFailed?[...problems,HazzardHealth.trouble.medicineNames]:problems;
     return [line,...new Set(extra)].filter(Boolean).join(' ');
   }
   const ready=()=>medicines().then(()=>true,()=>false);
@@ -209,6 +227,9 @@ window.HazzardSearchTerms = (() => {
   // only on request.
   async function medicine(text,slipped=false){
     await medicines();
+    return medicineMatch(text,slipped);
+  }
+  function medicineMatch(text,slipped=false){
     const wanted=normalize(named(text)?.term||text);
     if(wanted.length<3)return null;
     const packs=(ORDINARY.has(wanted)?strict:brands).get(wanted),near=i=>!wanted.includes(' ')&&[...firsts[i]].some(first=>slip(wanted,first));
@@ -218,7 +239,8 @@ window.HazzardSearchTerms = (() => {
       if(score>(best?.score||0))best={score,entry};
     });
     if(!best)return null;
-    return {id:best.entry.id,label:best.entry.name+(best.score===1e6?'':' ('+String(text).trim()+')')};
+    const label=best.entry.displayName;
+    return {id:best.entry.id,label:label+(normalize(label)===wanted?'':' ('+String(text).trim()+')')};
   }
 
   // A term to find in a text: as whole words; with the rest of its word when it is a beginning; a listed Hebrew name also
@@ -233,6 +255,8 @@ window.HazzardSearchTerms = (() => {
   // The medicine a typed brand stands for, as the texts print it. A brand of several medicines is their combination: the
   // ingredients together. One letter off, the nearest names and brands each give a guess, a brand as the brand itself does.
   function generics(wanted,slipped){
+    if(!slipped&&(wanted==='acetaminophen'||wanted==='paracetamol'))
+      return [term(wanted==='acetaminophen'?'paracetamol':'acetaminophen',{guess:'name'})];
     if(wanted.length<3||!shown.length||own.has(wanted)||ORDINARY.has(wanted))return [];
     if(slipped){
       if(wanted.includes(' '))return [];
@@ -408,7 +432,7 @@ window.HazzardSearchTerms = (() => {
     // letters and digits. Dotted capital I expands when lower-cased, so leave it to the full matcher.
     const leads=probes.map(probe=>probe.split(' ',1)[0]);
     const quick=leads.length&&leads.every(word=>/^[a-z0-9\u05d0-\u05ea]{1,80}$/.test(word))
-      ?new RegExp(leads.join('|')+'|\u0130','iu'):null;
+      ?new RegExp(leads.join('|')+'|'+accents.source,'iu'):null;
     const possible=text=>!quick||quick.test(text);
     const fragment=plain.length===1?term(literal):null;
     // Where a text matches, as whole words and in this order: the typed phrase; a certain other name for all of it; every
@@ -416,7 +440,13 @@ window.HazzardSearchTerms = (() => {
     // only on request, when nothing matches whole.
     function match(text,title=false,partial=true){
       if(!text||!first||!possible(text))return null;
-      const lower=text.toLowerCase();
+      const lower=fold(text);
+      if(lower.length!==text.length){
+        const hit=match(lower,title,partial);
+        if(!hit)return null;
+        const {at,length}=originalRange(text,lower,hit.at,hit.length);
+        return {...hit,at,length,term:text.slice(at,at+length)};
+      }
       if(!probes.some(probe=>lower.includes(probe)))return null;
       const whole=needle=>occurrence(lower,text,needle,false);
       const other=needle=>{
@@ -555,7 +585,7 @@ window.HazzardSearchTerms = (() => {
   function compile(value) {
     const query=prepare(value);
     const chapter=query.text.match(/^(?:ch(?:apter)?|\u05e4\u05e8\u05e7)\s*(\d{1,3})$/u)?.[1]??null;
-    const literal=String(value ?? '').trim().replace(/\s+/g,' ').toLowerCase();
+    const literal=fold(String(value ?? '').trim().replace(/\s+/g,' '));
     return understood({...query,chapter:chapter?String(Number(chapter)):null,literal,plain:literal?literal.split(' '):[],named:named(literal)},null);
   }
   // The rows a list of questions shows for a typed search, best first: rows found by another name follow the rows that hold
@@ -564,5 +594,5 @@ window.HazzardSearchTerms = (() => {
     const typed=ranked.some(row=>row.rank<=2);
     return ranked.filter(row=>!typed||row.rank<3).sort((a,b)=>a.rank-b.rank);
   }
-  return {normalize,prepare,compile,pick,named,medicines,medicine,ready,resultLine};
+  return {fold,originalRange,normalize,prepare,compile,pick,named,medicines,medicine,medicineMatch,ready,resultLine};
 })();

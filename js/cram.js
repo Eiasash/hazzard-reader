@@ -143,7 +143,7 @@ window.HazzardCram = (() => {
       body.append(HazzardMemoryAids.render(r.study, r.aids, false));
       box.append(summary, body); slot.append(box); parts.push(...body.querySelectorAll('section.memory-aid'));
     }
-    if (!parts.length) { slot.innerHTML = '<p class="meta">This section could not load. Reconnect and open again.</p>'; return; }
+    if (!parts.length) { slot.innerHTML = '<p class="meta">'+HazzardHealth.trouble.keyNumbers+'</p>'; return; }
     abbreviate(parts, r.id);
     slot.insertAdjacentHTML('beforeend', '<p><a data-standalone-link href="' + chapterLink(r.id) + '">Open chapter summary</a></p>');
   }
@@ -168,7 +168,7 @@ window.HazzardCram = (() => {
       if (!(await load())) return null;
     } catch {
       const message = document.createElement('p'); message.setAttribute('role', 'alert');
-      message.textContent = 'Memory hooks could not load.';
+      message.textContent = HazzardHealth.trouble.hooks;
       const retry = document.createElement('button'); retry.type = 'button'; retry.textContent = 'Retry';
       retry.onclick = () => load().then(found => { if (!found) panel.remove(); }).catch(() => {});
       body.replaceChildren(message, retry);
@@ -184,7 +184,7 @@ window.HazzardCram = (() => {
     const [lawRes,numRes,aidRes,manifestRes]=await Promise.allSettled([lawCards(),keyNumbers(),HazzardMemoryAids.load(),manifest()]);
     if (mine !== ticket) return;
     if ([numRes, aidRes, manifestRes].some(result => result.status !== 'fulfilled')) {
-      body.textContent='Chapter summaries could not load. Reconnect and open again.';return;
+      body.textContent=HazzardHealth.trouble.summaries;return;
     }
     const numbers = numRes.value, aids = aidRes.value.chapters || {}, law = lawRes.status === 'fulfilled' ? lawRes.value : null;
     const listed = new Set([...numbers.keys(), ...Object.keys(aids).filter(k => /^\d+s$/.test(k) && aids[k].length).map(k => k.slice(0, -1))]);

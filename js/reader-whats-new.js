@@ -49,8 +49,8 @@
         section.className = 'release-entry';
         heading.textContent = release.version + (release.date ? ' · ' + release.date.split('-').reverse().join('.') : '');
         section.append(heading, ul);
-        for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change.replace(/\b(?:Official sittings|Mock builder|Study today|Start today|Daily review|Question bank|Updated questions|Last-week cram|Statistics|Memory aids|Full chapter|Book text)\b/gi, old => ({
-            'official sittings':'Past exams','mock builder':'Create a test','study today':'Today','start today':'Today','daily review':'Today','question bank':'Questions','updated questions':'Changed questions','last-week cram':'Key numbers','statistics':'Progress','memory aids':'Memory hooks','full chapter':'Book','book text':'Book'
+        for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change.replace(/\b(?:Exam simulation|Mock builder|Start today|Daily review|Question bank|Last-week cram|Statistics|Memory aids|Full chapter|Book text)\b/gi, old => ({
+            'exam simulation':'Full past papers','mock builder':'Create a test','start today':'Today','daily review':'Today','question bank':'Questions','last-week cram':'Key numbers','statistics':'Progress','memory aids':'Memory hooks','full chapter':'Book','book text':'Book'
           })[old.toLowerCase()]); HazzardChapterLabel.references(li); ul.append(li); }
         const isNew = lastSeenIndex>=0 ? index<lastSeenIndex : releaseNumber(release.version)>lastSeen;
         (index===0||isNew ? fragment : earlier).append(section);
@@ -58,7 +58,7 @@
       if(earlier.childElementCount>1)fragment.append(earlier);
       list.replaceChildren(fragment); releases = data.releases; renderedVersion = releases[0].version; markVisible();
     } catch {
-      list.textContent = 'Release notes could not be loaded. ';
+      list.textContent = HazzardHealth.trouble.releases+' ';
       const retry = document.createElement('button'); retry.textContent = 'Try again'; retry.onclick = show; list.append(retry);
     } finally { loading = false; }
   }
