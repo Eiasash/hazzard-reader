@@ -927,7 +927,7 @@ function disclosureBaseKey(d){
     const sec=d.closest('section[id],article[id]');
     if(sec?.id)return 'ls:'+sec.id;
   }
-  const printGuide=d.matches('.edition-note,.read-editorial-notes,.book-section-notes,[data-reading-extra=quirks]');
+  const printGuide=d.matches('.edition-note,.read-editorial-notes,.book-section-notes,[data-reading-extra=quirks],[data-reading-extra=hams],.reading-sources');
   const cls=[...d.classList].filter(c=>!c.startsWith('is-')&&!(printGuide&&c==='reading-guide')).sort().join('.');
   const sum=(d.querySelector(':scope > summary')?.textContent||'').replace(/\s+/g,' ').trim().slice(0,48);
   return sum?('dt:'+cls+':'+sum):null;

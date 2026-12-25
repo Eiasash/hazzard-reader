@@ -324,11 +324,12 @@ function offerMarkUndo(action,message,insideEditor=false,stroke=null){
   (insideEditor?readingTools.editor:document.body).append(undoToast);
   undoToast.querySelector('[role=status]').textContent=message;
   undoAction=action;undoToast.hidden=false;
-  if(stroke&&!insideEditor){
+  if(!insideEditor){
     const box=undoToast.getBoundingClientRect();
     const footer=document.querySelector('#mcqViewport:not([hidden]) > :is(.mcq-actions,.sim-actions)');
     const bottom=Math.min($('#appTabs').getBoundingClientRect().top,footer?.getBoundingClientRect().top??Infinity);
-    if(stroke.top<box.bottom+4&&stroke.bottom>box.top&&bottom-box.height>stroke.bottom+10){
+    // Above the bottom tabs, off the lines being read. At the top only when the mark itself is down there.
+    if(!stroke||stroke.bottom<bottom-box.height-10){
       undoToast.dataset.place='bottom';
       undoToast.style.setProperty('--undo-floor',(innerHeight-bottom)+'px');
     }

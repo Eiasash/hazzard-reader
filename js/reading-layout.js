@@ -295,7 +295,6 @@ window.HazzardReading = (() => {
         }
       }
       for(const badge of [node,...node.querySelectorAll('.exam-evidence')]){
-        if(badge.hasAttribute('data-teaching-case'))continue;
         const ids=HazzardEvidence.badgeEntries(badge);
         if(!ids?.length||lesson&&!article)continue;
         for(const [id] of ids)exams.set(id,'');
@@ -503,6 +502,8 @@ window.HazzardReading = (() => {
       }
       if(el.id==='hams-8e'||!he&&(HazzardStudyPage.israelHeading(el)||/^(?:israeli? context|in israel)/i.test(text))){
         const d=foldRun(el,'reading-extra');d.dataset.readingExtra=el.id==='hams-8e'?'hams':'israel';late.push(d);
+        // A second book beside the chapter: closed until asked for.
+        if(el.id==='hams-8e')d.classList.add('reading-guide');
       }else if(/^(?:book quirks|quirks (?:in|of) the book|הערות לספר)/iu.test(text)){
         const d=foldRun(el,'reading-extra');d.classList.add('reading-guide');d.dataset.readingExtra='quirks';late.push(d);
       }
@@ -684,7 +685,7 @@ window.HazzardReading = (() => {
     for(const block of [...copy.children]){
       if(block.matches('h1,h2'))finishExams();
       for(const marker of [block,...block.querySelectorAll('.exam-evidence,.section-practice')]){
-        if(marker.matches('.exam-evidence:not([data-teaching-case])')){
+        if(marker.matches('.exam-evidence')){
           for(const [id] of HazzardEvidence.badgeEntries(marker)||[])entries.set(id,'');
           marker.classList.add('reading-tested-former');
         }
@@ -819,6 +820,7 @@ window.HazzardReading = (() => {
       .filter(fold=>!fold.closest('[hidden]'));
     const references=sourceFooter(pages,new Map(),false);
     const final=references.querySelector('details')||disclosure('Sources','reading-sources');
+    final.classList.add('reading-guide'); // starts closed, like every note about the text
     final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';
     if(copy.dataset.readingArranged)final.dataset.readingFullOnly='1';
     const seen=new Set(),hams={pages:new Map(),locators:new Set(),cited:false};

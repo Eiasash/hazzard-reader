@@ -500,7 +500,6 @@ window.HazzardEvidence = (() => {
               }
             }
           }
-          badge.dataset.teachingCase='';
         }
         if(spot.name)badge.dataset.printedObject=spot.name;
         for(const id of spot.anchors.slice(1)){
