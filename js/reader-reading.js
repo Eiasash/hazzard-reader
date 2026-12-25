@@ -1152,6 +1152,25 @@ function showNotebookArrival(parts,snippet=''){
   return true;
 }
 
+function openPairedNotebookMark(parts,markId){
+  const table=parts.map(node=>node.closest('table.visual-grid'))
+    .find(grid=>grid?.closest('.reading-table-frame[hidden]')?._pairedControl);
+  const control=table?.closest('.reading-table-frame[hidden]')?._pairedControl;
+  if(!control||!host.media)return false;
+  revealReading(control,{block:'center',inline:'nearest'});
+  const href=location.href;
+  // The route finishes its own viewer handling before opening this saved mark.
+  router.settled().then(()=>{
+    if(location.href!==href||!table.isConnected)return;
+    const parent=new URL(href);
+    parent.hash='';
+    // Back returns to the Summary action without replaying the mark arrival.
+    router.commitUI(parent,history.state||{},true);
+    host.media.showTable(table,markId);
+  });
+  return true;
+}
+
 function openNotebookBookmark(place){
   const unit=place.snippet?placeUnit(place,true):host.unitMap.get(place.unit);
   // Older chapter bookmarks can refer to the original edition label. Reveal
@@ -1324,8 +1343,10 @@ async function landAtSource(url,state,back,snap,reload){
     done=true;
   }
   else if(h.startsWith('hl-')&&(!url.searchParams.has('cardSource')||url.searchParams.get('cardSource').startsWith('hl:'))){
-    const savedParts=unitParts(h.slice(3)),cardId=url.searchParams.get('cardSource');
-    if(savedParts.length)done=showNotebookArrival(savedParts);
+    const markId=h.slice(3),savedParts=unitParts(markId),cardId=url.searchParams.get('cardSource');
+    if(savedParts.length){
+      done=(!url.searchParams.has('table')&&openPairedNotebookMark(savedParts,markId))||showNotebookArrival(savedParts);
+    }
     if(!done&&cardId){
       done=true;
       try{

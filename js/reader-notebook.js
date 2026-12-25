@@ -184,7 +184,22 @@ window.HazzardCreateNotebook=reader=>{
     HazzardChapterContent.formatReadEndMatter(root,ch);
     await HazzardMemoryAids.decorate(root,ch);
     HazzardStudyPage.mount(root,ch);
-    return notebookPlacements(root,units,items);
+    const placed=notebookPlacements(root,units,items);
+    if(!/^\d+s$/.test(ch))return placed;
+    const missing=items.filter(item=>placed.get(item.id)?.unplaced&&item.view!=='revision'&&item.readingLayout!=='quick');
+    if(!missing.length)return placed;
+    // The print table behind a Summary action is materialized only when the
+    // reader mounts. Check those same printed words before filing an old mark.
+    const paired=await HazzardTables.pairedSummaryText(root,ch);
+    if(!paired)return placed;
+    const index=bookTextIndex(paired);
+    for(const item of missing){
+      const hit=resolveRangeInIndex(item,index,ch);
+      if(!hit||index.s.slice(hit.start,hit.end)!==compact(item.text))continue;
+      placed.set(item.id,{start:hit.start,context:displayContext(item,passage(index,hit.start,hit.end),items),
+        heading:sectionTitle(paired,index,hit.start)});
+    }
+    return placed;
   }
   function notebookSource(ch,item={}){
     if(item.view==='revision'||item.readingLayout==='quick')return 'Revision';

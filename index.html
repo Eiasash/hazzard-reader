@@ -492,7 +492,7 @@ p{margin:0 0 var(--s4)}
 .reading-copy ul{padding-inline-start:var(--s6);margin-block:0 var(--s4)}
 .reading-copy li+li{margin-block-start:var(--s2)}
 .reading-copy [lang="he"]{font-family:var(--ui);line-height:1.65}
-.reading-copy [data-marked]{color:var(--hl-ink);background:var(--mark-colour,var(--hl-yellow));border-radius:var(--s1);box-decoration-break:clone;-webkit-box-decoration-break:clone}.marking .reading-copy [data-unit]{cursor:pointer}.reading-copy :is(svg,img)[data-marked]{outline:var(--line-width) solid var(--accent)}
+.reading-copy [data-marked],#tableViewer [data-marked]{color:var(--hl-ink);background:var(--mark-colour,var(--hl-yellow));border-radius:var(--s1);box-decoration-break:clone;-webkit-box-decoration-break:clone}.marking .reading-copy [data-unit]{cursor:pointer}.reading-copy :is(svg,img)[data-marked],#tableViewer :is(svg,img)[data-marked]{outline:var(--line-width) solid var(--accent)}
 [dir=rtl] code{unicode-bidi:isolate}
 .table-wrap{overflow:auto;overscroll-behavior-inline:contain;border-block:var(--line-width) solid var(--rule);margin-block:var(--s4);scrollbar-color:var(--control) var(--soft)}
 table{border-collapse:collapse;inline-size:100%;font-size:var(--body);line-height:1.5;overflow-wrap:normal;word-break:normal;hyphens:none}
@@ -649,15 +649,15 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 
 /* The saved green colour is displayed as an underline. */
 .marking [data-unit] {-webkit-tap-highlight-color:transparent}
-#copy [data-marked="green"], .mcq-explanation [data-answer-highlight][data-marked="green"] {
+#copy [data-marked="green"], #tableViewer [data-marked="green"], .mcq-explanation [data-answer-highlight][data-marked="green"] {
   text-decoration:underline 2px var(--underline-red);
   text-underline-offset:.18em;
 }
-.reading-copy [data-marked="green"],.mcq-explanation .hl-range[data-marked="green"] {
+.reading-copy [data-marked="green"],#tableViewer [data-marked="green"],.mcq-explanation .hl-range[data-marked="green"] {
   background:transparent;
   color:inherit;
 }
-.reading-copy :is(svg,img)[data-marked="green"] {
+.reading-copy :is(svg,img)[data-marked="green"],#tableViewer :is(svg,img)[data-marked="green"] {
   outline:none;
   box-shadow:0 2px var(--underline-red);
 }
