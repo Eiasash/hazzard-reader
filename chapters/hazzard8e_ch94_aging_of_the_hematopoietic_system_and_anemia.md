@@ -62,8 +62,6 @@ Myeloid malignancies, such as acute myeloid leukemia (AML) and myelodysplastic s
 
 Intriguingly, all three of these genes are key players in epigenetic remodeling of chromatin in HSC, which will be explored later in this chapter.
 
-> Current practice (not the book): The 5th-edition WHO classification (2022) formally defines clonal hematopoiesis of indeterminate potential (CHIP) as somatic myeloid malignancy–associated gene mutations at a variant allele fraction (VAF) ≥2% (≥4% for X-linked genes in males) without a hematologic disorder or unexplained cytopenia, and clonal cytopenia of undetermined significance (CCUS) as CHIP coexisting with persistent unexplained cytopenia not meeting MDS criteria. — Khoury et al., Leukemia 2022.
-
 ### Myeloid Skewing and Impaired Lymphopoiesis
 
 Aging is associated with immune remodeling and dysfunction, affecting both innate and adaptive immunity, a phenomenon that is known as immunosenescence. The effects of age on adaptive immunity include lymphopenia with declines in B-cells and naïve T-cells, but expansion of inhibitory regulatory (Tregs) and terminally differentiated, senescent T-cells. These cellular imbalances result in impaired responses to immunization and increased susceptibility to new infections; increased rates of autoimmune disorders; and increased risk of reactivation by chronic, latent infections. Innate immune changes are more complex and less well studied; they involve multiple myeloid cell lines including monocytes, macrophages, and neutrophils.
@@ -178,8 +176,6 @@ The prevalence of different causes of anemia varies in different studies. <span 
 
 <span id="ch94-workup"></span>Initial work-up for anemia in older adults includes a complete blood count with differential, reticulocyte count, ferritin, iron studies, creatinine, vitamin B12, red blood cell folate, thyroid function test, and liver function test. These tests help clinicians rule out the most common causes of anemia, including iron deficiency, nutritional deficiency, and chronic kidney disease. If the above tests are nonrevealing, further work-ups such as EPO level, copper, zinc, C-reactive protein, lactate dehydrogenase, haptoglobin, and serum electrophoresis could be pursued to rule out more rare causes. At last, if a hematological malignancy is suspected, bone marrow aspiration and biopsy are mandatory to exclude disorders such as MDS or leukemia.
 
-> Current practice (not the book): A serum ferritin cutoff of <30 ng/mL (<30 µg/L) is the usual diagnostic threshold for iron deficiency (with <45 ng/mL [<45 µg/L] used as a higher-sensitivity cutoff in anemic adults rather than <15 ng/mL, and 45–70 µg/L in older adults; <100 ng/mL or transferrin saturation <20% in chronic inflammation, heart failure, or CKD), and new iron-deficiency anemia in older men and postmenopausal women warrants bidirectional gastrointestinal endoscopy to exclude malignancy. — IMA Iron Deficiency Guideline, 2025; Harrison 22e, pp. 765, 769; AGA IDA Guideline, 2020; KDIGO 2026.
-
 ### Management of Anemia in Older Adults
 
 <span id="ch94-quality"></span>Treatment for anemia should be “age-adjusted” with recognition of potential side effects and impact on the quality of life. For frail patients, even a weekly clinic visit for injection could be burdensome and significantly affect their quality of life.
@@ -188,11 +184,9 @@ In patients with iron deficiency anemia, oral iron substitution would be suffici
 
 Erythropoiesis-stimulating agents (ESAs) are analogs of EPO and widely used in end-stage renal disease–related anemia and patients with MDS with moderate to severe anemia. Data on application of ESAs in other causes of anemia including UAE are limited.
 
-> Current practice (not the book): In CKD, correct iron deficiency (in nondialysis CKD, start iron if ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%) and reversible causes including infection before initiating an ESA; start ESAs at hemoglobin ≤9.0–10.0 g/dL in dialysis CKD and individualized 8.5–10.0 g/dL in most nondialysis CKD, targeting strictly <11.5 g/dL (<115 g/L) to avoid stroke, cardiovascular events, and thrombosis. In ESA-naive, transfusion-dependent lower-risk MDS, luspatercept achieved higher ≥12-week transfusion independence with ≥1.5 g/dL hemoglobin rise than epoetin alfa (59% vs 31%) and is a first-line option. — KDIGO Anemia in CKD Guideline, 2026; COMMANDS Trial, Lancet 2023.
-
 Blood transfusion is the most effective treatment for acute symptomatic anemia. <span id="ch94-transfusion"></span>For the transfusion threshold, we generally use the cutoff hemoglobin level recommended by the AABB—7 g/dL for the general population and 8 g/dL for patients with symptoms of end-organ ischemia. However, older anemic patients should always be transfused with the recognition of comorbidities. Transfusion threshold and frequency may differ based on many factors and should be evaluated on a case-by-case basis. <span id="ch94-chronic-transfusion"></span>For example, in a patient with chronic hemolytic anemia who is otherwise asymptomatic from a baseline hemoglobin of 6 g/dL, aiming a higher hemoglobin goal of 7 g/dL would only increase the frequency of transfusion without improving quality of life.
 
-> Current practice (not the book): For hemodynamically stable hospitalized adults, the 2023 AABB international guideline recommends a restrictive transfusion threshold of <7 g/dL (also conditionally <7 g/dL in hematologic/oncologic disorders), with optional thresholds of <7.5 g/dL in cardiac surgery and <8 g/dL in orthopedic surgery or preexisting cardiovascular disease. For hospitalized patients with acute myocardial infarction, the 2025 AABB guideline conditionally suggests a liberal strategy when hemoglobin is <10 g/dL (low-certainty evidence), incorporating clinical context and volume-overload mitigation. — Carson et al., JAMA 2023; Pagano et al., Ann Intern Med 2025.
+> Current practice (not the book): Exam: transfuse at hemoglobin 7 g/dL, or at 8 g/dL with symptoms of end-organ ischemia. Now: in acute myocardial infarction, below 10 g/dL — Pagano et al., Ann Intern Med 2025.
 
 ## CONCLUSION
 
