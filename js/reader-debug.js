@@ -207,16 +207,33 @@
       const words=action==='add'?item?.text?.match(/\S+/gu)?.length:null;
       u.mark({h:section(node),...place,c:item?.colour,words,[action]:1});
     }
+    // Undo, an erase stroke and a merge report after the old DOM ranges have
+    // disappeared. Remember only their printed location in this page, never
+    // passing a mark key or a quotation to the counters.
+    const places=new Map();
+    function placeOf(id,ch,tab,readDOM=true){
+      if(!ch||!id)return {};
+      const key=ch+'/'+id;
+      if(readDOM){
+        const h=section(one('#copy [data-mark-key="'+CSS.escape(id)+'"]'));
+        if(h){
+          places.delete(key);
+          places.set(key,{ch,tab,h});
+          if(places.size>256)places.delete(places.keys().next().value);
+        }
+      }
+      return places.get(key)||{ch,tab};
+    }
+    function markPlace(id){
+      return view.read?placeOf(id,...view.read.split('/')):{};
+    }
     // The existing undo records are constructed only after successful writes.
     // A single stroke may span several regions or replace an earlier range.
     function changed(before,after,keys){
       for(const id of keys||new Set([...Object.keys(before),...Object.keys(after)])){
         const a=before[id],b=after[id];
-        if(!a?.removed&&a&&(!b||b.removed))mark('remove',a);
-        else if(b&&!b.removed&&(!a||a.removed||a.text!==b.text)){
-          const node=view.read?one('#copy [data-mark-key="'+CSS.escape(id)+'"]'):null;
-          mark('add',b,node);
-        }
+        if(a&&!a.removed&&(!b||b.removed))mark('remove',a,null,markPlace(id));
+        else if(b&&!b.removed&&(!a||a.removed||a.text!==b.text))mark('add',b,null,markPlace(id));
       }
     }
     function bookChanges(changes){
@@ -224,8 +241,9 @@
     }
     function removed(r){
       if(r.kind==='reading'){
-        const t=tab(r.ch,r.item.view);
-        mark('remove',r.item,null,{ch:book(r.ch),tab:r.displaySource==='Revision'?'Revision':t,h:r.unplaced?null:printed(r.heading)});
+        const t=r.displaySource==='Revision'?'Revision':tab(r.ch,r.item.view);
+        const place=placeOf(r.id,book(r.ch),t,false);
+        mark('remove',r.item,null,{...place,h:place.h||(r.unplaced?null:printed(r.heading))});
       }
       if(r.kind==='answer')mark('remove',r.item,null,{ch:book(r.ch),tab:'Questions',topic:Number.isInteger(r.topic)?String(r.topic):null});
     }
@@ -252,9 +270,11 @@
     function card(id,page,personal){
       opened(id,'card',personal?null:/^\d{1,4}(?:[-–]\d{1,4})?$/.test(page)?'p. '+page:null);
     }
-    function note(item,id){mark('note',item,view.read?one('#copy [data-mark-key="'+CSS.escape(id)+'"]'):null)}
+    function note(item,id){mark('note',item,null,markPlace(id))}
     function tap(el,name){
       if(!el)return;
+      // Capture pre-existing marks too, before the reader deletes or edits one.
+      if(view.read&&el.id==='markDelete')markPlace(one('#highlightEditor select')?.value);
       if(el.matches('summary')&&!el.parentElement.open){
         if(name==='toggle table'){
           const label=el.querySelector('.reading-table-subject')?.cloneNode(true);

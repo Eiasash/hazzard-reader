@@ -493,14 +493,17 @@
         const [report,usage]=await Promise.all([capture(),safely(usageReport)]);
         describe(report.records);showWeek(table,usage);
         const json=serialize(report,usage);
-        pre.textContent=JSON.stringify(JSON.parse(json),null,2);
+        // Laying out months of daily rows can block Back long after the file is ready.
+        const preview=JSON.parse(json);
+        delete preview.usage;
+        pre.textContent=JSON.stringify(preview,null,2);
         if(action==='copy'){
-          try{await navigator.clipboard.writeText(json);status.textContent='Copied.'}
-          catch{area.hidden=false;area.value=json;area.select();status.textContent='Select and copy the diagnostics below.'}
+          try{await navigator.clipboard.writeText(json);status.textContent='Copied. Usage details are in the copy.'}
+          catch{area.hidden=false;area.value=json;area.select();status.textContent='Select and copy the diagnostics below, including usage details.'}
         }else{
           const url=URL.createObjectURL(new Blob([json],{type:'application/json'})),a=document.createElement('a');
           a.href=url;a.download='hazzard-debug-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';a.click();
-          setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='Diagnostics downloaded.';
+          setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='Diagnostics downloaded. Usage details are in the file.';
         }
       }catch{status.textContent='Diagnostics could not be prepared. Try again.'}finally{busy=false}
     });
