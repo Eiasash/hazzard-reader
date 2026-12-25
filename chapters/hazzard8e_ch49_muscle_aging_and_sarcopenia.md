@@ -112,7 +112,7 @@ In recent years, measures and estimations of muscle mass have gradually lost cre
 
 The AWGS (whose first definition was identical to the EWGSOP with distinct cutoff points for Asian populations) also published an updated version in 2020, where case-finding is also the first diagnostic step, albeit the algorithm, instruments or suspicion depend on the clinical setting (community vs other care settings). In specialized settings, muscle strength would be the first measure, followed by physical performance and muscle mass. However, this definition still requires impairments in either muscle mass and function to define sarcopenia, and in both to consider it severe.
 
-> Current practice (not the book): AWGS 2019 defines sarcopenia as low muscle mass plus low muscle strength and/or low physical performance (severe: all three); the AWGS 2025 update requires concurrent low muscle mass and low muscle strength and treats physical performance as an outcome — Chen et al., J Am Med Dir Assoc 2020; Chen et al., Nat Aging 2025.
+> Current practice (not the book): Exam: the Asian definition (AWGS) needs low muscle mass plus low strength or low performance. Now: low mass plus low strength; poor performance is an outcome, not a criterion — Chen et al., Nat Aging, 2025.
 
 Finally, the FNIH group, now named Sarcopenia Definition and Outcomes Consortium (SDOC), recently published an international expert panel position on 13 statements on the putative components of a sarcopenia definition. They confirmed by new analyses of available epidemiologic databases that low muscle strength is associated with physical performance (slowness) and that both low grip strength and low gait speed independently predict falls, self-reported mobility limitation, hip fractures, and mortality in community-dwelling older adults. On the other hand, they found again that lean mass measured by DXA was not associated with incident adverse health-related outcomes in community-dwelling older adults with or without adjustment for body size. This group recommends that low grip strength and usual gait speed should be included in the definition of sarcopenia, while low muscle mass (measured by DXA) should not be included. The evolution of definitions of sarcopenia is depicted in Figure 49-2.
 
@@ -132,8 +132,6 @@ Low physical activity and sedentariness are usually considered risk factors for 
 
 Obesity and sarcopenia are also related, in a construct named sarcopenic obesity. Patients with sarcopenic obesity have high adiposity and low lean mass. However, this condition is still ill defined, as some patients may have adequate muscle mass (compared with standard population measures) but have muscle strength that is unable to move an increased total body mass. There is an initiative under the auspice of ESPEN to propose a definition of sarcopenic obesity that may advance the field, expected to be released in 2022.
 
-> Current practice (not the book): ESPEN and EASO defined sarcopenic obesity in 2022 as the co-existence of excess adiposity and sarcopenia: skeletal muscle function is assessed first, and excess adiposity with low skeletal muscle mass on body composition confirms the diagnosis — Donini et al., Clin Nutr 2022.
-
 Sarcopenia is associated with many adverse health consequences. Many studies have confirmed that mortality is 3 to 4 times higher in sarcopenic compared with non-sarcopenic persons with otherwise similar health conditions, and the impact of sarcopenia on mortality may be even higher in persons older than 80 years. Sarcopenia is also associated with a much higher risk of physical and cognitive frailty, functional decline, and disability. The risk of falls and fractures is also slightly increased in sarcopenia, although evidence about this association is not yet unequivocal. Sarcopenia also seems to increase the risk of hospitalization, readmission, and impaired health-related quality of life, whether assessed by general instruments or disease-specific instruments. Whether sarcopenia increases the risk of nursing home admission or global health care costs remains to be elucidated.
 
 ## PATHOPHYSIOLOGY
@@ -151,8 +149,6 @@ Finally, the relation between bones and muscles is currently being explored. Bot
 ## DIAGNOSIS OF SARCOPENIA IN CLINICAL PRACTICE
 
 Awaiting a global consensus on the definition of sarcopenia, clinicians will probably opt to choose one of the most recent definitions and use it in their practice. The diagnosis of sarcopenia using any modern definition is relatively straightforward and requires measurement of a combination of muscle mass, muscle strength, and physical performance. All definitions use at least two of these three, suggesting different cutoff points depending on the measure used and the population.
-
-> Current practice (not the book): the Global Leadership Initiative in Sarcopenia published a global conceptual definition in 2024 (components: muscle mass, muscle strength and muscle-specific strength; impaired physical performance an outcome); an operational definition with cut-offs is still to follow — Kirk et al., Age Ageing 2024.
 
 ![Table 49-3](hazzard8e_ch49_table-49-3_p734.webp)
 
@@ -288,8 +284,6 @@ Trials to date have been performed mostly with hormones. Combined estrogen–pro
 <a id="p738"></a>**[p. 738]**
 
 (< 200–300 ng/dL), but physical function does not seem to improve, and this drug is not devoid of side effects. In more recent trials, the initial interest in selective androgen receptor modulators (SARMs, which may be used in women as well as men) from small phase I and II trials has not been followed by convincing results from larger studies. Pioglitazone and angiotensin-converting enzyme inhibitors have also been explored with negative results.
-
-> Current practice (not the book): in randomized trials of healthy older men with low or low-normal testosterone, testosterone gave greater gains than placebo in lean body mass, grip strength and self-reported physical function (Harrison 22e, p3117); in TRAVERSE it was noninferior to placebo for major adverse cardiac events in hypogonadal men aged 45–80, with more atrial fibrillation, acute kidney injury and pulmonary embolism — Lincoff et al., N Engl J Med 2023.
 
 Myostatin is a myokine, a growth factor that inhibits muscle cell growth. There is evidence that myostatin inhibition may be able to increase muscle mass, consistent with the recognition that myostatin acts as a brake on muscle differentiation, hypertrophy, and protein synthesis. A phase II proof of concept trial reported that a myostatin antibody was associated with increased muscle mass and improvement in some measures of physical performance in older, weak patients with a history of falling (but not diagnosed sarcopenia). Bimagrumab has been shown to increase muscle mass and reduce adiposity in diabetic patients, but again the effects on muscle function and physical performance seem to be limited. Myostatin inhibitor research seems to be evolving to explore changes in body composition and moving away from muscle function.
 
