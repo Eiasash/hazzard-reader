@@ -106,7 +106,7 @@ In two studies, 41% of symptomatic severe AS patients >70 years and 33% >75 year
 A mid-systolic murmur of grade 3 or more, or another suspicious murmur: order an echocardiogram.
 Severe AS with angina, syncope, or heart failure (p. 1150)?
 yes: Do cardiac catheterization before the valve is replaced, to look for coronary disease. Replace the valve, by SAVR or TAVR, if the patient has at least 1 year to live. BAV only palliates, or serves as a bridge.
-no: Replace the valve also when the ejection fraction is below 50%. Do the same when the patient is having other heart surgery anyway. Otherwise consider an exercise test to make sure that there are no symptoms. Never do it in a patient with symptoms. Repeat the echocardiogram once or twice a year in severe AS, every 1 to 2 years in moderate and every 3 to 5 years in mild AS.
+no: Replace the valve also when the ejection fraction is below 50%. Do the same when the patient is having other heart surgery anyway. Otherwise consider an exercise test, under supervision, to make sure that there are no symptoms. Never do it in a patient with symptoms. Repeat the echocardiogram once or twice a year in severe AS, every 1 to 2 years in moderate and every 3 to 5 years in mild AS.
 ```
 
 **Aortic stenosis progression and prognosis timeline**
