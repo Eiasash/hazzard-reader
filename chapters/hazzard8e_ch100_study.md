@@ -182,6 +182,8 @@ All lipid-lowering agents except bile acid sequestrants (resins) and plant stero
 - **CK-based severity ladder:** **statin myalgia** (5%–10%, **normal CK**) → **statin myositis** (~1%, **elevated CK**) → **rhabdomyolysis** (~0.1%, **markedly elevated CK**).
 - **Stop threshold:** **discontinue the statin if CK exceeds 10× the upper limit of normal (ULN)**; self-limited myopathy typically resolves within 2–3 months after stopping (also check hypothyroidism, fibrates, and cytochrome P450 3A4 [CYP3A4] inhibitors).
 
+> Current practice (not the book): Exam: adding coenzyme Q10 is an option for statin muscle symptoms. Now: coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
+
 Multiple host, drug, and genetic factors raise statin myopathy risk:
 - **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
 - **Drug and dietary risks:** higher dose, lipophilicity, grapefruit juice, fibrates, and CYP3A4 inhibitors. Key CYP3A4 inhibitors include amiodarone, cyclosporine, human immunodeficiency virus (HIV) protease inhibitors, erythromycin, and clarithromycin.
@@ -260,7 +262,7 @@ The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilat
 
 ### Treatment and tapering
 
-Hazzard recommends the lowest effective prednisone-equivalent dose between **12.5 and 25 mg/day**; in most patients, start only after a specialist has confirmed the diagnosis<span class="study-source-link"> (EULAR, 2025)</span>. Expect improvement by 2 weeks and near-complete response by 4 weeks; poor response requires reconsidering the diagnosis. Taper to 10 mg/day within 4 to 8 weeks, such as 2.5 mg every 2 to 4 weeks. Then taper by 1 mg every 4 weeks while remission holds; a course takes at least 12 to 18 months.
+Hazzard recommends the lowest effective prednisone-equivalent dose between **12.5 and 25 mg/day**; in most patients, start only after a specialist has confirmed the diagnosis<span class="study-source-link"> (EULAR, 2025)</span>. Expect improvement by 2 weeks and near-complete response by 4 weeks; poor response requires reconsidering the diagnosis. Taper to 10 mg/day within 4 to 8 weeks, such as 2.5 mg every 2 to 4 weeks. Then taper by 1 mg every 4 weeks while remission holds; a course takes at least 12 to 18 months. Isolated PMR starts at prednisone 10–20 mg/day<span class="study-source-link"> [Harrison Ch. 375]</span>.
 
 About 75% stop glucocorticoids by 2 years, while 25% relapse and 10% to 30% require prolonged therapy. Some patients need chronic low doses up to 5 mg/day. Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients, and screen for GCA symptoms at every visit.
 
@@ -396,7 +398,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 | 32% | Immune checkpoint inhibitor myositis with concomitant myocarditis | — |
 | 6%–10% (90% statin >50 yr) | Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR) necrotizing myopathy among inflammatory myopathies; screen it and seronegative cases for cancer | — |
 | 5%–10% | Anti-signal recognition particle (anti-SRP) necrotizing myopathy (high CK, dysphagia); screen all for myocarditis | — |
-| 12.5–25 mg/day | Initial PMR prednisone; response by 2–4 wk; course ≥12–18 mo | — |
+| 12.5–25 mg/day | Initial PMR prednisone. Improvement by 2 wk, nearly complete by 4 wk. Course ≥12–18 mo. Isolated PMR: 10–20 mg/day<span class="study-source-link"> [Harrison Ch. 375]</span>. | — |
 | 15%–20% / 40%–60% | GCA occurs in PMR / PMR occurs in GCA (presenting in 25%) | — |
 | ≥20 mg/day | Prednisone dose at which to consider *Pneumocystis jirovecii* prophylaxis in GCA | — |
 
@@ -478,7 +480,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 <details class="study-self-check" data-check-key="100s:recall-4"><summary>How do the timing and the starting dose of glucocorticoids differ between suspected PMR and suspected GCA?</summary>
 
-<strong>Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened</strong>. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. (<a href="?chapter=100#p1601">pp. 1601, 1605</a>)
+<strong>Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened</strong>. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. Isolated PMR starts at prednisone 10–20 mg/day (Harrison). (<a href="?chapter=100#p1601">pp. 1601, 1605</a>)
 
 </details>
 

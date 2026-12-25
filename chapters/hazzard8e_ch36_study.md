@@ -260,7 +260,7 @@ SCC is the predominant primary type, preceded by vaginal intraepithelial neoplas
 
 Two-thirds of lesions arise in the upper vagina and are initially asymptomatic, though induration may be palpable. Presenting symptoms include bleeding, discharge, pain, or urinary and rectal complaints. Survival drops sharply beyond stage II.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a>; NICE guideline NG23 (2024, recs 1.5.5, 1.5.10, 1.5.11); NAMS 2022 GSM position statement</p>
+<p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a>; NICE guideline NG23 (2024, recs 1.5.5, 1.5.10, 1.5.11); NAMS 2020 GSM position statement</p>
 
 ## The cervix
 

@@ -427,7 +427,7 @@ Table 30-14 (p. 434): what to check, and how often, in a patient on total parent
 | 1.5–2.0 kcal/mL | Oral nutritional supplements given between meals | — |
 | ≥ 75 yr | Hospitalized malnourished age group where supplements may reduce mortality | — |
 | 600–800 IU/day vitamin D | 600 international units (IU) (≤ 70 yr); 800 IU (> 70 yr) | — |
-| 1000–1200 mg/day calcium | Daily target; upper limit 2000 mg/day (> 50 yr) | — |
+| 1000–1200 mg calcium | Daily target. Upper limit 2000 mg/day (> 50 yr). Osteoporosis: 1,200–1,500 mg/day<span class="study-source-link"> [Ch. 51]</span> | — |
 | Vitamin B12 < 200 pg/mL | Exclude B12 deficiency before giving folate alone | — |
 | Nasal tube < 30 d; gastrostomy > 4 wk | Enteral access duration threshold | — |
 | 10–30 mL/h | Starting enteral infusion rate | — |

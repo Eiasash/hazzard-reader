@@ -1,10 +1,10 @@
-# Required syllabus - geriatrics subspecialty exam 2026
+# Required syllabus - geriatrics exams 2026
 
-Official required literature list for the Israeli Medical Association (IMA) Scientific Council Stage A Geriatrics examination (document P005-2026).
+Official required literature lists for the Israeli Medical Association (IMA) Scientific Council Stage A Geriatrics examinations: P006-2026 is the subspecialty syllabus and P005-2026 is the basic-track syllabus. They are identical except that P005-2026 adds 59 Harrison chapters.
 
 <div dir="rtl" lang="he">
 
-## ספרות מחייבת לבחינת שלב א' – גריאטריה (P005-2026)
+## ספרות מחייבת לבחינות שלב א' בגריאטריה (P006-2026 התמחות-על · P005-2026 התמחות בסיס)
 
 - ספר הלימוד Hazzard's Geriatric Medicine and Gerontology מהדורה 8 – לא כולל פרקים 2-6, פרק 34, פרק 62.
 - ספר הלימוד Harrison's Principles of Internal Medicine מהדורה 22 – פרקים נבחרים לפי פירוט.
@@ -55,9 +55,11 @@ Official required literature list for the Israeli Medical Association (IMA) Scie
 5. Dementia Prevention and Treatment A Narrative Review : JAMA Internal Medicine
 6. Age-Related Hearing Loss : New England Journal of Medicine
 
+</div>
+
 <div dir="rtl" lang="he">
 
-## פרקים מהריסון במבחן למתמחים בהתמחות בסיס (תוספת לשאר הספרות)
+## Basic track only — פרקים מהריסון במבחן למתמחים בהתמחות בסיס (P005-2026, תוספת לשאר הספרות)
 
 </div>
 

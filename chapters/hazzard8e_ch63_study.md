@@ -111,7 +111,7 @@ ALS combines progressive **upper and lower motor neuron** loss (weakness, atroph
 
 About **50%** develop FTLD cognitive/behavioral symptoms (and ~15% of FTLD develops ALS), and up to **45%** develop **pseudobulbar affect** (uncontrolled laughing or crying; dextromethorphan-quinidine is approved for it where available).
 
-**Riluzole** extends survival and delays the need for ventilation, and intrathecal **tofersen** is approved for ALS with an *SOD1* mutation<span class="study-source-link"> (Harrison 22e, p. 3524, 2025)</span>; otherwise care is multidisciplinary (physical and respiratory therapy, social work) for symptoms and quality of life: **noninvasive ventilation** eases respiratory symptoms and can prolong life, and **gastrostomy**, best placed early, restores nutrition and hydration when swallowing fails. **50% survive 3 years** (respiratory failure is the usual cause of death).
+**Riluzole** extends survival and delays the need for ventilation, and intrathecal **tofersen** is offered as first-line therapy for ALS with a pathogenic *SOD1* mutation<span class="study-source-link"> (European Academy of Neurology, 2024; Harrison 22e, p. 3524, 2025)</span>; otherwise care is multidisciplinary (physical and respiratory therapy, social work) for symptoms and quality of life: **noninvasive ventilation** eases respiratory symptoms and can prolong life, and **gastrostomy**, best placed early, restores nutrition and hydration when swallowing fails. **50% survive 3 years** (respiratory failure is the usual cause of death).
 
 <p class="section-sources">Sources: <a href="?chapter=63#p991">Hazzard p. 991</a>; <a href="?chapter=60#p932">Ch. 60, p. 932</a>; NICE motor neurone disease guideline NG42, 2016 (recommendations 1.11, 1.15); Harrison 22e, p. 3524</p>
 
@@ -167,7 +167,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Probable dementia with Lewy bodies (DLB) & 1-yr rule | Dementia + ≥2 core (or 1 core + ≥1 suggestive; text includes REM sleep behavior disorder [RBD] as core); Parkinson disease dementia (PDD) >1 yr after Parkinson disease (PD) (~30% of PD), DLB precedes/coincides | [p. 981](?chapter=63#p981), [p. 984](?chapter=63#p984) · 2025, 2022 |
-| RBD & DLB MMSE swings | RBD: 85% DLB, up to 60% multiple system atrophy (MSA), 15% PD; DLB Mini-Mental State Examination (MMSE) swings up to 50% day-to-day, drops 4–5 pts/y (Alzheimer disease ~3/y) | [p. 983](?chapter=63#p983), [p. 984](?chapter=63#p984) · 2025, 2023 |
+| RBD & DLB MMSE swings | RBD: 85% DLB, up to 60% multiple system atrophy (MSA), 15% PD. DLB Mini-Mental State Examination (MMSE) swings up to 50% day-to-day. Drops 4–5 pts/y (Alzheimer disease ~3/y). Ham's: 30%–50% PD. DLB 50%–80%, MSA 80%–95% | <span class="study-source-link"><a href="?chapter=63#p983">p. 983</a>, <a href="?chapter=63#p984">p. 984</a>; Ham's p. 367</span> · <span class="exam-chip">2025, 2023</span> |
 | MSA orthostasis & split | Criteria: 30 mm Hg systolic drop (practice: 20 systolic / 10 diastolic, blunted heart-rate rise); 80% parkinsonian (MSA-P), ~20% cerebellar (MSA-C); ~1/3 early levodopa response | [p. 985](?chapter=63#p985), [p. 986](?chapter=63#p986) · 2024, 2023, 2020 |
 | Frontotemporal lobar degeneration (FTLD) & tau isoforms | Behavioral variant frontotemporal dementia (bvFTD) >50% of frontotemporal dementia (most common <60 y; possible 3/6); ~half tau (Pick 3-repeat; progressive supranuclear palsy and corticobasal degeneration 4-repeat), ~half TAR DNA-binding protein 43 (TDP-43), <10% fused in sarcoma (FUS) | [p. 982](?chapter=63#p982), [p. 987](?chapter=63#p987), [p. 990](?chapter=63#p990) · 2024 |
 | Postconcussive syndrome (PCS), head injury & amyotrophic lateral sclerosis (ALS) | PCS 30%–80% (severity does not directly correlate); concussion Glasgow Coma Scale 13–15, loss of consciousness <30 min, post-traumatic amnesia <24 h; ALS 50% 3-yr survival | [p. 991](?chapter=63#p991), [p. 994](?chapter=63#p994), [p. 995](?chapter=63#p995) · 2024 |
@@ -242,7 +242,7 @@ Falls dominate late-life traumatic brain injury (TBI); anticoagulant/antiplatele
 
 <details class="study-self-check" data-check-key="63s:recall-3"><summary>What percentage of DLB, PD, and MSA patients develop REM sleep behavior disorder (RBD)?</summary>
 
-<strong>85% DLB, 15% PD, and 60% MSA</strong> develop RBD, because it is uncommon in dementias lacking α-synuclein pathology. (<a href="?chapter=63#p983">p. 983</a>)
+<strong>85% DLB, 15% PD, and 60% MSA</strong> develop RBD, because it is uncommon in dementias lacking α-synuclein pathology. Ham's cites 30%–50% in PD. It cites 50%–80% in DLB and 80%–95% in MSA. (<a href="?chapter=63#p983">p. 983</a>)
 
 </details>
 

@@ -251,7 +251,7 @@ About **10%** of ED syncope patients suffer a serious outcome within 7 to 30 day
 Watch for **drug-induced QT prolongation** causing torsades de pointes when QT-prolonging drugs combine. Direct oral anticoagulants such as rivaroxaban do not prolong the QT interval. High-risk QT-prolonging culprits include six common medication groups:
 
 - Amiodarone, fluoroquinolones (such as levofloxacin), and macrolides
-- Antipsychotics, tricyclic antidepressants, and citalopram or escitalopram (over age 65, maximum 20 mg/day citalopram and 10 mg/day escitalopram — Medicines and Healthcare products Regulatory Agency, 2011)
+- Antipsychotics, tricyclic antidepressants, and citalopram or escitalopram (over age 65, maximum 20 mg/day citalopram and 10 mg/day escitalopram<span class="study-source-link"> — MHRA, 2011; Israeli leaflets, 2021</span>). Exam cap applies above age 60<span class="study-source-link"> [Ch. 60]</span>.
 
 **Syncope workup and hospital admission flow**
 
@@ -288,7 +288,7 @@ Check for diplopia, dysarthria, facial paresthesia (vertebrobasilar ischemia), p
 
 Non-suppressible vertical nystagmus points to central lesions. Suppressible horizontal-rotatory nystagmus suggests peripheral vestibular disease. Remember that a normal head CT does not exclude a posterior-circulation stroke.
 
-In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>. Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>. For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge (current guidance: neck extended about 20 degrees — American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017).
+In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>. Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>. For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge and neck extended about 20 degrees<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
 
 ![Figure 45-1: The Dix-Hallpike maneuver for posterior-canal BPPV (p. 674)](hazzard8e_ch45_figure45-1.webp)
 
@@ -348,7 +348,7 @@ Reserve medications for disabling orthostatic or postprandial hypotension that p
 
 | Medication | Typical dose | Clinical caveats |
 | --- | --- | --- |
-| Midodrine | 2.5 to 10 mg three times daily | Approved for OH; last dose 3 to 4 hours before bed (current guidance) |
+| Midodrine | 2.5 to 10 mg three times daily | Approved for OH; last dose 3 to 4 hours before bed |
 | Droxidopa | 100 to 600 mg three times daily | Norepinephrine precursor; not approved in Israel or Europe; monitor supine hypertension |
 | Fludrocortisone | 0.1 to 0.5 mg/day | Volume expander; monitor supine hypertension and hypokalemia |
 | Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
@@ -359,7 +359,7 @@ Reserve medications for disabling orthostatic or postprandial hypotension that p
 
 ### Carotid sinus syndrome and cardiac syncope
 
-For symptomatic cardioinhibitory CSS, **dual-chamber pacing** is the treatment of choice and abolishes syncope in 85% to 90% of patients. Current guidance targets adults over 40 with severe, unpredictable syncope (European Society of Cardiology, 2018); vasodepressor drops may persist. Midodrine helped in one small vasodepressor CSS trial, while surgery is reserved for refractory cases.
+For symptomatic cardioinhibitory CSS, **dual-chamber pacing** is the treatment of choice and abolishes syncope in 85% to 90% of patients. Pacing targets adults over 40 with severe, unpredictable syncope<span class="study-source-link"> (European Society of Cardiology, 2018)</span>; vasodepressor drops may persist. Midodrine helped in one small vasodepressor CSS trial, while surgery is reserved for refractory cases.
 
 Pacing is the treatment of choice for symptomatic AV block and sick sinus syndrome and may be appropriate even in frail older adults if it can prevent falls or syncope. Empirical pacing may help unexplained syncope with **bifascicular block**, especially when supine, exertional, or unheralded.
 
@@ -859,13 +859,13 @@ Past-exam questions linked to this chapter (9):
 
 <details class="study-self-check" data-check-key="45s:recall-14"><summary>What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?</summary>
 
-<strong>45° head turn</strong> hanging below the table edge [<a href="?chapter=45#p673">p. 673</a>]. Current guidance adds ~20° neck extension (AAO-HNS BPPV guideline, not the book). Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [<a href="?chapter=45#p673">pp. 673–674</a>]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.
+<strong>45° head turn</strong> hanging below the table edge [<a href="?chapter=45#p673">p. 673</a>]. Now: add ~20° neck extension. Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [<a href="?chapter=45#p673">pp. 673–674</a>]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.
 
 </details>
 
-<details class="study-self-check" data-check-key="45s:recall-15"><summary>What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?</summary>
+<details class="study-self-check" data-check-key="45s:recall-15"><summary>What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what does current practice change in BPPV management?</summary>
 
-<strong>Withdraw culprit OH drugs first</strong>; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [<a href="?chapter=45#p675">p. 675</a>]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [<a href="?chapter=45#p675">p. 675</a>]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.
+<strong>Withdraw culprit OH drugs first</strong>; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [<a href="?chapter=45#p675">p. 675</a>]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [<a href="?chapter=45#p675">p. 675</a>]. Now: avoid routine postprocedural restrictions and routine vestibular suppressants in BPPV.
 
 </details>
 

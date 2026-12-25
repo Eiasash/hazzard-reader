@@ -305,9 +305,7 @@ M, myelosuppression; N + V, nausea and vomiting.
 
 *[sic — the paclitaxel row lists mucositis twice, once as "MS (rare)"; Harrison 22e, p563, lists mucositis]*
 
-> **Current clinical distinction — Alkylating agents, Table 89-4.** Cyclophosphamide can cause cystitis as well as marrow suppression, nausea and vomiting.
-
-> **Current clinical distinction — HER2-targeted therapy, Table 89-4.** Trastuzumab can cause cardiomyopathy and infusion reactions.
+*[sic — Table 89-4 omits hemorrhagic cystitis under cyclophosphamide; Harrison 22e, p508]*
 
 Older patients with metastatic disease, whose general health is otherwise satisfactory, display response and toxicity profiles to chemotherapy similar to those of their younger counterparts. Most cytotoxic drugs are metabolized in the liver with only a select few dependent on renal excretion (methotrexate, carboplatin, and cisplatin); major liver dysfunction probably is required to alter drug metabolism significantly. Chemotherapy-related myelosuppression is more common in older patients due to diminished bone marrow reserve with aging; nausea and vomiting are seen less frequently than they are in younger patients. Of importance,
 

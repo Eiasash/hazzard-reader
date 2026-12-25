@@ -493,7 +493,7 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 <details class="study-self-check" data-check-key="89s:recall-11"><summary>Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?</summary>
 
-<strong>Planned treatment >3 months (4 points) and anthracycline (1 point)</strong> contribute alongside falls. The falls item counts falls in the last 6 months. One or more (≥1) adds 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [<a href="?chapter=89#p1403">p. 1403</a>]
+<strong>Planned treatment >3 months (4 points) and ≥1 fall in the last 6 months (4 points)</strong> carry the highest weights, while planned anthracycline adds 1 point. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [<a href="?chapter=89#p1403">p. 1403</a>]
 
 </details>
 

@@ -446,7 +446,7 @@ Mortality did not differ significantly in any comparison. Combined therapy still
 
 A **pre-endoscopic PPI** (omeprazole or pantoprazole 80 mg IV bolus, then 8 mg/hour) reduces the need for endoscopic therapy but does not improve final clinical outcomes. Erythromycin 250 mg IV, given 30–90 minutes before endoscopy, improves the view<span class="study-source-link"> (Harrison 22e, p. 319, 2025)</span>. Give continuous IV PPI for 72 hours after hemostasis of active bleeding, a visible vessel, or an adherent clot.
 
-A meta-analysis showed similar rebleeding, surgery, and mortality rates with oral and IV PPIs. Oral or intermittent doses, such as 40 mg 2–4 times a day for 3 days after the IV bolus, are therefore a cheaper alternative to the infusion<span class="study-source-link"> (Harrison 22e, p. 317, 2025)</span>. However, acid suppression never replaces endoscopic control of active bleeding.
+A meta-analysis showed similar rebleeding, surgery, and mortality rates with oral and IV PPIs. Oral or intermittent doses, such as 40 mg 2–4 times a day for 3 days after the IV bolus, are therefore a cheaper alternative to the infusion<span class="study-source-link"> (Harrison 22e, p. 317, 2025)</span>. After 3 days of high-dose PPI, continue twice-daily oral PPI through 2 weeks after index endoscopy<span class="study-source-link"> (ACG, 2021)</span>. However, acid suppression never replaces endoscopic control of active bleeding.
 
 Manage rebleeding after initial hemostasis with repeat endoscopic therapy. Persistent or recurrent bleeding requires surgery or interventional radiology.
 

@@ -474,7 +474,7 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
 
 **דמוגרפיה של מטופלי דיאליזה מבוגרים וגישה וסקולרית בישראל.** למעלה ממחצית מאוכלוסיית מטופלי ההמודיאליזה הכרונית בישראל מבוגרים מגיל **68 שנים**.
 
-In an Israeli single-center analysis of **612** vascular accesses (196 in patients >75 years, mean age 80.5 ± 4.3), advanced age did **not** independently increase primary access failure (`OR 1.5`, `p = 0.648`), whereas a radiocephalic arteriovenous fistula site carried a higher primary failure risk (`OR 3.5`), and **8%** of patients aged >75 died before their access was used — underscoring individualized access planning ([J Vasc Access, 2024](https://pubmed.ncbi.nlm.nih.gov/35791072/)).
+בניתוח ממרכז ישראלי יחיד נכללו **612** גישות וסקולריות, מהן 196 במטופלים בני >75 שנים. הגיל הממוצע בקבוצת בני >75 היה **80.5 ± 4.3 שנים**. גיל מבוגר **לא** השפיע על שיעור הכישלון הראשוני של הגישה (`OR 1.5`, `p = 0.648`), בעוד פיסטולה עורקית־ורידית רדיוצפלית נשאה סיכון גבוה יותר לכישלון ראשוני (`OR 3.5`). **8%** מהמטופלים בני >75 נפטרו לפני השימוש בגישה, ממצא התומך בתכנון אישי של הגישה הווסקולרית<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access, 2024</a>)</span>.
 
 לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו <span class="study-source-link">[פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context)</span>.
 

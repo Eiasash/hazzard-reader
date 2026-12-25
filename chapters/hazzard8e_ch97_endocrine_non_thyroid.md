@@ -294,6 +294,17 @@ Once the diagnosis of hypogonadism is confirmed whether organic or functional an
 
 ![Table 97-5](hazzard8e_ch97_table97-5_p1534.webp)
 
+**Table 97-5 - Common causes of functional hypogonadism in older men due to potentially reversible suppression of gonadotropins and testosterone**
+
+| |
+|---|
+| Obesity |
+| Medications (opioids, glucocorticoids, megestrol) |
+| Hyperprolactinemia (usually drug-induced) |
+| Malnutrition, energy deficit (energy intake < expenditure) |
+| Chronic systemic illness (eg, malignancy) |
+| Organ failure (lung, heart, liver, kidney failure) |
+
 In many instances however, the cause of functional hypogonadism might not be treatable (eg, older patients taking opioids for chronic pain or morbidly obese older men who have failed attempts to lose weight and are not candidates for bariatric surgery). Older men with severe clinical and biochemical testosterone deficiency due to organic hypogonadism should be referred to an endocrinologist for further evaluation and management.
 
 Contraindications to testosterone treatment are active prostate cancer and breast cancer, as these malignancies might be stimulated by testosterone and its active metabolite, estradiol, respectively. Testosterone should be used with caution in older patients with an abnormal digital rectal examination or prostate-specific antigen (PSA) greater than 4.0 ng/mL, hematocrit greater than 50, untreated obstructive sleep apnea, severe lower urinary tract symptoms (LUTS), for example, International Prostate Symptom Score (IPSS) greater than 19, uncontrolled heart failure, myocardial infarction or stroke within the last 6 months, and thrombophilia.

@@ -397,7 +397,7 @@ In severe illness or high MDRO risk, continue intravenous therapy until suscepti
 
 Choose the empiric drug by severity of illness, earlier urine cultures, and recent antibiotic use<span class="study-source-link"> (IDSA, 2025)</span>. A late-generation cephalosporin, piperacillin-tazobactam, or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier resistant culture<span class="study-source-link"> (IDSA, 2025; Harrison 22e, p. 1094, 2025)</span>.
 
-> Current practice (not the book): Exam: complicated UTI is treated for 7 to 14 days with TMP-SMX and 10 to 14 days with an oral beta-lactam or bacteremia. Now: 7 days for all of these once the patient improves. <span class="study-source-link">— IDSA, 2025</span>
+> Current practice (not the book): Exam: complicated UTI is treated for 7 to 14 days with TMP-SMX and 10 to 14 days with an oral beta-lactam or bacteremia. Now: 5 to 7 days of a fluoroquinolone or 7 days of a non-fluoroquinolone once improving, keeping 10 to 14 days if acute bacterial prostatitis is suspected. <span class="study-source-link">— IDSA, 2025</span>
 
 **Complicated UTI initial therapy and step-down**
 
