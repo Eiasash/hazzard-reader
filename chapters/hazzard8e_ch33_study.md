@@ -33,9 +33,7 @@ Visually impaired older adults face communication barriers and complete fewer pr
 - Higher post-discharge costs
 - Lower satisfaction with care
 
-Most visually impaired older adults still retain **useful vision**. Early detection and timely low-vision rehabilitation reduce disability and depression.
-
-> **Current practice (not the book):** The 2024 *Lancet* Commission added uncorrected visual impairment as a modifiable dementia risk (relative risk 1.47). In one cohort, cataract extraction was associated with lower dementia risk (hazard ratio 0.71) — Livingston et al., *Lancet* Commission, 2024.
+Most visually impaired older adults still retain **useful vision**. Early detection and timely low-vision rehabilitation reduce disability and depression. Correct vision loss where possible, with new spectacles or cataract surgery: uncorrected vision loss is also a modifiable risk factor for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a>; Livingston et al. 2024 (Lancet Commission)</p>
 
@@ -81,9 +79,7 @@ Healthy aging alters focus, contrast sensitivity, glare recovery, adaptation, co
 
 Bifocals and varifocals place near-vision power in the lower visual field. As add power increases with age, that segment blurs steps, curbs, stairs, and pets.
 
-Multifocal wearers are **twice as likely** to fall as single-focus wearers (adjusted odds ratio 2.29). Trips over outdoor step edges are especially common. Chin-tucking to look over the segment also worsens postural instability. Evaluate fall-prone older adults for separate near and distance glasses.
-
-> **Current practice (not the book):** In VISIBLE (*n*=606), single-vision distance glasses did not reduce falls overall, but cut falls by 40% in regular outdoor walkers (pre-planned subgroup). The incidence rate ratio was 0.60, but outdoor falls rose in people with little outdoor activity — Haran et al., BMJ 2010.
+Multifocal wearers are **twice as likely** to fall as single-focus wearers (adjusted odds ratio 2.29). Trips over outdoor step edges are especially common. Chin-tucking to look over the segment also worsens postural instability. Evaluate fall-prone older adults for separate near and distance glasses. Single-vision distance glasses, given with counseling, cut falls by 40% in people who are regularly active outdoors<span class="study-source-link"> (Hazzard p. 639)</span>. They increased outdoor falls in people who seldom go out, so do not switch those patients<span class="study-source-link"> (Haran et al., BMJ, 2010)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a>; Lord et al. 2002 (odds ratio); Haran et al. 2010 (VISIBLE)</p>
 
@@ -101,7 +97,7 @@ Ocular disease accounts for most chronic vision loss in older adults. Four prima
 
 AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas, and dense central scotomas. Patients lose acuity, contrast sensitivity, and color vision. Print reading, depth perception, and facial recognition become difficult, often causing social withdrawal.
 
-With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation. They may not be aware that a scotoma is present.
+With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation, and they may not be aware that a scotoma is present. In intermediate AMD, the antioxidant supplement should contain lutein and zeaxanthin instead of beta-carotene, which nearly doubled the risk of lung cancer<span class="study-source-link"> (AREDS2 report 28, 2022)</span>.
 
 In diabetic retinopathy, macular edema blurs foveal vision. Retinal hemorrhages and laser photocoagulation create scattered central, midperipheral, and peripheral scotomas. Retinal detachment can cause larger areas of field loss if not reattached, and diabetic retinopathy can progress to total blindness.
 
@@ -134,9 +130,7 @@ Brain injury also causes higher-order cortical deficits beyond field cuts. These
 
 Undetected visual deficits often make patients fail visual cognitive or motor tests. Those failures can mask their true rehabilitation potential.
 
-> **Current practice (not the book):** Age-Related Eye Disease Study 2 (AREDS2) uses lutein/zeaxanthin over beta-carotene for intermediate AMD. Faricimab and aflibercept 8 mg allow 12–16 week wet AMD dosing. Complement inhibitors slow geographic atrophy without visual gain — AREDS2 report 28, 2022; TENAYA and LUCERNE trials, 2022; PULSAR trial, 2024; OAKS and DERBY trials, 2023; GATHER2 trial, 2023.
-
-<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA/LUCERNE 2022; PULSAR 2024; OAKS/DERBY and GATHER2 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022)</p>
 
 ## Geriatrician's role, referral criteria, and assessments
 
@@ -164,7 +158,7 @@ yes: Ensure medical or surgical eye care, then refer to BOTH low-vision eye spec
 no: Reassure on normal aging changes; advise 2 to 3 times brighter lighting, higher contrast, sun lenses, and separate single-vision glasses if fall-prone (p. 471–472)
 ```
 
-> **Current practice (not the book):** Israel's Ministry of Health advises an eye examination every two years to detect eye disease such as glaucoma, cataract and tumors — Israeli Ministry of Health, periodic checkups in older age page, 2026.
+In Israel, send every older adult for an eye examination every other year, to detect glaucoma, cataract and tumors<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 ### Pre-exam history and clinic accommodations
 

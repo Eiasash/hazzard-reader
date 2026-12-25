@@ -105,7 +105,7 @@ Professional observation measures reflect the opinion of an experienced assessor
 - **Exam trap:** the direction differs: the Rosow-Breslau scores 1 for each task he cannot do (higher is worse), while Avlund, Barthel, FIM and MDS score what he can do (higher is better); on timed tests a longer time is worse.
 - **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
 
-> Current practice (not the book): For fall-risk stratification, the World Falls Guidelines (2022) recommend usual gait speed `<0.8 m/s` (Grade 1A), with Timed Up and Go (TUG) `>15 s` as an alternative (Grade 1B; mixed predictive accuracy in high-functioning community older adults — Schoene et al., *J Am Geriatr Soc* 2013). Under EWGSOP2 (2019), gait speed `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m walk non-completion / `≥6 min` defines low physical performance, which classifies sarcopenia as severe only when low muscle strength and low muscle quantity/quality are also present.
+> Current practice (not the book): Exam: a Timed Up and Go under 20 seconds is enough to move about in the community. Now: more than 15 seconds already marks a raised fall risk — World Falls Guidelines, 2022.
 
 <a id="p745"></a>**[p. 745]**
 
@@ -152,8 +152,6 @@ Basic mobility problems include tasks such as getting around inside the house an
 - **What it means:** fear of falling and poor attention worsen mobility independently of strength, so a positive answer adds fear-targeted therapy to the plan.
 - **Exam trap:** the scales run in opposite directions: on the FES a higher score is worse, on the ABC and gait efficacy scale a higher score is better.
 - **Memory hook:** "**Fear** scores **F**all (FES: higher is worse), **Confidence** scores **C**limb (ABC, gait efficacy: higher is better)".
-
-> Current practice (not the book): The World Falls Guidelines (2022) recommend assessing concern about falling with the 16-item Falls Efficacy Scale–International (FES-I; each item scored 1 [not at all concerned] to 4 [very concerned], total 16–64: 16–19 low, 20–27 moderate, 28–64 high concern) or the 7-item Short FES-I (total 7–28: 14–28 high concern).
 
 <a id="p746"></a>**[p. 746]**
 
@@ -283,6 +281,15 @@ Further assessment of the nonambulatory or for those with abnormal gait depends 
 
 ![Figure 50-4](hazzard8e_ch50_figure-50-4_p751.webp)
 
+**In words (Figure 50-4)**
+
+1. Assess mobility level, then Nonambulatory, Ambulatory, or Vigorous: if Nonambulatory, then Assess barriers to improvement (step 4); if Ambulatory, then Assess gait (step 2).
+2. Assess gait, then Abnormal gait or Normal gait: if Abnormal gait, then Assess barriers to improvement (step 4); if Normal gait, then Assess higher level abilities (step 3).
+3. Assess higher level abilities, then Unable or Able: if Unable, then Assign exercise program & further evaluation if cause is identified.
+4. Assess barriers to improvement — Time course (eg, prolonged duration); Consequences (eg, irreversible dominant physical impairment); Abilities to participate in treatment (eg, dementia); Preferences (eg, lack of patient and family goals): if Severe barriers: Little/no potential to improve mobility. Compensate for irreversible mobility impairment, then Care for a fixed mobility problem (step 5); if No severe barriers: Potential to improve mobility, then Efforts to improve mobility (step 6).
+5. Care for a fixed mobility problem: Level of care need; Caregiver training; Equipment; Environmental adaptation.
+6. Efforts to improve mobility: Assess mobility abilities in detail; Medical assessment and treatment of impairments; Biomechanical assessment and treatment (rehabilitation and exercise); Team assessment and care for psychological, social, and environmental barriers; then Improved or Not improved: if Not improved, then Care for a fixed mobility problem (step 5).
+
 <a id="p752"></a>**[p. 752]**
 
 ![Table 50-6](hazzard8e_ch50_table-50-6_p752.webp)
@@ -398,8 +405,6 @@ In recent years, mobile health technologies, such as wearable devices and smartp
 ### Intervening Directly on Mobility
 
 Interventions directed at functional limitations are often rehabilitative in nature and involve exercise, adaptive equipment, and environmental modifications. Mobility limitations can be addressed through mobility task practice and exercise to improve specific impairments in strength, balance, endurance, and/or flexibility. Deconditioning is almost always present as a direct consequence of reduced mobility and inactivity, and deconditioning has been found to be treatable in many older adults who are sick or frail. General conditioning programs of exercise are frequently indicated. Task-specific exercises and assistive and orthotic devices can improve stability and reduce weight-bearing pain. The evidence for the effectiveness of rehabilitation and exercise interventions is growing and has been examined in older adults with varying levels of mobility limitations. In general, increasing the amount of time spent walking, even at moderate pace and in the absence of direct cardiovascular beneficial effects, can improve mobility and reduce disability. Recent studies suggest that a focus on neural control of walking through the development of progressively more complex motor skills may be especially effective in improving walking speed and the energy efficiency of walking. Chapter 55 on rehabilitation and Chapter 54 on exercise present these interventions in more detail.
-
-> Current practice (not the book): In the LIFE randomized clinical trial (*n* = 1,635 sedentary older adults aged 70–89; Pahor et al., *JAMA* 2014), structured moderate-intensity physical activity reduced incident major mobility disability over 2.6 years (30.1% vs 35.5%; HR 0.82, 95% CI 0.69–0.98) and persistent mobility disability (14.7% vs 19.8%; HR 0.72, 95% CI 0.57–0.91). NICE NG249 (2025) recommends tailored falls-prevention exercise programs and considering home hazard assessment for older adults who have fallen and have gait or balance impairment.
 
 ### Treating Impairments
 

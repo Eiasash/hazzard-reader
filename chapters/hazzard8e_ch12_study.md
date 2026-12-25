@@ -119,9 +119,7 @@ Complex regimens erode adherence across five barrier categories: patient, medica
 - **American Geriatrics Society (AGS) Beers Criteria:** identify drugs generally best avoided in older adults due to high risk of adverse effects.
 - **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) improved prescribing and lowered falls and all-cause mortality.
 
-> Current practice (not the book): The 2023 Beers Criteria advise against initiating primary-prevention aspirin, all sulfonylureas as first- or second-line therapy, rivaroxaban for long-term treatment of nonvalvular atrial fibrillation or venous thromboembolism, and baclofen below estimated glomerular filtration rate (eGFR) 60 mL/min, and add opioids to delirium-exacerbating drugs. — American Geriatrics Society Beers Criteria, 2023.
-
-> Current practice (not the book): STOPP/START version 3 (2023) expands by 66.7% to 190 criteria (133 STOPP, 57 START, adding START coagulation and renal sections) and notes software alerts need clinical interpretation. — O'Mahony et al., STOPP/START version 3, 2023.
+By the Beers Criteria, do not start aspirin for primary prevention or a sulfonylurea as first- or second-line therapy; in atrial fibrillation or venous thromboembolism, do not start warfarin when a direct oral anticoagulant is possible, and avoid long-term rivaroxaban, because apixaban is safer<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>. Also avoid baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min, and remember that opioids can worsen delirium<span class="study-source-link"> (AGS, 2023)</span>.
 
 Explicit lists and alerts flag review opportunities rather than automatic stops. Clinicians must weigh each drug's indication, prognosis, function, and patient preference. They should also communicate changes so stopped agents are not restarted.
 
@@ -171,7 +169,7 @@ Hospitalized patients with delirium face major postoperative complications and p
 
 The **Tailored, Family-Involved Hospital Elder Life Program (t-HELP)** improves detection and speeds delirium treatment. It can also reduce or prevent postoperative delirium, aids recovery, and shortens hospital stays. Evidence-based protocols target mobilization, orientation, sensory adaptation, social interaction, and meal or hydration support.
 
-> Current practice (not the book): Within 24 hours of admission, assess at-risk people for factors contributing to delirium and give a tailored multicomponent intervention package through a multidisciplinary team. Consider short-term haloperidol (usually 1 week or less) only when the person is distressed or a risk to themselves or others and de-escalation has failed, with extra caution in Parkinson disease and dementia with Lewy bodies. — National Institute for Health and Care Excellence (NICE) guideline CG103, 2023 update.
+Within 24 hours of admission, look for what could cause delirium in each at-risk patient and fit the prevention to it<span class="study-source-link"> (National Institute for Health and Care Excellence [NICE], 2023)</span>. Do not use antipsychotics to prevent or shorten delirium; consider haloperidol, usually for 1 week or less, only if distress or danger persists after de-escalation, and with extra caution in Parkinson disease or dementia with Lewy bodies<span class="study-source-link"> (NICE, 2023; APA, 2025)</span>.
 
 ### Screening and following up on depression
 

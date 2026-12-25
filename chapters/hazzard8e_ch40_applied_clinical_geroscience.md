@@ -46,8 +46,6 @@ Geroscience is based on evidence that a set of interrelated cellular biologic pr
 
 Aging is no longer a mysterious “black box.” It used to be common for a researcher studying a certain component of aging to argue that they were studying the single most important part of the aging process. Fortunately, such arguments and competing theories or visions of aging have been mostly superseded by a realization that there are several biological contributors to aging, and that the manipulation of one modulator of aging has implications for the entire system. Discovery of mutations in genes that radically alter lifespan and rates of aging in simple model organisms such as the nematode worm Caenorhabditis elegans, which have clear analogues to human biology, demonstrate that aging is a malleable biological process. Many fundamental discoveries in cell biology have shown that biological regulation is a normal part of aging in vivo. Finite cellular replicative lifespan is one such example. It is apparent that manipulating the rates of biological aging can be accomplished using genetic manipulations and drug-like molecules. Therefore, <a id="p594"></a>**[p. 594]** a wealth of diverse research into the biology of aging has led to the identification of “clusters” of biological mechanisms, now referred to as hallmarks or pillars, that individually and collectively appear to “drive” aging (see Figure 40-1; Table 40-2).
 
-> Current practice (not the book): The canonical hallmarks framework was expanded from 9 to 12 hallmarks of aging in 2023, adding disabled macroautophagy, chronic inflammation, and dysbiosis — López-Otín et al., *Cell* 2023; Harrison 22e, pp. 3870–3872.
-
 ![Table 40-1](hazzard8e_ch40_table-40-1_p594.webp)
 
 *TABLE 40-1 ■ GEROSCIENCE GLOSSARY*
@@ -59,6 +57,18 @@ Aging is no longer a mysterious “black box.” It used to be common for a rese
 ![Figure 40-1](hazzard8e_ch40_figure-40-1_p594.webp)
 
 *FIGURE 40-1. Hallmarks/pillars of aging.*
+
+**In words (Figure 40-1)**
+
+1. Hallmarks of Biological Aging: eight boxes arranged in a ring, with each box connected to every other box.
+2. Proteostasis (connected to all other hallmarks).
+3. Stress Adaptation (connected to all other hallmarks).
+4. Inflammation (connected to all other hallmarks).
+5. Epigenetics (connected to all other hallmarks).
+6. Macromolecular Damage (connected to all other hallmarks).
+7. Altered Metabolism (connected to all other hallmarks).
+8. Cellular Senescence (connected to all other hallmarks).
+9. Stem Cells (connected to all other hallmarks).
 
 These insightful discoveries suggest that aging processes can be modified to increase lifespan through more than one pathway intervention. Such an approach was first shown viable with laboratory-based genetic interventions that extended median lifespan, and this approach is further supported by decades of research demonstrating the aging-related benefits of dietary restriction (see Chapter 1, Biology of Aging and Longevity). It was first observed in the 1930s that restricting the food intake of laboratory rodents, without malnutrition, would extend their lifespan up to 40%. While there are important genetic and environmental variables, this basic effect has now been replicated in many species including non-human primates. Careful mechanistic studies in model organisms revealed that many of the biological effects of dietary restriction on conditions of aging are mediated by specific molecular signaling pathways that can be manipulated genetically or pharmacologically. We are now witnessing an emergence of pharmacological approaches that may extend median lifespan and healthspan in model organisms. First among these were studies conducted using worms (C. elegans), fruit flies (Drosophila), and rodents, demonstrating that targeting pathways such as mammalian target of rapamycin (mTOR) signaling with drugs or drug-like molecules could also extend lifespan and healthspan.
 
@@ -72,15 +82,15 @@ These insightful discoveries suggest that aging processes can be modified to inc
 
 <a id="p595"></a>**[p. 595]**
 
+### Geroscience-Driven Interventions to Modulate Aging in Humans
+
+Aging represents the major shared risk factor for death from most chronic diseases (Figure 40-2). The promise of geroscience is that interventions will be found that target aging processes, thereby simultaneously preventing, delaying the onset of, or slowing the progression of multiple chronic diseases. Supporting observations and discoveries are listed in Table 40-2. While grounded to a large extent in the biological sciences, the geroscience hypothesis is highly congruent with clinical observations that overlapping and interacting predisposing factors influence the risk of multiple different chronic diseases or geriatric syndromes, and that interventions designed to target such shared upstream or downstream risk factors may help improve highly diverse and varied clinical phenotypes and outcomes. Targeting the overlapping and interacting molecular and cellular mechanisms of aging via hallmarks or pillars that drive many chronic predisposing factors is the translational geroscience approach.
+
 ![Figure 40-2](hazzard8e_ch40_figure-40-2_p595.webp)
 
 *FIGURE 40-2. Age (y axis) represents the major shared risk factor of death from most chronic diseases.*
 
 > *[sic — Figure 40-2 actually plots age groups on the horizontal axis and deaths per 100,000 per year on the vertical axis.]*
-
-### Geroscience-Driven Interventions to Modulate Aging in Humans
-
-Aging represents the major shared risk factor for death from most chronic diseases (Figure 40-2). The promise of geroscience is that interventions will be found that target aging processes, thereby simultaneously preventing, delaying the onset of, or slowing the progression of multiple chronic diseases. Supporting observations and discoveries are listed in Table 40-2. While grounded to a large extent in the biological sciences, the geroscience hypothesis is highly congruent with clinical observations that overlapping and interacting predisposing factors influence the risk of multiple different chronic diseases or geriatric syndromes, and that interventions designed to target such shared upstream or downstream risk factors may help improve highly diverse and varied clinical phenotypes and outcomes. Targeting the overlapping and interacting molecular and cellular mechanisms of aging via hallmarks or pillars that drive many chronic predisposing factors is the translational geroscience approach.
 
 #### Multifactorial complexity
 
@@ -96,11 +106,26 @@ The observation that multifactorial risk profiles often include both predisposin
 
 *FIGURE 40-3. Shared risk factors may contribute to multiple different geriatric syndromes. (Reproduced with permission from Inouye SK, Studenski S, Tinetti ME, et al. Geriatric syndromes: clinical, research, and policy implications of a core geriatric concept. J Am Geriatr Soc. 2007;55[5]:780–791.)*
 
+**In words (Figure 40-3)**
+
+1. Shared Risk Factors; then Geriatric Syndromes (Incontinence; Falls; Pressure Ulcers; Delirium; Functional Decline); also Shared Risk Factors, then Frailty.
+2. Geriatric Syndromes (Incontinence; Falls; Pressure Ulcers; Delirium; Functional Decline); then Frailty.
+3. Frailty; then Poor Outcomes (Disability/Dependence; Nursing Home; Death).
+4. Feedback from Frailty: Frailty, then Geriatric Syndromes; and Frailty, then Shared Risk Factors.
+
 <a id="p596"></a>**[p. 596]**
 
 ![Figure 40-4](hazzard8e_ch40_figure-40-4_p596.webp)
 
 *FIGURE 40-4. The evolving view of multifactorial complexity and hallmarks of biological aging in geriatric syndromes and clinical diseases.*
+
+**In words (Figure 40-4)**
+
+1. Panel A — Traditional Linear View of Common Clinical Diseases: Single/Major Risk Factor (with Lifestyle Factors), then Disordered Physiology, then Clinical Disease. (Modified from Inouye et al JAGS 2007)
+2. Panel B — Biological Aging as a Major Risk Factor (RF) for Clinical Diseases and Geriatric Syndromes: Predisposing RF1, Predisposing RF2, Predisposing RF3, and Biological Aging (All Hallmarks); then Precipitating RF1 and Precipitating RF2 (with Lifestyle, Behavioral, Social and Economic Factors); then Declines in Function; then Clinical Disease or Geriatric Syndrome. (Modified from Inouye et al JAGS 2007)
+3. Panel C — Functional Domains as Shared Risk Factors (RF) for Common Geriatric Syndromes: Shared Risk Factors (Shared RF1; Shared RF2; Shared RF3; Shared RF4), then Geriatric Syndrome (GS) (GS1; GS2; GS3; GS4), with arrows from each Shared RF (Shared RF1, Shared RF2, Shared RF3, Shared RF4) to all four geriatric syndromes (GS1, GS2, GS3, GS4). (Based on Tinetti et al JAMA 1995)
+4. Panel D — Hallmarks of Aging as Shared and Modifiable Risk Factors for Clinical Disease and Geriatric Syndromes: Hallmarks of Biological Aging (H1; H2; H3; H4), then interconnected Hallmarks of Biological Aging (H1; H2; H3; H4, with each hallmark connecting to all four hallmarks), then Shared RFs (SRF1; SRF2; SRF3; SRF4, with hallmarks connecting across all four Shared RFs), then Clinical Diseases (CD) and Geriatric Syndromes (GS) (GS1; GS2; CD1; CD2, with Shared RFs connecting across all four outcomes).
+5. Panel E — Targeting Hallmark(s) of Aging Can Improve Functional Clinical Disease and Geriatric Syndromes: Targeting One Hallmark Reduces: Effects of That Hallmark; Effects of Other Hallmarks; Overall Severity of CDs and GSs; then arrow to H1 in Hallmarks of Biological Aging (H1 reduced; H2; H3; H4); then interconnected Hallmarks of Biological Aging (H1; H2; H3; H4 — all four reduced); then Clinical Diseases (CD) and Geriatric Syndromes (GS) (GS1; GS2; CD1; CD2 — all four reduced).
 
 Therefore, interventions such as exercise and physical activity may result in functional improvements across diverse outcomes because they target shared risk factors for different conditions or geriatric syndromes. Such approaches offer a path to treating individuals with multiple morbidities. Moreover, evidence that some combinations of risk factors may influence each other and mediate their downstream effects via common shared pathways opens the possibility of targeting such points of risk factor synergism.
 
@@ -136,13 +161,19 @@ A broad range of preclinical studies has established the feasibility of geroscie
 
 *FIGURE 40-5. Categories of geroscience-guided interventions.*
 
+**In words (Figure 40-5)**
+
+1. Mechanisms of Aging: Altered Metabolism; Macromolecular Damage; Epigenetics; Inflammation; Stress Adaptation; Proteostasis; Stem Cells; Cellular Senescence.
+2. Grouped together to Interventions: Senolytics; TOR inhibitors; Metformin; Acarbose; Stem cell therapies; ...; Novel drugs/interventions.
+3. Interventions, then Clinical Trials — Geriatric Syndrome: Frailty | Delirium | Mobility decline | Incontinence | Falls | Cognitive decline.
+4. Interventions, then Clinical Trials — Multimorbidity: Cardiovascular disease | Diabetes | Osteoarthritis | Alzheimer disease.
+5. Interventions, then Clinical Trials — Resilience: Hospitalization | Chemotherapy | Stroke | Hip fracture | Vaccination.
+
 ### Types of Geroscience Interventions Based on Preclinical Studies
 
 One way to assess the likelihood of successful translation of a geroscience-based intervention into clinical trials is to weigh the evidence from preclinical studies. Thus, a major prediction of translational geroscience is that healthspan, and perhaps lifespan, would be extended in model organisms. The National Institute on Aging (NIA) Interventions Testing Program (ITP) tests drugs to determine if they prevent disease and extend lifespan in genetically heterogeneous (outbred) mice. The ITP has shown that of 26 drugs tested to date, 7 extended lifespan significantly: nor-dihydroguaiaretic acid, aspirin, acarbose<sup>\*</sup>, protandim<sup>\*</sup>, rapamycin, 17-α-estradiol<sup>\*</sup>, glycine, and a synergistic combination of rapamycin + metformin (<sup>\*</sup>indicates mainly effective in males). Table 40-3 lists examples of interventions that successfully target primary aging processes to extend health- and lifespans, healthspan alone, or lifespan alone. Several interventions include currently available pharmacologic agents that have been repurposed for studying effects on human aging, such as rapamycin, angiotensin-converting enzyme (ACE) inhibitors/angiotensin II receptor blockers (ARBs), metformin, and so-called “senolytic” compounds.
 
 > *[sic — This sentence names seven individual agents plus a rapamycin–metformin combination (metformin alone did not extend lifespan in the ITP; Strong et al., Aging Cell 2016). In addition, nordihydroguaiaretic acid and aspirin also extended median lifespan only in male mice (Strong et al., Aging Cell 2008), and aspirin did not replicate lifespan extension at two doses in follow-up ITP testing (Miller et al., Aging Cell 2019).]*
-
-> Current practice (not the book): Subsequent NIA ITP cohorts showed male-specific lifespan extension with canagliflozin (+14% median, +9% 90th percentile), astaxanthin (+12% median), and meclizine (+8% median), whereas fisetin did not significantly extend lifespan in either sex at the doses tested — Miller et al., *JCI Insight* 2020; Harrison et al., *GeroScience* 2024.
 
 ![Table 40-3](hazzard8e_ch40_table-40-3_p598.webp)
 
@@ -171,8 +202,6 @@ Progress has been made toward targeting fundamental aging processes, and multipl
 Human studies using such approaches include evidence that a rapamycin analogue administered to community-dwelling older adults improves influenza vaccine responses, while also enhancing general immune responses and decreasing rate of reported infections. A randomized controlled trial of 25% calorie restriction in nonobese adults, CALERIE, showed that dietary restriction is safe and well tolerated, and can improve clinical measures of aging-related diseases as well as biomarkers of aging. Also, the intermittent use of a combination of two senolytics (dasatinib and quercetin) has been shown to be well-tolerated and safe in an open-label pilot study in individuals with idiopathic pulmonary fibrosis, a chronic, ultimately fatal, condition driven mostly by cellular senescence. As a result of these encouraging findings, examples of relevant clinical trials currently underway include studies testing dasatinib and quercetin for Alzheimer disease, while another senolytic called fisetin is being studied for frailty. Many other studies are about to begin recruitment.
 
 Moreover, in the context of COVID-19, for which aging and chronic diseases jointly represent the greatest risk factor for severe illness and death, separate studies are underway testing the use of a rapamycin analogue, fisetin, or metformin in older adults residing in the community and nursing homes. Finally, the Targeting Aging with Metformin trial has been designed to forge a regulatory pathway for aging biology as a target for drug development ([https&#58;//www.afar.org/tame-trial](<https://pmc.ncbi.nlm.nih.gov/articles/PMC5943638/> "Metformin as a Tool to Target Aging (TAME trial design, PMC5943638)."), accessed 02/14/2022).
-
-> Current practice (not the book): Subsequent human trials temper early optimism — the phase 3 trial of the oral mTOR inhibitor RTB101 (n = 1,024) did not reduce clinically symptomatic respiratory illness (26% vs. 25%, p = 0.65; Mannick et al., *Lancet Healthy Longev* 2021); CALERIE enrolled nonobese adults aged 21–51 years and achieved ~11.7%–11.9% (not 25%) calorie restriction, while prolonged restriction risks bone and lean-mass loss (Ravussin et al., *J Gerontol A* 2015; Harrison 22e, p. 3874); intermittent dasatinib plus quercetin did not meet its primary bone-resorption endpoint in a phase 2 RCT in 60 healthy postmenopausal women aged ≥60 years, not selected for osteoporosis (NCT04313634; Farr et al., *Nat Med* 2024); and TAME has not yet launched pending full funding, with no drug approved to treat aging.
 
 ## TRANSLATIONAL GEROSCIENCE
 

@@ -145,10 +145,20 @@ Spinal imaging shows frequent false positives in older adults, so evaluation rel
 
 Onset tempo and posture quickly narrow the differential diagnosis. Abrupt onset fits disc herniation, muscle strain, acute vertebral compression fracture, or mechanical pain. **Insidious, gradual, poorly localized, or nonpositional pain** points to osteoarthritis, degenerative disc disease (DDD), tumor, infection, or visceral disease. Remember that 60% to 70% of vertebral compression fractures also accumulate silently.
 
-- **Mechanical back pain:** Moving from lying to sitting or bending triggers pain; lying supine often feels best.
-- **Lumbar spinal stenosis:** Standing and walking trigger symptoms that ease with sitting or flexing forward.
+<span data-exam-ids="mcq-79bfe3e8ec7ff4a5fc6fbe82" data-reader-metadata="exam"></span>Pain on movement that **eases with rest** is mechanical. Pain **at night or at rest** is a red flag for tumor or infection; pain that exercise eases is inflammatory.
+
+**Easily confused: mechanical, inflammatory, stenotic or red-flag back pain**
+
+| Type | Worse with | Better with | Clue |
+| --- | --- | --- | --- |
+| **Mechanical** | Bending, going from lying to sitting | Rest, lying on the back | Sharp, comes and goes |
+| **Inflammatory** | Rest, second half of the night | Exercise | Morning stiffness over 30 minutes, onset before 45 |
+| **Spinal stenosis** | Standing, walking, going downhill | Sitting, bending forward | Leg pain, heaviness, numbness |
+| **Red flag: tumor or infection** | Night, whatever the position | Nothing, not even rest | Weight loss, fever, past cancer, long steroid use, pain over 6 weeks |
+
+<p class="section-sources">Sources: <a href="?chapter=102#p1630">Hazzard pp. 1630–1634</a>, <a href="?chapter=102#p1636">p. 1636</a>, <a href="?chapter=102#book-table-102-5">Tables 102-5</a>, <a href="?chapter=102#book-table-102-7">102-7</a>; Harrison 22e, p. 2883 (Table 374-4)</p>
+
 - **Acute vertebral fracture:** Severe pain strikes in any position and worsens even when rolling in bed.
-- **Tumor or infection:** Pain remains nonpositional and often worsens at night or with rest.
 - **Hip pathology:** Groin pain worse with weight bearing, sitting-to-standing pain, and a limp point here.
 
 ### Physical examination and root testing

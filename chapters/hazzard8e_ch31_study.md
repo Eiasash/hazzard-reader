@@ -249,7 +249,7 @@ no: Portable FEES: suitable for long-term care, bariatric, or unstable patients 
 Target underlying biomechanics with compensatory postures, diet modification, and rehab exercises (p. 449)
 ```
 
-> Current practice (not the book): Nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician. In acute stroke, screen swallowing on admission, before any oral food, fluid or medication. If the screen suggests a problem, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours; if aspiration is still suspected, consider videofluoroscopy or FEES — Israel Ministry of Health aspiration-prevention safety letter; National Institute for Health and Care Excellence (NICE) stroke guideline NG128, 2022.
+In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a></p>
 
@@ -282,7 +282,7 @@ The **European Society for Clinical Nutrition and Metabolism (ESPEN)** recommend
 | **Immediate videofluoroscopy** (n = 711, aged 50–95) | Aspiration eliminated most often by honey-thick liquids, then nectar-thick, then chin-down posture; severe dementia responded least | Patients preferred chin-down posture, closely followed by nectar-thick liquids |
 | **3-month pneumonia outcomes** (n = 515, aged ≥50) | Pneumonia **9.8%** chin-down vs **11.6%** thickened liquids (hazard ratio [HR] 0.84, 95% confidence interval [CI] 0.49–1.45, P = 0.53); honey-thick **15.0%** vs nectar-thick **8.4%** (P = 0.083) | No untreated control; neither proved pneumonia prevention; thickened liquids increased dehydration (**6% vs 2%**), urinary tract infection (**6% vs 3%**), and fever (**4% vs 2%**) |
 
-> Current practice (not the book): Drink and food textures follow the **IDDSI** 8-level continuum (0–7: drinks 0–4, foods 3–7). Israel's Ministry of Health adopted this International Dysphagia Diet Standardisation Initiative, replacing "nectar-thick" and "honey-thick" labels — Israel Ministry of Health texture terminology guideline, 2021.
+In Israel, write the texture as a level (0–7) of the International Dysphagia Diet Standardisation Initiative (**IDDSI**), not as "nectar-thick" or "honey-thick"<span class="study-source-link"> (Ministry of Health, 2021; Cichero et al., 2017)</span>.
 
 **Free-water protocols** pair intensive oral care with plain thin water between meals. Patients still receive thickened liquids during meals to prevent dehydration. Small studies in ambulatory, cognitively intact rehabilitation inpatients showed no rise in pulmonary complications and low-quality evidence that fluid intake may rise. Broader use in frail geriatric populations still requires study.
 
@@ -332,7 +332,7 @@ Deciding between oral feeding and enteral nutrition cannot rely solely on swallo
 | **Gastrostomy tube** | Cellulitis, fasciitis, bacteremia |
 | **Both routes** | Diarrhea, new or poorly healing pressure ulcers, and persistent aspiration risk (tube feeding is associated with more aspiration, mostly of oropharyngeal or gastric secretions rather than the feed) |
 
-There is **no evidence** that feeding tubes prolong survival in dementia with dysphagia. Nor is there evidence that early placement improves functional recovery or length of stay in poststroke dysphagia. Careful hand feeding is the preferred alternative.
+There is **no evidence** that feeding tubes prolong survival in dementia with dysphagia, or that they improve nutrition, pain or quality of life in severe dementia<span class="study-source-link"> (Cochrane, 2021)</span>. Nor is there evidence that early placement improves functional recovery or length of stay in poststroke dysphagia. Careful hand feeding is the preferred alternative.
 
 ### AGS Choosing Wisely and feeding tubes in advanced dementia: not from Hazzard
 
@@ -341,8 +341,6 @@ The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https:/
 Observational studies show **careful hand feeding** matches tube feeding for survival, aspiration pneumonia, functional status, and comfort. Conversely, percutaneous tubes are associated with agitation, more physical and chemical restraints, and worsening pressure ulcers.
 
 The [2014 AGS position statement](https://pubmed.ncbi.nlm.nih.gov/25039796/) reaffirms avoiding feeding tubes, noting agitation, restraints, hospitalizations, and new pressure ulcers. Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
-
-> Current practice (not the book): In severe dementia, there is no evidence that tube feeding improves survival, quality of life, pain, or nourishment. There is some evidence of a clinically significant pressure-ulcer risk, including with **percutaneous endoscopic gastrostomy (PEG)** — Davies et al., Cochrane, 2021.
 
 AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
 

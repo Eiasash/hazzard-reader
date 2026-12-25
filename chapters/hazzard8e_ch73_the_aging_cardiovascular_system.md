@@ -76,8 +76,6 @@ The association between healthy aging and myocardial fibrosis has been a matter 
 
 **Senile amyloid deposition** Another histopathological change found in cardiac tissue of older adults is amyloid deposition. Senile cardiac amyloid deposition is seen to varying degrees in the majority of hearts from persons older than 90 years with a prevalence greater than 90% but is uncommon before age 60. It is easily recognized at autopsy, particularly along the left atrial (LA) endocardium. Its physiologic and clinical significance are incompletely understood, but it might contribute to LV diastolic stiffness. In some cases, amyloid deposition occurs at a level that leads to the progressive development of heart failure (HF). This infiltrative cardiomyopathy is defined as systemic senile amyloidosis (SSA). SSA is far less common than atrium-restricted amyloidosis.
 
-> Current practice (not the book): The condition formerly termed systemic senile amyloidosis is now designated wild-type transthyretin amyloid cardiomyopathy (ATTRwt-CM). Noninvasive diagnosis of ATTR-CM uses technetium-99m bone scintigraphy (PYP, DPD, or HMDP SPECT) only after excluding light-chain (AL) amyloidosis with serum free light chains and serum/urine immunofixation electrophoresis. Disease-modifying therapies reducing cardiovascular mortality and hospitalizations include transthyretin stabilizers tafamidis (ATTR-ACT, 2018) and acoramidis (ATTRibute-CM; FDA label 2026) and the TTR-directed siRNA vutrisiran (HELIOS-B; FDA label 2025) — Harrison 22e, pp. 2020–2027; Kittleson et al., 2023 ACC Cardiac Amyloidosis ECDP.
-
 **Epicardial adiposity and intramyocardial fat deposition** Aging affects all organ systems and alters body composition. Typically, fat mass increases with age and peaks at age 60 to 75 years. With aging, adipose deposits, particularly in
 
 <a id="p1118"></a>**[p. 1118]**
@@ -142,11 +140,11 @@ A patent foramen ovale is seen in approximately 35% of normal hearts younger tha
 
 A characteristic geometric configuration is imparted to the older heart by these age-related changes, particularly those observed in the cardiac chambers: shortening of the long-axis dimension, a mild decrease in the internal systolic and diastolic LV cavity dimensions, dilatation, and rightward shifting of the aortic root, and dilatation of the left atrium as shown in Figure 73-3. These changes, plus mild regional calcification in the aortic and mitral valve annuli, are so characteristic that they serve as clues to help detect the age group of patients during blinded echocardiogram readings.
 
+![Figure 73-3](hazzard8e_ch73_figure-73-3_p1121.webp)
+
 ### Changes in Cardiac Function with Age at Rest
 
 Since there are significant changes in the anatomy of the cardiovascular system, one would expect alterations in cardiac physiology as well. Several important age-related
-
-![Figure 73-3](hazzard8e_ch73_figure-73-3_p1121.webp)
 
 ![Table 73-2](hazzard8e_ch73_table-73-2_p1121.webp)
 
@@ -235,6 +233,12 @@ Initial studies from the BLSA in the 1980s had suggested a relatively small (~3%
 <a id="p1126"></a>**[p. 1126]**
 
 ![Figure 73-6](hazzard8e_ch73_figure-73-6_p1126.webp)
+
+**In words (Figure 73-6)**
+
+1. Healthy aging, then Central (↓↓ Peak HR; ↓ Peak SV; ↓↓ Peak CO; ↔ Peak PCWP), then ↓↓ Peak VO₂.
+2. Healthy aging, then Peripheral (↑ Afterload; ↔ Peak A-V O₂ diff.), then ↓↓ Peak VO₂.
+3. VO₂ = CO • A-V O₂ diff
 
 By the Fick principle for oxygen, only a limited number of factors could be responsible for a decline in VO2max. The following equations are pertinent to this discussion:
 
@@ -355,8 +359,6 @@ The net result of these changes is reduced compliance and increased impedance, l
 Arterial stiffness is associated with frailty through CVD, but abnormal arterial structure and physiology may be independently associated with frailty. Cross-sectional studies show that markers of arterial stiffening are associated with frailty, as measured by both the Fried and Rockwood criteria. Increased PWV was associated with sarcopenia and slow gait speed as well.
 
 As noted above, lifelong athletes have lower arterial stiffness than sedentary controls. Training for a marathon with thrice-weekly long runs resulted in lower arterial stiffness and modest blood pressure changes. This suggests that the aging changes may be reduced with aggressive exercise. Furthermore, novel therapies such as Alagebrium, a prototypical advanced glycosylation end-product collagen cross-link breaker, have effectively decreased PWV and augmentation index in older primates and people, highlighting this potential role in ameliorating age-related arterial stiffness. Pharmacologic therapies that reduce diastolic blood pressure appear able to *[sic — missing verb, e.g., "reduce"]* arterial stiffness. While this may decrease the passive stretch when arterial stiffness is measured, studies focused on arterial stiffness showed no effect of classic anti-hypertensive drugs on PWV. RAAS antagonists reduce arterial collagen deposition. Renin-angiotensin blockers inhibit the expression of proinflammatory mediators and attenuate adverse vascular remodeling, but definitive studies in normotensive older people are not available.
-
-> Current practice (not the book): In the BENEFICIAL trial of 102 patients with heart failure and LVEF ≤45%, alagebrium did not improve peak oxygen uptake or cardiac function over 36 weeks (Hartog et al., Eur J Heart Fail 2011).
 
 ## SUMMARY
 

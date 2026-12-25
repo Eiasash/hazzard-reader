@@ -12,9 +12,9 @@ A standard drink holds 14 g (about 18 mL) of pure ethanol. This equals 355 mL of
 
 Older benchmarks for healthy adults aged ≥65 taking no medications advised ≤3 drinks daily and ≤7 weekly. The 2020–2025 Dietary Guidelines replaced this with ≤2 drinks a day for men and ≤1 for women, for all adults, on drinking days.
 
-> Current practice (not the book): In Israel, older adults are advised to avoid alcoholic drinks as part of preventing falls — Israel Ministry of Health, 2026.
+> Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
 
-Complete abstinence remains advised whenever alcohol poses heightened risk. Counsel patients to avoid all alcohol in these situations:
+Complete abstinence remains advised whenever alcohol poses heightened risk, as in these situations:
 - Driving
 - Taking interacting medications
 - Living with contraindicating conditions
@@ -106,9 +106,7 @@ Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzo
 
 Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam also represent ≥3 CNS-active drugs, an avoid combination for falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
 
-Regular benzodiazepine use can cause physical dependence without SUD.
-
-> Current practice (not the book): For regular benzodiazepine use, agree a slow taper with the patient. Reduce a proportion of the current dose at each step, making smaller cuts as the dose falls. Slow down if withdrawal symptoms become difficult to tolerate — National Institute for Health and Care Excellence (NICE) NG215, 2022.
+Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>. Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
@@ -213,7 +211,7 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 | Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min) | Eases protracted withdrawal and craving after initial abstinence; safe in liver disease and with opioids; combinable with naltrexone. Avoid if CrCl <30 mL/min; three-times-daily dosing challenges adherence. Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
 | Disulfiram | 250 mg orally daily (range 125–500 mg) | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol. Requires ≥12 hours abstinence and full consent; the reaction can still occur up to 14 days after the last dose; avoid in liver or cardiovascular disease; generally avoid in older adults. |
 
-> Current practice (not the book): After methadone or buprenorphine, naltrexone can trigger withdrawal for up to 14 days. Wait that long, or start sooner only under close monitoring — naltrexone product label, 2026.
+> Current practice (not the book): Exam: naltrexone needs 7 to 10 opioid-free days. Now: that interval is for short-acting opioids; wait up to 14 days after methadone or buprenorphine. <span class="study-source-link">— naltrexone label, 2026</span>
 
 **Algorithm — selecting pharmacotherapy for alcohol use disorder (p. 324–325)**
 
@@ -225,7 +223,7 @@ no: Offer naltrexone orally (can start while drinking) or monthly IM injection a
 Generally avoid disulfiram in older adults because acetaldehyde reactions endanger cardiovascular and hepatic comorbidities (p. 324–325)
 ```
 
-**Medications for opioid use disorder (MOUD)** decrease opioid use and reduce all-cause mortality. They are first-line therapy over counseling alone. Combining MOUD with psychosocial support further improves outcomes.
+**Medications for opioid use disorder (MOUD)** decrease opioid use and reduce all-cause mortality. They are first-line therapy over counseling alone. Combining MOUD with psychosocial support further improves outcomes, and in Israel the health basket covers inpatient and home detoxification, outpatient clinics, and methadone or buprenorphine<span class="study-source-link"> (National Health Insurance Law, 2026)</span>.
 
 **Opioid use disorder medications and geriatric considerations**
 
@@ -235,23 +233,17 @@ Generally avoid disulfiram in older adults because acetaldehyde reactions endang
 | Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1. Typical buprenorphine maintenance is 16 to 24 mg daily. The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk. Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias. It needs no renal dose adjustment. Naloxone deters injection misuse. The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>. The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic. The combination is not recommended in severe hepatic impairment. |
 | Extended-release naltrexone | 380 mg deep gluteal IM monthly | Full antagonist requiring ≥7–10 opioid-free days; suits co-occurring AUD + OUD; contraindicated when opioids are needed for pain. Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
-> Current practice (not the book): In Israel, buprenorphine–naloxone is contraindicated in severe hepatic impairment. Start with a lower dose and titrate carefully in mild to moderate impairment — Suboxone leaflet, Israeli drug registry, 2021.
-
-> Current practice (not the book): In Israel, the health basket covers addiction treatment: inpatient care in Ministry of Health institutions, outpatient clinics, home detoxification and outpatient methadone or buprenorphine — National Health Insurance Law, 1994 (consolidated 2026).
+> Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel buprenorphine–naloxone is contraindicated there; in mild to moderate impairment start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
 ### Opioid overdose reversal and smoking cessation
-Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults.
+Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>.
 
-> Current practice (not the book): Naloxone can wear off before the opioid does, and respiratory depression can return (**renarcotization**). Keep watching the patient closely after a good response, and give further doses if breathing slows again — Nyxoid leaflet, Israeli drug registry, 2024.
-
-Provide naloxone and overdose education to patients, families, and caregivers when overdose risk is elevated. High-risk situations include:
+Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services as well<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
 - Daily opioid doses ≥50 morphine milligram equivalents (MME)
 - Concurrent benzodiazepine use
 - Chronic obstructive pulmonary disease (COPD) or obstructive sleep apnea (OSA)
 - Other substance use disorders
 - Co-occurring mental health disorders
-
-> Current practice (not the book): In Israel, Nyxoid is a prescription naloxone nasal spray (1.8 mg) for known or suspected opioid overdose. Always call emergency services as well; the spray does not replace emergency care — Nyxoid leaflet, Israeli drug registry, 2024.
 
 Offer all smokers without contraindications behavioral counseling plus at least one of **7 approved therapies**. E-cigarettes have not been proven effective for quitting at the population level. The approved pharmacotherapies include:
 - Five nicotine replacement therapies (NRTs): patch, gum, lozenge, nasal spray, and inhaler

@@ -149,7 +149,7 @@ Cold vasoconstriction masks volume depletion, and slow clearance lets drugs accu
 
 Severe hypothermia carries a mortality above 50%, worse with age and comorbidity, so care belongs in intensive care. Give broad-spectrum antibiotics without waiting for cultures; when thyroid hormone is given for suspected hypothyroidism, corticosteroids may also be needed to avoid adrenal insufficiency. Below **32°C**, active core rewarming is needed; peritoneal dialysis with warm (40°C) potassium-free dialysate is the most practical method in most institutions and is safe within 6 to 8 exchanges. Mediastinal, extracorporeal, and gastric-balloon routes carry surgical, bleeding, or arrhythmia risks.
 
-> Current practice (not the book): Use active rewarming below 32°C and for age extremes or cardiovascular instability. Apply forced-air blankets to the trunk, avoid heat to the limbs, and consider extracorporeal life support in severe hypothermia — Harrison 22e, ch. 477, p. 3770, 2025.
+> Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming with forced-air blankets on the trunk, also above 32°C in the very old or unstable; consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=39#p581">Hazzard p. 581–584</a> (Tables 39-2, 39-3, 39-4).</p>
 
@@ -159,15 +159,15 @@ Heat dissipation requires sweating, skin blood flow, and higher cardiac output, 
 
 Heat exhaustion causes fatigue, weakness, nausea, headache, dizziness, or mild confusion without severe central nervous system (CNS) collapse. Classic **heatstroke** combines core temperature above 40°C (40.5°C in Harrison's textbook) with CNS dysfunction. Patients show delirium, seizures, or coma alongside typically hot, dry skin.
 
-Immediate care removes excess clothing, cools the skin, and supports circulation. Monitor core temperature closely to prevent cooling overshoot. Assess aspiration risk before offering oral hydration to confused patients.
+Immediate care removes excess clothing, cools the skin, and supports circulation; monitor core temperature closely and stop active cooling at about 39°C to prevent cooling overshoot<span class="study-source-link"> (Harrison 22e, pp. 3774–3775, 2025)</span>, and assess aspiration risk before offering oral hydration to confused patients.
+
+> Current practice (not the book): Exam: any fast method, such as an ice-water bath, cold gastrointestinal lavage, or cool water with warm air. Now: for classic heatstroke, cool-water spray, fans and ice packs to neck, axillae and groin; immersion is for young athletes. <span class="study-source-link">— Harrison 22e, p. 3775, 2025</span>
 
 ### Orthostatic and postprandial hypotension
 
 Standing reduces venous return, normally offset by higher heart rate and vascular tone. Stiff ventricles or blunted baroreceptors reduce tolerance for meals, fluid loss, or vasodilators. Meals change blood pressure negligibly in most healthy older adults, yet frail patients may develop postprandial hypotension with confusion or syncope.
 
 Significant **orthostatic hypotension** is uncommon in healthy aging and warrants searching for drugs, depletion, or disease. Classic orthostatic hypotension is a sustained ≥20 mm Hg systolic or ≥10 mm Hg diastolic drop within 3 min of standing (Hazzard Table 77-1) [<a href="?chapter=77#p1194">p. 1194</a>]. In patients with supine hypertension, a ≥30 mm Hg systolic fall is commonly used to define orthostatic hypotension (2011 international consensus statement, as applied in Wieling et al., Lancet Neurol 2022).
-
-> Current practice (not the book): Cool classic heatstroke with water spray, fans, and ice packs to neck, axillae, and groin. Stop at 38–39°C; ice-water immersion is best established for young exertional heatstroke — Harrison 22e, p. 3775, 2025.
 
 Table 39-6 (p. 585): diseases, drugs and situations that predispose an older adult to orthostatic hypotension.
 
@@ -209,9 +209,9 @@ no: Dilute urine reflects water excess or low solute intake and may self-correct
 
 ### Emergency correction limits
 
-Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Raise sodium until dangerous symptoms resolve, keeping the rise **≤8 mmol/L in the first 24 hours**. Treat this limit as a strict ceiling rather than a target. Check sodium frequently, especially once hypovolemic patients begin excreting dilute urine.
+Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause: give 150 mL of 3% saline over 20 minutes and repeat it if needed<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>. Raise sodium until dangerous symptoms resolve, keeping the rise **≤8 mmol/L in the first 24 hours**. Treat this limit as a strict ceiling rather than a target; a rise of 4–6 mmol/L usually relieves severe symptoms<span class="study-source-link"> (Harrison 22e, p. 351, 2025)</span>. Check sodium frequently, especially once hypovolemic patients begin excreting dilute urine.
 
-> Current practice (not the book): Treat severe symptoms with a 3% saline bolus (100–150 mL) for a 4–6 mmol/L rise. Manage moderate or profound SIADH with fluid restriction first, then urea or a low-dose loop diuretic plus oral salt — Harrison 22e, p. 351, 2025; European hyponatraemia guideline, 2014.
+> Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: that only for severe symptoms; otherwise fluid restriction, then urea or a low-dose loop diuretic with salt; vaptans last, if at all. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, p. 351, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard p. 586–587</a> (Table 39-7).</p>
 

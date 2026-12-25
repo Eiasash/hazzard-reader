@@ -39,6 +39,15 @@ Falls are associated with increased age and female gender in community-living ol
 
 > *FIGURE 43-1. Risk factors for falls in older people.*
 
+**In words (Figure 43-1)**
+
+1. **Medical Conditions** (Stroke; Incontinence; Parkinson disease; Dementia): then **Sensorimotor & Balance**; then **Falls**; and two-way arrow with **Medications** (Medical Conditions, then Medications; Medications, then Medical Conditions).
+2. **Medications** (Psychoactives; Four or more medications): then **Sensorimotor & Balance**.
+3. **Psychosocial & Demographic** (History of falls; Depression; Advanced age; Living alone; ADL limitations; Female gender; Inactivity): then **Sensorimotor & Balance**; then **Environmental**; and then **Falls**.
+4. **Sensorimotor & Balance** (Muscle weakness; Impaired vision; Reduced peripheral sensation; Poor reaction time; Impaired balance): then **Falls**; and two-way arrow with **Environmental** (Sensorimotor & Balance, then Environmental; Environmental, then Sensorimotor & Balance).
+5. **Environmental** (Poor footwear; Home hazards; External hazards; Inappropriate spectacles): then **Falls**.
+6. **Falls**.
+
 However, in hospitals and institutions, fall incidence is similar for men and women, or even, higher in men. The finding that living alone is a risk factor for falls is most likely confounded by gender and increased age, in that women comprise most of the very old population.
 
 As outlined in the intervention section later, physical activity can improve strength, balance, and functional abilities in older people. However, being more physically active does not always prevent falls, which likely reflects more physically active older people take part in activities which increase exposure to fall-risk situations. In addition, frail older adults taking up physical exercise training are likely to overestimate their balance abilities early in the program. Clearly, the risk related to increased exposure to falls should be balanced against other benefits of exercise including increased physical functioning and independence.
@@ -132,7 +141,7 @@ Several tools for screening fall risk have been validated for use in older peopl
 
 Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple screening tool to identify people warranting an assessment of balance and gait. It involves measuring the time taken for a person to rise from a chair, walk 3 meters at normal pace and with usual assistive devices, turn, return to the chair, and sit down. However, a systematic review involving 25 studies found the predictive value of the TUG for falls in community-dwelling older adults was limited and no cut-point for impaired performance could be recommended. Alternatives to the TUG that are simple to administer and have good predictive accuracy for falls include the Alternate Step Test, the Sit to Stand Test, and the Short Physical Performance Battery ( **Table 43-2** ).
 
-> Current practice (not the book): the World Falls Guidelines give cut-offs for falls risk stratification — gait speed below 0.8 m/s (preferred) or a Timed Up and Go of more than 15 seconds — World Falls Guidelines, 2022.
+> Current practice (not the book): Exam: no cut-point for the Timed Up and Go. Now: gait speed below 0.8 m/s marks a raised fall risk. The alternative is a Timed Up and Go of more than 15 seconds — World Falls Guidelines, 2022.
 
 **Table 43-2 — Examples of validated fall-risk screening tools**
 
@@ -164,7 +173,7 @@ Older people living in the community with a history of one or more falls in the 
 
 The UK NICE guidelines recommend that hospital patients aged 65 and older or those aged 50 to 64 who have an underlying condition that places them at risk, such as a recent stroke, should be assumed to be at risk and automatically undergo multifactorial assessments and interventions. Such assessments should have good predictive accuracy, validation across multiple hospitals, and evaluate risk factors for falls that can be addressed or managed during the inpatient stay, such as postural instability, cognitive impairment, visual impairment, continence issues, and medication use. This information should then form the basis for an individualized fall prevention plan.
 
-> Current practice (not the book): NICE NG249 replaced the guidance described here — everyone 65 or over, and people 50 to 64 with a factor that raises fall risk, gets a comprehensive falls assessment and comprehensive falls management in hospital or residential care, and falls risk prediction tools are not used — NICE NG249, 2025.
+> Current practice (not the book): Exam: use tools with good predictive accuracy, and CaHFRiS to estimate a care-home resident's risk. Now: no prediction tools; fully assess every inpatient and resident aged 65 or over, or 50 to 64 with a risk factor — NICE NG249, 2025.
 
 ### Assessment – Residential Aged Care
 
@@ -211,16 +220,6 @@ The effect of exercise alone as a fall prevention intervention in acute hospital
 
 In contrast, the evidence for updating glasses to ensure the use of correct prescription glasses is less clear. One RCT evaluated a vision improvement intervention in people with impaired vision and found that this intervention strategy did not significantly reduce the rate of falls. A second RCT that assessed vision and provided vision-related treatments, if required, showed a significantly _increased_ fall rate, by about 50%. A third RCT provided single lens distance glasses to community-dwelling older people at risk of falls who regularly used multifocal glasses outdoors. This visual intervention involved counseling as a core intervention component to demonstrate how multifocal glasses blur ground level hazards ( **Figures 43-3** and **43-4** ) and was effective in significantly reducing all falls (by 40%), outside falls, and injurious falls in the subgroup of people who regularly took part in outside activities.
 
-Some older people have impaired vision that cannot be corrected. A targeted home safety assessment and modification program designed for older people with low vision has been shown to reduce the rate of falls by 41% in people with severe visual impairment.
-
-**Medication management** Centrally acting medications have consistently been shown to increase fall risk. While initial trials found withdrawing centrally acting medications could significantly reduce falls in community and residential care settings, a more recent systematic review involving five trials and 1309 participants in clinical trials found fall-risk inducing drugs withdrawal strategies (mostly targeting centrally acting medications) did not significantly reduce fall rates (RaR: 0.98, 95% CI: 0.63, 1.51) in older people over a 6- to 12-month follow-up period. This suggests strategies to prevent the initial uptake of centrally acting medications are warranted. Furthermore, the prescription of benzodiazepines, z-drugs, or other psychotropic medication for the management of insomnia in older persons should be avoided, unless there is a clear pattern of addiction or inability to complete a withdrawal program. Nonpharmacological approaches to the management of insomnia should also be considered.
-
-Current evidence from systematic reviews and mega-trials indicates vitamin D supplementation does not improve physical function or prevent falls in community-dwelling older adults, even in those with vitamin D deficiency, but may reduce falls in older adults living in RACFs.
-
-> Current practice (not the book): the World Falls Guidelines advise vitamin D for people at risk of deficiency but not universal supplementation to prevent falls, and NICE finds insufficient evidence for vitamin D specifically to reduce falls — World Falls Guidelines, 2022; NICE NG249, 2025.
-
-**Home safety interventions** Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist. A meta-analysis showed that intensive interventions carried out by occupational therapists <a id="p640"></a>**[p. 640]** can reduce fall risk by 21% overall and by 39% for high-risk groups.
-
 ![Figure 43-3](hazzard8e_ch43_figure43-3.webp)
 
 > *FIGURE 43-3. Contrast sensitivity assessments of edge stimuli (24 separate plates with reducing contrast edges) placed at floor level. In panel A the participant views the edge stimulus through the upper lens of bifocal spectacles. In panel B the participant is forced to view the edge stimulus through the lower lens. Participants are then shown the difference between their upper and lower lens contrast vision. For reference, panel C shows differences between upper and lower lens edge contrast sensitivity scores for 87 regular multifocal glasses wearers.*
@@ -229,11 +228,17 @@ Current evidence from systematic reviews and mega-trials indicates vitamin D sup
 
 > *FIGURE 43-4. Simulated view of a street scene used in counseling to demonstrate how bifocal glasses blur ground level hazards such as pavement misalignments.*
 
+Some older people have impaired vision that cannot be corrected. A targeted home safety assessment and modification program designed for older people with low vision has been shown to reduce the rate of falls by 41% in people with severe visual impairment.
+
+**Medication management** Centrally acting medications have consistently been shown to increase fall risk. While initial trials found withdrawing centrally acting medications could significantly reduce falls in community and residential care settings, a more recent systematic review involving five trials and 1309 participants in clinical trials found fall-risk inducing drugs withdrawal strategies (mostly targeting centrally acting medications) did not significantly reduce fall rates (RaR: 0.98, 95% CI: 0.63, 1.51) in older people over a 6- to 12-month follow-up period. This suggests strategies to prevent the initial uptake of centrally acting medications are warranted. Furthermore, the prescription of benzodiazepines, z-drugs, or other psychotropic medication for the management of insomnia in older persons should be avoided, unless there is a clear pattern of addiction or inability to complete a withdrawal program. Nonpharmacological approaches to the management of insomnia should also be considered.
+
+Current evidence from systematic reviews and mega-trials indicates vitamin D supplementation does not improve physical function or prevent falls in community-dwelling older adults, even in those with vitamin D deficiency, but may reduce falls in older adults living in RACFs.
+
+**Home safety interventions** Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist. A meta-analysis showed that intensive interventions carried out by occupational therapists <a id="p640"></a>**[p. 640]** can reduce fall risk by 21% overall and by 39% for high-risk groups.
+
 These interventions included a comprehensive evaluation process of hazard identification and adequate follow up and support for adaptations and modifications, while involving the older person in priority setting.
 
 The effectiveness of home safety interventions appears to depend on safe mobility advice and subsequent behavioral change rather than purely on environmental modification as successful interventions have had an impact on outdoor falls as well as indoor falls. Home-modification interventions can also reduce injuries from falls. In a cluster RCT of 842 households benefiting from government aids, home modifications reduced the rate of injuries from falls by 26% and injuries specific to the home-modification intervention by 39%.
-
-> Current practice (not the book): an updated Cochrane review found that home fall-hazard reduction probably lowers the rate of falls by 26% overall and lowers it by 38% in people selected for higher fall risk, with no effect in people not selected for risk — Cochrane review (Clemson et al.), 2023.
 
 **Feet and footwear** Multifaceted podiatry interventions and multifactorial interventions incorporating podiatry can reduce falls by 23% and 27%, respectively, in older people living in the community, according to a meta-analysis and systematic review. These interventions comprise the <a id="p641"></a>**[p. 641]** provision of foot orthoses and/or new safe footwear, advice on footwear, foot and ankle exercises, and routine podiatry. One pilot study has investigated the effect of a podiatry intervention in RACFs residents, showing small protective effect on falls directly after the intervention delivery (3 months), which disappeared at 6-month follow-up.
 
@@ -244,8 +249,6 @@ The effectiveness of home safety interventions appears to depend on safe mobilit
 ### Multifactorial Fall Prevention Strategies
 
 Multifactorial interventions involve identifying a range of risk factors associated with falls and interventions based on the identified risk profile, and a recent Cochrane review of 43 trials conducted in community-dwellers found that multifactorial interventions reduced falls overall by 23%. Common strategies in multifactorial prevention programs are medication adjustment, home safety modifications, exercise programs, and education.
-
-> Current practice (not the book): the 2026 Cochrane update found that tailored multifactorial programs may reduce the falls rate (rate ratio 0.76, low certainty) but have little or no effect on the number of people who fall, and add no benefit over falls advice or education — Cochrane review, 2026.
 
 Residents of RACFs have a high prevalence of physical frailty and cognitive impairment, and in this setting, single approaches to intervention have generally not been shown to be effective. In contrast, multifactorial interventions provided by multidisciplinary teams with appropriate staff education have been shown to significantly reduce falls. Some of these trials have included comprehensive geriatric assessments of each patient whereas others have used specific fall-risk assessments. Multifactorial interventions successful at reducing falls in hospital inpatients include combinations of supervised exercise and balance training, resident and staff education, medication review, vitamin D supplementation, environmental review, walking aids, and provision of hip protectors.
 

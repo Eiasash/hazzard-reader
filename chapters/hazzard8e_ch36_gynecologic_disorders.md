@@ -173,7 +173,7 @@ Lichen simplex chronicus is characterized as an eczematoid disease of hyperkerat
 
 Lichen sclerosus is a chronic inflammatory disease that can occur at any age, its highest prevalence being after menopause. It may have an autoimmune etiology and is frequently associated with other autoimmune disorders. Pruritus is characteristic, but it may be asymptomatic. Typical lesions are porcelain white papules and plaques, often with areas of ecchymosis or purpura. Perianal involvement can create the classic “figure of eight” appearance. In more advanced cases, vulvar architecture is lost, with labial fusion, clitoral hood phimosis, and fissures. Scarring may lead to introital narrowing. The malignant potential of lichen sclerosus is debated but may be as high as 4% to 5%. Biopsy confirmation of the diagnosis and visual inspection at least annually are advisable. Treatment is necessary only to control symptoms. Typical regimens involve moderate strength topical glucocorticoids for at least 4 weeks, then tapering to a lower dosing frequency. A subsequent maintenance regimen of daily or twice-daily emollient may reduce the frequency of symptomatic flares. Estrogen has little or no effect on lichen sclerosus but can improve the resilience of unaffected areas, and estrogen cream can serve as an emollient.
 
-> Current practice (not the book): ultrapotent or potent topical corticosteroids (for example clobetasol propionate 0.05% ointment), with emollients, are the gold standard of care for genital lichen sclerosus, usually daily for about 3 months and then as long-term maintenance, and active disease is treated even without symptoms, to prevent scarring — EuroGuiDerm guideline on lichen sclerosus, 2024; European guideline for the management of vulval conditions, 2021.
+> Current practice (not the book): Exam: treat only symptoms, with a moderate-strength topical steroid for at least 4 weeks. Now: a potent one (clobetasol) daily for 3 months, then long-term maintenance, even without symptoms. <span class="study-source-link">— EuroGuiDerm, 2024; European vulval guideline, 2021</span>
 
 ### Lichen Planus
 
@@ -188,8 +188,6 @@ The differential diagnosis of genital ulceration includes sexually transmitted d
 Vulvar carcinoma is a rare malignancy and represents less than 5% of all cancers in the female genital tract. However, even though vulvar carcinoma remains uncommon, the incidence is increasing with an estimated 6020 new cases of vulvar carcinoma diagnosed in the United States annually and an estimated 1150 deaths from the disease. The average age of diagnosis is 68.7 with 70% of vulvar cancer diagnoses occurring in women over the age of 60.
 
 Squamous cell carcinomas (SCC) of the vulva are the most common histologic subtype, accounting for 90% of vulvar cancers. There are two distinct pathways involving the pathogenesis of SCC of the vulva and its precursor lesion, vulvar intraepithelial neoplasia (VIN). In the past, VIN included grades 1 to 3, but the nomenclature has recently changed, and VIN now refers only to high-grade lesions of <a id="p533"></a>**[p. 533]** the vulva. Human papillomavirus (HPV)-associated VIN, also referred to as usual type VIN, occurs more frequently in younger women and is mostly associated with the carcinogenic HPV genotypes, most commonly HPV 16. HPV-independent VIN, or differentiated VIN, occurs more frequently in older women and is associated with chronic inflammation that is secondary to underlying dermatologic conditions such as lichen sclerosus or lichen planus. The HPV-associated VIN develops slowly and then will spontaneously regress. On the other hand, the HPV-independent VIN is more likely to progress rapidly to invasive squamous cell cancer. Presentation is often with vulvar burning or pruritus.
-
-> Current practice (not the book): HPV-associated VIN is now termed vulvar high-grade squamous intraepithelial lesion (HSIL), a premalignant lesion in which spontaneous regression has been reported; differentiated VIN occurs mainly in elderly women and has the higher malignant potential — ISSVD terminology, 2015; European guideline for the management of vulval conditions, 2021.
 
 Vulvar cancer is surgically staged. The presence or absence of lymph node metastasis is the most important prognostic factor for women with this disease. Five-year survival in the absence of nodal metastasis is 91% compared to only 57% for patients with node-positive disease.
 
@@ -225,7 +223,7 @@ With these low doses, progestins to prevent endometrial hyperplasia or endometri
 
 Other non-estrogen therapies are less reliable in reducing dyspareunia and irritative voiding symptoms, but often relieve mild symptoms. Vaginal moisturizers are used on a regular basis, daily to weekly, to maintain epithelial moisture and vaginal pH. In addition, vaginal lubricants may be used for intercourse. Frequent sexual activity helps maintain supple tissues. Alternative hormonal agents (dehydroepiandrosterone, other SERMs, testosterone) are promising but not yet sufficiently studied.
 
-> Current practice (not the book): for bothersome genitourinary syndrome of menopause not relieved by over-the-counter therapies, low-dose vaginal estrogen, vaginal prasterone (DHEA) or oral ospemifene are recommended — North American Menopause Society position statement, 2022; Harrison 22e, p3145.
+> Current practice (not the book): Exam: vaginal DHEA (prasterone) is promising but not yet sufficiently studied; now: it is the second choice when vaginal estrogen, moisturizers or lubricants fail or are not tolerated. <span class="study-source-link">— NICE, 2024; Harrison 22e, p. 3145, 2025</span>
 
 <a id="p535"></a>**[p. 535]**
 
@@ -273,8 +271,6 @@ It is usually within the endocervical canal in older women and not visible. Its 
 
 Worldwide, cervical cancer is the most common gynecologic cancer and the fourth most common cancer overall in women. Most incident cases and 87% of cervical cancer-related deaths occur in less-developed countries due to the lack of access to appropriate screening and treatment of preinvasive disease. In the United States, there are an estimated 12,820 cervical cancer diagnoses and 4210 deaths annually. The risk of cervical cancer increases with age, and the case-fatality rate is higher in older women. While women over age 65 years represent approximately 14% of the US female population, more than 20% of new cervical cancer cases and a disproportionate amount of cervical cancer deaths are in this age group. Most of these are in unscreened or inadequately screened women. Three-fourths of cervical cancers are SCC; the remaining adeno-, adenosquamous, and clear cell carcinomas have higher mortality rates. In older women only half to two-thirds of cervical cancers are associated with HPV. Postcoital bleeding may occur at an early stage, but other symptoms (pain and bowel or bladder symptoms) are absent. Radical hysterectomy is the primary treatment for early-stage cervical cancer. Radiation therapy is used for locally advanced disease, as adjunctive treatment, when surgery is not an option, and along with chemotherapy for palliation.
 
-> Current practice (not the book): cervical cancer is the fifth most commonly diagnosed cancer in women globally, with about 604 000 new cases and 280 000 deaths in 2024 — WHO cervical cancer fact sheet, 2026.
-
 ### Cervical Cancer Screening (Table 36-4)
 
 The excess deaths from this mostly preventable malignancy are only avoided through screening, including “adequate” screening of older women. Screening older women provides equivalent benefit to screening younger women, that is, an equivalent reduction in severe cervical intraepithelial neoplasia (CIN) and, by inference, of cancer. However, due to low cancer incidence and long lead time, routine screening after age 65 provides little benefit if women have been adequately screened prior to this. The key to safe discontinuation is knowing the patient’s screening and risk factor history. The three main issues in older women are (1) when to discontinue screening, (2) in whom to continue screening, and until what point, and (3) the best screening modalities.
@@ -301,8 +297,6 @@ The excess deaths from this mostly preventable malignancy are only avoided throu
 
 Cervical cancer screening has evolved from microscopy of exfoliated cells in the vagina to detect current cancer, introduced by Georgios Papanikolaou in 1928, to prevention of cancer through HPV genotyping, with or without cervical cytology. Testing options, recommendations, and guidelines have changed several times in recent years, and will continue to evolve. Cervical cytology with HPV co-testing should be obtained every 5 years in women over age 30. Updated guidelines and algorithms are available from the American Society for Colposcopy and Cervical Pathology (www.asccp.org).
 
-> Current practice (not the book): Israel’s health basket covers cervical screening for women aged 25–65. A woman aged 65 or older who has had no cervical screening in the past ten years is eligible for one screening test. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">MoH 1/2023</a>)</span>
-
 The ACOG, American Society for Colposcopy and Cervical Pathology (ASCCP), the United States Preventive Services Task Force (USPSTF), the American Cancer Society (ACS), and other organizations recommend discontinuing cervical screening after appropriate criteria are met. The criteria include that the patient should be age 65 or older, low risk, and have had adequate negative screening. *[sic — the book's own Table 36-4, p537, gives Age > 65, the form of the USPSTF 2018 recommendation]* Adequate is defined as three consecutive negative cervical cytology tests or two negative cytologic tests with negative HPV co-testing in the past 10 years, the most recent of which was within the past 5 years. Ideally the final test would include HPV genotyping. Women older than 65 should continue with screening until these criteria are met. Screening should continue for at least 25 years after documented regression or treatment of a precancerous lesion, even if this extends after age 65. Having a new sexual partner after age 65 does not necessitate additional screening.
 
 Screening of women who have undergone a total hysterectomy (corpus et cervix uteri) is not recommended unless the hysterectomy was performed for dysplasia, for cancer or the woman is a DES daughter. The positive predictive value of vaginal cuff cytology after hysterectomy for benign disease is approximately zero. Many women do not know whether their hysterectomy was total or supracervical (corpus alone). This can be determined at the initial pelvic examination. If a cervix is unexpectedly discovered, adequate screening should be performed before discontinuation.
@@ -323,11 +317,7 @@ Type I endometrial cancer is associated with traditional risk factors related to
 
 Endometrial cancer is the most common sentinel cancer in Lynch syndrome, an autosomal dominant condition caused by germline mutations in mismatch repair genes. Lynch syndrome accounts for 2% to 5% of endometrial cancers and is more associated with younger age and type I histomorphology. The question of universal versus selective genetic screening in endometrial cancer patients remains to be resolved. The 2014 Clinical Practice Statement from the Society for Gynecologic Oncology (SGO) recommends that “all women who are diagnosed with endometrial cancer should undergo systematic clinical screening for Lynch syndrome (review of personal and family history) and/or molecular screening. Molecular screening of endometrial cancers for Lynch syndrome is the preferred strategy when resources are available.”
 
-> Current practice (not the book): every endometrial cancer is now tested for mismatch-repair deficiency or microsatellite instability, and FIGO 2023 staging encourages complete molecular classification (POLE-mutated, mismatch-repair deficient, no specific molecular profile, p53-abnormal) of all endometrial cancers — Harrison 22e, p714; FIGO endometrial cancer staging, 2023.
-
 A hysterectomy with bilateral salpingo-oophorectomy, lymph node sampling, and tumor debulking is required for endometrial cancer staging and is the mainstay of treatment. Radiation and/or chemotherapy may be used adjunctively or in women who are too frail to undergo surgery. Overall, 5-year survival is estimated at 82% since bleeding usually leads to early diagnosis and treatment. Older age is associated with a worse prognosis because more aggressive tumors are relatively more common, as well as due to comorbidity, late diagnosis, and lack of aggressive treatment.
-
-> Current practice (not the book): sentinel lymph node mapping provides staging and prognostic information, whereas resecting the lymph nodes does not improve outcome, and the FIGO 2023 stage includes histological type, tumor pattern and molecular classification — Harrison 22e, p714; FIGO endometrial cancer staging, 2023.
 
 Malignant lesions of the myometrium include leiomyosarcoma and other sarcomatoid tumors. These are less likely to cause bleeding in early stages, and may only be detected by the presence of an enlarging uterus or pelvic mass, or be discovered after hysterectomy. Incidence of leiomyosarcoma peaks in the sixth and seventh decades. They are aggressive tumors with high metastatic potential. Treatment involves surgery, chemotherapy, and radiation. Extension of tumor beyond the confines of the uterus is associated with a poor prognosis.
 
@@ -359,7 +349,7 @@ An abnormal appearing cervix warrants biopsy. Bimanual and rectal examinations w
 
 Regardless of other findings, the endometrium must be evaluated with a biopsy or transvaginal ultrasound in the setting of postmenopausal bleeding. Office biopsy can have greater than 99% sensitivity, but not all devices achieve this. ACOG states that endometrial sampling may be deferred if the endometrial thickness is 4 mm or less. However, biopsy for tissue diagnosis is preferable to sonography to evaluate the endometrium in older women or in those with recurrent or persistent bleeding regardless of imaging.
 
-> Current practice (not the book): transvaginal ultrasound plus endometrial sampling is recommended as the initial evaluation for most patients with postmenopausal bleeding; the biopsy may be omitted only with a single episode, a fully visualized endometrium of 4 mm or less, no risk factor strongly associated with malignancy, and access to prompt gynecologic care and follow-up — ACOG Clinical Practice Update, 2026.
+> Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, at 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
 
 No guidelines have been established for the evaluation of vaginal bleeding in frail, impaired older women. Even if aggressive treatments are not an option, palliative management improves when the disease process is understood. Evaluation of vaginal bleeding including biopsy can always be recommended, guided by clinical judgement and the patient’s wishes.
 
@@ -375,7 +365,7 @@ Transvaginal ultrasound is the preferred imaging study for adnexal masses. Magne
 
 Simple cysts less than 10-cm diameter will resolve spontaneously in half of older patients, indicating they were functional cysts. Most of the persistent ones eventually excised are benign epithelial tumors. Complex ovarian masses, with loculations or solid components, comprise 3% of postmenopausal adnexal masses. These are more concerning for neoplasia, but up to half may also resolve spontaneously. If an asymptomatic simple cyst is smaller than 10-cm diameter on transvaginal ultrasound and the serum CA-125 is not elevated, the usual plan is to repeat these studies in 3 to 6 months. Indications for urgent gynecologic consultation include size greater than or equal to 10 cm, complex components, or an elevated CA-125.
 
-> Current practice (not the book): in postmenopausal women, unilateral, unilocular simple ovarian cysts of 3 cm or less need no routine follow-up — RCOG Green-top Guideline 34, 2025 amendment.
+> Current practice (not the book): Exam: repeat ultrasound and CA-125 in 3 to 6 months for a simple cyst under 10 cm with a normal CA-125. Now: no routine follow-up when it is one-sided, unilocular and 3 cm or less. <span class="study-source-link">— RCOG, 2025</span>
 
 ### Ovarian Cancer
 
@@ -384,8 +374,6 @@ Ovarian cancer is the deadliest of the gynecologic cancers and is the fifth lead
 Most ovarian malignancies in older women are epithelial. The paradigm of epithelial ovarian cancer pathogenesis has undergone radical changes in the past decade. Rather than arising from the ovarian cortex, most cancers are likely derived from the fallopian tube or the endometrium. Epithelial ovarian cancers are now divided into two broad categories. The relatively indolent type I tumors are comprised of low-grade serous, low-grade endometrioid, clear cell, and mucinous carcinomas, and Brenner tumors. Type II tumors are high-grade serous, high-grade endometrioid, and other aggressive carcinomas. While these new distinctions have few direct implications for geriatrics practice, they have expanded preventive surgical strategies. ACOG recommends performing incidental bilateral salpingectomy whenever possible. Older women already routinely undergo bilateral salpingo-oophorectomy incidental to abdominal <a id="p540"></a>**[p. 540]** hysterectomy, but not routinely during vaginal surgery. This should be considered in preoperative planning, but there are inadequate data to fully inform this decision.
 
 Surgery is indicated for most women with ovarian cancer, even in advanced age, both for staging and improved survival with optimal tumor debulking. Treatment outcomes are better on average when the initial surgery is performed by a gynecologic oncologist rather than a general gynecologist, due to more complete staging and debulking. Having one surgery for diagnosis and partial treatment, then a subsequent one to finish the staging and treatment is associated with worse outcomes. This may have implications for referrals from a geriatrics practice.
-
-> Current practice (not the book): germline BRCA1/2 testing is recommended for all epithelial ovarian cancers, and in women with evidence of functional homologous DNA repair defects, oral PARP inhibitors (niraparib, olaparib, rucaparib) given as consolidation after platinum-based chemotherapy improve survival outcomes — Harrison 22e, pp710, 712.
 
 ## HORMONES
 
@@ -399,11 +387,11 @@ Estrogen and estrogen plus progestin hormone therapy (HT) following menopause ha
 
 While initiation of HT after age 65 is contraindicated, continuation of HT taken since menopause should be decided on an individualized basis. The ACOG and the North American Menopause Society (NAMS) recommend that the lowest effective dose of systemic estrogen (plus progestin if uterus is present) should be used and estrogen replacement not be used for disease prevention. The marginal risk of continuation is very small. However, given the association with stroke and cardiovascular events, most women over age 65 will choose to discontinue HT. The issue then becomes how to discontinue without suffering excessive menopausal symptoms.
 
-> Current practice (not the book): starting systemic hormone therapy at 60 or older or more than 10 years after menopause has a less favorable benefit-risk balance because of greater absolute risks of coronary heart disease, stroke, venous thromboembolism and dementia, and the decision is individualized rather than contraindicated — North American Menopause Society position statement, 2022.
+> Current practice (not the book): Exam: starting systemic hormone therapy after 65 is contraindicated. Now: from 60, or over 10 years after menopause, decide individually and with caution; avoid it when breast cancer or cardiovascular risk is moderate or high. <span class="study-source-link">— Harrison 22e, p. 3148, 2025; NAMS, 2022</span>
 
 Four randomized trials studying fewer than 300 women have evaluated abrupt discontinuation versus tapering over 2 weeks, 4 weeks, 4 months, and 6 months. Overall successful discontinuation rates were similar, but symptoms were generally greater in the abrupt discontinuation groups. Roughly half of women tolerate sudden cessation but do better with ongoing clinical support for up to 3 years. Others experience unacceptable vasomotor symptoms, insomnia, irritability, short-term memory loss, or fatigue and resume HT. Anecdotally, tapering over an even longer time would yield greater success with fewer symptoms. Unless urgent, this can be done as slowly as necessary, reducing the dose every few months or annually. When the lowest commercially available dose has been reached, the taper can be continued dropping one weekly dose at a time once a month or as tolerated. Vasomotor symptoms can also be ameliorated with nonhormonal medications. Paroxetine, clonidine, and gabapentin have all shown efficacy in symptom management; however, paroxetine is the only nonhormonal agent with FDA approval for this indication. These may be trialed as initial therapy or as management after discontinuation of hormonal therapy. Each of these drugs have significant side effects in the older population.
 
-> Current practice (not the book): Paroxetine mesylate and fezolinetant are nonhormonal options for menopausal vasomotor symptoms. Evidence for clonidine is inconsistent (Harrison 22e, pp. 3143, 3145).
+> Current practice (not the book): Exam: paroxetine is the only FDA-approved nonhormonal drug for hot flushes, and clonidine also works. Now: fezolinetant is approved too, and the evidence for clonidine is inconsistent. <span class="study-source-link">— Harrison 22e, p. 3143, 2025</span>
 
 Occasionally an older woman not taking estrogen experiences new-onset vasomotor symptoms. Pertinent history includes onset, frequency, duration, timing during the day or night, facial erythema, perspiration, flushed feelings, associated activities, and her symptoms at the time of menopause. Medications or supplements are often implicated in new symptoms; however, other etiologies should be evaluated including thyroid function. While hormone-related vasomotor symptoms do not suddenly arise years after a decline in estrogen, it is unclear in some cases whether hormones could be involved. A trial of estrogen therapy for 1 to 3 months can be informative or educational. Transdermal administration would minimize the risk of a vascular event as this avoids first-pass metabolism in the liver.
 
@@ -477,6 +465,10 @@ A rectocele is a protrusion of the rectum through the posterior wall of the vagi
 
 An enterocele is a herniation of small bowel and peritoneum through the apical vagina or between the uterosacral ligaments and rectovaginal space (Figure 36-6). It is the only true hernia among the various forms of POP. It is more common in women who have undergone prior hysterectomy. However, it can be present in any posterior vaginal wall prolapse, and rarely in anterior compartment prolapse.
 
+![Figure 36-6](hazzard8e_ch36_figure-36-6_p544.webp)
+
+*FIGURE 36-6. Sagittal view of an enterocele.*
+
 Rectal prolapse involves protrusion of the rectum through the anal sphincter with tissue extending beyond the anal verge. It may or may not be associated with hemorrhoids. Symptoms of rectal prolapse can include pain, bleeding, or defecatory dysfunction. Many patients experience both fecal incontinence and constipation. Careful examination is needed to determine if the rectal prolapse can be reduced. In cases where reduction is not possible, <a id="p543"></a>**[p. 543]** tissue incarceration and necrosis may develop. Patients with rectal prolapse should be referred to a colorectal surgeon or gastroenterologist for additional evaluation and treatment.
 
 ![Figure 36-4](hazzard8e_ch36_figure-36-4_p543.webp)
@@ -493,6 +485,10 @@ Several different systems have been designed to grade the degree of POP based on
 
 It includes multiple anatomic measurements in relation to the vaginal introitus. In most systems, the hymenal ring is used to define the vaginal introitus. A clear understanding and documentation of the extent of prolapse is useful for surgical planning and for following progress over time (Figure 36-7).
 
+![Figure 36-7](hazzard8e_ch36_figure-36-7_p545.webp)
+
+*FIGURE 36-7. Treatment of pelvic organ prolapse. (Reproduced with permission from Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175[1]:10–17.)* *[sic — the figure illustrates POP-Q anatomic staging landmarks rather than treatment]*
+
 ### Treatment of Pelvic Organ Prolapse
 
 Most treatments are aimed at reducing the prolapse back into the vaginal canal and correcting vaginal anatomy (see Table 36-6). Ulcerations of the vaginal epithelium may respond to topical estrogen therapy. Barrier compounds may also be helpful to reduce tissue irritation.
@@ -507,15 +503,7 @@ With respect to pelvic floor muscle exercises, they may limit the progression of
 
 The use of a pessary has been considered an excellent option for nonsurgical management of POP and UI. Patient acceptance is relatively high when appropriately counseled. There are a number of different sizes and shapes for pessaries and most of them are made from silicone.
 
-![Figure 36-6](hazzard8e_ch36_figure-36-6_p544.webp)
-
-*FIGURE 36-6. Sagittal view of an enterocele.*
-
 <a id="p545"></a>**[p. 545]**
-
-![Figure 36-7](hazzard8e_ch36_figure-36-7_p545.webp)
-
-*FIGURE 36-7. Treatment of pelvic organ prolapse. (Reproduced with permission from Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175[1]:10–17.)* *[sic — the figure illustrates POP-Q anatomic staging landmarks rather than treatment]*
 
 The risk factors for a failed fitting include a large genital hiatus and a short vaginal length. Pessaries provide pelvic organ support within the vaginal vault. There are two categories of pessaries for POP: support pessaries and space-filling pessaries. The ring pessary (with a diaphragm) is one of the most used support pessaries while the Gellhorn pessary is a commonly used space-filling pessary. Most women who have a stage II or stage III prolapse are successfully fitted with ring pessaries while women with stage IV prolapse usually require a Gellhorn pessary.
 

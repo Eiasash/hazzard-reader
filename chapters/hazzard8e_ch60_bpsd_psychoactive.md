@@ -160,8 +160,6 @@ Once the underlying cause is corrected, a patients’ mental status and behavior
 
 • Risperidone (0.25–0.5 mg oral <del>or intravenous</del> every 6 hours as needed for agitation)
 
-> Current practice (not the book): Intravenous haloperidol can prolong QT and precipitate arrhythmias. Monitor the ECG if using this route (haloperidol injection prescribing information).
-
 ### Depressive Symptoms
 
 Major depressive disorder is a heterogeneous syndrome with a wide severity range. Symptoms include sleep disturbance, reduced energy, anhedonia, guilt, and suicidal ideation. It may include psychotic symptoms such as delusions and hallucinations. In individuals with dementia who experience new symptoms of depression, it can generally be presumed that the depressive symptoms are due to underlying neurodegeneration. Depressive symptoms of poor concentration, memory deficits, and anhedonia may be confused for cognitive deficits and apathy that are common to dementia.
@@ -349,10 +347,6 @@ Aside from depression, antidepressants are also used to treat other NPS, includi
 
 > **US drug information.** Doses refer to the US formulations at publication. The table's footnote qualifies the maximum daily doses only: "Maximum recommended dosage for patients greater than 60 years of age" (p929). Israeli registration and reimbursement can differ from US practice, and newer approvals may change the available choices. Exam questions on this table use these values. For a specific product in Israel, check its current local label.
 
-> Current practice (not the book): the 2023 AGS Beers Criteria list mirtazapine, with SSRIs, SNRIs and TCAs, among drugs that may cause or worsen SIADH or hyponatremia (monitor sodium); bupropion is not on that list — AGS Beers Criteria, 2023.
-
-> Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding strongly anticholinergic antidepressants in older adults, nortriptyline, desipramine and paroxetine among them (high-quality evidence, strong recommendation) — AGS Beers Criteria, 2023.
-
 **Selective serotonin reuptake inhibitors** Selective serotonin reuptake inhibitors (SSRIs) act on the serotonergic system by blocking its presynaptic reuptake. They are considered first-line therapy for late-life depression and are generally well tolerated compared to other classes of antidepressants such as TCAs. In the context of dementia, however, systematic reviews and meta-analysis have found little or no difference between groups treated with SSRIs and placebo in depressive symptoms. Fluoxetine has not been associated with improvements in NPS. Though initial findings for sertraline reported promising effects for depression, subsequent larger studies have not found evidence that sertraline is superior to placebo in the treatment of depression in dementia. There is growing evidence, though, for a role of SSRIs in the management of agitation in dementia. The Citalopram for Agitation in Alzheimer’s Disease (CitAD) study, a randomized placebo-controlled trial, found that participants in the citalopram group had significant improvement in agitation, measures of caregiver stress, improved performance on ADLs, and reduced use of emergency medications for agitation (lorazepam) compared to placebo.
 
 <strong>Trial detail. CitAD found improvement on selected agitation outcomes and caregiver distress. Differences in activities of daily living and rescue lorazepam use were not significant.</strong> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4086818/">CitAD, Table 2</a>
@@ -370,8 +364,6 @@ Though SSRIs are generally well tolerated, common side effects include nausea, d
 **Trial numbers.** The pilot enrolled 24 people in total. Eight received mirtazapine and 16 received placebo. Nighttime sleep did not improve, and daytime sleepiness increased in the mirtazapine group. [Scoralick et al., placebo-controlled trial](https://pubmed.ncbi.nlm.nih.gov/26818096/)
 
 > **Printed wording.** "nonadrenergic" and "sleep duration of efficiency" (sic): printed literally on p930 for "noradrenergic" and "sleep duration or efficiency".
-
-> Current practice (not the book): in the SYMBAD trial (204 people with Alzheimer disease and agitation), mirtazapine did not reduce agitation more than placebo at 12 weeks, and more deaths occurred by week 16 with mirtazapine (7 against 1; of marginal statistical significance) — Banerjee et al., Lancet, 2021.
 
 **Bupropion** Bupropion is a dual inhibitor of norepinephrine and dopamine reuptake. Though it has been shown to be effective in depressed older adults, its use specifically for NPS has not been extensively studied. One RCT reported it was ineffective for the treatment of apathy in Huntington disease. Buproprion should be avoided in individuals with a history of seizures or psychotic symptoms.
 
@@ -399,7 +391,7 @@ Case reports, retrospective chart reviews, and one open-label trial (which allow
 
 **Cholinesterase inhibitors and memantine** Cholinesterase inhibitors (AChI), such as donepezil, galantamine, and rivastigmine, and memantine, a noncompetitive N-methyl-aspartate (NMDA) antagonist, are symptomatic therapies for cognitive symptoms in Alzheimer dementia. They are approved for treatment of mild to moderate AD, while memantine is approved for treatment of moderate to severe AD. Evidence for their efficacy in treating NPS is limited. Meta-analyses of randomized controlled trials have found that donepezil, galantamine, and memantine are superior to placebo in reducing emergence of NPS, though the effects are modest compared to that of neuroleptics. Combination therapy of AChI and memantine, which is sometimes used in moderate to severe AD, has been shown in meta-analysis to have superior outcomes in reducing NPS compared to monotherapy and placebo. In general, AChI and memantine should not be considered first-line pharmacologic agents in the management of acute NPS of moderate or greater severity. Given their potential benefit in delaying cognitive symptom progression and modest improvement of NPS, however, they remain reasonable options for treating chronic NPS in dementia.
 
-> Current practice (not the book): The product labels distinguish the disease stages studied: donepezil and the rivastigmine patch include mild through severe Alzheimer disease, galantamine mild to moderate disease, and memantine moderate to severe disease (Aricept, Exelon patch, galantamine and memantine prescribing information).
+> Current practice (not the book): Exam and now: donepezil and the rivastigmine patch also in severe Alzheimer disease, as in Chapter 59 (p. 912); only galantamine stops at moderate disease. The mild-to-moderate limit here is out of date — Aricept prescribing information, 2021; Exelon Patch prescribing information, 2024.
 
 Both AChI and memantine are generally well tolerated. Common side effects of AChIs include vomiting, diarrhea, dyspepsia, anorexia, eight loss, dyspepsia, headache, dizziness, insomnia, and vagotonic effects leading to bradycardia and heart block. Common side effects of memantine include dizziness, headache, confusion, constipation, and fatigue.
 

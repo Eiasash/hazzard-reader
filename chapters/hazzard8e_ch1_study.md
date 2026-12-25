@@ -55,8 +55,6 @@ In rhesus monkeys, reduced food intake delays many aging and disease indices. Ho
 
 In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Current data do not justify prescribing food or protein restriction** to older patients for longevity.
 
-> **Current practice (not the book):** The Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy (CALERIE) trial reached 11.9% calorie restriction over 2 years (target 25%). It improved cardiometabolic risk factors in average-weight adults without measuring survival<span class="study-source-link"> (Harrison 22e, p. 3874, 2025)</span>.
-
 ### Proposed mechanisms
 
 How DR works remains **unproven**. In invertebrates, DR alters stress resistance, mitochondrial respiration, and protein synthesis, partly via nutrient perception. In rodents, leanness and lower global metabolism do not fully explain the benefit. Mitochondrial respiration rises in some tissues and electron transport efficiency rises, while reactive oxygen species (ROS) damage falls in tissues such as liver.
@@ -196,8 +194,6 @@ Early counts of senescent cells below 0.1% in old donors have been revised upwar
 
 Senescent cells can be deleted genetically in adult mice, and senolytic drugs are under study. Human efficacy and safety remain unproven while trials proceed in osteoarthritis and Alzheimer disease. Short telomeres can also impair mitochondria, so damaged telomeres might act even in largely postmitotic tissues such as liver.
 
-> **Current practice (not the book):** Aging biology recognizes 12 biological processes, including disabled macroautophagy, chronic inflammation, and dysbiosis. Experimental senolytics include dasatinib, quercetin, and fisetin. Protein restriction raises fibroblast growth factor 21, whose overexpression extends mouse lifespan. — Harrison 22e, pp. 3871–3873, 2025.
-
 <p class="section-sources">Sources: <a href="?chapter=1#p13">Hazzard pp. 13–14</a></p>
 
 ## Genetic background, body size and tissue signaling
@@ -249,9 +245,7 @@ Acarbose, males (smaller female gain) | 22% | p. 17
 Canagliflozin, males median only | 14% | p. 17
 ```
 
-Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses.
-
-> **Current practice (not the book):** Rapamycin’s potential for extending human lifespan is likely to be limited by immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia, while metformin and spermidine remain under study<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
+Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Because ITP mice rarely develop diabetes and die mostly of cancer, acarbose and canagliflozin highlight transient glucose surges in aging. In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses, but immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia are likely to limit rapamycin as a longevity drug<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a></p>
 

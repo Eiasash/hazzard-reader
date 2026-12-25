@@ -12,6 +12,8 @@ Catherine E. DuBeau, Christopher D. Ortengren
 
 Many terms are used to describe benign prostate disease, often interchangeably. Precision is important, however, because the conditions overlap only partially (Figure 38-1). Benign prostate hyperplasia (BPH) is a histologic condition characterized by benign proliferation of stromal and/or epithelial prostate tissue. Its prevalence increases with age and is nearly universally present in men by the ninth decade. Benign prostate enlargement (BPE) occurs in about half of men with BPH, and is quantified by milliliters of prostate tissue (eg, as measured by ultrasound). Bladder outlet obstruction (BOO) occurs in only a subset of men with BPE.
 
+![Figure 38-1](hazzard8e_ch38_figure-38-1_p556.webp)
+
 #### Learning Objectives
 
 - Understand the epidemiology and pathophysiology of benign prostate disease in older men.
@@ -42,13 +44,13 @@ Progression of benign prostate disease is defined as worsening LUTS, acute urina
 
 <a id="p556"></a>**[p. 556]**
 
-![Figure 38-1](hazzard8e_ch38_figure-38-1_p556.webp)
-
 cohort of men with moderate LUTS, by 1 year, symptoms had improved in 16% and worsened in only 24%, and at 4 years, symptoms were only mild in 13%, unchanged in 46%, and worse in 41%. The worsening of LUTS and the
 
 ![Figure 38-2](hazzard8e_ch38_figure-38-2_p556.webp)
 
 need for medication and surgery differ by age, with the proportion developing severe LUTS and treatment increasing with age (Figure 38-4). The incidence of AUR in men with LUTS and benign prostate disease is low; in a meta-analysis including 6100 moderately symptomatic men, the incidence of AUR was 13.7 per 1000 patient-years in all men, and considerably higher in men aged 70 or older or taking anticholinergic agents (34.7 per 1000 patient-years). Higher baseline prostate-specific antigen (PSA) levels are associated with greater risk of AUR and surgery; 7.8% of men with PSA levels up to 1.3 ng/mL develop AUR and/or require surgery by the fourth year, compared with 13% of men with PSA levels 1.4 to 3.2 ng/mL, and 20% with PSA levels 3.3 to 12 ng/mL. Change in PSA over time (PSA velocity), however, is not associated with AUR or surgery. As PSA is strongly correlated with prostate volume, it is not surprising that higher volumes (> 30–40 mL by ultrasound) are associated with worsening LUTS and AUR. Other factors that increase AUR risk include previous episode(s) of retention, baseline postvoiding residual volume (PVR) greater than 100 mL, worsening LUTS, and failure to respond to α-blocker treatment. It is important to remember that not all men with BPE will have LUTS.
+
+![Figure 38-4](hazzard8e_ch38_figure-38-4_p557.webp)
 
 LUTS are strongly related to poorer health and decreased quality of life. Bother from urinary symptoms and poorer health status (self-reported health, SF-12 Physical Summary Scale, or difficulty with instrumental activities
 
@@ -67,8 +69,6 @@ Prostate hyperplasia occurs when prostate cell proliferation exceeds programmed 
 BPH occurs predominantly in the prostatic periurethral transitional zone, unlike prostate cancer, which tends to occur in more peripheral areas. BPH and prostate cancer are genetically distinct, and one is not a risk factor for the other.
 
 The development of stromal and epithelial hyperplasia in BPH is androgen- and aging-dependent, and involves numerous paracrine and autocrine factors. The trophic androgen for prostate growth is dihydrotestosterone, produced from testosterone within the prostate by the enzyme 5α-reductase (thus the utility of 5α-reductase inhibitors
-
-![Figure 38-4](hazzard8e_ch38_figure-38-4_p557.webp)
 
 <a id="p558"></a>**[p. 558]**
 
@@ -108,6 +108,16 @@ BPH, benign prostatic hyperplasia; BPE, benign prostatic enlargement; BOO, bladd
 <a id="p559"></a>**[p. 559]**
 
 ![Figure 38-5](hazzard8e_ch38_figure-38-5_p559.webp)
+
+**In words (Figure 38-5)**
+
+1. Recommended evaluation: Medical history; Physial exam; IPSS; Urinalysis; Consider PVR / uroflow — then branch to Complicated LUTS, Predominant/bothersome nocturia, or Standard treatment.
+2. If Complicated LUTS (Hematuria; Pain; Infection; Neurological disease; PVR > 300), then Urology referral.
+3. If Predominant/bothersome nocturia (Do Frequency-Volume Chart), then either Nocturnal polyuria (see text), or No polyuria then Standard treatment.
+4. Standard treatment (Address modifiable factors; Lifestyle discussion; Consider trial of medical therapy) — then Improvement (Continue therapy, routine follow-up), Failure then Urology referral, or First line: Alpha-blocker.
+5. First line: Alpha-blocker — then either Improvement (Continue therapy, routine follow-up), or Inadequate response / unable to tolerate.
+6. Inadequate response / unable to tolerate — then If urgency predominant, consider OAB treatment; Consider trial of PDE5; or Consider adding 5ARI if large prostate (dashed connectors between the three boxes) — then Improvement (Continue therapy, routine follow-up) (solid arrow) or Failure (dashed arrow) then Urology referral.
+7. Key: 5ARI, 5α-reductase inhibitor; OAB, overactive bladder; IPSS, International Prostate Symptom Score; LUTS, lower urinary tract symptoms; PDE5, phosphodiesterase 5; PVR, postvoiding residual volume; UTI, urinary tract infection.
 
 or physiologic measures. Older men always should be evaluated for causes of LUTS other than prostate disease. The history and review of systems should question patients about hematuria, dysuria, and pelvic pain (rare in benign prostate disease, more suggestive of infection, bladder stone, prostate or bladder cancers); episodes of urinary retention; cardiac symptoms (regarding possible congestive heart failure in patients with nocturia); bowel and sexual function; type and amount of fluid intake (in relationship to frequency and nocturia symptoms); and sleep disturbance. All medications (including nonprescription drugs) must be reviewed, with a focus on drugs that can decrease detrusor contractility (anticholinergics, calcium channel blockers), diuretics, drugs that can cause pedal edema and contribute to nocturia, and α-adrenergic agents.
 
@@ -198,8 +208,6 @@ many prostate-specific treatments are not very effective for it.
 Nocturia is defined as voiding at least once during the normal hours of sleep. Almost 80% of older men have nocturia, which is the most bothersome of all of the LUTS associated with benign prostate disease. Moreover, nocturia 2 or more times a night is associated with hypertension, cardiovascular disease, and increased mortality. The three main causes of nocturia are LUT pathophysiology, nocturnal polyuria, and sleep disturbance (Table 38-4). The latter two causes are especially important in older men because of the many age-related changes, comorbid conditions, and medications that can cause them.
 
 <span id="ch38-nocturnal-output"></span>Nocturnal polyuria is defined as the excretion of one-third or greater of the daily (24-hour) urine output during normal sleeping hours. Older persons are prone to nocturnal polyuria, possibly due to higher nocturnal atrial natriuretic peptide levels and/or altered secretion of vasopressin. Some older persons may excrete 50% or more of their 24-hour urine output during the night. For this reason, one episode of nocturia is considered normal in older persons and even the best treatment may not be able to completely eliminate nocturia. Another cause of nocturnal polyuria is peripheral edema; because edema fluid mobilizes when the patient reclines, leading to increased urine output. Sleep apnea is an underappreciated cause of nocturnal polyuria; apnea should be suspected when the patient or his partner report loud snoring, apneic periods, excessive daytime sleepiness, and morning headaches, and in men who are obese and/or have hypertension. Tools such as the Epworth Sleepiness Scale or STOP-BANG can help assess apnea risk. Importantly, treatment of apnea with continuous positive airway pressure (CPAP) reduces nocturia. (See Chapter 44 on sleep disorders.)
-
-> Current practice (not the book): EAU defines nocturnal polyuria as night output above 33% of 24-hour output in people over 65; it recommends desmopressin for nocturia due to nocturnal polyuria in men under 65 (weak recommendation); low-dose desmopressin may also be prescribed over 65 if serum sodium is normal, after a benefit–risk discussion, with caution above 75 (under-represented in trials); serum sodium is checked at baseline, day 3, day 7 and 1 month, then periodically, and more often over 65 — EAU male LUTS guideline, 2026.
 
 When aroused owing to primary sleep disorders, patients may sense their bladder volume (which tends to be higher at night) and get up and void, and report these episodes as “nocturia.” Common causes of sleep disturbance in older persons include age-related changes in sleep architecture (see Chapter 44), pain (eg, from arthritis), depression, restless leg syndrome, gastric reflux, pulmonary and cardiac diseases, dementia, Parkinson disease, and the effects of many medications (see Table 38-4).
 
@@ -354,7 +362,7 @@ AUA, American Urological Association; BPH, benign prostatic hypertrophy; LUTS, l
 
 *Data from Parsons JK, Lerner LB, Barry MJ, et al. Management of Benign Prostatic Hyperplasia/Lower Urinary Tract Symptoms: AUA Guideline 2021. American Urological Association.*
 
-> Current practice (not the book): where the 2021 AUA statements in Table 38-6 differ from current guidance — the EAU uses prostate volume above 40 mL for a 5α-reductase inhibitor; allows an α1-blocker plus a PDE5 inhibitor (weak recommendation, modest effect) when better erectile function is wanted, although the tadalafil label calls the combination not recommended for BPH; advises not starting an α1-blocker before scheduled cataract surgery; recommends a β3-agonist alone for men with moderate-to-severe storage LUTS; and avoids antimuscarinics when the PVR is above 150 mL — EAU male LUTS guideline, 2026; Cialis label, 2026.
+> Current practice (not the book): Exam: for storage symptoms give mirabegron or vibegron only together with an α-blocker; alone they are not effective. Now: either one alone is recommended for moderate-to-severe storage symptoms — EAU male LUTS guideline, 2026.
 
 Multiple medical problems, frailty, and short life expectancy need not preclude treatment of benign prostate disease. The broad range of available therapies permits tailoring to the desired immediacy of symptom relief, avoidance of specific adverse effects, and patient comorbidity. Noninvasive treatment is possible in care settings where adequate clinical monitoring and medication adjustment are possible. Assisted-living residents and other vulnerable men may require skilled nursing facility care after surgical interventions in order to monitor PVR and provide physical therapy for improved mobility. Across settings, surgery may not be desirable for men at high risk for in-hospital functional and cognitive decline.
 
@@ -368,7 +376,7 @@ Management of benign prostate disease and LUTS in older men should incorporate i
 
 • Avoiding harms from treatment. Several medications used to treat LUTS are included in the Beers Criteria of potentially inappropriate medications in older persons (see Chapter 22, Medication Prescribing and De-Prescribing). These include antimuscarinics and α-blockers (in patients with falls and previous fractures). LUTS management frequently involves medications or treatments that can cause or worsen erectile dysfunction (ED). The likely harm from a specific treatment in a particular patient must be carefully considered.
 
-> Current practice (not the book): AGS Beers 2023 advises avoiding doxazosin, prazosin and terazosin as antihypertensives and in syncope (not as a falls criterion), and lists bladder antimuscarinics among strongly anticholinergic drugs to avoid in dementia, delirium and a history of falls or fractures — AGS Beers Criteria, 2023.
+> Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope — AGS Beers Criteria, 2023.
 
 • Appropriate prescribing: These principles include starting at the lowest possible dose, and avoidance of drug-drug and drug-disease interactions. For example, all α-blockers can cause significant hypotension (especially in patients with hypertension), several interact with other drugs that induce or inhibit the P450 system, and doxazosin can exacerbate congestive heart failure. The half-lives of silodosin (34 hours) and tamsulosin (15 hours) may allow for off-label, less than daily dosing.
 
@@ -389,8 +397,6 @@ Self-management techniques can be effective. One such program, comprising educat
 Medications (Table 38-7)
 
 <span id="ch38-alpha-blockade"></span>α-Adrenergic Blockers α-Adrenergic blockers are the mainstay of medical treatment for BPH-related LUTS. A recent network meta-analysis found α-blockers more effective than all other medications for BPH-related LUTS. They work by several mechanisms: decreased contractility of prostatic tissue, capsule, and urethra; increased apoptosis caused by higher levels of tumor growth factor-β; and improved vascular flow to the detrusor. The nonselective agents—terazosin and doxazosin—target α1B and α1D receptors, which are also found outside the LUT and can lead to adverse effects, especially cardiac. There are scant data on prazosin for treatment of BPH-associated LUTS. Selective agents target the α1A receptors that are specific to the prostate, and include tamsulosin (0.4–0.8 mg daily), alfuzosin (10 mg daily), and silodosin (8 mg daily [4 mg with renal impairment]).
-
-> Current practice (not the book): silodosin is α1A-subtype selective (and tamsulosin shows α1A/α1D selectivity); alfuzosin is functionally uroselective for the lower urinary tract without molecular α1-subtype selectivity, while terazosin and doxazosin block α1 receptors nonselectively across subtypes — FDA Flomax (2024) and Uroxatral (2024) labels; terazosin and doxazosin pharmacology; EAU male LUTS guideline, 2026.
 
 Time to onset of action for all α-blockers is 2 to 4 weeks. Randomized controlled trials (RCTs) show no significant differences in LUTS reduction between these
 
@@ -414,13 +420,11 @@ Time to onset of action for all α-blockers is 2 to 4 weeks. Randomized controll
 
 agents. Efficacy is greater in men with more severe LUTS, and appears durable, although most long-term data are from open-label trials. α-Blockers do not prevent urinary retention and are not very effective in reducing nocturia.
 
-> Current practice (not the book): an α1-blocker given during acute urinary retention improves the chance of a successful trial without a catheter — EAU male LUTS guideline, 2026.
-
 <span id="ch38-orthostasis"></span>For all of these agents, withdrawal rates in published trials are 10% to 15%, and may be higher in clinical practice. All can cause asthenia, headache, dizziness, and hypotension, but dizziness and hypotension are less marked with the selective α1A agents, making them preferred for use in older men. Slow titration from minimal starting doses and nighttime dosing help mitigate first-dose hypotension. Alfuzosin is taken within an hour of a meal to maximize bioavailability. Although seemingly parsimonious, α-blockers should be avoided as first-line antihypertensive agents in men with LUTS and hypertension.
 
 Tamsulosin is associated with retrograde ejaculation and a high risk of floppy iris syndrome during cataract surgery. To prevent the latter complication, special surgical approaches are necessary and men taking tamsulosin should alert their ophthalmologist. The impact of stopping tamsulosin preoperatively is unclear, as some cases occurred months after discontinuation. Concomitant use of phosphodiesterase type 5 (PDE-5) inhibitors for ED can cause potentially dangerous hypotension with all α-blockers, although possibly less likely with tamsulosin.
 
-> Current practice (not the book): IFIS risk is raised with all α1-blockers, most with tamsulosin; avoid starting an α1-blocker before scheduled cataract surgery and tell the ophthalmologist about any current or past use — EAU male LUTS guideline, 2026.
+> Current practice (not the book): Exam: before planned cataract surgery, warn a man starting an α-blocker about floppy iris and send him to discuss it with the ophthalmologist; now: do not start the α-blocker before the surgery — EAU male LUTS guideline, 2026.
 
 <span id="ch38-reductase"></span>5α-Reductase Inhibitors The 5αRIs finasteride and dutasteride decrease prostate size by blocking the 5α reduction of testosterone to dihydrotestosterone, the active androgen for prostate growth. 5αRIs decrease prostate volume over 6 months by a maximum of 30%. They have a slow onset of action, and improvement in LUTS may take 6 to 10 months; they will not help men who want rapid symptom improvement or have a short life expectancy. Lifetime use is
 
@@ -429,8 +433,6 @@ Tamsulosin is associated with retrograde ejaculation and a high risk of floppy i
 necessary to prevent recurrent BPE and LUTS, raising the potential for higher lifetime treatment costs. In one study, finasteride was more cost-effective for men with moderate LUTS than watchful waiting (up to 3 years) and TURP (up to 14 years), but cost-effectiveness decreased over time. Unlike α-blockers, 5αRIs are considered “disease modifying” because they decrease the risk of BPE-related complications (ie, worsening symptoms, AUR, need for surgery), as first demonstrated in the PLESS trial (Proscar Long-term Efficacy and Safety Study) in men with moderate to severe LUTS and BPE. Finasteride decreased the incidence of AUR (absolute risk reduction [ARR] 5% [95% CI 10%–5%], number needed to treat [NNT] 26–49) and prostatectomy (ARR 4% [95% CI 7%–3%], NNT 18–31). Risk reduction was apparent by 1 year and was greatest in men with large glands (prostate volume > 58 mL and/or PSA ≥ 1.4 ng/mL). Similar results were seen with dutasteride in the Reduction by Dutasteride of Prostate Cancer Events (REDUCE) trial. At baseline, men had prostate size greater than 40 mL and AUASI less than 8. At 4 years, clinical progression occurred in 21% in men taking dutasteride versus 36% in men on placebo (NNT 7). Sexual dysfunction with finasteride was 8% greater than placebo (absolute difference).
 
 Although 5αRIs maintain or even increase serum testosterone levels, they can cause adverse sexual effects including decreased libido (6%) and impotence (8%). There is conflicting data from cohort studies whether 5αRIs increase the risk of depression, primarily due to differences in pharmaco-epidemiology methods. Data from the prospective Prostate Cancer Prevention Trial did find evidence of a possible association. A sub-analysis of the PLESS trial and subsequent case-control and population-based studies found no association of finasteride or dutasteride with osteoporosis or hip fracture.
-
-> Current practice (not the book): the European Medicines Agency confirmed suicidal ideation as a side effect of finasteride (frequency unknown) — EMA finasteride and dutasteride review, 2025.
 
 The relationship between 5αRIs and prostate cancer is complex. 5αRIs decrease PSA levels by 40% to 60% in the first year. PSA should be monitored and biopsy done if PSA remains stable or rises only in older men for whom prostate cancer screening is appropriate (which should be uncommon). Long-term use of 5αRIs may increase the risk of high-grade prostate cancer. In the initial report from the Prostate Cancer Prevention Trial (PCPT), finasteride lowered prostate cancer rates (18% vs 24% with placebo), but there was a statistically significant increase in high-grade cancer in the finasteride group (6.4% vs 5.1%). Results were very similar in the subsequent REDUCE trial with dutasteride: overall prostate cancer rates were lower with the 5αRI (23% relative reduction, absolute reduction 5%), but there were significantly more high-grade tumors. However, a higher rate of high-grade tumors was still present but no longer statistically significant in the 2013 PCPT analysis with an extra year of data. Furthermore, at 10-year analyses, there were no differences in overall or prostate cancer–specific mortality. However, the Food and Drug Administration (FDA) maintains a black box warning of risk of high-grade prostate cancer with these drugs.
 
@@ -450,7 +452,7 @@ tamsulosin caused increased symptoms only for men with severe baseline LUTS. The
 
 <span id="ch38-combination"></span>α-Adrenergic blockers and PDE-5 inhibitors. There is no clear benefit from adding PDE-5Is to α-blockers. A meta-analysis including 11 RCTs and a total of 855 patients found statistically but not clinically significant decrease in IPSS (pooled mean difference −1.66, 95% CI −3.03 to −0.29; minimum clinically significant difference is 3 or more). Tadalafil is approved as a single agent for treating LUTS and ED.
 
-> Current practice (not the book): EAU allows an α1-blocker plus a PDE5 inhibitor for bothersome LUTS, especially when better erectile function is wanted (weak recommendation, modest effect); the tadalafil label still calls the combination not recommended for BPH — EAU male LUTS guideline, 2026; Cialis label, 2026.
+> Current practice (not the book): Exam: do not add daily tadalafil to an α-blocker, no clear benefit; now: the pair may be used for bothersome symptoms, mainly in men who also want better erections; the added benefit is modest — EAU male LUTS guideline, 2026.
 
 <span id="ch38-plant-extracts"></span>Phytotherapy Saw palmetto, β-sitosterols, and cernilton are some of the plant-derived compounds used to treat BPH-related LUTS, especially outside of the United States. Most phytotherapy trials suffer from short-term treatment (typically 4–24 weeks) and lack of standardized preparations. Although a Cochrane systematic review concluded that saw palmetto significantly improved LUTS and decreased nocturia, a subsequent RCT found no difference from placebo in men with moderate to severe LUTS. Cochrane meta-analyses also found that β-sitosterols and cernilton statistically significantly reduce LUTS, but the source trials were heterogeneous and small. Phytotherapeutic agents have few reported side effects in the data that exist, yet more rigorous and long-term data are lacking.
 
@@ -480,8 +482,6 @@ Side effects of laser enucleation vary by technique, and can include impotence, 
 
 Simple Prostatectomy Men with large prostate volume (> 60 mL) have traditionally required open prostatectomy (via an abdominal or perineal approach) because the operative time needed for TURP significantly increases perioperative complications. With the introduction of B-TURP, laser enucleation, laparoscopic, and robotic-assisted surgeries, open procedures have become less common and account for less than 5% of prostatectomies for benign indications, and some surgeons prefer to perform an “incomplete” TURP to avoid the morbidity of abdominal or perineal surgery. In the case of very large prostate glands, simple prostatectomy (open, laparoscopic, or robot-assisted) continues to be a reasonable option. In retrospective studies, open prostatectomy has lower reoperation rate and mortality than TURP, but these analyses did not adequately control for the higher age and comorbidity in TURP patients or the secular trend of decreasing TURP mortality. A more recent RCT evaluated laparoscopic simple prostatectomy compared to B-TURP and found similar risk of blood transfusions, need for reoperation, UI, and similar change in IPSS through 36 months,
 
-> Current practice (not the book): open prostatectomy is offered for glands above 80 mL when endoscopic enucleation is not available — EAU male LUTS guideline, 2026.
-
 Minimally Invasive Procedures
 
 <span id="ch38-lift"></span>Prostatic urethral lift. The prostatic urethral lift (PUL) alters prostate anatomy without removing tissue by utilizing transprostatic suture implants delivered through a cystoscope. The implants consist of two T-shaped bars attached to a length of suture that are deployed through the prostate with one bar located outside the prostate capsule and the other within the prostatic urethral lumen. The tension across the implant helps widen the prostatic urethra. A single RCT compared the PUL to TURP and found 73% of patients with PUL reported 30% or greater reduction in IPSS at 1 year compared to 91% who had TURP. At 2 years patients with TURP had an average 6 point greater reduction in IPSS and significantly better Qmax than those with PUL. PUL was found to have less likelihood of altering sexual function than TURP with no evidence of altered ejaculatory or erectile dysfunction, and ejaculatory bother improved by 40% at 1 year while intensity of ejaculation and amount of ejaculate improved by 23% and 22%, respectively. Another study compared PUL to sham and found modest improvements in IPSS (mean decrease −5.2; CI: -7.45, -2.95) at short-term follow-up and with both sham
@@ -490,15 +490,11 @@ Minimally Invasive Procedures
 
 and PUL remaining significantly improved at 5 years. Rates of serious and non-serious harm are similar between TURP and PUL and reoperation rates at 2 years are similar. Long-term data are limited but this procedure has gained popularity over the past decade partly due to the ability to complete it in an office setting without the use of general anesthesia.
 
-> Current practice (not the book): retreatment after prostatic urethral lift is higher than after TURP (16.1% vs 7.5% at 4 years in real-world data); offer it for prostates under 70 mL without a middle lobe — EAU male LUTS guideline, 2026.
-
 Prostate incision. Transurethral incision of the prostate (TUIP) is a technically simpler procedure used in men with small glands (< 30 mL). TUIP is done under local anesthesia with shorter operation time and less bleeding than TURP. TUIP has similar symptomatic efficacy to TURP at 1 year. In a select case series, at 2 years only 8% of TUIP patients had required a subsequent TURP. TUIP has the potential to be a safe and effective alternative for obstructed older men with smaller prostates who have high operative risk and have failed noninvasive treatment.
 
 Transurethral needle ablation (TUNA) employs transurethrally placed radiofrequency needles to heat prostate tissue, causing coagulation necrosis and a tissue defect. Symptomatic efficacy is lower and less durable than with TURP, and no studies compare TUNA to other procedures, medical therapy, or watchful waiting. Transurethral microwave thermotherapy is a related outpatient procedure that requires repeated treatments. Symptomatic improvement is typically modest, and in short-term trials is inferior to TURP, sham procedures, and terazosin. The future of these procedures is uncertain.
 
 Urethral stents to facilitate voiding should be reserved for high-risk patients with recurrent AUR who are unfit for surgery or for whom long-term indwelling catheterization is undesirable. Permanent absorbable stents are complicated by encrustation, pain, and infection, and failure rates range from 20% to 30%. Nonabsorbable temporary stents are complicated by migration, UTI, stricture, and encrustation. Due to lack of efficacy, thermotherapy and urethral stents are no longer recommended to treat BPH-related LUTS.
-
-> Current practice (not the book): newer options include water vapor thermal therapy, Aquablation, prostatic artery embolization and temporary implanted prostatic devices; the AUA 2023 amendment dropped TUNA and TUMT — AUA BPH guideline amendment, 2023; EAU male LUTS guideline, 2026.
 
 ## PREVENTION
 

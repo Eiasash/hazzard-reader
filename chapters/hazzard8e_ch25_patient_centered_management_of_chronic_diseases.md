@@ -103,6 +103,13 @@ Figure 25-1 illustrates a framework for understanding self-management approaches
 
 *FIGURE 25-1. Heterogeneity of patients drives appropriate use of guidelines. The heterogeneity among older adults and how health status, including multimorbidity and function, determine the appropriateness of chronic disease guidelines for clinical decision making. HF, heart failure. (Adapted with permission from Blaum CS, Rosen J, Naik AD, et al. Feasibility of implementing patient priorities care for older adults with multiple chronic conditions. J Am Geriatr Soc. 2018;66[10]:2009–2016.)*
 
+**In words (Figure 25-1)**
+
+1. Do single-disease guidelines drive clinical decision-making?
+2. If Younger adults; Few conditions; Fit & functional, then Disease-based guidelines as consistent with patient's care preferences.
+3. If Older adults; Increasing number and severity of conditions; Impaired function; Higher burden of treatment (circled in blue), then Patient Priorities Care: Current Care Planning (circled in blue).
+4. If Advanced/end-stage disease (dementia, cancer, HF, other), then De-escalate treatments; Palliative care or hospice for symptom management.
+
 <a id="p350"></a>**[p. 350]**
 
 Many trials and studies exclude people with MCC, or with cognitive impairment, or people of advanced age, or with serious illness, or with disability, that is, people with complex health status. For such people the results of the studies cannot be extrapolated.
@@ -230,6 +237,10 @@ A paradigm shift in clinical decision making that results in the provision of th
 
 *FIGURE 25-2. Veterans Administration Whole Health Program. The Veterans Administration’s Whole Health Program provides a whole-person, patient-centered, comprehensive view of health, and its components are described within circles. For example, the “Me” component involves the patient’s identification of ‘what matters most to you’ and working toward a personal health plan by identifying missions, aspirations, purpose, and shared goals. The next circle is your self-care. These are the circumstances and choices you make in your everyday life. The next circle represents professional care you receive. Professional care may include tests, medications, supplements, surgeries, examinations, treatments, and counseling. This also includes complementary approaches such as acupuncture and mind-body therapies. The fourth circle represents the people and groups with whom you are connected. (Data from US Department of Veterans Affairs Whole Health [https://www.va.gov/WHOLEHEALTH/circle-of-health/index.asp](<https://www.va.gov/WHOLEHEALTH/circle-of-health/index.asp>).)*
 
+**In words (Figure 25-2)**
+
+1. Me + Self-care + Professional care + Community = Whole Health.
+
 Investigators have demonstrated that older adults with MCC describe a consistent set of health-related priorities (“what matters most”) that typically include: social and spiritual engagement; function and independence; life enjoyment activities and roles; and managing health that balances quality with quantity of life. Older adults with MCC report wanting their clinicians to know their priorities (and assume they do know them), but few patients describe having specific discussions about their priorities. Outcome goals that help older adults with MCC live according to what matters most to them, within the context of what treatments they are willing and able to engage in, should be the basis for guiding treatment decisions and subsequent patient self-management efforts. Such an approach is much more consistent with the foundational definition of patient-centered care.
 
 Another prominent approach is Patient Priorities Care (PPC) (Figure 25-3), which also seeks to align clinical decision making for people with MCC with their health outcome goals and care preferences to deliver care that matters to people.
@@ -239,6 +250,23 @@ The key premise of such approaches is that people are much more likely to engage
 ![Figure 25-3](hazzard8e_ch25_figure-25-3_p356.webp)
 
 *FIGURE 25-3. The key steps involved in Patient Priorities Care are illustrated. Patient health priorities are identified either through a self-directed process (https://myhealthpriorities.org/) or with a health professional. The health priorities are transmitted to the patient’s clinician who then considers whether current or potential interventions are consistent with patient’s health priorities. Clinicians and patients align care with the identified health priorities by using the patient’s priorities as a focus of communication and decision making, as a target of serial trails [sic — trials, as printed in Figure 25-3] to start, stop, or continue care, and to reconcile decisions when different perspectives exist. Self-management support is provided to assist the patient if necessary to carry out the clinical interventions that will help the patient achieve or make progress on her/his priorities. (Reproduced with permission from Mary Tinetti and Aanand Naik 2021.)*
+
+**In words (Figure 25-3)**
+
+1. Center label: patient priorities care.
+2. Identify Patient's Health Priorities\*:
+   - Values (What Matters Most)
+   - Actionable, specific and realistic health outcome goals
+   - Healthcare preferences (care that is helpful or burdensome) and tradeoffs
+   - "One Thing" patient most wants to address
+   - \*Update components as needed
+3. Then (curved arrow to lower box): Consider whether current or potential interventions are consistent with patient's health priorities and health trajectory, then Use patient's priorities:
+   - as focus of communication and decision-making
+   - as target of serial trials to start, stop, or continue interventions
+   - to reconcile decisions when different perspectives exist
+4. Both then lead to: Clinicians, patient and care partners align care with patient's priorities.
+5. Then (curved arrow back to top box): return to Identify Patient's Health Priorities\* (\*Update components as needed).
+6. In-figure credit: ©Mary Tinetti and Aanand Naik 2021.
 
 <a id="p357"></a>**[p. 357]**
 

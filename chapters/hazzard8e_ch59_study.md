@@ -21,8 +21,6 @@ Younger-onset AD (<65 yr) includes autosomal dominant familial AD (**1%–5%** o
 
 Hazzard notes that about **one-third of Alzheimer disease (AD) cases** worldwide might be attributable to potentially modifiable risk factors (p. 896). For **all-cause dementia** (population-attributable fraction — a population-level estimate, not an individual treatment effect), the **2024 Lancet Commission** estimates **45%** across **14 modifiable factors** (up from ~40% across 12 factors in 2020), with midlife **hearing loss (7%)** and **high low-density lipoprotein (LDL) cholesterol (7%)** tied for the largest 2024 share (2020 led by hearing loss at 8.2%). <span id="ch59s-lee-2020" data-practice-ids="mcq-41b2b9e9aed4c3e21ea1a031" data-reader-metadata="exam"></span>In a cohort of patients with AD (Lee), having >3 baseline vascular risks (coronary heart disease, cardiac arrhythmia, hypertension, cerebrovascular disease, diabetes, obesity, smoking, physical inactivity) accelerated decline, mainly in *APOE* ε4 carriers. In World War II veterans, moderate traumatic brain injury (TBI) doubled AD risk and severe TBI with loss of consciousness quadrupled it; >30% of AD patients develop depression. Across life: early-life low education; midlife hearing loss, high LDL, depression, TBI, inactivity, diabetes, smoking, hypertension, obesity, alcohol >21 units/wk; late-life social isolation, air pollution, uncorrected vision loss. Risk stays modifiable across *APOE* ε4 genotypes (including late-life smoking cessation).
 
-> Current practice (not the book): The 2024 Lancet Commission estimates a **45%** population-attributable fraction for **all-cause dementia** across 14 modifiable factors, adding midlife high LDL and late-life uncorrected vision loss; risk stays modifiable across *APOE* ε4 genotypes — Livingston et al., Lancet Commission on dementia, 2024.
-
 **Neuropathology:** Direct neuronal and synaptic loss causes dementia (heaviest in hippocampus, posterior cingulate, corpus callosum), while 10%–30% of clinically diagnosed patients lack AD pathology. Hallmarks are extracellular **amyloid-β (Aβ) plaques**, intraneuronal **tau neurofibrillary tangles**, and coexisting **cerebral amyloid angiopathy (80%–90%** of AD brains; lobar hemorrhage/microbleeds). Toxic Aβ generation requires **β-secretase (BACE1, rate-limiting)** then γ-secretase, whereas α-secretase cleavage prevents Aβ formation.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–901</a>, <a href="?chapter=59#p906">pp. 906–908</a>; Livingston et al. Lancet 2020, 2024; Lee et al., <em>J Am Geriatr Soc</em> 2020; Harrison 22e, p. 3489.</p>
@@ -81,7 +79,7 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 - **DLB core clues:** fluctuating attention/alertness, recurrent visual hallucinations, parkinsonism, RBD, falls/syncope, and severe **neuroleptic sensitivity**.
 - **VCID (VasCog-2-WSO 2025) & mixed trap:** requires both clinical deficit (MCI 1–2 SD with intact IADLs; VaD ≥2 SD with lost independence) AND neuroimaging (≥2 non-brainstem lacunes, Fazekas 2–3, or infarcts/ICH); when vascular criteria coexist with positive AD biomarkers (cerebrospinal fluid [CSF] or plasma phosphorylated tau [p-tau181, p-tau217], Aβ42:40, amyloid positron emission tomography [PET], or a causal AD mutation/*APOE* ε4 homozygosity — not a single ε4 allele), diagnose **mixed dementia**.
 
-> Current practice (not the book): VasCog-2-WSO 2025 requires both clinical and imaging proof, drops gait/urinary symptoms as nonspecific, and no longer excludes major depression.
+In these vascular criteria, gait and urinary symptoms do not support the diagnosis, being too nonspecific, and major depression does not exclude it<span class="study-source-link"> (VasCog-2-WSO, 2025)</span>.
 
 **Alzheimer disease biomarker frameworks (AT(N), AA 2024, IWG 2024)**
 
@@ -99,7 +97,7 @@ Screen reversible causes (anticholinergic/sedating drugs, depression, hearing lo
 
 2025 AA blood-test accuracy: triage ≥90% sensitivity / ≥75% specificity (confirm with PET/CSF); replacement ≥90% / ≥90%.
 
-> Current practice (not the book): Validated plasma p-tau217 and Core 1 tests define biological AD (2024 AA), whereas 2024 IWG requires symptoms plus biomarkers.
+> Current practice (not the book): Exam and now: raised plasma p-tau217 is a Core 1 test, enough to establish Alzheimer disease; the book's statement that blood tests are not yet ready for clinical use is out of date. <span class="study-source-link">— Alzheimer's Association, 2024</span>
 
 Figure 59-3 (p. 904): step-by-step questions that separate delirium, reversible causes, mild cognitive impairment, vascular, mixed and other dementias from Alzheimer disease.
 
@@ -121,11 +119,9 @@ Disclose the diagnosis honestly using the term "Alzheimer disease." **Acetylchol
 
 <span id="ch59s-lecanemab" data-practice-ids="mcq-be30faa89f4f223edef3ac59" data-reader-metadata="exam"></span>**Anti-amyloid antibodies** (confirm amyloid + *APOE* ε4 genotyping; serial MRIs; avoid on anticoagulants or high microbleeds): **lecanemab** slowed 18-mo Clinical Dementia Rating–Sum of Boxes (CDR-SB) by **0.45 pts** (amyloid-related imaging abnormalities with edema [ARIA-E] 12.6% vs 1.7%, infusion reactions 26.4%); **donanemab** slowed 76-wk integrated Alzheimer's Disease Rating Scale (iADRS) by **22.3%** / 2.92 pts (ARIA-E 24.0% vs 2.1%); aducanumab was discontinued in 2024.
 
-> Current practice (not the book): Lecanemab and donanemab slow cognitive decline in early amyloid-confirmed AD; Europe licenses them only for people with one or no *APOE* ε4 copy, after genotyping, with serial MRI monitoring for amyloid-related imaging abnormalities (ARIA) — European Medicines Agency, 2026.
+> Current practice (not the book): Exam and now: lecanemab and donanemab slow decline slightly in early, amyloid-confirmed Alzheimer disease, in Europe only with one or no *APOE* ε4 copy; the book's aducanumab was discontinued. <span class="study-source-link">— European Medicines Agency, 2026</span>
 
 **Behavior, safety & prevention:** Use activities tailored to **intact domains** and **DICE** (Describe, Investigate, Create, Evaluate) before drugs unless agitation threatens safety (avoid benzodiazepines, Z-drugs, valproate, carbamazepine, trazodone; risperidone leads antipsychotic evidence while quetiapine lacks efficacy). Arrange **24-hour supervision** once emergency judgment fails; report to the Medical Institute for Road Safety (Marvad) only when cognition impairs actual driving. SPRINT-MIND: systolic goal 120 mm Hg versus 140 mm Hg gave a 19% reduction in incident MCI (probable dementia non-significant; SPRINT-MIND: Systolic Blood Pressure Intervention Trial–Memory and Cognition in Decreased Hypertension). Treating **hypertension** (systolic ≤130 from age 40) is the only trial-backed preventive drug strategy; midlife hearing aids, smoking cessation, and helmets are recommended, whereas late-life statins, aspirin, calorie restriction, and intensive glycemic control lack dementia-prevention proof.
-
-> Current practice (not the book): Trials support treating hypertension to ≤130 mm Hg from age 40 and hearing aids in higher-risk adults; late-life statins and aspirin lack dementia-prevention proof — Livingston et al., Lancet Commission on dementia, 2024.
 
 Table 59-7 (p. 912): indication, formulations, dose steps and adverse effects of donepezil, galantamine, rivastigmine, memantine and the combination capsule; aducanumab, in the last row, was discontinued in 2024.
 

@@ -65,6 +65,8 @@ The nervous system regulates recruitment of motor units to carry out movements b
 
 Age-related changes have been described at all levels of the motor unit. With increasing age the number of muscle fibers is reduced, reflected in a loss of almost one-third of muscle mass in late life. This loss seems to be faster in type II than in type I muscle fibers. Compared to younger adults, more than one-third of motor neurons are typically lost in older adults. By age 70, the number of motor units is reduced about 40% compared with the number found in 25-year-olds. Continued loss with age after age 70 can lead to nonagenarians having only one-third of the number of motor units of young persons, even in apparently healthy aging. Apoptosis of motor neurons with denervation of the innervated muscle fibers leads to muscle weakness. This process has been associated with sarcopenia. An adaptive response to motor neuron loss is motor unit remodeling in a denervation-innervation cycle, where the same nerve fiber reinnervates larger bundles of muscle fibers to counteract neuron loss (Figure 49-1). This process preferentially involves fast fibers, which may gradually become slower and thus reduce muscle force and muscle power (the ability to use full force in a given period of time).
 
+![Figure 49-1](hazzard8e_ch49_figure-49-1_p731.webp)
+
 The firing capacity of motor units is also reduced with age during submaximal and maximal intensity contractions, a phenomenon that has been linked to motor unit remodeling, by shifting the fastest firing fibers to a slower phenotype. The consequence is that older persons need to increase the number of activated fibers and come closer to maximal effort to perform usual tasks such as climbing stairs or rising from a chair. The control of muscle contraction and movement also depends on other integrative neural mechanisms that show age-related changes, including neural excitability and brain connectivity.
 
 The magnitude of change in muscle size and function is strongly associated with long-term lifestyle, especially with the degree of physical activity and the amount of endurance exercise. This was first demonstrated in animal models, where long-term exercise is associated with reduced loss of motor neurons and muscle fibers compared to sedentary animals. Studies in runners have shown that at least part of the age-related motor unit loss may be prevented or retarded by usual physical exercise, perhaps via an increase of the reinnervation capacity of denervated units. A low protein intake over long periods of time is also associated with reduced muscle mass loss and may help upregulate the balance between muscle protein anabolism and catabolism. Other genetic and molecular changes involved in age-related changes of the skeletal muscle and the motor unit are still largely the focus of research.
@@ -78,8 +80,6 @@ Sarcopenia is the most frequent age-associated disease of the skeletal muscle. I
 The term “sarcopenia” is derived from the Greek words for “poverty of flesh.” It was first described in the 1980s as an age-related decline in lean body mass affecting mobility, nutritional status, and independence. Initial studies of sarcopenia focused mostly on body composition (for some, sarcopenia is still a synonym of low skeletal muscle mass). However, over the years it has become clear that muscle mass measures or estimations with any available method are poor predictors of clinical outcomes, including physical disability. On the other hand, functional measures (muscle strength and some measures of physical performance, especially gait speed) were confirmed to be good predictors of disability and other relevant outcomes. Such evidence radically changed the concept of sarcopenia in recent years. This is not surprising; cardiac muscle function
 
 <a id="p731"></a>**[p. 731]**
-
-![Figure 49-1](hazzard8e_ch49_figure-49-1_p731.webp)
 
 is also more relevant than mass, except for diseases linked to reduced distensibility, a property that is not relevant for most skeletal muscles.
 
@@ -112,17 +112,26 @@ In recent years, measures and estimations of muscle mass have gradually lost cre
 
 The AWGS (whose first definition was identical to the EWGSOP with distinct cutoff points for Asian populations) also published an updated version in 2020, where case-finding is also the first diagnostic step, albeit the algorithm, instruments or suspicion depend on the clinical setting (community vs other care settings). In specialized settings, muscle strength would be the first measure, followed by physical performance and muscle mass. However, this definition still requires impairments in either muscle mass and function to define sarcopenia, and in both to consider it severe.
 
-> Current practice (not the book): AWGS 2019 defines sarcopenia as low muscle mass plus low muscle strength and/or low physical performance (severe: all three); the AWGS 2025 update requires concurrent low muscle mass and low muscle strength and treats physical performance as an outcome — Chen et al., J Am Med Dir Assoc 2020; Chen et al., Nat Aging 2025.
+> Current practice (not the book): Exam: the Asian definition (AWGS) needs low muscle mass plus low strength or low performance. Now: low mass plus low strength; poor performance is an outcome, not a criterion — Chen et al., Nat Aging, 2025.
 
 Finally, the FNIH group, now named Sarcopenia Definition and Outcomes Consortium (SDOC), recently published an international expert panel position on 13 statements on the putative components of a sarcopenia definition. They confirmed by new analyses of available epidemiologic databases that low muscle strength is associated with physical performance (slowness) and that both low grip strength and low gait speed independently predict falls, self-reported mobility limitation, hip fractures, and mortality in community-dwelling older adults. On the other hand, they found again that lean mass measured by DXA was not associated with incident adverse health-related outcomes in community-dwelling older adults with or without adjustment for body size. This group recommends that low grip strength and usual gait speed should be included in the definition of sarcopenia, while low muscle mass (measured by DXA) should not be included. The evolution of definitions of sarcopenia is depicted in Figure 49-2.
+
+![Figure 49-2](hazzard8e_ch49_figure-49-2_p733.webp)
+
+**In words (Figure 49-2)**
+
+1. **1990–2010:** No consensus definitions (Low muscle mass); then
+2. **2010:** ESPEN (Low muscle mass; Slow gait speed) and EWGSOP (Low muscle mass; Low muscle strength; Low physical performance); then
+3. **2011:** IWGS (Low muscle mass; Slow gait speed) and SSCWD (Low muscle mass; Slow gait speed); then
+4. **2014:** AWGS (Low muscle mass; Low muscle strength; Low physical performance) and FNIH (Low muscle mass; Low muscle strength); then
+5. **2019:** EWGSOP2 (Low muscle strength; Low muscle mass; [low physical performance]); then
+6. **2020:** AWGS (Low muscle mass; Low muscle strength; Low physical performance) and SDOC (Low muscle strength; Slow gait speed).
 
 ## EPIDEMIOLOGY
 
 Sarcopenia is a relatively common condition in old age with adverse effects on current as well as future health. Estimates of disease prevalence and incidence are changing with the availability of more accurate definitions. The prevalence of sarcopenia using definitions that only consider low muscle mass can be as high as 40% in community dwelling older persons. However, when muscle function is also included, estimates of the prevalence of sarcopenia in the community are around 10% to 15%. The incidence of new cases of sarcopenia in older adults may be higher than 3% per year, although this has been less studied. There are no clear
 
 <a id="p733"></a>**[p. 733]**
-
-![Figure 49-2](hazzard8e_ch49_figure-49-2_p733.webp)
 
 differences in the prevalence of sarcopenia in males and females. However, the prevalence may be higher in acutely ill hospitalized patients (especially those with severe chronic diseases, present in > 20% of hospitalized older patients), in post-acute and rehabilitation settings (where prevalence may be > 50%), and in nursing homes (> 40% of residents will be sarcopenic).
 
@@ -131,8 +140,6 @@ Many risk factors for sarcopenia have been described. The association with age i
 Low physical activity and sedentariness are usually considered risk factors for sarcopenia, but evidence is weak, as no robust long-term studies have shown an association between lifetime physical activity and exercise and muscle health. Chronic diseases may also be a risk factor for sarcopenia, especially when they limit mobility or appropriate nutrition in old age. Low-grade inflammation has been shown to be associated with sarcopenia. When inflammation is severe, sarcopenia blends into cachexia. Diabetes mellitus is also an established risk factor of sarcopenia; sarcopenia is more common in persons with diabetes compared to those without. On the other hand, sarcopenia may contribute to the development and progression of diabetes through altered glucose disposal due to low muscle mass and intramuscular adipose tissue accumulation.
 
 Obesity and sarcopenia are also related, in a construct named sarcopenic obesity. Patients with sarcopenic obesity have high adiposity and low lean mass. However, this condition is still ill defined, as some patients may have adequate muscle mass (compared with standard population measures) but have muscle strength that is unable to move an increased total body mass. There is an initiative under the auspice of ESPEN to propose a definition of sarcopenic obesity that may advance the field, expected to be released in 2022.
-
-> Current practice (not the book): ESPEN and EASO defined sarcopenic obesity in 2022 as the co-existence of excess adiposity and sarcopenia: skeletal muscle function is assessed first, and excess adiposity with low skeletal muscle mass on body composition confirms the diagnosis — Donini et al., Clin Nutr 2022.
 
 Sarcopenia is associated with many adverse health consequences. Many studies have confirmed that mortality is 3 to 4 times higher in sarcopenic compared with non-sarcopenic persons with otherwise similar health conditions, and the impact of sarcopenia on mortality may be even higher in persons older than 80 years. Sarcopenia is also associated with a much higher risk of physical and cognitive frailty, functional decline, and disability. The risk of falls and fractures is also slightly increased in sarcopenia, although evidence about this association is not yet unequivocal. Sarcopenia also seems to increase the risk of hospitalization, readmission, and impaired health-related quality of life, whether assessed by general instruments or disease-specific instruments. Whether sarcopenia increases the risk of nursing home admission or global health care costs remains to be elucidated.
 
@@ -151,8 +158,6 @@ Finally, the relation between bones and muscles is currently being explored. Bot
 ## DIAGNOSIS OF SARCOPENIA IN CLINICAL PRACTICE
 
 Awaiting a global consensus on the definition of sarcopenia, clinicians will probably opt to choose one of the most recent definitions and use it in their practice. The diagnosis of sarcopenia using any modern definition is relatively straightforward and requires measurement of a combination of muscle mass, muscle strength, and physical performance. All definitions use at least two of these three, suggesting different cutoff points depending on the measure used and the population.
-
-> Current practice (not the book): the Global Leadership Initiative in Sarcopenia published a global conceptual definition in 2024 (components: muscle mass, muscle strength and muscle-specific strength; impaired physical performance an outcome); an operational definition with cut-offs is still to follow — Kirk et al., Age Ageing 2024.
 
 ![Table 49-3](hazzard8e_ch49_table-49-3_p734.webp)
 
@@ -288,8 +293,6 @@ Trials to date have been performed mostly with hormones. Combined estrogen–pro
 <a id="p738"></a>**[p. 738]**
 
 (< 200–300 ng/dL), but physical function does not seem to improve, and this drug is not devoid of side effects. In more recent trials, the initial interest in selective androgen receptor modulators (SARMs, which may be used in women as well as men) from small phase I and II trials has not been followed by convincing results from larger studies. Pioglitazone and angiotensin-converting enzyme inhibitors have also been explored with negative results.
-
-> Current practice (not the book): in randomized trials of healthy older men with low or low-normal testosterone, testosterone gave greater gains than placebo in lean body mass, grip strength and self-reported physical function (Harrison 22e, p3117); in TRAVERSE it was noninferior to placebo for major adverse cardiac events in hypogonadal men aged 45–80, with more atrial fibrillation, acute kidney injury and pulmonary embolism — Lincoff et al., N Engl J Med 2023.
 
 Myostatin is a myokine, a growth factor that inhibits muscle cell growth. There is evidence that myostatin inhibition may be able to increase muscle mass, consistent with the recognition that myostatin acts as a brake on muscle differentiation, hypertrophy, and protein synthesis. A phase II proof of concept trial reported that a myostatin antibody was associated with increased muscle mass and improvement in some measures of physical performance in older, weak patients with a history of falling (but not diagnosed sarcopenia). Bimagrumab has been shown to increase muscle mass and reduce adiposity in diabetic patients, but again the effects on muscle function and physical performance seem to be limited. Myostatin inhibitor research seems to be evolving to explore changes in body composition and moving away from muscle function.
 

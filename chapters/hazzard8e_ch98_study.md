@@ -26,9 +26,7 @@ Amiodarone is 37% organic iodide by weight and inhibits T4 5'-deiodinase. Euthyr
 
 Amiodarone causes thyrotoxicosis by two distinct mechanisms that dictate therapy. Direct **destructive thyroiditis** releases preformed hormone from a previously normal gland and responds acutely to corticosteroids. Iodine-driven synthesis in nodular or Graves disease requires methimazole, while β-blockers control hyperadrenergic symptoms.
 
-The cause is often hard to distinguish at presentation, and unlabeled iodide in amiodarone makes radioiodine scanning impossible. Patients may therefore start both corticosteroids and methimazole, and amiodarone usually continues given its long tissue persistence.
-
-> Current practice (not the book): European Thyroid Association (ETA) guidelines start a thionamide first in uncertain amiodarone thyrotoxicosis. Add glucocorticoids immediately or after 4 to 6 weeks of poor response, and decide stopping amiodarone jointly with cardiology.
+The cause is often hard to distinguish at presentation, and unlabeled iodide in amiodarone makes radioiodine scanning impossible. Patients may therefore start both corticosteroids and methimazole, and amiodarone usually continues given its long tissue persistence; decide this together with cardiology<span class="study-source-link"> (ETA, 2018)</span>. If methimazole was started alone, add a corticosteroid when tests do not improve within 4 to 6 weeks<span class="study-source-link"> (ETA, 2018)</span>.
 
 ### Drug interactions across the thyroid axis
 
@@ -135,7 +133,7 @@ Untreated persistent disease increases five major geriatric complications. Hazza
 - Fracture
 - Dementia
 
-> Current practice (not the book): European Thyroid Association (ETA) guidelines treat TSH below 0.1 mU/L over age 65. Consider therapy at 0.1 to 0.39 mU/L with cardiovascular risk.
+> Current practice (not the book): Exam: treat older adults with persistent subclinical hyperthyroidism; no TSH limit is given. Now: over age 65 treat when TSH is below 0.1 mU/L; at 0.1 to 0.39 mU/L only consider it. <span class="study-source-link">— European Thyroid Association (ETA), 2015</span>
 
 ### Overt hypothyroidism: causes and presentation
 
@@ -156,9 +154,7 @@ Onset is insidious with multisystem slowing, while classic symptoms diminish in 
 
 ### Levothyroxine therapy and monitoring
 
-Lifelong **levothyroxine** monotherapy replaces T4 safely, whereas T3 or desiccated thyroid risks cardiac toxicity. In patients aged 65 or older with cardiac disease, Hazzard starts 25- or 50-μg tablets. Recheck TSH at 6 weeks, or 7 to 8 weeks in older adults. Titrate by up to 25 μg initially, switching to 12-μg steps above 75 to 100 μg.
-
-> Current practice (not the book): Consider starting levothyroxine at 25 to 50 μg/day with titration for adults aged 65 and over and adults with a history of cardiovascular disease (ATA starts lower in known CAD) — NICE thyroid disease guideline.
+Lifelong **levothyroxine** monotherapy replaces T4 safely, whereas T3 or desiccated thyroid risks cardiac toxicity. In patients aged 65 or older, above all with cardiac disease, Hazzard starts low, with 25- or 50-μg tablets. Recheck TSH at 6 weeks, or 7 to 8 weeks in older adults. Titrate by up to 25 μg initially, switching to 12-μg steps above 75 to 100 μg. With known coronary disease, start at 12.5 to 25 μg a day<span class="study-source-link"> (Harrison 22e, p. 3032, 2025)</span>.
 
 Target TSH toward the upper limit of normal, up to **4 to 6 mU/L** above age 80. Full replacement stays under 1.6 μg/kg/day orally, or 75% by intravenous (IV) route, checked annually once stable. Up to 40% of older adults taking replacement may have a low TSH from overtreatment, risking AF and bone loss.
 
@@ -184,9 +180,7 @@ When previously stable TSH rises, **check adherence first** before blaming worse
 
 Support ventilation and treat precipitants alongside hormone therapy. Draw cortisol, then start **IV hydrocortisone** before or with thyroid hormone to prevent adrenal crisis.
 
-Stop hydrocortisone if cortisol proves adequate. Hazzard loads 200 to 400 μg levothyroxine, then gives 75 to 100 μg daily. Discourage T3 and strictly avoid sedatives.
-
-> Current practice (not the book): ATA 2014 reduces the intravenous levothyroxine load in older or cardiac patients. Follow with 75% of 1.6 μg/kg/day, optionally adding low-dose intravenous liothyronine.
+Stop hydrocortisone if cortisol proves adequate. Hazzard loads 200 to 400 μg levothyroxine, then gives 75 to 100 μg daily; choose the low end of the load in older patients and in coronary disease or arrhythmia<span class="study-source-link"> (American Thyroid Association, 2014)</span>. Discourage T3 and strictly avoid sedatives.
 
 ### Subclinical hypothyroidism and screening
 
@@ -268,7 +262,7 @@ Atypia of undetermined significance (AUS) warrants repeat FNA or messenger RNA (
 
 Benign nodules do not turn malignant, though false-negative aspirates occur. Hazzard repeats ultrasound at 12 to 18 months and then every 2 to 5 years. Repeat FNA for growth or suspicious changes, and a nodule with **two benign aspirates** needs no further aspiration. Large nodules still require monitoring for pressure symptoms.
 
-> Current practice (not the book): European Thyroid Association (ETA) guidelines time ultrasound and repeat FNA by EU-TIRADS and Bethesda cytology class. For benign Bethesda II cytology, re-evaluate EU-TIRADS 3 (>20 mm) and 4 (>15 mm) in 3 to 5 years, and repeat FNA for EU-TIRADS 5 (>10 mm). American Thyroid Association (ATA) guidance similarly scales ultrasound intervals to sonographic suspicion risk — ETA thyroid nodule guideline; ATA guideline.
+> Current practice (not the book): Exam: after a benign aspirate, repeat ultrasound at 12 to 18 months, then every 2 to 5 years. Now: at 3 to 5 years; repeat the aspiration if the nodule looks highly suspicious. <span class="study-source-link">— European Thyroid Association (ETA), 2023</span>
 
 Large, often substernal goiters can narrow the trachea, causing dyspnea or wheezing. Esophageal compression from a large goiter produces dysphagia. Evaluate with neck computed tomography (CT), flow-volume loop, and barium swallow. **Surgery for mass effect** may be indicated even when the goiter is benign.
 
@@ -278,9 +272,9 @@ Thyroid cancer incidence rises with age, peaking at ages 65 to 69. Tumors arise 
 
 **Prognosis** is excellent and improving, though 5-year survival falls somewhat from age 75 (p. 1556).
 
-**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement. High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
+**Surgery** by an experienced surgeon is primary therapy for differentiated cancer at any age. Hazzard offers lobectomy for 1 to 4 cm tumors without extrathyroidal extension and without lymph node involvement. High-risk cases receive high-dose levothyroxine to suppress TSH (with β-blockers and bisphosphonates mitigating cardiac and bone adverse effects), while low-risk disease targets the lower half of the normal TSH range; do not keep TSH suppressed after an excellent response to treatment<span class="study-source-link"> (ATA, 2025)</span>. Radioactive iodine ablates residual disease in selected cases (recombinant TSH allows scanning without withdrawal hypothyroidism), and multitargeted kinase inhibitors treat radioiodine-refractory metastases.
 
-> Current practice (not the book): NICE recommends hemithyroidectomy or total thyroidectomy for differentiated thyroid tumors larger than 1 cm or multifocal disease, whereas ATA favors lobectomy for localized disease — NICE thyroid cancer guideline. Consider hemithyroidectomy or active surveillance for a solitary microcarcinoma (T1a) without nodal involvement. Individualize TSH suppression, and avoid long-term suppression in low- or intermediate-risk disease without biochemical or structural recurrence.
+> Current practice (not the book): Exam: surgery at any age; at 1 to 4 cm lobectomy may replace total thyroidectomy. Now: up to 2 cm lobectomy is the first choice, and the smallest papillary cancers may be watched without surgery. <span class="study-source-link">— American Thyroid Association (ATA), 2025</span>
 
 ### Medullary, anaplastic, and thyroid lymphoma
 

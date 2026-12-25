@@ -62,8 +62,6 @@ When transient or sustained focal neurologic symptoms or signs develop in a pati
 
 <a id="p955"></a>**[p. 955]**
 
-![Figure 62-1](hazzard8e_ch62_figure-62-1_p955.webp)
-
 with CTA of head and neck, is mandatory to look for vessel pathology that could be responsible for the ischemic changes suggested by the neurological examination. Only with the precise knowledge of parent vessel pathology, or its absence, can therapy be properly considered. Also, given the well-defined role for mechanical thrombectomy (MT) in select patients with a large vessel occlusion (LVO) demonstrated on CTA, such imaging modality is essential part of the acute stroke evaluation. Even though MRI is the gold standard for identification of an ischemic stroke, its role in the hyperacute evaluation is limited given the longer examination time. Brain MRI, however, is indicated for most ischemic stroke patients early on after hospital admission, and other vascular imaging modalities that can be considered include a combination of MRA, carotid duplex ultrasound, and transcranial Doppler (TCD) (see Figure 62-2). A combination of these imaging modalities is often necessary before a definite etiology can be determined and an appropriate preventive strategy can be devised. The following sections outline each of the four ischemic stroke and TIA subtypes, and intracerebral and SAH, in terms of their pathophysiologic process and clinical presentation. A discussion of a focused diagnostic approach to confirm that clinically presumed diagnosis follows. Based on the particular TIA or stroke subtype and its causative pathologic process, acute, subacute, and preventive management strategies can then be addressed.
 
 ### Definition
@@ -71,8 +69,6 @@ with CTA of head and neck, is mandatory to look for vessel pathology that could 
 The classical definition of a TIA is that of sudden focal neurological symptoms lasting less than 24 hours. This definition is purely a clinical one and does not take into consideration neuroimaging findings on MRI after an
 
 <a id="p956"></a>**[p. 956]**
-
-![Figure 62-2](hazzard8e_ch62_figure-62-2_p956.webp)
 
 <a id="p957"></a>**[p. 957]**
 
@@ -83,8 +79,6 @@ acute ischemic episode. The more complete definition establishes that if an acut
 3. Clinical features of the TIA—isolated speech (1 point), unilateral weakness (2 points)
 4. Duration—< 10 min – 0 points; 10–59 min – 1 point; ≥ 60 min – 2 points
 5. History of Diabetes—1 point
-
-> Current practice (not the book): the validated ABCD² score gives 1 point for age 60 years or older and 1 point for blood pressure 140/90 mm Hg or higher — Johnston et al., Lancet, 2007.
 
 The sum of the points yields the final score and a score ≥ 4 represents an elevated risk for recurrence. This score was used in many acute prevention trials as criteria for enrolling patients (see below). The early time frame for highest recurrence risk underscores the need for urgent evaluation and implementation of therapeutic and preventive strategies after a TIA or minor stroke.
 
@@ -98,6 +92,8 @@ Atherothrombotic cerebral vascular disease accounts for approximately 25% of all
 2. Intracranial atherosclerotic disease (ICAD)
 
 When considered as a group, atheromatous process commonly has a predilection for four extra- and intracranial arterial locations (see Figure 62-2): (1) the internal carotid artery (ICA) origin, (2) the carotid siphon portion, (3) the middle cerebral artery stem, and (4) the vertebrobasilar junction. Although the origins of the common carotid and vertebral arteries (VA) also are sites of atheromatous disease, they are less often the cause of stroke or TIA. Atherosclerotic narrowing can also involve the proximal intracranial VA and origins of the posterior cerebral arteries (PCAs), but rarely involve the more distal branches of the cerebral and cerebellar arteries. At each of the sites of predilection, several mechanisms are possible and responsible for causing the stroke or TIA: (1) Embolism: thrombus forms on an atherothrombotic plaque and a piece of clot travels distally to occlude a more distal vessel. This is called an “artery-to-artery” embolus. (2) Thrombus propagation: this is less common, but if the thrombus propagates to occlude a distal vessel off the circle of Willis, large strokes can occur. (3) Hypoperfusion: the atherothrombotic process might occlude or narrow the vessel to such a degree that distal flow is diminished and not compensated via collateral flow through the circle of Willis. This low-flow state may result in border-zone infarctions where an area between the middle cerebral artery-anterior cerebral artery (MCA-ACA) or MCA-PCA territories is affected cortically or in the distal field of the lenticulostriate penetrating arteries, affecting the deep white matter.
+
+![Figure 62-2](hazzard8e_ch62_figure-62-2_p956.webp)
 
 <span id="ch62-artery-embolism" data-reader-metadata="exam"></span>In general, both artery-to-artery embolism and low-flow strokes occur when the vessel is narrowed to a degree that decreases pressure across the arterial segment. Low-flow stroke or TIA occurs less often from a cervical lesion because the circle of Willis can usually provide needed distal collateral circulation when a proximal stenosis becomes hemodynamically significant. Low-flow stroke or TIA occurs more often with atheromatous disease in the intracranial vasculature as this compromises the ability of the circle of Willis to provide sufficient collateral flow. In 70% of the population, the circle of Willis is incompetent, with one or more of the connecting arteries atretic or functionally inadequate (see Figure 62-2). In this circumstance, low-flow TIA or stroke may arise from atherothrombosis at the ICA origin or in its petrous or siphon portions.
 
@@ -120,6 +116,8 @@ Atheromatous disease in the ICA siphon occurs less often but shares the same typ
 <span id="ch62-aphasia" data-practice-ids="mcq-1c216c76c7ca78a420618afe mcq-f8e2b002ef51e8ed9620074a" data-reader-metadata="exam"></span>**Related exam teaching — Stroke Rehabilitation Clinician Handbook 2020, pp11–14.** A person with Broca aphasia may understand a simple command while struggling to produce a short phrase or repeat a sentence. Conduction aphasia also impairs repetition, but speech remains fluent. A person with Wernicke aphasia speaks fluently with poor comprehension. Global aphasia impairs both output and comprehension.
 
 • MCA: MCA territory symptoms can be divided into those involving the stem territory (M1 segment; see Figure 62-2) and those involving the superior or inferior territory divisions (M2 segments) or one of their cortical surface branches (see Figures 62-1 and 62-2). When the stem of the MCA is occluded (M1 occlusion), a complete MCA syndrome may occur. It produces a complete contralateral hemiplegia and sensory loss involving the face, arm, hand, leg, and foot. Gaze deviation toward the ischemic hemisphere occurs due to involvement of the frontal eye fields. <span id="ch62-mca-attention" data-practice-ids="mcq-2bf17228f99344b4887b156b" data-reader-metadata="exam"></span>Ischemia in the dominant hemisphere causes global or partial aphasia and ischemia of the nondominant hemisphere results in neglect (visuospatial and tactile) and anosognosia. The degree of cortical involvement, usually evident clinically by the presence of gaze deviation, aphasia, or neglect, depends on the level of occlusion and the degree of cortical surface collateral flow (see Figure 62-1). Smaller emboli cause single superior or inferior branch of the MCA syndromes, or partial branch syndromes. Superior division infarcts, typically present with either isolated contralateral weakness or isolated expressive aphasia or a combination of the two. Inferior division syndromes include difficulty with reading, writing, auditory comprehension of language, or fluent aphasic speech with no limb weakness. Paraphasic errors are common. Neglect of the left visual hemifield and extinction to double tactile stimulation are signs of cortical involvement seen most often in nondominant hemispheric syndromes but may also occur on the right with dominant syndromes.
+
+![Figure 62-1](hazzard8e_ch62_figure-62-1_p955.webp)
 
 • Anterior cerebral artery (ACA): ACAs divide into two segments: A1 or stem, a part of the circle of Willis and A2 segment, distal to the anterior communicating artery (see Figure 62-1). The A1 segment gives rise to several deep penetrating arteries that supply the anterior limb of the internal capsule, the anterior perforated substance, portions of the anterior hypothalamus, and the posterior part of the head of the caudate nucleus. Infarction in these territories is more often caused by an embolus than by local atheromatous disease. ACA infarcts result predominantly in contralateral leg weakness with varying degrees of contralateral shoulder weakness. If the right and left A2 segments arise from a single anterior cerebral artery A1 segment due to contralateral hypoplastic A1 segment, a normal anatomic variant, an occlusion of this single A1 segment causes bilateral frontal lobe infarction resulting in bilateral leg weakness. Other symptoms of ACA infarcts include urinary incontinence, abulia, gait apraxia, and forced grasping of the hand.
 
@@ -301,6 +299,14 @@ After the pathophysiologic diagnosis has been determined and the patient has bee
 
 ![Figure 62-3](hazzard8e_ch62_figure-62-3_p966.webp)
 
+**In words (Figure 62-3)**
+
+1. Acute focal neurological symptoms along with disabling neurological deficits, then Emergency evaluation in the emergency room, along with emergent head CT scan.
+2. If Intracranial hemorrhage, then: Admission to the hospital for close neurological monitoring; Blood pressure control; Consider neurosurgical evaluation; Reversal of coagulopathy; Other supportive care.
+3. If No intracranial hemorrhage or large stroke, then: if LKWT = 0–4.5 hours, consider IVT if eligible; or if WUS or LKWT 4.5–24 hours or unknown LKWT; both then go to CT angiogram head and neck or MR angiogram head and neck + CT or MR perfusion.
+4. Next, if Eligible for MT based on current guidelines, then Transfer to neuroangiosuite for intervention; if Ineligible for MT based on current guidelines, then Consider IVT in the extended window if the patient fulfills specific eligibility criteria for DWI-FLAIR mismatch or CT perfusion mismatch protocols based on availability.
+5. IVT = intravenous thrombolysis; MT = mechanical thrombectomy; WUS = wake up stroke; LKWT = last known well time.
+
 are directed at preventing common complications, such as DVT and aspiration pneumonia, and assisting with neurologic recovery through rehabilitation.
 
 #### Acute reperfusion therapies
@@ -475,11 +481,11 @@ discontinued. A randomized clinical trial evaluated the utility of platelet tran
 
 > **Current clinical distinction (p977).** Idarucizumab targets dabigatran, a direct thrombin inhibitor. Andexanet alfa targets factor Xa inhibitors; its US commercial sales ended on 22 December 2025 (FDA safety communication, 2025). For life-threatening bleeding on warfarin, four-factor prothrombin complex concentrate with IV vitamin K provides rapid and sustained reversal. Plasma is an alternative when PCC cannot be obtained. Cryoprecipitate alone does not replace the vitamin K–dependent factors. [AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.2.1](https://doi.org/10.1161/STR.0000000000000541).
 
-> Current practice (not the book): The book lowers systolic pressure to about 140 mm Hg from 150 to 220 mm Hg, and to 140 to 160 mm Hg above 220 mm Hg. The target is now 130 to 140 mm Hg within 30 to 60 minutes of starting treatment when the pressure is 140 to 220 mm Hg, ideally within 6 hours of onset, and it is reached more slowly above 220 mm Hg. — [AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.1](https://doi.org/10.1161/STR.0000000000000541).
+> Current practice (not the book): Exam: lower systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg if above 220 mm Hg. Now: 130 to 140 mm Hg within 30 to 60 minutes, more slowly if above 220 mm Hg. <span class="study-source-link">— [AHA/ASA, 2026](https://doi.org/10.1161/STR.0000000000000541)</span>
 
 The surgical indications for ICH depend mainly on the location of the ICH. Patients with cerebellar hemorrhages greater than 3 cm and neurologic deterioration or brain stem compression and/or hydrocephalus should have early hematoma evacuation. For other locations, surgical evacuation is controversial. The STICH trial failed to find a benefit for surgical evacuation over medical management. In STICH, patients with ICH less than 1 cm from the cortical surface had a trend toward favorable outcome with early surgery. Surgical evacuation for deep ICH accompanied by decreasing level of consciousness caused by increasing mass effect is also considered. Less invasive surgical methods are currently being developed and could be used widely in the future.
 
-> Current practice (not the book): The book calls evacuation outside the cerebellum controversial. Minimally invasive evacuation within 24 to 48 hours is now recommended for a lobar hematoma of 30 to 80 mL with moderate to severe deficit, in a patient under 80 with a Glasgow Coma Scale score of 5 to 14 and no earlier disability; benefit in deep hematomas is uncertain. A cerebellar hematoma of 15 mL or more is now evacuated even without deterioration, brain stem compression or hydrocephalus. — [AHA/ASA intracerebral hemorrhage guideline, 2026, sections 5.1.1 and 5.1.4](https://doi.org/10.1161/STR.0000000000000541).
+> Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, with no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours. <span class="study-source-link">— [AHA/ASA, 2026](https://doi.org/10.1161/STR.0000000000000541)</span>
 
 #### Vascular malformations
 

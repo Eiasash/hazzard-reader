@@ -10,6 +10,31 @@ Christopher R. Carpenter, Ula Hwang
 
 As populations worldwide age, older adults seek emergency care with increasing frequency. Based on current population projections in the United States, the number of individuals over age 65 will more than double while those over age 85 will triple by 2060. Emergency departments (EDs) already functioning as society’s health care safety net will evaluate and disposition more complex older adults than in prior decades, often serving as the front porch of the hospital with expectations to cost-effectively manage admission rates and maintain patient flow. Unfortunately, the rapid evaluation model of emergency medicine that generally serves younger populations efficiently (Figure 15-1A), is an ineffective model for geriatric emergency care (Figure 15-1B). Recognizing this demographic shift, emergency medicine and geriatric professional societies responded over the past decade with core competencies for emergency medicine residency trainees, clinical practice guidelines, and pragmatic quality indicators.
 
+![Figure 15-1](hazzard8e_ch15_figure-15-1_p208.webp)
+
+**In words (Figure 15-1)**
+
+1. **(A) Traditional emergency medicine management pathway:** Prehospital Assessments and Interventions (Green), then
+2. Initial Evaluation of Injury or Illness Acuity (Blue), then
+3. Stabilization (Red), then
+4. History, Physical Exam, Differential Diagnosis (Red), then
+5. Testing (Red), then
+6. Diagnostic Refinement (Red), then
+7. Further Management Plan (Purple).
+8. **Settings Where Processes Occur:** Green = Home, Clinic, Accident-Scene or Nursing Home Environment; Blue = Waiting Room or Triage station; Red = ED Patient Room or Hallway; Purple = Observation Unit, Inpatient or Outpatient Setting.
+
+![Figure 15-1 continued](hazzard8e_ch15_figure-15-1-continued_p209.webp)
+
+> *FIGURE 15-1. (Continued)*
+
+**In words (Figure 15-1B)**
+
+1. Panel B.
+2. Emotional Status, Functional Status, Cognitive Status, Comorbid Disease, Polypharmacy, Social Isolation, and Bioethical Considerations (with Cognitive Status, Comorbid Disease, and Polypharmacy joining into a single arrow), all then ED Presentation.
+3. ED Presentation, then ED Diagnostic Evaluation.
+4. ED Diagnostic Evaluation, then ED Management & Disposition.
+5. Between ED Management & Disposition and each of the following, two-way arrows point both ways: Emotional Status; Functional Status; Cognitive Status; Comorbid Disease; Polypharmacy; Social Isolation; Bioethical Considerations.
+
 #### Learning Objectives
 
 - Geriatric emergency medicine has emerged internationally as a subspecialty with fellowship training, resident core competencies, guidelines, and research priorities for patient-centered transdisciplinary care.
@@ -34,21 +59,13 @@ As populations worldwide age, older adults seek emergency care with increasing f
 
 The aforementioned Geriatric Emergency Department Guidelines, endorsed by the American College of Emergency Physicians (ACEP), American Geriatrics Society, and Society for Academic Emergency Medicine in 2013, provided the requisite framework for ACEP’s Geriatric Emergency Department Accreditation (GEDA) program that launched in 2018 and has accredited nearly 300 EDs worldwide (https://www.acep.org/geda/). *[sic — endorsed by four societies: ACEP, AGS, the Emergency Nurses Association (ENA), and SAEM; published in Ann Emerg Med. 2014;63(5):e7–e25]* In order to attain accreditation, hospitals (not just EDs) must demonstrate a commitment to focused geriatric care processes via quality improvement efforts and their associated metrics that often require transdisciplinary coordination between geriatrics, emergency medicine, physiotherapy, nutrition services, hospitalists, primary care teams, and outpatient services. In addition, the Geriatric Emergency Department Collaborative (GEDC) arose to provide a transdisciplinary learning network of geriatric ED teams to share innovative ideas, solutions, and common lessons around the cost-effective improvement of older adult emergency care (https://gedcollaborative.com/). Internationally, the Silver Book II synthesizes best practices for the acute care of frail older adults from a multidisciplinary perspective. This chapter will review components of the Geriatric Emergency Department Guidelines and Silver Book II, as well as facilitators and barriers to widespread implementation of these guidelines.
 
-> Current practice (not the book): Geriatric Emergency Department (GED) Guidelines 2.0 Delirium (all 6 recommendations conditional, very low certainty) states that the Delirium Triage Screen (DTS) may be used to rule out (not rule in) delirium; 4AT, bCAM, CAM-ICU, mCAM, AMT-4, or RASS may be used to rule delirium in or out; Delirium Risk Score, Zucchelli (≥4 in ED observation), and REDEEM (>75 y) may stratify risk; and evidence is insufficient for or against routine noncontrast head CT in undifferentiated ED delirium. The APA 2025 Delirium Guideline recommends multicomponent nonpharmacologic prevention (1B) and recommends against antipsychotics to prevent delirium or hasten resolution (1C) — GED Guidelines 2.0, Acad Emerg Med 2026; APA Delirium Guideline, 2025.
-
 <a id="p208"></a>**[p. 208]**
 
 ## INFRASTRUCTURE, STAFFING, AND TRAINING
 
 The concept of an ED specializing in older adult processes and outcomes of care was first broached in 2007. Adapting the physical environment to a more geriatric-friendly space was noted at that time (Table 15-1). Improving the ED infrastructure alone, however, is inadequate to optimize older adult health care delivery and outcomes. <span id="ch15-staffing" data-reader-metadata="exam"></span>Geriatric-focused continuing medical education, appropriate staffing, and protocols aligned with local resource availability are more important than the physical space in which emergency care occurs. Education and protocols should focus on the detection, prevention, or management of geriatric syndromes that frequently present to the ED (Table 15-2). Continuing medical education that uses the case of an octogenarian acute myocardial infarction or cerebrovascular accident to highlight the latest pharmaceutical or biomedical device is not considered geriatric in this context. Essential components of older adult-relevant medical education in the Geriatric Emergency Department Guidelines should incorporate the identification and management of aging-related syndromes such as delirium, falls, frailty, or polypharmacy in the setting of emergency care. Similarly, for ACEP’s GEDA program, a general hospital-wide policy to reduce unnecessary urinary catheters regardless of age would not necessarily be considered a geriatric-emergency medicine focused protocol unless adapted to evaluate measures in Table 15-2. GEDA emphasizes an interdisciplinary staffing approach corresponding to the specific quality improvement efforts. If those efforts include reducing polypharmacy to promote medication safety then including a pharmacist in the ED (or readily available to the ED round-the-clock) with geriatric medication safety expertise or interest is encouraged. Because the ED will continue to be a societal safety net for all populations, geriatric-centered care, design, staffing, and continuing medical education may differ from that used in clinic settings or hospital wards.
 
-![Figure 15-1](hazzard8e_ch15_figure-15-1_p208.webp)
-
 <a id="p209"></a>**[p. 209]**
-
-![Figure 15-1 continued](hazzard8e_ch15_figure-15-1-continued_p209.webp)
-
-> *FIGURE 15-1. (Continued)*
 
 ## DELIRIUM
 
@@ -102,6 +119,19 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 
 ![Figure 15-2](hazzard8e_ch15_figure-15-2_p210.webp)
 
+**In words (Figure 15-2)**
+
+1. **Brief Confusion Assessment Method** (Administration time 2 minutes.) — **I. ALTERED MENTAL STATUS (AMS):** Acute; Fluctuating; None (RASS Score 0). If None, then No Delirium; if Acute or Fluctuating, then go to step 2.
+2. **II. INATTENTION:** Can you spell "lunch" backward? OR Can you name the months backward from December to July? If Correct or 1 Error, then No Delirium; if >1 Error or If Patient Agitated/Sedated, then go to step 3.
+3. **III. ALTERED LEVEL OF CONSCIOUSNESS — Richmond Agitation Sedation Scale (RASS):** if 0, then No Delirium; otherwise go to step 4.
+4. **IV. DISORGANIZED THINKING:** Can you name the months backward from December to July?
+   - Will a stone sink in water?
+   - Are there fish in the sea?
+   - Does 2 pounds weigh more than 1 pound?
+   - Can you use a hammer to pound a nail?
+   - Hold up 2 fingers (demonstrate with your own hand). Now do the same thing with the other hand (do not demonstrate again).
+   If 1 or More Errors, then Delirium Present.
+
 *[sic — Figure 15-2's bCAM diagram contains printing errors: Step II adds 'spell "lunch" backward' (the Delirium Triage Screen item) and an 'or If Patient Agitated/Sedated' shortcut, whereas the validated bCAM (Han et al., Ann Emerg Med 2013; bCAM Training Manual v1.0) evaluates inattention independently of arousal via months backward December to July (>1 error or unable to perform; 0–1 errors makes bCAM negative regardless of RASS); Step III's side arrow reads 'If 0 → No Delirium', whereas RASS ≠ 0 after acute/fluctuating AMS and inattention establishes Delirium Present and RASS = 0 proceeds to Step IV (Disorganized Thinking, where ≥1 error = Delirium Present and 0 errors = No Delirium); Box IV also duplicates the 'months backward' line from Step II and reverses two yes/no logic items ('sink in water', '2 pounds > 1 pound') relative to original CAM-ICU/bCAM wording ('float on water', 'one pound > two pounds')]*
 
 <a id="p211"></a>**[p. 211]**
@@ -149,8 +179,6 @@ Pragmatic and unanswered barriers exist to widespread dementia screening for old
 
 Abuse of the older adult can take many forms, including physical or psychological harms, financial exploitation, or neglect. Although up to 10% of older adults in the United States experience some form of abuse each year, as few as 1 in 14 cases are reported. Screening for elder abuse in ED settings is frequently fraught with challenges, including a paucity of research to guide screening protocols and effective interventions as well as the ethical quandary of patient denial motivated by fear of retribution by the perpetrator. Nonetheless, the clinical and forensic science of detecting and preventing elder abuse continues to evolve. The Senior Aid Tool (Figure 15-4) is a sensitive and reasonably specific screening instrument for elder abuse, but awaits external validation, feasibility assessment, and impact analysis demonstrating benefits beyond improved detection rates.
 
-> Current practice (not the book): In a subsequent 3-center US ED validation study (N = 916), the ED Senior AID tool demonstrated 94.1% sensitivity (95% CI 71.3%–99.9%) and 84.3% specificity (95% CI 76.0%–90.6%) against a blinded longitudinal expert panel, though wide confidence intervals and outcome-impact evaluation remain active research priorities — Platts-Mills et al., Ann Emerg Med, 2020.
-
 Preventing elder abuse requires a team-based approach that begins in the pre-hospital environment and continues through the ED into the post-ED setting with coordinated communication between social work, nursing, physicians, and law enforcement. Some hospitals have established “Vulnerable Elder Protection Teams” to standardize and coordinate the detection, comprehensive evaluation, and treatment for potential victims of elder abuse. ED elder abuse experts recommend simplifying data collection forms that include photographic evidence of visible injuries as well as documented and coordinated communication with radiologists when common injury patterns appear.
 
 ## FALLS
@@ -159,33 +187,68 @@ Individuals over age 65 comprise one-fourth of trauma admissions with ground-lev
 
 <span id="ch15-falls" data-reader-metadata="exam"></span>ED nurses and physicians acknowledge a role in proactively preventing future fall injuries for frail older adults, but cite pragmatic barriers to routine fall prevention secondary to inadequate training around risk stratification, insufficient emergency medicine-specific fall assessment tools, and uncertain access to downstream fall prevention resources. Part of the problem is that falls are often complex and multifactorial with predisposing fall risks (Figure 15-5A), diminished physiological factors to avoid fall injuries (Figure 15-5B), and an increased risk of injuries from ground-level falls (Figure 15-5C). Furthermore, there is no widely accepted post-ED fall risk assessment instrument. Another barrier to routine fall prevention initiatives is the perception of therapeutic nihilism since complex and individualized interventions often fail to reduce fall-related injuries. For example, the Strategies to Reduce Injuries and Develop Confidence in Elders pragmatic randomized controlled trial utilized risk assessments to formulate individualized fall prevention interventions, yet failed to effectively prevent the first injurious fall. Similarly, an ED-based randomized controlled trial to deprescribe medications associated with increased fall risk did not reduce falls at 1 year.
 
-<a id="p214"></a>**[p. 214]**
-
-![Figure 15-4](hazzard8e_ch15_figure-15-4_p214.webp)
-
-*[sic — the 'Suspect elder abuse?' box prints 'and day observations you have made' as a typesetting misprint for 'and any observations you have made']*
-
-However, another academic ED protocol that incorporated physical therapy and pharmacy to formulate a brief and individualized intervention during a visit for a fall reduced both overall and fall-related revisits at 6 months. Feasible approaches for ED initiated secondary falls prevention undoubtedly require a local champion, transdisciplinary coordination, and accessible resources to promote patient cooperation (Figure 15-6).
-
-Figure 15-6 illustrates the real-world settings of falls prevention research moving forward: the outpatient clinic, the ED, the homes of older patients, the practice sites of nurse case managers and physical therapists, and the community. Identifying effective falls prevention strategies in post-STRIDE research necessitates a multipronged approach incorporating Implementation Science principles and an evolving understanding of impactful shared decision-making. Transdisciplinary alignment and harmonization of fall-related definitions, screening instruments, and outcome measures while catalyzing impactful change can promote healthy skepticism while avoiding therapeutic nihilism and advance patient-centric falls prevention. Rapidly learning health systems can integrate incremental improvements from multiple settings to improve their research and clinical practice.
-
-## VULNERABILITY AND FRAILTY
-
-As the proportion of older adults presenting to EDs increases in coming decades, health care systems will seek screening processes to identify subsets more or less likely to experience preventable short-term adverse outcomes, such as return visits, functional decline, institutionalization, or death. <span id="ch15-vulnerability" data-reader-metadata="exam"></span>Many instruments exist to quantify such “vulnerability” (Table 15-4), but currently none accurately identifies either a high-risk or low-risk subset. Reasons underlying inadequate accuracy of these instruments include between-study variability in processes, definitions, interventions, outcomes, and objectives. One approach to align finite resources with populations most likely to benefit is depicted in Figure 15-7. Researchers continue efforts to derive more accurate instruments, while clinicians focus low intensity and widely available interventions on commonly harmful scenarios such as falls and delirium as previously discussed.
-
-<a id="p215"></a>**[p. 215]**
-
 ![Figure 15-5](hazzard8e_ch15_figure-15-5_p215.webp)
 
 *[sic — Figure 15-5C's caption prints '(B) spinal cord stenosis and cervical spine degenerative disc disease = spinal cord contusion (anterior cord syndrome)'; hyperextension injury in preexisting degenerative cervical canal stenosis classically produces central cord syndrome (disproportionate upper > lower extremity weakness; Harrison 22e, p. 3564), not anterior cord syndrome; in Figure 15-5A's caption, label (Q) (wall lamp/lighting in the drawing) was also skipped]*
-
-<a id="p216"></a>**[p. 216]**
 
 ![Figure 15-5 continued](hazzard8e_ch15_figure-15-5-continued_p216.webp)
 
 > *FIGURE 15-5. (Continued)*
 
+<a id="p214"></a>**[p. 214]**
+
+![Figure 15-4](hazzard8e_ch15_figure-15-4_p214.webp)
+
+**In words (Figure 15-4)**
+
+1. **Initial cognitive assessment** — Abbreviated Mental Test-4 (AMT4): (1) What is your age? (2) What is your date of birth? (3) What is this place? (4) What is the year? Then go to step 2.
+2. **Elder abuse questions** — Elder Abuse Questions (In the last 6 months): (1) Have you needed help with bathing, dressing, shopping, banking, or meals? a. If yes, have you had someone who helps you with this? b. If yes, is this person always there when you need them? (2) Has anyone close to you called you names or put you down? (3) Has anyone told you that you give them too much trouble? (4) Has anyone close to you threatened you or made you feel bad? (5) Has anyone tried to force you to sign papers or use your money against your will? (6) Has anyone close to you tried to hurt you or harm you? Then go to step 3.
+3. **Judgment of patient's ability to report abuse:** if Confident, then go to Suspect elder abuse? (step 5); if Not confident, then go to Physical assessment (step 4).
+4. **Physical assessment** — Physical Assessment:
+   - Elements highly suggestive of abuse: (1) Bruising in unusual location, multiple bruises, or large bruises? (2) Burn patterns suggestive of intentional injury? (3) Patterned injuries? (4) Abrasions or lacerations suggestive of intentional injury? (5) Evidence of neglect?
+   - Elements which may suggest abuse: (1) Evidence of dehydration? (2) Evidence of poor control of medical problems? (3) Evidence of malnutrition? (4) Swollen or tender area on palpation?
+   - Specific circumstances: (1) Genital trauma or infection—evidence of sexual abuse? (2) Fractures concerning for abuse? (3) Current problem has been present for a long time—unusual delay in seeking medical attention concerning for abuse?
+   Then go to Suspect elder abuse? (step 5).
+5. **Suspect elder abuse?** ("*Based on all information available including the answers the patient provided, patient's chief complaint, and day observations you have made, do you suspect an ongoing problem of elder abuse?"): if Uncertain, then go to Physical assessment (step 4), then return to Suspect elder abuse?; otherwise branch to Suspicion or No suspicion.
+
+*[sic — the 'Suspect elder abuse?' box prints 'and day observations you have made' as a typesetting misprint for 'and any observations you have made']*
+
+However, another academic ED protocol that incorporated physical therapy and pharmacy to formulate a brief and individualized intervention during a visit for a fall reduced both overall and fall-related revisits at 6 months. Feasible approaches for ED initiated secondary falls prevention undoubtedly require a local champion, transdisciplinary coordination, and accessible resources to promote patient cooperation (Figure 15-6).
+
 ![Figure 15-6](hazzard8e_ch15_figure-15-6_p216.webp)
+
+Figure 15-6 illustrates the real-world settings of falls prevention research moving forward: the outpatient clinic, the ED, the homes of older patients, the practice sites of nurse case managers and physical therapists, and the community. Identifying effective falls prevention strategies in post-STRIDE research necessitates a multipronged approach incorporating Implementation Science principles and an evolving understanding of impactful shared decision-making. Transdisciplinary alignment and harmonization of fall-related definitions, screening instruments, and outcome measures while catalyzing impactful change can promote healthy skepticism while avoiding therapeutic nihilism and advance patient-centric falls prevention. Rapidly learning health systems can integrate incremental improvements from multiple settings to improve their research and clinical practice.
+
+**In words (Figure 15-6)**
+
+1. Title: Transdisciplinary approach to falls prevention.
+2. Center circle: Fall prevention investigators evaluating instrument (s) effective in research settings in real-world clinical care using implementation science to explore/measure fidelity, cultural capacity for changing, external validating, and sustainability — linked by dashed radial lines to all six outer circles.
+3. Between the top-left circle (DOCTOR) and the top-center circle (HOSPITAL): Inclusion of transdisciplinary stakeholder (EM, Hospitalist, PT, Pharmacy), harmonization of measures and predicators, (fall-risk, cognitive, dysfunction frailty) — top arrow from DOCTOR then HOSPITAL, and bottom arrow back right to left above the center circle.
+4. Between the top-center circle (HOSPITAL) and the upper-right circle: Fall shared decision making — upper arrow from HOSPITAL then upper-right circle; lower arrow from upper-right circle then HOSPITAL.
+5. Between the upper-right circle and the lower-right circle: Fall shared decision making — right arrow from upper-right circle then lower-right circle; left arrow from lower-right circle then upper-right circle.
+6. Lower hub: Rapid learning health system for clinical practice to inform research and vice versa — center circle then lower-right circle, then lower-right circle back to Rapid learning health system for clinical practice to inform research and vice versa.
+7. Rapid learning health system for clinical practice to inform research and vice versa then bottom-center circle (Home modification to improve safety and function.), then bottom-center circle back to Rapid learning health system for clinical practice to inform research and vice versa.
+8. Bottom-left circle (Evidence based community falls prevention programs.) then Rapid learning health system for clinical practice to inform research and vice versa, then back to bottom-left circle (Evidence based community falls prevention programs.).
+
+## VULNERABILITY AND FRAILTY
+
+As the proportion of older adults presenting to EDs increases in coming decades, health care systems will seek screening processes to identify subsets more or less likely to experience preventable short-term adverse outcomes, such as return visits, functional decline, institutionalization, or death. <span id="ch15-vulnerability" data-reader-metadata="exam"></span>Many instruments exist to quantify such “vulnerability” (Table 15-4), but currently none accurately identifies either a high-risk or low-risk subset. Reasons underlying inadequate accuracy of these instruments include between-study variability in processes, definitions, interventions, outcomes, and objectives. One approach to align finite resources with populations most likely to benefit is depicted in Figure 15-7. Researchers continue efforts to derive more accurate instruments, while clinicians focus low intensity and widely available interventions on commonly harmful scenarios such as falls and delirium as previously discussed.
+
+![Figure 15-7](hazzard8e_ch15_figure-15-7_p218.webp)
+
+**In words (Figure 15-7)**
+
+1. Screening Instrument Current State: Low accuracy.
+2. If Option 1 (Stop Deriving New Instruments), then Problems: Missed opportunity to derive superior instrument(s); Challenge differentiating ineffective intervention from wrong targets of the intervention; Risk perception of therapeutic nihilism when potentially effective intervention confounded by application to non-vulnerable subset.
+3. If Option 2a (Adapt Vulnerability Approach), then Screening Instrument Future State: Higher accuracy.
+4. If Option 2b (Link "Vulnerable" with Feasible ED Intervention), then Low resource interventions, "good for everybody", no harm, acceptable, feasible, start protocolizing (delirium and falls prevention).
+5. Parallel Research Directions: Likely incorporating: Pre-hospital info; Dynamic evaluation; Disease severity; Machine Learning.
+6. Then Future State, then Efficacy; Cost-Effectiveness; Acceptability; Feasability; Professional awareness, knowledge and skills.
+7. Then Higher resource interventions adapted for local setting and targeting specific vulnerability (more extensive assessment and interventions), paired with Effectiveness / Local PDSA.
+
+<a id="p215"></a>**[p. 215]**
+
+<a id="p216"></a>**[p. 216]**
 
 <a id="p217"></a>**[p. 217]**
 
@@ -222,11 +285,7 @@ Frailty is an increased vulnerability to incomplete homeostasis after a physiolo
 
 The ACEP Geriatric Emergency Department Guidelines and emergency medicine resident core curriculum both emphasize the importance of identifying and deprescribing high-risk medications primarily guided by Beers Criteria. However, Beers Criteria generally apply to the longer duration prescriptions provided in long-term care or outpatient clinic settings. The short time frame prescriptions commonly provided in the ED may represent a unique risk–benefit profile that remains relatively untested. Therefore, Beers Criteria are not unquestionably accepted as an indication of high-risk medications by ED teams.
 
-> Current practice (not the book): The AGS Beers Criteria were updated in 2023 (replacing the 2019 edition cited in this volume) and paired with AGS 2025 clinical alternatives to Beers-listed medications — AGS Beers Criteria, 2023; AGS Alternatives, 2025.
-
 <a id="p218"></a>**[p. 218]**
-
-![Figure 15-7](hazzard8e_ch15_figure-15-7_p218.webp)
 
 Nonetheless, Beers Criteria are frequently used in research and guidelines as one component of inappropriate medication prescribing for older adults. <span id="ch15-equipped" data-reader-metadata="exam"></span>The Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED) protocol combines education with personal provider feedback and electronic clinical decision support to improve medication safety. Across four Veteran’s Affairs hospitals, EQUiPPED demonstrated a significant and sustained reduction of potentially inappropriate medication prescribing at 1 year. EQUiPPED implementation kits for accelerated uptake of this medication safety initiative have also been developed in non-Veterans Affairs EDs.
 

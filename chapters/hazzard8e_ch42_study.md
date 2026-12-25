@@ -6,9 +6,9 @@ Frailty is a **multisystem loss of physiologic reserve and stress resilience** t
 
 ## Defining frailty
 
-**Primary frailty** arises from intrinsic multisystem aging without a single explanatory disease, whereas **secondary frailty** may reflect chronic disease (cardiovascular, kidney, rheumatologic). **Exam boundary:** frailty is **not defined by sarcopenia or multimorbidity**, and its definition **should not overlap with disability**. The 2012 consensus supported screening all adults **≥70 years**; observational studies link a Mediterranean-style diet and physical activity to lower risk, but **no randomized controlled trial (RCT) has shown that frailty can be reversed**.
+**Primary frailty** arises from intrinsic multisystem aging without a single explanatory disease, whereas **secondary frailty** may reflect chronic disease (cardiovascular, kidney, rheumatologic); **exam boundary:** frailty is **not defined by sarcopenia or multimorbidity**, and its definition **should not overlap with disability**. Observational studies link a Mediterranean-style diet and physical activity to lower risk, but **no randomized controlled trial (RCT) has shown that frailty can be reversed**; still, offer frail adults multicomponent exercise that includes resistance training, add protein or calories only for weight loss or undernutrition, and give no drug for frailty itself<span class="study-source-link"> (International Conference on Frailty and Sarcopenia Research, 2019)</span>.
 
-> Current practice (not the book): offer all adults ≥65 years opportunistic frailty screening with a validated rapid tool; offer frail adults a multicomponent physical activity programme with progressive resistance training, consider protein/calorie supplements only when weight loss or undernutrition is diagnosed, and do not treat frailty with drugs, hormones or vitamin D unless vitamin D is deficient — International Conference on Frailty and Sarcopenia Research (ICFSR) guidelines, Dent et al., 2019.
+> Current practice (not the book): Exam: screen everyone aged 70 or older for frailty. Now: screen all older adults, with a short validated tool that suits the setting. <span class="study-source-link">— International Conference on Frailty and Sarcopenia Research, 2019</span>
 
 <p class="section-sources">Sources: <a href="?chapter=42#p615">Hazzard p. 615–617</a>, <a href="?chapter=42#p619">p. 619–620</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bbf366bf4045abbb79de704d">Asked 1x · 2026</a></p>
@@ -42,16 +42,24 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 **Frailty Index (FI / Rockwood):** proportion of accumulated deficits (**deficits present ÷ total considered**; 70 items in the original index, the number may vary, but at least 30–40 deficits are needed; spanning diseases, symptoms, signs and function); universal **ceiling ~0.7**.
 
-**Clinical Frailty Scale (CFS):** clinician judgment of **baseline dependence** (not age, living alone, or rollator use). Tiers: **1–3** fit/managing well; **4** vulnerable; **5** mildly frail (**IADL** help); **6** moderately frail (**outside, housework, bathing, minimal dressing — IADL + ADL**); **7** severely frail (complete personal-care dependence, stable); v2.0 adds **8** very severely frail and **9** terminally ill (<6 mo).
+**Clinical Frailty Scale (CFS):** clinician judgment of **baseline dependence** (not age, living alone, or rollator use). Tiers: **1–3** fit/managing well; **4** vulnerable; **5** mildly frail (**IADL** help); **6** moderately frail (**outside, housework, bathing, minimal dressing — IADL + ADL**); **7** severely frail (complete personal-care dependence, stable); v2.0 adds **8** very severely frail and **9** terminally ill (<6 mo). If the patient cannot describe the baseline, ask someone who knows them<span class="study-source-link"> (Dalhousie University, 2020)</span>.
 
-> Current practice (not the book): Score the CFS on the person's baseline about 2 weeks before the acute illness, asking someone who knows them if the patient cannot say — Clinical Frailty Scale v2.0 guidance (Rockwood, Dalhousie University), 2020.
+<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>The **Frailty Index** can be scored from the medical record. The **Clinical Frailty Scale** needs a clinician's judgment, and the **Fried phenotype** needs a grip test and a timed walk.
 
-**Frailty scales and screening instruments (Table 42-3)**
+**Easily confused: Frailty Index, Clinical Frailty Scale or frailty phenotype**
+
+| Deciding feature | Frailty Index | Clinical Frailty Scale | Fried phenotype |
+|---|---|---|---|
+| **Scored by** | Deficits present ÷ deficits considered | The clinician's overall impression | Counting five physical criteria |
+| **From the record alone** | Yes, or after a comprehensive geriatric assessment (CGA) | No, it is a clinical judgment | No, grip and walk are measured |
+| **Disease and disability** | Counted as deficits | Mixed into the judgment | Left out |
+
+<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard pp. 620–623</a></p>
+
+**Other frailty scales (Table 42-3)**
 
 | Instrument | Format & cutoff | Best clinical match (e.g., before transcatheter aortic valve implantation [TAVI]) |
 |---|---|---|
-| **Frailty Index (FI)** | Items vary (70 originally); ratio 0–1 (ceiling ~0.7) | Chart / comprehensive geriatric assessment (CGA) |
-| **CFS** | 1–7 (v2.0: 1–9) bedside dependence | Quick clinician judgment of baseline function |
 | **FRAIL** | **≥3/5** self-report (Fatigue, Resistance, Ambulation, Illnesses, Loss of weight) | Rapid interview/phone screen; no equipment |
 | **Edmonton (EFS)** | 9 domains, **0–17** (includes clock draw & Timed Up and Go [TUG]) | Multidomain bedside assessment |
 | **Vulnerable Elders Survey (VES-13)** | **≥3/10** (age, self-rated health, function) | Self-report oncology/community vulnerability |

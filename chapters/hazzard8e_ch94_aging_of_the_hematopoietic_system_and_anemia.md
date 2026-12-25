@@ -40,6 +40,19 @@ Given that HSCs are at the apex of the hematopoietic differentiation, changes of
 
 *FIGURE 94-1. Model of hematopoietic stem cell (HSC) self-renewal and lineage differentiation. HSCs constitute only a small number of hematopoietic cells and undergo limited cycles of self-renewal during the whole life. The multipotent repopulating progenitors (MultiRP) derived from HSC can also self-renew and are the main source of daily hematopoiesis. Multipotent progenitors (MPP) lose self-renewal ability, but can differentiate into myeloid and lymphoid progenitor cells, which further differentiate into various blood cells residing in peripheral blood, lymph nodes, and tissues. Aging is associated impaired HSC function, leading to reduced differentiation and repopulation capabilities.*
 
+**In words (Figure 94-1)**
+
+1. Bone marrow: HSC then HSC; HSC then MultiRP.
+2. Bone marrow: MultiRP then MultiRP; MultiRP then MPP.
+3. Bone marrow: MPP then Lymphoid progenitor cell; MPP then Myeloid progenitor cell.
+4. Bone marrow to Blood: Lymphoid progenitor cell then T cell, B cell, and NK cell.
+5. Bone marrow: Myeloid progenitor cell then Erythroblast.
+6. Bone marrow to Blood: Myeloid progenitor cell then Neutrophil, Dendritic cell, Eosinophil, Monocyte, and Basophil.
+7. Bone marrow to Blood: Erythroblast then Erythrocytes.
+8. Bone marrow to Blood: Megakaryocyte then Platelet.
+9. Blood to Lymph node: T cell then T cell; B cell then B cell; NK cell then NK cell; Dendritic cell then Dendritic cell.
+10. Blood to Tissue: Dendritic cell then Dendritic cell; Eosinophil then Eosinophil; Monocyte then Macrophage; Basophil then Mast cell.
+
 encountering bone marrow stress. Furthermore, as a type of stem cells, HSCs have the capacity to propagate themselves through symmetrical divisions. However, if somatic mutations of leukemia-associated driver genes occur during the process, a genetically identical, hematological malignancy precursor clone would expand predominantly and indefinitely. This phenomenon, known as the clonal hematopoiesis of indeterminate potential (CHIP), is associated with an increased risk of myeloid malignancy in the older adult. Lastly, recent advances in single-cell sequencing revealed that the population of HSCs are heterogeneous with various differentiation potentials. Aging is associated with preferentially increased myelopoiesis and decreased lymphopoiesis, which would impair innate and adaptive immunity, leading to high infection rate in older adults (Figure 94-2).
 
 ### Hematopoietic Stem Cell Functional Decline
@@ -56,13 +69,17 @@ Aging is associated with the accumulation of somatic mutations in HSCs. However,
 
 *FIGURE 94-2. Hallmarks of aged hematopoietic system. The aged hematopoietic system is characterized by three key changes: functional decline, clonal hematopoiesis, and myeloid skewing. These changes lead to deficiency in stress-induced hematopoiesis, myeloproliferative disease, and impaired immunity.* *[sic — body text on pp. 1473 and 1475 specifies myeloid malignancies (such as AML and MDS), not myeloproliferative disease specifically.]*
 
+**In words (Figure 94-2)**
+
+1. Aged HSC, then 1. Functional decline, then Deficiency in stress-induced hematopoiesis.
+2. Aged HSC, then 2. Clonal hematopoiesis, then Myeloproliferative disease.
+3. Aged HSC, then 3. Myeloid skewing (Lymphoid cell, Myeloid cell), then Impaired immunity.
+
 mutations are silent and have no effect on the phenotype. Rarely, mutations occur at the loci of the leukemia-associated driver genes, conferring a selective growth advantage to the mutated cell. As a result, a substantial proportion of mature blood cells harboring the same mutation are produced—a process known as clonal hematopoiesis. Once the clonal outgrowth reaches a certain threshold, the process is then termed CHIP. Contradictory to its name, CHIP is generally regarded as the “first hit” for malignant transformation, and the presence of CHIP is associated with a 10-fold increased relative risk of myeloid malignancies. In addition, emerging evidence also associates CHIP with nonhematologic conditions, such as cardiovascular disease, chronic obstructive lung disease (COPD), autoimmune disorders, and death.
 
 Myeloid malignancies, such as acute myeloid leukemia (AML) and myelodysplastic syndrome (MDS), are predominantly diagnosed in older adults and the incidence increases with age. Indeed, the median ages of diagnosis are 65 and 70 years for AML and MDS, respectively. Similarly, the prevalence of CHIP also rises sharply in older adults, reaching 15% in their 70s and 20% in their 90s. The most common mutations associated with CHIP involve DNMT3A, TET2, and ASXL1, which are also commonly found in AML and MDS, further supporting a causal correlation between CHIP and myeloid malignancies.
 
 Intriguingly, all three of these genes are key players in epigenetic remodeling of chromatin in HSC, which will be explored later in this chapter.
-
-> Current practice (not the book): The 5th-edition WHO classification (2022) formally defines clonal hematopoiesis of indeterminate potential (CHIP) as somatic myeloid malignancy–associated gene mutations at a variant allele fraction (VAF) ≥2% (≥4% for X-linked genes in males) without a hematologic disorder or unexplained cytopenia, and clonal cytopenia of undetermined significance (CCUS) as CHIP coexisting with persistent unexplained cytopenia not meeting MDS criteria. — Khoury et al., Leukemia 2022.
 
 ### Myeloid Skewing and Impaired Lymphopoiesis
 
@@ -72,15 +89,15 @@ The causes of immunosenescence are multifactorial. However, one important associ
 
 <a id="p1476"></a>**[p. 1476]**
 
-![Figure 94-3](hazzard8e_ch94_figure-94-3_p1476.webp)
-
-*FIGURE 94-3. Intrinsic changes of aged HSC comparing to young HSC. Mutations in the DNA accumulate during the aging process, leading to clonal hematopoiesis and predisposing the older adult to myeloid malignancies. Epigenetic drift in the aged HSC affects gene expression including molecules in the Wnt signaling pathway, leading to its noncanonical activation and cell loss of polarity. In the meantime, mutations of mitochondrial DNA (mtDNA) also accumulate, causing excessive reactive oxygen species (ROS) production.*
-
 higher, their functions are compromised, leading to impaired innate immunity. Conversely, the number of lymphoid precursors is reduced, resulting in impaired lymphopoiesis and adaptive immunity. Clinically, about a quarter of the older population have lymphopenia at baseline, and lymphopenia itself is an independent risk factor for mortality.
 
 ## INTRINSIC MECHANISMS OF HSC AGING
 
 Intrinsic changes of the HSCs on the molecular and phenotypic level have long been identified. Alterations range from DNA damage, metabolic alterations, loss of cell polarity, and impaired autophagy to changes of the intrinsic signaling pathway (Figure 94-3). Historically, DNA damage was deemed as the driver for HSC aging and responsible for all the phenotypic changes. However, recent studies have shown that epigenetic changes and mitochondrial dysfunction might have played bigger roles in the aged phenotype. Current research is trying to decipher the link between the molecular alterations and the phenotypic changes.
+
+![Figure 94-3](hazzard8e_ch94_figure-94-3_p1476.webp)
+
+*FIGURE 94-3. Intrinsic changes of aged HSC comparing to young HSC. Mutations in the DNA accumulate during the aging process, leading to clonal hematopoiesis and predisposing the older adult to myeloid malignancies. Epigenetic drift in the aged HSC affects gene expression including molecules in the Wnt signaling pathway, leading to its noncanonical activation and cell loss of polarity. In the meantime, mutations of mitochondrial DNA (mtDNA) also accumulate, causing excessive reactive oxygen species (ROS) production.*
 
 ### DNA Damage
 
@@ -116,13 +133,19 @@ The Wnt5a-Cdc42 axis is one of the most well identified pathways in HSC aging. T
 
 Tse’s group found a small acidic protein AF1q, originally discovered in patients with AML with chromosomal abnormality t(1;11) (q21;q23), is a critical cofactor in the Wnt signaling pathway. The expression of AF1q is bimodal—significantly upregulated AF1q expression is seen in the early and aged HSC compartment. Activation of AF1q simultaneously enhances multiple signaling pathways closely related to HSC aging, including the Notch pathway and the phosphatidylinositide 3-kinases (PI3k)/Akt (protein kinase B) pathway. AF1q boosts Akt phosphorylation at Thr308 specifically through activation of the signaling of platelet-derived growth factor receptor (PDGFR) with resultant enhanced PDGF-BB expression. The imbalance of PI3k/Akt signaling is associated with aging in various tissues. Taken together, it is hypothesized that AF1q is involved in the aging process through enhanced Akt phosphorylation via PDGFR activation by AF1q-induced PDGF-BB. In addition, the Cdc42-binding protein, SPEC1, shares the same bidirectional transcriptional promoter as AF1q. Therefore, it is also possible that one of the important mechanisms of HSC aging is associated with the switch of the transcriptional direction of the bidirectional promoter (Figure 94-4).
 
-## EXTRINSIC MECHANISMS OF HSC AGING
-
-In 1978, Schofield first proposed the “niche” concept to describe the microenvironment that maintains and regulates HSCs. In recent years, a growing body of evidence is supporting the hypothesis that HSC aging is not only an autonomous process, but also influenced by the functional changes of the HSC niches. Upon aging, alterations such as imbalanced mesenchymal stromal cell (MSC) differentiation and adrenergic signaling remodeling coordinately
-
 ![Figure 94-4](hazzard8e_ch94_figure-94-4_p1478.webp)
 
 *FIGURE 94-4. Illustration of the bidirectional promoter. A bidirectional promoter regulates AF1q and SPEC1, which are actively involved in Wnt and Cdc42 signaling pathways for the hematopoietic stem cell aging process.*
+
+**In words (Figure 94-4)**
+
+1. Promoter, then two opposite branches: SPEC1 (ATG to STOP) and AF1q (ATG to STOP).
+2. Left branch: Promoter, then SPEC1 (ATG to STOP); GTP with Cdc42, then SPEC1; SPEC1 inhibits JNK.
+3. Right branch: Promoter, then AF1q (ATG to STOP), then Notch signaling and Wnt signaling.
+
+## EXTRINSIC MECHANISMS OF HSC AGING
+
+In 1978, Schofield first proposed the “niche” concept to describe the microenvironment that maintains and regulates HSCs. In recent years, a growing body of evidence is supporting the hypothesis that HSC aging is not only an autonomous process, but also influenced by the functional changes of the HSC niches. Upon aging, alterations such as imbalanced mesenchymal stromal cell (MSC) differentiation and adrenergic signaling remodeling coordinately
 
 regulate the fate of HSCs, leading to myeloid skewing and impaired lymphopoiesis.
 
@@ -178,8 +201,6 @@ The prevalence of different causes of anemia varies in different studies. <span 
 
 <span id="ch94-workup"></span>Initial work-up for anemia in older adults includes a complete blood count with differential, reticulocyte count, ferritin, iron studies, creatinine, vitamin B12, red blood cell folate, thyroid function test, and liver function test. These tests help clinicians rule out the most common causes of anemia, including iron deficiency, nutritional deficiency, and chronic kidney disease. If the above tests are nonrevealing, further work-ups such as EPO level, copper, zinc, C-reactive protein, lactate dehydrogenase, haptoglobin, and serum electrophoresis could be pursued to rule out more rare causes. At last, if a hematological malignancy is suspected, bone marrow aspiration and biopsy are mandatory to exclude disorders such as MDS or leukemia.
 
-> Current practice (not the book): A serum ferritin cutoff of <30 ng/mL (<30 µg/L) is the usual diagnostic threshold for iron deficiency (with <45 ng/mL [<45 µg/L] used as a higher-sensitivity cutoff in anemic adults rather than <15 ng/mL, and 45–70 µg/L in older adults; <100 ng/mL or transferrin saturation <20% in chronic inflammation, heart failure, or CKD), and new iron-deficiency anemia in older men and postmenopausal women warrants bidirectional gastrointestinal endoscopy to exclude malignancy. — IMA Iron Deficiency Guideline, 2025; Harrison 22e, pp. 765, 769; AGA IDA Guideline, 2020; KDIGO 2026.
-
 ### Management of Anemia in Older Adults
 
 <span id="ch94-quality"></span>Treatment for anemia should be “age-adjusted” with recognition of potential side effects and impact on the quality of life. For frail patients, even a weekly clinic visit for injection could be burdensome and significantly affect their quality of life.
@@ -188,11 +209,9 @@ In patients with iron deficiency anemia, oral iron substitution would be suffici
 
 Erythropoiesis-stimulating agents (ESAs) are analogs of EPO and widely used in end-stage renal disease–related anemia and patients with MDS with moderate to severe anemia. Data on application of ESAs in other causes of anemia including UAE are limited.
 
-> Current practice (not the book): In CKD, correct iron deficiency (in nondialysis CKD, start iron if ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%) and reversible causes including infection before initiating an ESA; start ESAs at hemoglobin ≤9.0–10.0 g/dL in dialysis CKD and individualized 8.5–10.0 g/dL in most nondialysis CKD, targeting strictly <11.5 g/dL (<115 g/L) to avoid stroke, cardiovascular events, and thrombosis. In ESA-naive, transfusion-dependent lower-risk MDS, luspatercept achieved higher ≥12-week transfusion independence with ≥1.5 g/dL hemoglobin rise than epoetin alfa (59% vs 31%) and is a first-line option. — KDIGO Anemia in CKD Guideline, 2026; COMMANDS Trial, Lancet 2023.
-
 Blood transfusion is the most effective treatment for acute symptomatic anemia. <span id="ch94-transfusion"></span>For the transfusion threshold, we generally use the cutoff hemoglobin level recommended by the AABB—7 g/dL for the general population and 8 g/dL for patients with symptoms of end-organ ischemia. However, older anemic patients should always be transfused with the recognition of comorbidities. Transfusion threshold and frequency may differ based on many factors and should be evaluated on a case-by-case basis. <span id="ch94-chronic-transfusion"></span>For example, in a patient with chronic hemolytic anemia who is otherwise asymptomatic from a baseline hemoglobin of 6 g/dL, aiming a higher hemoglobin goal of 7 g/dL would only increase the frequency of transfusion without improving quality of life.
 
-> Current practice (not the book): For hemodynamically stable hospitalized adults, the 2023 AABB international guideline recommends a restrictive transfusion threshold of <7 g/dL (also conditionally <7 g/dL in hematologic/oncologic disorders), with optional thresholds of <7.5 g/dL in cardiac surgery and <8 g/dL in orthopedic surgery or preexisting cardiovascular disease. For hospitalized patients with acute myocardial infarction, the 2025 AABB guideline conditionally suggests a liberal strategy when hemoglobin is <10 g/dL (low-certainty evidence), incorporating clinical context and volume-overload mitigation. — Carson et al., JAMA 2023; Pagano et al., Ann Intern Med 2025.
+> Current practice (not the book): Exam: transfuse at hemoglobin 7 g/dL, or at 8 g/dL with symptoms of end-organ ischemia. Now: in acute myocardial infarction, below 10 g/dL — Pagano et al., Ann Intern Med 2025.
 
 ## CONCLUSION
 

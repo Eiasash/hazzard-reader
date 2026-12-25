@@ -126,9 +126,7 @@ Several microglial gene variants associate with neurodegenerative disease. Each 
 - **Parkinson disease:** `TLR2` and `LRRK2`
 - **Dementia with parkinsonism:** `CSF1R`
 
-Senescent-like microglia also appear to react to protein aggregates such as Aβ, NFTs, and α-synuclein.
-
-> Current practice (not the book): Microglial activation does not justify broad anti-inflammatory prescribing. In trials, low-dose aspirin and other nonsteroidal anti-inflammatory drugs (NSAIDs) did not prevent dementia and caused harm, including major bleeding with aspirin — Jordan et al., Cochrane, 2020.
+Senescent-like microglia also appear to react to protein aggregates such as Aβ, NFTs, and α-synuclein. Even so, do not give aspirin or another nonsteroidal anti-inflammatory drug to prevent dementia: in trials they did not lower the risk and increased adverse events<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=56#p837">Hazzard p. 837–840</a></p>
 
@@ -275,7 +273,7 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 | Berardinelli–Seip syndrome | Autosomal recessive | ~40 years |
 | Trichothiodystrophy | Autosomal recessive | ~10 years |
 | Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
-| Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years (see note below) |
+| Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years (see Book quirks) |
 
 ```chart
 type: bar
@@ -287,8 +285,6 @@ Cockayne syndrome (ERCC8 or ERCC6, approximately) | 20 | p. 846
 Hutchinson-Gilford progeria (LMNA, approximately 10-15, up to) | 15 | p. 846
 Trichothiodystrophy (approximately) | 10 | p. 846
 ```
-
-> Current practice (not the book): In two large ataxia-telangiectasia cohorts, median survival was 19 and 25 years, with a wide range. Do not use the 45 to 50 years in the table for individual prognosis — *Archives of Disease in Childhood*, 2006.
 
 In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk.
 
@@ -330,15 +326,13 @@ Risk factors for cardiovascular disease, cancer, and diabetes overlap closely wi
 - **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
 - **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
 
-> Current practice (not the book): Intensive systolic blood pressure control may cut cognitive decline. The 2024 *Lancet* Commission lists 14 modifiable risk factors, adding high low-density lipoprotein (LDL) cholesterol and untreated vision loss — SPRINT MIND trial, 2019; *Lancet* dementia commission, 2024.
+Correct vision loss too: uncorrected vision loss and high low-density lipoprotein (LDL) cholesterol were added to the modifiable risk factors for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>. The list now holds 14 factors, which account for nearly half of the risk of dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 ### Calorie intake
 
 Outside genetics, calorie restriction uniquely extends mean and maximum lifespan in rodents and nonhuman primates by **up to 40%**. Overeating shortens average human lifespan, though whether restriction extends human maximum lifespan remains unknown. Epidemiologic studies link lower calorie intake to lower AD and Parkinson disease risk. Caloric restriction also protects rodents in models of AD, Parkinson disease, Huntington disease, and stroke.
 
-In a **20-year Rhesus macaque study**, a 30% daily calorie reduction lowered mortality, diabetes, cancer, and cardiovascular disease. It also reduced gray-matter atrophy and astrogliosis. Treated macaques preserved memory-area volumes and insulin sensitivity; the mechanism likely involves broad metabolic reprogramming.
-
-> Current practice (not the book): In the CALERIE trial of nonobese adults aged 21–51, 2 years of moderate caloric restriction (11.7% achieved) lowered cardiometabolic risk factors without harming quality of life. The trial did not include older adults — Ravussin et al., *J Gerontol A Biol Sci Med Sci*, 2015.
+In a **20-year Rhesus macaque study**, a 30% daily calorie reduction lowered mortality, diabetes, cancer, and cardiovascular disease. It also reduced gray-matter atrophy and astrogliosis. Treated macaques preserved memory-area volumes and insulin sensitivity; the mechanism likely involves broad metabolic reprogramming. In nonobese adults aged 21–51, 2 years of moderate restriction improved cardiometabolic risk factors without harming quality of life; older adults were not studied<span class="study-source-link"> (J Gerontol A, 2015)</span>.
 
 ### Folic acid and homocysteine
 
@@ -350,7 +344,7 @@ Regular fruit and vegetable consumption correlates with lower neurodegenerative 
 
 Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
 
-<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (hippocampal volume trial); Williamson et al., <em>JAMA</em>, 2019 (SPRINT MIND); Livingston et al., <em>Lancet</em>, 2024</p>
+<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (hippocampal volume trial); Livingston et al., <em>Lancet</em>, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
 
 ## Physical versus cognitive training
@@ -394,7 +388,7 @@ Clinical diagnostic criteria for AD have limited accuracy and weak autopsy corre
 
 Each CSF analyte answers a distinct question, and no mechanism explains why CSF Aβ42 falls with plaque burden. Combining CSF Aβ and tau improves diagnosis even in **prodromal AD**. Pairing those CSF markers with amyloid PET reliably tracks disease progression. Among naturally secreted CSF neurotrophins, aging brings decreased BDNF and increased pro-NGF.
 
-> Current practice (not the book): International guidance limits blood tests (plasma p-tau217, p-tau181, p-tau231 and Aβ42/Aβ40) to people with cognitive impairment in specialized memory care, not screening. Tests with ≥90% sensitivity and ≥75% specificity can triage; those reaching ≥90% for both can replace amyloid positron emission tomography (PET) or cerebrospinal fluid testing, but many commercial tests miss these thresholds — Alzheimer's Association guideline (Palmqvist et al.), *Alzheimer's & Dementia*, 2025.
+> Current practice (not the book): Exam and now: raised plasma p-tau217 can establish Alzheimer disease in a cognitively impaired patient in specialized care, but it is not a screening test. The book's low rating of blood tests is out of date. <span class="study-source-link">— Alzheimer's Association, 2024 and 2025</span>
 
 Always interpret biomarkers alongside cognitive performance, everyday independence, and the clinical picture. No biomarker replaces comprehensive clinical evaluation.
 

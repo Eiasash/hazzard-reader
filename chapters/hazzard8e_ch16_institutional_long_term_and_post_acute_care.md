@@ -69,6 +69,12 @@ The underlying social contract implied by NH admission is quite different for ea
 
 *FIGURE 16-1. Characteristics of different types of nursing home residents.*
 
+**In words (Figure 16-1)**
+
+1. Naursing home population branches into Short stayers ("Patients") and Long-Stayers ("Residents").
+2. If Short stayers ("Patients"), then Terminally ill; Rehabilitation for functional improvement; Medically unstable.
+3. If Long-Stayers ("Residents"), then Primarily cognitively impaired; Cognitively and physically impaired; Primarily physically impaired.
+
 <a id="p223"></a>**[p. 223]**
 
 ![Table 16-2](hazzard8e_ch16_table-16-2_p223.webp)
@@ -180,6 +186,10 @@ presentations, teaching rounds, and appropriate documentation procedures. Federa
 
 Electronic health records (EHRs) specific for NHs are now widely available, and when used properly can greatly improve clinical documentation. Critical aspects of a NH resident’s health status should be recorded on a clinical “face sheet” of the medical record. Figure 16-2 shows an example of the elements of and a format for such documentation. Additional standardized documentation should contain social information, such as individuals to contact at critical times (health care proxy, durable power of attorney for health care, legal guardian) and information about the resident’s treatment status in the event of acute illness (advance directives). These data are essential to the care of the resident and should be readily available in one place in the record, so that when emergencies arise, when medical consultants see the resident, or when members of the interdisciplinary team need an overall perspective, they are easy to locate. The face sheet should be sent to the hospital or other health care facilities when the resident is transferred. Time and effort are required in order to keep the face sheet updated. EHRs can facilitate incorporating the face sheet into a database and updating it periodically.
 
+![Figure 16-2](hazzard8e_ch16_figure-16-2_p229.webp)
+
+*FIGURE 16-2. Example of a “face sheet” for a nursing home medical record. (Reproduced with permission from Kane RL, Ouslander J, Resnic B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.)*
+
 Many NHs currently use blended records with nursing and administrative documentation in the EHR. Handwritten medical documentation in progress notes for routine visits and assessments of acute changes is frequently scanty, uninformative, and/or illegible. Statements such as “stable” or “no change” are frequently the only documentation for routine visits. While time constraints may preclude extensive notes, certain standard information should be documented. The SOAP (subjective, objective, assessment, plan) format for charting routine notes is especially appropriate for NH residents (Table 16-5). Simple forms, flow sheets, or databases with word-processing capabilities can be used to enable physicians to efficiently produce legible, concise, comprehensive progress notes. Some EHRs include these capabilities.
 
 Another area where medical documentation is often inadequate relates to the residents’ decision-making capacity and treatment preferences. These issues are discussed briefly at the end of this chapter as well as in Chapters 7,10, 26, and 72. In addition to placing critical information in a standardized format in readily accessible locations, it is essential that physicians thoroughly and legibly document all discussions they have had with the resident, designated family member, legal guardian, or durable power of attorney for health care about these issues. Failure to do so may result not only in poor communication and inappropriate treatment, but also in substantial legal liability. Notes about these issues should not be removed from the EHR or the paper medical record and are ideally kept in a separate advance care planning section.
@@ -195,10 +205,6 @@ A second approach to improving medical care in NHs is developing and implementin
 A third strategy that may help improve care in NHs is partnering with or employing nurse practitioners and physician assistants. This approach appears to be cost-effective in both managed care and fee-for-service settings. These health professionals may be especially helpful in providing comprehensive care in the NH setting. Physician assistants and nurse practitioners can bill for services under fee-for-service Medicare and NHs and/or physician groups can hire them on a salaried basis. Nurse practitioners may have an especially helpful perspective in interacting with nursing staff about the non-medical aspects of care for NH residents. Nurse practitioners and physician’s assistants can be very helpful in implementing some of the screening, monitoring, and preventive practices outlined
 
 <a id="p229"></a>**[p. 229]**
-
-![Figure 16-2](hazzard8e_ch16_figure-16-2_p229.webp)
-
-*FIGURE 16-2. Example of a “face sheet” for a nursing home medical record. (Reproduced with permission from Kane RL, Ouslander J, Resnic B, et al. Essentials of Clinical Geriatrics. 8th ed. New York, NY: McGraw Hill; 2018.)*
 
 <a id="p230"></a>**[p. 230]**
 
@@ -309,6 +315,19 @@ AMDA has developed a clinical practice guideline and related tools on care trans
 ![Figure 16-3](hazzard8e_ch16_figure-16-3_p233.webp)
 
 *FIGURE 16-3. Example of one of 10 INTERACT *[sic — INTERACT care paths]*. (Reproduced with permission from Pathway Health Services, Inc. Lake Elmo, MN http://interact-pathway.com.)*
+
+**In words (Figure 16-3)**
+
+1. Care Path Symptoms of Lower Respiratory Infection (INTERACT Version 4.0 Tool).
+2. Symptoms or Lower Respiratory Infection Noted\*: New or worsened cough; New or increased sputum production; New or worsening shortness of breath; Chest pain with inspiration or coughing; New or increased findings on lung exam (rates, wheezes); then Take Vital Signs.
+3. Take Vital Signs: Temperature; BP, pulse, apical HR (if pulse irregular); Respirations; Oxygen saturation; Finger stick glucose (diabetics); then Vital Sign Criteria (any met?).
+4. Vital Sign Criteria (any met?) (?): Temp > 100.5°F; Apical heart rate > 100 or < 50; Respiratory rate > 28/min or < 10/min; BP < 90 or > 200 systolic; Oxygen saturation < 90%; Finger stick glucose <70 or > 300; Resident unable to eat or drink. If Yes, then Notify MD/NP/PA; if No, then Evaluate Symptoms and Signs for Immediate Notification\*\*.
+5. Evaluate Symptoms and Signs for Immediate Notification\*\* (?): Examine resident for cough with or without sputum production; Abnormal lung sounds; Edema; Change in mental status. If Yes, then Notify MD/NP/PA; if No, then Consider Contacting MD/NP/PA for orders (for further Nursing evaluation and management).
+6. Consider Contacting MD/NP/PA for orders (for further Nursing evaluation and management): Portable chest X-ray; Blood work (Complete blood count, basic metabolic panel). Then either Tests Ordered, then Evaluate Results; or Manage in Facility.
+7. Evaluate Results (?): Critical values in blood count or metabolic panel; WBC > 14,000 or neutrophils > 90%; Infiltrate or pneumonia on chest X-ray. If Yes, then Notify MD/NP/PA; if No, then Manage in Facility.
+8. Manage in Facility: Monitor vital signs every 4-8 hrs; Oral, IV or subcutaneous fluids if needed for hydration; Oxygen supplementation as indicated; Nebulizer treatments and/or cough suppressants as indicated; Consider antibiotic therapy (check allergies); Update advance care plan and directives if appropriate; then Monitor Response.
+9. Monitor Response (?): Vital signs criteria met; Worsening condition and/or immediate notification criteria met. If Yes, then Notify MD/NP/PA.
+10. Footnotes: \* Refer also to the INTERACT Shortness of breath care path; \*\* Refer also to other INTERACT care paths as indicated by symptoms and signs.
 
 hospital transfers including: (1) proactive identification of conditions before they become severe enough to require hospital care (eg, dehydration, delirium); (2) management of some conditions (eg, pneumonia, congestive heart failure) without transfer when safe and feasible; (3) improving advance care planning in order to consider palliative or comfort care as an alternative when the risks of hospitalization may outweigh the benefits; (4) improved documentation practices; (5) improved communication within the NH and between the NH and the hospital; and (6) embedding these strategies within everyday care, including within EHRs.
 

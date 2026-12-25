@@ -1662,7 +1662,7 @@
     "id": "ch58-terminal-sedation",
     "chapter": "58",
     "front": "After initial treatment, how should sedation for severe refractory terminal agitation be chosen?",
-    "back": "Use a short-acting agent titrated to relief, initially lorazepam 0.5–1.0 mg PO, IV, or SC. Discuss lost meaningful interaction and possible respiratory depression.",
+    "back": "Use a short-acting agent titrated to relief: midazolam first, or the book's lorazepam 0.5–1.0 mg PO, IV, or SC. Discuss lost meaningful interaction and possible respiratory depression.",
     "page": 890,
     "anchor": "ch58-terminal-sedation",
     "questionIds": [
@@ -8479,7 +8479,7 @@
     "page": 1211,
     "anchor": "ch78-pad-medical",
     "front": "Which drug lengthens persistent claudication distance despite exercise, what enzyme does it inhibit, and what excludes it?",
-    "back": "Cilostazol inhibits phosphodiesterase III and is contraindicated in heart failure of any severity (Hazzard advises only caution); it improves walking distance by up to 50% alongside exercise, antiplatelet, and statin.",
+    "back": "Cilostazol inhibits phosphodiesterase III and needs caution in heart failure for the exam (today contraindicated at any severity); it improves walking distance by up to 50% alongside exercise, antiplatelet, and statin.",
     "questionIds": [
       "mcq-d27afce187bf131c421e9848"
     ]
@@ -12473,7 +12473,7 @@
     "id": "ch63-study-recall-4",
     "chapter": "63",
     "front": "What are the orthostatic blood pressure thresholds and the prognostic significance of nocturnal stridor in MSA?",
-    "back": "≥20 mmHg SBP or ≥10 mmHg DBP drop (30 classic). Nocturnal stridor predicts lower survival and sudden death [p. 986]. The MDS criteria add ΔHR/ΔSBP <0.5 within 3 minutes (clinically established MSA) or within 10 minutes (clinically probable MSA).",
+    "back": "Exam: a 30 mmHg SBP drop in the criteria; in practice 20 mmHg SBP or 10 mmHg DBP. Nocturnal stridor predicts lower survival and sudden death [p. 986]. Now: the MDS criteria require a ≥20 mmHg SBP drop with ΔHR/ΔSBP <0.5 within 3 minutes (clinically established MSA) or within 10 minutes (clinically probable MSA).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-4"
@@ -12577,7 +12577,7 @@
     "id": "ch63-study-recall-12",
     "chapter": "63",
     "front": "How frequently do ALS and FTLD overlap clinically, and what disease-directed drugs are used in ALS?",
-    "back": "~15% of FTLD develops ALS. ~50% of ALS develops cognitive and behavioral symptoms of FTLD. The same protein, TDP-43, is found in FTLD-ALS and pure FTLD [p. 991]. Testing finds subtle cognitive impairment in ~15% of clinically pure ALS (Harrison [p. 3523]). Use riluzole. Edaravone is also approved. Tofersen is approved for SOD1 ALS (Harrison [p. 3524]).",
+    "back": "~15% of FTLD develops ALS. ~50% of ALS develops cognitive and behavioral symptoms of FTLD. The same protein, TDP-43, is found in FTLD-ALS and pure FTLD [p. 991]. Testing finds subtle cognitive impairment in ~15% of clinically pure ALS (Harrison [p. 3523]). Use riluzole. Edaravone is approved in some countries, but its trial did not test survival. Tofersen is approved for SOD1 ALS (Harrison [p. 3524]).",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-12"
@@ -19083,7 +19083,7 @@
     "id": "ch9-study-21",
     "chapter": "9",
     "front": "What are the usual frequencies of rest, essential and cerebellar intention tremor?",
-    "back": "Rest ~4–7 Hz, essential 6–10 Hz, cerebellar <5 Hz, separating slower Parkinson disease and intention tremors from faster essential tremor. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Hazzard Table 9-3 prints rest tremor at 3–5 Hz, action or postural tremor at 10–15 Hz and intention tremor at 10–15 Hz. (p. 137)",
+    "back": "Rest 3–5 Hz; action or postural (including essential) 10–15 Hz; intention 10–15 Hz in Hazzard Table 9-3. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Intention tremor is now below 5 Hz. (p. 137)",
     "questionIds": [],
     "recallKeys": [
       "9s:21"
@@ -21501,8 +21501,8 @@
   {
     "id": "ch78-study-recall-2",
     "chapter": "78",
-    "front": "What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?",
-    "back": "ABI ≤0.90 confirms PAD (0.91–0.99 borderline, 1.00–1.40 normal), >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in congestive heart failure (PDE-III inhibitor; ≤50% walking gain). (ESC 2024; cilostazol EU product information; Hazzard advises only caution in heart failure, p. 1211)",
+    "front": "What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what do the exam and today's rule say about cilostazol in heart failure?",
+    "back": "ABI ≤0.90 confirms PAD (0.91–0.99 borderline, 1.00–1.40 normal), >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in congestive heart failure (PDE-III inhibitor; ≤50% walking gain). (The exam answer for cilostazol in heart failure is caution, as Hazzard advises; the contraindication is today's rule.)",
     "questionIds": [],
     "recallKeys": [
       "78s:recall-2"

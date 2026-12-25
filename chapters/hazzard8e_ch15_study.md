@@ -135,7 +135,7 @@ In older ED patients, RASS ≠ 0 yields 82%–84% sensitivity and 85%–88% spec
 
 Discharging untreated delirium invites return ED visits. Guidelines fail without implementation science, and inpatient teams often use different scales requiring clear handoffs. Interventions like diurnal lighting and reorientation (<a href="?chapter=15#book-table-15-1">Table 15-1</a>) remain untested in ED settings.
 
-> Current practice (not the book): Geriatric Emergency Department Guidelines 2.0 gives conditional delirium-screening recommendations — Lee et al., Acad Emerg Med, 2026. Prevent delirium with a tailored multicomponent package; if distress or risk persists despite de-escalation, consider short-term haloperidol (usually 1 week or less) at the lowest dose — NICE guideline CG103, 2023.
+After admission, give at-risk patients a tailored multicomponent prevention package; if distress or danger persists despite de-escalation, consider haloperidol at the lowest dose, usually for 1 week or less<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>. Evidence does not settle whether an older ED patient with delirium needs a routine head CT<span class="study-source-link"> (Geriatric ED Guidelines, 2026)</span>.
 
 ### What AMT4 measures and ED dementia screening
 
@@ -190,7 +190,7 @@ Elder abuse includes physical or psychological harm, financial exploitation, and
 
 <a id="p214"></a>
 
-The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>) combines AMT4 with six past-6-month questions. Questions cover daily help, belittling, causing trouble, threats, financial coercion, and attempted physical harm. If the patient reports reliably, integrate answers, complaint, and observations, and examine if uncertain. If reporting ability is lacking, perform the physical exam directly.
+The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#book-figure-15-4">Figure 15-4</a>) combines AMT4 with six past-6-month questions. Questions cover daily help, belittling, causing trouble, threats, financial coercion, and attempted physical harm; the tool has 94.1% sensitivity and 84.3% specificity<span class="study-source-link"> (Platts-Mills et al., 2020)</span>. If the patient reports reliably, integrate answers, complaint, and observations, and examine if uncertain. If reporting ability is lacking, perform the physical exam directly.
 
 **Physical examination findings indicating suspected elder abuse or neglect**
 
@@ -209,8 +209,6 @@ The **ED Senior Abuse Identification (Senior Aid) Tool** (<a href="?chapter=15#b
 Israeli Penal Law section 368ד(ב) and Ministry of Health circulars mandate reporting suspected offenses against helpless adults. This covers any responsible caregiver, including a guardian or cohabiting adult. Clinicians must **report promptly to a welfare officer or police**, as non-reporting carries a 6-month penalty. Examine privately in the patient's language, call social work immediately, document, and photograph injuries with consent.
 
 When mistreatment causes harm requiring hospitalization, **admit the patient for at least 24 hours** or enact immediate protection. Mandatory reporting applies alongside admission. Discharge only after consulting the welfare officer and treating team. A guardian's refusal signature never overrides protection, and absent trauma never excludes neglect.
-
-> Current practice (not the book): In a three-center ED study (N = 916), the Senior Aid Tool showed 94.1% sensitivity and 84.3% specificity. Against an expert panel, 95% confidence intervals were 71.3%–99.9% and 76.0%–90.6% — Platts-Mills et al., Ann Emerg Med 2020.
 
 ### Falls: epidemiology, biomechanics, and randomized trials
 
@@ -290,9 +288,7 @@ Option 1 (<a href="?chapter=15#book-figure-15-7">Figure 15-7</a>) pauses new too
 
 <a id="p218"></a>
 
-Beers Criteria were built primarily for outpatient and long-term care prescribing. Short-duration ED prescriptions may carry a unique, relatively untested risk–benefit profile.
-
-> Current practice (not the book): The 2023 American Geriatrics Society (AGS) Beers Criteria replaced the 2019 edition. The 2025 AGS update added clinical alternatives to potentially inappropriate medications.
+Beers Criteria were built primarily for outpatient and long-term care prescribing. Short-duration ED prescriptions may carry a unique, relatively untested risk–benefit profile. For drugs on the Beers list, the American Geriatrics Society (AGS) also publishes safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>.
 
 **Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED)** combines education, provider feedback, and electronic decision support. Across multicenter EDs, it achieved sustained 1-year reductions in potentially inappropriate medication (PIM) prescribing. Screen for drug effects, interactions, and hypoglycemic or antihypertensive overtreatment. Share any ED deprescribing decisions with the usual physician.
 

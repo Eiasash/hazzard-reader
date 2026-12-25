@@ -51,9 +51,7 @@ It is often argued that clinicians can easily recognize frail older persons when
 <a id="p617"></a>**[p. 617]**
 risk of developing adverse health outcomes. However, there was very little agreement on a specific set of clinical measurements and laboratory biomarkers useful for diagnosis. Because of the lack of clarity and the need to determine whether there was sufficient information available to justify systematic screening for frailty, a consensus conference was convened in December 2012. The project was endorsed by experts from six major international scientific societies and included the participation of other independent top experts in the field. <span id="ch42-consensus-definition" data-reader-metadata="navigation"></span>Consistent with the previous experience, a construct of frailty emerged as a “medical syndrome with multiple causes and contributors characterized by diminished strength, endurance, and reduced physiologic function that increases an individual’s vulnerability for developing increased dependency and/or death.” There was consensus that because frailty screening is particularly important to identify individuals at risk of disability, the definitions of frailty and disability should not overlap and that frailty cannot be exhaustively defined by the presence of sarcopenia or multimorbidity. The published report from the conference supported screening for frailty in all individuals 70 and older using some of the operational criteria developed and validated. However, the rationale provided in support of population screening was less than robust as there are still no follow-up recommendations to be made to frail individuals. Indeed, at the current time, there is no strong evidence that frailty can be prevented, although observational studies have suggested that following a Mediterranean style diet and being physical [sic - physically] active are associated with lower risk of developing frailty. Also, no randomized controlled trial has yet demonstrated that frailty and its consequences on health and function can be reversed. The lack of this information is likely the most important obstacle to the introduction of frailty in routine assessment of older persons.
 
-> Current practice (not the book): offer opportunistic frailty screening to all adults aged 65 and over with a simple validated instrument, and a clinical assessment to those who screen positive for frailty or prefrailty. [ICFSR clinical practice guidelines (Dent et al.), 2019, recommendations 1–2](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800406/).
-
-> Current practice (not the book): offer older adults with frailty a multicomponent physical activity programme with a progressive resistance-training component (strong recommendation, moderate certainty); consider protein or calorie supplementation when weight loss or undernutrition is diagnosed; presently available drugs are not recommended. [ICFSR clinical practice guidelines, 2019, recommendations 5–7 and 10](https://pmc.ncbi.nlm.nih.gov/articles/PMC6800406/).
+> Current practice (not the book): Exam: screen everyone aged 70 or older for frailty. Now: from age 65, with a short validated tool that suits the setting — International Conference on Frailty and Sarcopenia Research (ICFSR), 2019.
 
 Specific guidelines on how the presence of frailty should modify treatment strategies are now being published and endorsed by diverse medical societies: surgery, diabetes, pain management, renal and cardiac failure, oncology, pulmonary diseases, and many others. Almost surprisingly, the practice of frailty assessment is being incorporated into the clinical evaluation of these specialties more than in general geriatrics, perhaps because evidence-based general clinical guidelines of management and treatment of frailty have not yet appeared.
 
@@ -118,10 +116,6 @@ Functional assessment attempts to assess and track the consequences of physiolog
 
 <a id="p619"></a>**[p. 619]**
 
-![Figure 42-2](hazzard8e_ch42_figure42-2.webp)
-
-> *FIGURE 42-2. Schematic representation of the pathologic vicious cycle proposed to lead to a progressive decline in health and function according to the physical frailty model. (Reproduced with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. _J Gerontol A Biol Sci Med Sci._ 2001;56[3]:M146–M156.)*
-
 In contrast, the concept of frailty implies the existence of underlying pathophysiologic mechanisms responsible for the phenotypical manifestations. Although different interpretative frameworks for frailty have been developed, with different operational criteria, most connect frailty directly or indirectly with the biology of aging. In summary, individuals become frail when their residual resilience capacity can no longer cope with the simple stress of being alive. This is the reason why frailty can rapidly progress and is associated with very high risk of disability and mortality.
 
 ## Frailty As A Syndrome Or Phenotype
@@ -129,6 +123,23 @@ In contrast, the concept of frailty implies the existence of underlying pathophy
 The operational model of frailty developed by Linda Fried and others working in the Cardiovascular Health Study (CHS) hypothesized the existence of an identifiable phenotype of frailty and has been supported by a large body of strong methodological work. According to this model, frailty is the result of dysregulation of the stress response systems responsible for organismal resilience, leading to loss of homeostatic capabilities, increased susceptibility to stress, and the emergence of a distinct syndromic phenotype that is predictive of a range of adverse clinical outcomes. The syndromic attribution to frailty in CHS was later validated by the Women’s Health and Aging Study, and implies that the criteria used for the clinical definition are not exhaustive of the syndrome but rather represent biomarkers that in the aggregate allow for the identification of a group of subjects likely to be affected by the intended condition with some level of sensitivity and specificity.
 
 In describing their theoretical construct of frailty, the authors of the frailty index consider the diagnostic criteria as the milestones of a pathologic vicious cycle of declining energetics and reserve that leads to a progressive decline in health and function. *[sic — the cycle in Figure 42-2 (p619) is the physical frailty phenotype model of Fried and colleagues, as p625 also states]* The visual representation of this cycle has become part of the background culture in geriatrics and gerontology ( **Figure 42-2** ). The updated model has helped to facilitate the testing of biological hypotheses related to frailty and other adverse health outcomes often observed in older adults ( **Figure 42-3** ). This evolution toward a deeper biological and etiologic understanding remains key to progress in this field.
+
+![Figure 42-2](hazzard8e_ch42_figure42-2.webp)
+
+> *FIGURE 42-2. Schematic representation of the pathologic vicious cycle proposed to lead to a progressive decline in health and function according to the physical frailty model. (Reproduced with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. _J Gerontol A Biol Sci Med Sci._ 2001;56[3]:M146–M156.)*
+
+**In words (Figure 42-2)**
+
+1. Neuroendocrine Dysregulation, then Anorexia of aging, then Chronic Undernutrition (Inadequate intake of protein and energy; micronutrient deficiencies).
+2. From Chronic Undernutrition (Inadequate intake of protein and energy; micronutrient deficiencies), two arrows proceed: via Negative Energy Balance (dashed arrow), then Weight Loss, then (dashed arrow) Loss of muscle mass / Sarcopenia; and via Negative Energy Balance and Negative Nitrogen Balance (solid arrow), then Loss of muscle mass / Sarcopenia.
+3. Aging: Senescent Musculoskeletal changes, then Loss of muscle mass / Sarcopenia; Disease, then Loss of muscle mass / Sarcopenia.
+4. From Loss of muscle mass / Sarcopenia, three arrows proceed: then ↓ Resting Metabolic Rate; then ↓ Strength & Power; then ↓ V̇O₂ max.
+5. ↓ Resting Metabolic Rate, then ↓ Total Energy Expenditure.
+6. ↓ Strength & Power, then ↓ Walking Speed; ↓ V̇O₂ max, then ↓ Walking Speed.
+7. From ↓ Walking Speed, two arrows proceed: then ↓ Activity; then Disability.
+8. From Disability, two arrows proceed: then ↓ Activity; then Dependency.
+9. ↓ Activity, then ↓ Total Energy Expenditure.
+10. ↓ Total Energy Expenditure, then (crossed by a double vertical bar || linked from Anorexia of aging) Chronic Undernutrition (Inadequate intake of protein and energy; micronutrient deficiencies).
 
 Thus, the defining elements of frailty represent both the diagnostic criteria for the syndrome and the core features of its pathophysiology. In particular, the phenotype of frailty was defined by five characteristics ( **Table 42-2** ): unintentional weight loss, weakness, exhaustion, slowness, and low activity.
 
@@ -141,6 +152,15 @@ rises with increasing age independent of chronic diseases, the association with 
 ![Figure 42-3](hazzard8e_ch42_figure42-3.webp)
 
 > *FIGURE 42-3. A model pathway of physical frailty derived from the cycle presented in **Figure 42-2** that links biology and disease to physiology and signs and symptoms of physical frailty. (Reproduced with permission from Walston J, Hadley EC, Ferrucci L, et al. Research agenda for frailty in older adults: toward a better understanding of physiology and etiology: summary from the American Geriatrics Society/National Institute on Aging Research Conference on Frailty in Older Adults. _J Am Geriatr Soc._ 2006;54[6]:991–1001.)*
+
+**In words (Figure 42-3)**
+
+1. Molecular & Disease: Gene variation, then Oxidative stress, Mitochondrial deletions, Shortened telomeres, DNA damage, Cell senescence; Gene variation, then Impaired Physiological; Gene variation, then Inflammatory diseases.
+2. Oxidative stress, Mitochondrial deletions, Shortened telomeres, DNA damage, Cell senescence, and Inflammatory diseases connect to each other with a bidirectional arrow.
+3. Oxidative stress, Mitochondrial deletions, Shortened telomeres, DNA damage, Cell senescence, then Impaired Physiological; Inflammatory diseases, then Impaired Physiological.
+4. Inside Impaired Physiological: Inflammation (• Interleukin-6) and Neuroendocrine dysregulation (• Insulin-like growth factor-1, • Dehydroepiandrosterone-sulfate, • Sex steroids) connect to each other with a bidirectional arrow.
+5. Inside Impaired Physiological: Inflammation (• Interleukin-6), then Anorexia, Sarcopenia, osteopenia, • Immune function, • Cognition, • Clotting, • Glucose metabolism; Neuroendocrine dysregulation (• Insulin-like growth factor-1, • Dehydroepiandrosterone-sulfate, • Sex steroids), then Anorexia, Sarcopenia, osteopenia, • Immune function, • Cognition, • Clotting, • Glucose metabolism.
+6. Impaired Physiological, then Clinical: Slowness, Weakness, Weight loss, Low activity, Fatigue.
 
 The phenotypic approach to frailty is appealing because it can be assessed easily and quickly using the Physical Frailty Phenotype, per **Table 42-3** , and also because it is based on a solid pathophysiologic model that highlights opportunities for interventions. However, this approach to frailty also has a few drawbacks. The first problem is the lack of a specific cognitive dimension, which is in contrast with the clinical experience that cognitive impairment often accompanies frailty. Indeed, the subgroup of older patients who experience “dual” decline of mobility and cognition appear to be at very high risk of developing functional decline and disability. A second problem is the inclusion of weight loss in the syndrome. Unexplained weight loss is a strong biomarker of health decline with aging. However, given the increasing prevalence of obesity, a sarcopenic-obesity variant of frailty is becoming more and more frequent, and this variant may be missed by the weight loss criterion. Third, the threshold selected for the definition of some of the criteria are based on distributions in the CHS population, which may not be fully representative of all clinical populations in the United States. Despite these limitations, this definition of frailty has proven to be a useful tool both for research and clinical applications, and it has been adapted for many studies and uses. Examples of the many successful applications are given later in this chapter.
 
@@ -207,8 +227,6 @@ tool into the Deficit Accumulation Index, usually referred to as the Frailty Ind
 
 The FI has a strong face validity; it shows an age-specific, nonlinear increase (similar to Gompertz law), higher values in females, strong associations with adverse outcomes (eg, mortality), and a universal limit to its increase (at FI ~ 0.7). This approach is reproducible and highly correlates with mortality, but it is unwieldy for clinical use because of the large number of variables that need to be collected. Therefore, Rockwood and collaborators developed a much simpler approach, the seven-category Clinical Frailty Scale (CFS), based on the clinician’s overall impression. The CFS has similar predictive power to FI for institutionalization and death. The seven CFS categories are described in **Table 42-3** . The CFS mixes items such as comorbidity, cognitive impairment, and disability that other groups separate in focusing on physical frailty.
 
-> Current practice (not the book): the Clinical Frailty Scale in use is the nine-level version 2.0 (level 4 renamed living with very mild frailty; level 8 very severe frailty; level 9 terminally ill, life expectancy under 6 months), as reproduced in Chapter 8, Figure 8-2. [Rockwood and Theou, Can Geriatr J, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7458601/).
-
 The FI approach has several attractive features but some drawbacks as well. First, as a prognostic tool, the FI is a sensitive predictor of adverse health outcomes, in part because it includes multiple related factors known to share causal relationships with adverse outcomes. The clinical version of the FI is very direct and intuitive, and shorter versions of FI can be generated quickly from medical records. The stochastic approach of the FI approximates the idea of aging as a rise in entropy, which makes intuitive sense and is supported by a wealth of research data and solid mathematical models. Because of the flexibility of the criteria used for definition, the FI can be operationalized widely, which explains in part its increasing popularity. Indeed, the FI is one of the strongest predictors of dementia development and predicts the risk of COVID-19 infection and mortality, both in nursing homes as well as in patients admitted to intensive care units (ICUs).
 
 However, the purely stochastic nature of the FI definition of frailty limits any link with biological mechanisms. This and the lack of a focused list of measures make the development of specific mechanistic, biological, and intervention development studies needed to move toward focused clinical strategies more challenging. Finally, the FI, even with multilevel variables, is still based on the assumption of equality of deficits, although that does not appear to limit its clinical value of predicting adverse outcomes.
@@ -232,6 +250,12 @@ to frailty and late-life decline: (1) signaling networks that maintain homeostas
 ![Figure 42-4](hazzard8e_ch42_figure42-4.webp)
 
 > *FIGURE 42-4. Schematic representation of the domains of the aging phenotype and their relationship with frailty and multiple downstream geriatric syndromes. (Reproduced with permission from Longo DL, Fauci AS, Kasper DL, et al. _Harrison’s Principles of Internal Medicine._ 18th ed. New York, NY: McGraw Hill; 2012.)*
+
+**In words (Figure 42-4)**
+
+1. Aging, then Aging Phenotypes (four boxes): Changes in Body Composition; Energy Imbalance Production/Utilization; Homeostatic Dysregulation; Neurodegeneration.
+2. Changes in Body Composition, Energy Imbalance Production/Utilization, Homeostatic Dysregulation, and Neurodegeneration, then Physical and Cognitive FRAILTY (accompanied by Disease Susceptibility, Reduced Functional Reserve, Reduced Healing Capacity and Stress Resistance, Unstable Health, Failure to Thrive).
+3. Physical and Cognitive FRAILTY, then Geriatric Syndromes (nine boxes): Gait Disorders; Falls; Disability; Comorbidity; Urinary Incontinence; Decubitus Ulcers; Sleep Disorders; Delirium; Cognitive Impairment.
 
 ### Signaling Networks That Maintain Homeostasis
 
@@ -354,6 +378,16 @@ The new paradigm of precision medicine provides an almost ideal entry for the fr
 ![Figure 42-5](hazzard8e_ch42_figure42-5.webp)
 
 > *FIGURE 42-5. Potential targets of frailty-focused research aimed at understanding the relationship between accelerated aging and frailty. (Reproduced with permission from Ferrucci and Fabbri, unpublished data.)*
+
+**In words (Figure 42-5)**
+
+1. **Clinical Manifestations of Frailty**: Physical Disability; Low Strength; Cognitive Impairment; Low Mobility; Weight Loss; Multi Morbidity; Polypharmacy; Depression.
+2. **Aging Biology**: Mitochondrial Dysfunction; Cell Senescence; Inflammation; Stem Cell Exhaustion; Genome Instability; Telomere Attrition; Epigenetic Alteration; Nutrient Sensing.
+3. **High-Throughput Biomarkers**: Genome; Methylation; Proteomics; Gene Expression; Metabolomics.
+4. **Environmental and Behavioral Risk Factors** (dashed circle in the center between the three domains).
+5. Two-way arrow: **Clinical Manifestations of Frailty**, then **Aging Biology**; and **Aging Biology**, then **Clinical Manifestations of Frailty**.
+6. Two-way arrow: **Clinical Manifestations of Frailty**, then **High-Throughput Biomarkers**; and **High-Throughput Biomarkers**, then **Clinical Manifestations of Frailty**.
+7. Two-way arrow: **Aging Biology**, then **High-Throughput Biomarkers**; and **High-Throughput Biomarkers**, then **Aging Biology**.
 
 <a id="p631"></a>**[p. 631]**
 ## Further Reading

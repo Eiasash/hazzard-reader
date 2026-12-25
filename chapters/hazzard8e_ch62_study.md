@@ -104,6 +104,20 @@ Cryptogenic stroke warrants cervical and intracranial vessel imaging plus at lea
 
 ## Localizing a stroke
 
+First ask which side is hit: the opposite side (middle, anterior or posterior cerebral artery), **both sides** (basilar artery) or a **crossed** pattern (posterior inferior cerebellar artery, PICA).
+
+**Easily confused: stroke by artery**
+
+| Artery | Side hit | What gives it away |
+|---|---|---|
+| **Middle cerebral (MCA)** | Opposite face, arm and leg | Aphasia or neglect; eyes turned toward the lesion |
+| **Anterior cerebral (ACA)** | Opposite side, mostly the leg | Abulia, urinary incontinence, gait apraxia |
+| **Posterior cerebral (PCA)** | Opposite visual field | Memory loss, delirium |
+| **Basilar** | Both sides | Locked-in (awake, paralyzed, mute, answers with the eyes); coma if the top is blocked |
+| **Posterior inferior cerebellar (PICA)** | Numb face on the lesion side, numb arm and leg on the opposite side | Wallenberg syndrome: vertigo, hoarseness, dysphagia; hemiparesis is not typical |
+
+<p class="section-sources">Sources: <a href="?chapter=62#p958">Hazzard pp. 958–960</a>; <a href="?chapter=9#p137">Ch. 9 p. 137</a>; Harrison 22e, pp. 3433–3434</p>
+
 ### Anterior and middle cerebral territories
 
 <span data-study-phrase="aca">Start with the distribution of the deficit.</span> Anterior cerebral artery (ACA) ischemia affects the medial frontal lobe. Therefore, contralateral leg weakness exceeds arm weakness.
@@ -116,9 +130,20 @@ Dominant inferior division injury causes fluent speech, poor comprehension, and 
 
 ### Language and learned movement
 
-<span data-study-phrase="speech">At the bedside, elicit a spontaneous sentence, give a simple command, and test phrase repetition.</span> Halting speech with preserved comprehension and poor repetition fits Broca aphasia. Fluent speech with preserved comprehension and poor repetition points to conduction aphasia.
+<span data-study-phrase="speech">At the bedside, elicit a spontaneous sentence, give a simple command, and test phrase repetition.</span> The full language exam outweighs a single invented word.
 
-Wernicke aphasia impairs comprehension despite fluent output, whereas global aphasia severely impairs both. The full language exam outweighs a single invented word.
+<span data-exam-ids="mcq-1c216c76c7ca78a420618afe" data-reader-metadata="exam"></span>Broca and conduction aphasia both usually understand, and both fail to repeat. **Halting speech is Broca; fluent speech is conduction.**
+
+**Easily confused: nonfluent, fluent, conduction or global aphasia**
+
+| Aphasia | Speech | Understanding | Repetition |
+|---|---|---|---|
+| **Nonfluent (Broca)** | Halting, telegraphic | Good | Poor |
+| **Fluent (Wernicke)** | Fluent, with nonsense words | Poor | Poor |
+| **Conduction** | Fluent, normal rhythm, phonemic paraphasias ("fen" for "pen") | Variable, often good | Poor |
+| **Global** | Severely impaired or mute | Poor | Poor |
+
+<p class="section-sources">Sources: <a href="?chapter=9#p138">Hazzard Ch. 9 p. 138</a>, <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 11–13</p>
 
 A dominant-hemisphere stroke can cause **apraxia**, an inability to pantomime familiar tools despite adequate strength, coordination, comprehension, and sensation. Anosognosia is unawareness of a deficit. Astereognosis is inability to identify objects by touch despite intact elementary sensation; neither equals apraxia.
 
@@ -158,16 +183,12 @@ Apraxia patterns localize to distinct networks. Major clinical subtypes include:
 - Verbal: accompanies Broca aphasia
 - Gait: frontal lobes
 
-**Aphasia syndromes by speech profile and lesion site**
+**Aphasias that keep repetition, by lesion site**
 
 | Aphasia syndrome | Fluency, comprehension, repetition | Typical lesion site |
 | --- | --- | --- |
-| **Broca** | Nonfluent, good comprehension, poor repetition | Posterior-inferior frontal lobe |
 | **Transcortical motor** | Nonfluent, good comprehension, good repetition | Anterior watershed |
-| **Wernicke** | Fluent jargon, poor comprehension, poor repetition | Posterior superior temporal gyrus |
 | **Transcortical sensory** | Fluent, poor comprehension, good repetition (echolalia) | Posterior watershed |
-| **Conduction** | Fluent, good comprehension, poor repetition (phonemic paraphasias) | Arcuate fasciculus |
-| **Global** | Nonfluent, poor comprehension, poor repetition | Entire MCA territory |
 | **Anomic** | Fluent with mild word-finding difficulty | Variable |
 
 **How to read stroke aphasia syndromes**

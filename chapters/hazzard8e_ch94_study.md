@@ -31,7 +31,7 @@ Somatic mutations accumulate in long-lived HSCs. Rare leukemia-driver mutations 
 - Autoimmune disorders
 - Mortality
 
-CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s. This parallels older median diagnosis ages for AML (65 years) and MDS (70 years). The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML.
+CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 90s. This parallels older median diagnosis ages for AML (65 years) and MDS (70 years). The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML. CHIP means such a mutation in at least 2% of alleles with normal blood counts; with a persistent unexplained cytopenia it becomes clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
 
 ```chart
 type: bar
@@ -39,8 +39,6 @@ title: Clonal hematopoiesis (CHIP) prevalence across older decades (%)
 70s | 15% | p. 1475
 90s | 20% | p. 1475
 ```
-
-> **Current practice (not the book):** The World Health Organization (WHO) 2022 classification defines CHIP by myeloid driver mutations without cytopenia. Variant allele fraction (VAF) must be ≥2%, or ≥4% for X-linked genes in males. Clonal cytopenia of undetermined significance (CCUS) applies when unexplained cytopenia coexists — WHO myeloid classification, 5th edition (Khoury et al.), 2022.
 
 ### Myeloid skewing and immunosenescence
 
@@ -219,7 +217,9 @@ yes: Treat iron, nutritional, renal, inflammatory, thyroid, or liver cause (p. 1
 no: Tier 2 labs: EPO, copper, zinc, CRP, LDH, haptoglobin, serum electrophoresis; mandatory bone marrow biopsy if MDS or leukemia suspected (p. 1480)
 ```
 
-> **Current practice (not the book):** Diagnose iron deficiency at ferritin <30 ng/mL, or at ferritin <100 ng/mL with TSAT <20% in inflammation or chronic disease (Israeli Medical Association [IMA] iron-deficiency guideline). In a man or a postmenopausal woman, trace the cause of new iron deficiency up front with imaging and gastrointestinal endoscopy to rule out malignancy or other serious bleeding (Harrison 22e, p. 765). Investigate further, including endoscopy, when anemia fails to respond to iron or falls quickly (IMA). In pernicious anemia, large daily oral cyanocobalamin doses (1000–2000 µg) may be used for replacement and maintenance, though Harrison's author prefers injections to start, especially with severe anemia or neuropathy (Harrison 22e, p. 789) — IMA iron-deficiency guideline, 2025; Harrison 22e, 2025.
+**Iron deficiency** is a ferritin below 30 ng/mL, or below 100 ng/mL with TSAT below 20% in inflammation or chronic disease<span class="study-source-link"> (IMA, 2025)</span>. In men and postmenopausal women, look for the cause at once with imaging and endoscopy, to rule out malignancy or another serious source of bleeding<span class="study-source-link"> (Harrison 22e, p. 765, 2025)</span>. In anyone, investigate further, endoscopy included, when anemia does not respond to iron or hemoglobin falls quickly<span class="study-source-link"> (IMA, 2025)</span>.
+
+**Pernicious anemia:** start with cobalamin injections, above all with severe anemia or neuropathy; large daily oral doses of cyanocobalamin are an alternative<span class="study-source-link"> (Harrison 22e, p. 789, 2025)</span>.
 
 ### Management
 
@@ -231,7 +231,7 @@ IV iron is effective when oral iron causes intolerance or fails. First check adh
 
 ### Erythropoiesis-stimulating agents and renal anemia
 
-**Erythropoiesis-stimulating agents (ESAs)** are widely used in end-stage renal disease (ESRD)-related anemia and MDS with moderate-to-severe anemia. Evidence in other anemias, including UAE, remains limited.
+**Erythropoiesis-stimulating agents (ESAs)** are widely used in end-stage renal disease (ESRD)-related anemia and MDS with moderate-to-severe anemia; luspatercept can replace them as the first drug in lower-risk MDS that needs transfusions<span class="study-source-link"> (Lancet Haematology, 2024)</span>. Evidence in other anemias, including UAE, remains limited.
 
 <span id="ch94s-stable-renal"></span>**Renal EPO-deficiency anemia** is almost always present once eGFR falls below 30 mL/min/1.73 m² (Harrison 22e). Consider a 92-year-old woman hospitalized with pneumonia, native aortic stenosis, and creatinine 1.9 mg/dL. Her LDH (275 U/L), vitamin B12, and folate are normal, with ferritin 648 ng/mL and low iron.
 
@@ -239,11 +239,11 @@ These findings indicate renal anemia rather than prosthetic-valve hemolysis. Cli
 
 Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete. Kidney Disease: Improving Global Outcomes (KDIGO) 2026 suggests starting iron in nondialysis CKD at ferritin <100 ng/mL with TSAT <40%, or 100 to <300 ng/mL with TSAT <25%.
 
-> **Current practice (not the book):** Correct iron before starting an ESA in CKD. For most people, initiate ESAs at hemoglobin 8.5–10.0 g/dL and target <11.5 g/dL. In ESA-naive, transfusion-dependent lower-risk MDS, luspatercept outperformed epoetin alfa (59% vs 31% response) — KDIGO, 2026; COMMANDS trial (Platzbecker et al.), 2023.
+In CKD, correct iron deficiency and other reversible causes before starting an ESA. Without dialysis, start it in most patients at hemoglobin 8.5–10.0 g/dL. On the drug, keep hemoglobin below 11.5 g/dL to avoid stroke and thrombosis<span class="study-source-link"> (KDIGO, 2026)</span>.
 
 ### Red-cell transfusion
 
-Blood transfusion is the most effective therapy for acute symptomatic anemia. Association for the Advancement of Blood & Biotherapies (AABB) thresholds are **7 g/dL generally** and 8 g/dL for end-organ ischemia. Always individualize transfusion targets. In asymptomatic chronic hemolytic anemia at hemoglobin 6 g/dL, targeting 7 g/dL adds transfusions without improving quality of life.
+Blood transfusion is the most effective therapy for acute symptomatic anemia. Association for the Advancement of Blood & Biotherapies (AABB) thresholds are **7 g/dL generally** and 8 g/dL for end-organ ischemia. Always individualize transfusion targets: 8 g/dL is also accepted in orthopedic surgery or known cardiovascular disease, and 7.5 g/dL in cardiac surgery<span class="study-source-link"> (AABB, 2023)</span>. In asymptomatic chronic hemolytic anemia at hemoglobin 6 g/dL, targeting 7 g/dL adds transfusions without improving quality of life.
 
 ```chart
 type: bar
@@ -254,7 +254,7 @@ AABB transfusion cutoff with end-organ ischemia | 8 | p. 1480
 AABB transfusion cutoff in general population | 7 | p. 1480
 ```
 
-> **Current practice (not the book):** AABB 2023 recommends <7 g/dL generally. Clinicians may choose <7.5 g/dL for cardiac surgery and <8 g/dL for orthopedic surgery or preexisting CVD. AABB 2025 conditionally suggests <10 g/dL in acute myocardial infarction (AMI) — Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025.
+> Current practice (not the book): Exam: transfuse at hemoglobin 7 g/dL, or at 8 g/dL with symptoms of end-organ ischemia. Now: in acute myocardial infarction, below 10 g/dL. <span class="study-source-link">— AABB, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025; Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025; WHO 2024 haemoglobin cutoffs guideline</p>
 

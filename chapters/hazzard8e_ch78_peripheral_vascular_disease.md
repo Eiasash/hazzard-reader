@@ -64,8 +64,6 @@ Evaluation A thorough lower extremity examination includes inspection of the leg
 
 The diagnosis of vascular disease relies heavily on the vascular laboratory. The initial and most important test is the ankle-brachial index (ABI). The ABI is a simple bedside examination that can be performed with a blood pressure cuff and handheld Doppler. It is defined as highest systolic blood pressure measured at each ankle divided by the highest systolic blood pressure measured in the arm (brachial artery).
 
-> Current practice (not the book): Resting ABI is classified as abnormal (≤0.90), borderline (0.91–0.99), normal (1.00–1.40), or noncompressible (>1.40, from medial arterial calcification in diabetes or chronic kidney disease, prompting toe-brachial index testing with abnormal ≤0.70). [2024 ACC/AHA PAD Guideline, PMC12782132](https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/).
-
 The majority of the vascular system, including retroperitoneal vascular structures, can be imaged with high resolution using noninvasive techniques. Multiple radiologic studies can be used to assess the lower extremity arteries including duplex ultrasonography (DUS), computerized tomographic angiography (CTA) or magnetic resonance imaging (MRA), and conventional digital subtraction angiography (DSA). *[sic — magnetic resonance angiography (MRA), as printed on p. 1213]* Each has utility in specific situations and should not be used interchangeably. However, DSA is
 
 <a id="p1211"></a>**[p. 1211]**
@@ -73,6 +71,13 @@ The majority of the vascular system, including retroperitoneal vascular structur
 ![Figure 78-1](hazzard8e_ch78_figure-78-1_p1211.webp)
 
 *FIGURE 78-1. The natural history of patients with intermittent claudication including fate of the limb and the relationship to cardiovascular outcome. Note the benign nature of intermittent claudication with regard to the limb yet the high incidence of cardiovascular events. (Reproduced with permission from Weitz JI, Byrne J, Clagett GP, et al. Diagnosis and treatment of chronic arterial insufficiency of the lower extremities: a critical review. Circulation. 1996;94[11]:3026–3049.)*
+
+**In words (Figure 78-1)**
+
+1. Population > 55 y, then Asymptomatic 50%; Intermittent claudication 40%; or Critical leg ischemia 10%.
+2. Intermittent claudication 40%, then (5-year outcomes), then Peripheral arterial outcomes and Cardiovascular morbidity/mortality.
+3. Peripheral arterial outcomes, then Stable claudication 73%; Worsening claudication 16%; Leg bypass surgery 7%; and Major amputation 4%.
+4. Cardiovascular morbidity/mortality, then Nonfatal CV events (MI/stroke) 20%; and Mortality 20%–30%.
 
 typically reserved for situations when an intervention is planned. Invasive procedures are not commonly used as the initial diagnostic study due to the improvements in resolution and lack of morbidity for noninvasive evaluations. The study of choice following an abnormal ABI varies based on historical use of specific modalities and is best ordered by the specialist treating the patient to avoid unnecessary tests and cost to the patient.
 
@@ -87,8 +92,6 @@ times a week. Patients should be reassured that walking to and through the onset
 > **Current clinical distinction — Cilostazol correction (p. 1211).** Cilostazol inhibits phosphodiesterase III. It can improve walking in claudication and is contraindicated in heart failure of any severity. The printed paragraph below gives the wrong enzyme subtype and understates the heart-failure restriction. [2024 ACC/AHA PAD guideline, section 5.7](https://doi.org/10.1016/j.jacc.2024.02.013).
 
 <span id="ch78-pad-medical" data-reader-metadata="exam"></span>Pharmacologic Medical management should consist of an antiplatelet agent in conjunction with a high-potency statin agent. Antiplatelet agents may be prescribed; however, these agents have known and not insignificant side effects and contraindications. These agents have been variably shown to improve ambulation in patients with claudication; however, the maximal gain in walking distance is marginal compared to exercise therapy. Cilostazol, a phosphodiesterase II inhibitor, inhibits smooth muscle cell contraction and platelet aggregation. It is FDA approved for the treatment of intermittent claudication. Caution should be used when administering to a patient with heart failure. Cilostazol has the most data supporting its use for intermittent arterial claudication with walking distances improved by up to 50%.
-
-> Current practice (not the book): In symptomatic PAD and after lower-extremity revascularization, low-dose rivaroxaban (2.5 mg twice daily) combined with low-dose aspirin reduces major adverse cardiovascular and limb events in patients without high bleeding risk (Class I A), whereas full-intensity oral anticoagulation without another indication such as atrial fibrillation is not recommended due to bleeding harm (Class 3: Harm). [2024 ACC/AHA PAD Guideline, PMC12782132](https://pmc.ncbi.nlm.nih.gov/articles/PMC12782132/).
 
 <a id="p1212"></a>**[p. 1212]**
 
@@ -149,9 +152,9 @@ Complications associated with CAS and CEA include stroke, hematoma, and death. C
 
 with results eagerly awaited to clarify the best option for management of carotid occlusive disease.
 
-> **Current practice — Subsequent evidence for asymptomatic stenosis.** CREST-2 tested two procedures in separate trials of severe asymptomatic stenosis. At four years, the addition of stenting to intensive medical management reduced the primary stroke/death outcome. The addition of endarterectomy did not show a statistically significant reduction. Both procedures carried early risk. The trials did not directly compare stenting with surgery. [CREST-2, Table 2](https://doi.org/10.1056/NEJMoa2508800).
+> Current practice (not the book): Exam: endarterectomy for asymptomatic stenosis above 70% to 80% when life expectancy exceeds 5 years. Now: stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— [CREST-2, N Engl J Med, 2026](https://doi.org/10.1056/NEJMoa2508800)</span>
 
-> Current practice (not the book): For recently symptomatic 50%–99% carotid stenosis (symptoms within 6 months), ESVS 2023 recommends revascularization as soon as possible, preferably within 14 days of symptom onset (Class I A), and recommends CEA over transfemoral CAS within 14 days and in patients aged ≥70 years (Class I A). [ESVS 2023 Carotid Guideline, Rec 40–45](https://doi.org/10.1016/j.ejvs.2022.04.011).
+> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now: from age 70. Within 14 days of symptoms, also endarterectomy at any age. <span class="study-source-link">— [ESVS, 2023](https://doi.org/10.1016/j.ejvs.2022.04.011)</span>
 
 ## AORTIC ANEURYSM
 
@@ -185,7 +188,7 @@ Pharmacologic Optimal medical management is directed at controlling comorbiditie
 
 Interventional The single goal of AAA management is to reduce the chance of AAA rupture. As this is purely a risk-benefit analysis, knowledge of rupture and subsequent death risk at given AAA sizes is necessary to make appropriate recommendations for intervention. <span id="ch78-aneurysm-size" data-reader-metadata="exam"></span>The size of the AAA is the major determining factor for risk of rupture and thus the major indicator dictating the timing of an intervention. Less commonly, rapid rate of expansion—generally agreed to be greater than 0.50 cm in 6 months—is an indication for intervention. The risk of rupture correlates directly with size. AAA less than 4 cm having a 0% to 0.5% yearly rupture risk, 4.0 to 4.9 cm having a 0.5% to 1.5% yearly rupture risk, 5 to 5.9 cm having a 1% to 11% yearly rupture risk, 6 to 6.9 cm having a 11% to 22% yearly rupture risk, and AAA greater than 7 cm having a 30% yearly rupture risk. It is generally accepted that AAAs greater than 5.5 cm for men and 5 cm for women have a high enough yearly risk for rupture that elective surgical intervention is indicated in good-risk patients. This recommendation is based on current data supporting a mortality risk of AAA repair of approximately 1% to 2% for both endovascular and open aneurysm repair.
 
-> Current practice (not the book): The 2022 ACC/AHA Aortic Disease Guideline recommends ultrasound surveillance every 6 months starting at ≥5.0 cm in men and ≥4.5 cm in women (annual for 4.0–4.4 cm in women), uses inclusive repair thresholds (≥5.5 cm in men, ≥5.0 cm in women, or growth ≥0.5 cm in 6 months), and after EVAR recommends 1-month baseline CT followed by annual duplex ultrasound if no endoleak or sac enlargement (with CT/MRI every 5 years reasonable). [2022 ACC/AHA Aortic Disease Guideline, PMC9876736](https://pmc.ncbi.nlm.nih.gov/articles/PMC9876736/).
+> Current practice (not the book): Exam: ultrasound every 12 months at 4.0 to 4.9 cm, with no separate rule for women. Now: in women, every 6 months from 4.5 cm. <span class="study-source-link">— [ACC/AHA, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9876736/)</span>
 
 Repair of infrarenal AAA is commonly approached by either endovascular or open surgical repair. Now three decades old, the endovascular approach uses femoral artery access for a graft placement under fluoroscopic guidance. Benefits of endovascular repair include less postoperative pain, shorter hospital stay, and lower 30-day mortality.
 

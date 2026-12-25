@@ -38,6 +38,16 @@ Fibromyalgia and myofascial pain syndromes (MPSs) are among the most common musc
 
 The gold standard for diagnosing fibromyalgia (FM) is clinical evaluation by a specialist. In 1990, the American College of Rheumatology (ACR) developed criteria to help distinguish FM from other rheumatologic disorders associated with widespread pain (eg, systemic lupus erythematosus, rheumatoid arthritis), and these criteria require the performance of a physical examination to identify tender points. In 2010, Wolfe and colleagues put forth new criteria that did not require a tender point exam and queried symptoms other than pain. These criteria were revised in 2011, then converted into a self-report questionnaire useful for epidemiological research (Figure 103-1). Scoring instructions are found in the legend of Figure 103-1 and scores of greater than or equal to 13 are 96.6% sensitive and 91.8% <a id="p1644"></a>**[p. 1644]** specific, compared with the 1990 ACR criteria, which are 81% sensitive and 88% specific. *[sic — the 1990 ACR report (Wolfe F et al., Arthritis Rheum 1990;33:160) gives sensitivity 88.4% and specificity 81.1%]* In 2016, Wolfe et al. further modified their survey to include a generalized pain requirement and eliminate wording on “absence of another disorder to explain pain.” The authors suggest these changes will reduce misdiagnosis of regional pain syndromes and allow for both clinical and research application.
 
+![Figure 103-1](hazzard8e_ch103_figure-103-1_p1645.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the 2011 modified fibromyalgia criteria survey</strong></p>
+
+- **What it is for:** a self-report version of the 2010 American College of Rheumatology (ACR) fibromyalgia criteria, needing no tender-point examination; it adds non-pain symptoms to the count of painful areas.
+- **How it is built:** widespread pain index (WPI) 0–19: painful or tender areas in the past 7 days; symptom severity (SS) 0–12: fatigue, trouble thinking or remembering and waking unrefreshed (0–3 each, past 7 days) plus lower abdominal pain or cramps, depression and headache (1 each, past 6 months); together 0–31.
+- **Cut-offs:** fibromyalgia when WPI is 7 or more with SS 5 or more, or WPI 3–6 with SS 9 or more, symptoms have lasted at a similar level for at least 3 months, and no other disorder explains the pain; a total of 13 or more of 31 was the research cut-off.
+- **Exam trap:** the 2016 revision moved the lower band to WPI 4–6, added generalised pain in 4 of 5 regions and allowed the diagnosis alongside other conditions (Table 103-1).
+- **Memory hook:** "**seven and five, or three and nine**": many painful places with some symptoms, or few places with many symptoms.
+
 In 2019, an international working group of experts published new fibromyalgia criteria as part of a novel pain diagnostic system. Known as the ACTTION-APS Pain Taxonomy (AAPT), this screen requires pain in 6 of 9 body regions and the presence of moderate fatigue and/or sleep disturbances. Table 103-1 compares the various fibromyalgia criteria.
 
 Despite good sensitivity, specificity, and concordance between 1990, 2010, and 2011 criteria, the authors do not recommend using screening methods to diagnose fibromyalgia. The practitioner must evaluate for other causes of widespread pain and obtain a careful history and physical examination to that end.
@@ -59,16 +69,6 @@ Fibromyalgia patients often report that they feel pain “all over.” Pain diag
 Fibromyalgia patients are likely to describe a wide variety of nonmusculoskeletal symptoms, most commonly fatigue and difficulty sleeping. Sixty percent of patients report psychological and neuropsychological symptoms, including anxiety, mental distress, and cognitive dysfunction. Thirty percent of patients report current depression, with over 50% of patients reporting a history of depression. Headaches are also common. Uncommon symptoms (< 20% prevalence) include tinnitus, dizziness, vertigo, and Raynaud phenomenon.
 
 <a id="p1645"></a>**[p. 1645]**
-
-![Figure 103-1](hazzard8e_ch103_figure-103-1_p1645.webp)
-
-<p data-content-block="how-to-read"><strong>How to read the 2011 modified fibromyalgia criteria survey</strong></p>
-
-- **What it is for:** a self-report version of the 2010 American College of Rheumatology (ACR) fibromyalgia criteria, needing no tender-point examination; it adds non-pain symptoms to the count of painful areas.
-- **How it is built:** widespread pain index (WPI) 0–19: painful or tender areas in the past 7 days; symptom severity (SS) 0–12: fatigue, trouble thinking or remembering and waking unrefreshed (0–3 each, past 7 days) plus lower abdominal pain or cramps, depression and headache (1 each, past 6 months); together 0–31.
-- **Cut-offs:** fibromyalgia when WPI is 7 or more with SS 5 or more, or WPI 3–6 with SS 9 or more, symptoms have lasted at a similar level for at least 3 months, and no other disorder explains the pain; a total of 13 or more of 31 was the research cut-off.
-- **Exam trap:** the 2016 revision moved the lower band to WPI 4–6, added generalised pain in 4 of 5 regions and allowed the diagnosis alongside other conditions (Table 103-1).
-- **Memory hook:** "**seven and five, or three and nine**": many painful places with some symptoms, or few places with many symptoms.
 
 <a id="p1646"></a>**[p. 1646]**
 
@@ -153,12 +153,11 @@ The practitioner should review all medications when assessing the older adult wi
 ## TREATMENT
 
 A variety of pharmacologic and nonpharmacologic interventions are available for the treatment of fibromyalgia. There are not first-line fibromyalgia treatments, and evidence-based guidelines vary. Most experts agree that effective treatment starts with patient education and integrates both pharmacologic and nonpharmacologic therapies, as illustrated in Figure 103-2. Although the response is likely to be modest, we have successfully employed a number of management approaches in our older adult patients with fibromyalgia. Patients may benefit from treatment with antidepressants and some antiseizure medications, especially if they report associated symptoms such as disrupted sleep, depression, and/or anxiety (Table 103-6). Experts recommend a tailored treatment approach that addresses the patient’s most bothersome symptoms.
-> Current practice (not the book): the EULAR 2016 revised recommendations make exercise the only "strong for" therapy; initial management is patient education with nonpharmacologic treatment, and drugs are added mainly for severe pain or sleep disturbance — EULAR (Macfarlane et al.), 2017.
 
 ### Medications
 
 **Antidepressants** Antidepressants are among the most widely studied medications for the treatment of fibromyalgia. The analgesic effect of antidepressants may result from increased central nervous system serotonin and norepinephrine, which block pain signals from the periphery. In addition to reducing pain, antidepressants may improve sleep and emotional well-being. Those used most commonly are the tricyclic antidepressants (TCAs) and serotonin norepinephrine reuptake inhibitors (SNRIs). Selective serotonin reuptake inhibitors (SSRI) may be less effective than the SNRIs for treating chronic pain. However, some practitioners find SSRIs more effective for treating depression. Fibromyalgia treatment guidelines recommend TCAs in doses ranging from 10 to 50 mg at night. A comparative review of amitriptyline versus other FDA-approved fibromyalgia medications found similar improvements in pain and fatigue. Cyclobenzaprine, a muscle relaxant with structural similarity to the tricyclics, has shown efficacy in several short-term clinical trials.
-> Current practice (not the book): the AGS Beers Criteria advise avoiding amitriptyline, desipramine and nortriptyline (highly anticholinergic, sedating, orthostatic hypotension) and skeletal muscle relaxants including cyclobenzaprine in older adults; the immediate-release cyclobenzaprine label limits use to 2–3 weeks and, in the elderly, to clear need with a 5 mg start — AGS Beers Criteria, 2023; cyclobenzaprine tablets label, 2026.
+> Current practice (not the book): Exam: an SNRI is preferred, but a tricyclic (10 to 50 mg) or cyclobenzaprine (5 to 10 mg) at night is an option. Now: avoid tricyclics and cyclobenzaprine in older adults. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 Even in low doses, TCAs have significant side effects that limit use. This class’s anticholinergic effects are responsible for most of the adverse effects, including sedation, confusion, constipation, and palpitations. TCAs may contribute to impaired mobility and cause falls in older adults. TCAs may also prolong the QT interval, which results in torsade de pointes and death. Practitioners should obtain a baseline electrocardogram *[sic — electrocardiogram]* to assess cardiac rhythm prior to starting TCAs and monitor periodically during use. According to FDA guidelines for QTc prolongation with antidepressant use, QTc increases of greater than 10 ms over baseline are of “increasing concern” and greater than 20 ms are of “definite concern.” FDA guidelines caution against prescribing/continuing TCAs when QTc intervals are greater than 500 ms or have increased 60 ms or more over baseline. Secondary tricyclic amines, desipramine, and nortriptyline have fewer side effects but are not as well studied.
 
@@ -204,13 +203,11 @@ Practitioners may favor SNRIs compared to TCAs for fibromyalgia as they have few
 | Increased prevalence of primary sleep disorders<br>Sleep apnea<br>Restless legs syndrome<br>Periodic limb movement disorders | Recommend screening and diagnostic polysomnography if needed |
 
 We recommend starting duloxetine at 20 mg daily and increasing to 60 mg slowly over at least several weeks. If the practitioner decides to discontinue the drug, this also must be done slowly to avoid SNRI withdrawal syndrome. We recommend slowly decreasing the dose by no more than 50% at 1 to 2 weeks intervals. Standard recommendations for milnacipran are to start with 12.5 mg daily and slowly titrate to 50 mg bid. The authors of this chapter do not prescribe milnacipran for older adults because of lack of data in this age group.
-> Current practice (not the book): the duloxetine label starts fibromyalgia treatment at 30 mg once daily for 1 week, then 60 mg, and advises avoiding duloxetine with glomerular filtration rate below 30 mL/min (Beers: creatinine clearance below 30 mL/min); the milnacipran label halves the maintenance dose to 25 mg twice daily at creatinine clearance 5–29 mL/min and does not recommend it in end-stage renal disease — Cymbalta label, 2023; Savella label, 2025; AGS Beers Criteria, 2023.
+> Current practice (not the book): Exam: start duloxetine at 20 mg daily and reach 60 mg slowly over at least several weeks. Now: 30 mg daily for 1 week, then 60 mg. <span class="study-source-link">— Cymbalta label, 2023</span>
 
 **Antiepileptics** Aside from the antidepressants, very few drug classes have evidence for efficacy in the treatment of fibromyalgia. Some studies support using the antiepileptic drugs gabapentin (currently available in generic form) and pregabalin. Research suggests that antiepileptic drugs reduce neuronal excitability, decrease ectopic neuronal discharge, and modulate various neurotransmitter levels. A large study of pregabalin, which binds to the alpha(2)-delta subunit of the voltage-gated calcium channel, found that fibromyalgia patients experienced significant improvement in pain, fatigue, social functioning, vitality, and general health perception compared to controls. Pregabalin, in doses ranging from 300 to 450 mg daily, was the first medication approved for fibromyalgia syndrome. A recent meta-analysis of anticonvulsants for fibromyalgia found mild improvements with pregabalin in pain, sleep, and fatigue compared to placebo. Despite the lack of conclusive evidence to support gabapentin for fibromyalgia, our clinical experience suggests that low doses (eg, 100–600 mg/day) may help reduce pain and improve sleep. Sedation and dizziness are common side effects of both medications and may contribute to falls in older adults. These are minimized by starting with low bedtime doses and slowly titrating upward. Table 103-7 compares the benefits and side effects of the three FDA-approved fibromyalgia medications.
-> Current practice (not the book): the pregabalin label for fibromyalgia starts at 75 mg twice daily and reaches 300–450 mg/day, with the daily dose cut by creatinine clearance (halved at 30–60 mL/min); the Beers Criteria reduce both drugs below creatinine clearance 60 mL/min and advise against combining either with an opioid — Lyrica label, 2025; Neurontin label, 2022; AGS Beers Criteria, 2023.
 
 **Analgesics** Except for tramadol, there are no data to support the efficacy of analgesics for fibromyalgia treatment. Tramadol, a weak mu receptor agonist with dual serotonin and norepinephrine reuptake inhibition, is unique in its mechanism and was effective for fibromyalgia symptoms in three randomized controlled trials.
-> Current practice (not the book): immediate-release tramadol is limited to 300 mg/day over age 75 and, with creatinine clearance below 30 mL/min, to every 12 hours with a maximum of 200 mg/day; the Beers Criteria advise avoiding the extended-release form below 30 mL/min — tramadol tablets label (Teva), 2025; AGS Beers Criteria, 2023.
 
 **Hormonal supplements and other agents** Studies of hormonal supplements for patients with fibromyalgia have had mixed results. Randomized growth hormone studies demonstrate some improvement in pain and fatigue but do not support routine use. Several other hormonal supplements, including thyroid hormone, dehydroepiandrosterone, and calcitonin, have been tried anecdotally but are not widely accepted for fibromyalgia treatment. Similarly, rigorous data do not support the use of nutritional supplements, herbal medications, guaifenesin, or vitamin therapy. In a few small uncontrolled studies, low-dose naltrexone demonstrated improved inflammation, pain, and function in patients with fibromyalgia.
 
@@ -252,6 +249,19 @@ CMC, carpometacarpal joint; CPPD, calcium pyrophosphate dehydrate; DIP, distal i
 
 ![Figure 103-2](hazzard8e_ch103_figure-103-2_p1652.webp)
 
+**In words (Figure 103-2)**
+
+1. Fibromyalgia Syndrome: Widespread pain index (WPI) ≥ 7 and symptoms severity (SS) scale score of ≥ 5 or WPI 3–6 and SS scale score ≥ 9\*; Symptoms present at a similar level for at least 3 months; Patient does not have another disorder that would sufficiently explain pain; NOTE: Above are screening criteria; diagnosis should be made by an experienced clinician; then go to step 2.
+2. Sleep or mood disorders by history? If Yes, then Treat or Refer; then go to step 3.
+3. On medication causing fatigue? If Yes, then Stop or change if feasible; then go to step 4.
+4. Educate patient about fibromyalgia; Assess/Realign Treatment Preferences and Goals; If patient prefers complementary/alternative approach, consider tai chi, yoga, acupuncture. (Patient Education Materials: 1) Up to Date: Patient Information: Fibromyalgia (the Basics); Patient Information: Fibromyalgia (Beyond the Basics); 2) http://www.niams.nih.gov/Health_Info/Fibromyalgia/default.asp.) Then go to step 5.
+5. Able/willing to participate in aerobic exercise? If Yes, then go to step 6; if No, then go to step 8; if Unsure, then go to step 7.
+6. Refer to Physical Therapy for aerobic exercise; then At least 30% less pain & significantly improved function?\*\* If Yes, then Continue exercise program indefinitely; if No, then go to step 8 (Cognitive behavioral therapy (CBT) referral +/- stepped care drugs).
+7. Refer for stress test if known Coronary Artery Disease, symptoms, or risk factors: if Test −, then Physical Therapy for aerobic exercise; if Test +, then Cardiac Rx, then Physical Therapy for aerobic exercise; then At least 30% less pain & significantly improved function?\*\* If Yes, then Continue exercise program; if No, then go to step 8 (Cognitive behavioral therapy (CBT) referral +/- stepped care drugs).
+8. Cognitive behavioral therapy (CBT) referral +/- stepped care drugs; then At least 30% less pain & significantly improved function?\*\* If Yes, then Continue CBT +/- stepped care drugs. Consider drug taper if sustained response; if No, then Refer to multi-disciplinary pain program.
+9. \*Screen for fibromyalgia with Widespread Pain Index (WPI) and Symptom Severity (SS) Scale that are part of the 2010 Revised Criteria.
+10. \*\*Assess pain and function with Fibromyalgia Impact Questionnaire
+
 <a id="p1653"></a>**[p. 1653]**
 
 ![Table 103-6](hazzard8e_ch103_table-103-6_p1653.webp)
@@ -267,7 +277,7 @@ CMC, carpometacarpal joint; CPPD, calcium pyrophosphate dehydrate; DIP, distal i
 | *Analgesics*<br>Tramadol | 50–100 mg every 6 h as needed | May cause sedation and confusion<br>Avoid in patients with seizures<br>May cause serotonin syndrome in combination with SSRIs or other antidepressants<br>Dose adjustment for renal failure |
 | *Muscle relaxants*<br>Cyclobenzaprine | 5–10 mg nightly | Likely to cause sedation<br>Similar side effects to tricyclic antidepressants |
 
-> Current practice (not the book): citalopram is limited to 20 mg/day above age 65 (dose-dependent QT prolongation; US label: above age 60); fluoxetine generally should not exceed 40 mg/day in older adults with a 60 mg/day maximum (US label: 80 mg/day); venlafaxine requires no routine dose cut at GFR 30–70 mL/min (use caution) and is reduced by 50% at GFR <30 mL/min or hemodialysis (US label: 25%–50% cut at CrCl 30–89 mL/min) — MHRA Drug Safety Update, 2011; Fluoxetine and Efexor XL SmPCs; Celexa label, 2023; Prozac label, 2026; Effexor XR label, 2023.
+> Current practice (not the book): Exam and now: at most 20 mg of citalopram a day above age 65, because of QT prolongation, as the book's own p. 929 says; the 20 to 40 mg of the table is out of date — Israeli citalopram label; MHRA, 2011.
 
 Most therapists recommend individualizing programs based on patient abilities and symptoms. During pain flares, which may occur after physical exertion, exercise and daily routines should be modified but not ceased. Water aerobics may benefit those who have difficulty with traditional physical therapy. The evidence supporting strength training is not as robust as that for aerobic exercise. Strength training is beneficial for fibromyalgia patients who may be deconditioned and up to 30% weaker than control subjects.
 
@@ -300,6 +310,8 @@ Several factors limit the effectiveness of fibromyalgia treatment, including med
 
 Several standardized questionnaires are available to assess response to treatment. One of the most efficient and useful is the 20-question Fibromyalgia Impact Questionnaire (FIQ), which takes only a few minutes to complete and quantifies physical function, painful symptoms, and emotional well-being specifically in fibromyalgia patients (Figure 103-3).
 
+![Figure 103-3](hazzard8e_ch103_figure-103-3_p1655.webp)
+
 ## MYOFASCIAL PAIN SYNDROME
 
 ### Background and Epidemiology
@@ -313,8 +325,6 @@ MPS is prevalent in older adults with one study demonstrating a 95.5% prevalence
 While substantial advances have been made, a full understanding of the etiology and pathophysiology of MPS and the role of MTrPs in this is still lacking. Several hypotheses have prevailed in providing an explanation for gaps in knowledge of MPS pathophysiology, two of which include the integrated hypothesis and neurogenic hypothesis. According to the integrated hypothesis, MPS arises from direct (eg, whiplash, muscle injury) or indirect (eg, through muscle overuse or misuse) muscle trauma. This leads to a release of proinflammatory substances that maintain the perception of pain, as well as a dysfunctional motor endplate that ultimately leads to a group of contraction knots in the muscle, forming an MTrP. A traumatic event itself can additionally open ion channels along the membranes of free nerve endings, resulting in cation influx and subsequent excessive, persistent nociceptor depolarization. The neurogenic hypothesis accounts for the occurrence of MPS and MTrPs in patients with no signs of muscle trauma but suffer from visceral or somatic diseases such as irritable bowel syndrome, chronic pelvic pain, and osteoarthritis, deemed as the primary pathology. The primary pathology leads to the constant activation of afferent nociceptors, which connect to the thinly myelinated (group III) and unmyelinated (group IV) nerve fibers that synapse onto dorsal horn neurons in the spinal cord, thereby initiating the process of persistent nociceptive bombardment, leading to central and peripheral sensitization. Central sensitization, a core concept of the neurogenic hypothesis, involves neuroplastic changes in the dorsal horn, resulting in sensitized dorsal horn neurons, apoptosis of inhibitory neurons, operation of previously ineffective synapses, and the expansion of receptive fields to nearby segments in the spinal cord. Several biochemicals such as calcitonin gene-related peptide and substance P are released antidromically by dorsal root ganglion via the activated nociceptors in the periphery, leading to neurogenically mediated inflammation. Surrounding alpha motor neurons in the spinal cord are also excited, leading to the formation of an MTrP.
 
 <a id="p1655"></a>**[p. 1655]**
-
-![Figure 103-3](hazzard8e_ch103_figure-103-3_p1655.webp)
 
 <a id="p1656"></a>**[p. 1656]**
 
@@ -489,6 +499,16 @@ Patients who spend prolonged periods resting in static positions (eg, sitting, r
 
 ![Figure 103-6](hazzard8e_ch103_figure-103-6_p1663.webp)
 
+**In words (Figure 103-6)**
+
+1. Myofascial Pain: a) palpable taut band, and b) spot tenderness of a nodule within a taut band, and c) patient recognition of current pain complaint during pressure on the tender nodule, and d) painful limit to full stretch ROM; then Identify, Treat & Educate Patient about Perpetuating Factors (eg, hip OA, kyphosis, scoliosis, leg length discrepancy, anxiety, depression—see corresponding algorithms).
+2. Then Advice on self-stretching, self-massage, assistive device (eg, a walker for those with kyphosis to help unload the spine), home exercise, home heat/ice, and safe use of OTC oral analgesics (eg, acetaminophen). May consider topical OTC preparations (menthol, capsaicin or other), and/or topical lidocaine gel or patches.
+3. Then At least 30% less pain and significantly improved function?\*: if Yes, then Reinforce importance of ongoing self-care; if No, then Refer to a skilled provider (eg, physical therapy, physiatrist, chiropractic clinics) for: Instruction in self-stretching/self-care; Appropriate manual therapy, which could include assisted stretching, spray/stretch, massage/myofascial release.
+4. Then At least 30% less pain and significantly improved function?\*: if Yes, then May continue massage/stretching trial and reinforce importance of ongoing self-care; if No, then Trigger point intervention (dry needling or anesthetic +/- corticosteroid, plus appropriate home exercise program (HEP).
+5. Then At least 30% less pain and significantly improved function?\*: if Yes, then May continue injection or dry needling trial and reinforce importance of ongoing self-care; if No, then Consider Botox if extent or duration of response to other needling methods inadequate; Consider acupuncture (may do so earlier if patient prefers) + HEP.
+6. Then At least 30% less pain and significantly improved function?\*: if Yes, then May continue Botox or acupuncture trial based on recommendation of clinical provider providing this intervention; reinforce importance of ongoing self-care; if No, then Reassess and address perpetuating factors; consider IPRP referral.
+7. Footnote and key: \* Significant functional improvement should be evaluated on a case-by-case basis, eg, increased physical capacity, improved ability to complete daily activities, return to work, and/or engagement in recreational activity. IPRP, interdisciplinary pain rehabilitation program; OA, osteoarthritis; OTC, over the counter; ROM, range of motion.
+
 <a id="p1664"></a>**[p. 1664]**
 
 Direct or indirect acute trauma should also be identified. For example, if a patient has a sudden leg length discrepancy following total hip replacement, prescription of a shoe lift may be helpful. For patients with long-standing leg length discrepancy, a shoe lift may disrupt the patient’s established compensatory strategies and lead to mobility dysfunction and falls. In these patients, the muscle dysfunction of the pelvis and lower extremities should be first addressed before considering an orthotic device.
@@ -502,7 +522,6 @@ To the extent that psychological stressors such as anxiety and depression are pl
 The second prong of MPS treatment is to directly treat MTrPs. The goal of treating MTrPs is to deactivate them, and this can be accomplished using noninvasive and/or invasive approaches, listed in Table 103-11.
 
 Oral medications are often considered as potential supplements to the aforementioned treatments for MPS, such as nonsteroidal anti-inflammatory drugs (NSAIDs), benzodiazepines, TCAs, and thiocolchicoside, but these generally should be avoided in older adults because of their risk profile. We have had some success with low-dose gabapentin (eg, 300 mg twice a day) for the treatment of neuropathic MPS in patients with cervical spondylosis and MPS in the paracervical musculature. Topical medications such as diclofenac and lidocaine patches as well as capsaicin and EMLA cream also may have limited efficacy. Medications that target perpetuating factors such as anxiety and insomnia should be considered routinely.
-> Current practice (not the book): reduce the gabapentin dose when creatinine clearance is below 80 mL/min (European SmPC: 600–1800 mg/day at 50–79, 300–900 mg/day at 30–49, 150–600 mg/day at 15–29, and 150–300 mg/day at <15 mL/min; US label below 60 mL/min: 400–1400 mg/day at >30–59, 200–700 mg/day at >15–29, and 100–300 mg/day at 15 mL/min) — AGS Beers Criteria, 2023; Neurontin SmPC; Neurontin FDA label, 2022.
 
 ### Home Exercise Program
 

@@ -126,18 +126,6 @@ The options that clinicians may want to consider are not all necessarily evidenc
 
 <a id="p1013"></a>**[p. 1013]**
 
-![Figure 65-3](hazzard8e_ch65_figure65-3.webp)
-
-> *FIGURE 65-3. Suicide risk checklist. MADRS, Montgomery-Asberg Depression Rating Scale; QIDS-SR, Quick Inventory of Depressive Symptomatology-Self Scale.*
-
-<p data-content-block="how-to-read"><strong>How to read the suicide risk checklist</strong></p>
-
-- **What it is for:** a structured suicide and safety assessment, started when a depression scale flags suicidal thoughts: Patient Health Questionnaire item 9 at 1 or more, Montgomery-Asberg Depression Rating Scale item 10 at 3 or more, or Quick Inventory of Depressive Symptomatology-Self Report item 12 at 1 or more.
-- **How it is built:** the clinician records suicidal thoughts, intent, plan and behaviour, then ticks risk factors (for example hopelessness, male sex, chronic pain, a recent loss, alcohol or substance use, isolation, a previous attempt, recent discharge from psychiatric hospital, available means) and protective factors (reasons for living, responsibility to others, living with others, supports, beliefs), then firearm status and an action plan.
-- **What it means:** it is a checklist that guides the judgement and the safety plan, not a score with a cut-off.
-- **Exam trap:** male sex, social isolation and substance use raise the risk; any positive suicide item on a depression scale needs this direct assessment whatever the total score.
-- **Memory hook:** ask the four steps in order: **T**houghts, **I**ntent, **P**lan, **B**ehaviour, "**TIP B**", then ask about **means** (firearms).
-
 <a id="p1014"></a>**[p. 1014]**
 
 resonate well with patients, and this gives a promising sign. Some modalities may not be available, especially in rural or underserved communities. The discussion below considers each option, and touches on some common preconceptions. Medications are treated separately.
@@ -160,7 +148,7 @@ Unfortunately, the beneficial effects tend to decay over time, even with medicat
 
 **Physical activity** Numerous studies have assessed the association between exercise and depression. Although it does not appear that exercise serves as a treatment for depression, people who exercised more often had lower rates of depression onset or recurrence. Because physical activity has other benefits, clinicians can sincerely recommend this as an approach to sustain mental and physical health.
 
-> Current practice (not the book): NICE lists group exercise, a physical activity programme designed for people with depression (usually more than one session a week for 10 weeks, with moderate-intensity aerobic exercise), among the treatments that can be used first-line for less severe and for more severe depression — [NICE NG222, Tables 1 and 2, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations).
+> Current practice (not the book): Exam: exercise does not appear to treat depression, though people who exercise more have lower rates of onset or recurrence. Now: group exercise is one of the first-line treatment options, in less and more severe depression. <span class="study-source-link">— [NICE, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations)</span>
 
 ### Effective Use Of Medications To Treat Depression
 
@@ -186,6 +174,11 @@ In an effort to improve adherence, patient satisfaction, and outcomes, astute cl
 
 > *FIGURE 65-4. Antidepressant dosing flowchart.*
 
+**In words (Figure 65-4)**
+
+1. Antidepressant Dosing Flowchart: Is it major depression? If No, then Recognize lack of evidence for antidepressants in other conditions; if Yes, then Does the patient want an antidepressant?
+2. Does the patient want an antidepressant? If Yes, then Start low, plan to titrate up the dose; if No, then Reconsider and discuss options.
+
 ### Optimal Duration Of Antidepressant Treatment
 
 DSM-5 defines major depression as an "episode" for good reason: the symptoms typically will improve over time, even without treatment. Persistent depressive disorder (dysthymia) involves long-term, but less intense, symptoms, and is less common. This introduces a problem about ongoing medication use. If the depression remits, should the patient keep taking the medication to protect against future episodes? And if the depression does not improve, should the medication be kept simply because there is still a problem? Either case entails a sort of logical trap, which requires reasoning about what the condition would have been like, in an alternative world, if the antidepressant had not been started. This situation is impossible to resolve.
@@ -206,7 +199,7 @@ Psychiatric research has shown that depression often relapses, even after comple
 
 In this background, the only settings where antidepressants might reasonably be continued indefinitely and without reexamination are when depression has returned in relation to stopping the medication but not simply during withdrawal from it, or when multiple episodes of depression have occurred in the past (which is effectively the same situation, because presumably the medication was not in place at the time of the relapses). In other cases, it makes sense deliberately and slowly to consider discontinuing the medication, while monitoring symptoms. The time frames are not exact, but most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks, and tricyclics require several months. Fluoxetine, which has a long half-life, does not require tapering, and can be used to smooth out the last stage of withdrawal (see below).
 
-> Current practice (not the book): reduce the dose step-wise, each step a proportion of the previous dose (for example 50%), at a pace set by the drug's half-life, the length of treatment and the symptoms; withdrawal may take weeks or months. From fluoxetine 20 mg/day a period of alternate-day dosing is a suitable step; from 40–60 mg/day use a gradual schedule — [NICE NG222, recommendations 1.4.16–1.4.18, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication).
+> Current practice (not the book): Exam: taper SSRIs, SNRIs and mirtazapine over 2 to 4 weeks; fluoxetine needs no taper. Now: reduce step by step, for example by half, over weeks or months; taper fluoxetine 40 to 60 mg/day too. <span class="study-source-link">— [NICE, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication)</span>
 
 We propose this rough framework around stopping of antidepressants, which clinicians can tailor to their own practices:
 
@@ -261,6 +254,18 @@ Obviously, suicidal statements and expressions of hopelessness or a desire to di
 way of talking about their suffering but also having readily at hand ways to connect them with mental health specialty and community support if that is needed. But there is no “one-size-fits-all” approach to addressing suicidality.
 
 Several factors are associated with increased risk of suicide (see **Figure 65-3**), including male gender, social isolation, and substance abuse. <span id="ch65-pain-risk" data-reader-metadata="exam"></span>Uncontrolled pain is one significant factor in expressions of suicidal ideation and a risk factor for completed suicide, particularly in older men. Those with more social connections and supports are often able to navigate difficult circumstances, particularly if they have been successful in attaining resolution of problems at other developmental life stages. However, the quality of their social supports is the most important factor in assessing whether others can be helpful when a patient expresses suicidal ideation.
+
+![Figure 65-3](hazzard8e_ch65_figure65-3.webp)
+
+> *FIGURE 65-3. Suicide risk checklist. MADRS, Montgomery-Asberg Depression Rating Scale; QIDS-SR, Quick Inventory of Depressive Symptomatology-Self Scale.*
+
+<p data-content-block="how-to-read"><strong>How to read the suicide risk checklist</strong></p>
+
+- **What it is for:** a structured suicide and safety assessment, started when a depression scale flags suicidal thoughts: Patient Health Questionnaire item 9 at 1 or more, Montgomery-Asberg Depression Rating Scale item 10 at 3 or more, or Quick Inventory of Depressive Symptomatology-Self Report item 12 at 1 or more.
+- **How it is built:** the clinician records suicidal thoughts, intent, plan and behaviour, then ticks risk factors (for example hopelessness, male sex, chronic pain, a recent loss, alcohol or substance use, isolation, a previous attempt, recent discharge from psychiatric hospital, available means) and protective factors (reasons for living, responsibility to others, living with others, supports, beliefs), then firearm status and an action plan.
+- **What it means:** it is a checklist that guides the judgement and the safety plan, not a score with a cut-off.
+- **Exam trap:** male sex, social isolation and substance use raise the risk; any positive suicide item on a depression scale needs this direct assessment whatever the total score.
+- **Memory hook:** ask the four steps in order: **T**houghts, **I**ntent, **P**lan, **B**ehaviour, "**TIP B**", then ask about **means** (firearms).
 
 It is most important to assess whether a patient expressing suicidal ideation has started to develop a plan or has one already formulated. If patients indicate that they have started rehearsing or gotten close to acting on a specified plan, this is an indication that the risk is especially high. Finding out if the patient has the means at hand, especially if their plan involves a firearm is especially important in these circumstances as removing the firearm or other means can decrease immediate risk. This may involve contacting someone in the patient’s life about the situation, both to alert them of the concern as well as to assist in decreasing access to the means, especially where firearms are involved. Even when an expressed plan does not include the use of firearms, asking a patient if they own a gun is an important safety check.
 

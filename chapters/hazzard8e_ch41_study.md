@@ -129,7 +129,7 @@ A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) a
 | All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
 | Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP). Quarterly: hemoglobin A1c (HbA1c). Biannual: liver function tests (LFTs). Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam. Every 2 years: dual-energy x-ray absorptiometry (DEXA). Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
 
-> Current practice (not the book): Table 41-1 is a 2005 illustration. The 2023 American Geriatrics Society (AGS) Beers Criteria avoid sulfonylureas like glyburide. They also advise against starting aspirin for primary prevention and against chronic systemic nonsteroidal anti-inflammatory drugs (NSAIDs) unless alternatives fail and a gastroprotective agent is taken — American Geriatrics Society, 2023.
+The schedule shows the workload and is not a prescription to copy: in older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 ### Polypharmacy, potentially inappropriate medications, and deprescribing
 
@@ -140,9 +140,7 @@ Many patients with polypharmacy take **potentially inappropriate medications (PI
 - **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies.
 - **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
 
-> Current practice (not the book): The 2023 Beers Criteria also avoid rivaroxaban for long-term treatment of atrial fibrillation or venous thromboembolism and warfarin as initial therapy, in favor of safer alternatives such as apixaban, and advise caution with sodium-glucose co-transporter-2 (SGLT2) inhibitors; the 2025 companion list gives alternatives for 21 conditions — American Geriatrics Society, 2023 and 2025.
-
-> Current practice (not the book): STOPP/START version 3 (2023) expanded to 190 criteria (133 STOPP, 57 START). In the OPERAM trial, over half of software-generated STOPP/START recommendations were not clinically relevant for the individual patient, so a trained clinician must interpret them — O'Mahony et al., *Eur Geriatr Med*, 2023.
+In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>. For drugs on the Beers list, a companion guide gives safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>. Computer alerts based on STOPP/START need a trained clinician's judgment, because over half may not matter for the patient at hand<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
 
 **Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for reasons to deprescribe; the book's eight are not a complete list:
 
@@ -159,7 +157,7 @@ Many patients with polypharmacy take **potentially inappropriate medications (PI
 | Adverse drug events | Side effects outweigh therapeutic value |
 | Medication cost | Financial burden affecting adherence or well-being |
 
-Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop. Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
+Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop, and begin with the drug that has the least benefit for its harm and the lowest risk of withdrawal or rebound<span class="study-source-link"> (JAMA Internal Medicine, 2015)</span>. Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
 
 **Algorithm — systematic deprescribing in multiple chronic conditions (p. 610–611)**
 
@@ -169,8 +167,6 @@ Any deprescribing trigger present: no valid indication, duplication, organ impai
 yes: Incorporate patient and family goals, plan tapering or stopping, and monitor for clinical effects (p. 611)
 no: Continue evidence-based therapy and reassess when organ function or health trajectory changes (p. 610–611)
 ```
-
-> Current practice (not the book): A 5-step deprescribing protocol lists every drug and its reason, weighs the patient's overall risk of drug harm, judges each drug's benefit against harm, stops first the drugs with the lowest benefit-harm ratio and least withdrawal risk, then tapers and monitors — Scott et al., *JAMA Intern Med*, 2015.
 
 ### Appraising limited clinical trial evidence
 

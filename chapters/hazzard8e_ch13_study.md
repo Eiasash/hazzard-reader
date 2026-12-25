@@ -163,8 +163,6 @@ Density per 100,000 aged 65 or older spans over two orders of magnitude in <a hr
 
 Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 100,000 aged 75 or older. That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
 
-> Current practice (not the book): The British Geriatrics Society (BGS) now targets **1 full-time-equivalent consultant geriatrician per 500 people aged over 85**. In Israel, 2024 reporting shows 1.05 geriatricians per 1,000 aged 75+ (versus 1.07 in 2020). — British Geriatrics Society, 2026; Israel State Comptroller, 2026.
-
 Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved.
 
 **Workflow — interpreting national geriatrician workforce and training data (p. 181)**
@@ -184,8 +182,6 @@ no: Expand certified training programs and non-physician geriatrics specializati
 ### Sites of practice and long-term care staffing
 
 Across the 63 surveyed countries, geriatricians practice in multiple overlapping settings. Respondents could select more than one option. Percentages show **the share of countries reporting each site**, not patient access, coverage, or exclusive hours. In many nations, general practitioners (GPs) lead medical care inside long-term care rather than geriatricians.
-
-> Current practice (not the book): In Israel in 2023, adults aged 65 or older accounted for **38.8%** of general hospital admissions. — Myers-JDC-Brookdale, Statistical Yearbook 2025 (Table 2.23).
 
 **Common geriatric practice sites reported across surveyed countries**
 
@@ -265,8 +261,6 @@ Nations also adopt standardized assessment tools and legislative reforms. These 
 | Panama & Nicaragua | Coordinated home care; *Todos con Vos* (aged 60 or older) | Health and social security partnerships; retiree rehabilitation |
 | Peru, Costa Rica & Mexico | Dementia laws; integrated-care laws; National Institute of Geriatrics | Legal mandates; nationwide Departments of Geriatrics |
 | Serbia & Luxembourg | National older-adult health program; national plan | Coordinated national aging strategies |
-
-> Current practice (not the book): Updated World Health Organization Integrated Care for Older People screening flags **5 chair rises exceeding 14 seconds** for full assessment. By end-2025, about 392,000 Israelis received National Insurance long-term care benefits. — World Health Organization ICOPE Handbook, 2024; Israel State Comptroller, 2026.
 
 Across reforms, passing laws, funding programs, assigning teams, and achieving patient access remain distinct milestones. Overall, geriatrics remains a **small field almost everywhere**. It is more developed in high-income than developing nations. Still, training programs and clinical oversight continue expanding worldwide.
 

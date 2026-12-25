@@ -140,7 +140,7 @@ Several supplements and hormones have failed to relieve fatigue. Protein supplem
 
 **Psychostimulants should not be used in known cardiovascular disease or arrhythmias.** In palliative care, methylphenidate or modafinil may be considered, though no geriatric starting dose is given. Methylphenidate reduced fatigue in older men with prostate cancer aged 52 to 94. However, hypertension and tachycardia caused withdrawals.
 
-Trial results for stimulants and cholinesterase inhibitors remain mixed. In a 9-day crossover trial of 43 advanced cancer patients, methylphenidate did not beat placebo. Donepezil also failed in opioid-induced fatigue.
+Trial results for stimulants and cholinesterase inhibitors remain mixed. In a 9-day crossover trial of 43 advanced cancer patients, methylphenidate did not beat placebo, and donepezil failed in opioid-induced fatigue. During cancer treatment recommend exercise or cognitive behavioral therapy; at the end of life, cognitive behavioral therapy or corticosteroids may be offered<span class="study-source-link"> (ASCO–SIO, 2024)</span>.
 
 **Algorithm — evaluating and managing fatigue in older adults (p. 1073)**
 
@@ -150,7 +150,7 @@ yes: Consider palliative methylphenidate or modafinil cautiously, monitor blood 
 no: Avoid psychostimulants, protein supplements, testosterone, and thyroid hormone in subclinical hypothyroidism, prioritize patient goals (p. 1073)
 ```
 
-> Current practice (not the book): For cancer-related fatigue, guidelines advise against L-carnitine, antidepressants, wakefulness agents such as modafinil, or routine psychostimulants. Offer exercise or cognitive behavioral therapy, and consider corticosteroids near end of life — American Society of Clinical Oncology–Society for Integrative Oncology guideline (Bower et al., J Clin Oncol), 2024.
+> Current practice (not the book): Exam: for fatigue in advanced illness, methylphenidate or modafinil may be considered. Now: in cancer-related fatigue, no modafinil, no antidepressant for fatigue alone, and no routine psychostimulant. <span class="study-source-link">— ASCO–SIO, 2024</span>
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard p. 1071</a>, <a href="?chapter=69#p1073">1073</a>; AGS Beers Criteria, 2023</p>
 
@@ -191,8 +191,6 @@ Dyspnea is expected in cancer, heart failure, advanced lung disease, and end-of-
 - **Grade ladder (1 → 5):** **1** = strenuous exercise only; **2** = hurrying/slight hill; **3** = slower than peers or stops after 1.6 km/15 min; **4** = stops after ~91 m or a few minutes on level ground; **5** = housebound or breathless undressing.
 - **Conversion & exam trap:** the Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the **modified MRC (mMRC, 0–4) = MRC minus 1**, with **mMRC ≥2** (= MRC ≥3) marking higher symptom burden; always ask which activities a sedentary patient avoids so you do not underestimate severity.
 - **Memory hook:** MRC climbs from **sport** to **sofa**: 1 strenuous exercise, 2 hurrying or a slight hill, 3 slower than peers, 4 stops after about 100 m, 5 too breathless to leave the house; take away 1 for mMRC.
-
-> Current practice (not the book): Global Initiative for Chronic Obstructive Lung Disease (GOLD) uses the modified Medical Research Council (mMRC) scale. It runs 0 to 4 (MRC minus 1); mMRC 2 or higher marks higher burden — GOLD 2027 Report, p. 43.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1074</a>; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 
@@ -235,11 +233,9 @@ Ongoing benefit must outweigh mask distress during any NIV trial. In the tumor t
 
 Low-dose opioids blunt respiratory center sensitivity, though trial results remain mixed. No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea.
 
-> Current practice (not the book): In the BEAMS trial, extended-release morphine (8 or 16 mg/day) matched placebo for severe COPD breathlessness at 1 week. Consider opioids individually — BEAMS (Ekström et al., JAMA), 2022, cited in GOLD 2027 Report, p. 92.
-
 **Monitor for neurotoxicity, sedation, and constipation.** Morphine forms active morphine-6-glucuronide and morphine-3-glucuronide metabolites, both of which accumulate in renal failure (<a href="?chapter=28#book-table-28-1">Table 28-1</a>). Morphine-3-glucuronide accumulation causes hyperalgesia, allodynia, and myoclonus. Check for these toxicity signs before escalating the dose.
 
-Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Avoid combining opioids with benzodiazepines where possible, because the combination raises the risk of respiratory failure; if combined, monitor closely.
+Opioids impair alertness and frequently cause constipation, somnolence, and delirium in COPD. Always prescribe preventive laxatives alongside opioid therapy. Benzodiazepines may ease anxiety but have no proven effect on breathlessness itself<span class="study-source-link"> (GOLD, 2027)</span>; avoid combining them with opioids where possible, because the combination raises the risk of respiratory failure, and if combined, monitor closely.
 
 **Algorithm — stepped management of breathlessness in older adults (p. 1074)**
 
@@ -249,8 +245,6 @@ yes: Consider cautious low-dose opioid with preventive laxatives (p. 1075), watc
 no: Continue disease-directed and nonpharmacologic care and regularly reassess concordance with patient goals (p. 1075)
 ```
 
-> Current practice (not the book): GOLD finds no evidence that benzodiazepines relieve dyspnea. The AGS Beers Criteria advise avoiding benzodiazepines in older adults and avoiding their combination with opioids — GOLD 2027 Report, p. 93; AGS Beers Criteria, 2023.
-
 <p class="section-sources">Sources: <a href="?chapter=69#p1073">Hazzard p. 1073–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256–1257</a>, <a href="?chapter=81#p1261">1261–1264</a>; <a href="?chapter=28#p386">Hazzard p. 386</a>; Abernethy et al., Lancet, 2010; Nava et al. Lancet Oncol, 2013.</p>
 
 ## Multimorbidity and the prescribing cascade
@@ -259,7 +253,7 @@ no: Continue disease-directed and nonpharmacologic care and regularly reassess c
 
 **Anticipate the prescribing cascade.** One drug's side effect frequently triggers a second prescription. Hazzard illustrates this with adding a proton pump inhibitor or aspirin to an NSAID. However, nonselective NSAIDs like ibuprofen can blunt low-dose aspirin's cardioprotection.
 
-> Current practice (not the book): Avoid adding aspirin to offset NSAID cardiovascular risk. Combining them raises bleeding, some NSAIDs blunt antiplatelet effects, and the Beers Criteria advise against aspirin for primary prevention — AGS Beers Criteria, 2023.
+> Current practice (not the book): Exam: an NSAID often needs a proton pump inhibitor against bleeding, or aspirin against heart attack and stroke. Now: do not start aspirin for primary prevention in older adults; it raises major bleeding. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 **Constipation affects up to 70% to 100% of palliative care patients.** Review baseline bowel habits and ask about bloating or reduced stool frequency. With opioids, routinely start bowel stimulants or other laxatives from day one to prevent predictable constipation.
 

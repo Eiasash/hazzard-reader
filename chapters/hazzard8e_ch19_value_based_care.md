@@ -85,6 +85,14 @@ Financial risk sharing can take many forms and exists along a spectrum (Figure 1
 
 *FIGURE 19-2. Spectrum of risk sharing.*
 
+**In words (Figure 19-2)**
+
+1. Minimal Risk: Free-for-Service — Traditional Medicare; then
+2. Upside/One-Sided Risk — Pay-for-performance; Medicare-Shared Savings Program, Track 1; then
+3. Downside/Two-Sided Risk — MIPS; Medicare-Shared Savings Program, Track 2; Hospital Value-Based Purchasing; then
+4. Episode-Based Payment — Comprehensive Care for Joint Replacement; Bundled Payments for Care Improvement; then
+5. Full Risk: Full Capitation — Medicare Advantage; I-SNP.
+
 on more risk, which incentivizes the provision of higher quality services.
 
 When a provider takes on risk, it can take the form of upside risk or downside risk. Upside risk is the ability to benefit financially for delivering high value care and is also sometimes called one-sided risk. In the most basic iteration of upside risk, a provider may be “paid for performance”; receiving financial bonuses for delivering certain levels of quality. Another example of upside risk is in the early Medicare shared savings accountable care organization (ACO) models. If providers were able to meet quality standards and provide care under a financial benchmark, they could “share” some of those savings with the Medicare program. The upside risk models provide the least uncertainty to providers as they are not liable to repay any financial loses, however the ability to benefit in these models are typically more limited.

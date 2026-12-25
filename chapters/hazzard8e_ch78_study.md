@@ -33,7 +33,7 @@ Inspect the feet for painful distal ischemic lesions and hair loss on the toes a
 
 The initial bedside test is the **ankle-brachial index (ABI)**, measured with a blood pressure cuff and handheld Doppler. Divide the highest ankle systolic blood pressure (SBP) on each side by the highest brachial SBP. Noninvasive duplex ultrasonography (DUS), computed tomographic angiography (CTA), or magnetic resonance angiography (MRA) precedes intervention. Invasive digital subtraction angiography (DSA) is reserved for planned revascularization.
 
-> Current practice (not the book): A resting ABI ≤0.90 confirms PAD. Above 1.40 the arteries are noncompressible (diabetes, severe kidney failure, or advanced age), so measure the toe-brachial index (TBI), abnormal at ≤0.70 — ESC peripheral arterial and aortic diseases guideline, 2024. The 2024 American PAD guideline adds a borderline band (0.91–0.99; normal 1.00–1.40) and advises against CTA, MRA, or catheter angiography only for anatomy when revascularization is not being considered.
+An ABI of 0.90 or less confirms PAD, 0.91 to 0.99 is borderline, and 1.00 to 1.40 is normal<span class="study-source-link"> (ACC/AHA, 2024)</span>. Above 1.4 the arteries do not compress (diabetes, severe kidney failure, advanced age), so measure the toe-brachial index (TBI), abnormal at 0.70 or less<span class="study-source-link"> (ESC, 2024; ACC/AHA, 2024)</span>.
 
 ### Lifestyle, exercise, pharmacologic, and lipid-lowering therapy
 
@@ -41,13 +41,11 @@ The two core initial strategies in PAD are **smoking cessation** and continued a
 
 **Supervised exercise therapy** is first-line care for claudication. Walk beyond pain onset, rest until pain resolves, and repeat for 30 minutes three times weekly. Guidelines specify sessions of 30 to 60 minutes, at least three times weekly for at least 12 weeks, walking to moderate-to-severe claudication pain (ESC 2024; Harrison 22e gives 30 to 45 minutes). Walking distance lengthens by 50% to 200% without muscle injury, which Hazzard attributes to collateral vessel formation.
 
-> Current practice (not the book): Current evidence favors skeletal muscle adaptation (mitochondrial density and activity, muscle fiber changes) and better endothelial function over collaterals; limb blood flow does not measurably rise despite the longer walking distance — 2024 American PAD guideline evidence review.
-
-Systemic therapy pairs an antiplatelet agent with a high-intensity statin to reduce cardiovascular events. Antiplatelets add minimal walking gain. For persistent claudication, **cilostazol**, a phosphodiesterase III (PDE-III) inhibitor, increases walking distance by up to 50%. In type 2 diabetes, glucagon-like peptide-1 (GLP-1) receptor agonists and sodium-glucose cotransporter-2 (SGLT2) inhibitors also cut cardiovascular events (ESC 2024).
+Systemic therapy pairs an antiplatelet agent with a high-intensity statin to reduce cardiovascular events; in symptomatic PAD without high bleeding risk, rivaroxaban 2.5 mg twice daily added to low-dose aspirin also protects the limb<span class="study-source-link"> (ACC/AHA, 2024)</span>. Antiplatelets add minimal walking gain, and full-dose anticoagulation for PAD alone does harm<span class="study-source-link"> (ACC/AHA, 2024)</span>. For persistent claudication, **cilostazol**, a phosphodiesterase III (PDE-III) inhibitor, increases walking distance by up to 50%. In type 2 diabetes, glucagon-like peptide-1 (GLP-1) receptor agonists and sodium-glucose cotransporter-2 (SGLT2) inhibitors also cut cardiovascular events (ESC 2024).
 
 Established atherosclerotic cardiovascular disease (ASCVD), including PAD or prior MI with stenting, warrants **statin therapy** regardless of age (ESC 2024). In diabetes, statins are first-line for lowering LDL-C, with a high-intensity statin when cardiovascular risk is high or very high (ESC diabetes guideline, 2023). Past age 75 without established ASCVD, primary-prevention evidence is insufficient (<a href="?chapter=74#p1141">Hazzard ch. 74, p. 1141</a>). Starting a statin then becomes a shared decision weighing life expectancy and pill burden.
 
-> Current practice (not the book): Cilostazol is contraindicated in congestive heart failure (EU product information, 2013; Hazzard advises caution). In symptomatic PAD, aspirin plus vascular-dose rivaroxaban 2.5 mg twice daily cuts cardiovascular and limb events but raises major bleeding — ESC peripheral arterial and aortic diseases guideline, 2024. The 2024 American PAD guideline adds that full-intensity oral anticoagulation without another indication is harmful.
+> Current practice (not the book): Exam: use cilostazol with caution in heart failure. Now: do not give it in heart failure of any severity. <span class="study-source-link">— EMA, 2013; ACC/AHA, 2024</span>
 
 ### Endovascular and open surgical revascularization
 
@@ -158,7 +156,7 @@ no: Continue medical therapy, individualize symptomatic 50% to 69% stenosis at e
 
 ### Revascularization procedures and outcomes
 
-**Carotid endarterectomy (CEA)** is the gold standard over transfemoral CAS in older adults. Age thresholds favoring CEA are >80 years in Hazzard and ≥70 years in ESVS 2023. Aortic arch calcification drives embolic stroke during transfemoral CAS. In symptomatic trial patients aged ≥80, 30-day death or stroke was 5.5% with CEA versus 12.4% with CAS (hazard ratio 2.43; ESVS 2023).
+**Carotid endarterectomy (CEA)** is the gold standard over transfemoral CAS in older adults. Aortic arch calcification drives embolic stroke during transfemoral CAS. In symptomatic trial patients aged ≥80, 30-day death or stroke was 5.5% with CEA versus 12.4% with CAS (hazard ratio 2.43; ESVS 2023).
 
 Transfemoral CAS carries higher stroke risk in older adults. Hazzard reserves CAS for selected high-risk indications:
 
@@ -168,11 +166,11 @@ Transfemoral CAS carries higher stroke risk in older adults. Hazzard reserves CA
 
 **Transcarotid artery revascularization (TCAR)** uses a small neck incision and dynamic flow reversal to bypass the aortic arch. Hazzard credits it with the lowest perioperative stroke risk of any procedure, but no randomized controlled trials (RCTs) have evaluated TCAR (ESVS 2023). CEA carries higher MI and transient cranial nerve injury rates, whereas transfemoral CAS carries higher perioperative stroke.
 
-Continue antiplatelet therapy perioperatively across carotid procedures. Accepted 30-day stroke-and-death limits are **<3% (ESVS ≤3%)** for asymptomatic and <6% for symptomatic patients.
+After recent symptoms, revascularize as soon as possible, preferably within 14 days<span class="study-source-link"> (ESVS, 2023)</span>; continue antiplatelet therapy perioperatively across carotid procedures. Accepted 30-day stroke-and-death limits are **<3% (ESVS ≤3%)** for asymptomatic and <6% for symptomatic patients.
 
-> Current practice (not the book): In asymptomatic ≥70% stenosis, adding stenting to intensive medical therapy cut the 4-year primary outcome (periprocedural stroke or death, then ipsilateral stroke: 2.8% vs 6.0%, *P* = 0.02). Endarterectomy was nonsignificant vs medical therapy (3.7% vs 5.3%, *P* = 0.24). Procedures were not compared directly — CREST-2 (Brott et al., N Engl J Med 2026).
+> Current practice (not the book): Exam: endarterectomy for asymptomatic stenosis above 70% to 80% when life expectancy exceeds 5 years. Now: stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
-> Current practice (not the book): For recently symptomatic 50%–99% stenosis, revascularize promptly, preferably within 14 days. Endarterectomy is preferred over transfemoral stenting within 14 days and at age ≥70 years — ESVS 2023.
+> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now: from age 70. Within 14 days of symptoms, also endarterectomy at any age. <span class="study-source-link">— ESVS, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a>; ESVS 2023; CREST-2 (N Engl J Med 2026); Harrison 22e, p. 3429</p>
 
@@ -249,13 +247,13 @@ title: Upper-bound annual AAA rupture risk by diameter (%)
 >7 cm | 30% | p. 1215
 ```
 
-**Endovascular aneurysm repair (EVAR)** is first-line in older adults, with >90% anatomically suitable. EVAR offers less pain, shorter stays, 6- to 8-week faster recovery, and lower 30-day mortality. Long-term survival and quality of life match open surgery. Open repair carries higher renal risk from suprarenal clamping and is reserved for unfavorable anatomy:
+**Endovascular aneurysm repair (EVAR)** is first-line in older adults, with >90% anatomically suitable. EVAR offers less pain, shorter stays, 6- to 8-week faster recovery, and lower 30-day mortality. Long-term survival and quality of life match open surgery; follow up with CT at 1 month, then yearly duplex if there is no endoleak or sac growth<span class="study-source-link"> (ACC/AHA, 2022)</span>. Open repair carries higher renal risk from suprarenal clamping and is reserved for unfavorable anatomy:
 
 - Poor aortic neck
 - Renal artery involvement
 - Complex pelvic vessels
 
-> Current practice (not the book): Repair asymptomatic AAA at ≥5.5 cm in men and ≥5.0 cm in women, because women rupture at smaller diameters — ESC peripheral arterial and aortic diseases guideline, 2024. The 2022 American aortic guideline adds 6-monthly surveillance from 4.5 cm in women and 5.0 cm in men, repair for growth ≥0.5 cm in 6 months, and after endovascular repair a 1-month CT, then annual duplex.
+> Current practice (not the book): Exam: ultrasound every 12 months at 4.0 to 4.9 cm, with no separate rule for women. Now: in women, every 6 months from 4.5 cm. <span class="study-source-link">— ACC/AHA, 2022</span>
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a>; ESC peripheral arterial and aortic diseases guideline, 2024; 2022 American aortic disease guideline (Isselbacher et al., <em>Circulation</em>); Harrison 22e, p. 2169</p>
 
@@ -355,9 +353,9 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 </details>
 
-<details class="study-self-check" data-check-key="78s:recall-2"><summary>What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what is the major contraindication to cilostazol?</summary>
+<details class="study-self-check" data-check-key="78s:recall-2"><summary>What are the resting ABI categories, what do you measure if ABI exceeds 1.40, and what do the exam and today's rule say about cilostazol in heart failure?</summary>
 
-<strong>ABI ≤0.90 confirms PAD (0.91–0.99 borderline, 1.00–1.40 normal), >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in congestive heart failure</strong> (PDE-III inhibitor; ≤50% walking gain). (ESC 2024; cilostazol EU product information; Hazzard advises only caution in heart failure, <a href="?chapter=78#p1211">p. 1211</a>)
+<strong>ABI ≤0.90 confirms PAD (0.91–0.99 borderline, 1.00–1.40 normal), >1.40 noncompressible (toe-brachial index ≤0.70); cilostazol is contraindicated in congestive heart failure</strong> (PDE-III inhibitor; ≤50% walking gain). (The exam answer for cilostazol in heart failure is caution, as <a href="?chapter=78#p1211">Hazzard</a> advises; the contraindication is today's rule.)
 
 </details>
 

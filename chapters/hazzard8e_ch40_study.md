@@ -34,8 +34,6 @@ Hazzard defines **eight interrelated hallmarks** or pillars of biological aging 
 | Cellular senescence | Cell-cycle arrest with a proinflammatory senescence-associated secretory phenotype (SASP), triggered by molecular damage and metabolic stress |
 | Stem cells and regeneration | Depletion of adult stem cells and declining capacity for cellular and tissue repair |
 
-> Current practice (not the book): The canonical framework expanded from 9 to **12 hallmarks of aging** in 2023. It added disabled macroautophagy, chronic inflammation, and dysbiosis — López-Otín et al., *Cell*, 2023.
-
 Model-organism studies prove that biological aging is malleable across diverse species. Lifespan can be extended experimentally in:
 
 - Worms (*Caenorhabditis elegans*)
@@ -109,8 +107,6 @@ Sex and replication details change how these results read, both in the program a
 
 How to read: each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
 
-> Current practice (not the book): Later NIA ITP cohorts found male-only gains with **canagliflozin** (+14% median, +9% 90th percentile). Astaxanthin (+12%) and meclizine (+8%) also extended male lifespan, whereas fisetin did not — Miller et al., *JCI Insight*, 2020; Harrison et al., *GeroScience*, 2024.
-
 ### Senotherapeutics and early human studies
 
 Senescent cells resist programmed cell death by upregulating **senescent cell anti-apoptotic pathways (SCAPs)**. Senolytic agents transiently inhibit SCAPs to induce selective apoptosis. In contrast, senomorphics suppress the proinflammatory SASP secretome. Early human studies assess safety, dosing, and target engagement rather than routine anti-aging efficacy:
@@ -119,12 +115,10 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 
 | Trial or Agent | Cohort and Regimen | Findings and Clinical Caveats |
 |---|---|---|
-| Rapamycin analogue (an mTOR inhibitor) | Community-dwelling older adults | Improved influenza vaccine responses and general immune responses, and lowered the rate of reported infections |
-| CALERIE (Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy) | Randomized controlled trial (RCT) of 25% calorie restriction for 2 years in nonobese adults | Safe and well tolerated; improved clinical measures of aging-related disease and biomarkers of aging |
+| Rapamycin analogue (an mTOR inhibitor) | Community-dwelling older adults | Improved influenza vaccine responses and general immune responses, and lowered the rate of reported infections; in a later, larger trial a similar drug did not reduce respiratory illness<span class="study-source-link"> (Mannick et al., 2021)</span> |
+| CALERIE (Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy) | Randomized controlled trial (RCT) of 25% calorie restriction for 2 years in nonobese adults aged 21–51, not older adults<span class="study-source-link"> (Ravussin et al., 2015)</span> | Safe and well tolerated; improved clinical measures of aging-related disease and biomarkers of aging |
 | Senolytics: dasatinib plus quercetin (D+Q), fisetin | Open-label pilot of intermittent D+Q in idiopathic pulmonary fibrosis (IPF), a fatal disease driven mostly by senescence | D+Q was well tolerated and safe; trials followed of D+Q in Alzheimer disease, fisetin in frailty, and a rapamycin analogue, fisetin, or metformin in older adults during coronavirus disease 2019 (COVID-19) |
 | TAME (Targeting Aging with Metformin) | Metformin trial in older adults | Designed to forge a regulatory pathway that accepts aging biology as a target for drug development |
-
-> Current practice (not the book): The oral mTOR inhibitor RTB101 10 mg daily cut laboratory-confirmed respiratory infections in phase 2b (19% vs. 28%, p = 0.02), but in phase 3 (n = 1,024) it did not reduce clinically symptomatic respiratory illness (26% vs. 25%, p = 0.65) — Mannick et al., *Lancet Healthy Longev*, 2021. CALERIE (218 nonobese adults aged 21–51 years) achieved 11.7% calorie restriction, not the prescribed 25% — Ravussin et al., *J Gerontol A*, 2015. Intermittent D+Q did not lower the bone-resorption marker in a phase 2 RCT of 60 postmenopausal women — Farr et al., *Nat Med*, 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Pignolo et al. <em>Trends Mol Med</em> 2020</p>
 
