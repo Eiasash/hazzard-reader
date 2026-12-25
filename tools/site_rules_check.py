@@ -156,6 +156,13 @@ _INSPECT = r"""([view, retiredLabels]) => {
   const sameRow = els => els.length && els.every(e => visible(e) &&
       Math.abs(e.getBoundingClientRect().top - els[0].getBoundingClientRect().top) <= 1);
   const text = e => e.textContent.trim();
+  // Every question list has the same head: four choices on one row and one Filter line.
+  const listHead = root => {
+    const modes = all(root + ' [data-mode]').filter(visible);
+    return modes.map(e => e.dataset.mode).join() === 'all,unanswered,wrong,saved' && sameRow(modes) &&
+      modes.filter(e => e.ariaPressed === 'true').length === 1 &&
+      all(root + ' .directory-filter-trigger').filter(visible).length === 1;
+  };
   const controls = all('a,button,summary,[role=button]').filter(visible);
   for (const el of controls) {
     for (const label of [text(el), el.title, el.getAttribute('aria-label')]) {
@@ -191,9 +198,8 @@ _INSPECT = r"""([view, retiredLabels]) => {
     }
   }
   if (view === 'Progress' && !split) {
-    check(all('#questions').length === 1 && !all('#weak-spots,#saved,#stats-weak').length &&
-          all('#questions [data-filter-list]').map(e => e.dataset.filterList).join() === 'saved,weak',
-          'ROUTES one questions panel with the Saved and Weak spots filters in Progress');
+    check(all('#questions').length === 1 && !all('#weak-spots,#saved,#stats-weak').length && listHead('#questions'),
+          'ROUTES one questions panel with All, Not answered, Wrong, Saved and one Filter line in Progress');
     if (!separate) {
       const parts = all('#statsViewport :is(#stats-overview,#questions,#stats-reading)');
       check(parts.map(e => e.id).join() === 'stats-overview,questions,stats-reading',
@@ -265,7 +271,8 @@ _INSPECT = r"""([view, retiredLabels]) => {
             title.querySelector('.open-table[aria-label],.open-printed-table[aria-label]'),
             'MEDIA visible title before content and full-screen action');
       if (item.tagName !== 'TABLE' || !box) continue;
-      const rows = [...item.tBodies].flatMap(body => [...body.rows]);
+      // The strip that names a printed group of rows is not a row of its own.
+      const rows = [...item.tBodies].flatMap(body => [...body.rows]).filter(row => !row.hasAttribute('data-group-band'));
       const more = box.querySelector('.reading-more-rows');
       const expanded = box.hasAttribute('data-expanded');
       check(rows.length > 0 && !item.closest('details.reading-table') &&
@@ -276,19 +283,25 @@ _INSPECT = r"""([view, retiredLabels]) => {
             'TABLES show all through eight rows, otherwise six until opened');
     }
   }
-  if (view === 'Questions' || view === 'Directory') {
-    const root = view === 'Directory' && !separate ? '#statsViewport #questions' : '#mcqViewport';
-    const buttons = all(root + ' .source-toggles button');
-    if (view === 'Directory' && !separate) {
-      check(buttons.every(visible) && location.hash === '#questions' && location.search.includes('stats=1'),
-            'ROUTES old bank link opens the full question list');
-      for (const selector of ['.directory-topic-line', '.directory-sitting select', '[data-filter-unanswered]', '[data-track]']) {
-        check(all(root+' '+selector).some(visible), 'ROUTES missing bank filter ' + selector);
-      }
-    }
-    check(buttons.map(b => b.dataset.kind).join() === 'past,practice' && buttons.some(b => b.ariaPressed === 'true'),
+  if (['Questions','Directory','Filter'].includes(view)) {
+    const root = view === 'Questions' ? '#mcqViewport' : '#statsViewport #questions';
+    const sheet = root + ' .directory-filter-sheet';
+    const sources = all(sheet + ' .source-toggles button');
+    check(sources.map(b => b.dataset.kind).join() === 'past,practice' && sources.some(b => b.ariaPressed === 'true'),
           'ROUTES two question sources with one or both selected');
-    check(all(root + ' .directory-start').filter(visible).length === 1, 'ROUTES one Start questions link');
+    if (view === 'Filter') {
+      for (const selector of ['.source-toggles button', '[data-track]', '[data-picture]',
+                              '.directory-topic-line:not(.directory-year-line)', '.directory-year-line', '.directory-filter-done']) {
+        check(all(sheet + '[open] ' + selector).some(visible), 'ROUTES missing bank filter ' + selector);
+      }
+    } else {
+      check(listHead(root), 'ROUTES All, Not answered, Wrong, Saved and one Filter line above the list');
+      check(all(root + ' .directory-start').filter(visible).length === 1, 'ROUTES one Start questions link');
+    }
+    if (view === 'Directory') {
+      check(location.hash === '#questions' && location.search.includes('stats=1'),
+            'ROUTES old bank link opens the full question list');
+    }
   }
   if (['Today','Feedback','Exam'].includes(view)) {
     const buttons = all('#mcqViewport :is(.mcq-actions,.sim-actions) > button').filter(visible);
@@ -348,17 +361,20 @@ def _views(page, size):
     visit("Harrison", "?chapter=H382s")
     visit("Questions", "?chapter=43s&view=questions", ".directory-question")
     visit("Directory", "?chapter=bank&browse=1&kind=past", ".directory-question")
-    # Toggle the last active source, then add a source and turn the old one off.
-    directory = "#statsViewport #questions" if page.locator("#statsViewport #questions").count() else "#mcqViewport"
-    buttons = page.locator(directory + " .source-toggles button")
+    # The sources stand in the Filter sheet. Toggle the last active one, then add a source and turn the old one off.
+    directory = "#statsViewport #questions"
+    sheet = directory + " .directory-filter-sheet"
+    page.locator(directory + " .directory-filter-trigger").click()
+    visit("Filter", ready=sheet + " .directory-filter-done")
+    buttons = page.locator(sheet + " .source-toggles button")
     for choice, wanted in (("past", ["past"]), ("practice", ["past", "practice"]), ("past", ["practice"])):
-        page.locator(f"{directory} .source-toggles [data-kind={choice}]").click()
+        page.locator(f"{sheet} .source-toggles [data-kind={choice}]").click()
         if buttons.evaluate_all("els => els.filter(e=>e.ariaPressed==='true').map(e=>e.dataset.kind)") != wanted:
             faults.append(f"ROUTES invalid question-source toggle after {choice} ({size})")
-    if directory != "#mcqViewport":
-        visit("Directory practice", "?chapter=bank&browse=1&kind=practice", "#questions .directory-question")
-        if not page.locator("#questions [data-kind=practice][aria-pressed=true]").count():
-            faults.append(f"ROUTES lost legacy practice source ({size})")
+    page.locator(sheet + " .directory-filter-done").click()
+    visit("Directory practice", "?chapter=bank&browse=1&kind=practice", "#questions .directory-question")
+    if not page.locator("#questions [data-kind=practice][aria-pressed=true]").count():
+        faults.append(f"ROUTES lost legacy practice source ({size})")
     visit("Today", "?chapter=bank&review=1&today=1", "#mcqViewport [data-option]")
     page.locator("#mcqViewport [data-option]").first.click()
     visit("Feedback", ready="#mcqViewport .mcq-explanation")
