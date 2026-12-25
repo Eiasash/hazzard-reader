@@ -152,6 +152,9 @@ window.HazzardSections = (() => {
   // Pin one return to the section where this history entry opened. Scrolling
   // through the Summary must not move it to the next section.
   function revisionReturn(copy,anchor){
+    if(copy.dataset.summaryMode!=='full')return;
+    const back=HazzardRouter.revisionReturn(copy.dataset.chapterId);
+    if(!back)return;
     const view=visible();
     if(!view)return;
     const {rows,top}=view,target=document.getElementById(anchor);
@@ -166,7 +169,7 @@ window.HazzardSections = (() => {
     }
     const link=document.createElement('button');
     link.type='button';link.className='revision-return';link.dataset.readerMetadata='navigation';
-    link.textContent='Back to Revision';link.onclick=()=>HazzardRouter.back();
+    link.textContent='Back to Revision';link.onclick=back;
     // A heading inside the next disclosure starts that whole disclosure.
     let next=rows[index+1]?.row.heading;
     if(!next){copy.append(link);return;}

@@ -2827,6 +2827,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
         else readingTools.restoreStudyChecks(copy);
       }
       if(!isCurrent())return;
+      if(!panelName&&currentMode==='study')HazzardSections.revisionReturn(copy,routeAnchor(url));
       if(routeChapter==='drugs'){
          if(Number.isFinite(activeSnap?.drugs?.scrollTop)){
           await HazzardLoadScript('js/drug-index.js');

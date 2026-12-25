@@ -1264,8 +1264,6 @@ async function landAtRoute(url,state,back,snap=null,reload=false){
       if(article===host.copy&&location.href===url.href)await landAtSource(url,state,back,snap,reload);
     }finally{delete article.dataset.restoringPlace;}
   }
-  if(article===host.copy&&location.href===url.href&&article.dataset.summaryMode==='full'&&router.fromRevision(host.cid))
-    HazzardSections.revisionReturn(article,routeAnchor(url));
 }
 async function landAtSource(url,state,back,snap,reload){
   const h=routeAnchor(url);let done=url.searchParams.get('chapterTop')==='1';
