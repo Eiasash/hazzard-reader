@@ -10765,15 +10765,15 @@
     "54s": [
       {
         "title": "Mortality benefits of exercise and breaking sedentary time",
-        "mnemonic": "Lift plus walk beats either alone; the fittest live longest.",
+        "mnemonic": "Walking and strength training together do more than either alone.",
         "page": "805–806",
         "groups": [
           {
             "title": "",
             "items": [
               "Every mortality figure in Key numbers is an association from cohorts and meta-analyses, not a trial result.",
-              "Sedentary means a waking posture at low energy use, and more breaks in sitting go with better function, independent of exercise sessions.",
-              "Trap: most people over 60 fall short of the recommendations, so the opening message is that any activity beats none."
+              "Sedentary means that a person is awake but uses little energy. More breaks in sitting go with better function, whether or not the person also exercises.",
+              "Most people over 60 do less than recommended, so begin with the message that any activity is better than none."
             ]
           }
         ],
@@ -10782,15 +10782,15 @@
       },
       {
         "title": "Aerobic reserve, muscle power, and the functional threshold",
-        "mnemonic": "Power fades first; the frail gain most.",
+        "mnemonic": "With age, power fades first. The frail gain most from training.",
         "page": "806–807",
         "groups": [
           {
             "title": "",
             "items": [
-              "Power (force × velocity) appears to fall faster than strength and matters more for function; strength falls faster than muscle mass.",
+              "Power is force times velocity. It appears to fall faster than strength, and it matters more for function. Strength falls faster than muscle mass.",
               "Trainability is preserved: older adults gain aerobic capacity and muscle size about as well as younger adults, with extra neural gains in strength.",
-              "Threshold trap: the same fitness gain can greatly improve function in frail adults but barely changes healthy adults' basic daily activities."
+              "The same gain in fitness can greatly improve function in a frail adult, but it barely changes the basic daily activities of a healthy one."
             ]
           }
         ],
@@ -10799,15 +10799,15 @@
       },
       {
         "title": "Cardiovascular disease exercise and seven cardiac stop signs",
-        "mnemonic": "Three Un's and a Recent SAD heart: Unstable angina, Uncontrolled pressure, Uncontrolled rhythm; Recent infarction, Severe aortic stenosis, Acute pericarditis, Decompensated failure.",
+        "mnemonic": "With an unstable heart, do not start exercise.",
         "page": "807–809",
         "groups": [
           {
             "title": "",
             "items": [
-              "Low-to-moderate aerobic activity already lowers cardiovascular death, and short bouts equal long sessions when total energy matches.",
+              "Low-to-moderate aerobic activity already lowers cardiovascular death. Short bouts are as good as long sessions when the total energy is the same.",
               "With a depressed left ventricle, training gains may come mainly from the muscles' oxygen extraction rather than the heart.",
-              "Peripheral arterial disease: supervised walking, dosed by claudication pain, is the initial noninvasive approach; resistance data are insufficient."
+              "In peripheral arterial disease, supervised walking is the first noninvasive treatment, and the claudication pain sets the dose. For resistance training there are not enough data."
             ]
           }
         ],
@@ -10816,14 +10816,14 @@
       },
       {
         "title": "Hypertension, lipid adaptations, and Valsalva precautions",
-        "mnemonic": "Walk the pressure down; breathe out, don't bear down.",
+        "mnemonic": "Walking lowers the blood pressure. When you lift, breathe out and do not strain.",
         "page": "808–809, 813–814",
         "groups": [
           {
             "title": "",
             "items": [
-              "Gentle beats hard: limited data suggest low-to-moderate intensity may lower blood pressure more than vigorous exercise; adding weight loss lowers it further.",
-              "Resistance training barely moves pressure in hypertension; the danger is the Valsalva spike at high intensity, avoided with moderate loads and proper breathing.",
+              "Limited data suggest that low-to-moderate intensity may lower the blood pressure more than vigorous exercise. Weight loss lowers it further.",
+              "Resistance training hardly changes the pressure in hypertension. The danger is the sudden rise with a Valsalva maneuver at high intensity. Moderate loads and proper breathing avoid it.",
               "Lipid trap: Table 54-2 prints apolipoprotein A-I as reduced (a misprint; it rises with HDL), and resistance training has no consistent lipid effect."
             ]
           }
@@ -10833,15 +10833,15 @@
       },
       {
         "title": "Obesity, osteoporosis bone loading, and cancer exercise",
-        "mnemonic": "Diet shrinks muscle and bone, so add exercise; bone likes few, fast, hard, rested loads.",
+        "mnemonic": "A diet also costs muscle and bone, so add exercise. Bone needs a few fast, hard loads with rest between them.",
         "page": "810–811",
         "groups": [
           {
             "title": "",
             "items": [
-              "Weight loss alone costs fat-free mass and bone; diet plus aerobic and resistance training attenuates the losses but does not reverse them.",
+              "Weight loss alone costs fat-free mass and bone. Diet with aerobic and resistance training makes the losses smaller but does not reverse them.",
               "Israeli context: at age 80 and over, the 2026 Israeli hypertension position paper advises against routine weight loss (except very fit elders or morbid obesity) for fear of muscle loss.",
-              "Fracture trap: pooled trials suggest fewer fractures, but publication bias is likely and the 12-year Erlangen trial was not significant."
+              "Pooled trials suggest fewer fractures, but publication bias is likely. In the Erlangen trial, which ran for 12 years, the difference was not significant."
             ]
           }
         ],
@@ -10850,15 +10850,15 @@
       },
       {
         "title": "Mood, cognition, sleep, Parkinson disease, and stroke",
-        "mnemonic": "Mix for mood and mind; move daily for deep sleep; treadmill for Parkinson.",
+        "mnemonic": "Mixed exercise helps mood and mind. Exercise on most days deepens sleep.",
         "page": "811–813",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mixed programs give the largest cognitive effect, strongest in executive control; for depression the effect is modest, appearing comparable to behavioral or drug therapy.",
-              "Slow-wave sleep rose on exercise days but not on sedentary days (one study, older men), so aim for most days; better sleep in turn predicts more activity.",
-              "Stroke: the American Heart Association's three goals are preventing inactivity complications, cutting recurrent events and raising aerobic fitness."
+              "Mixed programs have the largest effect on cognition, above all on executive control. In depression the effect is modest, and it appears comparable to behavioral or drug therapy.",
+              "In one study of older men, slow-wave sleep rose on the days with exercise but not on sedentary days, so aim for most days. Better sleep also predicts more activity.",
+              "After a stroke, the American Heart Association names three goals: to prevent the complications of inactivity, to lower recurrent events and to raise aerobic fitness."
             ]
           }
         ],
@@ -10867,14 +10867,14 @@
       },
       {
         "title": "Exercise risks, diabetes guards, and pre-exercise screening",
-        "mnemonic": "Overuse is the usual injury; start low and go slow; no stress test before a moderate start.",
+        "mnemonic": "Overuse is the usual injury. Start low and go slow. Before a moderate start, no stress test is needed.",
         "page": "813–814",
         "groups": [
           {
             "title": "",
             "items": [
-              "Soft-tissue overuse injuries are by far the commonest; eccentric (lowering) work may add muscle injury.",
-              "Sudden death rises briefly during vigorous bouts, yet regular activity lowers the overall risk.",
+              "Overuse injuries of soft tissue are by far the most common. Eccentric work, which means lowering a weight, may add muscle injury.",
+              "The risk of sudden death rises briefly during vigorous exercise, yet regular activity lowers the overall risk.",
               "Diabetes: delay exercise in type 1 diabetes if glucose is above 14 mmol/L (250 mg/dL) with ketones, watch for delayed hypoglycemia, care for the feet, and keep proliferative retinopathy away from isometric lifting with Valsalva."
             ]
           }
@@ -10884,14 +10884,14 @@
       },
       {
         "title": "Written exercise prescriptions, frailty modifications, and adherence",
-        "mnemonic": "Write it down for all four: endurance, strength, stretch, balance; set goals in time, not distance.",
+        "mnemonic": "Write the exercise down like a drug: endurance, strength, stretching and balance. Set goals in time, not in distance.",
         "page": "813–814",
         "groups": [
           {
             "title": "",
             "items": [
-              "Very frail: strength or balance training may need to come before aerobic work; start low and progress to tolerance.",
-              "If 150 minutes is out of reach: be as active as conditions allow, add balance if at risk of falling, and judge effort against personal fitness.",
+              "In very frail patients, strength or balance training may have to come before aerobic work. Start low and increase as the patient tolerates it.",
+              "When 150 minutes are not possible, the patient should be as active as the illness allows. Add balance training when there is a risk of falls, and judge the effort by the patient's own fitness.",
               "Adherence: written prescriptions beat generic advice; warm-ups, slow progression, praise and family support may cut dropout. Israeli context: the 2026 position paper favors group activity at age 80 and over against loneliness and depression."
             ]
           }
@@ -15021,14 +15021,14 @@
     "71s": [
       {
         "title": "Communication gaps, clinician barriers, and end-of-life talk impact",
-        "mnemonic": "Wanted, rarely had: most older adults want the end-of-life talk and expect the doctor to open it, yet few frail patients have had one.",
+        "mnemonic": "Most older adults want the talk about the end of life, and they wait for the doctor to begin.",
         "page": "1089–1090",
         "groups": [
           {
             "title": "",
             "items": [
               "Trap: patients want the physician to start the talk, early in the illness and honestly; do not wait for them to raise it ([p. 1089](?chapter=71#p1089)).",
-              "Four barriers, four fixes (Table 71-1, p1090): time → protected, repeated short visits; training → communication courses such as VitalTalk; prognostic uncertainty → best, worst and most likely scenarios plus ePrognosis; fear of offending → make the talk routine for everyone and ask permission first."
+              "Time is short: reserve specific visits and talk over time in small chunks. Training is limited: take a communication course such as VitalTalk. Prognosis is uncertain: give best, worst, and most likely scenarios, and use ePrognosis. You fear offending: make the talk routine for all patients, and ask permission first."
             ]
           }
         ],
@@ -15037,7 +15037,7 @@
       },
       {
         "title": "Preparing, clarifying preferences, and ASK–TELL–ASK education",
-        "mnemonic": "ASK–TELL–ASK is a sandwich: the facts (TELL) sit between two questions — what do you know already, and what did you just hear?",
+        "mnemonic": "Ask, tell, ask. First ask what the patient knows, then tell, then ask what the patient understood.",
         "page": "1090–1091",
         "groups": [
           {
@@ -15045,7 +15045,7 @@
             "items": [
               "Step 1 Prepare: protected time, the family the patient chooses, and a clinician premeeting to agree on agenda and prognosis before the patient hears it ([p. 1090](?chapter=71#p1090)).",
               "Step 2 asks two different preferences: how much information (and given to whom), and what decision role (alone, shared, or the doctor decides); a significant minority want less ([p. 1090](?chapter=71#p1090)).",
-              "Second ASK = teach-back ('can you summarize what I just said?'); repeat the cycle in small chunks ([p. 1091](?chapter=71#p1091))."
+              "The second ASK is teach-back: \"Can you summarize what I just said?\" Repeat the cycle in small chunks."
             ]
           }
         ],
@@ -15054,7 +15054,7 @@
       },
       {
         "title": "NURSE empathy, goal-concordant decisions, and closing",
-        "mnemonic": "NURSE the heart before the chart: Name, Understand, Respect, Support, Explore — then Guide aligned options and promise Nonabandonment.",
+        "mnemonic": "Answer the feeling first and the facts later. Promise that you will not leave the patient.",
         "page": "1091–1092",
         "groups": [
           {
@@ -15071,7 +15071,7 @@
       },
       {
         "title": "Hearing loss, working memory, and caregiver communication",
-        "mnemonic": "Face-level, Slower, Avoid Shouting (shouting spikes pitch); Standalone sentences beat embedded clauses; Redirect third-person talk back to the patient.",
+        "mnemonic": "Face the patient at face level. Speak slowly and do not shout.",
         "page": "1092–1093",
         "groups": [
           {
@@ -15088,14 +15088,14 @@
       },
       {
         "title": "Surrogate decision-making hierarchy and Israeli statutory rules",
-        "mnemonic": "Surrogate ladder: Directive first, then 'What would she choose?', and Best interest only when her wishes cannot be inferred.",
+        "mnemonic": "First the directive, then what the patient would choose, and best interest only when nobody can know that.",
         "page": "1092–1093",
         "groups": [
           {
             "title": "",
             "items": [
-              "Feeding first, fevers second: of 323 proxies in advanced dementia, 40% recalled making at least one medical decision, most often about feeding (27%) and infections (21%) ([p. 1092](?chapter=71#p1092)).",
-              "Foreshadow: proxies who understood the poor prognosis and expected complications were much less likely to choose burdensome interventions in the last 3 months, so teach the family early what is coming ([pp. 1092–1093](?chapter=71#p1092)).",
+              "Of 323 proxies of patients with advanced dementia, 40% remembered at least one medical decision. Most often it was about feeding (27%) or infections (21%).",
+              "Proxies who understood the poor prognosis and the expected complications chose burdensome treatment much less often in the last 3 months. So teach the family early what is coming.",
               "Substituted judgment brings the patient's voice in ('Tell us about your mother') and eases guilt by framing the choice as hers; under best interest, clinician recommendations are encouraged, and persistent conflict goes to the medical center administration ([p. 1093](?chapter=71#p1093)).",
               "Israel trap: an ordinary enduring power of attorney does not authorize Dying Patient Law decisions (Legal Capacity Law, chapter 2-1); use the Dying Patient Law forms. The law's own ladder mirrors the book's: directives, current wishes, prior worldview, best interest."
             ]
@@ -15106,14 +15106,14 @@
       },
       {
         "title": "Navigating prognostic uncertainty in multimorbidity",
-        "mnemonic": "Forecast like Weather: Ask permission, Give time ranges, Anchor to similar peers, NURSE frustration, Refocus on today.",
+        "mnemonic": "When the prognosis is uncertain, give a range of time and not a date.",
         "page": "1093–1094",
         "groups": [
           {
             "title": "",
             "items": [
-              "Multimorbidity is harder to forecast than metastatic cancer; uncertainty is a reason to frame the talk, not to skip it ([p. 1093](?chapter=71#p1093)).",
-              "Give a range ('weeks to months'), not a date, and quote patients like this one rather than predicting this one (Table 71-7, p1094)."
+              "In multimorbidity the course is harder to predict than in metastatic cancer. That is a reason to say so openly, and not to skip the talk.",
+              "Give a range (\"weeks to months\") and not a date. Speak about patients like this one, and do not predict for this one."
             ]
           }
         ],
@@ -15122,14 +15122,14 @@
       },
       {
         "title": "Delivering difficult news with SPIKES and GUIDE",
-        "mnemonic": "SPIKES: Setup, Perception, Invitation, Knowledge — then silence — Empathize ('I wish…'), Summarize and Strategize.",
+        "mnemonic": "Before bad news, ask what the patient knows and wants to know. Then tell it, and stay silent.",
         "page": "1093–1095",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most want to know, but culture, religion and past illness shape how much; the Invitation step asks before telling ([p. 1094](?chapter=71#p1094)).",
-              "Empathize trap: resist the urge to make things better (no premature reassurance); say 'I wish I had better news' (Table 71-8, p1095).",
+              "Most patients want to know, but culture, religion and past illness decide how much. The Invitation step therefore asks before you tell.",
+              "Resist the urge to make things better, and do not reassure too early. Say \"I wish I had better news\".",
               "Poor delivery harms the clinician too: anxiety now, regret and burnout later ([p. 1094](?chapter=71#p1094)). VitalTalk GUIDE (Get ready, Understand, Inform, Demonstrate empathy, Equip) is the alternative the book names ([p. 1094](?chapter=71#p1094))."
             ]
           }
@@ -15139,16 +15139,16 @@
       },
       {
         "title": "Advanced dementia tube feeding and end-of-life preferences",
-        "mnemonic": "Hands, not tubes, in advanced dementia; in Israel, food and fluids count as 'accompanying treatment'.",
+        "mnemonic": "In advanced dementia, feed by hand and not by tube.",
         "page": "1094–1095",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: tube feeding is no better for death or aspiration pneumonia, and appears to add agitation, restraints, hospital visits and pressure ulcers; American Geriatrics Society Choosing Wisely: no percutaneous feeding tubes, offer oral assisted feeding ([p. 1094](?chapter=71#p1094)).",
+              "Tube feeding is no better for death or aspiration pneumonia. It appears to add agitation, restraints, hospital visits and pressure ulcers. The American Geriatrics Society advises against percutaneous feeding tubes and offers help with eating instead.",
               "Start feeding talks early, while the patient can still say what they want; rule out reversible causes first; ask 'What do you hope a feeding tube would do?' ([pp. 1094–1095](?chapter=71#p1094)).",
               "Israel trap: for a dying patient without capacity, food and fluids are accompanying treatment that must not be withheld even against an advance directive (Dying Patient Law §16); only in the final stage may food be withheld, and fluids only if they cause suffering or harm (§17). The 2016 Ministry of Health National Panel prefers slow careful oral feeding: no automatic percutaneous endoscopic gastrostomy (PEG), and no PEG in acute illness or the final stage.",
-              "Beyond resuscitation: ask about hospitalization, what matters most at the end, and where they want to die; bring the surrogate so nuances beyond the forms are heard ([p. 1095](?chapter=71#p1095))."
+              "Resuscitation is not the only question. Ask about hospitalization, what matters most at the end, and where the patient wants to die. Invite the surrogate, who then hears what the forms do not say."
             ]
           }
         ],
@@ -19817,15 +19817,15 @@
     "91s": [
       {
         "title": "Epidemiology, risk factors, and low-dose screening",
-        "mnemonic": "Screen the Smoker, not the Frail: low-dose CT saves lives in heavy smokers, but older, sicker patients get more false alarms and often die of something else first.",
+        "mnemonic": "Screen heavy smokers. In older adults, expect more false alarms.",
         "page": "1421–1422",
         "groups": [
           {
             "title": "",
             "items": [
-              "Never-smoker with lung cancer: think woman, adenocarcinoma and a targetable driver (EGFR, ALK) ([p. 1421](?chapter=91#p1421)).",
-              "Ask about asbestos, radon, construction or shipyard work, diesel, cooking or heating smoke, and prior chest radiation (worse in smokers) [[p. 1422](?chapter=91#p1422)].",
-              "Screening trap in the old: trials enrolled few older adults and over 96% of positive screens were false positives; weigh competing mortality, overdiagnosis and biopsy harm ([p. 1422](?chapter=91#p1422))."
+              "In a never-smoker with lung cancer, think of a woman with adenocarcinoma and a driver that a drug can target (EGFR, ALK).",
+              "Ask about asbestos, radon, work in construction or a shipyard, diesel, smoke from cooking or heating, and earlier radiation to the chest. The risk from radiation is worse in smokers.",
+              "The screening trials enrolled few older adults, and over 96% of the positive screens were false positives. Weigh death from other causes, overdiagnosis and the harm of a biopsy."
             ]
           }
         ],
@@ -19834,15 +19834,15 @@
       },
       {
         "title": "Histology, local presentations, and paraneoplastic syndromes",
-        "mnemonic": "Adeno goes Away; Squamous Cavitates with Calcium; Small-cell Sends Antidiuretic hormone, Cushing, and Lambert–Eaton (Proximal weakness, Absent reflexes, Dry mouth, 20–50 Hz jump).",
+        "mnemonic": "Squamous cancer cavitates and raises calcium. Small-cell cancer brings low sodium, Cushing syndrome and Lambert–Eaton syndrome.",
         "page": "1422–1424, 1431",
         "groups": [
           {
             "title": "",
             "items": [
               "Lambert–Eaton versus myasthenia: weakness with dry mouth, orthostasis and depressed reflexes; brief exercise or 20–50 Hz stimulation gives an incremental response; treat the cancer plus 3,4-diaminopyridine and pyridostigmine (Harrison 22e, Chap. 459).",
-              "Shoulder pain plus Horner syndrome = Pancoast tumor at the apex; facial swelling with dilated neck and chest veins = superior vena cava syndrome, often small-cell or right-sided ([p. 1424](?chapter=91#p1424)).",
-              "Solitary asymptomatic brain metastasis after curative treatment: stereotactic radiosurgery, sparing the late cognitive harm of whole-brain radiation ([p. 1424](?chapter=91#p1424))."
+              "Shoulder pain with Horner syndrome points to a Pancoast tumor at the apex. Facial swelling with dilated neck and chest veins means superior vena cava syndrome, often from small-cell or right-sided tumors.",
+              "For a solitary brain metastasis without symptoms after curative treatment, use stereotactic radiosurgery. It spares the late cognitive harm of whole-brain radiation."
             ]
           }
         ],
@@ -19858,15 +19858,15 @@
       },
       {
         "title": "Biopsy strategy, staging, operability, and molecular panels",
-        "mnemonic": "Least invasive, most tissue: one biopsy that both diagnoses and stages, then one multigene panel.",
+        "mnemonic": "Choose the least invasive biopsy that gives the diagnosis and the stage. Then test all the genes at once.",
         "page": "1423–1425",
         "groups": [
           {
             "title": "",
             "items": [
-              "Central mass → bronchoscopy; outer third → navigational bronchoscopy, radial ultrasound or needle; nodes → endobronchial or endoscopic ultrasound, or mediastinoscopy (left upper lobe); a reachable distant lesion → biopsy it, it stages too ([p. 1424](?chapter=91#p1424)).",
-              "Trap: one negative pleural cytology does not exclude pleural spread; tap again or do thoracoscopy ([p. 1424](?chapter=91#p1424)).",
-              "PET/CT is for the operable candidate's mediastinum; if CT already shows metastases it rarely changes management ([p. 1425](?chapter=91#p1425)).",
+              "For a central mass, use bronchoscopy. For a nodule in the outer third, use navigational bronchoscopy, radial ultrasound, or a needle. For nodes, use endobronchial or endoscopic ultrasound, or mediastinoscopy (left upper lobe). A reachable distant lesion should be considered for biopsy, because it stages too.",
+              "A single negative pleural cytology does not exclude spread to the pleura. Tap again or do a thoracoscopy.",
+              "PET/CT examines the mediastinum of a patient who may have surgery. When CT already shows metastases, PET/CT rarely changes the treatment.",
               "Panel for every advanced non–small-cell lung cancer: EGFR, ALK, ROS1, RET, MET, NTRK, BRAF, plus ERBB2 and KRAS ([p. 1425](?chapter=91#p1425))."
             ]
           }
@@ -19876,17 +19876,17 @@
       },
       {
         "title": "Early-stage (I–II) and stage III non–small-cell lung cancer",
-        "mnemonic": "Cut the Fit, Beam the Frail, Chemo after Stage II, Durvalumab after chemoradiation for Stage III.",
+        "mnemonic": "In early disease, operate on the fit and irradiate the frail. In stage III, give durvalumab after chemoradiation.",
         "page": "1425–1427",
         "groups": [
           {
             "title": "",
             "items": [
-              "Medically inoperable early cancer (severe COPD, heart disease, diabetes): stereotactic body radiotherapy, not observation ([p. 1425](?chapter=91#p1425)).",
-              "STARS/ROSEL trap: SBRT beat lobectomy on 3-year survival in operable patients, but the trials were small and the gap may reflect surgical deaths; surgery stays standard ([p. 1426](?chapter=91#p1426)).",
-              "Adjuvant chemotherapy helps stage II most; its trials had median age 60–65 and excluded people ≥75; given late after a slow recovery it still works; there are no data for it after SBRT ([p. 1426](?chapter=91#p1426)).",
-              "Postoperative radiation only for a positive margin; in N2 disease Lung ART showed more cardiopulmonary toxicity and no survival gain ([p. 1426](?chapter=91#p1426)).",
-              "Stage III: chest-wall T3 → assess for surgery; N2 → usually no upfront surgery; concurrent chemoradiation for the fit, with more esophagitis and neutropenia ([p. 1426](?chapter=91#p1426)).",
+              "Early cancer that cannot be operated on for medical reasons (severe COPD, heart disease, diabetes) gets stereotactic body radiotherapy, not observation.",
+              "In the STARS and ROSEL trials, SBRT was better than lobectomy for 3-year survival in operable patients. But the trials were small, and deaths from surgery may explain the gap, so surgery stays the standard.",
+              "Adjuvant chemotherapy helps most in stage II. The median age in its trials was 60–65, and people of 75 or older were excluded. It still works when it is given late after a slow recovery. After SBRT there are no data.",
+              "After surgery, radiation is only for a positive margin. In N2 disease, the Lung ART trial showed more cardiopulmonary toxicity and no gain in survival.",
+              "In stage III, assess a tumor that invades the chest wall for surgery. Mediastinal nodal disease usually rules out upfront surgery. Fit patients are usually offered concurrent chemoradiation. It brings more esophagitis and neutropenia.",
               "Trap: with contralateral hilar or mediastinal nodal disease, more functionally fit patients are usually offered definitive concurrent chemoradiation, not surgery."
             ]
           }
@@ -19896,15 +19896,15 @@
       },
       {
         "title": "Metastatic non–small-cell lung cancer: targeted inhibitors",
-        "mnemonic": "Find the Driver before the Checkpoint: test first, then match the pill (osimertinib for EGFR, alectinib for ALK).",
+        "mnemonic": "Test for a driver mutation before you give immunotherapy.",
         "page": "1427–1429",
         "groups": [
           {
             "title": "",
             "items": [
-              "Drivers cluster in never or light smokers and are usually mutually exclusive; MET exon 14 skipping tends to affect older women ([p. 1427](?chapter=91#p1427)).",
-              "Osimertinib also blocks T790M, the commonest resistance mutation to earlier EGFR inhibitors; its benefit held in the 46% of FLAURA patients aged ≥65 ([pp. 1427–1428](?chapter=91#p1427)).",
-              "Watch osimertinib for pneumonitis, cardiomyopathy and QT prolongation, and dabrafenib plus trametinib for fever, uveitis and skin squamous cell cancers (Table 91-2, p1428)."
+              "Drivers are most common in people who never smoked or smoked little, and a tumor usually has only a single driver. MET exon 14 skipping tends to affect older women.",
+              "Osimertinib also blocks T790M, the most common resistance mutation to the earlier EGFR inhibitors. In FLAURA, 46% of the patients were 65 or older, and they benefited as well.",
+              "With osimertinib, watch for pneumonitis, cardiomyopathy and QT prolongation. With dabrafenib plus trametinib, watch for fever, uveitis and squamous cell cancers of the skin."
             ]
           }
         ],
@@ -19913,15 +19913,15 @@
       },
       {
         "title": "Driver-negative immunotherapy and older-adult chemotherapy",
-        "mnemonic": "Fifty stands alone (pembrolizumab), below fifty pairs with platinum; autoimmune or interstitial lung disease bars checkpoint inhibitors; weekly albumin-bound paclitaxel wins at 70+.",
+        "mnemonic": "At PD-L1 of 50% or more, pembrolizumab can stand alone. Below that, add platinum.",
         "page": "1427, 1429–1431",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pembrolizumab alone had fewer severe adverse events than chemotherapy (27% vs 53%) ([p. 1427](?chapter=91#p1427)).",
-              "Immune adverse events hit skin, colon, thyroid, lung, pituitary and liver; most settle with steroids and holding the drug; rates were similar above age 75 ([p. 1427](?chapter=91#p1427)).",
-              "Age alone does not bar chemotherapy: fit older adults get 4–6 cycles of a platinum doublet, with pemetrexed for nonsquamous disease ([p. 1429](?chapter=91#p1429)).",
+              "Pembrolizumab alone caused fewer severe adverse events than chemotherapy (27% against 53%).",
+              "Immune side effects hit the skin, colon, thyroid, lung, pituitary and liver. Most settle with steroids and a pause of the drug. They were about as common above age 75.",
+              "Age alone does not rule out chemotherapy. Fit older adults get 4–6 cycles of a platinum doublet, with pemetrexed when the tumor is nonsquamous.",
               "In older subgroups, ramucirumab added nothing to docetaxel, and maintenance pemetrexed delayed progression without longer survival ([p. 1431](?chapter=91#p1431))."
             ]
           }
@@ -19931,16 +19931,16 @@
       },
       {
         "title": "Small-cell lung cancer staging, immunotherapy, and relapse",
-        "mnemonic": "Small-cell Scans the Brain first: platinum–etoposide backbone; Limited gets concurrent chemoradiation, Extensive adds a checkpoint inhibitor; a Sensitive relapse repeats platinum.",
+        "mnemonic": "In small-cell lung cancer, scan the brain first. Platinum and etoposide are the backbone.",
         "page": "1423, 1431–1432",
         "groups": [
           {
             "title": "",
             "items": [
-              "Limited stage = fits one radiation port (up to stage IIIB); extensive = stage IV ([p. 1431](?chapter=91#p1431)).",
+              "Limited stage fits a single radiation port, up to stage IIIB. Extensive stage is stage IV.",
               "Carboplatin can replace cisplatin in older or cisplatin-intolerant patients, in either stage ([p. 1431](?chapter=91#p1431)).",
-              "Prophylactic cranial irradiation in limited-stage responders: survival gain even at 70–80, but late cognitive harm, possibly more with baseline mild cognitive impairment; in imaging-followed extensive stage one study linked it to worse survival ([p. 1432](?chapter=91#p1432)).",
-              "Resistant relapse: topotecan is very toxic for little gain; lurbinectedin (35.2% response) has manageable toxicity with granulocyte colony-stimulating factor support ([p. 1432](?chapter=91#p1432))."
+              "In limited stage, patients who respond can have prophylactic cranial irradiation. It may prolong survival even at 70–80. It can harm cognition later, possibly more when there is mild cognitive impairment already. In extensive stage followed by imaging, a study linked it to worse survival.",
+              "In resistant relapse, topotecan is very toxic and helps little. Lurbinectedin (35.2% response) has a toxicity that can be managed with granulocyte colony-stimulating factor."
             ]
           }
         ],
@@ -19949,16 +19949,16 @@
       },
       {
         "title": "Early palliative care, supportive regimens, and geriatric assessment",
-        "mnemonic": "Comfort Adds Months: early palliative care meant better mood, less aggressive end-of-life care and longer survival.",
+        "mnemonic": "Early palliative care improved mood, and patients lived longer.",
         "page": "1432–1433",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most patients on palliative chemotherapy thought it might cure; misunderstanding trended higher at 70–79 and was unrelated to education, so state the goal of treatment plainly ([p. 1432](?chapter=91#p1432)).",
+              "Most patients on palliative chemotherapy thought that it might cure them. The misunderstanding tended to be more common at 70–79, and it did not depend on education. So say plainly what the treatment can do.",
               "Cisplatin needs three antiemetics: dexamethasone, a 5-hydroxytryptamine type 3 antagonist and a neurokinin-1 antagonist ([p. 1433](?chapter=91#p1433)).",
-              "Fatigue: steroids beat usual care and methylphenidate; taxane neuropathy: gabapentin ([p. 1433](?chapter=91#p1433)).",
-              "Performance status oversimplifies older adults; in ESOGIA (≥70, stage IV) geriatric-assessment-directed treatment kept survival with less toxicity ([p. 1433](?chapter=91#p1433))."
+              "For fatigue, steroids beat usual care and methylphenidate. For taxane neuropathy, use gabapentin.",
+              "Performance status is too simple for older adults. In the ESOGIA trial (age 70 or older, stage IV), treatment guided by a geriatric assessment kept the survival, with less toxicity."
             ]
           }
         ],
