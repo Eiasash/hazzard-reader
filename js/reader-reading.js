@@ -168,6 +168,12 @@ function hideRetiredRows(article){
   }
   return article;
 }
+function deferTablePhotos(html){
+  return html.replace(/<img\b[^>]*>/gi,tag=>{
+    if(!/(?:\balt="Table\s+\d|_table-?\d)/i.test(tag)||!tag.match(/\ssrc="/))return tag;
+    return tag.replace(/\ssrc="([^"]+)"/,' data-deferred-plate data-src="$1"');
+  });
+}
 async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   const id=String(chapter),entry=manifestChapters.find(e=>String(e.number)===id);
   if(!entry)throw Error(HazzardHealth.trouble.chapterUnavailable);
@@ -176,10 +182,10 @@ async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   if(entry.preparedText){
     if(!layout?.html)throw Error('Chapter layout does not match this release');
     const article=document.createElement('article');
-    article.innerHTML=layout.html;
+    article.innerHTML=deferTablePhotos(layout.html);
     return hideRetiredRows(article);
   }
-  let html=HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages);
+  let html=deferTablePhotos(HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages));
   // The browser's lazy-load lookahead can fetch an entire Ham's gallery before
   // the reader sees it. Only start its plates when they enter the actual viewport.
   if(readerPage)html=html.replace(/(<img\b[^>]*?)\bsrc="(chapters\/hams8e_[^"]+)"/g,
@@ -1156,6 +1162,8 @@ function openNotebookBookmark(place){
   if(!unit||!showNotebookArrival(unit.parts,original?place.snippet:''))return goToPlace(place);
 }
 function placePart(unit){
+  const typed=unit?.parts.map(part=>window.HazzardTables?.replacementFor(part)).find(Boolean);
+  if(typed)return typed;
   const el=unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
   // For printed plates the caption is now part of the image.
   return el?.closest('figcaption.caption-in-image')?.closest('figure')||el;

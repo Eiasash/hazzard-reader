@@ -287,10 +287,32 @@ def printed_refs(text):
     return result
 
 
+READING_TRANSCRIPTION = re.compile(r'(?ms)^<!-- reading-only-table -->[ \t]*\n.*?^<!-- /reading-only-table -->[ \t]*\n')
+MEDICINE_SOURCE_PROSE = re.compile(
+    r'^<!-- medicine-source-prose: (?P<suffix>[^\n]+) -->[ \t]*\n'
+    r'(?P<title>\*\*[^\n]+\*\*)<a [^>\n]+></a>[ \t]*\n\n'
+    r'(?P<grid>(?:^\|[^\n]+\|[ \t]*\n)+)',
+    re.M,
+)
+
+
+def medicine_source(text):
+    # Display transcriptions replace page art. Medicines still uses the
+    # checked print locators and the exact source passages behind them.
+    def source_list(match):
+        rows = []
+        for row in match['grid'].splitlines()[2:]:
+            label, passage, _ = re.split(r'(?<!\\)\|', row.strip()[1:-1])
+            rows.append(f'- {label.strip()} {passage.strip()}')
+        return f"{match['title']} {match['suffix']}\n\n" + '\n'.join(rows) + '\n'
+
+    return MEDICINE_SOURCE_PROSE.sub(source_list, READING_TRANSCRIPTION.sub('', text))
+
+
 def rendered_chapters():
     entries = [e for e in json.loads((ROOT/'manifest.json').read_bytes())['chapters']
                if re.fullmatch(r'\d+s?', e['number'])]
-    texts = [(ROOT/'chapters'/e['file']).read_text(encoding='utf-8') for e in entries]
+    texts = [medicine_source((ROOT/'chapters'/e['file']).read_text(encoding='utf-8')) for e in entries]
     script = "const fs=require('fs'),m=require('./js/reader-markdown.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(x=>m.parse(x))));"
     rendered = json.loads(subprocess.run(['node','-e',script],cwd=ROOT,input=json.dumps(texts),capture_output=True,text=True,encoding='utf-8',check=True).stdout)
     for entry, html in zip(entries, rendered):

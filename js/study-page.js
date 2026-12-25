@@ -47,6 +47,8 @@ window.HazzardStudyPage = (() => {
   function reveal(target) {
     const raw = target instanceof Range ? target.startContainer : target;
     const el = raw?.nodeType === Node.TEXT_NODE ? raw.parentElement : raw;
+    const typed=window.HazzardTables?.replacementFor(el);
+    if(typed)return reveal(typed);
     window.HazzardTables?.revealRow(el);
     const extra=el?.closest?.('[hidden]');
     if(extra?._noteButton){extra._noteButton.click();return extra._noteButton;}

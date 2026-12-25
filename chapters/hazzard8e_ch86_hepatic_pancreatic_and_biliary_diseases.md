@@ -84,6 +84,22 @@ There are age-related changes in the hepatic metabolism of certain medications, 
 
 *TABLE 86-2 ■ DRUGS WITH EXTENSIVE PHASE I METABOLISM*
 
+<!-- reading-only-table -->
+
+- Alprazolam, diazepam, midazolam, triazolam
+- Amitriptyline, imipramine
+- Atorvastatin, lovastatin, simvastatin
+- Carbamazepine, phenytoin
+- Clozapine, olanzapine
+- Corticosteroids
+- Cyclosporine, tacrolimus
+- HIV protease inhibitors
+- Sildenafil, tadalafil, vardenafil
+- Theophylline
+- Warfarin
+
+<!-- /reading-only-table -->
+
 Another important aspect of the effects of aging on hepatic function is the diminished ability of the liver to <a id="p1339"></a>**[p. 1339]** recover and regenerate in response to injury. There is an age-related proliferative decline in the rate at which partial living donor livers regenerate. Also, there is a higher mortality in older patients after partial hepatic resection. Lastly, the hepatotoxic effects of hepatitis viruses and medications like acetaminophen and amoxicillin-clavulanate are more pronounced in older adults. Drug-induced liver injury will be discussed later. Refer to Table 86-3 and Figure 86-1 for information on patterns of drug injury and pathology findings, respectively.
 
 ![Table 86-3](hazzard8e_ch86_table-86-3_p1339.webp)

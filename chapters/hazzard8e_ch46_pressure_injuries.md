@@ -249,14 +249,19 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 
 > *FIGURE 46-1. (Continued)*
 
-**Figure 46-1 — stages of pressure injury** *(pp. 687–688; photographs above)*
+<!-- typed-figure: hazzard8e_ch46_figure46-1a.webp -->
+<!-- typed-figure: hazzard8e_ch46_figure46-1b.webp -->
+<!-- medicine-source-prose: *(pp. 687–688; photographs above)* -->
+**Figure 46-1 — stages of pressure injury**<a id="book-figure-46-1"></a>
 
-- **Stage 1** *(p. 687; photograph: Left medial knee)*: Intact skin with a localized area of nonblanchable erythema, which may appear differently in darkly pigmented skin. Presence of blanchable erythema or changes in sensation, temperature, or firmness may precede visual changes. Color changes do not include purple or maroon discoloration; these may indicate deep tissue pressure injury.
-- **Stage 2** *(p. 687; photograph: Left lateral heel)*: Partial-thickness loss of skin with exposed dermis. The wound bed is viable, pink or red, moist, and may also present as an intact or ruptured serum-filled blister. Adipose (fat) is not visible and deeper tissues are not visible. Granulation tissue, slough, and eschar are not present. These injuries commonly result from adverse microclimate and shear in the skin over the pelvis and shear in the heel. This stage should not be used to describe moisture-associated skin damage (MASD) including incontinence-associated dermatitis (IAD), intertriginous dermatitis (ITD), medical adhesive–related skin injury (MARSI), or traumatic wounds (skin tears, burns, abrasions).
-- **Stage 3** *(p. 687; photograph: Sacrum)*: Full-thickness loss of skin, in which adipose (fat) is visible in the ulcer and granulation tissue and epibole (rolled wound edges) are often present. Slough and/or eschar may be visible. The depth of tissue damage varies by anatomical location; areas of significant adiposity can develop deep wounds. Undermining and tunneling may occur. Fascia, muscle, tendon, ligament, cartilage, and/or bone are not exposed. If slough or eschar obscures the extent of tissue loss this is an unstageable pressure injury.
-- **Stage 4** *(p. 688; photograph: Sacrum)*: Full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone in the ulcer. Slough and/or eschar may be visible. Epibole (rolled edges), undermining, and/or tunneling often occur. Depth varies by anatomical location. If slough or eschar obscures the extent of tissue loss, this is an unstageable pressure injury.
-- **Unstageable** *(p. 688; photograph: Right greater trochanter)*: Full-thickness skin and tissue loss in which the extent of tissue damage within the ulcer cannot be confirmed because it is obscured by slough or eschar. If slough or eschar is removed, a stage 3 or stage 4 pressure injury will be revealed. <span id="topic46-instability" data-reader-metadata="exam"></span>Stable eschar (ie, dry, adherent, intact without erythema or fluctuance) on an ischemic limb or the heel(s) should not be removed.
-- **Deep tissue pressure injury** *(p. 688; photograph: Right lateral buttock)*: Intact or nonintact skin with localized area of persistent nonblanchable deep red, maroon, purple discoloration or epidermal separation revealing a dark wound bed or blood-filled blister. Pain and temperature change often precede skin color changes. Discoloration may appear differently in darkly pigmented skin. This injury results from intense and/or prolonged pressure and shear forces at the bone-muscle interface. The wound may evolve rapidly to reveal the actual extent of tissue injury or may resolve without tissue loss. If necrotic tissue, subcutaneous tissue, granulation tissue, fascia, muscle, or other underlying structures are visible, this indicates a full-thickness pressure injury (unstageable, stage 3 or stage 4). Do not use DTPI to describe vascular, traumatic, neuropathic, or dermatologic conditions.
+| PRESSURE INJURY STAGE | DEFINITION AND CLINICAL DESCRIPTION | PHOTOGRAPH |
+|---|---|---|
+| **Stage 1** *(p. 687; photograph: Left medial knee)*: | Intact skin with a localized area of nonblanchable erythema, which may appear differently in darkly pigmented skin. Presence of blanchable erythema or changes in sensation, temperature, or firmness may precede visual changes. Color changes do not include purple or maroon discoloration; these may indicate deep tissue pressure injury. | ![Left medial knee](chapters/hazzard8e_ch46_pressure-stage-1.webp) |
+| **Stage 2** *(p. 687; photograph: Left lateral heel)*: | Partial-thickness loss of skin with exposed dermis. The wound bed is viable, pink or red, moist, and may also present as an intact or ruptured serum-filled blister. Adipose (fat) is not visible and deeper tissues are not visible. Granulation tissue, slough, and eschar are not present. These injuries commonly result from adverse microclimate and shear in the skin over the pelvis and shear in the heel. This stage should not be used to describe moisture-associated skin damage (MASD) including incontinence-associated dermatitis (IAD), intertriginous dermatitis (ITD), medical adhesive–related skin injury (MARSI), or traumatic wounds (skin tears, burns, abrasions). | ![Left lateral heel](chapters/hazzard8e_ch46_pressure-stage-2.webp) |
+| **Stage 3** *(p. 687; photograph: Sacrum)*: | Full-thickness loss of skin, in which adipose (fat) is visible in the ulcer and granulation tissue and epibole (rolled wound edges) are often present. Slough and/or eschar may be visible. The depth of tissue damage varies by anatomical location; areas of significant adiposity can develop deep wounds. Undermining and tunneling may occur. Fascia, muscle, tendon, ligament, cartilage, and/or bone are not exposed. If slough or eschar obscures the extent of tissue loss this is an unstageable pressure injury. | ![Sacrum](chapters/hazzard8e_ch46_pressure-stage-3.webp) |
+| **Stage 4** *(p. 688; photograph: Sacrum)*: | Full-thickness skin and tissue loss with exposed or directly palpable fascia, muscle, tendon, ligament, cartilage, or bone in the ulcer. Slough and/or eschar may be visible. Epibole (rolled edges), undermining, and/or tunneling often occur. Depth varies by anatomical location. If slough or eschar obscures the extent of tissue loss, this is an unstageable pressure injury. | ![Sacrum](chapters/hazzard8e_ch46_pressure-stage-4.webp) |
+| **Unstageable** *(p. 688; photograph: Right greater trochanter)*: | Full-thickness skin and tissue loss in which the extent of tissue damage within the ulcer cannot be confirmed because it is obscured by slough or eschar. If slough or eschar is removed, a stage 3 or stage 4 pressure injury will be revealed. <span id="topic46-instability" data-reader-metadata="exam"></span>Stable eschar (ie, dry, adherent, intact without erythema or fluctuance) on an ischemic limb or the heel(s) should not be removed. | ![Right greater trochanter](chapters/hazzard8e_ch46_pressure-unstageable.webp) |
+| **Deep tissue pressure injury** *(p. 688; photograph: Right lateral buttock)*: | Intact or nonintact skin with localized area of persistent nonblanchable deep red, maroon, purple discoloration or epidermal separation revealing a dark wound bed or blood-filled blister. Pain and temperature change often precede skin color changes. Discoloration may appear differently in darkly pigmented skin. This injury results from intense and/or prolonged pressure and shear forces at the bone-muscle interface. The wound may evolve rapidly to reveal the actual extent of tissue injury or may resolve without tissue loss. If necrotic tissue, subcutaneous tissue, granulation tissue, fascia, muscle, or other underlying structures are visible, this indicates a full-thickness pressure injury (unstageable, stage 3 or stage 4). Do not use DTPI to describe vascular, traumatic, neuropathic, or dermatologic conditions. | ![Right lateral buttock](chapters/hazzard8e_ch46_pressure-deep-tissue.webp) |
 
 <p data-content-block="how-to-read"><strong>How to read the NPIAP pressure injury stages</strong></p>
 
@@ -294,6 +299,44 @@ The PUSH tool incorporates surface area measurements, exudate amount, and surfac
 ![Figure 46-3](hazzard8e_ch46_figure46-3.webp)
 
 > *FIGURE 46-3. National Pressure Injury Advisory Panel Pressure Ulcer Scale for Healing Tool. (© National Pressure Injury Advisory Panel.)*
+
+<!-- reading-only-table -->
+
+**PUSH Tool 3.0**
+
+Patient Name: ____________________<br>Patient ID#: __________<br>
+Ulcer Location: ____________________<br>Date: __________
+
+**DIRECTIONS:**
+
+Observe and measure the pressure ulcer. Categorize the ulcer with respect to surface area, exudate, and type of wound tissue. Record a subscore for each of these ulcer characteristics. Add the subscores to obtain the total score. A comparison of total scores measured over time provides an indication of the improvement or deterioration in pressure ulcer healing.
+
+<!-- typed-figure: hazzard8e_ch46_figure46-3.webp -->
+**Figure 46-3 — National Pressure Injury Advisory Panel Pressure Ulcer Scale for Healing Tool**<a id="book-figure-46-3"></a>
+
+| | | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **Length** | **0**<br>0 cm² | **1**<br>&lt; 0.3 cm² | **2**<br>0.3–0.6 cm² | **3**<br>0.7–1.0 cm² | **4**<br>1.1–2.0 cm² | **5**<br>2.1–3.0 cm² | |
+| **× Width** | | **6**<br>3.1–4.0 cm² | **7**<br>4.1–8.0 cm² | **8**<br>8.1–12.0 cm² | **9**<br>12.1–24.0 cm² | **10**<br>&gt; 24 cm² | **Subscore** |
+| **Exudate Amount** | **0**<br>None | **1**<br>Light | **2**<br>Moderate | **3**<br>Heavy | | | **Subscore** |
+| **Tissue Type** | **0**<br>Closed | **1**<br>Epithelial Tissue | **2**<br>Granulation Tissue | **3**<br>Slough | **4**<br>Necrotic Tissue | | **Subscore** |
+| | | | | | | | **Total Score** |
+
+**Length × Width:** Measure the greatest length (head to toe) and the greatest width (side to side) using a centimeter ruler. Multiply these two measurements (length × width) to obtain an estimate of surface area in square centimeters (cm²). Caveat: Do not guess! Always use a centimeter ruler and always use the same method each time the ulcer is measured.
+
+**Exudate Amount:** Estimate the amount of exudate (drainage) present after removal of the dressing and before applying any topical agent to the ulcer. Estimate the exudate (drainage) as none, light, moderate, or heavy.
+
+**Tissue Type:** This refers to the types of tissue that are present in the wound (ulcer) bed. Score as a "4" if there is any necrotic tissue present. Score as a "3" if there is any amount of slough present and necrotic tissue is absent. Score as a "2" if the wound is clean and contains granulation tissue. A superficial wound that is reepithelializing is scored as a "1." When the wound is closed, score as a "0."
+
+- **4 - Necrotic Tissue (Eschar):** black, brown, or tan tissue that adheres firmly to the wound bed or ulcer edges and may be either firmer or softer than surrounding skin.
+- **3 - Slough:** yellow or white tissue that adheres to the ulcer bed in strings or thick clumps, or is mucinous.
+- **2 - Granulation Tissue:** pink or beefy red tissue with a shiny, moist, granular appearance.
+- **1 - Epithelial Tissue:** for superficial ulcers, new pink or shiny tissue (skin) that grows in from the edges or as islands on the ulcer surface.
+- **0 - Closed/Resurfaced:** the wound is completely covered with epithelium (new skin).
+
+Version 3.0: 9/15/98<br>©National Pressure Ulcer Advisory Panel
+
+<!-- /reading-only-table -->
 
 <p data-content-block="how-to-read"><strong>How to read the PUSH tool</strong></p>
 

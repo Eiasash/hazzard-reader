@@ -337,7 +337,7 @@ document.addEventListener('keydown',e=>{
   }
 });
 const bottomSlot=$('#bottomSlot');
-bottomSlot.append(appTabs);document.body.append(bottomSlot,markBar,undoToast);
+bottomSlot.append(appTabs);document.body.append(bottomSlot,markBar);
 {let lastTabsH=0;new ResizeObserver(()=>{const zoomFactor=parseFloat(getComputedStyle(document.documentElement).zoom)||1;const height=Math.round(bottomSlot.getBoundingClientRect().height/zoomFactor);if(height&&height!==lastTabsH){lastTabsH=height;document.documentElement.style.setProperty('--tabs-height',height+'px');}}).observe(bottomSlot,{box:'border-box'});}
 const savedTick=document.createElement('div');savedTick.id='savedTick';savedTick.setAttribute('role','status');savedTick.hidden=true;document.body.append(savedTick);
 function showSaved(){savedTick.textContent='✓ Saved';savedTick.hidden=false;HazzardTransient.arm('#savedTick',()=>savedTick.hidden=true)}
@@ -2853,7 +2853,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(currentMode!=='questions'&&readingPage)media.reopenSavedTable(copy,{chapter:routeChapter});
    }else if(launchParams.has('printedTable')){
      const table=media?.tableById(copy,launchParams.get('printedTable'));
-     if(table?.matches('img')&&!media?.zoom.open)media?.openZoom(table);
+     if(table?.matches('table')&&!media?.dialog?.open)media.showTable(table);
    }else if(launchParams.has('table')){const table=media.readingTables(copy)[Number(launchParams.get('table'))];if(table&&!media?.dialog?.open)media.showTable(table);}
   else if(media?.dialog?.open)media.dialog.close();
   if(afterReturn){const run=afterReturn;afterReturn=null;run();}

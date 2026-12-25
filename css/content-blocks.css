@@ -34,18 +34,18 @@
    The floor keeps a 13 px paragraph's citations above 10 px. Source lists keep caption type. */
 html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   #mcqViewport .mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) {
-  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former,thead th *) {
+  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former,thead th *,.reading-table-subject *) {
     font-size:var(--citation-size)!important;vertical-align:baseline;
     & :is(a,bdi,small,sup,span) {font-size:inherit!important;vertical-align:baseline}
   }
   & .inline-cite-group {line-height:inherit}
-  & .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]) {
+  & .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]):not(.reading-table-subject *) {
     white-space:normal!important;
     &:not(:has(a[href*="#p"])) {font-size:var(--figure-citation-size)!important}
   }
   & :is(p,li,td,th,dd,dt,blockquote,figcaption,h2,h3,h4,.inline-cite-group)
     a:is([href*="#book-table-"],[href*="#book-figure-"]):not([data-standalone-link],[role=button],:has(img),
-      :is(nav,.rows,.clinical-sources,.study-question-row,.memory-aid-source,cite) a) {
+      :is(nav,.rows,.clinical-sources,.study-question-row,.memory-aid-source,.reading-table-subject,cite) a) {
     font-size:var(--figure-citation-size)!important;white-space:normal!important;
   }
 }
@@ -190,11 +190,16 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   &[open] > summary::after {content:"−"}
 }
 #copy .print-note {
-  display:inline-block;position:relative;vertical-align:super;
-  font:700 9px/1 var(--ui);background:none;border:0;color:var(--blue);
-  min-height:0;min-width:0;padding:0 2px;cursor:pointer;
+  --control-hit-height:0px;
+  display:inline-block;position:relative;vertical-align:baseline;
+  inline-size:9px;block-size:1px;padding:0;border:0;background:none;
+  font:0/0 var(--ui);overflow:visible;cursor:pointer;
 }
-#copy .print-note::after {content:"";position:absolute;inset:-8px}
+#copy .print-note::before {
+  content:"";position:absolute;inset-inline-start:2.5px;inset-block-end:7px;
+  inline-size:4px;block-size:4px;border-radius:50%;background:var(--blue);
+}
+#copy .print-note::after {content:"";position:absolute;inset:-16px -7px -4px}
 #copy .reading-practice-chapter {
   display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin:34px 0 14px;
   border-radius:var(--radius);background:var(--next);font:700 13px/19px var(--ui);color:var(--title);
@@ -236,7 +241,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
     font:700 var(--small-size)/var(--small-line) var(--reading);
-    & :is(strong,b,em,a,p,span):not([data-marked]) {font:inherit;color:inherit}
+    & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
   & .table-actions {float:inline-end;display:flex;margin:-4px 0 -16px;margin-inline-start:8px;gap:0}
   & .table-actions button {
@@ -269,13 +274,16 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & :is(td,th) + :is(td,th) {border-inline-start:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child > * {border-block-end:0}
   & tbody tr:nth-child(even) {background:var(--stripe)}
+  & tfoot tr:not(:has(> :is(td,th):not([hidden]))) {display:none}
   & :is(thead th,.row-band) {
     background:var(--table-head);color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);vertical-align:middle;
   }
   & .row-name {font-weight:700}
   & :is(.reading-heading-piece,.reading-quantity) {white-space:nowrap}
-  & [data-table-heading-copy],&[data-omit-head] thead {display:none!important}
+  & [data-table-heading-copy]:not([data-mark-key],[data-marked],:has([data-mark-key],[data-marked]),.reading-revealed-target),
+  &[data-omit-head] thead {display:none!important}
   & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
+  & :is(td,th) img {max-inline-size:100%;height:auto}
   & :is(td,th) :is(ul,ol) {padding-inline-start:18px;margin:0}
   & :is(td,th) li+li {margin-block-start:5px}
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
@@ -299,6 +307,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr > :is([colspan]:not([colspan='1']),[data-wide-detail],.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
   & tr > :is(td,th) {border-block-end:0}
   & tr > :has(> .cell-value) {border-block-start:1px solid var(--grid-line)}
+  & [data-field-break] {padding-block-start:8px;margin-block-start:8px;border-block-start:1px solid var(--grid-line)}
+  & span[data-field-break] {display:block;margin-block:8px;padding:0;block-size:0}
   & tr > [data-empty-detail] {display:none}
   & :is(.row-name,.row-band),& tr[data-row-name]::before {
     border-inline:0;border-block-end:0;padding:7px 8px;
@@ -315,6 +325,9 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   }
 }
 :is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards,[data-key-number-grid]) tr > :first-child {inline-size:33.333%}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-value>.row-band {display:block}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-image-alias {display:inline-block;inline-size:0;overflow:hidden}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}
 #tableViewer .table-scroll {padding-inline:12px}
 #copy .reading-guidance-link {

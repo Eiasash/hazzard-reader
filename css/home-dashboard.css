@@ -1,11 +1,12 @@
 /* Home and Progress share the same progress card. */
 body #desk.page {
+  --home-card-inset:15px;
   padding-block-start:calc(var(--active-header-height,var(--header-row,46px)) + var(--vv-top,0px) + 10px);
   color:var(--ink);background:var(--page);font-family:var(--ui)
 }
 body #desk .dashboard-resume {
   box-sizing:border-box;position:relative;flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
-  gap:0 10px;min-block-size:44px;margin:0;padding:12px var(--row-pad-inline);border:1px solid var(--line);
+  gap:0 10px;min-block-size:44px;margin:0;padding:12px var(--home-card-inset);border:1px solid var(--line);
   border-radius:var(--radius);background:var(--surface);color:var(--ink);text-decoration:none
 }
 #desk .dashboard-resume .eyebrow {grid-column:1;margin:0;letter-spacing:0;font:400 var(--type-small)/1.35 var(--ui);color:var(--muted)}
@@ -60,7 +61,7 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 #desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 
 #desk #homeRecent {padding-block-start:12px;overflow:hidden}
-#desk #homeRecent h2 {margin:0 var(--row-pad-inline) 4px}
+#desk #homeRecent h2 {margin:0 var(--home-card-inset) 4px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent li:nth-child(even) {background:var(--stripe)}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:44px;font:700 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);text-decoration:none}
@@ -69,7 +70,7 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 }
 :is(#desk,#statsViewport) .home-progress-card {flex:none;display:flex;flex-direction:column}
 #statsViewport .home-progress-title {display:none}
-#desk .home-progress-title {margin:4px 8px 10px}
+#desk .home-progress-title {margin:4px calc(var(--home-card-inset) - var(--s1)) 10px}
 #desk .home-coverage {gap:6px;padding-inline:4px}
 #desk .home-ring {inline-size:74px;white-space:normal}
 #desk .home-bar {gap:2px 4px}
