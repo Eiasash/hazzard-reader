@@ -425,9 +425,8 @@ function placeExamQuestions(copy,exam){
     question.append(summary,...nodes);
     // Keep the original support text and mark units, but reveal it only with the key.
     const key=question.querySelector('.read-exam-key-reveal');
-    if(key)for(const note of question.querySelectorAll(':scope > .note')){
-      if(/^Book:/i.test(note.textContent.trim()))key.append(note);
-    }
+    // Retain the order of spelling notes and support for search and saved places.
+    if(key)while(key.nextElementSibling)key.append(key.nextElementSibling);
     if(i===0)question.append(source);
     (lastAtPage.get(anchor)||anchor).after(question);
     lastAtPage.set(anchor,question);
