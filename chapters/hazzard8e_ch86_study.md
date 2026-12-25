@@ -51,7 +51,7 @@ Treatment targets patients with NASH fibrosis. **Weight loss exceeding 10%** imp
 
 Simple NAFLD usually stays benign, whereas NASH can progress to cirrhosis, portal hypertension, liver failure, and **hepatocellular carcinoma (HCC)**. HCC occasionally arises even in noncirrhotic NASH, and NASH cirrhosis has become a major liver-transplant indication.
 
-> Current practice (not the book): NAFLD and NASH are now termed metabolic dysfunction-associated steatotic liver disease (MASLD) and steatohepatitis (MASH). MASLD with higher alcohol intake is termed metabolic dysfunction and alcohol-associated liver disease (MetALD). Statins are safe in MASLD, including compensated cirrhosis, and cut cardiovascular risk. <span class="study-source-link">— Harrison 22e, pp. 2700, 2702, 2707</span>
+The new names are metabolic dysfunction-associated steatotic liver disease (MASLD) for NAFLD, steatohepatitis (MASH) for NASH, and MetALD when alcohol intake is also raised<span class="study-source-link"> (Harrison 22e, p. 2700, 2025)</span>. Statins are safe in all of them short of decompensated cirrhosis, so do not withhold them for a fatty liver<span class="study-source-link"> (Harrison 22e, p. 2707, 2025)</span>.
 
 ### Alcohol-associated liver disease and alcohol use disorder
 
@@ -86,9 +86,9 @@ Hepatitis B virus (HBV) is a parenterally transmitted deoxyribonucleic acid (DNA
 
 Before chemotherapy or long-term immunosuppression, test for HBsAg and anti-HBc (with anti-HBs) to gauge HBV reactivation risk. Preemptive antiviral prophylaxis is **recommended for anyone with detectable HBsAg**, and for HBsAg-negative, anti-HBc-positive patients starting B cell–depleting therapy or stem cell transplantation. Other HBsAg-negative, anti-HBc-positive patients are usually monitored closely instead.
 
-Because vaccine seroconversion declines with age, older adults may require an **additional HBV vaccine dose**. Specialist care relies on quantitative HBV DNA to guide antiviral therapy (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
+Because vaccine seroconversion declines with age, older adults may require an **additional HBV vaccine dose**. Specialist care relies on quantitative HBV DNA to guide antiviral therapy (<a href="?chapter=86#book-table-86-4">Table 86-4</a>). With kidney or bone disease, tenofovir alafenamide is preferred over tenofovir disoproxil<span class="study-source-link"> (Harrison 22e, p. 2683, 2025)</span>.
 
-> Current practice (not the book): First-line chronic HBV and prophylaxis options are entecavir, tenofovir disoproxil fumarate (TDF), and tenofovir alafenamide (TAF). Prefer TAF in renal or bone disease. Adefovir and telbivudine are no longer recommended. <span class="study-source-link">— AGA HBV reactivation guideline, 2025; HBV reactivation guidelines review, 2025 (PMC12651630)</span>
+> Current practice (not the book): Exam: for hepatitis B, entecavir or adefovir is safe at any age. Now: entecavir or tenofovir; adefovir is no longer a first-line drug. <span class="study-source-link">— Harrison 22e, p. 2678, 2025; HBV reactivation guidelines review, 2025</span>
 
 ### Hepatitis C
 
@@ -163,9 +163,7 @@ Older patients present with pruritus, high alkaline phosphatase, and later hyper
 
 Cirrhosis simultaneously impairs hepatic perfusion, metabolism, and bile secretion. Patients surviving past age 70 often face **frailty, sarcopenia, and fatigue**. Coexisting kidney impairment or chronic obstructive pulmonary disease (COPD) makes decompensation harder to manage. Portal resistance initially stays silent with varices, splenomegaly, and thrombocytopenia before ascites or portal hypertensive hydrothorax triggers clinical decompensation.
 
-Subsequent decompensating events include hepatic encephalopathy (HE), variceal hemorrhage, and bleeding from portal hypertensive gastropathy. Care starts with a **frank discussion of prognosis and goals** while halting ongoing alcohol or metabolic injury. Advancing cirrhosis also erodes muscle mass.
-
-> Current practice (not the book): Assess sarcopenia in cirrhosis, because it strongly predicts death and complications. Prevent it by avoiding prolonged fasting, with three to five meals a day and a late-evening snack — European Society for Clinical Nutrition and Metabolism (ESPEN) liver disease guideline, 2019.
+Subsequent decompensating events include hepatic encephalopathy (HE), variceal hemorrhage, and bleeding from portal hypertensive gastropathy. Care starts with a **frank discussion of prognosis and goals** while halting ongoing alcohol or metabolic injury. Advancing cirrhosis also erodes muscle mass, so look for sarcopenia and avoid long fasting, with three to five meals a day and a late-evening snack<span class="study-source-link"> (ESPEN, 2019)</span>.
 
 ### Managing ascites and hepatic encephalopathy
 
@@ -185,11 +183,9 @@ Frail patients with recurrent ascites or HE may eventually require skilled nursi
 
 ### Hepatocellular carcinoma
 
-In Western Europe and North America, HCC typically arises in cirrhotic older adults, tying prognosis to hepatic reserve. While calling it controversial, Hazzard recommends **semiannual (every 6 months) liver ultrasound plus serum alpha-fetoprotein (AFP)** surveillance until clinical judgment suggests it lacks utility. Suspicious lesions require dedicated diagnostic staging separate from surveillance screening.
+In Western Europe and North America, HCC typically arises in cirrhotic older adults, tying prognosis to hepatic reserve. While calling it controversial, Hazzard recommends **semiannual (every 6 months) liver ultrasound plus serum alpha-fetoprotein (AFP)** surveillance until clinical judgment suggests it lacks utility. Survey high-risk hepatitis B carriers even without cirrhosis, but not patients with Child–Pugh class C cirrhosis who are not transplant candidates<span class="study-source-link"> (AASLD, 2023)</span>; suspicious lesions require dedicated diagnostic staging separate from surveillance screening.
 
 **Age alone does not preclude HCC therapy.** Resection, transplantation, radiofrequency ablation (RFA), transarterial chemoembolization (TACE), yttrium-90 radioembolization, and systemic therapy appear to carry morbidity and mortality similar to those in younger patients. Carefully balance tumor control against liver failure in well-selected older adults.
-
-> Current practice (not the book): HCC surveillance excludes Child–Pugh class C non-transplant candidates and includes high-risk noncirrhotic HBV carriers. First-line unresectable therapy uses atezolizumab plus bevacizumab (after endoscopic variceal screening) or durvalumab plus tremelimumab. <span class="study-source-link">— AASLD hepatocellular carcinoma practice guidance, 2023</span>
 
 ### Cholangiocarcinoma and gallbladder cancer
 
@@ -283,11 +279,11 @@ Severity ranges from mild (no organ failure) to moderate (transient failure) and
 
 ### Management of acute pancreatitis
 
-Hazzard advises bowel rest, IV fluids (when given within the first 72 hours of presentation, they can improve outcomes), and analgesia. In gallstone pancreatitis, reserve **urgent ERCP with sphincterotomy and stone extraction** for cholangitis or biliary obstruction. Do not perform urgent ERCP in routine uncomplicated disease. Provide a brief inpatient AUD intervention and addiction referral for alcohol-related AP.
+Hazzard advises bowel rest, IV fluids (when given within the first 72 hours of presentation, they can improve outcomes), and analgesia. Use lactated Ringer's solution (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg/h) and reassess volume often<span class="study-source-link"> (ACG, 2024; Harrison 22e, p. 2747, 2025)</span>. In gallstone pancreatitis, reserve **urgent ERCP with sphincterotomy and stone extraction** for cholangitis or biliary obstruction, not for routine uncomplicated disease. Provide a brief inpatient AUD intervention and addiction referral for alcohol-related AP.
 
-> Current practice (not the book): Use lactated Ringer's resuscitation (10 mL/kg bolus if hypovolemic, then 1.5 mL/kg/h) with volume reassessment. Start low-fat oral feeding within 24–48 hours in mild acute pancreatitis. <span class="study-source-link">— ACG acute pancreatitis guideline, 2024; Harrison 22e, pp. 2747, 2749</span>
+> Current practice (not the book): Exam: in mild acute pancreatitis, bowel rest with IV fluids and pain control. Now: no fixed bowel rest; a low-fat solid diet early, as soon as the patient can eat. <span class="study-source-link">— ACG, 2024; Harrison 22e, pp. 2746, 2749, 2025</span>
 
-> Current practice (not the book): Perform cholecystectomy before discharge for mild biliary pancreatitis. In stable pancreatic necrosis, delay intervention so collections mature rather than applying mild-disease timing to severe pancreatitis. <span class="study-source-link">— ACG acute pancreatitis guideline, 2024; Harrison 22e, p. 2750</span>
+> Current practice (not the book): Exam: in severe gallstone pancreatitis, remove the gallbladder during the same admission. Now: same admission only in mild disease; in necrotizing disease, wait until the collections mature. <span class="study-source-link">— ACG, 2024; Harrison 22e, p. 2750, 2025</span>
 
 Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Prophylactic antibiotics are not indicated** for predicted severe AP or sterile necrosis. CT-proven infected necrosis warrants pancreatic-penetrating antibiotics like imipenem, diagnostic aspiration, and drainage or debridement. Pseudocysts occur in ~10% of cases and are drained (endoscopic cystogastrostomy, interventional radiology, or surgery) only if symptomatic.
 
@@ -318,8 +314,6 @@ Manage the classic triad of **pain, malabsorption, and diabetes** with pancreati
 Pancreatic adenocarcinoma carries a dismal prognosis, with little progress in mortality over recent decades. Roughly 87% are diagnosed over age 55 (median age 72), with 5% overall 5-year survival. Genetically, 85% carry activating *K-ras* (*KRAS*) mutations and 95% have inactivated *p16* tumor suppressors. Because **more than 70% arise in the pancreatic head**, obstructive jaundice, gastric outlet obstruction, and pain are common.
 
 Only **~15% lack vascular invasion or distant metastases** at diagnosis and qualify for resection, achieving ~20% 5-year survival. Staging with CT and EUS is therefore essential. Evaluate pancreatic neuroendocrine tumors with EUS and FNA, resecting appropriate lesions. Multiple endocrine neoplasia type 1 (MEN-1) is the exception, because its pancreatic lesions are often multifocal.
-
-> Current practice (not the book): About 500,000 people are diagnosed worldwide each year, and 90%–95% of tumors carry KRAS mutations. International consensus reserves annual MRI/MRCP or EUS surveillance for selected high-risk familial or germline-mutation cohorts. <span class="study-source-link">— Harrison 22e, pp. 671–672; CAPS pancreatic cancer surveillance consensus, 2020</span>
 
 ### Pancreatic cysts
 
