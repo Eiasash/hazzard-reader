@@ -1,13 +1,12 @@
-/* Exam date (js/study-plan.js), the only rules for it: the calendar button, the label, the typed date and Clear on one
-   row; what it is for, the days left and Save below. The card and the text roles are those of every settings group. */
+/* Exam date (js/study-plan.js), the only rules for it: the title above the calendar button, typed date and Clear; what it is for, the days left and Save below. The card and the text roles are those of every settings group. */
 body #panel [data-pane=tools] .settings-exam-date {display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
 .settings-exam-date .exam-date-calendar {position:relative;flex:none;inline-size:44px;block-size:44px;margin-inline:calc(-1*var(--row-pad-inline)) calc(var(--row-pad-inline) - 28px)}
-body #panel [data-pane=tools] .settings-exam-date>label {margin:0}
+body #panel [data-pane=tools] .settings-exam-date>label {flex:0 0 100%;order:-1;margin:0 0 6px;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
 #examDatePicker {position:absolute;inset:0;inline-size:100%;block-size:100%;margin:0;padding:0;border:0;opacity:0;pointer-events:none}
 body #panel #examDatePick {display:flex;align-items:center;inline-size:44px;block-size:44px;padding:0 0 0 var(--row-pad-inline)}
 body #panel #examDateInput {
   flex:1 1 7em;box-sizing:border-box;min-inline-size:7em;max-inline-size:12em;min-block-size:44px;margin:0;padding:6px 10px;
-  border:1px solid var(--control);border-radius:8px;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.5 var(--ui);
+  border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui);
 }
 body #panel .settings-exam-date>:is(.exam-date-purpose,#examDateNote) {flex:0 0 100%;order:1;margin:0;color:var(--muted)}
 body #panel .settings-exam-date:not(.settings-active-section)>.exam-date-purpose,#examDateNote:empty {display:none}

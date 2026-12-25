@@ -1,48 +1,53 @@
-/* One scale for the reader and its standalone pages, including text-size preferences. */
-:root{
-  --primary-blue:#11639d;--primary-text:#fff;
+/* Shared palette and typography for the reader and its standalone pages. */
+:root {  --page: #fafaf8; --surface: #fff; --title: #0b4467; --blue: #08669c;
+  --text: #171c1f; --muted: #45535c; --line: #d9e3e6; --outline: #cddade; --grid-line: #b8cbd4;
+  --tab-strip: #eff6fa; --tab-open: #fff; --pill: #08669c; --pill-text: #fff;
+  --pale: #eff6fa; --next: #dcebf4; --table-head: #e9f3f8; --stripe: #f3f7f8;
+  --amber-bg: #fff7e3; --amber: #714c09; --right-bg: #e1f2e7; --right: #17633d;
+  --wrong-bg: #fbe9e8; --wrong: #992f2d; --on-status: #fff;
+  --page-size: 15px; --page-line: 23px; --table-size: 13.5px; --table-line: 19px;
+  --column-size: 15px; --column-line: 19px; --chapter-size: 22px; --chapter-line: 28px;
+  --section-size: 21px; --section-line: 28px; --small-size: 19px; --small-line: 25px;
+  --heading-gap: 16px; --row-title-size: 17px; --row-title-line: 23px;
+  --gutter: 18px; --line-width: 1px; --radius: 8px;
+}
+:root[data-theme=dark] {  --page: #101417; --surface: #171f24; --title: #b9dced; --blue: #9acbf0;
+  --text: #eef1f2; --muted: #bac6cc; --line: #2a363d; --outline: #384951; --grid-line: #455b66;
+  --tab-strip: #18242c; --tab-open: #30434f; --pill: #2075a4; --pill-text: #fff;
+  --pale: #192933; --next: #234559; --table-head: #20333e; --stripe: #172127;
+  --amber-bg: #2e2619; --amber: #f2d391; --right-bg: #183429; --right: #a3dfbb;
+  --wrong-bg: #372224; --wrong: #ffb9b4; --on-status: #181d20;
+  color-scheme: dark;
+}
+:root[data-text-size=medium] {  --page-size: 17px; --page-line: 26px; --table-size: 14.5px; --table-line: 20px;
+  --column-size: 15.5px; --column-line: 20px; --chapter-size: 23px; --chapter-line: 29px;
+  --section-size: 22.5px; --section-line: 30px; --small-size: 20.5px; --small-line: 27px;
+  --row-title-size: 18px; --row-title-line: 24px;
+}
+:root[data-text-size=large] {  --page-size: 19.5px; --page-line: 29.5px; --table-size: 16px; --table-line: 22px;
+  --column-size: 17px; --column-line: 22px; --chapter-size: 24px; --chapter-line: 30px;
+  --section-size: 24.5px; --section-line: 32px; --small-size: 22.5px; --small-line: 29px;
+  --row-title-size: 19px; --row-title-line: 25px;
+}
+:root {
   color-scheme:light;
-  --ui:"Noto Sans","Noto Sans Hebrew",Inter,Heebo,system-ui,sans-serif; --reading:var(--ui);
-  --page:#fafaf8; --surface:#ffffff; --soft:#eef0f1; --ink:#11191f; --muted:#404c55;
-  --accent:#08669c; --accent-soft:#dcebf5; --action-fill:#7990a0; --on-accent:var(--ink); --rule:#7c8892; --control:#667580;
-  --panel-edge:#7c8892;
-  --secondary-weight:400;
+  --ui:"Noto Sans","Noto Sans Hebrew",Inter,Heebo,system-ui,sans-serif;
+  --reading:var(--ui);
+  --ink:var(--text); --accent:var(--blue); --accent-soft:var(--pale);
+  --soft:var(--stripe); --rule:var(--line); --control:var(--outline);
+  --panel-edge:var(--line); --action-fill:var(--next); --on-accent:var(--title);
+  --primary-blue:var(--next); --primary-text:var(--title);
+  --mcq-right:var(--right); --mcq-right-bg:var(--right-bg);
+  --mcq-wrong:var(--wrong); --mcq-wrong-bg:var(--wrong-bg);
   --fs:1;
-  --type-small:calc(.8125rem * var(--fs)); --type-label:var(--type-small);
-  --type-body:calc(1rem * var(--fs)); --type-control:var(--type-body);
-  --type-heading:calc(1.1875rem * var(--fs,1)); --type-subhead:var(--type-heading);
-  --type-title:calc(1.5rem * var(--fs,1)); --chrome:var(--type-small); --chrome-strong:var(--type-body);
-  --radius:12px; --row-min:48px; --tap-min:44px; --gutter:clamp(16px,4vw,24px);
-  --mcq-right:#235b35; --mcq-right-bg:#e3f0df; --mcq-wrong:#9b352e; --mcq-wrong-bg:#fae5e0;
+  --type-small:13px; --type-label:13px;
+  --type-body:var(--page-size); --type-control:var(--page-size);
+  --type-heading:var(--section-size); --type-subhead:var(--small-size);
+  --type-title:var(--chapter-size); --chrome:var(--type-small); --chrome-strong:var(--type-body);
+  --row-min:48px; --tap-min:44px; --prose-gap:14px;
 }
-:root[data-theme=dark]{
-  --primary-blue:#256ba5;
-  color-scheme:dark;
-  --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
-  --accent:#83b6ec; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;
-  --panel-edge:#78848d;
-  --secondary-weight:600;
-  --mcq-right:#b7e8bd; --mcq-right-bg:#223c2b; --mcq-wrong:#ffb9b0; --mcq-wrong-bg:#492b2e;
-}
-@media(prefers-color-scheme:dark){
-  :root:not([data-theme]){
-  color-scheme:dark;
-  --page:#07090c; --surface:#2c2e30; --soft:#222426; --ink:#ffffff; --muted:#d8dee4;
-  --accent:#83b6ec; --accent-soft:#1c2a37; --action-fill:#203e58; --on-accent:var(--ink); --rule:#78848d; --control:#8c98a1;
-  --panel-edge:#78848d;
-  --secondary-weight:600;
-  }
-}
-
 :root[data-text-size=medium]{--fs:1.125}
 :root[data-text-size=large]{--fs:1.25}
-@media (width < 700px) {
-  :root {--fs:.8125}
-  :root[data-text-size=medium]{--fs:.9375}
-  :root[data-text-size=large]{--fs:1.125;--reading-leading:1.5;--reading-gutter:16px}
-}
-body,input,select,textarea,button,table{font-family:var(--ui)}
-/* No pull-to-refresh: an accidental pull never reloads a question set or wipes a note being typed. */
-html,body{overscroll-behavior-y:none}
-
-:root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif;--reading:var(--ui)}
+:root[data-font=inter] {--ui:Inter,Heebo,"Noto Sans","Noto Sans Hebrew",system-ui,sans-serif}
+body,input,select,textarea,button,table {font-family:var(--ui)}
+html,body {overscroll-behavior-y:none}

@@ -455,9 +455,7 @@ window.HazzardSections = (() => {
     list.before(picker);
 
     const reader = document.getElementById('reader');
-    const edge=document.createElement('button');
-    edge.id='edgeSections';edge.type='button';edge.innerHTML=HazzardIcon('list')+'<span>Sections</span>';
-    edge.dataset.panel='contents';edge.setAttribute('aria-controls','panel');
+    const edge=document.getElementById('edgeSectionsTemplate').content.firstElementChild.cloneNode(true);
     document.getElementById('readerActions').prepend(edge);
     const disposers=[()=>edge.remove()];
     // A separate strip occupies its own space only after the main chapter header scrolls away.

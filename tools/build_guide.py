@@ -170,7 +170,7 @@ def steps(page, url):
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
     yield ('Start Today',
-           'Today brings 15 new questions, mixed from past exams and practice, and the reviews that are due: up to 15, or 30 when some are overdue. Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Overdue reviews to start with the oldest. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
+           'Today brings 15 new questions, mixed from past exams and practice, and the reviews that are due: up to 15, or 30 when some are overdue. Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Overdue reviews to start with the oldest. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. Each row shows the number of questions it starts.',
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
@@ -285,19 +285,18 @@ def steps(page, url):
            310, [(page.locator('#chapterHeader .chapter-switch a',has_text='Summary').first,'above')])
 
     go('?chapter=75s&focus=full')
-    practice=control('#copy details.study-current-practice')
+    practice=control('#copy .study-current-practice')
     practice.wait_for()
     centre(practice)
-    assert practice.evaluate('e=>e.open')
     yield ('See what has changed since the book',
            'The book is what the exam asks. Where practice has moved on, a yellow Current practice box gives both. Exam is the answer the exam expects. Now is what is done today.',
-           (70,150), [(practice.locator('summary').first,'above-right')])
+           (70,150), [(practice.locator('.hook-heading').first,'above-right')])
 
     go('?chapter=58s&focus=revision')
     frame=control('#study-key-numbers .reading-table-frame')
-    centre(frame.locator('summary').first)
+    centre(frame.locator('.reading-table-subject').first)
     yield ('Open a table',
-           'Tables with up to six rows open automatically. Tap the title to open or close a table. Full screen enlarges it. The bookmark saves it in Notebook. Where you see How to read, tap it for a short explanation.',
+           'Tables start open. Longer ones show six rows. Tap Show all rows to read the rest. Full screen enlarges the table. The bookmark saves it in Notebook. Tap How to read for a short explanation.',
            313, [(frame.locator('.open-table').first,'left')])
 
     go('?chapter=59s&focus=full&chapterTop=1')
@@ -311,7 +310,7 @@ def steps(page, url):
     control('#copy .open-printed-table:visible').click()
     page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
     yield ('Enlarge a printed table',
-           'Tap Printed page beside a text table, or Full screen for a photograph. Use Next and Prev for extra pages. Tap Actual size to enlarge and Fit to see the whole page. Figures and question pictures open the same way with a tap. Turn the phone sideways for more room.',
+           'Tap Printed page under a text table, or Full screen for a photograph. Use Next and Prev for extra pages. Tap Actual size to enlarge and Fit to see the whole page. Figures and question pictures open the same way with a tap. Turn the phone sideways for more room.',
            366, [(control('#imageZoom .zoom-actual'),'below-right')])
 
     go('?chapter=50', 1500)
@@ -335,7 +334,7 @@ def steps(page, url):
     marked = control('#copy :is([data-marked],[data-range]):visible')
     page.locator('#highlightEditor').wait_for()
     yield ('Highlight a passage',
-           'Hold a word, drag across the passage and lift your finger. Tap the highlight to add a note or remove it. Tap More to change the colour, underline or number the mark.',
+           'Hold a word, drag across the passage and lift your finger. Tap the highlight to add a note or remove it. Pick a colour or underline from the highlight bar. Tap More to number the mark.',
            (38,HEIGHT), [marked])
 
     go('?tab=notebook')
@@ -428,7 +427,7 @@ def webp(png, crop_height, top, boxes):
 PAGE = '''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Learn how to study chapters, answer exam questions, review flashcards and back up your Hazzard Reader notebook.">
 <title>Reader guide \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
@@ -437,19 +436,15 @@ PAGE = '''<!doctype html>
 <link rel="stylesheet" href="css/reader-fonts.css">
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:var(--page);color:var(--ink);font:400 var(--type-body)/1.55 var(--ui)}
-main{max-width:500px;margin:0 auto;padding:18px 16px calc(3.75rem + env(safe-area-inset-bottom))}
+body{margin:0;background:var(--page);color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui)}
+main{max-width:500px;margin:0 auto;padding:var(--heading-gap) max(var(--gutter),env(safe-area-inset-right)) calc(3.75rem + env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-left))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}
 section{margin:0 0 28px}
-h2{margin:0 0 8px;font:600 var(--type-heading)/1.3 var(--ui)}
-figure{position:relative;margin:0 0 8px;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--surface)}
+h2{margin:0 0 8px;color:var(--title);font:700 var(--section-size)/var(--section-line) var(--ui)}
+figure{position:relative;margin:0 0 8px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
  :root[data-theme=dark] .guide-light,:root:not([data-theme=dark]) .guide-dark{display:none}
- section[id] {scroll-margin-block-start:76px}
- #guideSectionsButton {min-height:44px;color:var(--accent);background:transparent;border:0;font:600 var(--type-label)/1.2 var(--ui)}
-  #chapterHeader {display:flex;align-items:center;justify-content:space-between;gap:6px;padding-inline-end:10px}
-  .reader-standalone #chapterHeader .nav-page-title {position:static;flex:1;height:auto}
-  .reader-standalone #chapterHeader h1 {font-size:var(--type-control)}
+ section[id] {scroll-margin-block-start:calc(62px + env(safe-area-inset-top,0px))}
 </style>
 <link rel="stylesheet" href="css/reader-theme.css">
 <link rel="stylesheet" href="css/reader-chrome.css">
@@ -463,14 +458,18 @@ img{display:block;width:100%;height:auto}
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>
 <ol hidden id="guideSectionsList" class="section-picker-list sheet-list">%(contents)s</ol>
-<div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
-<a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
-<a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
-<a href="./?practice=1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
-<a href="./?tab=settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
-</nav></div>
+%(navigation)s
 </body></html>
 '''
+
+
+def navigation():
+    # Use the app's initial links and icon artwork in the standalone guide.
+    index=(ROOT / 'index.html').read_text(encoding='utf-8')
+    start='<div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">'
+    nav=index.split(start,1)[1].split('</nav></div>',1)[0]
+    nav=nav.replace('href="?', 'href="./?').replace('href="./?home=1"', 'href="./?home=1" aria-current="page"')
+    return start+nav+'</nav></div>'
 
 
 def main():
@@ -519,7 +518,7 @@ def main():
         browser.close()
     server.shutdown()
     body=''.join(section+'</section>\n' for section in sections.values())
-    page_html = PAGE.replace('%(contents)s',''.join(contents)).replace('%(steps)s',body)
+    page_html = PAGE.replace('%(contents)s',''.join(contents)).replace('%(steps)s',body).replace('%(navigation)s',navigation())
     # A partial refresh still ships every referenced image. Count shared images once.
     assets = set(re.findall(r'src="(guide/[^"]+\.webp)"', page_html))
     total = len(page_html.encode('utf-8')) + sum(

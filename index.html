@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-theme="light" data-text-size="small"><head>
 <meta charset="utf-8">
-<meta name="theme-color" content="#f7f6f1">
+<meta name="theme-color" content="#fafaf8">
 <script>
 window.HazzardTheme = (() => {
   const system = matchMedia('(prefers-color-scheme: dark)');
@@ -10,7 +10,7 @@ window.HazzardTheme = (() => {
   function apply() {
     const dark = choice === 'dark' || (choice === 'system' && system.matches);
     root.dataset.theme = dark ? 'dark' : 'light';
-    document.querySelector('meta[name="theme-color"]').content = dark ? '#121212' : '#f7f6f1';
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#101417' : '#fafaf8';
   }
   function select(value) {
     choice = value === 'light' || value === 'dark' ? value : 'system';
@@ -27,14 +27,14 @@ window.HazzardTheme = (() => {
 window.HazzardTransient = (() => {
   const pending = new Map();
   let swipe;
-  function arm(selector, hide) {
+  function arm(selector, hide, duration=4000) {
     clearTimeout(pending.get(selector)?.timer);
     const dismiss = () => {
       clearTimeout(pending.get(selector)?.timer);
       pending.delete(selector);
       hide();
     };
-    pending.set(selector, {dismiss, timer: setTimeout(dismiss, 4000)});
+    pending.set(selector, {dismiss, timer: setTimeout(dismiss, duration)});
   }
   document.addEventListener('pointerdown', event => {
     swipe = null;
@@ -72,8 +72,18 @@ window.HazzardTransient = (() => {
 // One icon set for the whole site, drawn on a 24 px grid in the tab bar's stroke style. Plain inline paths:
 // a sprite with <use> made a hidden copy of every icon and slowed Home's first style pass.
 const HAZZARD_ICONS = {
-  back: '<path d="m15 4-8 8 8 8"/>',
+  full: '<path d="M14 4h6v6m0-6-6 6M4 14v6h6m-6 0 6-6"/>',
+  undo: '<path d="M9 6l-5 5 5 5m-5-5h10a5 5 0 0 1 5 5v3"/>',
+  warning: '<path d="M10.3 4.6 2.8 18a1.5 1.5 0 0 0 1.3 2.2h15.8a1.5 1.5 0 0 0 1.3-2.2L13.7 4.6a2 2 0 0 0-3.4 0ZM12 9v4m0 3.5h.01"/>',
+  back: '<path d="M14.5 5.5 8 12l6.5 6.5"/>',
+  revision: '<path d="m12 3 9 5-9 5-9-5 9-5Zm9 9-9 5-9-5m18 4-9 5-9-5"/>',
+  summary: '<path d="M6 3h8l4 4v14H6zM14 3v5h4M9 11h6m-6 4h6m-6 3h4"/>',
+  notebook: '<path d="M13 4H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7M2 8h5m-5 4h5m-5 4h5m3-3 1-4 7-7 3 3-7 7-4 1Z"/>',
   forward: '<path d="m9 4 8 8-8 8"/>',
+  'arrow-right': '<path d="M4 12h15m-6-6 6 6-6 6"/>',
+  close: '<path d="m6.5 6.5 11 11m0-11-11 11"/>',
+  retry: '<path d="M4 11a8 8 0 1 1 .8 5m-.8-11v6h6"/>',
+  bulb: '<path d="M9 18h6m-5 3h4m1-6c0-1.7 3-3.3 3-6a6 6 0 0 0-12 0c0 2.7 3 4.3 3 6"/>',
   list: '<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>',
   info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>',
   search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/>',
@@ -254,7 +264,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1018" integrity="sha256-IPzZOl8HCqpON+i5uJSkMpgrg/oepmeCJvvQYRwZUtc= sha256-tZif9CgjZ/qzN5vyS3h0I3Zse3JzwHVC+YluN6IIZGw="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1019" integrity="sha256-ICGcIW+G0EPpR3KRmRhmQ6i0kOtsq3HuThO+GKAaTks= sha256-8K12ddBOcwAdmMWhTxLuL5wQV9yVambWGOBeoFNH/6s="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -394,11 +404,11 @@ window.HazzardBootFailure=error=>{
     delete document.documentElement.dataset.resolvingRoot;
     try{window.HazzardHealth?.error('boot',error);}catch{}
     const box=document.createElement('div');box.id='bootFailure';box.setAttribute('role','alert');
-    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid #768779;border-radius:12px;background:#fffefa;color:#101419;font:16px/1.45 var(--ui);box-shadow:0 4px 18px rgba(0,0,0,.18)';
+    box.style.cssText='position:fixed;inset:auto 12px 50% 12px;transform:translateY(50%);z-index:2147483000;max-width:520px;margin:0 auto;padding:16px;border:1px solid var(--outline,#cddade);border-radius:8px;background:var(--surface,#fff);color:var(--text,#171c1f);font:16px/1.45 var(--ui);box-shadow:0 4px 18px rgba(0,0,0,.18)';
     const message=document.createElement('p');message.style.margin='0 0 12px';
     message.textContent=navigator.onLine?'Part of the reader could not load. Tap Retry to reload it. Your notebook is safe.':'The reader could not open offline. Reconnect, then tap Retry. Your notebook is safe.';
     const retry=document.createElement('button');retry.type='button';retry.textContent='Retry';
-    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:#08699c;color:#fff;font:600 16px var(--ui)';
+    retry.style.cssText='min-height:44px;padding:0 20px;border:0;border-radius:8px;background:var(--next,#dcebf4);color:var(--title,#0b4467);font:600 16px var(--ui)';
     retry.onclick=()=>{
       if(!navigator.onLine){location.reload();return;}
       const url=new URL(location.href);url.searchParams.set('readerRetry',Date.now());
@@ -446,14 +456,11 @@ window.HazzardBootFailure=error=>{
   --hl-purple:#ded2ed; --hl-pink:#ebc5ce;
   --veil:rgb(38 48 41 / .28);
   --s1:calc(4px * var(--fs,1)); --s2:calc(8px * var(--fs,1));
-  --s3:calc(12px * var(--fs,1)); --line:calc(1px * var(--fs,1));
+  --s3:calc(12px * var(--fs,1));
   --vv-height:100dvh; --vv-top:calc(0px * var(--fs,1));
 }
 :root[data-theme="dark"] {
   color-scheme:dark;
-  --page:#111315; --surface:#252a30; --soft:#303740;
-  --ink:#f4f6f8; --muted:#c6cdd4; --rule:#68737f; --control:#8894a1;
-  --accent:#5594d7; --accent-soft:#1d252c; --focus:#ffd27b;
   --hl-ink:#101822; --underline-red:#ff8a94; --printed-mark:#e0b456;
   --hl-yellow:#e8bf52; --hl-blue:#85baf0;
   --hl-purple:#c2a4ea; --hl-pink:#ed9db2;
@@ -466,17 +473,18 @@ body{margin:0;font:400 var(--body)/1.45 var(--reading);overflow-wrap:break-word}
 html[data-resolving-root] #readerViewport{visibility:hidden}
 button,input,textarea,select{font:400 var(--label)/1.35 var(--ui);color:inherit}
 button,a,input,textarea,select,summary,label,[role=button],[tabindex]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-button{min-block-size:var(--tap);border:var(--line) solid var(--control);border-radius:var(--radius);padding:var(--s2) var(--s3);background:var(--surface);cursor:pointer;white-space:normal;text-align:center}
-button:hover{background:var(--soft)}
-button.primary{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+button{min-block-size:var(--tap);border:var(--line-width) solid var(--control);border-radius:var(--radius);padding:var(--s2) var(--s3);background:var(--surface);cursor:pointer;white-space:normal;text-align:center}
+button:hover{background:var(--pale)}
+input:not([type=checkbox],[type=radio]),textarea,select{font-size:max(16px,var(--page-size))}
+button.primary{background:var(--next);border-color:transparent;color:var(--title);font-weight:700}
 button.quiet{border-color:transparent;background:transparent;color:var(--accent)}
 button:disabled{color:var(--muted);cursor:default}
 a{color:var(--accent);text-decoration:none;text-underline-offset:.15em}
 .page{inline-size:100%;max-inline-size:calc(640px * var(--fs,1));margin-inline:auto;padding:var(--s4) var(--gutter) var(--s8)}
 .eyebrow,.meta,.caption{font:400 var(--small)/1.5 var(--ui);color:var(--muted)}
 .eyebrow{margin:0 0 var(--s2);letter-spacing:calc(.6px * var(--fs,1))}
-h1,h2,h3{font-family:var(--reading);font-weight:600;line-height:1.18;text-wrap:balance}
-h1{font-size:var(--title);margin:0 0 var(--s6);letter-spacing:calc(-.5px * var(--fs,1))}
+h1,h2,h3{font-family:var(--reading);font-weight:700;color:var(--title);line-height:1.3}
+h1{font-size:var(--chapter-size);margin:0 0 var(--s6);letter-spacing:calc(-.5px * var(--fs,1))}
 h2{font-size:var(--heading);margin:var(--s8) 0 var(--s3)}
 h3{font-size:var(--subhead);margin:var(--s6) 0 var(--s2)}
 p{margin:0 0 var(--s4)}
@@ -484,28 +492,28 @@ p{margin:0 0 var(--s4)}
 .reading-copy ul{padding-inline-start:var(--s6);margin-block:0 var(--s4)}
 .reading-copy li+li{margin-block-start:var(--s2)}
 .reading-copy [lang="he"]{font-family:var(--ui);line-height:1.65}
-.reading-copy [data-marked]{color:var(--hl-ink);background:var(--mark-colour,var(--hl-yellow));border-radius:var(--s1);box-decoration-break:clone;-webkit-box-decoration-break:clone}.marking .reading-copy [data-unit]{cursor:pointer}.reading-copy :is(svg,img)[data-marked]{outline:var(--line) solid var(--accent)}
+.reading-copy [data-marked]{color:var(--hl-ink);background:var(--mark-colour,var(--hl-yellow));border-radius:var(--s1);box-decoration-break:clone;-webkit-box-decoration-break:clone}.marking .reading-copy [data-unit]{cursor:pointer}.reading-copy :is(svg,img)[data-marked]{outline:var(--line-width) solid var(--accent)}
 [dir=rtl] code{unicode-bidi:isolate}
-.table-wrap{overflow:auto;overscroll-behavior-inline:contain;border-block:var(--line) solid var(--rule);margin-block:var(--s4);scrollbar-color:var(--control) var(--soft)}
-table{border-collapse:collapse;inline-size:100%;font-size:var(--body);line-height:1.5}
+.table-wrap{overflow:auto;overscroll-behavior-inline:contain;border-block:var(--line-width) solid var(--rule);margin-block:var(--s4);scrollbar-color:var(--control) var(--soft)}
+table{border-collapse:collapse;inline-size:100%;font-size:var(--body);line-height:1.5;overflow-wrap:normal;word-break:normal;hyphens:none}
 caption{text-align:start;font:600 var(--label)/1.4 var(--ui);padding-block:var(--s3)}
-th,td{text-align:start;vertical-align:top;padding:var(--s3);border-block-end:var(--line) solid var(--rule)}
+th,td{text-align:start;vertical-align:top;padding:var(--s3);border-block-end:var(--line-width) solid var(--rule)}
 th{font:600 var(--label)/1.4 var(--ui);background:var(--soft)}
 td:first-child{min-inline-size:calc(88px * var(--fs,1))}
 figure{margin:var(--s6) 0} img,svg{max-inline-size:100%;block-size:auto}
 .note{padding-inline-start:var(--reading-inset,5px);border-inline-start:var(--note-bar,3px) solid var(--accent);margin-block:var(--s6);margin-inline-start:calc(-1 * var(--reading-inset,5px) - var(--note-bar,3px))}
 /* Reader navigation and practice tools remain outside the reading text. */
-.card{background:var(--surface);border:var(--line) solid var(--rule);border-radius:var(--radius);padding:var(--s4)}
+.card{background:var(--surface);border:var(--line-width) solid var(--rule);border-radius:var(--radius);padding:var(--s4)}
 .full{inline-size:100%}
 .rows{list-style:none;margin:0;padding:0}
-.rows li{border-block-end:var(--line) solid var(--rule)}
+.rows li{border-block-end:var(--line-width) solid var(--rule)}
 .rows button{display:block;inline-size:100%;text-align:start;border:0;border-radius:0;background:transparent;padding:var(--s4) 0}
 .rows strong,.rows small{display:block}
 .rows small{font-size:var(--small);color:var(--muted);font-weight:400;margin-block-start:var(--s1)}
 .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--s2)}
-.rule{border:0;border-block-start:var(--line) solid var(--rule);margin-block:var(--s4)}
+.rule{border:0;border-block-start:var(--line-width) solid var(--rule);margin-block:var(--s4)}
 /* Settings fit their content. List/search panes scroll below a persistent header. */
-dialog{position:fixed;z-index:10;inset:auto;margin:0;top:var(--sheet-top);left:var(--sheet-left,0);inline-size:min(calc(480px * var(--fs,1)),var(--vv-width,100%));max-block-size:calc(var(--vv-height) - var(--s4));padding:var(--s2) var(--s3) max(var(--s2),env(safe-area-inset-bottom));overflow:hidden;border:var(--line) solid var(--control);border-block-end:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--surface);color:var(--ink);box-shadow:0 calc(-4px * var(--fs,1)) var(--s6) rgb(0 0 0 / .12)}
+dialog{position:fixed;z-index:10;inset:auto;margin:0;top:var(--sheet-top);left:var(--sheet-left,0);inline-size:min(calc(480px * var(--fs,1)),var(--vv-width,100%));max-block-size:calc(var(--vv-height) - var(--s4));padding:var(--s2) var(--s3) max(var(--s2),env(safe-area-inset-bottom));overflow:hidden;border:var(--line-width) solid var(--control);border-block-end:0;border-radius:var(--radius) var(--radius) 0 0;background:var(--surface);color:var(--ink);box-shadow:0 calc(-4px * var(--fs,1)) var(--s6) rgb(0 0 0 / .12)}
 dialog[open]{display:flex;flex-direction:column}
 dialog [data-pane]{min-block-size:0;overflow:auto;overscroll-behavior:contain}
 dialog button{min-block-size:var(--tap)}
@@ -531,11 +539,11 @@ body>#readerNotice{position:fixed;z-index:11}
 .settings-controls{display:flex;align-items:center;gap:var(--s1);flex:none}
 #panel:not([data-current-pane="tools"]) .settings-controls{display:none}
 label{display:block;font:400 var(--label)/1.4 var(--ui);margin-block:var(--s3) var(--s2)}
-input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--control);border-radius:var(--s2);background:var(--page);padding:var(--s3)}
+input{inline-size:100%;min-block-size:var(--tap);border:var(--line-width) solid var(--control);border-radius:var(--s2);background:var(--page);padding:var(--s3)}
 /* Legacy exact-word highlights remain readable and removable. */
 .reading-copy .hl-range[data-marked]{border-radius:0}
 .reading-copy a.pg{display:inline;text-decoration:none;white-space:nowrap}
-.reading-copy a.pg::before{content:"p" attr(data-page);font:400 var(--type-label)/1 var(--ui);color:var(--muted);border:var(--line) solid var(--rule);border-radius:calc(4px * var(--fs,1));padding:0 calc(3px * var(--fs,1));margin:0 calc(3px * var(--fs,1));vertical-align:calc(1px * var(--fs,1))}
+.reading-copy a.pg::before{content:"p" attr(data-page);font:400 var(--type-label)/1 var(--ui);color:var(--muted);border:var(--line-width) solid var(--rule);border-radius:calc(4px * var(--fs,1));padding:0 calc(3px * var(--fs,1));margin:0 calc(3px * var(--fs,1));vertical-align:calc(1px * var(--fs,1))}
 .reading-copy img,.reading-copy figure svg{cursor:zoom-in}
 #imageZoom{position:fixed;inset:0;top:0;left:0;inline-size:100vw;block-size:100dvh;max-inline-size:none;max-block-size:none;margin:0;padding:0;border:0;border-radius:0;overflow:hidden}
 #imageZoom .zoom-stage{overflow:hidden;touch-action:none}
@@ -546,23 +554,14 @@ input{inline-size:100%;min-block-size:var(--tap);border:var(--line) solid var(--
 
 
 /* v34: navigation stays outside the reading area, including when a sheet is open. */
-:root{--tabs-height:calc(52px + env(safe-area-inset-bottom));}
 body{padding-block-end:var(--tabs-height)}
 #readerViewport{--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height))}
-#appTabs{position:fixed;z-index:20;inset-inline:0;bottom:var(--vv-bottom-gap,0px);height:calc(52px + env(safe-area-inset-bottom,0px));display:grid;padding:2px 6px max(2px,env(safe-area-inset-bottom));background:var(--surface);border-top:1px solid var(--rule);font-family:var(--ui)}
-#appTabs button{transform:none;inset:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:auto;border:0;background:transparent;color:var(--muted);}
-#appTabs button[aria-current]{background:var(--accent-soft);color:var(--accent)}
-#chapterHeader{text-size-adjust:100%;-webkit-text-size-adjust:100%;z-index:6;inset:0 0 auto;height:48px;display:flex;align-items:center;padding:2px 4px;border-bottom:1px solid var(--rule);color:var(--muted);font:600 var(--type-label)/1.3 var(--ui);transform:translateY(0);transition:transform 200ms ease;will-change:transform}
 #chapterHeader.is-collapsed{transform:translateY(-100%);pointer-events:none}
 #readerScroll{overflow-anchor:none}
 #readerNotice{position:absolute;z-index:5;top:var(--reading-top-clearance,var(--active-header-height,48px));left:0;right:0}
-#chapterHeader button{min-height:44px;height:44px;min-width:0;padding:0;border:0;border-radius:7px;color:var(--muted);font:600 var(--type-label)/1.3 var(--ui);background:transparent}
-#chapterHeader>.chapter-back{white-space:nowrap;color:var(--accent)}
-.chapter-heading{display:flex;align-items:center;flex:1;min-width:0;gap:0}
-.chapter-switch{display:flex;border-radius:8px;background:var(--soft)}
 /* Physical right edge deliberately remains right in Hebrew. */
 [data-has-flashcard]::after{content:"▣";font:var(--type-small)/1 var(--ui);vertical-align:super;margin-inline-start:.12em}
- :is(#backupNoteWarning,#keepFlashcards,#clearDebugLog){inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line) solid var(--control);border-radius:var(--radius)}
+ :is(#backupNoteWarning,#keepFlashcards,#clearDebugLog){inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line-width) solid var(--control);border-radius:var(--radius)}
 :is(#backupNoteWarning,#keepFlashcards,#clearDebugLog)::backdrop{background:var(--veil)}
 :is(#backupNoteWarning,#keepFlashcards,#clearDebugLog) p{margin:0 0 var(--s3)}
 :is(#backupNoteWarning,#keepFlashcards,#clearDebugLog) form{display:flex;justify-content:flex-end;gap:var(--s2);flex-wrap:wrap}
@@ -585,7 +584,6 @@ body{padding-block-end:var(--tabs-height)}
 /* v37: paired controls and text-only settings. */
 input[type="search"]{appearance:none;-webkit-appearance:none;box-shadow:none;border:1px solid var(--control)}
 input[type="search"]:focus:not(:focus-visible){outline:none;border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
-#chapterHeader>.chapter-back{flex:0 0 44px}
 #findBar{position:absolute;z-index:7;top:var(--active-header-height,48px);left:0;right:0;padding:6px 8px;background:var(--surface);border-bottom:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px;font:var(--type-label) var(--ui)}
 #findBar input{min-width:0;height:44px;padding:8px;font-size:var(--type-body)}
 #findBar button{min-width:44px;min-height:44px;padding:6px;border:0;border-radius:7px}
@@ -605,10 +603,9 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 .reading-copy summary{min-height:44px;cursor:pointer}
 #imageZoom .zoom-bar button{min-width:44px;white-space:nowrap;flex:none}
 /* v38: compact controls retain 44px touch targets independently of reading size. */
-:root{--label:var(--type-control);--small:var(--type-label);--title:var(--type-title);--heading:var(--type-heading);--subhead:var(--type-subhead);--s4:12px;--s6:18px;--s8:24px}
-#appTabs button{min-width:44px;min-height:44px;font-size:var(--type-small);border-radius:7px}
+:root{--label:var(--type-label);--small:var(--type-label);--heading:var(--type-heading);--subhead:var(--type-subhead);--s4:12px;--s6:18px;--s8:24px}
+#appTabs{position:fixed;z-index:20;inset-inline:0;bottom:var(--vv-bottom-gap,0px)}
 #chapterHeader{position:fixed;top:var(--vv-top,0px);left:var(--vv-left,0px);right:auto;width:var(--vv-width,100%);}
-.chapter-switch{flex:0 0 88px}
 #desk,#library{padding-top:60px}
 .home-actions{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px}
 .home-actions a,#resume{display:inline-flex;align-items:center;min-block-size:44px;font:600 var(--type-label)/1.3 var(--ui)}
@@ -620,7 +617,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 /* v39: phone navigation, compact self-grading and distinct exam pearls. */
 :root{--exam:#855200;--exam-soft:#fff1cc;}
 :root[data-theme="dark"]{--exam:#ffd27b;--exam-soft:#3e2f16}
-:root[data-theme="dark"] #chapterHeader{border-bottom-color:var(--control);box-shadow:0 2px 6px #0006}
 :root[data-theme="dark"] :is(.reading-copy img,.reading-copy figure:not(.study-diagram) svg,.mcq-image img,.mcq-mixed img){filter:brightness(.85)}
 :root[data-theme="dark"] #savedTick{color:var(--page)}
 .exam-page-badge{display:inline-block;background:var(--exam-soft);color:var(--exam);border:1px solid var(--exam);border-radius:5px;padding:1px 6px;font:600 var(--type-small)/1.5 var(--ui);white-space:nowrap}
@@ -635,8 +631,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel #closePanel{min-width:44px;min-height:44px;font:var(--type-title)/1 var(--ui);padding:4px}
 
 /* v53: one S/M/L scale for reading and UI; fixed reachability controls. */
-#panel[data-current-pane="tools"],#appTabs{--s1:4px;--s2:8px;--s3:12px;--s4:12px;--s6:18px;--s8:24px;--gutter:12px;--radius:12px;--line:1px;letter-spacing:.1px}
-#appTabs{--tap:44px}
+#panel[data-current-pane="tools"]{--s1:4px;--s2:8px;--s3:12px;--s4:12px;--s6:18px;--s8:24px;--gutter:12px;letter-spacing:.1px}
 #panel:not([data-current-pane="tools"]){height:auto;max-block-size:calc(var(--vv-height) * .30 * var(--fs,1));padding:calc(6px * var(--fs,1)) calc(12px * var(--fs,1));font:400 var(--type-label)/1.35 var(--ui)}
 #panel:not([data-current-pane="tools"]) .dialog-head{min-height:40px;margin-bottom:0}
 #panel:not([data-current-pane="tools"]) #panelTitle{font:600 var(--type-body)/1.25 var(--ui)}
@@ -646,9 +641,6 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel:not([data-current-pane="tools"]) .meta{font-size:var(--type-label);margin:calc(4px * var(--fs,1)) 0}
 
 /* v90: equal-width icon + label navigation, with status on the icons. */
-#appTabs{--fs:inherit;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;padding-inline:2px}
-#appTabs button,#appTabs [data-tab="tools"]{position:relative;gap:2px;padding:2px 0;font:600 var(--type-label)/1.2 var(--ui);white-space:nowrap;letter-spacing:0}
-#appTabs button>span{overflow:visible;text-overflow:clip}
 #library[data-searching] :is(#chapterRows,.chapter-sort-field,#chapterPool){display:none!important}
 
 
@@ -722,7 +714,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <h1 class="sr-only">Home</h1>
   <div class="home-priorities">
     <a id="resume" class="dashboard-resume" href="?tab=chapters" hidden>
-      <p class="eyebrow" hidden>Continue studying</p><h2 id="resumeTitle" hidden></h2>
+      <h2>Continue reading</h2><h3 id="resumeTitle" hidden></h3><p class="eyebrow" hidden></p>
       <span class="resume-actions"></span>
     </a>
 
@@ -732,7 +724,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
     <a id="homeQuick" class="practice-due" href="?chapter=bank&amp;review=1&amp;today=1&amp;quick4=1"><strong>Quick 4</strong><span aria-hidden="true">›</span></a>
   </div>
   <a id="homeKeyNumbers" class="practice-due" href="?home=1&amp;panel=cram" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Key numbers<span aria-hidden="true"> · </span><span data-exam-days></span></strong><span aria-hidden="true">›</span></a>
-  <a id="homeScore" href="?stats=1" aria-description="Open Progress"><div class="home-progress-card" id="progressCard"><div class="home-coverage" id="homeCoverage"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homePracticeLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg><span>Practice questions</span><span id="homePracticeCount">…</span><span class="home-meter" id="homePractice" role="progressbar" aria-label="Practice questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></div></div></a>
+  <a id="homeScore" href="?stats=1" aria-description="Open Progress"><div class="home-progress-card" id="progressCard"><h2 class="home-progress-title">Your progress</h2><div class="home-coverage" id="homeCoverage"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homePracticeLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg><span>Practice questions</span><span id="homePracticeCount">…</span><span class="home-meter" id="homePractice" role="progressbar" aria-label="Practice questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></div></div></a>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
   <p id="homeBackup" hidden><span></span><button type="button" class="quiet">Save a backup file</button></p>
   <div class="home-help"><span class="home-guide-line"><a id="homeGuide" href="guide.html">How to use this site</a></span><a id="whatsNewButton" href="?home=1&amp;panel=whatsNew">What’s new</a></div>
@@ -759,19 +751,19 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <ul class="rows" id="chapterRows"></ul>
 </div>
 </main><div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
-<a href="?home=1" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
-<a href="?tab=chapters" data-tab="chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
-<a href="?practice=1" data-panel="practice" data-tab="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
-<a href="?tab=settings" data-panel="tools" data-tab="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
-</nav></div><nav id="fastScroll" class="scroll-inactive" aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
+<a href="?home=1" data-tab="home"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 9-8 9 8M6 9v11h12V9m-8 11v-6h4v6"/></svg></span><span>Home</span></a>
+<a href="?tab=chapters" data-tab="chapters"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.4C9.3 4.8 6.2 4.5 3.3 5.3v13c2.9-.8 6-.5 8.7 1.1m0-13c2.7-1.6 5.8-1.9 8.7-1.1v13c-2.9-.8-6-.5-8.7 1.1m0-13v13"/></svg></span><span>Chapters</span></a>
+<a href="?practice=1" data-panel="practice" data-tab="practice"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h10m-7 7 3 3L21 5"/></svg></span><span>Practice</span></a>
+<a href="?tab=settings" data-panel="tools" data-tab="tools"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m10 3.6-.6 2.2-1.6.9-2.2-.6-1.8 3.1 1.6 1.6v1.9l-1.6 1.6 1.8 3.1 2.2-.6 1.6.9.6 2.2h3.6l.6-2.2 1.6-.9 2.2.6 1.8-3.1-1.6-1.6v-1.9l1.6-1.6-1.8-3.1-2.2.6-1.6-.9-.6-2.2Z"/><circle cx="11.8" cy="11.8" r="2.5"/></svg></span><span>Settings</span></a>
+</nav></div><template id="edgeSectionsTemplate"><button id="edgeSections" type="button" data-panel="contents" aria-controls="panel"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1"/></svg></span><span>Sections</span></button></template><nav id="fastScroll" class="scroll-inactive" aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
-  <div class="mark-row action-bar">
+  <div class="mark-row action-bar"><div id="inkStyle" role="group" aria-label="Highlight colour"></div>
     <button type="button" id="markMore" aria-label="More highlight actions" aria-expanded="false" aria-controls="markMoreList"></button>
     <button type="button" id="markNoteToggle" aria-label="Edit note"></button>
     <button type="button" id="markDelete" aria-label="Remove highlight"></button>
   </div>
-  <div id="markMoreList" class="mark-more action-bar" hidden><div id="inkStyle" role="group" aria-label="Highlight colour"></div><button type="button" id="markErase" aria-label="Erase highlights by dragging across them"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20h14M9 17l-3.5-3.5a1.4 1.4 0 0 1 0-2l7-7a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2L12 17z"/></svg><span>Erase</span></button><button type="button" data-select-reader-text aria-label="Select text to copy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5h6M12 5v14M9 19h6"/></svg><span>Select text</span></button><button type="button" id="pointChip" aria-pressed="false" aria-label="Add number" title="Add number"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10.5 9l2-1.5V17"/></svg><span>Add number</span></button><button type="button" id="pointRestart" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4"/></svg><span>Restart at 1</span></button></div>
+  <div id="markMoreList" class="mark-more action-bar" hidden><button type="button" id="markErase" aria-label="Erase highlights by dragging across them"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20h14M9 17l-3.5-3.5a1.4 1.4 0 0 1 0-2l7-7a1.4 1.4 0 0 1 2 0l4 4a1.4 1.4 0 0 1 0 2L12 17z"/></svg><span>Erase</span></button><button type="button" data-select-reader-text aria-label="Select text to copy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5h6M12 5v14M9 19h6"/></svg><span>Select text</span></button><button type="button" id="pointChip" aria-pressed="false" aria-label="Add number" title="Add number"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10.5 9l2-1.5V17"/></svg><span>Add number</span></button><button type="button" id="pointRestart" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12a7 7 0 1 1-2.1-5M19 4v4h-4"/></svg><span>Restart at 1</span></button></div>
   <textarea id="markNote" aria-label="Highlight note" placeholder="Note" rows="2" maxlength="500" hidden></textarea>
 </div>
 
@@ -802,7 +794,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1018</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1019</small></section>
 
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section class="sheet-list" data-pane="contents" data-title="Sections" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>

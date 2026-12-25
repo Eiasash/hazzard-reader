@@ -1,72 +1,88 @@
-/* Navigation shared by the app and the guide. */
-#bottomSlot #appTabs {
-  box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
-  height:var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom,0px)));
-  padding:1px max(4px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) max(1px,env(safe-area-inset-bottom,0px));
-  background:var(--surface);border-block-start:1px solid var(--rule);
+/* App and guide navigation. */
+:root {
+  --safe-side:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+  --nav-bar-height:calc(59px + env(safe-area-inset-bottom,0px));
+  --tabs-height:var(--nav-bar-height);
 }
-@media(min-width:900px) {
-  #bottomSlot #appTabs {padding-inline:max(12px,calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter)))}
-}
-body #bottomSlot #appTabs > :is(a,button) {
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-  min-inline-size:0;padding:1px 2px 2px;text-decoration:none;font:400 var(--type-small)/1.2 var(--ui);
-}
-body #bottomSlot #appTabs svg {
-  width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
-}
-:root[data-text-size=small] body #bottomSlot #appTabs svg {width:18px;height:18px}
-/* Home, Practice and Settings have their own page colours. The two bars look the same on every screen. */
-:root {--bar-surface:var(--surface);--bar-ink:var(--ink);--bar-muted:var(--muted);--bar-accent:var(--accent);--bar-rule:var(--rule)}
-#chapterHeader,#bottomSlot #appTabs {
-  --surface:var(--bar-surface);--ink:var(--bar-ink);--muted:var(--bar-muted);--accent:var(--bar-accent);--rule:var(--bar-rule);
-}
-/* The header observer includes the safe-area border in its measured height. */
-:root {--safe-side:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
 body {--bar-edge:var(--safe-side)}
-body #chapterHeader {--header-row:46px;--title-gutter:50px;border-block-start:env(safe-area-inset-top,0px) solid var(--surface)}
-/* The header's buttons and the Find box stay beside the shared column, like the bottom bar, not in the far corners of a wide window. */
+#chapterHeader {
+  --header-control:44px;
+  --title-gutter:48px;
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(54px,auto) auto;
+  direction:ltr;align-items:center;box-sizing:border-box;
+  border-block:env(safe-area-inset-top,0px) solid var(--surface);
+  border-block-end:1px solid var(--line);background:var(--surface);
+  text-size-adjust:100%;-webkit-text-size-adjust:100%;z-index:6;
+  transform:translateY(0);transition:transform 200ms ease;
+}
+#chapterHeader.is-collapsed {transform:translateY(-100%);pointer-events:none}
+#chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
+#chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:calc(2 * var(--header-control))}
+#chapterHeader:has(#markUndoToast:not([hidden])) {--title-gutter:calc(3 * var(--header-control))}
+#chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
+  position:relative;grid-area:1/1;min-inline-size:0;
+  margin:0 calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
+}
+#chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
+  display:block;margin:0;padding:0;color:var(--title);font:700 var(--chapter-size)/var(--chapter-line) var(--ui);
+  overflow-wrap:break-word;letter-spacing:normal;
+}
+#chapterHeader #chapterHeaderTitle.long-header-title {padding-block:7px;font-size:17px;line-height:22px}
+#chapterHeader #chapterSyllabus {display:none}
+#chapterHeader #chapterSyllabus:not(:empty) {display:block;color:var(--muted);font:500 13px/18px var(--ui)}
+#chapterHeader > :is(button,#markUndoToast) {
+  grid-area:1/1;z-index:1;justify-self:start;min-width:var(--header-control);min-height:44px;
+  padding:0;border:0;background:none;color:var(--blue);
+}
+#chapterHeader #markUndoToast button {min-width:44px;min-height:44px;padding:0;border:0;background:none}
+#chapterHeader #navBack {margin-inline-start:var(--bar-edge)}
+#chapterHeader #navForward {margin-inline-start:calc(var(--bar-edge) + var(--header-control))}
+#chapterHeader :is(#headerNotebook,#guideSectionsButton) {justify-self:end;margin-inline-end:var(--bar-edge)}
+#chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + var(--header-control))}
+#chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control))}
+#chapterHeader :is(button,#navBack) svg {
+  display:block;margin:auto;width:20px;height:20px;fill:none;stroke:currentColor;
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
+}
+#chapterHeader .chapter-switch {
+  grid-area:2/1;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px;
+  margin:0 calc(var(--bar-edge) + 12px) 11px;padding:3px;border-radius:13px;background:var(--tab-strip);
+}
+#chapterHeader .chapter-switch a {
+  box-sizing:border-box;min-width:0;height:48px;min-height:48px;padding:0 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  border:1px solid transparent;border-radius:10px;color:var(--muted);font:600 12px/16px var(--ui);
+  text-decoration:none;text-align:center;
+}
+#chapterHeader .chapter-switch a[aria-current] {
+  color:var(--blue);background:var(--tab-open);border-color:var(--line);font-weight:700;
+}
+#chapterHeader .chapter-switch .ic {width:18px;height:18px}
+#bottomSlot #appTabs {
+  box-sizing:border-box;display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;
+  height:var(--nav-bar-height);padding:5px max(2px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) calc(6px + env(safe-area-inset-bottom,0px));
+  background:var(--surface);border-block-start:1px solid var(--line);
+}
+#bottomSlot #appTabs > :is(a,button),
+#edgeSections {
+  display:grid;grid-template-rows:28px auto;place-items:center;position:relative;
+  min-inline-size:0;min-block-size:47px;padding:0 2px;
+  border:0;background:none;color:var(--muted);text-decoration:none;font:400 11px/15px var(--ui);
+}
+#bottomSlot #appTabs > [aria-current=page] {color:var(--blue);font-weight:700}
+.bottom-tab-icon {
+  inline-size:44px;block-size:27px;border-radius:16px;display:grid;place-items:center;
+}
+.bottom-tab-icon svg {
+  display:block;inline-size:20px;block-size:20px;fill:none;stroke:currentColor;
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
+}
+#bottomSlot #appTabs > [aria-current=page] .bottom-tab-icon {color:var(--pill-text);background:var(--pill)}
+.reader-standalone #chapterHeader {position:sticky;top:0}
+.reader-standalone #chapterHeader #navBack {grid-area:1/1;justify-self:start;display:grid;place-items:center;width:44px;min-height:44px;color:var(--blue)}
+.reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
 @media(min-width:1200px) {
   body {--bar-edge:calc((var(--vv-width,100vw) - var(--app-column))/2)}
   body #findBar {padding-inline:calc(var(--bar-edge) + 8px)}
-}
-/* Room for two buttons on each side, where a side has two. */
-body #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
-body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:96px}
-body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
-  position:absolute;inset:0 calc(var(--title-gutter) + var(--bar-edge)) auto;height:var(--header-row);
-  min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
-  align-content:center;justify-content:center;text-align:center;pointer-events:none;
-}
-/* The screen's title: one size on every screen, on a second line when it is long. */
-body #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
-  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
-  min-inline-size:0;margin:0 auto;padding:0;overflow:hidden;color:var(--ink);
-  font:600 var(--type-heading)/1.2 var(--ui);letter-spacing:normal;text-align:center;text-wrap:balance;overflow-wrap:break-word;
-}
-/* A chapter or topic name is long and has the least room. */
-body #chapterHeader:has(.chapter-switch:not([hidden])) #chapterHeaderTitle,
-body:has(#panel[open][data-current-pane=contents]) #chapterHeader #chapterHeaderTitle,
-body:has(#mcqViewport:is(.weak-practice,.asked-practice):not([hidden])) #chapterHeader #chapterHeaderTitle {font-size:var(--type-control)}
-body #chapterHeader #findToggle {right:calc(var(--bar-edge) + 48px)}
-.reader-standalone #chapterHeader {
-  position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:calc(var(--header-row) + env(safe-area-inset-top,0px));
-  padding-inline:max(0px,var(--safe-side)) max(10px,var(--safe-side));
-  background:var(--surface);border-block-end:1px solid var(--rule);
-}
-.reader-standalone #navBack {
-  display:grid;place-items:center;width:44px;height:var(--header-row);color:var(--accent);text-decoration:none;
-}
-#chapterHeader>:is(button,a) svg {
-  display:block;margin:auto;width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
-}
-.reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
-.reader-standalone #bottomSlot #appTabs > a {color:var(--muted)}
-.reader-standalone #bottomSlot #appTabs > [aria-current=page] {
-  color:var(--accent);font-weight:600;box-shadow:inset 0 3px var(--accent);
-}
-@media(max-width:899px) {
-  .reader-standalone #appTabs {--nav-bar-height:calc(48px + env(safe-area-inset-bottom,0px))}
 }
 
 /* Simple lists: a shared touch target, spacing and only one rule between adjacent rows. */
@@ -90,7 +106,7 @@ body #mcqViewport .directory-tools :is(a,button) {
   display:inline-flex;align-items:center;min-height:44px;padding:3px 8px;border:0;
   background:none;color:var(--accent);font:600 var(--type-label)/1.25 var(--ui);
 }
-body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-radius:6px;background:var(--primary-blue);color:var(--primary-text)}
+body #mcqViewport .directory-tools .directory-start {padding-inline:12px;border-radius:var(--radius);background:var(--primary-blue);color:var(--primary-text)}
 /* The one Start action stays at the bottom of the screen while the list scrolls (thumb reach). */
 body #mcqViewport .practice-directory {display:flex;flex-direction:column;min-block-size:100%;padding-block-end:0}
 body #mcqViewport .practice-directory>.directory-results {flex:1 0 auto}
@@ -111,7 +127,7 @@ body #mcqViewport .directory-tools .directory-start[aria-disabled=true] {backgro
 
 /* Every disclosure has the same marker, with the closed direction set on its own summary. */
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
-  details:not(.book-note-entry)>summary:not([hidden]),
+  details:not(.book-note-entry,.chapter-sources,.chapter-misprints,.answer-sources,[data-reading-extra=hams])>summary:not([hidden]),
 #desk details>summary:not([hidden]) {
   --fold-angle:-45deg;
   align-content:center;
@@ -130,9 +146,6 @@ body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardVie
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
   details[open]>summary:not([hidden]),#desk details[open]>summary:not([hidden]) {--fold-angle:45deg}
 body #panel :is(#cramBody) .reading-sources>summary {display:block!important;padding-inline-start:20px!important}
-body #reader #copy details.chapter-sources>summary:not([hidden])::before {
-  position:absolute;display:block;margin:0;transform:translateY(-50%) rotate(var(--fold-angle));
-}
 html body #reader #copy.reading-copy [class].reading-source-former:not(.reading-revealed-target),
 html body #tableViewer .reading-source-former:not(.reading-revealed-target) {display:none!important}
 body #reader #copy .reading-page-anchor::before {content:none}
@@ -143,10 +156,6 @@ body #reader #copy :is(.chapter-sources,.answer-sources)>summary {min-height:var
 body #reader #copy .chapter-sources>div {margin-block:.45em}
 body :is(#reader #copy,#panel #cramBody) :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 body :is(#reader #copy,#panel #cramBody) .reading-row-year {display:block;margin-block-start:3px}
-body #reader #copy[data-chapter-id^=law] :is(h2,h3,h4),
-body #reader #copy[data-chapter-id^=law] .law-lesson>h2 {
-  font:600 var(--type-heading)/1.35 var(--ui);margin-block:.7em .3em;
-}
 body #reader #copy[data-chapter-id^=law] blockquote {
   margin:.6em 0;padding:.5em .7em;border:0;border-radius:6px;
   background:var(--soft);font-size:var(--type-control);
@@ -156,13 +165,10 @@ body #reader #copy[data-chapter-id^=law] blockquote>p+p {margin-block-start:.5em
 body #reader #copy[data-chapter-id^=law] :is(ul,ol) {padding-inline-start:1.4em}
 body #reader #copy[data-chapter-id^=law] li {margin-block:.25em;text-align:start}
 body #reader #copy[data-chapter-id^=law] .law-source-directory li {margin:0;padding-block:3px}
-body #reader #copy #study-key-numbers>summary {margin:0}
-body #reader #copy #study-key-numbers>summary h2 {margin:0}
-body #reader #copy #study-key-numbers>div:first-of-type {margin-block:0;padding-block:0}
 body #reader #copy #study-key-numbers .reading-past-list {display:none!important}
 
 /* The end of a chapter: Next chapter and Mark as read. */
-body #reader .chapter-nav {
+body #reader .chapter-nav:not(.reading-finished) {
   display:flex;align-items:center;flex-wrap:wrap;gap:5px;
   margin-block:14px 8px;padding-block:8px 2px;border-block-start:1px solid var(--rule);
 }
@@ -197,12 +203,14 @@ body .question-search .question-sitting[open]>summary::before {transform:rotate(
   display:flex;align-items:center;gap:8px;margin:0;padding:0;border-block-end:1px solid var(--rule);
 }
 .question-list-entry:last-child {border-block-end:0}
+.question-list-entry:nth-of-type(even) {background:var(--stripe)}
 body .question-list-entry>.directory-question {
   display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s2);align-items:center;
   flex:1;min-inline-size:0;min-height:var(--tap-min);width:100%;padding:var(--s1);
   border:0;border-radius:0;background:transparent;text-decoration:none;color:var(--ink);
   font:400 var(--type-body)/1.4 var(--reading);text-align:start;
 }
+body .directory-question[data-question-id] .directory-stem {font:600 var(--page-size)/var(--page-line) var(--reading)}
 body .question-list-entry>.directory-question:is(a,button):is(:hover,:focus-visible,[aria-current]) {background:var(--accent-soft)}
 body .question-list-entry>.directory-question[data-question-id] {
   grid-template-columns:minmax(0,1fr);gap:var(--s1);padding-block:var(--s2);

@@ -1,7 +1,7 @@
 /* Notebook uses the reader's toggles, colour picker, disclosure arrows and action sheet. */
 body #panel > [data-pane=notebook] {overflow-anchor:none}
 body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {padding-block-end:calc(var(--tabs-height) + 4px)}
-.notebook-empty {padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
+.notebook-empty {padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
 #notebookFilters,#notebookOrder {margin-block:4px 6px}
 #notebookChapterList.nb-recent {
   display:flex;flex-direction:column;reading-flow:flex-visual;
@@ -9,6 +9,10 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   & .nb-chapter-summary {display:none}
   & .nb-list>li {border-bottom:var(--nb-rule);border-top:0}
   & .nb-item {margin-block:5px}
+  & .nb-recent-source {
+    color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui);
+    margin:var(--heading-gap) 0 8px;overflow-wrap:anywhere
+  }
   & .nb-line {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;white-space:normal}
   & .nb-originals .nb-line {display:block;white-space:pre-line}
   & .nb-originals>.nb-section-name {font-size:var(--type-label);min-block-size:var(--tap-min)}
@@ -17,7 +21,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
 #notebookSearchWrap {display:flex;align-items:center;gap:10px;margin-block-end:8px}
 #notebookSearch {
   min-inline-size:0;flex:1 1 10em;inline-size:100%;
-  padding:7px 10px;border:1px solid var(--control);border-radius:8px;
+  padding:7px 10px;border:1px solid var(--line);border-radius:var(--radius);
   background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.35 var(--ui)
 }
 #notebookSearchWrap #notebookColour {flex:0 1 auto;max-inline-size:45%;font-size:var(--type-label)}
@@ -29,7 +33,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   color:var(--accent);background:none;border:0;font:600 var(--type-control)/1.25 var(--ui)
 }
 #notebookChapterList {
-  --nb-rule:1px solid var(--sheet-edge);
+  --nb-rule:1px solid var(--line);
   color:var(--ink);font:400 var(--type-body)/1.5 var(--ui);
   & details {margin:0;padding:0;border:0;background:none}
   & .nb-chapter {border-bottom:var(--nb-rule)}
@@ -39,10 +43,10 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   }
   & summary {min-block-size:44px;box-sizing:border-box;cursor:pointer}
   & .nb-heading {min-width:0;overflow-wrap:anywhere}
-  & .nb-chapter-summary {font-weight:600}
+  & .nb-chapter-summary {color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
   & .nb-chapter[open]>.nb-chapter-summary {color:var(--accent)}
   & .nb-counts {flex:none;font:500 var(--type-label)/1.3 var(--ui);font-variant-numeric:tabular-nums;margin-inline-start:auto;color:var(--muted)}
-  & .nb-view-title {font:600 var(--type-label)/1.3 var(--ui);color:var(--muted);padding-inline:8px;background:var(--soft)}
+  & .nb-view-title {font:700 var(--type-label)/1.3 var(--ui);color:var(--title);padding-inline:8px;background:var(--pale)}
   & .nb-section-name {font:500 var(--type-control)/1.4 var(--ui)}
   & .nb-reading-section+.nb-reading-section,& .nb-originals {border-top:var(--nb-rule)}
   & .nb-originals>.nb-section-name {font-weight:600;color:var(--muted)}
@@ -61,7 +65,7 @@ body #panel[open][data-primary=true] > [data-pane=notebook]:not([hidden]) {paddi
   & .nb-selection {font-weight:600}
   & .nb-typed-note,& .nb-source {display:block;font:500 var(--type-control)/1.45 var(--ui)}
   & .nb-typed-note {color:var(--accent);white-space:pre-line;margin-top:4px}
-  & .nb-source {color:var(--muted);font-size:var(--type-label);margin-block-end:3px}
+  & .nb-source {color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--ui);margin-block-end:5px}
   & .nb-row-actions {
     display:grid;place-items:center;box-sizing:border-box;padding:0;border:0;background:none;color:var(--muted);
   }

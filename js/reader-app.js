@@ -216,12 +216,11 @@ appTabs.addEventListener('click',()=>{
   if(media?.zoom.open)media.closeZoom(true);
   if(media?.dialog?.open)media.dialog.close();
 },true);
-const tabIcon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+path+'</svg>';
 for(const link of appTabs.querySelectorAll('a')){
   const button=document.createElement('button');button.type='button';Object.assign(button.dataset,link.dataset);
   button.append(...link.childNodes);link.replaceWith(button);
 }
-fab.className='header-notebook';fab.id='headerNotebook';fab.removeAttribute('aria-haspopup');fab.removeAttribute('aria-expanded');fab.dataset.panel='notebook';fab.dataset.tab='notebook';fab.setAttribute('aria-label','Notebook');fab.title='Notebook';fab.innerHTML=tabIcon('<rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 7h4M3 12h4M3 17h4M10 8h6M10 12h6"/>')+'';
+fab.className='header-notebook';fab.id='headerNotebook';fab.removeAttribute('aria-haspopup');fab.removeAttribute('aria-expanded');fab.dataset.panel='notebook';fab.dataset.tab='notebook';fab.setAttribute('aria-label','Notebook');fab.title='Notebook';fab.innerHTML=HazzardIcon('notebook');
 const chapterHeader=document.createElement('header');chapterHeader.id='chapterHeader';
 function trailButton(label){
   const button=document.createElement('button');
@@ -308,38 +307,30 @@ const markBar=document.createElement('div');markBar.id='markBar';markBar.hidden=
 markBar.prepend($('#highlightEditor'));
 let scrollIntentUntil=0;
 const undoToast=document.createElement('div');undoToast.id='markUndoToast';undoToast.hidden=true;
-undoToast.innerHTML='<span role="status">Highlight deleted</span><button type="button">Undo</button>';
+undoToast.innerHTML='<span class="sr-only" role="status"></span><button class="quiet" type="button" aria-label="Undo" title="Undo">'+HazzardIcon('undo')+'</button>';
+chapterHeader.append(undoToast);
 let undoAction;
-function clearMarkUndo(){undoAction=null;undoToast.hidden=true;delete undoToast.dataset.place;syncMarkingUI();}
-function offerMarkUndo(action,message,insideEditor=false,stroke=null){
+function clearMarkUndo(){undoAction=null;undoToast.hidden=true;}
+function offerMarkUndo(action,message){
   if(!action)return;
-  // The flashcard decision is part of this removal. Start the Undo window after
-  // the dialog closes, so its own button press cannot dismiss the new action.
+  // Start the Undo window after the flashcard decision closes.
   const decision=$('#keepFlashcards');
   if(decision.open){
-    decision.addEventListener('close',()=>offerMarkUndo(action,message,insideEditor,stroke),{once:true});
+    decision.addEventListener('close',()=>offerMarkUndo(action,message),{once:true});
     return;
   }
-  delete undoToast.dataset.place;
-  (insideEditor?readingTools.editor:document.body).append(undoToast);
-  undoToast.querySelector('[role=status]').textContent=message;
   undoAction=action;undoToast.hidden=false;
-  if(!insideEditor){
-    const box=undoToast.getBoundingClientRect();
-    const footer=document.querySelector('#mcqViewport:not([hidden]) > :is(.mcq-actions,.sim-actions)');
-    const bottom=Math.min($('#appTabs').getBoundingClientRect().top,footer?.getBoundingClientRect().top??Infinity);
-    // Above the bottom tabs, off the lines being read. At the top only when the mark itself is down there.
-    if(!stroke||stroke.bottom<bottom-box.height-10){
-      undoToast.dataset.place='bottom';
-      undoToast.style.setProperty('--undo-floor',(innerHeight-bottom)+'px');
-    }
-  }
-  syncMarkingUI();if(insideEditor&&!markBar.hidden)readingTools.positionMarkBar();
-  HazzardTransient.arm('#markUndoToast',clearMarkUndo);
+  undoToast.querySelector('[role=status]').textContent=message;
+  setHeaderHidden(false);
+  HazzardTransient.arm('#markUndoToast',clearMarkUndo,7000);
 }
 HazzardControls.offerUndo=offerMarkUndo;
-undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.undo));}};
-document.addEventListener('pointerdown',event=>{if(undoAction&&!undoToast.contains(event.target)&&!event.target.closest('#highlightEditor'))clearMarkUndo();},true);
+undoToast.querySelector('button').onclick=()=>{
+  const action=undoAction;
+  clearMarkUndo();
+  try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}
+  catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.undo));}
+};
 document.addEventListener('keydown',e=>{
   if(undoAction&&(e.ctrlKey||e.metaKey)&&!e.shiftKey&&HazzardControls.letterKey(e)==='z'&&!e.target.closest('input,textarea,[contenteditable]:not([contenteditable="false"])')){
     e.preventDefault();undoToast.querySelector('button').click();
@@ -1070,7 +1061,8 @@ function markReadingLanding(){
    if(!saved||saved.chapter!==cid||!Number.isSafeInteger(saved.offset)||saved.offset<0||!Number.isFinite(saved.y)||readerScroll.inert||mcq?.active||panel.open)return false;
    const parts=unitMap.get(saved.unit)?.parts||[],part=parts[saved.part]||parts[0];
   if(!part?.isConnected||part.textContent.slice(Math.max(0,saved.offset-16),saved.offset+16)!==saved.text)return false;
-   const fold=part.closest('details.reading-table,details.reading-guide');
+   window.HazzardTables?.revealRow(part);
+   const fold=part.closest('details.reading-guide');
    if(fold&&!HazzardRevisionFocus.hides(fold))readingTools.setReadingFold(fold,true);
    if(!part.getClientRects().length)return false;
   const walk=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let offset=saved.offset,node;
@@ -1703,6 +1695,19 @@ function syncHeaderHeight(entries){
 }
 // Observe the box that is recorded: a change of padding alone leaves the content box, and a stale height, unchanged.
 new ResizeObserver(entries=>syncHeaderHeight(entries)).observe(chapterHeader,{box:'border-box'});
+const headerTitle=$('#chapterHeaderTitle');
+let fitHeaderFrame;
+function fitHeaderTitle(){
+  cancelAnimationFrame(fitHeaderFrame);
+  fitHeaderFrame=requestAnimationFrame(()=>{
+    headerTitle.classList.remove('long-header-title');
+    const lineHeight=parseFloat(getComputedStyle(headerTitle).lineHeight);
+    headerTitle.classList.toggle('long-header-title',headerTitle.offsetHeight>lineHeight*2+1);
+  });
+}
+new MutationObserver(fitHeaderTitle).observe(headerTitle,{childList:true,characterData:true,subtree:true});
+new ResizeObserver(fitHeaderTitle).observe(chapterHeader,{box:'content-box'});
+document.fonts.ready.then(fitHeaderTitle);
 new ResizeObserver(entries=>{const entryH=entries[0]?.borderBoxSize?.[0]?.blockSize;const h=Math.round(Number.isFinite(entryH)?entryH:findBar.offsetHeight);if(h>0&&h!==lastFindBarHeight){lastFindBarHeight=h;document.documentElement.style.setProperty('--find-bar-height',h+'px');}}).observe(findBar,{box:'border-box'});
 let topBarHidden=false;
 let touchActive=false,nativeScrollTouch=false,nativeScrollTimer=0,touchStartY=0,touchStartX=0,touchStartTime=0,touchLastY=0,touchLastTime=0,touchVelY=0,touchMaxMove=0;
@@ -1922,11 +1927,17 @@ if(matchMedia('(pointer: coarse)').matches){
   addEventListener('pointerdown',event=>{
     if(event.pointerType==='touch'&&event.isPrimary)blockedAtContact=blocked();
   },true);
+  function tableScrollsSideways(target){
+    return ['.table-wrap','.mcq-lab-scroll'].some(selector=>{
+      const container=target.closest(selector);
+      return container&&container.scrollWidth>container.clientWidth+1;
+    });
+  }
   addEventListener('touchstart',event=>{
     reset();swallowClick=false;
     const target=event.target;
     if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel')||
-       target.closest('input,textarea,select,table,.table-wrap,.mcq-lab-scroll,#appTabs')||!atTop(target))return;
+       target.closest('input,textarea,select,#appTabs')||tableScrollsSideways(target)||!atTop(target))return;
     const finger=event.touches[0];
     pull={target,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
   },{capture:true,passive:true});
@@ -2777,7 +2788,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        readingTools.openingBookTail(copy,routeChapter):null;
      if(!questions){
        delete readerScroll.dataset.pendingLayout;
-       if(readingPage)media?.fitReadingTables();
      }
      if(tail){
        await readingTools.appendBookTail(tail,isCurrent);

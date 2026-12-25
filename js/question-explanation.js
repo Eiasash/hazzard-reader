@@ -915,7 +915,31 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     mark.closest('.answer-source-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
   }
   const answerDirection=text=>HazzardChapterContent.textDir(text);
-  function answerOverview(section,q,order,accepted=q.accepted||[q.c]){
+  function labelExamTraps(body){
+    for(const trap of body.querySelectorAll('.mistake-trap')){
+      if(trap.querySelector(':scope > .trap-label'))continue;
+      const lead=HazzardChapterContent.blockLead(trap.textContent);
+      if(lead?.kind!=='trap')continue;
+      const heading=document.createElement('strong');
+      heading.className='trap-label';heading.dataset.readerMetadata='answer-heading';
+      heading.innerHTML=HazzardIcon('warning')+(answerDirection(trap.textContent)==='rtl'?'מלכודת בבחינה':'Exam trap');
+
+      // Retain the exact original prefix for saved highlight offsets.
+      const walker=proseWalker(trap),parts=[];
+      let remaining=lead.length,node;
+      while(remaining>0&&(node=walker.nextNode())){
+        parts.push([node,Math.min(node.length,remaining)]);
+        remaining-=node.length;
+      }
+      for(const [part,length] of parts){
+        if(length<part.length)part.splitText(length);
+        const prefix=document.createElement('span');
+        prefix.className='mcq-trap-prefix';part.before(prefix);prefix.append(part);
+      }
+      trap.prepend(heading);
+    }
+  }
+  function answerOverview(section,q,order,accepted,actions){
     if(!section||section.dataset.answerLayout)return;
     const body=section.querySelector(':scope > .mcq-mixed');
     if(!body)return;
@@ -982,7 +1006,20 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const heading=document.createElement('h2');
     heading.className='mcq-explanation-title';heading.dataset.readerMetadata='answer-heading';
     heading.textContent=he?'\u05d4\u05e1\u05d1\u05e8':'Explanation';
-    section.prepend(heading);
+    const header=document.createElement('div');
+    header.className='mcq-explanation-head';
+    header.dataset.readerMetadata='answer-heading';
+    header.append(heading);
+    if(actions)header.insertAdjacentHTML('beforeend',actions);
+    section.prepend(header);
+    if(concept?.querySelector('.answer-lead')&&!concept.classList.contains('mcq-answer-declaration')){
+      const point=document.createElement('div'),title=document.createElement('h3');
+      point.className='mcq-key-point';
+      title.dataset.readerMetadata='answer-heading';
+      title.innerHTML=HazzardIcon('bulb')+(he?'נקודה מרכזית':'Key point');
+      concept.before(point);
+      point.append(title,concept);
+    }
     // The option he picked, when wrong, is marked in its explanation block as on the option rows above.
     const owner=section.closest('.mcq-question,.mcq-page');
     const pickedRow=owner?.querySelector('.mcq-options .mcq-option.wrong');
@@ -994,23 +1031,46 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       option.classList.toggle('picked',!right&&index===picked);
       const letter=questionScript(q).letters[order.indexOf(index)];
       option.setAttribute('aria-label',he?'תשובה '+letter+(right?' נכונה':' שגויה'):'Option '+letter+(right?', correct':', incorrect'));
+      option.dir=lang.dir;
       const icon=option.querySelector('.mcq-explanation-icon');
-      if(icon)icon.textContent=right?'✓':'✗';
+      if(icon){icon.textContent=letter||'';option.prepend(icon);}
+      const reason=option.querySelector('.mcq-option-reason');
+      if(reason)reason.dir=lang.dir;
+      const lead=option.querySelector('.mcq-option-lead');
+      if(lead){
+        lead.parentElement.dir=lang.dir;
+        const name=lead.querySelector('span:not(.mcq-option-letter)');
+        if(name)lead.dir=answerDirection(name.textContent);
+        if(name&&lead.nextElementSibling?.matches('.mcq-option-rationale')&&!/[.!?׃]$/u.test(name.textContent.trim())){
+          const separator=document.createElement('span');
+          separator.dataset.readerMetadata='option-punctuation';
+          separator.textContent='. ';
+          lead.after(separator);
+        }
+      }
+    }
+    if(blocks.length){
+      const breakdown=document.createElement('h3');
+      breakdown.className='mcq-breakdown-title';
+      breakdown.dataset.readerMetadata='answer-heading';
+      breakdown.textContent=he?'ניתוח התשובות':'Answer breakdown';
+      blocks[0].before(breakdown);
     }
     // Move only complete, separate choice blocks. The question's displayed
     // letters and the source indexes used by saved marks stay on their nodes.
-    if(picked!==null&&!accepted.includes(picked)&&!q.reviewLayout&&q.source!=='harrison-rq'&&blocks.length===order.length){
+    if(picked!==null&&!accepted.includes(picked)&&blocks.length){
       const byIndex=new Map(blocks.map(block=>[Number(block.dataset.optionIndex),block]));
-      if(byIndex.has(picked)&&order.every(i=>byIndex.has(i))){
+      if(byIndex.has(picked)){
         const first=document.createTextNode('');
         blocks[0].before(first);
-        for(const i of [picked,...order.filter(i=>accepted.includes(i))])first.before(byIndex.get(i));
+        for(const i of [picked,...order.filter(i=>accepted.includes(i)&&byIndex.has(i))])first.before(byIndex.get(i));
         first.remove();
       }
     }
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
     }
+    labelExamTraps(body);
     answerSourceLine(section,body,sources,he,q.t);
   }
 
@@ -1107,13 +1167,13 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           // A plain inline letter sets the heading's own base direction. The choice
           // may wrap beside it, even inside a rationale written in the other language.
           const label=document.createElement('span'),name=document.createElement('span');
-          label.className='mcq-option-letter';label.textContent=letter;
+          label.className='mcq-option-letter';label.textContent=letter+' ';
           // Match the option row, including mixed choices that start in Latin script.
           const richName=option.firstElementChild;
           name.dir=richName?.dir||answerDirection(actual||original.slice(letter.length));
           if(richName?.matches('p:only-child'))name.append(...richName.childNodes);
           else name.textContent=actual||original.slice(letter.length).trim();
-          lead.replaceChildren(label,' ',name);
+          lead.replaceChildren(label,name);
           lead.className='mcq-option-lead';lead.dir='auto';
           lead.parentElement.dir=script.dir;
           const reasoning=document.createElement('span');reasoning.className='mcq-option-rationale';
@@ -1197,7 +1257,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const option=document.createElement('div');option.className='mcq-mixed';option.dir='auto';option.lang=questionScript({q:q.o[i]}).lang;option.style.display='inline-block';option.innerHTML=optionHTML(q,i);
       answer.append(label,option);
     });
-    box.prepend(answer);return finish();
+    answer.dataset.answerGenerated='';box.prepend(answer);return finish();
   }
   // The one explanation block of every question screen (Today, sets, the bank, a timed test's answers, a past paper's
   // review, a retired or held-out question opened from Notebook) and of every language: the section, then its layout
@@ -1259,13 +1319,13 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   addEventListener('storage',event=>{
     if(event.key===null||event.key===HazzardStorage.explanationFlags.key)refreshFlags();
   });
-  function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false}={}){
+  function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false,actions=''}={}){
     if(!section)return;
     const question=section.closest('.mcq-question');
     for(const line of question?.querySelectorAll(':scope > .mcq-result,:scope > .mcq-official-order')||[]){
       isolateAnswerLabels(line,line.textContent);
     }
-    answerOverview(section,q,order,accepted);summaryPassage(section,summary);
+    answerOverview(section,q,order,accepted,actions);summaryPassage(section,summary);
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
     mountExplanationFlag(section,q.id);
   }

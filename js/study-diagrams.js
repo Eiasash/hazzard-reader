@@ -141,7 +141,7 @@ window.HazzardDiagrams=(()=>{
     if(type==='bar'){
       const x=n=>12+(width-24)*(n-min)/span;
       for(const d of data){
-        const name=lines(d.label+' ·\u00a0'+d.value,width-26);label(svg,name,labelX,height+14,'start');height+=name.length*21+3;
+        const name=lines(d.label.includes('('+d.value+'x)')?d.label:d.label+' ·\u00a0'+d.value,width-26);label(svg,name,labelX,height+14,'start');height+=name.length*21+3;
         svg.append(node('rect',{x:12,y:height,width:width-24,height:9,rx:4,class:'diagram-track'}));
         svg.append(node('rect',{x:Math.min(x(0),x(d.n)),y:height,width:Math.abs(x(d.n)-x(0)),height:9,rx:4,class:'diagram-bar'}));height+=27;
       }
@@ -205,6 +205,7 @@ window.HazzardDiagrams=(()=>{
       pre.before(fig);fig.append(caption,svg);
        if(!hideSources&&result.pages.length){const cite=document.createElement('small');cite.textContent=result.pages.join(' · ');fig.append(cite);}
       pre.hidden=true;fig.append(pre);
+      window.HazzardTables?.mountFigure(fig);
     }
   }
   // A cached chapter can return after the reader changed text size or font.

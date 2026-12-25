@@ -536,10 +536,6 @@ window.HazzardDrugs = (() => {
       for(const letter of sortedLetters){
         const jump=el('button',letter);jump.type='button';jump.dataset.letter=letter;jump.setAttribute('aria-label','Jump to '+letter);jumps.append(jump);
       }
-      // Keep the alphabet in reading order down each column, with full-size touch cells.
-      const columns=groups.size>13?2:1;
-      panel.style.setProperty('--letter-columns',columns);
-      letters.style.setProperty('--letter-rows',Math.ceil(groups.size/columns)||1);
       letters.replaceChildren(jumps);rail.hidden=groups.size<2;
       status.textContent=matches.length.toLocaleString('en-GB')+(matches.length===1?' entry':' entries');
       if(!matches.length){results.replaceChildren(el('p','No matching drug or class.'));return;}

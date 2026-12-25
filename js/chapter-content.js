@@ -1171,15 +1171,19 @@ function markTraps(root){
     if(!box.hasAttribute('dir'))box.dir=textDir(el.textContent);
   }
 }
-// Screens without saved-highlight units (explanations, flashcards): the same folds and trap blocks.
+// Explanations and flashcards share the reading boxes without chapter highlight units.
 function decorateBlocks(root){
   for(const el of [...root.querySelectorAll('p,li')]){
     if(el.querySelector('p,li')||el.closest('summary,.study-current-practice,.mcq-option-explanation,'+generatedSelector))continue;
     const lead=blockLead(el.textContent);
     if(lead?.kind!=='practice')continue;
     const box=el.parentElement?.matches('blockquote,.note')&&el.parentElement.firstElementChild===el?el.parentElement:el;
-    const dir=textDir(el.textContent),fold=practiceFold(dir==='rtl');
-    fold.dir=dir;fold.lang=dir==='rtl'?'he':'en';
+    const dir=textDir(el.textContent),he=dir==='rtl';
+    const fold=document.createElement('div'),heading=document.createElement('h3');
+    fold.className='study-current-practice';fold.dir=dir;fold.lang=he?'he':'en';
+    heading.className='hook-heading';heading.dataset.readerMetadata='study-heading';
+    heading.innerHTML=HazzardIcon('warning')+(he?'נוהג עדכני':'Current practice');
+    fold.append(heading);
     if(box.tagName==='LI'){
       const body=document.createElement('div');body.className='reader-guidance';body.dir=dir;
       body.append(...box.childNodes);fold.append(body);box.append(fold);
