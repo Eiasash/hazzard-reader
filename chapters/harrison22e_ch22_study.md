@@ -21,7 +21,7 @@ Petersdorf and Beeson's 1961 inpatient time-based definition (≥3 weeks, ≥38.
 | **Biochemistry & proteins** | Electrolytes, creatinine, total protein, **protein electrophoresis (PEP)**, ALP, ALT, AST, LDH, **creatine kinase (CK)** | Shotgun biochemical panels |
 | **Immunologic** | **ANA** and **rheumatoid factor (RF)** | Microbiologic serologies without localizing clues |
 | **Microbiology & urine** | Urinalysis, **blood cultures (n = 3)**, **urine culture**, **TST or IGRA** | **>3 blood cultures** or **>1 urine culture** (unless drawn on antibiotics or within 1 week after stopping) |
-| **Imaging** | **Chest x-ray** and **abdominal ultrasonography** (lower cost, less radiation, no side effects than CT) | **Echocardiography**, thoracic/abdominal CT, sinus radiography, GI endoscopy/radiology, bone marrow biopsy, liver biopsy, bronchoscopy |
+| **Imaging** | **Chest x-ray** and **abdominal ultrasonography** (preferred to CT for lower cost, less radiation and no side effects) | **Echocardiography**, thoracic/abdominal CT, sinus radiography, GI endoscopy/radiology, bone marrow biopsy, liver biopsy, bronchoscopy |
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> September 2024 Q149 awarded credit for all four choices. The standard initial workup includes abdominal ultrasonography, serum protein electrophoresis, antinuclear antibodies and three blood cultures. <strong>Echocardiography is directed by clues</strong> such as suspected endocarditis. Inflammation of unknown origin uses the same initial workup and requires at least three weeks of raised inflammatory markers on multiple occasions in an immunocompetent person without fever (pp. 149, 153).</p></div>
 
@@ -42,7 +42,7 @@ Patients with FUO **most often have an atypical presentation of a common disease
 <p data-content-block="how-to-read"><strong>How to read Table 22-1 and the "FUO paradox"</strong></p>
 
 - **Western vs non-Western shift:** **Noninfectious inflammatory diseases (NIIDs)**—accounting for up to **one-third** of cases—are the leading diagnosed category in Western cohorts, whereas **infections** dominate non-Western cohorts (infection risk is **>4× higher in Southern Asia** and **3× higher in Far East Asia** than Europe; ***Mycobacterium tuberculosis*** causes up to **half of infections** outside Western nations) (pp. 149–150). Outside Western Europe NIIDs still exceed malignancy (medians 23 vs 14% other European/Turkey, 15 vs 7% Middle East, 19 vs 13% Asia, table above) [p. 149].
-- **The FUO paradox:** Remaining undiagnosed is **2–5× higher in Europe than Asia** (up to **>50%** in Western cohorts) despite advanced imaging—because modern CT/MRI/PET-CT and earlier care resolve straightforward fevers before 3 weeks, leaving only the hardest cases (pp. 149–150). **Recurrent inflammation** (fever-free intervals **≥2 weeks**), duration **>12 months**, and a **normal PET/CT** all lower diagnostic yield, though TB, spondylodiscitis, and endocarditis occur at >3 months and **lymphoma even at >12 months** (p. 150).
+- **The FUO paradox:** Remaining undiagnosed is **2–5× higher in Europe than Asia** (up to **>50%** in Western cohorts) despite advanced imaging—because modern CT/MRI/PET-CT and earlier care resolve straightforward fevers before 3 weeks, leaving only the hardest cases (pp. 149–150). **Recurrent inflammation** (fever-free intervals of **at least 2 weeks**) lowers the chance of finding a diagnosis. So does a symptom duration of **more than 12 months**. A **normal PET/CT** is also linked to a lower chance of a diagnosis. Still, TB, spondylodiscitis and endocarditis have been described after more than 3 months of symptoms, and **lymphoma even after more than 12 months**.
 
 **High-yield etiologic categories (pp. 150–151, 153; Table 22-2):**
 
@@ -111,7 +111,7 @@ When PDC-guided tests fail to establish a diagnosis, **18F-FDG-PET/CT** is the p
 | FUO temperature, frequency, and duration criteria | ≥38.3°C (≥101°F) on ≥2 occasions; ≥3 weeks; immunocompetent | p. 149 · 2026 |
 | IUO duration and baseline culture requirement | Elevated CRP/ESR ≥3 weeks (normal T); 3 negative blood cultures | p. 149 · 2024 |
 | Western Europe FUO median proportions (NIID / No diagnosis / Infection / Malignancy) | 25% NIID (up to 1/3) / 39.5% no diagnosis (up to >50%) / 15.5% infection / 11% malignancy | pp. 149–150 |
-| Middle East / Asia median infection share in FUO | 66% (Middle East) / 42% (Asia; up to 50% of non-Western infections = TB) | pp. 149–150 |
+| Middle East / Asia median infection share in FUO | The median share is 66% in the Middle East and 42% in Asia. Up to half of all infections outside Western nations are caused by *M. tuberculosis*. | <span class="study-source-link">pp. 149–150</span> |
 | Giant cell arteritis prevalence in elderly FUO & biopsy age threshold | Up to 17% of elderly FUO; temporal artery biopsy recommended if ≥55 years | p. 153 · 2026, 2023 |
 | Solid tumors most commonly causing FUO | 6 primaries: breast, colon, hepatocellular, lung, pancreatic, renal cell | p. 151 · 2022 |
 | Drug fever resolution cutoff after stopping culprit drug | ≤72 hours (>72 h persistence makes drug unlikely) | p. 153 |

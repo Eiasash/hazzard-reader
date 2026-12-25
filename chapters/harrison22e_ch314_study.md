@@ -14,7 +14,7 @@ Shock results most commonly from impaired oxygen delivery in circulatory failure
   - `SV ∝ (Preload × Contractility) / SVR`
   - `CaO₂ (mL/dL) = (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003)`
 - **Three progressive stages of shock (p. 2311):**
-  1. **Compensated shock (preshock):** Host compensation (↑HR/CO in early sepsis; ↑SVR/HR in early hemorrhage) maintains BP without overt organ failure; labs may already reveal mild lactate, creatinine, or troponin elevation.
+  1. **Compensated shock (preshock):** compensation keeps BP up, with no overt signs of significant organ dysfunction. In early sepsis, heart rate and CO rise. In early hemorrhage, SVR and heart rate rise. Labs may already show a mild rise in creatinine, troponin or lactate.
   2. **Decompensated shock (true shock):** Compensatory mechanisms are overwhelmed, producing overt organ dysfunction (e.g., encephalopathy, oliguria, hypotension); **still reversible** with prompt restoration of oxygen delivery.
   3. **Irreversible shock:** Permanent organ injury progressing to multisystem organ dysfunction and death.
 - **Epidemiology and mortality across settings (p. 2311):** In an emergency department cohort (Denmark, n = 1553), etiologies were hypovolemic **30.8%**, septic **27.2%**, nonseptic distributive **23.4%**, cardiogenic **14%**, and obstructive **0.9%**. In general ICUs, **septic shock predominates (62%)**, followed by hypovolemic (**16%**), cardiogenic (**15%**), and obstructive (**2%**); in cardiac ICUs, cardiogenic shock accounts for **66%**. In the Danish ED cohort, **septic shock (56.2%)** and **cardiogenic shock (52.3%)** carried the highest 90-day mortality, whereas hypovolemic shock had a lower mortality rate.
@@ -84,10 +84,10 @@ A cardinal rule of shock management is to **initiate resuscitation simultaneousl
 
 - **Oxygenation, ventilation, and antibiotics (p. 2315):** Titrate supplemental O₂ to **SpO₂ 92–95%**. Intubate promptly for refractory hypoxemia or inability to sustain the high minute ventilation compensating for metabolic acidosis; apply **lung-protective low tidal volumes**, optimized PEEP, and **daily sedation cessation** (**few data support noninvasive ventilation in shock**). Whenever sepsis is entertained, administer **broad-spectrum antibiotics immediately** (every hour of delay increases mortality; obtain cultures first when feasible, **never delay antibiotics** for cultures; stop antibiotics if sepsis is excluded).
 - **Urgent etiology-specific lifesaving interventions (p. 2315):**
-  - *Distributive:* **Anaphylaxis** -> remove allergen + **epinephrine** + IV fluids/pressors; **adrenal crisis** -> **IV stress-dose steroids**.
-  - *Cardiogenic:* Arrhythmias -> ACLS/pacemaker; acute ischemia -> revascularization/mechanical support; acute valve rupture -> emergency surgery.
+  - *Distributive:* For **anaphylaxis**, remove the allergen, give **epinephrine**, and support the circulation with IV fluids and pressors. For **adrenal crisis**, give **IV stress-dose steroids**.
+  - *Cardiogenic:* Arrhythmias may need ACLS treatment or a pacemaker. In acute ischemia, consider revascularization and temporary mechanical support. With acute valve rupture, emergency surgery may be considered.
   - *Hypovolemic (hemorrhage):* Trauma surgery or GI endoscopy/interventional radiology; stop anticoagulants; always hunt for **occult bleeding** (long-bone/hip fractures, retroperitoneum, GI tract).
-  - *Obstructive:* **Tension PTX** -> immediate decompression; **proximal PE** -> evaluate for thrombolysis or surgical embolectomy; **ascending aortic dissection** -> urgent surgery.
+  - *Obstructive:* A **tension PTX** needs immediate decompression. A **proximal PE** needs evaluation for thrombolysis or surgical removal of the clot. **Ascending aortic dissection** may need urgent surgery.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In hypovolemic shock from ongoing hemorrhage (e.g., GI bleeding in an anticoagulated patient), <strong>start IV volume resuscitation immediately</strong> and give packed RBCs—do <strong>not</strong> start vasopressors before intravascular volume status has been optimized [pp. 2314–2315].</p></div>
 

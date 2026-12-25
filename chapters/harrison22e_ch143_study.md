@@ -80,7 +80,8 @@ Much of the neurologic injury arises from the **host inflammatory response**—a
 | ***S. pneumoniae*** | Penicillin MIC (μg/mL): <0.06 sensitive (Penicillin G), >0.12 resistant. Cephalosporin MIC (μg/mL): ≤0.5 sensitive (ceftriaxone/cefotaxime). Cephalosporin MIC (μg/mL): 1 intermediate, ≥2 resistant. **Cephalosporin MIC (μg/mL) >1: add vancomycin** (with ceftriaxone/cefotaxime/cefepime). Rifampin may be added for synergy (never monotherapy). IV course: **2 weeks**. | Perform **repeat LP at 24–36 h** to document CSF sterilization. Failure to sterilize = presumptive resistance. **Intraventricular** vancomycin is preferred over intrathecal |
 | ***L. monocytogenes*** | **Ampicillin (≥3 weeks)** + **gentamicin** (2 mg/kg load, then 7.5 mg/kg/d q8h) if critically ill | Penicillin allergy alternative: **TMP-SMX** (TMP 10–20 / SMX 50–100 mg/kg/d q6h) |
 | ***Staphylococci*** | MSSA: **nafcillin** (12 g/d q4h); MRSA / PCN allergy: **vancomycin** | Monitor CSF; if not sterile at **48 h** on IV vancomycin, add **intraventricular or intrathecal vancomycin 20 mg once daily** |
-| **Gram-negative bacilli** | Ceftriaxone/cefotaxime/ceftazidime (**3 weeks**); ***P. aeruginosa***: **ceftazidime, cefepime, or meropenem** | *H. influenzae*: ceftriaxone/cefotaxime if β-lactamase positive (ampicillin if negative); *S. agalactiae*: penicillin G or ampicillin; *B. fragilis* / *Fusobacterium*: metronidazole |
+| **Gram-negative bacilli** | Ceftriaxone/cefotaxime/ceftazidime (**3 weeks**); ***P. aeruginosa***: **ceftazidime, cefepime, or meropenem** | *H. influenzae*: ceftriaxone/cefotaxime if β-lactamase positive (ampicillin if negative); *B. fragilis* / *Fusobacterium*: metronidazole |
+| **Group B streptococcus (*S. agalactiae*)** | Penicillin G or ampicillin. | — |
 
 **Adjunctive dexamethasone (pp. 1120–1121, 1123):**
 

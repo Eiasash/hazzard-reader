@@ -34,13 +34,13 @@ Begin with **respiratory rate** (tachypnea/hypopnea) and **pulse oximetry** (at 
 
 | Exam domain (p. 2200) | Finding | Primary clinical implication |
 | :--- | :--- | :--- |
-| **Percussion & palpation** | **Dullness + ↑ tactile fremitus** (with ↓ breath sounds) | **Alveolar consolidation** (pneumonia); also **egophony** ("EEE" → "AH"), whispered pectoriloquy, bronchial breath sounds |
-| **Percussion & palpation** | **Dullness + ↓ tactile fremitus** + absent breath sounds | **Pleural effusion** (compare **hyper-resonance** + absent breath sounds = **pneumothorax**; subcutaneous air = **barotrauma**) |
+| **Percussion & palpation** | **Dullness** with **increased tactile fremitus** and decreased breath sounds | **Alveolar consolidation** (pneumonia); also **egophony** (“EEE” heard as “AH”), whispered pectoriloquy, bronchial breath sounds |
+| **Percussion & palpation** | **Dullness**, **decreased tactile fremitus**, and absent breath sounds | **Pleural effusion** (compare **hyper-resonance** + absent breath sounds = **pneumothorax**; subcutaneous air = **barotrauma**) |
 | **Auscultation — breath sounds** | Diffusely decreased breath sounds ("quiet chest") | **Emphysema** |
 | **Auscultation — wheezes** | **Polyphonic** vs **monophonic** wheezes | Polyphonic = multiple airway calibers (**asthma**, **CHF peribronchial edema**); monophonic = single focal airway (**bronchogenic carcinoma**) |
 | **Auscultation — rhonchi / stridor** | **Rhonchi** vs **stridor** | Rhonchi = medium-airway secretions (acute: bronchitis; chronic: bronchiectasis/COPD). **Stridor** = focal high-pitched **inspiratory** wheeze over neck (**upper airway obstruction**) |
 | **Auscultation — crackles** | Basal alveolar vs "Velcro" interstitial crackles | Pulmonary edema/pneumonia vs **IPF**. **"Wet" vs "dry" crackles is unreliable**—use **egophony** (present in **pneumonia**, absent in **IPF**) |
-| **Extrapulmonary signs** | **Pulsus paradoxus**, **edema**, **clubbing**, **cyanosis** | **Pulsus paradoxus** in obstructive disease = **ominous sign of impending respiratory failure**; symmetric pedal edema + JVD = **cor pulmonale**; asymmetric edema = **DVT/PE**; clubbing = CF, IPF, lung cancer; **cyanosis** requires **>5 g/dL** deoxygenated Hb |
+| **Extrapulmonary signs** | **Pulsus paradoxus**, **edema**, **clubbing**, **cyanosis** | **Pulsus paradoxus** in obstructive disease is an **ominous sign of impending respiratory failure**. Symmetric pedal edema with jugular venous distention suggests **cor pulmonale**. Asymmetric edema suggests **DVT or PE**. Clubbing occurs in cystic fibrosis, IPF, and lung cancer. **Cyanosis** appears with more than **5 g** of deoxygenated hemoglobin per dL. |
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> <strong>Pulsus paradoxus</strong> is a classic ominous finding in <strong>severe obstructive lung disease (such as severe COPD or asthma)</strong>—driven by large negative inspiratory intrathoracic (pleural) pressures and signaling impending respiratory failure [p. 2200]. Also remember that <strong>not all wheezing is asthma</strong> (CHF peribronchial edema causes diffuse wheezes; bronchogenic carcinoma causes monophonic wheezing), and <strong>egophony</strong>—not "wet vs dry" crackles—distinguishes pneumonia from IPF (p. 2200).</p></div>
 
@@ -76,7 +76,7 @@ Evaluate **acute** respiratory presentations with multiple simultaneous tests to
 | Deoxygenated hemoglobin required for cyanosis | >5 g/dL | p. 2200 |
 | Airflow obstruction spirometry cutoff | FEV₁/FVC <70% | p. 2200 |
 | Restrictive physiology lung-volume cutoff | TLC <80% predicted | p. 2200 |
-| Ominous obstructive-disease physical sign | Pulsus paradoxus (large negative pleural pressures → impending respiratory failure) | p. 2200 · 2024 |
+| Ominous obstructive-disease physical sign | Pulsus paradoxus, which reflects large negative pleural pressures and impending respiratory failure. | <span class="study-source-link">p. 2200</span> · <span class="exam-chip">2024</span> |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 295, pp. 2199–2201.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-99f116fb26b48e73ef681993">Asked 1x · 2024</a></p>
