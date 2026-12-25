@@ -305998,6 +305998,546 @@
       "locator": "section: p. e5",
       "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
       "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "question/mcq-0b01a3ca636cc7c36fc84de8/opening@3c7902952f1c4ada991a5c4b55a451473b585a19e6c1a857d9dac18605ee94c6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-0b01a3ca636cc7c36fc84de8/option/0@462d93360b623ecbc9b31c4d1eeec72b94ff45bcb849cc59babcbf88bc5278c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Anticoagulation therapy plays a pivotal role",
+      "sha256": "92a2d3fc8fcf0c2a81e5781864ddf8b0225af4dab79928116c5c79fed26da868"
+    },
+    "question/mcq-0b01a3ca636cc7c36fc84de8/option/1@64df18e21a95ca565778a2d585367f5d45289212b3453f8100149b2c2be7f597": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In patients with acquired Mobitz type",
+      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
+    },
+    "question/mcq-0b01a3ca636cc7c36fc84de8/option/2@573880357631d7d1bddc19eeeb3b38b8b74449f28e61d5f4fcb772954bdd890c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-0b01a3ca636cc7c36fc84de8/option/3@f9fd74325674b6074d53981ff9b62d773dab727e8ab9a220c8e992e6fddb131c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-0b01a3ca636cc7c36fc84de8/trap@74451d271be6e62a63daadf4406f57d7be5f2c43c54aab2508941e5446b289b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-3706a2519f9afb15ff06a202/opening@93fd3f85eb136669f2d75def6f74856b24dd01f893039e776b7572b476c3105a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2923",
+      "firstSix": "Acute-onset presentation is seen in Löfgren",
+      "sha256": "e8ff1070e51e8631eac7b1f7d5dcc94b32c978407195eca67dc9497cef20745e"
+    },
+    "question/mcq-3706a2519f9afb15ff06a202/option/0@245ac3ca6179292a802732af2dd954344a9baa23828599447a1fd6a5ee6d2719": {
+      "source": "Harrison 22e",
+      "locator": "p. 2927",
+      "firstSix": "Lesions are raised tender erythematous bumps",
+      "sha256": "7cd4ecac2d48723c1f8a2d33e4ae478975686d1b3927db5abe6d3f5e4ad2759e"
+    },
+    "question/mcq-3706a2519f9afb15ff06a202/option/1@e814ebb94a1c5acfa8bd13be60b21db731958f7d666756692192b6899a02d030": {
+      "source": "Harrison 22e",
+      "locator": "p. 2928",
+      "firstSix": "Patients that present with Lofgren or",
+      "sha256": "6b5516c7ab49ab3d22bc4197e61b624d04168c58eed4b0642a5c5b123956d88b"
+    },
+    "question/mcq-3706a2519f9afb15ff06a202/option/2@d0c5a1d97369b09c981e2b2c23535393f95789d8049f2bef2a3391f12d17f928": {
+      "source": "Harrison 22e",
+      "locator": "p. 2923",
+      "firstSix": "Acute-onset presentation is seen in Löfgren",
+      "sha256": "e8ff1070e51e8631eac7b1f7d5dcc94b32c978407195eca67dc9497cef20745e"
+    },
+    "question/mcq-3706a2519f9afb15ff06a202/option/3@92cee7f4612ddd09b984a9a11b6800c43f392e5d6484d064a9f405538898f9d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2927",
+      "firstSix": "Lesions are raised tender erythematous bumps",
+      "sha256": "7cd4ecac2d48723c1f8a2d33e4ae478975686d1b3927db5abe6d3f5e4ad2759e"
+    },
+    "question/mcq-3706a2519f9afb15ff06a202/trap@806fe2a11ae8ee0c568f12c39cd0c1e3c195415d6cb336a450b6d5fb56810a2b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2923",
+      "firstSix": "Acute-onset presentation is seen in Löfgren",
+      "sha256": "e8ff1070e51e8631eac7b1f7d5dcc94b32c978407195eca67dc9497cef20745e"
+    },
+    "question/mcq-7815813d045f3e5ad7fd7634/opening@9cc8ccb715e86a4ff4c32d9b8c845714a23343f75f7ad00e78b3679566d82f26": {
+      "source": "Harrison 22e",
+      "locator": "p. 2255",
+      "firstSix": "Obvious bullae paucity of parenchymal markings",
+      "sha256": "01607d3dc39333f44104229483e90d9dbafaf4c97c902a38c1bfe06e01227803"
+    },
+    "question/mcq-7815813d045f3e5ad7fd7634/option/0@ca6c5b33a673d9131212afd6af404960580584e8dadddacbe8279a687e8b9103": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-7815813d045f3e5ad7fd7634/option/1@d823ef29e97215c6366e286ae7ce9592c05991777c9733ee414c814ae8a95ca1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-7815813d045f3e5ad7fd7634/option/2@66287604b38cf0dbdcf1824af1ec8816c815cffa2aaae15898505ab9e8627351": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "By contrast diuretic agents are extremely",
+      "sha256": "592ce6e1d04152815d02cdb3c639b244bbdac67be91c4a91b4d039f5ea05e9b2"
+    },
+    "question/mcq-7815813d045f3e5ad7fd7634/option/3@555704a26404f8cd42ac8bad9009ac7fcedb5a34cc093726c34032ccd3ecf1cb": {
+      "source": "Harrison 22e",
+      "locator": "p. 2255",
+      "firstSix": "Chest CT scan is the current",
+      "sha256": "d3642109f38be28a299d4f0bde59373267077abdf33216a5ce97536697ef2d54"
+    },
+    "question/mcq-7815813d045f3e5ad7fd7634/trap@4b5941b227cdc7d15e3e68f075c1b5a4acf0b26c7d3b213b2f3c56e42c0298ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 2255",
+      "firstSix": "Obvious bullae paucity of parenchymal markings",
+      "sha256": "01607d3dc39333f44104229483e90d9dbafaf4c97c902a38c1bfe06e01227803"
+    },
+    "question/mcq-9bd3df166e4e27cc82562be5/opening@3149805412d74b7986e11dbe1c2d3d58795525e81e730940d33277d0643f99b4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
+    },
+    "question/mcq-9bd3df166e4e27cc82562be5/option/0@e3fe3405ef59df251b91efc3aa693d45c29cabde312374000dc428c8cc5ac020": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "question/mcq-9bd3df166e4e27cc82562be5/option/1@88d67e361a89da32a53c0f635ab16265b1ddd96324c2661c4e3833c61c3626ef": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Colchicine enhances the response to NSAIDs",
+      "sha256": "6abbe7c2c7989b1d6e37b28b4725d9f342914525e82b2a51586ffab384d3a9dc"
+    },
+    "question/mcq-9bd3df166e4e27cc82562be5/option/2@57ae1230d7edcbcea883b05c70aa69ffd9b6990cd1a428fdd0f16c5a93eec459": {
+      "source": "Harrison 22e",
+      "locator": "p. 2161",
+      "firstSix": "CHEST CT CT pulmonary angiography with",
+      "sha256": "96bb90d30ba9ff586e2f3294994c7a0e5b45ecb71dc94eaecd7c36ff9580c15a"
+    },
+    "question/mcq-9bd3df166e4e27cc82562be5/option/3@fc17299f6eb06012e597823cf6deb0468d66a066744b79f195c44bbc04c45f9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "The division of acute myocardial infarction",
+      "sha256": "90667e1027ed999c9e644439aed0c1e34e9a980fed25a5807e61cad04f134eea"
+    },
+    "question/mcq-9bd3df166e4e27cc82562be5/trap@9399b8c404e80d8557d935e890ffc8934a1067d56248003418ea3e46c8bc5bf2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "With anterior infarcts ST elevation in",
+      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
+    },
+    "question/mcq-b837db685384f0c99fab1608/opening@257e908244e28650aa6453ffd3c8d7d15546c9136af997e078e1b6d99b52bc60": {
+      "source": "Harrison 22e",
+      "locator": "p. 2505",
+      "firstSix": "STRUCTURAL DISORDERS E HIATAL HERNIA Hiatal",
+      "sha256": "3ca070705ae0a679b2676b33cce7cd42aef89e234f087eed37740da9534f7d2b"
+    },
+    "question/mcq-b837db685384f0c99fab1608/option/0@6d2bbb13c3aeda7426f127aa51cb2a4fc0c17e5b01f12279fac330e2d29294ba": {
+      "source": "Harrison 22e",
+      "locator": "p. 2505",
+      "firstSix": "STRUCTURAL DISORDERS E HIATAL HERNIA Hiatal",
+      "sha256": "3ca070705ae0a679b2676b33cce7cd42aef89e234f087eed37740da9534f7d2b"
+    },
+    "question/mcq-b837db685384f0c99fab1608/option/1@828ccfa67ab61a5f241375864df995e01bf40aa48812efc1398a08e799a270a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-b837db685384f0c99fab1608/option/2@e256a99d73564d76c76f2676b6d4b0fefae870aff4af2ebab25e6c8ed101b662": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-b837db685384f0c99fab1608/option/3@b762d8024a94b38a8ca01a71110aac9feebd09f81da24cdbb067700ba812f96d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1029",
+      "firstSix": "Lung abscess may occur in association",
+      "sha256": "6c4b3751692b0548030f65028fbefd20eb62c6987c6cda65807d7fa6bb3c8f80"
+    },
+    "question/mcq-b837db685384f0c99fab1608/trap@b9b39746be5d0c28c638ef2023070617dd0e86be937d2c8fffa936c92b8090aa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2505",
+      "firstSix": "STRUCTURAL DISORDERS E HIATAL HERNIA Hiatal",
+      "sha256": "3ca070705ae0a679b2676b33cce7cd42aef89e234f087eed37740da9534f7d2b"
+    },
+    "question/mcq-c096755752b0208cd420960d/opening@39036d6ca18d21f56e8faf0374059e4f341ec21fb811fb3e464774f2659da74f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "Chest CT High-resolution CT HRCT chest",
+      "sha256": "6e8233c3b5a195c7f213d60b351f9c83be26bd2bd6a74fa3e04aa23ab7d11c34"
+    },
+    "question/mcq-c096755752b0208cd420960d/option/0@013918cf5c8ce7acf88b6b4a5f2b43d37daf4d9fd11b105e41c0a554a5512c5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "By contrast diuretic agents are extremely",
+      "sha256": "592ce6e1d04152815d02cdb3c639b244bbdac67be91c4a91b4d039f5ea05e9b2"
+    },
+    "question/mcq-c096755752b0208cd420960d/option/1@e2425ad1c2b691d44bc1d62de83609e8d91da886b4c12810ae4fcfa65aad7114": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-c096755752b0208cd420960d/option/2@8dc4b3098a38c3e5fe7a4a6cf0c391e4fbc27688ea8beecdc16961c5f9f3a467": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-c096755752b0208cd420960d/option/3@79575156fcb818bc043afdd57a8a4f1bff12482f7381b73ee68ebaed48d951d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "With a few exceptions CXRs alone",
+      "sha256": "c02173a4bcde0a0584773ed8fea9b6074dd2f9502671173d9c7f4efe06585e39"
+    },
+    "question/mcq-c096755752b0208cd420960d/trap@459a3f79d77b6a6345850c5b65293781faa0ca7edef8d057fe60dcd1917fab19": {
+      "source": "Harrison 22e",
+      "locator": "p. 2262",
+      "firstSix": "Chest CT High-resolution CT HRCT chest",
+      "sha256": "6e8233c3b5a195c7f213d60b351f9c83be26bd2bd6a74fa3e04aa23ab7d11c34"
+    },
+    "question/mcq-d7d2f57227fb2aeeb63f9616/opening@5d520684f3d3a5f174c8c7d54828fce57c30daebba4449fd69b98f4416a7a11d": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Radiation pneumonitis and/or fibrosis are relatively",
+      "sha256": "874fccdfd0eb06ed177f00d525ab9d6582890bbe7510e3c176e556933724ac95"
+    },
+    "question/mcq-d7d2f57227fb2aeeb63f9616/option/0@d23d069451c488f7483ba2c4f7f840c9c6883efe0ca6b8d6d78343a905fc8de6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2268",
+      "firstSix": "In patients with heart failure a",
+      "sha256": "e249475e596fbd98a7743e59b5f308afddb502921418e67255cb47dcaf1dcfb4"
+    },
+    "question/mcq-d7d2f57227fb2aeeb63f9616/option/1@36c9f459b03abb9be5e773dd11f73782be00e8c843d1c671e079eca40a155265": {
+      "source": "Harrison 22e",
+      "locator": "p. 2271",
+      "firstSix": "Nearly all patients with secondary pneumothorax",
+      "sha256": "b2e3b55374ca2bb78d19e4accc120a2b014e13e06863071d8db7877108b0d446"
+    },
+    "question/mcq-d7d2f57227fb2aeeb63f9616/option/2@d1c1e7baae23132abe2adca62d8f3917549d9d2ba16e33a5e3813cfb27bcc99e": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "The dosage should be tapered slowly",
+      "sha256": "80070d2fb516f4945ffffa0039749cdaa4ffd4e9961c7f91a09519078182a28e"
+    },
+    "question/mcq-d7d2f57227fb2aeeb63f9616/option/3@f7d7837b4a7953c48bc4d913de40d64470c18eaf54513d08432014a40d88da30": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "By contrast diuretic agents are extremely",
+      "sha256": "592ce6e1d04152815d02cdb3c639b244bbdac67be91c4a91b4d039f5ea05e9b2"
+    },
+    "question/mcq-d7d2f57227fb2aeeb63f9616/trap@ae3027a893760d2414c91c1aff6a4c9c2d5eed9d9547d2fade97ffdcedc69b84": {
+      "source": "Harrison 22e",
+      "locator": "p. 596",
+      "firstSix": "Radiation pneumonitis and/or fibrosis are relatively",
+      "sha256": "874fccdfd0eb06ed177f00d525ab9d6582890bbe7510e3c176e556933724ac95"
+    },
+    "question/mcq-e5a112a89917c4be823228f0/opening@a2528960c3babd064503b80b3b7c6aea4c8cc73d7c7e5ebad7dc635a65bc419c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
+    },
+    "question/mcq-e5a112a89917c4be823228f0/option/0@83657d83330422dcd3c54bb2313d0752bd0d22e60576c64f67b6315260d58fd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2082",
+      "firstSix": "PERICARDIOCENTESIS If manifestations of tamponade appear",
+      "sha256": "4924e0d8053e42278db18f8fd813de16ff2ee4302ec065bb487b82f58a96d955"
+    },
+    "question/mcq-e5a112a89917c4be823228f0/option/1@01bc6b710c97301fffc0da78f247db90f9b2519d3afc71d94c9d00f21770de39": {
+      "source": "Harrison 22e",
+      "locator": "p. 2111",
+      "firstSix": "Patients with non-ST-elevations acute coronary syndrome",
+      "sha256": "0875f16a125d78198e1dcf1561206c3cad1e93c9528f8e4c4392771c695c8c4c"
+    },
+    "question/mcq-e5a112a89917c4be823228f0/option/2@7656bcf140ef71390cbeae915c2b6c3908e18fdddf42598338228df8c91155e6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Therapy consists of volume expansion to",
+      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e"
+    },
+    "question/mcq-e5a112a89917c4be823228f0/option/3@a0bcb48b254fb6855a2021b11a788441ea98a437ac047996bd3888fbac4c27cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "The division of acute myocardial infarction",
+      "sha256": "90667e1027ed999c9e644439aed0c1e34e9a980fed25a5807e61cad04f134eea"
+    },
+    "question/mcq-e5a112a89917c4be823228f0/trap@b11b22dd32a9913afd6435fb5ad61c93a752f3f8f4ef7bb48457c7e3629ec549": {
+      "source": "Harrison 22e",
+      "locator": "p. 2111",
+      "firstSix": "Patients with non-ST-elevations acute coronary syndrome",
+      "sha256": "0875f16a125d78198e1dcf1561206c3cad1e93c9528f8e4c4392771c695c8c4c"
+    },
+    "question/mcq-226c3793f8f70ff09afa3891/opening@894cdbdca1f7218ab3d5276a24c1a2ada5e807c81a6ab54ccab02e03682f23c5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Causes of QT prolongation include electrolyte",
+      "sha256": "ec18e621c6a74d0208c9f3d92c089e33852747b77cb18a032f24e6760a0859fd"
+    },
+    "question/mcq-226c3793f8f70ff09afa3891/option/0@c0869532096cee100a87f7a803677bb9475d4056bde3db9208ccff7d94e544eb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hyperkalemia produces a sequence of changes",
+      "sha256": "c80c2dc4cf64233699078e2a6127ec8a3bcf7ff75ca5efbbe3d8f921c7c3bcf6"
+    },
+    "question/mcq-226c3793f8f70ff09afa3891/option/1@e4a2cf435cce8c5c19ad9c97a94de4513624aae52fd926d4b66c40295aa683fe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "These maneuvers allow time for correction",
+      "sha256": "f6f748b93e7ca3f109c421aa58c047046489e64a306282d137739b9e66fc71dc"
+    },
+    "question/mcq-226c3793f8f70ff09afa3891/option/2@87702878ce9d83ab5f728349f1b88ccf6325245d2ddafd63a4c11aae132945df": {
+      "source": "Harrison 22e",
+      "locator": "p. 1922",
+      "firstSix": "Asymptomatic sinus bradycardia has not been",
+      "sha256": "81820e68fd544017673e1fad658a3efd75335c619c357d5675a142fe654a1672"
+    },
+    "question/mcq-226c3793f8f70ff09afa3891/option/3@8a5fbffb493b45b8f5e18fc7d75e3a466ec45ce0fc89e81dbda9a840403b8087": {
+      "source": "Harrison 22e",
+      "locator": "p. 1933",
+      "firstSix": "If this is unsuccessful the administration",
+      "sha256": "c99ea4f1d8769f522a2a4bc4d9c333cea580da7a632c6761fb18a7a666fe4f2c"
+    },
+    "question/mcq-226c3793f8f70ff09afa3891/trap@7376450064dd7aecb50e6e3535ae10e6fbc3675b9e76a37178562d6b30456690": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Causes of QT prolongation include electrolyte",
+      "sha256": "ec18e621c6a74d0208c9f3d92c089e33852747b77cb18a032f24e6760a0859fd"
+    },
+    "question/mcq-2ad22a27c087d17795d28caf/option/2@aa1a32390f799558594ec7c3997c4496afcd8109f7454740f4029539e564e46f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Colchicine enhances the response to NSAIDs",
+      "sha256": "6abbe7c2c7989b1d6e37b28b4725d9f342914525e82b2a51586ffab384d3a9dc"
+    },
+    "question/mcq-2ad22a27c087d17795d28caf/option/3@00e91764ca743877f8e0fdfb6798b743695b237af26d1ba5002a4ba03418f8dd": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Therapy consists of volume expansion to",
+      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/opening@7c443b513d86d6eb9f4cf2ffa9cada62a2a5ff953997d760a1685cec8c110c58": {
+      "source": "Harrison 22e",
+      "locator": "p. 1933",
+      "firstSix": "In the urgent care or inpatient",
+      "sha256": "552ce881b08694f0671c1ffa1b9d69c06a1181906bc4e99e1492999e36d757b7"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/0@c44e22db1cb1b077abe880256da2eb07b038a319439cc420bf4b8efe43fce392": {
+      "source": "Harrison 22e",
+      "locator": "p. 1942",
+      "firstSix": "In the presence of hypotension with",
+      "sha256": "88bd3beb9b3c75d98f7793d762fe85e13a5e1ea2ac73ffbf2df6bab71b57aa3f"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/1@1e05d6160740e769537b3f1bd05d518b27882f01c41f3fd777f9fad7d633aae1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1964",
+      "firstSix": "Intravenous amiodarone is the drug of",
+      "sha256": "d381334cfc55845efa19360370bcb74f2b65eb09d55f6881740aa298c55a8047"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/2@66564ff598778697a72e4ff1fe8c0fa5850fdb7e5791333fd752bec511d9ba6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1933",
+      "firstSix": "If this is unsuccessful the administration",
+      "sha256": "c99ea4f1d8769f522a2a4bc4d9c333cea580da7a632c6761fb18a7a666fe4f2c"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/3@321b0337bbe3194882b2b19ca0e881cf3f797e831c268c8e66bdccadda349650": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1-2 g of",
+      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/trap@ff16749e98c97893a78a01f6d429371f0285860912e0ced0416a38cfe0ec2fbd": {
+      "source": "Harrison 22e",
+      "locator": "p. 1933",
+      "firstSix": "In the urgent care or inpatient",
+      "sha256": "552ce881b08694f0671c1ffa1b9d69c06a1181906bc4e99e1492999e36d757b7"
+    },
+    "question/mcq-4dcbf7e958ffcce56d9ed8a6/opening@80d4114100b89c4ae41758c6a81eb6de3d3a3b66c469b70903e647ae7373a1c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-4dcbf7e958ffcce56d9ed8a6/option/0@7f882752e8e558efcda8996933aa1cae25c119b0aa34e5dcfcf794658bbc3e01": {
+      "source": "Harrison 22e",
+      "locator": "p. 2079",
+      "firstSix": "If they occur however these elevations",
+      "sha256": "946b2b01a5cbfa3be223c97507e915573b3b822e103c844e9c1148ce0e575ea9"
+    },
+    "question/mcq-4dcbf7e958ffcce56d9ed8a6/option/1@b51af94f4053ef3b780004ea2dae95175278083a6a2f3bac09da7ba28d409ef4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2160",
+      "firstSix": "2160 g g T 8 S",
+      "sha256": "d4e5e825f2291f4b4dccf16fe32b3fd6facb7c005bfd95027025c4c40c0e1210"
+    },
+    "question/mcq-4dcbf7e958ffcce56d9ed8a6/option/2@b6a0c7d7ca755e6646765d7d5c6ea8c76dd33fe2e4a40068a7a316abdbbea74c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
+    },
+    "question/mcq-4dcbf7e958ffcce56d9ed8a6/option/3@8ee3f2754954e72991366a2053eb278f6b6f63dcf0a78721ce260fe1e2c74fec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Loss of depolarization forces due to",
+      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
+    },
+    "question/mcq-4dcbf7e958ffcce56d9ed8a6/trap@19bee184e6a93b2b40c769d3655288f7330f4a6a0b003924d47341b085233e3d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Loss of depolarization forces due to",
+      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
+    },
+    "question/mcq-6cbdb344e153fe666b17ab5e/opening@73a0509760ff797f47752416a8d662dd88171b30f3cdb86951383af345c8055d": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "Cardiac arrhythmias associated with hyper kalemia",
+      "sha256": "4112ebc0d8f64c6e7dd8d37909832bfbee2696dd9cdbb3d4e415b05a49a6452a"
+    },
+    "question/mcq-6cbdb344e153fe666b17ab5e/option/0@29cb9754a8eda5e4f7e8a95122e5ff61fe80c5aec0ebf82c9913cc1a70d8705c": {
+      "source": "Harrison 22e",
+      "locator": "p. 358",
+      "firstSix": "Although redistribution and reduced tissue uptake",
+      "sha256": "5ea002f34fdf95ceca248dd0f8a279e4302dd2347ed793330988d35f0a7e256e"
+    },
+    "question/mcq-6cbdb344e153fe666b17ab5e/option/1@902d4ec8ba985c3fcac0f9fdd36c3e7b0e6c5e378f3d401d9da0bb8977e6ead2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In patients with acquired Mobitz type",
+      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
+    },
+    "question/mcq-6cbdb344e153fe666b17ab5e/option/2@a7c2845961cf9d7dee9e4c891228ebc23fa1399df41d4aeb93163294e49d6804": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Intravenous beta blockers and calcium channel",
+      "sha256": "e2b68462ba19245968ed6703caed6c4ece51586640727d78a90ff20c19db0464"
+    },
+    "question/mcq-6cbdb344e153fe666b17ab5e/option/3@45987430294cc908f6186cdf82d7a8dae88588d1d674fb329c215b700e835fca": {
+      "source": "Harrison 22e",
+      "locator": "p. 359",
+      "firstSix": "Cardiac arrhythmias associated with hyper kalemia",
+      "sha256": "4112ebc0d8f64c6e7dd8d37909832bfbee2696dd9cdbb3d4e415b05a49a6452a"
+    },
+    "question/mcq-6cbdb344e153fe666b17ab5e/trap@37465c5ffbaf460a9d11a80dc17cf8617b83719d7722ea92ccbb460be5918f1c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "PPM for symptomatic SND not attributable",
+      "sha256": "cd3481a2ec1c7a081f605d703ec22f8d9ee415b5ab1789cfca2c41cb8b4b0174"
+    },
+    "question/mcq-886d5fc426e3ee2ff26b15c4/opening@56bd0100d81979fa7cbadedf5681bc10ceadb7cc16ac3cfebc15052219c6191e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "This pattern sometimes referred to as",
+      "sha256": "4240781fb292d72cee514798986599feec29977e2f9b8daf2c7e1f416f66693d"
+    },
+    "question/mcq-886d5fc426e3ee2ff26b15c4/option/0@7fd1efc9527ba8ec035c3f683a90b4e6140dc80467aedb5fdf6dc2e0c7798d66": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "This pattern sometimes referred to as",
+      "sha256": "4240781fb292d72cee514798986599feec29977e2f9b8daf2c7e1f416f66693d"
+    },
+    "question/mcq-886d5fc426e3ee2ff26b15c4/option/1@04711946748915ec014ab9ee0cc14b660d0a05a41caac4d06988ae9740fb1e03": {
+      "source": "Harrison 22e",
+      "locator": "p. 2111",
+      "firstSix": "If an early invasive strategy is",
+      "sha256": "070bc158d06bf939e7ad553cd461ff797f825ec620ba17b3e31166c81585e659"
+    },
+    "question/mcq-886d5fc426e3ee2ff26b15c4/option/2@f3b370ee873f42f6e4440fc12cef9515c399dd38703e182aabfe0d1e8da4fd6d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2161",
+      "firstSix": "CHEST CT CT pulmonary angiography with",
+      "sha256": "96bb90d30ba9ff586e2f3294994c7a0e5b45ecb71dc94eaecd7c36ff9580c15a"
+    },
+    "question/mcq-886d5fc426e3ee2ff26b15c4/option/3@b1c102d8f09127395bdb5ee7aa8e045751c6c78ed13f96478ca312adf5639671": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Colchicine enhances the response to NSAIDs",
+      "sha256": "6abbe7c2c7989b1d6e37b28b4725d9f342914525e82b2a51586ffab384d3a9dc"
+    },
+    "question/mcq-886d5fc426e3ee2ff26b15c4/trap@8abca3191c6c77823f5f193e2eeff8e43b2dc25150ff6c8d43a7f19bc621ca12": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "This pattern sometimes referred to as",
+      "sha256": "4240781fb292d72cee514798986599feec29977e2f9b8daf2c7e1f416f66693d"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/opening@2531073ee8c2e5cbb64b14d244153afab7d1994a6387bd1cad941bd36ced7300": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Very irregular wide-complex tachycardia is most",
+      "sha256": "455819410aed8f521d5556b92718e731e2d42f17a41fb5889e795db4065c3986"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/0@45d166c5f5553f5d7647d1108587821c97cb48ec628ab6caec8322996ff4acce": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Adenosine precipitates AF which is usually",
+      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/1@bb1a5a0d9e71c56b2d9692c3133dfc04a07be4ba0fdf4a24c4ead4efca5f900a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Intravenous beta blockers and calcium channel",
+      "sha256": "e2b68462ba19245968ed6703caed6c4ece51586640727d78a90ff20c19db0464"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/2@3c3798e16a2491807a0d192ac7cb16e7f0fcd8862706d3c917a73d5459ff97d3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Very irregular wide-complex tachycardia is most",
+      "sha256": "455819410aed8f521d5556b92718e731e2d42f17a41fb5889e795db4065c3986"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/3@1de717c249a929a1114fc409fbfde76edc10036c9e76d782a8b534d9c6594115": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1-2 g of",
+      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/trap@7d6bb025f701ab710de7d62e701854ee5b88518819ca4ad06ba3457861b8e5e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Very irregular wide-complex tachycardia is most",
+      "sha256": "455819410aed8f521d5556b92718e731e2d42f17a41fb5889e795db4065c3986"
+    },
+    "question/mcq-2ad22a27c087d17795d28caf/opening@b433e2ebeea2d46089eb7152a1de785d8384da1384183b44df72d79c868c7359": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
+    },
+    "question/mcq-2ad22a27c087d17795d28caf/option/0@693967c0f425e9ec9af18b66207adf1735c2c9981c00b1a667d03dd4c49f16e4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2119",
+      "firstSix": "2119 STEMI patient who is a",
+      "sha256": "37e93b6e8f912bbf38dccf90853979b38e861d5555e83f3b12e8ffafb235dfd1"
+    },
+    "question/mcq-2ad22a27c087d17795d28caf/option/1@e7fcfad0239313cf5ef791057567071f993f3de54d271b5a92b2c0db01337ea3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2161",
+      "firstSix": "CHEST CT CT pulmonary angiography with",
+      "sha256": "96bb90d30ba9ff586e2f3294994c7a0e5b45ecb71dc94eaecd7c36ff9580c15a"
+    },
+    "question/mcq-2ad22a27c087d17795d28caf/trap@8ff69c92d72f5cbc4841ce669851c8a32af4aef4bb86be2e120a50f72271b833": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
     }
   },
   "corrections": {
@@ -323942,8 +324482,8 @@
       "change": "6c95b69d2f41c08e8e573bca546596e629fc24bce86b1e4410974ec0b82e2efa"
     },
     "question/pq-1e971feea2e3cc37": {
-      "change": "1cbe88a6850e78ba13f33b08fc990d40d56c4c7361fe5af78fcd3d7f20a4a7dd",
-      "issue": "Harrison-review-originals-2412"
+      "issue": "editions-2512/pq-1e971feea2e3cc37",
+      "change": "5c4cd7eeb4c0356befc1c394503df84e9a46c2e8edabc6e0d564e5a424c794ef"
     },
     "question/pq-2e0d3bc0ec2579af": {
       "change": "89a0983154fe22f65924e8838c3ac8e603d3fee099b8ef37998ed440c5cb87ea",
