@@ -148,23 +148,19 @@ indication for therapy or follow-up in such patients. Large cohort studies sugge
 
 **Diverticulitis** Diverticulitis, defined as having diverticulosis in association with inflammation, infection, or both, is probably the most common clinical manifestation of diverticular disease. Diverticulitis develops in approximately 10% to 25% of individuals with diverticulosis who are followed for 10 years or more; however, less than 20% of these patients require hospitalization.
 
-> Current practice (not the book): about 5% of people with diverticulosis develop acute diverticular disease, and 10–25% of those with diverticular disease have recurrent symptoms — Harrison 22e, p2578.
-
 The process by which a diverticulum becomes inflamed has been compared to appendicitis, in which the diverticulum becomes obstructed by stool in its neck. The resulting obstruction eventually leads to micro- or macroperforation of the diverticulum. Fever, leukocytosis, and rebound tenderness often ensue. Due to decreased visceral sensation, older patients may have reduced rebound, and the white blood cell (WBC) may not be elevated; therefore, an aggressive evaluation is indicated if this diagnosis is suspected. Segmental colitis associated with diverticulitis (SCAD) has also been increasingly recognized as a cause of abdominal pain. Unlike diverticulitis, inflammation in SCAD involves the mucosa between diverticuli, and spares the diverticular orifice. The symptoms include chronic diarrhea, intermittent bleeding, and pain. There is evidence this entity may be an overlap with IBD.
 
 *[sic — the book's own Further Reading, p1314 (Schembri 2017), names it segmental colitis associated with diverticulosis]*
 
 Clinical guidelines recommend abdominal and pelvic CT scan for diagnosis. Colonoscopy should also be performed in older patients, but should be delayed until inflammation has improved because of an increased risk of colonic perforation. Patients with severe pain, nausea, and vomiting often require hospitalization. Antibiotics should be used selectively rather than routinely in older patients who are immune-competent and who have mild disease. Most patients with diverticulitis will improve within 48 to 72 hours. Selected patients with relatively mild symptoms and who are able to tolerate oral intake may be managed with close outpatient monitoring and intake of clear fluids. Given the high incidence of complicated disease and effects of dehydration in older adult patients with diverticulitis, there should be a low threshold for hospitalization.
 
-> Current practice (not the book): antibiotics are advised in uncomplicated diverticulitis for patients who are frail or have comorbidities, refractory symptoms or vomiting, CRP above 140 mg/L or WBC above 15 × 10⁹/L, and in immunocompromised patients; AGA 2021 advises colonoscopy 6–8 weeks after complicated diverticulitis and after a first uncomplicated episode (unless a high-quality colonoscopy was done within 1 year), whereas the 2026 ACG guideline recommends colonoscopy after complicated diverticulitis and suggests it after uncomplicated disease only with alarm symptoms or when colorectal cancer screening is not up to date — AGA clinical practice update, 2021; ACG Clinical Guideline on Colonic Diverticulitis (Peery et al., Am J Gastroenterol 2026, PMID 42390126).
+> Current practice (not the book): Exam: colonoscopy in older patients after diverticulitis, once inflammation has improved. Now: after complicated disease; after uncomplicated disease only with alarm symptoms or overdue colorectal cancer screening — ACG, 2026
 
 Patients with complicated disease, such as abscesses, may need drainage by surgery or interventional radiology. Surgery is recommended for patients with diverticulitis who fail to respond to medical therapy within 72 hours, and for those with refractory abscess, obstruction, or when the inflammatory process involves the bladder. Elective segmental resection of the colon should not be based on number of episodes of diverticulitis, but should be customized based on severity of disease, patient preference, and risks and benefits.
 
 **Diverticular hemorrhage** Three to five percent of patients with diverticulosis have hemorrhage from a diverticulum. Diverticular hemorrhage is the most common identifiable cause of significant lower GI bleeding, accounting for 30% to 40% of cases with confirmed sources.
 
 Bleeding associated with diverticula is typically brisk and painless. While the majority of diverticula are located in the left colon, bleeding from diverticular disease usually arises from the right colon. Bleeding is said to arise from arterial rupture of the vasa recta as it courses over the dome of a diverticulum. Bleeding ceases spontaneously in 70% to 80% of patients, and rebleeding rates range from 22% to 38%. Rebleeding is more likely when the initial bleed is severe.
-
-> Current practice (not the book): US and European case series report spontaneous cessation of diverticular bleeding in 90% or more, with rebleeding as low as about 15% over 4–5 years — Harrison 22e, p318.
 
 The initial step in the management of patients with hemodynamically significant bleeding from diverticulosis is stabilization with intravenous fluid and blood products as necessary. Stable patients with suspected diverticular hemorrhage may undergo colonoscopy following rapid colonic purge. Colonoscopy in this setting can identify a diverticular source, exclude alternative diagnoses, and provide therapy of actively bleeding lesions.
 
@@ -222,9 +218,9 @@ Colonoscopy, or more often flexible sigmoidoscopy, may be helpful in making the 
 
 > *[sic — The diluent volume is approximately 100 mL normal saline. IDSA/SHEA describes rectal vancomycin 500 mg in that volume every six hours as a retention enema when ileus complicates fulminant CDI.]* [IDSA/SHEA CDI guideline, 2017](https://www.idsociety.org/practice-guideline/clostridium-difficile/).
 
-> Current practice (not the book): Bezlotoxumab was studied as an adjunct during antibiotic treatment of C. difficile infection in patients at high risk of recurrence. Its purpose was to reduce recurrence, not to treat refractory infection (Harrison 22e, p. 1085).
+> Current practice (not the book): Exam: bezlotoxumab is an option in disease refractory to other treatments. Now: bezlotoxumab is discontinued; it had only been an add-on to antibiotics to lower recurrence — FDA, 2026; IDSA/SHEA, 2021
 
-> Current practice (not the book): for an initial episode fidaxomicin is preferred over vancomycin where available (lower recurrence), oral vancomycin is an acceptable alternative — IDSA/SHEA focused update, 2021. Oral metronidazole is recommended for mild-to-moderate disease only if vancomycin or fidaxomicin is not readily accessible — Harrison 22e, p1085, Table 139-2. The AGA update advises against metronidazole outside fulminant disease, where it is given intravenously alongside oral or nasogastric vancomycin — AGA clinical practice update on C. difficile infection, 2026.
+> Current practice (not the book): Exam: oral vancomycin or fidaxomicin, either one, for an initial episode. Now: fidaxomicin first, for fewer recurrences; oral vancomycin is acceptable — IDSA/SHEA, 2021; AGA, 2026
 
 ![Figure 84-3](hazzard8e_ch84_figure-84-3_p1305.webp)
 
@@ -244,7 +240,7 @@ Colonoscopy, or more often flexible sigmoidoscopy, may be helpful in making the 
 
 Unfortunately, recurrent C difficile infection is a common problem, and older patients are at increased risk. Symptomatic recurrence may result from relapse of the same strain (usually within 28 days) or reinfection with a different strain of C difficile. Resistance to initial treatment is seldom an important factor in recurrence. Therefore, patients with recurrent C difficile colitis generally are given another trial with the antibiotic used to treat the initial infection. In some patients, a prolonged taper of vancomycin may be needed to prevent further recurrence (Table 84-6). Fecal microbiota transplantation is highly effective in the treatment of recurrent C difficile infection in older patients with disease refractory to usual vancomycin taper and use of oral probiotics, and is also very effective therapy for selected patients with severe or fulminant disease (Table 84-7).
 
-> Current practice (not the book): a first recurrence is treated with fidaxomicin or a tapering, pulsed vancomycin course; fecal microbiota-based therapy (conventional transplantation, fecal microbiota live-jslm, fecal microbiota spores live-brpk) is offered after treatment of a second recurrence, not in severely immunocompromised adults, and only conventional transplantation is used for severe or fulminant disease not responding to antibiotics — IDSA/SHEA focused update, 2021; AGA guideline, 2024; AGA clinical practice update, 2026.
+> Current practice (not the book): Exam: for a first recurrence, the original antibiotic again, and a vancomycin taper for the second; now: fidaxomicin or a vancomycin taper already for the first — IDSA/SHEA, 2021; AGA, 2026
 
 ### Microscopic Colitis
 
@@ -451,8 +447,6 @@ BUN, blood urea nitrogen; CI, colon ischemia; Hgb, hemoglobin; IRCI, isolated ri
 
 Neostigmine, a cholinesterase inhibitor, given in doses of 1 to 2 mg IV or SC is effective in patients with acute colonic pseudo-obstruction. There are several relative contraindications to the use of neostigmine listed in Table 84-14. Following neostigmine administration, patients should be monitored closely. A second administration of neostigmine can be attempted if there is partial or no response to the first trial.
 
-> Current practice (not the book): after conservative treatment has failed (up to 72 hours), neostigmine 2 mg IV is given over 3–5 minutes with cardiac monitoring and atropine immediately available, once mechanical obstruction is excluded — ASGE guideline, 2020; Harrison 22e, p2593.
-
 ![Table 84-14](hazzard8e_ch84_table-84-14_p1311.webp)
 
 *TABLE 84-14 ■ CONTRAINDICATIONS TO USE OF NEOSTIGMINE IN ACUTE COLONIC PSEUDO-OBSTRUCTION*
@@ -506,7 +500,7 @@ Approximately 12% of patients thought to have lower GI bleeding have an upper GI
 
 Although urgent upper endoscopy for the diagnosis and treatment of upper GI bleeding is predicated on sound data, urgent colonoscopy in lower GI bleeding has been practiced less consistently. Colonoscopy has the advantage of allowing for the diagnosis and immediate treatment of actively bleeding lesions. A number of reports have shown that “urgent colonoscopy” is safe and yields a specific diagnosis in a high proportion of older patients with lower GI bleeding. On the basis of a high diagnostic yield, low rate of complications, and theoretical therapeutic potential, urgent colonoscopy following a rapid colonic purge has been recommended as the diagnostic procedure of choice in most patients with hemodynamically significant lower GI bleeding.
 
-> Current practice (not the book): colonoscopy after bowel preparation remains the procedure of choice for most admitted patients but need not be urgent, because colonoscopy within 24 hours has not improved outcomes such as rebleeding; if ongoing hemodynamically significant hematochezia precludes preparation, CT angiography comes first, then angiography with embolization if it shows extravasation — ACG guideline on lower GI bleeding, 2023; Harrison 22e, p320.
+> Current practice (not the book): Exam: urgent colonoscopy after a rapid purge for most significant lower GI bleeding. Now: colonoscopy after preparation, but not urgently; CT angiography first if ongoing major bleeding prevents preparation — ACG, 2023; Harrison 22e, p. 320, 2025
 
 ![Figure 84-5](hazzard8e_ch84_figure-84-5_p1312.webp)
 
