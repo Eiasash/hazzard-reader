@@ -554,6 +554,8 @@ window.HazzardSimulation = (() => {
         else if(action==='leave-blank'){
           const value=read(),attempt=value.session;
           if(attempt?.status==='running'&&attempt.id===confirmAttempt&&blankSubmission(attempt)){
+            if((attempt.flags.length||Object.keys(attempt.crossed||{}).length)&&
+              !window.confirm('Leave without a result? Your flags and crossed-out choices will be lost.'))return;
             busy=true;
             value.at=Math.max(Date.now(),value.at+1,attempt.at+1);
             value.session=null;
@@ -595,6 +597,7 @@ window.HazzardSimulation = (() => {
           if(!attempt||attempt.id!==exitAttempt||attempt.status!=='running'){exitAttempt=null;render();return;}
           busy=true;
           if(action==='discard-exit'){
+            if(!window.confirm('Discard this exam attempt? Its answers, flags and remaining time will be lost.'))return;
             value.at=Math.max(Date.now(),value.at+1,attempt.at+1);
             value.session=null;
             write(value);

@@ -203,9 +203,9 @@ window.HazzardReview = (() => {
   // Clear overdue: while any review is overdue, every overdue review plus yesterday's misses (first), then oldest due
   // first, no daily cap. One list for the set and for N on Today's line, so each answer in the set takes N down by one.
   function overdueSet(all){
-    all=all.filter(HazzardMCQ.inSyllabusMix);
+    all=all.filter(HazzardMCQ.dailyEligible);
     const today=day(),overdue=catalogDue(all,Date.now(),true);
-    return overdue.length?[...new Set([...yesterdayMisses(all,catalogDue(all),today),...overdue])]:[];
+    return overdue.length?HazzardMCQ.separateReviews([...new Set([...yesterdayMisses(all,catalogDue(all),today),...overdue])]):[];
   }
   // Served as a Bonus set (fresh, kept in its history entry); its answers count as Today review answers.
   function overdueBatch(all){
@@ -247,7 +247,7 @@ window.HazzardReview = (() => {
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);
     const selected=new Set(priority);
-    const ids=priority.concat(dueIds.filter(id=>!selected.has(id))).slice(0,size);
+    const ids=HazzardMCQ.separateReviews(priority.concat(dueIds.filter(id=>!selected.has(id)))).slice(0,size);
     return {day:today,ids,totalDue:dueIds.length,position:0,answers:{}};
   }
   function todayBatch(all){
