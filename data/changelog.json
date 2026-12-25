@@ -2,12 +2,26 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v997",
+      "version": "v999",
       "date": "2026-12-25",
       "changes": [
         "Frailty cards explain how to calculate the Frailty Index and interpret frailty scales. Sources take you to the calculation and to the supporting paper.",
         "Frailty headings follow the book. Correction notes now follow the sentences they explain, including in Frailty and other chapters.",
         "Flashcard Summary links now lead to the relevant table or passage in prescribing, hearing, rehabilitation, dementia and movement disorders."
+      ]
+    },
+    {
+      "version": "v998",
+      "date": "2026-12-25",
+      "changes": [
+        "14 new questions with an electrocardiogram to read, among them right ventricular infarction, pericarditis, hypokalemia, bundle branch block and heart block. 30 explanations follow newer guideline editions."
+      ]
+    },
+    {
+      "version": "v997",
+      "date": "2026-12-25",
+      "changes": [
+        "Chapter pages follow the 2027 diabetes standards: painful neuropathy starts with a gabapentinoid, duloxetine or a tricyclic, older adults need 0.8 to 1.2 g/kg of protein a day, and statin goals at 40 to 75 are updated."
       ]
     },
     {
