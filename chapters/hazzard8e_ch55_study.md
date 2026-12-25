@@ -310,18 +310,9 @@ Transtibial amputation requires much less walking energy than transfemoral amput
 | Program | Eligibility and indications | Milestones and regimen | Key outcomes |
 |---|---|---|---|
 | **Pulmonary (COPD)** | Ongoing symptoms despite optimal drug therapy (severe COPD appears to benefit most) | Exercise ≥3×/wk to moderate dyspnea; upper-body strengthening aids bathing/grooming | Improves exercise capacity, dyspnea, quality of life; supervised beats unsupervised |
-| **Cardiac and heart failure** | After myocardial infarction (MI), stenting, coronary artery bypass graft (CABG), stable angina, or stable heart failure | In heart failure, start only after at least 3 to 4 weeks of clinical and fluid stability. Quality of life can improve as early as 2 months. Home programs do as well as center programs. | Peak VO2 rises by 15% to 30%. Symptoms, daily activities and well-being improve by 15% to 50%. Deaths and admissions together fall by 28%, and deaths by 29%. |
+| **Cardiac and heart failure** | After myocardial infarction (MI), stenting, coronary artery bypass graft (CABG), stable angina, or stable heart failure | In heart failure, start only after at least 3 to 4 weeks of clinical and fluid stability. Quality of life can improve as early as 2 months. In patients at low risk, home programs do as well as center programs. | Peak VO2 rises by 15% to 30%. Symptoms, daily activities and well-being improve by 15% to 50%. Deaths and admissions together fall by 28%, and deaths by 29%. |
 | **PAD claudication** | Intermittent claudication | Walk intermittently to pain onset ≥6 mo (treadmill > strength); 2024 guideline: 30–45 min, ≥3×/wk × 12 wk | Increases walking distance, peripheral circulation, and walking economy |
 | **Amputation** | Prosthesis considered irrespective of age (prior walking, reserve, learning, motivation, expected mobility) | Early mobilization post-op (prevent sitting contractures); formal rehab after amputation site heals | Phantom pain 60%–80% (~10% disabling); transtibial uses much less energy than transfemoral |
-
-```chart
-type: bar
-title: Heart failure cardiac rehab trial effects (%)
-Peak VO2 improvement (15–30%) | 30% | p. 830
-Dyspnea, ADLs, and well-being gain (15–50%) | 50% | p. 830
-Mortality and hospitalization drop | 28% | p. 830
-Death rate reduction | 29% | p. 830
-```
 
 <p class="section-sources">Sources: <a href="?chapter=55#p829">Hazzard p. 829–831</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edc67e3460bd7dcaca620c0">Asked 1x · 2023</a></p>
@@ -361,7 +352,7 @@ The handbook describes **seven Brunnstrom stages** of motor recovery after strok
 **How to read the Brunnstrom motor recovery stages (1–7)**
 
 - **Stages 1–3 (flaccidity → peak spasticity):** **1** = flaccid areflexia; **2** = emerging spasticity/synergies; **3** = peak spasticity with voluntary movement locked inside synergy patterns.
-- **Declining spasticity (stages 4–5):** movement starts returning as spasticity declines (**4**), and more difficult movement combinations become possible as spasticity declines further (**5**); see table above for the final stages.
+- **Declining spasticity (stages 4–5):** movement starts returning as spasticity declines (**4**), and more difficult movement combinations become possible as spasticity declines further (**5**).
 - **Clinical trap:** do not routinely treat lower-limb spasticity unless painful or disabling, because extensor tone helps support standing.
 
 **Stepwise poststroke spasticity management options and cautions**
@@ -441,24 +432,28 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 
 **Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension.
 
-**Spatial neglect after stroke (Stroke Rehabilitation Clinician Handbook, external)**
-
-The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people; it also directs attention to both visual fields. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
-
 - **Ideomotor apraxia:** Left-hemisphere lesion where movement on command fails.
 - **Ideational apraxia:** Bilateral parietal lesion where task sequencing fails.
 - **Constructional or dressing apraxia:** Parietal lesion, more common on the right than left.
 - **Verbal apraxia:** Typically accompanies Broca aphasia.
 - **Gait apraxia:** Localizes to the frontal lobes.
 
+**Spatial neglect after stroke (Stroke Rehabilitation Clinician Handbook, external)**
+
+The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people; it also directs attention to both visual fields. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks). Anosognosia occurs in up to 36%, masking fall risk.
+
 ### Post-stroke dysphagia, incontinence, shoulder pain, and depression
 
 - **Dysphagia and silent aspiration:** Aspiration is silent in up to one-third of dysphagic patients (not all stroke survivors). Absent coughing never confirms safe swallowing.
 - **Bladder incontinence:** Incontinence affects 50% to 70% during month 1 and normalizes by 6 months. Manage with timed voiding and postvoid residual checks. Take out an indwelling catheter within 24 hours<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-- **Hemiplegic shoulder pain:** Pain affects 34% to 84% poststroke, driven by age and tone changes. Use supportive slings or trays for subluxation and early ROM to prevent contractures. Electrical stimulation may ease pain for up to 6 months. For lasting pain, taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can help<span class="study-source-link"> (AHA/ASA, 2026)</span>. Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+- **Hemiplegic shoulder pain:** Pain affects 34% to 84% poststroke, driven by age and tone changes. Use supportive slings or trays for subluxation and early ROM to prevent contractures.
+- Electrical stimulation may ease pain for up to 6 months. For lasting pain, taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can help<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+- Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-- **Poststroke depression (PSD):** PSD affects 15% to 70% of patients and is missed in over half. Symptoms favor lethargy, somatic complaints, and behavioral change over guilt. Treat with selective serotonin reuptake inhibitors (SSRIs). Methylphenidate works sooner than other antidepressants. Strong social support helps too. For anxiety after stroke avoid regular benzodiazepines, which raise the risk of falls, cognitive impairment, and death<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+- **Poststroke depression (PSD):** PSD affects 15% to 70% of patients and is missed in over half. Symptoms favor lethargy, somatic complaints, and behavioral change over guilt.
+- Treat with selective serotonin reuptake inhibitors (SSRIs). Methylphenidate works sooner than other antidepressants, and strong social support helps too.
+- For anxiety after stroke avoid regular benzodiazepines, which raise the risk of falls, cognitive impairment, and death<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 **Depression screens for stroke survivors (Stroke Rehabilitation Clinician Handbook 2020, external)**
 
@@ -475,14 +470,6 @@ The right hemisphere dominates visuospatial orientation, constructional praxis, 
 - **Verbal stroke survivors:** **30-item GDS >11**, **PHQ ≥10** (Stroke Handbook prints >10 for PSD), or elevated **HADS** flags PSD.
 - **Patients with aphasia:** use observational tools — **SAD-Q >15** or **ADRS >9** — because verbal questionnaires fail in aphasia.
 - **Clinical rule:** screen routinely (3 days to 3 months and periodically) because PSD affects nearly one-third of survivors and is missed in over half of cases, but avoid prophylactic antidepressants.
-
-```chart
-type: bar
-title: Poststroke complication frequency ranges (%)
-Month-1 bladder incontinence (50–70%) | 70% | p. 831
-Hemiplegic shoulder pain (34–84%) | 84% | p. 831
-Poststroke depression (15–70%) | 70% | p. 831
-```
 
 <p class="section-sources">Sources: <a href="?chapter=55#p831">Hazzard p. 831</a>, <a href="?chapter=62#p960">Ch. 62 p. 960</a>, <a href="?chapter=62#ch62-praxis">Ch 62 praxis note</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 1, pp. 6–24, ch. 2, pp. 2, 46–47, ch. 3, pp. 2–3, ch. 7, p. 15</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2bf17228f99344b4887b156b,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-ef77c3f440fa29a46ca59282,mcq-bcae0dab35a2e9279066d221">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>
@@ -536,7 +523,7 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| **Functional Independence Measure (FIM) structure & item reading** | FIM is an 18-item measure with 13 motor items and 5 cognitive items. Each item is scored 1 to 7, giving a total score of 18 to 126. Level 5 is supervision or setup. Level 6 is modified independence. Intact motor items (level 6) with impaired problem solving (level 2) or memory (level 3) still require supervision. Walking and stairs at level 1 despite intact transfers and cognition point to non-weight-bearing. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a>; Cournan (2011); FIM manual (2012); <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2026, 2021</span> |
+| **Functional Independence Measure (FIM) structure & item reading** | FIM is an 18-item measure with 13 motor items and 5 cognitive items. Each item is scored 1 to 7, giving a total score of 18 to 126.<br><br>Level 5 is supervision or setup. Level 6 is modified independence.<br><br>Intact motor items (level 6) with impaired problem solving (level 2) or memory (level 3) still require supervision. Walking and stairs at level 1 despite intact transfers and cognition point to non-weight-bearing. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a>; Cournan (2011); FIM manual (2012); <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2026, 2021</span> |
 | **Timed rise to standing** | Five rises from sitting to standing test the leg strength needed for walking and stairs. | <span class="study-source-link"><a href="?chapter=55#p820">p. 820</a></span> · <span class="exam-chip">2026</span> |
 | **Posterolateral hip precautions** | At first, patients may need to avoid bending the hip beyond 90°, crossing the legs, and rolling them in or out. A raised toilet seat helps during the first months. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a></span> · <span class="exam-chip">2024</span> |
 | **Mobilization after hip surgery** | Start on the day of surgery if possible, and by day 1 after it at the latest. How much weight the leg can take depends on how stable the fracture is. If possible, allow weight bearing as tolerated. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a></span> · <span class="exam-chip">2023</span> |
@@ -544,9 +531,9 @@ In sarcopenia, training at **60% to 80% of one-repetition maximum (1RM)**, 2 to 
 | **Poststroke silent aspiration** | May be silent in up to a third of patients with dysphagia. | [<a href="?chapter=55#p831">p. 831</a>] · 2020 |
 | **Hemiplegic shoulder pain** | It affects 34% to 84% of patients after stroke. There is some evidence that electrical stimulation eases it for up to 6 months. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 | **Barthel Index** | It has 10 items, each scored 0, 5, 10 or 15. The total runs from 0 to 100; 100 means independent in every task. | <span class="study-source-link"><a href="?chapter=50#p743">Ch. 50, p. 743</a></span> |
-| **FIM scores for walking and stairs** | A walking score of 3 or more needs at least 50 m (150 ft). A stairs score above 2 needs 12 to 14 stairs. At level 5, walking about the house needs at least 15 m (50 ft). For stairs at home, level 5 needs 4 to 6 stairs in the scoring manual. The required article (Cournan) prints 6 to 8 steps. | <span class="study-source-link">Cournan (2011); FIM manual (2012)</span> |
-| **Rehabilitation circular of the Ministry of Health (MoH): who needs an inpatient unit** | Inpatient rehabilitation is the rule after stroke or another neurological injury with a FIM below 75 or a Barthel below 16, and for a patient who may not bear weight or has no support at home. That Barthel is the version scored 0 to 20. The stay is at least 14 days in orthopedic rehabilitation. After a neurological injury it is at least 25 days. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
-| **Rehabilitation circular: the deadlines** | The hospital tells the health fund and the family at least 2 working days before discharge. The fund answers at once, and within 2 working days at the latest. In the community, the team assesses the patient within 2 working days of discharge, and the plan is ready within 5 working days of the referral. A patient who chose the community instead is followed at least once a week. The family doctor reviews function 6 months after rehabilitation ends. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
+| **FIM scores for walking and stairs** | A walking score of 3 or more needs at least 50 m (150 ft). A stairs score above 2 needs 12 to 14 stairs. At level 5, walking about the house needs at least 15 m (50 ft).<br><br>For stairs at home, level 5 needs 4 to 6 stairs in the scoring manual. The required article (Cournan) prints 6 to 8 steps. | <span class="study-source-link">Cournan (2011); FIM manual (2012)</span> |
+| **Rehabilitation circular of the Ministry of Health (MoH): who needs an inpatient unit** | Inpatient rehabilitation is the rule after stroke or another neurological injury with a FIM below 75 or a Barthel below 16, and for a patient who may not bear weight or has no support at home. That Barthel is the version scored 0 to 20.<br><br>The stay is at least 14 days in orthopedic rehabilitation. After a neurological injury it is at least 25 days. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
+| **Rehabilitation circular: the deadlines** | The hospital tells the health fund and the family at least 2 working days before discharge. The fund answers at once, and within 2 working days at the latest.<br><br>In the community, the team assesses the patient within 2 working days of discharge, and the plan is ready within 5 working days of the referral.<br><br>A patient who chose the community instead is followed at least once a week. The family doctor reviews function 6 months after rehabilitation ends. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 | **Office screens** | The Short Physical Performance Battery has three tests. The Life-Space Assessment covers mobility during the past month. | <span class="study-source-link"><a href="?chapter=55#p820">p. 820</a></span> |
 | **Monitoring, and lung disease** | Check vital signs, and glucose in diabetes, before and after exercise, and watch the patient during it. Ask how the patient feels 24 hours later. A patient with chronic obstructive pulmonary disease on home oxygen may tolerate only 5 minutes at a time. | <span class="study-source-link"><a href="?chapter=55#p821">p. 821</a>, <a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a></span> |
 | **Strength and sarcopenia** | Load the muscle at 60% to 80% of one-repetition maximum (1RM), two to three times a week. Beginners start at about 40% to 50%. Check the bones first. Some researchers add light, fast resistance training at least once a week for power. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a>, <a href="?chapter=55#p832">p. 832</a></span> |
@@ -628,7 +615,9 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ### Settings, interdisciplinary team, exercise, and adaptive aids
 
-- **Interprofessional or multidisciplinary:** Inpatient rehabilitation is **interprofessional**: all the disciplines meet often and plan the therapy and the family training together. Take urinary incontinence. The doctor looks for infection, an unstable bladder and retention. The physical therapist trains getting out of bed and walking to the bathroom. The occupational therapist trains toileting, and the speech therapist helps a patient with aphasia to ask for it. The nurses practice it at fixed times. The social worker arranges equipment at home. Nursing facilities and home health give **multidisciplinary** therapy, which may be less coordinated. **Physiatrists** (rehabilitation physicians) help with complex impairments such as spinal cord injury, amputation or brain injury.
+- **Interprofessional or multidisciplinary:** Inpatient rehabilitation is **interprofessional**: all the disciplines meet often and plan the therapy and the family training together.
+- Take urinary incontinence. The doctor looks for infection, an unstable bladder and retention. The physical therapist trains getting out of bed and walking to the bathroom. The occupational therapist trains toileting, and the speech therapist helps a patient with aphasia to ask for it. The nurses practice it at fixed times. The social worker arranges equipment at home.
+- Nursing facilities and home health give **multidisciplinary** therapy, which may be less coordinated. **Physiatrists** (rehabilitation physicians) help with complex impairments such as spinal cord injury, amputation or brain injury.
 
 **Rehabilitation care settings and typical therapy intensity (Table 15.1)**
 
@@ -658,13 +647,15 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ### Pulmonary, cardiac, peripheral arterial, and amputation rehabilitation
 
-- **Three phases of cardiac rehabilitation:** **Phase 1** uses graded inpatient mobility and self-care exercises to confirm stability for home discharge; **Phase 2** delivers structured outpatient monitored exercise, medical optimization, dietary/activity education, and psychosocial counseling (addressing depression, anxiety, social/family stressors, and **sexual function**); **Phase 3** provides ongoing maintenance. Exercise training typically starts with a **treadmill stress test** to exclude ongoing ischemia or malignant arrhythmias and establish baseline fitness and maximum heart rate.
+- **Three phases of cardiac rehabilitation:** **Phase 1** uses graded inpatient mobility and self-care exercises to confirm stability for home discharge; **Phase 2** delivers structured outpatient monitored exercise, medical optimization, dietary/activity education, and psychosocial counseling (addressing depression, anxiety, social/family stressors, and **sexual function**); **Phase 3** provides ongoing maintenance.
+- Exercise training typically starts with a **treadmill stress test** to exclude ongoing ischemia or malignant arrhythmias and establish baseline fitness and maximum heart rate.
 - **Pulmonary rehabilitation mechanism:** Even though **intrinsic lung function may not improve**, progressive cardiopulmonary exercise breaks the dyspnea-inactivity-deconditioning cycle, improving symptoms, exercise performance, and quality of life in COPD.
 - **Residual-limb protection, edema, and pain after amputation:**
   - Prescribe a **limb protector** to guard the healing incision against falls and promote **knee extension in bed** (knee flexion contractures interfere with prosthetic fitting and gait).
   - Control residual-limb edema (which impairs wound healing and worsens pain) with continuous **shrinker socks** (which also shape the residual limb) or carefully taught **elastic wraps** (improper wrapping can inadvertently "choke" the limb).
   - Use opioids cautiously for incisional pain (delirium risk). Ease phantom sensation/pain with residual-limb **massage or tapping**, compression, **mirror therapy** (viewing the intact limb in place of the missing limb), or neuropathic agents (**gabapentin**, **nortriptyline**).
-- **Prosthetic walking energy costs and predictors:** Compared with non-amputees, walking requires **40% more energy** after a **below-the-knee amputation (BKA)** and up to **100% more energy** after an **above-the-knee amputation (AKA)**—so very old or debilitated patients rarely walk with an AKA or bilateral amputation. Ability to **stand on one leg**, cardiopulmonary fitness with an assistive device, and intact cognition predict prosthetic walking potential.
+- **Prosthetic walking energy costs and predictors:** Compared with non-amputees, walking requires **40% more energy** after a **below-the-knee amputation (BKA)** and up to **100% more energy** after an **above-the-knee amputation (AKA)**—so very old or debilitated patients rarely walk with an AKA or bilateral amputation.
+- Ability to **stand on one leg**, cardiopulmonary fitness with an assistive device, and intact cognition predict prosthetic walking potential.
 
 <figure><img src="hams8e_ch15_figure-15-7_6376f784.webp" alt="Figure 15.7"><figcaption>Below-the-knee (transtibial) prosthesis (Ham's 8e, Fig. 15.7, p. 146)</figcaption></figure>
 
@@ -680,13 +671,19 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | **Peak neurologic recovery window** | Stroke Rehabilitation Clinician Handbook: peaks within **1–3 months**. Majority of recovery occurs within 6 months. | Most neurologic gains occur in the **first 2 months**. Slower gains can still continue with ongoing home/community therapy |
 | **Botulinum toxin duration in spasticity** | Stroke Rehabilitation Clinician Handbook: effects last **up to 6 months**. Benefits appear in 3–7 days. | Effects last **12 weeks**, requiring repeat injections |
 
-- **Blood pressure, antidepressants, and the oldest patients:** After an ischemic stroke the blood-pressure goal is still debated, but a **systolic pressure above 200 mmHg** can keep the patient from therapy, and lowering it cautiously is reasonable. In a meta-analysis, selective serotonin reuptake inhibitors (SSRIs) improved poststroke depression, anxiety, motor function, cognition and dependence. This held for **citalopram** but not for **fluoxetine**. The AHA/ASA guideline <span class="study-source-link">(Richards et al., 2026)</span> differs: it does not recommend antidepressants to prevent poststroke depression. In patients **over 85**, earlier dependence, hemiplegia and cognitive impairment predict dependence in daily activities. For them a longer, less intense program in a subacute unit often fits better.
+- **Blood pressure, antidepressants, and the oldest patients:** After an ischemic stroke the blood-pressure goal is still debated, but a **systolic pressure above 200 mmHg** can keep the patient from therapy, and lowering it cautiously is reasonable.
+- In a meta-analysis, selective serotonin reuptake inhibitors (SSRIs) improved poststroke depression, anxiety, motor function, cognition and dependence. This held for **citalopram** but not for **fluoxetine**. The AHA/ASA guideline <span class="study-source-link">(Richards et al., 2026)</span> differs: it does not recommend antidepressants to prevent poststroke depression.
+- In patients **over 85**, earlier dependence, hemiplegia and cognitive impairment predict dependence in daily activities. For them a longer, less intense program in a subacute unit often fits better.
 - **Unilateral gait progression, tone patterns, and orthotics:**
   - Hemiparetic gait training often progresses from a **fixed handrail** to a **hemiwalker** (wide base of support, though bulky and harder to advance) and then to a **quad cane** or **single-point cane**.
   - Lower-limb **hypotonicity** causes knee instability, foot drop (weak ankle dorsiflexors), and hip-flexor weakness impairing step initiation. **Hypertonicity** appears in an **extension pattern** (difficulty flexing the knee during swing and foot drop from strong plantar flexors) or a **flexion pattern** (difficulty extending the knee for weight bearing plus anterior hip tightness).
   - **AFO dual function:** assists dorsiflexion in **swing** (preventing toe drag) and provides plantar-flexion assistance in **stance** that drives the knee posteriorly to prevent knee buckling; a **KAFO** adds direct knee stabilization. Prescribe orthotics collaboratively with the rehabilitation physician, PT, and orthotist.
-- **Dysphagia clues and aphasia therapies:** **Oral dysphagia** presents with food/liquid pocketing, reduced mastication, and poor secretion control; **pharyngeal dysphagia** presents with coughing/throat clearing, respiratory changes during swallowing, and wet vocal quality. In high-risk patients, **modified barium swallow** (fluoroscopy) or **fiberoptic endoscopic evaluation** sensitively excludes aspiration and guides safe consistencies. For aphasia, SLPs use **melodic intonation therapy** (melody/rhythm for spoken output), **visual action therapy** (hand gestures), and picture/symbol boards or mobile-app devices in severe cases.
-- **Spasticity grading and hemiplegic shoulder pain:** Spasticity is an upper motor neuron syndrome defined as a **velocity-dependent increase in stretch reflexes** causing muscle overactivity, pain, positioning/movement barriers, contractures, and pressure injuries. The differential for poststroke shoulder pain includes **subluxation, bursitis/tendinitis, adhesive capsulitis, and neurogenic pain / reflex sympathetic dystrophy**. Prevent subluxation with a wheelchair **hemilap tray** or a **GivMohr sling** (supports the arm while avoiding internal-rotation contractures); oral antispasticity drugs (**baclofen**, **tizanidine**, **diazepam**) carry CNS sedation and fall risks.
+- **Dysphagia clues and aphasia therapies:** **Oral dysphagia** presents with food/liquid pocketing, reduced mastication, and poor secretion control; **pharyngeal dysphagia** presents with coughing/throat clearing, respiratory changes during swallowing, and wet vocal quality.
+- In high-risk patients, **modified barium swallow** (fluoroscopy) or **fiberoptic endoscopic evaluation** sensitively excludes aspiration and guides safe consistencies.
+- For aphasia, SLPs use **melodic intonation therapy** (melody/rhythm for spoken output), **visual action therapy** (hand gestures), and picture/symbol boards or mobile-app devices in severe cases.
+- **Spasticity grading and hemiplegic shoulder pain:** Spasticity is an upper motor neuron syndrome defined as a **velocity-dependent increase in stretch reflexes** causing muscle overactivity, pain, positioning/movement barriers, contractures, and pressure injuries.
+- The differential for poststroke shoulder pain includes **subluxation, bursitis/tendinitis, adhesive capsulitis, and neurogenic pain / reflex sympathetic dystrophy**.
+- Prevent subluxation with a wheelchair **hemilap tray** or a **GivMohr sling** (supports the arm while avoiding internal-rotation contractures); oral antispasticity drugs (**baclofen**, **tizanidine**, **diazepam**) carry CNS sedation and fall risks.
 
 **Modified Ashworth Scale for spasticity grading (Table 15.7)**
 
@@ -729,7 +726,9 @@ no: Joint capsule spared; skip hip dislocation precautions</code></pre>
 
 ### חוזר מינהל רפואה 4/2009: אמות מידה למתן טיפול שיקומי לקשישים
 
-שיקום תפקודי הוא טיפול רפואי הניתן בידי צוות רב־מקצועי באחריות רופא מומחה בגריאטריה או מומחה בשיקום, ברוח סיווג ה־ICF (2001). האחריות למתן השיקום מעוגנת בחוק ביטוח בריאות ממלכתי (תשנ״ד־1994, התוספת השנייה) וחלה על **קופת החולים**. חוק ביטוח סיעוד מופיע בחוזר רק כשירות מסייע בקהילה בסיום השיקום. הטיפול ניתן רק לאחר הסכמה מדעת ויידוע מלא על הזכויות, לפי חוק זכויות החולה (תשנ״ו־1996).
+שיקום תפקודי הוא טיפול רפואי הניתן בידי צוות רב־מקצועי באחריות רופא מומחה בגריאטריה או מומחה בשיקום, ברוח סיווג ה־ICF (2001). האחריות למתן השיקום מעוגנת בחוק ביטוח בריאות ממלכתי (תשנ״ד־1994, התוספת השנייה) וחלה על **קופת החולים**. חוק ביטוח סיעוד מופיע בחוזר רק כשירות מסייע בקהילה בסיום השיקום.
+
+הטיפול ניתן רק לאחר הסכמה מדעת ויידוע מלא על הזכויות, לפי חוק זכויות החולה (תשנ״ו־1996).
 
 ארבע קבוצות התוויה מזכות בשיקום תפקודי:
 - **שיקום אורתופדי:** לאחר שברים (ירך, גפיים, אגן ועמוד שדרה), קטיעה, הפרעות מפרקים או ניתוח אלקטיבי בגפיים תחתונות.
@@ -737,9 +736,17 @@ no: Joint capsule spared; skip hip dislocation precautions</code></pre>
 - **שיקום עצב־שריר:** לאחר פגיעה בחוט השדרה, בעצבים היקפיים, בחיבור עצב־שריר או בשרירים.
 - **ירידה תפקודית עקב מחלה (Deconditioning):** לאחר ריתוק למיטה, מחלה חריפה או אשפוז ממושך.
 
-בעיות חריפות וחמורות המונעות מאמץ (זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף ופקקת ורידים עמוקה) נשקלות כהתוויית נגד עם הערכה מחודשת בתום האירוע. מגבלות קודמות או ירידה קוגניטיבית אינן שוללות שיקום כאשר צפוי שיפור משמעותי **והמטופל מסוגל לשתף פעולה**. שלושה מצבים אינם מונעים ואינם דוחים הפניה: פצע לחץ שאינו מונע טיפול, הגבלה זמנית כמו עיכוב דריכה לאחר ניתוח, והזנה בזונדה או בגסטרוסטום שאינה מונעת טיפול.
+בעיות חריפות וחמורות המונעות מאמץ (זיהום אקוטי חריף, דליריום, מצב קרדיאלי חריף ופקקת ורידים עמוקה) נשקלות כהתוויית נגד עם הערכה מחודשת בתום האירוע.
 
-ההערכה התפקודית מתחילה בראשית האשפוז החריף וכוללת הערכה כוללנית לקראת שחרור. **מומחה בגריאטריה או בשיקום** מבית החולים קובע את הצורך והיעדים עם הצוות הרב־מקצועי, המטופל והמשפחה בהחלטה מנומקת ומתועדת. ההחלטה מועברת לקופה ולמשפחה לפחות 2 ימי עבודה לפני השחרור, ומומחה הקופה משיב מיידית ולא יאוחר מ־2 ימי עבודה. כל סטייה מחייבת נימוק ותוכנית חלופית, ואי־הפניה מחייבת יידוע על זכויות פנייה בקופה, לנציבת קבילות הציבור במשרד הבריאות ולבית הדין לעבודה. במחלוקת פונים להערכה שיקומית באשפוז או לחוות דעת נוספת ממומחה מוסכם.
+מגבלות קודמות או ירידה קוגניטיבית אינן שוללות שיקום כאשר צפוי שיפור משמעותי **והמטופל מסוגל לשתף פעולה**.
+
+שלושה מצבים אינם מונעים ואינם דוחים הפניה: פצע לחץ שאינו מונע טיפול, הגבלה זמנית כמו עיכוב דריכה לאחר ניתוח, והזנה בזונדה או בגסטרוסטום שאינה מונעת טיפול.
+
+ההערכה התפקודית מתחילה בראשית האשפוז החריף וכוללת הערכה כוללנית לקראת שחרור. **מומחה בגריאטריה או בשיקום** מבית החולים קובע את הצורך והיעדים עם הצוות הרב־מקצועי, המטופל והמשפחה בהחלטה מנומקת ומתועדת.
+
+ההחלטה מועברת לקופה ולמשפחה לפחות 2 ימי עבודה לפני השחרור, ומומחה הקופה משיב מיידית ולא יאוחר מ־2 ימי עבודה.
+
+כל סטייה מחייבת נימוק ותוכנית חלופית, ואי־הפניה מחייבת יידוע על זכויות פנייה בקופה, לנציבת קבילות הציבור במשרד הבריאות ולבית הדין לעבודה. במחלוקת פונים להערכה שיקומית באשפוז או לחוות דעת נוספת ממומחה מוסכם.
 
 שש התוויות מחייבות הפניה לשיקום באשפוז ולא בקהילה:
 - **תנאי בית וסביבה:** תנאים משפחתיים, סוציאליים או סביבתיים שאינם מאפשרים טיפול בבית, כגון היעדר מטפל עיקרי.
@@ -747,7 +754,11 @@ no: Joint capsule spared; skip hip dislocation precautions</code></pre>
 - **חלופה קהילתית ודריכה:** היעדר מסגרת קהילתית מתאימה או מאושרת, וכן כל מטופל מעוכב דריכה (אלא אם המטופל או מיופה כוחו הסכים לקהילה וניתן מענה אופטימלי).
 - **סף מדדי תפקוד:** לאחר אירוע מוחי או פגיעה נוירולוגית עם FIM מתחת ל־75 או מדד Barthel מתחת ל־16 (בסולם 0–20).
 
-האשפוז מתקיים במחלקות שיקום כללי או גריאטריה שיקומית עם מדידה השוואתית בקבלה ובשחרור (כגון FIM). משך האשפוז המזערי הוא **לפחות 14 יום** בשיקום אורתופדי ולפחות 25 יום בשיקום נוירולוגי, וקיצורו מחייב נימוק תפקודי מתועד. בקהילה פועלים שיקום יום רב־מקצועי, מכון בתחום אחד ושיקום בית, עם הערכה בתוך 2 ימי עבודה מהשחרור והתאמת תוכנית עד 5 ימי עבודה. בחירה כתובה בקהילה חרף התוויה לאשפוז מחייבת מעקב שבועי לפחות. בסיום השיקום נמסרים סיכום רפואי־תפקודי והמלצות למניעה שניונית ושירותי קהילה, ולאחר 6 חודשים מעריך רופא המשפחה את התפקוד עם הצוות השיקומי.
+האשפוז מתקיים במחלקות שיקום כללי או גריאטריה שיקומית עם מדידה השוואתית בקבלה ובשחרור (כגון FIM). משך האשפוז המזערי הוא **לפחות 14 יום** בשיקום אורתופדי ולפחות 25 יום בשיקום נוירולוגי, וקיצורו מחייב נימוק תפקודי מתועד.
+
+בקהילה פועלים שיקום יום רב־מקצועי, מכון בתחום אחד ושיקום בית, עם הערכה בתוך 2 ימי עבודה מהשחרור והתאמת תוכנית עד 5 ימי עבודה.
+
+בחירה כתובה בקהילה חרף התוויה לאשפוז מחייבת מעקב שבועי לפחות. בסיום השיקום נמסרים סיכום רפואי־תפקודי והמלצות למניעה שניונית ושירותי קהילה, ולאחר 6 חודשים מעריך רופא המשפחה את התפקוד עם הצוות השיקומי.
 
 ### מסגרות המשך, מימון סיעודי, פיזיותרפיה ונתונים בישראל
 
@@ -755,7 +766,11 @@ no: Joint capsule spared; skip hip dislocation precautions</code></pre>
 - **טיפול ביתי ושיעורי שיקום:** כ־95% מהזקנים תלויי הטיפול בישראל מטופלים בביתם. בסקר ישראלי בשנים 2009–2010 קיבלו 56.5% משורדי שבץ ו־73.5% משורדי שבר ירך שיקום באשפוז, אך תיעוד חסר בשחרור הקשה להבחין בין אי־הפניה לאי־מימוש.
 - **פערי היצע וכוח אדם:** נתוני ברוקדייל לשנים 2010–2020 במחלקות לגריאטריה פעילה (שיקום, סיעוד מורכב תומך, תת־חריפה והנשמה ממושכת) הצביעו על פערי היצע גאוגרפיים וקושי בגיוס כוח אדם.
 
-בבדיקת מועמד לאשפוז סיעודי מסובסד האחות בודקת אם מדובר בסיעוד מורכב ואם מוצו אפשרויות השיקום. ועדת הסיווג בראשות הגריאטר המחוזי קובעת סיווג סיעודי או תשוש נפש, וקבלה בקוד דורשת הפניה מאושרת מלשכת הבריאות (גם במעבר פנימי מסיעוד מורכב). במימון אשפוז סיעודי כרוני בקוד משלם משרד הבריאות למוסד וגובה **השתתפות עצמית** לפי יכולת כלכלית. הביטוח הלאומי קובע זכאות לסיוע מקדמי באשפוז ומסייע בגמלת סיעוד בקהילה, ואילו השיקום הרפואי מתנהל במסלול בית החולים וקופת החולים.
+בבדיקת מועמד לאשפוז סיעודי מסובסד האחות בודקת אם מדובר בסיעוד מורכב ואם מוצו אפשרויות השיקום. ועדת הסיווג בראשות הגריאטר המחוזי קובעת סיווג סיעודי או תשוש נפש, וקבלה בקוד דורשת הפניה מאושרת מלשכת הבריאות (גם במעבר פנימי מסיעוד מורכב).
+
+במימון אשפוז סיעודי כרוני בקוד משלם משרד הבריאות למוסד וגובה **השתתפות עצמית** לפי יכולת כלכלית.
+
+הביטוח הלאומי קובע זכאות לסיוע מקדמי באשפוז ומסייע בגמלת סיעוד בקהילה, ואילו השיקום הרפואי מתנהל במסלול בית החולים וקופת החולים.
 
 במחלקות סיעודיות ותשושי נפש הפיזיותרפיסט מתאים אביזרי ניידות וישיבה ומדריך דייר וצוות, וקלינאי התקשורת מתעד הערכת בליעה ומדריך לגבי מרקמי מזון ואכילה בטוחה. בהערכת פיזיותרפיה מתעדים ניידות, תפקוד, השתתפות ומטרות משותפות. בביקור בית בודקים **נגישות, מדרגות, מעברים, אביזרים ויכולת מטפלים עיקריים**.
 
