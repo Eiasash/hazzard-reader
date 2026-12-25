@@ -20,9 +20,7 @@ Mild subclinical biochemical abnormalities are common and carry uncertain signif
 | Hormone clearance | Falls for thyroid hormone, hydrocortisone, and testosterone | Start slightly below full replacement |
 | Anti-aging hormones | Testosterone, growth hormone (GH), and dehydroepiandrosterone (DHEA) fail | Avoid trials for aging or subclinical changes |
 
-Weigh multimorbidity, polypharmacy, and functional goals before escalating therapy. Watch for overtreatment harms like osteoporosis and erythrocytosis. Dispel the myth that testosterone, GH, or DHEA reverses aging, and avoid trials for subclinical changes.
-
-> Current practice (not the book): The guideline suggests against routinely prescribing testosterone to all men aged 65 years or older with low testosterone concentrations; offer it individually when symptoms and consistently low morning levels coexist — Endocrine Society testosterone guideline (recommendation 2.4), 2018.
+Weigh multimorbidity, polypharmacy, and functional goals before escalating therapy. Watch for overtreatment harms like osteoporosis and erythrocytosis. Dispel the myth that testosterone, GH, or DHEA reverses aging, avoid trials for subclinical changes, and do not give testosterone routinely to every man aged 65 or older with a low level<span class="study-source-link"> (Endocrine Society, 2018)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard p. 1525–1527</a></p>
 
@@ -110,9 +108,7 @@ Older adults also face high risk for dehydration and hypernatremia through oppos
 | Nocturnal polyuria | Blunted nighttime ADH, high atrial natriuretic hormone | Common in Alzheimer disease; monitor sodium on desmopressin |
 | Central diabetes insipidus | Rare loss of daytime and nighttime ADH | Refer to endocrinology if thirst is impaired |
 
-Central diabetes insipidus is rare, and impaired thirst makes desmopressin difficult, warranting endocrinology referral. Blunted nocturnal ADH release plus higher nighttime atrial natriuretic hormone causes nocturnal polyuria, particularly in Alzheimer disease. Unlike nocturnal polyuria, diabetes insipidus causes both daytime and nocturnal polyuria. When prescribing desmopressin for nocturnal polyuria with incontinence, monitor serum sodium closely for hyponatremia.
-
-> Current practice (not the book): Central diabetes insipidus is now termed arginine vasopressin deficiency (AVP-D). Nephrogenic diabetes insipidus is termed arginine vasopressin resistance (AVP-R) — Harrison 22e, p. 3016, 2025.
+Central diabetes insipidus is rare, and impaired thirst makes desmopressin difficult, warranting endocrinology referral; its new name is arginine vasopressin deficiency, and the nephrogenic form is arginine vasopressin resistance<span class="study-source-link"> (Harrison 22e, p. 3016, 2025)</span>. Blunted nocturnal ADH release plus higher nighttime atrial natriuretic hormone causes nocturnal polyuria, particularly in Alzheimer disease. Unlike nocturnal polyuria, diabetes insipidus causes both daytime and nocturnal polyuria. When prescribing desmopressin for nocturnal polyuria with incontinence, monitor serum sodium closely for hyponatremia.
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1529">Hazzard p. 1529–1530</a>; <a href="?chapter=39#p586">ch. 39 p. 586</a>; <a href="?chapter=82#p1270">ch. 82 p. 1270</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0f379d4cc1e8545a79a292fb">Asked 1x · 2020</a></p>
@@ -179,17 +175,17 @@ Standard replacement is oral hydrocortisone 15 to 20 mg daily. Give 20 mg once d
 
 For primary adrenal insufficiency, Hazzard adds fludrocortisone only if hypotension or hyperkalemia persists despite adequate glucocorticoid.
 
-> Current practice (not the book): Suspect adrenal crisis in unexplained hypotension, collapse, or shock, for example after surgery or trauma in a chronic steroid user. Give **hydrocortisone 100 mg IV or IM** at once with rapid 0.9% saline, then 200 mg over 24 hours, without delaying treatment for tests — Harrison 22e, p. 3069, 2025; European Society of Endocrinology/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024.
+> Current practice (not the book): Exam: in fever, triple hydrocortisone (60 mg a day) for 3 days; fludrocortisone only if hypotension or hyperkalemia persists. Now: double hydrocortisone is usually enough; fludrocortisone whenever aldosterone deficiency is confirmed. <span class="study-source-link">— Harrison 22e, p. 3069, 2025; ESE/Endocrine Society, 2024; Endocrine Society, 2016</span>
 
-> Current practice (not the book): Double hydrocortisone above 38 °C and triple above 39 °C. Start fludrocortisone at 50 to 100 µg daily for primary adrenal insufficiency with confirmed aldosterone deficiency — Endocrine Society primary adrenal insufficiency guideline, 2016.
+Suspect adrenal crisis in unexplained hypotension, collapse, or shock, for example after surgery or trauma in a chronic steroid user, and give **hydrocortisone 100 mg IV or IM** at once with rapid isotonic saline, then 200 mg over 24 hours, without waiting for tests<span class="study-source-link"> (Harrison 22e, p. 3069, 2025; ESE/Endocrine Society, 2024)</span>.
 
 ### Chronic corticosteroid users and tapering
 
-Patients taking chronic corticosteroids likely have iatrogenic secondary hypoadrenalism. They follow identical alert-bracelet and sick-day rules. Under Hazzard, patients taking **10 mg or less** of prednisone daily need sick-day increases, including 5 mg daily.
+Patients taking chronic corticosteroids likely have iatrogenic secondary hypoadrenalism. They follow identical alert-bracelet and sick-day rules. Under Hazzard, patients taking **10 mg or less** of prednisone daily need sick-day increases, including 5 mg daily; raise the total to 10 mg daily for 2 to 5 days<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
 
-Patients taking higher maintenance doses (above 10 mg prednisone or 1 mg dexamethasone) do not need increases. Taper chronic therapy exceeding 1 month over days to months for HPA recovery and crisis prevention. Provide separate osteoporosis prevention alongside tapering.
+Patients taking higher maintenance doses (above 10 mg prednisone or 1 mg dexamethasone) do not need increases. Taper chronic therapy exceeding 1 month over days to months for HPA recovery and crisis prevention. Provide separate osteoporosis prevention alongside tapering. A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
 
-> Current practice (not the book): In minor illness, raise prednisone under 10 mg to 10 mg daily for 2 to 5 days. Moderate or major stress needs stress dosing unless already on prednisone 50 mg or more daily, and persistent vomiting needs IV or IM hydrocortisone. Courses shorter than 3 to 4 weeks can stop without a taper — European Society of Endocrinology/Endocrine Society glucocorticoid-induced adrenal insufficiency guideline, 2024.
+> Current practice (not the book): Exam: above 10 mg prednisone a day, no sick-day increase. Now: true only in minor illness; an infection that needs admission, or surgery, needs stress-dose hydrocortisone unless already on 50 mg or more. <span class="study-source-link">— ESE/Endocrine Society, 2024</span>
 
 **Adrenal insufficiency replacement and sick-day flow**
 
@@ -218,15 +214,15 @@ Pheochromocytoma and adrenocortical carcinoma can be fatal. Therefore, **every a
 | Hypertension or spontaneous hypokalemia | Possible primary aldosteronism | Screen aldosterone and renin |
 | Stability (under 5 mm growth in 12 months) | Malignancy very unlikely | Avoid unnecessary resection |
 
-In Hazzard, lipid-rich attenuation **below 10 Hounsfield units (HU)** excludes malignancy and pheochromocytoma. In contrast, masses larger than 4 cm raise malignancy concern. Higher-density masses need pheochromocytoma screening alongside endocrinology collaboration.
+In Hazzard, lipid-rich attenuation **below 10 Hounsfield units (HU)** excludes malignancy and pheochromocytoma. In contrast, masses larger than 4 cm raise malignancy concern, and those that are also inhomogeneous or above 20 HU usually need surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. Higher-density masses need pheochromocytoma screening alongside endocrinology collaboration.
 
-Check 24-hour urine catecholamine metabolites or plasma free metanephrines when screening for pheochromocytoma. Screen for primary aldosteronism if hypertension or spontaneous hypokalemia coexists. Hazzard notes that assessing mild autonomous cortisol remains controversial. Periodic follow-up imaging showing stability (under 5 mm growth over 12 months) makes malignancy very unlikely.
+Check 24-hour urine catecholamine metabolites or plasma free metanephrines when screening for pheochromocytoma. Screen for primary aldosteronism if hypertension or spontaneous hypokalemia coexists. Hazzard notes that assessing mild autonomous cortisol secretion remains controversial; when it is found, look for hypertension and type 2 diabetes<span class="study-source-link"> (ESE/ENSAT, 2023)</span>. Periodic follow-up imaging showing stability (under 5 mm growth over 12 months) makes malignancy very unlikely.
 
 <span id="current-adrenal-hu" data-reader-metadata="navigation"></span>
 
-> Current practice (not the book): Homogeneous masses 10 HU or less need no repeat imaging regardless of size. Surgery usually targets masses above 4 cm that are inhomogeneous or above 20 HU — European Society of Endocrinology adrenal incidentaloma guideline, 2023.
+> Current practice (not the book): Exam: repeat imaging until there is no growth of 5 mm or more within 12 months. Now: a homogeneous mass of 10 HU or less needs no repeat imaging, whatever its size. <span class="study-source-link">— ESE/ENSAT, 2023; Harrison 22e, p. 3065, 2025</span>
 
-> Current practice (not the book): Every patient gets a 1-mg overnight dexamethasone suppression test. Cortisol above 1.8 µg/dL (50 nmol/L) without Cushing signs defines mild autonomous cortisol secretion. Screen these patients for metabolic comorbidities — European Society of Endocrinology adrenal incidentaloma guideline, 2023.
+> Current practice (not the book): Exam: testing for mild cortisol excess is controversial; test on clinical suspicion. Now: a 1-mg overnight dexamethasone test for every adrenal incidentaloma, except in frail patients with limited life expectancy; cortisol above 1.8 µg/dL is abnormal. <span class="study-source-link">— ESE/ENSAT, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1532">Hazzard p. 1532</a>; Fassnacht et al., ESE/ENSAT adrenal incidentaloma guideline (Eur J Endocrinol, 2023)</p>
 
@@ -250,9 +246,9 @@ Suspect primary hyperaldosteronism when hypertension persists on **three or more
 
 Expect lower screening specificity in older adults because renin declines with age. Typical primary aldosteronism shows plasma aldosterone above 10 ng/dL (277 pmol/L). Concurrent plasma renin activity is suppressed below 1 ng/mL per hour.
 
-Because older adults benefit less reliably from surgery, starting **spironolactone or eplerenone** is often appropriate. Consider endocrinology referral for possible unilateral adrenalectomy when severe hypertension and spontaneous hypokalemia accompany aldosterone above 20 ng/dL (554 pmol/L).
+Because older adults benefit less reliably from surgery, starting **spironolactone or eplerenone** is often appropriate; raise the dose if blood pressure stays high and renin stays suppressed<span class="study-source-link"> (Endocrine Society, 2025)</span>. Consider endocrinology referral for possible unilateral adrenalectomy when severe hypertension and spontaneous hypokalemia accompany aldosterone above 20 ng/dL (554 pmol/L).
 
-> Current practice (not the book): The guideline suggests screening all adults with hypertension using aldosterone, renin, and their ratio. It suggests a 1-mg dexamethasone test when an adenoma is present, mineralocorticoid receptor antagonists over sodium-channel blockers, and renin monitoring during titration — Endocrine Society primary aldosteronism guideline, 2025.
+> Current practice (not the book): Exam: screen for primary aldosteronism when hypertension needs three or more drugs or comes with spontaneous hypokalemia. Now: screen every adult with hypertension. <span class="study-source-link">— Endocrine Society, 2025</span>
 
 ### Pheochromocytoma
 
@@ -293,7 +289,7 @@ Most older men use short-acting IM testosterone esters or transdermal gels. Shor
 
 ![Table 97-7: Most used formulations for testosterone treatment in older men (p. 1535)](hazzard8e_ch97_table97-7_p1535.webp)
 
-> Current practice (not the book): In TRAVERSE (5,246 men aged 45 to 80 with or at high risk of cardiovascular disease), 1.62% testosterone gel was noninferior to placebo for major cardiovascular events (7.0% vs 7.3%). Atrial fibrillation, acute kidney injury, pulmonary embolism, and clinical fractures (3.50% vs 2.46%) were more frequent with testosterone — Lincoff, N Engl J Med, 2023; Snyder, N Engl J Med, 2024.
+> Current practice (not the book): Exam: the long-term effect of testosterone on heart attack, stroke and fractures is unknown. Now: no more heart attacks or strokes, but more fractures, atrial fibrillation and pulmonary embolism. <span class="study-source-link">— Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025</span>
 
 ### Monitoring during testosterone therapy
 
@@ -311,7 +307,7 @@ Baseline hematocrit above 50% is a pre-treatment caution. **Above 54% during the
 
 Universal ovarian failure causes rapid BMD loss during the **first 3 to 5 years** after menopause. BMD decline slows after that initial window. Ask women aged 65 years or older about prior fragility fractures and family fracture history. Also ask about historical height loss of 10 cm (4 in) or more, and assess overall fracture risk.
 
-> Current practice (not the book): The book's height-loss cut-off is higher than today's: image the spine at a historical loss of **4 cm or more**<span class="study-source-link"> — UK National Osteoporosis Guideline Group (NOGG), 2024</span>.
+> Current practice (not the book): Exam: ask about a height loss of 4 inches or more; now: image the spine at a height loss of 4 cm or more. <span class="study-source-link">— UK National Osteoporosis Guideline Group (NOGG), 2024</span>
 
 Table 97-4 (p. 1533): sexual, psychological and physical signs that fit low testosterone, none of them specific.
 
@@ -378,10 +374,10 @@ Watch the inpatient exam trap in hypercalcemia with renal failure. When PTH is s
 
 **How to read primary hyperparathyroidism surgical criteria (Table 97-10)**
 
-- **Any one domain triggers surgery:** serum calcium **>1 mg/dL above the upper limit of normal (ULN)** (or symptoms), **DXA T-score ≤−2.5** (Hazzard <−2.5) or vertebral fracture, or renal criteria (**creatinine clearance (CrCl) <60 mL/min**, stones, or 24-h urine calcium **>400 mg** in Hazzard / **>300 mg men or >250 mg women** in 2022 workshop; also age <50).
+- **Any one domain triggers surgery:** calcium or symptoms, skeletal, or renal, at the thresholds in the table; today a T-score of exactly −2.5 and age under 50 count as well<span class="study-source-link"> (Fifth International Workshop, 2022)</span>.
 - **Exam trap:** **osteopenia alone (e.g., T-score −2.1)** without vertebral fracture does **not** meet skeletal surgical criteria; suppressed PTH with hypercalcemia points to malignancy (e.g., myeloma), not hyperparathyroidism.
 
-> Current practice (not the book): Current surgical thresholds are 24-hour urine calcium >300 mg/day in men or >250 mg/day in women. They also set bone T-score ≤ −2.5 and add age under 50 years — Fifth International Workshop on primary hyperparathyroidism (Bilezikian et al.), 2022.
+> Current practice (not the book): Exam: operate when urine calcium is above 400 mg/day. Now: above 300 mg/day in men or 250 mg/day in women. <span class="study-source-link">— Fifth International Workshop, 2022</span>
 
 Referral to an **experienced parathyroid surgeon** is the single most important determinant of surgical success. Cinacalcet lowers calcium, though tolerance is often poor. Neither cinacalcet nor bisphosphonates have proven fracture reduction here.
 
@@ -407,7 +403,7 @@ Vitamin D deficiency affects 40% to 50% of community-dwelling older adults, thou
 
 IOM classifies 12 to 20 ng/mL as insufficiency and below 12 ng/mL as deficiency. For high fall or fracture risk in frail older adults, the American Geriatrics Society (AGS) defines sufficiency as **above 30 ng/mL** (75 nmol/L). Hazzard's Key Clinical Point defines vitamin D deficiency in older patients as serum 25-hydroxyvitamin D **below 30 ng/mL** [<a href="?chapter=97#p1526">p. 1526</a>].
 
-> Current practice (not the book): Routine 25-hydroxyvitamin D testing is suggested against in the general population, and no threshold with outcome benefit is established. From age 75, empiric vitamin D is suggested (trial doses averaged about 900 international units daily) — Endocrine Society vitamin D guideline, 2024.
+> Current practice (not the book): Exam: in older patients a 25-hydroxyvitamin D below 30 ng/mL is deficiency. Now: no agreed cut-off and no routine test in healthy people; from age 75 give vitamin D without testing. <span class="study-source-link">— Endocrine Society, 2024</span>
 
 ### Metabolism, risk factors, and clinical features
 
@@ -492,11 +488,11 @@ Asymptomatic patients with mild low-risk disease require no therapy. Treatment i
 - Immobilization hypercalcemia.
 - Preoperative preparation before orthopedic surgery near affected bone.
 
-**Zoledronic acid 5 mg IV** infused over 15 to 20 minutes is the treatment of choice. In most patients, a single dose sustains remission for 5 to 6 years, sometimes longer. Avoid zoledronic acid when creatinine clearance is below 35 mL/min.
+**Zoledronic acid 5 mg IV** infused over 15 to 20 minutes is the treatment of choice. In most patients, a single dose sustains remission for 5 to 6 years, sometimes longer. Avoid zoledronic acid when creatinine clearance is below 35 mL/min or in acute kidney injury<span class="study-source-link"> (US Reclast label, 2026)</span>.
 
-Ensure adequate calcium and vitamin D beforehand to prevent post-infusion hypocalcemia. Acetaminophen before and for a few days after the infusion may reduce transient flu-like reactions, and osteonecrosis of the jaw is rare. Pair pharmacotherapy with physical therapy, gait aids, audiology or dental assessment, and avoiding postoperative immobilization.
+Ensure adequate calcium and vitamin D beforehand to prevent post-infusion hypocalcemia, and give at least 500 mg elemental calcium twice daily for at least 10 days afterwards<span class="study-source-link"> (European Aclasta label, 2026)</span>. Acetaminophen before and for a few days after the infusion may reduce transient flu-like reactions, and osteonecrosis of the jaw is rare. Pair pharmacotherapy with physical therapy, gait aids, audiology or dental assessment, and avoiding postoperative immobilization.
 
-> Current practice (not the book): Treat Paget bone pain with a bisphosphonate (zoledronic acid most likely to relieve pain), aiming at symptoms rather than normalizing alkaline phosphatase — Ralston, J Bone Miner Res, 2019. The European Medicines Agency Aclasta SmPC advises at least 500 mg elemental calcium twice daily for at least 10 days after infusion in Paget disease alongside adequate vitamin D and contraindicates severe renal impairment.
+> Current practice (not the book): Exam: treat bone pain, and active disease of skull, spine or weight-bearing bone even without symptoms. Now: treat for symptoms; without them the benefit is uncertain. <span class="study-source-link">— Ralston, 2019</span>
 
 ```chart
 type: bar

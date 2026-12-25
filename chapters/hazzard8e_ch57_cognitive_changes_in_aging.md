@@ -124,6 +124,22 @@ In the following section, cognitive symptoms associated with common diseases aff
 
 ![Table 57-2](hazzard8e_ch57_table57-2_p858.webp)
 
+**Table 57-2 - Possible cognitive effects of common age-related medical conditions**
+
+| | SYMPTOM COURSE | INCREASED RISK FOR DEVELOPING NEURODEGENERATIVE DISEASE? | MEMORY | ATTENTION | EXECUTIVE FUNCTIONS | LANGUAGE | VISUOSPATIAL FUNCTION | PSYCHOMOTOR FUNCTION | BEHAVIOR |
+|---|---|---|---|---|---|---|---|---|---|
+| Coronary artery disease | Can begin with subtle symptoms even early in the disease. Decline is variable depending upon cognitive domain. Limited evidence for improvement with cardiac rehabilitation, including exercise | AD, VaD, PD | Verbal memory deficits possible | Reduced attention occurs early | Variable, reduced reasoning and other executive deficits | Reduced verbal fluency and vocabulary | Visuospatial function may show greater longitudinal decline than other domains | Reduced psychomotor function occurs early | Associated with depression, anxiety |
+| Cardiac surgery | Symptom onset immediate after surgery, often with improvement during the first year postsurgery. Risk for additional decline in some patients | AD, VaD | Verbal and visual memory deficits possible several years after surgery | Reduced attention | Variable | No significant changes noted | May lead to impaired visual organization and construction | Reduced reaction time, general slowing | Depression common after surgery |
+| Hypertension | May improve with antihypertensive treatment and/or lifestyle changes | AD, VaD | Verbal and visual recall and recognition deficits in some patients | Reduced attention and vigilance | Impairment in working memory and other executive function | Reduced verbal fluency | May lead to impaired visual organization and construction; more likely with comorbid diabetes | Reduced reaction time, general slowing | Variable |
+| Type 2 diabetes mellitus | Slow progression. May improve with oral antidiabetic agents and/or lifestyle changes | AD, VaD, PD | Verbal memory impairment related to deficits in encoding new information | Reduced complex attention, simple attention variable | Impairments in abstract reasoning and concept formation | No significant changes noted | Variable, more likely with comorbid hypertension | Reduced reaction time, general slowing | Depression common |
+| Chronic kidney disease | Often improves with renal transplantation or dialysis | VaD, AD, PD | Immediate and delayed memory impaired in moderate and end stages of disease | Reduced attention in early stage of disease | Reduced reasoning, concept formation, and other executive functions in moderate stage of disease | Language may decline throughout the disease | Visuospatial impairment in end stage of disease | Processing speed declines in early stage of disease | Associated with depression, anxiety |
+| Chronic obstructive pulmonary disease | May improve with oxygen therapy | AD, VaD | Verbal and visual memory deficits | Reduced attention | Impairment in general executive function | May have impaired verbal fluency, naming | May have impaired general visuospatial/construction | Reduced reaction time, general slowing | Depression common |
+| Sleep apnea | Stronger association in younger and middle-aged adults. May improve with continuous positive airway pressure | AD, VaD | Verbal and visual memory deficits | Reduced attention | Impairment in general executive function | May have impaired verbal fluency, naming | May have impaired general visuospatial/construction | Reduced reaction time, general slowing | Depression and irritability related to sleep disruption and hypoxia |
+| Nutritional deficiency | Mixed reports with supplementation; effects of low vitamin B<sub>12</sub> and vitamin D deficiency may persist | AD, Wernicke-Korsakoff syndrome | Variable depending upon nutrient deficit | Variable depending upon nutrient deficit | Variable depending upon nutrient deficit | Variable depending upon nutrient deficit | Variable depending upon nutrient deficit | Variable depending upon nutrient deficit | Variable |
+| Thyroid disease | May improve with thyroid treatment, although some patients do not return to baseline | AD | Recall deficits, intact recognition | Variable | Variable | No significant changes noted | Reduced visuospatial function | Reduced reaction time, general slowing | Depression |
+
+AD, Alzheimer disease; PD, Parkinson disease; VaD, vascular dementia.
+
 <a id="p859"></a>**[p. 859]**
 
 ### Cardiovascular Disease
@@ -229,6 +245,34 @@ The NIA/AA criteria for AD dementia require (1) that the patient meets criteria 
 <a id="p866"></a>**[p. 866]**
 
 ![Table 57-3](hazzard8e_ch57_table57-3_p866.webp)
+
+**Table 57-3 - Early cognitive symptoms associated with different dementia types**
+
+| | SYMPTOM ONSET | PROGRESSION RATE | MEMORY: RECENT | MEMORY: RECOGNITION INTACT? | MEMORY: REMOTE INTACT? | MEMORY: PROCEDURAL INTACT? | ATTENTION | EXECUTIVE FUNCTIONS | LANGUAGE | VISUOSPATIAL FUNCTION | PSYCHOMOTOR FUNCTION | BEHAVIOR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **ALZHEIMER DISEASE (AD)** | | | | | | | | | | | | |
+| | Insidious | Steady, gradual | Significantly impaired declarative recall | N | Y | Y | Intact primary span; impaired selective/divided attention | Mildly impaired working memory, response inhibition, general problem solving | Semantic organizational abilities significantly impaired, mild anomia | Simple construction intact, complex visual reasoning impaired | If present, symptoms are mild | Depression common |
+| **LEWY BODY DISEASES** | | | | | | | | | | | | |
+| PD/PDD | Insidious | Varied | Possible deficits | Variable | Y | May be deficits due to impaired automation | Intact primary attention span, impaired selective/divided attention; fluctuations | Difficulty planning/shifting set | Verbal fluency, mechanical aspects of speech impaired | May be impaired | Resting tremor, bradykinesia, rigidity, postural instability, shuffling gait, impaired processing speed | Depression common, may exhibit hallucinations/delusions, less common than DLB |
+| DLB | Insidious | Steady, gradual | Usually less impaired than AD | Variable | Y | Y | Significant fluctuations in attention | Variable | Variable; fluency may be impaired | Impaired construction, copy, visuospatial planning and problem solving | May exhibit a range of parkinsonian symptoms | Hallucinations, delusions, depression |
+| **VASCULAR DEMENTIA (VaD)** | | | | | | | | | | | | |
+| | May be insidious or acute | Stepwise or gradual | Possible deficits | Varies | Y | Y | Intact primary span; impaired selective/divided attention | Significantly more impaired than AD and relative to performance on verbal memory tasks | Verbal fluency impaired | Relatively preserved, although may be affected by executive impairments | Slowing, possible discrete motor problems depending on distribution of vascular changes | Depression common |
+| **FRONTOTEMPORAL LOBAR DEGENERATION (FTLD)** | | | | | | | | | | | | |
+| Behavioral variant FTLD (FTLDbv) | Insidious | Steady, rapid | Relatively preserved | Y | Y | Y | Intact primary span; impaired selective/divided attention | Impaired across a range of executive functions | Verbal fluency impaired | Relatively preserved, although may be affected by executive impairments | May exhibit ideational apraxia | Significant behavioral changes, may include behavioral disinhibition, apathy, loss of empathy/sympathy, hyperorality |
+| Primary progressive aphasia (PPA) | Insidious | Steady, varied | Preserved recall, may score poorly on verbal memory tests | Y | Y | Y | Preserved | Preserved | *Nonfluent:* poor articulation, dysarthria, relatively preserved comprehension; *Logopenic:* anomia, impaired repetition; *Semantic:* impaired comprehension, anomia, intact speech rate & prosody | In semantic dementia, may have visual agnosia | *Nonfluent PPA:* buccofacial apraxia | Changes unlikely |
+| Progressive supranuclear palsy (PSP) | Insidious | Steady, gradual | Mild impairment, less than AD | Variable | Y | Y | Impaired selective/divided attention | Impaired across a range of executive functions | Verbal fluency impaired | May be impaired | Vertical supranuclear gaze palsy, postural instability | Apathy, disinhibition |
+| Corticobasal degeneration syndrome (CBS) | Insidious | Steady, gradual | Variable, may be severe | Variable | Y | Possible impairment | Impaired selective/divided attention | Impaired across a range of executive functions | May have a variety of language disturbances | Possible | Asymmetric motor symptoms, alien limb syndrome | A variety of neuropsychiatric disturbances possible |
+| **ALCOHOL-RELATED DEMENTIAS** | | | | | | | | | | | | |
+| Persistent alcohol dementia | Deficits persist after d/c alcohol use | May worsen over time | Impairment on recall, not more than other functions | Variable | Y | Y | Impaired sustained attention | Abstraction, mental flexibility, perseveration, confabulation, impaired judgment, reduced ability to care for self | Preserved | Visual scanning, visuospatial organization impaired | May exhibit cerebellar tremor, impaired gait | Apathy, depression |
+| Wernicke–Korsakoff syndrome | Acute (initial phase) | Steady, gradual (chronic phase) | Significant impairment on declarative recall relative to other deficits (semantic memory spared) | N | N | Variable | Impaired across all attentional functions | Similar profile to persistent alcohol dementia | Preserved | Visual scanning, visuospatial organization impaired | Impaired gait, abnormal reflexes, other movement abnormalities | Personality change prominent feature, inappropriate behavior |
+| **PRION DISEASE** | | | | | | | | | | | | |
+| | Insidious | Steady, rapid | Nonspecific impairments reported | Y | Y | Y | Nonspecific impairments reported | Reduced problem-solving ability | Generally preserved | Generally intact | May exhibit impaired reflexes and coordination | Apathy, emotional lability, impaired sleep, appetite loss |
+| **NORMAL PRESSURE HYDROCEPHALUS (NPH)** | | | | | | | | | | | | |
+| | Insidious | Varied, potentially reversible | Not prominently impaired | Y | Y | Y | Primary deficits in attention | Nonspecific impairments in executive function reported | Generally preserved | Generally intact | Wide-based gait or other balance disturbance, urinary incontinence | May present with a confusional state |
+| **HIV-ASSOCIATED NEUROCOGNITIVE DISORDER (HAND)** | | | | | | | | | | | | |
+| | May occur at any time; severe dementia rare with antiretroviral drugs | Varied | Variable | Variable | Y | Y | Nonspecific impairments reported | Nonspecific impairments in executive function reported | Generally preserved | Generally intact | Slow, loss of coordination | Depression common |
+| **NEUROSYPHILIS** | | | | | | | | | | | | |
+| | May occur at any time; severe dementia only with advanced disease | Varied, potentially reversible | Variable | Variable | Y | Y | Variable | Variable | Generally preserved | Generally intact | May be ataxic | Hallucinations, delusions, personality change, mood disturbance |
 
 > *Table 57-3 footnote (p. 866): DLB, dementia with Lewy bodies; PD, Parkinson disease; PDD, Parkinson disease with dementia.*
 

@@ -48,8 +48,6 @@ The 2017 American College of Cardiology (ACC) and American Heart Association (AH
 - **AND vs OR rule:** **Normal (<120 AND <80)** and **Elevated (120–129 AND <80)** require both numbers; **Stage 1 (130–139 OR 80–89)** and **Stage 2 (≥140 OR ≥90)** assign whichever category is higher.
 - **Geriatric & guideline notes:** no age adjustment is used, SBP classifies nearly all older adults (isolated diastolic hypertension is rare), and the 2024 European Society of Cardiology (ESC) guideline instead defines hypertension starting at **140/90 mm Hg**.
 
-> Current practice (not the book): The 2025 AHA/ACC guideline keeps the 2017 categories, whereas the 2024 European Society of Cardiology (ESC) guideline defines hypertension at 140/90 mm Hg and calls 120–139/70–89 mm Hg "elevated blood pressure."
-
 Systolic pressure predicts cardiovascular risk more strongly than diastolic blood pressure (DBP), especially after age 50. Isolated diastolic hypertension is rare in older adults, so geriatric hypertension is almost always classified by SBP alone. **Pulse pressure** (SBP minus DBP) and SBP reflect arterial stiffness and carry the greatest cardiovascular and cognitive risk.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1220">Hazzard pp. 1219–1222</a> (Table 79-1).</p>
@@ -115,9 +113,9 @@ no: Essential systolic hypertension (>90% of older adults); assess target-organ 
 1. **Abrupt or primarily diastolic hypertension** (such as 150/110 mm Hg at age 85) merits careful evaluation for renovascular disease. Evaluate with renal artery duplex ultrasonography, magnetic resonance angiography, or computed tomography (CT) angiography.
 2. **Medication review** should screen for pressor agents. Ask specifically about corticosteroids and nonsteroidal anti-inflammatory drugs (NSAIDs), including cyclooxygenase-2 (COX-2) inhibitors.
 3. **Sleep apnea** is highly prevalent in older hypertensive adults and may be an important cause of elevated BP.
-4. **Pheochromocytoma** is rare, although autopsy series suggest its incidence rises with age.
+4. **Pheochromocytoma** is rare, although autopsy series suggest its incidence rises with age; test a suspected case with plasma free metanephrines<span class="study-source-link"> (Harrison 22e, p. 3074, 2025)</span>.
 
-> Current practice (not the book): Screen adults with hypertension for primary aldosteronism using plasma aldosterone, renin, and their ratio, at minimum in resistant hypertension regardless of potassium (Endocrine Society; AHA/ACC). Use plasma free metanephrines for suspected pheochromocytoma (Harrison [p. 3074]).
+Screen for **primary aldosteronism** with plasma aldosterone, renin and their ratio in resistant hypertension, whatever the potassium, and preferably in everyone with hypertension<span class="study-source-link"> (Endocrine Society, 2025; AHA/ACC, 2025)</span>.
 
 Assess target-organ damage, recognizing that normal aging changes can confound these findings. Current guidelines also add **urine albumin-to-creatinine ratio (UACR)** to initial testing. Look specifically for five markers of target-organ injury:
 
@@ -157,9 +155,7 @@ SPRINT stopped early at **3.14 years** with no overall excess in serious adverse
 - Life expectancy under 3 years
 - Standing SBP below 110 mm Hg
 
-> Current practice (not the book): Post-SPRINT cardiovascular and mortality benefits disappeared by median 8.8 years (hazard ratios 1.02 and 1.08) as systolic pressure rose toward 140 mm Hg; in type 2 diabetes, targeting below 120 mm Hg reduced events by 21%.
-
-In **SPRINT Memory and Cognition in Decreased Hypertension (SPRINT-MIND)**, the 17% drop in probable dementia was not statistically significant. The SPRINT magnetic resonance imaging (SPRINT-MRI) substudy showed slower white-matter hyperintensity progression. Total brain volume did not differ between treatment arms.
+In **SPRINT Memory and Cognition in Decreased Hypertension (SPRINT-MIND)**, the 17% drop in probable dementia was not statistically significant; a later, larger trial of intensive treatment in rural China did lower dementia<span class="study-source-link"> (He et al., Nat Med, 2025)</span>. The SPRINT magnetic resonance imaging (SPRINT-MRI) substudy showed slower white-matter hyperintensity progression. Total brain volume did not differ between treatment arms.
 
 ```chart
 type: bar
@@ -169,8 +165,6 @@ All-cause mortality (age ≥75). NNT 41 | 33% | [p. 1223]
 Mild cognitive impairment (SPRINT-MIND, all ages ≥50). | 19% | [p. 1223]
 Composite MCI or probable dementia (SPRINT-MIND, all ages ≥50). | 15% | [p. 1223]
 ```
-
-> Current practice (not the book): Extended SPRINT-MIND follow-up confirmed lower mild cognitive impairment (hazard ratio 0.87) but uncertain dementia reduction; a community program targeting below 130/80 mm Hg cut all-cause dementia by 15%.
 
 ### Time to clinical benefit (not from Hazzard)
 
@@ -199,9 +193,9 @@ Intensive lowering suits adults aged 60 or older with **life expectancy exceedin
 
 Treatment goals must be individualized using drugs unlikely to cause adverse effects or impair quality of life. Hazzard cites the 2017 ACC/AHA goal **below 130 mm Hg** for community-living adults aged 65 or older. This applies when SBP is ≥130 mm Hg, especially at high cardiovascular or cognitive risk.
 
-For some patients, a goal of 120 mm Hg may be considered. Patients with **high comorbidity and limited life expectancy** require shared clinical judgment.
+For some patients, a goal of 120 mm Hg may be considered, while patients with **high comorbidity and limited life expectancy** require shared clinical judgment.
 
-> Current practice (not the book): The 2025 AHA/ACC guideline targets below 130/80 mm Hg (medication at 130/80 with comorbidities or Predicting Risk of Cardiovascular Disease EVENTs [PREVENT] risk ≥7.5%); the 2024 ESC targets 120–129/70–79 below age 85 and below 140 if ≥85 or frail.
+> Current practice (not the book): Exam: systolic goal below 130 mm Hg from age 65, by judgment with heavy comorbidity. Now: from age 80, around 140 first, then 130–139 if tolerated; below 130 only if fit and independent. <span class="study-source-link">— Israeli position paper, 2026; ESC, 2024 (below 140 from age 85)</span>
 
 ### Israeli position paper targets (2026, not from Hazzard)
 
@@ -280,9 +274,9 @@ When stage 1 hypertension persists after 6 months of lifestyle therapy, start a 
 - Angiotensin-converting enzyme (ACE) inhibitors
 - ARBs
 
-**Stage 2 hypertension** almost always requires at least two agents. Initiate two drugs at reduced doses from the outset.
+**Stage 2 hypertension** almost always requires at least two agents, so initiate two drugs at reduced doses from the outset.
 
-> Current practice (not the book): The 2025 AHA/ACC favors a single-pill two-drug combination for stage 2 hypertension; the 2024 ESC (and 2026 Israeli paper at age ≥80) allows initial monotherapy in age ≥85, frailty, or orthostatic hypotension.
+> Current practice (not the book): Exam: start stage 2 hypertension with two drugs at reduced doses. Now: from age 80 or with frailty, start one drug and raise it slowly; otherwise two, preferably in a single pill. <span class="study-source-link">— Israeli position paper, 2026; ESC, 2024; AHA/ACC, 2025</span>
 
 **Algorithm — initiating antihypertensive therapy in older adults (p. 1225)**
 
@@ -314,7 +308,7 @@ Hazzard notes **aldosterone receptor blockers** (spironolactone, eplerenone) as 
 
 ### Angiotensin-converting enzyme inhibitors and angiotensin receptor blockers
 
-ACE inhibitors and ARBs are first-line drugs or synergistic partners with thiazides. They lack central nervous system (CNS) or metabolic side effects, preserve renal function, and reduce proteinuria. They are recommended in **CHF and type 2 diabetes**.
+ACE inhibitors and ARBs are first-line drugs or synergistic partners with thiazides, and the first choice when peripheral artery disease accompanies hypertension<span class="study-source-link"> (ACC/AHA, 2024)</span>. They lack central nervous system (CNS) or metabolic side effects, preserve renal function, and reduce proteinuria. They are recommended in **CHF and type 2 diabetes**.
 
 After myocardial infarction, ACE inhibitors improve survival in patients with depressed heart function, heart failure, or anterior infarcts. Guidelines suggest considering ACE inhibitors in all patients with coronary heart disease and depressed ventricular function, diabetes, or hypertension.
 
@@ -328,7 +322,7 @@ Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommende
 
 ### Beta-blockers and alpha-1 blockers
 
-**β-Blockers are not first-line therapy** for uncomplicated hypertension at age 60 or older. Reserve them for compelling indications such as prior MI, coronary disease, or selected systolic dysfunction. Table 79-4 lists seven cautions for β-blocker use:
+**β-Blockers are not first-line therapy** for uncomplicated hypertension at age 60 or older. Reserve them for compelling indications such as prior MI, coronary disease, or selected systolic dysfunction; a year after MI, reconsider them if LVEF is ≥50% and there is no angina, arrhythmia or uncontrolled hypertension<span class="study-source-link"> (AHA/ACC, 2023)</span>. Table 79-4 lists seven cautions for β-blocker use:
 
 - COPD
 - Peripheral artery disease (PAD)
@@ -338,7 +332,7 @@ Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommende
 - Hyperlipidemia
 - Depression
 
-> Current practice (not the book): β-Blockers show no limb harm in peripheral artery disease; after myocardial infarction, reassess them at 1 year if ejection fraction is ≥50% (no death or reinfarction benefit), but continue at 40%–49%.
+> Current practice (not the book): Exam: peripheral artery disease is a caution for β-blockers; now: it is no reason to withhold a β-blocker that is needed, because walking and limb outcomes do not get worse. <span class="study-source-link">— ACC/AHA, 2024</span>
 
 **α1-Blockers** (such as doxazosin) cause postural hypotension. In ALLHAT, doxazosin monotherapy doubled heart-failure hospitalization (relative risk 2.04, 95% CI 1.79–2.32) and stopped early. Restrict monotherapy to men needing relief of benign prostatic hypertrophy (BPH) symptoms, or combine with another agent. Use α1-blockers with caution in patients with LV dysfunction.
 

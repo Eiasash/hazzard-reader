@@ -76,9 +76,22 @@ Until recently, most of what was known about sexuality in the context of cogniti
 
 *TABLE 35-1 ■ OLDER WOMEN’S VIEWS ON SEXUALITY AND AGING*
 
+| | EFFECTS OF AGING ON SEXUALITY | EFFECTS OF SEXUALITY ON AGING |
+|---|---|---|
+| **Beneficial** | • Partners know each other better<br>• Decreased sexual inhibition<br>• More time<br>• Fewer distractions<br>• Know own body | • Better circulation<br>• Form of exercise<br>• Feeling of youthfulness or completeness<br>• Security of not being alone<br>• Pride in body<br>• Optimistic outlook on life<br>• Indicative of general good health<br>• Happiness/endorphins<br>• Physical release, outlet<br>• Alleviates arthritic pain |
+| **Detrimental** | • Less intense physical sexual response<br>• Increased inhibition due to poor body image<br>• Societal prejudice<br>• Need for secrecy | • Worry about transmitting or contracting infection<br>• Loss of status as respected elder |
+
+*Data from ST Lindau funded by the John A. Hartford Foundation, 1993.*
+
 ![Table 35-2](hazzard8e_ch35_table-35-2_p506.webp)
 
 *TABLE 35-2 ■ OLDER WOMEN’S PERCEPTIONS ABOUT BARRIERS TO DISCUSSING SEX WITH A PHYSICIAN*
+
+| WHY PATIENTS DON’T DISCUSS SEX | WHY DOCTORS DON’T DISCUSS SEX |
+|---|---|
+| • Patients “don’t know what we don’t know”<br>• Feel intimidated<br>• Feel it might be disrespectful to physician<br>• Feel uncomfortable discussing sex with male physician<br>• Feel uncomfortable discussing sex with younger physician<br>• Fear that a physical examination may be embarrassing, uncomfortable, or painful<br>• Worry that difference in sexual orientation between patient and physician will threaten relationship<br>• Think physicians not capable of or interested in discussing sex, so no value in raising the issue<br>• Feel the physician would raise the topic if relevant | • Doctors assume older people are not interested in talking about sex or having sex<br>• “Look upon us as their parents”<br>• Don’t know enough to feel qualified to talk about sex<br>• Assume someone else is dealing with these issues<br>• Focused on treating older people for illness rather than maintaining health and quality of life<br>• Don’t have time<br>• Have their own hang-ups about sex<br>• Embarrassed to talk about sex with older female patients<br>• Religious beliefs interfere |
+
+*Data from ST Lindau funded by the John A. Hartford Foundation, 1993 and the University of Chicago Program in Integrative Sexual Medicine Registry (2008–2014).*
 
 This number is expected to double by 2050. Best practice for care of older adults with cognitive impairment should include early and ongoing discussion about the effects of impairment on sexual function, sexual behavior (which can include an increase or change in sexual behavior in some cases), and decision making about engaging in partnered sexual activity.
 
@@ -138,6 +151,21 @@ Viral infections, including genital herpes simplex virus (HSV) and human papillo
 
 *TABLE 35-3 ■ MOST COMMON SEXUAL PROBLEMS AMONG A POPULATION-BASED SAMPLE OF OLDER WOMEN IN THE UNITED STATES (N = 1550)*
 
+| | PERCENTAGE BY AGE GROUP (95% CONFIDENCE INTERVAL) | | |
+|---|---|---|---|
+| | **57–64** | **65–74** | **75–85** |
+| **Lack of interest in sex**<br>**(*n* = 504)** | 44<br>(37–52) | 38<br>(30–47) | 49<br>(37–62) |
+| **Difficulty with lubrication**<br>**(*n* = 495)** | 36<br>(30–42) | 43<br>(35–52) | 44<br>(27–60) |
+| **Inability to climax**<br>**(*n* = 479)** | 34<br>(28–40) | 33<br>(25–41) | 38<br>(24–53) |
+| **Pain during intercourse**<br>**(*n* = 506)** | 18<br>(13–22) | 19<br>(11–26) | 12<br>(4.3–19) |
+| **Sex not pleasurable**<br>**(*n* = 498)** | 24<br>(18–30) | 22<br>(15–29) | 25<br>(15–35) |
+| **Anxiety with performance**<br>**(*n* = 500)** | 10<br>(6.3–15) | 13<br>(6.1–19) | 9.9<br>(1.7–18) |
+| **Avoided sex because of problems**<br>**(*n* = 357)** | 34<br>(25–44) | 31<br>(22–39) | 23<br>(9.4–36) |
+
+Note: Estimates are weighted to account for differential probabilities of selection and differential nonresponse. Data in this table reflect prevalence among those of 1550 women surveyed in the National Social Life, Health and Aging Project who reported having sex in the last 12 months and having at least one sexual problem.
+
+*Data from Lindau ST, Schumm LP, Laumann EO, et al. A study of sexuality and health among older adults in the United States. N Engl J Med. 2007;357(8):762–774.*
+
 <a id="p509"></a>**[p. 509]**
 
 HSV-2 seroprevalence among men and women 70 years and older based on NHANES III data (1988–1994) was 28%, but women had a higher overall prevalence than men and rates were much higher among African-Americans (74%) and Mexican Americans (45%). High-risk, or oncogenic, HPV (HR-HPV) prevalence among women aged 57 to 85, based on 2005–2006 NSHAP data, was 6% and did not vary significantly across age or racial/ethnic groups. The prevalence of HR-HPV among older women is similar to that documented by NHANES for women aged 50 to 59. HR-HPV is an important factor in both cervical dysplasia and cervical cancer, a leading cause of female cancer death in the world. In the United States, about 20% of cervical cancer cases, but more than a third of cervical cancer deaths, occur in women aged 65 and older. Most screening and prevention strategies, including HPV vaccine, use age-based eligibility criteria that exclude older women.
@@ -169,6 +197,19 @@ In acute or emergency care settings, intimate partner violence and sexual abuse 
 ![Table 35-4](hazzard8e_ch35_table-35-4_p510.webp)
 
 *TABLE 35-4 ■ SAMPLE INTIMATE PARTNER VIOLENCE SCREENING QUESTIONS*
+
+| | |
+|---|---|
+| **When to ask** | **In private settings**<br>**During new patient visits and annual examinations** |
+| **How to frame** | **Normalize topic**<br>For example, “We’ve started talking to all of our patients about safe and healthy relationships because it can have such a large impact on your health.” |
+| **How to ensure confidentiality** | **Explain confidentiality**<br>For example, “Before we get started, I want you to know that everything here is confidential, meaning that I won’t talk to anyone else about what is said…”<br>**Note disclosure laws**<br>For example, “…unless you tell me that [insert the laws in your state about what is necessary to disclose]”<sup>a</sup> |
+| **Sample questions** | **“Does your partner threaten you or make you feel afraid?”**<br>For example, threatened to hurt you if you did not do something, controlled who you talked to or where you went, went into rages<br>**“Has your partner ever hit, choked, or physically hurt you?”**<br>For example, hit, slapped, licked, bitten, pushed, shoved you<br>**“Has your partner forced you to do something sexual that you did not want to do?”** |
+| ***For women with disabilities:*** | **“Has your partner prevented you from using a wheelchair, cane, respirator, or other assistive device?”**<br>**“Has your partner refused to help you with an important personal need, or threatened not to help you with these personal needs?”**<br>For example, taking your medicine, getting to the bathroom, getting out of bed, bathing, getting dressed, or getting food or drink |
+| ***For older women<sup>b</sup>:*** | **“Has anyone prevented you from getting food, clothes, medication, glasses, hearing aids, or medical care, or from being with people you wanted to be with?”**<sup>b</sup><br>**“Has anyone made you afraid, touched you in ways that you did not want, or hurt you physically?”**<sup>b</sup> |
+
+<sup>a</sup>For more information on mandatory reporting policies in your state, refer to Mandatory Reporting of Domestic Violence by Health Care Providers, available for free download from Futures without Violence http://www.futureswithoutviolence.org/mandatory-reporting-of-domestic-violence-by-healthcare-providers/.
+<sup>b</sup>Items are from the Elder Abuse Suspicion Index (Yaffe MJ, Tazkarji B. Understanding elder abuse in family practice. *Can Fam Physician*. 2012;58:1336–1340). Please see Chapter 48 for complete screening tool for elder abuse.
+*Adapted with permission from ACOG Committee Opinion No. 518. Intimate partner violence. Obstet Gynecol. 2012;119(2 Pt 1):412–417.*
 
 > *[sic — Under Sample questions, the printed table reads "hit, slapped, licked, bitten, pushed, shoved you" instead of "kicked" (ACOG Committee Opinion No. 518).]*
 
@@ -209,6 +250,37 @@ Estrogen is important for maintaining skin, subcutaneous, mucosal (vaginal, blad
 ![Table 35-5](hazzard8e_ch35_table-35-5_p513.webp)
 
 *TABLE 35-5 ■ AGE-ASSOCIATED GENITOURINARY CHANGES & SYMPTOMS*
+
+| |
+|---|
+| **ANATOMIC CHANGES** |
+| Narrowing and shortening of vaginal barrel |
+| Decreased elasticity of vaginal mucosa |
+| Atrophy of vaginal mucosa |
+| Hypopigmentation of vaginal mucosa and erythema |
+| Loss of vaginal folds |
+| Increased vaginal fragility/friability/fissures/petechiae |
+| Loss of labia minora |
+| Uterine/vaginal prolapse |
+| Urethral eversion, prolapse, or atrophy |
+| **PHYSIOLOGIC CHANGES** |
+| Decreased lubrication |
+| Reduced vaginal blood flow |
+| Increased vaginal pH |
+| Decreased epithelial glycogen content and lactobacilli |
+| **SYMPTOMS** |
+| Vulvovaginal dryness/irritation/burning/tenderness |
+| Vulvovaginal itching |
+| Recurrent urinary tract infections |
+| Dysuria/pain or discomfort with urination |
+| Increased urinary frequency/urgency |
+| Bleeding associated with intercourse |
+| Dyspareunia/pain or discomfort with intercourse |
+| Decreased arousal/libido |
+| Difficulty achieving orgasm |
+
+Note: Although these are common symptoms associated with age, they do warrant medical evaluation for treatment and to rule out other causes like contact irritant dermatitis, vulvar dermatoses, infections, and dysplasia or cancer of the urogenital tract.
+*Data from Portman DJ, Gass ML; Vulvovaginal Atrophy Terminology Consensus Conference Panel. Genitourinary syndrome of menopause: new terminology for vulvovaginal atrophy from the International Society for the Study of Women’s Sexual Health and the North American Menopause Society. Maturitas. 2014;79(3):349–354.*
 
 Testosterone, along with dehydroepiandrosterone (DHEA), plays an important role in female libido, arousal, genital sensation, and orgasm. Loss of testosterone can exacerbate vaginal mucosal atrophy, thinning of pubic hair, and may compromise an older woman’s sense of general well-being. Female androgen insufficiency as a treatable condition is controversial. While levels of endogenous androgens have not been found to be predictive of sexual function, a large meta-analysis confirmed that testosterone therapy for low libido was effective in clinical trials involving women with bilateral oophorectomy or total loss of ovarian function, as well as postmenopausal women with or without use of estrogen therapy (estrogen reduces bioavailable testosterone by increasing sex hormone–binding globulin production). However, the FDA has not approved testosterone for this indication. Use of testosterone or DHEA to treat female sexual dysfunction is currently off-label in the United States and most countries, and requires close monitoring for side effects. Although rare, irreversible deepening of the voice and growth of facial hair may occur with testosterone use. In the 2019 Global Consensus Position Statement, an international task force found physiologic dosing of testosterone was not associated with severe side effects; however, long-term safety and efficacy have not been established in postmenopausal women.
 
@@ -282,6 +354,15 @@ The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)
 
 *TABLE 35-6 ■ SEXUAL HISTORY-TAKING AND SEXUAL EDUCATION IN THE ROUTINE GERIATRICS ENCOUNTER*
 
+| | | |
+|---|---|---|
+| **Context** | Ensure privacy<br>Communicate comfort and matter-of-fact attitude If proxy required or requested, educate and engage that person | Educate patient about typical changes in sexuality that can occur with age and specific health conditions/treatments<br>Educate about safety in sexual relationships |
+| **Transition** | “To round out my understanding of your health/your health concerns today, may I ask you a couple of questions about your sexual life?” | Not always necessary, but can be useful if no other obvious transition<br>Screening sexual history can easily come after questions ascertaining home setting, eg, “Who lives at home with you?” and “Are you safe in your home?” |
+| **Questions** | “Do you currently have a spouse or other romantic, intimate, or sexual partner?”<br>“How many partners have you had in the last year?”<br>“Does your partner/partners have other sexual partners?”<br>“Is your partner/partners male, female, or both?”<br>“When is the last time you had sex?”<br>*If no longer having sex:* “What are the reasons you stopped having sex?”<br>“What type of sexual contact do you have: genital, anal, oral?”<br>“Are you satisfied with your sexual life?” “Do you have any worries or difficulties with regard to your sexual life?”<br>“How’s your partner’s health?”<br>“Is your partner having any sexual problems?”<br>“Has anyone ever forced you to have sex or sexual contact?”<br>*If new partner or concern about risk factors:* “Have you and your partner been tested for sexually transmitted infections, including HIV/AIDS?”<br>“Have you or your partner/partners tested positive for a STI?”<br>“If so, which STI, how long ago, and were you both treated?”<br>“Do you use condoms or other barrier methods to prevent sexually transmitted infection?”<br>“If not, what is the reason?” | Opportunity to communicate awareness to the possibility of nonmonogamy<br>Opportunity to communicate nonjudgment about same-sex relationships<br>If patient responds yes, pursue questions summarized in **Table 35-10** or defer to a subsequent visit (see Conclusion)<br>If patient responds yes or reveals risk factors, pursue questions summarized in **Table 35-4**<br>Educate about testing, inform about confidential versus anonymous testing and meaning of test results<br>Plan follow-up visit to provide posttest counseling<br>Educate about barrier methods for sexually transmitted infection (STI) prevention |
+| **Conclusion** | *If no problems identified or patient not sexually active:* “I want to encourage you to feel comfortable talking with me about any sexual concerns should they arise.”<br>*If problem(s) identified:* “I’m concerned about the problem you’re having. Would you (and your partner) be willing to return (or be referred) to discuss this further?” | |
+
+*Data from American College of Obstetricians and Gynecologist. Sexual Health. ACOG Committee Opinion No 706 Summary. Obstet Gynecol. 2017;130(1):25–252 and Simon JA, Davis SR et al. Sexual well-being after menopause: An International Menopause Society White Paper. Climacteric. 2018;21(5):415–427.*
+
 Population estimates of sexual problems from the cross-sectional NSHAP study (Figure 35-8) and other studies are useful for quantifying the baseline prevalence of sexual problems in later life, or even bothersome sexual problems, but should not be expected to translate precisely into population rates of female sexual dysfunction, clinically defined. Prevalence estimates for older women can be estimated from prior studies, but are needed for the newly defined classes of genitopelvic pain/penetration disorder and female sexual interest/arousal disorder.
 
 <a id="p518"></a>**[p. 518]**
@@ -290,6 +371,17 @@ Population estimates of sexual problems from the cross-sectional NSHAP study (Fi
 
 *TABLE 35-7A ■ THE PLISSIT MODEL FOR ADDRESSING SEXUAL HEALTH NEEDS*
 
+| | | | |
+|---|---|---|---|
+| **P** | **Permission** | Give the patient *permission* to raise concerns about her sexual health, legitimizing her concerns and acknowledging her sexuality | Ask, “Do you have any sexual problems or concerns?” |
+| **LI** | **Limited information** | Give the patient *limited information* about the sexuality changes common to the patient’s condition | General educational resources; eg, National Institute on Aging’s “AgePage” on sexuality in later life<br>Condition-specific resources; eg, American Cancer Society’s patient information booklet on cancer |
+| **SS** | **Specific suggestions** | Give the patient *specific suggestions* about sexual dysfunction and resumption of sexual activity | |
+| **IT** | **Intensive therapy** | Give the patient more *intensive therapy* by connecting them with other professionals that can help with sexual concerns | The International Society for the Study of Women’s Sexual Health (www.isswsh.org)<br>Society for Sex Therapy and Research (www.sstarnet.org/)<br>American Physical Therapy Association Section on Women’s Health (www.womenshealthapta.org)<br>International Organization of Physical Therapists in Women’s Health (www.ioptwh.org) |
+
+Note: An extended version of the PLISSIT model (Ex-PLISSIT) was published by Davis and Taylor in 2006. The “extended” version includes permission-giving at each stage of interaction.
+
+*Adapted with permission from Annon J. The PLISSIT model: a proposed conceptual scheme for the behavioral treatment of sexual problems. J Sex Educ Ther. 1976;2(1):1–15.*
+
 ### Causes of Female Sexual Dysfunction
 
 Sexual dysfunction in later life can be primary, such as a lifelong history of bothersome low sexual desire, or secondary. Secondary causes include (1) interpersonal and personal psychological factors including depression and substance use, (2) biological factors including a wide spectrum of illnesses, injuries, physical disabilities, and their medical and surgical treatments (note that earlier life illness such as cancer and its treatment may have long-lasting effects on sexual function in survivors), and (3) social factors. The patient’s psychosexual history and her current partner’s physical and mental health, medications, substance use, and sexual function must also be investigated in order to gain a full picture of the patient’s sexual functioning and to appropriately tailor therapeutic interventions. Common medications implicated among iatrogenic causes of sexual dysfunction are summarized in Table 35-9. Evidence for the effects of drugs on sexual dysfunction is mixed overall and very limited with respect to older females, specifically. Treatment of underlying disease and health concerns, including common problems like incontinence, vaginal atrophy, sleep dysfunction, and depression, is an essential first step to addressing sexual function problems. Sexual side effects of medications can be offset by improvement of disease-related symptoms and better overall health.
@@ -297,6 +389,14 @@ Sexual dysfunction in later life can be primary, such as a lifelong history of b
 ![Table 35-7B](hazzard8e_ch35_table-35-7b_p518.webp)
 
 *TABLE 35-7B ■ THERAPEUTIC MOMENT MODEL FOR ADDRESSING SEXUAL HEALTH NEEDS AS FOLLOWS:*
+
+| | PROVIDER BEHAVIOR | EXAMPLE PROVIDER STATEMENT |
+|---|---|---|
+| **Empathy** | Acknowledge sexual health need and concerns | “I understand that this problem has been painful for you.” |
+| **Validation** | Share normative data and patient resources | “You are not alone. Other women experience this, but few talk about it.” |
+| **Healing** | Convey appropriateness of treating sexual health needs | “I would like to work with you to help solve this problem.” |
+| **Expectations** | Communicate that care may require multiple visits and limits of evidence in field | “More information is needed to fully understand and solve this problem.” |
+| **Hope** | Communicate positive outlook and realistic prognosis | “I am optimistic that we can make some changes to improve this problem.” |
 
 <a id="p519"></a>**[p. 519]**
 
@@ -309,6 +409,22 @@ Sexual dysfunction in later life can be primary, such as a lifelong history of b
 ![Table 35-8 (continued)](hazzard8e_ch35_table-35-8-continued_p520.webp)
 
 *TABLE 35-8 ■ DEFINITIONS OF FEMALE SEXUAL DYSFUNCTION FROM THE DSM-5 (CONTINUED)*
+
+| |
+|---|
+| **FEMALE SEXUAL INTEREST/AROUSAL DISORDER** |
+| **Diagnostic Criteria** |
+| 302.72 (F52.22)<br>A. Lack of, or significantly reduced, sexual interest/arousal, as manifested by at least three of the following:<br>1. Absent/reduced interest in sexual activity.<br>2. Absent/reduced sexual/erotic thoughts or fantasies.<br>3. No/reduced initiation of sexual activity, and typically unreceptive to a partner’s attempts to initiate.<br>4. Absent/reduced sexual excitement/pleasure during sexual activity in almost all or all (approximately 75%–100%) sexual encounters (in identified situational contexts or, if generalized, in all contexts).<br>5. Absent/reduced sexual interest/arousal in response to any internal or external sexual/erotic cues (eg, written, verbal, visual).<br>6. Absent/reduced genital or nongenital sensations during sexual activity in almost all or all (approximately 75%– 100%) sexual encounters (in identified situational contexts or, if generalized, in all contexts).<br>B. The symptoms in Criterion A have persisted for a minimum duration of approximately 6 mo.<br>C. The symptoms in Criterion A cause clinically significant distress in the individual.<br>D. The sexual dysfunction is not better explained by a nonsexual mental disorder or as a consequence of severe relationship distress (eg, partner violence) or other significant stressors and is not attributable to the effects of a substance/medication or another medical condition.<br>Specify whether:<br>• **Lifelong:** The disturbance has been present since the individual became sexually active.<br>• **Acquired:** The disturbance began after a period of relatively normal sexual function.<br>Specify whether:<br>• **Generalized:** Not limited to certain types of stimulation, situations, or partners.<br>• **Situational:** Only occurs with certain types of stimulation, situations, or partners.<br>Specify current severity:<br>• **Mild:** Evidence of mild distress over the symptoms in Criterion A.<br>• **Moderate:** Evidence of moderate distress over the symptoms in Criterion A.<br>• **Severe:** Evidence of severe or extreme distress over the symptoms in Criterion A. |
+| **FEMALE ORGASMIC DISORDER** |
+| **Diagnostic Criteria** |
+| 302.73 (F52.31)<br>A. Presence of either of the following symptoms and experienced on almost all or all (approximately 75%–100%) occasions of sexual activity (in identified situational contexts or, if generalized, in all contexts):<br>1. Marked delay in, marked infrequency of, or absence of orgasm.<br>2. Markedly reduced intensity of orgasmic sensations.<br>B. The symptoms in Criterion A have persisted for a minimum duration of approximately 6 mo.<br>C. The symptoms in Criterion A cause clinically significant distress in the individual.<br>D. The sexual dysfunction is not better explained by a nonsexual mental disorder or as a consequence of severe relationship distress (eg, partner violence) or other significant stressors and is not attributable to the effects of a substance/medication or another medical condition.<br>Specify whether:<br>• **Lifelong:** The disturbance has been present since the individual became sexually active.<br>• **Acquired:** The disturbance began after a period of relatively normal sexual function.<br>Specify whether:<br>• **Generalized:** Not limited to certain types of stimulation, situations, or partners.<br>• **Situational:** Only occurs with certain types of stimulation, situations, or partners.<br>Specify if:<br>• **Never experienced an orgasm under any situation.**<br>Specify current severity:<br>• **Mild:** Evidence of mild distress over the symptoms in Criterion A.<br>• **Moderate:** Evidence of moderate distress over the symptoms in Criterion A.<br>• **Severe:** Evidence of severe or extreme distress over the symptoms in Criterion A. |
+| **GENITO-PELVIC PAIN/PENETRATION DISORDER** |
+| **Diagnostic Criteria** |
+| 302.76 (F52.6)<br>A. Persistent or recurrent difficulties with one (or more) of the following:<br>1. Vaginal penetration during intercourse.<br>2. Marked vulvovaginal or pelvic pain during vaginal intercourse or penetration attempts.<br>3. Marked fear or anxiety about vulvovaginal or pelvic pain in anticipation of, during, or as a result of vaginal penetration.<br>4. Marked tensing or tightening of the pelvic floor muscles during attempted vaginal penetration.<br>B. The symptoms in Criterion A have persisted for a minimum duration of approximately 6 mo.<br>C. The symptoms in Criterion A cause clinically significant distress in the individual.<br>D. The sexual dysfunction is not better explained by a nonsexual mental disorder or as a consequence of a severe relationship distress (eg, partner violence) or other significant stressors and is not attributable to the effects of a substance/medication or another medical condition.<br>Specify whether:<br>• **Lifelong:** The disturbance has been present since the individual became sexually active.<br>• **Acquired:** The disturbance began after a period of relatively normal sexual function.<br>Specify current severity:<br>• **Mild:** Evidence of mild distress over the symptoms in Criterion A.<br>• **Moderate:** Evidence of moderate distress over the symptoms in Criterion A.<br>• **Severe:** Evidence of severe or extreme distress over the symptoms in Criterion A. |
+
+Note: For more information on substance/medication-induced sexual dysfunction or other specified and unspecified sexual dysfunction refer to the DSM-5.
+
+*Reprinted with permission from the Diagnostic and Statistical Manual of Mental Disorders. 5th ed. (Copyright ©2013). American Psychiatric Association. All Rights Reserved.*
 
 <p data-content-block="how-to-read"><strong>How to read the DSM-5 definitions of female sexual dysfunction</strong></p>
 
@@ -330,6 +446,27 @@ Sexual dysfunction in later life can be primary, such as a lifelong history of b
 
 *TABLE 35-9 ■ DRUGS IMPLICATED IN SEXUAL DYSFUNCTION, ALTHOUGH RESEARCH IS NEEDED TO BUILD THE EVIDENCE BASE FOR THE EFFECTS OF MEDICATION ON FEMALE SEXUAL FUNCTION*
 
+| |
+|---|
+| **Antiepileptics** |
+| Carbamazepine, phenobarbital, phenytoin, primidone |
+| **Cardiovascular and antihypertensive medications** |
+| Amiodarone, β-Adrenergic blockers,<sup>a</sup> calcium channel antagonists (diltiazem, nifedipine), clonidine, digoxin, diuretics (hydrochlorothiazide), lipid-lowering agents, methyldopa, prazosin, reserpine, spironolactone |
+| **Drugs affecting hormones** |
+| Aromatase inhibitors, cimetidine, raloxifene, spironolactone, tamoxifen |
+| **Histamine H<sub>2</sub> receptor blockers** |
+| **Hormones** |
+| Estrogens, gonadotropin-releasing hormone agonist, progestins |
+| **Ketoconazole** |
+| **Narcotic analgesics** |
+| **Psychoactive/psychotropic medications** |
+| Amphetamines and related anorexic drugs, antipsychotics, barbiturates, benzodiazepines, lithium, monoamine oxidase inhibitors (MAOIs), opioids, selective serotonin reuptake inhibitors (SSRIs), serotonin-norepinephrine reuptake inhibitors (SNRIs), tricyclic antidepressants |
+| **Steroids** |
+
+<sup>a</sup>No one class of antihypertensives has been consistently associated with female sexual dysfunction, particularly in older women.
+
+*Data from Phillips NA. Female sexual dysfunction: evaluation and treatment. Am Fam Physician. 2000;62(1):127–136; Drugs that cause sexual dysfunction: an update. Med Lett Drugs Ther. 1992;34:73–78; Kingsberg S. Taking a sexual history. Obstet Gynecol Clin North Am. 2006;33:535–547; Parish SJ, Hahn SR, et al. The International Society for the Study of Women’s Sexual Health Process of Care for the Identification of Sexual Concerns and Problems in Women. 2019;94(5):842–856; Walsh KE, Berman JR. Sexual dysfunction in the older woman. Drugs Aging. 2004;21(10):655–675.*
+
 ### Clinical Evaluation of Sexual Dysfunction
 
 Health care providers should routinely inquire about sexual function during visits to normalize the topic and establish a safe space to discuss concerns. Questions to assess sexual dysfunction are summarized in Table 35-10. Identification of the level of personal distress caused by each problem can be assessed informally by asking, “How much does this problem bother you?” and can be noted as a lot, somewhat, or not at all. Not uncommonly, an older woman will say she is not bothered by the problem, but is motivated to address it for relational purposes. The Derogatis Female Sexual Distress Scale (2002) and other research tools can be used to track change in distress over time, but have not been validated in geriatric-age women. We recommend the PROMIS sexual function measures ([http://www.nihpromis.org/measures/availableinstruments](<https://www.healthmeasures.net/explore-measurement-systems/promis>)).
@@ -337,6 +474,13 @@ Health care providers should routinely inquire about sexual function during visi
 ![Table 35-10](hazzard8e_ch35_table-35-10_p521.webp)
 
 *TABLE 35-10 ■ QUESTIONS TO ASSESS SEXUAL DYSFUNCTION IN THE PRIMARY CARE SETTING*
+
+| WHO | QUESTIONS |
+|---|---|
+| **Individual**<br>*(Interview patient alone; interview partner alone if patient gives permission for partner to be interviewed)* | 1. Clarify individual’s view of the problem(s) and how s/he thinks s/he is coping<br>2. Review individual’s sexual response to self-stimulation (see note in text regarding older women and masturbation)<br>3. Ask about individual’s past partnered sexual experiences, including positive and negative aspects<br>4. Determine individual’s developmental history: any losses or traumas, and how s/he coped<br>5. Inquire if individual ever experienced sexual, emotional, or physical abuse, whether as a child or as an adult |
+| **Couple** | 1. Ask couple to explain their sexual problem(s) in their own words<br>2. Establish duration of problems, generalized or situational<br>3. Determine context of sexual problems, including relationship quality<br>4. Ask about the erotic context:<br>◦ What frequency of sex is expected or attempted?<br>◦ Are there concerns about safety from STIs or privacy?<br>◦ Adequacy of partner’s sexual skills?<br>◦ Is there mutual communication about sexual needs?<br>5. Determine the rest of the sexual response for each partner<br>6. Inquire how each partner has reacted to the problem(s)<br>7. Note any previous treatment(s), their compliance and benefit; clarify why couple is seeking help now and assess their motivation to make changes |
+
+*Data from Basson R. Women’s sexual dysfunction: revised and expanded definitions. CMAJ. 2005;172(10):1327–1333.*
 
 Although many adult female sexual function problems have a psychosocial component, a thorough gynecologic physical examination by a skilled practitioner is needed to evaluate for underlying gynecologic pathologies that may be contributing to sexual function issues. Details of the routine gynecologic examination can be found in Chapter 36. A vulvar cotton swab test can be used to quantify and localize vulvar pain, although some have questioned specificity of this test. Graded vaginal dilators can be used to demonstrate to the patient her vaginal capacity and to educate
 
@@ -355,6 +499,17 @@ Genitopelvic pain/penetration disorder is more common during and after menopause
 ![Table 35-11](hazzard8e_ch35_table-35-11_p522.webp)
 
 *TABLE 35-11 ■ OVERVIEW OF VAGINAL LUBRICANTS AND MOISTURIZERS*
+
+| | PROS | CONS |
+|---|---|---|
+| **Lubricants** *(Use immediately before or during intercourse to reduce friction)* | | |
+| **Water-based** | Inexpensive<br>Compatible with latex and silicone<br>Some varieties do not decrease sperm motility<br>Best for women prone to yeast infections | Can dry out quickly<br>Can feel tacky<br>May contain glycerin and/or paraben<sup>a</sup> |
+| **Silicone-based** | Does not dry easily<br>Can be used in water<br>Feels lush<br>Compatible with latex | More expensive than water-based<br>Difficult to wash off<br>Incompatible with silicone and rubber<br>Impairs sperm motility<br>Not recommended for women prone to yeast infections |
+| **Oil-based** | Stays slick longer<br>Good for masturbation<br>Natural<br>Inexpensive<br>Food-grade (eg, vegetable, olive, coconut, vitamin E oil) | Degrades condoms<br>Impairs sperm motility |
+| **Moisturizers** *(Use routinely, 2–3 times per week)* | | |
+| | Helps moisturize vaginal lining<br>May make vaginal/surrounding tissue stronger and more pliable<br>Works for several days<br>Compatible with condoms | May contain glycerin<sup>a</sup> |
+
+<sup>a</sup>Glycerin has been suggested to increase the risk of yeast infection, although vaginal candidiasis is unlikely in a hypoestrogenic woman; paraben preservative is a common allergen.
 
 <a id="p523"></a>**[p. 523]**
 

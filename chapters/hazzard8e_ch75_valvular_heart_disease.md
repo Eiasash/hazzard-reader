@@ -39,6 +39,14 @@ Aortic stenosis is present in 2% to 9% of older patients and is the leading clin
 <a id="p1150"></a>**[p. 1150]**
 ![Table 75-1](hazzard8e_ch75_table75-1_p1150.webp)
 
+**Table 75-1 - Echocardiographic findings in aortic stenosis**
+
+| | MILD | MODERATE | SEVERE |
+|---|---|---|---|
+| Aortic valve area (cm<sup>2</sup>) | > 1.5 | 1.0–1.5 | < 1.0 |
+| Velocity (m/s) | < 3 | 3–4 | > 4 |
+| Mean gradient (mm Hg) | < 25 | 25–40 | > 40 |
+
 <p data-content-block="how-to-read"><strong>How to read the echocardiographic grades of aortic stenosis</strong></p>
 
 - **What it is for:** grades aortic stenosis as mild, moderate or severe on echocardiography; read the three measures together (valve area, peak jet velocity, mean gradient).
@@ -168,9 +176,35 @@ The findings and eponyms associated with aortic insufficiency are a delight to l
 
 ![Table 75-3](hazzard8e_ch75_table75-3_p1153.webp)
 
+**Table 75-3 - Factors favoring SAVR, TAVR, or palliative care**
+
+| SAVR | TAVR | PALLIATIVE CARE |
+|---|---|---|
+| • Offers life prolongation and improvement in symptoms and quality of life<br>• Lower risk of repeat intervention, permanent pacemaker, and vascular complications<br>• Longer hospital stay | • Offers life prolongation and improvement in symptoms and quality of life<br>• Accepts possible risk of repeat intervention and high risk of permanent pacemaker and vascular complications<br>• Shorter hospital stay | • Offers temporary symptomatic relief but no life prolongation<br>• Avoids risk of periprocedural stroke, permanent pacemaker, and vascular complications |
+| Consider for patients with:<br>• Longer life expectancy<br>• No or few frailty markers<br>• Patient-prothesis mismatch or anatomical challenges to TAVR<br>• Concomitant coronary artery disease or valve disease | Consider for patients with:<br>• Fewer years of life expectancy<br>• Severe comorbidities (lung, liver, or renal disease) or mobility issue<br>• Previous chest irradiation | Consider for patients with:<br>• Limited life expectancy<br>• Severe dementia, severe frailty, or multiorgan impairments<br>• Valve anatomy or vascular access not amenable to TAVR<br>• Goals of care to avoid futile or unnecessary procedures |
+
 <a id="p1154"></a>**[p. 1154]**
 
 ![Table 75-4](hazzard8e_ch75_table75-4_p1154.webp)
+
+**Table 75-4 - Eponymous signs of aortic insufficiency**
+
+| EPONYM | PHYSICAL FINDING |
+|---|---|
+| Austin Flint murmur | Low-pitched mid-diastolic rumble |
+| Becker sign | Accentuated retinal artery pulsation |
+| Corrigan pulses | Rapidly rising and falling pulse to palpation |
+| de Musset sign | Bobbing of head |
+| Duroziez sign | To-and-fro femoral artery murmur with compression |
+| Gerhard sign | Pulsatile spleen |
+| Hill sign | Higher BP in lower than upper extremity |
+| Mayne sign | Decrease in blood pressure with arm elevated |
+| Mueller sign | Pulsatile uvula |
+| Quincke sign | Pulsatile nail beds |
+| Rosenbach sign | Pulsatile liver |
+| Traube sign | Double femoral artery pulse sound |
+| Sherman sign | Dorsalis pedis pulse prominent in patients older than 75 y |
+| Watson’s water hammer pulse | Bounding peripheral pulse |
 
 However, the most obvious physical findings are those of a diastolic murmur and a widened pulse pressure.
 
@@ -183,6 +217,16 @@ Chronic aortic regurgitation progresses slowly and insidiously. Occasionally pal
 Echocardiography is the diagnostic modality of choice for both initial evaluation as well as routine follow-up. It provides both diagnostic confirmation, assessment of the severity of valve regurgitation, as well as evaluation of LV function and the aortic root. It can also help determine the etiology of the aortic regurgitation (eg, infective endocarditis or aortic dissection). The clinical stages and management recommendations are defined by symptomatic status, severity of the regurgitation, LV volume, and LV systolic function (**Table 75-5**). Transesophageal echocardiography may improve sensitivity and specificity.
 
 ![Table 75-5](hazzard8e_ch75_table75-5_p1154.webp)
+
+**Table 75-5 - Severity of aortic regurgitation**
+
+| | MILD | MODERATE | SEVERE |
+|---|---|---|---|
+| Ratio of width of regurgitant jet to left ventricular outflow (%) | < 25 | 25–64 | ≥ 65 |
+| Vena contracta (cm) | < 0.3 | 0.3–0.59 | ≥ 0.6 |
+| Regurgitant volume (mL/beat) | < 30 | 30–59 | ≥ 60 |
+| Regurgitant fraction (%) | < 30 | 30–49 | ≥ 50 |
+| Effective regurgitant orifice area (mm<sup>2</sup>) | < 10 | 10–29 | ≥ 30 |
 
 <p data-content-block="how-to-read"><strong>How to read the severity grades of aortic regurgitation</strong></p>
 
@@ -218,6 +262,16 @@ In older patients with severe compensated aortic insufficiency, the onset of sym
 
 ![Table 75-6](hazzard8e_ch75_table75-6_p1155.webp)
 
+**Table 75-6 - Recommendations for surgery in aortic insufficiency**
+
+| |
+|---|
+| *Indications for valve replacement in aortic insufficiency*<br>• Symptomatic patients with severe aortic regurgitation regardless of LV function<br>• Asymptomatic patients with severe aortic regurgitation and left ventricular ejection fraction < 50%<br>• Patients with severe aortic regurgitation undergoing other cardiac surgery |
+| *Considerations for valve replacement in aortic insufficiency*<br>• Asymptomatic patients with severe aortic insufficiency, normal left ventricular function, and dilated ventricle—LVESD > 50 mm<br>• Patients with moderate aortic insufficiency undergoing other cardiac surgery |
+| *Possible indication for valve replacement in aortic insufficiency*<br>• Asymptomatic patients with severe aortic regurgitation, normal cardiac function, but progressive left ventricular dilatation > 65 mm if surgical risk is low |
+
+LVESD, left ventricular end-systolic dimension.
+
 If the patient is asymptomatic but the LVESD exceeds 65 mm, surgery should be considered if it is low risk, because of the high risk of sudden death. Although the surgical treatment of asymptomatic patients with severe aortic regurgitation and LV dilatation is controversial, if surgery is planned based on ventricular size or function, then two consecutive studies should confirm the findings.
 
 > *[sic — the 65-mm threshold is the LV end-diastolic dimension (LVEDD > 65 mm, progressive, low surgical risk; ACC/AHA 2020; Harrison 22e, p. 2046); the end-systolic trigger is LVESD > 50 mm]*
@@ -250,6 +304,14 @@ Mitral stenosis often presents with new-onset atrial fibrillation or an embolic 
 Evaluation of patients with suspected mitral stenosis includes an echocardiogram, both to confirm the diagnosis and assess the severity of the disease and therapeutic options (**Table 75-7**). Patients have mild mitral stenosis if the valve area is greater than 1.5 cm², moderate if the valve area is 1.0 to 1.5 cm², and severe if the mitral valve area is less than 1.0 cm². Additionally, pulmonary pressures should be assessed, since this also determines the disease severity.
 
 ![Table 75-7](hazzard8e_ch75_table75-7_p1156.webp)
+
+**Table 75-7 - Echocardiographic findings in mitral stenosis**
+
+| | MILD | MODERATE | SEVERE |
+|---|---|---|---|
+| Mitral valve area (cm<sup>2</sup>) | > 1.5 | 1.0–1.5 | < 1.0 |
+| Pulmonary artery pressure (mm Hg) | < 30 | 30–50 | > 50 |
+| Mean gradient (mm Hg) | < 5 | 5–10 | > 10 |
 
 <p data-content-block="how-to-read"><strong>How to read the echocardiographic grades of mitral stenosis</strong></p>
 
@@ -289,6 +351,15 @@ Patients with mild symptoms, severe pulmonary hypertension, and moderate-to-seve
 The surgical options include open repair with commissurotomy or valve replacement with either a mechanical
 
 ![Table 75-8](hazzard8e_ch75_table75-8_p1157.webp)
+
+**Table 75-8 - Complications of percutaneous mitral valvuloplasty**
+
+| COMPLICATION | PROCEDURAL RISK (%) |
+|---|---|
+| Left ventricular perforation | 0.5–4.0 |
+| Systemic embolization | 0.5–3.0 |
+| Myocardial infarction | 0.3–0.5 |
+| Death | 1.0–2.0 |
 
 **Table 75-9 — Surgical recommendations for mitral stenosis**
 
@@ -359,6 +430,16 @@ As with other cardiac valvular problems, the diagnosis is best confirmed and qua
 **Medical management** Asymptomatic patients with mild primary mitral regurgitation may be followed with
 
 ![Table 75-10](hazzard8e_ch75_table75-10_p1158.webp)
+
+**Table 75-10 - Severity of mitral regurgitation**
+
+| | MILD | MODERATE | SEVERE |
+|---|---|---|---|
+| Color Doppler jet area | Small central jet | Jet greater than small, but no criteria for severe mitral regurgitation | Large jet filling large portion of atrium or wall impinging jet |
+| Vena contracta (cm) | < 0.3 | 0.3–0.69 | ≥ 0.7 |
+| Regurgitant volume (mL/beat) | < 30 | 30–59 | ≥ 60 |
+| Regurgitant fraction (%) | < 30 | 30–49 | ≥ 50 |
+| Regurgitant orifice area (cm<sup>2</sup>) | < 0.20 | 0.20–0.39 | ≥ 40 *[sic: 0.40]* |
 
 > *[sic — printed "≥ 40" (cm²); the book's own row gives < 0.20 and 0.20–0.39 cm² for mild and moderate, and ACC/AHA 2020 Table 17 gives ERO ≥ 0.40 cm² for severe MR]*
 
@@ -452,6 +533,17 @@ Although there is surprisingly a dearth of data supporting or refuting the use o
 
 ![Table 75-12](hazzard8e_ch75_table75-12_p1160.webp)
 
+**Table 75-12 - Preoperative risk assessment**
+
+| | LOW RISK | INTERMEDIATE RISK | HIGH RISK | PROHIBITIVE RISK |
+|---|---|---|---|---|
+| STS-PROM<sup>a</sup> | < 4% *and* | 4%–8% *or* | > 8% | Surgical risk of death or major morbidity > 50% |
+| Frailty | None *and* | 1 index *or* | ≥ 2 indices | |
+| Major organ dysfunction that will not improve postoperatively | None *and* | 1 organ system | No more than 2 organ systems | ≥ 3 organ systems |
+| Procedure-specific impediment | None | Possible | Possible | Severe |
+
+<sup>a</sup>Society of Thoracic Surgeons Predicted Risk of Mortality.
+
 > STS-PROM row: low risk < 4% *and*, intermediate 4%–8% *or*, high > 8%; prohibitive = surgical risk of death or major morbidity > 50% (see crop for the frailty/organ-dysfunction/impediment rows).
 
 <p data-content-block="how-to-read"><strong>How to read the preoperative risk tiers for valve surgery</strong></p>
@@ -498,6 +590,15 @@ Prior to any valve operation, all patients require dental clearance, and any pot
 
 ![Table 75-14](hazzard8e_ch75_table75-14_p1161.webp)
 
+**Table 75-14 - Endocarditis prophylaxis antibiotic recommendations**
+
+| | ANTIBIOTIC | DOSAGE |
+|---|---|---|
+| Standard | Amoxicillin | 2 g PO 1 h before procedure |
+| Penicillin allergic | Clindamycin<br>OR<br>Cephalexin | 600 mg PO 1 h before procedure<br>2 g PO 1 h before procedure |
+| Unable to take oral medicines | Ampicillin | 2 g IV or IM 30 min before procedure |
+| Unable to take oral medicines and penicillin allergic | Clindamycin<br>OR<br>Cefazolin | 600 mg IV 30 min before procedure<br>1 g IV or IM 30 min before procedure |
+
 > Current practice (not the book): clindamycin is no longer recommended; penicillin allergy — cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg orally, or cefazolin or ceftriaxone 1 g IM/IV (no cephalosporin after anaphylaxis, angioedema or urticaria with penicillin or ampicillin); one dose 30–60 minutes before the procedure — AHA prevention of infective endocarditis wallet card, 2026.
 
 ### Anticoagulation
@@ -511,6 +612,20 @@ The risk of thromboembolism for anticoagulated patients with mechanical valves i
 Hemorrhagic complications are more likely if the INR is greater than 5. Patients with an INR between 5 and 10 can be treated by holding warfarin and administration of 1 to 2.5 mg of oral vitamin K. However, the INR should be monitored daily until the INR is below 5, at which time
 
 ![Table 75-15](hazzard8e_ch75_table75-15_p1161.webp)
+
+**Table 75-15 - Anticoagulation for prosthetic valves**
+
+| | MECHANICAL VALVE | BIOPROSTHETIC VALVE |
+|---|---|---|
+| Aortic | INR 2–3 | INR 2–3 *for 3 mo* |
+| | Aspirin 75–325 mg daily | Aspirin 75–100 mg daily |
+| Aortic with risk factors<sup>a</sup> | INR 2.5–3.5<br>Aspirin 75–325 mg daily | INR 2–3<br>Aspirin 75–100 mg daily |
+| Mitral | INR 2.5–3.5<br>Aspirin 75–325 mg daily | INR 2–3 *for 3 mo*<br>Aspirin 75–100 mg daily |
+| Mitral with risk factors<sup>a</sup> | INR 2.5–3.5<br>Aspirin 75–325 mg daily | INR 2.5–3.5<br>Aspirin 75–100 mg daily |
+
+<sup>a</sup>Risk factors: atrial fibrillation, prior thromboembolism, LV dysfunction (ejection fraction < 30%), and hypercoagulable condition.
+
+INR, international normalized ratio.
 
 > Aspirin alongside the INR targets above: 75–325 mg/day with a mechanical valve, 75–100 mg/day with a bioprosthetic valve.
 

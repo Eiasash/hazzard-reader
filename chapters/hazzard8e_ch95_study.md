@@ -76,7 +76,7 @@ Age predicts overall survival, most strongly in lower-risk disease, but does not
 
 Functional measures add independent prognostic value beyond disease biology. In one prospective study of older adults treated nonintensively, assistance with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. In another, instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation. The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) and 42-item or 15-item deficit accumulation frailty indices (DAFI) predict survival.
 
-> Current practice (not the book): The molecular International Prognostic Scoring System (IPSS-M) adds somatic gene mutations to clinical and cytogenetic variables. In 2022, IPSS-M emerged as the current standard risk-assessment tool (Bernard et al.; Harrison) [p. 817].
+A molecular score (IPSS-M), which adds gene mutations to the revised score, is becoming the standard<span class="study-source-link"> (Harrison 22e, p. 817, 2025)</span>.
 
 ### Risk-adapted management of MDS
 
@@ -95,7 +95,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 
 **Azacitidine** is the hypomethylating agent with proven survival benefit. Compared with placebo or supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
 
-> Current practice (not the book): Luspatercept is first-line in erythropoiesis-stimulating agent–naive transfusion-dependent lower-risk MDS (60% vs 35% transfusion independence vs epoetin alfa) — Della Porta et al., Lancet Haematol; EMA Reblozyl SmPC. Among myeloid neoplasms, EMA approves oral decitabine–cedazuridine and ivosidenib (*IDH1*-mutated) for AML rather than MDS, with ivosidenib also EMA-approved for *IDH1*-mutated cholangiocarcinoma (Inaqovi; Tibsovo SmPCs).
+> Current practice (not the book): Exam: luspatercept only after erythropoietin drugs have failed, in MDS with ringed sideroblasts. Now: also as the first drug in lower-risk MDS that needs transfusions. <span class="study-source-link">— Lancet Haematology, 2024; EMA, 2026</span>
 
 <div hidden data-study-aid="MDS scoring and therapy" data-reader-metadata="study-aid"></div>
 
@@ -127,7 +127,7 @@ Traditional diagnosis requires **20% or more myeloid blasts** in bone marrow. Co
 
 Core-binding factor leukemias carry a favorable prognosis: `inv(16)`, `t(8;21)`, and `t(16;16)`. Acute promyelocytic leukemia with `t(15;17)` also carries favorable risk. In contrast, *FLT3* mutations worsen survival in normal-karyotype AML.
 
-> Current practice (not the book): The 2022 World Health Organization classification removed the 20% blast cutoff for *PML::RARA* or *NPM1* AML. It retains 20% or more blasts for differentiation-defined and myelodysplasia-related AML.
+> Current practice (not the book): Exam: AML needs 20% or more myeloid blasts in the marrow. Now: acute promyelocytic leukemia and *NPM1*-mutated AML are diagnosed at any blast count. <span class="study-source-link">— WHO, 2022; Harrison 22e, p. 826, 2025</span>
 
 ### Survival benefit over supportive care, regimens, and geriatric assessment
 
@@ -143,9 +143,7 @@ Untreated or unresponsive AML may be rapidly fatal (median survival below 2 mont
 
 Pretreatment geriatric assessment predicts outcomes across treatment intensities. In adults aged 60 years or older receiving intensive therapy, **92.6% had at least one impairment**. Baseline impairments included distress (50%), comorbidity (40%), ADLs (34%), physical performance (31%), depression (26%), and cognition (24%).
 
-A Modified Mini-Mental State Examination (3MS) score below 77 independently predicted worse overall survival. A Short Physical Performance Battery (SPPB) score below 9 also predicted worse overall survival. In less intensive therapy, ADL dependence and comorbidity burden predict survival.
-
-> Current practice (not the book): Targeted oral therapies expand mutated AML options, including *FLT3*, *IDH1*, *IDH2*, and menin inhibitors. Examples include EMA-approved gilteritinib, quizartinib, and ivosidenib (with azacitidine for unfit *IDH1*-mutated AML), plus FDA-approved olutasidenib, enasidenib, and revumenib — ELN AML recommendations; EMA SmPCs.
+A Modified Mini-Mental State Examination (3MS) score below 77 independently predicted worse overall survival. A Short Physical Performance Battery (SPPB) score below 9 also predicted worse overall survival. In less intensive therapy, ADL dependence and comorbidity burden predict survival. Test for mutations: with an *IDH1* mutation, unfit patients can start ivosidenib plus azacitidine<span class="study-source-link"> (EMA, 2026)</span>. Relapsed or refractory AML with an *FLT3* mutation can be treated with oral gilteritinib<span class="study-source-link"> (EMA, 2026)</span>.
 
 ### Acute promyelocytic leukemia (APL) emergency
 
@@ -199,7 +197,7 @@ Oral **tyrosine kinase inhibitors (TKIs)** yield durable control over more than 
 | Dasatinib | Pleural effusion and pulmonary hypertension |
 | Bosutinib | Gastrointestinal (GI), hepatic, and renal toxicity |
 
-> Current practice (not the book): Asciminib is now a first-line and T315I-mutated CML option, and treatment-free remission is possible after durable deep molecular response. European LeukemiaNet guidelines tailor therapy to survival versus remission goals.
+Asciminib is a further first-line choice where available, and with a T315I mutation the options are ponatinib or asciminib<span class="study-source-link"> (ELN, 2025; Harrison 22e, p. 841, 2025)</span>. After a deep molecular response lasting years, a TKI may be stopped under close PCR monitoring, and about half of patients stay in remission<span class="study-source-link"> (Harrison 22e, p. 841, 2025)</span>.
 
 <div hidden data-study-aid="CML and TKI therapy" data-reader-metadata="study-aid"></div>
 
@@ -242,7 +240,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 **Recurrent infections are the leading cause of death in CLL.** Give pneumococcal, influenza, COVID-19, recombinant zoster, and respiratory syncytial virus (RSV) vaccines early while immunity remains intact. Always avoid live vaccines in patients with CLL. IVIG may benefit patients with recurrent bacterial infections and hypogammaglobulinemia.
 
-> Current practice (not the book): Both acalabrutinib and zanubrutinib cause less atrial fibrillation than ibrutinib, while lower hypertension and bruising rates were shown for acalabrutinib and zanubrutinib had similar rates of other adverse events [p. 855]. Noncovalent pirtobrutinib is EMA-approved as monotherapy for adult CLL (including post-covalent BTK inhibitor without requiring prior venetoclax) — EMA Jaypirca SmPC.
+> Current practice (not the book): Exam: ibrutinib or acalabrutinib as the first BTK inhibitor. Now: acalabrutinib or zanubrutinib before ibrutinib, because they cause less atrial fibrillation. <span class="study-source-link">— Harrison 22e, p. 855, 2025</span>
 
 <div hidden data-study-aid="CLL staging and therapy" data-reader-metadata="study-aid"></div>
 
@@ -309,9 +307,9 @@ Because 60%–70% of older NHL patients have comorbidities, societies recommend 
 
 ### Diffuse large B-cell lymphoma
 
-**Diffuse large B-cell lymphoma** accounts for ~30% of NHL, with a median age of 65 years or older. Rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP) gives 60%–70% overall survival and the best chance of cure. Doxorubicin cardiomyopathy rises above 400 mg/m² lifetime dose, and vincristine neuropathy impairs function and increases falls.
+**Diffuse large B-cell lymphoma** accounts for ~30% of NHL, with a median age of 65 years or older. Rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP) gives 60%–70% overall survival and the best chance of cure; in higher-risk disease polatuzumab vedotin may replace the vincristine<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>. Doxorubicin cardiomyopathy rises above 400 mg/m² lifetime dose, and vincristine neuropathy impairs function and increases falls.
 
-A prephase of 1 week of corticosteroid plus a single vincristine dose suggested a 50% reduction in cycle 1–2 treatment-related mortality (RICOVER-60 study). Adults aged 80 years or older can receive reduced-dose R-mini-CHOP (~50% intensity) or non-anthracycline regimens. Chimeric antigen receptor T-cell (CAR-T) therapy causes cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome (ICANS). In a post hoc analysis of the ZUMA-1 trial, adults 65 or older had more grade ≥3 neurologic toxicity (44% vs 28%).
+A prephase of 1 week of corticosteroid plus a single vincristine dose suggested a 50% reduction in cycle 1–2 treatment-related mortality (RICOVER-60 study). Adults aged 80 years or older can receive reduced-dose R-mini-CHOP (~50% intensity) or non-anthracycline regimens. Chimeric antigen receptor T-cell (CAR-T) therapy, for the book a treatment after two or more lines and today also for an early first relapse<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>, causes cytokine release syndrome (CRS) and immune effector cell-associated neurotoxicity syndrome (ICANS). In a post hoc analysis of the ZUMA-1 trial, adults 65 or older had more grade ≥3 neurologic toxicity (44% vs 28%).
 
 ### Follicular and Hodgkin lymphomas
 
@@ -335,7 +333,7 @@ Histologic transformation to DLBCL occurs in up to 50% overall (~3% per year), r
 
 **Hodgkin lymphoma** shows a bimodal age distribution (20s–30s and 60s–70s; median 39 years) with CD15+, CD30+ Reed-Sternberg cells. Outcomes are poorer at age 60 years or older. Drop bleomycin after 2 cycles of ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) in older adults with stage I–IIA disease. This prevents pulmonary toxicity, while advanced-stage (III/IV) disease uses ABVD or brentuximab vedotin plus AVD.
 
-> Current practice (not the book): Polatuzumab frontline therapy, second-line CAR-T, and bispecific antibodies expand diffuse large B-cell lymphoma options. Idelalisib remains EMA-authorized in Europe for follicular lymphoma refractory to two prior lines, although this class was withdrawn by the FDA for follicular lymphoma — EMA Zydelig SmPC. Nivolumab–AVD outperforms brentuximab–AVD in advanced Hodgkin lymphoma — Herrera et al., N Engl J Med; EMA Polivy SmPC.
+> Current practice (not the book): Exam: ABVD, or brentuximab vedotin plus AVD, for advanced Hodgkin lymphoma. Now: nivolumab plus AVD, which holds the disease longer with fewer side effects than brentuximab vedotin plus AVD. <span class="study-source-link">— N Engl J Med, 2024; Harrison 22e, p. 870, 2025</span>
 
 <div hidden data-study-aid="DLBCL follicular Hodgkin therapy" data-reader-metadata="study-aid"></div>
 
@@ -400,7 +398,7 @@ yes: Active multiple myeloma requiring systemic therapy, bone protection, and in
 no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6–12 mo), if ≥30 g/L, urine ≥500 mg/24 h, or marrow 10%–<60% classify as smoldering myeloma (monitor every 3–6 mo) (p. 1503)
 ```
 
-> Current practice (not the book): In AQUILA, subcutaneous daratumumab reduced progression to active myeloma or death versus active monitoring in high-risk smoldering myeloma.
+> Current practice (not the book): Exam: watch smoldering myeloma, early lenalidomide being only an emerging option; now: daratumumab injections are approved for high-risk disease, and the rest are still watched. <span class="study-source-link">— EMA, 2026; EHA–EMN, 2025</span>
 
 <div hidden data-study-aid="MGUS smoldering and myeloma" data-reader-metadata="study-aid"></div>
 
@@ -408,7 +406,7 @@ no: If serum M-protein <30 g/L and marrow <10% classify as MGUS (monitor every 6
 
 Multiple myeloma is the second most common hematologic malignancy and is virtually always preceded by MGUS. Global MGUS prevalence is 1%–5%, rising with age, male sex, African ancestry, and family history. **Bone pain** occurs in 3 of 5 patients, and fatigue affects one-third. New leg weakness with back pain signals spinal cord compression, an emergency that may need surgical decompression followed by radiation.
 
-Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults, generally younger than 75 years, remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT).
+Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease. Staging uses the **Revised International Staging System (R-ISS)** alongside the International Myeloma Working Group (IMWG) frailty score. Select fit adults, generally younger than 75 years, remain candidates for high-dose therapy with autologous stem cell transplantation (ASCT), after induction that now often adds daratumumab as a fourth drug<span class="study-source-link"> (Harrison 22e, p. 891, 2025)</span>.
 
 The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cytogenetics. High-risk cytogenetics include `t(4;14)`, `t(14;16)`, and `del(17p)`. The IMWG frailty score evaluates age above 80 years, ADLs, IADLs, and comorbidities.
 
@@ -425,7 +423,7 @@ The R-ISS incorporates serum albumin, β2-microglobulin, LDH, and high-risk cyto
 
 Administer conjugate pneumococcal, annual influenza, and COVID-19 vaccines to all patients with multiple myeloma. Give **acyclovir or valacyclovir** prophylaxis with bortezomib or anti-CD38 antibodies to prevent herpes zoster.
 
-> Current practice (not the book): Creatinine clearance below 30 mL/min or dialysis increases severe denosumab-induced hypocalcemia risk. Correct hypocalcemia beforehand, supplement calcium and vitamin D, and monitor calcium early — EMA Xgeva (denosumab) SmPC.
+Denosumab can cause severe hypocalcemia, above all with a creatinine clearance below 30 mL/min or dialysis<span class="study-source-link"> (EMA, 2026)</span>. Correct a low calcium first, give calcium and vitamin D, and check calcium before the first dose and within two weeks after it<span class="study-source-link"> (EMA, 2026)</span>.
 
 ### Solitary plasmacytoma and primary (AL) amyloidosis
 
@@ -433,9 +431,7 @@ Administer conjugate pneumococcal, annual influenza, and COVID-19 vaccines to al
 
 Primary amyloid light-chain (**AL**) amyloidosis coexists with multiple myeloma in 10% of cases. It causes heart failure, nephrotic albuminuria, peripheral neuropathy, macroglossia, or periorbital purpura. Confirm amyloid deposits by fat-pad Congo red staining.
 
-Use mass spectrometry to type the amyloid deposit and distinguish light-chain disease from transthyretin (ATTR) amyloidosis. Stage AL amyloidosis using N-terminal pro–B-type natriuretic peptide (NT-proBNP), troponin-T, and FLCs. Median survival spans from under 6 months in severe cardiac disease to ~8 years without high-risk markers.
-
-> Current practice (not the book): Four-drug anti-CD38 induction, B-cell maturation antigen CAR-T, and bispecific antibodies expand myeloma therapy. Daratumumab with cyclophosphamide, bortezomib and dexamethasone is indicated for adults with newly diagnosed systemic AL amyloidosis — EMA Darzalex SmPC.
+Use mass spectrometry to type the amyloid deposit and distinguish light-chain disease from transthyretin (ATTR) amyloidosis. Stage AL amyloidosis using N-terminal pro–B-type natriuretic peptide (NT-proBNP), troponin-T, and FLCs. Median survival spans from under 6 months in severe cardiac disease to ~8 years without high-risk markers. Patients who cannot have a stem cell transplant, most older adults, receive daratumumab with cyclophosphamide, bortezomib, and dexamethasone<span class="study-source-link"> (Harrison 22e, p. 898, 2025; EMA, 2026)</span>.
 
 <div hidden data-study-aid="Myeloma therapy and amyloidosis" data-reader-metadata="study-aid"></div>
 

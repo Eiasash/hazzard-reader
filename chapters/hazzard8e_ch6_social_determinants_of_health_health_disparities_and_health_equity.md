@@ -204,6 +204,23 @@ To initiate social determinants of health screening and intervention, begin a co
 
 *TABLE 6-2 ■ EXAMPLES OF ORGANIZATIONS PROVIDING COMMUNITY-BASED SERVICES AND SUPPORTS*
 
+| |
+|---|
+| **Key Organizations Providing Community-Based Services and Supports** |
+| • Area Agencies on Aging represent over 600 state-designated centers that focus on meeting the needs of older adults 60 years and older at a local or regional level. |
+| • Aging and Disability Resource Centers (ADRCs) are present in a growing number of states and territories and serve as resource hub to connect adults with long-term care services and benefits like Medicaid. |
+| • Meals on Wheels programs provide home-delivered meals in many areas across the United States with some programs also supporting congregate meals at senior centers. They may also incorporate important foci on social contact and safety. |
+| • Senior Centers located in many sites throughout the nation can act as direct providers of services designated by the Older Americans Act. These centers often rely on federal, state, and local funding alongside grants and donations. |
+| • Adult Day Services provide a community-based care option for persons who may rely on frequent care of a family member or friend. Centers often function during regular business hours, providing respite for the caregivers. Additionally, centers function at distinct levels, providing social care, medical/health care, or specialized care. Frequently, private pay is required to access these services. |
+| • Promising home-based care models focused on functional goals and safety, like the Community Aging in Place, Advancing Better Living for Elders (CAPABLE) program address medical and home environment related needs for low-income older adults. |
+| • Programs of All-Inclusive Care for the Elderly (PACE) are Medicare and Medicaid funded programs that provide community-based, coordinated care for adults 55 years and older who would otherwise require nursing home-level of care. PACE requires use of designated providers, cares, and services. They are only located in select, typically urban areas of the United States. |
+| **Example Tools for Finding Area-Specific Organizations** |
+| • To search for general supports and services and/or locate local Area Agencies on Aging (AAAs) and Aging and Disability Resource Centers (ADRCs), use the Eldercare Locator of the Administration on Aging: https://eldercare.acl.gov/Public/Index.aspx |
+| • To search for resources for caregivers of people living at home or in residential settings, use the Family Caregiver Alliance Services by State tool: https://caregiver.org/family-care-navigator |
+| • To search for local Meals on Wheels services, use the tool available at: https://www.mealsonwheelsamerica.org/ |
+| • To search for adult day services centers, follow guidance from the National Adult Day Services Association: http://nadsa.org/consumers/choosing-a-center/ |
+| • Recommend use of United Way’s 2-1-1 service for broad needs around food, housing, health, for example. Dial 2-1-1 or search online here: https://www.211.org/about-us/your-local-211 |
+
 ## COMMUNITY-BASED SUPPORTS AND SERVICES
 
 A preliminary understanding of available community-based supports and services (CBSS) is needed prior to making recommendations, with examples specific to the United States context provided in Table 6-2. CBSS aim to meet educational, wellness, nutritional, counseling, financial, safety, and housing needs, yet CBSS availability and quality vary greatly. For example, CBSS in rural areas may provide services to older adults across several counties, requiring providers and older adults to drive long distances for access. While more than 20% of older adults regularly access CBSS, there may be unmet needs among these adults and those not yet connected to CBSS.

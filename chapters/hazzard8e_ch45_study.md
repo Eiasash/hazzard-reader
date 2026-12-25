@@ -79,9 +79,7 @@ Structural heart lesions, arrhythmias, and noncardiac conditions all contribute.
 
 - **Cardiac (structural + arrhythmias):** accounts for about **one-third** of older-adult syncope and carries higher mortality at any age — look for chest pain, dyspnea, palpitations, or abnormal ECG (MI may lack chest pain).
 - **Reflex vs orthostatic:** reflex (vasovagal, situational, carotid sinus) often lacks a prodrome in older adults; orthostatic follows standing, meals, or preload-lowering drugs.
-- **Mimics rule:** focal neurologic deficits, seizures, or recovery requiring oxygen/glucose exclude true syncope.
-
-> Current practice (not the book): Current guidelines group syncope into reflex (vasovagal, situational, carotid sinus), orthostatic hypotension, and cardiac. Seizures, stroke, transient ischemic attack, hypoglycemia, and hypoxemia are non-syncopal mimics — European Society of Cardiology (ESC) syncope guideline, 2018.
+- **Mimics rule:** focal neurologic deficits, seizures, or recovery requiring oxygen/glucose exclude true syncope, although the book's table of causes lists seizure disorder, stroke, and TIA as noncardiac causes.
 
 ### Orthostatic hypotension and offending drugs
 
@@ -192,7 +190,7 @@ Episode duration, head-position triggers, and auditory symptoms narrow the diffe
 | Episodic >120 minutes to 2 days | Ménière disease or recurrent vestibulopathy | Fluctuating low-frequency sensorineural hearing loss (SNHL) and tinnitus vs no hearing loss |
 | Continuous daily | Multisensory deficit, PPPD, stroke, ototoxicity | Oscillopsia from aminoglycosides, ataxia, or neuropathy |
 
-> Current practice (not the book): Bárány criteria define definite Ménière attacks as 20 minutes to 12 hours. Definite disease needs low- to medium-frequency SNHL; probable disease has episodes of 20 minutes to 24 hours with fluctuating aural symptoms — Bárány Society Ménière disease criteria (Lopez-Escamez), 2015.
+> Current practice (not the book): Exam: Ménière attacks last more than 120 minutes to 2 days. Now: attacks often last hours, and shorter ones than the book's also fit the diagnosis. <span class="study-source-link">— Harrison 22e, p. 162, 2025; Bárány Society, 2015</span>
 
 ### Multisensory, cerebrovascular, and medication causes
 
@@ -290,11 +288,7 @@ Check for diplopia, dysarthria, facial paresthesia (vertebrobasilar ischemia), p
 
 Non-suppressible vertical nystagmus points to central lesions. Suppressible horizontal-rotatory nystagmus suggests peripheral vestibular disease. Remember that a normal head CT does not exclude a posterior-circulation stroke.
 
-> Current practice (not the book): Central nystagmus may be pure vertical, pure torsional, or direction-changing horizontal. Acute peripheral nystagmus is unidirectional horizontal and suppressed by visual fixation — Harrison 22e, Table 24-1, p. 163, 2025.
-
-> Current practice (not the book): In continuous acute vertigo with nystagmus, clinicians trained in HINTS (Head Impulse, Nystagmus, Test of Skew) should use it with a finger-rub hearing test and confirm central or equivocal findings with MRI; do not use CT — Society for Academic Emergency Medicine GRACE-3 guideline, 2023.
-
-Use HINTS only for continuous acute vestibular syndrome (AVS), not for brief positional spells (GRACE-3, 2023). For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge (current guidance: neck extended about 20 degrees — American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017).
+In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>. Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>. For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by turning the seated head 45 degrees. Lower the patient supine with the head hanging below the table edge (current guidance: neck extended about 20 degrees — American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017).
 
 ![Figure 45-1: The Dix-Hallpike maneuver for posterior-canal BPPV (p. 674)](hazzard8e_ch45_figure45-1.webp)
 
@@ -340,9 +334,9 @@ Because geriatric syncope is often multifactorial and unheralded, combine trigge
 
 ### Nonpharmacologic therapy for orthostatic and postprandial hypotension
 
-For OH, avoid warm environments and straining, and squat or cross legs at symptom onset. Maintain hydration and salt intake unless heart failure or supine hypertension prevents it. A rapid 500 mL water bolus may raise standing BP (small studies; American Heart Association statement on orthostatic hypotension and supine hypertension, 2024). Wear waist-high stockings or an abdominal binder, and sleep with the head raised **30 to 45 degrees**.
+For OH, avoid warm environments and straining, and squat or cross legs at symptom onset. Maintain hydration and salt intake unless heart failure or supine hypertension prevents it. Waist-high stockings, an abdominal binder, and sleeping with the head raised can help, and a rapid 500 mL water bolus may raise standing BP in severe OH<span class="study-source-link"> (small studies; American Heart Association, 2024)</span>.
 
-> Current practice (not the book): Effective head-up sleeping needs whole-bed tilt of at least 12 degrees, which is often impractical, poorly tolerated, or unsafe — American Heart Association statement on orthostatic hypotension and supine hypertension, 2024.
+> Current practice (not the book): Exam: sleep with the head raised 30 to 45 degrees. Now: tilting the whole bed at least 12 degrees works, but is often impractical, poorly tolerated or unsafe. <span class="study-source-link">— American Heart Association, 2024</span>
 
 For **postprandial hypotension**, give antihypertensives between meals rather than with food. Avoid diuretics, alcohol, and prolonged sitting after meals while maintaining intravascular volume. Eat small, frequent, cold, low-carbohydrate meals higher in protein and fat, then walk gently.
 
@@ -361,7 +355,7 @@ Reserve medications for disabling orthostatic or postprandial hypotension that p
 | Morning caffeine | 250 mg (2 cups brewed) | For severe orthostatic or postprandial hypotension |
 | Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
 
-> Current practice (not the book): Midodrine is the usual first drug. It is short-acting and safer than fludrocortisone; give the last dose 3 to 4 hours before bed. Droxidopa acts similarly but is not approved in Israel or Europe. Fludrocortisone is dosed 0.05 to 0.2 mg/day (no benefit above 0.2 mg) and is contraindicated in heart failure — Wieling, Lancet Neurol, 2022; American Heart Association statement on orthostatic hypotension and supine hypertension, 2024.
+> Current practice (not the book): Exam: fludrocortisone 0.1 to 0.5 mg daily. Now: 0.05 to 0.2 mg daily, and none in heart failure; midodrine is the safer drug. <span class="study-source-link">— Wieling, Lancet Neurol, 2022; American Heart Association, 2024; Ham's 8e, ch. 36</span>
 
 ### Carotid sinus syndrome and cardiac syncope
 
@@ -371,7 +365,7 @@ Pacing is the treatment of choice for symptomatic AV block and sick sinus syndro
 
 Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantable cardioverter-defibrillator (ICD)** is advised for VT syncope with ejection fraction (EF) <35%. Other ICD indications include prior MI with syncope or inducible VT on EPS. Also consider an ICD when EF >35% fails drugs and ablation.
 
-> Current practice (not the book): Prior myocardial infarction alone does not justify an implantable cardioverter-defibrillator. Unexplained post-infarction syncope requires inducible sustained ventricular tachycardia on electrophysiologic study or EF ≤35% — European Society of Cardiology (ESC) ventricular arrhythmia guideline, 2022.
+> Current practice (not the book): Exam: an ICD is indicated for syncope with a previous MI. Now: only if electrophysiologic study induces sustained VT or EF is 35% or lower. <span class="study-source-link">— European Society of Cardiology, 2018 and 2022</span>
 
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard p. 665</a> · <a href="?chapter=45#p675">p. 675</a> · <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline 2018</a> · Wieling, Lancet Neurol, 2022 · American Heart Association statement on orthostatic hypotension and supine hypertension, 2024 · Jansen, 1989 · ESC ventricular arrhythmia guideline, 2022 · <a href="https://doi.org/10.1093/eurheartj/ehac262">European Society of Cardiology (ESC) ventricular arrhythmia guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b83da14732e3306ed9970cce,mcq-10be7c951b2f4755be8289f0">Asked 2x · 2024</a></p>
@@ -384,9 +378,7 @@ Correct anemia, metabolic defects, vitamin B12 deficiency, hypothyroidism, visio
 
 ### Vestibular suppressants and rehabilitation
 
-Antihistamines (meclizine), anticholinergics (scopolamine), and benzodiazepines (diazepam) cause falls, confusion, and anticholinergic toxicity. Limit them to brief low-dose acute vertigo; prolonged use **may compromise central and peripheral adaptation** and prolong dizziness. One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic anxiety-associated dizziness.
-
-> Current practice (not the book): Avoid chronic benzodiazepines and first-generation antihistamines due to falls, delirium, and poor compensation. For PPPD, prefer selective serotonin reuptake inhibitors, cognitive-behavioral therapy (CBT), and vestibular rehabilitation — Harrison 22e, p. 165, 2025; American Geriatrics Society Beers Criteria, 2023.
+Antihistamines (meclizine), anticholinergics (scopolamine), and benzodiazepines (diazepam) cause falls, confusion, and anticholinergic toxicity. Limit them to brief low-dose acute vertigo; prolonged use **may compromise central and peripheral adaptation** and prolong dizziness. One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic anxiety-associated dizziness. Treat PPPD with an SSRI, cognitive-behavioral therapy (CBT), and vestibular rehabilitation<span class="study-source-link"> (Harrison 22e, p. 165, 2025)</span>.
 
 **Vestibular rehabilitation** uses supervised eye, head, and body exercises continued at home for central habituation. Symptoms may worsen briefly at first, with meaningful improvement typically emerging after 6 to 8 weeks. For cervical dizziness, physical therapy reduces dizziness and neck pain, while collars or traction help selected patients.
 
@@ -396,7 +388,7 @@ Treat posterior-canal BPPV with the **Epley canalith repositioning procedure**. 
 
 ![Figure 45-2: The Epley canalith repositioning procedure for BPPV (p. 676)](hazzard8e_ch45_figure45-2.webp)
 
-> Current practice (not the book): Hold each Epley position **at least 30 seconds** without a mastoid vibrator (Harrison [p. 164]). Postural restrictions after a canalith repositioning procedure are not recommended, vestibular suppressants should not be used routinely for BPPV, and patients are reassessed within 1 month (American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline).
+> Current practice (not the book): Exam: a mastoid vibrator during the Epley maneuver, then no lying flat for 24 to 48 hours. Now: no vibrator, each position held at least 30 seconds, and no position limits afterwards. <span class="study-source-link">— Harrison 22e, p. 164, 2025; AAO-HNS, 2017</span>
 
 Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids, or intratympanic gentamicin in recalcitrant cases. Reserve **surgery** (labyrinthectomy, neurectomy, sac decompression, or canal occlusion) for refractory vertigo or cerebellopontine angle tumors.
 

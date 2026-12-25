@@ -96,6 +96,14 @@ A different approach to facilitating medication review in older adults is the ST
 
 ![Table 22-1](hazzard8e_ch22_table-22-1_p304.webp)
 
+**Table 22-1 - Screening Tool of Older Persons’ Prescriptions (STOPP) version 2**
+
+| |
+|---|
+| **Section A:** Indication of medication<br>1. Any drug prescribed without an evidence-based clinical indication.<br>2. Any drug prescribed beyond the recommended duration, where treatment duration is well-defined.<br>3. Any duplicate drug class prescription, eg, two concurrent NSAIDs, SSRIs, loop diuretics, ACE inhibitors, anticoagulants (optimization of monotherapy within a single-drug class should be observed prior to considering a new agent). |
+
+*Data from O’Mahony D, O’Sullivan D, Byrne S, et al. STOPP/START criteria for potentially inappropriate prescribing in older people: version 2. Age Ageing. 2015;44(2): 213–218.*
+
 <p data-content-block="how-to-read"><strong>How to read the STOPP criteria (section A)</strong></p>
 
 - **What it is for:** the Screening Tool of Older Persons' potentially inappropriate Prescriptions (STOPP), version 2 (2015), a medication-review checklist for older adults; the table shows only its first section, the indication of each drug.
@@ -139,6 +147,14 @@ Antidopaminergic-related adverse effects associated with antipsychotic agents ha
 <span id="exam-mcq-6e143cb30a2a136307230c2d" data-exam-ids="mcq-95f642a729895dc17239d748 mcq-6e143cb30a2a136307230c2d" data-exam-read-page="305"></span>
 
 ![Table 22-2](hazzard8e_ch22_table-22-2_p305.webp)
+
+**Table 22-2 - Examples of prescribing cascades**
+
+| INITIAL DRUG THERAPY PRESCRIBED | NEW MEDICAL CONDITION | SUBSEQUENT DRUG THERAPY PRESCRIBED |
+|---|---|---|
+| Calcium channel blockers | Edema | Diuretic |
+| Antipsychotic (typical and atypical) | Parkinsonism | Anti-Parkinson therapy |
+| Cholinesterase inhibitor | Urinary incontinence | Anticholinergic bladder therapy |
 
 The association between antipsychotic drug exposure and subsequent treatment of parkinsonism was identified among 3512 adults aged 65 to 99 who were enrolled in a Medicaid program and initiated on a drug therapy for the treatment of parkinsonian symptoms. Patients dispensed a typical antipsychotic therapy or clozapine in the 90 days prior to the initiation of anti-Parkinson therapy were more than five times more likely to begin anti-Parkinson therapy relative to control patients who were not dispensed antipsychotic therapy. Furthermore, a dose–response relationship was demonstrated.
 
@@ -210,6 +226,26 @@ Failures in the design of systems of care are considered the most important cont
 
 ![Table 22-3](hazzard8e_ch22_table-22-3_p309.webp)
 
+**Table 22-3 - Frequency of adverse drug events and potential adverse drug events in long-term care facilities by drug class<sup>a</sup>**
+
+| DRUG CLASS | ADVERSE DRUG EVENTS NO. (%) (*N* = 815) | PREVENTABLE ADVERSE DRUG EVENTS NO. (%) (*N* = 318) | NONPREVENTABLE ADVERSE DRUG EVENTS NO. (%) (*N* = 497) |
+|---|---|---|---|
+| Atypical and typical antipsychotics | 110 (11) | 52 (16) | 58 (12) |
+| Antibiotics/anti-infectives | 106 (13) | 5 (2) | 101 (20) |
+| Antidepressants | 77 (9) | 41 (13) | 36 (7) |
+| Sedatives/hypnotics | 61 (8) | 43 (14) | 18 (4) |
+| Anticoagulants | 167 (21) | 65 (20) | 102 (21) |
+| Antiseizure | 40 (5) | 22 (7) | 18 (4) |
+| Cardiovascular | 195 (24) | 98 (31) | 97 (20) |
+| Hypoglycemics | 49 (6) | 26 (8) | 23 (5) |
+| Nonopioid analgesics | 26 (3) | 16 (5) | 10 (2) |
+| Opioids | 51 (6) | 26 (8) | 25 (5) |
+| Antiparkinsonians | 11 (1) | 4 (1) | 7 (1) |
+
+<sup>a</sup>Drugs in more than one category were associated with some events. Frequencies in each column sum to greater than the total number cited.
+
+*Data from Gurwitz JH, Field TS, Judge J, et al. The incidence of adverse drug events in two large academic long-term care facilities. Am J Med. 2005;118(3):251–258.*
+
 *(Note: the printed table lists 110 [11%] for atypical and typical antipsychotics out of N = 815 [sic — 110/815 is 13.5%]. The preventable column (N = 318) is 39% of 815, while the original study reports 42% preventable and p308 says more than 40%.)*
 
 of these approaches to error reduction have been reported in the hospital setting with computerized order entry. A computer-based decision aid reduced in-hospital inappropriate dosing of psychotropic medications for geriatric inpatients. Successes in the hospital setting pave the way for similar efforts in long-term care. For instance, clinical decision support at the time of medication ordering has been shown to improve the quality of prescribing to long-term care home residents with renal insufficiency.
@@ -277,6 +313,18 @@ Medication reconciliation determines if the prescribed drugs are taken as they h
 <a id="p312"></a>**[p. 312]**
 
 ![Table 22-4](hazzard8e_ch22_table-22-4_p312.webp)
+
+**Table 22-4 - Five steps of medication reconciliation**
+
+| |
+|---|
+| 1. Develop a list of current medications. |
+| 2. Develop a list of medications to be prescribed. |
+| 3. Compare the medications on the two lists. |
+| 4. Make a clinical decision based on the comparison. |
+| 5. Communicate the new list to the patient and appropriate caregivers. |
+
+Data from Hospital: 2022 National Patient Safety Goals. National Patient Safety Goals®. The Joint Commission, January 1, 2022.
 
 are a frequent source of medication errors and confusion. ADEs attributed to medication changes occurred in 20% of patients on transfer from hospital to a nursing home, happening most commonly for patients on readmission to the nursing home. One study found that discharged patients understood the potential side effects of their medications less frequently than their attending physicians believed. One Canadian multisite study found that 25% of 325 older adults experienced an ADE after discharge home from the hospital; half of these events were considered preventable. Medication reconciliation systems and processes have successfully reduced medication errors in many health care organizations. Pharmacy technicians at one hospital reduced potential ADEs by 80% within 3 months by obtaining medication histories of patients scheduled for surgery.
 

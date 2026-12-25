@@ -78,6 +78,22 @@ Using the McKee criteria in 2015, the NINDS and National Institute of Biomedical
 
 ![Table 64-1](hazzard8e_ch64_table-64-1_p1001.webp)
 
+**Table 64-1 - CTE neuropathological diagnostic criteria**
+
+| | | | | |
+|---|---|---|---|---|
+| **Diagnostic lesion:** p-tau aggregates in neurons, with or without thorn-shaped astrocytes, at the depth of a cortical sulcus around a small blood vessel, deep in the parenchyma, and not restricted to the subpial and superficial region of the sulcus.<sup>a</sup> | | | | |
+| **CTE SEVERITY<sup>a</sup>** | **LOW CTE** | | **HIGH CTE** | |
+| | < 5 of: | | ≥ 5 of: | |
+| | • NFT in gyral side adjacent to CTE lesion<br>• NFT in gyral crest adjacent to CTE lesion<br>• NFT in superficial cortical laminae (layer II)<br>• NFT in CA4 of hippocampus (with dendritic swellings)<br>• NFT in CA2 of hippocampus<br>• NFT in entorhinal cortex<br>• NFT in amygdala<br>• NFT in thalamus<br>• NFT in mamillary body<br>• NFT in cerebellar dentate nucleus | | | |
+| **CTE STAGE<sup>b,c</sup>** | **MCKEE STAGE I** | **MCKEE STAGE II** | **MCKEE STAGE III** | **MCKEE STAGE IV** |
+| | • One or two cortical pathognomonic regions usually in frontal lobe<br>• Pathognomonic lesions consist of foci of p-tau NFTs and thread and dotlike neurites<br>• Sparse NFTs in locus coeruleus | • Three or more pathognomonic lesions affecting multiple cortical regions<br>• Pathognomonic lesions consist of foci of p-tau NFTs and thread and dotlike neurites<br>• Superficial NFTs in neocortex NFTs in locus coeruleus and nucleus basalis of Meynert | • Pathognomonic lesions in multiple cortical regions<br>• Pathognomonic lesions consist of foci of p-tau NFTs, thread and dotlike neurites, and astrocytes<br>• Clusters of p-tau at depth of sulcus may be larger<br>• Superficial neocortical NFTs<br>• NFTs in hippocampus, entorhinal and perirhinal cortices, and amygdala<br>• NFTs in substantia nigra and locus coeruleus, thalamus, hypothalamus, and nucleus basalis of Meynert | • Pathognomonic lesions in multiple cortical regions<br>• Pathognomonic lesions consist of foci of p-tau NFTs, thread and dotlike neurites, and astrocytes<br>• NFTs distributed throughout the neocortex<br>• Neocortical astrocytic p-tau pathology may be prominent<br>• Neuronal loss and gliosis in the frontal and temporal cortices<br>• Severe neurofibrillary degeneration of the medial temporal lobe<br>• Neuronal loss and gliosis in medial temporal lobe<br>• Severe neurofibrillary degeneration in diencephalon, including mammillary bodies, and brainstem<br>• NFTs in cerebellar dentate, basis pontis, and spinal cord<br>• Other pathologies, including myelin and axonal loss and TAR DNA-binding protein 43 (TDP-43) pathology |
+
+CTE, chronic traumatic encephalopathy; NFT, neurofibrillary tangles.
+<sup>a</sup>Bieniek KF, Cairns NJ, Crary JF, et al. The Second NINDS/NIBIB Consensus Meeting to Define Neuropathological Criteria for the Diagnosis of Chronic Traumatic Encephalopathy. *J Neuropathol Exp Neurol*. 2021;80(3):210–219.
+<sup>b</sup>Alosco ML, Cherry JD, Huber BR, et al. Characterizing tau deposition in chronic traumatic encephalopathy (CTE): utility of the McKee CTE staging scheme. *Acta Neuropathol*. 2020;140(4):495–512.
+<sup>c</sup>McKee AC, Stein TD, Nowinski CJ, et al. The spectrum of disease in chronic traumatic encephalopathy. *Brain*. 2013;136(1):43–64.
+
 <p data-content-block="how-to-read"><strong>How to read the neuropathological criteria and McKee stages of chronic traumatic encephalopathy</strong></p>
 
 - **What it is for:** chronic traumatic encephalopathy (CTE) is diagnosed only at autopsy; the table gives the one diagnostic lesion, a two-level severity grade, and the four McKee stages.

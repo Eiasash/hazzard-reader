@@ -46,6 +46,18 @@ The earliest onset responses to pathogens or vaccines are mediated by the innate
 
 *TABLE 3-1 ■ COMPONENTS AND FUNCTIONS OF THE INNATE IMMUNE SYSTEM*
 
+| COMPONENT | FUNCTION |
+|---|---|
+| Epithelial barriers of skin, mucus membranes | Prevent entry of microbes, mucosal immunity (mucociliary clearance) |
+| Complement | Coat microbes to facilitate phagocytosis (opsonization), killing of microbes, activation of leukocytes |
+| Cytokines | Recruit phagocytic cells to site of infection, inflammation |
+| Neutrophils | Phagocytosis, killing of pathogens |
+| Eosinophils | Antiparasitic, allergic (Th2) responses |
+| Mast cells and basophils | Release of granules containing histamine and active agents, induction of inflammation and tissue responses |
+| Macrophages | Phagocytosis, killing of pathogens, cytokine release, antigen presentation |
+| Dendritic cells | “Professional” antigen-presenting cells, cytokine release |
+| Natural killer cells | Destroy tumor cells and virus-infected cells, antibody-dependent cellular cytotoxicity |
+
 ### Pattern Recognition Receptors of the Innate Immune System
 
 Another crucial function of the innate immune system is to activate proinflammatory cytokine and chemokine production, particularly in cells such as DCs or monocytes, which present peptides derived from pathogens in conjunction with a host major histocompatibility antigen for recognition by T cell antigen receptors. Activation of such antigen-presenting cells (APCs) results in the expression of so-called costimulatory molecules such as CD80 and CD86—proteins that interact with a ligand on the surface of T cells to provide a critical additional signal (in conjunction with that provided by engagement of the T cell receptor [TCR]) for T cell activation. This innate proinflammatory response and upregulation of costimulatory protein expression are mediated by a series of invariant innate immune pattern recognition receptors (PRRs). Toll-like receptors (TLRs) are one family of PRRs that are associated with either extracellular or intracellular membranes and recognize highly conserved, so-called pathogen-associated molecular patterns (PAMPs) found in bacteria, mycobacteria, fungi, and viruses. Examples of PAMPs recognized by TLRs include lipopolysaccharide (LPS) and flagellin on gram-negative bacteria (TLR4 and TLR5, respectively), lipopeptides found in bacteria, mycobacteria, and yeasts (recognized by the TLR1/2 and TLR2/6 heterodimers, respectively). While these TLRs are expressed as membrane-associated receptors on the cell surface, other TLRs recognizing nucleic acids are localized to intracellular endosomal plasma membranes; such TLRs are activated by single-stranded RNA (TLR7 and TLR8) and double-stranded RNA (TLR3) produced during viral infections, as well as unmethylated CG-rich DNA (TLR9). Activation of TLRs on APCs engages signal transduction pathways employing myeloid differentiation primary response gene 88 (MyD88) or a pathway including the toll-interleukin-1 receptor (TIR)-domain-containing adapter-inducing interferon-β (TRIF) protein and TRIF-related adaptor molecule (TRAM), resulting in not only upregulation of costimulatory proteins but also production of proinflammatory cytokines such as IL-6 and TNF-α via activation of the NF-κB transcription factor, or production of type I interferons via interferon regulatory factor (IRF) engagement (eg, IRF3 and IRF7). By activating APCs presenting antigen to T cells, such TLR signaling links the innate immune response to adaptive immunity.
@@ -69,6 +81,24 @@ The effects of age on innate immunity are complex, and reflect the diversity of 
 ![Table 3-2](hazzard8e_ch3_table-3-2_p51.webp)
 
 *TABLE 3-2 ■ AGE-RELATED CHANGES IN INNATE IMMUNE CELLS*
+
+| | AGE-RELATED DECREASE | AGE-RELATED INCREASE |
+|---|---|---|
+| Neutrophils | Phagocytosis and intracellular bacterial killing | |
+| Neutrophils | NET formation | |
+| Neutrophils | Chemotaxis | |
+| Neutrophils | Signal transduction (eg, via GM-CSF, TREM-1) | |
+| Monocytes | TLR-1/2-induced cytokine production | LPS-induced cytokine production by CD14+ CD16+ monocytes |
+| Monocytes | Expression of TLR-1 | |
+| Monocytes | TLR-induced costimulatory molecule expression | IL-10 production |
+| Monocytes | RIG-I-induced type I interferon production | |
+| Monocytes | TNF production (skin macrophages) | |
+| Monocytes | Clearance of neutrophils by efferocytosis | |
+| NK cells | Cytotoxic killing | CD56low population (cytotoxic activity) |
+| NK cells | CD56hi population (cytokine production)<br>Secretion of proinflammatory cytokines | |
+| NK cells | Recruitment of perforin to the cell membrane | |
+| Dendritic cells | TLR-induced cytokine production (myeloid and plasmacytoid DCs) | Basal cytokine production |
+| Dendritic cells | Type I interferon production following viral infection (monocyte-derived DCs and plasmacytoid DCs) | LPS and self-DNA induced<br>Cytokine production (monocyte-derived DCs) |
 
 While alterations in specific signaling pathways as discussed above have been linked to some of these findings, how age influences these functions remains unclear, particularly in view of the short lifespan of human neutrophils in vivo (approximately 5 days). It should be noted that alterations in function such as chemotaxis that may influence migration to sites of infection or injury could result in not only impaired migration to sites of infection or wound healing, but also impaired egress of neutrophils from these sites—potentially resulting in an inappropriate prolongation of the inflammatory response. <span id="ch3-neutrophil-clearance" data-reader-metadata="exam"></span>In this regard, the clearance of apoptotic neutrophils by macrophages (a process termed efferocytosis) in a skin blister model of sterile inflammation was diminished in older, versus young adults, and was associated with elevated activation of macrophage p38 mitogen-activated protein (MAP) kinase; in vivo administration of an orally administered p38 inhibitor restored efferocytosis and inflammatory resolution, suggesting an additional approach to modulating age-related inflammatory dysregulation.
 
@@ -133,6 +163,11 @@ In this regard, it is notable that a T cell phenotype resembling that seen in ag
 ![Table 3-3](hazzard8e_ch3_table-3-3_p56.webp)
 
 *TABLE 3-3 ■ AGE-RELATED CHANGES IN THE ADAPTIVE IMMUNE SYSTEM*
+
+| | AGE-RELATED DECREASE | AGE-RELATED INCREASE |
+|---|---|---|
+| T cells | T cell lymphopoiesis (thymic involution)<br>Naïve T cells<br>Mitogen-associated proliferation<br>Signal transduction<br>Diversity of T cell repertoire<br>Expression of CD28 on CD8+ T cells | Antigen-experienced memory T cells (effector memory) |
+| B cells | Antibody-secreting cells (eg, responding to vaccination)<br>Class switch recombination<br>Expression of AID<br>Diversity of B cell repertoire | Autoantibody titer (eg, rheumatoid factor) |
 
 **Influence of CMV infection on T cell repertoire** The lack of generation of new (naïve) T cells in older adults as a result of thymic involution also results in marked changes in the diversity of the TCR repertoire, which decreases substantially with age. Notably, cytomegalovirus (CMV) infection is associated with such profound alterations in diversity (Figure 3-7). Like other herpesviruses, following primary infection CMV establishes a state of latency in the host, with reactivation to productive infection throughout life, often in the setting of stress or non-CMV–associated illness that is usually asymptomatic and not associated with CMV-dependent end organ disease. However, such reactivations result in marked expansion of CMV-specific CD4+ and CD8+ memory T cell populations, and resultant decreases in TCR diversity with expansion of nonmalignant T cell clones—many of which recognize CMV peptides. Such oligoclonal T cell expansions may comprise a large proportion (even in some cases the majority) of CD4+ or CD8+ T cells, and are also found in CMV seronegative older adults; in such individuals, it is likely that other herpesviruses associated with latent infection, such as EBV or HHV-6, other viruses such as hepatitis C virus, or other sources of chronic immune system activation may contribute to loss of repertoire diversity. Notably, the extent of diversity loss has been linked to decreased lifespan in older adults, though the underlying mechanisms or associated factors remain incompletely understood.
 

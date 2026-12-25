@@ -79,7 +79,7 @@ Classic **dermatomyositis (DM)** causes subacute symmetric proximal weakness, el
 
 **Biopsy and malignancy in DM.** Capillary injury with membrane attack complex (MAC) deposition around small vessels is the earliest biopsy finding. Biopsy also shows perifascicular atrophy and perimysial or perivascular CD4+ T-cell inflammation. Hazzard calls increased major histocompatibility complex (MHC) class I expression pathognomonic for polymyositis (PM) and DM. About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
 
-> Current practice (not the book): DM infiltrates hold mainly macrophages, B cells, and plasmacytoid dendritic cells. Perifascicular atrophy appears in perhaps only half, whereas myxovirus resistance protein A (MxA) staining is more sensitive and highly specific. MHC class I is also raised in other inflammatory myopathies (necrotizing myopathy, antisynthetase syndrome, inclusion body myositis), so MxA is the more specific stain — Harrison 22e, 2025.
+> Current practice (not the book): Exam: raised MHC class I on the muscle fibers is pathognomonic for PM and DM. Now: it is not specific; it also appears in necrotizing myopathy, antisynthetase syndrome and inclusion body myositis. <span class="study-source-link">— Harrison 22e, pp. 2911–2914, 2025</span>
 
 ### Polymyositis, immune-mediated necrotizing myopathy, and antisynthetase syndrome
 
@@ -100,7 +100,7 @@ Supervised physical therapy and rehabilitation are safe and recommended across a
 
 - **Methotrexate** (not preferred in ILD) or **azathioprine** (in patients with normal thiopurine methyltransferase [TPMT] activity).
 - **Mycophenolate mofetil** or calcineurin inhibitors (cyclosporine or tacrolimus).
-- **Intravenous immunoglobulin (IVIG)** for DM and IMNM.
+- **Intravenous immunoglobulin (IVIG)** for DM and IMNM; watch for thromboembolism<span class="study-source-link"> (N Engl J Med, 2022)</span>.
 
 Older adults with PM or DM have worse outcomes. Among the 11 deaths in older patients, malignancy caused 54% (6) and bacterial pneumonia 36% (4).
 
@@ -112,8 +112,6 @@ Older adults with PM or DM have worse outcomes. Among the 11 deaths in older pat
 | Bacterial pneumonia | 21% | 5% |
 | Complete remission | 13.6% | 41% |
 | Mortality | 48% | 7% |
-
-> Current practice (not the book): In active adult dermatomyositis, intravenous immunoglobulin improved disease activity in 79% versus 44% on placebo at 16 weeks. Thromboembolic events were among the treatment-related serious adverse events — ProDERM trial, N Engl J Med 2022.
 
 ### Sporadic inclusion body myositis
 
@@ -189,13 +187,9 @@ Multiple host, drug, and genetic factors raise statin myopathy risk:
 
 Persistent weakness or hyperCKemia after stopping a statin signals another myopathy or HLA-DRB1*11:01-linked anti-HMGCR IMNM, which has followed 31 months to 7 years of statin therapy. Statin-exposed patients respond to immunosuppression, though treatment may need to be aggressive and prolonged.
 
-> Current practice (not the book): Statin myopathy with significant CK elevation affects 1 per 1,000 to 1 per 10,000 people on standard doses. Broader statin-associated muscle symptoms, usually with normal or minimally raised CK, are reported in 7% to 29% — European Atherosclerosis Society consensus, 2015.
-
 ### Immune checkpoint inhibitors and hydroxychloroquine
 
-**Immune checkpoint inhibitors (ICIs)** include three antibody classes. Myositis was the most common neuromuscular immune-related adverse event in a multicenter cancer registry, with concomitant myocarditis in 32%. The registry also recorded isolated myocarditis, myasthenia gravis, PMR, neuroradiculopathy, and asymptomatic CK elevation.
-
-> Current practice (not the book): In ICI myositis, always screen for myocarditis (troponin, ECG) and for myasthenia overlap (ptosis, diplopia, bulbar weakness; acetylcholine receptor antibodies), and hold the ICI; most patients also need glucocorticoids or intravenous immunoglobulin — Harrison 22e, 2025.
+**Immune checkpoint inhibitors (ICIs)** include three antibody classes. Myositis was the most common neuromuscular immune-related adverse event in a multicenter cancer registry, with concomitant myocarditis in 32%. The registry also recorded isolated myocarditis, myasthenia gravis, PMR, neuroradiculopathy, and asymptomatic CK elevation. In ICI myositis, stop the ICI, look for myocarditis (troponin, ECG) and myasthenia gravis (ptosis, diplopia, bulbar weakness; acetylcholine receptor antibodies), and in most patients add glucocorticoids or IVIG<span class="study-source-link"> (Harrison 22e, p. 2917, 2025)</span>.
 
 - **Anti-programmed cell death receptor 1 (PD-1):** nivolumab, pembrolizumab, cemiplimab, dostarlimab.
 - **Anti-programmed cell death ligand 1 (PD-L1):** atezolizumab, avelumab, durvalumab.
@@ -264,11 +258,11 @@ The **2012 EULAR/ACR provisional criteria** require age 50 years or older, bilat
 
 ### Treatment and tapering
 
-Hazzard recommends the lowest effective prednisone-equivalent dose between **12.5 and 25 mg/day**. Expect improvement by 2 weeks and near-complete response by 4 weeks; poor response requires reconsidering the diagnosis. Taper to 10 mg/day within 4 to 8 weeks, such as 2.5 mg every 2 to 4 weeks. Then taper by 1 mg every 4 weeks while remission holds; a course takes at least 12 to 18 months.
+Hazzard recommends the lowest effective prednisone-equivalent dose between **12.5 and 25 mg/day**; in most patients, start only after a specialist has confirmed the diagnosis<span class="study-source-link"> (EULAR, 2025)</span>. Expect improvement by 2 weeks and near-complete response by 4 weeks; poor response requires reconsidering the diagnosis. Taper to 10 mg/day within 4 to 8 weeks, such as 2.5 mg every 2 to 4 weeks. Then taper by 1 mg every 4 weeks while remission holds; a course takes at least 12 to 18 months.
 
 About 75% stop glucocorticoids by 2 years, while 25% relapse and 10% to 30% require prolonged therapy. Some patients need chronic low doses up to 5 mg/day. Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients, and screen for GCA symptoms at every visit.
 
-> Current practice (not the book): The 2025 EULAR recommendations advise specialist referral and, in most patients, delaying glucocorticoids until confirmation, then 15–25 mg/day induction. Add interleukin-6 (IL-6) receptor inhibitors (sarilumab or tocilizumab) in selected patients, with methotrexate as an alternative — EULAR, 2025.
+> Current practice (not the book): Exam: methotrexate is the steroid-sparing drug; tocilizumab only case by case, as second line. Now: an interleukin-6 receptor inhibitor (sarilumab or tocilizumab) in selected patients, above all in relapse; methotrexate is the alternative. <span class="study-source-link">— EULAR, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1600">Hazzard p. 1600–1602</a></p>
 
@@ -282,7 +276,7 @@ Two independent pathways drive GCA inflammation. The **interleukin-17 (IL-17)/T 
 
 GCA causes ischemic, constitutional, and large-vessel symptoms. Large-vessel vasculitis occurs in 25%; aortic involvement can cause aneurysm and possibly rupture, usually years after onset when the disease seems inactive.
 
-> Current practice (not the book): People with GCA are about 18 times more likely than the general population to develop a thoracic aortic aneurysm — Harrison 22e, 2025.
+> Current practice (not the book): Exam: a yearly chest radiograph for aortic aneurysm, then CT if the film is equivocal; now: no routine follow-up imaging, but MR or CT angiography or ultrasound for damage where an artery was inflamed. <span class="study-source-link">— EULAR, 2023</span>
 
 - **Cranial and ischemic:** headache (65%), jaw claudication (45%), visual disturbance (30%), and permanent visual loss (10%–15%).
 - **Other claudication and respiratory:** swallowing (8%), tongue (6%), or limb claudication (4%), plus cough or sore throat (4%).
@@ -320,7 +314,7 @@ ESR is markedly elevated (often 80 to 100 mm/h or higher), alongside normo- to h
 
 Pathology shows intima-media panarteritis with predominantly mononuclear infiltrates or granulomatous inflammation. Multinucleated giant cells appear in only 50% of positive specimens. Skip lesions cause an initial negative biopsy in up to one-third of cases, especially with subclavian disease. Reevaluate the specimen first, and consider contralateral biopsy if suspicion stays high.
 
-> Current practice (not the book): The 2023 EULAR guidelines recommend temporal and axillary artery ultrasound ("halo sign") first-line where expertise exists. Positron emission tomography (PET) or MRI is the alternative, and magnetic resonance or computed tomography angiography or ultrasound may monitor long-term structural damage — EULAR imaging recommendations, 2023.
+> Current practice (not the book): Exam: temporal artery biopsy is the gold standard; ultrasound cannot routinely replace it. Now: ultrasound of the temporal and axillary arteries (halo sign) is the first test where expertise exists; positron emission tomography (PET) or MRI is the alternative. <span class="study-source-link">— EULAR, 2023</span>
 
 The **1990 ACR criteria** (94% sensitivity, 91% specificity) classify GCA when at least 3 of 5 features are present. CRP, leukopenia, and polymorphonuclear infiltrates are not 1990 criteria.
 
@@ -330,11 +324,11 @@ The **1990 ACR criteria** (94% sensitivity, 91% specificity) classify GCA when a
 - Westergren ESR 50 mm/h or higher
 - Abnormal artery biopsy
 
-> Current practice (not the book): 2022 ACR/EULAR criteria require age ≥50 and ≥6 points. Biopsy or ultrasound halo scores +5; ESR ≥50 mm/h or CRP ≥10 mg/L (+3) and sudden visual loss (+3) are separate criteria. Clinical or imaging items add +2.
+> Current practice (not the book): Exam: at least 3 of the 5 criteria. Now: a score of 6 points or more, in which an ultrasound halo counts as much as a positive biopsy and C-reactive protein also scores. <span class="study-source-link">— ACR/EULAR, 2022</span>
 
 ### Treatment and steroid-sparing therapy
 
-**Start glucocorticoids immediately** upon suspicion without waiting for biopsy. Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 4 to 8 weeks. For active visual symptoms, give intravenous (IV) pulse methylprednisolone 15 mg/kg, such as 1,000 mg/day.
+**Start glucocorticoids immediately** upon suspicion without waiting for biopsy, and get a specialist assessment within 24 hours<span class="study-source-link"> (EULAR, 2025)</span>. Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 4 to 8 weeks. For active visual symptoms, give intravenous (IV) pulse methylprednisolone 15 mg/kg, such as 1,000 mg/day.
 
 Taper prednisone gradually over months; therapy averages 2 years. Relapses occur in up to two-thirds, usually as PMR rather than ischemia. Glucocorticoid toxicity affects 20% to 50% of patients.
 
@@ -342,7 +336,7 @@ Taper prednisone gradually over months; therapy averages 2 years. Relapses occur
 - **40 to 20 mg/day:** reduce by 5 mg every 2 to 4 weeks to 20 mg.
 - **20 to 10 mg/day:** reduce by 2.5 mg every 2 to 4 weeks to 10 mg. Below 10 mg, reduce by 1 mg every 2 to 4 weeks.
 
-Combine ESR with symptoms when monitoring, as a persistent asymptomatic ESR rise can reflect silent aortitis or occult infection. Start **tocilizumab** early in new-onset GCA at increased risk of glucocorticoid toxicity, relapse, or prolonged therapy, and in relapse. Methotrexate may offer a modest steroid-sparing benefit, though steroid side effects are not reduced, whereas infliximab is ineffective.
+Combine ESR with symptoms when monitoring, as a persistent asymptomatic ESR rise can reflect silent aortitis or occult infection; under tocilizumab, ESR and CRP turn normal and no longer show a flare or infection<span class="study-source-link"> (Harrison 22e, p. 2902, 2025)</span>. Start **tocilizumab** early in new-onset GCA at increased risk of glucocorticoid toxicity, relapse, or prolonged therapy, and in relapse; upadacitinib 15 mg once daily is another option<span class="study-source-link"> (EULAR, 2025)</span>. Methotrexate may offer a modest steroid-sparing benefit, though steroid side effects are not reduced, whereas infliximab is ineffective.
 
 Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis jirovecii* pneumonia (PJP) prophylaxis at prednisone 20 mg/day or higher. Monitor for aortic aneurysms, as life expectancy otherwise matches peers without severe aortitis.
 
@@ -356,9 +350,7 @@ no: Give oral prednisone 1 mg/kg (40 to 60 mg/day) as a single morning dose for 
 Obtain temporal artery biopsy (minimum 1 cm, preferably >2 cm). Perform ideally within 1 week. An initial negative biopsy (up to one-third) does not exclude GCA when other findings fit. -> Taper slowly over an average of 2 years. Add early tocilizumab for relapse or high toxicity risk, start bone protection in all, and consider PJP prophylaxis at daily prednisone 20 mg or higher [pp. 1604–1606]
 ```
 
-> Current practice (not the book): The 2025 EULAR guidelines advise referral within 24 hours and immediate glucocorticoids. Selected GCA receives tocilizumab or upadacitinib 15 mg/day; interleukin-6 blockade normalizes CRP and ESR, masking flares.
-
-> Current practice (not the book): Hazzard notes that low-dose aspirin reduced cranial ischemic events. However, the 2021 ACR/Vasculitis Foundation guideline conditionally recommends aspirin only for critical or flow-limiting vertebral or carotid stenosis.
+> Current practice (not the book): Exam: low-dose aspirin lowers cranial ischemic events. Now: its benefit is unclear in most patients; add it for critical or flow-limiting narrowing of a vertebral or carotid artery. <span class="study-source-link">— ACR, 2021; EULAR, 2025</span>
 
 Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lowers the likelihood of giant cell arteritis.
 
@@ -443,9 +435,9 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d9237aba5608ead24fbab02e"><span>December 2021 Q35</span> Polymyalgia rheumatica laboratory profile and negative ANA/RF</a> <a class="study-source-link" href="?chapter=100#p1601" aria-label="related reading, p1601">p1601</a></p>
 
-<details class="study-self-check" data-check-key="100s:recall-4"><summary>How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?</summary>
+<details class="study-self-check" data-check-key="100s:recall-4"><summary>How do the timing and the starting dose of glucocorticoids differ between suspected PMR and suspected GCA?</summary>
 
-<strong>Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed in most (15–25 mg/day)</strong>; add an IL-6 receptor inhibitor (PMR, GCA) or upadacitinib (GCA). Hazzard itself gives PMR 12.5–25 mg/day and GCA 1 mg/kg. (<a href="?chapter=100#p1601">pp. 1601, 1605</a>)
+<strong>Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened</strong>. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. (<a href="?chapter=100#p1601">pp. 1601, 1605</a>)
 
 </details>
 

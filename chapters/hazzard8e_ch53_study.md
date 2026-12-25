@@ -101,9 +101,7 @@ Hemiarthroplasty replaces only the femoral head, whereas **total hip arthroplast
 | Unstable intertrochanteric or reverse-oblique | Intramedullary (cephalomedullary) nail | Better postoperative walking than a sliding hip screw in some trials |
 | Subtrochanteric (within 5 cm below lesser trochanter) | Intramedullary nail | Fewer complications than an extramedullary device in one trial |
 
-> Current practice (not the book): In HEALTH (1,495 patients), THA gave clinically unimportant 24-month functional gain over hemiarthroplasty. Reoperations were similar (7.9% vs 8.3%), with more instability (4.7% vs 2.4%) — HEALTH Investigators, N Engl J Med, 2019.
-
-> Current practice (not the book): Guidelines recommend **cemented femoral stems** and consider unipolar or bipolar hemiarthroplasty equally beneficial. They favor cephalomedullary nails for unstable intertrochanteric, reverse-obliquity, and subtrochanteric fractures — American Academy of Orthopaedic Surgeons (AAOS) hip fracture guideline, 2021.
+For arthroplasty after a femoral-neck fracture, a cemented stem is recommended<span class="study-source-link"> (AAOS, 2021)</span>.
 
 **Occult fracture evaluation and surgical repair flow**
 
@@ -175,9 +173,7 @@ Geriatricians weigh baseline function, cognition, comorbidities, and patient goa
 
 Among patients too ill for surgery, bed rest carried 3.8 times the odds of death at 30 days compared with early mobilization (73% died with bed rest). Even when surgery is impossible, early mobilization lowers death rates compared with bed rest.
 
-Aim to operate within **48 hours** when feasible. Surgery within 24 hours of admission is linked to lower mortality in observational studies. Medical instability can both delay surgery and raise mortality, so timing alone is unproven.
-
-> Current practice (not the book): Hip Fracture Accelerated Surgical Treatment and Care Track (HIP ATTACK) tested 6-hour surgery. Versus 24 hours, 90-day mortality and complications were unchanged. Guidelines link repair within **24 to 48 hours** of admission with better outcomes and advise against routine preoperative traction — HIP ATTACK, Lancet, 2020; AAOS hip fracture guideline, 2021.
+Aim to operate within **48 hours** when feasible. Surgery within 24 hours of admission is linked to lower mortality in observational studies. Medical instability can both delay surgery and raise mortality, so timing alone is unproven. Accelerated surgery, within hours of the diagnosis, does not lower mortality or major complications<span class="study-source-link"> (HIP ATTACK, 2020)</span>. Do not use traction routinely before surgery, and give tranexamic acid to reduce blood loss and transfusion<span class="study-source-link"> (AAOS, 2021)</span>.
 
 ### Orthogeriatric comanagement and preoperative preparation
 
@@ -189,15 +185,11 @@ Orthogeriatric care follows three main hospital models. Programs coordinate acut
 - Geriatric ward with orthopedic consultation
 - Integrated orthogeriatric unit
 
-Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. In some trials, interdisciplinary care also improved mobility, activities of daily living (ADLs), and quality of life. However, one geriatric-ward trial improved 4-month mobility without lowering in-hospital delirium.
-
-> Current practice (not the book): Comprehensive geriatric assessment (CGA) reduces discharge to higher care levels. It likely lowers mortality and hospital stay. Guidelines strongly recommend interdisciplinary care programs — Eamer, Cochrane, 2018; AAOS hip fracture guideline, 2021.
+Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. In some trials, interdisciplinary care also improved mobility, activities of daily living (ADLs), and quality of life. However, one geriatric-ward trial improved 4-month mobility without lowering in-hospital delirium. Comprehensive geriatric assessment also reduces discharge to a higher level of care<span class="study-source-link"> (Cochrane, 2018)</span>.
 
 ### Anesthesia, regional nerve block, and anticoagulants
 
 No mortality difference exists between general and spinal anesthesia. A preoperative regional nerve block substantially eases hip fracture pain and may avoid an indwelling urinary catheter. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
-
-> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. For neuraxial block on apixaban at the atrial fibrillation dose, ASRA suggests stopping it at least 72 hours beforehand (Kopp et al.).
 
 **Trials comparing spinal versus general anesthesia in hip fracture**
 
@@ -234,18 +226,16 @@ Vigilant surveillance catches lethal complications early after surgery. Subtle d
 | Postoperative target | Preventive or monitoring action |
 |---|---|
 | Lethal pulmonary events | Deep breathing exercises (with or without incentive spirometer) and early mobility |
-| Deep venous thrombosis (DVT) | Pharmacologic and physical prophylaxis alongside early mobilization |
+| Deep venous thrombosis (DVT) | Pharmacologic and physical prophylaxis alongside early mobilization; start low-molecular-weight heparin 6 to 12 hours after surgery unless bleeding risk outweighs thrombosis risk<span class="study-source-link"> (NICE, 2018)</span> |
 | Geriatric ward safety | Reduce polypharmacy, protect skin integrity, and maximize sensory input |
 
-> Current practice (not the book): In asymptomatic postoperative patients, use a transfusion threshold no higher than **8 g/dL** (80 g/L). Guidelines also strongly recommend tranexamic acid to limit blood loss and transfusion — AAOS hip fracture guideline, 2021.
+> Current practice (not the book): Exam: after major surgery, transfuse for symptoms and possibly below 7 g/dL. Now: after hip fracture surgery the threshold is 8 g/dL, even without symptoms. <span class="study-source-link">— AAOS, 2021; AABB, 2023</span>
 
 ### Falls evaluation and osteoporosis treatment
 
 Take a careful history of both the fracture fall and prior falls. Address modifiable hazards before discharge. Coordinate bone-health follow-up with the patient, family, and outpatient clinicians. Fracture liaison services such as Capture the Fracture help align multidisciplinary follow-up.
 
-When antiresorptive therapy is planned, **replete vitamin D** before starting a bisphosphonate. Check serum vitamin D during the acute admission if unmeasured recently.
-
-> Current practice (not the book): In HORIZON-RFT, yearly intravenous zoledronic acid **5 mg**, first given within 90 days of repair with calcium and vitamin D, reduced new clinical fractures by 35% and deaths by 28%, with no adverse effect on fracture healing — HORIZON-RFT, N Engl J Med, 2007.
+Check serum vitamin D during the acute admission if unmeasured recently, and when antiresorptive therapy is planned, **replete vitamin D** before starting a bisphosphonate. Zoledronic acid 5 mg intravenously once a year after a hip fracture lowers new fractures and deaths<span class="study-source-link"> (Lyles et al., 2007)</span>. Give the first infusion within 90 days of the repair<span class="study-source-link"> (Lyles et al., 2007)</span>.
 
 **Postoperative mobilization, surveillance, and prevention flow**
 
@@ -365,8 +355,6 @@ Immobility complications persist despite daily therapy and require active preven
 - **Venous thromboembolism (VTE) prophylaxis:** Continue prophylaxis for **21 to 31 days** after surgery, counted from the operation date. Document the agent, stop date, and bleeding risk at every transfer.
 - **Pressure ulcers:** Hazzard cites an incidence rate of about 5% for stage II or greater ulcers within 21 days of fracture. In one cohort examined on alternate days, 36.1% (roughly one-third) developed a new stage 2 or higher ulcer by day 32, at the highest rate during the acute hospital stay.
 - **Constipation and comorbidities:** Start a proactive bowel regimen for narcotic constipation, and monitor nutrition and mood. Over 75% had at least four chronic conditions before the fracture; keep managing them.
-
-> Current practice (not the book): Offer 1-month VTE prophylaxis after fragility hip fracture when thrombosis risk exceeds bleeding risk. Start **low-molecular-weight heparin (LMWH)** at 6 to 12 hours or, if bleeding risk is low, fondaparinux at 6 hours postoperatively — NICE NG89, 2018.
 
 ### Prognosis counseling and long-term follow-up
 

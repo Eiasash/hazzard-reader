@@ -230,6 +230,17 @@ Acute herpes zoster pain requires the use of standardized pain measures, schedul
 
 *TABLE 107-1 ■ ANTIVIRAL TREATMENT OF HERPES ZOSTER IN IMMUNOCOMPETENT AND IMMUNOCOMPROMISED PERSONS*
 
+| IMMUNE STATUS | TREATMENT |
+|---|---|
+| **Immunocompetent** | |
+| Age ≥ 50 years, and patients of any age with cranial nerve involvement (eg, ophthalmic zoster) | Famciclovir 500 mg PO every 8 hours for 7 days or<br>Valacyclovir 1 g PO every 8 hours for 7 days or<br>Acyclovir 800 mg PO five times a day for 7 days<sup>a</sup> |
+| **Immunocompromised** | |
+| Mild compromise | Famciclovir 500 mg PO every 8 hours for 7–10 days or<br>Valacyclovir 1 g PO every 8 hours for 7–10 days or<br>Acyclovir 800 mg PO five times a day for 7–10 days<sup>a</sup> |
+| Severe compromise | Acyclovir 10mg/kg every 8 hours for 7–10 days<sup>a</sup> |
+| Acyclovir resistant | Foscarnt 40 mg/kg IV every 8 hours until healed |
+
+<sup>a</sup>Adjust acyclovir dosing for renal function.
+
 > **[sic]** Table 107-1 prints “Foscarnt” instead of “Foscarnet” in the acyclovir-resistant row and omits the route (“IV”) for the weight-based acyclovir 10 mg/kg every 8 hours regimen in the severe-compromise row (Harrison 22e, pp1486, 1507; acyclovir sodium injection label: 10 mg/kg infused over 1 hour every 8 hours).
 
 <a id="p1728"></a>**[p. 1728]**
@@ -287,6 +298,29 @@ Given that frailty is strongly associated with adverse health outcomes, investig
 ![Table 107-2](hazzard8e_ch107_table-107-2_p1729.webp)
 
 *TABLE 107-2 ■ RZV LOCAL AND GENERAL ADVERSE EVENTS (%) BY AGE<sup>a</sup>*
+
+| EVENT | 50–59 YEARS | 60–69 YEARS | ≥ 70 YEARS |
+|---|---|---|---|
+| Injection site reaction, pain | 89 | 83 | 69 |
+| Grade 3<sup>b</sup> | 10 | 6.9 | 4.0 |
+| Myalgia | 57 | 49 | 35 |
+| Grade 3 | 8.9 | 5.3 | 2.8 |
+| Fatigue | 57 | 46 | 37 |
+| Grade 3 | 8.5 | 5.0 | 3.5 |
+| Headache | 51 | 40 | 29 |
+| Grade 3 | 6.0 | 3.7 | 1.5 |
+| Shivering | 36 | 30 | 20 |
+| Grade 3 | 6.8 | 4.5 | 2.2 |
+| Fever | 28 | 24 | 14 |
+| Grade 3 | 0.4 | 0.5 | 0.1 |
+
+<sup>a</sup>Reactogenicity subgroup within 7 days after vaccination, vaccine *n* = 4884.
+
+<sup>b</sup>Grade 3—prevented normal activity.
+
+*Data from the US Food and Drug Administration.*
+
+https://www.fda.gov/downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.
 
 RZV VE, immunogenicity, reactogenicity, and safety. In secondary analyses of ZOE-50 and ZOE-70 studies, a baseline frailty index (FI) was created retrospectively following previously validated methods using preexisting comorbidities and patient reported outcomes. Participants were categorized as nonfrail (FI ≤ 0.08), prefrail (FI = 0.08–0.25), or frail (FI ≥ 0.25) for stratified analyses. RZV VE against HZ was consistently above 90% for all frailty categories (nonfrail: 96% [95% CI: 91.6–98.2], prefrail: 90% [84.4–94.4], frail: 90% [75.4–97.0]). The RZV group demonstrated robust antibody responses postdose 2 across frailty categories. In the RZV group, the percentage of participants reporting postvaccination reactions decreased with increasing frailty.
 

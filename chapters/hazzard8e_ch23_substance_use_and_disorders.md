@@ -60,6 +60,22 @@ amount of cannabis use considered at-risk among adults is not clear in light of 
 
 *TABLE 23-1 ■ DIAGNOSTIC AND STATISTICAL MANUAL OF MENTAL DISORDERS 5TH EDITION (DSM-5) CRITERIA FOR SUBSTANCE USE DISORDERS (SUD) WITH CONSIDERATION FOR OLDER ADULTS*
 
+| *DSM-5* CRITERIA FOR SUD<sup>a</sup> | CONSIDERATION FOR OLDER ADULTS |
+|---|---|
+| A substance is often taken in larger amounts or over a longer period than was intended. | Cognitive impairment can prevent adequate self-monitoring. Substances themselves may more greatly impair cognition among older adults than younger adults. |
+| There is a persistent desire or unsuccessful efforts to cut down or control substance use. | It is the same as the general adult population. |
+| A great deal of time is spent in activities necessary to obtain the substance, use the substance, or recover from its effects. | Consequences from substance use can occur from using relatively small amounts. |
+| There is craving or a strong desire to use the substance. | It is the same as the general adult population. Older adults with entrenched habits may not recognize cravings in the same way as the general adult population. |
+| There is recurrent substance use resulting in a failure to fulfill major role obligations at work, school, or at home. | Role obligations may not exist for older adults in the same way as for younger adults because of life-stage transitions, such as retirement. The role obligations more common in late life are caregiving for an ill spouse or family member, such as a grandchild. |
+| There is continued substance use despite having persistent or recurrent social or interpersonal problems caused or exacerbated by the effects of the substance. | Older adults may not realize the problems they experience are from substance use. |
+| Important social, occupational, or recreational activities are given up or reduced because of substance use. | Older adults may engage in fewer activities regardless of substance use, making it difficult to detect. |
+| There is recurrent substance use in situations in which it is physically hazardous. | Older adults may not identify or understand that their use is hazardous, especially when using substances in smaller amounts. |
+| Substance use is continued despite knowledge of having a persistent or recurrent physical or psychological problem that is likely to have been caused or exacerbated by the substance. | Older adults may not realize the problems they experience are from substance use. |
+| Tolerance is developed, as defined by either of the following:<br>1. A need for markedly increased amounts of the substance to achieve intoxication or the desired effect<br>2. A markedly diminished effect with continued use of the same amount of the substance | Because of the increased sensitivity to substances as they age, older adults will seem to have lowered rather than increase in tolerance. |
+| Withdrawal, as manifested by either of the following:<br>1. The characteristic withdrawal syndrome for the substance<br>2. The substance or a close relative is taken to relieve or avoid withdrawal symptoms | Withdrawal symptoms can manifest in ways that are more “subtle and protracted.” Late-onset substance users may not develop physiologic dependence; or nonproblematic users of medications, such as benzodiazepines, may develop physiologic dependence. |
+
+*Data from Barry KL, Blow FC, Oslin DW. Substance abuse in older adults: review and recommendations for education and practice in medical settings. Subst Abus. 2002;23(Suppl 3): 105–131 and American Psychiatric Association. Diagnostic and Statistical Manual of Mental Disorders. 5th ed. Arlington (VA): American Psychiatric Publishing; 2013.*
+
 <sup>a</sup>SUD is defined as a medical disorder in which two or more of the aforementioned listed symptoms are occurring in the last 12 months. The severity of the SUD diagnosis is defined by the number of the criteria met: mild 2–3, moderate 4–5, and severe 6 or more.
 
 <p data-content-block="how-to-read"><strong>How to read the DSM-5 criteria for substance use disorder in older adults</strong></p>
@@ -96,6 +112,31 @@ The data on risk factors for unhealthy substance use in later life are most robu
 
 *TABLE 23-2 ■ FACTORS ASSOCIATED WITH UNHEALTHY SUBSTANCE USE AND SUBSTANCE USE DISORDERS*
 
+| |
+|---|
+| **Demographics** |
+| Younger age |
+| Male sex (alcohol, tobacco, cannabis) |
+| Female sex (prescription medications) |
+| Caucasian race (alcohol) |
+| **Social Factors** |
+| Being single, divorced, separated |
+| High socioeconomic status |
+| Having a social network of substance users |
+| Transitions in living arrangement |
+| Retirement |
+| Bereavement |
+| **Health-Related Factors** |
+| Physical and/or psychiatric comorbidity |
+| Chronic pain |
+| Multiple prescription drugs |
+| Insomnia |
+| Cognitive impairment |
+| Avoidance coping style (eg, drinking to cope with stressful events) |
+| History of unhealthy substance use |
+| Loneliness |
+| Boredom |
+
 Late-life transitions and events may also increase an older adult’s vulnerability to unhealthy substance use. Loss in many forms is associated with unhealthy substance use among older adults. Loss can take the form of bereavement, living arrangement transitions, declining overall health, and loss of function. Caregiving for a chronically or terminally ill loved one may increase the stress and subsequent vulnerability to unhealthy substance use. Preretirement job satisfaction, involuntary retirement, and workplace stress can negatively impact how the older adult copes with retirement and has been shown to increase alcohol use in general and drinking problems.
 
 ### Health-Related Factors
@@ -115,6 +156,36 @@ Aging affects drug and alcohol metabolism and distribution in the body. The live
 ![Table 23-3](hazzard8e_ch23_table-23-3_p321.webp)
 
 *TABLE 23-3 ■ UNIQUE VULNERABILITIES TO HARMS OF SUBSTANCE USE*
+
+| |
+|---|
+| **Physiological and Biological Changes** |
+| Increased permeability of the blood-brain barrier |
+| Diminished liver function |
+| Reduction in renal function |
+| Decreases in total body water |
+| Increase in total body fat |
+| Less lean muscle mass |
+| **Chronic conditions and symptoms**<sup>a</sup> |
+| Cardiovascular disease |
+| Chronic obstructive lung disease |
+| Gout |
+| Liver disease |
+| Gastroesophageal diseases |
+| Cognitive impairment |
+| Mood disorders |
+| Insomnia |
+| Gait impairment |
+| **Medications**<sup>a</sup> |
+| Antihypertensive agents |
+| Antiplatelets |
+| Blood thinners (eg, warfarin) |
+| Central nervous system (CNS) depressants |
+| Nonsteroidal anti-inflammatory drugs |
+| Serotonin reuptake inhibitors |
+| **Improper Use of Medications** |
+| Multiple prescribers |
+| Medication errors–intentional and unintentional |
 
 <sup>a</sup>Partial list.
 
@@ -213,6 +284,17 @@ While studies focused on older adults with opioid use disorder are limited, a la
 ![Table 23-4](hazzard8e_ch23_table-23-4_p325.webp)
 
 *TABLE 23-4 ■ FDA-APPROVED MEDICATIONS TO TREAT ALCOHOL USE DISORDER (AUD) AND OPIOID USE DISORDER (OUD)*
+
+| MEDICATION (TYPICAL DOSAGE) | MECHANISM | PRECAUTIONS / SIDE EFFECTS | NOTES |
+|---|---|---|---|
+| **MEDICATIONS TO TREAT AUD** | | | |
+| **Naltrexone**<br>Oral: 50–100 mg daily<br>IM: 380 mg gluteal injection monthly | Opioid antagonist; reduces reward in response to alcohol use. | Precipitates severe opioid withdrawal if concurrently taking opioids and therefore must be opioid-free 7–10 d.<br>Hepatotoxicity at supratherapeutic doses. Avoid in patients with decompensated cirrhosis, acute hepatitis, or liver failure; use with caution with hepatitis, compensated cirrhosis.<br>Nausea, vomiting, headache, fatigue, and somnolence. Injection site reactions. | Contraindicated with concurrent opioid use.<br>Can be useful for patients with concurrent opioid-use disorder. |
+| **Acamprosate**<br>666 mg oral three times a day<br>If creatinine clearance (CrCl) 30–50 mL/min: 333 mg three times a day | Mechanism unknown, but may antagonize glutamate-mediated neuronal hyperexcitability and reduce prolonged withdrawal symptoms. | Nausea, vomiting, diarrhea, myalgia, rash, dizziness.<br>Evaluate renal function: reduce for CrCl 30–50 mL/min, avoid CrCl < 30 mL/min. | Can be used in patients with alcohol-related liver disease.<br>Can be combined with naltrexone.<br>Medication adherence may be challenging. |
+| **Disulfiram**<br>250 mg oral daily<br>(range 125–500 mg) | Aldehyde dehydrogenase inhibition results in acetaldehyde accumulation with alcohol use, which can cause flushing, nausea, dizziness, and tachycardia if patient uses alcohol. | Potential for many drug-drug interactions. Patient must be abstinent at least 12 h before medication administration.<br>Disulfiram-alcohol reaction, hepatotoxicity, drowsiness, rash.<br>Avoid in patients with hepatic impairment or cardiovascular disease. | Must never be administered to a patient when they are in a state of alcohol intoxication or without their full knowledge.<br>Most appropriate for patients with strong motivation to be abstinent without many chronic diseases and with support to promote medication adherence. |
+| **MEDICATIONS TO TREAT OUD** | | | |
+| **Methadone** | Full, long-acting opioid agonist. | Sedation, prolongation of the QTc interval, nausea, constipation, weight gain, edema, amenorrhea, decreased bone density, decreased libido.<br>Risk for respiratory depression and overdose.<br>Potential for drug interactions with inducers or inhibitors of P-450 system. | Schedule II medication.<br>For outpatient addiction treatment, only available through state-licensed opioid treatment programs. |
+| **Buprenorphine-Naloxone**<br>Start 4 mg/1 mg of sublingual buprenorphine/naloxone, total of 8 mg/2 mg in first day.<br>Typical maintenance dose between 16 and 24 mg daily. | Partial opioid agonist.<br>Most common formulation includes naloxone, which discourages injection. | Constipation, dizziness, nausea and vomiting, headache.<br>Hepatotoxicity is rare, but monitoring of liver enzymes is recommended.<br>Rarely associated with overdose given ceiling effect as a partial agonist, usually in combination with other sedating drugs (ie, benzodiazepines). | Schedule III medication. Providers currently need DEA “X-waiver” to prescribe.<br>FDA approved for pain. |
+| **Naltrexone**<br>IM: 380 mg gluteal injection monthly | Opioid antagonist; reduces reward in response to alcohol use. | Precipitates severe opioid withdrawal if concurrently taking opioids and therefore must be opioid-free 7–10 days.<br>Hepatotoxicity at supratherapeutic doses. Avoid in patients with decompensated cirrhosis, acute hepatitis, or liver failure; use with caution with hepatitis, compensated cirrhosis.<br>Nausea, vomiting, headache, fatigue, and somnolence. Injection site reactions. | Can be useful for patients with concurrent alcohol use disorder.<br>Limited clinical trial data. |
 
 > **[sic]** Three errors in Table 23-4: (1) **Acamprosate:** the FDA label contraindicates acamprosate at creatinine clearance `≤30 mL/min` (reduced dose 333 mg three times daily applies to `>30–50 mL/min`), whereas the table prints `30–50 mL/min` and a strict `<30 mL/min` sign ([DailyMed Acamprosate label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=91769a96-3182-4e38-90c3-b22c1beae398)); (2) **Buprenorphine–Naloxone:** the Notes column states "FDA approved for pain," whereas buprenorphine–naloxone combination products are FDA-approved only for opioid dependence (OUD)—only single-ingredient buprenorphine formulations carry pain indications—and the combination is not recommended in severe hepatic impairment (FDA Suboxone prescribing information); (3) **Naltrexone (OUD row):** the Mechanism cell erroneously repeats "reduces reward in response to alcohol use" (copy-pasted from the AUD row) rather than blocking opioid receptors and opioid euphoria.
 

@@ -16,9 +16,7 @@ Barriers extend beyond formal trial eligibility. A Cancer and Aging Research Gro
 - social determinants of health
 - caregiver burden
 
-An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion.
-
-> Current practice (not the book): the book weighs comorbidity, function and support; current guidance asks for a formal geriatric assessment at age 65 or older before any systemic cancer treatment, with care guided by the deficits found — ASCO geriatric oncology guideline. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
+An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion. In every patient aged 65 or older who receives systemic treatment, do a geriatric assessment and let the deficits found guide care<span class="study-source-link"> (ASCO, 2023)</span>. Cover function, comorbidity, falls, depression, cognition and nutrition, and estimate chemotherapy toxicity with the CARG score or the Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH)<span class="study-source-link"> (ASCO, 2018)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; ASCO geriatric oncology guideline (Mohile et al., JCO 2018; updated Dale et al., JCO 2023); CARG (Hurria et al., JCO 2011); CRASH (Extermann et al., Cancer 2012)</p>
 
@@ -85,7 +83,7 @@ yes: Reasonable to discontinue routine screening, reserve workup for symptoms (p
 no: Individualize screening modality, note sigmoidoscopy misses proximal tumors more common in older adults (p. 1439)
 ```
 
-> Current practice (not the book): Israel’s Ministry of Health recommends annual fecal occult blood testing for average-risk adults aged 50–75. A positive test requires colonoscopy.
+> Current practice (not the book): Exam: screen from age 50, by colonoscopy every 10 years or sigmoidoscopy every 5 years. Now: Israel screens from age 50 to 75, by annual fecal occult blood test, with colonoscopy if positive. <span class="study-source-link">— Ministry of Health, September 2026</span>
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a>; Harrison 22e p. 653; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel Ministry of Health, periodic checkups, 23.09.2026</a></p>
 
@@ -105,15 +103,13 @@ Patients aged 70–75 kept fluoropyrimidine benefit without oxaliplatin gain, de
 
 Adults aged 75 or older with resected stage III colon cancer receive adjuvant chemotherapy less often, and stop it early more often. However, seven pooled trials (3,351 patients) showed **equal chemotherapy benefit** across ages, so modest toxicity should not preclude care.
 
-The International Duration Evaluation of Adjuvant therapy (IDEA) compared 3 versus 6 months of oxaliplatin-based therapy. Five-year overall survival was **82.4%** versus 82.8%. Age-specific results were unavailable, and many clinicians still favor 6 months for T4 or N2 disease.
-
-> Current practice (not the book): the final IDEA report did not formally prove noninferiority overall (5-year survival 82.4% vs 82.8%). However, it supported 3 months of capecitabine with oxaliplatin (CAPOX) for most stage III colon cancers — André et al., Lancet Oncol (IDEA).
+The International Duration Evaluation of Adjuvant therapy (IDEA) compared 3 versus 6 months of oxaliplatin-based therapy. Five-year overall survival was **82.4%** versus 82.8%. Age-specific results were unavailable, and many clinicians still favor 6 months for T4 or N2 disease. For most stage III colon cancers, 3 months of capecitabine with oxaliplatin (CAPOX) is enough<span class="study-source-link"> (Lancet Oncol, 2020)</span>.
 
 ### Rectal cancer and post-resection surveillance
 
-Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. In PRODIGE23, total neoadjuvant chemotherapy improved disease-free survival (hazard ratio 0.69) and metastasis-free survival (hazard ratio 0.64). It also raised pathologic complete response to **27.5%** versus 11.7%. In RAPIDO, short-course 5 × 5 gray (Gy) radiation before chemotherapy reduced distant metastases, though older adults remain underrepresented.
+Rectal cancer carries higher pelvic recurrence risk, which perioperative chemoradiation reduces. In PRODIGE23, total neoadjuvant chemotherapy improved disease-free survival (hazard ratio 0.69) and metastasis-free survival (hazard ratio 0.64), and raised pathologic complete response to **27.5%** versus 11.7%. After a complete clinical response to total preoperative therapy, close surveillance without surgery can be considered<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>. In RAPIDO, short-course 5 × 5 gray (Gy) radiation before chemotherapy reduced distant metastases, though older adults remain underrepresented. In average-risk stage II or III disease, preoperative fluoropyrimidine with oxaliplatin can replace chemoradiation<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>.
 
-> Current practice (not the book): treat stage II–III rectal cancer preoperatively (surgical resection alone is standard for early-stage/stage I MSS rectal cancer). Selected average-risk stage II–III tumors may receive chemotherapy alone; complete clinical responders may avoid surgery. Mismatch-repair-deficient tumors can be cured with programmed death-1 (PD-1) blockade.
+> Current practice (not the book): Exam: resect rectal cancer, with chemoradiation before or after surgery if T3–T4 or node-positive. Now: treat before surgery; a mismatch-repair-deficient (MSI-high) tumor can be cured by a programmed death-1 (PD-1) inhibitor without surgery. <span class="study-source-link">— Harrison 22e, pp. 657–658, 2025</span>
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Add CT every 6 to 12 months for 3 years, though older adults less often receive timely endoscopy.
 
@@ -141,7 +137,7 @@ Resecting an asymptomatic primary tumor with unresectable metastases does not im
 | **Bevacizumab** | Improves progression-free and overall survival | Raises arterial thrombosis at ≥65 (**7.1%** vs **2.3%**; **17.9%** if prior thrombosis) |
 | **Pembrolizumab (KEYNOTE-177)** | First-line high microsatellite instability (MSI-H) or mismatch-repair-deficient (dMMR) CRC: median progression-free **16.5 vs 8.2 months** (**48% vs 19%** at 2 years) | Fewer grade ≥3 adverse events than chemotherapy (**22% vs 66%**) |
 
-Avoid anti-epidermal growth factor receptor (EGFR) antibodies (cetuximab or panitumumab) when *KRAS* codon 12 or 13 is mutated. In third-line human epidermal growth factor receptor 2 (HER2) 3+ tumors, trastuzumab deruxtecan reached a **45.3%** response rate. Regorafenib gave modest survival gains, so match each option to treatment goals and daily function.
+Avoid anti-epidermal growth factor receptor (EGFR) antibodies (cetuximab or panitumumab) when *KRAS* codon 12 or 13 is mutated. In third-line human epidermal growth factor receptor 2 (HER2) 3+ tumors, trastuzumab deruxtecan reached a **45.3%** response rate, and regorafenib gave modest survival gains, so match each option to treatment goals and daily function. For previously treated *BRAF* V600E disease, use encorafenib with cetuximab<span class="study-source-link"> (ASCO, 2023)</span>.
 
 ```chart
 type: bar
@@ -151,7 +147,7 @@ Chemotherapy plus bevacizumab | 7.1% | p. 1444
 Chemotherapy plus bevacizumab with prior thrombosis | 17.9% | p. 1444
 ```
 
-> Current practice (not the book): test metastatic CRC for RAS, BRAF V600E, and mismatch-repair status. Anti-EGFR therapy fits only left-sided RAS/RAF-wild-type tumors, and encorafenib–cetuximab treats BRAF V600E disease. Later options include trifluridine–tipiracil, regorafenib, and fruquintinib — ASCO mCRC guideline; Harrison.
+> Current practice (not the book): Exam: withhold anti-EGFR antibodies if *KRAS* codon 12 or 13 is mutated. Now: give them only for left-sided tumors without a *RAS* or *BRAF* mutation. <span class="study-source-link">— ASCO, 2023; Harrison 22e, p. 658, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e p. 658; Morris et al., JCO 2023 (ASCO mCRC guideline); Kanemitsu et al. JCO 2021 (JCOG1007) and Rahbari et al. JCO 2024 (SYNCHRONOUS and CCRe-IV), primary-tumor resection; André et al. NEJM 2020 (KEYNOTE-177)</p>
 
@@ -167,7 +163,7 @@ Resection is the only potentially curative therapy for pancreatic cancer. In 138
 
 After resection, gemcitabine plus capecitabine beat gemcitabine alone in ESPAC-4 (median survival 28.0 vs 25.5 months). Modified FOLFIRINOX (folinic acid, 5-fluorouracil, irinotecan, and oxaliplatin) improved survival over gemcitabine (**54.4 vs 35.0 months**) in another trial. Do not rank medians across different trials head to head.
 
-In metastatic disease, FOLFIRINOX carries risks of febrile neutropenia, diarrhea, and sensory neuropathy. Nab-paclitaxel plus **gemcitabine** beats gemcitabine alone for response and survival, causing peripheral neuropathy and cytopenias.
+In metastatic disease, FOLFIRINOX carries risks of febrile neutropenia, diarrhea, and sensory neuropathy; NALIRIFOX, the same combination with liposomal irinotecan, is another first-line option<span class="study-source-link"> (Harrison 22e, p. 674, 2025)</span>. Nab-paclitaxel plus **gemcitabine** beats gemcitabine alone for response and survival, causing peripheral neuropathy and cytopenias.
 
 POLO tested maintenance olaparib (**300 mg twice daily**) in germline *BRCA*-mutated disease controlled at least 16 weeks on platinum. Olaparib improved progression-free survival (7.4 vs 3.8 months) without significant interim overall survival gain (18.9 vs 18.1 months). Final overall survival was also neutral at 19.0 versus 19.2 months (hazard ratio 0.83, P = 0.35).
 
@@ -181,7 +177,7 @@ yes: Surgical resection for cure, followed by adjuvant gemcitabine plus capecita
 no: Systemic therapy by fitness (FOLFIRINOX, nab-paclitaxel plus gemcitabine, or gemcitabine alone), consider maintenance olaparib if germline BRCA-mutated after platinum (p. 1446)
 ```
 
-> Current practice (not the book): neoadjuvant therapy is standard for borderline resectable or locally advanced pancreatic cancer. NALIRIFOX (liposomal irinotecan, fluorouracil, leucovorin, oxaliplatin) adds a first-line metastatic option (11.1 vs 9.2 months overall survival) — Wainberg et al., Lancet; Harrison.
+> Current practice (not the book): Exam: chemotherapy before surgery is a potential option in borderline resectable or locally advanced pancreatic cancer. Now: it is the standard approach. <span class="study-source-link">— Harrison 22e, p. 674, 2025</span>
 
 ### Supportive and palliative care
 
@@ -205,9 +201,9 @@ In an unplanned post hoc CRITICS age analysis, preoperative chemotherapy caused 
 
 In advanced gastric cancer, check renal function before platinum therapy and assess home support. A pooled analysis studied 257 adults aged 70 or older. Subgroups were 70–74 (160 patients), 75–79 (78 patients), and 80 or older (19 patients). Age did not predict survival, response, or **severe toxicity**.
 
-In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months in ToGA). Ramucirumab alone or with paclitaxel is also active, though age-specific data were limited.
+In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months in ToGA). Ramucirumab alone or with paclitaxel is also active, though age-specific data were limited. In HER2-negative disease, nivolumab can be added to first-line chemotherapy, above all when programmed death-ligand 1 (PD-L1) expression is high<span class="study-source-link"> (Harrison 22e, p. 649, 2025)</span>.
 
-> Current practice (not the book): preoperative FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel) treats fit localized gastric cancer. Advanced HER2-negative disease adds nivolumab (especially if programmed death-ligand 1 [PD-L1] score >5). HER2-positive disease adds trastuzumab with or without pembrolizumab.
+> Current practice (not the book): Exam: older adults are unlikely to benefit from FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel). Now: FLOT before surgery may be chosen for very fit patients with localized gastric cancer. <span class="study-source-link">— Harrison 22e, p. 649, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a></p>
 
@@ -219,7 +215,7 @@ Primary liver cancer is the second leading cause of cancer death worldwide. Cura
 - intermediate multinodular tumors (stage B): transarterial chemoembolization (TACE)
 - advanced disease (stage C): systemic therapy
 
-Both hepatic reserve and tumor extent shape treatment. In one European resection series, cirrhotic adults over 70 had lower morbidity (23.4% vs 42.4%) and liver failure (1.6% vs 12.9%) than younger patients, with similar 5-year survival. In a smaller study, older adults were frailer and had higher mortality (8% vs 2%) but similar 5-year survival. **Geriatric 8 (G8) frailty screening** predicted postoperative complications.
+Both hepatic reserve and tumor extent shape treatment; give no systemic therapy before or after resection or ablation<span class="study-source-link"> (AASLD, 2025)</span>. In one European resection series, cirrhotic adults over 70 had lower morbidity (23.4% vs 42.4%) and liver failure (1.6% vs 12.9%) than younger patients, with similar 5-year survival. In a smaller study, older adults were frailer and had higher mortality (8% vs 2%) but similar 5-year survival. **Geriatric 8 (G8) frailty screening** predicted postoperative complications.
 
 Selected adults aged **75 or older** achieve similar 5-year survival and complication rates to younger patients after TACE. Older transplant recipients with preserved synthetic function also achieve comparable survival and graft outcomes.
 
@@ -227,9 +223,9 @@ Selected adults aged **75 or older** achieve similar 5-year survival and complic
 
 For small HCC (≤3 cm and ≤3 nodules), the randomized SURF trial compared surgery with radiofrequency ablation. Surgery was not superior: **5-year overall survival** was 74.6% versus 70.4% (hazard ratio 0.96, P = 0.84). Five-year recurrence-free survival was 42.9% versus 42.7%, with serious adverse events in 3.3% versus 0%.
 
-In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib. Lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line options include regorafenib (RESORCE) and cabozantinib, whose benefit appears similar regardless of age.
+In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib, and lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line options include regorafenib (RESORCE), cabozantinib, whose benefit appears similar regardless of age, and ramucirumab if alpha-fetoprotein is above 400 ng/mL<span class="study-source-link"> (Harrison 22e, p. 664, 2025)</span>. Before any bevacizumab, look for varices by endoscopy and treat large ones with band ligation or carvedilol<span class="study-source-link"> (AASLD, 2023)</span>.
 
-> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic screening and band ligation or carvedilol for large/high-risk varices, or alternative first-line therapy such as durvalumab–tremelimumab) first-line. Give no adjuvant or neoadjuvant systemic therapy with resection or ablation, because the early benefit of atezolizumab–bevacizumab was not sustained<span class="study-source-link"> — AASLD critical update (Taddei et al.), Hepatology 2025, statement 32; IMbrave050 update, J Hepatol</span>.
+> Current practice (not the book): Exam: sorafenib or lenvatinib first for advanced HCC. Now: atezolizumab–bevacizumab or durvalumab–tremelimumab first; sorafenib or lenvatinib only when immunotherapy is contraindicated. <span class="study-source-link">— AASLD, 2023; Harrison 22e, p. 664, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e p. 662; Singal et al., Hepatology 2023 (AASLD HCC guidance); Yopp et al., J Hepatol 2026 (IMbrave050 update); Kawaguchi et al. JCO 2025 (SURF)</p>
 
@@ -239,9 +235,9 @@ In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median over
 
 Esophageal cancer has a median diagnosis age of **68**, with 41% aged 75 or older. Site, stage, and histology mirror younger patients, while evidence on age-related rises in Barrett-associated adenocarcinoma conflicts. Progressive dysphagia depletes nutritional reserve, and cardiopulmonary fitness drives surgical risk.
 
-One comparison showed higher complications (44% vs 38%) without higher mortality, whereas another showed over **threefold** higher octogenarian mortality. Preoperative chemoradiation (CROSS) benefited fit trial cohorts, and single-agent fluoropyrimidine, taxane, or irinotecan palliates frail metastatic patients. Lower rates of surgical consultation leave curative surgery underused in some older groups.
+One comparison showed higher complications (44% vs 38%) without higher mortality, whereas another showed over **threefold** higher octogenarian mortality. Preoperative chemoradiation (CROSS) benefited fit trial cohorts, and single-agent fluoropyrimidine, taxane, or irinotecan palliates frail metastatic patients. Lower rates of surgical consultation leave curative surgery underused in some older groups. If tumor remains in the specimen after preoperative chemoradiation and complete resection, give adjuvant nivolumab<span class="study-source-link"> (Harrison 22e, p. 644, 2025)</span>.
 
-> Current practice (not the book): perioperative FLOT improved overall survival over chemoradiation in locally advanced esophageal adenocarcinoma (ESOPEC). Chemoradiation remains standard for squamous carcinoma. Adjuvant nivolumab improves disease-free survival when residual tumor remains — ESOPEC; CheckMate 577; Harrison.
+> Current practice (not the book): Exam: chemoradiation before surgery for locally advanced esophageal cancer. Now: perioperative FLOT for adenocarcinoma; chemoradiation for squamous cancer, or when FLOT is not tolerated. <span class="study-source-link">— Harrison 22e, p. 644, 2025</span>
 
 ### Biliary tract cancers
 
@@ -249,7 +245,7 @@ Gallbladder cancer and cholangiocarcinoma rise in incidence with age while prese
 
 Resection is the only potentially curative treatment; adjuvant options include 6 months of capecitabine. Gemcitabine-based regimens palliate advanced disease, causing greater hematologic toxicity in older combination cohorts. For previously treated cholangiocarcinoma, **pemigatinib** targets fibroblast growth factor receptor 2 (FGFR2) fusions. Ivosidenib targets isocitrate dehydrogenase 1 (IDH1) mutations, though neither was tested specifically in older adults.
 
-> Current practice (not the book): for fit advanced biliary tract cancer, add durvalumab or pembrolizumab to first-line gemcitabine–cisplatin. Median overall survival reached 12.8 versus 11.5 months with durvalumab and 12.7 versus 10.9 months with pembrolizumab.
+> Current practice (not the book): Exam: in advanced biliary tract cancer, a single drug such as gemcitabine appears better for older adults than a combination. Now: gemcitabine–cisplatin plus durvalumab or pembrolizumab for fit patients. <span class="study-source-link">— Harrison 22e, pp. 668–669, 2025</span>
 
 ### Anal squamous cell carcinoma
 
@@ -261,9 +257,7 @@ Human papillomavirus (HPV)-related anal squamous cell carcinoma incidence rises 
 - smoking
 - human immunodeficiency virus (HIV) or immunosuppression
 
-Sphincter-sparing fluorouracil, mitomycin, and radiation yields 60%–73% recurrence-free, colostomy-free survival at 4 years. In women aged 65 or older, anal pelvic radiation increases pelvic fracture risk **threefold**. Perform regular bone densitometry and start bisphosphonate therapy.
-
-> Current practice (not the book): metastatic anal cancer may respond well to carboplatin and paclitaxel. PD-1 checkpoint inhibitors have limited activity.
+Sphincter-sparing fluorouracil, mitomycin, and radiation yields 60%–73% recurrence-free, colostomy-free survival at 4 years. In women aged 65 or older, anal pelvic radiation increases pelvic fracture risk **threefold**. Perform regular bone densitometry and start bisphosphonate therapy. Metastatic disease may respond well to carboplatin with paclitaxel<span class="study-source-link"> (Harrison 22e, p. 659, 2025)</span>. PD-1 inhibitors may be an option, but their activity is limited<span class="study-source-link"> (Harrison 22e, p. 659, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1451</a>; Hoeppner et al., NEJM 2025 (ESOPEC); Harrison 22e p. 644 (CheckMate 577)</p>
 
@@ -303,7 +297,7 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | 6% / 45% | Pancreatic resection mortality (6%) and major complications (45%) in one selected >70 series | 2023 |
 | 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
 | 5–10 years | Adenoma-to-carcinoma lag; consider stopping CRC screening if life expectancy shorter. USPSTF suggests individualizing at ages 76–85 and stopping at ≥86 years | — |
-| 50–75 years | Annual fecal occult blood testing for adults at average risk in Israel, with colonoscopy if positive | — |
+| From 50 years | Exam: start of average-risk colorectal cancer screening; now: in Israel, annual fecal occult blood testing from 50 to 75, with colonoscopy if positive | — |
 | ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
 | 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
 | ≥65 years | Women receiving anal chemoradiation can face threefold pelvic fracture risk | — |

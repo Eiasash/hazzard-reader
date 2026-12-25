@@ -34,7 +34,7 @@ In Hazzard, the **ABCD² score** assigns 1 point for age above 60 years. Present
 - **2-point drivers:** unilateral weakness (2 pts) and duration **≥60 min** (2 pts) carry the highest weight, while speech disturbance alone or 10–59 min score 1 pt each (plus 1 pt each for age >60, blood pressure >140/90, diabetes).
 - **Current-practice caveat:** National Institute for Health and Care Excellence (NICE) guideline NG128 advises **not** using ABCD² to delay urgent specialist referral, and an acute diffusion-weighted imaging (DWI) MRI lesion defines infarction regardless of symptom resolution.
 
-> Current practice (not the book): Validated ABCD² assigns 1 point each for age ≥60 and pressure ≥140/90 mm Hg (Johnston et al., Lancet, 2007). NICE advises against ABCD² for referral urgency.
+In the original score the points start at the cutoff itself: age 60 or older, blood pressure 140/90 mm Hg or higher<span class="study-source-link"> (Johnston et al., Lancet, 2007)</span>.
 
 ### Arterial and lacunar mechanisms
 
@@ -243,7 +243,7 @@ no: Admit to the intensive care unit for acute ICH; stop antithrombotics, revers
 
 ### Intravenous thrombolysis
 
-Earlier alteplase yields greater functional recovery. Hazzard's printed intravenous (IV) dose is **0.9 mg/kg**: 10% as an immediate bolus, remainder over 1 hour. In PRISMS, alteplase showed no benefit over aspirin for nondisabling minor stroke. Tenecteplase offers higher fibrin specificity via a single bolus.
+Earlier alteplase yields greater functional recovery. Hazzard's printed intravenous (IV) dose is **0.9 mg/kg**: 10% as an immediate bolus, remainder over 1 hour; the maximum is 90 mg<span class="study-source-link"> (ESO, 2023)</span>. In PRISMS, alteplase showed no benefit over aspirin for nondisabling minor stroke. Tenecteplase offers higher fibrin specificity via a single bolus and is preferred for large-vessel occlusion<span class="study-source-link"> (ESO, 2023)</span>.
 
 **Major stroke thrombolysis trials, windows, and outcomes**
 
@@ -254,9 +254,9 @@ Earlier alteplase yields greater functional recovery. Hazzard's printed intraven
 | **WAKE-UP** | MRI diffusion-weighted imaging–fluid-attenuated inversion recovery (DWI–FLAIR) mismatch (>4.5 h; median National Institutes of Health Stroke Scale [NIHSS] 6) | **53.3%** vs 41.8% excellent outcome (*p* = 0.02) |
 | **EXTEND** | 4.5 to 9 hours perfusion mismatch | **35.4%** vs 29.5% excellent 90-day outcome (*p* = 0.04); 6.2% vs 0.9% symptomatic ICH |
 
-> Current practice (not the book): Within 4.5 h of ischemic stroke onset in patients eligible for thrombolysis, tenecteplase 0.25 mg/kg as an intravenous bolus over 5 s (maximum 25 mg) is an alternative to alteplase 0.9 mg/kg (maximum 90 mg, 10% as a bolus and the rest over 1 h), with tenecteplase preferred for large-vessel occlusion — ESO tenecteplase guideline.
+> Current practice (not the book): Exam: alteplase; tenecteplase is an alternative while more evidence is awaited. Now: within 4.5 hours either drug, tenecteplase as a single 0.25 mg/kg bolus (maximum 25 mg). <span class="study-source-link">— AHA/ASA, 2026; ESO, 2023</span>
 
-Some thrombectomy-ineligible patients show salvageable tissue on automated perfusion imaging. They still benefit from IV thrombolysis within 9 hours of sleep midpoint or 4.5 to 9 hours after onset. After thrombolysis, keep blood pressure below **180/105 mm Hg** for at least 24 hours.
+Some thrombectomy-ineligible patients show salvageable tissue on automated perfusion imaging and still benefit from IV thrombolysis within 9 hours of sleep midpoint or 4.5 to 9 hours after onset. After thrombolysis, keep blood pressure below **180/105 mm Hg** for at least 24 hours.
 
 Obtain follow-up CT or MRI and withhold antithrombotics until hemorrhage is excluded. Worsening headache, reduced alertness, or a new deficit demands urgent evaluation for symptomatic hemorrhage. Stop any running infusion at once and reimage the brain (Harrison 22e, p. 3441). Give cryoprecipitate, prothrombin complex concentrate (PCC), or tranexamic acid with neurosurgical and neurocritical support.
 
@@ -283,9 +283,11 @@ DEFUSE 3 6 to 16 h mismatch (thrombectomy) | 41% | p. 969
 DEFUSE 3 6 to 16 h mismatch (medical control) | 15% | p. 969
 ```
 
-> Current practice (not the book): For basilar artery occlusion without extensive established infarction, ESO/ESMINT suggests thrombectomy plus best medical treatment for severe deficits (NIHSS 10 or more) and best medical treatment alone below 10. Late-window assessment of suspected large-vessel occlusion requires prompt brain and vascular imaging with CT plus CTA or MRI plus MRA, with perfusion imaging as an adjunct if immediately available<span class="study-source-link"> — Gonzalez et al., 2026, recommendations 3.2 #8–9</span>.
+For basilar artery occlusion without extensive infarction, add thrombectomy to best medical treatment at NIHSS 10 or more, and give medical treatment alone below 10<span class="study-source-link"> (ESO/ESMINT, 2024)</span>.
 
-In large hemispheric or cerebellar infarcts, cerebral edema can threaten life. For nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy may be performed for cerebellar infarcts >2 to 3 cm with clinical deterioration, to avoid brainstem compression and upward herniation.
+> Current practice (not the book): Exam: beyond 6 hours, thrombectomy needs salvageable tissue on perfusion imaging. Now: up to 24 hours, choose by CT with CTA (or MRI with MRA); add perfusion imaging only if immediately available. <span class="study-source-link">— Gonzalez et al., 2026</span>
+
+In large hemispheric or cerebellar infarcts, cerebral edema can threaten life; for nondominant malignant MCA infarction, hemicraniectomy prevents severe dependency or death under age **60 years**. At age 61 or older, surgery increases survival without severe disability, though most survivors need bodily assistance. Decompressive posterior fossa craniectomy may be performed for cerebellar infarcts >2 to 3 cm with clinical deterioration, to avoid brainstem compression and upward herniation.
 
 <p class="section-sources">Sources: <a href="?chapter=62#p953">Hazzard pp. 953–955</a>, <a href="?chapter=62#p962">962–974</a>, <a href="?chapter=62#p976">976–979</a>; <a href="?chapter=96#p1513">Ch. 96 p. 1513</a>; Harrison 22e, p. 3441, Table 438-1; ESO tenecteplase guideline (Alamowitch et al., <em>Eur Stroke J</em> 2023, PMC10069183); late-window imaging correspondence (Gonzalez et al., <em>Stroke</em> 2026, PMC13491549); ESO/ESMINT 2024 basilar guideline (Strbian et al., <em>Eur Stroke J</em> 2024, PMC11569583)</p>
 
@@ -324,7 +326,7 @@ In EVA-3S and SPACE (>60% symptomatic stenosis), 30-day stroke and myocardial in
 
 In CREST, CAS had more 30-day stroke, whereas CEA had more 30-day myocardial infarction. An age crossover around **70 years** (*p* = 0.02) favored CEA over age 70. Asymptomatic stenosis means no ipsilateral stroke or TIA within 6 months. Routine revascularization is not established over intensive medical therapy and should be individualized.
 
-> Current practice (not the book): In asymptomatic severe (≥70%) carotid stenosis, adding carotid stenting to intensive medical therapy reduced periprocedural stroke or death plus ipsilateral stroke over 4 years. Adding carotid endarterectomy did not reach statistical significance — CREST-2 (Brott et al., N Engl J Med), 2026.
+> Current practice (not the book): Exam: in asymptomatic carotid stenosis, no routine procedure, only case by case. Now: in severe stenosis, stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
 #### Intracranial stenosis and risk targets
 
@@ -362,17 +364,15 @@ Sudden onset cannot distinguish ischemia from bleeding, so urgent brain imaging 
 
 #### Emergency reversal, blood pressure, and surgery
 
-Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin. For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**. Hazzard lowers systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg when it is above 220 mm Hg.
+Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin. For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**; choose four-factor PCC over plasma<span class="study-source-link"> (AHA/ASA, 2026)</span>. Give 30 to 50 IU/kg for an INR of 2.0 or more and 10 IU/kg for 1.3 to 1.9, with IV vitamin K 10 mg<span class="study-source-link"> (ESO/EANS, 2025)</span>. For dabigatran-associated ICH, give idarucizumab<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-> Current practice (not the book): The book aims for about 140 mm Hg; the target is now 130 to 140 mm Hg within 30 to 60 minutes of starting treatment when systolic pressure is 140 to 220 mm Hg, and it is reached more slowly above that<span class="study-source-link"> — AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.1</span>.
+> Current practice (not the book): Exam: lower systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg if above 220 mm Hg. Now: 130 to 140 mm Hg within 30 to 60 minutes, more slowly if above 220 mm Hg. <span class="study-source-link">— AHA/ASA, 2026</span>
 
-Evacuate cerebellar hematomas **larger than 3 cm** with neurologic worsening, brainstem compression, or hydrocephalus.
+Evacuate cerebellar hematomas **larger than 3 cm** early when there is neurologic worsening, brainstem compression, or hydrocephalus. A cerebellar volume of 15 mL or more is now reason enough to operate, even without these signs<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-> Current practice (not the book): The book found no overall benefit from routine surgery for other hematomas (STICH trial); minimally invasive evacuation within 24 to 48 hours is now recommended for a lobar hematoma of 30 to 80 mL with moderate to severe deficit, in a patient under 80 with a Glasgow Coma Scale score of 5 to 14 and no earlier disability<span class="study-source-link"> — AHA/ASA intracerebral hemorrhage guideline, 2026, section 5.1.1</span>.
+> Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, with no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours. <span class="study-source-link">— AHA/ASA, 2026</span>
 
-> Current practice (not the book): For dabigatran-associated ICH, ESO/EANS suggests immediate idarucizumab. In acute ICH within 15 hours of the last dose of apixaban or rivaroxaban, the balance of benefits and harms of andexanet alfa remains uncertain. European guidance keeps prothrombin complex concentrate (PCC) for when andexanet is unavailable; American guidance, written after andexanet left the US market, accepts four-factor or activated PCC<span class="study-source-link"> — ESO/EANS, 2025, Table 2 and accompanying text; AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.2.1</span>.
-
-> Current practice (not the book): For warfarin-associated intracerebral hemorrhage (ICH), use four-factor prothrombin complex concentrate (PCC) with intravenous vitamin K in preference to fresh frozen plasma at INR ≥2.0. For INR 1.3–1.9, four-factor PCC (10 IU/kg) with intravenous vitamin K is recommended by ESO/EANS<span class="study-source-link"> — ESO 2019, ESO/EANS 2025 Table 2 and AHA/ASA 2026 ICH guideline, section 4.2.1</span>.
+> Current practice (not the book): Exam: for apixaban or rivaroxaban, andexanet alfa is the specific reversal agent, PCC when it is unavailable; now: four-factor PCC or activated PCC, because andexanet has left the American market. <span class="study-source-link">— AHA/ASA, 2026</span>
 
 ### Seizures after stroke
 
@@ -382,9 +382,9 @@ Neurodegenerative diseases such as Alzheimer disease (AD) are another late-life 
 
 ### Aneurysmal subarachnoid hemorrhage (SAH)
 
-A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffness, or reduced consciousness. Multiple aneurysms occur in 15% to 20%; up to one-third have prodromal warnings. The classic warning is retro-orbital pain with or without CN III palsy from a posterior communicating artery aneurysm. Noncontrast CT is ~**90%** sensitive; Hazzard says negative CT with high suspicion requires lumbar puncture (LP).
+A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffness, or reduced consciousness. Multiple aneurysms occur in 15% to 20%; up to one-third have prodromal warnings. The classic warning is retro-orbital pain with or without CN III palsy from a posterior communicating artery aneurysm. Noncontrast CT comes first but can miss a bleed; do the lumbar puncture (LP) at least 12 hours after onset, to look for bilirubin in the cerebrospinal fluid (CSF)<span class="study-source-link"> (NICE, 2022)</span>.
 
-> Current practice (not the book): NICE advises against routine LP after a negative CT within 6 hours of onset — NICE subarachnoid hemorrhage guideline. After a later negative CT, consider LP ≥12 hours post-onset for cerebrospinal fluid (CSF) bilirubin spectrophotometry — NICE subarachnoid hemorrhage guideline.
+> Current practice (not the book): Exam: a negative CT with high suspicion always needs LP. Now: no routine LP when a CT done within 6 hours of onset is negative; consider LP only after a later negative CT. <span class="study-source-link">— NICE, 2022</span>
 
 **Subarachnoid hemorrhage complications, timing, and management**
 
@@ -396,9 +396,7 @@ A ruptured berry aneurysm causes sudden severe headache, vomiting, neck stiffnes
 | **Acute hydrocephalus** | Days **1 to 2** (worsening stupor); may require external ventricular drainage |
 | **Delayed hydrocephalus** | Days to weeks later (worsening stupor); may require ventriculoperitoneal shunting |
 
-In normal pressure hydrocephalus, patients present with gait or balance disturbance, urinary incontinence, and cognitive deficits. Radiographic evidence and intraventricular pressure measurement aid in the diagnosis.
-
-> Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain — NICE subarachnoid hemorrhage guideline.
+In normal pressure hydrocephalus, patients present with gait or balance disturbance, urinary incontinence, and cognitive deficits. Radiographic evidence and intraventricular pressure measurement aid in the diagnosis. In chronic hydrocephalus after SAH, try temporary CSF drainage first when it is uncertain that a permanent shunt will help<span class="study-source-link"> (NICE, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
 
@@ -406,9 +404,7 @@ In normal pressure hydrocephalus, patients present with gait or balance disturba
 
 Clarify the patient's pre-stroke function, goals, and acceptable outcomes when discussing decompression, ventilation, feeding, and rehabilitation. For central poststroke pain, prefer nortriptyline over amitriptyline in older adults. For dysphagia, trial a nasogastric tube for **2 to 3 weeks** with speech therapy before percutaneous endoscopic gastrostomy (PEG).
 
-Plan recovery around meaningful tasks with physical, occupational, and speech-language assessment. Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. Routine fluoxetine for motor recovery is therefore discouraged. For deep vein thrombosis (DVT) prophylaxis, Hazzard uses subcutaneous heparin or pneumatic compression, then early ambulation.
-
-> Current practice (not the book): Avoid high-intensity mobilization in the first 24 hours after stroke onset if the patient needs help to sit, stand or walk — NICE stroke guideline. For immobile patients admitted with acute stroke, consider intermittent pneumatic compression and avoid anti-embolism stockings — NICE VTE guideline.
+Plan recovery around meaningful tasks with physical, occupational, and speech-language assessment. Three recovery trials showed oral **fluoxetine** did not improve function and increased fractures. Routine fluoxetine for motor recovery is therefore discouraged. For deep vein thrombosis (DVT) prophylaxis, Hazzard uses subcutaneous heparin or pneumatic compression, then early ambulation; avoid high-intensity mobilization in the first 24 hours if the patient needs help to sit, stand or walk<span class="study-source-link"> (NICE, 2019)</span>.
 
 ### Stroke Rehabilitation Clinician Handbook: Recovery, rehabilitation, cognition, and complications (Teasell et al. 2020; not from Hazzard)
 
@@ -584,7 +580,7 @@ AD biomarkers include CSF or plasma amyloid-beta 42:40 (Aβ42:40) ratio, phospho
 | <3% | Proportion of all strokes affecting the anterior cerebral artery territory (Stroke Rehab Handbook) | <span class="exam-chip">2023</span> |
 | ≤72 h; days 4–14 | Subarachnoid hemorrhage (SAH) rerupture peak; vasospasm window (hydrocephalus: acute days 1–2, delayed days–weeks) | 2023 |
 | ABCD² (6–7 high) | Moderate risk 4–5, high risk 6–7 (Johnston). Score ≥4 marks elevated recurrence risk after transient ischemic attack (TIA) [[p. 957](?chapter=62#p957)]. Overall 90-day stroke risk after any TIA or minor stroke is ~10% | <span class="exam-chip">2022</span> |
-| ≥60 y, ≥140/90 mm Hg, ≥60 min | Johnston’s ABCD² cutoffs for age (1 point), blood pressure (1 point) and duration (2 points). Hazzard prints age >60 [p. 957]. Its blood pressure cutoff is >140/90 [p. 957]. | <span class="exam-chip">2022</span> |
+| >60 y, >140/90 mm Hg, ≥60 min | Hazzard’s ABCD² cutoffs for age (1 point), blood pressure (1 point) and duration (2 points) [p. 957]. Johnston’s cutoffs are age ≥60 and blood pressure ≥140/90. | <span class="exam-chip">2022</span> |
 | >70% | Carotid stenosis typically causing artery-to-artery embolism (ulcerated plaque may embolize at 50%–70%) | 2021 |
 | 12–14 h | Window during which acute ischemia may not appear on noncontrast computed tomography (CT) | — |
 | 50–325 mg/day | Aspirin dose for noncardioembolic stroke or TIA | — |

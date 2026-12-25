@@ -80,8 +80,6 @@ Attended in-laboratory **polysomnography (PSG)** is the gold standard to measure
 - Airflow and respiratory effort belts
 - Oximetry
 
-> Current practice (not the book): Adult OSA requires AHI ≥15 events/hour, or ≥5 with symptoms or comorbidities<span class="study-source-link"> (ICSD-3 and Harrison 22e, p. 2277)</span>. Severity is mild (5–14), moderate (15–29), or severe (≥30)<span class="study-source-link"> (Harrison 22e, p. 2280, Table 308-2)</span>.
-
 **Home sleep apnea testing (HSAT)** fits only high pretest OSA probability without significant cardiopulmonary disease. It rarely measures sleep directly, risks sensor placement error, and misses central apnea. A negative test never excludes OSA. Avoid peripheral arterial tone home devices in atrial fibrillation or alpha-adrenergic blocker users.
 
 ### Positive airway pressure and alternatives
@@ -94,9 +92,7 @@ CPAP is cost-effective over age 65 and well tolerated past age 80. Mild-to-moder
 - Mask comfort and humidification
 - Expiratory pressure relief
 
-Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure with a backup respiratory rate. Obesity-hypoventilation syndrome usually responds to CPAP alone. Hazzard advises against **adaptive servo-ventilation (ASV)** in heart failure with left ventricular ejection fraction (LVEF) below 45%. ASV increases mortality in these patients.
-
-> Current practice (not the book): SERVE-HF showed higher ASV mortality at LVEF ≤45%. For reduced LVEF heart failure, a 2025 American Academy of Sleep Medicine (AASM) guideline restricts ASV. Whereas ESC heart failure guidance does not recommend ASV in HFrEF with predominant central sleep apnoea due to increased all-cause and cardiovascular death in SERVE-HF, AASM limits such use to experienced centers with close follow-up.
+Cheyne-Stokes CSA often responds to CPAP or oxygen; others need bilevel pressure with a backup respiratory rate. Obesity-hypoventilation syndrome usually responds to CPAP alone. Hazzard advises against **adaptive servo-ventilation (ASV)** in heart failure with left ventricular ejection fraction (LVEF) below 45%. ASV increases mortality in these patients; the American Academy of Sleep Medicine (AASM) still allows it, but only in experienced centers with close follow-up<span class="study-source-link"> (AASM, 2025)</span>.
 
 ### Non-PAP options and overall care
 
@@ -113,9 +109,9 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 | Maxillomandibular advancement | Most effective airway surgery | Extensive, jaw wired shut for weeks |
 | Behavioral measures | Weight loss, side sleeping, no alcohol or sedatives | Adjuncts, acetazolamide unclear, progesterone failed |
 
-> Current practice (not the book): Adult hypoglossal stimulation covers AHI ≤100 with PAP intolerance and suitable airway anatomy, and FDA approval raised the BMI warning limit from ≤32 to ≤40<span class="study-source-link"> (FDA Inspire approval P130008/S090, 2023)</span>. Harrison's textbook lists AHI 15–65 and BMI <35 kg/m²<span class="study-source-link"> (Harrison 22e, p. 2282)</span>.
+> Current practice (not the book): Exam: hypoglossal nerve stimulation for CPAP-intolerant patients with BMI below 32 kg/m². Now: BMI up to 40 kg/m² and AHI up to 100 events/hour, if the airway anatomy is suitable. <span class="study-source-link">— FDA, 2023</span>
 
-> Current practice (not the book): Weekly tirzepatide (10–15 mg) treats moderate-to-severe OSA in obesity. Combine it with a reduced-calorie diet and increased physical activity — Zepbound prescribing information; Malhotra et al., SURMOUNT-OSA. Over 52 weeks, it cut AHI by 25.3–29.3 versus 5.3–5.5 events/hour on placebo.
+> Current practice (not the book): Exam: no drug is approved for sleep-disordered breathing itself. Now: weekly tirzepatide, with diet and exercise, for moderate-to-severe OSA in adults with obesity. <span class="study-source-link">— Zepbound label, 2026; Malhotra, 2024</span>
 
 Large randomized trials have not shown fewer cardiovascular events with CPAP. Low adherence and excluding sleepy patients likely explain this. Coexisting insomnia and psychiatric illnesses like anxiety, depression, and posttraumatic stress disorder (PTSD) require concurrent treatment. Declining therapy is reasonable in minimally symptomatic older adults, whereas **treatment is imperative in a sleepy driver**.
 
@@ -130,11 +126,9 @@ Large randomized trials have not shown fewer cardiovascular events with CPAP. Lo
 
 **Restless legs syndrome (RLS)**, or Willis-Ekbom disease, is an awake urge to move the legs. Patients often describe a creepy-crawly calf sensation. Symptoms worsen at rest, improve with movement, and peak in the evening. Periodic leg movements in sleep (PLMS) are repetitive toe, ankle, and knee flexions lasting 0.5 to 10 seconds.
 
-These jerks occur 5 to 90 seconds apart in runs of at least four. Periodic limb movement disorder (PLMD) requires at least 15 PLMS per hour causing unexplained sleep disturbance. Up to 45% of older adults show PLMS on polysomnography, often without symptoms. PLMS often coexist with RLS (80%–90%), REM sleep behavior disorder (70%), and narcolepsy (45%–65%).
+These jerks occur 5 to 90 seconds apart in runs of at least four. Periodic limb movement disorder (PLMD) requires at least 15 PLMS per hour causing unexplained sleep disturbance. Up to 45% of older adults show PLMS on polysomnography, often without symptoms. PLMS often coexist with RLS (80%–90%), REM sleep behavior disorder (70%), and narcolepsy (45%–65%), so diagnose PLMD only after excluding these and untreated OSA<span class="study-source-link"> (AASM, 2025)</span>.
 
 ![Figure 44-7: Periodic leg movements in sleep (PLMS) shown on polysomnography (p. 651)](hazzard8e_ch44_figure44-7.webp)
-
-> Current practice (not the book): AASM 2025 defines adult PLMD as >15 PLMS hourly with sleep or daytime dysfunction. Exclude RLS, untreated OSA, REM sleep behavior disorder, and narcolepsy first.
 
 RLS affects up to **8% of older adults**, occurring 1.5 to 2 times more often in women. Risk is two to five times higher in chronic renal failure. Impaired brain iron homeostasis causing dopamine dysfunction appears central. Common triggers and risk factors include:
 
@@ -146,9 +140,9 @@ Because no objective test exists, RLS is a **clinical diagnosis**. Patients may 
 
 ### Iron testing
 
-Check **serum ferritin** in every patient with RLS or PLMD. Hazzard advises iron replacement below 75 µg/L, a much higher threshold than general iron deficiency. Intravenous (IV) iron has evidence below 300 µg/L in moderate-to-severe RLS. Clinicians usually reserve IV iron for malabsorption.
+Check **serum ferritin** in every patient with RLS or PLMD. Hazzard advises iron replacement below 75 µg/L, a much higher threshold than general iron deficiency. Intravenous (IV) iron has evidence below 300 µg/L in moderate-to-severe RLS. Clinicians usually reserve IV iron for malabsorption; in end-stage renal disease, use IV iron sucrose when ferritin is below 200 µg/L and transferrin saturation below 20%<span class="study-source-link"> (AASM, 2025)</span>.
 
-> Current practice (not the book): Check fasting ferritin and transferrin saturation in clinically significant RLS. Give oral/IV iron if ferritin ≤75 µg/L or transferrin saturation <20%, and IV iron only at 75–100 µg/L (AASM). In end-stage renal disease, use IV iron sucrose if ferritin <200 µg/L and transferrin saturation <20% (AASM).
+> Current practice (not the book): Exam: iron when ferritin is below 75 µg/L, IV usually only for malabsorption. Now: also when transferrin saturation is below 20%; oral or IV at ferritin up to 75 µg/L, IV only at 75 to 100 µg/L. <span class="study-source-link">— AASM, 2025</span>
 
 ### Pharmacologic therapy
 
@@ -168,7 +162,7 @@ Off-label gabapentin and pregabalin are widely used and also treat comorbid neur
 | Benzodiazepines | Clonazepam 0.25–2 mg, temazepam 15–30 mg | Limited evidence, falls and cognitive risk |
 | Low-dose opioids | Codeine 30–60 mg, tramadol 50–100 mg, oxycodone/hydrocodone 5–15 mg, methadone 5–10 mg | Refractory RLS only, avoid with other central nervous system depressants |
 
-> Current practice (not the book): AASM 2025 strongly recommends gabapentin enacarbil, gabapentin, pregabalin, and IV ferric carboxymaltose. It conditionally suggests extended-release oxycodone. It suggests against standard levodopa, pramipexole, ropinirole, rotigotine, and clonazepam. Harrison's textbook lists pramipexole 0.25–0.5 mg.
+> Current practice (not the book): Exam: dopamine agonists and α2δ ligands are both accepted first-line. Now: gabapentin, gabapentin enacarbil or pregabalin first; avoid routine pramipexole, ropinirole, rotigotine and levodopa because of augmentation. <span class="study-source-link">— AASM, 2025</span>
 
 ### Medication review and lifestyle measures
 
@@ -228,7 +222,7 @@ No drug is approved specifically for RBD, so treatment prioritizes injury preven
 
 In a single-center retrospective study, both melatonin and clonazepam improved RBD symptoms. Only melatonin lowered injuries and falls with fewer side effects. Always respect patient preferences when counseling about future neurodegeneration.
 
-> Current practice (not the book): AASM 2023 conditionally suggests immediate-release melatonin (3–15 mg) or clonazepam for RBD. Prolonged-release melatonin lacks evidence, and 4 mg failed in Parkinson disease — Gilat et al., Mov Disord.
+> Current practice (not the book): Exam: melatonin first; the official keys name Circadin. Now: immediate-release melatonin, 3 to 15 mg at night; Circadin is prolonged-release, a form that did not work in a Parkinson disease trial. <span class="study-source-link">— AASM, 2023; Gilat, 2020</span>
 
 ### Other parasomnias
 
@@ -280,17 +274,13 @@ In circadian phase disorders, sleep normalizes once patients follow their prefer
 
 Irregular rhythms improve with strong daytime light, alerting activities, and dark, quiet nights. Tasimelteon is a melatonin receptor type 1 and type 2 (MT1 and MT2) agonist. Hazzard describes it as approved only for non–24-hour disorder in adults.
 
-> Current practice (not the book): Tasimelteon also treats nighttime sleep disturbances in Smith-Magenis syndrome — Hetlioz prescribing information. Use capsules from age 16 years and oral suspension at ages 3–15 years.
-
 <p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a>; Hetlioz (tasimelteon) prescribing information, 2026</p>
 
 ## Insomnia
 
 ### Definition and epidemiology
 
-**Insomnia** means difficulty falling asleep, staying asleep, or waking early despite adequate sleep opportunity. It also requires daytime fatigue, mood or cognitive impairment, errors, or sleep worry. Treating a comorbid illness alone often leaves insomnia unresolved. Hazzard classifies insomnia over 3 months as chronic and under 3 months as short term.
-
-> Current practice (not the book): International Classification of Sleep Disorders (ICSD) criteria require sleep disturbance plus daytime impairment. Symptoms occur ≥3 nights weekly for ≥3 months.
+**Insomnia** means difficulty falling asleep, staying asleep, or waking early despite adequate sleep opportunity. It also requires daytime fatigue, mood or cognitive impairment, errors, or sleep worry. Treating a comorbid illness alone often leaves insomnia unresolved. Hazzard classifies insomnia over 3 months as chronic and under 3 months as short term; the chronic form also needs symptoms at least 3 times a week<span class="study-source-link"> (AASM, 2017)</span>.
 
 Prevalence jumps from up to 10% in young adults to **30% to 48% after age 65**. Over 80% of women past age 85 report sleeping difficulties, and in one study one-third still had severe symptoms at 4 years. Depression shows the strongest psychiatric link, while caregiving raises risk (up to 40% use sleep aids). Chronicity follows the predisposing, precipitating, and perpetuating (3P) model, such as anxiety, bereavement, and staying awake in bed.
 
@@ -314,9 +304,7 @@ Always review medications because drugs disrupt sleep through two distinct mecha
 
 ### Behavioral treatment
 
-**Cognitive behavioral therapy for insomnia (CBT-I)** is the safest and perhaps the most effective therapy, recommended first-line for all adults. Older-adult trials show longer-lasting gains than hypnotics. CBT-I integrates sleep hygiene, stimulus control, sleep restriction, and cognitive therapy, while digital and telehealth options expand access. Sleep hygiene alone rarely resolves chronic insomnia.
-
-> Current practice (not the book): Clinician and validated digital CBT-I are both first-line. The newest guideline suggests CBT-I alone rather than CBT-I plus a drug. When a drug is used, it suggests adding CBT-I rather than giving the drug alone<span class="study-source-link"> — American Academy of Sleep Medicine (AASM), 2026</span>.
+**Cognitive behavioral therapy for insomnia (CBT-I)** is the safest and perhaps the most effective therapy, recommended first-line for all adults. Older-adult trials show longer-lasting gains than hypnotics. CBT-I integrates sleep hygiene, stimulus control, sleep restriction, and cognitive therapy, while digital and telehealth options expand access. Sleep hygiene alone rarely resolves chronic insomnia. Start CBT-I alone rather than CBT-I plus a drug, and when a drug is used, add CBT-I rather than giving the drug alone<span class="study-source-link"> (AASM, 2026)</span>.
 
 - **Stimulus control**: Use the bed only for sleep and sex, and lie down only when sleepy. Leave bed after 20 minutes awake for quiet activity, keep a fixed wake time, and avoid naps.
 - **Sleep restriction**: Set initial time in bed to diary sleep duration plus 15 minutes with no naps. Keep a fixed wake time. Once sleep efficiency hits 80% to 85%, advance bedtime by 15 minutes toward roughly 8 hours.
@@ -333,9 +321,7 @@ All benzodiazepines are **avoid** on American Geriatrics Society (AGS) Beers Cri
 - Rebound insomnia and withdrawal
 - Pneumonia in Alzheimer disease
 
-Nonbenzodiazepine benzodiazepine receptor agonists ("Z-drugs": zolpidem, zaleplon, eszopiclone) selectively target gamma-aminobutyric acid type A (GABA-A) receptors. Per Beers Criteria, they **slightly shorten sleep onset** with minimal duration gain. They share benzodiazepine harms including delirium, falls, fractures, crashes, and rare complex sleep behaviors. Therefore, Beers strongly advises avoiding them.
-
-> Current practice (not the book): Zolpidem can cause complex sleep behaviors, such as sleep-walking and sleep-driving. Stop permanently after any episode. Extended-release dosing is 6.25 mg in women and older adults.
+Nonbenzodiazepine benzodiazepine receptor agonists ("Z-drugs": zolpidem, zaleplon, eszopiclone) selectively target gamma-aminobutyric acid type A (GABA-A) receptors. Per Beers Criteria, they **slightly shorten sleep onset** with minimal duration gain. They share benzodiazepine harms including delirium, falls, fractures, crashes, and rare complex sleep behaviors such as sleep-driving; stop zolpidem permanently after a single episode<span class="study-source-link"> (Ambien CR label, 2025)</span>. Therefore, Beers strongly advises avoiding them; if extended-release zolpidem is used, the dose in older adults is 6.25 mg<span class="study-source-link"> (Ambien CR label, 2025)</span>.
 
 ### Melatonin agonists, doxepin, and orexin antagonists
 
@@ -347,7 +333,7 @@ Dual orexin receptor antagonists (DORAs) include suvorexant, lemborexant, and da
 - REM-instability symptoms
 - Cytochrome P450 3A4 (CYP3A4) interactions
 
-> Current practice (not the book): The trial randomized 285 patients (277 completed), adding 28 sleep minutes at week 4. Suvorexant is approved for adult insomnia generally, not dementia specifically — Herring et al., Alzheimers Dement; Belsomra prescribing information.
+> Current practice (not the book): Exam: suvorexant is the only drug specifically approved for insomnia in Alzheimer dementia. Now: it is approved for insomnia in general, not for dementia specifically. <span class="study-source-link">— Belsomra label, 2025</span>
 
 **Insomnia drugs: doses, half-lives, and Beers cautions**
 
@@ -531,7 +517,7 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 
 </details>
 
-<details class="study-self-check" data-check-key="44s:recall-4"><summary>What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is 1-year adherence, and what pharmacotherapy is now approved for OSA with obesity?</summary>
+<details class="study-self-check" data-check-key="44s:recall-4"><summary>What is first-line OSA therapy in older adults (including mild-to-moderate dementia), what is adherence after a year, and which drug, not yet in Hazzard, is now approved for OSA with obesity?</summary>
 
 <strong>CPAP (5–20 cm H2O), 50%–70% 1-year adherence, and weekly tirzepatide</strong>; CPAP is well tolerated in mild-moderate dementia, and tirzepatide reduces obesity-driven moderate-severe OSA. (<a href="?chapter=44#p649">p. 649</a>)
 

@@ -150,6 +150,31 @@ There is one caveat. Defining hearing loss as beginning at a threshold shift of 
 
 *TABLE 34-1 ■ TYPICAL SOUND LEVELS*
 
+| DB | SOUND |
+|---|---|
+| 15 | Pin drop at close range |
+| 15–20 | Rustling leaves, dripping faucet |
+| 35 | Whisper |
+| 50–60 | Normal conversation |
+| 60–70 | Vacuum cleaner |
+| 70–90 | Screaming child |
+| *85* | *Safety limit for an 8-h workday* |
+| *100* | *Safe for 15 min or less* |
+| 105–110 | Gas engine mower, chain saw |
+| 110 | Car stereo at maximum volume |
+| *110* | *Safe for 1 min 29 s* |
+| 115 | Maximum volume from an iPod |
+| *116* | *Human body perceives low frequency* |
+| 120 | Front row at a rock concert |
+| 120–130 | Jet plane taking off |
+| *127* | *High risk of tinnitus* |
+| 130–140 | Gun shot from a hunting rifle |
+| *140* | *Hearing deficit at exposures < 1 s* |
+
+Intensity levels of some familiar sounds can provide a guide to understanding the impact of hearing loss as discussed in the text. The comparison of these levels to safety standards also illustrates the potential impact of environmental noise exposure on the complex manifestations of presbycusis.
+
+*Data from DHHS (NIOSH) Publication No. 98–126 on Occupational Noise Exposure. US Department of Health and Human Services. Public Health Service Centers for Disease Control and Prevention. National Institute for Occupational Safety and Health. Cincinnati, Ohio. June 1998.*
+
 Auditory impairment may be asymmetrical, affecting primarily one ear only (recreational shooters or combatants are good examples). Such a unilateral impairment might remain unnoticed since the better ear will provide a “normal” hearing in most situations.
 
 ARHL poses a specific problem as the hearing loss progresses slowly and mostly sets in at the high frequencies. The frequency spectrum of human hearing, at its best, ranges from about 60 Hz to 16 kHz but speech frequencies and hence, basic hearing needs, mostly center on the 1000 Hz to 2000 Hz range (Table 34-2). A hearing loss at the very high frequencies may therefore not produce any communicative disadvantages particularly when conversations occur in a quiet environment; even musical instruments have a limited range in their fundamental frequencies.
@@ -159,6 +184,24 @@ Since the progression of ARHL is also slow, the individual maybe unaware of the 
 ![Table 34-2](hazzard8e_ch34_table-34-2_p494.webp)
 
 *TABLE 34-2 ■ FREQUENCY RANGES OF COMMON SOUNDS*
+
+| SOUND | APPROXIMATE FUNDAMENTAL FREQUENCY RANGE (HZ) |
+|---|---|
+| Guitar | 82–1175 |
+| Truck engine | 125–250 |
+| Dog’s bark | 200–300 |
+| Violin | 196–4400 |
+| Soprano singer | 200–1400 |
+| Most spoken consonants | 250–500 |
+| Middle C of the musical scale | 264 |
+| Spoken vowels | 500–750 |
+| Crying baby | 750–1000 |
+| Consonants: c, p, ch, g, h, sh | 1000–2000 |
+| Telephone ring | 3000–4000 |
+| Consonants: f, k, s, t, th | 3000–8000 |
+| Birds chirping | 4000–8000 |
+
+In addition to these fundamental frequencies, most sources of sounds and musical instruments, in particular, produce overtones that add to the richness of the sound. These overtones reach two to three times the fundamental frequencies. Comparison of the frequencies to the classical pattern of high-frequency age-related hearing impairment illustrates the early impact on specific speech features and the quality of music appreciation.
 
 <a id="p495"></a>**[p. 495]**
 
