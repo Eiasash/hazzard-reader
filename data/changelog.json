@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1002",
+      "date": "2026-12-25",
+      "changes": [
+        "No change in what you see or study: only the way updates are stored and checked."
+      ]
+    },
+    {
       "version": "v1001",
       "date": "2026-12-25",
       "changes": [
