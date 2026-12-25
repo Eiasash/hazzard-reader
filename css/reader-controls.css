@@ -79,12 +79,37 @@ body button[data-filter-unanswered] {justify-self:start;align-self:center}
 body :is(.directory-topic-actions.choice-chips>button:last-child,.note-sheet-title>button) {margin-inline-start:auto;border-color:transparent;background:none;color:var(--accent);font-weight:600}
 body #statsViewport div.topic-performance-row>span {font-weight:400;color:var(--muted)}
 
+/* iOS WebKit zooms in on small fields when the keyboard opens. Keep native pinch zoom. */
+@supports (-webkit-touch-callout:none) or (-webkit-hyphens:auto) {
+  @media (pointer:coarse) {
+    :root body :is(input:not([type=checkbox],[type=radio],[type=range],[type=file],[type=hidden]),textarea,select) {
+      font-size:max(16px,1em)!important;
+    }
+  }
+}
+
 /* The tabs occupy their own strip, including while reading, filtering or looking at a plate. */
 body :is(#tableViewer,#imageZoom)[open] {
   z-index:24;
   inset:0 0 var(--sheet-floor);block-size:auto;height:auto;max-height:none;margin:0;
 }
 dialog::backdrop {bottom:var(--sheet-floor)}
+/* A wide question image can fill the height next to its tools. */
+@media (min-width:560px) and (min-height:316px) and (max-height:460px) and (orientation:landscape) {
+  body:has(#mcqViewport.question-run:not([hidden])) #imageZoom[open]:not(.printed-table-viewer) {
+    --zoom-tools:max(92px,6.5em);
+    grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) var(--zoom-tools);
+    padding-inline:var(--safe-side);box-sizing:border-box;
+    & .zoom-stage {grid-area:1 / 1}
+    & .zoom-caption {inset-inline:var(--safe-side) calc(var(--zoom-tools) + var(--safe-side))}
+    & .zoom-bar {
+      grid-area:1 / 2;justify-content:center;min-block-size:0;padding:0;
+      border-block-end:0;border-inline-start:1px solid var(--rule);
+    }
+    & :is(.zoom-bar,.table-zoom-controls).action-bar {flex-flow:column nowrap;gap:2px}
+    & .zoom-close {order:-1}
+  }
+}
 /* The icon stays compact. Transparent space in the button belongs to that action alone. */
 :is(.sheet-head,.action-bar,#chapterHeader,#inkStyle)>button,.section-group-toggle,.nb-row-actions,button[data-sim=flag] {
   --control-hit-height:var(--tap-min);--control-hit-width:var(--tap-min);

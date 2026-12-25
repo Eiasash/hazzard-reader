@@ -213,7 +213,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 
 
 /* Content has one measure. The enclosing scroll surface includes both gutters. */
-:root {--app-column:100%;--app-gutter:var(--s4)}
+:root {--app-column:100%;--app-gutter:max(var(--s4),var(--safe-side))}
 @media(min-width:900px) {
   :root {--app-gutter:24px}
 }

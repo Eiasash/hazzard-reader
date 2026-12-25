@@ -1124,12 +1124,21 @@ window.HazzardMCQ = (() => {
   }
   // The one question-set picker: every set is a kind with its options, and every kind uses the same rules (servable,
   // answered, the seeded draw, shuffle). Returns ids, or a review batch for the review kinds.
-  function setRows({rows,answers,redo=false,retry=false,allowDue=false,unansweredOnly=false,weakDrill=false}){
+  // Count the rows the draw can offer now, retaining the distinction between
+  // an exhausted set and an unanswered variant held until the next day.
+  function setAvailability({rows,answers,redo=false,retry=false,allowDue=false,weakDrill=false}){
     if(weakDrill)rows=rows.filter(inSyllabusMix);
-    return onePerDecision(redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers));
+    const eligible=redo?rows:retry?readyForPractice({rows,answers,allowDue}):unanswered(rows,answers);
+    const available=onePerDecision(eligible);
+    // A fully graded set can still have fewer questions to redo today.
+    // A sibling in another chapter may even block the whole redraw.
+    const redoCount=eligible.length?0:onePerDecision(rows).length;
+    const held=eligible.length?eligible.length-available.length:redoCount?0:rows.length;
+    return {available,held,redoCount};
   }
   const pickers={
-    setRows,
+    setAvailability,
+    setRows:options=>setAvailability(options).available,
     ready:options=>onePerDecision(readyForPractice(options)),
     // Keep the menu order and row identities, even for grouped and linked questions.
     menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
@@ -1146,9 +1155,9 @@ window.HazzardMCQ = (() => {
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
     set:options=>{
-      const {size=0,redo=false}=options,open=setRows(options);
+      const {size=0,redo=false}=options,{available:open,held,redoCount}=setAvailability(options);
       const ids=shuffle(open).map(q=>q.id);
-      return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length};
+      return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length,held,redoCount:size>0?Math.min(size,redoCount):redoCount};
     },
     // Review mistakes and a test's Retry missed: the set's misses, in the set's order.
     mistakes:({list,stateOf,log,accepted})=>{

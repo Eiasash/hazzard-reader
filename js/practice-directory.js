@@ -300,17 +300,39 @@ window.HazzardPracticeDirectory = (() => {
   }
   // Use the directory's section membership and the same Start questions route.
   // Do not inherit a search, sitting or saved/weak filter from a previous visit.
-  function reviewLink(key,ids,label,title){
-    const selection={kind:'practice',topics:['ch:'+key],mode:'all',track:'all',sitting:'',term:''};
-    const url=new URL(setURL('bank',selection));
-    url.searchParams.set('setTitle',title);
-    const link=element('a','sheet-row',label);
-    link.href=url.href;
-    link.append(element('small','',ids.size.toLocaleString('en-GB')));
-    return link;
-  }
   function mountReview(list,context){
-    const members=chapterMembership({...context,catalog:context.catalog.filter(HazzardMCQ.servable())});
+    const m=HazzardMCQ,catalog=context.catalog.filter(m.servable());
+    const members=chapterMembership({...context,catalog}),byId=new Map(catalog.map(q=>[q.id,q]));
+    const counts=[],policy=openWork('all'),number=n=>n.toLocaleString('en-GB');
+    let answers=m.readStore().answers;
+    function reviewLink(key,ids,label,title){
+      const selection={kind:'practice',topics:['ch:'+key],mode:'all',track:'all',sitting:'',term:''};
+      const url=new URL(setURL('bank',selection));
+      url.searchParams.set('setTitle',title);
+      const link=element('a','sheet-row',label),count=element('small');
+      link.href=url.href;link.append(count);
+      const rows=Array.from(ids,id=>byId.get(id));
+      function update(){
+        const available=m.pick('setRows',{rows,answers,...policy});
+        const n=number(available.length),total=number(rows.length);
+        count.textContent=n;
+        if(n!==total)count.append('\u00a0now',document.createElement('br'),total+'\u00a0total');
+        link.setAttribute('aria-label',title+' · '+(n!==total?n+' now · '+total+' total':total+(rows.length===1?' question':' questions')));
+      }
+      update();counts.push(update);
+      return link;
+    }
+    // Keep the current search and scroll when a second window grades a
+    // question or the day changes while the reader is choosing a chapter.
+    const life=new AbortController();
+    list.closest('dialog').addEventListener('close',()=>life.abort(),{once:true});
+    function refreshCounts(event){
+      if(event.type==='storage'&&event.key!==null&&event.key!==m.KEY&&event.key!==m.LOG_KEY)return;
+      answers=m.readStore().answers;
+      for(const update of counts)update();
+    }
+    for(const type of ['storage','hazzard-review-day','hazzard-notebook-restored'])
+      addEventListener(type,refreshCounts,{signal:life.signal});
     const sections=reviewSections(members).map(([key,ids])=>reviewLink(key,ids,ids.section,ids.title));
     const header=element('div','directory-topic-header'),modes=element('div','choice-chips');
     modes.setAttribute('role','group');modes.setAttribute('aria-label','Browse Harrison review');
@@ -334,7 +356,6 @@ window.HazzardPracticeDirectory = (() => {
         const link=reviewLink(key,ids,'','Harrison '+label+' · '+name);
         link.classList.add('review-chapter');
         link.prepend(element('span','review-number',label),element('span','review-title',name));
-        link.setAttribute('aria-label',label+' · '+name+' · '+ids.size+(ids.size===1?' question':' questions'));
         return {number,title:words(name),link};
       }).sort((a,b)=>Number(a.number)-Number(b.number));
       const terms=words(search.value).replace(/^ch(?:apter)? ?(?=\d)/,'').split(' ');
@@ -686,12 +707,18 @@ window.HazzardPracticeDirectory = (() => {
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
       const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-GB');
-      const open=HazzardMCQ.pick('setRows',{rows:shown,answers,...policy});
-      start.href=setURL(chapter,selection,!open.length);
-      start.textContent=open.length?'Start questions':'All answered · Redo these';
-      start.hidden=false;
+      const {available:open,held,redoCount}=HazzardMCQ.pick('setAvailability',{rows:shown,answers,...policy});
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      status.textContent=line(selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
+      if(!open.length&&held){
+        start.hidden=true;
+        status.textContent=line(countLabel+' · Available tomorrow');
+        return;
+      }
+      start.href=setURL(chapter,selection,!open.length);
+      start.textContent=open.length?'Start questions':redoCount&&redoCount<shown.length?'Redo '+number(redoCount)+' now':'All answered · Redo these';
+      start.hidden=false;
+      status.textContent=line(held?countLabel+' · '+number(open.length)+' available now':
+        selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
         countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet'));
     }
     function refresh(){
@@ -719,6 +746,7 @@ window.HazzardPracticeDirectory = (() => {
       if((visit||scroller===host)&&Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)scroller.scrollTop=prior.scroll;});
     });
     remember.refresh=refresh;
+    window.addEventListener('hazzard-review-day',refresh,{signal});
     return remember;
   }
   // Questions & progress: one open panel, the full question list with its Saved and Weak spots filters.

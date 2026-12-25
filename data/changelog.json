@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1008",
+      "date": "2026-12-25",
+      "changes": [
+        "Turn the phone sideways for more room to read a question or enlarge its picture.",
+        "The backup guide explains how to move your notebook from Safari to the iPhone Home Screen app.",
+        "Harrison review shows how many questions you can start today."
+      ]
+    },
+    {
       "version": "v1007",
       "date": "2026-12-25",
       "changes": [

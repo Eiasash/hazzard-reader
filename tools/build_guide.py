@@ -323,7 +323,7 @@ def steps(page, url):
     restore=control('#restoreNotebook')
     centre(save)
     yield ('Back up your progress',
-           'In Settings, scroll to Backup and tap Save file. Keep the file somewhere you can reach from the new phone. On that phone, tap Restore in Backup and choose the file.',
+           'In Settings, go to Backup and tap Save file. On your new phone, open Backup, tap Restore and choose the file. On iPhone, Safari and the Home Screen app keep separate notebooks. To move your progress, save the file from Safari to Files, then restore it in the Home Screen app.',
            228, [(save,'above-right'),restore])
 
 

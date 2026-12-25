@@ -175,7 +175,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // by the picker (HazzardMCQ.pick 'set': unanswered only, or Redo these; fresh order) and kept for this sitting in history.
     const practiceSetRun=!mockMode&&!todayMode&&params.get('set')==='1';
     // setOpenWork: the Saved and Weak spots filters start open work, as the Questions panel counts it.
-    let setPool=null,setAllAnswered=false,setOpenWork={allowDue:false,unansweredOnly:params.get('unanswered')==='1'};
+    let setPool=null,emptySet=null,setOpenWork={allowDue:false,unansweredOnly:params.get('unanswered')==='1'};
     const browsing=!mockMode&&!todayMode&&!conceptsMode&&!conceptCardId&&readerListRequest(params)&&
       (params.has('browse')||!bankMode||(!history.state?.mcqView?.id&&!history.state?.hazzardPracticeTab?.id&&
        !(history.state?.hazzardSnapshot?.mcq?.id&&!history.state?.hazzardSnapshot?.mcq?.browsing)));
@@ -201,7 +201,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // A Back entry or shared link can outlive its set. Retain this attempt's
     // grades, but never reopen a slot cleared in another set as a blank retry.
     function reconcilePractice(){
-      if(!freshSitting()||params.get('redoSet')==='1'||setAllAnswered)return;
+      if(!freshSitting()||params.get('redoSet')==='1'||emptySet)return;
       const list=visible(),pending=list.filter(q=>!retryAnswers.has(q.id));
       if(!pending.length)return;
       const ready=new Set(pick('ready',{rows:pending,answers,...setOpenWork,allowDue:savedOnly||setOpenWork.allowDue}).map(q=>q.id));
@@ -1086,11 +1086,14 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         HazzardSetComplete.mount(content,{title:retrySession?'No mistakes left':'Questions complete',steps:nextSteps()});
         return;
       }
-      if(setAllAnswered){
+      if(emptySet){
         syncCompanionMetadata(null);
         const n=setPool.length.toLocaleString('en-GB');
-        HazzardSetComplete.mount(content,{title:'All answered',notes:'<p class="meta">'+n+(setPool.length===1?' question':' questions')+' · all answered</p>',
-          steps:[{label:'All answered · Redo these',attrs:'data-mcq="redo-set"'},...nextSteps()]});
+        const redo=emptySet.redoCount;
+        HazzardSetComplete.mount(content,emptySet.held?{
+          title:'Available tomorrow',notes:'<p class="meta">You answered a related question today.</p>',steps:nextSteps()
+        }:{title:'All answered',notes:'<p class="meta">'+n+(setPool.length===1?' question':' questions')+' · all answered</p>',
+          steps:[{label:redo&&redo<setPool.length?'Redo '+redo.toLocaleString('en-GB')+' now':'All answered · Redo these',attrs:'data-mcq="redo-set"'},...nextSteps()]});
         mountQuestionControls(host);
         return;
       }
@@ -1591,12 +1594,15 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const serve=servable(),byId=new Map(items.map(q=>[q.id,q]));
           setPool ||= [...new Set(sessionIds||[])].map(id=>byId.get(currentId(id))).filter(serve);
           let built=history.state?.practiceSet;
-          if(!built){
+          emptySet=null;
+          // An empty result has no sitting to resume. Recheck availability
+          // after a day change or a grade made in another window.
+          if(!built?.ids.length){
             const set=pick('set',{rows:setPool,answers,...setOpenWork,weakDrill:params.has('weakDrill'),redo:params.get('redoSet')==='1',size:Number(params.get('setSize'))||0});
+            if(!set.ids.length&&setPool.length)emptySet=set;
             built={ids:set.ids};
             HazzardScreenResume.keep({practiceSet:built});
           }
-          setAllAnswered=!built.ids.length&&setPool.length>0;
           showSet(built.ids);
         }
         lawIds=new Set(collections.israeliLawEthics.ids);articleIds=new Set(collections.suppliedArticles?.ids||[]);
@@ -1833,7 +1839,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const built={ids:pick('set',{rows:setPool,answers,weakDrill:params.has('weakDrill'),redo:true,size:Number(params.get('setSize'))||0}).ids};
         const url=new URL(location.href);url.searchParams.set('redoSet','1');
         HazzardScreenResume.keep({practiceSet:built,sessionView:null},url);
-        retryAnswers.clear();clearedSlots.clear();setAllAnswered=false;showSet(built.ids);position=0;render();host.scrollTop=0;
+        retryAnswers.clear();clearedSlots.clear();emptySet=null;showSet(built.ids);position=0;render();host.scrollTop=0;
         host.querySelector('.mcq-stem')?.focus({preventScroll:true});return;
       }
       if(button.dataset.cross!==undefined){
@@ -2090,6 +2096,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
     });
     listen(window,'hazzard-review-day',()=>{
+      if(emptySet&&controller.active&&loaded){sync();return;}
       if(!todayMode||!controller.active||!loaded||reviewBatch?.day===HazzardReview.day())return;
       if(priorDay()){
         todayResetConfirm=false;

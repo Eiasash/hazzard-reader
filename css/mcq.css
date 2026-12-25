@@ -119,7 +119,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 
 #panel[data-current-pane="tools"][data-expanded="true"]{max-height:calc(var(--vv-height,100dvh) - 24px);max-block-size:calc(var(--vv-height,100dvh) - 24px)}
 body.statistics-open :is(#findToggle,.chapter-switch){display:none!important}
-body.statistics-open #readerViewport #statsViewport{padding-top:48px}
+body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-header-height,48px)}
 
 /* Keep the bank focused on the question and its answer options. */
 .mcq-question-tools{display:inline-flex;flex:none;margin-inline-start:auto}
