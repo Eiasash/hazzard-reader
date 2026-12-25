@@ -872,7 +872,7 @@ window.HazzardMCQ = (() => {
     return days>0?Math.max(1,Math.min(5,Math.ceil(unseen/days))):5;
   }
   function todayOrder(reviews,fresh){
-    // Spread the ten new slots across short visits even when thirty reviews are due.
+    // Spread the new slots across short visits even when thirty reviews are due.
     // Keep each queue in its own order, so the existing cursor still identifies a slot.
     if(!fresh.length||!reviews.length)return [...reviews,...fresh];
     const rows=[],total=reviews.length+fresh.length;
@@ -886,7 +886,7 @@ window.HazzardMCQ = (() => {
     const seed=todaySeed(day,run);
     const random=seededRandom(seed),selected=[],picked=new Map();
     const known=Object.values(shares).filter(n=>n>0),floor=known.length?Math.min(...known)/2:1;
-    const share=chapter=>shares[chapter]>0?shares[chapter]:/^ima-/.test(chapter)&&shares.articles>0?shares.articles:floor;
+    const share=chapter=>shares[chapter]>0?shares[chapter]:/^ima-(?!harrison-)/.test(chapter)&&shares.articles>0?shares.articles:floor;
     // Among equally eligible members of the selected chapter or weak rank,
     // prefer available translations. Source shares and chapter weights stay fixed.
     const choose=group=>{
@@ -1025,7 +1025,7 @@ window.HazzardMCQ = (() => {
       }
       return answer;
     }
-    const newCount=run?oldSession.size-dueIds.length:10;
+    const newCount=run?oldSession.size-dueIds.length:NEW_A_DAY;
     return {byId,answerFor,available,candidates,quota:batch.extra?0:Math.max(0,newCount-ownedNew.size),ownedNew:batch.extra?new Set():ownedNew,ownedDue:completedDue,dueIds,counts};
   }
   // Attempts kept outside the answer record and its log: a graded review record (an undone first answer leaves an
@@ -1045,6 +1045,8 @@ window.HazzardMCQ = (() => {
   }
   // Next keeps its open sitting and skips assignments still in use.
   const NEXT_SIZE=30;
+  // New questions in Today. Fifteen reaches the whole bank before the exam even when a third of the days are missed.
+  const NEW_A_DAY=15;
   // Pace counts the same eligible ungraded wordings, including slots in an open set.
   function unseenPool(items){
     return todayQuestions(items,{day:HazzardReview.day(),ids:[],answers:{},extra:true,next:true},null).candidates;
@@ -1526,7 +1528,7 @@ window.HazzardMCQ = (() => {
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
     stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
-    todayQuestions,nextPool,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
+    todayQuestions,nextPool,NEXT_SIZE,NEW_A_DAY,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };

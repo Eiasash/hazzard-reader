@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1015",
+      "date": "2026-12-25",
+      "changes": [
+        "Today now brings 15 new questions instead of 10, so you reach every question before the exam even if you miss a third of the days.",
+        "New questions follow the exam again: Delirium, Pressure Injuries, Parkinson Disease, Urinary Incontinence and the other chapters it asks most come up most. Since this morning Harrison chapters had taken more than half of the places.",
+        "The guide for new readers is up to date, with new pictures. Open it from How to use this site on Home.",
+        "New steps show how to put the reader on your phone, set your exam date, switch a question between Hebrew and English, and read the Current practice box."
+      ]
+    },
+    {
       "version": "v1014",
       "date": "2026-12-25",
       "changes": [
