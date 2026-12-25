@@ -304924,6 +304924,90 @@
       "locator": "PDF p. 6",
       "sha256": "29049f48abf5b1a320bd630a8defef7fd6d40d52990882834fdd7aab7df356bd",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/opening@eef1345d5710218f80ca64e25224528428ae022f4880c06e84de2b052cb10d2e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
+      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/option/1@b0a334964571e21995b57deb181726fb113ccbb5ea32e4388b5784435ca62339": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
+      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@13fdc50f27a2087f1f235390b422a6a8ba8dbc6942eadf67e7f8fc9e396e3526": {
+      "source": "guidelines/BIHS-Kulkarni-2023-hypertensive-crisis-JHumHypertens.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Medications Drug of choice Initially IV",
+      "sha256": "7d99e80c52291c9c5cda7aa03c6f2f87e226304d2c7b37ab31b98898fdd6af81"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@3c59cffdeaa136c5a5596079a37f889e9418fb82aefbca9f5c07552ca7059b16": {
+      "firstSix": "Journal of Human Hypertension 2023 37",
+      "locator": "PDF p. 1",
+      "sha256": "20bd5ff7332b20921e3efc927f64a3d7e6b7fa68ac3fa35345b870c8ac025ff6",
+      "source": "guidelines/BIHS-Kulkarni-2023-hypertensive-crisis-JHumHypertens.pdf"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@d62c7f20a7a99a128860d67d638948f5a7dcf4b94b16f1334066248e0ad4f4e7": {
+      "source": "guidelines/BIHS-Kulkarni-2023-hypertensive-crisis-JHumHypertens.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Nitroprusside may be considered as a",
+      "sha256": "7f0b860c6e1b66b1d5dcfd83b4c1de8a616bfd27f6a0cbb3a1a08d55d0b08271"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@fcc7a25fa5e7c4b264c62e5ae0e5e61cd4ebb7d37d1574b92921b8867592378f": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "הורדת ערך לחץ הדם לטווח של160/110",
+      "sha256": "b3a3f917c0aeffb74db1fd2ee4420056e22be32f5f422cffee16485473ad6389"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@16912a5b35cea9f998bb0aa2f9cdeba161fbf870d2d83c426c74157e88026c8c": {
+      "firstSix": "P Cornford Chair D Tilki Vice-chair",
+      "locator": "PDF p. 1",
+      "sha256": "83709de8535c69cfc201b31eba7a8d209abec7d8bee9aa337ad6157ea9692925",
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@20ef25e1e0e9fc5ab92976d971bf57f4a99844b81e63897e6dd0d076becb1ae6": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 129",
+      "firstSix": "Strong Do not offer ADT monotherapy",
+      "sha256": "6052895023abc30ee388cf0fd933bb4705d35d14fec8d8735ec4e6455f9ef756"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@dd25e948cfea4fd17e38b036a412681559703cddab8f8add6f45d30dd0c0000f": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 129",
+      "firstSix": "6.6.8 Recommendations for the first-line treatment",
+      "sha256": "ef99680b1e8b9058a3b8714334644990936eb293486b55fc869913f76d3432dc"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@dde6b4183b60a66b32b2fbe74f0fc23ac801ac41cb92aa98f5bfccbfdef48719": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "טיפול ב LHRH AGONIST ג",
+      "sha256": "904cc5a5cf8863d533adc1f6eb3f554744f255a382eeef2e79b5106a5fca3904"
+    },
+    "study/11s/row/d7ef8b2f033809bf7a50@d7ef8b2f033809bf7a509d0ff3ddfdd368d87b8ee725ee8b5508616b7db5833c": {
+      "firstSix": "מגיל 50 ועד 75 אחת לשנה",
+      "locator": "section: גילוי דם סמוי בצואה",
+      "sha256": "702dc20a3e55ac63e3c7c813542d430b0aa79639f8ca1b874ff8846afa0f993c",
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
+    },
+    "study/11s/sentence/f06e80ccfa4d863db841@f06e80ccfa4d863db841f2af8402d8f63396aa2260f94e26eecd50c874dedb98": {
+      "firstSix": "מגיל 50 ועד 75 אחת לשנה",
+      "locator": "section: גילוי דם סמוי בצואה",
+      "sha256": "702dc20a3e55ac63e3c7c813542d430b0aa79639f8ca1b874ff8846afa0f993c",
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
+    },
+    "study/92s/row/6e2e3a4b602da2610e10@6e2e3a4b602da2610e100dc1f03b4b2240ba39d09b33bbc289dd17f297ef4eb5": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מתי בודקים מגיל 50 ועד 75",
+      "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
+    },
+    "study/92s/sentence/3fd9a36edabb95f48d93@064340411824400c40def7d56a19d2c91c768e253e7319fc8c7e07286bf7a777": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מתי בודקים מגיל 50 ועד 75",
+      "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
     }
   },
   "corrections": {
@@ -308216,8 +308300,8 @@
       "issue": "blocks-2412/mcq-a783600c347387919b4a077a"
     },
     "question/mcq-ac3eccdcd0b272b7e74ac6e3": {
-      "change": "600f46907b8ac9fc38d8be17487c814053edb7f2f2629e5a5b409debaa61128b",
-      "issue": "blocks-2412/mcq-ac3eccdcd0b272b7e74ac6e3"
+      "issue": "leftovers-2412/mcq-ac3eccdcd0b272b7e74ac6e3",
+      "change": "e65a7620f223d1a60a18946c7dee3dec1730be78ff2f5c2696c3711941f9da71"
     },
     "question/mcq-ad8f9b04acffdb6278c04c33": {
       "change": "1f13d730ed365e967ff748d3c8c719bc521b1513528f8eef0a3c22b785555bb5",
@@ -308868,8 +308952,8 @@
       "change": "57f3c4dfcaf1c155207ae1893266569cfb836403dc333c1bea50f76ccebabb6b"
     },
     "study/11s": {
-      "change": "33bb833ee1e6c445ad4aab5f165cc15e46b568cfc589953bf4ad103da3a4cddf",
-      "issue": "fix-agy-2412/11s"
+      "issue": "leftovers-2412/11s",
+      "change": "d5f96100dfba33a139d398bb44d0a3bf55aa47afc80c8e57bdb907263177a48b"
     },
     "study/14s": {
       "change": "c820f52862d694718824a5122b5d559a432b1ca43b0a51bcf6f47ed66a45941a",
@@ -308972,8 +309056,8 @@
       "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
-      "issue": "hazzard-study#ch92",
-      "change": "8f4ab535d2d92d2afc2947c3cca4d600be5ab05f933822529fb24f09b8082855"
+      "issue": "leftovers-2412/92s",
+      "change": "196c26c4a9255811f4c5cbfa3ba1251966e44961e4393bc21bf0b0886bad5b08"
     },
     "study/95s": {
       "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
@@ -316600,8 +316684,8 @@
       "change": "51374d87ff724ea2c7a05b252f9996bb0a5cdf144e3e87eb67836913f9108da9"
     },
     "question/mcq-7f305fad6d80bcc05afcae72": {
-      "change": "2710c7727a0a5ed35c287bd86b2759996e9691042437a58c7b29307ef75c5902",
-      "issue": "blocks-2412/mcq-7f305fad6d80bcc05afcae72"
+      "issue": "leftovers-2412/mcq-7f305fad6d80bcc05afcae72",
+      "change": "abc33a2bd8496dd74f2ec8f0089e2a2cddab62c889a558be87a18a234fc2d06e"
     },
     "question/mcq-93b284dfc4d5668ada0aa526": {
       "change": "6c58e15f3375ffce9e8cdd0b4c101ac31c8b69917270e9592b2125bd7dc50bc2",
@@ -326808,8 +326892,8 @@
       "change": "dfb857ef16c1c9979c1ff7bdb7cf5d1418f3bb11a7d6d03527e65dc6cd042dd8"
     },
     "question/mcq-4e25c3eff12e941516a70d35": {
-      "issue": "meaning-meaning-b10-mcq-4e25c3eff12e941516a70d35",
-      "change": "8f0b5dcc04015ad17c00fee4e4a0441ea98c844eebe40adc5138b2f97fad15b0"
+      "issue": "leftovers-2412/mcq-4e25c3eff12e941516a70d35",
+      "change": "c6efa1244749761bc9c58bcb4a96c8c39bc55af718b703643d4d4f6dc677141e"
     },
     "question/mcq-d158e076b089da06ddaab3dd": {
       "issue": "parked-unchecked-16.12.2026",
@@ -329232,8 +329316,8 @@
       "change": "46deeb43ec3cdfc8d3e61023e6a2da3be898cc49248d89d7c2c8407743ffa45c"
     },
     "question/mcq-6df905e116f7e036280958f5": {
-      "change": "8549f9db7b4037a8e14317ffe6fe961c169dbe3cb298607dc12567debce69185",
-      "issue": "blocks-2412/mcq-6df905e116f7e036280958f5"
+      "issue": "leftovers-2412/mcq-6df905e116f7e036280958f5",
+      "change": "8e1404edb1a8adf0cdfb4e86656de70b35ec9fd074caecd997ea414d330606fd"
     },
     "question/mcq-696d0992adfba82092b0fe89": {
       "issue": "parked-unchecked-16.12.2026",
@@ -333064,8 +333148,8 @@
       "change": "77e8a2d2434232fb3491ff28ca1639d46a38026acb2b87ce84ed3a4ffda63b3b"
     },
     "question/mcq-331ba72df38f92e009585738": {
-      "issue": "closeout2212/mcq-331ba72df38f92e009585738",
-      "change": "43053a7dfa80eea100ea3274d457d86e11a6e9f0e4f115c0fc01142e6258f66c"
+      "issue": "leftovers-2412/mcq-331ba72df38f92e009585738",
+      "change": "cba3807be98d6a05469724984d96db6e46f0bfdd6a306c0b3bd25993e5c1ffa7"
     },
     "question/mcq-3e9b544b729728bac5b28c1c": {
       "issue": "reread-2412/mcq-3e9b544b729728bac5b28c1c",
@@ -333088,8 +333172,8 @@
       "change": "89c77d7d4c55f2bb51b5726ff8b8abc817e2bc7aa399b9f420ec7a836987b2aa"
     },
     "question/mcq-6cfc83a974ce198e6b184908": {
-      "issue": "closeout2212/mcq-6cfc83a974ce198e6b184908",
-      "change": "e761c40685baf253f4412ea2fcadbc93d6e2c12d56c37a9a54aceeb3447b57d9"
+      "issue": "leftovers-2412/mcq-6cfc83a974ce198e6b184908",
+      "change": "0d195a7d695c8d97802cc2792870f2268ac90185cc1d020c000a598ff1001b08"
     },
     "question/mcq-782b1cd4321417375c1e6758": {
       "issue": "closeout2212/mcq-782b1cd4321417375c1e6758",
@@ -333724,8 +333808,8 @@
       "issue": "blocks-2412/mcq-898666baf9496c7d8416520f"
     },
     "question/mcq-9a99d84c53c51ab5655c9e9f": {
-      "change": "444f5a0100f2935e0b1cde687b4f913f13b063138b2706275d3669fee069b0db",
-      "issue": "blocks-2412/mcq-9a99d84c53c51ab5655c9e9f"
+      "issue": "leftovers-2412/mcq-9a99d84c53c51ab5655c9e9f",
+      "change": "9cee79f06b7086b6518e8b5a2e80dfa90de1d601f05d1298c11658fcddd5869a"
     },
     "question/mcq-d79d36476fe3e232ef569c3b": {
       "change": "5b19763066670bdcd496a5e0974930aaadf8f509e7955ad023f4933249348e1d",
@@ -333788,8 +333872,8 @@
       "issue": "blocks-2412/mcq-538cb2dab0c6ea72540a81e9"
     },
     "question/mcq-632ba530eb4611e16d60adfe": {
-      "change": "cfb5412d2a0d735bf2737ed1865b1b2187b2a848799c5e5451bbcf323a2f9114",
-      "issue": "blocks-2412/mcq-632ba530eb4611e16d60adfe"
+      "issue": "leftovers-2412/mcq-632ba530eb4611e16d60adfe",
+      "change": "021e2946b0fc40a24ccdf5a4b34762d2e730b3959eb3897372b94cdb8cc3faf0"
     },
     "question/mcq-79f5aabcf9100a6621351cea": {
       "change": "914b5bc292e8d00c216a5805e52a2e332f1275b23324f361ceadbb91ffad286d",
@@ -335392,8 +335476,8 @@
       "issue": "blocks-2412/mcq-08dd12ad61563ba7bebbc2c6"
     },
     "question/mcq-0947b48e79a07efcdf863ce7": {
-      "change": "0d9301dbcb16dab2b40ab843065e6f7192dc979c332ed7e1c30ce0fc12b25889",
-      "issue": "blocks-2412/mcq-0947b48e79a07efcdf863ce7"
+      "issue": "leftovers-2412/mcq-0947b48e79a07efcdf863ce7",
+      "change": "6b2d2a0e2058ce0a9997ea4a15266d246ec633d4e33704ddb070a833ceeda933"
     },
     "question/mcq-094e0babd0a33aa268c74793": {
       "change": "ec37d0b93bf743ebfe15754f19e5e3fecab3c8082b50db6de01a45224fe1f352",
@@ -335628,8 +335712,8 @@
       "issue": "blocks-2412/mcq-21d2b9471778b510c79c6508"
     },
     "question/mcq-22da1112fdce24a1f0ac6396": {
-      "change": "d86dd3dca1db2f9e0659c2565a2106a6dc88fec1479d6c6c5bfc061bfe0aa222",
-      "issue": "blocks-2412/mcq-22da1112fdce24a1f0ac6396"
+      "issue": "leftovers-2412/mcq-22da1112fdce24a1f0ac6396",
+      "change": "cb400a2b9a40168d6f295cffe910cec171f3495edaa55ae40ab88069acf944d6"
     },
     "question/mcq-230d7cf391c892f537f3b7f5": {
       "change": "a009c89f6dbb2ba764b7101ae95b46bf08362477a74ad77e51854c6689f7d2e1",
@@ -335672,8 +335756,8 @@
       "issue": "blocks-2412/mcq-2a73c3f5ee1b2f6f7c77bd81"
     },
     "question/mcq-2b36ded5b79a9ea3486caefa": {
-      "change": "9b09d41010d9412b5de0d8b2c77d2e90443707e05c4189f8ba41e928ab84704a",
-      "issue": "blocks-2412/mcq-2b36ded5b79a9ea3486caefa"
+      "issue": "leftovers-2412/mcq-2b36ded5b79a9ea3486caefa",
+      "change": "7171093ea3970ee522e59d3cba7c95c26517fc562de18c8104cfb68cc725c373"
     },
     "flashcard/ch33-study-12": {
       "change": "5c4c38c810053bf369422e2e8b6f8a42ccab652ada7ff71cf433f658a060f1d6",
@@ -335776,8 +335860,8 @@
       "issue": "blocks-2412/mcq-3268a560461467cf9e81efa9"
     },
     "question/mcq-328ec4499bc9b0e5eada653c": {
-      "change": "894aee2ff5ce45f9e4378d0a82d66234f818a827b4fd76442aa1d46a83c10806",
-      "issue": "blocks-2412/mcq-328ec4499bc9b0e5eada653c"
+      "issue": "leftovers-2412/mcq-328ec4499bc9b0e5eada653c",
+      "change": "5eec0ddb92a969887665472b3dbccbf12977b7304020e3b5b21f11ed86dd706f"
     },
     "question/mcq-3392b5749ad68fa33976edee": {
       "change": "d34181f99b86fb0b1b35a42b9d3519556acfd9a726e7e0701df685d954acfbf1",
@@ -335792,8 +335876,8 @@
       "issue": "blocks-2412/mcq-343ec151726f3da5b6945773"
     },
     "question/mcq-34bc5211abaa9726e5cc969d": {
-      "change": "ec4b927c52149e3bc15a889f4353ebdc6df3537750ad026899887b78a639169d",
-      "issue": "blocks-2412/mcq-34bc5211abaa9726e5cc969d"
+      "issue": "leftovers-2412/mcq-34bc5211abaa9726e5cc969d",
+      "change": "50230e87b75099673954b1085ac471749c760d8b75a9f9c51a037840add3b838"
     },
     "question/mcq-34fda92cc9da0a949200ac61": {
       "change": "217056e9ef848af8988424a3478b17525e0f03f6b86c5fdbe1cb2e02a8ffad01",
@@ -335908,8 +335992,8 @@
       "issue": "blocks-2412/mcq-4b889e042763375fce9f63c3"
     },
     "question/mcq-4c662b89a75bb496e8590a81": {
-      "change": "74f0ff323a3d2a0334a5456f2ae80f007bbd0f1238087bc77bef507938687c7a",
-      "issue": "blocks-2412/mcq-4c662b89a75bb496e8590a81"
+      "issue": "leftovers-2412/mcq-4c662b89a75bb496e8590a81",
+      "change": "33496be0c4a11e90a71c05cfb955dc4d88389db4fa665eb01c7ee07cf1fb7e31"
     },
     "question/mcq-4cf4744ed294373ebf68c34b": {
       "change": "e63df06a71b022a110b13d439998d5815be2cf389ee157b4c8c59d0b0e0dd1f8",
@@ -335956,8 +336040,8 @@
       "issue": "blocks-2412/mcq-523aa521fc2265ac817fbc87"
     },
     "question/mcq-5245fce4d0e63cdf82c219df": {
-      "change": "ca2d21498c18575be32546f79a73db0bc5d0f044fcb67575e4d6f405c411d6fe",
-      "issue": "blocks-2412/mcq-5245fce4d0e63cdf82c219df"
+      "issue": "leftovers-2412/mcq-5245fce4d0e63cdf82c219df",
+      "change": "459700e48730ba86d09e172012c398e2e458cce9f1f549f316cea6d23f2d221d"
     },
     "question/mcq-5272b71dabe1b0a79fc27593": {
       "change": "f773298d71e2abb338c9cb7214fa092b597e13b3cc4950c22362908d9634a374",
@@ -336404,8 +336488,8 @@
       "issue": "blocks-2412/mcq-a981e88a5edc877d074b6959"
     },
     "question/mcq-a990b8a54534867f4e3736c3": {
-      "change": "7b73ed476332b0120c14c3b51953402061c7a1e9f02a650b259e00030f637857",
-      "issue": "blocks-2412/mcq-a990b8a54534867f4e3736c3"
+      "issue": "leftovers-2412/mcq-a990b8a54534867f4e3736c3",
+      "change": "f3cf218e510a9065bfe618a4b66f5192e6ff9dc82cef15c53a4c2f99516fe862"
     },
     "question/mcq-aa67bff91d6a0eadb39fcc35": {
       "change": "b515c4aad99e6254efcb779148e7dc3eb6f1520f54b3e14813376a1c531e8f5f",
@@ -336504,8 +336588,8 @@
       "issue": "blocks-2412/mcq-bd3b28a9b5f96e4bc21a21f8"
     },
     "question/mcq-be5bf5e10be4bec52716e6f2": {
-      "change": "ddfc39f4bce3753a5828ba94bd3bc0db12c93da6fb67871008814383d324021d",
-      "issue": "blocks-2412/mcq-be5bf5e10be4bec52716e6f2"
+      "issue": "leftovers-2412/mcq-be5bf5e10be4bec52716e6f2",
+      "change": "011d8a27e6d22171bef3fbb273bdc5ba0023fcd738ac6c996572afbc30144b93"
     },
     "question/mcq-beaedd798c4277b69f2a1f14": {
       "change": "aaa6f603fec1542db42e60c42bf4f81d996ef4b9bad9ef0e951b6b2f8f0b3fa6",
@@ -336676,8 +336760,8 @@
       "issue": "blocks-2412/mcq-ed74fba33940684848414e88"
     },
     "question/mcq-ee47ca0aec74abb3710792ac": {
-      "change": "9d4e828f7103861face3c65ca9c95e1e486626a830c0c272ac84c1d0c61bcb64",
-      "issue": "blocks-2412/mcq-ee47ca0aec74abb3710792ac"
+      "issue": "leftovers-2412/mcq-ee47ca0aec74abb3710792ac",
+      "change": "5674f311a0ffbf96888faa2657f18812b7a7a5b686bd5bf5b658f380bd9e3bd1"
     },
     "question/mcq-f0713090734a47c3aed3dcdb": {
       "change": "1c32aa0af7094177b2e208b3c7b7b1fecbd094ea40e3686d3dd17de0b786528c",
@@ -336692,8 +336776,8 @@
       "issue": "blocks-2412/mcq-f1ea82457d39d49c6b784082"
     },
     "question/mcq-f2cd0f318deb72ed8d76221f": {
-      "change": "a8fec0d3ee4f871319431c2527b6c9d8740196a653575f1f5ce2417054ed9fe1",
-      "issue": "blocks-2412/mcq-f2cd0f318deb72ed8d76221f"
+      "issue": "leftovers-2412/mcq-f2cd0f318deb72ed8d76221f",
+      "change": "fe16bfb3989887e618163737b00e94a0597cd0aa16c219eef37743fcdcca6074"
     },
     "question/mcq-f2fa2020050b1185cfdb8d59": {
       "change": "ed2fd4f59cf8e8f6435ddff21ab18605cdb743fe7e6082ceda53fa3941e8cc95",
@@ -336886,6 +336970,18 @@
     "flashcard/ch99-study-recall-8": {
       "issue": "editions-2512/flashcard-ch99-study-recall-8",
       "change": "ab9d89aa5d390c1b184a6da5f085af8bc107b5baaaf29d0d627ac017e2c0e3da"
+    },
+    "question/mcq-85b9fc66315558621cd7fe97": {
+      "issue": "leftovers-2412/mcq-85b9fc66315558621cd7fe97",
+      "change": "afff0c5d340677af6b010fc9cab0d4fc14431a72b291155c0ba59b35bdc9272c"
+    },
+    "question/mcq-cc7d94b5a8b9df97a06371d2": {
+      "issue": "leftovers-2412/mcq-cc7d94b5a8b9df97a06371d2",
+      "change": "fea2456ed75667a665b83e3092b3029fb4fdecf42ff20fab65b7caa1fa33a147"
+    },
+    "question/mcq-ef181ff7582c328aa21f57d9": {
+      "issue": "leftovers-2412/mcq-ef181ff7582c328aa21f57d9",
+      "change": "de224a18ededeb2e4d4d047dccaf3350f8b8fddedfa97717292f926c8b79009a"
     }
   }
 }
