@@ -261,9 +261,9 @@ def steps(page, url):
 
     go('?chapter=58s&focus=revision')
     frame=control('#study-key-numbers .reading-table-frame')
-    centre(frame)
+    centre(frame.locator('summary').first)
     yield ('Open a table',
-           'In Revision, look under Key numbers. Tap the table title to see the rows, or tap Full screen for a larger view. The bookmark saves the table in Notebook.',
+           'Tables with up to six rows open automatically. Tap the title to open or close a table. Full screen enlarges it. The bookmark saves it in Notebook.',
            313, [(frame.locator('.open-table').first,'left')])
 
     go('?chapter=59s&focus=full&chapterTop=1')
@@ -277,7 +277,7 @@ def steps(page, url):
     control('#copy .open-printed-table:visible').click()
     page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
     yield ('Enlarge a printed table',
-           'In Book, tap Full screen beside a printed table. Tap Actual size and drag to read a section. Fit shows the whole table again.',
+           'Tap Printed page beside a text table, or Full screen for a photograph. Use Next and Prev for extra pages. Tap Actual size to enlarge and Fit to see the whole page.',
            366, [(control('#imageZoom .zoom-actual'),'below-right')])
 
     go('?chapter=50', 1500)

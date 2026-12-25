@@ -340,7 +340,7 @@ async function landOnPassage(node){
   if(HazzardRevisionFocus.hides(node))HazzardRevisionFocus.sync(!!node.closest('[data-reading-quick-only]'));
   // A link to a specific row has priority over the table's title.
   const row=node.closest('tr');
-  const figure=node.closest('figure,.reading-table-frame');
+  const figure=node.closest('.reading-table-frame')||node.closest('figure');
   const source=row||figure?.querySelector('details.reading-table > summary')||
     (node.matches('img,svg')&&figure?figure:node);
   const range=document.createRange();
@@ -947,7 +947,7 @@ function setReadingFold(fold,open){
 function markDefaultDisclosures(root=host.copy){
   if(!root)return;
   for(const d of root.querySelectorAll('details')){
-    if(root===host.copy&&host.readingPage)setReadingFold(d,!d.classList.contains('reading-table'));
+    if(root===host.copy&&host.readingPage)setReadingFold(d,d.matches('.reading-table')?d.open:!d.matches('.reading-guide'));
     if(d.open)d.dataset.defaultOpen='1';
     else delete d.dataset.defaultOpen;
   }

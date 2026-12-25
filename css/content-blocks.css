@@ -64,7 +64,7 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
-    .study-current-practice,.book-section-notes,.reading-sources,.clinical-sources,
+    .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
   margin-block:.55em;
   padding:0;
@@ -113,8 +113,9 @@ body #reader #copy :is(.content-note,.study-group[data-study-group="traps"]) .mi
 body #reader #copy .read-inline-question {
   margin-inline:calc(-1 * var(--reading-inset) - 3px) calc(-1 * var(--reading-inset) - 1px);
 }
-body #reader #copy .content-note > p[data-content-block="how-to-read"] {margin:0}
-body #reader #copy .content-note:has(> [data-content-block="how-to-read"]) {margin-block:.25em 1em}
+body #reader #copy.reading-copy .reading-guide {margin-block:.55em 1em;padding-block:0}
+body #reader #copy.reading-copy .reading-guide[open] {padding-block-end:.5em}
+body #reader #copy.reading-copy .reading-guide > summary > p {display:inline;margin:0;font:inherit}
 body #reader #copy details.study-current-practice[open] > :last-child,
 body #reader #copy details.study-current-practice[open] > .note > p:last-child {margin-block-end:0}
 body :is(#reader #copy,#panel #cramBody,#tableViewer)
@@ -200,7 +201,7 @@ body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cr
   border:0;padding:0;margin-block:0;
 }
 body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
-  padding-block:.62em .32em;min-block-size:44px;align-content:center;margin-block-end:.2em;
+  min-block-size:44px;align-content:center;
 }
 body #reader #copy.reading-copy h3:not(summary *) {
   font:var(--subsection-title)!important;border:0;background:none;margin-block:1.3em .38em;padding:0;
@@ -228,7 +229,7 @@ body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.law-s
 }
 body #reader #copy.reading-copy :is(ul,ol)>li::marker {color:var(--accent);font-weight:600}
 body #reader #copy.reading-copy li>:is(ul,ol):not([hidden]) {margin-block:.35em .6em}
-body #reader #copy.reading-copy [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key]),.reading-revealed-target) {display:none}
+body :is(#reader #copy.reading-copy,#tableViewer) [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key]),.reading-revealed-target) {display:none}
 body #reader #copy.reading-copy .reading-table-frame:not([hidden]) {
   --table-wash:color-mix(in srgb,var(--accent-soft) 54%,var(--surface));
   position:relative;isolation:isolate;box-sizing:border-box;max-inline-size:100%;min-inline-size:0;
@@ -275,8 +276,22 @@ body #reader #copy.reading-copy .reading-table-frame :is(button,summary):focus-v
 body #reader #copy.reading-copy details.reading-table>table {
   box-sizing:border-box;inline-size:100%;min-inline-size:0;margin:0;border:0;border-collapse:collapse;
 }
-body #reader #copy.reading-copy details.reading-table>img {
+body #reader #copy.reading-copy details.reading-table>img:not([hidden]) {
   display:block;max-inline-size:100%;block-size:auto;padding:6px;box-sizing:border-box;margin:0 auto;
+}
+body #reader #copy.reading-copy .with-plate .reading-table-meta {
+  padding-inline-end:17em;
+  & .reading-table-kind {display:none}
+  & .reading-table-count::before {content:none}
+}
+body #reader #copy.reading-copy .with-plate .table-actions>button {padding-inline:4px}
+#imageZoom .zoom-pages {
+  flex:1 0 100%;display:flex;justify-content:center;align-items:center;gap:.75em;
+  font:600 var(--type-control)/1.35 var(--ui);
+}
+body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) thead {
+  position:sticky;inset-block-start:var(--reading-top-clearance,var(--active-header-height,0px));
+  z-index:1;background:var(--surface);box-shadow:0 1px var(--rule);
 }
 /* Let the longest word in each column set its minimum, then share the
    remaining width. Unlike anywhere, break-word preserves intrinsic widths.
@@ -286,8 +301,16 @@ body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :i
 body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :is(td,th) :where(*) {
   word-break:normal;overflow-wrap:break-word;hyphens:manual;
 }
-body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) :is(td,th) {
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :is(td,th) .reading-quantity {white-space:nowrap}
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table tfoot td.printed-notes {
+  font:400 max(13px,var(--type-small))/1.45 var(--reading);
+  & > p {margin:0;font:inherit}
+  & > p + p {margin-block-start:.5em}
+}
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table:not(.phone-records) :is(td,th) {
   min-inline-size:0;padding:7px 9px;vertical-align:top;
+  &.table-phrase {min-inline-size:10em}
+  &.table-prose {min-inline-size:15em}
 }
 @media (width < 700px) {
   :root {--note-bar:2px}
@@ -298,15 +321,15 @@ body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) 
     inline-size:auto;max-inline-size:none;
     &.reading-table-frame {margin-inline:calc(-1 * var(--reading-inset) - 1px)}
   }
-  body #reader #copy.reading-copy details.reading-table:not(.fit-cards)>table.phone-records {
-    padding:0 var(--reading-inset) 6px;
-  }
   body #reader #copy.reading-copy details.reading-table>summary.reading-table-title:not([hidden]) {
     padding-inline:var(--reading-inset);
     &::before {inset-inline-start:calc(var(--reading-inset) + 2px)}
   }
-  body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr:first-child {border-block-start:0}
+  body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr {
+    margin:0;border:0;border-block-start:1px solid var(--rule);border-radius:0;
+  }
+  body #reader #copy.reading-copy details.reading-table>table.phone-records tbody:first-of-type tr:first-child {border-block-start:0}
 }
 @media (width >= 700px) {
-  body #reader #copy.reading-copy details.reading-table:not(.fit-cards)>table :is(td,th) {min-inline-size:0;padding:8px 12px}
+  body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table:not(.phone-records) :is(td,th) {padding:8px 12px}
 }

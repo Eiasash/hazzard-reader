@@ -122,7 +122,7 @@ const {$, readerScroll, chapterHeader, markBar, findBar, panel, currentPrimarySc
     const t=e.touches[0],vw=window.visualViewport?.width||window.innerWidth;
     if(t.clientX<28||t.clientX>vw-28)return;
     const target=e.target;
-    if(!target?.closest?.('#readerViewport')||target.closest('.table-wrap,table,.rehab-table,.mcq-lab-scroll,#imageZoom,input,select,textarea,dialog,#chapterHeader,#bottomSlot,#markBar,#highlightEditor,#fastScroll'))return;
+    if(!target?.closest?.('#readerViewport')||target.closest('.table-wrap,table,.mcq-lab-scroll,#imageZoom,input,select,textarea,dialog,#chapterHeader,#bottomSlot,#markBar,#highlightEditor,#fastScroll'))return;
     for(let n=target;n&&n!==readerScroll&&n!==document.body;n=n.parentElement){
       if(n.scrollWidth>n.clientWidth+4&&getComputedStyle(n).overflowX!=='visible')return;
     }
@@ -226,7 +226,54 @@ for(const marker of reader.copy.querySelectorAll('a.pg,.exam-page-badge')){
    block.insertBefore(marker,block.querySelector(':scope > .exam-links'));
 }
 HazzardChapterContent.placeOpeningPage(reader.copy,reader.cid);
+const registerLayoutPart=part=>{
+  const unit=reader.unitMap.get(part.dataset.unit);
+  if(unit&&!unit.parts.includes(part))unit.parts.push(part);
+};
 const figureId=node=>node?.textContent.trim().match(/^(?:Hazzard 8e,?\s*)?(fig(?:ure)?\.?|table)\s+(\d+)[–-](\d+[a-z]?)(?![\w-])/i)?.slice(1).map((part,i)=>i===0?(/^fig/i.test(part)?'figure':'table'):part.toLowerCase()).join('-');
+// Keep the original short label for saved units, and show the authored
+// legend once in both the reading column and the full-size viewer.
+function flowingLegend(caption,next,text){
+  const id=figureId(caption);
+  if(!id||figureId(text)!==id||!text.matches('.note > p,p:has(> em:first-child),p:has(> span:first-child + em)'))return caption;
+  const original=document.createElement('span');
+  if(id.startsWith('table-'))original.className='sr-only';
+  else original.hidden=true;
+  original.append(...caption.childNodes);
+  const lead=text.querySelector(':scope>em,:scope>strong');
+  const split=id.startsWith('table-')&&lead&&figureId(lead)===id&&lead.textContent.trim()!==text.textContent.trim();
+  const legend=split?lead:text;
+  caption.append(original,legend);
+  if(next!==text&&!next.textContent.trim()&&!next.querySelector('img,[id]'))next.remove();
+  return legend;
+}
+function presentFigure(figure,caption,legend,label){
+  HazzardReading.figureCredits(legend,label,registerLayoutPart);
+  if(!/^figure\s+\d+/i.test(legend.textContent.trim())){
+    // Some Summary illustrations have just the title in the text.
+    caption.prepend(HazzardChapterContent.layoutElement('span','',label+': '));
+  }else{
+    const walker=HazzardChapterContent.proseWalker(legend),first=walker.nextNode();
+    if(first){
+      // A registered sentence boundary can separate the number from its stop.
+      if(first.data.toLowerCase()===label.toLowerCase()){
+        first.data=label;
+        const after=walker.nextNode();
+        if(after)after.data=after.data.replace(/^\.(?=\s)/,':');
+      }else first.data=first.data.replace(/^figure\s+(\d+[-–.]\d+[a-z]?)\.?(?=\s+(?!\(continued\):))/i,'Figure $1:');
+    }
+  }
+  let next=figure.nextElementSibling;
+  while(next?.matches('[data-reader-metadata],:is(p,span):has(>a.pg:only-child)'))next=next.nextElementSibling;
+  const words=next?.matches('p:has(strong)')&&/^In words \((Figure \d+[-–.]\d+[a-z]?)\)$/i.exec(next.textContent.trim());
+  // A continuation crop can have a panel letter only in its explanation.
+  const continued=/\bcontinued\b/i.test(figure.querySelector('img').alt);
+  if(words&&next.nextElementSibling?.matches('ol')&&
+     (words[1].toLowerCase()===label.toLowerCase()||continued&&words[1].slice(0,-1).toLowerCase()===label.toLowerCase()&&/[a-z]$/i.test(words[1]))){
+    const note=document.createElement('div');note.className='content-note figure-words';
+    note.append(next,next.nextElementSibling);figure.append(note);
+  }
+}
 function hidePrintedCaption(node,id,sourceLinks,insideFigure=false){
   if(!node||figureId(node)!==id)return false;
   const value=node.textContent.trim();
@@ -269,6 +316,13 @@ for(const figure of reader.copy.querySelectorAll('figure:has(img)')){
   let next=figure.nextElementSibling;
   while(next?.matches('[data-reader-metadata],:is(p,span):has(>a.pg:only-child)'))next=next.nextElementSibling;
   const text=next?.matches('p')?next:next?.querySelector(':scope > p:first-child');
+  const file=img.dataset.src||img.getAttribute('src')||'';
+  const number=img.alt.match(/^Figure\s+(\d+[-–.]\d+[a-z]?)\b/i)?.[1]||
+    file.match(/_figure-?(\d+-\d+[a-z]?)(?=[_.-])/i)?.[1];
+  if(caption&&number){
+    presentFigure(figure,caption,flowingLegend(caption,next,text),'Figure '+number);
+    continue;
+  }
   if(printed){
     const id=figureId({textContent:img.alt})||figureId(caption),sourceLinks=new Map();
     if(!id)continue;
@@ -311,15 +365,7 @@ for(const figure of reader.copy.querySelectorAll('figure:has(img)')){
     }
     continue;
   }
-  if(!caption||!text||!figureId(caption)||figureId(text)!==figureId(caption)||!text.matches('.note > p,p:has(> em:first-child),p:has(> span:first-child + em)'))continue;
-  // This crop has no printed legend. Present its real caption once, alongside the image.
-  const id=figureId(caption);
-  const original=document.createElement('span');
-  original.className='sr-only';original.append(...caption.childNodes);
-  const lead=text.querySelector(':scope>em,:scope>strong');
-  const separate=lead&&figureId(lead)===id&&lead.textContent.trim()!==text.textContent.trim();
-  caption.append(original,separate?lead:text);
-  if(next!==text&&!next.textContent.trim()&&!next.querySelector('img,[id]'))next.remove();
+  if(caption)flowingLegend(caption,next,text);
 }
 // A page break between a figure and a heading belongs to the following section.
 for(const line of reader.copy.querySelectorAll('p:has(>a.pg:only-child)')){
@@ -367,10 +413,6 @@ for(const block of reader.copy.querySelectorAll(':is(li,p,td,th,dd):has(a[href])
   if(parts.every(a=>a.getAttribute('href')===href)&&parts.map(a=>a.textContent).join('').replace(/\s+/g,'')===block.textContent.replace(/\s+/g,''))for(const a of parts){a.dataset.standaloneLink='';a.dataset.splitLink='';}
 }
  HazzardChapterContent.wrapInlineCitations(reader.copy,{studySources:/^(?:\d+s|laws|articles)$/.test(reader.cid)});
- const registerLayoutPart=part=>{
-   const unit=reader.unitMap.get(part.dataset.unit);
-   if(unit&&!unit.parts.includes(part))unit.parts.push(part);
- };
  if(/^laws?$/.test(reader.cid))HazzardReading.prepareLawSources(reader.copy,registerLayoutPart);
  HazzardReading.arrange(reader.copy,reader.cid,registerLayoutPart);
  if(/^\d+$/.test(reader.cid))HazzardReading.prepareBook(reader.copy,reader.cid);
