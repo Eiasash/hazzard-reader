@@ -311,7 +311,7 @@ Baseline hematocrit above 50% is a pre-treatment caution. **Above 54% during the
 
 Universal ovarian failure causes rapid BMD loss during the **first 3 to 5 years** after menopause. BMD decline slows after that initial window. Ask women aged 65 years or older about prior fragility fractures and family fracture history. Also ask about historical height loss of 10 cm (4 in) or more, and assess overall fracture risk.
 
-> Current practice (not the book): Image the spine at a historical height loss of **4 cm or more**, a lower threshold than 10 cm — UK National Osteoporosis Guideline Group (NOGG), 2022.
+> Current practice (not the book): The book's height-loss cut-off is higher than today's: image the spine at a historical loss of **4 cm or more**<span class="study-source-link"> — UK National Osteoporosis Guideline Group (NOGG), 2024</span>.
 
 Table 97-4 (p. 1533): sexual, psychological and physical signs that fit low testosterone, none of them specific.
 
@@ -336,7 +336,7 @@ Table 97-6 (p. 1534): what testosterone treatment improves in the short term and
 | ↑ Bone mineral density | Formulation-related adverse effect |
 | ↑ Hemoglobin | Obstructive sleep apnea (rare) |
 
-<p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">UK National Osteoporosis Guideline Group (NOGG)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=97#p1533">Hazzard p. 1533–1536</a>; <a href="?chapter=97#book-table-97-4">Table 97-4</a>; <a href="?chapter=97#book-table-97-5">Table 97-5</a>; <a href="?chapter=97#book-table-97-6">Table 97-6</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=36#p540">ch. 36 p. 540</a>; <a href="?chapter=51#p769">ch. 51 p. 769</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/">UK National Osteoporosis Guideline Group (NOGG), 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f4c9254576a742f22bfe7d34">Asked 1x · 2025</a></p>
 
 ## Calcium homeostasis and primary hyperparathyroidism

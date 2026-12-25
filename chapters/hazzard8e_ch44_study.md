@@ -316,7 +316,7 @@ Always review medications because drugs disrupt sleep through two distinct mecha
 
 **Cognitive behavioral therapy for insomnia (CBT-I)** is the safest and perhaps the most effective therapy, recommended first-line for all adults. Older-adult trials show longer-lasting gains than hypnotics. CBT-I integrates sleep hygiene, stimulus control, sleep restriction, and cognitive therapy, while digital and telehealth options expand access. Sleep hygiene alone rarely resolves chronic insomnia.
 
-> Current practice (not the book): Clinician and validated digital CBT-I are both first-line. AASM 2026 favors combining medication with CBT-I over medication alone. Do not add medication when CBT-I suffices.
+> Current practice (not the book): Clinician and validated digital CBT-I are both first-line. The newest guideline suggests CBT-I alone rather than CBT-I plus a drug. When a drug is used, it suggests adding CBT-I rather than giving the drug alone<span class="study-source-link"> — American Academy of Sleep Medicine (AASM), 2026</span>.
 
 - **Stimulus control**: Use the bed only for sleep and sex, and lie down only when sleepy. Leave bed after 20 minutes awake for quiet activity, keep a fixed wake time, and avoid naps.
 - **Sleep restriction**: Set initial time in bed to diary sleep duration plus 15 minutes with no naps. Keep a fixed wake time. Once sleep efficiency hits 80% to 85%, advance bedtime by 15 minutes toward roughly 8 hours.

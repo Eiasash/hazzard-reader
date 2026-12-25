@@ -511,13 +511,13 @@ Severe dementia: CDR 3 or MoCA <10</code></pre>
   - Anticipate emotions, respond empathetically, and name emotions to validate them.
 - **Prevention evidence and nonpharmacologic care:** No medication or supplement (fish oil, omega-3s, B-complex, vitamin E) has high-quality evidence for dementia prevention; warn patients against pseudoscientific products. Structured cognitive training and speech-language cognitive rehabilitation yield modest gains in global cognition, attention, memory, and learning, particularly in patients with insight into their deficits.
 
-**Strategies for prevention of dementia (adapted from WHO 2019 guidelines)**
+**Strategies for prevention of dementia (Ham's table, from the 2019 WHO guideline; the second edition<span class="study-source-link"> of 2026</span> is quoted where it differs)**
 
 | Recommendation | Quality of evidence |
 | --- | --- |
 | Engage in physical activity (upgraded from moderate by authors based on newer evidence) | High |
 | Treatment of hypertension | High |
-| Do not exceed recommended alcohol limits (≤14 units/wk men; ≤7 units/wk women) | Moderate |
+| Do not exceed recommended alcohol limits (≤14 units/wk men; ≤7 units/wk women). The World Health Organization now recommends no amount of alcohol for health<span class="study-source-link"> (2026)</span> | Moderate |
 | Follow a Mediterranean diet | Moderate |
 | Treatment of diabetes | Moderate |
 | Treatment of dyslipidemia | Low |

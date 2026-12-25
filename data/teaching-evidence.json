@@ -305746,6 +305746,54 @@
       "locator": "p. 1138",
       "firstSix": "In older patients with baseline ECGs",
       "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    },
+    "study/38s/sentence/00d566d24e90c9df69eb@00d566d24e90c9df69ebe40ce95a751b8c3163156e88ecd7a6b0e8dcfc865333": {
+      "firstSix": "1a Recommendations Strength rating Offer prostatic",
+      "locator": "section: 5.3.4.b. Prostatic artery embolisation",
+      "sha256": "bd849964bb81573b8062df5a3800a356c79a0d56a1ef2bab698f06ebf3f5fa08",
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
+    },
+    "study/44s/sentence/2d14598f7a035c66bae3@2d14598f7a035c66bae357eded3ddc62570ee7d4bd0a377b03b4db775d804cb9": {
+      "firstSix": "In adults with chronic insomnia disorder",
+      "locator": "PDF p. 1",
+      "sha256": "8b5b5c39302e9acc90794a24c65b1b488aaea3afa0103e073adf089e2ce419c6",
+      "source": "guidelines/AASM-2026-Buysse-combination-treatment-chronic-insomnia-guideline-JCSM-22-56.pdf"
+    },
+    "study/44s/sentence/9ee894fafdec3be68bb9@9ee894fafdec3be68bb93da220caf29ccae545d2498274be096b010b9e8ccac8": {
+      "firstSix": "In adults with chronic insomnia disorder",
+      "locator": "PDF p. 1",
+      "sha256": "8f5102a455eac90d03e7636de5de66bd73df46148930c2ec4a6b69194a626254",
+      "source": "guidelines/AASM-2026-Buysse-combination-treatment-chronic-insomnia-guideline-JCSM-22-56.pdf"
+    },
+    "study/59s/row/7158b57e0ca40fccfa77@68e138fa5d06da30ec984244c06480710714337e0a945527b61e1cdd87065190": {
+      "firstSix": "Hence alcohol should not be recommended",
+      "locator": "PDF p. 15",
+      "sha256": "2aab0738f0e9fc92226b04b678dc93e6a6baa38e9df89e1cda212e2348b0c396",
+      "source": "guidelines/WHO-2026-dementia-risk-reduction-guideline-2nd-edition.pdf"
+    },
+    "study/59s/row/7158b57e0ca40fccfa77@a9a4a2a5be9049a8369caed6a3deab3c481766e47ef82568db801db28ed39bc5": {
+      "firstSix": "b 14 units of alcohol per",
+      "locator": "PDF p. 5",
+      "sha256": "bdb26f585c017386aab0d439c0c4d6137ce7f0caf000b24371ef5c413298af7d",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/sentence/c70eada040a9960d24a3@c70eada040a9960d24a3108ae89706fcc2fb1430bdaf7bdb09b05904599e916c": {
+      "firstSix": "x Executive summary This is the",
+      "locator": "PDF p. 12",
+      "sha256": "09d4090bc7cf69f52b69295bc5fa4341b2f2de750b841a34cd6e803a57a16374",
+      "source": "guidelines/WHO-2026-dementia-risk-reduction-guideline-2nd-edition.pdf"
+    },
+    "study/97s/sentence/1c84f7b8c3471874435f@1c84f7b8c3471874435fbaea79f0fafe7d58c0e7ca8cbeedb9dd539de2a658b6": {
+      "firstSix": "Consider imaging to look for a",
+      "locator": "section: Concerning assessment of fracture risk in postmenopausal women, and men age ≥ 50 years:",
+      "sha256": "a629668ffa6b312d975c407a78f4884d936d1dc0649d3539c4de4667496f2e37",
+      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json"
+    },
+    "study/H436s/sentence/70e976f2e1d8f157837e@70e976f2e1d8f157837eb19954a9d59b4fba5d6cb5b4e9883813bc4e137116c2": {
+      "firstSix": "We propose substituting awareness aware or",
+      "locator": "PDF p. 5",
+      "sha256": "4b7a47398b8278d549ad6b3873828eb7cf48710df6c193ea834094f7ba06be6b",
+      "source": "guidelines/ILAE-2025-Beniczky-updated-seizure-classification-Epilepsia-66-1804.pdf"
     }
   },
   "corrections": {
@@ -309458,8 +309506,8 @@
       "change": "ac7cd3b7a8d85342184a2fc109ed4d3ca62f589219437dd3fb97fa3f9335f245"
     },
     "study/97s": {
-      "issue": "agystudy-b1-study-97s",
-      "change": "e6ec4ca5da2a0d2e2bcaa91803d3f8695e57bc252d4fc86cfaa0d4df53765e26"
+      "issue": "editions-2512/study-97s",
+      "change": "bb19f2216a537d109fddf1532d59e56fcb28346592f90a546c2ee68514634251"
     },
     "study/H120s": {
       "change": "c3af0eb59b6508ad26a25e1d75827162b169f5b2a9cb2b5e5c0f25450e63edfa",
@@ -309502,8 +309550,8 @@
       "change": "91b907e25bdebff70553e8ff942269919da7727163579021f8d8920c0cb7c438"
     },
     "study/H436s": {
-      "change": "d55ad6991228d3b38fce85c7a5273bc437658feaec22242fc34bc638c92e1215",
-      "issue": "fix-agy-2412/H436s"
+      "issue": "editions-2512/study-H436s",
+      "change": "cb7c64124ce50744bf220fde6fadcc4e120fdde8c4fee8699f9fd951de4945f1"
     },
     "study/H459s": {
       "change": "ad49e4dd97adb70ce83a7dacf31c88512f589d1e115558935089f22d28ce9acd",
@@ -309726,16 +309774,16 @@
       "change": "f1cc4de9625002a2d60bd6ea1c3edbb5ed2754e334b75ddf3a6f3ca25845a589"
     },
     "study/38s": {
-      "issue": "hazzard-study#ch38",
-      "change": "56a4734c639003154f59499c5c5ff02c1eeadc79642bac600084c2052a2f826f"
+      "issue": "editions-2512/study-38s",
+      "change": "c5f2e12dfb3ded57bea7a15593ef9c02f61ff5be686058b907044ea7c6a102ae"
     },
     "study/41s": {
       "issue": "hazzard-study#ch41",
       "change": "d72d446e7c3ac5f3f55dca12c95e25fc47e25df82f1cf012cecfe69fee3c8a13"
     },
     "study/44s": {
-      "issue": "hazzard-study#ch44",
-      "change": "f6c484ed28bfe04f67a386ae4e198e6003b6cd9d2dd6f4162ab9186aaff11e21"
+      "issue": "editions-2512/study-44s",
+      "change": "5d676ecf7fa5fc912d37c575b5818e70cbd185ee4d92ffe7b738452e4f083237"
     },
     "study/47s": {
       "change": "acb6f5f1447f7a8925053fc8724d4120ffc10da163f19e0e51523469f9695a4c",
@@ -309750,8 +309798,8 @@
       "change": "e384281ef71380582c7981cd24f3c618357f9cc2154a73e6536f8bdb4ec69077"
     },
     "study/59s": {
-      "issue": "agy-area6#2",
-      "change": "2fff95f5e77dc416b61cd2b11c4ca4596dddc54eecb717808e37a5761d12d659"
+      "issue": "editions-2512/study-59s",
+      "change": "dcd0f1da6ee30438b5e83c669ebfbc8e0eea5e72aef0fe39ee51e18b2d1206db"
     },
     "study/62s": {
       "issue": "agystudy-6/ch62-reversal-ABCD2-PCA",
