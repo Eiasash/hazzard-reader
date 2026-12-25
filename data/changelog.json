@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1001",
+      "date": "2026-12-25",
+      "changes": [
+        "Chapters, cards and memory aids follow newer guidelines: irritable bowel syndrome (Rome V), preventing a second variceal bleed (Baveno VIII), spinal anesthesia on apixaban, geriatric assessment before cancer treatment and statins in HIV."
+      ]
+    },
+    {
       "version": "v1000",
       "date": "2026-12-25",
       "changes": [
