@@ -311128,6 +311128,1074 @@
       "locator": "p. 265",
       "sha256": "5fa953d0a8e94fab7007d1c6a20f4f72a49de5cc9a66b723715f98ec01188776",
       "source": "law/shnaton-2025.pdf"
+    },
+    "question/mcq-009a564d8ad8ea131b6dd916/opening@447eed7c5dcba605fc2bab516a319060592c60bf23616347b7fd96e0fe5050be": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 67",
+      "sha256": "f6400f34a1dc2ec35924255c5485f8c2463c50f71e46dfea83ff2ccdc876b53d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-009a564d8ad8ea131b6dd916/option/0@4954bb232a9d698838bbd1c3ee8e5532be0d877ddf201f6ac143bc95c6e4ac7a": {
+      "firstSix": "4 Minimal Contact Assistance Patient requires",
+      "locator": "PDF p. 67",
+      "sha256": "d29b00edd27e2086aa266212dfeecb93abafd1fa85d53e9524ef50c20792635a",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-009a564d8ad8ea131b6dd916/option/1@7f952ff46ff635f3eeb3afe0efce906fb97a14b3323f98e85301aeeccefcadbb": {
+      "firstSix": "HELPER 5 One 1 accident in",
+      "locator": "PDF p. 69",
+      "sha256": "9ec2f9a1275d00b295a8ee3e048249bd6ac55f29e2b69bcd893d665c5d4bff93",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-009a564d8ad8ea131b6dd916/option/2@96e1559fa123a24fcd16326024a5d1339cfe83785d975eb6d4d81cbef8313127": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 67",
+      "sha256": "f6400f34a1dc2ec35924255c5485f8c2463c50f71e46dfea83ff2ccdc876b53d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-009a564d8ad8ea131b6dd916/option/3@a7c76bcf728cbfe0fde92089a0053b8763d938f4f08278ed40bac521cdbbcf50": {
+      "firstSix": "NO HELPER 7 Complete Independence The",
+      "locator": "PDF p. 67",
+      "sha256": "9546a250ee77a8f1dbc55d62e16260b515f6a5fe0a5092eefc8b08999d8eacae",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-009a564d8ad8ea131b6dd916/trap@814916b675e57fa613d3ad241b56b0fc4fb066332ca1902b2f89b44214a6d5f1": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 67",
+      "sha256": "f6400f34a1dc2ec35924255c5485f8c2463c50f71e46dfea83ff2ccdc876b53d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/opening@6daf8572a87ef954bf5d16099f38b651e9cc858c7eef25d0cbea65ecc9ab49df": {
+      "firstSix": "The Barthel Index Mahoney Barthel 1965",
+      "locator": "PDF p. 2",
+      "sha256": "f161b6b8af5893dd142e744d196cf8fce76e42ee7b1b1a8b0ea337cf89210321",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/option/0@444eec373b69b1b4e2696cbc63545fb9c0203d24007906f6e52f1824b4a1d53e": {
+      "firstSix": "This index has 10 items feeding",
+      "locator": "PDF p. 2",
+      "sha256": "49f60cc8d4e0f6e5ca7b616a1cc0f0725f9e901f3eb50da11232c6b549c8b16e",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/option/0@5ad90810a9beb98bd82c820782f9496a9c3aa720a80fcf8feb76ce16d217b83b": {
+      "firstSix": "In 1996 Version 5 of the",
+      "locator": "PDF p. 2",
+      "sha256": "1c07bdf5951c7e569a443a8b4d4e659e367c01e1d6c9e11c474a3a3e434d453e",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/option/1@b1d2b6e2689d21fae0691be33bcf9c8261d12103af383b188cd28fb2b20793ff": {
+      "firstSix": "This study showed that in acute",
+      "locator": "PDF p. 3",
+      "sha256": "497858267be8794becf50d4eb63024d64d374d6fae031dbf10224d0b4e567253",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/option/2@af7518798f5d2d340421066f7430ae8543687bc5aaf11047dbdb7a70db106d42": {
+      "firstSix": "To attain interrater reliability considerable training",
+      "locator": "PDF p. 4",
+      "sha256": "e91eeaa2ec51a63980128345e3835803421823a41458ef121d1838d0eb0c9826",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/option/3@83aacb4fce4ef57c7a256cd722b2abf6c5ed03b25743f1752a0f7e0e94504ca8": {
+      "firstSix": "A study in stroke patients revealed",
+      "locator": "PDF p. 3",
+      "sha256": "16e2dcfc080cbf07edc148cabce300aea667f67ad5f915ad24d646e046ce57ad",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0282c3a14ef305016ee631e2/trap@11f77c6831c2385635f65af42c2cc0dd9f3de4dbcda7a1c9ee53edca1bc9ebf1": {
+      "firstSix": "Although rarely used in the United",
+      "locator": "PDF p. 2",
+      "sha256": "1ad2bde87dffdb8e8e149f22884d26c27cc805b5beba1317d19840ba4ae90106",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/opening@078e9116a96c74fe65d823f76c1a743824782ae440c8b799ab2e811cdce1f6ee": {
+      "firstSix": "If a FIM activity does not",
+      "locator": "PDF p. 44",
+      "sha256": "05b6d1abaa1b84a741272164887d5796f751e43dfc32be4209d3dbcb512ba517",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/0@f3c172b89d24eeede40836a07b134bf07b4ac2d9c96e32aaadeb5e8ca016c834": {
+      "firstSix": "If a FIM activity does not",
+      "locator": "PDF p. 44",
+      "sha256": "05b6d1abaa1b84a741272164887d5796f751e43dfc32be4209d3dbcb512ba517",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/1@cb9e3d1dbd1aae8e56beee4062bcc7922e704d0e56cf2336961e12491f203725": {
+      "firstSix": "Can code 0 Activity does not",
+      "locator": "PDF p. 46",
+      "sha256": "0edab00305d45a97c145acd9f2b52b52a6794165dafbe105a7c232f69f9bbbb8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/2@11d12da61aaf6aa466518a878da37c5d26e846309d59915d7eb24a0860fbcac3": {
+      "firstSix": "Please note that the mode for",
+      "locator": "PDF p. 43",
+      "sha256": "9b47f6a94adfb92d3ba427123ff83d86dc5bce4ef2ee6829abdf83db5906e04d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/option/3@df5fd17e6260222a3316f3f4032505578517dad721643e7b6b3679c90dd99701": {
+      "firstSix": "For certain FIM items a code",
+      "locator": "PDF p. 44",
+      "sha256": "034fdc65b69b633ebffbe03f1d557d8354322b13efc7417b3336dcc195ffd41d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-0bc4d0d7bc07e2c40b08b7ec/trap@f7881ca32151ccb28adae01f840a5fa3537c1721c2f14a2aa07ded00cdf7cf0a": {
+      "firstSix": "If a FIM activity does not",
+      "locator": "PDF p. 44",
+      "sha256": "05b6d1abaa1b84a741272164887d5796f751e43dfc32be4209d3dbcb512ba517",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/opening@b0986d55b07a86e3cca761514be579b08a09f2721f96a7d02037337b660f92dc": {
+      "firstSix": "HELPER 5 Supervision or Setup The",
+      "locator": "PDF p. 49",
+      "sha256": "ae7ba351649346b66c9fa97058a4eafeeed6ed41eda130a20ab1f8425d0f1ea5",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/option/0@5cf94cd2042a4871609f7c6813a358704bde5a6e9b8e14d98123617b88ffceed": {
+      "firstSix": "Does Patient require total assistance to",
+      "locator": "PDF p. 50",
+      "sha256": "902a3e740168182adbc0a7d0ba282005aa62b9c35aa355ddc54f8173077a6439",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/option/0@e9142d5e27ecc3af7479844547fe05e8e48296a1f841ae9a349c12c602fc1f1f": {
+      "firstSix": "3 Moderate Assistance The patient performs",
+      "locator": "PDF p. 49",
+      "sha256": "c24dce8407c2b14945229c99a2085a652a1aebb48d632fb4568a6639e185baff",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/option/1@2caffb802a9a6881919eacd67d113258c44d55d641bfd114d0a5e1dbd0f83b54": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 49",
+      "sha256": "5acd1579ab179a9fdad2f2ac3672696dad961dd240229fb2de7986d46b222772",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/option/2@50212830162056f7185513ac56fb078664d01e889f9d18aa363ddf0d1402945c": {
+      "firstSix": "HELPER 5 Supervision or Setup The",
+      "locator": "PDF p. 49",
+      "sha256": "ae7ba351649346b66c9fa97058a4eafeeed6ed41eda130a20ab1f8425d0f1ea5",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/option/3@91343f58d0a5a452e0452f3563ffc80d54465b2fdbcdba7ae94e3ceaaaa73fc2": {
+      "firstSix": "6 Modified Independence Performance of the",
+      "locator": "PDF p. 49",
+      "sha256": "1726f8a7afa6f38c7fcc89b5a3871743ea8dd0e3ab973b0fb621017698017ceb",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/option/3@bbeeaf1346059fd6c0c81c4832be464f5dc60b8abef2094fc68bd66457f5fda5": {
+      "firstSix": "HELPER 5 Supervision or Setup The",
+      "locator": "PDF p. 49",
+      "sha256": "ae7ba351649346b66c9fa97058a4eafeeed6ed41eda130a20ab1f8425d0f1ea5",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-164d2c16ae284a801df88f42/trap@a1e0f361d0dbce48c256e473efe19a726f87aea9b6644dd9d930c28fb7f33f1e": {
+      "firstSix": "HELPER 5 Supervision or Setup The",
+      "locator": "PDF p. 49",
+      "sha256": "ae7ba351649346b66c9fa97058a4eafeeed6ed41eda130a20ab1f8425d0f1ea5",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-1bf1380c0631972e43b35fdc/opening@17af8071b1436cc5d7fd6f27b18e53f273fc332d23e8cc30699cade5221dbeb6": {
+      "firstSix": "3 Moderate Direction The patient solves",
+      "locator": "PDF p. 91",
+      "sha256": "47fdf383207573d04c8ce41b90c2d34da7297fb6b2b3e45d65391bf3f2a2463c",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-1bf1380c0631972e43b35fdc/option/0@35b89518967240dbfd0cd27451403c3c6aeaf9f1ea7db0c29906a5e3653e3c7d": {
+      "firstSix": "2 Maximal Direction The patient solves",
+      "locator": "PDF p. 91",
+      "sha256": "45ecb155b205f604d38c75e7ed0336150d2baaaa140144a75b9faf25ba116239",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-1bf1380c0631972e43b35fdc/option/1@27cf00281d263d1d5ad7e43710c46265e748b230e205b611419d9f31b5d71aef": {
+      "firstSix": "3 Moderate Direction The patient solves",
+      "locator": "PDF p. 91",
+      "sha256": "47fdf383207573d04c8ce41b90c2d34da7297fb6b2b3e45d65391bf3f2a2463c",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-1bf1380c0631972e43b35fdc/option/2@67b792dc862750b4cfd4d219c3df765ee4cb86c82741cf638d18b9145ba28e9e": {
+      "firstSix": "4 Minimal Direction The patient solves",
+      "locator": "PDF p. 91",
+      "sha256": "e3bc20290d70dc30c51173aa6502220b4e9afa82beaf644532f30ab65bcb9993",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-1bf1380c0631972e43b35fdc/option/3@f6fd951c557a7995dfa89a6fda854691a587ac69d13498c48f3e28c943f76915": {
+      "firstSix": "HELPER 5 Supervision The patient requires",
+      "locator": "PDF p. 91",
+      "sha256": "1da6d6121f2440c4684580866730a3076c3cd2d506e3c27ffa8d013acaf2beca",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-1bf1380c0631972e43b35fdc/trap@b18222a358e4bbfd858a4c0f56dbe1a41bb782f3efaa0cdc2fc57d627b79a872": {
+      "firstSix": "HELPER 5 Supervision The patient requires",
+      "locator": "PDF p. 91",
+      "sha256": "1da6d6121f2440c4684580866730a3076c3cd2d506e3c27ffa8d013acaf2beca",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-40df391a5c92ee0cc9963246/opening@994b21af94bbf112cf96e77f60f478f1ab4a9a5ea3f22207aac8dbf4ee485afb": {
+      "firstSix": "1 Total Assistance The patient performs",
+      "locator": "PDF p. 49",
+      "sha256": "a6f8aae3306f093648fecac5e2a801a421c148c96af89271b166dc1ec8cc0f6d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-40df391a5c92ee0cc9963246/option/0@7d161a86ca14636e77e8a3aeabffd4db53f6d36fb893704838b384a80292d574": {
+      "firstSix": "1 Total Assistance The patient performs",
+      "locator": "PDF p. 49",
+      "sha256": "a6f8aae3306f093648fecac5e2a801a421c148c96af89271b166dc1ec8cc0f6d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-40df391a5c92ee0cc9963246/option/1@6807afdb85fa30c7f7248eadd4fbb6232de9733ad793e8a5cb3fc74d7cef52da": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 49",
+      "sha256": "5acd1579ab179a9fdad2f2ac3672696dad961dd240229fb2de7986d46b222772",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-40df391a5c92ee0cc9963246/option/2@97b032dd07bad8c1cfe5503c52742855658503eb2212e4fbccfb6199254b9303": {
+      "firstSix": "5 Supervision or Setup The patient",
+      "locator": "PDF p. 47",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-40df391a5c92ee0cc9963246/option/3@569fba0ed9e13aabee662ab74d624a3198d5e00397784e0ab85460346a90651f": {
+      "firstSix": "If the patient relies on other",
+      "locator": "PDF p. 49",
+      "sha256": "70d4a4cf61490961f6b482349a119586fbd33a049c256a20e356dacd705af2a8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-40df391a5c92ee0cc9963246/trap@1bcac9fe089824dfe9a3b9ef3654e7de06dadf4a66df5ef13bbfbb958f8f4b72": {
+      "firstSix": "1 Total Assistance The patient performs",
+      "locator": "PDF p. 49",
+      "sha256": "a6f8aae3306f093648fecac5e2a801a421c148c96af89271b166dc1ec8cc0f6d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-515aa0c778d34552ff1af8e5/opening@a6320ec868060fb3408a12848f43c26d67f2c983b3ad9ff6713d1c0d7c069880": {
+      "firstSix": "When patients have cognitive deficits proxy",
+      "locator": "PDF p. 4",
+      "sha256": "c390e0af07a417f0db04e261599507429b117263075eb06dfcec27c658058f26",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-515aa0c778d34552ff1af8e5/option/0@cbab5caf0b50b038fb13af5f8c56e6e8c1c1640dc22d2f7b11194bfc7b9e41a3": {
+      "firstSix": "In a 1994 study Heinemann and",
+      "locator": "PDF p. 4",
+      "sha256": "d8f2318af91fcef3b64964e488b2f3895ec66f2b75650e5f197388c4706e520a",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-515aa0c778d34552ff1af8e5/option/1@1833854fdcff2e7f1446389315cf280a7dfd6f9c23b61d9b5840da886020f3c2": {
+      "firstSix": "In a 1996 study by Pollak",
+      "locator": "PDF p. 3",
+      "sha256": "da8db5b16ba4c21c40cbbcf4bb54d1c95b4610679ffaa5ee103135796b48045b",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-515aa0c778d34552ff1af8e5/option/2@740ca5f480e36514f73f635fee98c5b697d7a1feaa6fb3ff6c7fbad7c4d97575": {
+      "firstSix": "In 1994 Linacre and colleagues studied",
+      "locator": "PDF p. 3",
+      "sha256": "fae63bc15ce9b0cfbbc43ad76b597b8faf10fa325a2f81d84dca8847850e302a",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-515aa0c778d34552ff1af8e5/option/3@b53bca5bfafe97372bcbebe738797c6b2fefb1aff55da2fd0afc62f2d3e4456e": {
+      "firstSix": "When patients have cognitive deficits proxy",
+      "locator": "PDF p. 4",
+      "sha256": "c390e0af07a417f0db04e261599507429b117263075eb06dfcec27c658058f26",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-515aa0c778d34552ff1af8e5/trap@f3f8912f4bb1c712e8c11bb2382349e221d92422506a8273943df1ec28234e79": {
+      "firstSix": "In a 1994 study Heinemann and",
+      "locator": "PDF p. 4",
+      "sha256": "d8f2318af91fcef3b64964e488b2f3895ec66f2b75650e5f197388c4706e520a",
+      "source": "exam-cited/Rehab - FIM in inpatient rehab 2011.pdf"
+    },
+    "question/mcq-717c751255de65e48cf82c95/opening@7e70457ffe155205441ca0ba4f14a79e4b0b06af7df9e286745a073728f51a74": {
+      "firstSix": "6 Modified Independence The patient operates",
+      "locator": "PDF p. 81",
+      "sha256": "e84245505dd1a2872b1a5c8e1ce47a924073eec2269ebcbfff3be6497d4b7a86",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-717c751255de65e48cf82c95/option/0@70abd21e5809bf29546ab655d45e2b855e81875751f562532e5ee6b51d5fe0d9": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 81",
+      "sha256": "752615eee589cad81ab9adecfa4e80a1ea6b65e8e1fff0a9fecdcdbe72cb99e4",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-717c751255de65e48cf82c95/option/1@9b40649e38cc4842bbb816a3d15e9d5a3273d3ba7aba7ff656eb30381f5f7025": {
+      "firstSix": "5 Exception Household Locomotion The patient",
+      "locator": "PDF p. 79",
+      "sha256": "cc685f41754883c7b89227fe957ba3d7ab428da72a13da15aace0474692ddb01",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-717c751255de65e48cf82c95/option/2@09eea210d1eb8f3cb68b340bd6c152b0ab66a919a34ae291dcda0ba0c6378463": {
+      "firstSix": "6 Modified Independence The patient operates",
+      "locator": "PDF p. 81",
+      "sha256": "e84245505dd1a2872b1a5c8e1ce47a924073eec2269ebcbfff3be6497d4b7a86",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-717c751255de65e48cf82c95/option/3@68503d987b0c90c7e8a03a84423753d73b11df1b22a18280bafd15cb9f3c3db8": {
+      "firstSix": "NO HELPER 7 Complete Independence The",
+      "locator": "PDF p. 79",
+      "sha256": "7ec5a45b40efd19b391fe7b2060630c4144ef3a97a12f39aff384733c0743767",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-717c751255de65e48cf82c95/trap@b75f7ff3cf6a1883302441653c4ed0a3628902e4dca90c204ce4f596b0e98b8e": {
+      "firstSix": "NO HELPER 7 This score is",
+      "locator": "PDF p. 81",
+      "sha256": "c9839d50517de329eaf0b289c14357e0d4270f9fd463662dd3ca2aaaa0a62e02",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b/opening@77e72274a70ebc2c2ebd25865e12f49a32c1e4bff295fd9ce5be9aef986a2b2e": {
+      "firstSix": "In such cases you should code",
+      "locator": "PDF p. 44",
+      "sha256": "ba2076c9fa2fcbd0e2b71a03c24639bf9b0d4a1d081d7b95e99935666c98a8e3",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b/option/0@3712b0557973853725e7ff2d8441d79b8de7f4cb440e2b5e890a8b9d893230ff": {
+      "firstSix": "The mode of locomotion for the",
+      "locator": "PDF p. 44",
+      "sha256": "a58961e4acb7e033560d6b233576a09e7ed949fac4ed80f78760f7a72d6930f8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b/option/1@12200a135a5cc4ddc3cb66851fed1bb51e9745b9a68243ffffdd7fd8b4e08adc": {
+      "firstSix": "Some patients may change the mode",
+      "locator": "PDF p. 44",
+      "sha256": "25fbb488a9d3623aa796efb2622629030351c383ee52f2b6ba0bee199284565f",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b/option/2@823ab33e1443752ed3a85430e3737ce4a75aea62a910cfad5aec6f8984a3c13e": {
+      "firstSix": "If at discharge the patient uses",
+      "locator": "PDF p. 44",
+      "sha256": "b70be078db684e3eeb58640999eff125f3ddb12f121cb1d46d649106a6edb032",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b/option/3@23a86d3b73df763677488db6f687bd9f7ad43acc4f443474a80e7465a5ec4783": {
+      "firstSix": "If the patient changes the mode",
+      "locator": "PDF p. 79",
+      "sha256": "72c593fae0ef5a5a40ec6898e718c08bac6906ac3cd7596fcba491d1c7d62322",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-8189ba5dc91eed96d307ed2b/trap@88efc072532fc5461b0b29263c5ec2516cb5059bf3621e1ae61ed7e3aae336d1": {
+      "firstSix": "The mode of locomotion for the",
+      "locator": "PDF p. 44",
+      "sha256": "a58961e4acb7e033560d6b233576a09e7ed949fac4ed80f78760f7a72d6930f8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/opening@ec04278a9a37e9397068e4d733954e70a7c6c45079af851048b6ee332386b4e9": {
+      "firstSix": "When the assistance of two helpers",
+      "locator": "PDF p. 44",
+      "sha256": "d25ee9077a4312938d8ba079a0d00b6aedc56e702cb728ca906c5450c36015cf",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/0@aa5cc356c84c6d71d16e77cc07bfacaf755dec2cc5288cd047ac95b5dcb2b0f9": {
+      "firstSix": "Modified Dependence The patient expends half",
+      "locator": "PDF p. 47",
+      "sha256": "4ca8d4a6e7a0512c2a3e0e1e8026d58a176f0f64bfbaf6d1b3e19e391da5d689",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/0@afabf7815e8d838d5a365f4a3f392334d011ed6dec7744dcbe89094f5b243511": {
+      "firstSix": "When the assistance of two helpers",
+      "locator": "PDF p. 44",
+      "sha256": "d25ee9077a4312938d8ba079a0d00b6aedc56e702cb728ca906c5450c36015cf",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/1@0ccf1b48d7dabfac42bf16dad0e4f5ebf696512e479c62168c068c735ac0952a": {
+      "firstSix": "2 Maximal Assistance The patient performs",
+      "locator": "PDF p. 71",
+      "sha256": "d18e39c504f000f7aaace2cfea366b3196a5bfb8c65f5f9669816dccc767eb96",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/1@d8029872ac36f4b6ab4ebd44535d86e20253548311f45d56db0a803cc9a9704a": {
+      "firstSix": "NO HELPER 7 Complete Independence If",
+      "locator": "PDF p. 71",
+      "sha256": "22234a45291d6a8e08b4944f898c8ca00176711e294bcbc45ead4ff1415243c0",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/2@69d97b988b9d2c73cb1c99488462f676318ed603955a0212ae7501c8266d4d22": {
+      "firstSix": "6 Modified Independence One or more",
+      "locator": "PDF p. 47",
+      "sha256": "627b50a6637157d65d062e77b403bb30e4362d12aa50afeee1ce12a990f2d6f4",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/2@a86db1e65398970c79cc0be890172a9223d2c0b5d12707484852de55c0f25bd0": {
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "locator": "PDF p. 71",
+      "sha256": "223450b6ad89e8352300ae46ac332b3a40fc2ba95b9dce7728fcc26487f38cc6",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/3@2b6c1d822a8025cc74948c40c78f6fa4889c400d08d29916f48454144066a883": {
+      "firstSix": "When the assistance of two helpers",
+      "locator": "PDF p. 44",
+      "sha256": "d25ee9077a4312938d8ba079a0d00b6aedc56e702cb728ca906c5450c36015cf",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/option/3@ba83c25c90b1d79ba805765d5bc83b9b825cc8010d374be2fcf80b43ea3449ec": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 71",
+      "sha256": "2ea86ce3df6d63130f42638d0240dac9506b7de0730789a8033ac9ddc65403b3",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-96620c27d6364e998c22e33f/trap@3350ceb30e0700a4af7c737d7a5bd296fd0422ab5a3996562ad5264be03876c9": {
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "locator": "PDF p. 47",
+      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-a456dee2902b03e165525156/opening@c4bf1ebc17ebb70fbee1c5b13b5643e738d73a4445702243410b4c58b25752e1": {
+      "firstSix": "5 Exception Household Ambulation The patient",
+      "locator": "PDF p. 83",
+      "sha256": "533daabb782f38286d4b1d322b5f2f5ef6fbd3024a8d966b2cdff049c0df59f8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-a456dee2902b03e165525156/option/0@68ac6eadf2aeaaa7b58d69921ad654bc974f1f9951e07fef672d78642993fd54": {
+      "firstSix": "2 Maximal Assistance The patient performs",
+      "locator": "PDF p. 83",
+      "sha256": "6d48d8f26177de7e37b5ed1eb37f387361bb92f6832f2697700654d75f1bedfe",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-a456dee2902b03e165525156/option/1@7ecc27eb5c14b503bc615f1c4a74f9cc4636bc4e1ec3a728ea3c1f4498839e78": {
+      "firstSix": "5 Exception Household Ambulation The patient",
+      "locator": "PDF p. 83",
+      "sha256": "533daabb782f38286d4b1d322b5f2f5ef6fbd3024a8d966b2cdff049c0df59f8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-a456dee2902b03e165525156/option/2@61c3b083fff6f09c2d9ba0535e67b060a68b55c072bbc2871246e1eb9f9507d0": {
+      "firstSix": "6 Modified Independence The patient goes",
+      "locator": "PDF p. 83",
+      "sha256": "00c9433c911768dcb9cb891edeb9e96d33aafa029c76a63a291b907ef60dd77d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-a456dee2902b03e165525156/option/3@768599d68b1db6d8a6995b34d4799b5b6148857e9091d2e580019daa389f217e": {
+      "firstSix": "NO HELPER 7 Complete Independence The",
+      "locator": "PDF p. 83",
+      "sha256": "5ae4badd83cf00875a0be59910ce883888970262c75540748096a9b08844aead",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-a456dee2902b03e165525156/trap@845b2b440ffb0ed3f1e25c8d1cd266dde710caf4600cd7bffea4b027f48695aa": {
+      "firstSix": "6 Modified Independence The patient goes",
+      "locator": "PDF p. 83",
+      "sha256": "00c9433c911768dcb9cb891edeb9e96d33aafa029c76a63a291b907ef60dd77d",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-bc09123f810a458fdf6bce2a/opening@683acb50bb2d6497261ac3ae29f526029e29adfd919dfadad146614ec9e1bda2": {
+      "firstSix": "If differences in function occur in",
+      "locator": "PDF p. 43",
+      "sha256": "b3a80c56ad1b3b469408ea3494fb895f3e27cdf3ecfd0d42cdf9779da65600c6",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-bc09123f810a458fdf6bce2a/option/0@52f529efabfa2a2643968389f3d4dcca1b1349851b273bc83b78a725b7cd61b6": {
+      "firstSix": "Completion of the FIM items at",
+      "locator": "PDF p. 41",
+      "sha256": "86df3a88a33f0e84a217cbab502339d3700a884c45a762a3a5fbda76a5a5e290",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-bc09123f810a458fdf6bce2a/option/1@963f0c43e1ec47542695c3d41283906f53c20ff307d4473fb74e02c97ad7d2bf": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 47",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-bc09123f810a458fdf6bce2a/option/2@b9f43f2eb1c652ed6f647ac7c4e62bef4fff4dcb92b85bbac0a0b32c3f62d6df": {
+      "firstSix": "5 Supervision or Setup The patient",
+      "locator": "PDF p. 47",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-bc09123f810a458fdf6bce2a/option/3@512ddc0e0f84fb376773c23386235ff1ff8aaee1438faf54f86c87ab38bf8b21": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 73",
+      "sha256": "a21e637873ebc04415a731f6ee503ee1a84086a68eaee1c16654d41f01d97ea8",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-bc09123f810a458fdf6bce2a/trap@1e042615c1e0f6d3a2ece9f4ac8a05414b86c8b9d68bdf2d8156a821b08de007": {
+      "firstSix": "01/4/03 01/5/03 01/6/03 01/7/03 01/8/03 01/9/03",
+      "locator": "PDF p. 42",
+      "sha256": "4618c4845096ae74b227467086a8091cb2780968efab6f062ad42b22b2edaf02",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/opening@b56e5a3ddadae4973f81a9675b1c6af737dfe28f3388401e4ab859c19f35e537": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 47",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/option/0@53b6d7b3488ebd35525ad09b891c86db09697c9cc01512395b7cdd7cb790b718": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 71",
+      "sha256": "8ed4dfc19d5a7475430a361ef6a34bde51a0116a3d2e782508b239de610e65f0",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/option/0@a43da0d01a770a8b675897fe3402cb390991ceef50953f4b5716200be31a15ec": {
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "locator": "PDF p. 71",
+      "sha256": "223450b6ad89e8352300ae46ac332b3a40fc2ba95b9dce7728fcc26487f38cc6",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/option/1@e50672090292fb3c60939564068231b73f3c417a87dfa4dd4eb37ec27dba61b8": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 47",
+      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/option/2@49e09e585f37fd25dd227e10ab34dbd1238d226d4f41b3c839c6d5860d3f605b": {
+      "firstSix": "COMMENT During the bed-to-chair transfer the",
+      "locator": "PDF p. 71",
+      "sha256": "69006c3177360f5db1b24b568368f41a71dd31fd54e14c9d52b26893c61b82aa",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/option/2@d198365040403b00c887c6a3277521cf5ca58a712f0148752062c51c53531aef": {
+      "firstSix": "5 Supervision or Setup The patient",
+      "locator": "PDF p. 47",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/option/3@13bc8efa5b4aae4b9be807413f41937f5cd10c64b9489b945b0f302f3c47cec2": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 71",
+      "sha256": "8ed4dfc19d5a7475430a361ef6a34bde51a0116a3d2e782508b239de610e65f0",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-cbd8494292b80a90f3292def/trap@e3fa227a528ce27cecb6d05a372cf227754e1279c38cb6b45b453a7724b7733a": {
+      "firstSix": "5 Supervision or Setup The patient",
+      "locator": "PDF p. 47",
+      "sha256": "41fc7ec0e9fead68687b543f53f13be9cd674334b1bfad3279a6f819a796609b",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/opening@f72d9bf5599b7eef2494565cae47f1d4b312651028c31fe09555a68356cceb95": {
+      "firstSix": "III 15 BATHING Bathing includes washing",
+      "locator": "PDF p. 53",
+      "sha256": "348e4a1282a97223975f6b25e37ea177d86e0354a0994fa85e29d9fa9f03485e",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/option/0@c10a929861672542ae114f236891f27aa6383df3445208f8523aad89b175eb45": {
+      "firstSix": "2 Maximal Assistance The patient performs",
+      "locator": "PDF p. 53",
+      "sha256": "35087d393ed92cb6ada484ebafd83df91f1e29bbd8089acf396e1efb27a4c6bb",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/option/1@9e5d49247414024dc4b133be66a6521bb64f8ca6b6783d110e8fd287507bc51c": {
+      "firstSix": "3 Moderate Assistance The patient performs",
+      "locator": "PDF p. 53",
+      "sha256": "f91e7f5463ed69cb1699e7f24bace093072f78e23d98b90f80256cb056ce0b20",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/option/1@bf028dea4c0cfbf97f68db132b472c6c0ae98ed8592b03b79101b9ed41b0d404": {
+      "firstSix": "Evaluate how the patient bathes each",
+      "locator": "PDF p. 53",
+      "sha256": "68eabe747fcb48c765e2194ac9eb5425d58c142ee7ebc65cd13ca70cc04effdf",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/option/2@0f382a291597caad389c82d86c4b7001d695f4c30859ef2d1392840561bdded2": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 53",
+      "sha256": "1e706cf7978f5f90f587f5c926ab7a7d61ccd6690825edff0f21453942a119e5",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/option/3@21c88a3f60b0fda9f928081d152497f4e54a6bf5a4ea4e8844e794cce40afadd": {
+      "firstSix": "HELPER 5 Supervision or Setup The",
+      "locator": "PDF p. 53",
+      "sha256": "d8c7752de99300b74b3dc96f5ae3fa7c7dd87c67e7dd9a88427f3d7744929b5c",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-dfa5277e8027e4e420d89abb/trap@893cdb726279e2fabf7ce632ec0dea9fa7d8be298e2f6de19ec8994b5dcea7ab": {
+      "firstSix": "When scoring this item consider the",
+      "locator": "PDF p. 53",
+      "sha256": "170659d0ebed71fd2083912f1072ba9d8c987fa5413bd76ce2bb7a364d656b0f",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-f3820b86b088f8e43acf85a9/opening@e8c7376cd152836097361bb02982111b1e980437b259db4747e068314ce49a75": {
+      "firstSix": "III 28 BLADDER MANAGEMENT PART 2",
+      "locator": "PDF p. 66",
+      "sha256": "f3816906e52cf61a034a5b495c28538b21b7fa42317ea62ad42f000cc400cf78",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-f3820b86b088f8e43acf85a9/option/0@fe5d9ee6c90605205f2105f8f51dcd7c109cce202b4c2c999f443447b5be6761": {
+      "firstSix": "2 Four 4 accidents including bedpan",
+      "locator": "PDF p. 65",
+      "sha256": "585f2cc871f79f3854fe4cdc23b335e7de602bdbd01ce8c3672c0f16c67e48ce",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-f3820b86b088f8e43acf85a9/option/1@54fbffb6c3f12662e6a236a774511eac8f473d13012e1eb32d9893279191b59b": {
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "locator": "PDF p. 63",
+      "sha256": "4ef9418a3e2126c363663b3f03fa4f409caf9172777b64b7a6119e9197520d5c",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-f3820b86b088f8e43acf85a9/option/2@802d8ee92ba412980a0d81fae6ecea048c47c0bdb4ba738681e6027a4d9dfb14": {
+      "firstSix": "4 Two 2 accidents including bedpan",
+      "locator": "PDF p. 65",
+      "sha256": "0efe4a22edf5f449aee6cc6d358973a852f10dbd09e20c69d308d5433ea1e4a1",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-f3820b86b088f8e43acf85a9/option/3@a09aeaa897065a24248220956abe371d19de0702583c14f43f9d99d82534eebd": {
+      "firstSix": "6 Modified Independence The patient requires",
+      "locator": "PDF p. 63",
+      "sha256": "d30cbd2379bf9adf515acbda7027dfde395a4af440ff70f11cb0838d69ea6e74",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-f3820b86b088f8e43acf85a9/trap@05cf9cc30cd1fcccec36dfb09acdcd3959be0beea2e316b109520d0b43cf4b13": {
+      "firstSix": "4 Minimal Contact Assistance The patient",
+      "locator": "PDF p. 63",
+      "sha256": "168a34c09d3d4feb4e5b815083ceeebb8770eceb612c5618e6e9ddc54dc0609c",
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf"
+    },
+    "question/mcq-00a1f8ecc820bdfdd082981b/opening@787d5df18986f2b84738fd76180a73b6cf7c9e6b2509b81230736de0d61dc3c0": {
+      "firstSix": "Joint contractures occur when patients spend",
+      "locator": "p. 831",
+      "sha256": "4f2a2f57e9717c7adae68a7045ec8352c32d845eef5c2aa76e8d955ed864263a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00a1f8ecc820bdfdd082981b/option/0@1dc74cc834b501d1c30344a4910c1dc7c2276c0f40e467c2a655a1839c4737a7": {
+      "firstSix": "The energy expenditure required for a",
+      "locator": "p. 831",
+      "sha256": "d15a43a487e7526baa1bbacb91710c65c8f90f3f89ee0f46aa00845b5166e711",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00a1f8ecc820bdfdd082981b/option/1@0cc6f8bf708fc66a9df67cfba0e24736f79ead54b2a450278e55e9932273fb23": {
+      "firstSix": "Joint contractures occur when patients spend",
+      "locator": "p. 831",
+      "sha256": "4f2a2f57e9717c7adae68a7045ec8352c32d845eef5c2aa76e8d955ed864263a",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00a1f8ecc820bdfdd082981b/option/2@672075e2e7b3184fa7b71de49949f6ccd8593a1faaf824def89a4304ee1a3b0e": {
+      "firstSix": "adequate pain control preoperatively or perioperatively",
+      "locator": "p. 831",
+      "sha256": "6f2e010285d61d75afea8685c4637d25566db67077e57492294b20b30df4b013",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00a1f8ecc820bdfdd082981b/option/3@0ae8efbc03a1b3fbfa0fa064f87e870e573583e5f1316ec811f050da4ae0fbf1": {
+      "firstSix": "Between 60 and 80 of persons",
+      "locator": "p. 830",
+      "sha256": "2aab233b03f9331a23d2547f318cd3aaaf3d6ea69a568dbe611dd90d36c647e1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-00a1f8ecc820bdfdd082981b/trap@5923135fb5e26a054302fb74c9aa5d774c7ee88b70cb0b3265a6c87c594d951b": {
+      "firstSix": "Between 60 and 80 of persons",
+      "locator": "p. 830",
+      "sha256": "2aab233b03f9331a23d2547f318cd3aaaf3d6ea69a568dbe611dd90d36c647e1",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-079dc8ffb7d67640aa68d66a/opening@d277e73cbdf07506e442beee6f65afceb7184a08bd265bc1b461f2b3fd1fedc3": {
+      "firstSix": "In persons with shoulder subluxation after",
+      "locator": "PDF p. 19",
+      "sha256": "56a95272b66455e04131520047886753c9eaec9904fafecb2be1e4b04c627515",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-079dc8ffb7d67640aa68d66a/option/0@b4fba6dbdab2eb3f26e5b3a25b56731cbe57ae4afe37410f6fb7358cfd873295": {
+      "firstSix": "In persons with stroke who have",
+      "locator": "PDF p. 19",
+      "sha256": "8808913c923c32c7ec74dde849e5fa447d2fd01e0541984c980a2717be3973d4",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-079dc8ffb7d67640aa68d66a/option/1@2a353765ead4eec250739c2f4a79e06feaee28f9eb7aa6074ae4df6e2ec8ece3": {
+      "firstSix": "In persons with stroke and hemiplegia",
+      "locator": "PDF p. 14",
+      "sha256": "8be2424861e2746a6405e97382fa475f94c8dd4cb2441a0ca0c60033f18763a4",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-079dc8ffb7d67640aa68d66a/option/2@b26e925647980d2bf4558cd1372a1c1f7cb5a57d054a7a40e69a5e8221be02fc": {
+      "firstSix": "In persons with stroke with generalized",
+      "locator": "PDF p. 46",
+      "sha256": "433c8cca48f30b376a67666550ea159b50672345e228d9bc8dd56ea98acb536f",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-079dc8ffb7d67640aa68d66a/option/3@923e3de7f069efb270e45b5801a57b2f3322c0c205ccb22ece568fd7647cb75a": {
+      "firstSix": "In persons with shoulder subluxation after",
+      "locator": "PDF p. 19",
+      "sha256": "56a95272b66455e04131520047886753c9eaec9904fafecb2be1e4b04c627515",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-079dc8ffb7d67640aa68d66a/trap@a2a006adf3423fc6186f88ef11dd39c5f84818c1aa9c7ae96ff2e06846c1c751": {
+      "firstSix": "In persons with stroke who have",
+      "locator": "PDF p. 19",
+      "sha256": "8808913c923c32c7ec74dde849e5fa447d2fd01e0541984c980a2717be3973d4",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-32a7cc568e0752434aa12bbd/opening@f9bb1ddc6cd60cd59bc3a90a636133dba890889a1cc37ad1e5782018594d0cab": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-32a7cc568e0752434aa12bbd/option/0@cbfb8902430dbd7757eb5a4e7b493d6a7d34873c741d13718019db9aba1e38c4": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-32a7cc568e0752434aa12bbd/option/1@f20e7d3d3f1045991d9c3ff4f1e1ae7b9ec22c04b1f1a7365b80733de2c5b913": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-32a7cc568e0752434aa12bbd/option/2@d17a65ac8432e2e06532be92f0fd9cb48866aad9d65a32c8ca504b241504ae6f": {
+      "firstSix": "בהתאםJלממצאיJהערכה J יינתןJה טיפולJבמהלךJהאשפוזJבראייהJשיקומית J מוקדםJככלJהאפשרJרצויJבהנחייתJרופאJגריאטר",
+      "locator": "PDF p. 5",
+      "sha256": "3f49fa969321ddfad68d8fe5c671090b11a0c1a95046a6e4a94c34711d07b256",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-32a7cc568e0752434aa12bbd/option/3@cd1a7669f7f6f17b05b72b0f6ba6525ae9f97f8f14f90b89b34e84b6afca753f": {
+      "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+      "locator": "PDF p. 8",
+      "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-32a7cc568e0752434aa12bbd/trap@703dabe801f84f19829609ec23cabc7f07fe176d9aa650bb5bccc3ac38d31feb": {
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "locator": "PDF p. 6",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0",
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf"
+    },
+    "question/mcq-64c96c5c68a994e375e93fdc/opening@0a5c0ace4a398d5e6ee57af2b67d6772819176529f3339b8304043404d4a5418": {
+      "firstSix": "Hip Fracture The initial rehabilitation efforts",
+      "locator": "p. 832",
+      "sha256": "2feb06038f16e7b32d1f1881c4cd561ccbc196bc94f5c6e367496affa6e72e32",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64c96c5c68a994e375e93fdc/option/0@9c407eaade222357d69b56934caa9d440e711fc9ca60c538bc9c955b9b8c7958": {
+      "firstSix": "If possible patients should be allowed",
+      "locator": "p. 832",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64c96c5c68a994e375e93fdc/option/1@9b5588fd393cc3ab8b17d2776aee3eb11223efb7dfc5986ce0ff40d684b42134": {
+      "firstSix": "If possible patients should be allowed",
+      "locator": "p. 832",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64c96c5c68a994e375e93fdc/option/2@e62cee702490c8da69559465fdec7a024d784e5d2fdf366517bc1f65093735f9": {
+      "firstSix": "Hip Fracture The initial rehabilitation efforts",
+      "locator": "p. 832",
+      "sha256": "2feb06038f16e7b32d1f1881c4cd561ccbc196bc94f5c6e367496affa6e72e32",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64c96c5c68a994e375e93fdc/option/3@56b413c74387958237332bec98a8cc9045dee69c4893f1a876e274249d471742": {
+      "firstSix": "Post repair decreased weight bearing on",
+      "locator": "p. 832",
+      "sha256": "bea3cedb512af2e164831ba2f5da592abcee8b470e1c7d6fdadfae0868cd8bc9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-64c96c5c68a994e375e93fdc/trap@c23543a262897c3cd2aceb0cf3829dc4a08a55c4bbf4a3b0fa81e15b32d48a95": {
+      "firstSix": "If possible patients should be allowed",
+      "locator": "p. 832",
+      "sha256": "dd4c8ffca18ea3308f23ebb3feb75673c4c734fb6eb002a3e5a526e2958f06a9",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-7319e79077ad4bac3d4ea2d6/opening@96b0aaded3ae429a7be6d1a9deccf9fad0ec870084a266228477bd227b30abe1": {
+      "firstSix": "In persons with stroke and spatial",
+      "locator": "PDF p. 80",
+      "sha256": "d81a5d1ae97a8ddfc4df9b1289b8a487b4287677bbb7010907f3992f9c8dcd00",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-7319e79077ad4bac3d4ea2d6/option/0@a925ba9b6d1a615d6c2f97849e71bb4fd6d54d8befcd90c951e997c6aa3baff8": {
+      "firstSix": "In persons with spatial neglect after",
+      "locator": "PDF p. 80",
+      "sha256": "6dd66d33b0d0b42bd61714dccd65e401d5ed34d2a83fbd816f1c81d5c44611ff",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-7319e79077ad4bac3d4ea2d6/option/1@0002ca80f927c18bc4cd04a85bd8f7581978dc426564c6d47a502ea3e6d74da1": {
+      "firstSix": "In persons with stroke and spatial",
+      "locator": "PDF p. 80",
+      "sha256": "d81a5d1ae97a8ddfc4df9b1289b8a487b4287677bbb7010907f3992f9c8dcd00",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-7319e79077ad4bac3d4ea2d6/option/2@979133c5f39a395467900b7e963eb814fcdf18a4a4fd740b0525a6912df6ee79": {
+      "firstSix": "For persons with stroke neurodevelopmental treatment",
+      "locator": "PDF p. 50",
+      "sha256": "0959c92bb3141ab4f298fac01cf7a269c3549f139631ddd4964dbbc8b5ea2c93",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-7319e79077ad4bac3d4ea2d6/option/3@27cc73cb0b9788902d6791895ef3cd9def68287f5a76a682f990cc6f6e4303da": {
+      "firstSix": "The diverse brain networks associated with",
+      "locator": "PDF p. 80",
+      "sha256": "0ccb6699bfb5d7207fb7b6737fff179b8c85ee446e764699b0e8132aacffb584",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-7319e79077ad4bac3d4ea2d6/trap@aca2fef9cfc86dcbd302937a5a79c187e1b0f0c75f0497ac6e3bc30a28208870": {
+      "firstSix": "In persons with stroke and spatial",
+      "locator": "PDF p. 80",
+      "sha256": "d81a5d1ae97a8ddfc4df9b1289b8a487b4287677bbb7010907f3992f9c8dcd00",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-9782ccd8f8b6900f3dd015a6/opening@6f4d5edee7b883d6c1879add23dcc9fc3e04f4e0cafa78aa2d0a8ffb25c96b8d": {
+      "firstSix": "Instrumented swallowing assessments including vid eofluoroscopy",
+      "locator": "PDF p. 68",
+      "sha256": "f4f46877c7cac2ff348ed621d7d5b52ef8a96afc104b15e4b0041e780a6a89e3",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-9782ccd8f8b6900f3dd015a6/option/0@fd90cd4f377092f09e03976a4c4ad171ed56c11385ef53d577fd75f0b3d7248e": {
+      "firstSix": "For persons with stroke and suspected",
+      "locator": "PDF p. 67",
+      "sha256": "3f50ac395a2e52d88f8178e9a0c70e40fa1d6684397d8a8c37554cdb39a75945",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-9782ccd8f8b6900f3dd015a6/option/1@39e9bbfb514d98201a91fbb47906fedcc2fd5dc19cf07efba2cca7ee32970fea": {
+      "firstSix": "A Cochrane review by Boaden et",
+      "locator": "PDF p. 68",
+      "sha256": "32f85c8c570ee73985e51903f9396634a2bd6952e73b5b59a25bc8f879fa0c63",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-9782ccd8f8b6900f3dd015a6/option/2@931def20b41427a6018fbecfac725ef544da72baf7a01e7f3f5786ed54b83d96": {
+      "firstSix": "For patients with stroke-associated dyspha gia",
+      "locator": "PDF p. 67",
+      "sha256": "89117c2be11e0e3fd54756928e1173806568bd29dc41cf4d6fef99288002592b",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-9782ccd8f8b6900f3dd015a6/option/3@569a656cf72daac0517628e0da0578f262c40438d59928d8b589b6527124a581": {
+      "firstSix": "Cough testing may help identify silent",
+      "locator": "PDF p. 68",
+      "sha256": "00c3321ad085c61c48e8a8a708746bbefee70f9eb337a7856ca3817ff17333db",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-9782ccd8f8b6900f3dd015a6/trap@730a6d6118b74e5252f8168862ab4166d2d120cb56d639bbabcdb404a0fd3a84": {
+      "firstSix": "Cough testing may help identify silent",
+      "locator": "PDF p. 68",
+      "sha256": "00c3321ad085c61c48e8a8a708746bbefee70f9eb337a7856ca3817ff17333db",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-b046169147b22d2fe8792920/opening@00e17f17c5b7229926e5346ddf7abbaf18c69fabf279996b8c53db2765519dac": {
+      "firstSix": "In persons with stroke in the",
+      "locator": "PDF p. 12",
+      "sha256": "d0b10ffa13fa0c53b7fcbe7ac0add2515dcc91cbcda0e77ace49c44e47444436",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-b046169147b22d2fe8792920/option/0@dabf4bd83ddaa0e094f337c39041bcaba22f8b6b31d748bb8677d1afa1cbec00": {
+      "firstSix": "In persons with acute stroke high-dose",
+      "locator": "PDF p. 12",
+      "sha256": "d738445f164408e461d8a096c80fed9e36466c622d06e241767ddc4d36a910fc",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-b046169147b22d2fe8792920/option/1@03da8f1eb63d28702d52212ae4c75275efe205e07f407adf7f81d03338a17e67": {
+      "firstSix": "In persons with stroke in the",
+      "locator": "PDF p. 12",
+      "sha256": "d0b10ffa13fa0c53b7fcbe7ac0add2515dcc91cbcda0e77ace49c44e47444436",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-b046169147b22d2fe8792920/option/2@1edfd409aa86f25ff18937789b467c907273e51a833be6d47d6aae9dd8642ef5": {
+      "firstSix": "Furthermore mobilization reduces medical complications such",
+      "locator": "PDF p. 12",
+      "sha256": "6c35bdf9fca7ca806c491215b47fc290adf078cd8e21123c42ac4a728d1e15f8",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-b046169147b22d2fe8792920/option/3@386067cb368853b437fa477d28c98fd831c9605d3bec534a2267bcde07e0bcf2": {
+      "firstSix": "Recovery after stroke is influenced by",
+      "locator": "PDF p. 12",
+      "sha256": "e738d3adf7d3d5ded7465961dd5d42f183128c137999d7f9c017dcf7dd1d8962",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-b046169147b22d2fe8792920/trap@18a6094b1c1e4d961deed6b22c3a0c86c935003343a81faadaa9b972ea77eeae": {
+      "firstSix": "In persons with acute stroke high-dose",
+      "locator": "PDF p. 12",
+      "sha256": "d738445f164408e461d8a096c80fed9e36466c622d06e241767ddc4d36a910fc",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c47d213a8d3f6c61a419e25b/opening@4c5661a69217628ad6866ac10abe1f2c75cf1843b4797133c3eec1f6f18051b8": {
+      "firstSix": "For persons with stroke resistance training",
+      "locator": "PDF p. 50",
+      "sha256": "e67a5933a52c9e4343bb19496a8427e74cdc33a9912146cef3d24cc0f2f83205",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c47d213a8d3f6c61a419e25b/option/0@dc974685b569a02950ec368463449ee097af32f01bd35250967a39a7a9485523": {
+      "firstSix": "Evidence suggests that incorporat ing the",
+      "locator": "PDF p. 52",
+      "sha256": "ccadec59a4bc898291f716051b36928ba3ba6f671961fe3f747c72f08bde5be8",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c47d213a8d3f6c61a419e25b/option/1@1b71d08d803f7e3aee82b077415e38d67198ad09eedf35746bdc5d0d60945b44": {
+      "firstSix": "For persons with stroke neurodevelopmental treatment",
+      "locator": "PDF p. 50",
+      "sha256": "0959c92bb3141ab4f298fac01cf7a269c3549f139631ddd4964dbbc8b5ea2c93",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c47d213a8d3f6c61a419e25b/option/2@bd6076b1a9fc312aca6b095e7bdf77f845d3fb6be521edb790c95368184f95c6": {
+      "firstSix": "For persons with stroke resistance training",
+      "locator": "PDF p. 50",
+      "sha256": "e67a5933a52c9e4343bb19496a8427e74cdc33a9912146cef3d24cc0f2f83205",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c47d213a8d3f6c61a419e25b/option/3@ae4e6273aa9c15ae587cef67374d0e337a92ff8a66ec5d7995dc63bf771b0e9f": {
+      "firstSix": "Overground walking interventions have been shown",
+      "locator": "PDF p. 51",
+      "sha256": "893183d2bbbf8309ab30d17ddb78eb9b8f35a39701c53b63c9f2a9b7fbabbfad",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c47d213a8d3f6c61a419e25b/trap@79701d6f9fbdfedaebaae38b2cbb13d794a5aeca15beb32fdeac5e51b690c67d": {
+      "firstSix": "Evidence suggests that incorporat ing the",
+      "locator": "PDF p. 52",
+      "sha256": "ccadec59a4bc898291f716051b36928ba3ba6f671961fe3f747c72f08bde5be8",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-c8af447766a21054560e3817/opening@9fcb6be4d6f18c65688d2b9bd832cc58b78b378350c2afebfcc1b963ad659606": {
+      "firstSix": "Increased muscle mass and strength occur",
+      "locator": "p. 832",
+      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c8af447766a21054560e3817/option/0@06ca57b3c8cd4f61ff8d4befe0c53002e2ee2d9b040ef250dc2a426ecae92c3a": {
+      "firstSix": "Increased muscle mass and strength occur",
+      "locator": "p. 832",
+      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c8af447766a21054560e3817/option/1@79c4d56f5183429112d27bca6989496cf442e57482e2dc1e926e40893504d996": {
+      "firstSix": "For the majority of older adults",
+      "locator": "p. 824",
+      "sha256": "bf65585a016d6cb259b2f0fb1f37661984f06178fecf022db53935928ea669f8",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c8af447766a21054560e3817/option/2@a8c4263f4334ba42ba8c57bae20ad98c192af475a5d756eeaacd06f018017252": {
+      "firstSix": "Increased muscle mass and strength occur",
+      "locator": "p. 832",
+      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c8af447766a21054560e3817/option/3@885ee36a450cb6a826328aec351eba092248a8eb2127f54dd6703d0cfcafc1e1": {
+      "firstSix": "In comparison to younger adults older",
+      "locator": "p. 824",
+      "sha256": "783bb9ce809921693858de9b1b14c021f1aae367574c49345643b0c179316717",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-c8af447766a21054560e3817/trap@b13027b1d5cadbf20c65ad9247e3ad2e0f689c0448f69753c2ad658c1488ad47": {
+      "firstSix": "Increased muscle mass and strength occur",
+      "locator": "p. 832",
+      "sha256": "df0032a9ebfbb07fa952b76fa76ccc7c9b65a7bec6a561c44d4961b654cb1fdd",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-d90d68eb44160181577b011e/opening@fc1953598908e025e9cc7581f71efde17d8c05f36f480f5b8703c62cabc28c09": {
+      "firstSix": "A meta-analysis of 3 large RCTs",
+      "locator": "PDF p. 30",
+      "sha256": "e75f1470c2562ae31f2af6a3097420e0a4b62df04098d050e85770b2b4b27b2c",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-d90d68eb44160181577b011e/option/0@26a8828208faa190f99d2ab31de2031470642424cabb70252f4b41ef42c6b31e": {
+      "firstSix": "Chollet and colleagues found that early",
+      "locator": "PDF p. 59",
+      "sha256": "a4ec4cc97a5af40361fb980a21afe78ab08d38536a9b8d76abf8f8d91d729d24",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-d90d68eb44160181577b011e/option/1@35ee0640df40710e5b7bf46d829459c219e3ccb4c6b137ab29b805e190ceb25f": {
+      "firstSix": "Meta-analyses evaluating SSRIs more broadly similarly",
+      "locator": "PDF p. 30",
+      "sha256": "6445465e42308b8069d14b2b6f6335ff64b6f788938ba1917f78203032376323",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-d90d68eb44160181577b011e/option/2@21babfb29403be2e4bef7ceb0b03fa37ddfa5a095681c1359b79e751a98dc0c8": {
+      "firstSix": "In persons with stroke periodic screening",
+      "locator": "PDF p. 25",
+      "sha256": "c9cfaa531a4fe3430df9b211f3e1b1ea720ac2e4d3564c2ec493adc90db3f658",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-d90d68eb44160181577b011e/option/3@c118f386d887e448cd428e682078e37091173c7061c8c18c445faec0ed531293": {
+      "firstSix": "Mental Health Assessment and Treatment of",
+      "locator": "PDF p. 25",
+      "sha256": "9424985d6258b0c1a5f8ded1f7d47246b4275a2dd92db38dcb5bb12c9969a6b2",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-d90d68eb44160181577b011e/trap@ea03e8e14e1459b4b184d481a8edc4d3b41a6fe15353f4a61017cc5eb4fb6298": {
+      "firstSix": "Chollet and colleagues found that early",
+      "locator": "PDF p. 59",
+      "sha256": "a4ec4cc97a5af40361fb980a21afe78ab08d38536a9b8d76abf8f8d91d729d24",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-dd5a69f7afc8e268a8b06f00/opening@7344227c00b327e69d70cb7f2f8dcdd8f5960a0cdfae41488fb27831c6e814c3": {
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "locator": "p. 675",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-dd5a69f7afc8e268a8b06f00/option/0@4d564d577cb531aecb70f12ffc8228992b0db13f823d9f71ea6b2b765356d098": {
+      "firstSix": "After a prolonged intensive care unit",
+      "locator": "p. 821",
+      "sha256": "7b4a9f3256269dfb25f6ff47d98f7e52214a302095ee96a55c00bbff87033f79",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-dd5a69f7afc8e268a8b06f00/option/1@c6ea30987bcd32f608f0e5ae177829b7a122e927c9b26f006aa1a1f65c894f44": {
+      "firstSix": "For PPH antihypertensive medications should be",
+      "locator": "p. 675",
+      "sha256": "4d22ef49e4b57e90f454aa18bdf2cb9f15d037e72d287b1eafea62e51e9d42f4",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-dd5a69f7afc8e268a8b06f00/option/2@52065da4bf6c0e8185d85d5bb39d7fa27b1de3c1939f30cf291c68ff00a8fc7f": {
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "locator": "p. 675",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-dd5a69f7afc8e268a8b06f00/option/3@41591ee37c0c9bcf848d5be2dfe1e3b84d4168dc33cfc71612f360b339371c1e": {
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "locator": "p. 675",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-dd5a69f7afc8e268a8b06f00/trap@c1cc258752fffc261db4fd5e74d9cc788d383adf3f2629024f694cc8c360ecdd": {
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "locator": "p. 675",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5",
+      "source": "Hazzard 8e"
+    },
+    "question/mcq-e3dc245acfa92e0f178f0c10/opening@e6cd5c0de06169ad2257dec1401b2dd65486537a8980fdc37c78f767a106aba8": {
+      "firstSix": "In persons with stroke and aphasia",
+      "locator": "PDF p. 75",
+      "sha256": "b7204f97fa0d1bc95f445116b170093542cdebf407ae45cc72e8f6c1f89ea3e0",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-e3dc245acfa92e0f178f0c10/option/0@003e9adb4d12e07697917dbd90e11f4cb8f6b3ab79f7d8b52c561ea7ca935403": {
+      "firstSix": "In persons with poststroke motor speech",
+      "locator": "PDF p. 78",
+      "sha256": "3e235773913a28fad587a6d2575a74c36720b3759df4a7a03568a5319a03338a",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-e3dc245acfa92e0f178f0c10/option/1@6744a10edd0a83cebcc643c685285cf7b79d8511cfa73ca18648541673eb3343": {
+      "firstSix": "Altogether although potentially effective in the",
+      "locator": "PDF p. 30",
+      "sha256": "8d0c696f25d2e4e5e116c75ccf2ebd6d3af19329046186556da64bc86a793885",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-e3dc245acfa92e0f178f0c10/option/2@e460d4055b5665fa37fcab9103f846489a6a0c476db3943d798f04ca8d8357d6": {
+      "firstSix": "Substantial research has emerged related to",
+      "locator": "PDF p. 77",
+      "sha256": "d7375a11fbd590e1b369246e76b4ae966d7c28ff4881a0923d1ee1c58dd84345",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-e3dc245acfa92e0f178f0c10/option/3@5d775a0043b1e20a8cda8913bc9f3ab43047183f2206889a0aae5c8451443c1d": {
+      "firstSix": "In persons with stroke and aphasia",
+      "locator": "PDF p. 75",
+      "sha256": "b7204f97fa0d1bc95f445116b170093542cdebf407ae45cc72e8f6c1f89ea3e0",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-e3dc245acfa92e0f178f0c10/trap@fcbe240c25406b8b3e687199ece34ab979e791aacb0080e4a1bc20d14a90481d": {
+      "firstSix": "Respiratory muscle training improves respi ratory",
+      "locator": "PDF p. 78",
+      "sha256": "2a828c8d70ce4ec72b1be924847ff7f04ffa177b4cad44b5eaeeb293c1554436",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-fe6e0f3cd5d219d35cb2228c/opening@c775973b8156f17ccbb8b65bb2917c0c3e1210004894b2cbad4f7c71e55b49e5": {
+      "firstSix": "In persons with stroke-related lower extremity",
+      "locator": "PDF p. 46",
+      "sha256": "92c403128dfd1c47d93e71bbf9f3d7fd78a3f068907b7b1152d1cd765afa113c",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-fe6e0f3cd5d219d35cb2228c/option/0@bd70b160db94ddd8fa7fa2c74ea89c046e42b62dc131bed83b715b9c150b861f": {
+      "firstSix": "In persons with stroke-related lower extremity",
+      "locator": "PDF p. 46",
+      "sha256": "92c403128dfd1c47d93e71bbf9f3d7fd78a3f068907b7b1152d1cd765afa113c",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-fe6e0f3cd5d219d35cb2228c/option/1@29149d8125186628b6e60914d9ccc09be3997cc27eaaafa11922a1b104b87d2c": {
+      "firstSix": "In persons with stroke with generalized",
+      "locator": "PDF p. 46",
+      "sha256": "433c8cca48f30b376a67666550ea159b50672345e228d9bc8dd56ea98acb536f",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-fe6e0f3cd5d219d35cb2228c/option/2@3c8bd33b0b223f5bc4ef87c3f53cd717126d3f09226d5f96f7f79e7a66495239": {
+      "firstSix": "In persons with stroke and severe",
+      "locator": "PDF p. 46",
+      "sha256": "33620fbaad2e22a3ec01d34ad086e2b6532d47bc5c5802d6d8dfd611ade45f3f",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-fe6e0f3cd5d219d35cb2228c/option/3@4b49c2b387829e658f49a651dbcdfeb382dd0138bea42e2d9ed11249a931e3da": {
+      "firstSix": "In persons with stroke and hemiplegia",
+      "locator": "PDF p. 14",
+      "sha256": "f7f605ea8559f170389207e62be25754deab079442b8de5485d874e04b44b979",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
+    },
+    "question/mcq-fe6e0f3cd5d219d35cb2228c/trap@4e94d092181726e96d35a453dfcfce2612b24df4dfeec9afd88e431ded3a480a": {
+      "firstSix": "In persons with stroke with generalized",
+      "locator": "PDF p. 46",
+      "sha256": "433c8cca48f30b376a67666550ea159b50672345e228d9bc8dd56ea98acb536f",
+      "source": "guidelines/AHA-ASA-2026-Richards-stroke-rehabilitation-recovery-guideline.pdf"
     }
   },
   "corrections": {

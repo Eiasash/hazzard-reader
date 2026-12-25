@@ -835201,5 +835201,2824 @@
       }
     ],
     "imageCredit": "LITFL · ECG Case 101 · John Larkin (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-101/"
+  },
+  {
+    "id": "mcq-96620c27d6364e998c22e33f",
+    "sourceIndex": 45780,
+    "kind": "practice",
+    "q": "An 83-year-old woman in inpatient rehabilitation after a hip fracture performs about 60% of the effort during bed-to-chair transfers, but two staff members must assist her for safety because of severe postural instability. What is her FIM score for bed-to-chair transfer?",
+    "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Requiring two helpers to complete a Functional Independence Measure (FIM) task always yields a score of 1, regardless of how much effort the patient contributes.**\n\n**A. 1.** When the assistance of two helpers is required for the patient to perform the tasks described in an item, the score is level 1, total assistance. This rule overrides her 60% share of effort.\n**B. 2.** Maximal assistance is scored 2 when one helper assists and the patient performs 25 to 49% of transferring tasks. It would apply if a single helper lifted most of her weight safely.\n**C. 3.** Moderate assistance is scored 3 when one helper provides more help than touching or the patient performs 50 to 74% of transferring tasks. It would fit her 60% effort only if one helper alone could transfer her safely.\n**D. 4.** Minimal contact assistance is scored 4 when one helper gives no more help than touching and the patient performs 75% or more of transferring tasks. That fits steadying by one person rather than two-person transfers.\n\nTrap: A score of 3 is tempting because 60% patient effort sits inside the 50 to 74% band for moderate assistance, yet needing two helpers automatically drops any item to level 1.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-33 (PDF pp. 44, 71).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-33 (PDF pp. 44, 71)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-33 (PDF pp. 44, 71)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 1.** When the assistance of two helpers is required for the patient to perform the tasks described in an item, the score is level 1, total assistance. This rule overrides her 60% share of effort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 2.** Maximal assistance is scored 2 when one helper assists and the patient performs 25 to 49% of transferring tasks. It would apply if a single helper lifted most of her weight safely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 3.** Moderate assistance is scored 3 when one helper provides more help than touching or the patient performs 50 to 74% of transferring tasks. It would fit her 60% effort only if one helper alone could transfer her safely."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 4.** Minimal contact assistance is scored 4 when one helper gives no more help than touching and the patient performs 75% or more of transferring tasks. That fits steadying by one person rather than two-person transfers."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Requiring two helpers to complete a Functional Independence Measure (FIM) task always yields a score of 1, regardless of how much effort the patient contributes.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 3 is tempting because 60% patient effort sits inside the 50 to 74% band for moderate assistance, yet needing two helpers automatically drops any item to level 1.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-33 (PDF pp. 44, 71)."
+      }
+    ],
+    "he": {
+      "q": "בת 83, מאושפזת בשיקום לאחר שבר בירך, מבצעת כ-60% מהמאמץ במעברים ממיטה לכיסא, אך נדרשים שני אנשי צוות לסיוע מטעמי בטיחות עקב הפרעה קשה ביציבה. מהו ציון ה-FIM שלה במעברים ממיטה לכיסא?",
+      "o": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "id": "mcq-cbd8494292b80a90f3292def",
+    "sourceIndex": 45781,
+    "kind": "practice",
+    "q": "A 79-year-old man in stroke rehabilitation transfers from bed to wheelchair performing about 80% of the effort, needing one therapist to place a steadying hand on his waist without lifting his weight. What is his FIM score for bed-to-chair transfer?",
+    "o": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Minimal contact assistance on the Functional Independence Measure (FIM) applies when a patient needs no more help than touching and performs at least 75% of the transfer effort.**\n\n**A. 3.** Moderate assistance is scored 3 when the patient requires more help than touching or performs 50 to 74% of transferring tasks. It would fit if the therapist had to lift part of his weight.\n**B. 4.** Minimal contact assistance is scored 4 because he needs no more help than touching to steady his balance and expends 75% or more of the transferring effort.\n**C. 5.** Supervision or setup is scored 5 when the patient requires standby cuing, coaxing, or equipment setup without physical contact. It would fit if the therapist stayed hands-off during the transfer.\n**D. 6.** Modified independence is scored 6 when no helper is required and the patient uses an assistive device such as a sliding board or grab bar, or takes extra time.\n\nTrap: A score of 5 is tempting because the therapist does not lift the patient, yet any hands-on steadying touch moves the rating from supervision down to level 4.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-9, III-33 (PDF pp. 47, 71).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-9, III-33 (PDF pp. 47, 71)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-9, III-33 (PDF pp. 47, 71)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 3.** Moderate assistance is scored 3 when the patient requires more help than touching or performs 50 to 74% of transferring tasks. It would fit if the therapist had to lift part of his weight."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4.** Minimal contact assistance is scored 4 because he needs no more help than touching to steady his balance and expends 75% or more of the transferring effort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 5.** Supervision or setup is scored 5 when the patient requires standby cuing, coaxing, or equipment setup without physical contact. It would fit if the therapist stayed hands-off during the transfer."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 6.** Modified independence is scored 6 when no helper is required and the patient uses an assistive device such as a sliding board or grab bar, or takes extra time."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Minimal contact assistance on the Functional Independence Measure (FIM) applies when a patient needs no more help than touching and performs at least 75% of the transfer effort.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 5 is tempting because the therapist does not lift the patient, yet any hands-on steadying touch moves the rating from supervision down to level 4.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-9, III-33 (PDF pp. 47, 71)."
+      }
+    ],
+    "he": {
+      "q": "בן 79, בשיקום לאחר אירוע מוחי, מבצע מעבר ממיטה לכיסא גלגלים ותורם כ-80% מהמאמץ, אך זקוק למגע קל של מטפל אחד במותנו לייצוב שיווי המשקל ללא הרמת משקלו. מהו ציון ה-FIM שלו במעברים ממיטה לכיסא?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "mcq-164d2c16ae284a801df88f42",
+    "sourceIndex": 45782,
+    "kind": "practice",
+    "q": "An 81-year-old woman with Parkinson disease eats a soft meal safely with a built-up spoon and takes extra time without hands-on feeding help, but a nurse opens her containers and cuts her meat beforehand. What is her FIM score for eating?",
+    "o": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Having another person open containers or cut meat constitutes setup on the Functional Independence Measure (FIM) eating item and limits the score to 5.**\n\n**A. 3.** Moderate assistance is scored 3 when the patient performs 50 to 74% of eating tasks with physical help. It would apply if a helper physically guided many spoonfuls to her mouth.\n**B. 4.** Minimal contact assistance is scored 4 when the patient performs 75% or more of eating tasks with incidental physical help, such as scooping food onto the utensil.\n**C. 5.** Supervision or setup is scored 5 when another person is required to open containers, butter bread, cut meat, or pour liquids, even though the patient feeds herself once prepared.\n**D. 6.** Modified independence is scored 6 when no helper is needed and the patient only uses an adaptive device, modified food consistency, or extra time. It would fit if she opened and cut everything herself.\n\nTrap: A score of 6 is tempting because modified food consistency, an adaptive spoon, and extra time match modified independence, yet needing a helper to open containers and cut meat places her in the helper category at level 5.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-11 to III-12 (PDF pp. 49–50).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-11 to III-12 (PDF pp. 49–50)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-11 to III-12 (PDF pp. 49–50)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 3.** Moderate assistance is scored 3 when the patient performs 50 to 74% of eating tasks with physical help. It would apply if a helper physically guided many spoonfuls to her mouth."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4.** Minimal contact assistance is scored 4 when the patient performs 75% or more of eating tasks with incidental physical help, such as scooping food onto the utensil."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 5.** Supervision or setup is scored 5 when another person is required to open containers, butter bread, cut meat, or pour liquids, even though the patient feeds herself once prepared."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 6.** Modified independence is scored 6 when no helper is needed and the patient only uses an adaptive device, modified food consistency, or extra time. It would fit if she opened and cut everything herself."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Having another person open containers or cut meat constitutes setup on the Functional Independence Measure (FIM) eating item and limits the score to 5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 6 is tempting because modified food consistency, an adaptive spoon, and extra time match modified independence, yet needing a helper to open containers and cut meat places her in the helper category at level 5.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-11 to III-12 (PDF pp. 49–50)."
+      }
+    ],
+    "he": {
+      "q": "בת 81, ברקע מחלת פרקינסון, אוכלת ארוחה רכה בבטיחות בעזרת כף מותאמת ובזמן ממושך יותר ללא סיוע פיזי בהאכלה, אך אחות פותחת עבורה את המכלים וחותכת את הבשר לפני הארוחה. מהו ציון ה-FIM שלה באכילה?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "mcq-40df391a5c92ee0cc9963246",
+    "sourceIndex": 45783,
+    "kind": "practice",
+    "q": "A 78-year-old man recovering from brainstem stroke takes nothing by mouth and receives all nutrition through a gastrostomy tube; nurses prepare and administer every feeding while he sits upright calmly. What is his FIM score for eating?",
+    "o": [
+      "1",
+      "4",
+      "5",
+      "6"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**On the Functional Independence Measure (FIM), a patient who relies wholly or partially on gastrostomy feedings and does not self-administer them receives a score of 1 for eating.**\n\n**A. 1.** Total assistance is scored 1 when the patient relies on parenteral or gastrostomy feedings, either wholly or partially, and does not self-administer the feedings.\n**B. 4.** Minimal contact assistance is scored 4 when the patient eats by mouth and performs 75% or more of eating tasks with only incidental physical help.\n**C. 5.** Supervision or setup is scored 5 when the patient eats orally after a helper opens containers, cuts food, applies an orthosis, or provides verbal cuing without administering tube feedings.\n**D. 6.** Modified independence is scored 6 for enteral or parenteral alimentation only when the patient self-administers the feedings without another person.\n\nTrap: A score of 6 is tempting because gastrostomy feeding is a modified route of nutrition, yet level 6 requires the patient to self-administer the feedings independently.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-11 (PDF p. 49).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-11 (PDF p. 49)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-11 (PDF p. 49)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 1.** Total assistance is scored 1 when the patient relies on parenteral or gastrostomy feedings, either wholly or partially, and does not self-administer the feedings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4.** Minimal contact assistance is scored 4 when the patient eats by mouth and performs 75% or more of eating tasks with only incidental physical help."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 5.** Supervision or setup is scored 5 when the patient eats orally after a helper opens containers, cuts food, applies an orthosis, or provides verbal cuing without administering tube feedings."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 6.** Modified independence is scored 6 for enteral or parenteral alimentation only when the patient self-administers the feedings without another person."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the Functional Independence Measure (FIM), a patient who relies wholly or partially on gastrostomy feedings and does not self-administer them receives a score of 1 for eating.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 6 is tempting because gastrostomy feeding is a modified route of nutrition, yet level 6 requires the patient to self-administer the feedings independently.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-11 (PDF p. 49)."
+      }
+    ],
+    "he": {
+      "q": "בן 78, מתאושש מאירוע מוחי בגזע המוח, אינו אוכל דרך הפה ומקבל את כל הזנתו דרך גסטרוסטומיה. אחיות מכינות ונותנות כל ארוחה בזמן שהוא יושב זקוף ורגוע. מהו ציון ה-FIM שלו באכילה?",
+      "o": [
+        "1",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "mcq-717c751255de65e48cf82c95",
+    "sourceIndex": 45784,
+    "kind": "practice",
+    "q": "A 76-year-old man with bilateral transtibial amputations operates his manual wheelchair alone for 80 m, turns safely, crosses door sills and rugs, and climbs a 4 percent grade without delay or assistance. What is his FIM score for wheelchair locomotion?",
+    "o": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**On the Functional Independence Measure (FIM), independent wheelchair locomotion over at least 50 m is scored 6, because level 7 is never assigned to wheelchair use.**\n\n**A. 4.** Minimal contact assistance is scored 4 when the patient performs 75% or more of wheelchair locomotion effort over at least 50 m with incidental physical help such as over thresholds.\n**B. 5.** Household locomotion is scored 5 without a helper when the patient wheels independently for only short distances of at least 15 m, or with supervision over at least 50 m.\n**C. 6.** Modified independence is scored 6 because he operates the wheelchair independently for at least 50 m, maneuvers over rugs and door sills, and negotiates at least a 3 percent grade.\n**D. 7.** Complete independence, level 7, is not to be used if the patient uses a wheelchair for locomotion, and is reserved for walking at least 50 m safely without assistive devices.\n\nTrap: A score of 7 is tempting because he completes every maneuver smoothly without a helper or extra time, yet using a wheelchair caps locomotion at modified independence, level 6.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-41, III-43 (PDF pp. 79, 81).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-41, III-43 (PDF pp. 79, 81)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-41, III-43 (PDF pp. 79, 81)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4.** Minimal contact assistance is scored 4 when the patient performs 75% or more of wheelchair locomotion effort over at least 50 m with incidental physical help such as over thresholds."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 5.** Household locomotion is scored 5 without a helper when the patient wheels independently for only short distances of at least 15 m, or with supervision over at least 50 m."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 6.** Modified independence is scored 6 because he operates the wheelchair independently for at least 50 m, maneuvers over rugs and door sills, and negotiates at least a 3 percent grade."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 7.** Complete independence, level 7, is not to be used if the patient uses a wheelchair for locomotion, and is reserved for walking at least 50 m safely without assistive devices."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the Functional Independence Measure (FIM), independent wheelchair locomotion over at least 50 m is scored 6, because level 7 is never assigned to wheelchair use.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 7 is tempting because he completes every maneuver smoothly without a helper or extra time, yet using a wheelchair caps locomotion at modified independence, level 6.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-41, III-43 (PDF pp. 79, 81)."
+      }
+    ],
+    "he": {
+      "q": "בן 76, לאחר קטיעה דו-צדדית מתחת לברך, מניע את כיסא הגלגלים הידני שלו לבד למרחק 80 מטרים, מסתובב בבטיחות, עובר מעל שטיחים וספי דלתות ועולה בשיפוע של 4 אחוזים ללא עיכוב וללא סיוע. מהו ציון ה-FIM שלו בניידות בכיסא גלגלים?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": "mcq-a456dee2902b03e165525156",
+    "sourceIndex": 45785,
+    "kind": "practice",
+    "q": "An 80-year-old woman completing rehabilitation after hip fracture safely climbs and descends 5 steps alone using a handrail and taking extra time, but stops from fatigue before attempting a full flight of 12 stairs. What is her FIM score for stairs?",
+    "o": [
+      "2",
+      "5",
+      "6",
+      "7"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Going up and down 4 to 6 stairs independently without a helper qualifies for the household ambulation exception on the Functional Independence Measure (FIM), giving a score of 5.**\n\n**A. 2.** Maximal assistance is scored 2 when the patient performs 25 to 49% of the effort to go up and down 4 to 6 stairs with the assistance of one person only.\n**B. 5.** The household ambulation exception is scored 5 because she goes up and down 4 to 6 stairs independently with a handrail and takes extra time without reaching a full flight.\n**C. 6.** Modified independence is scored 6 when the patient goes up and down at least one full flight of 12 to 14 stairs using a handrail, cane, or extra time.\n**D. 7.** Complete independence is scored 7 when the patient safely goes up and down at least one flight of 12 to 14 stairs without any handrail or support.\n\nTrap: A score of 6 is tempting because she uses a handrail without a helper, yet level 6 on stairs requires completing a full flight of 12 to 14 steps rather than 4 to 6 steps.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 2.** Maximal assistance is scored 2 when the patient performs 25 to 49% of the effort to go up and down 4 to 6 stairs with the assistance of one person only."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 5.** The household ambulation exception is scored 5 because she goes up and down 4 to 6 stairs independently with a handrail and takes extra time without reaching a full flight."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 6.** Modified independence is scored 6 when the patient goes up and down at least one full flight of 12 to 14 stairs using a handrail, cane, or extra time."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 7.** Complete independence is scored 7 when the patient safely goes up and down at least one flight of 12 to 14 stairs without any handrail or support."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Going up and down 4 to 6 stairs independently without a helper qualifies for the household ambulation exception on the Functional Independence Measure (FIM), giving a score of 5.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 6 is tempting because she uses a handrail without a helper, yet level 6 on stairs requires completing a full flight of 12 to 14 steps rather than 4 to 6 steps.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83)."
+      }
+    ],
+    "he": {
+      "q": "בת 80, מסיימת שיקום לאחר שבר בירך, עולה ויורדת לבד 5 מדרגות בבטיחות תוך אחיזה במעקה ובזמן ממושך יותר, אך עוצרת עקב עייפות לפני גרם מלא של 12 מדרגות. מהו ציון ה-FIM שלה במדרגות?",
+      "o": [
+        "2",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": "mcq-dfa5277e8027e4e420d89abb",
+    "sourceIndex": 45786,
+    "kind": "practice",
+    "q": "An 82-year-old man seated in a shower washes, rinses, and dries his chest, abdomen, both arms, and both thighs alone, while a nurse washes and dries his perineal area, buttocks, and both lower legs including feet. What is his FIM score for bathing?",
+    "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Bathing on the Functional Independence Measure (FIM) divides the body below the neck, excluding the back, into 10 equal areas, so washing 6 areas independently yields a moderate assistance score of 3.**\n\n**A. 2.** Maximal assistance is scored 2 when the patient performs 25 to 49% of bathing tasks, rather than completing more than half the body areas.\n**B. 3.** Each of the 10 scored areas accounts for 10% of the total bathing task, so washing 6 areas independently leaves 4 areas to the helper. Moderate assistance is scored 3 when the patient performs 50 to 74% of bathing tasks.\n**C. 4.** Minimal contact assistance is scored 4 when the patient performs 75% or more of bathing tasks, requiring help for only one or two areas such as the feet or buttocks.\n**D. 5.** Supervision or setup is scored 5 when the helper only prepares water, sets out bathing equipment, or cues without physically washing any body area.\n\nTrap: A score of 4 is tempting if the clinician assumes washing the whole upper body and thighs is nearly complete independence, yet leaving 4 of the 10 scored areas to the helper places him in moderate assistance.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-15 to III-16 (PDF pp. 53–54).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-15 to III-16 (PDF pp. 53–54)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-15 to III-16 (PDF pp. 53–54)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 2.** Maximal assistance is scored 2 when the patient performs 25 to 49% of bathing tasks, rather than completing more than half the body areas."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 3.** Each of the 10 scored areas accounts for 10% of the total bathing task, so washing 6 areas independently leaves 4 areas to the helper. Moderate assistance is scored 3 when the patient performs 50 to 74% of bathing tasks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 4.** Minimal contact assistance is scored 4 when the patient performs 75% or more of bathing tasks, requiring help for only one or two areas such as the feet or buttocks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 5.** Supervision or setup is scored 5 when the helper only prepares water, sets out bathing equipment, or cues without physically washing any body area."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bathing on the Functional Independence Measure (FIM) divides the body below the neck, excluding the back, into 10 equal areas, so washing 6 areas independently yields a moderate assistance score of 3.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 4 is tempting if the clinician assumes washing the whole upper body and thighs is nearly complete independence, yet leaving 4 of the 10 scored areas to the helper places him in moderate assistance.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-15 to III-16 (PDF pp. 53–54)."
+      }
+    ],
+    "he": {
+      "q": "בן 82, יושב במקלחת ורוחץ, שוטף ומנגב לבד את החזה, הבטן, שתי הזרועות ושתי הירכיים, ואחות רוחצת ומנגבת את אזור החיץ, העכוז ושתי השוקיים כולל כפות הרגליים. מהו ציון ה-FIM שלו ברחצה?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "mcq-f3820b86b088f8e43acf85a9",
+    "sourceIndex": 45787,
+    "kind": "practice",
+    "q": "An 84-year-old man with urge incontinence manages his urinal and absorbent pads completely independently with no staff help, but he had two episodes of wetting his clothing over the past 7 days. What is his FIM score for bladder management?",
+    "o": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Bladder management on the Functional Independence Measure (FIM) combines level of assistance and 7-day accident frequency and records the lower score, so two accidents in 7 days yield a score of 4.**\n\n**A. 2.** A frequency score of 2 applies when the patient has four bladder accidents in the past 7 days, or when a helper provides maximal assistance covering over half the bladder tasks.\n**B. 3.** A frequency score of 3 applies when the patient has three bladder accidents in the past 7 days, or performs only 50 to 74% of bladder management tasks.\n**C. 4.** Two bladder accidents in the past 7 days score 4 on the frequency modifier, which is lower than his level-of-assistance score of 6 for managing pads and a urinal independently, so 4 is recorded.\n**D. 6.** Modified independence is scored 6 only when the patient uses a device such as a urinal, pad, or medication for control and has no bladder accidents in the past 7 days.\n\nTrap: A score of 6 is tempting because he requires no helper for his urinal or pads, yet bladder management takes the lower of the assistance and accident-frequency ratings.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-25, III-27 (PDF pp. 63, 65).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-25, III-27 (PDF pp. 63, 65)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-25, III-27 (PDF pp. 63, 65)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 2.** A frequency score of 2 applies when the patient has four bladder accidents in the past 7 days, or when a helper provides maximal assistance covering over half the bladder tasks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 3.** A frequency score of 3 applies when the patient has three bladder accidents in the past 7 days, or performs only 50 to 74% of bladder management tasks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 4.** Two bladder accidents in the past 7 days score 4 on the frequency modifier, which is lower than his level-of-assistance score of 6 for managing pads and a urinal independently, so 4 is recorded."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 6.** Modified independence is scored 6 only when the patient uses a device such as a urinal, pad, or medication for control and has no bladder accidents in the past 7 days."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Bladder management on the Functional Independence Measure (FIM) combines level of assistance and 7-day accident frequency and records the lower score, so two accidents in 7 days yield a score of 4.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 6 is tempting because he requires no helper for his urinal or pads, yet bladder management takes the lower of the assistance and accident-frequency ratings.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-25, III-27 (PDF pp. 63, 65)."
+      }
+    ],
+    "he": {
+      "q": "בן 84, סובל מדחיפות ודליפת שתן, מתפעל את בקבוק השתן והפדים הסופגים באופן עצמאי לגמרי ללא סיוע צוות, אך ב-7 הימים האחרונים היו לו שני אירועי הרטבה של בגדיו. מהו ציון ה-FIM שלו בשליטה על סוגר השתן?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "mcq-bc09123f810a458fdf6bce2a",
+    "sourceIndex": 45788,
+    "kind": "practice",
+    "q": "On the day before discharge, an 82-year-old woman after stroke completes toilet transfers with standby supervision during morning physical therapy (level 5) but requires moderate lifting assistance during the evening nursing shift (level 3). What discharge FIM toilet transfer score should be recorded?",
+    "o": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**When performance on a Functional Independence Measure (FIM) item varies across settings or times of day, the team records the lowest, most dependent score.**\n\n**A. 3.** Moderate assistance, level 3, is recorded because discharge scoring reflects the lowest level of function within the 24-hour period to capture true burden of care across shifts.\n**B. 4.** Minimal contact assistance, level 4, would be wrong because varying scores are never averaged; it would apply only if her most dependent transfer needed steadying touch with at least 75% effort.\n**C. 5.** Supervision, level 5, captures only her best morning performance in therapy and misses the physical assistance nurses must provide in the evening when she is fatigued.\n**D. 6.** Modified independence, level 6, would apply only if she transferred on and off the toilet across the full day with a grab bar or raised seat and no helper.\n\nTrap: Averaging to level 4 or recording therapy level 5 is tempting to reward daytime gains, yet the scale measures care burden across the full 24-hour day by recording the most dependent score.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-3 to III-5, III-35 (PDF pp. 41–43, 73).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-3 to III-5, III-35 (PDF pp. 41–43, 73)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-3 to III-5, III-35 (PDF pp. 41–43, 73)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 3.** Moderate assistance, level 3, is recorded because discharge scoring reflects the lowest level of function within the 24-hour period to capture true burden of care across shifts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 4.** Minimal contact assistance, level 4, would be wrong because varying scores are never averaged; it would apply only if her most dependent transfer needed steadying touch with at least 75% effort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 5.** Supervision, level 5, captures only her best morning performance in therapy and misses the physical assistance nurses must provide in the evening when she is fatigued."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 6.** Modified independence, level 6, would apply only if she transferred on and off the toilet across the full day with a grab bar or raised seat and no helper."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**When performance on a Functional Independence Measure (FIM) item varies across settings or times of day, the team records the lowest, most dependent score.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Averaging to level 4 or recording therapy level 5 is tempting to reward daytime gains, yet the scale measures care burden across the full 24-hour day by recording the most dependent score.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-3 to III-5, III-35 (PDF pp. 41–43, 73)."
+      }
+    ],
+    "he": {
+      "q": "יום לפני השחרור, בת 82 לאחר אירוע מוחי מבצעת מעברים לשירותים בהשגחה בלבד בפיזיותרפיה של הבוקר (ציון 5), אך במשמרת הסיעוד בערב נדרש סיוע בינוני בהרמה (ציון 3). איזה ציון FIM יש לתעד במעברים לשירותים בשחרור?",
+      "o": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "mcq-8189ba5dc91eed96d307ed2b",
+    "sourceIndex": 45789,
+    "kind": "practice",
+    "q": "On admission to stroke rehabilitation, an 80-year-old woman cannot walk and wheels 60 m with supervision. At discharge she walks 60 m alone with a cane for all ward mobility. Which statement about recording her FIM locomotion item is correct?",
+    "o": [
+      "Admission keeps wheelchair mode while discharge records walk mode to capture the mode transition.",
+      "Admission and discharge both keep wheelchair mode because it was her initial mobility mode.",
+      "Admission keeps wheelchair mode while discharge records both modes equally as a combined rating.",
+      "Admission and discharge both use walk mode based on her more frequent discharge mode."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**On the Functional Independence Measure (FIM) locomotion item, the mode must match on admission and discharge and follows the more frequent mode used at discharge.**\n\n**A. Admission keeps wheelchair mode while discharge records walk mode to capture the mode transition.** Mixing wheelchair mode on admission with walk mode at discharge is prohibited because the locomotion mode must remain identical on both assessments; separate modes are tracked only in the walk and wheelchair function modifiers.\n**B. Admission and discharge both keep wheelchair mode because it was her initial mobility mode.** Keeping wheelchair mode on both dates violates the rule when a patient transitions to walking; wheelchair mode would stay on both dates only if she still relied primarily on a wheelchair at discharge.\n**C. Admission keeps wheelchair mode while discharge records both modes equally as a combined rating.** Coding both modes applies only when walking and wheelchair are used about equally at discharge, and even then the walk score is entered for both admission and discharge.\n**D. Admission and discharge both use walk mode based on her more frequent discharge mode.** When locomotion changes from wheelchair on admission to walking at discharge, the clinician codes the admission mode and score using the walk mode that predominates at discharge.\n\nTrap: Recording wheelchair mode on admission and walk mode at discharge is tempting because it matches what happened each week, yet switching modes invalidates locomotion gain comparisons.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-41, III-43 (PDF pp. 44, 79, 81).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-41, III-43 (PDF pp. 44, 79, 81)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-41, III-43 (PDF pp. 44, 79, 81)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Admission keeps wheelchair mode while discharge records walk mode to capture the mode transition.** Mixing wheelchair mode on admission with walk mode at discharge is prohibited because the locomotion mode must remain identical on both assessments; separate modes are tracked only in the walk and wheelchair function modifiers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Admission and discharge both keep wheelchair mode because it was her initial mobility mode.** Keeping wheelchair mode on both dates violates the rule when a patient transitions to walking; wheelchair mode would stay on both dates only if she still relied primarily on a wheelchair at discharge."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Admission keeps wheelchair mode while discharge records both modes equally as a combined rating.** Coding both modes applies only when walking and wheelchair are used about equally at discharge, and even then the walk score is entered for both admission and discharge."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Admission and discharge both use walk mode based on her more frequent discharge mode.** When locomotion changes from wheelchair on admission to walking at discharge, the clinician codes the admission mode and score using the walk mode that predominates at discharge."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the Functional Independence Measure (FIM) locomotion item, the mode must match on admission and discharge and follows the more frequent mode used at discharge.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Recording wheelchair mode on admission and walk mode at discharge is tempting because it matches what happened each week, yet switching modes invalidates locomotion gain comparisons.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-6, III-41, III-43 (PDF pp. 44, 79, 81)."
+      }
+    ],
+    "examForm": "statement",
+    "he": {
+      "q": "בקבלה לשיקום לאחר אירוע מוחי בת 80 אינה הולכת ומניעה כיסא גלגלים למרחק 60 מטרים בהשגחה. בשחרור היא הולכת לבד 60 מטרים עם מקל לכל ניידותה במחלקה. מה מהבאים נכון לגבי תיעוד סעיף הניידות ב-FIM?",
+      "o": [
+        "בקבלה נשמר אופן כיסא גלגלים ובשחרור נרשם אופן הליכה לתיעוד המעבר.",
+        "בקבלה ובשחרור נשמר אופן כיסא גלגלים משום שזה היה אופן הניידות הראשוני.",
+        "בקבלה נשמר אופן כיסא גלגלים ובשחרור נרשמים שני האופנים שווה בשווה כדירוג משולב.",
+        "בקבלה ובשחרור נרשם אופן הליכה בהתאם לאופן הניידות השכיח יותר בשחרור."
+      ]
+    }
+  },
+  {
+    "id": "mcq-515aa0c778d34552ff1af8e5",
+    "sourceIndex": 45790,
+    "kind": "practice",
+    "q": "An 84-year-old man with mild vascular dementia finishes inpatient stroke rehabilitation, and his daughter provides follow-up proxy FIM ratings by telephone. Which statement about FIM validation studies is correct?",
+    "o": [
+      "The cognitive subscore accurately predicts inpatient length of stay after stroke.",
+      "Construct validity as a burden-of-care measure is limited to adults under 80.",
+      "Admission and discharge assessments require separate scoring scales for valid gain.",
+      "Proxy ratings show higher clinician agreement on motor than on cognitive scores."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**In patients with cognitive deficits, proxy Functional Independence Measure (FIM) ratings are reliable with high clinician agreement on total and motor scores and lower agreement on cognitive scores.**\n\n**A. The cognitive subscore accurately predicts inpatient length of stay after stroke.** It is the motor subscore, rather than the cognitive subscore, that was demonstrated to be an accurate predictor of length of stay.\n**B. Construct validity as a burden-of-care measure is limited to adults under 80.** Validation research specifically demonstrated evidence for the construct validity of the Functional Independence Measure as a measure of burden of care in people older than age 80.\n**C. Admission and discharge assessments require separate scoring scales for valid gain.** Analysis of more than 14,000 patients showed that the instrument functions the same at both admission and discharge, making admission-to-discharge comparisons valid.\n**D. Proxy ratings show higher clinician agreement on motor than on cognitive scores.** When patients have cognitive deficits, proxy data remain reliable with high clinician agreement for total and motor scores and lower agreement for the cognitive score.\n\nTrap: Assuming that the cognitive subscore accurately predicts inpatient length of stay is tempting in a patient with vascular dementia, yet validation studies established the motor subscore as the accurate predictor of length of stay.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 3–4.",
+    "ref": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 3–4",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Cournan, Rehabilitation Nursing 2011",
+      "locator": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 3–4",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The cognitive subscore accurately predicts inpatient length of stay after stroke.** It is the motor subscore, rather than the cognitive subscore, that was demonstrated to be an accurate predictor of length of stay."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Construct validity as a burden-of-care measure is limited to adults under 80.** Validation research specifically demonstrated evidence for the construct validity of the Functional Independence Measure as a measure of burden of care in people older than age 80."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Admission and discharge assessments require separate scoring scales for valid gain.** Analysis of more than 14,000 patients showed that the instrument functions the same at both admission and discharge, making admission-to-discharge comparisons valid."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Proxy ratings show higher clinician agreement on motor than on cognitive scores.** When patients have cognitive deficits, proxy data remain reliable with high clinician agreement for total and motor scores and lower agreement for the cognitive score."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In patients with cognitive deficits, proxy Functional Independence Measure (FIM) ratings are reliable with high clinician agreement on total and motor scores and lower agreement on cognitive scores.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Assuming that the cognitive subscore accurately predicts inpatient length of stay is tempting in a patient with vascular dementia, yet validation studies established the motor subscore as the accurate predictor of length of stay.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 3–4."
+      }
+    ],
+    "examForm": "statement",
+    "he": {
+      "q": "בן 84, ברקע דמנציה וסקולרית קלה, מסיים שיקום באשפוז לאחר אירוע מוחי, ובתו מוסרת במעקב טלפוני דירוג FIM מטעמו. מה מהבאים נכון לגבי מחקרי התיקוף של מדד ה-FIM?",
+      "o": [
+        "תת-הציון הקוגניטיבי מנבא במדויק משך אשפוז שיקומי לאחר אירוע מוחי.",
+        "תקפות המבנה כמדד לנטל טיפול מוגבלת למבוגרים מתחת לגיל 80.",
+        "הערכות קבלה ושחרור דורשות סולמות ניקוד נפרדים לחישוב שיפור תקף.",
+        "דירוגי בן משפחה תואמים יותר את דירוגי הקלינאים בציונים המוטוריים מאשר בקוגניטיביים."
+      ]
+    }
+  },
+  {
+    "id": "mcq-0282c3a14ef305016ee631e2",
+    "sourceIndex": 45791,
+    "kind": "practice",
+    "q": "Which statement compares the FIM with the Barthel Index in stroke rehabilitation correctly?",
+    "o": [
+      "The Barthel Index covers more physical and cognitive items than the FIM.",
+      "The Barthel Index avoids ceiling effects better than the FIM after stroke.",
+      "The FIM requires less staff training for reliability than the Barthel Index.",
+      "The FIM detects minimal functional changes better than the Barthel Index."
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**In stroke rehabilitation, the Functional Independence Measure (FIM) is more responsive and detects minimal functional changes better than the Barthel Index.**\n\n**A. The Barthel Index covers more physical and cognitive items than the FIM.** The Barthel Index has 10 items scored on a 0 to 100 system. By contrast, the Functional Independence Measure covers 18 motor and cognitive items on a 7-level scale.\n**B. The Barthel Index avoids ceiling effects better than the FIM after stroke.** In acute stroke rehabilitation, the Functional Independence Measure is not prone to ceiling effects and shows very small floor and ceiling effects, whereas the Barthel Index has been considered too simple.\n**C. The FIM requires less staff training for reliability than the Barthel Index.** To attain interrater reliability on the Functional Independence Measure, considerable staff training and education must occur, and lack of training threatens data reliability.\n**D. The FIM detects minimal functional changes better than the Barthel Index.** Comparative studies in stroke rehabilitation confirmed that the Functional Independence Measure is sensitive enough to capture minimal changes in functional abilities, whereas the Barthel Index has been judged not responsive enough.\n\nTrap: Expecting that the Barthel Index avoids ceiling effects better than the FIM after stroke is tempting because it is widely used in rehabilitation, yet comparative studies favored the FIM on responsiveness and sensitivity to minimal change.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 2–4.",
+    "ref": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 2–4",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Cournan, Rehabilitation Nursing 2011",
+      "locator": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 2–4",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". The Barthel Index covers more physical and cognitive items than the FIM.** The Barthel Index has 10 items scored on a 0 to 100 system. By contrast, the Functional Independence Measure covers 18 motor and cognitive items on a 7-level scale."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". The Barthel Index avoids ceiling effects better than the FIM after stroke.** In acute stroke rehabilitation, the Functional Independence Measure is not prone to ceiling effects and shows very small floor and ceiling effects, whereas the Barthel Index has been considered too simple."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". The FIM requires less staff training for reliability than the Barthel Index.** To attain interrater reliability on the Functional Independence Measure, considerable staff training and education must occur, and lack of training threatens data reliability."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". The FIM detects minimal functional changes better than the Barthel Index.** Comparative studies in stroke rehabilitation confirmed that the Functional Independence Measure is sensitive enough to capture minimal changes in functional abilities, whereas the Barthel Index has been judged not responsive enough."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In stroke rehabilitation, the Functional Independence Measure (FIM) is more responsive and detects minimal functional changes better than the Barthel Index.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Expecting that the Barthel Index avoids ceiling effects better than the FIM after stroke is tempting because it is widely used in rehabilitation, yet comparative studies favored the FIM on responsiveness and sensitivity to minimal change.\n\nReference · Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011, PDF pp. 2–4."
+      }
+    ],
+    "examForm": "statement",
+    "he": {
+      "q": "איזו מהטענות הבאות משווה נכונה בין מדד ה-FIM למדד Barthel בשיקום לאחר אירוע מוחי?",
+      "o": [
+        "מדד Barthel כולל יותר פריטים גופניים וקוגניטיביים ממדד ה-FIM.",
+        "מדד Barthel נמנע מאפקט תקרה טוב יותר ממדד ה-FIM לאחר אירוע מוחי.",
+        "מדד ה-FIM דורש פחות הכשרת צוות לשמירה על מהימנות ממדד Barthel.",
+        "מדד ה-FIM מזהה שינויים תפקודיים מזעריים טוב יותר ממדד Barthel."
+      ]
+    }
+  },
+  {
+    "id": "mcq-0bc4d0d7bc07e2c40b08b7ec",
+    "sourceIndex": 45792,
+    "kind": "practice",
+    "q": "An 81-year-old man with non-weight-bearing precautions after pelvic fracture stays off stairs throughout inpatient rehabilitation. Which statement about coding stairs on his FIM record is correct?",
+    "o": [
+      "Stairs are coded 0 on admission and scored 1 at discharge.",
+      "Stairs are coded 0 on admission and coded 0 at discharge.",
+      "Stairs are left blank on admission and scored 1 at discharge.",
+      "Stairs are left blank on admission and coded 0 at discharge."
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**On the Functional Independence Measure (FIM), stairs are coded 0 on admission when the activity does not occur, and any activity that does not occur at discharge is scored 1.**\n\n**A. Stairs are coded 0 on admission and scored 1 at discharge.** For motor items such as stairs, code 0 is used on admission when the activity does not occur for medical reasons, whereas at discharge an activity that does not occur is scored 1, total assistance.\n**B. Stairs are coded 0 on admission and coded 0 at discharge.** Code 0 is not permitted on any Functional Independence Measure item at discharge, where a non-occurring activity is recorded as level 1.\n**C. Stairs are left blank on admission and scored 1 at discharge.** No Functional Independence Measure item is left blank on admission or discharge, and every item receives a recorded score.\n**D. Stairs are left blank on admission and coded 0 at discharge.** Leaving an item blank on admission violates administration rules, and code 0 is never allowed on any Functional Independence Measure item at discharge.\n\nTrap: Leaving stairs blank on admission or coding them 0 at discharge is tempting when a medical order prevents stair climbing, yet no item is left blank and discharge assigns level 1 whenever an activity does not occur.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-1, III-5 to III-8 (PDF pp. 39, 43–46).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-1, III-5 to III-8 (PDF pp. 39, 43–46)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-5 to III-8 (PDF pp. 43–46)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stairs are coded 0 on admission and scored 1 at discharge.** For motor items such as stairs, code 0 is used on admission when the activity does not occur for medical reasons, whereas at discharge an activity that does not occur is scored 1, total assistance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stairs are coded 0 on admission and coded 0 at discharge.** Code 0 is not permitted on any Functional Independence Measure item at discharge, where a non-occurring activity is recorded as level 1."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Stairs are left blank on admission and scored 1 at discharge.** No Functional Independence Measure item is left blank on admission or discharge, and every item receives a recorded score."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Stairs are left blank on admission and coded 0 at discharge.** Leaving an item blank on admission violates administration rules, and code 0 is never allowed on any Functional Independence Measure item at discharge."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**On the Functional Independence Measure (FIM), stairs are coded 0 on admission when the activity does not occur, and any activity that does not occur at discharge is scored 1.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Leaving stairs blank on admission or coding them 0 at discharge is tempting when a medical order prevents stair climbing, yet no item is left blank and discharge assigns level 1 whenever an activity does not occur.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-1, III-5 to III-8 (PDF pp. 39, 43–46)."
+      }
+    ],
+    "examForm": "statement",
+    "he": {
+      "q": "בן 81, עם איסור דריכה לאחר שבר באגן, אינו עולה או יורד במדרגות לאורך כל השיקום באשפוז. מה מהבאים נכון לגבי קידוד המדרגות ברשומת ה-FIM שלו?",
+      "o": [
+        "סעיף המדרגות מקודד 0 בקבלה ומדורג 1 בשחרור.",
+        "סעיף המדרגות מקודד 0 בקבלה ומקודד 0 בשחרור.",
+        "סעיף המדרגות נשאר ריק בקבלה ומדורג 1 בשחרור.",
+        "סעיף המדרגות נשאר ריק בקבלה ומקודד 0 בשחרור."
+      ]
+    }
+  },
+  {
+    "id": "mcq-009a564d8ad8ea131b6dd916",
+    "sourceIndex": 45793,
+    "kind": "practice",
+    "q": "An 82-year-old woman in rehabilitation after hip fracture controls her bowels completely with no accidents over the past week, manages toileting without help, and takes daily senna tablets to maintain regular movements. What is her FIM score for bowel management?",
+    "o": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Regular use of medications such as laxatives or stool softeners for bowel control places a continent, independent patient at level 6, modified independence, on the Functional Independence Measure (FIM).**\n\n**A. 4.** Minimal contact assistance is scored 4 when the patient needs touching assistance for suppositories, enemas, or an external device while performing at least 75% of tasks, or had two bowel accidents in 7 days.\n**B. 5.** Supervision or setup is scored 5 when a helper provides cuing or sets out bowel equipment, or when the patient had one bowel accident in the past 7 days.\n**C. 6.** Modified independence is scored 6 because she has no bowel accidents and needs no helper, yet takes a regular laxative other than natural foods such as prunes for bowel control.\n**D. 7.** Complete independence is scored 7 only when the patient controls bowels completely and intentionally without any equipment, devices, or regular bowel medications.\n\nTrap: A score of 7 is tempting because she has no accidents and needs no staff help, yet taking regular non-natural laxatives or stool softeners lowers bowel management from complete to modified independence.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-29, III-31 (PDF pp. 67, 69).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-29, III-31 (PDF pp. 67, 69)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-29, III-31 (PDF pp. 67, 69)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 4.** Minimal contact assistance is scored 4 when the patient needs touching assistance for suppositories, enemas, or an external device while performing at least 75% of tasks, or had two bowel accidents in 7 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 5.** Supervision or setup is scored 5 when a helper provides cuing or sets out bowel equipment, or when the patient had one bowel accident in the past 7 days."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 6.** Modified independence is scored 6 because she has no bowel accidents and needs no helper, yet takes a regular laxative other than natural foods such as prunes for bowel control."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 7.** Complete independence is scored 7 only when the patient controls bowels completely and intentionally without any equipment, devices, or regular bowel medications."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Regular use of medications such as laxatives or stool softeners for bowel control places a continent, independent patient at level 6, modified independence, on the Functional Independence Measure (FIM).**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 7 is tempting because she has no accidents and needs no staff help, yet taking regular non-natural laxatives or stool softeners lowers bowel management from complete to modified independence.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, pp. III-29, III-31 (PDF pp. 67, 69)."
+      }
+    ],
+    "he": {
+      "q": "בת 82, בשיקום לאחר שבר בירך, שולטת באופן מלא ביציאות ללא אירועי בריחה בשבוע האחרון, מסתדרת בשירותים ללא סיוע ונוטלת טבליות Senna מדי יום לשמירה על יציאות סדירות. מהו ציון ה-FIM שלה בשליטה על סוגר הצואה?",
+      "o": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    }
+  },
+  {
+    "id": "mcq-1bf1380c0631972e43b35fdc",
+    "sourceIndex": 45794,
+    "kind": "practice",
+    "q": "An 82-year-old man after stroke cannot manage household finances and solves routine daily problems—such as asking for missing utensils or calling for help before transferring—about 65% of the time, needing staff direction for the remainder. What is his FIM score for problem solving?",
+    "o": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
+    "explanation": "**Solving routine daily problems 50 to 74% of the time on the Functional Independence Measure (FIM) corresponds to level 3, moderate direction.**\n\n**A. 2.** Maximal direction is scored 2 when the patient solves routine problems only 25 to 49% of the time and needs direction more than half the time for simple daily activities.\n**B. 3.** Moderate direction is scored 3 because he solves routine daily problems 65% of the time, which sits within the 50 to 74% band.\n**C. 4.** Minimal direction is scored 4 when the patient solves routine problems 75 to 90% of the time and requires direction only occasionally.\n**D. 5.** Supervision is scored 5 when the patient needs cuing or coaxing for routine problems only under stressful or unfamiliar conditions, no more than 10% of the time.\n\nTrap: A score of 2 is tempting because he cannot handle complex tasks such as household finances, yet levels 1 through 5 are graded by the percentage of routine daily problems solved rather than complex tasks.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-53 (PDF p. 91).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-53 (PDF p. 91)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
+      "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-53 (PDF p. 91)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:45:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 2.** Maximal direction is scored 2 when the patient solves routine problems only 25 to 49% of the time and needs direction more than half the time for simple daily activities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 3.** Moderate direction is scored 3 because he solves routine daily problems 65% of the time, which sits within the 50 to 74% band."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 4.** Minimal direction is scored 4 when the patient solves routine problems 75 to 90% of the time and requires direction only occasionally."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 5.** Supervision is scored 5 when the patient needs cuing or coaxing for routine problems only under stressful or unfamiliar conditions, no more than 10% of the time."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Solving routine daily problems 50 to 74% of the time on the Functional Independence Measure (FIM) corresponds to level 3, moderate direction.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: A score of 2 is tempting because he cannot handle complex tasks such as household finances, yet levels 1 through 5 are graded by the percentage of routine daily problems solved rather than complex tasks.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-53 (PDF p. 91)."
+      }
+    ],
+    "he": {
+      "q": "בן 82, לאחר אירוע מוחי, אינו מסוגל לנהל את כספי משק הבית ופותר בעיות שגרתיות יומיומיות, כגון בקשת סכו\"ם חסר או קריאה לעזרה לפני מעבר, בכ-65% מהפעמים, ונזקק להכוונת צוות ביתר הפעמים. מהו ציון ה-FIM שלו בפתרון בעיות?",
+      "o": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "mcq-b046169147b22d2fe8792920",
+    "sourceIndex": 45795,
+    "kind": "practice",
+    "q": "An 80-year-old man is admitted 10 hours after an acute ischemic stroke with left hemiparesis. Blood pressure is stable and he is alert. His family asks when intensive out-of-bed walking should begin. Which mobilization window is recommended?",
+    "o": [
+      "At 6 to 12 hours after onset",
+      "At 24 to 48 hours after onset",
+      "At 5 to 7 days after onset",
+      "At 10 to 14 days after onset"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**After acute stroke, early mobilization using a graduated protocol should begin at 24 to 48 hours after onset, whereas high-dose mobilization within the first 24 hours is harmful.**\n\n**A. At 6 to 12 hours after onset.** High-dose mobilization within the first 24 hours after stroke onset, especially below 12 hours, should not be performed because it increases the risk of neurological worsening and worsened functional outcomes.\n**B. At 24 to 48 hours after onset.** Early mobilization using a graduated protocol that commences 24 to 48 hours after stroke onset improves functional outcomes and quality of life while avoiding hyperacute hemodynamic risks.\n**C. At 5 to 7 days after onset.** Delaying mobilization to 5 to 7 days after stroke increases immobility complications such as pneumonia, deep vein thrombosis, pressure ulcers, and contracture formation.\n**D. At 10 to 14 days after onset.** Waiting 10 to 14 days misses the acute-hospital early mobilization window that improves neurological recovery and reduces medical complications of immobility.\n\nTrap: Mobilizing at 6 to 12 hours after onset is tempting to counter deconditioning early, yet very early high-dose mobilization within 24 hours worsens functional outcomes.\n\nReference · Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e525–e526 (PDF pp. 12–13).",
+    "ref": "Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e525–e526 (PDF pp. 12–13)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, p. 831; AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 12–13",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". At 6 to 12 hours after onset.** High-dose mobilization within the first 24 hours after stroke onset, especially below 12 hours, should not be performed because it increases the risk of neurological worsening and worsened functional outcomes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". At 24 to 48 hours after onset.** Early mobilization using a graduated protocol that commences 24 to 48 hours after stroke onset improves functional outcomes and quality of life while avoiding hyperacute hemodynamic risks."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". At 5 to 7 days after onset.** Delaying mobilization to 5 to 7 days after stroke increases immobility complications such as pneumonia, deep vein thrombosis, pressure ulcers, and contracture formation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". At 10 to 14 days after onset.** Waiting 10 to 14 days misses the acute-hospital early mobilization window that improves neurological recovery and reduces medical complications of immobility."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After acute stroke, early mobilization using a graduated protocol should begin at 24 to 48 hours after onset, whereas high-dose mobilization within the first 24 hours is harmful.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Mobilizing at 6 to 12 hours after onset is tempting to counter deconditioning early, yet very early high-dose mobilization within 24 hours worsens functional outcomes.\n\nReference · Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e525–e526 (PDF pp. 12–13)."
+      }
+    ],
+    "he": {
+      "q": "בן 80 מתאשפז 10 שעות לאחר אירוע מוחי איסכמי חריף עם המיפרזיס שמאלי. לחץ הדם יציב והוא ערני. משפחתו שואלת מתי להתחיל בהליכה אינטנסיבית מחוץ למיטה. איזה חלון זמן לניוד מומלץ?",
+      "o": [
+        "6 עד 12 שעות לאחר האירוע",
+        "24 עד 48 שעות לאחר האירוע",
+        "5 עד 7 ימים לאחר האירוע",
+        "10 עד 14 ימים לאחר האירוע"
+      ]
+    }
+  },
+  {
+    "id": "mcq-079dc8ffb7d67640aa68d66a",
+    "sourceIndex": 45796,
+    "kind": "practice",
+    "q": "A 79-year-old woman with left hemiplegia and inferior glenohumeral subluxation 2 weeks after stroke develops aching shoulder pain during transfers and therapy. Which intervention is appropriate for her shoulder?",
+    "o": [
+      "Overhead reciprocal pulley exercises",
+      "Shoulder adduction bandage immobilization",
+      "Scheduled oral baclofen therapy",
+      "Shoulder sling during upright walking"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In poststroke glenohumeral subluxation, positioning devices and slings support the shoulder to prevent worsening subluxation, whereas overhead pulley exercises should be avoided.**\n\n**A. Overhead reciprocal pulley exercises.** Overhead pulley exercises after stroke should be avoided because improper aggressive overhead motion can injure the vulnerable shoulder joint and worsen hemiplegic shoulder pain.\n**B. Shoulder adduction bandage immobilization.** Continuous immobilization promotes stiffness and contracture; positioning the hemiplegic shoulder in external rotation with pain-free abduction and gentle range-of-motion helps prevent contracture.\n**C. Scheduled oral baclofen therapy.** Oral antispasticity agents such as baclofen are intended for generalized spasticity rather than mechanical subluxation and often cause dose-limiting fatigue and lethargy.\n**D. Shoulder sling during upright walking.** Positioning devices and slings are reasonable to support a subluxed hemiplegic shoulder during upright activities to prevent worsening subluxation.\n\nTrap: Ordering overhead reciprocal pulley exercises is tempting to maintain shoulder elevation, yet overhead pulleys risk damaging the vulnerable hemiplegic shoulder and should be avoided.\n\nReference · Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e532–e534, e560 (PDF pp. 14, 19–21, 47).",
+    "ref": "Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e532–e534, e560 (PDF pp. 14, 19–21, 47)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, p. 831; AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 14, 19–21, 47",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Overhead reciprocal pulley exercises.** Overhead pulley exercises after stroke should be avoided because improper aggressive overhead motion can injure the vulnerable shoulder joint and worsen hemiplegic shoulder pain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Shoulder adduction bandage immobilization.** Continuous immobilization promotes stiffness and contracture; positioning the hemiplegic shoulder in external rotation with pain-free abduction and gentle range-of-motion helps prevent contracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Scheduled oral baclofen therapy.** Oral antispasticity agents such as baclofen are intended for generalized spasticity rather than mechanical subluxation and often cause dose-limiting fatigue and lethargy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Shoulder sling during upright walking.** Positioning devices and slings are reasonable to support a subluxed hemiplegic shoulder during upright activities to prevent worsening subluxation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In poststroke glenohumeral subluxation, positioning devices and slings support the shoulder to prevent worsening subluxation, whereas overhead pulley exercises should be avoided.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering overhead reciprocal pulley exercises is tempting to maintain shoulder elevation, yet overhead pulleys risk damaging the vulnerable hemiplegic shoulder and should be avoided.\n\nReference · Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e532–e534, e560 (PDF pp. 14, 19–21, 47)."
+      }
+    ],
+    "he": {
+      "q": "בת 79 עם המיפלגיה שמאלית ותת-פריקה תחתונה של מפרק הכתף שבועיים לאחר אירוע מוחי מפתחת כאב עמום בכתף בזמן מעברים ותרגול. איזו התערבות מתאימה לכתפה?",
+      "o": [
+        "תרגילי גלגלת מעל גובה הראש",
+        "קיבוע הכתף באדוקציה בעזרת חבישה",
+        "טיפול קבוע ב-Baclofen פומי",
+        "מתלה כתף בזמן הליכה זקופה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-fe6e0f3cd5d219d35cb2228c",
+    "sourceIndex": 45797,
+    "kind": "practice",
+    "q": "An 81-year-old man 4 months after ischemic stroke has focal plantar flexor spasticity of the right ankle that catches his toes and slows walking despite stretching. Tone in other limbs is normal. Which treatment is recommended next?",
+    "o": [
+      "Botulinum toxin calf injection",
+      "Scheduled oral tizanidine therapy",
+      "Intrathecal baclofen pump therapy",
+      "Static ankle resting splint therapy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658",
+    "explanation": "**For focal poststroke lower-extremity spasticity that interferes with gait, targeted botulinum toxin injection into localized lower-limb muscles is recommended.**\n\n**A. Botulinum toxin calf injection.** Targeted injection of botulinum toxin into localized lower-limb muscles reduces focal plantar flexor spasticity that interferes with gait while avoiding systemic sedation.\n**B. Scheduled oral tizanidine therapy.** Oral antispasticity agents such as tizanidine are reserved for generalized spasticity and frequently cause dose-limiting fatigue, lethargy, and weakness.\n**C. Intrathecal baclofen pump therapy.** Intrathecal baclofen therapy is reserved for severe spasticity that does not respond to other interventions rather than initial therapy for focal ankle spasticity.\n**D. Static ankle resting splint therapy.** Resting ankle splints in bed may be considered only to help prevent contracture rather than as primary treatment for gait-limiting focal spasticity, and splints are not recommended to prevent spasticity.\n\nTrap: Starting scheduled oral tizanidine therapy is tempting as a noninvasive first step, yet oral antispasticity drugs are suited to generalized spasticity and cause dose-limiting sedation and weakness.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e559–e560 (PDF pp. 14, 46–47).",
+    "ref": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e559–e560 (PDF pp. 14, 46–47)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "AHA/ASA 2026 Stroke Rehab Guideline",
+      "locator": "AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 14, 46–47",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Botulinum toxin calf injection.** Targeted injection of botulinum toxin into localized lower-limb muscles reduces focal plantar flexor spasticity that interferes with gait while avoiding systemic sedation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Scheduled oral tizanidine therapy.** Oral antispasticity agents such as tizanidine are reserved for generalized spasticity and frequently cause dose-limiting fatigue, lethargy, and weakness."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intrathecal baclofen pump therapy.** Intrathecal baclofen therapy is reserved for severe spasticity that does not respond to other interventions rather than initial therapy for focal ankle spasticity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Static ankle resting splint therapy.** Resting ankle splints in bed may be considered only to help prevent contracture rather than as primary treatment for gait-limiting focal spasticity, and splints are not recommended to prevent spasticity."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**For focal poststroke lower-extremity spasticity that interferes with gait, targeted botulinum toxin injection into localized lower-limb muscles is recommended.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting scheduled oral tizanidine therapy is tempting as a noninvasive first step, yet oral antispasticity drugs are suited to generalized spasticity and cause dose-limiting sedation and weakness.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e559–e560 (PDF pp. 14, 46–47)."
+      }
+    ],
+    "he": {
+      "q": "בן 81, 4 חודשים לאחר אירוע מוחי איסכמי, סובל מספסטיות ממוקדת של כופפי כף הרגל בקרסול ימין שגורמת לגרירת אצבעות והאטת הליכה למרות מתיחות. הטונוס ביתר הגפיים תקין. איזה טיפול מומלץ בשלב זה?",
+      "o": [
+        "הזרקת רעלן בוטולינום לשוק",
+        "טיפול קבוע ב-Tizanidine פומי",
+        "טיפול במשאבת Baclofen תוך-שדרתית",
+        "טיפול בסד מנוחה סטטי לקרסול"
+      ]
+    }
+  },
+  {
+    "id": "mcq-d90d68eb44160181577b011e",
+    "sourceIndex": 45798,
+    "kind": "practice",
+    "q": "A 78-year-old woman 2 weeks after an ischemic stroke with moderate left hemiparesis has normal mood, good appetite, and a PHQ-9 score of 2. Her son asks whether starting fluoxetine now will improve motor recovery or prevent depression. What is the best plan?",
+    "o": [
+      "Fluoxetine 20 mg daily for six months",
+      "Escitalopram 10 mg daily for six months",
+      "Periodic mood screening at three and six months",
+      "Cognitive behavioral therapy sessions twice weekly"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658",
+    "explanation": "**Prophylactic antidepressants are not recommended in non-depressed stroke survivors because trials show no functional recovery benefit and higher risks of falls, fractures, seizures, and hyponatremia.**\n\n**A. Fluoxetine 20 mg daily for six months.** Large randomized trials showed that fluoxetine 20 mg daily for 6 months after acute stroke did not improve functional outcome and increased falls with injury, bone fractures, seizures, and hyponatremia.\n**B. Escitalopram 10 mg daily for six months.** Routine prophylactic escitalopram showed no significant reduction in depressive symptoms and is not recommended for preventing poststroke depression.\n**C. Periodic mood screening at three and six months.** Prophylactic antidepressants are avoided in non-depressed patients, while periodic screening for poststroke depression and anxiety is performed at 3 and 6 months.\n**D. Cognitive behavioral therapy sessions twice weekly.** Cognitive behavioral therapy is beneficial for reducing symptoms in patients diagnosed with poststroke depression or anxiety, not as routine therapy for a patient with normal mood.\n\nTrap: Prescribing fluoxetine 20 mg daily for six months is tempting because small early trials suggested motor gains, yet large randomized trials found no functional benefit and higher fracture and seizure risks.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e538–e539, e543, e572 (PDF pp. 25–26, 30, 59).",
+    "ref": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e538–e539, e543, e572 (PDF pp. 25–26, 30, 59)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "AHA/ASA 2026 Stroke Rehab Guideline",
+      "locator": "AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 25–26, 30, 59",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Fluoxetine 20 mg daily for six months.** Large randomized trials showed that fluoxetine 20 mg daily for 6 months after acute stroke did not improve functional outcome and increased falls with injury, bone fractures, seizures, and hyponatremia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Escitalopram 10 mg daily for six months.** Routine prophylactic escitalopram showed no significant reduction in depressive symptoms and is not recommended for preventing poststroke depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Periodic mood screening at three and six months.** Prophylactic antidepressants are avoided in non-depressed patients, while periodic screening for poststroke depression and anxiety is performed at 3 and 6 months."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cognitive behavioral therapy sessions twice weekly.** Cognitive behavioral therapy is beneficial for reducing symptoms in patients diagnosed with poststroke depression or anxiety, not as routine therapy for a patient with normal mood."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Prophylactic antidepressants are not recommended in non-depressed stroke survivors because trials show no functional recovery benefit and higher risks of falls, fractures, seizures, and hyponatremia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prescribing fluoxetine 20 mg daily for six months is tempting because small early trials suggested motor gains, yet large randomized trials found no functional benefit and higher fracture and seizure risks.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e538–e539, e543, e572 (PDF pp. 25–26, 30, 59)."
+      }
+    ],
+    "he": {
+      "q": "בת 78, שבועיים לאחר אירוע מוחי איסכמי עם המיפרזיס שמאלי בינוני, במצב רוח תקין, עם תיאבון טוב וציון PHQ-9 של 2. בנה שואל אם התחלת Fluoxetine כעת תשפר את ההחלמה המוטורית או תמנע דיכאון. מהי התכנית המומלצת?",
+      "o": [
+        "Fluoxetine במינון 20 מ\"ג ביום לשישה חודשים",
+        "Escitalopram במינון 10 מ\"ג ביום לשישה חודשים",
+        "בדיקת סקר תקופתית למצב הרוח לאחר שלושה ושישה חודשים",
+        "מפגשי טיפול קוגניטיבי-התנהגותי פעמיים בשבוע"
+      ]
+    }
+  },
+  {
+    "id": "mcq-9782ccd8f8b6900f3dd015a6",
+    "sourceIndex": 45799,
+    "kind": "practice",
+    "q": "An 82-year-old man 3 days after a right hemispheric stroke fails a nurse-administered water swallow screen with wet voice and coughing. He is alert and medically stable. What is the most appropriate next step in management?",
+    "o": [
+      "Videofluoroscopic swallowing study",
+      "Pureed diet with thickened liquids",
+      "Percutaneous endoscopic gastrostomy placement",
+      "Bedside pulse oximetry during water sips"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658",
+    "explanation": "**After a failed poststroke swallow screen, an instrumental swallow study such as videofluoroscopy (VFSS) or fiberoptic endoscopic evaluation of swallowing (FEES) is recommended over noninstrumented bedside testing.**\n\n**A. Videofluoroscopic swallowing study.** Instrumented swallow studies such as videofluoroscopy verify aspiration directly, define biomechanical deficits, and establish the least restrictive safe oral diet when performed early.\n**B. Pureed diet with thickened liquids.** Starting a pureed diet with thickened liquids without verifying swallowing safety risks silent aspiration and pneumonia; diet textures should follow objective assessment.\n**C. Percutaneous endoscopic gastrostomy placement.** Percutaneous endoscopic gastrostomy is recommended over nasogastric tubes only when inability to swallow safely persists beyond the acute phase, not at day 3.\n**D. Bedside pulse oximetry during water sips.** Pulse oximetry and oxygen desaturation measures lack diagnostic accuracy for detecting aspiration in stroke populations and cannot replace instrumental evaluation.\n\nTrap: Ordering a pureed diet with thickened liquids or bedside pulse oximetry during water sips is tempting for quick feeding, yet neither reliably excludes silent aspiration whereas videofluoroscopy defines safe intake.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e580–e582, e585 (PDF pp. 67–69, 72).",
+    "ref": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e580–e582, e585 (PDF pp. 67–69, 72)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "AHA/ASA 2026 Stroke Rehab Guideline",
+      "locator": "AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 67–69, 72",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Videofluoroscopic swallowing study.** Instrumented swallow studies such as videofluoroscopy verify aspiration directly, define biomechanical deficits, and establish the least restrictive safe oral diet when performed early."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Pureed diet with thickened liquids.** Starting a pureed diet with thickened liquids without verifying swallowing safety risks silent aspiration and pneumonia; diet textures should follow objective assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Percutaneous endoscopic gastrostomy placement.** Percutaneous endoscopic gastrostomy is recommended over nasogastric tubes only when inability to swallow safely persists beyond the acute phase, not at day 3."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Bedside pulse oximetry during water sips.** Pulse oximetry and oxygen desaturation measures lack diagnostic accuracy for detecting aspiration in stroke populations and cannot replace instrumental evaluation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After a failed poststroke swallow screen, an instrumental swallow study such as videofluoroscopy (VFSS) or fiberoptic endoscopic evaluation of swallowing (FEES) is recommended over noninstrumented bedside testing.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering a pureed diet with thickened liquids or bedside pulse oximetry during water sips is tempting for quick feeding, yet neither reliably excludes silent aspiration whereas videofluoroscopy defines safe intake.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e580–e582, e585 (PDF pp. 67–69, 72)."
+      }
+    ],
+    "he": {
+      "q": "בן 82, 3 ימים לאחר אירוע מוחי המיספרי מימין, נכשל בבדיקת סקר לבליעת מים שביצעה אחות עם קול רטוב ושיעול. הוא ערני ויציב רפואית. מהו הצעד המתאים ביותר להמשך הבירור והטיפול?",
+      "o": [
+        "בדיקת בליעה בווידאופלואורוסקופיה",
+        "תזונה מרוסקת עם נוזלים מוסמכים",
+        "התקנת גסטרוסטומיה אנדוסקופית מלעורית",
+        "ניטור ריווי חמצן בזמן לגימות מים ליד המיטה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-7319e79077ad4bac3d4ea2d6",
+    "sourceIndex": 45800,
+    "kind": "practice",
+    "q": "A 77-year-old woman 3 weeks after a right parietal stroke collides with left-sided doorways and leaves food on the left half of her tray despite nearly normal leg strength. Which targeted rehabilitation therapy is reasonable to add?",
+    "o": [
+      "Galvanic vestibular stimulation sessions",
+      "Visual eye-movement and scanning training",
+      "Neurodevelopmental Bobath handling exercises",
+      "Passive joint range-of-motion exercises"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658",
+    "explanation": "**In poststroke spatial neglect, visual eye-movement training integrated with visual scanning is reasonable to improve visual-spatial impairment and functional performance.**\n\n**A. Galvanic vestibular stimulation sessions.** Galvanic vestibular stimulation is not useful to enhance daily-life independence in poststroke spatial neglect and is not recommended.\n**B. Visual eye-movement and scanning training.** Visual eye-movement training, including saccadic or smooth-pursuit training integrated with visual scanning, is reasonable to improve visual-spatial impairment and functional performance.\n**C. Neurodevelopmental Bobath handling exercises.** Neurodevelopmental therapy approaches such as Bobath are not recommended for improving poststroke walking, mobility, or motor recovery.\n**D. Passive joint range-of-motion exercises.** Passive joint range-of-motion exercises target joint flexibility and contracture prevention rather than the perceptual-attentional deficit of spatial neglect.\n\nTrap: Choosing neurodevelopmental Bobath handling exercises is tempting as a classic stroke technique, yet guidelines recommend against Bobath while supporting visual eye-movement and scanning training for spatial neglect.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e563, e593 (PDF pp. 14, 50, 80).",
+    "ref": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e563, e593 (PDF pp. 14, 50, 80)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "AHA/ASA 2026 Stroke Rehab Guideline",
+      "locator": "AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 14, 50, 80",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Galvanic vestibular stimulation sessions.** Galvanic vestibular stimulation is not useful to enhance daily-life independence in poststroke spatial neglect and is not recommended."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Visual eye-movement and scanning training.** Visual eye-movement training, including saccadic or smooth-pursuit training integrated with visual scanning, is reasonable to improve visual-spatial impairment and functional performance."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Neurodevelopmental Bobath handling exercises.** Neurodevelopmental therapy approaches such as Bobath are not recommended for improving poststroke walking, mobility, or motor recovery."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Passive joint range-of-motion exercises.** Passive joint range-of-motion exercises target joint flexibility and contracture prevention rather than the perceptual-attentional deficit of spatial neglect."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In poststroke spatial neglect, visual eye-movement training integrated with visual scanning is reasonable to improve visual-spatial impairment and functional performance.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Choosing neurodevelopmental Bobath handling exercises is tempting as a classic stroke technique, yet guidelines recommend against Bobath while supporting visual eye-movement and scanning training for spatial neglect.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e527, e563, e593 (PDF pp. 14, 50, 80)."
+      }
+    ],
+    "he": {
+      "q": "בת 77, 3 שבועות לאחר אירוע מוחי פריאטלי מימין, נתקלת במשקופים משמאל ומשאירה מזון בחצי השמאלי של המגש למרות כוח תקין כמעט לחלוטין ברגליים. איזה טיפול שיקומי ממוקד סביר להוסיף?",
+      "o": [
+        "טיפולים בגירוי וסטיבולרי גלווני",
+        "אימון תנועות עיניים וסריקה חזותית",
+        "תרגילי טיפול נוירו-התפתחותי בשיטת Bobath",
+        "תרגילי טווח תנועה פסיביים למפרקים"
+      ]
+    }
+  },
+  {
+    "id": "mcq-c47d213a8d3f6c61a419e25b",
+    "sourceIndex": 45801,
+    "kind": "practice",
+    "q": "A 76-year-old woman 8 weeks after an ischemic stroke walks short distances indoors with a cane and wants to add structured strengthening to improve her walking endurance and balance. Which lower-extremity program is supported by stroke rehabilitation evidence?",
+    "o": [
+      "Intact-leg resistance training",
+      "Neurodevelopmental Bobath handling exercises",
+      "Bilateral leg resistance training",
+      "Seated recumbent aerobic cycling"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658",
+    "explanation": "**After stroke, resistance training of both the more-affected and less-affected legs—not the less-affected leg alone—improves walking endurance, balance, and mobility.**\n\n**A. Intact-leg resistance training.** Resistance training of the less-affected leg alone is not effective for improving walking endurance, balance, or mobility; functional gains require a bilateral strengthening approach.\n**B. Neurodevelopmental Bobath handling exercises.** Neurodevelopmental treatment approaches such as Bobath are not recommended to improve poststroke walking and mobility.\n**C. Bilateral leg resistance training.** Incorporating both the more-affected and less-affected legs during resistance training improves walking endurance, balance, and mobility after stroke.\n**D. Seated recumbent aerobic cycling.** Non-task-specific seated exercises such as recumbent cycling are less effective than walking-specific and functional lower-limb strength training for improving gait endurance.\n\nTrap: Prescribing intact-leg resistance training is tempting to build a stronger compensatory limb, yet guidelines support bilateral leg resistance training rather than training the less-affected leg alone.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e563–e565, e567 (PDF pp. 50–52, 54).",
+    "ref": "Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e563–e565, e567 (PDF pp. 50–52, 54)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "articles",
+    "chapterTitle": "Required articles",
+    "sourceType": "Article",
+    "sourceChecked": {
+      "source": "AHA/ASA 2026 Stroke Rehab Guideline",
+      "locator": "AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 50–52, 54",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Intact-leg resistance training.** Resistance training of the less-affected leg alone is not effective for improving walking endurance, balance, or mobility; functional gains require a bilateral strengthening approach."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neurodevelopmental Bobath handling exercises.** Neurodevelopmental treatment approaches such as Bobath are not recommended to improve poststroke walking and mobility."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Bilateral leg resistance training.** Incorporating both the more-affected and less-affected legs during resistance training improves walking endurance, balance, and mobility after stroke."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Seated recumbent aerobic cycling.** Non-task-specific seated exercises such as recumbent cycling are less effective than walking-specific and functional lower-limb strength training for improving gait endurance."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After stroke, resistance training of both the more-affected and less-affected legs—not the less-affected leg alone—improves walking endurance, balance, and mobility.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Prescribing intact-leg resistance training is tempting to build a stronger compensatory limb, yet guidelines support bilateral leg resistance training rather than training the less-affected leg alone.\n\nReference · Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e563–e565, e567 (PDF pp. 50–52, 54)."
+      }
+    ],
+    "he": {
+      "q": "בת 76, 8 שבועות לאחר אירוע מוחי איסכמי, הולכת מרחקים קצרים בתוך הבית עם מקל ומבקשת להוסיף אימוני חיזוק מובנים לשיפור סיבולת ההליכה ושיווי המשקל. איזו תכנית לגפיים התחתונות נתמכת בראיות השיקום לאחר אירוע מוחי?",
+      "o": [
+        "אימון התנגדות של הרגל הבריאה",
+        "תרגילי טיפול נוירו-התפתחותי בשיטת Bobath",
+        "אימון התנגדות דו-צדדי של הרגליים",
+        "רכיבה אירובית בישיבה על אופני שכיבה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-e3dc245acfa92e0f178f0c10",
+    "sourceIndex": 45802,
+    "kind": "practice",
+    "q": "A 79-year-old man 6 weeks after a left middle cerebral artery stroke has moderate expressive aphasia and dysarthria. His wife visits daily and feels frustrated when he cannot finish sentences. Which intervention is recommended alongside behavioral speech therapy?",
+    "o": [
+      "Oral-motor lip and tongue exercises",
+      "Escitalopram for communication frustration",
+      "Oral donepezil for language recovery",
+      "Caregiver communication partner training"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**In poststroke aphasia, supported communication partner training is recommended alongside behavioral speech-language therapy to improve facilitation skills and reduce isolation and frustration.**\n\n**A. Oral-motor lip and tongue exercises.** Nonspeech oral-motor exercises are not an effective adjuvant to traditional behavioral speech therapy for poststroke motor speech disorders.\n**B. Escitalopram for communication frustration.** Routine prophylactic antidepressants are not recommended without diagnosed poststroke depression or anxiety, and do not substitute for communication facilitation.\n**C. Oral donepezil for language recovery.** Pharmacotherapy approaches for aphasia lack established approval and require further research before clinical use.\n**D. Caregiver communication partner training.** Supported communication partner training equips family members and health care staff with facilitation skills that improve communication access and reduce frustration.\n\nTrap: Ordering oral-motor lip and tongue exercises is tempting when dysarthria accompanies aphasia, yet nonspeech oral-motor exercises are ineffective whereas communication partner training directly improves communication.\n\nReference · Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e543, e588–e591 (PDF pp. 30, 75–78).",
+    "ref": "Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e543, e588–e591 (PDF pp. 30, 75–78)",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, p. 831; AHA/ASA 2026 Stroke Rehab Guideline, PDF pp. 30, 75–78",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral-motor lip and tongue exercises.** Nonspeech oral-motor exercises are not an effective adjuvant to traditional behavioral speech therapy for poststroke motor speech disorders."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Escitalopram for communication frustration.** Routine prophylactic antidepressants are not recommended without diagnosed poststroke depression or anxiety, and do not substitute for communication facilitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral donepezil for language recovery.** Pharmacotherapy approaches for aphasia lack established approval and require further research before clinical use."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Caregiver communication partner training.** Supported communication partner training equips family members and health care staff with facilitation skills that improve communication access and reduce frustration."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In poststroke aphasia, supported communication partner training is recommended alongside behavioral speech-language therapy to improve facilitation skills and reduce isolation and frustration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering oral-motor lip and tongue exercises is tempting when dysarthria accompanies aphasia, yet nonspeech oral-motor exercises are ineffective whereas communication partner training directly improves communication.\n\nReference · Hazzard 8e, ch. 55, p. 831; Richards et al., 2026 AHA/ASA Guideline for Adult Stroke Rehabilitation and Recovery (with Nov. 2026 correction), Stroke 2026;57:e514–e658, pp. e543, e588–e591 (PDF pp. 30, 75–78)."
+      }
+    ],
+    "he": {
+      "q": "בן 79, 6 שבועות לאחר אירוע מוחי בעורק המוח האמצעי משמאל, סובל מאפזיה אקספרסיבית בינונית ודיזרתריה. רעייתו מבקרת אותו מדי יום וחשה תסכול כשאינו מצליח להשלים משפטים. איזו התערבות מומלצת לצד טיפול השפה ההתנהגותי?",
+      "o": [
+        "תרגילי שפתיים ולשון אורו-מוטוריים",
+        "Escitalopram להקלת תסכול תקשורתי",
+        "Donepezil פומי לשיפור החלמת השפה",
+        "הדרכת המטפלים העיקריים כשותפי תקשורת"
+      ]
+    }
+  },
+  {
+    "id": "mcq-64c96c5c68a994e375e93fdc",
+    "sourceIndex": 45803,
+    "kind": "practice",
+    "q": "An 83-year-old woman is medically stable after stable internal fixation of an intertrochanteric hip fracture. She has mild cognitive impairment and walked independently before the fall. Which postoperative weight-bearing and mobility plan is indicated?",
+    "o": [
+      "Day-1 mobilization with unrestricted weight bearing",
+      "Day-1 mobilization with touch-down weight bearing",
+      "Day-4 mobilization with unrestricted weight bearing",
+      "Day-4 mobilization with non-weight-bearing precautions"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**After stable hip fracture repair, physiotherapy assessment and mobilization should begin on the day after surgery with unrestricted weight bearing as tolerated whenever fracture stability permits.**\n\n**A. Day-1 mobilization with unrestricted weight bearing.** Mobilization on the day after surgery prevents deconditioning and venous thrombosis, and unrestricted weight bearing as tolerated avoids restrictive loading regimens older adults cannot maintain reliably.\n**B. Day-1 mobilization with touch-down weight bearing.** Touch-down weight bearing is difficult for older adults, especially with cognitive impairment, to execute safely and is reserved only for unstable repairs requiring surgeon-ordered load restriction.\n**C. Day-4 mobilization with unrestricted weight bearing.** Delaying mobilization until day 4 misses the first-postoperative-day window and increases immobility complications such as deconditioning, pressure injury, and deep vein thrombosis.\n**D. Day-4 mobilization with non-weight-bearing precautions.** Both delaying standing to day 4 and imposing non-weight-bearing precautions are unnecessary after stable fixation and accelerate functional decline.\n\nTrap: Ordering day-1 mobilization with touch-down weight bearing is tempting to protect the hardware, yet older adults rarely sustain partial weight bearing reliably and stable repairs mobilize with unrestricted weight bearing as tolerated.\n\nReference · Hazzard 8e, ch. 55, p. 832; NICE Clinical Guideline CG124, Hip Fracture Management (2023), recommendations 1.7.1–1.7.2.",
+    "ref": "Hazzard 8e, ch. 55, p. 832; NICE Clinical Guideline CG124, Hip Fracture Management (2023), recommendations 1.7.1–1.7.2",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, p. 832; NICE CG124 1.7.1",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Day-1 mobilization with unrestricted weight bearing.** Mobilization on the day after surgery prevents deconditioning and venous thrombosis, and unrestricted weight bearing as tolerated avoids restrictive loading regimens older adults cannot maintain reliably."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Day-1 mobilization with touch-down weight bearing.** Touch-down weight bearing is difficult for older adults, especially with cognitive impairment, to execute safely and is reserved only for unstable repairs requiring surgeon-ordered load restriction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Day-4 mobilization with unrestricted weight bearing.** Delaying mobilization until day 4 misses the first-postoperative-day window and increases immobility complications such as deconditioning, pressure injury, and deep vein thrombosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Day-4 mobilization with non-weight-bearing precautions.** Both delaying standing to day 4 and imposing non-weight-bearing precautions are unnecessary after stable fixation and accelerate functional decline."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**After stable hip fracture repair, physiotherapy assessment and mobilization should begin on the day after surgery with unrestricted weight bearing as tolerated whenever fracture stability permits.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering day-1 mobilization with touch-down weight bearing is tempting to protect the hardware, yet older adults rarely sustain partial weight bearing reliably and stable repairs mobilize with unrestricted weight bearing as tolerated.\n\nReference · Hazzard 8e, ch. 55, p. 832; NICE Clinical Guideline CG124, Hip Fracture Management (2023), recommendations 1.7.1–1.7.2."
+      }
+    ],
+    "he": {
+      "q": "בת 83 יציבה רפואית לאחר קיבוע פנימי יציב של שבר אינטרטרוכנטרי בירך. ברקע ירידה קוגניטיבית קלה ולפני הנפילה הלכה באופן עצמאי. איזו תכנית דריכה וניוד לאחר הניתוח נדרשת?",
+      "o": [
+        "ניוד ביום 1 לאחר הניתוח עם דריכה בלתי מוגבלת",
+        "ניוד ביום 1 לאחר הניתוח עם דריכת מגע בלבד",
+        "ניוד ביום 4 לאחר הניתוח עם דריכה בלתי מוגבלת",
+        "ניוד ביום 4 לאחר הניתוח עם איסור דריכה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-00a1f8ecc820bdfdd082981b",
+    "sourceIndex": 45804,
+    "kind": "practice",
+    "q": "A 78-year-old man with peripheral arterial disease and coronary artery disease faces a non-salvageable gangrenous foot. Before surgery, he asks how amputation rehabilitation affects prosthetic ambulation and postoperative pain. Which statement is correct?",
+    "o": [
+      "Transfemoral amputation carries lower walking energy demand than transtibial amputation.",
+      "Prolonged wheelchair sitting promotes contractures that impede prosthetic ambulation.",
+      "Preoperative analgesia prevents phantom limb pain after lower-limb amputation.",
+      "Phantom limb pain occurs in fewer than 20 percent of lower-limb amputees."
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**Spending prolonged periods sitting in a chair or wheelchair after lower-limb amputation promotes joint contractures that adversely affect prosthetic ambulation.**\n\n**A. Transfemoral amputation carries lower walking energy demand than transtibial amputation.** Energy expenditure for walking is much lower after a transtibial amputation than after a transfemoral amputation, because preserving the knee reduces prosthetic gait effort.\n**B. Prolonged wheelchair sitting promotes contractures that impede prosthetic ambulation.** Older adults with lower-limb amputations who spend significant periods sitting in a chair or wheelchair develop joint contractures that adversely affect prosthetic ambulation.\n**C. Preoperative analgesia prevents phantom limb pain after lower-limb amputation.** Evidence is conflicting regarding whether preoperative or perioperative analgesia reduces the incidence of phantom limb pain, even though adequate postoperative pain control remains essential.\n**D. Phantom limb pain occurs in fewer than 20 percent of lower-limb amputees.** Phantom limb pain is common rather than rare, occurring in 60 to 80% of persons undergoing lower-limb amputation.\n\nTrap: Assuming preoperative analgesia reliably prevents phantom limb pain is tempting because perioperative pain control is vital, yet evidence on preventing phantom limb pain remains conflicting.\n\nReference · Hazzard 8e, ch. 55, pp. 830–831.",
+    "ref": "Hazzard 8e, ch. 55, pp. 830–831",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, pp. 830–831",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Transfemoral amputation carries lower walking energy demand than transtibial amputation.** Energy expenditure for walking is much lower after a transtibial amputation than after a transfemoral amputation, because preserving the knee reduces prosthetic gait effort."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Prolonged wheelchair sitting promotes contractures that impede prosthetic ambulation.** Older adults with lower-limb amputations who spend significant periods sitting in a chair or wheelchair develop joint contractures that adversely affect prosthetic ambulation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Preoperative analgesia prevents phantom limb pain after lower-limb amputation.** Evidence is conflicting regarding whether preoperative or perioperative analgesia reduces the incidence of phantom limb pain, even though adequate postoperative pain control remains essential."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Phantom limb pain occurs in fewer than 20 percent of lower-limb amputees.** Phantom limb pain is common rather than rare, occurring in 60 to 80% of persons undergoing lower-limb amputation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Spending prolonged periods sitting in a chair or wheelchair after lower-limb amputation promotes joint contractures that adversely affect prosthetic ambulation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Assuming preoperative analgesia reliably prevents phantom limb pain is tempting because perioperative pain control is vital, yet evidence on preventing phantom limb pain remains conflicting.\n\nReference · Hazzard 8e, ch. 55, pp. 830–831."
+      }
+    ],
+    "examForm": "statement",
+    "he": {
+      "q": "בן 78 עם מחלת כלי דם פריפרית ומחלת לב כלילית עומד בפני קטיעה בשל נמק בלתי הפיך בכף הרגל. לפני הניתוח הוא שואל כיצד השיקום לאחר קטיעה משפיע על הליכה עם תותבת ועל כאב לאחר הניתוח. מה מהבאים נכון?",
+      "o": [
+        "קטיעה מעל הברך דורשת פחות אנרגיה בהליכה מקטיעה מתחת לברך.",
+        "ישיבה ממושכת בכיסא גלגלים מעודדת קונטרקטורות המעכבות הליכה עם תותבת.",
+        "שיכוך כאב טרום-ניתוחי מונע כאב פנטום לאחר קטיעת גפה תחתונה.",
+        "כאב פנטום מופיע בפחות מ-20 אחוזים ממטופלים לאחר קטיעת גפה תחתונה."
+      ]
+    }
+  },
+  {
+    "id": "mcq-c8af447766a21054560e3817",
+    "sourceIndex": 45805,
+    "kind": "practice",
+    "q": "An 81-year-old man with hospital-associated deconditioning and sarcopenia has mastered safe gym form at 50% of his one-repetition maximum. His medical conditions are stable and he wants to maximize gains in muscle mass and strength. Which resistance prescription is indicated?",
+    "o": [
+      "20 to 30% of maximal load, one to two times weekly",
+      "35 to 45% of maximal load, five to seven times weekly",
+      "60 to 80% of maximal load, two to three times weekly",
+      "85 to 95% of maximal load, five to seven times weekly"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**Once safe movement patterns are mastered, increasing muscle mass and strength in sarcopenia and deconditioning requires resistance loading at 60 to 80% of maximal lifting ability two to three times weekly.**\n\n**A. 20 to 30% of maximal load, one to two times weekly.** Loading at 20 to 30% of maximal lifting ability once or twice weekly does not deliver sufficient mechanical overload to maximize gains in muscle mass and strength.\n**B. 35 to 45% of maximal load, five to seven times weekly.** Starting loads around 40 to 50% are appropriate only initially while mastering movement patterns, and daily training denies older muscles required recovery between bouts.\n**C. 60 to 80% of maximal load, two to three times weekly.** To achieve optimal gains in muscle strength and mass, resistance should load muscles at 60 to 80% of maximal lifting ability two to three times per week, allowing recovery days between sessions.\n**D. 85 to 95% of maximal load, five to seven times weekly.** Near-maximal loading at 85 to 95% five to seven times weekly provides inadequate recovery time between sessions for older adults and raises musculoskeletal injury risk.\n\nTrap: Continuing 35 to 45% of maximal load five to seven times weekly is tempting in older adults to avoid heavy weights, yet optimal strength gains require 60 to 80% load two to three times weekly with rest days.\n\nReference · Hazzard 8e, ch. 55, pp. 824–825, 832.",
+    "ref": "Hazzard 8e, ch. 55, pp. 824–825, 832",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, pp. 824–825, 832",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". 20 to 30% of maximal load, one to two times weekly.** Loading at 20 to 30% of maximal lifting ability once or twice weekly does not deliver sufficient mechanical overload to maximize gains in muscle mass and strength."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". 35 to 45% of maximal load, five to seven times weekly.** Starting loads around 40 to 50% are appropriate only initially while mastering movement patterns, and daily training denies older muscles required recovery between bouts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". 60 to 80% of maximal load, two to three times weekly.** To achieve optimal gains in muscle strength and mass, resistance should load muscles at 60 to 80% of maximal lifting ability two to three times per week, allowing recovery days between sessions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". 85 to 95% of maximal load, five to seven times weekly.** Near-maximal loading at 85 to 95% five to seven times weekly provides inadequate recovery time between sessions for older adults and raises musculoskeletal injury risk."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Once safe movement patterns are mastered, increasing muscle mass and strength in sarcopenia and deconditioning requires resistance loading at 60 to 80% of maximal lifting ability two to three times weekly.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Continuing 35 to 45% of maximal load five to seven times weekly is tempting in older adults to avoid heavy weights, yet optimal strength gains require 60 to 80% load two to three times weekly with rest days.\n\nReference · Hazzard 8e, ch. 55, pp. 824–825, 832."
+      }
+    ],
+    "he": {
+      "q": "בן 81 עם ירידת כושר גופני משנית לאשפוז וסרקופניה רכש שליטה בטוחה בביצוע התרגילים בעומס של 50% מהיכולת המרבית להרמה אחת. מחלות הרקע שלו יציבות והוא מעוניין להשיג עלייה מרבית במסת השריר ובכוח. איזו תכנית של אימוני התנגדות מתאימה?",
+      "o": [
+        "20 עד 30% מהעומס המרבי, פעם עד פעמיים בשבוע",
+        "35 עד 45% מהעומס המרבי, חמש עד שבע פעמים בשבוע",
+        "60 עד 80% מהעומס המרבי, פעמיים עד שלוש בשבוע",
+        "85 עד 95% מהעומס המרבי, חמש עד שבע פעמים בשבוע"
+      ]
+    }
+  },
+  {
+    "id": "mcq-dd5a69f7afc8e268a8b06f00",
+    "sourceIndex": 45806,
+    "kind": "practice",
+    "q": "An 83-year-old man in inpatient rehabilitation after prolonged hospitalization feels lightheaded whenever he stands for gait training. Sitting blood pressure is 132/76 mm Hg and standing blood pressure falls to 104/64 mm Hg without chest pain or syncope. Which adjustment is most appropriate?",
+    "o": [
+      "Hold standing therapy during prolonged bed rest",
+      "Time morning antihypertensives with breakfast meals",
+      "Elevate the bed foot overnight during sleep",
+      "Use waist-high stockings and head-up sleep"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**Symptomatic orthostatic hypotension during rehabilitation is managed alongside continued upright retraining using adequate hydration, waist-high pressure-graded stockings, abdominal binders, and sleeping with the head elevated 30 to 45 degrees.**\n\n**A. Hold standing therapy during prolonged bed rest.** Prolonged bed rest worsens orthostatic intolerance; orthostatic hypotension after prolonged critical illness resolves as the patient regains the upright position during rehabilitation.\n**B. Time morning antihypertensives with breakfast meals.** Antihypertensives in patients with orthostatic or postprandial blood pressure drops should be reviewed or timed between meals rather than with breakfast to avoid compounding postprandial hypotension.\n**C. Elevate the bed foot overnight during sleep.** Elevating the foot of the bed or lying flat promotes nocturnal natriuresis and worsens morning orthostatic drops, whereas sleeping in a 30 to 45 degree head-up position reduces supine diuresis.\n**D. Use waist-high stockings and head-up sleep.** Waist-high pressure-graded support stockings, abdominal binders, adequate hydration, and 30 to 45 degree head-up sleep support venous return and allow safe upright rehabilitation.\n\nTrap: Holding standing therapy during prolonged bed rest is tempting for short-term safety, yet bed rest worsens deconditioning whereas compression stockings and head-up sleep support continued upright retraining.\n\nReference · Hazzard 8e, ch. 45, p. 675; ch. 55, p. 821.",
+    "ref": "Hazzard 8e, ch. 45, p. 675; ch. 55, p. 821",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 45, p. 675; ch. 55, p. 821",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Hold standing therapy during prolonged bed rest.** Prolonged bed rest worsens orthostatic intolerance; orthostatic hypotension after prolonged critical illness resolves as the patient regains the upright position during rehabilitation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Time morning antihypertensives with breakfast meals.** Antihypertensives in patients with orthostatic or postprandial blood pressure drops should be reviewed or timed between meals rather than with breakfast to avoid compounding postprandial hypotension."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Elevate the bed foot overnight during sleep.** Elevating the foot of the bed or lying flat promotes nocturnal natriuresis and worsens morning orthostatic drops, whereas sleeping in a 30 to 45 degree head-up position reduces supine diuresis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Use waist-high stockings and head-up sleep.** Waist-high pressure-graded support stockings, abdominal binders, adequate hydration, and 30 to 45 degree head-up sleep support venous return and allow safe upright rehabilitation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symptomatic orthostatic hypotension during rehabilitation is managed alongside continued upright retraining using adequate hydration, waist-high pressure-graded stockings, abdominal binders, and sleeping with the head elevated 30 to 45 degrees.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Holding standing therapy during prolonged bed rest is tempting for short-term safety, yet bed rest worsens deconditioning whereas compression stockings and head-up sleep support continued upright retraining.\n\nReference · Hazzard 8e, ch. 45, p. 675; ch. 55, p. 821."
+      }
+    ],
+    "he": {
+      "q": "בן 83, מאושפז בשיקום לאחר אשפוז ממושך, חש סחרחורת בכל פעם שהוא נעמד לאימון הליכה. לחץ הדם בישיבה 132/76 מ\"מ כספית ובמעבר לעמידה יורד ל-104/64 מ\"מ כספית ללא כאב חזה או עילפון. איזה שינוי הוא המתאים ביותר?",
+      "o": [
+        "הפסקת תרגול עמידה במהלך מנוחה ממושכת במיטה",
+        "מתן התרופות הבוקריות ליתר לחץ דם עם ארוחת הבוקר",
+        "הגבהת מרגלות המיטה בלילה בזמן השינה",
+        "שימוש בגרבי לחץ עד המותן ושינה עם ראש מוגבה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-32a7cc568e0752434aa12bbd",
+    "sourceIndex": 45808,
+    "kind": "practice",
+    "q": "בן 80, יציב רפואית לאחר אירוע מוחי איסכמי, מתגורר בדירה נגישה עם בת זוג המסוגלת לסייע לו, ובקרבת ביתו פועל מכון אשפוז יום שיקומי. בהערכה התפקודית לקראת שחרור נמצא ציון FIM 68. מהי ההחלטה הנדרשת לפי חוזר מינהל הרפואה 4/2009?",
+    "o": [
+      "הפניה לשיקום באשפוז במחלקה שיקומית לתקופה של לפחות 25 ימים",
+      "הפניה לאשפוז יום שיקומי בקהילה בשל נגישות הדירה וזמינות המטפלת",
+      "הפניה לשיקום באשפוז לתקופה של לפחות 14 ימים במחלקה שיקומית",
+      "הפניה לשיקום בית רב-מקצועי עם הערכה ראשונית בתוך 5 ימי עבודה"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Israeli law / MoH",
+    "explanation": "**מטופל לאחר אירוע מוחי שציונו התפקודי נמוך מציון 75 במדד Functional Independence Measure (FIM) חייב בהפניה לשיקום באשפוז, ומשך האשפוז לשיקום נוירולוגי עומד על לפחות 25 ימים.**\n\n**א. הפניה לשיקום באשפוז במחלקה שיקומית לתקופה של לפחות 25 ימים.** ציון 68 במדד FIM נמוך מסף 75 המחייב שיקום באשפוז לאחר אירוע מוחי גם כשקיימים תנאים ביתיים טובים, ומשך השיקום הנוירולוגי באשפוז עומד על לפחות 25 ימים אלא אם נומק קיצור בהערכה תפקודית כוללנית.\n**ב. הפניה לאשפוז יום שיקומי בקהילה בשל נגישות הדירה וזמינות המטפלת.** אשפוז יום בקהילה מתאים למטופל לאחר אירוע מוחי רק כאשר אינו עומד באף אחת מהתוויות האשפוז המחייבות, למשל כאשר ציון ה-FIM הוא 75 ומעלה והמצב הרפואי מאפשר זאת.\n**ג. הפניה לשיקום באשפוז לתקופה של לפחות 14 ימים במחלקה שיקומית.** משך אשפוז מינימלי של לפחות 14 ימים נקבע בחוזר עבור שיקום אורטופדי, ואילו לשיקום נוירולוגי נקבע משך של לפחות 25 ימים.\n**ד. הפניה לשיקום בית רב-מקצועי עם הערכה ראשונית בתוך 5 ימי עבודה.** שיקום בית אינו מחליף אשפוז כשמתקיימת התוויה מחייבת אלא בהסכמה מדעת בכתב של המטופל, וגם בהפניה לקהילה ההערכה הראשונית נדרשת בתוך 2 ימי עבודה מהשחרור והתאמת תכנית בתוך 5 ימי עבודה.\n\nמלכודת: הפניה לאשפוז יום בקהילה מפתה כי הדירה נגישה ובת הזוג זמינה, אך ציון FIM נמוך מציון 75 לאחר אירוע מוחי מהווה התוויה מחייבת לשיקום באשפוז למשך של לפחות 25 ימים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009: אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 7.6, 9.2 ו-10.3, עמ׳ 6–8.",
+    "ref": "משרד הבריאות, חוזר מינהל הרפואה 4/2009: אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 7.6, 9.2 ו-10.3, עמ׳ 6–8",
+    "images": [],
+    "topic": 36,
+    "law": true,
+    "chapter": "law",
+    "chapterTitle": "Israeli law & ethics",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "חוזר מינהל הרפואה 4/2009",
+      "locator": "חוזר מינהל הרפואה 4/2009, עמ׳ 6–8 (PDF pp. 6–8)",
+      "outcome": "VERIFIED",
+      "release": "fim-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T02:55:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "א",
+          "body": ". הפניה לשיקום באשפוז במחלקה שיקומית לתקופה של לפחות 25 ימים.** ציון 68 במדד FIM נמוך מסף 75 המחייב שיקום באשפוז לאחר אירוע מוחי גם כשקיימים תנאים ביתיים טובים, ומשך השיקום הנוירולוגי באשפוז עומד על לפחות 25 ימים אלא אם נומק קיצור בהערכה תפקודית כוללנית."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ב",
+          "body": ". הפניה לאשפוז יום שיקומי בקהילה בשל נגישות הדירה וזמינות המטפלת.** אשפוז יום בקהילה מתאים למטופל לאחר אירוע מוחי רק כאשר אינו עומד באף אחת מהתוויות האשפוז המחייבות, למשל כאשר ציון ה-FIM הוא 75 ומעלה והמצב הרפואי מאפשר זאת."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ג",
+          "body": ". הפניה לשיקום באשפוז לתקופה של לפחות 14 ימים במחלקה שיקומית.** משך אשפוז מינימלי של לפחות 14 ימים נקבע בחוזר עבור שיקום אורטופדי, ואילו לשיקום נוירולוגי נקבע משך של לפחות 25 ימים."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "ד",
+          "body": ". הפניה לשיקום בית רב-מקצועי עם הערכה ראשונית בתוך 5 ימי עבודה.** שיקום בית אינו מחליף אשפוז כשמתקיימת התוויה מחייבת אלא בהסכמה מדעת בכתב של המטופל, וגם בהפניה לקהילה ההערכה הראשונית נדרשת בתוך 2 ימי עבודה מהשחרור והתאמת תכנית בתוך 5 ימי עבודה."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**מטופל לאחר אירוע מוחי שציונו התפקודי נמוך מציון 75 במדד Functional Independence Measure (FIM) חייב בהפניה לשיקום באשפוז, ומשך האשפוז לשיקום נוירולוגי עומד על לפחות 25 ימים.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nמלכודת: הפניה לאשפוז יום בקהילה מפתה כי הדירה נגישה ובת הזוג זמינה, אך ציון FIM נמוך מציון 75 לאחר אירוע מוחי מהווה התוויה מחייבת לשיקום באשפוז למשך של לפחות 25 ימים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009: אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 7.6, 9.2 ו-10.3, עמ׳ 6–8."
+      }
+    ]
   }
 ]
