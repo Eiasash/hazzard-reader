@@ -20,9 +20,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Vision screening targets common, treatable impairment.** Cataract, age-related macular degeneration, diabetic retinopathy, glaucoma, and presbyopia all increase with age. They raise risks of falls, immobility, depression, and functional decline. Measure best-corrected visual acuity using the patient's glasses on a Snellen chart at 6 meters.
 
-**Act on a failed 20/40 screen.** Failing to read all letters on the 20/40 line warrants further evaluation. A home-printable telemedicine visual acuity test is also validated.
-
-> Current practice (not the book): The Israeli Ministry of Health advises older adults to have an eye examination every two years to look for eye disease — Israeli Ministry of Health, periodic checkups in older age page, 2026.
+**Act on a failed 20/40 screen.** Failing to read all letters on the 20/40 line warrants further evaluation. A home-printable telemedicine visual acuity test is also validated. In Israel, arrange an eye examination every other year to look for eye disease<span class="study-source-link"> (Israeli Ministry of Health, 2026)</span>.
 
 **Hearing loss affects one-third of adults aged 65 or older.** It is linked to poorer cognition, mood, and social participation, and to more hospitalizations and delirium. Amplification improves function and quality of life. Ask whether hearing feels difficult, or run an office screen before formal audiometry.
 
@@ -43,9 +41,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 - **Exam trap:** the whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
 - **Memory hook:** "**Whisper wipes it out**": a passed whisper test all but excludes hearing loss.
 
-**Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates.
-
-> Current practice (not the book): The Israeli Ministry of Health advises evaluating hearing as needed; the family physician can refer to an ear, nose and throat specialist or an audiologist — Israeli Ministry of Health, periodic checkups in older age page, 2026.
+**Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates. In Israel, hearing is tested as needed: the family physician examines first and refers to an ear, nose and throat specialist or an audiologist<span class="study-source-link"> (Israeli Ministry of Health, 2026)</span>.
 
 ### Preventive screening and life expectancy
 
@@ -67,7 +63,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Serum albumin (half-life about 18 days) may give an idea of baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation, stress, trauma or surgery can lower albumin acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
 
-> Current practice (not the book): Do not use albumin or prealbumin to diagnose malnutrition. Both are negative acute-phase reactants: inflammation, injury or illness lowers them, and they have poor sensitivity and specificity for malnutrition — Harrison's Principles of Internal Medicine, 22nd ed., 2025, pp. 2617–2618.
+> Current practice (not the book): Exam: serum albumin may show the baseline nutritional status. Now: neither albumin nor prealbumin is used to diagnose malnutrition, because inflammation, injury and illness lower both. <span class="study-source-link">— Harrison 22e, p. 2617, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a></p>
 
@@ -130,7 +126,7 @@ Reach ≤15 cm | 4.0 | p. 121
 Unable to reach | 8.1 | p. 121
 ```
 
-> Current practice (not the book): The World Falls Guidelines recommend gait speed below 0.8 meters/second to stratify fall risk; Timed Up and Go above 15 seconds is an alternative, with mixed evidence — World Falls Guidelines, 2022.
+To sort older adults by fall risk, measure gait speed first; the Timed Up and Go is the alternative<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
 ### Mobility Assessment in Older Adults (James et al. 2021): not from Hazzard
 
@@ -147,9 +143,7 @@ Unable to reach | 8.1 | p. 121
 
 **Reconcile all prescription and nonprescription products at every visit.** Multiple prescribers and pharmacies raise risks of adverse reactions, nonadherence, and inappropriate prescribing. Have patients bring every medication to each visit. Check for drug–drug interactions and align regimens with care goals, cognition, frailty, and kidney function.
 
-**Watch for prescribing cascades.** A prescribing cascade starts a new drug to treat an unrecognized side effect of an existing drug. Before prescribing for any new symptom, review the medication list and consider stopping the culprit. The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications.
-
-> Current practice (not the book): Use Screening Tool of Older Persons' Prescriptions (STOPP)/Screening Tool to Alert to Right Treatment (START) version 3 and AGS Beers Criteria (2023) to reconcile medicines; avoid anticholinergics, especially oxybutynin, in dementia — STOPP/START version 3, 2023; AGS Beers Criteria, 2023.
+**Watch for prescribing cascades.** A prescribing cascade starts a new drug to treat an unrecognized side effect of an existing drug. Before prescribing for any new symptom, review the medication list and consider stopping the culprit. The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications. Check the list also against the Screening Tool of Older Persons' Prescriptions (STOPP) and the Screening Tool to Alert to Right Treatment (START), and avoid anticholinergics, above all oxybutynin, in dementia<span class="study-source-link"> (STOPP/START version 3, 2023; AGS Beers Criteria, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a></p>
 
@@ -364,11 +358,9 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 **Specialty adaptations extend CGA beyond geriatric wards.** Geriatric comanagement of frail patients on nongeriatric wards has shown some promise, with shorter stays and improved function in meta-analyses. CGA now guides cardiology (transcatheter aortic valve replacement [TAVR] evaluation), orthopedics, preoperative care, and ED discharge. It is also used in stroke, heart failure, and oncology.
 
-**In oncology, chronological age does not reliably predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care.
+**In oncology, chronological age does not reliably predict treatment tolerance.** When a newly staged older adult shows functional decline or falls, assess baseline status and acceptable treatment goals. Evaluate function, cognition, mood, nutrition, medications, and social support. CGA identifies patients aged 65 or older at higher chemotherapy toxicity risk and guides supportive care. Do a geriatric assessment in every patient over 65 with cancer, and treat the deficits it finds when systemic therapy is given<span class="study-source-link"> (ASCO, 2023)</span>.
 
-> Current practice (not the book): European and international oncology societies recommend geriatric assessment before cancer treatment, especially systemic treatment, at age 70 or older and from age 65 when possible; in the GAP70+ trial (age 70 or older, advanced cancer), assessment-guided management cut grade 3–5 toxicity (51% versus 71%; relative risk 0.74) and falls — European medical oncology and international geriatric oncology societies (ESMO/SIOG) position paper, 2024.
-
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Eamer et al. Cochrane 2018</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/34741815/">Mohile et al. 2021</a> (GAP70+)</p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118, 130–131</a>; <a href="?chapter=88#p1388">p. 1388, 1393</a>; <a href="https://doi.org/10.1002/14651858.CD006211.pub3">Ellis et al. Cochrane 2017</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/29385235/">Eamer et al. Cochrane 2018</a>; ASCO geriatric assessment guideline, 2023</p>
 
 ## Book quirks
 

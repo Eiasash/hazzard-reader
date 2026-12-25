@@ -162,9 +162,7 @@ Match the rehabilitation site to medical needs, nursing demands, caregiver suppo
 - **Neurological severity:** Poststroke or neurological injury with FIM below 75 or Barthel below 16/20 requires inpatient rehabilitation.
 - **Specialized needs or non-weight-bearing:** Deficits needing specialized resources or temporary non-weight-bearing mandate inpatient care. Community care applies only if the patient or proxy consents.
 
-Care setting does not appear to affect hip-fracture recovery. However, specialized stroke units and inpatient rehabilitation hospitals improve poststroke function and discharge home. See Israeli context below for mandatory referral rules and timelines.
-
-> Current practice (not the book): Match poststroke rehabilitation intensity to tolerance using coordinated multidisciplinary inpatient care. In mild-to-moderate stroke, early supported discharge with a rehabilitation team yields comparable outcomes, unlike family-led discharge alone — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
+Care setting does not appear to affect hip-fracture recovery. However, specialized stroke units and inpatient rehabilitation hospitals improve poststroke function and discharge home. See Israeli context below for mandatory referral rules and timelines. After a mild to moderate stroke, early discharge home with a multidisciplinary rehabilitation team does as well as hospital rehabilitation<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 ### Interdisciplinary rehabilitation team
 
@@ -246,8 +244,6 @@ On stairs, go **"up with the good and down with the bad"**. Ascend first with th
 
 Adjust walkers so posture stays upright without leaning forward. Bulky Merry Walkers provide maximal institutional support for severe imbalance. Order wheelchairs with removable armrests and footrests because **fixed footrests contribute to falls**. Premature wheelchair prescription in ambulatory patients may worsen deconditioning and fall risk.
 
-> Current practice (not the book): Front-wheeled walkers may reduce freezing versus standard walkers in parkinsonism — Bradley, Am Fam Physician, 2011.
-
 Recommend bathroom **grab bars** near toilets and tubs for all older adults. Match supplemental bathroom and daily living aids to specific patient deficits.
 
 - **Toileting aids:** Add raised toilet seats or bedside commodes as needed.
@@ -286,9 +282,9 @@ Heart failure trials show 15% to 30% higher peak oxygen consumption (VO2), while
 
 ### Peripheral arterial disease (PAD)
 
-For intermittent claudication in peripheral arterial disease (PAD), walk intermittently **to pain onset** for at least 6 months. This improves cardiopulmonary fitness, peripheral circulation, and walking economy, with treadmill walking beating strength training.
+For intermittent claudication in peripheral arterial disease (PAD), walk intermittently **to pain onset** for at least 6 months, which improves cardiopulmonary fitness, peripheral circulation, and walking economy; treadmill walking beats strength training, and structured home programs also work<span class="study-source-link"> (Harrison 22e, p. 2174, 2025)</span>.
 
-> Current practice (not the book): Supervised exercise training in 30- to 45-minute sessions at least 3 times a week for 12 weeks prolongs walking distance, often as much as revascularization; structured home and community programs also work — Harrison's Principles of Internal Medicine, 22nd ed., 2025, pp. 2173–2174.
+> Current practice (not the book): Exam: a walking program for claudication needs at least 6 months. Now: 12 weeks of supervised sessions, 30 to 45 minutes each, at least three times a week. <span class="study-source-link">— Harrison 22e, p. 2174, 2025</span>
 
 ### Amputation
 
@@ -453,17 +449,11 @@ The right hemisphere dominates visuospatial orientation, constructional praxis, 
 ### Post-stroke dysphagia, incontinence, shoulder pain, and depression
 
 - **Dysphagia and silent aspiration:** Aspiration is silent in up to one-third of dysphagic patients (not all stroke survivors). Absent coughing never confirms safe swallowing.
-- **Bladder incontinence:** Incontinence affects 50% to 70% during month 1 and normalizes by 6 months. Manage with timed voiding and postvoid residual checks.
+- **Bladder incontinence:** Incontinence affects 50% to 70% during month 1 and normalizes by 6 months. Manage with timed voiding and postvoid residual checks. Take out an indwelling catheter within 24 hours<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-> Current practice (not the book): Incontinence affects 25% at discharge and 16% at 1 year. Measure postvoid residual for retention. In those admitted to post-acute rehabilitation with an indwelling catheter, remove it within 24 hours after placement (prompt removal on admission) <span class="study-source-link">— AHA/ASA adult stroke rehabilitation guideline (Richards et al., 2026)</span>.
+- **Hemiplegic shoulder pain:** Pain affects 34% to 84% poststroke, driven by age and tone changes. Use supportive slings or trays for subluxation and early ROM to prevent contractures. Electrical stimulation may ease pain for up to 6 months. For lasting pain, taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can help<span class="study-source-link"> (AHA/ASA, 2026)</span>. Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-- **Hemiplegic shoulder pain:** Pain affects 34% to 84% poststroke, driven by age and tone changes. Use supportive slings or trays for subluxation and early ROM to prevent contractures. Electrical stimulation may ease pain for up to 6 months.
-
-> Current practice (not the book): Prevalence is 22% to 47% (incidence 10% to 22%). Botulinum toxin, electrical stimulation, taping, nerve blocks, or steroid injections may help; avoid harmful overhead pulleys — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
-
-- **Poststroke depression (PSD):** PSD affects 15% to 70% of patients and is missed in over half. Symptoms favor lethargy, somatic complaints, and behavioral change over guilt. Treat with selective serotonin reuptake inhibitors (SSRIs), noting faster methylphenidate onset, and mobilize strong social support.
-
-> Current practice (not the book): Depression affects nearly one-third and anxiety one-fourth of survivors. Screen within 3 days to 3 months and periodically; avoid routine prophylactic antidepressants and benzodiazepines — AHA/ASA adult stroke rehabilitation guideline (Richards et al.), 2026.
+- **Poststroke depression (PSD):** PSD affects 15% to 70% of patients and is missed in over half. Symptoms favor lethargy, somatic complaints, and behavioral change over guilt. Treat with selective serotonin reuptake inhibitors (SSRIs), noting faster methylphenidate onset, and mobilize strong social support. For anxiety after stroke avoid regular benzodiazepines, which raise the risk of falls, cognitive impairment, and death<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 **Depression screens for stroke survivors (Stroke Rehabilitation Clinician Handbook 2020, external)**
 
@@ -497,8 +487,6 @@ Poststroke depression (15–70%) | 70% | p. 831
 ### Parkinsonism
 
 Parkinsonism rehabilitation targets posture, ROM, endurance, and gait. Resistive and flexibility exercises improve function, gait speed, balance, and freezing. External cueing (auditory pacing, walking stick, visual cues), treadmill training, and **"Training Big"** also help. Lee Silverman Voice Treatment (LSVT-BIG) uses high-amplitude movements, though long-term benefits remain unknown.
-
-> Current practice (not the book): The American Physical Therapy Association (APTA) published an evidence-based physical therapy guideline for Parkinson disease — Osborne et al., Phys Ther, 2022.
 
 ### Osteoarthritis and total joint replacement
 
