@@ -1992,18 +1992,6 @@
       "firstSix": "CSM should be a routine part",
       "sha256": "705594bf6aa2264490c154865ec9801ed34969cb951518b7f852b6767bc5e6fe"
     },
-    "flashcard/ch45-diastolic-drop@1b6dbdaebdb18d546d6e48053e2ece3ed9fc2c60cb3fb1b9be7eb8afd31fc355": {
-      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
-      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
-      "firstSix": "Of these only losartan reduces nighttime",
-      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
-    },
-    "flashcard/ch45-diastolic-drop@1bf88318a374fa38a9c4b3f990b80cb4834f0b7b6664677232f9b6145124d3e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 675",
-      "firstSix": "Adequate hydration increasing salt intake wearing",
-      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
-    },
     "flashcard/ch45-diastolic-drop@60f5c1bfed60f7a81c45a40497fae8b25879f43e5a0189df4a103ecfa1cd4de0": {
       "source": "Hazzard 8e",
       "locator": "p. 667",
@@ -2015,6 +2003,18 @@
       "locator": "p. 667",
       "firstSix": "Orthostatic hypotension Orthostatic hypotension OH is",
       "sha256": "5db9db534a17d72b86a206b04a8f6d1195d100cc6bc4d24ab456faa09dd3b26e"
+    },
+    "flashcard/ch45-diastolic-drop@02d6cb9b0365fb3c5bd3eee14a08d078184088372032826b25b24f52716f02d3": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Of these only losartan reduces nighttime",
+      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
+    },
+    "flashcard/ch45-diastolic-drop@92498819c76ce273c25dbc92947cb1bbf071b2ba7b1df4a468a2f00cbb05f687": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
     },
     "flashcard/ch45-epley-particles@24f921b99d2448f12157622a4b42abf8c6b3869aeb4cf6d9f2e572a2a87a002e": {
       "source": "guidelines/PubMed-28248609-Bhattacharyya-2017-AAO-HNS-BPPV-guideline-abstract.txt",
@@ -4045,6 +4045,12 @@
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
       "sha256": "f08f178a7a7c1ac9c0306c753cdd50e7fb12ba7a55041c984e38dc37e37adde0"
     },
+    "flashcard/ch68-diabetic-neuropathy-renal@8a1a581c2ea22cce0cdcb5e216b55ce409e05328a92509986db99b36530391ad": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
     "flashcard/ch68-opioid-counseling@239868105b9b16d83fcfd2249b3c9b4fc14a9009fc96f8520ff363bd7f07d586": {
       "source": "Harrison 22e",
       "locator": "p. 81",
@@ -4063,23 +4069,23 @@
       "sha256": "ae889179f93a3935c625e670a4592def0177786205ffeffbeb8f9a2a9a35f837",
       "source": "Hazzard 8e"
     },
-    "flashcard/ch68-study-recall-12@3a83ef6bb61bd8f6298c6e29bd26ae6168db355bc264bf7c1c684a71405fbf13": {
-      "firstSix": "Contraindicated in those with renal impairment",
-      "locator": "p. 1063",
-      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90",
-      "source": "Hazzard 8e"
+    "flashcard/ch68-study-recall-12@350e9e2cd24b0b1f0c2692bca71501d7b9097d8d934526a3a2f8098b634e5261": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1065",
+      "firstSix": "Noteworthy precautions include prescribing gabapentinoids with",
+      "sha256": "b99cff1bfa82a034b83791f116d0d9d2aacd59331fc439af86dd3d432c49e626"
     },
-    "flashcard/ch68-study-recall-12@491de27f590eb29b980f789d973424e1f3a04a1ade1fcba34504b65774c97b8d": {
-      "firstSix": "Moderate Strong Spironolactone 30 Hyperkalemia Avoid",
+    "flashcard/ch68-study-recall-12@70ecd5881c737377f2e27283ae0e00ddc56b72d02d0f875d98dd4d6b9503279c": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 6",
-      "sha256": "9eb234ad0861a007bcaf65426128344e13246abdc35ece723aa9faa295850f2a",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "flashcard/ch68-study-recall-12@dcf6e080cbae7aba53101f2203ff96bb4b79dc75c3a30023edb14bd8ede6d35f": {
       "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "locator": "section: TABLE 6",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "flashcard/ch68-study-recall-12@7aa91d035fea2f3610437a11b2325c5b743babd6d8b70c5a1801dde1189ad6ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Contraindicated in those with renal impairment",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
     },
     "flashcard/ch68-study-recall-14@773897091a6f4463a563c28b462c1cbb6b773aac8ebf2b4c06a7e9715af6088c": {
       "source": "Hazzard 8e",
@@ -133710,113 +133716,11 @@
       "sha256": "759c1fc3a03dbc6749319bfdca8153982c1251ba0f129e3f2daa5077ea96a070",
       "source": "Hazzard 8e"
     },
-    "study/103s/sentence/19f4929a3bf4d1a683e7@19f4929a3bf4d1a683e76ea49c3e371b0f8fe99217928662878dfbae91b74d52": {
-      "firstSix": "2.9 Dosage Recommendations for Patients with",
-      "locator": "section: WARNING",
-      "sha256": "6f1dfd84b68ba9bd3f9593e4f64b1a11d12b1a73da49b4c21b7a3c3677320f24",
-      "source": "guidelines/FDA-label-EffexorXR-venlafaxine-Viatris-2023-openFDA.txt"
-    },
-    "study/103s/sentence/3139bd42006c733cc26c@3139bd42006c733cc26c413a1fbdedc12c76888e76388ef8c54f6984021ce6ce": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "study/103s/sentence/36649eac409b35d222d6@36649eac409b35d222d6640f5746ae424bc3d935fbab1aa870efccc9fec83d85": {
-      "firstSix": "When sleep was assessed using polysomnography",
-      "locator": "section: RESULTS",
-      "sha256": "09b308f22bc164867d86c3a8ee7cd0a525b8903f56671fb53b049d1971d8ce5f",
-      "source": "guidelines/PubMed-28545798-Wu-2017-JPsychosomRes-sleep-fibromyalgia-meta-analysis-abstract.txt"
-    },
-    "study/103s/sentence/37eff15b55392b9c3571@37eff15b55392b9c3571edace326836ccf2f543f7c1c495b4fb4c94d0aac76e5": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
-      "sha256": "61ac11295b47fe7048e0b6ce81e8c042ece417ace9618f6a112f18205e79a432"
-    },
-    "study/103s/sentence/59744a303a6166f1beeb@59744a303a6166f1beebf729739c46cc44fca1b3ff4336539fd64a171afde4e3": {
-      "firstSix": "For some patients it may be",
-      "locator": "PDF p. 3",
-      "sha256": "b4dcfe55b3f426a6142afafb0e433350fb713fc29ff46c55b74b320f2d1685e3",
-      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
-    },
-    "study/103s/sentence/6163d0dd27db8cac4fb1@6163d0dd27db8cac4fb1cb2b90e860129515ce465c4787f1a939fdd11a03f27b": {
-      "firstSix": "For patients with severe renal impairment",
-      "locator": "section: results[0].dosage_and_administration",
-      "sha256": "e2c5de2c7fbda66e467c3562ba948c9e27af1356a982bdc88cdd125904753b9a",
-      "source": "guidelines/FDA-label-Savella-milnacipran-Allergan-2025-openFDA.json"
-    },
-    "study/103s/sentence/825002e167c5c193feb1@825002e167c5c193feb18026a63fc859dfdb641b58dac286cfc941301193c1c6": {
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "locator": "section: TABLE 4",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "study/103s/sentence/b3565e20967d6aa02fb4@b3565e20967d6aa02fb4a3936b3af0d92f7f63fa63312fb4ec756fbbc9affe72": {
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "locator": "section: TABLE 6",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014",
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt"
-    },
-    "study/103s/sentence/b411a315b2248090c527@b411a315b2248090c5279cf0d3893ca8d3a2bc7c32404483de96e841dacd1c69": {
-      "source": "guidelines/FDA-label-cyclobenzaprine-tablets-TruPharma-2026-openFDA.json",
-      "locator": "section: precautions",
-      "firstSix": "In elderly patients cyclobenzaprine hydrochloride should",
-      "sha256": "2eb964e999279cb1a7de132c247f572ca8049aedbaba38a3c48bd9cdd8fda037"
-    },
-    "study/103s/sentence/ca28d7d8776be1ea82ea@ca28d7d8776be1ea82eab586842707e74587baadc9a48433b98c524f2fa3465c": {
-      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Dosage Modification in Geriatric Patients Do",
-      "sha256": "6116ce03c9420676408aed34cbd1b6fcb0f96e0496d6fe6f0424eb6cefe45e86"
-    },
-    "study/103s/sentence/cbf2ccd7977cf20c2742@cbf2ccd7977cf20c2742083f49ef03533ce076aba5f35a1e12d1b6e2a3832659": {
-      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Dosage Modification in Patients with Renal",
-      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e"
-    },
     "study/103s/sentence/cc9f52ff29905ba82267@cc9f52ff29905ba82267924db10338af2f76ff9dc6ec5a91eb7b04c68a7dfec5": {
       "firstSix": "of regular aerobic exercise for fibromyalgia",
       "locator": "p. 1653",
       "sha256": "9751bd5e273b0f845758c2b0ab32bf0cae621d27b09a3d62c76d60938704005d",
       "source": "Hazzard 8e"
-    },
-    "study/103s/sentence/d071fd3991e59dfde9cd@d071fd3991e59dfde9cdd00af890019354fee4482495086e8cde2f51cb37f90c": {
-      "source": "guidelines/FDA-label-cyclobenzaprine-tablets-TruPharma-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Use of cyclobenzaprine hydrochloride tablets for",
-      "sha256": "66db3cb0fd609536c139ac794535d4287f2ea2a5cb3b8035a9564309d91afe9e"
-    },
-    "study/103s/sentence/d65344c027952c72de88@d65344c027952c72de88f7af248b2b43b4c5f31c5bfe61588844bf8e61008b4b": {
-      "source": "guidelines/UK-Neurontin-300mg-capsules-SmPC.html",
-      "locator": "section: 4.2 Posology and method of administration",
-      "firstSix": "Table 2 DOSAGE OF GABAPENTIN IN",
-      "sha256": "ef900060f0b5e29398bb95248712c494e29c61a0314121557d49c42da6995a65"
-    },
-    "study/103s/sentence/d9bc6b6f5aa1dc87ad21@d9bc6b6f5aa1dc87ad21c2d6888b453697d2745ed771d9edde8fe3dc09e67abd": {
-      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "NEURONTIN Dosage Based on Renal Function",
-      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628"
-    },
-    "study/103s/sentence/da1a4004d83e9b75439f@da1a4004d83e9b75439fc37a728b4d60c983283f1e0fc76561228a146c3789a9": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid exceptions are when transitioning from",
-      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
-    },
-    "study/103s/sentence/e4a7a53a88ee28759ae6@e4a7a53a88ee28759ae6d5d9857b696204e5623f84c2ab7c16bd0fabc920e268": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 6",
-      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
-      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
-    },
-    "study/103s/sentence/f3c83e9e1b648d372f39@f3c83e9e1b648d372f391c134d9358ecc9c5a62c3633ef96237ad41a768079e7": {
-      "source": "guidelines/FDA-label-Lyrica-pregabalin-Viatris-2025-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Dose Regimen Greater than or equal",
-      "sha256": "8d0fbccf8703807f2e305f27c2a0fca7ddaf5a89870679a9b548f0fd8eb73b18"
     },
     "study/104s/row/437cfa541950615d1fcc@50a7806bbb87363d3ba5e57126022081de1975ebd02f4f2ba60f64074d84f7b9": {
       "firstSix": "vancomycin 3rd gen ceph and clinda",
@@ -134946,12 +134850,6 @@
       "sha256": "de60c090d8cb3ba6c43d7f02e0b4bb133d1f022dd99be9a994d512030ddd7020",
       "source": "Hazzard 8e"
     },
-    "study/28s/sentence/79762b4b60f0cdd50adf@79762b4b60f0cdd50adf1584fc45803d7d81c0789f437e874840b9292940fdc3": {
-      "firstSix": "TAVI is recommended in patients 70",
-      "locator": "PDF p. 74",
-      "sha256": "b34e18e8e6007198f6ecdd5a5b8b87724a58dcebf379628ad29be29a7a89a884",
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf"
-    },
     "study/28s/sentence/8582994f7dc941cae45f@8582994f7dc941cae45ff36c91317cbdbfe57bd0dd6e7cfd89b5fa8bdc6cbd8f": {
       "firstSix": "Screening for frailty and cognitive impairment",
       "locator": "p. 389",
@@ -134969,12 +134867,6 @@
       "locator": "p. 391",
       "sha256": "336fe0c19265e50f48fa65ed9858ffc1d030b7d5a2c5a8ceb4fe99d7b816b8cd",
       "source": "Hazzard 8e"
-    },
-    "study/28s/sentence/bbf2d697e06f9fa195ae@bbf2d697e06f9fa195aebfc4745b9180a4495003e3092f2cbfa51eca0f7ac061": {
-      "firstSix": "HALOPERIDOL INJECTION IS NOT APPROVED FOR",
-      "locator": "section: results[0].warnings",
-      "sha256": "0beb9d2f87fd1590b7924e3eed753980d84e23f7ab22e5325d00a36e2d75e6e5",
-      "source": "guidelines/FDA-label-haloperidol-lactate-injection-2026-openFDA.json"
     },
     "study/29s/sentence/f7f53154ff1d4d1e8779@f7f53154ff1d4d1e8779268d75290a2d1dc77719fb23798e4452dd86b7207a6f": {
       "firstSix": "Recommendation 2.1 Quality of the evidence",
@@ -135287,12 +135179,6 @@
       "locator": "section: 1.7.3",
       "sha256": "bc57c8ba42120e591f18d350b8d8ce8672ba89a38fcb395e820e9e0fd4934134",
       "source": "guidelines/NICE-NG123-2019-urinary-incontinence-prolapse-women-recommendations.html"
-    },
-    "study/38s/sentence/e48b0ae778190701fe52@e48b0ae778190701fe52f8b6cbfae2d1ff2d2a5cb0061f3b124e2b9b18ebf5b6": {
-      "source": "guidelines/PubMed-37706750-Sandhu-2024-AUA-BPH-guideline-amendment-2023-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "In addition statements on transurethral needle",
-      "sha256": "4594d7d86a7db662a0fcd210b8b35bebb5c0edad8bf6f3d4592c6cb0cf02aa69"
     },
     "study/38s/sentence/e8bdf142bc3fe10aba2f@e8bdf142bc3fe10aba2f4c1286bc56d65fb9deb01d6065ce44f80fc753a1b0b1": {
       "firstSix": "Sexual dysfunction with finasteride was 8",
@@ -135615,18 +135501,6 @@
       "locator": "PDF p. 2",
       "sha256": "8f9b1ee720f6fd7ce50c60e68cb39b7378b5a602bf590fbe3f6f98bd2e422641",
       "source": "hams/Hams8e-ch36-Syncope.pdf"
-    },
-    "study/45s/sentence/587b1c169a0443208a65@587b1c169a0443208a6509adb34ac2606baba72d53279683f3e90f98efbb63a2": {
-      "firstSix": "Keeping the head turned lower the",
-      "locator": "p. 164",
-      "sha256": "3ee236429fca9a897a92cfcdd5e7ad6b59cf5a2fd14392289aa9733038412096",
-      "source": "Harrison 22e"
-    },
-    "study/45s/sentence/d447568bcf170aa2a47f@d447568bcf170aa2a47f55e172642d2d806cd0fffa083453befa23eed30d36b2": {
-      "firstSix": "The update group made recommendations that",
-      "locator": "section: USA.",
-      "sha256": "dab77aa29007a74831f1a941ee70afadba5281c5d0ad49f96fd9de04ecc24c1f",
-      "source": "guidelines/PubMed-28248609-Bhattacharyya-2017-AAO-HNS-BPPV-guideline-abstract.txt"
     },
     "study/46s/sentence/38fc09f0582ba7a11608@38fc09f0582ba7a11608a98a1211f2a68c0b56ab5db8f835652168ad207de219": {
       "firstSix": "Stage 3 4 PI Do not",
@@ -136546,23 +136420,11 @@
       "firstSix": "Progressive supranuclear palsy PSP Insidious Steady",
       "sha256": "0e1e026a403efc45e0155ad7f87983307c00129ad0e4ac941831833ae7cdda6c"
     },
-    "study/57s/sentence/a3dc51bc10a195d1c910@a3dc51bc10a195d1c910a1f7b56868733bcecf5fa6529b093367801a36c81d3b": {
-      "firstSix": "The results regarding adverse events were",
-      "locator": "section: RESULTS",
-      "sha256": "5be000b415ce3f76e17ad6cf4e9a1502d02bd4c229df6516aaffd102fd81201a",
-      "source": "guidelines/PubMed-40960253-Luciano-2025-NEJM-PENS-shunting-iNPH-RCT-abstract.txt"
-    },
     "study/57s/sentence/bb2220d61cd67d181e24@bb2220d61cd67d181e246abe8a1cccf86a47f0ea6f04181e1ad95bb94555cb70": {
       "source": "guidelines/FDA-label-Aricept-donepezil-Eisai-2021-openFDA.json",
       "locator": "section: indications_and_usage",
       "firstSix": "Efficacy has been demonstrated in patients",
       "sha256": "3d91336a8d0f19beb64e9e95b955704a8bd52b254650d01cf259c943d35c276a"
-    },
-    "study/57s/sentence/e33a575af55beb5edbd9@e33a575af55beb5edbd9705eee2bc24a15a1a1076da4aeb1dbb8008d111f5198": {
-      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
-      "locator": "section: Abstract",
-      "firstSix": "Progression of the neuropathologic burden leads",
-      "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9"
     },
     "study/58s/row/961f3edd3dbbcee9829f@12db53e379dd684da3740c58af2a807697b16d645f62a8545bb7343ce532e90a": {
       "firstSix": "Lorazepam starting dose 0.5 1.0 mg",
@@ -137380,30 +137242,6 @@
       "sha256": "5658c2d2bdaf1a8e8ed9b60d6532e5f9de94bc58aef6097e902238eca701da39",
       "source": "Hazzard 8e"
     },
-    "study/68s/sentence/1ce53bd5b60eb26d5cf7@1ce53bd5b60eb26d5cf74bec35dc4d8eb9d6a524e2a0f77ad5ac25b9df5a455c": {
-      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
-      "locator": "section: 1.4.10",
-      "firstSix": "Explain to the person that these",
-      "sha256": "c9c5bf6d31a2a987ffbe9634fdb011d8c164a12f523d4f44aa0037e936584a6f"
-    },
-    "study/68s/sentence/2057266763dd055bebe2@2057266763dd055bebe2bd287df3bd010d028a02e5936cba130aaf7294ebb9ee": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 5",
-      "firstSix": "Avoid exceptions are when transitioning from",
-      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
-    },
-    "study/68s/sentence/2f8d42afb6d7bc18ec5d@2f8d42afb6d7bc18ec5dd56571698919cf87490681c319ddf11b1fad73c3346e": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 4",
-      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
-      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
-    },
-    "study/68s/sentence/57cf1ba15852e3926818@57cf1ba15852e3926818ab6d9f874b102cd088e83fda93627e8f2c0f90d10f81": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Conditional Low In people with knee",
-      "sha256": "03367f44280e000d18315a5fa11903b825f68b9b0c3beb3b19d3f40128d47aa1"
-    },
     "study/68s/sentence/61814f1d1fd5875e142d@61814f1d1fd5875e142d282ff9797507545bbeefe71b0d8a371b6379894d7498": {
       "firstSix": "ה חשון תש פ 03 נובמבר2019",
       "locator": "PDF p. 1",
@@ -137416,41 +137254,17 @@
       "sha256": "53035169d25dbef1a69564cd18d4e5c794e06eb24f35888bc9b6c42bff606f3a",
       "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf"
     },
-    "study/68s/sentence/8dc6d47fad51dd87f6ce@8dc6d47fad51dd87f6cefe64de5e3e830cf93b2c9098f567c04f6a459d508aed": {
-      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
-      "locator": "PDF p. 2",
-      "firstSix": "Conditional Low Pharmacologic Approaches In people",
-      "sha256": "4bcbbf629c52bcea7a439129603ea12d6b0354260282c74cdfde531e4b4894c3"
-    },
     "study/68s/sentence/a29b253166d6fb02f8b9@a29b253166d6fb02f8b90d13a45a70e74b439d07ebc0f4039c13812c72850a76": {
       "firstSix": "1 Patients considered opioid-tolerant are those",
       "locator": "section: results[0].indications_and_usage",
       "sha256": "abbf889eb2eb190292e6e1828dfa521be8b3339863142c4999a5608b4a601b09",
       "source": "guidelines/FDA-label-fentanyl-transdermal-system-Mylan-2025-openFDA.json"
     },
-    "study/68s/sentence/b76d636d4e4ac15de75c@b76d636d4e4ac15de75ce6d1cfe066f2c1760091d04258268c91ba800888dbf8": {
-      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "Nerve root block injection Percutaneous dorsal",
-      "sha256": "83aa3eb968fd201218e11114ed8da18373d7008c81f78a874755897192f00113"
-    },
     "study/68s/sentence/d229d17cddbf01e8be8f@d229d17cddbf01e8be8f06c60e2167a0235f6f927e2d7b8b3faa356ab1207144": {
       "firstSix": "Individuals with persistent pain are five",
       "locator": "PDF p. 1",
       "sha256": "893547a6283b3bd8a7c18b5a450b76cceb85f6515933497f3bcefc36afe88fc1",
       "source": "hams/Hams8e-ch32-Persistent-Pain.pdf"
-    },
-    "study/68s/sentence/d3fb283416c2a079aee2@d3fb283416c2a079aee2051db5fcd512563717cd1d2073246d96cff781ef91b5": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 3",
-      "firstSix": "If one of the drugs must",
-      "sha256": "88f50ce7238078f8e7687ceb746e64f2754bc9eee96d046771d4ebac6696097b"
-    },
-    "study/68s/sentence/fa9184212c7db35aa42e@fa9184212c7db35aa42eb327f09128fda112cf14a4f6d5681813dfe852f78b72": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
-      "sha256": "61ac11295b47fe7048e0b6ce81e8c042ece417ace9618f6a112f18205e79a432"
     },
     "study/69s/row/1237707ce4d90e7e5a8c@367c49109642226986a0042b7576b5ea4f0f323a724da96c312e4f09cccf9e04": {
       "firstSix": "Early studies of oral sustainedrelease morphine",
@@ -138100,12 +137914,6 @@
       "sha256": "ab59c597f5a808fafe67fa1fb28458308a3433b46a02222aec913fac36d65070",
       "source": "Hazzard 8e"
     },
-    "study/76s/sentence/0163799fc36749bb4fb3@0163799fc36749bb4fb3f6203599b734d8f3fe78b1f3c97da2a71676065420b4": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
-      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212"
-    },
     "study/76s/sentence/17c85550a1c394965d27@7fce4990286132baa64edb6758ba1d0fbaa9c73c1e53fa2972c183fb22db29f1": {
       "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
       "locator": "PDF p. 65",
@@ -138118,12 +137926,6 @@
       "sha256": "68f12a49dcade1c2602849d8c93370d4d8cfe3721d945d888b08ed667a844597",
       "source": "Hazzard 8e"
     },
-    "study/76s/sentence/2f2d9672f0ae281191b7@2f2d9672f0ae281191b706c230a69b792139a27365cc0085d7e0e0a905577c67": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
-      "locator": "PDF p. 23",
-      "firstSix": "aFull blood count kidney function electrolytes",
-      "sha256": "1196f855d5baa526b184ac7a9d2f324008aea30294fb4eb01d28215e11a361cd"
-    },
     "study/76s/sentence/4019e9d80a7276a6760d@4019e9d80a7276a6760de70c342e84dd54a18f29067b65538f3d7f388a9789e4": {
       "firstSix": "After a median follow-up of 30",
       "locator": "p. 1177",
@@ -138135,12 +137937,6 @@
       "locator": "p. 1178",
       "sha256": "73074994a263314e275dba5e5cf587e06e9925b74c32fa2df87fc1c89f7266dd",
       "source": "Hazzard 8e"
-    },
-    "study/76s/sentence/5622dabf53794ff362f3@5622dabf53794ff362f330639698f04d7cb09b615df459aa2e3f164f83b77eb0": {
-      "source": "guidelines/PMC5734941-ESC-HFA-acute-heart-failure-organ-dysfunction.xml",
-      "locator": "section: Biomarkers",
-      "firstSix": "Natriuretic peptides are recommended for measurement",
-      "sha256": "ae4514b6cbfd62f5bcdff760009d4082f3d7b4845cde6e5de4127d0852a9f811"
     },
     "study/76s/sentence/68d878287390ab630266@68d878287390ab630266bc8e8168cbc5d176d13bf8342c49eb9a044d77198ed6": {
       "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
@@ -138160,23 +137956,11 @@
       "firstSix": "As noted previously additional study is",
       "sha256": "6709d6df55e5737aa6d3c71f07943867ee5d9557906a1e7d1439ff9c1b49ff07"
     },
-    "study/76s/sentence/a8b859b838c02b5ac00e@a8b859b838c02b5ac00e1695e8386207957b6156cd9785d3e797bd414daa80ce": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
-      "locator": "PDF p. 37",
-      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
-      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212"
-    },
     "study/76s/sentence/e45642a9dec80a1dfc31@e45642a9dec80a1dfc317e7ad4b4a3fd9b654a44471092bfb1956aae340cf02d": {
       "source": "guidelines/PubMed-36400089-Loeb-2022-IVVE-influenza-vaccine-HF-abstract.txt",
       "locator": "section: FINDINGS",
       "firstSix": "In a prespecified analysis in which",
       "sha256": "0de876e52305ab2680fe3f053ee84208eddf569d8564d5fba494bbd419cfb505"
-    },
-    "study/76s/sentence/ec0c2f98f93962d16e49@ec0c2f98f93962d16e4958708c247211804b42b72e67a4bff1d2f3b780fa0286": {
-      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
-      "locator": "PDF p. 77",
-      "firstSix": "In patients with CA and AF",
-      "sha256": "a07969e1c189a283a8f9eb4f7a2e52965504331e906144729bdaabaac6616878"
     },
     "study/76s/sentence/f109c90d923e3f5ae32b@f109c90d923e3f5ae32b5ba2853870e538b2a867f97e45877e3e2af536fad09f": {
       "source": "guidelines/PubMed-39819096-SPRINT-MIND-2025-Neurology-extended-followup-and-36223105-Jaeger-2022-JAMACardiol-SPRINT-longer-term-mortality-abstracts.txt",
@@ -138190,11 +137974,113 @@
       "sha256": "5c8aa896b1d0f375e26b4c0f488247983fba773ef6a662ec93d220d00a4accc8",
       "source": "Hazzard 8e"
     },
-    "study/76s/sentence/fc05e98d21479b2179d9@fc05e98d21479b2179d9c31fd3b83b8456e301a62690fbbf6eb991296b5e6177": {
+    "study/76s/sentence/0696a24eb71864f30da9@0696a24eb71864f30da9c0af882fbdfd85fd4c3390c74b5fb02d32df0a9884fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1188",
+      "firstSix": "SGLT2 inhibitors can be considered to",
+      "sha256": "4441065f49b643661086075b94f287ee188092d579edfed61c3464fb89e1ab19"
+    },
+    "study/76s/sentence/07cdb7fbad1c659acd15@07cdb7fbad1c659acd15c0078956a966bf135ac6cf105bf264339a40fbead478": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "cThe currently recommended non-age-adjusted natriuretic peptide",
+      "sha256": "3d1ffd768157202792f92055620112823e2b9a8cda7ba9a5870d61a5da714050"
+    },
+    "study/76s/sentence/1e9504d25c2467a407f6@1e9504d25c2467a407f6d22056a5c4fc8eb23354004fcfda71ec7170d87d49c8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "These agents are contraindicated in patients",
+      "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
+    },
+    "study/76s/sentence/2a0e630374cf3201a384@2a0e630374cf3201a384d995e10dbefab2b78292258db15e52468924d1c4fa9a": {
       "source": "guidelines/PMC12450762-ESC-HFA-age-adjusted-natriuretic-peptide-thresholds.xml",
-      "locator": "section: Introduction",
-      "firstSix": "In 2023 the ESC Heart Failure",
-      "sha256": "298c88b06f34e3b0cae1edb5c86b07f7e3b2371d1b10be04d0a0e9232f9e7c84"
+      "locator": "section: Abstract",
+      "firstSix": "NT proBNP test performance at ESC",
+      "sha256": "6eccc87cb2131f0dd8468f4d7387a7faacff62856844cc350d749e539a7b88b2"
+    },
+    "study/76s/sentence/2f3e6d10599f87959294@c2e271a598f8268eb067224031e287553350a13bb5661a42c8afbd7ad590b80e": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "In patients with HFrEF and NYHA",
+      "sha256": "bdb67be1ed4dec7bceb5687f5163d0eca2e39a3b4ff31d849d36b890be22a378"
+    },
+    "study/76s/sentence/62bdcdb5ef2434dbc5db@62bdcdb5ef2434dbc5db051019cbd88986f771d9395c50f098d275b4f4c6c4ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "Older patients are at increased risk",
+      "sha256": "ee07765486fe1830ba3d95bd59c12c2d344f2713793916e6188d405e25050af8"
+    },
+    "study/76s/sentence/6324e61317feb9a52314@6324e61317feb9a52314760924c01dad566257c76b8c4cfc87903e376c637735": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 77",
+      "firstSix": "In patients with CA and AF",
+      "sha256": "a07969e1c189a283a8f9eb4f7a2e52965504331e906144729bdaabaac6616878"
+    },
+    "study/76s/sentence/66940b3c77190e45a5aa@66940b3c77190e45a5aae77a8a1e3298341b73eaee668ada64ef3ba23230d032": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "aFull blood count kidney function electrolytes",
+      "sha256": "1196f855d5baa526b184ac7a9d2f324008aea30294fb4eb01d28215e11a361cd"
+    },
+    "study/76s/sentence/73bef37f2b294b970c0d@73bef37f2b294b970c0d0e16ab9b3295349f37a35d848b4f1f212b693850e0a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1181",
+      "firstSix": "These agents are contraindicated in patients",
+      "sha256": "194b818f6cd9c6ece1688dd1b9462f626fbd9660c2150b25526b379349f70ca1"
+    },
+    "study/76s/sentence/7d563eb3b91a9d26a1c8@7d563eb3b91a9d26a1c871860af853e646a2d83fa726fb4901467d6c9f246dc6": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 37",
+      "firstSix": "Recommendation Table 5 Recommendations for pharmacological",
+      "sha256": "b6421d215a9555ec1f2a9fb5e364a08fa6a3fe5b0fd45eef32edbe9499c98212"
+    },
+    "study/76s/sentence/8d7fd001f9bd41cc3942@8d7fd001f9bd41cc3942a1e8802842173c10901b2cada3dc20897ca6eee549b2": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 11",
+      "firstSix": "IIb C Continued Table 4 New",
+      "sha256": "fe3407f15a40a823c3a515ed35ea549b48394deb32d2b30315866a0c5826e66c"
+    },
+    "study/76s/sentence/925e7b49f04fd9126d5e@925e7b49f04fd9126d5e04d38db072ebff0d8b7a00b889ee0507af11ec0326cb": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.3 SGLT2i initiation or",
+      "sha256": "47a43bcba329369989025406360f1a24b5015b3653c9f64d31e667ac95d49569"
+    },
+    "study/76s/sentence/ba37f4c5b219ab48d10d@ba37f4c5b219ab48d10debd04e3e5a90e0e4995ec94219c8b30543073b55a957": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 67",
+      "firstSix": "A TSAT 20 has higher sensitivity",
+      "sha256": "5753645715fe9712ec8f9a0fdf662df7c56531b9e9feef19dc170532474cc6d0"
+    },
+    "study/76s/sentence/ce4fbde4c545b382c64b@ce4fbde4c545b382c64b9040e3166e6f64698dece131b242cab4fd02bb0fb71f": {
+      "source": "guidelines/PubMed-35381194-Ezekowitz-2022-SODIUM-HF-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Patients were randomly assigned 1 1",
+      "sha256": "f3e03c5edc7ade1ce220f3e9090816c32c7301406e3a3517b7e65eadf9914eaf"
+    },
+    "study/76s/sentence/d0dd90cb115fd7cf26b3@d0dd90cb115fd7cf26b34d39ee59d5b3fdef0fbeebaa72abf1c9f122c2ad8a9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1175",
+      "firstSix": "Based on the results of echocardiography",
+      "sha256": "dd58cbcef1707ec3ab23a0ce00c73471e6c646c759658936dff683129e51f095"
+    },
+    "study/76s/sentence/d4d3ae57b9130ae6eb08@618f9cc3f4580b3240c8a493c5f8f3190400badfc06b21a1db56bcd456d0e19f": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 44",
+      "firstSix": "Practice Point 3.7.1 Once an SGLT2i",
+      "sha256": "7c5b06e5a7fb50a19a3549c702f600a4600f45e1e40c233a52e99fb6dec6d3c9"
+    },
+    "study/76s/sentence/eaed26f3786515f95aa1@eaed26f3786515f95aa1f9e0dd4e3a5d55e78c8922a9aeae43ca2f026758c2ca": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "I B Treatment with a TTR",
+      "sha256": "9c5a8f5973f02a7bfa223a61e66a341fae9fd732351bf6d387e20650be1489cc"
+    },
+    "study/76s/sentence/f17b73023a8da9682aee@d6a587536b9f71546dafad420cedbb2acbbb8d2eb23d53fc3dc3d8dcc908fd8f": {
+      "source": "guidelines/ESC-ehag100-EurHeartJ.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "IIb C Non-cardiovascular comorbidities Section 10",
+      "sha256": "19084a226af99dfccecc0a756586d19c0ed9a2abbd1355e906ed8fa4a1283698"
     },
     "study/77s/row/2f940ea1a16c133049c5@0d052731f5111308afc5c26466838cfd2a5b8b8376768b56cbac85b13224c0f5": {
       "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
@@ -177207,6 +177093,72 @@
       "firstSix": "However the differential diagnosis is wide",
       "sha256": "f6dbc35919d89c8e5749215d801ad2765be5a47d0e5deb93f419cd433e8801e5"
     },
+    "study/49s/row/14228e8a984705c54252@14228e8a984705c542529f32e9184a9cd109cc563aef84bd252e82169345ef41": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "3.3.1 Protein intake Recommendation 3.3.1.1 We",
+      "sha256": "66e247e50f77cf9092a44b8d13542fc488ee6b6c577c1dc39f446524abf13a81"
+    },
+    "study/49s/row/26fb4d639bc26968854b@26fb4d639bc26968854b0207f11594a1d2f0467944e70aecbad19ca3ee430c04": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "study/49s/sentence/125ead2e7f7493e50fdd@125ead2e7f7493e50fdd1180c588c9535dbd44a89b293477b2cccbfb116ab3ff": {
+      "source": "Harrison 22e",
+      "locator": "p. 3117",
+      "firstSix": "In systematic reviews of randomized controlled",
+      "sha256": "91fb92691a8171360a36265d827aab141e8681e4b8ac0ef37881feaf5fbfed31"
+    },
+    "study/49s/sentence/1827e1df587ebbf96f9e@1827e1df587ebbf96f9e5753063e6e7cc8063601b5b08979d90bc6e362f4db86": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
+    "study/49s/sentence/27521bd0561da9a53317@27521bd0561da9a53317ef029d85aff85236607bc4a5a6dbfe499c63b18fe6e7": {
+      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "A key finding of the Delphi",
+      "sha256": "5bb93aa2fe1da6c06c54896f1c82cd811c00ba7bbfb02d0b63359253723609a7"
+    },
+    "study/49s/sentence/297d1ae93c0e333b31f0@297d1ae93c0e333b31f03546a9956a3147a9aeaee7c84e79ea9d636ada8af9ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 732",
+      "firstSix": "However this definition still requires impairments",
+      "sha256": "09f2d65c398375431b5607b02813fdba105e379f11b983db517fc6770c16d65f"
+    },
+    "study/49s/sentence/31a8ca0f33612a0f720b@31a8ca0f33612a0f720b588f1e6dd4c8d6b58569ae4afce78b84a1e8c899bb0e": {
+      "source": "guidelines/PubMed-35227529-Donini-2022-ESPEN-EASO-sarcopenic-obesity-definition-abstract.txt",
+      "locator": "section: AIMS AND METHODS",
+      "firstSix": "Diagnostic procedures should initially include assessment",
+      "sha256": "dfb3a8bacb46bbd68449a8022af7553113e0dae0a1eb05b844c64a6d23ec7c87"
+    },
+    "study/49s/sentence/85f4f166d099482b7df0@85f4f166d099482b7df0f8c33eda9aea8e5cb43b80e5774bf86af24f0b661504": {
+      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Discussion",
+      "firstSix": "This conceptual definition of sarcopenia will",
+      "sha256": "f3e007c6e7d7e5fb256722a66ce961f43491450f1722b931eaf7c6b929f28301"
+    },
+    "study/49s/sentence/8c131f704602bbb98181@8c131f704602bbb98181892a3c40d1af8ba091e5db1f3d14d9072673e0b4a2f4": {
+      "source": "guidelines/PMC10960072-Kirk-2024-GLIS-sarcopenia-conceptual-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "A key finding of the Delphi",
+      "sha256": "5bb93aa2fe1da6c06c54896f1c82cd811c00ba7bbfb02d0b63359253723609a7"
+    },
+    "study/49s/sentence/d95babf1ec1e7f8c88bf@d95babf1ec1e7f8c88bf0d7f0d8e16afa9af7d6563247b63227a405d9745d710": {
+      "source": "guidelines/PMC12280515-Dent-2018-ICFSR-sarcopenia-guidelines-fulltext.xml",
+      "locator": "section: Recommendation 1: Screening",
+      "firstSix": "Older adults aged 65 years and",
+      "sha256": "4a16d41b7131741d63ca38ab088bb944cf5aaeafcd3c25379ace4d7bb86b3d82"
+    },
+    "study/49s/sentence/dc65bb3ae8d40455c7ba@db752f446049db042bfcf7785ddc7467bf24295c74b7df9186b730cb0b7d98a2": {
+      "source": "guidelines/PMC6322506-EWGSOP2-2019-sarcopenia-definition-AgeAgeing-fulltext.xml",
+      "locator": "section: Defining cut-off points for sarcopenia tests",
+      "firstSix": "Table 3.EWGSOP2 sarcopenia cut-off pointsTestCut-off points",
+      "sha256": "bdc4bcbd27e4562702cc5508b88c6f112dc9e576c37e3ef26e8f704d822115f6"
+    },
     "flashcard/ch104-vaccination-record@205eba9a4c17a5b4a9548034a0fd27b86c85cf65792c6436dff8ebae8aab06c7": {
       "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
       "locator": "PDF p. 8",
@@ -186099,6 +186051,108 @@
       "firstSix": "While periodontal healing after surgery tends",
       "sha256": "1ccc1ab5f4daa89ae5a523112d6e4deecccd108d89d528d2f31380f68a563816"
     },
+    "study/32s/row/acc3d0ac0b3d65841b3f@acc3d0ac0b3d65841b3fa42759aa514cc541fce20412f4fa13453990dd21cca2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 457",
+      "firstSix": "Several antimicrobial and anticollagenase drugs have",
+      "sha256": "37d346484f80778d7ac8e39e2d1af3ab487dd0f6da80060174d7840772dbff1c"
+    },
+    "study/32s/sentence/0d07519b3f3ed6c32b49@0d07519b3f3ed6c32b49d02186ccf5c8585c088c5329c7e914f3d505c0c63b21": {
+      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "Alternatives for mild disease include nystatin",
+      "sha256": "4f3fc0d27e2f3e5f45d8756b182379649b7940b67c6914f6e586fcfe512aa56f"
+    },
+    "study/32s/sentence/12c6837509612ff81714@12c6837509612ff817146d9a340679b4efa348e6fd1b8c68d7e60828f66086fb": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Recommendation Table 1 Recommendations for antibiotic",
+      "sha256": "70a67cb052ab0f722d783428208b32bfaeeb36bd2257bdc4cf7252e31316c60e"
+    },
+    "study/32s/sentence/1f0c5a8bac8662c61bb4@1f0c5a8bac8662c61bb4b869d079a86ac240e15a97c17e5d9bdf2f9fc46f944f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 457",
+      "firstSix": "Several antimicrobial and anticollagenase drugs have",
+      "sha256": "37d346484f80778d7ac8e39e2d1af3ab487dd0f6da80060174d7840772dbff1c"
+    },
+    "study/32s/sentence/29541cea8c801309724f@29541cea8c801309724f29f9d5e36b2510425ee074a3028a3c74a1ae2a37a362": {
+      "source": "guidelines/FDA-label-Salagen-pilocarpine-tablets-Advanz-2024-openFDA.json",
+      "locator": "section: warnings",
+      "firstSix": "Pilocarpine should be administered with caution",
+      "sha256": "3db3608d9e9df7516ea99e9daea0dca22ab7a83e8b0a2f70f85e318ac8768d09"
+    },
+    "study/32s/sentence/32d7e162b6114f564a9f@32d7e162b6114f564a9ff6636a00a7dc6e311ef5a2181fc1e11d4418de8c1641": {
+      "source": "guidelines/PubMed-31329513-Yarom-2019-MASCC-ISOO-ASCO-MRONJ-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "Currently MRONJ is defined by 1",
+      "sha256": "b58f6a50d4999c59e93bab8876f80090cc87775d92d89b81d230363b5088008a"
+    },
+    "study/32s/sentence/34bfe1e66b48189ea34f@34bfe1e66b48189ea34f586c85c3b390c16aef80f1582aa9c8c3bfa2a0efcc88": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "The risk of adverse fatal/non-fatal events",
+      "sha256": "b4f615d6135245a1382f377b34498895be398a77fece8b7847a876e5d23e0623"
+    },
+    "study/32s/sentence/35a537ef9bb9af67c535@35a537ef9bb9af67c535163d6721aa96f83ac06643c9bcf3c4f149763e52eb64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 464",
+      "firstSix": "Premedication is often considered for patients",
+      "sha256": "c6243fb3ed74dc0f8327854392032fca30f1d06591ad6a559061f6272120acf5"
+    },
+    "study/32s/sentence/417751741c9405e3e326@417751741c9405e3e326f42b0526be155ed28a15683ea03dc17aaa05444fceaf": {
+      "source": "guidelines/PMC12013823-BSR-2025-Sjogren-disease-guideline-fulltext.xml",
+      "locator": "section: 9a. In people with SD who have sicca (dryness) symptoms, what is the most clinically effective stimulatory treatment?",
+      "firstSix": "RecommendationConsider a trial of pilocarpine 5",
+      "sha256": "fcc87fa50da2909081598970958fa2a52513e3f6ef874511291b7205aaf3480b"
+    },
+    "study/32s/sentence/6ed4a8b7bf373abbdfe1@6ed4a8b7bf373abbdfe153275803c7cc0199516395dcf3b81c05e6373c29e52d": {
+      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "For moderate to severe disease oral",
+      "sha256": "cfdfb8329b32f0b764157bac6b996931401a1c3c475557cd5e8b5681d731cddd"
+    },
+    "study/32s/sentence/7f9eb28192a99b63961a@7f9eb28192a99b63961a4c1eb47bb50da1fbf45ed003dc782ffd3b3bd99eb23c": {
+      "source": "guidelines/ESC-2023-IE-endocarditis-guideline.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Table 6 Prophylactic antibiotic regime for",
+      "sha256": "b2768d67828736ecd460c3cf4c6d264196464be85fbba395272f5dae0f56903b"
+    },
+    "study/32s/sentence/807d42191d9f69601f05@807d42191d9f69601f0585b0730da457d0f66157d9d24197492782759c31bc58": {
+      "source": "guidelines/PubMed-31329513-Yarom-2019-MASCC-ISOO-ASCO-MRONJ-guideline-abstract.txt",
+      "locator": "section: RECOMMENDATIONS",
+      "firstSix": "In patients who initiate a BMA",
+      "sha256": "61f917376a0c759b04db23454d080a9516dda974571c3429b559e0ee7038eddb"
+    },
+    "study/32s/sentence/8c22040c289c6447cd9b@8c22040c289c6447cd9beb2d84cc5a28a49212f604a06464b76dd93a2ea519ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 3304",
+      "firstSix": "MRONJ is more common among cancer",
+      "sha256": "ef77ae31a27f6872c5080f4570dc086e762be1ac3ac59a165d1ea7b77685ede5"
+    },
+    "study/32s/sentence/b0dd3ac8c435d47aa717@b0dd3ac8c435d47aa71722a36d35fc62722a876e463f118526399076f1bdd873": {
+      "source": "guidelines/IDSA-2016-candidiasis-guideline-Pappas-idsociety-fulltext.html",
+      "locator": "section: Recommendations (Abridged)",
+      "firstSix": "For mild disease clotrimazole troches 10",
+      "sha256": "94635e22e81807ea07d1843fadcf669100aedb534f5f5e8dc730801625afe9cf"
+    },
+    "study/32s/sentence/cbdff7ca4adeaf131082@cbdff7ca4adeaf131082a93a7b093577277cbef686b6f9cc6442d7884afa9f1f": {
+      "source": "guidelines/PMC12013823-BSR-2025-Sjogren-disease-guideline-fulltext.xml",
+      "locator": "section: Key questions identified in the scope",
+      "firstSix": "In light of this none of",
+      "sha256": "3d9606ce03aa02740e4be40dc9cd651ae8f9411d0bb0ff6323500174e2e3ba3c"
+    },
+    "study/32s/sentence/f04afadaa122e3960de7@f04afadaa122e3960de72010838827f650262d6d86c176bff8904db7d32ffcaa": {
+      "source": "guidelines/FDA-label-Salagen-pilocarpine-tablets-Advanz-2024-openFDA.json",
+      "locator": "section: contraindications",
+      "firstSix": "CONTRAINDICATIONS SALAGEN Tablets are contraindicated in",
+      "sha256": "86ed65dc1436543163f46a5f4e9e5f7cb80fd5b6ddf4d312bcabf7b36452585c"
+    },
+    "study/32s/sentence/fdb228d174d413a5b9fa@fdb228d174d413a5b9faef7683f7ce3e1aacc1b788d3c459f867b5ab6b22e7a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "Overall a professional dental checkup should",
+      "sha256": "ab2d1ef088ca97c652693071b31857eeb179d927040b80464bbe73c0862051c4"
+    },
     "study/86s/sentence/ad0eb12d68fb6c00d4fe@ad0eb12d68fb6c00d4fee370e0cedeeb19a24360978a57b4b62789075904a636": {
       "source": "Hazzard 8e",
       "locator": "p. 1341",
@@ -186206,6 +186260,102 @@
       "locator": "p. 1664",
       "firstSix": "For example if a patient has",
       "sha256": "c477790d1c83c75bf7d244a127fdf65b8d9f890c3ffb8423051d42736ce1e35a"
+    },
+    "study/103s/sentence/083783a04076af521edb@083783a04076af521edb6e899a56965957827329fae10e80672ef65949439389": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "Begin treatment at 30 mg once",
+      "sha256": "dd3bfbd20862e177e00037b3f21c15cc9988819c3597bf78af39c49c21f46f58"
+    },
+    "study/103s/sentence/0a22eb744fc6296d3769@0a22eb744fc6296d3769a73500c876e926a73a098c7a8866313bde796015ef8c": {
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "NEURONTIN Dosage Based on Renal Function",
+      "sha256": "4c1872e62c62fd9d14b43d80f4c67b7b61903e3eef63743331d6dd806c026628"
+    },
+    "study/103s/sentence/34e006f486dd5e7e674b@34e006f486dd5e7e674b90929c1c694d000bccf2856ce956623514a55d07f7eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1653",
+      "firstSix": "Max dose 1800 mg daily 150",
+      "sha256": "d42d74b82d869f530e794debe84016bcd4fe187bd1b51c491ffce0f0e71082cd"
+    },
+    "study/103s/sentence/41a49123702c7ea4422e@41a49123702c7ea4422eddebf07af17fbf8bbb913093bd610cfeff56fac7466f": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid exceptions are when transitioning from",
+      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
+    },
+    "study/103s/sentence/485c49016a252252d275@485c49016a252252d275f6aeb16e566cab9fb43c057c06d2774bd1031ca51ce6": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/103s/sentence/5dfc50acbf19ac29c13c@5dfc50acbf19ac29c13c74228ae6fdf34ab22e1c9e993293c729007690c70493": {
+      "source": "guidelines/PubMed-27377815-Macfarlane-2017-EULAR-revised-fibromyalgia-recommendations-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "In case of non-response further therapies",
+      "sha256": "3d987c2f2e38a23efde6f7b2851ecfc2831ee668208c6404d55d11170dec75d2"
+    },
+    "study/103s/sentence/61717aceb6f073add729@61717aceb6f073add7295f51acf2ed3ac4c4d4c9837d261d7008437b28ed06f1": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/103s/sentence/668a11a78a5f09367109@668a11a78a5f0936710948927ab4bcd93f652bdd6422e6b6af962c3c6d1dae13": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dosage Modification in Geriatric Patients Do",
+      "sha256": "6116ce03c9420676408aed34cbd1b6fcb0f96e0496d6fe6f0424eb6cefe45e86"
+    },
+    "study/103s/sentence/66af277d0f9af251ebe4@66af277d0f9af251ebe43fb2b137e4f4558fcc9fbb8b3eccfb596e8330cb742e": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Avoid Moderate Strong Skeletal muscle relaxants",
+      "sha256": "61ac11295b47fe7048e0b6ce81e8c042ece417ace9618f6a112f18205e79a432"
+    },
+    "study/103s/sentence/6a203011297ae96259f2@6a203011297ae96259f2d374e47a7aaf6ffc5b1522bb82f412354ef92104b13e": {
+      "source": "guidelines/MHRA-DSU-2011-citalopram-escitalopram-QT-prolongation.html",
+      "locator": "section: Use with drugs that increase escitalopram and citalopram levels",
+      "firstSix": "Advice for healthcare professionals Maximum daily",
+      "sha256": "77aaacd08278fe79000064327598861dc9002a281e64297948081c8a2f89b110"
+    },
+    "study/103s/sentence/7d1a708577720321065a@7d1a708577720321065ab25dc39f46e0c85751a96347ef88a67c6444efff8b33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1649",
+      "firstSix": "Sleep hygiene education may be helpful",
+      "sha256": "7a930cc8dd5013f18d272ea279a10a51108c5815e29d92c5b928632c81a12df4"
+    },
+    "study/103s/sentence/90303116f4ff6f283426@90303116f4ff6f283426e13b6cfcc80cda2b4f216c0cebcc2abe5d97533da72a": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e"
+    },
+    "study/103s/sentence/ad35a437af0d0661f065@ad35a437af0d0661f0652ef30c5be7578f708d358a3c6279bb20ef601aafc8b5": {
+      "source": "guidelines/FDA-label-cyclobenzaprine-tablets-TruPharma-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Use of cyclobenzaprine hydrochloride tablets for",
+      "sha256": "66db3cb0fd609536c139ac794535d4287f2ea2a5cb3b8035a9564309d91afe9e"
+    },
+    "study/103s/sentence/ba2edacf3e1a1adf6fb1@ba2edacf3e1a1adf6fb1790c5f481081a4c5222bd1702e9858cf4a3c7a434c61": {
+      "source": "guidelines/FDA-label-Lyrica-pregabalin-Viatris-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dose Regimen Greater than or equal",
+      "sha256": "8d0fbccf8703807f2e305f27c2a0fca7ddaf5a89870679a9b548f0fd8eb73b18"
+    },
+    "study/103s/sentence/cd2d38bda460527e3f69@cd2d38bda460527e3f6954375cc6bd301070963ad11f2b9dae4889e85bcdafb2": {
+      "source": "guidelines/FDA-label-Savella-milnacipran-Allergan-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "For patients with severe renal impairment",
+      "sha256": "e2c5de2c7fbda66e467c3562ba948c9e27af1356a982bdc88cdd125904753b9a"
+    },
+    "study/103s/sentence/f821a2e2a95408354648@f821a2e2a954083546486ff438dd71f4c2550f8bb9884a6936773a70f51b309d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
     },
     "study/93s/sentence/bc16f72b49cc5f55557c@bc16f72b49cc5f55557c1e9c70a9ad61925143acb0fdb3e1999ac9330b3e78a3": {
       "source": "Hazzard 8e",
@@ -219565,6 +219715,96 @@
       "firstSix": "In some studies orthostatic dizziness has",
       "sha256": "16e79c3727593582a98850788190f22c6d81c438e2cd1f2a390eb9cb1601d669"
     },
+    "study/45s/sentence/1de45cc86fa1a95cd739@1de45cc86fa1a95cd739c60ce7fd91c89194f8e0179ce8005b99eaf63a013328": {
+      "source": "Hazzard 8e",
+      "locator": "p. 670",
+      "firstSix": "Episodic dizziness less than 1 minute",
+      "sha256": "2c58ed2d27d6ec53b72588802ae95543de0e6f0c2a4ac85e5fe6bfd2a3def9c1"
+    },
+    "study/45s/sentence/1f099e76182bfdd2d548@1f099e76182bfdd2d5483d15b0dad543b6bd0aa257a95bd30e135688ef895a4a": {
+      "source": "Harrison 22e",
+      "locator": "p. 165",
+      "firstSix": "Treatment approaches for PPPD include pharmacological",
+      "sha256": "2f467156acfec7bb539125e125f49b08eb18132ce4bebf6d1c01ed9482047b51"
+    },
+    "study/45s/sentence/25da9e00c588246d9ca6@25da9e00c588246d9ca6e9675881db4f8b08701c884c154c62dadae2907ee942": {
+      "source": "Harrison 22e",
+      "locator": "p. 162",
+      "firstSix": "Attacks of vestibular migraine and Méniere's",
+      "sha256": "7770a52b3cf78eb1677e5bf7c4dbeaa28a5c579b4f1e131ce7f2b0c2b8e3a6dd"
+    },
+    "study/45s/sentence/284e1171d8190e2a53e6@284e1171d8190e2a53e6bddb7ef7602e60a2b3df162ae2e81038a6c6904b6d1e": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Of these only losartan reduces nighttime",
+      "sha256": "0b33b9cfa7798583e49be7ce107c098973dfcf6912540b5a39004d71375ab382"
+    },
+    "study/45s/sentence/2c2888effb8bfe6c9a58@2c2888effb8bfe6c9a58fd123dfb6cb8f2d73463aadf255094e490f6260c6b18": {
+      "source": "guidelines/PMC11067441-AHA-2024-orthostatic-hypotension-supine-hypertension-fulltext.xml",
+      "locator": "section: PRACTICAL STEPS TO MANAGE OH IN ADULTS WITH HYPERTENSION",
+      "firstSix": "Expanding intravascular volume is thought to",
+      "sha256": "e136192cf24363caa29e5d6713d7d1ddc989941e4a8fd8a49edaa57b0883ede8"
+    },
+    "study/45s/sentence/4793f38af03dc600343e@4793f38af03dc600343e64ceeffde257bb47684940f0ed1e44a8850d4ac09e55": {
+      "source": "hams/Hams8e-ch36-Syncope.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Fludrocortisone 0.05 to 0.2 mg once",
+      "sha256": "e8098a45af1bda36ea70502c278a5abed745da0d46763ed9f5c8685e64ce1397"
+    },
+    "study/45s/sentence/4dc11225f1224b25e50e@4dc11225f1224b25e50e78ca0a51b82ad7b839e9ca57ed611171ac5c76bf638f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "An implantable cardiac defibrillator ICD is",
+      "sha256": "3b877762d3921f73561bde941bce0397a6a14fd88c65eb8c11c1ef0b13e00cab"
+    },
+    "study/45s/sentence/99378f0108ce043ad743@99378f0108ce043ad743d6d75492bb4bf8ead5f998079bdd5809171c280110ac": {
+      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
+      "locator": "section: USA.",
+      "firstSix": "In patients with the triggered positional",
+      "sha256": "c04d7563cab238484a0ff1284fa371d6915144ab8bb98ac12beabe10afde35dd"
+    },
+    "study/45s/sentence/9a4058b152b58d204da5@9a4058b152b58d204da58eb1eebb82903fbe82577d07f61f8c62cb7606df8911": {
+      "source": "guidelines/ESC-2018-syncope-Brignole-Guidelines-fulltext.pdf",
+      "locator": "PDF p. 42",
+      "firstSix": "III C Bifascicular BBB Cardiac pacing",
+      "sha256": "419e35d962ec30140403c77673359872ed9122e7d7fc8303b3e16d7c17491f3a"
+    },
+    "study/45s/sentence/9dbbc25c1e1e8a7101ae@9dbbc25c1e1e8a7101ae2429880cffb102d8ad0c88b1389924c1ede629171503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Pharmacologic treatment for severe forms of",
+      "sha256": "d23fce90b0ab72587d861e20ed1f7327b4f4572ba3a93586cc9c956877d59e24"
+    },
+    "study/45s/sentence/b32602a49a943e7bf1bb@b32602a49a943e7bf1bbf211a06140060ca4c88936b9ca4cc87a0a40b6cc2722": {
+      "source": "guidelines/PubMed-37166022-Edlow-2023-SAEM-GRACE-3-acute-dizziness-vertigo-ED-abstract.txt",
+      "locator": "section: USA.",
+      "firstSix": "To help distinguish central from peripheral",
+      "sha256": "2f743b6c627643e0a8da1312eeb551566e7665e87ae36c77a70363762cbcf402"
+    },
+    "study/45s/sentence/c432cae583a25eb541fc@c432cae583a25eb541fc38d06f90fb46c15acae3f3123b2f10444bdb665793f5": {
+      "source": "Harrison 22e",
+      "locator": "p. 164",
+      "firstSix": "Keeping the head turned lower the",
+      "sha256": "3ee236429fca9a897a92cfcdd5e7ad6b59cf5a2fd14392289aa9733038412096"
+    },
+    "study/45s/sentence/ea7749244da107629c03@ea7749244da107629c03caa26c4a750250f05f9177d19ed1dd841c85680e88dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 676",
+      "firstSix": "The patient should be told not",
+      "sha256": "7eafde9d09cad51fefabac826627c6ebdc555e4094c105031f1fbb382b7129de"
+    },
+    "study/45s/sentence/f64501ff91680b4843f0@f64501ff91680b4843f056afe2eab5fa100422e58c13a12df936395154e024d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 675",
+      "firstSix": "Adequate hydration increasing salt intake wearing",
+      "sha256": "0f1b65a014deca052249a50c47236566b2c39ca1b0de51cbefc71e954e2a71c5"
+    },
+    "study/45s/sentence/f706c3437334c7c641f1@f706c3437334c7c641f1862966f90c8e88e93d9e86fa1f6f2b9678a78601c9a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 667",
+      "firstSix": "Noncardiac causes include respiratory causes acute",
+      "sha256": "957dcfb1fdabc3ce1df19067f5b520ba6a8a71228f6fb3234b47a99e990bef62"
+    },
     "study/52s/row/4a516e7a1b2067e6722c@039b5270fd1a6520f926aff44f58f3caff5e6a3296b8c8b36467f5d82537f41c": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 6",
@@ -249336,6 +249576,114 @@
       "locator": "p. 987",
       "firstSix": "The neuropathologic basis for nearly one-half",
       "sha256": "adb0c5b05ca2ca1319a6ac8f4cc093aaadd0a3d05f00fb569501deec4b82481d"
+    },
+    "study/57s/sentence/0294b6b7d4967381c62d@0294b6b7d4967381c62dac91198bfee42a8b3bfa8e3cb58bf1fde288fc02448f": {
+      "source": "guidelines/Livingston-2024-Lancet-dementia-commission-accepted-manuscript-UCL.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "14 risk factors account for nearly",
+      "sha256": "7feddebc49bd50996b7cb7069494846257e2f1cab35d0a913b7e4c5040c1a87f"
+    },
+    "study/57s/sentence/0ca5ba5012689d634491@0ca5ba5012689d634491ff9ea90d7ee1f60ed13c24d11a21b51639077a617c9f": {
+      "source": "Harrison 22e",
+      "locator": "p. 3489",
+      "firstSix": "Evidence supporting a potential causative effect",
+      "sha256": "b0f17e24aa2067b4243e16419caa0bc9196ecc072a037abe4f9e179542d1af49"
+    },
+    "study/57s/sentence/1306ad414f6ea1b724a1@1306ad414f6ea1b724a14ff30c1bb44d095f41894fa5adec55f8f55fc19e12b4": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Discussion",
+      "firstSix": "Previous subtyping of VCID such as",
+      "sha256": "9c6feccd56f6d6d8310b95485844a73f97e0bd6976b482d60d9cc787f1f1279e"
+    },
+    "study/57s/sentence/25aaf6c7dbfda4ac7f2b@25aaf6c7dbfda4ac7f2b80b394bf7f41695fba78894ce0f57b52a48b0373cef7": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 22",
+      "firstSix": "1.4.6 Do not offer ginseng vitamin",
+      "sha256": "5218bddb7698df9810e81fd2f5d2430a69688f3c9c2c01061251fc8fb41e239a"
+    },
+    "study/57s/sentence/3597e2dccf5568edc622@3597e2dccf5568edc6223eea28737626205594cb2bf594135532d6a1562ef40f": {
+      "source": "guidelines/PubMed-40960253-Luciano-2025-NEJM-PENS-shunting-iNPH-RCT-abstract.txt",
+      "locator": "section: CONCLUSIONS",
+      "firstSix": "Among participants with idiopathic normal-pressure hydrocephalus",
+      "sha256": "4a4a88b7cd016672fe7c053dc13b037b16532c4ecf2a0fd7704d5ea1ed85f25c"
+    },
+    "study/57s/sentence/6476273581740d314a4e@6476273581740d314a4e8353c8365d97a3b01c1f1a942a783ba549f8f645f54f": {
+      "source": "guidelines/EMA-Kisunla-product-information-2026.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "CLINICAL PARTICULARS 4.1 Therapeutic indications Donanemab",
+      "sha256": "3e22707ec2b1842f3b82ce8d8189398b3c6218ff494d0bde9c24a9192d17d0f8"
+    },
+    "study/57s/sentence/691ac4ae1b2b57717983@691ac4ae1b2b57717983940a474a8bdeeab21d60e15e291abc9213517e5d2646": {
+      "source": "Hazzard 8e",
+      "locator": "p. 876",
+      "firstSix": "Diagnosis typically involves measuring electroencephalographic changes",
+      "sha256": "57f40804d3b2817928cea57f2ef457af7d8d398bfadb7c7a9824fd22e269da0d"
+    },
+    "study/57s/sentence/7fc0d65f4dc7ebd1e9f5@7fc0d65f4dc7ebd1e9f5b646d08d1d12445a944b35eb2492597d25c4c0d3a9b5": {
+      "source": "Harrison 22e",
+      "locator": "p. 3480",
+      "firstSix": "Antiamyloid antibodies are associated with significant",
+      "sha256": "053ca26f75f5a95fe6d19e7759e49939ded9f7c3636be5721a63a990f72d8270"
+    },
+    "study/57s/sentence/88638fe8e4f7e172adbb@88638fe8e4f7e172adbbf1976b1b877b5a5282124b616ae77d35992ca7154102": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: Abstract",
+      "firstSix": "Progression of the neuropathologic burden leads",
+      "sha256": "86eb6e538ea4a0ffd2d73ed0574c5612fb16385f392d8ffd9cd5dd4e6f6b2fa9"
+    },
+    "study/57s/sentence/9609a86627b8cddd26bb@9609a86627b8cddd26bb1160dc38f13fa19114771928f3ea0dbad22b18457171": {
+      "source": "Hazzard 8e",
+      "locator": "p. 869",
+      "firstSix": "However these criteria are not yet",
+      "sha256": "fb0abcdf4183ec44ce486e499920050e8fa5c77b7dec2fbfc8e007e3940113e1"
+    },
+    "study/57s/sentence/ac056b37a6b9d50cd50e@ac056b37a6b9d50cd50e90958dd20c6417ecc1810c21773d1303331eb11b4977": {
+      "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "It is recommended that those who",
+      "sha256": "ea923af30500a1a0783c74e62f108aca3e4dd04b0be0ce22bb8721c39607ac1f"
+    },
+    "study/57s/sentence/bcbc13b07cca04d24ef5@bcbc13b07cca04d24ef5fe2c1e0f00c6d11f7c6f370c76e903263c40bcbb86b9": {
+      "source": "guidelines/PMC11350039-Jack-2024-revised-AD-criteria-fulltext.xml",
+      "locator": "section: CLINICAL STAGING",
+      "firstSix": "Numeric clinical stages 1 and 2",
+      "sha256": "b08ffd50cb38d3b14cf18f439c41cc0d735c3584b6a3d0fd4eb13368c78e6f66"
+    },
+    "study/57s/sentence/be457a7a1cf2ba6c2fa0@be457a7a1cf2ba6c2fa0d5462920170b0e4bf3ca3211072593f2a03956e3cdf4": {
+      "source": "Harrison 22e",
+      "locator": "p. 3480",
+      "firstSix": "Neither cholinesterase inhibitors nor memantine have",
+      "sha256": "a615952388f1e3bfef6d9b90eb8308612ff77f232642ff3a14509d15df6dc071"
+    },
+    "study/57s/sentence/c59296b1114f579c0a55@c59296b1114f579c0a55db821fc55343d55a770bf493a14e1b067149959a7ebf": {
+      "source": "guidelines/PMC12441927-Sachdev-2025-VasCog-2-WSO-VCID-criteria-fulltext.html",
+      "locator": "section: Mild Cognitive Impairment (Both A and B Are Necessary)",
+      "firstSix": "Guidance The test performance is typically",
+      "sha256": "6737493145379aa0afea0537e11345a87ee67226affa88f02f0e3faf605be9a1"
+    },
+    "study/57s/sentence/c9fd3d986cabf31b5e2b@c9fd3d986cabf31b5e2ba92c6a72fe1a4f1b9f2f48fcef315a2582c1e6f46adc": {
+      "source": "guidelines/PubMed-40960253-Luciano-2025-NEJM-PENS-shunting-iNPH-RCT-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The results regarding adverse events were",
+      "sha256": "5be000b415ce3f76e17ad6cf4e9a1502d02bd4c229df6516aaffd102fd81201a"
+    },
+    "study/57s/sentence/cd35c45d5275501c6c9f@cd35c45d5275501c6c9f81fccd90e0e3db4c0be4689d00125d9d7e8c723dfb1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 872",
+      "firstSix": "VaD subtypes include poststroke dementia the",
+      "sha256": "1ac3c502b528d6089057625486509a4414eaac6fdd1d043312d6c418a48fbc66"
+    },
+    "study/57s/sentence/df89451f6719d74480e0@df89451f6719d74480e0857920f76697b25c7a1749083e3c40ab1a2b9ef609ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 862",
+      "firstSix": "Currently cerebrospinal fluid CSF β-amyloid and",
+      "sha256": "791e61f6e74f776267ed5452502f39f485f5e15f274af7bc007c168a0def70cc"
+    },
+    "study/57s/sentence/e9fddb2f8678146d19a1@e9fddb2f8678146d19a14271a7de2805584ba0f69d9e07e8480f94b004970952": {
+      "source": "Harrison 22e",
+      "locator": "p. 3531",
+      "firstSix": "Although newer enzyme-linked immunosorbent assays ELISAs",
+      "sha256": "0afbba2805392160d097e0192d1ba00e242fb858bc20b35ab7c8be70ed8ec713"
     },
     "study/58s/sentence/369655fb5e65b46ddce0@369655fb5e65b46ddce016edc4db5c93a34532146f2f2c0d52eec0c416adf0bd": {
       "source": "Hazzard 8e",
@@ -290046,6 +290394,138 @@
       "sha256": "f58ee24fc2d307639d8b0d6659244052b2e183f6bac3a2f43b53b06ce7eaffeb",
       "source": "Hazzard 8e"
     },
+    "study/68s/sentence/0724152c0c85405dd71f@0724152c0c85405dd71f8fdbf192ced775c5bed4a250e5cfe5a20b81d0cb2505": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Conditional Low In people with knee",
+      "sha256": "50859131a0ebfe96b7c766f903bf5dbc364a38698c35c3bd7c7771443922d88e"
+    },
+    "study/68s/sentence/1747d5c122a17d712317@1747d5c122a17d712317722d9b24f8f9a2df0373cffec4e732e0f131e3872fe5": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 5",
+      "firstSix": "Avoid exceptions are when transitioning from",
+      "sha256": "1397225c3533024945614bf4575d76c8bfc634503efe345274217429efb13baa"
+    },
+    "study/68s/sentence/1f2a12153fe7d4f8db21@1f2a12153fe7d4f8db212faa012d3f79b1d00157f356d7a558fe009ba54ee5a7": {
+      "source": "guidelines/FDA-label-tramadol-hydrochloride-tablets-Teva-2025-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dosage Modification in Patients with Renal",
+      "sha256": "63770b139b46f248b0e650d4c38e755090ef5c5831d555b409b798e8c4cd803e"
+    },
+    "study/68s/sentence/2adfcdc20289b171709b@2adfcdc20289b171709be6e5a72b6e369a907d323ace53dbc111ebc478e84bf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Contraindicated in those with renal impairment",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
+    },
+    "study/68s/sentence/2b432beacfcb36be4561@2b432beacfcb36be4561523641cb54b2ac97a174dbba2d57882c131f47cf99af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1062",
+      "firstSix": "Utilization of NSAIDs that selectively target",
+      "sha256": "08bb5da682521e9fd72c703f392791f8d8fa48e72083729d2a6171306f17ee94"
+    },
+    "study/68s/sentence/5899841a597ba45811b0@5899841a597ba45811b0dc14a758d93366054f92c468d4c833b99aaba3b2f3f2": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Strong Low In people with hip",
+      "sha256": "f2166b2f1ca2a99bb035d6708ccbcfefd47c7b038bdd9e590f6ffa53883d9733"
+    },
+    "study/68s/sentence/59cad6d024eeed1e93b6@59cad6d024eeed1e93b6aecc8ec520885b970f3d05e5c94b4bbcb96affeb8d55": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/68s/sentence/7636523cfaa9b04365c6@7636523cfaa9b04365c649bb3d028bd73a8a2e2ce5099cdb54393f3b3ff9cec0": {
+      "source": "guidelines/FDA-label-Cymbalta-duloxetine-Lilly-2023.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Blood Pressure Increases Monitor blood pressure",
+      "sha256": "e076791cb52c36c3de9040993d4240e7e0ec955fa028dc669486b6fa15dad2ba"
+    },
+    "study/68s/sentence/8ea9a2e118de0958fdf7@8ea9a2e118de0958fdf746533e9781731e698e4a0ffb002dee001cfaddd83fc1": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "Vertebroplasty/kyphoplasty Not generally recommended Little benefit",
+      "sha256": "dbef3f133832dd2877b887061fd195f68a8733873102c558368585e5b99818c7"
+    },
+    "study/68s/sentence/9693eb8a83b619b1f6bf@9693eb8a83b619b1f6bfc838af6624b43d9322635bcc970babe893a07d5bd812": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 4",
+      "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
+      "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
+    },
+    "study/68s/sentence/99028a4ef988a7ee1a58@99028a4ef988a7ee1a589d5b9e081a6616a32f6387dcab98309008b5d892500b": {
+      "source": "guidelines/NICE-NG226-2022-osteoarthritis-recommendations.html",
+      "locator": "section: 1.4.10",
+      "firstSix": "Explain to the person that these",
+      "sha256": "c9c5bf6d31a2a987ffbe9634fdb011d8c164a12f523d4f44aa0037e936584a6f"
+    },
+    "study/68s/sentence/add68c837f2d5f477187@add68c837f2d5f477187f8dcdbae2b6e7e889df3ceac13817f1afaaa47332799": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1063",
+      "firstSix": "Contraindicated in those with renal impairment",
+      "sha256": "4b532699ee734af92cd1ca02f3e550dfc3927c6f18ed66f50c25110b102cfd90"
+    },
+    "study/68s/sentence/af693a1fe30af1320484@af693a1fe30af1320484707ff81f9b564227ccbebbc1d696668abf67f9955af2": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/68s/sentence/c0c591e2ee59d0b9d174@c0c591e2ee59d0b9d174686a9b731799afe7602e8f56d427485336557a054ab3": {
+      "source": "guidelines/ACR-2026-osteoarthritis-guideline-summary.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Conditional Low In people with knee",
+      "sha256": "03367f44280e000d18315a5fa11903b825f68b9b0c3beb3b19d3f40128d47aa1"
+    },
+    "study/68s/sentence/ca74b16f13471fe31891@ca74b16f13471fe318910ace984fdf7b1ce714dadd4fda0d326cc0876d1acb64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1066",
+      "firstSix": "Two minimally invasive procedures vertebroplasty VP",
+      "sha256": "f69adf11fbd862d66644534abddadc2030b668bc7c153de188f082537875da91"
+    },
+    "study/68s/sentence/d333133aacc36dbc7ea6@d333133aacc36dbc7ea6010df89d840eb7b13c7cf020668a943986f9bc1c9435": {
+      "source": "guidelines/FDA-label-Neurontin-gabapentin-ParkeDavisPfizer-2022-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "100 to 300 100 QD 125",
+      "sha256": "c03817b63ce889989a3b2e19420bca90144f020abd6a6a8e57a111cb55091129"
+    },
+    "study/68s/sentence/d829c1b4ae21859edfaa@d829c1b4ae21859edfaae61442867023cf18a6e42d5ac87d6d9648008514cf1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1067",
+      "firstSix": "Corticosteroid viscosupplementation and PRP may be",
+      "sha256": "36115fcb3b2a1d16ca94c0db0c2143641347e022b2b0edf06178eb54edb9cd65"
+    },
+    "study/68s/sentence/dc02d75764dede4ed226@dc02d75764dede4ed226413f43fa924ce6ceda1ef7715abcd10d9c173a48e98e": {
+      "source": "guidelines/IMA-2025-pain-treatment-in-older-adults.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "יש לבצע הערכה רפואית וניטור הדוק",
+      "sha256": "978f948b88dbc07795c39feaa314d6e6f1505f3bf7eba7c4c373094ae7e7144f"
+    },
+    "study/68s/sentence/df03962b850453f4ecf2@df03962b850453f4ecf23117602151b87efe5b5dbec6eb1423a8bc60e10c682d": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 6",
+      "firstSix": "Moderate Strong Duloxetine 30 Increased GI",
+      "sha256": "d77e39cc530adec8e3c176c6210e7eba6e0bfc57e70a76881428ec9164d5d014"
+    },
+    "study/68s/sentence/e42eea2660c5147962e7@e42eea2660c5147962e72c1357022d34f64a20d511bb935ff7c05defb30c3c76": {
+      "source": "guidelines/FDA-label-tramadol-ER-tablets-Lupin-2026-openFDA.json",
+      "locator": "section: use_in_specific_populations",
+      "firstSix": "Therefore tramadol hydrochloride extended-release tablets should",
+      "sha256": "221d1aec371936361e8c01b58752bdd227bbd972bf7eede0249826238d4f6d26"
+    },
+    "study/68s/sentence/e82cdf7f397da73981b1@e82cdf7f397da73981b1b2997c2829e87d70ef246a0e454a2740f99a8f0ad642": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Avoid Cilostazol Dextromethorphan-quinidine Avoid in heart",
+      "sha256": "b7d9d17151c45435b72ee45c291e33f634c0383b91ad07a32e2893454f25aa74"
+    },
+    "study/68s/sentence/fdf1b39c631cfd9c6694@fdf1b39c631cfd9c6694dbdefa8da50c33c3b5256124dda922597efb62c206b8": {
+      "source": "guidelines/WHO-2023-chronic-primary-low-back-pain-guideline.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "conditional recommendation against use low certainty",
+      "sha256": "12c79a2f2cecb7db3ccea23dc6b8445ba98cc9ab5da3da0b88260e56f6aa2f43"
+    },
     "study/77s/sentence/9ae2fb3abd11a0366c94@9ae2fb3abd11a0366c94e99d1d7a99ae7a64cf67c0c941f7c9a9ba4cd60cc5b0": {
       "firstSix": "If andexanet is unavailable the results",
       "locator": "p. 954",
@@ -305705,6 +306185,90 @@
       "sha256": "bd849964bb81573b8062df5a3800a356c79a0d56a1ef2bab698f06ebf3f5fa08",
       "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
     },
+    "study/38s/row/25b056eb3067c011113c@25b056eb3067c011113c6d1e63e5c8f92812a93b6662fb537a85fc8a8c698175": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.3.5.a. Prostatic urethral lift",
+      "firstSix": "3 Recommendation Strength rating Offer Prostatic",
+      "sha256": "40ca070f1465eb812bb2eacebf78f7ca71b5f07605076ec97842df23cc5e2560"
+    },
+    "study/38s/sentence/266f5c4552ce1ffca927@266f5c4552ce1ffca9271ded0b8566a7da2cf9dcde7c8deb35f9318dbbb43d35": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.6. Plant extracts - phytotherapy",
+      "firstSix": "2 Recommendations Strength rating Offer hexane-extracted",
+      "sha256": "59ca5cc79209bd0b6739c0a24c5bca17f623be74140d5bf6baa2ac45f67aef48"
+    },
+    "study/38s/sentence/2bd83fc356a4c721c75b@2bd83fc356a4c721c75bf1ee0c1ce0aa7ac3c6d5b1a25f188a3c9ff7ff5b04fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "These include antimuscarinics and α-blockers in",
+      "sha256": "4a2925d3844c90256818f6b74c88890b295b61644a958b60ca7e806481cbf1d4"
+    },
+    "study/38s/sentence/501a1fa6080ab955efea@501a1fa6080ab955efea0ad59d9df8402d9d069326417b3696063d723225c731": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "A meta-analysis including 11 RCTs and",
+      "sha256": "f4af6d3830e9459499f42ce5aa959e537f6b7ae7b181a387975d7e976c374b3d"
+    },
+    "study/38s/sentence/6b8dd86a0e76882c9477@6b8dd86a0e76882c947776efd9626f16765c8af13ef8aa1cbc8ac3cba21617d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Beta-3-agonists Beta-3-agonists in combination with an",
+      "sha256": "5a619941781a9776d1c6b2815433fac9baf9fbc14573dfe46a88c749dd946180"
+    },
+    "study/38s/sentence/90af6a89835e7d4d83ba@90af6a89835e7d4d83ba2bd58a4bccd4b3be48559dfcea875136afc0d6bc200f": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.1.α1-Adrenoceptor antagonists (α1-blockers)",
+      "firstSix": "It appears prudent not to initiate",
+      "sha256": "664298f1d9dad374daeddbdb12573fa15314f2167193455c3ec2c502f2dc9b9a"
+    },
+    "study/38s/sentence/91f015b77091827e2ad2@91f015b77091827e2ad217ceef9f9161ca7af11885de4a60339e942389647df6": {
+      "source": "guidelines/PubMed-37706750-Sandhu-2024-AUA-BPH-guideline-amendment-2023-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "The BPH amendment resulted in changes",
+      "sha256": "9b43ba7c96926be10dfeff4d1cd0e78b81d36a3d94c1a0b6323b368561ce4db1"
+    },
+    "study/38s/sentence/a502d924cc9f108ce816@a502d924cc9f108ce8163aed3f14a217194fd242bcebf0eab43a8a2f933bb714": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.3. Muscarinic receptor antagonists",
+      "firstSix": "Strong Do not use antimuscarinic overactive",
+      "sha256": "16d9acf14644846196921811c290f978489b7ae8cbce5ac289b361a7b7ce1426"
+    },
+    "study/38s/sentence/af794f4b7f07fe137f3b@af794f4b7f07fe137f3bf8733c6aedb780559fdad32399d1c6a50e4b82dfb841": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.2.4. β 3 agonist",
+      "firstSix": "3 Recommendation Strength rating Use β",
+      "sha256": "a649805fd4b8e423947ea33efd1d7fca16070c0a6cf382a3ef7581850ae00c08"
+    },
+    "study/38s/sentence/c9cfc09854c51f660313@c9cfc09854c51f66031338aa69034b11473352cfaad61ac7e17d0787dcacf810": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.3.5.b. Intra-prostatic injections",
+      "firstSix": "Recommendation Strength rating Do not offer",
+      "sha256": "8d28c8bdbb9fd01b9e79f85f1a36b34864a8e08ff254d886a0458f1ee26653f2"
+    },
+    "study/38s/sentence/ca47ec9678b4599bed57@ca47ec9678b4599bed57560f063bfafa5fe0bcb5c7896f58f1b4e90521cc1280": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.5.3.a. Antidiuretic therapy",
+      "firstSix": "In men 65 years or older",
+      "sha256": "2ad419cb538d6b08f85fd009b4ea639d8c098a59557bb27cb48519dbedff5adb"
+    },
+    "study/38s/sentence/d413cf8ed93702ea4d43@d413cf8ed93702ea4d43837647d20761daa54fca27af59713a4a0f8f1312d5c7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "A sub-analysis of the PLESS trial",
+      "sha256": "0cbc8ded2d085db72408ed818661ea19be905929d03905a0b3e7a21be28250b3"
+    },
+    "study/38s/sentence/d44031c0c415e7524986@d44031c0c415e752498642f96bad06b2df0b39d2212714de7229d3d332d1a2cf": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 3",
+      "firstSix": "Non-selective peripheral alpha-1 blockers cause orthostatic",
+      "sha256": "9a2f96e6e09b9516a7101124d7d54a18d479818dedf00a958f92a21f9527d7fa"
+    },
+    "study/38s/sentence/f9679803a65b95802f43@f9679803a65b95802f43583b4724cb6a2e278aae03ce5d46c60ecaaa4d19b7a4": {
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html",
+      "locator": "section: 5.5.3.c. Other medications",
+      "firstSix": "Weak Screen for hyponatraemia at baseline",
+      "sha256": "0ee27f664165262e5429ccbbf16c4f935703c5889e47b9115f3a48d6a14a2e00"
+    },
     "study/44s/sentence/2d14598f7a035c66bae3@2d14598f7a035c66bae357eded3ddc62570ee7d4bd0a377b03b4db775d804cb9": {
       "firstSix": "In adults with chronic insomnia disorder",
       "locator": "PDF p. 1",
@@ -305897,11 +306461,59 @@
       "sha256": "97b3a29e94817ea71d12f1833fa7ad4a997f78ba0a0fa489af9b2fe8744111bc",
       "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
     },
-    "study/28s/sentence/e517c9a35e090c0b88bd@e517c9a35e090c0b88bd694240bcc5c08673ecda22c3aba6f537a03fd8656e27": {
-      "firstSix": "We suggest that a residual apixaban",
+    "study/28s/sentence/0346af04211d1fd6aee3@0346af04211d1fd6aee384d4c02961f775caac26e23e30a100500377480b4926": {
+      "source": "guidelines/FDA-label-haloperidol-lactate-injection-2026-openFDA.json",
+      "locator": "section: results[0].warnings",
+      "firstSix": "Higher than recommended doses of any",
+      "sha256": "d7649907fb5610c52df59d923a7f1406f0e9441862406818dc402c9f8ed7d51e"
+    },
+    "study/28s/sentence/04d12a9e53bbde0c423f@04d12a9e53bbde0c423feca2613933237e1006de08e3d00b04ef6b858226513d": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "IIa B TEER is recommended to",
+      "sha256": "c444dcbb175d486eebf9063b11118ae735d15a80e57db1be359e9b6f05c808bc"
+    },
+    "study/28s/sentence/47059faf073cdae0b79f@47059faf073cdae0b79f9ae677662216e25dc52b15e3ae77a8cbe6715d8f9f2c": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "Moderate aortic stenosis Surgical intervention for",
+      "sha256": "ba1954607c5c4edc9eb4747885214b5e43fbaf645d512bdabdbd160e0ad8a782"
+    },
+    "study/28s/sentence/665769cf767a86249742@665769cf767a86249742bf03c579d3ad144d4f74bcb09791c7672ac9cb483b80": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "I A TAVI is recommended in",
+      "sha256": "b0f27d931e236e0ce1d0c559954c6b3ca00c37d0c99731da48d88a887e067640"
+    },
+    "study/28s/sentence/8cc58e281117fe37a05e@8cc58e281117fe37a05ec3f5e1bcc178d5ff777fd094eb16a9ca653b805cccbc": {
+      "source": "guidelines/PubMed-34928310-Li-2022-JAMA-RAGA-regional-vs-general-hip-fracture-delirium-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "In patients aged 65 years and",
+      "sha256": "37308bc47f6bd7b90e5ced62780e82b39b8e85f4c323c781e3bf7368419df34d"
+    },
+    "study/28s/sentence/90465f92d458d76c6029@90465f92d458d76c60292afeec91055de53ac97eb99e511c85fc496290f9345b": {
+      "source": "guidelines/MHRA-2021-haloperidol-delirium-older-people-warning.html",
+      "locator": "section: Advice for healthcare professionals:",
+      "firstSix": "special caution is required when using",
+      "sha256": "59c85d24ad4095f3effd3679edfe3f9f34530a03c7c9bb2b0e8eb26e734a1cc7"
+    },
+    "study/28s/sentence/cb478c58b450830b1978@cb478c58b450830b1978059283af1f6bad3ffa68c673aacc0c75bf9c77882adf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 393",
+      "firstSix": "Indications for aortic valve replacement include",
+      "sha256": "88e78d3633afddae89957994ef0d28c3d46099332804d43847f65299ef9c0e39"
+    },
+    "study/28s/sentence/d6d6f7c463695a1aed8e@d6d6f7c463695a1aed8ecb0552dee56f6c3fab805ea4c239e09d293db1a84042": {
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf",
       "locator": "PDF p. 8",
-      "sha256": "3bb4e0f4866b8df6c55b4aa0492cf645008a969cb7aa34741ef60ab59fd8a33c",
-      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+      "firstSix": "MANAGEMENT OF NEURAXIAL BLOCK OR DEEP",
+      "sha256": "73d45e0bda3c3067ae0bab1b5a8881b6c5c999cecb69f3fe1efd3e5af5c8dcc1"
+    },
+    "study/28s/sentence/f9d93e5dd30f2b0e8325@f9d93e5dd30f2b0e8325a7ebc54761d3953205d66203c49f18c657c2854b27a8": {
+      "source": "guidelines/ESAIC-2023-perioperative-neuromuscular-block-guideline-infographic.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "Grade 1A 1 The ESAIC recommends",
+      "sha256": "d769040afc42ae34e9dc5011505fb2c2624a31b86082e45feea612343ddb9206"
     },
     "study/30s/sentence/5b94213b0a27060b6a3a@5b94213b0a27060b6a3a7a979c8b3d3b39d9320882b38ff7502745e6496b45c4": {
       "firstSix": "Avoid using prescription appetite stimulants or",
@@ -310166,8 +310778,8 @@
       "change": "4cda8a4c3ba63abae9cb281be7287691ae4e5f9a4a615802a547caef8933cbc6"
     },
     "study/103s": {
-      "issue": "hazzard-study#ch103",
-      "change": "0511b3a07b22ce3b6e90e706a20b07a097b1c10955b03d7cbba3a6d881e15830"
+      "change": "dd608c39d6970740b76477b25dcadae7e56d3ceb49f1c9f6a27b44c597a92df6",
+      "issue": "caveats-2512/s4/103s"
     },
     "study/106s": {
       "issue": "hazzard-study#ch106",
@@ -310182,8 +310794,8 @@
       "change": "849307ec07df8d93bb52f22f748af1dd499cebafd31ea898e2dbb431e6199138"
     },
     "study/28s": {
-      "issue": "editions-2512/study-28s",
-      "change": "f6825f0446b35e52f156844f57201827d3eb84f784faabd8c70a39a0f3582983"
+      "change": "5fe9ddac43e12b05c15722fe3b29c43c0bf869bd803681c81b4dbda9f22a16ca",
+      "issue": "caveats-2512/s4/28s"
     },
     "study/43s": {
       "change": "ab918f30dfff5fa4cdefb48af9f3f5baeb2e7760c7a428a478951cd39a631e52",
@@ -310194,8 +310806,8 @@
       "issue": "fix-agy-2412/46s"
     },
     "study/49s": {
-      "issue": "hazzard-study#ch49",
-      "change": "586dd0ae5f76015c26da1e8401cd1f88a9623eb099f56dc7be5f69bb60398dda"
+      "change": "53ed9640847de97f32fc942a72bc5bada80c93928437c68d3b5ab43cf2f02fe4",
+      "issue": "caveats-2512/s4/49s"
     },
     "study/52s": {
       "issue": "agystudy/study/52s",
@@ -310226,8 +310838,8 @@
       "change": "e8c13a1959f57e8c42e8a38e002eb914474f4fa24ed51893d537cd694220c9eb"
     },
     "study/76s": {
-      "issue": "r4-guide#53",
-      "change": "c8c61c91e768a0e6dcf515f3ff5b26a11e21aa650fd6b5bc63e26ffa61308299"
+      "change": "5aa9013fd332dfa283ba1f824ff6fb8c09f6445cbeed62ad8a7f7af9134e37c5",
+      "issue": "caveats-2512/s4/76s"
     },
     "study/79s": {
       "change": "5de961b41af1bf49681b2a1c042dea15a141f11f13c809d2ec957300c7f4448e",
@@ -310414,8 +311026,8 @@
       "change": "d8ac616925aca808f58b476dfa01a902a4d963f91bb92a991ebb0039feb8858a"
     },
     "flashcard/ch68-study-recall-12": {
-      "change": "5f0ce2034d87b3018674258863161522a4f7c135d9830f976151acb65fa9a64c",
-      "issue": "numbers-n2#53"
+      "change": "57fa1cf3e79b9fe044a9e854b645b1ec3bba9c745b042ff6c98dfe539bef3914",
+      "issue": "caveats-2512/s4/ch68-study-recall-12"
     },
     "flashcard/ch71-study-12": {
       "change": "90042f3a63009ae1433c2a4cda6a42e08692d75d9d5e557db547c21222edcafa",
@@ -310510,16 +311122,16 @@
       "change": "80fb8ce815901ed5801847ee5b39eb976bf5fe1e03dcf759c270d433d9309975"
     },
     "study/32s": {
-      "issue": "hazzard-study#ch32",
-      "change": "3dc6f66e3c147b263fb966f5d98ce6278f39de0f2ce578cadc5247e9d5340d7b"
+      "change": "258681e37d989a9ee9f3b279009ebeeed65c33230b2992957465dc691f8c1912",
+      "issue": "caveats-2512/s4/32s"
     },
     "study/35s": {
       "issue": "hazzard-study#ch35",
       "change": "f1cc4de9625002a2d60bd6ea1c3edbb5ed2754e334b75ddf3a6f3ca25845a589"
     },
     "study/38s": {
-      "issue": "editions-2512/study-38s",
-      "change": "c5f2e12dfb3ded57bea7a15593ef9c02f61ff5be686058b907044ea7c6a102ae"
+      "change": "9cfc8fe7d60bb636a15e6a1d87bbfb505b5a9055b9ace2934e8057a68e21414f",
+      "issue": "caveats-2512/s4/38s"
     },
     "study/41s": {
       "issue": "hazzard-study#ch41",
@@ -310554,8 +311166,8 @@
       "change": "93cce9282d2fd2676ae5a994357abac43f3be7ed9f306baa556a5e1adc6d0021"
     },
     "study/68s": {
-      "change": "9cdc509b66f8f495e646d8faacab1cb3701781b8f51f05f1c734ae45d7c17aeb",
-      "issue": "fix-agy-2412/68s"
+      "change": "89fe2a5af844f581db628e183ad0011bada20199da439efb98974cd0f39dc4cb",
+      "issue": "caveats-2512/s4/68s"
     },
     "study/71s": {
       "issue": "r5-held/follow#3",
@@ -310922,8 +311534,8 @@
       "issue": "audit-az-42s"
     },
     "study/45s": {
-      "issue": "agystudy/supine-OH-admission-thresholds",
-      "change": "be0a974c89b996564a128ed49bbe65aa3aa3d51118ee0822ffd827e48903d72e"
+      "change": "7c0a7b28a1dcdef60d9b694baf06c587533a9b44bca19d098a1582d1f58ca11d",
+      "issue": "caveats-2512/s4/45s"
     },
     "study/51s": {
       "issue": "hazzard-study#ch51",
@@ -310934,8 +311546,8 @@
       "change": "c841ad7213843af702a1ef66b257f25a0de93ece5cdc8584749874dbab9b1a9b"
     },
     "study/57s": {
-      "change": "4163d769f1cf63e584173f7da1f754a75a76e9bb7a5f678ef33de76984e54f33",
-      "issue": "audit-az-57s"
+      "change": "0b6c8c0f5456ae0a4fac860e5107e71ae6ef4a188621816466ce04adb1321644",
+      "issue": "caveats-2512/s4/57s"
     },
     "study/66s": {
       "issue": "hazzard-study#ch66",
@@ -311178,8 +311790,8 @@
       "change": "1fcd60ae27c934296dc5df0f0404f270373f80b99f3051b133db3a4e8de1391c"
     },
     "flashcard/ch45-diastolic-drop": {
-      "issue": "r4-minor#18",
-      "change": "71f6ecb1370c5ff9b4791028dd3fa808db64e3e5302f7f56b7395b712b10b441"
+      "change": "3b80d10d3ada2c4e19b818d2140b6a2c97218d1619a610984dd68944ea689ad5",
+      "issue": "caveats-2512/s4/ch45-diastolic-drop"
     },
     "flashcard/ch45-epley-particles": {
       "issue": "r2-fc#116/r2fix3",
@@ -311394,8 +312006,8 @@
       "change": "b7b3663ea7e01b772f25af112bb9e059a6e28f7ca47b51cb0dd831caa935fb57"
     },
     "flashcard/ch68-diabetic-neuropathy-renal": {
-      "issue": "r2-fc#39",
-      "change": "3710a09a963e6e26ced2ed376d97dea1c258da927d7e2488f6d09706440235b2"
+      "change": "c3d0646c1d37860c55aa98948a8e41ddbf3647e6b1ca4fdaa3f4ca45fab57dac",
+      "issue": "caveats-2512/s4/ch68-diabetic-neuropathy-renal"
     },
     "flashcard/ch68-opioid-counseling": {
       "issue": "r2-fc#38",

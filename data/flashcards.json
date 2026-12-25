@@ -3000,7 +3000,7 @@
     "id": "ch68-diabetic-neuropathy-renal",
     "chapter": "68",
     "front": "At creatinine clearance 25 mL/min, how do duloxetine, gabapentin, pregabalin and capsaicin cream differ for painful diabetic neuropathy?",
-    "back": "Avoid duloxetine below 30 mL/min; renally dose gabapentin and pregabalin with CNS monitoring, and consider capsaicin cream for localized pain.",
+    "back": "Avoid duloxetine below 30 mL/min; Hazzard contraindicates gabapentin and pregabalin in renal impairment, but today they are renally dosed with CNS monitoring; consider capsaicin cream for localized pain.",
     "page": 1064,
     "anchor": "ch68-renal-neuropathy",
     "questionIds": [
@@ -8220,7 +8220,7 @@
     "page": 667,
     "anchor": "p667",
     "front": "On standing, only diastolic blood pressure falls substantially (130/80 to 125/65 mm Hg). Does that satisfy orthostatic hypotension, and what is the caution with head-up sleeping?",
-    "back": "Yes; a sustained drop of at least 10 mm Hg diastolic (or at least 20 systolic) within 3 minutes qualifies. Whole-bed head-up tilt of at least 12° is not practical, tolerable, or safe. Head-up sleeping at 30 to 45 degrees is also suggested, though nighttime transfer and fall safety must be weighed.",
+    "back": "Yes; a sustained drop of at least 10 mm Hg diastolic (or at least 20 systolic) within 3 minutes qualifies. The book suggests sleeping head-up at 30 to 45 degrees. Today even a whole-bed tilt of at least 12° is considered impractical, poorly tolerated, or unsafe, so weigh nighttime falls.",
     "questionIds": [
       "mcq-b83da14732e3306ed9970cce",
       "mcq-e90ba9f3a5ff4e26159342cb"
@@ -13929,7 +13929,7 @@
     "id": "ch68-study-recall-12",
     "chapter": "68",
     "front": "What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?",
-    "back": "Per AGS Beers Criteria, avoid duloxetine if CrCl <30 and reduce gabapentinoids if CrCl <60 mL/min. Avoid baclofen if eGFR <60 mL/min due to encephalopathy. Monitor BP, avoid concurrent opioids, and note Hazzard lists renal impairment as a contraindication to gabapentinoids. [p. 1063]",
+    "back": "Hazzard contraindicates gabapentinoids in renal impairment. Per AGS Beers Criteria, avoid duloxetine if CrCl <30, reduce gabapentinoids if CrCl <60 mL/min, and avoid baclofen if eGFR <60 mL/min due to encephalopathy. Monitor BP and avoid concurrent opioids. [p. 1063]",
     "questionIds": [],
     "recallKeys": [
       "68s:recall-12"
