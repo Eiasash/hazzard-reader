@@ -100,7 +100,7 @@ Typical and atypical antipsychotics carry a **boxed warning for increased mortal
 
 A 2-year outpatient study of 332 adults over age 40 compared aripiprazole, olanzapine, quetiapine, and risperidone. None showed significant symptom improvement. The 1-year cumulative incidence of metabolic syndrome was 36%, and nonserious adverse events occurred in 51% over the study. Over half discontinued by 6 months, citing side effects (52%) or lack of efficacy (26%).
 
-> Current practice (not the book): In Israel, brexpiprazole is indicated as scheduled once-daily treatment for agitation due to Alzheimer dementia, not as needed. It carries the same boxed warning of increased mortality in dementia-related psychosis — Rexulti leaflet, Israel Ministry of Health drug registry, 2024.
+> Current practice (not the book): Exam: no drug is approved for behavioral symptoms of dementia, including psychosis; antipsychotics are off-label. Now: brexpiprazole, scheduled once daily, is approved in Israel for agitation in Alzheimer dementia, with the same mortality warning. <span class="study-source-link">— Rexulti leaflet, Israel Ministry of Health, 2024; Rexulti label, FDA, 2026</span>
 
 ### Nonpharmacological care and dosing precautions
 
@@ -173,7 +173,7 @@ High acute risk mandates **emergent mental health evaluation**. Use emergency ps
 
 Prevention of Suicide in Primary Care Elderly: Collaborative Trial (PROSPECT) advises staying calm and using the word "suicide." Educate patient and family on depression, substance cessation, and home safety. Meet **at least weekly** while ideation persists, and reassess hopelessness, ideation, and substance use at every visit. Limit prescriptions to at most a 1-week supply, or less if lethal in overdose.
 
-> Current practice (not the book): No-suicide contracts lack evidence of benefit. Replace them with the collaborative Safety Planning Intervention (SPI). It reduces suicidal behaviors by 45% (odds ratio 0.56) and doubles outpatient engagement — Stanley et al., *JAMA Psychiatry*, 2018.
+> Current practice (not the book): Exam: agree how to manage rising suicidal ideation, by a formal contract or another formality. Now: no contract; build a safety plan with the patient (a prioritized list of coping steps) and follow up by telephone. <span class="study-source-link">— Stanley, JAMA Psychiatry, 2018</span>
 
 **Collaborative primary-care-based depression screening and management** carries the strongest evidence for preventing late-life suicidal behavior. Structured safety planning, lethal-means restriction, and frequent follow-up reinforce protection during acute crises.
 
@@ -223,15 +223,13 @@ Psychotherapy is largely side-effect-free and is the prominent mode for agorapho
 
 Treat fear of falling first with fall-risk assessment and vision optimization. Add weight-bearing exercise and balance training such as Tai chi. Before starting an anxiolytic, **deprescribe aggravating medications** provoking subclinical delirium or anxiety, such as oxybutynin.
 
-**Selective serotonin reuptake inhibitors (SSRIs)** and serotonin-norepinephrine reuptake inhibitors (SNRIs) are the pharmacological cornerstone for late-life anxiety. Start these agents at about half the younger-adult starting dose. Acute late-life GAD trials evaluate SSRI response over 12 weeks. The maximal antianxiety effect generally takes 6 to 12 months of treatment at a therapeutic dose. Review early response and tolerability within weeks.
-
-> Current practice (not the book): In Israel, citalopram is capped at 20 mg daily after age 65 (escitalopram at 10 mg). This limits corrected QT interval (QTc) prolongation. Beers Criteria advise monitoring sodium closely when starting or changing SSRIs, SNRIs, mirtazapine or tricyclic antidepressants — Cipramil and Cipralex leaflets, Israel Ministry of Health drug registry, 2021; AGS Beers Criteria, 2023.
+**Selective serotonin reuptake inhibitors (SSRIs)** and serotonin-norepinephrine reuptake inhibitors (SNRIs) are the pharmacological cornerstone for late-life anxiety. Start these agents at about half the younger-adult starting dose. Acute late-life GAD trials evaluate SSRI response over 12 weeks. The maximal antianxiety effect generally takes 6 to 12 months of treatment at a therapeutic dose. Review early response and tolerability within weeks. In Israel, as in Chapter 60's dosing table, the maximum after age 65 is 20 mg of citalopram or 10 mg of escitalopram daily, because of corrected QT interval (QTc) prolongation<span class="study-source-link"> (Cipramil and Cipralex leaflets, Israel Ministry of Health, 2021)</span>.
 
 ### Specific agents, safety monitoring, and drugs to avoid
 
-The citalopram label also applies the 20 mg ceiling in hepatic impairment or cytochrome P450 2C19 (CYP2C19) poor metabolizers. It advises correcting low potassium and magnesium to prevent torsade de pointes, and stopping if persistent QTc exceeds 500 ms. Chapter 60's dosing table caps **escitalopram** at 10 mg daily in older adults.
+The citalopram label also applies the 20 mg ceiling in hepatic impairment or cytochrome P450 2C19 (CYP2C19) poor metabolizers. It advises correcting low potassium and magnesium to prevent torsade de pointes, and stopping if persistent QTc exceeds 500 ms.
 
-SSRIs and SNRIs can cause syndrome of inappropriate antidiuretic hormone secretion (SIADH) and hyponatremia. SSRIs also increase gastrointestinal bleeding, especially with nonsteroidal anti-inflammatory drugs (NSAIDs). Rarely, SSRIs cause parkinsonism or akathisia.
+SSRIs and SNRIs can cause syndrome of inappropriate antidiuretic hormone secretion (SIADH) and hyponatremia, so check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. SSRIs also increase gastrointestinal bleeding, especially with nonsteroidal anti-inflammatory drugs (NSAIDs). Rarely, SSRIs cause parkinsonism or akathisia.
 
 For persistent anxiety in mild dementia unresponsive to psychotherapy, an SSRI such as citalopram is a reasonable pharmacologic option. Evidence from dementia trials remains modest. By contrast, **donepezil** treats cognition across mild, moderate, and severe AD rather than primary anxiety. Donepezil can also worsen insomnia.
 
@@ -263,7 +261,7 @@ Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes b
 
 **Cognitive behavioral therapy for insomnia (CBT-I)** is first-line therapy for chronic insomnia. It matches hypnotics short-term with better long-term outcomes; nonpharmacologic measures, including sleep hygiene education, are preferred in older adults. Antihistamines, other antidepressants, antipsychotics, and anticonvulsants lack systematic evidence for primary insomnia.
 
-> Current practice (not the book): Avoid Z-drugs (zolpidem, eszopiclone, zaleplon) due to delirium, falls, and fractures. Use CBT-I first-line; European guidance recommends against ramelteon and allows short-term daridorexant or prolonged-release melatonin, whereas AGS guidance permits low-dose doxepin or ramelteon — European Insomnia Guideline; AGS Beers guidance.
+> Current practice (not the book): Exam: Z-drugs work short term in older adults, with fall and cognitive risks. Now: avoid them; after CBT-I, use prolonged-release melatonin (approved in Israel from age 55, up to 3 months), daridorexant or low-dose doxepin. <span class="study-source-link">— AGS Beers Criteria, 2023; European Insomnia Guideline, 2023; AGS alternatives, 2025</span>
 
 ### Sleep-disordered breathing and primary sleep disorders
 
@@ -288,11 +286,11 @@ title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
 | Advanced sleep phase disorder | Early-evening sleepiness and early waking; evaluate with **sleep diary** (actigraphy optional) | Evening bright light **7:00–9:00 PM** plus morning outdoor sunglasses |
 | Periodic limb movements in sleep (PLMS) / Periodic limb movement disorder (PLMD) | Affects up to 45% >65 years; occurs **during sleep** causing brief arousals; overnight PSG required (PLMD **>15/h** plus disturbed sleep or daytime function) | Dopamine agonists (ropinirole, pramipexole) are the textbook choice for PLMS and restless legs; see current practice below |
 | Restless legs syndrome (RLS) | **8.7%–19%** (>65 years); evening rest-aggravated urge relieved by movement; clinical diagnosis (exclude neuropathy, akathisia, vascular insufficiency); may be secondary to anemia or end-stage renal disease (ESRD) | Treat the underlying disease in secondary RLS; otherwise dopamine agonists (ropinirole, pramipexole) are the textbook choice; see current practice below |
-| REM sleep behavior disorder (RBD) | Intermittent loss of REM atonia with dream enactment; strongly linked to α-synucleinopathies (Parkinson disease, Lewy body disease, multiple-system atrophy), often preceding them by years; screen with 10-item questionnaire, confirm by **video PSG** | Educate patient and bed partner; injury precautions such as bedrails or separate beds; clonazepam often used despite sedation, fall, and cognitive risks |
+| REM sleep behavior disorder (RBD) | Intermittent loss of REM atonia with dream enactment; strongly linked to α-synucleinopathies (Parkinson disease, Lewy body disease, multiple-system atrophy), often preceding them by years; screen with 10-item questionnaire, confirm by **video PSG** | Educate patient and bed partner; injury precautions such as bedrails or separate beds; clonazepam often used despite sedation, fall, and cognitive risks; immediate-release melatonin is an alternative<span class="study-source-link"> (American Academy of Sleep Medicine, 2023)</span> |
 
-> Current practice (not the book): Diagnose obstructive sleep apnea at an AHI of ≥5/h with symptoms, or ≥15/h without symptoms — Harrison's Principles of Internal Medicine, 22nd ed., 2025, p. 2277.
+> Current practice (not the book): Exam and now: sleep apnea means more than 15 events per hour, or more than 5 with symptoms, as the book's own sleep chapter says. The "more than 5 to 10" of this chapter is out of date. <span class="study-source-link">— Hazzard p. 645; Harrison 22e, p. 2277, 2025</span>
 
-> Current practice (not the book): Treat restless legs syndrome with alpha-2-delta ligands (gabapentin, gabapentin enacarbil, pregabalin) and iron (if ferritin ≤75 ng/mL or transferrin saturation <20%) rather than standard dopamine agonists, which cause augmentation. Avoid triazolam and valproic acid in periodic limb movement disorder. Immediate-release melatonin is an option for REM sleep behavior disorder — American Academy of Sleep Medicine (AASM) RLS/PLMD guideline, 2025; AASM RBD guideline, 2023.
+> Current practice (not the book): Exam: dopamine agonists (ropinirole, pramipexole) are preferred for restless legs. Now: gabapentin or pregabalin first, and iron when ferritin is 75 ng/mL or less or transferrin saturation is below 20%. <span class="study-source-link">— AASM, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=66#p1034">Hazzard p. 1034–1036</a>; <a href="?chapter=44#p651">Ch 44 p. 651</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11701286/">AASM RLS and PLMD guideline, 2025</a>; European Insomnia Guideline (Riemann et al., <em>J Sleep Res</em> 2023; prolonged-release melatonin age ≥55 yr up to 3 mo; EMA Circadin 2 mg); AGS Beers Criteria 2023 and 2025 alternatives (doxepin ≤6 mg)</p>
 
@@ -302,7 +300,7 @@ Alcohol is the most commonly misused substance across the lifespan. It is the **
 
 The National Institute on Alcohol Abuse and Alcoholism (NIAAA) limit for older adults was **no more than 3 drinks a day and 7 a week** [<a href="?chapter=23#p317">p. 317</a>]. The 2020–2025 Dietary Guidelines replace it with two drinks or less a day for men and one or less for women [<a href="?chapter=23#p317">p. 317</a>]. Abstinence is advised with interacting medications, relevant medical conditions, or alcohol use disorder (AUD) recovery.
 
-> Current practice (not the book): In Israel, older adults are advised to avoid alcoholic drinks as part of preventing falls — Israel Ministry of Health, 2026.
+> Current practice (not the book): Exam: no more than 3 drinks a day and 7 a week in this chapter; now: in Israel, older adults are advised to avoid alcoholic drinks, as part of preventing falls. <span class="study-source-link">— Israel Ministry of Health, 2026</span>
 
 Screen routinely with the validated 10-item **Short Michigan Alcohol Screening Test-Geriatric Version (SMAST-G)**. The 10-item Alcohol Use Disorders Identification Test (AUDIT) is also validated, whereas the CAGE questionnaire (Cut down, Annoyed, Guilty, Eye-opener) has variable accuracy. Pair screening with collateral history and physical findings such as hepatomegaly, bilateral hand tremor, palmar erythema, and rosacea.
 
@@ -325,9 +323,7 @@ Benzodiazepines are often overprescribed without an end point. Long-term use cau
 
 Long-term opioids are frequently prescribed despite no evidence of superior long-term outcomes. Prevent misuse with **multimodal pain care**, starting with acetaminophen first-line. Other options include SNRIs, gabapentin, or pregabalin without opioid co-prescribing, while avoiding NSAID gastropathy and TCAs. Methadone, naltrexone, and buprenorphine remain understudied in older adults.
 
-**Cannabis** use is rising in older cohorts and impairs cognition. It lacks adequate evidence for treating dementia, depression, or anxiety. Encourage tobacco cessation at every age with behavioral support and nicotine replacement therapy. Bupropion may worsen anxiety, and elder-specific pharmacotherapy data remain limited.
-
-> Current practice (not the book): The Evaluating Adverse Events in a Global Smoking Cessation Study (EAGLES) compared varenicline and bupropion with nicotine patch or placebo. Neither significantly raised moderate-to-severe neuropsychiatric adverse events. Varenicline achieved the highest abstinence rate (odds ratio 3.61 versus placebo) — Anthenelli et al., *Lancet*, 2016.
+**Cannabis** use is rising in older cohorts and impairs cognition. It lacks adequate evidence for treating dementia, depression, or anxiety. Encourage tobacco cessation at every age with behavioral support and nicotine replacement therapy. Bupropion may worsen anxiety, and elder-specific pharmacotherapy data remain limited. Varenicline is the most effective single drug; a large trial found no significant rise in neuropsychiatric events, but still watch for low mood and suicidal behavior<span class="study-source-link"> (Anthenelli, Lancet, 2016; varenicline label, FDA, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=66#p1036">Hazzard p. 1036–1038</a>; <a href="?chapter=23#p317">Ch 23 p. 317</a>, <a href="?chapter=23#p326">p. 326</a>; <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israel Ministry of Health, fall prevention, 2026</a></p>
 

@@ -194,7 +194,7 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 - Hematologic malignancy or immunosuppression
 - Malnutrition
 
-> Current practice (not the book): In Israel, a single 20-valent pneumococcal conjugate vaccine (`PCV20`) dose suits adults aged 65 or older. High-risk adults aged 18 or older also receive it, at least 1 year after prior pneumococcal vaccines — Israel Ministry of Health pneumococcal vaccine guide, May 2025.
+> Current practice (not the book): Exam: pneumococcal vaccine once, for residents who have not had it. Now: in Israel, one dose of PCV20 also after an older pneumococcal vaccine, at least 1 year later. <span class="study-source-link">— Ministry of Health, May 2025</span>
 
 ### Catheter management and environmental safety
 
@@ -202,9 +202,7 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 
 When neurogenic bladder after paraplegia prevents emptying, **intermittent straight catheterization** lowers symptomatic urinary tract infection (`UTI`) risk. Perform it 2 to 4 or more times daily, keeping residual urine below 300 to 400 mL. Clean technique suffices at home and outperforms chronic indwelling drainage.
 
-Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. An external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care. Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
-
-> Current practice (not the book): Keep catheter time as short as possible. If a catheter-associated infection is suspected, remove or replace the catheter, especially one in place over 7 days. Take the urine culture from the new catheter before starting antibiotics, but do not let the change delay treatment — European Association of Urology urological infections guideline, 2026; National Institute for Health and Care Excellence (NICE) guideline NG113, 2018.
+Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. An external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care. Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage. Remove a catheter placed for retention or acute illness as soon as possible [<a href="?chapter=47#p710">p. 710</a>]. In suspected catheter infection, take it out or, if it is still needed, replace it and take the urine culture from the new catheter [<a href="?chapter=106#p1706">p. 1706</a>], before antibiotics but without delaying them<span class="study-source-link"> (NICE, 2018; European Association of Urology, 2026)</span>.
 
 Ongoing physical and environmental safety measures complete daily prevention. Staff integrate these steps into routine care plans:
 
@@ -249,7 +247,7 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 - Better communication within the NH and with the hospital
 - Electronic health record workflow integration
 
-> Current practice (not the book): In a randomized implementation trial across 85 nursing homes, training and support for INTERACT did not significantly reduce hospitalizations or emergency visits overall. Implementation support alone was not enough in that trial — Kane et al., JAMA Internal Medicine, 2017.
+The program has shown promise in reducing unnecessary transfers [<a href="?chapter=16#p232">p. 232</a>], but in a randomized trial training and support alone did not lower hospitalizations or emergency visits<span class="study-source-link"> (JAMA Internal Medicine, 2017)</span>.
 
 <a href="?chapter=16#book-figure-16-3">Figure 16-3</a> details the INTERACT care path for **possible lower respiratory infection**. New or worsened cough, sputum, dyspnea, pleuritic pain, or abnormal lung sounds trigger immediate checks. Measure vital signs and oxygen saturation (`SpO2`), plus finger-stick glucose in residents with diabetes:
 
@@ -270,9 +268,8 @@ The **Interventions to Reduce Acute Care Transfers (`INTERACT`)** program provid
 **How to read nursing home immediate notification triggers**
 
 - **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
-- **Exam trap:** fever is often absent (next line) — do not wait for a temperature >38.1°C when mental status, SpO₂, or oral intake worsens.
-
-> Current practice (not the book): Typically defined fever is absent in over half of residents with serious infection — IDSA long-term care fever guideline (High et al.). In long-term care, fever means a single oral >37.8 °C or >1.1 °C over baseline. Repeated oral >37.2 °C or rectal >37.5 °C also qualifies — European Centre for Disease Prevention and Control long-term care survey protocol, 2016.
+- **Trap:** typical fever is absent in more than half of residents with serious infection<span class="study-source-link"> (IDSA, 2009)</span>, so do not wait for it when mental status, SpO₂, or oral intake worsens.
+- **Fever in long-term care:** one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the clinical face sheet to the receiving facility.
 
