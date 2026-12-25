@@ -112,6 +112,16 @@ window.HazzardLawCards = (() => {
     }))).then(([data,layout])=>({...data,layout})).catch(error => { promise = null; throw error; });
   }
   const isHarrisonCard = card => card.id !== 'ima-harrison-22e' && (card.id.startsWith('ima-harrison-') || /^Harrison .*\bch\./i.test(card.studyTitle||card.title));
+  function questionLessons(data,id){
+    const articles=data.articles?.cards||[];
+    return [...data.cards,...articles].filter(c=>teaches(c)&&!isHarrisonCard(c)&&
+      c.questions.some(q=>q.id===id&&(c.imaItem||c.articleItem||c.citedInPastPapers||q.showBasis)))
+      .map(card=>({card,href:'?chapter='+(card.articleItem||articles.includes(card)?'articles':'laws')+
+        '&examBack=1#law-card-'+encodeURIComponent(card.id)}));
+  }
+  async function questionLesson(id){
+    return questionLessons(await read(),id)[0]?.href||'';
+  }
   async function questionLinks(host, id, question, studyOnly = false) {
     try {
       const data = await read();
@@ -133,12 +143,10 @@ window.HazzardLawCards = (() => {
       }
       if (studyOnly || host.querySelector('.law-question-links,.mcq-source-text a[data-law-source]')) return;
       const links = document.createElement('div'); links.className = 'exam-evidence law-question-links';
-      const articleSet = new Set(data.articles?.cards || []);
-      for (const card of [...data.cards, ...(data.articles?.cards || [])].filter(c => teaches(c) && !isHarrisonCard(c) && (c.imaItem || c.articleItem || c.citedInPastPapers || c.questions.some(q => q.id === id && q.showBasis)) && c.questions.some(q => q.id === id))) {
+      for (const {card,href} of questionLessons(data,id)) {
         if (host.querySelector('a[href$="#law-card-' + card.id + '"]')) continue;
         const link = document.createElement('a'); link.dir = 'auto';
-        const isArticle = !!card.articleItem || articleSet.has(card);
-        link.href = isArticle ? '?chapter=articles&examBack=1#law-card-' + encodeURIComponent(card.id) : '?chapter=laws&examBack=1#law-card-' + encodeURIComponent(card.id);
+        link.href = href;
         const label=document.createElement('bdi'),title=document.createElement('bdi');
         label.dir=he?'rtl':'ltr';label.textContent=card.id.startsWith('valve-')?(he?'לקריאה':'Study'):card.articleItem?(he?'מאמר הר״י ':'IMA article ')+card.articleItem:card.imaItem?(he?'הר״י ':'IMA ')+card.imaItem:(he?'מקור מצוטט':'Cited source');
         title.dir='auto';title.textContent=card.title;link.dir=label.dir;link.lang=he?'he':'en';link.append(label,' · ',title);
@@ -436,5 +444,5 @@ window.HazzardLawCards = (() => {
     });
   }
 
-  return {readingCards, searchHarrison, decorate, questionLinks, isolateLocators, matchesClinicalText};
+  return {readingCards, searchHarrison, decorate, questionLinks, questionLesson, isolateLocators, matchesClinicalText};
 })();

@@ -1033,5 +1033,17 @@ window.HazzardEvidence = (() => {
     const own=[q.harrisonChapter,...(q.harrisonChapters||[]),assigned].filter(n=>n!=null).map(n=>'H'+n+'s').find(n=>harrison.has(n));
     return own?'?chapter='+own+'&examBack=1':'';
   }
-  return {readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,decorate,addPassages,backControl,studyIds,isRebuilt};
+  // A saved topic or a missed paper question can point straight into the book
+  // when there is no summary. An unanchored directory is never a lesson.
+  function questionReading(q,target,passages,harrison,ref=q.officialReference){
+    const {readChapter,readPage,parsed}=target;
+    const chapters=q.requiredCard?[]:[readChapter,q.studyChapter??q.chapter,...(ref?.chapters||[]),
+      ...(parsed?.ranges||[]).map(r=>r.chapter),...(parsed?.pdfChapters||[])];
+    const pages=[...new Set([...(readPage?[readPage]:[]),...(parsed?.pageSet||[])])];
+    const studyHref=summaryTarget(q,{chapters,readPage,pages,passages,harrison,ref});
+    const direct=target.readAnchor&&(target.isBookPage||target.hasRelatedTeaching)?target.readHref:'';
+    const passage=direct||target.extraReadLinks?.find(link=>link.page&&link.kind==='support')?.href||'';
+    return {studyHref,readingHref:studyHref||passage};
+  }
+  return {readerIndex,registerExams,chapterExams,companionPassages,summaryPages,summaryTarget,questionReading,askedBadge,askedLabel,askedDescription,badgeEntries,cloneTableControls,sittingLabel,sittingDate,load,forChapter,preload:references,references,parseHazzardReference,priorEditionAsides,splitReferenceLine,linkifyReferenceParagraph,resolveReferenceTarget,label,questionURL,pageURL,decorate,addPassages,backControl,studyIds,isRebuilt};
 })();

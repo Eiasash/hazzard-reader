@@ -352,7 +352,7 @@
   // This is also the export's zero-use inventory. Only these names may leave the page.
   const byControl=(field,choices)=>Object.entries(choices).map(([value,name])=>['[data-'+field+'="'+value+'"]',name]);
   const controls=[
-    ['[data-option],[data-choice]','answer'],['[data-cross]','cross out'],
+    ['[data-cross],.is-crossed > .mcq-option','cross out'],['[data-option],[data-choice]','answer'],
     ['[data-mcq=next],[data-sim=next]','next question'],['[data-mcq=prev],[data-sim=prev]','previous question'],
     ['[data-mcq=navigate],[data-sim=grid]','question list'],['[data-review-later]','save question'],
     ['[data-question-note-toggle]','question note'],['[data-note-done]','finish note'],['.explanation-flag button','flag explanation'],

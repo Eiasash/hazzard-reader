@@ -1135,7 +1135,9 @@ function rememberTabVisit(snapshot){
   if(!Object.hasOwn(tabRoots,key))return;
   if(panel.open&&panel.dataset.currentPane==='contents')return;
   const batch=history.state?.bonusBatch;
-  const rememberNext=!panel.open&&cid==='bank'&&batch&&!batch.overdue&&document.querySelector('#mcqViewport:not([hidden]) .mcq-stem');
+  // A Quick 4 result can leave the rest of its Next batch unanswered.
+  const rememberNext=!panel.open&&cid==='bank'&&batch&&!batch.overdue&&
+    (batch.next&&history.state?.todaySession?.quick4||document.querySelector('#mcqViewport:not([hidden]) .mcq-stem'));
   HazzardScreenResume.rememberTab(key,snapshot,rememberNext);
 }
 function restoreTabViewport(visit,snapshot){

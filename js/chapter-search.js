@@ -421,6 +421,16 @@ async function searchChapters(groups){
     const chapter=baseChapterId(entry.number);
     return {chapter,label:notebookTitle(chapter)};
   };
+  // A result opens the view it names, even if the last reading place
+  // was in another tab. A missing anchor goes to the chapter start.
+  function passage(id,view,original,hit){
+    const focus=view==='Summary'?'&focus=full':view==='Revision'?'&focus=revision':'';
+    const href='?chapter='+encodeURIComponent(id)+focus+'&chapterTop=1';
+    if(!hit?.length)return href;
+    const lo=Math.max(0,hit.at-65),end=hit.at+hit.length;
+    const target={q:original.slice(hit.at,end),excerpt:original.slice(lo,end+100),offset:hit.at-lo,partial:hit.partial};
+    return href+'#search-'+encodeURIComponent(JSON.stringify(target));
+  }
   // The chapters whose title answers the typed words. A listed name opens its chapter, and one wrong letter in a single
   // typed word still finds the title that holds the word. A chapter reached by a loosely read name or another spelling is
   // such a place too: it follows the places that match as typed.
@@ -439,7 +449,8 @@ async function searchChapters(groups){
       if(!queryHit||chapterOnly&&!exactNumber)continue;
       const useSummary=wants('summary')&&manifestChapters.some(e=>String(e.number)===study);
       if(useSummary||wants('book')){
-        add({...place(entry),text,titleMatch:preferred===base||!queryHit.partial&&queryHit.at===text.indexOf(entry.title),hit:exactNumber?{...queryHit,exact:true}:queryHit,heading:true,source:useSummary?'Summary':'Book',href:'?chapter='+encodeURIComponent(useSummary?study:base)});
+        const view=useSummary?'Summary':'Book';
+        add({...place(entry),text,titleMatch:preferred===base||!queryHit.partial&&queryHit.at===text.indexOf(entry.title),hit:exactNumber?{...queryHit,exact:true}:queryHit,heading:true,source:view,href:passage(useSummary?study:base,view,text,chapterOnly?null:queryHit)});
       }
     }
   }
@@ -494,6 +505,10 @@ async function searchChapters(groups){
        const hasText=wants(summary?'summary':'book'),tests=testSections?.[id]||[];
        if(!hasText&&!wants('table')&&!tests.length)return;
       const found=new Set(),tableByBlock=new Map(),tableHits=new Map();
+      // Key numbers is a Revision section, including its indexed table.
+      const first=summary&&id!=='articles'?blocks.indexOf('Key numbers'):-1;
+      const next=first<0?-1:blocks.findIndex((_,i)=>i>first&&kinds[i]==='heading');
+      const viewFor=i=>!summary?'Book':first>=0&&i>=first&&(next<0||i<next)?'Revision':'Summary';
       for(const table of tables)if(table.caption)for(const i of table.blocks)tableByBlock.set(i,table);
       for(let i=0;i<blocks.length;i++){
         const original=blocks[i];
@@ -506,25 +521,26 @@ async function searchChapters(groups){
         if(!hit)continue;
         if(tableInfo){
           const previous=tableHits.get(tableInfo);
-          if(!previous||previous.partial&&!hit.partial||!previous.exact&&hit.exact||previous.guess&&!hit.guess&&!hit.partial)tableHits.set(tableInfo,hit);
+          if(!previous||previous.partial&&!hit.partial||!previous.exact&&hit.exact||previous.guess&&!hit.guess&&!hit.partial)tableHits.set(tableInfo,{...hit,index:i});
           continue;
         }
         const text=cleanSearchSnippet(original);
         if(found.has(text)||heading&&text===entry.title.replace(/ — Study$/i,''))continue;
         found.add(text);
-        const lo=Math.max(0,hit.at-65),hi=Math.min(original.length,hit.at+hit.length+100);
-        const dest={q:hit.term,excerpt:original.slice(lo,hi),offset:hit.at-lo,partial:hit.partial};
+        const view=viewFor(i);
         const cleanedHit=text===original?hit:match(text,heading);
         add({...info,text:cleanedHit?text:original,hit:cleanedHit||hit,heading,number:table||kind==='number',
-          source:table?'Table':question?'Question':summary?'Summary':'Book',
-          href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest))});
+          source:table?'Table':question?'Question':view,href:passage(id,view,original,hit)});
       }
       for(const [table,hit] of tableHits){
-        const text=cleanSearchSnippet(table.caption),captionHit=match(text,true);
-        const original=blocks[table.anchor],term=original.slice(0,70);
-        const dest={q:term,excerpt:original.slice(0,160),offset:0,partial:true};
+        // A printed table can occur in both Summary and Revision under
+        // different captions. Follow the matched copy, not the first one.
+        const view=viewFor(hit.index);
+        const caption=kinds[hit.index]==='table-title'&&view!==viewFor(table.anchor)?blocks[hit.index]:table.caption;
+        const text=cleanSearchSnippet(caption),captionHit=match(text,true);
         add({...info,text,hit:captionHit&&captionHit.partial===hit.partial?captionHit:{...hit,at:0,length:0},
-          heading:true,number:true,source:'Table',href:'?chapter='+encodeURIComponent(id)+'#search-'+encodeURIComponent(JSON.stringify(dest)),tableCaption:true,view:/s$/.test(id)?'Summary':'Book'});
+          heading:true,number:true,source:view==='Revision'?view:'Table',
+          href:passage(id,view,blocks[hit.index],hit),tableCaption:true,view});
       }
      }
      source(HazzardHealth.trouble.readingIndex,readingIndex,readingIndex.read,pages=>{
@@ -597,7 +613,7 @@ async function searchChapters(groups){
        try{
          await HazzardLoadScript('js/law-cards.js');
          for(const row of await HazzardLawCards.searchHarrison(match)){
-           add({...row,chapter:'harrison',label:'Harrison lessons',source:'Book'});
+           add({...row,chapter:'harrison',label:'Harrison lessons',source:'Harrison'});
          }
          showFirstMatches();
        }catch{problems.push(HazzardHealth.trouble.harrisonSearch);}

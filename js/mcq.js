@@ -510,9 +510,17 @@ window.HazzardMCQ = (() => {
     if(!pair||q.kind!=='past'||questionScript(q).dir!=='rtl')return rich(text);
     return '<p dir="rtl"><bdi dir="ltr">'+escape(pair[1])+'</bdi> <bdi dir="ltr" class="mcq-short-bracket">'+escape(pair[2])+'</bdi></p>';
   }
+  // A struck option and its circle perform the same action. Keep the attempt's
+  // own cross-out handler, including the paper clock and any existing selection.
+  function questionButton(target){
+    const button=target.closest('button');
+    return button?.matches('.is-crossed > .mcq-option:enabled')?
+      button.parentElement.querySelector('[data-cross]'):button;
+  }
   function showCrossed(row,button,out){
     const letter=row.querySelector('.mcq-letter').textContent,note=row.querySelector('.mcq-option-note');
     row.classList.toggle('is-crossed',out);button.setAttribute('aria-pressed',String(out));
+    if(!out&&!row.parentElement.querySelector('.is-crossed'))row.closest('.mcq-question')?.querySelector('.cross-out-hint')?.remove();
     if(note)note.textContent='Option '+letter+(out?', crossed out':'');
     button.setAttribute('aria-label',(out?'Restore':'Cross out')+' option '+letter);
   }
@@ -522,7 +530,7 @@ window.HazzardMCQ = (() => {
       if(sessionStorage.getItem(key))return;
       sessionStorage.setItem(key,'1');
       const hint=document.createElement('p');hint.className='cross-out-hint meta';hint.setAttribute('role','status');
-      hint.textContent='Tap the circle again to restore this option.';host.querySelector('.mcq-options')?.after(hint);
+      hint.textContent='Tap the crossed-out option or its circle to restore it.';host.querySelector('.mcq-options')?.after(hint);
     }catch{}
   }
   function questionScript(q){
@@ -1178,8 +1186,11 @@ window.HazzardMCQ = (() => {
     todayNew:({candidates,count,day,run,topics,weakSlots,prior})=>drawTodayNew(candidates.filter(dailyEligible),count,day,run,topics,weakSlots,prior),
     // Take a short sitting only from unfilled Today slots. Its existing
     // draw already accounts for weak topics, paper shares and twin questions.
-    quickFour:({rows,review,done})=>{
-      const open=rows.filter(q=>!done(q)),due=open.filter(review),fresh=open.filter(q=>!review(q));
+    quickFour:({rows,review,done,next})=>{
+      const open=rows.filter(q=>!done(q));
+      // Next already drew and ordered its new questions. Continue that same list.
+      if(next)return open.slice(0,4).map(q=>q.id);
+      const due=open.filter(review),fresh=open.filter(q=>!review(q));
       const chosen=due.slice(0,1),places=Math.min(4-chosen.length,fresh.length);
       if(places){
         const past=fresh.filter(q=>q.kind==='past'),practice=fresh.filter(q=>q.kind==='practice');
@@ -1431,11 +1442,46 @@ window.HazzardMCQ = (() => {
     });
     return {html,flush,get dirty(){return dirty;},set dirty(input){dirty=input;}};
   }
+  // Answers and source links share the space between the header and the fixed controls.
+  function questionWindow(host){
+    const zoom=parseFloat(getComputedStyle(document.documentElement).zoom)||1;
+    const hostRect=host.getBoundingClientRect();
+    let visibleTop=hostRect.top;
+    const headerEl=document.getElementById('chapterHeader');
+    if(headerEl){
+      const hr=headerEl.getBoundingClientRect();
+      if(hr.height>0&&hr.bottom>visibleTop&&hr.top<hostRect.bottom)visibleTop=Math.max(visibleTop,hr.bottom);
+    }
+    const footer=host.querySelector(':scope > .mcq-actions,:scope > .sim-actions');
+    let visibleBottom=footer?.getBoundingClientRect().top??hostRect.bottom;
+    const vv=window.visualViewport;
+    if(vv)visibleBottom=Math.min(visibleBottom,vv.offsetTop+vv.height);
+    const tabs=document.getElementById('appTabs');
+    if(tabs&&!tabs.hidden&&getComputedStyle(tabs).display!=='none'){
+      const tr=tabs.getBoundingClientRect();
+      if(tr.height>0&&tr.top<visibleBottom&&tr.bottom>visibleTop)visibleBottom=Math.min(visibleBottom,tr.top);
+    }
+    return {zoom,visibleTop,visibleBottom};
+  }
   // A reference can be mounted again after the law or exam links arrive.
   // Each screen remembers the painted link in its own history entry.
   function bindSourceReturn(host,listen){
     const selector='.answer-sources a[href],.mcq-explanation a[href]';
     listen(host,'click',event=>{
+      const fold=event.target.closest('.answer-sources > summary')?.parentElement;
+      if(fold&&!fold.open){
+        // Only a deliberate opening should scroll. Back restores the precise followed link below.
+        requestAnimationFrame(()=>{
+          if(!fold.open||!fold.isConnected||host.hidden)return;
+          const {zoom,visibleTop,visibleBottom}=questionWindow(host);
+          const links=[...fold.querySelectorAll('a[href]')].filter(a=>a.getClientRects().length);
+          const target=links[1]||links[0]||fold;
+          const bottom=target.getBoundingClientRect().bottom+6*zoom;
+          const first=(links[0]||fold).getBoundingClientRect().top;
+          const delta=Math.min(bottom-visibleBottom,first-visibleTop-6*zoom);
+          if(delta>0)host.scrollTop+=Math.ceil(delta/zoom);
+        });
+      }
       const link=event.target.closest(selector);
       if(!link||link.origin!==location.origin||event.ctrlKey||event.metaKey||event.altKey||event.shiftKey)return;
       const question=link.closest('[data-bank-id]');
@@ -1476,7 +1522,7 @@ window.HazzardMCQ = (() => {
     mountQuestionControls,drillTier,emptyLog,escape,failedNotes,generated,isAnnulledOfficial,
     grade,json,loadAliases,logAction,matchesLevel,matchesYear,membership,studyChapter,mergeLog,samePaper,mergePaperAnswers,mergeStore,migrateSaved,
     newSeed,normalizeSource,openPreview,optionOrder,persistedAnswer,plainText,practiceURL,preload,
-    preview,bindSourceReturn,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
+    preview,bindSourceReturn,questionWindow,questionImagesHTML,questionNotes,questionScript,rawValue,readPaper,readPracticePlace,readSaved,
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
     stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
@@ -1484,7 +1530,7 @@ window.HazzardMCQ = (() => {
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };
-  return {escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,chapterLabel,crossHint,showCrossed,optionRowsHTML,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,questionButton,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,chapterLabel,crossHint,showCrossed,optionRowsHTML,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

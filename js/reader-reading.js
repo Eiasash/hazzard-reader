@@ -384,7 +384,10 @@ async function revealSearch(payload,url){
   const offset=Number.isInteger(target.offset)?target.offset:expected.indexOf(query);
   if(offset<0)return false;
   let best=null;
-  for(const block of searchBlocks(root,true)){
+  // A new Chapters link carries its own view. Old links still search
+  // both modes so the original passage can reveal the appropriate tab.
+  const fixedView=url.searchParams.has('focus');
+  for(const block of searchBlocks(root,!fixedView)){
     // Generated inline labels can split an otherwise exact phrase.
     if(!query.includes(' ')&&!block.textContent.toLowerCase().includes(query))continue;
     const map=blockTextMap(block),text=map.text.toLowerCase();
@@ -1272,7 +1275,7 @@ async function landAtSource(url,state,back,snap,reload){
   }
   host.copy.querySelectorAll('[data-exam-destination]').forEach(n=>delete n.dataset.examDestination);
   if(done&&host.cid!=='drugs'){scrollReadingTo(0);host.landedScrollTop=0;}
-  if(h.startsWith('search-')){done=await revealSearch(h.slice(7),url)}
+  if(h.startsWith('search-')){done=await revealSearch(h.slice(7),url)||done}
   else if(h.startsWith('saved-context-')){
     // A link to nearby words never pretends they are the original highlight.
     const id=h.slice('saved-context-'.length),saved=readHighlights();

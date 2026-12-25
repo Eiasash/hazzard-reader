@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1013",
+      "date": "2026-12-25",
+      "changes": [
+        "Quick 4 shows how many questions remain in the next round. Once Today is done, it continues with new questions.",
+        "Tap a crossed-out choice to restore it. After a miss, the reason for your choice comes into view.",
+        "Saved reading opens a related passage. Search opens the tab named in the result.",
+        "Short lab results stay together in Hebrew and English. Lab tables take less scrolling."
+      ]
+    },
+    {
       "version": "v1012",
       "date": "2026-12-25",
       "changes": [
