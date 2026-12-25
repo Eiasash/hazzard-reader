@@ -247,7 +247,7 @@ Direct multifactorial delivery appears to outperform referral to routine service
 
 ```flow
 Frail after discharge, in a subacute hospital or in a care home, rather than living in the community?
-yes: Avoid a home exercise program after discharge; one raised falls by 43%. Give supervised exercise or multifactorial care in the institution instead
+yes: Avoid an unsupervised home exercise program after discharge; one raised falls by 43%. Give supervised exercise or multifactorial care in the institution instead
 no: In the community, start exercise that strongly challenges balance, three or more hours a week, or rapid stepping. Offer surgery for the first cataract, single-lens distance glasses to active outdoor wearers of multifocals, and podiatry. Add home safety by an occupational therapist for people at high risk or with severe visual loss. Give multifactorial care directly, not by referral. -> When falls keep recurring without a cause and gait and balance are intact, look for cardioinhibitory carotid sinus hypersensitivity, which pacing helps
 ```
 

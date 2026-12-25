@@ -316508,24 +316508,6 @@
       "firstSix": "High energy high protein supplements are",
       "sha256": "daf12fa29ee25a7266e52d452422d23ced6bc99a372888fc56fa929957669082"
     },
-    "study/46s/sentence/791271d1c02d1c259976@791271d1c02d1c2599761e3cf3143970389e040627d9d63d0eb1a4b1422fa18c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "However providing tube feeding to persons",
-      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267"
-    },
-    "study/46s/sentence/b66b771bc361cb4efcc1@b66b771bc361cb4efcc18bdfd96af39a8f7517c3c86b781c253db1a35e3ced47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Individuals receiving enteral nutrition via a",
-      "sha256": "cf0553112821eefe68f723c9850830e4115b32f71a2ead0ae891c3872ea47a64"
-    },
-    "study/46s/sentence/25c5cb5235b7fd3b05ce~2@25c5cb5235b7fd3b05ce38698b21d8933bc4a2ee8eb392e44d26e18472cac416": {
-      "source": "Hazzard 8e",
-      "locator": "p. 692",
-      "firstSix": "Tube feeding formulas also contribute to",
-      "sha256": "9812835349ed98f3714f1ec3fb7f863d01e3d56f0dcb41a2c435572bb5760cb7"
-    },
     "study/46s/sentence/25c5cb5235b7fd3b05ce@25c5cb5235b7fd3b05ce38698b21d8933bc4a2ee8eb392e44d26e18472cac416": {
       "source": "Hazzard 8e",
       "locator": "p. 692",
@@ -316844,24 +316826,6 @@
       "firstSix": "Demographic characteristics African-American race and advanced",
       "sha256": "43e973b1d6de88f7e08f46a724a3b42a0e00e16932c16a8031250d130cfd5194"
     },
-    "study/46s/sentence/7289ed687571c67db697@7289ed687571c67db697128282b3df7fc03cdcf21f77924679822f43ef6e1f56": {
-      "source": "Hazzard 8e",
-      "locator": "p. 683",
-      "firstSix": "Intensive care unit patients with sepsis",
-      "sha256": "5c645bb986bc62d1d21e14004a839204f3c3ae2597f1bb2a70be2c2bbaf589ad"
-    },
-    "study/46s/sentence/625d9dd0b01cb993ca8c@625d9dd0b01cb993ca8c010c6dfbae27badb60a2d634859dcfd114e2b4c04dbd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "Patients admitted with any diagnosis reducing",
-      "sha256": "835466c12329b73f822739c6753cfd30674bb6c4530103a5fcdf550d09699836"
-    },
-    "study/46s/sentence/8f4d8a089d86bd9f4fdd@8f4d8a089d86bd9f4fdde95eadb907e4266388cefb755c437cdd14b1128c87b6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 682",
-      "firstSix": "All persons who have had a",
-      "sha256": "88eaeb165fdcb535280f2d3d78e2c8761617b01f9538e111a125974a86def24b"
-    },
     "study/46s/sentence/f2a5978a505b4a32b488@f2a5978a505b4a32b488ebd05e53541318cd33d129586614afe499a7628d7695": {
       "source": "Hazzard 8e",
       "locator": "p. 683",
@@ -316934,35 +316898,11 @@
       "firstSix": "The recommended time interval for full",
       "sha256": "31d87d01f59a1be21495d38341ab2b9ddca3523ae84b5a9eeb8be0a97d726f5a"
     },
-    "study/46s/sentence/ab7680d236f7716f96b4@ab7680d236f7716f96b4a8478150f5b4d27256dadc1dee8aa0c7250f54be2eab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Position the patient at a 30-degree",
-      "sha256": "bf6549cf8a1e83537047e794c0ffd492a2246985d874be5a7b0b475777fff773"
-    },
-    "study/46s/sentence/42d42eebadd5ab2a4a18@42d42eebadd5ab2a4a18ba3ea17f1b7c2585df6ba3cc8f01f6637c6aab5bb827": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "The legs should be separated with",
-      "sha256": "bbc075ab7ae745cbaa11452bff2b97162afdaa8d5870008d78530a8ea893f93a"
-    },
     "study/46s/row/48c8d846ce59912f864b@bc7cd2e50d1eabd79b30d34add5235bf5dec33130cf3a8dba0b0227151ffc666": {
       "source": "Hazzard 8e",
       "locator": "p. 684",
       "firstSix": "Maintain the head of the bed",
       "sha256": "853b6b3e2a43fbd86f3dae209713763dd60a97ac611a2b78369831d1ffeb2450"
-    },
-    "study/46s/sentence/bc7cd2e50d1eabd79b30@bc7cd2e50d1eabd79b30d34add5235bf5dec33130cf3a8dba0b0227151ffc666": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Maintain the head of the bed",
-      "sha256": "853b6b3e2a43fbd86f3dae209713763dd60a97ac611a2b78369831d1ffeb2450"
-    },
-    "study/46s/sentence/877830552951b548f348@877830552951b548f3485d560d99ce9e1316477e8137c4613bbd96e3aca48da7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "Turning sheets and overlays are useful",
-      "sha256": "d0c9471510214986144f8bbd17958f2c50f72548a785cadf5783e8f537bae3e9"
     },
     "study/46s/row/48c8d846ce59912f864b@e2d46aa49dc379678441c95c14e526ffcc4c0de764e0dd0038fbc509b97f46fe": {
       "source": "Hazzard 8e",
@@ -316975,12 +316915,6 @@
       "locator": "p. 684",
       "firstSix": "Individuals at risk for PI development",
       "sha256": "1518459322a25e759241a37d6e0defba58a935ed721e7d911c7f84e14f425cdb"
-    },
-    "study/46s/sentence/f65a7cf743bd30e5b002@f65a7cf743bd30e5b0029c81ce102dc2179d4c0ea574b1a9f94cf3c541a2b237": {
-      "source": "Hazzard 8e",
-      "locator": "p. 684",
-      "firstSix": "When possible individuals who are able",
-      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
     },
     "study/46s/sentence/6b84d9c3a595a725a719@6b84d9c3a595a725a7198cbdc1b4970cbbe0f3c8a51edff904383e486c4acb9d": {
       "source": "Hazzard 8e",
@@ -317221,36 +317155,6 @@
       "locator": "p. 689",
       "firstSix": "In general the patient should not",
       "sha256": "12351117d172d9b9d54fa12815112eb1471d621840910cf666d41178eba2c93d"
-    },
-    "study/46s/sentence/3a6aabc86e2766b89278@3a6aabc86e2766b8927826c0a292eb26297773841bc253ebcf1c2e4b1641dce6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "If the PI is on the",
-      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
-    },
-    "study/46s/sentence/bd080ad34223d91ab63a@bd080ad34223d91ab63aa3125666bdafee790ee4d7e16ee9eb42e0d602724682": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "When PI occurs on the ischium",
-      "sha256": "e49193a5f390c02813f78b75014997d9e3d81ffb72b3255ed8f8d4331ff74c56"
-    },
-    "study/46s/sentence/fb233d22157df51019a6@fb233d22157df51019a6955022e0027d853b92bc8b27d0a01b778da81ace691c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "Usually a compromise is best for",
-      "sha256": "eea1a921953efeb56370e558d49861b1a1f3c0e134a0b1474c0e5abdc0ef882f"
-    },
-    "study/46s/sentence/600dc2b26412e2bf8b90@600dc2b26412e2bf8b905d9880ede4a3a0e2488331cc2306ef0ba2635174dddf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "PI on the heel should be",
-      "sha256": "831d3c8d185dd3d6d80e076015cf39268e0d0028d1436e88056c12e4244d53fb"
-    },
-    "study/46s/sentence/a1111465dc1688e676b1@a1111465dc1688e676b12a54a598eab408adc7c0962b4444482be696de951376": {
-      "source": "Hazzard 8e",
-      "locator": "p. 690",
-      "firstSix": "Pillows are unreliable often collapse under",
-      "sha256": "e9f0583c54c00e61d365982c3b7701dd33682c1bcd02a63790011f31b0a78c7e"
     },
     "study/46s/sentence/7d854b36eca4799fdc9f@7d854b36eca4799fdc9f9274816c83c6976e405149a258b413cbac79465aa12f": {
       "source": "Hazzard 8e",
@@ -317493,30 +317397,6 @@
       "firstSix": "Clinical studies show 60 of chronic",
       "sha256": "fc370ce05ddd094c4e40551c2f0cd71fd8af840d14d9b218176f59c64046ae6b"
     },
-    "study/46s/sentence/cfa8c84fb9fa0dcbdc97@cfa8c84fb9fa0dcbdc978c09983d3f8cad27b0c0fff040d8e342b6d7198206cc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Regardless of the type of topical",
-      "sha256": "45deda3469b87743b758140f5e368c00b0d186f3ca4b2b099016d4b25aa445f7"
-    },
-    "study/46s/sentence/bb3152990d043d471db5@bb3152990d043d471db5d96e934210603dc5ac2f9bcc60014fdcf5badf65eece": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Cadexomer iodine medical-grade honey silver and",
-      "sha256": "44e549682a1b01dbf6f04273d38400a385451ac5e8c7340ce5ce7bfcf3b99dd8"
-    },
-    "study/46s/sentence/01ef8acb83aeeebecbd2@01ef8acb83aeeebecbd204c357ea17a9d013bf94b5de7b058e4647cfac12d95f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "Mupirocin is effective against MRSA",
-      "sha256": "72a75fe9c55870cc9c0dc4fe9a09aacab8fd68f822044d13a8047ca27856f985"
-    },
-    "study/46s/sentence/1f779179d3843fe1f55a@1f779179d3843fe1f55a97a0d5056be002df8e628122480064e74aac5ede7f31": {
-      "source": "Hazzard 8e",
-      "locator": "p. 697",
-      "firstSix": "PI with odorous drainage in patients",
-      "sha256": "faeab49099a5d1b6656fabe6cf561262fd9ae0e7f37f511c1bd7996ed7025c87"
-    },
     "study/46s/sentence/398fb5cc88538ba57e9e@398fb5cc88538ba57e9e52a1e284fe9c6699eb690110d465d059569542c49564": {
       "source": "Hazzard 8e",
       "locator": "p. 695",
@@ -317559,12 +317439,6 @@
       "firstSix": "Fever may be blunted in patients",
       "sha256": "2ed0bce245d7288fc75c132bb82550397e33297df232c8c6613e77bb09040bc0"
     },
-    "study/46s/sentence/4093d716ba9c3554cd2c@4093d716ba9c3554cd2c59d66ca76a5baf7bd74ea2561f7263509a92e3e95efe": {
-      "source": "Hazzard 8e",
-      "locator": "p. 695",
-      "firstSix": "Management of osteomyelitis includes surgical debridement",
-      "sha256": "d73ff8a59648f016a9c4a1bf117db929aa070c306fb4924afee5da2802888574"
-    },
     "study/46s/sentence/8d074ddece96606726f7@8d074ddece96606726f7a14c96e6ec59acc3729b3500c0932cb71c336e93d553": {
       "source": "Hazzard 8e",
       "locator": "p. 697",
@@ -317576,24 +317450,6 @@
       "locator": "p. 697",
       "firstSix": "Systemic antibiotics should be initiated for",
       "sha256": "e2b5d8559f9292e5cbed3fb3bebb6f5bb86a91cbb64af1c6cff2403a1da295cb"
-    },
-    "study/46s/sentence/f26c17906bd4a400ad83@f26c17906bd4a400ad83ab1d31798b730c3ad7d37c2cb18f3342341556623817": {
-      "source": "guidelines/PMC11403384-WHS-pressure-ulcer-guidelines-2023-update-fulltext.xml",
-      "locator": "section: Principle (revised):",
-      "firstSix": "Systemic antibiotics are recommended only when",
-      "sha256": "6981fd446f0a1d7ab43983a70425a51e9c8b8828d2c20ecaa532c61fe3f9953c"
-    },
-    "study/46s/sentence/b4b4f2f0049232e32b8d@b4b4f2f0049232e32b8da7cd7106bbec9251eda406c7a63ef16d491f9a955c50": {
-      "source": "Harrison 22e",
-      "locator": "p. 1038",
-      "firstSix": "Fever may be blunted in patients",
-      "sha256": "2ed0bce245d7288fc75c132bb82550397e33297df232c8c6613e77bb09040bc0"
-    },
-    "study/46s/sentence/0d39b1414676cef57464@0d39b1414676cef574645d181627a8b12c507c3fbf39ebbbbdae415e09610ca0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 696",
-      "firstSix": "A PI should be surgically debrided",
-      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
     },
     "study/46s/sentence/e9e26ed6b7685df62dd6@e9e26ed6b7685df62dd6cf1c95eb9ca426236a64815b1136f8131a3a00dc07cb": {
       "source": "Hazzard 8e",
@@ -317792,36 +317648,6 @@
       "locator": "p. 698",
       "firstSix": "PI should be dressed with highly",
       "sha256": "177ba2f0bbec9a177f56a3748f17133dea5ce59dca4c5aed710bd39bfe99976a"
-    },
-    "study/46s/sentence/cc470982e74929c83ddb@cc470982e74929c83ddbbe430f3d29ab9db0b5691e57ef00532238ecaec2121d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Odorous drainage should be treated with",
-      "sha256": "38a55dec7b841946d04c4b58cc469da7ca20c8de0cd7cb1a4359932445f48d9f"
-    },
-    "study/46s/sentence/2fbced9afef3c919dfa1@2fbced9afef3c919dfa193d3c791e2283f4a003ba37ea079d62cc27332ac944b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "The odor can be concealed with",
-      "sha256": "95fdfaee1f44f02654cd13746bfc66b813098eb6734ed29f59390855eba79a78"
-    },
-    "study/46s/sentence/1726f8f54c45588d69cf@1726f8f54c45588d69cf65b2763bc9b135d29e828610227ab1c38d0b7eee08c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Palliative PI care may include adequate",
-      "sha256": "1f93affc185f51264517745d8bbf2f6334df41b3e95c58b71f3af9aa054787bd"
-    },
-    "study/46s/sentence/addfb75837042e342f0e@addfb75837042e342f0e990bdcdabd33d12a846a1e91b26beecc7957704e8d30": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Prevention should still consist of use",
-      "sha256": "4cb93008379d27900f24d19ff3bb3108bd7d510842b7f2098b43119c2cf3525f"
-    },
-    "study/46s/sentence/747bb64ce91f2a915fbf@747bb64ce91f2a915fbf66dd606025ee792415fd23a463ef29c03f8338572cf4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 698",
-      "firstSix": "Providing pain medication 30 to 40",
-      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
     },
     "study/46s/row/a8b95195e51532eacdbd@0ef807d8d4133fbd86cce2d71bdc6d495ed007588e1d0e3eadf3bab91717dabf": {
       "source": "Hazzard 8e",
@@ -319648,18 +319474,6 @@
       "firstSix": "The effect of exercise alone as",
       "sha256": "3062c7284d38f640bd1f940e98b532e522184f077e6ac2a43585ded82f579073"
     },
-    "study/43s/diagram/1d23cb70fd8c9fad10b6@bb8b33aafb23595890a32ab31d914325ee6c38f319ce8dd4399c60b7efccc899": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "In fact one home-based exercise program",
-      "sha256": "fa6970f15f3ebd7c1d9177ae8811ba8fa123c9459b927f51a8bf0038166891fe"
-    },
-    "study/43s/diagram/1d23cb70fd8c9fad10b6@013e00716ea051d2b0e56cadd4f0b30814459a07860570a030f0ca49453b2424": {
-      "source": "Hazzard 8e",
-      "locator": "p. 639",
-      "firstSix": "This area requires further investigation as",
-      "sha256": "5d369e7c8932fe6b104bc25c6125b3a615e630f80d11842e2cb52bd55853ddce"
-    },
     "study/43s/diagram/147ebe000f618af29ce4@f9c0873e771004312ebb6eb870061d7ff11987ae5e2ba9744206005a77448a87": {
       "source": "Hazzard 8e",
       "locator": "p. 638",
@@ -320380,60 +320194,6 @@
       "firstSix": "For example when a patient achieves",
       "sha256": "e6d93daa107d9c6c8790e47a9f41e79900c54e459a9365e7c48d49a4b6520812"
     },
-    "study/55s/row/89c63e722f6360195861@273ec3cf7c00917e7a8247d10c9f728ab4080c4772ca65145d8248ee2d022aaf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Exercise to Increase Aerobic Capacity Exercise",
-      "sha256": "814b551bdc1d18944aeea4c7ba1e4694bb8560970e2921baead0aa6547290d09"
-    },
-    "study/55s/row/89c63e722f6360195861@d89d31dcbba115382567b2fc45d252487f4235512e3fcb808b34aafbb4d32022": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "To achieve benefits endurance training needs",
-      "sha256": "16caf7df5e354a6cab42e34c8098168c94d2d6c93b8dbf2821ff20a3e1de3a7f"
-    },
-    "study/55s/row/89c63e722f6360195861@952a971673bd5b564c7bf398d4f26adf25455c8de6fdf5c0e62b2d84dcb4ebec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Older adults who are beginning a",
-      "sha256": "4cdd52f6c713f9f86b9aa1c3f2eae52fcf7007659a24b48659e0bf1dfa098284"
-    },
-    "study/55s/row/89c63e722f6360195861@9b39a93877a6c9bfe8f4fa906bc9616049ac0f9a244eaae7b66a8e034bb93f87": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "In fact several sessions of shorter",
-      "sha256": "f00a91dc8b8fedce99242de4b1ba43308048347bea3f4448b985254b6f1f8b8d"
-    },
-    "study/55s/row/89c63e722f6360195861@5c8d3e17154e578308457037f358337bb2340bfdcb1bc83fd12c52ee76181838": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "From a functional perspective activities such",
-      "sha256": "59b5c4d37a9bc577996a561ec25d8998ac99afe90d9e81d27e6b3b88dfab9676"
-    },
-    "study/55s/row/89c63e722f6360195861@e20405938984d4720d0fc9e002893038750ed7db33a20683adef5ebd88c7369a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Regular aerobic exercise has been shown",
-      "sha256": "d56accc1e395b9eca97f04c70335c7110cf872ac486d605efdbb255c0b78edf2"
-    },
-    "study/55s/row/89c63e722f6360195861@417c71ea5ed449f6ed48819ab12984f6db96f2c4dc41526b3bf443c3343477f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 824",
-      "firstSix": "Although aerobic exercise often does not",
-      "sha256": "98208e91eba31ed30365279f3807a55ab13d77ae187dda67ad70783de18bbbb2"
-    },
-    "study/55s/row/89c63e722f6360195861@b61192b50c3fafdcb58333b6b40c99659627a4e179ebf791b0c17286c8712894": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "participation in a regular endurance exercise",
-      "sha256": "7b026d02defce1124e63137cfa747d9d1b0c3de30f58d067cc09e938cbcc1ed9"
-    },
-    "study/55s/row/89c63e722f6360195861@be7705539a17a19bdbcd590c32d98435dcade77d4f573b2e30787718b52457d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Persons with chronic pulmonary disease typically",
-      "sha256": "d5131467949663283130a80265d8d0f0556f08c8e14fb6d774a4483fcc494968"
-    },
     "study/55s/row/615010f17d8127dac271@1182e9e29885c5b2ffe228b468035253cfff3307c159876a2f163456fd3c5fe1": {
       "source": "Hazzard 8e",
       "locator": "p. 825",
@@ -320842,42 +320602,6 @@
       "firstSix": "This exception allows the clinician to",
       "sha256": "1b9e9225aef0ad0af104c8baf1b7a3a6ae2d6590bb4ac9c5b6c654d84556ace4"
     },
-    "study/55s/row/13ebef5712cc47b57746@6a374c9dc1db90e7d446687323d93cf2394db9be7f97dbfbb0379f7779395d00": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
-      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0"
-    },
-    "study/55s/row/13ebef5712cc47b57746@86f815e64c5fe64043405c2ee7bbef7260b3b362f1bae7227a00089ae08e361d": {
-      "source": "guidelines/PMC3537742-Barthel-Collin-stroke-rehabilitation-fulltext.xml",
-      "locator": "section: Measurements",
-      "firstSix": "The total score ranges from 0",
-      "sha256": "6bab0d63a050c3ea596069561cf500d0a6402c4ce6d1235fb4067d09dc4b6dcd"
-    },
-    "study/55s/row/13ebef5712cc47b57746@b41bcb24ad88b7525fac18300c37f4b725c7f3d6eaa9d181ae39a35ac03b5dd8": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "כלJמעוכבJדריכ הJכאמורJבסעיף J J5.3'J ב שלעיל",
-      "sha256": "d2f77eeb7f3819b12fc5725c4fb21520c9771659c1b214315f6b7e4781187248"
-    },
-    "study/55s/row/13ebef5712cc47b57746@4b1c38917ef2b84a0e5529c7a956f5da8b6f9fe8b0f84a6d10dbcf443fdec6be": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "J Jהתנאים Jהמשפחתיים J סוציאליים Jוהסביבתיים",
-      "sha256": "b3e0a472117cd02583e71133d69c9a9184243e90d4a515ebb609b68190404bde"
-    },
-    "study/55s/row/13ebef5712cc47b57746@2381889c28fa593ba503f72f5492e54ccfb32db115c9afa9bc46a2fb35df7ce1": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
-      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3"
-    },
-    "study/55s/row/13ebef5712cc47b57746@1a3deb2c3568d50b36a642cecb1b0f2e757b3f9dea199c7a0ccaeae54f726b20": {
-      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
-      "locator": "PDF p. 7",
-      "firstSix": "JלמטופליםJבשיקוםJנוירולוגיJלפחות25Jימים",
-      "sha256": "24e60b1bd3800594554444e7628252e026bcab49595ad13b5ac24d39730cc4c5"
-    },
     "study/55s/row/7ab11d1ec6e0e98e68d5@a5bc8585fa8627f4d1bd08d6e8bee1ec5d31954ef3f4511cd7f09c3b00faba80": {
       "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
       "locator": "PDF p. 5",
@@ -320919,24 +320643,6 @@
       "locator": "p. 820",
       "firstSix": "The University of Alabama at Birmingham",
       "sha256": "99fa1a6ee0da98812d72df3aa1ff9e6a3d853c22879928ab8b80a1be70269450"
-    },
-    "study/55s/row/c7dae2d9d89adb265cd7@8945548bfc07c825523c7c5dcc357c8a8f6020a463630fe89c09d29d1cd48337": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Vital signs and blood glucose levels",
-      "sha256": "1719e9b97756397f88bae378beb6e677021a02c612a9bbf78bc67fea3171cca5"
-    },
-    "study/55s/row/c7dae2d9d89adb265cd7@008b0b52cc5113b42dfc0f3b160f9153c00d6b3237e801a6cca0222ae56bd6b3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 825",
-      "firstSix": "Persons who are beginning an exercise",
-      "sha256": "c8d056f054b6d2461d28cf8f09e99ae87b2aa2cc54e9a388b522675d92117ff5"
-    },
-    "study/55s/row/c7dae2d9d89adb265cd7@b9d42a44d5c571d1f314f435d1385bd8f2bfeb757947dcdb9b101701742846ea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 821",
-      "firstSix": "For example a patient with chronic",
-      "sha256": "22d78c5618f6be3f53b74174fa6817368872ef27a2f78a58accefc12c61e98ed"
     },
     "study/55s/row/5c69096770133289bfe0@f88cd9a19dd00dd5212ef93b788a745a8bd6daf037fd6a751c1bff2ccddc4d01": {
       "source": "Hazzard 8e",
@@ -321189,12 +320895,6 @@
       "locator": "p. 1177",
       "firstSix": "In 120 participants the 6-month nutritional",
       "sha256": "5fd6fb87284cc9c8c3654f0d0f509f553e55ea58e4ef6527801ff81ed2a165b6"
-    },
-    "study/76s/sentence/cceef09250699fb26dd4@cceef09250699fb26dd44362e099ef1881600d7507248424aa0bbb02b151f299": {
-      "source": "guidelines/PubMed-35381194-Ezekowitz-2022-SODIUM-HF-abstract.txt",
-      "locator": "section: INTERPRETATION",
-      "firstSix": "In ambulatory patients with heart failure",
-      "sha256": "1fd9cae7e9a0eac9f1f844d500af4e090d234db5de5e983d871d807a60ecdcbb"
     },
     "study/76s/sentence/c6c578a7383900ea9089@c6c578a7383900ea908923155088a10da7ec5c4aadc18064fa67781f363c9311": {
       "source": "Hazzard 8e",
@@ -321759,42 +321459,6 @@
       "locator": "p. 1178",
       "firstSix": "TABLE 76-9 CONTRAINDICATIONS TO EXERCISE IN",
       "sha256": "3e00b4dc2a8329d475d27e4352ece3620bc8b22551226bc4658f7ed83408387a"
-    },
-    "study/76s/row/ec3fb401a2b658530fa1@add0e17c8ad19c902306930cf4fdb4bb4f6c842d143b5485b91e7b3576eb4bd9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1179",
-      "firstSix": "Starting dosages are carvedilol 3.125 to",
-      "sha256": "0a5b297aa1492c5a04551fe168962e289c1d1115abd4fac1bc924fc8a5cc84b1"
-    },
-    "study/76s/row/ec3fb401a2b658530fa1@953404417365f2d9fdd5ec1bf63db4a2009f2f10faaafd79ac868b2d9a711091": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1179",
-      "firstSix": "Doses should be gradually increased at",
-      "sha256": "00109e500b2b27640556a1103c955ca95b0f5575371ef60595fbd8ccb9b5d470"
-    },
-    "study/76s/row/ec3fb401a2b658530fa1@ace06bdfae07c9d6623068a03b05c9fa3673c13180f2f925a971750e172feb7e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1179",
-      "firstSix": "Contraindications to the use of β-blockers",
-      "sha256": "bd11a5be26f48174cd4bc3bcec8468a8003053261be18842122d5f430c8e8f3d"
-    },
-    "study/76s/row/cbcd341ec7fc8a7b8c8e@736831c288bf816ab83b4d5c6facd76ed445dfa9ef1b77b940d4595ca932d133": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1179",
-      "firstSix": "In older patients therapy should be",
-      "sha256": "0800f00cc1858047183351dfd915337c32d9e3b507c0535e6d145893bdc29462"
-    },
-    "study/76s/row/cbcd341ec7fc8a7b8c8e@07d898c415bca275864f7f5351b4b5ada2561abf92e8ee6824971c85b2b1d9e7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1180",
-      "firstSix": "Recommended target doses for selected ACE",
-      "sha256": "0871ec6047e523ffae2a7949dcbbe78d954e8afaff8973189f10f6e541f1cf80"
-    },
-    "study/76s/row/cbcd341ec7fc8a7b8c8e@db9bb02c150852553c0df451f2a833c7f9648fe14fd95301bfef3401fb1704bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1180",
-      "firstSix": "Indications for downward titration or discontinuation",
-      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
     },
     "study/76s/row/06965c0d1ab130aa6b02@04335a0896b04c2fceb9006d6e495e4fc8e68928f0c1593dfe80959e9ca36e2e": {
       "source": "Hazzard 8e",
@@ -324039,6 +323703,294 @@
       "locator": "p. 1870",
       "firstSix": "Right ventricular hypertrophy due to a",
       "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "study/46s/sentence/9b9d5212886a999b6566@9b9d5212886a999b65669695581bbe3f2d8847b6ba656fa65a2be451fa58f69e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 692",
+      "firstSix": "However providing tube feeding to persons",
+      "sha256": "790b9cec02b8d6c8cc3f470ecb8e24854637a0a14c488949115de4ef45fc9267"
+    },
+    "study/46s/sentence/2746ee106adfb08c7ef1@2746ee106adfb08c7ef1a4053b8101dd345aac3f869e8741ce320d4e9afa0c33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 683",
+      "firstSix": "Intensive care unit patients with sepsis",
+      "sha256": "5c645bb986bc62d1d21e14004a839204f3c3ae2597f1bb2a70be2c2bbaf589ad"
+    },
+    "study/46s/sentence/d51df2daacd86915d482@d51df2daacd86915d4820ecb714c48e41a8e5fb5ff06c5ad9a91dce0b5fa2855": {
+      "source": "Hazzard 8e",
+      "locator": "p. 682",
+      "firstSix": "Patients admitted with any diagnosis reducing",
+      "sha256": "835466c12329b73f822739c6753cfd30674bb6c4530103a5fcdf550d09699836"
+    },
+    "study/46s/sentence/e3f3c210f1f7f2e48d73@e3f3c210f1f7f2e48d730e292cfffc6880e7dd1432cddaa458b1b59c9e14a7cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Position the patient at a 30-degree",
+      "sha256": "bf6549cf8a1e83537047e794c0ffd492a2246985d874be5a7b0b475777fff773"
+    },
+    "study/46s/sentence/584d9915a02bc72663e6@584d9915a02bc72663e667c990980bff276b45cd2cafa4cb3c430b0b306d66eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "Turning sheets and overlays are useful",
+      "sha256": "d0c9471510214986144f8bbd17958f2c50f72548a785cadf5783e8f537bae3e9"
+    },
+    "study/46s/sentence/97ae29ac04c339d8f3ae@97ae29ac04c339d8f3ae136d258fd8f7380c3ef8671c4ee180d1930fa553a6c5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 684",
+      "firstSix": "When possible individuals who are able",
+      "sha256": "9c933b70938e12654d029682753c61ba1f0d3b723c741d8cae4e71e7bb659e67"
+    },
+    "study/46s/sentence/a8a78ea2040def548247@a8a78ea2040def548247eafcb300bfd8906a6936999b4850a97cfb1e66fdadcd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "If the PI is on the",
+      "sha256": "bc635940867e2318980e07ab39773e551f793e9337d4953da0eb5a364e7b0e8f"
+    },
+    "study/46s/sentence/d1b0b753adcd4b6f7bcb@d1b0b753adcd4b6f7bcbcff4ac53a5ee5e0d56fb7bdd05c768db05c904e7ee2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "When PI occurs on the ischium",
+      "sha256": "e49193a5f390c02813f78b75014997d9e3d81ffb72b3255ed8f8d4331ff74c56"
+    },
+    "study/46s/sentence/91351b40cb145f6cb140@91351b40cb145f6cb140c8d8aa50fa7656213a9c714b154ebbba91020d171bdb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 690",
+      "firstSix": "PI on the heel should be",
+      "sha256": "831d3c8d185dd3d6d80e076015cf39268e0d0028d1436e88056c12e4244d53fb"
+    },
+    "study/46s/sentence/32402701059dcd99a4bc@32402701059dcd99a4bcf7e9e31e3874d135b2bed5c24dc1ee044b24342de2ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Cadexomer iodine medical-grade honey silver and",
+      "sha256": "44e549682a1b01dbf6f04273d38400a385451ac5e8c7340ce5ce7bfcf3b99dd8"
+    },
+    "study/46s/sentence/06662a3c76b3e3aefcb0@06662a3c76b3e3aefcb09f5e5e373d605f9ee258355813774b224af70aca7f8f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 697",
+      "firstSix": "Mupirocin is effective against MRSA",
+      "sha256": "72a75fe9c55870cc9c0dc4fe9a09aacab8fd68f822044d13a8047ca27856f985"
+    },
+    "study/46s/sentence/fca3eb0b82d5be168454@fca3eb0b82d5be1684542bf0853682b95d49be7cc62adcac1caa40066a03ff5b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Plain film x-ray is useful in",
+      "sha256": "8e1b2177551e31cd6ce05db81a984f8d00da39e5d32ab115b3609092ebd4bbe1"
+    },
+    "study/46s/sentence/2377982d64751cce34dc@2377982d64751cce34dc1e2ff2f046c7627f53f284bf826d90097f219e1bb414": {
+      "source": "Hazzard 8e",
+      "locator": "p. 695",
+      "firstSix": "Management of osteomyelitis includes surgical debridement",
+      "sha256": "d73ff8a59648f016a9c4a1bf117db929aa070c306fb4924afee5da2802888574"
+    },
+    "study/46s/sentence/51d5904b35c1a666b52e@51d5904b35c1a666b52e9fa82e2e0b9696b7755bce490e67e3c28e206c601ce7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 696",
+      "firstSix": "A PI should be surgically debrided",
+      "sha256": "bb175d4f8892f86e77108972371f99e5852213d590ab8f5f8ac72b9a7df2efa5"
+    },
+    "study/46s/sentence/605a485c671a74c502e0@605a485c671a74c502e036b04dc05736568a6914af2d9b4cae5479974d47536a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "The odor can be concealed with",
+      "sha256": "95fdfaee1f44f02654cd13746bfc66b813098eb6734ed29f59390855eba79a78"
+    },
+    "study/46s/sentence/d376c944120d3e583ead@d376c944120d3e583ead834a0d77f9598fd330d8c3405bb3b1402b5eeff46949": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Palliative PI care may include adequate",
+      "sha256": "1f93affc185f51264517745d8bbf2f6334df41b3e95c58b71f3af9aa054787bd"
+    },
+    "study/46s/sentence/a306058f008729752922@a306058f008729752922c0e448447955c9d2a4857f7bf39806e8e7a2af76bf0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 698",
+      "firstSix": "Providing pain medication 30 to 40",
+      "sha256": "e85344661db6de8dd6b0deaeae196db128d6f704aef0ad2a30485e3783f45680"
+    },
+    "study/43s/diagram/fe66e496d3c8fd6fb851@8aeec7157aded65733e78092bde9cbdb5f034ffa616e5dd6a0c0b9fbe57fef9b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "In fact one home-based exercise program",
+      "sha256": "fa6970f15f3ebd7c1d9177ae8811ba8fa123c9459b927f51a8bf0038166891fe"
+    },
+    "study/43s/diagram/fe66e496d3c8fd6fb851@013e00716ea051d2b0e56cadd4f0b30814459a07860570a030f0ca49453b2424": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This area requires further investigation as",
+      "sha256": "5d369e7c8932fe6b104bc25c6125b3a615e630f80d11842e2cb52bd55853ddce"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@273ec3cf7c00917e7a8247d10c9f728ab4080c4772ca65145d8248ee2d022aaf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Exercise to Increase Aerobic Capacity Exercise",
+      "sha256": "814b551bdc1d18944aeea4c7ba1e4694bb8560970e2921baead0aa6547290d09"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@d89d31dcbba115382567b2fc45d252487f4235512e3fcb808b34aafbb4d32022": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "To achieve benefits endurance training needs",
+      "sha256": "16caf7df5e354a6cab42e34c8098168c94d2d6c93b8dbf2821ff20a3e1de3a7f"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@952a971673bd5b564c7bf398d4f26adf25455c8de6fdf5c0e62b2d84dcb4ebec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Older adults who are beginning a",
+      "sha256": "4cdd52f6c713f9f86b9aa1c3f2eae52fcf7007659a24b48659e0bf1dfa098284"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@9b39a93877a6c9bfe8f4fa906bc9616049ac0f9a244eaae7b66a8e034bb93f87": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "In fact several sessions of shorter",
+      "sha256": "f00a91dc8b8fedce99242de4b1ba43308048347bea3f4448b985254b6f1f8b8d"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@1837ee9ba4642df38088e658320f658b41392682ae936303ba34ada31b944e15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "From a functional perspective activities such",
+      "sha256": "59b5c4d37a9bc577996a561ec25d8998ac99afe90d9e81d27e6b3b88dfab9676"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@b52e2eff4ef8c530ebca2d0a15f380cc00121a74741a7f714c8193a52c3888c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Regular aerobic exercise has been shown",
+      "sha256": "d56accc1e395b9eca97f04c70335c7110cf872ac486d605efdbb255c0b78edf2"
+    },
+    "study/55s/row/a195eb0117f23ed870ef@417c71ea5ed449f6ed48819ab12984f6db96f2c4dc41526b3bf443c3343477f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 824",
+      "firstSix": "Although aerobic exercise often does not",
+      "sha256": "98208e91eba31ed30365279f3807a55ab13d77ae187dda67ad70783de18bbbb2"
+    },
+    "study/55s/row/14af40410fe9493c8d96@c69e16b0b3cf07a317fd395b064aa97e03fc8cec192f04b19256d8cfca2d2159": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "מטופל Jלאחר Jארוע Jמוחי Jאו Jבעיות",
+      "sha256": "c0d268abc0a36ca302d8a90815628937dabb6a3e430ba8b3963a8933a7c392b0"
+    },
+    "study/55s/row/14af40410fe9493c8d96@86f815e64c5fe64043405c2ee7bbef7260b3b362f1bae7227a00089ae08e361d": {
+      "source": "guidelines/PMC3537742-Barthel-Collin-stroke-rehabilitation-fulltext.xml",
+      "locator": "section: Measurements",
+      "firstSix": "The total score ranges from 0",
+      "sha256": "6bab0d63a050c3ea596069561cf500d0a6402c4ce6d1235fb4067d09dc4b6dcd"
+    },
+    "study/55s/row/14af40410fe9493c8d96@61b8de2367a34591aa6098f379ba8b3cbeadb91d60186ea11fdaa423a08de974": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "JלמטופליםJבשיקוםJאורטופדיJלפחות14Jיום",
+      "sha256": "79e0dee16f0e42e45045df9af8fbb96081ae02bf6267dee9de754cbed4ef80b3"
+    },
+    "study/55s/row/14af40410fe9493c8d96@b013ea6f660efa6cc326d37279f37c96c14daa11e8c720d2e46bf436e01b3597": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "JלמטופליםJבשיקוםJנוירולוגיJלפחות25Jימים",
+      "sha256": "24e60b1bd3800594554444e7628252e026bcab49595ad13b5ac24d39730cc4c5"
+    },
+    "study/55s/row/692e5e1660146a827f15@eb84b6ba420565608e0aabc14b459cce58199bc674b44d5924b83ced8cb97e71": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Vital signs and blood glucose levels",
+      "sha256": "1719e9b97756397f88bae378beb6e677021a02c612a9bbf78bc67fea3171cca5"
+    },
+    "study/55s/row/692e5e1660146a827f15@008b0b52cc5113b42dfc0f3b160f9153c00d6b3237e801a6cca0222ae56bd6b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 825",
+      "firstSix": "Persons who are beginning an exercise",
+      "sha256": "c8d056f054b6d2461d28cf8f09e99ae87b2aa2cc54e9a388b522675d92117ff5"
+    },
+    "study/55s/row/692e5e1660146a827f15@b9d42a44d5c571d1f314f435d1385bd8f2bfeb757947dcdb9b101701742846ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 821",
+      "firstSix": "For example a patient with chronic",
+      "sha256": "22d78c5618f6be3f53b74174fa6817368872ef27a2f78a58accefc12c61e98ed"
+    },
+    "study/76s/sentence/2e67fbea9fd0b0541bb9@2e67fbea9fd0b0541bb995d24f58ae1c32295eebd85b32b8094f73ace4ce6fc1": {
+      "source": "guidelines/PubMed-35381194-Ezekowitz-2022-SODIUM-HF-abstract.txt",
+      "locator": "section: METHODS",
+      "firstSix": "Patients were randomly assigned 1 1",
+      "sha256": "f3e03c5edc7ade1ce220f3e9090816c32c7301406e3a3517b7e65eadf9914eaf"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@877399b3f131368e03d1e1e79174b54a8b3ab0457fd0b6d5568ac53fd0657e68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Starting dosages are carvedilol 3.125 to",
+      "sha256": "0a5b297aa1492c5a04551fe168962e289c1d1115abd4fac1bc924fc8a5cc84b1"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@5dc50bed7f1d07d17468203a60ac799347c1fd337f8240ec73b6730b7760fe97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Doses should be gradually increased at",
+      "sha256": "00109e500b2b27640556a1103c955ca95b0f5575371ef60595fbd8ccb9b5d470"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@e7d22ea8b1ae84cf3417694dda290a9ca45037d7a0659e0669e32aeeab021a40": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Starting dosages are carvedilol 3.125 to",
+      "sha256": "0a5b297aa1492c5a04551fe168962e289c1d1115abd4fac1bc924fc8a5cc84b1"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@f50a3508d157478dd2f76e9e2bbdbcde713dcac80c5f7fa732fc139bf34662f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Doses should be gradually increased at",
+      "sha256": "00109e500b2b27640556a1103c955ca95b0f5575371ef60595fbd8ccb9b5d470"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@a120ffa8c872f3994e29f5036f85494fba72eeabefb1dfb39868dcf5190cf24e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Starting dosages are carvedilol 3.125 to",
+      "sha256": "0a5b297aa1492c5a04551fe168962e289c1d1115abd4fac1bc924fc8a5cc84b1"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@bfaf9c70a7a37cdd9942dc9e99d81f1b19fa6d5508f395a2c1325dff164da2e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Doses should be gradually increased at",
+      "sha256": "00109e500b2b27640556a1103c955ca95b0f5575371ef60595fbd8ccb9b5d470"
+    },
+    "study/76s/row/6e4a4e7b5cb635e88c6d@ace06bdfae07c9d6623068a03b05c9fa3673c13180f2f925a971750e172feb7e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "Contraindications to the use of β-blockers",
+      "sha256": "bd11a5be26f48174cd4bc3bcec8468a8003053261be18842122d5f430c8e8f3d"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@7faa618eb48663e277df367160e74dbc934d5aaef681c18e6defd866bc6e863a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "In older patients therapy should be",
+      "sha256": "0800f00cc1858047183351dfd915337c32d9e3b507c0535e6d145893bdc29462"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@2ab6f9a39cc42a9739a4be8ff80b655e8f8cc50f2a6cbbcade6f08677a6fa5ad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Recommended target doses for selected ACE",
+      "sha256": "0871ec6047e523ffae2a7949dcbbe78d954e8afaff8973189f10f6e541f1cf80"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@97e4d587a299cb50acc80ec030a964a4128a7b86b9c958bdac3f897fe25ea4b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "In older patients therapy should be",
+      "sha256": "0800f00cc1858047183351dfd915337c32d9e3b507c0535e6d145893bdc29462"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@fc7d7a1bf162a7eb4c4e6d6df1f5e1ea28e86b4dc2039aaf0b18cd7ca81dfd05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Recommended target doses for selected ACE",
+      "sha256": "0871ec6047e523ffae2a7949dcbbe78d954e8afaff8973189f10f6e541f1cf80"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@01dd14f07e3dfeaabbd61972cbfcd2e678d3efa0edbf0ca1dbb267c6442b7430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1179",
+      "firstSix": "In older patients therapy should be",
+      "sha256": "0800f00cc1858047183351dfd915337c32d9e3b507c0535e6d145893bdc29462"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@22b5cb315ae350fd9e8df7fc0a2ecbdc997776422204ee68ea4dd4b604abf667": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Recommended target doses for selected ACE",
+      "sha256": "0871ec6047e523ffae2a7949dcbbe78d954e8afaff8973189f10f6e541f1cf80"
+    },
+    "study/76s/row/67e4dac529cd73523a3f@db9bb02c150852553c0df451f2a833c7f9648fe14fd95301bfef3401fb1704bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1180",
+      "firstSix": "Indications for downward titration or discontinuation",
+      "sha256": "985a4aa82dda0e32aad921a7a87f4b43bb41ef61b5251a122546a0294ad481cf"
     }
   },
   "corrections": {
@@ -330782,6 +330734,10 @@
       "issue": "closeout2212/mcq-2d12f304278b7cb3f4bc7930",
       "change": "69c9476d473d54bff9cab9c83929c9bef7555051fab0a87082a4b75e9691b6e5"
     },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
+      "issue": "ecgcase-2512/e02",
+      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
+    },
     "question/mcq-2d1f257e976c4c4c7b6fc86c": {
       "change": "405f4931c0f6d440d46018ba05b14de33abcc595cceebcc19d374b33a40e121f",
       "issue": "blocks-2412/mcq-2d1f257e976c4c4c7b6fc86c"
@@ -331141,6 +331097,10 @@
     "question/mcq-31782ec7576d24363ccf2c35": {
       "issue": "reread-2412/mcq-31782ec7576d24363ccf2c35",
       "change": "0f02b97205acc5ef26b2bfd3b89f754c2a290bb6894063abae9178de039db178"
+    },
+    "question/mcq-317abff84486577428639876": {
+      "issue": "ecgcase-2512/e01",
+      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
     },
     "question/mcq-317dc58d5836c99bb41439fe": {
       "issue": "closeout2212/mcq-317dc58d5836c99bb41439fe",
@@ -333898,6 +333858,10 @@
       "issue": "editions-2512/mcq-4fdd5fdf5c49f8ed80df1462",
       "change": "5cd33b8439e844288a0121576c8651ce4cde70a18e48e25df47f2da6e50a680f"
     },
+    "question/mcq-4fe048330eaffd128c17c261": {
+      "issue": "ecgcase-2512/e02",
+      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
+    },
     "question/mcq-4feee85da63fad736f0ca5d5": {
       "issue": "arguable1223/mcq-4feee85da63fad736f0ca5d5",
       "change": "7959408805c6f34eb2fae82979a0cf4bf5e52ace7b7402fe0957aaa2fb4134f9"
@@ -335497,6 +335461,10 @@
     "question/mcq-60194757a18f459f8c5fc711": {
       "issue": "meaning-meaning-b13-mcq-60194757a18f459f8c5fc711",
       "change": "5d1b09f96ee9894d0e838710cae70fc7c79046ae9f889ddb8dc273e53eff071e"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c": {
+      "issue": "ecgcase-2512/e01",
+      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
     },
     "question/mcq-6026177b662e97325466bd52": {
       "issue": "parked-unchecked-16.12.2026",
@@ -339605,6 +339573,10 @@
     "question/mcq-8d9e81938b00004038e5148f": {
       "change": "23aa43bd07fe5c65bd78d73633f25d832fe13f781d8fb2ee64c0046d2557a983",
       "issue": "blocks-2412/mcq-8d9e81938b00004038e5148f"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce": {
+      "issue": "ecgcase-2512/e01",
+      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
     },
     "question/mcq-8dc6ad6e3dad26549ca6e5d3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -344530,6 +344502,10 @@
       "change": "38c6d84d68bd4c0eaa476613035f4c8597f083f8b6db85aaf8a41393d697a905",
       "issue": "blocks-2412/mcq-c622f6dc6695bd6f14ccb4fc"
     },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
+      "issue": "ecgcase-2512/e02",
+      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
+    },
     "question/mcq-c63ca22222dd103d94280246": {
       "issue": "meaning2-meaning2-b02-mcq-c63ca22222dd103d94280246",
       "change": "25f0e13c2c494aef83cdcc25af476eef4bdd69701728156d8fa641c4afcad152"
@@ -346145,6 +346121,10 @@
     "question/mcq-d8f17719b6f86881747faa74": {
       "change": "cb072b41c49dafe4755c9b9dfd4ac7804874248f51908be67633c288ed71d1bc",
       "issue": "leftq-agy-2512-b03-mcq-d8f17719b6f86881747faa74"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8": {
+      "issue": "ecgcase-2512/e02",
+      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
     },
     "question/mcq-d916d6ad3dc4260447e9cfc6": {
       "change": "d73795dc6ca508704f3cb1673e39c24a65ed4bdb562e0a29e10ebed7f9b88b45",
@@ -348270,6 +348250,10 @@
       "change": "c10c79c0acbe12747781e153a131acfa750d76ea40283b47a28a51b845634afe",
       "issue": "blocks-2412/mcq-ef77c3f440fa29a46ca59282"
     },
+    "question/mcq-ef7b060d2fd9671ef12f94fa": {
+      "issue": "ecgcase-2512/e02",
+      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
+    },
     "question/mcq-ef7ef05db46ea9b5640e1705": {
       "change": "618e5180e485d0cac1b32d52613276a47b4f43d22e2b25b783bc2396919ffa9e",
       "issue": "oldest150#88"
@@ -349249,6 +349233,10 @@
     "question/mcq-fb2e6ab4bc516c4e52c1001d": {
       "issue": "parked-unchecked-16.12.2026",
       "change": "69ee940dae694686a35848bbab123427f454b3cf521b00fa5d46274f50e6a3ff"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
+      "issue": "ecgcase-2512/e01",
+      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
     },
     "question/mcq-fb34425c12df7c5402abe4fa": {
       "issue": "meaning-meaning-b16-mcq-fb34425c12df7c5402abe4fa",
@@ -355863,8 +355851,8 @@
       "change": "863dd43c55d85c629a509223b8279219fb9a3ed02c46843ff344c33b10418943"
     },
     "study/43s": {
-      "issue": "prose-2512/s1/43s",
-      "change": "9c7224cedb1935438e7a5f66ed4669b9aaa1fe70ce176971502b6e7f91816a8a"
+      "issue": "prose-2512/s8b/43s",
+      "change": "0b9f0e62969826334a98952f2e396d93b0ab058f15b62696b00d3c8dd1d4ea6b"
     },
     "study/44s": {
       "issue": "onefact-2512",
@@ -355875,8 +355863,8 @@
       "change": "f6024f43b9e1fae5276b2449a5dc6b88dae81c7f0e2f5bd51391689467acb57b"
     },
     "study/46s": {
-      "issue": "prose-2512/s1/46s",
-      "change": "923c25eb2464e499f46413b2cb3212a1a672406841c0a8d3629c601de7b3fa37"
+      "issue": "prose-2512/s8b/46s",
+      "change": "6a19b93c5aafd3edce64591cec04e255fdd5221e1a44f6cfdbc2611200b1d564"
     },
     "study/47s": {
       "issue": "prose-2512/s1/47s",
@@ -355915,8 +355903,8 @@
       "change": "4ac921fb616e26537d2aae5e47ae99a73143faf96e652537356b33382d939247"
     },
     "study/55s": {
-      "issue": "prose-2512/s1/55s",
-      "change": "74040b3774f175ed3ca57205ebef0a4f50a8f7cfea526120cbca35c5ca05a919"
+      "issue": "prose-2512/s8b/55s",
+      "change": "bb08787db27eb9571919a010c62e190de26cea9efb0671219665aa77f13b1732"
     },
     "study/56s": {
       "change": "a47d6cdc490b04087dbe62fb6c2445492b38aa5a927b7073aaf206b2edd45fd4",
@@ -356007,8 +355995,8 @@
       "change": "b0b5c381262d168fc5ba60b1cd51552dfff90395b04c7908a0b7fb3c997eb74a"
     },
     "study/76s": {
-      "issue": "prose-2512/s1/76s",
-      "change": "c7c8e82b751fb5e8a2b1652fe6c26f2bf83c7bd0bc03d5461068b1a0cb907b28"
+      "issue": "prose-2512/s8b/76s",
+      "change": "f94a43fa2887d6a77b775110e3bdfd9e7650ad42b48c0e98134c810a0d6a6801"
     },
     "study/77s": {
       "issue": "onefact-2512",
@@ -356341,42 +356329,6 @@
     "study/laws": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04-W04-12",
       "change": "55fdbe64d80932de10693acb96d25b1777fed631eed98e4786f990b5c1a342d7"
-    },
-    "question/mcq-317abff84486577428639876": {
-      "issue": "ecgcase-2512/e01",
-      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c": {
-      "issue": "ecgcase-2512/e01",
-      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce": {
-      "issue": "ecgcase-2512/e01",
-      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
-      "issue": "ecgcase-2512/e01",
-      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
-      "issue": "ecgcase-2512/e02",
-      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
-    },
-    "question/mcq-4fe048330eaffd128c17c261": {
-      "issue": "ecgcase-2512/e02",
-      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
-      "issue": "ecgcase-2512/e02",
-      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8": {
-      "issue": "ecgcase-2512/e02",
-      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa": {
-      "issue": "ecgcase-2512/e02",
-      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
     }
   }
 }
