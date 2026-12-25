@@ -317,7 +317,7 @@ Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must 
 **Complex Nursing (סיעודי מורכב, Circular 4/2010)** requires permanent Nursing or Cognitively Frail status first. The resident must also meet one of seven high-burden criteria:
 
 - Unstable nursing status requiring continuous monitoring.
-- Grade 3 to 4 pressure ulcer (grade 2 or lower stays in regular nursing).
+- Grade 3 to 4 pressure ulcer (lower grades stay in regular nursing).
 - Prolonged IV fluids or medications.
 - Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy.
 - Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.

@@ -279,7 +279,7 @@ Table 43-3 (p. 638): what the four exercise programs that prevent falls consist 
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise, walk 3 m (usual aid), turn, return, sit (time and gait quality); limited community prediction, no cut-point (25 studies). Geriatric assessment uses >12 s (>15 s high specificity)<span class="study-source-link"> [Ch. 8]</span>. Osteoporosis screen uses >14 s<span class="study-source-link"> [Ch. 51]</span> | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2026, 2023</span> |
+| Timed Up and Go (TUG) | Rise, walk 3 m (usual aid), turn, return, sit (time and gait quality). Limited community prediction, no cut-point (25 studies). Geriatric assessment uses >12 s (>15 s high specificity)<span class="study-source-link"> [Ch. 8]</span>. Osteoporosis screen uses >14 s<span class="study-source-link"> [Ch. 51]</span> | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2026, 2023</span> |
 | Expedited cataract surgery | First eye: 34% fewer falls; second eye: 32% (nonsignificant); keep operated-eye lens change <0.75 diopter in either direction | [p. 639](?chapter=43#p639) · 2025, 2021 |
 | Single-lens glasses & vision updates | Single-lens distance glasses + counseling (regular outdoor multifocal users): 40% fewer falls in subgroup regularly active outdoors; general vision updates: nonsignificant or ~50% rise in one trial | [p. 639](?chapter=43#p639) · 2025 |
 | Psychoactive medications | Benzodiazepines, antidepressants, antipsychotics: 2–3× falls, 2× hip fracture | [p. 634](?chapter=43#p634) · 2025, 2024, 2020 |
@@ -540,7 +540,7 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 
 <details class="study-self-check" data-check-key="43s:recall-10"><summary>How is the Timed Up and Go (TUG) test performed, and what did the 25-study systematic review conclude about its predictive value in community-dwelling older adults?</summary>
 
-<strong>Rise, walk 3 m normally (usual device), turn, return, sit</strong> (time plus quality); 25 studies showed limited community prediction and no cut-point. Geriatric assessment uses >12 s. (<a href="?chapter=43#p637">p. 637</a>)
+<strong>Rise, walk 3 m normally (usual device), turn, return, sit</strong> (time plus quality); 25 studies showed limited community prediction and no cut-point. The geriatric assessment chapter uses >12 s. (<a href="?chapter=43#p637">p. 637</a>)
 
 </details>
 

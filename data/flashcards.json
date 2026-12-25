@@ -10807,7 +10807,7 @@
     "id": "ch43-study-recall-10",
     "chapter": "43",
     "front": "How is the Timed Up and Go (TUG) test performed, and what did the 25-study systematic review conclude about its predictive value in community-dwelling older adults?",
-    "back": "Rise, walk 3 m normally (usual device), turn, return, sit (time plus quality); 25 studies showed limited community prediction and no cut-point. Geriatric assessment uses >12 s. (p. 637)",
+    "back": "Rise, walk 3 m normally (usual device), turn, return, sit (time plus quality); 25 studies showed limited community prediction and no cut-point. The geriatric assessment chapter uses >12 s. (p. 637)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-10"
@@ -11823,7 +11823,7 @@
     "id": "ch58-study-recall-13",
     "chapter": "58",
     "front": "What are Hazzard's haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?",
-    "back": "Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. Behavioral symptoms gives 0.25–0.5 mg PO/IV every 6 h PRN. (p. 889)",
+    "back": "Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. The behavioral symptoms chapter gives 0.25–0.5 mg PO/IV every 6 h PRN. (p. 889)",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-13"
@@ -13318,7 +13318,7 @@
     "id": "ch51-study-recall-9",
     "chapter": "51",
     "front": "What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?",
-    "back": "Elemental calcium 1,200–1,500 mg/day for postmenopausal women and men older than 65 [p. 772]. Vitamin D at least 800 IU/day [p. 772]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [p. 772]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [p. 773]. Nutrition advises 1,000–1,200 mg daily.",
+    "back": "Elemental calcium 1,200–1,500 mg/day for postmenopausal women and men older than 65 [p. 772]. Vitamin D at least 800 IU/day [p. 772]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [p. 772]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [p. 773]. The nutrition chapter advises 1,000–1,200 mg daily.",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-9"
@@ -15060,7 +15060,7 @@
     "id": "ch104-study-recall-14",
     "chapter": "104",
     "front": "What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?",
-    "back": "Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. About 90% are diagnosed in Hazzard prose. (p. 1675)",
+    "back": "Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. The chapter's text says about 90% are diagnosed. (p. 1675)",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-14"
@@ -18875,7 +18875,7 @@
     "id": "ch8-study-7",
     "chapter": "8",
     "front": "What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?",
-    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s warrants further evaluation, such as a multifactorial falls assessment. No community cut-point is set in falls. (p. 121)",
+    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s warrants further evaluation, such as a multifactorial falls assessment. The falls chapter sets no community cut-point. (p. 121)",
     "questionIds": [],
     "recallKeys": [
       "8s:7"

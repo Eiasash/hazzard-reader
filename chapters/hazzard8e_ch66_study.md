@@ -24,7 +24,7 @@ In normal grief, self-worth is often preserved, and a longing to be reunited wit
 | :--- | :--- | :--- |
 | Normal grief | Preserved self-worth; longing to reunite | Adaptive bereavement response |
 | Complicated (complex) grief | Persistent disabling grief | Up to **7%** of geriatric patients; **9%–25%** of bereaved older people (Chapter 4) |
-| Prolonged grief disorder (PGD) | Intense grief distinct from yet often comorbid with major depressive disorder (MDD) | Exam: 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. Now: **≥12 months** in adults (6 months in children and adolescents<span class="study-source-link">; DSM-5-TR</span>). International criteria: ≥6 months<span class="study-source-link"> (ICD-11)</span> |
+| Prolonged grief disorder (PGD) | Intense grief distinct from yet often comorbid with major depressive disorder (MDD) | Exam: 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. Now: **≥12 months** in adults<span class="study-source-link"> (DSM-5-TR)</span>. International criteria: ≥6 months<span class="study-source-link"> (ICD-11)</span> |
 
 **How to read grief syndrome diagnostic boundaries**
 

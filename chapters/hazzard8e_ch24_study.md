@@ -182,7 +182,7 @@ For depression, formulations with at least 60% EPA relative to DHA appear most e
 
 A 2018 meta-analysis of 12 randomized controlled trials (RCTs) found CoQ10 reduced statin-associated muscle symptoms. Benefit was independent of dose (100 to 600 mg/day) or duration (30 days to 3 months). Optimal dosing remains unestablished. Furthermore, in one blinded within-patient statin trial, symptoms did not differ from placebo and half of patients restarted statins.
 
-> Current practice (not the book): Exam: adding coenzyme Q10 is an option for statin muscle symptoms. Now: coenzyme Q10 is not recommended for routine use because trials show no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
+> Current practice (not the book): Exam: adding coenzyme Q10 is an option for statin muscle symptoms. Now: coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
 
 The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ejection fraction (HFrEF)**. Adjunctive CoQ10 100 mg three times daily cut death and hospitalization at 2 years. Treatment was safe and well tolerated. However, do not extrapolate this finding to HFpEF or asymptomatic prevention.
 

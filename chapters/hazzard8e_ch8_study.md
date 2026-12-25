@@ -579,7 +579,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>
 
-<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s warrants further evaluation</strong>, such as a multifactorial falls assessment. No community cut-point is set in falls. (<a href="?chapter=8#p121">p. 121</a>)
+<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s warrants further evaluation</strong>, such as a multifactorial falls assessment. The falls chapter sets no community cut-point. (<a href="?chapter=8#p121">p. 121</a>)
 
 </details>
 

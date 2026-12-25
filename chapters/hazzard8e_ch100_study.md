@@ -182,7 +182,7 @@ All lipid-lowering agents except bile acid sequestrants (resins) and plant stero
 - **CK-based severity ladder:** **statin myalgia** (5%–10%, **normal CK**) → **statin myositis** (~1%, **elevated CK**) → **rhabdomyolysis** (~0.1%, **markedly elevated CK**).
 - **Stop threshold:** **discontinue the statin if CK exceeds 10× the upper limit of normal (ULN)**; self-limited myopathy typically resolves within 2–3 months after stopping (also check hypothyroidism, fibrates, and cytochrome P450 3A4 [CYP3A4] inhibitors).
 
-> Current practice (not the book): Exam: adding coenzyme Q10 is an option for statin muscle symptoms. Now: coenzyme Q10 is not recommended for routine use because trials show no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
+> Current practice (not the book): Exam: adding coenzyme Q10 is an option for statin muscle symptoms. Now: coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
 
 Multiple host, drug, and genetic factors raise statin myopathy risk:
 - **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
@@ -398,7 +398,7 @@ Table 100-4 (p. 1604): how much each symptom, alone or combined, raises or lower
 | 32% | Immune checkpoint inhibitor myositis with concomitant myocarditis | — |
 | 6%–10% (90% statin >50 yr) | Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCR) necrotizing myopathy among inflammatory myopathies; screen it and seronegative cases for cancer | — |
 | 5%–10% | Anti-signal recognition particle (anti-SRP) necrotizing myopathy (high CK, dysphagia); screen all for myocarditis | — |
-| 12.5–25 mg/day | Initial PMR prednisone; response by 2–4 wk; course ≥12–18 mo. Isolated PMR: 10–20 mg/day<span class="study-source-link"> [Harrison Ch. 375]</span>. | — |
+| 12.5–25 mg/day | Initial PMR prednisone. Improvement by 2 wk, nearly complete by 4 wk. Course ≥12–18 mo. Isolated PMR: 10–20 mg/day<span class="study-source-link"> [Harrison Ch. 375]</span>. | — |
 | 15%–20% / 40%–60% | GCA occurs in PMR / PMR occurs in GCA (presenting in 25%) | — |
 | ≥20 mg/day | Prednisone dose at which to consider *Pneumocystis jirovecii* prophylaxis in GCA | — |
 

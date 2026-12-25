@@ -440,7 +440,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | Lifetime burden | Age 90: 1/3 women, 1/6 men hip; 12% vertebral; 20%–25% 1-yr mortality; ~50% of women incomplete recovery | [p. 760](?chapter=51#p760) |
 | Secondary & X-ray clue | Men, compression fracture, Z-score <−2.0; up to ≥1/3 X-ray osteopenia may be <−2.5; luteinizing hormone-releasing hormone (LHRH) agonist bone loss up to 3–4× | [p. 768](?chapter=51#p768) |
 | Risks & calculators | <57.6 kg, >2 drinks/d, menopause <45 yr, amenorrhea >1 yr; Fracture Risk Assessment Tool (FRAX) 10-yr (no falls); Garvan 5-/10-yr (+ falls) | [p. 769](?chapter=51#p769), [p. 770](?chapter=51#p770) |
-| Falls & sarcopenia | SARC-F (strength, assistance walking, rising, climbing stairs, falls) ≥4 (~95% specificity; 4.5 kg); gait <0.8 m/s; Timed Up and Go >14 s; semi-tandem <10 s; one-leg <5 s; Performance-Oriented Mobility Assessment <19. No set TUG cut-point<span class="study-source-link"> [Ch. 43]</span> | <span class="study-source-link"><a href="?chapter=51#p771">p. 771</a>, <a href="?chapter=43#p637">Ch. 43, p. 637</a></span> |
+| Falls & sarcopenia | SARC-F (strength, assistance walking, rising, climbing stairs, falls) ≥4 (~95% specificity; 4.5 kg); gait <0.8 m/s; Timed Up and Go >14 s; semi-tandem <10 s; one-leg <5 s; Performance-Oriented Mobility Assessment <19 | [p. 771](?chapter=51#p771) |
 | DXA & bone markers | Screen women >65 yr (−36% hip in one study); usually repeat 2 yr; resorption markers ≥6 wk | [p. 771](?chapter=51#p771), [p. 772](?chapter=51#p772) |
 | Vitamin D & boluses | <35 nmol/L: +30% falls (goal >80 nmol/L); ≤30 nmol/L: 50,000 IU load, others 1,000–4,000 IU/d; avoid 500,000 IU/yr, 60,000 IU/mo | [p. 767](?chapter=51#p767), [p. 773](?chapter=51#p773) |
 | Nursing-home care | Calcium 1,200 mg/d + vitamin D ≥800 IU/d; ≤50 nmol/L: 2,000 IU/d; ≤30 nmol/L: 50,000 IU load, 3,000–4,000 IU/d; 6-mo benefit | [p. 778](?chapter=51#p778) |
@@ -658,7 +658,7 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 
 <details class="study-self-check" data-check-key="51s:recall-9"><summary>What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?</summary>
 
-<strong>Elemental calcium 1,200–1,500 mg/day</strong> for postmenopausal women and men older than 65 [<a href="?chapter=51#p772">p. 772</a>]. <strong>Vitamin D at least 800 IU/day</strong> [<a href="?chapter=51#p772">p. 772</a>]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [<a href="?chapter=51#p772">p. 772</a>]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [<a href="?chapter=51#p773">p. 773</a>]. Nutrition advises 1,000–1,200 mg daily.
+<strong>Elemental calcium 1,200–1,500 mg/day</strong> for postmenopausal women and men older than 65 [<a href="?chapter=51#p772">p. 772</a>]. <strong>Vitamin D at least 800 IU/day</strong> [<a href="?chapter=51#p772">p. 772</a>]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [<a href="?chapter=51#p772">p. 772</a>]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [<a href="?chapter=51#p773">p. 773</a>]. The nutrition chapter advises 1,000–1,200 mg daily.
 
 </details>
 

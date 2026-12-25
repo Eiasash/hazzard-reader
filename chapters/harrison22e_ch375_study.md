@@ -96,7 +96,7 @@ Although GPA, MPA, and EGPA share small-vessel necrotizing vasculitis and ANCA p
 | GCA age cutoff, PMR overlap, aortic aneurysm risk | Age >50 y; PMR in 40–50% of GCA (10–20% PMR → GCA); **18×** thoracic aneurysm | pp. 2902–2903 |
 | GCA biopsy length & post-steroid positivity | 3–5 cm segment; remains positive up to ~14 days on GCs | p. 2902 |
 | GCA prednisone / ocular pulse / tocilizumab | Prednisone 40–60 mg/d; IV methylpred 1000 mg/d × 3 d; TCZ 162 mg SC q1–2wk | p. 2903 |
-| PMR prednisone & sarilumab threshold | Prednisone 10–20 mg/d; sarilumab 200 mg SC q2wk if relapse on ≥7.5 mg/d. Hazzard starts at 12.5–25 mg/d<span class="study-source-link"> [Ch. 100]</span> | <span class="study-source-link">p. 2903; Hazzard Ch. 100, p. 1601</span> |
+| PMR prednisone & sarilumab threshold | Prednisone 10–20 mg/d; sarilumab 200 mg SC q2wk if relapse on ≥7.5 mg/d | p. 2903 |
 | Takayasu top affected arteries | Subclavian 93%, common carotid 58%, abdominal aorta 47%, renal 38% | p. 2903 |
 | Cryoglobulinemic vasculitis HCV, C3/C4, MPGN | 5% of chronic HCV; hypocomplementemia 90%; MPGN 80% of renal lesions | p. 2905 |
 | Kawasaki coronary aneurysms & IVIG dose | ~25% untreated (weeks 3–4); IVIG 2 g/kg + aspirin 100 mg/kg/d × 14 d | p. 2907 |

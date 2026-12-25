@@ -435,8 +435,6 @@ Chronic constipation in frail older people is the leading cause of sigmoid volvu
 
 <span id="ch87-ogilvie" data-reader-metadata="exam"></span>Acute colonic pseudo-obstruction (Ogilvie syndrome) is most likely to occur in hospitalized frail older people with a history of chronic constipation who are acutely medically ill, or in postoperative phase. It presents with abdominal distension and colonic dilatation on x-ray, with a cecal diameter of 10 cm or more. Nothing by mouth, flatus tube, and correction of electrolyte imbalances (particularly potassium and magnesium) are initial treatments, progressing to neostigmine (if no cardiac contraindications), and then endoscopic decompression if dilatation persists. Administration of polyethylene glycol after initial resolution of colonic dilatation has been shown to reduce the likelihood of recurrence requiring escalation of therapy.
 
-*[sic — the June 2025 exam question pairs neostigmine with the brand name Mestinon, which contains pyridostigmine bromide 60 mg for myasthenia gravis]*
-
 ### Rectal Prolapse
 
 Prolonged straining at stool in constipated patients can result in rectal prolapse of varying degrees, and older people are more at risk from developing fecal soiling as a result. Surgery should be considered for full-thickness prolapses, and laparoscopic versus transabdominal repair is now an effective treatment (including improving bowel-related symptoms) with a low recurrence rate.

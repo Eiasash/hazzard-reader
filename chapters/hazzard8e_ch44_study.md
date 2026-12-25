@@ -454,7 +454,7 @@ Most insomnia drugs are relatively contraindicated in significant dementia becau
 | RLS alpha-2-delta (α2δ) ligands (daily) | Gabapentin enacarbil 600–1,200 mg; gabapentin 100–1,800 mg; pregabalin 300 mg | [p. 653](?chapter=44#p653) |
 | RLS dopaminergics (daily) | Ropinirole 0.25–4 mg; pramipexole 0.125–2 mg; carbidopa/levodopa 25/100–25/200 mg (intermittent) | [p. 653](?chapter=44#p653) |
 | RLS opioids (refractory, daily) | Codeine 30–60 mg; tramadol 50–100 mg; oxycodone/hydrocodone 5–15 mg; methadone 5–10 mg | [p. 653](?chapter=44#p653) |
-| RBD epidemiology | Usually >50 y (presents mid-60s); ~1% >40 y, ~2% >60 y. In synucleinopathies: 85% DLB, 15% PD, 60% MSA<span class="study-source-link"> [Ch. 63]</span> | <span class="study-source-link"><a href="?chapter=44#p654">p. 654</a>, <a href="?chapter=63#p983">Ch. 63, p. 983</a></span> |
+| RBD epidemiology | Usually >50 y. Presents mid-60s. ~1% >40 y, ~2% >60 y. In synucleinopathies: 85% DLB, 15% PD, 60% MSA<span class="study-source-link"> [Ch. 63]</span> | <span class="study-source-link"><a href="?chapter=44#p654">p. 654</a>, <a href="?chapter=63#p983">Ch. 63, p. 983</a></span> |
 | RBD synucleinopathy conversion | Up to 90% over 10–15 years | [p. 654](?chapter=44#p654) |
 | Irregular circadian sleep | Bouts generally <4 h across 24 h | [p. 657](?chapter=44#p657) |
 | Chronic insomnia duration | >3 months (<3 months short-term) | [p. 657](?chapter=44#p657) |

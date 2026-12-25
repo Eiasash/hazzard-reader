@@ -679,7 +679,7 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 
 <details class="study-self-check" data-check-key="104s:recall-14"><summary>What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?</summary>
 
-<strong>Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%</strong>; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. About 90% are diagnosed in Hazzard prose. (<a href="?chapter=104#p1675">p. 1675</a>)
+<strong>Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%</strong>; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. The chapter's text says about 90% are diagnosed. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 
