@@ -1448,6 +1448,7 @@ function flushPendingNote(){
         mark=applyNoteDraft(saved,job);
         writeHighlights(saved,job.storageKey);
       }
+      if(!job.prior?.note&&job.note)window.HazzardDebug?.study?.note(mark,job.id);
       if(readingTools?.activeMark?.kind===job.kind&&readingTools?.activeMark.id===job.id&&readingTools.readEditableStore(job.kind,job.id).storageKey===job.storageKey)readingTools.activeMark.mark=mark;
       noteDrafts.delete(key);
       noteFailures.delete(key);
@@ -2000,7 +2001,7 @@ function syncBookmark(){
 $('#bookmark').onclick=()=>{
   const place=bookmarkContext();
   if(!place||bookmarkAtPlace(place)){syncBookmark();return;}
-  if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){showSaved();refreshSavedPlaces();}
+  if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){window.HazzardDebug?.study?.bookmark(place);showSaved();refreshSavedPlaces();}
   else flash('This bookmark could not be saved. Storage may be full or unavailable.');
 };
 // Refresh open saved places after another tab or a restored page changes storage.
