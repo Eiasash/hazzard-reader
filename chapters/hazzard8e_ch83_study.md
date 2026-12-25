@@ -312,7 +312,7 @@ Once eGFR drops below 60 mL/min/1.73 m² in diabetes, diabetic nephropathy is li
 
 Treatment targets glycemic control, blood pressure below 130/80 mm Hg, and diuretics for edema. Kidney-protective drugs include ACEIs or ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists. Patients with diabetes who reach dialysis face higher cardiovascular, infectious, and mortality risks.
 
-> Current practice (not the book): In diabetic CKD, target blood pressure below 130/80 mm Hg if safe. Favor systolic below 120 mm Hg, and start SGLT2 inhibitors at eGFR ≥ 20 mL/min/1.73 m² — ADA Standards of Care, section 11, 2026.
+> Current practice (not the book): In diabetic CKD, target blood pressure below 130/80 mm Hg if safe, and favor a systolic below 120 mm Hg. Start SGLT2 inhibitors at eGFR ≥20 mL/min/1.73 m²<span class="study-source-link"> — ADA Standards of Care 2027, section 11</span>.
 
 ```chart
 type: bar

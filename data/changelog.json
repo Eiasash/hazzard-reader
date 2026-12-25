@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v997",
+      "date": "2026-12-25",
+      "changes": [
+        "Chapter pages follow the 2027 diabetes standards: painful neuropathy starts with a gabapentinoid, duloxetine or a tricyclic, older adults need 0.8 to 1.2 g/kg of protein a day, and statin goals at 40 to 75 are updated."
+      ]
+    },
+    {
       "version": "v996",
       "date": "2026-12-25",
       "changes": [
