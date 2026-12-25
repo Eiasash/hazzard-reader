@@ -310,6 +310,11 @@ def reading_material():
     doses = json.loads((ROOT/'data/reading-dose-notes.json').read_text(encoding='utf-8'))
     for chapter, entries in doses.items():
         sections.setdefault(chapter.rstrip('s'), {}).setdefault('doseNotes', {})[chapter] = entries
+    parallel = json.loads((ROOT/'data/reading-parallel-tables.json').read_text(encoding='utf-8'))
+    for section in sections.values():
+        layouts = {number:layout for number,layout in parallel.items() if number in section.get('tables', {})}
+        if layouts:
+            section['parallelTables'] = layouts
     target.write_text(json.dumps(sections,ensure_ascii=False,separators=(',',':'))+'\n',
                       encoding='utf-8',newline='\n')
     return target

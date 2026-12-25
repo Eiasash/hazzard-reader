@@ -409,6 +409,10 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .table-upper-name {display:block;background:var(--table-head);color:var(--title);font-weight:700;padding:6px 8px;margin:-8px -8px 8px}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards tr[data-row-name]::before {content:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-band {text-indent:0}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-parallel-prefix]:not(.visual-cards) > thead {display:table-row-group}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-parallel-prefix] > thead:not([hidden]) {display:block!important}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-parallel-prefix] > thead tr > :first-child {grid-column:1/-1}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-parallel-prefix] > thead tr > :not(:first-child) {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .printed-notes {font:400 var(--type-small)/1.4 var(--ui)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .printed-notes :is(p,li,small,span) {font:inherit!important;line-height:inherit!important}
 #copy .reading-table-subject sup {font-size:.65em!important;vertical-align:super}

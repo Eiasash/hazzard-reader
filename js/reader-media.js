@@ -758,18 +758,25 @@ function columnGroups(table){
     }
   }
 }
-function parallelColumns(table){
+function parallelTableLayout(table){
+  const frame=table.closest('.reading-table-frame');
+  const number=printedNumber(frame?.dataset.printedObject||tableHeadings.get(table)?.caption||'');
+  return reader.copy?._readingMaterial?.parallelTables?.[number];
+}
+function parallelColumns(table,layout){
   if(table.closest('#mcqViewport,#flashcardView,.study-numbers')||table.querySelector('[data-paired-fields]'))return;
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
   if(!bottom||bottom.cells.length<2)return;
-  const rows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
+  const allRows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
+  if(!allRows.length||allRows.length>1&&!layout)return;
+  const same=(a,b)=>a.toLowerCase()===b.toLowerCase();
+  const boundary=layout?.before&&allRows.find(row=>same(tableText(row.cells[0]),layout.before));
+  if(layout?.before&&!boundary&&!same(tableText(bottom.cells[0]),layout.firstHeading))return;
+  const rows=boundary?allRows.slice(0,allRows.indexOf(boundary)):allRows;
   if(!rows.length)return;
-  const headings=[...bottom.cells].filter(c=>!c.hidden),unnamed=headings.every(c=>!tableText(c));
-  const firstHeader=tableText(headings[0]||bottom).toLowerCase();
-  const rowName=/^(?:drug|dressing|measure|category|condition|phenotype|risk factor|name|parameter|factor|medication|test)\b/.test(firstHeader);
-  const listCell=cell=>cell&&(splitTableLines(cell).length>=3||cell.querySelector('ul,ol')||/^[•◦▪]/.test(tableText(cell)));
-  const parallel=unnamed||rows.length===1||(!rowName&&rows.some(row=>listCell(row.cells[0])&&[...row.cells].slice(1).some(listCell)));
-  if(!parallel)return;
+  const headings=[...bottom.cells].filter(c=>!c.hidden&&(!layout?.before||tableText(c)));
+  const unnamed=headings.every(c=>!tableText(c));
+  const span=boundary?boundary.cells.length:1;
   const strongOnly=cell=>{
     const strong=cell.querySelector('strong,b');
     return !!strong&&tableText(strong)===tableText(cell);
@@ -784,6 +791,19 @@ function parallelColumns(table){
   const upper=heads.length>1?[...heads[0].cells].filter(c=>!c.hidden).flatMap(c=>Array(c.colSpan).fill(sentenceCaseHeading(tableText(c)))):[];
   const body=table.createTBody();
   table.dataset.parallelLists='';
+  if(boundary){
+    table.dataset.parallelPrefix='';
+    table.insertBefore(body,rows[0].parentElement);
+    // The second set of column names governs the row-wise part only.
+    for(const cell of [...boundary.cells]){
+      if(cell.matches('th'))continue;
+      const th=document.createElement('th');th.scope='col';
+      for(const attr of cell.attributes)th.setAttribute(attr.name,attr.value);
+      th.append(...cell.childNodes);cell.replaceWith(th);
+    }
+    table.tHead.append(boundary);
+    table.insertBefore(table.tHead,body.nextElementSibling);
+  }
   function addEntries(container,sourceRows,column){
     for(const old of sourceRows){
       const cell=[...old.cells].filter(c=>!c.hidden)[column];if(!cell||!tableText(cell))continue;
@@ -805,13 +825,15 @@ function parallelColumns(table){
       const label=tableText(source);
       if(label){
         const heading=body.insertRow();heading.dataset.groupBand='';
-        const th=document.createElement('th');th.className='row-band';th.colSpan=1;
+        const th=document.createElement('th');th.className='row-band';th.colSpan=span;
         if(!sectionIndex&&upper[i]&&upper[i]!==sentenceCaseHeading(label)){
           const prefix=document.createElement('span');prefix.dataset.readerMetadata='table';prefix.textContent=upper[i]+' · ';th.append(prefix);
         }
         th.append(...source.childNodes);renderColumnCase(th);heading.append(th);
       }
-      const row=body.insertRow(),container=row.insertCell();addEntries(container,section.rows,i);
+      const row=body.insertRow(),container=row.insertCell();
+      if(boundary){row.dataset.parallelListBody='';container.colSpan=span;}
+      addEntries(container,section.rows,i);
     }
   }
   const originals=table.tFoot||table.createTFoot();
@@ -830,10 +852,11 @@ function pairDrugLines(table){
   const head=[...table.tHead?.rows||[]].at(-1);
   if(!head||head.cells.length<2)return;
   const labels=[...head.cells].map(tableText);
-  if(!/drug|agent|class|insulin|test|practice|target autoantigen/i.test(labels[0])||
-     !/dose|dosage|onset|frequency/i.test(labels[1]))return;
+  const antibodyPair=/^autoantibody$/i.test(labels[0])&&/^target autoantigen\b/i.test(labels[1]);
+  if(!antibodyPair&&(!/drug|agent|class|insulin|test|practice|target autoantigen/i.test(labels[0])||
+     !/dose|dosage|onset|frequency/i.test(labels[1])))return;
   const columns=[1];
-  for(let i=2;i<labels.length&&/dose|dosage|onset|peak|duration|frequency/i.test(labels[i]);i++)columns.push(i);
+  for(let i=2;!antibodyPair&&i<labels.length&&/dose|dosage|onset|peak|duration|frequency/i.test(labels[i]);i++)columns.push(i);
   const trim=line=>tableLineText(line).replace(/^[•◦▪]\s*/,'');
   const bullet=line=>/^[•◦▪]/.test(tableLineText(line));
   const addLine=(target,line)=>{
@@ -904,10 +927,11 @@ function splitKeyFacts(value){
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
-  columnGroups(table);
+  const parallelLayout=parallelTableLayout(table);
+  if(!parallelLayout?.before)columnGroups(table);
   tickTable(table);
   pairDrugLines(table);
-  parallelColumns(table);
+  parallelColumns(table,parallelLayout);
   const keyTable=!!table.closest('.study-numbers');
   const headRows=[...table.tHead?.rows||[]];
   const finalHead=headRows.at(-1);
@@ -957,7 +981,7 @@ function layoutGrid(table){
   for(const row of rows){
     const shown=cells(row);
     if(!shown.length)continue;
-    const single=shown.length===1;
+    const single=shown.length===1,parallelList=row.hasAttribute('data-parallel-list-body');
     if(span>0){row.dataset.rowName=carry;span--;}
     let col=row.dataset.rowName?1:0;
     for(const cell of shown){
@@ -968,14 +992,14 @@ function layoutGrid(table){
       cellList(cell);
       for(const hr of cell.querySelectorAll('hr'))hr.hidden=true;
       const heading=cell.querySelector(':scope > strong:only-child');
-      if(row.hasAttribute('data-group-band')||single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
+      if(row.hasAttribute('data-group-band')||!parallelList&&single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
         cell.classList.add('row-band');
-      }else if(!cell.hasAttribute('data-paired-fields')&&!table.hasAttribute('data-grouped-rows')&&col===0&&columns>1){
+      }else if(!parallelList&&!cell.hasAttribute('data-paired-fields')&&!table.hasAttribute('data-grouped-rows')&&col===0&&columns>1){
         if(cell.querySelector('.cell-line')){
           const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';
         }else if(!cell.querySelector('p,ul,ol'))cell.classList.add('row-name');
         else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
-      }else if(fields[col]&&!cell.hasAttribute('data-paired-fields')){
+      }else if(!parallelList&&fields[col]&&!cell.hasAttribute('data-paired-fields')){
         const label=fields[col];
         cell.dataset.column=namedFields.has(col)?label.replace(/\s+\([^()]+\)\s*$/u,'').replace(/\s+\[[^\[\]]+\]\s*$/u,''):label;
         namedFields.add(col);
