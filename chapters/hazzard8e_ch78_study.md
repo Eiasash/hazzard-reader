@@ -214,7 +214,7 @@ AAAs grow an average of 0.1 to 0.4 cm/year under Society for Vascular Surgery (S
 
 **How to read AAA surveillance intervals**
 
-- **Shortening schedule:** **3.0–3.9 cm** → every **3 years**; **4.0–4.9 cm** → every **12 months**; **5.0–5.4 cm** → every **6 months**.
+- **Shortening schedule:** Image a **3.0–3.9 cm** aneurysm every **3 years**, **4.0–4.9 cm** every **12 months**, and **5.0–5.4 cm** every **6 months**.
 - **Immediate override:** **any new symptoms** possibly linked to the AAA mandate urgent repeat imaging regardless of the scheduled interval; elective repair triggers at **>5.5 cm (men)**, **>5.0 cm (women)**, or growth **>0.5 cm/6 mo**.
 - **Memory hook:** the AAA clock speeds up as it grows: **3** cm every **3** years, **4** cm every year, **5** cm every **6** months, and **5.5** cm (men) means repair.
 
@@ -304,26 +304,26 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ≤10 min | Vascular claudication relief after standing still | 2024, 2021 |
-| 30 min, 3×/wk | Supervised exercise walking past pain onset | 2024, 2021 |
-| ≥50% | Symptomatic internal carotid artery (ICA) stenosis cutoff; medical therapy if frail | 2023 |
-| 40–75 yr | Diabetes age range (without ASCVD) requiring at least a moderate-intensity statin, LDL cholesterol goal <100 mg/dL (ADA recommendation 10.19). High-intensity, goal <70 mg/dL, with any additional ASCVD risk factor or a 10-year risk ≥10% (ADA recommendation 10.21a). | 2022 |
+| Within 10 minutes | Vascular claudication eases this soon after the patient stops walking. | <span class="exam-chip">2024, 2021</span> |
+| 30 minutes, three times a week | Supervised exercise, in which the patient walks beyond the onset of pain for as long as is safe. | <span class="exam-chip">2024, 2021</span> |
+| 50% or more | With symptoms, a procedure is considered only from this degree of internal carotid artery (ICA) stenosis; below it, medical treatment is advised. A frail patient gains less from surgery. | <span class="exam-chip">2023</span> |
+| Age 40 to 75 | With diabetes but no cardiovascular disease, give at least a moderate-intensity statin and aim for LDL cholesterol below 100 mg/dL. With another risk factor or a 10-year risk of 10% or more, give a high-intensity statin and aim below 70 mg/dL. | <span class="exam-chip">2022</span> |
 | >75 yr | Primary-prevention statin uncertain; treat established peripheral arterial disease (PAD) at any age | 2022 |
-| 80% (>70%–80%) | Asymptomatic ICA stenosis for carotid endarterectomy (CEA) in fit patients | 2021 |
-| **≤0.90** | Abnormal resting ankle-brachial index (ABI) (0.91–0.99 borderline; 1.00–1.40 normal) | — |
-| >1.40 / ≤0.70 | Noncompressible ABI (>1.40); check toe-brachial index (abnormal ≤0.70) | — |
+| Over 70% to 80% | Someone without symptoms and with more than 5 years to live should generally have carotid endarterectomy (CEA) at this ICA stenosis. | <span class="exam-chip">2021</span> |
+| **0.90 or less** | An abnormal resting ankle-brachial index (ABI); 0.91 to 0.99 is borderline and 1.00 to 1.40 is normal. | — |
+| Over 1.40 | The arteries do not compress, so the ABI cannot be trusted; measure the toe-brachial index instead. That index is abnormal at 0.70 or less. | — |
 | ≈ 150–300 m (calculated) | Common fixed walking distance triggering vascular claudication (2–3 blocks) | — |
-| 15 min–hours | Neurogenic claudication relief time (improves leaning forward) | — |
+| 15 minutes to hours | Neurogenic claudication takes this long to ease, and leaning forward relieves it. | — |
 | ≤14 days | Target revascularization timing after carotid symptoms (European Society for Vascular Surgery [ESVS] 2023) | — |
 | >5 yr | Minimum life expectancy needed for carotid revascularization | — |
 | >80 yr (ESVS ≥70 yr) | Prefer CEA over transfemoral carotid stenting (CAS) | — |
-| <3% / <6% | Max 30-day stroke/death limit (asymptomatic / symptomatic CEA) | — |
-| >3.0 cm | Infrarenal abdominal aortic aneurysm (AAA) diagnostic diameter threshold (men) | — |
-| >5.5 cm / >5.0 cm | AAA elective repair diameter (men / women) or symptomatic | — |
-| >0.5 cm/6 mo | Rapid AAA growth prompting elective repair | — |
-| 3 yr / 1 yr / 6 mo | AAA ultrasound: 3.0–3.9 / 4.0–4.9 / 5.0–5.4 cm (women 6-monthly from 4.5 cm in the 2022 American aortic guideline) | — |
-| 1 mo / annual | After endovascular repair: 1-month computed tomography, then annual duplex if no endoleak or sac growth (2022 American aortic guideline) | — |
-| ≥0.5 s | Superficial venous reflux threshold on duplex ultrasound | — |
+| Under 3% and under 6% | The accepted 30-day risk of stroke or death after CEA is under 3% without symptoms and under 6% with symptoms. | — |
+| Over 3 cm | In men, an aorta this wide is generally called an abdominal aortic aneurysm (AAA). | — |
+| Over 5.5 cm, or 5 cm in women | At this size the yearly risk of rupture is high enough to repair an AAA electively in a good-risk patient. | — |
+| Over 0.5 cm in 6 months | An AAA that grows this fast should also be repaired. | — |
+| Every 3 years, 12 months or 6 months | Image an AAA of 3.0 to 3.9 cm every 3 years, one of 4.0 to 4.9 cm every 12 months, and one of 5.0 to 5.4 cm every 6 months. In women the 6-month interval starts at 4.5 cm<span class="study-source-link"> (American aortic guideline, 2022)</span>. | — |
+| 1 month, then once a year | After endovascular repair, do CT at 1 month and then duplex every year if there is no endoleak and the sac has not grown<span class="study-source-link"> (American aortic guideline, 2022)</span>. | — |
+| 0.5 seconds or more | Reflux this long in a superficial vein is significant on duplex ultrasound. | — |
 | 20–40 mm Hg | Venous compression pressure after confirming arterial perfusion | — |
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1217</a>; <a href="?chapter=74#p1141">Hazzard ch. 74, p. 1141</a> (statins &gt;75 yr); ADA Standards of Care Section 10, 2027 (diabetes statin age 40–75 yr); 2024 American PAD guideline (ABI/TBI); Harrison 22e, p. 2181 (venous compression)</p>
