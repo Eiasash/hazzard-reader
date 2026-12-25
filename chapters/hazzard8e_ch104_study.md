@@ -209,7 +209,7 @@ In hospital-acquired pneumonia (HAP), **vancomycin route is pharmacologically de
 
 In Hazzard, recently hospitalized patients with severe pneumonia and prior CDI without diarrhea receive dual-route vancomycin. Give IV vancomycin plus piperacillin-tazobactam, cefepime, or meropenem for the lung infection. Hazzard adds oral vancomycin separately for [secondary CDI prevention](#cdi-recurrence-prevention), whereas current American Gastroenterological Association practice advises against routine vancomycin prophylaxis during systemic antibiotics.
 
-**Empiric pneumonia antibiotic regimens and geriatric considerations**
+**Empiric antimicrobial regimens for common infections in older adults**
 
 | Syndrome | Initial empiric regimen | Key geriatric note |
 |---|---|---|

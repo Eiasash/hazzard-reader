@@ -244,7 +244,7 @@ Expect severe distension and failure to pass flatus or stool, though some have o
 | **What blocks the colon** | Nothing, excess sympathetic tone stops it | Impacted stool | The twisted sigmoid |
 | **X-ray** | Cecum 10 cm or more, air in the rectum | Stool in the colon or rectum | "Bent inner tube" |
 | **Low potassium** | Look for it and correct it, with magnesium | Slows the gut | Look for it |
-| **First treatment** | Nothing by mouth, flatus tube, then neostigmine | Daily enemas until it clears | Sigmoidoscopic deflation, colectomy if it fails |
+| **First treatment** | Nothing by mouth, flatus tube, then neostigmine | Manual disimpaction first for firm rectal impaction (followed by phosphate enema); daily oil retention enemas if obstructing colonic impaction, or tap-water enemas then PEG if unobstructed | Sigmoidoscopic deflation, colectomy if it fails |
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1361">Hazzard pp. 1361–1362</a>, <a href="?chapter=87#p1378">p. 1378</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310</a>; Harrison 22e, p. 2493</p>
 

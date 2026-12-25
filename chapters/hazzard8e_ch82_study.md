@@ -61,7 +61,7 @@ For example, consider a 79-year-old whose creatinine rises from 0.8 to 1.1 mg/dL
 
 ### Cockcroft–Gault and the hyperbolic curve
 
-The Cockcroft–Gault equation estimates creatinine clearance (CrCl) in mL/min. Use [(140 − age) × weight in kg] ÷ [72 × creatinine in mg/dL]. Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL. With creatinine in µmol/L, the same equation reads [(140 − age) × weight in kg × 1.23] ÷ creatinine.
+The Cockcroft–Gault equation estimates creatinine clearance (CrCl) in mL/min. Use [(140 − age) × weight in kg] ÷ [72 × creatinine in mg/dL]. Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL. With creatinine in µmol/L, the same equation reads [(140 − age) × weight in kg × 1.23 (men) or × 1.04 (women)] ÷ creatinine.
 
 Clearance and creatinine follow a **hyperbolic curve, not a straight line**. Filtration falls most steeply at low creatinine values. An early rise (0.8 to 1.5 mg/dL; 71 to 133 µmol/L) drops clearance far more than a late rise.
 
@@ -385,7 +385,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | Glomerular filtration rate (GFR) & renal plasma flow trajectory | ~30% stable; bulk (~2/3 on 2022 exam) lose ~10%/decade after 4th decade; 5%–10% accelerated | [p. 1268](?chapter=82#p1268) · 2022 |
 | Creatinine–clearance curve | Hyperbolic (Figure 82-1): steepest <1.5 mg/dL (133 µmol/L) (2020 case: 0.8→1.5 mg/dL, 71→133 µmol/L, drops GFR most) | [p. 1268](?chapter=82#p1268) · 2020 |
 | CKD stages 4–5 & referral | Stage 4: 15–29 mL/min/1.73 m² (refer to nephrology, discuss kidney replacement therapy [KRT]); Stage 5: <15 or dialysis | [p. 1269](?chapter=82#p1269) |
-| Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail); µmol/L: [(140 − age) × kg × 1.23] ÷ creatinine; 70-kg man at 1.0 mg/dL (88 µmol/L) (calculated): ≈ 102 (35 y), ≈ 73 (65 y), ≈ 53 mL/min (85 y) | [p. 1268](?chapter=82#p1268) |
+| Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail). With µmol/L: [(140 − age) × kg × 1.23 (men) or × 1.04 (women)] ÷ creatinine. Figure 82-1 plots calculated clearance curves for a 70-kg man across ages 35, 65, and 85 | [[p. 1268](?chapter=82#p1268)] |
 | GFR estimation caveats | Modification of Diet in Renal Disease (MDRD, 1999) derived in ages 18–70 (unvalidated if very old/frail; CKD-EPI 2009 more accurate); 24-h creatinine clearance overestimates GFR (tubular secretion) yet more reliable if frail; cystatin C avoids muscle bias | [p. 1268](?chapter=82#p1268), [p. 1269](?chapter=82#p1269) |
 | Hypokalemia workup & dosing | Isolated urine K >40 mmol/L (mEq/L) suggests renal loss; oral safest; intravenous (IV) 10–20 mmol (mEq), consider avoiding dextrose in severe hypokalemia; start when refeeding, aggressive insulin, or aggressive bicarbonate is anticipated | [p. 1270](?chapter=82#p1270) |
 | Hyperkalemia cutoff & alerts | Usually >5.3 mmol/L (mEq/L); up to 10% of inpatients; normal electrocardiogram never excludes danger; risk with trimethoprim–sulfamethoxazole + spironolactone, dual renin–angiotensin–aldosterone blockade, nonsteroidal anti-inflammatory drugs (NSAIDs), diabetes | [p. 1271](?chapter=82#p1271) |

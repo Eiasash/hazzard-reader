@@ -23,8 +23,8 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 | Criterion | Fried threshold |
 |---|---|
-| Unintentional weight loss | **>4.5 kg** in prior year |
-| Exhaustion | Self-reported exhaustion (most likely to appear first, not required first) |
+| Unintentional weight loss | **>4.5 kg (10 lb)** or **≥5%** of body weight in prior year <span class="study-source-link">(Table 8-5, Ch. 8 p. 125)</span> |
+| Exhaustion | Self-reported exhaustion (moderate 3–4 d or most of the time on either CES-D item; most likely to appear first, not required first) |
 | Low physical activity | **<383 kcal/wk (men)** or **<270 kcal/wk (women)** |
 | Slowness | Timed **4.6-m walk** in slowest 20% (sex/height) |
 | Weakness | **Handgrip dynamometry** in lowest 20% (sex/body mass index [BMI]) |
@@ -120,7 +120,7 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Fried score & 3 history items | 0–5: ≥3 frail (weight loss optional; no "very frail"; order not required), 1–2 prefrail, 0 robust; >4.5 kg unintentional loss/yr, self-reported exhaustion (often earliest), activity <383 men / <270 women kcal/wk | [p. 620](?chapter=42#p620), [p. 621](?chapter=42#p621), [p. 626](?chapter=42#p626) · 2026–2020 |
+| Fried score & 3 history items | Frailty ≥3/5 (weight loss optional; no "very frail"; order not required). Weight loss >4.5 kg (10 lb) or ≥5% of body weight in prior year. Exhaustion: moderate 3–4 d or most of the time on either CES-D item (often earliest). Low activity <383 men / <270 women kcal/wk | [[p. 620](?chapter=42#p620)], [[p. 621](?chapter=42#p621)], [[p. 626](?chapter=42#p626)], <span class="study-source-link">Ch. 8 p. 125</span> · <span class="exam-chip">2026–2020</span> |
 | Fried 2 physical tests | Slowness: timed ≈ 4.6-m walk slowest 20% (sex/height); weakness: handgrip dynamometry lowest 20% (sex/body mass index) | [p. 620](?chapter=42#p620) · 2026–2020 |
 | Clinical Frailty Scale (CFS) tiers (1–9) | 1–3 fit/well; 4 vulnerable; 5 mild (help with instrumental activities of daily living); 6 moderate (outside, housework, bathing, ±minimal dressing); 7 severe (total personal care, stable); v2.0 adds 8 very severe, 9 terminal (<6 mo) | [p. 621](?chapter=42#p621), [Ch. 8, p. 124](?chapter=8#p124) · 2026, 2024 |
 | Cognitive frailty | Physical frailty + mild cognitive impairment (Clinical Dementia Rating 0.5), excluding dementia and neurologic disease | [p. 627](?chapter=42#p627) · 2024 |

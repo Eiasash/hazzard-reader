@@ -453,7 +453,9 @@ Uremic pruritus affects up to 40% of patients with kidney failure, impairing sle
 - Keep serum phosphate low
 - Moisturize skin or try topical capsaicin or pramoxine
 
-**Low-dose gabapentin** reduces uremic itch on hemodialysis. Monitor closely for sedation, dizziness, falls, and opioid co-prescribing. Kappa-opioid agonists like intravenous difelikefalin show trial benefit, whereas diphenhydramine and hydroxyzine should be avoided in older adults.
+<span id="ch46s-asteatotic-eczema" data-practice-ids="mcq-afc82d0e912ff00e3c80ab3e" data-reader-metadata="exam"></span>**Dry, itchy skin (xerosis):** Itching in older adults with kidney failure stems from xerosis, uremia, or medication sensitivity, and xerotic or uremic itch is treated locally by keeping the skin protected and moist with standard skin care. For dry, itchy fissured skin (**asteatotic eczema**), stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin <span class="study-source-link">(DermNet, 2014)</span>.
+
+**Low-dose gabapentin** reduces uremic itch on hemodialysis (monitor closely for sedation, dizziness, falls, and opioid co-prescribing); kappa-opioid agonists like intravenous difelikefalin show trial benefit, whereas diphenhydramine and hydroxyzine should be avoided in older adults.
 
 ### Prognosis, withdrawing dialysis, and advance care planning
 
@@ -476,8 +478,8 @@ yes: Start dialysis (uremia takes 3–4 weeks to clear in a time-limited trial) 
 no: Deliver comprehensive conservative kidney care with symptom relief and palliative support; nutritional therapy may add 6 to 12 dialysis-free months (p. 1294)
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-eb4176cd70d5d177aafe8cc6,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33">Asked 7x · 2026, 2025, 2024, 2023</a></p>
+<p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard p. 1278</a>, <a href="?chapter=83#p1289">p. 1289–1297</a>; <a href="?chapter=51#p774">Ch. 51 p. 774</a>; <a href="?chapter=99#p1577">Ch. 99 p. 1576–1577</a>, <a href="?chapter=99#book-table-99-11">Table 99-11</a>; <a href="?chapter=83#ch83-harrison-burr">Harrison burr-cell note (22e pp. 440, 445–446)</a>; <a href="?chapter=83#ch83-harrison-oxalate">Harrison oxalate note (22e p. 2962)</a>; DermNet, Asteatotic eczema, 2014</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-eb4176cd70d5d177aafe8cc6,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e">Asked 8x · 2026, 2025, 2024, 2023, 2022</a></p>
 
 ## Book quirks
 
@@ -515,7 +517,7 @@ no: Deliver comprehensive conservative kidney care with symptom relief and palli
 | Pruritus, survival & stopping | Pruritus up to 40%; 1-y survival 54% (≥80 y), 87% nursing-home decline/death; surprise question 6 mo; up to 1/3 stop yearly | [p. 1296](?chapter=83#p1296) |
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1277">Hazzard pp. 1277–1297</a>; <a href="?chapter=83#book-table-83-1">Table 83-1</a>; <a href="?chapter=83#book-table-83-2">Table 83-2</a>; <a href="?chapter=83#book-table-83-3">Table 83-3</a>; <a href="?chapter=51#p774">Ch. 51, p. 774</a>; <a href="?chapter=99#p1577">Ch. 99, p. 1577</a>.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-37ef49b08af5012046c10790,mcq-5cc3bcb961bbfb9897e8af66,mcq-34b4e39adec6e653936a4380,mcq-56a930970c2bcf04fdd39deb,mcq-39fad91c5b4510f05efdb072,mcq-8d91e921a4f3e6b38cc30ba0,mcq-eb4176cd70d5d177aafe8cc6,mcq-7f71419177e54d446b41de5d,mcq-28b6d2af7cf87462379ebe90,mcq-7bd5c333fb742a1192c41f33,mcq-afc82d0e912ff00e3c80ab3e,mcq-7e475d72d1c6b9b8c726614b,mcq-9534df35cf56acbc6bcb3f35">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">
@@ -727,6 +729,8 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 </details>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-eb4176cd70d5d177aafe8cc6"><span>May 2024 Q44</span> Uremic pruritus on dialysis</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="exam reference, p1296">p1296</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc82d0e912ff00e3c80ab3e"><span>June 2022 Q13</span> Dry, itchy skin and local care</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="8e teaching passage, p1296">p1296</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-34b4e39adec6e653936a4380"><span>June 2026 Q33</span> Gabapentin for uremic itch</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="exam reference, p1296">p1296</a></p>
 

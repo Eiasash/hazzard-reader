@@ -132,7 +132,7 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 | *Pseudomonas aeruginosa* | Severe COPD with forced expiratory volume in 1 second (FEV₁) below 35% predicted, over 4 antibiotic courses in the past year, bronchiectasis, nasogastric feeding, recent ICU | Causes 1% to 2% of geriatric pneumonia overall |
 | Extended-spectrum β-lactamase (ESBL)–producing *Enterobacteriaceae* | Prior antibiotics, hemodialysis, long-term urinary catheter, long-stay residence, recent hospitalization, diabetes, recurrent urinary tract infections | 35% of *Klebsiella* isolates from European inpatients with pneumonia |
 | Enteric GNB and anaerobes | Functional dependence, dysphagia, gastroesophageal reflux, vomiting, stroke, dementia, poor oral hygiene, recent abdominal surgery | Functional status drives institutional colonization |
-| MRSA | Wound or ulcer care, prior colonization, severe illness with hospitalization and intravenous antibiotics, post-influenza superinfection | Shorr MRSA score 1 or less means low risk; check bilateral cavitary infiltrates |
+| MRSA | Wound or ulcer care, prior colonization, severe illness with hospitalization and intravenous antibiotics, post-influenza superinfection | Shorr MRSA score (≤1 low risk): 2 pts recent hospitalization or ICU; 1 pt each for age <30 or >79, prior IV antibiotics, dementia, cerebrovascular disease, female with diabetes, or residential care home; check bilateral cavitary infiltrates |
 | *Legionella* species | Chronic corticosteroids, hematologic cancer, cooling towers, contaminated water, nosocomial outbreaks | Consider even in nonsevere community cases |
 | *Aspergillus* and special exposures | Chronic steroids (*Aspergillus*), alcohol (*Klebsiella pneumoniae*, anaerobes), prison or HIV (*Mycobacterium tuberculosis*), bats (*Histoplasma capsulatum*), Southeast Asia travel (*Burkholderia pseudomallei*, avian influenza) | Birds suggest *Chlamydophila psittaci* |
 
@@ -234,6 +234,10 @@ Class III (71-90 pts) | 2.8% | p. 1686
 Class IV (91-130 pts) | 8.2% | p. 1686
 Class V (>130 pts) | 29.2% | p. 1686
 ```
+
+Table 105-6 (p. 1687): SMART-COP items with their points, the age-adjusted limits and the four risk bands.
+
+![Table 105-6: Prognostic scales: SMART-COP (p. 1687)](hazzard8e_ch105_table105-6_p1687.webp)
 
 Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admission; one major or three minor are enough.
 
@@ -515,7 +519,7 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 | *P. aeruginosa* risk | Chronic obstructive pulmonary disease with forced expiratory volume in 1 second (FEV₁) <35%, >4 antibiotic courses/yr, bronchiectasis, nasogastric feeding, ICU | [p. 1682](?chapter=105#p1682) · 2021 |
 | Burden & outcomes | Estimated 2–10/1,000/yr (25–40 >65 y; registry mortality 7%–35%); hospitalized: mean stay 5 d, 30-d mortality 23% (3× >85 vs 65–74 y), ICU 10%–20%, 30-d readmission ~20%, silent microaspiration up to 50% | [p. 1680](?chapter=105#p1680) |
 | Pathogens | *S. pneumoniae* 20%–65%; viruses 12%–18% (influenza/RSV/HMPV may cause 8%–14%) | [p. 1681](?chapter=105#p1681) |
-| MDRO, MRSA, ESBL | Shorr MDRO score: recent hospitalization 4, long-term care 3, hemodialysis 2, critical illness 1 (0 = 84% negative predictive value); severe + ≥2 risks (Barthel <50): 27% vs 2%; MRSA ≤1 low risk; *P. aeruginosa* 1%–2%; ESBL *Klebsiella* 35% (Europe) | [p. 1682](?chapter=105#p1682), [p. 1683](?chapter=105#p1683) |
+| MDRO, MRSA, ESBL | Shorr MDRO score: recent hospitalization 4, long-term care 3, hemodialysis 2, critical illness 1. Score 0 gives 84% negative predictive value. Severe pneumonia + ≥2 risks (Barthel <50): 27% vs 2% MDRO (against none). Shorr MRSA score (≤1 low risk): recent hospitalization/ICU 2 pts; age <30 or >79, prior IV antibiotics, dementia, cerebrovascular disease, female with diabetes, residential care home 1 pt each. *P. aeruginosa* 1%–2%; ESBL *Klebsiella* 35% (Europe) | [[p. 1682](?chapter=105#p1682)], [[p. 1683](?chapter=105#p1683)] |
 | Chest radiograph, sputum, antigens | Radiograph may miss up to 30% (repeat 24–48 h); sputum ~1/3; pneumococcal antigen >60% sensitive / >90% specific (positive up to 3 mo); *Legionella* serogroup I antigen >90% sensitive; lactate ≥2 mmol/L | [p. 1684](?chapter=105#p1684), [p. 1685](?chapter=105#p1685) |
 | PSI 30-d mortality | I (≤50 y, no risks) 0.1%, II (≤70) 0.6%, III (71–90) 2.8%, IV (91–130) 8.2%, V (>130) 29.2% | [p. 1686](?chapter=105#p1686) |
 | Site, SMART-COP, ICU | Admit PSI ≥III or CURB-65 ≥2 (short stay III/2); SMART-COP ≥7 very high (<50 y: RR ≥25, PaO₂ <70, oxygen saturation ≤93%, PaO₂/FiO₂ <333); ICU 1 major or 3 minor; stabilize 3–4 d (up to 7 d frail) | [p. 1687](?chapter=105#p1687) |
@@ -531,10 +535,6 @@ no: Finish 6-month total course (positive culture at 4-5 months = failure) (p. 1
 Table 105-7 (p. 1687): major and minor ATS/IDSA criteria for intensive care admission; one major or three minor are enough.
 
 ![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
-
-Table 105-6 (p. 1687): SMART-COP items with their points, the age-adjusted limits and the four risk bands.
-
-![Table 105-6: Prognostic scales: SMART-COP (p. 1687)](hazzard8e_ch105_table105-6_p1687.webp)
 
 Figure 105-2 (p. 1686): Pneumonia Severity Index points, risk classes and mortality.
 

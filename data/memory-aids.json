@@ -8067,8 +8067,8 @@
           {
             "title": "",
             "items": [
-              "Three come from history (Weight, Weariness, Work); two must be measured (grip dynamometer, timed walk).",
-              "Trouble with housework only points to a domain to test; it scores nothing until the cut-off is met."
+              "Unintentional weight loss means >4.5 kg (10 lb) or ≥5% of body weight in the prior year; weight, exhaustion, and activity come from history while grip and walk are measured.",
+              "Exhaustion requires moderate (3–4 days) or most-of-the-time self-report on either CES-D item; trouble with housework only flags a domain to test until the cut-off is met."
             ]
           }
         ],
@@ -9305,10 +9305,10 @@
           {
             "title": "",
             "items": [
-              "Give a bladder relaxant 2–4 weeks before judging it. A beta-3 agonist avoids anticholinergic load, but mirabegron raises blood pressure and vibegron raises digoxin levels.",
+              "Give a bladder relaxant 2–4 weeks before judging it. Mirabegron avoids anticholinergic load but raises blood pressure and digoxin exposure (start lowest digoxin dose and monitor), and vibegron also raises digoxin levels.",
               "Older men with overactive bladder: an alpha blocker may be the better first drug. Spontaneous retention: evaluate for prostate resection.",
               "Finasteride: gynecomastia and sexual dysfunction; lower overall but higher high-grade prostate cancer risk.",
-              "Tadalafil is contraindicated with nitrates and with terazosin, doxazosin or prazosin.",
+              "Tadalafil is contraindicated with nitrates (Hazzard also lists terazosin, doxazosin, or prazosin; current label advises against combining with alpha-blockers for BPH).",
               "Leaking on the way to the toilet after knee surgery: bedside commode, not a drug. Release penile clamps every 2 hours; toilet dependent patients after meals (gastrocolic reflex)."
             ]
           }
@@ -11821,7 +11821,7 @@
               "Medications are the most common remediable cause and harm even at customary doses and \"therapeutic\" levels — review over-the-counter drugs too (asked 2020, 2021, 2023).",
               "Restraints are a precipitant, not a safety measure (asked 2021).",
               "Silent triggers (asked 2022, 2023): infection without fever or leukocytosis, myocardial infarction or heart failure without chest pain or dyspnea, and abnormal albumin, urea, sodium, glucose or potassium, or metabolic acidosis.",
-              "Beers 2023 widened meperidine to all opioids, but untreated pain also drives delirium — give multimodal analgesia, not none (asked 2021)."
+              "Untreated pain drives delirium — give scheduled around-the-clock analgesia with rescue doses rather than PRN-only dosing, while avoiding meperidine."
             ]
           }
         ],
@@ -12036,7 +12036,7 @@
               "Benzodiazepines are the drug of choice only for seizures and alcohol or medication withdrawal (asked 2024); otherwise they oversedate and worsen confusion.",
               "Dexmedetomidine shortened delirium and ICU stay in ventilated patients and worked in haloperidol-resistant agitation.",
               "Capacity (asked 2022): return in a lucid interval for consent; surrogates speak when the decision cannot wait.",
-              "End of life (asked 2025): haloperidol stays first-line in Hazzard despite a negative trial; sedation is chosen with the family by goals of care."
+              "End of life: titrated midazolam is first-line for severe refractory terminal agitation (half initial dose over age 60; Hazzard lists haloperidol and lorazepam), chosen with the family by goals of care."
             ]
           }
         ],
@@ -12944,6 +12944,11 @@
             "sitting": "2026-Jun",
             "number": 75,
             "questionId": "mcq-c422e711b9b76e815a130a7a"
+          },
+          {
+            "sitting": "2025-Jun",
+            "number": 65,
+            "questionId": "mcq-d6cc2532e17ec18447c17651"
           },
           {
             "sitting": "2024-Sep",
@@ -16961,9 +16966,9 @@
           {
             "title": "",
             "items": [
-              "Ages 65–79 (or independent 80+ without dementia): start at 140/90 clinic (135/85 home) with combination therapy, targeting below 130/80 if tolerated without dropping below 120/60.",
-              "At 80+ without kidney, heart, or stroke disease, start monotherapy at systolic 160+ (140–160 by frailty); aim 140–150, then 130–139 if tolerated, watching diastolic below 60.",
-              "Stratify by activities of daily living: partial dependence starts above 160 and aims 140–150; marked dependence with cognitive decline is individualized."
+              "Independent older adults (including age 80+ without dementia) target below 130/80 if tolerated, aiming not below 120/60.",
+              "As a general rule do not lower below 120/70, and at age 80+ consider reducing well-tolerated therapy only below 120/70.",
+              "At age 80+ (or partial dependence or dementia), initial target is 140–150 (dementia ~140–150/70–80 mm Hg with standing BP checks); individualize marked dependence with cognitive decline."
             ]
           }
         ],
@@ -17641,7 +17646,7 @@
           {
             "title": "",
             "items": [
-              "Traps: MDRD was never validated in the very old or frail; a 24-hour creatinine clearance always overestimates GFR yet beats the formulas in the frail."
+              "Cockcroft–Gault with creatinine in µmol/L uses [(140 − age) × kg × 1.23 (men) or × 1.04 (women)] ÷ creatinine; MDRD was never validated in the very old or frail, and measured urine creatinine clearance beats the formulas in the frail."
             ]
           }
         ],
@@ -18090,6 +18095,11 @@
             "sitting": "2024-May",
             "number": 81,
             "questionId": "mcq-39fad91c5b4510f05efdb072"
+          },
+          {
+            "sitting": "2022-Jun",
+            "number": 13,
+            "questionId": "mcq-afc82d0e912ff00e3c80ab3e"
           }
         ],
         "revisionGroup": "Complications of kidney failure"
