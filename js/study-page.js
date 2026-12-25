@@ -202,7 +202,12 @@ window.HazzardStudyPage = (() => {
     for(let i=0;i<kids.length;i++){
       if(!match(kids[i]))continue;
       const section=[kids[i]];
-      if(kids[i].matches('h2'))while(i+1<kids.length&&!kids[i+1].matches(SECTION_END))section.push(kids[++i]);
+      if(kids[i].matches('h2')){
+        // The generated question count belongs to its own exam heading.
+        // Keep the authored question rows after it in the same section.
+        if(examListHeading(kids[i])&&kids[i+1]?.matches('.chapter-exam-membership'))section.push(kids[++i]);
+        while(i+1<kids.length&&!kids[i+1].matches(SECTION_END))section.push(kids[++i]);
+      }
       sections.push(section);
     }
     if(!sections.length)return;

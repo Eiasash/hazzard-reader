@@ -1065,8 +1065,8 @@ function markReadingLanding(){
    if(!saved||saved.chapter!==cid||!Number.isSafeInteger(saved.offset)||saved.offset<0||!Number.isFinite(saved.y)||readerScroll.inert||mcq?.active||panel.open)return false;
    const parts=unitMap.get(saved.unit)?.parts||[],part=parts[saved.part]||parts[0];
   if(!part?.isConnected||part.textContent.slice(Math.max(0,saved.offset-16),saved.offset+16)!==saved.text)return false;
-   const table=part.closest('details.reading-table');
-   if(table&&!HazzardRevisionFocus.hides(table))readingTools.setReadingFold(table,true);
+   const fold=part.closest('details.reading-table,details.reading-guide');
+   if(fold&&!HazzardRevisionFocus.hides(fold))readingTools.setReadingFold(fold,true);
    if(!part.getClientRects().length)return false;
   const walk=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let offset=saved.offset,node;
   while((node=walk.nextNode())){
@@ -1920,7 +1920,7 @@ if(matchMedia('(pointer: coarse)').matches){
     reset();swallowClick=false;
     const target=event.target;
     if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel')||
-       target.closest('input,textarea,select,table,.table-wrap,.rehab-table,.mcq-lab-scroll,#appTabs')||!atTop(target))return;
+       target.closest('input,textarea,select,table,.table-wrap,.mcq-lab-scroll,#appTabs')||!atTop(target))return;
     const finger=event.touches[0];
     pull={target,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
   },{capture:true,passive:true});
@@ -2751,7 +2751,11 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(!isCurrent())return;
   }
   const revisionFocus=!opensOnHome&&!stats&&!panelName&&currentMode==='study'&&showShort&&!copy.dataset.notLoaded;
-  HazzardRevisionFocus.sync(revisionFocus);
+  // A table viewer pushes its own URL without replacing the mounted article.
+  // On Back that article already has the right folds, including a plate
+  // opened by a saved passage. Replaying just the manual choices shifts it.
+  const sameRevision=back&&!freshArticle&&priorURL===url.href&&revisionFocus&&HazzardRevisionFocus.on();
+  if(!sameRevision)HazzardRevisionFocus.sync(revisionFocus);
   if(!opensOnHome&&!stats){
      readingTools.chapterNavigation(mcq);syncLibraryHeader();syncTabs();
      // Home has no chapter tabs. Set the new header inset before measuring the saved sentence.
@@ -2830,7 +2834,7 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
    }else if(launchParams.has('printedTable')){
      const table=media?.tableById(copy,launchParams.get('printedTable'));
      if(table?.matches('img')&&!media?.zoom.open)media?.openZoom(table);
-   }else if(launchParams.has('table')){const table=copy.querySelectorAll('table')[Number(launchParams.get('table'))];if(table&&!media?.dialog?.open)media.showTable(table);}
+   }else if(launchParams.has('table')){const table=media.readingTables(copy)[Number(launchParams.get('table'))];if(table&&!media?.dialog?.open)media.showTable(table);}
   else if(media?.dialog?.open)media.dialog.close();
   if(afterReturn){const run=afterReturn;afterReturn=null;run();}
   if(queuedOpen){const next=queuedOpen;queuedOpen=null;openPanel(next.name,next.trigger);}

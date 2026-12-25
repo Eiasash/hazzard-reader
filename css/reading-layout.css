@@ -57,7 +57,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
-#reader #copy :is(h3,h4):not(summary *) {margin-block-start:1.5em}
 body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}
 
 #copy .study-memory[data-reader-metadata="memory-aid"]:not(:has([data-marked])):not(.reading-revealed-target) {display:none}
@@ -83,19 +82,32 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 /* Shared reading tables and book crops, including study summaries and feedback. */
 :is(#copy[data-summary-mode],#tableViewer,.cram-numbers) tbody tr>:first-child {font-weight:600}
  .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
-.reading-copy figure {margin-inline:0}
-.reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
+#copy figure {margin:1.25em 0}
+#copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
+body #reader #copy :is(.reader-plate,.figure-words)>p:first-child {margin:0}
+body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;background:transparent;font:inherit;color:inherit}
+#copy figcaption>p>em:only-child {font-style:normal}
+#copy figure>.figure-words {margin-block:.5em 0}
 
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
-#copy figure.study-diagram {
-  width:fit-content;max-inline-size:100%;box-sizing:border-box;margin-inline:auto;
-  padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);
-}
+#copy figure.study-diagram {max-inline-size:100%;box-sizing:border-box;margin-inline:auto}
 .study-diagram svg {
-  display:block;width:calc(22 * var(--type-body));max-inline-size:100%;height:auto;margin:auto;
+  display:block;width:100%;max-inline-size:100%;height:auto;margin:auto;
   cursor:zoom-in;touch-action:manipulation;
+}
+/* On the phone the picture itself fills the text column. The intrinsic
+   width/height pair from the release reserves its aspect ratio before load. */
+@media (width < 700px) {
+  #copy figure.study-diagram {inline-size:100%}
+  #copy figure:not(.reading-table-frame) img[width][height] {inline-size:100%}
+}
+@media (width >= 700px) {
+  #copy figure:not(.reading-table-frame) {padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
+  :root[data-theme=dark] #copy figure:has(img):not(.reading-table-frame) {padding:5px;border-radius:8px}
+  #copy figure.study-diagram {width:fit-content;padding:.6em;border-radius:8px}
+  .study-diagram svg {width:calc(22 * var(--type-body))}
 }
 .study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 :is(.study-diagram,#imageZoom) svg text {fill:var(--ink);font:16px var(--ui)}
@@ -109,11 +121,20 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 #copy .legal-citation, #copy .legal-citation [data-unit]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 #copy .book-table-footnote{margin:.4em 0 0;font:400 var(--type-small)/1.4 var(--ui)}
 
-:root[data-theme=dark] #copy figure:has(img){padding:5px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 #imageZoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
 #imageZoom .zoom-bar{position:static;grid-row:1}
 #imageZoom .zoom-stage{position:relative;inset:auto;grid-row:2;min-height:0}
-#imageZoom .zoom-caption{position:absolute;inset-inline:0;margin:0;padding:5px 12px;max-height:18dvh;overflow:auto;text-align:center;background:var(--surface);color:var(--ink);font:400 var(--type-small)/1.4 var(--ui)}
+#imageZoom .zoom-caption {
+  position:absolute;inset-inline:0;margin:0;padding:5px 12px 0;overflow:auto;text-align:center;
+  background:var(--surface);color:var(--ink);font:400 var(--type-small)/1.4 var(--ui);
+  /* Use spare space below a wide picture. Keep tall plates large, and
+     let long captions scroll from a complete line below the toolbar. */
+  --caption-space:clamp(18dvh,100% - var(--fit-height) - 68px,28dvh);
+  max-height:var(--caption-space);
+  @supports (height:round(down, 20px, 1lh)) {
+    max-height:calc(round(down, var(--caption-space) - 5px, 1lh) + 5px);
+  }
+}
 #imageZoom .zoom-img{filter:none;background:var(--surface)}
 #copy .book-section-notes{margin:.45em 0 .7em;border:0;border-top:1px solid var(--rule);background:transparent}
 #copy .book-section-notes>summary{width:fit-content;max-width:100%;min-height:36px;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui);align-content:center}
@@ -123,18 +144,7 @@ body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.
  body #reader #copy[data-chapter-id=law] :is(.chapter-sources,.law-source-directory) a[href]:not(.reading-source-former) {
    display:flex!important;align-items:center;min-block-size:44px!important;width:fit-content;max-inline-size:100%;white-space:normal!important;font-size:max(13px,var(--type-label))!important
  }
- /* Marked by the script that places it. A :has() test here made every page change restyle the whole chapter. */
- #copy[data-summary-mode=quick][data-exams-by-title] {
-   display:grid;grid-template-columns:minmax(0,1fr) auto;
-   & > * {grid-column:1/-1}
-   & > .revision-exams {grid-area:1/2;align-self:center;margin:0}
-   & > .revision-exams+h1 {grid-area:1/1}
- }
- #copy[data-summary-mode=quick][data-exams-by-title=rtl] {
-   grid-template-columns:auto minmax(0,1fr);
-   & > .revision-exams {grid-area:1/1}
-   & > .revision-exams+h1 {grid-area:1/2}
- }
+ #copy .revision-exams {margin-block:0 .45em}
  #copy .bidi-comparison,
 
 #copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}
