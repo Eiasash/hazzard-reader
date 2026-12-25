@@ -46081,10 +46081,10 @@
     "explanation": "**The usual fracture estimate does not count falls. After two or more falls in a year, the estimated risk of a major fracture can be multiplied by 1.3.**\n\n**A. Start raloxifene now.** Protection of her hip would be uncertain: raloxifene has been shown to reduce vertebral fracture risk, but a reduction in hip fractures has not been demonstrated. It can be considered in women as follow-on treatment after an anabolic drug, which she has not had.\n**B. Repeat the estimate in two years.** Above the treatment threshold a patient is expected to be offered treatment, so waiting is wrong once her falls are counted. Without them her 26% would stay below the 30% threshold, where lifestyle advice is recommended instead of a drug.\n**C. Give calcium and vitamin D alone.** The role of calcium and vitamin D supplements in decreasing fracture risk is debated, so they cannot replace a drug once her risk is above the threshold. They suit older adults at risk who do not get enough calcium from their diet, such as those who are housebound.\n**D. Start alendronate now.** An increase of 30% for repeated falls takes her estimate from 26% to above the 30% threshold. Check kidney function first, because caution is advised with alendronate at a glomerular filtration rate of 35 mL/min or below.\n\nTrap: Repeat the estimate in two years is tempting because 26% is below the threshold, but the estimate leaves out her three falls.\n\nReference · Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31.",
     "ref": "Hazzard 8e, Ch. 51, pp. 770, 773 and Ch. 43, pp. 633, 634. National Osteoporosis Guideline Group 2024, Table 2, PDF pp. 13, 18, 23, 25, 29, 31",
     "images": [],
-    "topic": 4,
+    "topic": 15,
     "law": false,
-    "chapter": "43",
-    "chapterTitle": "Falls",
+    "chapter": "51",
+    "chapterTitle": "Osteoporosis",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
@@ -200658,7 +200658,7 @@
       1
     ],
     "t": "2023-Jun-Subspec",
-    "explanation": "**Prostate cancer that is metastatic at presentation is treated first with androgen deprivation, usually a luteinizing hormone–releasing hormone (LHRH) agonist, started at presentation.** An antiandrogen is given for at least 30 days, starting 7 to 10 days before the agonist, to block the testosterone flare.\n\n**A. ניתוח OPEN PROSTATECTOMY ואחריו טיפול כימותרפי.** Radical prostatectomy is for disease confined to the prostate with a life expectancy of more than 10 years, and this cancer has already spread to bone. Chemotherapy has its place in castration-resistant disease, where docetaxel has become standard of care for first-line therapy.\n**B. טיפול ב- LHRH AGONIST.** Patients with advanced disease at presentation are initially treated with androgen deprivation, and most receive an LHRH agonist or antagonist, which stops testosterone production by the testes.\n**C. טיפול פליאטיבי בלבד.** Symptomatic patients can improve significantly once hormonal therapy is started, so his bone pain is a reason to treat rather than to withhold it. Deferring treatment, as in watchful waiting, may be applicable in older men without metastatic disease.\n**D. טיפול כימותרפי במשלב המכיל 5 FU.** 5-fluorouracil belongs to colorectal cancer, where until the early 1990s it was the only active treatment for advanced disease. In newly metastatic disease, docetaxel is offered only in combination with androgen deprivation therapy plus abiraterone or darolutamide, to men fit for docetaxel.\n\nTrap: Palliative care alone tempts at the age of 97, but in symptomatic metastatic disease immediate androgen deprivation is itself offered to palliate symptoms and to reduce the risk of spinal cord compression and pathological fractures.\n\nReference · Hazzard 8e, ch. 90, pp. 1412, 1414, 1416–1418; Hazzard 8e, p. 1443; European Association of Urology, Prostate Cancer Guidelines 2026, section 6.6.9, first-line treatment of hormone-sensitive metastatic disease.",
+    "explanation": "**Prostate cancer that is metastatic at presentation is treated first with androgen deprivation, usually a luteinizing hormone–releasing hormone (LHRH) agonist, started at presentation.** An antiandrogen is given for at least 30 days, starting 7 to 10 days before the agonist, to block the testosterone flare.\n\n**A. ניתוח OPEN PROSTATECTOMY ואחריו טיפול כימותרפי.** Radical prostatectomy is for disease confined to the prostate with a life expectancy of more than 10 years, and this cancer has already spread to bone. Chemotherapy has its place in castration-resistant disease, where docetaxel has become standard of care for first-line therapy.\n**B. טיפול ב- LHRH AGONIST.** Patients with advanced disease at presentation are initially treated with androgen deprivation, and most receive an LHRH agonist or antagonist, which stops testosterone production by the testes.\n**C. טיפול פליאטיבי בלבד.** Symptomatic patients can improve significantly once hormonal therapy is started, so his bone pain is a reason to treat rather than to withhold it. Deferring treatment, as in watchful waiting, may be applicable in older men without metastatic disease.\n**D. טיפול כימותרפי במשלב המכיל 5 FU.** 5-fluorouracil belongs to colorectal cancer, where until the early 1990s it was the only active treatment for advanced disease. In newly metastatic disease, docetaxel is offered only in combination with androgen deprivation therapy plus abiraterone or darolutamide, to men fit for docetaxel.\n\nTrap: Palliative care alone tempts at the age of 97, but in symptomatic metastatic disease immediate androgen deprivation is itself offered to palliate symptoms and to reduce the risk of spinal cord compression and pathological fractures.\n\nCurrent practice: The exam offers an LHRH agonist alone. Start androgen deprivation promptly to relieve symptoms of metastatic disease. When metastases are present at diagnosis, avoid androgen deprivation alone if the patient has no contraindication to combination therapy, has a life expectancy of at least one year and accepts the added risk of adverse effects. European Association of Urology, 2026.\n\nReference · Hazzard 8e, ch. 90, pp. 1412, 1414, 1416–1418; Hazzard 8e, p. 1443; European Association of Urology, Prostate Cancer Guidelines 2026, March update, section 6.6.8, p. 129, first-line treatment of hormone-sensitive metastatic disease.",
     "ref": "Hazzard 8e · p. 1416-1419",
     "images": [],
     "topic": 26,
@@ -200734,7 +200734,7 @@
         ]
       },
       {
-        "text": "\nTrap: Palliative care alone tempts at the age of 97, but in symptomatic metastatic disease immediate androgen deprivation is itself offered to palliate symptoms and to reduce the risk of spinal cord compression and pathological fractures.\n\nReference · Hazzard 8e, ch. 90, pp. 1412, 1414, 1416–1418; Hazzard 8e, p. 1443; European Association of Urology, Prostate Cancer Guidelines 2026, section 6.6.9, first-line treatment of hormone-sensitive metastatic disease."
+        "text": "\nTrap: Palliative care alone tempts at the age of 97, but in symptomatic metastatic disease immediate androgen deprivation is itself offered to palliate symptoms and to reduce the risk of spinal cord compression and pathological fractures.\n\nCurrent practice: The exam offers an LHRH agonist alone. Start androgen deprivation promptly to relieve symptoms of metastatic disease. When metastases are present at diagnosis, avoid androgen deprivation alone if the patient has no contraindication to combination therapy, has a life expectancy of at least one year and accepts the added risk of adverse effects. European Association of Urology, 2026.\n\nReference · Hazzard 8e, ch. 90, pp. 1412, 1414, 1416–1418; Hazzard 8e, p. 1443; European Association of Urology, Prostate Cancer Guidelines 2026, March update, section 6.6.8, p. 129, first-line treatment of hormone-sensitive metastatic disease."
       }
     ]
   },
@@ -231046,7 +231046,7 @@
       1
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**זקן החשוד כנפגע התעמרות והזקוק לאשפוז יאושפז לפחות ל־24 שעות, או שיינקטו אמצעי הגנה מיידיים אחרים, בנוסף לדיווח לפקיד סעד או למשטרה.** תת־תזונה, התייבשות והזנחת המעקב הרפואי הם סימני הזנחה, ובן המתגורר עמו ומשמש אפוטרופוס הוא אחראי עליו; לכן בקשתו לשחרר אינה מכריעה.\n\n**א. כיוון שהבן הוא אפוטרופוס עליו לחתום על טופס סירוב אשפוז.** האפוטרופוס הוא אחראי על המטופל מכוח החלטה שיפוטית והוא עצמו החשוד בהזנחה, ולכן חתימתו על סירוב אינה מתירה שחרור; השחרור נעשה בעצה אחת עם פקיד סעד. פנייה להחלטת האפוטרופוס מתאימה כשאינו חשוד והוא ממלא את חובתו לפעול במסירות ובתום לב לשמירת עניינו של המטופל ולא לטובת ענייניו שלו.\n**ב. המטופל זקוק לאשפוז לפחות ל- 24 שעות ודיווח למשטרה או לפקיד סעד.** חשד להזנחת זקן הזקוק לאשפוז מחייב אשפוז של 24 שעות לפחות או אמצעי הגנה מיידיים אחרים, בנוסף להודעה לפקיד סעד או למשטרה.\n**ג. אם בבדיקה גופנית יסודית אין סימני פגיעה ניתן לשחררו.** היעדר חבלות אינו שולל הזנחה, שסימניה תת־תזונה, התייבשות והיגיינה ירודה; היפרנתרמיה, אי־ספיקת כליות ומראה מוזנח מתאימים לה. הבדיקה הגופנית מכריעה כשהיא מגלה שברים, כוויות, חבורות או פצעי קרע, שבצירוף סיפור אמין מביאים מיד לאבחנה של התעמרות.\n**ד. יש צורך להזמין משטרה ולעצור את הבן.** חובת הצוות היא דיווח לפקיד סעד או למשטרה; פקיד הסעד מעביר ככלל את הדיווח למשטרה עם המלצתו, והצוות הרפואי אינו יוזם מעצר.\n\nמלכודת: חתימה של בנו, שהוא אפוטרופוס, על טופס סירוב אשפוז מפתה כי הוא מייצג את המטופל, אך הוא עצמו החשוד בהזנחה, ולכן מאשפזים לפחות ל־24 שעות ומדווחים לפקיד סעד או למשטרה.\n\nאסמכתא · חוזר המנהל הכללי של משרד הבריאות 22/03 (נוהל טיפול בזקנים נפגעי התעמרות), סעיפים 9 ו־10.1 ונספח 1, עמ׳ 6, 9; חוק העונשין, התשל״ז–1977, סעיפים 368א ו־368ד; חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ד(א), עמ׳ 65; Hazzard 8e, p. 722.",
+    "explanation": "**זקן החשוד כנפגע התעמרות והזקוק לאשפוז עקב הפגיעה בו יאושפז לפחות ל־24 שעות, או שיינקטו אמצעי הגנה מיידיים אחרים, בנוסף לדיווח לפקיד סעד או למשטרה.** תת־תזונה, התייבשות והזנחת המעקב הרפואי הם סימני הזנחה, ובן המתגורר עמו ומשמש אפוטרופוס הוא אחראי עליו; לכן בקשתו לשחרר אינה מכריעה.\n\n**א. כיוון שהבן הוא אפוטרופוס עליו לחתום על טופס סירוב אשפוז.** האפוטרופוס הוא אחראי על המטופל מכוח החלטה שיפוטית והוא עצמו החשוד בהזנחה, ולכן חתימתו על סירוב אינה מתירה שחרור; השחרור נעשה בעצה אחת עם פקיד סעד. פנייה להחלטת האפוטרופוס מתאימה כשאינו חשוד והוא ממלא את חובתו לפעול במסירות ובתום לב לשמירת עניינו של המטופל ולא לטובת ענייניו שלו.\n**ב. המטופל זקוק לאשפוז לפחות ל- 24 שעות ודיווח למשטרה או לפקיד סעד.** חשד להזנחת זקן הזקוק לאשפוז עקב הפגיעה בו מחייב אשפוז של 24 שעות לפחות או אמצעי הגנה מיידיים אחרים, בנוסף להודעה לפקיד סעד או למשטרה.\n**ג. אם בבדיקה גופנית יסודית אין סימני פגיעה ניתן לשחררו.** היעדר חבלות אינו שולל הזנחה, שסימניה תת־תזונה, התייבשות והיגיינה ירודה; היפרנתרמיה, אי־ספיקת כליות ומראה מוזנח מתאימים לה. הבדיקה הגופנית מכריעה כשהיא מגלה שברים, כוויות, חבורות או פצעי קרע, שבצירוף סיפור אמין מביאים מיד לאבחנה של התעמרות.\n**ד. יש צורך להזמין משטרה ולעצור את הבן.** חובת הצוות היא דיווח לפקיד סעד או למשטרה; פקיד הסעד מעביר ככלל את הדיווח למשטרה עם המלצתו, והצוות הרפואי אינו יוזם מעצר.\n\nמלכודת: חתימה של בנו, שהוא אפוטרופוס, על טופס סירוב אשפוז מפתה כי הוא מייצג את המטופל, אך הוא עצמו החשוד בהזנחה, ולכן מאשפזים לפחות ל־24 שעות ומדווחים לפקיד סעד או למשטרה.\n\nאסמכתא · חוזר המנהל הכללי של משרד הבריאות 22/03 (נוהל טיפול בזקנים נפגעי התעמרות), סעיפים 9 ו־10.1 ונספח 1, עמ׳ 6, 9; חוק העונשין, התשל״ז–1977, סעיפים 368א ו־368ד; חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962, סעיף 67ד(א), עמ׳ 65; Hazzard 8e, p. 722.",
     "ref": "נוהל טיפול בזקנים נפגעי התעמרות; Hazzard 8e · ch. 15 p. 213",
     "images": [],
     "topic": 30,
@@ -231070,7 +231070,7 @@
         {
           "prefix": "**",
           "sourceLabel": "ב",
-          "body": ". המטופל זקוק לאשפוז לפחות ל- 24 שעות ודיווח למשטרה או לפקיד סעד.** חשד להזנחת זקן הזקוק לאשפוז מחייב אשפוז של 24 שעות לפחות או אמצעי הגנה מיידיים אחרים, בנוסף להודעה לפקיד סעד או למשטרה."
+          "body": ". המטופל זקוק לאשפוז לפחות ל- 24 שעות ודיווח למשטרה או לפקיד סעד.** חשד להזנחת זקן הזקוק לאשפוז עקב הפגיעה בו מחייב אשפוז של 24 שעות לפחות או אמצעי הגנה מיידיים אחרים, בנוסף להודעה לפקיד סעד או למשטרה."
         }
       ],
       [
@@ -231090,7 +231090,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**זקן החשוד כנפגע התעמרות והזקוק לאשפוז יאושפז לפחות ל־24 שעות, או שיינקטו אמצעי הגנה מיידיים אחרים, בנוסף לדיווח לפקיד סעד או למשטרה.** תת־תזונה, התייבשות והזנחת המעקב הרפואי הם סימני הזנחה, ובן המתגורר עמו ומשמש אפוטרופוס הוא אחראי עליו; לכן בקשתו לשחרר אינה מכריעה.\n"
+        "text": "**זקן החשוד כנפגע התעמרות והזקוק לאשפוז עקב הפגיעה בו יאושפז לפחות ל־24 שעות, או שיינקטו אמצעי הגנה מיידיים אחרים, בנוסף לדיווח לפקיד סעד או למשטרה.** תת־תזונה, התייבשות והזנחת המעקב הרפואי הם סימני הזנחה, ובן המתגורר עמו ומשמש אפוטרופוס הוא אחראי עליו; לכן בקשתו לשחרר אינה מכריעה.\n"
       },
       {
         "options": [
@@ -295219,7 +295219,7 @@
     "suppliedArticle": false,
     "explanationIncomplete": false,
     "images": [],
-    "explanation": "**Severe hypertension with confusion and papilledema is hypertensive encephalopathy, which needs an immediate but only partial reduction in pressure with an intravenous drug.** The worsening kidney function is further organ damage. Mean pressure should fall by no more than about 25%, with a diastolic pressure near 100 to 110 mm Hg.\n\n**A. הורדת ערך לחץ הדם לערכי הבסיס של המטופלת (סביב 145/85 mm/Hg) תוך דקות עד שעתיים באמצעות תכשירים ממשפחת חוסמי תעלות סידן (Calcium Channel Blocker).** Returning to 145/85 within 2 hours lowers mean pressure by about 28%, which is too much too fast and can reduce blood flow to the brain. Pressure can be safely reduced to the normal range within hours in an adrenergic crisis, which may be a short-lived rise.\n**B. הורדת ערך לחץ הדם לטווח של 160/110 mm/Hg תוך דקות עד שעתיים באמצעות Nitroprusside תוך ורידי.** A fall to 160/110 lowers mean pressure by about 14%, a controlled first step. Nitroprusside acts quickly and is easily adjusted; nicardipine or labetalol are common alternatives.\n**C. הורדת ערך לחץ הדם ב- 30% מערכו הנוכחי תוך 4 שעות באמצעות תכשירים ממשפחת מעכבי האנזים ACE כגון Captopril.** A 30% reduction is above the recommended limit. Oral treatment with a drug such as captopril fits severe hypertension without life-threatening organ damage, in which pressure should be reduced over days to weeks rather than hours.\n**D. הורדת ערך לחץ הדם הסיסטולי לטווח של מתחת ל- 185 mm/Hg תוך 4 שעות באמצעות Hydralazine.** A systolic pressure below 185 is the limit before thrombolysis for ischemic stroke. She has no focal signs, and hydralazine is not a usual first drug for this condition.\n\nTrap: Returning to her usual 145/85 with a calcium channel blocker is tempting because intravenous nicardipine is perhaps the most commonly used drug in a hypertensive emergency. The target is the error: whichever drug is used, a reduction rather than immediate normalization is sufficient.\n\nReference · Harrison 22e, Ch. 288, p. 2148; Harrison 22e, Ch. 438, p. 3440; British and Irish Hypertension Society position document on hypertensive crisis, J Hum Hypertens 2023, pp. 863–879.",
+    "explanation": "**Severe hypertension with confusion and papilledema is hypertensive encephalopathy, which needs an immediate but only partial reduction in pressure with an intravenous drug.** The worsening kidney function is further organ damage. Mean pressure should fall by no more than about 25%, with a diastolic pressure near 100 to 110 mm Hg.\n\n**A. הורדת ערך לחץ הדם לערכי הבסיס של המטופלת (סביב 145/85 mm/Hg) תוך דקות עד שעתיים באמצעות תכשירים ממשפחת חוסמי תעלות סידן (Calcium Channel Blocker).** Returning to 145/85 within 2 hours lowers mean pressure by about 28%, which is too much too fast and can reduce blood flow to the brain. Pressure can be safely reduced to the normal range within hours in an adrenergic crisis, which may be a short-lived rise.\n**B. הורדת ערך לחץ הדם לטווח של 160/110 mm/Hg תוך דקות עד שעתיים באמצעות Nitroprusside תוך ורידי.** A fall to 160/110 lowers mean pressure by about 14%, a controlled first step. Nitroprusside acts quickly and is easily adjusted; nicardipine or labetalol are common alternatives.\n**C. הורדת ערך לחץ הדם ב- 30% מערכו הנוכחי תוך 4 שעות באמצעות תכשירים ממשפחת מעכבי האנזים ACE כגון Captopril.** A 30% reduction is above the recommended limit. Oral treatment with a drug such as captopril fits severe hypertension without life-threatening organ damage, in which pressure should be reduced over days to weeks rather than hours.\n**D. הורדת ערך לחץ הדם הסיסטולי לטווח של מתחת ל- 185 mm/Hg תוך 4 שעות באמצעות Hydralazine.** A systolic pressure below 185 is the limit before thrombolysis for ischemic stroke. She has no focal signs, and hydralazine is not a usual first drug for this condition.\n\nTrap: Returning to her usual 145/85 with a calcium channel blocker is tempting because intravenous nicardipine is perhaps the most commonly used drug in a hypertensive emergency. The target is the error: whichever drug is used, a reduction rather than immediate normalization is sufficient.\n\nCurrent practice: The exam uses intravenous nitroprusside. For hypertensive encephalopathy, intravenous labetalol is the initial drug of choice. Nitroprusside is a second-line option and should be avoided if intracranial pressure is raised. British and Irish Hypertension Society, 2023.\n\nReference · Harrison 22e, Ch. 288, p. 2148; Harrison 22e, Ch. 438, p. 3440; British and Irish Hypertension Society position document on hypertensive crisis, J Hum Hypertens 2023, pp. 863–879.",
     "referenceNote": "Official reference names no book; chapter assigned by topic in Harrison 22e.",
     "optionRationales": [
       [
@@ -295276,7 +295276,7 @@
         ]
       },
       {
-        "text": "\nTrap: Returning to her usual 145/85 with a calcium channel blocker is tempting because intravenous nicardipine is perhaps the most commonly used drug in a hypertensive emergency. The target is the error: whichever drug is used, a reduction rather than immediate normalization is sufficient.\n\nReference · Harrison 22e, Ch. 288, p. 2148; Harrison 22e, Ch. 438, p. 3440; British and Irish Hypertension Society position document on hypertensive crisis, J Hum Hypertens 2023, pp. 863–879."
+        "text": "\nTrap: Returning to her usual 145/85 with a calcium channel blocker is tempting because intravenous nicardipine is perhaps the most commonly used drug in a hypertensive emergency. The target is the error: whichever drug is used, a reduction rather than immediate normalization is sufficient.\n\nCurrent practice: The exam uses intravenous nitroprusside. For hypertensive encephalopathy, intravenous labetalol is the initial drug of choice. Nitroprusside is a second-line option and should be avoided if intracranial pressure is raised. British and Irish Hypertension Society, 2023.\n\nReference · Harrison 22e, Ch. 288, p. 2148; Harrison 22e, Ch. 438, p. 3440; British and Irish Hypertension Society position document on hypertensive crisis, J Hum Hypertens 2023, pp. 863–879."
       }
     ]
   },
@@ -517917,7 +517917,7 @@
     "explanation": "**When one attempt to reorient a patient with delirium (acute confusion) fails, read the behavior for the underlying need. Suprapubic pressure and pulling at the waistband point to the bladder.**\n\n**A. Treat pain in the operated hip.** His hands go to the suprapubic area and waistband, not to the operated hip. This would be right if he clutched that hip and winced on moving it.\n**B. Offer oral fluids.** Nothing he does here suggests thirst. A drink would be the step if he licked dry lips and reached for a cup.\n**C. Assist him with toileting.** His movements suggest that he needs to pass urine. Observing behavior for such clues and managing the cause of discomfort are part of delirium care without physical restraints.\n**D. Promote sleep.** Settling him would leave the apparent lower abdominal discomfort unmet. This would be right if he yawned and closed his eyes but kept being roused by light and noise.\n\nTrap: Treat pain in the operated hip is tempting two days after surgery, but nothing he does is directed at the hip.\n\nReference · American Geriatrics Society, Choosing Wisely, revised 2015, Item 10, PDF p. 2.",
     "ref": "American Geriatrics Society, Choosing Wisely, revised 2015, Item 10, PDF p. 2",
     "images": [],
-    "topic": 2,
+    "topic": 5,
     "law": false,
     "chapter": "articles",
     "chapterTitle": "Required articles",
@@ -589671,10 +589671,10 @@
     "explanation": "**Pulmonary embolism complicating an exacerbation needs an anticoagulant that works at a clearance of 26 mL/min. Apixaban needs no renal dose adjustment, whereas rivaroxaban and dabigatran are avoided below 30 mL/min.**\n\n**A. Rivaroxaban 15 mg twice daily for 21 days, then 20 mg once daily.** It is avoided when creatinine clearance is below 30 mL/min, and his is 26 mL/min; it would be appropriate at 30 mL/min or above.\n**B. Apixaban 10 mg twice daily for 7 days, then 5 mg twice daily.** It has no renal dose adjustment and can start immediately, so it suits a clearance of 26 mL/min. In patients aged 75 or older, direct oral anticoagulants carried a relative risk of major bleeding of 0.39 compared with warfarin.\n**C. Dabigatran 150 mg twice daily after 5 days of heparin.** It is also avoided below 30 mL/min, and it needs 5 days of parenteral anticoagulation first; it would fit at a clearance of 30 mL/min or above after that lead-in.\n**D. Edoxaban 60 mg once daily after 5 days of heparin.** At a clearance of 15 to 50 mL/min the dose falls to 30 mg, so 60 mg is too high at 26 mL/min; it would fit at a clearance above 50 mL/min.\n\nTrap: Rivaroxaban 15 mg twice daily for 21 days is tempting because, like apixaban, it can be started immediately, without the 5 days of heparin. At a creatinine clearance of 26 mL/min it is avoided, because its limit is 30 mL/min.\n\nKey note: Hazzard avoids rivaroxaban for venous thromboembolism when creatinine clearance is below 30 mL/min. The Beers criteria advise avoiding it only below 15 mL/min. They call the evidence at 15 to 30 mL/min limited, which still favors apixaban at 26 mL/min.\n\nReference · Hazzard 8e, Ch. 81, p. 1259 and Hazzard 8e, Ch. 96, p. 1520 (Table 96-7) and AGS Beers Criteria 2023, Table 6.",
     "ref": "Hazzard 8e, Ch. 81, p. 1259 and Hazzard 8e, Ch. 96, p. 1520 (Table 96-7) and AGS Beers Criteria 2023, Table 6",
     "images": [],
-    "topic": 21,
+    "topic": 80,
     "law": false,
-    "chapter": "81",
-    "chapterTitle": "Chronic Obstructive Pulmonary Disease",
+    "chapter": "96",
+    "chapterTitle": "Coagulation Disorders",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
@@ -696009,7 +696009,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות",
       "locator": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision",
@@ -697716,7 +697716,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות",
       "locator": "משרד הבריאות, המלצות המותב הלאומי להזנה מלאכותית בדמנציה מתקדמת ובחולה הנוטה למות, עמ׳ 5–6",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision",
@@ -697809,7 +697809,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים",
       "locator": "משרד הבריאות, מקבל החלטות זמני לעניינים רפואיים, עמ׳ 1–3",
       "outcome": "VERIFIED",
       "blindTest": "two-step decision"
@@ -810668,7 +810668,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק זכויות החולה",
       "locator": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 14א(א)–(ב), עמ׳ 9",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -810848,7 +810848,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק זכויות החולה",
       "locator": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 21(ב)–(ד), עמ׳ 20",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -810938,7 +810938,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק זכויות החולה",
       "locator": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 2, עמ׳ 2–3",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811118,7 +811118,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק זכויות החולה",
       "locator": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 24(ב)–(ג), עמ׳ 23",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811208,7 +811208,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק זכויות החולה",
       "locator": "חוק זכויות החולה, התשנ\"ו-1996, סעיף 22(ב)–(ה), עמ׳ 21–22",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811478,7 +811478,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק הכשרות המשפטית והאפוטרופסות",
       "locator": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיפים 32ג(ב) ו־32ד, עמ׳ 15",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811568,7 +811568,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוזר מינהל רפואה 15/2009",
       "locator": "חוזר מינהל רפואה 15/2009, סעיפים 7.1–7.2.1, עמ׳ 4",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811658,7 +811658,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוזר מינהל רפואה 15/2009",
       "locator": "חוזר מינהל רפואה 15/2009, סעיפים 6.1–6.3 ו־7.1, עמ׳ 3–4",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811748,7 +811748,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוזר מינהל רפואה 20/2009",
       "locator": "חוזר מינהל רפואה 20/2009, נוהל 01-09, סעיפים 11.2–11.3 ו־12.1.3, עמ׳ 7 לנוהל",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811838,7 +811838,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוזר מנכ״ל משרד הבריאות 8/2018",
       "locator": "חוזר מנכ״ל משרד הבריאות 8/2018, נוהל מימון האשפוז הסיעודי, הגדרת ״הכנסות שוטפות״, עמ׳ 2 בנוהל",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -811928,7 +811928,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוזר מינהל רפואה 4/2010",
       "locator": "חוזר מינהל רפואה 4/2010, סעיף 7.4.2, עמ׳ 4",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -812018,7 +812018,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "חוק הכשרות המשפטית והאפוטרופסות",
       "locator": "חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב-1962, סעיפים 32יט(ג)–(ד) ו־32כ, עמ׳ 33",
       "outcome": "VERIFIED",
       "release": "examstyle2212"
@@ -812200,7 +812200,7 @@
     "chapterTitle": "Israeli law & ethics",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "חוק החולה הנוטה למות",
+      "source": "תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת)",
       "locator": "תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), התשפ״ד-2024, תקנה 10(ו)–(ט), קובץ התקנות 11262, עמ׳ 2378",
       "outcome": "VERIFIED",
       "release": "examstyle2212"

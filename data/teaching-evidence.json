@@ -304757,281 +304757,17 @@
       "sha256": "85af97e816ea6b0035379d87be7ab22b18b0e4a0f94ff248139d5375f5db0adf",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
-    "flashcard/ch42-grip-and-vignettes@586fe67dd429493f87c68e83783936c80265869e3f146d04219eb1908a3b974c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Weakness Grip strength lowest 20 by",
-      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    "flashcard/ch99-study-recall-10@445151e565c5b800a6f2b8cb4d30954c9e640af54863b5283eabe2876e38304a": {
+      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
+      "locator": "PDF p. 6",
+      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
+      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
     },
-    "flashcard/ch42-grip-and-vignettes@a7af3d11bd87f6b0982b705ee55108aa6ef4b16b33bc3a86594efe2e761cd092": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Weakness Grip strength lowest 20 by",
-      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
-    },
-    "flashcard/ch42-index-before-tavi@a97f4d4ea74c56367e42ff2514c8d7da24ea108a083d0b52f6edf405382ed6f2": {
-      "source": "guidelines/PMC4515112-2012-Morley-FRAIL-scale-fulltext.json",
-      "locator": "section: Discussion",
-      "firstSix": "It is also easy to perform",
-      "sha256": "e23ac4b7cd8cdb6d19e49c7d25348bc9a062fa25b8a32681c4ac5b6fedaa8584"
-    },
-    "flashcard/ch42-index-before-tavi@d87f58890cf7eab65a6c50e6237f233a9a01340dfedc3d99970907e435ad289e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "flashcard/ch42-index-before-tavi@f5a3c990fab34b1748c592901c38f27254359a71bf36efd1e3bf76d97cd6588d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "wood et al J Am Geriatr",
-      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155"
-    },
-    "flashcard/ch42-rockwood-frailty-index@62a569da286e0ef09b798e4217697f1387db8de126bdafcc16927459499ff177": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The FI in particular is the",
-      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
-    },
-    "flashcard/ch42-rockwood-frailty-index@645da52a697de72ad1ababc2b458e72f5c87a06431bfa71f782069dd70f84f44": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "Therefore according to this definition it",
-      "sha256": "d0dad219ad9f94dae42d357496069e706c985f2cb90479adca7f73cc970963f3"
-    },
-    "flashcard/ch42-rockwood-frailty-index@668d2ed97be6350f866685d82004414b01cd2ddfa8e830959befb8f6c01f6cf7": {
-      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
-      "locator": "section: Selecting candidate deficits for the Frailty Index",
-      "firstSix": "Deficits should be added until there",
-      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
-    },
-    "flashcard/ch42-rockwood-frailty-index@d4ba7adbf5150d8ba72017e428477caafc0ded466038aca0ed3f3e3bdd9a52ae": {
-      "source": "guidelines/PubMed-18826625-Searle-2008-standard-procedure-frailty-index-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "These individual deficit scores were combined",
-      "sha256": "58b17d8c34838f8680cb49ea3cf89782293807dde6083b9235c92a590b5337ed"
-    },
-    "flashcard/ch42-rockwood-frailty-index@e3430a78bbfb6deba26165f4efe4209be8d196effcc107cc83e53dc4d78b7729": {
-      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
-      "locator": "section: Selecting candidate deficits for the Frailty Index",
-      "firstSix": "Deficits should be added until there",
-      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
-    },
-    "flashcard/ch42-study-recall-12@9484c1506c4d1be3a14fe10996590831408890291e32e439697d57a2d40f5f32": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Finally using the Fried definition nearly",
-      "sha256": "b7df378e708fe437c9bc2f11cca4a649b3551e83d65f986486099ed4c524dfeb"
-    },
-    "flashcard/ch42-study-recall-12@954e9e4b1ab9b4066787eca5ed0f0eae0850223855071c7e8482a6002d37f446": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Among community-dwelling adults aged 65 and",
-      "sha256": "140229afd87d1a78d68cfbb561e7b113e0f7dff2e1380c279d89080a6fac76d3"
-    },
-    "flashcard/ch42-study-recall-12@a5ee1608dfc6c9ecd97c6cde79aa11ae64faf800e4badb1620283523d3764a6b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Moreover prevalence of frailty increases with",
-      "sha256": "bddce93184d8d0e5ee18c8121cf0b6183323edf03ef923685fb1119f32bb16b3"
-    },
-    "flashcard/ch42-study-recall-12@e6594820567abc336905887c92784b0fee7fba3fc022d6356f386bbfefb85971": {
-      "source": "Hazzard 8e",
-      "locator": "p. 626",
-      "firstSix": "Transitions to states of greater frailty",
-      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
-    },
-    "flashcard/ch42-study-recall-13@25c7521084691388078fc1b23ca3be6f814de5281a370fc2b9db496982de11bf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 627",
-      "firstSix": "In particular the operational definition of",
-      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
-    },
-    "flashcard/ch42-study-recall-13@9fb783f6817747ae6709c8568ce3f0c54c7b238d6a28565de10a45dd717cfedd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 627",
-      "firstSix": "In particular the risk of dementia",
-      "sha256": "1fc97930901aa4f6a8e40949c2e1362498b36928147e03e919fb155c59b984cf"
-    },
-    "flashcard/ch42-study-recall-1@18e16b11b23df149246bdabac7e67be9b4c934f702b6bd87d3eb5e91c82179c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "Consistent with the previous experience a",
-      "sha256": "da6d6bd97e93471d4acc23074a21b7c2e296691485b591d7ed514b9afec824b3"
-    },
-    "flashcard/ch42-study-recall-1@27ba6afd8f0f9ea6a6d12d4653bb2394c861a1d7799f846a2d896d3e726407e3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "The published report from the conference",
-      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
-    },
-    "flashcard/ch42-study-recall-1@957ff00f3afc4240dde491227567c66cdd2bbf4cb1e87d5db53bf667556c2b3b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 617",
-      "firstSix": "There was consensus that because frailty",
-      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
-    },
-    "flashcard/ch42-study-recall-2@05aa5ea84c3f12a83512cad92234781001d9324fa8cc1a09278a617cddcb5a88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "flashcard/ch42-study-recall-2@3831b9262b64287f7348afd9fa3aec3f9fc28790c2c34e09e3744ecdf3012c89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
-      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
-    },
-    "flashcard/ch42-study-recall-2@ad828556f9ab3864a24c519a67ce5ca9c228f66d4e613346b80f217c14ff9017": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "In particular the phenotype of frailty",
-      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
-    "flashcard/ch42-study-recall-3@edbd28337731eccf6b7495ac58783ed0fa5de0734b227108fa7ec196db5c5d55": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Weakness Grip strength lowest 20 by",
-      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
-    },
-    "flashcard/ch42-study-recall-3@f3755b76b3e0b714d238773d7d428b5895b67d4cbf079c250b097a927c77b7c0": {
-      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
-      "locator": "section: Geriatric syndromes",
-      "firstSix": "Elderly participants who scored on 3",
-      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
-    },
-    "flashcard/ch42-study-recall-4@b2edc7514b023f0444d5c7e2f81b96f433b823dc8050fde60cb63b6e5b4bd5c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Walking time/15 ft slowest 20 by",
-      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
-    },
-    "flashcard/ch42-study-recall-4@f59998586f9ce3d72a381d4ad79b40db73baeb6a988063bb5854cac649c98794": {
-      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
-      "locator": "section: Geriatric syndromes",
-      "firstSix": "Elderly participants who scored on 3",
-      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
-    },
-    "flashcard/ch42-study-recall-5@56e9e32e6585937fab13d57c6a56e40228e9985d7220df6ac5e8fc8e93f0049a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Low activity kcal/wk lowest 20 males",
-      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
-    },
-    "flashcard/ch42-study-recall-5@f26d4784ddfecf6eea549c4c3b9e8397454beb909025355c0531497b8652420d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Low activity kcal/wk lowest 20 males",
-      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
-    },
-    "flashcard/ch42-study-recall-7@15ffdc6f96aef6740dbbe9b9ade5a53887a48e61dae2566447997cf8704ce245": {
-      "source": "Hazzard 8e",
-      "locator": "p. 620",
-      "firstSix": "Using data from two population-based Canadian",
-      "sha256": "172bc0febd5aca10d5157571b76c5b90a7c150400c0a6c2fb1bec90312f95ee7"
-    },
-    "flashcard/ch42-study-recall-7@2d7f7cc5f0857fdb399822bad7355ebf965230a895aefcc3c8c6b612e353ff0e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The FI has a strong face",
-      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
-    },
-    "flashcard/ch42-study-recall-7@451fb46cd61d034256a4116b3fb443c3b306ee8695a8a3380366bff9afa680ec": {
-      "source": "Hazzard 8e",
-      "locator": "p. 623",
-      "firstSix": "The FI in particular is the",
-      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
-    },
-    "flashcard/ch42-study-recall-8@0160794605aff1bb9a709824168a5be51985d8371688f7557ed15187f0d9a52f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-8@bae263b57c22f2c8615de8cb198f88c7f5338bb15a7d2cf2ffd296324e675f1e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-8@e5b981ff20d0f7b79bb49440e7d7dab720cc0ef3e924e3d57615e49050177cea": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-8@f1b88a51cb208f41a4336b29d31d3f5cec688beb930d10a26543262ce0d41a23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-9@003e783e2a80bf4162263fb3bbe2debe8cd88c3a2a01316731510e0ff14048a2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "Saliba et al J Am Geriatr",
-      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
-    },
-    "flashcard/ch42-study-recall-9@72e06d9ba489a43b7910c0396809ffd29cd43b1a738f8638fda76b1dcfe5cce1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 622",
-      "firstSix": "Saliba et al J Am Geriatr",
-      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
-    },
-    "flashcard/ch42-study-recall-9@a259358d3726839e488875560db7a99f3803c8983e983f23671d228566c23d65": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "flashcard/ch42-study-recall-9@b35ada29761f2e3924c467f5763b2f6dfc3a96a3d385a7ab51c310122cb8dbb6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 621",
-      "firstSix": "Rolfson et al Age Ageing 2006",
-      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
-    },
-    "question/mcq-541ca554672d9529701f3c65/option/1@20b3de1895366971f3c3d6e151d8037fc831248fda60294fab4899ac7afd6846": {
-      "source": "Harrison 22e",
-      "locator": "p. 2080",
-      "firstSix": "Colchicine enhances the response to NSAIDs",
-      "sha256": "6abbe7c2c7989b1d6e37b28b4725d9f342914525e82b2a51586ffab384d3a9dc"
-    },
-    "question/mcq-13d828faa732e9c25ca91d66/trap@813c4b084f0bc14a3db1b0b428e814c3dc502be84881d7368d254f8f5f8f17f0": {
-      "firstSix": "A shorter course even 24 h",
-      "locator": "PDF p. 9",
-      "sha256": "c3a843dad96b1a5ead717a6ff92899332461e4956fce00762f24f91d36281be3",
-      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
-    },
-    "question/mcq-6b51837d32257067ac1fd0ea/option/1@5546a980057b0199430734cb151a1c4cd554844c1b95ecff460bec9bde816a61": {
-      "source": "Harrison 22e",
-      "locator": "p. 2082",
-      "firstSix": "PERICARDIOCENTESIS If manifestations of tamponade appear",
-      "sha256": "4924e0d8053e42278db18f8fd813de16ff2ee4302ec065bb487b82f58a96d955"
-    },
-    "question/mcq-5316c5d3bae989b166a7a544/opening@c0b767d9b375fd6e88fc50c2badb67a2d23dd8a51255d3c5e596aada7c44bce9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1926",
-      "firstSix": "The upper right figure demonstrates Mobitz",
-      "sha256": "8c26cc933f7f259835fae0488a21eb8e1ca92cef8c5b3762ba0c57df5674e308"
-    },
-    "question/mcq-2a4aea39132699e088428d31/opening@febfb7ec749f81df08199abff5ddab147010689411d6f58981fe0e36fb352f35": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "In first-degree AV block permanent pacing",
-      "sha256": "58a911b95cf41a34b30acb3efd9cefef0927a614eae04482dd509bebe4701818"
-    },
-    "question/mcq-541ca554672d9529701f3c65/opening@5a573a7208793bd0627929cd8b998450d5d6fee63af9480f4ba35c07162c5dfa": {
-      "source": "Harrison 22e",
-      "locator": "p. 2080",
-      "firstSix": "There is PR-segment depression due to",
-      "sha256": "f42f7568cc4af98354bf106dbf2e92efe7cf42a879ff30064809f45763225bb8"
-    },
-    "question/mcq-5bb9c588b7e824c3f32fdefe/option/3@ea868d5d287c6434a167f9b58883cd3d90020f424c6e30b301c91778eba8f2ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Ablation of cava-tricuspid isthmus is effective",
-      "sha256": "faa7844cf8a52a8409fdb4b947e81d6e271b6ffeec98489e526c08126bae0708"
+    "flashcard/ch99-study-recall-10@62b56268620efb0468a0d7c02b25b8e8e7e6511b246ceccad6ab0ab5c9a37a7a": {
+      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
+      "locator": "PDF p. 6",
+      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
+      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
     },
     "flashcard/ch99-study-recall-13@f8ae84699e7c69a02d3c1a4c2a21650fe606516c09764600bc3a6700a1e30819": {
       "firstSix": "Figure 13.3 depicts an algorithm and",
@@ -305039,41 +304775,11 @@
       "sha256": "2cf455113b4cf7a465eec9384a2046baf42dc2499085fe0ea01d1082e747d52c",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
-    "question/mcq-ba051e9a8ed023137dd4dbf4/option/0@8fa2063de833cd20a2e60cd61278156273b958774e5eca5ed0a871d9c6430d23": {
-      "source": "Hazzard 8e",
-      "locator": "p. 929",
-      "firstSix": "However citalopram was associated with side",
-      "sha256": "70d376dec94bae60e36cb8f80c185b7936ff46f2428c5ae3967f4d687a79f359"
-    },
-    "question/mcq-ba051e9a8ed023137dd4dbf4/option/2@c708b6977f2107431b2c3212f139ab3c1be0492b348dc3a601e215ce139e40ed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1197",
-      "firstSix": "Before PPM is considered transient reversible",
-      "sha256": "695bc4c48ee5f1c9837132e587bc1ea0f91088228e2d8c02969c0090ae8f7430"
-    },
-    "question/mcq-3e26586450f462f149ebe4da/option/2@208e92c647a8cdeaa66c797aaf17055aa7c712fd06a8c43e055fb60c3356198c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
-    "question/mcq-2a4aea39132699e088428d31/option/3@9145f57a7e1115a20a3cf6023aa52a1c7739d65918cc330d3d182b6da354dd86": {
-      "source": "Harrison 22e",
-      "locator": "p. 1927",
-      "firstSix": "Evalu ation for cardiac ischemia should",
-      "sha256": "a0d7e20f7a466fa305bd99296b43d36f54ff3cd6c787c3ffef07435645df79dc"
-    },
-    "question/mcq-42975f36d3ae5968e8c461bb/option/0@64d836a0a5826803c3f9d51af56ea11b8ff6e011172d95bcd4c1236a3299cead": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Adenosine for acute SVT",
-      "sha256": "2f1ef1457b4c78eaa126e8a6060838b33059459b669f92a7a46e1d2367e7a7c4"
-    },
-    "question/mcq-8d0120577d89160bd8f97ca1/option/0@a88cf0e854af8dd9f58e00aacb9fbb77599f5cdd53b5e1d47bb846e6b65bf624": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "Calcium raises the action potential threshold",
-      "sha256": "62bb559efc148f1d4d573b6562f5f091eb2fed33eedd915239b6f7c4be117dd4"
+    "flashcard/ch99-study-recall-8@9dc1e74111d25e938d3693172f257f00fdcecd3995384bcb6954df0e19b08216": {
+      "firstSix": "Screening should be repeated every 2",
+      "locator": "section: Detection and diagnosis",
+      "sha256": "55eed706afdf6d5e980aa5a4e1b40ddffe3e42a3412b9a90d6e93e8fc7a9512e",
+      "source": "guidelines/PMC7271968-Endocrine-Society-2019-diabetes-older-adults-guideline-fulltext.html"
     },
     "flashcard/ch99-study-recall-9@b4a33416505547fec7a432d0e3d62bf1c960c10b4fc7dde7c989d1d20910b9e3": {
       "firstSix": "C 13.9 The on-treatment blood pres",
@@ -305081,250 +304787,22 @@
       "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
-    "question/mcq-1448379aa35df4aff96cc1e9/opening@bc9eef6841d6a936e15a11ff1146757b6331b34e06e2daffcdee423bbac82d03": {
-      "firstSix": "Individuals at very high risk of",
-      "locator": "section: TABLE 4.",
-      "sha256": "f6cc542b23ab1c1444c182c20b29c10119b381a42cbce36ed160118ca27871de",
-      "source": "guidelines/PMC12757896-Ambrosioni-2026-EACS-guidelines-v13-fulltext.html"
-    },
-    "study/99s/sentence/de6eabd662cfef13db67@de6eabd662cfef13db67e9aac2816b95ab7ec1db62d6146a6b016373b13be48e": {
+    "study/22s/sentence/15c83732e83467335e5f@15c83732e83467335e5f0d897bcb2d2b9b516eb59f05641d260eb051fbc75913": {
       "firstSix": "Table 13.2 Framework for considering treatment",
       "locator": "PDF p. 8",
       "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
-    "question/mcq-42975f36d3ae5968e8c461bb/trap@b12d3bc0df79b2ce00c29d200f952f5f1a28ed3c7b367a64ab6d930c175885a7": {
-      "source": "Harrison 22e",
-      "locator": "p. 1946",
-      "firstSix": "MULTIFOCAL ATRIAL TACHYCARDIA Multifocal AT MAT",
-      "sha256": "f79cc6dd5bb27ce40d628090e893f9bf02dcfef263a340de6fc038bcb3bd4a62"
+    "study/22s/sentence/2bd015d67bb26c4a79bc@2bd015d67bb26c4a79bcedc4df205d353a345818bcc99ce970899aec9a0838b5": {
+      "firstSix": "Reasonable glycemic targets would be 7.0",
+      "locator": "PDF p. 1",
+      "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
     },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/option/3@2b66723b3dc04eb7a53717174363360de7156aea8694c5b94dba0b67eff7556c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1882",
-      "firstSix": "Regional wall motion can be accurately",
-      "sha256": "2596da758ca9a1ebc7d722c6530d5e625e2de585dbd5d48410637564398e5c89"
-    },
-    "question/mcq-5316c5d3bae989b166a7a544/trap@d2d7a6b1d1b14129b6437b8866870e31a62980e5d164565d3c7cdbe010f7e15a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1926",
-      "firstSix": "The upper right figure demonstrates Mobitz",
-      "sha256": "8c26cc933f7f259835fae0488a21eb8e1ca92cef8c5b3762ba0c57df5674e308"
-    },
-    "question/mcq-3e26586450f462f149ebe4da/option/0@318417319a57bc7a1fe7c81749ec114e366dd2395f1cfd588d9c3374982db957": {
-      "source": "Harrison 22e",
-      "locator": "p. 364",
-      "firstSix": "Initial therapy of significant hypercalcemia begins",
-      "sha256": "2adf4e25c9c73cf6cf28dd387cd1980d15392038878605dd5737e8b1e93392d9"
-    },
-    "question/mcq-ba051e9a8ed023137dd4dbf4/opening@4f6cf46d74ec69e03e8be34578dbd50e01dd3b69c66ec75d01ca4c5b0f8b241e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1919",
-      "firstSix": "On the second line of the",
-      "sha256": "4804dbe81898f9c991039bda3f0e3d004047598a62f6d80e42a685ab6860a395"
-    },
-    "question/mcq-5316c5d3bae989b166a7a544/option/0@fa5cace790cdc710ea15e4628042eac1ac7f99a5b25df38da3c801af2a1e4108": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "In patients with acquired Mobitz type",
-      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
-    },
-    "question/mcq-94928b22cb885b503819ffb4/option/1@964e414531ff62edee28b2fbb4e97d680576e5e14d26c27e3c08832346b74173": {
-      "source": "Harrison 22e",
-      "locator": "p. 1882",
-      "firstSix": "The left ventricle will hypertro phy",
-      "sha256": "1750e39565d3a15443fb11d073622fa958884da01e838da5c976232f7681ef16"
-    },
-    "question/mcq-5316c5d3bae989b166a7a544/option/2@607cc93ca5ef03c245a0394e9b915e186d870411187690547b418c93910b2556": {
-      "source": "Harrison 22e",
-      "locator": "p. 1927",
-      "firstSix": "During sleep increased vagal tone leads",
-      "sha256": "d2f0e3684e03f577a31db0e3e0170ae4040e4a30d9f62183e17322e1eb04201a"
-    },
-    "question/mcq-4fd9841991423d9af421b7e7/trap@b06b9d5d2f46041bea9989844d050a209c4d9db872484b498edc66c1fe2b0af9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1922",
-      "firstSix": "An offset pause after termination of",
-      "sha256": "1ca142ef1fa2dadbe55951cee092b26c2e4a7858c1dbe5fd9a9dc29d4c7778f0"
-    },
-    "flashcard/ch99-study-recall-10@445151e565c5b800a6f2b8cb4d30954c9e640af54863b5283eabe2876e38304a": {
-      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
-      "locator": "PDF p. 6",
-      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
-      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
-    },
-    "question/mcq-5bb9c588b7e824c3f32fdefe/option/1@b721a7f3f64b2408efc04ed0313691a9beda3aee95bf639de310e93bd1aa3f96": {
-      "source": "Harrison 22e",
-      "locator": "p. 1944",
-      "firstSix": "Rate control can be achieved with",
-      "sha256": "e801733e657afad7bf5fc028b254c5278c4867dcd171bcef37acf4a48699eae3"
-    },
-    "question/mcq-6b51837d32257067ac1fd0ea/option/3@a32992d4b7fc4c0d5979b81bca3e13171fa0e0dd898281e9bbbfc4db0960d177": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Therapy with nitrates should be avoided",
-      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325"
-    },
-    "question/mcq-5316c5d3bae989b166a7a544/option/3@88ee7d25594d975228c838bdb29a7dae1c3ce4f136d0cefd498ff1bc417cd01a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1969",
-      "firstSix": "Intravenous administration of 1-2 g of",
-      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
-    },
-    "question/mcq-6033fad9ef85318fa4ff4446/option/3@a13b992dffc0e41a5a566f1c27561971abeb876e51c5779d2fc94824583df72f": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/opening@619ec1265f3dd131e158ad3ea036ab59552726bb659cffe83f4f54dba248f70d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "In older patients with baseline ECGs",
-      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "question/mcq-ba051e9a8ed023137dd4dbf4/trap@308aeeeb6c8ccf077e5faf32caa83a8d6d4ba612eedd65338fc6083667d201dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 911",
-      "firstSix": "Bradycardia atrioventricular AV nodal block and",
-      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
-    },
-    "question/mcq-541ca554672d9529701f3c65/option/2@11d51593b62f4b57c6725ea6900fdaab0596643b5cf60218530d5d05c2fe1c11": {
-      "source": "Harrison 22e",
-      "locator": "p. 2080",
-      "firstSix": "Anticoagulants should be avoided because their",
-      "sha256": "d9cdd7532e711c6885d396db6d925aa4a6e572d7e8f5365b5fc10ebeb26abefa"
-    },
-    "question/mcq-2a4aea39132699e088428d31/option/1@c3587ae832dcc82546effe30d4a960f7c62c69450c1b2c3dff32e1afe913381b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "For all other types of AV",
-      "sha256": "f3855c900f4753c5072466340b13d1fe35a02d32cdcd8525f771b9e7b47664e0"
-    },
-    "study/99s/sentence/d1b737b283b0d0ddd1c6@1b65f5ba35f7d37efcc6fdc3697026dbdffc7d7cd279d63ff7f19d1a57bcbd7f": {
-      "firstSix": "SGLT2 inhib itors should be initiated",
-      "locator": "PDF p. 7",
-      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9",
-      "source": "guidelines/ADA-2027-S11-CKD.pdf"
-    },
-    "question/mcq-3e26586450f462f149ebe4da/option/1@4170c3cf0e10e6bb3d83fc4879270b0f53e6330cd1a01422b62ced3854b0a9a0": {
-      "source": "Harrison 22e",
-      "locator": "p. 366",
-      "firstSix": "Acute symptomatic hypocalcemia is initially managed",
-      "sha256": "9d6cde54307e1707990702ac90321ed2a3dd63d3e6e33d36d203377504e5ec0f"
-    },
-    "question/mcq-4fd9841991423d9af421b7e7/option/3@0200d45e25638d5a21a7c6efe93580e222b9ef907358f6a61737177197921908": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1197",
-      "firstSix": "PPM for symptomatic SND as a",
-      "sha256": "60a49355a864c8aa0fc0466873495946aba73aa580fb8f8ef83b525befe38f56"
-    },
-    "study/99s/sentence/c744b43b3be18383678a@c744b43b3be18383678ad7707202f24f2ad2aad5b0d036e4d8a45c2121dd1751": {
-      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
-      "locator": "PDF p. 9",
-      "sha256": "e641c9e0039a20bfe89509f46bbef9c17b0b9af573913bef2b6d35c313c37ae2",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-5bb9c588b7e824c3f32fdefe/option/0@b6e1bd85e45ec24effb93a1d7cd88cf485033f644dfd232e083813efd94f50e9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1946",
-      "firstSix": "While prophylactic cavotricuspid isthmus abla tion",
-      "sha256": "0b097fabf29387f630cddce1e23c393c93d6f85fe0f850e1631a2a015c31e49e"
-    },
-    "study/83s/sentence/b9a99f80748a69cfc4df@4bc151d122857574a2d280348f43087ea8d51599a21b6468cefd38ad4d719f7d": {
-      "firstSix": "For people with type 2 diabetes",
+    "study/25s/sentence/7f109a35f5200ec4dc40@7f109a35f5200ec4dc409a3e8cba802eff9e21245021d405adbf3f2723391034": {
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
       "locator": "PDF p. 10",
-      "sha256": "a2d54b11f9983fea9d4776043fea5f4d9221c9d192437aecfed723741b5b1afc",
-      "source": "guidelines/ADA-2027-S11-CKD.pdf"
-    },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/option/1@c0b910b0c7941b8d9c975979abd9bfeaa364025e44424bdf9102f3c726580247": {
-      "source": "Harrison 22e",
-      "locator": "p. 1919",
-      "firstSix": "Ambulatory heart rate moni toring along",
-      "sha256": "6644ab9f4479d0fbe7b1249ab22d6c355a067dc1bc5155c2c8afa14f5b6646c9"
-    },
-    "question/mcq-5bb9c588b7e824c3f32fdefe/trap@f495a1da9916568ce00f4a97387d8af485f88d444e1cfaae590b5cf722cd0d6e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1944",
-      "firstSix": "Therefore catheter abla tion is recognized",
-      "sha256": "1baf2b668000d85d35320990ea05797199963f909486db6d38c5682e21ba3dc3"
-    },
-    "question/mcq-ba051e9a8ed023137dd4dbf4/option/1@ff9a3fb40499d9ba9d712737e537bebb99c658af4546e7d78370cf4314cb3af1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 911",
-      "firstSix": "Bradycardia atrioventricular AV nodal block and",
-      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
-    },
-    "question/mcq-94928b22cb885b503819ffb4/opening@74141b81999ab53c870e014abc07ad6e917fa3058b7a82a337672ea01ebd1055": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "More definitive anatomic and functional information",
-      "sha256": "938ee8783c00e3c8f97d67071c91d6832c1fee39517382e445ba8e7cab4e3073"
-    },
-    "question/mcq-5316c5d3bae989b166a7a544/option/1@d08caf891535728aa8795a0a0edf850c443dceebd16219cce5605acb5171f515": {
-      "source": "Harrison 22e",
-      "locator": "p. 1944",
-      "firstSix": "Anticoagulation therapy plays a pivotal role",
-      "sha256": "92a2d3fc8fcf0c2a81e5781864ddf8b0225af4dab79928116c5c79fed26da868"
-    },
-    "question/mcq-5437a7abdc28635d6a16657b/option/1@4f07078d03cd7c713f4a07ae3dccd48ee85f10edbe75eaf0e153753c717279f6": {
-      "source": "Harrison 22e",
-      "locator": "p. 2160",
-      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
-      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
-    },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/option/0@77059df643f18269116513d19dcea4fd0ea9d90c7b8f429409615a39b4eb3fee": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Furthermore the diagnostic changes of acute",
-      "sha256": "e60b665b08d7b4dee8be2b9e655fc44dce6c1ae3c7ea3c8e68be94a678d7fd29"
-    },
-    "question/mcq-3e26586450f462f149ebe4da/trap@96e61269591ae094921d7ff3c26a0d73f29d8494ce3c79f7d70d515887a67c61": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Hypercalcemia may cause abbreviation of the",
-      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
-    },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/trap@f41fea33b021ab4620a36f092a91decedf653fe314258b7bfd1b638514fe0b26": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "In older patients with baseline ECGs",
-      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "flashcard/ch99-study-recall-8@9dc1e74111d25e938d3693172f257f00fdcecd3995384bcb6954df0e19b08216": {
-      "firstSix": "Screening should be repeated every 2",
-      "locator": "section: Detection and diagnosis",
-      "sha256": "55eed706afdf6d5e980aa5a4e1b40ddffe3e42a3412b9a90d6e93e8fc7a9512e",
-      "source": "guidelines/PMC7271968-Endocrine-Society-2019-diabetes-older-adults-guideline-fulltext.html"
-    },
-    "question/mcq-6b51837d32257067ac1fd0ea/opening@147b8028631a7216deced37ecffb29b213ad82a85e2ad15d9de0704845b045de": {
-      "source": "Harrison 22e",
-      "locator": "p. 2123",
-      "firstSix": "Therapy consists of volume expansion to",
-      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e"
-    },
-    "question/mcq-5437a7abdc28635d6a16657b/option/0@0e08862133ea83e0e71c8b98e78b9c65064fc9b959d7d62a0ee9abad79c1f231": {
-      "source": "Harrison 22e",
-      "locator": "p. 2160",
-      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
-      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
-    },
-    "question/mcq-42975f36d3ae5968e8c461bb/opening@37f7e2c60f3c29b02adff37ae8a71f1649c5951b3a2ce615deb22f1cae3fbcdc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1946",
-      "firstSix": "MULTIFOCAL ATRIAL TACHYCARDIA Multifocal AT MAT",
-      "sha256": "f79cc6dd5bb27ce40d628090e893f9bf02dcfef263a340de6fc038bcb3bd4a62"
-    },
-    "question/mcq-8d0120577d89160bd8f97ca1/option/1@a046eda08c8993f531c9de26f3aacb9c3088727464c4d700c666bf0765f19ae8": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Hypercalcemia may cause abbreviation of the",
-      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
-    },
-    "study/99s/row/d899b444b5e5053a3593@d899b444b5e5053a3593da087967a02a4b84e9e58f16308336a909b10077854e": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "sha256": "fd36b4e798fbfeec8d67252497c21509c755fc2f0301fe0f27b7f5f6053b3e61",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
     "study/78s/row/7fac24f9681b5ce5b6d4@3fb869a5e799882b11c680c4fc2423c0d405c9e12d24cf24053b26df0287e808": {
@@ -305333,65 +304811,11 @@
       "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243",
       "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf"
     },
-    "question/mcq-2a4aea39132699e088428d31/option/0@8d37ee70e92cf8f27a68049e28515cc604c0591540ea0ba0bff4d4d8f676e1a4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "In patients with acquired Mobitz type",
-      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
-    },
-    "question/mcq-ba051e9a8ed023137dd4dbf4/option/3@d8a795867c6c69e53dd21cfa8036c2fa3143b8fa8a0e523c95205fe1c5e6493c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1193",
-      "firstSix": "Orthostatic Hypotension Orthostatic hypotension OH is",
-      "sha256": "d74393bd60974d0f53213fb52acd70f00cb86ecb17b90ba80b8d70b0e94607be"
-    },
-    "question/mcq-5bb9c588b7e824c3f32fdefe/option/2@27a0edf2f6e76a4926fa635de2dad4a93a141cd600547507fcf54e8200e650d5": {
-      "source": "Harrison 22e",
-      "locator": "p. 1944",
-      "firstSix": "Note the sawtooth pattern of atrial",
-      "sha256": "4b1489e4ce1e1cfc3427b840d9124e59709742cdd8536760268b69116cd5d2d9"
-    },
-    "question/mcq-541ca554672d9529701f3c65/option/3@b805fd907137554a0512e6e4bc3115fd1466923100d54c6cbbcbcaba34789021": {
-      "source": "Harrison 22e",
-      "locator": "p. 2080",
-      "firstSix": "Glucocorticoids e.g prednisone 1 mg/kg per",
-      "sha256": "16db304b87fc5f5d85647dd82cb7a25912581838b819fd705ab8f8c64cb8434e"
-    },
-    "question/mcq-3e26586450f462f149ebe4da/opening@da26508f92b06768109868b87da5c96574146abe220a82f10936ebf1d66f094a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Hypercalcemia may cause abbreviation of the",
-      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
-    },
-    "question/mcq-42975f36d3ae5968e8c461bb/option/2@cc246dcfd81ade52cbcaa130e5c3ff096ad38b700d4ad4887e7368b75f9ea045": {
-      "source": "Harrison 22e",
-      "locator": "p. 1946",
-      "firstSix": "Electrical cardioversion is inef fective",
-      "sha256": "9df4a6394fbc855e0b37960c3e2de919a15541fbe2914f935b720563cb2cea00"
-    },
-    "question/mcq-42975f36d3ae5968e8c461bb/option/3@aebd232cd990d7f8f7fdf4e6ff5a434abb5d4501f1fbcba81034291ef54ad21f": {
-      "source": "Harrison 22e",
-      "locator": "p. 1946",
-      "firstSix": "Calcium channel blockers such as verapamil",
-      "sha256": "718b65e7b11a082258ca70d2412f9f4fc0f62976e1639cf5b5aad945efb59242"
-    },
-    "question/mcq-6033fad9ef85318fa4ff4446/option/1@81cdb9f9e5fd634aa6dfe4136c29059a10e812183711cee4a72ec44daf2469ec": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
-      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
-    },
-    "study/25s/sentence/7f109a35f5200ec4dc40@7f109a35f5200ec4dc409a3e8cba802eff9e21245021d405adbf3f2723391034": {
-      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
-      "locator": "PDF p. 10",
-      "sha256": "fd36b4e798fbfeec8d67252497c21509c755fc2f0301fe0f27b7f5f6053b3e61",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-1fa2e65681bf57c84a3c2db2/option/2@84e53f69c93693b10e51f8d105a2e5721f29b24160561579fb56f4246c1148f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "While these modalities significantly add to",
-      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
+    "study/78s/row/7fac24f9681b5ce5b6d4@5eb803a7e9411738d14cd264463b3f64df591e5277f87e94a3c1d9ef9ec6af7e": {
+      "firstSix": "בחינת שלב א התמחות על גריאטריה",
+      "locator": "PDF p. 1",
+      "sha256": "f6a38c11930c2a41d8da75a3f11646b933994fb6c28147f0397baa448fffcb4c",
+      "source": "subspecialty/2022_paper.pdf"
     },
     "study/78s/row/7fac24f9681b5ce5b6d4@cb8687580f00456268347788f897d946bad2ee5b54381e141cad506e65b2dd53": {
       "firstSix": "C 10.21a For people with diabetes",
@@ -305399,161 +304823,23 @@
       "sha256": "051fa92b75f923258566a00d5a761ec83a60617607d594bb9ce9d22fe4933f28",
       "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf"
     },
-    "question/mcq-8d0120577d89160bd8f97ca1/trap@3d9bf8521f98c6af044cb5e63f0e9b61976f821dca4e2fb5456341178b501000": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
-    "question/mcq-5437a7abdc28635d6a16657b/option/2@7697dce43ba66e991d9277e9a30f67522a975323105bd683cf9975fbb54c1776": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "While these modalities significantly add to",
-      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
-    },
-    "flashcard/ch99-study-recall-10@62b56268620efb0468a0d7c02b25b8e8e7e6511b246ceccad6ab0ab5c9a37a7a": {
-      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
-      "locator": "PDF p. 6",
-      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
-      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
-    },
-    "study/99s/sentence/cd2bdd68f2f77ab35707@cd2bdd68f2f77ab357077c179f6c0f719762310d128ea2844cfda542a34a9c17": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-541ca554672d9529701f3c65/option/0@c35993e9fafa0d55d27955acb419c70518a18c72fa85a0662a58976ec8535b90": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "For example ST-segment elevations simulating acute",
-      "sha256": "9670cdd01fb377fa6447a6480335f90bc6d134dc920f8fbac9a6f6be52847dcd"
-    },
-    "question/mcq-541ca554672d9529701f3c65/trap@43587f996d075b93161c7167edd8210c906d9e39faaa6aa27a9deac201c94a01": {
-      "source": "Harrison 22e",
-      "locator": "p. 2080",
-      "firstSix": "Anticoagulants should be avoided because their",
-      "sha256": "d9cdd7532e711c6885d396db6d925aa4a6e572d7e8f5365b5fc10ebeb26abefa"
-    },
-    "question/mcq-42975f36d3ae5968e8c461bb/option/1@92c3042c4405c6f70035eb9f35d541aebe93cb46c16dd2ccac045ffabeb5ebcc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Ibutilide or procainamide IV for pre-excited",
-      "sha256": "7374ab87b65bd1030563c6ca7269304e71c374317ed93241ece6e72a90d40789"
-    },
-    "question/mcq-6b51837d32257067ac1fd0ea/option/0@b28579103cf975cecf10a486abcd5cdc3b319c36235a1de2351b78e80534f083": {
-      "source": "Harrison 22e",
-      "locator": "p. 2123",
-      "firstSix": "Clinically significant RV infarction causes signs",
-      "sha256": "3e3ee2a59a414c0085a05f3587d4ac79d46cc64cfe8946589b96fdaf0d95791a"
-    },
-    "question/mcq-94928b22cb885b503819ffb4/trap@3c80ade74cfe20bb3fca1f003444a35fdee560443aa0bf35357943457b790093": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "In older patients with baseline ECGs",
-      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
-    },
-    "question/mcq-4fd9841991423d9af421b7e7/option/1@7586afecb6ab51fb26c36bd714d8eec7e2f5b4cecd2a4ef91a69e45276ea489c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1969",
-      "firstSix": "Causes of QT prolongation include electrolyte",
-      "sha256": "ec18e621c6a74d0208c9f3d92c089e33852747b77cb18a032f24e6760a0859fd"
-    },
-    "question/mcq-4fd9841991423d9af421b7e7/option/2@29378b78da6f82acbbbdef74efee5279556923939037179d20c2f6468f81b45d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1944",
-      "firstSix": "Nonetheless anticoagulation is crucial before considering",
-      "sha256": "12485b46a60ba7cbf529b6729bcc1328677ac033c552cfec5b4eeb534d6b7d96"
-    },
-    "question/mcq-5437a7abdc28635d6a16657b/option/3@dc9e648074c4056cbfe17012ec4705d81818827efc2729c753c33e7e9e3eefab": {
-      "source": "Harrison 22e",
-      "locator": "p. 2161",
-      "firstSix": "CHEST CT CT pulmonary angiography with",
-      "sha256": "96bb90d30ba9ff586e2f3294994c7a0e5b45ecb71dc94eaecd7c36ff9580c15a"
-    },
-    "study/22s/sentence/15c83732e83467335e5f@15c83732e83467335e5f0d897bcb2d2b9b516eb59f05641d260eb051fbc75913": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-94928b22cb885b503819ffb4/option/3@f8040237babe449e987a32ddcacee8f281d1c9cee96f8741fd683017ca8e6d04": {
-      "source": "Harrison 22e",
-      "locator": "p. 1919",
-      "firstSix": "Ambulatory heart rate moni toring along",
-      "sha256": "6644ab9f4479d0fbe7b1249ab22d6c355a067dc1bc5155c2c8afa14f5b6646c9"
-    },
-    "study/99s/sentence/e436ff0bc13537c2845d@e436ff0bc13537c2845dcb38bd1a0cd87165e037713690404699d85c3c171fc2": {
-      "firstSix": "B C E The choice of",
-      "locator": "PDF p. 6",
-      "sha256": "29049f48abf5b1a320bd630a8defef7fd6d40d52990882834fdd7aab7df356bd",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-94928b22cb885b503819ffb4/option/2@c3f46f6627dbc1fd1177e06a323539fb4b3ff436fbeb498b0d575b71dc829fa0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "Chronic cor pulmonale due to obstructive",
-      "sha256": "7c27ebfa32e981864846d7b770983c13276074dcefcc7252079f0d326b616db9"
-    },
-    "study/99s/sentence/2edc3ca36899d6093fc1@2edc3ca36899d6093fc1b9872fa59b9b9f83418b8d36f1e1a2bbd330c4d0081c": {
-      "firstSix": "B 13.5 Use of continuous glucose",
-      "locator": "PDF p. 6",
-      "sha256": "2aedf291ea369ab19ef927490bc9208e1e390e5a8841f7ad1c534de1747155fa",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-6033fad9ef85318fa4ff4446/opening@681fd802eb2d8eccc0f5603676ba6270efdff6f5c3d45f0b75a60280962c78ca": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-5437a7abdc28635d6a16657b/opening@357101c806c92670db1a34c1dcd74c512fa2c47aefdde60ded58bf6e175bf0f1": {
-      "source": "Harrison 22e",
-      "locator": "p. 2160",
-      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
-      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
-    },
-    "question/mcq-5437a7abdc28635d6a16657b/trap@c5c2324ae2c86ee5920f84953f8270e377b005f48fb9dc661ddf87953cd0da8f": {
-      "source": "Harrison 22e",
-      "locator": "p. 2160",
-      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
-      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
-    },
-    "study/99s/sentence/7d08bf74443c7c114df3@7d08bf74443c7c114df32d3ccd9c72a750e9998fb4f747acd7aeef9fd123ca48": {
-      "firstSix": "Table 13.2 Framework for considering treatment",
-      "locator": "PDF p. 8",
-      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
-    },
-    "question/mcq-8d0120577d89160bd8f97ca1/opening@02f2e93c2f72a143c90ba1fd9b070391924ec8138cc98d68ad76063869919dd1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
     "study/83s/sentence/6e2a9915edae924bb069@6e2a9915edae924bb069ef74424c50518e90c6a7d9c967fabcab1f9941dfcd83": {
       "firstSix": "Blood Pressure and Use of ACE",
       "locator": "PDF p. 6",
       "sha256": "735b9448882afc2f39d5e2c17bc36f7432da8269a95a006e74a7e4fd2a3b8ace",
       "source": "guidelines/ADA-2027-S11-CKD.pdf"
     },
-    "question/mcq-4fd9841991423d9af421b7e7/opening@a2e22a0a48d8cda5a24c6555910e6db18058f67072d4ab0110b0aa88d88cc929": {
-      "source": "Harrison 22e",
-      "locator": "p. 1919",
-      "firstSix": "Tachy-Brady Syndrome Tachycardia-bradycardia tachy-brady syndrome is",
-      "sha256": "ae019143d87b6f2c6aa084601150c12f590ff01d59a2b0cf903b2bcf0ba51f8d"
+    "study/83s/sentence/b9a99f80748a69cfc4df@4bc151d122857574a2d280348f43087ea8d51599a21b6468cefd38ad4d719f7d": {
+      "firstSix": "For people with type 2 diabetes",
+      "locator": "PDF p. 10",
+      "sha256": "a2d54b11f9983fea9d4776043fea5f4d9221c9d192437aecfed723741b5b1afc",
+      "source": "guidelines/ADA-2027-S11-CKD.pdf"
     },
-    "question/mcq-13d828faa732e9c25ca91d66/trap@ba13834e2828724558ea304a9d43cd0e9f1fd429775e901aa86bf462b684bf4b": {
-      "firstSix": "In suspected variceal bleeding vasoactive drugs",
-      "locator": "PDF p. 9",
-      "sha256": "177b325b9afad79562abf303dc04e8e9d80cf350092f9c2da0bf640afaf78683",
-      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
-    },
-    "question/mcq-94928b22cb885b503819ffb4/option/0@1bf74f9123809eb94e8cb71b68e4e1856f309862b633d587039f7535e199819e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1138",
-      "firstSix": "In older patients with baseline ECGs",
-      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    "study/99s/row/d899b444b5e5053a3593@d899b444b5e5053a3593da087967a02a4b84e9e58f16308336a909b10077854e": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
     "study/99s/sentence/21ed99a4f1ca781d9030@21ed99a4f1ca781d903035fd07c1d7cd975df0a39e8e69db26bc15699dd3f8a9": {
       "firstSix": "SGLT2 Inhibitors in the Perioperative Period",
@@ -305561,53 +304847,11 @@
       "sha256": "8b7242c3c7074ebe3d70cdce26888ee4e5e47392ff5a9655144068e3bcb82822",
       "source": "guidelines/ADA-2027-S16-hospital.pdf"
     },
-    "question/mcq-6033fad9ef85318fa4ff4446/option/0@fa30363d329bc33c76d68af92f31713436e701309b25876b0c11d430ebf9acda": {
-      "source": "Harrison 22e",
-      "locator": "p. 3459",
-      "firstSix": "A prolonged QRS complex increased QT",
-      "sha256": "21d829ac84b6d8272b59eb04321750bc5fef721009d2c2a84b8edc1ed48f02bd"
-    },
-    "question/mcq-6b51837d32257067ac1fd0ea/trap@352ba1fa3e6254d65d9152ebc161e302bc746dd79225f8c02f96354e5c940e00": {
-      "source": "Harrison 22e",
-      "locator": "p. 2118",
-      "firstSix": "Therapy with nitrates should be avoided",
-      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325"
-    },
-    "question/mcq-2a4aea39132699e088428d31/option/2@10be46997c004104b8093f0a1e3c225b2434548d621240597ea9f02ff8c020ba": {
-      "source": "Harrison 22e",
-      "locator": "p. 1944",
-      "firstSix": "Anticoagulation therapy plays a pivotal role",
-      "sha256": "92a2d3fc8fcf0c2a81e5781864ddf8b0225af4dab79928116c5c79fed26da868"
-    },
-    "question/mcq-6033fad9ef85318fa4ff4446/option/2@7bd3dec6c165493cc8278a7d0392f6633ab4b0f30962524ebc8b277afd049718": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Note QRS and QT prolongation along",
-      "sha256": "095435f47473d1f81fba1d3d7974599896dd90df5f2102ffeb9930ae35d4b05f"
-    },
-    "question/mcq-2a4aea39132699e088428d31/trap@8eb43178df7835603fa666c9f652ee24e9c86712093365946a835ea48973a175": {
-      "source": "Harrison 22e",
-      "locator": "p. 1930",
-      "firstSix": "In first-degree AV block permanent pacing",
-      "sha256": "58a911b95cf41a34b30acb3efd9cefef0927a614eae04482dd509bebe4701818"
-    },
-    "question/mcq-5980997a3a7efa47f060050c/opening@a94a9320c83b3b88f66bc3846fa5a495a1ed23d8909b21aad0c046497efee0a7": {
-      "firstSix": "Pharmacological therapy and renal replacement It",
-      "locator": "PDF p. 28",
-      "sha256": "6d0188208bc87a46708adb2641d137b8f60e31b05cf17a8ca795441e7b830712",
-      "source": "guidelines/ESC-ehag100-supplementary-data-2026-heart-failure-guideline.pdf"
-    },
-    "question/mcq-6033fad9ef85318fa4ff4446/trap@32cdd277f24d2c453c8e52910da4e7cfb6a5a7979887b2fd4fc5939e5f9b866f": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-3e26586450f462f149ebe4da/option/3@ef69ec10f4dbbd1a192b689d2f194f0c1311d302b124e8b81ce919fd91d593c9": {
-      "source": "Harrison 22e",
-      "locator": "p. 350",
-      "firstSix": "Third the response to interventions such",
-      "sha256": "57ebc66aee33e7960ca6f047b0f1608a406eb051b82c72ad78a630254ca188d7"
+    "study/99s/sentence/2edc3ca36899d6093fc1@2edc3ca36899d6093fc1b9872fa59b9b9f83418b8d36f1e1a2bbd330c4d0081c": {
+      "firstSix": "B 13.5 Use of continuous glucose",
+      "locator": "PDF p. 6",
+      "sha256": "2aedf291ea369ab19ef927490bc9208e1e390e5a8841f7ad1c534de1747155fa",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     },
     "study/99s/sentence/7387471a74e29ec6307d@7387471a74e29ec6307d5c7cbc7d81338587ae4c621ce53a063197ec6858568e": {
       "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
@@ -305615,17 +304859,383 @@
       "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
       "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
     },
-    "question/mcq-5bb9c588b7e824c3f32fdefe/opening@1d9bf3d1c227968c2822e75de776e826388466c2cb3320b559eecae69cade86c": {
+    "study/99s/sentence/7d08bf74443c7c114df3@7d08bf74443c7c114df32d3ccd9c72a750e9998fb4f747acd7aeef9fd123ca48": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/c744b43b3be18383678a@c744b43b3be18383678ad7707202f24f2ad2aad5b0d036e4d8a45c2121dd1751": {
+      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
+      "locator": "PDF p. 9",
+      "sha256": "e641c9e0039a20bfe89509f46bbef9c17b0b9af573913bef2b6d35c313c37ae2",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/cd2bdd68f2f77ab35707@cd2bdd68f2f77ab357077c179f6c0f719762310d128ea2844cfda542a34a9c17": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/d1b737b283b0d0ddd1c6@1b65f5ba35f7d37efcc6fdc3697026dbdffc7d7cd279d63ff7f19d1a57bcbd7f": {
+      "firstSix": "SGLT2 inhib itors should be initiated",
+      "locator": "PDF p. 7",
+      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9",
+      "source": "guidelines/ADA-2027-S11-CKD.pdf"
+    },
+    "study/99s/sentence/de6eabd662cfef13db67@de6eabd662cfef13db67e9aac2816b95ab7ec1db62d6146a6b016373b13be48e": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/e436ff0bc13537c2845d@e436ff0bc13537c2845dcb38bd1a0cd87165e037713690404699d85c3c171fc2": {
+      "firstSix": "B C E The choice of",
+      "locator": "PDF p. 6",
+      "sha256": "29049f48abf5b1a320bd630a8defef7fd6d40d52990882834fdd7aab7df356bd",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/opening@eef1345d5710218f80ca64e25224528428ae022f4880c06e84de2b052cb10d2e": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
+      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
+    },
+    "question/mcq-632ba530eb4611e16d60adfe/option/1@b0a334964571e21995b57deb181726fb113ccbb5ea32e4388b5784435ca62339": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "הגנה על הנפגע זקן שקיים לגביו",
+      "sha256": "706c4d34ca7c28e414a623202b80f3cc10acd86ceaaa2ae59baefef9f7c5be5c"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@13fdc50f27a2087f1f235390b422a6a8ba8dbc6942eadf67e7f8fc9e396e3526": {
+      "source": "guidelines/BIHS-Kulkarni-2023-hypertensive-crisis-JHumHypertens.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Medications Drug of choice Initially IV",
+      "sha256": "7d99e80c52291c9c5cda7aa03c6f2f87e226304d2c7b37ab31b98898fdd6af81"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@3c59cffdeaa136c5a5596079a37f889e9418fb82aefbca9f5c07552ca7059b16": {
+      "firstSix": "Journal of Human Hypertension 2023 37",
+      "locator": "PDF p. 1",
+      "sha256": "20bd5ff7332b20921e3efc927f64a3d7e6b7fa68ac3fa35345b870c8ac025ff6",
+      "source": "guidelines/BIHS-Kulkarni-2023-hypertensive-crisis-JHumHypertens.pdf"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@d62c7f20a7a99a128860d67d638948f5a7dcf4b94b16f1334066248e0ad4f4e7": {
+      "source": "guidelines/BIHS-Kulkarni-2023-hypertensive-crisis-JHumHypertens.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Nitroprusside may be considered as a",
+      "sha256": "7f0b860c6e1b66b1d5dcfd83b4c1de8a616bfd27f6a0cbb3a1a08d55d0b08271"
+    },
+    "question/mcq-9a99d84c53c51ab5655c9e9f/current-practice@fcc7a25fa5e7c4b264c62e5ae0e5e61cd4ebb7d37d1574b92921b8867592378f": {
+      "source": "basic/2022/questions.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "הורדת ערך לחץ הדם לטווח של160/110",
+      "sha256": "b3a3f917c0aeffb74db1fd2ee4420056e22be32f5f422cffee16485473ad6389"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@16912a5b35cea9f998bb0aa2f9cdeba161fbf870d2d83c426c74157e88026c8c": {
+      "firstSix": "P Cornford Chair D Tilki Vice-chair",
+      "locator": "PDF p. 1",
+      "sha256": "83709de8535c69cfc201b31eba7a8d209abec7d8bee9aa337ad6157ea9692925",
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@20ef25e1e0e9fc5ab92976d971bf57f4a99844b81e63897e6dd0d076becb1ae6": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 129",
+      "firstSix": "Strong Do not offer ADT monotherapy",
+      "sha256": "6052895023abc30ee388cf0fd933bb4705d35d14fec8d8735ec4e6455f9ef756"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@dd25e948cfea4fd17e38b036a412681559703cddab8f8add6f45d30dd0c0000f": {
+      "source": "guidelines/EAU-2026-Prostate-Cancer-full-guideline.pdf",
+      "locator": "PDF p. 129",
+      "firstSix": "6.6.8 Recommendations for the first-line treatment",
+      "sha256": "ef99680b1e8b9058a3b8714334644990936eb293486b55fc869913f76d3432dc"
+    },
+    "question/mcq-ac3eccdcd0b272b7e74ac6e3/current-practice@dde6b4183b60a66b32b2fbe74f0fc23ac801ac41cb92aa98f5bfccbfdef48719": {
+      "source": "subspecialty/2023_paper.pdf",
+      "locator": "PDF p. 20",
+      "firstSix": "טיפול ב LHRH AGONIST ג",
+      "sha256": "904cc5a5cf8863d533adc1f6eb3f554744f255a382eeef2e79b5106a5fca3904"
+    },
+    "study/11s/row/d7ef8b2f033809bf7a50@d7ef8b2f033809bf7a509d0ff3ddfdd368d87b8ee725ee8b5508616b7db5833c": {
+      "firstSix": "מגיל 50 ועד 75 אחת לשנה",
+      "locator": "section: גילוי דם סמוי בצואה",
+      "sha256": "702dc20a3e55ac63e3c7c813542d430b0aa79639f8ca1b874ff8846afa0f993c",
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
+    },
+    "study/11s/sentence/f06e80ccfa4d863db841@f06e80ccfa4d863db841f2af8402d8f63396aa2260f94e26eecd50c874dedb98": {
+      "firstSix": "מגיל 50 ועד 75 אחת לשנה",
+      "locator": "section: גילוי דם סמוי בצואה",
+      "sha256": "702dc20a3e55ac63e3c7c813542d430b0aa79639f8ca1b874ff8846afa0f993c",
+      "source": "guidelines/MoH-older-adult-periodic-checkups-page-2026-Hebrew.html"
+    },
+    "study/92s/row/6e2e3a4b602da2610e10@6e2e3a4b602da2610e100dc1f03b4b2240ba39d09b33bbc289dd17f297ef4eb5": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מתי בודקים מגיל 50 ועד 75",
+      "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
+    },
+    "study/92s/sentence/3fd9a36edabb95f48d93@064340411824400c40def7d56a19d2c91c768e253e7319fc8c7e07286bf7a777": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "מתי בודקים מגיל 50 ועד 75",
+      "sha256": "946a04b21274facd310c08a5a3c30919d58f74d16d1d1811a9b3705fb6e951f8"
+    },
+    "question/mcq-5437a7abdc28635d6a16657b/trap@c5c2324ae2c86ee5920f84953f8270e377b005f48fb9dc661ddf87953cd0da8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2160",
+      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
+      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/option/0@fa30363d329bc33c76d68af92f31713436e701309b25876b0c11d430ebf9acda": {
+      "source": "Harrison 22e",
+      "locator": "p. 3459",
+      "firstSix": "A prolonged QRS complex increased QT",
+      "sha256": "21d829ac84b6d8272b59eb04321750bc5fef721009d2c2a84b8edc1ed48f02bd"
+    },
+    "question/mcq-94928b22cb885b503819ffb4/option/3@f8040237babe449e987a32ddcacee8f281d1c9cee96f8741fd683017ca8e6d04": {
+      "source": "Harrison 22e",
+      "locator": "p. 1919",
+      "firstSix": "Ambulatory heart rate moni toring along",
+      "sha256": "6644ab9f4479d0fbe7b1249ab22d6c355a067dc1bc5155c2c8afa14f5b6646c9"
+    },
+    "question/mcq-3e26586450f462f149ebe4da/option/0@318417319a57bc7a1fe7c81749ec114e366dd2395f1cfd588d9c3374982db957": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Initial therapy of significant hypercalcemia begins",
+      "sha256": "2adf4e25c9c73cf6cf28dd387cd1980d15392038878605dd5737e8b1e93392d9"
+    },
+    "question/mcq-5316c5d3bae989b166a7a544/option/2@607cc93ca5ef03c245a0394e9b915e186d870411187690547b418c93910b2556": {
+      "source": "Harrison 22e",
+      "locator": "p. 1927",
+      "firstSix": "During sleep increased vagal tone leads",
+      "sha256": "d2f0e3684e03f577a31db0e3e0170ae4040e4a30d9f62183e17322e1eb04201a"
+    },
+    "question/mcq-2a4aea39132699e088428d31/option/2@10be46997c004104b8093f0a1e3c225b2434548d621240597ea9f02ff8c020ba": {
       "source": "Harrison 22e",
       "locator": "p. 1944",
-      "firstSix": "Note the sawtooth pattern of atrial",
-      "sha256": "4b1489e4ce1e1cfc3427b840d9124e59709742cdd8536760268b69116cd5d2d9"
+      "firstSix": "Anticoagulation therapy plays a pivotal role",
+      "sha256": "92a2d3fc8fcf0c2a81e5781864ddf8b0225af4dab79928116c5c79fed26da868"
     },
-    "study/22s/sentence/2bd015d67bb26c4a79bc@2bd015d67bb26c4a79bcedc4df205d353a345818bcc99ce970899aec9a0838b5": {
-      "firstSix": "Reasonable glycemic targets would be 7.0",
-      "locator": "PDF p. 1",
-      "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
-      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    "question/mcq-3e26586450f462f149ebe4da/trap@96e61269591ae094921d7ff3c26a0d73f29d8494ce3c79f7d70d515887a67c61": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Hypercalcemia may cause abbreviation of the",
+      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/trap@b12d3bc0df79b2ce00c29d200f952f5f1a28ed3c7b367a64ab6d930c175885a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1946",
+      "firstSix": "MULTIFOCAL ATRIAL TACHYCARDIA Multifocal AT MAT",
+      "sha256": "f79cc6dd5bb27ce40d628090e893f9bf02dcfef263a340de6fc038bcb3bd4a62"
+    },
+    "flashcard/ch42-grip-and-vignettes@586fe67dd429493f87c68e83783936c80265869e3f146d04219eb1908a3b974c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Weakness Grip strength lowest 20 by",
+      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    },
+    "flashcard/ch42-rockwood-frailty-index@62a569da286e0ef09b798e4217697f1387db8de126bdafcc16927459499ff177": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI in particular is the",
+      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
+    },
+    "flashcard/ch42-study-recall-13@25c7521084691388078fc1b23ca3be6f814de5281a370fc2b9db496982de11bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the operational definition of",
+      "sha256": "4d31cf3a6fbe7b62901bbfe02d97030bf57b0fc007bf93614222155fa7925a01"
+    },
+    "flashcard/ch42-study-recall-7@2d7f7cc5f0857fdb399822bad7355ebf965230a895aefcc3c8c6b612e353ff0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI has a strong face",
+      "sha256": "d922e186b7309f32e24fa04cb31bd42276a72fe5710a6e30529589721db9cf1a"
+    },
+    "question/mcq-4fd9841991423d9af421b7e7/option/1@7586afecb6ab51fb26c36bd714d8eec7e2f5b4cecd2a4ef91a69e45276ea489c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Causes of QT prolongation include electrolyte",
+      "sha256": "ec18e621c6a74d0208c9f3d92c089e33852747b77cb18a032f24e6760a0859fd"
+    },
+    "flashcard/ch42-index-before-tavi@a97f4d4ea74c56367e42ff2514c8d7da24ea108a083d0b52f6edf405382ed6f2": {
+      "source": "guidelines/PMC4515112-2012-Morley-FRAIL-scale-fulltext.json",
+      "locator": "section: Discussion",
+      "firstSix": "It is also easy to perform",
+      "sha256": "e23ac4b7cd8cdb6d19e49c7d25348bc9a062fa25b8a32681c4ac5b6fedaa8584"
+    },
+    "question/mcq-5316c5d3bae989b166a7a544/option/3@88ee7d25594d975228c838bdb29a7dae1c3ce4f136d0cefd498ff1bc417cd01a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1969",
+      "firstSix": "Intravenous administration of 1-2 g of",
+      "sha256": "a8612915561d0cab64315d4e39f43b198bb9b31af6b9ccd87eb440f119ca7e31"
+    },
+    "flashcard/ch42-index-before-tavi@d87f58890cf7eab65a6c50e6237f233a9a01340dfedc3d99970907e435ad289e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/option/3@2b66723b3dc04eb7a53717174363360de7156aea8694c5b94dba0b67eff7556c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1882",
+      "firstSix": "Regional wall motion can be accurately",
+      "sha256": "2596da758ca9a1ebc7d722c6530d5e625e2de585dbd5d48410637564398e5c89"
+    },
+    "question/mcq-94928b22cb885b503819ffb4/opening@74141b81999ab53c870e014abc07ad6e917fa3058b7a82a337672ea01ebd1055": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "More definitive anatomic and functional information",
+      "sha256": "938ee8783c00e3c8f97d67071c91d6832c1fee39517382e445ba8e7cab4e3073"
+    },
+    "question/mcq-5437a7abdc28635d6a16657b/opening@357101c806c92670db1a34c1dcd74c512fa2c47aefdde60ded58bf6e175bf0f1": {
+      "source": "Harrison 22e",
+      "locator": "p. 2160",
+      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
+      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
+    },
+    "flashcard/ch42-study-recall-9@72e06d9ba489a43b7910c0396809ffd29cd43b1a738f8638fda76b1dcfe5cce1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "question/mcq-8d0120577d89160bd8f97ca1/opening@02f2e93c2f72a143c90ba1fd9b070391924ec8138cc98d68ad76063869919dd1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "question/mcq-3e26586450f462f149ebe4da/opening@da26508f92b06768109868b87da5c96574146abe220a82f10936ebf1d66f094a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Hypercalcemia may cause abbreviation of the",
+      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
+    },
+    "question/mcq-541ca554672d9529701f3c65/opening@5a573a7208793bd0627929cd8b998450d5d6fee63af9480f4ba35c07162c5dfa": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "There is PR-segment depression due to",
+      "sha256": "f42f7568cc4af98354bf106dbf2e92efe7cf42a879ff30064809f45763225bb8"
+    },
+    "question/mcq-4fd9841991423d9af421b7e7/option/3@0200d45e25638d5a21a7c6efe93580e222b9ef907358f6a61737177197921908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "PPM for symptomatic SND as a",
+      "sha256": "60a49355a864c8aa0fc0466873495946aba73aa580fb8f8ef83b525befe38f56"
+    },
+    "question/mcq-94928b22cb885b503819ffb4/option/2@c3f46f6627dbc1fd1177e06a323539fb4b3ff436fbeb498b0d575b71dc829fa0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Chronic cor pulmonale due to obstructive",
+      "sha256": "7c27ebfa32e981864846d7b770983c13276074dcefcc7252079f0d326b616db9"
+    },
+    "question/mcq-5437a7abdc28635d6a16657b/option/2@7697dce43ba66e991d9277e9a30f67522a975323105bd683cf9975fbb54c1776": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "While these modalities significantly add to",
+      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
+    },
+    "question/mcq-ba051e9a8ed023137dd4dbf4/trap@308aeeeb6c8ccf077e5faf32caa83a8d6d4ba612eedd65338fc6083667d201dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "flashcard/ch42-study-recall-8@0160794605aff1bb9a709824168a5be51985d8371688f7557ed15187f0d9a52f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "question/mcq-5bb9c588b7e824c3f32fdefe/option/1@b721a7f3f64b2408efc04ed0313691a9beda3aee95bf639de310e93bd1aa3f96": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Rate control can be achieved with",
+      "sha256": "e801733e657afad7bf5fc028b254c5278c4867dcd171bcef37acf4a48699eae3"
+    },
+    "flashcard/ch42-study-recall-13@9fb783f6817747ae6709c8568ce3f0c54c7b238d6a28565de10a45dd717cfedd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 627",
+      "firstSix": "In particular the risk of dementia",
+      "sha256": "1fc97930901aa4f6a8e40949c2e1362498b36928147e03e919fb155c59b984cf"
+    },
+    "flashcard/ch42-study-recall-3@f3755b76b3e0b714d238773d7d428b5895b67d4cbf079c250b097a927c77b7c0": {
+      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+      "locator": "section: Geriatric syndromes",
+      "firstSix": "Elderly participants who scored on 3",
+      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/opening@681fd802eb2d8eccc0f5603676ba6270efdff6f5c3d45f0b75a60280962c78ca": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "question/mcq-5316c5d3bae989b166a7a544/opening@c0b767d9b375fd6e88fc50c2badb67a2d23dd8a51255d3c5e596aada7c44bce9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1926",
+      "firstSix": "The upper right figure demonstrates Mobitz",
+      "sha256": "8c26cc933f7f259835fae0488a21eb8e1ca92cef8c5b3762ba0c57df5674e308"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/opening@37f7e2c60f3c29b02adff37ae8a71f1649c5951b3a2ce615deb22f1cae3fbcdc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1946",
+      "firstSix": "MULTIFOCAL ATRIAL TACHYCARDIA Multifocal AT MAT",
+      "sha256": "f79cc6dd5bb27ce40d628090e893f9bf02dcfef263a340de6fc038bcb3bd4a62"
+    },
+    "question/mcq-4fd9841991423d9af421b7e7/option/2@29378b78da6f82acbbbdef74efee5279556923939037179d20c2f6468f81b45d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Nonetheless anticoagulation is crucial before considering",
+      "sha256": "12485b46a60ba7cbf529b6729bcc1328677ac033c552cfec5b4eeb534d6b7d96"
+    },
+    "question/mcq-5437a7abdc28635d6a16657b/option/0@0e08862133ea83e0e71c8b98e78b9c65064fc9b959d7d62a0ee9abad79c1f231": {
+      "source": "Harrison 22e",
+      "locator": "p. 2160",
+      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
+      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/option/1@c0b910b0c7941b8d9c975979abd9bfeaa364025e44424bdf9102f3c726580247": {
+      "source": "Harrison 22e",
+      "locator": "p. 1919",
+      "firstSix": "Ambulatory heart rate moni toring along",
+      "sha256": "6644ab9f4479d0fbe7b1249ab22d6c355a067dc1bc5155c2c8afa14f5b6646c9"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/trap@32cdd277f24d2c453c8e52910da4e7cfb6a5a7979887b2fd4fc5939e5f9b866f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Marked QT prolongation sometimes with deep",
+      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
+    },
+    "flashcard/ch42-study-recall-8@f1b88a51cb208f41a4336b29d31d3f5cec688beb930d10a26543262ce0d41a23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/option/3@a13b992dffc0e41a5a566f1c27561971abeb876e51c5779d2fc94824583df72f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "flashcard/ch42-index-before-tavi@f5a3c990fab34b1748c592901c38f27254359a71bf36efd1e3bf76d97cd6588d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "wood et al J Am Geriatr",
+      "sha256": "a0af37d62a19b9a78e919a233fb8ea373d33b2a993b9ce7aac266e0397398155"
+    },
+    "question/mcq-8d0120577d89160bd8f97ca1/trap@3d9bf8521f98c6af044cb5e63f0e9b61976f821dca4e2fb5456341178b501000": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "flashcard/ch42-rockwood-frailty-index@645da52a697de72ad1ababc2b458e72f5c87a06431bfa71f782069dd70f84f44": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "Therefore according to this definition it",
+      "sha256": "d0dad219ad9f94dae42d357496069e706c985f2cb90479adca7f73cc970963f3"
     },
     "question/mcq-6b51837d32257067ac1fd0ea/option/2@191b3a9533c4d066d929df2814166f2d874e055399cd672b40f45692db9ba2be": {
       "source": "Harrison 22e",
@@ -305633,17 +305243,23 @@
       "firstSix": "FIBRINOLYSIS Successful fibrinolytic therapy rapidly reverses",
       "sha256": "d254fa2993a5da2f653bf648963d9e24281f61a3a5049e63e9082f964f924c39"
     },
-    "question/mcq-8d0120577d89160bd8f97ca1/option/2@2091bfc1492f5e9014ce2d3be1b735c53155aff0f49de249a34c5fcbaa6f65e8": {
-      "source": "Harrison 22e",
-      "locator": "p. 357",
-      "firstSix": "Intravenous K-Cl should always be administered",
-      "sha256": "e4f611a2d6931531387475adeeb60cccc1942e96ea5f0f7bbc9f5b868b33b71c"
+    "flashcard/ch42-study-recall-7@15ffdc6f96aef6740dbbe9b9ade5a53887a48e61dae2566447997cf8704ce245": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Using data from two population-based Canadian",
+      "sha256": "172bc0febd5aca10d5157571b76c5b90a7c150400c0a6c2fb1bec90312f95ee7"
     },
-    "question/mcq-4fd9841991423d9af421b7e7/option/0@bbee6ede9efe481a796a5f67f83989a17de82c0216e9a7e2cd3d79e1e1f47b05": {
+    "question/mcq-4fd9841991423d9af421b7e7/opening@a2e22a0a48d8cda5a24c6555910e6db18058f67072d4ab0110b0aa88d88cc929": {
       "source": "Harrison 22e",
       "locator": "p. 1919",
-      "firstSix": "Commonly medications that are needed for",
-      "sha256": "756b6de098f6ca50c34e8297cdeddb08e9f851fd5262fbd0636075874fed90ac"
+      "firstSix": "Tachy-Brady Syndrome Tachycardia-bradycardia tachy-brady syndrome is",
+      "sha256": "ae019143d87b6f2c6aa084601150c12f590ff01d59a2b0cf903b2bcf0ba51f8d"
+    },
+    "flashcard/ch42-study-recall-5@f26d4784ddfecf6eea549c4c3b9e8397454beb909025355c0531497b8652420d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Low activity kcal/wk lowest 20 males",
+      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
     },
     "question/mcq-5f5bd52885b3e44f366df72b/trap@90045aff8bf78d102637894a1f4ab957d261f566a6cf8d9f9d30c2761917c45d": {
       "firstSix": "In patients who take megestrol acetate",
@@ -305651,17 +305267,485 @@
       "sha256": "95e41ef3816685d7841c4e19024e3842b3791fcf85baef7f2e1a1fbd262b6a70",
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
     },
+    "flashcard/ch42-study-recall-1@957ff00f3afc4240dde491227567c66cdd2bbf4cb1e87d5db53bf667556c2b3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "There was consensus that because frailty",
+      "sha256": "1f39cbb2f338f95b337f6e14d81c45fe719e566f8754b9519494f0cca459d16a"
+    },
+    "flashcard/ch42-study-recall-4@b2edc7514b023f0444d5c7e2f81b96f433b823dc8050fde60cb63b6e5b4bd5c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Walking time/15 ft slowest 20 by",
+      "sha256": "f224c0b5fb66a0e161d789951db8ef7f752d2e870aa7144ece2cfdd2bd301918"
+    },
+    "flashcard/ch42-grip-and-vignettes@a7af3d11bd87f6b0982b705ee55108aa6ef4b16b33bc3a86594efe2e761cd092": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Weakness Grip strength lowest 20 by",
+      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    },
+    "question/mcq-5bb9c588b7e824c3f32fdefe/option/0@b6e1bd85e45ec24effb93a1d7cd88cf485033f644dfd232e083813efd94f50e9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1946",
+      "firstSix": "While prophylactic cavotricuspid isthmus abla tion",
+      "sha256": "0b097fabf29387f630cddce1e23c393c93d6f85fe0f850e1631a2a015c31e49e"
+    },
+    "question/mcq-13d828faa732e9c25ca91d66/trap@813c4b084f0bc14a3db1b0b428e814c3dc502be84881d7368d254f8f5f8f17f0": {
+      "firstSix": "A shorter course even 24 h",
+      "locator": "PDF p. 9",
+      "sha256": "c3a843dad96b1a5ead717a6ff92899332461e4956fce00762f24f91d36281be3",
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
+    },
+    "question/mcq-ba051e9a8ed023137dd4dbf4/option/2@c708b6977f2107431b2c3212f139ab3c1be0492b348dc3a601e215ce139e40ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1197",
+      "firstSix": "Before PPM is considered transient reversible",
+      "sha256": "695bc4c48ee5f1c9837132e587bc1ea0f91088228e2d8c02969c0090ae8f7430"
+    },
+    "flashcard/ch42-study-recall-8@bae263b57c22f2c8615de8cb198f88c7f5338bb15a7d2cf2ffd296324e675f1e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-12@954e9e4b1ab9b4066787eca5ed0f0eae0850223855071c7e8482a6002d37f446": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Among community-dwelling adults aged 65 and",
+      "sha256": "140229afd87d1a78d68cfbb561e7b113e0f7dff2e1380c279d89080a6fac76d3"
+    },
+    "question/mcq-541ca554672d9529701f3c65/option/0@c35993e9fafa0d55d27955acb419c70518a18c72fa85a0662a58976ec8535b90": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "For example ST-segment elevations simulating acute",
+      "sha256": "9670cdd01fb377fa6447a6480335f90bc6d134dc920f8fbac9a6f6be52847dcd"
+    },
+    "question/mcq-2a4aea39132699e088428d31/option/1@c3587ae832dcc82546effe30d4a960f7c62c69450c1b2c3dff32e1afe913381b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "For all other types of AV",
+      "sha256": "f3855c900f4753c5072466340b13d1fe35a02d32cdcd8525f771b9e7b47664e0"
+    },
+    "flashcard/ch42-study-recall-3@edbd28337731eccf6b7495ac58783ed0fa5de0734b227108fa7ec196db5c5d55": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Weakness Grip strength lowest 20 by",
+      "sha256": "84ced9feb09d8c7c544beccaeb47b6d2efd1627b3acc4036427af90079373df3"
+    },
+    "question/mcq-541ca554672d9529701f3c65/option/1@20b3de1895366971f3c3d6e151d8037fc831248fda60294fab4899ac7afd6846": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Colchicine enhances the response to NSAIDs",
+      "sha256": "6abbe7c2c7989b1d6e37b28b4725d9f342914525e82b2a51586ffab384d3a9dc"
+    },
+    "flashcard/ch42-study-recall-12@e6594820567abc336905887c92784b0fee7fba3fc022d6356f386bbfefb85971": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Transitions to states of greater frailty",
+      "sha256": "faacd16108630ba494e1bc94ba9ef553cf420c8d181e88967cdb578f242aade2"
+    },
+    "question/mcq-2a4aea39132699e088428d31/option/0@8d37ee70e92cf8f27a68049e28515cc604c0591540ea0ba0bff4d4d8f676e1a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In patients with acquired Mobitz type",
+      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
+    },
+    "question/mcq-6b51837d32257067ac1fd0ea/option/0@b28579103cf975cecf10a486abcd5cdc3b319c36235a1de2351b78e80534f083": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Clinically significant RV infarction causes signs",
+      "sha256": "3e3ee2a59a414c0085a05f3587d4ac79d46cc64cfe8946589b96fdaf0d95791a"
+    },
+    "question/mcq-13d828faa732e9c25ca91d66/trap@ba13834e2828724558ea304a9d43cd0e9f1fd429775e901aa86bf462b684bf4b": {
+      "firstSix": "In suspected variceal bleeding vasoactive drugs",
+      "locator": "PDF p. 9",
+      "sha256": "177b325b9afad79562abf303dc04e8e9d80cf350092f9c2da0bf640afaf78683",
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/opening@619ec1265f3dd131e158ad3ea036ab59552726bb659cffe83f4f54dba248f70d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In older patients with baseline ECGs",
+      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    },
+    "question/mcq-1448379aa35df4aff96cc1e9/opening@bc9eef6841d6a936e15a11ff1146757b6331b34e06e2daffcdee423bbac82d03": {
+      "firstSix": "Individuals at very high risk of",
+      "locator": "section: TABLE 4.",
+      "sha256": "f6cc542b23ab1c1444c182c20b29c10119b381a42cbce36ed160118ca27871de",
+      "source": "guidelines/PMC12757896-Ambrosioni-2026-EACS-guidelines-v13-fulltext.html"
+    },
+    "question/mcq-5437a7abdc28635d6a16657b/option/1@4f07078d03cd7c713f4a07ae3dccd48ee85f10edbe75eaf0e153753c717279f6": {
+      "source": "Harrison 22e",
+      "locator": "p. 2160",
+      "firstSix": "ELECTROCARDIOGRAM The most frequently cited abnormality",
+      "sha256": "8cb8c1828718b178f8fcf8987e0504f5df5c5ac3873cb53273b241e63002d1fb"
+    },
+    "question/mcq-5bb9c588b7e824c3f32fdefe/option/2@27a0edf2f6e76a4926fa635de2dad4a93a141cd600547507fcf54e8200e650d5": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Note the sawtooth pattern of atrial",
+      "sha256": "4b1489e4ce1e1cfc3427b840d9124e59709742cdd8536760268b69116cd5d2d9"
+    },
+    "flashcard/ch42-rockwood-frailty-index@d4ba7adbf5150d8ba72017e428477caafc0ded466038aca0ed3f3e3bdd9a52ae": {
+      "source": "guidelines/PubMed-18826625-Searle-2008-standard-procedure-frailty-index-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "These individual deficit scores were combined",
+      "sha256": "58b17d8c34838f8680cb49ea3cf89782293807dde6083b9235c92a590b5337ed"
+    },
+    "question/mcq-ba051e9a8ed023137dd4dbf4/option/1@ff9a3fb40499d9ba9d712737e537bebb99c658af4546e7d78370cf4314cb3af1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 911",
+      "firstSix": "Bradycardia atrioventricular AV nodal block and",
+      "sha256": "45a88caf52fa761d6d00272c8b9227fce1cce0e8cdeff8a55d562e9430a6b036"
+    },
+    "question/mcq-5bb9c588b7e824c3f32fdefe/opening@1d9bf3d1c227968c2822e75de776e826388466c2cb3320b559eecae69cade86c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Note the sawtooth pattern of atrial",
+      "sha256": "4b1489e4ce1e1cfc3427b840d9124e59709742cdd8536760268b69116cd5d2d9"
+    },
+    "flashcard/ch42-study-recall-4@f59998586f9ce3d72a381d4ad79b40db73baeb6a988063bb5854cac649c98794": {
+      "source": "guidelines/PMC3545826-de-Moraes-2013-Fried-phenotype-measurements.xml",
+      "locator": "section: Geriatric syndromes",
+      "firstSix": "Elderly participants who scored on 3",
+      "sha256": "99cd3e91cd9c90f908199c830c524d58cdea6b1ef64bc7b623562fdb3bdafc2f"
+    },
+    "question/mcq-3e26586450f462f149ebe4da/option/1@4170c3cf0e10e6bb3d83fc4879270b0f53e6330cd1a01422b62ced3854b0a9a0": {
+      "source": "Harrison 22e",
+      "locator": "p. 366",
+      "firstSix": "Acute symptomatic hypocalcemia is initially managed",
+      "sha256": "9d6cde54307e1707990702ac90321ed2a3dd63d3e6e33d36d203377504e5ec0f"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/2@cc246dcfd81ade52cbcaa130e5c3ff096ad38b700d4ad4887e7368b75f9ea045": {
+      "source": "Harrison 22e",
+      "locator": "p. 1946",
+      "firstSix": "Electrical cardioversion is inef fective",
+      "sha256": "9df4a6394fbc855e0b37960c3e2de919a15541fbe2914f935b720563cb2cea00"
+    },
+    "question/mcq-ba051e9a8ed023137dd4dbf4/option/3@d8a795867c6c69e53dd21cfa8036c2fa3143b8fa8a0e523c95205fe1c5e6493c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1193",
+      "firstSix": "Orthostatic Hypotension Orthostatic hypotension OH is",
+      "sha256": "d74393bd60974d0f53213fb52acd70f00cb86ecb17b90ba80b8d70b0e94607be"
+    },
+    "question/mcq-6b51837d32257067ac1fd0ea/trap@352ba1fa3e6254d65d9152ebc161e302bc746dd79225f8c02f96354e5c940e00": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Therapy with nitrates should be avoided",
+      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/option/1@81cdb9f9e5fd634aa6dfe4136c29059a10e812183711cee4a72ec44daf2469ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
+      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
+    },
+    "question/mcq-ba051e9a8ed023137dd4dbf4/opening@4f6cf46d74ec69e03e8be34578dbd50e01dd3b69c66ec75d01ca4c5b0f8b241e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1919",
+      "firstSix": "On the second line of the",
+      "sha256": "4804dbe81898f9c991039bda3f0e3d004047598a62f6d80e42a685ab6860a395"
+    },
+    "question/mcq-94928b22cb885b503819ffb4/option/1@964e414531ff62edee28b2fbb4e97d680576e5e14d26c27e3c08832346b74173": {
+      "source": "Harrison 22e",
+      "locator": "p. 1882",
+      "firstSix": "The left ventricle will hypertro phy",
+      "sha256": "1750e39565d3a15443fb11d073622fa958884da01e838da5c976232f7681ef16"
+    },
+    "question/mcq-5316c5d3bae989b166a7a544/trap@d2d7a6b1d1b14129b6437b8866870e31a62980e5d164565d3c7cdbe010f7e15a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1926",
+      "firstSix": "The upper right figure demonstrates Mobitz",
+      "sha256": "8c26cc933f7f259835fae0488a21eb8e1ca92cef8c5b3762ba0c57df5674e308"
+    },
     "question/mcq-8d0120577d89160bd8f97ca1/option/3@c5ce2789e558edaf81bb429661cfbecf2d873abfb415b20e1f8173b6db10f3cc": {
       "source": "Harrison 22e",
       "locator": "p. 2110",
       "firstSix": "ANTITHROMBOTIC THERAPY Antithrombotic therapy consisting of",
       "sha256": "d82a0ba824c853be982870192503fefb6d2409bb9cddcf0f174cd601432a99ee"
     },
-    "study/78s/row/7fac24f9681b5ce5b6d4@5eb803a7e9411738d14cd264463b3f64df591e5277f87e94a3c1d9ef9ec6af7e": {
-      "firstSix": "בחינת שלב א התמחות על גריאטריה",
-      "locator": "PDF p. 1",
-      "sha256": "f6a38c11930c2a41d8da75a3f11646b933994fb6c28147f0397baa448fffcb4c",
-      "source": "subspecialty/2022_paper.pdf"
+    "question/mcq-5980997a3a7efa47f060050c/opening@a94a9320c83b3b88f66bc3846fa5a495a1ed23d8909b21aad0c046497efee0a7": {
+      "firstSix": "Pharmacological therapy and renal replacement It",
+      "locator": "PDF p. 28",
+      "sha256": "6d0188208bc87a46708adb2641d137b8f60e31b05cf17a8ca795441e7b830712",
+      "source": "guidelines/ESC-ehag100-supplementary-data-2026-heart-failure-guideline.pdf"
+    },
+    "flashcard/ch42-study-recall-2@3831b9262b64287f7348afd9fa3aec3f9fc28790c2c34e09e3744ecdf3012c89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "flashcard/ch42-study-recall-9@003e783e2a80bf4162263fb3bbe2debe8cd88c3a2a01316731510e0ff14048a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 622",
+      "firstSix": "Saliba et al J Am Geriatr",
+      "sha256": "ec77a302b7e9283d6cea674adfa2c3fa14b8150df2e78e2e6b6cdc657c8e7adf"
+    },
+    "flashcard/ch42-study-recall-7@451fb46cd61d034256a4116b3fb443c3b306ee8695a8a3380366bff9afa680ec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 623",
+      "firstSix": "The FI in particular is the",
+      "sha256": "3f45b38800444226610b6ff26ad95b3dc83a8ebba1fe3dea3dbc6315603c349d"
+    },
+    "flashcard/ch42-study-recall-2@ad828556f9ab3864a24c519a67ce5ca9c228f66d4e613346b80f217c14ff9017": {
+      "source": "Hazzard 8e",
+      "locator": "p. 619",
+      "firstSix": "In particular the phenotype of frailty",
+      "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
+    },
+    "question/mcq-ba051e9a8ed023137dd4dbf4/option/0@8fa2063de833cd20a2e60cd61278156273b958774e5eca5ed0a871d9c6430d23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "However citalopram was associated with side",
+      "sha256": "70d376dec94bae60e36cb8f80c185b7936ff46f2428c5ae3967f4d687a79f359"
+    },
+    "question/mcq-6b51837d32257067ac1fd0ea/option/1@5546a980057b0199430734cb151a1c4cd554844c1b95ecff460bec9bde816a61": {
+      "source": "Harrison 22e",
+      "locator": "p. 2082",
+      "firstSix": "PERICARDIOCENTESIS If manifestations of tamponade appear",
+      "sha256": "4924e0d8053e42278db18f8fd813de16ff2ee4302ec065bb487b82f58a96d955"
+    },
+    "flashcard/ch42-study-recall-9@a259358d3726839e488875560db7a99f3803c8983e983f23671d228566c23d65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "question/mcq-5316c5d3bae989b166a7a544/option/1@d08caf891535728aa8795a0a0edf850c443dceebd16219cce5605acb5171f515": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Anticoagulation therapy plays a pivotal role",
+      "sha256": "92a2d3fc8fcf0c2a81e5781864ddf8b0225af4dab79928116c5c79fed26da868"
+    },
+    "question/mcq-6b51837d32257067ac1fd0ea/option/3@a32992d4b7fc4c0d5979b81bca3e13171fa0e0dd898281e9bbbfc4db0960d177": {
+      "source": "Harrison 22e",
+      "locator": "p. 2118",
+      "firstSix": "Therapy with nitrates should be avoided",
+      "sha256": "824f4db7e75202bab74e7a3c117326efa9983bbce379ec3999b1d402d93c2325"
+    },
+    "question/mcq-2a4aea39132699e088428d31/option/3@9145f57a7e1115a20a3cf6023aa52a1c7739d65918cc330d3d182b6da354dd86": {
+      "source": "Harrison 22e",
+      "locator": "p. 1927",
+      "firstSix": "Evalu ation for cardiac ischemia should",
+      "sha256": "a0d7e20f7a466fa305bd99296b43d36f54ff3cd6c787c3ffef07435645df79dc"
+    },
+    "flashcard/ch42-study-recall-1@27ba6afd8f0f9ea6a6d12d4653bb2394c861a1d7799f846a2d896d3e726407e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "The published report from the conference",
+      "sha256": "7d78131f6c85cf0c2dfbce4d7c143af898c1765b02fbb193d24345fd74d61894"
+    },
+    "flashcard/ch42-study-recall-8@e5b981ff20d0f7b79bb49440e7d7dab720cc0ef3e924e3d57615e49050177cea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "flashcard/ch42-study-recall-2@05aa5ea84c3f12a83512cad92234781001d9324fa8cc1a09278a617cddcb5a88": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "question/mcq-541ca554672d9529701f3c65/option/3@b805fd907137554a0512e6e4bc3115fd1466923100d54c6cbbcbcaba34789021": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Glucocorticoids e.g prednisone 1 mg/kg per",
+      "sha256": "16db304b87fc5f5d85647dd82cb7a25912581838b819fd705ab8f8c64cb8434e"
+    },
+    "question/mcq-5437a7abdc28635d6a16657b/option/3@dc9e648074c4056cbfe17012ec4705d81818827efc2729c753c33e7e9e3eefab": {
+      "source": "Harrison 22e",
+      "locator": "p. 2161",
+      "firstSix": "CHEST CT CT pulmonary angiography with",
+      "sha256": "96bb90d30ba9ff586e2f3294994c7a0e5b45ecb71dc94eaecd7c36ff9580c15a"
+    },
+    "question/mcq-6b51837d32257067ac1fd0ea/opening@147b8028631a7216deced37ecffb29b213ad82a85e2ad15d9de0704845b045de": {
+      "source": "Harrison 22e",
+      "locator": "p. 2123",
+      "firstSix": "Therapy consists of volume expansion to",
+      "sha256": "11e9d6fad9c52406c5bbc5ad23f6f2a9652d3eac645049c461b08a82c751006e"
+    },
+    "flashcard/ch42-study-recall-5@56e9e32e6585937fab13d57c6a56e40228e9985d7220df6ac5e8fc8e93f0049a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 620",
+      "firstSix": "Low activity kcal/wk lowest 20 males",
+      "sha256": "671c775d630a83ac08b8a553d248e92fd898c978227b1917509c16eb731796c4"
+    },
+    "question/mcq-6033fad9ef85318fa4ff4446/option/2@7bd3dec6c165493cc8278a7d0392f6633ab4b0f30962524ebc8b277afd049718": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Note QRS and QT prolongation along",
+      "sha256": "095435f47473d1f81fba1d3d7974599896dd90df5f2102ffeb9930ae35d4b05f"
+    },
+    "question/mcq-4fd9841991423d9af421b7e7/trap@b06b9d5d2f46041bea9989844d050a209c4d9db872484b498edc66c1fe2b0af9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1922",
+      "firstSix": "An offset pause after termination of",
+      "sha256": "1ca142ef1fa2dadbe55951cee092b26c2e4a7858c1dbe5fd9a9dc29d4c7778f0"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/option/0@77059df643f18269116513d19dcea4fd0ea9d90c7b8f429409615a39b4eb3fee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Furthermore the diagnostic changes of acute",
+      "sha256": "e60b665b08d7b4dee8be2b9e655fc44dce6c1ae3c7ea3c8e68be94a678d7fd29"
+    },
+    "flashcard/ch42-rockwood-frailty-index@e3430a78bbfb6deba26165f4efe4209be8d196effcc107cc83e53dc4d78b7729": {
+      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
+      "locator": "section: Selecting candidate deficits for the Frailty Index",
+      "firstSix": "Deficits should be added until there",
+      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
+    },
+    "question/mcq-4fd9841991423d9af421b7e7/option/0@bbee6ede9efe481a796a5f67f83989a17de82c0216e9a7e2cd3d79e1e1f47b05": {
+      "source": "Harrison 22e",
+      "locator": "p. 1919",
+      "firstSix": "Commonly medications that are needed for",
+      "sha256": "756b6de098f6ca50c34e8297cdeddb08e9f851fd5262fbd0636075874fed90ac"
+    },
+    "question/mcq-2a4aea39132699e088428d31/trap@8eb43178df7835603fa666c9f652ee24e9c86712093365946a835ea48973a175": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In first-degree AV block permanent pacing",
+      "sha256": "58a911b95cf41a34b30acb3efd9cefef0927a614eae04482dd509bebe4701818"
+    },
+    "flashcard/ch42-study-recall-12@a5ee1608dfc6c9ecd97c6cde79aa11ae64faf800e4badb1620283523d3764a6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Moreover prevalence of frailty increases with",
+      "sha256": "bddce93184d8d0e5ee18c8121cf0b6183323edf03ef923685fb1119f32bb16b3"
+    },
+    "question/mcq-5316c5d3bae989b166a7a544/option/0@fa5cace790cdc710ea15e4628042eac1ac7f99a5b25df38da3c801af2a1e4108": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In patients with acquired Mobitz type",
+      "sha256": "12fab3852a5fba945c76eaff56cc78b6d98806c8ffe8395e8b418d322b87a8cf"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/1@92c3042c4405c6f70035eb9f35d541aebe93cb46c16dd2ccac045ffabeb5ebcc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Ibutilide or procainamide IV for pre-excited",
+      "sha256": "7374ab87b65bd1030563c6ca7269304e71c374317ed93241ece6e72a90d40789"
+    },
+    "question/mcq-3e26586450f462f149ebe4da/option/3@ef69ec10f4dbbd1a192b689d2f194f0c1311d302b124e8b81ce919fd91d593c9": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Third the response to interventions such",
+      "sha256": "57ebc66aee33e7960ca6f047b0f1608a406eb051b82c72ad78a630254ca188d7"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/trap@f41fea33b021ab4620a36f092a91decedf653fe314258b7bfd1b638514fe0b26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In older patients with baseline ECGs",
+      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    },
+    "question/mcq-2a4aea39132699e088428d31/opening@febfb7ec749f81df08199abff5ddab147010689411d6f58981fe0e36fb352f35": {
+      "source": "Harrison 22e",
+      "locator": "p. 1930",
+      "firstSix": "In first-degree AV block permanent pacing",
+      "sha256": "58a911b95cf41a34b30acb3efd9cefef0927a614eae04482dd509bebe4701818"
+    },
+    "question/mcq-8d0120577d89160bd8f97ca1/option/2@2091bfc1492f5e9014ce2d3be1b735c53155aff0f49de249a34c5fcbaa6f65e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 357",
+      "firstSix": "Intravenous K-Cl should always be administered",
+      "sha256": "e4f611a2d6931531387475adeeb60cccc1942e96ea5f0f7bbc9f5b868b33b71c"
+    },
+    "flashcard/ch42-rockwood-frailty-index@668d2ed97be6350f866685d82004414b01cd2ddfa8e830959befb8f6c01f6cf7": {
+      "source": "guidelines/PMC2573877-Searle-2008-standard-procedure-frailty-index-fulltext.xml",
+      "locator": "section: Selecting candidate deficits for the Frailty Index",
+      "firstSix": "Deficits should be added until there",
+      "sha256": "e6bdaafdcd3eea952ce6abbedc645d84aa4f039e19ea06729e3de3c2a2826e61"
+    },
+    "question/mcq-541ca554672d9529701f3c65/trap@43587f996d075b93161c7167edd8210c906d9e39faaa6aa27a9deac201c94a01": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Anticoagulants should be avoided because their",
+      "sha256": "d9cdd7532e711c6885d396db6d925aa4a6e572d7e8f5365b5fc10ebeb26abefa"
+    },
+    "question/mcq-3e26586450f462f149ebe4da/option/2@208e92c647a8cdeaa66c797aaf17055aa7c712fd06a8c43e055fb60c3356198c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "question/mcq-5bb9c588b7e824c3f32fdefe/trap@f495a1da9916568ce00f4a97387d8af485f88d444e1cfaae590b5cf722cd0d6e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1944",
+      "firstSix": "Therefore catheter abla tion is recognized",
+      "sha256": "1baf2b668000d85d35320990ea05797199963f909486db6d38c5682e21ba3dc3"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/0@64d836a0a5826803c3f9d51af56ea11b8ff6e011172d95bcd4c1236a3299cead": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Adenosine for acute SVT",
+      "sha256": "2f1ef1457b4c78eaa126e8a6060838b33059459b669f92a7a46e1d2367e7a7c4"
+    },
+    "question/mcq-5bb9c588b7e824c3f32fdefe/option/3@ea868d5d287c6434a167f9b58883cd3d90020f424c6e30b301c91778eba8f2ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Ablation of cava-tricuspid isthmus is effective",
+      "sha256": "faa7844cf8a52a8409fdb4b947e81d6e271b6ffeec98489e526c08126bae0708"
+    },
+    "question/mcq-94928b22cb885b503819ffb4/option/0@1bf74f9123809eb94e8cb71b68e4e1856f309862b633d587039f7535e199819e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In older patients with baseline ECGs",
+      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    },
+    "flashcard/ch42-study-recall-12@9484c1506c4d1be3a14fe10996590831408890291e32e439697d57a2d40f5f32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 626",
+      "firstSix": "Finally using the Fried definition nearly",
+      "sha256": "b7df378e708fe437c9bc2f11cca4a649b3551e83d65f986486099ed4c524dfeb"
+    },
+    "flashcard/ch42-study-recall-9@b35ada29761f2e3924c467f5763b2f6dfc3a96a3d385a7ab51c310122cb8dbb6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "Rolfson et al Age Ageing 2006",
+      "sha256": "86bcc593cab22d7bf50d416c9a18f223e32def7a1778d86db134f82b758bebc9"
+    },
+    "question/mcq-8d0120577d89160bd8f97ca1/option/1@a046eda08c8993f531c9de26f3aacb9c3088727464c4d700c666bf0765f19ae8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Hypercalcemia may cause abbreviation of the",
+      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
+    },
+    "question/mcq-1fa2e65681bf57c84a3c2db2/option/2@84e53f69c93693b10e51f8d105a2e5721f29b24160561579fb56f4246c1148f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "While these modalities significantly add to",
+      "sha256": "bb3961f9a3444f83e4144532d3215c8ce4738312ae6a9caf80a752ce25c98412"
+    },
+    "question/mcq-8d0120577d89160bd8f97ca1/option/0@a88cf0e854af8dd9f58e00aacb9fbb77599f5cdd53b5e1d47bb846e6b65bf624": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Calcium raises the action potential threshold",
+      "sha256": "62bb559efc148f1d4d573b6562f5f091eb2fed33eedd915239b6f7c4be117dd4"
+    },
+    "question/mcq-541ca554672d9529701f3c65/option/2@11d51593b62f4b57c6725ea6900fdaab0596643b5cf60218530d5d05c2fe1c11": {
+      "source": "Harrison 22e",
+      "locator": "p. 2080",
+      "firstSix": "Anticoagulants should be avoided because their",
+      "sha256": "d9cdd7532e711c6885d396db6d925aa4a6e572d7e8f5365b5fc10ebeb26abefa"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/3@aebd232cd990d7f8f7fdf4e6ff5a434abb5d4501f1fbcba81034291ef54ad21f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1946",
+      "firstSix": "Calcium channel blockers such as verapamil",
+      "sha256": "718b65e7b11a082258ca70d2412f9f4fc0f62976e1639cf5b5aad945efb59242"
+    },
+    "flashcard/ch42-study-recall-1@18e16b11b23df149246bdabac7e67be9b4c934f702b6bd87d3eb5e91c82179c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 617",
+      "firstSix": "Consistent with the previous experience a",
+      "sha256": "da6d6bd97e93471d4acc23074a21b7c2e296691485b591d7ed514b9afec824b3"
+    },
+    "question/mcq-94928b22cb885b503819ffb4/trap@3c80ade74cfe20bb3fca1f003444a35fdee560443aa0bf35357943457b790093": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1138",
+      "firstSix": "In older patients with baseline ECGs",
+      "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
     }
   },
   "corrections": {
@@ -308954,8 +309038,8 @@
       "issue": "blocks-2412/mcq-a783600c347387919b4a077a"
     },
     "question/mcq-ac3eccdcd0b272b7e74ac6e3": {
-      "change": "600f46907b8ac9fc38d8be17487c814053edb7f2f2629e5a5b409debaa61128b",
-      "issue": "blocks-2412/mcq-ac3eccdcd0b272b7e74ac6e3"
+      "issue": "leftovers-2412/mcq-ac3eccdcd0b272b7e74ac6e3",
+      "change": "e65a7620f223d1a60a18946c7dee3dec1730be78ff2f5c2696c3711941f9da71"
     },
     "question/mcq-ad8f9b04acffdb6278c04c33": {
       "change": "1f13d730ed365e967ff748d3c8c719bc521b1513528f8eef0a3c22b785555bb5",
@@ -309606,8 +309690,8 @@
       "change": "57f3c4dfcaf1c155207ae1893266569cfb836403dc333c1bea50f76ccebabb6b"
     },
     "study/11s": {
-      "change": "33bb833ee1e6c445ad4aab5f165cc15e46b568cfc589953bf4ad103da3a4cddf",
-      "issue": "fix-agy-2412/11s"
+      "issue": "leftovers-2412/11s",
+      "change": "d5f96100dfba33a139d398bb44d0a3bf55aa47afc80c8e57bdb907263177a48b"
     },
     "study/14s": {
       "change": "c820f52862d694718824a5122b5d559a432b1ca43b0a51bcf6f47ed66a45941a",
@@ -309710,8 +309794,8 @@
       "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
-      "issue": "hazzard-study#ch92",
-      "change": "8f4ab535d2d92d2afc2947c3cca4d600be5ab05f933822529fb24f09b8082855"
+      "issue": "leftovers-2412/92s",
+      "change": "196c26c4a9255811f4c5cbfa3ba1251966e44961e4393bc21bf0b0886bad5b08"
     },
     "study/95s": {
       "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
@@ -317338,8 +317422,8 @@
       "change": "51374d87ff724ea2c7a05b252f9996bb0a5cdf144e3e87eb67836913f9108da9"
     },
     "question/mcq-7f305fad6d80bcc05afcae72": {
-      "change": "2710c7727a0a5ed35c287bd86b2759996e9691042437a58c7b29307ef75c5902",
-      "issue": "blocks-2412/mcq-7f305fad6d80bcc05afcae72"
+      "issue": "leftovers-2412/mcq-7f305fad6d80bcc05afcae72",
+      "change": "abc33a2bd8496dd74f2ec8f0089e2a2cddab62c889a558be87a18a234fc2d06e"
     },
     "question/mcq-93b284dfc4d5668ada0aa526": {
       "change": "6c58e15f3375ffce9e8cdd0b4c101ac31c8b69917270e9592b2125bd7dc50bc2",
@@ -327546,8 +327630,8 @@
       "change": "dfb857ef16c1c9979c1ff7bdb7cf5d1418f3bb11a7d6d03527e65dc6cd042dd8"
     },
     "question/mcq-4e25c3eff12e941516a70d35": {
-      "issue": "editions-2512/mcq-4e25c3eff12e941516a70d35",
-      "change": "7efc81681169f6714cc3fb63f91525981237350f174c86be42d5e4ef8352c593"
+      "issue": "leftovers-2412/mcq-4e25c3eff12e941516a70d35",
+      "change": "157904fcc8c3e4ede9f17721eb074f39268c86037c49baae1ba18c226f51947c"
     },
     "question/mcq-d158e076b089da06ddaab3dd": {
       "issue": "parked-unchecked-16.12.2026",
@@ -329970,8 +330054,8 @@
       "change": "46deeb43ec3cdfc8d3e61023e6a2da3be898cc49248d89d7c2c8407743ffa45c"
     },
     "question/mcq-6df905e116f7e036280958f5": {
-      "change": "8549f9db7b4037a8e14317ffe6fe961c169dbe3cb298607dc12567debce69185",
-      "issue": "blocks-2412/mcq-6df905e116f7e036280958f5"
+      "issue": "leftovers-2412/mcq-6df905e116f7e036280958f5",
+      "change": "8e1404edb1a8adf0cdfb4e86656de70b35ec9fd074caecd997ea414d330606fd"
     },
     "question/mcq-696d0992adfba82092b0fe89": {
       "issue": "parked-unchecked-16.12.2026",
@@ -333802,8 +333886,8 @@
       "change": "77e8a2d2434232fb3491ff28ca1639d46a38026acb2b87ce84ed3a4ffda63b3b"
     },
     "question/mcq-331ba72df38f92e009585738": {
-      "issue": "closeout2212/mcq-331ba72df38f92e009585738",
-      "change": "43053a7dfa80eea100ea3274d457d86e11a6e9f0e4f115c0fc01142e6258f66c"
+      "issue": "leftovers-2412/mcq-331ba72df38f92e009585738",
+      "change": "cba3807be98d6a05469724984d96db6e46f0bfdd6a306c0b3bd25993e5c1ffa7"
     },
     "question/mcq-3e9b544b729728bac5b28c1c": {
       "issue": "reread-2412/mcq-3e9b544b729728bac5b28c1c",
@@ -333826,8 +333910,8 @@
       "change": "89c77d7d4c55f2bb51b5726ff8b8abc817e2bc7aa399b9f420ec7a836987b2aa"
     },
     "question/mcq-6cfc83a974ce198e6b184908": {
-      "issue": "closeout2212/mcq-6cfc83a974ce198e6b184908",
-      "change": "e761c40685baf253f4412ea2fcadbc93d6e2c12d56c37a9a54aceeb3447b57d9"
+      "issue": "leftovers-2412/mcq-6cfc83a974ce198e6b184908",
+      "change": "0d195a7d695c8d97802cc2792870f2268ac90185cc1d020c000a598ff1001b08"
     },
     "question/mcq-782b1cd4321417375c1e6758": {
       "issue": "closeout2212/mcq-782b1cd4321417375c1e6758",
@@ -334462,8 +334546,8 @@
       "issue": "blocks-2412/mcq-898666baf9496c7d8416520f"
     },
     "question/mcq-9a99d84c53c51ab5655c9e9f": {
-      "change": "444f5a0100f2935e0b1cde687b4f913f13b063138b2706275d3669fee069b0db",
-      "issue": "blocks-2412/mcq-9a99d84c53c51ab5655c9e9f"
+      "issue": "leftovers-2412/mcq-9a99d84c53c51ab5655c9e9f",
+      "change": "9cee79f06b7086b6518e8b5a2e80dfa90de1d601f05d1298c11658fcddd5869a"
     },
     "question/mcq-d79d36476fe3e232ef569c3b": {
       "change": "5b19763066670bdcd496a5e0974930aaadf8f509e7955ad023f4933249348e1d",
@@ -334526,8 +334610,8 @@
       "issue": "blocks-2412/mcq-538cb2dab0c6ea72540a81e9"
     },
     "question/mcq-632ba530eb4611e16d60adfe": {
-      "change": "cfb5412d2a0d735bf2737ed1865b1b2187b2a848799c5e5451bbcf323a2f9114",
-      "issue": "blocks-2412/mcq-632ba530eb4611e16d60adfe"
+      "issue": "leftovers-2412/mcq-632ba530eb4611e16d60adfe",
+      "change": "021e2946b0fc40a24ccdf5a4b34762d2e730b3959eb3897372b94cdb8cc3faf0"
     },
     "question/mcq-79f5aabcf9100a6621351cea": {
       "change": "914b5bc292e8d00c216a5805e52a2e332f1275b23324f361ceadbb91ffad286d",
@@ -336130,8 +336214,8 @@
       "issue": "blocks-2412/mcq-08dd12ad61563ba7bebbc2c6"
     },
     "question/mcq-0947b48e79a07efcdf863ce7": {
-      "change": "0d9301dbcb16dab2b40ab843065e6f7192dc979c332ed7e1c30ce0fc12b25889",
-      "issue": "blocks-2412/mcq-0947b48e79a07efcdf863ce7"
+      "issue": "leftovers-2412/mcq-0947b48e79a07efcdf863ce7",
+      "change": "6b2d2a0e2058ce0a9997ea4a15266d246ec633d4e33704ddb070a833ceeda933"
     },
     "question/mcq-094e0babd0a33aa268c74793": {
       "change": "ec37d0b93bf743ebfe15754f19e5e3fecab3c8082b50db6de01a45224fe1f352",
@@ -336366,8 +336450,8 @@
       "issue": "blocks-2412/mcq-21d2b9471778b510c79c6508"
     },
     "question/mcq-22da1112fdce24a1f0ac6396": {
-      "change": "d86dd3dca1db2f9e0659c2565a2106a6dc88fec1479d6c6c5bfc061bfe0aa222",
-      "issue": "blocks-2412/mcq-22da1112fdce24a1f0ac6396"
+      "issue": "leftovers-2412/mcq-22da1112fdce24a1f0ac6396",
+      "change": "cb400a2b9a40168d6f295cffe910cec171f3495edaa55ae40ab88069acf944d6"
     },
     "question/mcq-230d7cf391c892f537f3b7f5": {
       "change": "a009c89f6dbb2ba764b7101ae95b46bf08362477a74ad77e51854c6689f7d2e1",
@@ -336410,8 +336494,8 @@
       "issue": "blocks-2412/mcq-2a73c3f5ee1b2f6f7c77bd81"
     },
     "question/mcq-2b36ded5b79a9ea3486caefa": {
-      "change": "9b09d41010d9412b5de0d8b2c77d2e90443707e05c4189f8ba41e928ab84704a",
-      "issue": "blocks-2412/mcq-2b36ded5b79a9ea3486caefa"
+      "issue": "leftovers-2412/mcq-2b36ded5b79a9ea3486caefa",
+      "change": "7171093ea3970ee522e59d3cba7c95c26517fc562de18c8104cfb68cc725c373"
     },
     "flashcard/ch33-study-12": {
       "change": "5c4c38c810053bf369422e2e8b6f8a42ccab652ada7ff71cf433f658a060f1d6",
@@ -336514,8 +336598,8 @@
       "issue": "blocks-2412/mcq-3268a560461467cf9e81efa9"
     },
     "question/mcq-328ec4499bc9b0e5eada653c": {
-      "change": "894aee2ff5ce45f9e4378d0a82d66234f818a827b4fd76442aa1d46a83c10806",
-      "issue": "blocks-2412/mcq-328ec4499bc9b0e5eada653c"
+      "issue": "leftovers-2412/mcq-328ec4499bc9b0e5eada653c",
+      "change": "5eec0ddb92a969887665472b3dbccbf12977b7304020e3b5b21f11ed86dd706f"
     },
     "question/mcq-3392b5749ad68fa33976edee": {
       "change": "d34181f99b86fb0b1b35a42b9d3519556acfd9a726e7e0701df685d954acfbf1",
@@ -336530,8 +336614,8 @@
       "issue": "blocks-2412/mcq-343ec151726f3da5b6945773"
     },
     "question/mcq-34bc5211abaa9726e5cc969d": {
-      "change": "ec4b927c52149e3bc15a889f4353ebdc6df3537750ad026899887b78a639169d",
-      "issue": "blocks-2412/mcq-34bc5211abaa9726e5cc969d"
+      "issue": "leftovers-2412/mcq-34bc5211abaa9726e5cc969d",
+      "change": "50230e87b75099673954b1085ac471749c760d8b75a9f9c51a037840add3b838"
     },
     "question/mcq-34fda92cc9da0a949200ac61": {
       "change": "217056e9ef848af8988424a3478b17525e0f03f6b86c5fdbe1cb2e02a8ffad01",
@@ -336646,8 +336730,8 @@
       "issue": "blocks-2412/mcq-4b889e042763375fce9f63c3"
     },
     "question/mcq-4c662b89a75bb496e8590a81": {
-      "change": "74f0ff323a3d2a0334a5456f2ae80f007bbd0f1238087bc77bef507938687c7a",
-      "issue": "blocks-2412/mcq-4c662b89a75bb496e8590a81"
+      "issue": "leftovers-2412/mcq-4c662b89a75bb496e8590a81",
+      "change": "33496be0c4a11e90a71c05cfb955dc4d88389db4fa665eb01c7ee07cf1fb7e31"
     },
     "question/mcq-4cf4744ed294373ebf68c34b": {
       "change": "e63df06a71b022a110b13d439998d5815be2cf389ee157b4c8c59d0b0e0dd1f8",
@@ -336694,8 +336778,8 @@
       "issue": "blocks-2412/mcq-523aa521fc2265ac817fbc87"
     },
     "question/mcq-5245fce4d0e63cdf82c219df": {
-      "change": "ca2d21498c18575be32546f79a73db0bc5d0f044fcb67575e4d6f405c411d6fe",
-      "issue": "blocks-2412/mcq-5245fce4d0e63cdf82c219df"
+      "issue": "leftovers-2412/mcq-5245fce4d0e63cdf82c219df",
+      "change": "459700e48730ba86d09e172012c398e2e458cce9f1f549f316cea6d23f2d221d"
     },
     "question/mcq-5272b71dabe1b0a79fc27593": {
       "change": "f773298d71e2abb338c9cb7214fa092b597e13b3cc4950c22362908d9634a374",
@@ -337142,8 +337226,8 @@
       "issue": "blocks-2412/mcq-a981e88a5edc877d074b6959"
     },
     "question/mcq-a990b8a54534867f4e3736c3": {
-      "change": "7b73ed476332b0120c14c3b51953402061c7a1e9f02a650b259e00030f637857",
-      "issue": "blocks-2412/mcq-a990b8a54534867f4e3736c3"
+      "issue": "leftovers-2412/mcq-a990b8a54534867f4e3736c3",
+      "change": "f3cf218e510a9065bfe618a4b66f5192e6ff9dc82cef15c53a4c2f99516fe862"
     },
     "question/mcq-aa67bff91d6a0eadb39fcc35": {
       "change": "b515c4aad99e6254efcb779148e7dc3eb6f1520f54b3e14813376a1c531e8f5f",
@@ -337242,8 +337326,8 @@
       "issue": "blocks-2412/mcq-bd3b28a9b5f96e4bc21a21f8"
     },
     "question/mcq-be5bf5e10be4bec52716e6f2": {
-      "change": "ddfc39f4bce3753a5828ba94bd3bc0db12c93da6fb67871008814383d324021d",
-      "issue": "blocks-2412/mcq-be5bf5e10be4bec52716e6f2"
+      "issue": "leftovers-2412/mcq-be5bf5e10be4bec52716e6f2",
+      "change": "011d8a27e6d22171bef3fbb273bdc5ba0023fcd738ac6c996572afbc30144b93"
     },
     "question/mcq-beaedd798c4277b69f2a1f14": {
       "change": "aaa6f603fec1542db42e60c42bf4f81d996ef4b9bad9ef0e951b6b2f8f0b3fa6",
@@ -337414,8 +337498,8 @@
       "issue": "blocks-2412/mcq-ed74fba33940684848414e88"
     },
     "question/mcq-ee47ca0aec74abb3710792ac": {
-      "change": "9d4e828f7103861face3c65ca9c95e1e486626a830c0c272ac84c1d0c61bcb64",
-      "issue": "blocks-2412/mcq-ee47ca0aec74abb3710792ac"
+      "issue": "leftovers-2412/mcq-ee47ca0aec74abb3710792ac",
+      "change": "5674f311a0ffbf96888faa2657f18812b7a7a5b686bd5bf5b658f380bd9e3bd1"
     },
     "question/mcq-f0713090734a47c3aed3dcdb": {
       "change": "1c32aa0af7094177b2e208b3c7b7b1fecbd094ea40e3686d3dd17de0b786528c",
@@ -337430,8 +337514,8 @@
       "issue": "blocks-2412/mcq-f1ea82457d39d49c6b784082"
     },
     "question/mcq-f2cd0f318deb72ed8d76221f": {
-      "change": "a8fec0d3ee4f871319431c2527b6c9d8740196a653575f1f5ce2417054ed9fe1",
-      "issue": "blocks-2412/mcq-f2cd0f318deb72ed8d76221f"
+      "issue": "leftovers-2412/mcq-f2cd0f318deb72ed8d76221f",
+      "change": "fe16bfb3989887e618163737b00e94a0597cd0aa16c219eef37743fcdcca6074"
     },
     "question/mcq-f2fa2020050b1185cfdb8d59": {
       "change": "ed2fd4f59cf8e8f6435ddff21ab18605cdb743fe7e6082ceda53fa3941e8cc95",
@@ -337617,109 +337701,121 @@
       "change": "7f353e9af77919779f17aedd25ff57412fe6c4d0b53620e449204c79bdf27ff3",
       "issue": "Harrison-review-originals-2412"
     },
-    "flashcard/ch22-anticoagulant-initiation": {
-      "issue": "frailty-2412/source/ch22-anticoagulant-initiation",
-      "change": "3b6d10895efa763008c23becbedd16fbaeb03aac16d32aa9c7528b2253df230a"
-    },
-    "flashcard/ch22-antipsychotic-indication": {
-      "issue": "frailty-2412/source/ch22-antipsychotic-indication",
-      "change": "4800253e066497a01af78e79c96a303cab8d7230ce919ff95e19813d9abddf58"
-    },
-    "flashcard/ch22-clonazepam-review": {
-      "issue": "frailty-2412/source/ch22-clonazepam-review",
-      "change": "a286c1e6bdabd3afaf9562b2ca70e0f20ce8aa04241f6e606a55664ea4d7ffcd"
-    },
-    "flashcard/ch22-clonidine": {
-      "issue": "frailty-2412/source/ch22-clonidine",
-      "change": "976f74364a855acbd576f3aeec593de7e795c1882e52136cc11349428e1d0635"
-    },
-    "flashcard/ch22-ppi-maintenance": {
-      "issue": "frailty-2412/source/ch22-ppi-maintenance",
-      "change": "3490fde7366bc4a5d74da32f7cbbb093d6861ae2d8594c41652235bdc31a7a58"
-    },
-    "flashcard/ch34-implant": {
-      "issue": "frailty-2412/source/ch34-implant",
-      "change": "b9ec17501f907da6a24947d4c6395db5e9596dba0dfb63f40bcd2542fc830128"
-    },
-    "flashcard/ch37-sleep-and-low-testosterone": {
-      "issue": "frailty-2412/source/ch37-sleep-and-low-testosterone",
-      "change": "79161d0a853f3ede5802fa91ad0f764f35066fc55bbf944009214a00490396e0"
-    },
-    "flashcard/ch42-grip-and-vignettes": {
-      "issue": "frailty-2412/answer/ch42-grip-and-vignettes",
-      "change": "c66f38949f131e49659f5aaf08d81dcf8de1a243700123a21e946e428959cde9"
-    },
-    "flashcard/ch42-study-recall-1": {
-      "issue": "frailty-2412/answer/ch42-study-recall-1",
-      "change": "d32cb2096a3c7dde1c7f1deb217254db4a50a93901c7a4993c3e65306637fc5f"
-    },
-    "flashcard/ch42-study-recall-12": {
-      "issue": "frailty-2412/answer/ch42-study-recall-12",
-      "change": "19dafaab511f03dd406a7a1e15d6dcc4938d55b692a42e74b507d86aa4130063"
-    },
-    "flashcard/ch42-study-recall-13": {
-      "issue": "frailty-2412/answer/ch42-study-recall-13",
-      "change": "9b68fe9104d5afb09f3584474799c8eba1ae158955f879b332f4a29780d1ed5b"
-    },
-    "flashcard/ch42-study-recall-3": {
-      "issue": "frailty-2412/answer/ch42-study-recall-3",
-      "change": "4b10f2eb8473f5f81d1e38d231fcad4e911a3a7eab2cd6fe82f7076bd47b6294"
-    },
-    "flashcard/ch42-study-recall-4": {
-      "issue": "frailty-2412/answer/ch42-study-recall-4",
-      "change": "8b929733714751324951f6bd6211e98cb6cf96529377d85753e2d8828c3df5b0"
-    },
-    "flashcard/ch42-study-recall-5": {
-      "issue": "frailty-2412/answer/ch42-study-recall-5",
-      "change": "31c86e0df283a8bcff3a1871a98487ad7687f3f907b4e85b38d3f2b6bc1cb090"
-    },
-    "flashcard/ch42-study-recall-8": {
-      "issue": "frailty-2412/answer/ch42-study-recall-8",
-      "change": "3f67367a83b05bb51b5fbe24667436fca7b7245e8a6ef05567191eec3506fd29"
-    },
-    "flashcard/ch42-study-recall-9": {
-      "issue": "frailty-2412/answer/ch42-study-recall-9",
-      "change": "bfb48798df2ea90db78fb741c711ae8a7c445e2d34584d9826fd0f8b13df7b31"
-    },
-    "flashcard/ch59-anti-amyloid-outcome": {
-      "issue": "frailty-2412/source/ch59-anti-amyloid-outcome",
-      "change": "0b5e50640c5a83dd7a21e8f6c98fbbe65912f9220af7eb3a415ca6a461cf1115"
-    },
-    "flashcard/ch59-core-markers": {
-      "issue": "frailty-2412/source/ch59-core-markers",
-      "change": "e2e9714e5e713c7fbddbfbd5da666737d12410a6a3eb374e60e393e95c860b6d"
-    },
-    "flashcard/ch59-hearing-loss": {
-      "issue": "frailty-2412/source/ch59-hearing-loss",
-      "change": "39227b7e5e92f7877f13759fd91504198a33560cfab1c866a06d5a793167ac66"
-    },
-    "flashcard/ch59-presymptomatic": {
-      "issue": "frailty-2412/source/ch59-presymptomatic",
-      "change": "fef52d187565c2c64489d56d2e4dd60714b9f4188d534fd0a70cb0ab5e0a9092"
-    },
-    "question/mcq-13d828faa732e9c25ca91d66": {
-      "issue": "editions-2512/mcq-13d828faa732e9c25ca91d66",
-      "change": "7f19b705590366b2cbb28133c50ecd881c1c896b4de21356e196916fa89b369c"
+    "flashcard/ch99-study-recall-10": {
+      "issue": "editions-2512/flashcard-ch99-study-recall-10",
+      "change": "0188ca6473f172f4cc4d9b64c3527e1e4ebbf732fdef5236f53901ff9ef2bd7b"
     },
     "flashcard/ch99-study-recall-8": {
       "issue": "editions-2512/flashcard-ch99-study-recall-8",
       "change": "ab9d89aa5d390c1b184a6da5f085af8bc107b5baaaf29d0d627ac017e2c0e3da"
     },
+    "question/mcq-85b9fc66315558621cd7fe97": {
+      "issue": "leftovers-2412/mcq-85b9fc66315558621cd7fe97",
+      "change": "afff0c5d340677af6b010fc9cab0d4fc14431a72b291155c0ba59b35bdc9272c"
+    },
+    "question/mcq-cc7d94b5a8b9df97a06371d2": {
+      "issue": "leftovers-2412/mcq-cc7d94b5a8b9df97a06371d2",
+      "change": "fea2456ed75667a665b83e3092b3029fb4fdecf42ff20fab65b7caa1fa33a147"
+    },
+    "question/mcq-ef181ff7582c328aa21f57d9": {
+      "issue": "leftovers-2412/mcq-ef181ff7582c328aa21f57d9",
+      "change": "de224a18ededeb2e4d4d047dccaf3350f8b8fddedfa97717292f926c8b79009a"
+    },
+    "question/mcq-1abcc4ebf64ed717fd54218d": {
+      "issue": "editions-2512/mcq-1abcc4ebf64ed717fd54218d",
+      "change": "ce4b8da3b91cfc00cdb0274739118808c82e6f9cc62e56d8a751e93b6c584664"
+    },
+    "flashcard/ch22-anticoagulant-initiation": {
+      "issue": "frailty-2412/source/ch22-anticoagulant-initiation",
+      "change": "3b6d10895efa763008c23becbedd16fbaeb03aac16d32aa9c7528b2253df230a"
+    },
+    "flashcard/ch42-study-recall-8": {
+      "issue": "frailty-2412/answer/ch42-study-recall-8",
+      "change": "3f67367a83b05bb51b5fbe24667436fca7b7245e8a6ef05567191eec3506fd29"
+    },
+    "flashcard/ch42-study-recall-12": {
+      "issue": "frailty-2412/answer/ch42-study-recall-12",
+      "change": "19dafaab511f03dd406a7a1e15d6dcc4938d55b692a42e74b507d86aa4130063"
+    },
+    "flashcard/ch42-study-recall-4": {
+      "issue": "frailty-2412/answer/ch42-study-recall-4",
+      "change": "8b929733714751324951f6bd6211e98cb6cf96529377d85753e2d8828c3df5b0"
+    },
+    "flashcard/ch37-sleep-and-low-testosterone": {
+      "issue": "frailty-2412/source/ch37-sleep-and-low-testosterone",
+      "change": "79161d0a853f3ede5802fa91ad0f764f35066fc55bbf944009214a00490396e0"
+    },
+    "flashcard/ch59-hearing-loss": {
+      "issue": "frailty-2412/source/ch59-hearing-loss",
+      "change": "39227b7e5e92f7877f13759fd91504198a33560cfab1c866a06d5a793167ac66"
+    },
+    "flashcard/ch22-clonazepam-review": {
+      "issue": "frailty-2412/source/ch22-clonazepam-review",
+      "change": "a286c1e6bdabd3afaf9562b2ca70e0f20ce8aa04241f6e606a55664ea4d7ffcd"
+    },
+    "flashcard/ch59-core-markers": {
+      "issue": "frailty-2412/source/ch59-core-markers",
+      "change": "e2e9714e5e713c7fbddbfbd5da666737d12410a6a3eb374e60e393e95c860b6d"
+    },
     "question/mcq-a1f376789d37eb20fc32fd84": {
       "issue": "editions-2512/mcq-a1f376789d37eb20fc32fd84",
       "change": "f06b65ac88dea03f232f13a681476a44e5970d084d35986af25e53f1d10bfa85"
+    },
+    "flashcard/ch42-grip-and-vignettes": {
+      "issue": "frailty-2412/answer/ch42-grip-and-vignettes",
+      "change": "c66f38949f131e49659f5aaf08d81dcf8de1a243700123a21e946e428959cde9"
+    },
+    "flashcard/ch34-implant": {
+      "issue": "frailty-2412/source/ch34-implant",
+      "change": "b9ec17501f907da6a24947d4c6395db5e9596dba0dfb63f40bcd2542fc830128"
+    },
+    "flashcard/ch42-study-recall-9": {
+      "issue": "frailty-2412/answer/ch42-study-recall-9",
+      "change": "bfb48798df2ea90db78fb741c711ae8a7c445e2d34584d9826fd0f8b13df7b31"
+    },
+    "flashcard/ch22-clonidine": {
+      "issue": "frailty-2412/source/ch22-clonidine",
+      "change": "976f74364a855acbd576f3aeec593de7e795c1882e52136cc11349428e1d0635"
+    },
+    "flashcard/ch59-presymptomatic": {
+      "issue": "frailty-2412/source/ch59-presymptomatic",
+      "change": "fef52d187565c2c64489d56d2e4dd60714b9f4188d534fd0a70cb0ab5e0a9092"
+    },
+    "flashcard/ch42-study-recall-1": {
+      "issue": "frailty-2412/answer/ch42-study-recall-1",
+      "change": "d32cb2096a3c7dde1c7f1deb217254db4a50a93901c7a4993c3e65306637fc5f"
+    },
+    "flashcard/ch22-ppi-maintenance": {
+      "issue": "frailty-2412/source/ch22-ppi-maintenance",
+      "change": "3490fde7366bc4a5d74da32f7cbbb093d6861ae2d8594c41652235bdc31a7a58"
+    },
+    "flashcard/ch42-study-recall-13": {
+      "issue": "frailty-2412/answer/ch42-study-recall-13",
+      "change": "9b68fe9104d5afb09f3584474799c8eba1ae158955f879b332f4a29780d1ed5b"
     },
     "question/mcq-e33ffc3e432dd6346cad44c5": {
       "issue": "editions-2512/mcq-e33ffc3e432dd6346cad44c5",
       "change": "b3232b67aecd9ee032f210a18fff218fa919af6e0db19eb10d268de16b64a23a"
     },
-    "flashcard/ch99-study-recall-10": {
-      "issue": "editions-2512/flashcard-ch99-study-recall-10",
-      "change": "0188ca6473f172f4cc4d9b64c3527e1e4ebbf732fdef5236f53901ff9ef2bd7b"
+    "flashcard/ch42-study-recall-3": {
+      "issue": "frailty-2412/answer/ch42-study-recall-3",
+      "change": "4b10f2eb8473f5f81d1e38d231fcad4e911a3a7eab2cd6fe82f7076bd47b6294"
     },
-    "question/mcq-1abcc4ebf64ed717fd54218d": {
-      "issue": "editions-2512/mcq-1abcc4ebf64ed717fd54218d",
-      "change": "ce4b8da3b91cfc00cdb0274739118808c82e6f9cc62e56d8a751e93b6c584664"
+    "question/mcq-13d828faa732e9c25ca91d66": {
+      "issue": "editions-2512/mcq-13d828faa732e9c25ca91d66",
+      "change": "7f19b705590366b2cbb28133c50ecd881c1c896b4de21356e196916fa89b369c"
+    },
+    "flashcard/ch42-study-recall-5": {
+      "issue": "frailty-2412/answer/ch42-study-recall-5",
+      "change": "31c86e0df283a8bcff3a1871a98487ad7687f3f907b4e85b38d3f2b6bc1cb090"
+    },
+    "flashcard/ch22-antipsychotic-indication": {
+      "issue": "frailty-2412/source/ch22-antipsychotic-indication",
+      "change": "4800253e066497a01af78e79c96a303cab8d7230ce919ff95e19813d9abddf58"
+    },
+    "flashcard/ch59-anti-amyloid-outcome": {
+      "issue": "frailty-2412/source/ch59-anti-amyloid-outcome",
+      "change": "0b5e50640c5a83dd7a21e8f6c98fbbe65912f9220af7eb3a415ca6a461cf1115"
     }
   }
 }

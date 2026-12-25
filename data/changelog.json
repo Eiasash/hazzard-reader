@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1000",
+      "date": "2026-12-25",
+      "changes": [
+        "Elder mistreatment, hypertensive encephalopathy and metastatic prostate cancer have clearer explanations of current practice.",
+        "Prevention and colorectal cancer now use the same Israeli screening ages. Find related questions under Delirium, Coagulation disorders and Osteoporosis."
+      ]
+    },
+    {
       "version": "v999",
       "date": "2026-12-25",
       "changes": [

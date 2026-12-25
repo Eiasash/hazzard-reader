@@ -85,9 +85,9 @@ yes: Reasonable to discontinue routine screening, reserve workup for symptoms (p
 no: Individualize screening modality, note sigmoidoscopy misses proximal tumors more common in older adults (p. 1439)
 ```
 
-> Current practice (not the book): Israel’s national screening program offers average-risk adults annual fecal immunochemical testing (FIT) at ages 50–74. A positive test requires colonoscopy.
+> Current practice (not the book): Israel’s Ministry of Health recommends annual fecal occult blood testing for average-risk adults aged 50–75. A positive test requires colonoscopy.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a>; Harrison 22e p. 653</p>
+<p class="section-sources">Sources: <a href="?chapter=92#p1437">Hazzard p. 1437</a>, <a href="?chapter=92#p1439">pp. 1439–1440</a>; Harrison 22e p. 653; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Israel Ministry of Health, periodic checkups, 23.09.2026</a></p>
 
 ## Colorectal cancer: resection and adjuvant therapy
 
@@ -303,7 +303,7 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | 6% / 45% | Pancreatic resection mortality (6%) and major complications (45%) in one selected >70 series | 2023 |
 | 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
 | 5–10 years | Adenoma-to-carcinoma lag; consider stopping CRC screening if life expectancy shorter. USPSTF suggests individualizing at ages 76–85 and stopping at ≥86 years | — |
-| 50–74 years | Average-risk annual fecal immunochemical test (FIT) screening range in Israel; colonoscopy if positive | — |
+| 50–75 years | Annual fecal occult blood testing for adults at average risk in Israel, with colonoscopy if positive | — |
 | ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
 | 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
 | ≥65 years | Women receiving anal chemoradiation can face threefold pelvic fracture risk | — |
