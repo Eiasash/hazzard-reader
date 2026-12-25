@@ -153,8 +153,8 @@ def steps(page, url):
         page.wait_for_timeout(250)
 
     yield ('Start on Home',
-           'Tap How to use this site on Home to reopen this guide. What’s new shows the latest changes. Tap Resume to pick up where you left off, or choose an earlier chapter under Recently read.',
-           558, [control('#homeGuide')])
+           'Tap Quick 4 for up to four questions from Today. Tap it again to continue an unfinished round. At the score, choose Four more if questions remain or Done to return Home. Resume opens your last chapter. Recently read lists earlier chapters. How to use this site reopens this guide, and What’s new shows recent changes.',
+           558, [control('#homeQuick'), control('#homeGuide')])
 
     go('?practice=1')
     page.locator('#openStatistics').wait_for()

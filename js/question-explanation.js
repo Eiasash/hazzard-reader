@@ -331,8 +331,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }).join('');
   }
   function stemHTML(q){
+    if(q.he)q=HazzardMCQ.displayQuestion(q);
     if(q.reviewLayout)return reviewHTML(q,q.q,q.reviewLayout.stem);
-    const table=q.labTable;
+    const table=q.inHebrew?null:q.labTable;
     const stem=text=>{
       if(!text.includes('•'))return rich(text,{stem:true});
       const [intro,...points]=text.split('•');
@@ -956,7 +957,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const owner=section.closest('.mcq-question,.mcq-page');
     const pickedRow=owner?.querySelector('.mcq-options .mcq-option.wrong');
     const picked=pickedRow?Number(pickedRow.dataset.option??pickedRow.dataset.choice):null;
-    for(const option of body.querySelectorAll('.mcq-option-explanation')){
+    const blocks=[...body.querySelectorAll('.mcq-option-explanation')];
+    for(const option of blocks){
       const index=Number(option.dataset.optionIndex),right=accepted.includes(index);
       option.classList.toggle('correct',right);option.classList.toggle('wrong',!right);
       option.classList.toggle('picked',!right&&index===picked);
@@ -964,6 +966,17 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       option.setAttribute('aria-label',he?'תשובה '+letter+(right?' נכונה':' שגויה'):'Option '+letter+(right?', correct':', incorrect'));
       const icon=option.querySelector('.mcq-explanation-icon');
       if(icon)icon.textContent=right?'✓':'✗';
+    }
+    // Move only complete, separate choice blocks. The question's displayed
+    // letters and the source indexes used by saved marks stay on their nodes.
+    if(picked!==null&&!accepted.includes(picked)&&!q.reviewLayout&&q.source!=='harrison-rq'&&blocks.length===order.length){
+      const byIndex=new Map(blocks.map(block=>[Number(block.dataset.optionIndex),block]));
+      if(byIndex.has(picked)&&order.every(i=>byIndex.has(i))){
+        const first=document.createTextNode('');
+        blocks[0].before(first);
+        for(const i of [picked,...order.filter(i=>accepted.includes(i))])first.before(byIndex.get(i));
+        first.remove();
+      }
     }
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
@@ -996,6 +1009,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
   }
   function explanationHTML(q,order=optionOrder(q)){
+    if(q.he)q=HazzardMCQ.displayQuestion(q);
     if(q.reviewLayout)return reviewHTML(q,q.explanation,q.reviewLayout.explanation,true);
     const box=document.createElement('div');
     const lines=explanationLines(q,order),acceptedOptions=q.accepted||[q.c],script=questionScript(q);

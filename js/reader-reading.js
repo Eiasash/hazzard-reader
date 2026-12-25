@@ -602,7 +602,7 @@ function showMark(kind,id,mark){
   activeMark={kind,id,mark};editor.hidden=false;host.scrollIntentUntil=0;syncMarkingUI();
   // Phone Back closes the highlight menu first (Chrome's CloseWatcher; without it Back leaves the page as before).
   if(window.CloseWatcher&&!markBar._watcher&&!markBar.hidden){markBar._watcher=new CloseWatcher();markBar._watcher.onclose=()=>{markBar._watcher=null;dismissMarkBar(true);};}
-  const root=kind==='answer'?document.querySelector('.mcq-explanation'):host.copy;
+  const root=kind==='answer'?document.querySelector('.mcq-question[data-mark-prompt],.mcq-explanation'):host.copy;
   const placed=root?.querySelector('[data-mark-key="'+CSS.escape(id)+'"][data-point]')?.dataset.point;
   const pointLabel=mark.number?'Remove number '+(placed||mark.number):'Add number';
   $('#pointChip').setAttribute('aria-label',pointLabel);$('#pointChip').title=pointLabel;
@@ -795,7 +795,7 @@ noteField.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();noteField.hidde
 $('#markDelete').onclick=()=>modifyMark(null);
 function caretWord(x,y){
   const c=document.caretPositionFromPoint?.(x,y),f=!c&&document.caretRangeFromPoint?.(x,y),n=c?.offsetNode||f?.startContainer;
-  if(n?.nodeType!==3||!HazzardChapterContent.isProseNode(n)||n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button,a.pg,a[data-standalone-link],'+FOLD_HEADER)||!n.length)return null;
+  if(n?.nodeType!==3||!HazzardChapterContent.isProseNode(n)||!markableChoice(n.parentElement)&&n.parentElement.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"]),button,a.pg,a[data-standalone-link],'+FOLD_HEADER)||!n.length)return null;
   let at=Math.min(c?.offset??f.startOffset,n.length-1),end=at;
   const word=ch=>ch&&/[\p{L}\p{M}\p{N}’'-]/u.test(ch);
   while(at>0&&word(n.data[at-1]))at--;while(end<n.length&&word(n.data[end]))end++;
@@ -849,7 +849,7 @@ stopStroke=bindReaderInput({
   },
   begin(event){
     const root=event.target.closest(readingText);
-    if(!root||panel.open||host.currentView!=='reader'||event.target.closest('button,input,textarea,select,'+FOLD_HEADER+',img,svg,a.pg,a[data-standalone-link],[data-reader-metadata]:not([data-reader-metadata="point-label"]):not([data-reader-metadata="cram-panel"])'))return;
+    if(!root||panel.open||host.currentView!=='reader'||!markableChoice(event.target)&&event.target.closest('button,input,textarea,select,'+FOLD_HEADER+',img,svg,a.pg,a[data-standalone-link],[data-reader-metadata]:not([data-reader-metadata="point-label"]):not([data-reader-metadata="cram-panel"])'))return;
     const word=caretWord(event.clientX,event.clientY),book=root===host.copy;
     const marked='[data-range],[data-answer-highlight],[data-marked]';
     let hit=event.target.closest(marked)||word?.startContainer.parentElement.closest(marked);
