@@ -443,7 +443,7 @@ if(reader.unplacedRanges.length||reader.highlightHistory.length){
   }
   updateStorageNotice();
 }
-installTableViewer();
+await installTableViewer();
 if(reader.copy.querySelector('[data-point]'))syncPointBadges(reader.copy);
 }
 function revealKeptPassage(card){

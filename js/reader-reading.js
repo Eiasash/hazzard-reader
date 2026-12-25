@@ -345,7 +345,7 @@ async function landOnPassage(node){
   // A link to a specific row has priority over the table's title.
   const row=node.closest('tr');
   const figure=node.closest('.reading-table-frame')||node.closest('figure');
-  const source=row||figure?.querySelector('details.reading-table > summary')||
+  const source=row||figure?.querySelector('.reading-table-title')||
     (node.matches('img,svg')&&figure?figure:node);
   const range=document.createRange();
   range.selectNodeContents(source);
@@ -956,7 +956,7 @@ const examFolds='.read-inline-question,.read-exam-key-reveal,.read-exam-source';
 function markDefaultDisclosures(root=host.copy){
   if(!root)return;
   for(const d of root.querySelectorAll('details')){
-    if(root===host.copy&&host.readingPage)setReadingFold(d,d.matches('.reading-table')?d.open:!d.matches('.reading-guide,.study-self-check,'+examFolds));
+    if(root===host.copy&&host.readingPage)setReadingFold(d,!d.matches('.chapter-sources,.chapter-misprints,[data-reading-extra=hams],.reading-guide,.study-self-check,'+examFolds));
     if(d.open)d.dataset.defaultOpen='1';
     else delete d.dataset.defaultOpen;
   }
@@ -1013,11 +1013,10 @@ function restoreOpenDisclosures(root=host.copy,openList=null,closedList=null){
        const open=d.dataset.defaultOpen==='1'?!(k&&wantedClosed.has(k)):combinedOpen.has(d)||Boolean(k&&wantedOpen.has(k));
        setReadingFold(d,open);
     }
-    if(root===host.copy)host.media?.fitReadingTables();
   }finally{host.restoringDisclosures=false;}
 }
 
-const placeRows='.memory-hook>summary,.memory-hook-body li,.memory-hook-body p,.chapter-sources>div,.reading-table>summary';
+const placeRows='.memory-hook>.hook-heading,.memory-hook-body li,.memory-hook-body p,.chapter-sources>div,.reading-table-title';
 const placeSnippet=u=>highlightText(u).slice(0,100);
 function renderedPlace(snippet){
   let match=null;
@@ -1026,7 +1025,7 @@ function renderedPlace(snippet){
     const u={id:null,text:row.textContent,parts:[row]};
     if(placeSnippet(u)!==snippet){
       // Earlier table bars placed the three text nodes directly together.
-      if(!row.matches('.reading-table>summary'))continue;
+      if(!row.matches('.reading-table-title'))continue;
       const previous=[...row.querySelectorAll('.reading-table-kind,.reading-table-count,.reading-table-subject')].map(el=>el.textContent).join('');
       if(placeSnippet({text:previous})!==snippet)continue;
     }
@@ -1198,6 +1197,7 @@ function goToPlace(p,exact=false){
   host.landingUntil=performance.now()+500;setHeaderHidden(exact&&p.topBarHidden===true);
   if(el?.closest('h1')){scrollReadingTo(0);host.landedScrollTop=0;return;}
   // A saved table heading is outside the folded content. Keep its own fold.
+  window.HazzardTables?.revealRow(el);
   if(el?.closest('.read-inline-question,.study-answer')){
     const shown=HazzardStudyPage.reveal(el);
     if(shown!==el){revealReading(shown,{block:'center'});return;}
@@ -1552,6 +1552,8 @@ async function loadArticle(id,force,isCurrent,superseded){
      const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(host.cid));
          if(chEntry)HazzardChapterContent.presentChapter(host.copy,host.cid,chEntry.title,{hamsNotes:chEntry.hamsNotes===true});
          HazzardReading.finishSources(host.copy,host.cid,chEntry?.title);
+         await HazzardReading.compose(host.copy,host.cid);
+         if(stale())return;
         disableTextDrag(host.copy);
        }else if(id==='drugs'){await HazzardLoadScript('js/drug-index.js');if(stale())return;await HazzardDrugs.mount(host.copy);if(stale())return;}
     }

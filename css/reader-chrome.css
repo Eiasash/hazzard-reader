@@ -156,9 +156,6 @@ body #reader #copy[data-chapter-id^=law] blockquote>p+p {margin-block-start:.5em
 body #reader #copy[data-chapter-id^=law] :is(ul,ol) {padding-inline-start:1.4em}
 body #reader #copy[data-chapter-id^=law] li {margin-block:.25em;text-align:start}
 body #reader #copy[data-chapter-id^=law] .law-source-directory li {margin:0;padding-block:3px}
-body #reader #copy #study-key-numbers>summary {margin:0}
-body #reader #copy #study-key-numbers>summary h2 {margin:0}
-body #reader #copy #study-key-numbers>div:first-of-type {margin-block:0;padding-block:0}
 body #reader #copy #study-key-numbers .reading-past-list {display:none!important}
 
 /* The end of a chapter: Next chapter and Mark as read. */

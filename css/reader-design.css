@@ -236,7 +236,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
    Back gesture on touchscreens, including right-to-left paragraphs. */
 @media (pointer:coarse) {
   #reader.page:has(#copy.reading-copy:not(.drug-index)) {
-    --app-gutter:max(var(--reading-gutter,24px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
+    --app-gutter:max(var(--reading-gutter,18px),env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));
   }
 }
 

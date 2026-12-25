@@ -1070,7 +1070,8 @@ function markReadingLanding(){
    if(!saved||saved.chapter!==cid||!Number.isSafeInteger(saved.offset)||saved.offset<0||!Number.isFinite(saved.y)||readerScroll.inert||mcq?.active||panel.open)return false;
    const parts=unitMap.get(saved.unit)?.parts||[],part=parts[saved.part]||parts[0];
   if(!part?.isConnected||part.textContent.slice(Math.max(0,saved.offset-16),saved.offset+16)!==saved.text)return false;
-   const fold=part.closest('details.reading-table,details.reading-guide');
+   window.HazzardTables?.revealRow(part);
+   const fold=part.closest('details.reading-guide');
    if(fold&&!HazzardRevisionFocus.hides(fold))readingTools.setReadingFold(fold,true);
    if(!part.getClientRects().length)return false;
   const walk=document.createTreeWalker(part,NodeFilter.SHOW_TEXT);let offset=saved.offset,node;
@@ -2777,7 +2778,6 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
        readingTools.openingBookTail(copy,routeChapter):null;
      if(!questions){
        delete readerScroll.dataset.pendingLayout;
-       if(readingPage)media?.fitReadingTables();
      }
      if(tail){
        await readingTools.appendBookTail(tail,isCurrent);

@@ -47,6 +47,10 @@ window.HazzardStudyPage = (() => {
   function reveal(target) {
     const raw = target instanceof Range ? target.startContainer : target;
     const el = raw?.nodeType === Node.TEXT_NODE ? raw.parentElement : raw;
+    window.HazzardTables?.revealRow(el);
+    const extra=el?.closest?.('[hidden]');
+    if(extra?._noteButton){extra._noteButton.click();return extra._noteButton;}
+    if(extra?._pairedControl)return extra._pairedControl;
     const answer=el?.closest?.('.study-answer[hidden]');
     if(answer)answer.previousElementSibling.click();
     const references=el?.closest?.('details.read-references,details.read-editorial-notes');
@@ -406,22 +410,49 @@ window.HazzardStudyPage = (() => {
       if (tipEl) tipEl.hidden = true;
       if (activeAbbr) { activeAbbr.removeAttribute('aria-describedby'); activeAbbr = null; }
     }
+    function readingPanel(target,pinned){
+      ensureAbbrListeners();
+      if(!tipEl){
+        tipEl=document.createElement('div');tipEl.id='abbrTip';
+        tipEl.dataset.readerMetadata='abbr-tip';
+      }
+      const host=target.closest('#tableViewer .table-scroll')||document.body;
+      if(tipEl.parentElement!==host)host.append(tipEl);
+      if(activeAbbr)activeAbbr.removeAttribute('aria-describedby');
+      activeAbbr=target;tipPinned=pinned;
+      target.setAttribute('aria-describedby','abbrTip');
+      tipEl.replaceChildren();tipEl.hidden=false;tipEl.scrollTop=0;
+    }
+    function showReadingNote(target,nodes){
+      readingPanel(target,true);
+      const title=target.getAttribute('aria-label')||target.textContent;
+      tipEl.setAttribute('role','dialog');tipEl.setAttribute('aria-label',title);
+      const header=document.createElement('header'),dismiss=document.createElement('button');
+      dismiss.type='button';dismiss.textContent='×';dismiss.setAttribute('aria-label','Close');
+      dismiss.onclick=()=>{hideAbbrTip();target.focus({preventScroll:true});};
+      header.append(title,dismiss);tipEl.append(header);
+      for(const source of nodes){
+        const copy=document.createElement('div');copy.dir=source.dir||'auto';
+        for(const child of source.childNodes){
+          if(child.matches?.('summary,.reading-section-footer'))continue;
+          copy.append(child.cloneNode(true));
+        }
+        for(const el of copy.querySelectorAll('[id],[data-unit],[data-mark-key]')){
+          el.removeAttribute('id');el.removeAttribute('data-unit');el.removeAttribute('data-mark-key');
+        }
+        for(const line of copy.querySelectorAll('p,li,em')){
+          const last=line.lastChild;
+          if(last?.nodeType===3)last.data=last.data.replace(/\.{2}$/,'.');
+        }
+        tipEl.append(copy);
+      }
+      dismiss.focus({preventScroll:true});
+    }
     function showAbbrTip(target, pinned = true) {
       const expansion = target?.dataset?.abbr;
       if (!expansion) return;
       if (pinned && activeAbbr === target && tipEl && !tipEl.hidden && tipPinned) { hideAbbrTip(); return; }
-      if (!tipEl) {
-        tipEl = document.createElement('div');
-        tipEl.id = 'abbrTip';
-        tipEl.dataset.readerMetadata = 'abbr-tip';
-        tipEl.hidden = true;
-      }
-      const host=target.closest('#tableViewer .table-scroll')||document.body;
-      if(tipEl.parentElement!==host)host.append(tipEl);
-      if (activeAbbr) activeAbbr.removeAttribute('aria-describedby');
-      activeAbbr = target;
-      tipPinned = pinned;
-      target.setAttribute('aria-describedby', 'abbrTip');
+      readingPanel(target,pinned);
       tipEl.replaceChildren(document.createTextNode(target.textContent + ' — ' + expansion));
       const href = target.tagName === 'A' ? target.getAttribute('href') : '';
       tipEl.setAttribute('role', href ? 'dialog' : 'tooltip');
@@ -455,21 +486,7 @@ window.HazzardStudyPage = (() => {
         });
         tipEl.append(' ', jump);
       }
-      tipEl.hidden = false;
-      tipEl.style.left = '8px';
-      tipEl.style.top = '8px';
-      const rect = target.getBoundingClientRect(), tipRect = tipEl.getBoundingClientRect();
-      const vv = window.visualViewport;
-      const vvLeft = vv?.offsetLeft || 0, vvTop = vv?.offsetTop || 0;
-      const vw = vv?.width || window.innerWidth, vh = vv?.height || window.innerHeight;
-      const headerBottom = Math.max(vvTop + 8, (document.getElementById('chapterHeader')?.getBoundingClientRect().bottom || 48) + 6);
-      const bottomSlotH = document.getElementById('bottomSlot')?.offsetHeight || 52;
-      const maxTop = Math.max(headerBottom, vvTop + vh - bottomSlotH - tipRect.height - 8);
-      const left = Math.max(vvLeft + 8, Math.min(vvLeft + vw - tipRect.width - 8, rect.left + rect.width / 2 - tipRect.width / 2));
-      const preferAbove = rect.top - tipRect.height - 6 >= headerBottom;
-      const top = preferAbove ? rect.top - tipRect.height - 6 : Math.min(maxTop, rect.bottom + 6);
-      tipEl.style.left = Math.round(left) + 'px';
-      tipEl.style.top = Math.round(Math.max(headerBottom, top)) + 'px';
+
     }
     const ABBR_SEL = ':is(abbr,a).study-abbr';
     const isMarkedAbbr = el => !el || !!el.closest('[data-marked],a:not(.study-abbr),button,summary:not(.reading-table-title)') || !!el.querySelector('[data-marked]');
@@ -515,7 +532,7 @@ window.HazzardStudyPage = (() => {
           if(tipEl&&!tipEl.hidden)tipEl.querySelector('.abbr-tip-jump')?.focus({preventScroll:true});
         }
       }, true);
-      document.addEventListener('scroll', hideAbbrTip, {capture: true, passive: true});
+      document.addEventListener('scroll', event=>{if(event.target!==tipEl)hideAbbrTip();}, {capture: true, passive: true});
       window.addEventListener('resize', hideAbbrTip, {passive: true});
     }
     async function decorateAbbreviations(root, chapter, options = {}) {
@@ -947,7 +964,7 @@ window.HazzardStudyPage = (() => {
       const wrap=(el,wide)=>{
         if(!el)return null;
         if(el.matches('.reading-asked')){
-          const title=el.closest('.reading-table-frame')?.querySelector('details.reading-table > summary');
+          const title=el.closest('.reading-table-frame')?.querySelector('.reading-table-title');
           if(title)return title;
           // Harrison places its Asked link after the section it teaches.
           // Start at that section, not at the link below its last paragraph.
@@ -1035,5 +1052,5 @@ window.HazzardStudyPage = (() => {
         (el.getBoundingClientRect().height>0||el.closest('details:not([open])'));
       return found.find(el=>here(el)&&shown(el))||null;
     }
-    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, linkifyCitations, chapterForPage, findStudyTarget};
+    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, showReadingNote, linkifyCitations, chapterForPage, findStudyTarget};
   })();

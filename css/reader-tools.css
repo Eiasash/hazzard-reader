@@ -405,7 +405,20 @@ body:has(#panel[open])>.reader-selection-hint,body>.reader-selection-hint[hidden
 #copy .hams-notes-link a {color:var(--accent)}
 :is(abbr,a).study-abbr {color:inherit;text-decoration:none!important;cursor:pointer;-webkit-touch-callout:none;-webkit-user-drag:none}
 body.marking :is(abbr,a).study-abbr {cursor:inherit}
-#abbrTip:not([hidden]) {position:fixed;z-index:95;max-inline-size:min(320px,calc(100vw - 16px));padding:6px 10px;border:1px solid var(--accent);border-radius:8px;background:var(--surface);color:var(--ink);font:400 var(--type-label)/1.35 var(--ui);box-shadow:0 3px 12px rgb(0 0 0 / .22);overflow-wrap:break-word}
+#abbrTip:not([hidden]) {
+  position:fixed;z-index:95;inset:auto 0 var(--sheet-floor);margin:auto;
+  width:min(100%,520px);max-height:min(55dvh,480px);box-sizing:border-box;overflow:auto;
+  overscroll-behavior:contain;padding:10px 18px 14px;border:1px solid var(--rule);border-radius:12px 12px 0 0;
+  background:var(--surface);color:var(--ink);font:400 var(--type-body)/1.45 var(--ui);box-shadow:0 -3px 14px #0002;
+  overflow-wrap:anywhere;
+}
+#abbrTip header {position:sticky;top:-10px;display:flex;align-items:center;justify-content:space-between;
+  font-weight:700;color:var(--accent);background:var(--surface)}
+#abbrTip header button {min-width:44px;min-height:44px;color:inherit;background:none;border:0;font-size:22px}
+#abbrTip :is(p,ol,ul) {margin-block:5px}
+#abbrTip :is(.study-abbr,a:not(.abbr-tip-jump)) {min-block-size:0!important;display:inline!important;line-height:inherit}
+#abbrTip .reading-source-former {display:none!important}
+#abbrTip :is(ol,ul) {padding-inline-start:1.5em}
 #abbrTip .abbr-tip-jump {color:var(--accent);font-weight:600;text-decoration:underline;white-space:nowrap;margin-inline-start:4px}
 @media (min-width:900px) and (hover:hover) and (pointer:fine) {
   #copy .hams-notes-link a {align-items:center;min-block-size:32px}

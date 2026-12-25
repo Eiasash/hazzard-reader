@@ -258,6 +258,21 @@ body :is(#markBar,#mcqViewport,#tableViewer,#imageZoom) .action-bar:not([hidden]
 body :is(#tableViewer,#imageZoom) .table-zoom-controls.action-bar:not([hidden]) {gap:2px}
 body :is(#imageZoom,#tableViewer) .action-bar>button:is(.zoom-in,.zoom-out,[data-zoom]) {font-size:1.1em}
 body #tableViewer .table-toolbar.action-bar {gap:3px}
+body #imageZoom[open] {z-index:25}
+body :is(#tableViewer>header,#imageZoom .zoom-bar) {
+  --accent:#d9eeff;--ink:white;--muted:#dbedfa;--primary-blue:#e1eef6;--primary-text:#0b3f60;
+  --sheet-edge:#a3c5df;--accent-soft:#276288;
+  color:white;background:var(--frame);
+  & .table-scroll-cue {color:#e0f2ff}
+}
+body #tableViewer[data-layout=grid] table.visual-grid {
+  & .row-name {width:31%;min-inline-size:8.6em!important}
+  & .row-name,& .row-name :where(*) {overflow-wrap:normal!important;hyphens:auto}
+  & :is(td,th) {min-inline-size:6.5em!important;overflow-wrap:break-word!important}
+  &[data-columns="2"] .row-name {width:36%}
+}
+body #imageZoom .zoom-bar.action-bar {background:var(--frame);color:white}
+body #imageZoom .zoom-title {color:white}
 #markBar .mark-more {margin-block-start:2px;border-top:1px solid var(--sheet-edge)}
 #markBar #inkStyle {display:flex;align-items:center;justify-content:center;gap:1px}
 #markBar #inkStyle button[data-ink=green] svg {width:16px;height:16px}
