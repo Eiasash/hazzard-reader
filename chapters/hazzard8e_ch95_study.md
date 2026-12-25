@@ -90,7 +90,7 @@ Supportive care uses red-cell transfusions, platelet transfusions, and prompt an
 | Ringed sideroblasts failing ESAs | Luspatercept-aamt | Subcutaneous Smad2/3 fusion protein; reduces transfusion needs |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
 | Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care; causes myelosuppression and thrombosis; adjust even for mild renal impairment |
-| Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival (even >75 years); myelosuppression worsens initially; assess after ≥4 cycles; trials treated all patients >6 months and responders >12 months |
+| Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75. Myelosuppression often worsens at first. Assess the response after at least 4 cycles. Most trials treated all patients for more than 6 months, and responders for more than 12 months. |
 | Selected fit adults (60–75 years) | Allogeneic hematopoietic stem cell transplantation (HSCT) | Sole curative therapy using reduced-intensity conditioning (RIC); minimal data above age 75 |
 
 **Azacitidine** is the hypomethylating agent with proven survival benefit. Compared with placebo or supportive care, it improves overall survival, quality of life, and time to AML progression. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. Allogeneic transplantation remains limited by high morbidity and mortality.
@@ -176,7 +176,7 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 
 | CML phase | Diagnostic criteria | Clinical notes |
 |---|---|---|
-| Chronic phase | <10% blasts | ~85% at presentation; often asymptomatic or splenomegaly |
+| Chronic phase | Under 10% blasts. | About 85% at presentation. Often asymptomatic, or with splenomegaly. |
 | Accelerated phase | 10%–19% blasts, ≥20% basophils, platelets <100,000/µL or >1,000,000/µL, clonal evolution, or progressive leukocytosis/splenomegaly | Thrombocytopenia <100,000/µL counts only if unrelated to therapy; thrombocytosis >1,000,000/µL only if unresponsive to therapy |
 | Blast phase | ≥20% blasts or extramedullary blast proliferation | 85% myeloid, 15% lymphoid |
 
@@ -280,7 +280,7 @@ Predisposing infectious and immune factors increase NHL risk. Key triggers inclu
 | Mucosa-associated lymphoid tissue (MALT) | `t(11;18)(q21;q21)` | *API2* / *MALT1*; *BCL10/IGH* is `t(1;14)` |
 | Anaplastic large-cell lymphoma | `t(2;5)(p23;q35)` | *NPM1* / *ALK* |
 | Lymphoplasmacytoid lymphoma | `t(9;14)(p13;q32)` | *PAX5* / *IGH*. Waldenström macroglobulinemia is defined by *MYD88* L265P in >90% (Harrison) |
-| Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC* (~10% of cases; high CNS risk; one-third double expressers) |
+| Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC*. About 10% of DLBCL patients have it, with a higher central nervous system (CNS) risk. A larger group, about a third, may be double expressers. |
 
 ### Staging, prognostic indices, and geriatric assessment
 
@@ -367,10 +367,10 @@ Serum immunofixation (SIFE) confirms protein clonality and immunoglobulin class.
 
 | Disorder | M-protein and marrow criteria | End-organ status and progression |
 |---|---|---|
-| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein <30 g/L and <10% clonal marrow plasma cells | No CRAB damage (hypercalcemia, renal insufficiency, anemia, bone lesions) or amyloidosis; ~1%/year progression; monitor every 6–12 months |
+| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells. | No CRAB damage (hypercalcemia, renal insufficiency, anemia, bone lesions) and no amyloidosis. About 1% a year progress. Monitor every 6 to 12 months. |
 | IgM MGUS | Serum IgM <30 g/L and <10% marrow lymphoplasmacytic cells | No Waldenström symptoms; 1.5%/year progression to Waldenström or amyloidosis |
 | Light-chain MGUS | Abnormal FLC ratio, no heavy chain, urine <500 mg/24 h, <10% marrow cells | No CRAB; 0.3%/year progression |
-| Smoldering multiple myeloma (SMM) | IgG/IgA ≥30 g/L or urine ≥500 mg/24 h, and/or 10%–<60% marrow cells | No CRAB or SLiM biomarkers (sixty percent plasma cells, light-chain ratio, magnetic resonance imaging [MRI] lesions); 50% progress in 5 years; monitor every 3–6 months |
+| Smoldering multiple myeloma (SMM) | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB or SLiM biomarkers (sixty percent plasma cells, light-chain ratio, magnetic resonance imaging [MRI] lesions). About 50% progress within 5 years. Monitor every 3 to 6 months. |
 | Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
 
 **How to read International Myeloma Working Group (IMWG) plasma cell disorder boundaries**
@@ -457,26 +457,26 @@ Use mass spectrometry to type the amyloid deposit and distinguish light-chain di
 |---|---|---|
 | ~20% | Myeloma cases secreting light chains only (serum protein electrophoresis may miss them) | 2025 |
 | <800/µL | Absolute neutrophil count cutoff in the Revised International Prognostic Scoring System (IPSS-R) for myelodysplastic syndromes (MDS) | 2024 |
-| <30 g/L | Monoclonal gammopathy of undetermined significance (MGUS) serum M-protein ceiling (no CRAB damage: high calcium, renal failure, anemia, bone lesions) | 2023 |
-| <10% | MGUS clonal marrow plasma cell ceiling | 2023 |
+| <30 g/L | In monoclonal gammopathy of undetermined significance (MGUS), the serum M-protein stays below this. There is no CRAB damage (high calcium, renal failure, anemia, bone lesions). | <span class="exam-chip">2023</span> |
+| <10% | In MGUS, clonal plasma cells in the marrow stay below this. | <span class="exam-chip">2023</span> |
 | 90 mg | Intravenous pamidronate dose for myeloma bone protection | 2021 |
 | ≥5 × 10⁹/L | Monoclonal B-lymphocytes on flow cytometry diagnosing chronic lymphocytic leukemia (CLL) | 2020 |
 | ≤2%, >2–<5%, 5–10%, >10% | IPSS-R marrow blast risk cutoffs in MDS | — |
 | <500 mU/mL | Serum erythropoietin cutoff supporting erythropoiesis-stimulating agent (ESA) therapy in MDS | — |
 | >1 y | Minimum expected survival to start iron chelation in MDS | — |
 | <2 mo | Median survival of untreated acute myeloid leukemia (AML) | — |
-| 10,000/µL | Acute promyelocytic leukemia (APL) white-cell cutoff: all-trans retinoic acid (ATRA) + arsenic (≤) vs anthracycline (>) | — |
-| <10% | Blast ceiling defining chronic-phase chronic myelogenous leukemia (CML) | — |
+| 10,000/µL | In acute promyelocytic leukemia (APL), at this white-cell count or lower, give all-trans retinoic acid (ATRA) with arsenic. Above it, give ATRA with an anthracycline. | — |
+| <10% | Chronic-phase chronic myelogenous leukemia (CML) has fewer blasts than this. | — |
 | <11 g/dL | Hemoglobin cutoff for CLL Rai Stage 3 | — |
 | <100,000/µL | Platelet cutoff for CLL Rai Stage 4 | — |
-| 2 cycles | Stop bleomycin after 2 cycles in older Hodgkin lymphoma | — |
+| 2 cycles | Stop bleomycin after 2 cycles in older patients with Hodgkin lymphoma | — |
 | 6–12 mo (~1%/y) | MGUS monitoring interval and annual progression rate | — |
 | ≥30 g/L or ≥500 mg/24 h | Smoldering myeloma serum or 24-h urine M-protein cutoff | — |
 | 10%–<60% | Smoldering myeloma marrow plasma cell range | — |
 | 3–6 mo (50% in 5 y) | Smoldering myeloma monitoring and 5-y progression risk | — |
 | ≥10% + CRAB | Multiple myeloma: marrow plasma cells plus organ damage | — |
 | ≥60% | Myeloma-defining biomarker: clonal marrow plasma cells | — |
-| Ratio ≥100 | Involved/uninvolved free light-chain (FLC) ratio | — |
+| Ratio ≥100 | A ratio of involved to uninvolved free light chains (FLC) this high is a myeloma-defining event. | — |
 | >1 lesion ≥5 mm | Myeloma-defining biomarker: focal bone lesions on magnetic resonance imaging (MRI) | — |
 | 4 mg | Intravenous zoledronic acid dose for myeloma bone protection | — |
 | 120 mg | Denosumab dose for myeloma bone disease in renal impairment | — |
