@@ -455,7 +455,8 @@ function sentenceCaseHeading(text){
   return text.replace(upperHeaderWord,(word,offset)=>{
     const keep=tableCaptionInitials.has(word)||/\d/.test(word)||
       word.length<=2&&!/^(?:OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE)$/u.test(word);
-    const value=tableCaptionNames.get(word)||(keep?word:word.toLowerCase());
+    const prefix=word.split('-')[0];
+    const value=tableCaptionNames.get(word)||(keep?word:word.includes('-')&&tableCaptionInitials.has(prefix)?prefix+word.slice(prefix.length).toLowerCase():word.toLowerCase());
     return offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value;
   });
 }
@@ -813,7 +814,8 @@ function parallelColumns(table){
       const row=body.insertRow(),container=row.insertCell();addEntries(container,section.rows,i);
     }
   }
-  for(const row of rows)row.hidden=true;
+  const originals=table.tFoot||table.createTFoot();
+  for(const row of rows){row.hidden=true;originals.append(row);}
   for(const head of heads)head.hidden=true;
 }
 function tickTable(table){
