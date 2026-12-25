@@ -11,10 +11,10 @@
 #readerDebug { min-inline-size:0; }
 #readerDebug .debug-actions {display:flex;flex-wrap:wrap;gap:8px;margin-block:6px}
 #readerDebug button { min-height:44px; min-width:44px!important; padding:8px 12px; background:var(--soft,#eeece3); color:inherit; border:1px solid var(--control,#768779); border-radius:8px; font:inherit; cursor:pointer; }
-#readerDebug table { table-layout:auto; margin-block-end:var(--s2); }
+#panel #readerDebug table { table-layout:auto; margin-block-end:var(--s2); }
 #readerDebug table :is(th,td) { padding:4px 6px; overflow-wrap:anywhere; }
 #readerDebug table tr > :first-child { inline-size:46%; }
-#readerDebug table thead th:not(:first-child) { white-space:nowrap; }
+#readerDebug table :is(thead th:not(:first-child),td:not([colspan])) { white-space:nowrap; }
 #readerDebug pre { white-space:pre-wrap; overflow-wrap:anywhere; direction:ltr; unicode-bidi:isolate; font:var(--type-label)/1.5 monospace; }
 #readerDebug textarea { box-sizing:border-box; width:100%; min-height:150px; direction:ltr; font:var(--type-label)/1.5 monospace; color:inherit; background:var(--page,#f8f5ed); }
 #readerDebug button:focus-visible,#readerDebug textarea:focus-visible { outline:2px solid var(--focus,#8a511c); outline-offset:2px; }
