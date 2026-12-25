@@ -5126,7 +5126,7 @@
             "items": []
           }
         ],
-        "source": "Hazzard 8e, p380, 1522; Harrison 22e, pp. 952–953; BRIDGE 2015; PAUSE 2019; CHEST 2022; AHA/ASA 2022",
+        "source": "Hazzard 8e, p380, 1522; Harrison 22e, pp. 952–953; BRIDGE 2015; PAUSE 2019; CHEST 2022; AHA/ASA 2026",
         "tested": [
           {
             "sitting": "2024-Sep",
@@ -13187,12 +13187,12 @@
             "title": "",
             "items": [
               "Hypertension drives deep bleeds (putamen, thalamus, pons, cerebellum; 2%–4% yearly recurrence); cerebral amyloid angiopathy causes about 70% of primary lobar bleeds past age 55 (10%–14% yearly).",
-              "Target 140 millimeters of mercury systolic if 150–220 (140–160 if >220); reverse warfarin with vitamin K plus prothrombin complex concentrate; avoid empiric platelets.",
+              "Systolic target: book about 140 millimeters of mercury (140–160 if >220), now 130–140; reverse warfarin with vitamin K plus prothrombin complex concentrate; avoid empiric platelets.",
               "Computed tomography angiography spot sign predicts expansion; supratentorial bleeds >5 centimeters or pontine >3 centimeters carry poor prognosis; evacuate deteriorating cerebellar bleeds >3 centimeters."
             ]
           }
         ],
-        "source": "Hazzard 8e, p975–977",
+        "source": "Hazzard 8e, p975–977; AHA/ASA intracerebral hemorrhage guideline 2026",
         "tested": [
           {
             "sitting": "2021-Dec",
