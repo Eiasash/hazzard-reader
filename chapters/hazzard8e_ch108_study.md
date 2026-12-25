@@ -59,7 +59,7 @@ How to read: the grades are Table 108-1's sensitivity scale in older adults (+/�
 
 ### Antiviral therapy and post-exposure prophylaxis
 
-> Current practice (not the book): Promptly give antivirals to hospitalized patients and those with severe or progressive illness regardless of duration. Treat high-risk outpatients, including adults aged 65 or older — IDSA seasonal influenza guideline; Harrison.
+> Current practice (not the book): Exam: start influenza antivirals within 48 hours of symptom onset. Now: as early as possible, and still after 48 hours in anyone hospitalized, severely ill or getting worse. <span class="study-source-link">— IDSA, 2019; Harrison 22e, p. 1550, 2025</span>
 
 Six antivirals are approved for influenza across three mechanisms. **Adamantanes (amantadine and rimantadine) are no longer recommended** because circulating influenza A strains are predominantly resistant. Neuraminidase inhibitors include oral oseltamivir, inhaled zanamivir, and intravenous (IV) peramivir. These agents and the polymerase acidic (PA) cap-dependent endonuclease inhibitor baloxavir marboxil act against influenza A and B.
 
@@ -101,19 +101,17 @@ A 2014 review of 35 studies across 15 countries quantified **vaccine effectivene
 | **MF59-adjuvanted inactivated** | Standard antigen plus MF59 adjuvant | Higher immunogenicity; observationally associated with fewer influenza, pneumonia, and cardiovascular hospitalizations |
 | **Recombinant vaccine** | Recombinant hemagglutinin | Hazzard: "shows promise"; one trial (Dunkle 2017) cut RT-PCR-confirmed **influenza-like illness (ILI)** by **30%** vs standard dose in adults ≥50 years |
 
-> Current practice (not the book): Israel uses trivalent seasonal influenza vaccines and vaccinates everyone aged 6 months or older unless contraindicated. Any available vaccine suited to age and medical history may be used; high-dose vaccine is licensed from age 60, but only from age 65 has it been shown to reduce illness, hospitalization, complications, and death compared with standard dose — Ministry of Health immunization guide: influenza vaccines<span class="study-source-link"> (<a href="https://www.gov.il/BlobFolder/policy/influenza/he/files_publications_units_epidemiology_vaccine_guidelines_360_Influenza.pdf">August 2026</a>)</span>.
+In Israel, do not wait for a preferred product: give any available vaccine suited to age and medical history; the high-dose vaccine is licensed from age 60, and its clinical advantage over standard dose is shown only from age 65<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 ### Long-term care outbreaks and community transmission
 
 Nursing-home outbreaks are characteristically **explosive**, and at least one study found them commonly missed even under active surveillance by trained nurses. Because cohorting is rarely feasible, multifaceted control relies on three measures:
 
 - Hand hygiene
-- Neuraminidase-inhibitor chemoprophylaxis of noninfected residents
+- Neuraminidase-inhibitor chemoprophylaxis of noninfected residents, vaccinated or not, for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (Ministry of Health, 2022; CDC, 2026)</span>
 - Vaccinating unimmunized residents
 
-In one LTC randomized controlled trial (RCT), influenza risk was **3% with zanamivir versus 8% with rimantadine** (*p* = 0.038). Crucially, four cluster-RCTs show that immunizing healthcare workers reduces mortality in LTC residents.
-
-> Current practice (not the book): Influenza outbreaks in long-term care facilities. The Infectious Diseases Society of America (2019) similarly advises prophylaxis for exposed residents regardless of vaccination, for 14 days and at least 7 days after symptom onset in the last case.
+In one LTC randomized controlled trial (RCT), influenza risk was **3% with zanamivir versus 8% with rimantadine** (*p* = 0.038). Crucially, four cluster-RCTs show that immunizing healthcare workers reduces mortality in LTC residents. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, and include unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
 Observational data suggest school-aged children play an important role in household and community spread. In one surveillance study, children were about twice as likely as adults to acquire and shed influenza. Studies documented **54% infection** in Seattle epidemics, >33% virus isolation in Tecumseh, and 14-fold higher influenza B serology.
 
@@ -165,9 +163,9 @@ RSV is **clinically indistinguishable from influenza** despite typically milder 
 
 Management in older adults is **mainly supportive**, because influenza antivirals like oseltamivir lack activity against RSV. Ribavirin is the only licensed RSV antiviral, yet adult efficacy data remain sparse. Mask aerosol delivery is difficult for older patients, and teratogenicity creates hazards for staff and visitors. Because RSV spreads via large droplets and fomites, hand hygiene, gowning, and gloving may curb transmission.
 
-Hazzard states there are **no licensed RSV vaccines**, so prevention in the textbook relies on isolation and hygiene. Newer clinical guidelines now offer immunization for older adults.
+Hazzard states there are **no licensed RSV vaccines**, so prevention in the textbook relies on isolation and hygiene. Now that vaccines exist, chronic lung, heart, liver, kidney, blood or neurologic disease, diabetes, immune suppression, frailty and institutional residence favor vaccination; in Israel it is not in the health basket<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
-> Current practice (not the book): Israel's Ministry of Health advises a single RSV vaccine dose (Arexvy or Abrysvo) from age 60 by shared decision between doctor and patient. Chronic lung, heart, liver, kidney, hematologic, or neurologic disease, diabetes, moderate-to-severe immune suppression, advanced age or frailty, and institutional residence support vaccinating; adults aged 18–59 at increased risk are also eligible. The vaccine is not in the health basket — Ministry of Health immunization guide: RSV vaccines, August 2026; Medical Directorate circular 9/2026.
+> Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and for younger adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard 8e pp. 1733–1737</a>; Falsey et al. <em>N Engl J Med</em> 2005; Ellis et al. <em>J Am Geriatr Soc</em> 2003; Walsh et al. <em>J Infect Dis</em> 2007; Ministry of Health immunization guide: RSV vaccines, August 2026; Medical Directorate circular 9/2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
@@ -243,13 +241,11 @@ Loneliness | 26% | p. 1739
 
 **Nasopharyngeal RT-PCR** is the diagnostic cornerstone for active infection, offering the highest early sensitivity. Turnaround ranges from 15 minutes to several days. Point-of-care (POC) nasal antigen tests return results under 1 hour with high specificity but lower sensitivity. Serology has no role in acute diagnosis.
 
-Testing is advised during respiratory symptoms or from 5 days after exposure.
-
-> Current practice (not the book): Rapid and home antigen tests are less sensitive than molecular tests, especially in exposed asymptomatic people. Repeat or molecular testing is preferred.
+Testing is advised during respiratory symptoms or from 5 days after exposure. A negative rapid or home antigen test does not rule out infection, least of all in an exposed person without symptoms: repeat it or send a molecular test<span class="study-source-link"> (Harrison 22e, p. 1540, 2025)</span>.
 
 Hazzard notes **dexamethasone** reduces mortality in hospitalized patients requiring oxygen or mechanical ventilation. It shows no benefit in patients not needing respiratory support. At Hazzard's writing, antivirals and monoclonal antibodies remained investigational.
 
-> Current practice (not the book): Treat high-risk symptomatic outpatients (often all adults ≥65) with nirmatrelvir–ritonavir within 5 days or 3-day intravenous remdesivir within 7 days. Hospitalized hypoxic patients receive remdesivir plus dexamethasone, adding baricitinib or tocilizumab if escalating — Harrison; Paxlovid and Veklury labels.
+> Current practice (not the book): Exam: dexamethasone when oxygen is needed; antivirals are unproven. Now: high-risk outpatients get nirmatrelvir–ritonavir within 5 days of symptom onset or intravenous remdesivir; inpatients on oxygen get remdesivir plus dexamethasone. <span class="study-source-link">— Harrison 22e, pp. 1488, 1542, 2025; Paxlovid and Veklury labels, 2026</span>
 
 **COVID-19 outpatient antiviral regimens, dosing, and precautions**
 
@@ -268,9 +264,7 @@ Nursing-home infection control combines multiple layers to halt transmission. St
 - Hand hygiene, masks, and appropriate **personal protective equipment (PPE)**
 - Contact tracing and isolating positive residents
 
-Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messenger RNA (mRNA) vaccines are now periodically updated to prevent severe COVID-19, hospitalization, and death.
-
-> Current practice (not the book): Israel’s Ministry of Health recommends COVID-19 vaccination from age 65, in geriatric facilities, and in risk groups. Give two doses yearly 6 months apart from age 75 or in institutionalized adults ≥65.
+Hazzard describes early vaccine candidates showing **>90% effectiveness**. Messenger RNA (mRNA) vaccines are now periodically updated to prevent severe COVID-19, hospitalization, and death. In Israel, vaccinate from age 65, and younger people in risk groups; residents of geriatric institutions aged 65 or older get a second dose after 6 months. From age 75, give two doses a year, 6 months apart<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard 8e p. 1734</a>, <a href="?chapter=108#p1737">pp. 1737–1740</a>; Harrison 22e pp. 1488–1489, 1539–1542; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health COVID-19 vaccine guide, November 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>

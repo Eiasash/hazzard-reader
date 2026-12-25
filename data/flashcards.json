@@ -10179,7 +10179,7 @@
     "id": "ch96-andexxa-withdrawal",
     "chapter": "96",
     "front": "How is life-threatening bleeding reversed for warfarin, dabigatran, heparin, and factor Xa inhibitors (rivaroxaban/apixaban) after December 2025?",
-    "back": "Warfarin: 4F-PCC plus IV vitamin K 5–10 mg; dabigatran: idarucizumab; heparin: protamine; Xa inhibitors: 4F-PCC, because andexanet alfa was withdrawn for excess thrombosis.",
+    "back": "Warfarin: four-factor PCC plus IV vitamin K; dabigatran: idarucizumab; heparin: protamine; Xa inhibitors: andexanet alfa in the book, four-factor PCC today, because andexanet causes excess thrombosis and has left the American market.",
     "questionIds": [
       "mcq-96abb64790d26ee96534dede",
       "mcq-4be5e3d7aa22af8252cd7e38"
@@ -10325,7 +10325,7 @@
     "id": "ch93-study-7",
     "chapter": "93",
     "front": "How do indications differ between vismodegib, sonidegib, and cemiplimab for advanced keratinocyte carcinomas?",
-    "back": "Vismodegib and sonidegib treat metastatic or locally advanced inoperable BCC; cemiplimab treats unresectable or adjuvant high-risk cSCC and post-hedgehog BCC after local-therapy failure.",
+    "back": "Vismodegib and sonidegib treat metastatic or locally advanced inoperable BCC; for advanced cSCC the book has no standard systemic drug, and today cemiplimab is the choice (also for BCC after a Hedgehog inhibitor).",
     "questionIds": [
       "mcq-18c32735090147ca21409515"
     ],
@@ -10412,7 +10412,7 @@
     "id": "ch93-study-13",
     "chapter": "93",
     "front": "Under AJCC 8th edition and MSLT-II, when is melanoma SLNB discussed/recommended, and what replaces routine CLND after a positive SLNB?",
-    "back": "Discuss SLNB for pT1b (0.8–1.0 or ulcerated <0.8 mm), recommend >1.0 mm; nodal ultrasound replaces CLND (equal 86% survival, lymphedema 6.3% vs 24.1%).",
+    "back": "The book: consider SLNB for >1 mm, or 0.76–1.0 mm with a high-risk feature, then CLND if positive; today SLNB is also discussed for thinner ulcerated tumors, and nodal ultrasound replaces routine CLND.",
     "questionIds": [],
     "recallKeys": [
       "93s:13",
@@ -21150,8 +21150,8 @@
   {
     "id": "ch107-study-18",
     "chapter": "107",
-    "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults today?",
-    "back": "Two doses for immunocompromised adults, in Israel's basket from age 18, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; p. 1730)",
+    "front": "What is the recombinant zoster vaccine recommendation for immunocompromised adults?",
+    "back": "Exam: decide case by case; now: two doses, in Israel's basket from age 18, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; p. 1730)",
     "questionIds": [],
     "recallKeys": [
       "107s:18"
