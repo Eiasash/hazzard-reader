@@ -11,7 +11,7 @@
             "title": "",
             "items": [
               "Aging is not a disease. Among mammals its speed differs 100-fold, from shrews to whales.",
-              "Natural selection shapes development, but it fades at ages that are rarely reached in the wild, which is about 6 months for mice.",
+              "Natural selection shapes development, but it fades past the ages that are usually reached in the wild, which is about 6 months for mice.",
               "Caloric restriction in rodents delays a very wide range of aging processes, not a single disease. Ames dwarf mice, with a pituitary defect, live more than 40% longer."
             ]
           }
@@ -118,7 +118,7 @@
       },
       {
         "title": "Oxidative stress and catalase",
-        "mnemonic": "Cells that resist stress live longer, but antioxidant pills do not help.",
+        "mnemonic": "Animals whose cells resist stress live longer, but antioxidant pills do not help.",
         "page": "10–14",
         "groups": [
           {
@@ -169,7 +169,7 @@
       },
       {
         "title": "Mouse lifespan drugs",
-        "mnemonic": "Rapamycin extends life in both sexes of mice. Acarbose and canagliflozin work best in males.",
+        "mnemonic": "Rapamycin extends life in both sexes of mice. Acarbose works best in males, and canagliflozin only in males.",
         "page": "17–19, 21",
         "groups": [
           {
@@ -187,7 +187,7 @@
       },
       {
         "title": "Human longevity genetics",
-        "mnemonic": "Genes explain only 15% to 20% of lifespan. Of the candidate genes, only APOE has repeated.",
+        "mnemonic": "Genes explain only 15% to 20% of lifespan. Of the genes linked to long life, only APOE was found again in several studies.",
         "page": "17–20",
         "groups": [
           {
@@ -254,8 +254,8 @@
             "title": "",
             "items": [
               "Thirst, renin, aldosterone fall (renal antidiuretic hormone response may dull); drug absorption stays largely unchanged, fat-soluble distribution widens, and hepatic phase I (not II) slows.",
-              "By age 80, 90% of apparently healthy people have small leaks of several valves. Aging also takes 75% of the pacemaker cells of the sinoatrial node, as well as some of the conduction fibers. Left ventricular mass does not change.",
-              "The lungs trap air, and their diffusing capacity falls. About 30% of people keep their kidney function. In most, it falls by about 10% per decade after the fourth decade. Vocabulary stays."
+              "By age 80, 90% of apparently healthy people have small leaks of several valves. The leaks of normal aging are always trivial or mild, and central. Aging also takes 75% of the pacemaker cells of the sinoatrial node, as well as some of the conduction fibers. Left ventricular mass does not change.",
+              "The lungs trap air, and their diffusing capacity falls. About 30% of people keep their glomerular filtration rate. In most, it falls by about 10% per decade after the fourth decade. Vocabulary stays."
             ]
           }
         ],
@@ -6603,7 +6603,7 @@
             "title": "",
             "items": [
               "Decibels are logarithmic, so every 3 decibels roughly double the intensity of a sound. After a loss of 25 decibels, normal conversation sounds like a whisper.",
-              "The first words to blur are those that depend on f, k, s, t and th, so \"three socks\" sounds like \"free fox\".",
+              "The first words to blur are those that depend on f, k, s, t and th, so \"three socks\" sounds like \"free fox\". Lip-reading and the context help.",
               "Loss of high frequencies causes the party effect: the patient hears well in a quiet room but cannot follow a noisy conversation, and may have been told that the hearing is normal for age."
             ]
           }
@@ -13652,7 +13652,7 @@
             "title": "",
             "items": [
               "A single cortical lesion is enough to diagnose chronic traumatic encephalopathy (CTE). It is hyperphosphorylated tau in neurons of the deeper layers, around small vessels, at the depth of a sulcus.",
-              "Other features support it: tangles in the superficial cortical layers II–III and in the hippocampal fields CA2 and CA4, dot-like neurites, tau under the cortex, and thorny astrocytes under the pia.",
+              "Other features support it: tangles in the superficial cortical layers II–III and in the hippocampal fields CA2 and CA4, dot-like neurites, tau in nuclei deep under the cortex, and thorny astrocytes under the pia.",
               "Tau around vessels that sits only in astrocytes is age-related tau astrogliopathy (ARTAG), not CTE. In a study of 310 older Europeans, 38% had ARTAG and none had CTE."
             ]
           }
@@ -13874,7 +13874,7 @@
       },
       {
         "title": "Delirium vs cognitive screening",
-        "mnemonic": "Think of delirium when attention fluctuates.",
+        "mnemonic": "When attention fluctuates, rule out delirium first.",
         "page": "1025–1027",
         "groups": [
           {
@@ -13891,13 +13891,13 @@
       },
       {
         "title": "Late-life psychosis patterns",
-        "mnemonic": "Late-onset schizophrenia is mostly women. Lewy body disease can react even to quetiapine.",
+        "mnemonic": "Late-onset schizophrenia is mostly in women, and milder. Lewy body disease can react even to quetiapine.",
         "page": "1026–1028",
         "groups": [
           {
             "title": "",
             "items": [
-              "Schizophrenia needs at least 2 symptoms. They last for at least 6 months. In late-onset cases, which begin at ages 40–60 and are mostly in women, the positive symptoms are milder and lower doses are enough.",
+              "Schizophrenia needs at least 2 symptoms. They last for at least 6 months. In late-onset cases, which begin at ages 40–60 and are mostly in women, the positive symptoms are generally milder and lower doses are usually enough.",
               "Delusional disorder starts later in women (60–69) than in men (40–49). Antipsychotics are the only treatment that experts recommend.",
               "About 41% of patients with Alzheimer disease develop psychosis, often a misidentification or a delusion of theft. Lewy body disease brings visual hallucinations, and severe reactions even to quetiapine."
             ]
@@ -13926,7 +13926,7 @@
       },
       {
         "title": "Late-life suicide assessment",
-        "mnemonic": "Asking will not plant the idea. Remove the means.",
+        "mnemonic": "Asking will not plant the idea. Remove the means, and see the patient every week.",
         "page": "1029–1031",
         "groups": [
           {
@@ -13962,7 +13962,7 @@
       },
       {
         "title": "Late-life anxiety treatment",
-        "mnemonic": "Start SSRIs at half the dose. Avoid benzodiazepines.",
+        "mnemonic": "Start an SSRI or SNRI at half the dose. Avoid benzodiazepines.",
         "page": "1033–1034",
         "groups": [
           {
@@ -14011,8 +14011,8 @@
             "title": "",
             "items": [
               "Screen for alcohol misuse with one of the 10-item geriatric questionnaires. Check the mean corpuscular volume, liver enzymes and carbohydrate-deficient transferrin. Naltrexone is preferred to disulfiram.",
-              "In withdrawal from alcohol or benzodiazepines, give thiamine and other vitamins, electrolytes and fluids. The benzodiazepine is lorazepam, oxazepam or temazepam, which can be used even in severe liver disease, unlike chlordiazepoxide.",
-              "For pain, try acetaminophen before an opioid, and avoid long-term benzodiazepines. Cannabis harms cognition and does not treat dementia or mood. To stop smoking, offer nicotine replacement and behavioral support."
+              "In withdrawal from alcohol or benzodiazepines, give thiamine and other vitamins, electrolytes and fluids. The benzodiazepine is lorazepam, oxazepam or temazepam, which are glucuronidated and can be used even in severe liver disease, unlike chlordiazepoxide.",
+              "Avoid long-term benzodiazepines, and long-term opioids too. For pain, try acetaminophen first. Cannabis harms cognition and does not treat dementia or mood. To stop smoking, offer nicotine replacement and behavioral support."
             ]
           }
         ],
@@ -14884,7 +14884,7 @@
           {
             "title": "",
             "items": [
-              "Hospital teams of physicians, nurses, social workers and chaplains improve quality, satisfaction and the way home. They also lower the cost of tests, ICU admissions and ICU days, especially in patients who die in hospital.",
+              "Hospital teams of physicians, nurses, social workers and chaplains improve quality, satisfaction and the transition out of the hospital. They also lower the cost of tests, ICU admissions and ICU days, especially in patients who die in hospital.",
               "Older inpatients are referred earlier, more often for an illness other than cancer and for goals of care. Many already have a do-not-resuscitate (DNR) order, and they get fewer treatments for symptoms. At 80 or older, more are referred with dementia, fewer take part in the talk about goals, and more go to a nursing home."
             ]
           }
@@ -14924,7 +14924,7 @@
           {
             "title": "",
             "items": [
-              "What stands in the way are late consults, changing teams, clinicians who do not want to leave the aim of cure or do not agree, and complex medicine.",
+              "What stands in the way are late consults, changing teams, clinicians who hold on to cure or see palliative care differently, and complex medical problems.",
               "In the emergency department (ED), what helps are champions, routine screening, pathways to palliative care and consults in the ED. In surgery and in geriatric EDs, joint care adds the assessment of frailty and cognition to palliative decision support.",
               "Older ICU patients often die in hospital, and those who survive face distress, readmission and a high mortality within 6 months. The ICU bundle (Improving Palliative Care in the ICU, IPAL-ICU) asks for the surrogate and the directives in writing, checks symptoms, brings in social work and spiritual care, and holds family meetings."
             ]
@@ -15200,7 +15200,7 @@
       },
       {
         "title": "Moral distress and residue",
-        "mnemonic": "Moral distress leaves something behind each time, and in the end it burns people out.",
+        "mnemonic": "Moral distress leaves a residue each time. The residue builds up to burnout.",
         "page": "1097, 1099–1101",
         "groups": [
           {
@@ -15217,7 +15217,7 @@
       },
       {
         "title": "Palliative sedation and VSED",
-        "mnemonic": "In aid in dying, the patient takes the drug. In euthanasia, the clinician gives it. Palliative sedation relieves suffering.",
+        "mnemonic": "In aid in dying, the patient takes the lethal drug. In euthanasia, the clinician gives it. Palliative sedation lowers consciousness only as much as the suffering needs.",
         "page": "1098, 1104–1106",
         "groups": [
           {
@@ -18232,7 +18232,7 @@
             "items": [
               "Stop the antibiotic that caused it. In older adults, metronidazole fails more often and relapses are more common after it.",
               "Intravenous vancomycin never reaches the inside of the colon. If the patient can take nothing by mouth, give a vancomycin retention enema.",
-              "A relapse usually comes within 28 days, and not because of drug resistance. When it comes back again, a vancomycin taper or a fecal microbiota transplantation helps."
+              "A relapse usually comes within 28 days, and not because of drug resistance. If it comes back, give the same antibiotic again. Some patients need a long vancomycin taper. When the taper fails, a fecal microbiota transplantation is highly effective."
             ]
           }
         ],
@@ -18333,7 +18333,7 @@
       },
       {
         "title": "Colon ischemia management",
-        "mnemonic": "First scan, then scope. Ischemia of the right colon is urgent.",
+        "mnemonic": "First scan, then scope. Ischemia of the right colon is urgent. Give no steroids.",
         "page": "1310–1311",
         "groups": [
           {
@@ -18676,13 +18676,13 @@
     "86s": [
       {
         "title": "Hepatic aging and metabolism",
-        "mnemonic": "With age, oxidation in the liver fades and conjugation holds. Resting liver tests stay normal.",
+        "mnemonic": "With age, phase I metabolism in the liver slows down and phase II holds. Resting liver tests stay normal.",
         "page": "1337–1339, 1342",
         "groups": [
           {
             "title": "",
             "items": [
-              "For its size the liver keeps its volume, but the working hepatocytes and the blood flow decline, and it regenerates more slowly.",
+              "For the size of the body, the liver keeps its volume, but the working hepatocytes and the blood flow decline, and it regenerates more slowly.",
               "Liver tests and coagulation factors do not change with age. Albumin falls slightly within the normal limits, and lipids rise.",
               "Phase I, the cytochrome P450 oxidation, declines, while phase II conjugation holds. Start drugs that depend heavily on the liver at a low dose and increase them slowly."
             ]
@@ -18710,7 +18710,7 @@
       },
       {
         "title": "Viral hepatitis overview",
-        "mnemonic": "Hepatitis A and E come from food and water. C can be cured.",
+        "mnemonic": "Hepatitis A and E come from food and water. B is the DNA virus. C can be cured.",
         "page": "1340–1341",
         "groups": [
           {
@@ -18727,7 +18727,7 @@
       },
       {
         "title": "Drug-induced liver injury",
-        "mnemonic": "Methotrexate fills the liver with large fat droplets. Valproate and tetracyclines injure the mitochondria.",
+        "mnemonic": "Methotrexate fills the liver with large fat droplets. Valproate, tamoxifen and tetracyclines injure the mitochondria.",
         "page": "1339–1340, 1342",
         "groups": [
           {
@@ -18786,7 +18786,7 @@
             "items": [
               "In cirrhosis, look for hepatocellular carcinoma (HCC) every 6 months with ultrasound and alpha-fetoprotein (AFP), although this interval is controversial. In a fit patient, age alone never rules out treatment.",
               "Cholangiocarcinoma is hard to diagnose, because its few tumor cells sit inside a dense scar. Surgery cures only a minority.",
-              "Gallbladder cancer is found late, and 80% of the patients have gallstones. Consider removing the gallbladder as prevention when its wall is calcified (porcelain gallbladder), when a polyp is 1 cm or larger, or when the ducts are abnormal."
+              "Gallbladder cancer is found late, and 80% of the patients have gallstones. Consider removing the gallbladder as prevention when its wall is calcified (porcelain gallbladder), when a polyp is 1 cm or larger, or when the junction of the bile and pancreatic ducts is abnormal from birth."
             ]
           }
         ],
@@ -18843,7 +18843,7 @@
             "title": "",
             "items": [
               "The aging pancreas loses weight although it gains fat and fibrosis. The stimulated output of bicarbonate falls, but exocrine deficiency remains rare.",
-              "In acute pancreatitis, lipase stays high longer than amylase. Do not give preventive antibiotics, and do not do an urgent ERCP without cholangitis. When neither stones nor alcohol explain the attack, suspect cancer.",
+              "In acute pancreatitis, lipase stays high longer than amylase. Do not give preventive antibiotics, and do not do an urgent ERCP as a routine without cholangitis. Do an ERCP for cholangitis or signs of a blocked bile duct. When neither stones nor alcohol explain the attack, suspect cancer.",
               "Alcohol causes about 70% of chronic pancreatitis, but in an older adult look for a tumor of the duct as well. The signs are pain, malabsorption that needs enzymes, and often diabetes."
             ]
           }

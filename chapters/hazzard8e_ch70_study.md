@@ -113,7 +113,7 @@ For inpatients with **life-threatening or life-limiting illness**, primary teams
 **Algorithm — inpatient palliative care consultation screening (p. 1082)**
 
 ```flow
-Screen every inpatient with a life-threatening or life-limiting illness on day 1. Would it not surprise you if the patient died within 12 months? Look also for symptoms that are hard to control, more than one recent admission for the same reason, a complex home or transition, and failure to thrive
+Screen every inpatient with a life-threatening or life-limiting illness on day 1. Ask yourself whether you would be surprised if the patient died within 12 months, because a "no" is a trigger. Look also for symptoms that are hard to control, more than one recent admission for the same reason, a complex home or transition, and failure to thrive
 Is there any trigger on day 1?
 yes: Ask for a palliative care consult on day 1, together with the active treatment
 no: Give basic palliative care yourself, and screen again on the next days. Look for the surprise question, symptoms that do not respond, more than 7 days in the ICU, and questions about goals and prognosis

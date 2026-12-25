@@ -324364,12 +324364,6 @@
       "firstSix": "This synchrony is the central challenge",
       "sha256": "d3ba326052d128a4fd1f07c211429e821ffa267fa9dc90a51d00835b4da48a32"
     },
-    "study/1s/sentence/c5ccef6c095619a558f4@c5ccef6c095619a558f4728fb63b0b69c4d38d067a7453010cf0cfadc5d4d01a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 4",
-      "firstSix": "Mice for example typically live only",
-      "sha256": "dbb8bd68d3ced5fe0f9c8958a1cd251ca2ae3224c415de158da53cf38427ea0c"
-    },
     "study/1s/sentence/b8443a3d5e7fc692b0a9@b8443a3d5e7fc692b0a99f0f8c8f8922d313839ecc759c1852cfe4a456d461fa": {
       "source": "Hazzard 8e",
       "locator": "p. 7",
@@ -324634,12 +324628,6 @@
       "firstSix": "There are continued controversies regarding these",
       "sha256": "90e8c24f548624d864e7787ebe443688a0a638272fce27459beceae137eba5fd"
     },
-    "study/1s/sentence/9cf944a6ab24c462a663@9cf944a6ab24c462a663268bf8210066b031f41e0b956996bdb89eacad7c3079": {
-      "source": "Hazzard 8e",
-      "locator": "p. 11",
-      "firstSix": "Stress resistance also seems to play",
-      "sha256": "7378e4682f1283dd2c5f2d361e3b4e7a5765b31e433e8a1b54ea82cec449871f"
-    },
     "study/1s/sentence/cc751a30e33d971ba837@cc751a30e33d971ba8377570730060063f2be934d0de6b3b8a113cb488c07327": {
       "source": "Hazzard 8e",
       "locator": "p. 11",
@@ -324736,12 +324724,6 @@
       "firstSix": "There is now evidence that at",
       "sha256": "b1521de9592cb06ec611af6dfbb4e1416484a6b654549c0c59419c2cc553217c"
     },
-    "study/1s/sentence/cefde797149f13d9bdfa@cefde797149f13d9bdfaaf7920a41225a34d446c6a2e78e56705f943c3b1b8e2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 17",
-      "firstSix": "Similarly canagliflozin a widely prescribed drug",
-      "sha256": "8e39cdfcfd94b0d9e64e1762bfcbbbbfa2ff3fdcda325a3785f6d1fb52396a35"
-    },
     "study/1s/sentence/e464b61d0a620d1d787f@e464b61d0a620d1d787f6560d25ce9b2b5686ad50634d3495fee0d15b163460d": {
       "source": "Hazzard 8e",
       "locator": "p. 17",
@@ -324783,12 +324765,6 @@
       "locator": "p. 17",
       "firstSix": "For one thing heritability calculations show",
       "sha256": "d1d2ee7cb7d367c055157a8ff47629c0745ac60585875e1a6bfdfef17021b398"
-    },
-    "study/1s/sentence/c28b4b34698f05ec64d7@c28b4b34698f05ec64d7cc7df9abb60dc7c1b1dfaad4d9570b2d337d10d9e901": {
-      "source": "Hazzard 8e",
-      "locator": "p. 19",
-      "firstSix": "Thus far only APOE polymorphisms have",
-      "sha256": "44197b940b3de07a0459eb3ca401178999f946089df82b5109ed2863cda6c914"
     },
     "study/1s/sentence/c7bbcd376b66ee5a28d8@c7bbcd376b66ee5a28d83fdff2c662087afe74aee8b0c5f5542e8a3118409f3e": {
       "source": "Hazzard 8e",
@@ -324915,12 +324891,6 @@
       "locator": "p. 1231",
       "firstSix": "The cumulative result of this is",
       "sha256": "bc6b79f22695a45d9f809fb578271b7ecfc5d75588f87ace0e04792b6091055c"
-    },
-    "study/1s/sentence/f72e0b7d8db572a2132d@f72e0b7d8db572a2132de3dd9b0ec8a9c685ca1c8042786152512dc2368a7dc9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1268",
-      "firstSix": "Approximately 30 of the population shows",
-      "sha256": "c09ef32e6c12b70fb5878457e81a73e929efca57451eaef74f65ab947af80491"
     },
     "study/1s/sentence/2eff6c7f154906d5e20d@2eff6c7f154906d5e20d2afb0c2304c9efcaf6a5bc01a104420774a4ae9c0ede": {
       "source": "Hazzard 8e",
@@ -325108,23 +325078,11 @@
       "firstSix": "Telomerase is turned on and telomere",
       "sha256": "aa1373cef5c475686f43608a120749a673c24bf766f8e88f4fbd0d2342fad187"
     },
-    "study/86s/sentence/26b2663e97380b12ebfb@26b2663e97380b12ebfb817e156971156e9af04952e3193431332d3ab8c1fcce": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1338",
-      "firstSix": "Phase I drug metabolism relies on",
-      "sha256": "7187fbc2b8a83b5c785745ecc90e0345477f166dc556deeea6725ae32e409ad7"
-    },
     "study/86s/sentence/6563b5e89dcb4719a124@6563b5e89dcb4719a1244e8b28e2f97032d0f075e663a400e5d2ecdd86dd0d4d": {
       "source": "Hazzard 8e",
       "locator": "p. 1338",
       "firstSix": "TABLE 86-1 EFFECTS OF AGE ON",
       "sha256": "3b09e24545b2478c817bc33bccc4679213ff99568f3890a20ec4ceaf910e1e14"
-    },
-    "study/86s/sentence/9d086739df3661f566d0@9d086739df3661f566d0df58296a58f6af189c43275b7f9d544d1572eb0e201f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1338",
-      "firstSix": "Liver Function Despite the observed changes",
-      "sha256": "6bcc01699a9189ca9e715e105ab38e6ef50552a973dbd2b6d447cdf076a978d9"
     },
     "study/86s/sentence/53241c9149d1975cc083@53241c9149d1975cc083347cccb23310681bcd22a2d1f5093a9a687b420b8d54": {
       "source": "Hazzard 8e",
@@ -325287,12 +325245,6 @@
       "locator": "p. 1340",
       "firstSix": "Alcohol-associated liver disease ALD refers to",
       "sha256": "5fecb4e19c4b87cbdb24368c30f1ffcaf7ccc504fee6f61dbe39ff79eac49df4"
-    },
-    "study/86s/sentence/326bef4c7bade4c848a7@326bef4c7bade4c848a7c7f2fa95bbbe97c56d2f56e10220e7a774e1221bf01b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1340",
-      "firstSix": "B Microvesicular steatosis indicating mitochondrial injury",
-      "sha256": "421c54cd1939db73169b1cbed280113aaceb4d0abe0a10150d0180983797abf5"
     },
     "study/86s/sentence/244f16454816d2aa6dac@244f16454816d2aa6dac40297c846feeecc32e677c36d823cf6759f6b0e9f364": {
       "source": "Hazzard 8e",
@@ -325498,12 +325450,6 @@
       "firstSix": "It has been noted that 80",
       "sha256": "c2cdd8f981993252ec60eed6cc75a4e4350acd7a982bf85e95f965f5d1287ec0"
     },
-    "study/86s/sentence/fd76ab92beb69945a82d@fd76ab92beb69945a82df6583ceff715fe74cb42f7f2dfea7d80cf254a0e820f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1344",
-      "firstSix": "Among those who may benefit from",
-      "sha256": "75b8750f5f4004fd7e755620fc084520885a6f2c341fe6ed1a5f24ea0a053afa"
-    },
     "study/86s/sentence/93d00773230ffdbd4bc5@93d00773230ffdbd4bc5608d4272a1afb6ee4b30bf6a8c99b38e25b546781fae": {
       "source": "Hazzard 8e",
       "locator": "p. 1345",
@@ -325630,12 +325576,6 @@
       "firstSix": "Lipase is more sensitive than amylase",
       "sha256": "f54cdafbe304a130ba0c5efe3a6adb31c16453e95cb18010d6d1eda77cf06591"
     },
-    "study/86s/sentence/869dec9f821318c767f9@869dec9f821318c767f9283bd63f8a0d77367cd370cb79da0492fe9db6c82df4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1349",
-      "firstSix": "However the routine use of urgent",
-      "sha256": "9e642ccecc918b84ef53ba2c238e2bb69a1e6b03496d81336624161b2db3fd11"
-    },
     "study/86s/sentence/f36325a2d8540b923548@f36325a2d8540b923548fad56848e404a5b23eda652590ba8d1fa47a32689df1": {
       "source": "Hazzard 8e",
       "locator": "p. 1348",
@@ -325731,12 +325671,6 @@
       "locator": "p. 1338",
       "firstSix": "TABLE 86-2 DRUGS WITH EXTENSIVE PHASE",
       "sha256": "a9a2991d0decf69bd0fa96390150771c4064f5450894abae7e0a81177addfa23"
-    },
-    "study/86s/sentence/fbfb7b2418550eda9980@fbfb7b2418550eda99801d06bb478561f993bfc577ae150a07df9d7144f93e75": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1338",
-      "firstSix": "common causes of end-stage liver disease",
-      "sha256": "5880b1d4955f139f48712a4a6e4b49a441430cc58887a1d85617ad0540661474"
     },
     "study/86s/sentence/cebea851800326f4a379@cebea851800326f4a379e588d3ada4ddc4d53b03fcf4b2e011337ebc1387f8a9": {
       "source": "Hazzard 8e",
@@ -326002,24 +325936,6 @@
       "firstSix": "TABLE 86-9 IMAGING FEATURES OF PANCREATIC",
       "sha256": "0c6a6e1152cc5190c702afcdfb833414ed5842d870c078e31f0f8f520c9d94c9"
     },
-    "study/86s/row/46751a152413dad0b5f4@6ddd7cf82722b5b6bffcc28ef63869688421d098123ce2ba88eeb6cbc9fdd8f6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1350",
-      "firstSix": "TABLE 86-9 IMAGING FEATURES OF PANCREATIC",
-      "sha256": "0c6a6e1152cc5190c702afcdfb833414ed5842d870c078e31f0f8f520c9d94c9"
-    },
-    "study/86s/row/46751a152413dad0b5f4@0f4b6e4f15098496cb7d4fd37e1b70296e7380904a89d43b614b2bd94269cf6e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1350",
-      "firstSix": "TABLE 86-9 IMAGING FEATURES OF PANCREATIC",
-      "sha256": "0c6a6e1152cc5190c702afcdfb833414ed5842d870c078e31f0f8f520c9d94c9"
-    },
-    "study/86s/row/46751a152413dad0b5f4@68a5db66cdb8a8f3b47e6eba0e150106a4a15555174490ea73c5c998594a204d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1350",
-      "firstSix": "Given the high malignant potential mucinous",
-      "sha256": "e32d4538af5908d17d1a66d7bea19dedf5444487b05bc82243487aece199ce05"
-    },
     "study/86s/row/0cfd703381b4e9b846bb@f7ecf7b3d198079b781345e999a13c492321696e01aedf774cc0ce76aa02b65c": {
       "source": "Hazzard 8e",
       "locator": "p. 1350",
@@ -326073,18 +325989,6 @@
       "locator": "p. 1345",
       "firstSix": "EUS has sensitivity and specificity of",
       "sha256": "46075634d8028d48fd2e1c8093528605ff9e4fc3e3773b02c21277313e014ece"
-    },
-    "study/86s/row/8ddeaf7ffda6a0791f1a@227779bd4aa50b9424c7d6bbd792830cd93141a4210f20500381974b5d12d1d4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1346",
-      "firstSix": "One study of ERCP in the",
-      "sha256": "340eb2e1384f18b512444638c7ba9c861de90365d9a8060a449d1193327f9a84"
-    },
-    "study/86s/row/8ddeaf7ffda6a0791f1a@0dd78811ec9415eec82cfba06628e46ff880679e057f79a2ae3352195f009868": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1346",
-      "firstSix": "The rate of recurrence of symptomatic",
-      "sha256": "aee57d21cdae507fb37a28c0da085288ad4620c6e85be9025ee67d86887a0fe1"
     },
     "study/86s/row/6d203dcbeac6caf7fda5@9d71a535fe97fe295f8ebb0523a08ac69dc1f555e8ba497d44523bd4b3d2454d": {
       "source": "Hazzard 8e",
@@ -326176,12 +326080,6 @@
       "firstSix": "Several studies have found that loneliness",
       "sha256": "62f2632586d7e23bc168cb3643b3ec688f86935190759e3a393218aa9d407f9b"
     },
-    "study/66s/sentence/8c82437d7138023f7a43@8c82437d7138023f7a435edba321487f57a1db0b1480c4e0c16b1ac85d05a021": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1026",
-      "firstSix": "The clinical hallmark of delirium is",
-      "sha256": "879d6059c8a1879c94614d64edc67ac18a2f760e179d3e922e3b1fe6fbe20f45"
-    },
     "study/66s/sentence/94a7a9ccb171ffcb99df@94a7a9ccb171ffcb99df175ec7f407713775b02bedd730052597516d222eecaa": {
       "source": "Hazzard 8e",
       "locator": "p. 1026",
@@ -326206,12 +326104,6 @@
       "firstSix": "This extensive and comprehensive assessment is",
       "sha256": "05bc099f401f468b401e8f332cf0ff356885145e7c5c2eb3945d2abc8bb41ec1"
     },
-    "study/66s/sentence/239eb0be6e3ca736b94d@239eb0be6e3ca736b94d298a8465762aa9e4dad77386969642f36d5c13e34dc7": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1026",
-      "firstSix": "Further the vast majority of patients",
-      "sha256": "d694b7011eb9d059319e853086357d2a262ab42caf7b44bc8a3a8655c132e978"
-    },
     "study/66s/sentence/7bdd6a25168012d57ead@7bdd6a25168012d57ead7ab7b48b81a9a511f903f6acf821ad4fbd65a3f573e6": {
       "source": "Hazzard 8e",
       "locator": "p. 1028",
@@ -326229,12 +326121,6 @@
       "locator": "p. 1026",
       "firstSix": "The symptoms must persist over at",
       "sha256": "f75a599aec39d3a50bf284b305764c195288aa3c27466ebf700324366d52dec2"
-    },
-    "study/66s/sentence/ca6e300183aa227ae7f0@ca6e300183aa227ae7f0af8b168c82b177f8d283c715cbe3cdfaff4a8130f8ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1026",
-      "firstSix": "Studies suggest that schizophrenia with onset",
-      "sha256": "6cb93eb3dc2533b323a6baf38a19b248da85b01d50931dba4973f9ee5110986e"
     },
     "study/66s/sentence/1937417d617c25c0427e@1937417d617c25c0427eeba94f3dd86263f4e2790d9520e45a938df93b2407a8": {
       "source": "Hazzard 8e",
@@ -326301,12 +326187,6 @@
       "locator": "p. 1030",
       "firstSix": "Contrary to the common belief asking",
       "sha256": "ddeeecfccd90ccf5191c7e38f9bb6dd4c420171253c0c14b3de18eb19dc08f9b"
-    },
-    "study/66s/sentence/e26294badeb0363e9b8c@e26294badeb0363e9b8cd90006b15b61ffdbf997e6ba00cf60fe4783b7273159": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1031",
-      "firstSix": "Enlisting the help of family members",
-      "sha256": "9cfe518da517d09adf7ea1f00f04e055132d9339fc4dcef251d2cd2ecc41e2ad"
     },
     "study/66s/sentence/96276679888df09418ad@96276679888df09418adc96947d640be213743f121770b247144bd13674734ae": {
       "source": "Hazzard 8e",
@@ -326416,12 +326296,6 @@
       "firstSix": "Generalized anxiety disorder GAD represents the",
       "sha256": "0e582bb20bb845557dfb2d1af55dcdf54e7332098057a8ea571f719d3bc49d14"
     },
-    "study/66s/sentence/ff907ac1696cf3281494@ff907ac1696cf3281494b36436be135f29397734906152c6aa505cfd3e58f850": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1034",
-      "firstSix": "The recommended starting dose in geriatric",
-      "sha256": "6f8f0fbeee871749a1d4599981bb98d365176c147f6234fe6d114b9984f7b265"
-    },
     "study/66s/sentence/02f8722faf8f054fda1c@02f8722faf8f054fda1c895951ad4aa48eaac2962e94f9118fc8e27dbce37d1c": {
       "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
       "locator": "section: TABLE 2",
@@ -326517,18 +326391,6 @@
       "locator": "p. 1037",
       "firstSix": "Supportive therapy must be initiated immediately",
       "sha256": "4d5507c08d0e651e1cf604e5bfa3ea313b9f39ce4ad35eab39819e65d3a5448a"
-    },
-    "study/66s/sentence/0ede7d83c594b17b42e7@0ede7d83c594b17b42e78638c78bbcea1bfe9a7a159cbe6d25edbebae2e6a39a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1037",
-      "firstSix": "Lorazepam oxazepam or temazepam are preferred",
-      "sha256": "a4626d1106acfbd888cdcb37b46f674752c89c662b38a6003f59739abbe11351"
-    },
-    "study/66s/sentence/4494e25cccb78c5c18a1@4494e25cccb78c5c18a15312d858d126680e28996f045231b695c8889d475fdb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1038",
-      "firstSix": "Considering acetaminophen as the first-line agent",
-      "sha256": "8067ba0b32ccaf1099518218d18544a29d689f4558751c3cd27f4016c48535c5"
     },
     "study/66s/sentence/5a414ed2a2e299e932d2@5a414ed2a2e299e932d293257be43c61abc0e70411806a706f7c81b8dc4e3d5c": {
       "source": "Hazzard 8e",
@@ -326674,36 +326536,6 @@
       "firstSix": "However the term LOS has not",
       "sha256": "6ec9ce614abd63be73018e854082b7610527bef234c4b35f4676422b514e24b4"
     },
-    "study/66s/diagram/fcfb33f377b058e31f54@e718ede889be50a3dd8327fffbcba9b4ce8ddfe0f02a55952ec95393a199ef2c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1037",
-      "firstSix": "In fact often alcohol use treatment",
-      "sha256": "0ec89fcd118be663a29b5ef6ce1eff23bce727de07059bebab9069846345ac3d"
-    },
-    "study/66s/diagram/fcfb33f377b058e31f54@eed222482f8ece85cfe7ac4e0d5758fbc5b9615d3e7c92245c8e87cc3cd07f15": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1025",
-      "firstSix": "For example brain imaging whether obtained",
-      "sha256": "26fe6997ee9a183c1b4748e5d5fff050420149fca0ea8e548b398dbdeed0b7dc"
-    },
-    "study/66s/diagram/1b3783e331406d18c029@533df7ad9d2fc57257c17db976693b6a9eaf14fe87e2e927f26db2cfbe1c7003": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1028",
-      "firstSix": "Whatever treatment plan is implemented the",
-      "sha256": "1107840b9072816cc92edf809c8918d51f46a629fcf4d6e34d3272c1336efefa"
-    },
-    "study/66s/diagram/1b3783e331406d18c029@0cb7b6f51afe850935c9f181018ae7ee4bf349f9d5ca39d6cf73208835281aff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1028",
-      "firstSix": "If antipsychotic medications are used in",
-      "sha256": "a8509ee0253af33102657ebe0f35ed5cf838c23a90b2ace8cecbcab269b1212c"
-    },
-    "study/66s/diagram/1b3783e331406d18c029@87a1a901dd394c48833f6ea46586f6b1bcb41eaf2c5cea52d2cf624810a84710": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1028",
-      "firstSix": "Numerous studies however have now documented",
-      "sha256": "eefd279e13bdb28305a7cc8e6c43750f6a38d7f325bf769b1490874ba2f5c55d"
-    },
     "study/66s/diagram/7ced358bcac1cad147e6@9d22eb2580548999e5dbcef4b04de8ff7b3cc17adf9297d8932d3f32ec05ecd2": {
       "source": "Hazzard 8e",
       "locator": "p. 1027",
@@ -326715,12 +326547,6 @@
       "locator": "p. 1027",
       "firstSix": "Antipsychotics are also widely used off-label",
       "sha256": "72d1981263c990d76d200901652b9f077498dd884394258fcf8660229eaec586"
-    },
-    "study/66s/row/7f3ba2cd7bf08169c3ce@7f3ba2cd7bf08169c3ce8610bc247d24e3afb037ad54da80f8384324bc11ea25": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1030",
-      "firstSix": "The SAFE-T reflects the American Psychiatric",
-      "sha256": "830fa4cc629d1fa0fcd4d4e44ccaa28bd2c270ee5dc5ea7e7ee77e2d0e9c7a47"
     },
     "study/66s/sentence/aa15b6babb485769c4e3@aa15b6babb485769c4e32e3c3cba99c68f2e0917125a9a985c53015e5055cf95": {
       "source": "Hazzard 8e",
@@ -327177,12 +327003,6 @@
       "locator": "p. 1305",
       "firstSix": "Symptomatic recurrence may result from relapse",
       "sha256": "347aa52ab2204c4d7f798b89c29c85dbef7e4d30116377b5497d9991fe666bde"
-    },
-    "study/84s/sentence/a9f381bc21210b492a1b@a9f381bc21210b492a1bc00ec14184c8ea8c598976c1f7bd0c432f15214c8c96": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1305",
-      "firstSix": "Fecal microbiota transplantation is highly effective",
-      "sha256": "2b0fa293bdb6ccd355370bd2a9e7568e2a6841fd6f571a152dbd9834abda18ab"
     },
     "study/84s/sentence/9c7d4622b3e6a05fe935@9c7d4622b3e6a05fe9353a3e6cc25baad5c6622e899c78d24a6ec8af19e854d2": {
       "source": "Hazzard 8e",
@@ -327748,18 +327568,6 @@
       "firstSix": "Nothing by mouth flatus tube and",
       "sha256": "f49dd8dc1d509f03dce932c3c138852670dbd38bec57e261af7516d633f708f7"
     },
-    "study/84s/diagram/79bbbd914348412776d2@5fd783788e268615e2e8a6750fc796102d7612e308386d15525f7c1cb5a28eac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1311",
-      "firstSix": "Neostigmine a cholinesterase inhibitor given in",
-      "sha256": "73b254bb37de427c123706e65642d35cffa237ebfbead02572592436e6a66c02"
-    },
-    "study/84s/diagram/79bbbd914348412776d2@669b7bd2546f37b82fe7510adfa88d7217a2ee5653ac5385da23f19c22265a1b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1311",
-      "firstSix": "Surgical decompression sometimes via placement of",
-      "sha256": "ee4a78f5c899150e30f6b606b93326173b3a41a828f98a5cdd19fe63f1bf1b4f"
-    },
     "study/84s/diagram/54b365a63948e07fc9ef@86be517e8bb4d4756bc26c85d78bf879f06cee05b5c6a8ef97ea926c5f1186d9": {
       "source": "Hazzard 8e",
       "locator": "p. 1311",
@@ -327837,18 +327645,6 @@
       "locator": "p. 1311",
       "firstSix": "Hypotension systolic blood pressure 90 mm",
       "sha256": "9d87c10bbd411aa250a1e749f9133ffc8537d8db7759e81e5fa54c736371e98d"
-    },
-    "study/84s/row/bae60a3e199c952a614d@181ae920e6bb26a2fdedcf41d7da43168fdfaa9bd7e54c4a0d88c0b7f182391e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1310",
-      "firstSix": "The pain frequently is accompanied or",
-      "sha256": "e59de16617537f274c7ad90a5cc293d5c25a4d7fa5f642769bd2a17fbfa17fe4"
-    },
-    "study/84s/row/bae60a3e199c952a614d@8c297f94146430563242f7b650aa27ee2d8070bb75299c849a0d583af0d13d7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1310",
-      "firstSix": "Conventional sigmoidoscopy has some risk of",
-      "sha256": "028e9bdb4cf20b9556c487ba5537a194c4e41b68fad010d0cd64d253d2c66fc7"
     },
     "study/84s/row/93cf0d805582af37d80b@511cb0196c9a5d9776500022662ca9d21bba771c198098107fef849aa0b61881": {
       "source": "Hazzard 8e",
@@ -328011,12 +327807,6 @@
       "locator": "p. 1004",
       "firstSix": "The following features of the pathognomonic",
       "sha256": "3f5a5f6f42dc9d3450ee155d62dca26b85a0e97fe1b4815ab6df78030f68b884"
-    },
-    "study/64s/sentence/e954ca8473468a23a6d9@e954ca8473468a23a6d90ea0ff5eff9ef2fb4f583fb180a71ed9bb0be877da49": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1004",
-      "firstSix": "pretangles and NFTs preferentially affecting superficial",
-      "sha256": "6b8c63ca35a9b458dba8783f065ec06c57cdb70e26ca8b3bd57276fb1c751811"
     },
     "study/64s/sentence/477a569d61038b02bfb2@477a569d61038b02bfb2d409ac5815ce6b7f229115a2a97d0d44b880f137d60e": {
       "source": "Hazzard 8e",
@@ -328306,12 +328096,6 @@
       "firstSix": "In reviewing palliative care interventions offered",
       "sha256": "81149a94752df669714aeeefb79f2f88f187f0c0f0b1060676d3824a52d819fd"
     },
-    "study/70s/sentence/fd18f39124fc42f324fd@fd18f39124fc42f324fdaa38ca287a6f8534462954c29a2c9f5fe24531bbd640": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1080",
-      "firstSix": "In the inpatient setting palliative care",
-      "sha256": "57d146b9cff24f143b895e8045463a47bd093ab648c8ca61484ad0384d6485ac"
-    },
     "study/70s/sentence/69d88361617a3b7b2b60@69d88361617a3b7b2b60505ed0401fab09d2bf075e1a72bb753247e071448916": {
       "source": "Hazzard 8e",
       "locator": "p. 1080",
@@ -328401,12 +328185,6 @@
       "locator": "p. 1082",
       "firstSix": "symptom assessment involvement of social work",
       "sha256": "5b38418f4e24f46c68cdfec17529e608f038d8221bc70cf2d6f20e28b057b127"
-    },
-    "study/70s/sentence/1b60643caa848bbfea56@1b60643caa848bbfea56c704ff30c1b18f52e707a82d7a834020d83077dace47": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1081",
-      "firstSix": "In addition constant turnover of inpatient",
-      "sha256": "a5b13d062675728c1ea96a0afbba5de20745b8eb5313e915ab331c43e04ba763"
     },
     "study/70s/sentence/302630c003af03d9f0f1@302630c003af03d9f0f18f6d9c97999dc273407144e5ed12209f96d08d591fbc": {
       "source": "Hazzard 8e",
@@ -328618,24 +328396,6 @@
       "firstSix": "Access and utilization of hospice care",
       "sha256": "1e753ac743defe15a547a77a5f3bd86fa4fe65b9f4a79901eecc9c80ba80f07d"
     },
-    "study/70s/diagram/aa24d4df5c144e0eee97@a3ff44abbe59f1508356ea8a1109bb35013ff34db7dd33236076b0c2c81682ab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1082",
-      "firstSix": "Hospital admission day 1 Difficult to",
-      "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
-    },
-    "study/70s/diagram/aa24d4df5c144e0eee97@7cd4354d6a5495d891409c6fb27c56343fd1ff2837c810b564fdf24af1894d62": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1082",
-      "firstSix": "Would you be surprised if the",
-      "sha256": "9771cfc2d701e55604cfa92ce0a5d50b320ccb3bacda1c9b251d9219a51945c3"
-    },
-    "study/70s/diagram/aa24d4df5c144e0eee97@4aaaaf60d6844afc070e6255425cd588dd8193adf6f47cc7407dc91af8601fa4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1082",
-      "firstSix": "Hospital admission day 1 Difficult to",
-      "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
-    },
     "study/70s/diagram/572486b09581dca9257b@572486b09581dca9257b39d2641c7559163491ae8e27a3243094cd1ed643e70d": {
       "source": "Hazzard 8e",
       "locator": "p. 1082",
@@ -328804,12 +328564,6 @@
       "firstSix": "Studies have shown that older people",
       "sha256": "b362c056ba96a01657dc7aa9bf6edf0006b0ea981410809b400f9249ba8d5a0b"
     },
-    "study/72s/sentence/27fb847046a2b23fcfeb@27fb847046a2b23fcfeb311707cd3660927cc1432de4dc3474a48f446b5fd882": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1100",
-      "firstSix": "Moral distress occurs when someone or",
-      "sha256": "aa4f27694d4c920aab47ac63a4bf50e2309378a6e5d25c16f74f2b1845dffec6"
-    },
     "study/72s/sentence/597e48075c7ac825b9c0@597e48075c7ac825b9c0783de3740b5682526047238af0e339e53e2d471e9d01": {
       "source": "Hazzard 8e",
       "locator": "p. 1100",
@@ -328840,23 +328594,11 @@
       "firstSix": "Building one's moral resilience may be",
       "sha256": "bba5a230f89b796e69233670d99e1b3db298ab758774944d27ff65689143db92"
     },
-    "study/72s/sentence/9d0a9c0df09d0d2c9e28@9d0a9c0df09d0d2c9e28b5a5a27f02219793f83c39d0a8aef4f89187bf05696c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1098",
-      "firstSix": "Physician aid in dying PAD also",
-      "sha256": "d09256f070d9b459651d59a81ecd0c11d9b6d3a51a66af8e122d4f66db02f8b5"
-    },
     "study/72s/sentence/af797e4b56ab2ca3d248@af797e4b56ab2ca3d2485410942c765d7c7ef3147000b715a4b42527d8bf56a5": {
       "source": "Hazzard 8e",
       "locator": "p. 1106",
       "firstSix": "Euthanasia is a process by which",
       "sha256": "1fd6bb6345affb2ba92380afe3a5891626e79ba5c61c210df85a0c451cff2ec9"
-    },
-    "study/72s/sentence/1e6c5d7550b6b71727cc@1e6c5d7550b6b71727cc689e1a5c0a0a7883cf8a768a3595c39ab87dd3cf18bd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1104",
-      "firstSix": "Proportional palliative sedation is the process",
-      "sha256": "7712f64dfde7716d4c6a55270e2570aef426fc368ab213212a3c14662c5b0870"
     },
     "study/72s/sentence/37b23add9b69583b4fbc@37b23add9b69583b4fbc547773f03781813ca368b3cc9e45c90559752058f8fa": {
       "source": "Hazzard 8e",
@@ -329067,6 +328809,324 @@
       "locator": "p. 1028",
       "firstSix": "However given the lack of safe",
       "sha256": "52e6b4fb0ea740c5551e1bb4cd90c94c3da4ec36fd7d3b370d92f622c869b327"
+    },
+    "study/1s/sentence/2d27559aa56667bf4b8e@2d27559aa56667bf4b8e1b849e3dc04ae3f2c01e92626784697676910af347f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 4",
+      "firstSix": "Mice for example typically live only",
+      "sha256": "dbb8bd68d3ced5fe0f9c8958a1cd251ca2ae3224c415de158da53cf38427ea0c"
+    },
+    "study/1s/sentence/b9610bffbd97e92f3d6d@b9610bffbd97e92f3d6d4d1b584cc411714af1e1454acf060e8df567ba62fc2e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 11",
+      "firstSix": "Stress resistance also seems to play",
+      "sha256": "7378e4682f1283dd2c5f2d361e3b4e7a5765b31e433e8a1b54ea82cec449871f"
+    },
+    "study/1s/sentence/a682c480202191858ada@a682c480202191858adac40111bf974fe00903993de7794ffe81b838b29f0002": {
+      "source": "Hazzard 8e",
+      "locator": "p. 17",
+      "firstSix": "Similarly canagliflozin a widely prescribed drug",
+      "sha256": "8e39cdfcfd94b0d9e64e1762bfcbbbbfa2ff3fdcda325a3785f6d1fb52396a35"
+    },
+    "study/1s/sentence/d31925271f19e2ad2796@d31925271f19e2ad27965857735bc36a35b3f15ec8d2e9d78b4bb3ae556c054f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 19",
+      "firstSix": "Thus far only APOE polymorphisms have",
+      "sha256": "44197b940b3de07a0459eb3ca401178999f946089df82b5109ed2863cda6c914"
+    },
+    "study/1s/sentence/9fc0f47732b8a091bfcf@9fc0f47732b8a091bfcf0a9d1f5a92b448425fd85cc4a55d71af78b368b3c6e9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1120",
+      "firstSix": "The degree of valvular regurgitation caused",
+      "sha256": "3bd0167e6b57d7c28cf79d64c9f218a3348098974e4dbcf72c7882e3e2ca044f"
+    },
+    "study/1s/sentence/40f0d5fbef2819e8da77@40f0d5fbef2819e8da7777203785896fd67a3d66a782a90244add43431552e3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1268",
+      "firstSix": "Approximately 30 of the population shows",
+      "sha256": "c09ef32e6c12b70fb5878457e81a73e929efca57451eaef74f65ab947af80491"
+    },
+    "study/34s/sentence/a26f7300d9078ebc6ff8@a26f7300d9078ebc6ff800f0ce8802ef3ec7351ebf6100417d279bc65b5ec42d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 495",
+      "firstSix": "For example to a person with",
+      "sha256": "c789d2c5ac31b7fbb60373ab0f6eac147566bcea57f3eecd5840cef20e22c6a5"
+    },
+    "study/64s/sentence/48dc484681628421850b@48dc484681628421850bb695444faf4a99215dff92b30885c99e7d6422388feb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1004",
+      "firstSix": "pretangles and NFTs preferentially affecting superficial",
+      "sha256": "6b8c63ca35a9b458dba8783f065ec06c57cdb70e26ca8b3bd57276fb1c751811"
+    },
+    "study/66s/sentence/347f5eebff44c179f6c0@347f5eebff44c179f6c027c777daa777291a2b041f92ceaf2952765ca51a4a6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "The clinical hallmark of delirium is",
+      "sha256": "879d6059c8a1879c94614d64edc67ac18a2f760e179d3e922e3b1fe6fbe20f45"
+    },
+    "study/66s/sentence/e35ef6e3b2b440207fe8@e35ef6e3b2b440207fe8f8ded35e0a47e0a1c2becf35e79d03ad0030a1d9f908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "Further the vast majority of patients",
+      "sha256": "d694b7011eb9d059319e853086357d2a262ab42caf7b44bc8a3a8655c132e978"
+    },
+    "study/66s/sentence/8e04e0ff4824f9b1e456@8e04e0ff4824f9b1e4560ace39a4abab89df52d2257f65817c1dcce15ca8eb36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1026",
+      "firstSix": "Studies suggest that schizophrenia with onset",
+      "sha256": "6cb93eb3dc2533b323a6baf38a19b248da85b01d50931dba4973f9ee5110986e"
+    },
+    "study/66s/sentence/3a9103fa8671249f161f@3a9103fa8671249f161fb0fbbbbc955f1ab92b2fba6770493f5b47c23a0fef65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1031",
+      "firstSix": "Meet with the patient weekly at",
+      "sha256": "1c7badbde687d950ef15615cb3d6dd685b7500feba213c20748cac9b1505f135"
+    },
+    "study/66s/sentence/c2844219156bc846bb74@c2844219156bc846bb74a7ceaa600110fc83f42ee91b019648beebcec494384f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1034",
+      "firstSix": "The recommended starting dose in geriatric",
+      "sha256": "6f8f0fbeee871749a1d4599981bb98d365176c147f6234fe6d114b9984f7b265"
+    },
+    "study/66s/sentence/d864f6dbcb5f7a57b913@d864f6dbcb5f7a57b9138f0e61e929c15bb1f56770c2e0852647162c90f759e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "Lorazepam oxazepam or temazepam are preferred",
+      "sha256": "a4626d1106acfbd888cdcb37b46f674752c89c662b38a6003f59739abbe11351"
+    },
+    "study/66s/sentence/c8fd642610486a4eb37c@c8fd642610486a4eb37ca4b6738b8f261b30ce83ffe8842ff6f10ea13d7ae7d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1038",
+      "firstSix": "To prevent benzodiazepine overuse misuse and",
+      "sha256": "3e15d5075b1da65b1179a48ab5dcee73084ae19e4c6ebc5866038bec1b7a4630"
+    },
+    "study/66s/sentence/6abcbb70f74d9f81ea05@6abcbb70f74d9f81ea05a623b912be4dc2e88dbcac79ad685b6f40fd1f1d3558": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1038",
+      "firstSix": "Considering acetaminophen as the first-line agent",
+      "sha256": "8067ba0b32ccaf1099518218d18544a29d689f4558751c3cd27f4016c48535c5"
+    },
+    "study/66s/diagram/6e5a3c265d082f41ad6d@e718ede889be50a3dd8327fffbcba9b4ce8ddfe0f02a55952ec95393a199ef2c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1037",
+      "firstSix": "In fact often alcohol use treatment",
+      "sha256": "0ec89fcd118be663a29b5ef6ce1eff23bce727de07059bebab9069846345ac3d"
+    },
+    "study/66s/diagram/6e5a3c265d082f41ad6d@ffd35b0c66a9943cf7e0074106db0f41fd8be4bbf8d40a75e8e3c0de56f24a4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1027",
+      "firstSix": "This evaluation may include a physical",
+      "sha256": "c08186b31f72bcb5bc89bd4d5f54096d04d4c7912108a5ce1b782fce1406b55b"
+    },
+    "study/66s/diagram/b590a63f889fcc24a89a@533df7ad9d2fc57257c17db976693b6a9eaf14fe87e2e927f26db2cfbe1c7003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1028",
+      "firstSix": "Whatever treatment plan is implemented the",
+      "sha256": "1107840b9072816cc92edf809c8918d51f46a629fcf4d6e34d3272c1336efefa"
+    },
+    "study/66s/diagram/b590a63f889fcc24a89a@0cb7b6f51afe850935c9f181018ae7ee4bf349f9d5ca39d6cf73208835281aff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1028",
+      "firstSix": "If antipsychotic medications are used in",
+      "sha256": "a8509ee0253af33102657ebe0f35ed5cf838c23a90b2ace8cecbcab269b1212c"
+    },
+    "study/66s/diagram/b590a63f889fcc24a89a@2c8ce420c00e2bdfbd45ceba2bfb347384e6be4c5f606dbf61fbfbb104472d89": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1028",
+      "firstSix": "Standardized measures of behavioral symptoms in",
+      "sha256": "f4a4ee00802c7f47dd5ae3d91cd411bbe482ccf65fc3fd7a21990837b3aae777"
+    },
+    "study/66s/diagram/b590a63f889fcc24a89a@b85aa3d88cbeff32f44196f6958b9f06c9190c1648d61ce849865e1f5cd464d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1028",
+      "firstSix": "Numerous studies however have now documented",
+      "sha256": "eefd279e13bdb28305a7cc8e6c43750f6a38d7f325bf769b1490874ba2f5c55d"
+    },
+    "study/66s/row/4fb6da174d8c98ce9640@4fb6da174d8c98ce9640ee9ba4a0fa1da538067cf1e96d391cac58d72e394310": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1030",
+      "firstSix": "The SAFE-T reflects the American Psychiatric",
+      "sha256": "830fa4cc629d1fa0fcd4d4e44ccaa28bd2c270ee5dc5ea7e7ee77e2d0e9c7a47"
+    },
+    "study/70s/sentence/02e83b7a6cf10ebc946d@02e83b7a6cf10ebc946d465d53cc20742cdf593d30f9930dcf269232b219242c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1080",
+      "firstSix": "There is increasing evidence that inpatient",
+      "sha256": "b2dc22a203fef0872d7ab01a75d7ce854faa0712b1a1b85ee552a129977815ed"
+    },
+    "study/70s/sentence/c3cec71a019adf15d2bb@c3cec71a019adf15d2bb3a3b9528694736d05c77b6160663770c8eda3d32a615": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1081",
+      "firstSix": "In addition constant turnover of inpatient",
+      "sha256": "a5b13d062675728c1ea96a0afbba5de20745b8eb5313e915ab331c43e04ba763"
+    },
+    "study/70s/diagram/24d82524fa836acdec1e@a3ff44abbe59f1508356ea8a1109bb35013ff34db7dd33236076b0c2c81682ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1082",
+      "firstSix": "Hospital admission day 1 Difficult to",
+      "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
+    },
+    "study/70s/diagram/24d82524fa836acdec1e@22f574c19dabc53b547f1d41e844c9fc812078456cb80130011831dbb4e3011b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1082",
+      "firstSix": "Hospital admission day 1 Difficult to",
+      "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
+    },
+    "study/70s/diagram/24d82524fa836acdec1e@4aaaaf60d6844afc070e6255425cd588dd8193adf6f47cc7407dc91af8601fa4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1082",
+      "firstSix": "Hospital admission day 1 Difficult to",
+      "sha256": "2e6ca8cd1addabd55849a6047488104aefd99d5417f8b6270fd0edddb7918d36"
+    },
+    "study/72s/sentence/1dea76673a62160eb277@1dea76673a62160eb2770149907ed6a10a49652e2c76e24536277e6f8ee1c24d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1100",
+      "firstSix": "One theory of moral distress holds",
+      "sha256": "1552b8c4ceaf94ed4f7a2123e4f55c327d2df7f63124e08fed635c70b8cedc2e"
+    },
+    "study/72s/sentence/7cd1641d5ab8ba65189c@7cd1641d5ab8ba65189c53715a30948785dba17726d3e71c3ccc6155750eee38": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1100",
+      "firstSix": "This crescendo of moral residue and",
+      "sha256": "8cdbcc4df7ca16720c91763eb2ad30dd3506b4115a09facad3e95c6782cb55fa"
+    },
+    "study/72s/sentence/89b2d5327b704fd85c7e@89b2d5327b704fd85c7e5306e676855962415a036be07bff52195bf881a69714": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1098",
+      "firstSix": "Physician aid in dying PAD also",
+      "sha256": "d09256f070d9b459651d59a81ecd0c11d9b6d3a51a66af8e122d4f66db02f8b5"
+    },
+    "study/72s/sentence/701c55bed4379eaf61a5@701c55bed4379eaf61a586592654f3d3eccb464fcef0d06993e3110d499c51cb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1104",
+      "firstSix": "Proportional palliative sedation is the process",
+      "sha256": "7712f64dfde7716d4c6a55270e2570aef426fc368ab213212a3c14662c5b0870"
+    },
+    "study/84s/sentence/1af635b675c2b50eb62b@1af635b675c2b50eb62b61e0cb874daa65c6b6818510db4c93fdd4cc1683be13": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Therefore patients with recurrent C difficile",
+      "sha256": "e17464f9cca194933da19f18bf4152c354c5adc0b9fdcc109ad85739e1da8bad"
+    },
+    "study/84s/sentence/36e1041f6906596c8008@36e1041f6906596c800897449268063fe364bba6e59736c7d098e94008317f06": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "In some patients a prolonged taper",
+      "sha256": "9232f4bb9f73b851aece04a8d8c869164b1464621adf91e173329b90e96618af"
+    },
+    "study/84s/sentence/dffc047c7479d63fc294@dffc047c7479d63fc294621c0de6bcc180ee21c07ba37ecd8a45fff1f0583248": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1305",
+      "firstSix": "Fecal microbiota transplantation is highly effective",
+      "sha256": "2b0fa293bdb6ccd355370bd2a9e7568e2a6841fd6f571a152dbd9834abda18ab"
+    },
+    "study/84s/sentence/0a2fada28d7a2cccb10e@0a2fada28d7a2cccb10e28d258992d0d7bdaeb64ee2878f456185e293431e967": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "Systemic glucocorticoids are of no proven",
+      "sha256": "9c9c79a99e77cded7fcdba3692cb918aa631d0e055840eaa29384a0be3de5b6c"
+    },
+    "study/84s/diagram/3e72b2bec164ae30586f@0cbe4cab9e817dadc656acca8734a20fbc79b80c1847e6a18689d1399a8b9775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1311",
+      "firstSix": "Neostigmine a cholinesterase inhibitor given in",
+      "sha256": "73b254bb37de427c123706e65642d35cffa237ebfbead02572592436e6a66c02"
+    },
+    "study/84s/diagram/3e72b2bec164ae30586f@669b7bd2546f37b82fe7510adfa88d7217a2ee5653ac5385da23f19c22265a1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1311",
+      "firstSix": "Surgical decompression sometimes via placement of",
+      "sha256": "ee4a78f5c899150e30f6b606b93326173b3a41a828f98a5cdd19fe63f1bf1b4f"
+    },
+    "study/84s/row/bc3f0c86a6f0bf390f7b@7a564dd7b32c0ea1c8368df3f742ee3d186c6d4ebf1dd562881cd469680edc1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "The pain frequently is accompanied or",
+      "sha256": "e59de16617537f274c7ad90a5cc293d5c25a4d7fa5f642769bd2a17fbfa17fe4"
+    },
+    "study/84s/row/bc3f0c86a6f0bf390f7b@8c297f94146430563242f7b650aa27ee2d8070bb75299c849a0d583af0d13d7a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1310",
+      "firstSix": "Conventional sigmoidoscopy has some risk of",
+      "sha256": "028e9bdb4cf20b9556c487ba5537a194c4e41b68fad010d0cd64d253d2c66fc7"
+    },
+    "study/86s/sentence/dda29a0da43726f18019@dda29a0da43726f18019e05e703d50b515e08e4c82fd515f82e6aca2fe8c5ad5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1338",
+      "firstSix": "TABLE 86-1 EFFECTS OF AGE ON",
+      "sha256": "3b09e24545b2478c817bc33bccc4679213ff99568f3890a20ec4ceaf910e1e14"
+    },
+    "study/86s/sentence/93b24252902c32cb23c2@93b24252902c32cb23c287fe961b5c42b6b2dd2b3a9e95b7f7469c7298d2c33d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1338",
+      "firstSix": "Liver Function Despite the observed changes",
+      "sha256": "6bcc01699a9189ca9e715e105ab38e6ef50552a973dbd2b6d447cdf076a978d9"
+    },
+    "study/86s/sentence/2e6e5cd0720707ee8e04@2e6e5cd0720707ee8e04f10c4b900a5babc68dbb46247ed1b743f82cee31d61f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1341",
+      "firstSix": "Hepatitis B Hepatitis B virus HBV",
+      "sha256": "1dab240cbf8905e96d78a83ef9eccac9915cd5afe3ab1a8763fb4848fa5032c3"
+    },
+    "study/86s/sentence/2b7b1d87af2fd9b4024c@2b7b1d87af2fd9b4024cee08434b5612c59cfd9dcd1b8207a937e8d203a4cc7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1340",
+      "firstSix": "B Microvesicular steatosis indicating mitochondrial injury",
+      "sha256": "421c54cd1939db73169b1cbed280113aaceb4d0abe0a10150d0180983797abf5"
+    },
+    "study/86s/sentence/656115a9b7571963b2eb@656115a9b7571963b2ebb958a9bc774ddf196bde5e7bfc18f83341645e2e88f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1344",
+      "firstSix": "Among those who may benefit from",
+      "sha256": "75b8750f5f4004fd7e755620fc084520885a6f2c341fe6ed1a5f24ea0a053afa"
+    },
+    "study/86s/sentence/b3847f3e9226254a9d9f@b3847f3e9226254a9d9fdc026fde914266204d09575701db2f16b5ab9643be18": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1349",
+      "firstSix": "However the routine use of urgent",
+      "sha256": "9e642ccecc918b84ef53ba2c238e2bb69a1e6b03496d81336624161b2db3fd11"
+    },
+    "study/86s/sentence/025c07daafe0ea112dbb@025c07daafe0ea112dbb0175e9e1c40b69323460e4eacd0827a1c0b99c5fd0f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1349",
+      "firstSix": "Gallstone pancreatitis is treated with ERCP",
+      "sha256": "7a8e9de371e755daed04dce75d75b71dd6f4dd2ec4e498ee5445f5cd0739e4ac"
+    },
+    "study/86s/sentence/a908d543607e1ca151b2@a908d543607e1ca151b210a9f2e6dc5148a24b3413a323f3938844fda1bbb016": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1337",
+      "firstSix": "Chronic fatty liver diseases alcohol-related and",
+      "sha256": "258accf1c76444e1acca34940ffc224ffb834d839fbe83373bbaa42efda02e7d"
+    },
+    "study/86s/row/bf68b95a798b681bb682@6ddd7cf82722b5b6bffcc28ef63869688421d098123ce2ba88eeb6cbc9fdd8f6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1350",
+      "firstSix": "TABLE 86-9 IMAGING FEATURES OF PANCREATIC",
+      "sha256": "0c6a6e1152cc5190c702afcdfb833414ed5842d870c078e31f0f8f520c9d94c9"
+    },
+    "study/86s/row/bf68b95a798b681bb682@0f4b6e4f15098496cb7d4fd37e1b70296e7380904a89d43b614b2bd94269cf6e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1350",
+      "firstSix": "TABLE 86-9 IMAGING FEATURES OF PANCREATIC",
+      "sha256": "0c6a6e1152cc5190c702afcdfb833414ed5842d870c078e31f0f8f520c9d94c9"
+    },
+    "study/86s/row/bf68b95a798b681bb682@4f4d4232ed1524310371c60b08dc0526a91cfc5e9de8f71c6a2254722af4fbf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1350",
+      "firstSix": "Given the high malignant potential mucinous",
+      "sha256": "e32d4538af5908d17d1a66d7bea19dedf5444487b05bc82243487aece199ce05"
+    },
+    "study/86s/row/e4c53c4bba76b4defbe3@5ec6118e127f3784eaafe830462224e2dceb6f17566dbee28355a0c3336e5ff7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1346",
+      "firstSix": "One study of ERCP in the",
+      "sha256": "340eb2e1384f18b512444638c7ba9c861de90365d9a8060a449d1193327f9a84"
+    },
+    "study/86s/row/e4c53c4bba76b4defbe3@0dd78811ec9415eec82cfba06628e46ff880679e057f79a2ae3352195f009868": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1346",
+      "firstSix": "The rate of recurrence of symptomatic",
+      "sha256": "aee57d21cdae507fb37a28c0da085288ad4620c6e85be9025ee67d86887a0fe1"
     }
   },
   "corrections": {
@@ -360823,8 +360883,8 @@
       "change": "6fc57509fe7c2fd04c8631801c78ccb4b98c74d10494346c9c65db776a250aad"
     },
     "study/1s": {
-      "issue": "prose-2512/s12/1s",
-      "change": "8064e268d2b5aff1fcd2c01b9a4d5ad79196fd466b4b036c384b79d769eb90c5"
+      "issue": "prose-2512/s25/1s",
+      "change": "1baa26b82744ba66272379e6be4d63097f7a3c985c9416006e692e8562212a7c"
     },
     "study/20s": {
       "issue": "hazzard-study#ch20",
@@ -361027,8 +361087,8 @@
       "change": "7a0de9b5d416f7337e8558f5ce81c4d14392100138882e02cecd2a108e266fe8"
     },
     "study/66s": {
-      "issue": "prose-2512/s12/66s",
-      "change": "4d602d8856992c84dbbde90e85956aec57376b66dbb0c4cf61c6924f94c39bd0"
+      "issue": "prose-2512/s25/66s",
+      "change": "4268fba6c378daa95e12eb0bc09ea4a4f092dbb750158c11241aed89a2364fd1"
     },
     "study/67s": {
       "change": "b8aef3eb9757d3a4f9f57bc6b709febb929aa6e41b2a21cd14849413d678d9aa",
@@ -361047,16 +361107,16 @@
       "change": "58c1c12c45164bbe74d5882d283b52ca016ee5a538a329c98478860497dac566"
     },
     "study/70s": {
-      "issue": "prose-2512/s12/70s",
-      "change": "6e122d35af26e7f5b5b1a7039ec1a2634ccb8e4fbf1810f970542158709f5032"
+      "issue": "prose-2512/s25/70s",
+      "change": "225aafebc9a970706d816c68a73e08393a0b3ae3d95110a70ec1c2240809a0e7"
     },
     "study/71s": {
       "issue": "r5-held/follow#3",
       "change": "e88092fa7fd2dca9f1e24cdf37d8a19db1ee7c70fe1275e9ff33b4b8c8258221"
     },
     "study/72s": {
-      "issue": "prose-2512/s12/72s",
-      "change": "ddaef65d84e262400cfca720047ef8f0f52a8cf467843fdc69bee80c697d414d"
+      "issue": "prose-2512/s25/72s",
+      "change": "aa5402416853e4ce90a6b3713f9c15d775d27020ac4c75ee3dd21c6f61384a85"
     },
     "study/73s": {
       "change": "b33a526b217ff868d58dcbd10f89d7c32886fac6e10228315e84beffba5d3411",
@@ -361107,16 +361167,16 @@
       "change": "af9d74aca693b676e7ea83c68cbfcab86384d1985f206f8d4c82a30f7d5a3a3d"
     },
     "study/84s": {
-      "issue": "prose-2512/s12/84s",
-      "change": "a7c7448e1a304cd548d7505c1d1b73d513d43d2f4c7e305a900cc359b6a03c60"
+      "issue": "prose-2512/s25/84s",
+      "change": "c9295831e0b21e54fc12485b4ad457a4d425f71b8ea1a94129cc2eee4e20079e"
     },
     "study/85s": {
       "change": "d80e8f38074b230ec083336422d25cb054808883dc39cc4bc5461176d5ab14a4",
       "issue": "caveats-2512/s1/85s"
     },
     "study/86s": {
-      "issue": "prose-2512/s12/86s",
-      "change": "9d4c252c5240fc96460ca346dd562391bfbbb263f1a6331e1d7d82420c86494c"
+      "issue": "prose-2512/s25/86s",
+      "change": "cd47893c140a1fd2e12f951658c6943ca43a07e274654ef2738ebb3505564862"
     },
     "study/87s": {
       "issue": "hazzard-lastwalk-agy-2512/W04-03",

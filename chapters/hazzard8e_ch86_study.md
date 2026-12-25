@@ -41,7 +41,7 @@ Start hepatically cleared drugs **30% to 40% lower** than middle-aged doses and 
 
 ### Nonalcoholic fatty liver disease and steatohepatitis
 
-Alcohol-related and non-alcohol-related fatty liver diseases are common causes of end-stage liver disease in older patients in developed countries. **Nonalcoholic fatty liver disease (NAFLD)** requires more than 5% hepatic steatosis on imaging or histology after excluding secondary causes. Nonalcoholic steatohepatitis (NASH) adds lobular inflammation and hepatocyte injury.
+Alcohol-related and non-alcohol-related fatty liver diseases are the two most common causes of end-stage liver disease in older patients in developed countries. **Nonalcoholic fatty liver disease (NAFLD)** requires more than 5% hepatic steatosis on imaging or histology after excluding secondary causes. Nonalcoholic steatohepatitis (NASH) adds lobular inflammation and hepatocyte injury.
 
 Patients with metabolic syndrome are at high risk. Its components are hypertension, insulin resistance, central adiposity, high body mass index (BMI), and dyslipidemia. In one multicenter study, older NAFLD patients had higher rates of **steatohepatitis and advanced fibrosis** than younger patients.
 
@@ -357,7 +357,7 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 |---|---|---|
 | Pseudocyst | Inflammatory cells; amylase **above 250 U/L**, CEA **below 192 ng/mL** | None; post-pancreatitis, drain only if symptomatic |
 | Serous cystadenoma (SCN) | Glycogen-rich cells; amylase **below 250 U/L**, CEA **below 10 ng/mL** | The risk is extremely low. It is nearly 30% of cystic neoplasms and is commonest in women over 70. It has a central scar. |
-| Mucinous cystic neoplasm (MCN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | The malignancy risk is **up to 20%**. It has peripheral calcification and no duct link. **Resect** it if she is fit. |
+| Mucinous cystic neoplasm (MCN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | The malignancy risk is **up to 20%**. It has peripheral calcification and no duct link. **Resect** it if the patient is fit. |
 | Intraductal papillary mucinous neoplasm (IPMN) | Mucin cells, possibly with dysplasia; amylase **below 250 U/L**, CEA **above 192 ng/mL** | Main-duct risk is **50%**, so **resect**. Branch-duct risk is **10%**, so resect or monitor. It communicates with the duct. |
 
 **How to read pancreatic cyst fluid analysis**
@@ -398,7 +398,7 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 | Over age 70 | Comorbidities often preclude liver transplant. Transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | — |
 | CBD stone sensitivity | Ultrasound has 20% to 38% sensitivity for common bile duct (CBD) stones. Endoscopic ultrasound has 94%. | — |
 | 57%–100% | MRCP sensitivity for CBD stones | — |
-| Over age 80 | Endoscopic retrograde cholangiopancreatography (ERCP) complications were 6.8%, against 5.1% below 80. Symptomatic CBD stones recurred in 20%, against 4% at age 50 or younger. | — |
+| Over age 80 | Endoscopic retrograde cholangiopancreatography (ERCP) complications were 6.8% in one study, against 5.1% below 80. Symptomatic CBD stones recurred in 20%, against 4% at age 50 or younger. | — |
 | 3 times ULN or more | Amylase or lipase level typical of acute pancreatitis (ULN, upper limit of normal). | — |
 | Under 250 U/L | Cyst amylase for serous cystadenoma (SCN), mucinous cystic neoplasm (MCN) and intraductal papillary mucinous neoplasm (IPMN)<span class="study-source-link"> (Table 86-9)</span>. Pseudocysts are above 250 U/L. | — |
 | Under 10 ng/mL | Cyst carcinoembryonic antigen (CEA) favoring SCN. | — |
