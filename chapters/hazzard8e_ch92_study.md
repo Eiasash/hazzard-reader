@@ -229,7 +229,7 @@ For small HCC (≤3 cm and ≤3 nodules), the randomized SURF trial compared sur
 
 In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib. Lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line options include regorafenib (RESORCE) and cabozantinib, whose benefit appears similar regardless of age.
 
-> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic screening and band ligation or carvedilol for large/high-risk varices, or alternative first-line therapy such as durvalumab–tremelimumab) first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab — AASLD HCC guidance; IMbrave050 update, J Hepatol.
+> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic screening and band ligation or carvedilol for large/high-risk varices, or alternative first-line therapy such as durvalumab–tremelimumab) first-line. Give no adjuvant or neoadjuvant systemic therapy with resection or ablation, because the early benefit of atezolizumab–bevacizumab was not sustained<span class="study-source-link"> — AASLD critical update (Taddei et al.), Hepatology 2025, statement 32; IMbrave050 update, J Hepatol</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e p. 662; Singal et al., Hepatology 2023 (AASLD HCC guidance); Yopp et al., J Hepatol 2026 (IMbrave050 update); Kawaguchi et al. JCO 2025 (SURF)</p>
 

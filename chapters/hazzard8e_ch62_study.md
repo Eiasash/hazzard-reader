@@ -362,13 +362,17 @@ Sudden onset cannot distinguish ischemia from bleeding, so urgent brain imaging 
 
 #### Emergency reversal, blood pressure, and surgery
 
-Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin. For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**. Lowering systolic pressure to 140 mm Hg is likely safe when presenting pressure is 150 to 220 mm Hg.
+Stop antithrombotics immediately and avoid empiric platelet transfusion unless neurosurgery is planned. Empiric platelet transfusion worsened death or dependence, and a stable repeat scan never reverses warfarin. For warfarin-associated ICH, Hazzard lists **IV vitamin K plus fresh frozen plasma or cryoprecipitate, or PCC**. Hazzard lowers systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg when it is above 220 mm Hg.
 
-Above 220 mm Hg, infuse therapy targeting 140 to 160 mm Hg while avoiding abrupt drops below 140 mm Hg. Evacuate cerebellar hematomas **larger than 3 cm** with neurologic worsening, brainstem compression, or hydrocephalus. The Surgical Trial for Intracerebral Hemorrhage (STICH) showed no overall benefit from routine supratentorial surgery.
+> Current practice (not the book): The book aims for about 140 mm Hg; the target is now 130 to 140 mm Hg within 30 to 60 minutes of starting treatment when systolic pressure is 140 to 220 mm Hg, and it is reached more slowly above that<span class="study-source-link"> — AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.1</span>.
 
-> Current practice (not the book): For dabigatran-associated ICH, ESO/EANS suggests immediate idarucizumab. In acute ICH within 15 hours of the last dose of apixaban or rivaroxaban, the balance of benefits and harms of andexanet alfa remains uncertain. Consider prothrombin complex concentrate (PCC) for factor Xa inhibitor reversal only if andexanet is unavailable<span class="study-source-link"> — ESO/EANS, 2025, Table 2 and accompanying text</span>.
+Evacuate cerebellar hematomas **larger than 3 cm** with neurologic worsening, brainstem compression, or hydrocephalus.
 
-> Current practice (not the book): For warfarin-associated intracerebral hemorrhage (ICH), use four-factor prothrombin complex concentrate (PCC) with intravenous vitamin K in preference to fresh frozen plasma at INR ≥2.0. For INR 1.3–1.9, four-factor PCC (10 IU/kg) with intravenous vitamin K is recommended by ESO/EANS<span class="study-source-link"> — ESO 2019, ESO/EANS 2025 Table 2 and AHA/ASA 2022 ICH guideline, section 5.2.1</span>.
+> Current practice (not the book): The book found no overall benefit from routine surgery for other hematomas (STICH trial); minimally invasive evacuation within 24 to 48 hours is now recommended for a lobar hematoma of 30 to 80 mL with moderate to severe deficit, in a patient under 80 with a Glasgow Coma Scale score of 5 to 14 and no earlier disability<span class="study-source-link"> — AHA/ASA intracerebral hemorrhage guideline, 2026, section 5.1.1</span>.
+
+> Current practice (not the book): For dabigatran-associated ICH, ESO/EANS suggests immediate idarucizumab. In acute ICH within 15 hours of the last dose of apixaban or rivaroxaban, the balance of benefits and harms of andexanet alfa remains uncertain. European guidance keeps prothrombin complex concentrate (PCC) for when andexanet is unavailable; American guidance, written after andexanet left the US market, accepts four-factor or activated PCC<span class="study-source-link"> — ESO/EANS, 2025, Table 2 and accompanying text; AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.2.1</span>.
+
+> Current practice (not the book): For warfarin-associated intracerebral hemorrhage (ICH), use four-factor prothrombin complex concentrate (PCC) with intravenous vitamin K in preference to fresh frozen plasma at INR ≥2.0. For INR 1.3–1.9, four-factor PCC (10 IU/kg) with intravenous vitamin K is recommended by ESO/EANS<span class="study-source-link"> — ESO 2019, ESO/EANS 2025 Table 2 and AHA/ASA 2026 ICH guideline, section 4.2.1</span>.
 
 ### Seizures after stroke
 
@@ -396,7 +400,7 @@ In normal pressure hydrocephalus, patients present with gait or balance disturba
 
 > Current practice (not the book): For persistent or progressive chronic hydrocephalus, NICE advises considering CSF drainage or diversion. Use a temporary drainage trial first if permanent benefit is uncertain — NICE subarachnoid hemorrhage guideline.
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH clinical update, 2022, slide 13; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p975">pp. 975–978</a>; <a href="?chapter=57#p876">Ch. 57 p. 876</a>; <a href="?chapter=62#ch62-seizure">Harrison 21e p. 3310</a>; ESO anticoagulant reversal in ICH guideline (Christensen et al., <em>Eur Stroke J</em> 2019, PMID 31903428); ESO/EANS spontaneous intracerebral haemorrhage guideline, 2025, Table 2; AHA/ASA spontaneous ICH guideline (Ziai et al.), 2026, sections 4.1, 4.2.1 and 5.1.1; NICE guideline NG228 (subarachnoid haemorrhage, 2022, recs 1.1.11, 1.1.13, 1.3.5)</p>
 
 ## Recovery and goals of care
 
@@ -702,7 +706,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN III midbrain); Wallenbe
 
 <details class="study-self-check" data-check-key="62s:recall-12"><summary>How do pontine and cerebellar hemorrhages present differently, and what BP target applies in acute ICH?</summary>
 
-<strong>Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils</strong>; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP 150–220→140 mmHg (140–160 IV if >220; avoid <140). [pp. <a href="?chapter=62#p975">975</a>, <a href="?chapter=62#p977">977</a>]
+<strong>Pontine: coma, quadriplegia, impaired horizontal gaze, pinpoint pupils</strong>; cerebellar: headache, vertigo, nausea/vomiting, ataxia (compression coma); SBP target: book about 140 mmHg (140–160 if >220), now 130–140 mmHg. [pp. <a href="?chapter=62#p975">975</a>, <a href="?chapter=62#p977">977</a>]
 
 </details>
 
@@ -871,7 +875,7 @@ Crossed signs localize to <strong>brainstem</strong> (CN III midbrain); Wallenbe
 
 ### Intracranial hemorrhage and complications
 
-- **Acute ICH blood pressure stability:** In patients presenting with SBP **150–220 mm Hg** without contraindication, lowering SBP to **140 mm Hg** and maintaining within **130–150 mm Hg** is safe and reasonable, and **avoiding large BP fluctuations** can improve outcomes.
+- **Acute ICH blood pressure stability:** Ham's lowers SBP to **140 mm Hg** and keeps it close to that; the target is now **130–140 mm Hg** for a presenting SBP up to **220 mm Hg**, and **avoiding large BP fluctuations** can improve outcomes.
 - **Post-stroke seizures — timing and AED choice:** About **45%** of epilepsy above age 65 occurs in patients with prior stroke. Ham's distinguishes **early seizures (≤2 weeks)** (acute excitotoxicity and blood-brain barrier disruption) from **late seizures (>2 weeks)** (chronic hyperexcitability and synaptic plasticity). Routine AED prophylaxis is not recommended, but documented post-stroke seizures carry high recurrence risk and require treatment: limited RCTs show similar efficacy for **lamotrigine, levetiracetam, and gabapentin**, with **fewer side effects on lamotrigine** and **~80% seizure control** in two small **levetiracetam** trials.
 
 <p class="section-sources">Sources: Ham's 8e, p. 623</p>

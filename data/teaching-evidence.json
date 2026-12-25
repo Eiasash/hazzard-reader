@@ -139438,12 +139438,6 @@
       "firstSix": "The CheckMate 577 trial demonstrated that",
       "sha256": "b1a56e04bf6570c02903e25aba5f72def237d0917822eeaa9f6baaf3ae658c56"
     },
-    "study/92s/sentence/d1800b699bb39a9994a8@d1800b699bb39a9994a8e2216c67cb179cc9af39c0b023ab6007b704abb69e5e": {
-      "source": "guidelines/PubMed-41580093-Yopp-2026-IMbrave050-updated-adjuvant-atezolizumab-bevacizumab-JHepatol-abstract.txt",
-      "locator": "section: IMPACT AND IMPLICATIONS",
-      "firstSix": "IMbrave050 was the first immunotherapy study",
-      "sha256": "39f319db14cafea3d603dc60dadcf1f83cfba6453b0b39563a18d3eceb7a027f"
-    },
     "study/92s/sentence/f1dbdf8e1b4de3ed3318@f1dbdf8e1b4de3ed331834bc7cffd9e2881f2a8fb4b925a38f73914cde771817": {
       "source": "Harrison 22e",
       "locator": "p. 658",
@@ -219690,12 +219684,6 @@
       "locator": "p. 960",
       "firstSix": "Twenty percent of the time one",
       "sha256": "7c1013bc0cba033a1c8d704fdf7a4403b80aa7082daa275aea25ee509eb19467"
-    },
-    "study/62s/sentence/ec9292a1b5f6dfb880ee@ec9292a1b5f6dfb880ee9a684d4e98e8005aacefd3a8bd557ea5f6649a0d1f5a": {
-      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
-      "locator": "section: Table 2.",
-      "firstSix": "99 Given the high risk of",
-      "sha256": "607239e6bee1c4db2a5667c13abf327ec2515bc44eccaf60003ee955ea8fc994"
     },
     "study/73s/row/828025e71be8e84537f4@1befe600c7c3ba54969d63a9ae923a94d5d4baafb59fe923f9ca084d956eed39": {
       "source": "Hazzard 8e",
@@ -305434,6 +305422,102 @@
       "locator": "PDF p. 2",
       "sha256": "95e41ef3816685d7841c4e19024e3842b3791fcf85baef7f2e1a1fbd262b6a70",
       "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
+    },
+    "flashcard/ch62-study-recall-12@62d1ebfcb8013f939a1fd0fdcb792c54ea5484633da7f4bfda3e34daaec4cda4": {
+      "firstSix": "In patients with mild to moderate",
+      "locator": "section: p. e25",
+      "sha256": "31be6e625667fddffe8091ed66f7fdedb4acff359406856c670656f293eb71c4",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/0646e904479a8f89fa8c@0646e904479a8f89fa8cc23db278f00e5d4152b9a9c76097794f88459e839f84": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/072227dc8475b8d731f2@072227dc8475b8d731f24f786f78f5049ba040d9de34edd002846aa22f9d1ce8": {
+      "firstSix": "For patients with lobar supratentorial ICH",
+      "locator": "section: p. e49",
+      "sha256": "75e20b08dc835e84b04729e4f2fa6df702590c8a49fc59808ee77e6b8d22fdaa",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/646c43c3b5a3c6e43512@646c43c3b5a3c6e43512deda6710b80959b648036e933cb46f17f5103dd98e36": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/692bb0b1e5be5a4540be@692bb0b1e5be5a4540be7f3fc621ad69bc14707a011f5882d35a865500d377a6": {
+      "firstSix": "In patients with direct factor Xa",
+      "locator": "section: p. e27",
+      "sha256": "70c5044ad90bec95b1af6bb3ff8060923827117ece9fb275f19298c00e9d572a",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/77983a5bd54f56b58125@77983a5bd54f56b581259fcd3c431aa7e43e48a1b156faa1fc1281e8c5be63a4": {
+      "firstSix": "For patients presenting with SBP 220",
+      "locator": "p. 977",
+      "sha256": "1f51234cda748532cd021b8e0807561a0c81c55b6a3a47977048153666326fbc",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/sentence/d2c3aa9904f37444abfe@d2c3aa9904f37444abfead5cb42b81140d69e07658c6fcef9c0339c8c0bc14a9": {
+      "firstSix": "In patients with mild to moderate",
+      "locator": "section: p. e25",
+      "sha256": "31be6e625667fddffe8091ed66f7fdedb4acff359406856c670656f293eb71c4",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/92s/sentence/2dda4d6196ef95a95ad3@2dda4d6196ef95a95ad3f0dcd9f736abb2dcb04efd0aa096869ce42a7e59a2e9": {
+      "firstSix": "AASLD advises against the use of",
+      "locator": "section: Guidance statement",
+      "sha256": "99c3a6a6b53695636bfd92730812e8a5296093d05b772ca633272b9b58cf4437",
+      "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html"
+    },
+    "study/H439s/sentence/55b333cb33acc5d5bda1@55b333cb33acc5d5bda13ec8b855b7d2ef18caa147e2c397d4b1bf23b809f965": {
+      "firstSix": "In patients with spontaneous ICH it",
+      "locator": "section: p. e70",
+      "sha256": "b7e9faaae3bfc6e8e358edf6432c6b08f9adb57569937e5ffd836dc06001c3b4",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/H439s/sentence/74ac969092791bb4f3b3@74ac969092791bb4f3b3265a41f7bbd2d2141a8a39a68d0f3f910c39db8707c7": {
+      "firstSix": "While the specific optimal target remains",
+      "locator": "p. 3453",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "source": "Harrison 22e"
+    },
+    "study/H439s/sentence/a2dfa8282969dc4be81a@a2dfa8282969dc4be81a85c810748b4a2368cb35e381698da437f8ac1476e8dc": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/H439s/sentence/a87f51200b4bd05effd3@a87f51200b4bd05effd3d0cbff00e146d97fa1e93d903fea667287486bdf01dd": {
+      "firstSix": "For patients with lobar supratentorial ICH",
+      "locator": "section: p. e49",
+      "sha256": "75e20b08dc835e84b04729e4f2fa6df702590c8a49fc59808ee77e6b8d22fdaa",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/H439s/sentence/b5fc4e62caaecaae9548@b5fc4e62caaecaae9548f898dfe4172555d268db299480c61c8658199b922ee8": {
+      "firstSix": "INTERACT2 randomized patients with spontaneous ICH",
+      "locator": "p. 3453",
+      "sha256": "540a7491d38bd9f5ed7a5b85686431930f8c92cdcb49e558057ccc8542fb051a",
+      "source": "Harrison 22e"
+    },
+    "study/articles/sentence/03bcc0e904a7c81f0a51@03bcc0e904a7c81f0a51a1a36b120967e963abf8760abedf3aa9cdb265bf8448": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/articles/sentence/5fd47f883a8c5046506c@5fd47f883a8c5046506c6450b53a08f5d43883fe5b50dcfaed993b9d4ebc0265": {
+      "firstSix": "While the specific optimal target remains",
+      "locator": "p. 3453",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "source": "Harrison 22e"
+    },
+    "study/articles/sentence/918d38dd9e5359f28948@918d38dd9e5359f28948bbc159fe926dfaa546f7ab243dd11b188ab513a1c884": {
+      "firstSix": "For patients with lobar supratentorial ICH",
+      "locator": "section: p. e49",
+      "sha256": "75e20b08dc835e84b04729e4f2fa6df702590c8a49fc59808ee77e6b8d22fdaa",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
     }
   },
   "corrections": {
@@ -309294,8 +309378,8 @@
       "issue": "numbers-n2#40"
     },
     "flashcard/ch62-study-recall-12": {
-      "change": "410032ee223dcad795eaabdc0b9c6652e8000c4a2a0798af78494c0a1d091513",
-      "issue": "numbers-n2#48"
+      "issue": "editions-2512/flashcard-ch62-study-recall-12",
+      "change": "851e4c0ab7922abab2888a08724436d471f8ea31b7aa3c0644ec2ba405d405d1"
     },
     "flashcard/ch62-study-recall-6": {
       "change": "8051df6d08cf82d9091c684f2bcd756f672f661d227213eaea3b853dbcdefe05",
@@ -309442,8 +309526,8 @@
       "change": "2fff95f5e77dc416b61cd2b11c4ca4596dddc54eecb717808e37a5761d12d659"
     },
     "study/62s": {
-      "issue": "agystudy-6/ch62-reversal-ABCD2-PCA",
-      "change": "83debe3fa6d4709052b9e4cabcae7a835bff9858fbffa5d9c3ecd5693c59b7bf"
+      "issue": "editions-2512/study-62s",
+      "change": "b1b714b680d0b9b65f48950e139c122b699b80737f0f1a469e6f3acafd2cd420"
     },
     "study/65s": {
       "issue": "hazzard-study#ch65",
@@ -309482,8 +309566,8 @@
       "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
-      "issue": "hazzard-study#ch92",
-      "change": "8f4ab535d2d92d2afc2947c3cca4d600be5ab05f933822529fb24f09b8082855"
+      "issue": "editions-2512/study-92s",
+      "change": "184123de3521c8fa3189c54f819b2805d2bcd29a52cad749744d0a180d5926e0"
     },
     "study/95s": {
       "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
@@ -311006,8 +311090,8 @@
       "change": "cce2bb0864f7426de599490a50506ec42afc496c1c3e5a0a45652905ca1b68fb"
     },
     "study/H439s": {
-      "change": "6772d7ba9f5c3f22ba4fd7efda1946eebe34f96c5b7cb3c6d14984d66ece20e6",
-      "issue": "fix-agy-2412/H439s"
+      "issue": "editions-2512/study-H439s",
+      "change": "812455258ce5e933f105f326dab819dcac0426a2f63bce18714eefcff8b56bed"
     },
     "flashcard/ch62-study-clinical-dwi": {
       "issue": "r2-pg9#29",
@@ -311758,8 +311842,8 @@
       "issue": "Harrison-review-originals-2412"
     },
     "study/articles": {
-      "change": "72746044cbb39997fec0d899acc53cd74ba902190087cb1186acfb6c9a379fa1",
-      "issue": "fix-agy-2412/articles"
+      "issue": "editions-2512/study-articles",
+      "change": "20d94951b944238b652954b27fe286b73d2dd2cf481268e2eaef41cffd670627"
     },
     "study/40s": {
       "issue": "hazzard-study#ch40",
