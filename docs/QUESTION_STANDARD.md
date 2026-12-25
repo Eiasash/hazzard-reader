@@ -185,6 +185,8 @@ Only `mcq-1b9947447ef263b529e44bd0` (2020 Q62) and `mcq-3d120d60b44ebbce0e55c23d
 
 ## Audits and finding levels
 
+**Read (Eias, 26.12.2026).** An explanation is good when the doctor who chose the wrong answer closes it knowing why he was wrong and what to do with the next patient like this one. Passing the checks, true sentences and a right source are not enough, and no item is ever reported as fine. Say what he takes away, or what is missing.
+
 **Read (Eias, 19.12.2026).**
 
 - MUST FIX: the key is wrong or unsupported by the cited source; more than one choice is defensible; the stem contradicts its source; a giveaway the blind test confirms.
