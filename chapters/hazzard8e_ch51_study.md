@@ -430,7 +430,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | Denosumab (60 mg subcutaneous [SC] every 6 mo) | 68% vertebral, 40% hip, 20% nonvertebral (3 yr); effect lost by 12 mo with rebound vertebral fractures: switch to another antiresorptive; rare osteonecrosis of the jaw | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2026, 2022 |
 | Glucocorticoid osteoporosis (GIOP) | ~30% prevalence; loss typically first 6 mo, usually ≥7.5 mg/d >3 mo | [p. 769](?chapter=51#p769) · 2026, 2025 |
 | Teriparatide (20 mcg SC/d) | 65% vertebral, 53% nonvertebral (18 mo); max 2 yr (rat osteosarcoma), up to 3 in Israel if risk stays high; T-score <−3.5 or fracture <−2.5; antiresorptive next | [p. 774](?chapter=51#p774), [p. 776](?chapter=51#p776) · 2024 |
-| Calcium & vitamin D | Calcium 1,200–1,500 mg/d (men >65, postmenopausal); vitamin D ≥800 international units (IU)/d (up to 2,000+ IU/d for ≥75 nmol/L) | [p. 772](?chapter=51#p772) · 2023, 2020 |
+| Calcium & vitamin D | Calcium 1,200–1,500 mg/d (men >65, postmenopausal). Vitamin D ≥800 international units (IU)/d (up to 2,000+ IU/d for ≥75 nmol/L). Nutrition target: 1,000–1,200 mg daily<span class="study-source-link"> [Ch. 30]</span> | <span class="study-source-link"><a href="?chapter=51#p772">p. 772</a>, <a href="?chapter=30#p420">Ch. 30, p. 420</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Osteonecrosis of jaw (ONJ) | Unhealed at 8 wk; 0.001%–0.01% (IV), 0.02%–0.06% (oral); do not delay therapy | [p. 776](?chapter=51#p776), [p. 777](?chapter=51#p777) · 2022 |
 | Repeat fracture risk | 20% at 1 yr; 50% in 10 yr (half in 2 yr); equals 10 yr aging | [p. 768](?chapter=51#p768), [p. 770](?chapter=51#p770) · 2022 |
 | Bisphosphonate holiday | May consider at 3–5 yr (low/moderate risk; ≥6 yr equals placebo); high risk >5 yr | [p. 777](?chapter=51#p777) · 2021 |
@@ -658,7 +658,7 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 
 <details class="study-self-check" data-check-key="51s:recall-9"><summary>What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?</summary>
 
-<strong>Elemental calcium 1,200–1,500 mg/day</strong> for postmenopausal women and men older than 65 [<a href="?chapter=51#p772">p. 772</a>]. <strong>Vitamin D at least 800 IU/day</strong> [<a href="?chapter=51#p772">p. 772</a>]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [<a href="?chapter=51#p772">p. 772</a>]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [<a href="?chapter=51#p773">p. 773</a>].
+<strong>Elemental calcium 1,200–1,500 mg/day</strong> for postmenopausal women and men older than 65 [<a href="?chapter=51#p772">p. 772</a>]. <strong>Vitamin D at least 800 IU/day</strong> [<a href="?chapter=51#p772">p. 772</a>]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [<a href="?chapter=51#p772">p. 772</a>]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [<a href="?chapter=51#p773">p. 773</a>]. The nutrition chapter advises 1,000–1,200 mg daily.
 
 </details>
 

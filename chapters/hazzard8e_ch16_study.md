@@ -317,7 +317,7 @@ Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must 
 **Complex Nursing (סיעודי מורכב, Circular 4/2010)** requires permanent Nursing or Cognitively Frail status first. The resident must also meet one of seven high-burden criteria:
 
 - Unstable nursing status requiring continuous monitoring.
-- Grade 3 to 4 or unstageable full-thickness pressure ulcer (grade 2 or lower stays in regular nursing).
+- Grade 3 to 4 pressure ulcer (lower grades stay in regular nursing).
 - Prolonged IV fluids or medications.
 - Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy.
 - Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.
@@ -425,7 +425,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 | Number | What it means | Asked? |
 |---|---|---|
-| Stage 3–4 or unstageable ulcer | Complex nursing if permanently dependent; does not bar rehab unless preventing therapy | 2026, 2025, 2022 |
+| Grade 3–4 ulcer | Complex nursing if permanently dependent; does not bar rehab unless preventing therapy | <span class="exam-chip">2026, 2025, 2022</span> |
 | 2–4+/day; <300–400 mL residual | Intermittent catheterization schedule and residual target lowering symptomatic urinary tract infection risk vs chronic catheter | 2025 |
 | ≥40% mental disability (age ≥18) | Community mental-health rehabilitation eligibility (נכה נפש) | 2024 |
 | Stage ≤2 pressure ulcer | Managed in regular nursing (סיעודי) ward | 2023 |
@@ -613,7 +613,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 בהתקיים תנאי הסף, נדרש עומס טיפולי סיעודי ורפואי הנובע **מאחד משבעה מצבים מוגדרים** (סעיפים 4.3.1–4.3.7, עמ׳ 2):
 
 1. **מטופל סיעודי במצב בלתי יציב** הסובל מבעיות רפואיות שאינן דורשות אשפוז בבית חולים כללי, אך מחייבות טיפול וניטור רפואי רצוף (למעט החריגים שבסעיף 5).
-2. **פצע לחץ בדרגה 3–4 בעור** (החוזר אינו מזכיר פצע שאינו ניתן לדירוג; פצע כזה הוא אובדן רקמה בעובי מלא שעומקו מוסתר, ובהסרת הנמק או הגלד מתגלה דרגה 3 או 4 — Hazzard עמ׳ 688): דרגה **3** היא כיב שטחי עם אובדן העור וחלק מהרקמה התת־עורית, ודרגה **4** היא כיב עמוק המגיע עד לרקמת השריר או העצם. פצע בדרגה **2** ומטה כשלעצמו מטופל במחלקה סיעודית רגילה.
+2. **פצע לחץ בדרגה 3–4 בעור**: דרגה **3** היא כיב שטחי עם אובדן העור וחלק מהרקמה התת־עורית, ודרגה **4** היא כיב עמוק המגיע עד לרקמת השריר או העצם. פצע בדרגה **2** ומטה כשלעצמו מטופל במחלקה סיעודית רגילה.
 3. **צורך במתן עירוי נוזלים או טיפול תרופתי תוך־ורידי לזמן ממושך**.
 4. **בעיות נשימתיות הדורשות**: (**א**) טיפול סיעודי ורפואי קבוע כגון **טרכאוסטומיה**; (**ב**) **הנשמה לא־פולשנית ללא טרכאוסטומיה באמצעות מכשיר BiPAP (Bilevel Positive Airway Pressure)**; או (**ג**) **טיפול צמוד עם עומס טיפולי רב**, כגון אינהלציות או סקשן **יותר מפעם ביום**, או ניטור מצב החמצון בדם מדי משמרת.
 5. **מטופל סיעודי הזקוק באופן קבוע לדיאליזה פריטונאלית או להמודיאליזה**.

@@ -455,7 +455,7 @@ Prevention in this setting shifts toward **immediate comfort** and function, inc
 | **Vitamin B6 (pyridoxine)** | 1.7 mg | 1.5 mg |
 | **Vitamin B1 (thiamine)** | 1.2 mg | 1.1 mg |
 | **Vitamin D** | 600 IU (age ≤70; 800 IU at >70) | 600 IU (age ≤70; 800 IU at >70) |
-| **Calcium** | 1,000–1,200 mg | 1,200 mg |
+| **Calcium** | 1,000–1,200 mg | 1,200 mg. Osteoporosis: 1,200–1,500 mg/day<span class="study-source-link"> [Ch. 51]</span> |
 | **Iron** | 8 mg | 8 mg |
 
 - **Unintended weight loss prevalence:** Involuntary weight loss affects ~**15%** of community-dwelling older adults and up to **50%** of hospitalized older adults; emphasize root-cause nonpharmacologic interventions.

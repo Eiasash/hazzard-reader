@@ -24,12 +24,12 @@ In normal grief, self-worth is often preserved, and a longing to be reunited wit
 | :--- | :--- | :--- |
 | Normal grief | Preserved self-worth; longing to reunite | Adaptive bereavement response |
 | Complicated (complex) grief | Persistent disabling grief | Up to **7%** of geriatric patients; **9%–25%** of bereaved older people (Chapter 4) |
-| Prolonged grief disorder (PGD) | Intense grief distinct from yet often comorbid with major depressive disorder (MDD) | Persists **≥12 months** in adults (6 months in children and adolescents) |
+| Prolonged grief disorder (PGD) | Intense grief distinct from yet often comorbid with major depressive disorder (MDD) | Exam: 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. Now: **≥12 months** in adults<span class="study-source-link"> (DSM-5-TR)</span>. International criteria: ≥6 months<span class="study-source-link"> (ICD-11)</span> |
 
 **How to read grief syndrome diagnostic boundaries**
 
 - **Normal grief vs MDE:** normal bereavement preserves self-worth and focuses on longing to reunite; pervasive worthlessness, hopelessness, anhedonia, or active suicidal ideation point to **major depression**.
-- **Prolonged grief disorder (PGD) threshold:** intense, disabling grief persisting **≥12 months** in adults (6 months in children/adolescents), distinct from yet often comorbid with MDD.
+- **Prolonged grief disorder (PGD) threshold:** intense, disabling grief persisting **≥12 months** in adults (6 months in children/adolescents), distinct from yet often comorbid with MDD. Exam: persistent grief lasts 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. International criteria require ≥6 months<span class="study-source-link"> (ICD-11)</span>.
 
 ### Caregiving, loneliness, and pandemic resilience
 
@@ -100,7 +100,7 @@ Typical and atypical antipsychotics carry a **boxed warning for increased mortal
 
 A 2-year outpatient study of 332 adults over age 40 compared aripiprazole, olanzapine, quetiapine, and risperidone. None showed significant symptom improvement. The 1-year cumulative incidence of metabolic syndrome was 36%, and nonserious adverse events occurred in 51% over the study. Over half discontinued by 6 months, citing side effects (52%) or lack of efficacy (26%).
 
-> Current practice (not the book): Exam: no drug is approved for behavioral symptoms of dementia, including psychosis; antipsychotics are off-label. Now: brexpiprazole, scheduled once daily, is approved in Israel for agitation in Alzheimer dementia, with the same mortality warning. <span class="study-source-link">— Rexulti leaflet, Israel Ministry of Health, 2024; Rexulti label, FDA, 2026</span>
+> Current practice (not the book): Exam: no drug is approved for behavioral symptoms of dementia, including psychosis; antipsychotics are off-label. Now: brexpiprazole, scheduled once daily, is approved in Israel for agitation in Alzheimer dementia, carrying the same mortality warning. <span class="study-source-link">— Rexulti leaflet, Israel Ministry of Health, 2026; Rexulti label, FDA, 2026</span>
 
 ### Nonpharmacological care and dosing precautions
 
@@ -132,7 +132,7 @@ Small dementia trials evaluate several nonpharmacological approaches, though hig
 - Person-centered bathing
 - Relaxation techniques
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a>; Harrison 22e, p. 3672 (delusional disorder); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_18_300859324.pdf">Rexulti leaflet, Israel Ministry of Health drug registry, 2024</a></p>
+<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a>; Harrison 22e, p. 3672 (delusional disorder); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_6_600796726.pdf">Rexulti leaflet, Israel Ministry of Health drug registry, 2026</a></p>
 
 ## Mood disorders and late-life suicide
 
@@ -225,7 +225,7 @@ Treat fear of falling first with fall-risk assessment and vision optimization. A
 
 **Selective serotonin reuptake inhibitors (SSRIs)** and serotonin-norepinephrine reuptake inhibitors (SNRIs) are the pharmacological cornerstone for late-life anxiety. Start these agents at about half the younger-adult starting dose. Acute late-life GAD trials evaluate SSRI response over 12 weeks. The maximal antianxiety effect generally takes 6 to 12 months of treatment at a therapeutic dose. Review early response and tolerability within weeks.
 
-In Israel, as in Chapter 60's dosing table, the maximum after age 65 is 20 mg of citalopram or 10 mg of escitalopram daily, because of corrected QT interval (QTc) prolongation<span class="study-source-link"> (Cipramil and Cipralex leaflets, Israel Ministry of Health, 2021)</span>.
+In Chapter 60's dosing table, the maximum above age 60 is 20 mg of citalopram or 10 mg of escitalopram daily. In Israel, the 20 mg citalopram and 10 mg escitalopram daily limits apply after age 65 because of corrected QT interval (QTc) prolongation<span class="study-source-link"> (Cipramil and Cipralex leaflets, Israel Ministry of Health, 2021; MHRA, 2011)</span>.
 
 ### Specific agents, safety monitoring, and drugs to avoid
 
@@ -398,14 +398,14 @@ Calorie restriction and appropriate health care are also suggested strategies. A
 
 | Number | What it means | Asked? |
 | :--- | :--- | :--- |
-| ≥12 months | Minimum bereavement duration for prolonged grief disorder in adults [<a href="?chapter=4#p80">p. 80</a>] | — |
+| 6 or 12 mo (exam); ≥12 mo (now) | Persistent grief lasts 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. Now: ≥12 months in adults<span class="study-source-link"> (DSM-5-TR)</span>. International criteria: ≥6 months<span class="study-source-link"> (ICD-11)</span> | — |
 | Up to 34% | Behavioral hospital admissions to which undetected medical illness may contribute (consider delirium first) | — |
 | 25%–50% | Starting antipsychotic dose in older adults (any condition) vs younger-adult dose | — |
 | ≤1 week | Maximum visit interval and prescription supply while suicidal ideation persists | — |
 | 50% (half dose) | Starting selective serotonin or serotonin-norepinephrine reuptake inhibitor (SSRI or SNRI) dose in late-life anxiety vs younger-adult dose | — |
 | 2–4 weeks | Time buspirone generally requires for maximal efficacy in generalized anxiety | — |
-| ≤20 mg/day | Maximum daily citalopram dose in older adults; corrected QT interval (QTc) prolongation above 20 mg (Ch 60, Table 60-9) | 2020 |
-| 10 mg/day | Maximum daily escitalopram dose in older adults (Ch 60, Table 60-9) | — |
+| ≤20 mg/day | Maximum daily citalopram dose >60 y (QTc prolongation >20 mg<span class="study-source-link">, Ch. 60, Table 60-9</span>). Now: limit applies >65 y (Israel/UK) | <span class="exam-chip">2020</span> |
+| 10 mg/day | Maximum daily escitalopram dose >60 y<span class="study-source-link"> (Ch. 60, Table 60-9)</span>. Now: limit applies >65 y (Israel/UK) | — |
 | ≥3 nights/week, ≥3 months | Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) frequency and duration cutoff for insomnia disorder | — |
 | >5–10/h | Apneas plus hypopneas per hour defining sleep-disordered breathing | — |
 | AHI ≥5/h (or ≥15/h) | Current obstructive sleep apnea cutoff: with symptoms (≥5) or without (≥15) | — |

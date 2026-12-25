@@ -90,7 +90,7 @@ Painful diverticular disease causes crampy left lower quadrant pain relieved by 
 
 ### Diverticulitis and segmental colitis
 
-Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. Current data estimate only about 5% develop acute diverticular disease (Harrison [p. 2578]). **Reduced visceral sensation** may blunt rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
+Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. About 5% develop acute diverticular disease<span class="study-source-link"> (Harrison 22e, p. 2578)</span>. **Reduced visceral sensation** may blunt rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
 
 **Segmental colitis associated with diverticulosis (SCAD)** inflames interdiverticular mucosa while sparing diverticular orifices. It usually involves the left colon and affects under 1% of patients with diverticulosis (Harrison [p. 2579]). Chronic diarrhea, pain, and intermittent bleeding can mimic IBD.
 

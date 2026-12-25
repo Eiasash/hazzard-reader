@@ -277,7 +277,7 @@ CMC, carpometacarpal joint; CPPD, calcium pyrophosphate dehydrate; DIP, distal i
 | *Analgesics*<br>Tramadol | 50–100 mg every 6 h as needed | May cause sedation and confusion<br>Avoid in patients with seizures<br>May cause serotonin syndrome in combination with SSRIs or other antidepressants<br>Dose adjustment for renal failure |
 | *Muscle relaxants*<br>Cyclobenzaprine | 5–10 mg nightly | Likely to cause sedation<br>Similar side effects to tricyclic antidepressants |
 
-> Current practice (not the book): Exam and now: at most 20 mg of citalopram a day above age 65, because of QT prolongation, as the book's own p. 929 says; the 20 to 40 mg of the table is out of date — Israeli citalopram label; MHRA, 2011.
+> Current practice (not the book): Exam: at most 20 mg of citalopram a day above age 60 (p. 929). Now: at most 20 mg a day above age 65 because of QT prolongation — Israeli citalopram label, 2021; MHRA, 2011.
 
 Most therapists recommend individualizing programs based on patient abilities and symptoms. During pain flares, which may occur after physical exertion, exercise and daily routines should be modified but not ceased. Water aerobics may benefit those who have difficulty with traditional physical therapy. The evidence supporting strength training is not as robust as that for aerobic exercise. Strength training is beneficial for fibromyalgia patients who may be deconditioned and up to 30% weaker than control subjects.
 
