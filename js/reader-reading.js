@@ -74,6 +74,27 @@ function readingToggle(chapter){
   };
    return label;
 }
+const shortChapterHeaders={
+  6:'Social Determinants of Health',
+  7:'Decision Making and Advance Care Planning',
+  17:'Community-Based Services and Home Care',
+  25:'Management of Chronic Diseases',
+  27:'Perioperative Care',
+  30:'Nutrition Disorders and Obesity',
+  39:'Disorders of Homeostasis',
+  41:'Multiple Chronic Conditions',
+  57:'Cognitive Changes in Aging',
+  60:'Behavioral Symptoms of Dementia',
+  64:'Traumatic Brain Injury',
+  71:'Communication in Serious Illness',
+  80:'Respiratory System and Pulmonary Disorders',
+  84:'Lower GI Disorders',
+  95:'Hematologic Malignancies',
+  97:'Aging of the Endocrine System',
+  100:'Myopathies, PMR, and Giant Cell Arteritis',
+  101:'Rheumatoid Arthritis and Autoimmune Diseases',
+  107:'HIV and Herpes Zoster'
+};
 function chapterNavigation(mcq){
   const {cid,copy,currentMode}=host;
   $('#reader .chapter-nav.endcap')?.remove();
@@ -82,10 +103,15 @@ function chapterNavigation(mcq){
   for(const button of copy.querySelectorAll('.study-self-check > button[aria-expanded=true]'))button.click();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
    const title=$('#chapterHeaderTitle');
-   $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
+   const syllabus=HazzardChapterLabel.syllabus(base);
+   copy.querySelector('[data-reader-metadata="syllabus-status"]')?.remove();
+   if(syllabus&&currentMode!=='questions'){
+     const notice=document.createElement('p');notice.className='chapter-syllabus-status';
+     notice.dataset.readerMetadata='syllabus-status';notice.textContent=syllabus;copy.prepend(notice);
+   }
      const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
      const chapterTitle=harrison?HazzardChapterLabel(cid,chapter?.title):citation?copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||'Harrison citation':base==='law'?'Israeli law':chapter?.title;
-     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
+     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):shortChapterHeaders[base]||chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
      title.title=harrison?(copy.querySelector('h1')?.textContent||title.textContent):citation?(copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||chapterTitle):base==='law'?chapterTitle:chapter?.title||title.textContent;
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
   const findLabel=mcq?.active?'Find questions':'Find on this page';

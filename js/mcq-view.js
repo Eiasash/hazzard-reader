@@ -199,7 +199,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let savedOnly=bankMode&&params.get('saved')==='1';
      let sitting=params.get('sitting')||'',sessionIds=params.has('session')?[...new Set(params.get('session').split(',').filter(id=>/^(?:mcq-[a-f0-9]{24}|pq-[a-f0-9]{16})$/.test(id)))]:null;
      const askedSet=sessionIds!==null&&(params.get('asked')||(params.has('sectionPractice')?'section':null));
-     const completeList=!!askedSet||directoryRun&&!params.has('setTitle')||params.has('weakConcept');
+     const completeList=!!askedSet||directoryRun&&!params.has('setTitle')||params.has('weakConcept')||params.get('counted')==='1';
      const askedTitle=params.get('askedTitle')?.slice(0,120);
      host.classList.toggle('asked-practice',!!askedSet);
     const retrySession=sessionIds!==null&&params.get('retry')==='1';
@@ -1162,10 +1162,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(fixedPractice&&!conceptsMode&&!conceptCardId&&(!q&&(todayMode||list.length))){
         syncCompanionMetadata(null);
          if(quickMode){
-           const result=setScore(list),more=quickDraw(todayRows()).length;
+           const result=setScore(list),more=quickDraw(todayRows()).length,misses=remainingMisses(result.misses);
            HazzardSetComplete.mount(content,{title:list.length?'Quick 4 complete':bonusMode?HazzardHealth.trouble.emptyBank:'Today questions complete',
              score:list.length?result.right+' / '+list.length+' right':'',
-             steps:[result.misses?.length?{label:'See the '+result.misses.length+' you missed',attrs:'data-mcq="review-todays-mistakes"'}:null,more?{label:more===4?'Four more':more+' more',attrs:'data-mcq="quick-more"'}:null,
+             steps:[misses.length?{label:'See the '+misses.length+' you missed',attrs:'data-mcq="review-todays-mistakes"'}:null,more?{label:more===4?'Four more':more+' more',attrs:'data-mcq="quick-more"'}:null,
                {label:'Done',href:'?home=1',back:true}],bar:!!list.length});
            mountQuestionControls(host);saveView();return;
          }
@@ -1415,11 +1415,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          directory.list(menu,rows,{around:at,scroller:menu,prepare:directory.fullStems,current:()=>turn===serial&&dialog.isConnected,
            renderRow:q=>directory.row(q,{
              open:()=>jumpTo(indices.get(q.id)),
-             answer:completeList&&!retryAnswers.has(q.id)?HazzardChanged.priorAnswer(q,answers.get(q.id)):stateFor(q),
+             answer:completeList&&params.get("counted")!== "1"&&!retryAnswers.has(q.id)?HazzardChanged.priorAnswer(q,answers.get(q.id)):stateFor(q),
              timed:timedRun(),current:indices.get(q.id)===position
            })}).then(()=>{if(turn===serial)HazzardControls.reveal(dialog);});
        }
-       if(!reviewBatch?.next)menu.before(HazzardMCQ.unansweredToggle(filters,showRows));
+       if(!reviewBatch?.next&&!completeList)menu.before(HazzardMCQ.unansweredToggle(filters,showRows));
        if(showTodayReset()&&!priorDay()){
          const footer=document.createElement('div');
          footer.className='today-reset';footer.innerHTML=todayResetButtons(false);
@@ -1983,7 +1983,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         // again: missing every question a second time gives the same set, which needs an address of its own to open.
         const again=retrySession&&!weakTopic?(Number(params.get('again'))||1)+1:0;
         crossed.clear(mistakeIds);
-        if(mistakeIds.length)HazzardRouter.go(sessionURL(mistakeIds)+'&retry=1&from='+(todayMode||again&&params.get('from')==='today'?'today':'set')+(again?'&again='+again:''),
+        if(mistakeIds.length)HazzardRouter.go(sessionURL(mistakeIds)+'&retry=1&counted=1&from='+(todayMode||again&&params.get('from')==='today'?'today':'set')+(again?'&again='+again:''),
           {state:{mistakesParent:history.state?.mistakesParent||history.state?.hazzardTrail}});
         return;
       }

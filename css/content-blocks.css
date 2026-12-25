@@ -385,3 +385,10 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 
 .box-initial {text-transform:uppercase}
 .inline-cite-group .bracket-inner-space {display:inline-block;inline-size:0;overflow:hidden;white-space:pre}
+
+#copy[data-summary-mode=quick] #study-key-numbers {margin-block-start:0;padding-block-start:0}
+#copy[data-summary-mode=quick] #study-key-numbers .reading-table-frame:first-of-type {margin-block-start:0}
+body #copy .reading-media-footer button.reading-book-table {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--blue);font-weight:500}
+body #copy .reading-media-footer button.reading-book-table::before {display:none!important;content:none!important}
+
+#copy .chapter-syllabus-status {font:500 13px/18px var(--ui);color:var(--muted);margin:0 0 10px}

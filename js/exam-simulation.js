@@ -319,9 +319,14 @@ window.HazzardSimulation = (() => {
       const render=g=>{
         // Keep the clinical title as the sort key when chapter names overlap across books.
         const heading=HazzardMCQ.chapterLabel(g.rows[0].q,titles,{withSource:true})||g.title;
-        const entries=g.rows.map(({q,i,outcome,href,summary})=>'<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'">'+(outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○')+' Q'+(i+1)+' · '+outcome+'</button>'+(href&&(outcome==='Missed'||outcome==='Unanswered')?'<a href="'+esc(href)+'">'+(summary?'Chapter summary':'Read passage')+'</a>':'')+'</li>').join('');
-        const quick=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s&amp;focus=revision':g.key==='articles'?'?chapter=articles':'';
-         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(quick?'<a href="'+quick+'">Revision</a>':'')+'<ul>'+entries+'</ul></details>';
+        const entries=g.rows.map(({q,i,outcome})=>{
+          const stem=HazzardMCQ.displayQuestion(q).q||'';
+          const mark=outcome==='Correct'?'✓':outcome==='Missed'?'✕':'○';
+          return '<li data-result-id="'+q.id+'"><button type="button" data-result-slot="'+i+'" aria-label="Question '+(i+1)+' · '+outcome+'"><span class="sim-row-mark" data-outcome="'+outcome+'">'+mark+' Q'+(i+1)+'</span><span class="sim-row-stem" dir="auto">'+esc(stem.replace(/\*\*/g,''))+'</span></button></li>';
+        }).join('');
+        const base=/^\d+$/.test(g.key)||g.key==='law'?'?chapter='+g.key+'s':g.key==='articles'?'?chapter=articles':'';
+        const navigation=base?(g.key==='articles'?'<a href="'+base+'">Summary</a>':'<a href="'+base+'&amp;focus=revision">Revision</a> · <a href="'+base+'&amp;focus=full">Summary</a>'):'';
+         return '<details class="sim-result-chapter" data-chapter="'+esc(g.key)+'" data-correct="'+g.correct+'" data-total="'+g.total+'" data-missed="'+wrong(g)+'" data-skipped="'+g.skipped+'"><summary><span>'+esc(heading)+'</span><span>'+(blank?g.unanswered+' unanswered':g.total?g.correct+' / '+g.total:'Not scored')+'</span>'+(!blank&&g.total?'<progress max="'+g.total+'" value="'+g.correct+'" aria-label="Correct answers"></progress>':'')+'</summary>'+(navigation?'<div class="sim-chapter-links">'+navigation+'</div>':'')+'<ul>'+entries+'</ul></details>';
       };
       const first=rows.filter(group=>group.total).slice(0,5),rest=rows.slice(first.length);
        return '<section class="sim-result-breakdown"><h2>'+(blank?'Questions by chapter':'Score by chapter')+'</h2>'+first.map(render).join('')+
@@ -427,7 +432,7 @@ window.HazzardSimulation = (() => {
             '<div class="mcq-question" data-bank-id="'+q.id+'">'+(feedback&&!isScored?'<p class="meta">Not scored</p>':'')+
             '<div class="mcq-stem mcq-mixed" dir="'+HazzardMCQ.questionScript(q).dir+'" lang="'+HazzardMCQ.questionScript(q).lang+'">'+HazzardMCQ.stemHTML(q)+'</div>'+HazzardMCQ.questionImagesHTML(q)+
             HazzardMCQ.optionRowsHTML({q,accepted,pick:choice,shown:feedback,locked:done,crossed:i=>displayedCrossouts[q.id]?.[i],attr:'choice'})+
-            (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?'<p class="mcq-result'+(isScored&&choice!==undefined?(accepted.includes(choice)?' correct':' wrong'):'')+'" role="status">'+(!isScored?'Not scored':choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+'</p>'+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+HazzardMCQ.explanationSection(q,q.o.map((_,i)=>i))+'<p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'</p>':'')+(done?notes.html(q):'')+
+            (done?'<div class="mcq-confidence">'+HazzardMCQ.revisionButtons(q)+'</div>'+HazzardMCQ.revisionStatus():'')+(feedback?(isScored?'<p class="mcq-result'+(isScored&&choice!==undefined?(accepted.includes(choice)?' correct':' wrong'):'')+'" role="status">'+(choice===undefined?'Unanswered':accepted.includes(choice)?'Correct':'Incorrect')+'</p>':'')+(note?'<p class="mcq-source-note" role="note">'+esc(note)+'</p>':'')+HazzardMCQ.explanationSection(q,q.o.map((_,i)=>i))+'<p class="mcq-source" dir="auto">'+esc(HazzardMCQ.sourceTitle(q.ref||''))+'</p>':'')+(done?notes.html(q):'')+
              '<div class="sim-actions"><button type="button" data-sim="prev" '+(s.position===0?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button type="button" data-sim="next" '+(s.position===s.ids.length-1?'disabled':'')+'>Next question'+HazzardIcon('arrow-right')+'</button></div>'+
             (exitAttempt===s.id&&!done?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-exit-title"><h2 id="sim-exit-title">Pause this exam?</h2><p>Your answers, flags and remaining time will be saved.</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="keep-exit">Pause and leave</button><button type="button" data-sim="cancel" autofocus>Continue exam</button><button type="button" data-sim="discard-exit">Discard this attempt</button></div></dialog>':'')+
             (confirmAttempt?'<dialog class="sim-confirm sim-submit-sheet" aria-labelledby="sim-submit-title"><h2 id="sim-submit-title">Finish exam?</h2><p>'+unansweredCount+' of '+s.ids.length+' questions unanswered.'+(flaggedCount?' '+flaggedCount+' flagged.':'')+'</p><div class="sim-leave-actions"><button type="button" class="primary" data-sim="confirm">Finish exam</button>'+(!count?'<button type="button" data-sim="leave-blank">Leave without a result</button>':'')+'<button type="button" data-sim="cancel" autofocus>Continue exam</button></div></dialog>':'')+'</div>';
@@ -548,7 +553,7 @@ window.HazzardSimulation = (() => {
           host.scrollTop=y;return;
         }
         else if(action==='resume'){setup=false;reviewing=false;const v=read(),s=v.session;resumePaper(v);if(s?.status==='submitted')listBehind=s.id;await check();}
-        else if(action==='practice-missed'){const ids=practiceIds(viewed(read()));if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&from=past-exam');return;}
+        else if(action==='practice-missed'){const ids=practiceIds(viewed(read()));if(ids.length)HazzardRouter.go(HazzardMCQ.sessionURL(ids)+'&retry=1&counted=1&from=past-exam');return;}
         else if(action==='papers'){HazzardRouter.leaveSet(HazzardSetComplete.EXAMS);return;}
         else if(action==='review'){enterReview(0);}
         else if(action==='result'){

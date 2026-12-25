@@ -142,15 +142,17 @@ def steps(page, url):
 
     go('?tab=settings&panel=exam-date')
     control('#examDateInput:visible').wait_for()
+    control('#examDateInput').fill('30/06/2027')
+    control('#examDateSave:visible').wait_for()
     yield ('Set your exam date',
            'In Settings, enter the date and tap Save. The site then plans your reviews so that they come back before the exam.',
-           190, [control('#examDateInput')])
+           290, [control('#examDateInput')])
 
-    go('?practice=1')
-    control('#openStatistics').wait_for()
+    go('?home=1')
+    control('#homeStudy [data-review-link]').wait_for()
     yield ('Every day, tap Today',
            'Today mixes new questions with the ones that are due for review. Stop whenever you like and tap Today again to go on.',
-           292, [control('.practice-today [data-review-link]')])
+           400, [control('#homeStudy [data-review-link]')])
 
     go('?home=1')
     control('#homeQuick').wait_for()
@@ -270,7 +272,7 @@ def steps(page, url):
     go('?practice=1')
     yield ('Flashcards and medicines',
            'Both are in Practice. Flashcards bring back what you are about to forget. Medicines gives the Israeli brands of a drug and every page that speaks of it.',
-           450, [control('#practicePane a[href*="tab=flashcards"],a[href*="tab=flashcards"]:visible')])
+           300, [control('#practicePane a[href*="tab=flashcards"],a[href*="tab=flashcards"]:visible')])
 
     go('?tab=settings&panel=backup')
     save=control('#backupNotebook')

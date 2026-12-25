@@ -230,3 +230,11 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 #library .search-hits li {padding-block:2px}
 #library .search-hits a {display:grid;grid-template-columns:68px minmax(0,1fr);padding-block:10px;align-items:start}
 #library .search-question-stem {display:block;font-weight:600;margin-block-end:4px}
+
+#library .search-question-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#library .search-table-row-name {display:block;font-weight:600;margin-block-end:4px}
+#library .search-chapter>summary {padding-block:8px}
+#library .search-chapter>ul:empty {display:none}
+
+#library .search-chapter>.search-hits {margin-block:0;padding-block:0}
+#library .search-hits li:last-child {border-block-end:0}

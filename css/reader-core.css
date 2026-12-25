@@ -1166,6 +1166,14 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 #library .search-hits li {padding-block:2px}
 #library .search-hits a {display:grid;grid-template-columns:68px minmax(0,1fr);padding-block:10px;align-items:start}
 #library .search-question-stem {display:block;font-weight:600;margin-block-end:4px}
+
+#library .search-question-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#library .search-table-row-name {display:block;font-weight:600;margin-block-end:4px}
+#library .search-chapter>summary {padding-block:8px}
+#library .search-chapter>ul:empty {display:none}
+
+#library .search-chapter>.search-hits {margin-block:0;padding-block:0}
+#library .search-hits li:last-child {border-block-end:0}
 /* css/home-dashboard.css */
 /* Home and Progress share the same progress card. */
 body #desk.page {
@@ -1562,15 +1570,13 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader:is([data-library="home"],[data-library="drugs"]),body.flashcards-open #chapterHeader,body.nav-page-open #chapterHeader {--title-gutter:48px}
 #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:relative;grid-area:1/1;min-inline-size:0;
-  margin:0 calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
+  margin-block:0;margin-inline-start:calc(48px + var(--bar-edge));margin-inline-end:calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
 }
 #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
   display:block;margin:0;padding:0;color:var(--title);font:700 var(--chapter-size)/var(--chapter-line) var(--ui);
   overflow-wrap:normal;letter-spacing:normal;
 }
-#chapterHeader #chapterHeaderTitle.long-header-title {padding-block:7px;font-size:17px;line-height:22px}
-#chapterHeader #chapterSyllabus {display:none}
-#chapterHeader #chapterSyllabus:not(:empty) {display:block;color:var(--muted);font:500 13px/18px var(--ui)}
+#chapterHeader #chapterHeaderTitle.long-header-title {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding-block:0;font-size:17px;line-height:22px}
 #chapterHeader > :is(button,#markUndoToast) {
   grid-area:1/1;z-index:1;justify-self:start;min-width:var(--header-control);min-height:44px;
   padding:0;border:0;background:none;color:var(--blue);
@@ -2189,6 +2195,13 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 
 .box-initial {text-transform:uppercase}
 .inline-cite-group .bracket-inner-space {display:inline-block;inline-size:0;overflow:hidden;white-space:pre}
+
+#copy[data-summary-mode=quick] #study-key-numbers {margin-block-start:0;padding-block-start:0}
+#copy[data-summary-mode=quick] #study-key-numbers .reading-table-frame:first-of-type {margin-block-start:0}
+body #copy .reading-media-footer button.reading-book-table {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--blue);font-weight:500}
+body #copy .reading-media-footer button.reading-book-table::before {display:none!important;content:none!important}
+
+#copy .chapter-syllabus-status {font:500 13px/18px var(--ui);color:var(--muted);margin:0 0 10px}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {

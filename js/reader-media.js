@@ -1129,7 +1129,7 @@ function mountReadingTable(parts,order){
   wrap.append(...rest);
   for(const photo of photos)aliasTableImage(photo,grid,wrap);
   if(grid){
-    if(photos.length&&/^\d+$/.test(reader.cid))printedNotes(grid,wrap,number);
+    if(/^\d+$/.test(reader.cid))printedNotes(grid,wrap,number);
     if(number==='46-2')for(const row of grid.rows)
       if(/^\(table continues on p\. 694\)$/i.test(tableText(row)))row.dataset.tableHeadingCopy='';
     if(number==='figure-46-1'||number==='figure-46-2')formatWoundFigure(grid);

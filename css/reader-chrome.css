@@ -21,15 +21,13 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader:is([data-library="home"],[data-library="drugs"]),body.flashcards-open #chapterHeader,body.nav-page-open #chapterHeader {--title-gutter:48px}
 #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:relative;grid-area:1/1;min-inline-size:0;
-  margin:0 calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
+  margin-block:0;margin-inline-start:calc(48px + var(--bar-edge));margin-inline-end:calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
 }
 #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
   display:block;margin:0;padding:0;color:var(--title);font:700 var(--chapter-size)/var(--chapter-line) var(--ui);
   overflow-wrap:normal;letter-spacing:normal;
 }
-#chapterHeader #chapterHeaderTitle.long-header-title {padding-block:7px;font-size:17px;line-height:22px}
-#chapterHeader #chapterSyllabus {display:none}
-#chapterHeader #chapterSyllabus:not(:empty) {display:block;color:var(--muted);font:500 13px/18px var(--ui)}
+#chapterHeader #chapterHeaderTitle.long-header-title {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding-block:0;font-size:17px;line-height:22px}
 #chapterHeader > :is(button,#markUndoToast) {
   grid-area:1/1;z-index:1;justify-self:start;min-width:var(--header-control);min-height:44px;
   padding:0;border:0;background:none;color:var(--blue);
