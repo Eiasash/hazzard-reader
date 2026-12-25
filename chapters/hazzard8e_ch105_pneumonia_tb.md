@@ -146,6 +146,12 @@ COPD, chronic obstructive pulmonary disease.
 
 Finally, there are a number of epidemiologic factors that predispose patients to CAP caused by certain specific agents ( **Table 105-3** ). **Figure 105-1** depicts an etiologic approach for older patients based on severity of illness, risk factors, and basal functional status to help guide the most appropriate empiric selection of antibiotic coverage.
 
+![Figure 105-1](hazzard8e_ch105_figure105-1.webp)
+
+> *FIGURE 105-1. The Pneumonia Severity Index (PSI) is used to calculate the need for admission and probability of death due to pneumonia based on specific patient characteristics, physical examination, and laboratory findings at presentation. Age is a major driver of the PSI.*
+
+> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%. The diagram also prints “≥ 4 cycles of antibiotic / year”, whereas Table 105-2 prints “> 4 cycles”; Chapter 81 (p1260) gives ≥ 4 courses in the past year.]*
+
 ## Presentation
 
 Clinical diagnosis of pneumonia in older adults is complex and may be subtle. Symptoms and signs of infection in older adults differ from younger patients. Asymptomatic or atypical clinical presentations such as exacerbation of chronic diseases are more frequent presenting manifestations in older adults. Absence of fever, hypoxemia, or respiratory
@@ -153,12 +159,6 @@ Clinical diagnosis of pneumonia in older adults is complex and may be subtle. Sy
 <a id="p1684"></a>**[p. 1684]**
 
 symptoms do not rule out a pneumonia diagnosis. The most common atypical manifestations are altered mental status or behavior, acute functional impairment, falls, dizziness, loss of consciousness, generalized weakness, anorexia, dehydration, or incontinence. Such presenting symptoms are most frequently associated with the presence of cognitive impairment.
-
-![Figure 105-1](hazzard8e_ch105_figure105-1.webp)
-
-> *FIGURE 105-1. The Pneumonia Severity Index (PSI) is used to calculate the need for admission and probability of death due to pneumonia based on specific patient characteristics, physical examination, and laboratory findings at presentation. Age is a major driver of the PSI.*
-
-> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%. The diagram also prints “≥ 4 cycles of antibiotic / year”, whereas Table 105-2 prints “> 4 cycles”; Chapter 81 (p1260) gives ≥ 4 courses in the past year.]*
 
 ## Evaluation
 

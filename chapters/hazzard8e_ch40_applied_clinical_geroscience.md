@@ -70,15 +70,15 @@ These insightful discoveries suggest that aging processes can be modified to inc
 
 <a id="p595"></a>**[p. 595]**
 
+### Geroscience-Driven Interventions to Modulate Aging in Humans
+
+Aging represents the major shared risk factor for death from most chronic diseases (Figure 40-2). The promise of geroscience is that interventions will be found that target aging processes, thereby simultaneously preventing, delaying the onset of, or slowing the progression of multiple chronic diseases. Supporting observations and discoveries are listed in Table 40-2. While grounded to a large extent in the biological sciences, the geroscience hypothesis is highly congruent with clinical observations that overlapping and interacting predisposing factors influence the risk of multiple different chronic diseases or geriatric syndromes, and that interventions designed to target such shared upstream or downstream risk factors may help improve highly diverse and varied clinical phenotypes and outcomes. Targeting the overlapping and interacting molecular and cellular mechanisms of aging via hallmarks or pillars that drive many chronic predisposing factors is the translational geroscience approach.
+
 ![Figure 40-2](hazzard8e_ch40_figure-40-2_p595.webp)
 
 *FIGURE 40-2. Age (y axis) represents the major shared risk factor of death from most chronic diseases.*
 
 > *[sic — Figure 40-2 actually plots age groups on the horizontal axis and deaths per 100,000 per year on the vertical axis.]*
-
-### Geroscience-Driven Interventions to Modulate Aging in Humans
-
-Aging represents the major shared risk factor for death from most chronic diseases (Figure 40-2). The promise of geroscience is that interventions will be found that target aging processes, thereby simultaneously preventing, delaying the onset of, or slowing the progression of multiple chronic diseases. Supporting observations and discoveries are listed in Table 40-2. While grounded to a large extent in the biological sciences, the geroscience hypothesis is highly congruent with clinical observations that overlapping and interacting predisposing factors influence the risk of multiple different chronic diseases or geriatric syndromes, and that interventions designed to target such shared upstream or downstream risk factors may help improve highly diverse and varied clinical phenotypes and outcomes. Targeting the overlapping and interacting molecular and cellular mechanisms of aging via hallmarks or pillars that drive many chronic predisposing factors is the translational geroscience approach.
 
 #### Multifactorial complexity
 

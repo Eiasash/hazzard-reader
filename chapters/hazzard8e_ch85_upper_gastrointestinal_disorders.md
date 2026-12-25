@@ -81,7 +81,23 @@ LES, lower esophageal sphincter.
 
 tendency toward increased severity of esophageal mucosal injury.
 
+![Figure 85-2](hazzard8e_ch85_figure-85-2_p1318.webp)
+
+*FIGURE 85-2. Prevalence of nonspecific symptoms in 840 subjects with reflux esophagitis divided according to age. (Adapted with permission from Pilotto A, Franceschi M, Leandro G, et al. Clinical features of reflux esophagitis in older people: a study of 840 consecutive patients. J Am Geriatr Soc. 2006;54[10]:1537–1542.)*
+
 **Evaluation** Since the presentation of GERD is often nonspecific in older adults, endoscopy should be undertaken early as the initial diagnostic test in any older patient suspected of having GERD. Early endoscopy is very useful in diagnosing the presence and the grade of severity of esophagitis (Figure 85-3) and/or hiatus hernia, which are important prognostic factors to be considered in long-term treatment, especially if the hernia is greater than 3 cm. Endoscopy also identifies GERD complications, especially esophageal strictures and Barrett esophagus, and concomitant gastroduodenal diseases including gastric or duodenal ulcers and/or H pylori infection. Barium radiography of the esophagus is a useful test to establish the presence of a hiatus hernia and is indicated as part of the evaluation of the patient with suspected motility abnormalities or peptic stricture.
+
+![Figure 85-3](hazzard8e_ch85_figure-85-3_p1318.webp)
+
+*FIGURE 85-3. Endoscopic classification of esophagitis (according to the Los Angeles Grading System). (Data from Lundell LR, Dent J, Bennett JR, et al. Endoscopic assessment of oesophagitis: clinical and functional correlates and further validation of the Los Angeles classification. Gut. 1999;45[2]:172–180.)*
+
+<p data-content-block="how-to-read"><strong>How to read the Los Angeles grades of esophagitis</strong></p>
+
+- **What it is for:** grades erosive esophagitis seen at endoscopy in gastroesophageal reflux disease (GERD); in older adults, whose reflux symptoms are often nonspecific, endoscopy is the first test.
+- **The grades:** A: one or more mucosal breaks no longer than 5 mm, none bridging the tops of two folds; B: a break longer than 5 mm, still not bridging two folds; C: breaks bridging the tops of two or more folds but less than 75% of the circumference; D: breaks involving at least 75% of the circumference.
+- **What it means:** A and B are milder, C and D severe erosive esophagitis; the grade describes the mucosa, not the symptoms, which are often nonspecific in older adults.
+- **Exam trap:** A and B are separated by length (5 mm), C and D by circumference (75%), and the jump from B to C is crossing between folds.
+- **Memory hook:** **A** = **A** little break (5 mm or less), **B** = **B**igger break, **C** = **C**rosses the folds, **D** = **D**ominates the circumference (75%).
 
 ![Table 85-3](hazzard8e_ch85_table-85-3_p1317.webp)
 
@@ -106,10 +122,6 @@ A therapeutic trial with PPI has been suggested as a useful diagnostic test in p
 
 <a id="p1318"></a>**[p. 1318]**
 
-![Figure 85-2](hazzard8e_ch85_figure-85-2_p1318.webp)
-
-*FIGURE 85-2. Prevalence of nonspecific symptoms in 840 subjects with reflux esophagitis divided according to age. (Adapted with permission from Pilotto A, Franceschi M, Leandro G, et al. Clinical features of reflux esophagitis in older people: a study of 840 consecutive patients. J Am Geriatr Soc. 2006;54[10]:1537–1542.)*
-
 in older patients, possibly only after endoscopy as a first diagnostic test.
 
 > Current practice (not the book): Exam: endoscopy first, rarely a PPI trial without it; now: with classic heartburn and no alarm feature, 8 weeks of a once-daily PPI first; endoscopy first for dysphagia, weight loss or bleeding — ACG, 2022.
@@ -121,18 +133,6 @@ in older patients, possibly only after endoscopy as a first diagnostic test.
 Drugs
 
 **Short-Term Therapy** Antacids and alginic acid provide symptomatic relief in mild, nonerosive esophagitis. Possible
-
-![Figure 85-3](hazzard8e_ch85_figure-85-3_p1318.webp)
-
-*FIGURE 85-3. Endoscopic classification of esophagitis (according to the Los Angeles Grading System). (Data from Lundell LR, Dent J, Bennett JR, et al. Endoscopic assessment of oesophagitis: clinical and functional correlates and further validation of the Los Angeles classification. Gut. 1999;45[2]:172–180.)*
-
-<p data-content-block="how-to-read"><strong>How to read the Los Angeles grades of esophagitis</strong></p>
-
-- **What it is for:** grades erosive esophagitis seen at endoscopy in gastroesophageal reflux disease (GERD); in older adults, whose reflux symptoms are often nonspecific, endoscopy is the first test.
-- **The grades:** A: one or more mucosal breaks no longer than 5 mm, none bridging the tops of two folds; B: a break longer than 5 mm, still not bridging two folds; C: breaks bridging the tops of two or more folds but less than 75% of the circumference; D: breaks involving at least 75% of the circumference.
-- **What it means:** A and B are milder, C and D severe erosive esophagitis; the grade describes the mucosa, not the symptoms, which are often nonspecific in older adults.
-- **Exam trap:** A and B are separated by length (5 mm), C and D by circumference (75%), and the jump from B to C is crossing between folds.
-- **Memory hook:** **A** = **A** little break (5 mm or less), **B** = **B**igger break, **C** = **C**rosses the folds, **D** = **D**ominates the circumference (75%).
 
 <a id="p1319"></a>**[p. 1319]**
 
@@ -148,6 +148,10 @@ A series of meta-analyses of 34 trials including 1314 participants demonstrated 
 
 Currently, six PPIs are available: omeprazole, lansoprazole, dexlansoprazole (lansoprazole’s R-enantiomer), rabeprazole, pantoprazole, and esomeprazole. Some age-associated differences in pharmacokinetics and pharmacodynamics of PPIs have been reported. However, it is unknown if these differences are associated with different clinical effects, particularly in older patients. Indeed, a series of meta-analyses evaluating acute therapy of esophagitis reported that the PPIs were superior to ranitidine and placebo in healing erosive esophagitis, without differences in efficacy between omeprazole 20 mg daily and lansoprazole 30 mg daily or pantoprazole 40 mg daily or rabeprazole 20 mg daily. A systematic review and meta-analysis of randomized controlled trials comparing effectiveness and acceptability of the FDA-licensed PPIs for esophagitis reported that esomeprazole 40 mg provided higher healing rates than omeprazole 20 mg, lansoprazole 30 mg, pantoprazole 40 mg, and rabeprazole 20 mg at 4 weeks and omeprazole 20 mg, lansoprazole 30 mg, and rabeprazole 20 mg at 8 weeks (Figure 85-6). In terms of acceptability, only dexlansoprazole 60 mg had significantly more all-cause discontinuation than omeprazole 20 mg, pantoprazole 40 mg, and lansoprazole 30 mg (Figure 85-7).
 
+![Figure 85-6](hazzard8e_ch85_figure-85-6_p1320.webp)
+
+*FIGURE 85-6. Healing rates of erosive esophagitis at 4 and 8 weeks. (Data from Li MJ, Li Q, Sun M, et al. Comparative effectiveness and acceptability of the FDA-licensed proton pump inhibitors for erosive esophagitis: a PRISMA-compliant network meta-analysis. Medicine (Baltimore). 2017;96[39]:e8120.)*
+
 **Long-Term Maintenance Therapy** GERD is a chronic disease with a 70% to 90% annual relapse rate after the interruption of an effective antisecretory regimen. Risk factors for relapse are shown in Table 85-4. Maintenance therapy with antisecretory drugs reduces relapse of GERD in older patients. Also PPIs have higher efficacy than H2-blockers
 
 <a id="p1320"></a>**[p. 1320]**
@@ -157,10 +161,6 @@ Currently, six PPIs are available: omeprazole, lansoprazole, dexlansoprazole (la
 *FIGURE 85-5. Effectiveness of proton pump inhibitors (PPIs), H2-receptor antagonists (H2RAs), prokinetic therapy, sucralfate, and placebo in healing esophagitis. (Data from Khan M, Santana J, Donnellan C, et al. Medical treatments in the short term management of reflux oesophagitis. Cochrane Database Syst Rev. 2007;[2]:CD003244.)*
 
 and prokinetics in maintaining mucosal healing after an episode of esophagitis. There are two main approaches to maintenance drug therapy for GERD: step-up and step-down. In the step-up approach, therapy is initiated with weak inhibition of gastric acid (eg, an H2-blocker or half dosage of a PPI), and progresses to a higher degree of acid inhibition (standard and then escalating doses of PPI), until adequate symptom control is obtained. The step-down approach involves starting with the most effective regimen (full dosage of a PPI) and switching to lower doses of PPI for maintenance therapy once symptoms are under control. This latter approach is perhaps more rational, based on evidence showing superior efficacy of PPIs over H2-blockers across all grades of severity of GERD. Withdrawal of maintenance therapy with PPI after 6 months reduces the remission rate of esophagitis at 1 year from 95% to 33% in patients
-
-![Figure 85-6](hazzard8e_ch85_figure-85-6_p1320.webp)
-
-*FIGURE 85-6. Healing rates of erosive esophagitis at 4 and 8 weeks. (Data from Li MJ, Li Q, Sun M, et al. Comparative effectiveness and acceptability of the FDA-licensed proton pump inhibitors for erosive esophagitis: a PRISMA-compliant network meta-analysis. Medicine (Baltimore). 2017;96[39]:e8120.)*
 
 <a id="p1321"></a>**[p. 1321]**
 
@@ -254,6 +254,18 @@ Due to omeprazole’ and esomeprazole’s competitive interference with the conv
 
 **Epidemiology** The prevalence of PUD worldwide ranges from 0.1% to 4.7%, with an annual incidence ranging from 0.19% to 0.3%. Duodenal ulcers are most common in Western populations, and gastric ulcers are more frequent in Asia. Overall, the prevalence and incidence of PUD are declining, but the incidence of PUD and its complications increases with advancing age (Figure 85-12). Indeed, the rates of hospitalization for complicated peptic ulcer (Figure 85-13) and mortality rates for upper GI complications (Figure 85-14) remain very high in older patients.
 
+![Figure 85-12](hazzard8e_ch85_figure-85-12_p1325.webp)
+
+*FIGURE 85-12. Age- and gender-specific annual incidence of peptic ulcer disease (A) and severe complications (B) (per 100,000) during 2000 to 2008 in Finland. (Adapted with permission from Malmi H, Kautiainen H, Virta LJ, et al. Incidence and complications of peptic ulcer disease requiring hospitalisation have markedly decreased in Finland. Aliment Pharmacol Ther. 2014;39[5]:496–506.)*
+
+![Figure 85-13](hazzard8e_ch85_figure-85-13_p1326.webp)
+
+*FIGURE 85-13. Trends in hospitalizations for peptic ulcer disease in United States according to age. (Data from Feinstein LB, Holman RC, Yorita Christensen KL, Steiner CA, Swerdlow DL. Trends in hospitalizations for peptic ulcer disease, United States, 1998–2005. Emerg Infect Dis. 2010;16[9]:1410–418.)*
+
+![Figure 85-14](hazzard8e_ch85_figure-85-14_p1326.webp)
+
+*FIGURE 85-14. Mortality rates (%) for upper GI complications in the different age groups in United States in 2001 and 2009. (Data from Laine L, Yang H, Chang SC, et al. Trends for incidence of hospitalization and death due to GI complications in the United States from 2001 to 2009. Am J Gastroenterol. 2012;107[8]:1190–1195.)*
+
 **Pathophysiology and Classification** Two main factors that might explain the observed increase in PUD in older patients are the high prevalence
 
 <a id="p1325"></a>**[p. 1325]**
@@ -264,39 +276,27 @@ Due to omeprazole’ and esomeprazole’s competitive interference with the conv
 
 of H pylori infection and the frequent use of mucosa-damaging drugs, such as NSAIDs and aspirin. Nevertheless, in older subjects, around 20% of all peptic ulcers are not associated with either of these risk factors (Figure 85-15). The pathophysiology of “idiopathic” non-NSAID, non-H pylori peptic ulcers is still uncertain, but a critical disequilibrium between protective and erosive factors in the gastric or duodenal mucosa seems to be involved. Advancing age is associated with a reduction of the gastric mucosal barrier, that is, the capacity to resist external damage owing to secretion of gastric mucus, bicarbonate secretion, mucosal prostaglandins, gastric mucosal proliferation, and/or mucosal blood flow. Moreover, in older patients with PUD, normal or high levels of gastric acid and pepsin secretions have been observed. Although advancing age is independently related to chronic atrophic gastritis and a functional status of hypo/achlorhydria, the atrophic changes of the gastric mucosa appear to be associated with H pylori infection rather than with aging. Emotional stress, smoking tobacco, and/or alcohol use are potential risk factors that may contribute to the development of PUD in predisposed subjects.
 
-**H pylori–associated peptic ulcer disease** Approximately, 70% of older peptic ulcer patients are H pylori positive (see Figure 85-15). Treatment of H pylori infection heals ulcers in more than 95% of older patients and improves symptoms in more than 85%. Moreover, the eradication of H pylori infection improves clinical outcomes, reducing ulcer recurrences and symptoms. Health programs leading to widespread eradication of H pylori infection in symptomatic patients have reduced the prevalence of PUD, particularly of duodenal ulcer, both in Europe and in the Far East. Unfortunately, the percentage of older patients with PUD who are treated for their H pylori infection is still quite low. In one US study, only 40% to 56% of patients older than 65 years who were hospitalized for PUD were tested for H pylori infection; among the H pylori positive patients, only 50% to 73% were treated with specific antibiotic-based anti-H pylori therapy.
-
-**NSAID/aspirin-associated peptic ulcer disease** In older patients, approximately 25% of duodenal ulcers and 40% of gastric ulcers are associated with the use of NSAIDs and/or aspirin (see Figure 85-15). The risk of NSAID-related peptic ulcers and their severe complications tends to increase linearly with age and becomes particularly high in the presence of disability, comorbidity, and polypharmacy. A case-control study performed in more than 3000 older patients who underwent an endoscopy documented that subjects undergoing treatment with NSAIDs and/or aspirin had a higher prevalence of gastric and duodenal ulcers compared
-
-![Figure 85-12](hazzard8e_ch85_figure-85-12_p1325.webp)
-
-*FIGURE 85-12. Age- and gender-specific annual incidence of peptic ulcer disease (A) and severe complications (B) (per 100,000) during 2000 to 2008 in Finland. (Adapted with permission from Malmi H, Kautiainen H, Virta LJ, et al. Incidence and complications of peptic ulcer disease requiring hospitalisation have markedly decreased in Finland. Aliment Pharmacol Ther. 2014;39[5]:496–506.)*
-
-<a id="p1326"></a>**[p. 1326]**
-
-![Figure 85-13](hazzard8e_ch85_figure-85-13_p1326.webp)
-
-*FIGURE 85-13. Trends in hospitalizations for peptic ulcer disease in United States according to age. (Data from Feinstein LB, Holman RC, Yorita Christensen KL, Steiner CA, Swerdlow DL. Trends in hospitalizations for peptic ulcer disease, United States, 1998–2005. Emerg Infect Dis. 2010;16[9]:1410–418.)*
-
-to nonuser control subjects. Moreover, the risk of PUD is significantly higher in acute than chronic users of NSAIDs or aspirin (Figure 85-16). The injurious gastroduodenal effects of NSAIDs and aspirin are mainly caused by the inhibition of COX-1 and its role in mucosal defense mechanisms, but also through the inhibition of thromboxane A2, which reduces platelet function, resulting in a higher risk of bleeding. However, a direct effect on gastroduodenal mucosal surface cannot be excluded especially by those NSAIDs that have a high acid/base pK ratio.
-
-Different NSAIDs are associated with distinct GI adverse events; nevertheless, none of them shows an absolutely safe profile. Drug-related pharmacodynamic and pharmacokinetic properties may explain the individual variability observed in terms of adverse effects on the upper GI tract. A genetic predisposition due to polymorphism of cytochrome P4502C9 that reduces the metabolism of some NSAIDs with a prolonged duration of drug levels, enhancing the risk of GI mucosal damage, has been reported as a potential factor influencing the ulcerogenic effect of the different NSAIDs.
-
-![Figure 85-14](hazzard8e_ch85_figure-85-14_p1326.webp)
-
-*FIGURE 85-14. Mortality rates (%) for upper GI complications in the different age groups in United States in 2001 and 2009. (Data from Laine L, Yang H, Chang SC, et al. Trends for incidence of hospitalization and death due to GI complications in the United States from 2001 to 2009. Am J Gastroenterol. 2012;107[8]:1190–1195.)*
-
-**Presentation** In older adults, PUD is often difficult to diagnose, as symptoms may be atypical. The patient’s concomitant diseases and treatments may cause symptoms that mask those of the ulcer. In patients older than 60 years, only one-third suffered from typical epigastric pain, and two-thirds experienced vague abdominal pain as a main symptom. Moreover, the intensity of pain may be less severe in older subjects and therefore may not receive the full attention of the physician or may not be taken seriously by the patient. Frequently, symptomatology includes nausea, vomiting, weight loss, and/or anorexia as the first, or even the only, symptom of PUD in older adults. Unfortunately, the first symptom might be a severe complication, especially bleeding or stenosis. Because of the insidious clinical presentation of the disease in older patients, the
-
 ![Figure 85-15](hazzard8e_ch85_figure-85-15_p1326.webp)
 
 *FIGURE 85-15. Prevalence of gastric and duodenal ulcer in older patients divided according to the presence of H pylori infection and/or NSAID use. (Data from Pilotto A. Helicobacter pylori-associated peptic ulcer disease in older patients: current management strategies. Drugs Aging. 2001;18[7]:487–494.)*
 
-<a id="p1327"></a>**[p. 1327]**
+**H pylori–associated peptic ulcer disease** Approximately, 70% of older peptic ulcer patients are H pylori positive (see Figure 85-15). Treatment of H pylori infection heals ulcers in more than 95% of older patients and improves symptoms in more than 85%. Moreover, the eradication of H pylori infection improves clinical outcomes, reducing ulcer recurrences and symptoms. Health programs leading to widespread eradication of H pylori infection in symptomatic patients have reduced the prevalence of PUD, particularly of duodenal ulcer, both in Europe and in the Far East. Unfortunately, the percentage of older patients with PUD who are treated for their H pylori infection is still quite low. In one US study, only 40% to 56% of patients older than 65 years who were hospitalized for PUD were tested for H pylori infection; among the H pylori positive patients, only 50% to 73% were treated with specific antibiotic-based anti-H pylori therapy.
+
+**NSAID/aspirin-associated peptic ulcer disease** In older patients, approximately 25% of duodenal ulcers and 40% of gastric ulcers are associated with the use of NSAIDs and/or aspirin (see Figure 85-15). The risk of NSAID-related peptic ulcers and their severe complications tends to increase linearly with age and becomes particularly high in the presence of disability, comorbidity, and polypharmacy. A case-control study performed in more than 3000 older patients who underwent an endoscopy documented that subjects undergoing treatment with NSAIDs and/or aspirin had a higher prevalence of gastric and duodenal ulcers compared
+
+<a id="p1326"></a>**[p. 1326]**
+
+to nonuser control subjects. Moreover, the risk of PUD is significantly higher in acute than chronic users of NSAIDs or aspirin (Figure 85-16). The injurious gastroduodenal effects of NSAIDs and aspirin are mainly caused by the inhibition of COX-1 and its role in mucosal defense mechanisms, but also through the inhibition of thromboxane A2, which reduces platelet function, resulting in a higher risk of bleeding. However, a direct effect on gastroduodenal mucosal surface cannot be excluded especially by those NSAIDs that have a high acid/base pK ratio.
 
 ![Figure 85-16](hazzard8e_ch85_figure-85-16_p1327.webp)
 
 *FIGURE 85-16. Prevalence of gastric ulcer and duodenal ulcer in NSAID users and NSAID nonusers. ASA, aspirin. (Data from Pilotto A, Franceschi M, Leandro G, et al. Proton-pump inhibitors reduce the risk of uncomplicated peptic ulcer in elderly either acute or chronic users of aspirin/non-steroidal anti-inflammatory drugs. Aliment Pharmacol Ther. 2004;20[10]:1091–1097.)*
+
+Different NSAIDs are associated with distinct GI adverse events; nevertheless, none of them shows an absolutely safe profile. Drug-related pharmacodynamic and pharmacokinetic properties may explain the individual variability observed in terms of adverse effects on the upper GI tract. A genetic predisposition due to polymorphism of cytochrome P4502C9 that reduces the metabolism of some NSAIDs with a prolonged duration of drug levels, enhancing the risk of GI mucosal damage, has been reported as a potential factor influencing the ulcerogenic effect of the different NSAIDs.
+
+**Presentation** In older adults, PUD is often difficult to diagnose, as symptoms may be atypical. The patient’s concomitant diseases and treatments may cause symptoms that mask those of the ulcer. In patients older than 60 years, only one-third suffered from typical epigastric pain, and two-thirds experienced vague abdominal pain as a main symptom. Moreover, the intensity of pain may be less severe in older subjects and therefore may not receive the full attention of the physician or may not be taken seriously by the patient. Frequently, symptomatology includes nausea, vomiting, weight loss, and/or anorexia as the first, or even the only, symptom of PUD in older adults. Unfortunately, the first symptom might be a severe complication, especially bleeding or stenosis. Because of the insidious clinical presentation of the disease in older patients, the
+
+<a id="p1327"></a>**[p. 1327]**
 
 consequences of PUD are more serious than those in younger subjects.
 

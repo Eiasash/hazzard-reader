@@ -172,11 +172,11 @@ Other prescribing cascade scenarios, such as the association between the use of 
 
 Given the risk and harms of prescribing cascades, process maps have been identified as a practical way to unravel complex relationships and assist with identifying prescribing cascades in order to optimize prescribing. A process flow map (Figure 22-2) is a workflow diagram that shows the flow of clinical events. Its purpose is to provide insights into aspects of the patient’s care that may have gone wrong and areas where improvements can be made. These process maps have been used at the bedside and in the ambulatory setting to explore complex prescribing cascades and to improve health and well-being.
 
+![Figure 22-2](hazzard8e_ch22_figure-22-2_p306.webp)
+
 ## UNDERUSE OF POTENTIALLY BENEFICIAL THERAPY
 
 Appropriate prescribing is also a highly dynamic process that changes with time, incorporating considerations of age-related physiological changes (eg, changes in renal and hepatic function), disease-related factors, and shifts in the older individual’s goals of care. An important tension also exists between avoiding inappropriate medications (“errors of commission”) and avoiding the underuse of potentially
-
-![Figure 22-2](hazzard8e_ch22_figure-22-2_p306.webp)
 
 <a id="p307"></a>**[p. 307]**
 

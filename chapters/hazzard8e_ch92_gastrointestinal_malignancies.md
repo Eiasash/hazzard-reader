@@ -40,6 +40,18 @@ Ryan D. Nipp, Nadine J. McCleary
 
 Gastrointestinal (GI) cancers are primarily diseases of persons in their sixth, seventh, and eighth decades of life. GI cancers are expected to account for 18% of new cancer cases and 28% of cancer-related deaths in the United States in 2020. Both incidence and mortality of GI cancers increase with advancing age (Figures 92-1, 92-2, and 92-3). Despite overall decreases in incidence of some GI malignancies, older age is associated with higher prevalence of GI malignancies. Many older persons, however, have additional medical conditions, functional limitations, and social isolation that almost certainly contribute to inferior survival and morbidity outcomes. This chapter will explore the epidemiology, presentation, treatment options, and disparities in the care of older persons with GI malignancies.
 
+![Figure 92-1](hazzard8e_ch92_figure-92-1_p1436.webp)
+
+*FIGURE 92-1. Incidence rates of digestive system cancers by age at diagnosis, 2013 to 2017 (all races, both sexes).*
+
+![Figure 92-2](hazzard8e_ch92_figure-92-2_p1437.webp)
+
+*FIGURE 92-2. Mortality rates of digestive system cancers by age at death, 2014 to 2018 (all races, both sexes).*
+
+![Figure 92-3](hazzard8e_ch92_figure-92-3_p1437.webp)
+
+*FIGURE 92-3. Digestive system cancer, SEER 5-year relative survival rates by age group, 2010 to 2016 (all races, both sexes).*
+
 In general, the symptoms and presentation of GI cancers in older adults appear similar to those of younger adults. Although treatments for these cancers have been developed primarily in younger adults, greater expertise over time has permitted similarly safe and efficacious therapy to be extended to older age groups. Since the greatest percentage of GI cancers are located in the colon and rectum, most of the information regarding older persons focuses on colorectal cancer (CRC). Unfortunately, there is a paucity of information concerning the treatment of older adults with other GI malignancies. Where we lack data specific to efficacy of individual therapies for older adults, attention should be paid to the toxicities of the treatments, with consideration of adults’ concurrent medical conditions, functional status, and/or social support. Additionally, early referral to an oncologist to facilitate decision-making is advised. In this chapter, GI malignancies are ordered by incidence in the US population.
 
 ## CLINICAL TRIALS
@@ -50,15 +62,7 @@ Plausible explanations for the lack of participation of older adults in clinical
 
 An unintended consequence of limited efficacy, tolerance, and benefit data, older adults are less likely to be referred for oncology consultation, receive standard therapy or be offered clinical trial. Barriers to clinical trial participation for older adults are multifactorial. The Cancer and Aging Research Group (CARG) issued a call to action to increase older adult participation in cancer clinical trials. Following a detailed systematic literature review of 11,094 studies discussing system, provider, patient, and caregiver level barriers to and interventions to improve clinical trial participation for older adults, the authors detailed a qualitative evaluation of 13 studies included for final analysis. Key barriers included restrictive eligibility criteria, provider bias, limitations of patient/caregiver knowledge, social determinants of health, and caregiver burden. In a separate qualitative analysis, barriers to clinical trial participation
 
-![Figure 92-1](hazzard8e_ch92_figure-92-1_p1436.webp)
-
-*FIGURE 92-1. Incidence rates of digestive system cancers by age at diagnosis, 2013 to 2017 (all races, both sexes).*
-
 <a id="p1437"></a>**[p. 1437]**
-
-![Figure 92-2](hazzard8e_ch92_figure-92-2_p1437.webp)
-
-*FIGURE 92-2. Mortality rates of digestive system cancers by age at death, 2014 to 2018 (all races, both sexes).*
 
 for older adults differed by provider practice setting with academic provider citing physician bias and time limitations while community providers acknowledged patient perception and caregiver burden. The authors provide key recommendations for expanding inclusion of older adults in cancer clinical trials. Some of these recommendations are in place in cooperative clinical trial groups, pooled analyses of key studies and secondary analyses of large real-world data sets.
 
@@ -68,11 +72,11 @@ CRC accounts for approximately 8% of all new cancer cases and 9% of all cancer-r
 
 Incidence is decreasing by 4% annually for older adults, largely attributed to recommendations for earlier screening and detection of CRC. The probability of developing CRC increases from 0.4% in the first four decades of life to 3.0% for women and to 3.3% for men in the seventh decade of life (Figure 92-4). Median age at diagnosis of CRC is 68 years for men and 72 years for women. The overall 5-year relative survival is 64% with this cancer. It is 69% for persons younger than age 65 and declines to 61% for persons older than age 65 (Figure 92-5).
 
+![Figure 92-5](hazzard8e_ch92_figure-92-5_p1438.webp)
+
+*FIGURE 92-5. Colon and rectum cancer, 5-year relative survival rates by stage at diagnosis, 2010 to 2016 (all races, both sexes).*
+
 Studies suggest that older adults present at the time of diagnosis with the same probability of having localized, regionalized, or advanced colon cancer as younger adults. In randomized studies, older adults are reported to have the same performance status and incidence of tumor-related symptoms as younger adults but tend to have more disease-related weight loss. Older adults also appear to have a greater incidence of right-sided (proximal) tumors, and higher rates of obstruction and perforation. This in turn results in a greater likelihood of acute presentations, leading to a higher perioperative mortality rate in this older age group.
-
-![Figure 92-3](hazzard8e_ch92_figure-92-3_p1437.webp)
-
-*FIGURE 92-3. Digestive system cancer, SEER 5-year relative survival rates by age group, 2010 to 2016 (all races, both sexes).*
 
 <a id="p1438"></a>**[p. 1438]**
 
@@ -93,10 +97,6 @@ Various dietary supplements and drugs have been proposed as chemopreventive agen
 In at least two prospective cohort studies, the use of postmenopausal estrogens has been shown to reduce the risk of CRC by approximately 30%. Estrogen supplementation, however, has been associated with an increased risk for coronary heart disease, breast cancer, thromboembolic events, and early mortality in at least one large randomized study of postmenopausal women, thereby limiting its use as a chemopreventive agent in older women.
 
 Additionally, it has been reported that cholesterol-lowering statins can significantly reduce the risk of CRC. As compared to individuals who did not use statins, individuals who used these agents for at least 5 years were able to reduce their relative risk of CRC by one-half.
-
-![Figure 92-5](hazzard8e_ch92_figure-92-5_p1438.webp)
-
-*FIGURE 92-5. Colon and rectum cancer, 5-year relative survival rates by stage at diagnosis, 2010 to 2016 (all races, both sexes).*
 
 <a id="p1439"></a>**[p. 1439]**
 

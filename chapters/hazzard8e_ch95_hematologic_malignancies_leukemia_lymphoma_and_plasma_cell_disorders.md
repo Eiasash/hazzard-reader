@@ -176,8 +176,6 @@ AML is a disease of older adults, with a median age at diagnosis between 68 and 
 
 <a id="p1487"></a>**[p. 1487]**
 
-![Figure 95-1](hazzard8e_ch95_figure-95-1_p1487.webp)
-
 The clinical signs and symptoms of AML can be varied and nonspecific. Patients usually present with evidence of bone marrow failure: anemia, thrombocytopenia, granulocytopenia. Fatigue, dyspnea, bleeding, fever, and infection are common upon presentation. Leukemic infiltration of tissues outside the bone marrow such as liver, spleen, skin, lymph nodes, and central nervous system (CNS) can produce a variety of other symptoms specific to the site of involvement. Some patients present with severe leukocytosis, which can produce symptoms of leukostasis as a result of a large blast fraction in the peripheral blood. Peripheral blood findings range from pancytopenia with or without circulating blasts cells to severe leukocytosis with circulating blasts typically with anemia and thrombocytopenia.
 
 ### Diagnosis
@@ -189,6 +187,8 @@ The presence of mutations in FLT-3 in tumors with normal karyotype is associated
 ### Treatment
 
 If untreated or unresponsive to chemotherapy, AML may be rapidly fatal (median survival < 2 months). The major causes of death are overwhelming infection and hemorrhage related to the disease-associated cytopenias. AML is one of the most dramatic examples of age-related outcome disparity in oncology (Figures 95-1 and 95-2). In general, older adults (commonly defined as age ≥ 60) experience higher morbidity and mortality rates with treatment compared with those younger than 60 years. Concerns regarding the efficacy and toxicity of therapies have resulted in a large proportion of older adults in the United States receiving no therapy for the disease. However, it is clear from both clinical trial and population-based data that chemotherapy can provide a survival benefit over supportive care for many older adults.
+
+![Figure 95-1](hazzard8e_ch95_figure-95-1_p1487.webp)
 
 Age-related treatment disparity is due to both disease and patient-related factors. The biology of AML differs among older adults compared to younger patients. Cytogenetic abnormalities are the most important prognostic factor in AML. As a group, older patients with
 

@@ -265,6 +265,12 @@ The efficacy of RZV was demonstrated in over 30,000 immunocompetent community-dw
 
 > **[sic]** The vaccine-efficacy chart is Figure 107-4 on p1729. Figure 107-3 on p1726 illustrates the rash.
 
+![Figure 107-4](hazzard8e_ch107_figure-107-4_p1729.webp)
+
+*FIGURE 107-4. Recombinant zoster vaccine efficacy (VE) against herpes zoster from Zoster Efficacy 50 (ZOE-50) and Zoster Efficacy 70 (ZOE-70) pooled analyses. (Data from the US Food and Drug Administration. https://www.fda.gov/downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.)*
+
+> **[sic]** Figure 107-4 prints “97.2%” above ages 50–59 and “96.6%” above ages 60–69; in the cited FDA ZOE-50 table, efficacy was 97.2% overall, 96.6% for ages 50–59, and 97.4% for ages 60–69 (matching the slightly higher 95% CI printed in the text on p1728 for ages 60–69 [90.1–99.7] than for ages 50–59 [89.6–99.3]).
+
 VE in the first year after vaccination was 98% (95% CI = 90.9–99.8). It was 85% (95% CI = 69.0–93.4) or higher for the remaining 3 years of the study in persons aged 70 or older.
 
 #### Safety and Reactogenicity
@@ -276,12 +282,6 @@ Using pooled data from the ZOE-50 and ZOE-70 trial from all participants, the mo
 To better characterize the impact of reactogenicity on functional status and quality of life in older adults, a separate study of 401 adults age 50 and older who received RZV
 
 <a id="p1729"></a>**[p. 1729]**
-
-![Figure 107-4](hazzard8e_ch107_figure-107-4_p1729.webp)
-
-*FIGURE 107-4. Recombinant zoster vaccine efficacy (VE) against herpes zoster from Zoster Efficacy 50 (ZOE-50) and Zoster Efficacy 70 (ZOE-70) pooled analyses. (Data from the US Food and Drug Administration. https://www.fda.gov/downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.)*
-
-> **[sic]** Figure 107-4 prints “97.2%” above ages 50–59 and “96.6%” above ages 60–69; in the cited FDA ZOE-50 table, efficacy was 97.2% overall, 96.6% for ages 50–59, and 97.4% for ages 60–69 (matching the slightly higher 95% CI printed in the text on p1728 for ages 60–69 [90.1–99.7] than for ages 50–59 [89.6–99.3]).
 
 found that overall the physical functioning and quality of life of older adult were not affected by the first or second dose of RZV over 7 days postvaccination. However, participants who experienced a grade 3 reaction after either dose had a transient clinically important decrease in physical functioning and quality of life, affecting activities such as walking distances, carrying groceries, climbing stairs, lifting items, and moderate to vigorous activities. The impact was noted on days 1 to 2 post vaccination and resolved by day 3.
 

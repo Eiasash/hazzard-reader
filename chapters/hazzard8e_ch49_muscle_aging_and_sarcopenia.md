@@ -65,6 +65,8 @@ The nervous system regulates recruitment of motor units to carry out movements b
 
 Age-related changes have been described at all levels of the motor unit. With increasing age the number of muscle fibers is reduced, reflected in a loss of almost one-third of muscle mass in late life. This loss seems to be faster in type II than in type I muscle fibers. Compared to younger adults, more than one-third of motor neurons are typically lost in older adults. By age 70, the number of motor units is reduced about 40% compared with the number found in 25-year-olds. Continued loss with age after age 70 can lead to nonagenarians having only one-third of the number of motor units of young persons, even in apparently healthy aging. Apoptosis of motor neurons with denervation of the innervated muscle fibers leads to muscle weakness. This process has been associated with sarcopenia. An adaptive response to motor neuron loss is motor unit remodeling in a denervation-innervation cycle, where the same nerve fiber reinnervates larger bundles of muscle fibers to counteract neuron loss (Figure 49-1). This process preferentially involves fast fibers, which may gradually become slower and thus reduce muscle force and muscle power (the ability to use full force in a given period of time).
 
+![Figure 49-1](hazzard8e_ch49_figure-49-1_p731.webp)
+
 The firing capacity of motor units is also reduced with age during submaximal and maximal intensity contractions, a phenomenon that has been linked to motor unit remodeling, by shifting the fastest firing fibers to a slower phenotype. The consequence is that older persons need to increase the number of activated fibers and come closer to maximal effort to perform usual tasks such as climbing stairs or rising from a chair. The control of muscle contraction and movement also depends on other integrative neural mechanisms that show age-related changes, including neural excitability and brain connectivity.
 
 The magnitude of change in muscle size and function is strongly associated with long-term lifestyle, especially with the degree of physical activity and the amount of endurance exercise. This was first demonstrated in animal models, where long-term exercise is associated with reduced loss of motor neurons and muscle fibers compared to sedentary animals. Studies in runners have shown that at least part of the age-related motor unit loss may be prevented or retarded by usual physical exercise, perhaps via an increase of the reinnervation capacity of denervated units. A low protein intake over long periods of time is also associated with reduced muscle mass loss and may help upregulate the balance between muscle protein anabolism and catabolism. Other genetic and molecular changes involved in age-related changes of the skeletal muscle and the motor unit are still largely the focus of research.
@@ -78,8 +80,6 @@ Sarcopenia is the most frequent age-associated disease of the skeletal muscle. I
 The term “sarcopenia” is derived from the Greek words for “poverty of flesh.” It was first described in the 1980s as an age-related decline in lean body mass affecting mobility, nutritional status, and independence. Initial studies of sarcopenia focused mostly on body composition (for some, sarcopenia is still a synonym of low skeletal muscle mass). However, over the years it has become clear that muscle mass measures or estimations with any available method are poor predictors of clinical outcomes, including physical disability. On the other hand, functional measures (muscle strength and some measures of physical performance, especially gait speed) were confirmed to be good predictors of disability and other relevant outcomes. Such evidence radically changed the concept of sarcopenia in recent years. This is not surprising; cardiac muscle function
 
 <a id="p731"></a>**[p. 731]**
-
-![Figure 49-1](hazzard8e_ch49_figure-49-1_p731.webp)
 
 is also more relevant than mass, except for diseases linked to reduced distensibility, a property that is not relevant for most skeletal muscles.
 
@@ -116,13 +116,13 @@ The AWGS (whose first definition was identical to the EWGSOP with distinct cutof
 
 Finally, the FNIH group, now named Sarcopenia Definition and Outcomes Consortium (SDOC), recently published an international expert panel position on 13 statements on the putative components of a sarcopenia definition. They confirmed by new analyses of available epidemiologic databases that low muscle strength is associated with physical performance (slowness) and that both low grip strength and low gait speed independently predict falls, self-reported mobility limitation, hip fractures, and mortality in community-dwelling older adults. On the other hand, they found again that lean mass measured by DXA was not associated with incident adverse health-related outcomes in community-dwelling older adults with or without adjustment for body size. This group recommends that low grip strength and usual gait speed should be included in the definition of sarcopenia, while low muscle mass (measured by DXA) should not be included. The evolution of definitions of sarcopenia is depicted in Figure 49-2.
 
+![Figure 49-2](hazzard8e_ch49_figure-49-2_p733.webp)
+
 ## EPIDEMIOLOGY
 
 Sarcopenia is a relatively common condition in old age with adverse effects on current as well as future health. Estimates of disease prevalence and incidence are changing with the availability of more accurate definitions. The prevalence of sarcopenia using definitions that only consider low muscle mass can be as high as 40% in community dwelling older persons. However, when muscle function is also included, estimates of the prevalence of sarcopenia in the community are around 10% to 15%. The incidence of new cases of sarcopenia in older adults may be higher than 3% per year, although this has been less studied. There are no clear
 
 <a id="p733"></a>**[p. 733]**
-
-![Figure 49-2](hazzard8e_ch49_figure-49-2_p733.webp)
 
 differences in the prevalence of sarcopenia in males and females. However, the prevalence may be higher in acutely ill hospitalized patients (especially those with severe chronic diseases, present in > 20% of hospitalized older patients), in post-acute and rehabilitation settings (where prevalence may be > 50%), and in nursing homes (> 40% of residents will be sarcopenic).
 

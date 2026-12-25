@@ -44,7 +44,6 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 | Osteoporosis | ≤ −2.5 |
 | Severe osteoporosis | ≤ −2.5 + fragility fracture |
 
-
 <p data-content-block="how-to-read"><strong>How to read the WHO criteria for osteoporosis</strong></p>
 
 - **What it is for:** the World Health Organization (WHO) classification of bone mineral density (BMD) by T-score, the number of standard deviations from the young-adult peak.
@@ -67,6 +66,10 @@ Bone is composed of inorganic (calcium phosphate crystals) and organic compounds
 
 > *[sic — Harrison 22e, p3295, gives 80% as trabecular bone's share of the bone surface area, not of skeletal mass.]*
 
+![Figure 51-1](hazzard8e_ch51_figure51-1.webp)
+
+> *FIGURE 51-1. Components of bone structure. Computed tomography (CT) images of osteoporotic bone (vertebrae and proximal femur) from a 70-year-old woman analyzed using a specialized image analysis software (Tissue Compass<sup>TM</sup> ) that depicts bone toward marrow, left to right. Cortical and trabecular bone is illustrated in blue. Note that the marrow is occupied mainly by fat (yellow) at the expense of hematopoietic (red) marrow.*
+
 During childhood and adolescence, skeletal growth occurs at growth plates, areas in which cartilage proliferates and gradually undergoes calcification, resulting in new bone formation. However, bone remodeling is a lifelong process that maintains bone to harbor bone marrow, support the body, protect vital organs, and provide a source of minerals. Remodeling replaces older, frailer bone with newer, more resilient bone in an organized manner. The end product of remodeling is the maintenance of skeletal homeostasis and the preservation of anatomical integrity. With aging or with menopausal transition, the once-coordinated mechanism of bone remodeling with balanced formation and resorption becomes uncoupled, leading to bone loss and increased risk of fracture.
 
 ## Bone Cells
@@ -74,10 +77,6 @@ During childhood and adolescence, skeletal growth occurs at growth plates, areas
 The cells involved in bone turnover are osteoclasts, osteoblasts, and osteocytes ( **Figure 51-2** ). Osteoclasts are macrophage-like cells that secrete proteolytic enzymes and hydrogen ions required to remove the deposited bone matrix. The remodeling cycle begins when osteoclast precursors interact with other marrow cells and are activated, becoming multinucleated osteoclasts, which initiates resorption. Bone resorption occurs within the resorption lacuna, a tightly sealed zone beneath the ruffled border of the osteoclast where it has attached to the bone surface. Resorption depends on acidification of this extracellular compartment leading to demineralization. Subsequently, the organic matrix is degraded by cysteine proteases, chief of which is cathepsin K. Osteoclasts consequently create a functional extracellular lysosome, containing both an acidic environment and specific lysosomal enzymes.
 
 <a id="p761"></a>**[p. 761]**
-
-![Figure 51-1](hazzard8e_ch51_figure51-1.webp)
-
-> *FIGURE 51-1. Components of bone structure. Computed tomography (CT) images of osteoporotic bone (vertebrae and proximal femur) from a 70-year-old woman analyzed using a specialized image analysis software (Tissue Compass<sup>TM</sup> ) that depicts bone toward marrow, left to right. Cortical and trabecular bone is illustrated in blue. Note that the marrow is occupied mainly by fat (yellow) at the expense of hematopoietic (red) marrow.*
 
 ![Figure 51-2](hazzard8e_ch51_figure51-2.webp)
 
@@ -103,10 +102,6 @@ Osteocytes constitute the third group of bone cells that are involved in bone me
 
 > *[sic — sclerostin and DKK1 are secreted inhibitors of Wnt signalling, as the book's own Figure 51-3 caption (p762) describes them; connexins are gap-junction proteins (Harrison 22e, p1911; sclerostin, p3294).]*
 
-![Figure 51-4](hazzard8e_ch51_figure51-4.webp)
-
-> *FIGURE 51-4. Osteoblast–osteoclast coupling and the regulation of RANK ligand expression. Osteoblast production of M-CSF and RANKL play critical roles in the differentiation and activation of osteoclasts. M-CSF acts to maintain monocytic stem cell survival, and subsequently, RANKL acts to commit the cell toward osteoclast differentiation, fusion, polarization, and activation. EphB4 and ephrinB2 interact both to limit osteoclast activity and stimulate osteoblast differentiation. TGF-β acts only upon release from the extracellular matrix after osteoclastic resorption, which is mainly mediated by the excretion of CTSK. BMP-2, bone morphogenetic protein-2; CTSK, cathepsin K; M-CSF, macrophage colony-stimulating factor; PDGF, platelet-derived growth factor; RANKL, RANK ligand; TGF-β, transforming growth factor-β.*
-
 ## Bone Turnover
 
 Bone homeostasis depends on the intimate coupling of bone formation and bone resorption. After osteoclasts resorb bone, preosteoblasts differentiate into osteoblasts and migrate to the area of excavated bone and begin to deposit osteoid, which is eventually mineralized into new bone. Osteoclasts and osteoblasts belong to a temporary structure known as a basic multicellular unit (see **Figure 51-2** ). The coordinated process of bone resorption and formation by the basic multicellular unit lasts 6 to 9 months and results in newly mineralized bone. Osteoblasts are not only active as bone-forming cells, but these also play an important role in the regulation of osteoclast activity. The interaction between osteoblasts and osteoclasts requires a complex system of factors facilitated by integrins and cadherins (see **Figure 51-4** ). Briefly, the primary
@@ -114,6 +109,10 @@ Bone homeostasis depends on the intimate coupling of bone formation and bone res
 <a id="p764"></a>**[p. 764]**
 
 osteoclast/osteoblast interaction depends on the expression by osteoclast precursors and mature osteoclasts of a membrane receptor known as receptor activator of nuclear factor-κ B (RANK), which belongs to the family of tumor necrosis factor (TNF) receptors. Osteoclast differentiation, maturation, and survival depend on RANK activation by its cognate ligand (RANK ligand—RANKL), which is produced by osteocytes, osteoblasts, and osteoblast precursors after exposure to different stimuli such as hormones and cytokines ( **Figure 51-4** ). Multiple other factors also act to either enhance or suppress osteoclast formation and activation and subsequent bone resorption (see **Table 51-2** ).
+
+![Figure 51-4](hazzard8e_ch51_figure51-4.webp)
+
+> *FIGURE 51-4. Osteoblast–osteoclast coupling and the regulation of RANK ligand expression. Osteoblast production of M-CSF and RANKL play critical roles in the differentiation and activation of osteoclasts. M-CSF acts to maintain monocytic stem cell survival, and subsequently, RANKL acts to commit the cell toward osteoclast differentiation, fusion, polarization, and activation. EphB4 and ephrinB2 interact both to limit osteoclast activity and stimulate osteoblast differentiation. TGF-β acts only upon release from the extracellular matrix after osteoclastic resorption, which is mainly mediated by the excretion of CTSK. BMP-2, bone morphogenetic protein-2; CTSK, cathepsin K; M-CSF, macrophage colony-stimulating factor; PDGF, platelet-derived growth factor; RANKL, RANK ligand; TGF-β, transforming growth factor-β.*
 
 RANKL is mainly a cytoplasmic membrane-bound molecule; to a lesser extent, it is secreted. Mature osteoblasts and osteocytes also produce a decoy receptor for RANKL called osteoprotegerin (OPG). OPG competitively binds to RANKL and prevents the interaction between RANK and RANKL, thus decreasing osteoclastogenesis and osteoclastic bone resorption and increasing osteoclast apoptosis. More recently, a group of molecules known as ephrins has been identified as key players in regulating osteoblast/osteoclast interaction. This cellular communication is bidirectional and involves a trans-membrane ligand known as ephrinB2, expressed by osteoclasts, and its receptor EphB4 expressed by osteoblasts (see **Figure 51-4** ). This signaling seems to limit osteoclast activity while enhancing osteoblast differentiation. Consequently, osteoblastogenesis and osteoclastogenesis, along with corresponding bone formation and resorption, are tightly and ineluctably coupled. The differentiation and activation of both osteoblasts and osteoclasts depend critically on each other; however, recent evidence indicates that osteocytes also play an essential role in bone turnover by regulating osteoblast function and survival as well as osteoclast function; all modulated by hormones, growth factors, and mechanical forces.
 

@@ -44,6 +44,14 @@ The spectrum of coronary heart disease (CHD) includes subclinical CHD, asymptoma
 
 Despite declining mortality over the past three decades, CHD remains the leading killer of both men and women in the United States. More than 80% of deaths from CHD occur in those older than 65 years. In the United States, the prevalence of CHD, MI, and angina all increase with age in both men and women (Figures 74-1 and 74-2). The initial manifestation of CHD may be an acute MI, occurring in about 40% of cases, or sudden death in 10% to 20% of cases. The average age of first MI is 66 years for men and 72 years for women. In-hospital mortality following an MI also rises sharply with age: less than 1% in those younger than 50 years old, ~2.5% in those 60 to 69 years old, ~4% in those 70 to 79 years old, and ~8% among those 80 years or older. One-year mortality similarly increases with age. Furthermore, the majority of patients with CHD older than 75 years are women because of their longer life expectancy and the 10-year lag in CHD manifestations as compared with men.
 
+![Figure 74-1](hazzard8e_ch74_figure-74-1_p1134.webp)
+
+*FIGURE 74-1. Prevalence of coronary heart disease by age and sex, United States. (Adapted with permission from NHANES, 2013–2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
+![Figure 74-2](hazzard8e_ch74_figure-74-2_p1135.webp)
+
+*FIGURE 74-2. Prevalence of myocardial infarction (MI) by age and sex, United States. (Adapted with permission from NHANES, 2013–2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
 Clinically evident CHD represents the tip of the iceberg with many older patients having asymptomatic and subclinical coronary disease. The Cardiovascular Health Study examined the prevalence of clinical and subclinical cardiovascular disease (CVD) in a large community-dwelling Medicare population. Using a composite measure of MI on electrocardiogram (ECG) or echocardiography and abnormal carotid artery wall thickness or <a id="p1134"></a>**[p. 1134]** ankle-brachial blood pressure index, they found that disease prevalence doubled from 22% in women aged 65 to 70 to 43% in those aged 85 or older. Similarly, the frequency of subclinical vascular disease in men increased from 33% to 45% in these age groups, respectively.
 
 ## PATHOPHYSIOLOGY OF DYSLIPIDEMIA AND CHD
@@ -52,15 +60,7 @@ The development of CHD is associated with a variety of well-established risk fac
 
 Dyslipidemia and Age Elevated total cholesterol and LDL-C increase the risk for atherosclerotic cardiovascular disease (ASCVD) in middle-aged men and women. Multiple cross-sectional studies have demonstrated changes in lipid patterns across age groups. In general, total cholesterol, LDL-C, and TG levels all increase in both men and women from the third to the seventh or eighth decades of life. Changes in LDL-C are accelerated in women starting at menopause with the reduction in systemic estrogen. Beyond the seventh and eighth decades of life, LDL-C and cholesterol levels plateau and often decline. Lower cholesterol levels in adults 75 years or older may be related to healthy survivorship bias with individuals with lower cholesterol levels more likely to survive to old age. The decline in cholesterol levels observed in older populations may also be related to a variety of other less favorable factors, including malnutrition, multimorbidity, inflammation, and frailty. The data supporting the association between LDL-C and the development of CHD in older adult populations is therefore less clear. For example, in a well-characterized cohort of US adults older than 75 years and free of CVD at baseline, LDL-C was not associated with 5-year CVD risk. In another analysis from the Copenhagen General Population Study, higher LDL-C was associated with future risk of MI among individuals aged 70 to 100. Comorbidities and frailty also confound the association between cholesterol and mortality. Older persons at both ends of the cholesterol curve, with the lowest and the highest cholesterol levels, may be at higher risk for cardiovascular events and mortality. Ultimately, regardless of the attributable risk associated with hypercholesterolemia in older adult populations, studies are ongoing to identify whether targeting lipids with pharmacologic therapies can improve cardiovascular
 
-![Figure 74-1](hazzard8e_ch74_figure-74-1_p1134.webp)
-
-*FIGURE 74-1. Prevalence of coronary heart disease by age and sex, United States. (Adapted with permission from NHANES, 2013–2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
-
 <a id="p1135"></a>**[p. 1135]**
-
-![Figure 74-2](hazzard8e_ch74_figure-74-2_p1135.webp)
-
-*FIGURE 74-2. Prevalence of myocardial infarction (MI) by age and sex, United States. (Adapted with permission from NHANES, 2013–2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
 
 outcomes in older adults (which is discussed in more detail in the “Evaluation and Management” section).
 

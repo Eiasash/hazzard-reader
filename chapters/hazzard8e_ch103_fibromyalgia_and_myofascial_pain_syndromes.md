@@ -38,6 +38,16 @@ Fibromyalgia and myofascial pain syndromes (MPSs) are among the most common musc
 
 The gold standard for diagnosing fibromyalgia (FM) is clinical evaluation by a specialist. In 1990, the American College of Rheumatology (ACR) developed criteria to help distinguish FM from other rheumatologic disorders associated with widespread pain (eg, systemic lupus erythematosus, rheumatoid arthritis), and these criteria require the performance of a physical examination to identify tender points. In 2010, Wolfe and colleagues put forth new criteria that did not require a tender point exam and queried symptoms other than pain. These criteria were revised in 2011, then converted into a self-report questionnaire useful for epidemiological research (Figure 103-1). Scoring instructions are found in the legend of Figure 103-1 and scores of greater than or equal to 13 are 96.6% sensitive and 91.8% <a id="p1644"></a>**[p. 1644]** specific, compared with the 1990 ACR criteria, which are 81% sensitive and 88% specific. *[sic — the 1990 ACR report (Wolfe F et al., Arthritis Rheum 1990;33:160) gives sensitivity 88.4% and specificity 81.1%]* In 2016, Wolfe et al. further modified their survey to include a generalized pain requirement and eliminate wording on “absence of another disorder to explain pain.” The authors suggest these changes will reduce misdiagnosis of regional pain syndromes and allow for both clinical and research application.
 
+![Figure 103-1](hazzard8e_ch103_figure-103-1_p1645.webp)
+
+<p data-content-block="how-to-read"><strong>How to read the 2011 modified fibromyalgia criteria survey</strong></p>
+
+- **What it is for:** a self-report version of the 2010 American College of Rheumatology (ACR) fibromyalgia criteria, needing no tender-point examination; it adds non-pain symptoms to the count of painful areas.
+- **How it is built:** widespread pain index (WPI) 0–19: painful or tender areas in the past 7 days; symptom severity (SS) 0–12: fatigue, trouble thinking or remembering and waking unrefreshed (0–3 each, past 7 days) plus lower abdominal pain or cramps, depression and headache (1 each, past 6 months); together 0–31.
+- **Cut-offs:** fibromyalgia when WPI is 7 or more with SS 5 or more, or WPI 3–6 with SS 9 or more, symptoms have lasted at a similar level for at least 3 months, and no other disorder explains the pain; a total of 13 or more of 31 was the research cut-off.
+- **Exam trap:** the 2016 revision moved the lower band to WPI 4–6, added generalised pain in 4 of 5 regions and allowed the diagnosis alongside other conditions (Table 103-1).
+- **Memory hook:** "**seven and five, or three and nine**": many painful places with some symptoms, or few places with many symptoms.
+
 In 2019, an international working group of experts published new fibromyalgia criteria as part of a novel pain diagnostic system. Known as the ACTTION-APS Pain Taxonomy (AAPT), this screen requires pain in 6 of 9 body regions and the presence of moderate fatigue and/or sleep disturbances. Table 103-1 compares the various fibromyalgia criteria.
 
 Despite good sensitivity, specificity, and concordance between 1990, 2010, and 2011 criteria, the authors do not recommend using screening methods to diagnose fibromyalgia. The practitioner must evaluate for other causes of widespread pain and obtain a careful history and physical examination to that end.
@@ -59,16 +69,6 @@ Fibromyalgia patients often report that they feel pain “all over.” Pain diag
 Fibromyalgia patients are likely to describe a wide variety of nonmusculoskeletal symptoms, most commonly fatigue and difficulty sleeping. Sixty percent of patients report psychological and neuropsychological symptoms, including anxiety, mental distress, and cognitive dysfunction. Thirty percent of patients report current depression, with over 50% of patients reporting a history of depression. Headaches are also common. Uncommon symptoms (< 20% prevalence) include tinnitus, dizziness, vertigo, and Raynaud phenomenon.
 
 <a id="p1645"></a>**[p. 1645]**
-
-![Figure 103-1](hazzard8e_ch103_figure-103-1_p1645.webp)
-
-<p data-content-block="how-to-read"><strong>How to read the 2011 modified fibromyalgia criteria survey</strong></p>
-
-- **What it is for:** a self-report version of the 2010 American College of Rheumatology (ACR) fibromyalgia criteria, needing no tender-point examination; it adds non-pain symptoms to the count of painful areas.
-- **How it is built:** widespread pain index (WPI) 0–19: painful or tender areas in the past 7 days; symptom severity (SS) 0–12: fatigue, trouble thinking or remembering and waking unrefreshed (0–3 each, past 7 days) plus lower abdominal pain or cramps, depression and headache (1 each, past 6 months); together 0–31.
-- **Cut-offs:** fibromyalgia when WPI is 7 or more with SS 5 or more, or WPI 3–6 with SS 9 or more, symptoms have lasted at a similar level for at least 3 months, and no other disorder explains the pain; a total of 13 or more of 31 was the research cut-off.
-- **Exam trap:** the 2016 revision moved the lower band to WPI 4–6, added generalised pain in 4 of 5 regions and allowed the diagnosis alongside other conditions (Table 103-1).
-- **Memory hook:** "**seven and five, or three and nine**": many painful places with some symptoms, or few places with many symptoms.
 
 <a id="p1646"></a>**[p. 1646]**
 
@@ -297,6 +297,8 @@ Several factors limit the effectiveness of fibromyalgia treatment, including med
 
 Several standardized questionnaires are available to assess response to treatment. One of the most efficient and useful is the 20-question Fibromyalgia Impact Questionnaire (FIQ), which takes only a few minutes to complete and quantifies physical function, painful symptoms, and emotional well-being specifically in fibromyalgia patients (Figure 103-3).
 
+![Figure 103-3](hazzard8e_ch103_figure-103-3_p1655.webp)
+
 ## MYOFASCIAL PAIN SYNDROME
 
 ### Background and Epidemiology
@@ -310,8 +312,6 @@ MPS is prevalent in older adults with one study demonstrating a 95.5% prevalence
 While substantial advances have been made, a full understanding of the etiology and pathophysiology of MPS and the role of MTrPs in this is still lacking. Several hypotheses have prevailed in providing an explanation for gaps in knowledge of MPS pathophysiology, two of which include the integrated hypothesis and neurogenic hypothesis. According to the integrated hypothesis, MPS arises from direct (eg, whiplash, muscle injury) or indirect (eg, through muscle overuse or misuse) muscle trauma. This leads to a release of proinflammatory substances that maintain the perception of pain, as well as a dysfunctional motor endplate that ultimately leads to a group of contraction knots in the muscle, forming an MTrP. A traumatic event itself can additionally open ion channels along the membranes of free nerve endings, resulting in cation influx and subsequent excessive, persistent nociceptor depolarization. The neurogenic hypothesis accounts for the occurrence of MPS and MTrPs in patients with no signs of muscle trauma but suffer from visceral or somatic diseases such as irritable bowel syndrome, chronic pelvic pain, and osteoarthritis, deemed as the primary pathology. The primary pathology leads to the constant activation of afferent nociceptors, which connect to the thinly myelinated (group III) and unmyelinated (group IV) nerve fibers that synapse onto dorsal horn neurons in the spinal cord, thereby initiating the process of persistent nociceptive bombardment, leading to central and peripheral sensitization. Central sensitization, a core concept of the neurogenic hypothesis, involves neuroplastic changes in the dorsal horn, resulting in sensitized dorsal horn neurons, apoptosis of inhibitory neurons, operation of previously ineffective synapses, and the expansion of receptive fields to nearby segments in the spinal cord. Several biochemicals such as calcitonin gene-related peptide and substance P are released antidromically by dorsal root ganglion via the activated nociceptors in the periphery, leading to neurogenically mediated inflammation. Surrounding alpha motor neurons in the spinal cord are also excited, leading to the formation of an MTrP.
 
 <a id="p1655"></a>**[p. 1655]**
-
-![Figure 103-3](hazzard8e_ch103_figure-103-3_p1655.webp)
 
 <a id="p1656"></a>**[p. 1656]**
 

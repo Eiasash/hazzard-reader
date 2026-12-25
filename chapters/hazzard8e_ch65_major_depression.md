@@ -126,18 +126,6 @@ The options that clinicians may want to consider are not all necessarily evidenc
 
 <a id="p1013"></a>**[p. 1013]**
 
-![Figure 65-3](hazzard8e_ch65_figure65-3.webp)
-
-> *FIGURE 65-3. Suicide risk checklist. MADRS, Montgomery-Asberg Depression Rating Scale; QIDS-SR, Quick Inventory of Depressive Symptomatology-Self Scale.*
-
-<p data-content-block="how-to-read"><strong>How to read the suicide risk checklist</strong></p>
-
-- **What it is for:** a structured suicide and safety assessment, started when a depression scale flags suicidal thoughts: Patient Health Questionnaire item 9 at 1 or more, Montgomery-Asberg Depression Rating Scale item 10 at 3 or more, or Quick Inventory of Depressive Symptomatology-Self Report item 12 at 1 or more.
-- **How it is built:** the clinician records suicidal thoughts, intent, plan and behaviour, then ticks risk factors (for example hopelessness, male sex, chronic pain, a recent loss, alcohol or substance use, isolation, a previous attempt, recent discharge from psychiatric hospital, available means) and protective factors (reasons for living, responsibility to others, living with others, supports, beliefs), then firearm status and an action plan.
-- **What it means:** it is a checklist that guides the judgement and the safety plan, not a score with a cut-off.
-- **Exam trap:** male sex, social isolation and substance use raise the risk; any positive suicide item on a depression scale needs this direct assessment whatever the total score.
-- **Memory hook:** ask the four steps in order: **T**houghts, **I**ntent, **P**lan, **B**ehaviour, "**TIP B**", then ask about **means** (firearms).
-
 <a id="p1014"></a>**[p. 1014]**
 
 resonate well with patients, and this gives a promising sign. Some modalities may not be available, especially in rural or underserved communities. The discussion below considers each option, and touches on some common preconceptions. Medications are treated separately.
@@ -261,6 +249,18 @@ Obviously, suicidal statements and expressions of hopelessness or a desire to di
 way of talking about their suffering but also having readily at hand ways to connect them with mental health specialty and community support if that is needed. But there is no “one-size-fits-all” approach to addressing suicidality.
 
 Several factors are associated with increased risk of suicide (see **Figure 65-3**), including male gender, social isolation, and substance abuse. <span id="ch65-pain-risk" data-reader-metadata="exam"></span>Uncontrolled pain is one significant factor in expressions of suicidal ideation and a risk factor for completed suicide, particularly in older men. Those with more social connections and supports are often able to navigate difficult circumstances, particularly if they have been successful in attaining resolution of problems at other developmental life stages. However, the quality of their social supports is the most important factor in assessing whether others can be helpful when a patient expresses suicidal ideation.
+
+![Figure 65-3](hazzard8e_ch65_figure65-3.webp)
+
+> *FIGURE 65-3. Suicide risk checklist. MADRS, Montgomery-Asberg Depression Rating Scale; QIDS-SR, Quick Inventory of Depressive Symptomatology-Self Scale.*
+
+<p data-content-block="how-to-read"><strong>How to read the suicide risk checklist</strong></p>
+
+- **What it is for:** a structured suicide and safety assessment, started when a depression scale flags suicidal thoughts: Patient Health Questionnaire item 9 at 1 or more, Montgomery-Asberg Depression Rating Scale item 10 at 3 or more, or Quick Inventory of Depressive Symptomatology-Self Report item 12 at 1 or more.
+- **How it is built:** the clinician records suicidal thoughts, intent, plan and behaviour, then ticks risk factors (for example hopelessness, male sex, chronic pain, a recent loss, alcohol or substance use, isolation, a previous attempt, recent discharge from psychiatric hospital, available means) and protective factors (reasons for living, responsibility to others, living with others, supports, beliefs), then firearm status and an action plan.
+- **What it means:** it is a checklist that guides the judgement and the safety plan, not a score with a cut-off.
+- **Exam trap:** male sex, social isolation and substance use raise the risk; any positive suicide item on a depression scale needs this direct assessment whatever the total score.
+- **Memory hook:** ask the four steps in order: **T**houghts, **I**ntent, **P**lan, **B**ehaviour, "**TIP B**", then ask about **means** (firearms).
 
 It is most important to assess whether a patient expressing suicidal ideation has started to develop a plan or has one already formulated. If patients indicate that they have started rehearsing or gotten close to acting on a specified plan, this is an indication that the risk is especially high. Finding out if the patient has the means at hand, especially if their plan involves a firearm is especially important in these circumstances as removing the firearm or other means can decrease immediate risk. This may involve contacting someone in the patient’s life about the situation, both to alert them of the concern as well as to assist in decreasing access to the means, especially where firearms are involved. Even when an expressed plan does not include the use of firearms, asking a patient if they own a gun is an important safety check.
 

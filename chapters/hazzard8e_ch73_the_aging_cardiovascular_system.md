@@ -140,11 +140,11 @@ A patent foramen ovale is seen in approximately 35% of normal hearts younger tha
 
 A characteristic geometric configuration is imparted to the older heart by these age-related changes, particularly those observed in the cardiac chambers: shortening of the long-axis dimension, a mild decrease in the internal systolic and diastolic LV cavity dimensions, dilatation, and rightward shifting of the aortic root, and dilatation of the left atrium as shown in Figure 73-3. These changes, plus mild regional calcification in the aortic and mitral valve annuli, are so characteristic that they serve as clues to help detect the age group of patients during blinded echocardiogram readings.
 
+![Figure 73-3](hazzard8e_ch73_figure-73-3_p1121.webp)
+
 ### Changes in Cardiac Function with Age at Rest
 
 Since there are significant changes in the anatomy of the cardiovascular system, one would expect alterations in cardiac physiology as well. Several important age-related
-
-![Figure 73-3](hazzard8e_ch73_figure-73-3_p1121.webp)
 
 ![Table 73-2](hazzard8e_ch73_table-73-2_p1121.webp)
 

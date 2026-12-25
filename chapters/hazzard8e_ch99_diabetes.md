@@ -200,10 +200,6 @@ There is a decline in sensitivity to the metabolic effects of insulin with age. 
 
 > *FIGURE 99-4. Model for age-related hyperglycemia. Biological changes associated with risk factors give rise to alterations in both insulin secretion and insulin sensitivity.*
 
-![Figure 99-5](hazzard8e_ch99_figure99-5.webp)
-
-> *FIGURE 99-5. Effect of age on insulin secretion rate (ISR) in humans with normal glucose tolerance (NGT) or impaired glucose tolerance (IGT) by American Diabetes Association criteria. Plasma glucose concentrations and ISR are shown over time during intravenous glucose infusions, comparing young with NGT (n = 15, mean age = 26), old with NGT (n = 16, mean age = 70), and old with IGT (n = 14, mean age = 70). Glucose levels during variable rate glucose infusion begun at time 0 were well matched in the three study groups, and degree of insulin resistance was also similar in the three study groups. ISR was significantly and progressively decreased in the two older groups, with the greatest impairment in old IGT (p = 0.0002, old IGT vs young and old IGT vs old NGT; and old NGT vs young NGT). Data are means ± SE. (Adapted with permission from Chang AM, Smith MJ, Galecki AT, et al. Impaired beta-cell function in human aging: response to nicotinic acid-induced insulin resistance. J Clin Endocrinol Metab. 2006;91[9]:3303–3309.)*
-
 <span id="diabetes-central-fat" data-reader-metadata="exam"></span>
 
 <span id="exam-mcq-f705217fdbb945bd5ee28a3c" data-exam-ids="mcq-f705217fdbb945bd5ee28a3c" data-exam-read-page="1564" data-reader-metadata="exam"></span>
@@ -213,6 +209,10 @@ An absolute or relative increase of body adiposity, particularly central body ad
 ### Impaired Insulin Secretion
 
 The progression from normal glucose tolerance to prediabetes and type 2 diabetes in aging is characterized by progressive defects in pancreatic β-cell function. Animal studies have demonstrated an age-related decline in β-cell function. However, there has been great variability in previous studies examining insulin secretion in older people. These human studies, however, may have failed to address adequately the importance of the normal adaptive response to insulin resistance. As most older individuals demonstrate insulin resistance, a compensatory increase of insulin secretion, leading to increased circulating insulin levels, would be expected. However, both basal and stimulated insulin levels in older adults are similar to those of insulin-sensitive young people, suggesting an inadequate adaptive response to insulin resistance in older subjects. Furthermore, when older and younger people are carefully matched for degree of insulin sensitivity, absolute impairments in β-cell function are evident with normal human aging, as shown in Figure 99-5. Such defects are even greater in older people with prediabetes. Thus, impaired pancreatic β-cell adaptation to insulin resistance is an important contributing factor to age-related glucose intolerance and risk for diabetes.
+
+![Figure 99-5](hazzard8e_ch99_figure99-5.webp)
+
+> *FIGURE 99-5. Effect of age on insulin secretion rate (ISR) in humans with normal glucose tolerance (NGT) or impaired glucose tolerance (IGT) by American Diabetes Association criteria. Plasma glucose concentrations and ISR are shown over time during intravenous glucose infusions, comparing young with NGT (n = 15, mean age = 26), old with NGT (n = 16, mean age = 70), and old with IGT (n = 14, mean age = 70). Glucose levels during variable rate glucose infusion begun at time 0 were well matched in the three study groups, and degree of insulin resistance was also similar in the three study groups. ISR was significantly and progressively decreased in the two older groups, with the greatest impairment in old IGT (p = 0.0002, old IGT vs young and old IGT vs old NGT; and old NGT vs young NGT). Data are means ± SE. (Adapted with permission from Chang AM, Smith MJ, Galecki AT, et al. Impaired beta-cell function in human aging: response to nicotinic acid-induced insulin resistance. J Clin Endocrinol Metab. 2006;91[9]:3303–3309.)*
 
 <a id="p1565"></a>**[p. 1565]**
 
@@ -1054,4 +1054,3 @@ Wray LA, Ofstedal MB, Langa KM, Blaum CS. The effect of diabetes on disability i
 - ד. No need to change drug treatment, but electrolytes should be monitored more often
 
 > Book: Table 99-11 (p1577), biguanide: "Contraindicated if eGFR < 30 mL/min/1.73 m²"; p1576: "Metformin is contraindicated in patients with eGFR below 30 mL/min/1.73 m²." Table 99-11 (p1578), SGLT-2 inhibitors: "Renal dose adjustment and avoid if eGFR < 25–30 mL/min/1.73 m²". Sulfonylureas (p1577): hypoglycemia, esp. with longer half-life: glyburide.
-

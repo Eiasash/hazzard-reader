@@ -138,6 +138,8 @@ Six clinical and baseline risk factors define the Ewig and Brito–Niederman cri
 
 Two exam traps appear often in resistant-pathogen questions. First, chronic hemodialysis within 30 days qualifies for Hazzard’s HCAP criteria without recent hospitalization. Second, severe COPD with **FEV₁ below 35%** predicted signals *Pseudomonas aeruginosa* risk, not mild COPD alone.
 
+![Figure 105-1: Risk factors for multidrug-resistant organisms in pneumonia (p. 1684)](hazzard8e_ch105_figure105-1.webp)
+
 <p class="section-sources">Sources: <a href="?chapter=105#p1681">Hazzard pp. 1681–1684</a> · <a href="?chapter=105#book-table-105-1">Table 105-1</a> · <a href="?chapter=105#book-table-105-2">Table 105-2</a> · <a href="?chapter=105#book-table-105-3">Table 105-3</a> · <a href="?chapter=105#book-figure-105-1">Figure 105-1</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a> · IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
@@ -180,8 +182,6 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 - COPD and functional status
 - Social support
 - Oral intake and medication adherence
-
-![Figure 105-1: Risk factors for multidrug-resistant organisms in pneumonia (p. 1684)](hazzard8e_ch105_figure105-1.webp)
 
 ![Figure 105-2: Pneumonia Severity Index scoring and 30-day mortality by risk class (p. 1686)](hazzard8e_ch105_figure105-2.webp)
 

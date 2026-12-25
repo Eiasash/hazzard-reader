@@ -44,6 +44,10 @@ The fact that the population in the United States will grow older in the coming 
 
 The federal Administration on Aging data reveal the current living arrangements and incomes for older adults. In 2019, 57% of community-dwelling older adults lived with their spouse (72% of men and 49% of women) and 28% were living alone (19% of men and 35% of women). Over 2% of older adults lived in institutional settings, including nursing homes; however, this number increases substantially with increasing age and rises to 10% for those 85 years and older. Figure 66-2 displays this information separately for men and women. Data from 2018 showed the median income of older persons was $26,000, $34,000 for men and $20,000 for women. These data varied by race <a id="p1022"></a>**[p. 1022]** with non-Hispanic Whites averaging a higher median income than Hispanics, African-Americans, and Asians.
 
+![Figure 66-2](hazzard8e_ch66_figure-66-2_p1023.webp)
+
+*FIGURE 66-2. Living arrangements of men and women in the United States, 65 years or older, 2012. (Reproduced with permission from U.S. Census Bureau, Current Population Survey, Annual Social and Economic Supplement.)*
+
 ![Figure 66-1](hazzard8e_ch66_figure-66-1_p1022.webp)
 
 *FIGURE 66-1 Number of persons in the United States, 65 years and older 1990 to 2060 (numbers in millions). This chart shows the large increases in the older population from 3.1 million people in 1900 to 43 million in 2012 and projected to 92 million in 2060. Note: Increments in years are uneven. (Reproduced with permission from U.S. Census Bureau, Population Estimates and Projections.)* *[sic — the book's own Figure 66-1 chart, p1022, shows 2016 (49.2 million, 15%) through 2060 (94.7 million, 23%)]*
@@ -52,6 +56,10 @@ The federal Administration on Aging data reveal the current living arrangements 
 
 Mental well-being in older age is no less crucial than at any other stage of life. The Centers for Disease Control and Prevention (CDC) estimates 20% of individuals older than 55 years suffer from a mental health disorder. In older adults, the burden from Alzheimer disease (AD) and other dementias increases, while the burden of other mental disorders, substance use disorders, and self-harm is reported to decrease over lifetime. However, this latter trend may be confounded by underreporting and underdiagnosis. The burden of mental health disorders among older adults is exacerbated by the stigma and lack of help-seeking. Figure 66-3 presents additional information about the burden of mental disorders across the lifespan.
 
+![Figure 66-3](hazzard8e_ch66_figure-66-3_p1023.webp)
+
+*FIGURE 66-3. The global burden of mental and substance use disorders, Alzheimer disease and other dementias, and suicide (self-harm) in Disability-adjusted life years (DALYs) across the life course. (Reproduced with permission from Patel V, Saxena S, Lund C, et al. The Lancet Commission on global mental health and sustainable development. Lancet. 2018;392[10157]:1553–1598.)*
+
 As the United States shifts from a youth-dependent population to an older-aged-dependent population and with the rise of the burden of neurocognitive disorders among older adults, the health care system must keep up with the growing demand for geriatric mental health care. The timely recognition, diagnosis, and treatment of neuropsychiatric illnesses are crucial to maintaining and bolstering the quality of life in older adults, but there is a substantial gap between the supply and demand of mental health care professionals for older adults, which is anticipated to only worsen over the coming years. As health care providers, it will be essential to prepare for these dramatic shifts in population demographics in order to ensure that a proportional growth in geriatric-specific mental health care occurs.
 
 ## PSYCHOSOCIAL DEVELOPMENT ACROSS THE LIFESPAN
@@ -59,14 +67,6 @@ As the United States shifts from a youth-dependent population to an older-aged-d
 Health-defining, expected psychosocial developmental tasks or goals, sometimes referred to as psychological developmental milestones, vary according to age range. Psychologist Erik Erikson conceived of one of the most widely used and best-known models for human psychosocial development from infancy through old age and the end of life. Just like Sigmund Freud, Erikson believed that personality develops in a series of stages, however, Erikson’s theory represented a marked a shift from Freud’s psychosexual theory. While Freud’s theory of psychosexual development essentially ended at early adulthood, Erikson’s theory described development through the entire lifespan from birth until death and took into account the impact of social experience across the entire lifespan. The importance of Erikson’s contribution to our modern understanding of psychosocial development cannot be overstated. For example, his efforts have inspired modern contemporaries such as George Valiant, author of a number of books in this area including the book Aging Well. In large part, because of the concepts and theories that Erikson espoused, it is now widely understood that adults of all ages, including the oldest old, may benefit from various forms of psychotherapy as long as these individuals have intact short-term memory and are motivated to make changes in their thoughts, beliefs, and behaviors.
 
 In Erikson’s model, the eighth and final stage of psychosocial development is characterized by the core conflict of <a id="p1023"></a>**[p. 1023]** integrity versus despair. This late adult stage includes those in the oldest age group 65 years and older. During this time, individuals grapple with answering deeper, existential questions such as, “Did I have a meaningful life?” and they reflect back on the life that they had. Wisdom is the “basic virtue” or resolution for this stage. Those who feel proud and satisfied with their accomplishments will master a sense of integrity. They have a sense of wisdom and acceptance when facing death and other end of life challenges. In contrast, someone who fails to master the developmental milestones of this stage may feel that his or her life has been wasted or lacked meaning and may experience feelings of regret, bitterness, and despair.
-
-![Figure 66-2](hazzard8e_ch66_figure-66-2_p1023.webp)
-
-*FIGURE 66-2. Living arrangements of men and women in the United States, 65 years or older, 2012. (Reproduced with permission from U.S. Census Bureau, Current Population Survey, Annual Social and Economic Supplement.)*
-
-![Figure 66-3](hazzard8e_ch66_figure-66-3_p1023.webp)
-
-*FIGURE 66-3. The global burden of mental and substance use disorders, Alzheimer disease and other dementias, and suicide (self-harm) in Disability-adjusted life years (DALYs) across the life course. (Reproduced with permission from Patel V, Saxena S, Lund C, et al. The Lancet Commission on global mental health and sustainable development. Lancet. 2018;392[10157]:1553–1598.)*
 
 ### Ageism
 

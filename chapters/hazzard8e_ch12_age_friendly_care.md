@@ -56,6 +56,10 @@ Professional disciplines vary significantly in how they characterize problems an
 
 An AFHS means being able to reliably provide a set of four elements of evidence-based, high-quality care, known as the 4Ms: What Matters, Medication, Mentation, and Mobility, shown in Figure 12-2. When the four elements are consistently implemented together as a set, they allow for a shift in focus from disease to function that accelerates the ability to better serve the needs and preferences of older adults. The 4Ms make the care of older adults more manageable and reduce the cognitive burden on care teams that is often felt in the delivery of complex clinical care. Focus is placed on the overall wellness and capabilities of older patients rather than siloed diagnostic assessments that often overlap and can create contradictions in care planning.
 
+![Figure 12-2](hazzard8e_ch12_figure-12-2_p173.webp)
+
+*FIGURE 12-2. 4Ms interaction. (An initiative of The John A. Hartford Foundation and the Institute for Healthcare Improvement [IHI] in partnership with the American Hospital Association [AHA] and the Catholic Health Association of the United States [CHA].)*
+
 This approach guides the care of older adults irrespective of the location of care, and the 4Ms approach is most impactful when the team communicates progress in the 4Ms at every handoff. There is a strong evidence base for each of the 4Ms that is leading to improvement in health systems and creating sustainable change.
 
 ### What Matters
@@ -63,10 +67,6 @@ This approach guides the care of older adults irrespective of the location of ca
 What Matters is what truly drives patient-centered care and is essential to addressing the unique needs of older adults, eliminating harm, and maximizing the efficiency of health care delivery. What Matters supports the values and activities that each person wishes to prioritize. The AFHS initiative defines What Matters as knowing and aligning care with each older adult’s specific health outcome goals and care preferences, including, but not limited to, end-of-life care, across settings of care.
 
 <a id="p173"></a>**[p. 173]**
-
-![Figure 12-2](hazzard8e_ch12_figure-12-2_p173.webp)
-
-*FIGURE 12-2. 4Ms interaction. (An initiative of The John A. Hartford Foundation and the Institute for Healthcare Improvement [IHI] in partnership with the American Hospital Association [AHA] and the Catholic Health Association of the United States [CHA].)*
 
 Beyond the scope of disease-specific outcomes and survival statistics, an age-friendly infrastructure considers What Matters and consistently documents the same care priorities among health care providers, families, and patients. Shared decision-making, which directly involves the patient in the care conversation, has been shown to increase trust and satisfaction within health care systems and with care delivery, while also reducing fragmentation among clinicians and supernumerary demands on clinicians. A network-wide clinical trial conducted by a team of researchers at Yale has shown this through the utilization and analyses of patient preference data collected from three surveys, including the Treatment Burden Questionnaire (TBQ). Older patients who were given the opportunity to express what mattered to them, compared to those who received usual, unprioritized care, were more likely to have unnecessary medications deprescribed and had fewer diagnostic tests, referrals, and procedures. After being explicitly asked to identify their values-based health priorities and speaking to their primary care physicians concerning these priorities, TBQ measurements collectively demonstrated a 5-point decrease in treatment burden score after a 6-month follow-up period, compared to baseline. As connoted in the 4Ms framework, health care that prioritizes older patients’ health preferences can significantly decrease clinical harm and simultaneously have a positive impact on patient satisfaction. Table 12-1 provides a checklist for culturally appropriate “What Matters” conversations.
 

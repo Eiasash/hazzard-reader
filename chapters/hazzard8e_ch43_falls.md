@@ -211,14 +211,6 @@ The effect of exercise alone as a fall prevention intervention in acute hospital
 
 In contrast, the evidence for updating glasses to ensure the use of correct prescription glasses is less clear. One RCT evaluated a vision improvement intervention in people with impaired vision and found that this intervention strategy did not significantly reduce the rate of falls. A second RCT that assessed vision and provided vision-related treatments, if required, showed a significantly _increased_ fall rate, by about 50%. A third RCT provided single lens distance glasses to community-dwelling older people at risk of falls who regularly used multifocal glasses outdoors. This visual intervention involved counseling as a core intervention component to demonstrate how multifocal glasses blur ground level hazards ( **Figures 43-3** and **43-4** ) and was effective in significantly reducing all falls (by 40%), outside falls, and injurious falls in the subgroup of people who regularly took part in outside activities.
 
-Some older people have impaired vision that cannot be corrected. A targeted home safety assessment and modification program designed for older people with low vision has been shown to reduce the rate of falls by 41% in people with severe visual impairment.
-
-**Medication management** Centrally acting medications have consistently been shown to increase fall risk. While initial trials found withdrawing centrally acting medications could significantly reduce falls in community and residential care settings, a more recent systematic review involving five trials and 1309 participants in clinical trials found fall-risk inducing drugs withdrawal strategies (mostly targeting centrally acting medications) did not significantly reduce fall rates (RaR: 0.98, 95% CI: 0.63, 1.51) in older people over a 6- to 12-month follow-up period. This suggests strategies to prevent the initial uptake of centrally acting medications are warranted. Furthermore, the prescription of benzodiazepines, z-drugs, or other psychotropic medication for the management of insomnia in older persons should be avoided, unless there is a clear pattern of addiction or inability to complete a withdrawal program. Nonpharmacological approaches to the management of insomnia should also be considered.
-
-Current evidence from systematic reviews and mega-trials indicates vitamin D supplementation does not improve physical function or prevent falls in community-dwelling older adults, even in those with vitamin D deficiency, but may reduce falls in older adults living in RACFs.
-
-**Home safety interventions** Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist. A meta-analysis showed that intensive interventions carried out by occupational therapists <a id="p640"></a>**[p. 640]** can reduce fall risk by 21% overall and by 39% for high-risk groups.
-
 ![Figure 43-3](hazzard8e_ch43_figure43-3.webp)
 
 > *FIGURE 43-3. Contrast sensitivity assessments of edge stimuli (24 separate plates with reducing contrast edges) placed at floor level. In panel A the participant views the edge stimulus through the upper lens of bifocal spectacles. In panel B the participant is forced to view the edge stimulus through the lower lens. Participants are then shown the difference between their upper and lower lens contrast vision. For reference, panel C shows differences between upper and lower lens edge contrast sensitivity scores for 87 regular multifocal glasses wearers.*
@@ -226,6 +218,14 @@ Current evidence from systematic reviews and mega-trials indicates vitamin D sup
 ![Figure 43-4](hazzard8e_ch43_figure43-4.webp)
 
 > *FIGURE 43-4. Simulated view of a street scene used in counseling to demonstrate how bifocal glasses blur ground level hazards such as pavement misalignments.*
+
+Some older people have impaired vision that cannot be corrected. A targeted home safety assessment and modification program designed for older people with low vision has been shown to reduce the rate of falls by 41% in people with severe visual impairment.
+
+**Medication management** Centrally acting medications have consistently been shown to increase fall risk. While initial trials found withdrawing centrally acting medications could significantly reduce falls in community and residential care settings, a more recent systematic review involving five trials and 1309 participants in clinical trials found fall-risk inducing drugs withdrawal strategies (mostly targeting centrally acting medications) did not significantly reduce fall rates (RaR: 0.98, 95% CI: 0.63, 1.51) in older people over a 6- to 12-month follow-up period. This suggests strategies to prevent the initial uptake of centrally acting medications are warranted. Furthermore, the prescription of benzodiazepines, z-drugs, or other psychotropic medication for the management of insomnia in older persons should be avoided, unless there is a clear pattern of addiction or inability to complete a withdrawal program. Nonpharmacological approaches to the management of insomnia should also be considered.
+
+Current evidence from systematic reviews and mega-trials indicates vitamin D supplementation does not improve physical function or prevent falls in community-dwelling older adults, even in those with vitamin D deficiency, but may reduce falls in older adults living in RACFs.
+
+**Home safety interventions** Home safety interventions are effective in high-risk groups and when delivered by an occupational therapist. A meta-analysis showed that intensive interventions carried out by occupational therapists <a id="p640"></a>**[p. 640]** can reduce fall risk by 21% overall and by 39% for high-risk groups.
 
 These interventions included a comprehensive evaluation process of hazard identification and adequate follow up and support for adaptations and modifications, while involving the older person in priority setting.
 

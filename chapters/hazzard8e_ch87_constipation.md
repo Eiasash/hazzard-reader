@@ -244,6 +244,10 @@ The most common form of anorectal dysfunction in older people is _rectal dysmoti
 
 _Pelvic floor dyssynergia_, though more common in younger women, can cause rectal outlet delay in older people ( **Figure 87-2** ). This is caused by paradoxical contraction or failure to relax the pelvic floor and external anal sphincter muscles during defecation. Manometric studies show paradoxical increases in anal canal pressure on straining. This abnormal expulsion pattern occurs in individuals with severe and long-standing symptoms of rectal outlet delay and in patients with Parkinson disease.
 
+![Figure 87-2](hazzard8e_ch87_figure87-2.webp)
+
+> *FIGURE 87-2. A series of schematic diagrams that reveal the normal anatomy and physiology of the pelvic floor in the sagittal plane at rest, during defecation, and the key pathophysiologic changes in subjects with fecal incontinence and dyssynergic defecation. EAS, external anal sphincter; IAS, internal anal sphincter. (Reproduced with permission from Rao SS. Advances in diagnostic assessment of fecal incontinence and dyssynergic defecation. _Clin Gastroenterol Hepatol._ 2010;8[11]:910–919.)*
+
 ## Risk Factors For Constipation In Older People
 
 Both the epidemiology and pathophysiology of constipation in older people point to the enormous importance of identifying predisposing causes for the condition in each affected individual. One prospective study examined baseline characteristics predictive of new-onset constipation in older nursing home residents, using the US Minimum Data Set. Seven percent (_n_ = 1291) developed constipation over a 3-month period. Independent predictors were White race, poor consumption of fluids, pneumonia, Parkinson disease, allergies, decreased bed mobility, arthritis, greater than five medications, dementia, hypothyroidism, and hypertension. The authors postulated that allergies, arthritis, and hypertension were associated primarily because of the constipating effect of drugs used to treat these conditions. Other studies have shown that institutionalization itself is an independent risk factor for symptom-based constipation in older people. **Table 87-5** summarizes evidence-based risk factors of constipation in the older population.
@@ -253,10 +257,6 @@ Both the epidemiology and pathophysiology of constipation in older people point 
 Impaired mobility is a common risk factor for constipation in older people. Greater physical activity (including regular walking) is associated with less self-reported and symptom-specific constipation in older people living both at home and in long-term care. Reduced mobility is the strongest independent correlate of heavy laxative use among nursing
 <a id="p1358"></a>**[p. 1358]**
 home residents, following adjustment for age, comorbidity, and other relevant clinical factors. Gut transit time in older subjects was 3 days in ambulant patients and 3 weeks in bedridden patients, although comorbid factors were likely to be contributory. A study of healthy young male volunteers showed that after only 1 week of bed rest, both transit through the sigmoid colon and stool frequency were reduced. It is well documented that exercise increases colonic propulsive activity (“joggers diarrhea”), especially when measured after eating. In a population survey of younger women (36–61 years), daily physical activity was associated with less constipation (defined as two or fewer bowel movements per week), and the association strengthened with increased frequency of physical activity. This suggests that increasing physical activity in adulthood may reduce the likelihood of constipation problems in older age.
-
-![Figure 87-2](hazzard8e_ch87_figure87-2.webp)
-
-> *FIGURE 87-2. A series of schematic diagrams that reveal the normal anatomy and physiology of the pelvic floor in the sagittal plane at rest, during defecation, and the key pathophysiologic changes in subjects with fecal incontinence and dyssynergic defecation. EAS, external anal sphincter; IAS, internal anal sphincter. (Reproduced with permission from Rao SS. Advances in diagnostic assessment of fecal incontinence and dyssynergic defecation. _Clin Gastroenterol Hepatol._ 2010;8[11]:910–919.)*
 
 ### Drug Side Effects
 
@@ -546,6 +546,10 @@ Clinical diagnosis can often be made by a thorough history and examination. Howe
 
 Rectal air with marked fecal loading in the descending colon may correlate with normal-transit constipation or an evacuation disorder ( **Figure 87-4A** ). Marked fecal loading in the ascending and transverse colon correlates well with prolonged transit time, or slow-transit constipation, as does the presence of feces rather than air in the cecum ( **Figure 87-4B** ). Dilatation of the colon (> 6.5 cm maximum diameter) in the absence of acute obstruction points toward megacolon ( **Figure 87-4C)** . Rectal dilatation (> 4 cm) implies dysmotility and evacuation problems. Finally, in patients with abdominal distension and/or pain, an abdominal radiograph is necessary to rule out acute problems such as sigmoid volvulus and small bowel obstruction secondary to severe impaction.
 
+![Figure 87-4](hazzard8e_ch87_figure87-4.webp)
+
+> *FIGURE 87-4. Plain radiographs of patients with constipation. **(A)** Colonic or rectal fecal retention associated with air in rectum and cecum. **(B)** Large amount of fecal material in the entire colon with no evidence of bowel obstruction or no free intraperitoneal air. **(C)** Megacolon: Dilatation of the colon (> 6.5 cm maximum diameter) in the absence of acute obstruction.*
+
 ### Anorectal Function Tests
 
 Anorectal function tests should be considered in assessment of constipation in older people if a rectal evacuation disorder is suspected (see **Figure 87-2** ). Anorectal manometry and balloon expulsion should be considered as initial assessment in patients who have not responded to fiber. They may be indicated in patients with severe and persistent rectal outlet delay, in order to diagnose pelvic dyssynergia, which is more effectively treated by biofeedback than laxatives. Another indication is fecal incontinence of formed stool that persists despite clearing of fecal impaction. Balloon expulsion is a simple procedure that evaluated the ability to defecate a water-filled balloon. During the balloon expulsion, the time required to expel the balloon
@@ -614,10 +618,6 @@ Practicing your exercises
 
 <sup>a</sup>See Constipation (Aftercare Instructions)—What You Need to Know. https://www.drugs.com/cg/constipation-aftercare-instructions.html.
 
-![Figure 87-4](hazzard8e_ch87_figure87-4.webp)
-
-> *FIGURE 87-4. Plain radiographs of patients with constipation. **(A)** Colonic or rectal fecal retention associated with air in rectum and cecum. **(B)** Large amount of fecal material in the entire colon with no evidence of bowel obstruction or no free intraperitoneal air. **(C)** Megacolon: Dilatation of the colon (> 6.5 cm maximum diameter) in the absence of acute obstruction.*
-
 <a id="p1368"></a>**[p. 1368]**
 
 should be recorded, with normal range between 1 to 5 minutes. Alternatively, if spontaneous evacuation is not possible, the other outcome is to measure the additional weight added to assist in expelling the balloon. Anorectal tests (including endoanal ultrasound) can measure the integrity of the anal sphincters and thus guide management of incontinence toward conservative treatment (sphincter strengthening exercises and biofeedback therapy) or surgical intervention (sphincter reconstruction).
@@ -628,13 +628,13 @@ should be recorded, with normal range between 1 to 5 minutes. Alternatively, if 
 
 There are several modalities to assess the defecatory movements and anatomy. Traditionally, barium and scintigraphy defecographies have been used and more recently, magnetic resonance defecography were developed to identify anatomic abnormalities with higher resolution, visualization, and without radiation. Defecography should be used when the anorectal manometry and balloon expulsion are inconclusive or when there is a high suspicion for an anatomic disorder. The most relevant findings in defecography are inadequate or excessive perineal descent during defecation, excessive straining, internal intussusception, solitary rectal ulcers, rectoceles, and rectal prolapse. Unfortunately, these tests are not widely available.
 
-![Figure 87-5](hazzard8e_ch87_figure87-5.webp)
-
-> *FIGURE 87-5. Examples of scintiscans at 6, 24, and 48 hours in patients with evacuation disorder and slow-transit constipation (STC); note the delayed transit is also demonstrated at 48 hours in the patients with STC and the retention of isotope in the left colon in patients with evacuation disorder. (Reproduced with permission from Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_. 2012;61[8]:1132–1139.)*
-
 ### Colonic Transit
 
 Colonic transit is the rate at which fecal residue moves through the colon. There are several approved methods to measure colonic transit. The most common and inexpensive measurement is using radiopaque markers (sitzmarks), which consist of the Hinton Technique. A capsule containing 24 radiopaque markers is swallowed and in 5 days, five or less markers should remain in the colon on an abdominal radiograph. Radionucleotide gamma scintigraphy or wireless pH-pressure capsule are other well-validated methods but less commonly used. The benefit of scintigraphy is that results can be obtained in 48 hours when compared to radiopaque markers. Colonic transit studies are useful to differentiate patients with slow-transit constipation versus normal-transit constipation ( **Figure 87-5** ).
+
+![Figure 87-5](hazzard8e_ch87_figure87-5.webp)
+
+> *FIGURE 87-5. Examples of scintiscans at 6, 24, and 48 hours in patients with evacuation disorder and slow-transit constipation (STC); note the delayed transit is also demonstrated at 48 hours in the patients with STC and the retention of isotope in the left colon in patients with evacuation disorder. (Reproduced with permission from Nullens S, Nelsen T, Camilleri M, et al. Regional colon transit in patients with dys-synergic defaecation or slow transit in patients with constipation. _Gut_. 2012;61[8]:1132–1139.)*
 
 ### Colonoscopy
 

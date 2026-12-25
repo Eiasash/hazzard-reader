@@ -313,6 +313,10 @@ Speech is another function of the oral structures; speech undergoes changes with
 
 Poor oral health diminishes the quality of life among persons with poor general health. There is a strong association between poor general health and poor oral health (Figure 32-7A and B). Persons who report poor general health are more likely to have complete tooth loss compared to older people reporting good or better general health. Older adults with teeth reporting poor general health also have two to four fewer teeth than persons reporting good or better general health. Further, the mean number of teeth in persons 50 years and older reporting poor general health is below the threshold for a functional dentition (20 teeth are considered the minimum for a functional dentition). Persons reporting poor general health are also more likely to report painful aching in their mouth. Conditions that increase the likelihood of reporting pain include arthritis, chronic obstructive pulmonary disease (COPD), cardiovascular disease (CVD), diabetes, and low/no vision. One in five adults between age 65 and 74 who report poor general health also report avoiding particular foods because of poor oral health (problems with their teeth, dentures, or mouth).
 
+![Figure 32-7](hazzard8e_ch32_figure-32-7_p463.webp)
+
+*FIGURE 32-7. A. Tooth loss and caries are more prevalent in older adults with fair/poor health. B. Oral quality of life by self-reported health. The Y axis in both A and B is percent prevalence. (Data from Griffin SO, Jones JA, Brunson D, et al. Burden of oral disease among older adults and implications for public health priorities. Am J Public Health. 2012;102[3]:411-418.)*
+
 ## DISPARITIES IN ACCESS TO AND OUTCOMES OF CARE
 
 Nearly 73 million baby boomers will turn 65 by 2030. Most will lose dental insurance upon retirement. Medicare does not cover dental care except in very narrowly prescribed circumstances. Medicaid coverage varies by state; in 2011, 22 states provided “comprehensive,” 7 provided limited, 14 provided emergency, and 7 provided no dental coverage for adults. However, Medicaid is only for people at or below the poverty level. Thus, a large “middle” group of older people are on a fixed income with limited access to sponsored dental care coverage. Such people need private dental coverage and/or effective, community-based prevention programs.
@@ -321,13 +325,17 @@ There are important disparities in access to dental care, tooth loss, unfilled c
 
 <a id="p463"></a>**[p. 463]**
 
-![Figure 32-7](hazzard8e_ch32_figure-32-7_p463.webp)
-
-*FIGURE 32-7. A. Tooth loss and caries are more prevalent in older adults with fair/poor health. B. Oral quality of life by self-reported health. The Y axis in both A and B is percent prevalence. (Data from Griffin SO, Jones JA, Brunson D, et al. Burden of oral disease among older adults and implications for public health priorities. Am J Public Health. 2012;102[3]:411-418.)*
-
 Insurance affects access for persons age 65 and older: “54% of adults with private health care coverage had visited dental professional within the past 6 months, compared with 41% of adults who had only Medicare and 25% who had Medicare plus Medicaid” (CDC, 2014). Thus, the so-called dual eligibles are the most likely group of older persons to not have access to dental care. In addition, while past dental care use has improved slightly among persons age 65 and older since 1999 to 2004 for persons above 200% of the federal poverty level (FPL), it is lower among persons below 200% of this level (Figure 32-8A).
 
+![Figure 32-8](hazzard8e_ch32_figure-32-8_p464.webp)
+
+*FIGURE 32-8. A. Percent with past year dental care use among 65+ year olds, USA, 1999-2004 and 2011-2016. B. Percent with untreated dental caries among 65+ year olds, USA, 1999-2004 and 2011-2016. C. Percent with edentulism and untreated dental caries among 65+ year olds by income, race and ethnicity, USA, 2011. Federal poverty level (FPL) is a measure of income issued every year by the Department of Health and Human Services (HHS). (A & B, Data from Griffin SO, Thornton-Evans G, Wei L, et al. Disparities in dental use and untreated caries prevalence by income. JDR Clin Trans Res. 2021;6[2]:234–241. C, Data from Griffin SO, Griffin PM, Li CH, et al. Changes in older adults’ oral health and disparities: 1999 to 2004 and 2011 to 2016. J Am Geriatr Soc. 2019;67[6]:1152–1157.)*
+
 Baby boomers will be keeping their teeth longer and in greater numbers than ever before; however, dental decay (caries) is now as much of a problem in older adults as in children. NHANES caries data from 1999 to 2004 and 2011–2016 (Figure 32-8B) showed that among persons age 65 and older, prevalence of unfilled caries was higher among persons below 200% of the FPL (18% vs 25%) in contrast with persons 200% or more of the FPL, where unfilled caries rates were lower in 2011 to 2016 (16% vs 14%). NHANES data from 2011 to 2016 show that unfilled decay was highest among Mexican Americans, non-Hispanic Blacks and the poor, while complete tooth loss (edentulism) is lowest among Whites and highest among the poor and African-Americans (Figure 32-8C). Disparities in access and dental conditions are the starkest in nursing homes and senior centers. In nine Basic Screening Surveys across the United States, edentulism ranged from 25% to 43% (median 33%) and unfilled caries from 25% to 53% (median 40%). National SEER data show that new oral and pharyngeal cancer rates are highest among male Whites, yet death rates are highest among African-American men (Figure 32-9).
+
+![Figure 32-9](hazzard8e_ch32_figure-32-9_p465.webp)
+
+*FIGURE 32-9. Oral and pharyngeal cancer incidence and deaths by race and ethnicity, sex, per 100,000, USA, 2013-2018. (Data from SEER: [https://seer.cancer.gov/statfacts/html/oralcav.html](<https://seer.cancer.gov/statfacts/html/oralcav.html>).)*
 
 ## COMPREHENSIVE ORAL EXAMINATIONS AND EVALUATIONS
 
@@ -341,19 +349,11 @@ A positive response to one or both predicts the need for treatment. Any combinat
 
 <a id="p464"></a>**[p. 464]**
 
-![Figure 32-8](hazzard8e_ch32_figure-32-8_p464.webp)
-
-*FIGURE 32-8. A. Percent with past year dental care use among 65+ year olds, USA, 1999-2004 and 2011-2016. B. Percent with untreated dental caries among 65+ year olds, USA, 1999-2004 and 2011-2016. C. Percent with edentulism and untreated dental caries among 65+ year olds by income, race and ethnicity, USA, 2011. Federal poverty level (FPL) is a measure of income issued every year by the Department of Health and Human Services (HHS). (A & B, Data from Griffin SO, Thornton-Evans G, Wei L, et al. Disparities in dental use and untreated caries prevalence by income. JDR Clin Trans Res. 2021;6[2]:234–241. C, Data from Griffin SO, Griffin PM, Li CH, et al. Changes in older adults’ oral health and disparities: 1999 to 2004 and 2011 to 2016. J Am Geriatr Soc. 2019;67[6]:1152–1157.)*
-
 Important interactions may involve the primary care physician, specialist physician, nurse, nurse practitioner, physician assistant, dentist, dental specialist, dental hygienist, dental assistant, and health aides. One key goal is to determine the need for antibiotic premedication prior to dental treatment. Premedication is often considered for patients with risk for endocarditis, autoimmune disease, chemotherapy, joint replacement, or heart murmurs.
 
 > Current practice (not the book): Exam: antibiotics are often considered for endocarditis risk, heart murmurs, joint replacement, autoimmune disease, or chemotherapy. Now: only for the highest-risk hearts, such as a prosthetic valve or previous endocarditis; not for murmurs or prosthetic joints. <span class="study-source-link">— ESC, 2023; Rademacher et al., Acta Orthop, 2017</span>
 
 <a id="p465"></a>**[p. 465]**
-
-![Figure 32-9](hazzard8e_ch32_figure-32-9_p465.webp)
-
-*FIGURE 32-9. Oral and pharyngeal cancer incidence and deaths by race and ethnicity, sex, per 100,000, USA, 2013-2018. (Data from SEER: [https://seer.cancer.gov/statfacts/html/oralcav.html](<https://seer.cancer.gov/statfacts/html/oralcav.html>).)*
 
 Another goal is to establish appropriate antianxiety premedication regimes for patients with psychiatric, social, and medical conditions to ensure that optimal dental treatment can be rendered efficiently.
 

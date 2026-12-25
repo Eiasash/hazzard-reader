@@ -98,6 +98,10 @@ While a physician has historically been the recipient of hospital discharge summ
 
 Older adults are heavy users of a range of health care services, including acute care stays, postacute care, subacute care, and home health care services. Those with one or more chronic conditions see an average of eight different physicians annually. Figure 18-1 depicts the experience of an older adult receiving care in a series of fragmented systems, where the patient often serves as the only link between providers, and communication and integration between providers are commonly infrequent.
 
+![Figure 18-1](hazzard8e_ch18_figure-18-1_p254.webp)
+
+*FIGURE 18-1. System fragmentation example.*
+
 Older adults experience a variety of transitions of care. Hospital discharge is a particularly vulnerable care transition for older adults and results in an adverse event for approximately one in five adult medical patients within 3 weeks of discharge. Furthermore, nearly 20% of Medicare beneficiaries age 65 and older experience rehospitalization within 30 days of discharge, accounting for over $17 billion in health care spending annually. Patients increasingly discharge to a range of settings following hospitalization,
 
 <a id="p253"></a>**[p. 253]**
@@ -128,10 +132,6 @@ While patients do not always transition between institutional settings, transiti
 High levels of stress and dissatisfaction often characterize experiences of transitions for patients and families. In addition to poor communication between hospital providers,
 
 <a id="p254"></a>**[p. 254]**
-
-![Figure 18-1](hazzard8e_ch18_figure-18-1_p254.webp)
-
-*FIGURE 18-1. System fragmentation example.*
 
 ![Table 18-3](hazzard8e_ch18_table-18-3_p254.webp)
 

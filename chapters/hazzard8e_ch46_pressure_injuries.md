@@ -245,12 +245,6 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 
 > *FIGURE 46-1. Stages of pressure injury.*
 
-<a id="p688"></a>**[p. 688]**
-
-## Management Of Pressure Injury
-
-### Pressure Injury Assessment
-
 ![Figure 46-1 (continued)](hazzard8e_ch46_figure46-1b.webp)
 
 > *FIGURE 46-1. (Continued)*
@@ -273,15 +267,13 @@ The remaining four stages of PI are full-thickness wounds; that is, exposure of 
 - **Exam trap:** stage by the deepest layer and to the highest level of damage present; a healing wound is not restaged downward (restaging only when deeper tissue is exposed); moisture-associated skin damage, adhesive injury, skin tears and mucous membrane injuries from devices are not staged.
 - **Memory hook:** go down the layers: Stage **1 Red**, Stage **2 Dermis**, Stage **3 Fat**, Stage **4 Frame** (fascia, muscle, bone); **U**nstageable is **U**nder a crust, **D**eep tissue injury is **D**ark (maroon).
 
+<a id="p688"></a>**[p. 688]**
+
+## Management Of Pressure Injury
+
+### Pressure Injury Assessment
+
 The healing of a PI is routinely assessed, usually weekly, by measuring the size of the wound, the type of tissue in the wound, the condition of the periwound, and the type of drainage and signs of infection. Nurses usually complete this activity, and the direction of the wound indicates if the current treatment needs changing. A good practice method is to reconsider the treatments in place <a id="p689"></a>**[p. 689]** if the wound does not show signs of healing in 2 weeks. <span id="topic46-reassess" data-reader-metadata="exam"></span>Of course, if the wound is deteriorating, there is no benefit to waiting 2 weeks to change treatments. Signs of healing include the wound size decreasing, the exudate (drainage) from the wound decreasing, no signs of infection, and the reduction in the amount of necrotic or nonviable tissue with the development of granulation tissue. Final wound closure is measured by the presence of epithelium covering the wound. Improvement rates for stage 3 and 4 injuries are slower than stage 2 injuries with 75% of stage 2 wounds healing in 60 days, while only 17% of stage 3 or 4 injuries heal in the same time period. Tissue types seen in wounds are shown in Figure 46-2.
-
-There are two research-based PI assessment tools for evaluating wound status and healing, NPIAP’s Pressure Ulcer Scale for Healing tool (PUSH) (Figure 46-3) and the Bates-Jensen Wound Assessment Tool (BWAT) (Figure 46-4). Clinical practice guidelines, expert panels, and federal nursing home guidelines recommend standardized assessment of PI, and many groups recommend use of a standardized tool for ongoing PI assessment.
-
-The PUSH tool incorporates surface area measurements, exudate amount, and surface appearance. The clinician measures the size of the wound, using length and width to calculate surface area and chooses the appropriate size category of 10 categories. Exudate is evaluated as none (0), light (1), moderate (2), and heavy (3). Tissue type is rated as closed (0), epithelial tissue (1), granulation tissue (2), slough (3), and necrotic tissue (4). Each of the three items is scored, then the three sub-scores can be summed for a total score. The PUSH tool offers a quick assessment to predict healing outcomes, but assessment of additional wound characteristics may still be needed in order to develop a treatment plan for the PI.
-
-The BWAT evaluates 13 wound characteristics using a five-point numerical rating scale and rates them from best (scored as 1) to worst (scored as 5) possible (see Figure 46-4). Characteristics include size, depth, edges, undermining or pockets, necrotic tissue type and amount, exudate type and amount, surrounding skin color, peripheral tissue edema and induration, granulation tissue, and epithelialization. Similar to the PUSH tool, once characteristics have been scored, they can be summed for a total score (range 13–65).
-
-### Redistribution of Pressure and Reduction in Shear
 
 ![Figure 46-2](hazzard8e_ch46_figure46-2.webp)
 
@@ -295,11 +287,9 @@ The BWAT evaluates 13 wound characteristics using a five-point numerical rating 
 - **Exam trap:** dry stable eschar on an ischemic limb is left in place and not debrided, while wet boggy eschar with wound sepsis needs surgical debridement.
 - **Memory hook:** traffic light of the wound bed: **red** (granulation) go, **yellow** (slough) clean it, **black** (eschar) stop and ask "**dry and stable**, leave it; **wet and boggy**, cut it".
 
-PIs occur due to exposure to pressure and shear; therefore, pressure must be reduced for the wound to heal. In general, the patient should not be positioned on the PI, but this is easy to say and sometimes difficult to do. If the patient can tolerate or is unaware of being positioned off the wound, the plan of care should indicate which positions are to be <a id="p690"></a>**[p. 690]** used (eg, side to side positioning). However, the more common issue is that patients often developed a PI by lying or sitting in a preferred position and it will be difficult to convince them to change. If the PI is on the sacrum, side to side turning, with confirmation that the sacrum is free from pressure, is the ideal practice. If the patient refuses to stay off the wound, consider upscaling the mattress or adding an overlay for additional immersion into the bed. These devices do not replace turning, but the increased immersion reduces pressure on soft tissue.
+There are two research-based PI assessment tools for evaluating wound status and healing, NPIAP’s Pressure Ulcer Scale for Healing tool (PUSH) (Figure 46-3) and the Bates-Jensen Wound Assessment Tool (BWAT) (Figure 46-4). Clinical practice guidelines, expert panels, and federal nursing home guidelines recommend standardized assessment of PI, and many groups recommend use of a standardized tool for ongoing PI assessment.
 
-When PI occurs on the ischium in chairbound patients, a specialized chair cushion with high immersion is needed. Again, time spent lying on the sides will reduce pressure on the ischium. However, ischial wounds are very slow to heal, and it is difficult to convince a patient to lie in bed for months. Usually a compromise is best, for example, being up a few hours at a time in the chair and then back to bed on the left or right side.
-
-PI on the heel should be managed with a heel off-loading device (HOLD); pillows should not be used. Pillows are unreliable, often collapse under the weight of the leg, or get kicked off the bed. If the leg cannot be placed in a HOLD, apply a pressure redistribution foam dressing to the heel.
+The PUSH tool incorporates surface area measurements, exudate amount, and surface appearance. The clinician measures the size of the wound, using length and width to calculate surface area and chooses the appropriate size category of 10 categories. Exudate is evaluated as none (0), light (1), moderate (2), and heavy (3). Tissue type is rated as closed (0), epithelial tissue (1), granulation tissue (2), slough (3), and necrotic tissue (4). Each of the three items is scored, then the three sub-scores can be summed for a total score. The PUSH tool offers a quick assessment to predict healing outcomes, but assessment of additional wound characteristics may still be needed in order to develop a treatment plan for the PI.
 
 ![Figure 46-3](hazzard8e_ch46_figure46-3.webp)
 
@@ -313,9 +303,7 @@ PI on the heel should be managed with a heel off-loading device (HOLD); pillows 
 - **Exam trap:** tissue type is scored by the worst tissue present (any necrosis scores 4 even with granulation around it), and PUSH is a quick healing score, not a stage.
 - **Memory hook:** PUSH sums **three** things you can see: **S**ize, **S**oak (exudate), **S**urface tissue.
 
-Trochanteric PI occurs in patients with contractures, who lie on their sides. Pressure redistribution in these patients is difficult because the PI are often bilateral, and
-
-<a id="p691"></a>**[p. 691]**
+The BWAT evaluates 13 wound characteristics using a five-point numerical rating scale and rates them from best (scored as 1) to worst (scored as 5) possible (see Figure 46-4). Characteristics include size, depth, edges, undermining or pockets, necrotic tissue type and amount, exudate type and amount, surrounding skin color, peripheral tissue edema and induration, granulation tissue, and epithelialization. Similar to the PUSH tool, once characteristics have been scored, they can be summed for a total score (range 13–65).
 
 ![Figure 46-4](hazzard8e_ch46_figure46-4.webp)
 
@@ -328,6 +316,18 @@ Trochanteric PI occurs in patients with contractures, who lie on their sides. Pr
 - **Reading it:** the higher the total, the worse the wound; 13 is the best possible score; follow the trend over weekly assessments.
 - **Exam trap:** the lowest possible total is 13, not 0 (every item scores at least 1), unlike PUSH, where a closed wound scores 0.
 - **Memory hook:** **Bates** has a **baker's dozen**: 13 items, 1–5 each.
+
+### Redistribution of Pressure and Reduction in Shear
+
+PIs occur due to exposure to pressure and shear; therefore, pressure must be reduced for the wound to heal. In general, the patient should not be positioned on the PI, but this is easy to say and sometimes difficult to do. If the patient can tolerate or is unaware of being positioned off the wound, the plan of care should indicate which positions are to be <a id="p690"></a>**[p. 690]** used (eg, side to side positioning). However, the more common issue is that patients often developed a PI by lying or sitting in a preferred position and it will be difficult to convince them to change. If the PI is on the sacrum, side to side turning, with confirmation that the sacrum is free from pressure, is the ideal practice. If the patient refuses to stay off the wound, consider upscaling the mattress or adding an overlay for additional immersion into the bed. These devices do not replace turning, but the increased immersion reduces pressure on soft tissue.
+
+When PI occurs on the ischium in chairbound patients, a specialized chair cushion with high immersion is needed. Again, time spent lying on the sides will reduce pressure on the ischium. However, ischial wounds are very slow to heal, and it is difficult to convince a patient to lie in bed for months. Usually a compromise is best, for example, being up a few hours at a time in the chair and then back to bed on the left or right side.
+
+PI on the heel should be managed with a heel off-loading device (HOLD); pillows should not be used. Pillows are unreliable, often collapse under the weight of the leg, or get kicked off the bed. If the leg cannot be placed in a HOLD, apply a pressure redistribution foam dressing to the heel.
+
+Trochanteric PI occurs in patients with contractures, who lie on their sides. Pressure redistribution in these patients is difficult because the PI are often bilateral, and
+
+<a id="p691"></a>**[p. 691]**
 
 <a id="p692"></a>**[p. 692]**
 
@@ -502,4 +502,3 @@ Schultz G. Bjarnsholt T, James GA, et al. Consensus guidelines for the identific
 - ד. A charcoal dressing
 
 > Book: p697: "PI-related pain can be minimized by keeping the wound bed moist and covered." "Use of hydrogels, hydrocolloids, alginates, polymeric membrane foams, and soft silicone dressings allows for less frequent dressing changes, and less trauma and pain on removal as they are nonadherent to the wound bed." Table 46-2 (p694), hydrogels: "Cooling effect can help relieve wound pain". Hydrogels, hydrocolloids, alginates and hydrofibers each list "Reduces pain" among their uses. Charcoal (option 4) appears in Table 46-2 only as a foam variant ("available with surfactant impregnated or charcoal layer"), and the Foams row lists no pain relief among its uses.
-

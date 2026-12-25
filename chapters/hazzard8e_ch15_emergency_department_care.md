@@ -10,6 +10,12 @@ Christopher R. Carpenter, Ula Hwang
 
 As populations worldwide age, older adults seek emergency care with increasing frequency. Based on current population projections in the United States, the number of individuals over age 65 will more than double while those over age 85 will triple by 2060. Emergency departments (EDs) already functioning as society’s health care safety net will evaluate and disposition more complex older adults than in prior decades, often serving as the front porch of the hospital with expectations to cost-effectively manage admission rates and maintain patient flow. Unfortunately, the rapid evaluation model of emergency medicine that generally serves younger populations efficiently (Figure 15-1A), is an ineffective model for geriatric emergency care (Figure 15-1B). Recognizing this demographic shift, emergency medicine and geriatric professional societies responded over the past decade with core competencies for emergency medicine residency trainees, clinical practice guidelines, and pragmatic quality indicators.
 
+![Figure 15-1](hazzard8e_ch15_figure-15-1_p208.webp)
+
+![Figure 15-1 continued](hazzard8e_ch15_figure-15-1-continued_p209.webp)
+
+> *FIGURE 15-1. (Continued)*
+
 #### Learning Objectives
 
 - Geriatric emergency medicine has emerged internationally as a subspecialty with fellowship training, resident core competencies, guidelines, and research priorities for patient-centered transdisciplinary care.
@@ -40,13 +46,7 @@ The aforementioned Geriatric Emergency Department Guidelines, endorsed by the Am
 
 The concept of an ED specializing in older adult processes and outcomes of care was first broached in 2007. Adapting the physical environment to a more geriatric-friendly space was noted at that time (Table 15-1). Improving the ED infrastructure alone, however, is inadequate to optimize older adult health care delivery and outcomes. <span id="ch15-staffing" data-reader-metadata="exam"></span>Geriatric-focused continuing medical education, appropriate staffing, and protocols aligned with local resource availability are more important than the physical space in which emergency care occurs. Education and protocols should focus on the detection, prevention, or management of geriatric syndromes that frequently present to the ED (Table 15-2). Continuing medical education that uses the case of an octogenarian acute myocardial infarction or cerebrovascular accident to highlight the latest pharmaceutical or biomedical device is not considered geriatric in this context. Essential components of older adult-relevant medical education in the Geriatric Emergency Department Guidelines should incorporate the identification and management of aging-related syndromes such as delirium, falls, frailty, or polypharmacy in the setting of emergency care. Similarly, for ACEP’s GEDA program, a general hospital-wide policy to reduce unnecessary urinary catheters regardless of age would not necessarily be considered a geriatric-emergency medicine focused protocol unless adapted to evaluate measures in Table 15-2. GEDA emphasizes an interdisciplinary staffing approach corresponding to the specific quality improvement efforts. If those efforts include reducing polypharmacy to promote medication safety then including a pharmacist in the ED (or readily available to the ED round-the-clock) with geriatric medication safety expertise or interest is encouraged. Because the ED will continue to be a societal safety net for all populations, geriatric-centered care, design, staffing, and continuing medical education may differ from that used in clinic settings or hospital wards.
 
-![Figure 15-1](hazzard8e_ch15_figure-15-1_p208.webp)
-
 <a id="p209"></a>**[p. 209]**
-
-![Figure 15-1 continued](hazzard8e_ch15_figure-15-1-continued_p209.webp)
-
-> *FIGURE 15-1. (Continued)*
 
 ## DELIRIUM
 
@@ -155,6 +155,14 @@ Individuals over age 65 comprise one-fourth of trauma admissions with ground-lev
 
 <span id="ch15-falls" data-reader-metadata="exam"></span>ED nurses and physicians acknowledge a role in proactively preventing future fall injuries for frail older adults, but cite pragmatic barriers to routine fall prevention secondary to inadequate training around risk stratification, insufficient emergency medicine-specific fall assessment tools, and uncertain access to downstream fall prevention resources. Part of the problem is that falls are often complex and multifactorial with predisposing fall risks (Figure 15-5A), diminished physiological factors to avoid fall injuries (Figure 15-5B), and an increased risk of injuries from ground-level falls (Figure 15-5C). Furthermore, there is no widely accepted post-ED fall risk assessment instrument. Another barrier to routine fall prevention initiatives is the perception of therapeutic nihilism since complex and individualized interventions often fail to reduce fall-related injuries. For example, the Strategies to Reduce Injuries and Develop Confidence in Elders pragmatic randomized controlled trial utilized risk assessments to formulate individualized fall prevention interventions, yet failed to effectively prevent the first injurious fall. Similarly, an ED-based randomized controlled trial to deprescribe medications associated with increased fall risk did not reduce falls at 1 year.
 
+![Figure 15-5](hazzard8e_ch15_figure-15-5_p215.webp)
+
+*[sic — Figure 15-5C's caption prints '(B) spinal cord stenosis and cervical spine degenerative disc disease = spinal cord contusion (anterior cord syndrome)'; hyperextension injury in preexisting degenerative cervical canal stenosis classically produces central cord syndrome (disproportionate upper > lower extremity weakness; Harrison 22e, p. 3564), not anterior cord syndrome; in Figure 15-5A's caption, label (Q) (wall lamp/lighting in the drawing) was also skipped]*
+
+![Figure 15-5 continued](hazzard8e_ch15_figure-15-5-continued_p216.webp)
+
+> *FIGURE 15-5. (Continued)*
+
 <a id="p214"></a>**[p. 214]**
 
 ![Figure 15-4](hazzard8e_ch15_figure-15-4_p214.webp)
@@ -163,25 +171,19 @@ Individuals over age 65 comprise one-fourth of trauma admissions with ground-lev
 
 However, another academic ED protocol that incorporated physical therapy and pharmacy to formulate a brief and individualized intervention during a visit for a fall reduced both overall and fall-related revisits at 6 months. Feasible approaches for ED initiated secondary falls prevention undoubtedly require a local champion, transdisciplinary coordination, and accessible resources to promote patient cooperation (Figure 15-6).
 
+![Figure 15-6](hazzard8e_ch15_figure-15-6_p216.webp)
+
 Figure 15-6 illustrates the real-world settings of falls prevention research moving forward: the outpatient clinic, the ED, the homes of older patients, the practice sites of nurse case managers and physical therapists, and the community. Identifying effective falls prevention strategies in post-STRIDE research necessitates a multipronged approach incorporating Implementation Science principles and an evolving understanding of impactful shared decision-making. Transdisciplinary alignment and harmonization of fall-related definitions, screening instruments, and outcome measures while catalyzing impactful change can promote healthy skepticism while avoiding therapeutic nihilism and advance patient-centric falls prevention. Rapidly learning health systems can integrate incremental improvements from multiple settings to improve their research and clinical practice.
 
 ## VULNERABILITY AND FRAILTY
 
 As the proportion of older adults presenting to EDs increases in coming decades, health care systems will seek screening processes to identify subsets more or less likely to experience preventable short-term adverse outcomes, such as return visits, functional decline, institutionalization, or death. <span id="ch15-vulnerability" data-reader-metadata="exam"></span>Many instruments exist to quantify such “vulnerability” (Table 15-4), but currently none accurately identifies either a high-risk or low-risk subset. Reasons underlying inadequate accuracy of these instruments include between-study variability in processes, definitions, interventions, outcomes, and objectives. One approach to align finite resources with populations most likely to benefit is depicted in Figure 15-7. Researchers continue efforts to derive more accurate instruments, while clinicians focus low intensity and widely available interventions on commonly harmful scenarios such as falls and delirium as previously discussed.
 
+![Figure 15-7](hazzard8e_ch15_figure-15-7_p218.webp)
+
 <a id="p215"></a>**[p. 215]**
 
-![Figure 15-5](hazzard8e_ch15_figure-15-5_p215.webp)
-
-*[sic — Figure 15-5C's caption prints '(B) spinal cord stenosis and cervical spine degenerative disc disease = spinal cord contusion (anterior cord syndrome)'; hyperextension injury in preexisting degenerative cervical canal stenosis classically produces central cord syndrome (disproportionate upper > lower extremity weakness; Harrison 22e, p. 3564), not anterior cord syndrome; in Figure 15-5A's caption, label (Q) (wall lamp/lighting in the drawing) was also skipped]*
-
 <a id="p216"></a>**[p. 216]**
-
-![Figure 15-5 continued](hazzard8e_ch15_figure-15-5-continued_p216.webp)
-
-> *FIGURE 15-5. (Continued)*
-
-![Figure 15-6](hazzard8e_ch15_figure-15-6_p216.webp)
 
 <a id="p217"></a>**[p. 217]**
 
@@ -219,8 +221,6 @@ Frailty is an increased vulnerability to incomplete homeostasis after a physiolo
 The ACEP Geriatric Emergency Department Guidelines and emergency medicine resident core curriculum both emphasize the importance of identifying and deprescribing high-risk medications primarily guided by Beers Criteria. However, Beers Criteria generally apply to the longer duration prescriptions provided in long-term care or outpatient clinic settings. The short time frame prescriptions commonly provided in the ED may represent a unique risk–benefit profile that remains relatively untested. Therefore, Beers Criteria are not unquestionably accepted as an indication of high-risk medications by ED teams.
 
 <a id="p218"></a>**[p. 218]**
-
-![Figure 15-7](hazzard8e_ch15_figure-15-7_p218.webp)
 
 Nonetheless, Beers Criteria are frequently used in research and guidelines as one component of inappropriate medication prescribing for older adults. <span id="ch15-equipped" data-reader-metadata="exam"></span>The Enhancing Quality of Provider Practices for Older Adults in the Emergency Department (EQUiPPED) protocol combines education with personal provider feedback and electronic clinical decision support to improve medication safety. Across four Veteran’s Affairs hospitals, EQUiPPED demonstrated a significant and sustained reduction of potentially inappropriate medication prescribing at 1 year. EQUiPPED implementation kits for accelerated uptake of this medication safety initiative have also been developed in non-Veterans Affairs EDs.
 

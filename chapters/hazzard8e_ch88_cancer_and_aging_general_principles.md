@@ -25,6 +25,10 @@ Carolyn J. Presley, Harvey Jay Cohen, Mina S. Sedrak
 
 This chapter discusses many of the general relationships of cancer and aging. It focuses on the epidemiologic, basic etiologic, and biological relationships between the processes of aging and neoplasia and the generalizable aspects of management of cancer in the older patient. The approach to specific malignancies is covered in subsequent chapters related to the appropriate organ system. Cancer is a major problem for older adults. It is the second leading cause of death after heart disease in the United States and age is the single most important risk factor for developing cancer. Over 60% of all newly diagnosed malignant tumors and 70% of all cancer deaths occur in persons 65 years or older according to the National Cancer Institute (NCI). If one examines incidence and mortality data obtained from the NCI’s Surveillance, Epidemiology, and End Results (SEER) Program ( **Figure 88-1** ), one sees that age-specific cancer incidence and mortality rise progressively throughout the age range. While the rate of incidence increase diminishes somewhat in the oldest age groups, and the rate actually falls slightly in the very oldest (perhaps a survivor effect), the overall risk for developing cancer is certainly greatest in the later years. Because the number of people in this country older than age 65 is rising rapidly and the oldest of the old, that is, those older than age 85, are increasing at the greatest rate, geriatricians, generalists, and internists will be encountering an increasing number of older adults with cancer in their practices and within the entire health care system.
 
+![Figure 88-1](hazzard8e_ch88_figure88-1.webp)
+
+> *FIGURE 88-1. Comparison of the percentage of total cancer incidence and mortality by age with age-specific incidence and mortality. (Data from SEER Cancer Statistics Review; 2013–2017: National Center for Health Statistics; 2014–2018.)* *[sic — the caption refers to percentages, but the printed chart plots only age-specific rates per 100,000]*
+
 Data from the SEER Program show that 5-year survivals for most types of cancer decrease with advancing age. Possible explanations include an altered natural history of some cancers, competing comorbid medical conditions, decreased physiologic reserve compromising the
 
 <a id="p1382"></a>**[p. 1382]**
@@ -36,10 +40,6 @@ ability to tolerate therapy, physicians’ reluctance to provide aggressive ther
 The processes resulting in the evolution of neoplasia and those resulting in aging involve many of the same biological mechanisms, known respectively as the Hallmarks of Cancer and the Hallmarks of Aging (eg, genetic instability, proteostasis, stem cell function, metabolism, intercellular communication), but generally working in opposite directions. In the genesis of neoplasia, they result in accumulation of damage leading to increased cell proliferation, while in aging, they result in reduced cell proliferation or cellular senescence. Thus cancer and aging have often been referred to as opposite sides of the same coin. Both are multistage processes. Neoplasia proceeds through a series of changes known as initiation, or the first “hit”; promotion, where cell proliferation increases; and progression, itself a multistage step, resulting in the transformation of a cell from a premalignant to a malignant state. Local invasion and/or distant metastasis may then ensue but the mechanisms governing these processes are less well understood. As described elsewhere (see Chapter 1), aging also involves sequential accumulation of alterations in similar mechanisms but in what appears to be a less distinctly separated set of events.
 
 Gene regulation is a particularly important aspect of neoplastic evolution. Broadly there are two types of genes involved; oncogenes, which when mutated transform cells from pre-malignant to malignant, and suppressor genes which generally prevent uncontrolled cell growth. Oncogene activation or suppressor gene inactivation can result in malignant tumor formation. It is generally felt that multiple genetic alterations are required for the progression to malignancy, with each subsequent “hit” increasing the
-
-![Figure 88-1](hazzard8e_ch88_figure88-1.webp)
-
-> *FIGURE 88-1. Comparison of the percentage of total cancer incidence and mortality by age with age-specific incidence and mortality. (Data from SEER Cancer Statistics Review; 2013–2017: National Center for Health Statistics; 2014–2018.)* *[sic — the caption refers to percentages, but the printed chart plots only age-specific rates per 100,000]*
 
 <a id="p1383"></a>**[p. 1383]**
 
@@ -70,15 +70,15 @@ important for the organism in early life (through the reproductive period) will 
 
 **Figure 88-2** summarizes in a schematic fashion the potential interaction of these many factors that may be of importance in the increase of cancer with age. It indicates the interface of time- and age-related events, such as free radical and other carcinogenic exposure, resulting in initiation, then cumulative promoting events, including mutations and other alterations in critical genes, which ultimately exceed a threshold of host resistance factors, which have been progressively reduced during the aging process.
 
+![Figure 88-2](hazzard8e_ch88_figure88-2.webp)
+
+> *FIGURE 88-2. Age and cancer susceptibility. This figure presents a model incorporating the various factors that may play a role in the increased incidence of cancer with age.*
+
 ## Clinical Presentations and Disease Behavior
 
 ### Screening in Asymptomatic Individuals
 
 <span id="ch88-screening"></span>Older adults continue to be both underscreened and thus underdiagnosed with cancer, as well as overscreened and placed at increased risk of overtreatment. It is well known that mammography and Papanicolaou (Pap) tests are underutilized in certain older racial and ethnic minority groups, and in those who have less than high school education or live below the poverty level. On the other hand, there is general agreement that routine cancer screening has little likelihood to result in a net benefit for individuals with limited life expectancy. Despite this a number of studies have continued to show that screening is common in individuals with less than 5-year life expectancy, and even in many in nursing homes with severe disability who could likely not benefit from treatment. Cancer screening in such patients not only has implications for utilization of health care resources in a setting unlikely to result in net benefit but may also cause net patient harm owing to subsequent
-
-![Figure 88-2](hazzard8e_ch88_figure88-2.webp)
-
-> *FIGURE 88-2. Age and cancer susceptibility. This figure presents a model incorporating the various factors that may play a role in the increased incidence of cancer with age.*
 
 <a id="p1385"></a>**[p. 1385]**
 
@@ -114,6 +114,10 @@ To help inform treatment decisions, expert panels and guidelines have been devel
 
 Physicians cannot rely on chronological age alone when making decisions related to the treatment of older patients with cancer. Aging is a heterogeneous process that is not captured by chronological age. There is substantial heterogeneity in the physiologic and functional characteristics of older persons. We proposed one framework in which the general aspects of treatment decision-making can be considered for the individual older patients with cancer. This is shown in **Figure 88-3** and is called the Comprehensive Geriatric Model. It graphically presents a number of the concepts critical to the care of the older adult, that is, that there is a decreased functional reserve and that, as an extension of Engel’s Bio-Psycho-Social Model, all of these various aspects of the individual’s background must be taken into account when making decisions about the new process, that is, the cancer. Each of these levels, for example, biological or psychosocial, can create interactions that influence both the cancer and the host, and, likewise, any intervention directed at the cancer may influence both the cancer and each of these levels of the host’s function. Conversely, each of these levels of function, when compromised by the aging process or other comorbid diseases, may influence the ability to deliver these various interventions. Thus, in a sense, a conceptual checklist is presented in which a four-way interaction of various factors can be systematically considered when making decisions. Examples of ways in which physiologic changes occurring with age can impact on cancer treatment are shown in **Table 88-1** .
 
+![Figure 88-3](hazzard8e_ch88_figure88-3.webp)
+
+> *FIGURE 88-3. The Comprehensive Geriatric Model. (Modified with permission from Lazlo J. _Physician’s Guide to Cancer Care Complications_. New York, NY: Dekker; 1986.)*
+
 ### Biological Markers of Aging
 
 Attempts to characterize or measure the cellular and molecular level of change that occurs with aging and that might be usefully applied in the context of cancer have been explored. However, it has been difficult to identify biological measurements that accurately reflect individual’s physiological or functional age. Many biomarkers of aging have been studied, although no single biomarker or combination of biomarkers has been sensitive or specific enough to accurately assess the physiologic aging process.
@@ -125,10 +129,6 @@ Markers of cellular senescence, such as p16INKa, a component of the cell cycle, 
 Epigenetic age or clock, an estimation of biological age using DNA-methylation based biomarkers, may also
 
 <a id="p1387"></a>**[p. 1387]**
-
-![Figure 88-3](hazzard8e_ch88_figure88-3.webp)
-
-> *FIGURE 88-3. The Comprehensive Geriatric Model. (Modified with permission from Lazlo J. _Physician’s Guide to Cancer Care Complications_. New York, NY: Dekker; 1986.)*
 
 be an important assessment of biological aging in cancer. Individuals with epigenetic age that surpasses their chronological age have an increased risk of all-cause mortality, even after adjusting for other risk factors. However, more research is needed, to enhance our understanding of biological measures of aging that are clinically meaningful, reliable, and feasible to obtain in older patients with cancer.
 
@@ -323,4 +323,3 @@ receiving chemotherapy: ASCO Guideline for Geriatric Oncology. _J Clin Oncol._ 2
 - Smith GL, Smith BD. Radiation treatment in older patients: a framework for clinical decision making. _J Clin Oncol_. 2014;32(24):2669–2678.
 
 - Wyld L, Bellanton I, Tchkonia T, et al. Senescence and cancer: a review of clinical implications of senescence and senotherapies. _Cancers (Basel)._ 2020;12(8):2134.
-

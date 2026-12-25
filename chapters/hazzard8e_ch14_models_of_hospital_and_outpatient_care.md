@@ -185,13 +185,13 @@ The Mobile Acute Care of the Elderly (MACE) model consists of a mobile interdisc
 
 improvement approach is the e-geriatrician consultation and an automated electronic medical record spreadsheet of relevant items, called the ACE Tracker (Figure 14-2). Consultation can be offered off campus and the ACE Tracker provides a spreadsheet of quality measures, geriatric conditions, and risk factors for adverse outcomes, such as falls and pressure ulcers. The ACE Tracker is a tool that can guide the development of the care plan and has been helpful in disseminating the principles of geriatrics to remote and rural hospitals.
 
-### ACE Consult Service
-
-In the ACE consult service, the consultation model applies the same core principles as ACE without the unique environment. Consultation is performed by a geriatrician who often utilizes the expertise of the interdisciplinary team to comprehensively assess the patient’s overall medical and functional status and post-discharge care needs. Inpatient geriatric consultations focus on clarifying diagnoses, identifying goals of care, and addressing polypharmacy, delirium, dementia, cognitive impairment, frailty, elder abuse, neglect, malnutrition, dementia with behavioral and psychological symptoms, falls, functional decline, and depression. Through a detailed review of the medical record and by obtaining key information from caregivers and family,
-
 ![Figure 14-2](hazzard8e_ch14_figure-14-2_p197.webp)
 
 *FIGURE 14-2. The ACE Tracker.*
+
+### ACE Consult Service
+
+In the ACE consult service, the consultation model applies the same core principles as ACE without the unique environment. Consultation is performed by a geriatrician who often utilizes the expertise of the interdisciplinary team to comprehensively assess the patient’s overall medical and functional status and post-discharge care needs. Inpatient geriatric consultations focus on clarifying diagnoses, identifying goals of care, and addressing polypharmacy, delirium, dementia, cognitive impairment, frailty, elder abuse, neglect, malnutrition, dementia with behavioral and psychological symptoms, falls, functional decline, and depression. Through a detailed review of the medical record and by obtaining key information from caregivers and family,
 
 <a id="p198"></a>**[p. 198]**
 

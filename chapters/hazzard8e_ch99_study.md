@@ -114,6 +114,8 @@ Two defects drive age-related glucose intolerance. First, **insulin resistance**
 
 Second, **β-cells fail to compensate** for insulin resistance. Circulating insulin stays similar to young adults rather than rising. Secretion drops when matched for insulin sensitivity.
 
+![Matched glucose infusions show falling insulin secretion with aging and worse impairment in older IGT (p. 1564)](hazzard8e_ch99_figure99-5.webp)
+
 ### Glucotoxicity, acute illness, and tissue injury
 
 Chronic hyperglycemia worsens both insulin action and β-cell secretion through **glucotoxicity**. Acute illness adds stress-hormone resistance and α-adrenergic suppression of insulin release, often triggering functional decline. Hyperglycemia injures tissues through four main mechanisms:
@@ -141,8 +143,6 @@ Metformin had somewhat less effect after age 60. Guidelines recommend a **DPP-li
 ### Key exam traps
 
 Never misread body-fat adjustment as unchanged insulin sensitivity in aging. Normal aging does **not** lower fasting glucose, lower insulin levels, or improve sensitivity. Its hallmark is slower postchallenge glucose clearance.
-
-![Matched glucose infusions show falling insulin secretion with aging and worse impairment in older IGT (p. 1564)](hazzard8e_ch99_figure99-5.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1563">Hazzard pp. 1563–1566</a> (<a href="?chapter=99#book-figure-99-4">Figure 99-4</a>, <a href="?chapter=99#book-figure-99-5">Figure 99-5</a>, <a href="?chapter=99#book-figure-99-6">Figure 99-6</a>)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-4521ba287fc28c4115f1d742,mcq-f705217fdbb945bd5ee28a3c,mcq-f603c1f000f2b50035e3edce">Asked 4x · 2026, 2025, 2024</a></p>

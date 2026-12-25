@@ -30,11 +30,11 @@ Respiratory function is the interplay between the functioning of the lung tissue
 
 Embryonic growth and development of the lung is a complex process, and after birth the development of the lung continues. Just as the normal body grows into young adulthood, the lungs and their function progress as well. Eventually, however, the lungs reach their peak capacity, usually well above the requirements needed for normal respiratory functioning. With normal aging, the pulmonary function declines as lung tissue, chest wall, and muscles change over time. For many patients, this decline never reaches the threshold of meaningful pulmonary disease (Figure 80-1). However, in other individuals, the accumulated insults and injuries lead to an accelerated aging process and pulmonary disease that can lead to breathlessness, decreased exercise capacity, and eventually death. Thus, when considering the aging process of a person’s lung, one must take into account their childhood lung development, the cumulative burden of lung damage that they have incurred already, and any factors that may accelerate the decline in the lung function.
 
+![Figure 80-1](hazzard8e_ch80_figure-80-1_p1230.webp)
+
 ## CELLULAR LUNG CHANGES WITH AGING
 
 The lung undergoes many cellular changes over time. These changes are the result both of the natural aging process as well as the fact that the lung is continually exposed to a range of stress insults, particularly from the external environment. Eventually the cells of the lung lose the ability to divide and differentiate in a process known as senescence. Senescent cells are characterized by arrested <a id="p1230"></a>**[p. 1230]** cell proliferation coupled with decreased apoptosis and a senescence-associated secretory phenotype (SASP) that is specific to the type of cell.
-
-![Figure 80-1](hazzard8e_ch80_figure-80-1_p1230.webp)
 
 While senescent cells can prevent the propagation of damaged cells, they also limit proliferation for tissue repair. Initially, the SASP may be immunosuppressive and promote wound healing, but persistence of the secretory phenotype leads to chronic inflammation and profibrotic processes.
 
@@ -84,6 +84,8 @@ As opposed to diseases that affect the airways (such as COPD and asthma), inters
 
 <span id="ch80-ipf-presentation" data-reader-metadata="exam"></span>Patients with IPF most commonly present with gradual and insidious onset of progressive dyspnea with exertion, and there are commonly significant delays in diagnosis. In any older patient who presents with progressive dyspnea on exertion, IPF should be in the differential. Patients can also have cough, fine crackles at the bilateral lung bases, and in advanced disease, hypoxia with possibly cyanosis or clubbing of the fingernails. PFT usually reveals reduced TLC and reduced DLCO. Ultimately, the most important diagnostic modality for suspected IPF is CT chest imaging. IPF does have a classical presentation on CT imaging, known as a usual interstitial pneumonia pattern with reticular changes, honeycombing, and traction bronchiectasis (Figure 80-2).
 
+![Figure 80-2](hazzard8e_ch80_figure-80-2_p1232.webp)
+
 In patients with suspected or confirmed IPF, referral to pulmonologist is standard of care. Primarily a fibrotic disease, IPF treatment centers on antifibrotics, namely nintedanib and pirfenidone rather than immunosuppressive medications like chronic steroids or other immunosuppressants. <span id="exam-p1231-mcq-d8222a690714331a4dd2ad76" data-practice-ids="mcq-d8222a690714331a4dd2ad76" data-exam-read-page="1231" data-reader-metadata="exam"></span>The antifibrotic medications slow the progression of restriction in lung function studies, but do not reverse any scarring that has already occurred. As such, these medications may not lead to immediate improvements in the current symptoms and quality of life of patients. Additionally, the antifibrotics have significant gastrointestinal side effects including nausea and diarrhea, and discontinuation of these medications due to intolerance is not uncommon. Thus, the decision to initiate or maintain antifibrotics must also be tailored to each individual patient.
 
 Even with therapies, IPF is a steadily progressive disease with high morbidity and mortality, with expected median survival from time of diagnosis on the order of only a few years. In addition, patients with IPF can have flares whereby known or unknown triggers (including infections and clots) can lead to life-threatening bouts of severe inflammation and scarring. As such, for suitable patients diagnosed with IPF, physicians should consider referral for lung transplantation evaluation.
@@ -91,8 +93,6 @@ Even with therapies, IPF is a steadily progressive disease with high morbidity a
 ### COVID-19
 
 The COVID-19 pandemic highlights how the immune system of the aging lung responds differently to infections. COVID-19 is a viral infection characterized by fever, cough, fatigue, loss of smell, and in some patients, shortness of breath. In patients with respiratory symptoms, chest imaging shows bilateral pulmonary infiltrates consistent with diffuse alveolar damage. Patients may progress to acute respiratory <a id="p1232"></a>**[p. 1232]** distress syndrome and require mechanical life support.
-
-![Figure 80-2](hazzard8e_ch80_figure-80-2_p1232.webp)
 
 This evolution to respiratory failure occurs in a highly proinflammatory state that drives activation of disseminated intravascular coagulation and subsequent multiorgan failure. Older patients with COVID-19 are particularly at risk for this proinflammatory state. The older patient’s adaptive immune system limits viral clearance with the relative decrease in T and B cells and decreased ability to respond to specific antigens. This failure of the adaptive immune response combined with the proinflammatory response of the innate immune system sets the stage for an overwhelming immune response in the lungs, contributing to lung failure and systemic immune activation.
 

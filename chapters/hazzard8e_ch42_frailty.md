@@ -116,10 +116,6 @@ Functional assessment attempts to assess and track the consequences of physiolog
 
 <a id="p619"></a>**[p. 619]**
 
-![Figure 42-2](hazzard8e_ch42_figure42-2.webp)
-
-> *FIGURE 42-2. Schematic representation of the pathologic vicious cycle proposed to lead to a progressive decline in health and function according to the physical frailty model. (Reproduced with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. _J Gerontol A Biol Sci Med Sci._ 2001;56[3]:M146–M156.)*
-
 In contrast, the concept of frailty implies the existence of underlying pathophysiologic mechanisms responsible for the phenotypical manifestations. Although different interpretative frameworks for frailty have been developed, with different operational criteria, most connect frailty directly or indirectly with the biology of aging. In summary, individuals become frail when their residual resilience capacity can no longer cope with the simple stress of being alive. This is the reason why frailty can rapidly progress and is associated with very high risk of disability and mortality.
 
 ## Frailty As A Syndrome Or Phenotype
@@ -127,6 +123,10 @@ In contrast, the concept of frailty implies the existence of underlying pathophy
 The operational model of frailty developed by Linda Fried and others working in the Cardiovascular Health Study (CHS) hypothesized the existence of an identifiable phenotype of frailty and has been supported by a large body of strong methodological work. According to this model, frailty is the result of dysregulation of the stress response systems responsible for organismal resilience, leading to loss of homeostatic capabilities, increased susceptibility to stress, and the emergence of a distinct syndromic phenotype that is predictive of a range of adverse clinical outcomes. The syndromic attribution to frailty in CHS was later validated by the Women’s Health and Aging Study, and implies that the criteria used for the clinical definition are not exhaustive of the syndrome but rather represent biomarkers that in the aggregate allow for the identification of a group of subjects likely to be affected by the intended condition with some level of sensitivity and specificity.
 
 In describing their theoretical construct of frailty, the authors of the frailty index consider the diagnostic criteria as the milestones of a pathologic vicious cycle of declining energetics and reserve that leads to a progressive decline in health and function. *[sic — the cycle in Figure 42-2 (p619) is the physical frailty phenotype model of Fried and colleagues, as p625 also states]* The visual representation of this cycle has become part of the background culture in geriatrics and gerontology ( **Figure 42-2** ). The updated model has helped to facilitate the testing of biological hypotheses related to frailty and other adverse health outcomes often observed in older adults ( **Figure 42-3** ). This evolution toward a deeper biological and etiologic understanding remains key to progress in this field.
+
+![Figure 42-2](hazzard8e_ch42_figure42-2.webp)
+
+> *FIGURE 42-2. Schematic representation of the pathologic vicious cycle proposed to lead to a progressive decline in health and function according to the physical frailty model. (Reproduced with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. _J Gerontol A Biol Sci Med Sci._ 2001;56[3]:M146–M156.)*
 
 Thus, the defining elements of frailty represent both the diagnostic criteria for the syndrome and the core features of its pathophysiology. In particular, the phenotype of frailty was defined by five characteristics ( **Table 42-2** ): unintentional weight loss, weakness, exhaustion, slowness, and low activity.
 

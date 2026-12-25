@@ -36,6 +36,10 @@ Numerous cross-sectional and longitudinal epidemiologic studies of sexuality and
 
 Figure 37-1A depicts the age-related prevalence of male sexual activity from two large studies. Both studies defined sexual activity as activity with a partner and occurring within the 12 months prior to the data collection. In these studies, the likelihood of sexual activity with a partner did decline with age, but nearly 40% of men at age 75 to 80 reported some sexual activity, and 54% of these reported sex at least two to three times a month.
 
+![Figure 37-1](hazzard8e_ch37_figure-37-1_p548.webp)
+
+*FIGURE 37-1. A. Prevalence, by age group, of male sexual activity with a partner in previous 12 months obtained from a survey of a probability sample of 3000 US adults age 57 to 85 and from a population-based cohort study of 3274 men age 75 to 95. B. Prevalence of male sexual activity with a partner in previous 12 months, by age group, and of cognitive status as determined by short cognitive assessment tool, obtained from a survey of a probability sample of community-dwelling men aged 62 to 91. (A, blue bars, Data from Lindau ST, Schumm LP, Laumann EO, Levinson W, O’Muircheartaigh CA, Waite LJ. A study of sexuality and health among older adults in the United States. N Engl J Med. 2007;357[8]:762–774. A, red bars, Data from Hyde Z, Flicker L, Hankey GJ, et al. Prevalence of sexual activity and associated factors in men aged 75 to 95 years: a cohort study. Ann Intern Med. 2010;153[11]:693–702. B, Data from Lindau ST, Dale W, Feldmeth G, et al. Sexuality and cognitive status: a U.S. nationally representative study of home-dwelling older adults. J Am Geriatr Soc. 2018;66[10]:1902–1910.)*
+
 Reasons reported by older men for not engaging in sexual activity are varied, involving social factors as well as physical and psychological health. Partner availability (no partner, partner not interested, or partner with physical limitations) is a major factor. Psychological conditions, such as anxiety and depression, can affect libido and sexual function; and many medical problems are linked to sexual dysfunction.
 
 ### Changes in Male Sexual Physiology With Age
@@ -47,10 +51,6 @@ Overall there is a gradual slowing of sexual physical response time as men age. 
 As of 2017, somewhere between 1.4% and 2.4% of older men identified themselves as GBT. Older GBT men have similar sexual problems as older heterosexual men, but
 
 <a id="p548"></a>**[p. 548]**
-
-![Figure 37-1](hazzard8e_ch37_figure-37-1_p548.webp)
-
-*FIGURE 37-1. A. Prevalence, by age group, of male sexual activity with a partner in previous 12 months obtained from a survey of a probability sample of 3000 US adults age 57 to 85 and from a population-based cohort study of 3274 men age 75 to 95. B. Prevalence of male sexual activity with a partner in previous 12 months, by age group, and of cognitive status as determined by short cognitive assessment tool, obtained from a survey of a probability sample of community-dwelling men aged 62 to 91. (A, blue bars, Data from Lindau ST, Schumm LP, Laumann EO, Levinson W, O’Muircheartaigh CA, Waite LJ. A study of sexuality and health among older adults in the United States. N Engl J Med. 2007;357[8]:762–774. A, red bars, Data from Hyde Z, Flicker L, Hankey GJ, et al. Prevalence of sexual activity and associated factors in men aged 75 to 95 years: a cohort study. Ann Intern Med. 2010;153[11]:693–702. B, Data from Lindau ST, Dale W, Feldmeth G, et al. Sexuality and cognitive status: a U.S. nationally representative study of home-dwelling older adults. J Am Geriatr Soc. 2018;66[10]:1902–1910.)*
 
 may suffer additional problems. GBT older men can face discrimination when seeking health care, and many service providers are poorly prepared to work with them. Additionally, these older men are likely to suffer additional stress while trying to find a partner, especially if their living situation changes and they move into assisted-living facilities or nursing homes. While assisted living and long-term care facilities have been evolving to become more welcoming to the LGBT community, disparities in care still exist. Specific organizations that address issues of aging gay, bisexual, or transgender persons have formed across the country.
 

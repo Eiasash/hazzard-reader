@@ -133,6 +133,10 @@ With hand OA, the first CMC, the DIP, and the PIP joints are most commonly invol
 
 this requires both dorsoplantar and lateral views to be taken while standing.
 
+![Figure 52-3](hazzard8e_ch52_figure52-3.webp)
+
+> *FIGURE 52-3. Lumbar spine x-ray showing extensive osteophyte formation.*
+
 It is important to remember that conventional radiographs have limited resolution and cannot detect early OA. They also only provide images of bony structure and are two-dimensional projections of three-dimensional joints, meaning multiple views are necessary to visualize the joint and detect possible OA involvement properly.
 
 As a research tool, MRI has allowed the detection of preradiographic OA. It offers greater resolution than an x-ray, provides depiction in three dimensions, and allows visualization of bone and soft tissue structures. MRI allows visualization of subchondral cyst-like lesions, subchondral bone attrition, joint effusion, synovitis and meniscal damage. The integrity of ligaments, periarticular cysts and bursae, and osteophytes may also be assessed through MRI. It is important to remember that although research with MRI has contributed to understanding the relevance of these structures in explaining pain and structural progression in OA, MRI is not necessary to diagnose OA.
@@ -146,10 +150,6 @@ Performing an arthrocentesis may be valuable in evaluating patients with presump
 A variety of OA-related biomarkers have been identified and validated for several OA outcomes. They are products of cartilage and bone turnover (eg, urine/serum carboxy-telopeptide of type II collagen, serum hyaluronan). However, their utility in diagnosing OA, determining the risk of disease progression, and assessing the response to OA therapies is unclear and currently under investigation.
 
 <a id="p784"></a>**[p. 784]**
-
-![Figure 52-3](hazzard8e_ch52_figure52-3.webp)
-
-> *FIGURE 52-3. Lumbar spine x-ray showing extensive osteophyte formation.*
 
 ## Management
 
@@ -334,4 +334,3 @@ OA is a highly prevalent disease among older adults worldwide. Older age, obesit
 - Vina ER, Kwoh CK. Epidemiology of osteoarthritis: literature update. _Curr Opin Rheumatol_. 2018;30(2):160–167.
 
 - Reynard LN, Barter MJ. Osteoarthritis year in review 2019: genetics, genomics and epigenetics. _Osteoarthritis Cartilage_. 2020;28(3):275–284.
-

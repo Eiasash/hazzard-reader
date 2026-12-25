@@ -70,15 +70,15 @@ The causes of immunosenescence are multifactorial. However, one important associ
 
 <a id="p1476"></a>**[p. 1476]**
 
-![Figure 94-3](hazzard8e_ch94_figure-94-3_p1476.webp)
-
-*FIGURE 94-3. Intrinsic changes of aged HSC comparing to young HSC. Mutations in the DNA accumulate during the aging process, leading to clonal hematopoiesis and predisposing the older adult to myeloid malignancies. Epigenetic drift in the aged HSC affects gene expression including molecules in the Wnt signaling pathway, leading to its noncanonical activation and cell loss of polarity. In the meantime, mutations of mitochondrial DNA (mtDNA) also accumulate, causing excessive reactive oxygen species (ROS) production.*
-
 higher, their functions are compromised, leading to impaired innate immunity. Conversely, the number of lymphoid precursors is reduced, resulting in impaired lymphopoiesis and adaptive immunity. Clinically, about a quarter of the older population have lymphopenia at baseline, and lymphopenia itself is an independent risk factor for mortality.
 
 ## INTRINSIC MECHANISMS OF HSC AGING
 
 Intrinsic changes of the HSCs on the molecular and phenotypic level have long been identified. Alterations range from DNA damage, metabolic alterations, loss of cell polarity, and impaired autophagy to changes of the intrinsic signaling pathway (Figure 94-3). Historically, DNA damage was deemed as the driver for HSC aging and responsible for all the phenotypic changes. However, recent studies have shown that epigenetic changes and mitochondrial dysfunction might have played bigger roles in the aged phenotype. Current research is trying to decipher the link between the molecular alterations and the phenotypic changes.
+
+![Figure 94-3](hazzard8e_ch94_figure-94-3_p1476.webp)
+
+*FIGURE 94-3. Intrinsic changes of aged HSC comparing to young HSC. Mutations in the DNA accumulate during the aging process, leading to clonal hematopoiesis and predisposing the older adult to myeloid malignancies. Epigenetic drift in the aged HSC affects gene expression including molecules in the Wnt signaling pathway, leading to its noncanonical activation and cell loss of polarity. In the meantime, mutations of mitochondrial DNA (mtDNA) also accumulate, causing excessive reactive oxygen species (ROS) production.*
 
 ### DNA Damage
 
@@ -114,13 +114,13 @@ The Wnt5a-Cdc42 axis is one of the most well identified pathways in HSC aging. T
 
 Tse’s group found a small acidic protein AF1q, originally discovered in patients with AML with chromosomal abnormality t(1;11) (q21;q23), is a critical cofactor in the Wnt signaling pathway. The expression of AF1q is bimodal—significantly upregulated AF1q expression is seen in the early and aged HSC compartment. Activation of AF1q simultaneously enhances multiple signaling pathways closely related to HSC aging, including the Notch pathway and the phosphatidylinositide 3-kinases (PI3k)/Akt (protein kinase B) pathway. AF1q boosts Akt phosphorylation at Thr308 specifically through activation of the signaling of platelet-derived growth factor receptor (PDGFR) with resultant enhanced PDGF-BB expression. The imbalance of PI3k/Akt signaling is associated with aging in various tissues. Taken together, it is hypothesized that AF1q is involved in the aging process through enhanced Akt phosphorylation via PDGFR activation by AF1q-induced PDGF-BB. In addition, the Cdc42-binding protein, SPEC1, shares the same bidirectional transcriptional promoter as AF1q. Therefore, it is also possible that one of the important mechanisms of HSC aging is associated with the switch of the transcriptional direction of the bidirectional promoter (Figure 94-4).
 
-## EXTRINSIC MECHANISMS OF HSC AGING
-
-In 1978, Schofield first proposed the “niche” concept to describe the microenvironment that maintains and regulates HSCs. In recent years, a growing body of evidence is supporting the hypothesis that HSC aging is not only an autonomous process, but also influenced by the functional changes of the HSC niches. Upon aging, alterations such as imbalanced mesenchymal stromal cell (MSC) differentiation and adrenergic signaling remodeling coordinately
-
 ![Figure 94-4](hazzard8e_ch94_figure-94-4_p1478.webp)
 
 *FIGURE 94-4. Illustration of the bidirectional promoter. A bidirectional promoter regulates AF1q and SPEC1, which are actively involved in Wnt and Cdc42 signaling pathways for the hematopoietic stem cell aging process.*
+
+## EXTRINSIC MECHANISMS OF HSC AGING
+
+In 1978, Schofield first proposed the “niche” concept to describe the microenvironment that maintains and regulates HSCs. In recent years, a growing body of evidence is supporting the hypothesis that HSC aging is not only an autonomous process, but also influenced by the functional changes of the HSC niches. Upon aging, alterations such as imbalanced mesenchymal stromal cell (MSC) differentiation and adrenergic signaling remodeling coordinately
 
 regulate the fate of HSCs, leading to myeloid skewing and impaired lymphopoiesis.
 

@@ -56,6 +56,8 @@ In humans, acute sleep deprivation raises Aβ, and daytime sleepiness tracks amy
 
 One cohort of middle-aged adults estimated moderate-to-severe SDB in 6% of women and 13% of men. OSA remains underdiagnosed in women, and in most studies risk rises until roughly **age 70**, then plateaus, as sex gaps narrow. By contrast, CSA is two to three times commoner at ages 65 to 90 than at 39 to 64. An estimated upwards of 50% of patients with stable heart failure have some form of SDB, often combined CSA and OSA.
 
+![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
+
 Daytime sleepiness causing motor vehicle crashes is the most immediate danger of OSA. Sleep fragmentation raises sympathetic tone, nocturnal cortisol, and insulin resistance, potentially driving hypertension and diabetes. Intrathoracic pressure swings increase atrial natriuretic peptide and may worsen **nocturia**, reflux, and heart failure. Cyclic hypoxemia and reoxygenation injure endothelium, promoting coronary and cerebrovascular disease.
 
 ### Clinical presentation
@@ -114,8 +116,6 @@ For CPAP-intolerant patients, alternatives include dental appliances, airway sti
 > Current practice (not the book): Exam: no drug is approved for sleep-disordered breathing itself. Now: weekly tirzepatide, with diet and exercise, for moderate-to-severe OSA in adults with obesity. <span class="study-source-link">— Zepbound label, 2026; Malhotra, 2024</span>
 
 Large randomized trials have not shown fewer cardiovascular events with CPAP. Low adherence and excluding sleepy patients likely explain this. Coexisting insomnia and psychiatric illnesses like anxiety, depression, and posttraumatic stress disorder (PTSD) require concurrent treatment. Declining therapy is reasonable in minimally symptomatic older adults, whereas **treatment is imperative in a sleepy driver**.
-
-![Mild (AHI 5–14) and moderate-to-severe (AHI ≥15) OSA prevalence rise with age and plateau near age 70 (p. 646)](hazzard8e_ch44_figure44-4.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–651</a>; <a href="?chapter=44#book-table-44-1">Table 44-1</a>; ESC HF guideline, 2026; FDA PMA P130008/S090 (2023); Malhotra et al., <em>N Engl J Med</em> 2024; Zepbound (tirzepatide) prescribing information</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>

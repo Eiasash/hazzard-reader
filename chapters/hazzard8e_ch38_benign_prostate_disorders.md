@@ -12,6 +12,8 @@ Catherine E. DuBeau, Christopher D. Ortengren
 
 Many terms are used to describe benign prostate disease, often interchangeably. Precision is important, however, because the conditions overlap only partially (Figure 38-1). Benign prostate hyperplasia (BPH) is a histologic condition characterized by benign proliferation of stromal and/or epithelial prostate tissue. Its prevalence increases with age and is nearly universally present in men by the ninth decade. Benign prostate enlargement (BPE) occurs in about half of men with BPH, and is quantified by milliliters of prostate tissue (eg, as measured by ultrasound). Bladder outlet obstruction (BOO) occurs in only a subset of men with BPE.
 
+![Figure 38-1](hazzard8e_ch38_figure-38-1_p556.webp)
+
 #### Learning Objectives
 
 - Understand the epidemiology and pathophysiology of benign prostate disease in older men.
@@ -42,13 +44,13 @@ Progression of benign prostate disease is defined as worsening LUTS, acute urina
 
 <a id="p556"></a>**[p. 556]**
 
-![Figure 38-1](hazzard8e_ch38_figure-38-1_p556.webp)
-
 cohort of men with moderate LUTS, by 1 year, symptoms had improved in 16% and worsened in only 24%, and at 4 years, symptoms were only mild in 13%, unchanged in 46%, and worse in 41%. The worsening of LUTS and the
 
 ![Figure 38-2](hazzard8e_ch38_figure-38-2_p556.webp)
 
 need for medication and surgery differ by age, with the proportion developing severe LUTS and treatment increasing with age (Figure 38-4). The incidence of AUR in men with LUTS and benign prostate disease is low; in a meta-analysis including 6100 moderately symptomatic men, the incidence of AUR was 13.7 per 1000 patient-years in all men, and considerably higher in men aged 70 or older or taking anticholinergic agents (34.7 per 1000 patient-years). Higher baseline prostate-specific antigen (PSA) levels are associated with greater risk of AUR and surgery; 7.8% of men with PSA levels up to 1.3 ng/mL develop AUR and/or require surgery by the fourth year, compared with 13% of men with PSA levels 1.4 to 3.2 ng/mL, and 20% with PSA levels 3.3 to 12 ng/mL. Change in PSA over time (PSA velocity), however, is not associated with AUR or surgery. As PSA is strongly correlated with prostate volume, it is not surprising that higher volumes (> 30–40 mL by ultrasound) are associated with worsening LUTS and AUR. Other factors that increase AUR risk include previous episode(s) of retention, baseline postvoiding residual volume (PVR) greater than 100 mL, worsening LUTS, and failure to respond to α-blocker treatment. It is important to remember that not all men with BPE will have LUTS.
+
+![Figure 38-4](hazzard8e_ch38_figure-38-4_p557.webp)
 
 LUTS are strongly related to poorer health and decreased quality of life. Bother from urinary symptoms and poorer health status (self-reported health, SF-12 Physical Summary Scale, or difficulty with instrumental activities
 
@@ -67,8 +69,6 @@ Prostate hyperplasia occurs when prostate cell proliferation exceeds programmed 
 BPH occurs predominantly in the prostatic periurethral transitional zone, unlike prostate cancer, which tends to occur in more peripheral areas. BPH and prostate cancer are genetically distinct, and one is not a risk factor for the other.
 
 The development of stromal and epithelial hyperplasia in BPH is androgen- and aging-dependent, and involves numerous paracrine and autocrine factors. The trophic androgen for prostate growth is dihydrotestosterone, produced from testosterone within the prostate by the enzyme 5α-reductase (thus the utility of 5α-reductase inhibitors
-
-![Figure 38-4](hazzard8e_ch38_figure-38-4_p557.webp)
 
 <a id="p558"></a>**[p. 558]**
 

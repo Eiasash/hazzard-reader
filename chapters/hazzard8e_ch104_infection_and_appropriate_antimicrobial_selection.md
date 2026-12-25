@@ -34,6 +34,12 @@ The older adult host is a very different being than a healthy, young adult. The 
 
 While comorbidities substantially influence the risk and outcome of infection, the immune response itself—both innate and adaptive immunity—changes with advancing age (detailed in **Figure 104-1** and Chapter 3). These changes are collectively termed _immune senescence_ and are not simply a universal reduction in response; on the contrary, some responses are actually overactive or prolonged and can lead to tissue destruction or aggravated symptoms.
 
+![Figure 104-1](hazzard8e_ch104_figure104-1.webp)
+
+> *FIGURE 104-1. Cytokines, phagocytosis, metabolic pathways, SASP, anatomical barriers, and medullary microenvironment are associated with the immunosenescence process in immune cells and tissues. DAMPs, damage-associated molecular patterns; PAMPs, pathogen-associated molecular patterns. (Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_. 2021;59:9–21.)*
+
+> *[sic — the reproduced figure graphic prints IMUNOSENESCENCE and DAMPs e PAMPs (Portuguese e).]*
+
 The components of innate immunity that are frequently impaired include physical barriers (skin integrity, cough/gag reflex, mucociliary clearance, and gastric acid) and polymorphonuclear neutrophil (PMN) functions—migration to the site of infection and ingestion/killing <a id="p1668"></a>**[p. 1668]** of organisms. The slower PMN response leads to more prolonged inflammatory phase in many infections, slower microbial clearance, enhanced tissue damage, and often worse disease outcomes. There are even more profound changes in adaptive immunity. Decreases in naïve T-cell subsets with accumulation of memory T cells substantially reduce the diversity of the T-cell pool and impair responses to specific antigen. These changes are linked to the risk of tuberculosis, zoster, and impaired vaccine responses in older adults.
 
 The overall clinical impact of immune senescence is an area of intense study. While it is clear that age itself is associated with reduced responses to vaccines as early as the third or fouth [sic - fourth] decade (eg, human papillomavirus vaccine, hepatitis B vaccine), the most critical deficits appear later in life. Disability-adjusted life-years lost due to vaccine preventable illness shows a major inflection point at about age 70. Specific vaccine formulations and strategies developed to overcome immune senescence include higher antigen concentration (eg, high-dose influenza vaccine), adding specific adjuvant to a protein subunit vaccine (eg, zoster subunit vaccine), and most recently the mRNA and viral carrier strategies employed to produce the SARS-CoV-2 vaccines. The adjuvanted zoster and mRNA-based SARS-CoV-2 vaccine strategies resulted in remarkably enhanced efficacy, greater than or equal to 90% for most seniors and even more than 80% in frail older adults, with tolerable increases in reactogenicity/side effects.
@@ -45,12 +51,6 @@ The overall clinical impact of immune senescence is an area of intense study. Wh
 Additional “social determinants of health” combine to influence infection risk in seniors. Lower socioeconomic status (SES) is associated with higher rates of community-acquired pneumonia (CAP) and invasive pneumococcal infections in older adults, perhaps due to reduced access to care, but other factors are in play as well. Low SES is associated with increased exposure to pollution and tobacco exposure, infectious agents (eg, grandparents raising young children more often), and poor nutrition, as well as an increased rates *[sic — increased rates]* of comorbid disease (eg, asthma, diabetes).
 
 Living condition/setting also plays a major role for many seniors. Long-term care (ie, nursing home) residents have a particularly high incidence of respiratory, <a id="p1669"></a>**[p. 1669]** genitourinary, gastrointestinal (GI), and skin infections, and unique infection control challenges exist in the long-term care setting. Close contact between residents and staff plays a key role in the spread of respiratory infections (eg, influenza, RSV) or infections transmitted by contact (eg, _Streptococcus pyogenes_, _C difficile_). The setting of frail older adults in a confined space can lead to severe outbreaks with high mortality rates; never was this more evident than in the recent COVID-19 pandemic in which long-term care facilities were a major site of transmission and mortality.
-
-![Figure 104-1](hazzard8e_ch104_figure104-1.webp)
-
-> *FIGURE 104-1. Cytokines, phagocytosis, metabolic pathways, SASP, anatomical barriers, and medullary microenvironment are associated with the immunosenescence process in immune cells and tissues. DAMPs, damage-associated molecular patterns; PAMPs, pathogen-associated molecular patterns. (Reproduced with permission from Rodrigues LP, Teixeira VR, Alencar-Silva T, et al. Hallmarks of aging and immunosenescence: connecting the dots. _Cytokine Growth Factor Rev_. 2021;59:9–21.)*
-
-> *[sic — the reproduced figure graphic prints IMUNOSENESCENCE and DAMPs e PAMPs (Portuguese e).]*
 
 ## Presentation Of Infection In Seniors
 
@@ -303,4 +303,3 @@ Other major issues in traveling seniors include malaria chemoprophylaxis. Side e
 - Wilcox MH, Gerding DN, Poxton IR, et al. Bezlotoxumab for prevention of recurrent _Clostridium difficile_ infection. _N Engl J Med_. 2017;376:305–317.
 
 - Youngster I, Russell GH, Pindar C, et al. Oral, capsulized, frozen fecal microbiota transplantation for relapsing _Clostridium difficile_ infection. _JAMA._ 2014;312: 1772–1778.
-

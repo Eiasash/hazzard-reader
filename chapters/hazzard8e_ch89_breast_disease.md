@@ -42,6 +42,10 @@ Mina S. Sedrak, Hyman B. Muss
 
 Breast cancer is the most common cancer in women, and the American Cancer Society has estimated that in 2020 it will account for 30% of all newly diagnosed malignancies (276,000 new breast cancer cases) and remain the second leading cause of cancer-related death (42,000 deaths, ie, 15%). Moreover, current US incidence and mortality data show that 12.8% of all women (1 in 8) will be diagnosed with breast cancer during their lifetime and that 2.6% (1 in 39) will die from it. The incidence of breast cancer, like most other human cancers, increases dramatically with age. In the United States the median age at which breast cancer is diagnosed is 62 years and the median age of dying from breast cancer is 69, with highest percent of breast cancer deaths occurring between ages 65 and 74. National Vital Statistics indicate that the dramatic increase in incidence and mortality with age (Figure 89-1) from an invasive breast cancer rate of approximately 1 in 5000 in women aged 15 to 39 to about 1 in 200 in women aged 64 to 74. *[sic — the book's own Figure 89-1, p1396, plots the age band 65–74]* Of equal concern, although breast cancer–related mortality has been decreasing for several decades, older age has been associated with a lower breast cancer–specific survival rates (Figure 89-2), possibly reflecting less screening or poorer treatment. *[sic — the book's own Figure 89-2, p1397, plots SEER age-adjusted mortality rates, not survival]*
 
+![Figure 89-1](hazzard8e_ch89_figure-89-1_p1396.webp)
+
+![Figure 89-2](hazzard8e_ch89_figure-89-2_p1397.webp)
+
 Breast cancer is a major health concern in the United States and will become of greater importance since the size of the older population is growing dramatically. Although breast cancer is more common in older women, they are less likely to be appropriately screened, more likely to present for care at a more advanced stage, more likely to receive inferior surgical and postoperative management, and are less likely to be entered into clinical trials. This has resulted in older breast cancer patients sharing less in the dramatic decline in breast cancer mortality rates in the last two decades as compared with younger women.
 
 ## PATHOPHYSIOLOGY
@@ -60,11 +64,7 @@ The majority of breast cancers in the United States are diagnosed as a result of
 
 Several randomized trials show that the routine use of screening mammography in women aged 50 through
 
-![Figure 89-1](hazzard8e_ch89_figure-89-1_p1396.webp)
-
 <a id="p1397"></a>**[p. 1397]**
-
-![Figure 89-2](hazzard8e_ch89_figure-89-2_p1397.webp)
 
 75 improves survival by detecting breast carcinoma at an earlier stage and before metastatic dissemination. *[sic — the book's own Chapter 11, p161, gives that only one randomized trial included a small number of women aged 70 to 74, with no breast cancer–specific mortality reduction in that group, and that no trials have included women older than 75]* <span id="ch89-screening-over-75" data-reader-metadata="exam"></span>Only limited data are available to provide guidance for screening in women older than 75 years. Guidelines differ among experts; we suggest consideration of annual or biennial screening in women age 75 and older if their estimated life expectancy is at least 10 years. *[sic — the book's own Chapter 11, p161, and the review this chapter cites (Walter and Schonberg, JAMA 2014) give a life expectancy of more than 10 years]* For women in this age group with life expectancies between 5 and 10 years, screening is not likely to be of value in improving breast cancer–related mortality; however, shared decision-making should be used in discussing screening and decided upon on an individualized basis. Decision aids can be helpful when discussing the patient’s risk of developing breast cancer, the potential benefits and harms of screening, and the patient’s values. Physical examination by health professionals remains an essential and complementary adjunct to mammographic screening and is especially important in women who decline or are not likely to benefit by mammographic screening. Table 89-1 presents our recommendations for the screening of older women.
 

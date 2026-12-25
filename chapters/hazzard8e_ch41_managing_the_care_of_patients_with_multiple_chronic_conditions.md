@@ -40,10 +40,6 @@ In its simplest form, having multiple chronic conditions means having more than 
 
 <a id="p606"></a>**[p. 606]**
 
-![Figure 41-1](hazzard8e_ch41_figure-41-1_p606.webp)
-
-*FIGURE 41-1. Percentage of US adults with chronic conditions, by number of chronic conditions (2014). Note: Percentages may not total 100 because of rounding. (Reproduced with permission from Buttorff C, Ruder T, Bauman M. Multiple Chronic Conditions in the United States. Santa Monica, CA: RAND Corporation; 2017. https://www.rand.org/pubs/tools/TL221.html.)*
-
 disparate conditions, osteoarthritis and hypothyroidism, is different than the approach to two conditions such as congestive heart failure and chronic kidney disease, where the management of one is intricately tied to the other. Thus, determining which chronic conditions “count” in a definition of multimorbidity is another area of disagreement.
 
 In this chapter we will use the National Quality Forum definition, which states, “Persons with multiple chronic conditions are defined as having two or more concurrent chronic conditions that collectively have an adverse effect on health status, function, or quality of life and that require complex healthcare management, decision-making or coordination.”
@@ -53,6 +49,10 @@ In this chapter we will use the National Quality Forum definition, which states,
 Due to the variability in definitions of multiple chronic conditions, statistics on multiple chronic conditions can vary dramatically depending on what conditions are being considered. These definitions may include just a handful of common chronic conditions, dozens of physical conditions, or any mental or physical health condition that persists for more than one year and requires ongoing medical attention or limits activities of daily living.
 
 Recent estimates demonstrate that over 42% of American adults have at least two chronic conditions and up to 12% have five or more chronic conditions when including any physical or mental chronic condition (Figure 41-1). When considered by age group, up to 50% of Americans between ages 45 and 65, and over 80% of Americans older than age 65, have multiple chronic conditions. Prevalence of multiple chronic conditions is highest in non-Hispanic White adults at 31% and lowest among Hispanic adults and non-Hispanic Asian adults, at 18% and 16%, respectively, when considering 10 common physical conditions. Men and women older than age 65 have an equal prevalence of multiple chronic conditions. Differences in multimorbidity prevalence by insurance status have also been demonstrated. In adults older than age 65, patients on both Medicare and Medicaid have the highest prevalence of multiple chronic conditions (77%), while patients on Medicare fee-for-service have the lowest prevalence of multiple chronic conditions (59%). Sixty-three percent of both Medicare with Medicare Advantage and private insurance holders have multiple chronic conditions, with similar or higher rates likely among the uninsured.
+
+![Figure 41-1](hazzard8e_ch41_figure-41-1_p606.webp)
+
+*FIGURE 41-1. Percentage of US adults with chronic conditions, by number of chronic conditions (2014). Note: Percentages may not total 100 because of rounding. (Reproduced with permission from Buttorff C, Ruder T, Bauman M. Multiple Chronic Conditions in the United States. Santa Monica, CA: RAND Corporation; 2017. https://www.rand.org/pubs/tools/TL221.html.)*
 
 The most common chronic conditions in the United States are hypertension (27% of American adults aged 18 and older in 2014), high cholesterol (22%), and mood disorders (12%). Currently the chronic disease that is most associated with a second chronic condition is kidney disease, with 81% of chronic kidney disease patients on Medicare having at least one other chronic condition (usually diabetes or congestive heart failure) (Figure 41-2). Among American adults between 2008 and 2014, men saw the highest increase
 
@@ -66,6 +66,10 @@ in prevalence of hypertension (2.5% increase) while women saw the highest increa
 
 In the United States, rural populations have a higher prevalence of multiple chronic conditions than urban populations (35% vs 26%). Socioeconomic status has also been found to impact the prevalence of chronic multimorbidity in high income countries. A 2012 study found that on average, populations living in the poorest areas of Scotland had a 10- to 15-year earlier onset of multimorbidity compared to their peers living in most affluent neighborhoods. The disparity in the prevalence of multiple chronic conditions by socioeconomic status begins in the second decade of life and disappears in the eighth decade, perhaps due to survival bias (Figure 41-3). All socioeconomic groups show a steep increase in the prevalence of multiple chronic conditions starting at age 50 (see Figure 41-3). This study also found that low socioeconomic status was found to be particularly linked to the presence of mental health disorders co-occurring with multiple chronic conditions. However, there is only a weak correlation between socioeconomic status and multiple chronic condition prevalence globally. This is potentially because many behaviors that confer risk for chronic conditions (smoking, physical inactivity, alcohol consumption, unhealthy diet, etc) are more common among people of low socioeconomic status in high-income countries but are more common among those with higher socioeconomic status in low- and middle-income countries.
 
+![Figure 41-3](hazzard8e_ch41_figure-41-3_p608.webp)
+
+*FIGURE 41-3. Prevalence of multiple chronic conditions as a function of age, stratifying on socioeconomic status. On socioeconomic status scale, 1 = most affluent and 10 = most “deprived.” (Reproduced with permission from Barnett K, Mercer SW, Norbury M, et al. Epidemiology of multimorbidity and implications for health care, research, and medical education: a cross-sectional study. Lancet. 2012;380[9836]:37–43.)*
+
 ## IMPACT
 
 The impacts of multiple chronic conditions on older adults and their families/friends, the health care community, and society are extensive. Impacts include use of health care, complications from health care, and functional and quality of life outcomes relevant to the daily lives of older adults and their loved ones.
@@ -73,10 +77,6 @@ The impacts of multiple chronic conditions on older adults and their families/fr
 Patients with multiple chronic conditions require more health care resources. When taking all chronic conditions into account, Americans who have three or more chronic conditions make up 28% of the population but 67% of health care expenditures. The more concurrent chronic conditions a patient has, the greater health care expenditures they incur. In 2005, Medicare beneficiaries with no chronic conditions amassed health care costs of about $3000, while patients with two and three or more chronic conditions amassed costs of about $16,400 and $35,700, respectively. Further, patients with three or more chronic conditions spend 6.6 times as much on medications than their peers with no chronic conditions and 2.1 times more than their peers with one or two chronic conditions. Patients with multiple chronic conditions also use a greater proportion of the resources in the health care system, seeing both primary care and specialty physicians 2 to 5 times more often than their peers without chronic conditions. The number and duration of hospital stays also correlates with the presence of multiple chronic conditions; older adults with three or more chronic conditions have 14.6 times more hospital stays and spend 25 times more nights in a hospital than their peers without any chronic conditions. Further, older adults with four or more chronic conditions are 90 times as
 
 <a id="p608"></a>**[p. 608]**
-
-![Figure 41-3](hazzard8e_ch41_figure-41-3_p608.webp)
-
-*FIGURE 41-3. Prevalence of multiple chronic conditions as a function of age, stratifying on socioeconomic status. On socioeconomic status scale, 1 = most affluent and 10 = most “deprived.” (Reproduced with permission from Barnett K, Mercer SW, Norbury M, et al. Epidemiology of multimorbidity and implications for health care, research, and medical education: a cross-sectional study. Lancet. 2012;380[9836]:37–43.)*
 
 likely to incur hospital admissions than someone without any chronic conditions.
 

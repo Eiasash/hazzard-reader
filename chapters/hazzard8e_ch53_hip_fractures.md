@@ -80,6 +80,8 @@ Changes in body composition also are notable after a hip fracture. The average w
 
 > *[sic — The primary study underlying Figure 53-3 reported femoral-neck loss of 4.9% versus 0.4% expected and an adjusted 11.8-fold difference. Rounded percentages alone do not give the adjusted ratio.]* [Magaziner et al., 2006](https://pubmed.ncbi.nlm.nih.gov/16601918/).
 
+![Figure 53-3](hazzard8e_ch53_figure-53-3_p796.webp)
+
 In addition, the prevalence of vitamin D deficiency among hip fracture patients is very high, and contributes to the observed losses in bone density and muscle strength, and fall and fracture risk.
 
 ### The Geriatrician’s Role in Preoperative Care
@@ -87,8 +89,6 @@ In addition, the prevalence of vitamin D deficiency among hip fracture patients 
 The geriatrician can serve a central role in caring for patients upon admission to the acute care hospital by evaluating the medical and perioperative issues, ensuring maximal medical stabilization prior to surgery, and providing early detection and ongoing vigilance regarding risks for and development of, postoperative medical complications. The geriatrician is well positioned to discuss with the patient and family the anticipated hospital and postacute care procedures and transitions, thereby reducing uncertainty and alleviating anxiety at this unanticipated and challenging time.
 
 <span id="ch53-orthogeriatrics"></span>Studies indicate that a multidisciplinary approach to acute care for hip fracture can improve clinical outcomes. Several models of orthogeriatrics comanagement have been developed. Models vary from geriatric consultation or liaison services, management on a geriatric ward with orthopedic consultation, and integrated inpatient orthogeriatric units. A systematic review and meta-analysis of 18 studies found that orthogeriatric collaboration was associated with reduced in-hospital mortality, reduced long-term mortality, and reduced length of stay. A randomized trial of orthogeriatric care provided on a geriatrics ward (vs an
-
-![Figure 53-3](hazzard8e_ch53_figure-53-3_p796.webp)
 
 <a id="p797"></a>**[p. 797]**
 
@@ -130,8 +130,6 @@ Bundled care means that one payment is given to the hospital for the entirety of
 
 <a id="p799"></a>**[p. 799]**
 
-![Figure 53-4](hazzard8e_ch53_figure-53-4_p799.webp)
-
 The COVID-19 virus changed hip fracture care. The treatment of patients with active COVID-19 and hip fracture depends upon the severity of the COVID-19 infection. Those who have respiratory symptoms and fracture seem to have poor outcomes. Those who are asymptomatic should probably have early surgery as is usually performed. Postoperative visits are often curtailed if patients are COVID-19-positive and telemedicine visits must be used. The COVID-19 epidemic also made patients fearful of being in the hospital or of being in a nursing home, and this further stressed the importance of home discharge when possible.
 
 ## POSTFRACTURE CHANGES IN PHYSICAL AND PSYCHOSOCIAL FUNCTION AND IMPLICATIONS FOR CARE
@@ -139,6 +137,8 @@ The COVID-19 virus changed hip fracture care. The treatment of patients with act
 ### Physical Function
 
 Hip fractures have significant effects on functioning and body composition. Figure 53-4 shows the proportion of patients with hip fracture who, prior to their fracture, were able to perform routine tasks involving lower extremities but were not able to perform them a year later. Twenty percent of those who could put on their own pants without assistance prior to their fracture required assistance to do so 1 year later. More striking is the proportion of patients who needed assistance from another person or required the use of equipment to walk across a small room (40%), use the toilet (66%), or climb five stairs (90%). Instrumental tasks also are affected, with 62%, 53%, and 42% who could do their own housecleaning, get to places out of walking distance independently, and shop without assistance, respectively, prior to their fracture, requiring assistance to perform these tasks a year later. Other functional consequences of hip fracture include increases in cognitive impairment and depressive symptoms, as well as increases in problems with gait and balance. Despite advances in surgical procedures, postoperative care, and long-term rehabilitation, hip fractures rank in the top 10 of all impairments worldwide in terms of causing disability and functional decline.
+
+![Figure 53-4](hazzard8e_ch53_figure-53-4_p799.webp)
 
 ### Psychological Status
 

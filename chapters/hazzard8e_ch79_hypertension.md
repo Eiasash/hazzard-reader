@@ -38,6 +38,10 @@ High blood pressure has the greatest impact on global attributable mortality of 
 
 Although high blood pressure should not be construed to be a normal aspect of aging, there is clearly an age-associated increase in blood pressure and in the prevalence of hypertension. Data from the National Health and Nutrition epidemiologic survey from 2015 to 2018 documented that hypertension is a very prevalent condition among older Americans (Figure 79-1). Based on this study’s updated definition of hypertension (discussed herein)—a self-report <a id="p1220"></a>**[p. 1220]** of BP result in excess of 130 mm Hg systolic and/or 80 mm Hg diastolic or those receiving an antihypertensive medication—the overall prevalence for hypertension among those aged 65 or older exceeds 65%. *[sic — the book's own Figure 79-1, p1220, and Table 79-1, p1221, use 130 mm Hg or more systolic and 80 mm Hg or more diastolic]* For women aged 75 and older, the prevalence is 85% and for men it is 84%. Of note, there is an age–gender interaction in hypertension prevalence across age. At younger ages, prevalence rates are higher among men, while above the age of menopause, the prevalence in women surpasses that of men.
 
+![Figure 79-1](hazzard8e_ch79_figure-79-1_p1220.webp)
+
+*FIGURE 79-1. Prevalence of hypertension in US adults ≥ 20 years of age by sex and age (NHANES, 2015–2018). Hypertension is defined in terms of NHANES blood pressure measurements and health interviews. A person was considered to have hypertension if he or she had systolic blood pressure ≥ 130 mm Hg or diastolic blood pressure ≥ 80 mm Hg, if he or she said “yes” to taking antihypertensive medication, or if the person was told on two occasions that he or she had hypertension. NHANES indicates National Health and Nutrition Examination Survey. Source: Unpublished National Heart, Lung, and Blood Institute tabulation using NHANES, 2015 to 2018. (Reproduced with permission from NHANES, 2015 to 2018. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
 #### Key Clinical Points (continued)
 
 5. Older hypertensive individuals commonly have physiologic characteristics that respond effectively to lifestyle modifications.
@@ -53,10 +57,6 @@ Another perspective on epidemiology is to examine the lifetime risk of developin
 ## CLASSIFICATION
 
 The definitions for normal blood pressure and categories of hypertension were updated in 2017 with the publication of the revised American Heart Association High Blood Pressure Clinical Guideline. Importantly, the prior 140 mm Hg SBP threshold level that defined hypertension was lowered to 130 mm Hg. Contemporary definitions and categories of blood pressure are provided in Table 79-1. Of note, the blood
-
-![Figure 79-1](hazzard8e_ch79_figure-79-1_p1220.webp)
-
-*FIGURE 79-1. Prevalence of hypertension in US adults ≥ 20 years of age by sex and age (NHANES, 2015–2018). Hypertension is defined in terms of NHANES blood pressure measurements and health interviews. A person was considered to have hypertension if he or she had systolic blood pressure ≥ 130 mm Hg or diastolic blood pressure ≥ 80 mm Hg, if he or she said “yes” to taking antihypertensive medication, or if the person was told on two occasions that he or she had hypertension. NHANES indicates National Health and Nutrition Examination Survey. Source: Unpublished National Heart, Lung, and Blood Institute tabulation using NHANES, 2015 to 2018. (Reproduced with permission from NHANES, 2015 to 2018. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
 
 <a id="p1221"></a>**[p. 1221]**
 

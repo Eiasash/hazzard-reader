@@ -42,13 +42,13 @@ The Medicare hospice benefit employs an interdisciplinary team of professionals 
 
 <a id="p1046"></a>**[p. 1046]**
 
-![Figure 67-1](hazzard8e_ch67_figure-67-1_p1046.webp)
-
 <span id="ch67-hospice" data-reader-metadata="exam"></span>aides, social workers, and spiritual care coordinators to address the patient’s physical, emotional, social, and spiritual needs. Under the Medicare hospice benefit, a patient is eligible for hospice care when the patient’s attending physician and the hospice medical director certify that she or he is terminally ill with an expected prognosis of less than 6 months “if the disease runs its usual and expected course.” The Centers for Medicare and Medicaid Services (CMS) has guidelines entitled local coverage determinations (LCDs) to help physicians determine a prognosis of 6 months or less. These LCDs are available on the CMS website and are guidelines to help determine prognosis, they are not rules or requirements for hospice admission. Once a patient is admitted, the hospice agency is required to provide services that are reasonable and necessary for the palliation and management of a patient’s terminal illness and related conditions, including doctor and nursing visits, hospice aide and counseling services, medications, medical equipment and supplies, and short-term respite and inpatient stays to manage pain and symptoms.
 
 ## PALLIATIVE CARE NEEDS OF AN AGING POPULATION
 
 Health care in the United States has made tremendous advances which have allowed for an aging population. The typical death has been transformed from the nineteenth-century picture of an acute illness over a short time from infectious disease into a process of decline over years with increasing morbidity and functional dependency from chronic disease. The average age at the time of death in the United States per 2019 data is now 79 (81 years for females and 73 for males) and survivors to age 65 live on average another 20 years (Figure 67-1). *[sic — the book’s own Figure 67-1, p1046, gives 76.3 years for males in 2019]*
+
+![Figure 67-1](hazzard8e_ch67_figure-67-1_p1046.webp)
 
 While chronic illness of older adults is increasingly complicated by multiple illnesses, in 2018 two major diseases, heart disease and cancer, still accounted for nearly half of all 2018 deaths. Apart from acute respiratory illness, accidents, and suicide, the majority of deaths of older adults are associated with a period of chronic disease. In 2018, two-thirds of people aged 65 and older had multiple chronic conditions per the Centers for Disease Control and Prevention (CDC).
 

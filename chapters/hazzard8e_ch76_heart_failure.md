@@ -35,6 +35,14 @@ Despite declines in age-adjusted mortality rates from coronary heart disease and
 
 Heart failure affects approximately 6.5 million Americans, and it is projected that by 2030 the prevalence of heart failure in the United States will exceed 8 million, largely due to the aging of the population. In addition, over 1 million new cases are diagnosed each year. Moreover, both the incidence and the prevalence of heart failure are strikingly age dependent ( **Figures 76-1** and **76-2** ). Indeed, heart failure prevalence doubles for each decade after 40 years of age and exceeds 10% in both men and women older than 80 years. Similarly, heart failure mortality rates increase exponentially with advancing age in all major demographic subgroups of the US population.
 
+![Figure 76-1](hazzard8e_ch76_figure76-1.webp)
+
+> *FIGURE 76-1. Incident heart failure hospitalizations in the United States by age, gender, and self-reported race, 2005–2011: the Atherosclerosis Risk in Communities Study. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
+![Figure 76-2](hazzard8e_ch76_figure76-2.webp)
+
+> *FIGURE 76-2. Prevalence of heart failure in the United States by age and gender: National Health and Nutrition Examinations Survey, 2009–2012. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
 ![Table 76-1](hazzard8e_ch76_table76-1_p1166.webp)
 
 **Table 76-1 — Factors contributing to the rising incidence and prevalence of heart failure**
@@ -48,6 +56,10 @@ Heart failure affects approximately 6.5 million Americans, and it is projected t
 
 Heart failure is also a major source of chronic disability and impaired quality of life in older adults, and it is the leading cause for hospitalization in individuals older than 65 years. In 2014, there were 1 million hospital admissions in the United States with a primary diagnosis of heart failure ( **Table 76-2** ). Of these, 71% were in patients older than 65 years, 53% were in patients 75 years or older, and 25% occurred in the 2% of the population aged at least 85 years ( **Figure 76-3** ). While the majority of heart failure patients younger than 65 years are males, women comprise more than half of heart failure hospitalizations after the age of 65, and the proportion of females continues to rise with advancing age. The prevalence of heart failure in older Caucasians and African-Americans is similar, and hospital admission rates are lower in Hispanics and Asians. Whether this represents a true difference in population prevalence or a difference in the likelihood that affected individuals will seek or receive medical attention is unknown. Heart failure is also a common reason for ambulatory care visits, with almost 2 million physician office visits with a primary diagnosis of heart failure occurring in 2016. In this regard, heart failure ranks second only to hypertension among cardiovascular reasons for outpatient physician visits.
 
+![Figure 76-3](hazzard8e_ch76_figure76-3.webp)
+
+> *FIGURE 76-3. Distribution of hospitalizations for heart failure in the United States by age, 2000–2010. (Reproduced with permission from CDC/NCHS, National Hospital Discharge Survey, 2000–2010. US Department of Health & Human Services.)*
+
 As a result of its high prevalence and the need for intensive resource use in both the inpatient and the outpatient settings, the economic burden of heart failure is very high. Heart failure is one of the costliest diagnosis-related groups in the United States, with estimated total annual expenditures in excess of $35 billion. Projections suggest that by 2030, the total cost of heart failure will increase to $69.8 billion, amounting to ≈$244 for every US adult.
 
 ## Pathophysiology
@@ -60,15 +72,7 @@ From the clinical perspective, the changes associated with cardiovascular aging 
 
 <a id="p1167"></a>**[p. 1167]**
 
-![Figure 76-1](hazzard8e_ch76_figure76-1.webp)
-
-> *FIGURE 76-1. Incident heart failure hospitalizations in the United States by age, gender, and self-reported race, 2005–2011: the Atherosclerosis Risk in Communities Study. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
-
 contribute directly to the heart’s attenuated capacity to augment cardiac output in response to stress. First, aging is associated with reduced responsiveness to β-adrenergic stimulation. This is related to increased sympathetic nervous system activity and circulating catecholamine levels resulting in β-adrenergic receptor desensitization, rather than decreased β-receptor density on cardiac myocytes or altered responsiveness to intracellular calcium. The diminished response to β-adrenergic stimulation limits the heart’s capacity to maximally increase heart rate and contractility in response to stress, and β2-mediated peripheral vasodilatation is also impaired.
-
-![Figure 76-2](hazzard8e_ch76_figure76-2.webp)
-
-> *FIGURE 76-2. Prevalence of heart failure in the United States by age and gender: National Health and Nutrition Examinations Survey, 2009–2012. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
 
 <a id="p1168"></a>**[p. 1168]**
 
@@ -100,10 +104,6 @@ NA, not available; NH, non-Hispanic.
 A second major effect of aging is increased stiffness of the large- and medium-sized arteries, primarily because of increased collagen deposition and cross-linking and degeneration of elastin fibers in the media and adventitia. Increased stiffness of the central conduit arteries results in increased impedance to left ventricular ejection (ie, increased afterload), and it also contributes to the increased propensity of older individuals to develop systolic hypertension ( **Figure 76-4** ).
 
 A third major effect of aging is altered left ventricular diastolic filling. Diastole is characterized by four phases: isovolumic relaxation, early rapid filling, passive filling during mid-diastole, and late filling owing to atrial systole. The first two phases, isovolumic relaxation and early rapid filling, are largely dependent on myocardial relaxation, an active, energy-requiring process, whereas filling during the latter two phases is governed principally by intrinsic myocardial “stiffness,” or compliance. Aging is associated with impaired calcium release from the contractile proteins and reuptake by the sarcoplasmic reticulum, inhibiting early diastolic relaxation. In addition, increased interstitial connective tissue content and collagen cross-linking reduce ventricular compliance. Compensatory myocyte hypertrophy in response to increased ventricular afterload and myocyte loss due to apoptosis further compromises left ventricular compliance. Thus, normal aging is associated with important changes, adversely impacting all four phases of diastole and substantially altering the pattern of left ventricular diastolic filling.
-
-![Figure 76-3](hazzard8e_ch76_figure76-3.webp)
-
-> *FIGURE 76-3. Distribution of hospitalizations for heart failure in the United States by age, 2000–2010. (Reproduced with permission from CDC/NCHS, National Hospital Discharge Survey, 2000–2010. US Department of Health & Human Services.)*
 
 Age-related changes in diastolic filling and atrial function can be evaluated noninvasively using Doppler echocardiography to examine diastolic inflow across the mitral valve ( **Figure 76-5** ). In healthy young persons, the transmitral inflow pattern is characterized by a large E-wave, with a rapid upstroke representing rapid filling of the ventricle immediately following the opening of the
 

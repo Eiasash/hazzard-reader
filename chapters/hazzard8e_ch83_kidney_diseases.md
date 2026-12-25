@@ -522,6 +522,10 @@ The prevalence of kidney failure is substantial worldwide; approximately 10% to 
 
 The prevalence of older people with kidney failure has been driven by an increased incidence of kidney failure, greater access to renal replacement therapy (RRT), and improved survival of both dialysis patients and kidney transplant recipients. A substantial proportion of patients in the United States receiving hemodialysis are aged 65 and older ( **Figure 83-2** ). This has been a worldwide phenomenon with a marked increase in the rate of incident dialysis patients older than 75 years over the past two decades. Similar rates of increase of kidney failure in older adults have been noted in Europe and Japan with a marked increase in octogenarian hemodialysis patients in Japan. Once referred for kidney failure, older patients have been surviving longer with RRT as dialysis treatment and kidney transplant outcomes have improved. As a result of improvements in technology and greater access to dialysis, the increased prevalence of older adults undergoing RRT generally mirrors the aging trend of the general population.
 
+![Figure 83-2](hazzard8e_ch83_figure83-2.webp)
+
+> *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
+
 ### Referral Of Patients To Nephrology
 
 The Kidney Disease: Improving Global Outcomes (K/DIGO) guidelines recommend that patients with progressive CKD should be managed in a multidisciplinary setting. These guidelines advise involvement of a nephrologist under the following circumstances: AKI, GFR less than 30 mL/min/1.73 m<sup>2</sup> , consistent findings of significant albuminuria, progression of CKD, urinary red cell casts, CKD and refractory hypertension, persistent abnormalities of potassium, recurrent or extensive nephrolithiasis, and hereditary kidney disease. The aim is to provide time for the nephrology team to provide an individualized care plan consistent with the goals of the older patient with CKD. Older patients with worsening CKD have a wide spectrum of choices for the treatment of kidney failure. Once therapy has been selected, some of the treatments require lead time prior to the development of an indication for dialysis, hence the need for early nephrology involvement.
@@ -529,10 +533,6 @@ The Kidney Disease: Improving Global Outcomes (K/DIGO) guidelines recommend that
 ### CKD And Management Of Chronic Health Conditions
 
 Since liberalizing access to dialysis and kidney transplantation, there has been a steady shift for this population
-
-![Figure 83-2](hazzard8e_ch83_figure83-2.webp)
-
-> *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
 
 <a id="p1291"></a>**[p. 1291]**
 
@@ -554,6 +554,10 @@ Maintaining health-related quality of life (HRQOL) is very meaningful for older 
 
 > *[sic — The second comparison refers to mental well-being: Figure 83-3 distinguishes the mental and physical component scores. On p1292 “PPD” refers to peritoneal dialysis (PD).]* [Hazzard Ch83, Figure 83-3](?chapter=83#p1292).
 
+![Figure 83-3](hazzard8e_ch83_figure83-3.webp)
+
+> *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_. 2011;6[7]:1651–1662.)*
+
 ## Choice Of Renal Replacement Therapy
 
 When faced with kidney failure, the older patient has a number of choices to make regarding therapy consistent with their overall level of well-being and goals of care. The most common forms of kidney replacement in the United States are three-times weekly outpatient hemodialysis, peritoneal dialysis (PD), and renal transplantation. There has also been a proliferation of home therapies and therapies tailored to older patients such as nursing home–based dialysis units. The older patient may also choose conservative management and thereby avoid dialysis or opt for palliative care. The patients should have time to develop a relationship with the nephrologist and team in order to have discussions of goals for care and how RRT may be tailored to meet those goals.
@@ -563,10 +567,6 @@ When faced with kidney failure, the older patient has a number of choices to mak
 Hemodialysis removes excess fluids and solutes from the blood in order to maintain euvolemia and homeostasis. The conventional hemodialysis schedule requires three treatments per week for approximately 4 hours per treatment. In order to perform hemodialysis, the patient must have an access placed to circulate the blood through the hemodialysis filter. The three options for hemodialysis access include arteriovenous (AV) fistula, AV graft, and temporary hemodialysis catheters. Permanent hemodialysis
 
 <a id="p1292"></a>**[p. 1292]**
-
-![Figure 83-3](hazzard8e_ch83_figure83-3.webp)
-
-> *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_. 2011;6[7]:1651–1662.)*
 
 access requires minor surgery in the arm or leg. The AV fistula, which creates a connection between the native artery and the AV fistula vein, matures and thickens to handle the higher blood flow rates and permit the use of a needle for access after approximately 3 months. The use of an AV fistula has been associated with better access survival, fewer infections, fewer hospitalizations, and longer patient survival. The AV graft uses a synthetic bridge between the artery and the vein. The graft has been used in a broader population than the AV fistula but has the major limitations of shorter access survival as well as more infections and hospitalizations. For patients who have been referred late or who have acute kidney failure, hemodialysis is performed using a dialysis catheter. This is typically a large-bore catheter placed in a major vessel such as the superior vena cava. In the outpatient setting, these catheters are usually tunneled under the skin and treated with sterile precautions by the dialysis unit when accessing the catheters for blood. They have been associated with high rates of bacteremia, catheter malfunction, venous stenosis, and increased costs. Despite the increased rate of complications with grafts and catheters, the older adult should participate in shared decision-making to select an access as the delayed maturation of a fistula may prove unsatisfactory to someone with a limited life expectancy. By far, in-center hemodialysis remains the predominant form of dialysis in the United States. While most patients maintain a certain quality of life on hemodialysis, the drawbacks include pain, fatigue, depression, loss of freedom, dietary and fluid restrictions, and concern about burden to caregivers.
 
@@ -582,6 +582,12 @@ peritonitis, hyperglycemia, obesity, and hernia formation. PD has been successfu
 
 Kidney transplantation is a potential therapy for patients with ESKD, and the percentage of patients awaiting kidney transplantation has increased among older adults compared to all other age groups. As shown in **Figure 83-4** , among those older than 75 established on a kidney-transplant waitlist, fewer than 40% receive either a living or deceased kidney transplant in the subsequent 5 years. Overall life expectancy increases for older patients post kidney transplantation compared to those who are on dialysis and on the waitlist for a kidney transplant. Older patients with comorbidities such as diabetes and hypertension also have a survival advantage with kidney transplantation compared to those who remain on the waitlist on dialysis.
 
+![Figure 83-4](hazzard8e_ch83_figure83-4.webp)
+
+> *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
+
+> *[sic — Note: the text on p. 1293 states “fewer than 40%” receive a living or deceased kidney transplant in the subsequent 5 years, whereas Figure 83-4 plots living plus deceased donor transplants reaching approximately 47%–48% at 5 years.]*
+
 Health-related quality of life also improves for older patients after kidney transplant. Transplant patients older than age 65 have been shown to have significantly higher scores in physical functioning, general health perception, and mental health compared to hemodialysis patients. The older individual is not the only one to benefit from kidney transplant—health care systems also benefit, as the cost of care decreases.
 
 Older individuals may have less rejection after kidney transplantation secondary to changes in both adaptive and innate immunity. However, as both T- and B-cell immunities are dampened with aging, transplantation is associated with a higher risk of infection in older adults.
@@ -593,12 +599,6 @@ The degree to which comorbidity influences graft and patient outcomes is signifi
 ### Time-Limited Trial Of Dialysis
 
 One of the options for older patients with ESKD would be to have a trial of hemodialysis to assess the extent to which the treatment is consistent with the life goals of the patient. The approach of a time-limited trial is reasonable when the patient, family, or physician is unsure about the prognosis or the impact that dialysis will have upon the patient’s quality of life. If a trial of dialysis is to be conducted, it is important to predetermine a time period (usually 4–6 weeks) and to inform all the members of the dialysis team. Such measures will ease the appropriate withdrawal from dialysis and may also help to resolve conflicts when a consensus cannot be reached for the best approach to managing an older patient with ESKD.
-
-![Figure 83-4](hazzard8e_ch83_figure83-4.webp)
-
-> *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
-
-> *[sic — Note: the text on p. 1293 states “fewer than 40%” receive a living or deceased kidney transplant in the subsequent 5 years, whereas Figure 83-4 plots living plus deceased donor transplants reaching approximately 47%–48% at 5 years.]*
 
 <a id="p1294"></a>**[p. 1294]**
 

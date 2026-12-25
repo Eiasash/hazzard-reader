@@ -465,6 +465,10 @@ A rectocele is a protrusion of the rectum through the posterior wall of the vagi
 
 An enterocele is a herniation of small bowel and peritoneum through the apical vagina or between the uterosacral ligaments and rectovaginal space (Figure 36-6). It is the only true hernia among the various forms of POP. It is more common in women who have undergone prior hysterectomy. However, it can be present in any posterior vaginal wall prolapse, and rarely in anterior compartment prolapse.
 
+![Figure 36-6](hazzard8e_ch36_figure-36-6_p544.webp)
+
+*FIGURE 36-6. Sagittal view of an enterocele.*
+
 Rectal prolapse involves protrusion of the rectum through the anal sphincter with tissue extending beyond the anal verge. It may or may not be associated with hemorrhoids. Symptoms of rectal prolapse can include pain, bleeding, or defecatory dysfunction. Many patients experience both fecal incontinence and constipation. Careful examination is needed to determine if the rectal prolapse can be reduced. In cases where reduction is not possible, <a id="p543"></a>**[p. 543]** tissue incarceration and necrosis may develop. Patients with rectal prolapse should be referred to a colorectal surgeon or gastroenterologist for additional evaluation and treatment.
 
 ![Figure 36-4](hazzard8e_ch36_figure-36-4_p543.webp)
@@ -481,6 +485,10 @@ Several different systems have been designed to grade the degree of POP based on
 
 It includes multiple anatomic measurements in relation to the vaginal introitus. In most systems, the hymenal ring is used to define the vaginal introitus. A clear understanding and documentation of the extent of prolapse is useful for surgical planning and for following progress over time (Figure 36-7).
 
+![Figure 36-7](hazzard8e_ch36_figure-36-7_p545.webp)
+
+*FIGURE 36-7. Treatment of pelvic organ prolapse. (Reproduced with permission from Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175[1]:10–17.)* *[sic — the figure illustrates POP-Q anatomic staging landmarks rather than treatment]*
+
 ### Treatment of Pelvic Organ Prolapse
 
 Most treatments are aimed at reducing the prolapse back into the vaginal canal and correcting vaginal anatomy (see Table 36-6). Ulcerations of the vaginal epithelium may respond to topical estrogen therapy. Barrier compounds may also be helpful to reduce tissue irritation.
@@ -495,15 +503,7 @@ With respect to pelvic floor muscle exercises, they may limit the progression of
 
 The use of a pessary has been considered an excellent option for nonsurgical management of POP and UI. Patient acceptance is relatively high when appropriately counseled. There are a number of different sizes and shapes for pessaries and most of them are made from silicone.
 
-![Figure 36-6](hazzard8e_ch36_figure-36-6_p544.webp)
-
-*FIGURE 36-6. Sagittal view of an enterocele.*
-
 <a id="p545"></a>**[p. 545]**
-
-![Figure 36-7](hazzard8e_ch36_figure-36-7_p545.webp)
-
-*FIGURE 36-7. Treatment of pelvic organ prolapse. (Reproduced with permission from Bump RC, Mattiasson A, Bø K, et al. The standardization of terminology of female pelvic organ prolapse and pelvic floor dysfunction. Am J Obstet Gynecol. 1996;175[1]:10–17.)* *[sic — the figure illustrates POP-Q anatomic staging landmarks rather than treatment]*
 
 The risk factors for a failed fitting include a large genital hiatus and a short vaginal length. Pessaries provide pelvic organ support within the vaginal vault. There are two categories of pessaries for POP: support pessaries and space-filling pessaries. The ring pessary (with a diaphragm) is one of the most used support pessaries while the Gellhorn pessary is a commonly used space-filling pessary. Most women who have a stage II or stage III prolapse are successfully fitted with ring pessaries while women with stage IV prolapse usually require a Gellhorn pessary.
 

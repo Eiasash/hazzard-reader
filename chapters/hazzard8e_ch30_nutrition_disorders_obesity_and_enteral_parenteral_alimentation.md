@@ -230,6 +230,14 @@ The definition of body weight categories does not currently vary by age or race.
 
 Based on National Health and Nutrition Examination Survey (NHANES) data and current definitions, obesity is highly prevalent among older adults, especially the young old (ie, individuals between the ages of 65 and 80 years). The variability in rates of obesity by race, gender, and age is shown in Figure 30-3. In all race-by-gender groups, the prevalence declines steadily with each decade of life after age 70. In part, this may be a cohort effect. Reflecting trends for the nation as a whole, prevalence rates of obesity in older adults increased significantly between 1999 and 2010, especially among men (see Figure 30-4). It was only among the oldest-old, those older than 80 years, that the prevalence remained stable during this time.
 
+![Figure 30-3](hazzard8e_ch30_figure-30-3_p411.webp)
+
+*FIGURE 30-3. Prevalence of obesity among adults age 65 and over by sex and race/ethnicity: United States, 2007–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
+
+![Figure 30-4](hazzard8e_ch30_figure-30-4_p412.webp)
+
+*FIGURE 30-4. Trends in the prevalence of obesity among adults age 65 and over by sex: United States, 1999–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
+
 ### Potential Benefits and Adverse Consequences of Obesity
 
 There is controversy regarding the potential benefits and adverse consequences of being overweight or obese after age 65. Potential benefits include protection against bone fractures and a possible survival advantage, at least for select populations of older adults. The lower fracture risk is related to increased fat mass: obese older adults place more stress on their bones and convert more androstenedione to estrone than do slimmer individuals of similar age. Both of these factors contribute to increased BMD. Fat also can also serve as a cushion to protect against the impact of a fall, creating further protection against bone fractures.
@@ -238,15 +246,7 @@ Assessing the impact of weight on survival in old age is more complex. Overweigh
 
 The impact of obesity on survival in the general population of community-residing older adults usually shows a “J-shaped” relationship (Figure 30-5). There is a consistent higher mortality with a BMI less than 19. However, this does not necessarily indicate that older adults who have been slender all of their lives are at increased risk of mortality.
 
-![Figure 30-3](hazzard8e_ch30_figure-30-3_p411.webp)
-
-*FIGURE 30-3. Prevalence of obesity among adults age 65 and over by sex and race/ethnicity: United States, 2007–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
-
 <a id="p412"></a>**[p. 412]**
-
-![Figure 30-4](hazzard8e_ch30_figure-30-4_p412.webp)
-
-*FIGURE 30-4. Trends in the prevalence of obesity among adults age 65 and over by sex: United States, 1999–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
 
 Rather, the higher mortality probably reflects recently lost weight due to disease in many older adults with a low BMI. However, low protein reserves, whether the result of weight loss or a thinner body habitus, may be the critical factor that is contributing to risk of death in older adults with a low BMI.
 
@@ -641,6 +641,8 @@ In the hospital setting, where acute illness or injury often coexists with inade
 
 Initial management of patients with PEM and/or weight loss should include a thorough evaluation to identify underlying causes, and if found, to aggressively attempt to correct potentially remediable factors. In the acute care setting the cause(s) of malnutrition are often readily evident, although depression may be a contributing factor that is frequently overlooked. In contrast, reasons for poor nutrition and weight loss among community-dwelling older persons may be multiple and not as readily discernible. Depression, gastrointestinal (GI) maladies (eg, peptic ulcer, motility, or malabsorption disorders), and cancer are the three most common causes of involuntary weight loss in older adults when a single predominant cause is present (Table 30-10). When cancer is the cause of weight loss, the diagnosis is rarely obscure. Most diagnoses are readily made after standard evaluations that include a careful history and physical examination and basic screening tests, with additional tests only as directed by signs and symptoms. If the initial basic evaluation is unrevealing, as will occur in roughly 25% of cases, it is best to enter a period of “active surveillance” rather than pursue more extensive undirected testing. A diagnostic algorithm (Figure 30-8) focusing first on verifying actual weight loss (patients may inaccurately report a history of weight loss) and then on whether caloric intake is adequate can help guide an appropriate work-up.
 
+![Figure 30-8](hazzard8e_ch30_figure-30-8_p427.webp)
+
 ### Management
 
 **General considerations** Older persons who are not meeting their protein and caloric requirements through oral intake should be considered for nutritional support. Table 30-11 outlines approaches to nutritional support and factors to consider in deciding whether to pursue specific interventions. The urgency for nutritional interventions relates to the degree of protein-calorie depletion at the time of diagnosis coupled with the expected magnitude and duration of inadequate nutrition. In the hospital setting, clinicians must consider that patients may have been suffering from PEM for some time prior to admission. Therefore, delay in instituting nutritional support while waiting for improved intake should be avoided. One approach is to intervene if a patient has a 5- to 7-day period of severely limited intake or for weight loss more than 10% of preillness weight in a hospitalized patient. However, attempts should be made to prevent PEM rather than wait for this degree of PEM to develop because weight loss and undernutrition are associated with worse clinical outcomes, and recovery of lost LBM is often difficult. This is particularly important in severe stress states (eg, sepsis, major injury) where protein catabolism can lead to LBM losses that approach 0.6 kg/day. In support of early intervention when the development of PEM is likely, a trial of enteral nutrition among patients with major injury found that early (within 24 hours) enteral feeding had clinical benefits over tube feeding started later in the course of hospitalization.
@@ -673,8 +675,6 @@ Initial management of patients with PEM and/or weight loss should include a thor
 *Data from Bilbao-Garay J, et al. Assessing clinical probability of organic disease in patients with involuntary weight loss. Eur J Intern Med 2002;13:24. Bosch X, et al. Unintentional weight loss. PLOS ONE 2017 12(4):e0175125. Huerta G, Viniegra L. Involuntary weight loss as a clinical problem. Rev Invest Clin (Spanish). 1989;41(1):5. Lankisch PG, et al. Unintentional weight loss: diagnosis and prognosis. J Intern Med. 2001;249:41. Levine MA. Unintentional weight loss in the ambulatory setting: etiologies and outcomes. [Personal communication and abstract]. Clin Res 1991;39(2):580A. Marton KI, et al. Involuntary weight loss: diagnostic and prognostic significance. Ann Intern Med. 1981;95:568. Metalidis C, et al. Involuntary weight loss. Does a negative baseline evaluation provide adequate reassurance? Eur J Intern Med 2008;19:345. Rabinowitz M, et al. Unintentional weight loss. Arch Int Med. 1986;146:186. Thompson MP, Morris LK. Unexplained weight loss in the ambulatory elderly. J Am Geriatr Soc. 1991;39:497. Wu JM, et al. Evaluating diagnostic strategy of older patients with unexplained unintentional body weight loss. Arch Gerontol Geriatr 2011;53:e51.*
 
 <a id="p427"></a>**[p. 427]**
-
-![Figure 30-8](hazzard8e_ch30_figure-30-8_p427.webp)
 
 <span id="ch30-loss" data-reader-metadata="exam"></span>*FIGURE 30-8. Weight loss evaluation algorithm.*
 
