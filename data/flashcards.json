@@ -12912,7 +12912,7 @@
     "id": "ch99-study-recall-8",
     "chapter": "99",
     "front": "Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?",
-    "back": "Frontal-lobe executive function; 2019 Endocrine Society screens at diagnosis (2–3 years normal, annually borderline), whereas ADA 2026 screens ≥65 initially and annually, safeguarding self-management. (p. 1568)",
+    "back": "Frontal-lobe executive function; the Endocrine Society screens at diagnosis, then every 2–3 years if normal and after 1 year if borderline, whereas ADA screens at the first visit and yearly, safeguarding self-management. (p. 1568)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-8"
@@ -12924,7 +12924,7 @@
   {
     "id": "ch99-study-recall-9",
     "chapter": "99",
-    "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in ADA 2026?",
+    "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in current ADA guidance?",
     "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Current guidance estimates statin time to benefit at 2.5 years. The earlier blood pressure target was <140/90 mm Hg for most older adults with diabetes [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
     "questionIds": [],
     "recallKeys": [
@@ -12937,8 +12937,8 @@
   {
     "id": "ch99-study-recall-10",
     "chapter": "99",
-    "front": "Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus ADA 2026?",
-    "back": "Hazzard: pregabalin, gabapentin, duloxetine; ADA 2026 recommends gabapentinoids, SNRIs, TCAs, or sodium channel blockers (combinations allowed), avoiding opioids/tramadol/tapentadol because toxicity and dependence outweigh benefit. (p. 1573)",
+    "front": "Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus current ADA guidance?",
+    "back": "Hazzard: pregabalin, gabapentin, duloxetine; ADA puts gabapentinoids, duloxetine and TCAs first and combinations second, with sodium channel blockers in reserve, avoiding opioids/tramadol because toxicity and dependence outweigh benefit. (p. 1573)",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-10"
@@ -12976,7 +12976,7 @@
   {
     "id": "ch99-study-recall-13",
     "chapter": "99",
-    "front": "How does the ADA 2026 insulin simplification algorithm handle morning basal insulin, premixed insulin, and prandial doses ≤10 units versus above 10 units?",
+    "front": "How does the ADA insulin simplification algorithm handle morning basal insulin, premixed insulin, and small versus large prandial doses?",
     "back": "Long-acting analogs can provide once-daily basal insulin [p. 1581]. ADA Figure 13.3 guides simplification in older adults. Move basal insulin to the morning, aiming for fasting glucose of 90–150 mg/dL as appropriate. Use 70% of the total premixed dose as morning basal insulin. Stop prandial doses of 10 units or less and halve higher doses. Taper prandial insulin as noninsulin therapy increases. Consider metformin if eGFR is at least 45 mL/min/1.73 m². Avoid rapid- or short-acting insulin at bedtime.",
     "questionIds": [],
     "recallKeys": [

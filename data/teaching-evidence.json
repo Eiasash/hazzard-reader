@@ -138352,24 +138352,6 @@
       "sha256": "4442eebcc0098a43f5a3a786819a938ad4808180f70e5b136be826771f4d6626",
       "source": "Hazzard 8e"
     },
-    "study/78s/row/85d1974d15c9ebd443a0@2c23abce671d64d8095d83c801b556bf1e72a8f6cc9a832163241e71ac414787": {
-      "firstSix": "C 10.20 For people with diabetes",
-      "locator": "PDF p. 8",
-      "sha256": "6e964e90a5269e1bf32adfac82b5a0d7050780722ca732c628e718f6177302d3",
-      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
-    },
-    "study/78s/row/85d1974d15c9ebd443a0@3679878dbb6518d69c84a9dd34127dcb375e61d4499171d44854c558792a4e00": {
-      "firstSix": "A STATIN TREATMENT Primary Prevention Recommendations",
-      "locator": "PDF p. 8",
-      "sha256": "4f71814290abf0b3a2d774eac627a999fd783222c13f237e70342e985c04afb7",
-      "source": "guidelines/ADA-2026-S10-cardiovascular-risk.pdf"
-    },
-    "study/78s/row/85d1974d15c9ebd443a0@5eb803a7e9411738d14cd264463b3f64df591e5277f87e94a3c1d9ef9ec6af7e": {
-      "firstSix": "בחינת שלב א התמחות על גריאטריה",
-      "locator": "PDF p. 1",
-      "sha256": "f6a38c11930c2a41d8da75a3f11646b933994fb6c28147f0397baa448fffcb4c",
-      "source": "subspecialty/2022_paper.pdf"
-    },
     "study/79s/diagram/2141b5b0e29a45bccbac@2bb3d9d79e7501a131d5ad2c8e9dc810f338d886d4addb9961428ae6f5c4c9b2": {
       "firstSix": "SPRINT included 2636 community living subjects",
       "locator": "p. 1223",
@@ -140055,12 +140037,6 @@
       "locator": "PDF p. 10",
       "sha256": "c3318a957137a1d98a9ff2b985d6c84418cb93793a8b8e3a2c488ee0ef09aaf4",
       "source": "hams/Hams8e-ch43-Diabetes-Mellitus.pdf"
-    },
-    "study/99s/sentence/0d1fc31400eb8faef6c6@0d1fc31400eb8faef6c6642483a7c8b71b6de0abdd199b7a88b7336f8ef40775": {
-      "source": "guidelines/ADA-2026-S12-retinopathy-neuropathy-foot-care-PMC12690177.html",
-      "locator": "section: Tapentadol and Tramadol.",
-      "firstSix": "Similar to other opioids risks likely",
-      "sha256": "bec45695ab5c0159fb881f1745bb629d318a9ee7e011bb93f7263ae8e6e22bf3"
     },
     "study/99s/sentence/16787fbb7f00e25adce2@16787fbb7f00e25adce2efb3af02f54058fae5a48f0ff230dcc81d4a20dc0c7c": {
       "source": "guidelines/NICE-CG173-neuropathic-pain-recommendations.html",
@@ -304810,6 +304786,144 @@
       "locator": "PDF p. 1",
       "sha256": "85af97e816ea6b0035379d87be7ab22b18b0e4a0f94ff248139d5375f5db0adf",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "flashcard/ch99-study-recall-10@445151e565c5b800a6f2b8cb4d30954c9e640af54863b5283eabe2876e38304a": {
+      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
+      "locator": "PDF p. 6",
+      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
+      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
+    },
+    "flashcard/ch99-study-recall-10@62b56268620efb0468a0d7c02b25b8e8e7e6511b246ceccad6ab0ab5c9a37a7a": {
+      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
+      "locator": "PDF p. 6",
+      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
+      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
+    },
+    "flashcard/ch99-study-recall-13@f8ae84699e7c69a02d3c1a4c2a21650fe606516c09764600bc3a6700a1e30819": {
+      "firstSix": "Figure 13.3 depicts an algorithm and",
+      "locator": "PDF p. 13",
+      "sha256": "2cf455113b4cf7a465eec9384a2046baf42dc2499085fe0ea01d1082e747d52c",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "flashcard/ch99-study-recall-8@9dc1e74111d25e938d3693172f257f00fdcecd3995384bcb6954df0e19b08216": {
+      "firstSix": "Screening should be repeated every 2",
+      "locator": "section: Detection and diagnosis",
+      "sha256": "55eed706afdf6d5e980aa5a4e1b40ddffe3e42a3412b9a90d6e93e8fc7a9512e",
+      "source": "guidelines/PMC7271968-Endocrine-Society-2019-diabetes-older-adults-guideline-fulltext.html"
+    },
+    "flashcard/ch99-study-recall-9@b4a33416505547fec7a432d0e3d62bf1c960c10b4fc7dde7c989d1d20910b9e3": {
+      "firstSix": "C 13.9 The on-treatment blood pres",
+      "locator": "PDF p. 7",
+      "sha256": "e32d8b5b2fb8508f85460e230d07a1632e92da1374399d47f07a190dadc542c5",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/22s/sentence/15c83732e83467335e5f@15c83732e83467335e5f0d897bcb2d2b9b516eb59f05641d260eb051fbc75913": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/22s/sentence/2bd015d67bb26c4a79bc@2bd015d67bb26c4a79bcedc4df205d353a345818bcc99ce970899aec9a0838b5": {
+      "firstSix": "Reasonable glycemic targets would be 7.0",
+      "locator": "PDF p. 1",
+      "sha256": "0f41e9034a5c42cdb2bb96ebcb411525cd4a7d7812fb31e28ba1f6c57c04a97e",
+      "source": "exam-cited/Medications - Choosing Wisely AGS 2014.pdf"
+    },
+    "study/25s/sentence/7f109a35f5200ec4dc40@7f109a35f5200ec4dc409a3e8cba802eff9e21245021d405adbf3f2723391034": {
+      "firstSix": "B 13.14a Deintensify hypoglycemiacausing medications e.g",
+      "locator": "PDF p. 10",
+      "sha256": "fd36b4e798fbfeec8d67252497c21509c755fc2f0301fe0f27b7f5f6053b3e61",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/78s/row/7fac24f9681b5ce5b6d4@3fb869a5e799882b11c680c4fc2423c0d405c9e12d24cf24053b26df0287e808": {
+      "firstSix": "STATIN TREATMENT Primary Prevention Recommendations 10.19",
+      "locator": "PDF p. 9",
+      "sha256": "88f089f19d325e7b10c2c4bfff405124a130e30e53b837b664f095984a809243",
+      "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf"
+    },
+    "study/78s/row/7fac24f9681b5ce5b6d4@5eb803a7e9411738d14cd264463b3f64df591e5277f87e94a3c1d9ef9ec6af7e": {
+      "firstSix": "בחינת שלב א התמחות על גריאטריה",
+      "locator": "PDF p. 1",
+      "sha256": "f6a38c11930c2a41d8da75a3f11646b933994fb6c28147f0397baa448fffcb4c",
+      "source": "subspecialty/2022_paper.pdf"
+    },
+    "study/78s/row/7fac24f9681b5ce5b6d4@cb8687580f00456268347788f897d946bad2ee5b54381e141cad506e65b2dd53": {
+      "firstSix": "C 10.21a For people with diabetes",
+      "locator": "PDF p. 9",
+      "sha256": "051fa92b75f923258566a00d5a761ec83a60617607d594bb9ce9d22fe4933f28",
+      "source": "guidelines/ADA-2027-S10-cardiovascular-risk.pdf"
+    },
+    "study/83s/sentence/6e2a9915edae924bb069@6e2a9915edae924bb069ef74424c50518e90c6a7d9c967fabcab1f9941dfcd83": {
+      "firstSix": "Blood Pressure and Use of ACE",
+      "locator": "PDF p. 6",
+      "sha256": "735b9448882afc2f39d5e2c17bc36f7432da8269a95a006e74a7e4fd2a3b8ace",
+      "source": "guidelines/ADA-2027-S11-CKD.pdf"
+    },
+    "study/83s/sentence/b9a99f80748a69cfc4df@4bc151d122857574a2d280348f43087ea8d51599a21b6468cefd38ad4d719f7d": {
+      "firstSix": "For people with type 2 diabetes",
+      "locator": "PDF p. 10",
+      "sha256": "a2d54b11f9983fea9d4776043fea5f4d9221c9d192437aecfed723741b5b1afc",
+      "source": "guidelines/ADA-2027-S11-CKD.pdf"
+    },
+    "study/99s/row/d899b444b5e5053a3593@d899b444b5e5053a3593da087967a02a4b84e9e58f16308336a909b10077854e": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/21ed99a4f1ca781d9030@21ed99a4f1ca781d903035fd07c1d7cd975df0a39e8e69db26bc15699dd3f8a9": {
+      "firstSix": "SGLT2 Inhibitors in the Perioperative Period",
+      "locator": "PDF p. 9",
+      "sha256": "8b7242c3c7074ebe3d70cdce26888ee4e5e47392ff5a9655144068e3bcb82822",
+      "source": "guidelines/ADA-2027-S16-hospital.pdf"
+    },
+    "study/99s/sentence/2edc3ca36899d6093fc1@2edc3ca36899d6093fc1b9872fa59b9b9f83418b8d36f1e1a2bbd330c4d0081c": {
+      "firstSix": "B 13.5 Use of continuous glucose",
+      "locator": "PDF p. 6",
+      "sha256": "2aedf291ea369ab19ef927490bc9208e1e390e5a8841f7ad1c534de1747155fa",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/7387471a74e29ec6307d@7387471a74e29ec6307d5c7cbc7d81338587ae4c621ce53a063197ec6858568e": {
+      "firstSix": "E 12.21 Gabapentinoids gabapentin and pregabalin",
+      "locator": "PDF p. 6",
+      "sha256": "094aedcd0df86a889d64ba9f47d796bff029ebe23f7bcd68367bf7c69fdbd480",
+      "source": "guidelines/ADA-2027-S12-retinopathy-neuropathy-foot-care.pdf"
+    },
+    "study/99s/sentence/7d08bf74443c7c114df3@7d08bf74443c7c114df32d3ccd9c72a750e9998fb4f747acd7aeef9fd123ca48": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/c744b43b3be18383678a@c744b43b3be18383678ad7707202f24f2ad2aad5b0d036e4d8a45c2121dd1751": {
+      "firstSix": "LIFESTYLE MANAGEMENT Recommendations 13.11a Recommend healthful",
+      "locator": "PDF p. 9",
+      "sha256": "e641c9e0039a20bfe89509f46bbef9c17b0b9af573913bef2b6d35c313c37ae2",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/cd2bdd68f2f77ab35707@cd2bdd68f2f77ab357077c179f6c0f719762310d128ea2844cfda542a34a9c17": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/d1b737b283b0d0ddd1c6@1b65f5ba35f7d37efcc6fdc3697026dbdffc7d7cd279d63ff7f19d1a57bcbd7f": {
+      "firstSix": "SGLT2 inhib itors should be initiated",
+      "locator": "PDF p. 7",
+      "sha256": "a2cbc499f4e016a738bd61a82ed873d2c68283dae50715862ee075b211f330a9",
+      "source": "guidelines/ADA-2027-S11-CKD.pdf"
+    },
+    "study/99s/sentence/de6eabd662cfef13db67@de6eabd662cfef13db67e9aac2816b95ab7ec1db62d6146a6b016373b13be48e": {
+      "firstSix": "Table 13.2 Framework for considering treatment",
+      "locator": "PDF p. 8",
+      "sha256": "ef0e9fde8efe029f5d921a01b289c7532386a73ccfa3abde4db4a2f136a2e107",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "study/99s/sentence/e436ff0bc13537c2845d@e436ff0bc13537c2845dcb38bd1a0cd87165e037713690404699d85c3c171fc2": {
+      "firstSix": "B C E The choice of",
+      "locator": "PDF p. 6",
+      "sha256": "29049f48abf5b1a320bd630a8defef7fd6d40d52990882834fdd7aab7df356bd",
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf"
     }
   },
   "corrections": {
@@ -308450,8 +308564,8 @@
       "change": "df537ad79982cd1163835a2e4bee6741af59c700d448f58ab3baf079c4bd59d4"
     },
     "study/22s": {
-      "issue": "agystudy-5/ch22-Beers-risk-and-topical-pain",
-      "change": "d5a3527dbe74283ef731dd7d3338b5b20c842bc1b11c496ad54c63ed486adf09"
+      "issue": "editions-2512/study-22s",
+      "change": "849307ec07df8d93bb52f22f748af1dd499cebafd31ea898e2dbb431e6199138"
     },
     "study/28s": {
       "issue": "hazzard-study#ch28",
@@ -308846,8 +308960,8 @@
       "issue": "numbers-n2#57/125/126"
     },
     "study/83s": {
-      "change": "306a9f2a3bd18bc8a2299ffbf38b5e63c8e26a747db2c0ab76143118257789a9",
-      "issue": "fix-agy-2412/83s"
+      "issue": "editions-2512/study-83s",
+      "change": "9884bfad93feed874eb989e196d498c3269fad7cd23dc24b19ec7a6744b8b3da"
     },
     "study/86s": {
       "issue": "hazzard-study#ch86",
@@ -309222,8 +309336,8 @@
       "change": "c604ac003fd391e7d86bd2250850a1917a6b8b37619d007b0621253bec6df65b"
     },
     "study/78s": {
-      "issue": "hazzard-study#ch78",
-      "change": "1901b790ad9016e75acf87361015edad18b50da4e45068bce848007f075525bd"
+      "issue": "editions-2512/study-78s",
+      "change": "8cfc4ec240d4ce16f83cbe29bbe15bbbb1079b67ce6cd3e4750a7c65cfe39869"
     },
     "study/81s": {
       "change": "001f61ea1038aa3423cd0227886b2073d3a90c504d2d422b7ec8242486959bd9",
@@ -309250,8 +309364,8 @@
       "issue": "fix-agy-2412/96s"
     },
     "study/99s": {
-      "change": "ddbacf1a1df823d898b9621cd02441b7aa7555bee3b8a1365b980ce6a9c37db4",
-      "issue": "audit-az-99s"
+      "issue": "editions-2512/study-99s",
+      "change": "c8c6eff3c090cb349f33bdeffd06df824365cabd0e1058889f72baf88e4c66f0"
     },
     "study/H102s": {
       "issue": "r2-pg7#94",
@@ -310374,8 +310488,8 @@
       "change": "cd971e7f7729a6cb0361567374979fc20e1b3c16a0065b22d1f5fc88d4680d8d"
     },
     "study/25s": {
-      "issue": "hazzard-study#ch25",
-      "change": "509b3c51d9b902f6427c8f3bc929b238b5e88312c5500840a7ba21d64da57af8"
+      "issue": "editions-2512/study-25s",
+      "change": "66c15134742db39343000f48bbaa4570c5fa767d436d7023f2df764cc5e25d4b"
     },
     "study/H375s": {
       "issue": "r2-pg8#81",
@@ -314510,16 +314624,16 @@
       "change": "7ff5fabab32c568a4fc94eec0d6615bddd20f677ce1ed8d01e35bc5789e661c7"
     },
     "flashcard/ch99-study-recall-13": {
-      "issue": "r4-guide.30.36",
-      "change": "2ca5c7ac9f81a791697a0e0d2510c3d8221de982755e28d430318862889d303e"
+      "issue": "editions-2512/flashcard-ch99-study-recall-13",
+      "change": "823170063a1a30333a2d8a3fe5a29489fa316c5d50991ebec69879d126337a80"
     },
     "flashcard/ch99-study-recall-7": {
       "issue": "r5-held.flashcard.ch99-study-recall-7",
       "change": "8d9bb28e5e47f7221b5182676dd4c6326a1f494fd650bcc0e44ef8979d06dff4"
     },
     "flashcard/ch99-study-recall-9": {
-      "issue": "r5-held.flashcard.ch99-study-recall-9",
-      "change": "dbbfc12f9b7373bbb116868607de9b7a3a8dcf777950ec10fbd6b12091bb2848"
+      "issue": "editions-2512/flashcard-ch99-study-recall-9",
+      "change": "13435a02478a45aabf30b34f34a4204888dba08cf8659b986954b986818ce410"
     },
     "question/mcq-03cdb2c0087e37ebed0c89f4": {
       "issue": "closeout2212/mcq-03cdb2c0087e37ebed0c89f4",
@@ -336764,6 +336878,14 @@
     "question/pq-f6b9af67b02c2d05": {
       "change": "7f353e9af77919779f17aedd25ff57412fe6c4d0b53620e449204c79bdf27ff3",
       "issue": "Harrison-review-originals-2412"
+    },
+    "flashcard/ch99-study-recall-10": {
+      "issue": "editions-2512/flashcard-ch99-study-recall-10",
+      "change": "0188ca6473f172f4cc4d9b64c3527e1e4ebbf732fdef5236f53901ff9ef2bd7b"
+    },
+    "flashcard/ch99-study-recall-8": {
+      "issue": "editions-2512/flashcard-ch99-study-recall-8",
+      "change": "ab9d89aa5d390c1b184a6da5f085af8bc107b5baaaf29d0d627ac017e2c0e3da"
     }
   }
 }
