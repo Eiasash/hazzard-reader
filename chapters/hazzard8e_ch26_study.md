@@ -8,7 +8,9 @@ A patient with decision-making capacity decides on their own care; when capacity
 
 **The law applies to older patients in full.** Rules developed for younger adults govern older persons with equal force, and chronological age never diminishes legal rights. Health professionals are regulated through licensure standards, public-payment conditions, and civil malpractice liability. Criminal law may punish particularly egregious, intentional misconduct such as patient abuse or billing fraud.
 
-**A fall with injury does not prove malpractice.** Professionals do not guarantee outcomes, yet "doing one's best" does not excuse unintentional care below the legal standard. Conversely, an unexpected injury may occur despite reasonable care, and substandard care alone does not prove causation. A civil claimant must prove four elements by a preponderance of the evidence, meaning more likely than not:
+**A fall with injury does not prove malpractice.** Professionals do not guarantee outcomes, yet "doing one's best" does not excuse unintentional care below the legal standard.
+
+Conversely, an unexpected injury may occur despite reasonable care, and substandard care alone does not prove causation. A civil claimant must prove four elements by a preponderance of the evidence, meaning more likely than not:
 
 **Malpractice legal elements and compensable damage types**
 
@@ -61,7 +63,9 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 
 **Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments require written consent, and §16(a) allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
 
-**Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2). This requires expecting substantial clinical improvement and probable retroactive consent.
+**Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2).
+
+The committee must be convinced that the care is expected to improve the patient's condition substantially, and that the patient is likely to consent afterwards.
 
 <p class="section-sources">Sources: <a href="?chapter=26#p364">Hazzard p. 364–365</a> (Table 26-3)</p>
 
@@ -89,13 +93,13 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 **Algorithm — functional assessment of decisional capacity (pp. 365–366)**
 
 ```flow
-Optimize lucidity by addressing fluctuating factors (time of day, acute illness, medications, setting) (p. 366) -> Assess 5 functional questions for the specific decision: choice, reasons, logic, personal appreciation, and practical grasp (p. 365)
-Patient demonstrates adequate decision-specific capacity alone or with support (p. 365)?
-yes: Conduct voluntary, informed shared decision-making directly with the patient and document the discussion (p. 364)
-no: Obtain informed consent from an authorized surrogate using substituted judgment while keeping the patient involved (p. 366)
+Help the patient to be as clear as possible: choose the time of day and the place, and treat acute illness and drug effects -> Ask the 5 questions about this decision: does the patient make a choice, give reasons, reason logically, see what it means personally, and understand the practical side?
+Does the patient have the capacity for this decision, alone or with support?
+yes: Decide together with the patient, who is informed and free to choose, and write down the talk
+no: Get informed consent from an authorized surrogate, who decides as the patient would (substituted judgment). Keep the patient involved
 ```
 
-**Israeli support and guardianship rules.** A court-appointed [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant helps an adult who can decide with support obtain and understand information. The assistant does not decide for an incapacitated person.
+**Israeli support and guardianship rules.** A court may appoint a [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant for an adult who can, with support, make his or her own decisions. The assistant helps the person obtain and understand information. The assistant does not make decisions in the person's name.
 
 An expert medical certificate follows [guardianship in long-term hospitalization (Ministry of Health (MoH) circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06). MoH rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
 
@@ -112,17 +116,17 @@ Court guardianship is a last resort when no lawful surrogate exists or families 
 **Workflow — surrogate decision-making hierarchy and guardianship escalation (pp. 366–367)**
 
 ```flow
-Patient lacks capacity for a specific decision: check for existing proxy directive (health care power of attorney) and instruction directive (p. 366)
-Valid proxy directive or lawful family surrogate available without irreconcilable conflict (p. 366)?
-yes: Notify patient if springing proxy activates and apply substituted judgment guided by patient values and prior directives (p. 366)
-no: Exhaust mediation or institutional ethics consultation first, pursuing court guardianship only as a last resort (p. 366)
+The patient lacks the capacity for a certain decision. Look for a proxy directive (health care power of attorney) and an instruction directive
+Is there a valid proxy directive, or a lawful surrogate in the family, without a conflict that cannot be settled?
+yes: Tell the patient if the agent's authority starts now, and decide as the patient would, by the patient's values and earlier directives
+no: First try mediation or an ethics consultation, and ask a court for a guardian only as a last resort
 ```
 
 **Israeli surrogate decision-making instruments and activation rules**
 
 | Israeli instrument | Scope and signing | Activation and limits |
 | --- | --- | --- |
-| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activated via Administrator General (~3 business days; urgent hospital exception). Agent may not be a paid medical, social, nursing, or rehabilitation caregiver (no exception for relatives); a paid housing provider is also barred unless a relative |
+| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activation goes through the Administrator General and takes about 3 business days, with an urgent exception in hospital. The agent may not be a paid medical, social, nursing, or rehabilitation caregiver, even a relative. A paid housing provider is also barred, unless a relative. |
 | Medical power of attorney (*ייפוי כוח רפואי*) | Health matters only; signed before one physician, social worker, nurse, psychologist, or lawyer | Valid for medical decisions when patient loses capacity |
 | Temporary decision-maker (*מקבל החלטות זמני*) | Urgent non-psychiatric medical care (§§14א–14ג, 2024) | Suspended 24 hours by intent to seek guardianship; excluded from Dying Patient Act (§57) |
 | Court guardianship (§§33–35א) | Appointed only when no enduring power of attorney or less restrictive option suffices | Advance directives (§35א) signed before a lawyer; excluded from Dying Patient Act (§57) |
@@ -148,10 +152,10 @@ no: Exhaust mediation or institutional ethics consultation first, pursuing court
 **Algorithm — evaluating disclosure of confidential patient information (pp. 367–368)**
 
 ```flow
-Apply default fiduciary duty to safeguard all sensitive patient information in strict confidence (p. 367)
-Does a legal exception apply (care-team sharing, patient waiver, third-party danger, mandatory reporting statute, or judge's court order) (p. 367)?
-yes: Disclose pertinent information to the authorized recipient (a judge's court order compels release, unlike a clerk subpoena) (p. 368)
-no: Withhold disclosure to protect privacy and avoid civil liability or licensure sanctions (p. 367)
+Keep all sensitive information about the patient secret
+Is there a legal exception: the care team, the patient's consent, danger to others, a duty to report, or a judge's court order?
+yes: Give only the information that matters, to the person who may receive it. A judge's court order must be obeyed, while a subpoena from a clerk alone is not enough
+no: Do not disclose. Disclosure can lead to a civil suit or to sanctions on the license
 ```
 
 **Israeli statutory reporting duties.** Patient's Rights Law §20 defines the confidentiality exceptions. Penal Law §368D mandates reporting suspected harm to a helpless person. Follow the [elder-mistreatment procedure (MoH circular 22/2003)](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
@@ -164,7 +168,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~3 business days | Typical Administrator General confirmation time to activate an enduring power of attorney | 2026 |
+| About 3 business days | The usual time the Administrator General takes to handle the activation of an enduring power of attorney. |
 | No MMSE cut-off | Dementia with impaired judgment in an active driver requires a *מרב״ד* report, whatever the Mini-Mental State Examination (MMSE) score | 2023 |
 | ≥ 16 years | Minimum age for mandatory *מרב״ד* driving-safety reporting (Traffic §12B) | 2023 |
 | 5 specialties | Guardianship certificate: geriatrics, psychiatry, neurology, family, internal medicine | 2021 |
@@ -173,7 +177,7 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 | 3 physicians | Approval for First Schedule emergency treatment without consent, unless urgency prevents it (Patient's Rights Law §15(3)) | — |
 | 5 exceptions | Confidentiality exceptions (third-party danger, mandatory reporting, court order) | — |
 | 8 proof sources | Sources establishing standard of care in malpractice claims | — |
-| Continuous oxygen | Chronic driving-impairing condition or sudden-incapacitation risk requiring Medical Institute for Road Safety report | 2026 |
+| Continuous oxygen | Respiratory failure that needs oxygen while driving is reported to the Medical Institute for Road Safety. |
 | Activation request | Enduring power of attorney activation requires filing a request and the attorney-in-fact's signature | 2026 |
 
 <p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a>; <a href="?chapter=law#law-marvad-6-2023">Israel MoH Circular 6/2023 &amp; Traffic Ordinance §12B</a>; <a href="?chapter=law#law-mr-10-2006">MoH Circular 10/2006 §9.3.1</a>; <a href="?chapter=law#law-urgent-poa">MoH &amp; Administrator General joint letter (7 Aug 2023) &amp; Legal Capacity and Guardianship Law §32יט</a>; <a href="?chapter=law#law-informed-consent">Patient's Rights Law 1996 §15(3)</a></p>
@@ -186,8 +190,10 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 ### Confidentiality and its exceptions
 
-- **Routine driving screening and crash profile:** Ask about driving at every older-adult visit—simply initiating the discussion is associated with fewer road crashes, and many older drivers already self-regulate (avoiding night, poor weather, and heavy traffic). Age alone is not a red flag (drivers aged **65–74** have a lower fatality rate than drivers <65), and older-driver crashes are less often linked to speeding or alcohol; instead, they more often stem from cognitive processing decline (inattention, slowed visual speed) or medical events such as **hypoglycemia, seizures, or syncope**.
-- **Vision and physical screening cut-offs:** **Visual field loss** affects **18%–30%** of adults >70 and impairs driving more than acuity alone; reduced **contrast sensitivity** also increases crash risk, and cataract removal is associated with lower crash incidence. **Impaired range of motion** (especially of the neck) and inability to complete the **Rapid Pace Walk** (walk 10 feet and back in **<9 seconds**) correlate with impaired driving skills, whereas isolated motor strength testing does not correlate with behind-the-wheel performance (likely because of power controls and adaptive equipment).
+- **Routine driving screening and crash profile:** Ask about driving at every older-adult visit—simply initiating the discussion is associated with fewer road crashes, and many older drivers already self-regulate (avoiding night, poor weather, and heavy traffic).
+- Age alone is not a red flag (drivers aged **65–74** have a lower fatality rate than drivers <65), and older-driver crashes are less often linked to speeding or alcohol; instead, they more often stem from cognitive processing decline (inattention, slowed visual speed) or medical events such as **hypoglycemia, seizures, or syncope**.
+- **Vision and physical screening cut-offs:** **Visual field loss** affects **18%–30%** of adults >70 and impairs driving more than acuity alone; reduced **contrast sensitivity** also increases crash risk, and cataract removal is associated with lower crash incidence.
+- **Impaired range of motion** (especially of the neck) and inability to complete the **Rapid Pace Walk** (walk 10 feet and back in **<9 seconds**) correlate with impaired driving skills, whereas isolated motor strength testing does not correlate with behind-the-wheel performance (likely because of power controls and adaptive equipment).
 - **Medical conditions, acute discharge counseling, and medications:** Weigh four clinical dimensions when evaluating driving fitness: condition severity, functional limitation, likelihood of progression, and risk of **sudden incapacitation**. <br><br>Routinely counsel patients about driving before **hospital or ED discharge**, especially after acute MI, stroke, traumatic brain injury, syncope, hypoglycemia, delirium, or newly prescribed sedatives or opioids. Consensus guidance recommends a **3-month driving hiatus** after a seizure or an episode of **hypoglycemia requiring outside assistance** (subject to local law). <br><br>Medication risk is cumulative: multiple medications or unsafe substances raise crash risk **1.43×**, **≥3** potentially driving-impairing medications raise risk **1.87×**, and in a trauma cohort **≥2 CNS-active medications** carried **7.99×** risk. High-risk classes to avoid or minimize include anticholinergics, anticonvulsants, antidepressants, antiemetics, antihistamines, antiparkinsonians, antipsychotics, benzodiazepines/nonbenzodiazepine hypnotics, muscle relaxants, opioids, and agents causing hypotension or hypoglycemia.
 
 **Driving risk assessment areas**
@@ -239,28 +245,45 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 #### הסכמה מדעת וטיפול ללא הסכמה (חוק זכויות החולה)
 
-לא יינתן טיפול רפואי אלא בהסכמה מדעת. המטפל מוסר את האבחנה והסָכוּת, את מהות הטיפול, מטרתו, התועלת הצפויה והסיכויים, את הסיכונים ובהם תופעות לוואי, כאב ואי נוחות, את הסיכויים והסיכונים של חלופות או של היעדר טיפול, ואת היות הטיפול חדשני; המידע נמסר מוקדם ככל האפשר ובאופן שיאפשר בחירה מרצון ואי תלות (סעיף **13**). הסכמה מדעת יכולה להיות **בכתב, בעל פה או בדרך של התנהגות** (סעיף **14(א)**), אבל לטיפול המנוי ב**תוספת הראשונה** — ניתוחים (למעט כירורגיה זעירה), צינתורים של כלי דם, דיאליזה, טיפול בקרינה מייננת, הפריה חוץ־גופית וכימותרפיה — היא ניתנת **במסמך בכתב** הכולל את תמצית ההסבר (סעיף **14(ב)**); במצב חירום רפואי אפשר בעל פה ובלבד שתתועד בכתב סמוך ככל האפשר (סעיף **14(ד)**).
+לא יינתן טיפול רפואי אלא בהסכמה מדעת. המטפל מוסר את האבחנה והסָכוּת, את מהות הטיפול, מטרתו, התועלת הצפויה והסיכויים, את הסיכונים ובהם תופעות לוואי, כאב ואי נוחות, את הסיכויים והסיכונים של חלופות או של היעדר טיפול, ואת היות הטיפול חדשני; המידע נמסר מוקדם ככל האפשר ובאופן שיאפשר בחירה מרצון ואי תלות (סעיף **13**).
 
-טיפול ללא הסכמה (סעיף **15**): טיפול **שאינו** בתוספת הראשונה מותר כשמצב המטופל אינו מאפשר הסכמה, לא ידוע על התנגדות שלו או של אפוטרופסו, מיופה כוחו או מקבל ההחלטות הזמני, ואין אפשרות לקבל את הסכמתם (**15(1)**); כשנשקפת סכנה חמורה והמטופל מתנגד, ועדת האתיקה, לאחר ששמעה אותו, רשאית לאשר טיפול בתנאים שבחוק (**15(2)**); במצב חירום רפואי מותר טיפול דחוף בלי הסכמה, ולטיפול שבתוספת הראשונה נדרשת **הסכמת שלושה רופאים**, אלא אם נסיבות החירום אינן מאפשרות זאת (**15(3)**). מטופל רשאי למנות בא כוח שיסכים במקומו, באמצעות ייפוי כוח מתמשך הכולל ענייני בריאות או ייפוי כוח רפואי (סעיף **16(א)**). קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר.
+הסכמה מדעת יכולה להיות **בכתב, בעל פה או בדרך של התנהגות** (סעיף **14(א)**), אבל לטיפול המנוי ב**תוספת הראשונה** — ניתוחים (למעט כירורגיה זעירה), צינתורים של כלי דם, דיאליזה, טיפול בקרינה מייננת, הפריה חוץ־גופית וכימותרפיה — היא ניתנת **במסמך בכתב** הכולל את תמצית ההסבר (סעיף **14(ב)**); במצב חירום רפואי אפשר בעל פה ובלבד שתתועד בכתב סמוך ככל האפשר (סעיף **14(ד)**).
+
+טיפול ללא הסכמה (סעיף **15**): טיפול **שאינו** בתוספת הראשונה מותר כשמצב המטופל אינו מאפשר הסכמה, לא ידוע על התנגדות שלו או של אפוטרופסו, מיופה כוחו או מקבל ההחלטות הזמני, ואין אפשרות לקבל את הסכמתם (**15(1)**); כשנשקפת סכנה חמורה והמטופל מתנגד, ועדת האתיקה, לאחר ששמעה אותו, רשאית לאשר טיפול בתנאים שבחוק (**15(2)**); במצב חירום רפואי מותר טיפול דחוף בלי הסכמה, ולטיפול שבתוספת הראשונה נדרשת **הסכמת שלושה רופאים**, אלא אם נסיבות החירום אינן מאפשרות זאת (**15(3)**).
+
+מטופל רשאי למנות בא כוח שיסכים במקומו, באמצעות ייפוי כוח מתמשך הכולל ענייני בריאות או ייפוי כוח רפואי (סעיף **16(א)**). קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר.
 
 #### מדרג החלופות הפחות מגבילות: כשירות, תומך בקבלת החלטות ואפוטרופסות כמוצא אחרון
 
-הדין הישראלי פועל לפי עיקרון **האמצעי הפחות מגביל**: ראשית בודקים אם המטופל עצמו מסוגל להבין את המצב הרפואי ולתת הסכמה מדעת (לאחר שלילת גורמים הפיכים כגון דליריום או אורמיה והנגשת המידע). אם הוא מסוגל להחליט בסיוע — משתמשים ב**קבלת החלטות נתמכת**; אם הפקיד **ייפוי כוח מתמשך** — פועלים לפיו; בטיפול רפואי דחוף ללא כלי קיים — ניתן לאשר במוסד **מקבל החלטות זמני**; ו**מינוי אפוטרופוס** בידי בית המשפט שמור כמוצא אחרון (סעיף **33א** לחוק הכשרות המשפטית והאפוטרופסות). הסכמה טלפונית של בן משפחה אינה תחליף חוקי למסלולים אלה, ובמצב חירום מסכן חיים שאין בו אפשרות לקבל הסכמה חלים כללי סעיף **15(3)** לחוק זכויות החולה (לטיפול שבתוספת הראשונה — הסכמת **3 רופאים** אם הנסיבות מאפשרות).
+הדין הישראלי פועל לפי עיקרון **האמצעי הפחות מגביל**: ראשית בודקים אם המטופל עצמו מסוגל להבין את המצב הרפואי ולתת הסכמה מדעת (לאחר שלילת גורמים הפיכים כגון דליריום או אורמיה והנגשת המידע).
+
+אם הוא מסוגל להחליט בסיוע — משתמשים ב**קבלת החלטות נתמכת**; אם הפקיד **ייפוי כוח מתמשך** — פועלים לפיו; בטיפול רפואי דחוף ללא כלי קיים — ניתן לאשר במוסד **מקבל החלטות זמני**; ו**מינוי אפוטרופוס** בידי בית המשפט שמור כמוצא אחרון (סעיף **33א** לחוק הכשרות המשפטית והאפוטרופסות).
+
+הסכמה טלפונית של בן משפחה אינה תחליף חוקי למסלולים אלה, ובמצב חירום מסכן חיים שאין בו אפשרות לקבל הסכמה חלים כללי סעיף **15(3)** לחוק זכויות החולה (לטיפול שבתוספת הראשונה — הסכמת **3 רופאים** אם הנסיבות מאפשרות).
 
 **קבלת החלטות נתמכת (סעיף 67ב; תקנות ק״ת 11262, תקנות 10–12):** בית המשפט ממנה תומך לבגיר המתקשה להחליט לבדו אך מסוגל לקבל החלטות בעצמו בסיוע תמיכה והנגשה. התומך רשאי לקבל מידע מגורמים ומוסדות עבור האדם, להסביר את המידע והחלופות בשפה פשוטה, לסייע בתקשורת ובהעברת הבחירות, ולבצע פעולות שהוסמך להן למימוש החלטות שהאדם כבר קיבל.
 
-הגבול החוקי (סעיף **67ב(ג)**): **תומך אינו מקבל החלטות בשם האדם ואינו מסכים במקומו לניתוח**; פעולה שהוא מבצע בשמו היא רק למימוש החלטה שהאדם עצמו קיבל, לבקשתו המפורשת ובכפוף לצו (תקנות **10(ב)(7)** ו־**11**). כאשר החמרת דמנציה מונעת מהאדם להחליט גם עם תמיכה, אסור להרחיב את הצו בעל־פה; על התומך **להודיע לבית המשפט על שינוי מהותי בנסיבות** (תקנה **10(ט)**) ולפעול באמצעות כלי ייצוג חוקי (ייפוי כוח, מקבל החלטות זמני או אפוטרופוס).
+הגבול החוקי (סעיף **67ב(ג)**): **תומך אינו מקבל החלטות בשם האדם ואינו מסכים במקומו לניתוח**; פעולה שהוא מבצע בשמו היא רק למימוש החלטה שהאדם עצמו קיבל, לבקשתו המפורשת ובכפוף לצו (תקנות **10(ב)(7)** ו־**11**).
+
+כאשר החמרת דמנציה מונעת מהאדם להחליט גם עם תמיכה, אסור להרחיב את הצו בעל־פה; על התומך **להודיע לבית המשפט על שינוי מהותי בנסיבות** (תקנה **10(ט)**) ולפעול באמצעות כלי ייצוג חוקי (ייפוי כוח, מקבל החלטות זמני או אפוטרופוס).
 
 #### ייפוי כוח מתמשך, ייפוי כוח רפואי והפעלה דחופה בבית החולים
 
-- **ייפוי כוח מתמשך לעניינים אישיים, רכושיים או רפואיים (סעיפים 32א–32לה):** בגיר כשיר (גיל **18** ומעלה) חותם בפני **עורך דין שעבר הכשרה ייעודית** של האפוטרופוס הכללי ואין לו עניין אישי במסמך. עורך הדין העורך וכן נותני שירות רפואי, סיעודי, סוציאלי, שיקומי או מגורים בתשלום (למעט קרוב משפחה לעניין מגורים) אינם יכולים להתמנות כמיופי כוח, ואדם אינו מיופה כוח של יותר מ־**3** אנשים אלא אם הוא קרובם (סעיף **32ג**). **הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף** (סעיף **32יז(א)**), נעשית ללא אגרה, והאפוטרופוס הכללי שולח לממנה תזכורות **אחת לשלוש שנים** עד לכניסה לתוקף (סעיף **32כא(ב)**).
+- **ייפוי כוח מתמשך לעניינים אישיים, רכושיים או רפואיים (סעיפים 32א–32לה):** בגיר כשיר (גיל **18** ומעלה) חותם בפני **עורך דין שעבר הכשרה ייעודית** של האפוטרופוס הכללי ואין לו עניין אישי במסמך.
+- עורך הדין העורך וכן נותני שירות רפואי, סיעודי, סוציאלי, שיקומי או מגורים בתשלום (למעט קרוב משפחה לעניין מגורים) אינם יכולים להתמנות כמיופי כוח, ואדם אינו מיופה כוח של יותר מ־**3** אנשים אלא אם הוא קרובם (סעיף **32ג**).
+- **הפקדה אצל האפוטרופוס הכללי היא תנאי מוקדם לכניסה לתוקף** (סעיף **32יז(א)**), נעשית ללא אגרה, והאפוטרופוס הכללי שולח לממנה תזכורות **אחת לשלוש שנים** עד לכניסה לתוקף (סעיף **32כא(ב)**).
 - **ייפוי כוח רפואי בלבד (טופס ד׳, סעיפים 32טו, 32יז(ב)):** ניתן לערוך אותו בפני **עורך דין** (גם ללא הכשרה מיוחדת), **רופא מורשה, עובד סוציאלי, פסיכולוג רשום או אח/ות מוסמכים** — די באיש מקצוע מוסמך אחד בצירוף חתימת הסכמת מיופה הכוח. אם לא הופקד אצל האפוטרופוס הכללי, תוקפו **שנה אחת** (ואם נכנס לתוקף במהלכה — ממשיך לעמוד בתוקפו).
-- **החרגות וגבולות סמכות:** ייפוי כוח מתמשך **אינו חל על החלטות לפי חוק החולה הנוטה למות** (נדרש טופס נפרד לפי החוק, סעיף **32ו(ב)(5)**). הסכמה לאשפוז או טיפול פסיכיאטרי **בניגוד להתנגדות הממנה בשעת המעשה** תקפה רק אם המסמך נחתם במפורש גם **בפני פסיכיאטר** שהסביר את המשמעות (ואינה תקפה לאשפוז העולה על **48 שעות**, סעיף **32ו(ג)(2)**). בעניין **אישי או רפואי מהותי**, מיופה הכוח לא יפעל בניגוד לרצון הממנה אם הוא מתנגד לכך בשעת המעשה (סעיף **32ט(ה)**). מיופה הכוח מחליט לפי הנחיות מקדימות, אחריהן לפי רצונו הנוכחי של הממנה, אחריו לפי רצונו הקודם והשקפת עולמו, ורק בהיעדר כל אלה לפי טובתו (סעיף **32ט(ב)**). כאשר מונו כמה מיופי כוח, הם פועלים במשותף אלא אם הממנה קבע אחרת (סעיף **32ד**).
-- **כניסה לתוקף רגילה (סעיף 32יט) והפעלה דחופה בביה״ח (הנחיה משותפת 7.8.2023):** ייפוי הכוח נכנס לתוקף כשהממנה חדל ״להבין בדבר״ — כברירת מחדל על בסיס חוות דעת מומחה אלא אם הממנה קבע דרך אחרת, ו**לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח**; בענייני רכוש רשאי הממנה לקבוע כניסה לתוקף מיד (סעיף **32יט(ב)**). קודם פונים למטופל עצמו: אם הוא מבין ומסוגל להסכים — הוא מחליט גם כשקיים ייפוי כוח. אישור כניסה לתוקף מהאפוטרופוס הכללי מתקבל לרוב בתוך **3 ימי עסקים**. <br><br>במקרים **דחופים וחריגים** שבהם הטיפול אינו סובל דיחוי והרופאים מתרשמים שהמטופל אינו כשיר וההפעלה תואמת את רצונו, מותר להסתמך זמנית על הצגת ייפוי הכוח ו**התחייבות בכתב של מיופה הכוח** (או כל מיופי הכוח הפועלים יחד) להשלים את ההפעלה בהקדם; מתעדים עותק והתחייבות בתיק, ולאחר **5 ימים** מצרפים את אישור האפוטרופוס הכללי או מתעדים הסבר לעיכוב.
+- **החרגות וגבולות סמכות:** ייפוי כוח מתמשך **אינו חל על החלטות לפי חוק החולה הנוטה למות** (נדרש טופס נפרד לפי החוק, סעיף **32ו(ב)(5)**).
+- הסכמה לאשפוז או טיפול פסיכיאטרי **בניגוד להתנגדות הממנה בשעת המעשה** תקפה רק אם המסמך נחתם במפורש גם **בפני פסיכיאטר** שהסביר את המשמעות (ואינה תקפה לאשפוז העולה על **48 שעות**, סעיף **32ו(ג)(2)**). בעניין **אישי או רפואי מהותי**, מיופה הכוח לא יפעל בניגוד לרצון הממנה אם הוא מתנגד לכך בשעת המעשה (סעיף **32ט(ה)**).
+- מיופה הכוח מחליט לפי הנחיות מקדימות, אחריהן לפי רצונו הנוכחי של הממנה, אחריו לפי רצונו הקודם והשקפת עולמו, ורק בהיעדר כל אלה לפי טובתו (סעיף **32ט(ב)**). כאשר מונו כמה מיופי כוח, הם פועלים במשותף אלא אם הממנה קבע אחרת (סעיף **32ד**).
+- **כניסה לתוקף רגילה (סעיף 32יט) והפעלה דחופה בביה״ח (הנחיה משותפת 7.8.2023):** ייפוי הכוח נכנס לתוקף כשהממנה חדל ״להבין בדבר״ — כברירת מחדל על בסיס חוות דעת מומחה אלא אם הממנה קבע דרך אחרת, ו**לעולם לא לפי שיקול דעתו הבלעדי של מיופה הכוח**; בענייני רכוש רשאי הממנה לקבוע כניסה לתוקף מיד (סעיף **32יט(ב)**).
+- קודם פונים למטופל עצמו: אם הוא מבין ומסוגל להסכים — הוא מחליט גם כשקיים ייפוי כוח. אישור כניסה לתוקף מהאפוטרופוס הכללי מתקבל לרוב בתוך **3 ימי עסקים**. <br><br>במקרים **דחופים וחריגים** שבהם הטיפול אינו סובל דיחוי והרופאים מתרשמים שהמטופל אינו כשיר וההפעלה תואמת את רצונו, מותר להסתמך זמנית על הצגת ייפוי הכוח ו**התחייבות בכתב של מיופה הכוח** (או כל מיופי הכוח הפועלים יחד) להשלים את ההפעלה בהקדם; מתעדים עותק והתחייבות בתיק, ולאחר **5 ימים** מצרפים את אישור האפוטרופוס הכללי או מתעדים הסבר לעיכוב.
 
 #### מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006)
 
-- **מקבל החלטות זמני לעניינים רפואיים (חוק זכויות החולה, סעיפים 14א–14ג; חוזר חטיבת הרפואה 15.2.2024):** חלופה מהירה למינוי אפוטרופוס בבית המשפט ל**פעולה רפואית דחופה** (לא במחלקה או אשפוז פסיכיאטרי, ובנפרד ממצב חירום לפי סעיף **15(3)**) בבגיר שאינו יכול לתת הסכמה מדעת גם לאחר הנגשה, ואין לו אפוטרופוס רפואי או ייפוי כוח פעיל. **רופא מומחה** במוסד קובע דחיפות וחוסר כשירות; **עו״ס המוסד** מוודא היעדר כלי פעיל, מחתים על הצהרה (נספח א׳) ומקבל אישור בכתב (נספח ב׳) מ**מנהל המוסד או מוסמך מטעמו** (ובקופת חולים — הרופא המחוזי או מוסמך). <br><br>אם הופקד ייפוי כוח מתמשך שטרם אושרה הפעלתו או מסמך הנחיות מקדימות לאפוטרופוס (סעיף **35א**), האישור הזמני ניתן לאדם שצוין בהם; אחרת חל **מדרג המשפחה בחוק**: **בן/בת זוג**, אחריו **ילד בגיר**, אחריו **הורה** ואחריו **אח/ות בגיר/ה** (בני המשפחה יכולים להסכים על שינוי המדרג או על פעולה יחד / יחד ולחוד; בהיעדר הסכמה פונים לבית המשפט). <br><br>האישור עומד בתוקפו **6 חודשים** מיום שניתן, באשפוז ובקהילה, בתנאי ש**בודקים מחדש כשירות לפני כל טיפול** ולפני שחרור. הודעה על כוונה להגיש בקשה למינוי אפוטרופוס אחר לעניינים רפואיים משהה אותו **24 שעות**; הוא פוקע עם הגשת בקשה כזו, עם מינוי אפוטרופוס לעניינים רפואיים או עם כניסת ייפוי כוח הכולל ענייני בריאות לתוקף (סעיף **14ב(ו)**), ואינו חל על חוק החולה הנוטה למות (סעיף **57**).
+- **מקבל החלטות זמני לעניינים רפואיים (חוק זכויות החולה, סעיפים 14א–14ג; חוזר חטיבת הרפואה 15.2.2024):** חלופה מהירה למינוי אפוטרופוס בבית המשפט ל**פעולה רפואית דחופה** (לא במחלקה או אשפוז פסיכיאטרי, ובנפרד ממצב חירום לפי סעיף **15(3)**) בבגיר שאינו יכול לתת הסכמה מדעת גם לאחר הנגשה, ואין לו אפוטרופוס רפואי או ייפוי כוח פעיל.
+- **רופא מומחה** במוסד קובע דחיפות וחוסר כשירות; **עו״ס המוסד** מוודא היעדר כלי פעיל, מחתים על הצהרה (נספח א׳) ומקבל אישור בכתב (נספח ב׳) מ**מנהל המוסד או מוסמך מטעמו** (ובקופת חולים — הרופא המחוזי או מוסמך). <br><br>אם הופקד ייפוי כוח מתמשך שטרם אושרה הפעלתו או מסמך הנחיות מקדימות לאפוטרופוס (סעיף **35א**), האישור הזמני ניתן לאדם שצוין בהם; אחרת חל **מדרג המשפחה בחוק**: **בן/בת זוג**, אחריו **ילד בגיר**, אחריו **הורה** ואחריו **אח/ות בגיר/ה** (בני המשפחה יכולים להסכים על שינוי המדרג או על פעולה יחד / יחד ולחוד; בהיעדר הסכמה פונים לבית המשפט). <br><br>האישור עומד בתוקפו **6 חודשים** מיום שניתן, באשפוז ובקהילה, בתנאי ש**בודקים מחדש כשירות לפני כל טיפול** ולפני שחרור.
+- הודעה על כוונה להגיש בקשה למינוי אפוטרופוס אחר לעניינים רפואיים משהה אותו **24 שעות**; הוא פוקע עם הגשת בקשה כזו, עם מינוי אפוטרופוס לעניינים רפואיים או עם כניסת ייפוי כוח הכולל ענייני בריאות לתוקף (סעיף **14ב(ו)**), ואינו חל על חוק החולה הנוטה למות (סעיף **57**).
 - **אפוטרופוס באשפוז ממושך (חוזר מינהל הרפואה 10/2006):** עוסק במקרים שאינם דחופים (עדיפות לקרוב משפחה מסור על פני תאגיד אפוטרופסות). **חמישה תחומי מומחיות** מוסמכים להפיק תעודת רופא מומחה (נספח 1, סעיף **9.3.1**): **גריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה ורפואה פנימית** (עדיף מומחה בתחום הרלוונטי המכיר את המטופל). <br><br>התעודה (סעיף **9.3.2**) נכתבת בעברית פשוטה וברורה לכלל הקוראים וכוללת אבחנה בעברית ובאנגלית, תולדות המחלה ומהלך הבדיקה, מצב קוגניטיבי והתנהגותי (ריכוז, התמצאות בזמן ובמקום), מידת הדחיפות והסיכון בעיכוב, מידת התובנה, תקופת מינוי מומלצת וסיכום, בצירוף דו״ח סוציאלי (או תסקיר פקיד סעד לסדרי דין למינוי קבוע), הסכמות בכתב ותצהיר. <br><br>בית המשפט לא ימנה אפוטרופוס לבגיר אם הופקד ייפוי כוח מתמשך באותם עניינים או אם ניתן להשיג את המטרה בדרך מגבילה פחות, לרבות תומך בקבלת החלטות, ומצמצם את העניינים שבמינוי (סעיף **33א**).
 
 שאלות בחינה מקושרות: [דצמבר 2021 שאלה 3](?chapter=bank&q=mcq-2a733ae05cc2358d92d04f65) · [יוני 2025 שאלה 91](?chapter=bank&q=mcq-7425037b62dd263eb00a7790) · [יוני 2026 שאלה 46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc) · [יוני 2026 שאלה 89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
@@ -269,17 +292,23 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 בדיאליזה יש לפחות שתי שאלות נפרדות. האם המטופלת מבינה מדוע מציעים צנתר ומה יקרה אם תדחה את הטיפול? אם אינה יכולה להסכים, מי מוסמך להסכים בעבורה? בבלבול חריף מחפשים סיבה הפיכה ומנסים שוב לאחר הסבר נגיש ובזמן שבו המטופלת ערנית יותר. מבררים מראש מי מונה, לאילו עניינים, ומתי המינוי חל. התשובה לשאלת ההסכמה יכולה להשתנות עוד במהלך אותו אשפוז.
 
-לפי חוזר 10/2006, מומחה ברפואה פנימית, רפואת משפחה, גריאטריה, נוירולוגיה או פסיכיאטריה רשאי להכין את התעודה לצורך הבקשה. רצוי שהמומחיות תתאים לסיבה שבגללה האדם מתקשה להחליט. על הרופא לתאר את המצב ואת השלכותיו על העניין שלפניו. בית המשפט קובע אם למנות אפוטרופוס ובאיזה היקף. החוזר משנת 2006 עוסק באשפוז ממושך ומפנה הליכים דחופים למסלול נפרד. דיאליזה מנויה בתוספת הראשונה, ולכן ההסכמה לה ניתנת בכתב בידי המטופלת או בידי נציג מוסמך, ולא בעל פה בידי קרוב. [חוזר 10/2006, סעיפים 1–2 ו־9.3.1, עמ׳ 1–4](https://www.gov.il/BlobFolder/policy/mr10-2006/he/files_circulars_mr_mr10_2006.pdf) · [חוק הכשרות, סעיף 33א](https://main.knesset.gov.il/apps/legislation/main/laws/2000326).
+לפי חוזר 10/2006, מומחה ברפואה פנימית, רפואת משפחה, גריאטריה, נוירולוגיה או פסיכיאטריה רשאי להכין את התעודה לצורך הבקשה. רצוי שהמומחיות תתאים לסיבה שבגללה האדם מתקשה להחליט. על הרופא לתאר את המצב ואת השלכותיו על העניין שלפניו. בית המשפט קובע אם למנות אפוטרופוס ובאיזה היקף.
+
+החוזר משנת 2006 עוסק באשפוז ממושך ומפנה הליכים דחופים למסלול נפרד. דיאליזה מנויה בתוספת הראשונה, ולכן ההסכמה לה ניתנת בכתב בידי המטופלת או בידי נציג מוסמך, ולא בעל פה בידי קרוב. [חוזר 10/2006, סעיפים 1–2 ו־9.3.1, עמ׳ 1–4](https://www.gov.il/BlobFolder/policy/mr10-2006/he/files_circulars_mr_mr10_2006.pdf) · [חוק הכשרות, סעיף 33א](https://main.knesset.gov.il/apps/legislation/main/laws/2000326).
 
 משנת 2024, כאשר בגיר זקוק בדחיפות לטיפול ואינו מבין את העניין גם לאחר התאמות מתאימות, מומחה במוסד המטפל קובע את הצורך ואת חוסר היכולת. אם מתקיימים התנאים, העובד הסוציאלי במוסד מוסר למועמד אישור בכתב, באישור מנהל המוסד או מי שהוסמך, ובקופת חולים באישור הרופא המחוזי או מי שהוסמך. האישור תקף שישה חודשים מיום שניתן בכפוף לתנאי הפקיעה בחוק.
 
-מבררים אם יש אפוטרופוס רפואי, ייפוי כוח או הוראות קודמות, מה רצון המטופל ומי מהמשפחה מתאים ומסכים. אם הופקד ייפוי כוח וטרם ניתן אישור הפעלה, כאשר מתקיימים תנאי סעיף 14א, האישור הזמני יינתן לאדם ששמו צוין במסמך. כך גם כשאותו אדם ננקב בהנחיות מקדימות למינוי אפוטרופוס ועדיין לא מונה אפוטרופוס. הסכמה טלפונית של בן משפחה אינה תחליף למסלול זה. [חוק זכויות החולה, סעיפים 14א–14ג](https://main.knesset.gov.il/apps/legislation/main/laws/2000634) · [הנחיית חטיבת הרפואה, 15.02.2024, עמ׳ 1–3](https://ima-contentfiles.s3.amazonaws.com/7Temporarydecision.pdf).
+מבררים אם יש אפוטרופוס רפואי, ייפוי כוח או הוראות קודמות, מה רצון המטופל ומי מהמשפחה מתאים ומסכים. אם הופקד ייפוי כוח וטרם ניתן אישור הפעלה, כאשר מתקיימים תנאי סעיף 14א, האישור הזמני יינתן לאדם ששמו צוין במסמך.
+
+כך גם כשאותו אדם ננקב בהנחיות מקדימות למינוי אפוטרופוס ועדיין לא מונה אפוטרופוס. הסכמה טלפונית של בן משפחה אינה תחליף למסלול זה. [חוק זכויות החולה, סעיפים 14א–14ג](https://main.knesset.gov.il/apps/legislation/main/laws/2000634) · [הנחיית חטיבת הרפואה, 15.02.2024, עמ׳ 1–3](https://ima-contentfiles.s3.amazonaws.com/7Temporarydecision.pdf).
 
 #### מי רשאי לערוך ייפוי כוח רפואי
 
 <span data-practice-ids="mcq-7425037b62dd263eb00a7790" data-reader-metadata="exam"></span>
 
-גבר צלול עם יתר לחץ דם ותסמיני ערמונית מבקש להיערך לעתיד. מתחילים בשאלה מה ירצה להסמיך את בנו לעשות. אם מדובר רק בבריאות, רופא מורשה, עובד סוציאלי, פסיכולוג רשום, אח או אחות מוסמכים, או עורך דין, רשאים לערוך את המסמך. אין צורך בשני בעלי מקצוע שונים. הממנה חותם לאחר הסבר והתרשמות מהבנה ומרצון חופשי, ומצרפים את הסכמת מיופה הכוח. לכן גם רופא, גם עובדת סוציאלית וגם אחות מוסמכת מוסמכים לערוך מסמך רפואי בלבד.
+גבר צלול עם יתר לחץ דם ותסמיני ערמונית מבקש להיערך לעתיד. מתחילים בשאלה מה ירצה להסמיך את בנו לעשות. אם מדובר רק בבריאות, רופא מורשה, עובד סוציאלי, פסיכולוג רשום, אח או אחות מוסמכים, או עורך דין, רשאים לערוך את המסמך.
+
+אין צורך בשני בעלי מקצוע שונים. הממנה חותם לאחר הסבר והתרשמות מהבנה ומרצון חופשי, ומצרפים את הסכמת מיופה הכוח. לכן גם רופא, גם עובדת סוציאלית וגם אחות מוסמכת מוסמכים לערוך מסמך רפואי בלבד.
 
 אם מבוקשת סמכות גם לרכוש, נדרש עורך דין בעל ההכשרה הייעודית וללא עניין אישי במסמך. חתימת בנקאי אינה מסדירה סמכות עתידית זו. הפקדה, כניסה לתוקף והיקף סמכויות הן שאלות נפרדות. למסמך רפואי שלא הופקד נקבע תוקף של שנה, והוא מוסיף לעמוד בתוקפו אם נכנס לתוקף באותה שנה בכפוף להוראות הדין. [חוק הכשרות, סעיפים 32יד, 32טו ו־32יז](https://main.knesset.gov.il/apps/legislation/main/laws/2000326).
 
@@ -287,7 +316,9 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 <span data-practice-ids="mcq-ecd64ab60c729ac9474151bc" data-reader-metadata="exam"></span>
 
-בהצעה לניקוז דימום תת־דוראלי פונים תחילה למטופל. אם הוא מבין את הצורך בניתוח ובהשלכותיו, הוא מחליט גם כאשר קיים ייפוי כוח. כשאין יכולת, קוראים במסמך אילו החלטות נמסרו לאישה ואיך נקבע שהממנה חדל להבין בעניין. בהיעדר מבחן אחר שקבע הממנה נדרשת חוות דעת מומחה. מיופת הכוח מיידעת כנדרש ומגישה הצהרה לאפוטרופוס הכללי. אסור לקבוע כי מיופת הכוח לבדה תחליט שהגיע מועד ההפעלה. [חוק הכשרות, סעיף 32יט](https://main.knesset.gov.il/apps/legislation/main/laws/2000326).
+בהצעה לניקוז דימום תת־דוראלי פונים תחילה למטופל. אם הוא מבין את הצורך בניתוח ובהשלכותיו, הוא מחליט גם כאשר קיים ייפוי כוח. כשאין יכולת, קוראים במסמך אילו החלטות נמסרו לאישה ואיך נקבע שהממנה חדל להבין בעניין.
+
+בהיעדר מבחן אחר שקבע הממנה נדרשת חוות דעת מומחה. מיופת הכוח מיידעת כנדרש ומגישה הצהרה לאפוטרופוס הכללי. אסור לקבוע כי מיופת הכוח לבדה תחליט שהגיע מועד ההפעלה. [חוק הכשרות, סעיף 32יט](https://main.knesset.gov.il/apps/legislation/main/laws/2000326).
 
 במקרה חריג שבו אי אפשר להמתין לאישור בלי לעכב טיפול דחוף, הנחיית אוגוסט 2023 מאפשרת לקבל את הסכמת מיופת הכוח כבר עתה. בודקים את המסמך, את חוסר היכולת לתת הסכמה, את הדחיפות ואת התאמת הפעולה לרצון הממנה. שומרים עותק והתחייבות בכתב להשלים את ההפעלה. כאשר נדרשת פעולה משותפת של כמה מיופי כוח יש לקבל את הסכמתם כנדרש.
 
@@ -297,27 +328,43 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 <span data-practice-ids="mcq-9976242ecf825d241593f4bd" data-reader-metadata="exam"></span>
 
-שואלים את האח המבוגר מה הוא מבין לאחר שמסבירים לו באופן מותאם. אם הוא מסוגל לבחור עם עזרה, התומך יכול להשיג מידע כפי שהוסמך, לפרק את האפשרויות לשפה ברורה, לסייע לו לשאול שאלות ולהעביר את בחירתו. הרשאה מסוימת עשויה לאפשר פעולה לשם מימוש החלטה שהאדם עצמו כבר קיבל. התומך אינו יוצר החלטה רפואית או רכושית חדשה בשם האדם, ואינו חותם במקומו על ניתוח בתור תומך.
+שואלים את האח המבוגר מה הוא מבין לאחר שמסבירים לו באופן מותאם. אם הוא מסוגל לבחור עם עזרה, התומך יכול להשיג מידע כפי שהוסמך, לפרק את האפשרויות לשפה ברורה, לסייע לו לשאול שאלות ולהעביר את בחירתו.
 
-החמרת דמנציה מחייבת לשוב ולבדוק את היכולת בתחום הנדון. כשהאח מתקשה להחליט לבדו יש מקום לתמיכה. אם גם עזרה אינה מאפשרת החלטה, אין להרחיב את הצו בעל פה. התומך מודיע לבית המשפט על שינוי מהותי בנסיבות המינוי, והצוות מברר מי מוסמך לפעול לעניין הטיפול. [חוק הכשרות, סעיף 67ב(א)–(ה)](https://main.knesset.gov.il/apps/legislation/main/laws/2000326) · [תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), התשפ״ד–2024, תקנות 10–12, ק״ת 11262, עמ׳ 2377–2378](https://olaw.org.il/takanot/takanot-11262.pdf).
+הרשאה מסוימת עשויה לאפשר פעולה לשם מימוש החלטה שהאדם עצמו כבר קיבל. התומך אינו יוצר החלטה רפואית או רכושית חדשה בשם האדם, ואינו חותם במקומו על ניתוח בתור תומך.
+
+החמרת דמנציה מחייבת לשוב ולבדוק את היכולת בתחום הנדון. כשהאח מתקשה להחליט לבדו יש מקום לתמיכה. אם גם עזרה אינה מאפשרת החלטה, אין להרחיב את הצו בעל פה.
+
+התומך מודיע לבית המשפט על שינוי מהותי בנסיבות המינוי, והצוות מברר מי מוסמך לפעול לעניין הטיפול. [חוק הכשרות, סעיף 67ב(א)–(ה)](https://main.knesset.gov.il/apps/legislation/main/laws/2000326) · [תקנות הכשרות המשפטית והאפוטרופסות (קבלת החלטות נתמכת), התשפ״ד–2024, תקנות 10–12, ק״ת 11262, עמ׳ 2377–2378](https://olaw.org.il/takanot/takanot-11262.pdf).
 
 ### הנחיות רפואיות מקדימות וייפוי כוח לפי חוק החולה הנוטה למות
 
 *מקור מחוץ להזארד (not from Hazzard) — חוק החולה הנוטה למות, התשס״ו–2005 (נוסח משולב, נבו), סעיפים 3, 8, 30–39, 57; חוק הכשרות המשפטית והאפוטרופסות, סעיף 32ו(ב)(5).*
 
-רופא אחראי קובע שמטופל הוא **חולה הנוטה למות** כשהוא סובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** כשכשלו כמה מערכות חיוניות ותוחלת חייו **אינה עולה על שבועיים** (סעיף **8**). **בעל כשרות** לעניין החוק הוא מי שמלאו לו **17** שנים, מסוגל להביע את רצונו ולא הוכרז פסול דין (סעיף **3**).
+רופא אחראי קובע שמטופל הוא **חולה הנוטה למות** כשהוא סובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול, **אינה עולה על שישה חודשים**, ו**חולה בשלב סופי** כשכשלו כמה מערכות חיוניות ותוחלת חייו **אינה עולה על שבועיים** (סעיף **8**).
 
-אדם רשאי להביע מראש את רצונו לגבי הטיפול בו אם יהיה חולה הנוטה למות שאינו בעל כשרות — ב**הנחיות רפואיות מקדימות**, ב**ייפוי כוח** או בשילוב ביניהם — מתוך רצון חופשי ועצמאי ושלא מתוך לחץ משפחתי, חברתי או אחר (סעיף **30**). ההנחיות ניתנות לאחר קבלת מידע מרופא או מאחות מוסמכת, בכתב על הטופס שבחוק, בחתימת ידו של הנותן בפני **שני עדים** שאין להם אינטרס בו ושאינם מיופה הכוח (סעיפים **32–33**), ותקפות **חמש שנים** מיום החתימה, עם אפשרות להאריך לתקופות של עד חמש שנים כל אחת; גם ייפוי כוח לפי החוק תקף עד חמש שנים (סעיפים **34**, **39**).
+**בעל כשרות** לעניין החוק הוא מי שמלאו לו **17** שנים, מסוגל להביע את רצונו ולא הוכרז פסול דין (סעיף **3**).
 
-כשאי אפשר לקבוע בבירור את רצון החולה מההנחיות, או שאין מיופה כוח או עדות ברורה של אדם קרוב, מכריעה הוועדה המוסדית (סעיף **35**). זהו מסלול נפרד: מיופה כוח לפי ייפוי כוח מתמשך, אפוטרופוס ממונה ומקבל החלטות זמני אינם מוסמכים לפעול בעניינים שחוק זה חל עליהם (חוק הכשרות, סעיף **32ו(ב)(5)**; חוק החולה הנוטה למות, סעיף **57**). תומך בקבלת החלטות יכול לסייע לאדם להבין ולבטא את רצונו, אבל אינו נותן הנחיות מקדימות בשמו.
+אדם רשאי להביע מראש את רצונו לגבי הטיפול בו אם יהיה חולה הנוטה למות שאינו בעל כשרות — ב**הנחיות רפואיות מקדימות**, ב**ייפוי כוח** או בשילוב ביניהם — מתוך רצון חופשי ועצמאי ושלא מתוך לחץ משפחתי, חברתי או אחר (סעיף **30**).
+
+ההנחיות ניתנות לאחר קבלת מידע מרופא או מאחות מוסמכת, בכתב על הטופס שבחוק, בחתימת ידו של הנותן בפני **שני עדים** שאין להם אינטרס בו ושאינם מיופה הכוח (סעיפים **32–33**), ותקפות **חמש שנים** מיום החתימה, עם אפשרות להאריך לתקופות של עד חמש שנים כל אחת; גם ייפוי כוח לפי החוק תקף עד חמש שנים (סעיפים **34**, **39**).
+
+כשאי אפשר לקבוע בבירור את רצון החולה מההנחיות, או שאין מיופה כוח או עדות ברורה של אדם קרוב, מכריעה הוועדה המוסדית (סעיף **35**).
+
+זהו מסלול נפרד: מיופה כוח לפי ייפוי כוח מתמשך, אפוטרופוס ממונה ומקבל החלטות זמני אינם מוסמכים לפעול בעניינים שחוק זה חל עליהם (חוק הכשרות, סעיף **32ו(ב)(5)**; חוק החולה הנוטה למות, סעיף **57**). תומך בקבלת החלטות יכול לסייע לאדם להבין ולבטא את רצונו, אבל אינו נותן הנחיות מקדימות בשמו.
 
 ### סודיות רפואית וחובת דיווח על פגיעה בחסר ישע
 
 *מקור מחוץ להזארד (not from Hazzard) — חוק זכויות החולה, התשנ״ו–1996, סעיפים 19–20; חוק העונשין, התשל״ז–1977 (נוסח משולב, נבו, 02.07.2026), סעיפים 368א, 368ד.*
 
-מטפל ועובד מוסד רפואי ישמרו בסוד כל מידע על המטופל שהגיע אליהם בעבודתם (סעיף **19(א)**). מותר למסור מידע רפואי לאחר כשהמטופל הסכים, כשחלה על המטפל **חובה על פי דין** למסור אותו, כשהמסירה היא למטפל אחר לצורך טיפול, או כשוועדת האתיקה קבעה שהמסירה חיונית להגנה על בריאות הזולת או הציבור (סעיף **20(א)**) — ורק **במידה הנדרשת** לעניין (סעיף **20(ב)**). אלה המקבילות הישראליות לחריגי הסודיות שבטבלה 26-5.
+מטפל ועובד מוסד רפואי ישמרו בסוד כל מידע על המטופל שהגיע אליהם בעבודתם (סעיף **19(א)**).
 
-**חסר ישע** הוא מי שמחמת גילו, מחלתו, מוגבלותו הגופנית או הנפשית, ליקויו השכלי או כל סיבה אחרת אינו יכול לדאוג לצרכי מחייתו, לבריאותו או לשלומו (סעיף **368א**). רופא, אחות, עובד סוציאלי, פסיכולוג, עוסק במקצוע פרה־רפואי ובעלי מקצוע נוספים, שעקב עבודתם היה להם יסוד סביר לחשוב שנעברה עבירה בחסר ישע בידי **האחראי עליו** (מי שאחראי לצרכיו מכוח דין, החלטה שיפוטית או חוזה, בן משפחה בגיר, או מי שמתגורר עמו דרך קבע ביחסי תלות או מרות), **חייבים לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה**; העובר על כך דינו מאסר **שישה חודשים** (סעיף **368ד(ב)**). הדיווח הוא חובה על פי דין, ולכן גובר על הסודיות (סעיף **20(א)(2)**).
+מותר למסור מידע רפואי לאחר כשהמטופל הסכים, כשחלה על המטפל **חובה על פי דין** למסור אותו, כשהמסירה היא למטפל אחר לצורך טיפול, או כשוועדת האתיקה קבעה שהמסירה חיונית להגנה על בריאות הזולת או הציבור (סעיף **20(א)**) — ורק **במידה הנדרשת** לעניין (סעיף **20(ב)**). אלה המקבילות הישראליות לחריגי הסודיות שבטבלה 26-5.
+
+**חסר ישע** הוא מי שמחמת גילו, מחלתו, מוגבלותו הגופנית או הנפשית, ליקויו השכלי או כל סיבה אחרת אינו יכול לדאוג לצרכי מחייתו, לבריאותו או לשלומו (סעיף **368א**).
+
+רופא, אחות, עובד סוציאלי, פסיכולוג, עוסק במקצוע פרה־רפואי ובעלי מקצוע נוספים, שעקב עבודתם היה להם יסוד סביר לחשוב שנעברה עבירה בחסר ישע בידי **האחראי עליו** (מי שאחראי לצרכיו מכוח דין, החלטה שיפוטית או חוזה, בן משפחה בגיר, או מי שמתגורר עמו דרך קבע ביחסי תלות או מרות), **חייבים לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה**; העובר על כך דינו מאסר **שישה חודשים** (סעיף **368ד(ב)**).
+
+הדיווח הוא חובה על פי דין, ולכן גובר על הסודיות (סעיף **20(א)(2)**).
 
 ### חובת הדיווח הרפואי למרב״ד על כשירות נהיגה (פקודת התעבורה סעיף 12ב וחוזר מנכ״ל 6/2023)
 
@@ -325,22 +372,27 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 #### בסיס חוקי, גבירת החובה על סודיות וחובות הרופא והנהג
 
-לפי **סעיף 12ב לפקודת התעבורה**, כל רופא מטפל המאבחן מחלה באדם ש**מלאו לו 16 שנים** וסבור שבנהיגתו הוא עלול לסכן את עצמו או את זולתו מחמת אותה מחלה, **חייב לדווח** ל**מכון הרפואי לבטיחות בדרכים (מרב״ד)** (״הרופא המוסמך״ לפי סעיף **55א**). החובה קבועה בפקודה מאז תיקוני 1979 ו־1985, הרבה לפני החוזר. חובה חוקית זו **גוברת על חובת הסודיות הרפואית גם ללא הסכמת המטופל** (סעיף **20(א)(2)** לחוק זכויות החולה; חוזר 6/2023 סעיף **4**).
+לפי **סעיף 12ב לפקודת התעבורה**, כל רופא מטפל המאבחן מחלה באדם ש**מלאו לו 16 שנים** וסבור שבנהיגתו הוא עלול לסכן את עצמו או את זולתו מחמת אותה מחלה, **חייב לדווח** ל**מכון הרפואי לבטיחות בדרכים (מרב״ד)** (״הרופא המוסמך״ לפי סעיף **55א**).
 
-חובות הרופא בעת ההחלטה על דיווח (סעיף **7**): (**1**) **להזהיר את הנהג** בדבר הסכנה שבנהיגתו ולהמליץ על **הפסקת נהיגה עד לבדיקה במרב״ד**; (**2**) להזהיר לגבי תופעות לוואי של תרופות הפוגעות בערנות ולגבי מצבים זמניים עד להתייצבות קלינית; (**3**) **לתעד ברשומה הרפואית** את ההסברים והחשש; ו־(**4**) להבהיר לנהג כי חלה עליו **חובה אישית לפי תקנה 13(ב) לתקנות התעבורה** להודיע מיד ב**מכתב רשום לרשות הרישוי** על מחלות לב או מגבלות במערכת העצבים, העצמות, הראייה או השמיעה.
+החובה קבועה בפקודה מאז תיקוני 1979 ו־1985, הרבה לפני החוזר. חובה חוקית זו **גוברת על חובת הסודיות הרפואית גם ללא הסכמת המטופל** (סעיף **20(א)(2)** לחוק זכויות החולה; חוזר 6/2023 סעיף **4**).
 
-**הדיווח עצמו אינו פוסל מיד את רישיון הנהיגה** (סעיפים **5, 7.4–7.5**): המרב״ד עורך הערכה רפואית, פסיכולוגית, פסיכיאטרית או נרקולוגית וממליץ לרשות הרישוי על המשך נהיגה, הגבלות, אביזרי התאמה, שלילה מלאה או חלקית לפי דרגת רישיון, או התליה מיידית בסיכון מיידי. דרגות הרישיון (נספח 12ב): **A** דו־גלגלי, **B** רכב פרטי, **C ו־E** רכב מסחרי ומשא, **D** רכב ציבורי והסעת נוסעים (**C ו־D** הם רישיונות מקצועיים).
+חובות הרופא בעת ההחלטה על דיווח (סעיף **7**):<br><br>(**1**) **להזהיר את הנהג** בדבר הסכנה שבנהיגתו ולהמליץ על **הפסקת נהיגה עד לבדיקה במרב״ד**;<br><br>(**2**) להזהיר לגבי תופעות לוואי של תרופות הפוגעות בערנות ולגבי מצבים זמניים עד להתייצבות קלינית;<br><br>(**3**) **לתעד ברשומה הרפואית** את ההסברים והחשש; ו־(**4**) להבהיר לנהג כי חלה עליו **חובה אישית לפי תקנה 13(ב) לתקנות התעבורה** להודיע מיד ב**מכתב רשום לרשות הרישוי** על מחלות לב או מגבלות במערכת העצבים, העצמות, הראייה או השמיעה.
+
+**הדיווח עצמו אינו פוסל מיד את רישיון הנהיגה** (סעיפים **5, 7.4–7.5**): המרב״ד עורך הערכה רפואית, פסיכולוגית, פסיכיאטרית או נרקולוגית וממליץ לרשות הרישוי על המשך נהיגה, הגבלות, אביזרי התאמה, שלילה מלאה או חלקית לפי דרגת רישיון, או התליה מיידית בסיכון מיידי.
+
+דרגות הרישיון (נספח 12ב): **A** דו־גלגלי, **B** רכב פרטי, **C ו־E** רכב מסחרי ומשא, **D** רכב ציבורי והסעת נוסעים (**C ו־D** הם רישיונות מקצועיים).
 
 #### מצבים כרוניים והתוויות דיווח מול מצבים חדים או זמניים שאינם מחייבים דיווח
 
 חוזר **6/2023** נועד לצמצום דיווחי־יתר ומחייב **שיקול דעת רפואי פרטני** בהתאם לחומרה, פרוגנוזה, מנגנוני פיצוי, עיסוק ודרגת הרישיון (סעיפים **1, 8–11**):
-- **מדווחים רק על מצבים כרוניים או קבועים** שגורמים בפועל לפגיעה תפקודית או קוגניטיבית או לסיכון ממשי ל**אובדן שליטה פתאומי (sudden incapacitation)** כגון עילפון, היפוגליקמיה, סחרחורת, פרכוס או הפרעת קצב חמורה, או שבהם נדרשת הערכה במרב״ד להתאמת הנהיגה או לאביזרים (סעיפים **8, 11**). **עצם האבחנה בשלב התחלתי ללא הגבלה תפקודית אינה התוויה לדיווח** (למשל טרשת נפוצה או מחלת ניוון שרירים בתחילתן עם תפקוד שמור, סעיף **11**), וקביעות המצב לבדה, בלי פגיעה בנהיגה, אינה מספיקה.
-- **אין לדווח על מצבים חדים או זמניים** (סעיף **9**) — אלא להזהיר להימנע מנהיגה עד להתייצבות ולתעד במכתב הסיכום. דוגמאות שאינן מצריכות דיווח: (**1**) תחילת נטילת תרופה עם ישנוניות חולפת עד הסתגלות (כגון תחילת טיפול בפרגבלין); (**2**) הפרעת קצב שאינה חמורה עם השפעה קצרת־טווח עד טיפול דפיניטיבי והחלמה; (**3**) אירוע לבבי עם פרוגנוזה טובה וחזרה מהירה לתפקוד בסיסי; ו־(**4**) **עילפון ואזו־וגאלי טיפוסי בבעלי רישיון רכב פרטי (דרגה B) בלבד**. אירוע חד שהותיר מגבלה קבועה (למשל אי־ספיקת לב **NYHA III–IV**) מצדיק לשקול דיווח.
+- **מדווחים רק על מצבים כרוניים או קבועים** שגורמים בפועל לפגיעה תפקודית או קוגניטיבית או לסיכון ממשי ל**אובדן שליטה פתאומי (sudden incapacitation)** כגון עילפון, היפוגליקמיה, סחרחורת, פרכוס או הפרעת קצב חמורה, או שבהם נדרשת הערכה במרב״ד להתאמת הנהיגה או לאביזרים (סעיפים **8, 11**).
+- **עצם האבחנה בשלב התחלתי ללא הגבלה תפקודית אינה התוויה לדיווח** (למשל טרשת נפוצה או מחלת ניוון שרירים בתחילתן עם תפקוד שמור, סעיף **11**), וקביעות המצב לבדה, בלי פגיעה בנהיגה, אינה מספיקה.
+- **אין לדווח על מצבים חדים או זמניים** (סעיף **9**) — אלא להזהיר להימנע מנהיגה עד להתייצבות ולתעד במכתב הסיכום. דוגמאות שאינן מצריכות דיווח:<br><br>(**1**) תחילת נטילת תרופה עם ישנוניות חולפת עד הסתגלות (כגון תחילת טיפול בפרגבלין);<br><br>(**2**) הפרעת קצב שאינה חמורה עם השפעה קצרת־טווח עד טיפול דפיניטיבי והחלמה;<br><br>(**3**) אירוע לבבי עם פרוגנוזה טובה וחזרה מהירה לתפקוד בסיסי; ו־(**4**) **עילפון ואזו־וגאלי טיפוסי בבעלי רישיון רכב פרטי (דרגה B) בלבד**. אירוע חד שהותיר מגבלה קבועה (למשל אי־ספיקת לב **NYHA III–IV**) מצדיק לשקול דיווח.
 
 **מצבים שכיחים המחייבים דיווח (טופס הדיווח המעודכן, שהחליף את נספח א׳ המקורי ב־24.8.2023):**
-- **עצבים ושריר־שלד:** **דמנציה**, ו**ליקוי קוגניטיבי עם פגיעה משמעותית בשיפוט, בהתנהגות או בהתמצאות** (במיוחד בנהגי רכב מסחרי ומשאיות); **אפילפסיה או פרכוס** (**חובה לפרט תאריך פרכוס אחרון, אטיולוגיה משוערת וטיפול נוכחי**); סחרחורות, חוסר שיווי משקל או אובדן הכרה; פגיעה מוחית, ספינלית או פריפרית **הגורמת להפרעה תפקודית משמעותית** על רקע חולשה, הפרעה בקואורדינציה או בתכנון התנועה, האטה ניכרת בתגובה או תנועות בלתי רצוניות (שבץ, שיתוק או חולשה קבועים בגפה עליונה או תחתונה, ימנית או שמאלית); גידול מוחי, ניתוח ראש או חבלת ראש קשה, פגיעת חוט שדרה; מחלות מתקדמות (טרשת נפוצה מתקדמת, מחלת פרקינסון מתקדמת או מלווה בירידה קוגניטיבית, מחלה נוירודגנרטיבית מתקדמת, ונוירופתיה או מיופתיה קשה הפוגעת בנהיגה; נספח א׳ המקורי, שבוטל, מנה גם הנטינגטון, ALS, SMA, CIDP או GBS קשה, נגלקט, ליקוי בתחושה או בפרופריוצפסיה וצניחת כף רגל ימין [Rt. Foot drop]); וליקויים אורתופדיים (קטיעה, קישיון או אובדן טווח תנועה, הגבלה משמעותית בתנועות הראש, הצוואר, הגפיים או כפות הידיים).
-- **נשימה ושינה:** **אי־ספיקה נשימתית המצריכה שימוש בחמצן בזמן נהיגה** (להבדיל מחמצן לילי בלבד, שבו מבררים את המצב בזמן נהיגה); ישנוניות יתר יומית שאינה מאוזנת בטיפול; ישנוניות יומית על רקע דום נשימה בשינה בינוני או קשה; **דום נשימה בשינה חמור (AHI מעל 30)** כשהוא אינו מאוזן בטיפול (כגון CPAP), מלווה בישנוניות יומית או שמומחה שינה העריך סיכון בנהיגה; נרקולפסיה.
-- **לבבי, מטבולי, ראייה ונפשי:** הפרעת קצב חמורה לא מאוזנת; אי־ספיקת לב מתקדמת (**NYHA III–IV**, בציון LVEF ו־NYHA) או מחלת לב חמורה; **היפוגליקמיה סימפטומטית ללא מודעות לסימניה**; מחלה סרטנית הפוגעת בשיפוט או בתפקוד הכללי; פגיעה בחדות או בשדה הראייה שאינה ניתנת לתיקון; הפרעה נפשית אקטיבית הפוגעת בשיפוט או אירוע פסיכוטי חד, דיכאון מז׳ורי או ניסיון אובדני, נטילת חומרים פסיכואקטיביים ללא צורך רפואי או שימוש לרעה בתרופות, שתייה מופרזת של אלכוהול המסכנת נהיגה, או שימוש לרעה בסמים (נספח א׳ המקורי החריג קנאביס רפואי בנהג פרטי; הטופס המעודכן אינו מזכיר זאת).
+- **עצבים ושריר־שלד:** **דמנציה**, ו**ליקוי קוגניטיבי עם פגיעה משמעותית בשיפוט, בהתנהגות או בהתמצאות** (במיוחד בנהגי רכב מסחרי ומשאיות);<br><br>**אפילפסיה או פרכוס** (**חובה לפרט תאריך פרכוס אחרון, אטיולוגיה משוערת וטיפול נוכחי**);<br><br>סחרחורות, חוסר שיווי משקל או אובדן הכרה;<br><br>פגיעה מוחית, ספינלית או פריפרית **הגורמת להפרעה תפקודית משמעותית** על רקע חולשה, הפרעה בקואורדינציה או בתכנון התנועה, האטה ניכרת בתגובה או תנועות בלתי רצוניות (שבץ, שיתוק או חולשה קבועים בגפה עליונה או תחתונה, ימנית או שמאלית);<br><br>גידול מוחי, ניתוח ראש או חבלת ראש קשה, פגיעת חוט שדרה;<br><br>מחלות מתקדמות (טרשת נפוצה מתקדמת, מחלת פרקינסון מתקדמת או מלווה בירידה קוגניטיבית, מחלה נוירודגנרטיבית מתקדמת, ונוירופתיה או מיופתיה קשה הפוגעת בנהיגה;<br><br>נספח א׳ המקורי, שבוטל, מנה גם הנטינגטון, ALS, SMA, CIDP או GBS קשה, נגלקט, ליקוי בתחושה או בפרופריוצפסיה וצניחת כף רגל ימין [Rt. Foot drop]);<br><br>וליקויים אורתופדיים (קטיעה, קישיון או אובדן טווח תנועה, הגבלה משמעותית בתנועות הראש, הצוואר, הגפיים או כפות הידיים).
+- **נשימה ושינה:** **אי־ספיקה נשימתית המצריכה שימוש בחמצן בזמן נהיגה** (להבדיל מחמצן לילי בלבד, שבו מבררים את המצב בזמן נהיגה);<br><br>ישנוניות יתר יומית שאינה מאוזנת בטיפול;<br><br>ישנוניות יומית על רקע דום נשימה בשינה בינוני או קשה;<br><br>**דום נשימה בשינה חמור (AHI מעל 30)** כשהוא אינו מאוזן בטיפול (כגון CPAP), מלווה בישנוניות יומית או שמומחה שינה העריך סיכון בנהיגה;<br><br>נרקולפסיה.
+- **לבבי, מטבולי, ראייה ונפשי:** הפרעת קצב חמורה לא מאוזנת;<br><br>אי־ספיקת לב מתקדמת (**NYHA III–IV**, בציון LVEF ו־NYHA) או מחלת לב חמורה;<br><br>**היפוגליקמיה סימפטומטית ללא מודעות לסימניה**;<br><br>מחלה סרטנית הפוגעת בשיפוט או בתפקוד הכללי;<br><br>פגיעה בחדות או בשדה הראייה שאינה ניתנת לתיקון;<br><br>הפרעה נפשית אקטיבית הפוגעת בשיפוט או אירוע פסיכוטי חד, דיכאון מז׳ורי או ניסיון אובדני,<br><br>נטילת חומרים פסיכואקטיביים ללא צורך רפואי או שימוש לרעה בתרופות,<br><br>שתייה מופרזת של אלכוהול המסכנת נהיגה, או שימוש לרעה בסמים (נספח א׳ המקורי החריג קנאביס רפואי בנהג פרטי; הטופס המעודכן אינו מזכיר זאת).
 
 #### אופן הגשת הדיווח וחידוש רישיון בגיל המבוגר
 
@@ -352,7 +404,9 @@ Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medi
 
 <span data-practice-ids="mcq-892e75ca458f60b67b249129" data-reader-metadata="exam"></span>
 
-בנהג משאית עם דמנציה, התנהגות פרונטלית ופגיעה בשיפוט, ציון MMSE מספק רק חלק מהתמונה. הסיכון נובע מכך שהנהג ממשיך לנהוג ואינו מזהה את השפעת המחלה על יכולתו להגיב בבטחה. סעיף 12ב(א) חל על הרופא המטפל כאשר הוא מאבחן מחלה באדם שמלאו לו 16 שנים וסבור שהיא עלולה לסכן אותו או אחרים בנהיגה. הכתובת היא המרב״ד. הדיווח המתחייב בדין אינו מותנה בהסכמת המטופל. מסבירים מדוע להפסיק לנהוג עד לבדיקה, ומתעדים את החשש וההסבר. הדיווח כשלעצמו אינו פוסל מיד את הרישיון. ההמלצה הרפואית עוברת לרשות הרישוי, שמקבלת את ההחלטה.
+בנהג משאית עם דמנציה, התנהגות פרונטלית ופגיעה בשיפוט, ציון MMSE מספק רק חלק מהתמונה. הסיכון נובע מכך שהנהג ממשיך לנהוג ואינו מזהה את השפעת המחלה על יכולתו להגיב בבטחה. סעיף 12ב(א) חל על הרופא המטפל כאשר הוא מאבחן מחלה באדם שמלאו לו 16 שנים וסבור שהיא עלולה לסכן אותו או אחרים בנהיגה.
+
+הכתובת היא המרב״ד. הדיווח המתחייב בדין אינו מותנה בהסכמת המטופל. מסבירים מדוע להפסיק לנהוג עד לבדיקה, ומתעדים את החשש וההסבר. הדיווח כשלעצמו אינו פוסל מיד את הרישיון. ההמלצה הרפואית עוברת לרשות הרישוי, שמקבלת את ההחלטה.
 
 חובת הדיווח קבועה בפקודת התעבורה, והחוזר המעודכן מ־17.07.2023 החליף את חוזרי 35/2009, 61/1998 ו־37/1994. החוזר פורסם אחרי מועד הבחינה של יוני 2023, ולכן התשובה לשאלה ההיא נשענת על הפקודה עצמה. [סעיף 12ב(א) לפקודת התעבורה מובא בעמ׳ 1 לחוזר 6/2023, וראו סעיפים 4–7 לחוזר](https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf) · [חוק זכויות החולה, סעיף 20(א)(2)](https://main.knesset.gov.il/apps/legislation/main/laws/2000634).
 

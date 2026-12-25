@@ -2,7 +2,9 @@
 
 # Models of Hospital and Outpatient Care
 
-Older adults rarely experience illness as an isolated single-organ event: diminished physiologic reserve, multimorbidity, polypharmacy, cognitive vulnerability, and fragile social supports mean that technically correct disease treatment can still leave a patient delirious, deconditioned, or unable to return home. Geriatric models of care organize interdisciplinary teams around preserving physical function, preventing iatrogenic harm, and keeping vulnerable older adults safely in the least restrictive care setting across hospital, perioperative, community, and home environments (<a href="?chapter=14#p191">p191</a>–<a href="?chapter=14#p192">p192</a>).
+Older adults rarely experience illness as an isolated single-organ event: diminished physiologic reserve, multimorbidity, polypharmacy, cognitive vulnerability, and fragile social supports mean that technically correct disease treatment can still leave a patient delirious, deconditioned, or unable to return home.
+
+Geriatric models of care organize interdisciplinary teams around preserving physical function, preventing iatrogenic harm, and keeping vulnerable older adults safely in the least restrictive care setting across hospital, perioperative, community, and home environments (<a href="?chapter=14#p191">p191</a>–<a href="?chapter=14#p192">p192</a>).
 
 ## Framework for geriatric care models
 
@@ -143,10 +145,10 @@ Three perioperative models target surgical older adults at complementary clinica
 **Algorithm — selecting a hospital-based geriatric care model (p. 194, 197–200)**
 
 ```flow
-Identify hospitalized older adults at risk for functional decline, delirium, or surgical complications (p. 194, 198, 200)
-Patient undergoing urgent hip fracture or high-risk elective surgery (p. 200)?
-yes: Use AGS CoCare: Ortho for hip fracture co-management, Duke POSH for elective preoperative optimization, and ACS GSV standards hospital-wide (p. 200)
-no: Use an ACE unit (or MACE, ACE Consult, or ACE Tracker across general wards) for medical deconditioning, HELP for delirium prevention at age 70 or older, NICHE for unit nursing, or inpatient STRIDE for walking within 24 hours (p. 194, 197–200)
+Find hospitalized older adults at risk of functional decline, delirium or surgical complications
+Does the patient need an urgent hip fracture operation or a high-risk planned operation?
+yes: For a hip fracture, use AGS CoCare: Ortho. Before a planned operation, use Duke POSH. The ACS GSV standards are for the whole hospital
+no: For deconditioning, use an ACE unit, or MACE, ACE Consult or the ACE Tracker on general wards. To prevent delirium from age 70, use HELP. For the nurses of the unit, use NICHE. To walk within 24 hours, use inpatient STRIDE
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Landefeld et al. 1995; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Grigoryan et al. 2014; McDonald et al. 2018.</p>
@@ -232,10 +234,10 @@ By contrast, Guided Care embeds one specialized nurse inside primary care practi
 **Algorithm — matching a community or home-based geriatric model (p. 200–203)**
 
 ```flow
-Assess mobility, primary care continuity, and home-support needs in community-dwelling older adults (p. 200–203)
-Patient keeps established office primary care physician (p. 200–203)?
-yes: Choose GRACE (NP and social worker home comprehensive geriatric assessment with 12 protocols), CAPABLE (OT, RN, and handyman for daily goals), UCLA ADC (dementia co-management), or STEADI for fall prevention (p. 200–203)
-no: Choose integrated day-center care (PACE) for nursing-home-eligible adults aged 55 or older, or HBPC and Independence at Home for frail homebound longitudinal care (p. 201–203)
+In an older adult in the community, look at mobility, at who gives primary care, and at the support needed at home
+Does the patient keep a primary care physician in an office?
+yes: Choose GRACE (a nurse practitioner and a social worker assess at home, with 12 protocols), CAPABLE (occupational therapist, nurse and handyman, for daily goals) or UCLA ADC (shared care in dementia). For preventing falls, choose STEADI
+no: Choose PACE, with its day center, for adults of 55 or older who qualify for a nursing home. For frail homebound patients, choose HBPC or Independence at Home
 ```
 
 ### Home-Based Primary Care and Independence at Home
@@ -315,11 +317,11 @@ Successful dissemination aligns spread with organizational mission. It engages e
 **Workflow — launching, sustaining, and disseminating a geriatric care model (p. 203–205)**
 
 ```flow
-Define local care gap with a patient story and measure baseline performance -> obtain executive buy-in with business and communication plans (p. 203–204)
-Convert planning team to an advisory committee including a patient -> align yearly staff goals, track variable costs, and benchmark across sites (p. 204)
-Post-launch outcomes fall short of benchmark (p. 204)?
-yes: Audit measure reliability, stakeholder communication, staff training, and model fidelity before abandoning the model (p. 204)
-no: Disseminate to early adopters with explicit eligibility and outcomes using Project ECHO case-based learning and web tracking (p. 204–205)
+Show the gap in care with a patient's story, and measure where you start -> Win over the leaders with a business plan and a communication plan
+Turn the planning team into an advisory committee, with a patient in it -> Set yearly goals for the staff, follow the variable costs, and compare with other sites
+Are the results below the target after the start?
+yes: Before you give up the model, check the measures, the talk between the people involved, the training, and whether the model is followed
+no: Spread it to those who want it early. State who qualifies and what the results are, and use Project ECHO for learning from cases
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=14#p203">Hazzard p. 203–205</a>.</p>
@@ -337,18 +339,18 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 | 7 | Key components of successful geriatric models (Table 14-1): safely at home, prevent disability, quality of life, patient goals, safety, family caregivers, psychosocial needs | — |
 | 4Ms | Age-Friendly Health Systems: What Matters, Medication, Mentation, Mobility | — |
 | 4 components | Acute Care for Elders (ACE): prepared environment, patient-centered nursing, medical care review, interdisciplinary rounds with transition planning | — |
-| ≥70 years + ≥1 risk factor | Hospital Elder Life Program (HELP) eligibility for delirium prevention | — |
+| Age 70 or older, with at least 1 risk factor | Eligibility for delirium prevention in the Hospital Elder Life Program (HELP). | — |
 | 6 protocols | HELP: cognitive impairment, sleep deprivation, immobility, visual impairment, hearing impairment, dehydration | — |
 | 40% | HELP: 40% lower odds of incident delirium (15.0% → 9.9%, OR 0.60) in the Delirium Prevention Trial; severity and recurrence not lower | — |
 | Nearly 500 | Hospitals designated in Nurses Improving Care for Health System Elders (NICHE) | — |
 | Within 24 hours | Inpatient STRIDE supervised walking: gait and balance assessment after admission | — |
 | ≥65 years; 12 protocols | Geriatric Resources for Assessment and Care of Elders (GRACE): low-income patients who keep their own primary care physician | — |
-| 85% within 30 days; 5.3 | GRACE: team meeting after enrolment; mean protocols activated per patient | — |
+| 85% within 30 days, and 5.3 | Share of patients whose GRACE team met that soon after enrollment, and the mean number of protocols activated per patient. | — |
 | ≥55 years; about 50% | Program of All-Inclusive Care for the Elderly (PACE): nursing-home eligible yet living at home; share with dementia | — |
 | 24–72 hours | Independence at Home: first home visit after hospital discharge | — |
 | 17% | Lower total costs over a mean of 2 years in a case-control study of home-based primary care | — |
-| ≥1 call every 4 months | University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care: minimum contact | — |
-| ≥65 years | Gerofit group exercise; must function independently in a group | — |
+| At least a call every 4 months | Minimum contact in the University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care program. | — |
+| Age 65 or older | Gerofit group exercise, for people able to function independently in a group. | — |
 | 3 / 6 / 4 | Steps to launch a model / practices to sustain it / Project ECHO dissemination components | — |
 
 <p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
@@ -360,20 +362,26 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 
 ### Framework for geriatric care models
 
-- **Social drivers of health (SDOH) and preventable readmissions:** SDOH account for an estimated **30%–55%** of health outcomes—often matching or exceeding medical care and lifestyle. Food insecurity and unstable housing reduce medication adherence, and higher SDOH burden increases postoperative complications and mortality. Up to **25%** of hospital readmissions are preventable through interprofessional communication, standardized discharge workflows, caregiver education, accurate medication reconciliation, prompt primary-care follow-up, and SDOH-informed planning (economic stability, transportation, health literacy, language, and community infrastructure).
+- **Social drivers of health (SDOH) and preventable readmissions:** SDOH account for an estimated **30%–55%** of health outcomes—often matching or exceeding medical care and lifestyle. Food insecurity and unstable housing reduce medication adherence, and higher SDOH burden increases postoperative complications and mortality.
+- Up to **25%** of hospital readmissions are preventable through interprofessional communication, standardized discharge workflows, caregiver education, accurate medication reconciliation, prompt primary-care follow-up, and SDOH-informed planning (economic stability, transportation, health literacy, language, and community infrastructure).
 - **Broad care-partner engagement:** Define "family" broadly as anyone providing emotional, physical, or financial support, and minimize hospital barriers to caregiver participation throughout admission and discharge.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 69–70</p>
 
 ### Hospital-based models
 
-- **Hazards of hospitalization and functional decline:** Over **50%** of older adults experience at least one hospital complication. At least **30%** develop a new ADL disability during hospitalization (accounting for roughly **half** of all new late-life disabilities), **35%** of inpatients aged ≥70 leave with ADL decline from baseline, and **fewer than half** recover prehospital function at 1 year. In adults aged >60, **10 days of bed rest** causes muscle loss comparable to a **decade** of normal aging. Document baseline ADLs and IADLs on admission, remove unnecessary tethers and activity restrictions early, and pair early mobilization (especially resistance training) with nutritional support and vitamin D when indicated.
-- **Admission review and sensory aids:** Use admission to reconcile prescription and OTC drugs, check vaccination status (pneumococcal, COVID-19, influenza, zoster), update advance directives/surrogates, screen for **elder abuse** (estimated prevalence nearly **10%**, higher in dementia), and screen for alcohol use. Have family bring eyeglasses, hearing aids, and mobility aids promptly—visual deficits impair balance more severely in older adults, and sensory deprivation drives delirium, falls, medication errors, and readmission.
+- **Hazards of hospitalization and functional decline:** Over **50%** of older adults experience at least one hospital complication.
+- At least **30%** develop a new ADL disability during hospitalization (accounting for roughly **half** of all new late-life disabilities), **35%** of inpatients aged ≥70 leave with ADL decline from baseline, and **fewer than half** recover prehospital function at 1 year.
+- In adults aged >60, **10 days of bed rest** causes muscle loss comparable to a **decade** of normal aging. Document baseline ADLs and IADLs on admission, remove unnecessary tethers and activity restrictions early, and pair early mobilization (especially resistance training) with nutritional support and vitamin D when indicated.
+- **Admission review and sensory aids:** Use admission to reconcile prescription and OTC drugs, check vaccination status (pneumococcal, COVID-19, influenza, zoster), update advance directives/surrogates, screen for **elder abuse** (estimated prevalence nearly **10%**, higher in dementia), and screen for alcohol use.
+- Have family bring eyeglasses, hearing aids, and mobility aids promptly—visual deficits impair balance more severely in older adults, and sensory deprivation drives delirium, falls, medication errors, and readmission.
 - **Perioperative risk stratification and optimization:**
   - *Goals and surgical calculators:* Assess capacity and goals of care (including palliative alternatives) even before emergent surgery. Use validated risk tools (**RCRI**, **ACS NSQIP Surgical Risk Calculator**—which estimates geriatric outcomes such as postoperative delirium, functional decline, and new mobility aids—and **MICA**). Functional capacity **<4 METs** (e.g., via **DASI**) identifies higher perioperative cardiac risk.
   - *Cardiovascular drugs and stent delays:* Continue chronic **β-blockers** and **statins** perioperatively, but **do not** start prophylactic β-blockers immediately preoperatively (higher stroke/mortality risk; starting well in advance may be reasonable if RCRI ≥3 or intermediate/high perioperative cardiac ischemia risk). <br><br>Continue **DAPT** at least **4–6 weeks** post-stent when thrombosis risk peaks; delay elective noncardiac surgery **14 days** after balloon angioplasty, **30 days** after bare-metal stents, and **12 months** after drug-eluting stents for ACS (may consider **6 months** for chronic coronary disease). Continue aspirin for prior PCI; POISE-2 showed no overall benefit from routine perioperative aspirin use without stent history.
-  - *Pulmonary risk and transfusion thresholds:* Adults aged **>80** have **5×** higher odds of postoperative pulmonary complications (PPCs); preoperative **SpO₂ <95%** doubles PPC risk and **<90%** increases it **10-fold**. Prefer regional anesthesia when possible; use incentive spirometry, deep breathing, head-of-bed elevation, oral hygiene, opioid reduction, and aerobic/inspiratory muscle training in COPD or asthma. Per 2023 AABB guidelines (and the FOCUS trial), transfuse at **Hb <7 g/dL** generally, **<7.5 g/dL** for cardiac surgery, and **<8 g/dL** for orthopedic surgery or preexisting cardiovascular disease.
-- **Delirium and inpatient fall prevention:** Delirium affects **8%–30%** of hospitalized older adults, and **30%–40%** of cases are preventable; enlist family or visitors for reorientation and cognitive stimulation. Up to **2%** of hospitalized adults fall during a stay (up to **10%** with serious injury), and only about **20%** of hospital falls are preventable. **Alarms and physical restraints do not reduce falls**—staff education does—and overly restrictive fall precautions cause harm by blocking safe mobility.
+  - *Pulmonary risk and transfusion thresholds:* Adults aged **>80** have **5×** higher odds of postoperative pulmonary complications (PPCs); preoperative **SpO₂ <95%** doubles PPC risk and **<90%** increases it **10-fold**.
+  - Prefer regional anesthesia when possible; use incentive spirometry, deep breathing, head-of-bed elevation, oral hygiene, opioid reduction, and aerobic/inspiratory muscle training in COPD or asthma. Per 2023 AABB guidelines (and the FOCUS trial), transfuse at **Hb <7 g/dL** generally, **<7.5 g/dL** for cardiac surgery, and **<8 g/dL** for orthopedic surgery or preexisting cardiovascular disease.
+- **Delirium and inpatient fall prevention:** Delirium affects **8%–30%** of hospitalized older adults, and **30%–40%** of cases are preventable; enlist family or visitors for reorientation and cognitive stimulation.
+- Up to **2%** of hospitalized adults fall during a stay (up to **10%** with serious injury), and only about **20%** of hospital falls are preventable. **Alarms and physical restraints do not reduce falls**—staff education does—and overly restrictive fall precautions cause harm by blocking safe mobility.
 - **Venous thromboembolism (VTE) prophylaxis:** Over half of hospitalized adults are at risk for VTE. Assess every admission balancing thrombosis against bleeding risk; **LMWH** prevents DVT more effectively than UFH in hospitalized patients. Mechanical prophylaxis is an alternative or adjunct when bleeding risk is high, though it may limit mobility and raise fall and skin-injury risk.
 
 **Risk factors for venous thromboembolism**
@@ -416,7 +424,9 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 - **Skin care, aspiration, and infection prevention:**
   - *Pressure injuries:* In darker-pigmented skin, pair **palpation with visualization** rather than relying on visual inspection alone. Reposition immobile patients in bed **every 2 to 3 hours**, and cushion bony prominences with pressure-reducing surfaces.
   - *Aspiration:* Seat patients upright in a chair for meals, monitor for cough or frequent throat-clearing, encourage mobility, avoid psychoactive drugs and unnecessary acid-blockers, maintain oral hygiene, and remove nasogastric tubes promptly.
-  - *Healthcare-associated infections:* Roughly **1 in 31** hospitalized patients contracts an iatrogenic infection on any given day, disproportionately affecting older adults, who often lack fever or leukocytosis (watch for subtle alertness, mood, or behavior changes). Alcohol hand rubs do not reliably kill ***C. difficile*** spores—use **soap and water**; a 2017 Cochrane review found moderate-certainty evidence that **probiotics** help prevent *C. difficile* infection. Because **65%** of patients hospitalized with severe pneumococcal disease had been hospitalized within the prior 3–5 years without vaccination, vaccinate high-risk older adults (pneumococcal, RSV for age ≥60, influenza, COVID-19) before discharge.
+  - *Healthcare-associated infections:* Roughly **1 in 31** hospitalized patients contracts an iatrogenic infection on any given day, disproportionately affecting older adults, who often lack fever or leukocytosis (watch for subtle alertness, mood, or behavior changes).
+  - Alcohol hand rubs do not reliably kill ***C. difficile*** spores—use **soap and water**; a 2017 Cochrane review found moderate-certainty evidence that **probiotics** help prevent *C. difficile* infection.
+  - Because **65%** of patients hospitalized with severe pneumococcal disease had been hospitalized within the prior 3–5 years without vaccination, vaccinate high-risk older adults (pneumococcal, RSV for age ≥60, influenza, COVID-19) before discharge.
 
 **Types of isolation precautions**
 
@@ -428,7 +438,8 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 
 - **Preventing and treating inpatient alcohol withdrawal:** Reported prevalence of alcohol-related problems in older adults spans **2%–22%** depending on definition, and at least one-third of hospitalized older adults exhibit high-risk drinking. Screen with **AUDIT/AUDIT-C** (or AUDIT-PC), evaluate withdrawal risk with **PAWSS**, and quantify severity with **CIWA-Ar**. <br><br>For **mild withdrawal (CIWA-Ar <10)** at low risk of severe withdrawal, **carbamazepine** or **gabapentin** with supportive care is appropriate. <br><br>For **moderate withdrawal (CIWA-Ar 10–18)**, **symptom-triggered benzodiazepines** (often longer-acting agents for a smoother course) are preferred over fixed schedules; monitor **every 1–4 hours** during the first 24 hours, spacing out once CIWA-Ar remains **<10 for 24 hours**.
   - *Risk factors for moderate-to-severe alcohol withdrawal:* History of delirium tremens or severe alcohol withdrawal; age >30; concurrent illness; heavy, sustained drinking (**>60 g ethanol, >1 pint liquor, or >96 oz beer/day**); withdrawal symptoms presenting **>2 days** since last drink; and history of seizures.
-- **Inpatient nutrition and taste/smell-impairing drugs:** History and physical exam identify most malnourished patients (serum albumin is heavily confounded by inflammation). Avoid restrictive diets and drugs impairing taste/smell, offer between-meal supplements, and avoid **megestrol acetate** (Beers Criteria: minimal weight gain, thrombosis, adrenal insufficiency, mortality risk) and **dronabinol/medical marijuana** (psychoactive AEs). **Mirtazapine** has mixed weight-gain evidence when co-treating depression (one Alzheimer cohort gained 1.9 kg / 3.9% over 3 months).
+- **Inpatient nutrition and taste/smell-impairing drugs:** History and physical exam identify most malnourished patients (serum albumin is heavily confounded by inflammation). Avoid restrictive diets and drugs impairing taste/smell, offer between-meal supplements, and avoid **megestrol acetate** (Beers Criteria: minimal weight gain, thrombosis, adrenal insufficiency, mortality risk) and **dronabinol/medical marijuana** (psychoactive AEs).
+- **Mirtazapine** has mixed weight-gain evidence when co-treating depression (one Alzheimer cohort gained 1.9 kg / 3.9% over 3 months).
 
 **Medicines impairing taste and smell**
 
@@ -455,7 +466,8 @@ no: Disseminate to early adopters with explicit eligibility and outcomes using P
 חוק ביטוח בריאות ממלכתי <span class="study-source-link">(1994)</span> מסדיר את מערכי האשפוז הגריאטרי, השיקום, המרפאות וטיפולי הבית בישראל באמצעות חלוקת אחריות מוגדרת בין ארבע קופות החולים לבין משרד הבריאות:
 - **ייעוץ גריאטרי בקהילה והערכה גריאטרית כוללנית (CGA):** הן ייעוץ רפואי גריאטרי והן הערכה גריאטרית כוללנית רב־מקצועית (CGA) כלולים בסל הבריאות באחריות קופות החולים וניתנים בהפניית רופא המשפחה, כאשר הקופות מפעילות גם ייעוץ גריאטרי מרחוק <span class="study-source-link">(מדריך קליני של משרד הבריאות לייעוץ רפואי גריאטרי, דצמבר 2023)</span>.
 - **טיפול רפואי בבית, אשפוז בית ושיקום גריאטרי:** מכוח התוספת השנייה לחוק ביטוח בריאות ממלכתי וחוזר מינהל רפואה <span class="study-source-link">(04/2009 — אמות מידה למתן טיפול שיקומי לקשישים)</span>, קופות החולים אחראיות לשיקום גריאטרי תפקודי במחלקות גריאטריה שיקומית מורשות, באשפוז יום שיקומי בקהילה, במכונים ייעודיים וביחידות המשך טיפול רב־מקצועיות בהובלת רופא המספקות הן טיפול בית והן אשפוז בית.
-- **סיווג מחלקות האשפוז הגריאטרי והממשק בין קופות החולים למשרד הבריאות:** נהלי האגף לגריאטריה וחוזרי משרד הבריאות <span class="study-source-link">(נהלים 0.2.1, 0.4.4 ו־3.4.2; חוזר מינהל רפואה 04/2010; חוזר מנכ״ל 08/2018)</span> מבחינים בין **מחלקות אשפוז גריאטרי פעיל באחריות קופות החולים** — תת־אקוטית, שיקומית, הנשמה ממושכת וסיעוד מורכב (למטופלים סיעודיים קבועים עם צרכים רפואיים מורכבים כגון פצעי לחץ בדרגה 3–4, טיפול תוך־ורידי ממושך, פיום קנה או BiPAP, דיאליזה כרונית או טיפול אונקולוגי ופליאטיבי פעיל). מחלקות הסיעוד המורכב מאוישות בנוכחות רופא בית 24 שעות ביממה ובכוננות מומחה בגריאטריה 24 שעות ביממה, להבדיל מ**אשפוז סיעודי כרוני במבחן הכנסה** (״קוד״) באחריות משרד הבריאות לפי התוספת השלישית למטופלים סיעודיים ותשושי נפש; הרצף הטיפולי בין המוסדות הסיעודיים לקופות החולים נשמר באמצעות מרפאות מתאמות של הקופות עם הסלמה לגריאטר המחוז בלשכת הבריאות.
+- **סיווג מחלקות האשפוז הגריאטרי והממשק בין קופות החולים למשרד הבריאות:** נהלי האגף לגריאטריה וחוזרי משרד הבריאות <span class="study-source-link">(נהלים 0.2.1, 0.4.4 ו־3.4.2; חוזר מינהל רפואה 04/2010; חוזר מנכ״ל 08/2018)</span> מבחינים בין **מחלקות אשפוז גריאטרי פעיל באחריות קופות החולים** — תת־אקוטית, שיקומית, הנשמה ממושכת וסיעוד מורכב (למטופלים סיעודיים קבועים עם צרכים רפואיים מורכבים כגון פצעי לחץ בדרגה 3–4, טיפול תוך־ורידי ממושך, פיום קנה או BiPAP, דיאליזה כרונית או טיפול אונקולוגי ופליאטיבי פעיל).
+- מחלקות הסיעוד המורכב מאוישות בנוכחות רופא בית 24 שעות ביממה ובכוננות מומחה בגריאטריה 24 שעות ביממה, להבדיל מ**אשפוז סיעודי כרוני במבחן הכנסה** (״קוד״) באחריות משרד הבריאות לפי התוספת השלישית למטופלים סיעודיים ותשושי נפש; הרצף הטיפולי בין המוסדות הסיעודיים לקופות החולים נשמר באמצעות מרפאות מתאמות של הקופות עם הסלמה לגריאטר המחוז בלשכת הבריאות.
 
 ## Test yourself
 
