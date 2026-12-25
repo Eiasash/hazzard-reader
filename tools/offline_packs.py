@@ -1,11 +1,18 @@
-"""Build the transport packs and their index from the reader's canonical offline paths."""
+"""Build the transport packs and their index from the reader's canonical offline paths.
+
+The PC that makes a release builds them. offline-packs/ is not in the repository: ext_write.py sends the packs to a
+GitHub release before it pushes the branch, and the Pages run reads them from there (read_pack)."""
 from collections import defaultdict
 import gzip
 import hashlib
+import http.client
 import io
 import json
+import os
 import struct
 import tempfile
+import time
+import urllib.request
 from pathlib import Path
 import re
 
@@ -110,6 +117,31 @@ def remove_replaced(root, previous_packs, packs):
     for stale in directory.glob('*.bin'):
         if './offline-packs/' + stale.name not in current and re.fullmatch(r'[\w-]+\.[0-9a-f]{64}\.bin', stale.name):
             stale.unlink()
+
+
+def release_tag(version):
+    """The GitHub release that holds a version's packs, one for every ten versions: packs-v1000 holds v1000 to v1009.
+    A version lists about 40 packs and changes 10 to 30 of them, far below the 1,000 files GitHub allows in a release."""
+    return f'packs-v{int(version[1:]) // 10 * 10}'
+
+
+def read_pack(root, pack, version):
+    """A listed pack for the Pages run: the checkout's own file when the commit holds it, otherwise from the GitHub release.
+    The caller checks size and SHA-256. A pack that cannot be had raises, and the version that is live stays live."""
+    name = pack['url'].rsplit('/', 1)[-1]
+    held = root / 'offline-packs' / name
+    if held.is_file():
+        return held.read_bytes()
+    address = '/'.join((os.environ['GITHUB_SERVER_URL'], os.environ['GITHUB_REPOSITORY'],
+                        'releases/download', release_tag(version), name))
+    for wait in (2, 5, 15, None):
+        try:
+            with urllib.request.urlopen(address, timeout=60) as response:
+                return response.read()
+        except (OSError, http.client.HTTPException) as error:
+            if wait is None:
+                raise RuntimeError(f'Missing pack: {name} is not in the GitHub release {release_tag(version)} ({error})') from error
+        time.sleep(wait)
 
 
 def verify_pack_entries(pack, wire, entries):
