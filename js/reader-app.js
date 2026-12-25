@@ -1688,24 +1688,30 @@ document.addEventListener('keydown',event=>{
   if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(event.key))expectUserScroll();
 },true);
 let lastHeaderHeight=0,lastFindBarHeight=0;
-function syncHeaderHeight(entries){
-  // Sections hides the chapter tabs temporarily. Leave the reading inset
-  // alone so neither opening the sheet nor Back displaces the paragraph.
-  if(lastHeaderHeight&&panel.open&&panel.dataset.currentPane==='contents')return;
-  const entryH=Array.isArray(entries)&&entries[0]?.borderBoxSize?.[0]?.blockSize;
-  const h=Math.round(Number.isFinite(entryH)?entryH:chapterHeader.offsetHeight);
+function syncHeaderHeight(){
+  // Measure the fitted title, not a ResizeObserver entry from its previous layout.
+  const h=Math.round(chapterHeader.offsetHeight);
   if(h>0&&h!==lastHeaderHeight){lastHeaderHeight=h;document.documentElement.style.setProperty('--active-header-height','calc('+h+'px + var(--reader-offline-band,0px))');}
 }
 // Observe the box that is recorded: a change of padding alone leaves the content box, and a stale height, unchanged.
-new ResizeObserver(entries=>syncHeaderHeight(entries)).observe(chapterHeader,{box:'border-box'});
+new ResizeObserver(()=>syncHeaderHeight()).observe(chapterHeader,{box:'border-box'});
 const headerTitle=$('#chapterHeaderTitle');
 let fitHeaderFrame;
 function fitHeaderTitle(){
   cancelAnimationFrame(fitHeaderFrame);
   fitHeaderFrame=requestAnimationFrame(()=>{
     headerTitle.classList.remove('long-header-title');
-    const lineHeight=parseFloat(getComputedStyle(headerTitle).lineHeight);
-    headerTitle.classList.toggle('long-header-title',headerTitle.offsetHeight>lineHeight+1);
+    headerTitle.style.removeProperty('font-size');
+    headerTitle.style.removeProperty('line-height');
+    const lineHeight=()=>parseFloat(getComputedStyle(headerTitle).lineHeight);
+    if(headerTitle.offsetHeight>lineHeight()+1){
+      headerTitle.classList.add('long-header-title');
+      for(let size=16.5;headerTitle.offsetHeight>2*lineHeight()+1&&size>=10;size-=.5){
+        headerTitle.style.fontSize=size+'px';
+        headerTitle.style.lineHeight=Math.ceil(size*1.3)+'px';
+      }
+    }
+    syncHeaderHeight();
   });
 }
 new MutationObserver(fitHeaderTitle).observe(headerTitle,{childList:true,characterData:true,subtree:true});

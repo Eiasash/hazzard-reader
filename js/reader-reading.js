@@ -93,7 +93,17 @@ const shortChapterHeaders={
   97:'Aging of the Endocrine System',
   100:'Myopathies, PMR, and Giant Cell Arteritis',
   101:'Rheumatoid Arthritis and Autoimmune Diseases',
-  107:'HIV and Herpes Zoster'
+  107:'HIV and Herpes Zoster',
+  H459:'Myasthenia Gravis',
+  H458:'Guillain-Barré Syndrome',
+  H285:'NSTEMI and Unstable Angina',
+  H102:'Iron Deficiency and Other Anemias',
+  H317:'Cardiac Arrest and Sudden Cardiac Death',
+  H319:'Renal and Urinary Tract Disease',
+  H332:'Gastrointestinal Disease',
+  H347:'Liver Disease',
+  H295:'Respiratory Disease',
+  H243:'Cardiovascular Disease'
 };
 function chapterNavigation(mcq){
   const {cid,copy,currentMode}=host;
@@ -110,7 +120,14 @@ function chapterNavigation(mcq){
      notice.dataset.readerMetadata='syllabus-status';notice.textContent=syllabus;copy.prepend(notice);
    }
      const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
-     const chapterTitle=harrison?HazzardChapterLabel(cid,chapter?.title):citation?copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||'Harrison citation':base==='law'?'Israeli law':chapter?.title;
+     const harrisonInfo=harrison?HazzardChapterLabel.harrison(cid,chapter?.title):null;
+     copy.querySelector('[data-reader-metadata="harrison-chapter-number"]')?.remove();
+     if(harrisonInfo){
+       const line=document.createElement('p');line.className='harrison-chapter-number';
+       line.dataset.readerMetadata='harrison-chapter-number';
+       line.textContent='Harrison ch. '+harrisonInfo.number;copy.prepend(line);
+     }
+     const chapterTitle=harrison?(harrisonInfo?.name||HazzardChapterLabel(cid,chapter?.title)):citation?copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||'Harrison citation':base==='law'?'Israeli law':chapter?.title;
      title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):shortChapterHeaders[base]||chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
      title.title=harrison?(copy.querySelector('h1')?.textContent||title.textContent):citation?(copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||chapterTitle):base==='law'?chapterTitle:chapter?.title||title.textContent;
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();

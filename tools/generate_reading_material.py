@@ -148,7 +148,7 @@ def attached_footer(lines, start):
             if footer:
                 footer.append('')
             continue
-        if (PRINTED_FOOTNOTE.match(plain) or ABBREVIATION_LINE.match(plain) or SCORE_BAND.match(plain)):
+        if (line.strip().startswith(r'\*') or PRINTED_FOOTNOTE.match(plain) or ABBREVIATION_LINE.match(plain) or SCORE_BAND.match(plain)):
             footer.append(line)
             continue
         break

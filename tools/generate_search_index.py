@@ -85,10 +85,6 @@ def generate():
                record.caption=searchText(block);
                record.anchor=i;
              }
-             const row=block.closest('tr'),name=row?.cells[0];
-             if(name&&!name.contains(block)){
-               record.rowNames||={};record.rowNames[i]=searchText(name);
-             }
              record.blocks.push(i);
              tables.set(number||table,record);
            }

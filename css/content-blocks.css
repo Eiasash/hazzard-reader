@@ -392,3 +392,5 @@ body #copy .reading-media-footer button.reading-book-table {border:0!important;b
 body #copy .reading-media-footer button.reading-book-table::before {display:none!important;content:none!important}
 
 #copy .chapter-syllabus-status {font:500 13px/18px var(--ui);color:var(--muted);margin:0 0 10px}
+
+body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!important;color:var(--muted);margin:0 0 10px}

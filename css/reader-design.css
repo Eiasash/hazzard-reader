@@ -232,7 +232,6 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 #library .search-question-stem {display:block;font-weight:600;margin-block-end:4px}
 
 #library .search-question-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#library .search-table-row-name {display:block;font-weight:600;margin-block-end:4px}
 #library .search-chapter>summary {padding-block:8px}
 #library .search-chapter>ul:empty {display:none}
 

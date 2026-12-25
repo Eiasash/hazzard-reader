@@ -11,7 +11,7 @@ body #desk .dashboard-resume {
 }
 #desk .dashboard-resume .eyebrow {grid-column:1;margin:0;letter-spacing:0;font:400 var(--type-small)/1.35 var(--ui);color:var(--muted)}
 #desk :is(.dashboard-resume h2,.home-progress-title,#homeRecent h2) {
-  color:var(--title);font:600 var(--menu-title-size)/var(--menu-title-line) var(--ui)
+  color:var(--title);font:700 calc(var(--page-size) + 3px)/1.35 var(--ui)
 }
 #desk .dashboard-resume h2 {grid-column:1/-1;margin:0 0 14px}
 #desk .dashboard-resume h3 {grid-column:1;margin:0;color:var(--ink);font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
@@ -105,7 +105,6 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #stats-overview {display:grid;gap:var(--s1);min-width:0}
 #stats-overview>.meta {padding-inline:var(--s2)}
 
- #desk #homeRecent h2 {font:700 calc(var(--page-size) + 3px)/1.35 var(--ui);color:var(--title)}
 #desk #homeRecent li {background:none!important}
 #desk #homeRecent li+li {border-block-start:1px solid var(--line)}
 #desk #homeStudy .practice-due strong {font-weight:600}

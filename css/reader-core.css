@@ -1168,7 +1168,6 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 #library .search-question-stem {display:block;font-weight:600;margin-block-end:4px}
 
 #library .search-question-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#library .search-table-row-name {display:block;font-weight:600;margin-block-end:4px}
 #library .search-chapter>summary {padding-block:8px}
 #library .search-chapter>ul:empty {display:none}
 
@@ -1188,7 +1187,7 @@ body #desk .dashboard-resume {
 }
 #desk .dashboard-resume .eyebrow {grid-column:1;margin:0;letter-spacing:0;font:400 var(--type-small)/1.35 var(--ui);color:var(--muted)}
 #desk :is(.dashboard-resume h2,.home-progress-title,#homeRecent h2) {
-  color:var(--title);font:600 var(--menu-title-size)/var(--menu-title-line) var(--ui)
+  color:var(--title);font:700 calc(var(--page-size) + 3px)/1.35 var(--ui)
 }
 #desk .dashboard-resume h2 {grid-column:1/-1;margin:0 0 14px}
 #desk .dashboard-resume h3 {grid-column:1;margin:0;color:var(--ink);font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
@@ -1282,7 +1281,6 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #stats-overview {display:grid;gap:var(--s1);min-width:0}
 #stats-overview>.meta {padding-inline:var(--s2)}
 
- #desk #homeRecent h2 {font:700 calc(var(--page-size) + 3px)/1.35 var(--ui);color:var(--title)}
 #desk #homeRecent li {background:none!important}
 #desk #homeRecent li+li {border-block-start:1px solid var(--line)}
 #desk #homeStudy .practice-due strong {font-weight:600}
@@ -1576,7 +1574,7 @@ body {--bar-edge:var(--safe-side)}
   display:block;margin:0;padding:0;color:var(--title);font:700 var(--chapter-size)/var(--chapter-line) var(--ui);
   overflow-wrap:normal;letter-spacing:normal;
 }
-#chapterHeader #chapterHeaderTitle.long-header-title {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;padding-block:0;font-size:17px;line-height:22px}
+#chapterHeader #chapterHeaderTitle.long-header-title {padding-block:0;font-size:17px;line-height:22px}
 #chapterHeader > :is(button,#markUndoToast) {
   grid-area:1/1;z-index:1;justify-self:start;min-width:var(--header-control);min-height:44px;
   padding:0;border:0;background:none;color:var(--blue);
@@ -2202,6 +2200,8 @@ body #copy .reading-media-footer button.reading-book-table {border:0!important;b
 body #copy .reading-media-footer button.reading-book-table::before {display:none!important;content:none!important}
 
 #copy .chapter-syllabus-status {font:500 13px/18px var(--ui);color:var(--muted);margin:0 0 10px}
+
+body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!important;color:var(--muted);margin:0 0 10px}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {
