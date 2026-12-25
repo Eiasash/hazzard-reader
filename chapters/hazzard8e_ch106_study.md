@@ -272,7 +272,7 @@ Never screen for CA-ASB except before urologic instrumentation. Guide CAUTI ther
 Check first whether the catheter is still needed.
 Are there signs of a urinary infection with a catheter in place, or within 48 hours after its removal, and no other source?
 yes: Take the catheter out if it is not needed. Replace or remove a catheter that has been in place for over 2 weeks before you take the culture. A count of 10³ cfu/mL or more confirms the infection. Adjust the antibiotic to the culture. Treat for 7 days if the patient responds within 72 hours. Treat for 10 to 14 days when the response is slow or there is bacteremia.
-no: Do not screen for bacteriuria without symptoms, unless a urologic procedure is planned.
+no: Do not screen for bacteriuria without symptoms and do not treat it, unless a urologic procedure that injures the mucosa is planned.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1700">Hazzard p. 1700</a>, <a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1706">pp. 1706–1708</a> · <a href="?chapter=106#book-table-106-4">Table 106-4</a> · <a href="?chapter=106#book-table-106-5">Table 106-5</a> · <a href="?chapter=106#book-figure-106-1">Figure 106-1</a></p>
@@ -404,7 +404,7 @@ Choose the empiric drug by severity of illness, earlier urine cultures, and rece
 ```flow
 Complicated UTI beyond bladder: obtain urine culture and avoid nitrofurantoin or fosfomycin (p. 1711)
 Persistent vomiting, sepsis, urinary obstruction, or severe frailty (p. 1711)?
-yes: Admit the patient, and start ceftriaxone or ertapenem into a vein. Relieve any obstruction at once.
+yes: Admit the patient, and start ceftriaxone or ertapenem into a vein. Relieve any obstruction at once. When the culture is back and the patient is better, change to an oral antibiotic that fits it.
 no: A stable patient with support at home can be treated as an outpatient. Where local resistance is 10% or less, start an oral fluoroquinolone. It is given for 5 to 7 days. Where resistance is higher, first give one dose of a long-acting injected antibiotic. Do the same before any other oral antibiotic. Adjust it to the culture.
 ```
 

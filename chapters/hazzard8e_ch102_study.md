@@ -332,7 +332,7 @@ Screen for coexisting knee, hip, hand, spine, or neuropathic pain. Treat depress
 Begin with care without drugs: physical therapy and occupational therapy. Train strength and balance. Avoid complete bed rest. Long-term bracing weakens the muscles and the bones, so avoid it too.
 Acute osteoporotic vertebral compression fracture (p. 1638)?
 yes: Give analgesics. Calcitonin for 2 to 4 weeks adds to the relief. Start antiresorptive treatment to prevent another fracture. Keep vertebral augmentation for severe pain that persists.
-no: In spinal stenosis or mechanical back pain, go on with physical therapy and careful analgesics. Epidural steroids gave little or no benefit in stenosis. When conservative care fails, consider surgical decompression. It does best in patients in good health with little cardiovascular disease.
+no: In spinal stenosis or mechanical back pain, go on with physical therapy and careful analgesics. Work with the patient to avoid the movements that bring the pain, and treat a low mood. Epidural steroids gave little or no benefit in stenosis. When conservative care fails, consider surgical decompression. It does best in patients in good health with little cardiovascular disease.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1637">Hazzard pp. 1637–1641</a>; Lurie et al., Spine 2015 (SPORT 8-year); Harrison 22e, p. 128; Försth et al., NEJM 2016; WHO Chronic Primary Low Back Pain Guideline, 2023</p>

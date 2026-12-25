@@ -322672,12 +322672,6 @@
       "firstSix": "One study adjusted for age and",
       "sha256": "3992a08485eb005dd85a2c9d3246e4e585f17c3c3a838c0d2c1f9f4ccd389a78"
     },
-    "study/87s/sentence/595895c8ca053b35e962@595895c8ca053b35e962865cebfbe7fd905f9d6f8a5aeafc22339d91ccb0059e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1359",
-      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
-      "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0"
-    },
     "study/87s/sentence/d31239e7469911f9f127@d31239e7469911f9f127d992d55c161aa0aaac5ad5c74b680417a22446fce81a": {
       "source": "Hazzard 8e",
       "locator": "p. 1361",
@@ -322731,12 +322725,6 @@
       "locator": "p. 1310",
       "firstSix": "It is most common in older",
       "sha256": "a987c122e78388532d797956cf53bf827b1529723276f9649f45d8b5b75291d9"
-    },
-    "study/87s/sentence/f97ad4a3a8ff1da0631c@f97ad4a3a8ff1da0631c72c5353fb9012152f47765bb951e3b0f4cf79f6d3ff5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1363",
-      "firstSix": "Overflow fecal incontinence typically presents as",
-      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
     },
     "study/87s/diagram/17ab26e2e9cf4f8ea8fa@17ab26e2e9cf4f8ea8fa78babf1b8cfc9920e4c99ca73673e2450b987212872a": {
       "source": "Hazzard 8e",
@@ -322863,12 +322851,6 @@
       "locator": "p. 1371",
       "firstSix": "The preservation of the gastrocolic reflex",
       "sha256": "a403c3c7b2eee6d3b4bf96802fb70cad6392775d59a880c7e3ff55f189becf16"
-    },
-    "study/87s/sentence/286194663df050786e31@286194663df050786e31b9219504eee81b1390648290a8e5af8c9ec8b6ce381f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1371",
-      "firstSix": "Biofeedback and pelvic strengthening exercises are",
-      "sha256": "eb8194134bc6179545ee1210f93a9f140c75ba348f36c5f4a27e60f4ac8263f4"
     },
     "study/87s/sentence/a319b8dbe81a4504a948@a319b8dbe81a4504a9489276fb98af061b4391d5a311ff58137d7a3dec951b06": {
       "source": "Hazzard 8e",
@@ -324340,24 +324322,6 @@
       "firstSix": "Patients who have a low TSH",
       "sha256": "0b8b239fb00c8e2e6eb256dd3525bcf37fbd7ce3726720d6c366371a2cf9d615"
     },
-    "study/98s/diagram/52da3a5d78eeedcd1948@8049e8b19441606b8949a11094e6444be6834c20a69f9764170d3a3b89e308eb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1555",
-      "firstSix": "All other patients meeting the criteria",
-      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
-    },
-    "study/98s/diagram/52da3a5d78eeedcd1948@605d5015dc77efed08f0813179a2ae53d182ad753c18076eefcb43ba70f2503c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Benign nodules should be followed up",
-      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
-    },
-    "study/98s/diagram/52da3a5d78eeedcd1948@53d2343f33c585cef08c740b1f2501b5dcfc334c7b03144da5e199ada2e8b20c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1556",
-      "firstSix": "Any nodule that has undergone FNA",
-      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
-    },
     "study/98s/row/7d8cd42ab262bc27d9a3@a501a825a362975569fdb6ffc99fb1efc7483d2e4e049a2cc200f9360f07eb57": {
       "source": "Hazzard 8e",
       "locator": "p. 1554",
@@ -324903,36 +324867,6 @@
       "locator": "p. 1152",
       "firstSix": "Percutaneous aortic valvuloplasty Balloon aortic valvuloplasty",
       "sha256": "423d81300791cbc7dc1e0f179621e9732feedeff0adb20dbc75da36755d523af"
-    },
-    "study/75s/diagram/3b021d8b230af53292a0@7029d9eb069baedb3e1981730fa1533957b65047ababc7b038e774371ebf488a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
-    },
-    "study/75s/diagram/3b021d8b230af53292a0@4e7ee86d9c53d0e6e8809c758f4d57d689c3a8d696080284a6ffdb328f09a3d0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "019fe6079eb11857a2c97ca0400ff8b62677e5d3544d3bea478fa987caebe880"
-    },
-    "study/75s/diagram/3b021d8b230af53292a0@bc13d99168af10d1415bf78b780734acffc2df09fb188a09587f52be308421d6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "If a careful history fails to",
-      "sha256": "7933c7966af8ef47fb24dd859ec7a0aad6467e8b24d4474c2bf0386767b265af"
-    },
-    "study/75s/diagram/3b021d8b230af53292a0@8600950d9a0c2d9e19175e6abb7406412848a45ebbc8c1e0ce97a21298901ddd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "However exercise testing in symptomatic patients",
-      "sha256": "1a5c83180a94fcf1fbdd0fce1cf848da382e81970008cc2f5b8d2e5c81390ecf"
-    },
-    "study/75s/diagram/3b021d8b230af53292a0@9bc7d113bfafd78bf97a7227158bcf14a6612f24a979db99c679692df2fb1690": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1151",
-      "firstSix": "Monitoring by echocardiography should include annual",
-      "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
     },
     "study/75s/diagram/9b8f5844b93b0947dc26@2d3b01bd85297453343b269d77db4a44b1a7706c287420fe12a79299ed53665d": {
       "source": "Hazzard 8e",
@@ -326011,8 +325945,8 @@
     "study/51s/sentence/09a87b8d2fed0df82e62@09a87b8d2fed0df82e620e0d4e278fd2ea1d86035ee876e0a1881a254a7a41d9": {
       "source": "Hazzard 8e",
       "locator": "p. 762",
-      "firstSix": "The life span of osteoclasts is",
-      "sha256": "62b774230fdb117d9b7192d94b8a673f43ec89ccf8fd78d36e0a61e00104c832"
+      "firstSix": "After osteoblasts complete their bone-forming function",
+      "sha256": "c46e29a91e7db6e21616768b93896b85c64df5530df7379b7221bb82078dc1c1"
     },
     "study/51s/sentence/bf4db0f9f490ef39e963@bf4db0f9f490ef39e963279754b69de29f19e8dc79a6a5ccad8a148ce8f46b2f": {
       "source": "Hazzard 8e",
@@ -326289,30 +326223,6 @@
       "locator": "p. 778",
       "firstSix": "OSTEOPOROSIS IN NURSING HOMES There is",
       "sha256": "c647092420f1b5d740ad0553aad3027f1a9e81c6dacb265b95953c8dc3dbae1b"
-    },
-    "study/51s/row/72dbbba97465a35e7694@de1e4c3a21b8cce8671e96909327486790a886155e4a3d39e3ecccffd27210cf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "The absolute risk of AFFs in",
-      "sha256": "9e84f30720a0a83dfe0f33bdd256deee5f74fed19e86d4724f3347327996ad77"
-    },
-    "study/51s/row/72dbbba97465a35e7694@b8e8e701371b0deed56cbe3c46623ad47f2e54167ceb1016ce0432fce812c53b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 777",
-      "firstSix": "However long-term use may be associated",
-      "sha256": "9520ce7a6603127478fa2966e4eb4f3f11a100d2f67d833d9690ec384d1fa628"
-    },
-    "study/51s/row/72dbbba97465a35e7694@d2b2e0de9eaa3391bb5ab9c32a92ea157a8b2fcfb351aaea9b3f609e30c2b964": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "tebral fractures by 25 over 3",
-      "sha256": "71e78aa6050722dec60b1b9e3ee8e2bf6b8195eb9150bd12ff1c1771bb518ea6"
-    },
-    "study/51s/row/72dbbba97465a35e7694@e2572d4ddeaf8d5c693dc3c9decd69e8ffb5f4b00f5843efaa632cf2bf263c50": {
-      "source": "Hazzard 8e",
-      "locator": "p. 776",
-      "firstSix": "The risk of AFF increases with",
-      "sha256": "92e3c27d3318b49697ae3ec18e4ae2f48aaeeb36252539c60bab1483e1e85f1d"
     },
     "study/51s/row/a863481971ed07a33155@f58493dc855344c0839e94297f6bfdef5c3139874ad1c29f557e994b355ba6b2": {
       "source": "Hazzard 8e",
@@ -326643,30 +326553,6 @@
       "locator": "p. 778",
       "firstSix": "However since hip fractures lead to",
       "sha256": "d9212e629e6c0809ab9e3603f2c0ba208cdbaca8458923f8168471988f6cee09"
-    },
-    "study/51s/row/d7f9a8ac8628adf2c469@46b1dd530d142b8109c8d8ca47769e04955b64af10c6e34d561d959c11899d6c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "generic 35 mg weekly 75 mg",
-      "sha256": "bc0ad57d0914157fed1cead52afde388f37153de6ffdb24312eb396247b524de"
-    },
-    "study/51s/row/d7f9a8ac8628adf2c469@f34ccb83580d0776b3629b7e1aaf2ee5ff7f181514609072da208feb6bc22430": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "fractures by 41 to 49 and",
-      "sha256": "ab2e5cacb53c7f549d79b71c203545e718823c2ee50ff2df7c7381a195cb5da2"
-    },
-    "study/51s/row/d7f9a8ac8628adf2c469@8f85a383f0d41f54ac8d2228c104f77fb1180313e8f0570493f0c45253c2934e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 774",
-      "firstSix": "tebral fractures by 36 over 3",
-      "sha256": "f1055de3b39b35b27d8dc92a212eee4ca3ada1fe36633c89cd8434e6822eb185"
-    },
-    "study/51s/row/d7f9a8ac8628adf2c469@9380d5857782d921cd142fdf1b8d6d87a058998203dc3ebc8fe8a06453caf4da": {
-      "source": "Hazzard 8e",
-      "locator": "p. 775",
-      "firstSix": "A pooled analysis of multiple trials",
-      "sha256": "9a098810a40e7bf24ada6b8debe4eda9b6602f08f3f0488c717f10fecd07a44d"
     },
     "study/51s/row/d4fc50d4b89fdc8269cb@c075a032f074ca16fdb6090aafabaa9cf97da3eb0e9fa061a94dfc2d86bea46a": {
       "source": "Hazzard 8e",
@@ -327124,30 +327010,6 @@
       "firstSix": "Most experts in this field suggest",
       "sha256": "9c0a2b7aedd4622aa5b398a244885e6f7fd1b3cf323784eda94d02b289395d27"
     },
-    "study/102s/diagram/c720c48337b8e2514122@0414e4dbb2caf8f43c3a106cb7181479171e118576544ca1100212e0dc219022": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "In summary lumbar spinal stenosis should",
-      "sha256": "3d225d18b829b50795f68956ca2da7caccaf613f515a716093a53d5ac9a66d29"
-    },
-    "study/102s/diagram/c720c48337b8e2514122@0caea791f297f9d43aec2665bbdcbbe0839190e66e0650c5b3431915a9c4e82e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "A randomized trial of 400 older",
-      "sha256": "45d6e41e8876546916b1492426f6e1ecc34bf316d3c6b7322511ab94ac9a6477"
-    },
-    "study/102s/diagram/c720c48337b8e2514122@9dbacd9fd70df569b70b1efebfcd69cd9ec3222e24da679fd73e2d8442fc9650": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "If this approach does not give",
-      "sha256": "153187d890eed4455c4f9ab7b660f477ea01a35743742c943818b51e274ac8ee"
-    },
-    "study/102s/diagram/c720c48337b8e2514122@8dfd31aa94730c19ecbfb5df5eccfae2a0af0f4e7af3a9ea1fb59b83e222a2b1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1639",
-      "firstSix": "Those patients with high self-reported health",
-      "sha256": "5a6e9111a549c203add0e53f79ec96dd685b97c546d4eb804e82a63994269938"
-    },
     "study/102s/row/2c7660daa3bfd39321d8@55f991bfaf2d57bffed8b0002b940c64edfed7d968a95af9325989144db32230": {
       "source": "Hazzard 8e",
       "locator": "p. 1210",
@@ -327571,8 +327433,8 @@
     "study/106s/sentence/16699f38b9f9ef797415@16699f38b9f9ef797415e4fd197afa66706a1e110348c44d45a360ca5abfbca0": {
       "source": "Hazzard 8e",
       "locator": "p. 1707",
-      "firstSix": "In uncomplicated UTI over 95 of",
-      "sha256": "7fd94d906c7acf6ee3f0b3516aafa2c7e26e33bef662e751ab53eb9447b4aaee"
+      "firstSix": "Common skin flora in this group",
+      "sha256": "1e8c537f44fe3c9930c561faed7fc146e5ae85bf8407874f4592e8803d42fe56"
     },
     "study/106s/sentence/10dbc7f761a4ac21dd70@10dbc7f761a4ac21dd702aeed08ee89df02a43d40147e5dcb03e22e428f6330d": {
       "source": "Hazzard 8e",
@@ -327807,24 +327669,6 @@
       "locator": "p. 1712",
       "firstSix": "Longer 10 14 days durations are",
       "sha256": "557284cf4a351e13ff4e7242581d54b7c622b4ee29bfcca6429dd3e8b0b7b5f5"
-    },
-    "study/106s/diagram/e8ab960413eeafbc2e18@e8ab960413eeafbc2e181d2eda8289f35c8e99a64abc631e8425aa3b96ed460b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1707",
-      "firstSix": "Similar to residents without a catheter",
-      "sha256": "62ce6779b48ed21c68230fe50f76de4e5e39b279fab2a12a92b334072e338d7b"
-    },
-    "study/106s/diagram/96a95621845b78ff75c4@f411639b76e77570c8e4d7df90794ce8facd541f715aa9f372db960d091799d9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1711",
-      "firstSix": "Older adults with complicated UTI including",
-      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
-    },
-    "study/106s/diagram/96a95621845b78ff75c4@952573dba21c2487e7429aeff8cfd5e61097a51f77a2a70273de9061dee9c653": {
-      "source": "Harrison 22e",
-      "locator": "p. 2456",
-      "firstSix": "TREATMENT Urinary Tract Obstruction UTO complicated",
-      "sha256": "bf1b7e6dd60cd8cb8c35bb2092a3047ac2dd96b7a8e3293392ef2a15531dd615"
     },
     "study/106s/diagram/79e0adbb4b375289948a@f0e58cc75b2d88f1cffeddd911511dfb56cfd52877c6c550f47d4d2aaaaa3b49": {
       "source": "Hazzard 8e",
@@ -328113,6 +327957,192 @@
       "locator": "p. 1711",
       "firstSix": "If FQ is being used for",
       "sha256": "f188f9d0eb2b036399236f8d5fc562ac6d909c9575e6c703431daabf8bd66f7e"
+    },
+    "study/87s/sentence/88a5bff72bf5830dbbca@88a5bff72bf5830dbbca9a4a2198152c4ba71425e138fae73aaba854270ad86e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1359",
+      "firstSix": "TABLE 87-5 RISK FACTORS FOR CONSTIPATION",
+      "sha256": "a2ba55c47a852918aeae422991650be150b5b646192c98e30ec0829a0b84b9b0"
+    },
+    "study/87s/sentence/6439ca7dda67e9df14b8@6439ca7dda67e9df14b8d1bdda7e57cb03820719a8bb648eb8eadb042d0d2a48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1363",
+      "firstSix": "Overflow fecal incontinence typically presents as",
+      "sha256": "c2a1d8330181b5c45514dfbdbca8149f16863d2bf497ca29e2095ac6e163f670"
+    },
+    "study/87s/sentence/af421b2111f3896ba6dd@af421b2111f3896ba6ddebb3f00589d0a608e925d7ff23b74c0dc850dd20295b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1371",
+      "firstSix": "Biofeedback and pelvic strengthening exercises are",
+      "sha256": "eb8194134bc6179545ee1210f93a9f140c75ba348f36c5f4a27e60f4ac8263f4"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@8049e8b19441606b8949a11094e6444be6834c20a69f9764170d3a3b89e308eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1555",
+      "firstSix": "All other patients meeting the criteria",
+      "sha256": "21abc1df7f1251402424ca5e3d128e1721c376a90f542dd0d06bbead83ac5ba3"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@6396ccd5aa073d3597e38d3baf17d761fd6251a039b9f92f7553140f1265105b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "However because false negatives do occur",
+      "sha256": "39b3282b135e41099db190623ceb0392c40d43bd6668cfecaddf6905e4ffba3b"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@d470a61d8764973e4ce2855dfe5f501a33e400c6c158f9a7197bd813b1726f4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Benign nodules should be followed up",
+      "sha256": "be2639f5b7dd65c841ca2e66e84edbddb1e8c6a0ee926f301d2d478d6fe627a1"
+    },
+    "study/98s/diagram/549e80144d7261f6e9ba@53d2343f33c585cef08c740b1f2501b5dcfc334c7b03144da5e199ada2e8b20c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1556",
+      "firstSix": "Any nodule that has undergone FNA",
+      "sha256": "d5403827f1533f8aab9f77b5fc851f967ed570030cab34cf4ac70f1c6afa1cb2"
+    },
+    "study/75s/diagram/1123eeb427fbb429938e@7029d9eb069baedb3e1981730fa1533957b65047ababc7b038e774371ebf488a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
+    },
+    "study/75s/diagram/1123eeb427fbb429938e@4e7ee86d9c53d0e6e8809c758f4d57d689c3a8d696080284a6ffdb328f09a3d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "019fe6079eb11857a2c97ca0400ff8b62677e5d3544d3bea478fa987caebe880"
+    },
+    "study/75s/diagram/1123eeb427fbb429938e@12ecde205ac0f454618e892806d4428b889eca5d59217f64827b4db32676a02f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "If a careful history fails to",
+      "sha256": "7933c7966af8ef47fb24dd859ec7a0aad6467e8b24d4474c2bf0386767b265af"
+    },
+    "study/75s/diagram/1123eeb427fbb429938e@8600950d9a0c2d9e19175e6abb7406412848a45ebbc8c1e0ce97a21298901ddd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "However exercise testing in symptomatic patients",
+      "sha256": "1a5c83180a94fcf1fbdd0fce1cf848da382e81970008cc2f5b8d2e5c81390ecf"
+    },
+    "study/75s/diagram/1123eeb427fbb429938e@9bc7d113bfafd78bf97a7227158bcf14a6612f24a979db99c679692df2fb1690": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1151",
+      "firstSix": "Monitoring by echocardiography should include annual",
+      "sha256": "c8354e658f9d2be68fac8c96f118ee3ce298085998c8739768edc7bc94043f53"
+    },
+    "study/51s/row/1019dba3e03ed6ceb17a@46b1dd530d142b8109c8d8ca47769e04955b64af10c6e34d561d959c11899d6c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "generic 35 mg weekly 75 mg",
+      "sha256": "bc0ad57d0914157fed1cead52afde388f37153de6ffdb24312eb396247b524de"
+    },
+    "study/51s/row/1019dba3e03ed6ceb17a@77975871e489da23184076ea172d14acf9afa2c4b456da8aea7680fbfe050402": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "Approved for use in patients on",
+      "sha256": "6e7bb948a1ed1539042255c8cb40da473703c6f65dd851d9ace3f4f1b89749e0"
+    },
+    "study/51s/row/1019dba3e03ed6ceb17a@f34ccb83580d0776b3629b7e1aaf2ee5ff7f181514609072da208feb6bc22430": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "fractures by 41 to 49 and",
+      "sha256": "ab2e5cacb53c7f549d79b71c203545e718823c2ee50ff2df7c7381a195cb5da2"
+    },
+    "study/51s/row/1019dba3e03ed6ceb17a@8f85a383f0d41f54ac8d2228c104f77fb1180313e8f0570493f0c45253c2934e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "tebral fractures by 36 over 3",
+      "sha256": "f1055de3b39b35b27d8dc92a212eee4ca3ada1fe36633c89cd8434e6822eb185"
+    },
+    "study/51s/row/1019dba3e03ed6ceb17a@9380d5857782d921cd142fdf1b8d6d87a058998203dc3ebc8fe8a06453caf4da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 775",
+      "firstSix": "A pooled analysis of multiple trials",
+      "sha256": "9a098810a40e7bf24ada6b8debe4eda9b6602f08f3f0488c717f10fecd07a44d"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@0414e4dbb2caf8f43c3a106cb7181479171e118576544ca1100212e0dc219022": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "In summary lumbar spinal stenosis should",
+      "sha256": "3d225d18b829b50795f68956ca2da7caccaf613f515a716093a53d5ac9a66d29"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@4920bfbdaaed8e3bad3fbcc532ca60578f631ea062449ee7fb0e3403814728d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1640",
+      "firstSix": "Once aware of these movements the",
+      "sha256": "ad53ef0a16a724b5750c61908d121d97a41317397509cf2c3b77df99811d29a7"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@0caea791f297f9d43aec2665bbdcbbe0839190e66e0650c5b3431915a9c4e82e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "A randomized trial of 400 older",
+      "sha256": "45d6e41e8876546916b1492426f6e1ecc34bf316d3c6b7322511ab94ac9a6477"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@9dbacd9fd70df569b70b1efebfcd69cd9ec3222e24da679fd73e2d8442fc9650": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "If this approach does not give",
+      "sha256": "153187d890eed4455c4f9ab7b660f477ea01a35743742c943818b51e274ac8ee"
+    },
+    "study/102s/diagram/93e03a835c384dd3f897@8dfd31aa94730c19ecbfb5df5eccfae2a0af0f4e7af3a9ea1fb59b83e222a2b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1639",
+      "firstSix": "Those patients with high self-reported health",
+      "sha256": "5a6e9111a549c203add0e53f79ec96dd685b97c546d4eb804e82a63994269938"
+    },
+    "study/106s/diagram/8ce5204df2c368ffdd6a@8ce5204df2c368ffdd6a7e0dd6b07ff9e1ba60578e50cb60cc1101dfda896716": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1703",
+      "firstSix": "Screening for and treatment of ASB",
+      "sha256": "cec7a40e5b2a74b80e1e39f043f03bdbbfe370691bbb2ade79da0cc8f0e2a8a8"
+    },
+    "study/106s/diagram/25a5860ecbb4ce7c56d5@f411639b76e77570c8e4d7df90794ce8facd541f715aa9f372db960d091799d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Older adults with complicated UTI including",
+      "sha256": "2f02d89263fb4604558aa0c05fae26b8076c2aa279b1208f811614f8ec85a404"
+    },
+    "study/106s/diagram/25a5860ecbb4ce7c56d5@952573dba21c2487e7429aeff8cfd5e61097a51f77a2a70273de9061dee9c653": {
+      "source": "Harrison 22e",
+      "locator": "p. 2456",
+      "firstSix": "TREATMENT Urinary Tract Obstruction UTO complicated",
+      "sha256": "bf1b7e6dd60cd8cb8c35bb2092a3047ac2dd96b7a8e3293392ef2a15531dd615"
+    },
+    "study/106s/diagram/25a5860ecbb4ce7c56d5@1678f906acf90510d08b8efc9727b83d1107d9eb9ceddc795d5522a0df3961b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1711",
+      "firstSix": "Clinicians may consider continuing parenteral treatment",
+      "sha256": "da0668d5a73562ef2a5c69e2d40e783e39a3e879f083a4f688ee44edf5d3a997"
+    },
+    "study/51s/row/4396b9ec8da17a8933b4@de1e4c3a21b8cce8671e96909327486790a886155e4a3d39e3ecccffd27210cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "The absolute risk of AFFs in",
+      "sha256": "9e84f30720a0a83dfe0f33bdd256deee5f74fed19e86d4724f3347327996ad77"
+    },
+    "study/51s/row/4396b9ec8da17a8933b4@b8e8e701371b0deed56cbe3c46623ad47f2e54167ceb1016ce0432fce812c53b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 777",
+      "firstSix": "However long-term use may be associated",
+      "sha256": "9520ce7a6603127478fa2966e4eb4f3f11a100d2f67d833d9690ec384d1fa628"
+    },
+    "study/51s/row/4396b9ec8da17a8933b4@d2b2e0de9eaa3391bb5ab9c32a92ea157a8b2fcfb351aaea9b3f609e30c2b964": {
+      "source": "Hazzard 8e",
+      "locator": "p. 774",
+      "firstSix": "tebral fractures by 25 over 3",
+      "sha256": "71e78aa6050722dec60b1b9e3ee8e2bf6b8195eb9150bd12ff1c1771bb518ea6"
+    },
+    "study/51s/row/4396b9ec8da17a8933b4@83d4f8f591af8fb200187eb788420f650b9d653ef50ee90550f5e7a240ae784e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The risk of AFF rapidly diminishes",
+      "sha256": "f7433ae1e49682596cc4d7fbead1ae80197e0eedd93e11e9a447b35c0d916b13"
+    },
+    "study/51s/row/4396b9ec8da17a8933b4@e2572d4ddeaf8d5c693dc3c9decd69e8ffb5f4b00f5843efaa632cf2bf263c50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 776",
+      "firstSix": "The risk of AFF increases with",
+      "sha256": "92e3c27d3318b49697ae3ec18e4ae2f48aaeeb36252539c60bab1483e1e85f1d"
     },
     "study/60s/sentence/15836dcb250a0ffd1ded@15836dcb250a0ffd1ded801d2a756ed570fddba48466fdc1918f7347fe35f9a9": {
       "source": "Hazzard 8e",
@@ -374186,8 +374216,8 @@
       "issue": "caveats-2512/s2/101s"
     },
     "study/102s": {
-      "issue": "prose-2512/s6/102s",
-      "change": "c735adbc6a12c47b4970d3c12f82f1e703b4f78c5476568384061156ac9e5418"
+      "issue": "prose-2512/s9/102s",
+      "change": "9d715f7d069ec92c4edba79fc8484b2b56e173e07d8946fabd8a70208485723c"
     },
     "study/103s": {
       "issue": "onefact-2512",
@@ -374202,8 +374232,8 @@
       "change": "409f230afb77bffe7b5d6a623b75b5628f929965f3eb2b79b3d1776f0846c420"
     },
     "study/106s": {
-      "issue": "prose-2512/s6/106s",
-      "change": "46ffe36517c36354b03f9893c022254100a08df58b9b51ea712b5778bc41ae33"
+      "issue": "prose-2512/s9/106s",
+      "change": "a97231a5f5e5822993ad2c45e40170861eb7ac815cf495cc2746662e7498bbdd"
     },
     "study/107s": {
       "issue": "prose-2512/s3/107s",
@@ -374394,8 +374424,8 @@
       "issue": "caveats-2512/s9/50s"
     },
     "study/51s": {
-      "issue": "prose-2512/s6/51s",
-      "change": "63a5e2475c0c7b1b12844b11d06938261d1b1ef3fa3da7b8b303104edcf2cab4"
+      "issue": "prose-2512/s9/51s",
+      "change": "f5aa15998805969df2090521f7a15904bbb1d628a1a0b95a9c07c9f5fee70d66"
     },
     "study/52s": {
       "change": "dfadc25677cbc8e2c35106d17bedf5e385318a7f754a292311f0dab619941f4a",
@@ -374498,8 +374528,8 @@
       "change": "4f3f4ac9b5ddaaff337d232cafd725bb6163df605dcfe90f11952d4389bc3db6"
     },
     "study/75s": {
-      "issue": "prose-2512/s6/75s",
-      "change": "38f94b9da3982ecf6f8ef35fbb7388221bbb963d7971d691930ff084b113f1e1"
+      "issue": "prose-2512/s9/75s",
+      "change": "0e49a54d7d6ffd10bef959fa318555cf1675a5c2d995f24416832dda1c0c407d"
     },
     "study/76s": {
       "issue": "prose-2512/s8b/76s",
@@ -374598,8 +374628,8 @@
       "issue": "caveats-2512/s1/97s"
     },
     "study/98s": {
-      "issue": "prose-2512/s6/98s",
-      "change": "fc233c75b56cddedfbb8bd5a9411983cd89ec0991fec4e2a9dc0293c14a34c66"
+      "issue": "prose-2512/s9/98s",
+      "change": "9bda2ff3683c74a9f596263454c035b4efbac9ac56890532d0c77cda95ab9187"
     },
     "study/99s": {
       "issue": "prose-2512/s7/99s",
