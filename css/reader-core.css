@@ -44,7 +44,7 @@
 }
 :is(.mcq-confidence button,
     .drug-index input, .drug-index select,
-    #markBar button, #appTabs button) {
+    #markBar button) {
   border-color: var(--control);
   min-block-size: 44px;
 }
@@ -55,7 +55,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
   min-inline-size: 44px;
   min-block-size: 44px;
 }
-#bottomSlot #appTabs button { min-height: 48px; }
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {
@@ -531,7 +530,7 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 /* Exam date (js/study-plan.js), the only rules for it: the title above the calendar button, typed date and Clear; what it is for, the days left and Save below. The card and the text roles are those of every settings group. */
 body #panel [data-pane=tools] .settings-exam-date {display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
 .settings-exam-date .exam-date-calendar {position:relative;flex:none;inline-size:44px;block-size:44px;margin-inline:calc(-1*var(--row-pad-inline)) calc(var(--row-pad-inline) - 28px)}
-body #panel [data-pane=tools] .settings-exam-date>label {flex:0 0 100%;order:-1;margin:0 0 6px;color:var(--title);font:600 var(--small-size)/var(--small-line) var(--ui)}
+body #panel [data-pane=tools] .settings-exam-date>label {flex:0 0 100%;order:-1;margin:0 0 6px;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
 #examDatePicker {position:absolute;inset:0;inline-size:100%;block-size:100%;margin:0;padding:0;border:0;opacity:0;pointer-events:none}
 body #panel #examDatePick {display:flex;align-items:center;inline-size:44px;block-size:44px;padding:0 0 0 var(--row-pad-inline)}
 body #panel #examDateInput {
@@ -644,7 +643,7 @@ button.tip:active{background:var(--tint)}
 /* The filled main action is slimmer too. */
 .mcq-page [data-mcq="start"],.practice-result-actions .primary,button.primary.full{min-block-size:36px!important;font:600 var(--chrome-strong)/1.2 var(--ui)}
 /* Disclosure summaries used as section rows. */
-#panel[data-current-pane=tools] .settings-group>summary{font:600 var(--small-size)/var(--small-line) var(--ui);color:var(--title)}
+#panel[data-current-pane=tools] .settings-group>summary{font:700 var(--small-size)/var(--small-line) var(--ui);color:var(--title)}
 
 @media (max-width:480px){
   #reader.page{padding-right:max(34px,var(--gutter),env(safe-area-inset-right,0px))}
@@ -733,6 +732,10 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
+#copy .reading-ordinal-point {display:block;margin-inline-start:14px}
+#copy .reading-ordinal-point[data-reading-point=lead] {margin-block-start:10px}
+#copy .reading-ordinal-point[data-reading-point=next] {margin-block-start:6px}
+
 /* Reserve the right edge for the scroll controls on wide screens. */
 @media(min-width:1200px) {
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
@@ -760,7 +763,7 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 }
 
 /* Shared reading tables and book crops, including study summaries and feedback. */
-:is(#copy[data-summary-mode],#tableViewer,.cram-numbers) tbody tr>:first-child {font-weight:600}
+:is(#copy[data-summary-mode],#tableViewer,.cram-numbers) table:not(.visual-grid) tbody tr>:first-child {font-weight:700}
  .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
 #copy figure {margin:1.25em 0}
 #copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
@@ -942,7 +945,7 @@ body {background:var(--page);color:var(--ink)}
 #library #chapterRows .chapter-row-body{display:grid;gap:5px}
 #library #chapterRows .chapter-row-title{
   display:block;white-space:normal;overflow-wrap:break-word;word-break:normal;
-  color:var(--title);font:600 var(--row-title-size)/var(--row-title-line) var(--ui)
+  color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--ui)
 }
 #library #chapterRows .library-status{display:block;margin:0;color:var(--muted);font:400 var(--table-size)/var(--table-line) var(--ui)}
 #library #chapterRows .library-status:empty{display:none}
@@ -969,7 +972,7 @@ body.mark-bar-open #readerScroll{scroll-padding-block-end:calc(var(--tabs-height
 body #panel[open][data-primary=true]>[data-pane]:not([hidden]){padding-inline:var(--gutter);padding-block-start:calc(var(--active-header-height,52px) + var(--vv-top,0px) + 12px)}
 body #chapterHeader button.nav-trail-btn[hidden]{display:none!important}
 #copy.drug-index #drugResults .drug-entry>summary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:1px 12px;padding-block:10px}
-#copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:600 var(--row-title-size)/var(--row-title-line) var(--ui)}
+#copy.drug-index #drugResults .drug-entry>summary>strong{grid-column:1;font:700 var(--row-title-size)/var(--row-title-line) var(--ui)}
 #copy.drug-index #drugResults .drug-entry>summary>.drug-class{grid-column:1;font:400 var(--type-small)/1.3 var(--ui)}
 body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 var(--ui)}
 
@@ -985,8 +988,8 @@ body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!im
 #panel [data-pane=tools]>:is(.settings-appearance,.settings-exam-date){
   display:block;color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui)
 }
-#panel [data-pane=tools] .settings-label{color:var(--ink);font:600 var(--type-body)/1.5 var(--ui);white-space:nowrap}
-#panel [data-pane=tools] h2{color:var(--title);font:600 var(--small-size)/var(--small-line) var(--ui)}
+#panel [data-pane=tools] .settings-label{color:var(--ink);font:700 var(--type-body)/1.5 var(--ui);white-space:nowrap}
+#panel [data-pane=tools] h2{color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
 #panel [data-pane=tools] :is(.settings-controls,.settings-exam-date) :is(small,p[role=status],.meta){font:400 var(--type-small)/1.5 var(--ui)}
 #panel [data-pane=tools] :is(.exam-date-purpose,.backup-explainer){font:400 var(--type-small)/1.5 var(--ui)!important}
 
@@ -1007,7 +1010,7 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #panel [data-pane=practice] .practice-due[hidden] {display:none!important}
 #panel [data-pane=practice] #practicePaused {margin-block-end:8px}
 #panel [data-pane=practice] #practiceHarrison {width:100%;margin-block-end:8px;text-align:start}
-:is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:600 var(--small-size)/var(--small-line) var(--ui)}
+:is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:700 var(--small-size)/var(--small-line) var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-small)/1.35 var(--ui);color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due>span:last-child {grid-column:2;grid-row:1;align-self:center;color:inherit;font-size:0}
@@ -1136,10 +1139,10 @@ body #desk .dashboard-resume {
 }
 #desk .dashboard-resume .eyebrow {grid-column:1;margin:0;letter-spacing:0;font:400 var(--type-small)/1.35 var(--ui);color:var(--muted)}
 #desk :is(.dashboard-resume h2,.home-progress-title,#homeRecent h2) {
-  color:var(--title);font:600 var(--small-size)/var(--small-line) var(--ui)
+  color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)
 }
 #desk .dashboard-resume h2 {grid-column:1/-1;margin:0 0 14px}
-#desk .dashboard-resume h3 {grid-column:1;margin:0;color:var(--ink);font:600 var(--row-title-size)/var(--row-title-line) var(--ui)}
+#desk .dashboard-resume h3 {grid-column:1;margin:0;color:var(--ink);font:700 var(--row-title-size)/var(--row-title-line) var(--ui)}
 #desk .dashboard-resume:has(.eyebrow:not([hidden])) .resume-actions {grid-row:2 / span 2}
 #desk .resume-actions {grid-column:2;grid-row:2;display:inline-flex;align-items:center;gap:4px;min-height:32px;font:600 var(--type-small)/1.3 var(--ui);color:var(--accent)}
 body :is(#desk,#statsViewport) .home-coverage {display:flex;align-items:center;gap:12px;margin:0;padding:7px;min-height:0;color:var(--ink);text-decoration:none;font:400 var(--type-small)/1.35 var(--ui)}
@@ -1150,7 +1153,7 @@ body :is(#desk,#statsViewport) .home-coverage {display:flex;align-items:center;g
 :is(#desk,#statsViewport) .home-ring .stats-arc {stroke:var(--accent);animation:home-ring-entry .75s ease-out}
 :is(#desk,#statsViewport) .home-ring text {fill:var(--ink);font:600 23px var(--ui)}
 :is(#desk,#statsViewport) .home-bars {flex:1;display:grid;gap:clamp(4px,1.2dvh,12px);min-width:0}
-:is(#desk,#statsViewport) .home-bars-title {font:600 var(--small-size)/var(--small-line) var(--ui);color:var(--title)}
+:is(#desk,#statsViewport) .home-bars-title {font:700 var(--small-size)/var(--small-line) var(--ui);color:var(--title)}
 :is(#desk,#statsViewport) .home-bar {display:grid;grid-template-columns:auto minmax(min-content,1fr) auto;gap:1px 6px;align-items:center}
 :is(#desk,#statsViewport) .home-bar>span {overflow-wrap:normal;word-break:normal}
 :is(#desk,#statsViewport) .home-bar .ic {width:14px;height:14px;color:var(--muted)}
@@ -1189,7 +1192,7 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 #desk #homeRecent h2 {margin:0 var(--row-pad-inline) 4px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent li:nth-child(even) {background:var(--stripe)}
-#desk #homeRecent a {display:block;padding:5px 0;min-block-size:44px;font:600 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);text-decoration:none}
+#desk #homeRecent a {display:block;padding:5px 0;min-block-size:44px;font:700 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);text-decoration:none}
 @media (min-width:900px) {
   :is(#desk,#statsViewport) .home-bars {gap:var(--s1)}
 }
@@ -1207,8 +1210,6 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 :is(#desk,#statsViewport) .home-meter i {transition:width .6s ease;background:var(--accent)!important}
 @media(prefers-reduced-motion:reduce){:is(#desk,#statsViewport) .home-meter i{transition:none}}
 
-/* The first screen can navigate while the reader modules download. */
-#bottomSlot #appTabs>a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;color:var(--muted);text-decoration:none;font:400 var(--type-small)/1.1 var(--ui)}
 #readerTools{visibility:hidden}
 
 /* The shell and the live cards use the same rows. Preserve space for Resume
@@ -1238,7 +1239,7 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #reader #copy #chapter-notes,#panel [data-pane=contents]>.rows{display:none!important}
 #reader .reading-byline:empty {display:none}
 #reader #copy details.reading-sources {display:block}
-:is(#reader,#panel) details.reading-sources>summary {
+:is(#reader,#panel) details.reading-sources:not(:where(.chapter-sources))>summary {
   display:list-item; width:fit-content; cursor:pointer; color:var(--accent); padding-block:.3em;
 }
 #readerActions {display:none}
@@ -1254,8 +1255,6 @@ body:not(.reader-section-mode) #appTabs .exam-return {display:none}
 body #bottomSlot #appTabs .exam-return button {
   min-inline-size:0;white-space:normal;text-wrap:balance;line-height:1.15;color:var(--accent);font-weight:600;
 }
-#edgeSections {display:flex;align-items:center;gap:6px;min-block-size:44px;padding:0;
-  background:var(--surface);color:var(--accent);border:0;border-radius:8px;font:600 var(--type-small)/1.2 var(--ui)}
 #edgeSections[hidden],body:not(.reader-section-mode) #edgeSections,body:has(dialog[open]) #edgeSections {display:none}
 /* The button also reopens a hidden desktop outline. */
 body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
@@ -1271,18 +1270,23 @@ body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#reade
    A question return, notice or editor retains its own space. */
 body.reader-section-mode:has(#readerActions:not(.show-resume)>#edgeSections:not([hidden])):not(:has(
   #readerActions .exam-return, dialog[open], :is(#readerUpdateButton,#readerUpdateProgress,#highlightEditor,#markBar):not([hidden]))) {
-  & #readerActions {box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0}
-  & #bottomSlot #appTabs {padding-inline:0}
+  & #readerActions {
+    box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0;
+    padding-block:5px calc(6px + env(safe-area-inset-bottom,0px));
+  }
   @media (width < 900px) {
-    & #readerActions {padding:0 0 env(safe-area-inset-bottom,0px)}
-    & #edgeSections {flex-direction:column;justify-content:center;gap:0;inline-size:20%;font:400 11px/15px var(--ui);color:var(--muted);padding-block:5px 6px}
-    & #edgeSections .ic {width:20px;height:20px;margin-block:4px}
-    & #bottomSlot {inset-inline-start:20%}
+    --sections-column:calc((100% - 2 * var(--safe-side)) / 5);
+    & #readerActions {padding-inline:var(--safe-side)}
+    & #edgeSections {inline-size:20%}
+    & #bottomSlot {inset-inline-start:calc(var(--safe-side) + var(--sections-column))}
+    & #bottomSlot #appTabs {padding-inline:0 var(--safe-side)}
   }
   @media (width >= 900px) {
     --section-inset:max(16px,calc((var(--vv-width,100vw) - var(--app-column))/2 + 16px));
     & #readerActions {padding-inline:var(--section-inset)}
+    & #edgeSections {inline-size:108px}
     & #bottomSlot {inset-inline:calc(var(--section-inset) + 108px)}
+    & #bottomSlot #appTabs {padding-inline:0}
   }
 }
 #readerSectionOutline header {display:flex;align-items:center;justify-content:space-between}
@@ -1304,7 +1308,7 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
  #tableViewer .table-scroll {touch-action:pan-x pan-y;min-block-size:0;padding:8px}
  #tableViewer header {flex:none}
  #tableViewer[data-layout=grid] thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
- #imageZoom .zoom-title {flex:0 0 100%;min-inline-size:0;overflow-wrap:anywhere;font:600 var(--type-control)/1.3 var(--ui);text-align:start}
+ #imageZoom .zoom-title {flex:0 0 100%;min-inline-size:0;overflow-wrap:anywhere;font:700 var(--type-control)/1.3 var(--ui);text-align:start}
  #imageZoom .zoom-title:not([hidden]) {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
  #imageZoom.printed-table-viewer .zoom-caption {display:none}
  body #reader #copy table:not(.phone-records,.visual-grid) :is(td,th),body #tableViewer table:not(.phone-records,.visual-grid) :is(td,th) {
@@ -1491,6 +1495,7 @@ body #mcqViewport .practice-result .show-all {display:block;min-block-size:44px;
 }
 body {--bar-edge:var(--safe-side)}
 #chapterHeader {
+  --header-control:44px;
   --title-gutter:48px;
   display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(54px,auto) auto;
   direction:ltr;align-items:center;box-sizing:border-box;
@@ -1501,8 +1506,8 @@ body {--bar-edge:var(--safe-side)}
 }
 #chapterHeader.is-collapsed {transform:translateY(-100%);pointer-events:none}
 #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
-#chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:84px}
-#chapterHeader:has(#markUndoToast:not([hidden])) {--title-gutter:120px}
+#chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:calc(2 * var(--header-control))}
+#chapterHeader:has(#markUndoToast:not([hidden])) {--title-gutter:calc(3 * var(--header-control))}
 #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:relative;grid-area:1/1;min-inline-size:0;
   margin:0 calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
@@ -1515,19 +1520,16 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader #chapterSyllabus {display:none}
 #chapterHeader #chapterSyllabus:not(:empty) {display:block;color:var(--muted);font:500 13px/18px var(--ui)}
 #chapterHeader > :is(button,#markUndoToast) {
-  grid-area:1/1;z-index:1;justify-self:start;min-width:42px;min-height:44px;
+  grid-area:1/1;z-index:1;justify-self:start;min-width:var(--header-control);min-height:44px;
   padding:0;border:0;background:none;color:var(--blue);
 }
 #chapterHeader #markUndoToast button {min-width:44px;min-height:44px;padding:0;border:0;background:none}
 #chapterHeader #navBack {margin-inline-start:var(--bar-edge)}
-#chapterHeader #navForward {justify-self:end;margin-inline-end:var(--bar-edge)}
+#chapterHeader #navForward {margin-inline-start:calc(var(--bar-edge) + var(--header-control))}
 #chapterHeader :is(#headerNotebook,#guideSectionsButton) {justify-self:end;margin-inline-end:var(--bar-edge)}
-#chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + 42px)}
-#chapterHeader #markUndoToast {justify-self:end;margin-inline-end:calc(var(--bar-edge) + 84px)}
-#chapterHeader:has(>#navForward:not([hidden])) #headerNotebook {margin-inline-end:calc(var(--bar-edge) + 42px)}
-#chapterHeader:has(>#navForward:not([hidden])) #findToggle {justify-self:start;margin-inline:calc(var(--bar-edge) + 42px) 0}
-#chapterHeader:has(>#navForward:not([hidden])) #markUndoToast {justify-self:start;margin-inline:var(--bar-edge) 0}
-#chapterHeader :is(button,#navBack) svg,#appTabs svg {
+#chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + var(--header-control))}
+#chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control))}
+#chapterHeader :is(button,#navBack) svg {
   display:block;margin:auto;width:20px;height:20px;fill:none;stroke:currentColor;
   stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
 }
@@ -1549,15 +1551,21 @@ body {--bar-edge:var(--safe-side)}
   height:var(--nav-bar-height);padding:5px max(2px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) calc(6px + env(safe-area-inset-bottom,0px));
   background:var(--surface);border-block-start:1px solid var(--line);
 }
-#bottomSlot #appTabs > :is(a,button) {
+#bottomSlot #appTabs > :is(a,button),
+#edgeSections {
   display:grid;grid-template-rows:28px auto;place-items:center;position:relative;
   min-inline-size:0;min-block-size:47px;padding:0 2px;
   border:0;background:none;color:var(--muted);text-decoration:none;font:400 11px/15px var(--ui);
 }
 #bottomSlot #appTabs > [aria-current=page] {color:var(--blue);font-weight:700}
-#bottomSlot #appTabs > [aria-current=page] svg {
-  box-sizing:content-box;padding:3.5px 12px;border-radius:16px;color:var(--pill-text);background:var(--pill);
+.bottom-tab-icon {
+  inline-size:44px;block-size:27px;border-radius:16px;display:grid;place-items:center;
 }
+.bottom-tab-icon svg {
+  display:block;inline-size:20px;block-size:20px;fill:none;stroke:currentColor;
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;
+}
+#bottomSlot #appTabs > [aria-current=page] .bottom-tab-icon {color:var(--pill-text);background:var(--pill)}
 .reader-standalone #chapterHeader {position:sticky;top:0}
 .reader-standalone #chapterHeader #navBack {grid-area:1/1;justify-self:start;display:grid;place-items:center;width:44px;min-height:44px;color:var(--blue)}
 .reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
@@ -1608,7 +1616,7 @@ body #mcqViewport .directory-tools .directory-start[aria-disabled=true] {backgro
 
 /* Every disclosure has the same marker, with the closed direction set on its own summary. */
 body :is(#reader #copy,#panel,#library,#mcqViewport,#statsViewport,#flashcardView,.reader-standalone)
-  details:not(.book-note-entry,.chapter-sources,.chapter-misprints,[data-reading-extra=hams])>summary:not([hidden]),
+  details:not(.book-note-entry,.chapter-sources,.chapter-misprints,.answer-sources,[data-reading-extra=hams])>summary:not([hidden]),
 #desk details>summary:not([hidden]) {
   --fold-angle:-45deg;
   align-content:center;
@@ -1637,10 +1645,6 @@ body #reader #copy :is(.chapter-sources,.answer-sources)>summary {min-height:var
 body #reader #copy .chapter-sources>div {margin-block:.45em}
 body :is(#reader #copy,#panel #cramBody) :is(.reading-row-year,.book-sic) {display:inline;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 body :is(#reader #copy,#panel #cramBody) .reading-row-year {display:block;margin-block-start:3px}
-body #reader #copy[data-chapter-id^=law] :is(h2,h3,h4),
-body #reader #copy[data-chapter-id^=law] .law-lesson>h2 {
-  font:600 var(--type-heading)/1.35 var(--ui);margin-block:.7em .3em;
-}
 body #reader #copy[data-chapter-id^=law] blockquote {
   margin:.6em 0;padding:.5em .7em;border:0;border-radius:6px;
   background:var(--soft);font-size:var(--type-control);
@@ -1762,7 +1766,7 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 }
 #syllabusContent :is(p,li) {font:var(--content-text);margin-block:0 .55em}
 #syllabusContent {padding-block:8px 16px}
-#syllabusContent :is(h2,h3) {font:600 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
+#syllabusContent :is(h2,h3) {font:700 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
 #syllabusContent :is(ul,ol) {margin-inline:0;padding-inline-start:1.5em;list-style-position:outside}
 #syllabusContent li {padding-inline:0;text-align:start}
 
@@ -1796,7 +1800,8 @@ html body :is(#reader #copy,#panel #cramBody,#tableViewer,
 /* Shared captions and source lists. */
 body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusContent)
   :is(figcaption:not(.reading-table-subject),.book-media-caption:not(.reading-table-subject),.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
-      .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
+      .reading-sources :is(a,span,summary,button,p,bdi):not(:where(.chapter-sources>summary,.chapter-sources>summary *)),
+      .answer-sources :is(a,span,button,p,bdi):not(:where(summary *))) {
   font:var(--content-caption)!important;
   color:var(--muted);
   overflow-wrap:anywhere;
@@ -1809,7 +1814,8 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
-    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card) {
+    .read-references,.law-sources,.drug-entry,.drug-links,.cram-card):not(
+      :where(.chapter-sources,.chapter-misprints,[data-reading-extra=hams])) {
   margin-block:.55em;
   padding:0;
   border:0;
@@ -1909,7 +1915,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy .memory-hook {margin-block:24px}
 #copy .memory-hook .memory-aid-label {display:block;font:700 var(--small-size)/var(--small-line) var(--reading);color:var(--title)}
 #copy .memory-hook .hook-heading {margin-block:var(--heading-gap) 0;padding:0;border:0;background:transparent}
-#copy .memory-hook .hook-heading strong {font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
+#copy .memory-hook .hook-heading strong {display:block;margin-block-start:var(--heading-gap);font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
 #copy .reading-section-footer {margin:0 0 24px;padding:0;border:0}
 #copy a.reading-asked {
   position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:4px;min-height:44px;
@@ -1920,13 +1926,14 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy a.reading-asked::before {content:"";position:absolute;inset:6px 0;z-index:-1;border-radius:var(--radius);background:var(--next)}
 #copy a.reading-asked .ic {width:14px;height:14px}
 #copy [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key],[data-marked]),.reading-revealed-target) {display:none!important}
-#copy :is(.chapter-sources,.chapter-misprints,[data-reading-extra=hams]):not([hidden]) {
+:is(#copy :is(.chapter-sources,.chapter-misprints,[data-reading-extra=hams]),#mcqViewport .answer-sources):not([hidden]) {
   display:block;margin:0;padding:0;border:0;border-block-start:1px solid var(--line);background:none;
   & > summary:not([hidden]) {
     display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0 0;min-height:44px;
     font:700 13px/19px var(--ui)!important;color:var(--blue);margin:0;border:0;list-style:none;
   }
   & > summary::-webkit-details-marker,& > summary > .ic {display:none}
+  & > summary::before {content:none}
   & > summary::after {content:"+"}
   &[open] > summary::after {content:"−"}
 }
@@ -1966,7 +1973,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy.reading-copy p + .study-current-practice:not([hidden]) {margin-top:10px}
 #copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
 #copy .study-current-practice .hook-heading .ic {color:var(--amber)}
-#copy .mistake-trap .trap-label .ic {color:var(--wrong)}
+:is(#copy,#mcqViewport,#flashcardView) .mistake-trap .trap-label {color:var(--wrong)}
 #copy.reading-copy :is(.study-current-practice,.mistake-trap) :is(.note.reader-guidance,p:last-child:not([hidden])) {margin:0;padding:0;border:0;background:none;font:inherit}
 
 
@@ -1974,12 +1981,12 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   display:block;min-inline-size:0;max-inline-size:none;width:auto;
   margin:30px 0 var(--heading-gap);padding:0;border:0;overflow:visible;background:transparent;box-shadow:none;
   & > .reading-table-title {display:flow-root;margin:0 0 var(--heading-gap);text-align:start}
-  & .reading-table-subject {
+  & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
     font:700 var(--small-size)/var(--small-line) var(--reading);
     & :is(strong,b,em,a,p,span):not([data-marked]) {font:inherit;color:inherit}
   }
-  & .table-actions {float:inline-end;display:flex;margin:-4px 0 -10px;margin-inline-start:8px;gap:0}
+  & .table-actions {float:inline-end;display:flex;margin:-4px 0 -16px;margin-inline-start:8px;gap:0}
   & .table-actions button {
     display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;
     color:var(--blue);border:0;background:none;box-shadow:none;
@@ -2060,6 +2067,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
     grid-template-columns:repeat(var(--phone-detail-columns,2),minmax(0,1fr));
   }
 }
+:is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}
 #tableViewer .table-scroll {padding-inline:12px}
 #copy .reading-guidance-link {

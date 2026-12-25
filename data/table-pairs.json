@@ -1,1 +1,113 @@
-{"76": {"76-7": "Clinical features distinguishing HFrEF from HFpEF", "76-11": "HFpEF drug trials, primary outcomes, and clinical role"}}
+{
+ "9": {
+  "9-5": "Pupillary patterns, key exam features, and common causes"
+ },
+ "27": {
+  "27-2": "Preoperative frailty tools and surgical risk associations",
+  "27-4": "Geriatric 5 Ms applied to preoperative evaluation"
+ },
+ "42": {
+  "42-3": "Other frailty scales (Table 42-3)"
+ },
+ "43": {
+  "43-1": "Fall risk factors graded by prospective cohort evidence",
+  "43-3": "Fall prevention interventions compared by target group and effect"
+ },
+ "45": {
+  "45-1": "Syncope classification: reflex, orthostatic, cardiac, and mimics (Table 45-1)"
+ },
+ "46": {
+  "46-2": "Local wound care: cleansing and moisture-retentive dressings"
+ },
+ "47": {
+  "47-4": "Reversible causes and medications worsening continence",
+  "47-5": "Types of persistent urinary incontinence",
+  "47-9": "Types of persistent urinary incontinence",
+  "47-12": "Pharmacotherapy, procedures, devices, and catheters"
+ },
+ "49": {
+  "49-3": "SARC-F screening tasks and key testing details",
+  "49-4": "Grip strength and gait speed cutoffs by framework"
+ },
+ "51": {
+  "51-4": "Modifiable vs. nonmodifiable osteoporosis risk factors"
+ },
+ "55": {
+  "55-4": "Rehabilitation team roles and clinical focus areas"
+ },
+ "58": {
+  "58-4": "Delirium versus dementia, depression, and acute psychosis (Table 58-4)"
+ },
+ "59": {
+  "59-1": "Normal aging, MCI, and dementia diagnostic stages (Tables 59-1, 59-2)",
+  "59-2": "Normal aging, MCI, and dementia diagnostic stages (Tables 59-1, 59-2)",
+  "59-7": "Treatment and risk reduction"
+ },
+ "60": {
+  "60-8": "Antipsychotics and prescribing rules"
+ },
+ "63": {
+  "63-5": "Non-Alzheimer neurodegenerative syndromes (DLB, MSA, bvFTD, PSP, CBD)"
+ },
+ "68": {
+  "68-2": "ICD-11 chronic primary versus secondary pain categories",
+  "68-3": "Pain intensity scales and suitability in cognitive decline",
+  "68-4": "Multidimensional pain scales, formats, and clinical roles",
+  "68-6": "Opioid starting doses, rules, and safety traps",
+  "68-7": "NSAID dosing and avoidance rules in older adults",
+  "68-8": "Adjuvant analgesic starting doses, toxicities, and monitoring"
+ },
+ "75": {
+  "75-8": "Complication risks of percutaneous mitral balloon valvuloplasty",
+  "75-14": "Endocarditis antibiotic prophylaxis regimens by route and allergy",
+  "75-15": "Target international normalized ratio (INR) and aspirin therapy by prosthetic valve type"
+ },
+ "76": {
+  "76-7": "Clinical features distinguishing HFrEF from HFpEF",
+  "76-11": "HFpEF drug trials, primary outcomes, and clinical role"
+ },
+ "83": {
+  "83-1": "Prerenal, intrinsic, and postrenal causes of acute kidney injury",
+  "83-2": "Glomerulonephritis patterns, subtypes, and systemic causes"
+ },
+ "95": {
+  "95-1": "IPSS-R prognostic scoring variables and cutoffs in MDS",
+  "95-4": "Therapies and clinical caveats by MDS patient group",
+  "95-7": "Rai staging, clinical features, and management of CLL",
+  "95-11": "Prognostic scoring indices and adverse variables in lymphoma"
+ },
+ "98": {
+  "98-8": "Thyroid nodule ultrasound suspicion criteria and FNA actions"
+ },
+ "99": {
+  "99-1": "Diagnostic glycemic cutoffs for prediabetes and diabetes",
+  "99-6": "Hazzard glycemic targets by health tier and hypoglycemia-risk drugs",
+  "99-11": "Noninsulin glucose-lowering drug classes, outcomes, and geriatric cautions",
+  "99-12": "Insulin action profiles by onset, peak, and duration"
+ },
+ "100": {
+  "100-2": "Myositis autoantibody frequencies and key clinical phenotypes",
+  "100-4": "Giant cell arteritis findings and positive likelihood ratios"
+ },
+ "101": {
+  "101-10": "Drug-induced lupus culprits, incidence, and serologic pearls"
+ },
+ "104": {
+  "104-1": "Empiric antimicrobial regimens for common infections in older adults"
+ },
+ "105": {
+  "105-2": "Risk factors for resistant and aspiration pneumonia pathogens",
+  "105-6": "Pneumonia severity scores, thresholds, and care settings",
+  "105-7": "Pneumonia severity scores, thresholds, and care settings",
+  "105-8": "Empiric pneumonia antibiotic regimens by clinical setting",
+  "105-12": "Active tuberculosis treatment regimens, durations, and intolerances"
+ },
+ "106": {
+  "106-1": "Bacteriuria and urinary tract infection diagnostic criteria",
+  "106-2": "Whether to screen or treat asymptomatic bacteriuria by group",
+  "106-3": "Long-term care UTI criteria with and without catheters",
+  "106-4": "Long-term care UTI criteria with and without catheters",
+  "106-5": "Catheter-associated UTI signs and thresholds across guidelines",
+  "106-6": "Oral antibiotic dosing and cautions for simple cystitis"
+ }
+}

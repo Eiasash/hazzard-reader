@@ -46,14 +46,14 @@
    color:var(--title);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);font-weight:600
  }
  .drug-brand-match {color:var(--muted);font-size:var(--type-label)}
-#copy.drug-index .drug-letter-heading {font:600 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);background:var(--pale);border-block-end:1px solid var(--line);margin:10px 0 0;padding-block:6px}
+#copy.drug-index .drug-letter-heading {font:700 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);background:var(--pale);border-block-end:1px solid var(--line);margin:10px 0 0;padding-block:6px}
 #copy.drug-index details.drug-entry {padding:0;scroll-margin-block-start:calc(var(--reading-top-clearance,var(--active-header-height,48px)) + 8px)}
 #copy.drug-index details.drug-entry>summary {display:grid;grid-template-columns:minmax(0,1fr);gap:1px;align-content:center;padding:.3em 1.35em .3em 0;}
 #copy.drug-index .drug-body a{align-items:center;overflow-wrap:anywhere;font-size:var(--type-label);line-height:1.4;box-sizing:border-box}
 #copy.drug-index .drug-body li>small{display:block;color:var(--muted);font-size:var(--type-small);line-height:1.4;margin:2px 0 4px}
 #copy.drug-index .drug-body .drug-loading,.drug-body .drug-loading{min-height:72px;display:flex;align-items:center;margin:0;padding:8px 0;color:var(--muted)}
 #copy.drug-index details.drug-links{margin:0;padding:0}
-#reader #copy.drug-index .drug-body .drug-links>h3{margin:0 0 2px;font:600 var(--type-control)/1.3 var(--ui)}
+#reader #copy.drug-index .drug-body .drug-links>h3{margin:0 0 2px;font:700 var(--type-control)/1.3 var(--ui)}
 .drug-body details[data-drug-section="chapter"]:has(.drug-more-passages[aria-expanded="false"]) .drug-excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:calc(4px * var(--fs,1))}
 .drug-body details[data-drug-section="chapter"]:has(.drug-more-passages[aria-expanded="false"]) li{margin-bottom:calc(4px * var(--fs,1))}
 .drug-body .drug-links>summary{padding:calc(6px * var(--fs,1)) 0}

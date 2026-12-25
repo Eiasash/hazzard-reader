@@ -43,7 +43,7 @@
 }
 :is(.mcq-confidence button,
     .drug-index input, .drug-index select,
-    #markBar button, #appTabs button) {
+    #markBar button) {
   border-color: var(--control);
   min-block-size: 44px;
 }
@@ -54,7 +54,6 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
   min-inline-size: 44px;
   min-block-size: 44px;
 }
-#bottomSlot #appTabs button { min-height: 48px; }
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {

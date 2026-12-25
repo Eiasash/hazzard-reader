@@ -197,40 +197,39 @@ function paragraphText(p){
 const wordCount=text=>[...text.matchAll(/[\p{L}\p{N}]+(?:['’.-][\p{L}\p{N}]+)*/gu)].length;
 const sentenceAbbreviation=/(?:\b(?:vs|e\.g|i\.e|dr|mr|mrs|prof|fig|pp?|et al|cf|approx|no|ref|vol|dept|st|incl)\.|\b\p{Lu}\.)["”’)\]]*$/iu;
 const linkedStart=/^(?:(?:however|this|these|it|those|they|therefore|similarly|consequently|thus|for example|for instance|in contrast|in addition)\b|(?:עם זאת|לדוגמה|בניגוד לכך|לכן|זאת|אלו)\s)/iu;
+const lastResort=/^(?:however|this)\b/iu;
 function sentenceBreaks(text){
-  const total=wordCount(text);
-  if(total<=65)return [];
-  const sentences=HazzardHighlighter.sentences(text);
-  let words=0;
-  const choices=[];
-  for(let i=0;i<sentences.length-1;i++){
-    const {text:sentence}=sentences[i];
-    words+=wordCount(sentence);
-    const next=sentences[i+1];
-    if(sentenceAbbreviation.test(sentence.trimEnd())||linkedStart.test(next.text.trimStart()))continue;
-    choices.push({at:next.start+next.text.search(/\S/),words});
-  }
   const cuts=[];
-  let used=0;
-  for(let i=0;total-used>65&&i<choices.length;){
-    while(i<choices.length&&choices[i].words-used<40)i++;
-    if(i===choices.length||total-choices[i].words<12)break;
-    // Prefer a break near 50 words. A dependent sentence stays with its lead-in,
-    // even if the resulting paragraph is longer.
-    let chosen=choices[i++];
-    while(i<choices.length&&choices[i].words-used<=60&&total-choices[i].words>=12
-          &&Math.abs(choices[i].words-used-50)<Math.abs(chosen.words-used-50)){
-      chosen=choices[i++];
+  function split(block,offset){
+    const total=wordCount(block);
+    if(total<=65)return;
+    const sentences=HazzardHighlighter.sentences(block),choices=[];
+    let words=0;
+    for(let i=0;i<sentences.length-1;i++){
+      const {text:sentence}=sentences[i],next=sentences[i+1],start=next.text.search(/\S/);
+      words+=wordCount(sentence);
+      if(words<18||total-words<18||start<0||sentenceAbbreviation.test(sentence.trimEnd()))continue;
+      const lead=next.text.slice(start).replace(/^[“"‘'(\[]+/u,'');
+      choices.push({at:next.start+start,words,dependent:linkedStart.test(lead),lastResort:lastResort.test(lead)});
     }
-    cuts.push(chosen.at);used=chosen.words;
+    let options=choices.filter(choice=>!choice.dependent);
+    if(!options.length&&total>90)options=choices.filter(choice=>choice.lastResort);
+    if(!options.length)return;
+    const target=Math.min(50,total-18);
+    const choice=options.reduce((best,item)=>Math.abs(item.words-target)<Math.abs(best.words-target)?item:best);
+    cuts.push(offset+choice.at);
+    // Re-evaluate each displayed block on its own terms. The sentence segmenter
+    // can read punctuation differently at a fresh start.
+    split(block.slice(0,choice.at),offset);
+    split(block.slice(choice.at),offset+choice.at);
   }
+  split(text,0);
   return cuts;
 }
-function ordinalBreaks(text){
-  const candidates=[...text.matchAll(/(?:^|\s)\(([A-Za-z]|[1-9]\d?)\)\s(?=\S)/g)];
+function ordinalGroups(text){
   const groups=[];
   let sequence=[];
-  for(const hit of candidates){
+  for(const hit of text.matchAll(/(?:^|\s)\(([A-Za-z]|[1-9]\d?)\)\s(?=\S)/g)){
     const key=hit[1],numeric=/^\d/.test(key);
     const kind=numeric?'number':key===key.toUpperCase()?'upper':'lower';
     const index=numeric?Number(key):key.toLowerCase().charCodeAt(0)-96;
@@ -239,11 +238,11 @@ function ordinalBreaks(text){
     }else if(!sequence.length||sequence[0].kind!==kind||index!==sequence.length+1){
       sequence=[];continue;
     }
-    const at=hit.index+hit[0].indexOf('(');
-    sequence.push({at,kind});
+    sequence.push({at:hit.index+hit[0].indexOf('('),kind});
   }
-  return groups.filter(group=>group.length>=3).flatMap(group=>group.map(item=>item.at)).filter(at=>at>0&&text.slice(0,at).trim());
+  return groups.filter(group=>group.length>=3).map(group=>group.map(item=>item.at));
 }
+
 function insertParagraphBreak(p,pieces,offset,kind){
   const piece=pieces.findLast(item=>item.start<=offset);
   if(!piece||offset-piece.start>=piece.node.length)return;
@@ -295,18 +294,78 @@ function mergeBookContinuations(root){
     if(/^[“"‘'(\[]*\p{Lu}/u.test(rest)&&rest.length>14)strong.classList.add('book-lead');
   }
 }
-function layOutParagraphs(root,book){
-  if(book)mergeBookContinuations(root);
-  for(const p of root.querySelectorAll(bookParagraph)){
-    if(p.closest('table,figure,summary,.read-inline-question,.read-exam-source,.chapter-sources,.chapter-misprints,.note,.study-current-practice,.inline-tip,[data-reader-metadata]'))continue;
-    if(p.querySelector('img,svg,br,.reading-paragraph-break')||p.textContent.length<35)continue;
+const excludedParagraphs='table,figure,summary,.read-inline-question,.read-exam-source,.chapter-sources,.chapter-misprints,.note,.study-current-practice,.inline-tip,[data-reader-metadata]';
+function readingParagraphs(root){
+  return [...root.querySelectorAll(bookParagraph)].filter(p=>!p.closest(excludedParagraphs)&&!p.querySelector('img,svg'));
+}
+function layOutOrdinalPoints(root){
+  const touched=new Set();
+  for(const p of readingParagraphs(root)){
+    if(!/\([Aa1]\)/u.test(p.textContent))continue;
+    const {text}=paragraphText(p),groups=ordinalGroups(text);
+    if(!groups.length)continue;
+    const sentences=HazzardHighlighter.sentences(text);
+    const ids=new Map([...p.querySelectorAll('[id]')].map(el=>[el.id,el])),gaps=new Set();
+    for(let g=groups.length-1;g>=0;g--){
+      const points=groups[g],first=points[0],last=points.at(-1);
+      const lead=sentences.find(sentence=>sentence.end>first);
+      const hasLead=lead&&lead.start>(groups[g-1]?.at(-1)??-1);
+      const leadStart=hasLead?lead.start+lead.text.search(/\S/):first;
+      const sentenceEnd=sentences.find(sentence=>sentence.end>last)?.end??text.length;
+      const next=groups[g+1]?.[0],end=Math.min(sentenceEnd,next??text.length);
+      if(end<text.length&&end!==next)gaps.add(end);
+      for(let i=points.length-1;i>=0;i--){
+        const start=points[i],stop=points[i+1]??end;
+        const {pieces}=paragraphText(p);
+        const from=pieces.findLast(piece=>piece.start<=start),to=pieces.findLast(piece=>piece.start<stop);
+        if(!from||!to)continue;
+        const range=document.createRange(),item=document.createElement('span');
+        range.setStart(from.node,start-from.start);
+        range.setEnd(to.node,stop-to.start);
+        item.className='reading-ordinal-point';
+        item.dataset.readingPoint=i?'next':leadStart<first&&text.slice(leadStart,first).trim()?'lead':'first';
+        // A point can cross registered spans. Keep their ordered fragments in
+        // the same unit before restoring notebook marks on the mounted prose.
+        item.append(range.extractContents());
+        range.insertNode(item);
+        for(const el of item.querySelectorAll('[id]'))if(ids.get(el.id)!==el)el.removeAttribute('id');
+        for(const part of item.querySelectorAll('[data-unit]')){
+          const unit=reader.unitMap.get(part.dataset.unit);
+          if(unit&&!unit.parts.includes(part)){unit.parts.push(part);touched.add(unit);}
+        }
+      }
+      if(leadStart>0&&leadStart<first)gaps.add(leadStart);
+    }
+    const {pieces}=paragraphText(p);
+    for(const at of [...gaps].sort((a,b)=>b-a))insertParagraphBreak(p,pieces,at,'paragraph');
+  }
+  for(const unit of touched)unit.parts.sort((a,b)=>a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1);
+}
+function layOutParagraphs(root){
+  for(const p of readingParagraphs(root)){
+    if(p.textContent.length<35)continue;
     const {text,pieces}=paragraphText(p);
-    const ordinal=ordinalBreaks(text);
-    const cuts=new Map(sentenceBreaks(text).map(at=>[at,'paragraph']));
-    for(const at of ordinal)if(!cuts.has(at))cuts.set(at,'line');
-    for(const [at,kind] of [...cuts].sort((a,b)=>b[0]-a[0]))insertParagraphBreak(p,pieces,at,kind);
+    const edges=new Set([0,text.length]);
+    if(p.querySelector('.reading-ordinal-point,.reading-paragraph-break,br')){
+      let last=null;
+      for(const {node,start} of pieces){
+        const point=node.parentElement.closest('.reading-ordinal-point');
+        if(point!==last){edges.add(start);last=point;}
+      }
+      for(const gap of p.querySelectorAll('.reading-paragraph-break,br')){
+        const following=pieces.find(({node})=>gap.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING);
+        if(following)edges.add(following.start);
+      }
+    }
+    const bounds=[...edges].sort((a,b)=>a-b),cuts=[];
+    for(let i=1;i<bounds.length;i++){
+      const start=bounds[i-1];
+      for(const at of sentenceBreaks(text.slice(start,bounds[i])))cuts.push(start+at);
+    }
+    for(const at of cuts.sort((a,b)=>b-a))insertParagraphBreak(p,pieces,at,'paragraph');
   }
 }
+
 
 async function decorateArticle(stale){
 // Units are registered by now; show the topic order before the Cram, evidence and practice decorations.
@@ -316,6 +375,7 @@ if(/^(?:\d+s?|laws|articles)$/.test(reader.cid))HazzardChapterContent.foldPracti
   const unit=reader.unitMap.get(part.dataset.unit);
   if(unit&&!unit.parts.includes(part))unit.parts.push(part);
 });
+layOutOrdinalPoints(reader.copy);
 await restoreChapterHighlights(stale);
 if(stale())return;
 foldFrontEditorialNotes(reader.copy,reader.cid);
@@ -573,7 +633,7 @@ if(reader.unplacedRanges.length||reader.highlightHistory.length){
 }
 await installTableViewer();
 if(stale())return;
-layOutParagraphs(reader.copy,/^\d+$/.test(reader.cid));
+if(/^\d+$/.test(reader.cid))mergeBookContinuations(reader.copy);
 if(reader.copy.querySelector('[data-point]'))syncPointBadges(reader.copy);
 }
 function revealKeptPassage(card){
@@ -598,5 +658,5 @@ function revealKeptPassage(card){
   landOnMatch(range,range.startContainer.parentElement);
   return true;
 }
-return {foldFrontEditorialNotes, decorateArticle, revealKeptPassage};
+return {foldFrontEditorialNotes, decorateArticle, layOutParagraphs, revealKeptPassage};
 };

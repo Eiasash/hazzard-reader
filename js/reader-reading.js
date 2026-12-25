@@ -1124,8 +1124,21 @@ function showNotebookArrival(parts,snippet=''){
   const landing=nodes.find(node=>node.matches('[data-mark-key]'))||nodes[0].closest('[data-mark-key]')||nodes[0];
   if(!landing.hasAttribute('tabindex'))landing.tabIndex=-1;
   landing.focus({preventScroll:true});
-  const first=ranges.flatMap(r=>[...r.getClientRects()]).find(rect=>rect.height>0),viewport=readerScroll.getBoundingClientRect(),topEdge=readingTopEdge();
-  if(first&&(first.top<topEdge||first.bottom>viewport.bottom))readerScroll.scrollTop+=first.top-topEdge-Math.max(24,(viewport.bottom-topEdge)*.25);
+  const align=()=>{
+    const first=ranges.flatMap(r=>[...r.getClientRects()]).find(rect=>rect.height>0);
+    const viewport=readerScroll.getBoundingClientRect(),topEdge=readingTopEdge();
+    if(first&&(first.top<topEdge||first.bottom>viewport.bottom)){
+      readerScroll.scrollTop+=first.top-topEdge-Math.max(24,(viewport.bottom-topEdge)*.25);
+    }
+  };
+  align();
+  const copy=host.copy,href=location.href,until=host.landingUntil,top=readerScroll.scrollTop;
+  // A just-mounted table may change height on the next frame. Keep this
+  // arrival on its saved words unless the reader has already moved on.
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(host.copy!==copy||location.href!==href||host.landingUntil!==until||Math.abs(readerScroll.scrollTop-top)>1)return;
+    align();
+  }));
   clearTimeout(notebookArrivalTimer);for(const node of arrivalParts)node.classList.remove('notebook-arrival-fallback');arrivalParts=[];
   if(window.Highlight&&CSS.highlights)CSS.highlights.set('notebook-arrival',new Highlight(...ranges));
   else{arrivalParts=nodes;for(const node of nodes)node.classList.add('notebook-arrival-fallback');}
@@ -1555,6 +1568,7 @@ async function loadArticle(id,force,isCurrent,superseded){
          HazzardReading.finishSources(host.copy,host.cid,chEntry?.title);
          await HazzardReading.compose(host.copy,host.cid);
          if(stale())return;
+         host.chapterReader.layOutParagraphs(host.copy);
         disableTextDrag(host.copy);
        }else if(id==='drugs'){await HazzardLoadScript('js/drug-index.js');if(stale())return;await HazzardDrugs.mount(host.copy);if(stale())return;}
     }

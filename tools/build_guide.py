@@ -440,7 +440,7 @@ body{margin:0;background:var(--page);color:var(--ink);font:400 var(--page-size)/
 main{max-width:500px;margin:0 auto;padding:var(--heading-gap) max(var(--gutter),env(safe-area-inset-right)) calc(3.75rem + env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-left))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}
 section{margin:0 0 28px}
-h2{margin:0 0 8px;color:var(--title);font:600 var(--section-size)/var(--section-line) var(--ui)}
+h2{margin:0 0 8px;color:var(--title);font:700 var(--section-size)/var(--section-line) var(--ui)}
 figure{position:relative;margin:0 0 8px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
 img{display:block;width:100%;height:auto}
  :root[data-theme=dark] .guide-light,:root:not([data-theme=dark]) .guide-dark{display:none}
@@ -458,14 +458,18 @@ img{display:block;width:100%;height:auto}
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>
 <ol hidden id="guideSectionsList" class="section-picker-list sheet-list">%(contents)s</ol>
-<div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
-<a href="./?home=1" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
-<a href="./?tab=chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
-<a href="./?practice=1"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
-<a href="./?tab=settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
-</nav></div>
+%(navigation)s
 </body></html>
 '''
+
+
+def navigation():
+    # Use the app's initial links and icon artwork in the standalone guide.
+    index=(ROOT / 'index.html').read_text(encoding='utf-8')
+    start='<div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">'
+    nav=index.split(start,1)[1].split('</nav></div>',1)[0]
+    nav=nav.replace('href="?', 'href="./?').replace('href="./?home=1"', 'href="./?home=1" aria-current="page"')
+    return start+nav+'</nav></div>'
 
 
 def main():
@@ -514,7 +518,7 @@ def main():
         browser.close()
     server.shutdown()
     body=''.join(section+'</section>\n' for section in sections.values())
-    page_html = PAGE.replace('%(contents)s',''.join(contents)).replace('%(steps)s',body)
+    page_html = PAGE.replace('%(contents)s',''.join(contents)).replace('%(steps)s',body).replace('%(navigation)s',navigation())
     # A partial refresh still ships every referenced image. Count shared images once.
     assets = set(re.findall(r'src="(guide/[^"]+\.webp)"', page_html))
     total = len(page_html.encode('utf-8')) + sum(

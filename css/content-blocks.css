@@ -18,7 +18,7 @@
 }
 #syllabusContent :is(p,li) {font:var(--content-text);margin-block:0 .55em}
 #syllabusContent {padding-block:8px 16px}
-#syllabusContent :is(h2,h3) {font:600 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
+#syllabusContent :is(h2,h3) {font:700 var(--type-heading)/1.3 var(--ui);margin-block:1em .45em}
 #syllabusContent :is(ul,ol) {margin-inline:0;padding-inline-start:1.5em;list-style-position:outside}
 #syllabusContent li {padding-inline:0;text-align:start}
 
@@ -52,7 +52,8 @@ html body :is(#reader #copy,#panel #cramBody,#tableViewer,
 /* Shared captions and source lists. */
 body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusContent)
   :is(figcaption:not(.reading-table-subject),.book-media-caption:not(.reading-table-subject),.section-sources,.reading-sources,.answer-sources,.memory-aid-source,.mcq-source-row,
-      .reading-sources :is(a,span,summary,button,p,bdi),.answer-sources :is(a,span,button,p,bdi)) {
+      .reading-sources :is(a,span,summary,button,p,bdi):not(:where(.chapter-sources>summary,.chapter-sources>summary *)),
+      .answer-sources :is(a,span,button,p,bdi):not(:where(summary *))) {
   font:var(--content-caption)!important;
   color:var(--muted);
   overflow-wrap:anywhere;
@@ -65,7 +66,8 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
-    .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card) {
+    .read-references,.law-sources,.drug-entry,.drug-links,.cram-card):not(
+      :where(.chapter-sources,.chapter-misprints,[data-reading-extra=hams])) {
   margin-block:.55em;
   padding:0;
   border:0;
@@ -165,7 +167,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy .memory-hook {margin-block:24px}
 #copy .memory-hook .memory-aid-label {display:block;font:700 var(--small-size)/var(--small-line) var(--reading);color:var(--title)}
 #copy .memory-hook .hook-heading {margin-block:var(--heading-gap) 0;padding:0;border:0;background:transparent}
-#copy .memory-hook .hook-heading strong {font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
+#copy .memory-hook .hook-heading strong {display:block;margin-block-start:var(--heading-gap);font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
 #copy .reading-section-footer {margin:0 0 24px;padding:0;border:0}
 #copy a.reading-asked {
   position:relative;isolation:isolate;display:inline-flex;align-items:center;gap:4px;min-height:44px;
@@ -176,13 +178,14 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy a.reading-asked::before {content:"";position:absolute;inset:6px 0;z-index:-1;border-radius:var(--radius);background:var(--next)}
 #copy a.reading-asked .ic {width:14px;height:14px}
 #copy [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key],[data-marked]),.reading-revealed-target) {display:none!important}
-#copy :is(.chapter-sources,.chapter-misprints,[data-reading-extra=hams]):not([hidden]) {
+:is(#copy :is(.chapter-sources,.chapter-misprints,[data-reading-extra=hams]),#mcqViewport .answer-sources):not([hidden]) {
   display:block;margin:0;padding:0;border:0;border-block-start:1px solid var(--line);background:none;
   & > summary:not([hidden]) {
     display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0 0;min-height:44px;
     font:700 13px/19px var(--ui)!important;color:var(--blue);margin:0;border:0;list-style:none;
   }
   & > summary::-webkit-details-marker,& > summary > .ic {display:none}
+  & > summary::before {content:none}
   & > summary::after {content:"+"}
   &[open] > summary::after {content:"−"}
 }
@@ -222,7 +225,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy.reading-copy p + .study-current-practice:not([hidden]) {margin-top:10px}
 #copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
 #copy .study-current-practice .hook-heading .ic {color:var(--amber)}
-#copy .mistake-trap .trap-label .ic {color:var(--wrong)}
+:is(#copy,#mcqViewport,#flashcardView) .mistake-trap .trap-label {color:var(--wrong)}
 #copy.reading-copy :is(.study-current-practice,.mistake-trap) :is(.note.reader-guidance,p:last-child:not([hidden])) {margin:0;padding:0;border:0;background:none;font:inherit}
 
 
@@ -230,12 +233,12 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   display:block;min-inline-size:0;max-inline-size:none;width:auto;
   margin:30px 0 var(--heading-gap);padding:0;border:0;overflow:visible;background:transparent;box-shadow:none;
   & > .reading-table-title {display:flow-root;margin:0 0 var(--heading-gap);text-align:start}
-  & .reading-table-subject {
+  & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
     font:700 var(--small-size)/var(--small-line) var(--reading);
     & :is(strong,b,em,a,p,span):not([data-marked]) {font:inherit;color:inherit}
   }
-  & .table-actions {float:inline-end;display:flex;margin:-4px 0 -10px;margin-inline-start:8px;gap:0}
+  & .table-actions {float:inline-end;display:flex;margin:-4px 0 -16px;margin-inline-start:8px;gap:0}
   & .table-actions button {
     display:grid;place-items:center;width:27px;min-height:36px;margin:0;padding:0;
     color:var(--blue);border:0;background:none;box-shadow:none;
@@ -316,6 +319,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
     grid-template-columns:repeat(var(--phone-detail-columns,2),minmax(0,1fr));
   }
 }
+:is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}
 #tableViewer .table-scroll {padding-inline:12px}
 #copy .reading-guidance-link {

@@ -1,7 +1,7 @@
 .law-cards{text-align:start;margin:0 0 20px;border:1px solid var(--rule);border-radius:8px;font:400 var(--type-label)/1.5 var(--ui);overflow-wrap:anywhere}
-.law-cards>summary{min-height:48px;box-sizing:border-box;padding:12px;font-weight:600;cursor:pointer}
+.law-cards>summary{min-height:48px;box-sizing:border-box;padding:12px;font-weight:700;cursor:pointer}
 .law-card{padding:14px 0;border-top:1px solid var(--rule)}
-.reading-copy .law-card h2,.reading-copy .law-card h3{font:600 var(--type-control)/1.4 var(--ui);margin:0 0 8px}
+.reading-copy .law-card h2,.reading-copy .law-card h3{font:700 var(--small-size)/var(--small-line) var(--ui);margin:0 0 8px}
 .reading-copy .law-card ul{margin:0 0 10px;padding-inline-start:20px}
 .reading-copy .law-card li{margin:0 0 6px}
 .law-card .exam-evidence{margin:0;gap:6px;display:flex}

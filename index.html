@@ -72,7 +72,7 @@ window.HazzardTransient = (() => {
 // One icon set for the whole site, drawn on a 24 px grid in the tab bar's stroke style. Plain inline paths:
 // a sprite with <use> made a hidden copy of every icon and slowed Home's first style pass.
 const HAZZARD_ICONS = {
-  full: '<path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/>',
+  full: '<path d="M14 4h6v6m0-6-6 6M4 14v6h6m-6 0 6-6"/>',
   undo: '<path d="M9 6l-5 5 5 5m-5-5h10a5 5 0 0 1 5 5v3"/>',
   warning: '<path d="M10.3 4.6 2.8 18a1.5 1.5 0 0 0 1.3 2.2h15.8a1.5 1.5 0 0 0 1.3-2.2L13.7 4.6a2 2 0 0 0-3.4 0ZM12 9v4m0 3.5h.01"/>',
   back: '<path d="M14.5 5.5 8 12l6.5 6.5"/>',
@@ -751,11 +751,11 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <ul class="rows" id="chapterRows"></ul>
 </div>
 </main><div id="bottomSlot"><nav id="appTabs" aria-label="Main navigation">
-<a href="?home=1" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h14V9M10 21v-7h4v7"/></svg><span>Home</span></a>
-<a href="?tab=chapters" data-tab="chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h7l2 2 2-2h7v15h-7l-2 2-2-2H3zM12 6v15"/></svg><span>Chapters</span></a>
-<a href="?practice=1" data-panel="practice" data-tab="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 5-5M8 16h8"/></svg><span>Practice</span></a>
-<a href="?tab=settings" data-panel="tools" data-tab="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m9 3 1-2h4l1 2 2 1 2-.3 2 3-1.1 1.8.1 2.2 1.5 1.6-1 3.5-2.2.5-1.6 1.6-.5 2.1-3.5 1-1.7-1.4-2.2-.1L6.9 21l-3-2 .3-2-1.1-2L1 14v-4l2-1 1-2-.3-2 3-2L9 4z"/></svg><span>Settings</span></a>
-</nav></div><nav id="fastScroll" class="scroll-inactive" aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
+<a href="?home=1" data-tab="home"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 9-8 9 8M6 9v11h12V9m-8 11v-6h4v6"/></svg></span><span>Home</span></a>
+<a href="?tab=chapters" data-tab="chapters"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.4C9.3 4.8 6.2 4.5 3.3 5.3v13c2.9-.8 6-.5 8.7 1.1m0-13c2.7-1.6 5.8-1.9 8.7-1.1v13c-2.9-.8-6-.5-8.7 1.1m0-13v13"/></svg></span><span>Chapters</span></a>
+<a href="?practice=1" data-panel="practice" data-tab="practice"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h10m-7 7 3 3L21 5"/></svg></span><span>Practice</span></a>
+<a href="?tab=settings" data-panel="tools" data-tab="tools"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m10 3.6-.6 2.2-1.6.9-2.2-.6-1.8 3.1 1.6 1.6v1.9l-1.6 1.6 1.8 3.1 2.2-.6 1.6.9.6 2.2h3.6l.6-2.2 1.6-.9 2.2.6 1.8-3.1-1.6-1.6v-1.9l1.6-1.6-1.8-3.1-2.2.6-1.6-.9-.6-2.2Z"/><circle cx="11.8" cy="11.8" r="2.5"/></svg></span><span>Settings</span></a>
+</nav></div><template id="edgeSectionsTemplate"><button id="edgeSections" type="button" data-panel="contents" aria-controls="panel"><span class="bottom-tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h12M8 12h12M8 18h12M4 6h.1M4 12h.1M4 18h.1"/></svg></span><span>Sections</span></button></template><nav id="fastScroll" class="scroll-inactive" aria-label="Fast scroll"><button type="button" id="fastScrollTop" aria-label="Jump to top" title="Jump to top">↑</button><div id="fastScrollTrack" aria-hidden="true"><div id="fastScrollThumb"></div></div><button type="button" id="fastScrollBottom" aria-label="Jump to bottom" title="Jump to bottom">↓</button></nav><button id="readerTools" class="reader-tools" data-panel="tools" aria-label="Reading tools" aria-controls="panel" aria-expanded="false" aria-haspopup="dialog" title="Reading tools"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 3v18M12 3v18M19 3v18"/><path d="M2 8h6M9 16h6M16 7h6" stroke-width="3"/></svg></button>
 
 <div id="highlightEditor" role="group" aria-label="Highlight tools" hidden>
   <div class="mark-row action-bar"><div id="inkStyle" role="group" aria-label="Highlight colour"></div>

@@ -5,7 +5,7 @@
 #panel[data-current-pane="tools"] .settings-controls { grid-column:1 / -1; }
 [data-pane="whatsNew"] { overflow-wrap:anywhere; }
 .release-entry { border-block-end:1px solid var(--rule); padding-block:8px 12px; }
-.release-entry h2,.release-entry h3 {margin-block:4px 8px;color:var(--title);font:600 var(--small-size)/var(--small-line) var(--ui)}
+.release-entry h2,.release-entry h3 {margin-block:4px 8px;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--ui)}
 .release-entry ul { padding-inline-start:22px; }
 .release-entry li {margin-block:8px;font:400 var(--page-size)/var(--page-line) var(--ui)}
 #readerDebug { min-inline-size:0; }
@@ -120,8 +120,6 @@ body:not(:has(#mcqViewport:not([hidden]),:is(#readerUpdateButton,#readerUpdatePr
 body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])) #chapterHeader {transition:none}
 #findBar.bars-hidden {visibility:hidden;pointer-events:none}
 
-#bottomSlot #appTabs{block-size:calc(52px + env(safe-area-inset-bottom,0px));min-block-size:0;max-block-size:calc(52px + env(safe-area-inset-bottom,0px));align-items:stretch;}
-#bottomSlot #appTabs button{height:auto;min-block-size:44px;align-self:stretch}
 #bottomSlot #highlightEditor [hidden]{display:none!important}
 :is(#copy,.mcq-explanation) :is(input,textarea,[contenteditable]:not([contenteditable="false"])){user-select:text;-webkit-user-select:text;touch-action:auto}
 
@@ -198,13 +196,6 @@ button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:
 #panel button:disabled[data-unavailable]{height:auto;white-space:normal}
 
 
-@media(max-width:450px){
-  #bottomSlot #appTabs button,#bottomSlot #appTabs [data-tab="tools"]{font-size:var(--type-label);min-inline-size:0;padding-inline:0}
-  #bottomSlot #appTabs button>span{max-inline-size:100%;overflow-x:clip;overflow-y:visible;text-overflow:ellipsis;line-height:1.2}
-}
-@media(max-width:280px){
-  #bottomSlot #appTabs button,#bottomSlot #appTabs button>span{font-size:var(--type-small);white-space:normal;line-height:1.05}
-}
 /* Saved words of an earlier version keep the full line as every boxed block does (css/content-blocks.css): the bar and its inset lie in the gutter. */
 .mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:var(--reading-inset);margin-block:.7em;margin-inline-start:calc(-1 * var(--reading-inset) - 2px)}
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}

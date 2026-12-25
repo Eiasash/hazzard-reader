@@ -47,6 +47,10 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
 
 #copy.reading-copy .reading-attribution {font:inherit}
 
+#copy .reading-ordinal-point {display:block;margin-inline-start:14px}
+#copy .reading-ordinal-point[data-reading-point=lead] {margin-block-start:10px}
+#copy .reading-ordinal-point[data-reading-point=next] {margin-block-start:6px}
+
 /* Reserve the right edge for the scroll controls on wide screens. */
 @media(min-width:1200px) {
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
@@ -74,7 +78,7 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 }
 
 /* Shared reading tables and book crops, including study summaries and feedback. */
-:is(#copy[data-summary-mode],#tableViewer,.cram-numbers) tbody tr>:first-child {font-weight:600}
+:is(#copy[data-summary-mode],#tableViewer,.cram-numbers) table:not(.visual-grid) tbody tr>:first-child {font-weight:700}
  .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
 #copy figure {margin:1.25em 0}
 #copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}

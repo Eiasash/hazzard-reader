@@ -324,7 +324,7 @@ function reopenSavedTable(root,route){
 }
 // Keep measurements together without altering the text used for bookmarks,
 // marks and search. Slash-separated lists still have normal break points.
-const quantity=/(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|[<>≤≥±=]=?[ \u00a0]+[−-]?\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})/giu;
+const quantity=/\bLVEF[  ]+(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?(?:%[–−-]\d+(?:[.,]\d+)?)?%|(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?%[–−-]\d+(?:[.,]\d+)?%|(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|[<>≤≥±=]=?[ \u00a0]+[−-]?\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})/giu;
 function prepareReadingGrid(table){
   for(const row of table.tHead?.rows||[]){
     if(!tableText(row)&&!row.querySelector('img,svg,math,button'))row.hidden=true;
@@ -437,7 +437,7 @@ function tableTitle(table,wrap,scan,above,chapter){
   for(let node=above,i=0;node&&i<4&&!node.matches('h1,h2,h3,h4,h5,h6,figure,table,.table-wrap');node=node.previousElementSibling,i++){
     if(!node.matches('p,figcaption'))continue;
     const title=titleOf(node);
-    if(isTableHeading(title))return {caption:title};
+    if(/^\d+$/.test(reader.cid)&&isTableHeading(title))return {caption:title};
   }
   return {caption:section()};
 }
@@ -490,11 +490,20 @@ function guideFor(box,nodes){
     for(const node of content){node.hidden=true;node._noteButton=button;}
   }
 }
-function tableFromText(md){
+function tableFromText(md,beforeRows,afterRows){
   const host=document.createElement('div');
   host.innerHTML=marked.parse(HazzardChapterContent.prepareMarkdown(md));
   const table=host.querySelector('table');
-  if(table)return table;
+  if(table){
+    if(beforeRows)table.createCaption().innerHTML=marked.parse(beforeRows);
+    if(afterRows){
+      const cell=table.createTFoot().insertRow().insertCell();
+      cell.className='printed-notes';
+      cell.colSpan=Math.max(1,table.rows[0].cells.length);
+      cell.innerHTML=marked.parse(afterRows);
+    }
+    return table;
+  }
   const list=host.querySelector('ul,ol');
   if(!list)return null;
   const grid=document.createElement('table'),body=grid.createTBody();
@@ -546,6 +555,7 @@ function layoutGrid(table){
   table.style.setProperty('--phone-detail-columns',Math.max(1,Math.min(2,columns-1)));
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
+  if(columns===2&&table.closest('.study-numbers'))table.dataset.keyNumberGrid='';
   if(table.closest('.study-numbers')||fields.every(x=>!x))table.dataset.omitHead='';
   let carry='',span=0;
   for(const row of rows){
@@ -634,12 +644,11 @@ function installGrid(box,grid){
   fitReadingGrid(grid);
   previewRows(box,grid);
 }
-function printedGrid(table,wrap,record,caption,he,order,pages,source){
-  const number=plateNumber(table);
+function printedGrid(table,wrap,record,number,order,source){
   const entry=reader.copy._readingMaterial?.tables?.[number];
   let grid;
-  if(reader.cid.endsWith('s')&&entry){
-    grid=tableFromText(entry.rows);
+  if(reader.cid.endsWith('s')){
+    if(entry?.rows)grid=tableFromText(entry.rows,entry.beforeRows,entry.afterRows);
   }else{
     let list=neighbor(wrap,'nextElementSibling');
     if(list===source||list?.contains(source))list=neighbor(list,'nextElementSibling');
@@ -654,18 +663,10 @@ function printedGrid(table,wrap,record,caption,he,order,pages,source){
       list.remove();
     }
   }
+  if(!grid&&entry?.rows)grid=tableFromText(entry.rows,entry.beforeRows,entry.afterRows);
   if(!grid)return;
   tableRecords.set(grid,record);tableHeadings.set(grid,tableHeadings.get(table));
-  order.push(grid);table.hidden=true;pageSets.set(grid,pages);
-  const partner=entry?.partner&&[...reader.copy.querySelectorAll('.table-wrap.reading-table-frame')].find(box=>
-    !box.closest('[data-non-hazzard],[data-reading-quick-only]')&&tableText(box.querySelector('.reading-table-subject'))===entry.partner);
-  if(partner&&!wrap.querySelector('[data-marked]')){
-    wrap.hidden=true;wrap.append(grid);
-    const label='See the book’s full table (Table '+number+')';
-    const open=visualAction(label,'reading-book-table',()=>showTable(grid));
-    open.dataset.readerMetadata='table';partner.append(open);
-    wrap._pairedControl=open;
-  }
+  order.push(grid);table.hidden=true;
   return grid;
 }
 function mountFigure(figure){
@@ -674,6 +675,14 @@ function mountFigure(figure){
   if(!image)return;
   const caption=figure.querySelector('figcaption');
   let title=titleOf(caption||image)||image.alt||image.getAttribute('aria-label')||'Figure';
+  const before=figure.previousElementSibling;
+  const bold=before?.matches('p')&&before.querySelector(':scope > strong:only-child');
+  const lead=bold&&titleOf(bold);
+  // Use an explicit diagram label immediately before the vector as its heading.
+  // Move the authored node so its bookmarks and highlights stay on the same words.
+  const flowTitle=figure.matches('.study-diagram')&&image.matches('svg')&&/^(?:Flowchart|תרשים זרימה)$/u.test(title)&&
+    lead===titleOf(before)&&(/^(?:Pathway|Algorithm|Flowchart)\s+[—–-]\s+\S/iu.test(lead)||/\b(?:flow|flowchart|pathway|algorithm)$/iu.test(lead));
+  if(flowTitle)title=lead;
   const bare=title.match(/^figure\s+\d+[-–.]\s*\d+[a-z]?\.?$/i)?.[0];
   if(bare&&image.matches('img')){
     const file=(image.dataset.src||image.getAttribute('src')||'').split('/').pop();
@@ -685,12 +694,12 @@ function mountFigure(figure){
   const id=/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0];
   const label=title.replace(/^(Figure\s+[\d–.-]+[a-z]?)\s*[:.—-]\s*/i,'$1. ');
   const start=id?label.indexOf('. ')+2:0;
-  const split=label.slice(start).search(/\.\s+(?=[A-Z(])/);
+  const split=flowTitle?-1:label.slice(start).search(/\.\s+(?=[A-Z(])/);
   const heading=split<0?label:label.slice(0,start+split+1);
   const bar=document.createElement('div');bar.className='table-actions';bar.dataset.readerMetadata='table';
   bar.append(visualAction('Full screen','open-table',()=>openZoom(image)));
-  const head=readingTableFrame(image,figure,bar,heading,null,false);
-  head.dataset.readerMetadata='figure';
+  const head=readingTableFrame(image,figure,bar,heading,flowTitle?before:null,false);
+  if(!flowTitle)head.dataset.readerMetadata='figure';
   if(caption){
     // Leave the registered caption intact for a mark or a direct arrival.
     caption.dataset.tableHeadingCopy='';
@@ -708,9 +717,8 @@ function mountFigure(figure){
       note.dataset.readerMetadata='figure-words';figure.append(note);words.push(note);
     }
   }
-  if(figure.previousElementSibling?.matches('p')&&image.matches('svg')){
-    const before=figure.previousElementSibling;
-    if(tableText(before)===heading&&!before.querySelector('[data-marked]'))before.dataset.tableHeadingCopy='';
+  if(!flowTitle&&before?.matches('p')&&image.matches('svg')&&tableText(before)===heading&&!before.querySelector('[data-marked]')){
+    before.dataset.tableHeadingCopy='';
   }
   attachGuidance(figure,words);
 }
@@ -798,10 +806,9 @@ function liftPrintedTables(copy){
   }
 }
 function mountReadingTable(parts,order){
-  const first=parts[0],{table,wrap,record,he,scan}=first;
+  const first=parts[0],{table,wrap,record,he,scan,number}=first;
   const plates=parts.filter(item=>item.scan),pages=plates.map(item=>item.table);
-  const heading=plates.length&&!printedNumber(first.caption)?plates[0]:first;
-  const {caption,source}=heading;
+  const {caption,source}=first;
   const bar=document.createElement('div');
   bar.className='table-actions';bar.dataset.readerMetadata='table';
   if(!scan){
@@ -854,7 +861,7 @@ function mountReadingTable(parts,order){
     rest.push(...[...item.wrap.childNodes].filter(n=>n!==item.table&&n!==source));
     item.wrap.remove();
   }
-  const projection=scan&&printedGrid(table,wrap,record,caption,he,order,pages,source);
+  const projection=scan&&printedGrid(table,wrap,record,number,order,source);
   const grid=projection||(!scan&&table);
   if(grid&&pages.length)pageSets.set(grid,pages);
   if(projection){
@@ -873,6 +880,29 @@ function mountReadingTable(parts,order){
   if(pages.length&&/^\d+$/.test(reader.cid))printedNotes(table,wrap,plateNumber(pages[0]));
   if(grid){installGrid(wrap,grid);hideDuplicateTableLines(wrap,grid);}
   attachGuidance(wrap);
+  return {wrap,grid,image:scan?table:null,number:scan?number:null};
+}
+
+function linkSummaryTables(copy,mounted,book){
+  const pairs=copy._readingMaterial?.pairs;
+  if(!pairs)return;
+  const key=text=>text.normalize('NFKC').replace(/\s*\(Tables?\s+[\d\w, .–—-]+\)\s*$/i,'').trim().replace(/\s+/g,' ').toLowerCase();
+  const typed=mounted.filter(item=>item.grid&&!item.image&&!item.wrap.closest('[data-reading-quick-only],[data-non-hazzard]'));
+  const paired=mounted.filter(item=>item.image&&!item.wrap.closest('[data-reading-quick-only],[data-non-hazzard]'));
+  for(const [number,title] of Object.entries(pairs)){
+    const label='See the book’s full table (Table '+number+')';
+    const partner=typed.find(item=>key(titleOf(item.wrap.querySelector('.reading-table-subject')))===key(title));
+    if(!partner)continue;
+    const printed=paired.find(item=>item.number===number);
+    const control=printed
+      ?visualAction(label,'reading-book-table',()=>printed.grid?showTable(printed.grid):openZoom(printed.image))
+      :Object.assign(document.createElement('a'),{href:'?chapter='+book+'#book-table-'+number,className:'reading-book-table',textContent:label});
+    control.dataset.readerMetadata='table';
+    partner.wrap.append(control);
+    if(printed&&!printed.wrap.querySelector('[data-marked]')){
+      printed.wrap.hidden=true;printed.wrap._pairedControl=control;
+    }
+  }
 }
 
 // A paragraph describing a table stays in the text, even if it begins with the table number.
@@ -918,11 +948,12 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
      // Resolve the complete page before moving any caption or image. The same
      // printed item may appear once in Revision and again in Summary.
      const previous=resolved.source===above?neighbor(above,'previousElementSibling'):above;
-     const preceding=previous?.matches('figure,p')&&previous.querySelector(':scope > img[alt]');
-     const number=scan?plateNumber(table):printedNumber(caption)||plateNumber(preceding);
+     const preceding=previous?.matches('figure,p')&&previous.querySelector('img[alt]');
+     const inBook=/^\d+$/.test(reader.cid);
+     const number=scan?plateNumber(table):inBook&&(printedNumber(caption)||plateNumber(preceding));
      const key=number?(wrap.closest('[data-reading-quick-only]')?'revision:':'full:')+number:table;
      if(!groups.has(key))groups.set(key,[]);
-     groups.get(key).push({table,wrap,scan,record,he,caption,source:resolved.source});
+     groups.get(key).push({table,wrap,scan,record,he,caption,number,source:resolved.source});
      return;
    }
    const frame=document.createElement('div');
@@ -1155,7 +1186,8 @@ async function installTableViewer(){
   const groups=new Map();
   mountTables(reader.copy,reader.cid,route,null,'table',false,groups);
   mountTables(reader.copy,reader.cid,route,null,'scan',false,groups);
-  for(const parts of groups.values())mountReadingTable(parts,tables);
+  const mounted=[...groups.values()].map(parts=>mountReadingTable(parts,tables));
+  if(/^\d+s$/.test(reader.cid))linkSummaryTables(copy,mounted,reader.cid.slice(0,-1));
   for(const figure of copy.querySelectorAll('figure:not(.reading-table-frame)'))mountFigure(figure);
   if(groups.size)paintTableBookmarks(reader.copy);
 }
@@ -1192,14 +1224,14 @@ const nearbyTables=new IntersectionObserver(entries=>{
 function measureTables(){
   lawCitationSize.disconnect();if(reader.cid==='law'||reader.cid==='laws')lawCitationSize.observe(reader.copy);
   tableWidths.disconnect();nearbyTables.disconnect();changedTables.clear();
-  for(const wrap of reader.copy.querySelectorAll('.table-wrap')){
+  for(const wrap of reader.copy.querySelectorAll('.reading-table-frame,.table-wrap')){
     const grid=wrap.querySelector('table.visual-grid');
     if(grid){
       // Grid width can spill into the scrollport before it comes into view.
       // Fit mounted grids together after the reading column has its width.
       tableWidths.observe(grid);
       changedTables.add(grid);
-    }else nearbyTables.observe(wrap);
+    }else if(wrap.matches('.table-wrap'))nearbyTables.observe(wrap);
   }
   if(changedTables.size&&!tableFrame)tableFrame=requestAnimationFrame(updateTableWidths);
 }

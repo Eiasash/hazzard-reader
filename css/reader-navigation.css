@@ -4,7 +4,7 @@
 #reader #copy #chapter-notes,#panel [data-pane=contents]>.rows{display:none!important}
 #reader .reading-byline:empty {display:none}
 #reader #copy details.reading-sources {display:block}
-:is(#reader,#panel) details.reading-sources>summary {
+:is(#reader,#panel) details.reading-sources:not(:where(.chapter-sources))>summary {
   display:list-item; width:fit-content; cursor:pointer; color:var(--accent); padding-block:.3em;
 }
 #readerActions {display:none}
@@ -20,8 +20,6 @@ body:not(.reader-section-mode) #appTabs .exam-return {display:none}
 body #bottomSlot #appTabs .exam-return button {
   min-inline-size:0;white-space:normal;text-wrap:balance;line-height:1.15;color:var(--accent);font-weight:600;
 }
-#edgeSections {display:flex;align-items:center;gap:6px;min-block-size:44px;padding:0;
-  background:var(--surface);color:var(--accent);border:0;border-radius:8px;font:600 var(--type-small)/1.2 var(--ui)}
 #edgeSections[hidden],body:not(.reader-section-mode) #edgeSections,body:has(dialog[open]) #edgeSections {display:none}
 /* The button also reopens a hidden desktop outline. */
 body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
@@ -37,18 +35,23 @@ body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#reade
    A question return, notice or editor retains its own space. */
 body.reader-section-mode:has(#readerActions:not(.show-resume)>#edgeSections:not([hidden])):not(:has(
   #readerActions .exam-return, dialog[open], :is(#readerUpdateButton,#readerUpdateProgress,#highlightEditor,#markBar):not([hidden]))) {
-  & #readerActions {box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0}
-  & #bottomSlot #appTabs {padding-inline:0}
+  & #readerActions {
+    box-sizing:border-box;block-size:var(--tabs-height);margin-block-end:0;
+    padding-block:5px calc(6px + env(safe-area-inset-bottom,0px));
+  }
   @media (width < 900px) {
-    & #readerActions {padding:0 0 env(safe-area-inset-bottom,0px)}
-    & #edgeSections {flex-direction:column;justify-content:center;gap:0;inline-size:20%;font:400 11px/15px var(--ui);color:var(--muted);padding-block:5px 6px}
-    & #edgeSections .ic {width:20px;height:20px;margin-block:4px}
-    & #bottomSlot {inset-inline-start:20%}
+    --sections-column:calc((100% - 2 * var(--safe-side)) / 5);
+    & #readerActions {padding-inline:var(--safe-side)}
+    & #edgeSections {inline-size:20%}
+    & #bottomSlot {inset-inline-start:calc(var(--safe-side) + var(--sections-column))}
+    & #bottomSlot #appTabs {padding-inline:0 var(--safe-side)}
   }
   @media (width >= 900px) {
     --section-inset:max(16px,calc((var(--vv-width,100vw) - var(--app-column))/2 + 16px));
     & #readerActions {padding-inline:var(--section-inset)}
+    & #edgeSections {inline-size:108px}
     & #bottomSlot {inset-inline:calc(var(--section-inset) + 108px)}
+    & #bottomSlot #appTabs {padding-inline:0}
   }
 }
 #readerSectionOutline header {display:flex;align-items:center;justify-content:space-between}
@@ -70,7 +73,7 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
  #tableViewer .table-scroll {touch-action:pan-x pan-y;min-block-size:0;padding:8px}
  #tableViewer header {flex:none}
  #tableViewer[data-layout=grid] thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
- #imageZoom .zoom-title {flex:0 0 100%;min-inline-size:0;overflow-wrap:anywhere;font:600 var(--type-control)/1.3 var(--ui);text-align:start}
+ #imageZoom .zoom-title {flex:0 0 100%;min-inline-size:0;overflow-wrap:anywhere;font:700 var(--type-control)/1.3 var(--ui);text-align:start}
  #imageZoom .zoom-title:not([hidden]) {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
  #imageZoom.printed-table-viewer .zoom-caption {display:none}
  body #reader #copy table:not(.phone-records,.visual-grid) :is(td,th),body #tableViewer table:not(.phone-records,.visual-grid) :is(td,th) {

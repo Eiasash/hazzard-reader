@@ -915,6 +915,30 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     mark.closest('.answer-source-original,.reading-source-former')?.classList.add('show-saved-reference','reading-revealed-target');
   }
   const answerDirection=text=>HazzardChapterContent.textDir(text);
+  function labelExamTraps(body){
+    for(const trap of body.querySelectorAll('.mistake-trap')){
+      if(trap.querySelector(':scope > .trap-label'))continue;
+      const lead=HazzardChapterContent.blockLead(trap.textContent);
+      if(lead?.kind!=='trap')continue;
+      const heading=document.createElement('strong');
+      heading.className='trap-label';heading.dataset.readerMetadata='answer-heading';
+      heading.innerHTML=HazzardIcon('warning')+(answerDirection(trap.textContent)==='rtl'?'מלכודת בבחינה':'Exam trap');
+
+      // Retain the exact original prefix for saved highlight offsets.
+      const walker=proseWalker(trap),parts=[];
+      let remaining=lead.length,node;
+      while(remaining>0&&(node=walker.nextNode())){
+        parts.push([node,Math.min(node.length,remaining)]);
+        remaining-=node.length;
+      }
+      for(const [part,length] of parts){
+        if(length<part.length)part.splitText(length);
+        const prefix=document.createElement('span');
+        prefix.className='mcq-trap-prefix';part.before(prefix);prefix.append(part);
+      }
+      trap.prepend(heading);
+    }
+  }
   function answerOverview(section,q,order,accepted,actions){
     if(!section||section.dataset.answerLayout)return;
     const body=section.querySelector(':scope > .mcq-mixed');
@@ -1046,6 +1070,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     for(const source of owner?.querySelectorAll(':scope > .mcq-citations,:scope > .mcq-source-note,:scope > .mcq-source')||[]){
       source.dataset.readerMetadata='answer-sources';source.hidden=false;section.append(source);
     }
+    labelExamTraps(body);
     answerSourceLine(section,body,sources,he,q.t);
   }
 
