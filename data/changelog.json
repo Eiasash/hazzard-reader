@@ -2,12 +2,19 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v1006",
+      "version": "v1007",
       "date": "2026-12-25",
       "changes": [
         "Search now finds names without accents. Paracetamol and acetaminophen lead to the same medicine.",
         "Search boxes leave medical spelling alone. Notes keep your spacing and line breaks.",
         "Clearer messages explain what did not save and how to try again. Small controls are easier to tap."
+      ]
+    },
+    {
+      "version": "v1006",
+      "date": "2026-12-25",
+      "changes": [
+        "No change in what you see or study: only the way updates are stored and checked."
       ]
     },
     {

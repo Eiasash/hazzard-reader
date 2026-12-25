@@ -1,0 +1,2 @@
+# Generated download packs. A release keeps them as files of a GitHub release (tools/offline_packs.py, read_pack).
+/offline-packs/
