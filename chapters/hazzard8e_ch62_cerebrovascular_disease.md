@@ -84,8 +84,6 @@ acute ischemic episode. The more complete definition establishes that if an acut
 4. Duration—< 10 min – 0 points; 10–59 min – 1 point; ≥ 60 min – 2 points
 5. History of Diabetes—1 point
 
-> Current practice (not the book): the validated ABCD² score gives 1 point for age 60 years or older and 1 point for blood pressure 140/90 mm Hg or higher — Johnston et al., Lancet, 2007.
-
 The sum of the points yields the final score and a score ≥ 4 represents an elevated risk for recurrence. This score was used in many acute prevention trials as criteria for enrolling patients (see below). The early time frame for highest recurrence risk underscores the need for urgent evaluation and implementation of therapeutic and preventive strategies after a TIA or minor stroke.
 
 ## STROKE SUBTYPES
@@ -475,11 +473,11 @@ discontinued. A randomized clinical trial evaluated the utility of platelet tran
 
 > **Current clinical distinction (p977).** Idarucizumab targets dabigatran, a direct thrombin inhibitor. Andexanet alfa targets factor Xa inhibitors; its US commercial sales ended on 22 December 2025 (FDA safety communication, 2025). For life-threatening bleeding on warfarin, four-factor prothrombin complex concentrate with IV vitamin K provides rapid and sustained reversal. Plasma is an alternative when PCC cannot be obtained. Cryoprecipitate alone does not replace the vitamin K–dependent factors. [AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.2.1](https://doi.org/10.1161/STR.0000000000000541).
 
-> Current practice (not the book): The book lowers systolic pressure to about 140 mm Hg from 150 to 220 mm Hg, and to 140 to 160 mm Hg above 220 mm Hg. The target is now 130 to 140 mm Hg within 30 to 60 minutes of starting treatment when the pressure is 140 to 220 mm Hg, ideally within 6 hours of onset, and it is reached more slowly above 220 mm Hg. — [AHA/ASA intracerebral hemorrhage guideline, 2026, section 4.1](https://doi.org/10.1161/STR.0000000000000541).
+> Current practice (not the book): Exam: lower systolic pressure to about 140 mm Hg, or to 140 to 160 mm Hg if above 220 mm Hg. Now: 130 to 140 mm Hg within 30 to 60 minutes, more slowly if above 220 mm Hg. <span class="study-source-link">— [AHA/ASA, 2026](https://doi.org/10.1161/STR.0000000000000541)</span>
 
 The surgical indications for ICH depend mainly on the location of the ICH. Patients with cerebellar hemorrhages greater than 3 cm and neurologic deterioration or brain stem compression and/or hydrocephalus should have early hematoma evacuation. For other locations, surgical evacuation is controversial. The STICH trial failed to find a benefit for surgical evacuation over medical management. In STICH, patients with ICH less than 1 cm from the cortical surface had a trend toward favorable outcome with early surgery. Surgical evacuation for deep ICH accompanied by decreasing level of consciousness caused by increasing mass effect is also considered. Less invasive surgical methods are currently being developed and could be used widely in the future.
 
-> Current practice (not the book): The book calls evacuation outside the cerebellum controversial. Minimally invasive evacuation within 24 to 48 hours is now recommended for a lobar hematoma of 30 to 80 mL with moderate to severe deficit, in a patient under 80 with a Glasgow Coma Scale score of 5 to 14 and no earlier disability; benefit in deep hematomas is uncertain. A cerebellar hematoma of 15 mL or more is now evacuated even without deterioration, brain stem compression or hydrocephalus. — [AHA/ASA intracerebral hemorrhage guideline, 2026, sections 5.1.1 and 5.1.4](https://doi.org/10.1161/STR.0000000000000541).
+> Current practice (not the book): Exam: outside the cerebellum, evacuation is controversial, with no benefit over medical treatment. Now: lobar hematoma of 30 to 80 mL, under age 80, no earlier disability: minimally invasive evacuation within 24 to 48 hours. <span class="study-source-link">— [AHA/ASA, 2026](https://doi.org/10.1161/STR.0000000000000541)</span>
 
 #### Vascular malformations
 
