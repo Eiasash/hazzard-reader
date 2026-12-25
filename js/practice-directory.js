@@ -300,17 +300,39 @@ window.HazzardPracticeDirectory = (() => {
   }
   // Use the directory's section membership and the same Start questions route.
   // Do not inherit a search, sitting or saved/weak filter from a previous visit.
-  function reviewLink(key,ids,label,title){
-    const selection={kind:'practice',topics:['ch:'+key],mode:'all',track:'all',sitting:'',term:''};
-    const url=new URL(setURL('bank',selection));
-    url.searchParams.set('setTitle',title);
-    const link=element('a','sheet-row',label);
-    link.href=url.href;
-    link.append(element('small','',ids.size.toLocaleString('en-GB')));
-    return link;
-  }
   function mountReview(list,context){
-    const members=chapterMembership({...context,catalog:context.catalog.filter(HazzardMCQ.servable())});
+    const m=HazzardMCQ,catalog=context.catalog.filter(m.servable());
+    const members=chapterMembership({...context,catalog}),byId=new Map(catalog.map(q=>[q.id,q]));
+    const counts=[],policy=openWork('all'),number=n=>n.toLocaleString('en-GB');
+    let answers=m.readStore().answers;
+    function reviewLink(key,ids,label,title){
+      const selection={kind:'practice',topics:['ch:'+key],mode:'all',track:'all',sitting:'',term:''};
+      const url=new URL(setURL('bank',selection));
+      url.searchParams.set('setTitle',title);
+      const link=element('a','sheet-row',label),count=element('small');
+      link.href=url.href;link.append(count);
+      const rows=Array.from(ids,id=>byId.get(id));
+      function update(){
+        const available=m.pick('setRows',{rows,answers,...policy});
+        const n=number(available.length),total=number(rows.length);
+        count.textContent=n;
+        if(n!==total)count.append('\u00a0now',document.createElement('br'),total+'\u00a0total');
+        link.setAttribute('aria-label',title+' · '+(n!==total?n+' now · '+total+' total':total+(rows.length===1?' question':' questions')));
+      }
+      update();counts.push(update);
+      return link;
+    }
+    // Keep the current search and scroll when a second window grades a
+    // question or the day changes while the reader is choosing a chapter.
+    const life=new AbortController();
+    list.closest('dialog').addEventListener('close',()=>life.abort(),{once:true});
+    function refreshCounts(event){
+      if(event.type==='storage'&&event.key!==null&&event.key!==m.KEY&&event.key!==m.LOG_KEY)return;
+      answers=m.readStore().answers;
+      for(const update of counts)update();
+    }
+    for(const type of ['storage','hazzard-review-day','hazzard-notebook-restored'])
+      addEventListener(type,refreshCounts,{signal:life.signal});
     const sections=reviewSections(members).map(([key,ids])=>reviewLink(key,ids,ids.section,ids.title));
     const header=element('div','directory-topic-header'),modes=element('div','choice-chips');
     modes.setAttribute('role','group');modes.setAttribute('aria-label','Browse Harrison review');
@@ -318,14 +340,14 @@ window.HazzardPracticeDirectory = (() => {
     bySection.type=byChapter.type='button';
     modes.append(bySection,byChapter);
     const search=element('input','directory-search');
-    search.type='search';search.placeholder='Chapter number or title';search.autocomplete='off';
+    search.type='search';search.placeholder='Chapter number or title';HazzardControls.field(search);
     search.setAttribute('aria-label',search.placeholder);
     const columns=element('div','review-columns');
     columns.append(search,element('small','','Questions'));
     header.append(modes,columns);list.before(header);
 
     // Keep the short section menu cheap. Build the chapter links only on first use.
-    const words=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+    const words=HazzardSearchTerms.normalize;
     let chapters;
     function showChapters(){
       chapters||=[...members].filter(([,ids])=>ids.reviewChapter).map(([key,ids])=>{
@@ -334,7 +356,6 @@ window.HazzardPracticeDirectory = (() => {
         const link=reviewLink(key,ids,'','Harrison '+label+' · '+name);
         link.classList.add('review-chapter');
         link.prepend(element('span','review-number',label),element('span','review-title',name));
-        link.setAttribute('aria-label',label+' · '+name+' · '+ids.size+(ids.size===1?' question':' questions'));
         return {number,title:words(name),link};
       }).sort((a,b)=>Number(a.number)-Number(b.number));
       const terms=words(search.value).replace(/^ch(?:apter)? ?(?=\d)/,'').split(' ');
@@ -389,7 +410,7 @@ window.HazzardPracticeDirectory = (() => {
     const sheet=HazzardControls.sheet('Topics','directory-topic-sheet');
     const header=element('div','directory-topic-header');
     const find=element('input','directory-search');
-    find.type='search';find.placeholder='Find a chapter';find.autocomplete='off';
+    find.type='search';find.placeholder='Find a chapter';HazzardControls.field(find);
     find.setAttribute('aria-label',find.placeholder);
     const actions=element('div','directory-topic-actions choice-chips');
     const all=element('button','','All'),none=element('button','','None'),done=element('button','','Done');
@@ -447,10 +468,10 @@ window.HazzardPracticeDirectory = (() => {
       refresh();onChange();
     }
     function findTopics(){
-      const term=find.value.trim().toLocaleLowerCase();
+      const term=HazzardSearchTerms.normalize(find.value);
       let matches=0;
       for(const {label,name,count,breakdown} of choices){
-        label.hidden=!count||Boolean(term)&&!(name+' '+breakdown.textContent).toLocaleLowerCase().includes(term);
+        label.hidden=!count||Boolean(term)&&!HazzardSearchTerms.normalize(name+' '+breakdown.textContent).includes(term);
         if(!label.hidden)matches++;
       }
       empty.hidden=matches>0;
@@ -498,8 +519,8 @@ window.HazzardPracticeDirectory = (() => {
     }
     const input=element('input','directory-search');
     if(search){
-      input.type='search';input.autocomplete='off';input.placeholder='Search questions';
-      input.setAttribute('aria-label','Search questions');input.dir='auto';input.value=state.term;
+      input.type='search';input.placeholder='Search questions';
+      input.setAttribute('aria-label','Search questions');input.value=state.term;
       input.oninput=()=>{state.term=input.value;onChange();};
       form.append(input);
     }
@@ -601,6 +622,7 @@ window.HazzardPracticeDirectory = (() => {
       start.hidden=true;results.replaceChildren();
       searchTimer=setTimeout(draw,selection.term.trim()?120:0);
     }});
+    HazzardControls.field(filters.input,()=>{if(searchTimer)draw()});
     filters.input.dataset.chapterQuestionSearch='';
     filters.input.hidden=chapter!=='bank'&&!selection.term;
     page.append(filters.form);
@@ -631,6 +653,7 @@ window.HazzardPracticeDirectory = (() => {
     }
     let drawTurn=0,searchTimer;
     async function draw(refreshPlace){
+      clearTimeout(searchTimer);searchTimer=0;
       const ticket=++drawTurn;
       delete results._groupTurn;
       start.hidden=true;
@@ -638,9 +661,9 @@ window.HazzardPracticeDirectory = (() => {
       status.hidden=selection.mode==='weak'&&!selection.term;
       let weak=null;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
-      catch{if(ticket===drawTurn&&!signal.aborted)status.textContent='Question text could not load. Try your search again.';return;}
+      catch{if(ticket===drawTurn&&!signal.aborted)status.textContent=HazzardHealth.trouble.searchQuestions;return;}
       try{if(selection.mode==='weak')weak=await weakSpots(rows,selection,members,answers);}
-      catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent='Weak spots could not load. Try again.';}return;}
+      catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent=HazzardHealth.trouble.weakLoad;}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
       const matches=selected(rows,selection,members,pool=>filters.showPool?.(pool,weak?.preview),answers,weak?.ids);
@@ -686,12 +709,18 @@ window.HazzardPracticeDirectory = (() => {
       }
       // Saved and Weak spots start what is open to practise (HazzardMCQ.pick 'ready'): a miss, or a saved question due again.
       const policy=openWork(selection.mode),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-GB');
-      const open=HazzardMCQ.pick('setRows',{rows:shown,answers,...policy});
-      start.href=setURL(chapter,selection,!open.length);
-      start.textContent=open.length?'Start questions':'All answered · Redo these';
-      start.hidden=false;
+      const {available:open,held,redoCount}=HazzardMCQ.pick('setAvailability',{rows:shown,answers,...policy});
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      status.textContent=line(selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
+      if(!open.length&&held){
+        start.hidden=true;
+        status.textContent=line(countLabel+' · Available tomorrow');
+        return;
+      }
+      start.href=setURL(chapter,selection,!open.length);
+      start.textContent=open.length?'Start questions':redoCount&&redoCount<shown.length?'Redo '+number(redoCount)+' now':'All answered · Redo these';
+      start.hidden=false;
+      status.textContent=line(held?countLabel+' · '+number(open.length)+' available now':
+        selection.mode==='unanswered'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
         countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet'));
     }
     function refresh(){
@@ -719,6 +748,7 @@ window.HazzardPracticeDirectory = (() => {
       if((visit||scroller===host)&&Number.isFinite(prior.scroll))requestAnimationFrame(()=>{if(!signal.aborted)scroller.scrollTop=prior.scroll;});
     });
     remember.refresh=refresh;
+    window.addEventListener('hazzard-review-day',refresh,{signal});
     return remember;
   }
   // Questions & progress: one open panel, the full question list with its Saved and Weak spots filters.

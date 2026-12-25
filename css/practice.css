@@ -115,6 +115,22 @@ body:has(#mcqViewport:not([hidden]) .review-session) #findToggle {display:none!i
   border-block-start:1px solid var(--rule);background:var(--page);
 }
 
+/* In a short landscape window, one strip fits both the four tabs and Prev/Next.
+   The question actions stay sticky in their own scroller, reserving the last line. */
+@media (min-width:560px) and (max-height:460px) and (orientation:landscape) {
+  body:has(#readerViewport:not([hidden],[inert]) > #mcqViewport.question-run:not([hidden]) > :is(.mcq-actions,.sim-actions)) {
+    & #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
+    &:not(:has(dialog[open])) #bottomSlot {inset-inline-end:50%}
+    & #mcqViewport.question-run {
+      --question-actions-height:calc(49px + env(safe-area-inset-bottom,0px));
+    }
+    & #mcqViewport.question-run > :is(.mcq-actions,.sim-actions) {
+      padding-block:0 env(safe-area-inset-bottom,0px);
+      padding-inline:calc(50% + 4px) max(4px,var(--safe-side));
+    }
+  }
+}
+
 .paper-progress {display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:var(--row-gap) .55em;margin:.2em 0 .45em;font:600 var(--type-control)/1.35 var(--ui)}
 .paper-progress span,.exam-countdown {color:var(--muted);font:400 var(--type-label)/1.4 var(--ui)}
 .exam-countdown {white-space:nowrap}

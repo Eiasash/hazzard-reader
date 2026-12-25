@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v1009', RELEASED = '25.12.2026';
+  const VERSION = 'v1010', RELEASED = '25.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -53,16 +53,6 @@
   const reloadWaiting=performance.getEntriesByType('navigation')[0]?.type==='reload' &&
     navigator.serviceWorker?.getRegistration().then(reg=>reg?.waiting).catch(()=>null);
   const workerIsNewer = version => /^v\d+$/.test(version) && Number(version.slice(1))>Number(VERSION.slice(1));
-  // Settings shows plain sentences only; the raw cause goes to HazzardHealth (Diagnostics).
-  function friendlyOffline(error){
-    const message=String(error?.message||'');
-    if(HazzardHealth.isQuota(error)||/quota/i.test(message))return 'Phone storage is full, so the offline copy could not be saved. Free some space, then tap Retry.';
-    if(error?.offlineUnsupported)return 'This browser cannot keep an offline copy. The reader still works while you are online.';
-    if(/another tab/i.test(message))return 'Another open tab is already downloading the offline copy. Wait for it to finish, or close it and tap Retry.';
-    if(/^Release changed/.test(message))return 'A newer version of the reader is available. Reload the page, then try again.';
-    if(!navigator.onLine||HazzardHealth.isNetwork(error)||/^(?:Download failed|Offline download interrupted)/.test(message))return 'The connection dropped during the offline download. Tap Retry when you are online.';
-    return 'The offline copy could not be saved. Tap Retry.';
-  }
   // Read before the router starts; the marker is removed at once so a later reload does not repeat it.
   const updateFellBack=!!history.state?.hazzardUpdateFallback;
   if(updateFellBack)try{const {hazzardUpdateFallback,...state}=history.state;history.replaceState(state,'');}catch{}
@@ -131,7 +121,7 @@
       const offline=document.getElementById('readerConnection');
       if(offline){
         setFlag(offline, 'hidden', navigator.onLine);
-        const message=complete||otherCopyReady?'Offline · everything saved on this phone':checking?'Offline':'Offline · Some content may be unavailable';
+        const message=complete||otherCopyReady?'Offline · everything saved on this phone':checking?'Offline':HazzardHealth.trouble.partialOffline;
         if(!offline.hidden&&offline.textContent!==message)offline.textContent=message;
       }
       const next=waiting(), incoming=versions.get(next);
@@ -145,14 +135,14 @@
         text=applyPhase==='saving'?'Saving before update…':applyPhase==='downloading'?progressText:'Opening the new version…';
       } else if (next || reload) {
         state='waiting';
-        text=saveError?'Save failed · tap to retry':reload?'Reader updated · tap to reload':
-          updateError?'Update interrupted · tap to retry':'New version '+incoming+' ready · tap to update';
+        text=saveError?HazzardHealth.trouble.updateSaveRetry:reload?'Reader updated · tap to reload':
+          updateError?HazzardHealth.trouble.updateTap:'New version '+incoming+' ready · tap to update';
       } else if (pending) {
         state='downloading';
         text=progress!==null && workerIsNewer(progressVersion)?'Downloading '+progressVersion+' · '+progress+'%':'Preparing the new version…';
       }
-      else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : checking ? 'Checking the offline copy…' : 'Offline copy incomplete'; }
-      else if (prepareError) { state=complete?'ready':'incomplete';text=complete?'Available offline · re-download interrupted':offlineUnsupported?'Offline copy unavailable in this browser':'Offline download interrupted'; }
+      else if (!navigator.onLine) { state = complete ? 'offline' : 'incomplete'; text = complete ? 'Offline - ' + VERSION + ' ready' : checking ? 'Checking the offline copy…' : HazzardHealth.trouble.partialCopy; }
+      else if (prepareError) { state=complete?'ready':'incomplete';text=complete?HazzardHealth.trouble.stillAvailable:offlineUnsupported?HazzardHealth.trouble.copyUnavailable:'Offline download interrupted'; }
       else if (preparing || registration?.installing) { state = 'downloading'; text = progressText; }
       else if (!complete && slowNet && !preparing && !starting) { state = 'incomplete'; text = 'Offline download paused'; }
       else { state = complete ? 'ready' : 'downloading'; text = (complete ? 'Available offline' : 'Preparing offline reading'); }
@@ -171,14 +161,14 @@
       const again=document.getElementById('redownloadOffline');
       if(download&&again&&status){
         let message=text,action='';
-        if(!sw||offlineUnsupported)message='This browser cannot keep an offline copy.';
+        if(!sw||offlineUnsupported)message=HazzardHealth.trouble.unsupportedShort;
         else if(next||reload||pending||applying||!navigator.onLine){/* Use the current reader status. */}
         else if(preparing||registration?.installing)message=progressText;
         else if(starting)message='Checking the offline copy…';
         else if(prepareError){message=(complete?'Existing copy available offline. ':'')+prepareError;action='Retry';}
          else if(complete){message='Offline copy complete';if(sw.controller)action='Download again';}
         else{
-          message=fallbackNotice?FALLBACK_NOTICE:slowNet?'Offline download paused':'Offline copy incomplete';
+          message=fallbackNotice?FALLBACK_NOTICE:slowNet?'Offline download paused':HazzardHealth.trouble.partialCopy;
           action='Download';
         }
         if(status.textContent!==message)status.textContent=message;
@@ -276,7 +266,7 @@
       render();
       starting=prepareCold(true).catch(error=>{
         HazzardHealth.error('offline download',error,error.details);
-        retryRebuild=true;prepareError=friendlyOffline(error);progress=null;
+        retryRebuild=true;prepareError=HazzardHealth.offlineFailure(error);progress=null;
       }).finally(()=>{
         rebuilding=false;preparing=false;starting=null;requestStatus();
       });
@@ -322,7 +312,7 @@
         // copies are protected by the release-specific import in sw.js.
         const reg=prior||await sw.register('sw.js',{updateViaCache:'none'});
         if(prior&&!prior.installing)prior.update().catch(()=>{});
-        if(!reg)throw Object.assign(Error('This browser cannot keep an offline copy.'),{offlineUnsupported:true});
+        if(!reg)throw Object.assign(Error(HazzardHealth.trouble.unsupportedShort),{offlineUnsupported:true});
         track(reg);
         requestStatus();
         const worker=sw.controller||reg.active;
@@ -349,7 +339,7 @@
       })().catch(error=>{
         HazzardHealth.error('offline '+step,error,error.details);
         // An intact earlier copy stays complete; the worker's own status reply decides.
-        offlineUnsupported=!!error?.offlineUnsupported;prepareError=friendlyOffline(error);progress=null;
+        offlineUnsupported=!!error?.offlineUnsupported;prepareError=HazzardHealth.offlineFailure(error);progress=null;
       }).finally(()=>{preparing=false;starting=null;requestStatus();});
       render();
       return starting;
@@ -488,7 +478,7 @@
       } catch (error) {
         HazzardHealth.error('update save',error);
         console.error('Update save failed:', error);
-        applying = false; applyPhase = ''; saveError = pull ? '' : HazzardHealth.plain(error, 'Could not save before update.');
+        applying = false; applyPhase = ''; saveError = pull ? '' : HazzardHealth.plain(error, HazzardHealth.trouble.beforeUpdate);
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
         if(pull)throw error;
@@ -506,7 +496,7 @@
             let settled = false, timer;
             const restartTimer=()=>{
               clearTimeout(timer);
-              timer=setTimeout(()=>done(reject,Error('The update stopped responding. Tap Update to try again.')),60000);
+              timer=setTimeout(()=>done(reject,Error(HazzardHealth.trouble.stalledUpdate)),60000);
             };
             const done = (fn, arg) => {
               if (settled) return;
@@ -539,11 +529,11 @@
                   if (data.error) console.warn('Waiting update incomplete; re-downloading:', data.error);
                   render();
                 } else if (data.phase === 'fallback') {
-                  console.warn('Activating waiting update online after repair issue:', data.error || 'Offline copy incomplete');
+                  console.warn('Activating waiting update online after repair issue:', data.error || HazzardHealth.trouble.partialCopy);
                   trace('fallback');fellBack = true;
                 } else if (data.phase === 'error') {
                   console.warn('Update incomplete:', data.error);
-                  done(reject, Error(navigator.onLine ? 'The update is not fully downloaded. Tap Update again in a moment.' : 'The update is not fully downloaded. Reconnect, then tap Update again.'));
+                  done(reject, Error(navigator.onLine ? HazzardHealth.trouble.updateIncomplete : HazzardHealth.trouble.updateRetry));
                 }
               };
               try { worker.postMessage(message, [channel.port2]); } catch(e) { done(reject,e); }
@@ -563,7 +553,7 @@
       } catch (error) {
         HazzardHealth.error('update activation',error);
         console.error('Update activation failed:', error);
-        applying = false; applyPhase = ''; updateError = HazzardHealth.plain(error, 'Could not install the update.');
+        applying = false; applyPhase = ''; updateError = HazzardHealth.plain(error, HazzardHealth.trouble.updateInstall);
         surfaces.forEach((element, i) => { element.inert = previous[i]; });
         render();
         if(pull)throw error;

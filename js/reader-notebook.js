@@ -200,7 +200,7 @@ window.HazzardCreateNotebook=reader=>{
     const prefix='stage-a-highlights-v1:',chapters=new Set(Object.keys(localStorage).filter(k=>k.startsWith(prefix)&&!k.includes('-unreadable-')).map(k=>k.slice(prefix.length)));
     let deleted;
     try{deleted=HazzardStorage.removals.read();}
-    catch{problems.push('Highlight removal records could not be read.');deleted=HazzardStorage.removals.empty();}
+    catch{problems.push(HazzardHealth.trouble.deletionHistory);deleted=HazzardStorage.removals.empty();}
     for(const ch of chapters){
       try{
         const stored=HazzardStorage.readProtected(prefix+ch,()=>null);
@@ -262,7 +262,7 @@ window.HazzardCreateNotebook=reader=>{
         const table=item.kind==='table';
         add(ch,{kind:table?'table':'place',ch,item,id:String(item.at),title:table?tableDisplayTitle(item):item.snippet||item.title||'Saved place'});
       }
-    }catch{problem(data,'Some bookmarks could not be read.');}
+    }catch{problem(data,HazzardHealth.trouble.readBookmarks);}
     const answers=HazzardAnswerHighlights.items(),notes=HazzardPlan.errors();
     const savedIds=[...answers.map(a=>a.questionId),...notes.map(e=>e.id)];
     const context=savedIds.length?await HazzardStudyHome.reviewContext(savedIds,false).catch(()=>null):null;
@@ -286,7 +286,7 @@ window.HazzardCreateNotebook=reader=>{
             if(special.includes(q.id))sources.set(q.id,sources.has(q.id)?null:card);
           }
         }
-      }catch{problem(data,'Some question details could not be loaded.');}
+      }catch{problem(data,HazzardHealth.trouble.notebookQuestions);}
       function question(qid,item,kind){
         const id=HazzardMCQ.currentId(qid),q=byId.get(id);
         const [ch,title]=notebookQuestionGroup(q,articles,sources);
@@ -314,7 +314,7 @@ window.HazzardCreateNotebook=reader=>{
         }
       }).catch(()=>{
         for(const r of data.chapters.get(notebookBaseChapter(v.ch)).rows)if(r.v===v)r.unplaced=true;
-        v.ready=null;problem(data,'A chapter was unavailable. Its saved text is shown.');
+        v.ready=null;problem(data,HazzardHealth.trouble.notebookReading);
       });
       tasks.push(v.ready);
     }
@@ -329,7 +329,7 @@ window.HazzardCreateNotebook=reader=>{
         }
       }).catch(()=>{
         for(const g of data.list)for(const r of g.rows)if(r.kind==='answer')r.unplaced=true;
-        data.placed=null;problem(data,'Some answers were unavailable. Their saved text is shown.');
+        data.placed=null;problem(data,HazzardHealth.trouble.notebookExplanation);
       });
       tasks.push(data.placed);
     }
@@ -378,7 +378,7 @@ window.HazzardCreateNotebook=reader=>{
   }
 
   function changed(){
-    throw Error('This entry has changed. Reopen the notebook before removing it.');
+    throw Error(HazzardHealth.trouble.changedEntry);
   }
   function removeReading(r){
     const chapter=r.item.originChapter||r.ch,key='stage-a-highlights-v1:'+chapter;
@@ -436,7 +436,7 @@ window.HazzardCreateNotebook=reader=>{
     const saved=()=>HazzardStorage.readProtected(BOOKMARK_KEY,()=>[]);
     const same=m=>removals.bookmarkSignature(m)===removals.bookmarkSignature(r.item);
     const write=items=>{
-      if(!writeJSON(BOOKMARK_KEY,items))throw Error('The bookmark could not be changed.');
+      if(!writeJSON(BOOKMARK_KEY,items))throw Error(HazzardHealth.trouble.bookmarkSave);
       syncBookmark();paintTableBookmarks();
     };
     const items=saved();
@@ -457,7 +457,7 @@ window.HazzardCreateNotebook=reader=>{
       undo.querySelector('span').textContent=name+' removed';
       undo.querySelector('button').onclick=async()=>{
         hideUndo();
-        try{await HazzardStorage.withWriteLock(restore);refresh();}catch(error){notebookStatus(error.message);}
+        try{await HazzardStorage.withWriteLock(restore);refresh();}catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.changedEntry));}
       };
       undo.hidden=false;undoTimer=setTimeout(hideUndo,6000);
     };
@@ -484,7 +484,7 @@ window.HazzardCreateNotebook=reader=>{
       remove.onclick=async()=>{
         menu.close();
         try{const restore=await HazzardStorage.withWriteLock(()=>removeEntry(r));window.HazzardDebug?.study?.removed(r);refresh();allowUndo(label,restore);}
-        catch(error){notebookStatus(error.message);}
+        catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.changedEntry));}
       };
       list.append(remove);menu.append(list);HazzardControls.show(menu);
     };
@@ -664,8 +664,8 @@ window.HazzardCreateNotebook=reader=>{
       }).catch(error=>{
         ready=null;
         if(turn!==drawId||!box.isConnected)return;
-        if(ranks)problem(model,'Some saved text could not be loaded. Reopen Notebook to try again.');
-        else box.lastElementChild.textContent=HazzardHealth.plain(error,'Close and reopen the chapter to try again.');
+        if(ranks)problem(model,HazzardHealth.trouble.notebookText);
+        else box.lastElementChild.textContent=HazzardHealth.plain(error,HazzardHealth.trouble.reopenChapter);
       }).finally(()=>working(false));
       return ready;
     }
@@ -720,7 +720,7 @@ window.HazzardCreateNotebook=reader=>{
             const q=found.get(r.qid);
             r.stem=q?.he?[q.q,...q.o,q.he.q,...q.he.o].join(' '):q?.q;
           }
-        }).catch(()=>{data.stems=null;problem(data,'Some question text is unavailable for search.');});
+        }).catch(()=>{data.stems=null;problem(data,HazzardHealth.trouble.notebookSearch);});
       }
       if(data.stems)await data.stems;
       for(const view of views){
@@ -755,7 +755,7 @@ window.HazzardCreateNotebook=reader=>{
     }finally{working(false);}
   }
   function select(){
-    clearTimeout(typing);hideUndo();pane.scrollTop=0;
+    clearTimeout(typing);typing=0;hideUndo();pane.scrollTop=0;
     HazzardScreenResume.drop('notebookRow');
     HazzardScreenResume.keep(inputState());
     draw().then(rememberSearch);
@@ -773,6 +773,7 @@ window.HazzardCreateNotebook=reader=>{
     select();
   };
   colours.onchange=select;
+  HazzardControls.field(search,()=>{if(typing)select()});
   search.oninput=()=>{clearTimeout(typing);drawId++;typing=setTimeout(select,120);};
   search.onkeydown=e=>{if(e.key==='Escape'&&search.value){e.preventDefault();e.stopPropagation();search.value='';select();}};
   pane.addEventListener('scrollend',rememberSearch,{passive:true});
@@ -800,7 +801,7 @@ window.HazzardCreateNotebook=reader=>{
     }catch(error){
       if(ticket===revision){
         notice.hidden=false;
-        notice.textContent=HazzardHealth.plain(error,'The notebook could not load. Your saved entries are unchanged.');
+        notice.textContent=HazzardHealth.plain(error,HazzardHealth.trouble.notebook);
       }
     }finally{working(false);}
   }

@@ -43,12 +43,12 @@ body:not(.nav-page-open):not(.flashcards-open) #chapterHeader.study-header:not([
   #chapterHeader.study-header #headerNotebook {grid-row:1;grid-column:5}
 }
 @media(max-height:460px){
-  #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 6px!important;gap:2px!important}
+  #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px max(6px,var(--safe-side))!important;gap:2px!important}
   #findBar #findText {flex:1 1 80px;min-width:0;height:40px;padding:4px 6px}
   #findBar .find-actions {flex:0 0 auto;display:inline-flex;align-items:center;gap:2px}
   .finding #reader {padding-top:104px}
 }
-body.keyboard-open #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px 4px!important;gap:2px!important}
+body.keyboard-open #findBar:not([hidden]) {display:flex!important;flex-wrap:nowrap!important;align-items:center;height:48px;min-height:48px;padding:2px max(4px,var(--safe-side))!important;gap:2px!important}
 body.keyboard-open #findBar #findText {flex:1 1 64px;min-width:0;height:44px;padding:4px 6px}
 body.keyboard-open #findBar #findClose,body.keyboard-open #findBar #findPrevious,body.keyboard-open #findBar #findNext {flex:0 0 44px;padding:0}
 body.keyboard-open #findBar .find-actions {flex:0 0 auto;display:inline-flex;align-items:center;gap:2px}

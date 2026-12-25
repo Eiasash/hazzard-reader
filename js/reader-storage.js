@@ -38,7 +38,7 @@ window.HazzardStorage = (() => {
   function mergeRemovals(a,b,now=Date.now()){
     const out=emptyRemovals(),entries=[];
     for(const v of [a,b]){
-      if(v==null)continue;if(!validRemovals(v))throw Error('Removal records could not be read. Saved data kept.');
+      if(v==null)continue;if(!validRemovals(v))throw Error(HazzardHealth.trouble.deletionHistory);
       for(const section of ['bookmarks','generatedFlags'])for(const [id,at]of Object.entries(v[section]))out[section][id]=Math.max(out[section][id]??-1,at);
       for(const [chapter,marks]of Object.entries(v.highlights)){const target=out.highlights[chapter]||={};for(const [id,at]of Object.entries(marks))target[id]=Math.max(target[id]??-1,at);}
     }
@@ -50,7 +50,7 @@ window.HazzardStorage = (() => {
     for(const [chapter,marks]of Object.entries(out.highlights))if(!Object.keys(marks).length)delete out.highlights[chapter];
     return out;
   }
-  function readRemovals(){if(protect(REMOVALS_KEY))return structuredClone(unreadable.get(REMOVALS_KEY).value);const raw=localStorage.getItem(REMOVALS_KEY);if(raw===null)return emptyRemovals();const v=JSON.parse(raw);if(!validRemovals(v))throw Error('Removal records could not be read. Saved data kept.');return v;}
+  function readRemovals(){if(protect(REMOVALS_KEY))return structuredClone(unreadable.get(REMOVALS_KEY).value);const raw=localStorage.getItem(REMOVALS_KEY);if(raw===null)return emptyRemovals();const v=JSON.parse(raw);if(!validRemovals(v))throw Error(HazzardHealth.trouble.deletionHistory);return v;}
   function applyRemovals(key,value,removals){
     const survives=(item,at)=>at===undefined||addTime(item)>at;
     if(key===BOOKMARK_KEY)return value.filter(b=>survives(b,removals.bookmarks[bookmarkSignature(b)]));
@@ -100,7 +100,7 @@ window.HazzardStorage = (() => {
     change(id,enabled,note){
       return withWriteLock(()=>{
         const store=readProtected(explanationFlagsKey,emptyFlags),old=store.items[id];
-        if(unreadable.has(explanationFlagsKey))throw Error('Restore the notebook before changing flags.');
+        if(unreadable.has(explanationFlagsKey))throw Error(HazzardHealth.trouble.recoverFlag);
         const now=Math.max(Date.now(),(old?.updatedAt||0)+1);
         if(note!==undefined){
           if(!old||old.removed||old.note===note)return;
@@ -117,7 +117,7 @@ window.HazzardStorage = (() => {
         if(removed.removed)return ()=>withWriteLock(()=>{
           const current=readProtected(explanationFlagsKey,emptyFlags);
           if(unreadable.has(explanationFlagsKey)||JSON.stringify(current.items[id])!==JSON.stringify(removed))
-            throw Error('The flag changed elsewhere. Reopen the question.');
+            throw Error(HazzardHealth.trouble.movedFlag);
           current.items[id]={...old,updatedAt:Math.max(Date.now(),removed.updatedAt+1)};
           setItem(explanationFlagsKey,JSON.stringify(current));
         });
@@ -127,7 +127,7 @@ window.HazzardStorage = (() => {
   function validateNotebookValue(key,value){
   const place=p=>isRecord(p)&&typeof p.chapter==='string'&&Number.isFinite(p.at)&&Number.isFinite(p.ratio)&&p.ratio>=0&&p.ratio<=1&&(p.snippet===undefined||typeof p.snippet==='string')&&(p.unit==null||typeof p.unit==='string')&&(p.open===undefined||stringList(p.open))&&(p.closed===undefined||stringList(p.closed))&&(p.sheetOpen===undefined||stringList(p.sheetOpen))&&(p.sheetClosed===undefined||stringList(p.sheetClosed))&&(p.sheetAt===undefined||Number.isFinite(p.sheetAt))&&(p.sheetTimes===undefined||isRecord(p.sheetTimes)&&Object.values(p.sheetTimes).every(Number.isFinite));
   const progress=p=>isRecord(p)&&(p.grades===undefined||isRecord(p.grades)&&Object.values(p.grades).every(g=>g===0||g===1))&&(p.revealed===undefined||stringList(p.revealed))&&(p.retryIds==null||stringList(p.retryIds));
-  if(key===REMOVALS_KEY){if(!validRemovals(value))throw Error('Removal records could not be read. Saved data kept.');return;}
+  if(key===REMOVALS_KEY){if(!validRemovals(value))throw Error(HazzardHealth.trouble.deletionHistory);return;}
   let valid=false;
   if(key.startsWith('stage-a-highlights-v1:')){
     valid=isRecord(value)&&value.version===1&&value.chapterId===key.slice('stage-a-highlights-v1:'.length)&&isRecord(value.marks)&&Object.entries(value.marks).every(([id,m])=>/^u\d+$/.test(id)&&validHighlight(m))
@@ -164,7 +164,7 @@ window.HazzardStorage = (() => {
   else if(key==='hazzard-timer-v2'||key==='hazzard-timer-v1')valid=isRecord(value);
   else if(key==='hazzard-chapters-sort-v1')valid=['number','title','yield','recent','weak'].includes(value);
   else if(key==='stage-a-display-v4')valid=isRecord(value)&&Object.hasOwn(sizes,value.size)&&colours.includes(value.colour)&&['light','dark','system'].includes(value.theme)&&(value.showPrintedMarks===undefined||typeof value.showPrintedMarks==='boolean')&&(value.showExamLinks===undefined||typeof value.showExamLinks==='boolean');
-  if(!valid)throw new Error('This backup contains unreadable notebook data. Nothing was restored.');
+  if(!valid)throw new Error(HazzardHealth.trouble.unreadableFile);
 }
   const validatedRaw=new Map();
   const studyKeys=new Set([HazzardMCQ.KEY,HazzardReview.KEY,HazzardMCQ.LOG_KEY,HazzardPlan.KEY]);
@@ -214,7 +214,7 @@ window.HazzardStorage = (() => {
     [HazzardMCQ.GENERATED_FLAGS_KEY,{label:'Generated-practice flags',fresh:'generated-practice flags',empty:()=>[]}],
     [HazzardMCQ.SYSTEM_KEY,{label:'Source choices',fresh:'source choices',empty:()=>({version:1,selected:false,at:0,flags:{}})}],
     [HazzardMCQ.PAPER_KEY,{label:'Saved paper',fresh:'paper',empty:()=>({version:1,settings:{length:25,sources:['past','practice'],year:'all',level:'all',topic:'all'},paper:null,at:0})}],
-    [HazzardExamAttempts.KEY,{label:'Exam simulation',fresh:'simulation',empty:()=>({version:1,at:0,session:null,history:{}})}],
+    [HazzardExamAttempts.KEY,{label:'Full past papers',fresh:'past papers',empty:()=>({version:1,at:0,session:null,history:{}})}],
     [HazzardPlan.KEY,{label:'Exam date and error log',fresh:'exam date and error log',empty:HazzardPlan.empty}]
   ]);
   function protectedStore(key){
@@ -274,7 +274,7 @@ window.HazzardStorage = (() => {
     if(typeof raw!=='string')return;
     const side=unreadableKey(key,raw);
     if(localStorage.getItem(side)===null)localStorage.setItem(side,raw);
-    if(localStorage.getItem(side)!==raw)throw Error('The original notebook data could not be kept. Nothing was replaced.');
+    if(localStorage.getItem(side)!==raw)throw Error(HazzardHealth.trouble.original);
     return side;
   }
   // scrollTop is fractional (and may overscroll on phones); the layout heights are rounded.
@@ -518,10 +518,7 @@ window.HazzardStorage = (() => {
       return true;
     }
     unreadable.delete(key);invalidateStudyValues(key);
-    const damage=damaged===1?'one damaged entry':damaged+' damaged entries';
-    const result=restored===damaged?'Recovered '+damage+' from a local copy.':
-      'Kept '+damage+' aside.'+(restored?' Recovered '+restored+' from a local copy.':'')+' Check your backup for missing work.';
-    repairs.set(key,spec.label+'. '+result);
+    repairs.set(key,HazzardHealth.repaired(spec.label,damaged,restored));
     queueMicrotask(notify);
     return true;
   }
@@ -573,7 +570,7 @@ window.HazzardStorage = (() => {
     if(protect(key)&&(protectedRead||unreadable.get(key)?.partial))return structuredClone(unreadable.get(key).value);
     const raw=localStorage.getItem(key)??putBack(key);
     if(raw===null)return fallback();
-    if(!validRaw(key,raw))throw Error('Unavailable store: '+key);
+    if(!validRaw(key,raw))throw Error(HazzardHealth.trouble.blockedStore);
     return studyValues.get(key).value;
   }
   function applySavedRemovals(records){
@@ -592,7 +589,7 @@ window.HazzardStorage = (() => {
     if(!confirm('Start '+spec.fresh+' fresh? Temporary changes will be lost. The unreadable original will be kept.'))return;
     const prior=unreadable.get(key).raw;
     preserveUnreadable(key,prior);
-    if(localStorage.getItem(key)!==prior)throw Error('The saved notebook changed. Open it again.');
+    if(localStorage.getItem(key)!==prior)throw Error(HazzardHealth.trouble.changedNotebook);
     const base=spec.empty();
     const next=key===REMOVALS_KEY?mergeRemovals(base,unreadable.get(key).value):base;
     try{localStorage.setItem(key,JSON.stringify(next));}catch(error){throw storageFull(error);}
@@ -633,10 +630,10 @@ window.HazzardStorage = (() => {
     invalidateStudyValues(key);
     if(!protect(key))return;
     const prior=unreadable.get(key).raw,row=await snapshotFor(key);
-    if(!row)throw Error('That local snapshot is unavailable. Existing history kept.');
+    if(!row)throw Error(HazzardHealth.trouble.copyLost);
     if(!confirm('Restore '+protectedStore(key).fresh+' from '+snapshotTime(row.at)+'? Temporary changes will be lost. The unreadable original will be kept.'))return;
     preserveUnreadable(key,prior);
-    if(localStorage.getItem(key)!==prior)throw Error('The saved notebook changed. Open it again.');
+    if(localStorage.getItem(key)!==prior)throw Error(HazzardHealth.trouble.changedNotebook);
     // Explicit recovery keeps the raw side copy; recovered removals also prune deleted marks.
     if(!protect(key))return;
     const records=key===REMOVALS_KEY?mergeRemovals(JSON.parse(row.storage[key]),unreadable.get(key).value):null;
@@ -668,7 +665,7 @@ window.HazzardStorage = (() => {
     const {escape}=HazzardMCQ;
     return blocked.filter(key=>reader===null||readerStore(key)===reader||sharedRecoveryStore(key)).map(rawKey=>{const spec=protectedStores.get(rawKey),saved=recoverySnapshots.get(rawKey),key=escape(rawKey);
       const local=saved?'<button data-storage-snapshot="'+key+'">Restore latest local snapshot ('+snapshotTime(saved.at)+')</button> ':'';
-      return '<section class="mcq-recovery" role="alert"><p>'+escape(spec.label)+' could not be read.</p>'+local+'<button data-storage-file>Restore from file</button> <button data-storage-fresh="'+key+'">Start '+spec.fresh+' fresh</button><p class="meta">This history stays unchanged until you restore or start fresh; temporary changes last only in this tab.</p></section>';
+      return '<section class="mcq-recovery" role="alert"><p>'+escape(HazzardHealth.recovery(spec.label))+'</p>'+local+'<button data-storage-file>Restore from file</button> <button data-storage-fresh="'+key+'">Start '+spec.fresh+' fresh</button><p class="meta">'+HazzardHealth.trouble.heldWork+'</p></section>';
     }).join('');
   }
   // Each source keeps its own message and clears it only on its own success. Update and
@@ -682,8 +679,8 @@ window.HazzardStorage = (() => {
     if(cause!==undefined)try{HazzardHealth.error('storage '+source,cause);}catch{}
     errors[source]=message||'';notify();
   }
-  const snapshotFailure=error=>HazzardHealth.isQuota(error)?'The browser has no room for another automatic copy. Save a backup file now. Keep the reader data when freeing space.':
-    'The automatic snapshot could not be saved. Your notebook is still on this phone; save a backup file to be safe.';
+  const snapshotFailure=error=>HazzardHealth.isQuota(error)?HazzardHealth.trouble.snapshotSpace:
+    HazzardHealth.trouble.snapshot;
   // Storage-full reaches the reader as one plain sentence; name and cause are kept for checks and logs.
   function storageFull(error){
     if(!HazzardHealth.isQuota(error))return error;
@@ -696,7 +693,7 @@ window.HazzardStorage = (() => {
   let snapshotsAvailable=false,tail=Promise.resolve(),queuedPayload=null;
   const notebook=HazzardDatabase(DB_NAME,connection=>{
     connection.createObjectStore(STORE,{keyPath:'id',autoIncrement:true});
-  },'Automatic snapshots are blocked by another tab.',()=>{queuedPayload=null;});
+  },HazzardHealth.trouble.blocked,()=>{queuedPayload=null;});
   // Different questions still write the same answer, schedule and attempt
   // stores. Hold one origin-wide lock across the read and every related write.
   // Snapshot commits use their own lock, so a restore can await them here.
@@ -863,7 +860,7 @@ window.HazzardStorage = (() => {
     if(errors.archive)setError('archive','');
   }
   function capture(preserveInvalid=false,skip=new Set()){
-    const storage=archivedValues();for(const key of Object.keys(localStorage).filter(owns).sort()){if(skip.has(key))continue;const raw=localStorage.getItem(key);if(!preserveInvalid&&!protectedStores.has(key)&&!validRaw(key,raw))continue;if(!(preserveInvalid&&!protectedStores.has(key))&&!validRaw(key,raw))throw Error('A saved reader item is unreadable. Automatic copies have been kept.');storage[key]=raw;}
+    const storage=archivedValues();for(const key of Object.keys(localStorage).filter(owns).sort()){if(skip.has(key))continue;const raw=localStorage.getItem(key);if(!preserveInvalid&&!protectedStores.has(key)&&!validRaw(key,raw))continue;if(!(preserveInvalid&&!protectedStores.has(key))&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.invalidStore);storage[key]=raw;}
     return storage;
   }
   async function hash(storage){const bytes=new TextEncoder().encode(JSON.stringify(storage));const digest=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(digest)].map(n=>n.toString(16).padStart(2,'0')).join('');}
@@ -909,7 +906,7 @@ window.HazzardStorage = (() => {
     // Capture the whole reader state at the change, not at pagehide. Primary
     // localStorage has already acknowledged this write before we get here.
     if(snapshotsAvailable&&[...retiredKeys].some(key=>localStorage.getItem(key)!==null)){
-      tail=tail.then(()=>archiveRetired()).catch(error=>setError('archive','An older saved timer value could not be archived. It stays on this phone unchanged.',error));
+      tail=tail.then(()=>archiveRetired()).catch(error=>setError('archive',HazzardHealth.trouble.timerCopy,error));
     }
     // An unreadable store keeps its last good snapshot copy; every other store is still captured.
     const blocked=blockedKeys(),carried={};
@@ -938,7 +935,7 @@ window.HazzardStorage = (() => {
   }
   async function commitSnapshot({storage,at}){
     const writeRow=async()=>{
-      if(!snapshotsAvailable)throw Error('Automatic local snapshots are unavailable. Manual backup still works.');
+      if(!snapshotsAvailable)throw Error(HazzardHealth.trouble.noSnapshot);
       const digest=await hash(storage);
       await transaction('readwrite',store=>{
         store.add({version:1,at,storage,hash:digest});
@@ -992,8 +989,8 @@ window.HazzardStorage = (() => {
     const held=await transaction('readonly',store=>store.getAll());
     const row=before?held.find(r=>r.id===(id||beforeId)):
       held.findLast(r=>r.at===at&&(!selectedHash||r.hash===selectedHash)&&(typeof r.id==='number'||String(r.id).startsWith(dayId(''))));
-    if(!row||row.at!==at||HazzardReview.day(at)<firstDay()||!await usable(row))throw Error('That copy could not be read. Nothing was changed.');
-    if(blockedKeys().length)throw Error('Recover the unreadable notebook entries before going back so the change can be undone.');
+    if(!row||row.at!==at||HazzardReview.day(at)<firstDay()||!await usable(row))throw Error(HazzardHealth.trouble.badCopy);
+    if(blockedKeys().length)throw Error(HazzardHealth.trouble.beforeGoBack);
     const now=Date.now(),day=HazzardReview.day(now);
     const prior=held.filter(r=>String(r.id).startsWith(undoPrefix+day+':')).map(r=>r.at);
     const storage=capture(),kept={version:1,at:Math.max(now,...prior.map(t=>t+1)),storage,hash:await hash(storage)};
@@ -1028,7 +1025,7 @@ window.HazzardStorage = (() => {
     if(snapshotsAvailable&&(queuedPayload===null||errors.snapshot))await snapshot();
     await tail;
   }
-  const SLOW_START='Automatic snapshots are slow to start. Your notebook is saved on this phone.';
+  const SLOW_START=HazzardHealth.trouble.unrecorded;
   let readySettled=false;
   const ready=(async()=>{
     try{
@@ -1040,7 +1037,7 @@ window.HazzardStorage = (() => {
       await recoverLocalPlace();
       recoverInterruptedReading(latest?.storage);
       try{await recoverInterruptedGrades();}
-      catch(error){setError('recovery','The last answers could not be checked. Save a backup file and check your recent questions.',error);}
+      catch(error){setError('recovery',HazzardHealth.trouble.gradeRecovery,error);}
       const restoredKeys=new Set();
       for(const key of [...unreadable.keys()]){
         if(highlightKey(key)&&await recoverLocalHighlight(key))restoredKeys.add(key);
@@ -1062,7 +1059,7 @@ window.HazzardStorage = (() => {
       if(restoredKeys.has(HazzardPlan.KEY))dispatchEvent(new Event('hazzard-plan-change'));
       if(restoredKeys.size)dispatchEvent(new Event('hazzard-review-change'));
     }catch(error){
-      setError('recovery',snapshotsAvailable?'Automatic recovery could not finish. Your notebook is still on this phone; save a backup file to be safe.':'Automatic local snapshots are unavailable. Manual backup still works.',error);
+      setError('recovery',snapshotsAvailable?HazzardHealth.trouble.recovery:HazzardHealth.trouble.noSnapshot,error);
       practiceRecoveryReady=true;blockedKeys();
     }
     readySettled=true;if(errors.snapshot===SLOW_START)errors.snapshot='';
@@ -1071,7 +1068,7 @@ window.HazzardStorage = (() => {
   // Startup waits at most 5 s for IndexedDB; recovery still finishes in the background.
   setTimeout(()=>{if(!readySettled)setError('snapshot',SLOW_START);},5000);
   function setItem(key,raw,opts){
-    if(owns(key)&&!validRaw(key,raw))throw Error('This change could not be saved. The previous value is still on this phone.');
+    if(owns(key)&&!validRaw(key,raw))throw Error(HazzardHealth.trouble.save);
     const study=studyValues.get(key);
     if(protect(key)){unreadable.get(key).value=JSON.parse(raw);return;}
     if(installed&&key===HazzardMCQ.KEY)rememberGradeBase();
@@ -1109,11 +1106,11 @@ window.HazzardStorage = (() => {
     if(event.storageArea!==localStorage||!owns(event.key))return;
     if(event.key===PLACE_KEY&&protect(PLACE_KEY)){
       try{if(await recoverLocalPlace()){if(errors.recovery)setError('recovery','');dispatchEvent(new Event('hazzard-place-recovered'));}}
-      catch(error){setError('recovery','Your reading place could not be recovered automatically. Use Restore in Settings > Backup.',error);}
+      catch(error){setError('recovery',HazzardHealth.trouble.readRecovery,error);}
     }
     if(highlightKey(event.key)&&protect(event.key)){
       try{if(await recoverLocalHighlight(event.key)){if(errors.recovery)setError('recovery','');dispatchEvent(new CustomEvent('hazzard-highlight-recovered',{detail:event.key}));}}
-      catch(error){setError('recovery','Highlights could not be recovered automatically. Use Restore in Settings > Backup.',error);}
+      catch(error){setError('recovery',HazzardHealth.trouble.markRecovery,error);}
     }
     // One answer arrives in separate storage events for answers, reviews
     // and attempts. Keep a fallback after the burst, never a copy per field.

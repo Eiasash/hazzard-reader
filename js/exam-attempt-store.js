@@ -37,7 +37,7 @@ window.HazzardExamAttempts=(()=>{
       !Object.entries(r.answers).every(([q,n])=>ids.includes(q)&&Number.isInteger(n)&&n>=0&&n<=4)||!Array.isArray(r.flags)||!r.flags.every(q=>ids.includes(q)))return null;
     return {id,sitting:r.sitting,status:'submitted',startedAt:r.at-r.timeMs,deadline:r.at,ids:[...ids],answers:{...r.answers},flags:[...r.flags],position:0,at:r.at,commit:null,crossed:{}};
   }
-  function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error('Saved exam simulation is unreadable. Existing data has been kept.');return v;}
+  function read(){const v=HazzardStorage.readProtected(KEY,empty);if(!valid(v))throw Error(HazzardHealth.trouble.examHistory);return v;}
   function merge(a,b){
     if(!a)return b;if(!b)return a;
     const history={...b.history};

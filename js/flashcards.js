@@ -95,11 +95,11 @@ window.HazzardFlashcards = (() => {
     if(!card||card.front!=null)return card;
     const part=card.part;
     if(!parts.has(part))parts.set(part,fetch('data/flashcard-text/'+part+'.json').then(response=>{
-      if(!response.ok)throw Error('Flashcard unavailable. Reconnect or retry.');
+      if(!response.ok)throw Error(HazzardHealth.trouble.deck);
       return response.json();
     }).catch(error=>{parts.delete(part);throw error;}));
     const entry=(await parts.get(part))[card.id];
-    if(!entry)throw Error('Flashcard unavailable. Check for an update.');
+    if(!entry)throw Error(HazzardHealth.trouble.deck);
     return Object.assign(card,entry);
   }
   async function readCard(id){
@@ -117,7 +117,7 @@ window.HazzardFlashcards = (() => {
       request.onupgradeneeded=()=>request.result.createObjectStore('decks');
       request.onsuccess=()=>resolve(request.result);
       request.onerror=()=>reject(request.error);
-      request.onblocked=()=>reject(Error('The flashcard deck is open in another window.'));
+      request.onblocked=()=>reject(Error(HazzardHealth.trouble.cardOpen));
     });
   }
   async function savedDeck(view){
@@ -227,7 +227,7 @@ window.HazzardFlashcards = (() => {
         .catch(error=>{
           if(!current())return;
           element('flashcardCount').textContent='';
-          showError(HazzardHealth.plain(error,'Flashcard unavailable. Reconnect and reopen the deck.'));
+          showError(HazzardHealth.plain(error,HazzardHealth.trouble.deck));
         });
       return;
     }
@@ -238,12 +238,12 @@ window.HazzardFlashcards = (() => {
      pane.querySelector('.flash-screen-title').textContent=daily?'Today':'Flashcards';
      pane.setAttribute('aria-label',daily?'Today':'Flashcards');
     element('flashcardOrder').hidden=daily;hookHost.hidden=!daily||!!card;
-    if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(error.message||'Memory hook unavailable.'));
+    if(daily&&!card)showDailyHook(hookHost).catch(error=>showError(HazzardHealth.plain(error,HazzardHealth.trouble.hooks)));
     article.hidden = !card;
     completion.hidden = !!card;
     for(const button of element('flashcardOrder').children)button.setAttribute('aria-pressed',String(button.dataset.order===session.order));
     element('flashcardError').hidden = true;
-    if(missingCard)showError('This flashcard could not be found in the deck.');
+    if(missingCard)showError(HazzardHealth.trouble.cardMissing);
     const modeLabel = session.order === 'new' ? 'Learning new · ' : '';
     if (card) {
       if(article.dataset.cardId!==card.id)window.HazzardDebug?.study?.card(card.chapter,card.page,isPersonal(card.id));
@@ -433,7 +433,7 @@ window.HazzardFlashcards = (() => {
     } catch (error) {
       if (request !== currentRequest || !isShowing()) return;
       element('flashcardCount').textContent = '';
-      showError(HazzardHealth.plain(error,'Flashcards could not load. Reconnect and reopen the deck.'));
+      showError(HazzardHealth.plain(error,HazzardHealth.trouble.deck));
     }
   }
 
@@ -453,9 +453,9 @@ window.HazzardFlashcards = (() => {
     try {
       // The lock serializes two grading tabs. Read the latest complete record inside it.
       const write = () => {
-        if (HazzardStorage.blockedKeys().includes(KEY)) throw Error('Flashcard progress is unreadable. Restore it in the notebook before grading.');
+        if (HazzardStorage.blockedKeys().includes(KEY)) throw Error(HazzardHealth.trouble.cardHistory);
         const saved = progress();
-        if(isPersonal(id)&&!hasHighlight(id,saved.cards))throw Error('This flashcard was removed.');
+        if(isPersonal(id)&&!hasHighlight(id,saved.cards))throw Error(HazzardHealth.trouble.cardMissing);
         const prior = saved.cards[id] ? {...saved.cards[id]} : null;
         const at = Math.max(Date.now(), (saved.cards[id]?.at || 0) + 1);
         const old=saved.cards[id],step=HazzardReview.advance(old?.step??0,value==='know',!old);
@@ -478,7 +478,7 @@ window.HazzardFlashcards = (() => {
       saveSession();
       render(true);
     } catch (error) {
-      showError(HazzardHealth.plain(error, 'The grade could not be saved. Try again.'));
+      showError(HazzardHealth.plain(error, HazzardHealth.trouble.cardSave));
     } finally {
       saving = false;
       buttons.forEach(button => {button.disabled = !session?.revealed;});
@@ -495,15 +495,15 @@ window.HazzardFlashcards = (() => {
     buttons.forEach(button => {button.disabled = true;});
     try {
       const write = () => {
-        if (HazzardStorage.blockedKeys().includes(KEY)) throw Error('Flashcard progress is unreadable. Restore it in the notebook before undoing.');
+        if (HazzardStorage.blockedKeys().includes(KEY)) throw Error(HazzardHealth.trouble.cardHistory);
         const saved = progress();
         const current = saved.cards[undo.id];
-        if (current && current.at !== undo.writtenAt) throw Error('This card was updated in another tab.');
+        if (current && current.at !== undo.writtenAt) throw Error(HazzardHealth.trouble.cardChanged);
         const cards = {...saved.cards};
         if (undo.prior) cards[undo.id] = {...undo.prior};
         else delete cards[undo.id];
         const next = {version: 1, cards};
-        if (!valid(next)) throw Error('The grade could not be undone.');
+        if (!valid(next)) throw Error(HazzardHealth.trouble.cardUndo);
         HazzardStorage.setItem(KEY, JSON.stringify(next));
       };
       if (navigator.locks?.request) await navigator.locks.request(KEY, write);
@@ -515,7 +515,7 @@ window.HazzardFlashcards = (() => {
       saveSession();
       render(true);
     } catch (error) {
-      showError(error.message || 'The grade could not be undone.');
+      showError(HazzardHealth.plain(error,HazzardHealth.trouble.cardUndo));
     } finally {
       saving = false;
       if (undoBtn) undoBtn.disabled = false;

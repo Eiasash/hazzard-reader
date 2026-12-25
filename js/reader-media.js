@@ -109,7 +109,7 @@ function openZoom(src,turn=false){
   }else controls?.remove();
   bar.querySelector('.table-bookmark')?.remove();
   if(tableRecords.has(src))bar.insertBefore(tableBookmarkButton(tableRecords.get(src)),bar.querySelector('.zoom-close'));
-  if(src.tagName.toLowerCase()==='img'){loadReadingImage(src);zEl=new Image();zEl.src=src.src||src.currentSrc;zEl.alt=src.alt||'';zEl._w=src.naturalWidth||Number(src.getAttribute('width'))||src.width;zEl._h=src.naturalHeight||Number(src.getAttribute('height'))||src.height}
+  if(src.tagName.toLowerCase()==='img'){loadReadingImage(src);zEl=new Image();zEl.draggable=false;zEl.src=src.src||src.currentSrc;zEl.alt=src.alt||'';zEl._w=src.naturalWidth||Number(src.getAttribute('width'))||src.width;zEl._h=src.naturalHeight||Number(src.getAttribute('height'))||src.height}
   else{const r=src.getBoundingClientRect();zEl=src.cloneNode(true);zEl.setAttribute('aria-label',label);zEl.removeAttribute('aria-haspopup');zEl.setAttribute('width',r.width);zEl.setAttribute('height',r.height);zEl._w=r.width;zEl._h=r.height}
   zLastTap.t=0;zEl.setAttribute('class','zoom-img');zEl.removeAttribute('tabindex');zEl.removeAttribute('role');zEl.removeAttribute('data-unit');zEl.removeAttribute('data-marked');zEl.style.width=zEl._w+'px';zEl.style.height=zEl._h+'px';stage.append(zEl);
    zEl._page=page;
@@ -221,8 +221,16 @@ const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
    const rows=[...table.rows];
    const columns=Math.max(0,...rows.map(row=>[...row.cells].reduce((total,cell)=>total+cell.colSpan,0)));
    if(!force&&columns<3)return;
+   // Printed reviews can encode the column headings as bold data cells.
+   // A blank corner belongs to the row letters, not an unnamed field.
+   const printedHead=table.matches('.mcq-lab-table')&&columns>1&&rows.length>1&&rows[0].cells.length===columns&&
+     [...rows[0].cells].every((cell,i)=>{
+       const value=tableText(cell);
+       return value?value===tableText(cell.querySelector('strong')):i===0;
+     });
    const heading=table.tHead?.rows[table.tHead.rows.length-1]||
-     rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'));
+     rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'))||
+     (printedHead&&rows[0]);
    const fields=heading?[...heading.cells].flatMap(cell=>Array(cell.colSpan).fill(tableText(cell))):[];
    const spans=[];
    let group=null;

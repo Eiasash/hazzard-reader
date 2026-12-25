@@ -1,5 +1,48 @@
 /* A list sits above the tab bar. Keep its current row visible without scrolling the page behind it. */
 window.HazzardControls=(()=>{
+  // Medical names, mixed-language searches and notes must reach the reader as typed.
+  const editable='input[type=search],input[type=text],input[type=number],textarea:not([readonly])';
+  const actions=new WeakMap();
+  function field(input,submit){
+    const numeric=input.type==='number'||input.inputMode==='numeric',search=input.type==='search';
+    input.autocomplete='off';input.spellcheck=false;input.autocapitalize='none';
+    input.setAttribute('autocorrect','off');
+    input.dir=numeric?'ltr':'auto';
+    input.inputMode=numeric?'numeric':search?'search':'text';
+    input.enterKeyHint=search?'search':input.matches('textarea:not([data-error-rule])')?'enter':'done';
+    if(submit)actions.set(input,submit);
+  }
+  for(const input of document.querySelectorAll(editable))field(input);
+  // Some note and exam fields are created with the question markup.
+  // Opening the keyboard shrinks the visible viewport after focus. Let
+  // the bars settle, then move only a field that has actually gone out of view.
+  let fieldFrame;
+  function keepFieldVisible(){
+    const input=document.activeElement;
+    if(!input?.matches(editable)||fieldFrame)return;
+    fieldFrame=requestAnimationFrame(()=>{fieldFrame=requestAnimationFrame(()=>{
+      fieldFrame=0;
+      if(input!==document.activeElement)return;
+      const view=window.visualViewport,r=input.getBoundingClientRect(),top=view?.offsetTop||0;
+      const bottom=top+(view?.height||innerHeight);
+      if(r.top<top||r.bottom>bottom||document.elementFromPoint(r.left+r.width/2,r.top+r.height/2)!==input)
+        input.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+    })});
+  }
+  (window.visualViewport||window).addEventListener('resize',keepFieldVisible);
+  document.addEventListener('focus',e=>{
+    if(e.target.matches?.(editable)&&!e.target.hasAttribute('autocorrect'))field(e.target);
+    keepFieldVisible();
+  },true);
+  document.addEventListener('keydown',event=>{
+    const input=event.target;
+    if(event.key!=='Enter'||event.defaultPrevented||event.isComposing||event.keyCode===229)return;
+    if(input.type==='search'){
+      event.preventDefault();
+      actions.get(input)?.(event);
+      if(matchMedia('(pointer: coarse)').matches)input.blur();
+    }else if(input.matches?.('.explanation-flag input')||input.type==='number'&&!input.form)input.blur();
+  });
   function reveal(sheet,current){
     requestAnimationFrame(()=>{
       if(!sheet.open&&!sheet.matches(':popover-open'))return;
@@ -108,5 +151,5 @@ window.HazzardControls=(()=>{
     }
     paint();return group;
   }
-  return {sheet,show,reveal,viewer,letterKey,kinds,sourceToggle,filterPair};
+  return {field,sheet,show,reveal,viewer,letterKey,kinds,sourceToggle,filterPair};
 })();

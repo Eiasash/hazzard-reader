@@ -505,7 +505,7 @@
           a.href=url;a.download='hazzard-debug-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';a.click();
           setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='Diagnostics downloaded. Usage details are in the file.';
         }
-      }catch{status.textContent='Diagnostics could not be prepared. Try again.'}finally{busy=false}
+      }catch{status.textContent=HazzardHealth.trouble.diagnostics}finally{busy=false}
     });
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();

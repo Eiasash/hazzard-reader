@@ -29,6 +29,9 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mcq-topic-label>.mcq-question-tools{float:inline-end;margin-inline-start:8px}
 /* A long topic goes on below the buttons on its line. It is never cut. */
 #mcqViewport .mcq-topic-text{display:block;padding-block-start:calc((var(--tap-min) - 1.35em)/2)}
+@media(max-width:320px){
+  #mcqViewport .mcq-topic-label:has(>.question-counter) .mcq-topic-text{clear:both;padding-block-start:0}
+}
 #mcqViewport .mcq-stem{margin:4px 0 10px}
 #mcqViewport .mcq-source-note{margin:4px 0;padding:0;border-radius:0;background:none;color:var(--muted);font:var(--secondary-weight,400) var(--chrome)/1.45 var(--ui)}
 /* After answering: verdict, explanation, one source line. */

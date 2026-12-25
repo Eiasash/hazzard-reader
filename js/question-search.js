@@ -4,7 +4,7 @@ window.HazzardQuestionSearch = (() => {
   let instance=0;
   function mount({host,getItems,openQuestion,allowAll=true}) {
     const screen=document.createElement('section');screen.hidden=true;screen.className='question-search';screen.setAttribute('aria-labelledby','questionSearchTitle');
-    screen.innerHTML='<div class="question-search-heading"><h2 id="questionSearchTitle">Find questions</h2></div><input type="search" aria-label="Search question text" placeholder="Search question text" autocomplete="off" dir="auto"><select aria-label="Search in" hidden></select><p class="meta question-search-help"></p><p role="status"></p><div class="question-search-results"></div>';
+    screen.innerHTML='<div class="question-search-heading"><h2 id="questionSearchTitle">Find questions</h2></div><input type="search" aria-label="Search question text" placeholder="Search question text"><select aria-label="Search in" hidden></select><p class="meta question-search-help"></p><p role="status"></p><div class="question-search-results"></div>';
     const titleId='questionSearchTitle-'+(++instance);screen.querySelector('h2').id=titleId;screen.setAttribute('aria-labelledby',titleId);
     host.after(screen);
     const input=screen.querySelector('input[type=search]'),scope=screen.querySelector('select'),results=screen.querySelector('.question-search-results'),status=screen.querySelector('[role=status]');
@@ -20,7 +20,7 @@ window.HazzardQuestionSearch = (() => {
     let serial=0,restoring=false,timer,groups={};
     function remember(){if(!restoring&&history.state?.hazzardQuestionSearch)HazzardScreenResume.keep({hazzardQuestionSearch:{query:input.value,scope:scope.value,unansweredOnly:filters.unansweredOnly,scroll:results.scrollTop,outer:screen.scrollTop,groups}});}
     async function render(scroll=0,outer=0){
-      clearTimeout(timer);
+      clearTimeout(timer);timer=0;
       const turn=++serial;let query=HazzardSearchTerms.compile(input.value),matches=[];results.replaceChildren();status.textContent=query.text?'Searching…':'Enter words to search.';
       scope.hidden=!allowAll||!query.text;toggle.hidden=!query.text;
       if(!query.text)return;
@@ -56,7 +56,7 @@ window.HazzardQuestionSearch = (() => {
           }
         })});
         requestAnimationFrame(()=>{if(turn===serial){results.scrollTop=scroll;screen.scrollTop=outer;}});
-      }catch(error){if(turn===serial)status.textContent=error.message||'Question search unavailable. Try again.';}
+      }catch(error){if(turn===serial)status.textContent=HazzardHealth.plain(error,HazzardHealth.trouble.searchQuestions);}
     }
     function hide(){clearTimeout(timer);serial++;if(screen.hidden)return;const restore=screen.contains(document.activeElement);screen.hidden=true;host.hidden=false;if(restore)requestAnimationFrame(()=>{const t=document.getElementById('findToggle');if(t&&!t.closest('[hidden],[inert]'))t.focus({preventScroll:true});});}
     function restore(){
@@ -69,6 +69,7 @@ window.HazzardQuestionSearch = (() => {
       host.hidden=true;screen.hidden=false;const pending=render(state.scroll||0,state.outer||0),turn=serial;pending.finally(()=>{if(turn===serial)restoring=false;});
     }
     function close(){if(history.state?.hazzardQuestionSearch)history.back();else hide();}
+    HazzardControls.field(input,()=>{if(timer)render()});
     input.addEventListener('input',()=>{clearTimeout(timer);serial++;restoring=false;groups={};results.replaceChildren();scope.hidden=!allowAll||!input.value.trim();toggle.hidden=!input.value.trim();remember();status.textContent=input.value.trim()?'Searching…':'Enter words to search.';timer=setTimeout(render,150);});
     scope.addEventListener('change',()=>{restoring=false;groups={};results.scrollTop=0;remember();render();});
     for(const area of [screen,results])area.addEventListener('scroll',remember,{passive:true});
@@ -81,18 +82,20 @@ window.HazzardQuestionSearch = (() => {
     return {restore,dispose(){clearTimeout(timer);serial++;removeEventListener('storage',refresh);removeEventListener('popstate',restore);removeEventListener('pageshow',restore);screen.remove();},open(){if(!screen.hidden){close();return;}const next={...history.state,hazzardQuestionSearch:{query:input.value,scope:scope.value,scroll:0}};HazzardRouter.commitUI(location.href,next,false);restore();input.focus({preventScroll:true});}};
   }
   function land(host,query){
-    const terms=[query.toLowerCase(),...query.toLowerCase().split(/\s+/)].filter(Boolean);
+    const folded=HazzardSearchTerms.fold(query);
+    const terms=[folded,...folded.split(/\s+/)].filter(Boolean);
     for(const term of terms){
       for(const el of host.querySelectorAll('.mcq-stem,.mcq-option .mcq-mixed,.mcq-explanation p,.mcq-explanation li,.mcq-explanation td,.mcq-option-rationale')){
-        if(el.closest('[hidden],.answer-source-original,.reading-source-former')||!el.textContent.toLowerCase().includes(term))continue;
+        if(el.closest('[hidden],.answer-source-original,.reading-source-former')||!HazzardSearchTerms.fold(el.textContent).includes(term))continue;
         const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
         const nodes=[];let text='',node;
         while(node=walker.nextNode()){
           if(!HazzardChapterContent.isProseNode(node)){text+='\u0000';continue;}
           nodes.push([text.length,node]);text+=node.data;
         }
-        const at=text.toLowerCase().indexOf(term),last=at+term.length-1;
-        if(at<0)continue;
+        const lower=HazzardSearchTerms.fold(text),index=lower.indexOf(term);
+        if(index<0)continue;
+        const {at,length}=HazzardSearchTerms.originalRange(text,lower,index,term.length),last=at+length-1;
         const left=nodes.findLast(([offset])=>offset<=at),right=nodes.findLast(([offset])=>offset<=last);
         for(let fold=el.closest('details');fold;fold=fold.parentElement.closest('details'))fold.open=true;
         const range=document.createRange();range.setStart(left[1],at-left[0]);range.setEnd(right[1],last-right[0]+1);
