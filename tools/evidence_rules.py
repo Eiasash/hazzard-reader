@@ -275,6 +275,13 @@ def changes(base, root, *, question_inputs=None):
         for key in old_items.keys() | new_items.keys():
             old, new = old_items.get(key), new_items.get(key)
             if key not in additions and old != new:
+                # A translation changes no teaching claim. Preserve the exact
+                # digest for every other edit, addition and published review.
+                if (key.startswith("practice/") and old and new and
+                        old.get("source") != "harrison-rq" and
+                        digest({k: v for k, v in old.items() if k != "he"}) ==
+                        digest({k: v for k, v in new.items() if k != "he"})):
+                    continue
                 group = "/".join(key.split("/")[:2]).replace("practice/", "question/", 1)
                 groups.setdefault(group, {})[key] = [digest(old), digest(new)]
         for key in before.keys() | after.keys():

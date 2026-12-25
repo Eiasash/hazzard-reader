@@ -810,6 +810,39 @@ def load_bank(root):
     return bank
 
 
+def translation_numbers(text):
+    """Written values in reading order. Keep signs and decimal fractions together."""
+    text = re.sub(r'[\u200e\u200f\u202a-\u202e\u2066-\u2069]', '', text)
+    text = re.sub(r'(?<=\d),(?=\d{3}(?!\d))', '', text).replace('−', '-')
+    return re.findall(r'(?<![\w.])[+-]?\d+(?:\.\d+)?|\d+(?:\.\d+)?', text)
+
+
+def check_translation(record):
+    he = record['he']
+    if (record.get('kind') != 'practice' or record.get('source') == 'harrison-rq' or
+            not isinstance(he, dict) or set(he) != {'q', 'o'} or
+            not isinstance(he['o'], list) or len(he['o']) != len(record['o']) or
+            not all(isinstance(x, str) and x.strip() for x in [he['q'], *he['o']])):
+        raise ValueError(f"{record['id']}: invalid Hebrew practice stem or choices")
+    for i, (source, translated) in enumerate(zip([record['q'], *record['o']], [he['q'], *he['o']])):
+        if translation_numbers(source) == translation_numbers(translated):
+            continue
+        # The dual carries a number. Match it only to the corresponding time unit.
+        for unit, dual in [('years', 'שנתיים'), ('months', 'חודשיים'), ('weeks', 'שבועיים'),
+                           ('days', 'יומיים'), ('hours', 'שעתיים')]:
+            if re.search(r'\b2[ -]'+unit+r'\b', source, re.I):
+                translated = re.sub(r'(?<![א-ת])[ובלכמשה]{0,2}'+dual+r'(?![א-ת])', ' 2 ', translated)
+        # Expand only a matching named test. A different digit in the name still fails.
+        for long_name, short_name in [('glycated hemoglobin', 'HbA1c'),
+                                      ('forced expiratory volume in one second', 'FEV1'),
+                                      ('nine-item Patient Health Questionnaire', 'PHQ-9')]:
+            if short_name.casefold() in translated.casefold():
+                source = re.sub(re.escape(long_name), short_name, source, flags=re.I)
+        if translation_numbers(source) != translation_numbers(translated):
+            field = f'choice {i}' if i else 'stem'
+            raise ValueError(f"{record['id']}: Hebrew {field} numbers differ from the original")
+
+
 def validate_bank(bank):
     if not isinstance(bank, list) or not bank:
         raise ValueError("Missing or empty question bank")
@@ -819,6 +852,8 @@ def validate_bank(bank):
         if qid in seen:
             raise ValueError("Duplicate question ID " + qid)
         seen.add(qid)
+        if "he" in q:
+            check_translation(q)
         if q.get("kind") not in {"past", "practice"}:
             raise ValueError(f"{qid}: invalid kind")
         if "examForm" in q and (q["kind"] != "practice" or q["examForm"] not in EXAM_FORMS):
@@ -1017,7 +1052,7 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
                     or (additions or {}).get("practice/" + qid) != hashlib.sha256(data).hexdigest()):
                 issues.append(f"{qid}: preserve the approved Harrison review and its identity")
             continue
-        if q.get("retired"):
+        if q.get("retired") or (q["kind"] == "practice" and fields == {"he"}):
             continue
         if q["kind"] == "practice":
             edited[qid].update(("choices.convergence", "choices.hedge"))
