@@ -197,7 +197,7 @@ Across 18 studies, orthogeriatric collaboration was associated with lower **in-h
 
 No mortality difference exists between general and spinal anesthesia. A preoperative regional nerve block substantially eases hip fracture pain and may avoid an indwelling urinary catheter. Limit urinary catheters to patients unable to roll or use a bedpan because of pain.
 
-> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. For neuraxial block on apixaban, ASRA suggests discontinuing apixaban 72 hours beforehand (Horlocker et al.).
+> Current practice (not the book): Spinal or general anesthesia works well with multimodal analgesia and a preoperative nerve block. For neuraxial block on apixaban at the atrial fibrillation dose, ASRA suggests stopping it at least 72 hours beforehand (Kopp et al.).
 
 **Trials comparing spinal versus general anesthesia in hip fracture**
 
@@ -206,9 +206,9 @@ No mortality difference exists between general and spinal anesthesia. A preopera
 | REGAIN trial (1,600 patients) | Spinal vs. general anesthesia | 60-day death or unable to walk 3 m: 18.5% vs. 18.0% |
 | REGAIN secondary endpoints | Delirium and long-term mortality | Delirium 20.5% vs. 19.7%. 365-day death HR 1.08, spinal vs. general (95% CI 0.81–1.44, no difference) |
 | RAGA trial (950 patients) | Unsedated regional vs. general | 7-day delirium 6.2% vs. 5.1% |
-| Apixaban (atrial fibrillation) | Hold before neuraxial block | **72 hours** (ASRA 2018) |
+| Apixaban (atrial fibrillation) | Hold before neuraxial block | **At least 72 hours** <span class="study-source-link">(ASRA, fifth edition, 2026)</span> |
 
-<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (timing) · <a href="https://pubmed.ncbi.nlm.nih.gov/12582802/">Jain et al., <em>Int Orthop</em> 2003</a> (bed rest) · HIP ATTACK, <em>Lancet</em> 2020 · REGAIN, <em>N Engl J Med</em> 2021 and <em>Anesthesiology</em> 2024 · RAGA, <em>JAMA</em> 2022 · Eamer, Cochrane 2018 · ASRA 2018 · AAOS hip fracture guideline 2021</p>
+<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard p. 795–797</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23912859/">Grigoryan et al. <em>J Orthop Trauma</em> 2014</a> · <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a> (timing) · <a href="https://pubmed.ncbi.nlm.nih.gov/12582802/">Jain et al., <em>Int Orthop</em> 2003</a> (bed rest) · HIP ATTACK, <em>Lancet</em> 2020 · REGAIN, <em>N Engl J Med</em> 2021 and <em>Anesthesiology</em> 2024 · RAGA, <em>JAMA</em> 2022 · Eamer, Cochrane 2018 · ASRA, fifth edition, 2026 · AAOS hip fracture guideline 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-5b0c5d8693a2a6b69ff477c9,mcq-863c990591ff2eedbfe5e922,mcq-85ecd5f34b95bd4208559b25">Asked 4x · 2025, 2022, 2021, 2020</a></p>
 
 ## Postoperative care and secondary prevention
@@ -427,7 +427,7 @@ Advancing past level 2 requires walking 46 m or climbing 12 to 14 stairs. Level 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Apixaban hold (atrial fibrillation) | ≥72 h pre-neuraxial; immediate general anesthesia avoids wait (mortality matches spinal) | [p. 797](?chapter=53#p797); hold: American Society of Regional Anesthesia and Pain Medicine 2018 · 2025 |
+| Apixaban hold (atrial fibrillation) | ≥72 h pre-neuraxial; immediate general anesthesia avoids wait (mortality matches spinal) | <span class="study-source-link">[p. 797](?chapter=53#p797); hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
 | Venous thromboembolism prophylaxis | 21–31 d, counted from surgery date | [p. 801](?chapter=53#p801) · 2024 |
 | Domain recovery sequence | ~4 mo mood, upper-limb activities of daily living (ADL), cognition; ~9 mo gait/balance; ~1 yr lower-limb ADL, instrumental ADL (IADL), social | [p. 800](?chapter=53#p800) · 2024 |
 | Postfracture depression | May persist up to 6 mo; often resolves ≤2 mo | [p. 799](?chapter=53#p799), [p. 801](?chapter=53#p801) · 2024, 2022 |

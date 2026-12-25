@@ -344,7 +344,7 @@ The [2014 AGS position statement](https://pubmed.ncbi.nlm.nih.gov/25039796/) rea
 
 > Current practice (not the book): In severe dementia, there is no evidence that tube feeding improves survival, quality of life, pain, or nourishment. There is some evidence of a clinically significant pressure-ulcer risk, including with **percutaneous endoscopic gastrostomy (PEG)** — Davies et al., Cochrane, 2021.
 
-AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on feeding assistance and patient goals.
+AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
 
 **Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); avoid it with cyproheptadine under Beers Criteria. Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
 

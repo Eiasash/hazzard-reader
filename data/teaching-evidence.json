@@ -216,12 +216,6 @@
       "sha256": "5eee960448da78353cf45d14bc9676783e6dd6f2a6d96e98a8ca04ef671efa42",
       "source": "Hazzard 8e"
     },
-    "concept/cardiac-rehabilitation-referral-and-outcomes@e4853b950ac4d9141523d9b92017ce9562a027e5621dbf67d3c359af5eb2236f": {
-      "firstSix": "Meta-regression showed benefits in outcomes were",
-      "locator": "section: DATA COLLECTION AND ANALYSIS",
-      "sha256": "02709e47c01ad1c28213de2ee25657d72dd28ca23e7b021389109db9c5e18cd7",
-      "source": "guidelines/PubMed-34741536-Dibben-2021-Cochrane-exercise-based-cardiac-rehabilitation-CHD-abstract.txt"
-    },
     "concept/ckd-anemia-esa-initiation-and-ceiling@9d0621cecd10a4336fc9ebb05b3fa73b536f133659b5ec6f494ac2265edc8c9f": {
       "firstSix": "Suspend iron therapy during active infection",
       "locator": "PDF p. 96",
@@ -136084,12 +136078,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
     },
-    "study/53s/sentence/2b103e93b897a7943b0f@2b103e93b897a7943b0fbb00e57badde416746448deff5a6b530cc3288ebe1cf": {
-      "firstSix": "7.0AnestheticManagement of thePatient ReceivingApixaban 7.1 We",
-      "locator": "PDF p. 17",
-      "sha256": "6efa4f0cac2dbad639a9d323f1f393dcbc9a0197de21b45c61da802d521bd7a4",
-      "source": "guidelines/ASRA-2018-4th-ed-Horlocker-regional-anesthesia-antithrombotic-therapy-RAPM.pdf"
-    },
     "study/53s/sentence/48892f87cfb18ebf3224@48892f87cfb18ebf32240f49e35c1d9fbec3cbf6304c5f825286f3955621f19e": {
       "source": "Hazzard 8e",
       "locator": "p. 743",
@@ -139030,12 +139018,6 @@
       "sha256": "b2878a6b21e45734fe31d895dee473dbed374d898a0fb5f1634e7178296780a2",
       "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf"
     },
-    "study/87s/sentence/8754e6902b1c5ad0a2a2@8754e6902b1c5ad0a2a28661a91e13f1380b50008359b5025e2b34564ad8ccbe": {
-      "firstSix": "Diagnostic criteria Must include two or",
-      "locator": "section: C2. Chronic Constipation",
-      "sha256": "97fb736247a4428808d2715f3f03f443538de4df7008c4cd4829077387cf08ed",
-      "source": "guidelines/RomeFoundation-Rome-V-criteria-page.html"
-    },
     "study/87s/sentence/878c12f279ecd3a61c84@878c12f279ecd3a61c84e3117667681f507f35fc842e12ec7d3a80f17223835e": {
       "firstSix": "Its magnitude is similar to a",
       "locator": "section: CONCLUSION",
@@ -139408,12 +139390,6 @@
       "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
       "source": "Hazzard 8e"
     },
-    "study/92s/sentence/8b33e012852f0edc1210@8b33e012852f0edc121093be6c9eba5f7ea4625a3c5d9ecba9e1660ab9224c70": {
-      "source": "guidelines/PubMed-29782209-Mohile-2018-ASCO-geriatric-oncology-guideline-JCO-abstract.txt",
-      "locator": "section: A(1).",
-      "firstSix": "Recommendations In patients 65 years receiving",
-      "sha256": "11ec68aa0d9967dea60b9ef8fe320f9e2060f629e49c9182742fc7efd17d4d78"
-    },
     "study/92s/sentence/c75ababa4e7e00943b1a@c75ababa4e7e00943b1a48d80a7513e566e9d1a6191d00c4bf1f0a383048d5df": {
       "source": "Harrison 22e",
       "locator": "p. 676",
@@ -139431,12 +139407,6 @@
       "locator": "p. 644",
       "firstSix": "The CheckMate 577 trial demonstrated that",
       "sha256": "b1a56e04bf6570c02903e25aba5f72def237d0917822eeaa9f6baaf3ae658c56"
-    },
-    "study/92s/sentence/d1800b699bb39a9994a8@d1800b699bb39a9994a8e2216c67cb179cc9af39c0b023ab6007b704abb69e5e": {
-      "source": "guidelines/PubMed-41580093-Yopp-2026-IMbrave050-updated-adjuvant-atezolizumab-bevacizumab-JHepatol-abstract.txt",
-      "locator": "section: IMPACT AND IMPLICATIONS",
-      "firstSix": "IMbrave050 was the first immunotherapy study",
-      "sha256": "39f319db14cafea3d603dc60dadcf1f83cfba6453b0b39563a18d3eceb7a027f"
     },
     "study/92s/sentence/f1dbdf8e1b4de3ed3318@f1dbdf8e1b4de3ed331834bc7cffd9e2881f2a8fb4b925a38f73914cde771817": {
       "source": "Harrison 22e",
@@ -219684,12 +219654,6 @@
       "locator": "p. 960",
       "firstSix": "Twenty percent of the time one",
       "sha256": "7c1013bc0cba033a1c8d704fdf7a4403b80aa7082daa275aea25ee509eb19467"
-    },
-    "study/62s/sentence/ec9292a1b5f6dfb880ee@ec9292a1b5f6dfb880ee9a684d4e98e8005aacefd3a8bd557ea5f6649a0d1f5a": {
-      "source": "guidelines/PMC12098356-ESO-EANS-2025-intracerebral-haemorrhage-guideline.html",
-      "locator": "section: Table 2.",
-      "firstSix": "99 Given the high risk of",
-      "sha256": "607239e6bee1c4db2a5667c13abf327ec2515bc44eccaf60003ee955ea8fc994"
     },
     "study/73s/row/828025e71be8e84537f4@1befe600c7c3ba54969d63a9ae923a94d5d4baafb59fe923f9ca084d956eed39": {
       "source": "Hazzard 8e",
@@ -304229,18 +304193,6 @@
       "firstSix": "These crystals are strongly negative birefringent",
       "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
     },
-    "question/mcq-1665e519dc610003d952ba9d/opening@fe8446b16e867d2b2062622d3bd80e9e5d85d851acf495b9846ee9da719bd313": {
-      "source": "Harrison 22e",
-      "locator": "p. 3453",
-      "firstSix": "While the specific optimal target remains",
-      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
-    },
-    "question/mcq-1665e519dc610003d952ba9d/option/0@5d6928b61804afe7ea2abff89f9aa6b3b1d3f350e5d12f79609b2d1381939b7f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3453",
-      "firstSix": "While the specific optimal target remains",
-      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
-    },
     "question/mcq-1665e519dc610003d952ba9d/option/1@4a33695e116d689b086dda0b5ccd8f395f3900c9e91d5a7c9d293e37f03c744b": {
       "source": "Harrison 22e",
       "locator": "p. 3453",
@@ -305746,6 +305698,306 @@
       "locator": "p. 1138",
       "firstSix": "In older patients with baseline ECGs",
       "sha256": "b423ff32ae7ae2c65cb7f1d0fb93906bfb6e9ed520d9247949b293fd33e5db74"
+    },
+    "study/38s/sentence/00d566d24e90c9df69eb@00d566d24e90c9df69ebe40ce95a751b8c3163156e88ecd7a6b0e8dcfc865333": {
+      "firstSix": "1a Recommendations Strength rating Offer prostatic",
+      "locator": "section: 5.3.4.b. Prostatic artery embolisation",
+      "sha256": "bd849964bb81573b8062df5a3800a356c79a0d56a1ef2bab698f06ebf3f5fa08",
+      "source": "guidelines/EAU-2026-non-neurogenic-male-LUTS-ch5-disease-management-web.html"
+    },
+    "study/44s/sentence/2d14598f7a035c66bae3@2d14598f7a035c66bae357eded3ddc62570ee7d4bd0a377b03b4db775d804cb9": {
+      "firstSix": "In adults with chronic insomnia disorder",
+      "locator": "PDF p. 1",
+      "sha256": "8b5b5c39302e9acc90794a24c65b1b488aaea3afa0103e073adf089e2ce419c6",
+      "source": "guidelines/AASM-2026-Buysse-combination-treatment-chronic-insomnia-guideline-JCSM-22-56.pdf"
+    },
+    "study/44s/sentence/9ee894fafdec3be68bb9@9ee894fafdec3be68bb93da220caf29ccae545d2498274be096b010b9e8ccac8": {
+      "firstSix": "In adults with chronic insomnia disorder",
+      "locator": "PDF p. 1",
+      "sha256": "8f5102a455eac90d03e7636de5de66bd73df46148930c2ec4a6b69194a626254",
+      "source": "guidelines/AASM-2026-Buysse-combination-treatment-chronic-insomnia-guideline-JCSM-22-56.pdf"
+    },
+    "study/59s/row/7158b57e0ca40fccfa77@68e138fa5d06da30ec984244c06480710714337e0a945527b61e1cdd87065190": {
+      "firstSix": "Hence alcohol should not be recommended",
+      "locator": "PDF p. 15",
+      "sha256": "2aab0738f0e9fc92226b04b678dc93e6a6baa38e9df89e1cda212e2348b0c396",
+      "source": "guidelines/WHO-2026-dementia-risk-reduction-guideline-2nd-edition.pdf"
+    },
+    "study/59s/row/7158b57e0ca40fccfa77@a9a4a2a5be9049a8369caed6a3deab3c481766e47ef82568db801db28ed39bc5": {
+      "firstSix": "b 14 units of alcohol per",
+      "locator": "PDF p. 5",
+      "sha256": "bdb26f585c017386aab0d439c0c4d6137ce7f0caf000b24371ef5c413298af7d",
+      "source": "hams/Hams8e-ch17-Alzheimer-s-Disease-and-Other-Dementias.pdf"
+    },
+    "study/59s/sentence/c70eada040a9960d24a3@c70eada040a9960d24a3108ae89706fcc2fb1430bdaf7bdb09b05904599e916c": {
+      "firstSix": "x Executive summary This is the",
+      "locator": "PDF p. 12",
+      "sha256": "09d4090bc7cf69f52b69295bc5fa4341b2f2de750b841a34cd6e803a57a16374",
+      "source": "guidelines/WHO-2026-dementia-risk-reduction-guideline-2nd-edition.pdf"
+    },
+    "study/97s/sentence/1c84f7b8c3471874435f@1c84f7b8c3471874435fbaea79f0fafe7d58c0e7ca8cbeedb9dd539de2a658b6": {
+      "firstSix": "Consider imaging to look for a",
+      "locator": "section: Concerning assessment of fracture risk in postmenopausal women, and men age ≥ 50 years:",
+      "sha256": "a629668ffa6b312d975c407a78f4884d936d1dc0649d3539c4de4667496f2e37",
+      "source": "guidelines/PMC12417299-Gregson-2025-NOGG-2024-osteoporosis-guideline-fulltext-BioC.json"
+    },
+    "study/H436s/sentence/70e976f2e1d8f157837e@70e976f2e1d8f157837eb19954a9d59b4fba5d6cb5b4e9883813bc4e137116c2": {
+      "firstSix": "We propose substituting awareness aware or",
+      "locator": "PDF p. 5",
+      "sha256": "4b7a47398b8278d549ad6b3873828eb7cf48710df6c193ea834094f7ba06be6b",
+      "source": "guidelines/ILAE-2025-Beniczky-updated-seizure-classification-Epilepsia-66-1804.pdf"
+    },
+    "flashcard/ch62-study-recall-12@62d1ebfcb8013f939a1fd0fdcb792c54ea5484633da7f4bfda3e34daaec4cda4": {
+      "firstSix": "In patients with mild to moderate",
+      "locator": "section: p. e25",
+      "sha256": "31be6e625667fddffe8091ed66f7fdedb4acff359406856c670656f293eb71c4",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/0646e904479a8f89fa8c@0646e904479a8f89fa8cc23db278f00e5d4152b9a9c76097794f88459e839f84": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/072227dc8475b8d731f2@072227dc8475b8d731f24f786f78f5049ba040d9de34edd002846aa22f9d1ce8": {
+      "firstSix": "For patients with lobar supratentorial ICH",
+      "locator": "section: p. e49",
+      "sha256": "75e20b08dc835e84b04729e4f2fa6df702590c8a49fc59808ee77e6b8d22fdaa",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/646c43c3b5a3c6e43512@646c43c3b5a3c6e43512deda6710b80959b648036e933cb46f17f5103dd98e36": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/692bb0b1e5be5a4540be@692bb0b1e5be5a4540be7f3fc621ad69bc14707a011f5882d35a865500d377a6": {
+      "firstSix": "In patients with direct factor Xa",
+      "locator": "section: p. e27",
+      "sha256": "70c5044ad90bec95b1af6bb3ff8060923827117ece9fb275f19298c00e9d572a",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/62s/sentence/77983a5bd54f56b58125@77983a5bd54f56b581259fcd3c431aa7e43e48a1b156faa1fc1281e8c5be63a4": {
+      "firstSix": "For patients presenting with SBP 220",
+      "locator": "p. 977",
+      "sha256": "1f51234cda748532cd021b8e0807561a0c81c55b6a3a47977048153666326fbc",
+      "source": "Hazzard 8e"
+    },
+    "study/62s/sentence/d2c3aa9904f37444abfe@d2c3aa9904f37444abfead5cb42b81140d69e07658c6fcef9c0339c8c0bc14a9": {
+      "firstSix": "In patients with mild to moderate",
+      "locator": "section: p. e25",
+      "sha256": "31be6e625667fddffe8091ed66f7fdedb4acff359406856c670656f293eb71c4",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/92s/sentence/2dda4d6196ef95a95ad3@2dda4d6196ef95a95ad3f0dcd9f736abb2dcb04efd0aa096869ce42a7e59a2e9": {
+      "firstSix": "AASLD advises against the use of",
+      "locator": "section: Guidance statement",
+      "sha256": "99c3a6a6b53695636bfd92730812e8a5296093d05b772ca633272b9b58cf4437",
+      "source": "guidelines/AASLD-2025-Taddei-HCC-critical-update-Hepatology-82-272.html"
+    },
+    "study/H439s/sentence/55b333cb33acc5d5bda1@55b333cb33acc5d5bda13ec8b855b7d2ef18caa147e2c397d4b1bf23b809f965": {
+      "firstSix": "In patients with spontaneous ICH it",
+      "locator": "section: p. e70",
+      "sha256": "b7e9faaae3bfc6e8e358edf6432c6b08f9adb57569937e5ffd836dc06001c3b4",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/H439s/sentence/74ac969092791bb4f3b3@74ac969092791bb4f3b3265a41f7bbd2d2141a8a39a68d0f3f910c39db8707c7": {
+      "firstSix": "While the specific optimal target remains",
+      "locator": "p. 3453",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "source": "Harrison 22e"
+    },
+    "study/H439s/sentence/a2dfa8282969dc4be81a@a2dfa8282969dc4be81a85c810748b4a2368cb35e381698da437f8ac1476e8dc": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/H439s/sentence/a87f51200b4bd05effd3@a87f51200b4bd05effd3d0cbff00e146d97fa1e93d903fea667287486bdf01dd": {
+      "firstSix": "For patients with lobar supratentorial ICH",
+      "locator": "section: p. e49",
+      "sha256": "75e20b08dc835e84b04729e4f2fa6df702590c8a49fc59808ee77e6b8d22fdaa",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/H439s/sentence/b5fc4e62caaecaae9548@b5fc4e62caaecaae9548f898dfe4172555d268db299480c61c8658199b922ee8": {
+      "firstSix": "INTERACT2 randomized patients with spontaneous ICH",
+      "locator": "p. 3453",
+      "sha256": "540a7491d38bd9f5ed7a5b85686431930f8c92cdcb49e558057ccc8542fb051a",
+      "source": "Harrison 22e"
+    },
+    "study/articles/sentence/03bcc0e904a7c81f0a51@03bcc0e904a7c81f0a51a1a36b120967e963abf8760abedf3aa9cdb265bf8448": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "study/articles/sentence/5fd47f883a8c5046506c@5fd47f883a8c5046506c6450b53a08f5d43883fe5b50dcfaed993b9d4ebc0265": {
+      "firstSix": "While the specific optimal target remains",
+      "locator": "p. 3453",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "source": "Harrison 22e"
+    },
+    "study/articles/sentence/918d38dd9e5359f28948@918d38dd9e5359f28948bbc159fe926dfaa546f7ab243dd11b188ab513a1c884": {
+      "firstSix": "For patients with lobar supratentorial ICH",
+      "locator": "section: p. e49",
+      "sha256": "75e20b08dc835e84b04729e4f2fa6df702590c8a49fc59808ee77e6b8d22fdaa",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "concept/brookdale-income-supplement-trend@c30153268f5a77b2ce8edb8f27884973b7b75d56eb69f5de98fa229ebe3d207e": {
+      "firstSix": "18.1 ממקבלי ק צבת ז י",
+      "locator": "PDF p. 186",
+      "sha256": "f2fd51906746021ac6de932723dcb78667e9a63a8eeaa5546cc74f3b83c2ea1c",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "concept/brookdale-income-supplement-trend@d398b29d3dbbb9bf201d4c7e1c19ff9d43c15fd45a0cec46fbe9885ec3f6e97f": {
+      "firstSix": "18.1 ממקבלי ק צבת ז י",
+      "locator": "PDF p. 186",
+      "sha256": "f2fd51906746021ac6de932723dcb78667e9a63a8eeaa5546cc74f3b83c2ea1c",
+      "source": "law/shnaton-2025.pdf"
+    },
+    "concept/cardiac-rehabilitation-referral-and-outcomes@a626f6981a11a154d899dfe289a4c89c56a7d4d811c3aa0c916842ef36ed3776": {
+      "firstSix": "Meta-regression showed that most study-level characteristics",
+      "locator": "section: SYNTHESIS OF RESULTS",
+      "sha256": "1f3eddb2cbcbc5fe7d85e8fc0f6c00a08b7e33eb96c11b8f6e9e714b4232428a",
+      "source": "guidelines/PubMed-42754260-Dibben-2026-Cochrane-exercise-based-cardiac-rehabilitation-CHD-abstract.txt"
+    },
+    "flashcard/ch27-stent-clopidogrel@03f1189e0faa6ca74a4fe56b26d79e140dcae05ec1c7f69ba83cb6ba4f33b3af": {
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "locator": "PDF p. 50",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf"
+    },
+    "flashcard/ch27-stress-modality@19ce2e350882a1bc3a70ef73b2edf8be2dbea260ca9cfe56b9b63ebeb20ee411": {
+      "firstSix": "For patients undergoing elevated-risk NCS with",
+      "locator": "PDF p. 19",
+      "sha256": "cb69986a580932776a2dd8c024ff4a3da1e65334a6bd964d0344e4f29661386f",
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf"
+    },
+    "flashcard/ch53-anesthetic-choice@b0ca6c173bcd2386824f84cd7c7bc0d08e863e56c069adf21ded261da9d00ae5": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "flashcard/ch85-study-18@73d2071088bba96fcff7919aa2cac3c9ad408822d2e2e2df6cdc625421396a59": {
+      "firstSix": "In patients with a history of",
+      "locator": "PDF p. 8",
+      "sha256": "ca446147bcbaea9e49661e8de35a5c6962ff0cc9ec0adcec321f025618519ef1",
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
+    },
+    "study/27s/row/fbbf172a13877a24839b@fbbf172a13877a24839b2d9c4a26ce193602d0c821aca2a9a7e8c1312285b3f0": {
+      "firstSix": "For patients undergoing elevated-risk NCS with",
+      "locator": "PDF p. 19",
+      "sha256": "cb69986a580932776a2dd8c024ff4a3da1e65334a6bd964d0344e4f29661386f",
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf"
+    },
+    "study/28s/sentence/c28aa655ae215eafc075@c28aa655ae215eafc07573927642c68c5af9016cd8d125a5e64f16f71039fa6d": {
+      "firstSix": "The TT is highly sensitive to",
+      "locator": "PDF p. 6",
+      "sha256": "97b3a29e94817ea71d12f1833fa7ad4a997f78ba0a0fa489af9b2fe8744111bc",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/28s/sentence/e517c9a35e090c0b88bd@e517c9a35e090c0b88bd694240bcc5c08673ecda22c3aba6f537a03fd8656e27": {
+      "firstSix": "We suggest that a residual apixaban",
+      "locator": "PDF p. 8",
+      "sha256": "3bb4e0f4866b8df6c55b4aa0492cf645008a969cb7aa34741ef60ab59fd8a33c",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/30s/sentence/5b94213b0a27060b6a3a@5b94213b0a27060b6a3a7a979c8b3d3b39d9320882b38ff7502745e6496b45c4": {
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "locator": "PDF p. 2",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
+    },
+    "study/31s/sentence/df50097622baeedcfc37@df50097622baeedcfc37402c4da5bdd5b10dd12a97b963cd25b61ca7f22c2be0": {
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "locator": "PDF p. 2",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
+    },
+    "study/34s/sentence/0676b508a26e61d914b6@0676b508a26e61d914b68cfd74e242e935defca0ab63677e3d4431b61b210ded": {
+      "firstSix": "RR for dementia 95 CI Risk",
+      "locator": "PDF p. 23",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979",
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf"
+    },
+    "study/34s/sentence/ffe0100e9d40f12b0563@ffe0100e9d40f12b056339fbb3e96301b6237710f7ebc1ad3e3902c0f1a01fad": {
+      "firstSix": "n engl j med 390 16",
+      "locator": "PDF p. 2",
+      "sha256": "895d9112a86ab16b68ef4222293df4b7f1c85699879c4f3361abeb1070c1e61b",
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
+    },
+    "study/53s/row/e4315b224e9cb2b9e95e@e4315b224e9cb2b9e95e3b3e46b8cb32ea99a27b6e6747306d3474e7d6e03894": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/53s/row/f082b7cfff7ffb83e82c@f082b7cfff7ffb83e82c0a7bcf4415a1e40caceae4af1cd54594a48adaa3838d": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/53s/sentence/7ec8053de2ed589ad65f@7ec8053de2ed589ad65f04c53eb738694490d618192c8f17e0e78037b53c3dc7": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/85s/sentence/004682354b7f35b8fef2@004682354b7f35b8fef23036c28b2ec6631ad724263c73a6aff9e3bd3e4ef962": {
+      "firstSix": "In patients with a history of",
+      "locator": "PDF p. 8",
+      "sha256": "ca446147bcbaea9e49661e8de35a5c6962ff0cc9ec0adcec321f025618519ef1",
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
+    },
+    "study/87s/sentence/67e41b8e52cc80272083@67e41b8e52cc8027208351d131de77dcee861d4a295a4d972f647fa4bd8c8528": {
+      "firstSix": "Diagnostic criteria Must include two or",
+      "locator": "section: C2. Chronic Constipation",
+      "sha256": "97fb736247a4428808d2715f3f03f443538de4df7008c4cd4829077387cf08ed",
+      "source": "guidelines/RomeFoundation-Rome-V-criteria-page.html"
+    },
+    "study/87s/sentence/680d5ea0b6b49f11973f@680d5ea0b6b49f11973fb709963053f2054685ccfb5e2d877d161a92efa08236": {
+      "firstSix": "TABLE 2Key changes from Rome IV",
+      "locator": "section: Bowel Disorders",
+      "sha256": "5a36287cac56882d1cf42f40e23c764e714f38469801b0b9bc1acebfb5942467",
+      "source": "guidelines/PMC13653318-Krause-2026-Rome-V-criteria-for-adults-whats-new-UEGJ-fulltext.xml"
+    },
+    "study/92s/sentence/5073f06d0c1b05e813e6@5073f06d0c1b05e813e6f7f34229c23545a576e3790d9706e586c83f0babe4e6": {
+      "firstSix": "RECOMMENDATIONSThe Expert Panel reiterates its overarching",
+      "locator": "section: Abstract",
+      "sha256": "5269bd122738906c7f7bffab290e14e972a9eadc2d824cd6fcd8cadd5f45a835",
+      "source": "guidelines/PMC12803700-ASCO-geriatric-oncology-2023-fulltext.xml"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/current-practice@77a58387eaaf360fc21a193b3bdad0e7ff3ea78355838e49e2fbf8f0f25f3ae1": {
+      "firstSix": "Guideline Writing Group Wendy C Ziai",
+      "locator": "section: p. e1",
+      "sha256": "375a38596a4d3234f67204dd9251b1c8c648e633d7e6170b4fe7a32c83f9d0e1",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/current-practice@79d3c08b1480809387fb6ad9f064888a820945b5a12e6a6f133343095b4d95f0": {
+      "firstSix": "While the specific optimal target remains",
+      "locator": "p. 3453",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/opening@eee2943f16a9f80841b11d1ba530e68dc316cf2017eb0d15e48cb9508ea948b1": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/0@ad7bddfe34de1802f252e01c7ad4b69c7cc8d444a6dbdeed9b5cbabf27bda938": {
+      "firstSix": "Blood pressure should be lowered using",
+      "locator": "p. 3453",
+      "sha256": "bb14c45d3249681d417327d74612c4baacb08c78c96cf290bae6945d93ee06c4",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/0@bd82f12d6f483557f0d45e4efd025bca4af9e1fb1b82b1ae80be6c1c5506f0b0": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
     }
   },
   "corrections": {
@@ -308202,8 +308454,8 @@
       "issue": "blocks-2412/mcq-947ad90823b9ad3a52a1b672"
     },
     "question/mcq-96abb64790d26ee96534dede": {
-      "issue": "review-B7-mcq-96abb64790d26ee96534dede",
-      "change": "fa0fc27120d40fe616825d35d1cbd58840aee429b1169b968d57a67c677513f9"
+      "issue": "editions-2512/mcq-96abb64790d26ee96534dede",
+      "change": "2e1897ec5329693590ae04b03499f335178d625fdba04b7e09ac0ea798ffcbbc"
     },
     "question/mcq-96b896624f8bd5d0a8b42a01": {
       "issue": "coord-final-A5/14",
@@ -308574,16 +308826,16 @@
       "issue": "check-concepts#26"
     },
     "concept/brookdale-income-supplement-trend": {
-      "change": "7d2d1592db6e1525ccbbf21293c102e272240fd1efbf42c072378ab2ff41e6d4",
-      "issue": "check-concepts#9"
+      "issue": "editions-2512/concept-brookdale-income-supplement-trend",
+      "change": "b68f7af4af868c3108b9c515f116bac617f5b52c2745fe7dbf68eb235f240b41"
     },
     "concept/brookdale-life-expectancy-at-65": {
       "change": "ca661c44304d90ab2d0eb6887c07f7f51f93124814be2b0b299cc9aedc4f564a",
       "issue": "check-concepts#8"
     },
     "concept/cardiac-rehabilitation-referral-and-outcomes": {
-      "change": "93f2c61ed930c7310b750d538725b12075e0d6dc7f9931f20ed22489fd72c3bf",
-      "issue": "check-concepts#71"
+      "issue": "editions-2512/concept-cardiac-rehabilitation-referral-and-outcomes",
+      "change": "a94ccbb0f0c95bb8f6844e6ea0a36e8f7f61f33c937ad06578fcdc1f3cf48f19"
     },
     "concept/ckd-anemia-esa-initiation-and-ceiling": {
       "change": "3dc4a1bdfeb8d9a8b9901bb7b2433c65071781c7d5004a302a11e826679237ec",
@@ -309390,8 +309642,8 @@
       "change": "849307ec07df8d93bb52f22f748af1dd499cebafd31ea898e2dbb431e6199138"
     },
     "study/28s": {
-      "issue": "hazzard-study#ch28",
-      "change": "10bde012998752cb9ea4a955ef0522af301afd9626ea89a86b95bcf684081df5"
+      "issue": "editions-2512/study-28s",
+      "change": "f6825f0446b35e52f156844f57201827d3eb84f784faabd8c70a39a0f3582983"
     },
     "study/43s": {
       "change": "ab918f30dfff5fa4cdefb48af9f3f5baeb2e7760c7a428a478951cd39a631e52",
@@ -309446,8 +309698,8 @@
       "issue": "numbers-n1#98/100"
     },
     "study/85s": {
-      "issue": "hazzard-study#ch85",
-      "change": "7dee69c653a8590a970e72d6d4ad7ba489e98bbfd7402a3251f396eaf3baf3b3"
+      "issue": "editions-2512/study-85s",
+      "change": "7415bdb2a6f0ee523ee5b5eefb791182e4180b1049dd2dea72ab7f01d01fae91"
     },
     "study/88s": {
       "issue": "agystudy/study/88s",
@@ -309458,8 +309710,8 @@
       "change": "ac7cd3b7a8d85342184a2fc109ed4d3ca62f589219437dd3fb97fa3f9335f245"
     },
     "study/97s": {
-      "issue": "agystudy-b1-study-97s",
-      "change": "e6ec4ca5da2a0d2e2bcaa91803d3f8695e57bc252d4fc86cfaa0d4df53765e26"
+      "issue": "editions-2512/study-97s",
+      "change": "bb19f2216a537d109fddf1532d59e56fcb28346592f90a546c2ee68514634251"
     },
     "study/H120s": {
       "change": "c3af0eb59b6508ad26a25e1d75827162b169f5b2a9cb2b5e5c0f25450e63edfa",
@@ -309502,8 +309754,8 @@
       "change": "91b907e25bdebff70553e8ff942269919da7727163579021f8d8920c0cb7c438"
     },
     "study/H436s": {
-      "change": "d55ad6991228d3b38fce85c7a5273bc437658feaec22242fc34bc638c92e1215",
-      "issue": "fix-agy-2412/H436s"
+      "issue": "editions-2512/study-H436s",
+      "change": "cb7c64124ce50744bf220fde6fadcc4e120fdde8c4fee8699f9fd951de4945f1"
     },
     "study/H459s": {
       "change": "ad49e4dd97adb70ce83a7dacf31c88512f589d1e115558935089f22d28ce9acd",
@@ -309606,8 +309858,8 @@
       "issue": "numbers-n2#40"
     },
     "flashcard/ch62-study-recall-12": {
-      "change": "410032ee223dcad795eaabdc0b9c6652e8000c4a2a0798af78494c0a1d091513",
-      "issue": "numbers-n2#48"
+      "issue": "editions-2512/flashcard-ch62-study-recall-12",
+      "change": "851e4c0ab7922abab2888a08724436d471f8ea31b7aa3c0644ec2ba405d405d1"
     },
     "flashcard/ch62-study-recall-6": {
       "change": "8051df6d08cf82d9091c684f2bcd756f672f661d227213eaea3b853dbcdefe05",
@@ -309726,16 +309978,16 @@
       "change": "f1cc4de9625002a2d60bd6ea1c3edbb5ed2754e334b75ddf3a6f3ca25845a589"
     },
     "study/38s": {
-      "issue": "hazzard-study#ch38",
-      "change": "56a4734c639003154f59499c5c5ff02c1eeadc79642bac600084c2052a2f826f"
+      "issue": "editions-2512/study-38s",
+      "change": "c5f2e12dfb3ded57bea7a15593ef9c02f61ff5be686058b907044ea7c6a102ae"
     },
     "study/41s": {
       "issue": "hazzard-study#ch41",
       "change": "d72d446e7c3ac5f3f55dca12c95e25fc47e25df82f1cf012cecfe69fee3c8a13"
     },
     "study/44s": {
-      "issue": "hazzard-study#ch44",
-      "change": "f6c484ed28bfe04f67a386ae4e198e6003b6cd9d2dd6f4162ab9186aaff11e21"
+      "issue": "editions-2512/study-44s",
+      "change": "5d676ecf7fa5fc912d37c575b5818e70cbd185ee4d92ffe7b738452e4f083237"
     },
     "study/47s": {
       "change": "acb6f5f1447f7a8925053fc8724d4120ffc10da163f19e0e51523469f9695a4c",
@@ -309746,16 +309998,16 @@
       "change": "113bd8fd9193fdb08079a5cacc896afb3f6128efbe288970740a43dbd45f59ab"
     },
     "study/53s": {
-      "issue": "agy-area6#1",
-      "change": "e384281ef71380582c7981cd24f3c618357f9cc2154a73e6536f8bdb4ec69077"
+      "issue": "editions-2512/study-53s",
+      "change": "fb14a4124e33f0161d4c56701053cc8ce6c70df84671cc269ec40165b57af164"
     },
     "study/59s": {
-      "issue": "agy-area6#2",
-      "change": "2fff95f5e77dc416b61cd2b11c4ca4596dddc54eecb717808e37a5761d12d659"
+      "issue": "editions-2512/study-59s",
+      "change": "dcd0f1da6ee30438b5e83c669ebfbc8e0eea5e72aef0fe39ee51e18b2d1206db"
     },
     "study/62s": {
-      "issue": "agystudy-6/ch62-reversal-ABCD2-PCA",
-      "change": "83debe3fa6d4709052b9e4cabcae7a835bff9858fbffa5d9c3ecd5693c59b7bf"
+      "issue": "editions-2512/study-62s",
+      "change": "b1b714b680d0b9b65f48950e139c122b699b80737f0f1a469e6f3acafd2cd420"
     },
     "study/65s": {
       "issue": "hazzard-study#ch65",
@@ -309794,8 +310046,8 @@
       "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
-      "issue": "leftovers-2412/92s",
-      "change": "196c26c4a9255811f4c5cbfa3ba1251966e44961e4393bc21bf0b0886bad5b08"
+      "issue": "editions-2512/study-92s",
+      "change": "9c993bf31cd08921db9ed68beceac8f5011715605ae9cea7a0a0812e227be247"
     },
     "study/95s": {
       "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
@@ -310110,12 +310362,12 @@
       "change": "986a53df7799bc78fc1405a41c0e10b01de9accc14904236d693c4e645532fd5"
     },
     "study/27s": {
-      "issue": "hazzard-study#ch27",
-      "change": "1594be19cd832d83d6494dd94786502214524c99c089a1180e06d0f2cca749f2"
+      "issue": "editions-2512/study-27s",
+      "change": "75da712498885162f96cd41732232c82f3ea9bcb88d8df579aeed57c8089d314"
     },
     "study/30s": {
-      "issue": "hazzard-study#ch30",
-      "change": "c3725aa6ae81884d2860a056723b813a875fbcbc7a96b118d61236f842cf50d0"
+      "issue": "editions-2512/study-30s",
+      "change": "2429b9a9e63d9f191d608be53f9f61552cb93216cab9403b8bc17076b971d028"
     },
     "study/33s": {
       "issue": "hazzard-study#ch33",
@@ -310170,8 +310422,8 @@
       "change": "5cbdbcf58da7ca1823605a95412bfcbddf7ecc5d61955f76e1598ea48c8fcc23"
     },
     "study/87s": {
-      "issue": "agystudy-b1-study-87s",
-      "change": "6b40f44de366a70af73e17171db49788c25e51e26e9b8d61b56091b13a242ee4"
+      "issue": "editions-2512/study-87s",
+      "change": "2e4c0e94980604b693e11926a215988f8eefae571eb7411b98ff2f1a0a14cdcb"
     },
     "study/90s": {
       "issue": "hazzard-study#ch90",
@@ -310462,8 +310714,8 @@
       "change": "5940f23e1655a6140c122e6aae16c4853a1dc6619ff23d7b2c772478213b236e"
     },
     "flashcard/ch53-anesthetic-choice": {
-      "issue": "r2-fc#68",
-      "change": "a9eab917fd2c3f20928a87ffdd46f4ee5e07704fc70f6d7a4dade39bb002bc1d"
+      "issue": "editions-2512/flashcard-ch53-anesthetic-choice",
+      "change": "c6cf7d238682c6acdbea5808afb1286bd68a35e84e1d5654356c17fb001aa0a9"
     },
     "flashcard/ch53-nail-or-sliding-screw": {
       "issue": "r2-fc#65",
@@ -311318,8 +311570,8 @@
       "change": "cce2bb0864f7426de599490a50506ec42afc496c1c3e5a0a45652905ca1b68fb"
     },
     "study/H439s": {
-      "change": "6772d7ba9f5c3f22ba4fd7efda1946eebe34f96c5b7cb3c6d14984d66ece20e6",
-      "issue": "fix-agy-2412/H439s"
+      "issue": "editions-2512/study-H439s",
+      "change": "812455258ce5e933f105f326dab819dcac0426a2f63bce18714eefcff8b56bed"
     },
     "flashcard/ch62-study-clinical-dwi": {
       "issue": "r2-pg9#29",
@@ -312070,8 +312322,8 @@
       "issue": "Harrison-review-originals-2412"
     },
     "study/articles": {
-      "change": "72746044cbb39997fec0d899acc53cd74ba902190087cb1186acfb6c9a379fa1",
-      "issue": "fix-agy-2412/articles"
+      "issue": "editions-2512/study-articles",
+      "change": "20d94951b944238b652954b27fe286b73d2dd2cf481268e2eaef41cffd670627"
     },
     "study/40s": {
       "issue": "hazzard-study#ch40",
@@ -327346,8 +327598,8 @@
       "change": "340387eb8ef637b31655af2c2d27004dd8dfa8ee3abf7c1a87a24a5d2f57e1fc"
     },
     "question/mcq-52e35324a187e61948f0cdd2": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "d6e4c010e70dd0da6e902c888f62d882f11a482b8a6154444a32ccdd45530ed6"
+      "issue": "editions-2512/mcq-52e35324a187e61948f0cdd2",
+      "change": "79739ddff0ff1674a93f2db16bb4f3bf3aded214144d055a609c1926f04a471f"
     },
     "question/mcq-c7fca02c3dbd9f3195959ca0": {
       "issue": "parked-unchecked-16.12.2026",
@@ -337816,6 +338068,34 @@
     "flashcard/ch59-anti-amyloid-outcome": {
       "issue": "frailty-2412/source/ch59-anti-amyloid-outcome",
       "change": "0b5e50640c5a83dd7a21e8f6c98fbbe65912f9220af7eb3a415ca6a461cf1115"
+    },
+    "flashcard/ch27-stress-modality": {
+      "issue": "editions-2512/flashcard-ch27-stress-modality",
+      "change": "8753a3cca02d57f43be9dc7da98e68d40440528669d96c9057fe59686a939345"
+    },
+    "flashcard/ch85-study-18": {
+      "issue": "editions-2512/flashcard-ch85-study-18",
+      "change": "1bc7fd2ecd4e1c744b35277e2386270452bcefe3fbca12aaef335527edd61ba1"
+    },
+    "study/34s": {
+      "issue": "editions-2512/study-34s",
+      "change": "a830a699e09e59a503007967c8cba2825045453068c21f5e1a705b7a2fb2e87e"
+    },
+    "study/31s": {
+      "issue": "editions-2512/study-31s",
+      "change": "633997ead20f291a3a062ddbfecb189f81a8c58a12d1f25b951313d517558011"
+    },
+    "flashcard/ch27-stent-clopidogrel": {
+      "issue": "editions-2512/flashcard-ch27-stent-clopidogrel",
+      "change": "c2ceeb6806c80b9720f70c2901bd8d7ea94ea1b50ce0e8e36180099a82f6228b"
+    },
+    "question/mcq-1665e519dc610003d952ba9d": {
+      "issue": "editions-2512/mcq-1665e519dc610003d952ba9d",
+      "change": "fedd487ac2ecbe4184cf1df81b13076d48a9dc35500d6c2dafdbc4c395acfbc1"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075": {
+      "issue": "editions-2512/mcq-a5cac48fc04ebfcf54a18075",
+      "change": "4e5aefef26c94905e997b40761924d69bf74e78935d8499ac4b4c5a453eea614"
     }
   }
 }

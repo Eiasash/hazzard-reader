@@ -17,7 +17,7 @@ A **seizure** is a transient occurrence of signs or symptoms caused by abnormal 
 
 <p data-content-block="how-to-read"><strong>How to read the 2017 ILAE seizure classification</strong></p>
 
-* **What it is for:** the International League Against Epilepsy (ILAE) 2017 classification sorts a seizure by where it starts, then by awareness and by motor or nonmotor features.
+* **What it is for:** the International League Against Epilepsy (ILAE) classification in Harrison<span class="study-source-link"> (2017)</span> sorts a seizure by where it starts, then by awareness and by motor or nonmotor features; the newest update<span class="study-source-link"> (Beniczky et al., Epilepsia 2025)</span> says consciousness, preserved or impaired, instead of awareness, and judges it by response as well as recall.
 * **The classes:** focal onset (one hemisphere; aware or impaired awareness; motor or nonmotor; may evolve to bilateral tonic-clonic); generalized onset, motor (tonic-clonic, atonic, myoclonic, tonic, clonic) or nonmotor (absence); unknown onset when the start was not seen.
 * **What it means:** focal seizures usually point to a structural brain lesion and need imaging; typical absence seizures are brief, with no postictal confusion and 3-Hz spike-and-wave on electroencephalography (EEG).
 * **Exam trap:** a seizure that becomes bilateral tonic-clonic can still be focal in onset, and "unknown onset" is reclassified once the onset is clarified.

@@ -18,7 +18,7 @@ Barriers extend beyond formal trial eligibility. A Cancer and Aging Research Gro
 
 An older-adult untreated metastatic colon cancer trial tested oxaliplatin with 5-fluorouracil (5-FU) or capecitabine plus bevacizumab. It closed early from poor accrual. When age-specific data are lacking, weigh toxicity against comorbidity, function, and support, and **refer early to oncology**. Ask which trial patients resembled yours, what outcomes mattered, and what support enabled completion.
 
-> Current practice (not the book): perform geriatric assessment before chemotherapy at age 65 or older — ASCO geriatric oncology guideline. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
+> Current practice (not the book): the book weighs comorbidity, function and support; current guidance asks for a formal geriatric assessment at age 65 or older before any systemic cancer treatment, with care guided by the deficits found — ASCO geriatric oncology guideline. Cover function, comorbidity, falls, depression, cognition, nutrition, and CARG or Chemotherapy Risk Assessment Scale for High-Age Patients (CRASH) scoring.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1436</a>; ASCO geriatric oncology guideline (Mohile et al., JCO 2018; updated Dale et al., JCO 2023); CARG (Hurria et al., JCO 2011); CRASH (Extermann et al., Cancer 2012)</p>
 
@@ -229,7 +229,7 @@ For small HCC (≤3 cm and ≤3 nodules), the randomized SURF trial compared sur
 
 In inoperable HCC with Child–Pugh A cirrhosis, sorafenib prolonged median overall survival over placebo (**10.7 vs 7.9 months** in SHARP). Hand–foot syndrome is more common in older adults on sorafenib. Lenvatinib gave similar survival among the 43% of REFLECT participants aged 65 or older, with more hypertension. Second-line options include regorafenib (RESORCE) and cabozantinib, whose benefit appears similar regardless of age.
 
-> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic screening and band ligation or carvedilol for large/high-risk varices, or alternative first-line therapy such as durvalumab–tremelimumab) first-line. Updated IMbrave050 data do not support adjuvant atezolizumab–bevacizumab — AASLD HCC guidance; IMbrave050 update, J Hepatol.
+> Current practice (not the book): use atezolizumab–bevacizumab (after endoscopic screening and band ligation or carvedilol for large/high-risk varices, or alternative first-line therapy such as durvalumab–tremelimumab) first-line. Give no adjuvant or neoadjuvant systemic therapy with resection or ablation, because the early benefit of atezolizumab–bevacizumab was not sustained<span class="study-source-link"> — AASLD critical update (Taddei et al.), Hepatology 2025, statement 32; IMbrave050 update, J Hepatol</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e p. 662; Singal et al., Hepatology 2023 (AASLD HCC guidance); Yopp et al., J Hepatol 2026 (IMbrave050 update); Kawaguchi et al. JCO 2025 (SURF)</p>
 
