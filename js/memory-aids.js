@@ -5,7 +5,7 @@ window.HazzardMemoryAids = (() => {
   const byChapter = new Map();
   function load() {
     return pending ||= fetch('data/memory-aids.json').then(response => {
-      if (!response.ok) throw Error('Memory aids unavailable. Reconnect and retry.');
+      if (!response.ok) throw Error(HazzardHealth.trouble.hooks);
       return response.json();
     }).catch(error => { pending = null; throw error; });
   }
@@ -16,7 +16,7 @@ window.HazzardMemoryAids = (() => {
       const early = window.HazzardEarlyFetch?.get(path);
       window.HazzardEarlyFetch?.delete(path);
       const req = (early || fetch(path)).then(response => {
-        if (!response.ok) throw Error('Memory aids unavailable. Reconnect and retry.');
+        if (!response.ok) throw Error(HazzardHealth.trouble.hooks);
         return response.json();
       }).catch(() => {
         // Every Study page has a file, including pages with no hooks. Recover its rows from the complete index.

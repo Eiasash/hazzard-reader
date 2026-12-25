@@ -151,7 +151,7 @@ window.HazzardStats=(()=>{
   }
   // The score card heads the screen; the reading card closes it, below the questions.
   function overview(host,reading,m){
-    if(!m.ready){host.textContent='Saved progress is unavailable.';return;}
+    if(!m.ready){host.textContent=HazzardHealth.trouble.progress;return;}
     reading.append(document.getElementById('progressDetails').content.cloneNode(true));
     const {subspecialty,basic}=HazzardStudyHome.showProgress(host,m);
     const detail=document.createElement('small');
@@ -199,7 +199,7 @@ window.HazzardStats=(()=>{
   // Topic rows with their first-try misses still open: a miss closes when a later attempt is answered right, read from
   // the answer record (which backups carry). Clears an older Weak spots set kept only on this device still count.
   function missedTopicRows(data,m,pool){
-    if(!m.ready)throw Error('Topic results unavailable.');
+    if(!m.ready)throw Error(HazzardHealth.trouble.topics);
     const cleared=new Map();
     for(const session of Object.values(window.HazzardMistakeCards?.savedPractice()||{})){
       for(const [id,at] of Object.entries(session.cleared||{})){
@@ -301,7 +301,7 @@ window.HazzardStats=(()=>{
   // Read fresh each call.
   async function cramOrder(ids){
     const [{stats,evidence,law,articles,examShares,examShareOrder}]=await Promise.all([HazzardStudyHome.libraryStats(),M().loadAliases()]),m=model(stats);
-    if(!m.ready)throw Error('The answer record is unavailable.');
+    if(!m.ready)throw Error(HazzardHealth.trouble.history);
     const official=rankingPool(m);
     const rows=ids.map((id,order)=>rowMeasure(m,chapterQuestions(official,id,evidence,m,law,articles),{id,order}));
     return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
@@ -359,7 +359,7 @@ window.HazzardStats=(()=>{
       page.querySelector('#stats-reading').hidden=false;
       if(snap)restoreState(snap);
     }catch{
-      if(!signal.aborted&&host.isConnected)host.innerHTML='<div class="mcq-page">'+recovery()+'<p role="alert">Questions and progress could not be loaded.</p></div>';
+      if(!signal.aborted&&host.isConnected)host.innerHTML='<div class="mcq-page">'+recovery()+'<p role="alert">'+HazzardHealth.trouble.progressList+'</p></div>';
     }
   }
   // The pool, full-list order and folds share a storage key. Folds alone do not change the ranking.

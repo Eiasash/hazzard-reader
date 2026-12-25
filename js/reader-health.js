@@ -258,7 +258,6 @@ self.HazzardHealth = (() => {
   }
   // Plain sentences for the screen. Raw browser text stays out of view; callers log the cause with error().
   // A refused localStorage write means the browser's own limit for the notebook, whatever space the phone has.
-  const NOTEBOOK_FULL="Not saved: your notebook reached the browser's 5 MB limit. Save a backup file, then remove old highlights to make room.";
   function isQuota(e){
     const name=e?.name||e?.cause?.name;
     return name==='QuotaExceededError'||name==='NS_ERROR_DOM_QUOTA_REACHED'||e?.code===22||e?.cause?.code===22;
@@ -267,13 +266,235 @@ self.HazzardHealth = (() => {
     const message=typeof e?.message==='string'?e.message:'';
     return e?.network===true||(e?.name==='TypeError'&&/fetch|network|load failed/i.test(message))||e?.name==='NetworkError';
   }
-  function plain(e,fallback='Something went wrong. Reload the reader and try again.'){
-    if(isQuota(e))return NOTEBOOK_FULL;
-    if(isNetwork(e))return 'Not saved offline yet. Reconnect and try again.';
+  // Only published notices are suitable for a reader. A failed fetch can
+  // mean a missing local file, an invalid response or a connection problem.
+  const trouble=Object.freeze({
+    aliases:"Your saved questions could not be updated. Reopen Practice.",
+    anotherTab:"Another window is downloading the offline copy. Wait for it to finish.",
+    answerMarks:"Explanation highlights could not be read. Check Backup in Settings.",
+    answers:"Your answers could not be read. Check Backup in Settings.",
+    backup:"The backup file could not be created. Try again.",
+    backupCount:"Changes could not be counted. Save a backup file.",
+    backupDate:"The backup date did not save. Home may remind you again.",
+    backupDrafts:"Unsaved practice changes could not be read. Keep the backup file.",
+    backupNotes:"Pending notes could not be read. Keep the backup file.",
+    readingIndex:"Some Book and Summary results are missing. Try the search again.",
+    questionIndex:"Some question results are missing. Try the search again.",
+    paperClock:"The timer did not start. You can finish the test without it.",
+    heldWork:"Until you restore or start fresh, changes to this history stay in this window.",
+    unrecorded:"The automatic copies are slow to open. Keep the reader open.",
+    laterDate:"Choose today or a future date for the countdown.",
+    undo:"Undo did not finish. Check the current entry.",
+    backupTools:"Backup did not open. Try again.",
+    badCopy:"That copy could not be read. Choose another day.",
+    beforeGoBack:"Recover unreadable entries in Backup before going back.",
+    beforeUpdate:"Changes did not save. Keep this page open.",
+    blocked:"Another window blocked automatic copies. Close the other window.",
+    blockedStore:"Saved data could not be read. Check Backup in Settings.",
+    bookmarkSave:"The bookmark did not save. Try again.",
+    busyRestore:"A restore is in progress. Wait for it to finish.",
+    cancelled:"Restore cancelled. Nothing was changed.",
+    cardChanged:"This card changed in another window. Reopen the deck.",
+    cardHistory:"Flashcard progress could not be read. Check Backup in Settings.",
+    cardMissing:"This card is no longer in the deck. Open Flashcards again.",
+    cardOpen:"This deck is open in another window. Continue there.",
+    cardSave:"The flashcard grade did not save. Try again.",
+    cardUndo:"The grade could not be undone. Check the card in Flashcards.",
+    changedAnswerMarks:"Highlights changed in another window. Reopen the question.",
+    changedEntry:"This entry changed. Reopen Notebook before removing it.",
+    changedHighlight:"This highlight changed. Open it again.",
+    changedNotebook:"The notebook changed. Reopen it.",
+    changedProgress:"Reading progress changed. Reopen the chapter.",
+    changedReviews:"Reviews changed in another window. Reopen Practice.",
+    changedSaved:"Saved questions changed in another window. Reopen Saved.",
+    chapter:"The chapter did not open. Try again.",
+    chapterChanged:"Highlights changed in another window. Reopen the chapter.",
+    chapterMarks:"The chapter’s highlight data did not load. Tap Retry chapter.",
+    chapterRender:"Tap Retry chapter to open this page.",
+    find:"Search did not load. Try again.",
+    chapterUnavailable:"Chapter unavailable",
+    chapters:"The chapter list did not load. Tap Retry.",
+    copyLost:"That local copy is unavailable. Choose another backup.",
+    copyUnavailable:"Offline storage is unavailable in this browser",
+    cross:"The cross-out did not save. Try again.",
+    currentNotebook:"The current notebook could not be read. Check Backup in Settings.",
+    date:"Enter a valid date as DD/MM/YYYY.",
+    deck:"Flashcards did not load. Reopen the deck.",
+    deletionHistory:"Deletion history could not be read. Check Backup in Settings.",
+    diagnostics:"Diagnostics did not open. Try again.",
+    displaySave:"Display changes did not save. Try again.",
+    duration:"Enter a whole number of minutes from 1 to 1440.",
+    emptyBank:"No new past-exam or practice questions available.",
+    emptyHistory:"Answer history unavailable",
+    emptyToday:"There are no questions for a new set today. Check Practice for reviews.",
+    examHistory:"Exam results could not be read. Check Backup in Settings.",
+    examHistorySave:"The exam is waiting for your answer history. Check Backup in Settings.",
+    examIncomplete:"This paper is incomplete. Check for an update.",
+    examMissing:"This exam result is not on this device. Open Full past papers.",
+    examOpen:"This paper did not open. Try again.",
+    examPending:"The exam has not been submitted yet. Leave it open while it tries again.",
+    examReferences:"Exam references did not load. Reopen the question.",
+    examRestore:"Check Backup in Settings before submitting.",
+    examRunning:"Submit the current paper before starting another.",
+    examSave:"The exam result did not save. Keep the paper open.",
+    examSearch:"Start or resume a paper before searching it.",
+    examStart:"The paper did not start. Try again.",
+    flagSave:"The flag did not save. Check Backup in Settings.",
+    flagUndo:"Could not restore the flag. Check its latest change.",
+    fresh:"The notebook could not be reset. Check Backup in Settings.",
+    goBack:"Going back did not finish. Check the current notebook.",
+    gradeRecovery:"Your last answers could not be checked. Save a backup file.",
+    harrisonSearch:"Harrison search did not finish. Try the search again.",
+    highlightNote:"The note could not be attached. Keep this page open.",
+    highlightSave:"Highlights did not save. Keep this page open.",
+    highlights:"Saved highlights could not be read. Check Backup in Settings.",
+    history:"Question history did not load. Check Backup in Settings.",
+    hooks:"Memory hooks did not load. Reopen the chapter.",
+    indexes:"The question lists do not match. Reload the reader.",
+    invalidStore:"A saved entry could not be read. Check Backup in Settings.",
+    keyNumbers:"This section did not load. Reopen Key numbers.",
+    language:"The question language did not save. Try again.",
+    loading:"Questions are still loading. Try again in a moment.",
+    logSave:"The weekly log could not be read. Check Backup in Settings.",
+    mark:"The highlight did not save. Try again.",
+    markRecovery:"Highlights could not be recovered. Use Restore in Settings > Backup.",
+    medicineMissing:"This medicine is no longer listed. Search Medicines again.",
+    medicineNames:"Medicine names did not load. Try the search again.",
+    medicines:"Medicines did not load. Try again.",
+    missed:"Missed questions did not load. Try again.",
+    missingChapter:"This page is not in the reader. Choose a chapter.",
+    missingConcept:"The concept card could not be found. Reopen Weak spots.",
+    missingQuestion:"Question unavailable",
+    missingTest:"Some questions in this test are no longer available. Start a new test.",
+    movedFlag:"The flag changed in another window. Reopen the question.",
+    network:"This part of the reader did not load. Reopen the page.",
+    newer:"A newer reader is available. Reload the page.",
+    noSnapshot:"Automatic copies are unavailable. Save a backup file.",
+    notFound:"Page not found",
+    noteFailure:"Not saved",
+    noteFailureHe:"לא נשמר",
+    noteFull:"Not saved — notebook limit reached",
+    noteFullHe:"לא נשמר — המחברת מלאה",
+    notebook:"Notebook did not open. Reopen it to try again.",
+    notebookExplanation:"Some explanations did not load. Open their saved text here.",
+    notebookQuestions:"Some question details did not load. Reopen Notebook.",
+    notebookReading:"A chapter did not load. Open its saved text here.",
+    notebookSearch:"Some question text is missing from this search. Try the search again.",
+    notebookText:"Some saved text did not load. Reopen Notebook.",
+    offlineLimit:"This browser could not store the offline copy. Make room for offline files, then tap Retry.",
+    offlinePaused:"The download stopped. Tap Retry when online.",
+    offlineRetry:"The offline copy could not be saved. Tap Retry.",
+    openQuestions:"Questions did not load. Try again.",
+    original:"The original notebook could not be kept. Nothing was replaced.",
+    originalHighlight:"This highlight is unavailable. Keep this tab open to save the note.",
+    partialCopy:"Offline copy incomplete",
+    partialOffline:"Offline · Some pages may be unavailable",
+    passage:"The saved passage did not load. Reopen the chapter.",
+    passageMissing:"The linked passage was not found. Try Sections.",
+    pendingGrade:"Save your answers before restoring a backup.",
+    pendingNote:"The notebook reached the browser’s limit. Save a backup file to keep the pending note.",
+    persistence:"This browser did not grant storage protection. Save a backup file.",
+    plan:"Your study plan could not be read. Check Backup in Settings.",
+    planSave:"Your study plan did not save. Try again.",
+    position:"Your place did not save. Keep this page open.",
+    practicePlace:"Your last question could not be found. Open Practice again.",
+    progress:"Progress did not load. Reopen Home.",
+    progressList:"Questions & progress did not load. Reopen Practice.",
+    question:"This question did not open. Try again.",
+    questionFile:"The question list did not load. Try again.",
+    questionImage:"The picture did not load. Reopen the question.",
+    quota:"Your notebook reached the browser's 5 MB limit. Save a backup file before removing old highlights.",
+    readBookmarks:"Some bookmarks could not be read. Check Backup in Settings.",
+    readRecovery:"Your reading place could not be recovered. Use Restore in Settings > Backup.",
+    readingLaw:"Law references did not load. Reopen the chapter.",
+    readingSave:"Reading progress did not save. Try again.",
+    recoverFlag:"Check Backup in Settings before changing flags.",
+    recoverHighlight:"Check Backup in Settings before editing your highlights.",
+    recovery:"Automatic recovery did not finish. Save a backup file now.",
+    references:"Medicine references did not load. Reopen Medicines.",
+    releases:"What’s new did not load.",
+    removeCards:"The cards could not be removed. Try again.",
+    reopenChapter:"Close and reopen the chapter to try again.",
+    restore:"Restore did not finish. Keep the backup file.",
+    restoreLimit:"Restore did not fit in the browser’s notebook space. Your previous data is unchanged. Keep the backup file.",
+    restorePartial:"Restore stopped after some changes. Keep the backup file.",
+    retry:"That did not work. Try again.",
+    reviews:"Your reviews could not be read. Check Backup in Settings.",
+    rollback:"Your answer could not be fully restored. Check the question before trying again.",
+    route:"The page did not open. Tap Retry.",
+    save:"The change did not save. Try again.",
+    saveAgain:"Your answer did not save. Tap Save again.",
+    saveAnswer:"Your answer did not save. Choose it again.",
+    saveQuestion:"The change did not save. Try Save again.",
+    saveReviews:"The review change did not save. Try again.",
+    savedTopics:"Saved reading did not load. Open Saved in Questions & progress.",
+    searchExplanation:"Some explanations did not load. Try the search again.",
+    searchQuestions:"Question text did not load. Try the search again.",
+    searchSections:"Section names did not load. Try the search again.",
+    sentDate:"The sent date did not save. Confirm again.",
+    setRestart:"This set was restarted in another window. Continue there.",
+    setSave:"This set did not save. Try again.",
+    share:"File sharing did not open. Use Save file.",
+    sitting:"This sitting is unavailable. Choose another paper.",
+    snapshot:"The automatic copy did not save. Save a backup file now.",
+    snapshotSpace:"The browser could not store another automatic copy. Save a backup file now.",
+    spelling:"Spelling suggestions did not load. Try the search again.",
+    stalledUpdate:"The update stopped responding. Tap Update again.",
+    stillAvailable:"Available offline · download interrupted",
+    styles:"The page layout did not load. Tap Retry.",
+    submitTest:"The test was not submitted. Tap Submit again.",
+    summaries:"Chapter summaries did not load. Reopen Key numbers.",
+    summaryMode:"Your chapter tab did not save. Try again.",
+    syllabus:"The syllabus did not open. Reopen Required syllabus.",
+    testChanged:"The saved test changed. Reopen Create a test.",
+    testHistory:"Your test could not be read. Check Backup in Settings.",
+    timerCopy:"An older timer could not be copied. Save a backup file.",
+    topics:"Topic results did not load. Reopen Questions & progress.",
+    undoHighlight:"The highlights changed. Reopen the passage before editing.",
+    unexpected:"This did not work. Reopen the page.",
+    unknownLink:"This link was not found. Home is open.",
+    unreadableFile:"This backup contains unreadable notebook data. Choose another backup.",
+    unsaved:"Some changes have not saved. Keep this page open.",
+    unsavedUpdate:"Some changes have not saved. Keep this page open before updating.",
+    unsupported:"This browser cannot keep an offline copy. Use the reader online.",
+    unsupportedShort:"This browser cannot keep an offline copy.",
+    updateIncomplete:"The update is not fully downloaded. Tap Update again in a moment.",
+    updateInstall:"The update did not finish. Tap Update again.",
+    updateNote:"Save a backup file in Settings to keep your unsaved note before updating.",
+    updateRetry:"The update has not finished downloading. Tap Update again when online.",
+    updateSave:"Your changes did not save. Keep this page open.",
+    updateSaveRetry:"Save failed · tap to retry",
+    updateTap:"Update interrupted · tap to retry",
+    weakLoad:"Weak spots did not load. Try again.",
+    weakRead:"Your Weak spots set could not be read. Reopen Weak spots.",
+    weakSave:"This Weak spots set did not save. Try again.",
+    wrongFile:"Choose a readable Hazzard notebook backup. Nothing was restored.",
+  });
+  const notices=new Set(Object.values(trouble));
+  function recovery(label){
+    return 'Could not read '+label+'.';
+  }
+  function repaired(label,damaged,restored){
+    const damage=damaged===1?'one damaged entry':damaged+' damaged entries';
+    const result=restored===damaged?'Recovered '+damage+' from a local copy.':
+      'Kept '+damage+' aside.'+(restored?' Recovered '+restored+' from a local copy.':'')+' Check your backup for missing work.';
+    return label+'. '+result;
+  }
+  function offlineFailure(error){
+    const message=String(error?.message||'');
+    if(isQuota(error)||/quota/i.test(message))return trouble.offlineLimit;
+    if(error?.offlineUnsupported)return trouble.unsupported;
+    if(/another tab/i.test(message))return trouble.anotherTab;
+    if(/^Release changed/.test(message))return trouble.newer;
+    return navigator.onLine?trouble.offlineRetry:trouble.offlinePaused;
+  }
+  function plain(e,fallback=trouble.unexpected){
+    if(isQuota(e))return fallback===trouble.updateInstall?trouble.offlineLimit:trouble.quota;
     const message=typeof e?.message==='string'?e.message.trim():'';
-    // Our own Error() messages are written for the reader; script and browser errors are not.
-    if(!message||(e?.name&&e.name!=='Error')||/\b(?:undefined|null|is not a function|is not defined|Unexpected token|JSON\.parse|not valid JSON|properties of)\b/.test(message))return fallback;
-    return message;
+    if((message===trouble.question||message===trouble.questionFile)&&
+       (fallback===trouble.examOpen||fallback===trouble.examStart))return fallback;
+    if(notices.has(message))return message;
+    return isNetwork(e)&&fallback===trouble.unexpected?trouble.network:fallback;
   }
   // At pagehide Chrome can discard the document before even one read callback.
   // Enqueue the complete delta synchronously on the warm connection and commit it.
@@ -298,5 +519,5 @@ self.HazzardHealth = (() => {
     });
   }
   return {usage,errorType,pathOnly,frames,error,release,totals,rows,trace,timeline,lastUpdateError,context:current,setContext:get=>{context=get;},
-    isQuota,isNetwork,plain,NOTEBOOK_FULL,clear:()=>Promise.all([write('errors',s=>s.clear()),write('last',s=>s.delete('updateError'))])};
+    isQuota,isNetwork,plain,recovery,repaired,offlineFailure,trouble,NOTEBOOK_FULL:trouble.quota,clear:()=>Promise.all([write('errors',s=>s.clear()),write('last',s=>s.delete('updateError'))])};
 })();

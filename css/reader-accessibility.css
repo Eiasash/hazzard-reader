@@ -11,8 +11,10 @@
   }
   #abbrTip a {display:inline-block!important;min-block-size:var(--control-hit-height,44px)!important;vertical-align:middle;align-content:center;max-inline-size:100%}
   #tableViewer :is(button,[role="button"],a[href]) {min-inline-size:var(--control-hit-height,44px)!important}
-  :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button) {min-inline-size:var(--control-hit-width,44px)!important}
-  :where(#chapterHeader,.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
+  :where(#chapterHeader button,nav>header button,#findBar button,#markBar button,.zoom-bar button,
+         .settings-exam-date button,.today-reset button,.question-topline>button) {min-inline-size:var(--control-hit-width,44px)!important}
+  :where(#chapterHeader) {min-block-size:calc(46px + env(safe-area-inset-top,0px))!important}
+  :where(.chapter-heading:has(>button:not([hidden])),#bottomSlot #appTabs) {min-block-size:46px!important}
 }
 /* Painting a saved passage must preserve the original line boxes. */
 :is(.reading-copy,.mcq-explanation) span[data-mark-key] {
@@ -58,10 +60,10 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 #chapterCompanion { display: none; }
 #companionReopen { display: none; }
 .skip-link {
-  position: fixed; inset-block-start: 6px; inset-inline-start: 8px; z-index: 40;
+  position: fixed; inset-block-start: 6px; inset-inline-start: max(8px,var(--safe-side)); z-index: 40;
   padding: 8px 14px; border-radius: 8px; background: var(--surface); color: var(--accent);
   border: 2px solid var(--accent); font: 600 var(--type-control)/1.2 var(--ui); text-decoration: none;
-  transform: translateY(-200%);
+  transform: translateY(calc(-200% - env(safe-area-inset-top,0px)));
 }
 .skip-link:focus-visible { transform: translateY(0); }
 @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {

@@ -159,7 +159,7 @@ def steps(page, url):
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
     yield ('Start Today',
-           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to find a chapter by number or title and see its question count.',
+           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
@@ -249,6 +249,7 @@ def steps(page, url):
     go('?tab=chapters')
     page.locator('#chapterSearch').fill('Falls')
     page.locator('#chapterResults .search-source').first.wait_for()
+    page.wait_for_function("()=>{const s=document.querySelector('#chapterSearchStatus');return !s.hidden&&s.textContent.includes('matches')&&!s.textContent.includes('Searching')}")
     yield ('Search the reader',
            'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open the passage. Use the filters to search in the book, summaries, questions or tables.',
            420, [control('#chapterSearch')])
@@ -336,7 +337,7 @@ def steps(page, url):
     restore=control('#restoreNotebook')
     centre(save)
     yield ('Back up your progress',
-           'In Settings, scroll to Backup and tap Save file. Keep the file somewhere you can reach from the new phone. On that phone, tap Restore in Backup and choose the file.',
+           'In Settings, go to Backup and tap Save file. On the new phone, open Backup, tap Restore and choose the file. Your answers and reading place transfer. Today and Next may start a different set. On iPhone, Safari and the Home Screen app keep separate notebooks. Save the backup from Safari to Files, then restore it in the Home Screen app.',
            228, [(save,'above-right'),restore])
 
 

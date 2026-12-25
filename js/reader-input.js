@@ -52,7 +52,10 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
   function follow(s,x,y){
     cancelAnimationFrame(scrollFrame);
     const box=s.scroller.getBoundingClientRect();
-    const top=Math.max(0,box.top),bottom=Math.min(innerHeight,box.bottom);
+    // The sticky question actions cover the last lines of this scrollport.
+    // A stroke must keep scrolling while its end is still on readable text.
+    const footer=s.book?null:s.scroller.querySelector(':scope > :is(.mcq-actions,.sim-actions)');
+    const top=Math.max(0,box.top),bottom=Math.min(innerHeight,box.bottom,footer?.getBoundingClientRect().top??Infinity);
     const speed=y>s.y+12?Math.max(0,y-bottom+44):y<s.y-12?Math.min(0,y-top-44):0;
     if(!speed)return;
     let previous=performance.now();
@@ -107,7 +110,7 @@ function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close
     }
     else if(!s.moved&&s.hit&&!event.target.closest?.('a[href]:not(.study-abbr),[role="link"]')){
       if(event.cancelable)event.preventDefault();
-      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2],{x:point.clientX,y:point.clientY});
+      openedMarkAt=event.timeStamp;openerTarget=event.target;edit(s.hit[0],s.hit[1],s.hit[2]);
     }
   }
   // Dismissal owns the whole contact, including the compatibility click.

@@ -187,7 +187,6 @@ body :is(#panel [data-pane=practice],#desk) .practice-due[data-review-link] {
 body #bottomSlot #appTabs button {position:relative}
 body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
 
-body>#markUndoToast:not([hidden]){top:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 6px);bottom:auto}
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport .topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 #statsViewport .topic-performance-row>span{color:var(--ink);font-weight:600}
@@ -213,7 +212,7 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
 
 
 /* Content has one measure. The enclosing scroll surface includes both gutters. */
-:root {--app-column:100%;--app-gutter:var(--s4)}
+:root {--app-column:100%;--app-gutter:max(var(--s4),var(--safe-side))}
 @media(min-width:900px) {
   :root {--app-gutter:24px}
 }

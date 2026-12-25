@@ -12,7 +12,6 @@ window.HazzardChanged = (() => {
     ["2026-10-06T20:43:38.103426+00:00",["mcq-fd72a920f8d1af02df86fb17","mcq-9fb5129af3039d03c380796e","mcq-c8b71dab412201b1d909fee3"]],
     ["2026-10-06T21:03:52.926243+00:00",["mcq-76ef27c0b80f3e395cea4759","mcq-57f3e3ab49d029a8cd7fa2d6","mcq-20720facc0f100136614f57d","mcq-0474eab0e99f726628457c27","mcq-411da01898d72ad18483f50e"]],
   ];
-  let data, loading;
   // Wording-only revisions. Later revisions are evaluated independently.
   const optionalThrough = new Map();
   for (const id of [
@@ -139,16 +138,5 @@ window.HazzardChanged = (() => {
     return {...answer,selected:null,previouslyMissed:true};
   }
   const legacy=()=>LEGACY.flatMap(([changedAt,ids])=>ids.map(id=>({id,changedAt})));
-  async function load() {
-    if (data) return data;
-    return loading ||= Promise.all([fetch('data/redo-history.json'),fetch('data/mcq/content-changes.json')]).then(async ([response,content]) => {
-      if (!content.ok) throw Error('Changed questions unavailable');
-      if (!response.ok) throw Error('Changed questions unavailable');
-      const value = await response.json();
-      data = [...(await content.json()), ...value.questions, ...legacy()];
-      if (!data.length) throw Error('Changed questions unavailable');
-      return data;
-    }).catch(error => { data = null; loading = null; throw error; });
-  }
-  return {legacy, priorAnswer, rewritten, wordingOnly, load, indexPractice, get practice(){return practice;}};
+  return {legacy, priorAnswer, rewritten, wordingOnly, indexPractice, get practice(){return practice;}};
 })();

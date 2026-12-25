@@ -3,7 +3,7 @@ window.HazzardEvidence = (() => {
   let promise, referencePromise;
   function references() {
     return referencePromise ||= (window.HazzardEarlyFetch?.get('data/mcq/exam-references.json')||fetch('data/mcq/exam-references.json')).then(r=>{
-      if (!r.ok) throw Error('Exam references unavailable. Reconnect and reload.');
+      if (!r.ok) throw Error(HazzardHealth.trouble.examReferences);
       return r.json();
     }).catch(e=>{window.HazzardEarlyFetch?.delete('data/mcq/exam-references.json');referencePromise=null;throw e;});
   }
@@ -13,7 +13,7 @@ window.HazzardEvidence = (() => {
     const path='data/reader-index.json';
     const request=window.HazzardEarlyFetch?.get(path)||fetch(path);
     window.HazzardEarlyFetch?.delete(path);
-    return reading=request.then(r=>{if(!r.ok)throw Error('Reading index unavailable');return r.json();})
+    return reading=request.then(r=>{if(!r.ok)throw Error(HazzardHealth.trouble.examReferences);return r.json();})
       .catch(e=>{reading=null;throw e;});
   }
   const chapters=new Map();
@@ -24,7 +24,7 @@ window.HazzardEvidence = (() => {
     if(!chapters.has(chapter)){
       const request=window.HazzardEarlyFetch?.get(path)||fetch(path);
       window.HazzardEarlyFetch?.delete(path);
-      chapters.set(chapter,request.then(r=>{if(!r.ok)throw Error('Chapter references unavailable');return r.json();}).catch(()=>{chapters.delete(chapter);return references();}));
+      chapters.set(chapter,request.then(r=>{if(!r.ok)throw Error(HazzardHealth.trouble.examReferences);return r.json();}).catch(()=>{chapters.delete(chapter);return references();}));
     }
     return chapters.get(chapter);
   }
@@ -638,7 +638,7 @@ window.HazzardEvidence = (() => {
       }
       for(const c of counts){
         const r=record(c.ids);
-        c.element.textContent=answers?' · '+r.answered+' answered · '+r.missed+' missed':' · Answer record unavailable';
+        c.element.textContent=answers?' · '+r.answered+' answered · '+r.missed+' missed':' · '+HazzardHealth.trouble.emptyHistory;
       }
       for(const item of annotations){
         const missed=record(item.ids).missed;

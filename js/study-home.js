@@ -44,7 +44,7 @@ window.HazzardStudyHome = (() => {
     const early=window.HazzardEarlyFetch?.get(path);
     window.HazzardEarlyFetch?.delete(path);
     const response=await (early||fetch(path));
-    if(!response.ok)throw Error('Question summary unavailable');
+    if(!response.ok)throw Error(HazzardHealth.trouble.questionFile);
     return response.json();
   }
   // Decoding is local and lossless. Reject a short column before exposing a
@@ -54,12 +54,12 @@ window.HazzardStudyHome = (() => {
     let at=0;
     return {
       read(length){
-        if(at+length>bytes.length)throw Error('Incomplete question index');
+        if(at+length>bytes.length)throw Error(HazzardHealth.trouble.questionFile);
         let value='';
         for(let i=0;i<length;i++)value+=hex[bytes.charCodeAt(at++)];
         return value;
       },
-      finish(){if(at!==bytes.length)throw Error('Question index out of step');}
+      finish(){if(at!==bytes.length)throw Error(HazzardHealth.trouble.questionFile);}
     };
   }
   function scoreRow([id,past,accepted,flags],t,c,examNumber){
@@ -80,14 +80,14 @@ window.HazzardStudyHome = (() => {
   }
   function score(){
     return scoreLoad ||= Promise.all([firstScore(),json(summaryPath)]).then(([first,data])=>{
-      if(first.pair!==data.pair){firstLoad=null;throw Error('The score files do not match. Reload the reader.');}
+      if(first.pair!==data.pair){firstLoad=null;throw Error(HazzardHealth.trouble.indexes);}
       const changes=[];
       const ids=hexColumn(data.ids);
       let past=0;
       const catalog=data.questions.map((entry,i)=>{
         if(entry){
           const length=entry[0];
-          if(length!==8&&length!==12)throw Error('Question ID length mismatch');
+          if(length!==8&&length!==12)throw Error(HazzardHealth.trouble.questionFile);
           entry[0]=(length===8?'pq-':'mcq-')+ids.read(length);
         }
         const row=entry?scoreRow(entry,data.t[i],data.c[i]):first.catalog[past++];
@@ -97,14 +97,14 @@ window.HazzardStudyHome = (() => {
         return row;
       });
       ids.finish();
-      if(past!==first.catalog.length)throw Error('Incomplete question list');
+      if(past!==first.catalog.length)throw Error(HazzardHealth.trouble.questionFile);
       for(const [id,date] of data.former)changes.push({id,changedAt:data.changeDates[date]});
       return {catalog,changes:[...changes,...HazzardChanged.legacy()],pair:data.pair};
     }).catch(error=>{scoreLoad=null;throw error;});
   }
   function placement(){
     return studyLoad ||= Promise.all([score(),json('data/reader-question-index.json')]).then(([home,data])=>{
-      if(home.pair!==data.pair){firstLoad=scoreLoad=null;throw Error('The question indexes do not match. Reload the reader.');}
+      if(home.pair!==data.pair){firstLoad=scoreLoad=null;throw Error(HazzardHealth.trouble.indexes);}
       const {changes,catalog}=home,cols=data.columns;
       let sourceIndex=0;
       for(const [i,item] of catalog.entries()){
@@ -134,7 +134,7 @@ window.HazzardStudyHome = (() => {
   let grades;
   function summary(){
     return grades ||= Promise.all([placement(),json('data/reader-wordings.json')]).then(([home,data])=>{
-      if(home.pair!==data.pair)throw Error('The question indexes do not match. Reload the reader.');
+      if(home.pair!==data.pair)throw Error(HazzardHealth.trouble.indexes);
       const words=hexColumn(data.wordings);
       const rows=home.catalog.filter(q=>q.kind==='practice'&&q.wording==null);
       const tokens=rows.map(()=>words.read(12));
@@ -154,7 +154,7 @@ window.HazzardStudyHome = (() => {
     const active=new Set(home.catalog.map(q=>q.id));
     if(ids.every(id=>active.has(HazzardMCQ.currentId(id))))return home.review;
     const rows=await (archived ||= json('data/reader-archive.json').then(data=>{
-      if(data.pair!==home.pair)throw Error('The question indexes do not match. Reload the reader.');
+      if(data.pair!==home.pair)throw Error(HazzardHealth.trouble.indexes);
       HazzardMCQ.noteRetired(data.rows.map(q=>q.id));
       return data.rows;
     }).catch(error=>{archived=null;throw error;}));
@@ -208,7 +208,7 @@ window.HazzardStudyHome = (() => {
   async function modelFor(load){
     const [data]=await Promise.all([load,HazzardMCQ.hasHistory()?HazzardMCQ.loadAliases():null,HazzardLoadScript('js/stats.js')]);
     const model=HazzardStats.model({all:data.catalog,changes:data.changes});
-    if(!model.ready)throw Error('Progress unavailable');
+    if(!model.ready)throw Error(HazzardHealth.trouble.progress);
     return model;
   }
   // The score card's own figures, for a screen that shows no card.
@@ -234,7 +234,7 @@ window.HazzardStudyHome = (() => {
       if(ticket!==turn||element('desk').hidden||card.parentNode!==host)return;
       const status=document.createElement('span');
       status.setAttribute('role','status');
-      status.textContent='Progress could not load. Reconnect and reopen Home.';
+      status.textContent=HazzardHealth.trouble.progress;
       host.replaceChildren(status);host.hidden=false;
     }
   }

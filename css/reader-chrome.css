@@ -2,7 +2,7 @@
 #bottomSlot #appTabs {
   box-sizing:border-box;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;
   height:var(--nav-bar-height,calc(52px + env(safe-area-inset-bottom,0px)));
-  padding:1px max(4px,calc((var(--vv-width,100vw) - 760px)/2)) max(1px,env(safe-area-inset-bottom,0px));
+  padding:1px max(4px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) max(1px,env(safe-area-inset-bottom,0px));
   background:var(--surface);border-block-start:1px solid var(--rule);
 }
 @media(min-width:900px) {
@@ -21,8 +21,10 @@ body #bottomSlot #appTabs svg {
 #chapterHeader,#bottomSlot #appTabs {
   --surface:var(--bar-surface);--ink:var(--bar-ink);--muted:var(--bar-muted);--accent:var(--bar-accent);--rule:var(--bar-rule);
 }
-body {--bar-edge:0px}
-body #chapterHeader {--header-row:46px;--title-gutter:50px}
+/* The header observer includes the safe-area border in its measured height. */
+:root {--safe-side:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px))}
+body {--bar-edge:var(--safe-side)}
+body #chapterHeader {--header-row:46px;--title-gutter:50px;border-block-start:env(safe-area-inset-top,0px) solid var(--surface)}
 /* The header's buttons and the Find box stay beside the shared column, like the bottom bar, not in the far corners of a wide window. */
 @media(min-width:1200px) {
   body {--bar-edge:calc((var(--vv-width,100vw) - var(--app-column))/2)}
@@ -32,7 +34,7 @@ body #chapterHeader {--header-row:46px;--title-gutter:50px}
 body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) .chapter-heading,
 body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:92px}
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
-  position:absolute;inset:0 var(--title-gutter) auto;height:var(--header-row);
+  position:absolute;inset:0 calc(var(--title-gutter) + var(--safe-side)) auto;height:var(--header-row);
   min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
   align-content:center;justify-content:center;text-align:center;pointer-events:none;
 }
@@ -48,7 +50,8 @@ body:has(#panel[open][data-current-pane=contents]) #chapterHeader #chapterHeader
 body:has(#mcqViewport:is(.weak-practice,.asked-practice):not([hidden])) #chapterHeader #chapterHeaderTitle {font-size:var(--type-control)}
 body #chapterHeader #findToggle {right:calc(var(--bar-edge) + 48px)}
 .reader-standalone #chapterHeader {
-  position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:var(--header-row);
+  position:sticky;top:0;z-index:2;box-sizing:border-box;min-height:calc(var(--header-row) + env(safe-area-inset-top,0px));
+  padding-inline:max(0px,var(--safe-side)) max(10px,var(--safe-side));
   background:var(--surface);border-block-end:1px solid var(--rule);
 }
 .reader-standalone #navBack {

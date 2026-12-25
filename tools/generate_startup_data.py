@@ -6,6 +6,7 @@ import base64
 import hashlib
 import json
 import re
+from unicodedata import normalize
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -211,6 +212,9 @@ def _search_parts(src, catalog, write):
         parts.setdefault(name, []).append(page)
 
     tokens = re.compile(r"[0-9a-z_\u05d0-\u05ea]+")
+    # Match search-terms.js. A name such as Sjögren belongs under one
+    # complete word. Only lookup keys change, never its printed spelling.
+    marks = re.compile(r"[\u0300-\u036f\u0591-\u05bd\u05bf\u05c1\u05c2\u05c4\u05c5\u05c7]")
     # Removing printed-page labels in cleanSearchSnippet can join two runs.
     page_label = re.compile(r"\(\s*(?:printed\s+|pp?\.?\s*)\d+(?:(?:\s*[-\u2013\u2014,]\s*)(?:pp?\.?\s*)?\d+)*\s*\)", re.I)
 
@@ -219,7 +223,7 @@ def _search_parts(src, catalog, write):
         for index, group in enumerate(groups):
             write(f"{folder}/{index}.json", group)
             for text in texts(group):
-                for word in tokens.findall(text.lower()):
+                for word in tokens.findall(marks.sub("", normalize("NFD", text)).lower()):
                     counts.setdefault(word, Counter())[index] += 1
         buckets = [{} for _ in range(16)]
         for word, counter in sorted(counts.items()):

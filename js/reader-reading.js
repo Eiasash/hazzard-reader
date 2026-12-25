@@ -61,14 +61,14 @@ function readingToggle(chapter){
     const data=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
     const old=data.chapters[chapter]||{ratio:0,read:false};
     const next={...old,read:!old.read,readAt:Math.max(Date.now(),(old.readAt||0)+1)};
-     if(!writeJSON(READING_KEY,{...data,chapters:{...data.chapters,[chapter]:next}})){checkbox.checked=old.read;flash('Reading status could not be saved.');return;}
+     if(!writeJSON(READING_KEY,{...data,chapters:{...data.chapters,[chapter]:next}})){checkbox.checked=old.read;flash(HazzardHealth.trouble.readingSave);return;}
     refreshReadState(chapter);
     offerMarkUndo(()=>{
       const latest=HazzardStorage.readProtected(READING_KEY,()=>({chapters:{}}));
       const record=latest.chapters[chapter];
-      if(record?.readAt!==next.readAt||record.read!==next.read)throw Error('Reading status changed since this action.');
+      if(record?.readAt!==next.readAt||record.read!==next.read)throw Error(HazzardHealth.trouble.changedProgress);
       const previous={...record,read:old.read,readAt:Math.max(Date.now(),next.readAt+1)};
-      if(!writeJSON(READING_KEY,{...latest,chapters:{...latest.chapters,[chapter]:previous}}))throw Error('Reading status could not be saved.');
+      if(!writeJSON(READING_KEY,{...latest,chapters:{...latest.chapters,[chapter]:previous}}))throw Error(HazzardHealth.trouble.readingSave);
       refreshReadState(chapter);
     },next.read?'Marked as read':'Marked as unread');
   };
@@ -82,7 +82,7 @@ function chapterNavigation(mcq){
    $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
      const harrison=harrisonLesson(cid),citation=copy.hasAttribute('data-citation-lesson');
      const chapterTitle=harrison?HazzardChapterLabel(cid,chapter?.title):citation?copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||'Harrison citation':base==='law'?'Israeli law':chapter?.title;
-     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||'Chapter unavailable'):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
+     title.textContent=copy.dataset.notLoaded?(copy.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):chapterTitle||(cid==='home'?'Home':cid==='drugs'?'Medicines':questionScreenName());
      title.title=harrison?(copy.querySelector('h1')?.textContent||title.textContent):citation?(copy.querySelector('.law-lesson:not([hidden]) h2')?.textContent||chapterTitle):base==='law'?chapterTitle:chapter?.title||title.textContent;
   const modes=chapterHeader.querySelector('.chapter-switch');modes.replaceChildren();
   const findLabel=mcq?.active?'Find questions':'Find on this page';
@@ -167,7 +167,7 @@ function hideRetiredRows(article){
 }
 async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   const id=String(chapter),entry=manifestChapters.find(e=>String(e.number)===id);
-  if(!entry)throw Error('Chapter unavailable');
+  if(!entry)throw Error(HazzardHealth.trouble.chapterUnavailable);
   const [text,layout]=await chapterSource(entry);
   if(layout?.retired)HazzardMCQ.noteRetired(layout.retired);
   if(entry.preparedText){
@@ -220,8 +220,9 @@ async function chapterArticle(id,yieldSteps=false,questionsOnly=false){
   article.dataset.notLoaded='true';
   const unknown=manifestLoaded&&!entry;
   const title=document.createElement('h1'),message=document.createElement('p'),home=document.createElement('a');
-  title.textContent=unknown?'Page not found':'Chapter could not be loaded';
-  message.textContent=unknown?'This address is not in the reader.':fetchFailed?'The chapter file is unavailable. Reconnect and try again.':'This chapter failed to open (logged in Diagnostics). Reload the reader and try again.';
+  title.className='sr-only';
+  title.textContent=unknown?HazzardHealth.trouble.notFound:HazzardHealth.trouble.chapterUnavailable;
+  message.textContent=unknown?HazzardHealth.trouble.missingChapter:fetchFailed?HazzardHealth.trouble.chapter:HazzardHealth.trouble.chapterRender;
   home.href='?home=1';home.textContent='Home';
   if(!unknown){
     const actions=document.createElement('div');actions.className='home-actions';
@@ -515,7 +516,7 @@ function eraseBookRange(saved,ix,start,end){
 function writeBookChanges(changes){
   // Offer the flashcard prompt after the mark and its removal record have been saved.
   const keys=changes.map(change=>change.key);
-  if(keys.some(key=>HazzardStorage.blockedKeys().includes(key)))throw Error('Restore your chapter highlights before editing.');
+  if(keys.some(key=>HazzardStorage.blockedKeys().includes(key)))throw Error(HazzardHealth.trouble.recoverHighlight);
   const raw=new Map([...keys,HazzardStorage.removals.key].map(key=>[key,localStorage.getItem(key)]));
   const removedCards=[];
   try{
@@ -541,7 +542,7 @@ function undoBookChanges(changes){
     const writes=[];
     for(const {key,before,after} of changes){
       const current=readHighlights(key);
-      if(JSON.stringify(current)!==JSON.stringify(after))throw Error('Highlights changed. Undo is no longer available.');
+      if(JSON.stringify(current)!==JSON.stringify(after))throw Error(HazzardHealth.trouble.undoHighlight);
       const removals=HazzardStorage.removals.read().highlights[before.chapterId]||{};
       for(const {kind,id,mark} of bookItems(before)){
         if(JSON.stringify(mark)===JSON.stringify(current[kind]?.[id]))continue;
@@ -634,13 +635,12 @@ function readEditableStore(kind,id){
   if(kind==='answer')return {store:HazzardAnswerHighlights.read(),storageKey:HazzardAnswerHighlights.KEY};
   return {store:readHighlights(),storageKey:host.highlightStorageKey};
 }
-function editMark(kind,id,choices=[],tap=null){
+function editMark(kind,id,choices=[]){
   try{
-    if(tap)host.lastStrokeClientY=tap.y;
     const {store}=readEditableStore(kind,id);
     const records=kind==='answer'?store.items:store[kind];
     if(records?.[id]){noteField.hidden=true;pickOverlappingMark(kind,id,choices);showMark(kind,id,records[id]);}
-  }catch(e){flash(e.message);}
+  }catch(e){flash(HazzardHealth.plain(e,HazzardHealth.trouble.mark));}
 }
 function clearEraseMode(){
   if(!host.erasing)return;
@@ -650,19 +650,19 @@ function createBook(range,tap=null){
   let openItem=null;
   const wasErasing=host.erasing;
   try{
-    if(HazzardStorage.blockedKeys().includes(host.highlightStorageKey))throw Error('Restore your chapter highlights before editing.');
+    if(HazzardStorage.blockedKeys().includes(host.highlightStorageKey))throw Error(HazzardHealth.trouble.recoverHighlight);
     const saved=readHighlights(),ix=host.passages.bookTextIndex(),{start,end}=host.passages.bookOffsets(ix,range);
     if(end<=start)return;
     if(wasErasing){eraseBookRange(saved,ix,start,end);return;}
     const before=structuredClone(saved),result=changeBookRange(saved,ix,start,end);
     if(result?.changed){
       persistBook(saved,result.consumedFlashIds||null);
-      offerMarkUndo(undoBookChange(before,saved),'Highlight changed');
+      offerMarkUndo(undoBookChange(before,saved),'Highlight changed',false,tap);
     }else if(result?.openItem){
       openItem=result.openItem;
     }
-  }catch(e){flash(e.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
-  if(openItem)editMark(openItem.kind,openItem.id,openItem.choices||[],tap);
+  }catch(e){flash(HazzardHealth.plain(e,HazzardHealth.trouble.mark));}finally{if(wasErasing)clearEraseMode();closeMark();}
+  if(openItem)editMark(openItem.kind,openItem.id,openItem.choices||[]);
 }
 function modifyMark(fields){
   if(!activeMark)return;
@@ -686,7 +686,7 @@ function modifyMark(fields){
       return;
     }
     const {store:saved,storageKey:targetKey}=readEditableStore(kind,id);
-    if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error('This highlight changed. Reopen it to edit.');
+    if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error(HazzardHealth.trouble.changedHighlight);
     const pointItems=()=>placedBookItems(saved);
     if(!fields){
       const before=structuredClone(saved);
@@ -727,7 +727,7 @@ function modifyMark(fields){
     }
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before&&!Object.hasOwn(fields,'colour'))offerMarkUndo(undoBookChange(before,saved),'Numbering changed',true);
-  }catch(e){flash(e.message);closeMark();}
+  }catch(e){flash(HazzardHealth.plain(e,HazzardHealth.trouble.mark));closeMark();}
 }
 function selectInk(value){for(const b of $$('#highlightEditor [data-ink]'))b.setAttribute('aria-pressed',String(b.dataset.ink===value));}
 for(const value of [...markColours.filter(c=>c!=='green'),...markColours.filter(c=>c==='green')]){
@@ -780,12 +780,12 @@ $('#pointRestart').onclick=()=>{
       return;
     }
     const {store:saved,storageKey:targetKey}=readEditableStore(kind,id);
-    if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error('This highlight changed. Reopen it to edit.');
+    if(HazzardStorage.blockedKeys().includes(targetKey)||JSON.stringify(saved[kind]?.[id])!==JSON.stringify(mark))throw Error(HazzardHealth.trouble.changedHighlight);
     const before=structuredClone(saved);
     restartPointsFrom(placedBookItems(saved),id,'at');
     writeHighlights(saved,targetKey);resyncHighlights();showMark(kind,id,saved[kind][id]);
     if(before)offerMarkUndo(undoBookChange(before,saved),'Numbering restarted',true);
-  }catch(e){flash(e.message);closeMark();}
+  }catch(e){flash(HazzardHealth.plain(e,HazzardHealth.trouble.mark));closeMark();}
 };
 noteField.oninput=()=>{modifyMark({note:noteField.value});};
 function saveHighlightNote(){
@@ -828,8 +828,7 @@ stopStroke=bindReaderInput({
     try{await HazzardStorage.withWriteLock(()=>{
       if(!stroke.range.startContainer.isConnected||chapter!==host.highlightStorageKey)return;
       const rect=stroke.range?.getBoundingClientRect?.();
-      host.lastStrokeClientY=rect?.bottom||stroke.y||null;
-      const tap=rect?{x:rect.left,y:rect.bottom}:{x:stroke.x,y:stroke.y};
+      const tap=rect||{top:stroke.y,bottom:stroke.y};
       if(stroke.book){createBook(stroke.range,tap);return;}
       let openAnswer=null;
       const wasErasing=host.erasing;
@@ -842,12 +841,12 @@ stopStroke=bindReaderInput({
         }else{
           const quote=HazzardAnswerHighlights.selection(stroke.range);
           const result=quote?HazzardAnswerHighlights.saveSelection(host.colour,quote):null;
-          if(typeof result==='function')offerMarkUndo(result,'Highlight changed');
+          if(typeof result==='function')offerMarkUndo(result,'Highlight changed',false,tap);
           else if(result?.open)openAnswer=result;
         }
-      }catch(error){flash(error.message);}finally{if(wasErasing)clearEraseMode();closeMark();}
-      if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[],tap);
-    });}catch(error){flash(HazzardHealth.plain(error,'The highlight was not saved. Please try again.'));}
+      }catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.mark));}finally{if(wasErasing)clearEraseMode();closeMark();}
+      if(openAnswer)editMark('answer',openAnswer.open,openAnswer.choices||[]);
+    });}catch(error){flash(HazzardHealth.plain(error,HazzardHealth.trouble.mark));}
   },
   begin(event){
     const root=event.target.closest(readingText);
@@ -1293,7 +1292,7 @@ async function landAtSource(url,state,back,snap,reload){
         const card=await HazzardFlashcards.card(cardId);
         if(location.href!==url.href)return;
         if(!host.chapterReader.revealKeptPassage(card))flash('This saved passage is no longer available. The chapter is open.');
-      }catch{if(location.href===url.href)flash('The saved passage could not load. Reconnect and try again.');}
+      }catch{if(location.href===url.href)flash(HazzardHealth.trouble.passage);}
     }
   }
   else if(h.startsWith('bm-')){
@@ -1306,7 +1305,7 @@ async function landAtSource(url,state,back,snap,reload){
     let card=null;
     if(cardId){
       try{card=await HazzardFlashcards.card(cardId);}
-      catch{if(location.href===url.href)flash('The saved passage could not load. Reconnect and try again.');return;}
+      catch{if(location.href===url.href)flash(HazzardHealth.trouble.passage);return;}
       if(location.href!==url.href)return;
     }
     const t=h==='study-target'||studyQ||studyP?HazzardStudyPage.findStudyTarget(host.copy,studyQ,studyP)
@@ -1344,7 +1343,7 @@ async function landAtSource(url,state,back,snap,reload){
     const lesson=url.searchParams.get('lawCard');
     const missing=lesson&&!document.getElementById('law-card-'+lesson);
     if((url.hash||missing||url.searchParams.has('studyQ')||url.searchParams.has('studyP'))&&
-      !host.copy.dataset.notLoaded&&location.href===url.href)flash('The passage in this link could not be found.');
+      !host.copy.dataset.notLoaded&&location.href===url.href)flash(HazzardHealth.trouble.passageMissing);
     const saved=savedChapterPlace(url);
     const p=host.copy.dataset.summaryMode&&savedPlaceMode(saved)!==host.copy.dataset.summaryMode?null:saved;
     if(host.cid==='drugs'){
@@ -1476,7 +1475,7 @@ async function loadArticle(id,force,isCurrent,superseded){
   let reading=readingRoute&&!questionsOnly&&!next.dataset.notLoaded;
   if(reading&&!reusable&&!metadata){
     const title=next.querySelector('h1'),message=document.createElement('p'),retry=document.createElement('button');
-    message.textContent='This chapter’s highlight data could not be loaded. Reconnect and try again.';
+    message.textContent=HazzardHealth.trouble.chapterMarks;
     retry.type='button';retry.textContent='Retry chapter';retry.onclick=()=>router.go(location.href,{force:true});
     next.replaceChildren(title,message,retry);next.dataset.notLoaded='true';reading=false;
   }
@@ -1543,7 +1542,7 @@ async function loadArticle(id,force,isCurrent,superseded){
     else if(id==='articles')host.companion?.renderCompanionState({hidden:true,reopenHidden:true});
     if(host.media?.zoom.open)host.media.zoom.close();
     $('#reader .chapter-nav.endcap')?.remove();
-    host.requestedChapter=id;host.chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||'Chapter unavailable'):resolvedTitle;
+    host.requestedChapter=id;host.chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):resolvedTitle;
     if(reading)host.lastChapterContext=baseChapterId(id);
     host.lastReaderY=0;host.lastReadingAnchor=null;
     scrollPositions.delete(readerScroll);host.findMatches=[];host.findIndex=-1;clearLanding();

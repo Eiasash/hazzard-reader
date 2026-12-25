@@ -209,7 +209,8 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
  .previous-test {margin-block:12px;padding:12px;border:1px solid var(--rule);border-radius:8px}
  .note-sheet-open [data-note-editor], dialog.sim-submit-sheet {
    position:fixed;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + 4px);z-index:12;
-   inline-size:min(100% - 16px,560px);box-sizing:border-box;margin-inline:auto;padding:12px;
+   inline-size:min(100% - 16px - 2 * var(--safe-side),560px);box-sizing:border-box;margin-inline:auto;padding:12px;
+   max-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,48px) - env(safe-area-inset-top,0px) - 8px);overflow:auto;
    border:1px solid var(--control);border-radius:10px;background:var(--surface);color:var(--ink);box-shadow:0 4px 24px #0004
  }
  .note-sheet-title {display:flex;justify-content:space-between;align-items:center;gap:8px}
