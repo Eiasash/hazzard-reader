@@ -319,6 +319,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
   & :is(colgroup,thead):not([hidden]) {display:none}
+  &[data-key-number-grid] tr > [data-column]::before {content:none!important}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);margin-bottom:6px;
     color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:normal;

@@ -634,7 +634,7 @@ function layoutGrid(table){
         cell.classList.add('row-band');
       }else if(col===0&&columns>1&&!cell.querySelector('br,p,ul,ol')){
         cell.classList.add('row-name');
-      }else if(fields[col]&&!(keyNumberGrid&&/^value$/i.test(fields[col]))){
+      }else if(fields[col]){
         cell.dataset.column=fields[col];
       }
       cellList(cell);
@@ -711,15 +711,16 @@ function fitCardFields(table){
   const wide=fields.filter(value=>value.offsetWidth&&
     (tallRows.has(value.closest('tr'))||value.parentElement.scrollWidth>value.parentElement.clientWidth+1));
   for(const value of wide)value.parentElement.dataset.wideDetail='';
-  if(table.dataset.columns!=='1'){
-    const fieldsByLine=new Map();
-    for(const value of fields){
-      const cell=value.parentElement;
-      if(!cell.offsetWidth||cell.hasAttribute('data-wide-detail'))continue;
-      const position=cell.parentElement.rowIndex+':'+cell.getBoundingClientRect().top;
-      fieldsByLine.set(position,fieldsByLine.has(position)?null:cell);
+  // A field with no partner beside it takes the whole line.
+  for(const row of table.rows){
+    let open=null;
+    for(const cell of row.cells){
+      if(!cell.offsetWidth)continue;
+      const full=cell.matches('[data-wide-detail],.row-name,.row-band')||cell.colSpan>1;
+      if(full){if(open)open.dataset.wideDetail='';open=null;}
+      else open=open?null:cell;
     }
-    for(const cell of fieldsByLine.values())if(cell)cell.dataset.wideDetail='';
+    if(open)open.dataset.wideDetail='';
   }
   for(const value of fields)if(value.offsetWidth)separateCardField(value,line);
 }
