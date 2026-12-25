@@ -55,13 +55,15 @@
   // A valid saved preference from a retired control must not change the daily size.
   queue.settings = {size: 50, at: time};
   queue.seed = {count: 0, at: time};
+  // Eias's ruling of 25.12.2026: fifteen new questions a day from v1015, ten before it.
+  const daily = Number(HazzardRelease.version.slice(1)) < 1015 ? 10 : 15;
   for (const [due, size] of [[today, 15], [yesterday, 30]]) {
     queue.items = Object.fromEntries(review.map(q => [q.id, {...R.blank(), active: true, due, at: time}]));
     put(R.KEY, queue);
     const batch = M.pick('todayBatch', {items: all});
     const progress = M.publishTodayProgress(all);
-    check(batch.ids.length === size && progress.total === size + 10 && progress.left === size + 10,
-          'Today needs ' + size + ' reviews plus ten new when due ' + due);
+    check(batch.ids.length === size && progress.total === size + daily && progress.left === size + daily,
+          'Today needs ' + size + ' reviews plus ' + daily + ' new when due ' + due);
     const overdue = M.pick('overdue', {items: all});
     const links = [...document.querySelectorAll('[data-today-overdue] a')];
     const split = HazzardRelease.version === 'v781';
