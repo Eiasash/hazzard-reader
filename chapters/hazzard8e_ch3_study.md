@@ -134,8 +134,6 @@ Naive (CD45RA+) T cells drop while CMV drives oligoclonal memory expansion and C
 
 High-dose and adjuvanted influenza vaccines improve immune responses in older adults. One trial summarized by Hazzard compared high-dose and standard-dose vaccines. The high-dose vaccine showed **24% relative efficacy** for preventing influenza-like illness.
 
-> Current practice (not the book): The underlying trial's primary outcome was laboratory-confirmed influenza with protocol-defined influenza-like illness — DiazGranados et al., N Engl J Med. It was not influenza-like illness alone.
-
 **Vaccine responses and immune mechanisms in older adults**
 
 | Vaccine or target | Immune mechanism and key trial finding |
@@ -158,7 +156,7 @@ Recombinant adjuvanted vaccine, age 70 or older | 90% | p. 61
 
 Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
 
-<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a>; DiazGranados et al., <em>N Engl J Med</em> 2014</p>
+<p class="section-sources">Sources: <a href="?chapter=3#p60">Hazzard p. 60–62</a></p>
 
 ## Summary
 
@@ -181,9 +179,7 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 - Recombinant zoster vaccine reduced shingles by 97% in adults aged 50 or older and by 90% in those aged 70 or older, also lowering postherpetic neuralgia.
 - Conjugating pneumococcal polysaccharide to protein enables T-cell help and memory; Dutch CAPiTA results precede widespread childhood conjugate vaccination, which reduces circulating vaccine serotypes where established.
 - Coronavirus disease 2019 disproportionately affected older adults, with heterogeneous clinical studies examining immune and inflammatory shifts.
-- Low-dose rapamycin enhanced older adults' influenza vaccine antibody response by **about 20%**, whereas the cited mouse experiments measured lifespan rather than vaccine response.
-
-> Current practice (not the book): The human vaccine trial used **everolimus (RAD001)**, a rapamycin derivative inhibiting mechanistic target of rapamycin (mTOR), and evaluated vaccine responses rather than longevity.
+- Low-dose rapamycin, in the trial its analogue everolimus (RAD001)<span class="study-source-link"> (Mannick et al., 2014)</span>, enhanced older adults' influenza vaccine antibody response by **about 20%**, whereas the cited mouse experiments measured lifespan rather than vaccine response.
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
 

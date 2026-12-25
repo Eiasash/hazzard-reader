@@ -155,8 +155,6 @@ Access to outpatient clinics remains limited. Four operational barriers restrict
 - Palliative staffing shortages
 - Reliance on clinician referrals
 
-> **Current practice (not the book):** Palliative care is not only for cancer. In noncancer serious illness, palliative care trials show fewer emergency visits (20% vs 24%) and hospitalizations (38% vs 42%) — Quinn et al., JAMA, 2020.
-
 <p class="section-sources">Sources: <a href="?chapter=70#p1082">Hazzard p. 1082–1084</a>; Kluger et al. <em>JAMA Neurol</em> 2020; CBS press release 344/2026.</p>
 
 ## Home-based palliative care

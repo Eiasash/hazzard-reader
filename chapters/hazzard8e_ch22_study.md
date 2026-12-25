@@ -319,11 +319,7 @@ Care transitions carry high risk for medication harm. Medication changes caused 
 
 ### Nonpharmacologic care and deprescribing
 
-Always attempt **nonpharmacologic care** before starting drugs with serious harms. For osteoarthritis, start with gentle exercise and weight reduction. Use topical NSAIDs or acetaminophen before oral NSAIDs.
-
-> Current practice (not the book): The American College of Rheumatology (ACR) strongly recommends topical NSAIDs for knee and hand osteoarthritis. It conditionally recommends against topical capsaicin for hand osteoarthritis. <span class="study-source-link">— ACR, 2026, pp. 2–3</span>
-
-> Current practice (not the book): AGS lists topical diclofenac gel for nociceptive pain and suggests SNRIs, gabapentinoids, topical lidocaine or capsaicin instead of tricyclic antidepressants for neuropathic pain. <span class="study-source-link">— AGS Beers Alternatives, 2025, Table 1</span>
+Always attempt **nonpharmacologic care** before starting drugs with serious harms. For osteoarthritis, start with gentle exercise and weight reduction. Use topical NSAIDs (first choice for the knee and hand) or acetaminophen before oral NSAIDs<span class="study-source-link"> (Hazzard p. 787; ACR, 2026)</span>. For neuropathic pain, choose an SNRI, a gabapentinoid, or topical lidocaine or capsaicin instead of a tricyclic antidepressant<span class="study-source-link"> (AGS, 2025)</span>.
 
 For BPSD, prioritize caregiver education, problem-solving training, and trigger-targeted nighttime routines.
 

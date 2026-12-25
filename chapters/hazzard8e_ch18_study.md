@@ -32,9 +32,7 @@ Poorly managed transitions cause predictable, measurable harms. The main ones ar
 | Medication discrepancies | **30%–50%** of posthospital patients; causes ED visits, readmission, or death | Incomplete reconciliation or inadequate caregiver preparation |
 | Early 30-day rehospitalization | Nearly half could be avoided with better transitional care | Fragmented follow-up in complex older adults |
 
-> Current practice (not the book): A systematic review of 34 studies found a median of **27.1%** of hospital readmissions judged avoidable. Estimates ranged from 5% to 79% and mostly rested on subjective criteria, so the true share remains unclear — van Walraven et al., CMAJ, 2011.
-
-<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares); <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
+<p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares)</p>
 
 ## Post-acute and long-term care clinical continuum
 
@@ -193,9 +191,7 @@ Nursing-home residents frequently undergo burdensome, potentially avoidable hosp
 - A hospital transfer review tool
 - A standardized transfer form
 
-Data suggest the tools can decrease rehospitalizations in engaged facilities that implement them fully. At one site, on-site nurse practitioners (NPs) implementing core INTERACT components were associated with 30% fewer all-cause hospitalizations.
-
-> Current practice (not the book): An 85-nursing-home randomized trial found **INTERACT training and implementation support alone did not significantly cut hospitalizations** (*P* = 0.25). 30-day readmissions (*P* = 0.36) and ED visits without admission (*P* = 0.83) also did not change significantly — Kane et al., JAMA Intern Med, 2017.
+Data suggest the tools can decrease rehospitalizations in engaged facilities that implement them fully. At one site, on-site nurse practitioners (NPs) implementing core INTERACT components were associated with 30% fewer all-cause hospitalizations. Training and support in the tools alone did not lower hospitalizations or emergency visits<span class="study-source-link"> (Kane et al., 2017)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; Jack et al. 2009; Hansen et al. 2013; Harrison 22e, p. 3896; Kane et al. 2017; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a></p>
 
