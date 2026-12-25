@@ -309,7 +309,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | ≤10 min | Vascular claudication relief after standing still | 2024, 2021 |
 | 30 min, 3×/wk | Supervised exercise walking past pain onset | 2024, 2021 |
 | ≥50% | Symptomatic internal carotid artery (ICA) stenosis cutoff; medical therapy if frail | 2023 |
-| 40–75 yr | Diabetes age range (without ASCVD) requiring moderate-intensity statin (ADA recommendation 10.18). High-intensity if one or more additional ASCVD risk factors (ADA recommendation 10.20). | 2022 |
+| 40–75 yr | Diabetes age range (without ASCVD) requiring at least a moderate-intensity statin, LDL cholesterol goal <100 mg/dL (ADA recommendation 10.19). High-intensity, goal <70 mg/dL, with any additional ASCVD risk factor or a 10-year risk ≥10% (ADA recommendation 10.21a). | 2022 |
 | >75 yr | Primary-prevention statin uncertain; treat established peripheral arterial disease (PAD) at any age | 2022 |
 | 80% (>70%–80%) | Asymptomatic ICA stenosis for carotid endarterectomy (CEA) in fit patients | 2021 |
 | **≤0.90** | Abnormal resting ankle-brachial index (ABI) (0.91–0.99 borderline; 1.00–1.40 normal) | — |
@@ -328,7 +328,7 @@ Minimally invasive office ablation (sclerotherapy, chemical sealing, or thermal 
 | ≥0.5 s | Superficial venous reflux threshold on duplex ultrasound | — |
 | 20–40 mm Hg | Venous compression pressure after confirming arterial perfusion | — |
 
-<p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1217</a>; <a href="?chapter=74#p1141">Hazzard ch. 74, p. 1141</a> (statins &gt;75 yr); ADA Standards of Care Section 10, 2026 (diabetes statin age 40–75 yr); 2024 American PAD guideline (ABI/TBI); Harrison 22e, p. 2181 (venous compression)</p>
+<p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1217</a>; <a href="?chapter=74#p1141">Hazzard ch. 74, p. 1141</a> (statins &gt;75 yr); ADA Standards of Care Section 10, 2027 (diabetes statin age 40–75 yr); 2024 American PAD guideline (ABI/TBI); Harrison 22e, p. 2181 (venous compression)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ee6477061bffbce186548a21,mcq-2cae81434ec4479d828221ef,mcq-0248cf414c0e282383f0c986,mcq-8c6249eede6e862a64792745,mcq-8c2e249d7c54762ff2a08ac6,mcq-f2e44734c8fb8cb63c290f7f">Asked 6x · 2026, 2024, 2023, 2022, 2021</a></p>
 
 ## Israeli context
