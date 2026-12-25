@@ -844304,5 +844304,2602 @@
         "text": "\nמלכודת: הפניה לאשפוז יום בקהילה מפתה כי הדירה נגישה ובת הזוג זמינה, אך ציון FIM נמוך מציון 75 לאחר אירוע מוחי מהווה התוויה מחייבת לשיקום באשפוז למשך של לפחות 25 ימים.\n\nאסמכתא · משרד הבריאות, חוזר מינהל הרפואה 4/2009: אמות מידה למתן טיפול שיקומי לקשישים, סעיפים 7.6, 9.2 ו-10.3, עמ׳ 6–8."
       }
     ]
+  },
+  {
+    "id": "mcq-e5ec2f0e8b35495c21df0a05",
+    "sourceIndex": 45830,
+    "kind": "practice",
+    "q": "An 82-year-old man with hypertension and osteoarthritis is brought to the emergency department for 2 weeks of progressive drowsiness, headache, and mild right arm drift. Temperature is 36.8°C, blood pressure is 146/82 mmHg, and fingerstick glucose is 106 mg/dL. His noncontrast head computed tomography scan is shown. What is the most appropriate management?",
+    "o": [
+      "Burr-hole surgical evacuation with postoperative drainage",
+      "Aspirin therapy and vascular risk-factor control",
+      "Intravenous dexamethasone and contrast brain imaging",
+      "Diagnostic lumbar puncture and intravenous ceftriaxone"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The noncontrast head computed tomography (CT) scan demonstrates bilateral crescentic subdural hematomas, larger on the left with mass effect compressing adjacent cortex, requiring surgical evacuation through burr holes with postoperative drainage.**\n\n**A. Burr-hole surgical evacuation with postoperative drainage.** Symptomatic chronic subdural hematomas causing drowsiness, headache, and focal weakness with mass effect are usually treated successfully by surgical evacuation through burr holes combined with a postoperative cranial drain.\n**B. Aspirin therapy and vascular risk-factor control.** Aspirin therapy is indicated for ischemic stroke after hemorrhage is excluded and is harmful in a patient with large symptomatic extra-axial subdural hematomas causing mass effect.\n**C. Intravenous dexamethasone and contrast brain imaging.** Intravenous dexamethasone and contrast magnetic resonance imaging (MRI) evaluate and reduce vasogenic edema around a brain neoplasm rather than treating bilateral extra-axial crescentic subdural fluid collections.\n**D. Diagnostic lumbar puncture and intravenous ceftriaxone.** Diagnostic lumbar puncture and empirical antibiotics evaluate suspected meningitis and are inappropriate when noncontrast head imaging already reveals large space-occupying subdural hematomas with mass effect.\n\nTrap: Intravenous dexamethasone and contrast brain imaging are tempting for subacute drowsiness, headache, and mild hemiparesis, yet the scan reveals large bilateral crescentic subdural hematomas with mass effect requiring burr-hole evacuation and postoperative drainage.\n\nReference · Harrison 22e, ch. 454, pp. 3572–3573; ch. 31, p. 197.",
+    "ref": "Harrison 22e, ch. 454, pp. 3572–3573; ch. 31, p. 197",
+    "images": [
+      "data/mcq/images/b0b99ef2a229056c4086.png"
+    ],
+    "imageCredit": "Wikimedia Commons · File:BilateralSubDur.png · James Heilman, MD (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:BilateralSubDur.png",
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch31",
+    "chapterTitle": "Harrison 22e ch. 31 – Dementia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 454, pp. 3572–3573; ch. 31, p. 197",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Burr-hole surgical evacuation with postoperative drainage.** Symptomatic chronic subdural hematomas causing drowsiness, headache, and focal weakness with mass effect are usually treated successfully by surgical evacuation through burr holes combined with a postoperative cranial drain."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Aspirin therapy and vascular risk-factor control.** Aspirin therapy is indicated for ischemic stroke after hemorrhage is excluded and is harmful in a patient with large symptomatic extra-axial subdural hematomas causing mass effect."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous dexamethasone and contrast brain imaging.** Intravenous dexamethasone and contrast magnetic resonance imaging (MRI) evaluate and reduce vasogenic edema around a brain neoplasm rather than treating bilateral extra-axial crescentic subdural fluid collections."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Diagnostic lumbar puncture and intravenous ceftriaxone.** Diagnostic lumbar puncture and empirical antibiotics evaluate suspected meningitis and are inappropriate when noncontrast head imaging already reveals large space-occupying subdural hematomas with mass effect."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The noncontrast head computed tomography (CT) scan demonstrates bilateral crescentic subdural hematomas, larger on the left with mass effect compressing adjacent cortex, requiring surgical evacuation through burr holes with postoperative drainage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous dexamethasone and contrast brain imaging are tempting for subacute drowsiness, headache, and mild hemiparesis, yet the scan reveals large bilateral crescentic subdural hematomas with mass effect requiring burr-hole evacuation and postoperative drainage.\n\nReference · Harrison 22e, ch. 454, pp. 3572–3573; ch. 31, p. 197."
+      }
+    ],
+    "he": {
+      "q": "בן 82, ברקע יתר לחץ דם ואוסטאוארתריטיס, מובא למיון עקב ישנוניות הולכת ומחמירה, כאב ראש וחולשה קלה ביד ימין מזה שבועיים. חום 36.8, לחץ דם 146/82 מ\"מ כספית, גלוקוז באצבע 106 mg/dL. מצורף CT מוח ללא חומר ניגוד. מה הגישה הטיפולית המתאימה ביותר?",
+      "o": [
+        "ניקוז כירורגי באמצעות Burr Holes עם נקז לאחר הניתוח",
+        "טיפול ב-Aspirin ואיזון גורמי סיכון וסקולריים",
+        "מתן Dexamethasone תוך ורידי והדמיית מוח עם חומר ניגוד",
+        "ניקור מותני אבחנתי ומתן Ceftriaxone תוך ורידי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-c802383ac537a5b8e7e6e92b",
+    "sourceIndex": 45831,
+    "kind": "practice",
+    "q": "A 76-year-old man is evaluated for several months of progressive unsteady walking and slowed thinking. Limb strength is preserved and routine laboratory tests including vitamin B12 and thyroid-stimulating hormone are normal. His head computed tomography scan is shown. What is the most appropriate next step?",
+    "o": [
+      "Neurosurgical burr-hole evacuation and drainage",
+      "Inpatient lumbar cerebrospinal fluid drainage evaluation",
+      "Oral donepezil therapy and cognitive support",
+      "Oral carbidopa-levodopa trial and gait therapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The coronal head computed tomography (CT) scan shows enlarged lateral ventricles with crowded high-convexity sulci and widened Sylvian fissures typical of normal-pressure hydrocephalus (NPH), warranting inpatient lumbar cerebrospinal fluid (CSF) drainage evaluation.**\n\n**A. Neurosurgical burr-hole evacuation and drainage.** Burr-hole surgical evacuation treats a chronic subdural hematoma, whereas no crescentic extra-axial subdural collection is present over the cerebral convexities on this coronal scan.\n**B. Inpatient lumbar cerebrospinal fluid drainage evaluation.** Because shunting carries risks of subdural hematoma, infection, and shunt failure, close inpatient evaluation before, during, and after lumbar cerebrospinal fluid drainage is the most reliable strategy to confirm normal-pressure hydrocephalus and select candidates for ventricular shunting.\n**C. Oral donepezil therapy and cognitive support.** Donepezil is used for Alzheimer disease, which typically displays cortical and medial temporal atrophy rather than disproportionate ventricular enlargement with tight high-convexity sulci.\n**D. Oral carbidopa-levodopa trial and gait therapy.** Idiopathic Parkinson disease presents with asymmetric rest tremor and bradykinesia with normal ventricular size rather than enlarged ventricles and high-convexity sulcal crowding.\n\nTrap: Starting oral donepezil therapy for neurodegenerative dementia is tempting in an older patient with slowed thinking and enlarged ventricles, yet crowded dorsal convexity sulci and gaping Sylvian fissures distinguish normal-pressure hydrocephalus from brain atrophy and warrant a lumbar drainage evaluation.\n\nReference · Harrison 22e, ch. 442, p. 3483; ch. 31, p. 197; ch. 28, p. 178.",
+    "ref": "Harrison 22e, ch. 442, p. 3483; ch. 31, p. 197; ch. 28, p. 178",
+    "images": [
+      "data/mcq/images/ae62951f6c3b8897471a.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Normal pressure hydrocephalus versus atrophy, NPH.jpg · Jmarchn (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Normal_pressure_hydrocephalus_versus_atrophy,_NPH.jpg",
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch442",
+    "chapterTitle": "Harrison 22e ch. 442 – Alzheimer’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 442, p. 3483; ch. 31, p. 197; ch. 28, p. 178",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Neurosurgical burr-hole evacuation and drainage.** Burr-hole surgical evacuation treats a chronic subdural hematoma, whereas no crescentic extra-axial subdural collection is present over the cerebral convexities on this coronal scan."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Inpatient lumbar cerebrospinal fluid drainage evaluation.** Because shunting carries risks of subdural hematoma, infection, and shunt failure, close inpatient evaluation before, during, and after lumbar cerebrospinal fluid drainage is the most reliable strategy to confirm normal-pressure hydrocephalus and select candidates for ventricular shunting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral donepezil therapy and cognitive support.** Donepezil is used for Alzheimer disease, which typically displays cortical and medial temporal atrophy rather than disproportionate ventricular enlargement with tight high-convexity sulci."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Oral carbidopa-levodopa trial and gait therapy.** Idiopathic Parkinson disease presents with asymmetric rest tremor and bradykinesia with normal ventricular size rather than enlarged ventricles and high-convexity sulcal crowding."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The coronal head computed tomography (CT) scan shows enlarged lateral ventricles with crowded high-convexity sulci and widened Sylvian fissures typical of normal-pressure hydrocephalus (NPH), warranting inpatient lumbar cerebrospinal fluid (CSF) drainage evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Starting oral donepezil therapy for neurodegenerative dementia is tempting in an older patient with slowed thinking and enlarged ventricles, yet crowded dorsal convexity sulci and gaping Sylvian fissures distinguish normal-pressure hydrocephalus from brain atrophy and warrant a lumbar drainage evaluation.\n\nReference · Harrison 22e, ch. 442, p. 3483; ch. 31, p. 197; ch. 28, p. 178."
+      }
+    ],
+    "he": {
+      "q": "בן 76 מופנה להערכה עקב חוסר יציבות בהליכה ואיטיות חשיבתית שהולכות ומחמירות מזה מספר חודשים. כוח גס בגפיים שמור ובדיקות מעבדה שגרתיות כולל ויטמין B12 ו-TSH תקינות. מצורף CT מוח. מה השלב הבא המתאים ביותר?",
+      "o": [
+        "ניקוז נוירוכירורגי באמצעות Burr Holes ונקז",
+        "הערכת ניקוז נוזל שדרה מותני באשפוז",
+        "טיפול פומי ב-Donepezil ותמיכה קוגניטיבית",
+        "ניסיון טיפול פומי ב-Carbidopa/Levodopa ופיזיותרפיה להליכה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-db6d995c1703fa5c9f0f3157",
+    "sourceIndex": 45832,
+    "kind": "practice",
+    "q": "A 76-year-old man with hypertension and osteoarthritis is evaluated for 18 months of progressive slowed thinking and unsteady walking. Routine laboratory tests including vitamin B12 and thyroid-stimulating hormone are normal. His axial brain magnetic resonance image is shown. What is the most appropriate management?",
+    "o": [
+      "Lumbar cerebrospinal fluid drainage evaluation",
+      "Neurosurgical burr-hole evacuation and drainage",
+      "Blood pressure and vascular risk-factor control",
+      "Intravenous dexamethasone and neurosurgical consultation"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image (MRI) shows confluent bilateral deep subcortical and periventricular white matter hyperintensities characteristic of cerebral small-vessel disease, making blood pressure and vascular risk-factor control the primary management.**\n\n**A. Lumbar cerebrospinal fluid drainage evaluation.** A lumbar cerebrospinal fluid (CSF) drainage evaluation assesses suspected normal-pressure hydrocephalus, whereas this scan shows extensive confluent white matter hyperintensities without disproportionate communicating hydrocephalus.\n**B. Neurosurgical burr-hole evacuation and drainage.** Burr-hole surgical evacuation treats a symptomatic chronic subdural hematoma, and no extra-axial subdural collection is visible over the cerebral convexities.\n**C. Blood pressure and vascular risk-factor control.** Extensive confluent white matter hyperintensities reflect small-vessel ischemic injury contributing to vascular cognitive impairment and frontal gait slowing; primary stroke prevention targeting blood pressure below 130/80 mmHg and overall vascular risk-factor control is the mainstay to slow progression.\n**D. Intravenous dexamethasone and neurosurgical consultation.** Intravenous dexamethasone and neurosurgical consultation are reserved for a focal intracranial mass with vasogenic edema rather than symmetric confluent small-vessel white matter hyperintensities.\n\nTrap: Lumbar cerebrospinal fluid drainage evaluation is tempting for an older man with unsteady walking and slowed thinking, yet the scan demonstrates confluent deep white matter hyperintensities of small-vessel disease rather than normal-pressure hydrocephalus.\n\nReference · Harrison 22e, ch. 444, pp. 3489–3491; ch. 28, p. 178.",
+    "ref": "Harrison 22e, ch. 444, pp. 3489–3491; ch. 28, p. 178",
+    "images": [
+      "data/mcq/images/ad56e8e67e070aec6c43.jpg"
+    ],
+    "imageCredit": "NIH Open-i · PMC13485915 (Figure 1D) · Liu F, Gou Y, Frontiers in Neurology (2026) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC13485915/",
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch444",
+    "chapterTitle": "Harrison 22e ch. 444 – Vascular Dementia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 444, pp. 3489–3491; ch. 28, p. 178",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lumbar cerebrospinal fluid drainage evaluation.** A lumbar cerebrospinal fluid (CSF) drainage evaluation assesses suspected normal-pressure hydrocephalus, whereas this scan shows extensive confluent white matter hyperintensities without disproportionate communicating hydrocephalus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Neurosurgical burr-hole evacuation and drainage.** Burr-hole surgical evacuation treats a symptomatic chronic subdural hematoma, and no extra-axial subdural collection is visible over the cerebral convexities."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Blood pressure and vascular risk-factor control.** Extensive confluent white matter hyperintensities reflect small-vessel ischemic injury contributing to vascular cognitive impairment and frontal gait slowing; primary stroke prevention targeting blood pressure below 130/80 mmHg and overall vascular risk-factor control is the mainstay to slow progression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Intravenous dexamethasone and neurosurgical consultation.** Intravenous dexamethasone and neurosurgical consultation are reserved for a focal intracranial mass with vasogenic edema rather than symmetric confluent small-vessel white matter hyperintensities."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image (MRI) shows confluent bilateral deep subcortical and periventricular white matter hyperintensities characteristic of cerebral small-vessel disease, making blood pressure and vascular risk-factor control the primary management.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lumbar cerebrospinal fluid drainage evaluation is tempting for an older man with unsteady walking and slowed thinking, yet the scan demonstrates confluent deep white matter hyperintensities of small-vessel disease rather than normal-pressure hydrocephalus.\n\nReference · Harrison 22e, ch. 444, pp. 3489–3491; ch. 28, p. 178."
+      }
+    ],
+    "he": {
+      "q": "בן 76, ברקע יתר לחץ דם ואוסטאוארתריטיס, נבדק עקב איטיות חשיבתית וחוסר יציבות בהליכה שהולכים ומחמירים מזה 18 חודשים. בדיקות מעבדה שגרתיות כולל ויטמין B12 ו-TSH תקינות. מצורף MRI מוח אקסיאלי. מה הגישה הטיפולית המתאימה ביותר?",
+      "o": [
+        "הערכת ניקוז נוזל שדרה מותני",
+        "ניקוז נוירוכירורגי באמצעות Burr Holes ונקז",
+        "איזון לחץ דם וגורמי סיכון וסקולריים",
+        "מתן Dexamethasone תוך ורידי וייעוץ נוירוכירורגי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-de87d685678f645658f5ba36",
+    "sourceIndex": 45833,
+    "kind": "practice",
+    "q": "A 74-year-old woman with biomarker-confirmed mild Alzheimer disease and controlled hypertension is evaluated before starting an anti-amyloid monoclonal antibody infusion. She takes no anticoagulants and has no focal motor or sensory deficits. Her baseline axial T2-star-weighted brain magnetic resonance image is shown. What is the most appropriate decision?",
+    "o": [
+      "Initiate anti-amyloid therapy with routine surveillance imaging",
+      "Arrange neurosurgical drainage before starting cognitive therapy",
+      "Obtain contrast magnetic resonance imaging for a suspected neoplasm",
+      "Withhold anti-amyloid monoclonal antibody therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The baseline axial T2-star-weighted magnetic resonance image (MRI) shows multiple strictly lobar cortical-subcortical microhemorrhages indicating extensive cerebral amyloid angiopathy (CAA), which contraindicates anti-amyloid monoclonal antibody therapy because of high hemorrhage and edema risk.**\n\n**A. Initiate anti-amyloid therapy with routine surveillance imaging.** Initiating an anti-amyloid antibody despite radiographic evidence of extensive cerebral amyloid angiopathy exposes the patient to high risk of severe amyloid-related imaging abnormalities (ARIA) and intracerebral hemorrhage.\n**B. Arrange neurosurgical drainage before starting cognitive therapy.** Neurosurgical drainage treats a space-occupying chronic subdural hematoma or hydrocephalus, whereas this scan shows small parenchymal lobar microhemorrhages without an extra-axial fluid collection.\n**C. Obtain contrast magnetic resonance imaging for a suspected neoplasm.** Contrast imaging evaluates a focal mass lesion or neoplasm, whereas multiple punctate round hypointense lobar foci on T2-star-weighted imaging represent chronic microbleeds from cerebral amyloid angiopathy.\n**D. Withhold anti-amyloid monoclonal antibody therapy.** Radiographic evidence of extensive cerebral amyloid angiopathy with more than four brain microhemorrhages is regarded as a contraindication to anti-amyloid monoclonal antibodies, so infusion therapy should be withheld.\n\nTrap: Initiating anti-amyloid therapy with routine surveillance imaging is tempting in biomarker-confirmed mild Alzheimer disease without anticoagulant use, yet multiple lobar microhemorrhages on baseline T2-star-weighted imaging signify extensive cerebral amyloid angiopathy and contraindicate treatment.\n\nReference · Harrison 22e, ch. 442, p. 3481; ch. 444, pp. 3489–3490.",
+    "ref": "Harrison 22e, ch. 442, p. 3481; ch. 444, pp. 3489–3490",
+    "images": [
+      "data/mcq/images/3f210480e47d22f38f20.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Zerebrale Amyloidangiopathie T2Stern.jpg · Braegel (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:Zerebrale_Amyloidangiopathie_T2Stern.jpg",
+    "topic": 6,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch442",
+    "chapterTitle": "Harrison 22e ch. 442 – Alzheimer’s Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 442, p. 3481; ch. 444, pp. 3489–3490",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate anti-amyloid therapy with routine surveillance imaging.** Initiating an anti-amyloid antibody despite radiographic evidence of extensive cerebral amyloid angiopathy exposes the patient to high risk of severe amyloid-related imaging abnormalities (ARIA) and intracerebral hemorrhage."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Arrange neurosurgical drainage before starting cognitive therapy.** Neurosurgical drainage treats a space-occupying chronic subdural hematoma or hydrocephalus, whereas this scan shows small parenchymal lobar microhemorrhages without an extra-axial fluid collection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Obtain contrast magnetic resonance imaging for a suspected neoplasm.** Contrast imaging evaluates a focal mass lesion or neoplasm, whereas multiple punctate round hypointense lobar foci on T2-star-weighted imaging represent chronic microbleeds from cerebral amyloid angiopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Withhold anti-amyloid monoclonal antibody therapy.** Radiographic evidence of extensive cerebral amyloid angiopathy with more than four brain microhemorrhages is regarded as a contraindication to anti-amyloid monoclonal antibodies, so infusion therapy should be withheld."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The baseline axial T2-star-weighted magnetic resonance image (MRI) shows multiple strictly lobar cortical-subcortical microhemorrhages indicating extensive cerebral amyloid angiopathy (CAA), which contraindicates anti-amyloid monoclonal antibody therapy because of high hemorrhage and edema risk.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Initiating anti-amyloid therapy with routine surveillance imaging is tempting in biomarker-confirmed mild Alzheimer disease without anticoagulant use, yet multiple lobar microhemorrhages on baseline T2-star-weighted imaging signify extensive cerebral amyloid angiopathy and contraindicate treatment.\n\nReference · Harrison 22e, ch. 442, p. 3481; ch. 444, pp. 3489–3490."
+      }
+    ],
+    "he": {
+      "q": "בת 74, עם מחלת אלצהיימר קלה מוכחת בביומרקרים ויתר לחץ דם מאוזן, עוברת הערכה להתאמה לטיפול בעירוי נוגדן חד-שבטי נגד עמילואיד. אינה נוטלת נוגדי קרישה וללא חסר מוטורי או תחושתי מוקדי. מצורף MRI מוח אקסיאלי בסיסי ברצף T2-star. מה ההחלטה המתאימה ביותר?",
+      "o": [
+        "התחלת טיפול נוגד עמילואיד עם בדיקות MRI תקופתיות למעקב",
+        "הפניה לניקוז נוירוכירורגי לפני התחלת טיפול קוגניטיבי",
+        "ביצוע MRI מוח עם חומר ניגוד בחשד לגידול מוחי",
+        "הימנעות ממתן טיפול בנוגדן חד-שבטי נגד עמילואיד"
+      ]
+    }
+  },
+  {
+    "id": "mcq-4dc763883f95f152d5dde1ea",
+    "sourceIndex": 45834,
+    "kind": "practice",
+    "q": "A 75-year-old man undergoes brain magnetic resonance imaging during evaluation of mild cognitive slowing and gait instability. Neurologic examination reveals no acute focal weakness. A slice from his brain magnetic resonance scan is shown. Which underlying vascular process most commonly produces the indicated lesion?",
+    "o": [
+      "Arteriolosclerosis of deep penetrating cerebral vessels",
+      "Cerebral amyloid angiopathy of superficial cortical vessels",
+      "Thrombosis of the superior sagittal dural venous sinus",
+      "Watershed cortical hypoperfusion from internal carotid stenosis"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image (MRI) shows a small hypointense cavitated chronic lacunar infarct in the left thalamus (arrow), most commonly caused by arteriolosclerosis of deep penetrating cerebral vessels.**\n\n**A. Arteriolosclerosis of deep penetrating cerebral vessels.** Cerebrovascular arteriolosclerosis from aging, hypertension, and diabetes mellitus thickens small arteriolar walls and most commonly causes lacunar infarcts in territories supplied by deep penetrating vessels such as the thalamus, basal ganglia, and brainstem.\n**B. Cerebral amyloid angiopathy of superficial cortical vessels.** Cerebral amyloid angiopathy involves amyloid deposition in superficial cortical and leptomeningeal vessels, typically producing lobar microbleeds and lobar hemorrhages rather than deep thalamic lacunar infarcts.\n**C. Thrombosis of the superior sagittal dural venous sinus.** Superior sagittal sinus thrombosis causes parasagittal cortical venous infarction or hemorrhage rather than a discrete chronic cavitated deep thalamic lacune.\n**D. Watershed cortical hypoperfusion from internal carotid stenosis.** Flow-limiting carotid stenosis produces watershed ischemia along borderzones between major cortical arterial territories rather than an isolated deep thalamic cavitated lacunar infarct.\n\nTrap: Cerebral amyloid angiopathy of superficial cortical vessels is tempting when brain imaging shows small-vessel disease during a cognitive workup, yet a deep thalamic cavitated lacunar infarct points to arteriolosclerosis of deep penetrating vessels.\n\nReference · Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443.",
+    "ref": "Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443",
+    "images": [
+      "data/mcq/images/c42ba3876138cada887a.jpg"
+    ],
+    "imageCredit": "NIH Open-i · PMC12847610 (Figure 1, left panel) · Kissinger CR et al., Journal of Cancer Research and Clinical Oncology (2026) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC12847610/",
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch444",
+    "chapterTitle": "Harrison 22e ch. 444 – Vascular Dementia",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Arteriolosclerosis of deep penetrating cerebral vessels.** Cerebrovascular arteriolosclerosis from aging, hypertension, and diabetes mellitus thickens small arteriolar walls and most commonly causes lacunar infarcts in territories supplied by deep penetrating vessels such as the thalamus, basal ganglia, and brainstem."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cerebral amyloid angiopathy of superficial cortical vessels.** Cerebral amyloid angiopathy involves amyloid deposition in superficial cortical and leptomeningeal vessels, typically producing lobar microbleeds and lobar hemorrhages rather than deep thalamic lacunar infarcts."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Thrombosis of the superior sagittal dural venous sinus.** Superior sagittal sinus thrombosis causes parasagittal cortical venous infarction or hemorrhage rather than a discrete chronic cavitated deep thalamic lacune."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Watershed cortical hypoperfusion from internal carotid stenosis.** Flow-limiting carotid stenosis produces watershed ischemia along borderzones between major cortical arterial territories rather than an isolated deep thalamic cavitated lacunar infarct."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image (MRI) shows a small hypointense cavitated chronic lacunar infarct in the left thalamus (arrow), most commonly caused by arteriolosclerosis of deep penetrating cerebral vessels.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cerebral amyloid angiopathy of superficial cortical vessels is tempting when brain imaging shows small-vessel disease during a cognitive workup, yet a deep thalamic cavitated lacunar infarct points to arteriolosclerosis of deep penetrating vessels.\n\nReference · Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443."
+      }
+    ],
+    "he": {
+      "q": "בן 75 עובר MRI מוח במסגרת בירור איטיות קוגניטיבית קלה וחוסר יציבות בהליכה. בבדיקה הנוירולוגית אין חולשה מוקדית חדה. מצורף חתך מסריקת ה-MRI המוחי. איזה תהליך וסקולרי בסיסי גורם בסבירות הגבוהה ביותר לממצא המסומן?",
+      "o": [
+        "ארטריולוסקלרוזיס של כלי דם מוחיים חודרים עמוקים",
+        "אנגיופתיה עמילואידית מוחית של כלי דם קורטיקליים שטחיים",
+        "פקקת בסינוס הוורידי הסגיטלי העליון",
+        "היפופרפוזיה קורטיקלית באזורי קו פרשת המים עקב היצרות קרוטיד פנימי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-e64ba1eec07038fec6e17730",
+    "sourceIndex": 45835,
+    "kind": "practice",
+    "q": "A 79-year-old man with hypertension is brought to the emergency department 10 hours after being found with dense right hemiplegia and global aphasia. Blood pressure is 188/96 mmHg, pulse is 82 beats/min, and fingerstick glucose is 114 mg/dL. His noncontrast head computed tomography scan is shown. What is the most appropriate immediate management?",
+    "o": [
+      "Lower systolic blood pressure rapidly to 130 to 140 mmHg",
+      "Start aspirin and maintain permissive hypertension",
+      "Arrange urgent neurosurgical burr-hole evacuation",
+      "Start therapeutic intravenous unfractionated heparin"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The noncontrast head computed tomography (CT) scan shows a hyperdense left middle cerebral artery (MCA) sign and a large demarcated left territory ischemic infarct without hemorrhage, indicating aspirin and permissive hypertension.**\n\n**A. Lower systolic blood pressure rapidly to 130 to 140 mmHg.** Rapid blood pressure lowering applies to acute intracerebral hemorrhage rather than ischemic stroke. Because this scan excludes hemorrhage, lowering blood pressure routinely when it does not exceed 220/120 mmHg can worsen outcomes.\n**B. Start aspirin and maintain permissive hypertension.** With hemorrhage excluded and an established large left middle cerebral artery infarct outside the thrombolysis window, aspirin within 48 hours of stroke onset reduces early recurrence and mortality. Blood pressure should not be reduced acutely unless it exceeds 220/120 mmHg because collateral flow is blood pressure dependent.\n**C. Arrange urgent neurosurgical burr-hole evacuation.** Burr-hole evacuation treats a chronic subdural hematoma, whereas this scan shows parenchymal wedge-shaped hypodensity in the left middle cerebral artery territory rather than an extra-axial fluid collection.\n**D. Start therapeutic intravenous unfractionated heparin.** Routine therapeutic heparin has failed to improve outcomes in acute arterial ischemic stroke and increases the risk of cerebral and systemic hemorrhage, being reserved for dural venous sinus thrombosis.\n\nTrap: Lowering systolic blood pressure rapidly is tempting when presenting blood pressure is markedly elevated, yet the head scan confirms a large ischemic infarct rather than hemorrhage, where blood pressure is lowered acutely only if it exceeds 220/120 mmHg and aspirin is started.\n\nReference · Harrison 22e, ch. 438, pp. 3440, 3442–3443; ch. 439, pp. 3453–3454.",
+    "ref": "Harrison 22e, ch. 438, pp. 3440, 3442–3443; ch. 439, pp. 3453–3454",
+    "images": [
+      "data/mcq/images/9b7a29c6dc886cf1a3c7.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Dens media sign mit Mediainfarkt - CCT 001 new.jpg · Hellerhoff (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Dens_media_sign_mit_Mediainfarkt_-_CCT_001_new.jpg",
+    "topic": 20,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch438",
+    "chapterTitle": "Harrison 22e ch. 438 – Ischemic Stroke",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 438, pp. 3440, 3442–3443; ch. 439, pp. 3453–3454",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Lower systolic blood pressure rapidly to 130 to 140 mmHg.** Rapid blood pressure lowering applies to acute intracerebral hemorrhage rather than ischemic stroke. Because this scan excludes hemorrhage, lowering blood pressure routinely when it does not exceed 220/120 mmHg can worsen outcomes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Start aspirin and maintain permissive hypertension.** With hemorrhage excluded and an established large left middle cerebral artery infarct outside the thrombolysis window, aspirin within 48 hours of stroke onset reduces early recurrence and mortality. Blood pressure should not be reduced acutely unless it exceeds 220/120 mmHg because collateral flow is blood pressure dependent."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Arrange urgent neurosurgical burr-hole evacuation.** Burr-hole evacuation treats a chronic subdural hematoma, whereas this scan shows parenchymal wedge-shaped hypodensity in the left middle cerebral artery territory rather than an extra-axial fluid collection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start therapeutic intravenous unfractionated heparin.** Routine therapeutic heparin has failed to improve outcomes in acute arterial ischemic stroke and increases the risk of cerebral and systemic hemorrhage, being reserved for dural venous sinus thrombosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The noncontrast head computed tomography (CT) scan shows a hyperdense left middle cerebral artery (MCA) sign and a large demarcated left territory ischemic infarct without hemorrhage, indicating aspirin and permissive hypertension.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Lowering systolic blood pressure rapidly is tempting when presenting blood pressure is markedly elevated, yet the head scan confirms a large ischemic infarct rather than hemorrhage, where blood pressure is lowered acutely only if it exceeds 220/120 mmHg and aspirin is started.\n\nReference · Harrison 22e, ch. 438, pp. 3440, 3442–3443; ch. 439, pp. 3453–3454."
+      }
+    ],
+    "he": {
+      "q": "בן 79, ברקע יתר לחץ דם, מובא למיון כעבור 10 שעות משנמצא עם המיפלגיה ימנית מלאה ואפזיה גלובלית. לחץ דם 188/96 מ\"מ כספית, דופק 82 לדקה וגלוקוז באצבע 114 mg/dL. מצורף CT מוח ללא חומר ניגוד. מה הטיפול המיידי המתאים ביותר?",
+      "o": [
+        "הורדה מהירה של לחץ הדם הסיסטולי ל-130-140 מ\"מ כספית",
+        "התחלת Aspirin ושמירה על יתר לחץ דם מתירני",
+        "הפניה דחופה לניקוז נוירוכירורגי באמצעות Burr Holes",
+        "התחלת Heparin לא מפורק תוך ורידי במינון טיפולי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-a22909e018edacce4e0c4365",
+    "sourceIndex": 45836,
+    "kind": "practice",
+    "q": "A 78-year-old woman with type 2 diabetes and hypertension presents with a week of painless decreased vision in her left eye. The eye is white and nontender on external inspection. Her left ocular fundus photograph is shown. What is the most appropriate treatment?",
+    "o": [
+      "Oral antioxidant vitamins and zinc",
+      "High-dose intravenous methylprednisolone therapy",
+      "Intravitreal anti-vascular endothelial growth factor",
+      "Panretinal laser photocoagulation therapy"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The left fundus photograph shows central macular edema and fresh subretinal hemorrhage from choroidal neovascularization (arrow), confirming exudative age-related macular degeneration (AMD) treated with intravitreal anti-vascular endothelial growth factor (VEGF) antibody injections.**\n\n**A. Oral antioxidant vitamins and zinc.** Oral vitamins C and E, beta-carotene, and zinc slightly retard dry macular degeneration, but they do not treat active bleeding from a subretinal neovascular membrane in exudative disease.\n**B. High-dose intravenous methylprednisolone therapy.** Immediate high-dose glucocorticoids are indicated for arteritic anterior ischemic optic neuropathy from giant cell arteritis, which produces acute optic disc swelling rather than macular subretinal hemorrhage with a sharp optic disc.\n**C. Intravitreal anti-vascular endothelial growth factor.** Exudative macular degeneration with subretinal hemorrhage from a choroidal neovascular membrane is treated with direct intravitreal injection of antibodies blocking vascular endothelial growth factor, which induces membrane regression and improves visual acuity.\n**D. Panretinal laser photocoagulation therapy.** Panretinal laser photocoagulation prevents blindness in proliferative diabetic retinopathy featuring retinal neovascularization and cotton-wool spots rather than focal macular exudation and subretinal hemorrhage.\n\nTrap: Oral antioxidant vitamins and zinc are tempting for age-related macular changes causing painless visual loss, yet fresh subretinal hemorrhage and macular exudation confirm wet macular degeneration requiring intravitreal anti-vascular endothelial growth factor therapy.\n\nReference · Harrison 22e, ch. 34, pp. 227, 231.",
+    "ref": "Harrison 22e, ch. 34, pp. 227, 231",
+    "images": [
+      "data/mcq/images/2f5cff78b88bfe0342f4.jpg"
+    ],
+    "imageCredit": "NIH Open-i · PMC13372634 (Figure, panel D) · Fila M et al., Frontiers in Neurology (2026) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC13372634/",
+    "topic": 37,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch34",
+    "chapterTitle": "Harrison 22e ch. 34 – Disorders of the Eye",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 34, pp. 227, 231",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Oral antioxidant vitamins and zinc.** Oral vitamins C and E, beta-carotene, and zinc slightly retard dry macular degeneration, but they do not treat active bleeding from a subretinal neovascular membrane in exudative disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". High-dose intravenous methylprednisolone therapy.** Immediate high-dose glucocorticoids are indicated for arteritic anterior ischemic optic neuropathy from giant cell arteritis, which produces acute optic disc swelling rather than macular subretinal hemorrhage with a sharp optic disc."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravitreal anti-vascular endothelial growth factor.** Exudative macular degeneration with subretinal hemorrhage from a choroidal neovascular membrane is treated with direct intravitreal injection of antibodies blocking vascular endothelial growth factor, which induces membrane regression and improves visual acuity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Panretinal laser photocoagulation therapy.** Panretinal laser photocoagulation prevents blindness in proliferative diabetic retinopathy featuring retinal neovascularization and cotton-wool spots rather than focal macular exudation and subretinal hemorrhage."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The left fundus photograph shows central macular edema and fresh subretinal hemorrhage from choroidal neovascularization (arrow), confirming exudative age-related macular degeneration (AMD) treated with intravitreal anti-vascular endothelial growth factor (VEGF) antibody injections.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Oral antioxidant vitamins and zinc are tempting for age-related macular changes causing painless visual loss, yet fresh subretinal hemorrhage and macular exudation confirm wet macular degeneration requiring intravitreal anti-vascular endothelial growth factor therapy.\n\nReference · Harrison 22e, ch. 34, pp. 227, 231."
+      }
+    ],
+    "he": {
+      "q": "בת 78, ברקע סוכרת סוג 2 ויתר לחץ דם, פונה עקב ירידה בראייה ללא כאב בעין שמאל מזה שבוע. בהסתכלות חיצונית העין לבנה ואינה רגישה. מצורף צילום קרקעית עין שמאל. מה הטיפול המתאים ביותר?",
+      "o": [
+        "ויטמינים נוגדי חמצון ואבץ פומי",
+        "טיפול ב-Methylprednisolone תוך ורידי במינון גבוה",
+        "טיפול תוך-זגוגיתי בנוגדן נגד VEGF",
+        "טיפול לייזר פן-רטינלי (Panretinal Photocoagulation)"
+      ]
+    }
+  },
+  {
+    "id": "mcq-b960d49ef257314d5628a3e8",
+    "sourceIndex": 45837,
+    "kind": "practice",
+    "q": "A 76-year-old woman presents with a day of right eye pain, redness, and blurred vision. She has no fever, facial rash, or diplopia. A photograph of her eyes is shown. What is the most appropriate immediate treatment?",
+    "o": [
+      "Topical glucocorticoids and pharmacologic pupil dilation",
+      "Topical sulfacetamide ointment and warm compresses",
+      "Corneal scrapings and fortified topical antibiotics",
+      "Acetazolamide and topical pressure-lowering eye drops"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph shows conjunctival injection with a larger, mid-dilated right pupil and a hazy right cornea from corneal edema, indicating acute angle-closure glaucoma requiring immediate acetazolamide and topical intraocular pressure-lowering drops.**\n\n**A. Topical glucocorticoids and pharmacologic pupil dilation.** Topical glucocorticoids with pharmacologic pupil dilation treat anterior uveitis, which typically causes a constricted pupil, whereas dilating a mid-dilated pupil worsens pupillary block in acute angle closure.\n**B. Topical sulfacetamide ointment and warm compresses.** Empirical topical sulfacetamide treats mild infectious conjunctivitis, which causes minimal pain and little visual loss without corneal cloudiness or a mid-dilated pupil.\n**C. Corneal scrapings and fortified topical antibiotics.** Corneal scrapings and fortified topical antibiotics treat bacterial ulcerative keratitis, which produces a focal stromal infiltrate or hypopyon rather than diffuse corneal cloudiness with a fixed mid-dilated pupil.\n**D. Acetazolamide and topical pressure-lowering eye drops.** Acute angle-closure glaucoma from abrupt intraocular pressure elevation requires immediate oral or intravenous acetazolamide with topical beta blockers, adrenergic agonists, prostaglandin analogues, and pilocarpine to induce miosis, followed by laser peripheral iridotomy if medical therapy fails.\n\nTrap: Topical glucocorticoids and pharmacologic pupil dilation are tempting for a painful red eye with blurred vision, yet the hazy right cornea and larger mid-dilated right pupil identify acute angle-closure glaucoma where dilation aggravates aqueous outflow obstruction.\n\nReference · Harrison 22e, ch. 34, pp. 224–225.",
+    "ref": "Harrison 22e, ch. 34, pp. 224–225",
+    "images": [
+      "data/mcq/images/c93551fe585c2359fe12.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Acute angle closure glaucoma.JPG · James Heilman, MD (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Acute_angle_closure_glaucoma.JPG",
+    "topic": 37,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch34",
+    "chapterTitle": "Harrison 22e ch. 34 – Disorders of the Eye",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 34, pp. 224–225",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:25:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Topical glucocorticoids and pharmacologic pupil dilation.** Topical glucocorticoids with pharmacologic pupil dilation treat anterior uveitis, which typically causes a constricted pupil, whereas dilating a mid-dilated pupil worsens pupillary block in acute angle closure."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topical sulfacetamide ointment and warm compresses.** Empirical topical sulfacetamide treats mild infectious conjunctivitis, which causes minimal pain and little visual loss without corneal cloudiness or a mid-dilated pupil."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Corneal scrapings and fortified topical antibiotics.** Corneal scrapings and fortified topical antibiotics treat bacterial ulcerative keratitis, which produces a focal stromal infiltrate or hypopyon rather than diffuse corneal cloudiness with a fixed mid-dilated pupil."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acetazolamide and topical pressure-lowering eye drops.** Acute angle-closure glaucoma from abrupt intraocular pressure elevation requires immediate oral or intravenous acetazolamide with topical beta blockers, adrenergic agonists, prostaglandin analogues, and pilocarpine to induce miosis, followed by laser peripheral iridotomy if medical therapy fails."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows conjunctival injection with a larger, mid-dilated right pupil and a hazy right cornea from corneal edema, indicating acute angle-closure glaucoma requiring immediate acetazolamide and topical intraocular pressure-lowering drops.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Topical glucocorticoids and pharmacologic pupil dilation are tempting for a painful red eye with blurred vision, yet the hazy right cornea and larger mid-dilated right pupil identify acute angle-closure glaucoma where dilation aggravates aqueous outflow obstruction.\n\nReference · Harrison 22e, ch. 34, pp. 224–225."
+      }
+    ],
+    "he": {
+      "q": "בת 76 פונה עקב כאב בעין ימין, אודם וטשטוש ראייה מזה יממה. ללא חום, פריחה בפנים או כפל ראייה. מצורף צילום של עיניה. מה הטיפול המיידי המתאים ביותר?",
+      "o": [
+        "סטרואידים מקומיים והרחבת אישון תרופתית",
+        "משחת Sulfacetamide מקומית וקומפרסים חמימים",
+        "גירוד קרנית וטיפות אנטיביוטיקה מועשרות",
+        "Acetazolamide וטיפות מקומיות להורדת לחץ תוך-עיני"
+      ]
+    }
+  },
+  {
+    "id": "mcq-866eb6941b7e6269adb5ea58",
+    "sourceIndex": 45839,
+    "kind": "practice",
+    "q": "A 75-year-old man presents for evaluation of an asymptomatic solitary skin lesion present for several months. A close-up photograph of the lesion is shown. What is the most appropriate next step?",
+    "o": [
+      "Liquid nitrogen cryotherapy without biopsy",
+      "Skin biopsy for suspected carcinoma",
+      "High-potency topical glucocorticoid ointment",
+      "Reassurance without further diagnostic workup"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**The photograph shows a solitary pearly papule with a raised rolled translucent margin and central ulceration and hemorrhagic crusting typical of ulcerated basal cell carcinoma (BCC), which requires a diagnostic skin biopsy.**\n\n**A. Liquid nitrogen cryotherapy without biopsy.** Destructive cryotherapy without tissue confirmation is appropriate for isolated actinic keratoses, whereas a biopsy is mandatory to confirm the diagnosis and histologic subtype in lesions suspicious for keratinocyte carcinoma.\n**B. Skin biopsy for suspected carcinoma.** Nodular basal cell carcinoma commonly presents as a pearly translucent papule with rolled margins that ulcerates centrally, and skin biopsy is required to confirm the diagnosis and guide definitive treatment.\n**C. High-potency topical glucocorticoid ointment.** Topical glucocorticoids treat inflammatory dermatoses and delay biopsy and definitive management of an ulcerated pearly cutaneous carcinoma.\n**D. Reassurance without further diagnostic workup.** Reassurance without biopsy risks ongoing local tissue invasion and progressive ulceration from an untreated basal cell carcinoma.\n\nTrap: Liquid nitrogen cryotherapy without biopsy is tempting for a small solitary skin lesion on sun-damaged skin, yet central ulceration with a raised pearly rolled border signals basal cell carcinoma requiring diagnostic skin biopsy.\n\nReference · Hazzard 8e, ch. 93, pp. 1458, 1460.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1458, 1460",
+    "images": [
+      "data/mcq/images/2dca61bc4c0a5689359d.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Basal cell carcinoma, ulcerated.jpg · Kelly Nelson, National Cancer Institute (Public domain) · https://commons.wikimedia.org/wiki/File:Basal_cell_carcinoma,_ulcerated.jpg",
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1458, 1460",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Liquid nitrogen cryotherapy without biopsy.** Destructive cryotherapy without tissue confirmation is appropriate for isolated actinic keratoses, whereas a biopsy is mandatory to confirm the diagnosis and histologic subtype in lesions suspicious for keratinocyte carcinoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Skin biopsy for suspected carcinoma.** Nodular basal cell carcinoma commonly presents as a pearly translucent papule with rolled margins that ulcerates centrally, and skin biopsy is required to confirm the diagnosis and guide definitive treatment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". High-potency topical glucocorticoid ointment.** Topical glucocorticoids treat inflammatory dermatoses and delay biopsy and definitive management of an ulcerated pearly cutaneous carcinoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Reassurance without further diagnostic workup.** Reassurance without biopsy risks ongoing local tissue invasion and progressive ulceration from an untreated basal cell carcinoma."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows a solitary pearly papule with a raised rolled translucent margin and central ulceration and hemorrhagic crusting typical of ulcerated basal cell carcinoma (BCC), which requires a diagnostic skin biopsy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Liquid nitrogen cryotherapy without biopsy is tempting for a small solitary skin lesion on sun-damaged skin, yet central ulceration with a raised pearly rolled border signals basal cell carcinoma requiring diagnostic skin biopsy.\n\nReference · Hazzard 8e, ch. 93, pp. 1458, 1460."
+      }
+    ],
+    "he": {
+      "q": "בן 75 פונה להערכת נגע עורי בודד אסימפטומטי הקיים מזה מספר חודשים. מצורף צילום תקריב של הנגע. מה השלב הבא המתאים ביותר?",
+      "o": [
+        "טיפול בקריותרפיה בחנקן נוזלי ללא ביופסיה",
+        "ביופסיית עור בחשד לקרצינומה עורית",
+        "משחת סטרואידים מקומית בעוצמה גבוהה",
+        "הסבר מרגיע ללא בירור אבחנתי נוסף"
+      ]
+    }
+  },
+  {
+    "id": "mcq-0d8068fdc74c058fbd18d6e2",
+    "sourceIndex": 45840,
+    "kind": "practice",
+    "q": "An 81-year-old man presents for evaluation of a solitary lesion on his lower leg present for 4 months. A photograph of his leg is shown. Which diagnosis is most likely?",
+    "o": [
+      "Benign seborrheic keratosis",
+      "Superficial spreading melanoma",
+      "Cutaneous squamous cell carcinoma",
+      "Morpheaform basal cell carcinoma"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The photograph shows a solitary raised pink hyperkeratotic and crusted plaque on sun-damaged lower-leg skin, typical of cutaneous squamous cell carcinoma (SCC).**\n\n**A. Benign seborrheic keratosis.** Seborrheic keratoses appear as benign well-demarcated waxy brown stuck-on plaques rather than a raised pink scaly crusted papulonodule on photoaged leg skin.\n**B. Superficial spreading melanoma.** Superficial spreading melanoma typically presents as an asymmetric pigmented macule or patch with irregular borders and mottled dark colors rather than a nonpigmented raised pink keratotic plaque.\n**C. Cutaneous squamous cell carcinoma.** Cutaneous squamous cell carcinoma develops on chronically sun-exposed skin as a firm erythematous keratotic papule, plaque, or nodule that frequently develops surface scale or crusting and requires biopsy.\n**D. Morpheaform basal cell carcinoma.** Morpheaform basal cell carcinoma presents as a flat, pale, indurated scar-like plaque with indistinct borders rather than a discrete raised pink crusted keratotic lesion.\n\nTrap: Benign seborrheic keratosis is tempting on aging sun-damaged leg skin, yet the raised pink keratotic and crusted plaque represents cutaneous squamous cell carcinoma requiring biopsy and definitive excision.\n\nReference · Hazzard 8e, ch. 93, pp. 1458–1460.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1458–1460",
+    "images": [
+      "data/mcq/images/a23ea910dcbba5fa7a3d.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Squamous cell carcinoma (2).jpg · Kelly Nelson, National Cancer Institute (Public domain) · https://commons.wikimedia.org/wiki/File:Squamous_cell_carcinoma_(2).jpg",
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1458–1460",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Benign seborrheic keratosis.** Seborrheic keratoses appear as benign well-demarcated waxy brown stuck-on plaques rather than a raised pink scaly crusted papulonodule on photoaged leg skin."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Superficial spreading melanoma.** Superficial spreading melanoma typically presents as an asymmetric pigmented macule or patch with irregular borders and mottled dark colors rather than a nonpigmented raised pink keratotic plaque."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Cutaneous squamous cell carcinoma.** Cutaneous squamous cell carcinoma develops on chronically sun-exposed skin as a firm erythematous keratotic papule, plaque, or nodule that frequently develops surface scale or crusting and requires biopsy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Morpheaform basal cell carcinoma.** Morpheaform basal cell carcinoma presents as a flat, pale, indurated scar-like plaque with indistinct borders rather than a discrete raised pink crusted keratotic lesion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows a solitary raised pink hyperkeratotic and crusted plaque on sun-damaged lower-leg skin, typical of cutaneous squamous cell carcinoma (SCC).**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Benign seborrheic keratosis is tempting on aging sun-damaged leg skin, yet the raised pink keratotic and crusted plaque represents cutaneous squamous cell carcinoma requiring biopsy and definitive excision.\n\nReference · Hazzard 8e, ch. 93, pp. 1458–1460."
+      }
+    ],
+    "he": {
+      "q": "בן 81 פונה להערכת נגע בודד בשוק הקיים מזה 4 חודשים. מצורף צילום שוקו. מהי האבחנה הסבירה ביותר?",
+      "o": [
+        "קרטוזיס סבוראית שפירה",
+        "מלנומה מתפשטת שטחית (Superficial Spreading Melanoma)",
+        "קרצינומת תאי קשקש עורית (Cutaneous SCC)",
+        "קרצינומת תאי בסיס מורפאפורמית (Morpheaform BCC)"
+      ]
+    }
+  },
+  {
+    "id": "mcq-e625ef24e8194c8bafe3b5fa",
+    "sourceIndex": 45841,
+    "kind": "practice",
+    "q": "A 74-year-old man presents to clinic because multiple new skin lesions have appeared across his trunk over the past 2 months. A photograph of his back is shown. Which systemic evaluation is most appropriate based on this cutaneous finding?",
+    "o": [
+      "Evaluation for severe hypertriglyceridemia and diabetes",
+      "Evaluation for systemic small-vessel renal vasculitis",
+      "Evaluation for chronic hepatitis C infection",
+      "Evaluation for occult internal visceral malignancy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph shows numerous waxy brown stuck-on seborrheic keratoses across the back; their abrupt eruption over 2 months represents the sign of Leser-Trélat and alerts the clinician to evaluate for an occult internal malignancy.**\n\n**A. Evaluation for severe hypertriglyceridemia and diabetes.** Evaluation for hypertriglyceridemia and diabetes applies to eruptive xanthomas, which appear as small yellow-orange papules on extensor surfaces and buttocks rather than broad waxy brown stuck-on epidermal plaques.\n**B. Evaluation for systemic small-vessel renal vasculitis.** Evaluation for systemic small-vessel renal vasculitis applies to palpable purpura on the lower extremities rather than dry hyperpigmented stuck-on seborrheic keratoses across the back.\n**C. Evaluation for chronic hepatitis C infection.** Evaluation for chronic hepatitis C infection applies to porphyria cutanea tarda or lichen planus rather than abruptly erupting brown waxy seborrheic keratoses.\n**D. Evaluation for occult internal visceral malignancy.** Although individual seborrheic keratoses are benign epidermal lesions, the sudden appearance of multiple seborrheic keratoses constitutes the sign of Leser-Trélat and should prompt a search for an underlying internal malignancy.\n\nTrap: Evaluation for severe hypertriglyceridemia and diabetes is tempting for an abrupt eruption of multiple truncal papules in an older adult, yet well-demarcated waxy stuck-on seborrheic keratoses represent the sign of Leser-Trélat and warrant evaluation for internal malignancy.\n\nReference · Harrison 22e, ch. 61, pp. 397–399.",
+    "ref": "Harrison 22e, ch. 61, pp. 397–399",
+    "images": [
+      "data/mcq/images/af028f63600326f41c9d.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Seborrheic keratosis on human back.jpg · James Heilman, MD (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Seborrheic_keratosis_on_human_back.jpg",
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch61",
+    "chapterTitle": "Harrison 22e ch. 61 – Skin Manifestations of Internal Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 61, pp. 397–399",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Evaluation for severe hypertriglyceridemia and diabetes.** Evaluation for hypertriglyceridemia and diabetes applies to eruptive xanthomas, which appear as small yellow-orange papules on extensor surfaces and buttocks rather than broad waxy brown stuck-on epidermal plaques."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Evaluation for systemic small-vessel renal vasculitis.** Evaluation for systemic small-vessel renal vasculitis applies to palpable purpura on the lower extremities rather than dry hyperpigmented stuck-on seborrheic keratoses across the back."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Evaluation for chronic hepatitis C infection.** Evaluation for chronic hepatitis C infection applies to porphyria cutanea tarda or lichen planus rather than abruptly erupting brown waxy seborrheic keratoses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Evaluation for occult internal visceral malignancy.** Although individual seborrheic keratoses are benign epidermal lesions, the sudden appearance of multiple seborrheic keratoses constitutes the sign of Leser-Trélat and should prompt a search for an underlying internal malignancy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows numerous waxy brown stuck-on seborrheic keratoses across the back; their abrupt eruption over 2 months represents the sign of Leser-Trélat and alerts the clinician to evaluate for an occult internal malignancy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Evaluation for severe hypertriglyceridemia and diabetes is tempting for an abrupt eruption of multiple truncal papules in an older adult, yet well-demarcated waxy stuck-on seborrheic keratoses represent the sign of Leser-Trélat and warrant evaluation for internal malignancy.\n\nReference · Harrison 22e, ch. 61, pp. 397–399."
+      }
+    ],
+    "he": {
+      "q": "בן 74 פונה למרפאה משום שנגעי עור מרובים חדשים הופיעו בגוו במהלך החודשיים האחרונים. מצורף צילום גבו. איזה בירור סיסטמי מתאים ביותר לאור ממצא עורי זה?",
+      "o": [
+        "בירור להיפרטריגליצרידמיה קשה וסוכרת",
+        "בירור לווסקוליטיס סיסטמית וכלייתית של כלי דם קטנים",
+        "בירור לזיהום כרוני בהפטיטיס C",
+        "בירור לממאירות פנימית סמויה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-8f590ac96994596d2798384f",
+    "sourceIndex": 45842,
+    "kind": "practice",
+    "q": "A 74-year-old man who started oral allopurinol 2 weeks ago for gout presents to clinic with new skin changes on his back. A photograph of his back is shown. What is the most appropriate immediate management?",
+    "o": [
+      "Stop allopurinol and arrange burn-unit care",
+      "Stop allopurinol and prescribe oral antihistamines",
+      "Continue allopurinol and start oral colchicine",
+      "Continue allopurinol and start intravenous cefazolin"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph demonstrates extensive full-thickness epidermal necrosis with sheet-like sloughing and glistening denuded erythematous dermis across the back, diagnostic of allopurinol-induced toxic epidermal necrolysis (TEN) requiring immediate drug withdrawal and burn-unit supportive care.**\n\n**A. Stop allopurinol and arrange burn-unit care.** Allopurinol is among the drugs most commonly causing Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis; the best outcomes depend on early diagnosis, immediate discontinuation of the suspected drug, and meticulous supportive care in an intensive care or burn unit.\n**B. Stop allopurinol and prescribe oral antihistamines.** Oral antihistamines alone are appropriate for mild uncomplicated exanthematous or urticarial drug reactions, whereas widespread full-thickness epidermal sloughing requires inpatient intensive or burn-unit supportive care.\n**C. Continue allopurinol and start oral colchicine.** Oral colchicine treats an acute gout flare initiated during urate-lowering therapy, whereas continuing allopurinol during active toxic epidermal necrolysis worsens life-threatening epidermal detachment.\n**D. Continue allopurinol and start intravenous cefazolin.** Cellulitis causes localized warm dermal erythema without widespread sheet-like epidermal necrosis and sloughing, and continuing allopurinol while giving antibiotics fails to halt severe drug-induced necrolysis.\n\nTrap: Stopping allopurinol and prescribing oral antihistamines is tempting for a recent drug eruption seen in clinic, yet full-thickness sheet-like epidermal sloughing across the back confirms toxic epidermal necrolysis requiring immediate burn-unit supportive care.\n\nReference · Harrison 22e, ch. 63, pp. 424–425.",
+    "ref": "Harrison 22e, ch. 63, pp. 424–425",
+    "images": [
+      "data/mcq/images/1db4fd9e6f64385314ba.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:TENS patient on day 10.jpg · Jay2Base (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:TENS_patient_on_day_10.jpg",
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch63",
+    "chapterTitle": "Harrison 22e ch. 63 – Cutaneous Drug Reactions",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 63, pp. 424–425",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Stop allopurinol and arrange burn-unit care.** Allopurinol is among the drugs most commonly causing Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis; the best outcomes depend on early diagnosis, immediate discontinuation of the suspected drug, and meticulous supportive care in an intensive care or burn unit."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Stop allopurinol and prescribe oral antihistamines.** Oral antihistamines alone are appropriate for mild uncomplicated exanthematous or urticarial drug reactions, whereas widespread full-thickness epidermal sloughing requires inpatient intensive or burn-unit supportive care."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Continue allopurinol and start oral colchicine.** Oral colchicine treats an acute gout flare initiated during urate-lowering therapy, whereas continuing allopurinol during active toxic epidermal necrolysis worsens life-threatening epidermal detachment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue allopurinol and start intravenous cefazolin.** Cellulitis causes localized warm dermal erythema without widespread sheet-like epidermal necrosis and sloughing, and continuing allopurinol while giving antibiotics fails to halt severe drug-induced necrolysis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph demonstrates extensive full-thickness epidermal necrosis with sheet-like sloughing and glistening denuded erythematous dermis across the back, diagnostic of allopurinol-induced toxic epidermal necrolysis (TEN) requiring immediate drug withdrawal and burn-unit supportive care.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Stopping allopurinol and prescribing oral antihistamines is tempting for a recent drug eruption seen in clinic, yet full-thickness sheet-like epidermal sloughing across the back confirms toxic epidermal necrolysis requiring immediate burn-unit supportive care.\n\nReference · Harrison 22e, ch. 63, pp. 424–425."
+      }
+    ],
+    "he": {
+      "q": "בן 74 שהחל טיפול פומי ב-Allopurinol לפני שבועיים בשל גאוט פונה למרפאה עקב שינויים עוריים חדשים בגבו. מצורף צילום גבו. מה הטיפול המיידי המתאים ביותר?",
+      "o": [
+        "הפסקת Allopurinol וטיפול תומך ביחידת כוויות",
+        "הפסקת Allopurinol ומתן אנטיהיסטמינים פומיים",
+        "המשך Allopurinol והתחלת Colchicine פומי",
+        "המשך Allopurinol והתחלת Cefazolin תוך ורידי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-ab1da6ec4c824476c4b955d5",
+    "sourceIndex": 45843,
+    "kind": "practice",
+    "q": "A 77-year-old woman presents to clinic with a 5-day history of a new skin eruption on her lower legs. A photograph of her lower leg is shown. What is the most appropriate next step?",
+    "o": [
+      "Topical high-potency glucocorticoid and emollients",
+      "Evaluation for systemic and renal involvement",
+      "Oral cephalexin for bacterial skin infection",
+      "Graduated compression stockings and leg elevation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph demonstrates numerous coalescing violaceous palpable purpuric papules and plaques on the lower leg characteristic of cutaneous small-vessel vasculitis (CSVV), necessitating clinical evaluation for systemic organ involvement including the kidneys.**\n\n**A. Topical high-potency glucocorticoid and emollients.** Topical glucocorticoids and emollients treat eczematous dermatoses rather than widespread palpable violaceous purpura, which signals cutaneous small-vessel vasculitis requiring systemic organ assessment.\n**B. Evaluation for systemic and renal involvement.** Cutaneous small-vessel vasculitis presents with purpuric papules and macules on the lower extremities, is commonly triggered by medications or infections, and may involve the kidneys, joints, gastrointestinal tract, and lungs, necessitating a thorough evaluation for systemic involvement.\n**C. Oral cephalexin for bacterial skin infection.** Bacterial cellulitis is typically unilateral with warm diffuse erythema rather than symmetric lower-leg palpable violaceous purpuric papules and plaques.\n**D. Graduated compression stockings and leg elevation.** Graduated compression stockings treat chronic venous stasis dermatitis, which presents with brawny edema, scaling, and hemosiderin pigmentation rather than acute widespread palpable purpuric papules.\n\nTrap: Graduated compression stockings and leg elevation are tempting for a bilateral lower-leg eruption in an older woman, yet dense palpable violaceous purpura indicates cutaneous small-vessel vasculitis requiring evaluation for renal and systemic involvement.\n\nReference · Harrison 22e, ch. 63, p. 426.",
+    "ref": "Harrison 22e, ch. 63, p. 426",
+    "images": [
+      "data/mcq/images/4368a1dce8438f7a604c.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Vasculitis on legs.jpg · Diasbuenasio (CC0) · https://commons.wikimedia.org/wiki/File:Vasculitis_on_legs.jpg",
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch63",
+    "chapterTitle": "Harrison 22e ch. 63 – Cutaneous Drug Reactions",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 63, p. 426",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Topical high-potency glucocorticoid and emollients.** Topical glucocorticoids and emollients treat eczematous dermatoses rather than widespread palpable violaceous purpura, which signals cutaneous small-vessel vasculitis requiring systemic organ assessment."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Evaluation for systemic and renal involvement.** Cutaneous small-vessel vasculitis presents with purpuric papules and macules on the lower extremities, is commonly triggered by medications or infections, and may involve the kidneys, joints, gastrointestinal tract, and lungs, necessitating a thorough evaluation for systemic involvement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Oral cephalexin for bacterial skin infection.** Bacterial cellulitis is typically unilateral with warm diffuse erythema rather than symmetric lower-leg palpable violaceous purpuric papules and plaques."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Graduated compression stockings and leg elevation.** Graduated compression stockings treat chronic venous stasis dermatitis, which presents with brawny edema, scaling, and hemosiderin pigmentation rather than acute widespread palpable purpuric papules."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph demonstrates numerous coalescing violaceous palpable purpuric papules and plaques on the lower leg characteristic of cutaneous small-vessel vasculitis (CSVV), necessitating clinical evaluation for systemic organ involvement including the kidneys.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Graduated compression stockings and leg elevation are tempting for a bilateral lower-leg eruption in an older woman, yet dense palpable violaceous purpura indicates cutaneous small-vessel vasculitis requiring evaluation for renal and systemic involvement.\n\nReference · Harrison 22e, ch. 63, p. 426."
+      }
+    ],
+    "he": {
+      "q": "בת 77 פונה למרפאה עקב פריחה עורית חדשה בשוקיים הנמשכת 5 ימים. מצורף צילום שוקה. מה השלב הבא המתאים ביותר?",
+      "o": [
+        "סטרואידים מקומיים בעוצמה גבוהה וחומרי לחות",
+        "הערכה למעורבות סיסטמית וכלייתית",
+        "טיפול פומי ב-Cephalexin לזיהום עור חיידקי",
+        "גרבי לחץ מדורגים והרמת רגליים"
+      ]
+    }
+  },
+  {
+    "id": "mcq-5328e0900608490555ea8562",
+    "sourceIndex": 45845,
+    "kind": "practice",
+    "q": "An 80-year-old woman with osteoarthritis and hypertension presents with 2 weeks of progressive skin changes around her lower legs. Vital signs are normal and pedal pulses are palpable. A photograph of her lower legs is shown. Which diagnosis is most likely?",
+    "o": [
+      "Acute bacterial lower-extremity cellulitis",
+      "Cutaneous small-vessel leukocytoclastic vasculitis",
+      "Plaque psoriasis of the lower leg",
+      "Chronic venous stasis dermatitis"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph demonstrates symmetric bilateral hyperpigmented violaceous-erythematous plaques with scaling and superficial crusting along the distal lower legs, characteristic of chronic venous stasis dermatitis.**\n\n**A. Acute bacterial lower-extremity cellulitis.** Although acutely inflamed stasis dermatitis with crusting and exudate can mimic cellulitis, symmetric bilateral distal lower-leg involvement with scaling and hyperpigmentation in an afebrile patient favors stasis dermatitis over unilateral bacterial cellulitis.\n**B. Cutaneous small-vessel leukocytoclastic vasculitis.** Cutaneous small-vessel vasculitis presents with discrete palpable purpuric papules and macules rather than confluent symmetric scaly hyperpigmented gaiter-area plaques.\n**C. Plaque psoriasis of the lower leg.** Plaque psoriasis produces sharply demarcated rounded plaques with thick silvery micaceous scale over elbows, knees, and scalp rather than confluent hyperpigmented gaiter-area erythema and crusting.\n**D. Chronic venous stasis dermatitis.** Stasis dermatitis arises secondary to venous incompetence and chronic edema, typically involving the distal lower legs and ankles with brawny erythema, hyperpigmentation, scaling, and superficial crusting.\n\nTrap: Acute bacterial lower-extremity cellulitis is tempting when the distal lower legs appear intensely erythematous and crusted, yet symmetric bilateral hyperpigmented scaly gaiter-area plaques in an afebrile patient identify chronic venous stasis dermatitis.\n\nReference · Harrison 22e, ch. 60, pp. 385–386.",
+    "ref": "Harrison 22e, ch. 60, pp. 385–386",
+    "images": [
+      "data/mcq/images/f85a98403f11cd50a2ed.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Stasis dermatitis (Gravitational eczema).jpg · Wikimedia Commons contributor (Public domain) · https://commons.wikimedia.org/wiki/File:Stasis_dermatitis_(Gravitational_eczema).jpg",
+    "topic": 74,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch60",
+    "chapterTitle": "Harrison 22e ch. 60 – Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 60, pp. 385–386",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute bacterial lower-extremity cellulitis.** Although acutely inflamed stasis dermatitis with crusting and exudate can mimic cellulitis, symmetric bilateral distal lower-leg involvement with scaling and hyperpigmentation in an afebrile patient favors stasis dermatitis over unilateral bacterial cellulitis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Cutaneous small-vessel leukocytoclastic vasculitis.** Cutaneous small-vessel vasculitis presents with discrete palpable purpuric papules and macules rather than confluent symmetric scaly hyperpigmented gaiter-area plaques."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Plaque psoriasis of the lower leg.** Plaque psoriasis produces sharply demarcated rounded plaques with thick silvery micaceous scale over elbows, knees, and scalp rather than confluent hyperpigmented gaiter-area erythema and crusting."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Chronic venous stasis dermatitis.** Stasis dermatitis arises secondary to venous incompetence and chronic edema, typically involving the distal lower legs and ankles with brawny erythema, hyperpigmentation, scaling, and superficial crusting."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph demonstrates symmetric bilateral hyperpigmented violaceous-erythematous plaques with scaling and superficial crusting along the distal lower legs, characteristic of chronic venous stasis dermatitis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Acute bacterial lower-extremity cellulitis is tempting when the distal lower legs appear intensely erythematous and crusted, yet symmetric bilateral hyperpigmented scaly gaiter-area plaques in an afebrile patient identify chronic venous stasis dermatitis.\n\nReference · Harrison 22e, ch. 60, pp. 385–386."
+      }
+    ],
+    "he": {
+      "q": "בת 80, ברקע אוסטאוארתריטיס ויתר לחץ דם, פונה עקב שינויים עוריים הולכים ומחמירים בשוקיים מזה שבועיים. סימנים חיוניים תקינים ודפקים בכף הרגל נימושים. מצורף צילום שוקיה. מהי האבחנה הסבירה ביותר?",
+      "o": [
+        "צלוליטיס חיידקית חדה בגפיים התחתונות",
+        "וסקוליטיס עורית לויקוציטוקלסטית של כלי דם קטנים",
+        "פסוריאזיס רובדית בשוק",
+        "דרמטיטיס סטזיס ורידית כרונית"
+      ]
+    }
+  },
+  {
+    "id": "mcq-25cfba86b1fbd62f8f075b99",
+    "sourceIndex": 45838,
+    "kind": "practice",
+    "q": "A 78-year-old man is evaluated during a routine clinic visit for multiple lesions on the dorsum of his right hand. A photograph of his hand is shown. What is the most appropriate management?",
+    "o": [
+      "Topical fluorouracil therapy without skin biopsy",
+      "Individual diagnostic biopsies of the lesions",
+      "Reassurance without treatment or clinical follow-up",
+      "Topical ketoconazole cream for fungal infection"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The photograph shows multiple rough, scaly hyperkeratotic plaques on chronically sun-damaged dorsal hand skin typical of actinic keratoses, which are diagnosed clinically without biopsy and treated across the affected field with topical fluorouracil.**\n\n**A. Topical fluorouracil therapy without skin biopsy.** Actinic keratoses are diagnosed clinically and do not require biopsy unless a lesion is thick, indurated, or refractory to therapy. Topical fluorouracil is used to treat large areas with multiple actinic keratoses where localized cryotherapy would be impractical.\n**B. Individual diagnostic biopsies of the lesions.** A skin biopsy should be obtained to rule out keratinocyte carcinoma if a lesion is thick or indurated, rather than performing biopsies of multiple superficial scaly actinic keratoses.\n**C. Reassurance without treatment or clinical follow-up.** Reassurance without treatment is inappropriate because actinic keratoses are premalignant lesions that can progress to invasive squamous cell carcinoma.\n**D. Topical ketoconazole cream for fungal infection.** Topical ketoconazole treats superficial fungal infections or seborrheic dermatitis rather than multiple rough sun-induced dysplastic keratinocyte plaques on photoaged dorsal hand skin.\n\nTrap: Individual diagnostic biopsies of the lesions are tempting when evaluating multiple scaly plaques on sun-damaged hand skin in an older man, yet nonindurated actinic keratoses are diagnosed clinically and treated across the affected field with topical fluorouracil.\n\nReference · Hazzard 8e, ch. 93, pp. 1457, 1460–1461.",
+    "ref": "Hazzard 8e, ch. 93, pp. 1457, 1460–1461",
+    "images": [
+      "data/mcq/images/e4b4f5be2c60a2293fcc.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:SolarAcanthosis.jpg · James Heilman, MD (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:SolarAcanthosis.jpg",
+    "topic": 26,
+    "law": false,
+    "chapter": "93",
+    "chapterTitle": "Skin Cancer",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 93, pp. 1457, 1460–1461",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T07:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Topical fluorouracil therapy without skin biopsy.** Actinic keratoses are diagnosed clinically and do not require biopsy unless a lesion is thick, indurated, or refractory to therapy. Topical fluorouracil is used to treat large areas with multiple actinic keratoses where localized cryotherapy would be impractical."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Individual diagnostic biopsies of the lesions.** A skin biopsy should be obtained to rule out keratinocyte carcinoma if a lesion is thick or indurated, rather than performing biopsies of multiple superficial scaly actinic keratoses."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Reassurance without treatment or clinical follow-up.** Reassurance without treatment is inappropriate because actinic keratoses are premalignant lesions that can progress to invasive squamous cell carcinoma."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Topical ketoconazole cream for fungal infection.** Topical ketoconazole treats superficial fungal infections or seborrheic dermatitis rather than multiple rough sun-induced dysplastic keratinocyte plaques on photoaged dorsal hand skin."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows multiple rough, scaly hyperkeratotic plaques on chronically sun-damaged dorsal hand skin typical of actinic keratoses, which are diagnosed clinically without biopsy and treated across the affected field with topical fluorouracil.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Individual diagnostic biopsies of the lesions are tempting when evaluating multiple scaly plaques on sun-damaged hand skin in an older man, yet nonindurated actinic keratoses are diagnosed clinically and treated across the affected field with topical fluorouracil.\n\nReference · Hazzard 8e, ch. 93, pp. 1457, 1460–1461."
+      }
+    ],
+    "he": {
+      "q": "בן 78 נבדק בביקור מרפאה שגרתי עקב נגעים מרובים בגב כף יד ימין. מצורף צילום כף ידו. מה הגישה הטיפולית המתאימה ביותר?",
+      "o": [
+        "טיפול מקומי ב-Fluorouracil ללא ביופסיית עור",
+        "ביופסיות עור אבחנתיות פרטניות של הנגעים",
+        "הסבר מרגיע ללא טיפול או מעקב קליני",
+        "קרם מקומי של Ketoconazole לזיהום פטרייתי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-b82eee21df07b55db7c36820",
+    "sourceIndex": 45844,
+    "kind": "practice",
+    "q": "A 78-year-old man presents to clinic for evaluation of a nonhealing wound near his right ankle present for 2 months. Pedal pulses are palpable and the ankle-brachial index is normal. A photograph of the wound is shown. What is the most appropriate management?",
+    "o": [
+      "Endovascular lower-extremity arterial revascularization",
+      "Intravenous antibiotics for purulent soft-tissue infection",
+      "Absorbent dressing with graduated compression therapy",
+      "Excisional biopsy for suspected squamous carcinoma"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph shows a large, shallow, irregular medial ankle venous leg ulcer with a red granulating and fibrinous base typical of chronic venous insufficiency, best managed with absorbent dressings, graduated compression therapy, and leg elevation.**\n\n**A. Endovascular lower-extremity arterial revascularization.** Arterial revascularization treats ischemic ulcers, which are typically deep, dry, and punched-out over distal toes or lateral pressure points rather than a shallow red granulating ulcer in the medial ankle gaiter zone.\n**B. Intravenous antibiotics for purulent soft-tissue infection.** Systemic antibiotics are not indicated for chronic venous ulcers unless there is clinical evidence of soft-tissue infection, as superficial bacterial colonization is universal and does not require intravenous therapy.\n**C. Absorbent dressing with graduated compression therapy.** Arterial insufficiency must be excluded before beginning chronic compression management, as confirmed in this patient by palpable pedal pulses and a normal ankle-brachial index. Graded compression therapy with stockings or multilayered bandages providing 30 to 40 mmHg over a low-adherent absorbent dressing, together with frequent leg elevation, is the standard of care for healing venous ulcers.\n**D. Excisional biopsy for suspected squamous carcinoma.** Biopsy is reserved for atypical refractory ulcers or lesions with rolled indurated margins suggesting malignancy rather than a classic shallow granulating gaiter-zone venous ulcer.\n\nTrap: Intravenous antibiotics for purulent soft-tissue infection are tempting for a large fibrinous ankle ulcer, yet a shallow irregular granulating venous ulcer in the medial gaiter zone calls for absorbent dressings and 30 to 40 mmHg graduated compression therapy.\n\nReference · Harrison 22e, ch. 293, pp. 2180–2181; ch. 60, p. 385.",
+    "ref": "Harrison 22e, ch. 293, pp. 2180–2181; ch. 60, p. 385",
+    "images": [
+      "data/mcq/images/12925f14b1c61116e833.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Venous Ulcer.jpg · Gusini1000 (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:Venous_Ulcer.jpg",
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch293",
+    "chapterTitle": "Harrison 22e ch. 293 – Chronic Venous Disease and Lymphedema",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 293, pp. 2180–2181; ch. 60, p. 385",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T07:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Endovascular lower-extremity arterial revascularization.** Arterial revascularization treats ischemic ulcers, which are typically deep, dry, and punched-out over distal toes or lateral pressure points rather than a shallow red granulating ulcer in the medial ankle gaiter zone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Intravenous antibiotics for purulent soft-tissue infection.** Systemic antibiotics are not indicated for chronic venous ulcers unless there is clinical evidence of soft-tissue infection, as superficial bacterial colonization is universal and does not require intravenous therapy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Absorbent dressing with graduated compression therapy.** Arterial insufficiency must be excluded before beginning chronic compression management, as confirmed in this patient by palpable pedal pulses and a normal ankle-brachial index. Graded compression therapy with stockings or multilayered bandages providing 30 to 40 mmHg over a low-adherent absorbent dressing, together with frequent leg elevation, is the standard of care for healing venous ulcers."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Excisional biopsy for suspected squamous carcinoma.** Biopsy is reserved for atypical refractory ulcers or lesions with rolled indurated margins suggesting malignancy rather than a classic shallow granulating gaiter-zone venous ulcer."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows a large, shallow, irregular medial ankle venous leg ulcer with a red granulating and fibrinous base typical of chronic venous insufficiency, best managed with absorbent dressings, graduated compression therapy, and leg elevation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Intravenous antibiotics for purulent soft-tissue infection are tempting for a large fibrinous ankle ulcer, yet a shallow irregular granulating venous ulcer in the medial gaiter zone calls for absorbent dressings and 30 to 40 mmHg graduated compression therapy.\n\nReference · Harrison 22e, ch. 293, pp. 2180–2181; ch. 60, p. 385."
+      }
+    ],
+    "he": {
+      "q": "בן 78 פונה למרפאה להערכת פצע שאינו מחלים סמוך לקרסול ימין מזה חודשיים. דפקים בכף הרגל נימושים ואינדקס קרסול-זרוע תקין. מצורף צילום הפצע. מה הגישה הטיפולית המתאימה ביותר?",
+      "o": [
+        "רה-וסקולריזציה עורקית אנדו-וסקולרית של הגפה התחתונה",
+        "טיפול אנטיביוטי תוך ורידי לזיהום מוגלתי ברקמה רכה",
+        "חבישה סופגת עם טיפול בחבישת לחץ מדורגת",
+        "ביופסיה אקסיזיונלית בחשד לקרצינומת תאי קשקש"
+      ]
+    }
+  },
+  {
+    "id": "mcq-5e6f604228ef0950f30de95a",
+    "sourceIndex": 45846,
+    "kind": "practice",
+    "q": "A 73-year-old man presents to clinic for routine evaluation. He reports gradual fatigue and mild dyspnea on exertion without fever or joint pain. A photograph of his hand is shown. What is the most appropriate next diagnostic step?",
+    "o": [
+      "Chest imaging for intrathoracic pulmonary disease",
+      "Serum ferritin and iron deficiency studies",
+      "Three blood culture sets and echocardiography",
+      "Serum urate and synovial crystal microscopy"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph demonstrates prominent bulbous enlargement of the distal phalanges with exaggerated nail convexity typical of digital clubbing, warranting chest imaging to evaluate for intrathoracic malignancy or chronic pulmonary disease.**\n\n**A. Chest imaging for intrathoracic pulmonary disease.** Secondary digital clubbing and hypertrophic osteoarthropathy are strongly associated with bronchogenic carcinoma, interstitial lung disease, and chronic suppurative intrathoracic infections, so chest imaging is the key initial step.\n**B. Serum ferritin and iron deficiency studies.** Iron deficiency produces concave spoon-shaped nails (koilonychia) and palmar crease pallor rather than convex bulbous distal phalangeal enlargement.\n**C. Three blood culture sets and echocardiography.** Blood cultures and echocardiography are prioritized when febrile illness is accompanied by splinter hemorrhages or Osler nodes rather than isolated afebrile chronic digital clubbing.\n**D. Serum urate and synovial crystal microscopy.** Serum urate and crystal microscopy evaluate asymmetric subcutaneous tophi or acute crystal synovitis rather than symmetric clubbing of all fingertips.\n\nTrap: Serum ferritin and iron deficiency studies are tempting in an older man with fatigue and mild exertional dyspnea, yet bulbous convex digital clubbing across all digits points to intrathoracic lung malignancy or chronic pulmonary disease requiring chest imaging.\n\nReference · Harrison 22e, ch. 386, pp. 2970–2971.",
+    "ref": "Harrison 22e, ch. 386, pp. 2970–2971",
+    "images": [
+      "data/mcq/images/2bb9949eb9a805b62ef6.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Clubbed fingers.JPG · Bobjgalindo (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:Clubbed_fingers.JPG",
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch386",
+    "chapterTitle": "Harrison 22e ch. 386 – Arthritis Associated with Systemic Disease, and Other Arthritides",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 386, pp. 2970–2971",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chest imaging for intrathoracic pulmonary disease.** Secondary digital clubbing and hypertrophic osteoarthropathy are strongly associated with bronchogenic carcinoma, interstitial lung disease, and chronic suppurative intrathoracic infections, so chest imaging is the key initial step."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serum ferritin and iron deficiency studies.** Iron deficiency produces concave spoon-shaped nails (koilonychia) and palmar crease pallor rather than convex bulbous distal phalangeal enlargement."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Three blood culture sets and echocardiography.** Blood cultures and echocardiography are prioritized when febrile illness is accompanied by splinter hemorrhages or Osler nodes rather than isolated afebrile chronic digital clubbing."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum urate and synovial crystal microscopy.** Serum urate and crystal microscopy evaluate asymmetric subcutaneous tophi or acute crystal synovitis rather than symmetric clubbing of all fingertips."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph demonstrates prominent bulbous enlargement of the distal phalanges with exaggerated nail convexity typical of digital clubbing, warranting chest imaging to evaluate for intrathoracic malignancy or chronic pulmonary disease.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum ferritin and iron deficiency studies are tempting in an older man with fatigue and mild exertional dyspnea, yet bulbous convex digital clubbing across all digits points to intrathoracic lung malignancy or chronic pulmonary disease requiring chest imaging.\n\nReference · Harrison 22e, ch. 386, pp. 2970–2971."
+      }
+    ],
+    "he": {
+      "q": "בן 73 פונה למרפאה להערכה שגרתית. מדווח על עייפות הדרגתית וקוצר נשימה קל במאמץ ללא חום או כאבי מפרקים. מצורף צילום כף ידו. מהו השלב האבחנתי הבא המתאים ביותר?",
+      "o": [
+        "הדמיית חזה לבירור מחלה ריאתית תוך-חזית",
+        "בדיקות Ferritin ובירור לחסר ברזל",
+        "שלושה סטים של תרביות דם ואקו לב",
+        "חומצה אורית בסרום ומיקרוסקופיית גבישים מנוזל מפרקי"
+      ]
+    }
+  },
+  {
+    "id": "mcq-13bee068968d774262133a12",
+    "sourceIndex": 45847,
+    "kind": "practice",
+    "q": "A 76-year-old man presents with 3 weeks of fatigue, night sweats, and unintentional weight loss. A photograph of his finger is shown. What is the most appropriate next diagnostic step?",
+    "o": [
+      "Chest computed tomography for occult malignancy",
+      "Blood culture sets and transthoracic echocardiography",
+      "Antinuclear antibodies and serum complement levels",
+      "Nail matrix biopsy for subungual melanoma"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph shows linear reddish-brown subungual splinter hemorrhages beneath the nail plate; alongside persistent night sweats, fatigue, and weight loss, this peripheral vascular sign prompts blood cultures and echocardiography for infective endocarditis.**\n\n**A. Chest computed tomography for occult malignancy.** Chest computed tomography evaluates occult bronchogenic carcinoma when digital clubbing is present, whereas subungual splinter hemorrhages with subacute constitutional symptoms and sweats raise immediate concern for infective endocarditis.\n**B. Blood culture sets and transthoracic echocardiography.** Subungual splinter hemorrhages are a classic peripheral manifestation of infective endocarditis; alongside constitutional symptoms and sweats, obtaining multiple blood culture sets and echocardiography is essential to establish the diagnosis.\n**C. Antinuclear antibodies and serum complement levels.** Antinuclear antibodies and complement levels evaluate systemic lupus erythematosus rather than first ruling out bloodstream infection in an older man with splinter hemorrhages and sweats.\n**D. Nail matrix biopsy for subungual melanoma.** Subungual melanoma produces a broad, dark longitudinal pigmented band extending from the proximal nail matrix rather than thin distal reddish-brown splinter hemorrhages.\n\nTrap: Chest computed tomography for occult malignancy is tempting in an older man with weight loss and night sweats, yet linear subungual splinter hemorrhages signal suspected infective endocarditis requiring blood cultures and echocardiography first.\n\nReference · Harrison 22e, ch. 133, pp. 1038–1040, 1042.",
+    "ref": "Harrison 22e, ch. 133, pp. 1038–1040, 1042",
+    "images": [
+      "data/mcq/images/da27d7e01cb34e03619e.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Splinter hemorrhage.jpg · Splarka (Public domain) · https://commons.wikimedia.org/wiki/File:Splinter_hemorrhage.jpg",
+    "topic": 27,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch133",
+    "chapterTitle": "Harrison 22e ch. 133 – Infective Endocarditis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 133, pp. 1038–1040, 1042",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Chest computed tomography for occult malignancy.** Chest computed tomography evaluates occult bronchogenic carcinoma when digital clubbing is present, whereas subungual splinter hemorrhages with subacute constitutional symptoms and sweats raise immediate concern for infective endocarditis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Blood culture sets and transthoracic echocardiography.** Subungual splinter hemorrhages are a classic peripheral manifestation of infective endocarditis; alongside constitutional symptoms and sweats, obtaining multiple blood culture sets and echocardiography is essential to establish the diagnosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Antinuclear antibodies and serum complement levels.** Antinuclear antibodies and complement levels evaluate systemic lupus erythematosus rather than first ruling out bloodstream infection in an older man with splinter hemorrhages and sweats."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Nail matrix biopsy for subungual melanoma.** Subungual melanoma produces a broad, dark longitudinal pigmented band extending from the proximal nail matrix rather than thin distal reddish-brown splinter hemorrhages."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows linear reddish-brown subungual splinter hemorrhages beneath the nail plate; alongside persistent night sweats, fatigue, and weight loss, this peripheral vascular sign prompts blood cultures and echocardiography for infective endocarditis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Chest computed tomography for occult malignancy is tempting in an older man with weight loss and night sweats, yet linear subungual splinter hemorrhages signal suspected infective endocarditis requiring blood cultures and echocardiography first.\n\nReference · Harrison 22e, ch. 133, pp. 1038–1040, 1042."
+      }
+    ],
+    "he": {
+      "q": "בן 76 פונה עקב עייפות, הזעות לילה וירידה לא מכוונת במשקל מזה 3 שבועות. מצורף צילום אצבעו. מהו השלב האבחנתי הבא המתאים ביותר?",
+      "o": [
+        "CT חזה לבירור ממאירות סמויה",
+        "סטים של תרביות דם ואקו לב טרנס-טורקלי",
+        "בדיקת ANA ורמות משלים בסרום",
+        "ביופסיית מטריקס הציפורן בחשד למלנומה תת-ציפורנית"
+      ]
+    }
+  },
+  {
+    "id": "mcq-1589da905675c1aeae592d33",
+    "sourceIndex": 45848,
+    "kind": "practice",
+    "q": "A 74-year-old man presents for evaluation of chronic hand joint changes and stiffness present for several years. A photograph of his hands is shown. What is the most appropriate long-term pharmacologic management?",
+    "o": [
+      "Weekly oral methotrexate with folic acid",
+      "Topical diclofenac sodium gel therapy",
+      "Urate-lowering therapy with flare prophylaxis",
+      "Daily low-dose oral prednisone maintenance"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**The photograph demonstrates multiple asymmetric, firm, nodular periarticular deposits distorting the digits typical of chronic tophaceous gout, an established indication for long-term urate-lowering therapy accompanied by anti-inflammatory flare prophylaxis.**\n\n**A. Weekly oral methotrexate with folic acid.** Methotrexate treats rheumatoid arthritis, which causes symmetric synovial swelling and ulnar drift rather than asymmetric chalky periarticular tophi.\n**B. Topical diclofenac sodium gel therapy.** Topical diclofenac relieves symptomatic osteoarthritis, whereas chronic tophaceous gout requires systemic urate-lowering therapy to mobilize and resolve urate crystal deposits.\n**C. Urate-lowering therapy with flare prophylaxis.** Presence of subcutaneous tophi is a definitive indication for lifelong urate-lowering therapy such as allopurinol titrated to reduce serum urate and dissolve tophi, paired with anti-inflammatory prophylaxis during initiation.\n**D. Daily low-dose oral prednisone maintenance.** Chronic oral prednisone does not lower serum urate or resolve tophi and carries substantial glucocorticoid toxicity in older adults.\n\nTrap: Weekly oral methotrexate with folic acid is tempting for chronic deforming polyarticular hand swelling, yet bulky asymmetric subcutaneous tophi across the digits indicate chronic tophaceous gout requiring urate-lowering therapy with flare prophylaxis.\n\nReference · Harrison 22e, ch. 384, pp. 2957–2960.",
+    "ref": "Harrison 22e, ch. 384, pp. 2957–2960",
+    "images": [
+      "data/mcq/images/87d03d6fa7fc9ac07ece.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Gout in hands.jpg · Dr. Harry Gouvas (Attribution) · https://commons.wikimedia.org/wiki/File:Gout_in_hands.jpg",
+    "topic": 77,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch384",
+    "chapterTitle": "Harrison 22e ch. 384 – Gout and Other Crystal-Associated Arthropathies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 384, pp. 2957–2960",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Weekly oral methotrexate with folic acid.** Methotrexate treats rheumatoid arthritis, which causes symmetric synovial swelling and ulnar drift rather than asymmetric chalky periarticular tophi."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Topical diclofenac sodium gel therapy.** Topical diclofenac relieves symptomatic osteoarthritis, whereas chronic tophaceous gout requires systemic urate-lowering therapy to mobilize and resolve urate crystal deposits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Urate-lowering therapy with flare prophylaxis.** Presence of subcutaneous tophi is a definitive indication for lifelong urate-lowering therapy such as allopurinol titrated to reduce serum urate and dissolve tophi, paired with anti-inflammatory prophylaxis during initiation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily low-dose oral prednisone maintenance.** Chronic oral prednisone does not lower serum urate or resolve tophi and carries substantial glucocorticoid toxicity in older adults."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph demonstrates multiple asymmetric, firm, nodular periarticular deposits distorting the digits typical of chronic tophaceous gout, an established indication for long-term urate-lowering therapy accompanied by anti-inflammatory flare prophylaxis.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Weekly oral methotrexate with folic acid is tempting for chronic deforming polyarticular hand swelling, yet bulky asymmetric subcutaneous tophi across the digits indicate chronic tophaceous gout requiring urate-lowering therapy with flare prophylaxis.\n\nReference · Harrison 22e, ch. 384, pp. 2957–2960."
+      }
+    ],
+    "he": {
+      "q": "בן 74 פונה להערכת שינויים כרוניים במפרקי כפות הידיים ונוקשות הקיימים מזה מספר שנים. מצורף צילום כפות ידיו. מהו הטיפול התרופתי ארוך הטווח המתאים ביותר?",
+      "o": [
+        "Methotrexate פומי שבועי בשילוב חומצה פולית",
+        "טיפול מקומי בג'ל Diclofenac",
+        "טיפול להורדת חומצה אורית עם מניעת התלקחויות",
+        "טיפול אחזקה יומי ב-Prednisone פומי במינון נמוך"
+      ]
+    }
+  },
+  {
+    "id": "mcq-1f53e6eb14734df353a79cd6",
+    "sourceIndex": 45849,
+    "kind": "practice",
+    "q": "A 76-year-old woman presents for initial geriatric care after moving to a new city. She reports years of hand stiffness and progressive loss of grip strength and takes only acetaminophen. A photograph of her hand is shown. What is the most appropriate next step?",
+    "o": [
+      "Topical diclofenac and thumb orthosis",
+      "Allopurinol with daily colchicine prophylaxis",
+      "Serum iron studies for hemochromatosis",
+      "Rheumatology referral for disease-modifying antirheumatic therapy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Hazzard",
+    "explanation": "**The photograph shows severe metacarpophalangeal subluxation with marked ulnar deviation of the fingers characteristic of chronic rheumatoid arthritis (RA), warranting anti-cyclic citrullinated peptide testing and rheumatology referral for disease-modifying antirheumatic therapy.**\n\n**A. Topical diclofenac and thumb orthosis.** Topical diclofenac and a thumb orthosis manage first carpometacarpal and interphalangeal osteoarthritis rather than severe metacarpophalangeal subluxation and ulnar drift.\n**B. Allopurinol with daily colchicine prophylaxis.** Allopurinol with colchicine treats chronic tophaceous gout, which produces asymmetric lumpy subcutaneous tophi rather than uniform ulnar deviation at the metacarpophalangeal joints.\n**C. Serum iron studies for hemochromatosis.** Hemochromatosis causes degenerative arthropathy predominantly of the second and third metacarpophalangeal joints rather than advanced diffuse ulnar drift and palmar subluxation of all digits.\n**D. Rheumatology referral for disease-modifying antirheumatic therapy.** Anti-cyclic citrullinated peptide antibodies have high specificity for rheumatoid arthritis and do not increase with normal aging, and established deforming rheumatoid arthritis warrants rheumatology evaluation for disease-modifying therapy.\n\nTrap: Topical diclofenac and a thumb orthosis are tempting for chronic hand stiffness in an older woman, yet pronounced metacarpophalangeal subluxation and ulnar deviation identify chronic rheumatoid arthritis requiring serologic confirmation and disease-modifying therapy.\n\nReference · Hazzard 8e, ch. 101, pp. 1608–1610, 1612–1613.",
+    "ref": "Hazzard 8e, ch. 101, pp. 1608–1610, 1612–1613",
+    "images": [
+      "data/mcq/images/b8872756c42fc813583e.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Rheumatoid Arthritis.JPG · James Heilman, MD (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Rheumatoid_Arthritis.JPG",
+    "topic": 54,
+    "law": false,
+    "chapter": "101",
+    "chapterTitle": "Rheumatoid Arthritis and Other Autoimmune Diseases",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 101, pp. 1608–1610, 1612–1613",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Topical diclofenac and thumb orthosis.** Topical diclofenac and a thumb orthosis manage first carpometacarpal and interphalangeal osteoarthritis rather than severe metacarpophalangeal subluxation and ulnar drift."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Allopurinol with daily colchicine prophylaxis.** Allopurinol with colchicine treats chronic tophaceous gout, which produces asymmetric lumpy subcutaneous tophi rather than uniform ulnar deviation at the metacarpophalangeal joints."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum iron studies for hemochromatosis.** Hemochromatosis causes degenerative arthropathy predominantly of the second and third metacarpophalangeal joints rather than advanced diffuse ulnar drift and palmar subluxation of all digits."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Rheumatology referral for disease-modifying antirheumatic therapy.** Anti-cyclic citrullinated peptide antibodies have high specificity for rheumatoid arthritis and do not increase with normal aging, and established deforming rheumatoid arthritis warrants rheumatology evaluation for disease-modifying therapy."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph shows severe metacarpophalangeal subluxation with marked ulnar deviation of the fingers characteristic of chronic rheumatoid arthritis (RA), warranting anti-cyclic citrullinated peptide testing and rheumatology referral for disease-modifying antirheumatic therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Topical diclofenac and a thumb orthosis are tempting for chronic hand stiffness in an older woman, yet pronounced metacarpophalangeal subluxation and ulnar deviation identify chronic rheumatoid arthritis requiring serologic confirmation and disease-modifying therapy.\n\nReference · Hazzard 8e, ch. 101, pp. 1608–1610, 1612–1613."
+      }
+    ],
+    "he": {
+      "q": "בת 76 פונה להערכה גריאטרית ראשונית לאחר מעבר דירה. מדווחת על נוקשות בכפות הידיים וירידה מתקדמת בכוח האחיזה מזה שנים, ונוטלת Paracetamol בלבד. מצורף צילום כף ידה. מה השלב הבא המתאים ביותר?",
+      "o": [
+        "Diclofenac מקומי וסד לאגודל",
+        "Allopurinol עם טיפול מונע יומי ב-Colchicine",
+        "בדיקות משק ברזל בחשד להמוכרומטוזיס",
+        "הפניה לראומטולוג לטיפול תרופתי משנה מהלך מחלה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-62ae06de1c449ded9bcc6fc1",
+    "sourceIndex": 45850,
+    "kind": "practice",
+    "q": "A 79-year-old woman presents for evaluation of chronic finger pain and stiffness affecting both hands. A photograph of her hands is shown. What is the most appropriate initial management?",
+    "o": [
+      "Topical nonsteroidal anti-inflammatory gel therapy",
+      "Serologic rheumatoid testing and rheumatology referral",
+      "Serum urate and crystal arthrocentesis",
+      "Antinuclear antibodies and complement testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Hazzard",
+    "explanation": "**The photograph demonstrates prominent bony enlargements of the distal interphalangeal (Heberden nodes) and proximal interphalangeal (Bouchard nodes) joints typical of hand osteoarthritis (OA), for which topical nonsteroidal anti-inflammatory drugs (NSAIDs) are recommended first-line pharmacologic therapy.**\n\n**A. Topical nonsteroidal anti-inflammatory gel therapy.** Topical nonsteroidal anti-inflammatory drugs such as diclofenac sodium gel are recommended as first-line pharmacologic therapy for symptomatic hand osteoarthritis before oral agents because of effective pain relief and a favorable systemic safety profile.\n**B. Serologic rheumatoid testing and rheumatology referral.** Immunologic testing such as rheumatoid factor and anti-cyclic citrullinated peptide antibodies should not be ordered routinely for typical nodal osteoarthritis unless signs suggest inflammatory rheumatoid arthritis.\n**C. Serum urate and crystal arthrocentesis.** Serum urate and arthrocentesis are reserved for suspected crystal arthritis rather than classic bilateral symmetric Heberden and Bouchard nodes of hand osteoarthritis.\n**D. Antinuclear antibodies and complement testing.** Antinuclear antibodies and complement testing evaluate systemic autoimmune disease rather than primary nodal hand osteoarthritis diagnosed clinically.\n\nTrap: Serologic rheumatoid testing and rheumatology referral are tempting when multiple finger joints appear visibly deformed, yet firm bony Heberden and Bouchard nodes at the distal and proximal interphalangeal joints identify hand osteoarthritis managed first with topical nonsteroidal anti-inflammatory gel.\n\nReference · Hazzard 8e, ch. 52, pp. 782, 785, 787.",
+    "ref": "Hazzard 8e, ch. 52, pp. 782, 785, 787",
+    "images": [
+      "data/mcq/images/4a47452a83612af7b3e6.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Heberden-Arthrose.JPG · Drahreg01 (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Heberden-Arthrose.JPG",
+    "topic": 16,
+    "law": false,
+    "chapter": "52",
+    "chapterTitle": "Osteoarthritis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 52, pp. 782, 785, 787",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Topical nonsteroidal anti-inflammatory gel therapy.** Topical nonsteroidal anti-inflammatory drugs such as diclofenac sodium gel are recommended as first-line pharmacologic therapy for symptomatic hand osteoarthritis before oral agents because of effective pain relief and a favorable systemic safety profile."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Serologic rheumatoid testing and rheumatology referral.** Immunologic testing such as rheumatoid factor and anti-cyclic citrullinated peptide antibodies should not be ordered routinely for typical nodal osteoarthritis unless signs suggest inflammatory rheumatoid arthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum urate and crystal arthrocentesis.** Serum urate and arthrocentesis are reserved for suspected crystal arthritis rather than classic bilateral symmetric Heberden and Bouchard nodes of hand osteoarthritis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Antinuclear antibodies and complement testing.** Antinuclear antibodies and complement testing evaluate systemic autoimmune disease rather than primary nodal hand osteoarthritis diagnosed clinically."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The photograph demonstrates prominent bony enlargements of the distal interphalangeal (Heberden nodes) and proximal interphalangeal (Bouchard nodes) joints typical of hand osteoarthritis (OA), for which topical nonsteroidal anti-inflammatory drugs (NSAIDs) are recommended first-line pharmacologic therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serologic rheumatoid testing and rheumatology referral are tempting when multiple finger joints appear visibly deformed, yet firm bony Heberden and Bouchard nodes at the distal and proximal interphalangeal joints identify hand osteoarthritis managed first with topical nonsteroidal anti-inflammatory gel.\n\nReference · Hazzard 8e, ch. 52, pp. 782, 785, 787."
+      }
+    ],
+    "he": {
+      "q": "בת 79 פונה להערכת כאב כרוני ונוקשות באצבעות שתי כפות הידיים. מצורף צילום כפות ידיה. מהי הגישה הטיפולית הראשונית המתאימה ביותר?",
+      "o": [
+        "טיפול מקומי בג'ל NSAID",
+        "בדיקות סרולוגיות ראומטיות והפניה לראומטולוג",
+        "חומצה אורית בסרום וניקור מפרק לבדיקת גבישים",
+        "בדיקת ANA ורמות משלים בסרום"
+      ]
+    }
+  },
+  {
+    "id": "mcq-ce597124e1b20e3f05364c49",
+    "sourceIndex": 45851,
+    "kind": "practice",
+    "q": "A 74-year-old woman presents with acute right wrist pain and swelling. Her wrist radiograph is shown. Which medical evaluation is most strongly indicated by this imaging finding?",
+    "o": [
+      "Serum calcium and parathyroid hormone for chondrocalcinosis",
+      "Dual-energy x-ray absorptiometry for underlying osteoporosis",
+      "Serum protein electrophoresis for plasma cell myeloma",
+      "Serum urate and crystal arthrocentesis for gout"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**The wrist radiograph shows a displaced, dorsally angulated distal radius (Colles) fracture without lytic bone destruction; as a classic fragility fracture in an older woman, it strongly indicates dual-energy x-ray absorptiometry (DXA) and osteoporosis evaluation.**\n\n**A. Serum calcium and parathyroid hormone for chondrocalcinosis.** Calcium pyrophosphate deposition disease produces linear cartilage calcification (chondrocalcinosis) in the triangular fibrocartilage of the wrist rather than a displaced distal radial metaphyseal fracture.\n**B. Dual-energy x-ray absorptiometry for underlying osteoporosis.** Distal forearm (Colles) fractures are classic fragility fractures whose incidence rises markedly after menopause; sustaining one warrants osteoporosis evaluation including dual-energy x-ray absorptiometry and secondary fracture prevention.\n**C. Serum protein electrophoresis for plasma cell myeloma.** Multiple myeloma produces sharply marginated punched-out osteolytic lesions causing pathologic fractures rather than an isolated Colles distal radius fragility fracture with intact surrounding cortex.\n**D. Serum urate and crystal arthrocentesis for gout.** Chronic gout produces asymmetric soft-tissue tophi and punched-out periarticular erosions with overhanging edges rather than an acute displaced Colles fracture of the distal radius.\n\nTrap: Serum calcium and parathyroid hormone for chondrocalcinosis are tempting for acute unilateral wrist swelling in an older woman, yet the radiograph demonstrates a displaced Colles distal radius fragility fracture warranting osteoporosis evaluation.\n\nReference · Harrison 22e, ch. 423, pp. 3297–3300.",
+    "ref": "Harrison 22e, ch. 423, pp. 3297–3300",
+    "images": [
+      "data/mcq/images/3732706082a9d7ac3bc6.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Colles fracture.JPG · Ashish j29 (CC BY 3.0) · https://commons.wikimedia.org/wiki/File:Colles_fracture.JPG",
+    "topic": 15,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch423",
+    "chapterTitle": "Harrison 22e ch. 423 – Osteoporosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 423, pp. 3297–3300",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Serum calcium and parathyroid hormone for chondrocalcinosis.** Calcium pyrophosphate deposition disease produces linear cartilage calcification (chondrocalcinosis) in the triangular fibrocartilage of the wrist rather than a displaced distal radial metaphyseal fracture."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Dual-energy x-ray absorptiometry for underlying osteoporosis.** Distal forearm (Colles) fractures are classic fragility fractures whose incidence rises markedly after menopause; sustaining one warrants osteoporosis evaluation including dual-energy x-ray absorptiometry and secondary fracture prevention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum protein electrophoresis for plasma cell myeloma.** Multiple myeloma produces sharply marginated punched-out osteolytic lesions causing pathologic fractures rather than an isolated Colles distal radius fragility fracture with intact surrounding cortex."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum urate and crystal arthrocentesis for gout.** Chronic gout produces asymmetric soft-tissue tophi and punched-out periarticular erosions with overhanging edges rather than an acute displaced Colles fracture of the distal radius."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The wrist radiograph shows a displaced, dorsally angulated distal radius (Colles) fracture without lytic bone destruction; as a classic fragility fracture in an older woman, it strongly indicates dual-energy x-ray absorptiometry (DXA) and osteoporosis evaluation.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Serum calcium and parathyroid hormone for chondrocalcinosis are tempting for acute unilateral wrist swelling in an older woman, yet the radiograph demonstrates a displaced Colles distal radius fragility fracture warranting osteoporosis evaluation.\n\nReference · Harrison 22e, ch. 423, pp. 3297–3300."
+      }
+    ],
+    "he": {
+      "q": "בת 74 פונה עקב כאב חד ונפיחות בשורש כף יד ימין. מצורף צילום רנטגן של שורש כף היד. איזה בירור רפואי מותווה ביותר לאור ממצא ההדמיה?",
+      "o": [
+        "סידן והורמון פאראתירואיד בסרום בחשד לכונדרוקלצינוזיס",
+        "בדיקת צפיפות עצם (DXA) להערכת אוסטאופורוזיס",
+        "אלקטרופורזה של חלבוני הסרום בחשד למיאלומה נפוצה",
+        "חומצה אורית בסרום וניקור מפרק בחשד לגאוט"
+      ]
+    }
+  },
+  {
+    "id": "mcq-40e7722f21580588c14c15d0",
+    "sourceIndex": 45852,
+    "kind": "practice",
+    "q": "A 77-year-old woman with a prior left hip hemiarthroplasty presents with 6 months of progressive dull right pelvic and hip pain. Her anteroposterior pelvic radiograph is shown. What is the most appropriate next management step?",
+    "o": [
+      "Physical therapy and right hip arthroplasty",
+      "Computed tomography and biopsy for metastases",
+      "Intravenous zoledronic acid after baseline laboratories",
+      "Daily subcutaneous teriparatide for insufficiency fracture"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Hazzard",
+    "explanation": "**The pelvic radiograph shows classic unilateral Paget disease of the right hemipelvis with cortical thickening along the pelvic brim, coarsened trabeculae, and bony expansion; symptomatic active Paget disease is treated first-line with intravenous zoledronic acid.**\n\n**A. Physical therapy and right hip arthroplasty.** Joint arthroplasty does not suppress active osteoclast-mediated bone remodeling in symptomatic pelvic Paget disease, which should be treated medically with a potent bisphosphonate before any surgical intervention.\n**B. Computed tomography and biopsy for metastases.** Unlike focal irregular osteoblastic metastases requiring biopsy, diffuse enlargement and coarsened trabecular architecture respecting the anatomic boundaries of the right hemipelvis with pelvic brim thickening are diagnostic of Paget disease.\n**C. Intravenous zoledronic acid after baseline laboratories.** Intravenous zoledronic acid administered as a single 5 mg infusion after confirming adequate renal function and calcium and vitamin D status is the treatment of choice for symptomatic Paget disease of bone.\n**D. Daily subcutaneous teriparatide for insufficiency fracture.** Teriparatide stimulates bone turnover and is contraindicated in Paget disease of bone because of concern for osteosarcoma risk.\n\nTrap: Physical therapy and right hip arthroplasty are tempting in a woman with a prior contralateral hip arthroplasty, yet marked cortical thickening of the right pelvic brim, coarsened trabeculae, and bony expansion identify Paget disease treated with intravenous zoledronic acid.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1542; Harrison 22e, ch. 424, pp. 3313–3314.",
+    "ref": "Hazzard 8e, ch. 97, pp. 1526, 1542; Harrison 22e, ch. 424, pp. 3313–3314",
+    "images": [
+      "data/mcq/images/c38d3fe7c8e7c01daf8d.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Morbus Paget des Beckens rechts 77W - CR ap - 001.jpg · Hellerhoff (CC BY-SA 4.0) · https://commons.wikimedia.org/wiki/File:Morbus_Paget_des_Beckens_rechts_77W_-_CR_ap_-_001.jpg",
+    "topic": 71,
+    "law": false,
+    "chapter": "97",
+    "chapterTitle": "Aging of the Endocrine System and Non-Thyroid Endocrine Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 97, pp. 1526, 1542; Harrison 22e, ch. 424, pp. 3313–3314",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Physical therapy and right hip arthroplasty.** Joint arthroplasty does not suppress active osteoclast-mediated bone remodeling in symptomatic pelvic Paget disease, which should be treated medically with a potent bisphosphonate before any surgical intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Computed tomography and biopsy for metastases.** Unlike focal irregular osteoblastic metastases requiring biopsy, diffuse enlargement and coarsened trabecular architecture respecting the anatomic boundaries of the right hemipelvis with pelvic brim thickening are diagnostic of Paget disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Intravenous zoledronic acid after baseline laboratories.** Intravenous zoledronic acid administered as a single 5 mg infusion after confirming adequate renal function and calcium and vitamin D status is the treatment of choice for symptomatic Paget disease of bone."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Daily subcutaneous teriparatide for insufficiency fracture.** Teriparatide stimulates bone turnover and is contraindicated in Paget disease of bone because of concern for osteosarcoma risk."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The pelvic radiograph shows classic unilateral Paget disease of the right hemipelvis with cortical thickening along the pelvic brim, coarsened trabeculae, and bony expansion; symptomatic active Paget disease is treated first-line with intravenous zoledronic acid.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Physical therapy and right hip arthroplasty are tempting in a woman with a prior contralateral hip arthroplasty, yet marked cortical thickening of the right pelvic brim, coarsened trabeculae, and bony expansion identify Paget disease treated with intravenous zoledronic acid.\n\nReference · Hazzard 8e, ch. 97, pp. 1526, 1542; Harrison 22e, ch. 424, pp. 3313–3314."
+      }
+    ],
+    "he": {
+      "q": "בת 77 לאחר החלפת חצי מפרק ירך שמאל בעבר פונה עקב כאב עמום ומתקדם באגן ובירך ימין מזה 6 חודשים. מצורף צילום רנטגן אגן קדמי-אחורי. מהו השלב הטיפולי הבא המתאים ביותר?",
+      "o": [
+        "פיזיותרפיה והחלפת מפרק ירך ימין",
+        "CT וביופסיה בחשד לגרורות",
+        "עירוי תוך ורידי של Zoledronic Acid לאחר בדיקות דם בסיסיות",
+        "טיפול יומי ב-Teriparatide תת-עורי לשבר אי-ספיקה"
+      ]
+    }
+  },
+  {
+    "id": "mcq-0cf0ad381210e9006e4db6ab",
+    "sourceIndex": 45853,
+    "kind": "practice",
+    "q": "A 72-year-old man presents with worsening left forearm pain after lifting a grocery bag. Serum creatinine is 1.2 mg/dL. His left forearm radiograph is shown. Which diagnostic evaluation is most appropriate next?",
+    "o": [
+      "Dual-energy x-ray absorptiometry for primary osteoporosis",
+      "Radionuclide bone scan and serum alkaline phosphatase",
+      "Serum parathyroid hormone and calcitriol levels",
+      "Serum protein electrophoresis and bone marrow biopsy"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**The forearm radiograph demonstrates numerous sharply marginated, purely osteolytic punched-out lesions riddling the radius, ulna, and distal humerus with a pathologic ulnar fracture, classic for multiple myeloma requiring serum protein electrophoresis and bone marrow biopsy.**\n\n**A. Dual-energy x-ray absorptiometry for primary osteoporosis.** Primary osteoporosis causes diffuse osteopenia and fragility fractures without multiple discrete punched-out lytic cortical and medullary cavities across the long bones.\n**B. Radionuclide bone scan and serum alkaline phosphatase.** In multiple myeloma, bone lesions are purely osteolytic with suppressed osteoblastic activity, so serum alkaline phosphatase is typically normal and radionuclide bone scans are insensitive.\n**C. Serum parathyroid hormone and calcitriol levels.** Primary hyperparathyroidism causes subperiosteal bone resorption and rare brown tumors rather than innumerable uniform punched-out lytic lesions filling the radius, ulna, and humerus.\n**D. Serum protein electrophoresis and bone marrow biopsy.** Multiple punched-out osteolytic lesions without osteoblastic new bone formation are a hallmark of multiple myeloma, whose diagnosis requires demonstrating a monoclonal M component on serum or urine electrophoresis and clonal marrow plasmacytosis.\n\nTrap: Radionuclide bone scan and serum alkaline phosphatase are tempting to stage apparent skeletal metastases, yet purely osteolytic punched-out myeloma lesions suppress osteoblastic activity, making serum protein electrophoresis and bone marrow biopsy the proper diagnostic workup.\n\nReference · Harrison 22e, ch. 116, pp. 886–888.",
+    "ref": "Harrison 22e, ch. 116, pp. 886–888",
+    "images": [
+      "data/mcq/images/b6a43f87c92337ac7d9b.png"
+    ],
+    "imageCredit": "Wikimedia Commons · File:Plasmozytom multiple Osteolysen Unterarm.png · Hellerhoff (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:Plasmozytom_multiple_Osteolysen_Unterarm.png",
+    "topic": 53,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch116",
+    "chapterTitle": "Harrison 22e ch. 116 – Plasma Cell Disorders",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 116, pp. 886–888",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "pics3-2512",
+      "changedAt": "2026-12-25T06:40:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Dual-energy x-ray absorptiometry for primary osteoporosis.** Primary osteoporosis causes diffuse osteopenia and fragility fractures without multiple discrete punched-out lytic cortical and medullary cavities across the long bones."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Radionuclide bone scan and serum alkaline phosphatase.** In multiple myeloma, bone lesions are purely osteolytic with suppressed osteoblastic activity, so serum alkaline phosphatase is typically normal and radionuclide bone scans are insensitive."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Serum parathyroid hormone and calcitriol levels.** Primary hyperparathyroidism causes subperiosteal bone resorption and rare brown tumors rather than innumerable uniform punched-out lytic lesions filling the radius, ulna, and humerus."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Serum protein electrophoresis and bone marrow biopsy.** Multiple punched-out osteolytic lesions without osteoblastic new bone formation are a hallmark of multiple myeloma, whose diagnosis requires demonstrating a monoclonal M component on serum or urine electrophoresis and clonal marrow plasmacytosis."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**The forearm radiograph demonstrates numerous sharply marginated, purely osteolytic punched-out lesions riddling the radius, ulna, and distal humerus with a pathologic ulnar fracture, classic for multiple myeloma requiring serum protein electrophoresis and bone marrow biopsy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Radionuclide bone scan and serum alkaline phosphatase are tempting to stage apparent skeletal metastases, yet purely osteolytic punched-out myeloma lesions suppress osteoblastic activity, making serum protein electrophoresis and bone marrow biopsy the proper diagnostic workup.\n\nReference · Harrison 22e, ch. 116, pp. 886–888."
+      }
+    ],
+    "he": {
+      "q": "בן 72 פונה עקב כאב מחמיר באמה שמאל לאחר שהרים שקית קניות. קריאטינין בסרום 1.2 mg/dL. מצורף צילום רנטגן של אמה שמאל. איזה בירור אבחנתי מתאים ביותר כעת?",
+      "o": [
+        "בדיקת צפיפות עצם (DXA) לאוסטאופורוזיס ראשונית",
+        "מיפוי עצמות איזוטופי ורמת פוספטאז בסיסי בסרום",
+        "רמות PTH ו-Calcitriol בסרום",
+        "אלקטרופורזה של חלבוני הסרום וביופסיית מח עצם"
+      ]
+    }
+  },
+  {
+    "id": "mcq-5bb18ba4065abd15e45db761",
+    "sourceIndex": 45807,
+    "kind": "practice",
+    "q": "An 80-year-old man with Raynaud disease, mild dementia, and a cemented right total knee arthroplasty has aching right knee stiffness limiting flexion in rehabilitation. Skin sensation is intact and the joint is not acutely inflamed. Which physical modality is appropriate to apply to the right knee?",
+    "o": [
+      "Cryotherapy with a cold pack",
+      "Superficial heat with a warm pack",
+      "Deep heat with therapeutic ultrasound",
+      "Transcutaneous electrical nerve stimulation"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Hazzard",
+    "explanation": "**In an older adult with intact skin sensation, Raynaud disease, mild dementia, and a knee arthroplasty, superficial heat is appropriate for non-inflamed joint stiffness, whereas cold therapy, therapeutic ultrasound, and transcutaneous electrical nerve stimulation (TENS) are contraindicated.**\n\n**A. Cryotherapy with a cold pack.** Cold therapy produces cutaneous vasoconstriction and should be avoided in persons with Raynaud disease, arterial insufficiency, impaired sensation, or cold hypersensitivity.\n**B. Superficial heat with a warm pack.** Superficial heating modalities such as hot packs raise skin and subcutaneous temperature to reduce pain and increase connective tissue extensibility when skin sensation is intact.\n**C. Deep heat with therapeutic ultrasound.** Therapeutic ultrasound is a deep-heating modality that should not be administered close to arthroplasties, pacemakers, the brain, eyes, or reproductive organs.\n**D. Transcutaneous electrical nerve stimulation.** Contraindications to transcutaneous electrical nerve stimulation include impaired cognition, impaired sensation, and cardiac pacemakers or implanted defibrillators.\n\nTrap: Choosing deep heat with therapeutic ultrasound or cryotherapy with a cold pack is tempting for arthritic knee pain, yet ultrasound is contraindicated near arthroplasties and cold therapy should be avoided in Raynaud disease.\n\nReference · Hazzard 8e, ch. 55, p. 826.",
+    "ref": "Hazzard 8e, ch. 55, p. 826",
+    "images": [],
+    "topic": 36,
+    "law": false,
+    "chapter": "55",
+    "chapterTitle": "Rehabilitation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, ch. 55, p. 826",
+      "outcome": "VERIFIED",
+      "release": "pics3-2512",
+      "route": "fim-2512",
+      "changedAt": "2026-12-25T06:30:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Cryotherapy with a cold pack.** Cold therapy produces cutaneous vasoconstriction and should be avoided in persons with Raynaud disease, arterial insufficiency, impaired sensation, or cold hypersensitivity."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Superficial heat with a warm pack.** Superficial heating modalities such as hot packs raise skin and subcutaneous temperature to reduce pain and increase connective tissue extensibility when skin sensation is intact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Deep heat with therapeutic ultrasound.** Therapeutic ultrasound is a deep-heating modality that should not be administered close to arthroplasties, pacemakers, the brain, eyes, or reproductive organs."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Transcutaneous electrical nerve stimulation.** Contraindications to transcutaneous electrical nerve stimulation include impaired cognition, impaired sensation, and cardiac pacemakers or implanted defibrillators."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**In an older adult with intact skin sensation, Raynaud disease, mild dementia, and a knee arthroplasty, superficial heat is appropriate for non-inflamed joint stiffness, whereas cold therapy, therapeutic ultrasound, and transcutaneous electrical nerve stimulation (TENS) are contraindicated.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Choosing deep heat with therapeutic ultrasound or cryotherapy with a cold pack is tempting for arthritic knee pain, yet ultrasound is contraindicated near arthroplasties and cold therapy should be avoided in Raynaud disease.\n\nReference · Hazzard 8e, ch. 55, p. 826."
+      }
+    ],
+    "he": {
+      "q": "בן 80 עם מחלת Raynaud, דמנציה קלה והחלפת ברך ימין מלאה עם צמנט סובל מנוקשות וכאב עמום בברך ימין המגבילים כיפוף בשיקום. התחושה בעור תקינה והמפרק אינו מודלק באופן חריף. איזה אמצעי פיזיקלי מתאים להפעיל על ברך ימין?",
+      "o": [
+        "קריותרפיה בעזרת שקית קירור",
+        "חימום שטחי בעזרת כרית חמה",
+        "חימום עמוק בעזרת אולטרסאונד טיפולי",
+        "גירוי עצבי חשמלי מלעורי (TENS)"
+      ]
+    }
   }
 ]
