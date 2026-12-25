@@ -136,7 +136,7 @@ body.statistics-open #readerViewport #statsViewport{padding-top:48px}
 #copy .exam-links button{text-decoration:none;cursor:pointer}
 #copy .exam-links a{text-decoration:none}
 #copy .exam-links :is(a,button):is(:focus-visible,:hover){background:var(--exam-soft);outline:1px solid var(--exam)}
-#copy .exam-count{display:inline;vertical-align:baseline;margin-inline-start:.3em;color:var(--accent)}
+#copy .exam-count{display:inline;vertical-align:baseline;color:var(--accent)}
 .exam-count .exam-location-alias{display:inline-block;inline-size:0;block-size:0}
 :is(#copy,#tableViewer) .exam-count-list:not([hidden]){display:block;inline-size:100%;min-inline-size:0;margin-block:4px 8px;white-space:normal}
 :is(#copy,#tableViewer) .exam-reference-group{display:block;max-inline-size:100%;padding-block:3px 5px}
