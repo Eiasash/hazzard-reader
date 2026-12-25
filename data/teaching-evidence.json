@@ -304193,18 +304193,6 @@
       "firstSix": "These crystals are strongly negative birefringent",
       "sha256": "f65485210243530d8ccdca92908765666c5a1eb4628e9a3973bfea3bc8b9f948"
     },
-    "question/mcq-1665e519dc610003d952ba9d/opening@fe8446b16e867d2b2062622d3bd80e9e5d85d851acf495b9846ee9da719bd313": {
-      "source": "Harrison 22e",
-      "locator": "p. 3453",
-      "firstSix": "While the specific optimal target remains",
-      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
-    },
-    "question/mcq-1665e519dc610003d952ba9d/option/0@5d6928b61804afe7ea2abff89f9aa6b3b1d3f350e5d12f79609b2d1381939b7f": {
-      "source": "Harrison 22e",
-      "locator": "p. 3453",
-      "firstSix": "While the specific optimal target remains",
-      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c"
-    },
     "question/mcq-1665e519dc610003d952ba9d/option/1@4a33695e116d689b086dda0b5ccd8f395f3900c9e91d5a7c9d293e37f03c744b": {
       "source": "Harrison 22e",
       "locator": "p. 3453",
@@ -305980,6 +305968,36 @@
       "locator": "section: Abstract",
       "sha256": "5269bd122738906c7f7bffab290e14e972a9eadc2d824cd6fcd8cadd5f45a835",
       "source": "guidelines/PMC12803700-ASCO-geriatric-oncology-2023-fulltext.xml"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/current-practice@77a58387eaaf360fc21a193b3bdad0e7ff3ea78355838e49e2fbf8f0f25f3ae1": {
+      "firstSix": "Guideline Writing Group Wendy C Ziai",
+      "locator": "section: p. e1",
+      "sha256": "375a38596a4d3234f67204dd9251b1c8c648e633d7e6170b4fe7a32c83f9d0e1",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/current-practice@79d3c08b1480809387fb6ad9f064888a820945b5a12e6a6f133343095b4d95f0": {
+      "firstSix": "While the specific optimal target remains",
+      "locator": "p. 3453",
+      "sha256": "3716dbb8277d74ebfce2588ba3c1e5f2dea1fdd7cc2af0fafa3e54b8b7b7417c",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/opening@eee2943f16a9f80841b11d1ba530e68dc316cf2017eb0d15e48cb9508ea948b1": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/0@ad7bddfe34de1802f252e01c7ad4b69c7cc8d444a6dbdeed9b5cbabf27bda938": {
+      "firstSix": "Blood pressure should be lowered using",
+      "locator": "p. 3453",
+      "sha256": "bb14c45d3249681d417327d74612c4baacb08c78c96cf290bae6945d93ee06c4",
+      "source": "Harrison 22e"
+    },
+    "question/mcq-1665e519dc610003d952ba9d/option/0@bd82f12d6f483557f0d45e4efd025bca4af9e1fb1b82b1ae80be6c1c5506f0b0": {
+      "firstSix": "In all patients with spontaneous ICH",
+      "locator": "section: p. e5",
+      "sha256": "ca9e556084f2df55f8480aee1cbc090229b7f66da0473eb41c0b2f9abc29d922",
+      "source": "guidelines/AHA-ASA-2026-Ziai-spontaneous-ICH-guideline-fulltext-pages.md"
     }
   },
   "corrections": {
@@ -308436,8 +308454,8 @@
       "issue": "blocks-2412/mcq-947ad90823b9ad3a52a1b672"
     },
     "question/mcq-96abb64790d26ee96534dede": {
-      "issue": "review-B7-mcq-96abb64790d26ee96534dede",
-      "change": "fa0fc27120d40fe616825d35d1cbd58840aee429b1169b968d57a67c677513f9"
+      "issue": "editions-2512/mcq-96abb64790d26ee96534dede",
+      "change": "2e1897ec5329693590ae04b03499f335178d625fdba04b7e09ac0ea798ffcbbc"
     },
     "question/mcq-96b896624f8bd5d0a8b42a01": {
       "issue": "coord-final-A5/14",
@@ -310029,7 +310047,7 @@
     },
     "study/92s": {
       "issue": "editions-2512/study-92s",
-      "change": "184123de3521c8fa3189c54f819b2805d2bcd29a52cad749744d0a180d5926e0"
+      "change": "9c993bf31cd08921db9ed68beceac8f5011715605ae9cea7a0a0812e227be247"
     },
     "study/95s": {
       "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
@@ -327580,8 +327598,8 @@
       "change": "340387eb8ef637b31655af2c2d27004dd8dfa8ee3abf7c1a87a24a5d2f57e1fc"
     },
     "question/mcq-52e35324a187e61948f0cdd2": {
-      "issue": "parked-unchecked-16.12.2026",
-      "change": "d6e4c010e70dd0da6e902c888f62d882f11a482b8a6154444a32ccdd45530ed6"
+      "issue": "editions-2512/mcq-52e35324a187e61948f0cdd2",
+      "change": "79739ddff0ff1674a93f2db16bb4f3bf3aded214144d055a609c1926f04a471f"
     },
     "question/mcq-c7fca02c3dbd9f3195959ca0": {
       "issue": "parked-unchecked-16.12.2026",
@@ -338070,6 +338088,14 @@
     "flashcard/ch27-stent-clopidogrel": {
       "issue": "editions-2512/flashcard-ch27-stent-clopidogrel",
       "change": "c2ceeb6806c80b9720f70c2901bd8d7ea94ea1b50ce0e8e36180099a82f6228b"
+    },
+    "question/mcq-1665e519dc610003d952ba9d": {
+      "issue": "editions-2512/mcq-1665e519dc610003d952ba9d",
+      "change": "fedd487ac2ecbe4184cf1df81b13076d48a9dc35500d6c2dafdbc4c395acfbc1"
+    },
+    "question/mcq-a5cac48fc04ebfcf54a18075": {
+      "issue": "editions-2512/mcq-a5cac48fc04ebfcf54a18075",
+      "change": "4e5aefef26c94905e997b40761924d69bf74e78935d8499ac4b4c5a453eea614"
     }
   }
 }
