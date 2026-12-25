@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1002",
+      "date": "2026-12-25",
+      "changes": [
+        "15 new practice questions, each with an ECG or a chest X-ray to read, from heart attack and preexcited atrial fibrillation to sarcoidosis and lung bullae."
+      ]
+    },
+    {
       "version": "v1001",
       "date": "2026-12-25",
       "changes": [
