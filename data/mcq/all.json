@@ -46798,21 +46798,24 @@
     "id": "mcq-b8e17eb6e6ae4a67e9c089bf",
     "sourceIndex": 647,
     "kind": "practice",
-    "q": "An 81-year-old woman becomes inattentive and nauseated after hip fracture repair. She reports no pain while receiving opioids. Hemoglobin is stable and oxygen saturation is 96%. Her electrocardiogram shows new horizontal ST depression. Which laboratory test takes priority?",
+    "q": "An 81-year-old woman with multiple myeloma becomes inattentive and nauseated the day after hip fracture repair. She reports no pain while receiving opioids. Hemoglobin is stable and oxygen saturation is 96%. Her preoperative electrocardiogram was normal; leads V1 to V6 of today's are shown. Which laboratory test takes priority?",
     "o": [
       "Arterial blood gases",
-      "Serial hemoglobin levels",
+      "Serum potassium",
       "Serial cardiac troponin",
-      "Peripheral blood cultures"
+      "Serum calcium"
     ],
     "c": 2,
     "accepted": [
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Postoperative myocardial ischemia can be painless, especially during opioid treatment. New ST depression warrants serial cardiac troponin measurements to detect myocardial injury.**\n\n**A. Arterial blood gases.** Opioid-related hypoventilation would make blood gas analysis important. It would not establish whether the new tracing reflects myocardial injury.\n**B. Serial hemoglobin levels.** Blood loss after surgery can contribute to deterioration. Her hemoglobin has remained stable while new evidence of ischemia has appeared.\n**C. Serial cardiac troponin.** The new electrical changes suggest myocardial ischemia despite the absence of pain. Troponin measurements help identify associated myocardial injury.\n**D. Peripheral blood cultures.** Suspected sepsis warrants prompt blood cultures. The new electrical changes point more directly to ischemia than to infection.\n\nTrap: Arterial blood gases are tempting because opioids can depress breathing, but opioids also mask angina and the tracing now suggests ischemia.\n\nReference · Hazzard 8e, Ch. 27, pp. 374, 379–380 and Thompson et al., 2026 American Heart Association and American College of Cardiology perioperative cardiovascular guideline, PDF pp. 65–66, Surviving Sepsis Campaign 2026, recommendation 7, and morphine sulfate prescribing information, section 10.",
-    "ref": "Hazzard 8e, Ch. 27, pp. 374, 379–380 and Thompson et al., 2026 American Heart Association and American College of Cardiology perioperative cardiovascular guideline, PDF pp. 65–66, Surviving Sepsis Campaign 2026, recommendation 7, and morphine sulfate prescribing information, section 10",
-    "images": [],
+    "explanation": "**The left chest leads show new horizontal ST-segment depression, a sign of postoperative myocardial ischemia. Ischemia can be painless during opioid treatment, so serial cardiac troponin takes priority.**\n\n**A. Arterial blood gases.** Respiratory depression from opioids would make blood gas analysis important, but nothing here shows it and her oxygen saturation is 96%. It would come first if she were hard to rouse with slow breathing.\n**B. Serum potassium.** Low potassium can cause ST-segment depression that mimics ischemia. It would come first if her tracing showed long repolarization with prominent U waves, and it shows neither.\n**C. Serial cardiac troponin.** Postoperative ST-segment changes indicate myocardial ischemia even without pain. Troponin measurements belong in the diagnostic plan for detecting infarction.\n**D. Serum calcium.** Myeloma can raise the calcium level, which may cause confusion, so it should be measured as well. High calcium shortens the ST segment, whereas hers is long, flat and depressed.\n\nTrap: Serum calcium is tempting because myeloma explains confusion, but the new ST-segment depression points to silent myocardial ischemia.\n\nReference · Hazzard 8e, Ch. 27, pp. 379–380; Harrison 22e, Ch. 116, p. 887 and Ch. 247, pp. 1873, 1874, 1875; morphine sulfate prescribing information, section 10.",
+    "ref": "Hazzard 8e, Ch. 27, pp. 379–380; Harrison 22e, Ch. 116, p. 887 and Ch. 247, pp. 1873, 1874, 1875; morphine sulfate prescribing information, section 10",
+    "images": [
+      "data/mcq/images/935fa3374961c252bd5b.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC12047009 (Figure 1) · Port JJ et al., JACC Case Reports (2025) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC12047009/",
     "topic": 38,
     "law": false,
     "chapter": "27",
@@ -46820,46 +46823,47 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "source": "Hazzard 8e and Thompson et al.",
-      "locator": "Ch. 27, pp. 374, 379–380 and Thompson et al., 2024 American Heart Association and American College of Cardiology perioperative cardiovascular guideline, official slides 98 and 100, Surviving Sepsis Campaign 2026, recommendation 7, and morphine sulfate prescribing information, section 10",
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 27, pp. 379–380; Harrison 22e, Ch. 116, p. 887 and Ch. 247, pp. 1873, 1874, 1875; morphine sulfate prescribing information, section 10",
       "outcome": "VERIFIED",
-      "release": "practice-cover-review-25",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T05:23:28+00:00"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Arterial blood gases.** Opioid-related hypoventilation would make blood gas analysis important. It would not establish whether the new tracing reflects myocardial injury."
+          "body": ". Arterial blood gases.** Respiratory depression from opioids would make blood gas analysis important, but nothing here shows it and her oxygen saturation is 96%. It would come first if she were hard to rouse with slow breathing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Serial hemoglobin levels.** Blood loss after surgery can contribute to deterioration. Her hemoglobin has remained stable while new evidence of ischemia has appeared."
+          "body": ". Serum potassium.** Low potassium can cause ST-segment depression that mimics ischemia. It would come first if her tracing showed long repolarization with prominent U waves, and it shows neither."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Serial cardiac troponin.** The new electrical changes suggest myocardial ischemia despite the absence of pain. Troponin measurements help identify associated myocardial injury."
+          "body": ". Serial cardiac troponin.** Postoperative ST-segment changes indicate myocardial ischemia even without pain. Troponin measurements belong in the diagnostic plan for detecting infarction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Peripheral blood cultures.** Suspected sepsis warrants prompt blood cultures. The new electrical changes point more directly to ischemia than to infection."
+          "body": ". Serum calcium.** Myeloma can raise the calcium level, which may cause confusion, so it should be measured as well. High calcium shortens the ST segment, whereas hers is long, flat and depressed."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Postoperative myocardial ischemia can be painless, especially during opioid treatment. New ST depression warrants serial cardiac troponin measurements to detect myocardial injury.**\n"
+        "text": "**The left chest leads show new horizontal ST-segment depression, a sign of postoperative myocardial ischemia. Ischemia can be painless during opioid treatment, so serial cardiac troponin takes priority.**\n"
       },
       {
         "options": [
@@ -46882,7 +46886,7 @@
         ]
       },
       {
-        "text": "\nTrap: Arterial blood gases are tempting because opioids can depress breathing, but opioids also mask angina and the tracing now suggests ischemia.\n\nReference · Hazzard 8e, Ch. 27, pp. 374, 379–380 and Thompson et al., 2026 American Heart Association and American College of Cardiology perioperative cardiovascular guideline, PDF pp. 65–66, Surviving Sepsis Campaign 2026, recommendation 7, and morphine sulfate prescribing information, section 10."
+        "text": "\nTrap: Serum calcium is tempting because myeloma explains confusion, but the new ST-segment depression points to silent myocardial ischemia.\n\nReference · Hazzard 8e, Ch. 27, pp. 379–380; Harrison 22e, Ch. 116, p. 887 and Ch. 247, pp. 1873, 1874, 1875; morphine sulfate prescribing information, section 10."
       }
     ],
     "content_changed": true
@@ -151705,11 +151709,11 @@
     "id": "mcq-e0281183e7fd26e485f88c2d",
     "sourceIndex": 1763,
     "kind": "practice",
-    "q": "A 78-year-old man is breathless after 20 m despite six months of optimized heart failure therapy. Ejection fraction is 25%, and sinus rate is 64 per minute. The electrocardiogram shows left bundle branch block with a QRS duration of 160 ms. Mitral regurgitation is mild. What should be offered now?",
+    "q": "A 78-year-old man is breathless after 20 m and has frequent palpitations despite six months of optimized heart failure therapy. Ejection fraction is 25%. His electrocardiogram is shown. What should be offered now?",
     "o": [
       "An implantable defibrillator alone",
       "Ivabradine",
-      "Mitral valve repair",
+      "Catheter ablation of atrial fibrillation",
       "Cardiac resynchronization"
     ],
     "c": 3,
@@ -151717,21 +151721,24 @@
       3
     ],
     "t": "Hazzard",
-    "explanation": "**Cardiac resynchronization is indicated with persistent symptoms, sinus rhythm, ejection fraction at most 35% and left bundle branch block with a QRS (ventricular complex) duration of at least 150 milliseconds.**\n\n**A. An implantable defibrillator alone.** Prevention of sudden death is valuable, but defibrillation alone does not provide the symptomatic benefit of resynchronization. A defibrillator is also used for secondary prevention in patients resuscitated from cardiac arrest attributable to ventricular tachyarrhythmias.\n**B. Ivabradine.** His ejection fraction fits, but his resting pulse is below the threshold of 70 beats per minute. Ivabradine is considered when the rate still reaches that threshold after beta-blockers are titrated to target doses, as tolerated.\n**C. Mitral valve repair.** Mild mitral regurgitation falls short of the severity supporting intervention despite persistent heart failure symptoms. In a trial of moderate-to-severe or severe secondary regurgitation with symptoms despite maximal medical therapy, transcatheter repair lowered heart failure hospitalization and all-cause mortality.\n**D. Cardiac resynchronization.** Marked electrical delay with left bundle branch block identifies a pattern particularly likely to benefit from resynchronization.\n\nTrap: An implantable defibrillator alone addresses sudden death risk but leaves the electrical delay contributing to functional limitation untreated.\n\nReference · Hazzard 8e, ch. 76, pp. 1183–1184 and Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941.",
-    "ref": "Hazzard 8e, ch. 76, pp. 1183–1184 and Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941",
-    "images": [],
+    "explanation": "**His tracing shows sinus rhythm with left bundle branch block and wide ventricular complexes. With symptoms despite optimized therapy and an ejection fraction of at most 35%, cardiac resynchronization is indicated.**\n\n**A. An implantable defibrillator alone.** A defibrillator reduces the risk of sudden death but does not improve quality of life, which resynchronization does. It would be enough alone if his ventricular complexes were narrow.\n**B. Ivabradine.** Ivabradine needs sinus rhythm with a resting rate of at least 70 beats per minute, and his tracing is slower. It is considered when the rate stays that high after beta-blockers are raised to target doses, as tolerated.\n**C. Catheter ablation of atrial fibrillation.** His palpitations make this tempting, but a P wave precedes each complex, so he is in sinus rhythm. It would fit atrial fibrillation with heart failure and a reduced ejection fraction.\n**D. Cardiac resynchronization.** The broad, notched R waves in leads I and aVL mark left bundle branch block, with ventricular complexes of at least 150 ms on his tracing. Patients with this pattern derive the greatest benefit from resynchronization.\n\nTrap: Catheter ablation of atrial fibrillation is tempting because he has palpitations, but his tracing shows sinus rhythm with left bundle branch block.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184 and Ch. 77, p. 1201; Harrison 22e, Ch. 258, p. 1947; Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941.",
+    "ref": "Hazzard 8e, Ch. 76, pp. 1183–1184 and Ch. 77, p. 1201; Harrison 22e, Ch. 258, p. 1947; Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941",
+    "images": [
+      "data/mcq/images/5eac53df729687275c12.jpg"
+    ],
+    "imageCredit": "LITFL · Left Bundle Branch Block (LBBB), example 3 · Ed Burns and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/left-bundle-branch-block-lbbb-ecg-library/",
     "topic": 18,
     "law": false,
     "chapter": "76",
     "chapterTitle": "Heart Failure",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "v961",
-      "route": "giveaway",
-      "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 76",
-      "locator": "Hazzard 8e, ch. 76, pp. 1183–1184 and Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941",
+      "source": "Hazzard 8e",
+      "locator": "Hazzard 8e, Ch. 76, pp. 1183–1184 and Ch. 77, p. 1201; Harrison 22e, Ch. 258, p. 1947; Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-22T19:35:24+00:00",
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -151739,34 +151746,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". An implantable defibrillator alone.** Prevention of sudden death is valuable, but defibrillation alone does not provide the symptomatic benefit of resynchronization. A defibrillator is also used for secondary prevention in patients resuscitated from cardiac arrest attributable to ventricular tachyarrhythmias."
+          "body": ". An implantable defibrillator alone.** A defibrillator reduces the risk of sudden death but does not improve quality of life, which resynchronization does. It would be enough alone if his ventricular complexes were narrow."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ivabradine.** His ejection fraction fits, but his resting pulse is below the threshold of 70 beats per minute. Ivabradine is considered when the rate still reaches that threshold after beta-blockers are titrated to target doses, as tolerated."
+          "body": ". Ivabradine.** Ivabradine needs sinus rhythm with a resting rate of at least 70 beats per minute, and his tracing is slower. It is considered when the rate stays that high after beta-blockers are raised to target doses, as tolerated."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Mitral valve repair.** Mild mitral regurgitation falls short of the severity supporting intervention despite persistent heart failure symptoms. In a trial of moderate-to-severe or severe secondary regurgitation with symptoms despite maximal medical therapy, transcatheter repair lowered heart failure hospitalization and all-cause mortality."
+          "body": ". Catheter ablation of atrial fibrillation.** His palpitations make this tempting, but a P wave precedes each complex, so he is in sinus rhythm. It would fit atrial fibrillation with heart failure and a reduced ejection fraction."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Cardiac resynchronization.** Marked electrical delay with left bundle branch block identifies a pattern particularly likely to benefit from resynchronization."
+          "body": ". Cardiac resynchronization.** The broad, notched R waves in leads I and aVL mark left bundle branch block, with ventricular complexes of at least 150 ms on his tracing. Patients with this pattern derive the greatest benefit from resynchronization."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Cardiac resynchronization is indicated with persistent symptoms, sinus rhythm, ejection fraction at most 35% and left bundle branch block with a QRS (ventricular complex) duration of at least 150 milliseconds.**\n"
+        "text": "**His tracing shows sinus rhythm with left bundle branch block and wide ventricular complexes. With symptoms despite optimized therapy and an ejection fraction of at most 35%, cardiac resynchronization is indicated.**\n"
       },
       {
         "options": [
@@ -151789,7 +151796,7 @@
         ]
       },
       {
-        "text": "\nTrap: An implantable defibrillator alone addresses sudden death risk but leaves the electrical delay contributing to functional limitation untreated.\n\nReference · Hazzard 8e, ch. 76, pp. 1183–1184 and Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941."
+        "text": "\nTrap: Catheter ablation of atrial fibrillation is tempting because he has palpitations, but his tracing shows sinus rhythm with left bundle branch block.\n\nReference · Hazzard 8e, Ch. 76, pp. 1183–1184 and Ch. 77, p. 1201; Harrison 22e, Ch. 258, p. 1947; Heidenreich et al., Circulation 2022, cardiac resynchronization recommendations, p. e941."
       }
     ],
     "content_changed": true
@@ -632424,9 +632431,9 @@
     "id": "mcq-317758cb163077b8232d417c",
     "sourceIndex": 12561,
     "kind": "practice",
-    "q": "A 76-year-old woman with hypertension reports exertional dyspnea. At 60 beats per minute her electrocardiogram shows notched P waves 120 ms wide and 2 mm tall in lead II. The PR interval is 198 ms and the corrected QT is 455 ms. Which finding should be reported?",
+    "q": "A 76-year-old woman with a 50 pack-year smoking history reports exertional dyspnea. Leads II and V1 of her electrocardiogram are shown. Which finding should be reported?",
     "o": [
-      "Prolonged corrected QT",
+      "Ectopic atrial rhythm",
       "First-degree heart block",
       "Right atrial overload",
       "Left atrial abnormality"
@@ -632436,9 +632443,12 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**A notched P wave spanning at least 120 ms supports left atrial abnormality. Delayed activation can produce this pattern even without anatomical enlargement.**\n\n**A. Prolonged corrected QT.** The proposed upper limit is 460 ms for women. Her 455 ms would exceed the male limit of 450 ms.\n**B. First-degree heart block.** Her 198 ms PR interval lies within the normal 120 to 200 ms range. First-degree block would need a PR interval above 200 ms with all atrial impulses still conducted to the ventricle.\n**C. Right atrial overload.** Right atrial overload may cause tall, peaked P waves in the limb or precordial leads. Her wave measures 2 mm in height and is broad and notched.\n**D. Left atrial abnormality.** Her P wave reaches the duration criterion and has the characteristic notch. Echocardiography can clarify actual chamber size.\n\nTrap: A prolonged corrected QT might be reported using the male cutoff, but 455 ms remains below the upper limit for this woman.\n\nReference · Harrison 22e, Ch. 247, pp. 1868–1871 and Harrison 22e, p. 1925.",
-    "ref": "Harrison 22e, Ch. 247, pp. 1868–1871 and Harrison 22e, p. 1925",
-    "images": [],
+    "explanation": "**The P wave in lead II is notched, and in lead V1 its final part dips below the baseline (arrows). This is left atrial abnormality, a pattern that can occur even without actual atrial enlargement.**\n\n**A. Ectopic atrial rhythm.** Her P waves are upright in lead II, as expected when the impulse starts in the sinus node. An ectopic pacemaker low in the atria would fit P waves that are negative in lead II.\n**B. First-degree heart block.** Her PR interval is shorter than 200 ms, one large square on the grid. First-degree block would need a PR interval above 200 ms with every atrial impulse still conducted.\n**C. Right atrial overload.** Her smoking makes this plausible, and it would fit tall, peaked P waves in the limb or chest leads. Hers are low and notched.\n**D. Left atrial abnormality.** The notch in lead II and the late negative part in lead V1 represent delayed depolarization of the left atrium. Echocardiography can clarify the actual chamber size.\n\nTrap: Right atrial overload is tempting in a heavy smoker with dyspnea, but it may cause tall, peaked P waves rather than notched ones.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925",
+    "images": [
+      "data/mcq/images/f19e090285cace0a3a4d.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC7059297 (Figure 5b and 5c) · Cho J et al., BMC Cardiovascular Disorders (2020) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC7059297/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -632446,42 +632456,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, pp. 1868–1871",
-      "outcome": "VERIFIED"
+      "locator": "Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925",
+      "outcome": "VERIFIED",
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Prolonged corrected QT.** The proposed upper limit is 460 ms for women. Her 455 ms would exceed the male limit of 450 ms."
+          "body": ". Ectopic atrial rhythm.** Her P waves are upright in lead II, as expected when the impulse starts in the sinus node. An ectopic pacemaker low in the atria would fit P waves that are negative in lead II."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". First-degree heart block.** Her 198 ms PR interval lies within the normal 120 to 200 ms range. First-degree block would need a PR interval above 200 ms with all atrial impulses still conducted to the ventricle."
+          "body": ". First-degree heart block.** Her PR interval is shorter than 200 ms, one large square on the grid. First-degree block would need a PR interval above 200 ms with every atrial impulse still conducted."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Right atrial overload.** Right atrial overload may cause tall, peaked P waves in the limb or precordial leads. Her wave measures 2 mm in height and is broad and notched."
+          "body": ". Right atrial overload.** Her smoking makes this plausible, and it would fit tall, peaked P waves in the limb or chest leads. Hers are low and notched."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Left atrial abnormality.** Her P wave reaches the duration criterion and has the characteristic notch. Echocardiography can clarify actual chamber size."
+          "body": ". Left atrial abnormality.** The notch in lead II and the late negative part in lead V1 represent delayed depolarization of the left atrium. Echocardiography can clarify the actual chamber size."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A notched P wave spanning at least 120 ms supports left atrial abnormality. Delayed activation can produce this pattern even without anatomical enlargement.**\n"
+        "text": "**The P wave in lead II is notched, and in lead V1 its final part dips below the baseline (arrows). This is left atrial abnormality, a pattern that can occur even without actual atrial enlargement.**\n"
       },
       {
         "options": [
@@ -632504,9 +632518,10 @@
         ]
       },
       {
-        "text": "\nTrap: A prolonged corrected QT might be reported using the male cutoff, but 455 ms remains below the upper limit for this woman.\n\nReference · Harrison 22e, Ch. 247, pp. 1868–1871 and Harrison 22e, p. 1925."
+        "text": "\nTrap: Right atrial overload is tempting in a heavy smoker with dyspnea, but it may cause tall, peaked P waves rather than notched ones.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1871 and Ch. 252, p. 1925."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e5f621bea0c9a423f9d726bc",
@@ -632602,7 +632617,7 @@
     "id": "mcq-e381f85f630f03e053014a00",
     "sourceIndex": 12563,
     "kind": "practice",
-    "q": "A 74-year-old man undergoing evaluation after syncope has a QRS axis of minus 58 degrees and a QRS duration of 96 ms. Echocardiography shows normal wall thickness, and electrocardiography shows no inferior infarct. Which conduction defect best explains the axis?",
+    "q": "A 74-year-old man is evaluated after syncope. Echocardiography shows normal wall thickness and wall motion. His electrocardiogram is shown. Which conduction defect best explains his tracing?",
     "o": [
       "Left posterior fascicular block",
       "Left anterior fascicular block",
@@ -632614,9 +632629,12 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**An axis more negative than -45 degrees with preserved ventricular activation time suggests left anterior fascicular block. Isolated fascicular delay usually adds little to complex width.**\n\n**A. Left posterior fascicular block.** This lesion produces marked rightward deviation. The observed axis points leftward despite the compatible complex width.\n**B. Left anterior fascicular block.** The axis of minus 58 degrees crosses the usual cutoff. The narrow 96 ms complex fits delay confined to one division of the conduction system.\n**C. Complete right bundle branch block.** The terminal forces would point anteriorly and to the right. A 96 ms ventricular complex is too narrow for complete block.\n**D. Complete left bundle branch block.** Block of the whole bundle can direct forces leftward but widens ventricular complexes to at least 120 ms. His complexes measure 96 ms.\n\nTrap: Complete left bundle branch block is tempting because forces point leftward, but the ventricular complex is too narrow for a complete block.\n\nReference · Harrison 22e, Ch. 247, pp. 1869–1872.",
-    "ref": "Harrison 22e, Ch. 247, pp. 1869–1872",
-    "images": [],
+    "explanation": "**Leads I and aVL are upright, the inferior leads are mainly negative, and the complexes are narrow. Marked left axis deviation without a wide complex suggests left anterior fascicular block, probably its most common cause in adults.**\n\n**A. Left posterior fascicular block.** This block shifts the axis to the right, so the inferior leads would be upright, and here they are mainly negative. It is extremely rare as an isolated finding and would fit an axis beyond +110 to +120 degrees once other causes had been excluded.\n**B. Left anterior fascicular block.** The deep S waves in the inferior leads place the axis beyond the usual cutoff of -45 degrees. Fascicular blocks generally do not prolong the ventricular complex substantially, which fits his narrow complexes.\n**C. Complete right bundle branch block.** Complete block widens the ventricular complex to at least 120 ms, and his is narrow. It would fit an rSR' complex in lead V1.\n**D. Complete left bundle branch block.** Block of the whole bundle also directs forces to the left, but it widens the ventricular complex to at least 120 ms, and his is narrow. It would fit a wide, mainly negative complex in lead V1 and a wide positive one in the left chest leads.\n\nTrap: Complete left bundle branch block is tempting because forces point leftward, but the ventricular complex is too narrow for a complete block.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1871, 1872",
+    "images": [
+      "data/mcq/images/29c14d2ad74dc7375759.jpg"
+    ],
+    "imageCredit": "LITFL · Left Anterior Fascicular Block (LAFB), example 1 · John Larkin and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/left-anterior-fascicular-block-lafb-ecg-library/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -632624,46 +632642,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 247, pp. 1869–1872",
+      "locator": "Harrison 22e, Ch. 247, pp. 1871, 1872",
       "outcome": "VERIFIED",
-      "release": "v937",
-      "route": "meaning",
-      "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T15:12:05+00:00"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Left posterior fascicular block.** This lesion produces marked rightward deviation. The observed axis points leftward despite the compatible complex width."
+          "body": ". Left posterior fascicular block.** This block shifts the axis to the right, so the inferior leads would be upright, and here they are mainly negative. It is extremely rare as an isolated finding and would fit an axis beyond +110 to +120 degrees once other causes had been excluded."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Left anterior fascicular block.** The axis of minus 58 degrees crosses the usual cutoff. The narrow 96 ms complex fits delay confined to one division of the conduction system."
+          "body": ". Left anterior fascicular block.** The deep S waves in the inferior leads place the axis beyond the usual cutoff of -45 degrees. Fascicular blocks generally do not prolong the ventricular complex substantially, which fits his narrow complexes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Complete right bundle branch block.** The terminal forces would point anteriorly and to the right. A 96 ms ventricular complex is too narrow for complete block."
+          "body": ". Complete right bundle branch block.** Complete block widens the ventricular complex to at least 120 ms, and his is narrow. It would fit an rSR' complex in lead V1."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Complete left bundle branch block.** Block of the whole bundle can direct forces leftward but widens ventricular complexes to at least 120 ms. His complexes measure 96 ms."
+          "body": ". Complete left bundle branch block.** Block of the whole bundle also directs forces to the left, but it widens the ventricular complex to at least 120 ms, and his is narrow. It would fit a wide, mainly negative complex in lead V1 and a wide positive one in the left chest leads."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An axis more negative than -45 degrees with preserved ventricular activation time suggests left anterior fascicular block. Isolated fascicular delay usually adds little to complex width.**\n"
+        "text": "**Leads I and aVL are upright, the inferior leads are mainly negative, and the complexes are narrow. Marked left axis deviation without a wide complex suggests left anterior fascicular block, probably its most common cause in adults.**\n"
       },
       {
         "options": [
@@ -632686,7 +632704,7 @@
         ]
       },
       {
-        "text": "\nTrap: Complete left bundle branch block is tempting because forces point leftward, but the ventricular complex is too narrow for a complete block.\n\nReference · Harrison 22e, Ch. 247, pp. 1869–1872."
+        "text": "\nTrap: Complete left bundle branch block is tempting because forces point leftward, but the ventricular complex is too narrow for a complete block.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872."
       }
     ],
     "content_changed": true
@@ -704779,7 +704797,7 @@
     "id": "mcq-fb2fd3ec010fb7a98d0941e5",
     "sourceIndex": 43294,
     "kind": "practice",
-    "q": "A 79-year-old woman, three days after successful fibrinolysis for inferior ST-segment elevation myocardial infarction, has 30 minutes of new chest discomfort. Blood pressure is 128/76 mm Hg. A faint friction rub is audible. Repeat electrocardiography shows renewed ST-segment elevation confined to the inferior leads. What is the best next step?",
+    "q": "A 79-year-old woman, three days after successful fibrinolysis for inferior ST-segment elevation myocardial infarction, has new chest discomfort that eases when she sits forward. Blood pressure is 128/76 mm Hg. A faint friction rub is audible. Her repeat electrocardiogram is shown. What is the best next step?",
     "o": [
       "Start high-dose aspirin for pericarditis",
       "Refer for prompt coronary angiography",
@@ -704791,9 +704809,12 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**New chest discomfort with renewed ST-segment elevation after fibrinolysis signals recurrent ischemia and calls for prompt coronary arteriography, even when a friction rub is also heard.**\n\n**A. Start high-dose aspirin for pericarditis.** The rub suggests pericardial involvement, but it does not remove the concern raised by renewed regional ST-segment elevation. Aspirin 650 mg four times daily would fit pericardial pain, such as pain radiating to a trapezius muscle, without this change.\n**B. Refer for prompt coronary angiography.** Her inferior ST segments have risen again, so infarct extension or reinfarction is the concern and mechanical revascularization should be sought. Such recurrent ischemia is associated with a near tripling of mortality.\n**C. Arrange submaximal exercise stress testing.** This predischarge test is for stable patients after fibrinolysis who have not undergone revascularization. It would fit if she had remained free of symptoms and new electrocardiographic changes.\n**D. Obtain echocardiography for ventricular aneurysm.** Complications of a ventricular aneurysm usually appear weeks to months after infarction, not as this acute change on day three. This study would fit a double, diffuse or displaced apical impulse.\n\nTrap: Start high-dose aspirin for pericarditis is tempting because of the friction rub, but the renewed inferior ST-segment elevation points to recurrent ischemia.\n\nReference · Harrison 22e, Ch. 286, p. 2125.",
-    "ref": "Harrison 22e, Ch. 286, p. 2125",
-    "images": [],
+    "explanation": "**Her ST segments are raised in the inferior leads (second and third limb leads and aVF), with reciprocal depression in aVL and the right chest leads. This recurrent ischemia calls for prompt coronary arteriography, even with a friction rub.**\n\n**A. Start high-dose aspirin for pericarditis.** Her positional pain and rub suggest pericarditis, but that gives widespread ST elevation, with reciprocal depression only in lead aVR and occasionally V1. High-dose aspirin would fit that pattern.\n**B. Refer for prompt coronary angiography.** Her inferior ST segments have risen again, which may herald extension of the infarct or reinfarction. Such recurrent ischemia is associated with a near tripling of mortality, so mechanical revascularization should be sought.\n**C. Arrange submaximal exercise stress testing.** This predischarge test is for stable patients after fibrinolysis who have not undergone revascularization. It would fit if she had stayed free of symptoms and new electrocardiographic changes.\n**D. Obtain echocardiography for ventricular aneurysm.** Complications of a ventricular aneurysm usually appear weeks to months after infarction, not on day three. This study would fit a double, diffuse or displaced apical impulse.\n\nTrap: Start high-dose aspirin for pericarditis is tempting because of the positional pain and the rub, but ST elevation confined to the inferior leads with reciprocal depression points to recurrent ischemia.\n\nReference · Harrison 22e, Ch. 247, p. 1873, Ch. 281, p. 2079 and Ch. 286, p. 2125.",
+    "ref": "Harrison 22e, Ch. 247, p. 1873, Ch. 281, p. 2079 and Ch. 286, p. 2125",
+    "images": [
+      "data/mcq/images/fe7c54c1da61f57265a1.jpg"
+    ],
+    "imageCredit": "LITFL · Inferior STEMI, example 5 · Ed Burns and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/inferior-stemi-ecg-library/",
     "topic": 17,
     "law": false,
     "chapter": "ima-harrison-22e-ch286",
@@ -704801,43 +704822,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 286, p. 2125",
+      "locator": "Harrison 22e, Ch. 247, p. 1873, Ch. 281, p. 2079 and Ch. 286, p. 2125",
       "outcome": "VERIFIED",
-      "release": "v904"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Start high-dose aspirin for pericarditis.** The rub suggests pericardial involvement, but it does not remove the concern raised by renewed regional ST-segment elevation. Aspirin 650 mg four times daily would fit pericardial pain, such as pain radiating to a trapezius muscle, without this change."
+          "body": ". Start high-dose aspirin for pericarditis.** Her positional pain and rub suggest pericarditis, but that gives widespread ST elevation, with reciprocal depression only in lead aVR and occasionally V1. High-dose aspirin would fit that pattern."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Refer for prompt coronary angiography.** Her inferior ST segments have risen again, so infarct extension or reinfarction is the concern and mechanical revascularization should be sought. Such recurrent ischemia is associated with a near tripling of mortality."
+          "body": ". Refer for prompt coronary angiography.** Her inferior ST segments have risen again, which may herald extension of the infarct or reinfarction. Such recurrent ischemia is associated with a near tripling of mortality, so mechanical revascularization should be sought."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Arrange submaximal exercise stress testing.** This predischarge test is for stable patients after fibrinolysis who have not undergone revascularization. It would fit if she had remained free of symptoms and new electrocardiographic changes."
+          "body": ". Arrange submaximal exercise stress testing.** This predischarge test is for stable patients after fibrinolysis who have not undergone revascularization. It would fit if she had stayed free of symptoms and new electrocardiographic changes."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Obtain echocardiography for ventricular aneurysm.** Complications of a ventricular aneurysm usually appear weeks to months after infarction, not as this acute change on day three. This study would fit a double, diffuse or displaced apical impulse."
+          "body": ". Obtain echocardiography for ventricular aneurysm.** Complications of a ventricular aneurysm usually appear weeks to months after infarction, not on day three. This study would fit a double, diffuse or displaced apical impulse."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New chest discomfort with renewed ST-segment elevation after fibrinolysis signals recurrent ischemia and calls for prompt coronary arteriography, even when a friction rub is also heard.**\n"
+        "text": "**Her ST segments are raised in the inferior leads (second and third limb leads and aVF), with reciprocal depression in aVL and the right chest leads. This recurrent ischemia calls for prompt coronary arteriography, even with a friction rub.**\n"
       },
       {
         "options": [
@@ -704860,9 +704884,10 @@
         ]
       },
       {
-        "text": "\nTrap: Start high-dose aspirin for pericarditis is tempting because of the friction rub, but the renewed inferior ST-segment elevation points to recurrent ischemia.\n\nReference · Harrison 22e, Ch. 286, p. 2125."
+        "text": "\nTrap: Start high-dose aspirin for pericarditis is tempting because of the positional pain and the rub, but ST elevation confined to the inferior leads with reciprocal depression points to recurrent ischemia.\n\nReference · Harrison 22e, Ch. 247, p. 1873, Ch. 281, p. 2079 and Ch. 286, p. 2125."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-e13612f59aa144dd13936349",
@@ -722639,7 +722664,7 @@
     "id": "mcq-c62ebfe9e2095de1fdf9bdb5",
     "sourceIndex": 44362,
     "kind": "practice",
-    "q": "A 79-year-old man with diabetes has had crushing chest pain for an hour. His electrocardiogram shows ST depression in leads V1 to V3, with tall R waves in V1 and V2. Which electrocardiographic step is most appropriate next?",
+    "q": "A 79-year-old man with diabetes and a stent in his right coronary artery has had crushing chest pain for an hour. His electrocardiogram is shown. Which electrocardiographic step is most appropriate next?",
     "o": [
       "Record right-sided leads V3R and V4R",
       "Record posterior leads V7 through V9",
@@ -722651,9 +722676,12 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Chest pain with ST depression in V1 through V3 and tall R waves can be the mirror image of a posterior or lateral infarct. Leads V7 through V9 may show the acute changes directly.**\n\n**A. Record right-sided leads V3R and V4R.** These leads look for right ventricular involvement, for instance with an inferior infarct, and do not directly examine the posterior wall suggested here.\n**B. Record posterior leads V7 through V9.** His anterior lead changes can be reciprocal to injury at the back of the heart, which may produce no diagnostic Q waves in the conventional leads.\n**C. Repeat the standard leads in one hour.** This would suit persisting pain with a normal first tracing, since one normal tracing does not exclude infarction. His tracing already calls for a look at the posterior wall now.\n**D. Review his tracing from last year.** Comparison would help if tall R waves were an incidental finding in a man without symptoms. It cannot show what is happening in the posterior wall during this pain.\n\nTrap: Record right-sided leads V3R and V4R is tempting because it also adds leads in acute infarction, but ST depression in V1 through V3 with tall R waves points to the posterior wall.\n\nReference · Harrison 22e, Ch. 247, p. 1873",
-    "ref": "Harrison 22e, Ch. 247, p. 1873",
-    "images": [],
+    "explanation": "**ST segments are depressed in leads V1 to V3, with upright T waves in V2 and V3. In crushing chest pain this can be the mirror image of posterior injury, which leads V7 through V9 may show directly.**\n\n**A. Record right-sided leads V3R and V4R.** His stent in the right coronary artery makes right ventricular ischemia plausible, but these leads do not examine the posterior wall. They would fit clear ST elevation in the inferior leads.\n**B. Record posterior leads V7 through V9.** ST depression in the right chest leads can be reciprocal to posterior ischemia, an equivalent of ST-elevation infarction. The conventional leads may show no diagnostic Q waves.\n**C. Repeat the standard leads in one hour.** This would suit persisting pain with a normal first tracing, since one normal tracing does not exclude infarction. His tracing already calls for a look at the posterior wall now.\n**D. Review his tracing from last year.** An old tracing would help if this were an incidental finding in a man without symptoms. It cannot show what is happening in the posterior wall during this pain.\n\nTrap: Record right-sided leads V3R and V4R is tempting because it also adds leads in acute infarction, but ST depression in the right chest leads points to the posterior wall.\n\nReference · Harrison 22e, Ch. 247, pp. 1872, 1873.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1872, 1873",
+    "images": [
+      "data/mcq/images/6d732026c726f8e9281a.jpg"
+    ],
+    "imageCredit": "LITFL · Posterior Myocardial Infarction, example 3a · Robert Buttner and Ed Burns (CC BY-NC-SA 4.0) · https://litfl.com/posterior-myocardial-infarction-ecg-library/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -722661,23 +722689,26 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, p. 1873",
+      "locator": "Harrison 22e, Ch. 247, pp. 1872, 1873",
       "outcome": "VERIFIED",
-      "release": "v915"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Record right-sided leads V3R and V4R.** These leads look for right ventricular involvement, for instance with an inferior infarct, and do not directly examine the posterior wall suggested here."
+          "body": ". Record right-sided leads V3R and V4R.** His stent in the right coronary artery makes right ventricular ischemia plausible, but these leads do not examine the posterior wall. They would fit clear ST elevation in the inferior leads."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Record posterior leads V7 through V9.** His anterior lead changes can be reciprocal to injury at the back of the heart, which may produce no diagnostic Q waves in the conventional leads."
+          "body": ". Record posterior leads V7 through V9.** ST depression in the right chest leads can be reciprocal to posterior ischemia, an equivalent of ST-elevation infarction. The conventional leads may show no diagnostic Q waves."
         }
       ],
       [
@@ -722691,13 +722722,13 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Review his tracing from last year.** Comparison would help if tall R waves were an incidental finding in a man without symptoms. It cannot show what is happening in the posterior wall during this pain."
+          "body": ". Review his tracing from last year.** An old tracing would help if this were an incidental finding in a man without symptoms. It cannot show what is happening in the posterior wall during this pain."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Chest pain with ST depression in V1 through V3 and tall R waves can be the mirror image of a posterior or lateral infarct. Leads V7 through V9 may show the acute changes directly.**\n"
+        "text": "**ST segments are depressed in leads V1 to V3, with upright T waves in V2 and V3. In crushing chest pain this can be the mirror image of posterior injury, which leads V7 through V9 may show directly.**\n"
       },
       {
         "options": [
@@ -722720,9 +722751,10 @@
         ]
       },
       {
-        "text": "\nTrap: Record right-sided leads V3R and V4R is tempting because it also adds leads in acute infarction, but ST depression in V1 through V3 with tall R waves points to the posterior wall.\n\nReference · Harrison 22e, Ch. 247, p. 1873"
+        "text": "\nTrap: Record right-sided leads V3R and V4R is tempting because it also adds leads in acute infarction, but ST depression in the right chest leads points to the posterior wall.\n\nReference · Harrison 22e, Ch. 247, pp. 1872, 1873."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-12dfe60ffdb51a786c4bc20e",
@@ -722817,7 +722849,7 @@
     "id": "mcq-d8f9f94b077a089b28186cb8",
     "sourceIndex": 44364,
     "kind": "practice",
-    "q": "An 82-year-old woman with heart failure takes digoxin and reports a week of weakness. Compared with her previous electrocardiogram, there is new ST-segment depression, a longer QT interval and prominent U waves. Which statement best describes her tracing?",
+    "q": "An 82-year-old woman with heart failure reports a week of fatigue and poor appetite since her digoxin dose was raised. Her previous electrocardiogram was normal; leads V1 to V6 of today's are shown. Which statement best describes her tracing?",
     "o": [
       "Her tracing reflects the expected effect of digoxin therapy",
       "Her tracing reflects a low serum potassium concentration",
@@ -722829,9 +722861,12 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**New ST-segment depression with a longer QT interval and prominent U waves indicates low potassium. Digoxin can also alter the ST segment, but it shortens the QT interval.**\n\n**A. Her tracing reflects the expected effect of digoxin therapy.** Digitalis shortens the QT interval, often with a scooped ST-T complex, whereas her interval has lengthened. A shortened interval with this scooping would fit her drug.\n**B. Her tracing reflects a low serum potassium concentration.** Low potassium prolongs ventricular repolarization, often with prominent U waves, and can depress the ST segment. Her three new findings fit this one disturbance.\n**C. Her tracing reflects subendocardial ischemia of the ventricle.** Low potassium can mimic the ST depression of ischemia, and her prominent U waves with longer repolarization favor that mimic. Ischemia would be favored by new ST depression with ischemic chest pain and no such repolarization findings.\n**D. Her tracing reflects a low serum calcium concentration.** Low calcium also lengthens the QT interval, typically through its ST portion. It would fit a long ST segment without the prominent U waves seen here.\n\nTrap: Her tracing reflects the expected effect of digoxin therapy is tempting because she takes the drug and it can depress the ST segment, but digoxin shortens the QT interval and hers is longer.\n\nReference · Harrison 22e, Ch. 247, pp. 1873–1874.",
-    "ref": "Harrison 22e, Ch. 247, pp. 1873–1874",
-    "images": [],
+    "explanation": "**The chest leads show ST-segment depression and inverted T waves that run into large, broad U waves before the next P wave. This prolonged repolarization reflects low potassium, whereas digoxin shortens the QT interval.**\n\n**A. Her tracing reflects the expected effect of digoxin therapy.** Digitalis shortens the QT interval, often with a characteristic scooping of the ST-T complex, whereas her repolarization is long. A short interval with this scooping would fit her drug.\n**B. Her tracing reflects a low serum potassium concentration.** Low potassium prolongs ventricular repolarization, often with prominent U waves. It can also depress the ST segment, so her findings fit this single disturbance.\n**C. Her tracing reflects subendocardial ischemia of the ventricle.** Low potassium can mimic the ST depression of ischemia, and her prominent U waves favor that mimic. Ischemia would be favored by ischemic chest pain and ST depression without U waves.\n**D. Her tracing reflects a low serum calcium concentration.** Low calcium also prolongs the QT interval, typically through its ST portion. It would fit a long, flat ST segment without the prominent U waves seen here.\n\nTrap: Her tracing reflects the expected effect of digoxin therapy is tempting after a dose increase, but digoxin shortens the QT interval and does not explain her large U waves.\n\nReference · Harrison 22e, Ch. 247, pp. 1872, 1873, 1874.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1872, 1873, 1874",
+    "images": [
+      "data/mcq/images/603bf9a4f22812579ca9.jpg"
+    ],
+    "imageCredit": "LITFL · Hypokalaemia ECG changes, example 1 · Ed Burns and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/hypokalaemia-ecg-library/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -722839,43 +722874,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, pp. 1873–1874",
+      "locator": "Harrison 22e, Ch. 247, pp. 1872, 1873, 1874",
       "outcome": "VERIFIED",
-      "release": "v915"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Her tracing reflects the expected effect of digoxin therapy.** Digitalis shortens the QT interval, often with a scooped ST-T complex, whereas her interval has lengthened. A shortened interval with this scooping would fit her drug."
+          "body": ". Her tracing reflects the expected effect of digoxin therapy.** Digitalis shortens the QT interval, often with a characteristic scooping of the ST-T complex, whereas her repolarization is long. A short interval with this scooping would fit her drug."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Her tracing reflects a low serum potassium concentration.** Low potassium prolongs ventricular repolarization, often with prominent U waves, and can depress the ST segment. Her three new findings fit this one disturbance."
+          "body": ". Her tracing reflects a low serum potassium concentration.** Low potassium prolongs ventricular repolarization, often with prominent U waves. It can also depress the ST segment, so her findings fit this single disturbance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her tracing reflects subendocardial ischemia of the ventricle.** Low potassium can mimic the ST depression of ischemia, and her prominent U waves with longer repolarization favor that mimic. Ischemia would be favored by new ST depression with ischemic chest pain and no such repolarization findings."
+          "body": ". Her tracing reflects subendocardial ischemia of the ventricle.** Low potassium can mimic the ST depression of ischemia, and her prominent U waves favor that mimic. Ischemia would be favored by ischemic chest pain and ST depression without U waves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Her tracing reflects a low serum calcium concentration.** Low calcium also lengthens the QT interval, typically through its ST portion. It would fit a long ST segment without the prominent U waves seen here."
+          "body": ". Her tracing reflects a low serum calcium concentration.** Low calcium also prolongs the QT interval, typically through its ST portion. It would fit a long, flat ST segment without the prominent U waves seen here."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New ST-segment depression with a longer QT interval and prominent U waves indicates low potassium. Digoxin can also alter the ST segment, but it shortens the QT interval.**\n"
+        "text": "**The chest leads show ST-segment depression and inverted T waves that run into large, broad U waves before the next P wave. This prolonged repolarization reflects low potassium, whereas digoxin shortens the QT interval.**\n"
       },
       {
         "options": [
@@ -722898,9 +722936,10 @@
         ]
       },
       {
-        "text": "\nTrap: Her tracing reflects the expected effect of digoxin therapy is tempting because she takes the drug and it can depress the ST segment, but digoxin shortens the QT interval and hers is longer.\n\nReference · Harrison 22e, Ch. 247, pp. 1873–1874."
+        "text": "\nTrap: Her tracing reflects the expected effect of digoxin therapy is tempting after a dose increase, but digoxin shortens the QT interval and does not explain her large U waves.\n\nReference · Harrison 22e, Ch. 247, pp. 1872, 1873, 1874."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-758c64d0e0a6c63011985a4d",
@@ -722995,7 +723034,7 @@
     "id": "mcq-4fe048330eaffd128c17c261",
     "sourceIndex": 44366,
     "kind": "practice",
-    "q": "A 79-year-old woman had an ischemic stroke 6 weeks ago, with no cause found. Today her pulse is irregular. Two days of ambulatory electrocardiography show repeated short bursts of rapid, irregular, narrow complexes, with a P wave before each complex. Which statement best describes her rhythm?",
+    "q": "A 79-year-old woman had an ischemic stroke 6 weeks ago, with no cause found. She has had two spells of irregular palpitations since. Rhythm strips recorded during a spell are shown. Which statement best describes her rhythm?",
     "o": [
       "The recording shows conducted atrial ectopy, which can precede fibrillation",
       "The recording shows paroxysmal atrial fibrillation, which can lengthen with time",
@@ -723007,9 +723046,12 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**A P wave before each complex shows organized atrial activity, so these irregular bursts are not atrial fibrillation. Such ectopy can precede fibrillation, which matters after an unexplained stroke.**\n\n**A. The recording shows conducted atrial ectopy, which can precede fibrillation.** Her irregular pulse and rapid bursts suggest fibrillation, but a P wave before each narrow complex points to conducted atrial ectopy. Sporadic ectopic beats and short atrial runs typically come before frank fibrillation, and insertable cardiac monitors have detected it in up to 8.9% of patients within 6 months after a stroke of unknown cause, so longer monitoring is worthwhile.\n**B. The recording shows paroxysmal atrial fibrillation, which can lengthen with time.** Fibrillation lacks organized atrial activity, whereas each of her complexes follows a P wave. This would be right if her short, self-ending irregular bursts had no P waves.\n**C. The recording shows persistent atrial fibrillation, which responds less to drugs.** Persistent fibrillation is continuous for more than 7 days and less than 1 year, whereas her bursts are short and show P waves. This would be right if an irregular rhythm without P waves had continued for longer than 7 days, a stage at which antiarrhythmic drugs are not as effective.\n**D. The recording shows nonconducted atrial ectopy, which stops short of the ventricles.** A nonconducted premature atrial beat is not followed by a ventricular complex, whereas her bursts consist of narrow ventricular complexes. This would be right if the recording showed early P waves with no complex after them.\n\nTrap: The recording shows paroxysmal atrial fibrillation, which can lengthen with time, is tempting with an irregular pulse and irregular bursts after a stroke, but a P wave precedes each complex.\n\nReference · Harrison 22e, Ch. 258, pp. 1947–1948.",
-    "ref": "Harrison 22e, Ch. 258, pp. 1947–1948",
-    "images": [],
+    "explanation": "**The rhythm is irregular, but a P wave precedes each ventricular complex, best seen in lead V1. This is atrial ectopy, which can precede atrial fibrillation and so matters after an unexplained stroke.**\n\n**A. The recording shows conducted atrial ectopy, which can precede fibrillation.** Early beats, each with its own P wave, interrupt sinus rhythm and conduct to the ventricles. Insertable cardiac monitors have detected fibrillation in up to 8.9% of patients within 6 months after a stroke of unknown cause, so longer monitoring is worthwhile.\n**B. The recording shows paroxysmal atrial fibrillation, which can lengthen with time.** Fibrillation lacks organized atrial activity, whereas each of her complexes follows a P wave. It would fit short, self-ending irregular episodes without P waves.\n**C. The recording shows persistent atrial fibrillation, which responds less to drugs.** Persistent fibrillation continues for more than 7 days, and her P waves exclude fibrillation at this moment. It would fit an irregular rhythm without P waves of that duration, a stage at which antiarrhythmic drugs are not as effective.\n**D. The recording shows nonconducted atrial ectopy, which stops short of the ventricles.** A nonconducted early atrial beat is not followed by a ventricular complex, whereas her early P waves are. It would fit early P waves with a pause and no complex after them.\n\nTrap: The recording shows paroxysmal atrial fibrillation, which can lengthen with time, is tempting with irregular palpitations after a stroke, but a P wave precedes each complex.\n\nReference · Harrison 22e, Ch. 253, p. 1932 and Ch. 258, pp. 1947–1948.",
+    "ref": "Harrison 22e, Ch. 253, p. 1932 and Ch. 258, pp. 1947–1948",
+    "images": [
+      "data/mcq/images/a289428816bc672344a4.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC13616550 (Figure 1) · Shah M et al., JACC Case Reports (2026) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC13616550/",
     "topic": 41,
     "law": false,
     "chapter": "ima-harrison-22e-ch258",
@@ -723017,43 +723059,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 258, pp. 1947–1948",
+      "locator": "Harrison 22e, Ch. 253, p. 1932 and Ch. 258, pp. 1947–1948",
       "outcome": "VERIFIED",
-      "release": "v915"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". The recording shows conducted atrial ectopy, which can precede fibrillation.** Her irregular pulse and rapid bursts suggest fibrillation, but a P wave before each narrow complex points to conducted atrial ectopy. Sporadic ectopic beats and short atrial runs typically come before frank fibrillation, and insertable cardiac monitors have detected it in up to 8.9% of patients within 6 months after a stroke of unknown cause, so longer monitoring is worthwhile."
+          "body": ". The recording shows conducted atrial ectopy, which can precede fibrillation.** Early beats, each with its own P wave, interrupt sinus rhythm and conduct to the ventricles. Insertable cardiac monitors have detected fibrillation in up to 8.9% of patients within 6 months after a stroke of unknown cause, so longer monitoring is worthwhile."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". The recording shows paroxysmal atrial fibrillation, which can lengthen with time.** Fibrillation lacks organized atrial activity, whereas each of her complexes follows a P wave. This would be right if her short, self-ending irregular bursts had no P waves."
+          "body": ". The recording shows paroxysmal atrial fibrillation, which can lengthen with time.** Fibrillation lacks organized atrial activity, whereas each of her complexes follows a P wave. It would fit short, self-ending irregular episodes without P waves."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". The recording shows persistent atrial fibrillation, which responds less to drugs.** Persistent fibrillation is continuous for more than 7 days and less than 1 year, whereas her bursts are short and show P waves. This would be right if an irregular rhythm without P waves had continued for longer than 7 days, a stage at which antiarrhythmic drugs are not as effective."
+          "body": ". The recording shows persistent atrial fibrillation, which responds less to drugs.** Persistent fibrillation continues for more than 7 days, and her P waves exclude fibrillation at this moment. It would fit an irregular rhythm without P waves of that duration, a stage at which antiarrhythmic drugs are not as effective."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". The recording shows nonconducted atrial ectopy, which stops short of the ventricles.** A nonconducted premature atrial beat is not followed by a ventricular complex, whereas her bursts consist of narrow ventricular complexes. This would be right if the recording showed early P waves with no complex after them."
+          "body": ". The recording shows nonconducted atrial ectopy, which stops short of the ventricles.** A nonconducted early atrial beat is not followed by a ventricular complex, whereas her early P waves are. It would fit early P waves with a pause and no complex after them."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A P wave before each complex shows organized atrial activity, so these irregular bursts are not atrial fibrillation. Such ectopy can precede fibrillation, which matters after an unexplained stroke.**\n"
+        "text": "**The rhythm is irregular, but a P wave precedes each ventricular complex, best seen in lead V1. This is atrial ectopy, which can precede atrial fibrillation and so matters after an unexplained stroke.**\n"
       },
       {
         "options": [
@@ -723076,9 +723121,10 @@
         ]
       },
       {
-        "text": "\nTrap: The recording shows paroxysmal atrial fibrillation, which can lengthen with time, is tempting with an irregular pulse and irregular bursts after a stroke, but a P wave precedes each complex.\n\nReference · Harrison 22e, Ch. 258, pp. 1947–1948."
+        "text": "\nTrap: The recording shows paroxysmal atrial fibrillation, which can lengthen with time, is tempting with irregular palpitations after a stroke, but a P wave precedes each complex.\n\nReference · Harrison 22e, Ch. 253, p. 1932 and Ch. 258, pp. 1947–1948."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-55a918fb35a96b4f08d795ab",
@@ -723444,7 +723490,7 @@
     "id": "mcq-8db93b8ee5605e971bdcc9ce",
     "sourceIndex": 44371,
     "kind": "practice",
-    "q": "An 86-year-old woman taking amiodarone for atrial fibrillation is brought from home drowsy. Her electrocardiogram shows sinus bradycardia at 44 beats per minute, a prolonged Q-T interval and a dome-shaped deflection where each ventricular complex ends. What most likely explains her electrocardiogram?",
+    "q": "An 86-year-old woman is brought in drowsy. Her amiodarone dose was doubled two weeks ago, and she has taken calcium since a thyroidectomy. Leads V3 to V5 of her electrocardiogram are shown. What most likely explains her electrocardiogram?",
     "o": [
       "Amiodarone therapy",
       "Hypocalcemia",
@@ -723456,9 +723502,12 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**A convex hump at the J point with bradycardia and a long Q-T interval points to systemic hypothermia, even in a patient taking a drug that prolongs repolarization.**\n\n**A. Amiodarone therapy.** Amiodarone prolongs the Q-T interval and would be a strong explanation if that were the main change in her waveform. It does not account for the dome-shaped deflection at the end of each ventricular complex.\n**B. Hypocalcemia.** A low calcium level typically prolongs the Q-T interval through the S-T segment. It would be favored by that long segment rather than a hump where the segment begins.\n**C. Systemic hypothermia.** Her deflection is the convex J-point elevation called the Osborn wave, and it comes with bradycardia and prolonged repolarization. Her core temperature should be measured.\n**D. Subarachnoid hemorrhage.** This can cause marked Q-T prolongation, sometimes with deep, wide T-wave inversions, which would favor it. Her distinctive finding is instead a J-point hump.\n\nTrap: Amiodarone therapy is tempting because the drug is on her medication list and lengthens the Q-T interval, but it does not explain the convex hump at the J point.\n\nReference · Harrison 22e, Ch. 247, pp. 1874–1875",
+    "explanation": "**A separate, dome-shaped hump follows each ventricular complex at the J point, with a slow rate and a long Q-T interval. This Osborn wave points to systemic hypothermia, even in a patient taking amiodarone.**\n\n**A. Amiodarone therapy.** Amiodarone prolongs the Q-T interval and would be a strong explanation if that were the main change. It does not account for the hump at the end of each ventricular complex.\n**B. Hypocalcemia.** Hypocalcemia after thyroidectomy is plausible, and it typically prolongs the Q-T interval through the ST portion. It would fit a long, flat ST segment without a hump where that segment begins.\n**C. Systemic hypothermia.** The convex elevation of the J point is the Osborn wave, and it comes with bradycardia and prolonged repolarization. Her core temperature should be measured.\n**D. Subarachnoid hemorrhage.** This can cause marked Q-T prolongation, sometimes with deep, wide T-wave inversions, which would favor it. Her T waves are upright, and her distinctive finding is a hump at the J point.\n\nTrap: Amiodarone therapy is tempting because her dose was doubled and the drug lengthens the Q-T interval, but it does not explain the hump at the J point.\n\nReference · Harrison 22e, Ch. 247, pp. 1874–1875.",
     "ref": "Harrison 22e, Ch. 247, pp. 1874–1875",
-    "images": [],
+    "images": [
+      "data/mcq/images/5827d86be66d5a674274.jpg"
+    ],
+    "imageCredit": "LITFL · Osborn Wave (J Wave), example 3 · Mike Cadogan and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/osborn-wave-j-wave-ecg-library/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -723466,43 +723515,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, pp. 1874–1875",
+      "locator": "Harrison 22e, Ch. 247, pp. 1874–1875",
       "outcome": "VERIFIED",
-      "release": "v915"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Amiodarone therapy.** Amiodarone prolongs the Q-T interval and would be a strong explanation if that were the main change in her waveform. It does not account for the dome-shaped deflection at the end of each ventricular complex."
+          "body": ". Amiodarone therapy.** Amiodarone prolongs the Q-T interval and would be a strong explanation if that were the main change. It does not account for the hump at the end of each ventricular complex."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Hypocalcemia.** A low calcium level typically prolongs the Q-T interval through the S-T segment. It would be favored by that long segment rather than a hump where the segment begins."
+          "body": ". Hypocalcemia.** Hypocalcemia after thyroidectomy is plausible, and it typically prolongs the Q-T interval through the ST portion. It would fit a long, flat ST segment without a hump where that segment begins."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Systemic hypothermia.** Her deflection is the convex J-point elevation called the Osborn wave, and it comes with bradycardia and prolonged repolarization. Her core temperature should be measured."
+          "body": ". Systemic hypothermia.** The convex elevation of the J point is the Osborn wave, and it comes with bradycardia and prolonged repolarization. Her core temperature should be measured."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Subarachnoid hemorrhage.** This can cause marked Q-T prolongation, sometimes with deep, wide T-wave inversions, which would favor it. Her distinctive finding is instead a J-point hump."
+          "body": ". Subarachnoid hemorrhage.** This can cause marked Q-T prolongation, sometimes with deep, wide T-wave inversions, which would favor it. Her T waves are upright, and her distinctive finding is a hump at the J point."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A convex hump at the J point with bradycardia and a long Q-T interval points to systemic hypothermia, even in a patient taking a drug that prolongs repolarization.**\n"
+        "text": "**A separate, dome-shaped hump follows each ventricular complex at the J point, with a slow rate and a long Q-T interval. This Osborn wave points to systemic hypothermia, even in a patient taking amiodarone.**\n"
       },
       {
         "options": [
@@ -723525,9 +723577,10 @@
         ]
       },
       {
-        "text": "\nTrap: Amiodarone therapy is tempting because the drug is on her medication list and lengthens the Q-T interval, but it does not explain the convex hump at the J point.\n\nReference · Harrison 22e, Ch. 247, pp. 1874–1875"
+        "text": "\nTrap: Amiodarone therapy is tempting because her dose was doubled and the drug lengthens the Q-T interval, but it does not explain the hump at the J point.\n\nReference · Harrison 22e, Ch. 247, pp. 1874–1875."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-86e8e16296904d7091b7173e",
@@ -742192,7 +742245,9 @@
       {
         "text": "\nTrap: Arrange an exercise stress test after discharge looks reasonable once he is comfortable with normal troponin, but this pattern suggests severe obstruction with or without cardiac enzyme elevation.\n\nReference · Harrison 22e, Ch. 247, pp. 1873, 1874 and Ch. 285, pp. 2109, 2111."
       }
-    ]
+    ],
+    "retired": true,
+    "retiredReason": "same-decision twin of mcq-886d5fc426e3ee2ff26b15c4"
   },
   {
     "id": "mcq-92c9326671fede2d66dc4660",
@@ -742287,7 +742342,7 @@
     "id": "mcq-ca112b41bf6d64331ba4750e",
     "sourceIndex": 44493,
     "kind": "practice",
-    "q": "An 83-year-old woman with an old anterior infarction and paroxysmal atrial fibrillation has had two sudden faints this week. Electrocardiography shows sinus rhythm at 54 beats per minute, prominent U waves and a corrected Q-T interval of 580 ms. Which rhythm most likely caused the faints?",
+    "q": "An 83-year-old woman with an old myocardial infarction and paroxysmal atrial fibrillation has had two sudden faints this week. Her electrocardiogram is shown. Which rhythm most likely caused the faints?",
     "o": [
       "Scar-related monomorphic ventricular tachycardia",
       "Torsades des pointes ventricular tachycardia",
@@ -742299,9 +742354,12 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**Marked repolarization prolongation with prominent U waves signals susceptibility to torsades des pointes, which best explains her sudden faints.**\n\n**A. Scar-related monomorphic ventricular tachycardia.** Her old infarction makes this a reasonable concern, but it does not account for the long Q-T interval and U waves. It would move ahead if repolarization were normal and a recording showed a uniform broad-complex tachycardia.\n**B. Torsades des pointes ventricular tachycardia.** Her corrected Q-T interval of 580 ms with prominent U waves marks a risk of this rhythm, particularly when due to low potassium, certain drugs or an inherited channel disorder. Her potassium level and medicines need prompt review.\n**C. Sinus arrest after atrial fibrillation stops.** Her intermittent atrial arrhythmia raises this possibility, but the tracing points instead to a ventricular repolarization hazard. It would be the answer if monitoring during a faint showed a long pause as fibrillation ended.\n**D. Intermittent complete atrioventricular block.** High potassium can disturb atrioventricular conduction, but its pattern includes peaked T waves and later widening of the ventricular complex, unlike her findings. Block would be the answer if a recording during a faint showed atrioventricular dissociation, with P waves unrelated to the ventricular complexes and a ventricular rate slower than the atrial rate.\n\nTrap: Scar-related monomorphic ventricular tachycardia is tempting after an infarction, but the marked Q-T prolongation with prominent U waves points to torsades des pointes.\n\nReference · Harrison 22e, Ch. 247, pp. 1874, 1875 and Ch. 252, pp. 1925, 1926.",
-    "ref": "Harrison 22e, Ch. 247, pp. 1874, 1875 and Ch. 252, pp. 1925, 1926",
-    "images": [],
+    "explanation": "**Her broad T waves merge with prominent U waves in the chest leads (arrows), and the Q-T interval exceeds half the R-R interval despite a slow rate. This prolonged repolarization indicates increased susceptibility to torsades des pointes.**\n\n**A. Scar-related monomorphic ventricular tachycardia.** Her old infarction makes this a reasonable concern, but it does not explain the long Q-T interval or the U waves. It would move ahead if repolarization were normal and a recording showed a uniform broad-complex tachycardia.\n**B. Torsades des pointes ventricular tachycardia.** Her tracing marks a risk of this rhythm, particularly when the change is due to low potassium, certain drugs or an inherited channel disorder. Her potassium level and medicines need prompt review.\n**C. Sinus arrest after atrial fibrillation stops.** Her intermittent atrial fibrillation raises this possibility, but the tracing shows sinus rhythm with a ventricular repolarization hazard. It would be the answer if monitoring during a faint showed a long pause as fibrillation ended.\n**D. Intermittent complete atrioventricular block.** Every P wave on her tracing is followed by a narrow ventricular complex, so nothing here suggests this block. Block would be the answer if a recording during a faint showed P waves unrelated to the ventricular complexes and a ventricular rate slower than the atrial rate.\n\nTrap: Scar-related monomorphic ventricular tachycardia is tempting after an infarction, but the long Q-T interval with prominent U waves points to torsades des pointes.\n\nReference · Harrison 22e, Ch. 247, p. 1875, Ch. 251, pp. 1919, 1922, Ch. 252, pp. 1925, 1926 and Ch. 261, pp. 1963, 1964.",
+    "ref": "Harrison 22e, Ch. 247, p. 1875, Ch. 251, pp. 1919, 1922, Ch. 252, pp. 1925, 1926 and Ch. 261, pp. 1963, 1964",
+    "images": [
+      "data/mcq/images/b7e0a0245069afaf1f84.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC6374786 (Figure 1) · Caron M et al., Case Reports in Gastrointestinal Medicine (2019) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC6374786/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -742309,43 +742367,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, pp. 1874–1875",
+      "locator": "Harrison 22e, Ch. 247, p. 1875, Ch. 251, pp. 1919, 1922, Ch. 252, pp. 1925, 1926 and Ch. 261, pp. 1963, 1964",
       "outcome": "VERIFIED",
-      "release": "v925"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Scar-related monomorphic ventricular tachycardia.** Her old infarction makes this a reasonable concern, but it does not account for the long Q-T interval and U waves. It would move ahead if repolarization were normal and a recording showed a uniform broad-complex tachycardia."
+          "body": ". Scar-related monomorphic ventricular tachycardia.** Her old infarction makes this a reasonable concern, but it does not explain the long Q-T interval or the U waves. It would move ahead if repolarization were normal and a recording showed a uniform broad-complex tachycardia."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Torsades des pointes ventricular tachycardia.** Her corrected Q-T interval of 580 ms with prominent U waves marks a risk of this rhythm, particularly when due to low potassium, certain drugs or an inherited channel disorder. Her potassium level and medicines need prompt review."
+          "body": ". Torsades des pointes ventricular tachycardia.** Her tracing marks a risk of this rhythm, particularly when the change is due to low potassium, certain drugs or an inherited channel disorder. Her potassium level and medicines need prompt review."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sinus arrest after atrial fibrillation stops.** Her intermittent atrial arrhythmia raises this possibility, but the tracing points instead to a ventricular repolarization hazard. It would be the answer if monitoring during a faint showed a long pause as fibrillation ended."
+          "body": ". Sinus arrest after atrial fibrillation stops.** Her intermittent atrial fibrillation raises this possibility, but the tracing shows sinus rhythm with a ventricular repolarization hazard. It would be the answer if monitoring during a faint showed a long pause as fibrillation ended."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Intermittent complete atrioventricular block.** High potassium can disturb atrioventricular conduction, but its pattern includes peaked T waves and later widening of the ventricular complex, unlike her findings. Block would be the answer if a recording during a faint showed atrioventricular dissociation, with P waves unrelated to the ventricular complexes and a ventricular rate slower than the atrial rate."
+          "body": ". Intermittent complete atrioventricular block.** Every P wave on her tracing is followed by a narrow ventricular complex, so nothing here suggests this block. Block would be the answer if a recording during a faint showed P waves unrelated to the ventricular complexes and a ventricular rate slower than the atrial rate."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Marked repolarization prolongation with prominent U waves signals susceptibility to torsades des pointes, which best explains her sudden faints.**\n"
+        "text": "**Her broad T waves merge with prominent U waves in the chest leads (arrows), and the Q-T interval exceeds half the R-R interval despite a slow rate. This prolonged repolarization indicates increased susceptibility to torsades des pointes.**\n"
       },
       {
         "options": [
@@ -742368,18 +742429,19 @@
         ]
       },
       {
-        "text": "\nTrap: Scar-related monomorphic ventricular tachycardia is tempting after an infarction, but the marked Q-T prolongation with prominent U waves points to torsades des pointes.\n\nReference · Harrison 22e, Ch. 247, pp. 1874, 1875 and Ch. 252, pp. 1925, 1926."
+        "text": "\nTrap: Scar-related monomorphic ventricular tachycardia is tempting after an infarction, but the long Q-T interval with prominent U waves points to torsades des pointes.\n\nReference · Harrison 22e, Ch. 247, p. 1875, Ch. 251, pp. 1919, 1922, Ch. 252, pp. 1925, 1926 and Ch. 261, pp. 1963, 1964."
       }
     ],
     "he": {
-      "q": "בת 83 עם אוטם קדמי ישן ופרפור עליות התקפי (Paroxysmal), התעלפה השבוע פעמיים באופן פתאומי. באק\"ג קצב סינוס 54 לדקה, גלי U בולטים ו-QTc של 580 מילישניות. איזו הפרעת קצב היא הגורם הסביר ביותר להתעלפויות?",
+      "q": "בת 83 עם אוטם ישן בשריר הלב ופרפור עליות התקפי (Paroxysmal), התעלפה השבוע פעמיים באופן פתאומי. מצורף האק\"ג שלה. איזו הפרעת קצב היא הגורם הסביר ביותר להתעלפויות?",
       "o": [
         "Monomorphic Ventricular Tachycardia שמקורה בצלקת",
         "Ventricular Tachycardia מסוג Torsades de Pointes",
         "Sinus Arrest לאחר סיום פרפור העליות",
         "חסם עלייתי חדרי מלא לסירוגין"
       ]
-    }
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-931fbd1aafac6315fa4e07e5",
@@ -742475,7 +742537,7 @@
     "id": "mcq-60207fb9e99c329dcebf974c",
     "sourceIndex": 44495,
     "kind": "practice",
-    "q": "A 77-year-old woman, a former heavy smoker, has a year of worsening exertional breathlessness. Her electrocardiogram shows a frontal axis of 120 degrees and ventricular complexes of 94 ms. In lead V1 the R wave exceeds the S wave. What best explains these findings?",
+    "q": "A 77-year-old woman, a former heavy smoker, has a year of worsening exertional breathlessness. Her electrocardiogram is shown. What best explains her tracing?",
     "o": [
       "Hyperinflated lungs with a low-lying heart",
       "Block of the posterior fascicle of the left bundle",
@@ -742487,9 +742549,12 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**A dominant R wave in lead V1 with a rightward axis and narrow complexes indicates right ventricular hypertrophy from a sustained pressure load, even when smoking suggests other explanations.**\n\n**A. Hyperinflated lungs with a low-lying heart.** Emphysema more typically diminishes the r waves in right to middle chest leads, whereas her lead V1 has a dominant R wave. It would fit if small r waves barely grew across those leads.\n**B. Block of the posterior fascicle of the left bundle.** This block shifts the axis rightward without substantially widening the complex, but as an isolated finding it is extremely rare and other causes must be excluded. Her dominant R wave in lead V1 points to such a cause.\n**C. Sustained pressure overload of the right ventricle.** Her axis of 120 degrees is rightward, and the R wave exceeds the S wave in lead V1. Together these are the usual pattern of a right ventricle thickened by working against high pressure.\n**D. Complete block of the right bundle branch.** Complete bundle branch block widens the ventricular complex beyond 120 ms, and hers lasts 94 ms. It would fit a wide complex with an rSR' shape in lead V1.\n\nTrap: Hyperinflated lungs with a low-lying heart is tempting in a former heavy smoker with a rightward axis, but emphysema does not typically produce a dominant R wave in lead V1.\n\nReference · Harrison 22e, Ch. 247, pp. 1870, 1871, 1872.",
+    "explanation": "**Lead V1 shows a tall R wave, leads I and aVL are mainly negative, and the complexes are narrow. This pattern, with inverted T waves in the right chest leads, indicates right ventricular hypertrophy from a sustained pressure load.**\n\n**A. Hyperinflated lungs with a low-lying heart.** Emphysema more typically diminishes the r waves in right to middle chest leads, whereas her lead V1 has a tall R wave. It would fit if small r waves barely grew across those leads.\n**B. Block of the posterior fascicle of the left bundle.** This block shifts the axis rightward without substantially widening the complex, but it is extremely rare as an isolated finding and other causes must be excluded. Her tall R wave in lead V1 points to such a cause.\n**C. Sustained pressure overload of the right ventricle.** The mainly negative lead I and upright inferior leads place her axis to the right, and the R wave exceeds the S wave in lead V1. Together these are the usual pattern of a right ventricle thickened by a sustained, severe pressure load.\n**D. Complete block of the right bundle branch.** Complete bundle branch block widens the ventricular complex to at least 120 ms, and hers is clearly narrower. It would fit a wide complex with an rSR' shape in lead V1.\n\nTrap: Hyperinflated lungs with a low-lying heart is tempting in a former heavy smoker, but emphysema does not typically produce a tall R wave in lead V1.\n\nReference · Harrison 22e, Ch. 247, pp. 1870, 1871, 1872.",
     "ref": "Harrison 22e, Ch. 247, pp. 1870, 1871, 1872",
-    "images": [],
+    "images": [
+      "data/mcq/images/e1be825ddd86359bc95e.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC12993244 (Figure 1) · Moujahid M et al., Cureus (2026) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC12993244/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -742497,9 +742562,11 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, pp. 1870, 1871, 1872",
+      "locator": "Harrison 22e, Ch. 247, pp. 1870, 1871, 1872",
       "outcome": "VERIFIED",
-      "release": "v925",
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -742507,34 +742574,34 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Hyperinflated lungs with a low-lying heart.** Emphysema more typically diminishes the r waves in right to middle chest leads, whereas her lead V1 has a dominant R wave. It would fit if small r waves barely grew across those leads."
+          "body": ". Hyperinflated lungs with a low-lying heart.** Emphysema more typically diminishes the r waves in right to middle chest leads, whereas her lead V1 has a tall R wave. It would fit if small r waves barely grew across those leads."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Block of the posterior fascicle of the left bundle.** This block shifts the axis rightward without substantially widening the complex, but as an isolated finding it is extremely rare and other causes must be excluded. Her dominant R wave in lead V1 points to such a cause."
+          "body": ". Block of the posterior fascicle of the left bundle.** This block shifts the axis rightward without substantially widening the complex, but it is extremely rare as an isolated finding and other causes must be excluded. Her tall R wave in lead V1 points to such a cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Sustained pressure overload of the right ventricle.** Her axis of 120 degrees is rightward, and the R wave exceeds the S wave in lead V1. Together these are the usual pattern of a right ventricle thickened by working against high pressure."
+          "body": ". Sustained pressure overload of the right ventricle.** The mainly negative lead I and upright inferior leads place her axis to the right, and the R wave exceeds the S wave in lead V1. Together these are the usual pattern of a right ventricle thickened by a sustained, severe pressure load."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Complete block of the right bundle branch.** Complete bundle branch block widens the ventricular complex beyond 120 ms, and hers lasts 94 ms. It would fit a wide complex with an rSR' shape in lead V1."
+          "body": ". Complete block of the right bundle branch.** Complete bundle branch block widens the ventricular complex to at least 120 ms, and hers is clearly narrower. It would fit a wide complex with an rSR' shape in lead V1."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**A dominant R wave in lead V1 with a rightward axis and narrow complexes indicates right ventricular hypertrophy from a sustained pressure load, even when smoking suggests other explanations.**\n"
+        "text": "**Lead V1 shows a tall R wave, leads I and aVL are mainly negative, and the complexes are narrow. This pattern, with inverted T waves in the right chest leads, indicates right ventricular hypertrophy from a sustained pressure load.**\n"
       },
       {
         "options": [
@@ -742557,9 +742624,10 @@
         ]
       },
       {
-        "text": "\nTrap: Hyperinflated lungs with a low-lying heart is tempting in a former heavy smoker with a rightward axis, but emphysema does not typically produce a dominant R wave in lead V1.\n\nReference · Harrison 22e, Ch. 247, pp. 1870, 1871, 1872."
+        "text": "\nTrap: Hyperinflated lungs with a low-lying heart is tempting in a former heavy smoker, but emphysema does not typically produce a tall R wave in lead V1.\n\nReference · Harrison 22e, Ch. 247, pp. 1870, 1871, 1872."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-69aef3c9db1f0a752db04ae5",
@@ -743027,7 +743095,7 @@
     "id": "mcq-317abff84486577428639876",
     "sourceIndex": 44501,
     "kind": "practice",
-    "q": "An 81-year-old woman with diabetes has had an hour of sweating and epigastric discomfort. Her electrocardiogram shows ST-segment depression in the second and third limb leads and aVF, with slight ST elevation in leads I, aVL and V2 through V4. What is the most likely diagnosis?",
+    "q": "An 81-year-old woman with diabetes has had an hour of sweating and epigastric discomfort. Her electrocardiogram is shown. What is the most likely diagnosis?",
     "o": [
       "Subendocardial ischemia of the inferior wall",
       "Acute infarction of the anterior wall",
@@ -743039,9 +743107,12 @@
       1
     ],
     "t": "Harrison",
-    "explanation": "**ST elevation in leads I, aVL and V2 through V4, with depression in the second and third limb leads and aVF, indicates acute anterior infarction with reciprocal change.**\n\n**A. Subendocardial ischemia of the inferior wall.** This would be a reasonable reading of ST depression without opposing changes, but it leaves her ST elevation in leads I, aVL and V2 through V4 unexplained.\n**B. Acute infarction of the anterior wall.** Anterior infarction can raise the ST segment in leads I, aVL and the chest leads, with reciprocal depression in the second and third limb leads and aVF. Her tracing shows this pairing during acute symptoms.\n**C. Acute infarction of the posterior wall.** A posterolateral infarct may cause reciprocal ST depression in the chest leads, and posterior infarction may increase R-wave height in leads V1 and V2. Her chest leads instead show ST elevation.\n**D. Acute infarction of the inferior wall.** This would fit ST elevation in the second and third limb leads and aVF. Those leads are depressed in her tracing, while the elevation lies elsewhere.\n\nTrap: Subendocardial ischemia of the inferior wall may seem natural because the depression sits in the inferior leads, but the ST elevation in leads I, aVL and V2 through V4 makes that depression reciprocal.\n\nReference · Harrison 22e, Ch. 247, p. 1873.",
-    "ref": "Harrison 22e, Ch. 247, p. 1873",
-    "images": [],
+    "explanation": "**ST segments are raised in most chest leads and in leads I and aVL, and depressed in the third limb lead and aVF. With her symptoms, this is acute anterior infarction with reciprocal inferior change.**\n\n**A. Subendocardial ischemia of the inferior wall.** This would be a reasonable reading of inferior ST depression alone, but it leaves the ST elevation in leads I, aVL and the chest leads unexplained.\n**B. Acute infarction of the anterior wall.** Anterior infarction can raise the ST segment in leads I, aVL and the chest leads, with reciprocal depression in the inferior leads. Her tracing shows this pairing during acute symptoms.\n**C. Acute infarction of the posterior wall.** Posterior ischemia is recognized indirectly by reciprocal ST depression in the right chest leads, and hers show elevation. It would fit if those leads were depressed instead.\n**D. Acute infarction of the inferior wall.** This would fit ST elevation in the second and third limb leads and aVF. On her tracing the third limb lead and aVF are depressed, while the elevation lies elsewhere.\n\nTrap: Subendocardial ischemia of the inferior wall may seem natural because inferior leads are depressed, but the ST elevation in leads I, aVL and the chest leads makes that depression reciprocal.\n\nReference · Harrison 22e, Ch. 247, pp. 1872, 1873.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1872, 1873",
+    "images": [
+      "data/mcq/images/1b76cf3322da4331a67e.jpg"
+    ],
+    "imageCredit": "LITFL · Anterior Myocardial Infarction, example 3 · Ed Burns and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/anterior-myocardial-infarction-ecg-library/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -743049,43 +743120,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, p. 1873",
+      "locator": "Harrison 22e, Ch. 247, pp. 1872, 1873",
       "outcome": "VERIFIED",
-      "release": "v925"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Subendocardial ischemia of the inferior wall.** This would be a reasonable reading of ST depression without opposing changes, but it leaves her ST elevation in leads I, aVL and V2 through V4 unexplained."
+          "body": ". Subendocardial ischemia of the inferior wall.** This would be a reasonable reading of inferior ST depression alone, but it leaves the ST elevation in leads I, aVL and the chest leads unexplained."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Acute infarction of the anterior wall.** Anterior infarction can raise the ST segment in leads I, aVL and the chest leads, with reciprocal depression in the second and third limb leads and aVF. Her tracing shows this pairing during acute symptoms."
+          "body": ". Acute infarction of the anterior wall.** Anterior infarction can raise the ST segment in leads I, aVL and the chest leads, with reciprocal depression in the inferior leads. Her tracing shows this pairing during acute symptoms."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Acute infarction of the posterior wall.** A posterolateral infarct may cause reciprocal ST depression in the chest leads, and posterior infarction may increase R-wave height in leads V1 and V2. Her chest leads instead show ST elevation."
+          "body": ". Acute infarction of the posterior wall.** Posterior ischemia is recognized indirectly by reciprocal ST depression in the right chest leads, and hers show elevation. It would fit if those leads were depressed instead."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Acute infarction of the inferior wall.** This would fit ST elevation in the second and third limb leads and aVF. Those leads are depressed in her tracing, while the elevation lies elsewhere."
+          "body": ". Acute infarction of the inferior wall.** This would fit ST elevation in the second and third limb leads and aVF. On her tracing the third limb lead and aVF are depressed, while the elevation lies elsewhere."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**ST elevation in leads I, aVL and V2 through V4, with depression in the second and third limb leads and aVF, indicates acute anterior infarction with reciprocal change.**\n"
+        "text": "**ST segments are raised in most chest leads and in leads I and aVL, and depressed in the third limb lead and aVF. With her symptoms, this is acute anterior infarction with reciprocal inferior change.**\n"
       },
       {
         "options": [
@@ -743108,9 +743182,10 @@
         ]
       },
       {
-        "text": "\nTrap: Subendocardial ischemia of the inferior wall may seem natural because the depression sits in the inferior leads, but the ST elevation in leads I, aVL and V2 through V4 makes that depression reciprocal.\n\nReference · Harrison 22e, Ch. 247, p. 1873."
+        "text": "\nTrap: Subendocardial ischemia of the inferior wall may seem natural because inferior leads are depressed, but the ST elevation in leads I, aVL and the chest leads makes that depression reciprocal.\n\nReference · Harrison 22e, Ch. 247, pp. 1872, 1873."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-80c2e6399fea9d8a1760b087",
@@ -743302,7 +743377,7 @@
     "id": "mcq-ef7b060d2fd9671ef12f94fa",
     "sourceIndex": 44504,
     "kind": "practice",
-    "q": "A 79-year-old male smoker has a preoperative electrocardiogram. His frontal axis was 30 degrees two years ago and is now 120 degrees. P waves are upright in lead I. R waves now exceed S waves in V1, and deep Q waves have appeared in leads I and aVL. Which statement best describes this change?",
+    "q": "A 79-year-old male smoker has a preoperative electrocardiogram, which is shown. His frontal axis was 30 degrees two years ago. He has had no chest pain. Which statement best describes the change?",
     "o": [
       "His axis shift results from exchanged arm electrodes",
       "His axis shift results from right ventricular overload",
@@ -743314,9 +743389,12 @@
       3
     ],
     "t": "Harrison",
-    "explanation": "**New Q waves in leads I and aVL point to lateral wall infarction, which can explain both his rightward axis and the taller R wave in lead V1.**\n\n**A. His axis shift results from exchanged arm electrodes.** Exchanged arm electrodes can falsely produce right axis deviation, but the leftward-directed sinus impulse would then write an inverted P wave in lead I. His P waves there are upright.\n**B. His axis shift results from right ventricular overload.** A sustained pressure load can cause right axis deviation with an R wave larger than the S wave in V1, and would be a leading reading without the Q waves. It does not account for the new loss of forces in leads I and aVL.\n**C. His axis shift results from left posterior fascicle block.** This block also turns the axis rightward and would be considered if the shift appeared without signs of infarction or right ventricular overload. Here the new Q waves indicate muscle injury as the cause.\n**D. His axis shift results from a lateral wall infarction.** Lateral infarction is a recognized cause of right axis deviation, and his new deep Q waves mark the lost muscle. That loss can also produce a reciprocal increase in R-wave height in the right chest leads.\n\nTrap: His axis shift results from right ventricular overload is tempting in a smoker with a tall R wave in V1, but the new Q waves in leads I and aVL point to the lateral wall.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1871, 1873",
-    "ref": "Harrison 22e, Ch. 247, pp. 1869, 1870, 1871, 1873",
-    "images": [],
+    "explanation": "**Lead I is almost flat and lead aVL is negative, both beginning with a Q wave, while the inferior leads are upright. Lost lateral muscle has turned his axis to the right, which points to a lateral wall infarction.**\n\n**A. His axis shift results from exchanged arm electrodes.** Exchanged arm electrodes can falsely produce right axis deviation, but the P wave in lead I would then be inverted. His is upright, and lead aVR is negative as usual.\n**B. His axis shift results from right ventricular overload.** A sustained pressure load can turn the axis rightward, and smoking makes it plausible. It would fit a tall R wave in lead V1, whereas his is small.\n**C. His axis shift results from left posterior fascicle block.** This block also turns the axis rightward, but it is extremely rare as an isolated finding and requires exclusion of other causes. Here the Q waves indicate muscle injury as the cause.\n**D. His axis shift results from a lateral wall infarction.** Lateral infarction is a recognized cause of right axis deviation. The Q waves in leads I and aVL, with inverted T waves in the left chest leads, mark the lost muscle.\n\nTrap: His axis shift results from right ventricular overload is tempting in a smoker with a rightward axis, but lead V1 has no tall R wave and leads I and aVL begin with Q waves.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1872, 1873.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1869, 1870, 1872, 1873",
+    "images": [
+      "data/mcq/images/c65c4288982a0e8f9651.jpg"
+    ],
+    "imageCredit": "Wikimedia Commons · File:E268 (CardioNetworks ECGpedia).jpg · Michael Rosengarten BEng, MD.McGill (CC BY-SA 3.0) · https://commons.wikimedia.org/wiki/File:E268_(CardioNetworks_ECGpedia).jpg",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -743324,43 +743402,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Ch. 247, pp. 1869, 1870, 1871, 1873",
+      "locator": "Harrison 22e, Ch. 247, pp. 1869, 1870, 1872, 1873",
       "outcome": "VERIFIED",
-      "release": "v925"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". His axis shift results from exchanged arm electrodes.** Exchanged arm electrodes can falsely produce right axis deviation, but the leftward-directed sinus impulse would then write an inverted P wave in lead I. His P waves there are upright."
+          "body": ". His axis shift results from exchanged arm electrodes.** Exchanged arm electrodes can falsely produce right axis deviation, but the P wave in lead I would then be inverted. His is upright, and lead aVR is negative as usual."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". His axis shift results from right ventricular overload.** A sustained pressure load can cause right axis deviation with an R wave larger than the S wave in V1, and would be a leading reading without the Q waves. It does not account for the new loss of forces in leads I and aVL."
+          "body": ". His axis shift results from right ventricular overload.** A sustained pressure load can turn the axis rightward, and smoking makes it plausible. It would fit a tall R wave in lead V1, whereas his is small."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". His axis shift results from left posterior fascicle block.** This block also turns the axis rightward and would be considered if the shift appeared without signs of infarction or right ventricular overload. Here the new Q waves indicate muscle injury as the cause."
+          "body": ". His axis shift results from left posterior fascicle block.** This block also turns the axis rightward, but it is extremely rare as an isolated finding and requires exclusion of other causes. Here the Q waves indicate muscle injury as the cause."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". His axis shift results from a lateral wall infarction.** Lateral infarction is a recognized cause of right axis deviation, and his new deep Q waves mark the lost muscle. That loss can also produce a reciprocal increase in R-wave height in the right chest leads."
+          "body": ". His axis shift results from a lateral wall infarction.** Lateral infarction is a recognized cause of right axis deviation. The Q waves in leads I and aVL, with inverted T waves in the left chest leads, mark the lost muscle."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New Q waves in leads I and aVL point to lateral wall infarction, which can explain both his rightward axis and the taller R wave in lead V1.**\n"
+        "text": "**Lead I is almost flat and lead aVL is negative, both beginning with a Q wave, while the inferior leads are upright. Lost lateral muscle has turned his axis to the right, which points to a lateral wall infarction.**\n"
       },
       {
         "options": [
@@ -743383,9 +743464,10 @@
         ]
       },
       {
-        "text": "\nTrap: His axis shift results from right ventricular overload is tempting in a smoker with a tall R wave in V1, but the new Q waves in leads I and aVL point to the lateral wall.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1871, 1873"
+        "text": "\nTrap: His axis shift results from right ventricular overload is tempting in a smoker with a rightward axis, but lead V1 has no tall R wave and leads I and aVL begin with Q waves.\n\nReference · Harrison 22e, Ch. 247, pp. 1869, 1870, 1872, 1873."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-3291e4b3af8a7e3882fd264a",
@@ -743943,7 +744025,7 @@
     "id": "mcq-4dec2d983702d00ea7515640",
     "sourceIndex": 44514,
     "kind": "practice",
-    "q": "An 83-year-old woman has had 30 minutes of chest pressure at rest. Compared with last month, her electrocardiogram shows ST-segment depression in leads I, II, aVL and V4 through V6, with elevation in lead aVR. Ventricular complexes measure 90 ms. What best explains these changes?",
+    "q": "An 83-year-old woman has had 30 minutes of chest pressure at rest. Last month her electrocardiogram was normal; today's is shown. What best explains the changes?",
     "o": [
       "Transmural injury of the lateral wall",
       "Transmural injury of the posterior wall",
@@ -743955,9 +744037,12 @@
       2
     ],
     "t": "Harrison",
-    "explanation": "**New ST-segment depression in limb and lateral chest leads with elevation in lead aVR, arising with chest pressure, indicates ischemia of the inner (subendocardial) layer of the ventricle.**\n\n**A. Transmural injury of the lateral wall.** Transmural injury usually raises the ST segment in the overlying leads, but her lateral leads I, aVL, V5 and V6 show depression.\n**B. Transmural injury of the posterior wall.** This may appear indirectly as ST depression in leads V1 to V3, whereas her depression lies in the limb leads and V4 through V6.\n**C. Subendocardial ischemia.** The injury current points toward the inner layer and ventricular cavity, so the overlying leads show depression while lead aVR shows elevation, matching her new tracing.\n**D. Secondary change from a bundle branch block.** Bundle branch block brings its own ST and T wave changes, but a complete block widens the ventricular complexes beyond 120 ms and hers measure 90 ms.\n\nTrap: Transmural injury of the lateral wall may come to mind because one lead shows ST elevation, but the leads facing the lateral wall are depressed.\n\nReference · Harrison 22e, Ch. 247, pp. 1871–1872.",
-    "ref": "Harrison 22e, Ch. 247, pp. 1871–1872",
-    "images": [],
+    "explanation": "**ST segments are depressed in leads I, II, aVL and the left chest leads and raised in lead aVR. With chest pressure at rest, this indicates ischemia confined mainly to the subendocardium, the inner layer of the ventricle.**\n\n**A. Transmural injury of the lateral wall.** Transmural injury usually raises the ST segment in the overlying leads, but her lateral leads, including I and aVL, show depression. It would fit if those leads showed ST elevation.\n**B. Transmural injury of the posterior wall.** This may be recognized indirectly by reciprocal ST depression in the right chest leads, whereas hers is deepest in the left chest leads. It would fit if the right chest leads alone were depressed.\n**C. Subendocardial ischemia.** The injury current points toward the subendocardium and the ventricular cavity, so the overlying leads show depression while lead aVR shows elevation, as on her tracing.\n**D. Secondary change from a bundle branch block.** Bundle branch block brings its own ST and T wave changes, but a complete block widens the ventricular complexes to at least 120 ms and hers are narrow. It would fit wide complexes with the T wave opposite to their last deflection.\n\nTrap: Transmural injury of the lateral wall may come to mind because lead aVR shows ST elevation, but the leads facing the lateral wall are depressed.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872.",
+    "ref": "Harrison 22e, Ch. 247, pp. 1871, 1872",
+    "images": [
+      "data/mcq/images/86e2abadd2cd0f84c978.jpg"
+    ],
+    "imageCredit": "LITFL · Myocardial Ischaemia, widespread subendocardial ischaemia · Ed Burns and Mike Cadogan (CC BY-NC-SA 4.0) · https://litfl.com/myocardial-ischaemia-ecg-library/",
     "topic": 84,
     "law": false,
     "chapter": "ima-harrison-22e-ch247",
@@ -743965,46 +744050,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Harrison 22e",
-      "locator": "Harrison 22e, Ch. 247, pp. 1871–1872",
+      "locator": "Harrison 22e, Ch. 247, pp. 1871, 1872",
       "outcome": "VERIFIED",
-      "release": "v937",
-      "route": "meaning2",
-      "blindTest": "two-step decision",
-      "changedAt": "2026-12-20T13:37:00+00:00"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:00:59+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Transmural injury of the lateral wall.** Transmural injury usually raises the ST segment in the overlying leads, but her lateral leads I, aVL, V5 and V6 show depression."
+          "body": ". Transmural injury of the lateral wall.** Transmural injury usually raises the ST segment in the overlying leads, but her lateral leads, including I and aVL, show depression. It would fit if those leads showed ST elevation."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Transmural injury of the posterior wall.** This may appear indirectly as ST depression in leads V1 to V3, whereas her depression lies in the limb leads and V4 through V6."
+          "body": ". Transmural injury of the posterior wall.** This may be recognized indirectly by reciprocal ST depression in the right chest leads, whereas hers is deepest in the left chest leads. It would fit if the right chest leads alone were depressed."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Subendocardial ischemia.** The injury current points toward the inner layer and ventricular cavity, so the overlying leads show depression while lead aVR shows elevation, matching her new tracing."
+          "body": ". Subendocardial ischemia.** The injury current points toward the subendocardium and the ventricular cavity, so the overlying leads show depression while lead aVR shows elevation, as on her tracing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Secondary change from a bundle branch block.** Bundle branch block brings its own ST and T wave changes, but a complete block widens the ventricular complexes beyond 120 ms and hers measure 90 ms."
+          "body": ". Secondary change from a bundle branch block.** Bundle branch block brings its own ST and T wave changes, but a complete block widens the ventricular complexes to at least 120 ms and hers are narrow. It would fit wide complexes with the T wave opposite to their last deflection."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**New ST-segment depression in limb and lateral chest leads with elevation in lead aVR, arising with chest pressure, indicates ischemia of the inner (subendocardial) layer of the ventricle.**\n"
+        "text": "**ST segments are depressed in leads I, II, aVL and the left chest leads and raised in lead aVR. With chest pressure at rest, this indicates ischemia confined mainly to the subendocardium, the inner layer of the ventricle.**\n"
       },
       {
         "options": [
@@ -744027,12 +744112,12 @@
         ]
       },
       {
-        "text": "\nTrap: Transmural injury of the lateral wall may come to mind because one lead shows ST elevation, but the leads facing the lateral wall are depressed.\n\nReference · Harrison 22e, Ch. 247, pp. 1871–1872."
+        "text": "\nTrap: Transmural injury of the lateral wall may come to mind because lead aVR shows ST elevation, but the leads facing the lateral wall are depressed.\n\nReference · Harrison 22e, Ch. 247, pp. 1871, 1872."
       }
     ],
     "content_changed": true,
     "he": {
-      "q": "בת 83, מזה 30 דקות לחץ בחזה במנוחה. באק\"ג, בהשוואה לחודש שעבר, צניחות ST בלידים I, II, aVL ו-V4 עד V6, והרמת ST בליד aVR. משך ה-QRS הוא 90 מילישניות. מה מסביר בצורה הטובה ביותר את השינויים?",
+      "q": "בת 83, מזה 30 דקות לחץ בחזה במנוחה. האק\"ג שלה מהחודש שעבר היה תקין; מצורף האק\"ג מהיום. מה מסביר בצורה הטובה ביותר את השינויים?",
       "o": [
         "פגיעה טרנסמורלית של הדופן הלטרלית",
         "פגיעה טרנסמורלית של הדופן האחורית",
@@ -754083,7 +754168,7 @@
     "id": "mcq-4a9b0601d02097631620711b",
     "sourceIndex": 44537,
     "kind": "practice",
-    "q": "An 82-year-old man wants to start brisk group exercise. He feels well and climbs three flights of stairs comfortably. Blood pressure and cardiac examination are normal. Electrocardiography shows left anterior fascicular block with normal atrioventricular conduction. Which statement best describes his situation?",
+    "q": "An 82-year-old man wants to start brisk group exercise. He feels well and climbs three flights of stairs comfortably, though his peak pulse on exertion has fallen over the years. Blood pressure and cardiac examination are normal. His electrocardiogram is shown. Which statement best describes his situation?",
     "o": [
       "It fits age-related fascicular fibrosis; he can start training now",
       "It fits age-related sinus node cell loss; he can start training now",
@@ -754095,9 +754180,12 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**An isolated left anterior fascicular block in an older man who is well and active fits age-related conduction fibrosis, and it does not call for delaying exercise.**\n\n**A. It fits age-related fascicular fibrosis; he can start training now.** Fibrosis of the left anterior fascicle is a change of the aging heart, and he has good effort tolerance with normal atrioventricular conduction. Exercise training can partly prevent and reverse the age-related decline in cardiovascular performance.\n**B. It fits age-related sinus node cell loss; he can start training now.** Loss of sinoatrial pacemaker cells is also age-related, but his finding is a block in a fascicle. This reading would suit a man without symptoms whose tracing instead showed a slow sinus rate.\n**C. It fits age-related sinus node cell loss; he needs rhythm monitoring first.** His tracing points to a fascicle rather than the sinus node, and he has no spells suggesting pauses. This would be the reading if he had near-fainting spells and sinus pauses on his tracing.\n**D. It fits age-related fascicular fibrosis; he needs rhythm monitoring first.** The mechanism fits, but he feels well and his atrioventricular conduction is normal. Monitoring looks for intermittent heart block in a patient with syncope or presyncope, and he has neither.\n\nTrap: It fits age-related fascicular fibrosis; he needs rhythm monitoring first may seem prudent because aging also affects the atrioventricular node, but he has no symptoms and his atrioventricular conduction is normal.\n\nReference · Hazzard 8e, Ch. 73, pp. 1116, 1117 and Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25.",
-    "ref": "Hazzard 8e, Ch. 73, pp. 1116, 1117 and Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25",
-    "images": [],
+    "explanation": "**The inferior leads are mainly negative, leads I and aVL are upright, and every P wave conducts normally. Isolated left anterior fascicular block in a well, active older man fits age-related fibrosis and does not delay exercise.**\n\n**A. It fits age-related fascicular fibrosis; he can start training now.** Fibrosis of the left anterior fascicle is a change of the aging heart, and he has good effort tolerance. Exercise training can partly prevent and reverse the age-related decline in cardiovascular performance.\n**B. It fits age-related sinus node cell loss; he can start training now.** Loss of sinoatrial pacemaker cells is also age-related, but his sinus rate is normal and his finding is a block in a fascicle. It would suit a man without symptoms whose tracing instead showed a slow sinus rate.\n**C. It fits age-related sinus node cell loss; he needs rhythm monitoring first.** His tracing points to a fascicle rather than the sinus node, and he has no spells suggesting pauses. It would fit near-syncope with sinus pauses on the tracing.\n**D. It fits age-related fascicular fibrosis; he needs rhythm monitoring first.** The mechanism fits, but he feels well and his PR interval is normal. Monitoring looks for intermittent heart block in a patient with syncope or presyncope, and he has neither.\n\nTrap: It fits age-related fascicular fibrosis; he needs rhythm monitoring first may seem prudent because aging also affects the atrioventricular node, but he has no symptoms and conducts normally.\n\nReference · Hazzard 8e, Ch. 73, pp. 1116, 1117; Harrison 22e, Ch. 247, p. 1872; Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1116, 1117; Harrison 22e, Ch. 247, p. 1872; Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25",
+    "images": [
+      "data/mcq/images/5e6b57971711107cdd15.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC13367299 (Figure 2) · Hernandez Mejia S et al., Cureus (2026) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC13367299/",
     "topic": 81,
     "law": false,
     "chapter": "73",
@@ -754105,43 +754193,46 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 73, pp. 1116–1117",
+      "locator": "Hazzard 8e, Ch. 73, pp. 1116, 1117; Harrison 22e, Ch. 247, p. 1872; Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25",
       "outcome": "VERIFIED",
-      "release": "v928"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". It fits age-related fascicular fibrosis; he can start training now.** Fibrosis of the left anterior fascicle is a change of the aging heart, and he has good effort tolerance with normal atrioventricular conduction. Exercise training can partly prevent and reverse the age-related decline in cardiovascular performance."
+          "body": ". It fits age-related fascicular fibrosis; he can start training now.** Fibrosis of the left anterior fascicle is a change of the aging heart, and he has good effort tolerance. Exercise training can partly prevent and reverse the age-related decline in cardiovascular performance."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". It fits age-related sinus node cell loss; he can start training now.** Loss of sinoatrial pacemaker cells is also age-related, but his finding is a block in a fascicle. This reading would suit a man without symptoms whose tracing instead showed a slow sinus rate."
+          "body": ". It fits age-related sinus node cell loss; he can start training now.** Loss of sinoatrial pacemaker cells is also age-related, but his sinus rate is normal and his finding is a block in a fascicle. It would suit a man without symptoms whose tracing instead showed a slow sinus rate."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". It fits age-related sinus node cell loss; he needs rhythm monitoring first.** His tracing points to a fascicle rather than the sinus node, and he has no spells suggesting pauses. This would be the reading if he had near-fainting spells and sinus pauses on his tracing."
+          "body": ". It fits age-related sinus node cell loss; he needs rhythm monitoring first.** His tracing points to a fascicle rather than the sinus node, and he has no spells suggesting pauses. It would fit near-syncope with sinus pauses on the tracing."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". It fits age-related fascicular fibrosis; he needs rhythm monitoring first.** The mechanism fits, but he feels well and his atrioventricular conduction is normal. Monitoring looks for intermittent heart block in a patient with syncope or presyncope, and he has neither."
+          "body": ". It fits age-related fascicular fibrosis; he needs rhythm monitoring first.** The mechanism fits, but he feels well and his PR interval is normal. Monitoring looks for intermittent heart block in a patient with syncope or presyncope, and he has neither."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**An isolated left anterior fascicular block in an older man who is well and active fits age-related conduction fibrosis, and it does not call for delaying exercise.**\n"
+        "text": "**The inferior leads are mainly negative, leads I and aVL are upright, and every P wave conducts normally. Isolated left anterior fascicular block in a well, active older man fits age-related fibrosis and does not delay exercise.**\n"
       },
       {
         "options": [
@@ -754164,9 +754255,10 @@
         ]
       },
       {
-        "text": "\nTrap: It fits age-related fascicular fibrosis; he needs rhythm monitoring first may seem prudent because aging also affects the atrioventricular node, but he has no symptoms and his atrioventricular conduction is normal.\n\nReference · Hazzard 8e, Ch. 73, pp. 1116, 1117 and Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25."
+        "text": "\nTrap: It fits age-related fascicular fibrosis; he needs rhythm monitoring first may seem prudent because aging also affects the atrioventricular node, but he has no symptoms and conducts normally.\n\nReference · Hazzard 8e, Ch. 73, pp. 1116, 1117; Harrison 22e, Ch. 247, p. 1872; Brignole et al., European syncope guidelines, 2018, section 4.2.4, PDF p. 25."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-2fcf2c4d619970f1b4bad173",
@@ -769290,7 +769382,7 @@
     "id": "mcq-420e45d36b4c335fd335a3fa",
     "sourceIndex": 45084,
     "kind": "practice",
-    "q": "A 79-year-old man who takes no drugs feels well. Clinic blood pressure has averaged 136/80 mm Hg over three visits. Electrocardiogram shows high voltage in the precordial leads. Echocardiography shows concentric left ventricular hypertrophy with normal valves, delayed relaxation and a mildly dilated left atrium. Which investigation is most appropriate next?",
+    "q": "A 79-year-old man who takes no drugs feels well. Clinic blood pressure has averaged 136/80 mm Hg over three visits. His electrocardiogram is shown. Echocardiography shows concentric left ventricular hypertrophy with normal valves, delayed relaxation and a mildly dilated left atrium. Which investigation is most appropriate next?",
     "o": [
       "Technetium pyrophosphate scintigraphy",
       "Ambulatory blood pressure monitoring",
@@ -769302,9 +769394,12 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**Left ventricular hypertrophy is not a feature of healthy aging. When clinic blood pressure is below the hypertensive range, suspect masked hypertension and measure blood pressure outside the clinic.**\n\n**A. Technetium pyrophosphate scintigraphy.** This looks for transthyretin amyloidosis, which also thickens the ventricle in older men. Amyloidosis rarely gives a hypertrophy pattern on the electrocardiogram, so his high voltage points away from it.\n**B. Ambulatory blood pressure monitoring.** A thickened ventricle with clinic readings just below the hypertensive range suggests masked hypertension. Readings outside the clinic can confirm it, and it carries the same cardiovascular risk as sustained hypertension.\n**C. Exercise stress echocardiography.** This would fit exertional symptoms or a regional wall motion abnormality. It would not explain concentric hypertrophy in a man who feels well.\n**D. Repeat echocardiography in one year.** This would fit findings that are usual at his age, such as delayed relaxation and mild left atrial dilation. Left ventricular mass does not rise with healthy aging, so the hypertrophy needs an explanation now.\n\nTrap: Repeat echocardiography in one year is tempting because delayed relaxation and a mildly dilated left atrium are usual at 79, but left ventricular mass does not rise with healthy aging.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135.",
-    "ref": "Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135",
-    "images": [],
+    "explanation": "**The chest leads show very deep S waves and tall R waves, so electrical voltage matches his thick ventricle. With clinic pressure just below the hypertensive range, suspect masked hypertension and measure blood pressure outside the clinic.**\n\n**A. Technetium pyrophosphate scintigraphy.** This looks for transthyretin amyloidosis, which also thickens the ventricle in older men. Left ventricular hypertrophy on the electrocardiogram is uncommon in amyloidosis, so his high voltage points away from it.\n**B. Ambulatory blood pressure monitoring.** A thickened ventricle with clinic readings just below the hypertensive range suggests masked hypertension. Its cardiovascular risk is like that of sustained hypertension.\n**C. Exercise stress echocardiography.** This would fit exertional symptoms or a regional wall motion abnormality. It would not explain concentric hypertrophy in a man who feels well.\n**D. Repeat echocardiography in one year.** This would fit findings that are usual at his age, such as delayed relaxation and mild left atrial dilation. Left ventricular mass does not rise with healthy aging, so the hypertrophy needs an explanation now.\n\nTrap: Technetium pyrophosphate scintigraphy is tempting in an older man with a thick ventricle, but amyloidosis uncommonly gives a hypertrophy pattern on the electrocardiogram.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 247, p. 1871; Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135.",
+    "ref": "Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 247, p. 1871; Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135",
+    "images": [
+      "data/mcq/images/d10e1138634532300107.jpg"
+    ],
+    "imageCredit": "PubMed Central · PMC12823010 (Figure 1) · Governa J et al., Cureus (2025) (CC BY 4.0) · https://pmc.ncbi.nlm.nih.gov/articles/PMC12823010/",
     "topic": 81,
     "law": false,
     "chapter": "73",
@@ -769312,23 +769407,26 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135",
+      "locator": "Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 247, p. 1871; Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135",
       "outcome": "VERIFIED",
-      "release": "v935"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Technetium pyrophosphate scintigraphy.** This looks for transthyretin amyloidosis, which also thickens the ventricle in older men. Amyloidosis rarely gives a hypertrophy pattern on the electrocardiogram, so his high voltage points away from it."
+          "body": ". Technetium pyrophosphate scintigraphy.** This looks for transthyretin amyloidosis, which also thickens the ventricle in older men. Left ventricular hypertrophy on the electrocardiogram is uncommon in amyloidosis, so his high voltage points away from it."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Ambulatory blood pressure monitoring.** A thickened ventricle with clinic readings just below the hypertensive range suggests masked hypertension. Readings outside the clinic can confirm it, and it carries the same cardiovascular risk as sustained hypertension."
+          "body": ". Ambulatory blood pressure monitoring.** A thickened ventricle with clinic readings just below the hypertensive range suggests masked hypertension. Its cardiovascular risk is like that of sustained hypertension."
         }
       ],
       [
@@ -769348,7 +769446,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Left ventricular hypertrophy is not a feature of healthy aging. When clinic blood pressure is below the hypertensive range, suspect masked hypertension and measure blood pressure outside the clinic.**\n"
+        "text": "**The chest leads show very deep S waves and tall R waves, so electrical voltage matches his thick ventricle. With clinic pressure just below the hypertensive range, suspect masked hypertension and measure blood pressure outside the clinic.**\n"
       },
       {
         "options": [
@@ -769371,9 +769469,10 @@
         ]
       },
       {
-        "text": "\nTrap: Repeat echocardiography in one year is tempting because delayed relaxation and a mildly dilated left atrium are usual at 79, but left ventricular mass does not rise with healthy aging.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135."
+        "text": "\nTrap: Technetium pyrophosphate scintigraphy is tempting in an older man with a thick ventricle, but amyloidosis uncommonly gives a hypertrophy pattern on the electrocardiogram.\n\nReference · Hazzard 8e, Ch. 73, pp. 1118, 1123–1124; Harrison 22e, Ch. 247, p. 1871; Ch. 270, pp. 2021, 2023; Ch. 288, p. 2135."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-c4c84a0afda2637f304aced5",
@@ -771177,7 +771276,7 @@
     "id": "mcq-2d1b37ed0fdee896b49b2b2a",
     "sourceIndex": 45085,
     "kind": "practice",
-    "q": "A 77-year-old woman has recurrent regular narrow-complex tachycardia. Her resting electrocardiogram shows a short PR interval and a delta wave. Echocardiography and stress testing are normal. She prefers medication to a procedure. What is the most appropriate long-term treatment?",
+    "q": "A 77-year-old woman with hypertension has weekly attacks of regular narrow-complex tachycardia. Her resting electrocardiogram is shown. Echocardiography and stress testing are normal. She prefers medication to a procedure. What is the most appropriate long-term treatment?",
     "o": [
       "Flecainide taken every day",
       "Verapamil taken at the onset of attacks",
@@ -771189,9 +771288,12 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Pre-excitation on the resting electrocardiogram makes beta-blockers and verapamil harmful. With no structural heart disease or ischemia, flecainide is an appropriate long-term drug for a patient who prefers not to have ablation.**\n\n**A. Flecainide taken every day.** Flecainide is an option for ongoing treatment when ablation is not preferred and there is no structural heart disease or ischemia. Her normal echocardiogram and stress test and her preference for medication meet these conditions.\n**B. Verapamil taken at the onset of attacks.** This pill-in-the-pocket approach is for well-tolerated atrioventricular nodal reentrant tachycardia, and it would fit rare attacks of that kind. Her electrocardiogram instead shows pre-excitation, in which verapamil is harmful.\n**C. Bisoprolol taken every day.** Beta-blockers are first-line drugs for supraventricular tachycardia, but they are harmful with pre-excitation, which her short PR interval and delta wave indicate. This would be the choice if her resting electrocardiogram were normal.\n**D. Referral for catheter ablation.** Ablation is highly effective for supraventricular tachycardia, even in older patients, but treatment after age 75 should reflect her preference for medication. It would be the choice if she preferred a procedure.\n\nTrap: Bisoprolol taken every day seems right because beta-blockers are usual first-line drugs, but her resting electrocardiogram shows pre-excitation.\n\nReference · Hazzard 8e, Ch. 77, p. 1206",
-    "ref": "Hazzard 8e, Ch. 77, p. 1206",
-    "images": [],
+    "explanation": "**Her short PR interval and delta waves show pre-excitation, which makes beta-blockers and verapamil harmful. With no structural heart disease or ischemia, flecainide is an appropriate long-term drug for a patient who prefers not to have ablation.**\n\n**A. Flecainide taken every day.** Flecainide is an option for ongoing treatment when ablation is not preferred and there is no structural heart disease or ischemia. Her normal echocardiogram and stress test and her preference for medication meet these conditions.\n**B. Verapamil taken at the onset of attacks.** This pill-in-the-pocket approach is for well-tolerated atrioventricular nodal reentrant tachycardia, and it would fit rare attacks of that kind. Her tracing instead shows pre-excitation, in which verapamil is harmful.\n**C. Bisoprolol taken every day.** A short PR interval with a slurred start of the ventricular complex (delta wave) means that an accessory pathway pre-excites the ventricles. A daily beta-blocker would be the choice if her resting electrocardiogram were normal.\n**D. Referral for catheter ablation.** Treatment after age 75 should reflect patient preferences, and she prefers medication. It would be the choice if she preferred a procedure.\n\nTrap: Bisoprolol taken every day seems right because beta-blockers are usual drugs for this tachycardia and she has hypertension, but her resting tracing shows pre-excitation.\n\nReference · Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940.",
+    "ref": "Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940",
+    "images": [
+      "data/mcq/images/6650faa974c341d12cad.jpg"
+    ],
+    "imageCredit": "LITFL · Pre-excitation syndromes, example 3 · Ed Burns and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/pre-excitation-syndromes-ecg-library/",
     "topic": 41,
     "law": false,
     "chapter": "77",
@@ -771199,9 +771301,12 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Ch. 77, p. 1206",
+      "locator": "Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940",
       "outcome": "VERIFIED",
-      "release": "v937"
+      "release": "v1023",
+      "route": "ecgcase-2512",
+      "changedAt": "2026-12-25T20:13:05+00:00",
+      "blindTest": "two-step decision"
     },
     "optionRationales": [
       [
@@ -771215,27 +771320,27 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". Verapamil taken at the onset of attacks.** This pill-in-the-pocket approach is for well-tolerated atrioventricular nodal reentrant tachycardia, and it would fit rare attacks of that kind. Her electrocardiogram instead shows pre-excitation, in which verapamil is harmful."
+          "body": ". Verapamil taken at the onset of attacks.** This pill-in-the-pocket approach is for well-tolerated atrioventricular nodal reentrant tachycardia, and it would fit rare attacks of that kind. Her tracing instead shows pre-excitation, in which verapamil is harmful."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Bisoprolol taken every day.** Beta-blockers are first-line drugs for supraventricular tachycardia, but they are harmful with pre-excitation, which her short PR interval and delta wave indicate. This would be the choice if her resting electrocardiogram were normal."
+          "body": ". Bisoprolol taken every day.** A short PR interval with a slurred start of the ventricular complex (delta wave) means that an accessory pathway pre-excites the ventricles. A daily beta-blocker would be the choice if her resting electrocardiogram were normal."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Referral for catheter ablation.** Ablation is highly effective for supraventricular tachycardia, even in older patients, but treatment after age 75 should reflect her preference for medication. It would be the choice if she preferred a procedure."
+          "body": ". Referral for catheter ablation.** Treatment after age 75 should reflect patient preferences, and she prefers medication. It would be the choice if she preferred a procedure."
         }
       ]
     ],
     "explanationParts": [
       {
-        "text": "**Pre-excitation on the resting electrocardiogram makes beta-blockers and verapamil harmful. With no structural heart disease or ischemia, flecainide is an appropriate long-term drug for a patient who prefers not to have ablation.**\n"
+        "text": "**Her short PR interval and delta waves show pre-excitation, which makes beta-blockers and verapamil harmful. With no structural heart disease or ischemia, flecainide is an appropriate long-term drug for a patient who prefers not to have ablation.**\n"
       },
       {
         "options": [
@@ -771258,9 +771363,10 @@
         ]
       },
       {
-        "text": "\nTrap: Bisoprolol taken every day seems right because beta-blockers are usual first-line drugs, but her resting electrocardiogram shows pre-excitation.\n\nReference · Hazzard 8e, Ch. 77, p. 1206"
+        "text": "\nTrap: Bisoprolol taken every day seems right because beta-blockers are usual drugs for this tachycardia and she has hypertension, but her resting tracing shows pre-excitation.\n\nReference · Hazzard 8e, Ch. 77, p. 1206; Harrison 22e, Ch. 256, p. 1940."
       }
-    ]
+    ],
+    "content_changed": true
   },
   {
     "id": "mcq-95b840a4556dab7d531a7e91",

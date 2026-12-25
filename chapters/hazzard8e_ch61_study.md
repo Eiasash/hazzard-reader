@@ -25,9 +25,9 @@ Table 61-1 (p. 936): the causes of parkinsonism sorted into primary, secondary, 
 
 Motor PD emerges only after **>60%–80% loss of posterior-dorsal putamen dopaminergic terminals** (normal aging loses 0.5%–1% of nigrostriatal terminals per year after the third decade, diffusely). Dopamine depletion suppresses the direct (D1) pathway and disinhibits the indirect (D2) pathway, raising globus pallidus interna/substantia nigra pars reticulata (GPi/SNr) inhibitory output to the thalamus and causing bradykinesia and rigidity. Pathologic hallmarks are Lewy bodies and Lewy neurites containing misfolded **α-synuclein**.
 
-- **Braak stages 1–2 (premotor):** olfactory bulb and dorsal motor nucleus of vagus/medulla → anosmia, constipation, rapid eye movement (REM) sleep behavior disorder (RBD).
-- **Braak stages 3–4 (motor):** substantia nigra and other midbrain/forebrain nuclei → classic motor parkinsonism.
-- **Braak stages 5–6 (cortical):** neocortex → Parkinson disease dementia (PDD) and psychosis.
+- **Braak stages 1 and 2 (premotor):** the patient has anosmia, constipation, and rapid eye movement (REM) sleep behavior disorder (RBD). Lewy pathology sits in the medulla (dorsal motor nucleus of the vagus) and the olfactory bulb.
+- **From Braak stage 3 (motor):** it reaches the substantia nigra, then other midbrain and forebrain nuclei, and classic motor parkinsonism appears.
+- **Braak stages 5 and 6 (cortical):** it reaches the neocortex and brings Parkinson disease dementia (PDD) and psychosis.
 
 **Pathology contrast:** PD, dementia with Lewy bodies (DLB), and multiple system atrophy (MSA) are **α-synucleinopathies** (MSA has glial cytoplasmic inclusions), whereas progressive supranuclear palsy (PSP) and corticobasal degeneration (CBD) are **4R-tauopathies**.
 
@@ -45,11 +45,11 @@ UK Brain Bank criteria require **bradykinesia** plus ≥1 of rigidity, 4–6 Hz 
 - **Essential tremor (ET) vs PD:** ET is a **usually bilateral postural/kinetic action tremor** (worsens holding a cup or writing, often improves with alcohol, family history common) without bradykinesia or rigidity; standard drug therapy is a β-blocker such as **propranolol** or primidone.
 - **DaT SPECT trap** (dopamine transporter single-photon emission computed tomography): separates **ET and drug-induced parkinsonism** (normal uptake) from presynaptic dopaminergic degeneration (PD), but **cannot distinguish PD from atypical parkinsonisms** (PSP, MSA, corticobasal syndrome [CBS], DLB all show reduced uptake).
 - **Secondary parkinsonisms:** dopamine blockers (antipsychotics, **metoclopramide**, prochlorperazine), valproate, lithium, calcium-channel blockers (flunarizine/cinnarizine), vascular lower-body parkinsonism, and normal pressure hydrocephalus.
-- **Atypical mimics (prevalence ~5%–10% of PD's; red flags: early falls or freezing, recurrent balance falls ≤3 yr [MDS 2015], rapid progression, early bulbar failure, poor levodopa response):**
+- **Atypical mimics are 5% to 10% as common as PD.** **Suspect them when there are early falls or freezing, rapid progression, early bulbar failure or a poor response to levodopa:**
   - **PSP:** vertical **supranuclear downgaze palsy**, early **year-1 backward falls**, axial rigidity, dorsal midbrain **"hummingbird sign."**
-  - **MSA:** early severe **autonomic failure** (orthostatic hypotension, urinary incontinence/erectile dysfunction) + parkinsonism or **cerebellar ataxia**, nocturnal stridor, **"hot cross bun"** pontine sign, and **usually spared cognition**.
+  - **MSA:** early severe **autonomic failure** (orthostatic hypotension, urinary incontinence, erectile dysfunction) with parkinsonism or **cerebellar ataxia**, nocturnal stridor, **"hot cross bun"** pontine sign, and **usually spared cognition**.
   - **CBS:** markedly asymmetric rigidity/dystonia, **alien limb**, cortical sensory loss, apraxia, myoclonus.
-- **DLB vs PDD (1-year rule):** dementia before or **≤1 year** after motor onset = **DLB** (fluctuating cognition, recurrent visual hallucinations, RBD, spontaneous parkinsonism, extreme neuroleptic sensitivity); dementia **>1 year** after established PD = **PDD** (~50% by 10 years).
+- **DLB or PDD (the 1-year rule):** it is **DLB** when dementia comes before the motor signs or **within 1 year** of them, and **PDD** when it comes **more than 1 year** after them. DLB brings fluctuating cognition, recurrent visual hallucinations, RBD, spontaneous parkinsonism and extreme sensitivity to neuroleptics. PDD develops in about 50% within 10 years of the diagnosis.
 
 Table 61-3 (p. 940): findings that argue against Parkinson disease, each with the diagnosis it points to.
 
@@ -114,7 +114,7 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 
 | Drug class | Key agents | Main role | Key exam caution |
 |---|---|---|---|
-| Levodopa + decarboxylase inhibitor | Carbidopa/benserazide-levodopa | First-line >70 yr; strongest motor relief | Motor fluctuations/dyskinesias >5 yr; protein competition |
+| Levodopa with a decarboxylase inhibitor | Carbidopa-levodopa or benserazide-levodopa | First choice over age 70, with the strongest motor relief. | Over half have fluctuations or dyskinesias after 5 years. Protein competes with its absorption. |
 | Dopamine agonists | Pramipexole, ropinirole, rotigotine; apomorphine rescue | Younger monotherapy or wearing-off adjunct | **ICDs, sleep attacks, hallucinations**, edema, orthostasis |
 | COMT inhibitors | Entacapone (200 mg/dose), opicapone | Prolong levodopa for wearing-off | Orange urine, diarrhea; dyskinesia; tolcapone hepatotoxicity |
 | MAO-B inhibitors | Rasagiline, selegiline, safinamide | Mild monotherapy or wearing-off adjunct | Selegiline amphetamine metabolites (insomnia); serotonin caution |
@@ -154,7 +154,7 @@ Table 61-7 (p. 947): nondopaminergic drugs by the symptom they treat.
 
 ## Rehabilitation, gait, and continuing care
 
-Early **multidisciplinary rehabilitation** preserves mobility and independence: Lee Silverman Voice Treatment **LSVT BIG** (amplitude-based movement) and **LSVT LOUD** (hypophonia/dysphagia), aerobic/resistance/balance exercise (Tai Chi, tango), external visual/auditory cueing for freezing of gait, and swallow evaluation for aspiration risk. High-fiber hydration combats constipation; reserve protein redistribution for levodopa-fluctuating patients.
+Early **multidisciplinary rehabilitation** preserves mobility and independence: Lee Silverman Voice Treatment **LSVT BIG** (amplitude-based movement) and **LSVT LOUD** (hypophonia/dysphagia), aerobic/resistance/balance exercise (Tai Chi, tango), external visual/auditory cueing for freezing of gait, and swallow evaluation for aspiration risk. Fiber and dried fruit help against constipation.
 
 **Gait localization trap:** Parkinsonian gait is narrow-based, stooped, shuffling, and festinating with reduced arm swing and en-bloc turning, whereas a **wide-based, cautious, foot-watching gait** (worsening in the dark / positive Romberg) indicates **peripheral sensory neuropathy**, NOT PD. Screen fall risk with a timed gait test (e.g., Timed Up and Go), assess home hazards, evaluate bone health/osteoporosis, ensure **on-time inpatient levodopa administration**, and integrate early palliative care for advanced dysphagia, recurrent aspiration, and caregiver burden.
 
@@ -171,16 +171,16 @@ Early **multidisciplinary rehabilitation** preserves mobility and independence: 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Initial levodopa & antimuscarinics | Prefer levodopa and avoid antimuscarinics (trihexyphenidyl/benztropine) at >70 yr | [p. 944](?chapter=61#p944), [p. 947](?chapter=61#p947) · 2024 |
-| Wearing-off & fluctuations | Wearing-off: adequate dose <6 h; >50% develop fluctuations/dyskinesias after 5 yr | [p. 943](?chapter=61#p943), [p. 944](?chapter=61#p944) · 2026, 2025 |
-| Antiparkinsonian drug withdrawal taper (severe psychosis) | 3 days | [<a href="?chapter=61#p946">p. 946</a>] · <span class="exam-chip">2026</span> |
-| Lewy dementias (1-year rule) | Dementia before or ≤1 yr of motor onset = dementia with Lewy bodies (DLB); >1 yr after = Parkinson disease dementia (PDD). PDD affects ~50% by 10 yr; treat with cholinesterase inhibitors | [[p. 939](?chapter=61#p939)], [[p. 942](?chapter=61#p942)], [[p. 947](?chapter=61#p947)] · <span class="exam-chip">2026, 2025</span> |
+| Initial treatment | Over age 70, levodopa is the safer first drug. Avoid antimuscarinics (trihexyphenidyl, benztropine) in patients older than 70. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p947">p. 947</a></span> · <span class="exam-chip">2024</span> |
+| Wearing-off and fluctuations | Wearing-off means that an adequate dose of levodopa lasts less than 6 hours. Over half of patients develop fluctuations or dyskinesias after 5 years of levodopa. | <span class="study-source-link"><a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p944">p. 944</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Stopping antiparkinsonian drugs in severe psychosis | Withdraw them stepwise over 3 days, to avoid a reaction like neuroleptic malignant syndrome. | <span class="study-source-link">[<a href="?chapter=61#p946">p. 946</a>] · <span class="exam-chip">2026</span></span> |
+| Lewy dementias (1-year rule) | Dementia before the motor signs or within 1 year of them is dementia with Lewy bodies (DLB). Dementia more than 1 year after them is Parkinson disease dementia (PDD). PDD develops in about 50% within 10 years of the diagnosis. | <span class="study-source-link"><a href="?chapter=61#p939">[p. 939</a>], <a href="?chapter=61#p942">[p. 942</a>], <a href="?chapter=61#p947">[p. 947</a>] · <span class="exam-chip">2026, 2025</span></span> |
 | Early falls / atypical parkinsonism | Freezing of gait within 3 years of motor onset argues against Parkinson disease (PD). Tendency to fall in the first year of motor symptoms favors progressive supranuclear palsy (PSP). Recurrent balance falls within 3 years of onset are a red flag <span class="study-source-link">(MDS, 2015)</span>. PSP, multiple system atrophy, and corticobasal syndrome together have ~5%–10% of PD prevalence. | [<a href="?chapter=61#p938">pp. 938, 941</a>] · <span class="exam-chip">2026, 2024</span> |
-| MDS established PD | Parkinsonism (bradykinesia + rest tremor and/or rigidity), zero absolute exclusions, zero red flags, and ≥2 of 4 supportive criteria | [p. 940](?chapter=61#p940); MDS 2015 · 2024, 2023 |
-| Duodenal infusion / deep brain stimulation | Consider when ≥6 levodopa doses/day fail | [p. 945](?chapter=61#p945) · 2022 |
-| Psychosis & clozapine | Start quetiapine 25 mg at bedtime (after dose cut); clozapine ~1%–2% agranulocytosis (weekly blood counts) | [p. 946](?chapter=61#p946) · 2021 |
-| Nigral loss & sporadic PD | >60%–80% loss of posterior putamen dopaminergic terminals at motor onset; >90% sporadic | [p. 937](?chapter=61#p937), [p. 938](?chapter=61#p938) |
-| Wearing-off & dyskinesia drugs | Entacapone 200 mg/dose; amantadine 100–200 mg twice daily (300–400 mg/d antidyskinetic); REM sleep behavior disorder: clonazepam 0.5–2 mg at bedtime or melatonin | [p. 944](?chapter=61#p944), [p. 946](?chapter=61#p946), [p. 947](?chapter=61#p947) |
+| MDS criteria for established PD | Bradykinesia with rest tremor or rigidity, no absolute exclusion, no red flag, and at least 2 of 4 supportive criteria. | <span class="study-source-link"><a href="?chapter=61#p940">p. 940</a>; MDS 2015</span> · <span class="exam-chip">2024, 2023</span> |
+| Duodenal infusion or deep brain stimulation | Consider them when six or more doses of levodopa a day fail. | <span class="study-source-link"><a href="?chapter=61#p945">p. 945</a></span> · <span class="exam-chip">2022</span> |
+| Psychosis and clozapine | After lowering the dopaminergic dose, start quetiapine 25 mg at bedtime. Clozapine causes agranulocytosis in about 1% to 2%. It therefore needs weekly blood counts. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2021</span> |
+| Nigral loss and sporadic PD | When motor signs appear, over 60% to 80% of the dopaminergic terminals in the posterior putamen are lost. Over 90% of cases are sporadic. | <span class="study-source-link"><a href="?chapter=61#p937">p. 937</a>, <a href="?chapter=61#p938">p. 938</a></span> |
+| Drugs for wearing-off, dyskinesia and dream enactment | Entacapone 200 mg goes with each dose of levodopa. Amantadine is usually 100 mg twice daily, and 300 to 400 mg a day against dyskinesia. For REM sleep behavior disorder, give clonazepam 0.5 to 2 mg at bedtime. Melatonin is less effective but may be tried first. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p946">p. 946</a>, <a href="?chapter=61#p947">p. 947</a></span> |
 
 Table 61-4 (p. 941): features for and against Parkinson disease and its atypical look-alikes; REM sleep behavior disorder is now a core feature of dementia with Lewy bodies.
 

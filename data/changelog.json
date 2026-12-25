@@ -5,9 +5,9 @@
       "version": "v1023",
       "date": "2026-12-25",
       "changes": [
-        "Reading pages: clearer book order, paragraphs and print notes.",
-        "Tables: readable groups, labels and keys.",
-        "Timed tests, question filters and notebook actions are easier to use."
+        "17 practice questions that described an ECG in words now show a real tracing to read.",
+        "Eight chapters read in plain sentences: Pressure Injuries, Delirium, Parkinson Disease, Dementia, Falls, Rehabilitation, Heart Failure and Incontinence. The memory hooks and the key numbers changed most.",
+        "Corrected from the book: tissue is at risk after 2 hours at more than 50% strain; low-air-loss is the active surface for full-thickness pressure injuries; motor signs of Parkinson disease begin at Braak stage 3; a walking score of 3 or more on the FIM needs 50 m."
       ]
     },
     {
