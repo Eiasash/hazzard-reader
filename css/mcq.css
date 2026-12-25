@@ -98,7 +98,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 :is(.mcq-stem,.mcq-option) .mcq-short-bracket{display:inline-block;inline-size:max-content;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;vertical-align:baseline}
 
 /* Explanation tables must fit the answer column, independently of Read tables. */
-.mcq-explanation table{max-inline-size:100%;overflow-wrap:anywhere}
+.mcq-explanation table{max-inline-size:100%}
 .mcq-explanation th,.mcq-explanation td{white-space:normal}
 .mcq-explanation td:first-child,.mcq-explanation th:first-child{min-inline-size:0;overflow-wrap:normal}
 

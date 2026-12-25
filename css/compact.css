@@ -103,7 +103,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mistake-rule ul{margin:0;padding-inline-start:1.25em;font:400 var(--chrome-strong)/1.45 var(--reading)}
 #mcqViewport .mistake-rule li+li{margin-block-start:2px}
 #mcqViewport .mistake-card table{width:100%;inline-size:100%;table-layout:fixed;border-collapse:collapse;font:400 var(--chrome)/1.4 var(--ui)}
-#mcqViewport .mistake-card :is(th,td){padding:4px 6px;border-block-end:1px solid var(--rule);text-align:start;vertical-align:top;overflow-wrap:anywhere;word-break:normal;min-inline-size:0;font:inherit}
+#mcqViewport .mistake-card :is(th,td){padding:4px 6px;border-block-end:1px solid var(--rule);text-align:start;vertical-align:top;word-break:normal;min-inline-size:0;font:inherit}
 #mcqViewport .mistake-card th{background:var(--soft);font-weight:600;color:var(--ink)}
 #mcqViewport .mistake-foot{margin:8px 0 0;padding-block-start:7px;border-block-start:1px solid var(--rule);display:grid;font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui);color:var(--muted)}#mcqViewport .mistake-foot-questions{margin:0}
 #mcqViewport .mistake-foot a{--control-hit-height:44px;display:inline-flex;align-items:center;min-block-size:44px!important;min-height:44px;padding:2px 0;border:0;color:var(--accent);font:400 max(13px,var(--chrome))/1.35 var(--ui);text-decoration:none;overflow-wrap:anywhere}

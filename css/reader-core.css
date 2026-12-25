@@ -666,7 +666,7 @@ button.tip:active{background:var(--tint)}
 #mcqViewport .mistake-rule ul{margin:0;padding-inline-start:1.25em;font:400 var(--chrome-strong)/1.45 var(--reading)}
 #mcqViewport .mistake-rule li+li{margin-block-start:2px}
 #mcqViewport .mistake-card table{width:100%;inline-size:100%;table-layout:fixed;border-collapse:collapse;font:400 var(--chrome)/1.4 var(--ui)}
-#mcqViewport .mistake-card :is(th,td){padding:4px 6px;border-block-end:1px solid var(--rule);text-align:start;vertical-align:top;overflow-wrap:anywhere;word-break:normal;min-inline-size:0;font:inherit}
+#mcqViewport .mistake-card :is(th,td){padding:4px 6px;border-block-end:1px solid var(--rule);text-align:start;vertical-align:top;word-break:normal;min-inline-size:0;font:inherit}
 #mcqViewport .mistake-card th{background:var(--soft);font-weight:600;color:var(--ink)}
 #mcqViewport .mistake-foot{margin:8px 0 0;padding-block-start:7px;border-block-start:1px solid var(--rule);display:grid;font:var(--secondary-weight,400) var(--chrome)/1.35 var(--ui);color:var(--muted)}#mcqViewport .mistake-foot-questions{margin:0}
 #mcqViewport .mistake-foot a{--control-hit-height:44px;display:inline-flex;align-items:center;min-block-size:44px!important;min-height:44px;padding:2px 0;border:0;color:var(--accent);font:400 max(13px,var(--chrome))/1.35 var(--ui);text-decoration:none;overflow-wrap:anywhere}
@@ -1761,7 +1761,7 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
   :is(p,li):not(.meta,.reading-sources,.eyebrow,.directory-source,.mcq-source-row,.memory-aid-source) {
   line-height:var(--page-line);
 }
-:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent) li {
+:is(#reader #copy,#cramBody,.mcq-explanation,#syllabusContent) li:not(:where(table *)) {
   overflow-wrap:break-word;
 }
 #syllabusContent :is(p,li) {font:var(--content-text);margin-block:0 .55em}
@@ -2012,7 +2012,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & :is(td,th) {
     min-inline-size:0;padding:8px;border:0;border-block-end:1px solid var(--grid-line);
     background:transparent;color:var(--text);text-align:start;vertical-align:top;box-shadow:none;
-    font:inherit;overflow-wrap:break-word;white-space:normal;
+    font:inherit;overflow-wrap:normal;word-break:normal;hyphens:none;white-space:normal;
   }
   & :is(td,th) + :is(td,th) {border-inline-start:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child > * {border-block-end:0}
@@ -2023,13 +2023,12 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & .row-name {font-weight:700}
   & :is(.reading-heading-piece,.reading-quantity) {white-space:nowrap}
   & [data-table-heading-copy],&[data-omit-head] thead {display:none!important}
-  & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit}
+  & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
   & :is(td,th) :is(ul,ol) {padding-inline-start:18px;margin:0}
   & :is(td,th) li+li {margin-block-start:5px}
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-columns="1"] {table-layout:fixed}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.measure-grid :is(td,th) {overflow-wrap:normal}
 :is(#copy,#mcqViewport,#flashcardView) table.visual-grid:not([data-fit-geometry],.visual-cards) {table-layout:fixed}
 #copy table.visual-grid.reading-definition-grid {--table-bleed:var(--safe-table-bleed,12px)}
 @media(orientation:landscape) and (max-height:460px) and (pointer:coarse) {
@@ -2043,28 +2042,24 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards {
   display:block;
   & :is(tbody,tfoot,thead):not([hidden]) {display:block}
-  & tr {display:grid;grid-template-columns:repeat(var(--detail-columns,2),minmax(0,1fr))}
-  & tr > [colspan]:not([colspan='1']),& :is(.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
+  & tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  &[data-columns="1"] tr {grid-template-columns:minmax(0,1fr)}
+  & tr > :is([colspan]:not([colspan='1']),[data-wide-detail],.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
   & tr > :is(td,th) {border-block-end:0}
+  & tr > :has(> .cell-value) {border-block-start:1px solid var(--grid-line)}
   & tr > [data-empty-detail] {display:none}
   & :is(.row-name,.row-band),& tr[data-row-name]::before {
-    border-inline:0;border-block-end:1px solid var(--grid-line);padding:7px 8px;
+    border-inline:0;border-block-end:0;padding:7px 8px;
     background:var(--table-head);color:var(--title);font:700 var(--row-title-size)/var(--row-title-line) var(--reading);
   }
   & :is(.row-name,.row-band) + :is(td,th),& .reading-row-continuation > :first-child {border-inline-start:0}
   & tr[data-row-name]::before {content:attr(data-row-name)}
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
-  & colgroup,&[data-local-table-head] thead {display:none}
-  & thead :is(th,td):first-child {display:none}
-  &[data-local-table-head] tr > [data-column]::before {
+  & :is(colgroup,thead):not([hidden]) {display:none}
+  & tr > [data-column]::before {
     display:block;content:attr(data-column);margin-bottom:6px;
-    color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:break-word;
-  }
-}
-@media (width < 700px) {
-  :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards:not(.reading-definition-grid) tr {
-    grid-template-columns:repeat(var(--phone-detail-columns,2),minmax(0,1fr));
+    color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:normal;
   }
 }
 :is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
@@ -2342,8 +2337,7 @@ body #imageZoom[open] {z-index:25}
 }
 body #tableViewer[data-layout=grid] table.visual-grid {
   & .row-name {width:31%;min-inline-size:8.6em!important}
-  & .row-name,& .row-name :where(*) {overflow-wrap:normal!important;hyphens:auto}
-  & :is(td,th) {min-inline-size:6.5em!important;overflow-wrap:break-word!important}
+  & :is(td,th) {min-inline-size:6.5em}
   &[data-columns="2"] .row-name {width:36%}
 }
 #imageZoom .zoom-title {color:var(--title)}

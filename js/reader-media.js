@@ -551,8 +551,6 @@ function layoutGrid(table){
   const fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(titleOf(c))):[];
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
-  table.style.setProperty('--detail-columns',Math.max(1,columns-1));
-  table.style.setProperty('--phone-detail-columns',Math.max(1,Math.min(2,columns-1)));
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
   if(columns===2&&table.closest('.study-numbers'))table.dataset.keyNumberGrid='';
@@ -579,39 +577,42 @@ function layoutGrid(table){
       }
       cellList(cell);
       if(single&&cell.querySelector(':scope>strong:first-child + ul'))cell.firstElementChild.classList.add('row-band');
-      if(cell.hasAttribute('data-column')){
+      if(!cell.matches('.row-name,.row-band')){
         const value=document.createElement('div');value.className='cell-value';value.append(...cell.childNodes);cell.append(value);
       }
       col+=cell.colSpan;
     }
   }
 }
-// Switch from the complete grid only when it needs broken words or more than nine lines per cell.
+function fitCardFields(table){
+  const fields=[...table.querySelectorAll('tr > :is(td,th) > .cell-value')];
+  for(const value of fields)value.parentElement.removeAttribute('data-wide-detail');
+  // Give an intact word both columns if the half-width field cannot fit it.
+  const wide=fields.filter(value=>value.offsetWidth&&
+    value.parentElement.scrollWidth>value.parentElement.clientWidth+1);
+  for(const value of wide)value.parentElement.dataset.wideDetail='';
+}
+// Measure the complete grid with ordinary word breaks before choosing the long form.
 function fitReadingGrid(table){
   if(!table?.isConnected||table.closest('[hidden],details:not([open])'))return;
   const box=table.closest('.reading-table-frame');
   if(!box?.clientWidth)return;
-  const geometry=box.clientWidth+':'+getComputedStyle(table).fontSize;
+  const style=getComputedStyle(table);
+  const geometry=box.clientWidth+':'+style.fontSize+':'+style.fontFamily+':'+style.lineHeight;
   if(table.dataset.fitGeometry===geometry)return;
   table.dataset.fitGeometry=geometry;
   table.classList.remove('visual-cards');
-  table.removeAttribute('data-local-table-head');
-  const columns=Number(table.dataset.columns);
-  if(columns<2)return;
-  table.classList.add('measure-grid');
-  const style=getComputedStyle(table);
   const limit=box.clientWidth-parseFloat(style.marginLeft)-parseFloat(style.marginRight);
   const line=parseFloat(style.lineHeight);
-  const tooTall=(cell,n)=>cell.offsetHeight-17>n*line+2;
-  const cells=[...table.querySelectorAll('td,th')].filter(cell=>cell.offsetWidth);
-  const needsRows=table.offsetWidth>limit+1||cells.some(cell=>tooTall(cell,9)||cell.scrollWidth>cell.clientWidth+1)||
+  const rows=[...table.rows].filter(row=>row.offsetWidth);
+  const rowTooTall=Number(table.dataset.columns)>1&&rows.some(row=>row.offsetHeight-17>9*line+2);
+  const needsRows=table.offsetWidth>limit+1||rowTooTall||
+    rows.some(row=>[...row.cells].some(cell=>cell.scrollWidth>cell.clientWidth+1))||
     table.classList.contains('reading-definition-grid')&&document.documentElement.dataset.textSize==='large'&&box.clientWidth<390;
-  table.classList.remove('measure-grid');
   if(!needsRows)return;
   table.classList.add('visual-cards');
-  const wrappedFields=matchMedia('(width < 700px)').matches&&columns>3&&!table.classList.contains('reading-definition-grid');
-  table.toggleAttribute('data-local-table-head',wrappedFields||cells.some(cell=>cell.dataset.column&&tooTall(cell,6)));
-  for(const row of table.rows)if(!row.closest('thead')&&row.dataset.rowName)row.classList.add('reading-row-continuation');
+  for(const row of rows)if(!row.closest('thead')&&row.dataset.rowName)row.classList.add('reading-row-continuation');
+  fitCardFields(table);
 }
 function previewRows(box,grid){
   const rows=[...grid.tBodies].flatMap(body=>[...body.rows]);
@@ -742,6 +743,7 @@ function printedNotes(table,wrap,number){
       notes.className='printed-notes';
       notes.colSpan=table.rows[0].cells.length;
     }
+    if(!scan)node.classList.remove('caption-in-image');
     notes.append(node);
   }
   if(!scan){
@@ -1144,6 +1146,7 @@ function showTable(table){
    else table.classList.remove('phone-records');
    table.style.zoom='';
    table.style.minInlineSize='';
+   if(layout==='cards'&&table.matches('.visual-grid'))fitCardFields(table);
    const width=Math.ceil(table.getBoundingClientRect().width);
    const padding=getComputedStyle(stage);
    const available=stage.clientWidth-parseFloat(padding.paddingLeft)-parseFloat(padding.paddingRight);
