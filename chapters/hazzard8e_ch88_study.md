@@ -38,8 +38,6 @@ Neoplasia unfolds through **initiation** (the first genetic hit) and promotion (
 | Cellular senescence and microenvironment | Senescent cells accumulate after oxidative, genotoxic, or oncogene stress and acquire a **senescence-associated secretory phenotype (SASP)** secreting interleukin (IL)-1, IL-6, heregulin, and matrix metalloproteinase-3 (MMP-3). |
 | Decreased immune surveillance (immunosenescence) | Animal models show impaired tumor rejection and T-cell decline linked to melanoma, whereas human evidence remains mainly circumstantial because severe-immunodeficiency tumors differ from aging cancers. |
 
-> Current practice (not the book): Leukocyte telomeres shorten from early childhood: they lose more than 1 kilobase a year in young children, plateau from about age 4 to young adulthood, then shorten gradually — Frenck et al., PNAS 1998.
-
 Senescence is **antagonistically pleiotropic**. It suppresses cancer through reproductive years yet promotes tumors later in life, making senolytic drugs an active study area. Overall cancer susceptibility reflects cumulative insults crossing a declining host-resistance threshold. These insults include free radicals, viruses, and apoptosis-gene loss.
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp1381–1384</a></p>
@@ -123,7 +121,7 @@ No single biological marker or panel measures physiologic age with enough sensit
 
 ### Comprehensive geriatric assessment and triage screens
 
-Multidimensional **comprehensive geriatric assessment (CGA)** is the gold standard before systemic therapy. It is recommended by the American Society of Clinical Oncology (ASCO), NCCN, and the International Society of Geriatric Oncology (SIOG). In Israel, oncogeriatric clinics such as the one at Tel Aviv Sourasky Medical Center (Ichilov) serve patients older than 70 years.
+Multidimensional **comprehensive geriatric assessment (CGA)** is the gold standard before systemic therapy. It is recommended by the American Society of Clinical Oncology (ASCO), NCCN, and the International Society of Geriatric Oncology (SIOG); from age 65, build the care plan around the deficits it finds<span class="study-source-link"> (ASCO, 2023)</span>. In Israel, oncogeriatric clinics such as the one at Tel Aviv Sourasky Medical Center (Ichilov) serve patients older than 70 years.
 
 Israeli Ministry of Health guidance includes CGA in the health basket. Eligible referral triggers include:
 
@@ -131,8 +129,6 @@ Israeli Ministry of Health guidance includes CGA in the health basket. Eligible 
 - Unexplained functional decline.
 - Six or more regular medications.
 - Recurrent hospitalizations.
-
-> Current practice (not the book): The 2023 ASCO guideline recommends geriatric assessment (GA)-guided management (GAM) for adults aged ≥65 on systemic therapy who have GA-identified deficits, and offers the Practical Geriatric Assessment (PGA) as one option — Dale et al., J Clin Oncol 2023.
 
 Traditional **Eastern Cooperative Oncology Group (ECOG)** performance status (0 = perfect health to 5 = death) alone is insufficient. CGA uncovers falls, cognitive impairment, malnutrition, polypharmacy, comorbidities, and social gaps despite good ECOG scores. In Cancer and Leukemia Group B (CALGB) 360401, a mostly self-reported CGA with 3 clinician items took a median of 22 minutes. Notably, 87% completed self-report unassisted.
 
@@ -268,9 +264,7 @@ Common adverse effects of ADT span multiple systems. Monitor patients for:
 - Impotence, hot flashes, and breast tenderness.
 - Osteoporosis (2%–3% annual initial bone loss).
 - Metabolic and cardiovascular risk.
-- Anemia and memory decline.
-
-> Current practice (not the book): In a large observational cohort, ADT was associated with a later diagnosis of Alzheimer disease and dementia. Counsel older men and monitor cognition from baseline — Jayadevappa et al., JAMA Netw Open 2019.
+- Anemia and memory decline; ADT is also linked to later dementia, so tell the patient before treatment<span class="study-source-link"> (Jayadevappa et al., JAMA Netw Open 2019)</span>.
 
 ### Oral targeted therapies
 
@@ -288,8 +282,6 @@ Polypharmacy creates substantial **cytochrome P450 (CYP450)** interaction risks.
 
 Severe irAEs require high-dose systemic corticosteroids and often hospitalization. Older adults have equivalent grade ≥3 irAE rates. However, they show worse **overall survival (OS)** after severe events, possibly from poor tolerance of high-dose steroids and hospitalization.
 
-> Current practice (not the book): Among 673 adults with advanced cancer, grade ≥3 irAE rates matched across ages. After grade ≥3 irAEs, overall survival improved only below age 70 (hazard ratio [HR] 0.33 vs 0.94) — Johns et al., J Geriatr Oncol 2021.
-
 Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically restricted to patients under age 50. By contrast, autologous HSCT for lymphoma and myeloma fits selected adults older than 70 years.
 
 **Reduced-intensity conditioning (RIC)** lowers transplant-related mortality and removes rigid age barriers. CGA and comorbidity scores guide eligibility. Older human leukocyte antigen (HLA)-matched sibling donors yield slightly fewer stem cells. Delirium occurs in up to 50% of allogeneic HSCT recipients.
@@ -301,9 +293,7 @@ Allogeneic **hematopoietic stem cell transplantation (HSCT)** was historically r
 
 ### Early palliative care, symptom monitoring, and nausea
 
-**Palliative care** relieves cancer- and treatment-related symptoms alongside active therapy. It improves quality of life (QOL) for patients and caregivers. Older adults often underreport symptoms. In the book's cited oncology data, routine early symptom assessment and intervention can improve overall survival by around 5 months (book: "upwards of 5 months") without changing anticancer therapy.
-
-> Current practice (not the book): The 2024 ASCO guideline advises early interdisciplinary palliative care alongside active therapy. This applies to advanced solid tumors and hematologic malignancies, plus caregiver support — Sanders et al., J Clin Oncol 2024.
+**Palliative care** relieves cancer- and treatment-related symptoms alongside active therapy; refer patients with an advanced solid tumor or hematologic malignancy early in the disease<span class="study-source-link"> (ASCO, 2024)</span>. It improves quality of life (QOL) for patients and caregivers. Older adults often underreport symptoms. In the book's cited oncology data, routine early symptom assessment and intervention can improve overall survival by around 5 months (book: "upwards of 5 months") without changing anticancer therapy.
 
 Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitate dehydration and acute kidney injury. Nonpharmacologic care includes hydration, avoiding food odors, and smaller frequent meals. Offer cooler clear beverages and saltier rather than sweet low-fat foods. Antiemetics are routinely given for chemotherapy, many oral targeted drugs, RT depending on site, and surgery; corticosteroids are a useful adjunct to most regimens built on the four classes below.
 
@@ -316,7 +306,7 @@ Uncontrolled **nausea and vomiting** disrupt chemotherapy and rapidly precipitat
 | Benzodiazepines | Lorazepam | Adjunct for anticipatory or refractory nausea |
 | Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron. | A post hoc pooled analysis of 171 adults aged ≥65 compared single intravenous doses before moderately emetogenic chemotherapy. Palonosetron controlled nausea and vomiting better than ondansetron or dolasetron. |
 
-> Current practice (not the book): For nausea and vomiting in advanced cancer, metoclopramide and haloperidol are first-line, with methotrimeprazine or olanzapine second-line — Multinational Association of Supportive Care in Cancer (MASCC) guideline, 2021. Highly emetogenic chemotherapy adds neurokinin-1 (NK₁) antagonists and olanzapine — Harrison 22e, p. 509.
+For nausea of advanced cancer, give metoclopramide or **haloperidol** first, then olanzapine or methotrimeprazine<span class="study-source-link"> (Multinational Association of Supportive Care in Cancer, 2021)</span>. For highly emetogenic chemotherapy, add a neurokinin NK₁ antagonist and olanzapine<span class="study-source-link"> (Harrison 22e, pp. 508–509, 2025)</span>.
 
 Always prevent and treat **constipation** and severe obstipation using stool softeners and laxatives. Risk is highest with vincristine, vinblastine, thalidomide, and opioids.
 
@@ -330,9 +320,9 @@ Always prevent and treat **constipation** and severe obstipation using stool sof
 - Anemia (treat with hematinics, iron, vitamin B₁₂, folate, or transfusions).
 - Medications, hypothyroidism, and metabolic disorders.
 
-Increasing **physical activity and exercise** is among the most effective treatments. Psychosocial support, sleep therapy, and acupuncture also help. Hazzard also notes antidepressants, modafinil, corticosteroids, and methylphenidate.
+Increasing **physical activity and exercise** is among the most effective treatments. Psychosocial support, sleep therapy, and acupuncture also help, as do cognitive behavioral therapy (CBT) and mindfulness<span class="study-source-link"> (ASCO and Society for Integrative Oncology, 2024)</span>.
 
-> Current practice (not the book): The 2024 ASCO and Society for Integrative Oncology (SIO) guideline advises exercise, cognitive behavioral therapy (CBT), and mindfulness. For fatigue alone, it advises against modafinil, L-carnitine and antidepressants, discourages routine psychostimulants such as methylphenidate, and allows corticosteroids at the end of life — <span class="study-source-link">Bower et al., J Clin Oncol 2024</span>.
+> Current practice (not the book): Exam: drugs for cancer fatigue include antidepressants, modafinil, corticosteroids and methylphenidate. Now: no antidepressant or modafinil for fatigue alone, no routine methylphenidate; corticosteroids may be offered at the end of life. <span class="study-source-link">— ASCO and Society for Integrative Oncology, 2024</span>
 
 ### Depression, anorexia, cachexia, and end-of-life nutrition
 
@@ -342,11 +332,9 @@ Increasing **physical activity and exercise** is among the most effective treatm
 
 | Line | Agents | Older-adult considerations |
 | --- | --- | --- |
-| First-line | **Selective serotonin reuptake inhibitors (SSRIs)**: sertraline, citalopram | Preferred in ischemic heart disease, conduction defects, benign prostatic hyperplasia (BPH), or uncontrolled glaucoma where tricyclics are hazardous |
+| First-line | **Selective serotonin reuptake inhibitors (SSRIs)**: sertraline, citalopram; avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (Hazzard p. 930; AGS Beers Criteria, 2023)</span> | Preferred in ischemic heart disease, conduction defects, benign prostatic hyperplasia (BPH), or uncontrolled glaucoma where tricyclics are hazardous |
 | Second-line | **Mirtazapine**, venlafaxine, bupropion | In depressed cancer patients, mirtazapine treats mood, appetite, and sleep in one drug with minimal side effects |
 | Third-line | Nortriptyline, desipramine; monoamine oxidase inhibitors (MAOIs) | Tricyclics reserved for severe melancholic depression (poorly tolerated); MAOIs limited by dietary and drug restrictions |
-
-> Current practice (not the book): Avoid paroxetine in older adults, even though Hazzard lists it. It causes strong anticholinergic effects, sedation, and orthostatic hypotension — AGS Beers Criteria, 2023.
 
 **Algorithm — evaluating and treating depression in older adults with cancer (p. 1392)**
 
@@ -364,11 +352,9 @@ Treat reversible intake barriers before starting appetite stimulants. Common rev
 - Gastritis and oral candidiasis.
 - Constipation, pain, and nausea.
 
-> Current practice (not the book): For cancer anorexia, clinicians may offer low-dose olanzapine (2.5 mg once nightly in the largest trial) to improve appetite and weight; it is the first-line agent — ASCO cancer cachexia guideline update, 2023 (Harrison 22e, p. 509). In patients without depression, mirtazapine 15 mg nightly was no better than placebo for appetite — Hunter et al., J Pain Symptom Manage 2021.
+If a drug is needed for cancer anorexia, olanzapine 2.5 mg at bedtime is the first choice<span class="study-source-link"> (Harrison 22e, p. 509, 2025)</span>. Without depression, mirtazapine is no better than placebo for appetite<span class="study-source-link"> (Hunter et al., J Pain Symptom Manage 2021)</span>.
 
-Near the end of life, educate families early about artificial nutrition. **Intravenous fluids, total parenteral nutrition (TPN), and tube feedings do not prolong life** in dying patients. Adverse effects of artificial hydration and feeding in dying patients can include pulmonary congestion, pneumonia, edema, and inflammatory pain. Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips.
-
-> Current practice (not the book): End-of-life dehydration can also cause cracked lips or oral candidiasis and may exacerbate opioid-induced delirium — Harrison 22e, pp. 85, 91.
+Near the end of life, educate families early about artificial nutrition. **Intravenous fluids, total parenteral nutrition (TPN), and tube feedings do not prolong life** in dying patients. Adverse effects of artificial hydration and feeding in dying patients can include pulmonary congestion, pneumonia, edema, and inflammatory pain. Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91, 2025)</span>.
 
 ### Cancer survivorship and informal caregivers
 

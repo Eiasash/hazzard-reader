@@ -4102,7 +4102,7 @@
     "id": "ch74-exercise-ecg",
     "chapter": "74",
     "front": "An independent 82-year-old has predictable pressure on climbing stairs and a normal resting ECG. What can the first functional test tell you?",
-    "back": "Exercise ECG assesses symptoms, workload, BP response, and ST depression if exercise is adequate; stress imaging is often preferred.",
+    "back": "Exercise ECG is the exam's first test: it assesses symptoms, workload, BP response, and ST depression if exercise is adequate; today the European guideline prefers CT angiography or stress imaging.",
     "page": 1137,
     "anchor": "exam-p1137-mcq-fa33b286f3d03d33e2242529",
     "questionIds": [
@@ -8074,8 +8074,8 @@
     "chapter": "100",
     "page": 1601,
     "anchor": "exam-p1601-mcq-1fcd40e8291a57c865060963",
-    "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how do 2025 EULAR recommendations guide starting treatment?",
-    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Refer and confirm diagnosis before prednisone 15–25 mg/day.",
+    "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how is treatment started?",
+    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Prednisone 12.5–25 mg/day, in most patients only after the diagnosis is confirmed.",
     "questionIds": [
       "mcq-1fcd40e8291a57c865060963"
     ],
@@ -12629,7 +12629,7 @@
     "id": "ch87-study-recall-1",
     "chapter": "87",
     "front": "How do Hazzard's printed functional constipation criteria differ from Rome IV and Rome V?",
-    "back": "Rome IV/V (chronic constipation) require 3 months (onset ≥6 months, <3 spontaneous/week), vs ≥12 weeks in 12 months (≤2/week); both need ≥2/6 features (>25%). (p. 1354)",
+    "back": "Hazzard's table requires ≥12 weeks in the last 12 months; Rome IV and V look at the last three months, with onset at least six months earlier; both need two or more of six features on >25% of occasions. (p. 1354)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-1"
@@ -12733,7 +12733,7 @@
     "id": "ch87-study-recall-9",
     "chapter": "87",
     "front": "Why must metoclopramide be time-limited in older adults, and how does Hazzard compare with current boxed-warning guidance?",
-    "back": "Irreversible tardive dyskinesia limits total use to ≤12 weeks (boxed warning); Hazzard allowed a 2-week holiday/dose reduction, which fails to reset cumulative exposure. (p. 1361)",
+    "back": "Hazzard avoids continuous use beyond 12 weeks because of tardive dyskinesia, with drug holidays or a lower dose where possible; the boxed warning now limits total use to 12 weeks, and a holiday does not reset it. (p. 1361)",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-9"
@@ -24403,8 +24403,8 @@
   {
     "id": "ch100-study-recall-4",
     "chapter": "100",
-    "front": "How do the 2025 EULAR recommendations differentiate starting glucocorticoids and adjunctive therapy in suspected PMR versus GCA?",
-    "back": "Start glucocorticoids immediately in suspected GCA (40–60 mg/day; IV if vision threatened), vs delaying PMR until confirmed in most (15–25 mg/day); add an IL-6 receptor inhibitor (PMR, GCA) or upadacitinib (GCA). Hazzard itself gives PMR 12.5–25 mg/day and GCA 1 mg/kg. (pp. 1601, 1605)",
+    "front": "How do the timing and the starting dose of glucocorticoids differ between suspected PMR and suspected GCA?",
+    "back": "Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. (pp. 1601, 1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-4"
