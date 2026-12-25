@@ -3205,6 +3205,12 @@
       "sha256": "77b02e6c89177a5d8c0f3bfd79de803402e0b33313cd9ddacc8c2e39c9830803",
       "source": "Hazzard 8e"
     },
+    "flashcard/ch58-terminal-sedation@a0f59b5cf521822eb2a745aad924562711fb85e07d2de71fdb111813a838240e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 890",
+      "firstSix": "Lorazepam starting dose 0.5 1.0 mg",
+      "sha256": "a79f91b9f4c448be71f8ee5aeb22b0fb0054c89ca2db02f38e5208c2b9398219"
+    },
     "flashcard/ch59-clinical-staging@ca823e1a0c75093f5489be32514e67e66fff4ca4ccf58e69d0481780ccac1aa7": {
       "source": "articles/4_AA-revised-criteria-AD_Alz-Dement-2024_PMC11350039.xml",
       "locator": "section: Numeric clinical staging",
@@ -5581,17 +5587,23 @@
       "firstSix": "On the other hand because of",
       "sha256": "5a213b96e3e3195e916394d32d50b14510da4f6773a6455de901c4ef0d73c058"
     },
-    "flashcard/ch9-study-21@14b4f4734824018ffe9248a8c2d88be3fccf1924b3f11cd4c4d0670b4a9486f7": {
-      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
-      "locator": "p. 137",
-      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63",
-      "source": "Hazzard 8e"
-    },
     "flashcard/ch9-study-21@747f526b01c12773eefa8fde0ddee4e40e21b48b0ba0a11273fe1dfab1c828ff": {
       "firstSix": "ET is characterized by a high-frequency",
       "locator": "p. 3509",
       "sha256": "5cfe75d0b3b5408068dd6de8fbb0b5e431c0e00586b52c7c31b290f2fc15fe53",
       "source": "Harrison 22e"
+    },
+    "flashcard/ch9-study-21@28284bf01a39b4edd48b31ce98ffffd39fb510efa2b09db80b0861fdb0f70d1c": {
+      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
+      "locator": "section: Exclusion criteria for ET and ET plus",
+      "firstSix": "Intention tremor syndromes consist of intention",
+      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
+    },
+    "flashcard/ch9-study-21@b53b4e7cbd62d1bf66baf81ea1fccd9a41e15b96d4619d1a61ce35b39b9d5a1a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
     },
     "flashcard/ch9-study-22@3cbea93f5d5110c4d15884e0b5efb030b7773cfd2aaf9b37e80bb12c932c2895": {
       "firstSix": "Symptoms of delirium are often worse",
@@ -133548,12 +133560,6 @@
       "sha256": "d3eb14e0ded8a5403571db5decaf1ca803965498815897933ec183a7ab114e15",
       "source": "law/חוק זכויות החולה, תשנ_ו-1996.pdf"
     },
-    "study/10s/sentence/596c6dae0bc58a5d327e@596c6dae0bc58a5d327ee6be928d3981a813823a711ed8fb5fcb73640619a335": {
-      "source": "guidelines/Israel-Patients-Rights-Law-amendment-16-2024-Sefer-HaChukim-3149-knesset.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "483 ספר החוקיספז 9413 םיקוחה רספר",
-      "sha256": "62f9b9305fcc573c9b4b6cddfee5d6f33d4c616c2821434176b9e1cad1e74ee4"
-    },
     "study/10s/sentence/7cd719b09d995cd41ecf@7cd719b09d995cd41ecf56004316f924e934d5422217a615d7b68ddd69f7b500": {
       "source": "Hazzard 8e",
       "locator": "p. 155",
@@ -136566,12 +136572,6 @@
       "firstSix": "א8 הנוטה למות אם נוכח כי",
       "sha256": "1903b4d988bd328d03a61b351571c4ed7bb79168a03321457f8e7025e20dee48"
     },
-    "study/72s/sentence/cf71d298996d8e06d28b@cf71d298996d8e06d28b814c16ece1b014bd08a56a8665708077f9de72d3d8e4": {
-      "firstSix": "ח וזר מס 015 2 4",
-      "locator": "PDF p. 1",
-      "sha256": "fcf4f448da7d9a6e01e5bc4d6c63072be0cf2726efa55df7d4e31a4dfcd7c603",
-      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf"
-    },
     "study/72s/sentence/ee645fbe3aaf6be58092@ee645fbe3aaf6be58092834c0c2b6efb74d699456c96e23579597187a6de76fb": {
       "source": "law/חוק החולה הנוטה למות, תשס_ו-2005.pdf",
       "locator": "PDF p. 7",
@@ -138371,42 +138371,6 @@
       "locator": "section: Table 13.1.",
       "sha256": "63a529674288e5fdd3d10f07b09b49ab57234bf751cf235a6bf619a736d2a4f1",
       "source": "guidelines/PMC8935395-ADA-2022-Standards-section13-Older-Adults-fulltext.html"
-    },
-    "study/9s/sentence/4e77c283fa2a8e3d5b84@4e77c283fa2a8e3d5b8477940043089442d9bc8fcc686141cc2e29d9e420efaf": {
-      "source": "Harrison 22e",
-      "locator": "p. 3508",
-      "firstSix": "Healthy individuals can have a physiologic",
-      "sha256": "74045296139abe77687451f81839e619e9cc544b422bad0ff68f33415f5919c3"
-    },
-    "study/9s/sentence/60002f6822e347204a13@60002f6822e347204a137d5598fc36978154dc24ccfb4057ec7c788f592f8c6a": {
-      "source": "Harrison 22e",
-      "locator": "p. 3509",
-      "firstSix": "ET is characterized by a high-frequency",
-      "sha256": "5cfe75d0b3b5408068dd6de8fbb0b5e431c0e00586b52c7c31b290f2fc15fe53"
-    },
-    "study/9s/sentence/676d035b1749e78009c5@676d035b1749e78009c5a44e96cb3c1902d2f669874ca02e76773c14e1f4ac58": {
-      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
-      "locator": "section: Exclusion criteria for ET and ET plus",
-      "firstSix": "Tremor combined with parkinsonism bradykinesia and",
-      "sha256": "882febe761eefb458d1a7a64c27c67c1e0820fe6f90ec40cbde8a23c14439345"
-    },
-    "study/9s/sentence/7389b4d1e643ad18e4d7@7389b4d1e643ad18e4d75f2ffb34ed0b7381bff8491790bc901e5acdee19e876": {
-      "firstSix": "The collective prevalence of CBS in",
-      "locator": "section: RESULTS",
-      "sha256": "eb4411823ba9387fb25bd9f8459dcc49522c89481a908ff53fd7c6cd7aef45fa",
-      "source": "guidelines/PubMed-40049460-Christoph-2025-BrainResBull-Charles-Bonnet-prevalence-meta-analysis-abstract.txt"
-    },
-    "study/9s/sentence/8e3c12b244644e55640b@8e3c12b244644e55640b21b2b4f446d8e7711894ae972efb975cb3c38069ff19": {
-      "firstSix": "Pharmacological treatment may be considered only",
-      "locator": "section: 6.3. Medicines and Safety in Older Adults",
-      "sha256": "bb4ee780be387978320683988158c979d9380ce9c26b9662c371a905f984c1e0",
-      "source": "guidelines/PMC13802356-Charles-Bonnet-Syndrome-2026-review-BioC.json"
-    },
-    "study/9s/sentence/96da53d03a97b7a28488@96da53d03a97b7a28488fc24c51b9c025bf2ad1456c9d448c0ee199c31f2aeaa": {
-      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
-      "locator": "section: Exclusion criteria for ET and ET plus",
-      "firstSix": "Intention tremor syndromes consist of intention",
-      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
     },
     "study/H102s/row/0416cf86b06887bd2e6c@03a7865f3b2e70adb326cc70af6c23517e79cb848c53197a7f4606b305ded535": {
       "firstSix": "TABLE 102-3 Laboratory Biomarkers for Differential",
@@ -150196,6 +150160,30 @@
       "locator": "p. 705",
       "sha256": "1cc4d94b8efe14fcfdaee3590ccf418606bbdf1d87aa3d191055c934b4753587",
       "source": "Hazzard 8e"
+    },
+    "study/47s/sentence/77ae196d75196619025e@77ae196d75196619025e3e5036349dfdd3269643020936e5fec81478fd0b6b84": {
+      "source": "guidelines/OMahony-2023-STOPP-START-v3-Appendix1-criteria-ESM1.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "Systemic antimuscarinic drugs e.g oxybutynin tolterodine",
+      "sha256": "75afdc649899ceddc4742271216baa6404ef951b89729cebaa464f778ccc4475"
+    },
+    "study/47s/sentence/89d8a1449789737cf770@89d8a1449789737cf77009625b6ab80f292750ead27ff38be762b007286fe9ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1086",
+      "firstSix": "Two exceptions to the general rule",
+      "sha256": "b6b9ed7b9e49041b777cd485a770c19a8b89e70c1973532d31bafcb01123cc98"
+    },
+    "study/47s/sentence/aeb62e256b7e22380b57@aeb62e256b7e22380b575e0dbcf38c5a5e59b45fa7d994ae58bd3ee4f44b4421": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Evidence indicates that vaginal estrogens for",
+      "sha256": "20b78e33c84cac443fd1e40df7d6c0f8943cc554fcb668e7be1a1a517e744444"
+    },
+    "study/47s/sentence/e9b08665cb077c2206dd@e9b08665cb077c2206dd5284f79ef114a933995a85cf951f6bae60edeb593526": {
+      "source": "guidelines/PMC11287483-SHEA-IDSA-APIC-2022-CAUTI-prevention-update-fulltext.xml",
+      "locator": "section: Insertion of indwelling catheters",
+      "firstSix": "Quality of evidence LOW Insert catheters",
+      "sha256": "6bf20057b465bb8d2911de6f621b37a41fee980919a94f30e93aabbd5f086610"
     },
     "flashcard/ch72-surrogate-standards@7533a327bd617dc3806bae6ca62b3783967f7223a33477343d2b03ed66914f02": {
       "firstSix": "In deciding what satisfies a person's",
@@ -184043,6 +184031,48 @@
       "firstSix": "This can also be seen in",
       "sha256": "2bd6fd2fb16f25a02f949eaba5454346af047090ad7684a8219771ed47c2fa25"
     },
+    "study/9s/sentence/039e7c7098d833326583@039e7c7098d83332658376b69a5b4475d4c863611fb1484a2385e44514166571": {
+      "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
+      "locator": "section: ME16 9QQ, UK.",
+      "firstSix": "Clinical assessment should consider delirium neurodegenerative",
+      "sha256": "c50445ea92fa387d55092893da8b175b2bf5579ee3da43f0c75abe9434bea616"
+    },
+    "study/9s/sentence/2835480801e62c9873de@2835480801e62c9873de48db2db9a8e1b3bcbb428c0e5c53b828785e05a75983": {
+      "source": "Harrison 22e",
+      "locator": "p. 3509",
+      "firstSix": "ET is characterized by a high-frequency",
+      "sha256": "5cfe75d0b3b5408068dd6de8fbb0b5e431c0e00586b52c7c31b290f2fc15fe53"
+    },
+    "study/9s/sentence/625fe7d795c69a6899b9@625fe7d795c69a6899b9314737925aac4bce6b991eb2a95a053a28625a5daa3f": {
+      "source": "guidelines/PMC6530552-Bhatia-2018-IMDS-tremor-BioC.json",
+      "locator": "section: Exclusion criteria for ET and ET plus",
+      "firstSix": "Intention tremor syndromes consist of intention",
+      "sha256": "6f58d0d11b92ac7ee7fb3ccc20ceed3de4c09660452b839e67b78e7ec3f5b789"
+    },
+    "study/9s/sentence/66efd0de14cf0c709080@66efd0de14cf0c7090801800c7ad7e6744d1e2364ea3e18fce1d3935ab9026e5": {
+      "source": "guidelines/MoH-cognitive-decline-dementia-2025-families-Hebrew.html",
+      "locator": "section: אבחון ירידה קוגניטיבית ודמנציה",
+      "firstSix": "אם אתם מרגישים שיש לכם ירידה",
+      "sha256": "5bcc3847ac2466be74e90da8a902c63050d869d9a8957ec7c274a99a5c2ad9bf"
+    },
+    "study/9s/sentence/6cfb930efcd854fb3128@6cfb930efcd854fb3128cec5e0c4e428529d4161147691fe44b20a4d90d14843": {
+      "source": "Hazzard 8e",
+      "locator": "p. 137",
+      "firstSix": "TABLE 9-3 COMMON MOVEMENT DISORDERS AND",
+      "sha256": "6df17fbaed3664d79a70ac327b0d0767221e2e88aa8f522c9be090a5c59b0a63"
+    },
+    "study/9s/sentence/8d70c5ab1b4de4d61aeb@8d70c5ab1b4de4d61aeb5095fc17a362264150e306943f4902e48bb6f73c2913": {
+      "source": "guidelines/PubMed-43082583-Dinarvand-2026-Diseases-Charles-Bonnet-syndrome-review-abstract.txt",
+      "locator": "section: ME16 9QQ, UK.",
+      "firstSix": "Direct enquiry a clear explanation treatment",
+      "sha256": "836da982accc2d61fa9a953618ccf2568a677e699a9d653a5d4ed49ea6e13c57"
+    },
+    "study/9s/sentence/e176e9b86ef8debd7c76@e176e9b86ef8debd7c769bc19b4700ea5a2c8276e096565455b993c7b9de12d8": {
+      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
+      "locator": "section: What are the severity levels for the MoCA?",
+      "firstSix": "The moderate and severe groups were",
+      "sha256": "39aca119241a75f4aeded1c872fa3395dc3af81e9ff61a0a07ab08ca709e9281"
+    },
     "flashcard/ch78-cilostazol-heart-failure@c46d2d95c039be1f7e1fc62af5014fdf729b2164b232ecf95bbc28cf0f135864": {
       "source": "Hazzard 8e",
       "locator": "p. 1211",
@@ -184084,6 +184114,24 @@
       "locator": "p. 1105",
       "firstSix": "Some of the more detailed directives",
       "sha256": "7410b0a3cf7f4fb97dbc273adfbe6a3e7f6f8cdd59467db48afd1a5185e14010"
+    },
+    "study/72s/sentence/1ed30549b40eabadedb9@1ed30549b40eabadedb901fc8554319c104149d640da6b9170db8b4753f3848b": {
+      "source": "guidelines/Israel-Knesset-2005-Dying-Patient-Law-2039.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "אין בהוראות חוק זה כדי להתיר",
+      "sha256": "80508cdc58ef4490d15ea2e15245dfa16e1847629dde65dbf198f80f07b7543d"
+    },
+    "study/72s/sentence/45d10d20edb63a5cfda5@45d10d20edb63a5cfda5ebc8208697704bbf245382fc98758e898047b9593052": {
+      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "מתן הטיפול הר פואי והתמיכתי לרבות",
+      "sha256": "bba4e094f1993aef6bcad37b0ebde83aea9c6d150fe20d13a1ee06ebdb0b62d1"
+    },
+    "study/72s/sentence/75d4156a54f4f15c9892@75d4156a54f4f15c9892c8cd3f2483ea5edb94861e5fd179be6be4f73a14771f": {
+      "source": "guidelines/MoH-MR-04-2015-palliative-sedation-dying-patient-Hebrew.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "הסטנדרט הרפואי המקובל לביצוע סדציה פליאטיבית",
+      "sha256": "25bdbecbff5630d10c4e12030cbfd823c5ee9ec783aa0a0b022b4c186e2db75d"
     },
     "study/35s/sentence/6b534cf485546301d4d0@6b534cf485546301d4d0e6619f0009e9fb7860da0af2acbeb41b1310a68fff08": {
       "source": "Hazzard 8e",
@@ -184186,6 +184234,42 @@
       "locator": "p. 485",
       "firstSix": "Family and Social Support In a",
       "sha256": "4dc96d7995537f0968f7686956b39169f2679d258e0cda196e515243b6aed2e3"
+    },
+    "study/33s/sentence/10148fbf5418870bec45@10148fbf5418870bec456e8c31362f2f73f691c9073012c0761ecada1bfda3f8": {
+      "source": "guidelines/PubMed-20501583-Haran-2010-BMJ-VISIBLE-single-lens-distance-glasses-falls-RCT-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "A significant increase in outside falls",
+      "sha256": "8783dc3cdeb3547e82211082ca66543e3efd8920268042b80592ba309d8d36ff"
+    },
+    "study/33s/sentence/7e0152757df7430f362f@7e0152757df7430f362f4335b9e51e4a0ea9ec4218d3f2b40c4a187ad3bfcff8": {
+      "source": "guidelines/Livingston-2024-Lancet-dementia-commission-accepted-manuscript-UCL.pdf",
+      "locator": "PDF p. 32",
+      "firstSix": "258 Decision increasing evidence supports an",
+      "sha256": "66d4b7dae7bbf1482e067fed16550ca4e99cac57ed354c3910da0ae7b58ef214"
+    },
+    "study/33s/sentence/81eaff62359593a5dd86@81eaff62359593a5dd8615c7ca661271ec2b14bc95c26a2f5bf2e361e0c9ced6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 639",
+      "firstSix": "This visual intervention involved counseling as",
+      "sha256": "9d141518265dbd0083008941424afb30b3d29787e49a39126810674636832f57"
+    },
+    "study/33s/sentence/b34e41308e49f862194d@b34e41308e49f862194df28ad1d6d47a4d63008039991c15067b3079600063e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 473",
+      "firstSix": "Individuals with central scotomas in both",
+      "sha256": "356dd2e19164e85f56ee7bcc6e177761c70470c2cc25deb8dd307617d34553ea"
+    },
+    "study/33s/sentence/e71e9eac331172c78b11@e71e9eac331172c78b1102d85b43cf18b647aa51b4cb8d10ec47164331de58fd": {
+      "source": "guidelines/MoH-older-adult-periodic-checkups-2026-Hebrew-browser-print.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "מתי בודקים פעם בשנתיים",
+      "sha256": "0cf9ac7ef1815f475df7f070978de98ef34a8af9a89b17cec80fc97fc6491be5"
+    },
+    "study/33s/sentence/ff825df059788af00bcc@ff825df059788af00bcce1da5c32bd7a60e5a76e1da37e5caf386b625dfdc7b2": {
+      "source": "guidelines/PubMed-35653117-Chew-2022-AREDS2-report-28-lutein-zeaxanthin-beta-carotene-JAMAOphthalmol-abstract.txt",
+      "locator": "section: CONCLUSIONS AND RELEVANCE",
+      "firstSix": "Beta carotene usage nearly doubled the",
+      "sha256": "30587776cf12fe945b06274ce95be3d1ab034e916336188326e20945a9bd050d"
     },
     "concept/long-term-ppi-adverse-effects@fe820e69de6d68225f1cbc8670b413468d47433bbc2a5695e3ba7e9de853be94": {
       "source": "Hazzard 8e",
@@ -189238,6 +189322,18 @@
       "locator": "p. 1048",
       "firstSix": "Antibiotic therapy for aspiration pneumonia in",
       "sha256": "1827e01cc6a2f19b3876e478c345502dc4cb2fd260af9ce9766d9d99ba818510"
+    },
+    "study/67s/sentence/10925c66a4f5c4ad1dc8@10925c66a4f5c4ad1dc8ccf5e327093304cefed0c1de607d635b0e99e585d9ef": {
+      "source": "guidelines/NICE-NG97-2018-dementia-assessment-management-support.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "reassess the person at least every",
+      "sha256": "a0911ab8c8c6aa621acc608a12b2152b4f3477285789949e23555eaedf416664"
+    },
+    "study/67s/sentence/b4262ad7cf3f6717c811@b4262ad7cf3f6717c8110e488539339d0e650bc5501b9c553f79b08a9c8ed77e": {
+      "source": "guidelines/MoH-MK-30-2009-palliative-care-hospice-circular-Hebrew.pdf",
+      "locator": "PDF p. 1",
+      "firstSix": "ניתן ליישום מוקדם בשלבי המחלה בשילוב",
+      "sha256": "6e89f7b29738c339aea0ab5f140d05654b96ad58a3358b6a313919807a0065fc"
     },
     "study/39s/row/e947dc8302a826b5d035@e947dc8302a826b5d035a2f7ad44fcb6f462b3368c05bf187cda17348575ab4a": {
       "source": "Hazzard 8e",
@@ -217658,6 +217754,60 @@
       "locator": "p. 581",
       "firstSix": "TABLE 39-1 IMPACT OF AGING ON",
       "sha256": "b4ed2f3cfe1407f131e160dd2ddc787ac2c3a17f6822328dbe8818dcceb5d2ec"
+    },
+    "study/39s/sentence/20664463fce34f751b1a@20664463fce34f751b1a7718c35a9c3ca5b12ece50c1b86a81f07ecb4d523236": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "Treatment of acute symptomatic hyponatremia should",
+      "sha256": "4cd49eabf78cf753085792c8073102512e06755ebef823f10925bc86ebbf0318"
+    },
+    "study/39s/sentence/35ecfdf9b50b81da802a@35ecfdf9b50b81da802a2b0c8333014400f1e031b3808a6f3e9d470a4e1648e8": {
+      "source": "Harrison 22e",
+      "locator": "p. 3775",
+      "firstSix": "The safety of immersion cooling is",
+      "sha256": "04265e7ef07d0bd2065992574e3133e41ac7f41a71539e963c2e53bea3d70395"
+    },
+    "study/39s/sentence/48c9d99e52b2f59e9190@48c9d99e52b2f59e91902f444ddc35b26afd60249e66fa5343592ef5f6e7a0b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "Patients afflicted with SIADH with a",
+      "sha256": "fb2dccef54c25ee01f637062226b2e6f05a514bc485369280f2bb0caf6e6221f"
+    },
+    "study/39s/sentence/55267d6027c9028cc64a@55267d6027c9028cc64a285d4a2e9e7118687530b66e22b71da719f8eb83088a": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 28",
+      "firstSix": "We recommend prompt i.v infusion of",
+      "sha256": "be9b198fbf115563f54a8055f5dc255365c31de12eeb0af12f42c4239b645d03"
+    },
+    "study/39s/sentence/8044a917356bb4792407@8044a917356bb4792407a0ec19e8a5549a2561af68fef6fa72a842effbeeb775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 584",
+      "firstSix": "For individuals in more severe hypothermia",
+      "sha256": "d7772b1d228e752eec01c2a156f0b37906561225eae97420f73f30f826da5f63"
+    },
+    "study/39s/sentence/b5c867d039b925418e16@b5c867d039b925418e163c5476dc93921dcf8ca714741c86133ad8e68efa31d4": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 34",
+      "firstSix": "In moderate or profound hyponatraemia we",
+      "sha256": "20747dcfe0a7db1c676d4e60c9682f412232d6e3b75b57405f5289bd6b2787ba"
+    },
+    "study/39s/sentence/c0b0d5cbdfdc5d9042f2@c0b0d5cbdfdc5d9042f24b10f77ac9e8dae8107ee582dbe65208d091f13db094": {
+      "source": "Hazzard 8e",
+      "locator": "p. 585",
+      "firstSix": "Other effective cooling techniques include ice",
+      "sha256": "252aba5be47540200c0b411d24ab1ad777102782f2aed79f9458f51d3dcf326a"
+    },
+    "study/39s/sentence/ca8c902b8cdcd6bb49f4@ca8c902b8cdcd6bb49f47214b88ea091ee36ec8e8b4b59effdc8d82be9cd6a59": {
+      "source": "Harrison 22e",
+      "locator": "p. 3774",
+      "firstSix": "Aggressive cooling of non responders is",
+      "sha256": "5f996596d445ff500e8c45585893941050cadb043777d1be79c4a4a00471aaef"
+    },
+    "study/39s/sentence/f1550f4c9f9fb8c2261f@f1550f4c9f9fb8c2261f7b13a8e9044404f8b94788516f224b70a30fcce60575": {
+      "source": "Harrison 22e",
+      "locator": "p. 3770",
+      "firstSix": "Active rewarming is necessary under the",
+      "sha256": "4cc5a2a5d2d956488ccba8cc4eb98d585a6bef39939d787954d49d4ec50bb6e3"
     },
     "study/45s/diagram/0867f19124d353c25f01@0867f19124d353c25f0192dd978ae1f30f47fc7a09a789c8f3d4da486a7c7615": {
       "source": "Hazzard 8e",
@@ -247208,6 +247358,24 @@
       "locator": "p. 885",
       "firstSix": "The first step in evaluation should",
       "sha256": "8bbbfb6c9a76ad9be940012375b2402db3eec662fa345d2d56172637ea24152d"
+    },
+    "study/58s/sentence/2aa25a45fe4b33ba5286@2aa25a45fe4b33ba528648373b8d4707f89617a81bac1584ff573c385e15a08e": {
+      "source": "guidelines/SCCM-PADIS-2025-focused-update-recommendations-page.html",
+      "locator": "section: A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+      "firstSix": "hide Anxiety Benzodiazepines We suggest using",
+      "sha256": "c7bdf94046e437014f8b6ef3401f190fc9b3869ed835810504d7bfad503954a8"
+    },
+    "study/58s/sentence/478a42658ab0c9c8cd35@478a42658ab0c9c8cd3524e9690433d36202b604aa562cb98e6f3f24dcf1bbca": {
+      "source": "guidelines/NICE-CG103-delirium-recommendations-2023-update.html",
+      "locator": "section: 1.6.1",
+      "firstSix": "In critical care or in the",
+      "sha256": "c72e2455d99149b73f35acfcfcb7b03c84b835a4a5d302eaf116ba59f489235c"
+    },
+    "study/58s/sentence/c9086821b323c3e9916b@c9086821b323c3e9916b83e76b1edbc2a1f0f1e55a2d49108feed6315684809b": {
+      "source": "guidelines/PMC10865771-EAPC-2024-palliative-sedation-framework-fulltext.xml",
+      "locator": "section: Results of the Delphi procedure",
+      "firstSix": "It can be adjusted every 1",
+      "sha256": "bb74273d7d30e8c16140fccd13b4316e604c8cc96a1977eeb5487bb715092fc2"
     },
     "study/62s/sentence/10ff94558e222b9d7c85@10ff94558e222b9d7c851582b435023f78e38a04226f92f5179e3fecedb1d7da": {
       "source": "Hazzard 8e",
@@ -303151,6 +303319,12 @@
       "sha256": "895d9112a86ab16b68ef4222293df4b7f1c85699879c4f3361abeb1070c1e61b",
       "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
     },
+    "study/34s/sentence/ca975e3cf6379ae1cecb@ca975e3cf6379ae1cecb68649469f851dab715516e8a478baa9b8d791ed49110": {
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Persons who have hearing loss of",
+      "sha256": "9730ddcb92b39033a6ea058403100685b8f2c15c67243dc80436135e7a675fbf"
+    },
     "study/53s/row/e4315b224e9cb2b9e95e@e4315b224e9cb2b9e95e3b3e46b8cb32ea99a27b6e6747306d3474e7d6e03894": {
       "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
       "locator": "PDF p. 8",
@@ -314603,6 +314777,10 @@
       "change": "b36f936e54ea7b85212f2fb5d419c0ce5c31d462996c0201707522a1ae67a731",
       "issue": "numbers-n1#41"
     },
+    "flashcard/ch58-terminal-sedation": {
+      "change": "4671db7cf0e6ae65a3ed9403ab7ad827d240cc7fe700c8a116c34efe184fe786",
+      "issue": "caveats-2512/s8/ch58-terminal-sedation"
+    },
     "flashcard/ch61-study-recall-12": {
       "issue": "r2-pg8#47",
       "change": "110c951e03d8fcc4222442d6bba44762139a57e218a27c76e1eeb813336e81eb"
@@ -314764,8 +314942,8 @@
       "issue": "caveats-2512/s3/106s"
     },
     "study/10s": {
-      "issue": "hazzard-study#ch10",
-      "change": "df537ad79982cd1163835a2e4bee6741af59c700d448f58ab3baf079c4bd59d4"
+      "change": "30b79fad532938bb426293b804482c246377b050f555f1522ce07e82af850032",
+      "issue": "caveats-2512/s8/10s"
     },
     "study/22s": {
       "issue": "editions-2512/study-22s",
@@ -314796,16 +314974,16 @@
       "issue": "fix-agy-2412/55s"
     },
     "study/58s": {
-      "change": "29eaf292ca39c2604c8501b2bd6f338f33a6adc6969ac3f16810cf52f1330786",
-      "issue": "r2-pg2#56/57/58/59/60/61"
+      "change": "2c31aa060b9e5b01cca7ec93480b2d05c57b0e9aef7a278455511b4c006dad7d",
+      "issue": "caveats-2512/s8/58s"
     },
     "study/61s": {
       "issue": "hazzard-study#ch61",
       "change": "c8a2fd824f473efcbc5ac97de3349e61302fe9369512a2f1086e80a43e999c11"
     },
     "study/67s": {
-      "issue": "hazzard-study#ch67",
-      "change": "1bca4bc5e2c42d47c5aaaf0687130d1352f9529840dcb6f96c2219b62e7f2c3f"
+      "change": "b8aef3eb9757d3a4f9f57bc6b709febb929aa6e41b2a21cd14849413d678d9aa",
+      "issue": "caveats-2512/s8/67s"
     },
     "study/70s": {
       "issue": "hazzard-study#ch70",
@@ -315120,8 +315298,8 @@
       "issue": "caveats-2512/s2/44s"
     },
     "study/47s": {
-      "change": "acb6f5f1447f7a8925053fc8724d4120ffc10da163f19e0e51523469f9695a4c",
-      "issue": "audit-az-47s"
+      "change": "4233c190e7d71546c1de08d339649fa5440c5a83309714f490c773bea88b6ed6",
+      "issue": "caveats-2512/s8/47s"
     },
     "study/50s": {
       "issue": "hazzard-study#ch50",
@@ -315440,8 +315618,8 @@
       "issue": "numbers-n3#0/1/2/3/4"
     },
     "flashcard/ch9-study-21": {
-      "change": "bd1e996a8b951d43e28999044f6e7be31e9226226441a0a1392dd9ecca2d32b2",
-      "issue": "numbers-n3#0/1/2/3/4"
+      "change": "ce2c50656aee73d9c8171575f8489007bfd5451576174bfc8737a916a8683842",
+      "issue": "caveats-2512/s8/ch9-study-21"
     },
     "flashcard/ch9-study-22": {
       "change": "84a7e8b98d652779ebabd225077b703604b5dc7aef89c1389e9b314d8d607099",
@@ -315500,8 +315678,8 @@
       "change": "2429b9a9e63d9f191d608be53f9f61552cb93216cab9403b8bc17076b971d028"
     },
     "study/33s": {
-      "issue": "hazzard-study#ch33",
-      "change": "889193e612f01fb7b16574de9e35ac0a3cff83fd3eb6c7115d71d608f959a041"
+      "change": "de014ab4c76d835595ab20ad69daf5465e94f007e04c2762ddec1637a3e5a6d5",
+      "issue": "caveats-2512/s8/33s"
     },
     "study/36s": {
       "change": "6083dc2ba56383909c2e4c09971d4a8b03b1ae7e1b415dbdba6be0cecf6de713",
@@ -316612,8 +316790,8 @@
       "change": "2ecfff90d7ef166eb4a9523f325cff70d21e52f0e4734d4bdd267da8c03045d5"
     },
     "study/13s": {
-      "issue": "hazzard-study#ch13",
-      "change": "b740339e1dd01d7bde9d6650ac067e1cfa19eaf29f96460df581c624df81aa7e"
+      "change": "b1746532d34f378a36822f809c49c7c32d0df63408b93dde4c740ed37c8ea39c",
+      "issue": "caveats-2512/s8/13s"
     },
     "study/60s": {
       "issue": "r2-pg6#43/44/45/46/47/48/49/50/51/r3-mem#0",
@@ -316788,8 +316966,8 @@
       "change": "6eaf95c9629036eecad4534a262bc336c096a2c0321e2900571a0b8d032717ff"
     },
     "study/39s": {
-      "issue": "agystudy-6/ch39-stress-responses",
-      "change": "07489f398d161534b81424bfab6ab44a9f73feab72c135ed8261bb298b345aa1"
+      "change": "4fac76d20c2b51e16bc07465ee89f51fcf7b2b69f377c683f99712c0c96d417e",
+      "issue": "caveats-2512/s8/39s"
     },
     "study/89s": {
       "change": "cf5fb0d5655556830224bd82b1d183d282b187ca19971b31c3920d1ab54223e5",
@@ -317572,12 +317750,12 @@
       "issue": "fix-agy-2412/29s"
     },
     "study/9s": {
-      "issue": "hazzard-study#ch9",
-      "change": "9b89773034126cfb4078b3616ddb6c891d646e921466e8b8bec24bebfa500360"
+      "change": "34736dbee0a058f945e297da9eb485ed975010cc0648d4097c061f909deceb3e",
+      "issue": "caveats-2512/s8/9s"
     },
     "study/72s": {
-      "change": "63e13491be49bbccd7b9fef64818d932c66fe15e25a318e0096e48feaf4306f0",
-      "issue": "fix-agy-2412/72s"
+      "change": "9789e4b07046e3503f106365e3f66d8463a5d43f25a5c1aef59a888f48bc6693",
+      "issue": "caveats-2512/s8/72s"
     },
     "question/mcq-0798a3cfc1e1166c2c6e7d8a": {
       "issue": "meaning-meaning-b14-mcq-0798a3cfc1e1166c2c6e7d8a",
@@ -343208,8 +343386,8 @@
       "issue": "caveats-2512/s1/ch85-study-18"
     },
     "study/34s": {
-      "issue": "editions-2512/study-34s",
-      "change": "a830a699e09e59a503007967c8cba2825045453068c21f5e1a705b7a2fb2e87e"
+      "change": "377a9734df0d7e9cc4287a5b59008a516ffc4c695f18ad120a48b624a22da556",
+      "issue": "caveats-2512/s8/34s"
     },
     "study/31s": {
       "issue": "editions-2512/study-31s",

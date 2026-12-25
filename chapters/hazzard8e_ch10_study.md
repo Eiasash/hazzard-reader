@@ -70,8 +70,6 @@ Not every incapacitated adult requires judicial action. Informal family care man
 
 Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability. Family closeness alone never guarantees knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs. It may surface only during a complex decision or safety crisis.
 
-> Current practice (not the book): Israeli law favors alternatives over guardianship, including enduring power of attorney (temporary medical decision-maker approval for the attorney named in a deposited POA while Administrator General confirmation is pending, plus payment-account authority), supported decision-making, and a temporary medical decision-maker when family agrees. <span class="study-source-link">— Legal Capacity and Guardianship Law 1962 (Amendment 24, 2026); Patient's Rights Law 1996 (Amendment 16, 2024)</span>
-
 ### Israeli alternatives to guardianship
 
 Under Israeli law, adults aged 18 years or older are presumed capable unless restricted by law or court ruling. Courts appoint a **guardian** only as a last resort when three conditions hold:
@@ -137,8 +135,6 @@ Brief cognitive screens trigger deeper evaluation, and item-level deficits help 
 - **MMSE cutoffs:** informative only at extremes (<20 LR 6.3 for incapacity; >24 LR 0.14); **20–24 (LR 0.87)** is indeterminate and **>24 never excludes frontal executive incapacity**.
 - **Structured bedside tools:** ACE (LR+ 8.5, LR− 0.21) is the best-supported brief tool; MacCAT-T and CCTI are thorough but longer for acutely ill older adults.
 - **Sliding-scale rule:** apply Drane's three-level scale — higher-risk choices require a stricter capacity threshold, and no single cognitive score determines capacity.
-
-> Current practice (not the book): The MMSE is useful only at extreme scores, and the ACE is the best available bedside instrument; Drane's sliding scale makes the standard stricter as the decision's risk rises — Sessums, JAMA, 2011; Drane, JAMA, 1984.
 
 ### Voluntarism and the interaction context
 

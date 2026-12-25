@@ -37,9 +37,7 @@ Specialist palliative care improves quality of life and care satisfaction. It al
 
 The [Temel trial](https://pubmed.ncbi.nlm.nih.gov/20818875/) studied newly diagnosed **metastatic non-small-cell lung cancer (NSCLC)**. Early concurrent palliative care cut depression (16% versus 38%) and aggressive end-of-life care (33% versus 54%). Median survival rose from 8.9 to 11.6 months alongside standard oncologic care. However, trial averages cannot guarantee survival gains in every cancer type.
 
-> Current practice (not the book): Start palliative care early in a life-limiting illness, alongside treatments meant to prolong life such as chemotherapy or radiotherapy — Israeli Ministry of Health Circular 30/2009.
-
-Early referral before a crisis matters because benefits take months to emerge. In advanced cancers with good performance status, quality-of-life gains often reached significance at **month 4**. In a combined lung and gastrointestinal cancer trial, the quality-of-life benefit was significant at week 24 but not at week 12. In ENABLE III, starting care at diagnosis instead of delaying 3 months raised 1-year survival (63% vs 48%).
+Start palliative care early in a life-limiting illness, alongside life-prolonging treatment such as chemotherapy or radiotherapy<span class="study-source-link"> (Ministry of Health Circular 30/2009; ASCO, 2024)</span>. Early referral before a crisis matters because benefits take months to emerge. In advanced cancers with good performance status, quality-of-life gains often reached significance at **month 4**. In a combined lung and gastrointestinal cancer trial, the quality-of-life benefit was significant at week 24 but not at week 12. In ENABLE III, starting care at diagnosis instead of delaying 3 months raised 1-year survival (63% vs 48%).
 
 ```chart
 type: bar
@@ -75,9 +73,7 @@ Manage behavioral symptoms of dementia in five steps. The American Geriatrics So
 - Identify triggers.
 - Remove physiologic or environmental triggers.
 - Try nonpharmacologic measures first.
-- Reserve targeted drugs as a last resort for safety.
-
-> Current practice (not the book): Offer psychosocial and environmental measures first. Use an antipsychotic only for risk of harm or for agitation, hallucinations, or delusions causing severe distress, at the lowest dose for the shortest time, and reassess at least every 6 weeks — NICE guideline NG97, 2018.
+- Reserve targeted drugs as a last resort for safety: an antipsychotic only for risk of harm or severe distress, at the lowest dose for the shortest time, reassessed at least every 6 weeks<span class="study-source-link"> (NICE, 2018)</span>.
 
 Unrecognized pain often drives agitation, so assess pain directly using self-report whenever communication permits. When self-report fails, score the [Pain Assessment in Advanced Dementia (PAINAD)](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf) scale (**0–10**) during care or movement. This observer-rated tool scores five behaviors: breathing, negative vocalization, facial expression, body language, and consolability. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
 

@@ -193,7 +193,7 @@ yes: Titrate sedatives to minimum depth for symptom duration (or respite trial) 
 no: Continue non-sedating symptom relief; for isolated existential or spiritual distress, engage mental health and spiritual care specialists (p. 1105)
 ```
 
-> Current practice (not the book): The 2024 European Association for Palliative Care (EAPC) framework titrates sedatives in steps. It uses midazolam (or lorazepam), then levomepromazine (or chlorpromazine), then propofol, sets no life-expectancy cutoff, and decides hydration separately from sedation; in Israel, Ministry of Health guidance limits palliative sedation to a dying patient under the Dying Patient Act, where hydration follows statutory limits — Surges, Brunsch et al., Palliative Medicine; Ministry of Health Circular.
+The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. In Israel, palliative sedation is for a dying patient as the Dying Patient Act defines one, and fluids and feeding follow the patient's wishes, medical need, and that Act<span class="study-source-link"> (Ministry of Health Circular 04/2015)</span>.
 
 The ethical line between palliative sedation and euthanasia rests on **intention, monitoring, and methods**. Sedation aims for symptom relief at minimum depth with careful titration. Per the American Medical Association (AMA), repeated titrated doses and continuous infusions suggest palliative sedation. A single large dose or rapidly escalating doses disproportionate to suffering may signal intent to hasten death.
 
@@ -201,9 +201,7 @@ The ethical line between palliative sedation and euthanasia rests on **intention
 
 In nursing homes and inpatient hospices, some of the more detailed SED by AD directives are difficult to implement. The Society for Post-Acute and Long-Term Care Medicine favors **comfort feeding** instead. Clinicians offer assisted oral food and fluids as tolerated, stopping upon refusal or distress. This approach rests on justice, beneficence, and nonmaleficence.
 
-A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases.
-
-> Current practice (not the book): Israel’s Dying Patient Law prohibits active euthanasia (section 19) and assisted suicide (section 20), even by request. — Dying Patient Act, 2005, sections 19–20.
+A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases. In Israel the law forbids both, even at the patient's request<span class="study-source-link"> (Dying Patient Act, 2005, sections 19–20)</span>.
 
 <div hidden data-study-aid="Palliative sedation and VSED" data-reader-metadata="study-aid"></div>
 

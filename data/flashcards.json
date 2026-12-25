@@ -1662,7 +1662,7 @@
     "id": "ch58-terminal-sedation",
     "chapter": "58",
     "front": "After initial treatment, how should sedation for severe refractory terminal agitation be chosen?",
-    "back": "Use a short-acting agent titrated to relief, initially lorazepam 0.5–1.0 mg PO, IV, or SC. Discuss lost meaningful interaction and possible respiratory depression.",
+    "back": "Use a short-acting agent titrated to relief: midazolam first, or the book's lorazepam 0.5–1.0 mg PO, IV, or SC. Discuss lost meaningful interaction and possible respiratory depression.",
     "page": 890,
     "anchor": "ch58-terminal-sedation",
     "questionIds": [
@@ -19083,7 +19083,7 @@
     "id": "ch9-study-21",
     "chapter": "9",
     "front": "What are the usual frequencies of rest, essential and cerebellar intention tremor?",
-    "back": "Rest ~4–7 Hz, essential 6–10 Hz, cerebellar <5 Hz, separating slower Parkinson disease and intention tremors from faster essential tremor. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Hazzard Table 9-3 prints rest tremor at 3–5 Hz, action or postural tremor at 10–15 Hz and intention tremor at 10–15 Hz. (p. 137)",
+    "back": "Rest 3–5 Hz; action or postural (including essential) 10–15 Hz; intention 10–15 Hz in Hazzard Table 9-3. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Intention tremor is now below 5 Hz. (p. 137)",
     "questionIds": [],
     "recallKeys": [
       "9s:21"

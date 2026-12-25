@@ -108,7 +108,7 @@ Psychomotor retardation accompanies vascular dementia, subcortical disease, park
 
 Movement disorders are classified by speed, regularity, and relation to posture or action (<a href="?chapter=9#book-table-9-3">Table 9-3</a>). Rest tremor (Parkinson disease, drugs) is a low-frequency, pill-rolling tremor that disappears with movement. Action or postural tremor (essential tremor, drugs) appears during movement or sustained posture and often improves with alcohol. Intention tremor worsens as the limb nears its target in cerebellar disease.
 
-> Current practice (not the book): Parkinsonian rest tremor is typically 4–7 hertz (Hz)<span class="study-source-link"> (Bhatia et al., 2018)</span>. Intention tremor is below 5 Hz<span class="study-source-link"> (Bhatia et al., International Parkinson and Movement Disorder Society, 2018)</span>. Essential tremor is typically 6–10 Hz<span class="study-source-link"> (Harrison 22e, p. 3509, 2025)</span>. Physiologic tremor is typically 10–12 Hz<span class="study-source-link"> (Harrison 22e, p. 3508, 2025)</span>.
+> Current practice (not the book): Exam: action or postural tremor and intention tremor are both fast, 10–15 Hz. Now: intention tremor is slow, below 5 Hz. Essential tremor is 6–10 Hz. <span class="study-source-link">— International Parkinson and Movement Disorder Society, 2018; Harrison 22e, p. 3509, 2025</span>
 
 **Abnormal movement signs, key features, and common causes**
 
@@ -262,7 +262,7 @@ Hazzard's chapter lists no performance screens, though <a href="?chapter=8#book-
 - **MoCA (10–15 min):** designed to detect mild cognitive impairment, with an education bias at ≤12 school years; score cutoffs follow below.
 - **MMSE (7–10 min):** prone to age, education, language, and ceiling biases, so a normal MMSE can miss early impairment in highly educated adults.
 
-> Current practice (not the book): A MoCA score ≥26/30 is normal (18–25 mild impairment; +1 point if ≤12 school years)<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. For noticed cognitive decline, the Israeli Ministry of Health advises starting evaluation with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
+A MoCA score of 26 or more is normal, and 18–25 is mild impairment<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. In Israel, a person who notices cognitive decline should start with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard pp. 136</a>, <a href="?chapter=9#p139">139–142</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026)</p>
 
@@ -297,7 +297,7 @@ Any of three indicative biomarkers can replace a second core feature. These biom
 - Polysomnography confirming REM sleep behavior disorder
 - Sympathetic denervation on myocardial scintigraphy
 
-> Current practice (not the book): Charles Bonnet syndrome affects 10.2% of ophthalmic patients — Christoph et al., Brain Res Bull. Exclude delirium, neurodegeneration, drugs, and focal lesions first. Care uses explanation, vision treatment, and rehabilitation, without established pharmacotherapy — Dinarvand et al., Diseases.
+Before reassuring a patient with suspected Charles Bonnet syndrome, consider delirium, neurodegenerative disease, drug effects and focal brain lesions<span class="study-source-link"> (Dinarvand et al., 2026)</span>. Then explain the condition, treat reversible visual impairment and offer vision rehabilitation; drugs are only for exceptional, severe distress after specialist assessment<span class="study-source-link"> (Dinarvand et al., 2026)</span>.
 
 ### Insight and personality
 
@@ -649,7 +649,7 @@ Medications contribute to 30% or more of delirium cases, most often psychoactive
 
 <details class="study-self-check" data-check-key="9s:21"><summary>What are the usual frequencies of rest, essential and cerebellar intention tremor?</summary>
 
-<strong>Rest ~4–7 Hz, essential 6–10 Hz, cerebellar &lt;5 Hz</strong>, separating slower Parkinson disease and intention tremors from faster essential tremor. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Hazzard Table 9-3 prints rest tremor at 3–5 Hz, action or postural tremor at 10–15 Hz and intention tremor at 10–15 Hz. (<a href="?chapter=9#p137">p. 137</a>)
+<strong>Rest 3–5 Hz; action or postural (including essential) 10–15 Hz; intention 10–15 Hz</strong> in Hazzard Table 9-3. Current practice (not the book): essential tremor is 6–10 Hz, as in Harrison [p. 3509]. Intention tremor is now below 5 Hz. (<a href="?chapter=9#p137">p. 137</a>)
 
 </details>
 
