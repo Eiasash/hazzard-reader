@@ -37,8 +37,8 @@
     direction:ltr;max-height:100%;overflow:hidden;scrollbar-width:none;
     touch-action:none;overscroll-behavior:contain;pointer-events:auto;background:transparent;
  }
- #copy.drug-index #drugLetters button {
-    width:100%;height:auto!important;flex:1 1 0;min-inline-size:0;min-height:0!important;min-block-size:0!important;margin:0;padding:0;border:0;background:none;
+ html body #reader #copy.drug-index #drugLetters button {
+    --control-hit-height:0px;--tap:0px;width:100%;height:auto!important;flex:1 1 0;min-inline-size:0;min-height:0!important;min-block-size:0!important;margin:0;padding:0;border:0;background:none;
     color:var(--title);font:600 var(--type-small)/1 var(--ui);touch-action:none
  }
  #copy.drug-index .drug-letter-bubble {

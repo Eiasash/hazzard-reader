@@ -491,13 +491,13 @@ window.HazzardMCQ = (() => {
     const heading=table?'<div class="mcq-column-heads"><span>'+cells(table.header)+'</span></div>':'';
     return '<div class="mcq-options'+(table?' mcq-tabular':'')+'" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+heading+order.map((i,display)=>{
       const letter=letters[display]||String(display+1),picked=pick===i,right=shown&&accepted.includes(i),wrong=shown&&picked&&!right,out=!!crossed(i),note='mcq-option-note-'+q.id+'-'+i;
-      return '<div class="mcq-option-row'+(out?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
+      return '<div class="mcq-option-row'+(out&&!locked?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
         '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+
-        (right||wrong?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?HazzardIcon('check')+choiceLabel(script,'Correct'):HazzardIcon('close')+choiceLabel(script,'Your answer'))+'</span>':'')+
-        '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?(picked?', your choice, the answer':', the answer'):wrong?', your choice, wrong':'')+'</span>'+
+        '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?', '+choiceLabel(script,'Correct')+(picked?', '+choiceLabel(script,'Your answer'):''):wrong?', '+choiceLabel(script,'Your answer'):'')+'</span>'+
         (table?'<span class="mcq-mixed" dir="'+script.dir+'">'+cells(table.rows[i])+'</span>':
           '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+optionHTML(q,i)+'</span>')+'</button>'+
-        '<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+out+'" aria-label="'+(out?'Restore':'Cross out')+' option '+letter+'"'+(locked?' hidden':'')+'><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button></div>';
+        (locked?'<span class="mcq-cross mcq-answer-mark" aria-hidden="true">'+(right?HazzardIcon('check'):wrong?HazzardIcon('close'):'')+'</span>':
+          '<button type="button" class="mcq-cross" title="Cross out or restore this option" data-cross="'+i+'" aria-pressed="'+out+'" aria-label="'+(out?'Restore':'Cross out')+' option '+letter+'"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8"/><path d="M6.4 17.6 17.6 6.4"/></svg></button>')+'</div>';
     }).join('')+'</div>';
   }
   // In a Hebrew paper the drug nearest the answer letter is read first.

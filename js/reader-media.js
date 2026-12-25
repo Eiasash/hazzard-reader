@@ -445,15 +445,18 @@ tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
 tableCaptionNames.set('PYLORI','pylori');
+for(const word of 'AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF'.split(' '))tableCaptionInitials.add(word);
+for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
+for(const [old,display] of Object.entries({'HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
+
+const upperHeaderWord=/(?<![\p{L}\p{N}])[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*(?![\p{L}\p{N}])/gu;
 function sentenceCaseHeading(text){
-  if(!/[A-Z]{2}/u.test(text)||/[a-z]/u.test(text))return text;
-  let first=true;
-  return text.replace(/[A-Z][A-Z0-9]*/g,word=>{
+  const firstAt=text.search(/\p{L}/u);
+  return text.replace(upperHeaderWord,(word,offset)=>{
     const keep=tableCaptionInitials.has(word)||/\d/.test(word)||
       word.length<=2&&!/^(?:OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE)$/u.test(word);
     const value=tableCaptionNames.get(word)||(keep?word:word.toLowerCase());
-    const result=first&&!keep?value[0].toUpperCase()+value.slice(1):value;
-    first=false;return result;
+    return offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value;
   });
 }
 function renderColumnCase(cell){
@@ -465,14 +468,20 @@ function renderColumnCase(cell){
   for(const node of parts){
     if(node.parentElement.closest('[data-reader-metadata],sup,button'))continue;
     const fragment=document.createDocumentFragment();let at=0;
-    for(const match of node.data.matchAll(/[A-Z][A-Z0-9]*/g)){
-      const word=match[0],value=sentenceCaseHeading((first?'':'X ')+word).replace(/^X /,'');
+    for(const match of node.data.matchAll(upperHeaderWord)){
+      const word=match[0],start=first&&!/\p{L}/u.test(node.data.slice(0,match.index));
+      const value=sentenceCaseHeading((start?'':'X ')+word).replace(/^X /,'');
       fragment.append(node.data.slice(at,match.index));
-      if(value!==word){const span=document.createElement('span');span.className='table-case-word';span.dataset.case=first?'first':'lower';span.textContent=word;fragment.append(span);}
-      else fragment.append(word);
+      if(value!==word){
+        const span=document.createElement('span');span.className='table-case-word';
+        if(value===word.toLowerCase())span.dataset.case='lower';
+        else{span.dataset.case='exact';span.dataset.shown=value;}
+        span.textContent=word;fragment.append(span);
+      }else fragment.append(word);
       first=false;at=match.index+word.length;
     }
     if(at){fragment.append(node.data.slice(at));node.replaceWith(fragment);}
+    if(/\p{L}/u.test(node.data))first=false;
   }
 }
 function formatTableCaption(value){
@@ -489,8 +498,7 @@ function formatTableCaption(value){
   const locator=/(\s*(?:\(p{1,2}\.\s*\d+[\d\s.–—-]*\)|,\s*p\d+))$/iu.exec(title);
   const words=locator?title.slice(0,locator.index):title;
   if(/[A-Z]{2}/u.test(words)&&!/[a-z]/u.test(words)){
-    const plain=words.replace(/HAS-BLED|NIA-AA|[A-Z](?:\.[A-Z])+\.?|\p{Lu}[\p{Lu}\d]*/gu,word=>
-      tableCaptionNames.get(word)||(tableCaptionInitials.has(word)||/\d/.test(word)||word.includes('.')?word:word.toLowerCase()));
+    const plain=sentenceCaseHeading(words);
     title=plain.replace(/^[\p{P}\s]*\p{L}/u,first=>first.toUpperCase())+(locator?.[0]||'');
   }
   if(!label)return title;
@@ -617,7 +625,14 @@ function tableFromText(md,beforeRows,afterRows,number,chapter=reader.cid){
 }
 // Turn line-start bullets into a list while retaining registered spans.
 function cellList(cell){
-  if(cell.querySelector('ul,ol')||!cell.querySelector('br'))return;
+  if(cell.querySelector('ul,ol'))return;
+  if(!cell.querySelector('br')){
+    if(/^[•◦▪]\s*/u.test(tableText(cell))){
+      const n=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT).nextNode(),mark=n?.data.match(/^\s*[•◦▪]\s*/u);
+      if(mark){n.splitText(mark[0].length);const original=document.createElement('span');original.hidden=true;n.before(original);original.append(n);}
+    }
+    return;
+  }
   const lines=[[]];
   for(const node of cell.childNodes){
     if(node.nodeName==='BR')lines.push([]);else lines.at(-1).push(node);
@@ -743,24 +758,59 @@ function columnGroups(table){
   }
 }
 function parallelColumns(table){
-  const frame=table.closest('.reading-table-frame'),number=frame?.dataset.printedObject||'';
-  if(!/^table (?:106-5|45-1|44-3|59-4|83-1|9-5)$/.test(number))return;
+  if(table.closest('#mcqViewport,#flashcardView,.study-numbers')||table.querySelector('[data-paired-fields]'))return;
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
-  if(!bottom)return;
-  const groups=heads.length>1?[...heads[0].cells].filter(c=>!c.hidden).flatMap(c=>Array(c.colSpan).fill(sentenceCaseHeading(tableText(c)))):[];
-  const labels=[...bottom.cells].map((cell,i)=>[groups[i],sentenceCaseHeading(tableText(cell))].filter(Boolean).join(' · '));
-  const rows=[...table.tBodies].flatMap(b=>[...b.rows]),body=table.createTBody();
+  if(!bottom||bottom.cells.length<2)return;
+  const rows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
+  if(!rows.length)return;
+  const headings=[...bottom.cells].filter(c=>!c.hidden),unnamed=headings.every(c=>!tableText(c));
+  const firstHeader=tableText(headings[0]||bottom).toLowerCase();
+  const rowName=/^(?:drug|dressing|measure|category|condition|phenotype|risk factor|name|parameter|factor|medication|test)\b/.test(firstHeader);
+  const listCell=cell=>cell&&(splitTableLines(cell).length>=3||cell.querySelector('ul,ol')||/^[•◦▪]/.test(tableText(cell)));
+  const parallel=unnamed||rows.length===1||(!rowName&&rows.some(row=>listCell(row.cells[0])&&[...row.cells].slice(1).some(listCell)));
+  if(!parallel)return;
+  const strongOnly=cell=>{
+    const strong=cell.querySelector('strong,b');
+    return !!strong&&tableText(strong)===tableText(cell);
+  };
+  const sections=[{heads:headings,rows:[]}];
+  for(const [i,row] of rows.entries()){
+    const cells=[...row.cells].filter(c=>!c.hidden);
+    if(i>0&&i<rows.length-1&&cells.length>=2&&new Set(cells.map(tableText)).size>1&&cells.every(strongOnly)){
+      sections.push({heads:cells,rows:[]});
+    }else sections.at(-1).rows.push(row);
+  }
+  const upper=heads.length>1?[...heads[0].cells].filter(c=>!c.hidden).flatMap(c=>Array(c.colSpan).fill(sentenceCaseHeading(tableText(c)))):[];
+  const body=table.createTBody();
   table.dataset.parallelLists='';
-  for(const [i,label] of labels.entries()){
-    if(!label)continue;
-    const heading=body.insertRow();heading.dataset.groupBand='';
-    const th=document.createElement('th');th.className='row-band';th.colSpan=1;th.dataset.readerMetadata='table';th.textContent=label;heading.append(th);
+  function addEntries(container,sourceRows,column){
+    for(const old of sourceRows){
+      const cell=[...old.cells].filter(c=>!c.hidden)[column];if(!cell||!tableText(cell))continue;
+      const lines=splitTableLines(cell);
+      for(const [i,parts] of lines.entries()){
+        const line=moveTableLine(container,parts);
+        if(!i)for(const attr of cell.attributes)if(attr.name.startsWith('data-')||attr.name==='id')line.setAttribute(attr.name,attr.value);
+        if(!i)cell.removeAttribute('id');
+        if(parts.some(n=>n.matches?.('strong,b')&&tableText(n)===tableLineText(parts)))line.classList.add('parallel-line-title');
+      }
+    }
+  }
+  if(unnamed){
     const row=body.insertRow(),container=row.insertCell();
-    for(const old of rows){
-      const cell=old.cells[i];if(!cell||!tableText(cell))continue;
-      const line=document.createElement('div');line.className='cell-line';
-      for(const attr of cell.attributes)if(attr.name.startsWith('data-')||attr.name==='id')line.setAttribute(attr.name,attr.value);
-      cell.removeAttribute('id');line.append(...cell.childNodes);container.append(line);
+    for(let i=0;i<sections[0].heads.length;i++)addEntries(container,rows,i);
+  }else for(const [sectionIndex,section] of sections.entries()){
+    for(const [i,source] of section.heads.entries()){
+      if(!tableText(source)&&!section.rows.some(r=>tableText([...r.cells].filter(c=>!c.hidden)[i])))continue;
+      const label=tableText(source);
+      if(label){
+        const heading=body.insertRow();heading.dataset.groupBand='';
+        const th=document.createElement('th');th.className='row-band';th.colSpan=1;
+        if(!sectionIndex&&upper[i]&&upper[i]!==sentenceCaseHeading(label)){
+          const prefix=document.createElement('span');prefix.dataset.readerMetadata='table';prefix.textContent=upper[i]+' · ';th.append(prefix);
+        }
+        th.append(...source.childNodes);renderColumnCase(th);heading.append(th);
+      }
+      const row=body.insertRow(),container=row.insertCell();addEntries(container,section.rows,i);
     }
   }
   for(const row of rows)row.hidden=true;
@@ -795,7 +845,8 @@ function pairDrugLines(table){
     if(!first||columns.some(i=>!cells[i]||cells[i].hidden))continue;
     const names=splitTableLines(first);
     if(names.length<2)continue;
-    const category=names.length>1&&!bullet(names[0])&&(names.slice(1).some(bullet)||names[0].some(n=>n.matches?.('em,i,strong,b')))?names.shift():null;
+    const category=names.length>1&&!bullet(names[0])&&(names.slice(1).some(bullet)||names[0].some(n=>n.matches?.('em,i,strong,b'))||/^ARS[—–-]/i.test(trim(names[0])))?names.shift():null;
+    const separators=new Map();for(let i=names.length-1;i>0;i--)if(/^or$/i.test(trim(names[i]))){separators.set(names[i-1],names.splice(i,1)[0]);}
     const details=[],routes=[];
     for(const i of columns){
       const lines=splitTableLines(cells[i]);
@@ -832,6 +883,7 @@ function pairDrugLines(table){
         pair.append(value);
       }
       first.append(pair);
+      if(separators.has(name))moveTableLine(first,separators.get(name),'paired-route');
     }
     for(const i of columns){cells[i].hidden=true;}
   }
@@ -851,9 +903,9 @@ function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
   columnGroups(table);
-  parallelColumns(table);
   tickTable(table);
   pairDrugLines(table);
+  parallelColumns(table);
   const keyTable=!!table.closest('.study-numbers');
   const headRows=[...table.tHead?.rows||[]];
   const finalHead=headRows.at(-1);
@@ -885,7 +937,7 @@ function layoutGrid(table){
   const head=[...table.tHead?.rows||[]].filter(r=>!r.hidden&&!r.hasAttribute('data-table-heading-copy')).at(-1);
   const fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(sentenceCaseHeading(titleOf(c)))):[];
   for(const row of table.tHead?.rows||[])for(const cell of row.cells)renderColumnCase(cell);
-  const upper=headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(sentenceCaseHeading(titleOf(c)))):[];
+  const upper=!table.hasAttribute('data-parallel-lists')&&headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(sentenceCaseHeading(titleOf(c)))):[];
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
   if(columns===2){
@@ -921,7 +973,7 @@ function layoutGrid(table){
           const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';
         }else if(!cell.querySelector('p,ul,ol'))cell.classList.add('row-name');
         else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
-      }else if(fields[col]){
+      }else if(fields[col]&&!cell.hasAttribute('data-paired-fields')){
         const label=fields[col];
         cell.dataset.column=namedFields.has(col)?label.replace(/\s+\([^()]+\)\s*$/u,'').replace(/\s+\[[^\[\]]+\]\s*$/u,''):label;
         namedFields.add(col);
@@ -1464,7 +1516,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
   const wrap=table.parentElement;
   const reading=!!groups;
   const above=wrap.matches('.table-wrap,figure,.mcq-lab-scroll')?neighbor(wrap,'previousElementSibling'):table.previousElementSibling;
-  const resolved=reading?tableTitle(table,wrap,scan,above,chapter):null;
+  const resolved=reading?(wrap._looseTitle?{caption:titleOf(wrap._looseTitle),source:wrap._looseTitle}:tableTitle(table,wrap,scan,above,chapter)):null;
   const caption=resolved?.caption||tableText(table.caption)||
     (above?.matches('h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child)')||isTableHeading(tableText(above))?titleOf(above):'');
   const he=chapter==='law'||table.closest('[lang]')?.lang==='he';
@@ -1508,15 +1560,33 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
    installGrid(frame,table);
 }
 function mountLooseTableLists(root){
+  // The printed page marker can have joined a table title to the unfinished
+  // preceding prose. Restore this explicit numbered title as a block before
+  // packaging its authored content. Move only the title and its following
+  // anchors; the original paragraph remains available for continuation merge.
+  for(const lead of root.querySelectorAll('strong[id^="book-table-"]')){
+    const p=lead.parentElement;
+    if(!p.matches('p')||!printedNumber(titleOf(lead)))continue;
+    const before=[...p.childNodes].slice(0,[...p.childNodes].indexOf(lead));
+    if(!before.some(n=>tableText(n)&&!n.matches?.('[data-reader-metadata],.pg')))continue;
+    const following=[...p.childNodes].slice([...p.childNodes].indexOf(lead)+1);
+    if(following.some(n=>tableText(n)&&!n.matches?.('[data-reader-metadata],.pg,em')))continue;
+    const title=document.createElement('p');p.after(title);title.append(lead,...following);
+  }
+
   const represented=new Set([...root.querySelectorAll('img[alt]')].map(image=>chapterPlateNumber(image)).filter(number=>root._readingMaterial?.tables?.[number]));
   for(const table of root.querySelectorAll('table')){
     const title=neighbor(table.closest('.table-wrap')||table,'previousElementSibling');
     const number=printedNumber(titleOf(title));if(number)represented.add(number);
   }
-  for(const title of root.querySelectorAll('p:has(>strong),h3,h4')){
+  const ends=root._readingMaterial?.looseEnds||{};
+  const fold=text=>String(text||'').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.join(' ')||'';
+  for(const title of root.querySelectorAll('p,h3,h4,h5')){
     if(title.closest('.reading-table-frame,table,figure,li,[hidden]'))continue;
-    const name=titleOf(title),number=printedNumber(name);
-    if(!number||represented.has(number)||!isTableHeading(name))continue;
+    const name=titleOf(title),number=printedNumber(name),lead=title.querySelector('strong,em');
+    if(!number||represented.has(number)||!isTableHeading(name)&&!ends[number])continue;
+    if(title.matches('p')&&(!lead||printedNumber(titleOf(lead))!==number||
+      withoutPrintLocator(name)!==withoutPrintLocator(titleOf(lead))))continue;
     let next=neighbor(title,'nextElementSibling');
     const parts=[];
     while(next){
@@ -1527,9 +1597,19 @@ function mountLooseTableLists(root){
       }
       break;
     }
-    if(!parts.some(part=>part.matches('ul,ol')))continue;
+    if(ends[number]){
+      const wanted=fold(ends[number]);
+      parts.length=0;let found=false;
+      for(let node=title.nextElementSibling,limit=0;node&&limit<80;node=node.nextElementSibling,limit++){
+        parts.push(node);
+        if(fold(node.textContent).includes(wanted)){found=true;break;}
+      }
+      if(!found){parts.length=0;continue;}
+      for(const part of parts)if(part.matches('p')&&printedNumber(titleOf(part))===number&&!part.querySelector('[data-marked]'))part.dataset.tableHeadingCopy='';
+    }
+    if(!parts.length||!ends[number]&&!parts.some(part=>part.matches('ul,ol')))continue;
     const table=document.createElement('table'),body=table.createTBody(),cell=body.insertRow().insertCell();
-    const wrap=document.createElement('div');wrap.className='table-wrap';wrap.dataset.looseTableNumber=number;
+    const wrap=document.createElement('div');wrap.className='table-wrap';wrap.dataset.looseTableNumber=number;wrap._looseTitle=title;
     parts[0].before(wrap);wrap.append(table);cell.append(...parts);
     represented.add(number);
   }

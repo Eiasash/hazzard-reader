@@ -967,6 +967,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     const lang=questionScript({q:concept?.textContent||q.explanation}),he=lang.lang==='he';
     section.dir=lang.dir;section.lang=lang.lang;body.dir=lang.dir;
     // Split presentation at sentence boundaries; the canonical explanation used for marks is unchanged.
+    const conceptFragments=[];
     if(concept){
       concept.classList.add('answer-brief');
       // The answer the item states in bold at its opening stays bold; other emphasis in an explanation is plain.
@@ -1002,7 +1003,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         const range=document.createRange();
         range.setStart(node,offset);range.setEnd(concept,concept.childNodes.length);
         const paragraph=concept.cloneNode(false);
-        paragraph.append(range.extractContents());concept.after(paragraph);
+        paragraph.append(range.extractContents());concept.after(paragraph);conceptFragments.unshift(paragraph);
         if(named){
           const label=paragraph.firstChild,option=questionScript(q).letters.indexOf(named[1]);
           if(option<0||option>=order.length||!label?.data?.startsWith(named[0]))continue;
@@ -1027,7 +1028,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       title.dataset.readerMetadata='answer-heading';
       title.innerHTML=HazzardIcon('bulb')+(he?'נקודה מרכזית':'Key point');
       concept.before(point);
-      point.append(title,concept);
+      point.append(title,concept,...conceptFragments);
     }
     // The option he picked, when wrong, is marked in its explanation block as on the option rows above.
     const owner=section.closest('.mcq-question,.mcq-page');

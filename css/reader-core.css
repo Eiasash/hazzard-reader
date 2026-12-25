@@ -2259,6 +2259,13 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 
 body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 9px;border-inline-start:2px solid var(--amber);color:var(--ink);background:var(--amber-bg);font:400 13px/1.45 var(--ui)!important}
 body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards[data-key-number-grid] tbody tr>[data-column]::before {content:none!important}
+
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-band {font-weight:700!important}
+body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {

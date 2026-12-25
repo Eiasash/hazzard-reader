@@ -304,6 +304,9 @@ def reading_material():
     placements = json.loads((ROOT/'data/reading-placements.json').read_text(encoding='utf-8'))
     for chapter, entries in placements.items():
         sections.setdefault(chapter, {})['placements'] = entries
+    loose = json.loads((ROOT/'data/reading-loose-ends.json').read_text(encoding='utf-8'))
+    for chapter, entries in loose.items():
+        sections.setdefault(chapter, {})['looseEnds'] = entries
     doses = json.loads((ROOT/'data/reading-dose-notes.json').read_text(encoding='utf-8'))
     for chapter, entries in doses.items():
         sections.setdefault(chapter.rstrip('s'), {}).setdefault('doseNotes', {})[chapter] = entries
