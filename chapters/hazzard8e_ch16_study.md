@@ -2,7 +2,9 @@
 
 # Institutional Long-Term and Post-Acute Care
 
-Caring for older adults in a nursing home (NH) is not hospital medicine delivered in another building: medical evaluation and treatment are only one part of an interdisciplinary process built around functional independence, autonomy, comfort, dignity, and social determinants of health (p221–223). Moving from goals of care and resident trajectories to interdisciplinary assessment, documentation, preventive care, hospital transitions, ethical dilemmas, and outbreak preparedness, the chapter shows how clinicians tailor clinical intensity and the living environment to what each resident can achieve and values most.
+Caring for older adults in a nursing home (NH) is not hospital medicine delivered in another building: medical evaluation and treatment are only one part of an interdisciplinary process built around functional independence, autonomy, comfort, dignity, and social determinants of health (p221–223).
+
+Moving from goals of care and resident trajectories to interdisciplinary assessment, documentation, preventive care, hospital transitions, ethical dilemmas, and outbreak preparedness, the chapter shows how clinicians tailor clinical intensity and the living environment to what each resident can achieve and values most.
 
 ## Goals of nursing home care and resident subgroups
 
@@ -38,10 +40,10 @@ Living environment priorities shift across these trajectories. Short-stay recove
 **Algorithm — aligning nursing home environment and screening with trajectory (p. 222, 228)**
 
 ```flow
-Clarify resident trajectory and goals of care with resident or surrogate on admission (p. 222, 224)
-Short-stay post-acute rehabilitation or medical recovery toward discharge home expected (p. 222)?
-yes: Prioritize active treatment and rehabilitation toward discharge home, deferring routine long-stay annual screening (p. 222, 228)
-no: Long-stay care: if life-limiting illness (time to benefit exceeds life expectancy), focus on flexible homelike comfort and palliative or hospice care without routine screening; otherwise deliver active homelike primary care with individualized preventive screening (p. 222, 228)
+On admission, clarify the resident's course and the goals of care with the resident or the surrogate
+Is this a short stay for rehabilitation or recovery, with a plan to go home?
+yes: Focus on active treatment and rehabilitation toward going home. Put off the yearly screening of long-stay residents
+no: This is long-stay care. If the benefit of screening would come too late, give flexible, homelike comfort care, palliative care or hospice, without routine screening. Otherwise give active primary care in a homelike place, with prevention that fits the resident
 ```
 
 ### Israeli long-term care scale and functional classification
@@ -174,7 +176,7 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 
 | Screening or monitoring area | Recommended schedule | Clinical action or threshold |
 |---|---|---|
-| **Routine long-stay screening** | Monthly weight and vital signs; yearly focused exam (rectal, breast, selected pelvic), functional/gait/mental/depression screen, vision (acuity, intraocular pressure [`IOP`]), hearing, dental, podiatry, and selected labs | Persistent weight loss prompts workup; more frequent podiatry in diabetes or peripheral vascular disease (`PVD`); labs include fecal occult blood, complete blood count (`CBC`), glucose, electrolytes, renal panel, albumin, calcium, phosphorus, thyroid |
+| **Routine long-stay screening** | Monthly weight and vital signs; yearly focused exam (rectal, breast, selected pelvic), functional/gait/mental/depression screen, vision (acuity, intraocular pressure [`IOP`]), hearing, dental, podiatry, and selected labs | A persistent weight loss prompts a workup. Residents with diabetes or peripheral vascular disease (`PVD`) need podiatry more often. Labs include fecal occult blood, complete blood count (`CBC`), glucose, electrolytes, renal panel, albumin, calcium, phosphorus, thyroid |
 | **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (frequency may vary locally); booster testing recommended for residents | Exclude active TB first; selected high-risk skin-test converters then receive isoniazid prophylaxis (below) |
 | **Diabetes mellitus** | Fasting/postprandial glucose every 1–2 months when stable; glycosylated hemoglobin (`HbA1c`) every 4–6 months | **Avoid sliding-scale insulin** and excessive glucometer checks in stable residents |
 | **Diuretics or renal insufficiency** | Electrolytes, blood urea nitrogen (`BUN`), and creatinine every 2–3 months | High risk for dehydration, azotemia, hyponatremia, and hypokalemia |
@@ -202,7 +204,9 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 
 When neurogenic bladder after paraplegia prevents emptying, **intermittent straight catheterization** lowers symptomatic urinary tract infection (`UTI`) risk. Perform it 2 to 4 or more times daily, keeping residual urine below 300 to 400 mL. Clean technique suffices at home and outperforms chronic indwelling drainage.
 
-Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference. Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. An external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care.
+Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference.
+
+Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. An external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care.
 
 Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
 
@@ -280,13 +284,13 @@ When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral,
 **Algorithm — INTERACT lower respiratory infection care path (p. 233)**
 
 ```flow
-Recognize new or worsened cough, sputum, dyspnea, pleuritic pain, or abnormal lung exam (p. 233) -> Check vital signs, SpO2, and finger-stick glucose in residents with diabetes (p. 233)
+Notice a new or worse cough, sputum, dyspnea, pleuritic pain or lung finding -> Check the vital signs and the oxygen saturation, and the finger-stick glucose in a resident with diabetes
 Immediate notification trigger met: Temp > 38.1 C, HR > 100 or < 50/min, RR > 28 or < 10/min, SBP < 90 or > 200 mm Hg, SpO2 < 90%, glucose < 70 or > 300 mg/dL, unable to eat or drink, or acute exam or mental change (p. 233)?
-yes: Notify MD, NP, or PA immediately for urgent onsite evaluation or transfer decision (p. 233)
-no: Consider clinician orders for chest X-ray, CBC, or BMP and notify immediately if WBC > 14,000, neutrophils > 90%, critical lab, or pneumonia (p. 233)
-Safe and consistent with goals to manage onsite (p. 232–233)?
-yes: Monitor vitals every 4 to 8 hours, give fluids, oxygen, nebulizers, or antibiotics, and update directives (p. 233)
-no: Transfer with the clinical face sheet [p. 228]
+yes: Tell the physician, NP or PA at once, for an urgent examination on site or a decision to transfer
+no: Consider a chest X-ray, CBC or BMP. Tell the clinician at once if WBC is above 14,000, neutrophils are above 90%, a result is critical, or there is pneumonia
+Is it safe to treat on site, and does it fit the goals?
+yes: Check vital signs every 4 to 8 hours. Give fluids, oxygen, nebulizers or antibiotics, and update the directives
+no: Transfer with the clinical face sheet
 ```
 
 ### Israeli hospital-to-facility transfer criteria
@@ -426,29 +430,29 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | Number | What it means | Asked? |
 |---|---|---|
 | Grade 3–4 ulcer | Complex nursing if permanently dependent; does not bar rehab unless preventing therapy | <span class="exam-chip">2026, 2025, 2022</span> |
-| 2–4+/day; <300–400 mL residual | Intermittent catheterization schedule and residual target lowering symptomatic urinary tract infection risk vs chronic catheter | 2025 |
+| 2 to 4 or more times a day. Residual urine under 300 to 400 mL. | Schedule and target for intermittent catheterization. It lowers symptomatic infection compared with a chronic catheter. | <span class="exam-chip">2025</span> |
 | ≥40% mental disability (age ≥18) | Community mental-health rehabilitation eligibility (נכה נפש) | 2024 |
 | Stage ≤2 pressure ulcer | Managed in regular nursing (סיעודי) ward | 2023 |
 | 24 h/day safety supervision | Ambulatory dementia criterion for cognitively frail (תשוש נפש) | 2022, 2020 |
 | First 1–2 months | High-frequency window for adverse events after admission | — |
 | Within 72 h (up to 1 wk) | Initial medical evaluation, med reconciliation, baseline status | — |
-| Monthly × 90 d, then every 1–2 mo | Periodic medical visits; major reassessment annually | — |
-| Within 1–2 wk, then every 3 mo | Interdisciplinary care-plan meeting and quarterly updates | — |
+| Monthly for 90 days. Then every 1 to 2 months. | Periodic medical visits, with a major reassessment every year. | — |
+| Within 1 to 2 weeks, then every 3 months | Interdisciplinary care-plan meeting and quarterly updates. | — |
 | Monthly weight/vitals; annual exam | Long-stay vision, hearing, dental, podiatry, tuberculosis screening | — |
-| Glucose every 1–2 mo; glycated hemoglobin (HbA1c) every 4–6 mo | Stable diabetes monitoring; avoid sliding-scale insulin | — |
-| Electrolytes/creatinine every 2–3 mo | Monitoring on diuretics or renal insufficiency | — |
-| On iron or hemoglobin <10 g/dL: monthly, then every 2–3 mo | Anemia monitoring; stop iron/erythropoietin once stable | — |
-| Drug levels every 3–6 mo | Anticonvulsants, digoxin, lithium (more often at start) | — |
-| Within 24–48 h | Start oseltamivir/zanamivir in suspected influenza outbreak | — |
-| Every 10 yr (5 yr if tetanus-prone wound); tetanus immune globulin (TIG) 250–500 units | Tetanus booster; unimmunized: toxoid + TIG, toxoid again at 4–6 wk, then 6–12 mo after the second dose | — |
-| Isoniazid 300 mg/day × 9–12 mo | Latent tuberculosis skin-test conversion prophylaxis in high-risk residents | — |
+| Glucose every 1 to 2 months; glycated hemoglobin (HbA1c) every 4 to 6 months | Monitoring of stable diabetes, without sliding-scale insulin. | — |
+| Electrolytes and creatinine every 2 to 3 months | Monitoring on diuretics or with renal insufficiency. | — |
+| On iron or hemoglobin under 10 g/dL: monthly, then every 2 to 3 months | Anemia monitoring, with iron or erythropoietin stopped once stable. | — |
+| Drug levels every 3 to 6 months | Anticonvulsants, digoxin and lithium, checked more often at the start. | — |
+| Within 24 to 48 hours | Start oseltamivir or zanamivir in a suspected influenza outbreak. | — |
+| Every 10 years, or 5 with a tetanus-prone wound. Tetanus immune globulin (TIG) 250 to 500 units. | Tetanus booster. If unimmunized, give toxoid and TIG, toxoid again at 4 to 6 weeks, and a third dose 6 to 12 months after the second. | — |
+| Isoniazid 300 mg a day for 9 to 12 months | Prophylaxis for latent tuberculosis skin-test conversion in high-risk residents. | — |
 | Temperature >38.1 °C; oxygen saturation (SpO2) <90% | Interventions to Reduce Acute Care Transfers (INTERACT) respiratory alert for immediate clinician notification | — |
-| Heart rate (HR) >100 or <50/min; respiratory rate (RR) >28 or <10/min | INTERACT respiratory alert for immediate clinician notification | — |
-| Systolic blood pressure (BP) <90 or >200 mm Hg | INTERACT respiratory alert for immediate clinician notification | — |
+| Heart rate (HR) above 100 or below 50 a minute. Respiratory rate (RR) above 28 or below 10 a minute. | INTERACT respiratory alert: notify the clinician at once. | — |
+| Systolic blood pressure (BP) below 90 or above 200 mm Hg | INTERACT respiratory alert: notify the clinician at once. | — |
 | Glucose <70 or >300 mg/dL | INTERACT alert (≈ <3.9 or >16.7 mmol/L, calculated); unable to eat/drink | — |
-| White blood cells (WBC) >14,000/µL; neutrophils >90% | INTERACT complete blood count threshold for immediate clinician notification | — |
-| Vitals every 4–8 h | Onsite monitoring interval during INTERACT respiratory care | — |
-| ≥14 days (early coronavirus disease 2019 [COVID-19] pandemic) | Nursing-home staff work quarantine after a positive viral test or close exposure (historical context, not current policy) | — |
+| White blood cells (WBC) above 14,000/µL, or neutrophils above 90% | Blood count result that means notifying the clinician at once. | — |
+| Vital signs every 4 to 8 hours | Onsite monitoring interval during INTERACT respiratory care. | — |
+| At least 14 days | Work quarantine for nursing-home staff after a positive viral test or close exposure, early in the pandemic. It is historical context, not current policy. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a>; <a href="?chapter=47#p715">Ch. 47, p. 715</a> (intermittent catheterization); Israel MoH Procedure 0.2.1; MoH Circulars 4/2010 &amp; 4/2009; MoH Mental Health Rehabilitation Basket Eligibility (≥40% mental disability)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -461,7 +465,8 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 ### Goals of nursing home care and resident subgroups
 
 - **Dementia and institutionalization:** By age 80, **75%** of people with Alzheimer disease live in a nursing home compared with **4%** of the general older population, and **two-thirds** of older adults dying of dementia do so in a nursing home—far higher than for other chronic diseases. Behavioral symptoms and poor caregiver health are leading triggers for placement.
-- **Resident profile and overlap across settings:** Nursing home residence rises sharply with age (**1%** at ages 65–74, **3%** at 75–84, **8%** at ≥85). Common comorbidities include hypertension (**74%**), depression (**50%**), dementia (**46%**), heart disease (**46%**), and diabetes (**35%**), and **88%–97%** need assistance with bathing, dressing, walking, toileting, or transferring. Assisted living (RC/AL) populations overlap heavily (**62%** require help with ≥3 ADLs; **44%** have dementia). A growing share of residents are **under age 65**, driven largely by **serious mental illness** alongside chronic neurologic or developmental disabilities.
+- **Resident profile and overlap across settings:** Nursing home residence rises sharply with age (**1%** at ages 65–74, **3%** at 75–84, **8%** at ≥85). Common comorbidities include hypertension (**74%**), depression (**50%**), dementia (**46%**), heart disease (**46%**), and diabetes (**35%**), and **88%–97%** need assistance with bathing, dressing, walking, toileting, or transferring.
+- Assisted living (RC/AL) populations overlap heavily (**62%** require help with ≥3 ADLs; **44%** have dementia). A growing share of residents are **under age 65**, driven largely by **serious mental illness** alongside chronic neurologic or developmental disabilities.
 
 **Spectrum of long-term care settings and typical physician involvement**
 
@@ -475,7 +480,8 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 | **Home care / personal care** | Nonmedical aides or homemakers assisting with ADLs, cooking, shopping, and laundry to support aging at home | Minimal |
 
 - **Alternative homelike care models:**
-  - **Green House model:** Small neighborhood homes housing **10–12** residents ("elders") in private rooms with full baths, locked personal medicine cabinets, an open communal hearth/kitchen, 24-hour food access, fenced outdoor space, and 24-hour nurse availability. Care is delivered by consistently assigned, self-managed universal workers (**Shahbazim**) who handle caregiving, cooking, laundry, and scheduling; limited evidence shows gains in privacy, dignity, autonomy, food enjoyment, and satisfaction.
+  - **Green House model:** Small neighborhood homes housing **10–12** residents ("elders") in private rooms with full baths, locked personal medicine cabinets, an open communal hearth/kitchen, 24-hour food access, fenced outdoor space, and 24-hour nurse availability.
+  - Care is delivered by consistently assigned, self-managed universal workers (**Shahbazim**) who handle caregiving, cooking, laundry, and scheduling; limited evidence shows gains in privacy, dignity, autonomy, food enjoyment, and satisfaction.
   - **Eden Alternative:** Incorporates plants, animals, and homelike community practices supporting both residents and caregivers.
   - **Continuing care retirement communities (Life Plan Communities):** Single-campus continuum spanning independent living, assisted living, and nursing care; linked to greater life satisfaction and social engagement, balanced against high cost, age-segregated exposure to disability/death, and reduced autonomy over moves to higher care levels.
 
@@ -491,8 +497,10 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
   - *With an indwelling or suprapubic catheter:* **≥1** of fever, new costovertebral tenderness, rigors, or **new-onset delirium**.
 - **Gastrointestinal infections in LTC:**
   - **Norovirus:** Most common cause of acute LTC gastroenteritis outbreaks (peaking December–February; incubation **24–48 hours**, symptoms **24–72 hours** or longer in frail residents, often causing dehydration). Control requires isolation, gowns/masks/gloves, **soap-and-water** hand hygiene, limiting multi-facility staffing, keeping ill staff off work for **≥48 hours** after symptom resolution, and fomite disinfection.
-  - ***Clostridioides difficile*:** Asymptomatic colonization reaches **up to 51%** of LTC residents, up to **50%** of cases occur without recent hospitalization, and recurrence after treatment is **≥25%**. Test **only** when diarrhea (**≥3 unformed stools in <24 hours**) lacks another obvious cause (laxatives, norovirus) to avoid false positives from carriage; isolate immediately with gloves/gowns and clean rooms with **bleach or another spore-killing disinfectant**.
-- **Pneumonia and subcutaneous hydration:** Pneumonia is the leading infectious cause of hospitalization and death in LTC; poor oral care contributes to **up to half** of cases, and controlling gingivitis and plaque reduces incidence. Use the **Pneumonia Severity Index** alongside goals of care to guide hospital transfer, and run a rapid influenza molecular assay during community influenza activity. For mild-to-moderate dehydration, **hypodermoclysis** (subcutaneous fluid into leg, abdomen, or chest) carries no more complications than IV therapy while being cheaper, more comfortable, practical with poor venous access, and less nursing-intensive.
+  - ***Clostridioides difficile*:** Asymptomatic colonization reaches **up to 51%** of LTC residents, up to **50%** of cases occur without recent hospitalization, and recurrence after treatment is **≥25%**.
+  - Test **only** when diarrhea (**≥3 unformed stools in <24 hours**) lacks another obvious cause (laxatives, norovirus) to avoid false positives from carriage; isolate immediately with gloves/gowns and clean rooms with **bleach or another spore-killing disinfectant**.
+- **Pneumonia and subcutaneous hydration:** Pneumonia is the leading infectious cause of hospitalization and death in LTC; poor oral care contributes to **up to half** of cases, and controlling gingivitis and plaque reduces incidence.
+- Use the **Pneumonia Severity Index** alongside goals of care to guide hospital transfer, and run a rapid influenza molecular assay during community influenza activity. For mild-to-moderate dehydration, **hypodermoclysis** (subcutaneous fluid into leg, abdomen, or chest) carries no more complications than IV therapy while being cheaper, more comfortable, practical with poor venous access, and less nursing-intensive.
 - **Falls and 72-hour post-fall monitoring:** Most LTC fall-prevention trials are low quality, leaving overall program efficacy uncertain, though **vitamin D supplementation** lowers fall rates in residents with **low vitamin D**. After any fall, check vital signs including **orthostatic blood pressure**, examine for musculoskeletal and neurologic injury, notify the medical clinician, and **observe for at least 72 hours** for delayed injury or subdural hematoma.
 - **Opioid use disorder in LTC:** Increasingly seen in residents maintained on buprenorphine, methadone, or naltrexone; key facility barriers include staff training deficits, regulatory oversight, cost, and stigma.
 
@@ -542,7 +550,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 ### Post-acute care and the hospital interface
 
 - **INTERACT frontline tools:** Beyond clinical care paths, INTERACT pairs the **Stop and Watch** early warning tool (prompting direct-care staff to report subtle daily changes to nurses immediately) with SBAR communication notes and clinician notification guides.
-- **Six essential transition elements:** Transfers into or out of a nursing home should always transmit: (1) reason for transfer or discharge summary, (2) contact details for facility, PCP, legal surrogate, and home/equipment services, (3) updated medication and allergy lists, (4) physical and cognitive functional status, (5) advance directives, and (6) patient, family, and clinician goals and expectations—supported by direct clinician-to-clinician and nurse-to-nurse contact.
+- **Six essential transition elements:** Transfers into or out of a nursing home should always transmit:<br><br>(1) reason for transfer or discharge summary,<br><br>(2) contact details for facility, PCP, legal surrogate, and home/equipment services,<br><br>(3) updated medication and allergy lists,<br><br>(4) physical and cognitive functional status,<br><br>(5) advance directives, and<br><br>(6) patient, family, and clinician goals and expectations—supported by direct clinician-to-clinician and nurse-to-nurse contact.
 
 <p class="section-sources">Sources: Ham's 8e, p. 121</p>
 
@@ -550,7 +558,8 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 - **Four-part capacity evaluation:** Decision-making capacity is decision-specific and rests on four abilities: (1) **express a choice**, (2) **understand** the decision, (3) **appreciate** one's own situation and consequences, and (4) **rationally manipulate** information to compare options. Informed decisions also require adequate information, alternatives, and freedom from coercion.
 - **Surrogate decision-making standards:** Encourage families to designate one primary spokesperson while using family meetings to build consensus; guide surrogates to apply **substituted judgment** (what the resident would have wanted) first, using **best interest** only when wishes are unknown.
-- **Elder abuse and neglect in LTC:** The WHO defines elder abuse as a single or repeated act—or lack of appropriate action—in a relationship of trust causing harm or distress; institutional prevalence exceeds community rates because residents depend on others and frequently have neuropsychiatric conditions. In **descending order of prevalence**, the **six types of elder abuse in LTC** are: **psychological**, **resident-to-resident** (verbal or physical altercations between residents), **physical**, **financial**, **neglect**, and **sexual abuse**. Warning signs include unexplained bruises on the extremities or back, personality changes, anxiety or depression, and unexplained fear or flinching.
+- **Elder abuse and neglect in LTC:** The WHO defines elder abuse as a single or repeated act—or lack of appropriate action—in a relationship of trust causing harm or distress; institutional prevalence exceeds community rates because residents depend on others and frequently have neuropsychiatric conditions.
+- In **descending order of prevalence**, the **six types of elder abuse in LTC** are: **psychological**, **resident-to-resident** (verbal or physical altercations between residents), **physical**, **financial**, **neglect**, and **sexual abuse**. Warning signs include unexplained bruises on the extremities or back, personality changes, anxiety or depression, and unexplained fear or flinching.
 - **Respiratory virus outbreak response (influenza, COVID-19, RSV):** Because frail residents often present atypically without fever, conduct active surveillance of residents, staff, and visitors during community viral activity, test promptly with a **respiratory viral panel**, vaccinate both residents and staff (staff vaccination lowers resident morbidity and mortality), and apply cohorting, distancing, and transmission-based precautions.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 117–119</p>
@@ -564,7 +573,9 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 ### היקף האשפוז המוסדי והטיפול הממושך בישראל — נתונים עדכניים
 
 - בשנת 2025 חיו במוסדות כ־**54,000** בני 65 ומעלה, כ־**4%** מאוכלוסיית גיל זו. כשני שלישים מדיירי המוסדות התגוררו בבתי אבות ובדיור מוגן. [למ״ס, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1)
-- **טיפול בקהילה לעומת מוסד וביטוח סיעודי (דוח מיוחד של מבקר המדינה על הזדקנות האוכלוסייה, יוני 2026).** **95%** מהזקנים תלויי הטיפול בישראל מטופלים בביתם (לעומת ממוצע של כ־**70%** במדינות הארגון לשיתוף פעולה ולפיתוח כלכלי [OECD]). מספר מקבלי גמלת הסיעוד מהמוסד לביטוח לאומי עלה מכ־**180,000** (דצמבר 2018) לכ־**392,000** בסוף **2025** (כ־**30%** מבני גיל הפרישה לעומת כ־**12%** בממוצע ה־OECD, בשש רמות זכאות, בהוצאה של **21.1 מיליארד ש״ח** בשנת 2025). בביטוח הסיעודי הקבוצתי של קופות החולים מבוטחים כ־**5 מיליון** איש (תגמול חודשי של **5,000 ש״ח** בבית או **10,000 ש״ח** באשפוז מוסדי למשך **60 חודשים**).
+- **טיפול בקהילה לעומת מוסד וביטוח סיעודי (דוח מיוחד של מבקר המדינה על הזדקנות האוכלוסייה, יוני 2026).** **95%** מהזקנים תלויי הטיפול בישראל מטופלים בביתם (לעומת ממוצע של כ־**70%** במדינות הארגון לשיתוף פעולה ולפיתוח כלכלי [OECD]).
+- מספר מקבלי גמלת הסיעוד מהמוסד לביטוח לאומי עלה מכ־**180,000** (דצמבר 2018) לכ־**392,000** בסוף **2025** (כ־**30%** מבני גיל הפרישה לעומת כ־**12%** בממוצע ה־OECD, בשש רמות זכאות, בהוצאה של **21.1 מיליארד ש״ח** בשנת 2025).
+- בביטוח הסיעודי הקבוצתי של קופות החולים מבוטחים כ־**5 מיליון** איש (תגמול חודשי של **5,000 ש״ח** בבית או **10,000 ש״ח** באשפוז מוסדי למשך **60 חודשים**).
 - בסוף 2022 היו במוסדות לטיפול ממושך בפיקוח משרד הבריאות **21,492 מיטות**. מהן **78.5%** נועדו למטופלים סיעודיים ו־**21.5%** לתשושי נפש. [ברוקדייל, 2025, לוחות 4.18–4.24](https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/)
 
 *מקורות: [למ״ס 344/2026 (נתוני סוף 2025)](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf); [מבקר המדינה — הזדקנות האוכלוסייה, יוני 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf); מאיירס־ג׳וינט־ברוקדייל, שנתון 2025, לוחות 4.18–4.24 ו־4.26 (נתוני 2022–2023).*
@@ -576,10 +587,13 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 סיווג המצב התפקודי ("סטטוס") קובע לאיזו מסגרת המשכית זכאי המטופל ומי הגורם המממן, ולכן נדרש שימוש מדויק בהגדרות המחייבות של האגף לגריאטריה:
 
 - **מטופל תשוש (הגדרה 4, עמ׳ 2).** אדם אשר מפאת תפקודו הירוד זקוק **לעזרה חלקית** בפעולות היום־יום. עצם קיום כיבים ורידיים ברגליים או טיפול קבוע בדיאליזה אינו הופך מטופל עצמאי־חלקית לסיעודי או לסיעודי מורכב כל עוד אינו עומד בתנאי הסף של מטופל סיעודי.
-- **מטופל סיעודי (הגדרה 5, עמ׳ 2).** ההגדרה דורשת התקיימות **שני תנאים מצטברים**: (**א**) מצב בריאותו ותפקודו ירודים עקב מחלה כרונית או ליקוי קבוע גופני או מנטלי, והוא סובל מבעיות רפואיות הדורשות מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת; **ובנוסף** (**ב**) מתקיים בו **אחד או יותר** משלושה מצבים — (**1**) מרותק למיטה או לעגלת נכים, (**2**) אין לו שליטה על הסוגרים, או (**3**) מתהלך בקושי רק עקב פתולוגיה או סיבוכי מחלות.
-- **מטופל תשוש נפש — לצורך השמה במחלקת תשושי נפש בלבד (הגדרה 6, עמ׳ 2).** מטופל **מתהלך** הסובל מירידה משמעותית בתפקוד המוח (זיכרון, התמצאות ואינטלקט) במידה כזאת שהוא זקוק **לעזרה מלאה** בפעולות היום־יום (רחצה, הלבשה, אכילה ושימוש בשירותים עקב אי־שליטה על הסוגרים), להכוונה בניידות **ולהשגחה על בטיחותו בכל שעות היממה** (כגון סכנת שוטטות והיעלמות, השארת כיריים דולקות או הזנחה עצמית קשה). הסיווג אינו נקבע לפי ציון סף יחיד של MMSE (Mini-Mental State Examination), אינו חל על מטופל המרותק למיטה או לכיסא גלגלים, ואינו נקבע עקב דליריום חריף חולף.
+- **מטופל סיעודי (הגדרה 5, עמ׳ 2).** ההגדרה דורשת התקיימות **שני תנאים מצטברים**:<br><br>(**א**) מצב בריאותו ותפקודו ירודים עקב מחלה כרונית או ליקוי קבוע גופני או מנטלי, והוא סובל מבעיות רפואיות הדורשות מעקב רפואי מיומן במסגרת בעלת אופי רפואי לתקופה ממושכת; **ובנוסף**<br><br>(**ב**) מתקיים בו **אחד או יותר** משלושה מצבים —<br><br>(**1**) מרותק למיטה או לעגלת נכים,<br><br>(**2**) אין לו שליטה על הסוגרים, או<br><br>(**3**) מתהלך בקושי רק עקב פתולוגיה או סיבוכי מחלות.
+- **מטופל תשוש נפש — לצורך השמה במחלקת תשושי נפש בלבד (הגדרה 6, עמ׳ 2).**
+- מטופל **מתהלך** הסובל מירידה משמעותית בתפקוד המוח (זיכרון, התמצאות ואינטלקט) במידה כזאת שהוא זקוק **לעזרה מלאה** בפעולות היום־יום (רחצה, הלבשה, אכילה ושימוש בשירותים עקב אי־שליטה על הסוגרים), להכוונה בניידות **ולהשגחה על בטיחותו בכל שעות היממה** (כגון סכנת שוטטות והיעלמות, השארת כיריים דולקות או הזנחה עצמית קשה).
+- הסיווג אינו נקבע לפי ציון סף יחיד של MMSE (Mini-Mental State Examination), אינו חל על מטופל המרותק למיטה או לכיסא גלגלים, ואינו נקבע עקב דליריום חריף חולף.
 - **מטופל נכה נפש (הגדרה 11, עמ׳ 4).** אדם עם מוגבלות בתפקוד היום־יומי על רקע מחלת נפש כרונית (למשל סכיזופרניה ממושכת עם שמירה על פעולות בסיסיות ותמיכה ב־IADL ובתעסוקה מוגנת) שייך למסגרות בריאות הנפש וסל השיקום, ולא למחלקה גריאטרית לתשושי נפש.
-- **מטופל תת־אקוטי (הגדרה 9, עמ׳ 4) ומטופל בהנשמה ממושכת (הגדרה 10, עמ׳ 4).** מטופל תת־אקוטי נמצא לאחר השלב החריף של מחלה פנימית ועדיין זקוק לניטור ולטיפול רפואי, סיעודי ושל מקצועות הבריאות **למשך זמן קצר**. מטופל בהנשמה ממושכת זקוק להנשמה מלאכותית ממושכת דרך טרכאוסטומיה, והועבר מבית חולים כללי לאחר שהות של **חודש אחד לפחות** ולאחר **לפחות 3 ניסיונות גמילה** שלא צלחו.
+- **מטופל תת־אקוטי (הגדרה 9, עמ׳ 4) ומטופל בהנשמה ממושכת (הגדרה 10, עמ׳ 4).** מטופל תת־אקוטי נמצא לאחר השלב החריף של מחלה פנימית ועדיין זקוק לניטור ולטיפול רפואי, סיעודי ושל מקצועות הבריאות **למשך זמן קצר**.
+- מטופל בהנשמה ממושכת זקוק להנשמה מלאכותית ממושכת דרך טרכאוסטומיה, והועבר מבית חולים כללי לאחר שהות של **חודש אחד לפחות** ולאחר **לפחות 3 ניסיונות גמילה** שלא צלחו.
 
 #### סמכויות קביעת הסטטוס בבית חולים כללי (חוזר 26/2010, סעיפים 1, 3, עמ׳ 1–2)
 
@@ -599,7 +613,8 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 - **מחלוקת על סטטוס שאינו שיקומי (סעיף 4.8, עמ׳ 3).** במחלוקת בין קופת החולים לבין בית החולים (או עם המטופל ומשפחתו) יועברו הנתונים לגריאטר המחוזי של משרד הבריאות, שיכריע **בתוך 2 ימי עבודה**. אם המחלוקת לא תיפתר, יוכרע העניין בידי ראש האגף לגריאטריה או הנהלת משרד הבריאות.
 - **מחלוקת על סטטוס שיקומי (סעיף 4.9, עמ׳ 3).** יש לפעול באחת משתי דרכים מתועדות ברשומה: (**א**) הפניה להערכה שיקומית במסגרת שיקומית אשפוזית, או (**ב**) פנייה לחוות דעת נוספת של מומחה בגריאטריה או בשיקום המוסכם על הגורם המבטח.
-- **שחרור מהמחלקה לרפואה דחופה — הכלל וארבעת החריגים (סעיף 5.1, עמ׳ 3–4).** מטופל המשתחרר מהמלר״ד חוזר למסגרת שממנה בא ללא קשר למצבו התפקודי, **למעט ארבעה מקרים**: (**5.1.1**) מטופל שבא **ממוסד ללא רישוי** ממשרד הבריאות למצבו — יש ליידע את המשפחה או האפוטרופוס ואת לשכת הבריאות **ולהימנע מהחזרתו למוסד** (חוזר **9/2002**); (**5.1.2**) מטופל **ערירי** שלא ניתן להמשיך לטפל בו בביתו — יאושפז במסגרת חוץ־ביתית מתאימה; (**5.1.3**) מטופל שהוגדר שיקומי, סיעודי מורכב, תת־אקוטי או זקוק להנשמה ממושכת — יופנה למחלקה בעלת רישיון מתאים ולא יוחזר למוסד שאין בו מחלקה מתאימה; ו־(**5.1.4**) **חשד להתעללות** במסגרת שממנה בא — יאושפז בבית החולים להמתנה לסידור מתאים בהליך דחוף, תוך חובת דיווח כחוק לפקיד סעד או למשטרה.
+- **שחרור מהמחלקה לרפואה דחופה — הכלל וארבעת החריגים (סעיף 5.1, עמ׳ 3–4).**
+- מטופל המשתחרר מהמלר״ד חוזר למסגרת שממנה בא ללא קשר למצבו התפקודי, **למעט ארבעה מקרים**: (**5.1.1**) מטופל שבא **ממוסד ללא רישוי** ממשרד הבריאות למצבו — יש ליידע את המשפחה או האפוטרופוס ואת לשכת הבריאות **ולהימנע מהחזרתו למוסד** (חוזר **9/2002**); (**5.1.2**) מטופל **ערירי** שלא ניתן להמשיך לטפל בו בביתו — יאושפז במסגרת חוץ־ביתית מתאימה; (**5.1.3**) מטופל שהוגדר שיקומי, סיעודי מורכב, תת־אקוטי או זקוק להנשמה ממושכת — יופנה למחלקה בעלת רישיון מתאים ולא יוחזר למוסד שאין בו מחלקה מתאימה; ו־(**5.1.4**) **חשד להתעללות** במסגרת שממנה בא — יאושפז בבית החולים להמתנה לסידור מתאים בהליך דחוף, תוך חובת דיווח כחוק לפקיד סעד או למשטרה.
 - **העברה לתת־אקוטי והחזרה למוסד עם טיפול תוך־ורידי (סעיפים 5.2, 5.4, עמ׳ 4).** הפניית מטופל תת־אקוטי למרכז רפואי גריאטרי טעונה **אישור מראש של קופת החולים**. מטופל סיעודי שהופנה ממוסד סיעודי וזקוק להמשך **טיפול תוך־ורידי (IV)** יוכל לחזור למוסד שממנו בא **רק אם למוסד יש הרשאה של משרד הבריאות לטיפול במחלות חריפות (טיפול תוך־ורידי)** ובאישור ובתיאום עמו.
 
 *מקורות: נוהל רוחב 0.2.1 (מהדורה 5, 01.11.2019, עמ׳ 2–4); חוזר מינהל הרפואה 26/2010 (20.10.2010, עמ׳ 1–4) · שאלות בחינה מקושרות: [2020 שאלה 27](?chapter=bank&q=mcq-08f6970a2d4d053f15197beb) · [2020 שאלה 79](?chapter=bank&q=mcq-64017e896e68192670a11fe2) · [דצמבר 2021 שאלה 42](?chapter=bank&q=mcq-914ae4da60a23fa3609f9656) · [יוני 2022 שאלה 8](?chapter=bank&q=mcq-e67fa2aa6374604736fbf3dd) · [יוני 2022 שאלה 96](?chapter=bank&q=mcq-ddef9cf1f78256b78075c984) · [יוני 2023 שאלה 86](?chapter=bank&q=mcq-971cda5e21170c33b0d0b53a) · [ספטמבר 2024 שאלה 47](?chapter=bank&q=mcq-3743629a1b555477421d2cd9) · [יוני 2025 שאלה 13](?chapter=bank&q=mcq-ff5dff1131122d86e4378271).*
@@ -622,7 +637,7 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 #### התוויות נגד לסיעוד מורכב, מנגנון הכרעה ותקינת רישוי (חוזר 4/2010, סעיפים 1, 5–8, עמ׳ 1, 3–5)
 
-סעיף **5** מפרט **שש קבוצות שאינן מתאימות** למחלקה לסיעוד מורכב: (**א**) מטופל סיעודי שאינו מורכב (למשל גסטרוסטום יציב וצנתר שתן קבוע לבדם אינם מקנים סיווג מורכב); (**ב**) מטופל תת־אקוטי שאינו סיעודי או תשוש נפש באופן קבוע והפך סיעודי זמנית עקב בעיה רפואית פעילה; (**ג**) מטופל בתהליך גמילה לאחר הנשמה ממושכת (עם טרכאוסטום); (**ד**) **כל מטופל עם פוטנציאל שיקום** — שיקום גובר על סיעוד מורכב; (**ה**) מטופל הזקוק להנשמה ממושכת (מלאה או חלקית, המיועד למחלקה להנשמה ממושכת); ו־(**ו**) מטופל היכול להיות מטופל בביתו. במחלוקת בין קופת החולים לבית החולים או למטופל מכריע **הגריאטר המחוזי**, ובהיעדר פתרון — ראש האגף לגריאטריה או הנהלת המשרד (סעיפים 6.1–6.2).
+סעיף **5** מפרט **שש קבוצות שאינן מתאימות** למחלקה לסיעוד מורכב:<br><br>(**א**) מטופל סיעודי שאינו מורכב (למשל גסטרוסטום יציב וצנתר שתן קבוע לבדם אינם מקנים סיווג מורכב);<br><br>(**ב**) מטופל תת־אקוטי שאינו סיעודי או תשוש נפש באופן קבוע והפך סיעודי זמנית עקב בעיה רפואית פעילה;<br><br>(**ג**) מטופל בתהליך גמילה לאחר הנשמה ממושכת (עם טרכאוסטום);<br><br>(**ד**) **כל מטופל עם פוטנציאל שיקום** — שיקום גובר על סיעוד מורכב;<br><br>(**ה**) מטופל הזקוק להנשמה ממושכת (מלאה או חלקית, המיועד למחלקה להנשמה ממושכת); ו־(**ו**) מטופל היכול להיות מטופל בביתו. במחלוקת בין קופת החולים לבית החולים או למטופל מכריע **הגריאטר המחוזי**, ובהיעדר פתרון — ראש האגף לגריאטריה או הנהלת המשרד (סעיפים 6.1–6.2).
 
 **תנאי רישוי ותקינה למחלקת 36 מיטות (סעיפים 1, 7–8, עמ׳ 1, 3–5).** בית חולים גריאטרי סיעודי רשאי לקבל רישוי להקמת מחלקת סיעוד מורכב אם יש לו רישוי להפעלת **72 מיטות לפחות** לסיעוד או לתשושי נפש, הוא פעיל **שנה אחת לפחות**, ויש בידו רישיון בתוקף **לשנה אחת לפחות** (סעיף 7.3).
 
@@ -632,9 +647,11 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 האחריות למתן שיקום תפקודי חלה על **קופת החולים** לפי התוספת השנייה לחוק ביטוח בריאות ממלכתי (וללא השתתפות עצמית יומית באשפוז שיקומי), והוא ניתן בארבע קבוצות התוויה: שיקום אורתופדי, שיקום נוירולוגי מוחי, שיקום של חוט השדרה ומערכת העצבים ההיקפית או השרירים, ושיקום עקב ירידה תפקודית לאחר מחלה או ריתוק למיטה (Deconditioning) (סעיפים 4.1, 5.1).
 
-- **מצבים שאינם שוללים ואינם דוחים שיקום (סעיפים 5.2–5.3).** מגבלות גופניות או קוגניטיביות קודמות אינן פוסלות שיקום כשקיים פוטנציאל לחזור לתפקוד הקודם או לשפרו במידה משמעותית, כל עוד המטופל מסוגל לשתף פעולה. צורך בחמצן במשקפי אף אינו בין המצבים הנשימתיים של סיעוד מורכב (חוזר 4/2010, סעיף 4.3.4), ולכן לבדו אינו מחייב סיעוד מורכב. סעיף **5.3** קובע במפורש **שלושה מצבים שאינם מונעים ואינם דוחים הפניה לשיקום**: (**א**) **פצע לחץ** (כולל דרגה 3) שאינו מונע ביצוע טיפול שיקומי; (**ב**) **הגבלה זמנית כגון איסור דריכה** לאחר ניתוח; ו־(**ג**) **הזנה אנטרלית בזונדה או בגסטרוסטום (PEG — Percutaneous Endoscopic Gastrostomy)**.
-- **שש התוויות מחייבות לשיקום באשפוז ולא בקהילה (סעיף 7).** (**1**) תנאים משפחתיים, סוציאליים או סביבתיים שאינם מאפשרים טיפול בבית (כגון מגורים לבד ללא מטפל עיקרי); (**2**) מצב רפואי הדורש השגחה וטיפול רפואי־סיעודי ממושך; (**3**) ליקויים מוטוריים, קוגניטיביים, שפתיים, רגשיים או התנהגותיים המחייבים מסגרת ייעודית; (**4**) היעדר אתר שיקום מתאים בקהילה או אי־אישור קבלה אליו; (**5**) **כל מטופל מעוכב דריכה** (אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה אופטימלי); ו־(**6**) לאחר אירוע מוחי או בעיה נוירולוגית כאשר **FIM (Functional Independence Measure) נמוך מ־75** או **Barthel נמוך מ־16**.
-- **לוחות זמנים ומשך אשפוז מזערי (סעיפים 6.5–6.6, 9.2).** בית החולים מעביר החלטה לקופה **לפחות 2 ימי עבודה לפני השחרור**, ונציג הקופה (מומחה בגריאטריה או בשיקום) משיב **בתוך 2 ימי עבודה** (סטייה מחייבת נימוק כתוב ותוכנית חלופית). משך השיקום האשפוזי לא יפחת מ־**14 יום** בשיקום אורתופדי ומ־**25 ימים** בשיקום נוירולוגי, אלא בנימוק מתועד ברשומה ובמכתב השחרור. (פירוט מלא של שיקום בקהילה ומעקב לאחר 6 חודשים מופיע גם בפרק 55.)
+- **מצבים שאינם שוללים ואינם דוחים שיקום (סעיפים 5.2–5.3).** מגבלות גופניות או קוגניטיביות קודמות אינן פוסלות שיקום כשקיים פוטנציאל לחזור לתפקוד הקודם או לשפרו במידה משמעותית, כל עוד המטופל מסוגל לשתף פעולה. צורך בחמצן במשקפי אף אינו בין המצבים הנשימתיים של סיעוד מורכב (חוזר 4/2010, סעיף 4.3.4), ולכן לבדו אינו מחייב סיעוד מורכב.
+- סעיף **5.3** קובע במפורש **שלושה מצבים שאינם מונעים ואינם דוחים הפניה לשיקום**: (**א**) **פצע לחץ** (כולל דרגה 3) שאינו מונע ביצוע טיפול שיקומי; (**ב**) **הגבלה זמנית כגון איסור דריכה** לאחר ניתוח; ו־(**ג**) **הזנה אנטרלית בזונדה או בגסטרוסטום (PEG — Percutaneous Endoscopic Gastrostomy)**.
+- **שש התוויות מחייבות לשיקום באשפוז ולא בקהילה (סעיף 7).**<br><br>(**1**) תנאים משפחתיים, סוציאליים או סביבתיים שאינם מאפשרים טיפול בבית (כגון מגורים לבד ללא מטפל עיקרי);<br><br>(**2**) מצב רפואי הדורש השגחה וטיפול רפואי־סיעודי ממושך;<br><br>(**3**) ליקויים מוטוריים, קוגניטיביים, שפתיים, רגשיים או התנהגותיים המחייבים מסגרת ייעודית;<br><br>(**4**) היעדר אתר שיקום מתאים בקהילה או אי־אישור קבלה אליו;<br><br>(**5**) **כל מטופל מעוכב דריכה** (אלא אם הסכים לשיקום בקהילה ושירותי הקהילה נותנים מענה אופטימלי); ו־(**6**) לאחר אירוע מוחי או בעיה נוירולוגית כאשר **FIM (Functional Independence Measure) נמוך מ־75** או **Barthel נמוך מ־16**.
+- **לוחות זמנים ומשך אשפוז מזערי (סעיפים 6.5–6.6, 9.2).** בית החולים מעביר החלטה לקופה **לפחות 2 ימי עבודה לפני השחרור**, ונציג הקופה (מומחה בגריאטריה או בשיקום) משיב **בתוך 2 ימי עבודה** (סטייה מחייבת נימוק כתוב ותוכנית חלופית).
+- משך השיקום האשפוזי לא יפחת מ־**14 יום** בשיקום אורתופדי ומ־**25 ימים** בשיקום נוירולוגי, אלא בנימוק מתועד ברשומה ובמכתב השחרור. (פירוט מלא של שיקום בקהילה ומעקב לאחר 6 חודשים מופיע גם בפרק 55.)
 
 *מקורות: חוזר מינהל הרפואה 4/2010 (10.02.2010, החליף את 6/94, עמ׳ 1–5); חוזר מינהל הרפואה 4/2009 (14.01.2009, סעיפים 4–9) · שאלות בחינה מקושרות: [2020 שאלה 84](?chapter=bank&q=mcq-f7cdd68518d6671b51791c12) · [יוני 2022 שאלה 98](?chapter=bank&q=mcq-fb612354b8ab97a21a687655) · [יוני 2023 שאלה 14](?chapter=bank&q=mcq-693f1143542d4d4e9cf87a06) · [ספטמבר 2024 שאלה 58](?chapter=bank&q=mcq-a02930b506592f438ff8cb02) · [יוני 2025 שאלה 80](?chapter=bank&q=mcq-1bbe7663ed422d20fc60e429) · [יוני 2026 שאלה 96](?chapter=bank&q=mcq-f236daa600ddb2c31e2d699f).*
 
@@ -648,23 +665,27 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 #### חישוב ההשתתפות העצמית ל״קוד״ והקלות חוזר 8/2018 (חלק 2, עמ׳ 1–8)
 
-**סדר ניצול המקורות (חלק 2, סעיף ב.1, עמ׳ 5).** כל מקור נגבה רק לאחר מיצוי המקורות הקודמים לו ועד כיסוי מלוא עלות האשפוז בפועל שמשלם המשרד למוסד: (**1**) **הכנסות שוטפות** של המטופל ושל בן או בת זוגו; (**2**) **הכנסות שוטפות מנכסי מקרקעין** (דמי שכירות או שווי שכירות, כאשר אין בן זוג או תלויים המתגוררים בדירה; העברה ללא תמורה לקרוב בתוך **5 שנים** לפני הפנייה מחייבת את המקבל בשווי דמי השכירות — סעיף 2.2.10); (**3**) **נכסים כספיים** של המטופל או בן זוגו (תוך השארת **100 נקודות זיכוי** להוצאות אחרונות של המטופל, והגנות לנכסים משותפים עם בן זוג — סעיף 2.3); ו־(**4**) **הכנסות שוטפות של בנים ובנות בגירים מגיל 21 ומעלה** המתגוררים בישראל.
+**סדר ניצול המקורות (חלק 2, סעיף ב.1, עמ׳ 5).** כל מקור נגבה רק לאחר מיצוי המקורות הקודמים לו ועד כיסוי מלוא עלות האשפוז בפועל שמשלם המשרד למוסד:<br><br>(**1**) **הכנסות שוטפות** של המטופל ושל בן או בת זוגו;<br><br>(**2**) **הכנסות שוטפות מנכסי מקרקעין** (דמי שכירות או שווי שכירות, כאשר אין בן זוג או תלויים המתגוררים בדירה; העברה ללא תמורה לקרוב בתוך **5 שנים** לפני הפנייה מחייבת את המקבל בשווי דמי השכירות — סעיף 2.2.10);<br><br>(**3**) **נכסים כספיים** של המטופל או בן זוגו (תוך השארת **100 נקודות זיכוי** להוצאות אחרונות של המטופל, והגנות לנכסים משותפים עם בן זוג — סעיף 2.3); ו־(**4**) **הכנסות שוטפות של בנים ובנות בגירים מגיל 21 ומעלה** המתגוררים בישראל.
 
-**רצפה, תקרה והגנות על בן הזוג שבבית (חלק 2, סעיפים 2.1.2–2.1.5, עמ׳ 6–7).** ההשתתפות החודשית לא תפחת מ־**37% מקצבת זקנה ליחיד** ועד למלוא עלות האשפוז בפועל (סעיף 2.1.3). למטופל מושארים **דמי כיס** לפי סעיף 307 לחוק הביטוח הלאומי. לבן או בת זוג הנותר בבית מושארים מההכנסות השוטפות: דמי כיס למטופל, מס בריאות, קצבת הזקנה האישית של בן הזוג, **18 נקודות זיכוי**, מלוא קצבאות הנכות והסיעוד של בן הזוג, הוצאות שכר דירה או משכנתא ומסים עירוניים, פרמיה לביטוח רפואי משלים, **3 נקודות זיכוי** לעזרה ביתית ו־**חצי נקודת זיכוי** לטלפון (סעיף 2.1.5.2).
+**רצפה, תקרה והגנות על בן הזוג שבבית (חלק 2, סעיפים 2.1.2–2.1.5, עמ׳ 6–7).** ההשתתפות החודשית לא תפחת מ־**37% מקצבת זקנה ליחיד** ועד למלוא עלות האשפוז בפועל (סעיף 2.1.3). למטופל מושארים **דמי כיס** לפי סעיף 307 לחוק הביטוח הלאומי.
 
-**ארבע ההקלות המרכזיות בעדכון 2018 לעומת חוזר 24/2005 (סעיף 7, עמ׳ 2; סעיף 2.1.4, עמ׳ 6).** (**1**) **ביטול דמי הכניסה**; (**2**) **הגדלת מספר נקודות הזיכוי** שמשאירים לבן או בת זוג שאין להם הכנסה; (**3**) **הרחבת הקצבאות והגמלאות שאינן נכללות בהכנסה השוטפת** — ובהן פיצויי גזזת ופוליו, קצבאות ומענקים לניצולי שואה לפי סעיף **8א** לחוק הטבות לניצולי שואה, תגמולי **ביטוח סיעודי** וקצבאות נכות או מוגבלות של בן הזוג; ו־(**4**) **ביטול דרישת הערבות** (הערבים).
+לבן או בת זוג הנותר בבית מושארים מההכנסות השוטפות: דמי כיס למטופל, מס בריאות, קצבת הזקנה האישית של בן הזוג, **18 נקודות זיכוי**, מלוא קצבאות הנכות והסיעוד של בן הזוג, הוצאות שכר דירה או משכנתא ומסים עירוניים, פרמיה לביטוח רפואי משלים, **3 נקודות זיכוי** לעזרה ביתית ו־**חצי נקודת זיכוי** לטלפון (סעיף 2.1.5.2).
+
+**ארבע ההקלות המרכזיות בעדכון 2018 לעומת חוזר 24/2005 (סעיף 7, עמ׳ 2; סעיף 2.1.4, עמ׳ 6).**<br><br>(**1**) **ביטול דמי הכניסה**;<br><br>(**2**) **הגדלת מספר נקודות הזיכוי** שמשאירים לבן או בת זוג שאין להם הכנסה;<br><br>(**3**) **הרחבת הקצבאות והגמלאות שאינן נכללות בהכנסה השוטפת** — ובהן פיצויי גזזת ופוליו, קצבאות ומענקים לניצולי שואה לפי סעיף **8א** לחוק הטבות לניצולי שואה, תגמולי **ביטוח סיעודי** וקצבאות נכות או מוגבלות של בן הזוג; ו־(**4**) **ביטול דרישת הערבות** (הערבים).
 
 #### הליך האשפוז המסובסד, לוחות זמנים ו״הכרח אשפוז״ (חוזר 20/2009, סעיפים 3.5, 5, 8.5–16)
 
 - **הכרח אשפוז (סעיפים 3.5, 8.5.4).** אשפוז מיידי באישור הגריאטר המחוזי **אף לפני השלמת תהליך ה״ממתין המוכן״** כאשר המועמד מסכן את עצמו או את סביבתו, קיים חשד להתעללות, לפגיעה או להזנחה, או כאשר הוא שוהה במוסד ללא רישיון (המסמכים מושלמים לאחר הפינוי המיידי למוסד מורשה).
-- **לוחות זמנים מחייבים בלשכת הבריאות (טבלת סעיף 5, עמ׳ 4).** מועמד המתגורר לבד או שפנה עבורו אדם שאינו בן משפחה מדווח לאחות ולעו״ס **מיד באותו יום עבודה** (סעיף 8.5.1); פנייה שהמסמכים בה הושלמו מועברת לאחות ולעו״ס **תוך 2 ימי עבודה** (סעיף 8.6); מפגש אחות ועו״ס עם המשפחה מתקיים **עד 14 ימי עבודה** מפתיחת התיק (סעיף 9.1.1); **ועדת הסיווג** (בראשות הגריאטר המחוזי, עם אחות ועו״ס) מתכנסת **לפחות אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמת בדיקת האחות והעו״ס (סעיפים 6.3, 9.3.3); דיון מחדש או ערעור מתקיים **תוך 14 ימי עבודה** כולל ביקורי בית (וערעור נוסף מוגש בכתב לראש האגף לגריאטריה — סעיפים 11.2.2–11.3); חישוב ההשתתפות העצמית מסתיים **תוך 10 ימי עבודה** מקבלת כל המסמכים (סעיף 12.2.2); אם עברו **3 חודשים ויותר** לפני מתן הקוד נדרש **עדכון מצב רפואי־סיעודי** (סעיף 14.2.2); קליטת המטופל במוסד מדווחת **תוך 24 שעות** (סעיף 15.2.4); ותיק "רדום" ללא תגובה נסגר לאחר **60 יום** (תזכורת לאחר 30 יום ודיון צוות לאחר 30 יום נוספים — סעיף 16). <br><br>חל איסור על המוסד לגבות כספים נוספים או תשלום הפרש מהמאושפז במעבר מאשפוז פרטי ל״קוד״ (סעיף 7.2.3).
+- **לוחות זמנים מחייבים בלשכת הבריאות (טבלת סעיף 5, עמ׳ 4).**
+- מועמד המתגורר לבד או שפנה עבורו אדם שאינו בן משפחה מדווח לאחות ולעו״ס **מיד באותו יום עבודה** (סעיף 8.5.1); פנייה שהמסמכים בה הושלמו מועברת לאחות ולעו״ס **תוך 2 ימי עבודה** (סעיף 8.6); מפגש אחות ועו״ס עם המשפחה מתקיים **עד 14 ימי עבודה** מפתיחת התיק (סעיף 9.1.1); **ועדת הסיווג** (בראשות הגריאטר המחוזי, עם אחות ועו״ס) מתכנסת **לפחות אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמת בדיקת האחות והעו״ס (סעיפים 6.3, 9.3.3); דיון מחדש או ערעור מתקיים **תוך 14 ימי עבודה** כולל ביקורי בית (וערעור נוסף מוגש בכתב לראש האגף לגריאטריה — סעיפים 11.2.2–11.3); חישוב ההשתתפות העצמית מסתיים **תוך 10 ימי עבודה** מקבלת כל המסמכים (סעיף 12.2.2); אם עברו **3 חודשים ויותר** לפני מתן הקוד נדרש **עדכון מצב רפואי־סיעודי** (סעיף 14.2.2); קליטת המטופל במוסד מדווחת **תוך 24 שעות** (סעיף 15.2.4); ותיק "רדום" ללא תגובה נסגר לאחר **60 יום** (תזכורת לאחר 30 יום ודיון צוות לאחר 30 יום נוספים — סעיף 16). <br><br>חל איסור על המוסד לגבות כספים נוספים או תשלום הפרש מהמאושפז במעבר מאשפוז פרטי ל״קוד״ (סעיף 7.2.3).
 
 #### קשרי בית חולים גריאטרי סיעודי עם קופות החולים (נוהל 0.4.4, מהדורה 3, אוגוסט 2019)
 
 דייר המאושפז בבית חולים גריאטרי סיעודי או במחלקת תשושי נפש **ממשיך להיות מבוטח בקופת החולים שלו**, ורופאי בית החולים הגריאטרי ממלאים מול המטופל ומול הקופה את **תפקיד רופא המשפחה** (סעיף 1, עמ׳ 1).
 
-- **חמישה תחומי שירותים באחריות קופת החולים (סעיף 4.2, בהסתמך על חוזר מינהל רפואה 25/2003 וחוזר סמנכ״ל לפיקוח על קופות החולים ושירותי בריאות נוספים 04/2022; עדכון תעריפים נוכחי: חוזר סמנכ״ל לפיקוח על קופות החולים ושירותי בריאות נוספים 2/2026 מיום 23.09.2026, בתוקף מ־01.04.2026, סעיף 3 המעדכן בין היתר את חוזר 04/2022 — חלוקת האחריות של קופת החולים ודוגמת מכשור השמיעה בנוהל 0.4.4 לא השתנו).** <br><br>(**1**) **תרופות** שבסל הבריאות (כגון Duodart ותרופות כרוניות אחרות); (**2**) **בדיקות מעבדה, רנטגן והדמיה**; (**3**) **ייעוץ מומחים ושירותי מרפאות חוץ** (כגון ייעוץ אורולוג); (**4**) **אשפוז במחלקות מוגדרות** — תת־אקוטית, שיקומית, הנשמה ממושכת וסיעוד מורכב (וכן אשפוז בבית חולים כללי, סעיף 2.2); ו־(**5**) **ציוד רפואי ומתכלים שהמטופל זכאי להם לפי סל הבריאות העדכני**, לרבות **מכשירי שמיעה, מכשירי CPAP (Continuous Positive Airway Pressure) ו־BiPAP** וציוד צנתור ושקיות ניקוז שתן שבסל (סעיף 4.2.5 בנוהל מציין במפורש מכשור שמיעה, CPAP ו־BiPAP, ואחריות הקופה לפריטים אחרים מותנית בזכאות לפי סל הבריאות העדכני).
-- **כיבוד מרשמים והפניות, מרפאה מתאמת ומיצוי זכויות (סעיפים 3.1, 5–6, עמ׳ 1–2).** קופת החולים חייבת **לכבד מרשמים והפניות של רופאי המוסד הסיעודי ללא אישור מקדים** של מוקד או רופא מחוזי בכל מקרה שבו רופא קופה ראשוני בקהילה אינו נדרש לאישור כזה (סעיף 5.1). לשירות המחייב אישור פונה המוסד אל **המרפאה המתאמת (המרפאה הווירטואלית)** של הקופה במחוז (סעיפים 3.1, 5.2). באי־הסכמה פונים (רצוי בכתב) לאגף לגריאטריה או לגריאטר המחוזי (סעיף 5.3). השירות הסוציאלי של המוסד נדרש לפעול באופן אקטיבי למיצוי מלוא זכויות הדייר בקופת החולים (סעיף 6).
+- **חמישה תחומי שירותים באחריות קופת החולים (סעיף 4.2, בהסתמך על חוזר מינהל רפואה 25/2003 וחוזר סמנכ״ל לפיקוח על קופות החולים ושירותי בריאות נוספים 04/2022; עדכון תעריפים נוכחי: חוזר סמנכ״ל לפיקוח על קופות החולים ושירותי בריאות נוספים 2/2026 מיום 23.09.2026, בתוקף מ־01.04.2026, סעיף 3 המעדכן בין היתר את חוזר 04/2022 — חלוקת האחריות של קופת החולים ודוגמת מכשור השמיעה בנוהל 0.4.4 לא השתנו).** <br><br>(**1**) **תרופות** שבסל הבריאות (כגון Duodart ותרופות כרוניות אחרות);<br><br>(**2**) **בדיקות מעבדה, רנטגן והדמיה**;<br><br>(**3**) **ייעוץ מומחים ושירותי מרפאות חוץ** (כגון ייעוץ אורולוג);<br><br>(**4**) **אשפוז במחלקות מוגדרות** — תת־אקוטית, שיקומית, הנשמה ממושכת וסיעוד מורכב (וכן אשפוז בבית חולים כללי, סעיף 2.2); ו־(**5**) **ציוד רפואי ומתכלים שהמטופל זכאי להם לפי סל הבריאות העדכני**, לרבות **מכשירי שמיעה, מכשירי CPAP (Continuous Positive Airway Pressure) ו־BiPAP** וציוד צנתור ושקיות ניקוז שתן שבסל (סעיף 4.2.5 בנוהל מציין במפורש מכשור שמיעה, CPAP ו־BiPAP, ואחריות הקופה לפריטים אחרים מותנית בזכאות לפי סל הבריאות העדכני).
+- **כיבוד מרשמים והפניות, מרפאה מתאמת ומיצוי זכויות (סעיפים 3.1, 5–6, עמ׳ 1–2).** קופת החולים חייבת **לכבד מרשמים והפניות של רופאי המוסד הסיעודי ללא אישור מקדים** של מוקד או רופא מחוזי בכל מקרה שבו רופא קופה ראשוני בקהילה אינו נדרש לאישור כזה (סעיף 5.1).
+- לשירות המחייב אישור פונה המוסד אל **המרפאה המתאמת (המרפאה הווירטואלית)** של הקופה במחוז (סעיפים 3.1, 5.2). באי־הסכמה פונים (רצוי בכתב) לאגף לגריאטריה או לגריאטר המחוזי (סעיף 5.3). השירות הסוציאלי של המוסד נדרש לפעול באופן אקטיבי למיצוי מלוא זכויות הדייר בקופת החולים (סעיף 6).
 
 *מקורות: חוזר מינהל הרפואה 20/2009 (17.06.2009, נוהל 01-09); חוזר מנכ״ל 8/2018 (21.03.2018, בתוקף 08.04.2018, החליף את 24/2005); נוהל רוחב 0.4.4 (מהדורה 3, 01.08.2019, עמ׳ 1–2); חוזר סמנכ״ל לפיקוח על קופות החולים 2/2026 (23.09.2026, בתוקף 01.04.2026, סעיף 3 המעדכן את 04/2022) · שאלות בחינה מקושרות: [2020 שאלה 85](?chapter=bank&q=mcq-9af80dd50d3021366172470f) · [יוני 2022 שאלה 58](?chapter=bank&q=mcq-f5025ceee46f239e675bf3b4) · [יוני 2023 שאלה 90](?chapter=bank&q=mcq-4b44b39c5b0c8af6453401f9).*
 

@@ -2,7 +2,9 @@
 
 # Sexuality, Sexual Function, and the Aging Woman
 
-Sexuality remains an important component of health, intimacy, and quality of life for many older women—whether partnered or unpartnered—yet societal ageism and clinician reluctance leave sexual problems underdiagnosed and undertreated. Practical geriatric care applies a biopsychosocial lens to the woman and her partner(s), distinguishes normal age-related change from distressing dysfunction, addresses overlapping genitourinary, medical, relational, and medication drivers, and matches nonhormonal, behavioral, and pharmacologic therapy to her personal goals and safety profile.
+Sexuality remains an important component of health, intimacy, and quality of life for many older women—whether partnered or unpartnered—yet societal ageism and clinician reluctance leave sexual problems underdiagnosed and undertreated.
+
+Practical geriatric care applies a biopsychosocial lens to the woman and her partner(s), distinguishes normal age-related change from distressing dysfunction, addresses overlapping genitourinary, medical, relational, and medication drivers, and matches nonhormonal, behavioral, and pharmacologic therapy to her personal goals and safety profile.
 
 ## Biopsychosocial framework, communication barriers, and care settings
 
@@ -119,7 +121,9 @@ No antihypertensive class is consistently associated with female sexual dysfunct
 
 Parity, childbirth injury, trauma, obesity (confounded by body image and chronic illness), and sedentariness weaken pelvic floor muscles. Hip arthritis, hip fracture, or osteoporotic vertebral fractures impede the supine position. Suggest side-lying or nonpenetrative sex; endorphins from pleasurable sex may also ease musculoskeletal pain.
 
-Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids may bleed with sex, especially anal sex, meal timing reduces borborygmi, and treating constipation relieves constipation-related dyspareunia. Before cancer treatment, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
+Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids may bleed with sex, especially anal sex. Timing meals can partly control borborygmi.
+
+Treating constipation can overcome the dyspareunia it causes. Before cancer treatment, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
 
 <p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Basson 2000; Kamp et al. 2022 (skin collagen); Shifren et al. 2007 (oral and transdermal estrogen)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
@@ -137,10 +141,10 @@ Structure counseling with **PLISSIT**: Permission, Limited Information, Specific
 **Algorithm — evaluating sexual concerns with PLISSIT (p. 516–522)**
 
 ```flow
-Normalize sexual health inquiry privately (intake screen, inclusive cues, partner health, IPV and STI risk) (p. 510, p. 516, p. 517) -> Apply PLISSIT steps 1-2: grant Permission and offer Limited Information on normal aging and health links (p. 518) -> Gauge personal distress and perform consensual gynecologic exam if indicated (p. 521)
-Treatable underlying illness, vaginal atrophy, medication effect, or partner factor found (p. 518)?
-yes: Treat underlying condition first (incontinence, atrophy, sleep, depression, drug review) and give PLISSIT Specific Suggestions (p. 518)
-no: Evaluate DSM-5 criteria (≥~6 months with personal distress) and consider PLISSIT Intensive Therapy, sex therapy, or pelvic physical therapy (p. 518, p. 519, p. 522)
+Ask about sexual health in private, as a normal part of care. Use the intake form and open words, and include the partner's health, violence and the risk of infection -> Follow the first two steps of PLISSIT: give Permission, and give Limited Information on normal aging and on illness -> Ask whether it distresses her. If needed and with her consent, do a gynecologic examination
+Is there something you can treat: an illness, vaginal atrophy, a drug effect or a partner factor?
+yes: Treat that first (incontinence, atrophy, sleep, depression, drugs), and give Specific Suggestions
+no: Check the DSM-5 criteria (about 6 months or more, with personal distress). Consider the Intensive Therapy of PLISSIT, sex therapy or pelvic physical therapy
 ```
 
 The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) updated female sexual diagnoses. It merged dyspareunia and vaginismus into genito-pelvic pain/penetration disorder. It also merged hypoactive sexual desire disorder (HSDD) and arousal disorder into female sexual interest/arousal disorder.
@@ -202,34 +206,42 @@ A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women w
 
 Acquired situational **orgasmic disorder** is most common and often accompanies low desire or relational strain. Treatment primarily focuses on masturbation instruction (sexual skills training), manually or with a vibrator. Respect limited prior experience in women aged ≥75. Provide vulvar and clitoral anatomy education, psychotherapy, and screening for comorbid arousal and sleep disorders.
 
-For moderate-to-severe GSM unrelieved by over-the-counter options, **low-dose local vaginal estrogens** are recommended. Give 4 µg or 10 µg estradiol vaginal inserts or tablets daily for 2 weeks, then twice weekly. Another option is a 7.5 µg/day estradiol vaginal ring (Estring, not systemic Femring) every 90 days. Conjugated equine estrogen (CEE) cream, 0.5–1 g 1–3 times weekly, is a moderate-dose option.
+For moderate-to-severe GSM unrelieved by over-the-counter options, **low-dose local vaginal estrogens** are recommended. Give 4 µg or 10 µg estradiol vaginal inserts or tablets daily for 2 weeks, then twice weekly. Another option is a 7.5 µg/day estradiol vaginal ring (Estring, not systemic Femring) every 90 days.
+
+Conjugated equine estrogen (CEE) cream, 0.5–1 g 1–3 times weekly, is a moderate-dose option.
 
 Routine progestogen is not indicated with low-dose vaginal estrogen. However, endometrial safety has not been studied in trials beyond 1 year, and any postmenopausal bleeding requires evaluation. In non-palliative breast cancer survivors, start with nonhormonal moisturizers and lubricants. If severe GSM persists, vaginal estrogen requires shared decision-making with the oncologist, especially during aromatase inhibitor therapy.
 
 ### Systemic and intravaginal GSM alternatives
 
-**Oral ospemifene** (60 mg orally daily with food) treats moderate-to-severe dyspareunia or dryness. It carries a boxed warning for endometrial cancer, stroke, and deep vein thrombosis (DVT). Avoid it in known, suspected, or prior breast cancer; contraindications include estrogen-dependent neoplasia, active or prior thromboembolism, and undiagnosed bleeding. Do not combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
+**Oral ospemifene** (60 mg orally daily with food) treats moderate-to-severe dyspareunia or dryness. It carries a boxed warning for endometrial cancer, stroke, and deep vein thrombosis (DVT).
+
+Avoid it in known, suspected, or prior breast cancer; contraindications include estrogen-dependent neoplasia, active or prior thromboembolism, and undiagnosed bleeding. Do not combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
 
 **Intravaginal prasterone** (vaginal DHEA, 6.5 mg daily at bedtime) has no boxed warning. It is contraindicated in undiagnosed abnormal genital bleeding. Prasterone metabolizes to estrogen and has not been studied in women with prior breast cancer.
 
 **Algorithm — stepwise management of GSM and genitopelvic pain (p. 513, p. 521–523)**
 
 ```flow
-Persistent vaginal dryness, dyspareunia, or postcoital bleeding: perform skilled gynecologic exam to identify underlying gynecologic pathology and educate on anatomy (pp. 513, 521–522) -> Initiate nonhormonal care: vaginal moisturizers, water- or silicone-based lubricants, pelvic physical therapy, or graded dilators (pp. 522–523)
-Moderate-to-severe dyspareunia or VVA persists despite nonhormonal therapy (p. 522, p. 523)?
-yes: Consider local vaginal estrogen, conjugated equine estrogen, intravaginal prasterone, or oral ospemifene when medically appropriate (p. 513, p. 523)
-no: Continue nonhormonal therapy and regular sexual or pelvic-floor activity to help preserve vulvovaginal elasticity (p. 513, p. 522)
+For lasting dryness, pain during sex or bleeding after it, do a skilled gynecologic examination to find a disease, and explain the anatomy -> Start without hormones: vaginal moisturizers, a water- or silicone-based lubricant, pelvic physical therapy or graded dilators
+Do moderate-to-severe pain or atrophy persist?
+yes: When it is medically right, consider vaginal estrogen, conjugated equine estrogen, vaginal prasterone or oral ospemifene
+no: Go on without hormones. Regular sexual or pelvic-floor activity helps to keep the tissue elastic
 ```
 
 ### Interest, arousal, and off-label therapies
 
 Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Per Hazzard [[p. 523](?chapter=35#p523)], neither **flibanserin** nor bremelanotide is approved for postmenopausal women.
 
-Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement; it is not indicated in patients aged ≥65 years. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors. A boxed warning covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
+Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement; it is not indicated in patients aged ≥65 years. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors.
+
+A boxed warning covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
 
 **Bremelanotide** is a melanocortin-4 receptor agonist restricted to premenopausal women. Inject 1.75 mg subcutaneously ≥45 minutes pre-sex, maximum once per 24 hours and ≤8 doses monthly. Stop at 8 weeks without benefit; it is contraindicated in uncontrolled hypertension or cardiovascular disease. Adverse effects include transient blood pressure elevation, nausea (~40%), and focal hyperpigmentation (~1%).
 
-Systematic reviews show no efficacy for systemic DHEA in interest/arousal disorder. **Transdermal testosterone** modestly improves postmenopausal HSDD (~1 additional satisfying event monthly), its only evidence-based female indication. Use physiologic premenopausal doses, avoid compounded, injectable, or pellet products, and never diagnose HSDD by blood testosterone levels. It remains off-label, lacks established geriatric safety, and carries rare irreversible virilization like deepened voice or facial hair.
+Systematic reviews show no efficacy for systemic DHEA in interest/arousal disorder. **Transdermal testosterone** modestly improves postmenopausal HSDD (~1 additional satisfying event monthly), its only evidence-based female indication.
+
+Use physiologic premenopausal doses, avoid compounded, injectable, or pellet products, and never diagnose HSDD by blood testosterone levels. It remains off-label, lacks established geriatric safety, and carries rare irreversible virilization like deepened voice or facial hair.
 
 ### Unproven agents and antidepressant-related dysfunction
 
@@ -276,7 +288,9 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 ### Sexual partnership, activity, problems, STIs, and violence
 
-- **Symptom prevalence and distress:** Approximately **40%** of women (including older women) report some sexual dissatisfaction, with nearly **15%** experiencing personal or interpersonal distress. In the English Longitudinal Study of Aging (ELSA; >6,200 adults aged 50–90), sexually active women reported difficulty with arousal (**32%**) and orgasm (**27%**), and unlike men were less likely to be concerned about sexual health as they aged. Postmenopausal urogenital problem rates cited include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
+- **Symptom prevalence and distress:** Approximately **40%** of women (including older women) report some sexual dissatisfaction, with nearly **15%** experiencing personal or interpersonal distress.
+- In the English Longitudinal Study of Aging (ELSA; >6,200 adults aged 50–90), sexually active women reported difficulty with arousal (**32%**) and orgasm (**27%**), and unlike men were less likely to be concerned about sexual health as they aged.
+- Postmenopausal urogenital problem rates cited include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
 - **Psychosocial predictors:** Among sexually active women aged 40–73, relationship satisfaction, emotional support, self-esteem, optimism, and life satisfaction each significantly predicted overall sexual functioning across arousal, contentment, orgasm, and pain (`P < 0.029`).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 286, 290–291</p>
@@ -336,7 +350,11 @@ Phosphodiesterase (PDE) inhibitors lack proven benefit or geriatric safety in wo
 
 בנוסף מצוינים יובש ודיספראוניה לאחר הפסקת הווסת, עם הפניה להתאמת חומרי סיכה (על בסיס מים) או טיפול הורמונלי בהתייעצות גינקולוגית.
 
-**חובת דיווח בחוק הישראלי על עבירות מין והתעללות בחסר ישע ובדיירי מוסדות (חוק העונשין, תשל"ז-1977, סעיף 368ד).** בעת בירור מיני או חשד לניצול מיני, תקיפה או הזנחה של מטופלת קשישה חסרת ישע—למשל עקב ירידה קוגניטיבית או תלות תפקודית—חלה על **רופא, אחות, עובד סוציאלי, פסיכולוג, איש מקצוע פרה-רפואי וכן מנהל או איש צוות במעון או במוסד** **חובת דיווח** (סעיפים **368ד(ב)** ו-**368ד(ד)**, ובכלל זה עבירות מין לפי סעיפים 345 עד 348 ו-351 המנויות בסעיף **368ד(ח)(3)**) **בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה** (אי-דיווח הוא עבירה שעונשה עד 6 חודשי מאסר). יש להסביר למטופלת מראש את גבולות הסודיות הרפואית ואת חובת הדיווח החוקית במסגרת שיחה פרטית ומכבדת.
+**חובת דיווח בחוק הישראלי על עבירות מין והתעללות בחסר ישע ובדיירי מוסדות (חוק העונשין, תשל"ז-1977, סעיף 368ד).**
+
+בעת בירור מיני או חשד לניצול מיני, תקיפה או הזנחה של מטופלת קשישה חסרת ישע—למשל עקב ירידה קוגניטיבית או תלות תפקודית—חלה על **רופא, אחות, עובד סוציאלי, פסיכולוג, איש מקצוע פרה-רפואי וכן מנהל או איש צוות במעון או במוסד** **חובת דיווח** (סעיפים **368ד(ב)** ו-**368ד(ד)**, ובכלל זה עבירות מין לפי סעיפים 345 עד 348 ו-351 המנויות בסעיף **368ד(ח)(3)**) **בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה** (אי-דיווח הוא עבירה שעונשה עד 6 חודשי מאסר).
+
+יש להסביר למטופלת מראש את גבולות הסודיות הרפואית ואת חובת הדיווח החוקית במסגרת שיחה פרטית ומכבדת.
 
 ## Test yourself
 
