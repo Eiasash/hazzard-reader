@@ -69,6 +69,7 @@ function tableRoute(url,key,value,state){
 }
 function openZoom(src){
    const record=tableRecords.get(src),isTable=!!record;
+   window.HazzardDebug?.study?.media(isTable?'table':'figure',src,tableHeadings.get(src)?.caption);
    const url=new URL(location.href);
    if(isTable&&reader.copy.contains(src))tableRoute(url,'printedTable',record.tableId,{hazzardZoom:1,printedZoom:null});
    printedZoomId=isTable?record.tableId:null;zoomEntry=null;
@@ -266,6 +267,7 @@ function tableBookmarkButton(record,he=false,list=readJSON(BOOKMARK_KEY,[])){
       catch{flash('The table bookmark could not be changed.');return;}
     }
     if(!writeJSON(BOOKMARK_KEY,next)){flash('The table bookmark could not be changed.');return;}
+    if(adding)window.HazzardDebug?.study?.mark('bookmark',null,button);
     paintTableBookmarks();refreshSavedPlaces();
   };
   return button;
@@ -620,6 +622,7 @@ function rememberTable(){
   HazzardScreenResume.set(tableResumeKey(url),visit);
 }
 function showTable(table){
+   window.HazzardDebug?.study?.media('table',table,tableHeadings.get(table)?.caption);
    const url=new URL(location.href),position=[...reader.copy.querySelectorAll('table')].indexOf(table);
    if(position>=0)tableRoute(url,'table',String(position),{tableVisit:null});
    tablePlace=captureViewerPlace(table);
