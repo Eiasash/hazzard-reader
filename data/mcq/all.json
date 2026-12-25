@@ -469621,7 +469621,7 @@
     "source": "harrison-rq",
     "sourceLine": "Harrison 22e review question · Harrison ch. 318, Nervous System Disorders in Critical Care",
     "ref": "Harrison 22e review question · Harrison ch. 318, Nervous System Disorders in Critical Care",
-    "explanation": "The answer is B. (Chap. 318) This patient has proximal muscle weakness developing after prolonged critical illness, neuromuscular blockade, and high-dose corticosteroid therapy—features most consistent with critical illness myopathy, specifically thick-filament (myosin loss) myopathy. This condition is characterized by severe proximal weakness with preserved reflexes and typically minimal sensory involvement. It is often recognized when patients fail to wean from mechanical ventilation despite resolution of their pulmonary disease. The pathophysiology involves direct muscle injury with selective loss of thick (myosin) filaments rather than persistent neuromuscular junction blockade. Although neuromuscular blocking agents may contribute, prolonged pharmacologic paralysis alone does not cause lasting weakness once discontinued. Guillain-Barré syndrome and chronic inflammatory demyelinating polyneuropathy (CIDP) usually present with reduced or absent reflexes and sensory abnormalities. Myasthenia gravis affects the neuromuscular junction and typically presents with fluctuating weakness, often involving ocular or bulbar muscles. Thick-filament myopathy generally improves over weeks to months, although prolonged ventilatory support and rehabilitation may be required.",
+    "explanation": "The answer is B. (Chap. 318) This patient has proximal muscle weakness developing after prolonged critical illness, neuromuscular blockade, and high-dose corticosteroid therapy—features most consistent with critical illness myopathy, specifically thick-filament (myosin loss) myopathy. This condition is characterized by severe proximal weakness with preserved reflexes and typically minimal sensory involvement. It is often recognized when patients fail to wean from mechanical ventilation despite resolution of their pulmonary disease. The pathophysiology involves direct muscle injury with selective loss of thick (myosin) filaments rather than persistent neuromuscular junction blockade. Although neuromuscular blocking agents may contribute, prolonged pharmacologic paralysis alone does not cause lasting weakness once discontinued. Guillain-Barré syndrome and chronic inflammatory demyelinating polyneuropathy (CIDP) usually present with reduced or absent reflexes and sensory abnormalities. Myasthenia gravis affects the neuromuscular junction and typically presents with fluctuating weakness, often involving ocular or bulbar muscles. Thick-filament myopathy generally improves over weeks to months, although prolonged ventilatory support and rehabilitation may be required.\n\nEditor's note, not Harrison's text: The printed explanation describes critical illness myopathy, which is not among the choices; the key is critical illness polyneuropathy. Polyneuropathy follows sepsis with multiple organ failure and causes diffuse weakness, reduced reflexes and distal sensory loss. Thick-filament myopathy follows glucocorticoids and neuromuscular blockers, is true muscle damage, and is usually recognized when a patient cannot be weaned although the lungs have recovered. Her intact reflexes fit myopathy. (Harrison 22e, Ch. 318, pp. 2351–2352)",
     "images": [],
     "topic": 64,
     "law": false,
@@ -469693,7 +469693,13 @@
         "i",
         11,
         "/i",
-        1254,
+        1256,
+        "/p",
+        "p",
+        "strong",
+        35,
+        "/strong",
+        531,
         "/p"
       ]
     }
@@ -833741,5 +833747,1431 @@
         "text": "\nTrap: Pulmonary vein isolation or stopping metoprolol is tempting in an anticoagulated patient with recurrent fatigue and palpitations, yet inferior sawtooth flutter waves define typical atrial flutter best treated definitively by cavotricuspid isthmus ablation.\n\nReference · Harrison 22e, ch. 257, pp. 1944–1946, Figure 257-1, Figure 257-4; Hazzard 8e, ch. 77, p. 1206."
       }
     ]
+  },
+  {
+    "id": "mcq-e5a112a89917c4be823228f0",
+    "sourceIndex": 45760,
+    "kind": "practice",
+    "q": "A 70-year-old man presents to the emergency department with severe chest pain, diaphoresis, and syncope. Blood pressure is 65/40 mm Hg, lungs are clear, and initial laboratory results are pending. His 12-lead electrocardiogram is shown. Which immediate action is most appropriate?",
+    "o": [
+      "Perform urgent bedside pericardiocentesis",
+      "Proceed to immediate invasive coronary angiography",
+      "Give isotonic saline and record right-sided leads",
+      "Administer systemic intravenous thrombolytic therapy"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Widespread ST-segment depression across multiple precordial and limb leads with marked ST-segment elevation in lead aVR in cardiogenic shock indicates severe diffuse subendocardial ischemia from suspected left main coronary insufficiency, requiring immediate invasive coronary angiography.**\n\n**A. Perform urgent bedside pericardiocentesis.** Urgent pericardiocentesis treats cardiac tamponade, which classically produces sinus tachycardia, low ventricular depolarization (QRS) voltage, and electrical alternans rather than severe diffuse ST depression with lead aVR elevation.\n**B. Proceed to immediate invasive coronary angiography.** Non-ST-elevation acute coronary syndrome presenting with hemodynamic instability or cardiogenic shock and severe diffuse subendocardial ischemia warrants an immediate invasive strategy with coronary angiography for revascularization of suspected left main or multivessel disease.\n**C. Give isotonic saline and record right-sided leads.** Volume expansion and right-sided leads treat right ventricular infarction complicating inferior ST-segment elevation myocardial infarction, whereas this tracing shows diffuse ST depression with reciprocal lead aVR elevation rather than inferior ST elevation.\n**D. Administer systemic intravenous thrombolytic therapy.** Systemic intravenous thrombolysis is reserved for confirmed ST-segment elevation myocardial infarction when primary percutaneous intervention is unavailable or for massive pulmonary embolism, and is contraindicated in non-ST-elevation acute coronary syndrome.\n\nTrap: Isotonic saline with right-sided leads or systemic thrombolysis is tempting in a hypotensive patient with chest pain and clear lungs, yet widespread ST depression with marked lead aVR elevation indicates severe global subendocardial ischemia requiring immediate coronary angiography.\n\nReference · Harrison 22e, ch. 285, pp. 2108, 2111, Figure 285-4; ch. 247, p. 1872.",
+    "ref": "Harrison 22e, ch. 285, pp. 2108, 2111, Figure 285-4; ch. 247, p. 1872",
+    "images": [
+      "data/mcq/images/3d1351a9582eb22c86ad.jpg"
+    ],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch285",
+    "chapterTitle": "Harrison 22e ch. 285 – Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 285, pp. 2108, 2111, Figure 285-4; ch. 247, p. 1872",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform urgent bedside pericardiocentesis.** Urgent pericardiocentesis treats cardiac tamponade, which classically produces sinus tachycardia, low ventricular depolarization (QRS) voltage, and electrical alternans rather than severe diffuse ST depression with lead aVR elevation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Proceed to immediate invasive coronary angiography.** Non-ST-elevation acute coronary syndrome presenting with hemodynamic instability or cardiogenic shock and severe diffuse subendocardial ischemia warrants an immediate invasive strategy with coronary angiography for revascularization of suspected left main or multivessel disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Give isotonic saline and record right-sided leads.** Volume expansion and right-sided leads treat right ventricular infarction complicating inferior ST-segment elevation myocardial infarction, whereas this tracing shows diffuse ST depression with reciprocal lead aVR elevation rather than inferior ST elevation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer systemic intravenous thrombolytic therapy.** Systemic intravenous thrombolysis is reserved for confirmed ST-segment elevation myocardial infarction when primary percutaneous intervention is unavailable or for massive pulmonary embolism, and is contraindicated in non-ST-elevation acute coronary syndrome."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Widespread ST-segment depression across multiple precordial and limb leads with marked ST-segment elevation in lead aVR in cardiogenic shock indicates severe diffuse subendocardial ischemia from suspected left main coronary insufficiency, requiring immediate invasive coronary angiography.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Isotonic saline with right-sided leads or systemic thrombolysis is tempting in a hypotensive patient with chest pain and clear lungs, yet widespread ST depression with marked lead aVR elevation indicates severe global subendocardial ischemia requiring immediate coronary angiography.\n\nReference · Harrison 22e, ch. 285, pp. 2108, 2111, Figure 285-4; ch. 247, p. 1872."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 008 · Ed Burns (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-008/"
+  },
+  {
+    "id": "mcq-0b01a3ca636cc7c36fc84de8",
+    "sourceIndex": 45761,
+    "kind": "practice",
+    "q": "A 76-year-old man is evaluated at a routine annual clinic visit. He is completely asymptomatic with a blood pressure of 128/76 mm Hg. His resting 12-lead electrocardiogram is shown. What is the most appropriate next step?",
+    "o": [
+      "Initiate oral apixaban for stroke prevention",
+      "Refer for permanent pacemaker implantation",
+      "Repeat the tracing after correcting limb electrodes",
+      "Order transthoracic echocardiography for structural disease"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**An upright ventricular depolarization (QRS) complex and P wave in lead aVR with inverted lead I and normal precordial R-wave progression indicates arm-electrode reversal, requiring a repeat tracing with corrected limb leads.**\n\n**A. Initiate oral apixaban for stroke prevention.** Oral anticoagulation prevents thromboembolism in atrial fibrillation or atrial flutter, whereas this tracing shows regular sinus rhythm whose limb-lead polarity is inverted solely by reversed arm electrodes.\n**B. Refer for permanent pacemaker implantation.** Permanent pacemaker implantation is reserved for symptomatic bradyarrhythmias or acquired high-grade atrioventricular block rather than a technical limb-lead reversal in normal sinus rhythm.\n**C. Repeat the tracing after correcting limb electrodes.** Reversal of the left and right arm electrodes produces an inverted lead I, swaps leads aVR and aVL so lead aVR becomes positive, and preserves normal precordial R-wave progression, so repeating the electrocardiogram with properly placed leads resolves the artifact.\n**D. Order transthoracic echocardiography for structural disease.** Transthoracic echocardiography evaluates structural heart disease or true dextrocardia (which shows progressive loss of precordial R-wave amplitude), whereas normal precordial R-wave progression here confirms technical arm-lead reversal.\n\nTrap: Ordering transthoracic echocardiography for structural heart disease or dextrocardia is tempting when lead I is inverted and lead aVR is upright, yet normal precordial R-wave progression confirms simple left-arm and right-arm electrode reversal.\n\nReference · Harrison 22e, ch. 247, p. 1870.",
+    "ref": "Harrison 22e, ch. 247, p. 1870",
+    "images": [
+      "data/mcq/images/dd10ea8f45dbb9257a81.jpg"
+    ],
+    "topic": 84,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch247",
+    "chapterTitle": "Harrison 22e ch. 247 – Electrocardiography",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 247, p. 1870",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Initiate oral apixaban for stroke prevention.** Oral anticoagulation prevents thromboembolism in atrial fibrillation or atrial flutter, whereas this tracing shows regular sinus rhythm whose limb-lead polarity is inverted solely by reversed arm electrodes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Refer for permanent pacemaker implantation.** Permanent pacemaker implantation is reserved for symptomatic bradyarrhythmias or acquired high-grade atrioventricular block rather than a technical limb-lead reversal in normal sinus rhythm."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Repeat the tracing after correcting limb electrodes.** Reversal of the left and right arm electrodes produces an inverted lead I, swaps leads aVR and aVL so lead aVR becomes positive, and preserves normal precordial R-wave progression, so repeating the electrocardiogram with properly placed leads resolves the artifact."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order transthoracic echocardiography for structural disease.** Transthoracic echocardiography evaluates structural heart disease or true dextrocardia (which shows progressive loss of precordial R-wave amplitude), whereas normal precordial R-wave progression here confirms technical arm-lead reversal."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**An upright ventricular depolarization (QRS) complex and P wave in lead aVR with inverted lead I and normal precordial R-wave progression indicates arm-electrode reversal, requiring a repeat tracing with corrected limb leads.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering transthoracic echocardiography for structural heart disease or dextrocardia is tempting when lead I is inverted and lead aVR is upright, yet normal precordial R-wave progression confirms simple left-arm and right-arm electrode reversal.\n\nReference · Harrison 22e, ch. 247, p. 1870."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 025 · Ed Burns and Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-025/"
+  },
+  {
+    "id": "mcq-9bd3df166e4e27cc82562be5",
+    "sourceIndex": 45762,
+    "kind": "practice",
+    "q": "A 74-year-old man is transported by ambulance with acute left scapular pain and nausea, arriving 20 minutes from a tertiary cardiac center. Blood pressure is 134/78 mm Hg and lungs are clear. His prehospital 12-lead electrocardiogram is shown. What is the most appropriate immediate decision?",
+    "o": [
+      "Activate the cardiac catheterization laboratory for primary percutaneous intervention",
+      "Withhold catheterization activation and start ibuprofen with colchicine",
+      "Withhold catheterization activation and order computed tomographic pulmonary angiography",
+      "Withhold catheterization activation and arrange outpatient exercise stress testing"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**ST-segment elevation in leads I and aVL with prominent reciprocal ST-segment depression in the inferior leads indicates acute high-lateral coronary occlusion, requiring immediate cardiac catheterization laboratory activation for primary percutaneous intervention.**\n\n**A. Activate the cardiac catheterization laboratory for primary percutaneous intervention.** Acute transmural lateral wall myocardial infarction presents with ST-segment elevation in leads I and aVL plus conspicuous reciprocal inferior ST depression and requires immediate catheterization laboratory activation for primary percutaneous coronary intervention.\n**B. Withhold catheterization activation and start ibuprofen with colchicine.** High-dose ibuprofen plus colchicine treats acute pericarditis, which produces diffuse concave ST elevation without regional reciprocal ST depression in the inferior leads.\n**C. Withhold catheterization activation and order computed tomographic pulmonary angiography.** Computed tomographic pulmonary angiography evaluates suspected acute pulmonary embolism, which typically shows sinus tachycardia, right-heart strain, and anterior T-wave inversions rather than localized high-lateral ST elevation with reciprocal inferior depression.\n**D. Withhold catheterization activation and arrange outpatient exercise stress testing.** Outpatient exercise stress testing is contraindicated in acute coronary occlusion and would dangerously delay emergency myocardial reperfusion.\n\nTrap: Withholding catheterization activation for pulmonary angiography or pericarditis therapy is tempting because the high-lateral ST elevation in leads I and aVL appears subtle beside atypical scapular pain, yet prominent reciprocal inferior ST depression confirms acute coronary occlusion needing emergency primary percutaneous intervention.\n\nReference · Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873.",
+    "ref": "Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873",
+    "images": [
+      "data/mcq/images/3199b817d10967449f60.png"
+    ],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Activate the cardiac catheterization laboratory for primary percutaneous intervention.** Acute transmural lateral wall myocardial infarction presents with ST-segment elevation in leads I and aVL plus conspicuous reciprocal inferior ST depression and requires immediate catheterization laboratory activation for primary percutaneous coronary intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Withhold catheterization activation and start ibuprofen with colchicine.** High-dose ibuprofen plus colchicine treats acute pericarditis, which produces diffuse concave ST elevation without regional reciprocal ST depression in the inferior leads."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Withhold catheterization activation and order computed tomographic pulmonary angiography.** Computed tomographic pulmonary angiography evaluates suspected acute pulmonary embolism, which typically shows sinus tachycardia, right-heart strain, and anterior T-wave inversions rather than localized high-lateral ST elevation with reciprocal inferior depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Withhold catheterization activation and arrange outpatient exercise stress testing.** Outpatient exercise stress testing is contraindicated in acute coronary occlusion and would dangerously delay emergency myocardial reperfusion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**ST-segment elevation in leads I and aVL with prominent reciprocal ST-segment depression in the inferior leads indicates acute high-lateral coronary occlusion, requiring immediate cardiac catheterization laboratory activation for primary percutaneous intervention.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Withholding catheterization activation for pulmonary angiography or pericarditis therapy is tempting because the high-lateral ST elevation in leads I and aVL appears subtle beside atypical scapular pain, yet prominent reciprocal inferior ST depression confirms acute coronary occlusion needing emergency primary percutaneous intervention.\n\nReference · Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873."
+      }
+    ],
+    "imageCredit": "LITFL · Activate or Wait 002 · Robert Buttner, Stephen W. Smith and Hana Hybasek Dzurikova (CC BY-NC-SA 4.0) · https://litfl.com/activate-or-wait-002/"
+  },
+  {
+    "id": "mcq-7815813d045f3e5ad7fd7634",
+    "sourceIndex": 45763,
+    "kind": "practice",
+    "q": "A 74-year-old male ex-smoker presents to the emergency department with worsening breathlessness. Blood pressure is 132/78 mm Hg, oxygen saturation is 92 percent on room air, and breath sounds are diminished over the right upper hemithorax. His chest radiograph is shown. What is the most appropriate next step?",
+    "o": [
+      "Insert an immediate right intercostal chest tube",
+      "Perform urgent right-sided diagnostic thoracentesis",
+      "Administer intravenous furosemide and topical nitrates",
+      "Obtain chest computed tomography before any drainage"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Right-sided hyperlucency with sparse parenchymal markings and thin lung tethers extending to the chest wall indicates giant emphysematous bullae rather than pneumothorax, so chest computed tomography is required before any pleural drainage.**\n\n**A. Insert an immediate right intercostal chest tube.** Inserting an intercostal chest tube treats true secondary spontaneous pneumothorax, whereas puncturing a giant emphysematous bulla risks parenchymal lung injury and a persistent bronchopleural fistula.\n**B. Perform urgent right-sided diagnostic thoracentesis.** Diagnostic thoracentesis drains fluid in a radiopaque pleural effusion rather than evaluating an air-filled hyperlucent upper hemithorax.\n**C. Administer intravenous furosemide and topical nitrates.** Intravenous furosemide and nitrates treat acute cardiogenic pulmonary edema with vascular congestion and interstitial infiltrates rather than focal bullous hyperlucency.\n**D. Obtain chest computed tomography before any drainage.** Chest computed tomography is the definitive test to establish emphysema pattern, distinguish giant bullae from pneumothorax, and safely guide intervention if any true pleural air is present.\n\nTrap: Inserting an immediate right intercostal chest tube is tempting in a breathless ex-smoker with right-sided hyperlucency and diminished breath sounds, yet parenchymal tethers crossing the lucency identify giant emphysematous bullae where chest computed tomography must precede any pleural procedure.\n\nReference · Harrison 22e, ch. 303, p. 2255; ch. 305, p. 2271.",
+    "ref": "Harrison 22e, ch. 303, p. 2255; ch. 305, p. 2271",
+    "images": [
+      "data/mcq/images/ea7d4aa4e3326edbfadd.jpg"
+    ],
+    "topic": 21,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch303",
+    "chapterTitle": "Harrison 22e ch. 303 – Chronic Obstructive Pulmonary Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 303, p. 2255; ch. 305, p. 2271",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Insert an immediate right intercostal chest tube.** Inserting an intercostal chest tube treats true secondary spontaneous pneumothorax, whereas puncturing a giant emphysematous bulla risks parenchymal lung injury and a persistent bronchopleural fistula."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform urgent right-sided diagnostic thoracentesis.** Diagnostic thoracentesis drains fluid in a radiopaque pleural effusion rather than evaluating an air-filled hyperlucent upper hemithorax."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Administer intravenous furosemide and topical nitrates.** Intravenous furosemide and nitrates treat acute cardiogenic pulmonary edema with vascular congestion and interstitial infiltrates rather than focal bullous hyperlucency."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Obtain chest computed tomography before any drainage.** Chest computed tomography is the definitive test to establish emphysema pattern, distinguish giant bullae from pneumothorax, and safely guide intervention if any true pleural air is present."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Right-sided hyperlucency with sparse parenchymal markings and thin lung tethers extending to the chest wall indicates giant emphysematous bullae rather than pneumothorax, so chest computed tomography is required before any pleural drainage.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Inserting an immediate right intercostal chest tube is tempting in a breathless ex-smoker with right-sided hyperlucency and diminished breath sounds, yet parenchymal tethers crossing the lucency identify giant emphysematous bullae where chest computed tomography must precede any pleural procedure.\n\nReference · Harrison 22e, ch. 303, p. 2255; ch. 305, p. 2271."
+      }
+    ],
+    "imageCredit": "LITFL · CXR Case 006 · Fraser Brims (CC BY-NC-SA 4.0) · https://litfl.com/cxr-case-006/"
+  },
+  {
+    "id": "mcq-d7d2f57227fb2aeeb63f9616",
+    "sourceIndex": 45764,
+    "kind": "practice",
+    "q": "A 56-year-old man with recently diagnosed lung cancer undergoing oncology treatment presents with progressive dyspnea and dry cough. He is afebrile with an oxygen saturation of 92 percent on room air. His chest radiograph is shown. Which intervention is most appropriate?",
+    "o": [
+      "Perform urgent right thoracentesis for malignant effusion",
+      "Insert a right chest tube for spontaneous pneumothorax",
+      "Initiate systemic glucocorticoid therapy for radiation pneumonitis",
+      "Administer intravenous furosemide for acute pulmonary edema"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**Right-sided consolidation with a sharply demarcated straight lateral border conforming to a thoracic radiation portal indicates acute radiation pneumonitis, which is treated with systemic glucocorticoid therapy.**\n\n**A. Perform urgent right thoracentesis for malignant effusion.** Right thoracentesis treats a dependent pleural effusion blunting the costophrenic angle rather than upper-to-mid-zone parenchymal consolidation bounded by a sharp linear border.\n**B. Insert a right chest tube for spontaneous pneumothorax.** Chest tube insertion treats pleural air accumulation with peripheral lucency and a visible visceral pleural line rather than dense medial parenchymal consolidation.\n**C. Initiate systemic glucocorticoid therapy for radiation pneumonitis.** Acute radiation pneumonitis is a frequent complication of thoracic radiotherapy that produces consolidation conforming to the irradiated field and requires systemic glucocorticoid therapy tapered slowly to avoid rebound.\n**D. Administer intravenous furosemide for acute pulmonary edema.** Intravenous furosemide treats cardiogenic pulmonary edema with symmetric bilateral perihilar congestion and cardiomegaly rather than sharply marginated unilateral consolidation.\n\nTrap: Urgent thoracentesis or furosemide is tempting in a breathless patient with lung cancer, yet the sharply demarcated linear lateral margin crossing anatomic fissures identifies acute radiation pneumonitis requiring systemic glucocorticoids.\n\nReference · Harrison 22e, ch. 80, p. 596.",
+    "ref": "Harrison 22e, ch. 80, p. 596",
+    "images": [
+      "data/mcq/images/54d660ee39fdda57e63a.jpg"
+    ],
+    "topic": 26,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch80",
+    "chapterTitle": "Harrison 22e ch. 80 – Oncologic Emergencies",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 80, p. 596",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform urgent right thoracentesis for malignant effusion.** Right thoracentesis treats a dependent pleural effusion blunting the costophrenic angle rather than upper-to-mid-zone parenchymal consolidation bounded by a sharp linear border."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Insert a right chest tube for spontaneous pneumothorax.** Chest tube insertion treats pleural air accumulation with peripheral lucency and a visible visceral pleural line rather than dense medial parenchymal consolidation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Initiate systemic glucocorticoid therapy for radiation pneumonitis.** Acute radiation pneumonitis is a frequent complication of thoracic radiotherapy that produces consolidation conforming to the irradiated field and requires systemic glucocorticoid therapy tapered slowly to avoid rebound."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer intravenous furosemide for acute pulmonary edema.** Intravenous furosemide treats cardiogenic pulmonary edema with symmetric bilateral perihilar congestion and cardiomegaly rather than sharply marginated unilateral consolidation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Right-sided consolidation with a sharply demarcated straight lateral border conforming to a thoracic radiation portal indicates acute radiation pneumonitis, which is treated with systemic glucocorticoid therapy.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Urgent thoracentesis or furosemide is tempting in a breathless patient with lung cancer, yet the sharply demarcated linear lateral margin crossing anatomic fissures identifies acute radiation pneumonitis requiring systemic glucocorticoids.\n\nReference · Harrison 22e, ch. 80, p. 596."
+      }
+    ],
+    "imageCredit": "LITFL · CXR Case 025 · Fraser Brims (CC BY-NC-SA 4.0) · https://litfl.com/cxr-case-025/"
+  },
+  {
+    "id": "mcq-b837db685384f0c99fab1608",
+    "sourceIndex": 45765,
+    "kind": "practice",
+    "q": "A 72-year-old woman presents with worsening cough and dyspnea over several days. Blood pressure is 128/76 mm Hg and initial laboratory results are pending. Her chest radiograph is shown. Which finding is most evident on this radiograph?",
+    "o": [
+      "Large retrocardiac hiatal hernia",
+      "Large right-sided pneumothorax",
+      "Massive left-sided pleural effusion",
+      "Cavitary upper-lobe lung abscess"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**A prominent retrocardiac gas collection containing a horizontal air-fluid level alongside diffuse interstitial pulmonary fibrosis identifies a large hiatal hernia, which predisposes to gastric aspiration.**\n\n**A. Large retrocardiac hiatal hernia.** A large hiatal hernia represents herniation of the stomach through the diaphragmatic esophageal hiatus into the posterior mediastinum, appearing as a retrocardiac air-fluid level that increases risk for aspiration.\n**B. Large right-sided pneumothorax.** A right-sided pneumothorax produces a peripheral hyperlucent pleural space devoid of lung markings rather than a central retrocardiac air-fluid level.\n**C. Massive left-sided pleural effusion.** A massive left-sided pleural effusion causes homogeneous dependent hemithorax opacification obscuring the costophrenic sulcus rather than a midline retrocardiac air-fluid collection.\n**D. Cavitary upper-lobe lung abscess.** A cavitary upper-lobe lung abscess typically appears as a thick-walled parenchymal cavity in the upper lung zones rather than a large smooth retrocardiac air-fluid level behind the heart.\n\nTrap: Cavitary lung abscess is tempting whenever an air-fluid level appears on a chest radiograph, yet its retrocardiac mediastinal position behind the cardiac silhouette identifies a large hiatal hernia rather than parenchymal suppuration.\n\nReference · Harrison 22e, ch. 334, p. 2505; ch. 131, p. 1029.",
+    "ref": "Harrison 22e, ch. 334, p. 2505; ch. 131, p. 1029",
+    "images": [
+      "data/mcq/images/d5446107699b2259d8ef.jpg"
+    ],
+    "topic": 61,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch334",
+    "chapterTitle": "Harrison 22e ch. 334 – Diseases of the Esophagus",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 334, p. 2505; ch. 131, p. 1029",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Large retrocardiac hiatal hernia.** A large hiatal hernia represents herniation of the stomach through the diaphragmatic esophageal hiatus into the posterior mediastinum, appearing as a retrocardiac air-fluid level that increases risk for aspiration."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Large right-sided pneumothorax.** A right-sided pneumothorax produces a peripheral hyperlucent pleural space devoid of lung markings rather than a central retrocardiac air-fluid level."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Massive left-sided pleural effusion.** A massive left-sided pleural effusion causes homogeneous dependent hemithorax opacification obscuring the costophrenic sulcus rather than a midline retrocardiac air-fluid collection."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Cavitary upper-lobe lung abscess.** A cavitary upper-lobe lung abscess typically appears as a thick-walled parenchymal cavity in the upper lung zones rather than a large smooth retrocardiac air-fluid level behind the heart."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A prominent retrocardiac gas collection containing a horizontal air-fluid level alongside diffuse interstitial pulmonary fibrosis identifies a large hiatal hernia, which predisposes to gastric aspiration.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Cavitary lung abscess is tempting whenever an air-fluid level appears on a chest radiograph, yet its retrocardiac mediastinal position behind the cardiac silhouette identifies a large hiatal hernia rather than parenchymal suppuration.\n\nReference · Harrison 22e, ch. 334, p. 2505; ch. 131, p. 1029."
+      }
+    ],
+    "imageCredit": "LITFL · CXR Case 026 · Fraser Brims (CC BY-NC-SA 4.0) · https://litfl.com/cxr-case-026/"
+  },
+  {
+    "id": "mcq-c096755752b0208cd420960d",
+    "sourceIndex": 45766,
+    "kind": "practice",
+    "q": "A 78-year-old man presents to clinic with mild chest discomfort, exertional dyspnea, and bilateral pulmonary crackles on auscultation. Blood pressure is 134/78 mm Hg and he is afebrile. His chest radiograph is shown. What is the most appropriate next step?",
+    "o": [
+      "Administer intravenous furosemide for pulmonary edema",
+      "Perform bilateral diagnostic pleural thoracentesis",
+      "Insert a right intercostal chest tube",
+      "Order high-resolution chest computed tomography"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Diffuse bilateral reticulonodular interstitial shadowing with a normal cardiac silhouette and clear pleural spaces indicates interstitial pulmonary fibrosis rather than pulmonary edema, making high-resolution chest computed tomography the standard next diagnostic test.**\n\n**A. Administer intravenous furosemide for pulmonary edema.** Intravenous furosemide treats cardiogenic pulmonary edema, which typically accompanies cardiomegaly, vascular redistribution, and pleural effusions rather than a normal heart size with dry reticulonodular fibrosis.\n**B. Perform bilateral diagnostic pleural thoracentesis.** Bilateral diagnostic thoracentesis requires confirmed pleural fluid collections, whereas the costophrenic angles and pleural spaces remain clear on this radiograph.\n**C. Insert a right intercostal chest tube.** Right intercostal chest tube insertion treats pneumothorax or drained pleural fluid rather than chronic bilateral parenchymal interstitial lung disease.\n**D. Order high-resolution chest computed tomography.** High-resolution chest computed tomography is the standard of care in the initial evaluation of suspected interstitial lung disease because plain radiographs rarely establish a specific subtype.\n\nTrap: Administering intravenous furosemide is tempting when an older man presents with dyspnea and bilateral chest crackles, yet a normal cardiac silhouette, clear pleural spaces, and diffuse reticulonodular shadowing point to interstitial lung disease requiring high-resolution chest computed tomography.\n\nReference · Harrison 22e, ch. 304, pp. 2260, 2262.",
+    "ref": "Harrison 22e, ch. 304, pp. 2260, 2262",
+    "images": [
+      "data/mcq/images/a55d57c6de45b3908614.jpg"
+    ],
+    "topic": 86,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch304",
+    "chapterTitle": "Harrison 22e ch. 304 – Interstitial Lung Disease",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 304, pp. 2260, 2262",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer intravenous furosemide for pulmonary edema.** Intravenous furosemide treats cardiogenic pulmonary edema, which typically accompanies cardiomegaly, vascular redistribution, and pleural effusions rather than a normal heart size with dry reticulonodular fibrosis."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Perform bilateral diagnostic pleural thoracentesis.** Bilateral diagnostic thoracentesis requires confirmed pleural fluid collections, whereas the costophrenic angles and pleural spaces remain clear on this radiograph."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Insert a right intercostal chest tube.** Right intercostal chest tube insertion treats pneumothorax or drained pleural fluid rather than chronic bilateral parenchymal interstitial lung disease."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Order high-resolution chest computed tomography.** High-resolution chest computed tomography is the standard of care in the initial evaluation of suspected interstitial lung disease because plain radiographs rarely establish a specific subtype."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Diffuse bilateral reticulonodular interstitial shadowing with a normal cardiac silhouette and clear pleural spaces indicates interstitial pulmonary fibrosis rather than pulmonary edema, making high-resolution chest computed tomography the standard next diagnostic test.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Administering intravenous furosemide is tempting when an older man presents with dyspnea and bilateral chest crackles, yet a normal cardiac silhouette, clear pleural spaces, and diffuse reticulonodular shadowing point to interstitial lung disease requiring high-resolution chest computed tomography.\n\nReference · Harrison 22e, ch. 304, pp. 2260, 2262."
+      }
+    ],
+    "imageCredit": "LITFL · CXR Case 028 · Fraser Brims (CC BY-NC-SA 4.0) · https://litfl.com/cxr-case-028/"
+  },
+  {
+    "id": "mcq-3706a2519f9afb15ff06a202",
+    "sourceIndex": 45767,
+    "kind": "practice",
+    "q": "A 28-year-old woman presents to the clinic with two weeks of malaise, mild exertional dyspnea, and new lower-extremity skin lesions. Blood pressure is 118/72 mm Hg and laboratory results are pending. Her chest radiograph and lower-limb photograph are shown. What is the most likely diagnosis?",
+    "o": [
+      "Disseminated tuberculosis with erythema induratum",
+      "Acute sarcoidosis with bilateral hilar adenopathy",
+      "Infective endocarditis with peripheral embolic lesions",
+      "Systemic vasculitis with cavitary pulmonary nodules"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Symmetric bilateral hilar lymphadenopathy on the chest radiograph paired with tender erythematous pretibial nodules (erythema nodosum) defines acute sarcoidosis (Löfgren syndrome), which carries an excellent prognosis for spontaneous remission.**\n\n**A. Disseminated tuberculosis with erythema induratum.** Disseminated tuberculosis typically produces diffuse miliary parenchymal nodules or upper-lobe infiltrates and chronic posterior-calf ulcerative nodules rather than isolated symmetric bilateral hilar enlargement with anterior pretibial erythema nodosum.\n**B. Acute sarcoidosis with bilateral hilar adenopathy.** Acute-onset sarcoidosis presenting as Löfgren syndrome combines bilateral hilar lymphadenopathy with erythema nodosum (raised tender erythematous anterior leg nodules), with spontaneous remission in up to 80 percent of patients.\n**C. Infective endocarditis with peripheral embolic lesions.** Infective endocarditis with septic pulmonary emboli causes multifocal peripheral parenchymal consolidations or thin-walled cavities and acral embolic lesions rather than symmetric bilateral hilar adenopathy.\n**D. Systemic vasculitis with cavitary pulmonary nodules.** Systemic vasculitis with pulmonary involvement typically produces cavitary or nodular parenchymal lung lesions and palpable purpura rather than isolated symmetric bilateral hilar lymphadenopathy with pretibial erythema nodosum.\n\nTrap: Disseminated tuberculosis is tempting because it can trigger skin nodules alongside chest abnormalities, yet symmetric bilateral hilar lymphadenopathy with clear lung fields paired with pretibial erythema nodosum is classic for acute sarcoidosis (Löfgren syndrome).\n\nReference · Harrison 22e, ch. 379, pp. 2923, 2927–2928.",
+    "ref": "Harrison 22e, ch. 379, pp. 2923, 2927–2928",
+    "images": [
+      "data/mcq/images/98743d977848696f083a.jpg",
+      "data/mcq/images/af6a0d71921519ca6992.jpg"
+    ],
+    "topic": 54,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch379",
+    "chapterTitle": "Harrison 22e ch. 379 – Sarcoidosis",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 379, pp. 2923, 2927–2928",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T00:20:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Disseminated tuberculosis with erythema induratum.** Disseminated tuberculosis typically produces diffuse miliary parenchymal nodules or upper-lobe infiltrates and chronic posterior-calf ulcerative nodules rather than isolated symmetric bilateral hilar enlargement with anterior pretibial erythema nodosum."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute sarcoidosis with bilateral hilar adenopathy.** Acute-onset sarcoidosis presenting as Löfgren syndrome combines bilateral hilar lymphadenopathy with erythema nodosum (raised tender erythematous anterior leg nodules), with spontaneous remission in up to 80 percent of patients."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Infective endocarditis with peripheral embolic lesions.** Infective endocarditis with septic pulmonary emboli causes multifocal peripheral parenchymal consolidations or thin-walled cavities and acral embolic lesions rather than symmetric bilateral hilar adenopathy."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Systemic vasculitis with cavitary pulmonary nodules.** Systemic vasculitis with pulmonary involvement typically produces cavitary or nodular parenchymal lung lesions and palpable purpura rather than isolated symmetric bilateral hilar lymphadenopathy with pretibial erythema nodosum."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Symmetric bilateral hilar lymphadenopathy on the chest radiograph paired with tender erythematous pretibial nodules (erythema nodosum) defines acute sarcoidosis (Löfgren syndrome), which carries an excellent prognosis for spontaneous remission.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Disseminated tuberculosis is tempting because it can trigger skin nodules alongside chest abnormalities, yet symmetric bilateral hilar lymphadenopathy with clear lung fields paired with pretibial erythema nodosum is classic for acute sarcoidosis (Löfgren syndrome).\n\nReference · Harrison 22e, ch. 379, pp. 2923, 2927–2928."
+      }
+    ],
+    "imageCredit": "LITFL · CXR Case 030 · Fraser Brims (CC BY-NC-SA 4.0) · https://litfl.com/cxr-case-030/"
+  },
+  {
+    "id": "mcq-2ad22a27c087d17795d28caf",
+    "sourceIndex": 45768,
+    "kind": "practice",
+    "q": "A 72-year-old man with hypertension and type 2 diabetes presents to the emergency department with three hours of acute chest pain and dyspnea. Blood pressure is 138/84 mm Hg, lungs are clear, and initial laboratory results are pending. His 12-lead electrocardiogram is shown. What is the most appropriate immediate decision?",
+    "o": [
+      "Activate the cardiac catheterization laboratory for primary percutaneous intervention",
+      "Order computed tomographic pulmonary angiography for pulmonary embolism",
+      "Start high-dose oral ibuprofen combined with oral colchicine",
+      "Give isotonic saline and record right-sided precordial leads"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Anterior precordial QS complexes with tall broad hyperacute T waves and ST-segment elevation reaching lead V5 despite intraventricular conduction delay indicate acute anterior coronary occlusion, requiring immediate catheterization laboratory activation for primary percutaneous intervention.**\n\n**A. Activate the cardiac catheterization laboratory for primary percutaneous intervention.** Acute transmural anterior ischemia produces hyperacute T waves and ST-segment elevation over the affected wall even when intraventricular conduction delay is present, mandating immediate catheterization laboratory activation for emergency primary percutaneous coronary intervention.\n**B. Order computed tomographic pulmonary angiography for pulmonary embolism.** Computed tomographic pulmonary angiography evaluates suspected acute pulmonary embolism, which classically produces sinus tachycardia and right-heart strain rather than anterior QS complexes with hyperacute T waves and ST elevation out to lead V5.\n**C. Start high-dose oral ibuprofen combined with oral colchicine.** High-dose ibuprofen combined with colchicine treats acute pericarditis, which produces diffuse concave ST elevation without focal anterior QS complexes and hyperacute regional T waves.\n**D. Give isotonic saline and record right-sided precordial leads.** Volume expansion and right-sided precordial leads treat right ventricular infarction complicating inferior myocardial infarction with hypotension, whereas this tracing shows acute anterior occlusion with normal blood pressure.\n\nTrap: Ordering computed tomographic pulmonary angiography or starting pericarditis therapy is tempting when widened ventricular depolarization (QRS) complexes obscure classic infarction patterns, yet tall broad hyperacute anterior T waves with ST elevation reaching lead V5 confirm acute anterior occlusion requiring primary percutaneous intervention.\n\nReference · Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873; ch. 281, p. 2080; ch. 290, p. 2161.",
+    "ref": "Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873; ch. 281, p. 2080; ch. 290, p. 2161",
+    "images": [
+      "data/mcq/images/2409f31844add5547930.jpg"
+    ],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873; ch. 281, p. 2080; ch. 290, p. 2161",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:08:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Activate the cardiac catheterization laboratory for primary percutaneous intervention.** Acute transmural anterior ischemia produces hyperacute T waves and ST-segment elevation over the affected wall even when intraventricular conduction delay is present, mandating immediate catheterization laboratory activation for emergency primary percutaneous coronary intervention."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Order computed tomographic pulmonary angiography for pulmonary embolism.** Computed tomographic pulmonary angiography evaluates suspected acute pulmonary embolism, which classically produces sinus tachycardia and right-heart strain rather than anterior QS complexes with hyperacute T waves and ST elevation out to lead V5."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Start high-dose oral ibuprofen combined with oral colchicine.** High-dose ibuprofen combined with colchicine treats acute pericarditis, which produces diffuse concave ST elevation without focal anterior QS complexes and hyperacute regional T waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Give isotonic saline and record right-sided precordial leads.** Volume expansion and right-sided precordial leads treat right ventricular infarction complicating inferior myocardial infarction with hypotension, whereas this tracing shows acute anterior occlusion with normal blood pressure."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Anterior precordial QS complexes with tall broad hyperacute T waves and ST-segment elevation reaching lead V5 despite intraventricular conduction delay indicate acute anterior coronary occlusion, requiring immediate catheterization laboratory activation for primary percutaneous intervention.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Ordering computed tomographic pulmonary angiography or starting pericarditis therapy is tempting when widened ventricular depolarization (QRS) complexes obscure classic infarction patterns, yet tall broad hyperacute anterior T waves with ST elevation reaching lead V5 confirm acute anterior occlusion requiring primary percutaneous intervention.\n\nReference · Harrison 22e, ch. 286, pp. 2118–2119; ch. 247, pp. 1872–1873; ch. 281, p. 2080; ch. 290, p. 2161."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 122 · Robert Buttner and Emre Aslanger (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-122/"
+  },
+  {
+    "id": "mcq-886d5fc426e3ee2ff26b15c4",
+    "sourceIndex": 45769,
+    "kind": "practice",
+    "q": "A 68-year-old man with hypertension presents to the emergency department after several brief episodes of chest discomfort over the past week. He is currently pain-free with a blood pressure of 134/64 mm Hg, clear lungs, and initial troponin pending. His resting 12-lead electrocardiogram is shown. What is the best next step?",
+    "o": [
+      "Perform an exercise electrocardiogram before discharge",
+      "Admit for urgent invasive coronary angiography",
+      "Order computed tomographic pulmonary angiography",
+      "Start high-dose ibuprofen with oral colchicine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Deep biphasic T-wave inversions across the anterior precordial leads in a pain-free patient after episodic angina represent the Wellens pattern of critical proximal left anterior descending artery stenosis, requiring urgent invasive coronary angiography.**\n\n**A. Perform an exercise electrocardiogram before discharge.** Exercise stress testing is contraindicated when deep anterior precordial T-wave inversions point to critical proximal left anterior descending artery stenosis because provocation can precipitate extensive anterior myocardial infarction.\n**B. Admit for urgent invasive coronary angiography.** Deep biphasic anterior precordial T-wave inversions with preserved R-wave progression in a pain-free state after episodic chest discomfort signify high-grade left anterior descending coronary artery stenosis requiring admission and urgent coronary angiography.\n**C. Order computed tomographic pulmonary angiography.** Computed tomographic pulmonary angiography evaluates suspected acute pulmonary embolism, which typically presents with dyspnea, tachycardia, and right-heart strain rather than isolated episodic chest discomfort with symmetric anterior T-wave inversions.\n**D. Start high-dose ibuprofen with oral colchicine.** High-dose ibuprofen with colchicine treats acute pericarditis, which typically presents with pleuritic positional chest pain and diffuse ST-segment elevation rather than isolated deep symmetric anterior T-wave inversions.\n\nTrap: Performing an exercise electrocardiogram before discharge is tempting because the patient is now pain-free without ST-segment elevation, yet deep biphasic anterior precordial T-wave inversions warn of high-grade left anterior descending stenosis where stress testing risks massive infarction.\n\nReference · Harrison 22e, ch. 247, p. 1873; ch. 285, pp. 2108, 2111; ch. 281, p. 2080; ch. 290, p. 2161.",
+    "ref": "Harrison 22e, ch. 247, p. 1873; ch. 285, pp. 2108, 2111; ch. 281, p. 2080; ch. 290, p. 2161",
+    "images": [
+      "data/mcq/images/6929a8401e1f362c8f96.png"
+    ],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch285",
+    "chapterTitle": "Harrison 22e ch. 285 – Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 247, p. 1873; ch. 285, pp. 2108, 2111; ch. 281, p. 2080; ch. 290, p. 2161",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:08:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform an exercise electrocardiogram before discharge.** Exercise stress testing is contraindicated when deep anterior precordial T-wave inversions point to critical proximal left anterior descending artery stenosis because provocation can precipitate extensive anterior myocardial infarction."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Admit for urgent invasive coronary angiography.** Deep biphasic anterior precordial T-wave inversions with preserved R-wave progression in a pain-free state after episodic chest discomfort signify high-grade left anterior descending coronary artery stenosis requiring admission and urgent coronary angiography."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Order computed tomographic pulmonary angiography.** Computed tomographic pulmonary angiography evaluates suspected acute pulmonary embolism, which typically presents with dyspnea, tachycardia, and right-heart strain rather than isolated episodic chest discomfort with symmetric anterior T-wave inversions."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Start high-dose ibuprofen with oral colchicine.** High-dose ibuprofen with colchicine treats acute pericarditis, which typically presents with pleuritic positional chest pain and diffuse ST-segment elevation rather than isolated deep symmetric anterior T-wave inversions."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Deep biphasic T-wave inversions across the anterior precordial leads in a pain-free patient after episodic angina represent the Wellens pattern of critical proximal left anterior descending artery stenosis, requiring urgent invasive coronary angiography.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Performing an exercise electrocardiogram before discharge is tempting because the patient is now pain-free without ST-segment elevation, yet deep biphasic anterior precordial T-wave inversions warn of high-grade left anterior descending stenosis where stress testing risks massive infarction.\n\nReference · Harrison 22e, ch. 247, p. 1873; ch. 285, pp. 2108, 2111; ch. 281, p. 2080; ch. 290, p. 2161."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 132 · Robert Buttner and Emre Aslanger (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-132/"
+  },
+  {
+    "id": "mcq-4dcbf7e958ffcce56d9ed8a6",
+    "sourceIndex": 45770,
+    "kind": "practice",
+    "q": "A 70-year-old man presents to the emergency department with two hours of acute chest pain and dyspnea. Blood pressure is 132/78 mm Hg, lungs are clear, and initial laboratory results are pending. His 12-lead electrocardiogram is shown. Which diagnosis best explains this tracing?",
+    "o": [
+      "Acute pericarditis with diffuse repolarization changes",
+      "Acute pulmonary embolism with right-heart strain",
+      "Acute anterior ST-segment elevation myocardial infarction",
+      "Acute posterior wall myocardial infarction"
+    ],
+    "c": 3,
+    "accepted": [
+      3
+    ],
+    "t": "Harrison",
+    "explanation": "**Horizontal ST-segment depression across the right-to-mid precordial leads with prominent anterior R waves during ongoing chest pain indicates acute posterior wall myocardial infarction, which requires posterior chest leads and urgent coronary reperfusion.**\n\n**A. Acute pericarditis with diffuse repolarization changes.** Acute pericarditis typically produces diffuse concave ST-segment elevation across most limb and precordial leads with PR-segment depression rather than localized horizontal right-precordial ST depression.\n**B. Acute pulmonary embolism with right-heart strain.** Acute pulmonary embolism classically presents with sinus tachycardia and anterior T-wave inversions from right ventricular strain rather than normal heart rate with horizontal precordial ST depression and prominent R waves.\n**C. Acute anterior ST-segment elevation myocardial infarction.** Acute anterior ST-segment elevation myocardial infarction produces convex ST-segment elevation directly in the anterior precordial leads rather than horizontal ST-segment depression with tall anterior R waves.\n**D. Acute posterior wall myocardial infarction.** Posterior wall myocardial infarction manifests indirectly on the standard 12-lead tracing as reciprocal horizontal ST-segment depression and increased R-wave amplitude in the right precordial leads, warranting posterior leads and urgent coronary reperfusion.\n\nTrap: Diagnosing acute pulmonary embolism with right-heart strain is tempting when dyspnea accompanies right-precordial repolarization changes, yet horizontal ST-segment depression with prominent anterior R waves and normal heart rate indicates acute posterior wall myocardial infarction.\n\nReference · Harrison 22e, ch. 247, pp. 1872–1873; ch. 286, pp. 2118–2119; ch. 281, p. 2079; ch. 290, p. 2160.",
+    "ref": "Harrison 22e, ch. 247, pp. 1872–1873; ch. 286, pp. 2118–2119; ch. 281, p. 2079; ch. 290, p. 2160",
+    "images": [
+      "data/mcq/images/acc58961bf6844f921f7.jpg"
+    ],
+    "topic": 17,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch286",
+    "chapterTitle": "Harrison 22e ch. 286 – ST-Segment Elevation Myocardial Infarction",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 247, pp. 1872–1873; ch. 286, pp. 2118–2119; ch. 281, p. 2079; ch. 290, p. 2160",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:08:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Acute pericarditis with diffuse repolarization changes.** Acute pericarditis typically produces diffuse concave ST-segment elevation across most limb and precordial leads with PR-segment depression rather than localized horizontal right-precordial ST depression."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Acute pulmonary embolism with right-heart strain.** Acute pulmonary embolism classically presents with sinus tachycardia and anterior T-wave inversions from right ventricular strain rather than normal heart rate with horizontal precordial ST depression and prominent R waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Acute anterior ST-segment elevation myocardial infarction.** Acute anterior ST-segment elevation myocardial infarction produces convex ST-segment elevation directly in the anterior precordial leads rather than horizontal ST-segment depression with tall anterior R waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Acute posterior wall myocardial infarction.** Posterior wall myocardial infarction manifests indirectly on the standard 12-lead tracing as reciprocal horizontal ST-segment depression and increased R-wave amplitude in the right precordial leads, warranting posterior leads and urgent coronary reperfusion."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Horizontal ST-segment depression across the right-to-mid precordial leads with prominent anterior R waves during ongoing chest pain indicates acute posterior wall myocardial infarction, which requires posterior chest leads and urgent coronary reperfusion.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Diagnosing acute pulmonary embolism with right-heart strain is tempting when dyspnea accompanies right-precordial repolarization changes, yet horizontal ST-segment depression with prominent anterior R waves and normal heart rate indicates acute posterior wall myocardial infarction.\n\nReference · Harrison 22e, ch. 247, pp. 1872–1873; ch. 286, pp. 2118–2119; ch. 281, p. 2079; ch. 290, p. 2160."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 103 · John Larkin (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-103/"
+  },
+  {
+    "id": "mcq-ddb202fd1687faf8598be3f6",
+    "sourceIndex": 45771,
+    "kind": "practice",
+    "q": "A 66-year-old woman is brought to the emergency department by ambulance with sudden palpitations and dizziness. She is alert with a blood pressure of 104/66 mm Hg and clear lung fields. Her 12-lead electrocardiogram is shown. Which immediate intravenous medication is most appropriate?",
+    "o": [
+      "Administer intravenous adenosine",
+      "Administer intravenous diltiazem",
+      "Administer intravenous procainamide",
+      "Administer intravenous magnesium sulfate"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A very rapid irregularly irregular wide-complex tachycardia with beat-to-beat morphology variation indicates preexcited atrial fibrillation conducting over an accessory pathway, requiring intravenous procainamide or electrical cardioversion while avoiding atrioventricular nodal blockers.**\n\n**A. Administer intravenous adenosine.** Intravenous adenosine transiently blocks the atrioventricular node to terminate regular narrow-complex supraventricular tachycardia, and risks hemodynamic collapse or ventricular fibrillation in preexcited atrial fibrillation.\n**B. Administer intravenous diltiazem.** Intravenous diltiazem slows conduction through the atrioventricular node in ordinary atrial fibrillation, which in preexcited atrial fibrillation shifts impulses toward the accessory pathway and can precipitate ventricular fibrillation.\n**C. Administer intravenous procainamide.** Very irregular rapid wide-complex tachycardia with varying ventricular depolarization (QRS) widths represents preexcited atrial fibrillation over an accessory pathway and should be managed with intravenous procainamide, ibutilide, or electrical cardioversion.\n**D. Administer intravenous magnesium sulfate.** Intravenous magnesium sulfate suppresses pause-dependent polymorphic ventricular tachycardia (torsades de pointes) associated with QT prolongation rather than preexcited atrial fibrillation.\n\nTrap: Administering intravenous diltiazem is tempting for an irregularly irregular tachycardia resembling atrial fibrillation with bundle branch block, yet extreme ventricular rates and beat-to-beat width variation identify preexcited atrial fibrillation requiring intravenous procainamide rather than nodal blockade.\n\nReference · Harrison 22e, ch. 256, pp. 1941–1943; ch. 262, p. 1969.",
+    "ref": "Harrison 22e, ch. 256, pp. 1941–1943; ch. 262, p. 1969",
+    "images": [
+      "data/mcq/images/1dee8066981558ec90df.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch256",
+    "chapterTitle": "Harrison 22e ch. 256 – Paroxysmal Supraventricular Tachycardias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 256, pp. 1941–1943; ch. 262, p. 1969",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:08:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Administer intravenous adenosine.** Intravenous adenosine transiently blocks the atrioventricular node to terminate regular narrow-complex supraventricular tachycardia, and risks hemodynamic collapse or ventricular fibrillation in preexcited atrial fibrillation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Administer intravenous diltiazem.** Intravenous diltiazem slows conduction through the atrioventricular node in ordinary atrial fibrillation, which in preexcited atrial fibrillation shifts impulses toward the accessory pathway and can precipitate ventricular fibrillation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Administer intravenous procainamide.** Very irregular rapid wide-complex tachycardia with varying ventricular depolarization (QRS) widths represents preexcited atrial fibrillation over an accessory pathway and should be managed with intravenous procainamide, ibutilide, or electrical cardioversion."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer intravenous magnesium sulfate.** Intravenous magnesium sulfate suppresses pause-dependent polymorphic ventricular tachycardia (torsades de pointes) associated with QT prolongation rather than preexcited atrial fibrillation."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A very rapid irregularly irregular wide-complex tachycardia with beat-to-beat morphology variation indicates preexcited atrial fibrillation conducting over an accessory pathway, requiring intravenous procainamide or electrical cardioversion while avoiding atrioventricular nodal blockers.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Administering intravenous diltiazem is tempting for an irregularly irregular tachycardia resembling atrial fibrillation with bundle branch block, yet extreme ventricular rates and beat-to-beat width variation identify preexcited atrial fibrillation requiring intravenous procainamide rather than nodal blockade.\n\nReference · Harrison 22e, ch. 256, pp. 1941–1943; ch. 262, p. 1969."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 136 · Robert Buttner and Emre Aslanger (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-136/"
+  },
+  {
+    "id": "mcq-4b83e5306947286d7edb4daa",
+    "sourceIndex": 45775,
+    "kind": "practice",
+    "q": "An 84-year-old man arrives by ambulance with sudden palpitations and mild lightheadedness. He is alert with a blood pressure of 133/75 mm Hg and oxygen saturation of 100 percent on room air. His 12-lead electrocardiogram is shown. What is the most appropriate initial step?",
+    "o": [
+      "Perform synchronized electrical cardioversion",
+      "Administer intravenous amiodarone",
+      "Attempt vagal maneuvers and adenosine",
+      "Administer intravenous magnesium sulfate"
+    ],
+    "c": 2,
+    "accepted": [
+      2
+    ],
+    "t": "Harrison",
+    "explanation": "**A regular narrow-complex supraventricular tachycardia in a hemodynamically stable older adult is evaluated and treated initially with vagal maneuvers and adenosine to terminate nodal reentry or unmask atrial activity.**\n\n**A. Perform synchronized electrical cardioversion.** Synchronized electrical cardioversion is reserved for hemodynamically unstable tachycardia with hypotension, chest pain, or altered consciousness rather than an alert normotensive patient.\n**B. Administer intravenous amiodarone.** Intravenous amiodarone is reserved for sustained ventricular tachycardia in structural heart disease or refractory arrhythmias rather than initial management of stable regular narrow-complex supraventricular tachycardia.\n**C. Attempt vagal maneuvers and adenosine.** In a stable patient with regular narrow-complex supraventricular tachycardia, vagal maneuvers followed by intravenous adenosine produce transient atrioventricular block that terminates nodal-dependent reentry or exposes underlying atrial P waves.\n**D. Administer intravenous magnesium sulfate.** Intravenous magnesium sulfate treats pause-dependent polymorphic ventricular tachycardia (torsades de pointes) with prolonged QT intervals rather than regular narrow-complex supraventricular tachycardia.\n\nTrap: Administering intravenous amiodarone is tempting in an older adult with rapid sustained tachycardia and rate-related anterior ST depression, yet a stable regular narrow-complex supraventricular tachycardia is managed first with vagal maneuvers and adenosine.\n\nReference · Harrison 22e, ch. 253, pp. 1933–1934; ch. 255, p. 1938; ch. 256, p. 1943; ch. 261, p. 1964; Hazzard 8e, ch. 77, p. 1206, Table 77-10.",
+    "ref": "Harrison 22e, ch. 253, pp. 1933–1934; ch. 255, p. 1938; ch. 256, p. 1943; ch. 261, p. 1964; Hazzard 8e, ch. 77, p. 1206, Table 77-10",
+    "images": [
+      "data/mcq/images/eb15330615152dbbc312.jpg"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch253",
+    "chapterTitle": "Harrison 22e ch. 253 – Approach to Supraventricular Arrhythmias",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 253, pp. 1933–1934; ch. 255, p. 1938; ch. 256, p. 1943; ch. 261, p. 1964; Hazzard 8e, ch. 77, p. 1206, Table 77-10",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:12:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Perform synchronized electrical cardioversion.** Synchronized electrical cardioversion is reserved for hemodynamically unstable tachycardia with hypotension, chest pain, or altered consciousness rather than an alert normotensive patient."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Administer intravenous amiodarone.** Intravenous amiodarone is reserved for sustained ventricular tachycardia in structural heart disease or refractory arrhythmias rather than initial management of stable regular narrow-complex supraventricular tachycardia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Attempt vagal maneuvers and adenosine.** In a stable patient with regular narrow-complex supraventricular tachycardia, vagal maneuvers followed by intravenous adenosine produce transient atrioventricular block that terminates nodal-dependent reentry or exposes underlying atrial P waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Administer intravenous magnesium sulfate.** Intravenous magnesium sulfate treats pause-dependent polymorphic ventricular tachycardia (torsades de pointes) with prolonged QT intervals rather than regular narrow-complex supraventricular tachycardia."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**A regular narrow-complex supraventricular tachycardia in a hemodynamically stable older adult is evaluated and treated initially with vagal maneuvers and adenosine to terminate nodal reentry or unmask atrial activity.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Administering intravenous amiodarone is tempting in an older adult with rapid sustained tachycardia and rate-related anterior ST depression, yet a stable regular narrow-complex supraventricular tachycardia is managed first with vagal maneuvers and adenosine.\n\nReference · Harrison 22e, ch. 253, pp. 1933–1934; ch. 255, p. 1938; ch. 256, p. 1943; ch. 261, p. 1964; Hazzard 8e, ch. 77, p. 1206, Table 77-10."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 131 · Robert Buttner and Emre Aslanger (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-131/"
+  },
+  {
+    "id": "mcq-6cbdb344e153fe666b17ab5e",
+    "sourceIndex": 45776,
+    "kind": "practice",
+    "q": "A 75-year-old woman with chronic kidney disease, hypertension, and type 2 diabetes takes atenolol, candesartan, and metformin. She presents to the emergency department with progressive fatigue and dizziness. Blood pressure is 118/68 mm Hg and initial laboratory results are pending. Her 12-lead electrocardiogram is shown. Which interpretation and immediate priority is most appropriate?",
+    "o": [
+      "Sinus bradycardia with first-degree block; withhold atenolol and check potassium",
+      "Complete atrioventricular block; withhold atenolol and prepare transcutaneous pacing",
+      "Rapid atrial fibrillation; start intravenous diltiazem and check thyroid function",
+      "Hyperkalemic wide-complex rhythm; withhold candesartan and give intravenous calcium"
+    ],
+    "c": 0,
+    "accepted": [
+      0
+    ],
+    "t": "Harrison",
+    "explanation": "**Marked sinus bradycardia with prolonged first-degree atrioventricular conduction and narrow complexes in chronic kidney disease requires withholding atenolol and checking serum potassium rather than preparing immediate pacing or treating wide-complex hyperkalemia.**\n\n**A. Sinus bradycardia with first-degree block; withhold atenolol and check potassium.** Sinus bradycardia and marked first-degree atrioventricular delay in chronic kidney disease can result from beta-blocker accumulation and hyperkalemia from renin-angiotensin blockade, so atenolol should be withheld and serum potassium checked immediately.\n**B. Complete atrioventricular block; withhold atenolol and prepare transcutaneous pacing.** Complete atrioventricular block shows independent atrial P waves completely dissociated from a slow escape rhythm, whereas every sinus P wave on this tracing conducts consistently to the ventricles.\n**C. Rapid atrial fibrillation; start intravenous diltiazem and check thyroid function.** Rapid atrial fibrillation produces an irregularly irregular rapid rhythm without organized sinus P waves rather than regular slow sinus bradycardia.\n**D. Hyperkalemic wide-complex rhythm; withhold candesartan and give intravenous calcium.** Severe hyperkalemic wide-complex rhythm shows widened bizarre ventricular depolarization (QRS) complexes with lost P waves, whereas this tracing preserves distinct sinus P waves and narrow complexes.\n\nTrap: Misdiagnosing complete atrioventricular block or a hyperkalemic wide-complex rhythm is tempting when severe bradycardia occurs in chronic kidney disease, yet distinct sinus P waves conducting consistently with narrow complexes confirm sinus bradycardia with first-degree block requiring atenolol withdrawal and potassium testing.\n\nReference · Harrison 22e, ch. 56, pp. 358–360; ch. 251, p. 1922; ch. 252, p. 1930; Hazzard 8e, ch. 77, p. 1197, Table 77-3.",
+    "ref": "Harrison 22e, ch. 56, pp. 358–360; ch. 251, p. 1922; ch. 252, p. 1930; Hazzard 8e, ch. 77, p. 1197, Table 77-3",
+    "images": [
+      "data/mcq/images/9524b19c2fa345169742.png"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch251",
+    "chapterTitle": "Harrison 22e ch. 251 – The Bradyarrhythmias: Disorders of the Sinoatrial Node",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 56, pp. 358–360; ch. 251, p. 1922; ch. 252, p. 1930; Hazzard 8e, ch. 77, p. 1197, Table 77-3",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:12:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Sinus bradycardia with first-degree block; withhold atenolol and check potassium.** Sinus bradycardia and marked first-degree atrioventricular delay in chronic kidney disease can result from beta-blocker accumulation and hyperkalemia from renin-angiotensin blockade, so atenolol should be withheld and serum potassium checked immediately."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Complete atrioventricular block; withhold atenolol and prepare transcutaneous pacing.** Complete atrioventricular block shows independent atrial P waves completely dissociated from a slow escape rhythm, whereas every sinus P wave on this tracing conducts consistently to the ventricles."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Rapid atrial fibrillation; start intravenous diltiazem and check thyroid function.** Rapid atrial fibrillation produces an irregularly irregular rapid rhythm without organized sinus P waves rather than regular slow sinus bradycardia."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Hyperkalemic wide-complex rhythm; withhold candesartan and give intravenous calcium.** Severe hyperkalemic wide-complex rhythm shows widened bizarre ventricular depolarization (QRS) complexes with lost P waves, whereas this tracing preserves distinct sinus P waves and narrow complexes."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Marked sinus bradycardia with prolonged first-degree atrioventricular conduction and narrow complexes in chronic kidney disease requires withholding atenolol and checking serum potassium rather than preparing immediate pacing or treating wide-complex hyperkalemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Misdiagnosing complete atrioventricular block or a hyperkalemic wide-complex rhythm is tempting when severe bradycardia occurs in chronic kidney disease, yet distinct sinus P waves conducting consistently with narrow complexes confirm sinus bradycardia with first-degree block requiring atenolol withdrawal and potassium testing.\n\nReference · Harrison 22e, ch. 56, pp. 358–360; ch. 251, p. 1922; ch. 252, p. 1930; Hazzard 8e, ch. 77, p. 1197, Table 77-3."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 120 · Robert Buttner (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-120/"
+  },
+  {
+    "id": "mcq-226c3793f8f70ff09afa3891",
+    "sourceIndex": 45777,
+    "kind": "practice",
+    "q": "A 74-year-old woman with paroxysmal atrial fibrillation, mild dementia, hypertension, and stage 3 chronic kidney disease takes sotalol, lisinopril, apixaban, and donepezil. She presents to the emergency department with generalized weakness and lightheadedness. Blood pressure is 116/72 mm Hg and serum electrolytes are pending. Her 12-lead electrocardiogram is shown. Which immediate action is most appropriate?",
+    "o": [
+      "Withhold lisinopril and administer intravenous calcium gluconate",
+      "Withhold sotalol, give intravenous magnesium, and correct hypokalemia",
+      "Withhold donepezil and administer intravenous atropine",
+      "Continue current medications and administer intravenous adenosine"
+    ],
+    "c": 1,
+    "accepted": [
+      1
+    ],
+    "t": "Harrison",
+    "explanation": "**Marked QT-interval prolongation with prominent precordial U waves and T-U fusion indicates high-risk drug- and hypokalemia-induced repolarization delay, requiring immediate sotalol withdrawal, intravenous magnesium sulfate, and correction of hypokalemia.**\n\n**A. Withhold lisinopril and administer intravenous calcium gluconate.** Withholding lisinopril and giving intravenous calcium gluconate treats severe hyperkalemia, which classically produces peaked narrow T waves and widened ventricular depolarization (QRS) complexes rather than marked QT prolongation with prominent U waves.\n**B. Withhold sotalol, give intravenous magnesium, and correct hypokalemia.** Sotalol blocks repolarizing potassium currents and interacts synergistically with hypokalemia to markedly prolong the QT interval, requiring immediate sotalol withdrawal, intravenous magnesium sulfate, and correction of associated hypokalemia to prevent torsades de pointes.\n**C. Withhold donepezil and administer intravenous atropine.** Withholding donepezil and giving intravenous atropine treats vagotonic sinus bradycardia or nodal block, whereas this tracing shows regular sinus rhythm at a normal ventricular rate with severe QT prolongation.\n**D. Continue current medications and administer intravenous adenosine.** Administering intravenous adenosine treats regular narrow-complex supraventricular tachycardia, whereas this tracing shows normal sinus rhythm with marked QT prolongation and prominent U waves.\n\nTrap: Withholding lisinopril and giving intravenous calcium gluconate for suspected hyperkalemia in chronic kidney disease is tempting before laboratory results return, yet marked QT prolongation with prominent U waves points directly to sotalol toxicity plus hypokalemia requiring sotalol withdrawal, intravenous magnesium, and hypokalemia correction.\n\nReference · Harrison 22e, ch. 262, pp. 1969–1970, Table 262-1; ch. 247, p. 1875; ch. 56, pp. 356–357.",
+    "ref": "Harrison 22e, ch. 262, pp. 1969–1970, Table 262-1; ch. 247, p. 1875; ch. 56, pp. 356–357",
+    "images": [
+      "data/mcq/images/08d5711c3e16f57582d0.jpg"
+    ],
+    "topic": 41,
+    "law": false,
+    "chapter": "ima-harrison-22e-ch262",
+    "chapterTitle": "Harrison 22e ch. 262 – Polymorphic Ventricular Tachycardia and Ventricular Fibrillation",
+    "sourceType": "Hazzard practice",
+    "sourceChecked": {
+      "source": "Harrison 22e",
+      "locator": "Harrison 22e, ch. 262, pp. 1969–1970, Table 262-1; ch. 247, p. 1875; ch. 56, pp. 356–357",
+      "outcome": "VERIFIED",
+      "release": "ecgq-agy-2512",
+      "route": "ecgq-agy-2512",
+      "changedAt": "2026-12-25T01:15:00+00:00",
+      "blindTest": "two-step decision"
+    },
+    "optionRationales": [
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "A",
+          "body": ". Withhold lisinopril and administer intravenous calcium gluconate.** Withholding lisinopril and giving intravenous calcium gluconate treats severe hyperkalemia, which classically produces peaked narrow T waves and widened ventricular depolarization (QRS) complexes rather than marked QT prolongation with prominent U waves."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "B",
+          "body": ". Withhold sotalol, give intravenous magnesium, and correct hypokalemia.** Sotalol blocks repolarizing potassium currents and interacts synergistically with hypokalemia to markedly prolong the QT interval, requiring immediate sotalol withdrawal, intravenous magnesium sulfate, and correction of associated hypokalemia to prevent torsades de pointes."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "C",
+          "body": ". Withhold donepezil and administer intravenous atropine.** Withholding donepezil and giving intravenous atropine treats vagotonic sinus bradycardia or nodal block, whereas this tracing shows regular sinus rhythm at a normal ventricular rate with severe QT prolongation."
+        }
+      ],
+      [
+        {
+          "prefix": "**",
+          "sourceLabel": "D",
+          "body": ". Continue current medications and administer intravenous adenosine.** Administering intravenous adenosine treats regular narrow-complex supraventricular tachycardia, whereas this tracing shows normal sinus rhythm with marked QT prolongation and prominent U waves."
+        }
+      ]
+    ],
+    "explanationParts": [
+      {
+        "text": "**Marked QT-interval prolongation with prominent precordial U waves and T-U fusion indicates high-risk drug- and hypokalemia-induced repolarization delay, requiring immediate sotalol withdrawal, intravenous magnesium sulfate, and correction of hypokalemia.**\n"
+      },
+      {
+        "options": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "text": "\nTrap: Withholding lisinopril and giving intravenous calcium gluconate for suspected hyperkalemia in chronic kidney disease is tempting before laboratory results return, yet marked QT prolongation with prominent U waves points directly to sotalol toxicity plus hypokalemia requiring sotalol withdrawal, intravenous magnesium, and hypokalemia correction.\n\nReference · Harrison 22e, ch. 262, pp. 1969–1970, Table 262-1; ch. 247, p. 1875; ch. 56, pp. 356–357."
+      }
+    ],
+    "imageCredit": "LITFL · ECG Case 101 · John Larkin (CC BY-NC-SA 4.0) · https://litfl.com/ecg-case-101/"
   }
 ]
