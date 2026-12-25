@@ -10107,7 +10107,7 @@
           {
             "title": "",
             "items": [
-              "Trap: current guidance treats hip or vertebral fractures regardless of bone density; Hazzard also lists wrist."
+              "Exam: treat wrist, vertebral and hip fractures without bone density testing; now: only hip and vertebral."
             ]
           }
         ],
@@ -10156,7 +10156,7 @@
           {
             "title": "",
             "items": [
-              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls. Treat osteopenia at 10-year risk ≥20% major or ≥3% hip."
+              "Trap: FRAX may underestimate risk in frequent fallers; current FRAXplus can adjust for prior-year falls. Osteopenia, exam: follow for further bone loss; now: treat at a 10-year risk ≥20% major or ≥3% hip."
             ]
           }
         ],
@@ -17891,7 +17891,7 @@
           {
             "title": "",
             "items": [
-              "Exam answer = book; practice = KDIGO 2024: systolic below 120 mm Hg if tolerated (relaxed in frailty or falls), protein 0.8 g/kg/day (more in frailty), and a sodium-glucose cotransporter-2 (SGLT2) inhibitor from eGFR 20."
+              "Exam: blood pressure 120–130/<90 mm Hg and a low-protein diet in advanced CKD; now: systolic below 120 mm Hg if tolerated, protein not that low, and a gliflozin (such as empagliflozin) also without diabetes."
             ]
           }
         ],
@@ -22269,7 +22269,7 @@
       },
       {
         "title": "Drug lupus and paraneoplastic",
-        "mnemonic": "Histone Lupus Spares Kidneys; Lung Leads Osteoarthropathy; Tocilizumab Treats Severe Coronavirus.",
+        "mnemonic": "Histone Lupus Spares Kidneys; Lung Leads Osteoarthropathy; Tocilizumab for Coronavirus: Book Says Trials, Today Treats.",
         "page": "1624–1628",
         "groups": [
           {
