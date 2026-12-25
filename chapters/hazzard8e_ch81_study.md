@@ -223,7 +223,7 @@ Stable COPD is treated stepwise up to triple therapy plus a rescue inhaler. **In
 - **Long-acting β₂-agonists (LABAs):** Maintenance agents include formoterol, arformoterol, indacaterol, salmeterol, olodaterol, and vilanterol.
 - **Long-acting muscarinic antagonists (LAMAs):** Options include tiotropium, umeclidinium, aclidinium, glycopyrrolate, and revefenacin. Prefer a LAMA first, stop ipratropium, keep a rescue SABA, and monitor heart risk for 30 days after starting a LABA or LAMA.
 
-> Current practice (not the book): Exam: start with one long-acting bronchodilator, usually a LAMA, and add a LABA if symptoms or flares persist. Now: start both together with marked symptoms or a moderate or severe flare in the past year. <span class="study-source-link">— GOLD, 2027</span>
+> Current practice (not the book): Exam: start with one long-acting bronchodilator, usually a LAMA, and add a LABA if symptoms or flares persist. Now: GOLD ABE groups guide initial therapy — Group A (fewer symptoms, no flares: LAMA), Group B (higher symptoms, no flares: LABA+LAMA), and Group E (moderate or severe flare in the prior year: LABA+LAMA, or LABA+LAMA+ICS if blood eosinophils ≥300 cells/µL). <span class="study-source-link">— GOLD, 2027</span>
 
 ### Inhaled corticosteroids: indications and adverse effects
 
@@ -551,7 +551,7 @@ Sleep disturbances | 40% | p. 1263
 | Extrapulmonary burden | Frailty ~2-fold; muscle dysfunction ~30%; sarcopenia ~22% (up to 63% nursing homes); ~40% left ventricular dysfunction if ventilated | [p. 1241](?chapter=81#p1241) |
 | Multimorbidity & flare deaths | Mean 3.7 conditions, 35 prescriptions/yr; autopsies (n = 43): heart failure 37%, pneumonia 28%, pulmonary embolism 21%, respiratory failure 14% | [p. 1247](?chapter=81#p1247) |
 | GLI & GOLD severity grades | GLI FEV₁ Z-score: ≥ –1.64 mild, < –1.64 but ≥ –2.55 moderate, < –2.55 severe. GOLD FEV₁ ≥80% mild, 50%–79% moderate, <50% severe. Full GOLD splits <50% into ≥30% to <50% severe and <30% very severe (Harrison [p. 2255]). | [<a href="?chapter=81#p1244">p. 1244</a>] |
-| Phenotype & alpha-1-antitrypsin cutoffs | Flares ≥2/yr; overlap ≥10 pack-yr; eosinophils >200–300/µL; suspect deficiency ≤45 yr, treat <11 µmol/L (≥18 yr) | [p. 1246](?chapter=81#p1246) |
+| Phenotypes & GOLD ABE | Book: frequent exacerbator ≥2 flares/yr. Asthma–COPD overlap: ≥10 pack-yr. Eosinophils >200–300/µL. Suspect α1-antitrypsin deficiency ≤45 yr. Treat α1-antitrypsin deficiency <11 µmol/L (≥18 yr). GOLD ABE Group A: fewer symptoms, LAMA. Group B: CAAT ≥10, LABA+LAMA. Group E: even one moderate or severe flare in the prior year → LABA+LAMA. Consider LABA+LAMA+ICS in Group E if blood eosinophils ≥300 cells/µL | [[p. 1246](?chapter=81#p1246)]; <span class="study-source-link">GOLD 2027</span> |
 | Inhaler adherence & delivery | Nonadherence 50%–60%; lung delivery: soft-mist 40%–60%, DPI 10%–40%, pressurized metered-dose 10%–20% | [p. 1255](?chapter=81#p1255) |
 | ICS add-on & long-acting bronchodilator watch | Add ICS ≥300/µL (nearly 40% eosinophilic in one cohort; >2 flares/yr survival benefit); cardiac watch 30 d after starting a long-acting β₂-agonist (LABA) or muscarinic antagonist (LAMA) | [p. 1253](?chapter=81#p1253) |
 | ICS stop & roflumilast criteria | Consider stopping ICS <300 (<100/µL) or >1 yr flare-free; roflumilast if FEV₁ <50% + bronchitis + prior flares | [p. 1254](?chapter=81#p1254) |

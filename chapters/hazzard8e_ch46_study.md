@@ -29,14 +29,14 @@ Reactive surfaces (e.g., viscoelastic foam) redistribute load by immersion; **ac
 
 In obesity the side tilt may need to be 40°; limit sitting out of bed for patients who cannot shift their own weight, on a pressure-redistributing cushion, never a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Wound Healing Society, 2023)</span>.
 
-**Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. <span id="ch46s-asteatotic-eczema" data-practice-ids="mcq-afc82d0e912ff00e3c80ab3e" data-reader-metadata="exam"></span>Dry winter itchy fissured shins = **asteatotic eczema** (stop harsh soaps and over-bathing, apply thick emollients, and use a low-potency topical steroid briefly on red skin). Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% (modest evidence); **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
+**Skin & nutrition:** Inspect daily; **never massage reddened skin**. Manage incontinence with prompted voiding, gentle cleansing, and barrier ointments. Malnutrition carries **4×** risk; oral supplements may cut incidence ~25% (modest evidence); **never diagnose malnutrition from albumin/prealbumin alone** (reflect inflammation).
 
 Table 46-1 (p. 683): what to do for each risk factor, from immobility to dry skin.
 
 ![Table 46-1: Pressure injury prevention interventions (p. 683)](hazzard8e_ch46_table46-1.webp)
 
-<p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a>; AHRQ Preventing Pressure Ulcers toolkit (Braden and Norton score ranges and cut-offs); Harrison 22e, p. 385; DermNet, Asteatotic eczema, 2014</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc7ff82449b55e43a32f82c6,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-afc82d0e912ff00e3c80ab3e,mcq-985fc997b31032490b29395b">Asked 4x · 2024, 2022, 2020</a></p>
+<p class="section-sources">Sources: <a href="?chapter=46#p682">Hazzard p. 682–685</a>; AHRQ Preventing Pressure Ulcers toolkit (Braden and Norton score ranges and cut-offs); Harrison 22e, p. 385</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc7ff82449b55e43a32f82c6,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-985fc997b31032490b29395b">Asked 3x · 2024, 2020</a></p>
 
 ## Diagnosis, early detection, and staging
 
@@ -184,7 +184,7 @@ Table 46-2 (p. 693): which dressing for which wound; keep hydrogels for dry or l
 ![Table 46-2 (continued): General characteristics of moisture retentive dressing categories (p. 694)](hazzard8e_ch46_table46-2-continued_p694.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-afc82d0e912ff00e3c80ab3e,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 29x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 28x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
 <h2 id="hams-8e">From Ham's Primary Care Geriatrics 8e</h2>
 <div class="hams-notes" data-non-hazzard="1">

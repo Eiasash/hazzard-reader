@@ -1,16 +1,10 @@
-Study summary of Chapter 34; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
+
+# Hearing Loss: Assessment and Management
 
 > P005-2026 excludes Chapter 34 and separately assigns the New England Journal of Medicine (NEJM) review on age-related hearing loss.
 
-# Chapter 34 Study: Hearing Loss: Assessment and Management
-
-## What the exams asked
-
-- Why a family history matters and what a clinic screen can tell you — [September 2024 Q30](?chapter=34#ch34-heritability). Family history is relevant even when loss is first noticed late in life.
-- Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination.
-- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). In Lin's review (N Engl J Med, 2024), a four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
-
-<p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a>; Lin, N Engl J Med, 2024</p>
+Study summary of Chapter 34; the book and the full chapter are the reference.
 
 ## Family history and assessment
 
@@ -23,6 +17,16 @@ Ask whether speech becomes unintelligible in groups and whether the patient avoi
 Bedside screening uses a whispered-voice test or audioscope, and otoscopy checks for obstructing cerumen. Pure-tone audiometry measures thresholds across frequencies up to **8000 hertz (Hz)** to separate sensorineural from conductive loss. A clinic screen alone cannot define the degree or type of impairment.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493, 495</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a></p>
+
+## Inner ear, brain and cognition
+
+The human cochlea averages **33 millimeters (mm)** across 2.5 turns. It encodes high frequencies at the base and low frequencies at the apex. Outer hair cells sharpen and amplify vibration, while inner hair cells signal auditory nerve fibers. The stria vascularis maintains the ionic gradient that powers transduction.
+
+Basal hair-cell loss produces a sloping audiogram. In contrast, strial failure elevates thresholds across all frequencies. Neural or synaptic loss impairs speech discrimination even when tone detection seems intact. Overlapping pathologies may cause **mixed ARHL** in roughly 25% of cases.
+
+Observational studies link hearing loss to faster cognitive decline. One cohort reported a **24% higher risk** of cognitive loss. Retrospective data also associated hearing-aid use with delayed dementia diagnoses and fewer falls. Still, the nature and direction of this relationship remain uncertain.
+
+<p class="section-sources">Sources: <a href="?chapter=34#p492">Hazzard pp. 492–497, 500, Figs. 34-1–34-5</a></p>
 
 ## Recognizing speech in noise
 
@@ -39,6 +43,14 @@ Figure 34-5 contrasts three classic audiogram patterns. Panel A shows bilateral 
 Two listeners with identical pure-tone thresholds can differ sharply in noisy rooms. The Quick Speech-in-Noise (QuickSIN) test measures the signal-to-noise advantage needed over background speech. Speaking more slowly in a quieter room may improve understanding.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p494">Hazzard pp. 494–497, Table 34-2, Fig. 34-5</a></p>
+
+## Prevention and emerging treatments
+
+Permanent hair-cell loss limits spontaneous recovery. In mice, seemingly transient noise exposure can leave lasting synaptic injury, and strains lose hearing at different ages. Candidate mechanisms include oxidative stress, mitochondrial injury, and microvascular change, though animal models differ from human aging.
+
+Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care.
+
+<p class="section-sources">Sources: <a href="?chapter=34#p491">Hazzard pp. 490–491, 497–501</a></p>
 
 ## Hearing aids and referral for an implant
 
@@ -57,24 +69,6 @@ no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce backg
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=34#p499">Hazzard pp. 499–500, Fig. 34-6</a></p>
-
-## Inner ear, brain and cognition
-
-The human cochlea averages **33 millimeters (mm)** across 2.5 turns. It encodes high frequencies at the base and low frequencies at the apex. Outer hair cells sharpen and amplify vibration, while inner hair cells signal auditory nerve fibers. The stria vascularis maintains the ionic gradient that powers transduction.
-
-Basal hair-cell loss produces a sloping audiogram. In contrast, strial failure elevates thresholds across all frequencies. Neural or synaptic loss impairs speech discrimination even when tone detection seems intact. Overlapping pathologies may cause **mixed ARHL** in roughly 25% of cases.
-
-Observational studies link hearing loss to faster cognitive decline. One cohort reported a **24% higher risk** of cognitive loss. Retrospective data also associated hearing-aid use with delayed dementia diagnoses and fewer falls. Still, the nature and direction of this relationship remain uncertain.
-
-<p class="section-sources">Sources: <a href="?chapter=34#p492">Hazzard pp. 492–497, 500, Figs. 34-1–34-5</a></p>
-
-## Prevention and emerging treatments
-
-Permanent hair-cell loss limits spontaneous recovery. In mice, seemingly transient noise exposure can leave lasting synaptic injury, and strains lose hearing at different ages. Candidate mechanisms include oxidative stress, mitochondrial injury, and microvascular change, though animal models differ from human aging.
-
-Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care.
-
-<p class="section-sources">Sources: <a href="?chapter=34#p491">Hazzard pp. 490–491, 497–501</a></p>
 
 ## Age-Related Hearing Loss (Lin, NEJM 2024) — not from Hazzard
 
@@ -156,9 +150,7 @@ Results differed in a prespecified analysis of higher-risk participants. In that
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
 
-## Summary
-
-### Definition & epidemiology
+## Definition & epidemiology
 
 - Presbycusis is heterogeneous peripheral and central auditory dysfunction. It usually begins at high frequencies and enters the speech range.
 - Significant loss affects about **44%** in their sixties, 66% at ages 70–79, and 90% after age 80. Onset begins in the late 30s to early 40s in men.
@@ -172,26 +164,26 @@ title: Prevalence of significant age-related hearing loss by age (%)
 >80 | 90% | p. 490
 ```
 
-### Assessment
+## Assessment
 
 - Ask about speech understanding in noise rather than audibility alone. Use a hearing-handicap questionnaire to gauge everyday impact.
 - Pure-tone audiometry, tympanometry, acoustic reflexes, and word-recognition testing evaluate distinct hearing components.
 - One cited definition requires at least **25 dB** threshold loss at any frequency between 250 and 8000 Hz. However, functional disability depends on the frequency pattern.
 - High-frequency sensorineural loss often reflects basal hair-cell injury. In contrast, a flat audiogram suggests metabolic or strial dysfunction.
 
-### Management
+## Management
 
 - Digital hearing aids tailored to the audiogram improve hearing and speech discrimination. However, they do not regenerate cochlear hair cells.
 - About half of eligible older adults never try a hearing aid. Only **10%–30%** continue regular use, with compliance near 15% whether aids are paid for or free.
 - Cochlear implants bypass damaged sensory cells to stimulate the auditory nerve directly. Hazzard cites benefit when poorer-ear sentence scores fall below 60%.
 
-### Reading an audiogram alongside the history
+## Reading an audiogram alongside the history
 
 The horizontal axis spans 250 to 8000 Hz, and the vertical axis plots increasing decibel intensity downward. Normal thresholds sit around 0–25 dB, and mild loss sits around 25–30 dB. Thresholds of **70 dB or higher** render average speech inaudible without amplification or an implant. In Hazzard's sloping example, low frequencies stay audible while high-frequency thresholds drop sharply.
 
 Pure-tone detection, tympanometry, word recognition, and speech-in-noise testing answer different clinical questions. A flat loss suggests metabolic dysfunction, whereas a unilateral notch points to noise exposure rather than aging. Ask which listening situations the patient wants to recover before fitting a device. Then reassess real-world performance in those exact settings.
 
-### From a pressure wave to a conversation
+## From a pressure wave to a conversation
 
 The eardrum and ossicles transmit vibration to the cochlea, generating a traveling wave along the basilar membrane. In Figure 34-1, the scala vestibuli and scala tympani hold perilymph, while the scala media holds endolymph. The stria vascularis and spiral ligament maintain an endolymphatic potential of **+70 to +100 millivolts (mV)**. Thus, vascular or metabolic injury can impair hearing even when hair cells appear intact.
 
@@ -199,7 +191,7 @@ Figure 34-2 distinguishes one row of inner hair cells from three rows of outer h
 
 Figure 34-4 compares mouse surface preparations at ages 3 and 23 months. Orderly outer hair-cell rows become irregular with aging. Lost mammalian sensory cells leave scars rather than functional replacements. Basal loss impairs high-frequency hearing, though animal micrographs cannot identify a specific patient's lesion.
 
-### Read sound level and frequency separately
+## Read sound level and frequency separately
 
 Decibels measure sound intensity, whereas hertz measure vibration frequency and pitch. Increasing speaking volume alone cannot restore lost high-frequency consonant cues. Table 34-1 and Table 34-2 link common sound levels, exposure limits, and speech frequency bands.
 
@@ -234,7 +226,7 @@ Hearing deficit at exposures <1 s | 140 | p. 494
 
 In Figure 34-5, panel A (62-year-old man) slopes bilaterally at high frequencies. Panel B (64-year-old man) shows a broad flat loss tied to metabolic support failure. Panel C (32-year-old man) shows an isolated left **45-dB notch at 4 kilohertz (kHz)**. This pattern typifies unilateral noise exposure such as target shooting.
 
-### Choosing tests for the complaint
+## Choosing tests for the complaint
 
 Start with the patient's real-world communication problem, such as thinking others mumble or avoiding dinners. Ask about onset, ear asymmetry, noise exposure, and ototoxic drugs. Even an audiogram labeled "normal for age" can leave disabling functional loss that merits rehabilitation.
 
@@ -246,7 +238,7 @@ Match each diagnostic test to the clinical question. Word-recognition and speech
 
 Central auditory processing adds a temporal demand. Rapid speech requires parsing brief sounds and holding context in working memory. Slower speech and less background noise may improve immediate comprehension. Use hearing-adapted instructions during cognitive screening when hearing is impaired.
 
-### Risks, models and the limits of prevention evidence
+## Risks, models and the limits of prevention evidence
 
 Heritability estimates describe population variance rather than a single patient's cause. Genetic susceptibility interacts with noise, smoking, diabetes, vascular disease, and aminoglycosides (streptomycin, gentamicin, kanamycin). Ask for a timeline of exposures alongside family history instead of assuming one etiology.
 
@@ -254,7 +246,7 @@ Animal models illuminate distinct mechanisms but do not settle human treatment. 
 
 Prevention evidence remains limited. In a Dutch trial, **3 years of folic acid** slightly helped low-frequency thresholds without halting high-frequency presbycusis. Estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, yet systemic hormone therapy carries serious vascular and cancer risks. Reducing noise and ototoxins remains the actionable step.
 
-### Evaluate benefit from amplification, then the need for a different device
+## Evaluate benefit from amplification, then the need for a different device
 
 Figure 34-6 plots unaided versus aided thresholds in one listener. It shows near-normal recovery through **about 3000 Hz** with no rescue of higher-frequency thresholds. Amplification targets frequencies that still retain functional sensory cells. Reassess real-world goals like conversation, telephone use, and alarms because many users stop after short use.
 
@@ -264,7 +256,7 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501, Tables 34-1–34-2, Figs. 34-1–34-6</a></p>
 
-## Exam traps
+## Audiometry and rehabilitation pitfalls
 
 - Preserved low-frequency thresholds can coexist with disabling high-frequency and speech-in-noise loss.
 - A unilateral 4-kHz notch demands a noise-exposure history rather than blaming bilateral age-related loss.
@@ -272,7 +264,7 @@ Improved hearing supports immediate communication, safety, and participation reg
 - Population heritability (~55%) describes group variance and does not assign one person's loss to a single cause.
 - Raising voice volume alone leaves high-frequency consonants indistinct. Instead, reduce background noise and slow speech delivery.
 
-### Prevention, drugs & exam traps
+## Prevention and pharmacology pitfalls
 
 - Reducing noise, ototoxins, and smoking is prudent, though how strongly lifestyle changes delay presbycusis remains uncertain.
 - Antioxidant evidence is inconsistent. Small low-frequency folate gains in one Dutch trial do not prove **high-frequency hearing preservation**.
@@ -314,68 +306,106 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 ## Past exam questions
 
+- Why a family history matters and what a clinic screen can tell you — [September 2024 Q30](?chapter=34#ch34-heritability). Family history is relevant even when loss is first noticed late in life.
+- Which Hebrew word loses the most distinctive consonant cues in high-frequency loss — [June 2025 Q26](?chapter=34#exam-p495-mcq-ca570710752bad38efb708ba). High-frequency loss particularly affects consonant discrimination.
+- When poor speech understanding despite well-fitted hearing aids warrants a cochlear implant evaluation — [June 2026 Q39](?chapter=34#ch34-implant-referral). In Lin's review (N Engl J Med, 2024), a four-frequency pure-tone average (PTA4) of **60 decibels (dB) or higher** with inadequate aided speech understanding warrants referral to a cochlear implant center.
+
+<p class="section-sources">Sources: <a href="?chapter=34#p495">Hazzard p. 495</a>; Lin, N Engl J Med, 2024</p>
+
 - [June 2026 Q39](?chapter=bank&q=mcq-4c92ab23f4ca6e471480cf69) — Related bank item. It tests a related topic without a chapter-specific page.
 - [June 2025 Q26](?chapter=bank&q=mcq-ca570710752bad38efb708ba) — Printed page 495.
 - [September 2024 Q30](?chapter=bank&q=mcq-db9b505b636e803c1bb580ce) — Chapter citation without a printed page.
 
 ## Test yourself
 
-**1. Which frequencies are usually affected early in presbycusis?**
+<details class="study-self-check" data-check-key="34s:1"><summary>Which frequencies are usually affected early in presbycusis?</summary>
 
-<details><summary>Answer</summary>High frequencies. As loss extends into the speech range, conversation becomes harder to understand (pp. 489–490).</details>
+High frequencies. As loss extends into the speech range, conversation becomes harder to understand (pp. 489–490).
 
-**2. What do family comparisons of blood relatives and spouses suggest about age-related hearing loss?**
+</details>
 
-<details><summary>Answer</summary>Genetic susceptibility contributes substantially to variation in hearing loss. Shared genes and acquired cochlear damage can coexist (pp. 489–491).</details>
+<details class="study-self-check" data-check-key="34s:2"><summary>What do family comparisons of blood relatives and spouses suggest about age-related hearing loss?</summary>
 
-**3. Which common conditions in older people may contribute to cochlear injury?**
+Genetic susceptibility contributes substantially to variation in hearing loss. Shared genes and acquired cochlear damage can coexist (pp. 489–491).
 
-<details><summary>Answer</summary>Diabetes and cardiovascular disease. Noise and ototoxic medicines can add further injury (pp. 489–491).</details>
+</details>
 
-**4. What history suggests loss that a quiet examination room might miss?**
+<details class="study-self-check" data-check-key="34s:3"><summary>Which common conditions in older people may contribute to cochlear injury?</summary>
 
-<details><summary>Answer</summary>Difficulty understanding speech in company or against background noise despite hearing that someone is speaking (pp. 493–495).</details>
+Diabetes and cardiovascular disease. Noise and ototoxic medicines can add further injury (pp. 489–491).
 
-**5. What does the Hearing Handicap Inventory assess?**
+</details>
 
-<details><summary>Answer</summary>A subjective self-report questionnaire (HHIE-S) assessing perceived hearing handicap in everyday life, complementing quantitative audiometry (p. 493).</details>
+<details class="study-self-check" data-check-key="34s:4"><summary>What history suggests loss that a quiet examination room might miss?</summary>
 
-**6. Which middle-ear measures complement pure-tone audiometry?**
+Difficulty understanding speech in company or against background noise despite hearing that someone is speaking (pp. 493–495).
 
-<details><summary>Answer</summary>Tympanometry and the acoustic reflex. Audiometry determines thresholds at different frequencies, and word testing assesses recognition (pp. 489, 493).</details>
+</details>
 
-**7. Where are high- and low-frequency sounds encoded in the cochlea?**
+<details class="study-self-check" data-check-key="34s:5"><summary>What does the Hearing Handicap Inventory assess?</summary>
 
-<details><summary>Answer</summary>High frequencies at the base and low frequencies at the apex (p. 492).</details>
+A subjective self-report questionnaire (HHIE-S) assessing perceived hearing handicap in everyday life, complementing quantitative audiometry (p. 493).
 
-**8. How do inner and outer hair-cell functions differ?**
+</details>
 
-<details><summary>Answer</summary>Outer hair cells amplify and sharpen responses to sound. Inner hair cells transmit sensory information to the auditory nerve (pp. 492–493).</details>
+<details class="study-self-check" data-check-key="34s:6"><summary>Which middle-ear measures complement pure-tone audiometry?</summary>
 
-**9. What does a downward slope to the right on a conventional audiogram represent?**
+Tympanometry and the acoustic reflex. Audiometry determines thresholds at different frequencies, and word testing assesses recognition (pp. 489, 493).
 
-<details><summary>Answer</summary>The listener needs increasingly intense tones to hear higher pitches. Bilateral sloping loss can impair speech understanding in noise (p. 496).</details>
+</details>
 
-**10. Why are words containing /s/ and /f/ (such as “sefer” or “three socks” versus “free fox”) easily misheard in presbycusis?**
+<details class="study-self-check" data-check-key="34s:7"><summary>Where are high- and low-frequency sounds encoded in the cochlea?</summary>
 
-<details><summary>Answer</summary>Their voiceless high-frequency consonants (/f/, /k/, /s/, /t/, /th/) fall in the <strong>3000–8000 Hz</strong> band in Table 34-2, which is lost early in high-frequency presbycusis (pp. 494–495).</details>
+High frequencies at the base and low frequencies at the apex (p. 492).
 
-**11. What additional difficulty can a speech-in-noise test reveal?**
+</details>
 
-<details><summary>Answer</summary>A need for a more favorable speech-to-noise ratio than the pure-tone thresholds alone would suggest (pp. 495–497).</details>
+<details class="study-self-check" data-check-key="34s:8"><summary>How do inner and outer hair-cell functions differ?</summary>
 
-**12. Why can amplification fail despite adequate audibility?**
+Outer hair cells amplify and sharpen responses to sound. Inner hair cells transmit sensory information to the auditory nerve (pp. 492–493).
 
-<details><summary>Answer</summary>Neural or central processing deficits can impair discrimination even when the acoustic signal has been made louder (pp. 496–497, 499).</details>
+</details>
 
-**13. How does a cochlear implant differ from a hearing aid?**
+<details class="study-self-check" data-check-key="34s:9"><summary>What does a downward slope to the right on a conventional audiogram represent?</summary>
 
-<details><summary>Answer</summary>An aid amplifies sound for remaining sensory cells. An implant processes the signal and electrically stimulates the auditory nerve (p. 499).</details>
+The listener needs increasingly intense tones to hear higher pitches. Bilateral sloping loss can impair speech understanding in noise (p. 496).
 
-**14. Which speech result does the book use in discussing benefit from cochlear implantation?**
+</details>
 
-<details><summary>Answer</summary>A sentence-recognition score below <strong>60%</strong> in the poorer ear in quiet or noise. Functional response to aids also matters (p. 499).</details>
+<details class="study-self-check" data-check-key="34s:10"><summary>Why are words containing /s/ and /f/ (such as “sefer” or “three socks” versus “free fox”) easily misheard in presbycusis?</summary>
 
-**15. Can the chapter's association between hearing loss and cognitive decline establish that aids prevent dementia?**
+Their voiceless high-frequency consonants (/f/, /k/, /s/, /t/, /th/) fall in the <strong>3000–8000 Hz</strong> band in Table 34-2, which is lost early in high-frequency presbycusis (pp. 494–495).
 
-<details><summary>Answer</summary>No. The observational association cannot establish that treating hearing loss prevents dementia (p. 500).</details>
+</details>
+
+<details class="study-self-check" data-check-key="34s:11"><summary>What additional difficulty can a speech-in-noise test reveal?</summary>
+
+A need for a more favorable speech-to-noise ratio than the pure-tone thresholds alone would suggest (pp. 495–497).
+
+</details>
+
+<details class="study-self-check" data-check-key="34s:12"><summary>Why can amplification fail despite adequate audibility?</summary>
+
+Neural or central processing deficits can impair discrimination even when the acoustic signal has been made louder (pp. 496–497, 499).
+
+</details>
+
+<details class="study-self-check" data-check-key="34s:13"><summary>How does a cochlear implant differ from a hearing aid?</summary>
+
+An aid amplifies sound for remaining sensory cells. An implant processes the signal and electrically stimulates the auditory nerve (p. 499).
+
+</details>
+
+<details class="study-self-check" data-check-key="34s:14"><summary>Which speech result does the book use in discussing benefit from cochlear implantation?</summary>
+
+A sentence-recognition score below <strong>60%</strong> in the poorer ear in quiet or noise. Functional response to aids also matters (p. 499).
+
+</details>
+
+<details class="study-self-check" data-check-key="34s:15"><summary>Can the chapter's association between hearing loss and cognitive decline establish that aids prevent dementia?</summary>
+
+No. The observational association cannot establish that treating hearing loss prevents dementia (p. 500).
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

@@ -2723,7 +2723,7 @@
       3
     ],
     "t": "2020-Subspec",
-    "explanation": "**In a febrile long-term care resident without a catheter, a new localizing urinary sign such as gross hematuria meets the minimum criteria for starting antibiotics, whereas a past urosepsis episode does not localize the current fever.** Those criteria pair fever with new urgency, frequency, gross hematuria, suprapubic or costovertebral angle tenderness, or incontinence.\n\n**A. מאקרוהמטוריה.** Fever with new gross hematuria meets the minimum criteria for starting antibiotics in a resident without a catheter, because hematuria localizes the infection to the urinary tract.\n**B. אירוע של אורוספסיס ב-3 חודשים הקודמים.** A previous infection is history rather than a current localizing sign, so it does not point the present fever to the urinary tract. It answers a different question, who is at risk, because a history of urinary tract infection is the most common risk factor for developing another in older adults.\n**C. אצירת שתן.** Impaired normal voiding leads to urinary stasis and inhibits the host from flushing pathogenic organisms.\n**D. עכירות של השתן.** A change in urine character may reflect urinary findings or instead mild dehydration or changes to diet or medication.\n\nTrap: A recent urosepsis episode tempts as a sign of recurrence, but the minimum criteria for starting antibiotics pair fever with a new or worsening sign such as gross hematuria, and a past episode is not among them.\n\nKey note: The key accepts א, ג, ד. The published key gives credit for multiple answers. With fever in a resident without a catheter, new gross hematuria is a localizing sign. Cloudy urine and retention alone do not meet the same minimum criteria. Hazzard states that a change in urine character is not sufficient to indicate a urinary tract infection. Hazzard also notes that a high postvoid residual has not consistently been shown to raise the risk of symptomatic urinary tract infection in long-term care residents.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4.",
+    "explanation": "**In a febrile long-term care resident without a catheter, a new localizing urinary sign such as gross hematuria meets the minimum criteria for starting antibiotics, whereas a past urosepsis episode does not localize the current fever.** Those criteria pair fever with new urgency, frequency, gross hematuria, suprapubic or costovertebral angle tenderness, or incontinence.\n\n**A. מאקרוהמטוריה.** Fever with new gross hematuria meets the minimum criteria for starting antibiotics in a resident without a catheter, because hematuria localizes the infection to the urinary tract.\n**B. אירוע של אורוספסיס ב-3 חודשים הקודמים.** A previous infection is history rather than a current localizing sign, so it does not point the present fever to the urinary tract. It answers a different question, who is at risk, because a history of urinary tract infection is the most common risk factor for developing another in older adults.\n**C. אצירת שתן.** The published key also accepted this choice, since impaired normal voiding leads to urinary stasis and inhibits flushing of pathogenic organisms. However, a high postvoid residual has not consistently been shown to increase the risk of developing a symptomatic urinary tract infection in postacute and long-term care residents.\n**D. עכירות של השתן.** The published key also accepted this choice. However, a change in character of the urine is not sufficient to indicate a urinary tract infection and may instead reflect mild dehydration or changes to diet or medication.\n\nTrap: A recent urosepsis episode tempts as a sign of recurrence, but the minimum criteria for starting antibiotics pair fever with a new or worsening sign such as gross hematuria, and a past episode is not among them.\n\nKey note: The key accepts א, ג, ד. The published key gives credit for multiple answers. With fever in a resident without a catheter, new gross hematuria is a localizing sign. Cloudy urine and retention alone do not meet the same minimum criteria. Hazzard states that a change in urine character is not sufficient to indicate a urinary tract infection. Hazzard also notes that a high postvoid residual has not consistently been shown to raise the risk of symptomatic urinary tract infection in long-term care residents.\n\nReference · Hazzard 8e, ch. 106, pp. 1701–1706, Table 106-4.",
     "ref": "Hazzard 7e · p. 1977",
     "images": [],
     "topic": 27,
@@ -2768,14 +2768,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". אצירת שתן.** Impaired normal voiding leads to urinary stasis and inhibits the host from flushing pathogenic organisms."
+          "body": ". אצירת שתן.** The published key also accepted this choice, since impaired normal voiding leads to urinary stasis and inhibits flushing of pathogenic organisms. However, a high postvoid residual has not consistently been shown to increase the risk of developing a symptomatic urinary tract infection in postacute and long-term care residents."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". עכירות של השתן.** A change in urine character may reflect urinary findings or instead mild dehydration or changes to diet or medication."
+          "body": ". עכירות של השתן.** The published key also accepted this choice. However, a change in character of the urine is not sufficient to indicate a urinary tract infection and may instead reflect mild dehydration or changes to diet or medication."
         }
       ]
     ],
@@ -12066,7 +12066,7 @@
       2
     ],
     "t": "2021-Dec-Subspec",
-    "explanation": "**Undernutrition can impair vaccine responses even before nutritional deficits become severe.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** The direction is reversed: aging brings lower interleukin-2, together with fewer native T cells and impaired production of specific antibodies. These immune changes, with interleukin-2 falling and not rising, involve a greater risk for infection and a poor response to vaccines.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** The published key gave credit for this threshold. Vaccine responses can already decline in mild protein-energy malnutrition at a serum albumin of 3.0 to 3.5 g/dL.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, not excess, is linked to infection risk, for example for tuberculosis and Clostridioides difficile infection. A true deficiency should be reversed with supplements.\n\nTrap: A rise in interleukin-2 is tempting because other cytokines, such as interleukin-6 and tumor necrosis factor, do rise with aging, but interleukin-2 falls.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, pp. 1301, 1668, 1680. Fata et al., Ann Intern Med 1996;124:299–304.",
+    "explanation": "**Undernutrition can impair vaccine responses even before nutritional deficits become severe.**\n\n**A. חסר ויטמין B12 גורם לירידה בתגובה לחיסון ל- pneumococcus.** Older patients with a low vitamin B12 level made weaker antibodies to the pneumococcal polysaccharide vaccine than matched patients with a normal level, independent of age.\n**B. עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** The direction is reversed: aging brings lower interleukin-2, together with fewer naïve T cells and impaired production of specific antibodies. These immune changes, with interleukin-2 falling and not rising, involve a greater risk for infection and a poor response to vaccines.\n**C. בירידה ברמת אלבומין מתחת ל-3 גרם/ד\"ל מתחילים לראות ירידה בתגובה לחיסונים.** The published key gave credit for this threshold. Vaccine responses can already decline in mild protein-energy malnutrition at a serum albumin of 3.0 to 3.5 g/dL.\n**D. עודף ויטמין D מעלה סיכון לזיהומים בדרכי הנשימה.** Vitamin D deficiency, not excess, is linked to infection risk, for example for tuberculosis and Clostridioides difficile infection. A true deficiency should be reversed with supplements.\n\nTrap: A rise in interleukin-2 is tempting because other cytokines, such as interleukin-6 and tumor necrosis factor, do rise with aging, but interleukin-2 falls.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, ch. 84, p. 1301; ch. 104, p. 1668; ch. 105, p. 1680. Fata et al., Ann Intern Med 1996;124:299–304.",
     "ref": "Hazzard 7e · p. 1943-1945",
     "images": [],
     "topic": 27,
@@ -12103,7 +12103,7 @@
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** The direction is reversed: aging brings lower interleukin-2, together with fewer native T cells and impaired production of specific antibodies. These immune changes, with interleukin-2 falling and not rising, involve a greater risk for infection and a poor response to vaccines."
+          "body": ". עליה ביצור IL2 מתאי T גורמת לירידה בתגובה שלהם.** The direction is reversed: aging brings lower interleukin-2, together with fewer naïve T cells and impaired production of specific antibodies. These immune changes, with interleukin-2 falling and not rising, involve a greater risk for infection and a poor response to vaccines."
         }
       ],
       [
@@ -12146,7 +12146,7 @@
         ]
       },
       {
-        "text": "\nTrap: A rise in interleukin-2 is tempting because other cytokines, such as interleukin-6 and tumor necrosis factor, do rise with aging, but interleukin-2 falls.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, pp. 1301, 1668, 1680. Fata et al., Ann Intern Med 1996;124:299–304."
+        "text": "\nTrap: A rise in interleukin-2 is tempting because other cytokines, such as interleukin-6 and tumor necrosis factor, do rise with aging, but interleukin-2 falls.\n\nKey note: The key accepts א, ג. The published key gives credit for multiple answers. Low vitamin B12 has been linked to a weaker pneumococcal antibody response. Vaccine responses can already decline at an albumin of 3.0 to 3.5 g/dL, before it falls below 3.\n\nReference · Hazzard 8e, ch. 84, p. 1301; ch. 104, p. 1668; ch. 105, p. 1680. Fata et al., Ann Intern Med 1996;124:299–304."
       }
     ],
     "sourceOptionOrder": true
@@ -18834,7 +18834,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 22, p. 315 and ADA Standards of Care 2026, section 13, Table 13.3 and End-of-Life Care",
+      "locator": "Hazzard 8e, Ch. 22, p. 315 and ADA Standards of Care 2027, section 13, Table 13.3 and End-of-Life Care",
       "outcome": "VERIFIED",
       "release": "practice-cover-B7",
       "route": "practice-cover",
@@ -18926,7 +18926,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, p. 1580 and ADA Standards of Care 2026, section 11, recommendation 11.7a and Selection of Glucose-Lowering Medications",
+      "locator": "Hazzard 8e, Ch. 99, p. 1580 and ADA Standards of Care 2027, section 11, recommendation 11.11 and Selection of Glucose-Lowering Medications",
       "outcome": "VERIFIED",
       "release": "practice-cover-B7",
       "route": "practice-cover",
@@ -21431,7 +21431,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, pp. 1581, 1585 and American Diabetes Association, Standards of Care 2026, section 16, Type 1 Diabetes, PDF p. 5, and section 13, PDF p. 12",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1581, 1585 and American Diabetes Association, Standards of Care 2027, section 16, Type 1 Diabetes, PDF p. 5, and section 13, PDF p. 13",
       "outcome": "VERIFIED",
       "release": "practice-cover-8",
       "route": "practice-cover",
@@ -21895,7 +21895,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, ch. 27, p. 376 and ch. 99, p. 1565, and ADA Standards of Care 2026, section 16, Glycemic Goals and Transition to the Outpatient Setting",
+      "locator": "Hazzard 8e, ch. 27, p. 376 and ch. 99, p. 1565, and ADA Standards of Care 2027, section 16, Glycemic Goals and Transition From the Hospital",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -31724,7 +31724,7 @@
       1
     ],
     "t": "Hazzard",
-    "explanation": "**When delirium persists after one suspected trigger is withdrawn, address other precipitants. Here the indwelling bladder catheter is a removable one that serves no current purpose.**\n\n**A. Release the physical wrist restraints.** Physical restraints are a validated precipitant, but she moves freely. This would be the step if her wrists were tied.\n**B. Remove the indwelling bladder catheter.** An indwelling catheter is a validated precipitant of delirium, and hers has no current indication. Stopping zolpidem did not address this exposure.\n**C. Correct her malnutrition through feeding.** Malnutrition is a validated precipitant, but she eats well. This would fit if she were malnourished.\n**D. Withdraw the drugs added yesterday.** Adding more than three medications in a day is a validated precipitant, but these four treat active problems. Withdrawal would fit if they lacked a need and the tube were required.\n\nTrap: \"Withdraw the drugs added yesterday\" is tempting because four drugs exceed the threshold of more than three, but they treat active problems while the tube has no indication.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 884.",
+    "explanation": "**When delirium persists after one suspected trigger is withdrawn, address other precipitants. Here the indwelling bladder catheter is a removable one that serves no current purpose.**\n\n**A. Release the physical wrist restraints.** Physical restraints are a validated precipitant, but she moves freely. This would be the step if her wrists were tied.\n**B. Remove the indwelling bladder catheter.** An indwelling catheter is a validated precipitant of delirium, and hers has no current indication. Stopping zolpidem did not address this exposure.\n**C. Correct her malnutrition through feeding.** Malnutrition is a validated precipitant, but she eats well. This would fit if she were malnourished.\n**D. Withdraw the drugs added yesterday.** Adding more than three medications in a day is a validated precipitant, but these four treat active problems. Withdrawal would fit if they lacked a need and the catheter were required.\n\nTrap: \"Withdraw the drugs added yesterday\" is tempting because four drugs exceed the threshold of more than three, but they treat active problems while the catheter has no indication.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 884.",
     "ref": "Hazzard 8e, Ch. 58, pp. 880, 882, 884",
     "images": [],
     "topic": 5,
@@ -31766,7 +31766,7 @@
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Withdraw the drugs added yesterday.** Adding more than three medications in a day is a validated precipitant, but these four treat active problems. Withdrawal would fit if they lacked a need and the tube were required."
+          "body": ". Withdraw the drugs added yesterday.** Adding more than three medications in a day is a validated precipitant, but these four treat active problems. Withdrawal would fit if they lacked a need and the catheter were required."
         }
       ]
     ],
@@ -31795,7 +31795,7 @@
         ]
       },
       {
-        "text": "\nTrap: \"Withdraw the drugs added yesterday\" is tempting because four drugs exceed the threshold of more than three, but they treat active problems while the tube has no indication.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 884."
+        "text": "\nTrap: \"Withdraw the drugs added yesterday\" is tempting because four drugs exceed the threshold of more than three, but they treat active problems while the catheter has no indication.\n\nReference · Hazzard 8e, Ch. 58, pp. 880, 882, 884."
       }
     ],
     "content_changed": true,
@@ -49836,7 +49836,7 @@
     "id": "mcq-d508d06fd10848c4c580797c",
     "sourceIndex": 679,
     "kind": "practice",
-    "q": "A frail 79-year-old is on day 4 of admission for pneumonia. After intravenous fluids her weight is up 2 kg and her body mass index is 23. Albumin fell from 34 to 29 g/L with C-reactive protein 140 mg/L. She eats about 40% of each meal. What do her nutritional findings show?",
+    "q": "A frail 79-year-old is on day 4 of admission for pneumonia. After intravenous fluids her weight is up 2 kg and her body mass index is 23. Albumin fell from 3.4 to 2.9 g/dL with C-reactive protein 140 mg/L. She eats about 40% of each meal. What do her nutritional findings show?",
     "o": [
       "Her meal intake shows an energy shortfall",
       "Her weight gain shows adequate intake",
@@ -49848,7 +49848,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**During acute illness, fluid and inflammation distort weight and albumin, so recorded intake shows the nutritional deficit. Eating about 40% of each meal is below half of her needs.**\n\n**A. Her meal intake shows an energy shortfall.** Eating about 40% of each meal is below half of her estimated requirements, a shortfall that calls for nutritional support whatever her weight or albumin shows.\n**B. Her weight gain shows adequate intake.** The 2 kg rise followed intravenous fluids and reflects water. A steady gain over weeks without fluid loading would carry nutritional meaning.\n**C. Her albumin fall shows protein depletion.** Albumin is a negative acute-phase reactant, so a fall to 29 g/L with C-reactive protein of 140 mg/L reflects inflammation rather than intake. It marks illness severity, not short-term nutrition.\n**D. Her body mass index meets a malnutrition criterion.** Her body mass index of 23 is not low, and the 2 kg of intravenous fluid inflates it further. Only a low index would count.\n\nTrap: The albumin fall looks like protein depletion, but with C-reactive protein of 140 mg/L it tracks inflammation, not her intake.\n\nReference · Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status.",
+    "explanation": "**During acute illness, fluid and inflammation distort weight and albumin, so recorded intake shows the nutritional deficit. Eating about 40% of each meal is below half of her needs.**\n\n**A. Her meal intake shows an energy shortfall.** Eating about 40% of each meal is below half of her estimated requirements, a shortfall that calls for nutritional support whatever her weight or albumin shows.\n**B. Her weight gain shows adequate intake.** The 2 kg rise followed intravenous fluids and reflects water. A steady gain over weeks without fluid loading would carry nutritional meaning.\n**C. Her albumin fall shows protein depletion.** Albumin is a negative acute-phase reactant, so a fall to 2.9 g/dL with C-reactive protein of 140 mg/L reflects inflammation rather than intake. It marks illness severity, not short-term nutrition.\n**D. Her body mass index meets a malnutrition criterion.** Her body mass index of 23 is not low, and the 2 kg of intravenous fluid inflates it further. Only a low index would count.\n\nTrap: The albumin fall looks like protein depletion, but with C-reactive protein of 140 mg/L it tracks inflammation, not her intake.\n\nReference · Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status.",
     "ref": "Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status",
     "images": [],
     "topic": 3,
@@ -49857,12 +49857,12 @@
     "chapterTitle": "PRINCIPLES OF GERIATRIC ASSESSMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "release": "practice-rewrite-A4",
-      "route": "practice-rewrite",
+      "release": "v1014",
+      "route": "lastwalk-fix",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 8",
       "locator": "Hazzard 8e, ch. 8, pp. 119–120, Malnutrition and Weight Loss, and ch. 30, pp. 424–425, Assessment of Nutritional Status",
       "outcome": "VERIFIED",
-      "changedAt": "2026-12-16T03:13:43+00:00"
+      "changedAt": "2026-12-25T07:51:27+00:00"
     },
     "optionRationales": [
       [
@@ -49883,7 +49883,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Her albumin fall shows protein depletion.** Albumin is a negative acute-phase reactant, so a fall to 29 g/L with C-reactive protein of 140 mg/L reflects inflammation rather than intake. It marks illness severity, not short-term nutrition."
+          "body": ". Her albumin fall shows protein depletion.** Albumin is a negative acute-phase reactant, so a fall to 2.9 g/dL with C-reactive protein of 140 mg/L reflects inflammation rather than intake. It marks illness severity, not short-term nutrition."
         }
       ],
       [
@@ -49924,7 +49924,7 @@
     ],
     "content_changed": true,
     "he": {
-      "q": "בת 79, שברירית, ביום ה-4 לאשפוז בשל דלקת ריאות. לאחר מתן נוזלים תוך ורידיים משקלה עלה ב-2 ק\"ג, וה-BMI הוא 23. האלבומין ירד מ-34 ל-29 g/L, עם CRP 140 mg/L. היא אוכלת כ-40% מכל ארוחה. על מה מעידים הממצאים התזונתיים שלה?",
+      "q": "בת 79, שברירית, ביום ה-4 לאשפוז בשל דלקת ריאות. לאחר מתן נוזלים תוך ורידיים משקלה עלה ב-2 ק\"ג, וה-BMI הוא 23. האלבומין ירד מ-3.4 ל-2.9 g/dL, עם CRP 140 mg/L. היא אוכלת כ-40% מכל ארוחה. על מה מעידים הממצאים התזונתיים שלה?",
       "o": [
         "האכילה בארוחות מעידה על גירעון אנרגטי",
         "העלייה במשקל מעידה על צריכה מספקת",
@@ -50715,8 +50715,8 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 54, pp. 813, 814 and Ch. 99, pp. 1576, 1577. ADA Standards of Care in Diabetes 2026, section 5, Hypoglycemia",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 54, pp. 813, 814 and Ch. 99, pp. 1576, 1577, 1584. ADA Standards of Care in Diabetes 2027, section 5, Alcohol and Hypoglycemia",
       "outcome": "VERIFIED",
       "route": "giveaway",
       "release": "v961",
@@ -51198,8 +51198,8 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 54, p. 813 and ADA Standards of Care in Diabetes 2026, section 5, Retinopathy",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 54, p. 813 and ADA Standards of Care in Diabetes 2027, section 5, Resistance Activity and Retinopathy",
       "outcome": "VERIFIED",
       "release": "practice-cover-7",
       "route": "practice-cover",
@@ -53634,8 +53634,8 @@
     "chapterTitle": "SEXUALITY , SEXUAL FUNCTION, AND THE AGING MAN",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Hazzard 8e, Ch. 37, pp. 550, 551 and ADA Standards of Care 2026, section 12, Diabetic Autonomic Neuropathy and Cardiovascular Autonomic Neuropathy",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 37, pp. 550, 551 and ADA Standards of Care 2027, section 12, Diabetic Autonomic Neuropathy and Cardiovascular Autonomic Neuropathy",
       "outcome": "VERIFIED",
       "release": "v937",
       "route": "meaning2",
@@ -53914,8 +53914,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Ch. 99, pp. 1560, 1561 and ADA Standards of Care 2026, section 2, recommendation 2.4 and Confirming the Diagnosis",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1560, 1561 and ADA Standards of Care 2027, section 2, recommendation 2.4 and Confirming the Diagnosis",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -69111,7 +69111,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Gastroenterological Association and American College of Gastroenterology constipation guideline 2023",
-      "locator": "Hazzard 8e, Ch. 30, pp. 416–417, 421 and Ch. 87, pp. 1375–1376 and American Gastroenterological Association and American College of Gastroenterology constipation guideline 2023, recommendations 1 and 2, Gholami et al., Psyllium supplementation and lipid profiles 2025, and American Diabetes Association, Cardiovascular Disease and Risk Management 2026, pp. S223 and S228",
+      "locator": "Hazzard 8e, Ch. 30, pp. 416–417, 421 and Ch. 87, pp. 1375–1376 and American Gastroenterological Association and American College of Gastroenterology constipation guideline 2023, recommendations 1 and 2, Gholami et al., Psyllium supplementation and lipid profiles 2025, and American Diabetes Association, Cardiovascular Disease and Risk Management 2027, pp. S254 and S260",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -78662,7 +78662,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and FDA Seroquel prescribing information",
-      "locator": "Ch. 44, pp. 646, 661 and FDA Seroquel prescribing information, sections 5.16 and 7, FDA Neurontin prescribing information, sections 5.4 and 12.3, and ADA Standards of Care 2026, section 6, PDF p. 8",
+      "locator": "Hazzard 8e, Ch. 44, pp. 646, 661 and FDA Seroquel prescribing information, sections 5.16 and 7, FDA Neurontin prescribing information, sections 5.4 and 12.3, and ADA Standards of Care 2027, section 6, PDF p. 13",
       "outcome": "VERIFIED",
       "release": "practice-cover-23-review",
       "changedAt": "2026-12-16T04:31:11+00:00",
@@ -80167,8 +80167,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1568, 1576, 1579 and ADA Standards of Care 2026, section 13, recommendations 13.13 and 13.14 and Insulin Secretagogues",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1568, 1576, 1579 and ADA Standards of Care 2027, section 13, recommendations 13.13 and 13.14 and Insulin Secretagogues",
       "outcome": "VERIFIED",
       "release": "fix-agy-2412",
       "route": "fix-agy-2412",
@@ -82354,7 +82354,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Trajenta physician leaflet",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1577, 1579, 1580 and Trajenta physician leaflet, Israel, July 2024, sections 5.1 and 11.5, Januvia prescribing information, section 2.2, and American Diabetes Association, Older Adults 2026, p. S286",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1577, 1579, 1580 and Trajenta physician leaflet, Israel, July 2024, sections 5.1 and 11.5, Januvia prescribing information, section 2.2, and American Diabetes Association, Older Adults 2027, pp. S321–S322",
       "outcome": "VERIFIED",
       "release": "v932",
       "route": "meaning",
@@ -83767,7 +83767,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 882, 888, 889 and NICE CG103, Delirium, recommendations 1.4.9 and 1.7.4, NICE CG124, Hip fracture management, recommendations 1.3.3 and 1.3.7–1.3.8, and ADA 2026, Glycemic Goals, PDF p. 10",
+      "locator": "Hazzard 8e, Ch. 58, pp. 882, 888, 889 and NICE CG103, Delirium, recommendations 1.4.9 and 1.7.4, NICE CG124, Hip fracture management, recommendations 1.3.3 and 1.3.7–1.3.8, and ADA 2027, Glycemic Goals, PDF p. 16",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -85563,7 +85563,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Ch. 47, pp. 702, 712–714 and Hazzard 8e, Ch. 99, p. 1579, mirabegron prescribing information, section 7.2, Andrews et al. 2023, PMC10599802, Diagnosis of digoxin toxicity, prescribing information for apixaban and hydrochlorothiazide, and ADA Standards of Care 2026, section 16, PDF p. 2",
+      "locator": "Hazzard 8e, Ch. 47, pp. 712–714 and Hazzard 8e, Ch. 99, p. 1579, Hazzard 8e, pp. 586, 1332, mirabegron prescribing information, section 7.2, European product information for Betmiga (mirabegron), PDF p. 7, Andrews et al. 2023, PMC10599802, Diagnosis of digoxin toxicity, prescribing information for apixaban and hydrochlorothiazide, and ADA Standards of Care 2027, section 16, PDF p. 2",
       "outcome": "VERIFIED",
       "release": "practice-cover-23-review",
       "changedAt": "2026-12-16T04:31:11+00:00",
@@ -85945,7 +85945,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, p. 1576, and ADA Standards of Care 2026, section 6, Table 6.4 and section 13, recommendation 13.14a and Table 13.3",
+      "locator": "Hazzard 8e, Ch. 22, p. 315 and Hazzard 8e, Ch. 99, pp. 1576 and 1579, and ADA Standards of Care 2027, section 6, Table 6.5 and Hypoglycemia Treatment, and section 13, recommendation 13.14a and Table 13.3",
       "outcome": "VERIFIED",
       "release": "v937",
       "route": "meaning",
@@ -86412,8 +86412,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Hazzard 8e, Ch. 99, p. 1583. ADA Standards of Care 2026, section 6, Hypoglycemia Treatment and Glucagon",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 99, p. 1583. ADA Standards of Care 2027, section 6, Hypoglycemia Treatment and Glucagon",
       "outcome": "VERIFIED",
       "release": "v935",
       "route": "meaning",
@@ -90339,7 +90339,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and AGS Beers Criteria 2023",
-      "locator": "Ch. 22, pp. 304, 315 and AGS Beers Criteria 2023, Tables 2, 4 and 5, ADA Standards of Care 2026, sections 6 and 13, and FDA metformin labeling, Lactic Acidosis",
+      "locator": "Hazzard 8e, Ch. 22, pp. 304, 315 and AGS Beers Criteria 2023, Tables 2, 4 and 5, ADA Standards of Care 2027, sections 6 and 13, and FDA metformin labeling, Lactic Acidosis",
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "practice-cover-review-22",
@@ -98771,7 +98771,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 30, pp. 430, 432 and American Diabetes Association, Standards of Care in Diabetes 2026, section 16, Enteral and Parenteral Feedings, PDF pp. 3, 5, 7",
+      "locator": "Hazzard 8e, Ch. 30, pp. 430, 432 and American Diabetes Association, Standards of Care in Diabetes 2027, section 16, Enteral and Parenteral Feedings, PDF pp. 3, 5, 7",
       "outcome": "VERIFIED",
       "release": "practice-cover-26",
       "route": "practice-cover",
@@ -106864,8 +106864,8 @@
     "chapterTitle": "PERIOPERATIVE CARE: EVALUATION AND MANAGEMENT",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and American Diabetes Association 2026",
-      "locator": "Ch. 27, p. 376 and American Diabetes Association 2026, Diabetes Care in the Hospital, recommendations 16.4b and 16.8–16.10",
+      "source": "Hazzard 8e and American Diabetes Association 2027",
+      "locator": "Hazzard 8e, Ch. 27, p. 376 and American Diabetes Association 2027, Diabetes Care in the Hospital, recommendations 16.4b and 16.8–16.10",
       "outcome": "VERIFIED",
       "release": "practice-cover-review-25",
       "route": "practice-cover",
@@ -108094,7 +108094,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and AGS Beers Criteria 2023",
-      "locator": "Ch. 22, pp. 303, 304 and AGS Beers Criteria 2023, Tables 2 and 6, FDA nitrofurantoin macrocrystals labeling, sections 5.2 and 6, FDA lisinopril and hydrochlorothiazide labeling, Cough, and ADA Standards of Care 2026, section 13",
+      "locator": "Hazzard 8e, Ch. 22, pp. 303, 304 and AGS Beers Criteria 2023, Tables 2 and 6, FDA nitrofurantoin macrocrystals labeling, sections 5.2 and 6, FDA lisinopril and hydrochlorothiazide labeling, Cough, and ADA Standards of Care 2027, section 13",
       "outcome": "VERIFIED",
       "release": "practice-cover-22",
       "route": "practice-cover",
@@ -108654,7 +108654,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Geriatrics Society Beers Criteria 2023",
-      "locator": "Hazzard 8e, Ch. 22, pp. 312, 313 and American Geriatrics Society Beers Criteria 2023, Table 2, and American Diabetes Association Standards of Care 2026, sections 10 and 13",
+      "locator": "Hazzard 8e, Ch. 22, pp. 307, 312, 313 and American Geriatrics Society Beers Criteria 2023, Table 2, and American Diabetes Association Standards of Care 2027, sections 10 and 13",
       "outcome": "VERIFIED",
       "release": "v932",
       "route": "meaning",
@@ -109116,8 +109116,8 @@
     "chapterTitle": "MEDICATION PRESCRIBING AND DE-PRESCRIBING",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and American Diabetes Association 2026",
-      "locator": "Ch. 22, p. 313 and American Diabetes Association 2026, Older Adults, recommendation 13.14, and Gloucestershire Hospitals NHS, How to adjust your insulin dose with basal bolus regime, pp. 3–4",
+      "source": "Hazzard 8e and American Diabetes Association 2027",
+      "locator": "Hazzard 8e, Ch. 22, p. 313 and American Diabetes Association 2027, Older Adults, recommendation 13.14, and Gloucestershire Hospitals NHS, How to adjust your insulin dose with basal bolus regime, pp. 3–4",
       "outcome": "VERIFIED",
       "route": "practice-cover",
       "release": "practice-cover-review-22",
@@ -111463,8 +111463,8 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1581, 1585 and ADA Standards of Care 2026, section 13, Treatment in Post-Acute and Long-Term Care Settings",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1581, 1585 and ADA Standards of Care 2027, section 13, Treatment in Post-Acute and Long-Term Care Settings",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -111747,7 +111747,7 @@
       "release": "v963",
       "route": "closeout",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 49",
-      "locator": "Hazzard 8e, pp. 737, 824, 1576, 1578, 1580, Table 99-11 and American Diabetes Association, Diabetes Care 2026, Sections 6 and 13, Table 6.4 and recommendation 13.14a",
+      "locator": "Hazzard 8e, pp. 737, 824, 1576, 1578, 1580, Table 99-11 and American Diabetes Association, Diabetes Care 2027, Sections 6 and 13, Table 6.5 and recommendation 13.14a",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-22T21:52:01+00:00",
       "blindTest": "two-step decision"
@@ -119394,8 +119394,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1568, 1581 and ADA Standards of Care 2026, section 13, Insulin Therapy",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1568, 1581 and ADA Standards of Care 2027, section 13, Insulin Therapy",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -124373,7 +124373,7 @@
     "id": "mcq-471a6c91ecc4b8947edbc42e",
     "sourceIndex": 1472,
     "kind": "practice",
-    "q": "An 88-year-old man with heart failure is admitted with pneumonia. After diuresis he returns to his usual weight without edema. His intake is unchanged and urine dipsticks are negative, yet albumin falls from 35 to 23 g/L in three days. Which explanation best fits?",
+    "q": "An 88-year-old man with heart failure is admitted with pneumonia. After diuresis he returns to his usual weight without edema. His intake is unchanged and urine dipsticks are negative, yet albumin falls from 3.5 to 2.3 g/dL in three days. Which explanation best fits?",
     "o": [
       "Inflammation is lowering albumin",
       "Dietary protein intake is inadequate",
@@ -124385,7 +124385,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Acute inflammation can lower albumin rapidly through redistribution and reduced synthesis. A fall over three days during pneumonia need not reflect failure of nutritional support.**\n\n**A. Inflammation is lowering albumin.** Inflammation can suppress albumin synthesis and produce concentrations of 25 g/L or less. His fall to 23 g/L in three days fits the rapid changes seen during serious infection.\n**B. Dietary protein intake is inadequate.** A dietary deficit would be more plausible with sustained low intake. Albumin is too nonspecific to diagnose a protein deficit during acute illness.\n**C. Urinary protein loss has increased.** Nephrotic protein loss can produce sustained hypoalbuminemia. The absence of protein on urinalysis argues against this degree of urinary loss.\n**D. Fluid retention is diluting albumin.** Congestion can raise body weight and obscure tissue loss. His edema resolved while albumin fell, which argues against increasing dilution.\n\nTrap: Dietary protein intake is an understandable concern, but albumin is unreliable for judging feeding adequacy while inflammation is active.\n\nReference · Hazzard 8e, Ch. 30, pp. 422–425 and Jensen et al., Global Leadership Initiative on Malnutrition five-year update 2025, Table 3.",
+    "explanation": "**Acute inflammation can lower albumin rapidly through redistribution and reduced synthesis. A fall over three days during pneumonia need not reflect failure of nutritional support.**\n\n**A. Inflammation is lowering albumin.** Inflammation can suppress albumin synthesis and produce concentrations of 2.5 g/dL or less. His fall to 2.3 g/dL in three days fits the rapid changes seen during serious infection.\n**B. Dietary protein intake is inadequate.** A dietary deficit would be more plausible with sustained low intake. Albumin is too nonspecific to diagnose a protein deficit during acute illness.\n**C. Urinary protein loss has increased.** Nephrotic protein loss can produce sustained hypoalbuminemia. The absence of protein on urinalysis argues against this degree of urinary loss.\n**D. Fluid retention is diluting albumin.** Congestion can raise body weight and obscure tissue loss. His edema resolved while albumin fell, which argues against increasing dilution.\n\nTrap: Dietary protein intake is an understandable concern, but albumin is unreliable for judging feeding adequacy while inflammation is active.\n\nReference · Hazzard 8e, Ch. 30, pp. 422–425 and Jensen et al., Global Leadership Initiative on Malnutrition five-year update 2025, Table 3.",
     "ref": "Hazzard 8e, Ch. 30, pp. 422–425 and Jensen et al., Global Leadership Initiative on Malnutrition five-year update 2025, Table 3",
     "images": [],
     "topic": 9,
@@ -124397,16 +124397,16 @@
       "source": "Hazzard 8e and Jensen et al.",
       "locator": "Ch. 30, pp. 422–425 and Jensen et al., Global Leadership Initiative on Malnutrition five-year update 2025, Table 3",
       "outcome": "VERIFIED",
-      "release": "practice-cover-review-26",
-      "route": "practice-cover",
-      "changedAt": "2026-12-16T05:23:28+00:00"
+      "release": "v1014",
+      "route": "lastwalk-fix",
+      "changedAt": "2026-12-25T07:51:27+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Inflammation is lowering albumin.** Inflammation can suppress albumin synthesis and produce concentrations of 25 g/L or less. His fall to 23 g/L in three days fits the rapid changes seen during serious infection."
+          "body": ". Inflammation is lowering albumin.** Inflammation can suppress albumin synthesis and produce concentrations of 2.5 g/dL or less. His fall to 2.3 g/dL in three days fits the rapid changes seen during serious infection."
         }
       ],
       [
@@ -125233,8 +125233,8 @@
     "sourceType": "Hazzard practice",
     "topics": [],
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
-      "locator": "Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2026, section 5, Physical Activity, Hypoglycemia",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
+      "locator": "Hazzard 8e, Ch. 55, pp. 824, 825 and ADA Standards of Care 2027, section 5, Physical Activity, Hypoglycemia",
       "outcome": "VERIFIED",
       "release": "unpark-v828",
       "route": "unpark",
@@ -125428,7 +125428,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Hazzard 8e, Ch. 99, p. 1574; American Diabetes Association, Standards of Care 2026, Older Adults, recommendations 13.5 and 13.6, pp. S281–S282; and Harrison 22e, Ch. 416, pp. 3207, 3209, 3210",
+      "locator": "Hazzard 8e, Ch. 99, p. 1574; American Diabetes Association, Standards of Care 2027, Older Adults, recommendations 13.5 and 13.6, p. S316; and Harrison 22e, Ch. 416, pp. 3207, 3209, 3210",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -127022,7 +127022,7 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care 2026",
+      "source": "Hazzard 8e and ADA Standards of Care 2027",
       "locator": "Hazzard 8e, Ch. 99, pp. 1576, 1577 and Ch. 59, pp. 905, 911, 912",
       "outcome": "VERIFIED",
       "release": "v935",
@@ -130124,8 +130124,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2026, Table 6.4",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, p. 1583 and ADA Standards of Care in Diabetes 2027, Table 6.5",
       "outcome": "VERIFIED",
       "release": "v938",
       "route": "meaning",
@@ -136863,8 +136863,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, pp. 1576, 1579, 1581 and ADA Standards of Care in Diabetes 2026, recommendations 16.4b, 16.8b and 16.10",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1576, 1579, 1581 and ADA Standards of Care in Diabetes 2027, recommendations 16.4b, 16.8b and 16.10, section 13, Metformin, and section 16, Noncritical Care Setting",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -150228,7 +150228,7 @@
       "release": "practice-rewrite-26-fix",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 74",
-      "locator": "Hazzard 8e, ch. 74, pp. 1141–1142, ch. 76, p. 1186 and ch. 77, p. 1201. American Diabetes Association, Standards of Care 2026, Older Adults, PDF pp. 7 and 16",
+      "locator": "Hazzard 8e, ch. 74, pp. 1141–1142, ch. 76, p. 1186 and ch. 77, p. 1201. American Diabetes Association, Standards of Care 2027, Older Adults, PDF pp. 9 and 17",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-16T05:00:19+00:00"
     },
@@ -151448,7 +151448,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1583–1584 and Ch. 45, p. 667, Ch. 77, p. 1200, Ch. 81, p. 1256, Toprol-XL prescribing information, section 5.7, and American Diabetes Association, Glycemic Goals 2026, p. S139",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1583–1584 and Ch. 45, p. 667, Ch. 77, p. 1200, Ch. 81, p. 1256, Toprol-XL prescribing information, section 5.7, and American Diabetes Association, Glycemic Goals 2027, pp. S156, S158",
       "outcome": "VERIFIED",
       "release": "practice-cover-B7",
       "route": "practice-cover",
@@ -159604,8 +159604,8 @@
     "chapterTitle": "Diabetes Mellitus",
     "sourceType": "Hazzard practice",
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2026, recommendations 10.33 to 10.36 and Primary Prevention",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, recommendations 10.32 to 10.35 and Primary Prevention",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -166257,7 +166257,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, p. 1571 and American Diabetes Association, Cardiovascular Disease and Risk Management 2026, recommendations 10.26 to 10.31, pp. S223–S227",
+      "locator": "Hazzard 8e, Ch. 99, p. 1571 and American Diabetes Association, Cardiovascular Disease and Risk Management 2027, recommendations 10.25 to 10.31, pp. S255, S260",
       "outcome": "VERIFIED",
       "release": "practice-cover-23",
       "route": "practice-cover",
@@ -177776,7 +177776,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2026, recommendations 10.29 to 10.32",
+      "locator": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, recommendations 10.28 to 10.31",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -177961,7 +177961,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 39, p. 589 and Hazzard 8e, Ch. 99, pp. 1560, 1577 to 1580 and 1583, and American Diabetes Association Standards of Care 2026, section 13, Older Adults",
+      "locator": "Hazzard 8e, Ch. 39, p. 589 and Hazzard 8e, Ch. 99, pp. 1560, 1577 to 1580 and 1583, and American Diabetes Association Standards of Care 2027, section 13, Older Adults",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -224096,7 +224096,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 47, p. 716 and Hazzard 8e, Ch. 99, pp. 1573, 1577 and ADA Standards of Care in Diabetes 2026, section 12, Gastrointestinal Neuropathies",
+      "locator": "Hazzard 8e, Ch. 47, p. 716 and Hazzard 8e, Ch. 99, pp. 1573, 1577 and ADA Standards of Care in Diabetes 2027, section 12, Gastrointestinal Neuropathies",
       "outcome": "VERIFIED",
       "release": "v961",
       "route": "giveaway",
@@ -224291,7 +224291,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 47, pp. 703, 716 and Hazzard 8e, Ch. 99, p. 1577, Table 99-11, and American Diabetes Association, Older Adults 2026, Metformin, p. S286, and NICE CG49, recommendations 1.3.6–1.3.7",
+      "locator": "Hazzard 8e, Ch. 47, pp. 703, 716 and Hazzard 8e, Ch. 99, p. 1577, Table 99-11, and American Diabetes Association, Older Adults 2027, Metformin, p. S321, and NICE CG49, recommendations 1.3.6–1.3.7",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -230452,7 +230452,7 @@
       3
     ],
     "t": "2026-Jun-Subspec",
-    "explanation": "**Adults with diabetes should do at least 150 minutes a week of moderate-intensity aerobic activity, spread over at least 3 days, with no more than 2 consecutive days without exercise.**\n\n**A. פעילות גופנית אירובית בעצימות גבוהה למשך 75 דקות לשבוע לפחות ללא הגבלה על רצף ימי המנוחה.** A weekly 75 minutes of vigorous activity, with nothing said about rest days, is the European alternative in type 2 diabetes to 150 minutes of moderate activity. The American recommendation asked about here is at least 150 minutes a week of moderate-intensity activity, with no more than 2 consecutive days without exercise.\n**B. פעילות גופנית אירובית בעצימות גבוהה למשך 75 דקות לשבוע לפחות הפרוסות על 3 ימים לפחות עם מקסימום יומיים ללא פעילות.** Spreading activity over at least 3 days fits, but the recommended target is at least 150 minutes weekly of moderate-intensity aerobic activity rather than 75 minutes vigorous. Vigorous activity totalling 75 to 150 minutes a week belongs to the general advice for older adults, as an alternative to moderate activity.\n**C. פעילות גופנית אירובית בעצימות מתונה למשך 150 דקות לשבוע לפחות ללא הגבלה על רצף ימי המנוחה.** The amount is right, but in diabetes no more than 2 days should pass between exercise sessions, in order to decrease insulin resistance. For adults in general, the 150 minutes of moderate activity a week are only preferably spread through the week.\n**D. פעילות גופנית אירובית בעצימות מתונה למשך 150 דקות לשבוע לפחות הפרוסות על 3 ימים לפחות עם מקסימום יומיים ללא פעילות.** This plan satisfies the weekly aerobic duration, frequency, and maximum 2-day rest interval for diabetes management.\n\nTrap: The 150 minutes without a limit on rest days is tempting because the amount is right, but no more than 2 consecutive days should pass without exercise.\n\nKey note: The American Diabetes Association also says that 75 minutes a week of vigorous activity may provide similar cardioprotective and metabolic benefits for adults able to run steadily at 9.7 km/h for 25 minutes, but its recommendation for most adults with diabetes is at least 150 minutes a week.\n\nReference · Hazzard 8e, ch. 99, p. 1574; Hazzard 8e, p. 813; Harrison 22e, p. 11; American Diabetes Association, Facilitating Positive Health Behaviors, Diabetes Care 2026, Aerobic Activity; American Diabetes Association, Physical Activity/Exercise and Diabetes, Diabetes Care 2016, PDF p. 6; European Society of Cardiology, diabetes guideline, 2023, PDF p. 21.",
+    "explanation": "**Adults with diabetes should do at least 150 minutes a week of moderate-intensity aerobic activity, spread over at least 3 days, with no more than 2 consecutive days without exercise.**\n\n**A. פעילות גופנית אירובית בעצימות גבוהה למשך 75 דקות לשבוע לפחות ללא הגבלה על רצף ימי המנוחה.** A weekly 75 minutes of vigorous activity, with nothing said about rest days, is the European alternative in type 2 diabetes to 150 minutes of moderate activity. The American recommendation asked about here is at least 150 minutes a week of moderate-intensity activity, with no more than 2 consecutive days without exercise.\n**B. פעילות גופנית אירובית בעצימות גבוהה למשך 75 דקות לשבוע לפחות הפרוסות על 3 ימים לפחות עם מקסימום יומיים ללא פעילות.** Spreading activity over at least 3 days fits, but the recommended target is at least 150 minutes weekly of moderate-intensity aerobic activity rather than 75 minutes vigorous. Vigorous activity totalling 75 to 150 minutes a week belongs to the general advice for older adults, as an alternative to moderate activity.\n**C. פעילות גופנית אירובית בעצימות מתונה למשך 150 דקות לשבוע לפחות ללא הגבלה על רצף ימי המנוחה.** The amount is right, but in diabetes no more than 2 days should pass between exercise sessions, to increase insulin sensitivity. For adults in general, the 150 minutes of moderate activity a week are only preferably spread through the week.\n**D. פעילות גופנית אירובית בעצימות מתונה למשך 150 דקות לשבוע לפחות הפרוסות על 3 ימים לפחות עם מקסימום יומיים ללא פעילות.** This plan satisfies the weekly aerobic duration, frequency, and maximum 2-day rest interval for diabetes management.\n\nTrap: The 150 minutes without a limit on rest days is tempting because the amount is right, but no more than 2 consecutive days should pass without exercise.\n\nKey note: The American Diabetes Association also says that 75 minutes a week of vigorous activity may provide similar cardioprotective and metabolic benefits for adults able to run steadily at 9.7 km/h for 25 minutes, but its recommendation for most adults with diabetes is at least 150 minutes a week.\n\nReference · Hazzard 8e, ch. 99, p. 1574; Hazzard 8e, p. 813; Harrison 22e, p. 11; American Diabetes Association, Facilitating Positive Health Behaviors, Diabetes Care 2027, Aerobic Activity, PDF p. 18; American Diabetes Association, Physical Activity/Exercise and Diabetes, Diabetes Care 2016, PDF p. 6; European Society of Cardiology, diabetes guideline, 2023, PDF p. 21.",
     "ref": "Hazzard 8e · p. 1574",
     "images": [],
     "topic": 22,
@@ -230484,7 +230484,7 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". פעילות גופנית אירובית בעצימות מתונה למשך 150 דקות לשבוע לפחות ללא הגבלה על רצף ימי המנוחה.** The amount is right, but in diabetes no more than 2 days should pass between exercise sessions, in order to decrease insulin resistance. For adults in general, the 150 minutes of moderate activity a week are only preferably spread through the week."
+          "body": ". פעילות גופנית אירובית בעצימות מתונה למשך 150 דקות לשבוע לפחות ללא הגבלה על רצף ימי המנוחה.** The amount is right, but in diabetes no more than 2 days should pass between exercise sessions, to increase insulin sensitivity. For adults in general, the 150 minutes of moderate activity a week are only preferably spread through the week."
         }
       ],
       [
@@ -230520,7 +230520,7 @@
         ]
       },
       {
-        "text": "\nTrap: The 150 minutes without a limit on rest days is tempting because the amount is right, but no more than 2 consecutive days should pass without exercise.\n\nKey note: The American Diabetes Association also says that 75 minutes a week of vigorous activity may provide similar cardioprotective and metabolic benefits for adults able to run steadily at 9.7 km/h for 25 minutes, but its recommendation for most adults with diabetes is at least 150 minutes a week.\n\nReference · Hazzard 8e, ch. 99, p. 1574; Hazzard 8e, p. 813; Harrison 22e, p. 11; American Diabetes Association, Facilitating Positive Health Behaviors, Diabetes Care 2026, Aerobic Activity; American Diabetes Association, Physical Activity/Exercise and Diabetes, Diabetes Care 2016, PDF p. 6; European Society of Cardiology, diabetes guideline, 2023, PDF p. 21."
+        "text": "\nTrap: The 150 minutes without a limit on rest days is tempting because the amount is right, but no more than 2 consecutive days should pass without exercise.\n\nKey note: The American Diabetes Association also says that 75 minutes a week of vigorous activity may provide similar cardioprotective and metabolic benefits for adults able to run steadily at 9.7 km/h for 25 minutes, but its recommendation for most adults with diabetes is at least 150 minutes a week.\n\nReference · Hazzard 8e, ch. 99, p. 1574; Hazzard 8e, p. 813; Harrison 22e, p. 11; American Diabetes Association, Facilitating Positive Health Behaviors, Diabetes Care 2027, Aerobic Activity, PDF p. 18; American Diabetes Association, Physical Activity/Exercise and Diabetes, Diabetes Care 2016, PDF p. 6; European Society of Cardiology, diabetes guideline, 2023, PDF p. 21."
       }
     ],
     "sourceOptionOrder": true
@@ -248800,7 +248800,7 @@
       "release": "exam-2412",
       "route": "exam-2412",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 59",
-      "locator": "Hazzard 8e, Ch. 59, pp. 905, 906. ADA Standards of Care 2026, section 13, Metformin, PDF p. 10",
+      "locator": "Hazzard 8e, Ch. 59, pp. 905, 906. ADA Standards of Care 2027, section 13, Metformin, PDF p. 11",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-24T09:42:33+00:00",
       "blindTest": "two-step decision"
@@ -253161,8 +253161,8 @@
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, pp. 1573, 1574 and ADA Standards of Care in Diabetes 2026, section 5, Peripheral Neuropathy",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1573, 1574 and ADA Standards of Care in Diabetes 2027, section 5, Peripheral Neuropathy",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -253198,7 +253198,7 @@
     "drillNumber": 2,
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1563, 1566, 1581 and ADA Standards of Care in Diabetes 2026, Figure 2.1 and Classification",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1563, 1566, 1581 and ADA Standards of Care in Diabetes 2027, Figure 2.1 and Classification",
       "outcome": "VERIFIED",
       "release": "practice-cover-B7",
       "route": "practice-cover",
@@ -253291,8 +253291,8 @@
     "source": "drill",
     "drillNumber": 3,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, p. 1567 and ADA Standards of Care in Diabetes 2026, section 12, Diabetic Peripheral Neuropathy",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, p. 1567 and ADA Standards of Care in Diabetes 2027, section 12, Diabetic Peripheral Neuropathy",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -253385,8 +253385,8 @@
     "source": "drill",
     "drillNumber": 4,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 99, p. 1561 and ADA Standards of Care in Diabetes 2026, recommendation 2.16b. Lithium carbonate prescribing information 2026, section 2.1. Divalproex sodium prescribing information 2026, boxed warning",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, p. 1561 and ADA Standards of Care in Diabetes 2027, recommendation 2.16. Lithium carbonate prescribing information 2026, section 2.1. Divalproex sodium prescribing information 2026, boxed warning",
       "outcome": "VERIFIED",
       "release": "v935",
       "route": "meaning",
@@ -253480,8 +253480,8 @@
     "source": "drill",
     "drillNumber": 5,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, pp. 1560, 1561 and ADA Standards of Care in Diabetes 2026, Confirming the Diagnosis",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1560, 1561 and ADA Standards of Care in Diabetes 2027, Confirming the Diagnosis",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -253574,8 +253574,8 @@
     "source": "drill",
     "drillNumber": 8,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2026, section 13, Neurocognitive Function",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, p. 1568 and ADA Standards of Care in Diabetes 2027, section 13, Neurocognitive Function",
       "outcome": "VERIFIED",
       "release": "v961",
       "route": "giveaway",
@@ -253736,8 +253736,8 @@
       }
     ],
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1571, 1576 and ADA Standards of Care in Diabetes 2026, recommendation 13.7a",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1571, 1576 and ADA Standards of Care in Diabetes 2027, recommendation 13.7a",
       "outcome": "VERIFIED",
       "release": "v935",
       "route": "meaning",
@@ -253773,8 +253773,8 @@
     "source": "drill",
     "drillNumber": 11,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Ch. 99, pp. 1577, 1578, 1579, 1580 and ADA Standards of Care in Diabetes 2026, section 13, Pharmacologic Therapy",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1577, 1578, 1579, 1580 and ADA Standards of Care in Diabetes 2027, section 13, Pharmacologic Therapy",
       "outcome": "VERIFIED",
       "release": "practice-cover-10",
       "route": "practice-cover",
@@ -253867,8 +253867,8 @@
     "source": "drill",
     "drillNumber": 12,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1576, 1581 and ADA Standards of Care in Diabetes 2026, sections 13 and 16, recommendation 16.8a",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1576, 1581 and ADA Standards of Care in Diabetes 2027, sections 13 and 16, recommendation 16.8a",
       "outcome": "VERIFIED",
       "release": "v932",
       "route": "meaning",
@@ -254021,7 +254021,7 @@
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1567, 1571, 1572 and Israeli Medical Association position paper on hypertension in older adults 2026, p. 8, and ADA Standards of Care in Diabetes 2026, recommendation 13.9",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1567, 1571, 1572 and Israeli Medical Association position paper on hypertension in older adults 2026, p. 8, and ADA Standards of Care in Diabetes 2027, recommendation 13.9, and KDIGO chronic kidney disease guideline 2024, PDF p. 44, and Juraschek et al., Hypertension 2024, Antihypertensive classes and Practical steps to manage orthostatic hypotension",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -254056,8 +254056,8 @@
     "source": "drill",
     "drillNumber": 15,
     "sourceChecked": {
-      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2026",
-      "locator": "Hazzard 8e, Ch. 30, pp. 410, 428, 429, Ch. 99, p. 1585 and ADA Standards of Care in Diabetes 2026, section 13, Nutritional Considerations",
+      "source": "Hazzard 8e and ADA Standards of Care in Diabetes 2027",
+      "locator": "Hazzard 8e, Ch. 30, pp. 410, 428, 429, Ch. 99, p. 1585 and ADA Standards of Care in Diabetes 2027, section 13, Nutritional Considerations",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -255194,7 +255194,7 @@
       "release": "practice-rewrite-21",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 44",
-      "locator": "Hazzard 8e, ch. 44, pp. 651–653. Winkelman et al., Journal of Clinical Sleep Medicine 2025, Good practice statement and Discussion. Metoclopramide prescribing information, section 5.7. American Diabetes Association, Older Adults, Diabetes Care 2026, PDF p. 10. Ishani et al., New England Journal of Medicine 2022, Results",
+      "locator": "Hazzard 8e, ch. 44, pp. 651–653. Winkelman et al., Journal of Clinical Sleep Medicine 2025, Good practice statement and Discussion. Metoclopramide prescribing information, section 5.7. American Diabetes Association, Older Adults, Diabetes Care 2027, PDF p. 11. Ishani et al., New England Journal of Medicine 2022, Results",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-16T01:43:58+00:00"
     },
@@ -269697,7 +269697,7 @@
     ],
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
+      "locator": "Hazzard 8e, Ch. 102, pp. 1632, 1634, 1636 and Hazzard 8e, Ch. 52, p. 782, Gornik et al., 2024 peripheral artery disease guideline, section 3.1, and American Diabetes Association Standards of Care 2027, section 12, Diabetic Peripheral Neuropathy",
       "outcome": "VERIFIED",
       "release": "practice-cover-B8",
       "route": "practice-cover",
@@ -270743,7 +270743,7 @@
       "release": "practice-rewrite-25",
       "route": "practice-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 106",
-      "locator": "Hazzard 8e, pp. 1579, 1583, 1703, 1709, 1711, Table 106-6, American Diabetes Association, Diabetes Care 2026, section 6, Hypoglycemia, and warfarin prescribing information 2026, section 7",
+      "locator": "Hazzard 8e, pp. 1579, 1583, 1703, 1709, 1711, Table 106-6, American Diabetes Association, Diabetes Care 2027, section 6, Hypoglycemia, and warfarin prescribing information 2026, section 7",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-16T02:39:59+00:00"
     }
@@ -504511,7 +504511,7 @@
       "release": "v963",
       "route": "closeout",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 85",
-      "locator": "Hazzard 8e, ch. 85, pp. 1325–1327 and 1330. Harrison 22e, ch. 48, p. 301. Chey et al., American Journal of Gastroenterology 2024, p. 1734. American Diabetes Association, Standards of Care in Diabetes 2026, section 12, Gastrointestinal Neuropathies",
+      "locator": "Hazzard 8e, ch. 85, pp. 1325–1327 and 1330. Harrison 22e, ch. 48, p. 301. Chey et al., American Journal of Gastroenterology 2024, p. 1734. American Diabetes Association, Standards of Care in Diabetes 2027, section 12, Gastrointestinal Neuropathies",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-22T21:52:01+00:00",
       "blindTest": "two-step decision"
@@ -509071,7 +509071,7 @@
       "release": "v932",
       "route": "meaning",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 15",
-      "locator": "Hazzard 8e, Ch. 15, p. 218 and Ch. 99, pp. 1576–1580, Table 99-11. American Diabetes Association Standards of Care 2026, section 6, Hypoglycemia Treatment",
+      "locator": "Hazzard 8e, Ch. 15, p. 218 and Ch. 99, pp. 1576–1580, Table 99-11. American Diabetes Association Standards of Care 2027, section 6, Hypoglycemia Treatment",
       "outcome": "VERIFIED",
       "changedAt": "2026-12-20T12:43:32+00:00",
       "blindTest": "two-step decision"
@@ -516581,7 +516581,7 @@
     "accepted": [
       1
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**New errors in diabetes self-care warrant repeat cognitive screening between annual visits. A positive result should prompt diagnostic evaluation.**\n\n**A. Repeat pen training before reassessment.** Correct pen handling does not establish that he can calculate doses or coordinate insulin with meals.\n**B. Repeat screening at this visit.** Changes in calculation and meal planning can reveal cognitive difficulty despite preserved manual technique.\n**C. Diagnose dementia from the dosing errors.** These problems justify screening but do not substitute for a diagnostic evaluation.\n**D. Wait for the next annual screen.** The annual interval applies to routine screening, while new medication errors justify earlier assessment.\n\nTrap: The next annual screen would be too late because new self-care problems warrant assessment when they emerge.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.3 and Neurocognitive Function, PDF pp. 2, 5.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.3 and Neurocognitive Function, PDF pp. 2, 5",
     "images": [],
@@ -516594,7 +516594,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.3 and Neurocognitive Function, PDF pp. 2, 5",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.3 and Neurocognitive Function, PDF pp. 2, 5",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -516684,7 +516684,7 @@
     "accepted": [
       0
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**The target for time below 70 mg/dL is strictly under 1% in this health category. Her time in range meets the minimum of 50% and glycated hemoglobin is below 8.0%.**\n\n**A. Excess exposure to low glucose.** Mild cognitive impairment places her in the intermediate group. Her 3% below 70 mg/dL exceeds the goal of less than 1%.\n**B. Excess average glucose exposure.** Her glycated hemoglobin of 7.8% meets the usual intermediate goal of below 8.0%. It would exceed the goal of below 7.0% to 7.5% for healthy older adults with intact cognitive and functional status.\n**C. Acceptable results throughout.** The other targets are met, but 3% below 70 mg/dL exceeds the goal of less than 1%. With time below 70 mg/dL under 1%, her 61% in range and glycated hemoglobin of 7.8% would make the results acceptable throughout.\n**D. Too little time within range.** Her 61% exceeds the intermediate minimum of 50%. It would be too little for a healthy older adult, whose goal is at least 70%.\n\nTrap: Acceptable results throughout is tempting because 3% is within the goal of at most 4% for healthy older adults, but mild cognitive impairment places her in the intermediate group.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.7b and Table 13.2, PDF pp. 7, 8.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.7b and Table 13.2, PDF pp. 7, 8",
     "images": [],
@@ -516697,7 +516697,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.7b and Table 13.2, PDF pp. 6, 8",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.7b and Table 13.2, PDF pp. 7, 8",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -516778,7 +516778,7 @@
     "accepted": [
       0
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Erythropoietin and kidney failure can make glycated hemoglobin unreliable. In dialysis, use measured glucose patterns to avoid hypoglycemia and symptomatic hyperglycemia.**\n\n**A. Daily glucose profile.** Direct readings remain informative when red cell turnover changes. His show a value before supper that is below the premeal goal of 100 to 180 mg/dL for a patient on dialysis.\n**B. Fasting glucose readings.** Basal insulin is usually titrated on fasting glucose, and his fasting value is within goal. His value before supper is below goal, and fasting readings alone would miss it.\n**C. Glycated hemoglobin trend.** A fall after erythropoietin may reflect altered red cell turnover even when actual glucose exposure is stable.\n**D. Symptoms of hypoglycemia.** Some patients go from normal function to severe hypoglycemia without warning symptoms. Waiting for symptoms is unsafe with insulin.\n\nTrap: Following the glycated hemoglobin trend is tempting because the fall seems to show overtreatment, but erythropoietin alters red cell turnover while his home glucose readings are stable.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584",
     "images": [],
@@ -516791,7 +516791,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 13 and Hazzard 8e, pp. 1571, 1574, 1584",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, Figure 13.3 and Treatment Goals, PDF pp. 7, 8, 14 and Hazzard 8e, pp. 1571, 1574, 1584",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -516882,7 +516882,7 @@
     "accepted": [
       2
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**When acute illness has resolved and pre-admission glycated hemoglobin was at goal, the pre-admission regimen is resumed at discharge. Hers was 7.0% on tablets, and her kidneys have recovered.**\n\n**A. Linagliptin alone.** Omitting metformin fits an eGFR below 30, whereas hers has recovered to 70.\n**B. Once-daily basal insulin from a nurse.** Once-daily basal insulin given by a nurse fits a glycated hemoglobin well above goal on tablets before admission, whereas hers was 7.0%.\n**C. Metformin with linagliptin.** Her tablets kept glycated hemoglobin at 7.0%, the surgical stress that needed insulin has passed and she cannot inject, so they are resumed under glucose monitoring.\n**D. Continued basal-bolus insulin.** Multiple daily injections fit ongoing acute illness or high insulin needs, whereas her needs have fallen and she cannot inject herself.\n\nTrap: Continued basal-bolus insulin may seem safest after surgical insulin needs, but her requirements have fallen and she cannot give injections herself.\n\nReference · American Diabetes Association, Standards of Care in Diabetes 2027, Older Adults, Table 13.3, PDF p. 15, Pharmacologic Approaches, section 9, and Diabetes Care in the Hospital, section 16, transition to discharge.",
     "ref": "American Diabetes Association, Standards of Care in Diabetes 2027, Older Adults, Table 13.3, PDF p. 15, Pharmacologic Approaches, section 9, and Diabetes Care in the Hospital, section 16, transition to discharge",
     "images": [],
@@ -516895,7 +516895,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Standards of Care in Diabetes 2026, Older Adults, Table 13.3, PDF p. 14, Pharmacologic Approaches, section 9, and Diabetes Care in the Hospital, section 16, transition to discharge",
+      "locator": "American Diabetes Association, Standards of Care in Diabetes 2027, Older Adults, Table 13.3, PDF p. 15, Pharmacologic Approaches, section 9, and Diabetes Care in the Hospital, section 16, transition to discharge",
       "outcome": "VERIFIED",
       "release": "v932",
       "route": "meaning",
@@ -516986,7 +516986,7 @@
     "accepted": [
       2
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Loss of caregiver support warrants simplification. Convert premixed insulin to a reduced morning basal dose, then use fasting glucose to guide adjustment.**\n\n**A. Replace the mixture with mealtime doses.** A multiple-injection plan increases the need for reliable support just as that support has declined.\n**B. Combine both premixed doses at breakfast.** The conversion uses basal insulin rather than delivering both doses of the mixture together.\n**C. Use a once-daily basal analogue.** Morning supervision matches a once-daily basal plan, initially using 70% of the total daily premixed dose.\n**D. Preserve the evening injection unchanged.** Keeping the second injection leaves a dose without the assistance she requires.\n\nTrap: Combining premixed doses at breakfast reduces the number of injections but retains a mealtime component that the basal conversion removes.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 13–15.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 13–15",
     "images": [],
@@ -516999,7 +516999,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 12–14",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 13–15",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -517089,7 +517089,7 @@
     "accepted": [
       1
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**A small mealtime insulin requirement can often be replaced by noninsulin treatment. Preserve the supported basal injection while monitoring the response.**\n\n**A. Replace glargine with noninsulin therapy.** This removes the supported injection while leaving him to manage the difficult mealtime injections.\n**B. Replace aspart with noninsulin therapy.** Each meal requires less than the 10-unit ceiling for stopping prandial insulin when a noninsulin agent is added.\n**C. Replace fixed doses with carbohydrate calculations.** Individual calculations increase complexity without relieving the difficulty of handling multiple injections.\n**D. Reduce the volume of each aspart dose.** Smaller doses still require separate injections and leave the manual burden unchanged.\n\nTrap: Reducing the volume of each dose may lower insulin exposure but does not reduce the number of injections he must handle.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 13–15.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 13–15",
     "images": [],
@@ -517102,7 +517102,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 12–14",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Therapy, Figure 13.3 and Table 13.3, PDF pp. 13–15",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -517192,7 +517192,7 @@
     "accepted": [
       0
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Metformin is contraindicated once the eGFR is stably below 30 mL/min per 1.73 m². Between 30 and 44 the dose is halved rather than stopped.**\n\n**A. Stop it permanently.** His eGFR of 27 is confirmed below 30 on testing 3 months apart, which is below the lower limit for metformin use.\n**B. Cut to 500 mg twice daily.** Halving the dose is the adjustment for an eGFR of 30 to 44, so it would be right if his were just above 30 rather than 27.\n**C. Hold it during acute illness.** Holding metformin protects against lactic acidosis when dehydration or hypoxia complicates an illness at an adequate eGFR. He is well, and his eGFR already excludes continued use.\n**D. Keep 1000 mg twice daily.** A full dose suits a stable eGFR of 45 or more, and his confirmed value of 27 is far below that.\n\nTrap: Cutting to 500 mg twice daily is the right step at an eGFR of 30 to 44, but his confirmed value of 27 falls below the limit of 30 mL/min per 1.73 m².\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Metformin, PDF p. 11, and KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease, Recommendation 4.1.1, Practice Point 4.1.3, and Figure 27, PDF pp. 27, 81.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Metformin, PDF p. 11, and KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease, Recommendation 4.1.1, Practice Point 4.1.3, and Figure 27, PDF pp. 27, 81",
     "images": [],
@@ -517205,7 +517205,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Metformin, PDF p. 10, and KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease, Practice Point 4.1.4",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Metformin, PDF p. 11, and KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease, Recommendation 4.1.1, Practice Point 4.1.3, and Figure 27, PDF pp. 27, 81",
       "outcome": "VERIFIED",
       "release": "v932",
       "route": "meaning",
@@ -517296,7 +517296,7 @@
     "accepted": [
       1
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Trimethoprim–sulfamethoxazole increases effective sulfonylurea exposure. Consider reducing or temporarily withholding glipizide during treatment even when food intake is maintained.**\n\n**A. Continue the three drugs unchanged.** Trimethoprim–sulfamethoxazole and fluoroquinolones are the antimicrobials that most commonly increase the effective sulfonylurea dose. Unchanged glipizide may therefore precipitate hypoglycemia.\n**B. Temporarily withhold the sulfonylurea.** The antibiotic can intensify glipizide's effect and precipitate hypoglycemia despite normal intake.\n**C. Temporarily withhold the biguanide.** Metformin may be temporarily discontinued when acute illness may compromise kidney function, but his is normal. Metformin has a low risk of hypoglycemia, and withholding it leaves the sulfonylurea interaction intact.\n**D. Temporarily withhold the dipeptidyl peptidase 4 inhibitor.** This class has minimal hypoglycemia risk, and withholding it leaves the increased sulfonylurea effect in place.\n\nTrap: Continuing the three drugs unchanged is tempting because he eats normally and his fasting glucose is 104 mg/dL, but trimethoprim–sulfamethoxazole increases the effective glipizide dose and may precipitate hypoglycemia.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Secretagogues and Metformin, PDF pp. 11–12.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Secretagogues and Metformin, PDF pp. 11–12",
     "images": [],
@@ -517309,7 +517309,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Insulin Secretagogues and Metformin, PDF p. 10",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Secretagogues and Metformin, PDF pp. 11–12",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -517400,7 +517400,7 @@
     "accepted": [
       3
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**In a frail older patient with diabetes, preserving strength matters more than weight loss. Protein of 0.8 to 1.2 g/kg a day, together with resistance training, protects muscle.**\n\n**A. Calorie-restricted diet.** Intentional weight loss suits a robust older patient with obesity. In a frail patient it can cost further muscle.\n**B. Semaglutide.** Semaglutide lowers glucose and weight, but it also reduces appetite and can reduce muscle mass. It would fit a robust patient with cardiovascular disease.\n**C. Aerobic walking program.** Walking improves cardiovascular fitness, but it does not rebuild strength. It would be enough if her strength and nutrition were normal.\n**D. Progressive resistance training.** Weakness, exhaustion and low protein intake point to frailty with muscle loss. Extra protein builds most muscle when it is combined with resistance exercise, so add a protein source to each meal.\n\nTrap: Calorie-restricted diet is tempting because she is overweight, but she would lose more muscle.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, recommendations 13.11a, 13.11b and 13.12, PDF pp. 9–10, 12.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendations 13.11a, 13.11b and 13.12, PDF pp. 9–10, 12",
     "images": [],
@@ -517413,7 +517413,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, recommendations 13.11a, 13.11b and 13.12, PDF p. 9",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendations 13.11a, 13.11b and 13.12, PDF pp. 9–10, 12",
       "outcome": "VERIFIED",
       "release": "v937",
       "route": "meaning",
@@ -517504,7 +517504,7 @@
     "accepted": [
       1
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Choose a glucagon-like peptide 1 receptor agonist with demonstrated benefit in obesity and symptomatic heart failure with preserved ejection fraction. Cardiovascular indications matter even when glycemia is satisfactory.**\n\n**A. Add dapagliflozin.** This class benefits heart failure but shares the genital infection risk that already made treatment intolerable.\n**B. Add semaglutide.** This class offers cardiovascular benefit in this setting. Associated weight loss can also help knee osteoarthritis.\n**C. Continue metformin alone.** Metformin is a good glucose-lowering option with low hypoglycemia risk. Her heart failure, however, calls for a plan that includes an agent reducing cardiovascular risk, irrespective of glycemia.\n**D. Add linagliptin.** This class has little hypoglycemia risk but lacks the cardiovascular benefit sought here.\n\nTrap: Adding dapagliflozin is tempting because this class benefits people with heart failure, but it retains the genital infection risk that forced withdrawal of empagliflozin.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.14d and Pharmacologic Therapy, PDF pp. 10–12, and Hazzard 8e, p. 1580.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.14d and Pharmacologic Therapy, PDF pp. 10–12, and Hazzard 8e, p. 1580",
     "images": [],
@@ -517517,7 +517517,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, recommendation 13.14d and Pharmacologic Therapy, PDF pp. 9–12, and Hazzard 8e, p. 1580",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, recommendation 13.14d and Pharmacologic Therapy, PDF pp. 10–12, and Hazzard 8e, p. 1580",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -517608,7 +517608,7 @@
     "accepted": [
       2
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Stop the temporary correction scale when it is no longer needed daily. Avoid moving rapid or short-acting correction insulin to bedtime during simplification.**\n\n**A. Transfer corrections to bedtime.** Bedtime dosing is specifically avoided for short-acting and rapid-acting insulin in this simplification plan.\n**B. Keep the scale until use ceases.** Waiting for complete disuse is unnecessary because the stopping criterion is loss of daily need.\n**C. Withdraw the correction scale.** One correction in two weeks falls well below the daily need that justifies continuing the temporary scale.\n**D. Increase the morning basal dose.** Basal increases depend on elevated fasting values, whereas her fasting glucose already meets the goal.\n\nTrap: Keeping the scale until use ceases prolongs complexity even when correction doses have become occasional.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Figure 13.3, Additional Tips, PDF p. 14.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Figure 13.3, Additional Tips, PDF p. 14",
     "images": [],
@@ -517621,7 +517621,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Figure 13.3, Additional Tips, PDF p. 13",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Figure 13.3, Additional Tips, PDF p. 14",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -517711,7 +517711,7 @@
     "accepted": [
       0
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Promptly notify the treating clinician when repeated hyperglycemia accompanies a significant clinical change. Two readings above 250 mg/dL within 24 hours qualify even with an intervening normal result.**\n\n**A. Call the treating clinician promptly.** The loss of transfer ability is significant and accompanies two values above 250 mg/dL within a day.\n**B. Recheck his glucose before dinner.** A recheck suits a high reading without a change in clinical status. Two values above 250 mg/dL within 24 hours with a functional decline call for contact.\n**C. Give a correction dose of insulin.** Insulin could lower the next reading but would leave the significant change in his clinical status unreported.\n**D. Arrange a physiotherapy review.** Therapy may help him later, but a sudden decline with two values above 250 mg/dL calls for medical contact first.\n\nTrap: Rechecking his glucose before dinner seems enough, but a change in function with two values above 250 mg/dL warrants prompt medical review.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 17.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 17",
     "images": [],
@@ -517724,7 +517724,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 15",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Treatment in Post-Acute and Long-Term Care Settings, PDF p. 17",
       "outcome": "VERIFIED",
       "release": "v957",
       "route": "practice-cover",
@@ -517814,7 +517814,7 @@
     "accepted": [
       2
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Reduced food intake increases hypoglycemia risk with a sulfonylurea. Reduce or withhold glipizide while reviewing meal support and the daytime glucose pattern.**\n\n**A. Reduce basal insulin first.** The fasting pattern does not suggest excessive basal insulin and this leaves the meal-related risk unchanged.\n**B. Retain both drugs and monitor.** Repeated symptoms call for a treatment change because intake remains unreliable despite satisfactory fasting readings.\n**C. Withhold the sulfonylurea.** Glipizide can cause hypoglycemia when intake falls, and the lows occur after the unreliable meal.\n**D. Switch to longer-acting glibenclamide.** Glibenclamide adds prolonged hypoglycemia risk through its longer action and active metabolites.\n\nTrap: Reducing basal insulin first targets fasting control even though the new episodes follow inconsistent food intake.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Secretagogues and Figure 13.3, PDF pp. 12 and 14.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Secretagogues and Figure 13.3, PDF pp. 12 and 14",
     "images": [],
@@ -517827,7 +517827,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Insulin Secretagogues and Figure 13.3, PDF pp. 10 and 13",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Insulin Secretagogues and Figure 13.3, PDF pp. 12 and 14",
       "outcome": "VERIFIED",
       "release": "fix-agy-2412",
       "route": "fix-agy-2412",
@@ -517917,7 +517917,7 @@
     "accepted": [
       0
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Prevent hypoglycemia first in organ failure. With declining intake, reduce insulin in type 1 diabetes while preserving basal coverage.**\n\n**A. Reduce the dose.** Morning readings below 70 mg/dL justify reducing the dose while retaining insulin to prevent acute complications.\n**B. Withhold it until oral intake resumes.** Even when intake falls, type 1 diabetes with organ failure requires continued insulin at a suitable reduced dose. Stopping all diabetes medications may be a reasonable approach in a dying person with type 2 diabetes, who is unlikely to have any oral intake.\n**C. Continue the current dose.** Repeated readings of 65 mg/dL cross the 70 mg/dL hypoglycemia threshold and call for adjustment. Continuing the previous medication plan is right for a stable individual, with a focus on preventing hypoglycemia and managing hyperglycemia.\n**D. Give the same dose in the morning.** Moving basal insulin from bedtime to morning is part of simplifying complex insulin therapy in people with type 2 diabetes. A morning injection of the same dose leaves the amount too high for him, because in type 1 diabetes insulin may be reduced as the oral intake of food decreases.\n\nTrap: Withholding insulin until oral intake resumes seems protective against further lows. In type 1 diabetes, however, even a small amount of basal insulin may prevent acute hyperglycemic complications in a dying person, and he is alert and still eating a little.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Figure 13.3, PDF p. 14, and End-of-Life Care, PDF pp. 17–18, and Hazzard 8e, p. 1586.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Figure 13.3, PDF p. 14, and End-of-Life Care, PDF pp. 17–18, and Hazzard 8e, p. 1586",
     "images": [],
@@ -517930,7 +517930,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, End-of-Life Care, PDF p. 16, and Hazzard 8e, p. 1586",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Figure 13.3, PDF p. 14, and End-of-Life Care, PDF pp. 17–18, and Hazzard 8e, p. 1586",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -519240,7 +519240,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "Management of Acute Hip Fracture",
-      "locator": "Management of Acute Hip Fracture, Bhandari and Swiontkowski, New England Journal of Medicine 2017, PDF pp. 5, 8, NICE CG124, recommendation 1.2.2, Hazzard 8e, pp. 1173, 1188, 1684, 1687, AABB 2023, recommendation 1, and ADA Standards of Care 2026, section 16, PDF p. 3",
+      "locator": "Management of Acute Hip Fracture, Bhandari and Swiontkowski, New England Journal of Medicine 2017, PDF pp. 5, 8, NICE CG124, recommendation 1.2.2, Hazzard 8e, pp. 1173, 1188, 1684, 1687, AABB 2023, recommendation 1, and ADA Standards of Care 2027, section 16, PDF p. 3",
       "outcome": "VERIFIED",
       "release": "practice-cover-27",
       "route": "practice-cover",
@@ -520754,7 +520754,7 @@
     "accepted": [
       1
     ],
-    "t": "American Diabetes Association, Older Adults, Diabetes Care 2026",
+    "t": "American Diabetes Association, Older Adults, Diabetes Care 2027",
     "explanation": "**Three or more coexisting chronic illnesses place an older adult in the complex category, with a glycated hemoglobin goal below 8.0%. Intact cognition and independence do not return her to the healthy category.**\n\n**A. Glycated hemoglobin below 6.5%.** A goal this low suits selected adults with long life expectancy who reach it without hypoglycemia, not a 77-year-old with three chronic illnesses.\n**B. Glycated hemoglobin below 8.0%.** Her three coexisting chronic illnesses define the complex category even though cognition and daily function are intact, so her goal is below 8.0%.\n**C. Glycated hemoglobin less than 7.5%.** The healthy-category goal of 7.0 to 7.5% would fit if she had fewer than three chronic illnesses. Hypertension, osteoarthritis and emphysema make three.\n**D. Fasting glucose 100 to 180 mg/dL.** Glucose ranges in place of a glycated hemoglobin goal are for the very complex category, such as dependence in two or more daily activities, whereas she lives independently.\n\nTrap: Glycated hemoglobin less than 7.5% fits a healthy older adult, but her third chronic illness moves her into the complex category.\n\nReference · American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, and Glycemic Goals and Hypoglycemia, Diabetes Care 2027, section 6.",
     "ref": "American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, and Glycemic Goals and Hypoglycemia, Diabetes Care 2027, section 6",
     "images": [],
@@ -520767,7 +520767,7 @@
     "suppliedArticle": true,
     "sourceChecked": {
       "source": "American Diabetes Association",
-      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2026, Table 13.2, and Glycemic Goals and Hypoglycemia, Diabetes Care 2026, section 6",
+      "locator": "American Diabetes Association, Older Adults, Diabetes Care 2027, Table 13.2, and Glycemic Goals and Hypoglycemia, Diabetes Care 2027, section 6",
       "outcome": "VERIFIED",
       "release": "practice-cover-B7",
       "route": "practice-cover",
@@ -525902,7 +525902,7 @@
       0
     ],
     "t": "Hazzard",
-    "explanation": "**Hyperglycemia pulls water out of cells and dilutes serum sodium; the correction adds 1.5 mmol/L per 100 mg/dL of glucose above 100 mg/dL, bringing his sodium into the reference range, so the low value is pseudohyponatremia.**\n\n**A. Osmotic water shift from hyperglycemia.** The 600 mg/dL of glucose above 100 mg/dL adds more than the 7 mmol/L gap between 128 and 135 mmol/L, so the corrected sodium lies within the reference range and the low value is pseudohyponatremia.\n**B. Thiazide diuretic side effect.** Thiazides can cause true hyponatremia, but after correction his sodium is within the reference range, so no true hyponatremia remains to explain. It would be right if glucose were only modestly raised and the corrected sodium stayed below 135 mmol/L.\n**C. Inappropriate antidiuretic hormone secretion.** It is the most common cause of true hyponatremia in older individuals, but the glucose correction removes the hyponatremia here. It would be right with normal glucose and a persistently low sodium.\n**D. Paraprotein or lipid interference.** Severe hypertriglyceridemia or hyperproteinemia, as in multiple myeloma, lowers measured sodium while the measured serum osmolality stays normal. It would be right if glucose were normal and such findings were present; here the glucose of 700 mg/dL already accounts for the low value.\n\nTrap: Thiazide diuretic side effect is the usual answer for a low sodium in an older man taking a thiazide, but the glucose of 700 mg/dL corrects his sodium into the reference range, so no true hyponatremia is left to attribute to the drug.\n\nKey note: Hazzard applies the term pseudohyponatremia to hyperglycemic water shift despite high serum osmolality. European hyponatremia guidance instead classifies hyperglycemic dilution as translocational hyponatremia and reserves pseudohyponatremia for normal-osmolality artifacts without water shifts.\n\nReference · Hazzard 8e, Ch. 39, p. 586; Spasovski et al., European hyponatraemia guideline 2014, section 5.6.1, PDF p. 12.",
+    "explanation": "**Hyperglycemia draws water out of cells and dilutes serum sodium, so sodium is not truly depleted. Adding 1.5 mmol/L per 100 mg/dL of glucose above 100 mg/dL brings his sodium into range (pseudohyponatremia).**\n\n**A. Osmotic water shift from hyperglycemia.** Water moves out of cells and dilutes serum sodium rather than truly depleting it; the 600 mg/dL of glucose above 100 mg/dL adds more than the 7 mmol/L gap between 128 and 135 mmol/L, so the corrected sodium lies within the reference range (pseudohyponatremia).\n**B. Thiazide diuretic side effect.** Thiazides can cause true hyponatremia, but after correction his sodium is within the reference range, so no true hyponatremia remains to explain. It would be right if glucose were only modestly raised and the corrected sodium stayed below 135 mmol/L.\n**C. Inappropriate antidiuretic hormone secretion.** It is the most common cause of true hyponatremia in older individuals, but the glucose correction removes the hyponatremia here. It would be right with normal glucose and a persistently low sodium.\n**D. Paraprotein or lipid interference.** Severe hypertriglyceridemia or hyperproteinemia, as in multiple myeloma, lowers measured sodium while the measured serum osmolality stays normal. It would be right if glucose were normal and such findings were present; here the glucose of 700 mg/dL already accounts for the low value.\n\nTrap: Thiazide diuretic side effect is the usual answer for a low sodium in an older man taking a thiazide, but the glucose of 700 mg/dL corrects his sodium into the reference range, so no true hyponatremia is left to attribute to the drug.\n\nKey note: Hazzard applies the term pseudohyponatremia to hyperglycemic water shift despite high serum osmolality. European hyponatremia guidance instead classifies hyperglycemic dilution as translocational hyponatremia and reserves pseudohyponatremia for normal-osmolality artifacts without water shifts.\n\nReference · Hazzard 8e, Ch. 39, p. 586; Spasovski et al., European hyponatraemia guideline 2014, section 5.6.1, PDF p. 12.",
     "ref": "Hazzard 8e, Ch. 39, p. 586; Spasovski et al., European hyponatraemia guideline 2014, section 5.6.1, PDF p. 12",
     "images": [],
     "topic": 69,
@@ -525923,7 +525923,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Osmotic water shift from hyperglycemia.** The 600 mg/dL of glucose above 100 mg/dL adds more than the 7 mmol/L gap between 128 and 135 mmol/L, so the corrected sodium lies within the reference range and the low value is pseudohyponatremia."
+          "body": ". Osmotic water shift from hyperglycemia.** Water moves out of cells and dilutes serum sodium rather than truly depleting it; the 600 mg/dL of glucose above 100 mg/dL adds more than the 7 mmol/L gap between 128 and 135 mmol/L, so the corrected sodium lies within the reference range (pseudohyponatremia)."
         }
       ],
       [
@@ -525950,7 +525950,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**Hyperglycemia pulls water out of cells and dilutes serum sodium; the correction adds 1.5 mmol/L per 100 mg/dL of glucose above 100 mg/dL, bringing his sodium into the reference range, so the low value is pseudohyponatremia.**\n"
+        "text": "**Hyperglycemia draws water out of cells and dilutes serum sodium, so sodium is not truly depleted. Adding 1.5 mmol/L per 100 mg/dL of glucose above 100 mg/dL brings his sodium into range (pseudohyponatremia).**\n"
       },
       {
         "options": [
@@ -526806,7 +526806,7 @@
     "id": "mcq-9b866757b03f6a8dcf2af0dc",
     "sourceIndex": 7203,
     "kind": "practice",
-    "q": "An undernourished 86-year-old remains acidotic after diarrhea and saline replacement. Bicarbonate is 15 mmol/L, potassium 4 mmol/L and albumin 24 g/L. Her laboratory reports a potassium-free anion gap of 9, upper limit 12 mmol/L at albumin 40 g/L. Which corrected gap should guide further investigation?",
+    "q": "An undernourished 86-year-old remains acidotic after diarrhea and saline replacement. Bicarbonate is 15 mmol/L, potassium 4 mmol/L and albumin 2.4 g/dL. Her laboratory reports a potassium-free anion gap of 9, upper limit 12 mmol/L at albumin 4.0 g/dL. Which corrected gap should guide further investigation?",
     "o": [
       "5 mmol/L",
       "9 mmol/L",
@@ -526818,7 +526818,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**Hypoalbuminemia conceals a raised anion gap. The corrected value exceeds 12 mmol/L, prompting evaluation for an additional acid load.**\n\n**A. 5 mmol/L.** This subtracts 4 mmol/L instead of adding it to the measured gap of 9 mmol/L. Hypoalbuminemia lowers the measured anion gap, so 0.25 mmol/L is added for every 1 g/L drop below 40 g/L.\n**B. 9 mmol/L.** This would fit albumin of 40 g/L, but the measured gap underestimates unmeasured anions at 24 g/L.\n**C. 13 mmol/L.** Albumin is 16 g/L below reference, so the correction of 0.25 per missing gram adds 4 to the measured gap of 9.\n**D. 17 mmol/L.** Adding potassium would raise the corrected result by another 4 mmol/L, whereas the laboratory excludes it.\n\nTrap: A gap of 9 mmol/L would fit bicarbonate loss from diarrhea alone. The albumin correction moves her above the normal range.\n\nReference · Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia.",
+    "explanation": "**Hypoalbuminemia conceals a raised anion gap. The corrected value exceeds 12 mmol/L, prompting evaluation for an additional acid load.**\n\n**A. 5 mmol/L.** This subtracts 4 mmol/L instead of adding it to the measured gap of 9 mmol/L. Hypoalbuminemia lowers the measured anion gap, so 2.5 mmol/L is added for every 1 g/dL drop below 4.0 g/dL.\n**B. 9 mmol/L.** This would fit albumin of 4.0 g/dL, but the measured gap underestimates unmeasured anions at 2.4 g/dL.\n**C. 13 mmol/L.** Albumin is 1.6 g/dL below reference, so adding 2.5 mmol/L per 1 g/dL drop adds 4 to the measured gap of 9.\n**D. 17 mmol/L.** Adding potassium would raise the corrected result by another 4 mmol/L, whereas the laboratory excludes it.\n\nTrap: A gap of 9 mmol/L would fit bicarbonate loss from diarrhea alone. The albumin correction moves her above the normal range.\n\nReference · Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia.",
     "ref": "Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia",
     "images": [],
     "topic": 69,
@@ -526830,30 +526830,30 @@
       "source": "Hazzard 8e and Habib et al.",
       "locator": "Hazzard 8e, ch. 82, p. 1270. Harrison 22e, p. 368. Habib et al., Mastering Blood Gas Interpretation 2025, step 4, correction for hypoalbuminemia",
       "outcome": "VERIFIED",
-      "release": "v1005",
-      "route": "leftq-agy-2512",
-      "changedAt": "2026-12-25T02:38:00+00:00"
+      "release": "v1014",
+      "route": "lastwalk-fix",
+      "changedAt": "2026-12-25T07:51:27+00:00"
     },
     "optionRationales": [
       [
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". 5 mmol/L.** This subtracts 4 mmol/L instead of adding it to the measured gap of 9 mmol/L. Hypoalbuminemia lowers the measured anion gap, so 0.25 mmol/L is added for every 1 g/L drop below 40 g/L."
+          "body": ". 5 mmol/L.** This subtracts 4 mmol/L instead of adding it to the measured gap of 9 mmol/L. Hypoalbuminemia lowers the measured anion gap, so 2.5 mmol/L is added for every 1 g/dL drop below 4.0 g/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "B",
-          "body": ". 9 mmol/L.** This would fit albumin of 40 g/L, but the measured gap underestimates unmeasured anions at 24 g/L."
+          "body": ". 9 mmol/L.** This would fit albumin of 4.0 g/dL, but the measured gap underestimates unmeasured anions at 2.4 g/dL."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". 13 mmol/L.** Albumin is 16 g/L below reference, so the correction of 0.25 per missing gram adds 4 to the measured gap of 9."
+          "body": ". 13 mmol/L.** Albumin is 1.6 g/dL below reference, so adding 2.5 mmol/L per 1 g/dL drop adds 4 to the measured gap of 9."
         }
       ],
       [
@@ -527945,7 +527945,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1567, 1573 and American Diabetes Association, Standards of Care 2026, section 12, Table 12.1, Evaluation for Loss of Protective Sensation and Foot Care Education",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1567, 1573 and American Diabetes Association, Standards of Care 2027, section 12, Table 12.1, Evaluation for Loss of Protective Sensation and Risk-Based Preventive Foot Care",
       "outcome": "VERIFIED",
       "release": "v963",
       "route": "closeout",
@@ -528038,7 +528038,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, p. 1584 and American Diabetes Association, Standards of Care 2026, section 5, Religious Fasting, Table 5.4",
+      "locator": "Hazzard 8e, Ch. 99, p. 1584 and American Diabetes Association, Standards of Care 2027, section 5, Religious Fasting, Table 5.4",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -528130,7 +528130,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Ch. 99, pp. 1573, 1574 and American Diabetes Association, Standards of Care 2026, section 5, Exercise in the Presence of Complications, and section 12, Cardiovascular Autonomic Neuropathy",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1573, 1574 and American Diabetes Association, Standards of Care 2027, section 5, Exercise in the Presence of Complications, and section 12, Cardiovascular Autonomic Neuropathy",
       "outcome": "VERIFIED",
       "release": "practice-cover-11",
       "route": "practice-cover",
@@ -532236,7 +532236,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 102, pp. 1632, 1634 and Hazzard 8e, Ch. 100, pp. 1595 and 1598, and ADA Standards of Care 2026, section 12, Diabetic Peripheral Neuropathy",
+      "locator": "Hazzard 8e, Ch. 102, pp. 1632, 1634 and Hazzard 8e, Ch. 100, pp. 1595 and 1598, and ADA Standards of Care 2027, section 12, Diabetic Peripheral Neuropathy",
       "outcome": "VERIFIED",
       "release": "v937",
       "route": "meaning",
@@ -552595,7 +552595,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 58, pp. 885, 889 and NICE CG100, recommendations 1.1.4.1, 1.1.5.1, 1.1.5.2 and 1.2.1.4, and ADA Standards of Care 2026, section 6, hypoglycemia classification",
+      "locator": "Hazzard 8e, Ch. 58, pp. 885, 889 and NICE CG100, recommendations 1.1.4.1, 1.1.5.1, 1.1.5.2 and 1.2.1.4, and ADA Standards of Care 2027, section 6, hypoglycemia classification",
       "outcome": "VERIFIED",
       "release": "practice-cover-B4",
       "route": "practice-cover",
@@ -583810,7 +583810,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, pp. 1582, 1584 and American Diabetes Association, Diabetes Care 2026, section 16, Transition From Hospital to Ambulatory Care, PDF p. 12",
+      "locator": "Hazzard 8e, Ch. 99, pp. 1582, 1584 and American Diabetes Association, Diabetes Care 2027, section 16, Transition From the Hospital, PDF p. 12",
       "outcome": "VERIFIED",
       "release": "practice-cover-B7",
       "route": "practice-cover",
@@ -584444,7 +584444,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e",
-      "locator": "Hazzard 8e, Ch. 99, p. 1572 and American Diabetes Association, Diabetes Care 2026, section 11, Table 11.1 and recommendations 11.12a and 11.12b",
+      "locator": "Hazzard 8e, Ch. 99, p. 1572 and American Diabetes Association, Diabetes Care 2027, section 11, Table 11.1 and recommendations 11.18a and 11.18b",
       "outcome": "VERIFIED",
       "release": "v932",
       "route": "meaning",
@@ -584627,7 +584627,7 @@
     "sourceType": "Hazzard practice",
     "sourceChecked": {
       "source": "Hazzard 8e and American Diabetes Association",
-      "locator": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2026, section 13, recommendation 13.9 and Table 13.2",
+      "locator": "Hazzard 8e, Ch. 99, p. 1572 and ADA Standards of Care in Diabetes 2027, section 13, recommendation 13.9 and Table 13.2",
       "outcome": "VERIFIED",
       "release": "v935",
       "route": "meaning",
@@ -784100,7 +784100,7 @@
       2
     ],
     "t": "Hazzard",
-    "explanation": "**On the 4 Assessment Test (4AT), clearly abnormal alertness scores 4 points by itself. A total of 4 or above means possible delirium, with or without cognitive impairment.**\n\n**A. Two mistakes on the four orientation items.** Two or more mistakes on age, date of birth, place and year score 2 points, which is half of what is needed. A total of 1 to 3 points to possible cognitive impairment instead.\n**B. Being untestable on the months backward.** A patient too unwell, drowsy or inattentive to start the months backward scores 2 points for attention, so this item cannot reach 4 without another finding.\n**C. Clearly abnormal alertness during the assessment.** The alertness item covers patients who are markedly drowsy or agitated. A clearly abnormal rating scores 4 points, so no other item is needed to reach 4.\n**D. Mild sleepiness for five seconds after waking.** Mild sleepiness that lasts less than 10 seconds after waking and then clears is rated as normal and scores 0.\n\nTrap: Being untestable on the months backward tempts because drowsiness can be the reason, but the attention item gives it only 2 points. Drowsiness rated as clearly abnormal under the alertness item earns 4 points.\n\nReference · Hazzard 8e, Ch. 15, p. 211.",
+    "explanation": "**On the 4 Assessment Test (4AT), clearly abnormal alertness scores 4 points by itself. A total of 4 or above means possible delirium, with or without cognitive impairment.**\n\n**A. Two mistakes on the four orientation items.** Two or more mistakes on age, date of birth, place and year score 2 points, which is half of what is needed. A total score of 1 to 3 indicates possible cognitive impairment instead.\n**B. Being untestable on the months backward.** A patient too unwell, drowsy or inattentive to start the months backward scores 2 points for attention, so this item cannot reach 4 without another finding.\n**C. Clearly abnormal alertness during the assessment.** The alertness item covers patients who are markedly drowsy or agitated. A clearly abnormal rating scores 4 points, so no other item is needed to reach 4.\n**D. Mild sleepiness for five seconds after waking.** Mild sleepiness that lasts less than 10 seconds after waking and then clears is rated as normal and scores 0.\n\nTrap: Being untestable on the months backward tempts because drowsiness can be the reason, but the attention item gives it only 2 points. Drowsiness rated as clearly abnormal under the alertness item earns 4 points.\n\nReference · Hazzard 8e, Ch. 15, p. 211.",
     "ref": "Hazzard 8e, Ch. 15, p. 211",
     "images": [],
     "topic": 39,
@@ -784119,7 +784119,7 @@
         {
           "prefix": "**",
           "sourceLabel": "A",
-          "body": ". Two mistakes on the four orientation items.** Two or more mistakes on age, date of birth, place and year score 2 points, which is half of what is needed. A total of 1 to 3 points to possible cognitive impairment instead."
+          "body": ". Two mistakes on the four orientation items.** Two or more mistakes on age, date of birth, place and year score 2 points, which is half of what is needed. A total score of 1 to 3 indicates possible cognitive impairment instead."
         }
       ],
       [
@@ -832208,7 +832208,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**Phenytoin has nonlinear kinetics: a small dose increase above the usual maintenance dose can bring on marked toxicity.**\n\n**A. Phenytoin.** This is one of the main causes of acute phenytoin toxicity, with dizziness, diplopia and ataxia.\n**B. Carbamazepine.** Carbamazepine follows first-order pharmacokinetics, so dose, serum level and toxicity rise in a linear relationship. It is the drug that would fit if the question asked for a predictable response to a dose change.\n**C. Levetiracetam.** Levetiracetam stands out for something else: it has no known clinically relevant drug interactions, which suits the elderly.\n**D. Oxcarbazepine.** Oxcarbazepine has fewer drug interactions than carbamazepine, which is a different advantage.\n\nTrap: Carbamazepine is also an old drug whose level is measured, but its kinetics are first-order, so a small step in dose gives a small step in level.\n\nReference · Harrison 22e, Ch. 436, pp. 3420, 3423.",
+    "explanation": "**Phenytoin has nonlinear kinetics: a small dose increase above the usual maintenance dose can bring on marked toxicity.**\n\n**A. Phenytoin.** This is one of the main causes of acute phenytoin toxicity, with dizziness, diplopia and ataxia.\n**B. Carbamazepine.** Carbamazepine follows first-order pharmacokinetics, so dose, serum level and toxicity rise in a linear relationship. It is the drug that would fit if the question asked for a predictable response to a dose change.\n**C. Levetiracetam.** Unlike phenytoin's nonlinear kinetics, levetiracetam has no known clinically relevant drug-drug interactions. It would fit an older patient taking multiple other medications, though irritability, anxiety, and other psychiatric symptoms can occur.\n**D. Oxcarbazepine.** Unlike phenytoin's nonlinear kinetics, oxcarbazepine avoids the toxic epoxide metabolite associated with some carbamazepine side effects and has fewer drug interactions than carbamazepine. It would fit a patient needing a carbamazepine-related focal-seizure drug with fewer drug interactions.\n\nTrap: Carbamazepine is also an old drug whose level is measured, but its kinetics are first-order, so a small step in dose gives a small step in level.\n\nReference · Harrison 22e, Ch. 436, pp. 3420, 3423.",
     "ref": "Harrison 22e, Ch. 436, pp. 3420, 3423",
     "images": [],
     "topic": 79,
@@ -832243,14 +832243,14 @@
         {
           "prefix": "**",
           "sourceLabel": "C",
-          "body": ". Levetiracetam.** Levetiracetam stands out for something else: it has no known clinically relevant drug interactions, which suits the elderly."
+          "body": ". Levetiracetam.** Unlike phenytoin's nonlinear kinetics, levetiracetam has no known clinically relevant drug-drug interactions. It would fit an older patient taking multiple other medications, though irritability, anxiety, and other psychiatric symptoms can occur."
         }
       ],
       [
         {
           "prefix": "**",
           "sourceLabel": "D",
-          "body": ". Oxcarbazepine.** Oxcarbazepine has fewer drug interactions than carbamazepine, which is a different advantage."
+          "body": ". Oxcarbazepine.** Unlike phenytoin's nonlinear kinetics, oxcarbazepine avoids the toxic epoxide metabolite associated with some carbamazepine side effects and has fewer drug interactions than carbamazepine. It would fit a patient needing a carbamazepine-related focal-seizure drug with fewer drug interactions."
         }
       ]
     ],
@@ -842006,7 +842006,7 @@
     "id": "mcq-a456dee2902b03e165525156",
     "sourceIndex": 45785,
     "kind": "practice",
-    "q": "An 80-year-old woman completing rehabilitation after hip fracture safely climbs and descends 5 steps alone using a handrail and taking extra time, but stops from fatigue before attempting a full flight of 12 stairs. What is her FIM score for stairs?",
+    "q": "An 80-year-old woman completing rehabilitation after hip fracture safely climbs and descends 6 steps alone using a handrail and taking extra time, but stops from fatigue before attempting a full flight of 12 stairs. What is her FIM score for stairs?",
     "o": [
       "2",
       "5",
@@ -842018,8 +842018,8 @@
       1
     ],
     "t": "Cournan, Use of the Functional Independence Measure for Outcomes Measurement in Acute Inpatient Rehabilitation, Rehabilitation Nursing 2011",
-    "explanation": "**Going up and down 4 to 6 stairs independently without a helper qualifies for the household ambulation exception on the Functional Independence Measure (FIM), giving a score of 5.**\n\n**A. 2.** Maximal assistance is scored 2 when the patient performs 25 to 49% of the effort to go up and down 4 to 6 stairs with the assistance of one person only.\n**B. 5.** The household ambulation exception is scored 5 because she goes up and down 4 to 6 stairs independently with a handrail and takes extra time without reaching a full flight.\n**C. 6.** Modified independence is scored 6 when the patient goes up and down at least one full flight of 12 to 14 stairs using a handrail, cane, or extra time.\n**D. 7.** Complete independence is scored 7 when the patient safely goes up and down at least one flight of 12 to 14 stairs without any handrail or support.\n\nTrap: A score of 6 is tempting because she uses a handrail without a helper, yet level 6 on stairs requires completing a full flight of 12 to 14 steps rather than 4 to 6 steps.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83).",
-    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83)",
+    "explanation": "**Going up and down 4 to 6 stairs independently without a helper qualifies for the household ambulation exception on the Functional Independence Measure (FIM), giving a score of 5.**\n\n**A. 2.** Maximal assistance is scored 2 when the patient performs 25 to 49% of the effort to go up and down 4 to 6 stairs with the assistance of one person only.\n**B. 5.** The household ambulation exception is scored 5 because she goes up and down 4 to 6 stairs independently with a handrail and takes extra time without reaching a full flight.\n**C. 6.** Modified independence is scored 6 when the patient goes up and down at least one full flight of 12 to 14 stairs using a handrail, cane, or extra time.\n**D. 7.** Complete independence is scored 7 when the patient safely goes up and down at least one flight of 12 to 14 stairs without any handrail or support.\n\nTrap: A score of 6 is tempting because she uses a handrail without a helper, yet level 6 on stairs requires completing a full flight of 12 to 14 steps rather than 4 to 6 steps.\n\nCurrent practice: The required Rehabilitation Nursing article (Cournan) prints 6 to 8 steps for the household exception. The article dates from 2011. The training manual instead prints 4 to 6 stairs for the household exception.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83); Cournan, Rehabilitation Nursing 2011, p. 115 (PDF p. 5).",
+    "ref": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83); Cournan, Rehabilitation Nursing 2011, p. 115 (PDF p. 5)",
     "images": [],
     "topic": 36,
     "law": false,
@@ -842030,9 +842030,9 @@
       "source": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012",
       "locator": "Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83)",
       "outcome": "VERIFIED",
-      "release": "v1009",
+      "release": "v1014",
       "route": "fim-2512",
-      "changedAt": "2026-12-25T02:45:00+00:00",
+      "changedAt": "2026-12-25T07:45:00+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -842090,18 +842090,19 @@
         ]
       },
       {
-        "text": "\nTrap: A score of 6 is tempting because she uses a handrail without a helper, yet level 6 on stairs requires completing a full flight of 12 to 14 steps rather than 4 to 6 steps.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83)."
+        "text": "\nTrap: A score of 6 is tempting because she uses a handrail without a helper, yet level 6 on stairs requires completing a full flight of 12 to 14 steps rather than 4 to 6 steps.\n\nCurrent practice: The required Rehabilitation Nursing article (Cournan) prints 6 to 8 steps for the household exception. The article dates from 2011. The training manual instead prints 4 to 6 stairs for the household exception.\n\nReference · Inpatient Rehabilitation Facility Patient Assessment Instrument Training Manual, 2012, Section III, p. III-45 (PDF p. 83); Cournan, Rehabilitation Nursing 2011, p. 115 (PDF p. 5)."
       }
     ],
     "he": {
-      "q": "בת 80, מסיימת שיקום לאחר שבר בירך, עולה ויורדת לבד 5 מדרגות בבטיחות תוך אחיזה במעקה ובזמן ממושך יותר, אך עוצרת עקב עייפות לפני גרם מלא של 12 מדרגות. מהו ציון ה-FIM שלה במדרגות?",
+      "q": "בת 80, מסיימת שיקום לאחר שבר בירך, עולה ויורדת לבד 6 מדרגות בבטיחות תוך אחיזה במעקה ובזמן ממושך יותר, אך עוצרת עקב עייפות לפני גרם מלא של 12 מדרגות. מהו ציון ה-FIM שלה במדרגות?",
       "o": [
         "2",
         "5",
         "6",
         "7"
       ]
-    }
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-dfa5277e8027e4e420d89abb",
@@ -844748,7 +844749,7 @@
       0
     ],
     "t": "Harrison",
-    "explanation": "**The axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image (MRI) shows a small hypointense cavitated chronic lacunar infarct in the left thalamus (arrow), most commonly caused by arteriolosclerosis of deep penetrating cerebral vessels.**\n\n**A. Arteriolosclerosis of deep penetrating cerebral vessels.** Cerebrovascular arteriolosclerosis from aging, hypertension, and diabetes mellitus thickens small arteriolar walls and most commonly causes lacunar infarcts in territories supplied by deep penetrating vessels such as the thalamus, basal ganglia, and brainstem.\n**B. Cerebral amyloid angiopathy of superficial cortical vessels.** Cerebral amyloid angiopathy involves amyloid deposition in superficial cortical and leptomeningeal vessels, typically producing lobar microbleeds and lobar hemorrhages rather than deep thalamic lacunar infarcts.\n**C. Thrombosis of the superior sagittal dural venous sinus.** Superior sagittal sinus thrombosis causes parasagittal cortical venous infarction or hemorrhage rather than a discrete chronic cavitated deep thalamic lacune.\n**D. Watershed cortical hypoperfusion from internal carotid stenosis.** Flow-limiting carotid stenosis produces watershed ischemia along borderzones between major cortical arterial territories rather than an isolated deep thalamic cavitated lacunar infarct.\n\nTrap: Cerebral amyloid angiopathy of superficial cortical vessels is tempting when brain imaging shows small-vessel disease during a cognitive workup, yet a deep thalamic cavitated lacunar infarct points to arteriolosclerosis of deep penetrating vessels.\n\nReference · Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443.",
+    "explanation": "**The axial brain magnetic resonance image (MRI) shows a small hypointense cavitated chronic lacunar infarct in the left thalamus (arrow), most commonly caused by arteriolosclerosis of deep penetrating cerebral vessels.**\n\n**A. Arteriolosclerosis of deep penetrating cerebral vessels.** Cerebrovascular arteriolosclerosis from aging, hypertension, and diabetes mellitus thickens small arteriolar walls and most commonly causes lacunar infarcts in territories supplied by deep penetrating vessels such as the thalamus, basal ganglia, and brainstem.\n**B. Cerebral amyloid angiopathy of superficial cortical vessels.** Cerebral amyloid angiopathy involves amyloid deposition in superficial cortical and leptomeningeal vessels, typically producing lobar microbleeds and lobar hemorrhages rather than deep thalamic lacunar infarcts.\n**C. Thrombosis of the superior sagittal dural venous sinus.** Superior sagittal sinus thrombosis causes parasagittal cortical venous infarction or hemorrhage rather than a discrete chronic cavitated deep thalamic lacune.\n**D. Watershed cortical hypoperfusion from internal carotid stenosis.** Flow-limiting carotid stenosis produces watershed ischemia along borderzones between major cortical arterial territories rather than an isolated deep thalamic cavitated lacunar infarct.\n\nTrap: Cerebral amyloid angiopathy of superficial cortical vessels is tempting when brain imaging shows small-vessel disease during a cognitive workup, yet a deep thalamic cavitated lacunar infarct points to arteriolosclerosis of deep penetrating vessels.\n\nReference · Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443.",
     "ref": "Harrison 22e, ch. 444, pp. 3489–3490; ch. 438, p. 3443",
     "images": [
       "data/mcq/images/c42ba3876138cada887a.jpg"
@@ -844800,7 +844801,7 @@
     ],
     "explanationParts": [
       {
-        "text": "**The axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image (MRI) shows a small hypointense cavitated chronic lacunar infarct in the left thalamus (arrow), most commonly caused by arteriolosclerosis of deep penetrating cerebral vessels.**\n"
+        "text": "**The axial brain magnetic resonance image (MRI) shows a small hypointense cavitated chronic lacunar infarct in the left thalamus (arrow), most commonly caused by arteriolosclerosis of deep penetrating cerebral vessels.**\n"
       },
       {
         "options": [
@@ -846296,7 +846297,7 @@
     "id": "mcq-1f53e6eb14734df353a79cd6",
     "sourceIndex": 45849,
     "kind": "practice",
-    "q": "A 76-year-old woman presents for initial geriatric care after moving to a new city. She reports years of hand stiffness and progressive loss of grip strength and takes only acetaminophen. A photograph of her hand is shown. What is the most appropriate next step?",
+    "q": "A 76-year-old woman presents for initial geriatric care after moving to a new city. She reports years of hand stiffness and progressive loss of grip strength and takes only paracetamol. A photograph of her hand is shown. What is the most appropriate next step?",
     "o": [
       "Topical diclofenac and thumb orthosis",
       "Allopurinol with daily colchicine prophylaxis",
@@ -846323,9 +846324,9 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, ch. 101, pp. 1608–1610, 1612–1613",
       "outcome": "VERIFIED",
-      "release": "v1012",
-      "route": "pics3-2512",
-      "changedAt": "2026-12-25T06:40:00+00:00",
+      "release": "v1014",
+      "route": "lastwalk-fix",
+      "changedAt": "2026-12-25T07:51:27+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -846394,7 +846395,8 @@
         "בדיקות משק ברזל בחשד להמוכרומטוזיס",
         "הפניה לראומטולוג לטיפול תרופתי משנה מהלך מחלה"
       ]
-    }
+    },
+    "content_changed": true
   },
   {
     "id": "mcq-62ae06de1c449ded9bcc6fc1",

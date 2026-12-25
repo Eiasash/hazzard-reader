@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1014",
+      "date": "2026-12-25",
+      "changes": [
+        "The whole app was walked through page by page and button by button; what was found is repaired here.",
+        "Medical corrections: creatinine clearance in µmol/L now gives the factor for women, fecal impaction starts with manual removal, and the 2026 Israeli blood pressure limits read the same everywhere in Chapter 79.",
+        "FIM: the household exception for stairs shows both numbers, 6 to 8 steps in the required article and 4 to 6 in the scoring manual.",
+        "Dementia with Lewy bodies: the book's criteria come first and the 2017 criteria follow in the Now line.",
+        "Added where questions ask for it: midazolam at the end of life, the exact Fried cut-offs, the MRSA score, the GOLD groups A, B and E, and mirabegron with digoxin.",
+        "Law: the Brookdale 2024 numbers the exam requires come first, the 2025 numbers after them.",
+        "Tables in Chapters 49, 75, 104 and 105 are repaired or stand where they are taught.",
+        "More of the Israeli context is in Hebrew, and Chapters 2 to 6 and 34 have the same order as the other chapters."
+      ]
+    },
+    {
       "version": "v1013",
       "date": "2026-12-25",
       "changes": [

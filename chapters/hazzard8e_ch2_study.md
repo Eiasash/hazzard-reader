@@ -1,19 +1,19 @@
-Study summary of Chapter 2; the book and the full chapter are the reference.
+<div hidden data-reader-metadata="study-layout" data-study-template="2"></div>
 
-# Chapter 2 Study: Demography and Epidemiology
+# Demography and Epidemiology
 
 > Excluded from the IMA (Israeli Medical Association) required reading list (P005-2026); not cited in the 2020-2026 past papers.
 
-## Summary
+Study summary of Chapter 2; the book and the full chapter are the reference.
 
-### Population aging and its measurement
+## Population aging and its measurement
 - Improved survival and lower birth rates reshape age distributions across countries and historical periods.
 - Remaining life expectancy at a specific age is distinct from life expectancy at birth.
 - Age effects reflect growing older. Period effects reflect shared calendar events, and birth-cohort effects reflect shared history.
 - The dependency ratio compares nonworking and working age groups. It does not measure individual work or financial dependence.
 - Aggregate survival gains coexist with socioeconomic and demographic disparities in morbidity and disability.
 
-### Disease burden, function and cognition
+## Disease burden, function and cognition
 - Hypertension is the most common chronic condition in older adults. Chronic diseases usually coexist rather than appearing alone.
 - Comorbidity relates to an index disease, whereas multimorbidity describes coexisting chronic conditions.
 - Sensory loss impairs function and independence. Mortality and hospitalization statistics miss this burden.
@@ -21,12 +21,12 @@ Study summary of Chapter 2; the book and the full chapter are the reference.
 - Disablement links pathology, impairment, functional limitation, and disability. Personal and environmental factors modify this pathway.
 - Cognitive screening tools differ by domain and sensitivity. Education and ceiling effects can complicate interpretation.
 
-### Modifiable context
+## Modifiable context
 - Biomarkers reflect disease processes or exposures. Age associations require clinical context rather than assuming causation.
 - Physical activity, smoking, alcohol, and nutrition shape later-life health alongside socioeconomic resources.
 - Marginalization, neighborhood design, and social ties shape disability and survival. Clinicians must address both individual risks and environmental barriers.
 
-### Reading survival and disability curves
+## Reading survival and disability curves
 
 Rectangularization describes a sharper, more square survival curve as more people survive into advanced age. Compression of morbidity asks whether illness and disability begin closer to death. Evidence supports late disability compression among centenarians, though population-wide compression remains debated.
 
@@ -34,7 +34,7 @@ A population ages through improved survival, fewer births, or both. The demograp
 
 Measure function at the exact level where difficulty occurs. Impaired balance or slow gait can precede outdoor walking difficulty, which prevents independent shopping. Limitations may begin abruptly after stroke or accumulate gradually. Repeated assessments capture recovery missed by a single count.
 
-### Population growth, population aging and remaining survival
+## Population growth, population aging and remaining survival
 
 Begin with the denominator when interpreting demographic change. An older population can grow in absolute numbers without increasing its share of the total population. **Population aging** means the age distribution itself shifts upward as fertility falls and survival improves.
 
@@ -44,7 +44,7 @@ Global aging varies widely by region (Figure 2-1). Europe holds 9 of the 10 olde
 
 Africa has the lowest older share, rising from 3.4% in 2010 to 6.7% in 2050. Its fertility is highest at 4.7 children per woman. Still, Africa's older share will nearly double by 2050. Asia and Latin America will see their older shares more than double.
 
-### Survival curves, remaining life expectancy and extreme longevity
+## Survival curves, remaining life expectancy and extreme longevity
 
 Figure 2-2 illustrates **rectangularization of the survival curve**. Combined early-life and late-life health gains allow more people to reach old age:
 - Early-life gains from sanitation, antimicrobials, and vaccines
@@ -54,7 +54,7 @@ Several forces threaten these survival gains. Obesity, health inequities, and co
 
 Life expectancy at a given age is conditional on surviving to that age (Table 2-2). Subtracting 85 from life expectancy at birth gives a nonsensical answer. An 85-year-old has already survived earlier mortality risks, so survivors to old age have a higher expected age at death than newborns of the same year. These figures are population averages that vary widely with health and social conditions.
 
-### Extreme longevity and compression of morbidity
+## Extreme longevity and compression of morbidity
 
 Extreme longevity studies require validated age records and an appropriate birth-cohort comparison. In the New England Centenarian Study, centenarian siblings were 8 to 17 times more likely to reach 100. Heritability was estimated at 0.33 to 0.48.
 
@@ -62,7 +62,7 @@ Polymorphisms in **Apolipoprotein E (APOE)** and forkhead box O3 (FOXO3) associa
 
 Fries's **compression of morbidity** hypothesis proposes expanding health span so illness compresses near death. Data near the human lifespan limit support this, though general-population compression remains debated. Most centenarians remain disability-free until their 90s. Supercentenarians aged 105+ show markedly less disability and disease than those dying younger.
 
-### Age, historical period and generation
+## Age, historical period and generation
 
 Figure 2-3 separates age, period, and birth-cohort effects. An age effect reflects change tied to growing older. A period effect reflects a calendar-time event affecting many ages simultaneously. A cohort effect follows people born together who shared historical exposures.
 
@@ -81,7 +81,7 @@ Figure 2-4 shows shifting sex patterns in older populations. Older men are far m
 
 The **dependency ratio** counts people aged 0 to 14 plus 65+ per 100 adults aged 15 to 64. It ignores older workers and wealth. In Organization for Economic Cooperation and Development (OECD) countries, male working life also shifted. Men averaged 46 working and 1 retired year in 1960, versus 36 and 14 in 2005.
 
-### Rates, counts and rankings in mortality and morbidity
+## Rates, counts and rankings in mortality and morbidity
 
 Cause-of-death statistics separate mortality rates from proportional mortality. A rate uses the full population at risk as its denominator. Proportional mortality uses only total deaths. Thus, one cause can gain a larger share simply because another cause declined.
 
@@ -91,7 +91,7 @@ For chronic disease, distinguish incidence from prevalence and survival duration
 
 **Multimorbidity** counts coexisting chronic conditions without assigning an index disease. Comorbidity relates conditions to one primary illness. Most older adults have multiple chronic conditions, and multimorbidity accelerates in later life. Figure 2-8 tracks chronic disease accumulation across groups, reflecting lifelong exposures and care access.
 
-### What service and prescription data can and cannot show
+## What service and prescription data can and cannot show
 
 The number of prescription drugs used rises with age, and many older adults take five or more (Figure 2-9). High medication counts reflect disease burden and signal interaction risks. However, high counts alone do not prove inappropriate prescribing. **Deprescribing** is the planned, supervised reduction or stopping of drugs when harms exceed benefits.
 
@@ -114,7 +114,7 @@ Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. 
 
 Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss keep rising with age and are far more common after 80 than in the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. It restricts participation even though glasses or hearing aids could help many older adults.
 
-### Measuring function and following transitions
+## Measuring function and following transitions
 
 Self-reported function depends on exact survey wording. Having difficulty bathing, needing assistance, and avoiding bathing represent distinct states. IADLs also add cognitive and environmental demands beyond basic ADLs. Pair self-report with direct performance testing, and ask about existing equipment or help.
 
@@ -128,7 +128,7 @@ Disability is dynamic rather than one-way. Death is a competing outcome rather t
 - Further decline
 - Death
 
-### Disablement model and last-year trajectories
+## Disablement model and last-year trajectories
 
 The **Verbrugge and Jette disablement process model** traces how pathology progresses through impairment and functional limitation to disability. Personal and environmental modifiers shape every step. Disability prevalence fell over several decades, but the decline appears to have slowed or stopped around 2000. This likely reflects better care of the oldest old offset by rising obesity and inactivity.
 
@@ -160,7 +160,7 @@ The Precipitating Events Project used monthly assessments in adults aged 70+ (Fi
 
 Figures 2-15 and 2-16 link chronic disease burden and dementia to service demand. Chronic condition counts aggregate disability risk rather than mapping one-to-one onto lost tasks. Service planning must combine age-specific disability rates with absolute population counts. Include demographic dips such as smaller cohorts born during World War I.
 
-### Cognition and biomarkers in population studies
+## Cognition and biomarkers in population studies
 
 Brief cognitive screening tools sample selected domains. Scores depend on education, language, sensory status, and ceiling effects. Clinical dementia requires more than a low screen score. Claims data reflect coding and recognition alongside disease, so direct exams give different prevalence.
 
@@ -181,7 +181,7 @@ Biomarkers indicate exposure, biological response, disease, or prognosis without
 
 Different measurements often capture sequential stages on one causal pathway rather than competing causes. A blood test captures current physiology, whereas gait speed integrates multisystem function. Neighborhood metrics reflect cumulative exposure. Repeated longitudinal measurements clarify whether a marker reflects baseline risk, early disease, or functional consequence.
 
-### Behavior, socioeconomic resources and environment
+## Behavior, socioeconomic resources and environment
 
 Table 2-7 compares behavioral factors between middle-aged and older adults. Older adults report less current smoking and binge drinking, but more former smoking, routine checkups and immunization. Because these are cross-sectional survivor comparisons, differences reflect quitting, cohort history, and differential mortality alongside age.
 
@@ -191,7 +191,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard p. 23–44</a> (Verbrugge & Jette 1994)</p>
 
-## Common pitfalls
+### Common pitfalls
 
 - Life expectancy at birth and remaining life expectancy after reaching an older age use different denominators.
 - A high disease prevalence can reflect longer survival after onset rather than rising incidence.
@@ -228,7 +228,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 <p class="section-sources">Sources: <a href="?chapter=2#p23">Hazzard pp. 23–44</a>; Myers-JDC-Brookdale Statistical Yearbooks (2024, 2025); Brookdale 2018 Elderly 65+ in Israel Facts &amp; Figures; Israel Central Bureau of Statistics (CBS 344/2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
-## בני 65 ומעלה בישראל
+## Israeli context
 
 השאלות בבחינה מפנות לשנתון מכון ברוקדייל 2024. נתוני השנים המאוחרות מסומנים לפי שנת המדידה.
 
@@ -288,62 +288,94 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ## Test yourself
 
-**1. Which two demographic changes increase the proportion of older adults?**
+<details class="study-self-check" data-check-key="2s:1"><summary>Which two demographic changes increase the proportion of older adults?</summary>
 
-<details><summary>Answer</summary>Declining fertility reduces the relative number of younger people, and improving survival allows more people to reach advanced ages. (pp. 23–25)</details>
+Declining fertility reduces the relative number of younger people, and improving survival allows more people to reach advanced ages. (pp. 23–25)
 
-**2. What does rectangularization of the survival curve describe?**
+</details>
 
-<details><summary>Answer</summary>More of the population surviving until late life before deaths become concentrated at older ages. (p. 25)</details>
+<details class="study-self-check" data-check-key="2s:2"><summary>What does rectangularization of the survival curve describe?</summary>
 
-**3. What would constitute compression of morbidity?**
+More of the population surviving until late life before deaths become concentrated at older ages. (p. 25)
 
-<details><summary>Answer</summary>A later onset of morbidity or disability relative to the end of life, concentrating the period lived with illness or disability nearer death. (p. 26)</details>
+</details>
 
-**4. Why use remaining life expectancy for someone already aged 65?**
+<details class="study-self-check" data-check-key="2s:3"><summary>What would constitute compression of morbidity?</summary>
 
-<details><summary>Answer</summary>That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p. 25)</details>
+A later onset of morbidity or disability relative to the end of life, concentrating the period lived with illness or disability nearer death. (p. 26)
 
-**5. How does a cohort effect differ from a period effect?**
+</details>
 
-<details><summary>Answer</summary>A cohort shares exposures associated with its birth period. A period effect reflects an event or circumstance experienced across age groups at a particular time. (pp. 26–27)</details>
+<details class="study-self-check" data-check-key="2s:4"><summary>Why use remaining life expectancy for someone already aged 65?</summary>
 
-**6. Why is the age-based dependency ratio an imperfect estimate of financial burden?**
+That person has survived risks occurring before that age. A figure calculated at birth includes those earlier deaths. (p. 25)
 
-<details><summary>Answer</summary>Many people classified by age as dependent still work, and assets and transfers also affect dependence. (pp. 27–28)</details>
+</details>
 
-**7. Which chronic condition is most common among older adults in the chapter?**
+<details class="study-self-check" data-check-key="2s:5"><summary>How does a cohort effect differ from a period effect?</summary>
 
-<details><summary>Answer</summary>Hypertension. The distribution derives from a particular covered population, and several conditions can coexist in one person. (pp. 29–31)</details>
+A cohort shares exposures associated with its birth period. A period effect reflects an event or circumstance experienced across age groups at a particular time. (pp. 26–27)
 
-**8. How do comorbidity and multimorbidity differ?**
+</details>
 
-<details><summary>Answer</summary>Comorbidity is considered relative to an index disease. Multimorbidity describes multiple conditions without designating one as primary. (p. 31)</details>
+<details class="study-self-check" data-check-key="2s:6"><summary>Why is the age-based dependency ratio an imperfect estimate of financial burden?</summary>
 
-**9. How can a comorbidity change treatment of the index disease?**
+Many people classified by age as dependent still work, and assets and transfers also affect dependence. (pp. 27–28)
 
-<details><summary>Answer</summary>It can make a standard therapy unsuitable, such as a diuretic for hypertension in a patient with gout. (p. 31)</details>
+</details>
 
-**10. Why can shopping reveal difficulty before a person needs help dressing?**
+<details class="study-self-check" data-check-key="2s:7"><summary>Which chronic condition is most common among older adults in the chapter?</summary>
 
-<details><summary>Answer</summary>Shopping is an instrumental activity that combines mobility, planning and community access. Dressing is a basic self-care task. (p. 33)</details>
+Hypertension. The distribution derives from a particular covered population, and several conditions can coexist in one person. (pp. 29–31)
 
-**11. What three types of performance does the SPPB (Short Physical Performance Battery) sample?**
+</details>
 
-<details><summary>Answer</summary>Standing balance, gait speed over <strong>4 meters</strong> and repeated chair stands as a measure of lower-extremity strength. (p. 34)</details>
+<details class="study-self-check" data-check-key="2s:8"><summary>How do comorbidity and multimorbidity differ?</summary>
 
-**12. How do progressive and catastrophic disability differ?**
+Comorbidity is considered relative to an index disease. Multimorbidity describes multiple conditions without designating one as primary. (p. 31)
 
-<details><summary>Answer</summary>Progressive disability develops slowly over time, whereas catastrophic disability has a sudden onset, such as after an acute event like a stroke. (p. 37)</details>
+</details>
 
-**13. Why repeat functional assessment after an episode of disability?**
+<details class="study-self-check" data-check-key="2s:9"><summary>How can a comorbidity change treatment of the index disease?</summary>
 
-<details><summary>Answer</summary>Disability can improve and recur. Measuring only at onset may wrongly imply permanent dependence. (pp. 36–37)</details>
+It can make a standard therapy unsuitable, such as a diuretic for hypertension in a patient with gout. (p. 31)
 
-**14. Why interpret a near-perfect cognitive screening score cautiously?**
+</details>
 
-<details><summary>Answer</summary>A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p. 40)</details>
+<details class="study-self-check" data-check-key="2s:10"><summary>Why can shopping reveal difficulty before a person needs help dressing?</summary>
 
-**15. How can a neighborhood change disability without changing a diagnosis?**
+Shopping is an instrumental activity that combines mobility, planning and community access. Dressing is a basic self-care task. (p. 33)
 
-<details><summary>Answer</summary>Transport, street design and social resources can facilitate or restrict activity and participation for someone with the same underlying impairment. (pp. 43–44)</details>
+</details>
+
+<details class="study-self-check" data-check-key="2s:11"><summary>What three types of performance does the SPPB (Short Physical Performance Battery) sample?</summary>
+
+Standing balance, gait speed over <strong>4 meters</strong> and repeated chair stands as a measure of lower-extremity strength. (p. 34)
+
+</details>
+
+<details class="study-self-check" data-check-key="2s:12"><summary>How do progressive and catastrophic disability differ?</summary>
+
+Progressive disability develops slowly over time, whereas catastrophic disability has a sudden onset, such as after an acute event like a stroke. (p. 37)
+
+</details>
+
+<details class="study-self-check" data-check-key="2s:13"><summary>Why repeat functional assessment after an episode of disability?</summary>
+
+Disability can improve and recur. Measuring only at onset may wrongly imply permanent dependence. (pp. 36–37)
+
+</details>
+
+<details class="study-self-check" data-check-key="2s:14"><summary>Why interpret a near-perfect cognitive screening score cautiously?</summary>
+
+A ceiling effect can obscure subtle differences. Education, the domains assessed and physical or sensory function affect interpretation. (p. 40)
+
+</details>
+
+<details class="study-self-check" data-check-key="2s:15"><summary>How can a neighborhood change disability without changing a diagnosis?</summary>
+
+Transport, street design and social resources can facilitate or restrict activity and participation for someone with the same underlying impairment. (pp. 43–44)
+
+</details>
+
+<div hidden data-study-flashcards data-reader-metadata="flashcards-entry"></div>

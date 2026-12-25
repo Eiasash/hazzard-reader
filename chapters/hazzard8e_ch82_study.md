@@ -61,7 +61,7 @@ For example, consider a 79-year-old whose creatinine rises from 0.8 to 1.1 mg/dL
 
 ### Cockcroft–Gault and the hyperbolic curve
 
-The Cockcroft–Gault equation estimates creatinine clearance (CrCl) in mL/min. Use [(140 − age) × weight in kg] ÷ [72 × creatinine in mg/dL]. Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL. With creatinine in µmol/L, the same equation reads [(140 − age) × weight in kg × 1.23] ÷ creatinine.
+The Cockcroft–Gault equation estimates creatinine clearance (CrCl) in mL/min. Use [(140 − age) × weight in kg] ÷ [72 × creatinine in mg/dL]. Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL. With creatinine in µmol/L, the same equation reads [(140 − age) × weight in kg × 1.23 (men) or × 1.04 (women)] ÷ creatinine.
 
 Clearance and creatinine follow a **hyperbolic curve, not a straight line**. Filtration falls most steeply at low creatinine values. An early rise (0.8 to 1.5 mg/dL; 71 to 133 µmol/L) drops clearance far more than a late rise.
 
@@ -385,7 +385,7 @@ Many transplant centers routinely offer transplantation to otherwise healthy old
 | Glomerular filtration rate (GFR) & renal plasma flow trajectory | ~30% stable; bulk (~2/3 on 2022 exam) lose ~10%/decade after 4th decade; 5%–10% accelerated | [p. 1268](?chapter=82#p1268) · 2022 |
 | Creatinine–clearance curve | Hyperbolic (Figure 82-1): steepest <1.5 mg/dL (133 µmol/L) (2020 case: 0.8→1.5 mg/dL, 71→133 µmol/L, drops GFR most) | [p. 1268](?chapter=82#p1268) · 2020 |
 | CKD stages 4–5 & referral | Stage 4: 15–29 mL/min/1.73 m² (refer to nephrology, discuss kidney replacement therapy [KRT]); Stage 5: <15 or dialysis | [p. 1269](?chapter=82#p1269) |
-| Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail); µmol/L: [(140 − age) × kg × 1.23] ÷ creatinine; 70-kg man at 1.0 mg/dL (88 µmol/L) (calculated): ≈ 102 (35 y), ≈ 73 (65 y), ≈ 53 mL/min (85 y) | [p. 1268](?chapter=82#p1268) |
+| Cockcroft–Gault & Figure 82-1 | [(140 − age) × kg] ÷ (72 × creatinine mg/dL), ×0.85 women (probably overestimates if frail). With µmol/L: [(140 − age) × kg × 1.23 (men) or × 1.04 (women)] ÷ creatinine. Figure 82-1 plots calculated clearance curves for a 70-kg man across ages 35, 65, and 85 | [[p. 1268](?chapter=82#p1268)] |
 | GFR estimation caveats | Modification of Diet in Renal Disease (MDRD, 1999) derived in ages 18–70 (unvalidated if very old/frail; CKD-EPI 2009 more accurate); 24-h creatinine clearance overestimates GFR (tubular secretion) yet more reliable if frail; cystatin C avoids muscle bias | [p. 1268](?chapter=82#p1268), [p. 1269](?chapter=82#p1269) |
 | Hypokalemia workup & dosing | Isolated urine K >40 mmol/L (mEq/L) suggests renal loss; oral safest; intravenous (IV) 10–20 mmol (mEq), consider avoiding dextrose in severe hypokalemia; start when refeeding, aggressive insulin, or aggressive bicarbonate is anticipated | [p. 1270](?chapter=82#p1270) |
 | Hyperkalemia cutoff & alerts | Usually >5.3 mmol/L (mEq/L); up to 10% of inpatients; normal electrocardiogram never excludes danger; risk with trimethoprim–sulfamethoxazole + spironolactone, dual renin–angiotensin–aldosterone blockade, nonsteroidal anti-inflammatory drugs (NSAIDs), diabetes | [p. 1271](?chapter=82#p1271) |
@@ -472,11 +472,11 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
 | ניטור והגנה כלייתית בסוכרת (2025) | תיעוד eGFR ב־**90.3%**, חלבון בשתן **74.3%**, פגיעה כלייתית **33.0%** | **75.4%** מהסוכרתיים (18–84) עם פגיעה כלייתית מטופלים ב־SGLT-2i ו/או GLP-1RA (QICH 2026, שקפים 37–39) |
 | איזון LDL במחלת כליות כרונית (2025) | **43.1%** | מדד חדש בחולי CKD בני 35–74 בקהילה (QICH 2026, שקף 103) |
 
-**Older-adult dialysis demographics and vascular access in Israel.** More than half of Israel's maintenance hemodialysis population is older than **68 years**.
+**דמוגרפיה של מטופלי דיאליזה מבוגרים וגישה וסקולרית בישראל.** למעלה ממחצית מאוכלוסיית מטופלי ההמודיאליזה הכרונית בישראל מבוגרים מגיל **68 שנים**.
 
 In an Israeli single-center analysis of **612** vascular accesses (196 in patients >75 years, mean age 80.5 ± 4.3), advanced age did **not** independently increase primary access failure (`OR 1.5`, `p = 0.648`), whereas a radiocephalic arteriovenous fistula site carried a higher primary failure risk (`OR 3.5`), and **8%** of patients aged >75 died before their access was used — underscoring individualized access planning ([J Vasc Access, 2024](https://pubmed.ncbi.nlm.nih.gov/35791072/)).
 
-For Israeli dialysis facility nutrition audits and end-of-life cyclic-treatment rules under the Dying Patient Law, see [Ch 83 Israeli context](?chapter=83s#israeli-context).
+לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו <span class="study-source-link">[פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context)</span>.
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/reports/dialysis-in-israel-2024/he/files_publications_units_ICDC_dialysisinisrael2024.pdf">משרד הבריאות (מלב״ם), דו״ח מטופלי דיאליזה והשתלות כליה בישראל 2024 (2025), עמ׳ 5–6, 15</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקפים 37–39, 103</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access 2024 (PMID:35791072)</a></p>
 
