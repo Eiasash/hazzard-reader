@@ -324280,18 +324280,6 @@
       "firstSix": "However the Food and Drug Administration",
       "sha256": "5c63d7df442acdb84aa5ced86e45dc1d63eab54a6c9eb9f52fd0eab7a961749a"
     },
-    "study/38s/sentence/b82285155dddcc257769@b82285155dddcc257769952bbc44c6c7cd30b00131ec6916a16e754c03847e3d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 567",
-      "firstSix": "Trials have included tadalafil 5 mg",
-      "sha256": "0eee642e216a8c148c05213a341f5e0dab5975fa8523eb35b084246707c7a8a7"
-    },
-    "study/38s/sentence/be3906b65b409b7ddf06@be3906b65b409b7ddf065408ef4664f0437bf4c341d604815243694f259e9aab": {
-      "source": "Hazzard 8e",
-      "locator": "p. 567",
-      "firstSix": "Because of their different mechanisms of",
-      "sha256": "9466aba95b335b3308fd6bf74b25e56b097c988d608a372e5cb47f156597dc69"
-    },
     "study/38s/sentence/6794ab05dd5640353a7f@6794ab05dd5640353a7f18c5cb0c4ed34f248a0fba877848c4113aeb01f7cbf2": {
       "source": "Hazzard 8e",
       "locator": "p. 568",
@@ -324376,18 +324364,6 @@
       "firstSix": "Laser enucleation can be completed on",
       "sha256": "fd18fcd1a5ba32271a322491d431b4d60fd24e0762291914c75c5a2f19e13897"
     },
-    "study/38s/sentence/882d233a96cd2fb6ba55@882d233a96cd2fb6ba55694700cfc024d48b03d811c74d14a1ebc570132f3f36": {
-      "source": "Hazzard 8e",
-      "locator": "p. 569",
-      "firstSix": "Unlike TURP and laser enucleation procedures",
-      "sha256": "07e96666855dce714901e306d2a648b7a9a55ec49a6d0c7a767eacbe3b8e3101"
-    },
-    "study/38s/sentence/7c9fa01552528c7c06ce@7c9fa01552528c7c06ce89c43a964971a1c856be80091b17074badc64cf28b77": {
-      "source": "Hazzard 8e",
-      "locator": "p. 569",
-      "firstSix": "PUL was found to have less",
-      "sha256": "1cc1ea3a67f0b5a35b2d45e91b234a3c3e317e7b92c7b520f790305d8b60483b"
-    },
     "study/38s/sentence/68de156ff2f8788c0bf5@68de156ff2f8788c0bf559cac6158e4be07e4d0db54fcc408fd1de638f5265fc": {
       "source": "Hazzard 8e",
       "locator": "p. 570",
@@ -324441,12 +324417,6 @@
       "locator": "p. 559",
       "firstSix": "All medications including nonprescription drugs must",
       "sha256": "d05b5a5cc69c8576307d81169fd0f99572c9465ed31df3faef9cb1b1b3ba558e"
-    },
-    "study/38s/diagram/7ac7a2af168b7d4cba5c@7ac7a2af168b7d4cba5c47ff11615a5dbbfbe5a2176756a10c94421925e21f57": {
-      "source": "Hazzard 8e",
-      "locator": "p. 565",
-      "firstSix": "Indications for Urology Referral Absolute indications",
-      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
     },
     "study/38s/diagram/9fee1e417bb10d86abf1@9fee1e417bb10d86abf1e32799e1f2392697f2c4619390e92807af46120e9adb": {
       "source": "Hazzard 8e",
@@ -324970,12 +324940,6 @@
       "firstSix": "This may suggest that successful coping",
       "sha256": "6de91dc5e8c33701b913271fac88dd4c48de88eb99743ca87ab13256df64f48b"
     },
-    "study/4s/sentence/fbe0e89d4cb542392c16@fbe0e89d4cb542392c16cd8c9bab355b7528f6f112f3032c33924140f5bf30f0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 78",
-      "firstSix": "Yet empirical studies did not find",
-      "sha256": "86a812bedc8edffdac9538f212789875a94929a8c25a8854b8201f231c396694"
-    },
     "study/4s/sentence/b75d3cb09011d7baad3d@b75d3cb09011d7baad3d06073c48da5f224a811d53c73cfc35696843f29cc468": {
       "source": "Hazzard 8e",
       "locator": "p. 78",
@@ -325426,12 +325390,6 @@
       "firstSix": "Health equity is an ongoing process",
       "sha256": "ecb95cf70d9285ccf6c9327ac33e458911accfd29de9d04d1776c64273854a6a"
     },
-    "study/6s/sentence/e8c54d6fe564b52281ba@e8c54d6fe564b52281ba80d2bfa99f56a50eb76ba3e32e613705dc9060690e9c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 96",
-      "firstSix": "Examples of social determinants of health",
-      "sha256": "b8e909e9496f65e9aa99e9952f8126804bbddee812976eeb02d80c4be59462f6"
-    },
     "study/6s/sentence/dd2f23d009777c21910d@dd2f23d009777c21910d8a937673da2901abadb01d6f7164ab0ed1394d605808": {
       "source": "Hazzard 8e",
       "locator": "p. 96",
@@ -325617,12 +325575,6 @@
       "locator": "p. 105",
       "firstSix": "Dr M learns that although Marshall",
       "sha256": "b17811e8c6b60ebc5368d13fbcb25ce44d0f79926a33f74ab0e9333f88765b9e"
-    },
-    "study/6s/diagram/c18bd34a85f759f4e0db@c18bd34a85f759f4e0dbe08e6f5e70c472ec48d06c3432e1f826d8d979fe9436": {
-      "source": "Hazzard 8e",
-      "locator": "p. 101",
-      "firstSix": "The Social Ecological Model and NIA",
-      "sha256": "a14b8a26a98de9dc763bc1c475801088cdb9ab34bdf149436d338b6cf0bd28a3"
     },
     "study/6s/diagram/a564d480a5f9cbd02d2f@807ed986e486434e204ed3ae63074d4926097062222e3a915f616fff499b9c4d": {
       "source": "Hazzard 8e",
@@ -325864,12 +325816,6 @@
       "firstSix": "For example the Stanford Letter Project",
       "sha256": "22fe8e87a130d207ea789e93222d228eec655d45f6357532c4a4ab230babfd58"
     },
-    "study/7s/sentence/7e36b81a294cfcdc461c@7e36b81a294cfcdc461c48dd443ab549ff015eafcb8416f9ac6f9a859057a0c9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 114",
-      "firstSix": "In a study of patient-reported barriers",
-      "sha256": "74773c3082e0acbda5f7c7029a0ae6f35b403e925adce1cc8cc2726013184b5b"
-    },
     "study/7s/sentence/7fac55349ec4a00a6edc@7fac55349ec4a00a6edc706015ceaacfb3da3be1718c2b61e6ea41f1e669800c": {
       "source": "Hazzard 8e",
       "locator": "p. 115",
@@ -325905,18 +325851,6 @@
       "locator": "p. 112",
       "firstSix": "A recent systematic review of the",
       "sha256": "4a937d6c66114a29efa53bef0a8ead4e019dad04739d86eec3b8c7462393be1c"
-    },
-    "study/7s/diagram/d6e9858943d0fc3ab89b@5399a27e570334bb9ee8bb3ac70ab5ee801e5d9de112663690c3a83a92168e30": {
-      "source": "Hazzard 8e",
-      "locator": "p. 112",
-      "firstSix": "If the answer is no further",
-      "sha256": "28a4860bb6e1d8972329786a33ecccb22b625f5671feec10ded2a64dc0ceca3b"
-    },
-    "study/7s/diagram/d6e9858943d0fc3ab89b@f7a244bc09d701f4f2d6107bbdcb7f3c5724abdbfb8171b9e035f7fcec6a6816": {
-      "source": "Hazzard 8e",
-      "locator": "p. 113",
-      "firstSix": "Unless the clinician considers patient outcome",
-      "sha256": "4dd83370c7462d16bec07d271f35796bc44907fd57aa1335262fff121e5d505d"
     },
     "study/7s/diagram/8116c2ae15c5d147b485@8116c2ae15c5d147b485fc7e10d945dd4db64a6cf7791b5c460789cd06f3fc08": {
       "source": "Hazzard 8e",
@@ -326476,12 +326410,6 @@
       "firstSix": "Several nations and states adopted multiple",
       "sha256": "61dc3ce899d2a63db063c4e9fe229f32d60af1f010ef785dbd28ec4f9fc33381"
     },
-    "study/13s/sentence/2a19817932f97cc02596@2a19817932f97cc02596d40c4f232237b5bea296b1b5dcbe997ad9cf7ca535e4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 181",
-      "firstSix": "For example many countries train physicians",
-      "sha256": "9b96ecccad03defd6ac06d324aa01c0966b8f9e303aacc24935c5829e2f010b2"
-    },
     "study/13s/sentence/d2f14d90d7339eaf6701@d2f14d90d7339eaf6701670553fe66141c1c5a8dd8eb08b42edc5e079c9ceb76": {
       "source": "Hazzard 8e",
       "locator": "p. 181",
@@ -326499,24 +326427,6 @@
       "locator": "p. 186",
       "firstSix": "Geriatricians practicing in hospitals usually work",
       "sha256": "c4e7b636b0f8e91f0f8aaf9f1955c9700c0a1a0ef2eab0d05d5801010b436b7d"
-    },
-    "study/13s/sentence/73d95e45f138c21de56d@73d95e45f138c21de56db187b202602267189088542b06c85df50ea1bec26c3e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 186",
-      "firstSix": "SUPPORT FOR GERIATRICS Some geriatricians are",
-      "sha256": "72973f799f3a9ecc73208d60254811003f35b41c7b34c4b29808619bf5af381c"
-    },
-    "study/13s/sentence/d338e7d3154af742b440@d338e7d3154af742b440fc2fb665ac901894f2242fe0e6e2693e69d7dbf901e0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 189",
-      "firstSix": "In Germany geriatricians are obligatory providers",
-      "sha256": "dd85d743701d8f84e8bdd46a8d83953957bd706c012c0f87c2a2cc0d10472803"
-    },
-    "study/13s/sentence/f99a63b7123f6708a004@f99a63b7123f6708a004242fe10269b0d3ae74def596479e91694e05de28a3d5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 189",
-      "firstSix": "Japan provides incentives for comprehensive geriatric",
-      "sha256": "62a23a66eab8b7a3ad3561f92acbfe77b62dea54b5c740d33168073cb16602da"
     },
     "study/13s/sentence/192133d78d725e36e109@192133d78d725e36e109bb23e02209bdb8f6af0205d88a4aaf141eafdb9b3088": {
       "source": "Hazzard 8e",
@@ -326643,6 +326553,114 @@
       "locator": "p. 90",
       "firstSix": "Women and dementia An outlier in",
       "sha256": "6eaab435f85537ad6f5920489809e6ac6e4965fe5fb118f577f05518b8521729"
+    },
+    "study/38s/sentence/9ba0485aa5288300b8b8@9ba0485aa5288300b8b868730e16548a847d7ab759a9ae0c0a9132c066e504eb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Tadalafil is approved as a single",
+      "sha256": "2c8fea9d89aaf4aa524feadade91e308c2e78b474113d81de55fde0de11efa84"
+    },
+    "study/38s/sentence/a5a76700e16606a9192a@a5a76700e16606a9192a97ad3731ff8ef73e7c22a379d141c789fd923fa49145": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Symptom progression was less likely with",
+      "sha256": "cfa4d8a0874a6088a5b993962e3a527c3930f7024532f93de5530e6dbbb6e4ea"
+    },
+    "study/38s/sentence/353d02b57c4321de4506@353d02b57c4321de450640ae83a1973e0c8ee45d0545bdc90dac084e4b0554b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "Unlike TURP and laser enucleation procedures",
+      "sha256": "07e96666855dce714901e306d2a648b7a9a55ec49a6d0c7a767eacbe3b8e3101"
+    },
+    "study/38s/sentence/e428f4b64326012f302a@e428f4b64326012f302aa631723bde2195ba304c7aae26c6c4ecaa1398964f59": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "PUL was found to have less",
+      "sha256": "1cc1ea3a67f0b5a35b2d45e91b234a3c3e317e7b92c7b520f790305d8b60483b"
+    },
+    "study/38s/sentence/69b5b1ffaba84868cbb3@69b5b1ffaba84868cbb3c597f36b23cde01a6e0e4f27f28f237a00d305f7a1aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 570",
+      "firstSix": "Transurethral incision of the prostate TUIP",
+      "sha256": "a6e0fd42ad01cfd71f45562ca3afb9542022287d46d7f9eb158a657303c4c56f"
+    },
+    "study/38s/diagram/596007b4b54e160305cb@596007b4b54e160305cb492a30cee341dd09b398e1d71e9d788276081bc19916": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "study/4s/sentence/a362909016a75eeb6d7c@a362909016a75eeb6d7c74a4ffb8954f6120dcdf31c73da3c8ae959b053977da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Yet empirical studies did not find",
+      "sha256": "86a812bedc8edffdac9538f212789875a94929a8c25a8854b8201f231c396694"
+    },
+    "study/5s/sentence/8f7b96a963d4f66205ed@8f7b96a963d4f66205ed2716107e4a70657a13d73d65cac82178df401ae6a5aa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 86",
+      "firstSix": "Since 2006 when new restrictions were",
+      "sha256": "e126202be185446fc716dbb0d45e99227d9ced8c543cd2cdbc84a394d49b5eb8"
+    },
+    "study/6s/sentence/c13d1152bb89c32aed19@c13d1152bb89c32aed19f57aabf61c1d904e220610da8384f5dc597b91aed5cd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 96",
+      "firstSix": "Examples of social determinants of health",
+      "sha256": "b8e909e9496f65e9aa99e9952f8126804bbddee812976eeb02d80c4be59462f6"
+    },
+    "study/6s/diagram/b7b6bb8bf93b74b4725f@b151de2e24c3d78e2cbe233650d079eab9c39130ccba1ce5096b515b9ca12c66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 101",
+      "firstSix": "The Social Ecological Model and NIA",
+      "sha256": "a14b8a26a98de9dc763bc1c475801088cdb9ab34bdf149436d338b6cf0bd28a3"
+    },
+    "study/6s/diagram/b7b6bb8bf93b74b4725f@17bf95fb600bb7b39fcfe840ff24a09444c920a9947ab08d9d2c25ffa653f745": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Balance consideration of risk behaviors with",
+      "sha256": "53e87347ba603e6e53229489e90c4948fbff6a086f2915ef962e29d0074142c2"
+    },
+    "study/7s/sentence/b7a1f1f34d093146d054@b7a1f1f34d093146d0547bcd94e2bbf0a8d770aa393a17de7abf7df25125617d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "In a study of patient-reported barriers",
+      "sha256": "74773c3082e0acbda5f7c7029a0ae6f35b403e925adce1cc8cc2726013184b5b"
+    },
+    "study/7s/diagram/cbe7784f38982d121085@5399a27e570334bb9ee8bb3ac70ab5ee801e5d9de112663690c3a83a92168e30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "If the answer is no further",
+      "sha256": "28a4860bb6e1d8972329786a33ecccb22b625f5671feec10ded2a64dc0ceca3b"
+    },
+    "study/7s/diagram/cbe7784f38982d121085@e6f275eb91b4946ae3ef04b9b3c8de404e68a4ad24815ac6d96050c4e5523364": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "Unless the clinician considers patient outcome",
+      "sha256": "4dd83370c7462d16bec07d271f35796bc44907fd57aa1335262fff121e5d505d"
+    },
+    "study/13s/sentence/2ea243acc80a14e17c91@2ea243acc80a14e17c91c7e33c1acab54f7c80eab7d44b174615d98b3b2e906f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "For example many countries train physicians",
+      "sha256": "9b96ecccad03defd6ac06d324aa01c0966b8f9e303aacc24935c5829e2f010b2"
+    },
+    "study/13s/sentence/ccf0dadb67b0eef85f41@ccf0dadb67b0eef85f41d223fad6446126f9af00dd71dcc35adb15aef0010465": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "SUPPORT FOR GERIATRICS Some geriatricians are",
+      "sha256": "72973f799f3a9ecc73208d60254811003f35b41c7b34c4b29808619bf5af381c"
+    },
+    "study/13s/sentence/963ac118eb0463a7a555@963ac118eb0463a7a555a65c0e97e435790b63eb7f66600bbe16f0de9804976a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "In Germany geriatricians are obligatory providers",
+      "sha256": "dd85d743701d8f84e8bdd46a8d83953957bd706c012c0f87c2a2cc0d10472803"
+    },
+    "study/13s/sentence/95cc67918bfa11eea0e3@95cc67918bfa11eea0e3475e67cec0f16e161d13cec62dad139f0de6a9f4e58f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "Japan provides incentives for comprehensive geriatric",
+      "sha256": "62a23a66eab8b7a3ad3561f92acbfe77b62dea54b5c740d33168073cb16602da"
     }
   },
   "corrections": {
@@ -358371,8 +358389,8 @@
       "change": "e2879f5f143c979cb75b7e1ace188595eb65ae6d8c2fb3b9a79a326d22e7179b"
     },
     "study/13s": {
-      "issue": "prose-2512/s14/13s",
-      "change": "bf7f36e067e60387daf91b24600ecbcf2d64b2e27a0ec1d9bb94f78f561faebf"
+      "issue": "prose-2512/s27/13s",
+      "change": "e32d0c2b6f27fb337000219f476d0822c06627b09120ec986fc7be679e25bd2e"
     },
     "study/14s": {
       "issue": "onefact-2512",
@@ -358479,8 +358497,8 @@
       "issue": "caveats-2512/s6/37s"
     },
     "study/38s": {
-      "issue": "prose-2512/s14/38s",
-      "change": "ea3c449d493d66aed5a0350d59d3c14021fd7e86688ce6d2b842bbb0c31d12cb"
+      "issue": "prose-2512/s27/38s",
+      "change": "a364e40935e0b9a160b4c66cdca535f284900bf164499027363646f66d76ba01"
     },
     "study/39s": {
       "issue": "onefact-2512",
@@ -358531,8 +358549,8 @@
       "change": "7381abe7503270acb670a5558f0e7111b3f16911bcdc59d628fefd30fa6eb2f0"
     },
     "study/4s": {
-      "issue": "prose-2512/s14/4s",
-      "change": "0b94c3eba44371aa5650ba494f56e2694d82c79950f0a0052968e2efd37cb5d9"
+      "issue": "prose-2512/s27/4s",
+      "change": "d6714046429c87b1e5a5eee2244217b81973224acdaa984ca1a3c58c3092c1c8"
     },
     "study/50s": {
       "change": "89977082805abbee46d9975bb20b6e7d00eb1a60f8c27edf3f8fd4ae235d8897",
@@ -358619,8 +358637,8 @@
       "change": "964b9da8a2efb0edf5caf23688c85a0336c661ac2299a6c204501dacf0f2a195"
     },
     "study/6s": {
-      "issue": "prose-2512/s14/6s",
-      "change": "54b5400ce74091c065b7c4ebdf94c57701f511358c3225e6da74e754afc3a582"
+      "issue": "prose-2512/s27/6s",
+      "change": "ddf21fb1ce7a8b8cc52674789e270d2bd7ff1110edd70cdbb83be0237335d4d2"
     },
     "study/70s": {
       "change": "38f4fe6f3c66faa113e19e49e1657662cf186fd1e896e0fe6d45b6084463bf32",
@@ -358663,8 +358681,8 @@
       "change": "01d17a0549db290ad3eb761a8e7bfe60ffa7a7e1c514dfe2a58f99d1e21b09a4"
     },
     "study/7s": {
-      "issue": "prose-2512/s14/7s",
-      "change": "4cd32a02dffbba4a137684d619e23967e312b7d7c46ff12426ab7886bfdc1971"
+      "issue": "prose-2512/s27/7s",
+      "change": "d6de53c9048e030c47e00e3249bb54a8808251ec59b8af7a6f84510b3cd02374"
     },
     "study/80s": {
       "change": "c3975794c05638a6db263fda0ee5974fdc537f571846dbc68f9d00cfa43c7d82",
