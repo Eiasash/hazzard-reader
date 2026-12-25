@@ -409,7 +409,7 @@ Risk factors or prior fractures strongly justify drug therapy in long-term care.
 | Alternative antiresorptive | Denosumab 60 mg SC q6mo | Equal protection; strict on-time dosing; check CKD and calcium |
 | Anabolic agents | Teriparatide, abaloparatide, or romosozumab | Reserve for recurrent fractures despite antiresorptives |
 
-<p class="section-sources">Sources: <a href="?chapter=51#p778">Hazzard p. 778</a>; denosumab timing and calcium: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8979902/">NOGG guideline, 2022</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=51#p778">Hazzard p. 778</a>; denosumab timing and calcium: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12417299/">NOGG guideline, 2024</a>.</p>
 
 ## Book quirks
 
