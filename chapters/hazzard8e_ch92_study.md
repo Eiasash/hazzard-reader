@@ -302,16 +302,16 @@ Pair every molecular result with physiological reserve and treatment goals. An a
 | 70 years | Median age at pancreatic cancer presentation | 2023 |
 | 6% / 45% | Pancreatic resection mortality (6%) and major complications (45%) in one selected >70 series | 2023 |
 | 0.4–0.5%/year | Annual progression rate from Barrett esophagus to esophageal adenocarcinoma | 2021 |
-| 5–10 years | Adenoma-to-carcinoma lag; consider stopping CRC screening if life expectancy shorter. USPSTF suggests individualizing at ages 76–85 and stopping at ≥86 years | — |
+| 5–10 years | The time an adenoma takes to become a cancer. Screening may reasonably stop if life expectancy is shorter. The USPSTF suggests individualizing at ages 76 to 85 and stopping at 86 or older. | — |
 | From 50 years | Exam: start of average-risk colorectal cancer screening; now: in Israel, annual fecal occult blood testing from 50 to 75, with colonoscopy if positive | — |
 | ≥12 lymph nodes | Minimum nodes examined in colon resection to avoid understaging | — |
 | 3 vs 6 months | Stage III colon adjuvant chemotherapy duration; weigh oxaliplatin neuropathy | — |
 | ≥65 years | Women receiving anal chemoradiation can face threefold pelvic fracture risk | — |
-| ~10% | Pancreatic cancer patients carrying germline variant; offer genetic testing | — |
+| ~10% | About this share of pancreatic cancer patients carry a germline variant. Offer genetic testing. | — |
 | ≤3 cm | Small hepatocellular carcinoma (≤3 nodules; SURF enrolled under 80): surgery and ablation gave similar 5-year overall survival (74.6% vs 70.4%) | — |
 | 7.1% vs 2.3% | Bevacizumab arterial thrombosis rate ≥65 years (17.9% if prior thrombosis) | — |
 | 16.5 vs 8.2 mo | Pembrolizumab vs chemotherapy progression-free survival in microsatellite instability-high (MSI-H) CRC (grade ≥3 events 22% vs 66%) | — |
-| 300 mg twice daily | Olaparib maintenance after ≥16 weeks platinum in germline breast cancer gene (BRCA)-mutated metastatic pancreatic cancer | — |
+| 300 mg twice daily | The olaparib maintenance dose in germline BRCA-mutated metastatic pancreatic cancer, after at least 16 weeks of platinum. | — |
 | Chronic reflux esophagitis | Drives esophageal adenocarcinoma via Barrett esophagus, unlike squamous carcinoma | 2021 |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a>; Harrison 22e p. 642 (Barrett progression); André et al. NEJM 2020; Kawaguchi et al. JCO 2025</p>

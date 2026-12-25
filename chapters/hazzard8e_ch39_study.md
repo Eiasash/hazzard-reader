@@ -2,7 +2,7 @@
 
 # Systems Physiology of Aging and Selected Disorders of Homeostasis
 
-Aging changes how far a body system can be pushed more than its resting values: homeostenosis narrows the range of challenges a person can absorb, so cold, heat, standing, fluid loss and drugs expose the reduced reserve. The chapter applies this to temperature regulation, blood pressure on standing and after meals, sodium and water balance, volume, bladder function and drug sensitivity (p575, p580).
+Aging changes how far a body system can be pushed more than it changes its resting values. Homeostenosis narrows the range of challenges a person can absorb, so cold, heat, standing, fluid loss and drugs expose the reduced reserve. The chapter applies this to temperature regulation, blood pressure on standing and after meals, sodium and water balance, volume, bladder function and drug sensitivity (p575, p580).
 
 ## Reading physiological reserve as a response to a challenge
 
@@ -195,7 +195,7 @@ Suppressed ADH reflects water excess or low solute intake, as in tea-and-toast d
 Low serum sodium (<135 mEq/L): exclude hyperglycemic translocation (+1.5 mEq/L per 100 mg/dL glucose >100) and normal-osmolality hyperlipidemia or hyperproteinemia (p. 586)
 Measure urine osmolality or specific gravity and assess fluid volume status (p. 587)
 Is urine osmolality inappropriately elevated rather than dilute (p. 587)?
-yes: Excess ADH likely — match severity and volume status: in mild asymptomatic cases (130–135 mEq/L), stopping offending drugs or mild fluid restriction has unclear benefit; in severe symptomatic emergency (keep rise ≤8 mEq/L in first 24 h), treat hypovolemia with 0.9% saline, concentrated-urine SIADH with hypertonic saline ± loop diuretic, and hypervolemia with high-dose loop diuretic plus water restriction, checking serum Na frequently (p. 587)
+yes: Excess ADH is likely, so match the treatment to severity and volume status. In mild asymptomatic cases (130–135 mEq/L), stopping offending drugs or mild fluid restriction has unclear benefit. In a severe symptomatic emergency, keep the rise at 8 mEq/L or less in the first 24 h. Treat hypovolemia with 0.9% saline. Treat concentrated-urine SIADH with hypertonic saline, with or without a loop diuretic. Treat hypervolemia with a high-dose loop diuretic plus water restriction. Check serum sodium often.
 no: Dilute urine reflects water excess or low solute intake and may self-correct without specific intervention; monitor serum sodium frequently in the first 24 h (p. 587)
 ```
 
@@ -250,7 +250,7 @@ Hypernatremia confirmed: check urine output (<20 mL/h and >600 mOsm/kg = extrare
 Estimate water deficit as 0.45 × weight (kg) × (Na/140 − 1) and limit sodium fall to approximately 8–10 mEq/L per 24 h (p. 588)
 Is cardiovascular status compromised with hypotension or shock (p. 588)?
 yes: Give 0.9% saline first to restore intravascular volume, switching to hypotonic fluid once stabilized (p. 588)
-no: Stable deficit <3 L with safe swallow gets oral water; deficit ≥3 L or unsafe swallow gets IV D5W; moderate volume depletion gets initial 5% dextrose in 0.45% saline (half the free water per liter vs D5W), with serial serum Na monitoring (p. 588)
+no: With a stable deficit under 3 L and a safe swallow, give oral water. Otherwise, or if the swallow is unsafe, give IV D5W. With moderate volume depletion, start with 5% dextrose in 0.45% saline, which has half the free water per liter of D5W. Monitor serum sodium serially.
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard p. 587–588</a></p>
@@ -293,9 +293,9 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 
 | Number | What it means | Asked? |
 |---|---|---|
-| 0.9% NaCl | Initial fluid for hypotensive/shocked hypernatremia before hypotonic fluid | 2025 |
+| 0.9% NaCl | In hypernatremia with a threatened circulation, this is the first fluid, to restore intravascular volume. Hypotonic fluid follows once the volume status is established. | <span class="exam-chip">2025</span> |
 | 0.45 × kg × (Na/140 − 1) | Hypernatremia free water deficit in liters | 2025 |
-| <3 L | Max deficit for oral water if able to drink safely (else IV 5% dextrose) | 2025 |
+| <3 L | Below this water deficit, oral water is reasonable if the patient can drink safely. Otherwise give intravenous 5% dextrose in water. | <span class="exam-chip">2025</span> |
 | <35°C | Hypothermia core temperature diagnostic cutoff | 2025 |
 | ≤100 mOsm/kg | Urine osmolality of suppressed ADH: water excess or low solute (European guideline 2014) | 2021 |
 | <32°C | Advanced hypothermia; start active core rewarming | — |
@@ -305,7 +305,7 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 | >40°C | Heatstroke core temperature with CNS dysfunction | — |
 | ≥20 / ≥10 mm Hg | Orthostatic systolic/diastolic drop within 3 min (Hazzard chapter 77) | — |
 | <135 mmol/L | Hyponatremia (<115 mmol/L usually symptomatic) | — |
-| +1.5 mmol/L | Add to sodium per 100 mg/dL glucose >100 mg/dL | — |
+| +1.5 mmol/L | Add this to the measured sodium for every 100 mg/dL of glucose above 100 mg/dL. | — |
 | ≤8 mEq/L per 24 h | Maximum hyponatremia sodium correction rate. Chronic target: <6–8 mEq/L in 24 h<span class="study-source-link"> [Harrison Ch. 56]</span> | — |
 | <20–40 mmol/L | Hyponatremia urine sodium suggesting hypovolemia | — |
 | 8–10 mmol/L per 24 h | Maximum hypernatremia sodium fall rate | — |
