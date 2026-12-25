@@ -16966,9 +16966,9 @@
           {
             "title": "",
             "items": [
-              "Independent older adults (including age 80+ without dementia) target below 130/80 if tolerated, aiming not below 120/60.",
-              "As a general rule do not lower below 120/70, and at age 80+ consider reducing well-tolerated therapy only below 120/70.",
-              "At age 80+ (or partial dependence or dementia), initial target is 140–150 (dementia ~140–150/70–80 mm Hg with standing BP checks); individualize marked dependence with cognitive decline."
+              "Ages 65–79 (or independent 80+ without dementia): start at 140/90 clinic (135/85 home) with combination therapy, targeting below 130/80 if tolerated without dropping below 120/60.",
+              "At 80+ without kidney, heart, or stroke disease, start monotherapy at systolic 160+ (140–160 by frailty); aim 140–150, then 130–139 if tolerated, watching diastolic below 60.",
+              "Stratify by activities of daily living: partial dependence starts above 160 and aims 140–150; marked dependence with cognitive decline is individualized; dementia aims about 140–150/70–80 with standing checks."
             ]
           }
         ],

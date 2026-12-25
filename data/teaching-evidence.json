@@ -315359,12 +315359,6 @@
       "firstSix": "שכיחות יתר לחץ 100 היו מעל",
       "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
     },
-    "study/79s/sentence/055db55bbaef1056f6b6@055db55bbaef1056f6b60eaf999bc177d51b45e63b56c9cbacd4de3f7ed02907": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "שכיחות יתר לחץ 100 היו מעל",
-      "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
-    },
     "study/79s/sentence/0ac378526c28ffccd631@0ac378526c28ffccd6315db8a7846db9e45587bf337fb117752fb75a17b5a8ed": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 8",
@@ -315376,12 +315370,6 @@
       "locator": "PDF p. 3",
       "firstSix": "65 לפי ההגדרה האוכלוסייה הגריאטרית כוללת",
       "sha256": "5095d320eda56071fc6ebe67be0ff27fc4d528917b33bdc626665b691f9a6de1"
-    },
-    "study/79s/sentence/16881c880e023ac375aa@16881c880e023ac375aaa3ee011cc20cbd69925cd8beeaa825e4a424a2db179a": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "בכל מקרה יש לשאוף שלחץ הדם",
-      "sha256": "60261eb816a8111ae682f87e699ba5714118c37992e5811739412c4745238a1f"
     },
     "study/79s/sentence/26cc5a208c41cfd854dc@26cc5a208c41cfd854dc5d95d4f2af5207ab57ba8a15631a6c938efb2c50084a": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
@@ -315396,12 +315384,6 @@
       "sha256": "dea48734838d7a22431cdca57eed7b722f963e7809bc5cb399a06797d6e72308"
     },
     "study/79s/sentence/4717773d0a9df3ffefa4@4717773d0a9df3ffefa4080d9c9a84f35594b57e1b8356a07ce6f10786ede6e3": {
-      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "שנה79 65 גיל ממ כ 135",
-      "sha256": "55da4f7a8214c1b871da7ca7530b830b5fa109c37ee7fcacfe11123f693c5759"
-    },
-    "study/79s/sentence/493cc5b62ea20113d029@493cc5b62ea20113d0297554c982b958ca2cc7779a7bb522e2fac03500e59fee": {
       "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
       "locator": "PDF p. 3",
       "firstSix": "שנה79 65 גיל ממ כ 135",
@@ -315958,6 +315940,12 @@
       "locator": "section: INTRODUCTION",
       "firstSix": "The hemodialysis population is aging worldwide",
       "sha256": "d364e91453708293665dad7d03d6b41b2fcb954214cf218c1f0413154cc0a5d5"
+    },
+    "study/79s/sentence/e112b99ce3f48c777965@e112b99ce3f48c777965d59d412f7d4f1f6b2813d7c6985a5cf3ab158ce84533": {
+      "source": "guidelines/IMA-2026-Israeli-Hypertension-Society-Geriatrics-position-paper-hypertension-older-adults-Hebrew.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "לכן מומלץ להתייחס לקבוצה זו כפי",
+      "sha256": "4dcbfa9d242d3e5a1f50c2049ebbcf5e33f0c4f145a05941c2e82ebf0f8be45d"
     }
   },
   "corrections": {
@@ -319647,7 +319635,7 @@
     },
     "study/79s": {
       "issue": "hazzard-lastwalk-agy-2512/W04-10",
-      "change": "0ece02292d05e71740e4f7478c9183676ef4f7ffb54e58da6a162f472f3da9b7"
+      "change": "01d17a0549db290ad3eb761a8e7bfe60ffa7a7e1c514dfe2a58f99d1e21b09a4"
     },
     "study/7s": {
       "change": "6650e9c8fe5bbbb4b37838437973104a2a2c8eb061698f87c6dea7cb9f77ed99",
