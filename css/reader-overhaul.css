@@ -4,17 +4,12 @@
 .book-heading-prefix,.book-heading-prior {display:none}
 [data-mark-key] .book-heading-prefix,.book-heading-prefix:has([data-mark-key]),.book-heading-prior:has([data-mark-key]) {display:inline}
 .book-heading-prior:has([data-mark-key])+[data-reader-metadata=canonical-title] {display:none}
-#copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
 #copy h3 {margin-block:1em .45em;font-weight:600}
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
 #copy .read-references>summary h2 {font-size:var(--type-control);color:var(--accent)}
 #copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px var(--reading-inset);margin-block:1.1em}
 #copy .read-inline-question>summary {font-weight:600;min-block-size:44px;align-content:center}
-#copy .reader-plate,#copy figure {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
-#copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
-#copy .reader-plate>p {margin:0}
-#copy .reader-plate figcaption :is(p,blockquote) {border:0;padding:0;background:transparent;font:inherit;color:inherit}
 #copy .open-table {margin:0 0 2px auto;text-decoration:none}
 #imageZoom .zoom-bar {display:flex;gap:6px;justify-content:flex-end;align-items:center}
 #tableViewer .table-scroll {max-inline-size:100%}
@@ -101,20 +96,6 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 
-#copy .rehab-table {overflow:auto;max-width:100%;margin:.45em 0 1em}
-#copy .rehab-table table {table-layout:auto;font-family:var(--ui);font-size:var(--type-body);line-height:1.45}
-#copy .rehab-table th,#copy .rehab-table td {min-width:8em;padding:.5em;vertical-align:top;word-break:normal;overflow-wrap:normal}
-#copy .rehab-table td br {display:block;content:"";margin:.3em 0}
-@media (max-width:600px) {
-  #copy .rehab-table:has(td[data-field]) table,#copy .rehab-table:has(td[data-field]) tbody,#copy .rehab-table:has(td[data-field]) tr {display:block;width:100%;min-width:0}
-  #copy .rehab-table:has(td[data-field]) thead {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
-  #copy .rehab-table td[data-field] {display:block;min-width:0;width:auto;padding:.22em .35em;border:0;text-align:start}
-  #copy .rehab-table td[data-field]::before {content:attr(data-field) " · ";font:600 var(--type-label)/1.45 var(--ui);color:var(--muted)}
-  #copy .rehab-table td[data-field]:first-child {font-weight:600;background:var(--surface);border-top:1px solid var(--rule);padding:.65em .35em .25em}
-  #copy .rehab-table td[data-field]:first-child::before {content:none}
-  #copy .rehab-table td[data-field]:last-child {padding-block-end:.65em}
-}
-
 .sr-only,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .sim-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .sim-tools>button {white-space:nowrap}
@@ -123,6 +104,5 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #copy .chapter-exam-membership>summary{cursor:pointer;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
 #copy .chapter-exam-membership>ul{margin:2px 0 8px;padding-inline-start:1.25em}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3),#copy.study-page>details.chapter-exam-membership:has(+h2),#copy.study-page>details.chapter-exam-membership:has(+h3){border-block-end:0;margin-block-end:0}
-#copy details.study-group+h2,#copy details.study-group+h3,#copy details.chapter-exam-membership+h2,#copy details.chapter-exam-membership+h3{margin-block-start:.6em}
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader #headerNotebook{display:none!important}
 .mcq-option-explanation .mcq-option-label,.mcq-option-explanation .mcq-option-lead,.mcq-option-explanation .mcq-option-rationale {display:block;text-align:start;unicode-bidi:plaintext;white-space:normal}

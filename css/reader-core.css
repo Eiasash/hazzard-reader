@@ -214,17 +214,12 @@ input[type="search"]::-webkit-search-cancel-button{opacity:1;pointer-events:auto
 .book-heading-prefix,.book-heading-prior {display:none}
 [data-mark-key] .book-heading-prefix,.book-heading-prefix:has([data-mark-key]),.book-heading-prior:has([data-mark-key]) {display:inline}
 .book-heading-prior:has([data-mark-key])+[data-reader-metadata=canonical-title] {display:none}
-#copy>h2,#copy.study-v2>h2 {margin:1.45em 0 .58em;padding-top:.78em;border-block-start:1px solid var(--rule);font-weight:600}
 #copy h3 {margin-block:1em .45em;font-weight:600}
 #copy .clinical-sources>summary,#copy .read-references>summary {min-block-size:44px;cursor:pointer;align-content:center;color:var(--accent)}
 #copy .read-references {border-block:1px solid var(--rule);margin-block:1.5em .8em}
 #copy .read-references>summary h2 {font-size:var(--type-control);color:var(--accent)}
 #copy .read-inline-question {display:block;background:var(--surface);border:1px solid var(--rule);border-inline-start:3px solid var(--accent);border-radius:8px;padding:4px var(--reading-inset);margin-block:1.1em}
 #copy .read-inline-question>summary {font-weight:600;min-block-size:44px;align-content:center}
-#copy .reader-plate,#copy figure {margin:1.25em 0;padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
-#copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
-#copy .reader-plate>p {margin:0}
-#copy .reader-plate figcaption :is(p,blockquote) {border:0;padding:0;background:transparent;font:inherit;color:inherit}
 #copy .open-table {margin:0 0 2px auto;text-decoration:none}
 #imageZoom .zoom-bar {display:flex;gap:6px;justify-content:flex-end;align-items:center}
 #tableViewer .table-scroll {max-inline-size:100%}
@@ -311,20 +306,6 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 
-#copy .rehab-table {overflow:auto;max-width:100%;margin:.45em 0 1em}
-#copy .rehab-table table {table-layout:auto;font-family:var(--ui);font-size:var(--type-body);line-height:1.45}
-#copy .rehab-table th,#copy .rehab-table td {min-width:8em;padding:.5em;vertical-align:top;word-break:normal;overflow-wrap:normal}
-#copy .rehab-table td br {display:block;content:"";margin:.3em 0}
-@media (max-width:600px) {
-  #copy .rehab-table:has(td[data-field]) table,#copy .rehab-table:has(td[data-field]) tbody,#copy .rehab-table:has(td[data-field]) tr {display:block;width:100%;min-width:0}
-  #copy .rehab-table:has(td[data-field]) thead {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
-  #copy .rehab-table td[data-field] {display:block;min-width:0;width:auto;padding:.22em .35em;border:0;text-align:start}
-  #copy .rehab-table td[data-field]::before {content:attr(data-field) " · ";font:600 var(--type-label)/1.45 var(--ui);color:var(--muted)}
-  #copy .rehab-table td[data-field]:first-child {font-weight:600;background:var(--surface);border-top:1px solid var(--rule);padding:.65em .35em .25em}
-  #copy .rehab-table td[data-field]:first-child::before {content:none}
-  #copy .rehab-table td[data-field]:last-child {padding-block-end:.65em}
-}
-
 .sr-only,.reading-copy .caption-in-image:not(:has([data-marked])) {position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
 .sim-tools {display:flex;gap:6px;flex-wrap:wrap;align-items:center}
 .sim-tools>button {white-space:nowrap}
@@ -333,7 +314,6 @@ html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline
 #copy .chapter-exam-membership>summary{cursor:pointer;color:var(--accent);font:600 var(--type-control)/1.3 var(--ui)}
 #copy .chapter-exam-membership>ul{margin:2px 0 8px;padding-inline-start:1.25em}
 #copy.study-page>details.study-group:has(+h2),#copy.study-page>details.study-group:has(+h3),#copy.study-page>details.chapter-exam-membership:has(+h2),#copy.study-page>details.chapter-exam-membership:has(+h3){border-block-end:0;margin-block-end:0}
-#copy details.study-group+h2,#copy details.study-group+h3,#copy details.chapter-exam-membership+h2,#copy details.chapter-exam-membership+h3{margin-block-start:.6em}
 body:has(#mcqViewport[data-timed-exam]:not([hidden])) #chapterHeader #headerNotebook{display:none!important}
 .mcq-option-explanation .mcq-option-label,.mcq-option-explanation .mcq-option-lead,.mcq-option-explanation .mcq-option-rationale {display:block;text-align:start;unicode-bidi:plaintext;white-space:normal}
 /* css/practice.css */
@@ -832,7 +812,6 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
   body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
-#reader #copy :is(h3,h4):not(summary *) {margin-block-start:1.5em}
 body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}
 
 #copy .study-memory[data-reader-metadata="memory-aid"]:not(:has([data-marked])):not(.reading-revealed-target) {display:none}
@@ -858,19 +837,32 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 /* Shared reading tables and book crops, including study summaries and feedback. */
 :is(#copy[data-summary-mode],#tableViewer,.cram-numbers) tbody tr>:first-child {font-weight:600}
  .table-wide tr>:first-child {position:sticky;inset-inline-start:0;z-index:1;background:var(--surface);box-shadow:1px 0 var(--rule)}
-.reading-copy figure {margin-inline:0}
-.reading-copy figure>img,.reading-copy .reader-plate img {display:block;max-inline-size:100%;height:auto;margin-inline:auto;cursor:zoom-in}
+#copy figure {margin:1.25em 0}
+#copy img {display:block;max-inline-size:100%;height:auto;margin-inline:auto}
+body #reader #copy :is(.reader-plate,.figure-words)>p:first-child {margin:0}
+body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;background:transparent;font:inherit;color:inherit}
+#copy figcaption>p>em:only-child {font-style:normal}
+#copy figure>.figure-words {margin-block:.5em 0}
 
 /* Allow room for outside list markers at every Hebrew reading size. */
 #copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
 
-#copy figure.study-diagram {
-  width:fit-content;max-inline-size:100%;box-sizing:border-box;margin-inline:auto;
-  padding:.6em;border:1px solid var(--rule);border-radius:8px;background:var(--surface);
-}
+#copy figure.study-diagram {max-inline-size:100%;box-sizing:border-box;margin-inline:auto}
 .study-diagram svg {
-  display:block;width:calc(22 * var(--type-body));max-inline-size:100%;height:auto;margin:auto;
+  display:block;width:100%;max-inline-size:100%;height:auto;margin:auto;
   cursor:zoom-in;touch-action:manipulation;
+}
+/* On the phone the picture itself fills the text column. The intrinsic
+   width/height pair from the release reserves its aspect ratio before load. */
+@media (width < 700px) {
+  #copy figure.study-diagram {inline-size:100%}
+  #copy figure:not(.reading-table-frame) img[width][height] {inline-size:100%}
+}
+@media (width >= 700px) {
+  #copy figure:not(.reading-table-frame) {padding:12px;background:var(--surface);border:1px solid var(--rule);border-radius:12px}
+  :root[data-theme=dark] #copy figure:has(img):not(.reading-table-frame) {padding:5px;border-radius:8px}
+  #copy figure.study-diagram {width:fit-content;padding:.6em;border-radius:8px}
+  .study-diagram svg {width:calc(22 * var(--type-body))}
 }
 .study-diagram small {display:block;color:var(--muted);font:400 var(--type-small)/1.4 var(--ui)}
 :is(.study-diagram,#imageZoom) svg text {fill:var(--ink);font:16px var(--ui)}
@@ -884,11 +876,20 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
 #copy .legal-citation, #copy .legal-citation [data-unit]{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 #copy .book-table-footnote{margin:.4em 0 0;font:400 var(--type-small)/1.4 var(--ui)}
 
-:root[data-theme=dark] #copy figure:has(img){padding:5px;border:1px solid var(--rule);border-radius:8px;background:var(--surface)}
 #imageZoom[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
 #imageZoom .zoom-bar{position:static;grid-row:1}
 #imageZoom .zoom-stage{position:relative;inset:auto;grid-row:2;min-height:0}
-#imageZoom .zoom-caption{position:absolute;inset-inline:0;margin:0;padding:5px 12px;max-height:18dvh;overflow:auto;text-align:center;background:var(--surface);color:var(--ink);font:400 var(--type-small)/1.4 var(--ui)}
+#imageZoom .zoom-caption {
+  position:absolute;inset-inline:0;margin:0;padding:5px 12px 0;overflow:auto;text-align:center;
+  background:var(--surface);color:var(--ink);font:400 var(--type-small)/1.4 var(--ui);
+  /* Use spare space below a wide picture. Keep tall plates large, and
+     let long captions scroll from a complete line below the toolbar. */
+  --caption-space:clamp(18dvh,100% - var(--fit-height) - 68px,28dvh);
+  max-height:var(--caption-space);
+  @supports (height:round(down, 20px, 1lh)) {
+    max-height:calc(round(down, var(--caption-space) - 5px, 1lh) + 5px);
+  }
+}
 #imageZoom .zoom-img{filter:none;background:var(--surface)}
 #copy .book-section-notes{margin:.45em 0 .7em;border:0;border-top:1px solid var(--rule);background:transparent}
 #copy .book-section-notes>summary{width:fit-content;max-width:100%;min-height:36px;cursor:pointer;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui);align-content:center}
@@ -898,18 +899,7 @@ body #reader #copy[data-chapter-id^=law] :is(.section-sources,.reading-sources,.
  body #reader #copy[data-chapter-id=law] :is(.chapter-sources,.law-source-directory) a[href]:not(.reading-source-former) {
    display:flex!important;align-items:center;min-block-size:44px!important;width:fit-content;max-inline-size:100%;white-space:normal!important;font-size:max(13px,var(--type-label))!important
  }
- /* Marked by the script that places it. A :has() test here made every page change restyle the whole chapter. */
- #copy[data-summary-mode=quick][data-exams-by-title] {
-   display:grid;grid-template-columns:minmax(0,1fr) auto;
-   & > * {grid-column:1/-1}
-   & > .revision-exams {grid-area:1/2;align-self:center;margin:0}
-   & > .revision-exams+h1 {grid-area:1/1}
- }
- #copy[data-summary-mode=quick][data-exams-by-title=rtl] {
-   grid-template-columns:auto minmax(0,1fr);
-   & > .revision-exams {grid-area:1/1}
-   & > .revision-exams+h1 {grid-area:1/2}
- }
+ #copy .revision-exams {margin-block:0 .45em}
  #copy .bidi-comparison,
 
 #copy .law-source-title :is(bdi[dir=ltr],[data-bidi-edge=both]){white-space:nowrap;unicode-bidi:isolate}
@@ -1523,9 +1513,9 @@ body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-
   font:600 var(--type-small)/1.35 var(--ui);color:var(--muted);margin-block-end:var(--s1);
 }
 :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records tr>.phone-record-group-repeat {display:none!important}
-#tableViewer table.phone-records.card-single-field tr>[data-field]::before {content:none}
+body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records.card-single-field tr>[data-field]::before {content:none}
 @media(width < 700px){
-  :is(#copy,.cram-numbers) table.phone-records.card-single-field tr>[data-field]::before {content:none}
+  .cram-numbers table.phone-records.card-single-field tr>[data-field]::before {content:none}
 }
  .question-filters {display:grid;gap:2px;margin-block:var(--s1)}
  .directory-sitting,.test-length {display:flex;align-items:center;gap:var(--s2);min-block-size:var(--tap-min);margin:0}
@@ -1959,7 +1949,7 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
   details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
-    .study-current-practice,.book-section-notes,.reading-sources,.clinical-sources,
+    .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.answer-sources,.drug-entry,.drug-links,.cram-card,.study-self-check) {
   margin-block:.55em;
   padding:0;
@@ -2008,8 +1998,9 @@ body #reader #copy :is(.content-note,.study-group[data-study-group="traps"]) .mi
 body #reader #copy .read-inline-question {
   margin-inline:calc(-1 * var(--reading-inset) - 3px) calc(-1 * var(--reading-inset) - 1px);
 }
-body #reader #copy .content-note > p[data-content-block="how-to-read"] {margin:0}
-body #reader #copy .content-note:has(> [data-content-block="how-to-read"]) {margin-block:.25em 1em}
+body #reader #copy.reading-copy .reading-guide {margin-block:.55em 1em;padding-block:0}
+body #reader #copy.reading-copy .reading-guide[open] {padding-block-end:.5em}
+body #reader #copy.reading-copy .reading-guide > summary > p {display:inline;margin:0;font:inherit}
 body #reader #copy details.study-current-practice[open] > :last-child,
 body #reader #copy details.study-current-practice[open] > .note > p:last-child {margin-block-end:0}
 body :is(#reader #copy,#panel #cramBody,#tableViewer)
@@ -2095,7 +2086,7 @@ body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cr
   border:0;padding:0;margin-block:0;
 }
 body #reader #copy.reading-copy details:is(.study-group,.study-numbers,.study-cram,.memory-aids,.reading-extra,.study-test,.read-exam-source)>summary:not([hidden]) {
-  padding-block:.62em .32em;min-block-size:44px;align-content:center;margin-block-end:.2em;
+  min-block-size:44px;align-content:center;
 }
 body #reader #copy.reading-copy h3:not(summary *) {
   font:var(--subsection-title)!important;border:0;background:none;margin-block:1.3em .38em;padding:0;
@@ -2123,7 +2114,7 @@ body #reader #copy.reading-copy :is(ul,ol):not([hidden],.rows,.exam-links,.law-s
 }
 body #reader #copy.reading-copy :is(ul,ol)>li::marker {color:var(--accent);font-weight:600}
 body #reader #copy.reading-copy li>:is(ul,ol):not([hidden]) {margin-block:.35em .6em}
-body #reader #copy.reading-copy [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key]),.reading-revealed-target) {display:none}
+body :is(#reader #copy.reading-copy,#tableViewer) [data-table-heading-copy]:not([data-mark-key],:has([data-mark-key]),.reading-revealed-target) {display:none}
 body #reader #copy.reading-copy .reading-table-frame:not([hidden]) {
   --table-wash:color-mix(in srgb,var(--accent-soft) 54%,var(--surface));
   position:relative;isolation:isolate;box-sizing:border-box;max-inline-size:100%;min-inline-size:0;
@@ -2170,8 +2161,22 @@ body #reader #copy.reading-copy .reading-table-frame :is(button,summary):focus-v
 body #reader #copy.reading-copy details.reading-table>table {
   box-sizing:border-box;inline-size:100%;min-inline-size:0;margin:0;border:0;border-collapse:collapse;
 }
-body #reader #copy.reading-copy details.reading-table>img {
+body #reader #copy.reading-copy details.reading-table>img:not([hidden]) {
   display:block;max-inline-size:100%;block-size:auto;padding:6px;box-sizing:border-box;margin:0 auto;
+}
+body #reader #copy.reading-copy .with-plate .reading-table-meta {
+  padding-inline-end:17em;
+  & .reading-table-kind {display:none}
+  & .reading-table-count::before {content:none}
+}
+body #reader #copy.reading-copy .with-plate .table-actions>button {padding-inline:4px}
+#imageZoom .zoom-pages {
+  flex:1 0 100%;display:flex;justify-content:center;align-items:center;gap:.75em;
+  font:600 var(--type-control)/1.35 var(--ui);
+}
+body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) thead {
+  position:sticky;inset-block-start:var(--reading-top-clearance,var(--active-header-height,0px));
+  z-index:1;background:var(--surface);box-shadow:0 1px var(--rule);
 }
 /* Let the longest word in each column set its minimum, then share the
    remaining width. Unlike anywhere, break-word preserves intrinsic widths.
@@ -2181,8 +2186,16 @@ body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :i
 body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :is(td,th) :where(*) {
   word-break:normal;overflow-wrap:break-word;hyphens:manual;
 }
-body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) :is(td,th) {
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table :is(td,th) .reading-quantity {white-space:nowrap}
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table tfoot td.printed-notes {
+  font:400 max(13px,var(--type-small))/1.45 var(--reading);
+  & > p {margin:0;font:inherit}
+  & > p + p {margin-block-start:.5em}
+}
+body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table:not(.phone-records) :is(td,th) {
   min-inline-size:0;padding:7px 9px;vertical-align:top;
+  &.table-phrase {min-inline-size:10em}
+  &.table-prose {min-inline-size:15em}
 }
 @media (width < 700px) {
   :root {--note-bar:2px}
@@ -2193,17 +2206,17 @@ body #reader #copy.reading-copy details.reading-table>table:not(.phone-records) 
     inline-size:auto;max-inline-size:none;
     &.reading-table-frame {margin-inline:calc(-1 * var(--reading-inset) - 1px)}
   }
-  body #reader #copy.reading-copy details.reading-table:not(.fit-cards)>table.phone-records {
-    padding:0 var(--reading-inset) 6px;
-  }
   body #reader #copy.reading-copy details.reading-table>summary.reading-table-title:not([hidden]) {
     padding-inline:var(--reading-inset);
     &::before {inset-inline-start:calc(var(--reading-inset) + 2px)}
   }
-  body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr:first-child {border-block-start:0}
+  body #reader #copy.reading-copy details.reading-table>table.phone-records tbody tr {
+    margin:0;border:0;border-block-start:1px solid var(--rule);border-radius:0;
+  }
+  body #reader #copy.reading-copy details.reading-table>table.phone-records tbody:first-of-type tr:first-child {border-block-start:0}
 }
 @media (width >= 700px) {
-  body #reader #copy.reading-copy details.reading-table:not(.fit-cards)>table :is(td,th) {min-inline-size:0;padding:8px 12px}
+  body :is(#reader #copy.reading-copy details.reading-table,#tableViewer) table:not(.phone-records) :is(td,th) {padding:8px 12px}
 }
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
@@ -2266,9 +2279,10 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
 body :is(#copy,#tableViewer) :is(.reading-asked,.exam-count-toggle,.asked-question-links a) {
   font:500 var(--toggle-type)/1.25 var(--ui)!important;
 }
-body :is(#copy,#tableViewer) :is(a.reading-asked,.exam-count-toggle,.asked-question-links a):not([hidden]) {
-  margin-inline-start:.5em;
+body :is(#reader #copy,#tableViewer,#cramBody) :is(a.reading-asked,.exam-count-toggle):not([hidden]) {
+  display:flex!important;inline-size:fit-content;margin:0;white-space:normal;
 }
+body :is(#copy,#tableViewer) .asked-question-links a:not([hidden]) {margin-inline-start:.5em}
 body button[data-filter-unanswered] {justify-self:start;align-self:center}
 /* A checked row has the same visible mark in light and dark themes.
    The native checkbox owns keyboard state and the entire row hit area. */

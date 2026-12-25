@@ -58,9 +58,10 @@ body :is(.choice-chips>button,.directory-types>button,button[data-filter-unanswe
 body :is(#copy,#tableViewer) :is(.reading-asked,.exam-count-toggle,.asked-question-links a) {
   font:500 var(--toggle-type)/1.25 var(--ui)!important;
 }
-body :is(#copy,#tableViewer) :is(a.reading-asked,.exam-count-toggle,.asked-question-links a):not([hidden]) {
-  margin-inline-start:.5em;
+body :is(#reader #copy,#tableViewer,#cramBody) :is(a.reading-asked,.exam-count-toggle):not([hidden]) {
+  display:flex!important;inline-size:fit-content;margin:0;white-space:normal;
 }
+body :is(#copy,#tableViewer) .asked-question-links a:not([hidden]) {margin-inline-start:.5em}
 body button[data-filter-unanswered] {justify-self:start;align-self:center}
 /* A checked row has the same visible mark in light and dark themes.
    The native checkbox owns keyboard state and the entire row hit area. */

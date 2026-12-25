@@ -369,7 +369,7 @@ window.HazzardReading = (() => {
       for(const b of strong)if(b!==key)b.classList.add('reading-plain');
     }
   }
-  // Convert only a complete, ordered "Item 1 ...; item 2 ..." scoring list. Every word comes from the original passage.
+  // Locate a text range across the reader's sentence and highlight spans.
   function sliceContents(container,start,end){
     const range=document.createRange(),walker=document.createTreeWalker(container,NodeFilter.SHOW_TEXT);
     let n,at=0;
@@ -380,39 +380,48 @@ window.HazzardReading = (() => {
     }
     return null;
   }
-  function flowPassages(copy,register){
-    const segmenter=window.Intl?.Segmenter?new Intl.Segmenter(undefined,{granularity:'sentence'}):null;
-    for(const p of copy.querySelectorAll('p')){
-      if(p.closest('[data-reader-metadata],details,table,.study-question-row,.law-sources,.memory-aid')
-          ||p.querySelector('img,button,br,details')||p.matches('.study-tested-line')||p.hasAttribute('data-unit'))continue;
-      const text=p.textContent;
-      if(!segmenter||text.length<550||text.includes('Tested:')||!proseOnly(p))continue;
-      const ends=[...segmenter.segment(text)].map(part=>part.index).filter(i=>i>0&&
-        !/(?:\b(?:p[pg]?|fig|ch|no|vs|al|Dr|Mr|Mrs|St|et)|(?:\b[A-Z]\.)+[A-Z])\.\s*$/i.test(text.slice(Math.max(0,i-12),i))&&
-        !/^\s*[\d([)\]]/.test(text.slice(i)));
-      if(ends.length<4)continue;
-      const split=ends.filter((_,i)=>i%3===2);
-      let end=text.length;
-      for(const pos of split.reverse()){
-        const range=sliceContents(p,pos,end);if(!range)continue;
-        // Splitting at a citation edge must move the link itself. Extracting
-        // only its text leaves a second, empty tab stop in the original paragraph.
-        for(const start of [true,false]){
-          let node=start?range.startContainer:range.endContainer;
-          if(start?range.startOffset!==0:range.endOffset!==node.length)continue;
-          while(node.parentNode!==p&&node===(start?node.parentNode.firstChild:node.parentNode.lastChild)){
-            node=node.parentNode;
-            if(!node.matches('a[href]'))continue;
-            if(start)range.setStartBefore(node);else range.setEndAfter(node);
-            break;
-          }
-        }
-        const part=document.createElement('p');for(const attr of ['lang','dir'])if(p.hasAttribute(attr))part.setAttribute(attr,p.getAttribute(attr));
-        part.append(range.extractContents());p.after(part);
-        if(register)for(const unit of part.querySelectorAll('span[data-unit]'))register(unit);
-        end=pos;
+  // Only a credit is moved. A colour key, a panel description, or a correction
+  // after the credit still belongs to the picture. References may contain
+  // parentheses of their own (journal issues, dates, abbreviations).
+  function figureCredits(legend,label,register){
+    const text=legend.textContent;
+    const match=/\((?:[^();]{1,40}(?:,\s+| is ))?(?:reproduced\b|adapted (?:with|from)\b|modified with permission|courtesy (?:of|from)|data from\b|copyright\b|©)|;\s+Data from\b|\bSource:\s+(?=.+\(Reproduced)|(?<=\.\s)Data from\b/i.exec(text);
+    if(!match)return;
+    const start=match.index;
+    let end;
+    if(/^data from/i.test(match[0])){
+      const stop=text.slice(start).search(/\.(?:\s|$)/);
+      if(stop<0)return;
+      end=start+stop+1;
+    }else{
+      const partial=text[start]===';';
+      let depth=1;
+      end=partial?start+1:text.indexOf('(',start)+1;
+      while(end<text.length&&depth){
+        if(text[end]==='(')depth++;
+        if(text[end]===')')depth--;
+        end++;
       }
+      if(depth)return;
+      if(partial)end--; // Keep the closing bracket of a definition preceding the credit.
     }
+    const range=sliceContents(legend,start,end);
+    if(!range||!HazzardChapterContent.isProseRange(range))return;
+    // Keep the original units and offsets available to search and saved marks.
+    const original=document.createElement('span');original.className='reading-source-former';
+    original.append(range.extractContents());range.insertNode(original);
+    for(const part of original.querySelectorAll('span[data-unit]'))register(part);
+    const row=meta('span','source-item',label+' · ');
+    const credit=original.cloneNode(true);
+    for(const node of credit.querySelectorAll(':not(a[href])'))node.replaceWith(...node.childNodes);
+    if(text[start]===';'){
+      credit.normalize();
+      credit.firstChild.data=credit.firstChild.data.replace(/^;\s*/,'');
+    }
+    row.append(...credit.childNodes);
+    const fold=disclosure('Sources','clinical-sources');
+    fold.dataset.readerMetadata='figure-sources';
+    fold.append(row);legend.closest('figure').append(fold);
   }
   function legalSources(copy,register){
     for(const p of copy.querySelectorAll('p,li')){
@@ -445,15 +454,17 @@ window.HazzardReading = (() => {
       const title=clean(paragraph.textContent);
       if(!labeled&&title!==clean(paragraph.firstElementChild.textContent))continue;
       const next=paragraph.nextElementSibling,heading=paragraph.previousElementSibling;
+      // Cross-references lead to the real guide in another chapter.
+      const link=labeled&&paragraph.querySelector('a[href]');
+      if(link&&clean(link.textContent)===title){paragraph.dataset.contentBlock='guide-link';continue;}
       if((labeled||/^how to read\b/i.test(title))&&next?.matches('ul,ol')){
-        // A heading that links to a guide elsewhere does not own the next list.
-        const link=paragraph.querySelector('a[href]');
-        if(paragraph.parentElement.classList.contains('content-note')||link&&clean(link.textContent)===title)continue;
+        if(paragraph.parentElement.classList.contains('content-note'))continue;
         // Keep one frame around the title and its list across both books and
         // Study pages. Move intact nodes, preserving highlight spans and IDs.
         paragraph.dataset.contentBlock='how-to-read';
-        const box=document.createElement('div');box.className='content-note';
-        paragraph.before(box);
+        const box=disclosure('','content-note reading-guide'),summary=box.firstElementChild;
+        delete summary.dataset.readerMetadata;
+        paragraph.before(box);summary.append(paragraph);
         while(box.nextSibling!==next)box.append(box.nextSibling);
         box.append(next);
       }else if(study&&next?.matches('table,.table-wrap')&&heading?.matches('h2,h3,h4')&&
@@ -472,7 +483,6 @@ window.HazzardReading = (() => {
     if(!study)return;
     copy.dataset.readingArranged=ch;
     const he=ch==='laws',title=copy.querySelector(':scope>h1');
-    flowPassages(copy,register);
     const originals=[...copy.children];
     const late=[];
     for(const el of originals){
@@ -521,8 +531,7 @@ window.HazzardReading = (() => {
         }
       }
     }
-    const hams=late.find(el=>el.dataset.readingExtra==='hams');
-    const summaryExtras=[hams,...late.filter(el=>['israel','quirks'].includes(el.dataset.readingExtra))];
+    const summaryExtras=['quirks','hams','israel'].flatMap(kind=>late.filter(el=>el.dataset.readingExtra===kind));
     const quickExtras=late.filter(el=>el.dataset.readingExtra==='exam-topics');
     for(const e of [numbers,hooks,...quickExtras,...summaryExtras,test].filter(Boolean))copy.append(e);
     for(const box of copy.querySelectorAll('details.study-current-practice')){
@@ -560,7 +569,7 @@ window.HazzardReading = (() => {
        if(el!==title&&el!==syllabus&&!revision.includes(el))el.dataset.readingFullOnly='1';
     }
     for(const el of revision)copy.append(el);
-    if(examBlock&&title){title.before(examBlock);copy.toggleAttribute('data-exams-by-title',title.matches('h1'));if(title.matches('h1[dir=rtl]'))copy.dataset.examsByTitle='rtl';}
+    if(examBlock&&title)title.after(examBlock);
     if(syllabus&&title)title.after(syllabus);
     for(const el of revision)el.dataset.readingQuickOnly='1';
     if(!revision.length){
@@ -685,29 +694,6 @@ window.HazzardReading = (() => {
         heading.nextElementSibling.classList.add('law-source-directory');
     }
     legalSources(copy,register);
-  }
-  function inlineAsked(footer,link){
-    const mode=node=>node.closest('[data-reading-full-only],[data-reading-quick-only]');
-    const expected=mode(footer)?.hasAttribute('data-reading-quick-only');
-    const fold=footer.closest('details');
-    for(let block=footer.previousElementSibling;block;block=block.previousElementSibling){
-      if(block.matches('h1,h2,h3,h4,summary'))break;
-      if(mode(block)?.hasAttribute('data-reading-quick-only')!==expected)break;
-      if(block.matches('[hidden],[data-reader-metadata],.reading-source-former,.reading-tested-former'))continue;
-      const textBlock='p,li,figcaption';
-      const candidates=block.matches(textBlock)?[block]:
-        block.matches('ul,ol,figure,blockquote,div:not(.table-wrap)')?[...block.querySelectorAll(textBlock)].reverse():[];
-      const host=candidates.find(node=>node.closest('details')===fold&&
-        !node.closest('[hidden],.reading-source-former,.reading-tested-former,table')&&
-        !node.matches('p:has(>.reading-source-former:only-child)'));
-      if(!host)continue;
-      // A table caption may already have moved into its title bar. Keep the
-      // question link on the same visible frame, outside the toggle itself.
-      const caption=host.closest('[data-table-heading-copy]');
-      const frame=caption?.closest('.reading-table-frame')||caption?.nextElementSibling;
-      if(footer.id){link.id=footer.id;footer.removeAttribute('id');}
-      (frame?.matches('.reading-table-frame')?frame:host).append(link);return;
-    }
   }
   // dir=auto skips children with their own direction, including every source link.
   // Read the assembled row itself so its separators follow the citation order.
@@ -854,7 +840,7 @@ window.HazzardReading = (() => {
     }
     const chapterLink=copy.querySelector('.revision-exams > .reading-asked');
     // Book can paint its opening while the remaining blocks are detached.
-    // Keep the section order and inline destinations from the complete chapter.
+    // Keep the section order and footer destinations from the complete chapter.
     const evidence=[],footers=[],quickLinks=[];
     for(const node of copy.querySelectorAll('h1,h2,h3,.reading-section-footer')){
       if(!node.matches('.reading-section-footer')){evidence.push(node);continue;}
@@ -862,7 +848,6 @@ window.HazzardReading = (() => {
       if(link){
         evidence.push(link);
         if(chapterLink&&node.parentElement.closest('[data-reading-quick-only]'))quickLinks.push(link);
-        inlineAsked(node,link);
       }
       if(!node.querySelector('.reading-asked,[popover]'))node.hidden=true;
       else footers.push(node);
@@ -943,5 +928,5 @@ window.HazzardReading = (() => {
     }
     HazzardChapterContent.cleanSourceGaps(copy);
   }
-  return {arrange,mode,finish,prepareBook,prepareLawSources,finishSources,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,limitBold,disclosure};
+  return {arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,limitBold,disclosure};
 })();

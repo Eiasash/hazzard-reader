@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1005",
+      "date": "2026-12-25",
+      "changes": [
+        "Short tables open as you read. Tap the title to close or reopen one, or Printed page to check the original.",
+        "Figures fill the phone column. Tap How to read for the explanation. Question links sit below the passage."
+      ]
+    },
+    {
       "version": "v1002",
       "date": "2026-12-25",
       "changes": [
