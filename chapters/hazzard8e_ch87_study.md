@@ -234,13 +234,19 @@ Acute colonic pseudo-obstruction (Ogilvie syndrome) is massive functional coloni
 
 Expect severe distension and failure to pass flatus or stool, though some have only mild distension. Look for **cecal diameter ≥10 cm** with rectal air. By comparison, mechanical megacolon reaches ≥12 cm and chronic megacolon exceeds 6.5 cm.
 
-**Acute colonic emergencies: features and initial management**
+<span data-exam-ids="mcq-e4acb3e9acd387f3ab55774a" data-reader-metadata="exam"></span>Air in the rectum implies that nothing blocks the colon: think **pseudo-obstruction**, and correct **potassium** and magnesium first.
 
-| Emergency | Typical features | Initial management |
-| --- | --- | --- |
-| Ogilvie syndrome | Post-op or ill adult, cecum ≥10 cm, rectal air | Conservative, then neostigmine, then colonoscopy |
-| Sigmoid volvulus | Parkinson, neuroleptics, hypokalemia, bent inner tube | Endoscopic deflation; colectomy if deflation fails |
-| Stercoral perforation | Hard fecaloma, sudden pain, peritonitis | Urgent surgery and peritonitis care |
+**Easily confused: pseudo-obstruction, fecal impaction or sigmoid volvulus**
+
+| Deciding feature | Pseudo-obstruction | Fecal impaction | Sigmoid volvulus |
+| --- | --- | --- | --- |
+| **Typical patient** | After surgery or in acute illness | Frail and constipated | Constipated, with Parkinson disease or long-term neuroleptics |
+| **What blocks the colon** | Nothing, excess sympathetic tone stops it | Impacted stool | The twisted sigmoid |
+| **X-ray** | Cecum 10 cm or more, air in the rectum | Stool in the colon or rectum | "Bent inner tube" |
+| **Low potassium** | Look for it and correct it, with magnesium | Slows the gut | Look for it |
+| **First treatment** | Nothing by mouth, flatus tube, then neostigmine | Daily enemas until it clears | Sigmoidoscopic deflation, colectomy if it fails |
+
+<p class="section-sources">Sources: <a href="?chapter=87#p1361">Hazzard pp. 1361–1362</a>, <a href="?chapter=87#p1378">p. 1378</a>; <a href="?chapter=84#p1310">Ch. 84 p. 1310</a>; Harrison 22e, p. 2493</p>
 
 ### Treating Ogilvie syndrome and ischemic emergencies
 
@@ -262,7 +268,7 @@ Move to neostigmine after at most 72 hours of failed conservative care, and give
 
 Third, perform endoscopic decompression if medical therapy fails, and follow it with polyethylene glycol (PEG) to prevent recurrence.
 
-Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic colon, and hypokalemia. **Stercoral perforation** causes sudden pain from pressure necrosis requiring immediate surgery. In 700 colon ischemia cases, constipating drugs were the leading risk factor. They appeared in one in three cases versus one in nine controls.
+Sigmoid volvulus stems from chronic constipation, Parkinson disease, neuropathic colon, and hypokalemia. **Stercoral perforation**, where pressure from a hard fecaloma ulcerates the colon wall, causes sudden pain and needs prompt surgery and treatment of peritonitis. In 700 colon ischemia cases, constipating drugs were the leading risk factor. They appeared in one in three cases versus one in nine controls.
 
 > Current practice (not the book): Exam: sigmoid volvulus goes to surgery, usually partial colectomy, when deflation fails. Now: also after successful deflation, sigmoid colectomy in the same admission or soon after, if fit for surgery. <span class="study-source-link">— ASGE, 2020; WSES, 2023</span>
 

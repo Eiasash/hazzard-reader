@@ -136,8 +136,7 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 - **Scoring threshold:** Question 1 establishes dependence for bathing, dressing, shopping, banking, or meals; **any "yes" on questions 2–6** triggers concern for elder mistreatment (questions 2–5 ask the patient, question 6 is the clinician's exam).
 - **Validation & exam trap:** validated only in cognitively intact older adults (sensitivity 0.47, specificity 0.75) — a negative EASI **cannot exclude** mistreatment.
 - **Memory hook:** **EASI** is **easy**: one "yes" on questions 2 to 6 is enough.
-
-> **Current practice (not the book):** Israel's Ministry of Health (MoH) advises watching for physical, behavioral, or social warning signs. Discuss concerns with the team, document findings, and assess reporting obligations.
+- **In Israel:** whatever the score, discuss physical, behavioral or social warning signs with the team, document every suspicion in the chart, and check whether a report is due<span class="study-source-link"> (Ministry of Health, circular 20/2012 and training manual on elder abuse)</span>.
 
 ### Interviewing and examining
 

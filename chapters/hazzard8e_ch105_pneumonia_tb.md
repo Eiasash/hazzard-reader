@@ -146,6 +146,24 @@ COPD, chronic obstructive pulmonary disease.
 
 Finally, there are a number of epidemiologic factors that predispose patients to CAP caused by certain specific agents ( **Table 105-3** ). **Figure 105-1** depicts an etiologic approach for older patients based on severity of illness, risk factors, and basal functional status to help guide the most appropriate empiric selection of antibiotic coverage.
 
+![Figure 105-1](hazzard8e_ch105_figure105-1.webp)
+
+> *FIGURE 105-1. The Pneumonia Severity Index (PSI) is used to calculate the need for admission and probability of death due to pneumonia based on specific patient characteristics, physical examination, and laboratory findings at presentation. Age is a major driver of the PSI.*
+
+**In words (Figure 105-1)**
+
+1. **Multidrug-resistant microorganisms?** Assess **SEVERITY** alongside:
+   - Immunosuppression? Instrumentation? Devices? Previous antibiotic treatment?
+   - Place of acquisition? Previous infection or colonization? Recent hospital admission? Dialysis?
+2. Risk factors by microorganism:
+   - ***Pseudomonas aeruginosa***: COPD with FEV₁ < 30%; ≥ 4 cycles of antibiotic / year; Broad-spectrum antibiotic for more than 7 days in the last month; HIV patients with < 50 CD4; Transplants; Neutropenic; Cystic fibrosis; Widespread bronchiectasis.
+   - ***Staphylococcus aureus* methicillin resistant**: Quinolone antibiotic in previous 2 months; Coming from a social health center with prevalence > 20% of MRSA; Intravascular devices; Recent infection or colonization by MRSA (nasal, wounds, sputum); Undergoing ulcer care; Chronic renal failure on dialysis.
+   - **Extended-spectrum β-lactamase–producing *Enterobacteriaceae***: Previous antibiotic; Hemodialysis; Long-term indwelling urinary catheter; Residence in long stay center; Recent hospitalization; Diabetes mellitus; Recurrent urinary tract infections.
+3. **Factors that aid in decision making**: Age ≥ 75 years; Cognitive impairment; High comorbidity; Aspiration risk factors; Malnutrition.
+4. **Barthel Index** (scale: 0, 20, 40, 60, 100): a diagonal line slopes down from left (0) to right (100), separating **Enterobacteriaceae** (below the line, greatest at Barthel Index 0 and tapering toward 100) from **Usual microorganisms** (above the line, greatest at Barthel Index 100).
+
+> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%. The diagram also prints “≥ 4 cycles of antibiotic / year”, whereas Table 105-2 prints “> 4 cycles”; Chapter 81 (p1260) gives ≥ 4 courses in the past year.]*
+
 ## Presentation
 
 Clinical diagnosis of pneumonia in older adults is complex and may be subtle. Symptoms and signs of infection in older adults differ from younger patients. Asymptomatic or atypical clinical presentations such as exacerbation of chronic diseases are more frequent presenting manifestations in older adults. Absence of fever, hypoxemia, or respiratory
@@ -153,12 +171,6 @@ Clinical diagnosis of pneumonia in older adults is complex and may be subtle. Sy
 <a id="p1684"></a>**[p. 1684]**
 
 symptoms do not rule out a pneumonia diagnosis. The most common atypical manifestations are altered mental status or behavior, acute functional impairment, falls, dizziness, loss of consciousness, generalized weakness, anorexia, dehydration, or incontinence. Such presenting symptoms are most frequently associated with the presence of cognitive impairment.
-
-![Figure 105-1](hazzard8e_ch105_figure105-1.webp)
-
-> *FIGURE 105-1. The Pneumonia Severity Index (PSI) is used to calculate the need for admission and probability of death due to pneumonia based on specific patient characteristics, physical examination, and laboratory findings at presentation. Age is a major driver of the PSI.*
-
-> *[sic — The diagram shows the approach to multidrug-resistant pathogens described on p1683. The Pneumonia Severity Index appears in Figure 105-2 on p1686. Note also that the diagram lists “COPD with FEV₁ < 30%” for Pseudomonas aeruginosa, whereas Table 105-2 (p1682) and the text (p1683) list FEV₁ < 35%. The diagram also prints “≥ 4 cycles of antibiotic / year”, whereas Table 105-2 prints “> 4 cycles”; Chapter 81 (p1260) gives ≥ 4 courses in the past year.]*
 
 ## Evaluation
 
@@ -201,6 +213,55 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 ![Figure 105-2](hazzard8e_ch105_figure105-2.webp)
 
 > *FIGURE 105-2. Pneumonia severity should be assessed according to the clinical situation, biomarkers, and risk stratification scales. In severe cases, the possibility of infection by resistant microorganisms is increased; therefore, expanded antimicrobial therapy should be considered, especially when a risk factor is present. Infection by resistant pathogens should be considered, and likelihood of infection by _Pseudomonas aeruginosa_, methicillin-resistant _Staphylococcus aureus_, or extended-spectrum β-lactamase–producing _Enterobacteriaceae_ specifically assessed to choose antibiotic coverage. Colonization of the oropharynx by _Enterobacteriaceae_ is more likely in those with severe functional dependence.*
+
+**In words (Figure 105-2)**
+
+1. Check each item (NO or YES):
+   - Age > 50 years: NO / YES
+   - Cancer: NO / YES
+   - Liver disease: NO / YES
+   - Cardiac failure: NO / YES
+   - Cerebrovascular disease: NO / YES
+   - Kidney disease: NO / YES
+   - Confusion: NO / YES
+   - Systolic BP < 90 mm Hg: NO / YES
+   - HR ≥ 125 bpm: NO / YES
+   - RR ≥ 30 bpm: NO / YES
+   - TA < 35 or > 40°C: NO / YES
+2. If any answer is yes, then calculate PSI using the following (**Patient characteristics** and **Points assigned**):
+   - **Demographic factors**:
+     - Age (men): Number of years
+     - Age (women): Number of years – 10
+     - Nursing home resident: Number of years + 10
+   - **Comorbidity**:
+     - Cancer: + 30
+     - Liver disease: + 20
+     - Cardiac failure: + 10
+     - Cerebrovascular disease: + 10
+     - Nephropathy: + 10
+   - **Physical examination**:
+     - Altered level of consciousness: + 20
+     - Respiratory rate ≥ 30 bpm: + 20
+     - Systolic BP < 90 mm Hg: + 20
+     - TA < 35°C or > 40°C: + 15
+     - HR ≥ 125 bpm: + 10
+   - **Laboratory findings**:
+     - Arterial pH < 7.35: + 30
+     - Urea > 60 mg / dl or creatinine > 1.5 mg/dl: + 20
+     - Na < 130 mEq/l: + 20
+     - Glucose > 250 mg/dl: + 10
+     - Hematocrit < 30%: + 10
+     - PaO₂ < 60 mm Hg or SatO₂ < 90%: + 10
+     - Pleural effusion: + 10
+3. Assign **Group**, **Score**, and **Mortality rate (%)**:
+   - Group I (green-bordered): Score ≤ 50 years and without risk predictors¹, Mortality rate 0.1%
+   - Group II (green-bordered): Score ≤ 70, Mortality rate 0.6%
+   - Group III (green-bordered): Score 71–90, Mortality rate 2.8%
+   - Group IV (red-bordered): Score 91–130, Mortality rate 8.2%
+   - Group V (red-bordered): Score > 130, Mortality rate 29.2%
+4. Key and footnote:
+   - ¹ Predictors of risk: cancer, cardiac failure, cerebrovascular disease, liver or kidney disease.
+   - BP: blood pressure; HR: heart rate; RR: respiratory rate; TA: axillary temperature
 
 > *[sic — The artwork shows the Pneumonia Severity Index described on p1685. The resistant-pathogen diagram appears in Figure 105-1 on p1684. The printed PSI table also lists “Number of years + 10” for nursing home resident rather than “+ 10”.]*
 
@@ -366,7 +427,7 @@ monitoring of clinical, functional, and cognitive areas and interventions to res
 | *Staphylococcus aureus* methicillin resistant | Add linezolid or vancomycin to chosen treatment |
 | *Pseudomonas aeruginosa* | Piperacillin/tazobactam<br>or<br>Imipenem or meropenem<br>or<br>Cefepime<br>+<br>Levofloxacin or ciprofloxacin<br>or<br>Amikacin or tobramycin |
 
-> Current practice (not the book): for ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (ertapenem, meropenem or imipenem; meropenem or imipenem in critical illness or hypoalbuminemia), and IDSA does not suggest piperacillin-tazobactam or cefepime even when susceptible, whereas the European ESCMID 2022 MDR Gram-negative guideline (Paul et al., Clin Microbiol Infect 2022) similarly recommends a carbapenem for severe ESBL-E infections but suggests piperacillin-tazobactam, amoxicillin-clavulanate, or a quinolone for low-risk non-severe infections; for P. aeruginosa that tests susceptible, a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone is favoured over a carbapenem, and in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p1309) — [IDSA guidance on antimicrobial-resistant gram-negative infections, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/); ESCMID 2022 MDR Gram-negative guideline.
+> Current practice (not the book): Exam: ertapenem for ESBL; for Pseudomonas, a β-lactam plus a fluoroquinolone or aminoglycoside. Now: for ESBL in critical illness or hypoalbuminemia, meropenem or imipenem. For Pseudomonas proven susceptible, a single β-lactam, preferably not a carbapenem. <span class="study-source-link">— [IDSA, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/); Harrison 22e, p. 1309, 2025</span>
 
 ![Table 105-10](hazzard8e_ch105_table105-10_p1688.webp)
 
@@ -509,8 +570,6 @@ TB is a frequently overlooked diagnosis in older patients. A high index of suspi
 
 > **[sic]** “Fast negative” is printed for false-negative: a negative tuberculin skin test does not exclude infection, and skin reactivity wanes with age. [ATS](https://www.idsociety.org/practice-guideline/diagnosis-of-tb-in-adults-and-children/).
 
-> Current practice (not the book): Israel’s Ministry of Health uses the Mantoux skin test first when latent TB screening is indicated. IGRA is generally a second-line test for specified situations. Exclude active TB before preventive treatment. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/epid-495640526/he/files_regulation_epidemiology_epid-495640526.pdf#page=4">MoH</a>)</span>
-
 Conversion must not be confused with the previously described booster phenomenon. Conversion occurs in persons previously uninfected but with a true negative TST who become infected within 2 years as demonstrated by a positive TST. Decreased skin test reactivity is associated with waning delayed-type hypersensitivity over time, disseminated TB, corticosteroids, and other drugs, and the elimination of TB infections. A false positive TST occurs with cross-reactions with nontuberculous mycobacteria and in persons receiving the bacillus Calmette-Guerin (BCG) vaccine.
 
 **Chest radiography** Chest x-ray is indicated in all individuals with suspected TB infection. Although reactivation of tuberculosis disease characteristically involves the apical and posterior segments of the upper lobes of the lungs, many older patients manifest the pulmonary infection in either the middle or lower lobes of the pleura, and also present with interstitial, patchy, or cavitary infiltrates that may be bilateral. Primary TB can involve any lung segment but more often tends to involve the middle or lower lobs, as well as mediastinal or hilar lymph nodes.
@@ -571,7 +630,7 @@ Drug-resistant TB varies according to the pattern of resistance. In general, mul
 
 Treatment of latent TB is primarily indicated in people with a negative TST result, which became positive in the previous 2 years, and people with radiological changes compatible with previous TB but without evidence of active TB. Other indications for preventive treatment are people who, if infected, would be at high risk of developing active TB (HIV-infected, drug-induced immunodeficiency) and all children older than 5 years who are in close contact with a person with a positive TB smear, regardless of whether they present TST conversion. Other individuals with an incidental positive TST or IGRA test but without these risk factors are usually treated with the drugs indicated for latent TB. However, clinicians must consider the individual risks of drug toxicity and compare these with the benefits of treatment.
 
-> Current practice (not the book): In Israel, a household contact younger than five is referred to a TB centre to exclude active disease and begin preventive treatment alongside the Mantoux test, regardless of its initial result. Subsequent management depends on the source case and test results. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/epid-495640526/he/files_regulation_epidemiology_epid-495640526.pdf#page=4">MoH</a>)</span>
+> **[sic]** “Children older than 5 years” is printed here for children *younger* than 5 years (Harrison 22e, p. 1402).
 
 Treatment is usually based on the administration of isoniazid for 9 months, unless resistance is suspected. An alternative for isoniazid-resistant or intolerant patients is rifampin for 4 months. Therapy with isoniazid plus rifapentine for 12 weeks was also shown to be effective.
 
@@ -593,12 +652,12 @@ Treatment is usually based on the administration of isoniazid for 9 months, unle
 
 **Table 105-12 footnotes:**
 
-- (1) Patients with noncavitated pulmonary tuberculosis, caused by a susceptible strain, if they do not have HIV infection, can receive treatment in both phases for 3 days a week under direct observation. In this case, isoniazid is used at a dose of 15 mg/kg (usually 900 mg); rifampin 10 mg/kg (usually 600 mg); pyrazinamide 1500 mg for patients 40–55 kg, 2500 for patients 56–75 kg, and 3000 for patients with 76–90 kg; and ethambutol 1200 mg for patients 40–55 kg, 2000 mg for patients 56–75 kg, and 2400 mg for patients 76–90 kg.
-- (2) Patients with a positive sputum culture at month 2 (10% of cases) and cavitated lesions on the initial chest x-ray have a high risk of recurrence. In these cases, it is advisable to prolong the treatment with isoniazid and rifampin for up to 9 months. In the presence of only one criterion (cavitation or positive sputum at month 2), it is advisable to prolong treatment in patients with diabetes, HIV infection, immunosuppression, extensive lung disease, silicosis, or smokers.
-- (3) If isoniazid and pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment can be carried out with rifampin, ethambutol, and levofloxacin 500 mg/day or moxifloxacin 400 mg/day or cycloserine 10–15 mg/kg/day in one or two doses for 12–18 months.
-- (4) If isoniazid, rifampicin, or pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment should be done with the combination of at least four active drugs according to the antibiogram, administered for at least 18–24 months. The combination of a fluoroquinolone (levofloxacin 750 mg/day or moxifloxacin 400 mg/day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide [15 mg/kg/day—maximum dose 1 g/day], or prothionamide and cycloserine [15 mg/kg/day—maximum dose 1 g/day] can be used.
-- (5) Pulmonary tuberculosis in HIV-infected patients: if the patient is receiving antiretroviral treatment (ART), they can be treated for 6 months with the same recommended regimen for non-HIV-infected patients. In exceptional cases, in which the patient does not receive ART during the entire tuberculostatic treatment, the second phase of treatment should be extended to 9 months. If the patient was not receiving ART, it should be started within the first 2 weeks of tuberculosis treatment, if the CD4 count is < 50 cells/μL and there is no CNS involvement, and between 8 and 12 weeks of treatment if CD4 is ≥ 50 cells/μL or < 50 cells/μL and the CNS is involved. The initiation of ART during antituberculous treatment can cause a temporary paradoxical worsening (10–30 days) with fever and increased infiltrate and/or adenopathies. In patients with AIDS-associated enteropathy, absorption of tuberculostatics may be irregular. If the patient receives protease inhibitors, substitute rifampicin for rifabutin 150–300 mg/day.
-- (6) Treatment failure is defined as the persistence of a positive sputum culture after 4–5 months of treatment. Perform an antibiogram from the last isolation. If it is possible, determine the serum concentration of the tuberculostatics used. Until this information is available, add 2–3 new drugs, administered under direct observation.
+- (1) Patients with noncavitated pulmonary tuberculosis, caused by a susceptible strain, if they do not have HIV infection, can receive treatment in both phases for 3 days a week under direct observation. In this case, isoniazid is used at a dose of 15 mg/kg (usually 900 mg); rifampin 10 mg/kg (usually 600 mg); pyrazinamide 1500 mg for patients 40–55 kg, 2500 for patients 56–75 kg, and 3000 for patients with 76–90 kg; and ethambutol 1200 mg for patients 40–55 kg, 2000 mg for patients 56–75 kg, and 2400 mg for patients 76–90 kg.
+- (2) Patients with a positive sputum culture at month 2 (10% of cases) and cavitated lesions on the initial chest x-ray have a high risk of recurrence. In these cases, it is advisable to prolong the treatment with isoniazid and rifampin for up to 9 months. In the presence of only one criterion (cavitation or positive sputum at month 2), it is advisable to prolong treatment in patients with diabetes, HIV infection, immunosuppression, extensive lung disease, silicosis, or smokers.
+- (3) If isoniazid and pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment can be carried out with rifampin, ethambutol, and levofloxacin 500 mg/day or moxifloxacin 400 mg/day or cycloserine 10–15 mg/kg/day in one or two doses for 12–18 months.
+- (4) If isoniazid, rifampicin, or pyrazinamide cannot be used (severe liver disease or infection by a resistant strain): treatment should be done with the combination of at least four active drugs according to the antibiogram, administered for at least 18–24 months. The combination of a fluoroquinolone (levofloxacin 750 mg/day or moxifloxacin 400 mg/day), an aminoglycoside (amikacin 1 g/day), a polypeptide (capreomycin 15 mg/kg/day), ethambutol, and at least one other active drug (linezolid [300–600 mg/day], ethionamide [15 mg/kg/day—maximum dose 1 g/day], or prothionamide and cycloserine [15 mg/kg/day—maximum dose 1 g/day] can be used.
+- (5) Pulmonary tuberculosis in HIV-infected patients: if the patient is receiving antiretroviral treatment (ART), they can be treated for 6 months with the same recommended regimen for non-HIV-infected patients. In exceptional cases, in which the patient does not receive ART during the entire tuberculostatic treatment, the second phase of treatment should be extended to 9 months. If the patient was not receiving ART, it should be started within the first 2 weeks of tuberculosis treatment, if the CD4 count is < 50 cells/μL and there is no CNS involvement, and between 8 and 12 weeks of treatment if CD4 is ≥ 50 cells/μL or < 50 cells/μL and the CNS is involved. The initiation of ART during antituberculous treatment can cause a temporary paradoxical worsening (10–30 days) with fever and increased infiltrate and/or adenopathies. In patients with AIDS-associated enteropathy, absorption of tuberculostatics may be irregular. If the patient receives protease inhibitors, substitute rifampicin for rifabutin 150–300 mg/day.
+- (6) Treatment failure is defined as the persistence of a positive sputum culture after 4–5 months of treatment. Perform an antibiogram from the last isolation. If it is possible, determine the serum concentration of the tuberculostatics used. Until this information is available, add 2–3 new drugs, administered under direct observation.
 
 <a id="p1696"></a>**[p. 1696]**
 

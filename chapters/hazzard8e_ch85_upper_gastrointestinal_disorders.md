@@ -81,7 +81,23 @@ LES, lower esophageal sphincter.
 
 tendency toward increased severity of esophageal mucosal injury.
 
+![Figure 85-2](hazzard8e_ch85_figure-85-2_p1318.webp)
+
+*FIGURE 85-2. Prevalence of nonspecific symptoms in 840 subjects with reflux esophagitis divided according to age. (Adapted with permission from Pilotto A, Franceschi M, Leandro G, et al. Clinical features of reflux esophagitis in older people: a study of 840 consecutive patients. J Am Geriatr Soc. 2006;54[10]:1537–1542.)*
+
 **Evaluation** Since the presentation of GERD is often nonspecific in older adults, endoscopy should be undertaken early as the initial diagnostic test in any older patient suspected of having GERD. Early endoscopy is very useful in diagnosing the presence and the grade of severity of esophagitis (Figure 85-3) and/or hiatus hernia, which are important prognostic factors to be considered in long-term treatment, especially if the hernia is greater than 3 cm. Endoscopy also identifies GERD complications, especially esophageal strictures and Barrett esophagus, and concomitant gastroduodenal diseases including gastric or duodenal ulcers and/or H pylori infection. Barium radiography of the esophagus is a useful test to establish the presence of a hiatus hernia and is indicated as part of the evaluation of the patient with suspected motility abnormalities or peptic stricture.
+
+![Figure 85-3](hazzard8e_ch85_figure-85-3_p1318.webp)
+
+*FIGURE 85-3. Endoscopic classification of esophagitis (according to the Los Angeles Grading System). (Data from Lundell LR, Dent J, Bennett JR, et al. Endoscopic assessment of oesophagitis: clinical and functional correlates and further validation of the Los Angeles classification. Gut. 1999;45[2]:172–180.)*
+
+<p data-content-block="how-to-read"><strong>How to read the Los Angeles grades of esophagitis</strong></p>
+
+- **What it is for:** grades erosive esophagitis seen at endoscopy in gastroesophageal reflux disease (GERD); in older adults, whose reflux symptoms are often nonspecific, endoscopy is the first test.
+- **The grades:** A: one or more mucosal breaks no longer than 5 mm, none bridging the tops of two folds; B: a break longer than 5 mm, still not bridging two folds; C: breaks bridging the tops of two or more folds but less than 75% of the circumference; D: breaks involving at least 75% of the circumference.
+- **What it means:** A and B are milder, C and D severe erosive esophagitis; the grade describes the mucosa, not the symptoms, which are often nonspecific in older adults.
+- **Exam trap:** A and B are separated by length (5 mm), C and D by circumference (75%), and the jump from B to C is crossing between folds.
+- **Memory hook:** **A** = **A** little break (5 mm or less), **B** = **B**igger break, **C** = **C**rosses the folds, **D** = **D**ominates the circumference (75%).
 
 ![Table 85-3](hazzard8e_ch85_table-85-3_p1317.webp)
 
@@ -106,13 +122,9 @@ A therapeutic trial with PPI has been suggested as a useful diagnostic test in p
 
 <a id="p1318"></a>**[p. 1318]**
 
-![Figure 85-2](hazzard8e_ch85_figure-85-2_p1318.webp)
-
-*FIGURE 85-2. Prevalence of nonspecific symptoms in 840 subjects with reflux esophagitis divided according to age. (Adapted with permission from Pilotto A, Franceschi M, Leandro G, et al. Clinical features of reflux esophagitis in older people: a study of 840 consecutive patients. J Am Geriatr Soc. 2006;54[10]:1537–1542.)*
-
 in older patients, possibly only after endoscopy as a first diagnostic test.
 
-> Current practice (not the book): For classic heartburn and regurgitation without alarm features, an 8-week trial of a once-daily PPI before a meal, stopping it if symptoms respond; endoscopy is the first test for dysphagia or other alarm symptoms such as weight loss or GI bleeding — ACG GERD guideline, 2022.
+> Current practice (not the book): Exam: endoscopy first, rarely a PPI trial without it; now: with classic heartburn and no alarm feature, 8 weeks of a once-daily PPI first; endoscopy first for dysphagia, weight loss or bleeding — ACG, 2022.
 
 **Management** The objectives of GERD treatment are (1) relief of symptoms, (2) esophagitis healing, (3) prevention of relapse, and (4) prevention of complications.
 
@@ -121,18 +133,6 @@ in older patients, possibly only after endoscopy as a first diagnostic test.
 Drugs
 
 **Short-Term Therapy** Antacids and alginic acid provide symptomatic relief in mild, nonerosive esophagitis. Possible
-
-![Figure 85-3](hazzard8e_ch85_figure-85-3_p1318.webp)
-
-*FIGURE 85-3. Endoscopic classification of esophagitis (according to the Los Angeles Grading System). (Data from Lundell LR, Dent J, Bennett JR, et al. Endoscopic assessment of oesophagitis: clinical and functional correlates and further validation of the Los Angeles classification. Gut. 1999;45[2]:172–180.)*
-
-<p data-content-block="how-to-read"><strong>How to read the Los Angeles grades of esophagitis</strong></p>
-
-- **What it is for:** grades erosive esophagitis seen at endoscopy in gastroesophageal reflux disease (GERD); in older adults, whose reflux symptoms are often nonspecific, endoscopy is the first test.
-- **The grades:** A: one or more mucosal breaks no longer than 5 mm, none bridging the tops of two folds; B: a break longer than 5 mm, still not bridging two folds; C: breaks bridging the tops of two or more folds but less than 75% of the circumference; D: breaks involving at least 75% of the circumference.
-- **What it means:** A and B are milder, C and D severe erosive esophagitis; the grade describes the mucosa, not the symptoms, which are often nonspecific in older adults.
-- **Exam trap:** A and B are separated by length (5 mm), C and D by circumference (75%), and the jump from B to C is crossing between folds.
-- **Memory hook:** **A** = **A** little break (5 mm or less), **B** = **B**igger break, **C** = **C**rosses the folds, **D** = **D**ominates the circumference (75%).
 
 <a id="p1319"></a>**[p. 1319]**
 
@@ -144,13 +144,13 @@ side effects of antacids include salt overload, constipation, hypercalcemia, and
 
 Prokinetic drugs, including metoclopramide, clebopride, domperidone, and levosulpiride, either alone or in combination with antisecretory drugs, are only moderately effective in GERD. Unfortunately, no controlled clinical trials have evaluated the role of these drugs specifically in the treatment of GERD in older adults. However, older patients treated with prokinetic drugs are more likely than younger subjects to have adverse events such as tardive dyskinesia, mental confusion, drowsiness, and age-related renal dysfunction, which may require dose reduction and close clinical monitoring. Thus, antireflux therapy is focused largely on suppressing gastric acid secretion with H2-blockers and PPIs.
 
-> Current practice (not the book): Metoclopramide can cause tardive dyskinesia, which may persist after withdrawal. The Israeli Pramin label generally limits treatment to five days for adult indications other than diabetic gastroparesis and diagnostic procedures. Check the specific indication before extending a course. <span class="inline-cite-group">(<a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_10_517322323.pdf#page=2">MoH label</a>)</span>
-
 A series of meta-analyses of 34 trials including 1314 participants demonstrated that PPIs were more effective than H2-blockers and prokinetics in relieving heartburn both in patients with GERD who were treated empirically and in patients with endoscopy-negative reflux disease (ENRD) (Figure 85-4). Moreover, a meta-analysis of 134 trials involving 35,978 patients with esophagitis demonstrated benefit for standard dose PPI therapy and H2-blockers but not prokinetics compared to placebo in healing of esophagitis. In addition, 26 trials evaluating 4032 participants reported that there was benefit for PPI therapy compared to H2-blockers or H2-blockers plus prokinetics in healing of esophagitis. Thus, PPI is the most effective therapy for heartburn relief and healing of esophagitis, and H2-blocker therapy is also effective. However, the effectiveness of prokinetics over placebo is marginal (Figure 85-5).
 
-> Current practice (not the book): Potassium-competitive acid blockers such as vonoprazan are more potent than PPIs and approved for erosive esophagitis; healing efficacy ranks them above PPIs, which rank above H2-receptor antagonists, most evidently in severe esophagitis — Harrison 22e, pp. 301, 2511.
-
 Currently, six PPIs are available: omeprazole, lansoprazole, dexlansoprazole (lansoprazole’s R-enantiomer), rabeprazole, pantoprazole, and esomeprazole. Some age-associated differences in pharmacokinetics and pharmacodynamics of PPIs have been reported. However, it is unknown if these differences are associated with different clinical effects, particularly in older patients. Indeed, a series of meta-analyses evaluating acute therapy of esophagitis reported that the PPIs were superior to ranitidine and placebo in healing erosive esophagitis, without differences in efficacy between omeprazole 20 mg daily and lansoprazole 30 mg daily or pantoprazole 40 mg daily or rabeprazole 20 mg daily. A systematic review and meta-analysis of randomized controlled trials comparing effectiveness and acceptability of the FDA-licensed PPIs for esophagitis reported that esomeprazole 40 mg provided higher healing rates than omeprazole 20 mg, lansoprazole 30 mg, pantoprazole 40 mg, and rabeprazole 20 mg at 4 weeks and omeprazole 20 mg, lansoprazole 30 mg, and rabeprazole 20 mg at 8 weeks (Figure 85-6). In terms of acceptability, only dexlansoprazole 60 mg had significantly more all-cause discontinuation than omeprazole 20 mg, pantoprazole 40 mg, and lansoprazole 30 mg (Figure 85-7).
+
+![Figure 85-6](hazzard8e_ch85_figure-85-6_p1320.webp)
+
+*FIGURE 85-6. Healing rates of erosive esophagitis at 4 and 8 weeks. (Data from Li MJ, Li Q, Sun M, et al. Comparative effectiveness and acceptability of the FDA-licensed proton pump inhibitors for erosive esophagitis: a PRISMA-compliant network meta-analysis. Medicine (Baltimore). 2017;96[39]:e8120.)*
 
 **Long-Term Maintenance Therapy** GERD is a chronic disease with a 70% to 90% annual relapse rate after the interruption of an effective antisecretory regimen. Risk factors for relapse are shown in Table 85-4. Maintenance therapy with antisecretory drugs reduces relapse of GERD in older patients. Also PPIs have higher efficacy than H2-blockers
 
@@ -161,10 +161,6 @@ Currently, six PPIs are available: omeprazole, lansoprazole, dexlansoprazole (la
 *FIGURE 85-5. Effectiveness of proton pump inhibitors (PPIs), H2-receptor antagonists (H2RAs), prokinetic therapy, sucralfate, and placebo in healing esophagitis. (Data from Khan M, Santana J, Donnellan C, et al. Medical treatments in the short term management of reflux oesophagitis. Cochrane Database Syst Rev. 2007;[2]:CD003244.)*
 
 and prokinetics in maintaining mucosal healing after an episode of esophagitis. There are two main approaches to maintenance drug therapy for GERD: step-up and step-down. In the step-up approach, therapy is initiated with weak inhibition of gastric acid (eg, an H2-blocker or half dosage of a PPI), and progresses to a higher degree of acid inhibition (standard and then escalating doses of PPI), until adequate symptom control is obtained. The step-down approach involves starting with the most effective regimen (full dosage of a PPI) and switching to lower doses of PPI for maintenance therapy once symptoms are under control. This latter approach is perhaps more rational, based on evidence showing superior efficacy of PPIs over H2-blockers across all grades of severity of GERD. Withdrawal of maintenance therapy with PPI after 6 months reduces the remission rate of esophagitis at 1 year from 95% to 33% in patients
-
-![Figure 85-6](hazzard8e_ch85_figure-85-6_p1320.webp)
-
-*FIGURE 85-6. Healing rates of erosive esophagitis at 4 and 8 weeks. (Data from Li MJ, Li Q, Sun M, et al. Comparative effectiveness and acceptability of the FDA-licensed proton pump inhibitors for erosive esophagitis: a PRISMA-compliant network meta-analysis. Medicine (Baltimore). 2017;96[39]:e8120.)*
 
 <a id="p1321"></a>**[p. 1321]**
 
@@ -206,8 +202,6 @@ older than 65 years (Figure 85-8). Presently, no comparative studies have been c
 
 long-term PPI treatment in older people with GERD and NERD.
 
-> Current practice (not the book): Review every long-term PPI's indication; offer a deprescribing trial when there is no definitive indication and step twice-daily users down to once daily; generally do not stop the PPI after severe erosive esophagitis, esophageal ulcer or peptic stricture, in Barrett esophagus, eosinophilic esophagitis or idiopathic pulmonary fibrosis, or at high risk of upper GI bleeding; base the decision on the lack of an indication, not on fear of adverse effects — AGA clinical practice update on PPI deprescribing, 2022.
-
 **Safety of Long-Term Antisecretory Treatment** PPIs represent a very effective class of drugs widely prescribed in all age populations, including older subjects, and often for prolonged periods of time. The potential adverse effects of long-term PPI use are widespread, as illustrated in Figure 85-10. Thus, safety evaluation of long-term treatment with PPIs is emerging as a major topic in clinical practice.
 
 **PPIs and esophageal and gastric histologic changes**. There is presently no evidence supporting the hypothesis that long-term PPI therapy may increase the risk of neoplastic degeneration in patients with Barrett esophagus. Conversely, based on meta-analysis of observational studies, the long-term use of PPIs was associated with a decreased risk of esophageal adenocarcinoma and/or high-grade dysplasia in patients with Barrett esophagus. As regards PPI long-term use and the risk of gastric cancer, conflicting data have been reported. A positive association between fundic gland polyps (FGPs) and acid suppression has been reported. Although this constitutes a frequent endoscopic finding, it is not associated with risk of neoplastic disease and lacks clinical significance.
@@ -238,6 +232,19 @@ is prolonged for a period of 1 year or longer. Additional risk factors for osteo
 
 *FIGURE 85-10. Possible mechanisms of adverse events associated with long-term use of proton pump inhibitors (PPIs).*
 
+**In words (Figure 85-10)**
+
+1. Proton-pump inhibitor, then Stomach: Parietal cell hyperplasia induced by stomach acid suppression.
+2. Proton-pump inhibitor, then Colon: Altered gut microbiota due to decreased gastric acidity; Trophic effect of hypergastrinemia on colonocytes.
+3. Proton-pump inhibitor, then Kidney: Recurrent acute interstitial nephritis.
+4. Proton-pump inhibitor, then Cardiovascular: Increased asymmetric dimethylarginine leading to reduced endothelial nitrous oxide, potentially leading to thrombosis.
+5. Proton-pump inhibitor, then Drug Interactions: Clopidogrel inhibition through interaction with cytochrome P2C19.
+6. Proton-pump inhibitor, then Infections: Altered microbiota and gut intestinal mucosal barrier.
+7. Proton-pump inhibitor, then Metabolism: Decreased gastric acidity leads to iron and vitamin B12 deficiencies.
+8. Proton-pump inhibitor, then Bone: Decreased gastric acidity leads to reduced calcium absorption; Hypergastrinemia-induced hyperparathyroidism.
+9. Proton-pump inhibitor, then Pulmonary: Risk of aspiration pneumonia associated with gastric bacterial overgrowth; Antineutrophilic effect of PPIs.
+10. Proton-pump inhibitor, then Neurological: Decreased gastric acidity leads to vitamin B12 deficiency; Beta-amyloid deposition.
+
 <a id="p1324"></a>**[p. 1324]**
 
 being explored. It is becoming clear that greater diversity of gut microbiota is associated with good health, and that the predominance of certain bacterial species over others is a hallmark of certain conditions. Among older hospitalized patients compared to healthy subjects, polypharmacy was significantly associated with gut microbiota dysbiosis, that is, reduction in species richness and significant variations in the average relative abundance of a large number of taxa, including Helicobacter. Importantly, dysbiosis also exhibited a significant association with mortality at follow-up. Healthy-active older subjects without polypharmacy did not exhibit dysbiosis. Of note, among specific drug classes, PPIs, antipsychotics, and antidepressants had the strongest associations with gut microbiota composition.
@@ -252,13 +259,25 @@ Due to omeprazole’ and esomeprazole’s competitive interference with the conv
 
 **The role of surgery** The role of surgery in the treatment of GERD is controversial. Laparoscopic fundoplication has greatly reduced the morbidity and mortality of antireflux surgery, and this is also true for older adults. Indications for surgery are evolving; at present, evidence suggests that surgery may be indicated in older patients who (1) are medical treatment failures; (2) have severe complications, such as strictures not treatable by endoscopy; (3) have severe dysphagia, aspiration, or atypical symptoms associated with a large hiatal hernia; and/or (4) have preneoplastic lesions, that is, Barrett esophagus with high-grade dysplasia. Randomized clinical studies are needed to compare the outcome of antireflux surgery with that of medical therapy in older adults. Furthermore, surgery for GERD should be centralized to units specialized in these techniques to reduce surgical complications and improve successful clinical outcomes.
 
-> Current practice (not the book): For Barrett esophagus with high-grade dysplasia, current societal guidelines endorse endoscopic mucosal ablation rather than esophagectomy, which carries a mortality of 3% to 10% — Harrison 22e, p. 2511.
+> Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery — Harrison 22e, p. 2511, 2025.
 
 ## PEPTIC ULCER DISEASE
 
 **Definition** Peptic ulcer is a break of the mucosa lining the stomach or the duodenum. According to their anatomical location, peptic ulcers are divided into gastric ulcers, that is, peptic ulcers of the gastric fundus, body, or antrum; prepyloric and pyloric ulcers, that is, located within 3 cm from the pyloric ring and in the pyloric ring, respectively; and duodenal ulcers, that is, located in the bulb or in the second portion of the duodenum (Figure 85-11).
 
 **Epidemiology** The prevalence of PUD worldwide ranges from 0.1% to 4.7%, with an annual incidence ranging from 0.19% to 0.3%. Duodenal ulcers are most common in Western populations, and gastric ulcers are more frequent in Asia. Overall, the prevalence and incidence of PUD are declining, but the incidence of PUD and its complications increases with advancing age (Figure 85-12). Indeed, the rates of hospitalization for complicated peptic ulcer (Figure 85-13) and mortality rates for upper GI complications (Figure 85-14) remain very high in older patients.
+
+![Figure 85-12](hazzard8e_ch85_figure-85-12_p1325.webp)
+
+*FIGURE 85-12. Age- and gender-specific annual incidence of peptic ulcer disease (A) and severe complications (B) (per 100,000) during 2000 to 2008 in Finland. (Adapted with permission from Malmi H, Kautiainen H, Virta LJ, et al. Incidence and complications of peptic ulcer disease requiring hospitalisation have markedly decreased in Finland. Aliment Pharmacol Ther. 2014;39[5]:496–506.)*
+
+![Figure 85-13](hazzard8e_ch85_figure-85-13_p1326.webp)
+
+*FIGURE 85-13. Trends in hospitalizations for peptic ulcer disease in United States according to age. (Data from Feinstein LB, Holman RC, Yorita Christensen KL, Steiner CA, Swerdlow DL. Trends in hospitalizations for peptic ulcer disease, United States, 1998–2005. Emerg Infect Dis. 2010;16[9]:1410–418.)*
+
+![Figure 85-14](hazzard8e_ch85_figure-85-14_p1326.webp)
+
+*FIGURE 85-14. Mortality rates (%) for upper GI complications in the different age groups in United States in 2001 and 2009. (Data from Laine L, Yang H, Chang SC, et al. Trends for incidence of hospitalization and death due to GI complications in the United States from 2001 to 2009. Am J Gastroenterol. 2012;107[8]:1190–1195.)*
 
 **Pathophysiology and Classification** Two main factors that might explain the observed increase in PUD in older patients are the high prevalence
 
@@ -270,39 +289,27 @@ Due to omeprazole’ and esomeprazole’s competitive interference with the conv
 
 of H pylori infection and the frequent use of mucosa-damaging drugs, such as NSAIDs and aspirin. Nevertheless, in older subjects, around 20% of all peptic ulcers are not associated with either of these risk factors (Figure 85-15). The pathophysiology of “idiopathic” non-NSAID, non-H pylori peptic ulcers is still uncertain, but a critical disequilibrium between protective and erosive factors in the gastric or duodenal mucosa seems to be involved. Advancing age is associated with a reduction of the gastric mucosal barrier, that is, the capacity to resist external damage owing to secretion of gastric mucus, bicarbonate secretion, mucosal prostaglandins, gastric mucosal proliferation, and/or mucosal blood flow. Moreover, in older patients with PUD, normal or high levels of gastric acid and pepsin secretions have been observed. Although advancing age is independently related to chronic atrophic gastritis and a functional status of hypo/achlorhydria, the atrophic changes of the gastric mucosa appear to be associated with H pylori infection rather than with aging. Emotional stress, smoking tobacco, and/or alcohol use are potential risk factors that may contribute to the development of PUD in predisposed subjects.
 
-**H pylori–associated peptic ulcer disease** Approximately, 70% of older peptic ulcer patients are H pylori positive (see Figure 85-15). Treatment of H pylori infection heals ulcers in more than 95% of older patients and improves symptoms in more than 85%. Moreover, the eradication of H pylori infection improves clinical outcomes, reducing ulcer recurrences and symptoms. Health programs leading to widespread eradication of H pylori infection in symptomatic patients have reduced the prevalence of PUD, particularly of duodenal ulcer, both in Europe and in the Far East. Unfortunately, the percentage of older patients with PUD who are treated for their H pylori infection is still quite low. In one US study, only 40% to 56% of patients older than 65 years who were hospitalized for PUD were tested for H pylori infection; among the H pylori positive patients, only 50% to 73% were treated with specific antibiotic-based anti-H pylori therapy.
-
-**NSAID/aspirin-associated peptic ulcer disease** In older patients, approximately 25% of duodenal ulcers and 40% of gastric ulcers are associated with the use of NSAIDs and/or aspirin (see Figure 85-15). The risk of NSAID-related peptic ulcers and their severe complications tends to increase linearly with age and becomes particularly high in the presence of disability, comorbidity, and polypharmacy. A case-control study performed in more than 3000 older patients who underwent an endoscopy documented that subjects undergoing treatment with NSAIDs and/or aspirin had a higher prevalence of gastric and duodenal ulcers compared
-
-![Figure 85-12](hazzard8e_ch85_figure-85-12_p1325.webp)
-
-*FIGURE 85-12. Age- and gender-specific annual incidence of peptic ulcer disease (A) and severe complications (B) (per 100,000) during 2000 to 2008 in Finland. (Adapted with permission from Malmi H, Kautiainen H, Virta LJ, et al. Incidence and complications of peptic ulcer disease requiring hospitalisation have markedly decreased in Finland. Aliment Pharmacol Ther. 2014;39[5]:496–506.)*
-
-<a id="p1326"></a>**[p. 1326]**
-
-![Figure 85-13](hazzard8e_ch85_figure-85-13_p1326.webp)
-
-*FIGURE 85-13. Trends in hospitalizations for peptic ulcer disease in United States according to age. (Data from Feinstein LB, Holman RC, Yorita Christensen KL, Steiner CA, Swerdlow DL. Trends in hospitalizations for peptic ulcer disease, United States, 1998–2005. Emerg Infect Dis. 2010;16[9]:1410–418.)*
-
-to nonuser control subjects. Moreover, the risk of PUD is significantly higher in acute than chronic users of NSAIDs or aspirin (Figure 85-16). The injurious gastroduodenal effects of NSAIDs and aspirin are mainly caused by the inhibition of COX-1 and its role in mucosal defense mechanisms, but also through the inhibition of thromboxane A2, which reduces platelet function, resulting in a higher risk of bleeding. However, a direct effect on gastroduodenal mucosal surface cannot be excluded especially by those NSAIDs that have a high acid/base pK ratio.
-
-Different NSAIDs are associated with distinct GI adverse events; nevertheless, none of them shows an absolutely safe profile. Drug-related pharmacodynamic and pharmacokinetic properties may explain the individual variability observed in terms of adverse effects on the upper GI tract. A genetic predisposition due to polymorphism of cytochrome P4502C9 that reduces the metabolism of some NSAIDs with a prolonged duration of drug levels, enhancing the risk of GI mucosal damage, has been reported as a potential factor influencing the ulcerogenic effect of the different NSAIDs.
-
-![Figure 85-14](hazzard8e_ch85_figure-85-14_p1326.webp)
-
-*FIGURE 85-14. Mortality rates (%) for upper GI complications in the different age groups in United States in 2001 and 2009. (Data from Laine L, Yang H, Chang SC, et al. Trends for incidence of hospitalization and death due to GI complications in the United States from 2001 to 2009. Am J Gastroenterol. 2012;107[8]:1190–1195.)*
-
-**Presentation** In older adults, PUD is often difficult to diagnose, as symptoms may be atypical. The patient’s concomitant diseases and treatments may cause symptoms that mask those of the ulcer. In patients older than 60 years, only one-third suffered from typical epigastric pain, and two-thirds experienced vague abdominal pain as a main symptom. Moreover, the intensity of pain may be less severe in older subjects and therefore may not receive the full attention of the physician or may not be taken seriously by the patient. Frequently, symptomatology includes nausea, vomiting, weight loss, and/or anorexia as the first, or even the only, symptom of PUD in older adults. Unfortunately, the first symptom might be a severe complication, especially bleeding or stenosis. Because of the insidious clinical presentation of the disease in older patients, the
-
 ![Figure 85-15](hazzard8e_ch85_figure-85-15_p1326.webp)
 
 *FIGURE 85-15. Prevalence of gastric and duodenal ulcer in older patients divided according to the presence of H pylori infection and/or NSAID use. (Data from Pilotto A. Helicobacter pylori-associated peptic ulcer disease in older patients: current management strategies. Drugs Aging. 2001;18[7]:487–494.)*
 
-<a id="p1327"></a>**[p. 1327]**
+**H pylori–associated peptic ulcer disease** Approximately, 70% of older peptic ulcer patients are H pylori positive (see Figure 85-15). Treatment of H pylori infection heals ulcers in more than 95% of older patients and improves symptoms in more than 85%. Moreover, the eradication of H pylori infection improves clinical outcomes, reducing ulcer recurrences and symptoms. Health programs leading to widespread eradication of H pylori infection in symptomatic patients have reduced the prevalence of PUD, particularly of duodenal ulcer, both in Europe and in the Far East. Unfortunately, the percentage of older patients with PUD who are treated for their H pylori infection is still quite low. In one US study, only 40% to 56% of patients older than 65 years who were hospitalized for PUD were tested for H pylori infection; among the H pylori positive patients, only 50% to 73% were treated with specific antibiotic-based anti-H pylori therapy.
+
+**NSAID/aspirin-associated peptic ulcer disease** In older patients, approximately 25% of duodenal ulcers and 40% of gastric ulcers are associated with the use of NSAIDs and/or aspirin (see Figure 85-15). The risk of NSAID-related peptic ulcers and their severe complications tends to increase linearly with age and becomes particularly high in the presence of disability, comorbidity, and polypharmacy. A case-control study performed in more than 3000 older patients who underwent an endoscopy documented that subjects undergoing treatment with NSAIDs and/or aspirin had a higher prevalence of gastric and duodenal ulcers compared
+
+<a id="p1326"></a>**[p. 1326]**
+
+to nonuser control subjects. Moreover, the risk of PUD is significantly higher in acute than chronic users of NSAIDs or aspirin (Figure 85-16). The injurious gastroduodenal effects of NSAIDs and aspirin are mainly caused by the inhibition of COX-1 and its role in mucosal defense mechanisms, but also through the inhibition of thromboxane A2, which reduces platelet function, resulting in a higher risk of bleeding. However, a direct effect on gastroduodenal mucosal surface cannot be excluded especially by those NSAIDs that have a high acid/base pK ratio.
 
 ![Figure 85-16](hazzard8e_ch85_figure-85-16_p1327.webp)
 
 *FIGURE 85-16. Prevalence of gastric ulcer and duodenal ulcer in NSAID users and NSAID nonusers. ASA, aspirin. (Data from Pilotto A, Franceschi M, Leandro G, et al. Proton-pump inhibitors reduce the risk of uncomplicated peptic ulcer in elderly either acute or chronic users of aspirin/non-steroidal anti-inflammatory drugs. Aliment Pharmacol Ther. 2004;20[10]:1091–1097.)*
+
+Different NSAIDs are associated with distinct GI adverse events; nevertheless, none of them shows an absolutely safe profile. Drug-related pharmacodynamic and pharmacokinetic properties may explain the individual variability observed in terms of adverse effects on the upper GI tract. A genetic predisposition due to polymorphism of cytochrome P4502C9 that reduces the metabolism of some NSAIDs with a prolonged duration of drug levels, enhancing the risk of GI mucosal damage, has been reported as a potential factor influencing the ulcerogenic effect of the different NSAIDs.
+
+**Presentation** In older adults, PUD is often difficult to diagnose, as symptoms may be atypical. The patient’s concomitant diseases and treatments may cause symptoms that mask those of the ulcer. In patients older than 60 years, only one-third suffered from typical epigastric pain, and two-thirds experienced vague abdominal pain as a main symptom. Moreover, the intensity of pain may be less severe in older subjects and therefore may not receive the full attention of the physician or may not be taken seriously by the patient. Frequently, symptomatology includes nausea, vomiting, weight loss, and/or anorexia as the first, or even the only, symptom of PUD in older adults. Unfortunately, the first symptom might be a severe complication, especially bleeding or stenosis. Because of the insidious clinical presentation of the disease in older patients, the
+
+<a id="p1327"></a>**[p. 1327]**
 
 consequences of PUD are more serious than those in younger subjects.
 
@@ -315,8 +322,6 @@ Barium radiography of the stomach and duodenum is indicated as part of second-li
 The presence and severity of histologically proven gastritis can be investigated through the histological evaluation of morphological parameters of the gastric mucosa at two sites. All these findings suggest that in older adults (1) it is advisable to perform gastric biopsies from both the antrum and the body of the stomach; and (2) a second test for H pylori should be performed in this age group if a urease-based or histologic test is negative.
 
 **Posttreatment H pylori evaluation** Successful eradication should always be confirmed by a noninvasive or an invasive test if endoscopy is clinically indicated. Older patients with a diagnosis of peptic ulcer (especially gastric ulcer), gastric mucosa-associated lymphoid tissue, lymphoma, or severe gastritis should be evaluated by endoscopy and gastric mucosal histology after completion of anti-H pylori therapy. Most experts agree that this evaluation must be carried out at least 1 month after completion of therapy in order to minimize false-negative results. Older patients with mild or moderate forms of chronic gastritis may be evaluated after therapy by a noninvasive test. The <sup>13</sup>C-urea breath test demonstrated higher sensitivity, specificity, and diagnostic accuracy than serology (IgG anti-H pylori antibodies) in older subjects. An H pylori–stool antigen (HpSA) test for the detection of H pylori has been suggested as a valuable option with a high-potential role in the diagnosis after eradication therapy. In hospitalized frail older patients, the HpSA was less accurate than the <sup>13</sup>C-urea breath test, while antibiotic therapy and corpus atrophy decreased the positivity rate.
-
-> Current practice (not the book): Test for cure with a urea breath test, stool antigen test or biopsy-based test at least 4 weeks after completing therapy. Stop PPIs for 2 weeks before a urea breath or stool antigen test (standard doses of H2 blockers or antacids do not affect accuracy), and avoid bismuth and antibiotics for at least 4 weeks before the test. [American College of Gastroenterology, 2024](https://doi.org/10.14309/ajg.0000000000002968).
 
 **Other noninvasive tests** Serum pepsinogen I and II levels (sPGI, sPGII), which are biomarkers of inflammation, are known to increase in the presence of H pylori-related nonatrophic gastritis. sPGII levels are higher in subjects with both gastric and duodenal ulcer, and levels correlate with the
 
@@ -343,7 +348,7 @@ severity of inflammation. A study in older people reported that sPGII levels dec
 
 **Eradication of H pylori infection** There is currently a worldwide consensus that the first-line therapy for eradication of H pylori infection should be triple therapy with a PPI twice daily combined with clarithromycin 500 mg twice daily and amoxicillin 1 g twice daily or nitroimidazole 500 mg twice daily for a minimum of 7 days. The cumulative results of clinical trials evaluating anti-H pylori therapies in older subjects confirmed that PPI-based triple therapies for 1 week were highly effective and well tolerated. Adverse event rates of less than 13% were reported, with less than 6% of patients discontinuing therapy owing to these effects (Table 85-6). In older patients, a reduction of the dosage of the PPI from a twice to once daily standard dose did not influence cure rates of the PPI-triple therapies. Since aging may modify the pharmacokinetic distribution of clarithromycin, independent of renal function, clinical trials evaluated the efficacy of PPI-based triple therapies including clarithromycin at a low dose of 250 mg twice daily in older patients. Results demonstrated no significant differences in cure rates and tolerability between clarithromycin 250 mg versus 500 mg twice daily. All these findings suggest that in older patients, 1-week PPI-based triple therapies should include low doses of both PPIs and clarithromycin, in combination with standard doses of either amoxicillin or a nitroimidazole, to obtain excellent cure rates and tolerability. Increasing the duration of treatment from 7 days to 14 days is associated with higher eradication rates. At present, however, no studies have evaluated the clinical usefulness of these 2-week triple therapy regimens specifically in older patients. Studies of a 10-day sequential regimen of 5 days of PPI plus amoxicillin followed by five additional days with PPI plus clarithromycin and tinidazole have reported higher eradication rates in comparison with standard triple therapy in both geriatric and adult patients.
 
-> Current practice (not the book): where clarithromycin resistance exceeds 15% or is unknown, bismuth quadruple therapy (PPI, bismuth, tetracycline, metronidazole) for 10–14 days is first-line; clarithromycin triple therapy, where still used, runs 14 days, and 7–10-day courses are less successful — Harrison 22e, ch. 335, Table 335-4, 2025.
+> Current practice (not the book): Exam: a PPI, clarithromycin and amoxicillin (or a nitroimidazole) for at least a week; now: a PPI, bismuth, tetracycline and metronidazole for 14 days when clarithromycin susceptibility is unknown — ACG, 2024; Harrison 22e, Table 335-4, 2025.
 
 Low compliance and antibiotic resistance are the two major reasons for treatment failure. Primary resistance to amoxicillin remains uncommon, but the frequency of clarithromycin resistance has reached rates above 70% in some countries including China, nearly 50% in Portugal and Iran, and approximately 16% in the United States. Metronidazole resistance ranges between 20% and 30%, and is more frequent among women and in developing countries. Consensus exists in using clarithromycin and metronidazole for H pylori eradication therapies when prevalence of antibiotic resistance is lower than 15% and 40%, respectively.
 
@@ -397,6 +402,19 @@ NSAID-related PUD
 
 *FIGURE 85-17. Strategies for the prevention of NSAID- or aspirin-related gastroduodenal peptic ulcer in older patients.*
 
+**In words (Figure 85-17)**
+
+1. Identify the high-risk patient (Multidimensional Assessment), then:
+   - Comprehensive Geriatric Assessment to identify and measure multidimensional frailty
+   - History of upper GI symptoms, peptic ulcer, and/or bleeding
+   - Disability and multimorbidity severity
+   - Comedications: oral steroids, antiplatelet drugs, antithrombotic drugs, oral anticoagulants
+2. Reduce dosage and use less damaging NSAIDs, then:
+3. Use of coxib, then:
+4. Co-treatment with gastroprotective drugs, then:
+5. Eradication of \*H pylori\* infection, then:
+6. Educational programs.
+
 that H pylori eradication may be a useful strategy to prevent NSAID-related peptic ulcer. Consequently, H pylori infection should be tested for and treated in older people in whom prolonged NSAID use is anticipated.
 
 ![Figure 85-18](hazzard8e_ch85_figure-85-18_p1330.webp)
@@ -407,15 +425,13 @@ that H pylori eradication may be a useful strategy to prevent NSAID-related pept
 
 **Non-NSAID, non–H pylori PUD** Antisecretory therapy remains the cornerstone of treatment to promote ulcer healing. Standard doses of PPIs should be prescribed at least for 4 weeks in patients with duodenal ulcers and for 8 weeks in patients with gastric ulcers. Generally, patients respond well to these therapies, and no established evidence supports the need for a longer duration or higher dose of antisecretory therapy in uncomplicated idiopathic ulcer. Older nonresponders should be investigated for any possible underlying pathophysiology, including medication noncompliance, acid hypersecretory state, or use of damaging drugs. Noninvasive evaluation of gastric function tests and referral to a specialist in gastroenterology are advised in case of H pylori-unrelated, persistent ulcers unresponsive to optimized PPI treatment.
 
-> Current practice (not the book): After a bleeding ulcer unrelated to H. pylori or NSAIDs, keep the PPI indefinitely, because 42% rebleed within 7 years without protection — Harrison 22e, p. 317.
+> Current practice (not the book): Exam: after a bleeding ulcer without *H. pylori* or NSAIDs, a PPI for at least 4 weeks (duodenal) or 8 weeks (gastric). Now: keep the PPI indefinitely — Harrison 22e, p. 317, 2025.
 
 <a id="p1331"></a>**[p. 1331]**
 
 ![Figure 85-19](hazzard8e_ch85_figure-85-19_p1331.webp)
 
 *FIGURE 85-19. (A) Therapeutic schemes for older people to treat H pylori infection, stress ulcer prophylaxis, and peptic ulcer disease and its bleeding complication. (B) Therapeutic schemes for older people to treat and/or prevent drug-related gastroduodenal damage.*
-
-> Current practice (not the book): Stress-ulcer prophylaxis with a PPI is suggested for critically ill patients at high risk of bleeding (4% or more) — Harrison 22e, p. 318.
 
 Figures 85-19A and B summarize the therapeutic schemes for older people with PUD and its bleeding complication and drug-related gastroduodenal damage.
 
@@ -490,17 +506,17 @@ Endoscopy performed within 24 to 48 hours from the bleeding episode reveals an a
 
 **General management** Hemodynamic status should be assessed immediately upon presentation and resuscitative measures begun as needed. Blood transfusions should always be carried out with hemoglobin levels less than or equal to 8 g/dL. In older patients with higher hemoglobin levels, blood transfusions should be performed when clinical evidence of intravascular volume depletion or severe comorbidities, such as coronary artery disease, pulmonary diseases, and renal insufficiency, are present. Risk assessment should be performed to stratify patients into higher and lower risk categories, which may assist in initial decisions such as timing of endoscopy, time of discharge, and level of care.
 
-> Current practice (not the book): For patients hospitalized with upper GI bleeding, transfuse red cells when hemoglobin falls below 7 g/dL (70 g/L), a restrictive strategy that reduced rebleeding and death compared with 9 g/dL (90 g/L) — ACG upper GI bleeding guideline, 2021; Harrison 22e, p. 318.
+> Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: below 7 g/dL — ACG, 2021; Harrison 22e, p. 318, 2025.
 
 **Peptic ulcer bleeding** The best management of acute bleeding ulcer includes a combination treatment with endoscopy (eg, bipolar electrocoagulation, heater probe, clips, and/or injection of sclerosant or vasoactive drugs) and intravenous PPI with a bolus followed by continuous infusion. These treatments reduce the rates of rebleeding and surgical interventions, but short- and long-term mortality rates are not reduced (Table 85-8). Endoscopic therapy for peptic ulcer hemorrhage seems to be well tolerated in older adults.
 
 Pre-endoscopic PPI (80 mg omeprazole or pantoprazole bolus followed by 8 mg/h infusion) seems to decrease the need for endoscopic therapy but does not improve the final clinical outcome. After successful endoscopic hemostasis, continuous intravenous PPI therapy for 72 hours should be administered to patients who have an ulcer with active bleeding, a nonbleeding visible vessel, or an adherent clot. However, a meta-analysis found that oral and IV PPIs have similar efficacy after endoscopic treatment in controlling recurrent bleeding, the requirement for surgery, and mortality in patients with peptic ulcer bleeding. Thus, oral PPIs may be a useful and cost-saving alternative.
 
-> Current practice (not the book): High-dose PPI after endoscopic therapy decreases further bleeding and mortality in high-risk ulcers, given as an infusion or intermittently for 3 days, then twice-daily oral PPI for the first 2 weeks; endoscopy within 24 hours of presentation, with erythromycin before it — ACG upper GI bleeding guideline, 2021; Harrison 22e, pp. 317, 319.
+> Current practice (not the book): Exam: endoscopy within 24 to 48 hours of the bleed. Now: within 24 hours in most patients; going faster adds no benefit — ACG, 2021; Harrison 22e, p. 319, 2025.
 
 Recurrent bleeding after endoscopic therapy is treated with a second endoscopic treatment; if bleeding persists or recurs, treatment with surgery or interventional radiology is undertaken. In case of NOAC-related UGIB, initial management includes withholding the anticoagulant, followed by delayed endoscopic treatment. In severe bleeding, additional measures include the use of specific reversal agents such as idarucizumab for dabigatran and andexanet alfa for factor Xa inhibitors (rivaroxaban, apixaban, edoxaban), and urgent endoscopic management.
 
-> Current practice (not the book): For gastrointestinal bleeding during direct oral anticoagulation, the ACG/CAG guideline advises against routine reversal with prothrombin complex concentrate, idarucizumab or andexanet alfa, reserving individual consideration for life-threatening bleeding after recent exposure (ACG/CAG 2022).
+> Current practice (not the book): Exam: reverse severe bleeding with idarucizumab (dabigatran) or andexanet alfa (factor Xa inhibitors). Now: no routine reversal; consider it only in life-threatening bleeding within 24 hours of the last dose — ACG–CAG, 2022.
 
 **Variceal bleeding** Endoscopic variceal band ligation has supplanted injection sclerotherapy under endoscopy, due to a lower rate of complications. The use of nonselective β-blockers seems to be effective for primary prophylaxis of variceal hemorrhage; however, older patients should be monitored closely for adverse effects, which include
 
@@ -525,8 +541,6 @@ Data from Andriulli A, Annese V, Caruso N, et al. Proton-pump inhibitors and out
 
 orthostasis, fatigue, and affective disturbance. Vasoactive drugs (somatostatin or its analogue, octreotide; vasopressin or its analogue, terlipressin) should be initiated as soon as variceal hemorrhage is suspected. Selected patients at high risk of liver failure or rebleeding may be considered for an “early” (within 72 hours) trans-jugular intrahepatic portosystemic shunt (TIPS). However, TIPS placement for control of variceal bleeding may be associated with higher mortality and hospitalization rates in older compared to younger patients. Thus, the decision regarding use of TIPS should be made in consultation with a gastroenterologist.
 
-> Current practice (not the book): Give cirrhotic patients with upper GI bleeding an antibiotic such as ceftriaxone and an IV vasoactive drug at presentation; carvedilol is the preferred nonselective beta-blocker in compensated cirrhosis — Harrison 22e, pp. 319, 2714; Baveno VIII consensus, 2026.
-
 UGIB in patients affected by portal hypertensive gastropathy is usually chronic and occult rather than overt and hemodynamically significant. Reduction of portal venous pressure with a nonselective β-blocker might be beneficial for these patients; however, the data to support this indication are limited, especially in older subjects.
 
 **Prognostic evaluation of the older patient with UGIB** Early stratification of patients into groups with different risk of rebleeding and mortality may be useful to support clinicians in the management of UGIB and in the choice of the most appropriate treatment, that is, medical, endoscopic, or surgical interventions. Indeed, prognostic scores have been developed that include endoscopy-based analysis of bleeding lesions, preendoscopic clinical scores, and combined clinical and endoscopic evaluation.
@@ -537,7 +551,7 @@ It is increasingly evident, however, that the prognosis of older patients with U
 
 The Glasgow-Blatchford score (GBS) is a screening tool to assess the likelihood that a patient with UGIB will need blood transfusion or endoscopic intervention. A score of 0 identifies low-risk patients who might be suitable for outpatient management; a patient with a GBS greater than 0 is considered at high risk, and should receive clinical evaluation and surveillance.
 
-> Current practice (not the book): Very-low-risk patients with a Glasgow-Blatchford score of 0–1 may be discharged from the emergency department with outpatient follow-up — ACG upper GI bleeding guideline, 2021; Harrison 22e, p. 319.
+> Current practice (not the book): Exam: only a Glasgow-Blatchford score of 0 may suit outpatient care; above 0 is high risk. Now: a score of 0 or 1 can go home with outpatient follow-up — ACG, 2021; Harrison 22e, p. 319, 2025.
 
 The Rockall score (RS) categorizes patients into risk groups. Patients with clinical RS (ie, before endoscopy) greater than 0 and patients with complete RS (ie, after endoscopy) greater than 2 are considered to be at intermediate or high risk for developing recurrent bleeding and death.
 
@@ -549,7 +563,7 @@ The Multidimensional Prognostic Index (MPI) is a prognostic tool based on a stan
 
 In patients with low-dose ASA-associated bleeding ulcers, the need for aspirin should be assessed. If given for secondary prevention (ie, established cardiovascular disease), aspirin should be resumed as soon as possible after bleeding ceases in most patients: ideally within 1 to 3 days and certainly within 7 days. Long-term daily PPI therapy should also be provided. If given for primary prevention (ie, no established cardiovascular disease), antiplatelet therapy likely should not be resumed in most patients.
 
-> Current practice (not the book): For cardiac aspirin taken for secondary prevention, do not hold it during GI bleeding, and if it was interrupted resume it on the day hemostasis is confirmed endoscopically; stop aspirin taken only for primary prevention — ACG/CAG antithrombotic guideline, 2022; Harrison 22e, p. 317.
+> Current practice (not the book): Exam: restart secondary-prevention aspirin ideally within 1–3 days after the bleeding stops, certainly within 7. Now: do not stop it, or restart it the day endoscopy confirms hemostasis — ACG–CAG, 2022; Harrison 22e, p. 317, 2025.
 
 **Long-term prevention of recurrent variceal bleeding** Although β-blockers have an established role as primary prophylaxis (ie, reducing the risk of variceal bleeding in patients who have never bled), their use as secondary prophylaxis (preventing variceal rebleeding) is not established, and
 
@@ -582,7 +596,7 @@ ADL, activities of daily living; CHF, congestive heart failure; CIRS, cumulative
 
 endoscopic variceal ablation by a program of repeated variceal banding is the treatment of choice.
 
-> Current practice (not the book): The book bands alone and calls beta-blockers unestablished after a bleed; first-line prevention of recurrent variceal hemorrhage now combines a nonselective beta-blocker, preferably carvedilol, with endoscopic band ligation, and TIPS is the treatment of choice for rebleeding despite both — Baveno VIII consensus, 2026; Harrison 22e, pp. 317, 2714.
+> Current practice (not the book): Exam: repeated band ligation alone, beta-blockers not established; now: ligation plus a nonselective beta-blocker, preferably carvedilol, and TIPS if bleeding recurs — Baveno VIII, 2026; Harrison 22e, pp. 317, 2714, 2025.
 
 ## AUTOIMMUNE ATROPHIC GASTRITIS
 

@@ -226,9 +226,17 @@ measure obtained halfway between the iliac crest and the lower anterior ribs, wi
 
 The definition of body weight categories does not currently vary by age or race. Normal weight is considered to be a BMI between 19 and 25; overweight, a BMI of 25 to less than 30; and obesity, a BMI of 30 or more. Waist circumference is used as an index of central/abdominal adiposity and is clinically useful in further categorizing an individual based on cardiometabolic risk. Traditionally, abdominal obesity is defined as a waist circumference 89 cm (35 inches) or more for women and 102 cm (40 inches) or more for men. A waist-to-hip ratio greater than 1.0 in men and 0.8 in women is another indicator of central obesity. As with BMI, there is controversy as to whether different reference ranges should be used depending on age and ethnicity. While overweight consistently increases morbidity risk in old age, the data on mortality are less consistent, suggesting that guidelines for both BMI and waist circumference should be liberalized for older individuals.
 
-> Current practice (not the book): BMI categories are underweight below 18.5, normal 18.5–24.9, overweight 25.0–29.9 and obesity 30 or more (class I 30.0–34.9, II 35.0–39.9, III 40 or more); abdominal obesity is defined as waist circumference above 94 cm in men and above 80 cm in women for European and Middle Eastern populations (Harrison Table 414-2; harmonizing criteria >=94 / >=80 cm in Table 420-1), whereas above 102 cm in men and above 88 cm in women is the older US NCEP ATP III cut-off; a waist-to-hip ratio above 1.0 in men and above 0.9 in women is associated with adverse outcomes — Harrison 22e, pp. 2617, 3181, 3188, 3253.
+> Current practice (not the book): Exam: abdominal obesity is a waist of 89 cm or more in women and 102 cm or more in men. Now: above 80 cm in women and above 94 cm in men of European or Middle Eastern origin — Harrison 22e, p. 3188, 2025.
 
 Based on National Health and Nutrition Examination Survey (NHANES) data and current definitions, obesity is highly prevalent among older adults, especially the young old (ie, individuals between the ages of 65 and 80 years). The variability in rates of obesity by race, gender, and age is shown in Figure 30-3. In all race-by-gender groups, the prevalence declines steadily with each decade of life after age 70. In part, this may be a cohort effect. Reflecting trends for the nation as a whole, prevalence rates of obesity in older adults increased significantly between 1999 and 2010, especially among men (see Figure 30-4). It was only among the oldest-old, those older than 80 years, that the prevalence remained stable during this time.
+
+![Figure 30-3](hazzard8e_ch30_figure-30-3_p411.webp)
+
+*FIGURE 30-3. Prevalence of obesity among adults age 65 and over by sex and race/ethnicity: United States, 2007–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
+
+![Figure 30-4](hazzard8e_ch30_figure-30-4_p412.webp)
+
+*FIGURE 30-4. Trends in the prevalence of obesity among adults age 65 and over by sex: United States, 1999–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
 
 ### Potential Benefits and Adverse Consequences of Obesity
 
@@ -238,15 +246,7 @@ Assessing the impact of weight on survival in old age is more complex. Overweigh
 
 The impact of obesity on survival in the general population of community-residing older adults usually shows a “J-shaped” relationship (Figure 30-5). There is a consistent higher mortality with a BMI less than 19. However, this does not necessarily indicate that older adults who have been slender all of their lives are at increased risk of mortality.
 
-![Figure 30-3](hazzard8e_ch30_figure-30-3_p411.webp)
-
-*FIGURE 30-3. Prevalence of obesity among adults age 65 and over by sex and race/ethnicity: United States, 2007–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
-
 <a id="p412"></a>**[p. 412]**
-
-![Figure 30-4](hazzard8e_ch30_figure-30-4_p412.webp)
-
-*FIGURE 30-4. Trends in the prevalence of obesity among adults age 65 and over by sex: United States, 1999–2010. (Reproduced with permission from the National Center for Health Statistics Data Brief No. 106, September 2012, Centers for Disease Control and Prevention, U.S. Department of Health and Human Services.)*
 
 Rather, the higher mortality probably reflects recently lost weight due to disease in many older adults with a low BMI. However, low protein reserves, whether the result of weight loss or a thinner body habitus, may be the critical factor that is contributing to risk of death in older adults with a low BMI.
 
@@ -335,8 +335,6 @@ The usual decline in energy requirements with advancing age means that many olde
 ### Protein
 
 Because of the paucity of high-quality nutrition studies with adequate representation from older age groups, current recommendations for protein intake do not differentiate adults over the age of 65 from those who are younger. The latest (2005) version of the Recommended Dietary Allowance (RDA) for protein, released by the Food and Nutrition Board and the National Academy of Medicine, is 0.8 g/kg body weight/day for both men and women over age 19. However, some contend that the recommended protein intake for older adults should be 1.0 to 1.25 g/kg/day. Given the variability in estimates of protein requirements in older adults, it may not be possible to resolve this controversy until better measurement techniques become available.
-
-> Current practice (not the book): ESPEN recommends at least 1.0 g protein/kg body weight per day for older persons, individually adjusted, with about 30 kcal/kg per day as the guiding energy value — ESPEN practical guideline, geriatrics, 2022.
 
 ### Factors That Influence the Protein Requirements of Older Individuals
 
@@ -511,7 +509,7 @@ There is a growing body of evidence that nutrition plays an important role in CV
 
 Antioxidants have also been promoted as protective for CVD and cancer. The rate of cardiac death may be lower in people who consume a diet rich in the antioxidant vitamins and minerals, particularly vitamins E and C, and carotenoids. These findings are difficult to interpret as diets rich in antioxidants are also higher in fiber and lower in cholesterol and saturated fat; and people who consume large amounts of fruits and vegetables, or who take vitamin supplements, often have healthier lifestyles. Meta-analyses of randomized clinical trials for primary prevention of CVD have not confirmed a beneficial effect of any vitamin, antioxidant, or fish oil supplement. In fact, increased morbidity or mortality was found with the use of supplemental β-carotene, vitamin E, and selenium; high supplemental vitamin E may increase risk for hemorrhagic stroke and all-cause mortality. High-dose omega-3 fatty acid supplementation, including mixed EPA-DHA, carboxylic acid formulations, and icosapent ethyl (IPE) formulations, have produced mixed but generally negative results on improving CVD, bone health, falls risk, nonvertebral fractures, and infection rates, and are not yet recommended. However, possible benefit for certain subgroups continues to be investigated.
 
-> Current practice (not the book): icosapent ethyl (purified eicosapentaenoic acid) is the triglyceride-lowering agent shown to reduce cardiovascular risk in statin-treated patients — Harrison 22e, p. 2100.
+> Current practice (not the book): Exam: high-dose omega-3, including icosapent ethyl, is not yet recommended to prevent cardiovascular disease. Now: icosapent ethyl lowers cardiovascular risk in patients on a statin whose triglycerides stay high — Harrison 22e, p. 2100, 2025.
 
 There is currently no convincing evidence that any vitamin, mineral, or antioxidant supplementation prevents cancer. It is very likely that people with cancer or other serious illnesses will try alternative therapies, including megavitamin and mineral supplements, and herbal or folk remedies. Although it is generally thought that the toxicity of antioxidant vitamins and most B vitamins is low for intakes below the UL, there is increasing evidence of potential harms. Some of this evidence has come from intervention trials which have reported an increased incidence of lung cancer in high-risk patients treated with β-carotene supplements, an association between selenium supplementation and skin cancer, and an increased incidence of prostate cancer in men who took vitamin E. These risks should be discussed proactively with patients so that they can have the best information available to make their decisions and toxic side effects can be prevented. Tolerable ULs should not be exceeded.
 
@@ -575,7 +573,7 @@ be needed to perform this daily nutrient intake assessment, since accuracy often
 
 Protein-energy malnutrition (PEM) is present when insufficient energy and/or protein is available to meet metabolic demands. PEM may develop because of poor dietary protein or caloric intake, increased metabolic demands, or increased nutrient losses. Proposed clinical criteria from the Academy of Nutrition and Dietetics and the American Society for Parenteral and Enteral Nutrition to diagnose adult malnutrition are listed in Table 30-8.
 
-> Current practice (not the book): the Global Leadership Initiative on Malnutrition (GLIM, 2019) diagnoses malnutrition with at least one phenotypic criterion (non-volitional weight loss, low body mass index, reduced muscle mass) plus one etiologic criterion (reduced food intake or assimilation, or disease burden/inflammation); at age 70 or older a BMI below 22 kg/m² is moderate and below 20 kg/m² severe — Harrison 22e, p. 2616, Table 345-1.
+> Current practice (not the book): Exam: malnutrition needs at least 2 features of Table 30-8. Now: at least one of weight loss, low BMI, or low muscle mass, plus at least one cause: low intake or inflammation — GLIM, 2025; Harrison 22e, p. 2616, 2025.
 
 ### Epidemiology
 
@@ -616,8 +614,6 @@ PEM may occur as a consequence of inadequate intake alone (eg, starvation) or in
 
 Despite its clinical importance, malnutrition is often missed clinically. Effective management of frail or ill older adults mandates an evaluation of nutritional status to better allow for early recognition of PEM and consideration of appropriate interventions. Assessment of nutritional status by standard anthropometric, biochemical, and immunologic measures can be complex, as both nutrient intake and non-nutrition-related factors can affect these parameters (see preceding section on Assessment of Nutritional Status). The close monitoring of body weight, a readily obtainable measure that reflects imbalance between caloric intake and energy requirements, is a simple and reliable way to screen for malnutrition, particularly in the outpatient setting. Weight loss of 5% or more of usual body weight over 6 to 12 months is associated with increased morbidity and mortality in the outpatient setting, and so is the degree of weight loss that should prompt investigation.
 
-> Current practice (not the book): clinically important weight loss is defined as more than 5% of body weight over 6–12 months — Harrison 22e, p. 314.
-
 <a id="p425"></a>**[p. 425]**
 
 ![Table 30-9](hazzard8e_ch30_table-30-9_p425.webp)
@@ -644,6 +640,17 @@ In the hospital setting, where acute illness or injury often coexists with inade
 ### Assessment for Causes of Weight Loss
 
 Initial management of patients with PEM and/or weight loss should include a thorough evaluation to identify underlying causes, and if found, to aggressively attempt to correct potentially remediable factors. In the acute care setting the cause(s) of malnutrition are often readily evident, although depression may be a contributing factor that is frequently overlooked. In contrast, reasons for poor nutrition and weight loss among community-dwelling older persons may be multiple and not as readily discernible. Depression, gastrointestinal (GI) maladies (eg, peptic ulcer, motility, or malabsorption disorders), and cancer are the three most common causes of involuntary weight loss in older adults when a single predominant cause is present (Table 30-10). When cancer is the cause of weight loss, the diagnosis is rarely obscure. Most diagnoses are readily made after standard evaluations that include a careful history and physical examination and basic screening tests, with additional tests only as directed by signs and symptoms. If the initial basic evaluation is unrevealing, as will occur in roughly 25% of cases, it is best to enter a period of “active surveillance” rather than pursue more extensive undirected testing. A diagnostic algorithm (Figure 30-8) focusing first on verifying actual weight loss (patients may inaccurately report a history of weight loss) and then on whether caloric intake is adequate can help guide an appropriate work-up.
+
+![Figure 30-8](hazzard8e_ch30_figure-30-8_p427.webp)
+
+**In words (Figure 30-8)**
+
+1. Reported Weight Loss ≥5%, then Document/Confirm Weight Loss, then Adequate Caloric Intake? (Dietitian referral as needed to assess).
+2. Adequate Caloric Intake? (Dietitian referral as needed to assess) — if No, then Adequate access to food?; if Yes, then Malabsorption.
+3. Adequate access to food? — if No, then Social factors; Assistance needs?; Meals on wheels; Daycare; if Yes, then Oral or swallowing problems?
+4. Oral or swallowing problems? — if Yes, then Dental/denture care; Other evaluation as indicated; if No, then Anorexia.
+5. Anorexia, then Depression? (if Yes, then Counseling; Antidepressants); Drugs? (if Yes, then Review/reduce alcohol use?); Disease? (if Yes, then Treat condition; Nutritional support?); Dysgeusia? (if Yes, then Poor oral health, drugs?; Zinc deficiency?).
+6. Malabsorption — if Yes, then Treat specific cause; if No, then Altered metabolism/catabolism: Endocrinopathy? (thyroid, diabetes); Malignancy?; Infection? (endocarditis, TB); Advanced heart failure; Hypoxemic lung disease? (May also be associated with anorexia: Malignancy?; Infection? (endocarditis, TB); Advanced heart failure; Hypoxemic lung disease?).
 
 ### Management
 
@@ -678,8 +685,6 @@ Initial management of patients with PEM and/or weight loss should include a thor
 
 <a id="p427"></a>**[p. 427]**
 
-![Figure 30-8](hazzard8e_ch30_figure-30-8_p427.webp)
-
 <span id="ch30-loss" data-reader-metadata="exam"></span>*FIGURE 30-8. Weight loss evaluation algorithm.*
 
 Although nutritional support interventions may improve weight and other nutritional parameters, evidence demonstrating their ability to improve clinical outcomes is still limited, particularly when PEM is associated with serious (eg, critically ill intensive care unit [ICU] patients) or irreversible underlying disease (eg, cancer). While efforts to improve nutrition, even in patients with serious underlying disease, are often warranted, late in the course of disease appropriate palliative care may include, if not mandate, discontinuing such efforts.
@@ -706,6 +711,13 @@ Determination of the care preferences of the patient is a critical component of 
 ![Figure 30-9](hazzard8e_ch30_figure-30-9_p428.webp)
 
 *FIGURE 30-9. An algorithmic approach to nutritional support.*
+
+**In words (Figure 30-9)**
+
+1. Nutrition assessment, then Presence of, or high risk for, protein-energy malnutrition (PEM).
+2. Then Would prevention or treatment of PEM improve prognosis or quality of life? — if No, then Supportive Care; if Yes, or possibly, then Can requirements be met with oral foods and supplements?
+3. Can requirements be met with oral foods and supplements? — if Yes (or possibly), then Frequent small meals, snacks; Assess/meet diet preferences; Protein-energy supplements; Physical activity; Appetite stimulants?; Monitor, reassess; if No, decision to initiate specialized nutrition support, then Functional GI Tract?
+4. Functional GI Tract? — if Yes, then Enteral nutrition; if No, then Parenteral nutrition.
 
 <span id="ch30-supplement" data-reader-metadata="exam"></span>The role for high-protein, high-calorie oral nutritional supplements is not clear. While meaningful clinical benefits may occur in malnourished older adults, the effects are less clear in persons with dementia or other progressive illnesses, particularly in the outpatient setting. A Cochrane Library review concluded that oral nutritional supplements produce modest (2% on average) weight gain, may reduce mortality in undernourished individuals, and may reduce hospital complications, but evidence for functional benefits or reduced length of hospital stay is lacking. As the greatest mortality impact was found in hospitalized malnourished patients age 75 or older who received high-calorie supplements, it seems reasonable to recommend such supplements in older hospitalized patients with, or at high risk for, PEM. Higher-calorie “plus” variety nutritional supplements (1.5–2.0 kcal/mL) are preferred over standard (1 kcal/mL) formulas, as costs are only slightly higher. Furthermore, because they deliver higher calorie content per milliliter ingested, patients do not need to drink as much volume to improve caloric intake. Supplements should be provided between, rather than with, meals as this appears to result in less compensatory decreases in food intake at mealtime, thereby more effectively increasing total daily caloric intake. However, even if total caloric intake is only marginally improved, the provision of energy from nutritionally dense supplement sources may be beneficial due to improved protein and micronutrient intake.
 
@@ -776,8 +788,6 @@ These factors may explain why attempts to provide EN to older persons are often 
 <a id="p432"></a>**[p. 432]**
 
 Pulmonary aspiration is a relatively common complication of EN, but unless aspiration causes an overt clinical event (eg, aspiration of a large volume), it is not clear that aspiration causes untoward clinical outcomes such as higher rates of pneumonia. Nonetheless, strategies to reduce aspiration are generally advised. Patients with gastric retention, decreased gag reflex, and altered levels of consciousness are at increased risk for aspiration, and mechanically ventilated patients should not be considered protected by the presence of an endotracheal cuff. The risk of aspiration can be reduced as outlined in Table 30-12. EN-related GI issues and their management are also presented in Table 30-12. When significant diarrhea occurs, infectious causes (particularly Clostridium difficile) must first be excluded. Metabolic abnormalities related to tube feedings include high potassium and phosphorous requirements in the first few days after nutritional support is started because of extracellular to intracellular shifts that accompany nutrient utilization, particularly among very malnourished patients (“refeeding syndrome”). Fluid retention can occur in older adults with impaired renal or cardiac function. To minimize these problems, monitoring protocols should include frequent evaluation of GI tolerance, daily weights, and daily monitoring of glucose and electrolytes until stable.
-
-> Current practice (not the book): during the first three days of enteral or parenteral feeding in malnourished older persons, increase feeding gradually and monitor phosphate, magnesium, potassium and thiamine, supplementing even mild deficiency — ESPEN practical guideline, geriatrics, 2022 (R39–R40); acute thiamine-deficiency encephalopathy is a preventable complication of refeeding, even with simple glucose infusions — Harrison 22e, p. 2626.
 
 Increased problems with tube clogging often occur when more viscous higher-calorie formulas and medications (especially fiber and calcium supplements) are passed via small-bore (smaller than no. 10 French) catheters. Tube maintenance with regular water flushing every 4 to 8 hours for patients on continuous feeds, and before and after the delivery of intermittent TFs or medications (with 30 mL warm water) can reduce clogging problems. When possible, medications should be given by mouth rather than by feeding tube. If clogging occurs flush with 30 to 60 mL warm water, or a solution containing pancreatic enzymes. Cola or cranberry juice flushes have not been shown to be any more effective than water for resolving occlusions, and when used their dried residuals can narrow the lumen of the tube and contribute to clogging. Another common mechanical problem is the replacement of a gastrostomy or jejunostomy tube that has fallen out. Feeding tube fistula tracts are generally not well established for at least 1 to 2 weeks after placement (and often substantially longer given malnutrition’s adverse effect on wound healing). Tubes that come out early (in the first 2–3 weeks after placement) require replacement by the original specialist. If the fistula tract is well established, patients or care providers should be able to gently replace tubes that have fallen out. Delay in doing so for more than 6 to 12 hours risks spontaneous closure of the tract. However, feeding should not be resumed until proper tube placement is radiologically confirmed.
 

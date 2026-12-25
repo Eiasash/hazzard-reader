@@ -182,6 +182,12 @@ Compare sensation across the painful dermatome while ruling out urgent visceral 
 
 The **unilateral dermatomal eruption** starts as red maculopapules and forms vesicles within 24 hours. Lesions crust by 7 to 10 days and heal in 2 to 4 weeks. Thoracic 1 to lumbar 2 (T1 to L2) and ophthalmic trigeminal (V1) dermatomes predominate. Older adults may show only small or nonvesicular patches.
 
+Figure 107-3 (p. 1726): photograph of a zoster rash with vesicles and crusting in one band of skin.
+
+![Figure 107-3: Herpes zoster rash with lesions at different stages (p. 1726)](hazzard8e_ch107_figure-107-3_p1726.webp)
+
+*[sic — "populates" for papules]*
+
 Rash duration differs by immune status. In immunocompetent hosts, new lesions appear for **1 to 4 days** and occasionally up to 7 days. In immunocompromised hosts, new lesions keep forming for more than 1 week and scabbing may not finish until about 3 weeks (Harrison 22e).
 
 **Acute neuritis** causes burning, stabbing, tingling, or aching dermatomal pain, especially with trigeminal involvement. Pain can begin before, with, or after the rash, though some older patients remain pain-free. Severe acute pain disrupts sleep, leisure, and activities of daily living (ADLs). It also impairs instrumental activities of daily living (IADLs).
@@ -194,12 +200,6 @@ Both symptoms severely impair sleep, bathing, and dressing. Ask specifically whe
 - Anorexia and weight loss
 - Fatigue
 - Depression and social isolation
-
-Figure 107-3 (p. 1726): photograph of a zoster rash with vesicles and crusting in one band of skin.
-
-![Figure 107-3: Herpes zoster rash with lesions at different stages (p. 1726)](hazzard8e_ch107_figure-107-3_p1726.webp)
-
-*[sic — "populates" for papules]*
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1726">Hazzard p. 1726</a>; Harrison 22e, p. 1506</p>
 

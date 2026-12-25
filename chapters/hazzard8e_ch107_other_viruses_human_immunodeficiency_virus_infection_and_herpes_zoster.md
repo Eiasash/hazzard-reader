@@ -100,8 +100,6 @@ Mind incorporates cognitive impairment, mood disorders, the impact of substance 
 
 PWH experience a greater burden of multimorbidity at a given age than other populations, particularly in regard to clusters of cardiovascular and metabolic diseases, including diabetes, hypertension, hyperlipidemia, and nonalcoholic fatty liver disease. These disease clusters may be linked to toxicities of older ART, weight gain associated with newer therapy, and chronic inflammation. Kidney disease and loss of bone density are particularly common with some ART regimens and may occur as a consequence of coinfection with hepatitis B or C. The risk of some cancers is heightened due to coinfection with oncogenic viruses (human papilloma virus and anal cancer), exposure to carcinogens (lung cancer and smoking), or immunosuppression (some lymphomas). When referring to specialists, it is important to recognize that many older PWH continue to experience stigma related to HIV, gender, sexual preference, and age, and may be resistant to evaluation in a new clinic with a new provider.
 
-> Current practice (not the book): in REPRIEVE, pitavastatin 4 mg daily lowered major adverse cardiovascular events in people with HIV aged 40 to 75 on stable ART with low-to-moderate cardiovascular risk (hazard ratio 0.65); the 2025 ESC/EAS Dyslipidaemias Focused Update (PMID 40878289) gives a Class I recommendation for primary-prevention statin therapy in all people with HIV aged ≥40 years irrespective of estimated cardiovascular risk and LDL-C levels, choosing the statin by antiretroviral interactions (while EACS guidelines version 13.0 grade the statin by SCORE2 risk: high intensity at 10% or above, moderate or high intensity at 5 to <10%, and moderate intensity to consider below 5% from age 40, whereas US guidance in Harrison 22e, p. 1602 recommends moderate-intensity statin for ages 40–75 excluding <5% 10-year risk). — REPRIEVE trial, N Engl J Med, 2023; ESC/EAS 2025; EACS version 13.0, 2025.
-
 With the initiation of ART, multiple medications or polypharmacy becomes the “norm” among PWH, often at least a decade before those without HIV experience polypharmacy. In addition to the burden of daily medications and pill fatigue, many antiretroviral agents are associated with significant drug–drug interactions. The protease inhibitors are particularly problematic, increasing levels of some concomitant medications (such atorvastatin) by over 800%. With the introduction of newer ART, treatment guidelines have emphasized a shift away from certain medication classes, particularly among older PWH, to avoid these often dangerous drug interactions. Interactions with food, vitamins, and both prescription and nonprescription medications can still occur with almost any of the HIV medications and careful attention to possible drug interactions should be considered with any new
 
 <a id="p1723"></a>**[p. 1723]**
@@ -112,8 +110,6 @@ Mobility tends to decline at a faster rate among PWH compared to uninfected cont
 
 Ultimately, care should address what Matters Most to the patient. Recommendations should be informed by prognosis and the added risk/benefit ratio. Greater comorbid burden, frailty, and cognitive impairment among a relatively younger PWH may limit the added benefit of a screening procedure or intervention; other older adults with HIV may have robust health with few comorbidities. For example, patients need to live at least 5 to 7 years after screening for the benefit of the screening (decreased mortality) from colon cancer to outweigh the risk of perforation and the pain and discomfort of the procedure. Conversely, more aggressive screening for anal cancer may be indicated, particularly among those with good health, because of the increased incidence of this condition among those with HIV infection. Thus, “age appropriate” primary care guidelines for those without HIV may differ among PWH—careful consideration for the individual’s prognosis, preferences for care, and personal risk of these conditions should be incorporated in the conversation. What matters most in the care of an older PWH may be impacted considerably by loss, trauma, and stigma. Importantly, these conversations and designated decision makers should be carefully documented. Less than half of patients in most HIV clinics have completed any form of advanced care planning. Many PWH in the United States have estranged relationships with family and have same sex partners or close friends that they would prefer to designate as a medical power of attorney. As the recognition of these decision makers can differ by state, addressing advanced directives and designating medical power of attorney among older PWH is even more important to ensure the right person can help to make the right choices at the end of life.
 
-> Current practice (not the book): in ANCHOR, treating biopsy-proven anal high-grade squamous intraepithelial lesions in people with HIV aged 35 or older lowered progression to anal cancer by 57% compared with active monitoring. — ANCHOR trial, N Engl J Med, 2022.
-
 Lastly, modifiable risk factors should be a key component of the care of PWH throughout the lifespan. Some older PWH may continue to engage high-risk sexual behaviors and have frequent exposures to sexually transmitted infections (STIs); safer sex and decreasing long-acting consequences of STIs, including syphilis, hepatitis B, and hepatitis C. Food insecurity is up to six times more common in older adults with HIV, and loneliness occurs in nearly 60% of older adults with HIV: ensuring access to nutritious food and connecting with social resources may improve multiple domains of health. As previously mentioned, consistent ART adherence and adequate levels of physical activity remain key components of care for all PWH.
 
 In summary, people aged 50 or older now account for a majority of PWH as a consequence of improved lifespan of those with HIV and increased acquisition of HIV at older ages. Older adults should be screened for HIV at least once, and more often if sexual risk is unknown or the patient has nonspecific symptoms. As a consequence of biobehavioral factors, HIV or ART-associated factors, structural inequalities, and the impact of aging-related factors, PWH experience a greater burden of comorbidities and develop geriatric syndromes, often at a much earlier age than their HIV-uninfected peers. A 6 M’s approach to the older PWH may guide providers in prioritizing care components (Figure 107-1). Importantly, the study of HIV infection among aging individuals may provide a template for improving the management of complex chronic disease more generally, especially among special populations of aging individuals—people of color, sexual minorities, and those with limited socioeconomic resources.
@@ -123,6 +119,16 @@ In summary, people aged 50 or older now account for a majority of PWH as a conse
 ![Figure 107-1](hazzard8e_ch107_figure-107-1_p1724.webp)
 
 *FIGURE 107-1. Underlying factors influencing development of comorbidities and geriatric syndromes and considerations to the approach of care of the older adult with HIV. Numerous factors contribute to the development of comorbidities and geriatric syndromes among older adults with HIV (blue boxes) including the pillars of aging, behavioral factors, HIV, or antiretroviral therapy (ART) associated, and structural inequalities that may be more common among people with HIV (PWH). Many comorbidities (green box) and geriatric syndromes (orange box) appear to occur earlier or more common among PWH. These contributing factors, comorbidities, and geriatric syndromes may be best approached through a 6 M’s approach to care, as summarized in the purple box. HCV, hepatitis C virus.*
+
+**In words (Figure 107-1)**
+
+1. **Biobehavioral factors among PWH**: Physical inactivity; Poor nutrition; Obesity; Smoking or other substance use; Risky sexual behaviors; HCV exposure/coinfections.
+2. **HIV- or ART-associated factors**: Inflammation; Immunosenescence; Epigenetic alterations; Mitochondrial toxicity; Microbial translocation; Adipose tissue dysfunction.
+3. **Pillars of aging without HIV**: Immunosenescence & stem-cell exhaustion; Telomere shortening; Epigenetic alterations; Dysregulated nutrient sensing; Mitochondrial dysfunction; Loss of proteostasis; Altered intercellular communication.
+4. **Structural inequalities among PWH**: Race/ethnicity; Gender; Education/housing; Employment/access to insurance; Stigma; Stress/trauma.
+5. **Comorbidities in older PWH**: Cardiometabolic; Cancer; Osteoporosis; Renal and liver disease; Mood disorders.
+6. **Geriatric syndromes**: Polypharmacy; Neurocognitive impairment; Frailty; Sarcopenia; Falls.
+7. **6 M's approach to prioritizing care of older PWH**: Mind (cognition, mood); Multimorbidity (disease clusters); Medications (polypharmacy or inappropriate therapy for older adults); Mobility (gait speed, strength, balance, falls); Matters most (goals of care, advanced directives); Modifiable (physical activity, nutrition, access to services).
 
 ## HERPES ZOSTER
 
@@ -269,27 +275,23 @@ The efficacy of RZV was demonstrated in over 30,000 immunocompetent community-dw
 
 > **[sic]** The vaccine-efficacy chart is Figure 107-4 on p1729. Figure 107-3 on p1726 illustrates the rash.
 
-VE in the first year after vaccination was 98% (95% CI = 90.9–99.8). It was 85% (95% CI = 69.0–93.4) or higher for the remaining 3 years of the study in persons aged 70 or older.
+![Figure 107-4](hazzard8e_ch107_figure-107-4_p1729.webp)
 
-> Current practice (not the book): in the ZOE-LTFU follow-up (about 5.6 to 11.4 years after vaccination, historical placebo control), vaccine efficacy against zoster was 79.8% in people vaccinated at 50 or older and 73.2% at 70 or older; cumulative efficacy to year 11 was 87.7%. — ZOE-LTFU final analysis, EClinicalMedicine, 2025.
+*FIGURE 107-4. Recombinant zoster vaccine efficacy (VE) against herpes zoster from Zoster Efficacy 50 (ZOE-50) and Zoster Efficacy 70 (ZOE-70) pooled analyses. (Data from the US Food and Drug Administration. https://www.fda.gov/downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.)*
+
+> **[sic]** Figure 107-4 prints “97.2%” above ages 50–59 and “96.6%” above ages 60–69; in the cited FDA ZOE-50 table, efficacy was 97.2% overall, 96.6% for ages 50–59, and 97.4% for ages 60–69 (matching the slightly higher 95% CI printed in the text on p1728 for ages 60–69 [90.1–99.7] than for ages 50–59 [89.6–99.3]).
+
+VE in the first year after vaccination was 98% (95% CI = 90.9–99.8). It was 85% (95% CI = 69.0–93.4) or higher for the remaining 3 years of the study in persons aged 70 or older.
 
 #### Safety and Reactogenicity
 
 The only contraindication to RZV is a history of a severe allergic reaction to any component of the vaccine or after a previous dose of RZV. Serious adverse events, potential immune mediated diseases, and deaths were reported at similar rates in vaccine and placebo groups in the clinical trials.
-
-> Current practice (not the book): the Shingrix label now carries a warning (not a contraindication) for Guillain-Barré syndrome, after postmarketing observational studies found an increased risk in the 42 days after vaccination. — Shingrix prescribing information, 2026.
 
 Using pooled data from the ZOE-50 and ZOE-70 trial from all participants, the most common solicited adverse reactions after RZV administration were injection site pain (78%), myalgia (45%), fatigue (45%), headache (38%), shivering (27%), fever (21%), and gastrointestinal symptoms (17%). Table 107-2 shows the frequency of adverse reactions by age group. The frequency of adverse reactions decreased with increasing age. Grade 3 reactions are defined as those that prevented normal activity. Table 107-2 shows the frequency of grade 3 reactions by age group, which also decreased with increasing age. About 16% of participants 50 years and older experienced any grade 3 reaction.
 
 To better characterize the impact of reactogenicity on functional status and quality of life in older adults, a separate study of 401 adults age 50 and older who received RZV
 
 <a id="p1729"></a>**[p. 1729]**
-
-![Figure 107-4](hazzard8e_ch107_figure-107-4_p1729.webp)
-
-*FIGURE 107-4. Recombinant zoster vaccine efficacy (VE) against herpes zoster from Zoster Efficacy 50 (ZOE-50) and Zoster Efficacy 70 (ZOE-70) pooled analyses. (Data from the US Food and Drug Administration. https://www.fda.gov/downloads/BiologicsBloodVaccines/Vaccines/ApprovedProducts/UCM581605.pdf.)*
-
-> **[sic]** Figure 107-4 prints “97.2%” above ages 50–59 and “96.6%” above ages 60–69; in the cited FDA ZOE-50 table, efficacy was 97.2% overall, 96.6% for ages 50–59, and 97.4% for ages 60–69 (matching the slightly higher 95% CI printed in the text on p1728 for ages 60–69 [90.1–99.7] than for ages 50–59 [89.6–99.3]).
 
 found that overall the physical functioning and quality of life of older adult were not affected by the first or second dose of RZV over 7 days postvaccination. However, participants who experienced a grade 3 reaction after either dose had a transient clinically important decrease in physical functioning and quality of life, affecting activities such as walking distances, carrying groceries, climbing stairs, lifting items, and moderate to vigorous activities. The impact was noted on days 1 to 2 post vaccination and resolved by day 3.
 
@@ -328,8 +330,6 @@ RZV VE, immunogenicity, reactogenicity, and safety. In secondary analyses of ZOE
 
 The Advisory Committee on Immunization Practices (ACIP) at the CDC recommends RZV for the prevention of herpes zoster and related complications in immunocompetent adults aged 50 or older including individuals who previously received zoster vaccine live (ZVL; Zostavax©). RZV is included in the routine adult immunization schedule for older adults.
 
-> Current practice (not the book): Israel’s Ministry of Health recommends recombinant zoster vaccine (Shingrix) from age 50 and for adults aged 18 or older with specified risk conditions, including immunosuppression. Age-based health-basket coverage starts at 65. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3">MoH</a>)</span>
-
 The lyophilized VZV gE antigen is reconstituted with the liquid adjuvant to comprise the vaccine and administered as a 0.5 mL intramuscular (IM) injection. RZV is administered in a 2-dose series. Screening for a prior history of varicella or herpes zoster before administration of the first dose is not necessary. After the first dose, the second dose should be administered 2 to 6 months later. If the patient does not return within that time window, then the second dose should be administered at the next available opportunity. It is not necessary to restart the series. RZV may be coadministered with influenza, pneumococcal, and Tdap vaccines.
 
 <a id="p1730"></a>**[p. 1730]**
@@ -338,7 +338,7 @@ It is essential to counsel the patient about potential injection site and system
 
 The ACIP provides no recommendation, either for or against, the use of RZV in immunocompromised populations. The FDA label does not list immunocompromised as a contraindication or precaution so administering RZV to immunocompromised individuals is not off-label prescribing to persons 50 years and older; it is off-label for persons younger than 50 years. Currently, best practice is to allow for RZV use in immunocompromised persons on a case-by-case basis if potential benefit is judged to outweigh the risk, using shared decision. Current information from randomized controlled trials indicate that RZV was immunogenic and had no safety concerns in small numbers (100–1000) of different immunocompromised populations including hematopoietic stem cell transplant (HSCT), kidney transplant, hematologic malignancies, solid cancers on chemotherapy, HIV, and immune-mediated disease. RZV VE was demonstrated prospectively in HSCT (VE = 68%) and in post-hoc analyses in hematologic malignancies (VE = 87%) and immune-mediated diseases (VE = 91%).
 
-> Current practice (not the book): Israel’s Ministry of Health recommends two doses of Shingrix, two to six months apart. When immunosuppression is imminent and a shorter course is needed, the second dose can be given from four weeks after the first. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=2">MoH</a>)</span>
+> Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— [Ministry of Health, April 2026](https://www.gov.il/BlobFolder/policy/herpeszoster/he/files_publications_units_epidemiology_vaccine_guidelines_290_HerpesZoster.pdf#page=3)</span>
 
 ## FURTHER READING
 

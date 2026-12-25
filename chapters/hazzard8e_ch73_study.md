@@ -58,9 +58,7 @@ With aging, human SERCA content declines and SR calcium reuptake slows. Spontane
 
 Healthy aging causes **diffuse delicate interstitial fibrosis**, distinct from focal post-myocardial infarction (MI) scars. Interstitial collagen roughly doubles on magnetic resonance imaging (MRI). A shifted matrix metalloproteinase (MMP) balance may favor matrix accumulation; thicker, cross-linked collagen stiffens the myocardium and may partly underlie the diastolic changes, while atrial fibrosis might lower the threshold for atrial arrhythmias. Fibrosis does not appear to require ischemia or hypertension (both accelerate it), though cardiac MRI extracellular volume (ECV) studies remain mixed.
 
-Amyloid deposits appear in over 90% of hearts past age 90. They are rare before age 60 and favor the left atrial (LA) endocardium. Heavy infiltration causes progressive heart failure (HF), termed systemic senile amyloidosis (SSA). This infiltration represents pathology rather than normal aging.
-
-> Current practice (not the book): Systemic senile amyloidosis is now wild-type transthyretin amyloid cardiomyopathy. Bone scintigraphy diagnoses it only after free light chains and immunofixation exclude light-chain amyloidosis. Tafamidis, acoramidis, and vutrisiran reduce cardiovascular deaths and hospitalizations — Harrison 22e ch. 270, 2025; FDA labels for tafamidis (2026), acoramidis (2026) and vutrisiran (2025).
+Amyloid deposits appear in over 90% of hearts past age 90. They are rare before age 60 and favor the left atrial (LA) endocardium. Heavy infiltration causes progressive heart failure (HF), termed systemic senile amyloidosis (SSA), today wild-type transthyretin amyloid cardiomyopathy. This infiltration represents pathology rather than normal aging. When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a positive bone scan make the diagnosis<span class="study-source-link"> (Harrison 22e, p. 2023, 2025)</span>. Tafamidis or acoramidis slows the disease, and vutrisiran is another option<span class="study-source-link"> (Harrison 22e, p. 2027, 2025; ESC, 2026)</span>.
 
 ### Epicardial fat and neurohormones
 
@@ -112,8 +110,6 @@ Normal aging regurgitation is always trivial or mild, central, and paired with a
 - **Simulates disease:** aortic sclerosis has no significant obstruction (jet &lt;2.5 m/s, peak gradient &lt;25 mm Hg; Harrison [p. 2038]), yet its excess cardiovascular mortality questions calling it normal.
 - **Disease:** calcific aortic stenosis, isolated severe aortic regurgitation and gross MAC are not explained by aging.
 
-> Current practice (not the book): A peak aortic jet of **2.5 m/s or less** over thickened leaflets is sclerosis; mild stenosis starts at 2.6 m/s. — European Association of Cardiovascular Imaging aortic stenosis recommendations (Baumgartner et al.), 2017.
-
 ![Figure 73-2: Normal indexed valve circumferences widen across adulthood, steepest in the aortic and pulmonary valves (p. 1120)](hazzard8e_ch73_figure-73-2_p1120.webp)
 
 ### Atrial septum, pericardium, and coronaries
@@ -151,8 +147,6 @@ Sympathomimetic HR surges shrink from 25 beats/min in young men to ≤10 beats/m
 Aging lowers early transmitral filling (E) and boosts atrial contraction filling (A), lengthening isovolumic relaxation time (IVRT). Clinically, an audible fourth heart sound (S4) can be normal past age 75. Report this pattern as **delayed relaxation**. Pseudonormalized or restrictive filling is more specific for disease in older adults; pseudonormalization marks the tip into heart failure.
 
 Mitral annular tissue Doppler velocity (`e'`) is relatively load-independent and declines with age. Lifelong aerobic fitness improves LV compliance. Intense training for up to 2 years improved invasive stiffness in middle-aged adults, though not in older adults. Five years of caloric restriction improves diastole, and intentional weight loss cuts filling pressure by ~20%.
-
-> Current practice (not the book): The American Society of Echocardiography (ASE) 2025 update adds left atrial strain to the echocardiographic estimate of left atrial pressure and covers the diagnosis of heart failure with preserved ejection fraction — ASE (Nagueh et al.), 2025.
 
 ### Systolic and right ventricular aging
 
@@ -300,9 +294,7 @@ The young proximal aorta stores **half** of LV stroke volume. Losing this cushio
 - Frailty (Fried and Rockwood criteria)
 - Sarcopenia and slow gait
 
-Intensive aerobic training lowers PWV, which correlates inversely with `VO₂max`. Classic antihypertensives show no direct PWV effect. RAAS blockers attenuate collagen deposition and inflammation, though normotensive older-adult trials are lacking. The cross-link breaker alagebrium lowered PWV and AIx in older primates and people.
-
-> Current practice (not the book): In the 36-week BENEFICIAL trial (102 patients with heart failure, LVEF ≤45%), alagebrium did not improve peak oxygen uptake or diastolic or systolic function — BENEFICIAL (Hartog et al.), 2011.
+Intensive aerobic training lowers PWV, which correlates inversely with `VO₂max`. Classic antihypertensives show no direct PWV effect. RAAS blockers attenuate collagen deposition and inflammation, though normotensive older-adult trials are lacking. The cross-link breaker alagebrium lowered PWV and AIx in older primates and people, but in heart failure it improved neither exercise capacity nor cardiac function<span class="study-source-link"> (European Journal of Heart Failure, 2011)</span>.
 
 ### Distinguishing normal aging from disease
 

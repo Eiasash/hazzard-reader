@@ -90,6 +90,14 @@ Electrocardiogram (ECG) findings include sinus bradycardia (<60 bpm), sinus arre
 
 ![Figure 77-1B: Telemetry tracing showing a 4.2-second sinus arrest in paroxysmal AF/flutter and SND (p. 1196)](hazzard8e_ch77_figure77-1b.webp)
 
+Figure 77-1C (p. 1196): how type I sinoatrial exit block looks on an electrocardiogram, with P-P intervals that shorten before the missing P wave.
+
+![Figure 77-1C: Sinoatrial exit block type I, P-P interval shortening before the absent P wave (p. 1196)](hazzard8e_ch77_figure77-1c.webp)
+
+Figure 77-1D (p. 1196): how type II sinoatrial exit block looks on an electrocardiogram, with a pause exactly twice the previous P-P interval.
+
+![Figure 77-1D: Sinoatrial exit block type II, pause exactly twice the previous P-P interval (p. 1196)](hazzard8e_ch77_figure77-1d.webp)
+
 Always exclude reversible triggers before pacing. Pace symptomatic irreversible SND, or bradycardia from an essential drug, to improve **symptoms and quality of life**. Pacing relieves symptoms rather than extending survival, and mode selection depends on AV conduction and frailty:
 
 - Single-chamber atrial pacing (AAI): choose when AV conduction is intact
@@ -119,6 +127,18 @@ Atrioventricular block (AVB) usually reflects degenerative fibrosis of the AV no
 - **Pre-pacing check:** always exclude transient/reversible causes (drugs, ischemia, electrolytes) before implanting a permanent pacemaker.
 
 > Current practice (not the book): Exam: pace acquired Mobitz type II, high-grade or third-degree AV block when it is symptomatic; now: pace it regardless of symptoms unless it is reversible or physiologic. <span class="study-source-link">— Harrison 22e, p. 1930, 2025</span>
+
+Figure 77-4B (p. 1198): Mobitz type I (Wenckebach) block on an electrocardiogram, with the PR interval lengthening before the dropped beat.
+
+![Figure 77-4B: Mobitz type I atrioventricular block, Wenckebach phenomenon (p. 1198)](hazzard8e_ch77_figure77-4b.webp)
+
+Figure 77-4C (p. 1198): Mobitz type II block on an electrocardiogram, with a constant PR interval before and after the dropped beat.
+
+![Figure 77-4C: Mobitz type II atrioventricular block with constant PR interval (p. 1198)](hazzard8e_ch77_figure77-4c.webp)
+
+Figure 77-4D (p. 1198): complete atrioventricular block on an electrocardiogram, with P waves and QRS complexes each regular but unrelated.
+
+![Figure 77-4D: Complete atrioventricular block with dissociated P waves and QRS complexes (p. 1198)](hazzard8e_ch77_figure77-4d.webp)
 
 ### Pacing burden and cardiac resynchronization
 
@@ -171,26 +191,6 @@ Predictors of post-TAVR pacing include:
 Discuss device preferences before implantation and encourage early advance directives. A patient or surrogate may request PPM deactivation through shared decision-making. Warn families that pacemaker-dependent patients can die immediately, while others need symptom care.
 
 Deactivation needs a written request plus a do-not-resuscitate (DNR) order; the Heart Rhythm Society 2010 consensus sets out the principles. See the Israeli context below for local guidance separating shock deactivation from stopping continuous pacing.
-
-Figure 77-1C (p. 1196): how type I sinoatrial exit block looks on an electrocardiogram, with P-P intervals that shorten before the missing P wave.
-
-![Figure 77-1C: Sinoatrial exit block type I, P-P interval shortening before the absent P wave (p. 1196)](hazzard8e_ch77_figure77-1c.webp)
-
-Figure 77-1D (p. 1196): how type II sinoatrial exit block looks on an electrocardiogram, with a pause exactly twice the previous P-P interval.
-
-![Figure 77-1D: Sinoatrial exit block type II, pause exactly twice the previous P-P interval (p. 1196)](hazzard8e_ch77_figure77-1d.webp)
-
-Figure 77-4B (p. 1198): Mobitz type I (Wenckebach) block on an electrocardiogram, with the PR interval lengthening before the dropped beat.
-
-![Figure 77-4B: Mobitz type I atrioventricular block, Wenckebach phenomenon (p. 1198)](hazzard8e_ch77_figure77-4b.webp)
-
-Figure 77-4C (p. 1198): Mobitz type II block on an electrocardiogram, with a constant PR interval before and after the dropped beat.
-
-![Figure 77-4C: Mobitz type II atrioventricular block with constant PR interval (p. 1198)](hazzard8e_ch77_figure77-4c.webp)
-
-Figure 77-4D (p. 1198): complete atrioventricular block on an electrocardiogram, with P waves and QRS complexes each regular but unrelated.
-
-![Figure 77-4D: Complete atrioventricular block with dissociated P waves and QRS complexes (p. 1198)](hazzard8e_ch77_figure77-4d.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=77#p1193">Hazzard p. 1193–1200</a> · <a href="?chapter=77#book-table-77-3">Table 77-3</a> · <a href="?chapter=77#book-table-77-4">Table 77-4</a> · <a href="?chapter=77#book-table-77-5">Table 77-5</a> · <a href="?chapter=77#book-figure-77-1a">Figs. 77-1A</a>, <a href="?chapter=77#book-figure-77-1b">77-1B</a>, <a href="?chapter=77#book-figure-77-1c">77-1C</a>, <a href="?chapter=77#book-figure-77-1d">77-1D</a>, <a href="?chapter=77#book-figure-77-2a">77-2A</a>, <a href="?chapter=77#book-figure-77-3a">77-3A</a>, <a href="?chapter=77#book-figure-77-4a">77-4A</a>, <a href="?chapter=77#book-figure-77-4b">77-4B</a>, <a href="?chapter=77#book-figure-77-4c">77-4C</a>, <a href="?chapter=77#book-figure-77-4d">77-4D</a>, <a href="?chapter=77#book-figure-77-4e">77-4E</a>, <a href="?chapter=77#book-figure-77-4f">77-4F</a>, <a href="?chapter=77#book-figure-77-5a">77-5A</a> · Harrison 22e, p. 1930 · <a href="https://doi.org/10.1093/eurheartj/ehab364">European Society of Cardiology (ESC) cardiac pacing guideline</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-80487577b314a49f9eb9ccb2">Asked 1x · 2023</a></p>

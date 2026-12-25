@@ -121,11 +121,11 @@ Extrinsic factors contribute to an estimated **35% to 45%** of injurious falls, 
 
 Ask community-dwelling adults about falls in the **past 12 months**. Also check their balance and mobility. Those with a fall and abnormal mobility need comprehensive assessment. Evaluate vision, strength, coordination, balance, and gait.
 
-> Current practice (not the book): World Falls Guidelines (2022) flag 2+ falls, injury, frailty, 1-hour floor lie, syncope, or inpatient/care-home status. High risk needs multifactorial assessment; one non-severe fall with balance deficit needs exercise.
+> Current practice (not the book): Exam: full assessment for those whose past-year falls, balance and mobility show risk. Now: full assessment after 2 or more falls, an injury, frailty, an hour on the floor or fainting; one mild fall with poor balance needs exercise. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
-Guidelines recommend the **Timed Up and Go (TUG)** test. Time rising, walking 3 m, turning, returning, and sitting while noting gait quality. Mobility screens differ from disability scales (Barthel index, Functional Independence Measure) and frailty scores (Fried phenotype). Still, a 25-study systematic review found limited community predictive value and no recommended TUG cut-point.
+Guidelines recommend the **Timed Up and Go (TUG)** test. Time rising, walking 3 m, turning, returning, and sitting while noting gait quality. Mobility screens differ from disability scales (Barthel index, Functional Independence Measure) and frailty scores (Fried phenotype); still, a 25-study systematic review found limited community predictive value and no recommended TUG cut-point.
 
-> Current practice (not the book): World Falls Guidelines (2022) stratify fall risk by gait speed below 0.8 m/s (preferred). Timed Up and Go over 15 seconds is an alternative.
+> Current practice (not the book): Exam: no cut-point for the Timed Up and Go. Now: gait speed below 0.8 m/s marks a raised fall risk. The alternative is a Timed Up and Go of more than 15 seconds. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
 Simple tests measure stepping, chair rises, gait, and standing balance. The table compares four validated community screens alongside the bedside Romberg test.
 
@@ -153,7 +153,7 @@ An Alternate Step Test of **17 seconds** signals balance impairment and future f
 
 National Institute for Health and Care Excellence (NICE) inpatient guidelines apply broadly. They assume fall risk for all inpatients aged **65 years and older**. Patients aged 50 to 64 with underlying risks such as recent stroke also qualify. Validated hospital tools target postural instability, cognition, vision, continence, and medications.
 
-> Current practice (not the book): Updated NICE guidance (NG249, 2025) skips prediction tools. Assess and manage all hospital or care-home adults aged 65+ (or 50 to 64 with risk factors).
+> Current practice (not the book): Exam: use tools with good predictive accuracy, and CaHFRiS to estimate a care-home resident's risk. Now: no prediction tools; fully assess every inpatient and resident aged 65 or over, or 50 to 64 with a risk factor. <span class="study-source-link">— NICE NG249, 2025</span>
 
 Most care-home residents carry high fall risk, so regular assessment of all residents is practical. The **Care Home Falls Risk Screen (CaHFRiS)** scores six bedside items:
 - Mini-Mental State Examination (MMSE) below 17
@@ -181,13 +181,11 @@ Build individualized fall-prevention plan addressing vision, strength, coordinat
 
 ### Exercise programs across settings
 
-Exercise is the cornerstone of community fall prevention, reducing falls by **23%** overall. Programs work best when they strongly challenge balance and provide three or more hours per week of training. Benefits hold in adults aged 75 and older, whether delivered in groups or at home.
+Exercise is the cornerstone of community fall prevention, reducing falls by **23%** overall. Programs work best when they strongly challenge balance and provide three or more hours per week of training; plan three or more sessions a week, made harder step by step, for at least 12 weeks<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Benefits hold in adults aged 75 and older, whether delivered in groups or at home.
 
 Effective models include tailored home balance programs, daily-routine lifestyle training, combined home-group classes, and tai chi. Training focused on **rapid stepping** cuts falls even further. Cognitive-motor exergames (balance boards, stepping mats, virtual reality) improve risk factors while fall trials continue. Choose exercises targeting turning, weight shifting, and sit-to-stand transfers.
 
 ![Figure 43-2: Step mat training using a choice stepping reaction time task (p. 639)](hazzard8e_ch43_figure43-2.webp)
-
-> Current practice (not the book): World Falls Guidelines (2022) prescribe individualized, progressive balance and functional exercise 3+ times weekly (12+ weeks). Add tai chi or resistance training, and supervise exercise in long-term care.
 
 Match exercise supervision to frailty and setting. Single-intervention exercise helps patients with Parkinson disease or cognitive impairment, but not long-term stroke survivors.
 
@@ -209,19 +207,13 @@ For older adults with **severe uncorrectable visual impairment**, vision correct
 
 ### Medication management and vitamin D
 
-Structured medication review uncovers reversible fall risks. However, withdrawing centrally acting drugs alone did **not** cut falls over 6 to 12 months. Preventing initiation therefore matters most. Avoid starting benzodiazepines, z-drugs, or other psychotropics for insomnia unless dependence exists; favor nonpharmacological sleep therapy.
+Structured medication review, for example with the STOPPFall list of drugs that raise fall risk, uncovers reversible fall risks<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. However, withdrawing centrally acting drugs alone did **not** cut falls over 6 to 12 months. Preventing initiation therefore matters most. Avoid starting benzodiazepines, z-drugs, or other psychotropics for insomnia unless dependence exists; favor nonpharmacological sleep therapy.
 
-> Current practice (not the book): World Falls Guidelines (2022) require structured medication review in every multifactorial intervention. Deprescribe using the Screening Tool of Older Persons Prescriptions in older adults with high fall risk (STOPPFall).
-
-Vitamin D supplementation does **not** improve function or prevent falls in community-dwelling older adults. This holds true even when patients are vitamin D deficient. However, vitamin D may reduce falls in residential care residents, who commonly have deficiency.
-
-> Current practice (not the book): World Falls Guidelines (2022) reserve vitamin D for deficiency risk, not universal fall prevention. NICE (NG249, 2025) finds insufficient evidence for vitamin D to prevent falls.
+Vitamin D supplementation does **not** improve function or prevent falls in community-dwelling older adults. This holds true even when patients are vitamin D deficient. However, vitamin D may reduce falls in residential care residents, who commonly have deficiency. Still give it to anyone at risk of deficiency, but for bone and muscle health, not to prevent falls<span class="study-source-link"> (World Falls Guidelines, 2022; NICE NG249, 2025)</span>.
 
 ### Home safety, footwear, psychological, and cardiovascular interventions
 
-Intensive **occupational therapy (OT) home safety** can reduce falls by 21% overall. In high-risk adults such as night-time rug trippers, reductions reach 39%. Therapists observe home mobility, remove loose rugs and low furniture with the patient, and provide follow-up. Safe behavioral habits also cut outdoor falls and fall injuries.
-
-> Current practice (not the book): A 2023 Cochrane review found home hazard reduction probably cuts fall rates by 26% overall. High-risk groups see a 38% drop, with no benefit in unselected adults.
+Intensive **occupational therapy (OT) home safety** can reduce falls by 21% overall. In high-risk adults such as night-time rug trippers, reductions reach 39%. Therapists observe home mobility, remove loose rugs and low furniture with the patient, and provide follow-up. Safe behavioral habits also cut outdoor falls and fall injuries. Offer the program to people at higher risk of falling; it did not lower falls in people not selected for risk<span class="study-source-link"> (Cochrane review, 2023)</span>.
 
 Multifaceted podiatry combines orthoses, safe shoes, foot exercises, and routine foot care. This program can reduce community falls by **23%**, though care-home benefits faded by 6 months. Most stand-alone cognitive-behavioral therapy (CBT) programs for fear of falling have not prevented falls; CBT treats anxiety, depression, and insomnia well but is untested for fall prevention in those conditions. Adding CBT principles to exercise or multifactorial programs may offer extra benefit.
 
@@ -229,12 +221,10 @@ Patients with recurrent unexplained falls and intact gait need cardiovascular sp
 
 ### Multifactorial programs, implementation, and geriatric rehabilitation
 
-Tailored **multifactorial interventions** combining medication review, exercise, home safety, and education cut community falls by 23%. In care homes, single strategies often fail, whereas multidisciplinary programs with staff education succeed. Effective hospital programs combine:
+Tailored **multifactorial interventions** combining medication review, exercise, home safety, and education cut community falls by 23%, but they may not lower the number of people who fall and showed no added benefit over falls education alone<span class="study-source-link"> (Cochrane review, 2026)</span>. In care homes, single strategies often fail, whereas multidisciplinary programs with staff education succeed. Effective hospital programs combine:
 - Supervised exercise and patient education
 - Medication review and vitamin D supplementation
 - Environmental fixes, walking aids, and hip protectors
-
-> Current practice (not the book): A 2026 Cochrane update found multifactorial programs may cut fall rates (rate ratio 0.76, low certainty). They did not reduce fallers or beat education alone.
 
 **Fall prevention interventions compared by target group and effect**
 

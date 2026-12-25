@@ -92,14 +92,14 @@ Standardized timing, distance, instructions, and start protocols are essential w
 
 **How to read performance-based mobility cutoffs**
 
-- **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial; see current-practice note below for fall-risk and sarcopenia cutoffs).
+- **Usual gait speed bands:** **≥1.0 m/s** normal (>1.2 desired), **<1.0 m/s** disability/death risk, **<0.6** slow, **<0.4** very slow (MCID 0.05 small / 0.10 m/s substantial; today's sarcopenia cutoffs stand above the table).
 - **TUG bands:** **<10 s** normal, **<20 s** community mobility, **20–30 s** warrants evaluation (does not prove dependence), **>30 s** needs help (World Falls flags >15 s).
 - **SPPB & endurance:** **SPPB <10** signals disability risk (≤8 severe sarcopenia; MCID 0.5/1.0); **6MWT ≥300 m** marks community ambulation (MCID 20/50 m).
 - **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
 
 TUG evaluates functional mobility rather than BADLs. Times between 20 and 30 s exceed the community benchmark and warrant targeted evaluation. However, a 20–30 s result does not assume patient dependence.
 
-> **Current practice (not the book):** World Falls Guidelines (2022) flag fall risk at gait `<0.8 m/s` or TUG `>15 s`. EWGSOP2 (2019) grades severe sarcopenia using `≤0.8 m/s`, SPPB `≤8`, TUG `≥20 s`, or 400-m `≥6 min`.
+> Current practice (not the book): Exam: a Timed Up and Go under 20 seconds is enough to move about in the community. Now: more than 15 seconds already marks a raised fall risk. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
 ### Bedside focused mobility assessment
 
@@ -136,7 +136,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 - **Clinical role:** fear of falling and reduced attention independently worsen mobility disability even when strength is preserved.
 - **Memory hook:** "**Fear** scores **F**all (FES: higher is worse), **Confidence** scores **C**limb (ABC, gait efficacy: higher is better)".
 
-> **Current practice (not the book):** World Falls Guidelines (2022) recommend the 16-item Falls Efficacy Scale–International (FES-I) or 7-item Short FES-I. FES-I totals 16–64 (low 16–19, moderate 20–27, high 28–64); Short FES-I totals 7–28 (high 14–28).
+To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form when time is short<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006; bedside screen: James, Schwartz and Orkaby, <em>N Engl J Med</em> 2021 (mobility-assessment video); mGES: Newell et al. <em>Phys Ther</em> 2012; FIM scoring: IRF-PAI training manual, 2012.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
@@ -365,7 +365,7 @@ Screen for depression, fear, low self-efficacy, apathy, and social or financial 
 
 Deconditioning almost always accompanies reduced mobility and has proved **treatable in many sick or frail older adults**. Combine task-specific mobility practice with strength, balance, endurance, and flexibility training. Increasing walking time, even at a moderate pace, can improve mobility and reduce disability. Motor-skill training targeting neural control may be especially effective for walking speed and energy efficiency.
 
-> **Current practice (not the book):** The Lifestyle Interventions and Independence for Elders (LIFE) trial reduced incident disability (30.1% vs 35.5%; HR 0.82). Persistent disability fell too (14.7% vs 19.8%; HR 0.72). NICE NG249 recommends tailored exercise and home assessment.
+In sedentary adults with physical limitations, a structured moderate-intensity activity program lowers the risk of losing the ability to walk 400 m<span class="study-source-link"> (Pahor et al., 2014)</span>. After a fall in the last year with impaired gait or balance, offer a falls-prevention exercise program and consider a home hazard assessment<span class="study-source-link"> (NICE NG249, 2025)</span>.
 
 ### Treating impairments and coordinating pharmacotherapy
 

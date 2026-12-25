@@ -35,6 +35,14 @@ Despite declines in age-adjusted mortality rates from coronary heart disease and
 
 Heart failure affects approximately 6.5 million Americans, and it is projected that by 2030 the prevalence of heart failure in the United States will exceed 8 million, largely due to the aging of the population. In addition, over 1 million new cases are diagnosed each year. Moreover, both the incidence and the prevalence of heart failure are strikingly age dependent ( **Figures 76-1** and **76-2** ). Indeed, heart failure prevalence doubles for each decade after 40 years of age and exceeds 10% in both men and women older than 80 years. Similarly, heart failure mortality rates increase exponentially with advancing age in all major demographic subgroups of the US population.
 
+![Figure 76-1](hazzard8e_ch76_figure76-1.webp)
+
+> *FIGURE 76-1. Incident heart failure hospitalizations in the United States by age, gender, and self-reported race, 2005–2011: the Atherosclerosis Risk in Communities Study. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
+![Figure 76-2](hazzard8e_ch76_figure76-2.webp)
+
+> *FIGURE 76-2. Prevalence of heart failure in the United States by age and gender: National Health and Nutrition Examinations Survey, 2009–2012. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
+
 ![Table 76-1](hazzard8e_ch76_table76-1_p1166.webp)
 
 **Table 76-1 — Factors contributing to the rising incidence and prevalence of heart failure**
@@ -48,6 +56,10 @@ Heart failure affects approximately 6.5 million Americans, and it is projected t
 
 Heart failure is also a major source of chronic disability and impaired quality of life in older adults, and it is the leading cause for hospitalization in individuals older than 65 years. In 2014, there were 1 million hospital admissions in the United States with a primary diagnosis of heart failure ( **Table 76-2** ). Of these, 71% were in patients older than 65 years, 53% were in patients 75 years or older, and 25% occurred in the 2% of the population aged at least 85 years ( **Figure 76-3** ). While the majority of heart failure patients younger than 65 years are males, women comprise more than half of heart failure hospitalizations after the age of 65, and the proportion of females continues to rise with advancing age. The prevalence of heart failure in older Caucasians and African-Americans is similar, and hospital admission rates are lower in Hispanics and Asians. Whether this represents a true difference in population prevalence or a difference in the likelihood that affected individuals will seek or receive medical attention is unknown. Heart failure is also a common reason for ambulatory care visits, with almost 2 million physician office visits with a primary diagnosis of heart failure occurring in 2016. In this regard, heart failure ranks second only to hypertension among cardiovascular reasons for outpatient physician visits.
 
+![Figure 76-3](hazzard8e_ch76_figure76-3.webp)
+
+> *FIGURE 76-3. Distribution of hospitalizations for heart failure in the United States by age, 2000–2010. (Reproduced with permission from CDC/NCHS, National Hospital Discharge Survey, 2000–2010. US Department of Health & Human Services.)*
+
 As a result of its high prevalence and the need for intensive resource use in both the inpatient and the outpatient settings, the economic burden of heart failure is very high. Heart failure is one of the costliest diagnosis-related groups in the United States, with estimated total annual expenditures in excess of $35 billion. Projections suggest that by 2030, the total cost of heart failure will increase to $69.8 billion, amounting to ≈$244 for every US adult.
 
 ## Pathophysiology
@@ -60,15 +72,7 @@ From the clinical perspective, the changes associated with cardiovascular aging 
 
 <a id="p1167"></a>**[p. 1167]**
 
-![Figure 76-1](hazzard8e_ch76_figure76-1.webp)
-
-> *FIGURE 76-1. Incident heart failure hospitalizations in the United States by age, gender, and self-reported race, 2005–2011: the Atherosclerosis Risk in Communities Study. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
-
 contribute directly to the heart’s attenuated capacity to augment cardiac output in response to stress. First, aging is associated with reduced responsiveness to β-adrenergic stimulation. This is related to increased sympathetic nervous system activity and circulating catecholamine levels resulting in β-adrenergic receptor desensitization, rather than decreased β-receptor density on cardiac myocytes or altered responsiveness to intracellular calcium. The diminished response to β-adrenergic stimulation limits the heart’s capacity to maximally increase heart rate and contractility in response to stress, and β2-mediated peripheral vasodilatation is also impaired.
-
-![Figure 76-2](hazzard8e_ch76_figure76-2.webp)
-
-> *FIGURE 76-2. Prevalence of heart failure in the United States by age and gender: National Health and Nutrition Examinations Survey, 2009–2012. (Reproduced with permission from NHANES, 2013 to 2016. National Heart, Lung, and Blood Institute. US Department of Health & Human Services.)*
 
 <a id="p1168"></a>**[p. 1168]**
 
@@ -101,10 +105,6 @@ A second major effect of aging is increased stiffness of the large- and medium-s
 
 A third major effect of aging is altered left ventricular diastolic filling. Diastole is characterized by four phases: isovolumic relaxation, early rapid filling, passive filling during mid-diastole, and late filling owing to atrial systole. The first two phases, isovolumic relaxation and early rapid filling, are largely dependent on myocardial relaxation, an active, energy-requiring process, whereas filling during the latter two phases is governed principally by intrinsic myocardial “stiffness,” or compliance. Aging is associated with impaired calcium release from the contractile proteins and reuptake by the sarcoplasmic reticulum, inhibiting early diastolic relaxation. In addition, increased interstitial connective tissue content and collagen cross-linking reduce ventricular compliance. Compensatory myocyte hypertrophy in response to increased ventricular afterload and myocyte loss due to apoptosis further compromises left ventricular compliance. Thus, normal aging is associated with important changes, adversely impacting all four phases of diastole and substantially altering the pattern of left ventricular diastolic filling.
 
-![Figure 76-3](hazzard8e_ch76_figure76-3.webp)
-
-> *FIGURE 76-3. Distribution of hospitalizations for heart failure in the United States by age, 2000–2010. (Reproduced with permission from CDC/NCHS, National Hospital Discharge Survey, 2000–2010. US Department of Health & Human Services.)*
-
 Age-related changes in diastolic filling and atrial function can be evaluated noninvasively using Doppler echocardiography to examine diastolic inflow across the mitral valve ( **Figure 76-5** ). In healthy young persons, the transmitral inflow pattern is characterized by a large E-wave, with a rapid upstroke representing rapid filling of the ventricle immediately following the opening of the
 
 <a id="p1169"></a>**[p. 1169]**
@@ -114,6 +114,30 @@ mitral valve and corresponding to active ventricular relaxation ( **Figure 76-5A
 ![Figure 76-4](hazzard8e_ch76_figure76-4.webp)
 
 > *FIGURE 76-4. Age-related changes in central conduit arteries lead to numerous physiologic changes. (Reproduced with permission from Lakatta EG. Cardiovascular regulatory mechanisms in advanced age. _Physiol Rev_. 1993;73[2]:413–467.)*
+
+**In words (Figure 76-4)**
+
+1. ↑Arterial stiffening, then:
+   - ↑Arterial systolic and pulse pressure.
+   - ↑Pulse wave velocity; Early reflected waves; Late peak in systolic pressure.
+   - ↑Aortic root size; ↑Aortic wall thickness.
+2. ↑Pulse wave velocity; Early reflected waves; Late peak in systolic pressure, then ↑Aortic impedance and LV loading, then ↑LV wall tension.
+3. ↑LV wall tension, then:
+   - ↑LV wall thickness.
+   - Prolonged myocardial contraction.
+4. ↑LV wall thickness, then:
+   - ↑L atrial size; ↑Atrial filling, then Slightly increased end diastolic volume.
+   - Normalization of LV wall tension, then Preserved end systolic volume and ejection fraction.
+   - Prolonged myocardial contraction.
+   - ↓Myocardial contraction velocity.
+5. ↓Myocardial contraction velocity, then:
+   - ↑Energetic efficiency.
+   - Maintenance of ejection time.
+6. Prolonged myocardial contraction, then:
+   - Preserved end systolic volume and ejection fraction.
+   - ↓End diastolic filling rate.
+7. Prolonged force bearing capacity, then Maintenance of ejection time.
+8. Maintenance of ejection time, then Preserved end systolic volume and ejection fraction.
 
 ![Figure 76-5](hazzard8e_ch76_figure76-5.webp)
 
@@ -297,7 +321,7 @@ Based on the results of echocardiography, radionuclide angiography, magnetic res
 
 > *[sic — The second term is HFpEF. The same sentence defines reduced and preserved ejection-fraction groups separately.]* [Hazzard Ch76, p1175](?chapter=76#p1175).
 
-> Current practice (not the book): In the 2022 AHA/ACC/HFSA classification, HFrEF is an ejection fraction of 40% or less, HF with mildly reduced EF 41% to 49%, and HFpEF 50% or more; a previous EF of 40% or less that improves to more than 40% is HF with improved EF — Harrison 22e, pp. 1987 and 2015; [AHA/ACC/HFSA heart failure guideline](https://pubmed.ncbi.nlm.nih.gov/35363499/), 2022. The 2026 ESC guideline drops the mildly reduced category: HFrEF is an ejection fraction below 50% and HFpEF 50% or more — [ESC heart failure guideline](https://doi.org/10.1093/eurheartj/ehag100), 2026.
+> Current practice (not the book): Exam: HFrEF is an ejection fraction below 45%, HFpEF 45% or more. Now: HFrEF is below 50%, HFpEF 50% or more. <span class="study-source-link">— [ESC heart failure guideline, 2026](https://doi.org/10.1093/eurheartj/ehag100)</span>
 
 <a id="p1176"></a>**[p. 1176]**
 
@@ -322,8 +346,6 @@ By virtue of age and their preexisting cardiopulmonary syndrome, older adults wi
 ### Nutrition And Diet
 
 Dietary guidance for patients with heart failure has classically emphasized limiting sodium intake. This recommendation is based on the observation that patients with heart failure who consume excess sodium can retain fluid volume due to increased neurohormonal activation and renal sodium reabsorption. Due to increased consumption of restaurant and prepackaged foods sodium restriction is often difficult to implement in practice. Moreover, guideline recommendations for total daily sodium limit range from 1500 to 3000 mg/d and are based primarily on expert consensus rather than clinical trial data. In addition to uncertainty about appropriate targets, dietary sodium restriction can have potential harms in older patients with heart failure. First, aggressive reduction of sodium intake can lead to hypovolemia, orthostasis, decreased renal perfusion, and further activation of the neurohormonal axis. These issues can be mitigated through close clinical follow-up and adjustment of diuretics and other medications.
-
-> Current practice (not the book): In SODIUM-HF (806 ambulatory patients), a dietary sodium target below 1,500 mg/day did not reduce death, cardiovascular hospitalization or cardiovascular emergency visits at 12 months — [Ezekowitz et al., Lancet, 2022](https://pubmed.ncbi.nlm.nih.gov/35381194/).
 
 Less often appreciated is the relationship between sodium restriction and poor nutritional status. Malnutrition is a strong risk factor for death and hospitalization in
 
@@ -438,7 +460,7 @@ The EMPHASIS-HF trial randomized 2737 patients with NYHA class II heart failure 
 
 Based on the results of these studies, MRAs are recommended in patients with NYHA class II to IV heart failure symptoms and left ventricular ejection fraction less than or equal to 35%, and in patients with heart failure and an ejection fraction of 40% or less following myocardial infarction. These agents are contraindicated in patients with significant renal dysfunction (creatinine ≥ 2.5 mg/dL) or preexisting hyperkalemia. Older patients are at increased risk of adverse effects—accordingly, renal function and serum potassium levels should be monitored closely during initiation and titration of therapy (such as within 3–14 days of initiation or of increasing the dose). In addition, up to 10% of patients receiving long-term treatment with spironolactone may experience painful gynecomastia requiring discontinuation of the drug; this side effect occurs rarely with eplerenone.
 
-> Current practice (not the book): The Israeli eplerenone label prohibits starting treatment when serum potassium is above 5.0 mmol/L or creatinine clearance is below 30 mL/min. Measure potassium before treatment, within the first week and one month after starting or changing the dose. <span class="inline-cite-group">(<a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_25_358806525.pdf#page=3">MoH label</a>)</span>
+> Current practice (not the book): Exam: no MRA at creatinine 2.5 mg/dL or more or with preexisting hyperkalemia. Now: start one only if eGFR is above 30 mL/min/1.73 m² and potassium is below 5.0 mEq/L. <span class="study-source-link">— AHA/ACC/HFSA, 2022; [Israeli eplerenone label, 2025](https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_25_358806525.pdf#page=3)</span>
 
 **Sodium-glucose cotransporter-2 inhibitors (SGLT2 inhibitors)** Sodium-glucose cotransporter-2 (SGLT-2) inhibitors are agents that were developed initially to treat hyperglycemia. SGLT2 is the primary transport protein in the kidney that promotes reabsorption of glucose back into circulation after glomerular filtration. SGLT-2 is in the proximal tubule of the kidney and is responsible for approximately 90% of glucose reabsorption. Large cardiovascular outcome trials in patients with type 2 diabetes demonstrated that SGLT2 inhibitors improve cardiovascular and renal outcomes and reduce the risk of hospitalization for heart failure. Two subsequent randomized clinical trials of SGLT2 inhibitors in patients with existing HFREF (Study to Evaluate the Effect of Dapagliflozin on the Incidence of Worsening Heart Failure or Cardiovascular Death in Patients With Chronic Heart Failure [DAPA-HF] and Empagliflozin Outcome Trial in Patients With Chronic Heart Failure With Reduced Ejection Fraction [EMPEROR-Reduced]) confirmed that these agents reduce the risk of death and heart failure hospitalizations. Additionally, they reduce the risk of renal events defined as 50% or greater sustained decline in estimated glomerular filtration rate (eGFR), end-stage renal disease (ESRD), or death due to renal disease. The efficacy of SGLT-2 inhibitors appears similar in those older than 75 years compared with younger individuals, and, surprisingly, regardless of whether diabetes mellitus is present. The most common side effects of SGLT-2 inhibitors include genital yeast infections in men and women, urinary tract infections (UTIs), urinary frequency, and renal dysfunction. These adverse outcomes were similar in younger and older individuals. Rare but more severe side effects of diabetic ketoacidosis and amputation are more common with these agents in older adults.
 
@@ -579,8 +601,6 @@ effects of nitrates occurs in many patients. A randomized crossover trial of iso
 
 > *[sic — The European regulator is EMA. Vyndamax 61 mg contains tafamidis free acid, whereas Vyndaqel contains tafamidis meglumine. They are not interchangeable mg for mg.]* [Vyndamax US label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b4121ee-a733-4456-a917-be2603477839).
 
-> Current practice (not the book): The transthyretin stabiliser acoramidis and the gene-silencing treatment vutrisiran are additional disease-modifying therapies for ATTR cardiomyopathy (ATTRibute-CM and HELIOS-B).
-
 Preliminary studies of phosphodiesterase 5 inhibitors suggested that these agents may have favorable effects on exercise capacity in patients with HFPEF. However, in the RELAX trial, which randomized 216 patients (mean age 69, 48% women) with heart failure and a left ventricular ejection fraction greater than or equal to 50% to sildenafil or placebo for 24 weeks, sildenafil did not result in significant improvements in exercise capacity or clinical status compared to placebo.
 
 Endothelin type A receptor antagonists have also shown promise for treating HFPEF in preliminary studies. In the Effectiveness of Sitaxsentan Sodium in Patients with Diastolic Heart Failure (ESS-DHF) trial, 192 patients (mean age 65, 63% women) with HFPEF and a left ventricular ejection fraction greater than or equal to 50% were randomly assigned in a 2:1 ratio to receive sitaxsentan or placebo for 24 weeks. The primary outcome was change in treadmill exercise time; secondary outcomes included changes in left ventricular mass, diastolic function, symptom severity, and quality of life. Sitaxsentan therapy showed modest improvement in treadmill exercise time relative to placebo (37 seconds; _p_ = 0.03), but there was no effect on any of the secondary outcomes. A recent study examining macitentan in adults with HFPEF and concurrent pulmonary hypertension was recently completed, with results anticipated in 2021.
@@ -591,7 +611,7 @@ SGLT2 inhibitors have been investigated in two large trials, DELIVER (evaluating
 
 > *[sic — the primary endpoint was cardiovascular death or hospitalization for heart failure (the book's own Table 76-11, p1185).]*
 
-> Current practice (not the book): SGLT2 inhibitors are now foundational therapy in symptomatic heart failure regardless of ejection fraction — Harrison 22e, p. 1988.
+> Current practice (not the book): Exam: in HFpEF, SGLT2 inhibitors can be considered to reduce HF admissions; an MRA may help. Now: both an SGLT2 inhibitor and an MRA (spironolactone or finerenone) are recommended in every symptomatic patient. <span class="study-source-link">— [ESC heart failure guideline, 2026](https://doi.org/10.1093/eurheartj/ehag100)</span>
 
 **Summary** Studies published to date indicate that ACE inhibitors, ARBs, MRAs, and more recently ARNi may have favorable effects on some outcomes in patients with HFPEF, <mark>with only ARNi and SGLT2 therapy approved by the FDA for subjects with an EF greater than 50%.</mark> In subgroup analyses of randomized trials, ARNi therapy appears to have a more favorable effect in patients with EF of 40% to 50%, but this group may be more similar in pathophysiology and treatment responsiveness to HFREF. SGLT2 inhibitors can be considered to reduce the risk of hospitalization for heart failure. Consequently, management of HFPEF should include aggressive treatment of the underlying cardiac disease, and a diuretic should be administered at low-to-moderate doses to relieve congestion and edema. The addition of an ACE inhibitor, ARB, MRAs, ARNi, SGLT2 inhibitor, or β-blocker to improve symptoms and reduce
 

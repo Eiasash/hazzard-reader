@@ -51,10 +51,8 @@ Aortic stenosis is present in 2% to 9% of older patients and is the leading clin
 
 - **What it is for:** grades aortic stenosis as mild, moderate or severe on echocardiography; read the three measures together (valve area, peak jet velocity, mean gradient).
 - **Grades:** mild, area over 1.5 cm², velocity under 3 m/s, mean gradient under 25 mm Hg · moderate, 1.0–1.5 cm², 3–4 m/s, 25–40 mm Hg · severe, under 1.0 cm², over 4 m/s, over 40 mm Hg.
-- **Exam trap:** the grade alone does not decide valve replacement: once symptoms develop, survival falls and valve replacement is considered; an apparently asymptomatic patient with severe stenosis needs the absence of symptoms confirmed (stress echocardiography can help). The current guideline cut-offs differ slightly (see the Current practice line below).
+- **Exam trap:** the grade alone does not decide valve replacement: once symptoms develop, survival falls and valve replacement is considered; an apparently asymptomatic patient with severe stenosis needs the absence of symptoms confirmed (stress echocardiography can help).
 - **Memory hook:** severe aortic stenosis is the **1-4-40 rule**: area under **1** cm², jet over **4** m/s, gradient over **40** mm Hg.
-
-> Current practice (not the book): severe AS is velocity ≥4.0 m/s or mean gradient ≥40 mm Hg (valve area typically ≤1.0 cm²); ESC/EACTS 2025 defines moderate AS as AVA 1.0–1.5 cm² or mean gradient 25–40 mm Hg (ACC/AHA 2020 uses 3.0–3.9 m/s or 20–39 mm Hg; mild 2.0–2.9 m/s or <20 mm Hg) — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020, Table 13.
 
 ### Pathophysiology
 
@@ -141,7 +139,7 @@ _Possible indication for valve replacement in aortic stenosis_
 
 LVEF, left ventricular ejection fraction.
 
-> Current practice (not the book): in truly asymptomatic severe high-gradient AS with LVEF ≥50% and low procedural risk, early intervention should be considered as an alternative to close surveillance (class IIa) — ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: asymptomatic severe AS with none of the triggers above: follow with echocardiography; now: with LVEF ≥50% and low procedural risk, early valve replacement is an accepted alternative to follow-up — ESC/EACTS valvular heart disease guideline, 2025.
 
 **Surgical aortic valve replacement** Given long-term durability data (rate of primary structural deterioration is approximately 10% after 15–20 years), SAVR with a bioprosthetic valve can be considered for patients older than 65 years. Age alone is not a contraindication to SAVR, as numerous studies have demonstrated outcomes in carefully selected older patients to be comparable to those seen in younger patients. Operative mortality in older patients ranges from 3% to 4% to as high as 24%, depending on patient selection. Medicare outcomes data for 142,000 patients older than 65 years demonstrate an operative mortality of 8.8% overall, and 6.0% mortality in high-volume centers.
 
@@ -153,8 +151,6 @@ Although many studies have found that concomitant coronary artery bypass or mitr
 **Transcatheter aortic valve replacement** An alternative to SAVR is TAVR, in which a catheter-mounted bioprosthetic valve is deployed across the aortic valve. The valve can be introduced through the femoral artery, the apex of the heart, subclavian artery, carotid artery, or the aorta via small incisions. Alternatively, peripheral arteries such as femoral and subclavian can be accessed percutaneously and controlled using minimally invasive closure devices such as _Perclose Proglide_ (Abbott Cardiovascular, Plymouth, MN).
 
 Randomized controlled trials demonstrated that TAVR, particularly transfemoral TAVR, is as effective as SAVR in symptomatic older patients who are considered low, intermediate, and high operative risk, with different procedural risks of complications. TAVR is associated with lower rates of postoperative stroke, major bleeding, and atrial fibrillation, as well as faster recovery. However, the rates of paravalvular leak, vascular complications, and pacemaker implantation are higher with TAVR. Because durability of TAVR valves beyond 5 years is unknown, some patients may need a reintervention (“valve-in-valve” procedure). In symptomatic patients with prohibitive SAVR risk, defined as STS Predicted Risk of Morbidity and Mortality of over 50% due to comorbid disease or serious irreversible conditions, TAVR reduces mortality, hospitalizations, and symptoms, but causes higher rates of stroke and vascular complications, compared to medical management with or without percutaneous aortic valvuloplasty.
-
-> Current practice (not the book): the randomized NOTION trial found no difference in death, stroke or myocardial infarction 10 years after TAVI versus SAVR in lower-risk patients — Thyregod et al., Eur Heart J, 2024.
 
 **Surgical versus transcatheter aortic valve replacement** The choice of SAVR versus TAVR should involve shared decision-making that carefully considers the patient’s age, preferences, procedure-specific risk factors or contraindications, procedural complications, and durability of the value [sic - valve] relative to the patient’s remaining life expectancy ( **Table 75-3** ). A multidisciplinary team approach is invaluable for optimal procedure selection (TAVR vs SAVR). This approach to individualized risk assessment is described later in this chapter.
 
@@ -278,7 +274,7 @@ If the patient is asymptomatic but the LVESD exceeds 65 mm, surgery should be co
 
 Surgical valve replacement is the treatment of choice for symptomatic patients with aortic insufficiency. Patients with annuloaortic ectasia or concomitant ascending aortic aneurysms may be candidates for aortic valve repair and replacement of the ascending aorta (David procedure), although such procedures are usually reserved for experienced centers. This procedure should be judiciously used in older adults, in whom the operative risk is usually higher and aortic valve replacement alone is simpler and carries a more predictable result. Various new techniques in aortic leaflet repair and reconstruction have enjoyed recent popularity. They are mentioned here for completeness, although their application is likely more appropriate in a younger patient population. TAVR is currently not recommended in patients with aortic insufficiency.
 
-> Current practice (not the book): TAVI may be considered for symptomatic severe AR in patients ineligible for surgery with suitable anatomy (class IIb); it should not replace indicated surgery in operable patients — ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: TAVR is not recommended in aortic insufficiency. Now: it may be used for symptomatic severe AR when surgery is not possible and the anatomy suits; operable patients still get surgery — ESC/EACTS valvular heart disease guideline, 2025.
 
 ## Mitral Stenosis
 
@@ -320,7 +316,7 @@ Evaluation of patients with suspected mitral stenosis includes an echocardiogram
 - **Exam trap:** the current guideline calls rheumatic mitral stenosis severe at an area of 1.5 cm² or less and does not use the gradient for severity (see the Current practice line below).
 - **Memory hook:** severe mitral stenosis is **1-10-50**: area under **1** cm², gradient over **10**, pulmonary pressure over **50** mm Hg.
 
-> Current practice (not the book): severe rheumatic MS is a mitral valve area ≤1.5 cm²; the mean gradient is not a severity criterion — ACC/AHA valvular heart disease guideline, 2020, Table 16.
+> Current practice (not the book): Exam: severe MS is a valve area below 1.0 cm² with a mean gradient above 10 mm Hg. Now: 1.5 cm² or less is severe, whatever the gradient — ACC/AHA valvular heart disease guideline, 2020, Table 16.
 
 Transesophageal echocardiography is useful when transthoracic echocardiography provides limited images, when the presence of left atrial thrombus needs to be excluded, or when valvuloplasty is contemplated.
 
@@ -515,7 +511,7 @@ Operative mortality varies based on the procedure. Mitral valve repair is associ
 
 **Percutaneous options** Several percutaneous techniques for repair or replacement of the mitral valve are under investigation. Percutaneous approaches to the mitral repair include a clip that provides an edge-to-edge repair for both functional and organic mitral regurgitation. Other repair devices include a mitral annular constraint device placed into the coronary sinus and artificial cord implantation. There are several other repair devices as well as transcatheter valves that are at different phases of development that will broaden the armamentarium of treatment options available for the next generation of older patients.
 
-> Current practice (not the book): transcatheter edge-to-edge mitral repair (M-TEER) is recommended (Class I, A) to reduce HF hospitalizations and improve quality of life in selected symptomatic severe ventricular secondary MR (LVEF <50%) despite optimized GDMT/CRT, and should be considered (Class IIa, B) for anatomically suitable symptomatic severe primary MR at high surgical risk — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020.
+> Current practice (not the book): Exam: the mitral clip (edge-to-edge repair) is under investigation; now: recommended in selected severe secondary MR with symptoms despite full heart failure treatment, and considered in primary MR at high surgical risk — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020.
 
 ## General Considerations
 
@@ -584,7 +580,7 @@ _Endocarditis prophylaxis is not required_
 
 - Physiologic pulmonary valve regurgitation with normal valvular apparatus
 
-> Current practice (not the book): dental IE prophylaxis covers prosthetic valves (including transcatheter valves and homografts), prosthetic valve-repair material, previous IE, and specified congenital heart disease (ESC 2023 Class I also includes ventricular assist devices and the first 6 months after complete CHD repair with prosthetic material/device; AHA 2026 includes cardiac transplant with valve regurgitation from a structurally abnormal valve, while ESC 2023 rates heart transplant recipients Class IIb); bicuspid valve and mitral valve prolapse do not qualify — ESC infective endocarditis guideline, 2023; AHA prevention of infective endocarditis wallet card, 2026.
+> Current practice (not the book): Exam: the table gives prophylaxis for a bicuspid aortic valve and for mitral prolapse with regurgitation; now: native valve disease does not qualify, and a repaired valve only if prosthetic material was used — ESC infective endocarditis guideline, 2023; AHA prevention of infective endocarditis wallet card, 2026.
 
 Prior to any valve operation, all patients require dental clearance, and any potential infectious dental issues should be addressed prior to proceeding with surgery. When dental extractions are required, an interval of time is provided for recovery and to avoid bleeding before proceeding with surgery.
 
@@ -599,7 +595,7 @@ Prior to any valve operation, all patients require dental clearance, and any pot
 | Unable to take oral medicines | Ampicillin | 2 g IV or IM 30 min before procedure |
 | Unable to take oral medicines and penicillin allergic | Clindamycin<br>OR<br>Cefazolin | 600 mg IV 30 min before procedure<br>1 g IV or IM 30 min before procedure |
 
-> Current practice (not the book): clindamycin is no longer recommended; penicillin allergy — cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg orally, or cefazolin or ceftriaxone 1 g IM/IV (no cephalosporin after anaphylaxis, angioedema or urticaria with penicillin or ampicillin); one dose 30–60 minutes before the procedure — AHA prevention of infective endocarditis wallet card, 2026.
+> Current practice (not the book): Exam: clindamycin 600 mg is a choice in penicillin allergy. Now: no clindamycin; azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria) — AHA prevention of infective endocarditis wallet card, 2026.
 
 ### Anticoagulation
 
@@ -629,17 +625,17 @@ INR, international normalized ratio.
 
 > Aspirin alongside the INR targets above: 75–325 mg/day with a mechanical valve, 75–100 mg/day with a bioprosthetic valve.
 
-> Current practice (not the book): with a mechanical valve, aspirin 75–100 mg is added only for a separate indication such as symptomatic atherosclerotic disease; after TAVI in patients without an indication for oral anticoagulation, aspirin 75–100 mg for 12 months, after which long-term low-dose aspirin should be considered; TAVI patients with another indication for oral anticoagulation receive the anticoagulant — ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: mechanical valve, aspirin 75–325 mg daily added; bioprosthesis, warfarin for 3 months plus aspirin. Now: mechanical valve, no routine aspirin; TAVR, aspirin 75–100 mg/day alone, or only the anticoagulant if one is needed — ESC/EACTS valvular heart disease guideline, 2025.
 
 <a id="p1162"></a>**[p. 1162]**
 
 warfarin can be reinitiated at adjusted doses. Of note, it is often harder to manage anticoagulation in the older patient as a result of polypharmacy in this patient population. An acute reduction in the INR for patients who are actively bleeding may be achieved by administering intravenous fresh frozen plasma. Vitamin K can also help reduce a dangerously high INR, but complicates reanticoagulation.
 
-> Current practice (not the book): four-factor prothrombin complex concentrate is preferred over fresh frozen plasma for major bleeding or urgent reversal; routine vitamin K is not useful at INR 4.5–10 without bleeding — ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: INR 5–10 without bleeding, hold warfarin and give oral vitamin K 1–2.5 mg; bleeding, fresh frozen plasma. Now: without bleeding, only hold warfarin; major bleeding, four-factor prothrombin complex plus vitamin K — ESC/EACTS valvular heart disease guideline, 2025.
 
 Temporary cessation of anticoagulation in patients with mechanical valves is sometimes medically necessary. Patients with mechanical aortic valves (without risk factors) can have warfarin held 48 to 72 hours preoperatively and restarted within 24 hours following surgery without the need for bridging heparin anticoagulation. However, patients with mechanical mitral or mechanical aortic valves and high-risk factors should be bridged with heparin when the INR falls below 2. The heparin may be held 4 to 6 hours before surgery and restarted as soon as possible when the immediate postoperative risk of bleeding allows. For emergency procedures, it is preferable to administer fresh frozen plasma to reverse the effects of warfarin, since the administration of vitamin K will make reanticoagulation difficult and increases the risk of a hypercoagulable state.
 
-> Current practice (not the book): stop warfarin about 5 days before moderate- or high-bleeding-risk procedures (ESC: at least 4 days) and do not stop it for low-risk procedures such as a simple dental extraction — Harrison 22e, p. 952; ESC/EACTS valvular heart disease guideline, 2025.
+> Current practice (not the book): Exam: hold warfarin 48–72 hours before surgery. Now: stop it at least 4 days before major surgery, and not at all for dental extraction or cataract surgery — Harrison 22e, p. 952, 2025; ESC/EACTS valvular heart disease guideline, 2025.
 
 ### Prosthetic Valve Choices
 
@@ -650,8 +646,6 @@ Notably the risk of embolization and the durability is determined, in part, by v
 Within each class of valve, mechanical and bioprosthetic, there are numerous types of prostheses; each type of valve is available in different forms (eg, porcine vs bovine pericardial or bileaflet vs tilting disc).
 
 The choice of replacement valve is sometimes determined by the contraindication to anticoagulation (which would necessitate the implantation of a bioprosthetic valve). Otherwise, the choice resides with the patient. There are some data to suggest that the rate of bioprosthetic valve deterioration is attenuated in older patients, prompting many surgeons to recommend bioprosthetic aortic valves for patients older than 65 years and bioprosthetic mitral valves for patients older than 70 years. Valves such as On-X (Cryolife, Kennesaw, Georgia, USA) retain all the durability benefits of a mechanical valve while requiring considerably less anticoagulation (INR 1.5 to 2.0 with aspirin after 3 months).
-
-> Current practice (not the book): a bioprosthesis should be considered in patients aged >65 years for aortic replacement or >70 years for mitral replacement (matching the book; ACC/AHA 2020 uses >65 years for aortic and ≥65 years for mitral) — ESC/EACTS valvular heart disease guideline, 2025; ACC/AHA valvular heart disease guideline, 2020.
 
 Other indirect factors may impact the choice of valve: atrial fibrillation, multiple valve replacement, prior mechanical valve, prior cardiac surgery, and annulus size may argue in favor of a mechanical valve. Essentially, the risk of a mechanical valve is that of anticoagulation and embolization, while the risk of a bioprosthetic valve is that of valve failure and reoperation. In the end, the choice of valve—unless there are contraindications to anticoagulation—belongs to the patient, who ultimately must live with the perils of anticoagulation or the threat of reoperation.
 

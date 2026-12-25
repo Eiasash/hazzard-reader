@@ -104,6 +104,14 @@ Chronic pain requires a multidimensional approach to treatment that incorporates
 
 > *FIGURE 68-1. Biopsychosocial model of pain for older adults. (Reproduced with permission from Miaskowski C, Blyth F, Nicosia F, et al. A biopsychosocial model of chronic pain for older adults. _Pain Med_. 2020;21[9]:1793–1805.)*
 
+**In words (Figure 68-1)**
+
+1. **Bio**: Sex; Biological and chronological age; Comorbidity—single versus multiple, painful and nonpainful conditions; Fatigue; Sleep disturbance; Health behaviors—tobacco, alcohol, and drug use; body mass index.
+2. **Psych**: Depression; Anxiety; Stress; Substance misuse or abuse; Pain-specific psychological factors—pain catastrophizing, pain coping, fear avoidance, self-efficacy.
+3. **Social**: Race/ethnicity; Culture; Socioeconomic status; Ageism and elder abuse; Social support and social isolation.
+4. **Bio**, **Psych**, and **Social** each connect to one another (Bio then Psych and Psych then Bio; Psych then Social and Social then Psych; Bio then Social and Social then Bio) and to **Pain**: Type; Location; Severity; Interference; Management.
+5. **Bio**, **Psych**, **Social**, and **Pain** then **Outcomes**: Physical function; Cognitive function; Quality of life.
+
 <a id="p1058"></a>**[p. 1058]**
 
 coexisting symptoms (fatigue and sleep disturbance), and a variety of health-related behaviors (smoking, alcohol use, and illicit drug use). Psychological considerations include depression, anxiety, stress, substance misuse or abuse, pain-specific psychological factors (pain catastrophizing, pain coping, fear avoidance, and self-efficacy). Social influences include race/ethnicity, culture, socioeconomic status, ageism and elder abuse, social support, and social isolation. Ultimately, it is the combination of these biopsychosocial factors that determine outcomes like physical function, cognitive function, and quality of life.
@@ -180,8 +188,6 @@ Lastly, changes in the pulmonary systems such as decreased elasticity of the lun
 - **Exam trap:** the 3-item PEG is the one built for repeated follow-up; McGill is the one that distinguishes pain types; WOMAC is for arthritis only.
 - **Memory hook:** **PEG** pins the three: **P**ain, **E**njoyment, **G**eneral activity.
 
-> Current practice (not the book): The [Brief Pain Inventory short form](https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/symptom-research/symptom-assessment-tools/brief-pain-inventory.html) rates pain intensity from 0 to 10 ([Reed et al., J Pain, 2024](https://pubmed.ncbi.nlm.nih.gov/37544394/)). [WOMAC 3.1](https://womac.com/womac/) asks 24 questions about pain, stiffness and physical function.
-
 <a id="p1060"></a>**[p. 1060]**
 
 ![Table 68-5](hazzard8e_ch68_table68-5_p1060.webp)
@@ -210,8 +216,6 @@ In 2016, the CDC released its landmark guideline for prescribing opioids for chr
 For patients with moderate acute or chronic pain that has failed to respond to conservative management with nonopioid medications or nonpharmacological therapies, weak opioids such as hydrocodone, codeine, and tramadol may be considered after a thorough discussion with the patient about potential risks versus benefit. In patients with severe acute or persistent pain, more potent opioids are available, including morphine, methadone, fentanyl, oxycodone, buprenorphine, hydromorphone, and oxymorphone. Of note, in opioids combined with nonopioid analgesics, the maximum dose is typically dictated by the maximum dose of acetaminophen, NSAID, or aspirin. A table of commonly used opioid medications with recommended starting doses is featured in **Table 68-6** .
 
 Despite the number of different opioid medications, they generally possess similar mechanisms of action and pharmacokinetics. The mechanism of opioid medications in alleviating pain is mediated by their binding to opioid receptors in the central nervous system to inhibit the ascending pain pathway. In terms of pharmacokinetics, opioids are rapidly absorbed in the gut and then undergo a high rate of first pass metabolism in the liver, where they are conjugated and form metabolites. Opioids then vary in their distribution due to their differing protein affinity, and lastly are excreted via bile to feces or via the kidneys. As discussed above, older adults may be prone to side effects of opioids due to slower gastrointestinal transit time associated with aging and risk of increased gastric pH due to concurrent use of proton pump inhibitors or antacids. In addition, the increased adipose tissue and decreased lean body mass and total body water leads to changes in drug distribution and a longer time for elimination. Thus, with any opioid medication, older patients are at risk for side effects such as central nervous system depression, sedation, respiratory depression, and constipation. Because of the increased risk of side effects in older adults, it is recommended to start opioids at a lower dose, about 25% to 50% of the dose given to younger patients. The CDC recommends carefully evaluating a patient for benefits and risks of opioid doses beyond more than 50 morphine milligram equivalents per day (MME/day) and avoiding doses more than 90 MME/day.
-
-> Current practice (not the book): Israel’s Ministry of Health requires a monitoring programme for opioid prescribing for noncancer pain, including review for misuse and continuity of care between prescribers. <span class="inline-cite-group">(<a href="https://www.gov.il/BlobFolder/policy/mr009-2022/he/files_circulars_mr_mr09_2022.pdf">MoH 9/2022</a>)</span>
 
 <a id="p1061"></a>**[p. 1061]**
 
@@ -261,7 +265,7 @@ NSAIDs work to reduce pain by reversibly inhibiting the activity of cyclooxygena
 
 COX-2, on the other hand, is present throughout the body in lower concentrations and is expressed in response to injury and inflammation. Utilization of NSAIDs that selectively target and inhibit COX-2 enzymes, such as celecoxib (Celebrex), can effectively reduce inflammation and pain, while sparing patients from the organ toxicity associated with other NSAIDs. However, COX-2-selective NSAIDs are not risk-free and, similar to nonselective COX-inhibiting NSAIDs are associated with increased risk for cardiovascular events.
 
-> Current practice (not the book): COX-2-selective drugs do not appear to lower the risk of nephrotoxicity compared with nonselective NSAIDs (Harrison 22e, p. 97); the European STOPP/START v3 criteria avoid NSAIDs when eGFR is below 50 mL/min/1.73 m² (Section E.4), and the 2023 AGS Beers Criteria avoid oral and parenteral NSAIDs, COX-2-selective included, when CrCl is below 30 mL/min (Table 6). [STOPP/START v3, 2023](https://doi.org/10.1007/s41999-023-00777-y) · [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372).
+> Current practice (not the book): Exam: celecoxib spares patients the organ toxicity of other NSAIDs, though not the cardiovascular risk. Now: it is no safer for the kidney; avoid all oral and injected NSAIDs below creatinine clearance 30 mL/min. <span class="study-source-link">— Harrison 22e, p. 97, 2025; [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372)</span>
 
 For older adults at risk for adverse events associated with systemic NSAIDs, topical agents such as diclofenac 1% gel, represent a safe form of an anti-inflammatory treatment that can be massaged onto intact skin overlying painful areas, such as joints affected by osteoarthritis or other inflammatory conditions.
 
@@ -293,9 +297,7 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 
 ![Table 68-8](hazzard8e_ch68_table68-8_p1063.webp)
 
-> Current practice (not the book): Table 68-8 prints “contraindicated in those with renal impairment” for gabapentinoids. Gabapentin and pregabalin require dose adjustment by creatinine clearance, with separate dialysis instructions. [Gabapentin prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3) · [Pregabalin prescribing information, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf).
-
-> Current practice (not the book): the 2023 AGS Beers Criteria advise avoiding baclofen when eGFR is below 60 mL/min because of encephalopathy requiring hospitalization (Table 6). [AGS Beers Criteria, 2023](https://doi.org/10.1111/jgs.18372).
+> Current practice (not the book): Exam: gabapentin and pregabalin are contraindicated in renal impairment. Now: give them, at a reduced dose below creatinine clearance 60 mL/min. <span class="study-source-link">— [Gabapentin prescribing information, 2022](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dd7adad2-e2f5-4b43-90a4-522bce0be5b3); [Pregabalin prescribing information, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/021446s046%2C022488s022lbl.pdf)</span>
 
 <a id="p1064"></a>**[p. 1064]**
 

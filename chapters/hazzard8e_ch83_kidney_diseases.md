@@ -48,11 +48,7 @@ and geriatricians. The presentation of patients with CKD can vary and is related
 
 The criteria for CKD include an estimated GFR less than 60 mL/min/1.73 m<sup>2</sup> (normal GFR in young adults is about 125 mL/min/1.73 m<sup>2</sup> ; GFR < 15 mL/min/1.73 m<sup>2</sup> is defined as kidney failure), albuminuria (urinary albumin-to-creatinine ratio > 30 mg/g), hematuria (any degree on urine dipstick), presence of urinary casts in the urine sediment (seen by microscopy of urinary sediment), and abnormalities on kidney imaging for a duration of more than 3 months.
 
-> Current practice (not the book): KDIGO 2024 (Table 1) sets the albuminuria marker at ACR 30 mg/g or more (3 mg/mmol or more) — KDIGO CKD guideline, 2024.
-
 It should be mentioned that some in the field have raised concerns that this classification overestimates the CKD burden in the older adult population when considering clinical outcomes. The equations estimating GFR have relied on creatinine, sex, age, and race as factors to predict kidney function. It has been determined that low estimated GFR (eGFR) and high albuminuria are independently associated with increased mortality and risk to develop end-stage kidney disease (ESKD) regardless of age across a wide range of populations. In addition, even smaller decreases in eGFR (such as < 30% reduction over 2 years) were strongly and consistently associated with increased mortality and risk of ESKD. Thus, CKD contributes significantly to increased morbidity and mortality. However, patients with CKD are a very heterogeneous group and eGFR and albuminuria alone may not be sufficient to predict outcomes, especially in the older adult population. Therefore, care should be provided in context of the individual situation and needs.
-
-> Current practice (not the book): use a validated GFR estimating equation rather than creatinine alone; the 2021 CKD-EPI creatinine equation was refitted without race (creatinine, age, sex) — KDIGO CKD guideline, 2024 (recommendation 1.2.4.1).
 
 ### Epidemiology
 
@@ -94,7 +90,7 @@ Significant progress has been made in establishing approaches that target underl
 
 Attention should be given to cardiovascular disease, which is not only a risk factor for CKD, but also for progression of CKD. Blood pressure control has been shown to limit the progression of CKD. There are a number of guidelines that address target blood pressure goals in CKD with the recommendations aiming for systolic blood pressures between 120 and 130 mm Hg and diastolic under 90. Given the complexity of the geriatric patient, numerous factors need to be considered such as tolerance, cost, side-effect profile, polypharmacy, competing chronic conditions, and goals of care.
 
-> Current practice (not the book): systolic below 120 mm Hg when tolerated, using standardized office measurement; less intensive targets with frailty, symptomatic orthostasis or limited life expectancy — KDIGO CKD guideline, 2024 (recommendation 3.4.1).
+> Current practice (not the book): Exam: systolic 120 to 130 mm Hg and diastolic under 90. Now: systolic below 120 mm Hg if tolerated, by standardized measurement; less strict with frailty, falls, postural hypotension or very limited life expectancy — KDIGO CKD guideline, 2024 (recommendation 3.4.1).
 
 **Pharmacologic** Choice of antihypertensive medications should be guided not only for blood pressure control, but also for benefits related to delaying CKD progression and controlling proteinuria, with an acceptable side-effect profile.
 
@@ -104,7 +100,7 @@ Attention should be given to cardiovascular disease, which is not only a risk fa
 
 Medications from these classes should be considered for patients with type 2 diabetes and CKD and the indications for use of SGLT2 may be expanding to other etiologies of kidney disease such as IgA nephropathy. They may also be of benefit in nondiabetics with CKD—but the data to support this is still emerging. In addition, management of hyperlipidemia with statins or statins plus ezetimibe is recommended for older adults with eGFR less than 60 mL/min/1.73 m<sup>2</sup> .
 
-> Current practice (not the book): SGLT2 inhibitor for T2D with CKD and eGFR 20 or more, and for CKD with eGFR 20 or more and ACR 200 mg/g or more or heart failure; continue below 20 if tolerated — KDIGO CKD guideline, 2024 (recommendations 3.7.1–3.7.2).
+> Current practice (not the book): Exam: SGLT2 inhibitors for type 2 diabetes with CKD; without diabetes the data are still emerging. Now: also without diabetes, at eGFR 20 or more with ACR 200 mg/g or more, or with heart failure — KDIGO CKD guideline, 2024 (recommendation 3.7.2).
 
 **Nonpharmacologic** Patients with CKD are more likely to experience AKI, and AKI is a risk factor for progression to ESKD. Thus, preventing AKI is important to delay CKD progression. Avoidance of nephrotoxins is a mainstay of CKD management. In particular, nonsteroidal anti-inflammatory drugs (NSAIDs) can have detrimental effects especially if the patient is also taking ACEIs or ARBs, by decreasing glomerular perfusion and filtration rate. Contrast dye can cause tubular cell damage and AKI possibly leading to CKD. Many antibiotics can have nephrotoxic effects and cause AKI.
 
@@ -120,15 +116,13 @@ In nondiabetic patients with CKD with less advanced disease (CKD stage 3 or lowe
 
 There is some evidence that low-protein diets (0.5–0.6 g per kg per day) or very low-protein diets (0.3–0.4 g per kg per day) may reduce the number of patients with advanced kidney disease (CKD stage 4 or 5) who progress to ESKD. This should be done with regular monitoring to prevent malnourishment.
 
-> Current practice (not the book): protein 0.8 g/kg/day in CKD G3–G5; very-low-protein diets only supplemented and under close supervision; higher protein and calorie targets in frailty or sarcopenia — KDIGO CKD guideline, 2024 (recommendation 3.3.1.1, practice points 3.3.1.2–3.3.1.5).
+> Current practice (not the book): Exam: in stages 4 to 5, 0.5 to 0.6 or even 0.3 to 0.4 g/kg/day may slow progression. Now: 0.8 g/kg/day in stages G3 to G5, and consider more with frailty or sarcopenia — KDIGO CKD guideline, 2024 (recommendation 3.3.1.1, practice point 3.3.1.5).
 
 ### Special Issues
 
 **Patient preference** Once the eGFR falls below approximately 20 mL/min/1.73 m<sup>2</sup> , the risk to develop ESKD requiring dialysis support increases significantly and a discussion about patient preferences regarding dialysis should be initiated. In this context, the comorbidities and functional status of the patient should be considered, because quality of life and functional status may not improve or could be worsened after initiation of dialysis in patients with high comorbidity burden and low functional status.
 
 **Comorbidity** Management of comorbidities is important in the care of patients with CKD. One of the most important comorbidities is hypertension. With worsening kidney function secondary hyperparathyroidism can develop due to retention of phosphate and decreased activation of vitamin D causing parathyroid hormone (PTH) to increase. Therefore, serum phosphate, 25-OH-vitamin D, and PTH levels should be monitored. Hyperphosphatemia can be managed by low-phosphate diet. <span id="ch83-phosphate-binders" data-reader-metadata="exam"></span>Oral phosphate binders, such as calcium acetate, sevelamer, or lanthanum carbonate, may have to be given if diet is not successful in maintaining normal phosphate levels. Decreased 25-OH-vitamin D levels should be treated with supplementation of cholecalciferol or ergocalciferol. Significantly, elevated PTH levels unresponsive to vitamin D supplementation may require treatment with active vitamin D analogs, including calcitriol, but have to be used with great care due to the risk of hypercalcemia and hyperphosphatemia. Patients with PTH levels unresponsive to vitamin D supplementation may be evaluated for tertiary hyperparathyroidism.
-
-> Current practice (not the book): in CKD G3a–G5 not on dialysis, calcitriol and vitamin D analogs are not used routinely (reserve for G4–G5 with severe, progressive hyperparathyroidism); restrict calcium-based binders — KDIGO CKD–MBD guideline, 2017 (recommendations 4.2.2, 4.1.6).
 
 **Care settings** CKD is primarily managed in an outpatient setting.
 
@@ -137,8 +131,6 @@ There is some evidence that low-protein diets (0.5–0.6 g per kg per day) or ve
 ### Definition
 
 AKI is defined by an increase in creatinine (decrease in eGFR) within a few days or even hours, but it is important to understand that rising creatinine levels are likely not very sensitive. AKI is further classified as nonoliguric (> 400 mL/day), oliguric (100–400 mL/day), and anuric (< 100 mL/day). This has prognostic implications as nonoliguric AKI is associated with better outcomes. AKI can be further distinguished by etiology such as prerenal, intrarenal, and postrenal.
-
-> Current practice (not the book): AKI is a creatinine rise of 0.3 mg/dL (26.5 µmol/L) or more within 48 hours, a rise to 1.5 times baseline or more within 7 days, or urine output below 0.5 mL/kg/h for 6 hours; oliguria is below 400 mL/24 h — KDIGO AKI guideline, 2012 (recommendation 2.1.1); Harrison 22e, p. 2380.
 
 ### Epidemiology
 
@@ -173,7 +165,7 @@ Postrenal etiologies for AKI include bladder outflow or ureteral obstruction. Ob
 
 Intrarenal causes of AKI can be caused by acute glomerular nephritis (GN) or tubule-interstitial nephropathies. Acute GN can be caused by rapidly progressive GN due to systemic vasculitis or autoimmune complex deposition in the kidney (see below). Tubulointerstitial nephropathies can be secondary to nephrotoxins, which cause acute tubular necrosis (ATN), intratubular obstruction, interstitial infiltration, or inflammation. ATN can be caused by a large number of nephrotoxins, including IV contrast dye, chemotherapeutic agents, and antibiotics, which are taken up by tubular epithelial cells leading to acute tubular cell damage. In the setting of trauma or hemolysis, free hemoglobin and myoglobin can cause ATN (pigment nephropathy). Tumor lysis syndrome is seen during treatment of cancer, in particular lymphomas and leukemias and is characterized by hyperkalemia, hyperphosphatemia, and hyperuricemia. Contrast-induced acute kidney injury (CI-AKI) represents a common form of iatrogenic AKI. Major risk factors for CI-AKI include old age, presence of CKD, diabetes, heart failure, volume depletion, and concomitant exposure to other nephrotoxins. There has been research into the best strategies to mitigate the risk for CI-AKI when administering IV contrast. The primary approach is to avoid the exposure if possible and confirm that a study with iodinated contrast generates adequate benefit to assume the risk. In higher-risk patients, approaches to attenuate the risk of CI-AKI include stopping any nephrotoxins, use of intravenous isotonic saline for volume expansion, and use of a low or iso-osmolar contrast agent.
 
-> Current practice (not the book): intravenous normal saline prophylaxis is indicated for AKI or eGFR below 30 mL/min/1.73 m² not on maintenance dialysis, and may be considered at 30–44 in high-risk cases — ACR–NKF consensus, 2020.
+> Current practice (not the book): Exam: isotonic saline before contrast in higher-risk patients, which includes old age, diabetes and any CKD; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and case by case slightly above 30 — ACR–NKF consensus, 2020.
 
 <span id="ch83-aki-nephrotoxins" data-reader-metadata="exam"></span>Polypharmacy and drug toxicity exacerbate the susceptibility of older adults to AKI. Drugs commonly associated with AKI include NSAIDs, diuretics, ACEIs, ARBs, and antibiotics. Moreover, NSAID use doubles the risk for AKI in adults older than age 65. Older adults are also at increased risk for renal injury in particular due to hypovolemia, sepsis, and iatrogenic complications related to drug toxicity.
 
@@ -374,7 +366,7 @@ The main goals in patients with DN are optimization of blood glucose levels, blo
 
 **Pharmacologic** The development of agents to protect kidney function among those with DN has been a dramatic success in the prevention of ESKD. Blockade of the RAS and tight glycemic control have been shown to improve outcomes in patients with DN. The medications used to achieve these goals should be tailored specifically toward an individual patient’s comorbidities. ACEI, ARBs, SGLT2 inhibitors, and GLP-1 receptor agonists delay progression of CKD to ESKD and should be started in all patients with diabetes mellitus and any stage of CKD and/or hypertension if tolerated. If sodium retention and edema are present, diuretics may be used. The blood pressure goal for patient with diabetes and CKD is generally agreed by various organizations to be kept below 130/80 mm Hg.
 
-> Current practice (not the book): For people with diabetes and CKD, the on-treatment blood pressure goal is <130/80 mm Hg if it can be safely attained, and a systolic goal <120 mm Hg should be encouraged; SGLT2 inhibitors are started at an eGFR of 20 mL/min/1.73 m² or more and can be continued below 20 until dialysis — ADA Standards of Care (Chronic Kidney Disease), 2027 (recommendations 11.9, 11.11, 11.16).
+> Current practice (not the book): Exam: in diabetes, start an SGLT2 inhibitor at any stage of CKD if tolerated. Now: start at eGFR 20 mL/min/1.73 m² or more, then continue until dialysis or transplant — ADA Standards of Care (Chronic Kidney Disease), 2027 (recommendations 11.11, 11.16).
 
 ### Special Issues
 
@@ -530,6 +522,10 @@ The prevalence of kidney failure is substantial worldwide; approximately 10% to 
 
 The prevalence of older people with kidney failure has been driven by an increased incidence of kidney failure, greater access to renal replacement therapy (RRT), and improved survival of both dialysis patients and kidney transplant recipients. A substantial proportion of patients in the United States receiving hemodialysis are aged 65 and older ( **Figure 83-2** ). This has been a worldwide phenomenon with a marked increase in the rate of incident dialysis patients older than 75 years over the past two decades. Similar rates of increase of kidney failure in older adults have been noted in Europe and Japan with a marked increase in octogenarian hemodialysis patients in Japan. Once referred for kidney failure, older patients have been surviving longer with RRT as dialysis treatment and kidney transplant outcomes have improved. As a result of improvements in technology and greater access to dialysis, the increased prevalence of older adults undergoing RRT generally mirrors the aging trend of the general population.
 
+![Figure 83-2](hazzard8e_ch83_figure83-2.webp)
+
+> *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
+
 ### Referral Of Patients To Nephrology
 
 The Kidney Disease: Improving Global Outcomes (K/DIGO) guidelines recommend that patients with progressive CKD should be managed in a multidisciplinary setting. These guidelines advise involvement of a nephrologist under the following circumstances: AKI, GFR less than 30 mL/min/1.73 m<sup>2</sup> , consistent findings of significant albuminuria, progression of CKD, urinary red cell casts, CKD and refractory hypertension, persistent abnormalities of potassium, recurrent or extensive nephrolithiasis, and hereditary kidney disease. The aim is to provide time for the nephrology team to provide an individualized care plan consistent with the goals of the older patient with CKD. Older patients with worsening CKD have a wide spectrum of choices for the treatment of kidney failure. Once therapy has been selected, some of the treatments require lead time prior to the development of an indication for dialysis, hence the need for early nephrology involvement.
@@ -537,10 +533,6 @@ The Kidney Disease: Improving Global Outcomes (K/DIGO) guidelines recommend that
 ### CKD And Management Of Chronic Health Conditions
 
 Since liberalizing access to dialysis and kidney transplantation, there has been a steady shift for this population
-
-![Figure 83-2](hazzard8e_ch83_figure83-2.webp)
-
-> *FIGURE 83-2. Distribution of treatment modality among prevalent ESRD patients by age. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases. Bethesda, MD, 2020.)*
 
 <a id="p1291"></a>**[p. 1291]**
 
@@ -562,6 +554,10 @@ Maintaining health-related quality of life (HRQOL) is very meaningful for older 
 
 > *[sic — The second comparison refers to mental well-being: Figure 83-3 distinguishes the mental and physical component scores. On p1292 “PPD” refers to peritoneal dialysis (PD).]* [Hazzard Ch83, Figure 83-3](?chapter=83#p1292).
 
+![Figure 83-3](hazzard8e_ch83_figure83-3.webp)
+
+> *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_. 2011;6[7]:1651–1662.)*
+
 ## Choice Of Renal Replacement Therapy
 
 When faced with kidney failure, the older patient has a number of choices to make regarding therapy consistent with their overall level of well-being and goals of care. The most common forms of kidney replacement in the United States are three-times weekly outpatient hemodialysis, peritoneal dialysis (PD), and renal transplantation. There has also been a proliferation of home therapies and therapies tailored to older patients such as nursing home–based dialysis units. The older patient may also choose conservative management and thereby avoid dialysis or opt for palliative care. The patients should have time to develop a relationship with the nephrologist and team in order to have discussions of goals for care and how RRT may be tailored to meet those goals.
@@ -571,10 +567,6 @@ When faced with kidney failure, the older patient has a number of choices to mak
 Hemodialysis removes excess fluids and solutes from the blood in order to maintain euvolemia and homeostasis. The conventional hemodialysis schedule requires three treatments per week for approximately 4 hours per treatment. In order to perform hemodialysis, the patient must have an access placed to circulate the blood through the hemodialysis filter. The three options for hemodialysis access include arteriovenous (AV) fistula, AV graft, and temporary hemodialysis catheters. Permanent hemodialysis
 
 <a id="p1292"></a>**[p. 1292]**
-
-![Figure 83-3](hazzard8e_ch83_figure83-3.webp)
-
-> *FIGURE 83-3. Kidney disease quality of life (KDQOL) physical component summary (PCS) and mental component summary (MCS) scores by age categories across Dialysis Outcomes and Practice Patterns Study (DOPPS) regions versus US population norm. Cross-section of participants in DOPPS III (2005–2007; _n_ = 8161). Europe includes United Kingdom, France, Germany, Italy, Spain, Belgium, and Sweden; North America includes United States and Canada; ANZ represents Australia and New Zealand. (Adapted from Canaud B, Tong L, Tentori F, et al. Clinical practices and outcomes in elderly hemodialysis patients: results from the Dialysis Outcomes and Practice Patterns Study (DOPPS). _Clin J Am Soc Nephrol_. 2011;6[7]:1651–1662.)*
 
 access requires minor surgery in the arm or leg. The AV fistula, which creates a connection between the native artery and the AV fistula vein, matures and thickens to handle the higher blood flow rates and permit the use of a needle for access after approximately 3 months. The use of an AV fistula has been associated with better access survival, fewer infections, fewer hospitalizations, and longer patient survival. The AV graft uses a synthetic bridge between the artery and the vein. The graft has been used in a broader population than the AV fistula but has the major limitations of shorter access survival as well as more infections and hospitalizations. For patients who have been referred late or who have acute kidney failure, hemodialysis is performed using a dialysis catheter. This is typically a large-bore catheter placed in a major vessel such as the superior vena cava. In the outpatient setting, these catheters are usually tunneled under the skin and treated with sterile precautions by the dialysis unit when accessing the catheters for blood. They have been associated with high rates of bacteremia, catheter malfunction, venous stenosis, and increased costs. Despite the increased rate of complications with grafts and catheters, the older adult should participate in shared decision-making to select an access as the delayed maturation of a fistula may prove unsatisfactory to someone with a limited life expectancy. By far, in-center hemodialysis remains the predominant form of dialysis in the United States. While most patients maintain a certain quality of life on hemodialysis, the drawbacks include pain, fatigue, depression, loss of freedom, dietary and fluid restrictions, and concern about burden to caregivers.
 
@@ -590,6 +582,12 @@ peritonitis, hyperglycemia, obesity, and hernia formation. PD has been successfu
 
 Kidney transplantation is a potential therapy for patients with ESKD, and the percentage of patients awaiting kidney transplantation has increased among older adults compared to all other age groups. As shown in **Figure 83-4** , among those older than 75 established on a kidney-transplant waitlist, fewer than 40% receive either a living or deceased kidney transplant in the subsequent 5 years. Overall life expectancy increases for older patients post kidney transplantation compared to those who are on dialysis and on the waitlist for a kidney transplant. Older patients with comorbidities such as diabetes and hypertension also have a survival advantage with kidney transplantation compared to those who remain on the waitlist on dialysis.
 
+![Figure 83-4](hazzard8e_ch83_figure83-4.webp)
+
+> *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
+
+> *[sic — Note: the text on p. 1293 states “fewer than 40%” receive a living or deceased kidney transplant in the subsequent 5 years, whereas Figure 83-4 plots living plus deceased donor transplants reaching approximately 47%–48% at 5 years.]*
+
 Health-related quality of life also improves for older patients after kidney transplant. Transplant patients older than age 65 have been shown to have significantly higher scores in physical functioning, general health perception, and mental health compared to hemodialysis patients. The older individual is not the only one to benefit from kidney transplant—health care systems also benefit, as the cost of care decreases.
 
 Older individuals may have less rejection after kidney transplantation secondary to changes in both adaptive and innate immunity. However, as both T- and B-cell immunities are dampened with aging, transplantation is associated with a higher risk of infection in older adults.
@@ -601,12 +599,6 @@ The degree to which comorbidity influences graft and patient outcomes is signifi
 ### Time-Limited Trial Of Dialysis
 
 One of the options for older patients with ESKD would be to have a trial of hemodialysis to assess the extent to which the treatment is consistent with the life goals of the patient. The approach of a time-limited trial is reasonable when the patient, family, or physician is unsure about the prognosis or the impact that dialysis will have upon the patient’s quality of life. If a trial of dialysis is to be conducted, it is important to predetermine a time period (usually 4–6 weeks) and to inform all the members of the dialysis team. Such measures will ease the appropriate withdrawal from dialysis and may also help to resolve conflicts when a consensus cannot be reached for the best approach to managing an older patient with ESKD.
-
-![Figure 83-4](hazzard8e_ch83_figure83-4.webp)
-
-> *FIGURE 83-4. Yearly distribution of living donor transplantation, deceased donor transplantation, death, and removal from the waitlist after initial waitlisting for those greater than 75 years of age, 2009 to 2013. (Reproduced with permission from United States Renal Data System. _2020 USRDS Annual Data Report: Epidemiology of kidney disease in the United States_. National Institutes of Health, National Institute of Diabetes and Digestive and Kidney Diseases, Bethesda, MD, 2020.)*
-
-> *[sic — Note: the text on p. 1293 states “fewer than 40%” receive a living or deceased kidney transplant in the subsequent 5 years, whereas Figure 83-4 plots living plus deceased donor transplants reaching approximately 47%–48% at 5 years.]*
 
 <a id="p1294"></a>**[p. 1294]**
 
@@ -626,7 +618,7 @@ Correction of anemia has been associated with improved quality of life, reduced 
 
 The optimal hemoglobin target for patients with anemia caused by CKD remains somewhat unclear. The current conservative target is a hemoglobin level near 11.5 mg/dL [sic - g/dL]. In addition to close attention to erythropoietin dosing and hemoglobin levels, adequate anemia management requires routine analysis and treatment of iron deficiency. <span id="ch83-iron-stores" data-reader-metadata="exam"></span>Iron levels tend to drop in patients on erythropoietin therapy because of increased iron utilization. Iron-deficient ESKD patients usually receive intravenous replacement iron at the end of their dialysis treatments. Because they absorb oral iron poorly, ESKD patients have “functional” iron deficiency when their ferritin falls below 500 ng/mL or their iron saturation is less than 30%.
 
-> Current practice (not the book): in anemic hemodialysis patients, start iron when ferritin is 500 ng/mL or less and TSAT 30% or less; with an ESA, target hemoglobin below 11.5 g/dL (115 g/L) — KDIGO anemia guideline, 2026 (recommendations 2.1, 3.3.1).
+> Current practice (not the book): Exam: iron deficiency on dialysis is ferritin below 500 ng/mL or TSAT below 30%. Now: start iron on hemodialysis only when both hold: ferritin 500 ng/mL or less and TSAT 30% or less — KDIGO anemia guideline, 2026 (recommendation 2.1).
 
 ### Cardiovascular Disease
 

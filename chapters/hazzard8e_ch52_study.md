@@ -126,6 +126,14 @@ OA is diagnosed **clinically** from history and examination, for example activit
 | Spine | Disc-space narrowing, vertebral osteophytes, sclerosis, and cysts (<a href="?chapter=52#book-figure-52-3">Figure 52-3</a>); neural foraminal narrowing is best seen on computed tomography (CT) |
 | Foot | Graded on standing dorsoplantar and lateral radiographs using a foot-specific atlas |
 
+Figure 52-1 (p. 783): knee x-ray with severe narrowing of the lateral compartment, genu valgus and a joint effusion.
+
+![Figure 52-1: Knee x-ray with severe lateral compartment narrowing, genu valgus, and joint effusion (p. 783)](hazzard8e_ch52_figure52-1.webp)
+
+Figure 52-2 (p. 783): hand x-ray with narrowed finger joints and possible central erosions that suggest erosive osteoarthritis.
+
+![Figure 52-2: Hand x-ray with narrowed DIP and PIP joints and possible central erosions (p. 783)](hazzard8e_ch52_figure52-2.webp)
+
 Plain radiographs miss early OA and compress three-dimensional joints into two dimensions, so multiple views are needed. **Magnetic resonance imaging (MRI)** detects preradiographic cartilage loss, synovitis, and meniscal tears in research. However, MRI is unnecessary for clinical diagnosis.
 
 ### Laboratory tests and synovial fluid
@@ -145,14 +153,6 @@ Are atypical features, stiffness over 1 hour, or an inflammatory effusion presen
 yes: Perform arthrocentesis (OA shows under 2,000 WBC/mm3 and no crystals) and targeted labs or radiographs to exclude mimics (p. 783)
 no: Diagnose OA clinically without routine MRI or inflammatory blood tests and start multimodal care (p. 783)
 ```
-
-Figure 52-1 (p. 783): knee x-ray with severe narrowing of the lateral compartment, genu valgus and a joint effusion.
-
-![Figure 52-1: Knee x-ray with severe lateral compartment narrowing, genu valgus, and joint effusion (p. 783)](hazzard8e_ch52_figure52-1.webp)
-
-Figure 52-2 (p. 783): hand x-ray with narrowed finger joints and possible central erosions that suggest erosive osteoarthritis.
-
-![Figure 52-2: Hand x-ray with narrowed DIP and PIP joints and possible central erosions (p. 783)](hazzard8e_ch52_figure52-2.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=52#p782">Hazzard p. 782–784</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>

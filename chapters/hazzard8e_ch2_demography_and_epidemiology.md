@@ -122,27 +122,27 @@ The older age groups have higher disease rates in 2020, which could be inappropr
 
 In the past decade, the 65-and-older population has grown by 34% (14 million people), in large part due to the aging Baby Boomer generation, the first of whom turned 65 in 2011. Older adult women have and will continue to outnumber similarly aged men, though as shown in Figure 2-4 the sex differences in life expectancy will modestly narrow over the next four decades. For every 100 women aged at least 65, there will be 82 men in 2030 and 86 men in 2060. The sex ratio among centenarians will remain 2:5 (40 to 100) in favor of women for the next 40 years. These sex ratios reflect sex assigned at birth, and not gender identity.
 
+![Figure 2-4](hazzard8e_ch2_figure-2-4_p28.webp)
+
+*FIGURE 2-4. Protected number of men living per 100 women at 65, 85, and 100 years and older. (Data from Vespa J, Medina L, Armstrong DM. Demographic Turning Points for the United States: Population Projections for 2020 to 2060. Current Population Reports, P25-1144. Washington DC: US Census Bureau; 2020.)* *[sic — the figure's own title gives "Projected"]*
+
 The majority of men, but not women, aged 65 and older are married. Among men aged 65 and older, 70% are married, 12% are divorced, and 12% are widowed. Among women aged 65 and older, 44% are married, 15% are divorced, and 34% are widowed. Women are more likely to outlive their husbands because of the longer life expectancy of women; 72% of women aged 85 and older are widowed. Living situation is determined by health, financial factors, and widowhood. The majority (68%) of adults aged 65 and older live with family, and about a quarter (26%) live alone.
 
 ### Minority Aging
 
 The older population is becoming more diverse in the United States. Non-Hispanic White adults made up 77% of those aged at least 65 in 2017, but are expected to make up only 55% of older adults by 2060 as seen in Figure 2-5. All racial/ethnic groups are expected to increase proportional to non-Hispanic White older adults, with the greatest increases projected among Hispanic adults age 65 and older. Black and Hispanic populations tend to shoulder a disproportionate burden of morbidity and disability compared with their White counterparts. For example, among adults aged 65 and older, 46% of Black adults had a disability compared with 33% of Asian and 38% of White adults. Among those who reported Hispanic origin, 42% had a disability compared with 38% of those who were not Hispanic. The higher burden of poor health in these communities reflects the unequal conditions in which Black and Hispanic populations live. Only 7.2% of White adults aged 65 and older live in poverty, compared with 13% of Asian and 16% of Black Americans. Among those who report Hispanic origin, 18% fall below the poverty line. Educational attainment follows similar patterning, with only 73%, 74%, and 52% of Asian, Black, and Hispanic adults age 65 and older reporting a high school education, compared with 89% of White older adults.
 
+![Figure 2-5](hazzard8e_ch2_figure-2-5_p28.webp)
+
+*FIGURE 2-5. Percent distribution of the U.S. population aged 65 and older by race and ethnicity, 2017, 2020, 2030, 2040, 2050, 2060. (Data from the US Census Bureau, 2017 National Populations Projections Tables: Main Series. [https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html](<https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html>).)*
+
 ### Employment
 
 The growth of the older population has led to an increase in the non-working-age population (0–14 and 65 and older) relative to the working-age population (aged 15–64). The ratio of non-working-age to working-age people, which demographers term the dependency ratio, has grown from 49 in 2010 to 54 in 2019. Dependency ratios offer a unique perspective on the nation’s aging. However, this statistic provides limited insight into the economic repercussions, as many older adults remain in the labor force well past 65. Moreover, many older adults have accumulated financial <a id="p28"></a>**[p. 28]** assets and asset transfer may mitigate this dependency ratio.
 
-![Figure 2-4](hazzard8e_ch2_figure-2-4_p28.webp)
-
-*FIGURE 2-4. Protected number of men living per 100 women at 65, 85, and 100 years and older. (Data from Vespa J, Medina L, Armstrong DM. Demographic Turning Points for the United States: Population Projections for 2020 to 2060. Current Population Reports, P25-1144. Washington DC: US Census Bureau; 2020.)* *[sic — the figure's own title gives "Projected"]*
-
 Among those 65 and older, 22% of men, and 14% of women remained in the labor force in 2016 in the United States. These numbers decreased with age; only 3.7% of men and 1.5% of women age 85 and older remained in the labor force.
 
 Temporal trends demonstrate that the years spent working and in retirement have changed dramatically. Based on estimates from the Organization for Economic Cooperation and Development (OECD), in 1960, men in developed countries could expect to spend 46 years in the labor force and about 1 year in retirement. By 2005, years in the labor force had decreased to 36, whereas years in retirement had increased to 14. The striking increase in the number of years people can expect to live after retirement are primarily driven by the gains in life expectancy. There was a trend toward earlier retirement near the end of the twentieth century, although this trend has slowed or reversed in recent years.
-
-![Figure 2-5](hazzard8e_ch2_figure-2-5_p28.webp)
-
-*FIGURE 2-5. Percent distribution of the U.S. population aged 65 and older by race and ethnicity, 2017, 2020, 2030, 2040, 2050, 2060. (Data from the US Census Bureau, 2017 National Populations Projections Tables: Main Series. [https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html](<https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html>).)*
 
 ## MORTALITY
 
@@ -183,7 +183,15 @@ Mortality rates declined by 21% among all ages between 1935 and 2017. The reduct
 
 The elevated prevalence of chronic conditions in older adults corresponds to the patterning of older adult mortality. As observed in Figure 2-6, the mortality rates increase for the leading causes of death with advancing age. As the most striking example, the estimated Alzheimer’s mortality is less than 1 per 100,000 among people younger than 65 and 350 per 100,000 among people between the ages of 80 and 84. The only leading cause not following a consistent age-gradient is death related to accidents. Fatal accidents appear highest among people in their early to mid-80s and second highest among people in their mid to late 50s, with modest declines between the sixth and seventh decades. The most common type of accident also varies between the middle aged (vehicular) and the oldest old (falls).
 
+![Figure 2-6](hazzard8e_ch2_figure-2-6_p30.webp)
+
+*FIGURE 2-6. Age-specific death rates for leading cause of death in the older population, United States, 2017. (Data from CDC/NCHS, National Vital Statistics System, Mortality 2017. National Center for Health Statistics; 2018. [https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf](<https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf>).)*
+
 Figure 2-7 illustrates how cancer mortality rates peaked among the oldest old of both sexes at the turn of the twenty-first century. Men were disproportionately affected. In 1990, there were more than 500 cancer-related deaths per million men among both the 75 to 84 and 85+ age groups. *[sic — the book's own Figure 2-7, p. 30, gives deaths per 100,000 population]* Partially a consequence of better prevention of fatal events such as heart failure and stroke, more men seem to be surviving until oldest age in order to die from advanced-stage cancer. This is among the many factors, now partially understood, that account for the 33% increase in cancer mortality among men aged at least 85 between 1950 and 2016. More research is needed to determine much of this disparity is due to sex hormone differences or to gender differences in health behaviors such as preventative screening.
+
+![Figure 2-7](hazzard8e_ch2_figure-2-7_p30.webp)
+
+*FIGURE 2-7. Mortality rate for malignant neoplasms by age, sex, and year: United States, 1950–2016. (Data from National Center for Health Statistics; 2017. https://www.cdc.gov/nchs/data/hus/2017/024.pdf.)*
 
 ## CHRONIC HEALTH CONDITIONS
 
@@ -193,15 +201,7 @@ The most common chronic conditions among Medicare beneficiaries aged 65 and olde
 
 It is important to note that these prevalence estimates were based on Medicare claims, and thus would not capture undiagnosed conditions. Discrepancies between claims-based estimates and true prevalence of conditions are highest for asymptomatic conditions, such as hypertension and hyperlipidemia, and in marginalized populations, <a id="p30"></a>**[p. 30]** such as individuals experiencing homelessness, those who are incarcerated, and those who reside in long-term care.
 
-![Figure 2-6](hazzard8e_ch2_figure-2-6_p30.webp)
-
-*FIGURE 2-6. Age-specific death rates for leading cause of death in the older population, United States, 2017. (Data from CDC/NCHS, National Vital Statistics System, Mortality 2017. National Center for Health Statistics; 2018. [https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf](<https://www.cdc.gov/nchs/data/dvs/lcwk/lcwk1_hr_2017-a.pdf>).)*
-
 Population-based surveys and epidemiologic cohort studies can provide more accurate estimates. These types of studies may use a combination of testing, examinations, and medical record review to more accurately diagnose chronic conditions. However, even these studies do not reach marginalized populations.
-
-![Figure 2-7](hazzard8e_ch2_figure-2-7_p30.webp)
-
-*FIGURE 2-7. Mortality rate for malignant neoplasms by age, sex, and year: United States, 1950–2016. (Data from National Center for Health Statistics; 2017. https://www.cdc.gov/nchs/data/hus/2017/024.pdf.)*
 
 <a id="p31"></a>**[p. 31]**
 
@@ -301,9 +301,17 @@ These statistics not only represent a high burden of morbidity for patients, but
 
 The prevalence of cardiovascular disease, which includes heart failure, stroke, and coronary heart disease, rises sharply with age. Figure 2-10 illustrates the age-specific prevalence of these conditions among men and women. All increase with age, with coronary heart disease demonstrating the sharpest increase, reaching over 30% in men and 25% in women.
 
+![Figure 2-10](hazzard8e_ch2_figure-2-10_p34.webp)
+
+*FIGURE 2-10. Prevalence of heart failure, stroke, and coronary heart disease (CHD) by sex and age in the United States. (Data from the National Health and Nutrition Examination Survey, 2013–2016. https://wwwn.cdc.gov/nchs/nhanes/Default.aspx.)*
+
 ### Cancer
 
 The incidence rate for most cancers rises with age, although some, such as prostate, breast, uterine, and lung cancer, decline in the oldest age groups as seen in Figure 2-11. Incidence data are available nationally from the Surveillance, Epidemiology, and End Results (SEER) survey of cancer registries. In both men and women, sex-specific cancers, prostate in men and breast in women, have the highest incidence rates, peaking in adults in their early 70s.
+
+![Figure 2-11](hazzard8e_ch2_figure-2-11_p35.webp)
+
+*FIGURE 2-11. Incidence rates of specific cancers in men (top panel) and women (bottom panel) by age. (Data from SEER Cancer Statistics Review 1975–2017. Surveillance, Epidemiology and End Results Program, National Cancer Institute. https://seer.cancer.gov/csr/1975_2017/.)*
 
 ### Sensory Impairments
 
@@ -317,10 +325,6 @@ Older adults frequently report preservation of functional and cognitive health a
 
 The terminology used to describe functional health is complex, so we begin with a brief overview. Functional health is a broad term that is often defined as an individual’s ability to perform activities in their daily lives, including both simple and complex activities. Disability is defined as difficulty completing usual activities, and is frequently assessed through difficulty or inability to complete one’s activities of daily living (ADLs): activities essential for self-care (eg, bathing, dressing oneself, using the toilet) (see Chapter 42). The distinction between difficulty and inability is meaningful and has led to variation in disability estimates across studies. Instrumental activities of daily living (IADLs) refer to the activities that allow an individual to remain independent in the community (eg, driving, shopping, preparing food). Preceding the onset of a disability is often a functional limitation, which refers to a restriction in basic physical action, such as difficulty crouching or kneeling. Mobility limitation refers to difficulty in walking or climbing stairs and is often measured by self-report. However, <a id="p34"></a>**[p. 34]** some experts have defined dismobility as a measured gait speed less than 0.6 m/s or inability to walk 400 meters.
 
-![Figure 2-10](hazzard8e_ch2_figure-2-10_p34.webp)
-
-*FIGURE 2-10. Prevalence of heart failure, stroke, and coronary heart disease (CHD) by sex and age in the United States. (Data from the National Health and Nutrition Examination Survey, 2013–2016. https://wwwn.cdc.gov/nchs/nhanes/Default.aspx.)*
-
 Physical performance measures include objective measures of physical function such as walking, balance, and strength. One of the most common tools for evaluating physical performance is the Short Physical Performance Battery (SPPB), which includes a 4-meter gait speed test, chair stands as a measure of lower body strength, and balance.
 
 ### Epidemiology of Disability
@@ -328,10 +332,6 @@ Physical performance measures include objective measures of physical function su
 Data from Medicare beneficiaries demonstrate the striking impact of age on the prevalence of disability and residence in a long-term care facility (Figure 2-12). With each decade of ascending age, the proportion of those with no disability drops from 66% in adults 65 to 74 years old to only 27% in adults 85 years and older. In this survey, disability was defined as serious difficulty hearing, seeing, concentrating, remembering, or making decisions, walking or climbing stairs, dressing or bathing, or with errands. Moreover, the prevalence of two or more disabilities increases from 15% to 38% in the same age groups, respectively. Notably, the prevalence of adults living in a long-term care facility reaches 13% among those aged 85 and older. These same data show modest sex differences, with women being more likely to have prevalent disability than men. Figure 2-12 also demonstrates disparities by race/ethnicity, with White non-Hispanic adults having the lowest prevalence of disability compared to Black non-Hispanic and Hispanic adults, yet the highest prevalence of long-term care.
 
 <a id="p35"></a>**[p. 35]**
-
-![Figure 2-11](hazzard8e_ch2_figure-2-11_p35.webp)
-
-*FIGURE 2-11. Incidence rates of specific cancers in men (top panel) and women (bottom panel) by age. (Data from SEER Cancer Statistics Review 1975–2017. Surveillance, Epidemiology and End Results Program, National Cancer Institute. https://seer.cancer.gov/csr/1975_2017/.)*
 
 ![Figure 2-12](hazzard8e_ch2_figure-2-12_p35.webp)
 

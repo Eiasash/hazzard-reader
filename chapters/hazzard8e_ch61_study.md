@@ -111,7 +111,7 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 | N-methyl-D-aspartate (NMDA) antagonist | Amantadine (100–200 mg twice daily) | **Peak-dose dyskinesia**; mild tremor | Confusion, hallucinations, livedo reticularis, renal dosing |
 | Antimuscarinics | Trihexyphenidyl, benztropine | Tremor in younger patients (limited efficacy) | **Avoid >70 yr** (delirium, cognitive decline, retention) |
 
-**Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias. **Deep brain stimulation (DBS)** of the subthalamic nucleus (STN) or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor**, best in patients with **intact cognition**, no significant speech or gait difficulty, no depression with suicidal ideation, and no atypical parkinsonism (features that resist levodopa, except tremor, also resist DBS). **Continuous levodopa-carbidopa intestinal gel** (via percutaneous gastrojejunostomy) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable.
+**Device-assisted and surgical therapy:** Consider when **≥6 levodopa doses/day** fail to control disabling off-time or dyskinesias. **Deep brain stimulation (DBS)** of the subthalamic nucleus (STN) or GPi treats **levodopa-responsive motor fluctuations and medication-refractory tremor**, best in patients with **intact cognition**, no significant speech or gait difficulty, no depression with suicidal ideation, and no atypical parkinsonism (features that resist levodopa, except tremor, also resist DBS). **Continuous levodopa-carbidopa intestinal gel** (via percutaneous gastrojejunostomy) or subcutaneous foslevodopa/apomorphine infusion bypasses gastric emptying for severe fluctuations when DBS is unsuitable; in Israel subcutaneous apomorphine is registered for disabling "off" periods that oral drugs do not control<span class="study-source-link"> (Ministry of Health, APO-go label)</span>.
 
 Table 61-6 (p. 945): the dyskinesias, on-off fluctuations, sleepiness and mental changes that develop in Parkinson disease.
 
@@ -135,7 +135,7 @@ Table 61-7 (p. 947): nondopaminergic drugs by the symptom they treat.
 
 *[sic — avoid antimuscarinics after age 70 (p. 947)]*
 
-> **Note.** The psychosis row lists clozapine and quetiapine only. Pimavanserin 34 mg once daily is another option; unlike quetiapine, it has prospective clinical trial data supporting its efficacy for psychosis in PD (p. 946).
+> **Note.** The psychosis row lists clozapine and quetiapine only; the text adds pimavanserin 17 mg once or twice daily, which, unlike quetiapine, has prospective clinical trial data supporting its efficacy for psychosis in PD<span class="study-source-link"> (<a href="?chapter=61#p946">p. 946</a>)</span>. Its label dose is 34 mg once daily, and it prolongs the QT interval<span class="study-source-link"> (Nuplazid prescribing information, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p945">pp. 945–948</a> (<a href="?chapter=61#book-table-61-7">Table 61-7</a>), <a href="?chapter=59#p912">Chapter 59 p. 912</a>; Ham's 8e, ch. 53, pp. 584, 588.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-dac49a0a832949e5496bfde8,mcq-d1250479506c48ee2bf3b920,mcq-fb38ffdddc5df94e127de7f1,mcq-b722617aa8858adb7209c45d">Asked 5x · 2026, 2024, 2022, 2021</a></p>

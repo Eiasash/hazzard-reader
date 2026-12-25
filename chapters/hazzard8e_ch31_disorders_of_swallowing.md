@@ -169,6 +169,12 @@ Age-related changes in the generation of lingual pressure also define presbyphag
 
 *FIGURE 31-6. Model for interactions of aging effects leading to clinical outcomes of dysphagia. The onset of sarcopenia along with other factors leads to presbyphagia, or age-associated changes in swallowing, in healthy older adults. When older adults experience comorbid age-related disease or conditions, such as stroke or dementia, they are at increased risk for the development of dysphagia. Dysphagia is associated with a variety of negative health outcomes, including dehydration, malnutrition, and pneumonia, that increase the risk for hospital readmissions, morbidity, and even death.*
 
+**In words (Figure 31-6)**
+
+1. Aging: Sarcopenia, Presbyphagia, Comorbidities, Dysphagia; then Pathology.
+2. Pathology: Dehydration, Malnutrition, Pneumonia; then Impact.
+3. Impact: Readmission, Morbidity, Mortality.
+
 ![Figure 31-7](hazzard8e_ch31_figure-31-7_p443.webp)
 
 *FIGURE 31-7. Healthy old swallowing documented with videofluoroscopy. A. Bolus in mouth ready for swallowing. B. Bolus pooled in vallecula and pyriform sinus during delayed onset of pharyngeal response. C. Bolus cleared of material when the swallow is completed. (Adapted with permission from Robbins J. Normal swallowing and aging. Semin Neurol. 1996;16[4]:309–317.)*
@@ -415,10 +421,6 @@ Traditionally, interventions for dysphagia in older patients are compensatory in
 **Diet modification** The most common compensatory intervention is diet modification, a totally passive environmental adaptation. Withholding thin liquids such as water, tea, or coffee, which are most easily aspirated by older adults, and restricting liquid intake to thickened liquids is almost routine in nursing homes in an attempt to minimize or eliminate thin-liquid aspiration, presumably the precedent to the long-term related outcome, which is pneumonia. Despite the huge impact these seemingly unappealing practices may have on patient QOL, they have been commonly implemented in the absence of efficacy data.
 
 Both chin-down posture and thickened liquids (nectar and honey viscosity) have been shown to be effective <span id="ch31-thickening"></span>for patients with Parkinson disease and/or dementia. In the short term, aspiration is reduced with honey-thick liquids as compared with both nectar-thick and chin-down posture interventions. Both chin-down posture and thickened liquids were equally effective in pneumonia prevention over 3 months. *[sic — the trial behind this sentence (Robbins et al., Ann Intern Med 2008) found no significant difference in 3-month pneumonia between chin-down posture and thickened liquids (9.8% vs 11.6%; hazard ratio 0.84, 95% CI 0.49–1.45; P = 0.53) and had no untreated control group, so it did not show that either intervention prevents pneumonia.]*
-
-> Current practice (not the book): drink and food textures are now named by the IDDSI framework, one continuum of 8 levels (0–7: drinks 0–4, foods 3–7), instead of "nectar-thick" and "honey-thick"; Israel's Ministry of Health adopted the IDDSI terminology on 09.05.2021 — Cichero et al., Dysphagia, 2017; Israel Ministry of Health, 2021.
-
-> Current practice (not the book): in the same trial, more patients assigned to thickened liquids than to chin-down posture had dehydration (6% vs 2%), urinary tract infection (6% vs 3%) and fever (4% vs 2%), so intake, hydration and acceptability are monitored — Robbins et al., Ann Intern Med, 2008.
 
 Additional diet modifications include a pureed diet and a soft food diet in which the bolus maintains itself in a cohesive mass during transit but has more texture than the pureed diet. The use of sauces and gravies to minimize the formation of dry particles that may easily be misdirected into the airway is a common practice. Other strategies are also available, so the dietitian should work closely with the team to ensure that the safest diet is provided and that it is effective in maintaining adequate nutrition and hydration, while also acceptable to patients in order to enhance compliance.
 

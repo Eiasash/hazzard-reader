@@ -242,7 +242,7 @@ intravenous fluids (eg, 5% dextrose normal saline without potassium).
 
 For individuals in more severe hypothermia (core temperatures under 32°C or 90°F), active core rewarming is necessary. A variety of techniques are available, with peritoneal dialysis rewarming by rapid instillation and removal of warm (40°C or 104°F) potassium-free dialysate representing the most practical solution in most institutions. It can provide safe core warming within six to eight fluid exchanges. Mediastinal lavage involves a major surgical procedure, while extracorporeal circulation requires special equipment and carries risks of hypotension and heparin-induced hemorrhage. Gastric lavage using balloons filled with warm fluid is simple, yet rate of warming may be slow and pharyngeal irritation may induce arrhythmias.
 
-> Current practice (not the book): active rewarming is indicated below 32°C and also for cardiovascular instability, age extremes, CNS dysfunction, hormone insufficiency or suspected secondary hypothermia; active external rewarming uses forced-air blankets, heat is not applied to the extremities (afterdrop), and extracorporeal life support is considered in severe hypothermia — Harrison 22e, p. 3770, 2025.
+> Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming with forced-air blankets on the trunk, also above 32°C in the very old or unstable; consider extracorporeal support when severe — Harrison 22e, p. 3770, 2025.
 
 ### Raised Ambient Temperature
 
@@ -275,7 +275,7 @@ illness may keep some older adults from seeking assistance and from taking sensi
 
 Immediate on-site management must include removal of clothing, cooling the patient’s skin with cold water or ice packs, and transfer to a cooler setting. Cool intravenous fluids should be considered, as oral hydration may lead to aspiration. Other effective cooling techniques include ice water baths, cold water gastrointestinal lavage, or the administration of cool water followed by warm air to promote evaporation. Irrespective of the technique chosen, speed is of the essence with careful continuous monitoring in order to prevent hypothermic overshoot. Careful fluid balance management and cardiovascular monitoring are also essential. However, given the high prevalence and mortality associated with heatstroke, preventive measures are extremely important. Above all, vulnerable older adults, as well as their families and neighbors, must be educated regarding both the seriousness of this problem and commonsense strategies, which can help reduce its toll.
 
-> Current practice (not the book): cool classic heatstroke by spraying cool water on the skin with fans and ice packs to neck, axillae and groin; ice-water immersion is best established for young exertional heatstroke, cold IV fluids and lavage are rarely indicated, and active cooling stops at about 38–39°C — Harrison 22e, p. 3775, 2025.
+> Current practice (not the book): Exam: any fast method, such as an ice-water bath, cold gastrointestinal lavage, or cool water with warm air. Now: for classic heatstroke, cool-water spray, fans and ice packs to neck, axillae and groin; immersion is for young athletes — Harrison 22e, p. 3775, 2025.
 
 ### Orthostasis, Meals, and Hypovolemia
 
@@ -317,7 +317,7 @@ As a result of the above changes, older adults tend to have greater difficulty i
 
 > *[sic — Hyperglycemia causes hypertonic, translocational hyponatremia. Pseudohyponatremia is a measurement artifact seen with marked lipid or protein excess when sodium is measured by an indirect assay.]* [European hyponatremia guideline, 2014](https://www.weds-wales.co.uk/wp-content/uploads/2020/12/hyponatraemia-guidelines.pdf).
 
-> Current practice (not the book): plasma sodium falls by about 1.6–2.4 mmol/L for every 100 mg/dL (5.6 mmol/L) rise in glucose — Harrison 22e, p. 350, 2025.
+> Current practice (not the book): Exam: for each 100 mg/dL of glucose above 100 mg/dL, add 1.5 mmol/L to the measured sodium. Now: add 1.6 to 2.4 mmol/L, which an official 2023 key also used — Harrison 22e, p. 350, 2025.
 
 <a id="p587"></a>**[p. 587]**
 
@@ -329,7 +329,7 @@ As a result of the above changes, older adults tend to have greater difficulty i
 
 Most instances of hyponatremia are mild and asymptomatic with serum sodium ranging between 130 and 135 mEq/L. The benefits of correcting such mild asymptomatic cases by stopping potentially offensive medications or use of mild fluid restriction remain unclear. Severe symptomatic hyponatremia is a medical emergency warranting immediate treatment, no matter what the underlying cause is. The goal for treatment is to raise the serum sodium to a level where life-threatening symptoms abate, generally aiming for an increase of no more than 8 mEq/L within the first 24 hours. The rate at which such an increase is most safely accomplished remains an area of intense study with some advocating a rapid increase followed by stabilization while others recommend a steady gradual increase over the 24-hour period. The mechanism for achieving this increase will very much depend on the underlying cause. Patients afflicted with SIADH, with a high urine osmolality, respond most effectively to hypertonic saline with or without the use of a loop diuretic to enhance free water excretion. Hypovolemic individuals will respond to 0.9% saline with correction of the hyponatremia. Hypervolemic individuals such as those with heart failure will respond to a combination of high-dose loop diuretic and water restriction. In contrast, individuals who are already excreting a dilute urine may be able to correct themselves without specific intervention. In all circumstances, frequent monitoring of serum sodium is critical to ensure adequate but not excessive correction of the serum sodium within the critical first 24-hour period.
 
-> Current practice (not the book): severe symptoms are treated with a 3% saline bolus (100–150 mL, repeated up to twice) aiming at a 4–6 mmol/L rise; chronic SIADH without severe symptoms is treated first with fluid restriction, then urea or a low-dose loop diuretic with salt; the European guideline does not recommend / recommends against vasopressin receptor antagonists (vaptans) in moderate or profound hyponatraemia, whereas tolvaptan (started in hospital and limited to <1–2 months) is a US/Harrison option for persistent SIAD after fluid restriction, furosemide, and salt fail — European hyponatraemia guideline, 2014 (7.4.3.4–7.4.3.5); Harrison 22e, p. 351.
+> Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: that only for severe symptoms; otherwise fluid restriction, then urea or a low-dose loop diuretic with salt; vaptans last, if at all — European hyponatraemia guideline, 2014; Harrison 22e, p. 351, 2025.
 
 ### Hypernatremia
 
@@ -359,8 +359,6 @@ ADH, antidiuretic hormone; GI, gastrointestinal; NSAIDs, nonsteroidal anti-infla
 <a id="p588"></a>**[p. 588]**
 
 individuals are frequently unable to concentrate the urine maximally, thus obligating more water losses through renal excretion. One common clinical scenario associated with the development of hypernatremia is an older individual debilitated by stroke or other major limitation to mobility rendering them unable to obtain fluids. Other situations include severe diarrhea leading to profound intestinal fluid losses, advanced chronic kidney disease, or uncontrolled diabetes mellitus with severe polyuria. More rarely, partial or complete central diabetes insipidus will develop in the setting of head trauma after a fall or surgery.
-
-> Current practice (not the book): central diabetes insipidus is now called arginine vasopressin deficiency (AVP-D), and nephrogenic diabetes insipidus AVP resistance — Harrison 22e, p. 3016, 2025.
 
 ***Renal Concentrating Capacity*** The renal response to hypernatremia is elaboration of a low-volume, highly concentrated urine, generally with a urine output of less than 20 mL/h and a urine osmolality of greater than 600 mOsm/kg. If the hypernatremic person exhibits this response, then the cause of the hypernatremia is extrarenal water losses such as diarrhea or inability to obtain water to drink due to immobility. Diagnostic and therapeutic efforts should be directed toward determination of the cause of the failure to obtain adequate fluid or the cause of the extrarenal fluid loss. If the hypernatremic person has polyuria with a urine output greater than 50 to 100 mL/h and/or a urine osmolality of 300 mOsm/kg or less, then the cause is likely renal loss of water due to an osmotic diuresis as is seen commonly with uncontrolled diabetes mellitus or insipidus. *[sic — diabetes insipidus, which causes a water diuresis rather than an osmotic diuresis]*
 

@@ -126,7 +126,7 @@ Because aides lead daily walks, **safety exclusions** define appropriate candida
 - Inability to follow one-step commands
 - Inability to walk
 
-> Current practice (not the book): An 8-hospital trial (≥60 years) lowered skilled nursing discharge (8% versus 13%). Adjusted odds ratio was 0.6. Length of stay (rate ratio 1.0) and falls (odds ratio 0.8) stayed unchanged. — Hastings et al., 2023.
+Participants were less likely to be discharged to a skilled nursing facility. Length of stay and falls did not change<span class="study-source-link"> (Hastings et al., 2023)</span>.
 
 ### Perioperative geriatric care models
 
@@ -255,9 +255,7 @@ Teams aim for a **first home visit within 24 to 72 hours** after discharge. They
 
 ### Hospital at Home
 
-**Hospital at Home** provides episodic acute hospital-level care at home for selected acute illnesses. It delivers daily clinician visits, intravenous therapy, and monitoring instead of inpatient admission.
-
-> Current practice (not the book): In one small randomized trial (91 patients), Hospital at Home cut acute costs 38%, sedentary time, and 30-day readmissions (7% versus 23%). In a review of 20 trials, six-month residential care probably fell (RR 0.53), with probably little or no difference in mortality (RR 0.88). — Levine et al., 2020; Edgar et al. (Cochrane), 2024.
+**Hospital at Home** provides episodic acute hospital-level care at home for selected acute illnesses. It delivers daily clinician visits, intravenous therapy, and monitoring instead of inpatient admission. In older patients it probably lowers costs and later moves to residential care<span class="study-source-link"> (Cochrane review, 2024)</span>.
 
 ### Community Aging in Place: Advancing Better Living for Elders
 

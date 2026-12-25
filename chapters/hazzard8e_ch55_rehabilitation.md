@@ -44,6 +44,13 @@ In 2001, the WHO released the _International Classification of Functioning, Disa
 
 > *FIGURE 55-1. Schematic of the Nagi disablement model with definitions. The first disablement model was described by Nagi in the early 1960s. The initial disablement model focused on a linear progression to disability and has been replaced over time with new models such as the International Classification of Functioning, Disability, and Health (ICF). Importantly, the Nagi model was the first attempt to describe the process of disability.*
 
+**In words (Figure 55-1)**
+
+1. **Active pathology**: Normal cellular processes and homeostatic efforts to return to normal state are interrupted; then
+2. **Impairment**: Loss or abnormality at the organ or tissue level; then
+3. **Functional limitation**: Have physical or mental limitation at the individual level; then
+4. **Disability**: Have physical or mental limitation in a social context (ie, socially defined roles or tasks).
+
 Using the ICF model, we could describe an older woman, who has a history of osteoarthritis of the knees and hypertension, who presents to rehabilitation after a hip fracture. She lives alone in a second-floor apartment and has a daughter who lives at a distance 6 hours away. The patient has a large circle of friends and regularly attends social gatherings at the local senior center. **Figure 55-3** <a id="p819"></a>**[p. 819]** demonstrates how this patient’s problems might be placed in the ICF model, with the goal of generating hypotheses about the best treatment options. Important issues include not only improving the patient’s strength and walking ability but also addressing where she will live after discharge and how to keep her active in her community. Understanding the relationships between the different components and addressing them is the key to a successful rehabilitation.
 
 It is believed by many that the ICF framework has the potential to provide a standard disablement language, which could facilitate dialogue across disciplines. The ICF model attempts to reflect the interactions between different components of health and avoids the linear view of previous models. This framework also looks beyond disease and mortality to focus on how people live with their disabling conditions.
@@ -51,6 +58,15 @@ It is believed by many that the ICF framework has the potential to provide a sta
 ![Figure 55-2](hazzard8e_ch55_figure55-2.webp)
 
 > *FIGURE 55-2. International Classification of Functioning, Disability, and Health (ICF). The latest version of the ICF focuses on the interaction between various factors and the impact these factors have on health and functioning. Prior models focused on disability and portrayed the path to disability as a linear process. This model attempts to incorporate, from a biological, personal, and social perspective, a biopsychosocial view of health. (Reproduced with permission from World Health Organization. _Towards a Common Language for Functioning, Disability and Health._ Geneva, Switzerland: ICF; 2002.)*
+
+**In words (Figure 55-2)**
+
+1. **Health condition** (Diseases, disorders, injuries, or aging): two-way arrows connect to, then back from, **Body functions and structures**, **Activity**, and **Participation**.
+2. **Body functions and structures** (Physiologic functions and anatomic parts of body): two-way arrow to, then back from, **Activity**; also connected by two-way arrows to **Health condition** above and to **Environmental factors** and **Personal factors** below.
+3. **Activity** (Execution of a task or action): two-way arrows to, then back from, **Body functions and structures** and **Participation**; also connected by two-way arrows to **Health condition** above and to **Environmental factors** and **Personal factors** below.
+4. **Participation** (Application to a real-life situation): two-way arrow to, then back from, **Activity**; also connected by two-way arrows to **Health condition** above and to **Environmental factors** and **Personal factors** below.
+5. **Environmental factors** (Physical, social, and attitudinal environment in which people live): connected by two-way arrows to, then back from, **Body functions and structures**, **Activity**, and **Participation**.
+6. **Personal factors** (Characteristics of person not part of health condition or illness): connected by two-way arrows to, then back from, **Body functions and structures**, **Activity**, and **Participation**.
 
 <p data-content-block="how-to-read"><strong>How to read the International Classification of Functioning, Disability and Health (ICF)</strong></p>
 
@@ -63,6 +79,15 @@ It is believed by many that the ICF framework has the potential to provide a sta
 ![Figure 55-3](hazzard8e_ch55_figure55-3.webp)
 
 > *FIGURE 55-3. Using the ICF model to describe patient function. This figure demonstrates how a patient’s problems might be placed in the ICF model with the goal of generating hypotheses about the best treatment options. In the case of this patient with osteoarthritis and new hip fracture, the ICF model illustrates how addressing where the patient will live after discharge and how to keep the patient active in the community are as important as improving the patient’s strength and walking ability. Understanding the relationships between the different components and addressing them is the key to successful rehabilitation. (Data from WHO ICF model.)*
+
+**In words (Figure 55-3)**
+
+1. **Health condition:** New hip fracture; Osteoarthritis; Hypertension. Bidirectional arrows connect this box with **Body functions and structures**, **Activity**, and **Participation**.
+2. **Body functions and structures:** Impairment of ambulation due to hip fracture and knee pain. Bidirectional arrows connect this box with **Health condition**, **Activity**, **Environmental factors**, and **Personal factors**.
+3. **Activity:** Unable to walk long distances or climb stairs. Bidirectional arrows connect this box with **Health condition**, **Body functions and structures**, **Participation**, **Environmental factors**, and **Personal factors**.
+4. **Participation:** Missing social events/friends; Worried about remaining in apartment alone. Bidirectional arrows connect this box with **Health condition**, **Activity**, **Environmental factors**, and **Personal factors**.
+5. **Environmental factors:** Lives in second floor apartment; Lives alone, no available caregiver. Bidirectional arrows connect this box with **Body functions and structures**, **Activity**, and **Participation**.
+6. **Personal factors:** Great attitude; Large circle of friends. Bidirectional arrows connect this box with **Body functions and structures**, **Activity**, and **Participation**.
 
 <a id="p820"></a>**[p. 820]**
 
@@ -245,7 +270,7 @@ Neuromuscular stimulation is used to activate muscles addressing treatment goals
 
 An important difference between normal muscle contraction and electrically induced muscle contraction is the order of recruitment of motor units. With normal muscle contraction, the smaller fatigue-resistant motor units are recruited first, followed by larger, fatigable motor units. With electrical stimulation, the larger-diameter fatigable fibers are recruited first. The consequence is that fatigue occurs fairly quickly with neuromuscular stimulation. Providing adequate rest periods and limiting the duration and frequency of contractions are strategies to lessen fatigue.
 
-> Current practice (not the book): reviews of the evidence contend that electrical stimulation recruits motor units in a nonselective, spatially fixed and temporally synchronous pattern rather than in strict reverse order; this pattern contributes to faster fatigue than voluntary contraction. [Gregory and Bickel, Phys Ther 2005 (PMID 15794706)](https://pubmed.ncbi.nlm.nih.gov/15794706/); [Bickel, Gregory and Dean, Eur J Appl Physiol 2011 (PMID 21870119)](https://pubmed.ncbi.nlm.nih.gov/21870119/).
+> Current practice (not the book): Exam: electrical stimulation recruits the larger, fatigable fibers first. Now: it recruits motor units in no order of size, always the same ones and all at once, which tires the muscle. <span class="study-source-link">— [Gregory and Bickel, 2005](https://pubmed.ncbi.nlm.nih.gov/15794706/); [Bickel, 2011](https://pubmed.ncbi.nlm.nih.gov/21870119/)</span>
 
 Electrotherapy used for wound healing involves application of electric current either directly to a wound or to the skin surrounding the wound. Electrical stimulation is approved for Medicare coverage for the treatment of stasis, arterial pressure *[sic — arterial, pressure]*, and diabetic ulcers that have not responded to conventional therapy. Animal and human studies have shown that electrical stimulation increases both DNA and collagen synthesis; directs epithelial, fibroblast, and endothelial cell migration into wound sites; inhibits the growth of some wound pathogens; and increases the strength of scar tissue. The effectiveness of electrical stimulation is demonstrated in randomized controlled trials, with the strongest evidence being demonstrated in the treatment of pressure ulcers.
 
@@ -355,8 +380,6 @@ After a stroke, patients may have a variety of impairments in addition to muscle
 ### Parkinsonism
 
 At this time, there are no guidelines or generally accepted rehabilitation techniques for persons with Parkinson disease. Traditionally, therapy has focused on improving posture, range of motion, exercise capacity, and gait. There is evidence that exercise programs including resistive and <a id="p832"></a>**[p. 832]** flexibility exercises can improve physical function. One review demonstrated improvements in gait speed, balance and freezing episodes with exercise. Another commonly used technique is an external cueing strategy where auditory pacing, use of a walking stick, or visual cues can help improve gait and decrease episodes of freezing for some patients. Because of the success of rhythmic cueing, studies are being done to explore the use of treadmill training as a method to improve the gait pattern of patients with parkinsonism. Results from a systematic review are promising, with improvements in gait speed, stride length, and walking distance being seen. The “Training Big” program is being used increasingly frequently to improve motor performance through the use of repetitive high-amplitude movements. Originally used to amplify voice, studies are reporting significant improvements in gait speed and other functional measures. The long-term benefits of all the exercise interventions are still unknown.
-
-> Current practice (not the book): the American Physical Therapy Association has published a clinical practice guideline for the physical therapist management of Parkinson disease, based on systematic reviews. [Osborne et al., Phys Ther 2022;102(4):pzab302 (PMID 34963139)](https://pubmed.ncbi.nlm.nih.gov/34963139/).
 
 ### Osteoarthritis And Total Joint Replacement
 

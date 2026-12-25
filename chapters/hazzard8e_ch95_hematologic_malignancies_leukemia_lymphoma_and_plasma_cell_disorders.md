@@ -176,8 +176,6 @@ AML is a disease of older adults, with a median age at diagnosis between 68 and 
 
 <a id="p1487"></a>**[p. 1487]**
 
-![Figure 95-1](hazzard8e_ch95_figure-95-1_p1487.webp)
-
 The clinical signs and symptoms of AML can be varied and nonspecific. Patients usually present with evidence of bone marrow failure: anemia, thrombocytopenia, granulocytopenia. Fatigue, dyspnea, bleeding, fever, and infection are common upon presentation. Leukemic infiltration of tissues outside the bone marrow such as liver, spleen, skin, lymph nodes, and central nervous system (CNS) can produce a variety of other symptoms specific to the site of involvement. Some patients present with severe leukocytosis, which can produce symptoms of leukostasis as a result of a large blast fraction in the peripheral blood. Peripheral blood findings range from pancytopenia with or without circulating blasts cells to severe leukocytosis with circulating blasts typically with anemia and thrombocytopenia.
 
 ### Diagnosis
@@ -189,6 +187,8 @@ The presence of mutations in FLT-3 in tumors with normal karyotype is associated
 ### Treatment
 
 If untreated or unresponsive to chemotherapy, AML may be rapidly fatal (median survival < 2 months). The major causes of death are overwhelming infection and hemorrhage related to the disease-associated cytopenias. AML is one of the most dramatic examples of age-related outcome disparity in oncology (Figures 95-1 and 95-2). In general, older adults (commonly defined as age ≥ 60) experience higher morbidity and mortality rates with treatment compared with those younger than 60 years. Concerns regarding the efficacy and toxicity of therapies have resulted in a large proportion of older adults in the United States receiving no therapy for the disease. However, it is clear from both clinical trial and population-based data that chemotherapy can provide a survival benefit over supportive care for many older adults.
+
+![Figure 95-1](hazzard8e_ch95_figure-95-1_p1487.webp)
 
 Age-related treatment disparity is due to both disease and patient-related factors. The biology of AML differs among older adults compared to younger patients. Cytogenetic abnormalities are the most important prognostic factor in AML. As a group, older patients with
 
@@ -490,7 +490,7 @@ Anthracycline. Doxorubicin is one of the most active and essential agents in the
 
 Small Molecule Inhibitors Ibrutinib is a small molecule inhibitor of Bruton tyrosine kinase (BTK), FDA approved for the treatment of CLL and MCL. With longer follow-up, propensity toward bleeding has been identified with consideration for risk-versus-benefit in patients requiring antiplatelet or anticoagulation therapies. Concurrent warfarin is generally contraindicated given interactions with CYP3A inhibitors and inducers. New-onset atrial fibrillation has also been occasionally reported (< 5%).
 
-> Current practice (not the book): Concurrent warfarin or other vitamin K antagonists should not be given with ibrutinib because of elevated risk of major and intracranial hemorrhage rather than solely CYP3A interactions — EMA Imbruvica SmPC, section 4.4. Second-generation covalent BTK inhibitors (acalabrutinib, zanubrutinib) are preferred over ibrutinib for lower atrial fibrillation rates (acalabrutinib also showed lower hypertension and bruising rates in ELEVATE-RR, whereas zanubrutinib had similar rates of other adverse events in ALPINE), and noncovalent pirtobrutinib is approved as monotherapy in adult CLL (including after covalent BTKi, without requiring prior venetoclax) — Harrison 22e, pp. 855–856; EMA Jaypirca SmPC, section 4.1.
+> Current practice (not the book): Exam: ibrutinib or acalabrutinib as the first BTK inhibitor. Now: acalabrutinib or zanubrutinib before ibrutinib, because they cause less atrial fibrillation — Harrison 22e, p. 855, 2025.
 
 Idelalisib is a small molecule inhibitor of PI3 kinase-δ that is FDA approved for patients with CLL/SLL and refractory FL. This drug has been associated with fatal and/or serious hepatotoxicity, severe diarrhea or colitis, pneumonitis, and intestinal perforation. Hepatic abnormalities typically resolve with interruption of drug dosing; patients can frequently resume therapy.
 
@@ -692,7 +692,7 @@ Definition Smoldering myeloma is intermediate between MGUS and symptomatic multi
 
 Pathophysiology (classification) Only 50% of patients with smoldering myeloma progress to require therapy in 5 years (10% risk per year), and 30% are free of progression to myeloma at 10 years. Because of this heterogeneity, subgroups of patients at highest risk for progression from smoldering to overt myeloma were identified, in order to not subject the patient to end-organ damage before initiation of treatment. About 90% of patients with more than 60% plasma cells in their bone marrow progress to multiple myeloma requiring treatment within 2 years, leading to the recent change in myeloma diagnostic criteria: These patients previously diagnosed with smoldering myeloma are now categorized as having multiple myeloma requiring treatment.
 
-> Current practice (not the book): In AQUILA, subcutaneous daratumumab monotherapy reduced progression to active myeloma or death compared with active monitoring in patients with high-risk smouldering myeloma. <span class="inline-cite-group">(<a href="https://pubmed.ncbi.nlm.nih.gov/39652675/">AQUILA</a>)</span>
+> Current practice (not the book): Exam: watch smoldering myeloma, early lenalidomide being only an emerging option; now: daratumumab injections are approved for high-risk disease, and the rest are still watched. <span class="study-source-link">— EMA, 2026; EHA–EMN, 2025; [AQUILA](https://pubmed.ncbi.nlm.nih.gov/39652675/)</span>
 
 **Evaluation** Evaluation should be as for MGUS earlier, but also requires a bone marrow biopsy to determine the percentage of plasma cells in the bone marrow. As with MGUS, bone imaging such as whole-body CT, PET-CT, or whole body MRI to detect lytic lesions is required
 
@@ -753,8 +753,6 @@ Emerging therapies. The entire wealth of emerging treatments, either approved in
 Prevention of complications
 
 Skeletal-Related Events Intravenous bisphosphonates are effective for primary or secondary prevention of skeletal-related events (including pathologic fractures or painful lytic lesions requiring radiation). <span id="ch95-bone-protection"></span>Zoledronic acid and pamidronate are utilized in the United States. Denosumab, the RANK ligand inhibitor, is approved for patients with multiple myeloma and utilized in patients with renal impairment in whom bisphosphonates are contraindicated.
-
-> Current practice (not the book): in renal impairment denosumab carries a greater risk of severe, sometimes fatal hypocalcemia, most often with creatinine clearance below 30 mL/min or dialysis; correct hypocalcemia before starting, supplement calcium and vitamin D, and monitor calcium, especially in the first weeks — Xgeva prescribing information, 2026.
 
 Infection Prophylaxis Patients with multiple myeloma should receive the pneumococcal vaccine and annual influenza vaccinations. Patients receiving certain treatments should receive herpes zoster prophylaxis with acyclovir or valacyclovir. One randomized trial demonstrated a reduction in fever or early death in patients treated with levofloxacin for the first 3 months after diagnosis.
 

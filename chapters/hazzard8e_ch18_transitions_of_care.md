@@ -98,6 +98,17 @@ While a physician has historically been the recipient of hospital discharge summ
 
 Older adults are heavy users of a range of health care services, including acute care stays, postacute care, subacute care, and home health care services. Those with one or more chronic conditions see an average of eight different physicians annually. Figure 18-1 depicts the experience of an older adult receiving care in a series of fragmented systems, where the patient often serves as the only link between providers, and communication and integration between providers are commonly infrequent.
 
+![Figure 18-1](hazzard8e_ch18_figure-18-1_p254.webp)
+
+*FIGURE 18-1. System fragmentation example.*
+
+**In words (Figure 18-1)**
+
+1. Patient's home (Patient falls at home), then Hospital (Treated for hip fracture), then Skilled nursing facility (Undergoes rehabilitation), then Primary care provider clinic (Follow-up on medication changes), then Patient's home (Receives home health therapy).
+2. From Patient's home (Receives home health therapy), bidirectional arrows connect to: Anticoagulation clinic (Blood tests to adjust coumadin); Diabetes clinic (Receives education for monitoring blood glucose levels); Heart failure clinic (Adjust pacemaker).
+3. Across the bottom row (dotted bidirectional arrows): Caregiver, Hospitalist, Nursing home staff, Primary care provider, Physical therapist, Specialists.
+4. Bottom arrow: The patient acts as the only link between fragmented systems. In these systems, high-quality, bidirectional communication between sites is frequently nonexistent.
+
 Older adults experience a variety of transitions of care. Hospital discharge is a particularly vulnerable care transition for older adults and results in an adverse event for approximately one in five adult medical patients within 3 weeks of discharge. Furthermore, nearly 20% of Medicare beneficiaries age 65 and older experience rehospitalization within 30 days of discharge, accounting for over $17 billion in health care spending annually. Patients increasingly discharge to a range of settings following hospitalization,
 
 <a id="p253"></a>**[p. 253]**
@@ -128,10 +139,6 @@ While patients do not always transition between institutional settings, transiti
 High levels of stress and dissatisfaction often characterize experiences of transitions for patients and families. In addition to poor communication between hospital providers,
 
 <a id="p254"></a>**[p. 254]**
-
-![Figure 18-1](hazzard8e_ch18_figure-18-1_p254.webp)
-
-*FIGURE 18-1. System fragmentation example.*
 
 ![Table 18-3](hazzard8e_ch18_table-18-3_p254.webp)
 
@@ -296,8 +303,6 @@ The success of a care transition relies not only on adequate preparation of pati
 Nursing home patients experience a high degree of costly transfers to the hospital setting that may be avoidable through earlier recognition of changes in condition by nursing home staff. These transfers are burdensome for nursing home residents, many of whom may be physically frail and have some degree of cognitive impairment. Interventions to Reduce Acute Care Transfers (INTERACT) is a program that was developed to reduce the frequency of transfers to acute care for nursing home patients by supporting nursing home staff’s ability to identify, assess, and communicate changes in condition. The program consists of a toolkit composed of: (1) a Situation-Background-Assessment-Recommendation (SBAR) tool to support effective communication between nurses and physicians, (2) an early warning tool designed to promote early recognition changes in condition, (3) a hospital transfer review tool to support review of hospitalizations and potentially avoidable causes, and (4) a standardized patient transfer form to communicate key patient information during transfer. INTERACT tools are available for no cost for clinical and educational use at www.interact-pathway.com and consist of a toolkit that supports both education for nursing home staff as well as implementation and data collection support. Data suggest that INTERACT tools can decrease rehospitalizations in engaged facilities that implement the interventions fully.
 
 Several other resources and programs are also available. The Society for Post-Acute and Long-Term Care Medicine/American Medical Directors Association has several relevant tools on its website. A CMS demonstration program involving 7 sites and over 140 nursing homes demonstrated significant reductions in all-cause hospitalizations among long-stay nursing home residents. All of the interventions involved components of the INTERACT program and provided additional on-site personnel to help implement the interventions. Examples of additional interventions included a focus on advance care planning, medication reconciliation, oral health care, and telemedicine. One site that provided on-site nurse practitioners to implement core components of the INTERACT program showed a 30% reduction in all-cause hospitalizations.
-
-> Current practice (not the book): In a subsequent cluster-randomized implementation trial across 85 previously non-using nursing homes (36,717 residents), training and implementation support for **INTERACT tools alone did not significantly reduce all-cause hospitalizations** (−0.13 per 1,000 resident-days, *P* = 0.25), 30-day readmissions (*P* = 0.36), or emergency department visits without admission (*P* = 0.83). Meaningful reductions (such as the 30% decrease in the Missouri Quality Initiative) appear to require pairing structured tools with **embedded on-site clinical capacity** (e.g., full-time advanced practice registered nurses). [Kane et al., *JAMA Intern Med* 2017](https://pubmed.ncbi.nlm.nih.gov/28672291/) · [Rantz et al., *JAMDA* 2017](https://pubmed.ncbi.nlm.nih.gov/28757334/).
 
 ## SPECIAL POPULATIONS
 

@@ -60,6 +60,17 @@ Some social determinants, such as air pollution contributing to asthma and relat
 
 *FIGURE 6-1. Social determinants of health operate within and interact across all levels of the social ecological model.*
 
+**In words (Figure 6-1)**
+
+1. Social Ecological Model Levels (nested from outermost to innermost): Public policy; Community; Organizational; Interpersonal; Individual.
+2. Social Determinants of Health Domains (with Fall Risk Exemplars) linked by two-way arrows to Social Ecological Model Levels:
+3. Health and health care (Examples: Access to geriatrics-focused care which may facilitate fall risk screening and intervention; Funding for public health fall prevention program) then Public policy, Organizational, and Individual (two-way arrows).
+4. Neighborhood and built environment (Examples: Presence of spaces that facilitate exercise as fall prevention measure; Safety of available housing stock) then Public policy and Community (two-way arrows).
+5. Social and community context (Examples: Family and friend networks to provide support with household tasks like shoveling snow) then Interpersonal (two-way arrow).
+6. Economic stability (Examples: Availability of finances for home safety updates and modifications; Home ownership status) then Individual (two-way arrow).
+7. Education (Examples: Knowledge on fall prevention measures; Health literacy for fall prevention educational materials) then Individual (two-way arrow).
+8. Note: Each of these social determinants of health domains can operate at all levels of the social ecological model. This figure shows just some of the social determinants of health operating at different levels when considering fall prevention strategies. Additionally, social determinants of health may interact with each other.
+
 <a id="p97"></a>**[p. 97]**
 
 Social determinants of health can often originate from systems and structures, yet they influence persons and families. The social ecological model provides a helpful visual for appreciating that individuals are situated within a larger context and shaped by these cross-cutting social determinants of health. Social determinants of health can operate within and interact across levels of society (the individual, organization, community, public) as depicted in Figure 6-1. For example, when considering fall prevention strategies for older adults, home modifications may not be an affordable or feasible option for persons who are not home-owners; and though conversations on fall prevention may be operating on a person or individual level, consideration of rental agreements may function at an interpersonal and organizational level, access to affordable housing may occur at a community level, and patterns in home-ownership may be impacted by public policy.
@@ -73,6 +84,31 @@ Older adults may experience age-related health disparities that result from unju
 ![Figure 6-2](hazzard8e_ch6_figure-6-2_p97.webp)
 
 *FIGURE 6-2. The National Institute on Aging health disparities framework helps to recognize the variety of reasons why health disparities exist. (Reproduced with permission from Hill CV, Pérez-Stable EJ, Anderson NA, et al: The National Institute on Aging Health Disparities Research Framework. Ethn Dis. 2015;25(3):245–254.)*
+
+**In words (Figure 6-2)**
+
+1. Top banner: FUNDAMENTAL FACTORS: Ethnicity, Gender, Age, Race, Disability Status, Identity\*.
+2. \*\*Levels of Analyses — four columns spanning down to Lifecourse Perspective:
+3. Environmental:
+   - Geographical and Political Factors: Structural bias; Immigration/documentation; Criminalization; Residential segregation; Urban/rural; Toxins/exposures.
+   - Socioeconomic Factors: Education; Income/wealth; Occupation; Limited English.
+   - Health Care: Access; Insurance; Quality; Literacy; Numeracy.
+4. Sociocultural:
+   - Cultural Factors: Values; Prejudice; Norms; Traditions; Religion; Collective responses.
+   - Social Factors: Institutional racism; Family stress; Financial stress; Occupational stress; Residential stress; Social mobility; Social network.
+   - Psychological Factors: Self concepts; Stigma; Bias; Loneliness; Stereotypes.
+5. Behavioral:
+   - Coping Factors: Active coping; Problem solving; Stress management; Cognitive reframing; Emotional regulation.
+   - Psychosocial Risk/Resilience: Social support; Discrimination; Pessimism; Optimism; Control.
+   - Health Behaviors: Smoking; Anger/violence; Alcohol/drug; Nutrition; Physical activity.
+6. Biological:
+   - Physiological Indicators: Co-morbidities; Cardiovascular; Sympathetic nervous system; HPA axis; Inflammation.
+   - Genetic Stability: Telomere attrition; Epigenetic alteration; Loss of proteostasis.
+   - Cellular Function and Communication: Deregulated nutrient sensing; Mitochondrial dysfunction; Cellular senescence; Cellular stress response; Stem cell exhaustion; Intercellular communication.
+7. Bottom bar spanning all columns: Lifecourse Perspective.
+8. \*Sexual and gender minorities.
+9. \*\*Text within boxes represents examples of related factors.
+
 <a id="p98"></a>**[p. 98]**
 
 > **Note.** Though health disparities often exist for historically disenfranchised populations (eg, Indigenous, Black, or rural populations), a person’s group membership or identity itself does not create health disparities. However, these individuals may be disproportionately impacted or intentionally targeted by systemic, contextual, and relational forces that result in health disparities. To illustrate this point, a common misconception is that race is a risk factor for poor health—for example, that Black identity directly leads to early mortality. However, the true driver in this association is the systemic racism operating at multiple levels that results in the development and perpetuation of a health disparity, for example, shaping access to resources needed for health. Race is a social construct. It is not a biological construct. Yet, this erroneous perception of race as a biological construct remains pervasive across a wide array of venues. Such flawed interpretations support the need for better medical education and training, and the need for wider efforts to address the structural factors that promulgate such errors.
@@ -132,6 +168,27 @@ Applying a life course perspective to health disparities among older adults allo
 ![Figure 6-4](hazzard8e_ch6_figure-6-4_p101.webp)
 
 *FIGURE 6-4. Social determinants of health and health outcomes interact across life course stages and foci. (Data from 2017 National Population Projections Tables: Main Series [https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html](<https://www.census.gov/data/tables/2017/demo/popproj/2017-summary-tables.html>).)*
+
+**In words (Figure 6-4)**
+
+1. Life Stages: Infancy then Childhood and adolescence then Early adulthood then Middle adulthood then Late adulthood.
+2. Example Major Foci: Family then Education then Occupation then Retirement.
+3. Example Social Determinants of Health\* (each shown with dashed horizontal two-way arrows extending across adjacent life stages):
+   - Housing and safety (under Infancy to Childhood and adolescence, with dashed arrows left and right).
+   - Air and water quality (under Infancy to Childhood and adolescence, with dashed arrows left and right).
+   - Psychological stressors (under Early adulthood, with dashed arrows left and right).
+   - Education and income (under Early adulthood, with dashed arrows left and right).
+   - Social connectedness (under Middle adulthood to Late adulthood, with dashed arrows left and right).
+   - Healthcare access (under Middle adulthood to Late adulthood, with dashed arrows left and right).
+4. Example Health Outcomes\*:
+   - Maternal and fetal health (under Infancy to Childhood and adolescence).
+   - Infant mortality (under Infancy to Childhood and adolescence).
+   - Disease burden (under Early adulthood to Middle adulthood, with dashed arrows left and right).
+   - Functional capacity (under Early adulthood to Middle adulthood, with dashed arrows left and right).
+   - Sexual health (under Early adulthood to Middle adulthood, with dashed arrows left and right).
+   - Mental health (under Early adulthood to Middle adulthood, with dashed arrows left and right).
+   - Life expectancy (under Late adulthood).
+5. \*Note: Example social determinants of health and health outcomes are depicted at potential life stages; their timing and duration may vary widely across populations
 
 Life course perspectives have been applied to and investigated in common chronic health conditions, including diabetes, cardiovascular disease, respiratory disease, and specific cancers. Life course perspectives also examine trajectories in both exposures and health, and the intergenerational transmission of exposure-related health determinants. As historical and social structures remain in place across generations, exposures and related health impacts may be experienced across time.
 

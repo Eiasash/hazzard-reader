@@ -103,6 +103,13 @@ When thyroid dysfunction is suspected clinically, the first step is to measure a
 
 > *FIGURE 98-3. Classification of thyroid dysfunction based on thyroid-stimulating hormone (TSH) and free thyroxine (free T4) testing.*
 
+**In words (Figure 98-3)**
+
+1. Clinical Suspicion of Thyroid Dysfunction, then TSH.
+2. From TSH: if Low (Hyperthyroid), then Free T4; if Normal, then Euthyroid; if High (Hypothyroid), then Free T4.
+3. From Low (Hyperthyroid), then Free T4: if High, then Overt; if Normal, then Subclinical hyperthyroid.
+4. From High (Hypothyroid), then Free T4: if Normal, then Subclinical hypothyroid; if Low, then Overt.
+
 <p data-content-block="how-to-read"><strong>How to read the classification of thyroid dysfunction</strong></p>
 
 - **What it is for:** classifies suspected thyroid dysfunction in two laboratory steps.
@@ -262,6 +269,29 @@ Treatment of precipitating factors and supportive therapy for any associated met
 
 **Subclinical hypothyroidism** Subclinical hypothyroidism is defined as a high TSH with a normal level of free T4. The prevalence of subclinical hypothyroidism is 4% in the general population. The prevalence increases with age, to approximately 10% of those aged 65 or higher, and it is more common in women. Follow-up testing and indications for treatment are based on the degree of TSH elevation and patient age, as summarized in **Figure 98-4** . TSH elevations may be transient, due to recovery from silent thyroiditis or from the nonthyroidal illness syndrome. Therefore, repeat testing is recommended in 1 to 3 months if the initial TSH is 4.5 to 14.9 mIU/mL [sic - mU/L; see Figure 98-4] and in 1 to 2 weeks if the initial TSH is 15.0 mIU/mL [sic - mU/L] or higher. The etiologies of subclinical hypothyroidism are the same as overt hypothyroidism, though many older patients without any risk factors for hypothyroidism or antithyroid antibodies are found to have subclinical hypothyroidism. Studies in overt hypothyroidism underscore the difficulty with using symptoms to define the severity of thyroid dysfunction in an older person. The milder physiologic abnormalities of subclinical hypothyroidism result in an even greater diagnostic challenge, particularly given the frequency of hypothyroidism-like symptoms in older people without thyroid disease.
 
+![Figure 98-4](hazzard8e_ch98_figure98-4.webp)
+
+> *FIGURE 98-4. General therapeutic approach to the management of subclinical hypothyroidism in nonpregnant adults. <sup>a</sup>Recommendation is based on an association of subclinical hypothyroidism with increased rates of the outcomes listed and is not based on clinical trial evidence that treatment can reduce these outcomes. (Reproduced with permission from Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_. 2019;322[2]:153–160.)*
+
+**In words (Figure 98-4)**
+
+1. Diagnosis of an elevated serum thyrotropin (TSH) level in a nonpregnant adult.
+2. Confirmation of persistent subclinical hypothyroidism:
+   - Initial thyrotropin level 4.5–14.9 mU/L, repeat measurement and document normal free thyroxine level in 1–3 months.
+   - Initial thyrotropin level ≥15 mU/L, repeat measurement and document normal free thyroxine level in 1–2 weeks.
+3. Treatment initiation considerations (by Thyrotropin level, mU/L, for Patients <65 years and Patients ≥65 years):
+   - Thyrotropin level 0.4–4.4 mU/L (Patients <65 years and Patients ≥65 years): Normal thyrotropin reference range.
+   - Subclinical hypothyroidism, Grade 1, Thyrotropin level 4.5–6.9 mU/L:
+     - Patients <65 years: Measure thyroid peroxidase (TPO) antibodies; Annual follow-up thyrotropin measurement of asymptomatic patients; Consider treatment with levothyroxine (LT4) in patients with Multiple symptoms of hypothyroidism, Positive TPO antibodies, Progressively increasing thyrotropin levels, A plan for pregnancy, or Goiter.
+     - Patients ≥65 years: Treatment is not recommended.
+   - Subclinical hypothyroidism, Grade 1, Thyrotropin level 7.0–9.9 mU/L:
+     - Patients <65 years: Treat with LT4 to reduce risk of fatal stroke and coronary heart disease (CHD) mortalityᵃ.
+     - Patients ≥65 years: Consider treatment with LT4 to reduce risk of CHD mortalityᵃ.
+   - Subclinical hypothyroidism, Grade 2, Thyrotropin level ≥10.0 mU/L (Patients <65 years and Patients ≥65 years): Treat with LT4 to reduce risk of progression to overt hypothyroidism, heart failure, CHD events, and CHD mortalityᵃ.
+4. Treatment follow-up:
+   - If treatment is initiated, measure thyrotropin level in 6 weeks and adjust LT4 dose if necessary.
+   - Once target thyrotropin level is reached, perform annual measurement to confirm that it remains within the target range.
+
 Potential effects of mild thyroid deficiency include hypercholesterolemia, decreased [sic - increased] systemic vascular resistance, and diminished cardiac contractility. There is a dose-response relationship between the degree of TSH elevation and incident risk of cardiovascular disease and heart failure in people with untreated subclinical hypothyroidism. Independently of age, a TSH concentration of 10 mIU/L or higher predicts increased cardiovascular mortality, coronary heart disease, and heart failure. A TSH concentration of 7 mIU/L or higher predicts cardiovascular mortality. However, subclinical hypothyroidism is not associated with fractures, dementia, or depression. Although skeletal muscle function is impaired in hypothyroidism, one study found older individuals with subclinical hypothyroidism to have better physical function than their euthyroid counterparts, and another showed decreased mortality in older individuals with subclinical hypothyroidism. Treatment of subclinical hypothyroidism did not improve fatigue or hypothyroid symptoms in a randomized trial of individuals aged 60 or older. However, no randomized trials with clinical endpoints have been performed.
 
 > **[sic]** TRUST enrolled adults aged 65 years or older with persistent subclinical hypothyroidism. [Stott et al., 2017](https://pubmed.ncbi.nlm.nih.gov/28402245/).
@@ -273,10 +303,6 @@ Per **Figure 98-4** , levothyroxine therapy at 25 to 50 μg daily should be init
 Because the adverse effects of overt hyperthyroidism and hypothyroidism are reversible with treatment, the symptoms are often less pronounced or atypical in older people,
 
 <a id="p1554"></a>**[p. 1554]**
-
-![Figure 98-4](hazzard8e_ch98_figure98-4.webp)
-
-> *FIGURE 98-4. General therapeutic approach to the management of subclinical hypothyroidism in nonpregnant adults. <sup>a</sup>Recommendation is based on an association of subclinical hypothyroidism with increased rates of the outcomes listed and is not based on clinical trial evidence that treatment can reduce these outcomes. (Reproduced with permission from Biondi B, Cappola AR, Cooper DS. Subclinical hypothyroidism: a review. _JAMA_. 2019;322[2]:153–160.)*
 
 and TSH is a readily available test, screening older people for thyroid dysfunction has been proposed. However, the management of subclinical thyroid dysfunction, which is more common than overt disease, is not sufficiently supported by clinical trial data. Furthermore, the definition of the reference range may differ between older and younger people. If the 95% confidence interval is applied to a population free of thyroid disease, the upper limit of the reference range is 3.6 mIU/L for 20 to 29 year olds, but 7.5 mIU/L for those aged 80 and older. The US Preventive Services Task Force has concluded that there is insufficient evidence to recommend routine screening for thyroid dysfunction. This recommendation is unlikely to change until there is clear evidence to support management of any TSH concentration found on screening.
 
@@ -322,6 +348,18 @@ The evaluation of a thyroid nodule does not differ by age. The main consideratio
 
 > *FIGURE 98-5. Algorithm for management of patients presenting with nodular thyroid disease, based on results of fine-needle aspiration (FNA).*
 
+**In words (Figure 98-5)**
+
+1. Thyroid Nodule Meeting Criteria for Evaluation, then Fine-Needle Aspiration.
+2. From Fine-Needle Aspiration: Benign.
+3. From Fine-Needle Aspiration: if Nondiagnostic, then Repeat with ultrasound guidance.
+4. From Fine-Needle Aspiration: if Malignant, then Thyroidectomy.
+5. From Fine-Needle Aspiration: if Suspicious for malignancy, then Thyroidectomy.
+6. From Fine-Needle Aspiration: if Atypia of undetermined significance (AUS) or follicular cells of undetermined significance (FLUS), then Repeat FNA, molecular testing, or both; then Benign, or then Lobectomy or thyroidectomy if suspicious for malignancy.
+7. From Fine-Needle Aspiration: if Follicular neoplasm (FN) or suspicious for FN, then Thyroid scan if low or borderline low TSH; then Nonfunctioning or Functioning.
+8. If Nonfunctioning, then Repeat FNA, molecular testing, or both (then Benign, or then Lobectomy or thyroidectomy if suspicious for malignancy).
+9. If Functioning, then Benign.
+
 ### Benign Nodular Disease
 
 Nodules that did not meet initial criteria for FNA or underwent FNA with benign pathology have a low likelihood of a later diagnosis of thyroid cancer. Current understanding
@@ -338,7 +376,7 @@ The incidence of thyroid cancer increases with age, peaking at age 65 to 69 at 2
 
 The diagnosis of thyroid cancer is made via cytologic interpretation of FNA specimens. Surgery is the primary modality for management of thyroid cancer, irrespective of age. For patients with tumors of 1 to 4 cm without extrathyroidal extension and no lymph node involvement, lobectomy may be performed instead of total thyroidectomy. This surgery should be performed by an experienced thyroid surgeon, with lymph node sampling as indicated. For thyroid cancer confined to the thyroid gland, no additional initial therapy is required. Thyroid hormone replacement is required after total thyroidectomy. Since TSH has a trophic effect on the thyroid, a high levothyroxine dose is recommended in high-risk patients to suppress TSH levels. In low-risk patients, maintaining a TSH in the lower half of the normal range is acceptable. Cardiac effects of high levothyroxine doses can be mitigated by β-blockers and bisphosphonates attenuate effects on bone.
 
-> Current practice (not the book): The 2025 American Thyroid Association (ATA) guideline recommends lobectomy as the first operation for thyroid cancer of 2 cm or less without gross extrathyroidal extension or metastases, unless there are bilateral cancers or another reason to remove the other lobe; lobectomy may be preferred for low-risk one-sided cancer over 2 cm and up to 4 cm, and active surveillance may be offered for selected papillary cancers of 1 cm or less without nodes or metastases. Decisions to suppress TSH below the reference range are individualized, recognizing that high-risk disease may be more likely to benefit; the TSH goal is within the reference range after an excellent or indeterminate response to therapy and below it after a biochemically or structurally incomplete response ([ATA differentiated thyroid cancer guideline, 2025, recommendations 11, 15 and 45, Table 9](https://doi.org/10.1177/10507256251363120)). By comparison, UK NICE NG230 (2022) offers hemithyroidectomy or total thyroidectomy for differentiated thyroid tumors >1 cm or multifocal disease (T1a[m] to T2N0M0, Rec 1.3.1), allows active surveillance for solitary T1a without high-risk features, and after total/completion thyroidectomy and RAI targets TSH 0.1–0.5 mIU/L for an intermediate response (<0.1 mIU/L for persistent/recurrent disease, Recs 1.4.3–1.4.5) ([NICE NG230](https://www.nice.org.uk/guidance/ng230/chapter/Recommendations)).
+> Current practice (not the book): Exam: surgery at any age; at 1 to 4 cm lobectomy may replace total thyroidectomy. Now: up to 2 cm lobectomy is the first choice, and the smallest papillary cancers may be watched without surgery. <span class="study-source-link">— [American Thyroid Association (ATA), 2025](https://doi.org/10.1177/10507256251363120)</span>
 
 A subset of patients requires additional therapy, such as radioactive iodine ablation of residual disease in the neck or metastatic outside the neck, capitalizing on the retention of NIS in the majority of differentiated cancers of follicular origin. Radioactive iodine scanning for residual disease can be performed with recombinant TSH treatment, avoiding the physiologic consequences associated with withdrawal-induced hypothyroidism. Multitargeted kinase inhibitors are available for patients with metastatic disease that does not respond to radioactive iodine therapy.
 

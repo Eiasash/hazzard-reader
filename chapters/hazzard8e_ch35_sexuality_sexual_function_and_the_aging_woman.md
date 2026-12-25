@@ -46,6 +46,14 @@ Sexual behavior can result in health problems, such as sexually transmitted infe
 
 *FIGURE 35-1. The interactive biopsychosocial model.*
 
+**In words (Figure 35-1)**
+
+1. **PARTNER/OTHER**: **Psychological** then **Biological** (and back), framing **Sexuality** with **ATTITUDE/INTEREST**, **CAPACITY/FUNCTION**, and **OPPORTUNITY**.
+2. **PARTNER/OTHER** **Psychological** then **Social** (and back); **PARTNER/OTHER** **Biological** then **Social** (and back).
+3. **Social** then **FOCAL INDIVIDUAL** **Psychological** (and back); **Social** then **FOCAL INDIVIDUAL** **Biological** (and back).
+4. **FOCAL INDIVIDUAL**: **Psychological** then **Biological** (and back), framing **Sexuality** with **ATTITUDE/INTEREST**, **CAPACITY/FUNCTION**, and **OPPORTUNITY**.
+5. **PARTNER/OTHER** **Psychological** then **FOCAL INDIVIDUAL** **Psychological** (and back); **PARTNER/OTHER** **Biological** then **FOCAL INDIVIDUAL** **Biological** (and back).
+
 In this model, health comprises biological, psychological, and social components and is conceptualized as jointly produced by a woman in conjunction with her spouse or other intimate partner(s). Joint production of health means that partners contribute assets (or liabilities) to the “health endowment,” and these assets and liabilities impact the health of the other(s). The hourglass shape symbolizes the dynamic nature of both health and intimate relationships over time. Clinically, this model can be used as a mnemonic for the broad domains of inquiry pertinent to assessing a patient’s sexual history and reminds the clinician of the importance of ascertaining the presence, and health, of the patient’s intimate partner(s).
 
 ## SOCIODEMOGRAPHIC CONTEXT OF OLDER WOMEN’S SEXUALITY
@@ -174,6 +182,10 @@ The rate of new HIV infection among older women in the United States, particular
 
 STI prevention strategies for older adults have not been well-tested. Counseling women with new or multiple sexual partners warrants discussion of STI prevention, including education about barrier methods such as male and female condoms and dental dams (for oral sex) (Figure 35-4). Few older adults, including those in nonmarital sexual relationships, report using condoms. Condom use by older couples to prevent STIs may be compromised by the belief that condoms are not necessary if there is no risk of pregnancy; by changes in male and female physiology that occur with age; and by knowledge, communication, and cultural barriers as seen in younger age groups. A male condom is best applied when the penis is fully erect, but for some older men, full erection may not occur until after coitus is initiated. Female condom use does not require a fully erect penis and may be preferable for some couples.
 
+![Figure 35-4](hazzard8e_ch35_figure-35-4_p509.webp)
+
+*FIGURE 35-4. Barrier methods of sexual protection. Latex male condom (left), nitrile female condom (middle), dental dam (right).*
+
 For women, increased susceptibility to condom-induced vaginal irritation or abrasion may result from vaginal dryness and/or atrophy caused by estrogen depletion. Foreplay is encouraged to stimulate full penile erection and maximal female arousal before attempting vaginal or other penetration. Use of water or silicone type lubricants is recommended to reduce vaginal and vulvar friction in couples using condoms (oil-based lubricants can reduce condom effectiveness). Because they dry quickly, water-based lubricants may actually increase vaginal friction. Condoms with spermicide are not necessary for post-reproductive age women and should be avoided because they have a shorter shelf-life and have been associated with urinary tract infection in younger women. Nonlatex male and female condoms and dental dams are available for individuals with latex sensitivities and allergies, and they have physical and performance properties that some individuals may prefer. Male and female condoms and dental dams are for one-time use only.
 
 Medicare annual wellness visits are an ideal opportunity for physicians to assess their patients’ sexual history, although sexual history-taking is not included in the CMS quick reference document for the annual wellness visit. Medicare does cover HIV testing, and, for at-risk individuals, chlamydia, gonorrhea, syphilis, and hepatitis B tests. People at increased risk of STIs can receive up to two individual 20- to 30-minute, intensive in-person behavioral counseling sessions each year. These counseling sessions can include education, skills training, and guidance on safe sexual behavior and may help mitigate the competing clinical issues that prevent discussion of safer-sex practices during routine visits.
@@ -181,10 +193,6 @@ Medicare annual wellness visits are an ideal opportunity for physicians to asses
 ### Sexual Trauma, Violence, and Abuse
 
 Early life events, including sexual trauma in the form of abuse, exploitation, genital injury, and rape, can have lasting effects on sexuality and health that persist into later life.
-
-![Figure 35-4](hazzard8e_ch35_figure-35-4_p509.webp)
-
-*FIGURE 35-4. Barrier methods of sexual protection. Latex male condom (left), nitrile female condom (middle), dental dam (right).*
 
 <a id="p510"></a>**[p. 510]**
 
@@ -219,6 +227,26 @@ In acute or emergency care settings, intimate partner violence and sexual abuse 
 
 The Masters and Johnson model of the female sexual response cycle (Figure 35-5A), based on physiologic research initiated in the 1960s with a convenience sample of local sex workers, other volunteers, and patients presenting for treatment of sexual problems or contraception, remains the most widely represented model in medical textbooks and historically was the foundation for the Diagnostic and Statistical Manual definitions for sexual dysfunction. This traditional, linear model describes four phases of human sexual response: excitement, plateau, orgasm, and resolution (sex therapist Helen Singer Kaplan modified this model in 1979 to include orgasm, excitement, and desire) and illustrates notable differences in female as compared with male sexual physiology.
 
+![Figure 35-5](hazzard8e_ch35_figure-35-5_p512.webp)
+
+*FIGURE 35-5. A. Masters’ and Johnson’s models of sexual response cycles for females and males. Note: In female sexual response cycle, A, B, and C refer to three different sexual response patterns found in females. B. Adaptation (blue) of Basson’s model (pink) of the partnered female sexual response cycle highlighting features pertinent to older women (blue). (A, Reproduced with permission from Masters W, Johnson V. Human Sexual Response. Boston, MA: Little, Brown and Company; 1966. B, Adapted with permission from Basson R. The female sexual response: a different model. J Sex Marital Ther. 2000;26[1]:51–65.)*
+
+**In words (Figure 35-5)**
+
+1. A — Female Sexual Response Cycle (vertical axis: Excitement, Plateau, Orgasm):
+   - A: Excitement, then Plateau, then Orgasm (and dashed second Orgasm), then Resolution (A).
+   - B: Excitement, then Plateau, then Resolution (B).
+   - C: Excitement, then Orgasm, then Resolution (C).
+2. A — Male Sexual Response Cycle (vertical axis: Excitement, Plateau, Orgasm):
+   - Excitement, then Plateau, then Orgasm, then Refractory period and Resolution (with a dashed second Orgasm, then Refractory period and Resolution).
+3. B — Availability and capacity of sexual partner connects to Ability to consent to sex, which connects to Willingness to initiate or engage in sex.
+4. Ability to consent to sex, then Receptivity to sexual stimuli (physical or emotional).
+5. Receptivity to sexual stimuli (physical or emotional), then Responsiveness to psychological and biological sexual stimuli, then Arousal.
+6. From Arousal: then Receptivity to sexual stimuli (physical or emotional); then Intrinsic/spontaneous sexual desire (and Intrinsic/spontaneous sexual desire, then Arousal); and then Satisfaction.
+7. Satisfaction — Sexual: Orgasm; Pleasure; Release/Relaxation. Nonsexual: Closeness; Pleasure partner; Fulfill obligation to partner; Exert control.
+8. Satisfaction, then Motivation.
+9. From Intrinsic/spontaneous sexual desire: then Receptivity to sexual stimuli (physical or emotional); then Arousal; then Motivation; and (together with Motivation) then Willingness to initiate or engage in sex.
+
 According to Masters and Johnson, the female sexual response is more variable than that of males, and female orgasm may be single and peak-like similar to male orgasm, more gradual or undulating, and/or repetitive during a single sexual encounter. The typical male sexual response is described as much more uniform, peaking in a single orgasm, and includes a latency period during which a subsequent orgasm cannot occur. Arousal for women tends to require direct clitoral or periclitoral stimulation and, for many women, nipple areolar complex stimulation, before, during, and/or after intercourse (which may involve penile-vaginal, penile-anal, oral, or manual penetration) in order to experience orgasm. Sufficient arousal with vaginal lubrication (physiologic or with a lubricant) before vaginal penetration may be particularly important for the older woman engaging in vaginal intercourse with a male sex partner because of reduction in the firmness and fullness of the male erection in later life.
 
 The pattern of female sexual response may vary across time and relationships, although little is known empirically about the physiology of the female sexual response cycle in later life or in the context of very long-term (several decades or more) relationships. Psycho-emotional changes, and changes in physical appearance with age, can negatively or positively affect an older woman’s feeling of attractiveness, and can influence her interest in sex. Some women indicate decreased psychological inhibition about physical appearance or improved self-image with age, both of which can be sexually liberating.
@@ -234,10 +262,6 @@ Further empirical characterization of the physiology and psychosocial aspects of
 Effects of senescence on the endocrine, neurovascular, musculoskeletal, genitourinary, and gastrointestinal systems are particularly salient to sexual function in later life. Global changes in physical appearance, sensory function (hearing, vision, olfaction, taste, and tactile sensation), cognitive function and memory, and body aromas such as scent, breath, and genital odor can also affect sexual engagement and enjoyment. The female sexual response involves a complex and highly interconnected series of physiologic events connecting mind and body. Disruptions in these physiologic systems caused by age-related changes, physical or mental illness, or medical procedures and medication use can alter the sexual response and the ability of a woman to derive pleasure and satisfaction from her sexual encounters.
 
 <a id="p512"></a>**[p. 512]**
-
-![Figure 35-5](hazzard8e_ch35_figure-35-5_p512.webp)
-
-*FIGURE 35-5. A. Masters’ and Johnson’s models of sexual response cycles for females and males. Note: In female sexual response cycle, A, B, and C refer to three different sexual response patterns found in females. B. Adaptation (blue) of Basson’s model (pink) of the partnered female sexual response cycle highlighting features pertinent to older women (blue). (A, Reproduced with permission from Masters W, Johnson V. Human Sexual Response. Boston, MA: Little, Brown and Company; 1966. B, Adapted with permission from Basson R. The female sexual response: a different model. J Sex Marital Ther. 2000;26[1]:51–65.)*
 
 <a id="p513"></a>**[p. 513]**
 
@@ -289,6 +313,19 @@ Testosterone, along with dehydroepiandrosterone (DHEA), plays an important role 
 ![Figure 35-6](hazzard8e_ch35_figure-35-6_p514.webp)
 
 *FIGURE 35-6. Central and peripheral effects on sexual function. Note: + indicates a positive effect, − indicates a negative effect, ? indicates the effect is unknown; 5-HT: 5-hydroxytryptamine (serotonin). (Adapted with permission from Clayton AH. Sexual function and dysfunction in women. Psychiatr Clin North Am. 2003;26[3]:673–682.)*
+
+**In words (Figure 35-6)**
+
+1. Central Effects on Sexual Function (overlapping outcomes: Desire, Subjective Excitement, Orgasm):
+2. 5-HT, then (−) Testosterone; and 5-HT, then (+) Estrogen.
+3. Estrogen and Testosterone connect in both directions with (+/−).
+4. Effects on Desire: Estrogen, then (+) Desire; Testosterone (σ receptors), then (+) Desire; Progesterone, then (+) Desire; Dopamine, then (+) Desire.
+5. Melanocortins, then (+) Dopamine; 5-HT, then (−) Dopamine; and 5-HT, then (−) Norepinephrine.
+6. Effects on Subjective Excitement: Prolactin, then (−) Subjective Excitement; Dopamine, then (+) Subjective Excitement; Norepinephrine, then (+) Subjective Excitement.
+7. Effects on Orgasm: Oxytocin, then (+) Orgasm.
+8. Peripheral Effects on Sexual Function: Gonad adrenals, then Estrogen, Testosterone, Progestin (Maintain genital structure and function), then Clitoral and penile tissue (overlapping with Sensation and Vasocongestion).
+9. Effects on Sensation: 5-HT, then (−) Sensation.
+10. Effects on Vasocongestion and interacting mediators: Nitric oxide, then (−) 5-HT, and Nitric oxide, then (+) Vasocongestion; 5-HT, then (−) Vasocongestion; Norepinephrine, then (+) 5-HT, and Norepinephrine, then (+) Vasocongestion; Vasoactive intestinal peptide, then (+) Vasocongestion; Prostaglandin E, then (+) Vasocongestion; Cholinergic fibers, then (+) Vasocongestion; Neuropeptide Y / Substance P, then (?) Vasocongestion.
 
 Figure 35-6 summarizes central and peripheral hormonal mediators of sexual function (see also Chapter 97). Understanding centrally mediated neuroendocrine changes that occur with senescence is an active area of discovery, focused heavily on understanding cognitive pathophysiology. In women and female animal studies, interest in the cascade of neuroendocrine events resulting in menopause has been similarly driven by an effort to understand the role of sex hormones and hormone therapy in neuroplasticity and degeneration, as well as by efforts to treat female infertility. Application of this knowledge to female sexual function in later life, particularly sex differences in endocrine regulation of the sexual response cycle, is nascent.
 
@@ -365,6 +402,12 @@ The Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5)
 
 Population estimates of sexual problems from the cross-sectional NSHAP study (Figure 35-8) and other studies are useful for quantifying the baseline prevalence of sexual problems in later life, or even bothersome sexual problems, but should not be expected to translate precisely into population rates of female sexual dysfunction, clinically defined. Prevalence estimates for older women can be estimated from prior studies, but are needed for the newly defined classes of genitopelvic pain/penetration disorder and female sexual interest/arousal disorder.
 
+![Figure 35-8](hazzard8e_ch35_figure-35-8_p520.webp)
+
+*FIGURE 35-8. Prevalence of sexual problems and associated distress among a population-based sample of older women in the United States (n = 1550). Note: Estimates are weighted to account for differential probabilities of selection and differential nonresponse. Data in this graph reflect prevalence among those of 1550 women surveyed in the National Social Life, Health and Aging Project who reported having sex in the last 12 months and having at least one sexual problem. (Data from Lindau ST, Schumm LP, Laumann EO, et al. A study of sexuality and health among older adults in the United States. N Engl J Med. 2007;357[8]:762–774.)*
+
+> *[sic — Both Hazzard’s Table 35-3 footnote (p508) and Figure 35-8 caption (p520) include the added condition of having a sexual problem. The NSHAP study reports individual problems among sexually active respondents, including people who did not have the particular problem counted.]* [Lindau et al., NEJM, 2007](https://pubmed.ncbi.nlm.nih.gov/17715410/).
+
 <a id="p518"></a>**[p. 518]**
 
 ![Table 35-7A](hazzard8e_ch35_table-35-7a_p518.webp)
@@ -433,12 +476,6 @@ Note: For more information on substance/medication-induced sexual dysfunction or
 - **Common to all:** symptoms for about 6 months, clinically significant distress, and no better explanation by another mental disorder, severe relationship distress, a substance or medication, or another medical condition; then specify lifelong or acquired, generalized or situational (not for pain disorder), and mild, moderate or severe by the degree of distress.
 - **Exam trap:** without distress there is no disorder, however low the interest; and in older women medications and medical conditions must be excluded first.
 - **Memory hook:** every diagnosis needs "**6 months**, **distress**, **no better cause**", and severity is graded by **distress**, not by how often sex happens.
-
-![Figure 35-8](hazzard8e_ch35_figure-35-8_p520.webp)
-
-*FIGURE 35-8. Prevalence of sexual problems and associated distress among a population-based sample of older women in the United States (n = 1550). Note: Estimates are weighted to account for differential probabilities of selection and differential nonresponse. Data in this graph reflect prevalence among those of 1550 women surveyed in the National Social Life, Health and Aging Project who reported having sex in the last 12 months and having at least one sexual problem. (Data from Lindau ST, Schumm LP, Laumann EO, et al. A study of sexuality and health among older adults in the United States. N Engl J Med. 2007;357[8]:762–774.)*
-
-> *[sic — Both Hazzard’s Table 35-3 footnote (p508) and Figure 35-8 caption (p520) include the added condition of having a sexual problem. The NSHAP study reports individual problems among sexually active respondents, including people who did not have the particular problem counted.]* [Lindau et al., NEJM, 2007](https://pubmed.ncbi.nlm.nih.gov/17715410/).
 
 <a id="p521"></a>**[p. 521]**
 

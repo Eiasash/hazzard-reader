@@ -304,7 +304,7 @@ Table 79-4 cautions against thiazides in **hyponatremia and gout**. Recheck pota
 
 Hazzard highlights **chlorthalidone** for its potency and longer half-life, stating that equipotent doses yield comparable hypokalemia (whereas the Diuretic Comparison Project below is outside Hazzard). However, the Diuretic Comparison Project (13,523 adults ≥65) found no cardiovascular difference versus hydrochlorothiazide (HR 1.04). Chlorthalidone also caused more hypokalemia than hydrochlorothiazide (6.0% versus 4.4%).
 
-Hazzard notes **aldosterone receptor blockers** (spironolactone, eplerenone) as other alternatives to consider given aldosterone's similarity to age-related BP contributors. Current practice (not the book): PATHWAY-2 established spironolactone as the most effective fourth-line agent (Giacona and Vongpatanasin). Monitor potassium carefully because these drugs can cause hyperkalemia.
+Hazzard notes **aldosterone receptor blockers** (spironolactone, eplerenone) as other alternatives to consider given aldosterone's similarity to age-related BP contributors. In resistant hypertension, spironolactone is the most effective fourth-line drug<span class="study-source-link"> (PATHWAY-2; Giacona and Vongpatanasin, 2026)</span>. Monitor potassium carefully because these drugs can cause hyperkalemia.
 
 ### Angiotensin-converting enzyme inhibitors and angiotensin receptor blockers
 

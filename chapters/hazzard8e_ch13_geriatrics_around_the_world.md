@@ -32,6 +32,10 @@ Notwithstanding some heterogeneity, life expectancy is increasing across the glo
 
 > **[sic]** The ratio described here is the number of working-age people per older person. The old-age dependency ratio uses the opposite denominator, working-age people. [World Bank, old-age dependency ratio definition](https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.DPND.OL).
 
+![Figure 13-1](hazzard8e_ch13_figure-13-1_p180.webp)
+
+*FIGURE 13-1. Growth over time in the aged population in developed and developing countries. All numbers are millions of people. (Reproduced with permission from US Census Bureau, Current Population Reports: 65+ in the United States.)*
+
 ## DECLINE OF THE DISEASE MODEL
 
 As age increases, there is a progressive, exponential increase in the occurrence of most chronic, degenerative, and progressive diseases, including cardiovascular disease, cancer, chronic obstructive pulmonary disease, dementia, and other degenerative conditions (see Chapter 2). Furthermore, there is an increase in the co-occurrence of these diseases, resulting in multimorbidity (see Chapter 41).
@@ -39,10 +43,6 @@ As age increases, there is a progressive, exponential increase in the occurrence
 Health care systems around the world have been based on a disease model. Diagnosis and treatment focuses on eliminating or ameliorating the underlying pathology; health outcomes are determined by the disease. Also, functional impairment and quality of life are assumed to be improved by treating the “causative” disease. The disease model resulted in the creation of health systems centered on acute care hospitals and disease (or organ)-based specialists. This model informed the way we developed and accrued knowledge. Consequently, physicians and health
 
 <a id="p180"></a>**[p. 180]**
-
-![Figure 13-1](hazzard8e_ch13_figure-13-1_p180.webp)
-
-*FIGURE 13-1. Growth over time in the aged population in developed and developing countries. All numbers are millions of people. (Reproduced with permission from US Census Bureau, Current Population Reports: 65+ in the United States.)*
 
 personnel are now facing a “new” and less familiar type of patient who presents with an array of concomitant clinical conditions. These combinations of conditions result in varying degrees of functional deficits, cognitive deterioration, nutritional problems, and geriatric syndromes (delirium, falls, incontinence), often in the face of inadequate social support and financial resources.
 
@@ -192,6 +192,10 @@ care, so it is difficult to relate the RCP estimate to the findings of our surve
 
 Geriatricians practice in many settings (Figure 13-3A). The most common setting is the hospital, followed by outpatient clinics. Geriatricians tend to work in larger hospitals, academic centers, and cities. In many countries, medical aspects of long-term care are managed by general practitioners, not geriatricians. Practice varies widely within countries; many only have special geriatric services in a few health care settings, while other countries have somewhat greater geographical spread of services. Geriatricians practicing in hospitals usually work on dedicated geriatrics wards (Figure 13-3B), but also in collaboration and consultation with many other services, most commonly orthopedics, oncology, and emergency wards (Figure 13-3C). Similarly, general geriatrics is the most common outpatient service, but many other specific services are offered, including treatment for dementia, falls/balance/mobility, and incontinence (Figure 13-4A). Over half of respondents reported that geriatricians in their country provide home services such as home visits or home care coordination. Similarly, over half of respondents reported that geriatricians worked in rehabilitation settings, more often in acute hospital compared to long-term care settings.
 
+![Figure 13-3](hazzard8e_ch13_figure-13-3_p187.webp)
+
+*FIGURE 13-3. A. Where do geriatricians practice in your country? Respondents can select multiple sites. Other includes public health, regional variability in sites of practice, emergency room, mobile teams, life care communities, and PACE-type programs. B. Are there designated hospital beds for geriatrics in your country? C. Are there formally established collaborative teams with geriatrics on specialty hospital services in your country? Respondents can choose more than one. Other includes general and specialties of surgery, neurology, stroke, dermatology, psychiatry, rehabilitation, palliative care, COVID-19, and CGA screening for 75+. CGA, Comprehensive geriatric assessment; PACE, Program of All-Inclusive care of the Elderly.*
+
 ## SUPPORT FOR GERIATRICS
 
 Some geriatricians are salaried in almost all participating countries, while about half of countries report that geriatricians also receive individual payment for services (Figure 13-4B). Salaries come from governments, hospitals, and other institutions. Payments for services come from health insurance and directly from private payers. Somewhat less than half of countries report that geriatrician assessment is sometimes required for paid services such as long-term or home care (Figure 13-4C).
@@ -199,10 +203,6 @@ Some geriatricians are salaried in almost all participating countries, while abo
 Quite a few countries have evolving policies and practices related to geriatrics. For example, in Israel, geriatricians can be paid by the Social Security System to assess people age 90 or older for eligibility for home services for those with functional impairment. The United Kingdom has
 
 <a id="p187"></a>**[p. 187]**
-
-![Figure 13-3](hazzard8e_ch13_figure-13-3_p187.webp)
-
-*FIGURE 13-3. A. Where do geriatricians practice in your country? Respondents can select multiple sites. Other includes public health, regional variability in sites of practice, emergency room, mobile teams, life care communities, and PACE-type programs. B. Are there designated hospital beds for geriatrics in your country? C. Are there formally established collaborative teams with geriatrics on specialty hospital services in your country? Respondents can choose more than one. Other includes general and specialties of surgery, neurology, stroke, dermatology, psychiatry, rehabilitation, palliative care, COVID-19, and CGA screening for 75+. CGA, Comprehensive geriatric assessment; PACE, Program of All-Inclusive care of the Elderly.*
 
 <a id="p188"></a>**[p. 188]**
 

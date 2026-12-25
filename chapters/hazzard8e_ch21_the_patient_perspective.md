@@ -135,10 +135,6 @@ A quarter of older adults did not try to take less pain medication and half did 
 
 <a id="p290"></a>**[p. 290]**
 
-![Figure 21-2](hazzard8e_ch21_figure-21-2_p290.webp)
-
-*FIGURE 21-2. Marijuana. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-perspective-medical-marijuana](<https://www.healthyagingpoll.org/reports-more/report/older-adults-perspective-medical-marijuana>).)*
-
 while minimizing the risks of opioid medications. Since there are effective nonopioid medication and nonmedication strategies to treat pain for a variety of conditions, the opioids should not be the first-line treatment for most pain conditions.
 
 ### Medical Marijuana
@@ -146,6 +142,10 @@ while minimizing the risks of opioid medications. Since there are effective nono
 As an increasing number of US states have legalized marijuana, there has been an upward trend in marijuana use among older adults. In October 2017, the NPHA asked adults aged 50 to 80 about marijuana use for medical purposes, its perceived benefits, perception of how marijuana compares to prescription pain medicine, and support for marijuana-related policies. Overall, 6% of poll respondents reported using marijuana for medical purposes and 18% indicated they know someone personally who uses marijuana for medical purposes.
 
 One in five older adults (21%) reported that their primary health care provider has asked whether they use marijuana. As shown in Figure 21-2, 70% of respondents expressed an interest in speaking to their provider about uses of marijuana for medical purposes and only 13% expressed no interest in doing so.
+
+![Figure 21-2](hazzard8e_ch21_figure-21-2_p290.webp)
+
+*FIGURE 21-2. Marijuana. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-perspective-medical-marijuana](<https://www.healthyagingpoll.org/reports-more/report/older-adults-perspective-medical-marijuana>).)*
 
 When asked about the benefits of medical marijuana, 31% felt that marijuana definitely provides pain relief, another 38% believed it probably does, 27% were unsure, while 4% said they believed marijuana does not provide pain relief. When comparing marijuana with prescription medications for treating pain, 48% indicated that they felt prescription pain medication was more effective than marijuana, 14% thought marijuana was more effective, and 38% said they considered marijuana and prescription pain medication to have about the same effectiveness. About half of respondents (53%) thought the government should develop rules to standardize medical marijuana dosing and 64% felt the government should fund research to study the health effects of marijuana.
 
@@ -159,6 +159,10 @@ Two in five (40%) adults aged 65 to 80 indicated that they are currently sexuall
 
 > **[sic]** The book’s own Figure 21-3 (p. 291) gives “54% of those in a romantic relationship reported they are currently sexually active” (40% of all respondents aged 65–80 were sexually active). [University of Michigan National Poll on Healthy Aging, 2018](https://ihpi.umich.edu/national-poll-healthy-aging/national-findings/lets-talk-about-sex).
 
+![Figure 21-3](hazzard8e_ch21_figure-21-3_p291.webp)
+
+*FIGURE 21-3. Sexual health. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143212/NPHA-Sexual-Health-Report_050118_final.pdf?sequence=1&isAllowed=y](<https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143212/NPHA-Sexual-Health-Report_050118_final.pdf?sequence=1&isAllowed=y>).)*
+
 Clinicians should inquire about and offer opportunities to discuss sexual health with their older patients, regardless of age or health status. Raising the topic can help older adults to better understand and address issues related to this important component of overall health and quality of life. A more detailed discussion of this topic is provided in Chapter 35 (women’s sexuality) and Chapter 37 (men’s sexuality).
 
 ### Urinary Incontinence in Women
@@ -166,10 +170,6 @@ Clinicians should inquire about and offer opportunities to discuss sexual health
 Although urinary incontinence is common among older women, embarrassment about urine leakage or the belief
 
 <a id="p291"></a>**[p. 291]**
-
-![Figure 21-3](hazzard8e_ch21_figure-21-3_p291.webp)
-
-*FIGURE 21-3. Sexual health. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143212/NPHA-Sexual-Health-Report_050118_final.pdf?sequence=1&isAllowed=y](<https://deepblue.lib.umich.edu/bitstream/handle/2027.42/143212/NPHA-Sexual-Health-Report_050118_final.pdf?sequence=1&isAllowed=y>).)*
 
 that incontinence is a normal part of aging may prevent women from seeking treatment. In March 2018, the NPHA asked women aged 50 to 80 about their experiences with urinary incontinence and related discussions with their doctors.
 
@@ -225,13 +225,13 @@ Poll results demonstrate that the availability, use, and interest all increased 
 
 As use of telehealth continues to increase, clinicians should be aware of the challenges and concerns some older patients have with virtual visits, as summarized in Figure 21-5. Importantly, while the vast majority of older adults who had a telehealth visit reported that the technology was easy to use, some older adults have limited experience and comfort with technology and may need additional support. Furthermore, some older adults were concerned about the quality of care compared to in-person visits and about not being able to get a physical examination. Until these concerns are addressed, some older adults may be hesitant to seek health care in this format.
 
-### Patient Portals
-
-Patient portals have become the preferred form of communication with patients for many health care practices. In March 2018, the NPHA asked older adults aged 50 to 80 about their experiences with patient portals. About half of older adults (51%) reported they have set up a patient portal. There were demographic differences, with higher proportions setting up a patient portal among women versus men (56% vs 45%), among adults with some college versus high school only (59% vs 40%), and among those with higher versus lower annual household income (59% for ≥ $60,000 vs 42% for < $60,000).
-
 ![Figure 21-5](hazzard8e_ch21_figure-21-5_p293.webp)
 
 *FIGURE 21-5. Telehealth. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/telehealth-use-among-older-adults-and-during-covid-19](<https://www.healthyagingpoll.org/reports-more/report/telehealth-use-among-older-adults-and-during-covid-19>).)*
+
+### Patient Portals
+
+Patient portals have become the preferred form of communication with patients for many health care practices. In March 2018, the NPHA asked older adults aged 50 to 80 about their experiences with patient portals. About half of older adults (51%) reported they have set up a patient portal. There were demographic differences, with higher proportions setting up a patient portal among women versus men (56% vs 45%), among adults with some college versus high school only (59% vs 40%), and among those with higher versus lower annual household income (59% for ≥ $60,000 vs 42% for < $60,000).
 
 <a id="p294"></a>**[p. 294]**
 
@@ -265,6 +265,10 @@ Advance care planning, which often includes legal documentation of a medical dur
 
 Overall, 59% said they have talked to someone (ie, a spouse, adult children, other family, or friends) about the types of medical care they want or do not want if they become seriously ill (Figure 21-6). People aged 65 to 80 were more likely than those aged 50 to 64 (70% vs 51%) and women were more likely than men (62% vs 55%) to have talked to someone about their care preferences.
 
+![Figure 21-6](hazzard8e_ch21_figure-21-6_p295.webp)
+
+*FIGURE 21-6. Advance care planning. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-advance-care-planning](<https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-advance-care-planning>).)*
+
 Also shown in Figure 21-6, nearly half of older adults (46%) reported they had completed at least one advance care planning legal document (ie, a medical durable power of attorney or advance directive). Among the 54% of older adults who had not completed an advance care legal document, 62% said they had not gotten around to it, 15% did not know how, 13% said they do not like talking about these things, 13% did not think it necessary, 9% said no one asked them to, and 7% were deterred by cost.
 
 Clinicians can help to encourage and facilitate these vital discussions about and documentation of preferences for medical care in the event of serious illness, as well as remind patients of the importance of regularly reviewing previous advance care plans to confirm they remain accurate.
@@ -276,10 +280,6 @@ Clinicians can help to encourage and facilitate these vital discussions about an
 Ageism is prevalent, and older adults may experience ageism in their day-to-day lives. In December 2019, the NPHA asked adults aged 50 to 80 about their experiences with
 
 <a id="p295"></a>**[p. 295]**
-
-![Figure 21-6](hazzard8e_ch21_figure-21-6_p295.webp)
-
-*FIGURE 21-6. Advance care planning. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-advance-care-planning](<https://www.healthyagingpoll.org/reports-more/report/older-adults-experiences-advance-care-planning>).)*
 
 different forms of everyday ageism, positive views on aging, and health. The nine forms of ageism explored through this poll were organized into three categories: (1) exposure to ageist messages, (2) ageism in interpersonal interactions, and (3) internalized ageism (personally held beliefs about aging and older people), as summarized in Table 21-2.
 
@@ -311,6 +311,10 @@ Food insecurity, defined as difficulty in acquiring or accessing food due to a l
 
 As summarized in Figure 21-7, 14% of respondents reported experiencing household food insecurity in the past year. Among older adults who experienced household food insecurity in the past year, 42% reported severe food insecurity, meaning individuals in their household reduced the quality or quantity of foods they consumed due to limited resources. Household food insecurity was higher among adults aged 50 to 64 (17%) than adults aged 65 to 80 (10%), and higher among non-Hispanic Black adults (22%) and Hispanic adults (22%) compared to non-Hispanic White adults (12%). It was also more common among older adults with lower levels of education and lower household income.
 
+![Figure 21-7](hazzard8e_ch21_figure-21-7_p296.webp)
+
+*FIGURE 21-7. Food insecurity. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/how-food-insecurity-affects-older-adults](<https://www.healthyagingpoll.org/reports-more/report/how-food-insecurity-affects-older-adults>).)*
+
 As shown in Figure 21-7, household food insecurity was associated with lower self-reported physical and mental health. Nearly half of adults ages 50 to 80 who were food insecure rated their physical health as fair or poor (45%), compared to 14% of those who were food secure. Almost a quarter of those who were food insecure reported fair or poor mental health (24%) compared to 5% of those who were food secure.
 
 During the past year, 10% of respondents aged 50 to 80 reported receiving Supplemental Nutrition Assistance Program (SNAP) benefits. Adults aged 60 and older are eligible to receive home-delivered or congregate meals (eg, meals delivered in community or group settings) through the Older Americans Act. Yet among adults 60 and older, only 2% reported participating in meal programs through a community or senior center, and 1% received meals delivered to their home from a program like Meals on Wheels in the past year.
@@ -324,10 +328,6 @@ Improved communication about the benefits of participating in SNAP and community
 When natural disasters and other emergencies occur, some older adults, including those with chronic health conditions and impaired mobility, may be particularly vulnerable to adverse effects. In May 2019, the NPHA asked adults aged 50 to 80 about their experiences with disasters, emergency planning, and their preparedness for such events.
 
 More than one in five of older adults (22%) had experienced an emergency or disaster such as a power outage lasting more than a day, severe weather, evacuation from their home, or a lockdown in the past year, while 73%
-
-![Figure 21-7](hazzard8e_ch21_figure-21-7_p296.webp)
-
-*FIGURE 21-7. Food insecurity. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/how-food-insecurity-affects-older-adults](<https://www.healthyagingpoll.org/reports-more/report/how-food-insecurity-affects-older-adults>).)*
 
 <a id="p297"></a>**[p. 297]**
 
@@ -347,6 +347,10 @@ More than half of older adults (55%) reported having a pet. Among pet owners, th
 
 Some possible health benefits of pets are included in Figure 21-9. Pet owners said that their pets help them enjoy life (88%), make them feel loved (86%), reduce stress (79%), provide a sense of purpose (73%), and help them stick to a routine (62%). Respondents also reported that their pets connect them with other people (65%), help them be physically active (64% overall and 78% among dog owners), and help them cope with physical and emotional symptoms (60%), including taking their mind off pain (34%). Among those who lived alone and/or reported fair or poor physical health, 72% said pets help them cope with physical or emotional symptoms.
 
+![Figure 21-9](hazzard8e_ch21_figure-21-9_p298.webp)
+
+*FIGURE 21-9. Pets. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/how-pets-contribute-healthy-aging](<https://www.healthyagingpoll.org/reports-more/report/how-pets-contribute-healthy-aging>).)*
+
 While most pet owners reported positive experiences with their pets, some noted challenges. About one in five (18%) indicated that pet care puts a strain on their budget. One in six (15%) said that their pet’s health takes priority over their own health, and 6% reported that their pets caused them to fall or otherwise injure themselves.
 
 These results suggest that pets can provide a myriad of benefits for older adults, including boosts to emotional and physical health while also potentially contributing to challenges for some people. Health care professionals should be aware of the important role that pets play in the lives of many older adults, as pets have the potential to help, or hinder, self-care and adherence to treatment plans.
@@ -356,10 +360,6 @@ These results suggest that pets can provide a myriad of benefits for older adult
 Family caregivers play a vital role in providing support to older adults living with dementia and other cognitive impairments. In April 2017, the NPHA asked adults aged 50 to 80 who identified as caregivers about their experiences caring for a person with dementia.
 
 <a id="p298"></a>**[p. 298]**
-
-![Figure 21-9](hazzard8e_ch21_figure-21-9_p298.webp)
-
-*FIGURE 21-9. Pets. (Courtesy from National Poll on Healthy Aging. University of Michigan [https://www.healthyagingpoll.org/reports-more/report/how-pets-contribute-healthy-aging](<https://www.healthyagingpoll.org/reports-more/report/how-pets-contribute-healthy-aging>).)*
 
 Overall, 7% of poll respondents (n = 148) identified as a caregiver of a person age 65 or older with dementia, Alzheimer disease, or another cognitive impairment. The majority of caregivers (62%) were women; 60% provided care to a parent, 19% to a spouse, and 21% to another relative, friend, or neighbor. Most caregivers (60%) have been providing care for 1 to 5 years and 29% have been doing so for 5 years or more. Nearly half of caregivers (45%) were employed in addition to having caregiving responsibilities.
 

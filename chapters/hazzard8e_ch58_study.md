@@ -46,8 +46,6 @@ Delirium is multifactorial and cumulative: baseline vulnerability collides with 
 - **2023 Beers expansion:** avoid meperidine and minimize **all opioids** via multimodal pain control (untreated pain also drives delirium); keep steroids at lowest/shortest dose and avoid H2RAs.
 - **Antipsychotic rule:** avoid chronic or PRN antipsychotics unless non-drug care fails and severe agitation threatens safety.
 
-> Current practice (not the book): The American Geriatrics Society (AGS) Beers Criteria expand meperidine to opioids generally in the delirium criterion and drop ranitidine, withdrawn from the market — AGS Beers Criteria, 2023.
-
 Table 58-1 (p. 882): which factors predispose to delirium and which precipitate it, from validated models.
 
 ![Table 58-1: Predisposing and precipitating factors for delirium from validated predictive models (p. 882)](hazzard8e_ch58_table58-1.webp)
@@ -63,7 +61,7 @@ Core features are **acute onset (hours to days) with 24-hour fluctuation** (conf
 
 **Exam trap (CAM vs 4AT):** In a lucid interval with intact attention, CAM is negative while overnight fluctuation alone keeps 4AT ≥4; with acute change + inattention alone, 4AT reaches 4 while CAM still requires feature 3 or 4.
 
-> Current practice (not the book): The UK National Institute for Health and Care Excellence (NICE) recommends 4AT on wards and CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) in critical care — NICE delirium guideline CG103, 2023 update.
+Use the 4AT on wards; in critical care or the recovery room after surgery use the CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) instead<span class="study-source-link"> (NICE, 2023)</span>.
 
 <div hidden data-study-aid="CAM criteria" data-reader-metadata="study-aid"></div>
 
@@ -127,9 +125,7 @@ Reserve drugs **strictly as last resort** when delirium symptoms would interrupt
 | **Olanzapine** | 2.5 mg | **10 mg**/24 h max; weight gain, hyperglycemia |
 | **Risperidone** | 0.25–0.5 mg | **1.5 mg**/24 h max; EPS at higher doses |
 
-**Benzodiazepines** worsen delirium and are avoided except as **treatment of choice for seizures or alcohol- and medication-related withdrawal syndromes** and refractory terminal agitation. In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay and helps haloperidol-resistant agitation (melatonin/ramelteon trials are mixed).
-
-> Current practice (not the book): The American Psychiatric Association (APA) limits antipsychotics to significant distress or risk of harm and advises against melatonin/ramelteon; the Society of Critical Care Medicine (SCCM) suggests dexmedetomidine over propofol for ICU sedation — APA delirium guideline, 2025; SCCM PADIS focused update, 2025.
+**Benzodiazepines** worsen delirium and are avoided except as **treatment of choice for seizures or alcohol- and medication-related withdrawal syndromes** and refractory terminal agitation. In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>; melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium<span class="study-source-link"> (APA, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard p. 887–889</a> · <a href="?chapter=58#book-figure-58-2">Figure 58-2</a> · <a href="?chapter=60#p928">Ch. 60 p. 928</a> · <a href="?chapter=60#book-table-60-8">Table 60-8</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
@@ -141,7 +137,7 @@ Reserve drugs **strictly as last resort** when delirium symptoms would interrupt
 - **Postacute rehab & long-term care (LTC):** In prior studies, **16%** of rehab admissions met full CAM and **50%** had subsyndromal delirium; **>50%** remained delirious at 1 month, and only those clearing within **2 weeks** regained prehospital function. In LTC, delirium heralds acute illness/hospitalization.
 - **End-of-life care:** Affects **>80%** (up to 83%). Align workup and sedation with care goals, treat reversible comfort triggers (meds, hypoxia, hypoglycemia, dehydration), use non-drug care and haloperidol first-line (although a recent randomized trial did not support haloperidol), and add a short-acting agent titrated to effect (**lorazepam, starting dose 0.5–1.0 mg PO, IV or subcutaneously**) for severe refractory agitated delirium.
 
-> Current practice (not the book): A palliative trial favored placebo over haloperidol and risperidone for distressing delirium symptoms, with worse survival on haloperidol (hazard ratio 1.73); for palliative sedation the European Association for Palliative Care (EAPC) starts with midazolam (half the initial dose over age 60) — Agar et al., JAMA Internal Medicine, 2017; EAPC palliative sedation framework, 2024.
+> Current practice (not the book): Exam and now: for sedation in refractory agitated delirium near death, titrated midazolam comes first, at half the initial dose over age 60; the book's lorazepam is now the alternative. <span class="study-source-link">— Ministry of Health, 2015; European Association for Palliative Care, 2024</span>
 
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard p. 880</a> · <a href="?chapter=58#p889">Hazzard p. 889–890</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9,mcq-48b3e914fdc09c76a0914ec8">Asked 3x · 2026, 2025, 2022</a></p>
