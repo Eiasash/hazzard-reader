@@ -38,6 +38,17 @@ Virtually all experts, clinicians, and reasonable laypersons will agree that egr
 
 *TABLE 48-1 ■ REPRESENTATIVE DEFINITIONS OF ELDER MISTREATMENT*
 
+| MISTREATMENT CATEGORY | DEFINITION | EXAMPLES |
+|---|---|---|
+| Physical abuse | Acts of violence that may result in pain, injury, impairment, or disease | • Pushing, striking, slapping, force-feeding<br>• Incorrect positioning<br>• Improper use of restraints or medications<br>• Sexual coercion or assault |
+| Neglect | The failure to provide the goods or services necessary for optimal functioning or to avoid harm | • Withholding of health maintenance care<br>• Failure to provide physical aids such as eyeglasses, hearing aids, false teeth<br>• Failure to provide safety precautions |
+| Financial or material abuse | The misuse of the older person’s income or resources for the financial or personal gain of a caretaker or advisor | • Denying the older person a home<br>• Stealing money or possessions<br>• Coercing the older person into signing contracts |
+| Psychological, emotional, or verbal abuse | Conduct that causes mental anguish | • Verbal berating, harassment, or intimidation<br>• Threats of punishment or deprivation<br>• Treating the older person like an infant<br>• Isolating the older person from others |
+| Abandonment | The desertion of an older person by an individual who has assumed responsibility for providing care for the older adult or by a person with physical custody | |
+| Violation of a trusting relationship | Meant to encompass all forms of abuse in that all forms involve the older person relying on and trusting another party, who through acts of omission or commission, violates that trust, without regard to intent | |
+
+*Data from Aravanis SC, Adelman RD, Breckman R, et al. Diagnostic and treatment guidelines on elder abuse and neglect. Arch Fam Med. 1993;2(4):371–388.*
+
 Who exactly is the responsible caretaker, especially when multiple adult children are available to assume that role, but only one has “stepped up” because of birth order or some other arbitrary circumstance? And is it fair to label that adult child an “elder neglector” when caregiving becomes physically or psychologically impossible?
 
 These difficult questions also highlight the fact that clinicians caring for elder abuse victims often find themselves working closely with alleged perpetrators of abuse and neglect, as these individuals are often the primary caregivers.
@@ -57,6 +68,19 @@ Much research has focused on identifying risk factors for elder mistreatment per
 ![Table 48-2](hazzard8e_ch48_table-48-2_p721.webp)
 
 *TABLE 48-2 ■ POSSIBLE RISK FACTORS FOR ELDER MISTREATMENT*
+
+| FACTOR | MECHANISM |
+|---|---|
+| Victim’s poor health and functional disability | Disability reduces the older person’s ability to seek help and/or defend self. |
+| Cognitive impairment | Aggression toward caregiver and disruptive behaviors resulting from dementia precipitate abuse. Higher rates of abuse have been found among patients with dementia. |
+| Abuser deviance | Abusers are likely to abuse alcohol or drugs and to have serious mental illness, which, in turn, leads to abusive behavior. |
+| Abuser dependency | Abusers are very likely to depend on the victim financially, for housing, and in other areas. Abuse results from relative’s (especially adult children’s) attempts to obtain resources from the older person. |
+| Living arrangement | Abuse is much less likely among older persons living alone. A shared living situation provides greater opportunities for tension and conflict that generally precede abusive incidents. |
+| External stress | Stressful life events and chronic financial strain decrease the family’s resistance and increase likelihood of abuse. |
+| Social isolation | Older adults with fewer social contacts are more likely to be victims.<br>Isolation reduces the likelihood that abuse will be detected and stopped. In addition, social support can buffer against the impact of stress. |
+| History of violence | Particularly among spouses, prior history of violence in the relationship may be predictive of elder abuse in later life. |
+
+Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.
 
 facto or designated care providers to frail older adults and are, therefore, more “at risk” for being accused of mistreatment should caregiving fall short of any arbitrary standard.
 
@@ -133,6 +157,26 @@ The first step in confronting any confirmed case of family violence is ensuring 
 
 *TABLE 48-3 ■ CLINICAL MANIFESTATIONS OF POTENTIAL MISTREATMENT WITH RECOMMENDED ASSESSMENT*
 
+| TARGET | ASSESSMENT |
+|---|---|
+| History from older adult | Interview patient alone; directly inquire regarding physical violence, restraint use, or neglect; ascertain precise details about nature, frequency, and severity of events<br>Assess functional status (amount of dependence with activities of daily living [ADLs])<br>Determine who the designated caregiver is if ADLs disability is present |
+| History from abuser | Potential abuser should also be interviewed alone; this interview is best done by professionals with experience in this area; avoid confrontation in the information-gathering phase; interview other sources if possible<br>Assess recent psychosocial factors (eg, bereavement, financial stresses)<br>Ascertain caregiver understanding of patient’s illness (eg, care needs, prognosis, etc)<br>Elicit caregiver’s explanations for injuries or physical findings |
+| Behavioral observation | Withdrawal<br>Infantalizing of patient by caregiver<br>Caregiver who insists on providing the history |
+| General appearance | Hygiene<br>Cleanliness and appropriateness of dress |
+| Skin/mucous membranes | Skin turgor, other signs of dehydration; multiple skin lesions in various stages of evolution<br>Bruises, decubiti; evidence of care for established skin lesions |
+| Head and neck | Traumatic alopecia (distinguishable from male pattern alopecia on the basis of distribution)<br>Scalp hematomas<br>Lacerations, abrasions |
+| Trunk | Bruises, welts; shape may suggest implement (eg, iron/belt) |
+| Genitourinary | Rectal bleeding<br>Vaginal bleeding<br>Decubiti, infestations |
+| Extremities | Wrists or ankle lesions suggest restraint use or immersion burn (stocking/glove distribution) |
+| Musculoskeletal | Examine for occult fracture, pain; observe gait |
+| Neurologic/psychiatric | Thorough evaluation to assess focality of neurologic deficits<br>Depressive symptoms, anxiety |
+| Mental status | Formal mental status testing (eg, Mini Mental State Examination); cognitive impairment suggests delirium or dementia and plays a role in assessing decision-making capacity<br>Psychiatric symptoms including delusions and hallucinations |
+| Imaging | As indicated from the clinical evaluation |
+| Laboratory | As indicated from the clinical evaluation (drug levels)<br>Albumin, blood urea nitrogen, and creatinine toxicology |
+| Social and financial resources | Determine whether there are other members of social network available to assist the older person with financial resources<br>These resources are crucial in considering interventions that include alternate-living arrangements and home services |
+
+*Reproduced with permission from Lachs MS, Pillemer K. Abuse and neglect of elderly persons. N Engl J Med. 1995;332(7):437–443.*
+
 <span id="ch48-aps" data-reader-metadata="exam"></span>violence (Table 48-4). What are the specific steps the victim should take if the perpetrator of mistreatment becomes acutely violent? Options include calling the local police department, accessing shelters, emergency department use/hospital admission, or respite care in some evolved systems of long-term care. Additionally, in most states, cases of elder abuse must be reported to adult protective services agencies. This typically results in a home visit to adjudicate the veracity of such a report. State protective service agencies vary widely with respect to their caseloads and available resources; ideally a coordinated approach that brings to bear their expertise and resources in collaboration with the physician and multidisciplinary team produces the best response.
 
 <span id="ch48-capacity" data-reader-metadata="exam"></span>The safety plan paradigm will have limited utility in many cases of elder mistreatment, however, because of victim frailty and/or cognitive impairment that limits the use of self-protective behaviors. Frequently, clinicians find themselves in the predicament of caring for an elder mistreatment victim who lacks capacity. In these cases, the
@@ -144,6 +188,12 @@ The first step in confronting any confirmed case of family violence is ensuring 
 ![Table 48-4](hazzard8e_ch48_table-48-4_p725.webp)
 
 *TABLE 48-4 ■ SAFETY PLAN FOR VICTIMS OF ELDER MISTREATMENT OR OTHER VICTIMS OF FAMILY VIOLENCE WITH CAPACITY WHO INSIST ON REMAINING IN AN ABUSIVE ENVIRONMENT*
+
+| TIME FRAME | ACTIVITY |
+|---|---|
+| Prior to violent or abusive episode | Recognize patterns that lead to abusive behavior (eg, abuser alcohol use).<br>Determine who in the social network is available to assist when such an episode occurs through explicit conversations with neighbors, friends, other relatives.<br>Be aware of elder domestic violence programs, shelters, and other resources in the local community available to assist; know their contact numbers.<br>Have essential resources readily available if the patient needs to leave quickly (eg, money, ATM cards, credit cards, driver’s license, keys, identification, Social Security card, other important documents).<br>Practice implementing safety plan (eg, mock 911 call). Consider creating a “code” with a friend or neighbor so that the patient can communicate danger in the presence of the abuser. |
+| During violent or abusive episode | Implement safety plan quickly and with discretion.<br>Consider appeasing abuser briefly (if this does not cause a danger) so that safety plan may be implemented.<br>Use of self-protective behaviors such as a weapon should be considered with utmost caution. |
+| After violent or abusive episode | Recognize that family violence is a chronic problem that usually recurs and escalates.<br>Change locks as soon as possible.<br>Strongly consider order of protection.<br>Let neighbors and landlord know that abusive individual no longer lives in the home. |
 
 likely intervention will involve the appointment of a guardian in collaboration with adult protective service agencies or other elder social service programs in the community that serve such functions. In such a proceeding, the clinician’s role is to provide objective evidence that documents the lack of decision-making capacity. The clinician may also have a role in ensuring the alleged perpetrator of mistreatment does not become the guardian.
 

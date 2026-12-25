@@ -330,6 +330,18 @@ Monitoring of both efficacy and safety should be performed during testosterone t
 
 ![Table 97-7](hazzard8e_ch97_table97-7_p1535.webp)
 
+**Table 97-7 - Most used formulations for testosterone treatment in older men**
+
+| FORMULATION | DOSAGE | ADVANTAGES | DISADVANTAGES |
+|---|---|---|---|
+| **INTRAMUSCULAR INJECTION** | | | |
+| Testosterone enanthate or cypionate | 150–200 mg IM every 2 wk or 75–100 mg IM weekly | Reliable dose delivery<br>Inexpensive<br>Some dose flexibility | Discomfort with IM injection<br>Large fluctuations of T level and symptoms<br>More erythrocytosis vs transdermal T |
+| **TRANSDERMAL** | | | |
+| Testosterone gel or solution | 1% gel: 5–10 g daily<br>1.62% gel: 20.25–81.00 mg daily<br>2% gel: 40–70 mg daily<br>2% solution: 30–120 mg daily | Low-normal to high-normal T levels<br>No injections<br>Dose flexibility<br>Short duration if adverse effect | Potential contact transfer of T to women and children<br>Daily application<br>Expense<br>Skin dry or sticky with gel; dripping with solution; musk odor with one gel |
+| Testosterone patch | 2–6 mg daily | Low-normal to mid-normal T levels<br>Less erythrocytosis vs IM injections<br>No injections<br>Dose flexibility<br>Short duration if adverse effect | Frequent skin irritation<br>Two patches may be needed<br>Poor skin adhesion with excessive sweating<br>Daily application<br>Expense |
+
+IM, intramuscular; T, testosterone.
+
 <a id="p1536"></a>**[p. 1536]**
 
 stopped until the hematocrit normalizes, after which testosterone can be restarted at a lower dosage. Patients who develop erythrocytosis should be evaluated for disorders that cause hypoxia, for example, obstructive sleep apnea or chronic lung disease.
@@ -393,6 +405,14 @@ The classical clinical manifestations of primary hyperparathyroidism are less co
 25-OH vitamin D, 25-hydroxyvitamin D; PTH, parathyroid hormone.
 
 ![Table 97-9](hazzard8e_ch97_table97-9_p1538.webp)
+
+**Table 97-9 - PTH-dependent and PTH-independent causes of hypercalcemia in older patients**
+
+| PTH-DEPENDENT | PTH-INDEPENDENT |
+|---|---|
+| High Calcium and High or High-Normal PTH | High Calcium and Low PTH |
+| Common<br>• Primary hyperparathyroidism | Common<br>• Malignancy-associated hypercalcemia<br>• Local osteolytic hypercalcemia (eg, multiple myeloma, metastatic breast, or lung cancer)<br>• Humoral hypercalcemia of malignancy (PTHrp-mediated, eg, squamous cell lung, renal, breast, bladder, ovarian cancer)<br>• 1,25 (OH)<sub>2</sub>-vitamin D-dependent (lymphoma) |
+| Uncommon<br>• Tertiary hyperparathyroidism<br>• Lithium-induced hypercalcemia<br>• Familial hypocalciuric hypercalcemia<br>• Ectopic PTH secretion (rare) | Uncommon<br>• Thiazide diuretics<br>• Acute kidney injury<br>• Parenteral nutrition<br>• Immobilization with malignancy or Paget’s disease<br>• Granulomatous disease [1,25 (OH)<sub>2</sub>-vitamin D-dependent hypercalcemia]<br>• Endocrine disorder (eg, hyperthyroidism, adrenal insufficiency)<br>• Vitamin D or A intoxication<br>• Milk-alkali syndrome<br>• Hyperproteinemia |
 
 > **[sic]** Excess paraprotein can raise total calcium while ionized calcium remains normal. Confirm with ionized calcium when the clinical findings and total calcium disagree; monoclonal gammopathy can also coexist with true hypercalcemia. [Paraproteinemia case and cohort study, 2025](https://pubmed.ncbi.nlm.nih.gov/41227076/).
 

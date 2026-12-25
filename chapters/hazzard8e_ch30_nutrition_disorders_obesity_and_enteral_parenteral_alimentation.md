@@ -128,6 +128,14 @@ Maintenance of a stable weight requires a steady balance between nutrient intake
 
 *TABLE 30-1 ■ FACTORS CONTRIBUTING TO INADEQUATE NUTRITION IN OLDER ADULTS*
 
+| SOCIOECONOMIC | PHYSIOLOGIC |
+|---|---|
+| Fixed income<br>Reduced access to food<br>Social isolation<br>Inadequate storage facilities<br>Inadequate cooking facilities<br>Poor knowledge of nutrition<br>Dependence on others<br>Caretakers<br>Institutions | Impaired strength/aerobic capacity<br>Impaired mobility/dexterity (arthritis, stroke)<br>Impaired sensory input (smell, taste, sight)<br>Poor dentition/oral health<br>Malabsorption<br>Chronic illness (via anorexia, altered metabolism)<br>Alcohol<br>Drugs (Table 30-2) |
+| **PSYCHOLOGICAL** | **ACUTE ILLNESS/HOSPITALIZATION** |
+| Depression<br>Bereavement<br>Anxiety, fear, paranoia<br>Dementia | Failure to monitor dietary intake and record weights<br>Failure to consider increased metabolic requirements<br>Iatrogenic starvation (eg, NPO<sup>a</sup> for diagnostic tests)<br>Delay in instituting nutritional support |
+
+<sup>a</sup>Nothing by mouth.
+
 Psychological, socioeconomic, and cultural influences and numerous disease processes further contribute to the dysregulation (Table 30-1). From the third to seventh decade of life, these factors integrate to create an imbalance usually favoring a tendency toward weight gain and increased fat deposition, at least in societies where food is plentiful and the physical demands of life are light. However, after age 70, the risk of losing weight increases steadily with each year of survival. Loss of body weight correlates with low dietary energy intake, which is common among both healthy and frail older adults. The late-life weight decline is associated with many chronic conditions that increase risk of death in old age, including Alzheimer disease.
 
 ### Pathophysiologic Changes that Lead to Loss of Taste, Smell, and Appetite with Advancing Age
@@ -137,6 +145,25 @@ Numerous pathologic and age-related physiologic changes can have a deleterious e
 <a id="p410"></a>**[p. 410]**
 
 ![Table 30-2](hazzard8e_ch30_table-30-2_p410.webp)
+
+**Table 30-2 - Classes of medications that can suppress appetite and alter olfactory function<sup>a</sup>**
+
+| |
+|---|
+| Antidepressants |
+| Antiinflammatories |
+| Antihypertensives and other cardiac medications |
+| Lipid-lowering drugs |
+| Antihistamines |
+| Antimicrobials |
+| Antineoplastics |
+| Bronchodilators and other asthma medications |
+| Muscle relaxants |
+| Drugs for the treatment of parkinsonism |
+| Anticonvulsants |
+| Vasodilators |
+
+<sup>a</sup>Numerous drugs in each category can alter appetite and olfactory function.
 
 <span id="ch30-drugs" data-reader-metadata="exam"></span>*TABLE 30-2 ■ CLASSES OF MEDICATIONS THAT CAN SUPPRESS APPETITE AND ALTER OLFACTORY FUNCTION<sup>a</sup>*
 
@@ -151,6 +178,41 @@ After the seventh decade of life, psychological, socioeconomic, and cultural fac
 ![Table 30-3](hazzard8e_ch30_table-30-3_p410.webp)
 
 *TABLE 30-3 ■ HORMONES AND CHEMICALS THAT MAY PLAY A ROLE IN APPETITE AND OBESITY*
+
+| |
+|---|
+| Adiponectin |
+| Amylin |
+| Cholecystokinin (CCK) |
+| Cholesterol and other lipid fractions |
+| Estrogen |
+| Gastrin |
+| Gastrin-releasing peptide (GRP) |
+| Ghrelin |
+| Glucagon |
+| Glucagon-like peptide 1 (GLP-1) |
+| Glucocorticoid hormones |
+| Glucose-dependent insulinotropic polypeptide (GIP) |
+| Growth hormone |
+| Guanylin |
+| Insulin |
+| Leptin |
+| Motilin |
+| Neurotensin |
+| Nonesterified fatty acids (NEFAs) |
+| Oxyntomodulin |
+| Pancreatic polypeptide |
+| Peptide YY |
+| Proopiomelanocortin |
+| Secretin |
+| Serotonin |
+| Sex hormone–binding globulin (SHBG) |
+| Somatostatin |
+| Substance P |
+| Testosterone |
+| Thyroid hormones |
+| Triacylglycerol |
+| Vasoactive intestinal polypeptide (VIP) |
 
 ## OBESITY
 
@@ -203,6 +265,32 @@ Further complicating the issue, mortality risk in old age may relate to fat dist
 The impact of obesity on overall health, functional status, and quality of life in older adults is more certain. Overweight in old age is associated with the same risks for disease as in younger populations, and it also exacerbates many age-associated diseases (Table 30-4). In addition to the detrimental metabolic effects of excess body fat, there are adverse mechanical consequences. For example, a relative excess in total body weight to muscle mass leads to osteoarthritis and other disabling conditions while increasing the work required to perform many activities of daily living. The result is a lower functional reserve, chronic pain, and an increased risk of disability.
 
 ![Table 30-4](hazzard8e_ch30_table-30-4_p413.webp)
+
+**Table 30-4 - Disorders directly caused or exacerbated by obesity**
+
+| |
+|---|
+| Atherosclerotic cerebrovascular disease and stroke |
+| Depression |
+| Hypoventilation/obstructive sleep apnea |
+| Pulmonary hypertension |
+| Heart failure |
+| Coronary heart disease |
+| Peripheral vascular disease |
+| Metabolic syndrome |
+| Varicose veins/venous insufficiency |
+| Hypertension |
+| Dyslipidemia |
+| Type 2 diabetes |
+| Fatty liver diseases |
+| Cholelithiasis |
+| Various forms of cancer |
+| Skin problems |
+| Degenerative disease of large joints |
+| Back pain |
+| Degenerative disc disease |
+| Urinary incontinence |
+| Postoperative complications |
 
 <span id="ch30-obesity" data-reader-metadata="exam"></span>*TABLE 30-4 ■ DISORDERS DIRECTLY CAUSED OR EXACERBATED BY OBESITY*
 
@@ -316,6 +404,25 @@ Many older adults, including those who are healthy and living independently as w
 
 *TABLE 30-5 ■ ADULT DIETARY REFERENCE INTAKES AND TOLERABLE UPPER LIMITS FOR SELECTED VITAMINS AND MINERALS* *[sic — the book's own text, p420, gives a calcium upper limit of 2000 mg/day for people over age 50]* *[sic — the tolerable upper intake level for niacin is 35 mg/day (Harrison 22e, p. 2608)]*
 
+| VITAMIN OR MINERAL | RECOMMENDED DAILY INTAKE<sup>a</sup> | TOLERABLE UPPER LIMIT |
+|---|---|---|
+| Vitamin A (retinol) | 900 μg (males)<br>700 μg (females) | 3000 μg |
+| Vitamin D | 600 IU (age 9–70)<br>800 IU (age > 70) | 4000 IU |
+| Vitamin E | 15 mg<br>22 IU (natural vitamin E)<br>33 IU (synthetic vitamin E) | 1000 mg<br>1500 IU |
+| Vitamin K | 120 μg (males)<br>90 μg (females) | <sup>b</sup> |
+| Vitamin B<sub>1</sub> (thiamin) | 1.2 mg (males)<br>1.1 mg (females) | <sup>b</sup> |
+| Vitamin B<sub>2</sub> (riboflavin) | 1.3 mg (males)<br>1.1 mg (females) | <sup>b</sup> |
+| Niacin (nicotinamide) | 16 mg (males)<br>14 mg (females) | <sup>b</sup> |
+| Vitamin B<sub>6</sub> (pyridoxine) | 1.7 mg (males)<br>1.5 mg (females) | 100 mg |
+| Vitamin B<sub>12</sub> (cobalamin) | 2.4 μg | <sup>b</sup> |
+| Folic acid (folate) | 400 μg | 1000 μg |
+| Vitamin C (ascorbic acid) | 90 mg (males)<br>75 mg (females) (increase by 35 mg for smokers) | 2000 mg |
+| Calcium | 1000–1200 mg | 2500 mg |
+| Selenium | 55 μg | 400 μg |
+
+<sup>a</sup>The recommended daily intake is the daily intake that will fulfill the nutritional needs of most healthy adults. The tolerable upper limit (UL) is the highest level of daily nutrient intake that is likely to pose no adverse health risk in most people. As intake above the UL occurs, there is an increasing risk of adverse effects.
+<sup>b</sup>Tolerable upper limit not yet determined.
+
 <a id="p419"></a>**[p. 419]**
 
 Vitamin and mineral supplementation should not substitute for an overall program of healthy nutrition (eg, high fruit, vegetable, and whole grain intake and reduced simple sugar and saturated and trans-fat intake).
@@ -330,6 +437,22 @@ Vitamin B12 deficiency can present clinically with two relatively independent di
 
 *TABLE 30-6 ■ CAUSES OF VITAMIN B12 DEFICIENCY*
 
+| |
+|---|
+| Atrophic gastritis and hypochlorhydria |
+| Chronic antacid use (histamine-2 blockers, proton pump inhibitors) |
+| Gastric surgery |
+| Ileal surgery |
+| Diseases of the small intestine and terminal ileum: Crohn disease, sprue, malabsorption syndromes |
+| *Helicobacter pylori* infection |
+| Pancreatic insufficiency |
+| Parasitic infections of the small bowel (eg, fish tapeworm) |
+| Bacterial overgrowth syndromes |
+| Strict vegetarianism |
+| Acquired immune deficiency syndrome (AIDS) and AIDS treatment (eg, zidovudine) |
+| Pernicious anemia |
+| Metformin |
+
 When there are several possible causes for the neurologic signs and symptoms, vitamin B12 supplementation is usually accompanied by disappointing, small measurable neurologic or behavioral improvement. The older the patient is and the more profound the signs and symptoms are, the less likely is the recovery. However, some patients may respond, especially if deficiency is relatively recent. Since patients with more severe hematologic signs often have less neurologic impairment, and vice versa, it is important to consider vitamin B12 deficiency even if the patient lacks macrocytosis and anemia. Thus, screening older adults for vitamin B12 deficiency should be considered, and supplementation of all deficient patients is recommended.
 
 Many patients with “low normal” vitamin B12 serum levels (< 350 pg/mL) have measurable biochemical abnormalities, including elevated methylmalonic acid (MMA) (> 270 nmol/L) levels, which improve with supplementation. Although these patients often appear to be asymptomatic, it is probable that borderline serum vitamin B12 levels represent an early preclinical deficiency state. If this is the case, current laboratory norms for vitamin B12 are too low, since they may not identify patients with early deficiency. Secondary tests for low B12 status are also nonspecific and rarely useful; for example, MMA may also be elevated with renal failure, and homocysteine levels are also affected by folate and vitamin B6 status.
@@ -343,6 +466,16 @@ Folate deficiency is associated with general malnutrition (particularly that acc
 <a id="p420"></a>**[p. 420]**
 
 ![Table 30-7](hazzard8e_ch30_table-30-7_p420.webp)
+
+**Table 30-7 - Evaluation and treatment of vitamin B<sub>12</sub> deficiency in older adults**
+
+| |
+|---|
+| 1. **Screening:** Obtain a serum vitamin B<sub>12</sub> level in any older adult with<br>◦ Frailty<br>◦ Macrocytosis or neutrophil hypersegmentation with or without anemia<br>◦ Peripheral neuropathy<br>◦ Gait disorder<br>◦ Unexplained neuropsychiatric symptoms |
+| 2. **Interpretation:**<br>◦ Vitamin B<sub>12</sub> deficiency: level < 200 pg/mL (150 pmol/L)<br>◦ Vitamin B<sub>12</sub> borderline deficiency: level 200–350 pg/mL (150–260 pmol/L) |
+| 3. **Management**<br>◦ B<sub>12</sub> deficiency can be treated with B<sub>12</sub> supplementation, usually without further investigation<br>◦ In rare cases, it is essential to evaluate for pernicious anemia<br>◦ For an otherwise healthy patient whose deficiency is found incidentally and who is otherwise asymptomatic:<br>▪ A trial of oral supplementation with 1 mg daily<br>▪ Serum vitamin B<sub>12</sub> level in 1 month to verify GI absorption<br>▪ Periodic (once or twice yearly) serum vitamin B<sub>12</sub> thereafter<br>◦ For patients with possible symptoms of vitamin B<sub>12</sub> deficiency:<br>▪ Parenteral supplementation with intramuscular B<sub>12</sub> (1000 μg) several times within days to weeks, then monthly injections indefinitely |
+
+GI, gastrointestinal.
 
 <span id="ch30-b12" data-reader-metadata="exam"></span>*TABLE 30-7 ■ EVALUATION AND TREATMENT OF VITAMIN B12 DEFICIENCY IN OLDER ADULTS*
 
@@ -454,6 +587,17 @@ As discussed earlier in this chapter, energy intake declines with age, attributa
 
 *TABLE 30-8 ■ CLINICAL CHARACTERISTICS RECOMMENDED FOR THE DIAGNOSIS OF ADULT MALNUTRITION<sup>a</sup>*
 
+| |
+|---|
+| Insufficient energy intake |
+| Weight loss |
+| Loss of muscle mass (eg, temporal wasting, reduced pectoralis, deltoid, quadriceps, other muscle) |
+| Loss of subcutaneous fat (eg, orbital, triceps, fat overlying ribs) |
+| Localized or generalized fluid accumulation (eg extremity or genital edema, ascites) |
+| Decreased functional status as measured by reduced handgrip strength |
+
+<sup>a</sup>A minimum of two or more characteristics is recommended to diagnose malnutrition.
+
 <p data-content-block="how-to-read"><strong>How to read the clinical characteristics for diagnosing adult malnutrition</strong></p>
 
 - **What it is for:** the Academy of Nutrition and Dietetics and American Society for Parenteral and Enteral Nutrition criteria for diagnosing malnutrition in adults, older adults included.
@@ -480,6 +624,21 @@ Despite its clinical importance, malnutrition is often missed clinically. Effect
 
 *TABLE 30-9 ■ ESTIMATION OF DAILY ENERGY AND PROTEIN NEEDS*
 
+| | |
+|---|---|
+| **I. Daily energy requirements (kcal/d)** | |
+| A. Quick estimate: maintenance 25–30 kcal/kg; stress 30–40 kcal/kg; sepsis 40–50 kcal/kg (tends to overestimate requirements for older and obese patients) | |
+| B. Estimates based on resting metabolic rate (RMR, kcal/d): | |
+| 1. First estimate RMR (using either equation below) | |
+| a. Harris-Benedict:<br>RMR<sub>women</sub> = 655 + [9.5 × wt (kg)] + [1.8 × ht (cm)] – (4.7 × age)<br>RMR<sub>men</sub> = 66 + [13.7 × wt (kg) + [5 × ht (cm)] – (6.8 × age) | |
+| b. Schofield<br>RMR<sub>women</sub> = [wt (kg) × 9.1] + 659<br>RMR<sub>men</sub> = [wt (kg) × 11.7] + 588 | |
+| 2. Then multiply RMR by adjustment factor to estimate total energy requirement:<br>Total daily energy requirement<br>= RMR × 1.3 for mild illness/injury<br>= RMR × 1.5 moderate illness/injury<br>= RMR × 1.7–1.8 severe illness/injury | |
+| **II. Daily protein requirements (g/d) (may overestimate if patient obese)** | |
+| RDA healthy nonpregnant adults | 0.8 g/kg |
+| Minimally stressed patients | 1.0 g/kg |
+| Injury/illness | 1.2–1.4 g/kg |
+| Severe stress/sepsis | 1.4–1.8 g/kg |
+
 In the hospital setting, where acute illness or injury often coexists with inadequate intake, alterations in nutritional parameters associated with PEM may develop rapidly. Elevated levels of inflammatory mediators appear to be responsible for the greater losses in LBM and the rapid declines in albumin that often accompany PEM in physiologically stressed patients. While serial weight measures remain clinically relevant, early detection and correction of PEM in acutely ill hospitalized patients is enhanced by determination of dietary intake relative to metabolic requirements. Although registered dietitians often provide this information, all members of the clinical care team should be aware of dietary intake and can readily estimate caloric and protein requirements using formulas presented in Table 30-9. Biochemical and immunologic measures (eg, albumin, prealbumin, transferrin, and lymphocyte counts) can provide prognostic information, but their lack of specificity limits their utility as markers of PEM. An effective assessment of nutritional status requires synthesis of information provided from the dietary history, physical examination, and biochemical data. There are no definitive criteria for classifying degrees of PEM. However, when weight loss exceeds 20% of premorbid weight, serum albumin is less than 21 g/L, transferrin is less than 1 g/L, and total lymphocyte count is less than 800/μL, PEM is generally considered to be severe.
 
 ### Assessment for Causes of Weight Loss
@@ -498,6 +657,25 @@ Initial management of patients with PEM and/or weight loss should include a thor
 
 *TABLE 30-10 ■ DIAGNOSTIC SPECTRUM OF INVOLUNTARY WEIGHT LOSS*
 
+| STUDY (STUDY SIZE) | MARTON (*N* = 91) | RABINOVITZ (*N* = 154) | HUERTA (*N* = 50) | LANKISCH (*N* = 158) | LEVINE (*N* = 107) | THOMPSON (*N* = 45) | METALIDIS (*N* = 101) | BILBAO-GARAY (*N* = 78) | WU (*N* = 136) | BOSCH (*N*=2677) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Study population | 70% Inpt<br>30% Outpt | Inpatient | Inpatient | Inpatient | Outpatient | Outpatient | 57% Inpt<br>43% Outpt | Outpatient | Inpatient | Outpatient |
+| Weight loss definition<sup>a</sup> | ≥ 5%/6 mo | ≥ 5%/not stated | ≥ 10%/6 mo | ≥ 5%/6 mo | ≥ 5%/6 mo | ≥ 7.5%/6 mo | ≥ 5%/6–12 mo | ≥ 5%/3 mo or ≥ 10%/6 mo | ≥ 5%/6–12 mo | > 5%/6–12 mo |
+| Mean age | 59 | 64 | 59 | 68 | 62 | 72 | 64 | 59 | 80 | 64 |
+| Gender (% male) | 100% | 45% | 64% | 44% | 53% | 33% | 46% | 49% | 81% | 51% |
+| **Diagnosis %** | | | | | | | | | | |
+| Neoplasm | 19 | 36 | 10 | 24 | 6 | 16 | 22 | 23 | 17 | 33 |
+| Gastrointestinal | 14 | 17 | 18 | 19 | 6 | 11 | 15 | 6 | | 17 |
+| Psychiatric | 9 | 10 | 42 | 11 | 22 | 18 | 16 | 33 | 24 | 14 |
+| Endocrine | 4 | 4 | 10 | 11 | 5 | 9 | 2 | 6 | | 5 |
+| Cardiopulmonary | 14 | | 2 | 10 | 9 | | 5 | 3 | | 1 |
+| Other medical diagnoses<sup>b</sup> | 18 | 9 | 8 | 8 | 16 | 22 | 13 | 17 | 34 | 14 |
+| Unknown | 26 | 23 | 10 | 16 | 36 | 24 | 28 | 11 | 26 | 14 |
+
+<sup>a</sup>Weight loss study definition: percent body weight lost per time interval in months.
+<sup>b</sup>Neurologic, infectious, alcohol, medication, renal, inflammatory disease, multifactorial. Wu study did not report specific medical diagnoses separately.
+*Data from Bilbao-Garay J, et al. Assessing clinical probability of organic disease in patients with involuntary weight loss. Eur J Intern Med 2002;13:24. Bosch X, et al. Unintentional weight loss. PLOS ONE 2017 12(4):e0175125. Huerta G, Viniegra L. Involuntary weight loss as a clinical problem. Rev Invest Clin (Spanish). 1989;41(1):5. Lankisch PG, et al. Unintentional weight loss: diagnosis and prognosis. J Intern Med. 2001;249:41. Levine MA. Unintentional weight loss in the ambulatory setting: etiologies and outcomes. [Personal communication and abstract]. Clin Res 1991;39(2):580A. Marton KI, et al. Involuntary weight loss: diagnostic and prognostic significance. Ann Intern Med. 1981;95:568. Metalidis C, et al. Involuntary weight loss. Does a negative baseline evaluation provide adequate reassurance? Eur J Intern Med 2008;19:345. Rabinowitz M, et al. Unintentional weight loss. Arch Int Med. 1986;146:186. Thompson MP, Morris LK. Unexplained weight loss in the ambulatory elderly. J Am Geriatr Soc. 1991;39:497. Wu JM, et al. Evaluating diagnostic strategy of older patients with unexplained unintentional body weight loss. Arch Gerontol Geriatr 2011;53:e51.*
+
 <a id="p427"></a>**[p. 427]**
 
 ![Figure 30-8](hazzard8e_ch30_figure-30-8_p427.webp)
@@ -509,6 +687,13 @@ Although nutritional support interventions may improve weight and other nutritio
 ![Table 30-11](hazzard8e_ch30_table-30-11_p427.webp)
 
 *TABLE 30-11 ■ APPROACHES TO IMPLEMENTING NUTRITIONAL SUPPORT*
+
+| AVAILABLE INTERVENTIONS | FACTORS TO CONSIDER |
+|---|---|
+| Enhance oral intake<br>Frequent meals, snacks<br>Provide favorite foods, fortified foods, minimize/remove dietary restrictions<br>Feeding assistance, company at meals<br>Protein-calorie supplements<br>Multivitamins<br>Appetite stimulants? | Degree of baseline protein-calorie depletion<br>Current intake relative to requirements<br>Expected duration of inadequate nutrition<br>Effect of intervention on clinical outcomes<br>Potential benefits<br>Potential adverse effects<br>Burden of intervention |
+| Anabolic agents | Potential for reversibility |
+| Enteral nutrition | Quality of life |
+| Parenteral nutrition | Patient care preferences |
 
 Determination of the care preferences of the patient is a critical component of the decision-making process. Patient and family counseling prior to implementing nutritional support should include a review of the interventions being considered and their potential for adverse, as well as beneficial, effects. Figure 30-9 provides an algorithm to help guide nutritional support decisions.
 
@@ -576,6 +761,16 @@ As all feeding products consist of no more than 70% to 80% water, they are unabl
 
 *TABLE 30-12 ■ ADVERSE EFFECTS OF ENTERAL NUTRITION AND MANAGEMENT APPROACHES*
 
+| ADVERSE EFFECTS | MANAGEMENT |
+|---|---|
+| Poor tolerance<br>Frequent self-extubation<br>Agitation | Consider<br>Parenteral nutrition<br>Percutaneous gastrostomy tubes |
+| Pulmonary Aspiration | Elevate head of bed ≥ 30° (ideally 45°)<br>Good oral hygiene<br>Postpyloric feeding |
+| Gastrointestinal<br>Gastric retention<br>Nausea/vomiting<br>Diarrhea | Low-fat formula, metaclopramide<br>Postpyloric feeding<br>↓Delivery rate, ↑fiber, antidiarrheals |
+| Metabolic complications<br>Hyperglycemia<br>Fluid and electrolytes<br>Refeeding syndrome | Routine monitoring glucose, electrolytes<br>Monitor weight, volume status, free water<br>Monitor phosphate, magnesium, potassium |
+| Mechanical problems<br>Insertion site irritation/infection<br>Tube plugging<br>G-tube, J-tube extubation<br>Nasopharyngitis, sinusitis, local pain, epistaxis | Local skin care<br>Warm water or pancreatic enzyme flushes<br>See text<br>Use small-bore flexible tube and avoid prolonged nasal intubation (> 4–6 wks) |
+| **Drug interaction considerations** | |
+| Tube feeds ↓ bioavailability (eg, ciprofloxacin, azithromycin)<br>Frequent medications interrupt nutrition | Hold feedings 15 min before and after medications<br>Alternate medication routes (IV, IM, rectally, transdermal) |
+
 These factors may explain why attempts to provide EN to older persons are often abandoned after only a short course of therapy. Some have advocated for an early switch to PN, or starting with PN, particularly if patients are confused or delirious and the expected duration of therapy is short (1–2 weeks). If longer-term support is likely, early use of percutaneous gastrostomy tubes, which tend to be better tolerated by uncooperative or confused patients, may be considered (along with a reevaluation of overall patient care preferences and intervention goals before proceeding with this more invasive approach).
 
 <a id="p432"></a>**[p. 432]**
@@ -610,6 +805,42 @@ Lipids in the form of 10% to 20% fat emulsions are added to TPN as a source of c
 
 *TABLE 30-13 ■ “AVERAGE” TPN FORMULA COMPOSITION AND PARAMETERS FOR DAILY VITAMIN, MINERAL, AND ELECTROLYTE REQUIREMENTS*
 
+| | |
+|---|---|
+| **MACRONUTRIENTS<sup>a</sup>** | |
+| **Protein** | 15% |
+| **Carbohydrate** | 55%–65% |
+| **Fat** | 20%–30% |
+| **MICRONUTRIENTS** | |
+| **Vitamins** | |
+| Vitamin A | 3300 IU |
+| Vitamin D | 200 IU |
+| Vitamin E | 10 IU |
+| Thiamine (B-1) | 6 mg |
+| Riboflavin (B-2) | 3.6 mg |
+| Niacin (B-3) | 40 mg |
+| Pantothenic acid (B-5) | 15 mg |
+| Pyridoxine (B-6) | 4 mg |
+| Biotin (B-7) | 60 μg |
+| Folic acid (B-9) | 600 μg |
+| Cobalamin (B-12) | 5 μg |
+| Vitamin C | 200 mg |
+| **Trace Elements** | |
+| Zinc | 5 mg |
+| Copper | 1 mg |
+| Chromium | 10 μg |
+| Manganese | 0.5 μg |
+| Selenium | 60 μg |
+| **Electrolytes** | |
+| Sodium | 60–150 mEq |
+| Potassium | 40–100 mEq |
+| Chloride | Equal to sodium |
+| Magnesium | 16 mEq |
+| Phosphorus | 10–30 mmol |
+| Calcium | 10 mEq |
+
+<sup>a</sup>Percent of total calories.
+
 The fat overload syndrome is characterized by hyperlipidemia with diffuse fat deposition that can cause organ and reticuloendothelial system dysfunction and increased risk of sepsis. Newer lipid emulsions that contain omega-3 fatty acids (eg, mixtures that include fish oil as well as olive oil) may have anti-inflammatory properties that could be beneficial during critical illness, but to date evidence is inadequate to recommend their routine use.
 
 **Formula delivery** Infusion rates usually start at 25 to 50 mL/h and are increased every 8 to 12 hours as metabolic status allows until fluid and nutrition goals are met. At some institutions, carbohydrate, fat, and protein TPN components are mixed together into a single bag (total nutrient admixture or 3-in-1 formula), which may have cost and convenience benefits compared to traditional TPN administration of dextrose and amino acids (2-in-1) with separate intravenous (IV) fat emulsion infusions.
@@ -620,6 +851,12 @@ The fat overload syndrome is characterized by hyperlipidemia with diffuse fat de
 
 *TABLE 30-14 ■ GUIDELINES FOR MONITORING PATIENTS ON TPN*
 
+| CLINICAL DATA | LABORATORY DATA |
+|---|---|
+| Vital signs three times per day until stable<br>Daily weights<br>Daily fluid input and output<br>Daily line and skin inspection<br>Efficacy of nutritional support | Glucose chemsticks qid until stable<br>Daily: Electrolytes, glucose, creatinine, blood urea nitrogen, calcium, phosphorus, magnesium until stable, then twice weekly<br>Weekly: LFTs, albumin, CBC, PT, triglyceride |
+
+CBC, complete blood count; LFTs, liver function tests (alanine and aspartate aminotransferase, alkaline phosphatase, bilirubin); PT, prothrombin time.
+
 In most circumstances, daily TPN volumes are infused continuously over the full 24 hours. This allows slower delivery of carbohydrate (which can help reduce hyperglycemia), and the continuous flow may decrease the risk of catheter occlusion while avoiding interruptions that might lead to hypoglycemia. Shorter infusion schedules with brief periods off TPN (cyclic TPN) are occasionally desirable, but this is more of an issue for long-term TPN in the home care setting. Because TPN formulas (especially the lipid component) can suppress appetite, it may be desirable to reduce or hold lipid emulsions for a few days to help improve oral intake prior to planned discontinuation of TPN.
 
 **Patient monitoring and complications** Older persons receiving TPN should be monitored closely (Table 30-14), with adjustments made in frequency of monitoring depending on the patient’s acuity and stability. Table 30-15 details common complications and their prevention and/or treatment. Correction of dehydration and volume depletion can most readily be accomplished with standard IV fluids, which can be infused separately or added to TPN bags for convenience. Fluid overload can be managed by using higher concentrations of macronutrients to limit total volumes infused, with diuretics added as needed. Although insulin can be added directly to TPN solutions to help control hyperglycemia, it is best to give insulin separately until caloric delivery and glucose control are stabilized. IV insulin is preferred over subcutaneous insulin owing to the latter’s potential for erratic absorption in malnourished patients. Infection and volume depletion need to be considered if hyperglycemia is a persistent problem. As with EN, potassium and phosphate must be monitored closely because they may drop precipitously after initiating TPN in malnourished patients. In most cases, electrolyte requirements stabilize within 1 week. The relative amounts of chloride (which can lead to metabolic acidosis) and acetate (which can be metabolized to bicarbonate and lead to metabolic alkalosis) can be adjusted as needed depending on the patient’s acid–base balance.
@@ -627,6 +864,24 @@ In most circumstances, daily TPN volumes are infused continuously over the full 
 ![Table 30-15](hazzard8e_ch30_table-30-15_p434.webp)
 
 *TABLE 30-15 ■ TPN COMPLICATIONS AND POTENTIAL CORRECTIVE MEASURES*
+
+| CONDITION | PREVENTION/MANAGEMENT |
+|---|---|
+| **Metabolic** | |
+| Fluid overload | Restrict fluid by ↑ macronutrient concentrations |
+| Hyperglycemia | ↓ Carbohydrate delivery (rate, concentration), insulin IV; consider ↑ proportion energy from fat |
+| Hypoglycemia | Avoid sudden cessation/interruption of TPN |
+| Refeeding syndrome | Start/titrate TPN slowly, avoid overfeeding |
+| Hypertriglyceridemia | ↓ Fat infusion rates and/or frequency of lipids |
+| Hyperchloremic metabolic acidosis | ↑ Acetate/↓ chloride; consider renal/gastrointestinal causes |
+| Metabolic alkalosis | Consider renal/gastrointestinal causes; replete K+; ↓ acetate |
+| Respiratory (hypercarbia) | ↓ Total calories, ↑ proportion energy from fat |
+| **Nonmetabolic** | |
+| Line infection | Hand hygiene and maximal barrier precautions during insertion, single-lumen catheter; dedicated TPN line; aseptic line |
+| Catheter occlusion | Regular flushes; no line blood draws; urokinase |
+| **Hepatic** | |
+| Steatosis/↑ liver function tests | Avoid carbohydrate overfeeding; rule out other causes |
+| Biliary (cholestasis) | Enteral feed if possible; rule out other causes |
 
 Infection of the access line is uncommon in the first 72 hours, so early fevers are usually a result of other causes. The risk of infection can be reduced by following optimal insertion techniques and providing aseptic vigilant catheter care. The line site should be monitored daily for erythema, tenderness, or discharge. The increased rates of sepsis that have been observed in some trials of TPN (and which possibly diminished the potential for TPN trials to demonstrate improved clinical outcomes) may have been related to overfeeding and hyperglycemia. Avoidance of hyperglycemia (in particular glucose levels > 200 mg/dL) may decrease the risk of TPN-associated infections. Liver abnormalities that can occur with TPN include fatty liver with elevated liver function tests (often occurs early, likely related to carbohydrate overfeeding, generally benign/reversible) and cholestasis (tends to occur later, after 3+ weeks). EN, even in small amounts, may reduce problems with cholestasis.
 

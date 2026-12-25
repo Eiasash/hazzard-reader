@@ -156,6 +156,17 @@ Etiologies of AKI can be categorized into prerenal, postrenal (obstructive), and
 
 ![Table 83-1 continued](hazzard8e_ch83_table83-1_p1282.webp)
 
+**Table 83-1 - Acute renal failure in older adults**
+
+| PRERENAL (ACUTE REVERSIBLE RENAL HYPOPERFUSION) | RENAL OR INTRINSIC | OBSTRUCTIVE |
+|---|---|---|
+| **Hypovolemia** | **Acute glomerulonephritis** | **Ureteral and pelvic** |
+| Fluid loss<br>Gastrointestinal<br>Diarrhea<br>Fistulas<br>Vomiting<br>Renal<br>Diuretic intake<br>Salt wasting<br>Redistribution of the extracellular volume<br>Shock (septic, cardiogenic)<br>Hypoalbuminemia<br>Nephrotic syndrome<br>Liver diseases<br>**Malnutrition**<br>**Hemorrhage**<br>**Inappropriate fluid restriction**<br>**Interference with renal autoregulatory mechanisms**<br>ACEIs<br>Cyclosporine<br>NSAIDs<br>**Cardiac failure**<br>Acute<br>Acute myocardial infarction<br>Arrhythmias<br>Cardiac tamponade<br>Malignant hypertension<br>Chronic: ischemic and hypertensive<br>cardiomyopathies<br>Valvulopathies | Mesangiocapillary<br>Postinfectious<br>Rapidly progressive<br>Goodpasture syndrome<br>Idiopathic<br>SLE<br>**Vasculitis**<br>Hypersensitivity angiitis<br>Classic<br>Hemolytic-uremic syndrome<br>Henoch-Schönlein<br>Mixed cryoglobulinemia<br>Scleroderma<br>Serum sickness<br>Wegener granulomatosis<br>Polyarteritis nodosa<br>**Tubulointerstitial nephropathies**<br>Drugs<br>ACEIs<br>Allopurinol<br>Ampicillin<br>Analgesics (including NSAIDs)<br>Cimetidine<br>Diphenylhydantoin<br>Methicillin<br>Thiazides<br>**Infectious:** acute pyelonephritis<br>**Infiltrative**<br>Leukemia<br>Lymphoma<br>Sarcoidosis<br>**Idiopathic**<br>**Intratubular obstruction**<br>Myeloma proteins<br>Myoglobin<br>Sulfonamides<br>Urates<br>**Hypercalcemia**<br>**Hepatorenal syndrome**<br>**Vascular obstruction**<br>Arterial<br>Aneurysms<br>Atheroembolic disease<br>Venous: thrombosis of vena cava<br>**Tubule cell damage**<br>Nephrotoxin-related<br>Antibiotics (aminoglycosides)<br>Iodinated contrast media<br>IV immunoglobulin G<br>Metals (Hg, Ag, Pt, Bi)<br>Organic solvents | Intrinsic obstruction<br>Blood clots<br>Fungus balls<br>Sloughed papillae<br>Diabetics<br>Analgesic abusers<br>Stones<br>Extrinsic obstruction<br>Fecal impaction<br>Malignancy<br>Retroperitoneal fibrosis<br>**Bladder**<br>Bladder carcinoma<br>Blood clots<br>Neuropathic<br>Prostatic hypertrophy<br>Stones<br>**Urethra**<br>Phimosis<br>Strictures |
+
+ACEI, angiotensin-converting enzyme inhibitor; ARF, acute renal failure; NSAIDs, nonsteroidal anti-inflammatory drugs; SLE, systemic lupus erythematosus.
+
+*Modified with permission from Macías-Núñez JF, López-Novoa JM, Martínez-Maldonado M. Acute renal failure in the aged. Semin Nephrol. 1996;16(4):330–338.*
+
 intravascular volume depletion due to fluid loss with decreased total body volume (ie, diarrhea, vomiting, and active bleeding) or low intravascular oncotic pressure (hypoalbuminemia secondary to nephrotic syndrome [NS], liver dysfunction, or malnutrition). Decreased cardiac output can also lead to a prerenal state even if the patient has peripheral and pulmonary edema. Patients with preexisting renal vascular disease are also at increased risk for prerenal AKI with milder degree of hypovolemia or hypotension.
 
 Postrenal etiologies for AKI include bladder outflow or ureteral obstruction. Obstruction of one ureter usually does not cause markedly elevated creatinine levels except in patients with some degree of preexisting CKD or only one functional kidney. In older adults, benign prostate hypertrophy and malignancies, including prostate cancer and cancer of cervix and uterus, have to be considered. In particular, bilateral ureteral obstruction without bladder retention is highly suspicious for a malignant mass in the lower abdomen.
@@ -201,6 +212,53 @@ Some GN conditions have a second peak in the geriatric population such as small-
 <a id="p1284"></a>**[p. 1284]**
 
 ![Table 83-2](hazzard8e_ch83_table83-2_p1284.webp)
+
+**Table 83-2 - Classification of rapidly progressive glomerulonephritis**
+
+| |
+|---|
+| **Primary diffuse crescentic glomerulonephritis** |
+| Type I: anti–GBM-mediated disease without pulmonary hemorrhage (with anti-GBM) |
+| Type II: immune complex–associated disease (without anti-GMB or ANCA) |
+| Type III: pauci-immune (with ANCA) |
+| Type IV: mixed pattern (with anti-GBM and ANCA) |
+| Type V: pauci-immune (without ANCA or anti-GBM) |
+| Fibrillary and immunotactoid glomerulonephritis |
+| Focal sclerosis (rare) |
+| IgA nephropathy |
+| Mesangiocapillary glomerulonephritis (especially type II) |
+| Membranous glomerulonephritis (with or without anti-GBM) |
+| Superimposed on another primary glomerular disease |
+| **Associated with infectious disease** |
+| Hepatitis B and C |
+| Histoplasmosis |
+| Infective endocarditis |
+| Influenza (?) |
+| *Mycoplasma* infection |
+| Poststreptococcal glomerulonephritis |
+| Visceral abscesses |
+| **Associated with multisystem disease** |
+| Carcinoma (lung, bladder, prostate) |
+| Goodpasture disease (anti-GBM with pulmonary hemorrhage) |
+| Lymphoma |
+| Mixed (IgG/IgM) cryoimmunoglobulinemia (hepatitis C) |
+| Relapsing polychondritis |
+| Henoch-Schönlein purpura |
+| Systemic lupus erythematosus |
+| Systemic polyangiitis |
+| Churg-Strauss syndrome |
+| Microscopic polyangiitis (with ANCA) |
+| Wegener granulomatosis (with ANCA) |
+| Other variants |
+| **Associated with medications** |
+| Allopurinol |
+| Bucillamine |
+| D-Penicillamine |
+| Hydralazine |
+| Rifampin |
+
+ANCA, antineutrophil cytoplasmic antibodies; GBM, glomerular basement membrane.
+*Modified with permission from Massry SG, Glassock RJ. Textbook of Nephrology, 4th ed. Baltimore, MD: Williams and Wilkins; 2000.*
 
 ANCA, antineutrophil cytoplasmic antibodies; GBM, glomerular basement membrane. _Modified with permission from Massry SG, Glassock RJ. Textbook of Nephrology, 4th ed. Baltimore, MD: Williams and Wilkins; 2000._
 
@@ -381,6 +439,28 @@ Atherosclerosis accounts for almost 90% of cases in the geriatric population, wi
 <a id="p1288"></a>**[p. 1288]**
 
 ![Table 83-3](hazzard8e_ch83_table83-3_p1288.webp)
+
+**Table 83-3 - Categories of renal artery disease**
+
+| |
+|---|
+| Aneurysms |
+| Arteriovenous malformations |
+| Atherosclerosis |
+| Dissection of the aorta |
+| Embolic disease |
+| Fibrous dysplasia |
+| Kawasaki disease |
+| Neurofibromatosis |
+| Other systemic necrotizing vasculitides |
+| Polyarteritis nodosa |
+| Takayasu arteritis |
+| Thromboangiitis obliterans |
+| Thrombotic diseases |
+| Trauma |
+| Vasculitis involving the renal artery |
+
+*Modified with permission from Greco BA, Breyer JA. The natural history of renal artery stenosis: who should be evaluated for suspected ischemic nephropathy? Semin Nephrol. 1996;16(1):2–11.*
 
 disease includes many different diseases ( **Table 83-3** ). *[sic — the disease is fibromuscular dysplasia (Harrison 22e, p. 2150); the book prints "fibrous dysplasia" here and in Table 83-3.]* Atheroembolic renal disease falls into the category of renal insufficiency induced by preglomerular ischemia. This entity has been usually described in patients with clinical evidence of atheromatous occlusive disease following invasive intra-aortic diagnostic or therapeutic procedures, although spontaneous embolic episodes have been reported.
 

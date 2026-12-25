@@ -55,6 +55,21 @@ Late-onset AD is the most common form of the disorder, accounting for greater th
 
 **Table 59-1 — NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to Alzheimer disease**
 
+| |
+|---|
+| **DEMENTIA** |
+| The patient has cognitive or behavioral symptoms that:<br>• Interfere with the ability to function at work or at usual activities<br>• Represent a decline from previous levels of functioning and performing<br>• Are not explained by delirium or major psychiatric disorder<br>Cognitive impairment is detected and diagnosed through a combination of:<br>• History-taking from the patient and a knowledgeable informant<br>• An objective cognitive assessment, either a “bedside” mental status examination or neuropsychological testing<br>The cognitive or behavioral impairment involves a minimum of two of the following domains<sup>a</sup>:<br>• Impaired ability to acquire and remember new information<br>• Impaired reasoning, judgment, and handling of complex tasks<br>• Impaired visuospatial abilities<br>• Impaired language functions<br>• Changes in personality, behavior, or comportment |
+| **PROBABLE DEMENTIA DUE TO ALZHEIMER DISEASE<sup>b</sup>** |
+| The patient meets criteria for dementia *and* has the following characteristics:<br>• Insidious onset over months to years, not sudden over hours or days<br>• Clear-cut history of worsening cognition by report or observation<br>• Initial and most prominent cognitive deficits are evident on history and examination in one of the following categories:<br>◦ *Amnestic presentation* (most common presentation)—Deficits should include impairment in learning and recall of recently learned information, plus cognitive dysfunction in at least one other cognitive domain.<br>◦ *Nonamnestic presentations*<sup>c</sup>:<br>▪ *Language presentation*—The most prominent deficits are in word finding, but deficits in other cognitive domains should be present.<br>▪ *Visuospatial presentation*—The most prominent deficits are in spatial cognition, but deficits in other cognitive domains should be present.<br>▪ *Executive dysfunction*—The most prominent deficits are impaired reasoning, judgment, and problem solving, but deficits in other cognitive domains should be present.<br>The diagnosis of probable AD dementia ***should not*** be applied when there is evidence of:<br>• Substantial concomitant cerebrovascular disease (defined by a history of a stroke temporally related to onset or worsening of cognitive impairment or presence of multiple or extensive infarcts or severe white matter hyperintensity burden)<br>• Core features of dementia with Lewy bodies<br>• Prominent features of behavioral variant frontotemporal dementia<br>• Prominent features of primary progressive aphasia<br>• Active neurologic disease or a medical comorbidity or use of medication that could have a substantial effect on cognition |
+
+<sup>a</sup>Diagnostic criteria for DSM-5 “major neurocognitive disorder” require a significant cognitive decline in one or more cognitive domains (complex attention, executive function, learning and memory, language, perceptual-motor, or social cognition).
+
+<sup>b</sup>The diagnosis of “probable AD dementia with increased level of certainty” is made when there is a documented cognitive decline and/or evidence of a causative genetic mutation (APP, PSEN1, or PSEN2, not APOE4) in addition to the above diagnostic criteria.
+
+<sup>c</sup>Diagnostic criteria for DSM-5 “major neurocognitive disorder due to Alzheimer disease” require that one of the affected cognitive domains be memory and learning.
+
+*Data from McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease, Alzheimers Dement. 2011;7(3):263–269.*
+
 **DEMENTIA**
 
 The patient has cognitive or behavioral symptoms that:
@@ -326,6 +341,20 @@ _(Continued)_
 
 **Table 59-3 — Evaluation of the patient with cognitive concerns (continued)**
 
+| |
+|---|
+| **History of cognitive changes**<br>Primary symptom(s) at onset (memory loss, language/spelling errors, impaired reasoning, difficulties in multitasking, personality changes, etc)<br>Date of onset and time course of cognitive decline (gradually progressive, stepwise, fluctuating, abrupt, rapidly progressive, etc) and whether or not it was associated with delirium<br>Past and present function at higher level tasks (including tasks at work, hobbies, daily household chores including instrumental activities of daily living [IADLs])<br>Safety concerns (medication management, driving, kitchen safety, use of firearms or heavy equipment, wandering, financial scams, etc)<br>Other associated symptoms (depression, tremor, frequent falls, visual hallucinations, stroke and/or transient ischemic attack symptoms, ataxia, urinary incontinence, agitation, personality changes, etc) |
+| **Past medical and psychiatric history**<br>Vascular risk factors (including how well they have been controlled over time)<br>Strokes and/or transient ischemic attacks (assess whether cerebrovascular event was associated with onset of cognitive symptoms)<br>Atrial fibrillation, carotid artery disease, patent foramen ovale, and/or other risk factors for stroke<br>Coronary artery bypass surgery (assess whether surgery was associated with onset of cognitive symptoms)<br>Other major central nervous system (CNS) event (traumatic brain injury with loss of consciousness, anoxic brain injury, postoperative cognitive dysfunction, etc)<br>Hearing and/or vision loss<br>Obstructive sleep apnea (including how well it is treated with continuous positive airway pressure [CPAP] or other modalities)<br>Alcohol or other substance abuse<br>Depression, anxiety, posttraumatic stress disorder, or other psychiatric illness<br>Parkinson disease, parkinsonism, amyotrophic lateral sclerosis, or multiple sclerosis<br>Seizure disorder<br>History of malignancy with or without prior treatment with chemotherapy |
+| **Medication review**<br>Prescription and nonprescription medications and supplements (especially those with anticholinergic or sedating side effects)<br>Timing of onset of cognitive symptoms with medication/supplement initiation or dose change |
+| **Social history**<br>Family, friends, and other social support<br>Use of community resources (including home aides, senior centers, meal services, etc)<br>Educational history (including formal years of education and/or technical training, any interruption in schooling or repeated grades, any suspected or diagnosed learning disabilities or attention deficit disorder, etc)<br>Work history (including types of responsibilities associated with occupation)<br>Military history (including exposure to combat or blast injuries)<br>Hobbies and other daily activities<br>Substance use history (including any prior history of heavy alcohol use) |
+| **Family history**<br>History of AD or other dementias (including age of onset of symptoms in affected family members)<br>History of other neurodegenerative disorders, strokes, psychiatric illnesses, etc |
+| **Physical examination**<br>General appearance (attention, comprehension, cooperation, personal hygiene and grooming, social appropriateness, psychomotor slowing, word-finding difficulties)<br>Mental status (behavior, attitude, mood, affect, insight, judgment, thought content, thought process, speech, language)<br>Cranial nerves (facial symmetry, visual acuity, pupillary responses, eye movements, visual fields, hearing impairment)<br>Motor function and integration (strength, tone, cogwheeling, simulation of motor actions to test for apraxia)<br>Sensory function and integration (sensation to light touch, identification by touch of an object placed in the hand or a number written on the hand, ability to perceive simultaneous bilateral tactile stimuli)<br>Coordination (rapid alternating movements, finger-to-nose testing, heel-shin testing)<br>Deep tendon reflexes<br>Gait |
+| **Screening cognitive tests** (time to administer)<br>Mini Mental State Examination (MMSE) (5–10 min)<br>Montreal Cognitive Assessment (MoCA) (10 min)<br>Saint Louis University Mental Status (SLUMS) Examination (5–10 min)<br>Mini-Cog (3 min)<br>Memory Impairment Screen (MIS) (3–4 min)<br>General Practitioner Assessment of Cognition (GPCOG) (4 min) |
+| **Depression screen**<br>Geriatric Depression Scale–Short Form (GDS-SF) (5–7 min—may be self-administered) |
+| **Informant assessment**<br>Eight-Item Interview to Differentiate Aging and Dementia (AD8) (3 min)<br>GPCOG Informant Questionnaire (2 min)<br>Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE) (10–15 min) |
+| **Laboratory evaluation**<br>Vitamin B<sub>12</sub>, thyroid-stimulating hormone (TSH), 25-OH vitamin D, complete blood count, glucose, blood urea nitrogen and creatinine, basic metabolic profile, liver enzymes |
+| **Neuroimaging**<br>Noncontrast head CT<br>MRI |
+
 **Screening cognitive tests (time to administer)**
 
 - Mini Mental State Examination (MMSE) (5–10 min)
@@ -357,6 +386,28 @@ _(Continued)_
 ![Table 59-4](hazzard8e_ch59_table59-4_p903.webp)
 
 **Table 59-4 — Differential diagnosis for Alzheimer disease**
+
+| DEPRESSION | LEWY BODY DEMENTIA |
+|---|---|
+| Adverse medication effects | Vascular dementia/vascular cognitive impairment |
+| Delirium | Frontotemporal dementia |
+| Acute alcohol intoxication | Parkinson disease dementia |
+| Substance use disorders | Progressive supranuclear palsy |
+| Obstructive sleep apnea | Corticobasal degeneration |
+| Other sleep disorders | Prion-related diseases (Creutzfeldt–Jakob, bovine spongiform encephalopathy) |
+| Chronic hypoxia and/or hypercapnia | Normal pressure hydrocephalus (NPH) |
+| Recurrent hypoglycemia | Huntington disease |
+| Thyroid diseases | Alcohol-related dementia |
+| Other metabolic-endocrine disorders | Wernicke–Korsakoff syndrome |
+| Vitamins B<sub>1</sub> (thiamine), B<sub>12</sub>, and/or D deficiencies | Traumatic brain injury |
+| Uremia | Chronic traumatic encephalopathy (CTE) |
+| Hepatic encephalopathy | Mass lesions (neoplasms, benign tumors, hematomas) |
+| Environmental toxicity (lead, mercury, polychlorinated biphenyls [PCBs], dioxins, etc) | Central nervous system rheumatologic/autoimmune disorders (systemic lupus erythematosus, sarcoidosis, vasculitis, multiple sclerosis, etc) |
+| Lyme disease | Paraneoplastic syndromes |
+| HIV-associated neurocognitive disorders (HAND) | Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy (CADASIL) |
+| Progressive multifocal leukoencephalopathy (PML) | Carotid artery disease |
+| Chronic meningitis/encephalitis | Postoperative cognitive dysfunction |
+| Neurosyphilis | Seizure disorder |
 
 <a id="p904"></a>**[p. 904]**
 
@@ -526,6 +577,26 @@ In addition to targeting β-amyloid pathways, novel research is focusing on the 
 <a id="p914"></a>**[p. 914]**
 
 ![Table 59-7 (continued)](hazzard8e_ch59_table59-x_p914.webp)
+
+**Table 59-7 - FDA-approved medications for the treatment of Alzheimer disease<sup>a</sup>**
+
+| MEDICATION | INDICATION | AVAILABLE FORMULATIONS | DOSE RANGE AND TITRATION | ADVERSE EFFECTS |
+|---|---|---|---|---|
+| **ACETYLCHOLINESTERASE INHIBITORS** | | | | |
+| Donepezil (available as generic donepezil or Aricept) | Mild-to-moderate AD | • 5- and 10-mg tablets<br>• 5- and 10-mg oral disintegrating tablets | • 5–10 mg once daily at bedtime<br>• May be taken with or without food<br>• Oral disintegrating tablets should be dissolved on tongue and followed with water<br>• Begin at 5 mg once daily for 4–6 weeks, then increase to 10 mg daily as tolerated<br>• Effective dose: 5–10 mg daily | • Bradycardia or heart block, syncope, nausea, diarrhea, insomnia, vomiting, muscle cramps, fatigue, anorexia |
+| Donepezil (available as generic donepezil in 10-mg tablets or Aricept in 10- or 23-mg tablets) | Moderate-to-severe AD | • 10- and 23-mg tablets<br>• 10-mg oral disintegrating tablets | • 10 mg once daily at bedtime<br>• If the clinician thinks there is a strong indication for increased dosing, a patient who has been on 10 mg for 3 mo may increase to the 23-mg tablet daily<br>• 23-mg tablets should not be split, crushed, or chewed<br>• Effective dose: 10 or 23 mg daily | • Bradycardia or heart block, nausea, diarrhea, insomnia, vomiting, muscle cramps, fatigue, anorexia |
+| Galantamine (available as generic galantamine, galantamine ER, Razadyne, or Razadyne ER) | Mild-to-moderate AD | • 4-, 8-, and 12-mg immediate-release tablets<br>• 4 mg/mL immediate-release oral solution<br>• 8-, 16-, and 24-mg extended-release capsules | **Immediate-Release Tablets or Oral Solution:**<br>• 4–12 mg twice daily<br>• Should be taken with meals<br>• Begin at 4 mg twice daily for at least 4 wk then increase to 8 mg twice daily for at least 4 wk then 12 mg twice daily as tolerated<br>• For patients with moderate hepatic or renal impairment (creatinine clearance 9–59 mL/min), dose should not exceed 16 mg/d<br>• Should not be used in patients with severe hepatic or renal impairment (creatinine clearance < 9 mL/min)<br>**Extended-Release Capsules:**<br>• 8–24 mg once daily<br>• Should be taken in the morning with food<br>• Begin at 8 mg once daily in the morning for at least 4 wk then increase to 16 mg once daily in the morning for at least 4 wk then 24 mg once daily as tolerated<br>• Conversion from tablets (or oral solution) to extended release should occur at the same daily dosage with the last dose of the tablets (or oral solution) occurring in the evening and the extended-release formulation starting the next morning<br>• Effective dose: 16–24 mg daily | • Nausea, vomiting, diarrhea, dizziness, headache, decreased appetite, weight loss |
+| Rivastigmine (available as generic rivastigmine capsules or Exelon capsules, oral solution, or transdermal patch) | Mild-to-moderate AD | • 1.5-, 3-, 4.5-, and 6-mg capsules<br>• 2 mg/mL oral solution<br>• 4.6 mg/24 h and 9.5 mg/24 h patches | **Capsules or Oral Solution:**<br>• 1.5–6 mg twice daily<br>• Should be taken with meals<br>• Oral solution may be taken directly or mixed with beverage<br>• Begin at 1.5 mg twice daily for minimum of 2 wk then increase to 3 mg twice daily for minimum of 2 wk then 4.5 mg twice daily for minimum of 2 wk then 6 mg twice daily as tolerated<br>• Patients with mild or moderate hepatic impairment or moderate-to-severe renal impairment may be able to only tolerate lower doses<br>• Effective dose: 6–12 mg daily<br>**Patch:**<br>• Begin at 4.6 mg/24 h patch daily for 4–6 wk then increase to 9.5 mg/24 h patch daily as tolerated<br>• Apply patch on intact skin for 24-h period; replace with a new patch every 24 h<br>• Effective dose: 9.5 mg/24 h | • Nausea, vomiting, anorexia, dyspepsia, weakness |
+| Rivastigmine patch (available as Exelon transdermal patch) | Mild, moderate, and severe AD | • 4.6 mg/24 h, 9.5 mg/24 h, and 13.3 mg/24 h patches | **Patch:**<br>• Begin at 4.6 mg/24 h patch daily for a minimum of 4 weeks then increase to 9.5 mg/24 h patch daily as tolerated; may increase to maximum of 13.3 mg/24 h after minimum of 4 wk<br>• Apply patch on intact skin for 24-h period; replace with a new patch every 24 h<br>• Consider dose adjustments in mild-to-moderate hepatic impairment and low (< 50 kg) body weight<br>• If switching to an Exelon patch from rivastigmine capsules (or oral solution), a patient on a total daily dose of < 6 mg of oral rivastigmine can be switched to the 4.6 mg/24 h patch while a patient on a total daily dose of 6–12 mg can be switched to the 9.5 mg/24 h patch<br>• If switching, apply the first patch on the day following the last oral dose<br>• Effective dose: 9.5 mg/24 h or 13.3 mg/24 h | • Nausea, vomiting, diarrhea |
+| **N-METHYL-D-ASPARTATE (NMDA) RECEPTOR ANTAGONIST** | | | | |
+| Memantine (available as generic memantine tablets or Namenda tablets or oral solution) | Moderate-to-severe AD | • 5- and 10-mg tablets<br>• 2 mg/mL oral solution | **Tablets or Oral Solution:**<br>• 10 mg twice daily<br>• May be taken with or without food<br>• Begin at 5 mg once daily for 1 wk then increase to 5 mg twice daily for 1 wk then 10 mg in the morning and 5 mg in the evening for 1 wk then 10 mg twice daily as tolerated<br>• In patients with severe renal impairment (creatinine clearance 5–29 mL/min) target dose is 5 mg twice daily<br>• Effective dose: 20 mg daily | • Dizziness, headache, confusion, constipation |
+| Memantine extended release (available as Namenda XR) | Moderate-to-severe AD | • 7-, 14-, 21-, or 28-mg capsules | • Patients on memantine 10 mg twice daily may be switched to Namenda XR 28 mg daily the day following the last dose of 10-mg memantine<br>• Patients with severe renal impairment (creatinine clearance of 5–29 mL/min) may be switched from memantine 5 mg twice daily to Namenda XR 14 mg once daily<br>• May be taken with or without food<br>• Capsules can be taken intact or may be opened and sprinkled on applesauce<br>• Effective dose: 28 mg daily | • Headache, diarrhea, dizziness |
+| **COMBINATION THERAPY (ACETYLCHOLINESTERASE INHIBITORS AND NMDA RECEPTOR ANTAGONIST)** | | | | |
+| Namzaric (memantine HCl ER and donepezil HCl) capsules | Moderate-to-severe AD | • 14-mg memantine HCl ER/10-mg donepezil HCl or 28-/10-mg capsules | • Once patient stabilized on a daily dose of memantine ER (10 mg twice daily or 28 mg ER once daily) and donepezil 10 mg daily may switch to Namzaric 28-/10-mg capsule once a day in the evening<br>• Patients with severe renal impairment on memantine HCl (5 mg twice daily or 14 mg ER once daily) and donepezil HCl 10 mg daily may be switched to Namzaric 14-/10-mg capsule once a day in the evening<br>• May be taken with or without food<br>• Capsules can be taken intact or may be opened and sprinkled on applesauce<br>• Capsules should not be divided, chewed, or crushed | • Headache, diarrhea, dizziness, anorexia, vomiting, nausea, ecchymosis |
+| **MONOCLONAL ANTIBODIES DIRECTED AGAINST AMYLOID** | | | | |
+| Aducanumab (available as Aduhelm infusion) | MCI due to AD and mild AD | • Supplied in vials of 170 mg/1.7 mL or 300 mg/3 mL<br>• Monthly IV infusion | • The first and second infusion doses are 1 mg/kg; the third and fourth infusion doses are 3 mg/kg; the fifth and sixth infusion doses are 6 mg/kg; the seventh infusion and beyond doses are 10 mg/kg | • Amyloid-related imaging abnormalities (ARIA) with brain effusion or hemorrhage<br>• Headache, falls, and diarrhea |
+
+<sup>a</sup>Information obtained from prescribing information documents.
 
 <a id="p915"></a>**[p. 915]**
 

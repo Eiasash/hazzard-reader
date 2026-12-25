@@ -66,6 +66,28 @@ Maintenance anesthesia is commonly provided with volatile or inhalational anesth
 
 *TABLE 28-1 ■ COMMONLY USED INTRAVENOUS ANESTHETIC-RELATED DRUGS*
 
+| CLASS | AGENT | INDICATION | SIDE EFFECTS/CONTRAINDICATIONS | AGING-RELATED CONCERNS/DOSING RECOMMENDATIONS |
+|---|---|---|---|---|
+| **SEDATIVE HYPNOTICS** | | | | |
+| Barbiturate | Thiopental | Induction (fast onset) | Involuntary movements, cough, laryngospasm, hypersensitivity reaction | Initial distribution of all hypnotic drugs is often impaired in older patients contributing to their “increased sensitivity.” Liver blood flow declines with age, reducing clearance of hepatically extracted drugs. Induction doses should be reduced and dosed incrementally and slowly due to altered initial distribution and heightened and often delayed hemodynamic effects. |
+| Barbiturate | Methohexital | Induction (fast onset) (ECT therapy) | Pain on injection, marked excitatory phenomenon, induce seizure in epileptics | |
+| Phenol derivative | Propofol | Induction (fast onset)/maintenance/antiemetic | Hypotension, pain on injection | |
+| Imidazole group | Etomidate | Induction (fast onset) particularly in patients with dilated cardiomyopathy/low ejection fraction | Inhibits cortisol production (not ideal in septic patient), involuntary movements, nausea and vomiting, pain on injection | |
+| Phencyclidine derivative; NMDA antagonist | Ketamine | Induction (hypotensive cases); analgesic for dressing changes | Dissociative anesthesia, hallucinations on emergence (less if premedicated with BDZ), excessive salivary and bronchial secretions; SNS activation; avoid in increased intracranial pressure | |
+| Benzodiazepine | Midazolam | Induction (slow onset); premedication for anxiolysis, antegrade amnesia | Avoid in older patients—contributes to postoperative delirium; reversal—flumazenil (short-acting) | |
+| **ANALGESICS** | | | | |
+| Opioid, naturally occurring (opium) | Morphine | Used intravenously, intramuscularly, subcutaneously, orally, intra-articular, intrathecal, epidural, and occasionally nebulized | Respiratory depression; may precipitate histamine release and bronchospasm; contraction of sphincter of Oddi, constipation; pruritus; muscle rigidity (eg, chest wall) urinary retention.<br>Metabolite morphine-6-glucuronide elimination is impaired in renal failure patients.<br>Reversal: naloxone | Increased central nervous system sensitivity to all opioids in older patients; reduce dosing by 50% in patients ≥ 80 y; titrate to effect; consider short-acting agent (eg, remifentanil) via controlled delivery system. |
+| Synthetic opioid | Fentanyl (100× more potent than morphine) | Used intravenously (fast onset due to high lipid solubility), intrathecally, epidurally, orally, and transdermally | Respiratory depression; chest wall rigidity at high doses | |
+| Synthetic opioid | Sufentanil | Used intravenously | Respiratory depression<br>Reversal: naloxone | |
+| Ultra-short-acting opioid | Remifentanil | Target-controlled intravenous; infusion/titratable | Respiratory depression<br>Reversal: naloxone | |
+| Synthetic opioid: short-acting | Alfentanil | Intravenous short-acting (often used to blunt airway reflexes upon intubation without muscle relaxation) | Clearance reduced upon coadministration of erythromycin | |
+| **NEUROMUSCULAR BLOCKING AGENTS (NMBAs)** | | | | |
+| Nondepolarizing | Pancuronium (long-acting) | Facilitate endotracheal intubation and improve surgical conditions | 30%–70% excreted unchanged in urine, prolonged action if reduced GFR—avoid in renal disease; may cause transient increase in heart rate | Muscle relaxant action is slow in onset and usually longer duration of action in older patients, except for cisatracurium—recovery not modified.<br>Because older patients are prone to silent aspiration in the recovery room, use of NMBA with minimal or no organ elimination (eg, cisatracurium) is favored.<br>Carefully monitor and completely reverse neuromuscular blockade in older patients.<br>Neostigmine or sugammedex is used to reverse vecuronium and rocuronium. |
+| Nondepolarizing | Rocuronium (intermediate-acting) | | Avoid nondepolarizing NMBA in patients with neuromuscular diseases, eg, myasthenia gravis (prolonged effects) | |
+| Nondepolarizing | Vecuronium (intermediate-acting) | | | |
+| Nondepolarizing; benzylisoquinolinium | Cisatracurium (intermediate-acting) | | | |
+| Depolarizing | Succinylcholine (short-acting) | Intravenous, intramuscular; rapid sequence induction; ECT treatment; breaking laryngospasm | | |
+
 <a id="p388"></a>**[p. 388]**
 
 acute kidney injury, adverse cardiac events (eg, myocardial infarction [MI] or injury), and central nervous system ischemic events as a result of anesthetic-induced intraoperative hypotension. In general, BP is maintained within 20% of the patient’s baseline and mean arterial pressure (MAP) is kept at 65 mm Hg or above (and systolic BP ≥ 100 mm Hg). However, in older patients and particularly those with preexisting hypertension, target mean BPs are best kept well above 65 mm Hg. Indeed, increasing evidence in the anesthesia literature shows that even brief periods (eg, ≥ 10 minutes) of perioperative hypotension (defined as systolic BP < 100 mm Hg or MAP < 60–70 mm Hg) associate with adverse cardiac events.
@@ -93,6 +115,18 @@ In order to unify the neurocognitive disorders seen by anesthesiologists with th
 ![Table 28-2](hazzard8e_ch28_table-28-2_p389.webp)
 
 *TABLE 28-2 ■ POSTOPERATIVE COMPLICATIONS IN OLDER SURGICAL PATIENTS*
+
+| COMPLICATION | INCIDENCE |
+|---|---|
+| Pulmonary embolism | 0.2%–0.5% |
+| Acute renal failure | 0.4%–0.6% |
+| Stroke | 0.3%–1% |
+| Myocardial infarction | 0.4%–2% |
+| Pneumonia | 2%–4% |
+| Death | 2%–5% |
+| Heart failure | 0.6%–6% |
+| Cognitive dysfunction | 10%–16% |
+| Delirium | 12%–24% |
 
 ### Postoperative Delirium: Impact of Anesthesia
 
@@ -124,6 +158,16 @@ Two questions may surface among older patients slated for a surgical procedure�
 
 *TABLE 28-3 ■ SUMMARY OF POD REDUCING RECOMMENDATIONS FROM CONSENSUS GUIDELINES AND EXPERT PANELS*
 
+| | YEAR PUBLISHED | PREOPERATIVE COGNITIVE SCREEN | DEPTH OF ANESTHESIA (pEEG MONITOR) | REGIONAL ANESTHESIA | MAINTENANCE OF CEREBRAL PERFUSION | MULTICOMPONENT INTERVENTION | MEDICATION MANAGEMENT |
+|---|---|---|---|---|---|---|---|
+| American Geriatric Society | 2015 | Recommended | Recommended | Consider | N/A | Recommended | Avoid Beers medications |
+| American College of Surgeons/National Surgical Quality Improvement Practice | 2012 | Recommended | N/A | Consider | N/A | Recommended | Avoid Beers medications |
+| European Society of Anesthesiologists | 2017 | Recommended | Recommended | N/A | Recommended | Recommended | Judicious benzodiazepine use |
+| American Society of Anesthesiologists Brain Health Initiative | 2018 | Recommended | Recommended | Unable to Recommend | Recommended | N/A | N/A |
+| Sixth Perioperative Quality Initiative | 2020 | Recommended | Unable to Recommend | Unable to Recommend | N/A | Recommended | Avoid Beers medications |
+
+pEEG, processed EEG.
+
 To ascertain whether the brain is “injured” by anesthesia, the association between exposure to GA versus RA and the risk of developing dementia has been considered. In a population-based propensity study involving 41,700 community-dwelling individuals 66 years or older who underwent one of five elective surgeries by GA or RA, Velkers and colleagues found, after matching 7500 patients in each group, no difference in the onset of dementia up to 5 years after surgery. Going one step further, the effects of sevoflurane GA without surgery, in 59 healthy volunteers between 40 and 80 years, was reported to have no adverse influence on plasma biomarkers of neurological injury or systemic inflammation. In fact, a minimum alveolar concentration (MAC) of sevoflurane actually reduced plasma tau, neurofilament light (NF-L), and glial fibrillary acidic protein (GFAP) 5 hours after anesthesia when compared to respective baseline values.
 
 As anesthesia alone does not appear to be a significant harbinger to the onset of dementia, others found that the extent of surgery has an impact on the development of neurocognitive decline. In a large data set from the Korean National Health Insurance Services, Choi et al identified nearly 64,000 patients with a diagnosis of gastric cancer who underwent curative gastrectomy surgery and compared them to 203,000 age-matched controls for onset of dementia. Interestingly, these investigators found no differences in dementia after surgery in the partial gastrectomy group but a 1.3-fold higher risk of dementia development in the total gastrectomy group when compared to controls. This finding points to the potential for a “dose response” effect of surgery on postoperative neurocognitive disorders, which should be considered when planning surgery in older patients.
@@ -133,6 +177,20 @@ Taken together, PNDs are common complications in older adults undergoing anesthe
 ![Table 28-4](hazzard8e_ch28_table-28-4_p392.webp)
 
 *TABLE 28-4 ■ PERIOPERATIVE MEDICAL MANAGEMENT AND PRECAUTIONS*
+
+| CLASS | EXAMPLES | ADVERSE EFFECTS/PRECAUTIONS/AVOIDANCE |
+|---|---|---|
+| Antiemetics (postoperative nausea and vomiting [PONV] management) | Propofol infusion; aprepitant (for very high-risk PONV); ondansetron (4 mg IV q6h); haloperidol (0.5–1 mg q6h); metoclopramide (5 mg IV once) | Avoid dexamethasone (especially doses > 4 mg); avoid when possible: diphenhydramine (Benadryl); hydroxyzine (Vistaril); lorazepam (Ativan); prochlorperazine (Compazine); scopolamine |
+| Nonsteroidal anti-inflammatory drugs (NSAIDs) | Diclofenac, ibuprofen, etodolac, meloxicam, naproxen | Increased risk of GI bleeding or PUD in high-risk patients, including those 75 years and older and/or those taking corticosteroids, anticoagulants, or antiplatelet agents |
+| Nonsteroidal anti-inflammatory drugs (NSAIDs) | Ketorolac | Increased risk of GI bleeding, PUD, or acute renal injury in the older patient—avoid |
+| Nonsteroidal anti-inflammatory drugs (NSAIDs) | Indomethacin | CNS adverse effects more likely than other NSAIDs |
+| Sedative hypnotics | Benzodiazepines | Avoid (except for specific indications such as seizure) |
+| Sedative hypnotics | Gabapentin | Reduce dose when GFR < 60; avoid in patients with ESRD |
+| Sedative hypnotics | Meperidine | Avoid, especially in patients with chronic kidney disease (renally cleared metabolite) |
+| Anticholinergics | Scopolamine; promethazine (Phenergan); prochlorperazine (Compazine); diphenhydramine (Benadryl); hydroxyzine (Vistaril); tricyclic antidepressants | Avoid; all contribute to increased risk of over-sedation, central anticholinergic side effects (including delirium) |
+| Other psychoactive medications | Steroids (dexamethasone); antipsychotics | Avoid or use cautiously—all associated with an increased risk of delirium |
+
+ESRD, end-stage renal disease; GFR, glomerular filtration rate; GI, gastrointestinal; PUD, peptic ulcer disease.
 
 Table 28-4 lists recommendations for the prevention and management of postoperative nausea and commonly used classes of other perioperative drugs that require caution with use or avoidance in older patients.
 
