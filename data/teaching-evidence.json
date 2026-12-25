@@ -324039,6 +324039,2610 @@
       "locator": "p. 1870",
       "firstSix": "Right ventricular hypertrophy due to a",
       "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "study/38s/sentence/9e51a7a09c4ad2e7ccfe@9e51a7a09c4ad2e7ccfe411e2e20bdc413056b8add18f48dc1fe4a13316c7536": {
+      "source": "Hazzard 8e",
+      "locator": "p. 555",
+      "firstSix": "Benign prostate enlargement BPE occurs in",
+      "sha256": "375de6d6631d65952fa9bb9129a429e406f6600079148068cad7977906f7e6ff"
+    },
+    "study/38s/sentence/b789a04acdf11a7154f8@b789a04acdf11a7154f8da2ae9559f81112572280a23f81df57e69d3fdb45953": {
+      "source": "Hazzard 8e",
+      "locator": "p. 556",
+      "firstSix": "The incidence of AUR in men",
+      "sha256": "8b959c3174efc363b333c584710cb04fb81703f826055560fee0c7711c160c1c"
+    },
+    "study/38s/sentence/1d088de0a7b1fa79fea9@1d088de0a7b1fa79fea9530ca3df85825a6de628add2aaee4f01af4c8e1396fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 556",
+      "firstSix": "Higher baseline prostate-specific antigen PSA levels",
+      "sha256": "26a0406d0225ecfa481649d9095a8da04020487eb0a6a9981c813ab44c2f2c5f"
+    },
+    "study/38s/sentence/5583aab13fa1c1a8781e@5583aab13fa1c1a8781ead8d02052c3ce53fae0e35c87d776c549d419d55708c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 557",
+      "firstSix": "BPH occurs predominantly in the prostatic",
+      "sha256": "858abd53cd58151f4e946029abfaa28bfee0e6d576d95b1199066c2284324b26"
+    },
+    "study/38s/sentence/3d6b36cd8c0639b15725@3d6b36cd8c0639b15725c8e0a947d62f7184ec7e0717cf4d1804a7a03227cb90": {
+      "source": "Hazzard 8e",
+      "locator": "p. 560",
+      "firstSix": "Determining a patient's most bothersome symptom",
+      "sha256": "f0ddaf33e25b30b0f7acdc62dca71298d3cfedf5a5f9414020535b7b9631aacd"
+    },
+    "study/38s/sentence/dcf94c6e05fdd5f6cffe@dcf94c6e05fdd5f6cffe86e1bc53e813a1ab48c234ba5923eea20ddc9918fc46": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "A change in AUASI of 5",
+      "sha256": "88cc2ffdc9dec38de95f17e20178a03c82242fea991672d2f5f0d2708acd0dd5"
+    },
+    "study/38s/sentence/7119e5cdd22e0be48d51@7119e5cdd22e0be48d51bb25c7535bc31435025a6bcf7d2ed41f258ad93632d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 556",
+      "firstSix": "Bother from urinary symptoms and poorer",
+      "sha256": "5171d76a44692542a7bddc12455c50c78369dc2048151ce9a8a231329715c0d4"
+    },
+    "study/38s/sentence/4af241a90ee812a1190d@4af241a90ee812a1190d4df42cf1f08c424589f7e0702021b374d5713beeac2b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 558",
+      "firstSix": "Distinguishing between irritative and obstructive LUTS",
+      "sha256": "fb6f81d8dd735c624554ca167127ae16b8c8544072b8f0b9fe2e0d3910c0993b"
+    },
+    "study/38s/sentence/c32b066b693fb16c0bad@c32b066b693fb16c0badede32d81c94aac87a93fe5184f30bac7abf5553ab730": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "The history and review of systems",
+      "sha256": "912b6c01a6f5c8e46c0eb3acbfae7ccbc95d80d84c07b11481473ebc94337597"
+    },
+    "study/38s/sentence/724cedab232790dde4c3@724cedab232790dde4c33446a81e22a472e38b0bf8e85ad4bc06958ae2b9121d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "All medications including nonprescription drugs must",
+      "sha256": "d05b5a5cc69c8576307d81169fd0f99572c9465ed31df3faef9cb1b1b3ba558e"
+    },
+    "study/38s/sentence/3cda7bb0313717ae108a@3cda7bb0313717ae108a47ae2baad7889635bd38cae60b2ca1dc6520edfb5270": {
+      "source": "Hazzard 8e",
+      "locator": "p. 561",
+      "firstSix": "The three main causes of nocturia",
+      "sha256": "558fc9c2bbb606c717c295af3ef03dccf9470312848dc705407d63ebb1b3b3a5"
+    },
+    "study/38s/sentence/78574f1c401649fc8c7e@78574f1c401649fc8c7eb76917eb62b6c9f09a9230de70bb9627758fc6d5bb23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 561",
+      "firstSix": "Nocturnal polyuria is defined as the",
+      "sha256": "1cfaa8469a4c61fe8eec9df757563ce388d981688bbcc2f8596b2f963b234efb"
+    },
+    "study/38s/sentence/be6deed4d94bbf66f381@be6deed4d94bbf66f381f95c115a59c14ba5143680d79f1e824ce546ecbf0e50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "Urinalysis",
+      "sha256": "a045e14405b02d38c4c6a3c461a90ebe26e4f570d0d8468995af415ee0acff70"
+    },
+    "study/38s/sentence/e5460fcd458b904015aa@e5460fcd458b904015aa2d0a7cb8bfb73294a08cdeba649c192774a88396e30b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Cystoscopy should not be used to",
+      "sha256": "3761d592c2a9dd700538f870997ebb150e5668028018776c03a552d91b45a47e"
+    },
+    "study/38s/sentence/2b33bf9f0a2139617726@2b33bf9f0a21396177263c1197eca450f9896566ee2048b25542a0ae98cbb824": {
+      "source": "Hazzard 8e",
+      "locator": "p. 561",
+      "firstSix": "Laboratory Tests Only urinalysis is needed",
+      "sha256": "d83ce3969ec8fc0987eafd06ff9b58057eff444fc16241bb7052e313efb01bcd"
+    },
+    "study/38s/sentence/767bae9d67851565a655@767bae9d67851565a6550b6c05a07c1a55ce03bf6956461370d0a0b00d47a914": {
+      "source": "Hazzard 8e",
+      "locator": "p. 561",
+      "firstSix": "Laboratory Tests Only urinalysis is needed",
+      "sha256": "d83ce3969ec8fc0987eafd06ff9b58057eff444fc16241bb7052e313efb01bcd"
+    },
+    "study/38s/sentence/3edf121b6e09036f3985@3edf121b6e09036f3985f018eb7848417db0e9ee5879b6cd7edd1d107186462d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 561",
+      "firstSix": "DRE is not accurate for assessing",
+      "sha256": "6dca88011d2d2c0668c54311a09dcd528d387b14415bd4b1b9fae78a918eb0fc"
+    },
+    "study/38s/sentence/64cf10462c6bca975c17@64cf10462c6bca975c170fa79fccfa09b9843997684c6a12058b10d8fc3bab56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Vitamin B12 level may be considered",
+      "sha256": "6719f26c098765974dd61ca4cd819e056ce6542bcfc9fe590bf94b7d8645e464"
+    },
+    "study/38s/sentence/a96b67b05c11109ddc92@a96b67b05c11109ddc9299d48ae15dd7b35542ae1041443337146b587a24f28a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Increased postvoiding residual volume 1",
+      "sha256": "318d02df33cca4fd5fa70e699d34081324b0d6bdb749b1c427a21d3bddd6f82f"
+    },
+    "study/38s/sentence/144385c37b96616aa2f6@144385c37b96616aa2f6608afbbe5d49542cd82f63fa7c38b8f7c15c04aa720d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "A normal peak flow rate is",
+      "sha256": "b2c852a3a26275b78a2289ef6f396d30edfe11300b440335ecbf93fd0ba14b90"
+    },
+    "study/38s/sentence/16fb0d6018cba8ea9af4@16fb0d6018cba8ea9af487cdd81792ff6a4875dc4e13d5ec0b30b636dcc1f992": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Low urine flow rate is not",
+      "sha256": "ca1caa7a4aa4df035c40b5d0b416dab0824a767e74c3b4ebadd7897af779d407"
+    },
+    "study/38s/sentence/83d97ae79b391ec7a234@83d97ae79b391ec7a234ba7281c947acc16c0638e2572d7556e7af366454fd23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Urodynamics may also be considered in",
+      "sha256": "f42f077003a356447abf2d7445e11b94c8307cff1731c077c46b55ad5a0eed5c"
+    },
+    "study/38s/sentence/be46fdc7af990e51fabc@be46fdc7af990e51fabc356473ef91c90f9732e61b7d6f8812bb32bf13af88ea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "The standard for diagnosing BOO is",
+      "sha256": "3efd4ca8b5d9a4d9ad64cadf1ae12ac3d74f141873e06aa02cb02cd54fee6753"
+    },
+    "study/38s/sentence/09c588faf5b9fda1a2d9@09c588faf5b9fda1a2d9bc2ba57a4b1dfc5724aa0c904f1c6fb55fb51af94c98": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Cystoscopy also is recommended for men",
+      "sha256": "a59c048d54bef27143cc184ce17fe3694999beb2e54bb4d0c455cb0fa2e1a6c9"
+    },
+    "study/38s/sentence/e6140946369ac8ec78f0@e6140946369ac8ec78f0981a930848e03d8265eaf98270ddbf02b030e9bbe18a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Men should be counseled on general",
+      "sha256": "a3afb4323081e2b116d234d8946b58447a9f33fa66d26f39005c05bd0c92f25a"
+    },
+    "study/38s/sentence/4ee73eae4a3b875074b9@4ee73eae4a3b875074b9e061d376fbb8dd09c0bebc0cf05dce5c1798e526fcd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "study/38s/sentence/e8896756ed93b753f73f@e8896756ed93b753f73f2dda55922dbaaf1ddc9906e9f65b5c3eaa4d10b46de6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Men should be counseled on general",
+      "sha256": "a3afb4323081e2b116d234d8946b58447a9f33fa66d26f39005c05bd0c92f25a"
+    },
+    "study/38s/sentence/e65ce9d35685ce570fdf@e65ce9d35685ce570fdf441d4b326e5b621a465c318b9e30aeb8e5aabd1b641b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "One such program comprising education and",
+      "sha256": "fee4446b5e337453b1d94de32076594093cf566a3ad924dad9e63df009357b5d"
+    },
+    "study/38s/sentence/343a58c333ec76e75c87@343a58c333ec76e75c8799a4d10d9fcdf8f5a7fcc2244a724035a22418c355a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "For example all α-blockers can cause",
+      "sha256": "e87aedb9650ac97c6ce7c7980a1b43a978c94ce0ab140842b94897ca9ce6d989"
+    },
+    "study/38s/sentence/c11985eb333e92afb65a@c11985eb333e92afb65ad1ef0ce0a74e9c0ee9bd5151a801084dcecb58e0f238": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "How does the time course of",
+      "sha256": "26f5fcc93a96ec8657710b70673bf3bc3b8c9e47ac7a1ed8cb4fa3e6af278d75"
+    },
+    "study/38s/sentence/4a52fc40635637d4dae9@4a52fc40635637d4dae9a0e451dda31473243094fbb81ea3609753d4e0349bc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Tamsulosin is associated with retrograde ejaculation",
+      "sha256": "3bc0f41b367008cce623dccf5daa1df5feff7a0c04593a32fa9a077b9140b7ad"
+    },
+    "study/38s/sentence/34bd98d60f61af325fb6@34bd98d60f61af325fb68cfc5a73f2304368e937eb76936812e111f8c2c9fe52": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "α-Blockers do not prevent urinary retention",
+      "sha256": "42e5c85cc320cc37673f8783b78d8cf84e81a6cb46b329ab4b55a0c13c54c40b"
+    },
+    "study/38s/sentence/921613eb6efe277a08d0@921613eb6efe277a08d0a84c38e9c66f650b67d20853fedab3c68c8c24e36a86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5α-Reductase Inhibitors The 5αRIs finasteride and",
+      "sha256": "c02003514afc247cde22a42778ebf11dc0bd22937f97a9bfdfd464d8d1f79985"
+    },
+    "study/38s/sentence/cd3524f1023215f790be@cd3524f1023215f790be8bbadee55b92c60eb9b3bf441ca8f4233dbaf03f9003": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "They have a slow onset of",
+      "sha256": "721893daabd0d7e7397af176295f0bc12bd933e0783b4b073e5b45db3f3012ec"
+    },
+    "study/38s/sentence/772aaf6e4ac8b7a052d7@772aaf6e4ac8b7a052d7ff3bed12398f4acaacce22c8399c8721ab4d17cea75b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5α-Reductase Inhibitors The 5αRIs finasteride and",
+      "sha256": "c02003514afc247cde22a42778ebf11dc0bd22937f97a9bfdfd464d8d1f79985"
+    },
+    "study/38s/sentence/7011f39af8185f38fd03@7011f39af8185f38fd03ec1944472fca4c1eb57617c58c75a72769e1a63484de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "They have a slow onset of",
+      "sha256": "721893daabd0d7e7397af176295f0bc12bd933e0783b4b073e5b45db3f3012ec"
+    },
+    "study/38s/sentence/913248cf7d8844834eae@913248cf7d8844834eae05e20a36c0f56a058726718d7a77982026adca554593": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "Unlike α-blockers 5αRIs are considered disease",
+      "sha256": "0eb3f3609eca77d94c0d461eeb3829601589e306bbfc6a3a5b3a0d470c5665b9"
+    },
+    "study/38s/sentence/faedb97297b577e128ef@faedb97297b577e128ef52b433d265180498c507d7cfe6ac397f01e7e83a97b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 555",
+      "firstSix": "Progression of benign prostate disease is",
+      "sha256": "e6a8ec925a33037cffc6a7985c164ad077677807ba0ee833d0ff0f37932442fa"
+    },
+    "study/38s/sentence/c271faee5bf2b574c5cc@c271faee5bf2b574c5cc93706978c3817593ca443177bb31fa19355b5254511d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "PSA should be monitored and biopsy",
+      "sha256": "5272688b17ac50ef70d33b636614dfb66e269e9498899952642a5002320169bd"
+    },
+    "study/38s/sentence/957c4aa6122928d5e140@957c4aa6122928d5e140a9289adb7b3b35ce029d9c4c628c9b900a6eee3f30f8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "However the Food and Drug Administration",
+      "sha256": "5c63d7df442acdb84aa5ced86e45dc1d63eab54a6c9eb9f52fd0eab7a961749a"
+    },
+    "study/38s/sentence/b82285155dddcc257769@b82285155dddcc257769952bbc44c6c7cd30b00131ec6916a16e754c03847e3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "Trials have included tadalafil 5 mg",
+      "sha256": "0eee642e216a8c148c05213a341f5e0dab5975fa8523eb35b084246707c7a8a7"
+    },
+    "study/38s/sentence/be3906b65b409b7ddf06@be3906b65b409b7ddf065408ef4664f0437bf4c341d604815243694f259e9aab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "Because of their different mechanisms of",
+      "sha256": "9466aba95b335b3308fd6bf74b25e56b097c988d608a372e5cb47f156597dc69"
+    },
+    "study/38s/sentence/6794ab05dd5640353a7f@6794ab05dd5640353a7f18c5cb0c4ed34f248a0fba877848c4113aeb01f7cbf2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Symptom progression was less likely with",
+      "sha256": "cfa4d8a0874a6088a5b993962e3a527c3930f7024532f93de5530e6dbbb6e4ea"
+    },
+    "study/38s/sentence/5ff21a2307118abab51b@5ff21a2307118abab51b7e25807648f3c2edf20f888cd6f8903e1eefdf2656a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Symptom progression was less likely with",
+      "sha256": "cfa4d8a0874a6088a5b993962e3a527c3930f7024532f93de5530e6dbbb6e4ea"
+    },
+    "study/38s/sentence/35ff3094a74b7687e6d1@35ff3094a74b7687e6d1f89c8d16ad3e8ee5eb686ce3f1ddfd8fe09127d8005a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "The additive benefit from antimuscarinics or",
+      "sha256": "492027c7e7fd20467b8017a7a4bebd9d3f0b504b2dce09d16ab9d2ca55cce6ae"
+    },
+    "study/38s/sentence/451fffa2482bf64b762d@451fffa2482bf64b762d42a2e02f44c1001455db1a79dda01282164ef4d28350": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "In addition most only included men",
+      "sha256": "be147ac0fe68a6f68bf39004fb149faf14ec9f9a18fab5f49bf6b99737702030"
+    },
+    "study/38s/sentence/97ff56b6d56273b2facf@97ff56b6d56273b2facf0353e69045152ed6632eae9cb672e6cd3d3001599a6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Phytotherapeutic agents have few reported side",
+      "sha256": "488cee91681f14ac0f9afdadb4461d9384f59b4b532a847c12fa08e5f135aff6"
+    },
+    "study/38s/sentence/39ba56cd581906cdd604@39ba56cd581906cdd604c1c62c0f5e1f218da66f5a06a535a67be91138f2663a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "There are two types of TURP",
+      "sha256": "877279cdfd0015ef571f85d48f00f56f85086ecb9a230d6340d64c298fbc78cf"
+    },
+    "study/38s/sentence/2e9a1463b651c5d43988@2e9a1463b651c5d4398877a519302db34f9f3cb92628e35556f243faa5d811a6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "PUL was found to have less",
+      "sha256": "1cc1ea3a67f0b5a35b2d45e91b234a3c3e317e7b92c7b520f790305d8b60483b"
+    },
+    "study/38s/sentence/516044f049f79bc9456b@516044f049f79bc9456b3e9648cd609c20452d47e27b29ed0c59d3d4e7c2363c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Surgery should be considered for patients",
+      "sha256": "c7a90eab3b46e410fe3226651dbecfd1cad4169f6523812b881cdfb9c9986f0e"
+    },
+    "study/38s/sentence/e7ceda13d681aef5373c@e7ceda13d681aef5373c94b4ea3e56013947b8ba63bb62b256144ec2154eaf8b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "More stringent indications exist for conditions",
+      "sha256": "97e4acfb571cc1ea8bb86a8c0da049f3494a4cff0f114b58ca3cfe4a5c0309cc"
+    },
+    "study/38s/sentence/79ba20f844283a6123d6@79ba20f844283a6123d665e0ff61daa572f5386a1c67bb943dd9c46dcde2218d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Adverse effects of TURP include retrograde",
+      "sha256": "f756a98a6cf9bdb06db18ebd74f7a5ba0e648c37f1a3fa4b62d8d214d21dc6dc"
+    },
+    "study/38s/sentence/da8d9349cac4f810b726@da8d9349cac4f810b726a7ccbfaa536cd2fe92188281164aea9f4711abb32e41": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "Men older than age 80 have",
+      "sha256": "f0cace4b0370513d53bc597ffb9a9cb7f07bd2926a10986a63f85610e8f444dd"
+    },
+    "study/38s/sentence/a1466fe91e2f080cdbc5@a1466fe91e2f080cdbc5f0e1766c0626e1e8142d925120a33ec38ba8b1e0b732": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "Men older than age 80 have",
+      "sha256": "f0cace4b0370513d53bc597ffb9a9cb7f07bd2926a10986a63f85610e8f444dd"
+    },
+    "study/38s/sentence/21c2d3e9ed357ea43ba2@21c2d3e9ed357ea43ba28c2593eece1516b90dc78e0729e9bbac944cf28666f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "Laser-based prostate procedures are generally preferable",
+      "sha256": "6e79f08d9acf27406a031dab81aed1beb2c24c1652f02c85c24a485e5290df0f"
+    },
+    "study/38s/sentence/94b546dab6c1b327c08f@94b546dab6c1b327c08f6b8e68483a358f5af532ad7b6471e254d0c7aa120cd0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "Laser enucleation can be completed on",
+      "sha256": "fd18fcd1a5ba32271a322491d431b4d60fd24e0762291914c75c5a2f19e13897"
+    },
+    "study/38s/sentence/882d233a96cd2fb6ba55@882d233a96cd2fb6ba55694700cfc024d48b03d811c74d14a1ebc570132f3f36": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "Unlike TURP and laser enucleation procedures",
+      "sha256": "07e96666855dce714901e306d2a648b7a9a55ec49a6d0c7a767eacbe3b8e3101"
+    },
+    "study/38s/sentence/7c9fa01552528c7c06ce@7c9fa01552528c7c06ce89c43a964971a1c856be80091b17074badc64cf28b77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 569",
+      "firstSix": "PUL was found to have less",
+      "sha256": "1cc1ea3a67f0b5a35b2d45e91b234a3c3e317e7b92c7b520f790305d8b60483b"
+    },
+    "study/38s/sentence/68de156ff2f8788c0bf5@68de156ff2f8788c0bf559cac6158e4be07e4d0db54fcc408fd1de638f5265fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 570",
+      "firstSix": "Urethral stents to facilitate voiding should",
+      "sha256": "31cc3ab99fdc7174307684f1a8615a39c8a2a21729ff158817c582da1e71978c"
+    },
+    "study/38s/diagram/13c9c5028e7eb7a86cb6@c9777920a13e56b4510d08de2fd9aa03fc3d4e8fbafd4a871b1a592c3757c09b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Surgery should be considered for patients",
+      "sha256": "c7a90eab3b46e410fe3226651dbecfd1cad4169f6523812b881cdfb9c9986f0e"
+    },
+    "study/38s/diagram/13c9c5028e7eb7a86cb6@dcaf548b78d6e6aa6d37f5b7263a3d1a2cac571742242560512f8a5fd3f214bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Urodynamics may also be considered in",
+      "sha256": "f42f077003a356447abf2d7445e11b94c8307cff1731c077c46b55ad5a0eed5c"
+    },
+    "study/38s/diagram/0c14398f4ce9e85a311f@0c14398f4ce9e85a311f952fac8300528d768a18936fb97599244b2e223544b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "A high bladder pressure combined with",
+      "sha256": "cc046dc3483f56649237cc5f8e001e123c0c03be443e1be8f992b5ae0aeca823"
+    },
+    "study/38s/diagram/ea9e7b14704ceb4c4842@a14ffc89e2078d0e9463974f9b597c7091506d78692c6e01aee0a4bf4dc95602": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "A high bladder pressure combined with",
+      "sha256": "cc046dc3483f56649237cc5f8e001e123c0c03be443e1be8f992b5ae0aeca823"
+    },
+    "study/38s/diagram/ea9e7b14704ceb4c4842@5e062dac16c92c47b65f4f01b1a866ba31172d831e1b5649f8f137fe520c3100": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Urodynamic evaluation may be helpful in",
+      "sha256": "d1d19a0d8d81e985d1971b06ff7e98138600e79c44437455616363adb36025f7"
+    },
+    "study/38s/diagram/5f392ab8078aa439a57e@80da41643c1cc3f6534f5218b6c5deb58fbd2fce6fe405e3f8947605a41ca345": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "Urodynamics may also be considered in",
+      "sha256": "f42f077003a356447abf2d7445e11b94c8307cff1731c077c46b55ad5a0eed5c"
+    },
+    "study/38s/diagram/5f392ab8078aa439a57e@b92f9667023cc313e26c127349f56e95bad1dd8f80d38dbb2f0af38831e60091": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Urodynamic evaluation may be helpful in",
+      "sha256": "d1d19a0d8d81e985d1971b06ff7e98138600e79c44437455616363adb36025f7"
+    },
+    "study/38s/diagram/08d68412fc258473f1da@08d68412fc258473f1da1511ba614d623bd8e426566e5d86047a2e4f8d50472e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "All medications including nonprescription drugs must",
+      "sha256": "d05b5a5cc69c8576307d81169fd0f99572c9465ed31df3faef9cb1b1b3ba558e"
+    },
+    "study/38s/diagram/7ac7a2af168b7d4cba5c@7ac7a2af168b7d4cba5c47ff11615a5dbbfbe5a2176756a10c94421925e21f57": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "study/38s/diagram/9fee1e417bb10d86abf1@9fee1e417bb10d86abf1e32799e1f2392697f2c4619390e92807af46120e9adb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "study/38s/diagram/1b9efc3ff5ba9cfbd9ee@cd6e6c9e1462b5b01fe485ecfd5cf6343f2199ea7ca4782127c8ed04926b66a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Men most appropriate for watchful waiting",
+      "sha256": "ed412eb5deba7f6634bbbc9ebb8fe61063be7ebba3bd9415e87a49a68036ca9b"
+    },
+    "study/38s/diagram/1b9efc3ff5ba9cfbd9ee@1c555ae813dbaf9d29fd0800f9415ef4e171d3cd5fd349eb5e1a168f9b5d8c07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "The improvement in LUTS was less",
+      "sha256": "ebef08e6b4211cd8e6e9d539aeebc40164f4c3f08c9f859c420417b9da31f2ed"
+    },
+    "study/38s/row/d044cc7d2cc8ede34908@d6f99d2b51377cc70f7bedb68086b7e1437212f97e213dc518c625c55e1853a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "Tamsulosin 0.4 0.8 mg once daily",
+      "sha256": "7955d7e8bff293391b18603664336b7a16b9520fe478c5dc32c11439dd194823"
+    },
+    "study/38s/row/d044cc7d2cc8ede34908@56e248600d8c1650a80c5d3cb7cf4263cbff38eedee538801f5a9388161c6616": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "They have a slow onset of",
+      "sha256": "721893daabd0d7e7397af176295f0bc12bd933e0783b4b073e5b45db3f3012ec"
+    },
+    "study/38s/row/d044cc7d2cc8ede34908@621f7ebe5aadeb70a30abcaee4ad5c7a7978e6b0f90d01e962db379b293bbeb3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5αRIs decrease prostate volume over 6",
+      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
+    },
+    "study/38s/row/d044cc7d2cc8ede34908@1e083268cac8fe66835781b509a35566125cb190c092c34dfa144b1737548c8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 564",
+      "firstSix": "5-ARIs are recommended as a treatment",
+      "sha256": "826047e32ffa19ec69af7c486a849a7df77bb8698c5ffe46e668f25f740e0fde"
+    },
+    "study/38s/row/d044cc7d2cc8ede34908@61bfde43adf9b941e8650067d747b57f0541cc5aede1207c49ce61db0b0c6000": {
+      "source": "Hazzard 8e",
+      "locator": "p. 567",
+      "firstSix": "5αRIs decrease PSA levels by 40",
+      "sha256": "af1e45d95a0b253d7ccbe5e40aee2479927d898b963f58b0e97fc9d0822995cc"
+    },
+    "study/38s/row/c507622ed7f553fcff39@74311690c43d72b9d6ed43d67b0d7f10024de24a04ef254acb7b6e41a4486f5c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 703",
+      "firstSix": "A subgroup of older incontinent patients",
+      "sha256": "eb4289b31b7d6887829836a2395fd13b55e5c1553fbddfaac823068c29091158"
+    },
+    "study/38s/row/b1b7d65f88512e0f3d7c@c6b80da11fa68a8a4c23ffe9eda1e3b6b5cb74923961f6a1e6ecb149b26f7bfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 566",
+      "firstSix": "5αRIs decrease prostate volume over 6",
+      "sha256": "3bf6358f5d9e77031acb408ae8d3e6fe7648c7765273ffece88b2d0815bf7afe"
+    },
+    "study/38s/row/611ecd9a200a71c3fbb5@e392eb52e38a84df5a99eaf35e31212636ceaa3f707e1f146a5d2a1f87c516c3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "study/38s/row/46e6aae5478eba4454a0@a5830744ca84618d562ce3ddc94f515b6edd140fc0a90316b0bcaa8a470c3f68": {
+      "source": "Hazzard 8e",
+      "locator": "p. 562",
+      "firstSix": "A normal peak flow rate is",
+      "sha256": "b2c852a3a26275b78a2289ef6f396d30edfe11300b440335ecbf93fd0ba14b90"
+    },
+    "study/38s/row/3b1b07a118a0ad55d9ee@6b59bce9f8219f21f12740dd0b1fc3f336cd6c67aaf672afd1884b50368315b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 559",
+      "firstSix": "Symptom Indices The International Prostate Symptom",
+      "sha256": "dee96ffffe3784f0c7d8ec2fc33cad4493cb7d8679a33249b070f031a37a125b"
+    },
+    "study/38s/row/3b1b07a118a0ad55d9ee@0452c9a55b6edb94cd5343ece3b10182d00f036328a6297bba913830bc5712b0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 568",
+      "firstSix": "Surgery should be considered for patients",
+      "sha256": "c7a90eab3b46e410fe3226651dbecfd1cad4169f6523812b881cdfb9c9986f0e"
+    },
+    "study/2s/sentence/b8ea78283f081cfef0cb@b8ea78283f081cfef0cb118d2682235ef676e5660ed3719fdc408ec15f1b793d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 25",
+      "firstSix": "The change in the shape of",
+      "sha256": "01a549d86f0249175c69552ec5567778806aefe92b564cad4a0ab5fb1b5a3ac2"
+    },
+    "study/2s/sentence/54a87fe55dcdbf1b3664@54a87fe55dcdbf1b3664b54386b6582ecdc4c123a20f679638446de92645c711": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "Although there is substantial debate on",
+      "sha256": "a1153e7bdc3c13e2591daf0890e1be37c09fb28d2914516d1daca56bbd78df74"
+    },
+    "study/2s/sentence/e664964a6c2041f0d623@e664964a6c2041f0d623467ef408e4dcca0b3c9746ac9245e6a0aecc87493a24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "Although there is substantial debate on",
+      "sha256": "a1153e7bdc3c13e2591daf0890e1be37c09fb28d2914516d1daca56bbd78df74"
+    },
+    "study/2s/sentence/d4fe922e6bab0aca348c@d4fe922e6bab0aca348c5b7ca6641f71cb9451f9e2182f6c3993bc878342fc48": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "For example the majority of centenarians",
+      "sha256": "9c5879ff444238815b7dea9b8acef09e558b0533be618a87877884b956d132f2"
+    },
+    "study/2s/sentence/93980c571b9978ed838e@93980c571b9978ed838e6ea5d5b02c328b36e2805a2434d2829b9c9e2d669281": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "However supercentenarians those reaching age 105",
+      "sha256": "3a54cb768d03320f44c86bb021fc79716f37482388a7849150bdfbc0757234a3"
+    },
+    "study/2s/sentence/330ced30c16ed318c297@330ced30c16ed318c297a0660a49a74e074070f6447e7e1d07786e955a2ba285": {
+      "source": "Hazzard 8e",
+      "locator": "p. 25",
+      "firstSix": "Notably the older age groups in",
+      "sha256": "78c9e2cdad76cd9b981da85a4e8acdca90d976a309ed858ec3502961eabc2665"
+    },
+    "study/2s/sentence/7ce2d048e74474473aef@7ce2d048e74474473aef81abb4867a99cfcd655a3a84801cdfb8918b54255522": {
+      "source": "Hazzard 8e",
+      "locator": "p. 25",
+      "firstSix": "At any given age including preconception",
+      "sha256": "2519b0207f44eac39e5c35238ef52888e88db9aef3b11cf03318b63c3e621479"
+    },
+    "study/2s/sentence/1fbffdc4fb562d71e596@1fbffdc4fb562d71e5967b5d4a4150e2ec533668d7fd8b23be1464293cdec0d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 27",
+      "firstSix": "Illustration of hypothetical age period and",
+      "sha256": "ed243eb6b690cb777aef2cbcda2ab6515d58e38f128f6f74ff36d3f40b01ff1a"
+    },
+    "study/2s/sentence/79bc72f5d2dab73edd47@79bc72f5d2dab73edd47eaefb305764f1688719426e24f8a7be40d4265e3bd7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 31",
+      "firstSix": "When one or more chronic conditions",
+      "sha256": "e2cfa4d68c3455b577c52f0b40b6bc443a007a62db7d8c194cb557bd5278b184"
+    },
+    "study/2s/sentence/87a970d25b1379d1451c@87a970d25b1379d1451c107a1f4560f73518d86c9adea4ca67b747cfa0660794": {
+      "source": "Hazzard 8e",
+      "locator": "p. 31",
+      "firstSix": "When one or more chronic conditions",
+      "sha256": "e2cfa4d68c3455b577c52f0b40b6bc443a007a62db7d8c194cb557bd5278b184"
+    },
+    "study/2s/sentence/8bb3bee379f738f4b07c@8bb3bee379f738f4b07cef3c848095c67a94ecdd4c9f68143492367e590c4f3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 36",
+      "firstSix": "Men are slightly more likely to",
+      "sha256": "bcef7ed48211ec7b8dff29906c4c44a87aca37af6446fbdd6ea0f5823f3a668c"
+    },
+    "study/2s/sentence/d1cc291b17b5f1d8574d@d1cc291b17b5f1d8574d2db3cad3a0ffa32abaaecbc2447265a314868f293aec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 36",
+      "firstSix": "This is explained by evaluating the",
+      "sha256": "38a8ac93f48d2011c46969c21fb9449d97c0d89c8d899bbb3e7e7913e017a343"
+    },
+    "study/2s/sentence/562d6807e8837fdf72ad@562d6807e8837fdf72ad514e45c0d71d27251634a8b362c71edc39dce400c764": {
+      "source": "Hazzard 8e",
+      "locator": "p. 37",
+      "firstSix": "The investigators reported five different trajectories",
+      "sha256": "fd9abe770e61892c634ef8633687f4603f3517e5817f140cd457b0e905c3b0e6"
+    },
+    "study/2s/sentence/7e87938285689ef159b3@7e87938285689ef159b323fbf0e0199aef47670b77da0e4397536d4a91dd399d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 39",
+      "firstSix": "a structured moderate-intensity physical activity program",
+      "sha256": "626a9a6aacbf380b3bbe67c5e6e7e270ee313c85fc5c61204b837aa60e8dc127"
+    },
+    "study/2s/sentence/b2a6d399021c7d98fcb5@b2a6d399021c7d98fcb5857b7afbe7f4d216f90b1076eaa177bed71ba91fd8bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 40",
+      "firstSix": "Some tests are better at detecting",
+      "sha256": "d3fdefc37d334edbdae94ed329a7dc976d33b62f7792cd8bc8ada55bdffd09dc"
+    },
+    "study/2s/sentence/c3a7b16f12295f2dffa6@c3a7b16f12295f2dffa64fa4942229f5cd287e1d6a045488b236de5462b891a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 36",
+      "firstSix": "Figure 2-13A shows similar patterning for",
+      "sha256": "2b4b096a522b709c3dac2d645de0b70bee22cdbecc91e8f20c2161801dbf5e2c"
+    },
+    "study/2s/sentence/d8055ae8ad5506007cf9@d8055ae8ad5506007cf9522c4e4071cba120bc473dae371820ddf3dc24bb3e07": {
+      "source": "Hazzard 8e",
+      "locator": "p. 40",
+      "firstSix": "Some tests are better at detecting",
+      "sha256": "d3fdefc37d334edbdae94ed329a7dc976d33b62f7792cd8bc8ada55bdffd09dc"
+    },
+    "study/2s/sentence/e620fd2dc39a599da254@e620fd2dc39a599da254688679b670ed6d6330e4c8310cd0958a6fc7affe286f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 40",
+      "firstSix": "Epidemiology of Cognitive Impairment and Dementia",
+      "sha256": "53fe34b251a734982f6fc6595e679d1930d863baf05676cc5e41dbf3fe4eb98e"
+    },
+    "study/2s/sentence/69763eb0de0e38ab2c3b@69763eb0de0e38ab2c3b5266e0fa1d0c842bea214e915750143e04835432cc0f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 40",
+      "firstSix": "Incidence rates of dementia were 2.4",
+      "sha256": "e64c46e3f5d12a8197bfb52b8a597a5854b9b2950ffec189d486bb1184f369c7"
+    },
+    "study/2s/sentence/6c5ab6e261d8280b1c1a@6c5ab6e261d8280b1c1a230add402aa6648939e08ba4ba52fd1fadab1839fcbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 41",
+      "firstSix": "An IL-6 level of 2.5 pg/dL",
+      "sha256": "65baffa032650c3c8a8368441f13ed73043f92f9e94670315ea5e97ae6569237"
+    },
+    "study/2s/sentence/9f7b10dcbe5bd0985a6a@9f7b10dcbe5bd0985a6a7de4d93cfcd3bffaec5cf511e13ec85499e924fea2fa": {
+      "source": "Hazzard 8e",
+      "locator": "p. 41",
+      "firstSix": "While there was no change in",
+      "sha256": "5b0a3610d261ba31f7e38da90111fa87fa64fb61702f87bc21b43d3becefaba1"
+    },
+    "study/2s/sentence/48f61f3399a710133ea8@48f61f3399a710133ea837bd15d5ec5ab51b52d12a05da747920f27919dd0a5e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 41",
+      "firstSix": "Epidemiologic studies of telomere length have",
+      "sha256": "bd4adae087b58b4e5947714c4e07ba428a6a1f7e91031aba2abef0503579e946"
+    },
+    "study/2s/sentence/03e88152e2911538a3fd@03e88152e2911538a3fd823d017a07d5944bc8a732bf9a4d990f651e5f7007d8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 43",
+      "firstSix": "Compared to current individual income household",
+      "sha256": "099733c61d98541238cb068fa2d68b7e043b47427d05a866a890422b1b9c3b3c"
+    },
+    "study/2s/sentence/361b15f0150c5bad956e@361b15f0150c5bad956ed0cb116be848b334a32b50cc1bb4df686b63835843a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 44",
+      "firstSix": "The health benefits vary by intensity",
+      "sha256": "394e0cbf04019200dbfee6e6ae9c4703dd5a244e41bd6b8dc9420bd96ab58b4e"
+    },
+    "study/2s/diagram/7b5d9431a6683d67ddcc@c63d5fdd51667ddca5044e284106f8a07b58bd64281f35b27a9807661f2c7afb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 27",
+      "firstSix": "Illustration of hypothetical age period and",
+      "sha256": "ed243eb6b690cb777aef2cbcda2ab6515d58e38f128f6f74ff36d3f40b01ff1a"
+    },
+    "study/2s/diagram/7b5d9431a6683d67ddcc@4281711449381df65ec5eecc2e473c565add9e313e864b094378ac9ec90afeb8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 24",
+      "firstSix": "TABLE 2-1 ACTUAL AND PROJECTED GROWTH",
+      "sha256": "3deffa5beb1190482d949f74e8167d078194d6ee320e17b5ace8d3672ac85ac0"
+    },
+    "study/2s/diagram/a539381fb2ff2314fb8a@a539381fb2ff2314fb8a904915bdc7a7ac4b7761e2ec065107e11e96409dc288": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "Each birth cohort has a spike",
+      "sha256": "1f4ae6d235454f444488c856cb31b40ac21394f38ca17029f0ca005cedf8c738"
+    },
+    "study/2s/diagram/226f3c0a62cf04d0ad22@226f3c0a62cf04d0ad22a430cd8adfb128cf0a89687e4a702dcecc16190e7e1b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "Another time effect is known as",
+      "sha256": "f5d140e17683ae3aa02786c935fe5c505809ba6c933776704c105b9d42cfbacf"
+    },
+    "study/2s/diagram/e413ec4d628b1a6ed59f@e069d9c1e4a5f16a55a52e5a7c15eaadc4e0fbc977a87de8911ddf29b15f15ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 27",
+      "firstSix": "Illustration of hypothetical age period and",
+      "sha256": "ed243eb6b690cb777aef2cbcda2ab6515d58e38f128f6f74ff36d3f40b01ff1a"
+    },
+    "study/2s/diagram/e413ec4d628b1a6ed59f@c3bd7c1616e703e38d2a9c0c9ae2151aef95a7a1e8937d463b058d04acf03b85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 26",
+      "firstSix": "Age Period and Cohort Effects The",
+      "sha256": "dfac08c555ff4acf162ae13b550177dbdcfd0ffe24a4ff4f3b93a3d8ab2b6257"
+    },
+    "study/2s/diagram/35319c1478ff6f66ef98@35319c1478ff6f66ef985e751c99ba16011b887f9c0333e737dc39d437ec6539": {
+      "source": "Hazzard 8e",
+      "locator": "p. 36",
+      "firstSix": "In this model pathology or disease",
+      "sha256": "98147a9c370afc50aad8eb9e632e8207210b2524e561ee27c4756a07ca4b4115"
+    },
+    "study/2s/diagram/77a2ddf638b6c76ce7e6@9f7b9841cff1d0cdf06336f78c01722ae1706005fdcfcbabf858471c1dbd3e50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 38",
+      "firstSix": "Abbreviations ADL activities of daily living",
+      "sha256": "beab898365f65698b7ed5d4b339445a1beb18933ec9fe9ea1a07beb362f00fc2"
+    },
+    "study/2s/diagram/77a2ddf638b6c76ce7e6@138b21e3f17cc252abf7490e339fec7d6ec0b8398df8cd42e29bf49e98715ac0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 36",
+      "firstSix": "This Disablement Process model also acknowledges",
+      "sha256": "ad21f5889fb622ed431ef43535e4cd883fb0bb01ed520ed8d0cf9b82874549fb"
+    },
+    "study/2s/diagram/28b9af554ae75b691b15@fc8c5b2144eaffa5d532cd84061b92fd62cb1ec9fb405ad431edeefc4653d256": {
+      "source": "Hazzard 8e",
+      "locator": "p. 40",
+      "firstSix": "The epidemiology of dementia follows a",
+      "sha256": "7c2e80c89403d18a6caf11ce98319bc18d6c68bb7e71f0c54e8e2e7996ce24dc"
+    },
+    "study/2s/diagram/28b9af554ae75b691b15@5b17881d9534c918ca264d2104b2f7ecb56b1cbeff320f4a33c33183f7f5fec1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 40",
+      "firstSix": "Cognitive impairment and dementia are associated",
+      "sha256": "cce23861f52737b916d03e7a0b3419fdbe13732c092ef87c87b4074ce3df61ae"
+    },
+    "study/2s/diagram/27777e59c3c83b9d78d8@27777e59c3c83b9d78d8781a30990a462b3e7f004244ac237ab2f6ac2dd9b2d1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 42",
+      "firstSix": "Smoking abstention or cessation regular physical",
+      "sha256": "a5047dcd0a2b7654d2dfa6be92f59030055af0952eb06307bda6714815719b40"
+    },
+    "study/2s/row/a0b1839ebd168cfae1bd@fc35ea77d582ec8761462fbc068288c6806f7b28b96927eebdd63a0eeeea603b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 34",
+      "firstSix": "some experts have defined dismobility as",
+      "sha256": "6b92e26e8d380d1446d869fceb5f1516de68ca39864bc67ca5057a01a5b567b6"
+    },
+    "study/2s/row/a0b1839ebd168cfae1bd@98fb0aedf391befdac143e826b36d038c387891910e7a134f3c7c40dc7a662e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 34",
+      "firstSix": "One of the most common tools",
+      "sha256": "b542aa61e50c198d519e32717020add20aaed264a5e40b425a7fe346a13c9520"
+    },
+    "study/2s/row/9c290ba15dc6eb8c7c78@6250bf5f8ff6f5ce4010ceeb5b8228fa63e6f9f4c504db93769308eb3c943cbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 39",
+      "firstSix": "a structured moderate-intensity physical activity program",
+      "sha256": "626a9a6aacbf380b3bbe67c5e6e7e270ee313c85fc5c61204b837aa60e8dc127"
+    },
+    "study/4s/sentence/eef889d0b03d18c4f8d8@eef889d0b03d18c4f8d83f0b95de09d6c20b347e183a460546844596d9da529d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 66",
+      "firstSix": "Whatever is to be achieved or",
+      "sha256": "1ed2b1ef3ee77619abeb65c97a06be162f76be0bb6f00a08a5c75b6e57138bf8"
+    },
+    "study/4s/sentence/03768d1d0a6dc43c6917@03768d1d0a6dc43c69174c7ecd912eab3863b97e87ed9aed62b2a4b22730f1af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Among people undergoing chronic stress chronically",
+      "sha256": "acf8893f7ea19d795fd1ff27163e60b8364d95385112c54bc2e8228bfd3160bb"
+    },
+    "study/4s/sentence/b5c2366da37e7f175308@b5c2366da37e7f1753089ed562c3438e04dca38bf440606b8bbdae792f54f851": {
+      "source": "Hazzard 8e",
+      "locator": "p. 66",
+      "firstSix": "Female respondents date the start of",
+      "sha256": "ed0421219754b39942b1e982dc728181ab2c406d5b2be8761ea33bded8000d11"
+    },
+    "study/4s/sentence/d6def9d6056395a97e01@d6def9d6056395a97e011f8df4b2fc832f64e280c5804534326ae057c7bd8c4a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 66",
+      "firstSix": "By the time respondents reach their",
+      "sha256": "7d40ba5ba066209a2500f59adb59c6cf5eb2db51c022590c3181ecdd41cf98e1"
+    },
+    "study/4s/sentence/5dd3fbc9dfcb5bc6c9cc@5dd3fbc9dfcb5bc6c9ccf79d86d770605c710e9dc46ab01fa57ff700af204991": {
+      "source": "Hazzard 8e",
+      "locator": "p. 66",
+      "firstSix": "Female respondents date the start of",
+      "sha256": "ed0421219754b39942b1e982dc728181ab2c406d5b2be8761ea33bded8000d11"
+    },
+    "study/4s/sentence/b8aabaec861551bd89e7@b8aabaec861551bd89e70fc973aadfcdbbbccbd90d2b08b2eb91147ed664adc7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 66",
+      "firstSix": "These are the elements of ageism",
+      "sha256": "b9b7106d4c29e793ff782ef71bd132a931d072cf1dbe336bdc744b2b8517b4e8"
+    },
+    "study/4s/sentence/8196d55b172bd14e53b5@8196d55b172bd14e53b5be2b3ddf1b1104d88b5602315016248a9c1b3f95650c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Among people undergoing chronic stress chronically",
+      "sha256": "acf8893f7ea19d795fd1ff27163e60b8364d95385112c54bc2e8228bfd3160bb"
+    },
+    "study/4s/sentence/a70aefc157a38f744b86@a70aefc157a38f744b867e070a51f8599267004821fbf526339704fec729a6cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Age-related decline in melatonin secretion from",
+      "sha256": "1b27ef06f084886592e0384647c18a9ee4a6a33edf66bc5e9a1940840a20b0f7"
+    },
+    "study/4s/sentence/609e87c723cd7eb8e26b@609e87c723cd7eb8e26b2990006adfd3ec6e5fa73199b9e1c79263015933ddeb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 67",
+      "firstSix": "LLD is often associated with greater",
+      "sha256": "81331785629b1f80a597a46796a55a6451ae42f98268830ae4ca9e23d21887c8"
+    },
+    "study/4s/sentence/39264f2ac976a79c4a77@39264f2ac976a79c4a77b9d04b89a6c39caee21f7d9d4db21b44e3443f1e0e26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 67",
+      "firstSix": "LLD is often associated with greater",
+      "sha256": "81331785629b1f80a597a46796a55a6451ae42f98268830ae4ca9e23d21887c8"
+    },
+    "study/4s/sentence/8d3e9d6acece92ddce9f@8d3e9d6acece92ddce9f619433febde210783e9eb0e78f5e4ce6eb2299e2c237": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Loneliness has also been associated with",
+      "sha256": "136be558f555a461b4f1c5efa9adfdaa4fb1b98d77c941d5916f849a440dde1f"
+    },
+    "study/4s/sentence/5fbb6c340bc69f47f313@5fbb6c340bc69f47f313002bf9811d36f8fb161f4eddeeb7cb0fda44a746dfcf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 69",
+      "firstSix": "Furthermore receipt of instrumental support may",
+      "sha256": "3ceb17a1f80b1fd1dc30a4abab4493a6f4bf6dcbb50fdffd705c60d7cdcf7c2e"
+    },
+    "study/4s/sentence/1e5f7aa1be3d5585fc69@1e5f7aa1be3d5585fc69a5bb0f3f978a6a315b95b5fa49c887e132e2659708ed": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Another is the direct effect hypothesis",
+      "sha256": "51f1098499771c03417749fa9abaaf253b22f1e4bd8909e924166f8d0318ac3d"
+    },
+    "study/4s/sentence/1cc2e12a52db862afe4a@1cc2e12a52db862afe4a25692ef0b5f614f7f162872aafa2924d66d835d8ffca": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "A countervailing force is the larger",
+      "sha256": "1d2164bd1da58ef0dcd42b5701bfbe22445ef52ded5690c9d5e26f1368711b54"
+    },
+    "study/4s/sentence/855d42b78c8c8c4988c3@855d42b78c8c8c4988c3664d42b487557c6e4dca694cc64d712ff061a984113f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Loneliness has also been associated with",
+      "sha256": "136be558f555a461b4f1c5efa9adfdaa4fb1b98d77c941d5916f849a440dde1f"
+    },
+    "study/4s/sentence/42371fff8921d1682091@42371fff8921d1682091fc5d5f889fee11147b777736d14e1ab7b6e7f9d0c062": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Interventions that address social isolation such",
+      "sha256": "85dae7c4e8279f616b99e2262b52491978ab6ba93b7a5ece12e225129452bf8b"
+    },
+    "study/4s/sentence/74eb44147587875b7d08@74eb44147587875b7d087d42533bdcef059767c8fd4bf6091a9c116793186416": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "The intergenerational solidarity paradigm includes seven",
+      "sha256": "3e9385488a38f979e2d40996c4e22a6fb682299c0120ae1c2afa19f0dcf3c63c"
+    },
+    "study/4s/sentence/d0387d93dee4d9581e67@d0387d93dee4d9581e67056a1685a013d2594ca6a9281d82824beb9ebb9ad52c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 72",
+      "firstSix": "If we turn to changes at",
+      "sha256": "104dc075378fec1385cb993b77e1ccd3ec16e392ab69c52db009c4e465d6b714"
+    },
+    "study/4s/sentence/336de7e1caacc3df03a9@336de7e1caacc3df03a96671559699b1a3224c955e7617a149e124cd8c208418": {
+      "source": "Hazzard 8e",
+      "locator": "p. 71",
+      "firstSix": "Overall for both younger and older",
+      "sha256": "8993dd9370aea732c6c19b15aba3e779bda24d4d8edd1911cd15a55b91a2011a"
+    },
+    "study/4s/sentence/483152540b1fc2ab0b88@483152540b1fc2ab0b88bdc5a8948b9819837cb96d350e4c20c443ce5a687285": {
+      "source": "Hazzard 8e",
+      "locator": "p. 71",
+      "firstSix": "Compared to noncaregiver older adults older",
+      "sha256": "5e6f69feb428fcb3d8a0f7f63df94a1c8887c359a2fd42c211151d20df312aca"
+    },
+    "study/4s/sentence/8054621569aff87f183f@8054621569aff87f183ff3f0436c6295d5e4dc2815117e1f5b2154b244cbd9b4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 71",
+      "firstSix": "Physical health effects of caregiving include",
+      "sha256": "19bb9bfc3df6c944420fccc2a520c7e806e1a4ef06cf267a62f0bbcb73e10f76"
+    },
+    "study/4s/sentence/5f13c41fecfec9ecc9e9@5f13c41fecfec9ecc9e93415a2fa1d7849fa2be449d85cd92e4418a8f6208f61": {
+      "source": "Hazzard 8e",
+      "locator": "p. 71",
+      "firstSix": "Individuals able to overcome adversity are",
+      "sha256": "f36a1b23e5f1d1a467c0746f319bc89cfef074db8ab138d7477fd0f9d3eb0e2a"
+    },
+    "study/4s/sentence/18db7babdcd72342755e@18db7babdcd72342755e9fcd17e066275535d330e74de5bf0fd83adfeddb87d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 72",
+      "firstSix": "The GSS and Eurobarometer surveys which",
+      "sha256": "94e9f746187bccdc876527bb18c83d7d6f1c843423ba411b57bcd4a4c13a7759"
+    },
+    "study/4s/sentence/968d999fc6db69def920@968d999fc6db69def920d464a89b2c93310476baec24fde874194de0ad80da99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 72",
+      "firstSix": "If we turn to changes at",
+      "sha256": "104dc075378fec1385cb993b77e1ccd3ec16e392ab69c52db009c4e465d6b714"
+    },
+    "study/4s/sentence/7e836fc9984936f04dd9@7e836fc9984936f04dd9d06e7cc21cceeb0d0ed4726ae4fda44cce40a4dad9a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 73",
+      "firstSix": "A related theory of psychosocial aging",
+      "sha256": "ee148c0ea85dd77566dedc0431607442ec28cd141db4e7c0e34b496c2e5666e4"
+    },
+    "study/4s/sentence/09f4cdf57cb9aa1f50e2@09f4cdf57cb9aa1f50e2a6fbd6cb14a203e98735d335d246b0f7ceba2b68938e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 72",
+      "firstSix": "An unfortunate consequence may be greater",
+      "sha256": "48a05fd3d2c1d14051f05df85e8bca2604055602b8c49d659d4b5a99f5d4e037"
+    },
+    "study/4s/sentence/f93f6610fa789125692c@f93f6610fa789125692c88d5614864191e94b4c151cb3534da90bd519cca56d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 76",
+      "firstSix": "Well-planned transitions after such health events",
+      "sha256": "f2294b7326e4d59b4c35fc4bebf95ef4895d3af7bda04d577431b46154939083"
+    },
+    "study/4s/sentence/2f551d273bf591164a6b@2f551d273bf591164a6b725ec666a3e5da0f5a3e3ef4db1e7bc36da26a4a694f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 76",
+      "firstSix": "In the psychosocial domain volunteering is",
+      "sha256": "39223068599772436231eba2efc6a200eff781d03087c48ef3883c0688d039e8"
+    },
+    "study/4s/sentence/91b8998cfd876e8dfe91@91b8998cfd876e8dfe91d4c60bd73c9957ca09db2527c30ebd4520c4555abe7b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 76",
+      "firstSix": "These agencies have regular contact with",
+      "sha256": "2015fc8fcaf072c37d0c0165139112428f128d9a90fb8284c0dcc2ee8c8a03fe"
+    },
+    "study/4s/sentence/d630335de12b863ae91e@d630335de12b863ae91e5b6d318a37e54c2da97fd5ff93fb0fc4ce156277f6b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 77",
+      "firstSix": "Lifelong Learning Much like volunteer activity",
+      "sha256": "503c36136cdb775362ac9f8e5b8cb9bee1bcf67cf594d7cbe3ec4036901af39c"
+    },
+    "study/4s/sentence/b2d3a8c7c13ff4fad8cb@b2d3a8c7c13ff4fad8cb2ec7a786a2feee83526518f5718e11f918c6a0cc1b85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 76",
+      "firstSix": "Volunteering is also associated with better",
+      "sha256": "478332e189ab94b9eaa2950f495ff41ac14b246aea6095d0088e95480a0bc3cd"
+    },
+    "study/4s/sentence/1ee90d028f0dd477adb0@1ee90d028f0dd477adb05383cd34af7f10c1929cb64f4f25e390344d0548de3c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 76",
+      "firstSix": "Each volunteer serves about 15 hours",
+      "sha256": "fdaf70c96b7c4c7b161ec9f64e3a99cf0df27ce04ac017ed42a4139c13bf0d27"
+    },
+    "study/4s/sentence/3e11039ff045cf76623c@3e11039ff045cf76623c33c153b15ad07d7ba2e62f584fd26c358ac4b2b74e32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "It is also clear that volition",
+      "sha256": "7d9cd92c0cdc0b2366292763a5f234f716239882a1947f9fb75bd528888733ee"
+    },
+    "study/4s/sentence/d68643775b9d9885ed10@d68643775b9d9885ed10294e6e83bfb673b3d9cb64f98adc8e874aa2e4830d8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "This may suggest that successful coping",
+      "sha256": "6de91dc5e8c33701b913271fac88dd4c48de88eb99743ca87ab13256df64f48b"
+    },
+    "study/4s/sentence/fbe0e89d4cb542392c16@fbe0e89d4cb542392c16cd8c9bab355b7528f6f112f3032c33924140f5bf30f0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Yet empirical studies did not find",
+      "sha256": "86a812bedc8edffdac9538f212789875a94929a8c25a8854b8201f231c396694"
+    },
+    "study/4s/sentence/b75d3cb09011d7baad3d@b75d3cb09011d7baad3d06073c48da5f224a811d53c73cfc35696843f29cc468": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Using longitudinal data from two nationally",
+      "sha256": "d254e2259edc14f724d2a7ec58ac80447b66cf87a2ec421270754955e7bd7d33"
+    },
+    "study/4s/sentence/7bd262b51b825dead39c@7bd262b51b825dead39c168411caff5244d4295b5bbed8ca49cff4eca38a90f7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Good health and adequate income are",
+      "sha256": "ef1875c0db147e0ad717b05b392c54108331856d9fac70a57f3745dbaaf607b5"
+    },
+    "study/4s/sentence/4b81afecb9f78be1ab6e@4b81afecb9f78be1ab6ea9fbcc46d1caacc871eeba9a6180fdc87dc487c8b9c0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Strains associated with bereavement are ameliorated",
+      "sha256": "bbc34ffb71e6563d78a91898ca11e1861864dba18e8df8d5ed2d7ffe6a0dcc11"
+    },
+    "study/4s/sentence/9c15584760092a333b21@9c15584760092a333b217ff29e0efff97055ed2740219dfc105db66b7899c02e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "This may suggest that successful coping",
+      "sha256": "6de91dc5e8c33701b913271fac88dd4c48de88eb99743ca87ab13256df64f48b"
+    },
+    "study/4s/sentence/a855e873d884d1708701@a855e873d884d17087015e019b596d525237e6c300ea66603e67a5537af30df0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Widows are also more likely than",
+      "sha256": "4ce842b987567a56619b723b6dd27faf4e21c047d89e562577c956002328f668"
+    },
+    "study/4s/sentence/1293fe1fd81545e51449@1293fe1fd81545e51449c8d2486be37aca754d40e2015707037836e2fc1ff189": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "Caregiving When older adults require caregiving",
+      "sha256": "4ea85e80b72d3af9906c9a948c1bb527f736599092570ff789391be84929c11a"
+    },
+    "study/4s/sentence/fea36dba8000cbc771c0@fea36dba8000cbc771c07b8ab3a076b7b8871ea17a073e48a24cb5848ec08874": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "In marriages with higher levels of",
+      "sha256": "8bf40e52bc5aed827b6e680315a011418cae19a58f441dbe24fa742fca34bd8f"
+    },
+    "study/4s/sentence/0c946b970f83692fbb3b@0c946b970f83692fbb3b7acad49e16fb3b7cb70cf65b5dbb01845afad5938969": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "The demands of caring for grandchildren",
+      "sha256": "78eb71a89a631203db49c666cca9e2616454f8ba59949623231fdceadfa06676"
+    },
+    "study/4s/sentence/a66e17f8f0f61a8cc7c1@a66e17f8f0f61a8cc7c11f5b81908582ceba2457a6a551b3713c98cf2b739165": {
+      "source": "Hazzard 8e",
+      "locator": "p. 82",
+      "firstSix": "Health valuation of life and the",
+      "sha256": "75865a22f87a6a92c5fb374d4f748463678dce39bcfb7784567b1af7fa9c85b8"
+    },
+    "study/4s/sentence/65c0b701c9b440dcd8c8@65c0b701c9b440dcd8c80628560c8a0522dc38eda5bde35d525501f18a1857da": {
+      "source": "Hazzard 8e",
+      "locator": "p. 79",
+      "firstSix": "Participants who met criteria for informed",
+      "sha256": "fb4cdaa9d70120d0d829ad4c08e6871f3e2fdff366cbf8469d2d0726d8e851a5"
+    },
+    "study/4s/sentence/fb0911e3187dc384c8a5@fb0911e3187dc384c8a5985d90589435e86d3be64c0fd97e0c42da20731a74f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 79",
+      "firstSix": "Environment-based quality of life by contrast",
+      "sha256": "2a7c845be80c196da4951a8b15d03e554b3a2adfc2896a0c33d075d0e1d78e4d"
+    },
+    "study/4s/sentence/766cb717c35417d3c10f@766cb717c35417d3c10f28cf1dc655fe150800a724048174f8e8f55a5be302b2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 82",
+      "firstSix": "Health valuation of life and the",
+      "sha256": "75865a22f87a6a92c5fb374d4f748463678dce39bcfb7784567b1af7fa9c85b8"
+    },
+    "study/4s/sentence/61b0adc08f22e7dcd712@61b0adc08f22e7dcd71256cb4b150ddcab50efe1c1f91281f77aeaf70f0f69e6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "make use of hospice do not",
+      "sha256": "8732d5548b0031a0d103b8f47f8c0f2e2e74c28f3404c686388e980a78ed6649"
+    },
+    "study/4s/sentence/ff47642f6a4e9e9411e6@ff47642f6a4e9e9411e69507c42d521584663fb4580ad166c1d78fed6ff79cfd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "The high risk of death in",
+      "sha256": "36343a861ef028407678fde5b757b66d291c8f19aaee7cf822779fc5bc72e2b3"
+    },
+    "study/4s/sentence/488aa99f0953a337af05@488aa99f0953a337af05ff8d4c0c733c1885a6c6c859afb684b83c6cf415265e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "Estimates suggest that 9 to 25",
+      "sha256": "89133605331c1fbca5ccb3edd3a35a10f75a054031ada6cf439e0a64d1f03916"
+    },
+    "study/4s/sentence/bf9d75648bb903721231@bf9d75648bb90372123194554dd6e1f366fea8c82fc78c1e9057dfa9eed1fc23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "New measures are available now to",
+      "sha256": "42d1d018013e29f6b680bead26a3a0b3c4be6bdc3434b5edb3a729ad1916e04b"
+    },
+    "study/4s/sentence/1de902ca1194e781fdaa@1de902ca1194e781fdaae38816b986dde2323fe56cf9560da02e97e51aa9287d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "One promising approach to supporting meaning",
+      "sha256": "26459c14ee5b5a1fb8d2e8744964ebb948fe779e0c7b1cd208425936da09b636"
+    },
+    "study/4s/sentence/de99f0e136516028ab84@de99f0e136516028ab849bb677429ff830f5149ff94a044c8e4fc259bef2f0d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "PSYCHOSOCIAL EVALUATION DURING COMPREHENSIVE GERIATRIC ASSESSMENT",
+      "sha256": "39aa22bc39d58f7b942512befc054b818ecabe9180d107ac6130c75f48a43f1c"
+    },
+    "study/4s/diagram/104300f16e2d2879b300@104300f16e2d2879b300c662c2417e35865258ef1586a40cc015084b8a0c897a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "It is valuable to ask if",
+      "sha256": "19b685a78c9fb4a98bd5996155fa45963dc09d8681f2ec8be96e6e7d33786793"
+    },
+    "study/4s/diagram/1698538ea85ec25a8627@1698538ea85ec25a862707e790adee5f75390fc8fe024585e951122e1331a1a0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Loneliness or perceived social isolation may",
+      "sha256": "c39ebaa88be5dbd6b659430f80dc557445f1ab5dd808f2f6e58dd43e20cc4d30"
+    },
+    "study/4s/diagram/d1e9fb6f6ff0ed3c0228@1ef7b050da5b511c3662b656cd4e0b99a23e72c3bfa23cb1bccd10f05eb7ea50": {
+      "source": "Hazzard 8e",
+      "locator": "p. 70",
+      "firstSix": "Greater geographic distance and limited face-to-face",
+      "sha256": "bfe137f89280a69a0d6181207dfedfb0659df66922d4707eb445efe2c0fbd005"
+    },
+    "study/4s/diagram/d1e9fb6f6ff0ed3c0228@1facd175a75da9d2f0803817a6081e6e141d17e0b854c34d475ceb4b7b949899": {
+      "source": "Hazzard 8e",
+      "locator": "p. 68",
+      "firstSix": "Interventions that address social isolation such",
+      "sha256": "85dae7c4e8279f616b99e2262b52491978ab6ba93b7a5ece12e225129452bf8b"
+    },
+    "study/4s/diagram/f8c43ca9fe0a46e5e937@f8c43ca9fe0a46e5e9370a1f0846098d5d211dfd89eebed1bd4955c37cc17adc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 73",
+      "firstSix": "Minimizing losses in the emotional domain",
+      "sha256": "9a69b394135a274fa1657f62bfaf4e0746d771ee633b0df90fe1f567723017ca"
+    },
+    "study/4s/diagram/4354d22f3aa783ac762f@4354d22f3aa783ac762f68da946373409eaaadd0c39b96c5d6b3e614ef0d6b6b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 78",
+      "firstSix": "PSYCHOSOCIAL ASPECTS OF PARTICIPATING IN HEALTH",
+      "sha256": "f40571a7354179d0745e3760683afc682ecb433bb4c963285e56f06e43830af3"
+    },
+    "study/4s/diagram/1add2231c24a867e5663@1add2231c24a867e56638dbf8c414b78d5c001f57426195c000294ad309e21b9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 79",
+      "firstSix": "Here we need to ask when",
+      "sha256": "0bd10246d9fbd29855e2c5887fb45d0215a62cc006034d38e809e323bf9586ac"
+    },
+    "study/4s/diagram/3540a6666ca35c3f0d46@e9a08c165dd4fa0fdc235be63ecf61649a7d86147632a163e89196a23aca87e8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "Since patients with a higher sense",
+      "sha256": "2c4ce6317340f2bd3f75c6cd77f1f45fea0cca8eb53f1787a7c8ae772c5a3e13"
+    },
+    "study/4s/diagram/3540a6666ca35c3f0d46@2b84fd07d54bfe180c0a7aaa5357120b01970155d53e7841c81b01abd6d94a23": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "One promising approach to supporting meaning",
+      "sha256": "26459c14ee5b5a1fb8d2e8744964ebb948fe779e0c7b1cd208425936da09b636"
+    },
+    "study/4s/diagram/c1b04c819d0f5634aa9a@c1b04c819d0f5634aa9a6ad02ffc7472582948c6a7acf51194256d29a3478540": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "A consensus statement did not emerge",
+      "sha256": "082cb7056de8570cf4ce202ff600e45f9ec03ddc45146d4968ed8a97afc5983b"
+    },
+    "study/5s/sentence/046da674cec75b3fbd90@046da674cec75b3fbd90bca9a0f3a4ed53832c6db50825b12ba8ef6dbe58b27d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 83",
+      "firstSix": "However in each and every year",
+      "sha256": "bf9f86d3129af67c778e3557d8a3fa89fe56f9968591029348fda1dba2770ecf"
+    },
+    "study/5s/sentence/ca0234c6f3ba18e89178@ca0234c6f3ba18e89178e64604e09f4c20011eed4a385f22efa68be905c0b6e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "Compared to the 18-year period life",
+      "sha256": "13ae73d80faf79b4b167237b9bdbb8bff6225969369b47e516dccc0bb296de5f"
+    },
+    "study/5s/sentence/33967ab2b806717930d2@33967ab2b806717930d2f479144350df9498db54eba046a89fdc277bd22a6c01": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "Compared to the 18-year period life",
+      "sha256": "13ae73d80faf79b4b167237b9bdbb8bff6225969369b47e516dccc0bb296de5f"
+    },
+    "study/5s/sentence/d248f2bcc56dfee41dc8@d248f2bcc56dfee41dc82065d274c9d244552c38e840987f7a316eddfdc4d18e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 86",
+      "firstSix": "In Japan where life expectancy at",
+      "sha256": "aa30efe9317c1b4293f3d011d4921d083d13ef69b33ebef462eba261ee5ea5f8"
+    },
+    "study/5s/sentence/1497cfc6cb5f600ed306@1497cfc6cb5f600ed3067cc9dbc8185e31110319ebecaa002050182926d2c54d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 86",
+      "firstSix": "But health and longevity of Russian",
+      "sha256": "8330b9591bf74ac352c17f0b79f56c4cca7ebc021ae9a3e4d7ab06582836e84e"
+    },
+    "study/5s/sentence/ced3ffe7e7d3e88cde86@ced3ffe7e7d3e88cde86b20b9a62ceb95b7b2e3111c7d98138ae3e3dbac17009": {
+      "source": "Hazzard 8e",
+      "locator": "p. 86",
+      "firstSix": "When alcohol availability was later liberalized",
+      "sha256": "1f9adcaa1b575e53bd2cb22c2f03b985b91723372b58fc3629abfedee5a5e052"
+    },
+    "study/5s/sentence/2deeb5d63fd76c2712aa@2deeb5d63fd76c2712aa8d7d1ee32e8e575019de73c5899af839923af9c7a41d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 87",
+      "firstSix": "In Japan where the gender gap",
+      "sha256": "56888d788c7c76251544dd9516fb7bd517c4a2f57f36e2ede8275ea44675c539"
+    },
+    "study/5s/sentence/1e93cdad16376ff6ab8d@1e93cdad16376ff6ab8decfbf12ebf185034fedc6be3d0e4a63982cb80aa2bf0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 86",
+      "firstSix": "It depicts the gender gap as",
+      "sha256": "8740ef01dc7d19a05b9d626e8363e5454669562c6cb45720e5694b5fc4a0855d"
+    },
+    "study/5s/sentence/7c4868d5fae05bc5603a@7c4868d5fae05bc5603ac2545b049a6a14f525e83f1a4c3623ce058d5e778993": {
+      "source": "Hazzard 8e",
+      "locator": "p. 85",
+      "firstSix": "8 years in the year 2000",
+      "sha256": "91cb3e5cb3dd41dfadc0c49f9c0be2a59c77e299bc4ca3a5e31a3328e37fd6cf"
+    },
+    "study/5s/sentence/da9b64647a075a5b0d43@da9b64647a075a5b0d4331d5b49ea241893c19c8bbb5c578ad8077c6ffe91afe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "Relation of age and gender to",
+      "sha256": "070646ad0f01d7788394b24e55a17720a86035dbc8b144721324c5a855b411af"
+    },
+    "study/5s/sentence/085d94dc50945d40b772@085d94dc50945d40b772c7316ebe35b50848f24412e2fdffe0f8877ca29f2290": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "That is US women currently die",
+      "sha256": "af9533361130c6036237356609fe7685aae5fffabd6076c50a280794befea1ba"
+    },
+    "study/5s/sentence/f2094c41ec756b2e6326@f2094c41ec756b2e6326c127509c734c42e27992d9e4f23da1702941129c8dff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "Women and dementia An outlier in",
+      "sha256": "6eaab435f85537ad6f5920489809e6ac6e4965fe5fb118f577f05518b8521729"
+    },
+    "study/5s/sentence/d280a5a4472707703b13@d280a5a4472707703b13e675ec74afbdcf23503b2c638ab52338e88940fcb6be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "However such hormonal therapy does not",
+      "sha256": "19660da5cade0ecc864f03f5558e7f0b869c73aa4c594f8dc2ab7f3fce9d22b7"
+    },
+    "study/5s/sentence/0171149a908d13e357ec@0171149a908d13e357ec88c26a0efa4838847f0de2a27401ca97e60051a590e3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "It has limited benefits on age-related",
+      "sha256": "766da6ab650f9d7f664af7a2fe967bcf066a31628840aaf6f446d17e4791eedd"
+    },
+    "study/5s/sentence/a693d18befaf74d58dc8@a693d18befaf74d58dc8f988c9e31b07752824893abbcda1d1ca3884af24c39e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "For instance a review of longevity",
+      "sha256": "e0be7052c19a3d55719b113a3d1e0ce875224c09abc8fc6ed9e6f5d2d92f329f"
+    },
+    "study/5s/sentence/ef05df93225e896e7ecf@ef05df93225e896e7ecfd31b7ab0ae5c2154f9e39b1ee48a39fe8179784ec122": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "This study found not only a",
+      "sha256": "e20dfc70c17c8873c7a0485aad8fdb3fbf67cf93ddc9f5c75ab65bf7a0ae5636"
+    },
+    "study/5s/sentence/0c928acba38544b31c67@0c928acba38544b31c677c53f37d158c60b0686268167bcf829ee94da1d63723": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "Whether these studies have any relevance",
+      "sha256": "2f4b3c3305879167ec736ac70f817d3a4d0bfad61b9c747a7668d8366bf27c46"
+    },
+    "study/5s/sentence/15adc669ced55f60a3b2@15adc669ced55f60a3b2d3d95a6630325653eea2514921daf52e5e46c350671f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 92",
+      "firstSix": "Although women live longer than men",
+      "sha256": "b7bd9fd8356d0c8c39f4d69dfa416d383841b9df16e5a18d8611a3859aad255f"
+    },
+    "study/5s/sentence/10a35cfeef75d647acf3@10a35cfeef75d647acf36838332cff31bfd1646a3391c56eb600942887d9b162": {
+      "source": "Hazzard 8e",
+      "locator": "p. 93",
+      "firstSix": "Provocatively female athletes in sports such",
+      "sha256": "573b27457293334255479986f11ff142f8b11f62ee08b556a0514434b5df5ccb"
+    },
+    "study/5s/sentence/f4d078760b9752177e9c@f4d078760b9752177e9cb58cb2d7c7929c7c0fd8009843ec8d092cc8fcd8584d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 93",
+      "firstSix": "Also the prevalence of idiopathic knee",
+      "sha256": "4a9d9b9fc47897cef57cd8e703f3e2ed7814f8a006875686329bb4441d655f9d"
+    },
+    "study/5s/sentence/848a10d172d89ea398d6@848a10d172d89ea398d65436a71d0674a558139ec0e95ec3798c357cbcb79f9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 93",
+      "firstSix": "Women also tend to have more",
+      "sha256": "710f97166771bfe4fe8231bea5c78cf4954001a006029d2b7ec1efa5440202f6"
+    },
+    "study/5s/sentence/e1f599c1a98453a5dd9c@e1f599c1a98453a5dd9ce8bc5b3d6ed7bb4e24a79078ad4a1159d8b2c6ae116f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 94",
+      "firstSix": "Today roughly half of clinical research",
+      "sha256": "470c1e7b49d93f36e077de4d28a31b933c132e07b21b0fc5df75a16aa971f733"
+    },
+    "study/5s/sentence/5609f2db29276c74efd7@5609f2db29276c74efd7fd7a13c847823b973e145c67e3958da6502ce7156572": {
+      "source": "Hazzard 8e",
+      "locator": "p. 94",
+      "firstSix": "However similar attention has not been",
+      "sha256": "23ff4e8dfc149e00b854575a0c81c870d33ab65dad420288ad6b977557d79f57"
+    },
+    "study/5s/diagram/0b71074e1d3d9f3882d0@0b71074e1d3d9f3882d0f7b337667d584381c13d271399deb06cdd1ebb12566c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "infant and early-life mortality in developed",
+      "sha256": "68033b2b22f4835f275a9617ca086eeaebef8177078495973ca956fb4708dacb"
+    },
+    "study/5s/diagram/13d88f96eb4c808c1f23@13d88f96eb4c808c1f235815655f78774bc72fb365bbeb10b3bcad5fce4a25bb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 85",
+      "firstSix": "Note the logarithmic scale for mortality",
+      "sha256": "7d61eaaac74860186365a7c43c08466bb4d7bcaf8520f33e24c754159d2bcba7"
+    },
+    "study/5s/diagram/9a357fc518d3046dd9b1@2cf04549889511358120bd1ec241fb7066552acdf15af756fd047c8cd3cc1415": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "From age 50 mortality rate doubling",
+      "sha256": "531a1310813f8cbe6c95d449cab7145f87b691f0775c087eb46771e237b1144a"
+    },
+    "study/5s/diagram/9a357fc518d3046dd9b1@555406f57bb548a9048b7d6b072f3b97d0f9cdff014bfe04c7c58ecb680f2bec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "From age 50 mortality rate doubling",
+      "sha256": "531a1310813f8cbe6c95d449cab7145f87b691f0775c087eb46771e237b1144a"
+    },
+    "study/5s/diagram/b4f24cd9b78f05a7ad14@944935c5b9f49653c6048b12b6ca0026f0f6f4918ce3a48a469c300aa5c5afdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 88",
+      "firstSix": "The 1960 age-adjustment used the 1940",
+      "sha256": "c4307b5b3340f3ba8342a5fbc9281d70e6ba23fc0d4339d803aa499ea82326ad"
+    },
+    "study/5s/diagram/b4f24cd9b78f05a7ad14@6a0204c67dcb7925c058458c5ab07987ae9957035734333b21bfe1654d60621a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 88",
+      "firstSix": "The 1960 age-adjustment used the 1940",
+      "sha256": "c4307b5b3340f3ba8342a5fbc9281d70e6ba23fc0d4339d803aa499ea82326ad"
+    },
+    "study/5s/diagram/b7a5b79664a6ffdce36a@6612e4e5a48c93cc793138b949b828908931f22fbe5513327f33ad73b5a0caef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 89",
+      "firstSix": "If the percent of deaths caused",
+      "sha256": "990dd96c236b9ad4f93e7558a7d05b595d0cc73eba2155adb19d87dee771c496"
+    },
+    "study/5s/diagram/b7a5b79664a6ffdce36a@68cf9777da781db1109bf2ee034b08bc38db1a9e382a8e08769f860837782bab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "Therefore it can only tell us",
+      "sha256": "97fcf8cfce5fcc34e21bad81fcb684eabbfa797d9276cd824e343b0df7467852"
+    },
+    "study/5s/diagram/2bd9fb86525f6f7f5fe0@2bd9fb86525f6f7f5fe0185ed8897e6ef430031cd6cc16d5ad900e10fc748e45": {
+      "source": "Hazzard 8e",
+      "locator": "p. 92",
+      "firstSix": "Although women live longer than men",
+      "sha256": "b7bd9fd8356d0c8c39f4d69dfa416d383841b9df16e5a18d8611a3859aad255f"
+    },
+    "study/5s/diagram/906638509d984877104c@559e16a6f7d5c98bf0dfc4c2b59c301f23c0b9583ab855b6a38abbe7c53bc727": {
+      "source": "Hazzard 8e",
+      "locator": "p. 92",
+      "firstSix": "If this sex-selection hypothesis is valid",
+      "sha256": "95223b63c896daca15ad3ae0e8ff3adc7eacf6e09097304004f1e556258bcc6f"
+    },
+    "study/5s/diagram/906638509d984877104c@dd405f0226167280460017197e5da5fc664a2d24fa5dce829a8dc59e702dbf05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 92",
+      "firstSix": "One of the most consistent findings",
+      "sha256": "094331bc15ddf04207acd4703c56460e21800a97eb4f050ae02e0a07e2d93089"
+    },
+    "study/5s/diagram/43305f8626e71bf90601@43305f8626e71bf906012f1e642a37e955115a1665266517c5a8843081415f31": {
+      "source": "Hazzard 8e",
+      "locator": "p. 89",
+      "firstSix": "For example US women have their",
+      "sha256": "6bd45b8eacfc58df748e1fd48e8b62ed3be60a70a7b3ab09ff417ca04c0e1145"
+    },
+    "study/5s/row/fdb2efbaecdfe1b98ab3@37a4da0805698b05787490ab9585707d1fdb2d42dccdfdb902c268ef2308b9d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 87",
+      "firstSix": "Importantly both history and biology suggest",
+      "sha256": "c1da22ef2b90dd49d6ac7b175b05d04effe677bde24ee73ed675dc8f8e009e70"
+    },
+    "study/5s/row/8f2c8a0b675cef339e93@12435ee25e6d30bdd5bbe5e003778027b832633f9ab40cd43cd2a0c9ba4a50a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "First age-specific mortality the probability of",
+      "sha256": "4788d4ca079e95991eb11d287e87bf67659d64a01c3127995f88b1625411d5ad"
+    },
+    "study/5s/row/8f2c8a0b675cef339e93@f112cbaead56408f7ac073b2766228f842b97beb19217d1ce6956c25411e1459": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "Second from age 35 on that",
+      "sha256": "d797fbcd733f82dee6107a4eb636c381fa3572de2c84b95a0f2955b912f05bfb"
+    },
+    "study/5s/row/8f2c8a0b675cef339e93@940bcb6ecc996f48f72ad9af947e73c2c8c42175b0154f64ce05085e6c6b9f29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "First age-specific mortality the probability of",
+      "sha256": "4788d4ca079e95991eb11d287e87bf67659d64a01c3127995f88b1625411d5ad"
+    },
+    "study/5s/row/8f2c8a0b675cef339e93@b8fbf4fb17f8ab3aea9a80f96fa17f28bcab3c5dd2d4690205d7617286c3b470": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "Second from age 35 on that",
+      "sha256": "d797fbcd733f82dee6107a4eb636c381fa3572de2c84b95a0f2955b912f05bfb"
+    },
+    "study/5s/row/a774e9efafb847a6f4ec@c2c0bcd1ee623d7ae4f7c7598999da510f853d9b444723c5b1e16b0b2208c1ce": {
+      "source": "Hazzard 8e",
+      "locator": "p. 89",
+      "firstSix": "For example US women have their",
+      "sha256": "6bd45b8eacfc58df748e1fd48e8b62ed3be60a70a7b3ab09ff417ca04c0e1145"
+    },
+    "study/5s/row/4319f5ec36fe2f333b0a@45cbc00ecadbf5da073a65ee223c1cf0b990642609c906d5f41e7991f906bc32": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "infant and early-life mortality in developed",
+      "sha256": "68033b2b22f4835f275a9617ca086eeaebef8177078495973ca956fb4708dacb"
+    },
+    "study/5s/row/2d27314c13f5a0003a89@387f41efde86c75356f1251819a695318d861c04ce318e8c2c8a2e1a280bdadb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "By age 80 there are roughly",
+      "sha256": "b1991d0a1b395e6932a1d94eb6d7b9598bc352fa004d33e37ff14c0e2ac95486"
+    },
+    "study/5s/row/b6172586737c71aae957@f4b3867c42ae9ff29d71582832300013e4e6de689b8fbe15faf0b840e4120587": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "According to their records about 95",
+      "sha256": "ae452599f4c4947a30aa965eaf3cdc2ae905e184fbd419bd61b32e8763ebfbb1"
+    },
+    "study/5s/row/b6172586737c71aae957@7cd846474f91f487df26c574ec405bf2e02192d60e3fd21b662bd332fba2e4dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 84",
+      "firstSix": "org/wiki/Oldest_Validated_supercentenarians_All-Time is a global e-group of",
+      "sha256": "2be3976e4cba718afaafdfcebf8900e61243ed1f9e72e750ec5f9595df4c0857"
+    },
+    "study/6s/sentence/54ba8f75c142c4ed0f37@54ba8f75c142c4ed0f373838a4d250cae1472a9c781157e00c1bf2a397c25e85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "Note Though health disparities often exist",
+      "sha256": "718dfef971f5a987f8ba6ace3df0ff6c3fcb8299480e44a047259607ab153a88"
+    },
+    "study/6s/sentence/5fd17e21a30b6b64665e@5fd17e21a30b6b64665e6c43e65fc3b95cce77e447ed4a48cac7c98e37abff97": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "Health equity is an ongoing process",
+      "sha256": "ecb95cf70d9285ccf6c9327ac33e458911accfd29de9d04d1776c64273854a6a"
+    },
+    "study/6s/sentence/e8c54d6fe564b52281ba@e8c54d6fe564b52281ba80d2bfa99f56a50eb76ba3e32e613705dc9060690e9c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 96",
+      "firstSix": "Examples of social determinants of health",
+      "sha256": "b8e909e9496f65e9aa99e9952f8126804bbddee812976eeb02d80c4be59462f6"
+    },
+    "study/6s/sentence/dd2f23d009777c21910d@dd2f23d009777c21910d8a937673da2901abadb01d6f7164ab0ed1394d605808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 96",
+      "firstSix": "Social Determinants of Health Domains with",
+      "sha256": "9b05f636631f95492d9592e516838457afe40495aa2c87ea72eb460d560908d0"
+    },
+    "study/6s/sentence/4b262e48dcb0ed7cad13@4b262e48dcb0ed7cad1304de375c44631e2b5b7f0d23496108fd8214706e1d7c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 97",
+      "firstSix": "Within the context of aging the",
+      "sha256": "cf5a9335258f02d004fb42e29f88de814c9735cf1aa49b2d3937d5b307910ac0"
+    },
+    "study/6s/sentence/1e53ada4e5b0ab7d668b@1e53ada4e5b0ab7d668b7b9fdf1047eb9249262743a1acde577358c57f79d7d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "Race is a social construct",
+      "sha256": "a5e5208c90fefce3373555bb3cfefd2ab263ea7e408b7af2ab1a7bd9e473ae2d"
+    },
+    "study/6s/sentence/91a81c45fd5e4c785520@91a81c45fd5e4c7855208e1be3f4df9ef82d051b67a9ec51ae05c54c8f439ea9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "Avoiding oversimplifications intersectionality instead takes into",
+      "sha256": "912f7100b351b5280806adc61efd454383c6d44266353e4b2e5bc147fbc83db5"
+    },
+    "study/6s/sentence/6379947934e5b22c773b@6379947934e5b22c773b3e01e505e88993115659e7a64ad642df83711da8eb25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "Health equity is an ongoing process",
+      "sha256": "ecb95cf70d9285ccf6c9327ac33e458911accfd29de9d04d1776c64273854a6a"
+    },
+    "study/6s/sentence/a8a50aac9f48184d1191@a8a50aac9f48184d119125e1e57d9f1b027bc1ff229daf18cb1860e9bc2af480": {
+      "source": "Hazzard 8e",
+      "locator": "p. 99",
+      "firstSix": "A nonexhaustive review of population trends",
+      "sha256": "5e1887a2932f8322d80512f5ad4ea6aafdf32445ad98c0fd0385cd584befff11"
+    },
+    "study/6s/sentence/d18f258b31be40d45f10@d18f258b31be40d45f10f3c528a0ef48a2f3ea11f8f8d535b01d419e01c348d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "Incarceration may accelerate aging by 10",
+      "sha256": "d690e58b402440805652bb1c278f9ab6944a807488698410169d31421dc6b1a7"
+    },
+    "study/6s/sentence/f68ad8ba389b49e46e38@f68ad8ba389b49e46e380485b84c09d5f93ea0ee45e3522fa6df178c9d76ca73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 99",
+      "firstSix": "For African-Americans a history of slavery",
+      "sha256": "4f453e09e3cdc78a5eb72db0eb2997faec3a4ff2947eb33004b434a653ff05ac"
+    },
+    "study/6s/sentence/5fb41c75fc5522dc86de@5fb41c75fc5522dc86de4a38520f9132e89a3beac564a533b5f89ef96b684996": {
+      "source": "Hazzard 8e",
+      "locator": "p. 99",
+      "firstSix": "A nonexhaustive review of population trends",
+      "sha256": "5e1887a2932f8322d80512f5ad4ea6aafdf32445ad98c0fd0385cd584befff11"
+    },
+    "study/6s/sentence/2d660876d316bb352887@2d660876d316bb3528871318196772ba298f64d7ccd2edf03436cda31ad04609": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "Note Though health disparities often exist",
+      "sha256": "718dfef971f5a987f8ba6ace3df0ff6c3fcb8299480e44a047259607ab153a88"
+    },
+    "study/6s/sentence/e0f0cb88dba5acabb0ec@e0f0cb88dba5acabb0ec9617a5771fdf704e12de63a400de9937fa4c8aa2b5b3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "The lasting effects of these historical",
+      "sha256": "ed13c294d7bc0c2c0fcdbbe129bf452441e625a9506b899f16feb1a6605a9b6a"
+    },
+    "study/6s/sentence/2d3b4dbea8581fc59dcf@2d3b4dbea8581fc59dcf084668cb19dcf993c0f0a9522f568fd54afee12bde10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Consider intersectionality including the interaction of",
+      "sha256": "47dcb2a87c1051e859e30fd4ed2e73943ade56628d2354dbb2ce430c7c50bdcd"
+    },
+    "study/6s/sentence/a7021c290c3f1953d2a7@a7021c290c3f1953d2a78a4bbe417149c7c270ef59080409d017797e3a294fc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "This perspective gives way to the",
+      "sha256": "835e1c5a14055ebdbfb4645d0c1d583749382be7d45a1b7353880506d0f8c060"
+    },
+    "study/6s/sentence/075bcd95f9fc3b83ae15@075bcd95f9fc3b83ae151c80b916ce6d9009701742af0cc8d2f0966b908cc91f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 98",
+      "firstSix": "provides nested classifications for each factor",
+      "sha256": "ef1418bda2cbf97e2a20665245e3910ef158d72163e00dcb5096f4ee9182dd50"
+    },
+    "study/6s/sentence/cf81390a682245b71611@cf81390a682245b7161198c4029ec2be9d45598d8a3c0de7610e108ff2e86630": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "Critical periods can include fetal and",
+      "sha256": "e589634f81b81a6d1fe925999bab08393f17c88c971d17adaf0ab321de3da34a"
+    },
+    "study/6s/sentence/bbb2a1194511370bb415@bbb2a1194511370bb41578ab68a62da743b4d86e85b35d3cd4b2f9c07b4f82a5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "This perspective gives way to the",
+      "sha256": "835e1c5a14055ebdbfb4645d0c1d583749382be7d45a1b7353880506d0f8c060"
+    },
+    "study/6s/sentence/8d2d9f2109d1f1485630@8d2d9f2109d1f1485630eba6430265d6da02d0c81e94e5b8b97c0d7f12a40a56": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "This perspective gives way to the",
+      "sha256": "835e1c5a14055ebdbfb4645d0c1d583749382be7d45a1b7353880506d0f8c060"
+    },
+    "study/6s/sentence/adee300b7db193c509ec@adee300b7db193c509ecf7396ab3c8f5732aca5322eebc401e50b445a05195dd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Use preferred pronouns and terminology acknowledging",
+      "sha256": "3a86f4865a6b98de80c9390bea37889d7a69da8bf8da438c96b0a64932718340"
+    },
+    "study/6s/sentence/a5a9e5d15c71269eff93@a5a9e5d15c71269eff93683f071e9e972fd3500fb172e2b25a14c099121ed912": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Consider ways in which health behaviors",
+      "sha256": "91c600008428429da3f9b8f0ffdd3d4c8e84ab02efde0c695552106d7fd52603"
+    },
+    "study/6s/sentence/bb566506084dc1ec3d53@bb566506084dc1ec3d53734dca5e22277ce4d260a3ad72565378afd390b34d02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 101",
+      "firstSix": "Though intervening at the highest level",
+      "sha256": "2c292ddb0cdab5f96c6b987ec83200ee80176251ce7a522157d5535b556f7934"
+    },
+    "study/6s/sentence/48f12506f5d33f2e69d3@48f12506f5d33f2e69d35192ef7b64c621dc0e51137473327bd252cb9810e075": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Advocate for implicit bias antiracist and",
+      "sha256": "4132ad9e9d7a4338b191c76af37076a7da2e35ebc703eff1315a2ef2daab10ef"
+    },
+    "study/6s/sentence/111e07f5ba028c978105@111e07f5ba028c9781052fb3d1e42d2b191e38a5777d4fa5fc402e43967988f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 103",
+      "firstSix": "TABLE 6-1 LIFE STORY PROMPTS WITH",
+      "sha256": "56f8bab9a6c030aa2d3c2826d5111053d5aa24b8ee8153c98893068c923f6b72"
+    },
+    "study/6s/sentence/8de2ec59c8e5c9bd6bf6@8de2ec59c8e5c9bd6bf67252499671333e1e3fd9946b4fd69adb12f1d3d24fd6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Several visits may be required for",
+      "sha256": "e145e78da30715bb8db0de5978094ef6fcd805003e216f7df3802ffdde98877b"
+    },
+    "study/6s/sentence/31f844ab6379d1a3b321@31f844ab6379d1a3b321b4623f92b51d5025ac21b141a63742ed075d439dd2f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "At a minimum this should include",
+      "sha256": "970bf28ea865b513ecccada78ec9dd368957bab2fbf644bb2a9465f45e2cbe03"
+    },
+    "study/6s/sentence/a1f675d4b7b1422c4739@a1f675d4b7b1422c4739809e638a041a0b034f6bacf867d748fd75338511841e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Social determinants of health screening also",
+      "sha256": "5a0c9a90bae67cfb51afcaccf4ecd6e5c8d66c9685b899c104b5899977a57ab4"
+    },
+    "study/6s/sentence/e2140c1b02238492b0f8@e2140c1b02238492b0f8a928493cad9d935c33840a6ba81bee8242e6542237b7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 103",
+      "firstSix": "Do not withhold treatment or therapy",
+      "sha256": "4ceebdcebe7b9fb6ec78a31d04df71ab3f40a71cab0bc1efa403c69021ce7981"
+    },
+    "study/6s/sentence/aebf17411573749321e0@aebf17411573749321e0e4dbf6854e57470fb754adeb10193bb4f692668527db": {
+      "source": "Hazzard 8e",
+      "locator": "p. 104",
+      "firstSix": "These services result in less meals",
+      "sha256": "cfbbee638aa06b5eb3d393b4951ee5f98b197b2f36829c044f5634a1d20f37e1"
+    },
+    "study/6s/sentence/d091266136a8b07474b0@d091266136a8b07474b0eacf89a8a2864d0b96d4e3767fecdd6508e371736e62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 104",
+      "firstSix": "Over 3 million older adults rely",
+      "sha256": "49009f636adbc685458aef29e802cce215b2bb7e5fff6a2deb3e5a17d5226cb7"
+    },
+    "study/6s/sentence/85c15f4c081b3cf141e3@85c15f4c081b3cf141e396a4848dba322b0d920fd9108a6039720efc58f9885e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 104",
+      "firstSix": "These services result in less meals",
+      "sha256": "cfbbee638aa06b5eb3d393b4951ee5f98b197b2f36829c044f5634a1d20f37e1"
+    },
+    "study/6s/sentence/3f631a22deb29128623f@3f631a22deb29128623fa5cee4a1627f6c860dc03874db0a965387adeb5fbb2d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 105",
+      "firstSix": "The visitor asks Dr M why",
+      "sha256": "7de0d1dcd568695de99933d445c8fa4ab0bcf6b05c519da9b8486ca6682d571b"
+    },
+    "study/6s/sentence/97f581d5d6fa2a781e2f@97f581d5d6fa2a781e2f0fffff6b6ebc28535c8bfb8a122899e08528daed6763": {
+      "source": "Hazzard 8e",
+      "locator": "p. 105",
+      "firstSix": "Dr M learns that although Marshall",
+      "sha256": "b17811e8c6b60ebc5368d13fbcb25ce44d0f79926a33f74ab0e9333f88765b9e"
+    },
+    "study/6s/diagram/c18bd34a85f759f4e0db@c18bd34a85f759f4e0dbe08e6f5e70c472ec48d06c3432e1f826d8d979fe9436": {
+      "source": "Hazzard 8e",
+      "locator": "p. 101",
+      "firstSix": "The Social Ecological Model and NIA",
+      "sha256": "a14b8a26a98de9dc763bc1c475801088cdb9ab34bdf149436d338b6cf0bd28a3"
+    },
+    "study/6s/diagram/a564d480a5f9cbd02d2f@807ed986e486434e204ed3ae63074d4926097062222e3a915f616fff499b9c4d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 102",
+      "firstSix": "Several visits may be required for",
+      "sha256": "e145e78da30715bb8db0de5978094ef6fcd805003e216f7df3802ffdde98877b"
+    },
+    "study/6s/diagram/a564d480a5f9cbd02d2f@b9a058a2165b0da4f7855f7d805691f250f0a05f5856cd77ac921ffcc1ab2af5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 103",
+      "firstSix": "Do not assume a person's social",
+      "sha256": "4be63e5cdeab574e4fd27d21b47cddf2e92286fbeb053bf38a48176ab7d0e668"
+    },
+    "study/6s/diagram/433a792584aef2250aa6@433a792584aef2250aa624a7824971c572ef48d3428fb6df56092b0791b35da4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 104",
+      "firstSix": "CBSS aim to meet educational wellness",
+      "sha256": "0b289214f89cbbfb68238647a681e939d9a97f6d09de4837fbf5afe9eb1c51e9"
+    },
+    "study/6s/diagram/0781e4d53230ebe44a09@bb7ad1a345751462556986fa968c9de40ec42c0221961628094eda5ac844115a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 103",
+      "firstSix": "Social network How easy or hard",
+      "sha256": "04ffcc327ae659c394305b71fa9ac99d9458e6fa5af29479f23965fabfbbdd82"
+    },
+    "study/6s/diagram/0781e4d53230ebe44a09@478a68d9844b12e115adbcd32efb89dc363c5811e8f4a7c01fe0e8c84dec22e7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 104",
+      "firstSix": "In some areas waiting lists for",
+      "sha256": "b4c6d14c35f489b14f4f9da7c8c40b4841a6befbc6ed8930d14cc1122724f7b9"
+    },
+    "study/6s/diagram/c58abcddf957c82f87ac@c58abcddf957c82f87acbbc39ca7d5805c95b75e9f1e1bbc3a36d525b323883a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 99",
+      "firstSix": "A nonexhaustive review of population trends",
+      "sha256": "5e1887a2932f8322d80512f5ad4ea6aafdf32445ad98c0fd0385cd584befff11"
+    },
+    "study/6s/row/e6782d07810dcbbf4cf1@f65e65c7bcbfebf3d34a1766b4a43fc8ad1b92f3c2f5044c6a5d48b1c4f877d0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "Incarceration may accelerate aging by 10",
+      "sha256": "d690e58b402440805652bb1c278f9ab6944a807488698410169d31421dc6b1a7"
+    },
+    "study/6s/row/e6782d07810dcbbf4cf1@6a15f89d701560e4c80ae54df7b2bbe45064004c9ba984362046bce420f842a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 100",
+      "firstSix": "Incarceration may accelerate aging by 10",
+      "sha256": "d690e58b402440805652bb1c278f9ab6944a807488698410169d31421dc6b1a7"
+    },
+    "study/7s/sentence/63c105433c815611e094@63c105433c815611e094069878d24310cdeefbc2ad6f5dd6b6461314aec5c657": {
+      "source": "Hazzard 8e",
+      "locator": "p. 110",
+      "firstSix": "When the options are presented as",
+      "sha256": "6d1e38296bab93e0840f1765aec88bb5cf682dd653b967a0c92a31086edc8b45"
+    },
+    "study/7s/sentence/8ff802aef10b82d1aeee@8ff802aef10b82d1aeeed587b06d640be672e2cae5502a27c752bffc08b15735": {
+      "source": "Hazzard 8e",
+      "locator": "p. 110",
+      "firstSix": "When the options are presented as",
+      "sha256": "6d1e38296bab93e0840f1765aec88bb5cf682dd653b967a0c92a31086edc8b45"
+    },
+    "study/7s/sentence/02154a526fd821e47025@02154a526fd821e4702512f7d8b0f9ed787ed817c8926671cf60d3dd15a0a47f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 110",
+      "firstSix": "Additionally the average 75-year-old suffers from",
+      "sha256": "e6eb922124ca08f366af345774e696cf8d37d7a3657ad48b5c4a89b6abf6ccb1"
+    },
+    "study/7s/sentence/1d8eecdea8cddbcf1792@1d8eecdea8cddbcf1792fe32b6f0a2e333a9e742ad29735771339f574f3e12a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 110",
+      "firstSix": "Generally the primary goal of medical",
+      "sha256": "cedfcf9f827cf43a321634c78b930095c3e94791972c4a9ad8983f56a0f6baec"
+    },
+    "study/7s/sentence/72eab6a6d97768d72ab3@72eab6a6d97768d72ab3b4cca3c2709e174f1df90d169c1c6ec3f7bcd72b0440": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "A good example of this is",
+      "sha256": "c6437f997580a0abe0307c70f99ae7cbb7524ad7fe105bef9f556c9777dbea5a"
+    },
+    "study/7s/sentence/c452a662a4426e8d62c4@c452a662a4426e8d62c47a6648be42c9046c3d8c39fdf9e73db6bf1426757fae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "Up to 70 of older adults",
+      "sha256": "52e7c0512c6e6646cfae458451ea9073c5d4fb18158b278d6a1d5aba233f06e0"
+    },
+    "study/7s/sentence/c072c645cba227501036@c072c645cba227501036c75af51c34b4ded6ab04aa665e04b8768a1c87991d29": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "For example during day 5 of",
+      "sha256": "1872fc9f15fa995286837a174e94214504f13f3634dcdf17ebc5f9811062bf97"
+    },
+    "study/7s/sentence/0363dce148906926145b@0363dce148906926145b9a3184bbed6683294fedf6ee4c23169577b25da0639c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "Deciding whether a diagnostic test is",
+      "sha256": "657f7fc643429022769cdf9a71e25328cdcfc9e5e9b5e277d6ec71396f33aa8e"
+    },
+    "study/7s/sentence/166ef1f79142425da4ba@166ef1f79142425da4bae98f6c631221ab1d6883b02af0eeb625946c3fbd3f42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "The chief complaint the cornerstone of",
+      "sha256": "613959db9a04c88389dcf6ec08b250dffe2f7ae12e7826bb988c9ae465c83c29"
+    },
+    "study/7s/sentence/0d21b025684fddee3d6b@0d21b025684fddee3d6b1383914f298c6dd73bc6938331b35d4ba1cec97f1f5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "Briefly mood and affect can be",
+      "sha256": "231130a678c2d921f4fa7756681908091301c9ce8cef6f43ce64b5160819f4bd"
+    },
+    "study/7s/sentence/a1656c50e4739222e70a@a1656c50e4739222e70ae9161e240a2eb5e072269900bdcfc334c1f412a5dc62": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "For example during day 5 of",
+      "sha256": "1872fc9f15fa995286837a174e94214504f13f3634dcdf17ebc5f9811062bf97"
+    },
+    "study/7s/sentence/fab0ba445e8ca55d6842@fab0ba445e8ca55d6842a0b7eaf8bf410d2776bbf966020bf286856bc270e3c4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "For example during day 5 of",
+      "sha256": "1872fc9f15fa995286837a174e94214504f13f3634dcdf17ebc5f9811062bf97"
+    },
+    "study/7s/sentence/7c422d7279dcba471408@7c422d7279dcba471408d5356ac8d9dc413f8912ec57508f18039fe561b124ae": {
+      "source": "Hazzard 8e",
+      "locator": "p. 111",
+      "firstSix": "Other high-yield examination elements might include",
+      "sha256": "07f530987d83fe6081664c61e15ea59bfc9c05b4855189ccf4e86c868858a4ea"
+    },
+    "study/7s/sentence/8fe7d666f8279b9b1744@8fe7d666f8279b9b1744100411bbda936f2d67745ed42cf1dc7199c957f966e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 110",
+      "firstSix": "Third diagnostic test characteristics may be",
+      "sha256": "66436c8a205993a6c52fbc1d2eba71de6e872cd4c1a86bba7660a6db31665ed6"
+    },
+    "study/7s/sentence/70dff01385a7e81042c3@70dff01385a7e81042c330fc2ef2be4fe8fc4f9e4dcf540ee2d4ab2babecd905": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "The value of a diagnostic test",
+      "sha256": "0aecb72a263fcf13d1f1f7d9bb460679a68b3282cbfc8450e887c2eca470eff4"
+    },
+    "study/7s/sentence/37e5cb9f2d68edc3e01f@37e5cb9f2d68edc3e01f12f0354584d025c470d124b54e39568a3d106de43a49": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "If the answer is no further",
+      "sha256": "28a4860bb6e1d8972329786a33ecccb22b625f5671feec10ded2a64dc0ceca3b"
+    },
+    "study/7s/sentence/ab2b0855e1b36d5e4245@ab2b0855e1b36d5e4245511e5d268a7243bf527f90a6d6f3b15fb80ec285d6bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "A carotid Doppler ultrasound is ordered",
+      "sha256": "b6ab5695031c8e904dd4da0a31dabddc5e9726c6b0b7d5409f8d8a25457d179c"
+    },
+    "study/7s/sentence/ce18caa6dd7dec01ae0e@ce18caa6dd7dec01ae0e66b62609d351ebf63f5062967658c124efc17051935c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "For example if a patient has",
+      "sha256": "f9353f4d77e635f47584a27b067086d8c5ae6d1e7df25d10b7c22b47d573c966"
+    },
+    "study/7s/sentence/01673a51a58bfd9a9077@01673a51a58bfd9a90771c3c3e76fdcef8a59f9ef02a19177e51e9b38601b046": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "TABLE 7-2 ACCURACY OF NONINVASIVE IMAGING",
+      "sha256": "4891b8eec05629e0ed1280456a6db61ca2fc3fcee4d9a8abf9d7f7b631fbf5ea"
+    },
+    "study/7s/sentence/d8d6ce5a371973e8c3bc@d8d6ce5a371973e8c3bc153f06f1aa784dd4c988cc9eba31399e698489de8bbb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "CTA 77 68 84 95 91",
+      "sha256": "c9cac21cdb6b2be5c4983f78f5ebb2ec7176863620ba3a5eef1c413b0728f02e"
+    },
+    "study/7s/sentence/f31c964e7b1b5c527f18@f31c964e7b1b5c527f18c309f2bdf1cb4fd724b704ffc46e7280ad84ec1d7c03": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "The elicitation of priorities among general",
+      "sha256": "fe02a9f8f28288d016b022919ade0cd06e0dc79438d409e704e9f88d777abf56"
+    },
+    "study/7s/sentence/2c80e419b8d8cc29560e@2c80e419b8d8cc29560e94083d480e3577ae4a3e5cff911660cd079f7079f065": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "The elicitation of priorities among general",
+      "sha256": "fe02a9f8f28288d016b022919ade0cd06e0dc79438d409e704e9f88d777abf56"
+    },
+    "study/7s/sentence/e0cbdb25781b44660bf6@e0cbdb25781b44660bf690a0f82646484f6830d2e5f5744723a0eb806e6f60f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "The elicitation of priorities among general",
+      "sha256": "fe02a9f8f28288d016b022919ade0cd06e0dc79438d409e704e9f88d777abf56"
+    },
+    "study/7s/sentence/3853a09aa8f39ee846f8@3853a09aa8f39ee846f8f5f3878201aa26516789927f79a238d1b774203779b5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "At the same time good patientcentered",
+      "sha256": "9ab936e20aef6c73c5fe7ba12e75d5f719a1b748c5a57e6824c0a63890a84da8"
+    },
+    "study/7s/sentence/92da6fd66d63054915d7@92da6fd66d63054915d72be62cd0d5bac8cffb62ff8361f4a203333e0456bb77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "Clinicians bring expertise in the medical",
+      "sha256": "51a55cda541acb13d5a2ddf3e52c6ea99c6b1306a9f1ef5e9afd134773be2046"
+    },
+    "study/7s/sentence/bded0f5123073e234386@bded0f5123073e234386e58990c69b05754c78f4eb06b8581f93438b8924cd81": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "Impairments in hearing visual acuity and",
+      "sha256": "67873bc5d7a3284d6e393b54ba0f0f9a873c7e0c0d1ba3dda0c575779be4cc45"
+    },
+    "study/7s/sentence/83ed55b11c97edbb9785@83ed55b11c97edbb97851c6aab24ffa7e26d44eaff2e2bbcd265afaeea3acd0e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "Often to help patients define their",
+      "sha256": "035f671e99b8ccea714bfef01a5f2c84b22401940d2735d81a34bda57326f426"
+    },
+    "study/7s/sentence/b3759e345ca0458cf752@b3759e345ca0458cf7520c2e4fefdf428d94574fe8969354b39516d370235c65": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "STEP EXAMPLES OF QUESTIONS TO ENGAGE",
+      "sha256": "4c77dd23608a957814e1fb39eb25977a41e3c30c2d96025d0d477d465926b510"
+    },
+    "study/7s/sentence/8b9063f8b5be0e9e0af4@8b9063f8b5be0e9e0af4e6bbeecc84d460e2b4bf293cce359e4216b253194de7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "Each concept can be discussed individually",
+      "sha256": "cbf1cefe455dcca75eb4320bc69c8764af61edec00df7618096574980e730d18"
+    },
+    "study/7s/sentence/af419a7a8d76237dfcad@af419a7a8d76237dfcadf86fe64415f46a449efb6e5f051a17891f28ecb718ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "ACP is a multistep and iterative",
+      "sha256": "5d84aa5bfcbe0fc9f04f7b77452a7887f79a2d0e2c790a5e6adfe25789e05cdd"
+    },
+    "study/7s/sentence/6b5cb7e61a10a4b9dd54@6b5cb7e61a10a4b9dd545df4ad82abbd7f5a8c8cff87d235e01d9851cf1d7909": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "Developed by the Ariadne Labs the",
+      "sha256": "2407ea41dc7add6e3dec65de203b0eb6b68b1f536780d23200a70534ede664b2"
+    },
+    "study/7s/sentence/52c9304fbe1edc52e746@52c9304fbe1edc52e746dd138de8808dda530ea2e38e3fde2ecd9e0adde8cf33": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "For example the Stanford Letter Project",
+      "sha256": "22fe8e87a130d207ea789e93222d228eec655d45f6357532c4a4ab230babfd58"
+    },
+    "study/7s/sentence/7e36b81a294cfcdc461c@7e36b81a294cfcdc461c48dd443ab549ff015eafcb8416f9ac6f9a859057a0c9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "In a study of patient-reported barriers",
+      "sha256": "74773c3082e0acbda5f7c7029a0ae6f35b403e925adce1cc8cc2726013184b5b"
+    },
+    "study/7s/sentence/7fac55349ec4a00a6edc@7fac55349ec4a00a6edc706015ceaacfb3da3be1718c2b61e6ea41f1e669800c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 115",
+      "firstSix": "While the clinician should never assume",
+      "sha256": "d0863ec5c286e40a27d17c4810621cf6fb2e01f5ba76fe5e4503d8adf42a1dd8"
+    },
+    "study/7s/diagram/568de720a5bd9e61793b@a560f355c0ecfe15817cbb8f01fc81e045e9a8863fe8a0be375112c6b59b87a2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "A carotid Doppler ultrasound is ordered",
+      "sha256": "b6ab5695031c8e904dd4da0a31dabddc5e9726c6b0b7d5409f8d8a25457d179c"
+    },
+    "study/7s/diagram/568de720a5bd9e61793b@27858360fb876e352bcdef95e15c80c7d40ccc459fef9304820171858e71e194": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "If surgery might be contemplated then",
+      "sha256": "fc5db12302edc9ec8279ff15ba6b179e3763743196bbf5b23434751bbcba6c76"
+    },
+    "study/7s/diagram/56ead0256b35d7079cc3@56ead0256b35d7079cc3cf119d252b51072fa98dae9d8cba3cdcc78d5cb83f75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "Would the patient consider carotid endarterectomy",
+      "sha256": "76ced411955e03189b727ecf73bc5f252161bf05c4d91342bac88b9408d0fd21"
+    },
+    "study/7s/diagram/8e27f354990c7b1e10ca@8814be6712fb9fe1b3e9f41837945cc8673d78902c57b9f3396a277f19b1a692": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "Is the test accurate in the",
+      "sha256": "de860d208b1a2c8e6cad2945dc04a4e7abecf47696816c8b54e3f32be06f3554"
+    },
+    "study/7s/diagram/8e27f354990c7b1e10ca@f2f6b8e7ba15d7269c8833e9ae1d204cdfd51e7ae076f3a238f7891bbc241224": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "A recent systematic review of the",
+      "sha256": "4a937d6c66114a29efa53bef0a8ead4e019dad04739d86eec3b8c7462393be1c"
+    },
+    "study/7s/diagram/d6e9858943d0fc3ab89b@5399a27e570334bb9ee8bb3ac70ab5ee801e5d9de112663690c3a83a92168e30": {
+      "source": "Hazzard 8e",
+      "locator": "p. 112",
+      "firstSix": "If the answer is no further",
+      "sha256": "28a4860bb6e1d8972329786a33ecccb22b625f5671feec10ded2a64dc0ceca3b"
+    },
+    "study/7s/diagram/d6e9858943d0fc3ab89b@f7a244bc09d701f4f2d6107bbdcb7f3c5724abdbfb8171b9e035f7fcec6a6816": {
+      "source": "Hazzard 8e",
+      "locator": "p. 113",
+      "firstSix": "Unless the clinician considers patient outcome",
+      "sha256": "4dd83370c7462d16bec07d271f35796bc44907fd57aa1335262fff121e5d505d"
+    },
+    "study/7s/diagram/8116c2ae15c5d147b485@8116c2ae15c5d147b485fc7e10d945dd4db64a6cf7791b5c460789cd06f3fc08": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "Each concept can be discussed individually",
+      "sha256": "cbf1cefe455dcca75eb4320bc69c8764af61edec00df7618096574980e730d18"
+    },
+    "study/7s/diagram/8561f204070f6de6ff6f@8561f204070f6de6ff6f75d4c5d47f9e2c6151881b3723c9f89ccb20b7f979be": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "Explore the person's values and priorities",
+      "sha256": "d781ac4da24d5777675889d644b88fd3e60d695b5648bf8e4416090105412221"
+    },
+    "study/7s/diagram/e861441ea4f524501220@e861441ea4f524501220d8c76bdf52924c3628377b66698fd974aea45e8b66d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 114",
+      "firstSix": "Document care preferences in an advance",
+      "sha256": "042e4d969c75d67e20c1e87064d0448c9cb50ad6781645113b5fbc7c3b8fa66d"
+    },
+    "study/12s/sentence/dcd900253b0fccc59a27@dcd900253b0fccc59a27af865f32173b926a79d4ba455319655c8760b07ed5a8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "While teams work toward a patient-centered",
+      "sha256": "d443b5cc94aa564ec28ad57349bf1795e9a708ca54b590754de07c8d15e58dd9"
+    },
+    "study/12s/sentence/391d196c509b45757a00@391d196c509b45757a008491cc785280e9586bbb6d4423f98c8aa8e6e05a1b73": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "The AFHS initiative defines What Matters",
+      "sha256": "81a8ebf0c086106220a6b26ddd165caf64e188f4c91309f252129472980f1bb8"
+    },
+    "study/12s/sentence/cfc190eb9bc3e0835ac1@cfc190eb9bc3e0835ac1d68e7a46ae74a52954cdeec9c452c8cb12c85e062d09": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "The IHI Triple Aim is the",
+      "sha256": "9cbfcc1aea2964c43a4198dc79df48a568b9e16126b301c4953204335efa5a28"
+    },
+    "study/12s/sentence/795d856c15afb7303810@795d856c15afb73038100338502880e8b295493efbe1f8b112fa2aadaba0abd1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "Effectiveness refers to the team's purpose",
+      "sha256": "e33d7a8a4789c69f88e7e463c3a36fbc8f52bd0d36ee7c8dbb6a09ab1ae35162"
+    },
+    "study/12s/sentence/8c343656f56061688126@8c343656f5606168812657da7e0ce76d5089dc60ad1d0515d485c608c1b2717a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "Engagement is a function of the",
+      "sha256": "ecb9bbb36b5a799047f1c7ff5228e7aba3fbef48e5af23cfd8b622933706c6ba"
+    },
+    "study/12s/sentence/f712f8b76f3c3202cf7d@f712f8b76f3c3202cf7d64d781be29814e1eedc7e5c28d153c82682f3bbeefdf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "However excess focus on cohesion and",
+      "sha256": "684a76eafd158512b703e736435200fe37d24ed9634868fbd66645a014ec3586"
+    },
+    "study/12s/sentence/f354f002b264b2cfc0dc@f354f002b264b2cfc0dc174b5445ea34f698675870f2dc4d5dc399929135d396": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "The 4Ms Framework An AFHS means",
+      "sha256": "23f4dce18250af298213ff351d84db73f4bb4bf384f56933478f3bca6f0710f8"
+    },
+    "study/12s/sentence/f1d71c45429fbe4e7b68@f1d71c45429fbe4e7b68a7a44bfb0dceb2e767045c60d9975ff2fdffebb41abe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 171",
+      "firstSix": "The 4Ms set What Matters Mentation",
+      "sha256": "18296081590c94ad71b5c2069ded20cae7b69a61728ff601adbc2bf32879c83e"
+    },
+    "study/12s/sentence/d1925e7622d6e24e7e07@d1925e7622d6e24e7e07fbb9670b33c81a310d0db8b5f1189bdf31150971d1d4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "When the four elements are consistently",
+      "sha256": "fcb33b432a5b8a6031ee1a23fc92c0546b5abf742a60554d068463f9f39c9d17"
+    },
+    "study/12s/sentence/004afbbc8a8580449abf@004afbbc8a8580449abf6c670e99549284b673115fbe3764c1f786a917485dea": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "This approach guides the care of",
+      "sha256": "13753da28b1a0a1645c0f9b74cff770c3e4b82260d28d7014be2f28a8101be34"
+    },
+    "study/12s/sentence/e1034e31f0087305e036@e1034e31f0087305e036003177a006631f8196b96d49716a0e67cedc39ece7d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "Older adults with multiple chronic conditions",
+      "sha256": "ebf58721df0e59554b28b882486f70da68186b2cb81c3feb62be81fb8cabdbfa"
+    },
+    "study/12s/sentence/54e0b823198d12e877b6@54e0b823198d12e877b62a1398fcf96314f83201cf63c7bc9f32697a9ff41a42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Evidence supports using one of the",
+      "sha256": "abfdbcb75c62ea1db027b1578a5cecc548a8c60fcbe742a98403ad053df42018"
+    },
+    "study/12s/sentence/8cfb0b663d8674a3f19e@8cfb0b663d8674a3f19e06a6f4e9c2d81bb02cfbab5771a6833516cc5248774b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Most chronic conditions play a role",
+      "sha256": "a0505f56379fc163b473d4cc5ecb3d446a21a5a47e079aa4b06cc532d8df423b"
+    },
+    "study/12s/sentence/397207c6c062eb36334a@397207c6c062eb36334a999b10538d1518dbd9fe093f3a194156f76b1a961394": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "If nurses physicians and other health",
+      "sha256": "56115186c4195bc978c407142841275f907676f208a6c2818342e34263166b80"
+    },
+    "study/12s/sentence/dfc631eeec75ba47e5d5@dfc631eeec75ba47e5d561655ef17ff305d94a9bd6ff8070639616b7f52f7c7f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "After being explicitly asked to identify",
+      "sha256": "447d702d835ede32bcbf2d54e1dc441582baaca69e73bccb336d73225eb387c8"
+    },
+    "study/12s/sentence/4c35031e6eafc17a6dec@4c35031e6eafc17a6dec5734eb5c8881e9d162c04d3aa1dc0bad3b5b94ff86c2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "Older patients who were given the",
+      "sha256": "a31272c7adc56ae19de38e8dc6af67dbb9edb00b451bcbfd4d6764b45be3fec3"
+    },
+    "study/12s/sentence/ed0cc8d5f2b92d64a67d@ed0cc8d5f2b92d64a67dd52bb7eee40ba8d780c070ed6aad2b682b004c8ab7bc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "Older patients who were given the",
+      "sha256": "a31272c7adc56ae19de38e8dc6af67dbb9edb00b451bcbfd4d6764b45be3fec3"
+    },
+    "study/12s/sentence/a51dde09d59160ce0bd7@a51dde09d59160ce0bd7b301fe91b5f409d7dff45465f2cb65a5c5d82d1cf957": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "After being explicitly asked to identify",
+      "sha256": "447d702d835ede32bcbf2d54e1dc441582baaca69e73bccb336d73225eb387c8"
+    },
+    "study/12s/sentence/1cf8b0774c91e7dc02ea@1cf8b0774c91e7dc02ea478a4a8cca3d10e277b8e9691cc28bc84ca09eb8a4f3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "In a randomized controlled trial RCT",
+      "sha256": "4c02b09f6fb4c01af96e2f82e70fbda21980cdfe5f39079ddaec51bd58038b61"
+    },
+    "study/12s/sentence/1cb3221d652c749d89de@1cb3221d652c749d89dea49d361495fa0602f7bfb9891057baf966e99e9dfe3d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "In a randomized controlled trial RCT",
+      "sha256": "4c02b09f6fb4c01af96e2f82e70fbda21980cdfe5f39079ddaec51bd58038b61"
+    },
+    "study/12s/sentence/b6af3843abbceb1a7980@b6af3843abbceb1a7980da081b21230edcaa60b1eeeb4ae998d1a7f2fad2ba05": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "Consider an approach to decision making",
+      "sha256": "9647f54804a9c66f0d3ca6c37ebb090333b45f4996fc66a0d18afd2a466159c2"
+    },
+    "study/12s/sentence/1b9ea4d02939e4f08e37~2@1b9ea4d02939e4f08e37db43d5fe6c80b47075432ad4b1c32b108b7a70af3ce3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Knowing that approximately 20 of older",
+      "sha256": "5b6d95f55adf0f61a382b1d88df562d359e3766e8779105b3fdbf5364d9e3eed"
+    },
+    "study/12s/sentence/1b9ea4d02939e4f08e37@1b9ea4d02939e4f08e37db43d5fe6c80b47075432ad4b1c32b108b7a70af3ce3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Knowing that approximately 20 of older",
+      "sha256": "5b6d95f55adf0f61a382b1d88df562d359e3766e8779105b3fdbf5364d9e3eed"
+    },
+    "study/12s/sentence/bec4c1b806834ee22197@bec4c1b806834ee22197481c1c8ddd9703b7dd92edbc59aca8f33d1c0319d813": {
+      "source": "Hazzard 8e",
+      "locator": "p. 172",
+      "firstSix": "What Matters What Matters is what",
+      "sha256": "400d9ba4e9ba6ca7a607646e0b66cc711291a40213d6d8282e4ac56378d5e064"
+    },
+    "study/12s/sentence/d6f2ea5fd89576c1b1a1@d6f2ea5fd89576c1b1a1dcfa52445a1698e89bcd886a6cae690ec093593df26d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "In research assessing polypharmacy's impact on",
+      "sha256": "0ee8371e77e53d875e5c79c7e5030bc16af7c2129ed9903e44f541b2171251bd"
+    },
+    "study/12s/sentence/0fc4b41460156ce6eaa8@0fc4b41460156ce6eaa85cddd54e98cee9ffad5bd809c112e7e6d7eb25ce7cd7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "Deprescribing may be even more important",
+      "sha256": "5065d7b19976c121e361341c3f6f34bd311520bf1eb8ff902a58c769d450c431"
+    },
+    "study/12s/sentence/11d438829b4303624f7e@11d438829b4303624f7e465d80f62695b1f64098585172358454840ac92dc72a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "When used the criteria significantly improved",
+      "sha256": "571e0acb00ab02a20b08c8f035809b0af3464ab9db4174e644e5826800fbffb0"
+    },
+    "study/12s/sentence/8f21f56a7b228729aebb@8f21f56a7b228729aebb89c04618acfe4c5de7a951fe2c240eeb65a952d8916f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 178",
+      "firstSix": "Monteiro L Maricoto T Solha I",
+      "sha256": "a5d45c819ae6f3d3e85ff47484b2f4fb58a1ed2ee23ea45ac80ddf60a8ecae4c"
+    },
+    "study/12s/sentence/5a47d1456df3ae319dc5@5a47d1456df3ae319dc5284f9f4a301c7946c5d1b1e97a4b3cad376c33d61807": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "The Screening Tool of Older Person's",
+      "sha256": "d32b7e25e2d6e64d3d024b2b67602e76496dc91b62ef6a295e50ee9541fa8480"
+    },
+    "study/12s/sentence/50dc56c5ec1ea529fd22@50dc56c5ec1ea529fd22c6457925e1d5b3e4e5466c02639fcacf6b5a0d504569": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "It should be noted that primary",
+      "sha256": "1c363181bfda7d4a2a8c873741a0b133c14bd1f6e49c534aa3f5d21273e1e66b"
+    },
+    "study/12s/sentence/b2e5a4182f5ed1c5c42f@b2e5a4182f5ed1c5c42f8930581d9ef3b42f9f950137a74119156bf7a281946c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "It should be noted that primary",
+      "sha256": "1c363181bfda7d4a2a8c873741a0b133c14bd1f6e49c534aa3f5d21273e1e66b"
+    },
+    "study/12s/sentence/391a5ca92927a0b170cd@391a5ca92927a0b170cd157a15a8f87413f36595cdfb1639d633666266c6c1d2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Those in the intervention arm experienced",
+      "sha256": "b608d1ac1c783762eb18b81b6aedb2a5a969c4b239dde2c4a709dc63dcb88a5d"
+    },
+    "study/12s/sentence/0e43168e3d57b5e54d6d@0e43168e3d57b5e54d6d98d1d7e05fcafa30f6a632243553c21a1424ab00ed15": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Dementia delirium and depression are covered",
+      "sha256": "046e121a57fad8274b0e9f33a691d9022f6e5d6479d2793e5f0fe389f85c2093"
+    },
+    "study/12s/sentence/edf9c9cec738b5d3d3bc@edf9c9cec738b5d3d3bcf3ba484961932d73b4bfab0a079c42a8c7e8f1a57008": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "In the fifth edition of the",
+      "sha256": "1a7ba7773132b1b863056d7a9326c05580bdde62d9855577717816651f1f986c"
+    },
+    "study/12s/sentence/e2b94e18cd04bb7242a9@e2b94e18cd04bb7242a92f38b535681dd909f1f020333aeec55ce43253fd87d7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "In the fifth edition of the",
+      "sha256": "1a7ba7773132b1b863056d7a9326c05580bdde62d9855577717816651f1f986c"
+    },
+    "study/12s/sentence/b5b78a2ffb8a17ed784a@b5b78a2ffb8a17ed784a58e0b30572d4d9adddd4100960fc45183ac3c2565a42": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "It is a neurodegenerative syndrome characterized",
+      "sha256": "7f2b28684018cd08edadeae30989937a4ce12e075430bd611373858f3688d097"
+    },
+    "study/12s/sentence/6d6a24ebb63ef7f3daa7@6d6a24ebb63ef7f3daa7727100e83ad7b657b8b6ac9fe621221bf3070cf1f133": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Dementia is more prevalent with advanced",
+      "sha256": "660ec432eb42c3462980aa9f1688cf1556e2c65b93c5d45ad96b3aa5c702076e"
+    },
+    "study/12s/sentence/f8c427ba17104c4823d9@f8c427ba17104c4823d9455788a459d486a6f03e23400b4cb7e5fa6ba0a3ec02": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Dementia is more prevalent with advanced",
+      "sha256": "660ec432eb42c3462980aa9f1688cf1556e2c65b93c5d45ad96b3aa5c702076e"
+    },
+    "study/12s/sentence/a08c6c826e0bdfd5fda7@a08c6c826e0bdfd5fda7fe9610fa539a31cf0cda08c5a664d7de26ccd98e81e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Table 12-2 highlights the philosophy of",
+      "sha256": "8219ac05c79b290683b208ade3430bb178f9498f59049e1dfc82aa87b898190e"
+    },
+    "study/12s/sentence/a27b2468d56032e092fa@a27b2468d56032e092fab4b2d204be3c29f989e3e87c220a540ca796e9900b91": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Know the person living with dementia",
+      "sha256": "ce8c2d2a58b8d68b5fd2d80052802ac0f77e89e3e9cf0a53980cf90fce64d35f"
+    },
+    "study/12s/sentence/5e265c34f4eb68ccb9c6@5e265c34f4eb68ccb9c6ee8fcbaa20bb4f30fe7427bb6303121d6ba0c8ead53f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Recognize and accept the person's reality",
+      "sha256": "42e07c78b5670fb33cde55d3d056a0d1fa9bae04a0ac0bd058ace00a20a4b7e8"
+    },
+    "study/12s/sentence/0169d256f54de802be3b@0169d256f54de802be3bc8e51aa5855e05c81cc4e27d36ba7b55de895a34361e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Engagement should be meaningful to and",
+      "sha256": "01957b5ae556f7cc9855ef824ac9702e0723837c04e2a7076cef6b18120d2d65"
+    },
+    "study/12s/sentence/9061b6edeb0366f8651a@9061b6edeb0366f8651a3c9edb7e722f99f8551b52e8693fa7288686c4f9a4f4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Build and nurture authentic caring relationships",
+      "sha256": "0b70b7d92f51ea1b33b1c02fcd2fe04d41cc66a4c0a65a78fdca2b5000b42d1a"
+    },
+    "study/12s/sentence/19fdbeefbba4528f68c1@19fdbeefbba4528f68c1038a959170d5503bf7bfb36d5031675bdc30374bd1cc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Create and maintain a supportive community",
+      "sha256": "947481811997ae1583288304bad3f461a79cffff80ccca644cdd46de337466af"
+    },
+    "study/12s/sentence/29105617c943907f66ce@29105617c943907f66cef55cdd096d4644e7f67679be73fb34ee5c158f65a7fe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Evaluate care practices regularly and make",
+      "sha256": "8a16854b5ed12caff24c69473feaa26f80670f0655c88ec097ad2bed568e29b4"
+    },
+    "study/12s/sentence/c0f7eb374617f27f14e3@c0f7eb374617f27f14e35bc0eee7d8172a55f8763a1e5958ad85c09c99ed0ee6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "Mentation Assessment and care planning for",
+      "sha256": "4efb696d21592db6e9d4671ebadc785a1e8138de7dc14070dd1e95d73063b399"
+    },
+    "study/12s/sentence/6abec459153d6834e340@6abec459153d6834e340c106f82b281568f774847a02eb00109004154f0dfb83": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "The Tailored Family-Involved Hospital Elder Life",
+      "sha256": "9b37b3840e33378dc8febccec45b69ecb7f47df5034fa81dc7cd6595232efb34"
+    },
+    "study/12s/sentence/9f4a3ae0a7a99cff59d8@9f4a3ae0a7a99cff59d8ccb33216461f8cfd4ec29bb6a89be3d43cc25deb9ca4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 173",
+      "firstSix": "Mentation Prevent identify treat and manage",
+      "sha256": "d8ff63d5594e0f42fffae546b0e31eddad2bdf4ef921bbabf70f932d76610b8f"
+    },
+    "study/12s/sentence/0d00ee451467b0a02e99@0d00ee451467b0a02e99686b5da59788812ac1fefaccb0ae73c2024a096d55b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Screening for depression is recommended annually",
+      "sha256": "16ffb22bd2838f50bd2c1cba9b4c18f53b4fbe49d93c3d8ccc0b098f06943206"
+    },
+    "study/12s/sentence/f7885c6c2a0d6b31022d@f7885c6c2a0d6b31022d50325e1c193462dc14b206a0d6bb4a9c0fccaf655bd2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "In a 4Ms assessment of Mentation",
+      "sha256": "183a983a68ccf9fea898e24bfa5b6a2b77110e8c7457d27c8d70356f07d62fde"
+    },
+    "study/12s/sentence/c347c3dec723d0f12204@c347c3dec723d0f12204d018b89141907356febbf84ed154710defe34ffa3c5d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "In hospitalized patients an episode of",
+      "sha256": "8bc93e98122a90d8341f0cc19ea233032662cad9e33de151f7304ab15c2d6ba7"
+    },
+    "study/12s/sentence/7bf8b2cb0b7cfa91e447@7bf8b2cb0b7cfa91e447d73dbfc66e3ed5575e8c03ac2239da10aaaec4535593": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "For example diabetes mellitus increases the",
+      "sha256": "4e45e8b36602b34d9d81c0b3f09701f3b63c9db84c3f198bef8195eedd35e16a"
+    },
+    "study/12s/sentence/a631ca554d1f4f64d7c1@a631ca554d1f4f64d7c19c9a9305af0b0d4874d3f8d7142f48ba4fe8e00872d6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "For instance use of benzodiazepines which",
+      "sha256": "b37bbb77c72fae1011ef9ebcd854a6951385678b48717cd76ce6c193889ed077"
+    },
+    "study/12s/sentence/a062411f25081ea0a46c@a062411f25081ea0a46c1226193c42482eb6ceb7cd949cf7eb87b38e719f7047": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Preventative measures for maintaining mobility include",
+      "sha256": "d86a1551284d6e675df8b73709498f9f24e3582b6125b4b9215a63d167e2e7ca"
+    },
+    "study/12s/sentence/19c4555b17017b60dc5d@19c4555b17017b60dc5df49e8bb15dd7047d1850616b5c6cc02df11e8fb0e357": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "AFHS approaches strive to create person-centered",
+      "sha256": "1374e5a33b9bd582fe3e330e6cca8a89371976f20627e5cbe0a6b702165be53a"
+    },
+    "study/12s/sentence/755dbcfe3e3a3f04ca8e@755dbcfe3e3a3f04ca8ed9df31bd0053e845d52cf149aec381b8eb478d00c71b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "As seen in Table 12-3 delirium",
+      "sha256": "473c3472365b19adabb64cd58749e689a9b52c72c7fe0846725efa424ce29ad5"
+    },
+    "study/12s/sentence/a643686df89087926014@a643686df890879260146fae6ded975a9ba6b1433ac1d563e605e5bedc4a2a85": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "This included the implementation of delirium",
+      "sha256": "5839d74bdf090ec1c6636b4c64fd02d75c904ed2ee575d4f00d7ecb7370af432"
+    },
+    "study/12s/sentence/78f2cd85e063e7f5d5d9@78f2cd85e063e7f5d5d91cddd8b1d2bd3be703b704e0fe836205b39c936dc191": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "The ADAPT Actions to enhance Delirium",
+      "sha256": "d401506895836ba75fab6dbc7d08c88d9d0b31624c8c1cb9c8e36492b99287fd"
+    },
+    "study/12s/sentence/fb1ab5f7341b2b85c877@fb1ab5f7341b2b85c8775af1937d78d253057c8b3b74ddc198073f80f57be848": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "Adjunct support was provided through various",
+      "sha256": "5b34b877bbb3464bc9de92b1653fd9e6c45cb515883a3e1fc4cf05ca04324f87"
+    },
+    "study/12s/sentence/9d2d1b9705a6a6b9cd8c@9d2d1b9705a6a6b9cd8c98986582f0c5e8f774a43a84db3fa77efab6c58635d9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "The implementation of the ADAPT program",
+      "sha256": "30eefbf4aa85eb0b2970bada93ee13bc2a465609d2103631916422553f16f0d5"
+    },
+    "study/12s/sentence/fd2a6e06d470483a6b2d@fd2a6e06d470483a6b2da3f1e503931112884498748a247859dc6b520fb6e874": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "As seen in Table 12-3 delirium",
+      "sha256": "473c3472365b19adabb64cd58749e689a9b52c72c7fe0846725efa424ce29ad5"
+    },
+    "study/12s/sentence/c45c00a6b53cead2cc88@c45c00a6b53cead2cc88e02c92b3b023a27a508498185e9749c04a51847e8d8a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "Seventy percent of those without delirium",
+      "sha256": "270c4afe714c76ddc5415cda58ca1ec214b3f508c51b9214387cad533a178525"
+    },
+    "study/12s/sentence/f119cfebaf36c188e430@f119cfebaf36c188e430090ef1e006b853dfa19fc81b1dc8ebdc57b0ff84ba10": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "And while mortality was less than",
+      "sha256": "f38fbb548740610686989ddd3ebb1d881332b3f3fc9e147a938887e5ce0a35a3"
+    },
+    "study/12s/sentence/0499c9a2cd52d545e4c5@0499c9a2cd52d545e4c582a1dfb7f16b59ce453ae1e0ea3a4393562430aa245b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "And while mortality was less than",
+      "sha256": "f38fbb548740610686989ddd3ebb1d881332b3f3fc9e147a938887e5ce0a35a3"
+    },
+    "study/12s/sentence/637689bb7314d3197d39@637689bb7314d3197d390169b63946fed3de71f154598ba3dcb3cdb3d6540f6a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "Joseph Health in Oregon one of",
+      "sha256": "142d9c460897f7cb0c2f66a2d19f78157ede79352ae3548502ba46276d03838a"
+    },
+    "study/12s/sentence/b449871b3abb14643d30@b449871b3abb14643d30f56dedf3afd004d949bd12dded49c2c8155aa30706fb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "Joseph Health formed the Geriatric Mini-Fellowship",
+      "sha256": "a6bf296277af9b1aa53176eaaa9a1ce7401a6c75f1a457f0e636bca0e374cde0"
+    },
+    "study/12s/sentence/60eec3df1f0f49eb44ea@60eec3df1f0f49eb44ea781da5cd68a5e00cdb2cf4f9c4f9babcd904991f27bf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "In terms of mobility the move",
+      "sha256": "7f2492b33c8882adb45b97b88db520da7d1ce2953088b3d96a76c6ac65074376"
+    },
+    "study/12s/sentence/8e0c72ff55f65f78ff87@8e0c72ff55f65f78ff877fee55ae1097e251eb609dd65fc9e6410fd2dcee7dbe": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "Older patients were also more likely",
+      "sha256": "29d390cdbcb7a8f4adc909ab2072a53b85ddb9a35cb98ef68d683e888fb347c2"
+    },
+    "study/12s/sentence/4b968cb7d8dec8bee3c3@4b968cb7d8dec8bee3c3271f47153ee9f845fd3ded7addc24186cb8285a25e80": {
+      "source": "Hazzard 8e",
+      "locator": "p. 177",
+      "firstSix": "Finally these clinics where providers received",
+      "sha256": "55b0e463a4be77b12f9df96ba4bf7afa317294dc9e969a2b8ec66bcf1e310660"
+    },
+    "study/12s/diagram/6dc32578d89a568c61b0@6dc32578d89a568c61b09ae02b2fe143fcb100fc4a980d6716e86dad2e7a766f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "The Tailored Family-Involved Hospital Elder Life",
+      "sha256": "9b37b3840e33378dc8febccec45b69ecb7f47df5034fa81dc7cd6595232efb34"
+    },
+    "study/12s/diagram/537ac07df8e6ee1c09e5@537ac07df8e6ee1c09e5454c0ad04fae231239f899c02e783166d93fce4459d3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "In the fifth edition of the",
+      "sha256": "1a7ba7773132b1b863056d7a9326c05580bdde62d9855577717816651f1f986c"
+    },
+    "study/12s/diagram/7c7f22afed9e4863a69f@ebb4e410bc89075734b13681519f0b5331673462b428660d544593576ccd6081": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "It is especially important to note",
+      "sha256": "54822ad7c07913cecb15e9d21d00bee2751758e6079bfab4eb6744a18c78539d"
+    },
+    "study/12s/diagram/7c7f22afed9e4863a69f@b42aac33a19c69e05c99a0e86e8dec37db2ae9e9c2c0652600e70be0db56641a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "The Tailored Family-Involved Hospital Elder Life",
+      "sha256": "9b37b3840e33378dc8febccec45b69ecb7f47df5034fa81dc7cd6595232efb34"
+    },
+    "study/12s/diagram/b87e8b137d14caf799d1@e4551fbc7008ae93ea8cfce0bea9f3ec4611311ba69d6c842c9ffb487179f800": {
+      "source": "Hazzard 8e",
+      "locator": "p. 175",
+      "firstSix": "It is a neurodegenerative syndrome characterized",
+      "sha256": "7f2b28684018cd08edadeae30989937a4ce12e075430bd611373858f3688d097"
+    },
+    "study/12s/diagram/b87e8b137d14caf799d1@53d07c691327f874cb1648e408a19d48f8c5024314c45abff7eaf0256823069d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 176",
+      "firstSix": "Evidence supports using one of the",
+      "sha256": "abfdbcb75c62ea1db027b1578a5cecc548a8c60fcbe742a98403ad053df42018"
+    },
+    "study/13s/sentence/5231bd137223a65a005f@5231bd137223a65a005f7e5bba7ef6d17ff30c97693e48379c6b814c6cf70428": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "The number of older persons has",
+      "sha256": "1668ed68247ed099e08becf541b8ca8d2ac11cf486166531c267d412698871d9"
+    },
+    "study/13s/sentence/b78be5a1a87f9a46b032@b78be5a1a87f9a46b032c0e6ab42ed7eac629223f0ccb9f122efaa98a9be0503": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "In contrast with the slow process",
+      "sha256": "f091c64ba577e8df171087ba7c9d25bb6835f43b8ac11a666be4c45e7be19027"
+    },
+    "study/13s/sentence/f2b215612115c219c72f@f2b215612115c219c72fb71027ef23228cfc7d60bf59614cbd543eb4a52abe84": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "Many developing countries previously focused on",
+      "sha256": "88efca3f3c81d63a6a20ae847367bcca8de7561b556803e5b41f82a59238b5af"
+    },
+    "study/13s/sentence/ab8e3589c15e3dd6e03e@ab8e3589c15e3dd6e03e531f84b1f5de228f4f5aad66a45febbe014d071fb241": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "Also functional impairment and quality of",
+      "sha256": "2f7d6d99024ef493d658b9a1f25f1fc5c6bbb9fff1fca94b0b23cdd5bb6d38be"
+    },
+    "study/13s/sentence/10bc6914178b6a9147ba@10bc6914178b6a9147ba46cc1719160ebcff8bb2067300ea32880bd24d3cd908": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "These combinations of conditions result in",
+      "sha256": "680a1a85d9465a9aa3769b0c82b2feb348856cf762fe255ca3a5ec9f88dca735"
+    },
+    "study/13s/sentence/f105327276f4f5af6bcd@f105327276f4f5af6bcdcc8b34e309da2d6bdbd7c28399d38cf397e5b94a4f1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "The traditionally envisioned health care system",
+      "sha256": "9f219313c27e3db694ad80bd2a0285422fc6319a9a79331ba84a2e1879211cb2"
+    },
+    "study/13s/sentence/e2c05cadbf31cf966408@e2c05cadbf31cf9664088a87f72307966ca854ea8b95ac6d0d260bc726b417ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "This emergence was initially inspired by",
+      "sha256": "397d26c7bfe361b14a9ff377bf80a600b11b13de0bf20f0211c99cc38bffc02d"
+    },
+    "study/13s/sentence/825c1b52ca21c86bd3d5@825c1b52ca21c86bd3d519ef565fb438f9e89d9db6f92973ea7342640d24d05c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "Acute geriatric units supervised by geriatricians",
+      "sha256": "2df249244b8dd65ceaff50869ab6ae338a03bcec5f3d85d31b01a54fa3a9349a"
+    },
+    "study/13s/sentence/e9f38b2f5f6b4a0a320d@e9f38b2f5f6b4a0a320dd253a43c30940235df6fec16926e7442ced6bf16235f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "Acute geriatric units supervised by geriatricians",
+      "sha256": "2df249244b8dd65ceaff50869ab6ae338a03bcec5f3d85d31b01a54fa3a9349a"
+    },
+    "study/13s/sentence/566f37816db0ad216291@566f37816db0ad2162913ec466831b0a9a18ed167a3178ff9194277264aa9c6f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Geriatric Medicine may be restricted to",
+      "sha256": "ac29649538e6a20128e55a3c7e4e41610c4fe66fd24d8d902c25a641531b0f8f"
+    },
+    "study/13s/sentence/1003bb3fc9805864bbf9@1003bb3fc9805864bbf9d83d5beb2a99c22310515c9a3ae846d5f5da7da12937": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Outside of hospitals Geriatric Medicine may",
+      "sha256": "a65294547dd81efe85681a6a0e4f3155fa06e85396bcaafe0c391fef76ef38f3"
+    },
+    "study/13s/sentence/200f324d217520ea7b47@200f324d217520ea7b47b8f6b66e675fa22b567f62561a4132d679dfdeef6813": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Situations where a geriatrician is available",
+      "sha256": "0d42cfba733fbd8267b88b8d68aab642203f12b001b23e812cc737919b9b41df"
+    },
+    "study/13s/sentence/198aa30f4620dce36a93@198aa30f4620dce36a934b2b199f130282a99672b106bd8315d5b5b0f190ab0d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "These early suite adopters are exploring",
+      "sha256": "924dc464217c4c0190ba1794e1ef886698efa7f3faa07c48b06f87c9b21d037e"
+    },
+    "study/13s/sentence/560d3fbf2b0c12cff8f1@560d3fbf2b0c12cff8f1b367a6981aab5492a54ed413a6a0c55a8ac745951a8e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "New Zealand uses a national approach",
+      "sha256": "c59edc303672c93fa32e2207fa80795f5c98197652f8be54dd14eb9bdb9cef0c"
+    },
+    "study/13s/sentence/e99ef92d3354a33c7ff1@e99ef92d3354a33c7ff11f7c4271a5d0fabef24599ab8dd837feba64abf8d326": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Several nations and states adopted multiple",
+      "sha256": "61dc3ce899d2a63db063c4e9fe229f32d60af1f010ef785dbd28ec4f9fc33381"
+    },
+    "study/13s/sentence/2a19817932f97cc02596@2a19817932f97cc02596d40c4f232237b5bea296b1b5dcbe997ad9cf7ca535e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "For example many countries train physicians",
+      "sha256": "9b96ecccad03defd6ac06d324aa01c0966b8f9e303aacc24935c5829e2f010b2"
+    },
+    "study/13s/sentence/d2f14d90d7339eaf6701@d2f14d90d7339eaf6701670553fe66141c1c5a8dd8eb08b42edc5e079c9ceb76": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Most common is geriatrics specialization for",
+      "sha256": "dba2ba19a1e66f358d1e4478654cba084a9e8d6df4a0797c710e1957271c9a77"
+    },
+    "study/13s/sentence/eab4a0ddba7d6dad9be5@eab4a0ddba7d6dad9be5a17790bd0e73263cc235da687f1c99cec6858ab9a00c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "Geriatricians tend to work in larger",
+      "sha256": "ca12a539866ca06caa266c6099e6625910ea629f30ea859715e8f04219f86ffb"
+    },
+    "study/13s/sentence/0b3758716f787ec9bb3a@0b3758716f787ec9bb3a5a2ef0aca04de63ba3ba040861c159166eda73119874": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "Geriatricians practicing in hospitals usually work",
+      "sha256": "c4e7b636b0f8e91f0f8aaf9f1955c9700c0a1a0ef2eab0d05d5801010b436b7d"
+    },
+    "study/13s/sentence/73d95e45f138c21de56d@73d95e45f138c21de56db187b202602267189088542b06c85df50ea1bec26c3e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "SUPPORT FOR GERIATRICS Some geriatricians are",
+      "sha256": "72973f799f3a9ecc73208d60254811003f35b41c7b34c4b29808619bf5af381c"
+    },
+    "study/13s/sentence/d338e7d3154af742b440@d338e7d3154af742b440fc2fb665ac901894f2242fe0e6e2693e69d7dbf901e0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "In Germany geriatricians are obligatory providers",
+      "sha256": "dd85d743701d8f84e8bdd46a8d83953957bd706c012c0f87c2a2cc0d10472803"
+    },
+    "study/13s/sentence/f99a63b7123f6708a004@f99a63b7123f6708a004242fe10269b0d3ae74def596479e91694e05de28a3d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "Japan provides incentives for comprehensive geriatric",
+      "sha256": "62a23a66eab8b7a3ad3561f92acbfe77b62dea54b5c740d33168073cb16602da"
+    },
+    "study/13s/sentence/192133d78d725e36e109@192133d78d725e36e109bb23e02209bdb8f6af0205d88a4aaf141eafdb9b3088": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "SUMMARY Despite global aging geriatrics remains",
+      "sha256": "104bcdebf276cb05db8708a1af305b4e3261c888a0f259207bb19013e7f2849f"
+    },
+    "study/13s/sentence/3b45ff43b707532079ff@3b45ff43b707532079fff023b9ffebb9d52c69b6f01e178acc03d6b60735a8ff": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "SUMMARY Despite global aging geriatrics remains",
+      "sha256": "104bcdebf276cb05db8708a1af305b4e3261c888a0f259207bb19013e7f2849f"
+    },
+    "study/13s/diagram/def53d74fb380e559cd1@def53d74fb380e559cd1fbf4b786090f06cf16c38c0e437af101777ebb5ad24f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "These combinations of conditions result in",
+      "sha256": "680a1a85d9465a9aa3769b0c82b2feb348856cf762fe255ca3a5ec9f88dca735"
+    },
+    "study/13s/diagram/b740f35a05084368bdd9@b740f35a05084368bdd93ecd66e384888729428126e968d07068375470da1045": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "Also functional impairment and quality of",
+      "sha256": "2f7d6d99024ef493d658b9a1f25f1fc5c6bbb9fff1fca94b0b23cdd5bb6d38be"
+    },
+    "study/13s/diagram/59a9316dcc6cd73bba03@59a9316dcc6cd73bba03b3babc8332471f9a6b5291e629512a3349b0d6a25e86": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "These combinations of conditions result in",
+      "sha256": "680a1a85d9465a9aa3769b0c82b2feb348856cf762fe255ca3a5ec9f88dca735"
+    },
+    "study/13s/diagram/f20bc4383d93b8b4ee39@f20bc4383d93b8b4ee39fdc87f8ed002e60388584f97a5094b66138a75aede22": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "This emergence was initially inspired by",
+      "sha256": "397d26c7bfe361b14a9ff377bf80a600b11b13de0bf20f0211c99cc38bffc02d"
+    },
+    "study/13s/diagram/7a10cd10e42cb37d1a2d@7a10cd10e42cb37d1a2d7225734c07cc3cf5a4c68af974981a8c489d0c1f67dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "These systems have been adopted at",
+      "sha256": "f9dc93c7455583259b881cb94e92b299069fcf34207587bcbd04a21485dd3f2e"
+    },
+    "study/13s/diagram/dfb3aa7ccd5911a59b88@dfb3aa7ccd5911a59b88739fc0dbcb32dfe7dd401110144f55567aa624285869": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "For example many countries train physicians",
+      "sha256": "9b96ecccad03defd6ac06d324aa01c0966b8f9e303aacc24935c5829e2f010b2"
+    },
+    "study/13s/diagram/ccba16d201553987ba3a@ccba16d201553987ba3aacd024dd58916b59a98b31ac830df0377d7539d49bb2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "Geriatricians tend to work in larger",
+      "sha256": "ca12a539866ca06caa266c6099e6625910ea629f30ea859715e8f04219f86ffb"
+    },
+    "study/13s/diagram/8779a4ec86c059c41e25@8779a4ec86c059c41e25833c704c5383fbc840c3b6e49fc976dc4f3ea417247a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "Geriatricians tend to work in larger",
+      "sha256": "ca12a539866ca06caa266c6099e6625910ea629f30ea859715e8f04219f86ffb"
+    },
+    "study/13s/diagram/d8d6e7eb61a970840544@d8d6e7eb61a970840544f39b27f6504b34f42b3342c2abea610fd0bc7ea4b4e4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "Most common is geriatrics specialization for",
+      "sha256": "dba2ba19a1e66f358d1e4478654cba084a9e8d6df4a0797c710e1957271c9a77"
+    },
+    "study/13s/row/573c8846b90f223340a8@1c73752c1d9ba47dc64406e7702840a4f98c51b4c4ed9c672f92d6f356d2f40f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "The number of older persons has",
+      "sha256": "1668ed68247ed099e08becf541b8ca8d2ac11cf486166531c267d412698871d9"
+    },
+    "study/13s/row/573c8846b90f223340a8@dc07866d2a0bde0363f8f7db6d3224f18239583eaafbeb04e777d200e5b191b1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 179",
+      "firstSix": "The number of older persons has",
+      "sha256": "1668ed68247ed099e08becf541b8ca8d2ac11cf486166531c267d412698871d9"
+    },
+    "study/13s/row/ae23a842f149ed43712d@f7f431a341f93db4598d98511ba1d86b436a6d76a6a8e51c75eda9f09d56f733": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "Alternatively or in addition 80 yrs",
+      "sha256": "c8033aab3c6c531897e590ef01d31190cc943d6eb572086675dcfc423e5450fb"
+    },
+    "study/13s/row/9f829f9c2608a9a26f54@b9cb7da31c18538fe7976cce091832d83f2b95fa055b6a054af676f215d5550c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 180",
+      "firstSix": "Alternatively or in addition 80 yrs",
+      "sha256": "c8033aab3c6c531897e590ef01d31190cc943d6eb572086675dcfc423e5450fb"
+    },
+    "study/13s/row/24346151db54963b2f60@c4c49323080313eb98421a0f0322e7e5f2946198711893f2e0c2337ddd053110": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "For example many countries train physicians",
+      "sha256": "9b96ecccad03defd6ac06d324aa01c0966b8f9e303aacc24935c5829e2f010b2"
+    },
+    "study/13s/row/24346151db54963b2f60@cfa83c84da117424c2d64bc90a21a08ac45ccc8e9011870944adf7c7de40b931": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "For example many countries train physicians",
+      "sha256": "9b96ecccad03defd6ac06d324aa01c0966b8f9e303aacc24935c5829e2f010b2"
+    },
+    "study/13s/row/902280caa7184b7df78b@66a23297d6ff16edefb7f716c77eecbca436a0145c26f24a8af8fd006ac8e2a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 181",
+      "firstSix": "A proposed criterion from the Royal",
+      "sha256": "bd507edd527d58238783c21e0637c8dc6e7680cc460ab4187cb712e64972caa2"
+    },
+    "study/13s/row/9a8303e8bbc0a3ef1cd9@b2020793554f154a9a35e08c9a3721fc6d3980d057d58ab2ff7143df93a71d66": {
+      "source": "Hazzard 8e",
+      "locator": "p. 189",
+      "firstSix": "In Germany geriatricians are obligatory providers",
+      "sha256": "dd85d743701d8f84e8bdd46a8d83953957bd706c012c0f87c2a2cc0d10472803"
+    },
+    "study/13s/row/049dfeaad133f34cdf91@5b240054364e8afb78c1faa8845170e3ab6747cee74758bb928326071fb62ad2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 186",
+      "firstSix": "For example in Israel geriatricians can",
+      "sha256": "64be92d4c6e7c3210a592ee89ce1e3821cf78f5e880784a520272061644b6af6"
+    },
+    "study/5s/sentence/d1309a26024d216c6a65@d1309a26024d216c6a65e04de2ab543b19fe1c8306cf748714d8bf535140125b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 90",
+      "firstSix": "Women and dementia An outlier in",
+      "sha256": "6eaab435f85537ad6f5920489809e6ac6e4965fe5fb118f577f05518b8521729"
     }
   },
   "corrections": {
@@ -330782,6 +333386,10 @@
       "issue": "closeout2212/mcq-2d12f304278b7cb3f4bc7930",
       "change": "69c9476d473d54bff9cab9c83929c9bef7555051fab0a87082a4b75e9691b6e5"
     },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
+      "issue": "ecgcase-2512/e02",
+      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
+    },
     "question/mcq-2d1f257e976c4c4c7b6fc86c": {
       "change": "405f4931c0f6d440d46018ba05b14de33abcc595cceebcc19d374b33a40e121f",
       "issue": "blocks-2412/mcq-2d1f257e976c4c4c7b6fc86c"
@@ -331141,6 +333749,10 @@
     "question/mcq-31782ec7576d24363ccf2c35": {
       "issue": "reread-2412/mcq-31782ec7576d24363ccf2c35",
       "change": "0f02b97205acc5ef26b2bfd3b89f754c2a290bb6894063abae9178de039db178"
+    },
+    "question/mcq-317abff84486577428639876": {
+      "issue": "ecgcase-2512/e01",
+      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
     },
     "question/mcq-317dc58d5836c99bb41439fe": {
       "issue": "closeout2212/mcq-317dc58d5836c99bb41439fe",
@@ -333898,6 +336510,10 @@
       "issue": "editions-2512/mcq-4fdd5fdf5c49f8ed80df1462",
       "change": "5cd33b8439e844288a0121576c8651ce4cde70a18e48e25df47f2da6e50a680f"
     },
+    "question/mcq-4fe048330eaffd128c17c261": {
+      "issue": "ecgcase-2512/e02",
+      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
+    },
     "question/mcq-4feee85da63fad736f0ca5d5": {
       "issue": "arguable1223/mcq-4feee85da63fad736f0ca5d5",
       "change": "7959408805c6f34eb2fae82979a0cf4bf5e52ace7b7402fe0957aaa2fb4134f9"
@@ -335497,6 +338113,10 @@
     "question/mcq-60194757a18f459f8c5fc711": {
       "issue": "meaning-meaning-b13-mcq-60194757a18f459f8c5fc711",
       "change": "5d1b09f96ee9894d0e838710cae70fc7c79046ae9f889ddb8dc273e53eff071e"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c": {
+      "issue": "ecgcase-2512/e01",
+      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
     },
     "question/mcq-6026177b662e97325466bd52": {
       "issue": "parked-unchecked-16.12.2026",
@@ -339605,6 +342225,10 @@
     "question/mcq-8d9e81938b00004038e5148f": {
       "change": "23aa43bd07fe5c65bd78d73633f25d832fe13f781d8fb2ee64c0046d2557a983",
       "issue": "blocks-2412/mcq-8d9e81938b00004038e5148f"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce": {
+      "issue": "ecgcase-2512/e01",
+      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
     },
     "question/mcq-8dc6ad6e3dad26549ca6e5d3": {
       "issue": "parked-unchecked-16.12.2026",
@@ -344530,6 +347154,10 @@
       "change": "38c6d84d68bd4c0eaa476613035f4c8597f083f8b6db85aaf8a41393d697a905",
       "issue": "blocks-2412/mcq-c622f6dc6695bd6f14ccb4fc"
     },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
+      "issue": "ecgcase-2512/e02",
+      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
+    },
     "question/mcq-c63ca22222dd103d94280246": {
       "issue": "meaning2-meaning2-b02-mcq-c63ca22222dd103d94280246",
       "change": "25f0e13c2c494aef83cdcc25af476eef4bdd69701728156d8fa641c4afcad152"
@@ -346145,6 +348773,10 @@
     "question/mcq-d8f17719b6f86881747faa74": {
       "change": "cb072b41c49dafe4755c9b9dfd4ac7804874248f51908be67633c288ed71d1bc",
       "issue": "leftq-agy-2512-b03-mcq-d8f17719b6f86881747faa74"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8": {
+      "issue": "ecgcase-2512/e02",
+      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
     },
     "question/mcq-d916d6ad3dc4260447e9cfc6": {
       "change": "d73795dc6ca508704f3cb1673e39c24a65ed4bdb562e0a29e10ebed7f9b88b45",
@@ -348270,6 +350902,10 @@
       "change": "c10c79c0acbe12747781e153a131acfa750d76ea40283b47a28a51b845634afe",
       "issue": "blocks-2412/mcq-ef77c3f440fa29a46ca59282"
     },
+    "question/mcq-ef7b060d2fd9671ef12f94fa": {
+      "issue": "ecgcase-2512/e02",
+      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
+    },
     "question/mcq-ef7ef05db46ea9b5640e1705": {
       "change": "618e5180e485d0cac1b32d52613276a47b4f43d22e2b25b783bc2396919ffa9e",
       "issue": "oldest150#88"
@@ -349249,6 +351885,10 @@
     "question/mcq-fb2e6ab4bc516c4e52c1001d": {
       "issue": "parked-unchecked-16.12.2026",
       "change": "69ee940dae694686a35848bbab123427f454b3cf521b00fa5d46274f50e6a3ff"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
+      "issue": "ecgcase-2512/e01",
+      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
     },
     "question/mcq-fb34425c12df7c5402abe4fa": {
       "issue": "meaning-meaning-b16-mcq-fb34425c12df7c5402abe4fa",
@@ -355727,12 +358367,12 @@
       "change": "5d8dfdb3755a673da361804a78c1d37580288cb1e47c2c842fa3e68f448f6360"
     },
     "study/12s": {
-      "change": "62ebcbcae06f8f21693dee4cc4e6e3212c1e9f4e2daf97269fdb7d1f326a7bfe",
-      "issue": "caveats-2512/s9/12s"
+      "issue": "prose-2512/s14/12s",
+      "change": "e2879f5f143c979cb75b7e1ace188595eb65ae6d8c2fb3b9a79a326d22e7179b"
     },
     "study/13s": {
-      "change": "b1746532d34f378a36822f809c49c7c32d0df63408b93dde4c740ed37c8ea39c",
-      "issue": "caveats-2512/s8/13s"
+      "issue": "prose-2512/s14/13s",
+      "change": "bf7f36e067e60387daf91b24600ecbcf2d64b2e27a0ec1d9bb94f78f561faebf"
     },
     "study/14s": {
       "issue": "onefact-2512",
@@ -355803,8 +358443,8 @@
       "issue": "caveats-2512/s9/29s"
     },
     "study/2s": {
-      "issue": "hazzard-lastwalk-agy-2512/W03-05",
-      "change": "9b186c422234703aa25cdff608610b94b7ea99fb9703ac19704d669fe668e0f3"
+      "issue": "prose-2512/s14/2s",
+      "change": "9bd6b3af105585a3251e5483a7eec601808d7fe89c2953e6b30dc4b6b77249d3"
     },
     "study/30s": {
       "issue": "onefact-2512",
@@ -355839,8 +358479,8 @@
       "issue": "caveats-2512/s6/37s"
     },
     "study/38s": {
-      "change": "9cfc8fe7d60bb636a15e6a1d87bbfb505b5a9055b9ace2934e8057a68e21414f",
-      "issue": "caveats-2512/s4/38s"
+      "issue": "prose-2512/s14/38s",
+      "change": "ea3c449d493d66aed5a0350d59d3c14021fd7e86688ce6d2b842bbb0c31d12cb"
     },
     "study/39s": {
       "issue": "onefact-2512",
@@ -355891,8 +358531,8 @@
       "change": "7381abe7503270acb670a5558f0e7111b3f16911bcdc59d628fefd30fa6eb2f0"
     },
     "study/4s": {
-      "issue": "hazzard-lastwalk-agy-2512/W03-05",
-      "change": "230cd3549389335f8189298d7b4686a3f8cd74f3afd63a14e98aae16d876d789"
+      "issue": "prose-2512/s14/4s",
+      "change": "0b94c3eba44371aa5650ba494f56e2694d82c79950f0a0052968e2efd37cb5d9"
     },
     "study/50s": {
       "change": "89977082805abbee46d9975bb20b6e7d00eb1a60f8c27edf3f8fd4ae235d8897",
@@ -355935,8 +358575,8 @@
       "change": "4ab453c388735f40287a0b31a95e464c6b262a9d46b74ce0a225e168e1304561"
     },
     "study/5s": {
-      "issue": "hazzard-lastwalk-agy-2512/W03-05",
-      "change": "b95d6a361eed977bd1686ae9b245928646ab52f69194a817263000d0fb750538"
+      "issue": "prose-2512/s14/5s",
+      "change": "3ec02d898ce4293069cd7afde7934b1c6d7ee42f72288e81b40834f09faa4f19"
     },
     "study/60s": {
       "issue": "onefact-2512",
@@ -355979,8 +358619,8 @@
       "change": "964b9da8a2efb0edf5caf23688c85a0336c661ac2299a6c204501dacf0f2a195"
     },
     "study/6s": {
-      "issue": "hazzard-lastwalk-agy-2512/W03-05",
-      "change": "58c1c12c45164bbe74d5882d283b52ca016ee5a538a329c98478860497dac566"
+      "issue": "prose-2512/s14/6s",
+      "change": "54b5400ce74091c065b7c4ebdf94c57701f511358c3225e6da74e754afc3a582"
     },
     "study/70s": {
       "change": "38f4fe6f3c66faa113e19e49e1657662cf186fd1e896e0fe6d45b6084463bf32",
@@ -356023,8 +358663,8 @@
       "change": "01d17a0549db290ad3eb761a8e7bfe60ffa7a7e1c514dfe2a58f99d1e21b09a4"
     },
     "study/7s": {
-      "change": "6650e9c8fe5bbbb4b37838437973104a2a2c8eb061698f87c6dea7cb9f77ed99",
-      "issue": "caveats-2512/s9/7s"
+      "issue": "prose-2512/s14/7s",
+      "change": "4cd32a02dffbba4a137684d619e23967e312b7d7c46ff12426ab7886bfdc1971"
     },
     "study/80s": {
       "change": "c3975794c05638a6db263fda0ee5974fdc537f571846dbc68f9d00cfa43c7d82",
@@ -356341,42 +358981,6 @@
     "study/laws": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04-W04-12",
       "change": "55fdbe64d80932de10693acb96d25b1777fed631eed98e4786f990b5c1a342d7"
-    },
-    "question/mcq-317abff84486577428639876": {
-      "issue": "ecgcase-2512/e01",
-      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c": {
-      "issue": "ecgcase-2512/e01",
-      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce": {
-      "issue": "ecgcase-2512/e01",
-      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
-      "issue": "ecgcase-2512/e01",
-      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
-      "issue": "ecgcase-2512/e02",
-      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
-    },
-    "question/mcq-4fe048330eaffd128c17c261": {
-      "issue": "ecgcase-2512/e02",
-      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
-      "issue": "ecgcase-2512/e02",
-      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8": {
-      "issue": "ecgcase-2512/e02",
-      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa": {
-      "issue": "ecgcase-2512/e02",
-      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
     }
   }
 }

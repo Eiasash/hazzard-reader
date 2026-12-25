@@ -37,19 +37,27 @@ Women experience their first myocardial infarction roughly **8 years** later on 
 
 ## Start with the life table and its starting age
 
-The female survival advantage recurs across all 41 Human Mortality Database countries despite wide cultural and environmental differences. Sweden holds the longest demographic series, moderately reliable from 1751 and very reliable from 1860. Over that span, Swedish life expectancy dipped as low as 18 years in famine or epidemic years and has risen to 83 years today. Women outlived men in every single year both at birth and at age 50.
+The female survival advantage recurs across all 41 Human Mortality Database countries despite wide cultural and environmental differences. Sweden holds the longest demographic series, moderately reliable from 1751 and very reliable from 1860.
+
+Over that span, Swedish life expectancy dipped as low as 18 years in famine or epidemic years and has risen to 83 years today. Women outlived men in every single year both at birth and at age 50.
 
 Group-level patterns never guarantee that every woman outlives every man. They also cannot isolate the exact biological share of the gap. When interpreting mortality data, always specify the population, calendar period, and starting age. Compare older men and women using conditional survival at their current age rather than life expectancy at birth.
 
-Period life expectancy applies one calendar year's age-specific death rates to a hypothetical life course. In Israel in 2025, it was **81.4 years** for men and 85.9 years for women (Central Bureau of Statistics (CBS) release 344/2026). Life expectancy at age 50 removes infant mortality and early events like military combat. By contrast, cohort life expectancy tracks one birth year until every cohort member dies.
+Period life expectancy applies one calendar year's age-specific death rates to a hypothetical life course. In Israel in 2025, it was **81.4 years** for men and 85.9 years for women (Central Bureau of Statistics (CBS) release 344/2026).
+
+Life expectancy at age 50 removes infant mortality and early events like military combat. By contrast, cohort life expectancy tracks one birth year until every cohort member dies.
 
 ## Early-life shocks and cumulative survival
 
-Figure 5-1 shows why starting age matters when early-life mortality is high. In Sweden's 1773 famine, period life expectancy at birth was 18 years, yet the age-50 sex gap was **1 year**. By cohort tracking, 1773 life expectancy at birth was 39 years for women and 36 for men. At age 50, that 1773 cohort had 21 versus 19 remaining years.
+Figure 5-1 shows why starting age matters when early-life mortality is high. In Sweden's 1773 famine, period life expectancy at birth was 18 years, yet the age-50 sex gap was **1 year**.
+
+By cohort tracking, 1773 life expectancy at birth was 39 years for women and 36 for men. At age 50, that 1773 cohort had 21 versus 19 remaining years.
 
 Today, 5% or fewer deaths in most industrialized countries occur before age 50. However, early-life catastrophes still leave lasting marks on older cohorts. Men in the French 1895 birth cohort suffered a **16-year** survival disadvantage. That deficit came from World War I casualties at ages 19–24.
 
-Cumulative survival steadily widens the female majority in very old age. In Sweden, there are roughly 150 surviving women per 100 men at age 80 and 200 per 100 at age 90. By age 100, the ratio reaches nearly 350 women per 100 men. According to the Gerontology Research Group, about 95% of validated supercentenarians aged 110 or older are women.
+Cumulative survival steadily widens the female majority in very old age. In Sweden, there are roughly 150 surviving women per 100 men at age 80 and 200 per 100 at age 90.
+
+By age 100, the ratio reaches nearly 350 women per 100 men. According to the Gerontology Research Group, about 95% of validated supercentenarians aged 110 or older are women.
 
 ```chart
 type: bar
@@ -71,7 +79,9 @@ Across that same century, mortality doubling time from age 50 remained virtually
 
 ## Age patterns, rate ratios and early-life risk
 
-In 1900 Sweden and 1947 Japan, life expectancy neared 50 years, and post-infancy sex differences were small. In many, but not all, countries, modern male mortality exceeds female mortality from **age 20** onward, peaking in the 20s–30s from accidents, homicides, and suicides. Always separate a mortality rate from a rate ratio. A high young-age ratio causes fewer total deaths than a smaller older-age ratio.
+In 1900 Sweden and 1947 Japan, life expectancy neared 50 years, and post-infancy sex differences were small. In many, but not all, countries, modern male mortality exceeds female mortality from **age 20** onward, peaking in the 20s–30s from accidents, homicides, and suicides.
+
+Always separate a mortality rate from a rate ratio. A high young-age ratio causes fewer total deaths than a smaller older-age ratio.
 
 Where the largest absolute mortality gap falls varies across countries and cohorts. In modern Japan, male mortality roughly doubles female mortality in the 20s and 30s. Yet the widest absolute differences occur at ages **60–80**.
 
@@ -103,22 +113,28 @@ Table 5-1 also requires methodological caution. Its 1960 rates used the 1940 sta
 
 Men and women have a similar share of deaths from heart disease. Yet men's age-adjusted death rate is far higher. Later onset lowers women's age-specific risk, even though older presentation worsens post-infarct survival. A late-life infarct also leaves more cardiovascular-disease-free years than an early event.
 
-Men died at higher age-adjusted rates from nearly all top causes of death in both 1960 and 2017, only slightly so for stroke. Women resisted fatal infections like pneumonia, influenza, and tuberculosis; in Japan in 1960, men died of tuberculosis at twice women's age-adjusted rate. Men also died at higher rates from coronavirus disease 2019 (COVID-19) in 2020–2021. Similar male-biased mortality holds across the 28 European Union countries and Japan.
+Men died at higher age-adjusted rates from nearly all top causes of death in both 1960 and 2017, only slightly so for stroke. Women resisted fatal infections like pneumonia, influenza, and tuberculosis; in Japan in 1960, men died of tuberculosis at twice women's age-adjusted rate.
 
-Death certificates often misattribute the cause of death, especially in chronic diseases, and complete autopsies are now rare. Diabetes deaths, female-biased in the first half of the 20th century, shifted steadily to a clear male bias by 2017. Similar male diabetes bias now appears in the European Union and Japan. Changing diagnostic criteria for diabetes and variable death-certificate reporting likely contribute to this shift.
+Men also died at higher rates from coronavirus disease 2019 (COVID-19) in 2020–2021. Similar male-biased mortality holds across the 28 European Union countries and Japan.
+
+Death certificates often misattribute the cause of death, especially in chronic diseases, and complete autopsies are now rare. Diabetes deaths, female-biased in the first half of the 20th century, shifted steadily to a clear male bias by 2017.
+
+Similar male diabetes bias now appears in the European Union and Japan. Changing diagnostic criteria for diabetes and variable death-certificate reporting likely contribute to this shift.
 
 **Algorithm — interpreting sex differences in mortality metrics (p. 83–89)**
 
 ```flow
-Specify population, calendar period, and starting age -> use conditional survival at age 50 rather than birth to exclude infant mortality or combat (p. 83–84)
-Evaluating logarithmic age-specific mortality curves (p. 84–85, 87)?
-yes: Separate vertical height (mortality risk level) from slope (demographic aging rate; doubles about every 8 years from age 50 in both sexes) (p. 84–85, 87)
-no: Separate proportionate mortality (% of deaths) from age-adjusted death rates, and use within-year male-to-female ratios when standard populations differ (p. 88–89)
+Name the population, the calendar period and the starting age -> Use survival from age 50, not from birth, so that deaths of infants and in war do not count
+Are you reading curves of mortality by age on a logarithmic scale?
+yes: Tell the height of the curve, which is the risk, from its slope, which is the rate of aging. From age 50, mortality doubles about every 8 years in both sexes
+no: Tell the share of all deaths from the age-adjusted death rate. If the standard populations differ, compare men and women within the same year
 ```
 
 ## Does the Alzheimer disease pattern represent an exception?
 
-Dementia is a prominent exception to the broad female survival advantage. Women die of Alzheimer disease more often than men, by share of deaths and by age-adjusted rate, both because they live longer and because they appear more susceptible. In 1960 the category was called "senile psychosis" and was dramatically underdiagnosed, so Alzheimer death trends since 1960 cannot be interpreted. In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
+Dementia is a prominent exception to the broad female survival advantage. Women die of Alzheimer disease more often than men, by share of deaths and by age-adjusted rate, both because they live longer and because they appear more susceptible.
+
+In 1960 the category was called "senile psychosis" and was dramatically underdiagnosed, so Alzheimer death trends since 1960 cannot be interpreted. In the United Kingdom, Alzheimer disease and other dementias rank first among women, surpassing heart disease, and fifth among men.
 
 Across 31 European studies in Figure 5-5, female Alzheimer disease prevalence diverges sharply above men after **age 80**. As populations grow older, Alzheimer disease will therefore likely become ever more female-biased.
 
@@ -126,7 +142,9 @@ Across 31 European studies in Figure 5-5, female Alzheimer disease prevalence di
 
 Menopause triggers an abrupt drop in ovarian hormones, whereas testosterone falls gradually with male aging. A temporal link between hormone decline and later disease does not prove that maintaining youthful hormones extends life. Female hormone therapy shows mixed disease effects without enhanced longevity. Testosterone therapy offers limited benefits in normal older men.
 
-Historical studies of gonadal loss are provocative but nonrandomized and heavily confounded. Records of **81 Korean royal court eunuchs** from the 17th–18th centuries showed a 20-year average survival advantage over intact peers. An early 20th-century study compared nearly 300 castrated men with over 700 intact men. Castrated men lived more than 13 years longer, and the advantage was larger the earlier the surgery.
+Historical studies of gonadal loss are provocative but nonrandomized and heavily confounded. Records of **81 Korean royal court eunuchs** from the 17th–18th centuries showed a 20-year average survival advantage over intact peers.
+
+An early 20th-century study compared nearly 300 castrated men with over 700 intact men. Castrated men lived more than 13 years longer, and the advantage was larger the earlier the surgery.
 
 However, these men lived without modern hygiene, diets, and medical monitoring. Their modern clinical relevance therefore remains unclear.
 
@@ -149,10 +167,10 @@ Tradeoffs between immune defense and chronic inflammation offer another plausibl
 **Framework — applying the health-survival paradox clinically (p. 89–90, 92–93)**
 
 ```flow
-Assess survival, disease onset, and daily function separately rather than assuming individual health from sex alone (p. 89, 92)
-Evaluating excess female late-life morbidity and functional limitation (p. 92–93)?
-yes: Look beyond reporting style or selective male survival; assess osteoarthritis, chronic pain, autoimmune conditions, and specific mobility tasks directly (p. 92–93)
-no: Account for earlier fatal disease onset in men (first myocardial infarction about 8 years earlier) alongside higher late-life dementia burden in women (p. 89–90)
+Judge survival, the start of disease and daily function each by itself. The sex alone does not tell the health of a person
+Do you want to explain why older women have more illness and limitation?
+yes: The way of reporting and the survival of the fittest men do not explain it all. Check directly for osteoarthritis, chronic pain, autoimmune disease and trouble with movement
+no: Remember that men get fatal diseases earlier (the first myocardial infarction about 8 years earlier), and that women have more dementia late in life
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=5#p83">Hazzard p. 83–93</a>; Central Bureau of Statistics press release 344/2026</p>
@@ -176,13 +194,13 @@ no: Account for earlier fatal disease onset in men (first myocardial infarction 
 
 | Number | What it means | Asked? |
 | --- | --- | --- |
-| ~3–4 years | Likely irreducible biological floor of female survival advantage | — |
-| Age 10; age 35 | Mortality nadir at 10; log-linear Gompertz climb from 35 | — |
+| About 3 to 4 years | Likely irreducible biological floor of the female survival advantage. | — |
+| Age 10. Then age 35. | Mortality falls to age 10. From 35 it climbs log-linearly, the Gompertz pattern. | — |
 | ~8 years | Mortality doubling interval from age 50 in both sexes | — |
-| ~8 years later | Average later first myocardial infarction in women; lower post-infarct survival (probably due to older age) | — |
-| ≤5% | Industrialized-population deaths occurring before age 50 | — |
-| ~150 / 200 / ~350 | Women per 100 men surviving to ages 80, 90, 100 (Sweden example; nearly 350 at 100) | — |
-| ~95% | Validated supercentenarians (age ≥110 years) who are women | — |
+| About 8 years later | Average delay of a first myocardial infarction in women, who survive it less often, probably because they are older. | — |
+| 5% or fewer | Deaths before age 50 in most industrialized countries. | — |
+| About 150, 200 and 350 | Women per 100 men surviving to ages 80, 90 and 100 in Sweden, nearly 350 at 100. | — |
+| About 95% | Women among validated supercentenarians. These are people aged 110 or older. | — |
 | 3.5 vs ~12 years | Sweden vs Russia longevity sex gap (behavior and alcohol effect) | — |
 | ~7.5 years | Japan's sex gap, stable since the 2000s | — |
 | Age >80 | Age when Alzheimer disease prevalence diverges between sexes (European studies) | — |
