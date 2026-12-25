@@ -498,7 +498,7 @@ async function searchChapters(groups){
       for(let i=0;i<blocks.length;i++){
         const original=blocks[i];
         const kind=kinds[i],table=kind?.startsWith('table'),heading=kind==='heading'||kind==='table-title';
-        if(kind==='link')continue;
+        if(!HazzardChapterContent.searchableHit(original,kind))continue;
         const question=tests.length&&tests.some(([from,to])=>i>=from&&i<=to);
         if(question?!wants('question'):!hasText&&!(table&&wants('table')))continue;
         const tableInfo=tableByBlock.get(i);

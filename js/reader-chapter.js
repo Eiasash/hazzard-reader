@@ -171,9 +171,8 @@ readerScroll.addEventListener('click',event=>{
 function foldFrontEditorialNotes(root=reader.copy,id=reader.cid){
   if(!/^\d+$/.test(id)||root.querySelector('.read-editorial-notes'))return;
   const firstPage=root.querySelector('a.pg[data-page]');
-  const editorial=/^(?:status\b|source and method\b|checked against the book\b|fast build\b|\d{4} exam\b|terminology\.|clinical scope\.|reading guide\.|P005\b|(?:not cited|cited) in the \d{4}|excluded from the IMA\b|official questions linked to this chapter\b|(?:three|six) past[- ]exam questions\b|six past questions\b|September \d{4} Q\d+ cites\b)/i;
   const front=firstPage?[...root.querySelectorAll(':scope > .note')].filter(note=>
-    (note.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING)&&editorial.test(note.textContent.trim())):[];
+    (note.compareDocumentPosition(firstPage)&Node.DOCUMENT_POSITION_FOLLOWING)&&HazzardChapterContent.editorial.test(note.textContent.trim())):[];
   if(front.length){
     const group=document.createElement('details'),summary=document.createElement('summary');
     group.className='read-editorial-notes';group.id='chapter-notes';

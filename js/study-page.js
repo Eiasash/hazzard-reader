@@ -977,9 +977,9 @@ window.HazzardStudyPage = (() => {
       }
       const byPage=[],wider=[];
       if(studyP>0){
-        const skip='.chapter-exam-membership,.study-test,.study-current-practice,.note,[data-non-hazzard="1"]';
+        const skip='.chapter-exam-membership,.study-test,.study-current-practice';
         for(const aid of copy.querySelectorAll('.memory-aid[data-study-pages]')){
-          if(aid.matches(skip))continue;
+          if(aid.matches(skip)||aid.closest('[data-non-hazzard]'))continue;
           for(const seg of aid.dataset.studyPages.split(',')){
             const ds=[...seg.matchAll(/\d+/g)].map(x=>Number(x[0]));
             if(ds.length===1&&ds[0]===studyP||ds.length>=2&&ds[0]<=studyP&&studyP<=ds[1]){byPage.push(resolveMemoryAid(aid,studyP));break;}
@@ -991,11 +991,20 @@ window.HazzardStudyPage = (() => {
           if(m&&Number(m[1])===studyP){byPage.push(wrap(link));wider.push(wrap(link,true));}
         }
         for(const block of copy.querySelectorAll('li,p,.memory-aid')){
-          if(block.closest(skip)||block.matches('.memory-aid-source')||block.querySelector('li,p'))continue;
+          if(block.closest(skip+', [data-non-hazzard]')||block.matches('.memory-aid-source')||block.querySelector('li,p'))continue;
           if(itemMentionsPage(block,studyP))byPage.push(wrap(block));
         }
         for(const block of copy.querySelectorAll('li,p,tr,figure,pre:has(>code:is(.language-flow,.language-chart))')){
           if(block.closest(skip)||block.querySelector('li,p'))continue;
+          if(block.closest('[data-non-hazzard]')){
+            // A comparison table inside another book's notes can have its
+            // own Hazzard column. Only that column cites this edition.
+            const col=block.closest('table')?.tHead?.rows[0];
+            const index=col&&[...col.cells].findIndex(c=>/^Hazzard\b/i.test(c.textContent.trim()));
+            const cell=block.cells?.[index];
+            if(cell&&itemMentionsPage(cell,studyP,true))wider.push(block);
+            continue;
+          }
           if(itemMentionsPage(block,studyP,true))wider.push(wrap(block,true));
         }
       }
