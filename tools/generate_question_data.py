@@ -160,6 +160,74 @@ def practice_wording(q):
     return hashlib.sha256(data.encode('utf-8')).hexdigest()[:24]
 
 
+def decision_groups(questions):
+    """Match repeated decisions, not consecutive questions using the same vignette."""
+    from collections import defaultdict
+    from unicodedata import normalize
+
+    def words(text):
+        return re.findall(r'\w+', normalize('NFKC', text).casefold())
+
+    # Look up pairs by answer words. Keep printed order and numbers significant.
+    index, records, parent = defaultdict(list), {}, {}
+    def root(key):
+        while key in parent:
+            key = parent[key]
+        return key
+
+    chapters = {q['id']: q.get('chapter') for q in questions}
+    for q in questions:
+        if q.get('retired') or not isinstance(q.get('c'), int):
+            continue
+        key = q['id']
+        stem = set(words(q['q']))
+        key_text = q['o'][q['c']]
+        answer = words(re.sub(r'\([^()]+\)', '', key_text)) or words(key_text)
+        if not answer or not stem:
+            continue
+        tokens = set(answer)
+        numbers = [w for w in answer if any(c.isdigit() for c in w)]
+        candidates = {k for w in tokens for k in index[w]}
+        for k in candidates:
+            old, target, digits = records[k]
+            if numbers != digits or len(stem & old) * 5 < 2 * len(stem | old):
+                continue
+            # Exact keys or minor spelling and wording changes in a long key.
+            overlap = len(tokens & target)
+            common = len(stem & old) / len(stem | old)
+            direction = {'normal', 'decreased', 'increased', 'increase', 'decrease', 'not', 'no'}
+            if (tokens ^ target) & direction or (tokens == {'all', 'of', 'the', 'above'} and common < .75):
+                continue
+            if common < .5 and q.get('chapter') != chapters[k]:
+                continue
+            subset = overlap >= 5 and overlap == min(len(target),len(tokens))
+            if tokens == target or subset or (common >= .75 and overlap >= 4 and
+                    (overlap >= .8 * max(len(tokens),len(target)) or
+                     overlap >= .55 * min(len(tokens),len(target)) and overlap >= 9)):
+                if root(k) != root(key):
+                    parent[root(k)] = root(key)
+        records[key] = stem, tokens, numbers
+        for w in tokens:
+            index[w].append(key)
+    groups = defaultdict(list)
+    for k in records:
+        groups[root(k)].append(k)
+    return sorted(sorted(g) for g in groups.values() if len(g) > 1)
+
+
+def write_decisions(questions):
+    # Keep the map available even for a direct question link before the catalogue arrives.
+    owner = ROOT / 'js/mcq.js'
+    script = owner.read_text(encoding='utf-8')
+    table = json.dumps(decision_groups(questions), separators=(',', ':'))
+    updated, count = re.subn(r'(?m)^  const decisionGroups = .*;$',
+                            lambda m: '  const decisionGroups = ' + table + ';', script)
+    if count != 1:
+        raise ValueError('Missing generated decision groups')
+    if updated != script:
+        owner.write_text(updated, encoding='utf-8', newline='\n')
+
+
 def generate():
     # Check the source bank before sanitising paths or writing any release output.
     faults = question_standard.check(ROOT)
@@ -179,6 +247,7 @@ def generate():
         if q['kind'] == 'practice' and not q.get('retired'):
             key = practice_wording(q)
             wording[q['id']] = previous.get(key, key)
+    write_decisions(bank)
     titles = review_titles(bank)
     all_questions = [clean_question(align_review(q, titles)) for q in bank]
     # The save validator runs before fetch; derive its exact Basic sitting IDs here.

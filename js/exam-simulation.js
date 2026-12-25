@@ -30,7 +30,7 @@ window.HazzardSimulation = (() => {
     return sittingLoads.get(sitting);
   }
   function questions(s,all){const byId=new Map(all.map(q=>[q.id,q])),expected=basicIds(s.sitting);const list=s.ids.map(id=>byId.get(HazzardMCQ.currentId(id)));if(expected&&s.ids.length!==expected.length||list.some((q,i)=>!q||q.examNumber!==i+1||(expected?expected[i]!==s.ids[i]||q.kind!=='past':q.t!==s.sitting)))throw Error('This sitting is incomplete. The saved attempt has been kept.');return list;}
-  function finish(v){
+  function finish(v,list){
     const s=v.session;if(s?.status!=='submitting')return v;
     // The journal is durable before either legacy store changes. Timestamp merges
     // make replay safe after a failed write, reload, restore or another tab.
@@ -53,7 +53,11 @@ window.HazzardSimulation = (() => {
     if(Object.keys(reviewItems).length)HazzardReview.write(HazzardReview.merge(HazzardReview.read(),{...s.commit.review,items:reviewItems}));
     s.status='submitted';s.at=Math.max(Date.now(),s.at+1);v.at=s.at;
     write(v);
-    if(attempted.size)HazzardMCQ.gradesSaved(answers);
+    if(attempted.size)HazzardMCQ.gradesSaved(answers,()=>{
+      const byId=new Map(list?.map(q=>[q.id,q]));
+      return {kind:'paper',grades:(s.commit.logs||[]).filter(action=>attempted.has(HazzardMCQ.currentId(action.id)))
+        .map(({id,entry})=>[byId.get(HazzardMCQ.currentId(id)),entry[2],entry[1]])};
+    });
     return v;
   }
   async function submit(automatic=false,expectedAttempt=null){
@@ -86,7 +90,7 @@ window.HazzardSimulation = (() => {
     const result={sitting:s.sitting,at:ended,correct,total,answered:Object.keys(s.answers).length,timeMs:Math.max(0,ended-s.startedAt),automatic:automatic||now>=s.deadline,
       ids:[...s.ids],answers:{...s.answers},flags:[...s.flags]};
     s.status='submitting';s.commit={answers:answerUpdates,review:reviewUpdates,logs};s.at=Math.max(now,s.at+1);v.at=s.at;v.history[s.id]=result;
-    write(v);return finish(v);
+    write(v);return finish(v,list);
   }
   let checkTimer=0;
   function syncClock(){
@@ -407,6 +411,7 @@ window.HazzardSimulation = (() => {
           if(s.status==='submitted'&&reviewing)ensureRefs();
           const list=questions(s,all),q=list[s.position],id=s.ids[s.position],choice=s.answers[id],done=s.status==='submitted',feedback=done,isScored=scored(q,s.sitting),accepted=scoreAccepted(q,s.sitting),note=appealNote(q,s.sitting),count=Object.keys(s.answers).length;
           const flaggedSet=new Set(s.flags),flaggedCount=s.ids.filter(qid=>flaggedSet.has(qid)).length,unansweredCount=s.ids.filter(qid=>s.answers[qid]===undefined).length;
+          window.HazzardDebug?.study?.shown(host,q,s.position,s.ids.length,choice!==undefined,false,unansweredCount);
           const slots=s.ids.map((qid,i)=>{
             const answer=s.answers[qid],marked=flaggedSet.has(qid);
             const status=done&&!scored(list[i],s.sitting)?'unscored':answer===undefined?'unanswered':!done?'answered':scoreAccepted(list[i],s.sitting).includes(answer)?'correct':'wrong';
@@ -549,6 +554,8 @@ window.HazzardSimulation = (() => {
         else if(action==='leave-blank'){
           const value=read(),attempt=value.session;
           if(attempt?.status==='running'&&attempt.id===confirmAttempt&&blankSubmission(attempt)){
+            if((attempt.flags.length||Object.keys(attempt.crossed||{}).length)&&
+              !window.confirm('Leave without a result? Your flags and crossed-out choices will be lost.'))return;
             busy=true;
             value.at=Math.max(Date.now(),value.at+1,attempt.at+1);
             value.session=null;
@@ -590,6 +597,7 @@ window.HazzardSimulation = (() => {
           if(!attempt||attempt.id!==exitAttempt||attempt.status!=='running'){exitAttempt=null;render();return;}
           busy=true;
           if(action==='discard-exit'){
+            if(!window.confirm('Discard this exam attempt? Its answers, flags and remaining time will be lost.'))return;
             value.at=Math.max(Date.now(),value.at+1,attempt.at+1);
             value.session=null;
             write(value);

@@ -410,6 +410,8 @@ img{display:block;width:100%;height:auto}
 <link rel="stylesheet" href="css/reader-controls.css">
 <script defer src="js/reader-controls.js"></script>
 <script defer src="js/reading-companion.js"></script>
+<script defer src="js/reader-health.js"></script>
+<script defer src="js/reader-debug.js"></script>
 </head><body class="reader-standalone">
 <header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>

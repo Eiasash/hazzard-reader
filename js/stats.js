@@ -241,11 +241,34 @@ window.HazzardStats=(()=>{
   }
   // Today's draw: every weak topic, weakest first (weakRank: a question's place is its weakest topic's), and each
   // chapter's share of past exam questions (the yield weight).
+  // Compare recorded first grades on past papers. The current exam mix is the
+  // share of the last three complete subspecialty papers, not the bank's size.
+  function practiceShare(m){
+    const papers=new Map(),first=[{n:0,right:0},{n:0,right:0}];
+    for(const q of m.questions){
+      if(q.kind!=='past')continue;
+      const group=M().lawOrArticle(q),part=first[Number(group)];
+      const grade=M().firstAttempt(m.s.log.value?.[q.id],q,m.s.answers.value?.[q.id]);
+      if(grade&&grade[1]!=='u'){
+        part.n++;if(grade[1]==='c')part.right++;
+      }
+      if(!q.t?.endsWith('-Subspec'))continue;
+      const paper=papers.get(q.t)||{n:0,group:0};
+      paper.n++;if(group)paper.group++;
+      papers.set(q.t,paper);
+    }
+    const [other,special]=first;
+    if(Math.min(other.n,special.n)>=MIN_FIRST_TRY&&special.right*other.n<other.right*special.n)return 2/8;
+    const months='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+    const date=t=>Number(t.slice(0,4))*12+months.indexOf(t.split('-')[1]);
+    const last=[...papers].sort(([a],[b])=>date(b)-date(a)).slice(0,3);
+    return last.reduce((n,[,p])=>n+p.group/p.n,0)/(last.length||1);
+  }
   function todayDrawTopics(data){
     const m=model(data);
     const weak=rankedWeak(data,m),weakRank=new Map();
     weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
-    return {weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares:data.examShares||{}};
+    return {lawShare:practiceShare(m),weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares:data.examShares||{}};
   }
   const rankedWeak=(data,m)=>m.ready?missedTopicRows(data,m).filter(isWeak)
     .map(row=>({...row,list:row.list.filter(M().inSyllabusMix)})).filter(row=>row.list.length):[];

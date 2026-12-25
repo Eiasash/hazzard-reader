@@ -70,6 +70,7 @@ function tableRoute(url,key,value,state){
 const pageSets=new WeakMap();
 function openZoom(src,turn=false){
    const record=tableRecords.get(src),isTable=!!record;
+   if(!turn)window.HazzardDebug?.study?.media(isTable?'table':'figure',src,tableHeadings.get(src)?.caption);
    const url=new URL(location.href);
    const pages=pageSets.get(src)||[src];
    if(!turn){
@@ -291,6 +292,7 @@ function tableBookmarkButton(record,he=false,list=readJSON(BOOKMARK_KEY,[])){
       catch{flash('The table bookmark could not be changed.');return;}
     }
     if(!writeJSON(BOOKMARK_KEY,next)){flash('The table bookmark could not be changed.');return;}
+    if(adding)window.HazzardDebug?.study?.mark('bookmark',null,button);
     paintTableBookmarks();refreshSavedPlaces();
   };
   return button;
@@ -314,7 +316,7 @@ function reopenSavedTable(root,route){
 }
 // Keep measurements together without altering the text used for bookmarks,
 // marks and search. Slash-separated lists still have normal break points.
-const quantity=/(?:[<>≤≥±−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|\/(?=\p{L}{2})/giu;
+const quantity=/(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|[<>≤≥±=]=?[ \u00a0]+[−-]?\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})/giu;
 function prepareReadingGrid(table){
   const walker=document.createTreeWalker(table,NodeFilter.SHOW_TEXT);
   const parts=[];
@@ -355,10 +357,14 @@ function neighbor(wrap,side){
   return node;
 }
 const printedNumber=value=>/^table\s+(\d+[-–.]\d+[a-z]?)(?!\w)/i.exec(value)?.[1].toLowerCase().replace(/[.–]/,'-');
+// A descriptive alt may omit the number. The original crop still identifies
+// its table and each continuation carries the same number.
+const plateNumber=image=>image&&(printedNumber(image.alt)||
+  /(?:^|\/)hazzard8e_ch\d+_table-?(\d+-\d+)(?=[_.-])/i.exec(image.dataset.src||image.getAttribute('src'))?.[1]);
 const bareTitle=/^(?:table|טבלה)\s*\d+(?:[.–-]\d+[a-z]?)?(?:[\s,().–-]|continued|cont|p{1,2}\.?\s*\d+)*$/iu;
 const withoutPrintLocator=name=>name.replace(/\s*\(printed\s+[\d–-]+\)$/i,'');
 function printedTitle(image,wrap){
-  const note=wrap.querySelector('figcaption'),number=printedNumber(image.alt);
+  const note=wrap.querySelector('figcaption'),number=plateNumber(image);
   // A scan can have its real title below it, or in a bold lead followed
   // by ordinary prose. Never borrow the caption of the adjoining plate.
   if(number){
@@ -388,6 +394,10 @@ function tableTitle(table,wrap,scan,above,chapter){
   };
   if(scan){
     const source=printedTitle(table,wrap),name=withoutPrintLocator(titleOf(source))||table.alt;
+    if(!printedNumber(table.alt)&&plateNumber(table)&&!printedNumber(name)){
+      const subject=table.alt.replace(/(?:\s*\(p\.\s*\d+\)|[:,]\s*(?:part \d+,\s*)?p\d+)$/i,'');
+      return {caption:'Table '+plateNumber(table)+': '+subject};
+    }
     if(bareTitle.test(name)){
       const title=HazzardChapterContent.pictureInfo(table)?.[2];
       return {caption:typeof title==='string'?'Table '+printedNumber(table.alt)+': '+title:table.alt};
@@ -456,22 +466,41 @@ function readingTableFrame(table,wrap,bar,caption,source,record,scan,he){
 }
 // The transcription ends at the first ordinary paragraph. Keep the printed
 // notes and abbreviation key in the same table, outside the body row count.
-function printedNotes(table,wrap){
-  let notes;
-  while(wrap.nextElementSibling?.matches('p')){
-    const p=wrap.nextElementSibling,text=tableText(p);
-    const marker=p.querySelector('sup');
-    if(p.querySelector('img,svg,a.pg,button,details')||
-       !(marker&&text.startsWith(tableText(marker))||
-         /^(?:Note:|Footnotes?:|Abbreviations?:|Source:|(?:Includes )?Data from |(?:Reproduced|Modified|Adapted) (?:with permission|from) )/i.test(text)||
-         /^(?:[A-Z][A-Z\d-]+|[a-z][A-Z]{2,}), [a-z]/.test(text)))break;
+function printedNotes(table,wrap,number){
+  const scan=table.matches('img');
+  let notes=scan?table.parentElement:null;
+  function append(node){
     if(!notes){
       notes=table.createTFoot().insertRow().insertCell();
       notes.className='printed-notes';
       notes.colSpan=table.rows[0].cells.length;
     }
-    notes.append(p);
+    notes.append(node);
   }
+  if(!scan){
+    for(const note of table.parentElement.querySelectorAll(':scope > .book-table-footnote'))append(note);
+    while(wrap.nextElementSibling?.matches('p')){
+      const p=wrap.nextElementSibling,text=tableText(p),marker=p.querySelector('sup');
+      if(p.querySelector('img,svg,a.pg,button,details')||
+         !(marker&&text.startsWith(tableText(marker))||
+           /^(?:[*†‡]+|Note:|Footnotes?:|Abbreviations?:|Source:|(?:Includes )?Data from |(?:Reproduced|Modified|Adapted) (?:with permission|from) )/i.test(text)||
+           /^(?:[A-Z][A-Z\d-]+|[a-z][A-Z]{2,}), [a-z]/.test(text)||
+           /^[A-Z], [a-z][^;]+; [A-Z][A-Z\d +\-]*, [a-z]/.test(text)))break;
+      append(p);
+    }
+  }
+  // A labelled key can follow an editorial correction. Keep its own list
+  // only when the label names this plate and ends immediately at the colon.
+  let label=neighbor(wrap,'nextElementSibling');
+  if(label?.matches('p,.note,.reader-guidance')&&/^\[sic\b/i.test(tableText(label)))label=neighbor(label,'nextElementSibling');
+  if(!label?.matches('p,.note:has(>p:only-child)'))return;
+  const text=tableText(label);
+  if(!number||printedNumber(text)!==number||!/^table \d+[-–.]\d+[a-z]? footnotes?(?: \(p\. \d+\))?:/i.test(text))return;
+  label.classList.remove('caption-in-image');
+  for(const child of label.querySelectorAll('.caption-in-image'))child.classList.remove('caption-in-image');
+  const list=label.nextElementSibling;
+  append(label);
+  if(text.endsWith(':')&&list?.matches('ul,ol'))append(list);
 }
 // Tables are registered in document order before their printed pages. A
 // continuation keeps both its old bookmark hash and its numerical URL slot.
@@ -535,10 +564,8 @@ function mountReadingTable(parts,order){
   readingTableFrame(table,wrap,bar,caption,source,record,scan,he);
   const fold=table.parentElement;
   fold.append(...rest);
-  if(!scan){
-    if(pages.length&&/^\d+$/.test(reader.cid))printedNotes(table,wrap);
-    prepareReadingGrid(table);
-  }
+  if(pages.length&&/^\d+$/.test(reader.cid))printedNotes(table,wrap,plateNumber(pages[0]));
+  if(!scan)prepareReadingGrid(table);
 }
 // A paragraph describing a table stays in the text, even if it begins with the table number.
 function isTableHeading(text){
@@ -584,7 +611,7 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
      // printed item may appear once in Revision and again in Summary.
      const previous=resolved.source===above?neighbor(above,'previousElementSibling'):above;
      const preceding=previous?.matches('figure,p')&&previous.querySelector(':scope > img[alt]');
-     const number=scan?printedNumber(table.alt):printedNumber(caption)||printedNumber(preceding?.alt);
+     const number=scan?plateNumber(table):printedNumber(caption)||plateNumber(preceding);
      const key=number?(wrap.closest('[data-reading-quick-only]')?'revision:':'full:')+number:table;
      if(!groups.has(key))groups.set(key,[]);
      groups.get(key).push({table,wrap,scan,record,he,caption,source:resolved.source});
@@ -645,7 +672,7 @@ function mountTables(root,chapter,route,title,kind='table',reopen=true,groups){
   const base=notebookBaseChapter(chapter),group=readingChapterId(base)?base:'unassigned';
   const counts=new Map();let ordinal=0;
   for(const table of root.querySelectorAll(kind==='scan'?'img[alt]':'table')){
-    if(kind==='scan'&&!/^table\b/i.test(table.alt))continue;
+    if(kind==='scan'&&!/^table\b/i.test(table.alt)&&!plateNumber(table))continue;
     if(root===reader.copy&&!HazzardChapterContent.isProseNode(table))continue;
     addTableControls(table,root,group,route,title,kind,counts,++ordinal,groups);
   }
@@ -669,32 +696,41 @@ window.HazzardTables={
 // Measure the same unscaled grid in the column and in the viewer. Only
 // explicit viewer choices override automatic sizing. No duplicate cell text.
 const tableCardSizes=new WeakMap();
-function needsCards(table,width){
-  table.classList.remove('phone-records');
-  const cards=table.offsetWidth>width+1;
-  if(cards)phoneTableRows(table,true);
-  return cards;
-}
-function fitReadingTable(wrap){
-  const fold=wrap.querySelector(':scope > details.reading-table[open]');
-  const table=fold?.querySelector(':scope > table');
-  if(!table||!fold.clientWidth)return;
-  const key=[fold.clientWidth,document.documentElement.dataset.textSize,document.documentElement.dataset.font].join('/');
-  if(tableCardSizes.get(table)===key)return;
-  tableCardSizes.set(table,key);
-  fold.classList.remove('fit-cards');
-  fold.classList.toggle('fit-cards',needsCards(table,fold.clientWidth));
+const needsCards=(table,width)=>table.offsetWidth>width+1;
+function fitReadingTables(frames){
+  // Read all widths together. Changing one table before measuring the next
+  // would lay out the entire chapter once for every open table.
+  const pending=[],{textSize,font}=document.documentElement.dataset;
+  for(const wrap of frames){
+    const fold=wrap.querySelector(':scope > details.reading-table[open]');
+    const table=fold?.querySelector(':scope > table'),width=fold?.clientWidth;
+    if(!table||!width)continue;
+    const key=[width,textSize,font].join('/');
+    if(tableCardSizes.get(table)===key)continue;
+    tableCardSizes.set(table,key);
+    pending.push({fold,table,width});
+  }
+  for(const {fold,table} of pending)if(fold.classList.contains('fit-cards')){
+    fold.classList.remove('fit-cards');
+    table.classList.remove('phone-records');
+  }
+  const cards=pending.filter(({table,width})=>needsCards(table,width));
+  for(const {fold,table} of cards){
+    phoneTableRows(table,true);
+    fold.classList.add('fit-cards');
+  }
 }
 const tableWidths=new ResizeObserver(entries=>{
-  const widths=new Map();
+  const widths=new Map(),frames=new Set();
   for(const {target} of entries){
     const wrap=target.closest('.table-wrap');
     if(!target.clientWidth)continue;
-    if(wrap?.matches('.reading-table-frame')){fitReadingTable(wrap);continue;}
+    if(wrap?.matches('.reading-table-frame')){frames.add(wrap);continue;}
     if(wrap&&!widths.has(wrap)){
       widths.set(wrap,{view:wrap.clientWidth,content:wrap.scrollWidth});
     }
   }
+  if(frames.size)fitReadingTables(frames);
   for(const [wrap,{view,content}] of widths){
     wrap.classList.toggle('table-wide',view>0&&content>view+1);
     if(content>view+1)wrap.setAttribute('aria-description','Scroll sideways for more columns.');
@@ -727,6 +763,7 @@ function rememberTable(){
   HazzardScreenResume.set(tableResumeKey(url),visit);
 }
 function showTable(table){
+   window.HazzardDebug?.study?.media('table',table,tableHeadings.get(table)?.caption);
    const url=new URL(location.href),position=readingTables(reader.copy).indexOf(table);
    if(position>=0)tableRoute(url,'table',String(position),{tableVisit:null});
    tablePlace=captureViewerPlace(table);
@@ -762,6 +799,7 @@ function showTable(table){
     document.body.append(tableDialog);
   }
    const enlarged=table.cloneNode(true);
+   enlarged.classList.remove('phone-records');
   HazzardEvidence.cloneTableControls(table,enlarged);
   for(const node of enlarged.querySelectorAll('[id],[tabindex],[data-unit]')){
     node.removeAttribute('id');node.removeAttribute('data-unit');

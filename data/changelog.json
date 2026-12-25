@@ -2,11 +2,28 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v1005",
+      "version": "v1007",
       "date": "2026-12-25",
       "changes": [
         "Short tables open as you read. Tap the title to close or reopen one, or Printed page to check the original.",
         "Figures fill the phone column. Tap How to read for the explanation. Question links sit below the passage."
+      ]
+    },
+    {
+      "version": "v1004",
+      "date": "2026-12-25",
+      "changes": [
+        "Today and Next now mix past papers with practice, including more Israeli law and required articles. New questions appear during short visits too.",
+        "Back from a source returns to your explanation. Tapping a heading no longer leaves a highlight.",
+        "A damaged notebook entry can be set aside while the other records remain available."
+      ]
+    },
+    {
+      "version": "v1003",
+      "date": "2026-12-25",
+      "changes": [
+        "Diagnostics shows which chapters and topics you study, where you highlight and how long you spend on questions and explanations.",
+        "The last seven days are on screen. Save the file for more detail. Clear errors alone or clear usage too."
       ]
     },
     {

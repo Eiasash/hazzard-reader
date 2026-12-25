@@ -112,14 +112,15 @@ HazzardStorage.persistence.then(refreshStorageProtection);
 addEventListener('hazzard-storage-status',refreshStorageProtection);
 let dismissedRecovery='';
 function readerRecovery(){
-  const blocked=HazzardStorage.blockedKeys(),keys=blocked.join('|'),html=HazzardStorage.recoveryHTML(true,blocked);
+  const blocked=HazzardStorage.blockedKeys(),notice=HazzardStorage.repairNotice||'',keys=blocked.join('|')+notice;
+  const html=(notice?'<p class="meta" role="status">'+HazzardMCQ.escape(notice)+'</p>':'')+HazzardStorage.recoveryHTML(true,blocked);
   const host=$('#readerRecovery'),warning=$('#notebookBackupWarning');
   setStatusHidden(warning,!blocked.length);
   const issue=blocked.length?HazzardStorage.storeLabel(blocked[0]):'';
   setStatusText(warning.querySelector('span'),issue?issue+' needs recovery.':'');
   setStatusText(warning.querySelector('button'),issue?'Recover '+issue:'Open backup settings');
-  setStatusText($('#backupOverview'),issue?issue+' needs recovery.':HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone');
-  setStatusHidden($('#backupOverview'),!issue&&!HazzardStorage.status.error);
+  setStatusText($('#backupOverview'),issue?issue+' needs recovery.':notice||(HazzardStorage.status.error?'Check your saved notebook.':'Saved on this phone'));
+  setStatusHidden($('#backupOverview'),!issue&&!notice&&!HazzardStorage.status.error);
   if(!keys)dismissedRecovery='';
   setStatusHidden(host,!html||keys===dismissedRecovery);
   if(!host.hidden&&host.dataset.content!==html){
@@ -330,6 +331,7 @@ function offerMarkUndo(action,message,insideEditor=false){
   syncMarkingUI();if(insideEditor&&!markBar.hidden)readingTools.positionMarkBar();
   HazzardTransient.arm('#markUndoToast',clearMarkUndo);
 }
+HazzardControls.offerUndo=offerMarkUndo;
 undoToast.querySelector('button').onclick=()=>{const action=undoAction;clearMarkUndo();try{action?.();if(readingTools?.activeMark)readingTools.closeMark();}catch(error){flash(error.message);}};
 document.addEventListener('pointerdown',event=>{if(undoAction&&!undoToast.contains(event.target)&&!event.target.closest('#highlightEditor'))clearMarkUndo();},true);
 document.addEventListener('keydown',e=>{
@@ -1448,6 +1450,7 @@ function flushPendingNote(){
         mark=applyNoteDraft(saved,job);
         writeHighlights(saved,job.storageKey);
       }
+      if(!job.prior?.note&&job.note)window.HazzardDebug?.study?.note(mark,job.id);
       if(readingTools?.activeMark?.kind===job.kind&&readingTools?.activeMark.id===job.id&&readingTools.readEditableStore(job.kind,job.id).storageKey===job.storageKey)readingTools.activeMark.mark=mark;
       noteDrafts.delete(key);
       noteFailures.delete(key);
@@ -2000,7 +2003,7 @@ function syncBookmark(){
 $('#bookmark').onclick=()=>{
   const place=bookmarkContext();
   if(!place||bookmarkAtPlace(place)){syncBookmark();return;}
-  if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){showSaved();refreshSavedPlaces();}
+  if(writeJSON(BOOKMARK_KEY,[place,...readJSON(BOOKMARK_KEY,[])])){window.HazzardDebug?.study?.bookmark(place);showSaved();refreshSavedPlaces();}
   else flash('This bookmark could not be saved. Storage may be full or unavailable.');
 };
 // Refresh open saved places after another tab or a restored page changes storage.
@@ -2735,7 +2738,11 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     if(!isCurrent())return;
   }
   const revisionFocus=!opensOnHome&&!stats&&!panelName&&currentMode==='study'&&showShort&&!copy.dataset.notLoaded;
-  HazzardRevisionFocus.sync(revisionFocus);
+  // A table viewer pushes its own URL without replacing the mounted article.
+  // On Back that article already has the right folds, including a plate
+  // opened by a saved passage. Replaying just the manual choices shifts it.
+  const sameRevision=back&&!freshArticle&&priorURL===url.href&&revisionFocus&&HazzardRevisionFocus.on();
+  if(!sameRevision)HazzardRevisionFocus.sync(revisionFocus);
   if(!opensOnHome&&!stats){
      readingTools.chapterNavigation(mcq);syncLibraryHeader();syncTabs();
      // Home has no chapter tabs. Set the new header inset before measuring the saved sentence.

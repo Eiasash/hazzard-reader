@@ -254,7 +254,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1005" integrity="sha256-UOpA79bne0Xtp1bT23QWKlWF7ad3rhSC9FvkwhWeOKk= sha256-l94v6tOaVjo64DvMJwz9cuqA02utAEXI3YD/Rpb8LKg="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1007" integrity="sha256-lMTZQA0guSVppLDiVZWe15zNuxNdnrLtoTwIMTnOBUw= sha256-ooD8MKL2pG3PZplt3wbYiycUJtQTBxtYQaY9DqdE76k="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -562,10 +562,10 @@ body{padding-block-end:var(--tabs-height)}
 .chapter-switch{display:flex;border-radius:8px;background:var(--soft)}
 /* Physical right edge deliberately remains right in Hebrew. */
 [data-has-flashcard]::after{content:"▣";font:var(--type-small)/1 var(--ui);vertical-align:super;margin-inline-start:.12em}
- :is(#backupNoteWarning,#keepFlashcards){inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line) solid var(--control);border-radius:var(--radius)}
-:is(#backupNoteWarning,#keepFlashcards)::backdrop{background:var(--veil)}
-:is(#backupNoteWarning,#keepFlashcards) p{margin:0 0 var(--s3)}
-:is(#backupNoteWarning,#keepFlashcards) form{display:flex;justify-content:flex-end;gap:var(--s2);flex-wrap:wrap}
+ :is(#backupNoteWarning,#keepFlashcards,#clearDebugLog){inset:0;margin:auto;inline-size:min(26rem,calc(100% - 2rem));block-size:fit-content;max-block-size:calc(100% - 2rem);overflow:auto;padding:var(--s4);border:var(--line) solid var(--control);border-radius:var(--radius)}
+:is(#backupNoteWarning,#keepFlashcards,#clearDebugLog)::backdrop{background:var(--veil)}
+:is(#backupNoteWarning,#keepFlashcards,#clearDebugLog) p{margin:0 0 var(--s3)}
+:is(#backupNoteWarning,#keepFlashcards,#clearDebugLog) form{display:flex;justify-content:flex-end;gap:var(--s2);flex-wrap:wrap}
 #panel #confirmBackupSent{height:auto;block-size:auto;overflow-wrap:anywhere}
 #backupNotice{z-index:2147483647;position:fixed;inset:calc(var(--vv-top,0px) + var(--active-header-height,52px) + 8px) 0 auto 0;margin:0 auto;box-sizing:border-box;width:max-content;max-width:min(36rem,calc(100% - 24px));padding:10px 16px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:var(--body)/1.4 var(--ui);pointer-events:none}
 #backupDropHint{position:fixed;inset:0;margin:auto;width:fit-content;max-width:calc(100% - 32px);box-sizing:border-box;padding:16px 24px;border:2px dashed var(--accent);border-radius:var(--radius);background:var(--surface);color:var(--ink);font:600 var(--body)/1.4 var(--ui);pointer-events:none}
@@ -800,7 +800,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1005</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1007</small></section>
 
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section class="sheet-list" data-pane="contents" data-title="Sections" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>

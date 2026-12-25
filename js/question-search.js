@@ -48,6 +48,7 @@ window.HazzardQuestionSearch = (() => {
         matches=HazzardMCQ.pick('menu',{rows:matches,unansweredOnly:filters.unansweredOnly});
         const line=matches.length?matches.length+(matches.length===1?' matching question':' matching questions'):HazzardMCQ.noMatches;
         status.textContent=HazzardSearchTerms.resultLine(line,problems);
+        window.HazzardDebug?.study?.matches(input,matches.length||(problems.length?null:0));
         await HazzardPracticeDirectory.renderGroups(results,matches,{state:groups,remember,renderRow:q=>HazzardPracticeDirectory.row({...q,q:q.stem},{
           grouped:true,note:q.note,answer:q.answer,saved:q.saved,open:()=>{
             remember();input.blur();
