@@ -41,7 +41,7 @@ Nutrition alone cannot restore muscle or endurance in frail older adults with re
 
 Central adiposity means waist circumference of 89 cm or more in women and 102 cm or more in men. A waist-to-hip ratio (WHR) above 1.0 in men and 0.8 in women also marks central fat. Because BMI cannot separate fat from muscle, sarcopenic obesity (heavy but with relatively little muscle) can go unrecognized, and its disability risk is especially high.
 
-> Current practice (not the book): Standard BMI sets underweight below 18.5 and normal at 18.5–24.9 kg/m². For Europeans and Middle Eastern Arab populations, waist cutoffs are above 94 cm in men and 80 cm in women<span class="study-source-link"> (Harrison 22e, Table 414-2, p. 3188)</span>. The older NCEP ATP III<span class="study-source-link"> (2001)</span> cutoff for men was above 102 cm. For women it was above 88 cm<span class="study-source-link"> (Table 420-1, p. 3253)</span>. WHR above 1.0 in men or 0.9 in women is associated with adverse health outcomes<span class="study-source-link"> (Harrison 22e, p. 3181, 2025)</span>.
+> Current practice (not the book): Exam: abdominal obesity is a waist of 89 cm or more in women and 102 cm or more in men. Now: above 80 cm in women and above 94 cm in men of European or Middle Eastern origin. <span class="study-source-link">— Harrison 22e, p. 3188, 2025</span>
 
 **Organ-system conditions caused or worsened by excess weight**
 
@@ -65,9 +65,7 @@ After age 65, overweight or mild obesity may lower fracture risk and improve sur
 
 Use moderate energy restriction (e.g., 1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein. Add tailored endurance and resistance exercise to lose 0.45–0.9 kg/week or less, targeting a modest 10% reduction.
 
-Surgical and pharmacologic data in older adults remain limited. Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists promote weight loss. Whether they preserve lean mass, bone, and function in older subgroups remains undetermined.
-
-> Current practice (not the book): Semaglutide cut major cardiovascular events (hazard ratio 0.80) in overweight or obesity with cardiovascular disease and without diabetes. It also improved symptoms in obesity-related heart failure with preserved ejection fraction (HFpEF), though muscle-loss risk needs assessment — SELECT (Lincoff et al.) and STEP-HFpEF (Kosiborod et al.), NEJM 2023.
+Surgical and pharmacologic data in older adults remain limited. Semaglutide, a glucagon-like peptide-1 (GLP-1) receptor agonist, and dual GLP-1/glucose-dependent insulinotropic polypeptide (GIP) agonists promote weight loss. Whether they preserve lean mass, bone, and function in older subgroups remains undetermined. In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers cardiovascular death, infarction, and stroke<span class="study-source-link"> (SELECT, 2023)</span>. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=30#ch30-obesity">Hazzard Table 30-4, pp. 411, 413</a> · <a href="?chapter=30#p413">p. 413</a> · <a href="?chapter=30#p414">pp. 413–415</a></p>
 
@@ -79,11 +77,9 @@ Surgical and pharmacologic data in older adults remain limited. Semaglutide, a g
 
 Because micronutrient needs drop less than energy needs, meals must be nutrient dense. Below 30 kcal/kg (126 kJ/kg) of energy, more protein is needed to hold nitrogen balance, and a negative energy balance usually precipitates negative nitrogen balance. Risk is highest in bed-bound patients with injury, infection, inflammation, or high-dose corticosteroids.
 
-The adult protein Recommended Dietary Allowance (RDA) is 0.8 g/kg/day. Some experts advise 1.0 to 1.25 g/kg/day for older adults. Give at least 1.5 g/kg/day during acute illness or major surgery when renal and hepatic function allow.
+The adult protein Recommended Dietary Allowance (RDA) is 0.8 g/kg/day. Some experts advise 1.0 to 1.25 g/kg/day for older adults, and the European guideline sets 1.0 g/kg/day as their minimum<span class="study-source-link"> (ESPEN, 2022)</span>. Give at least 1.5 g/kg/day during acute illness or major surgery when renal and hepatic function allow.
 
 Table 30-9 estimates energy using Harris-Benedict or Schofield RMR multiplied by 1.3 (mild), 1.5 (moderate), or 1.7–1.8 (severe illness). Pairing adequate protein with resistance training helps rebuild strength.
-
-> Current practice (not the book): The European Society for Clinical Nutrition and Metabolism (ESPEN) advises at least 1.0 g/kg/day protein, individually adjusted. About 30 kcal/kg/day serves as the guiding energy target.
 
 **Energy, protein, and macronutrient targets for maintenance and illness**
 
@@ -145,11 +141,9 @@ Hazzard advises 1000–1200 mg/day of elemental calcium (UL 2000 mg/day over age
 
 Patients with calcium-oxalate stones should not sharply restrict dietary calcium because gut calcium binds oxalate. Routine high-dose vitamins or antioxidants do not prevent cancer, cardiovascular disease, cataracts, or dementia in replete adults. Supplemental beta-carotene, vitamin E, and selenium are linked to harm.
 
-The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progression of existing age-related macular degeneration (AMD). AREDS2 added no further progression or cardiovascular benefit.
+The original Age-Related Eye Disease Study (AREDS) formula modestly slowed progression of existing age-related macular degeneration (AMD). AREDS2 added no further progression or cardiovascular benefit. If the formula is used, choose the version with lutein and zeaxanthin in place of beta-carotene, which nearly doubled lung cancer risk<span class="study-source-link"> (AREDS2, 2022)</span>.
 
-> Current practice (not the book): In 10-year AREDS2 follow-up, beta-carotene nearly doubled lung-cancer odds (odds ratio 1.82). Lutein/zeaxanthin did not and beat beta-carotene for late AMD (hazard ratio 0.85); omega-3s remained ineffective.
-
-> Current practice (not the book): Unlike mixed omega-3 supplements, icosapent ethyl (purified eicosapentaenoic acid) cuts cardiovascular risk in statin-treated patients with high triglycerides — REDUCE-IT (Bhatt et al.), N Engl J Med, 2019.
+> Current practice (not the book): Exam: high-dose omega-3, including icosapent ethyl, is not yet recommended to prevent cardiovascular disease. Now: icosapent ethyl lowers cardiovascular risk in patients on a statin whose triglycerides stay high. <span class="study-source-link">— Harrison 22e, p. 2100, 2025</span>
 
 Table 30-5 (p. 418): recommended daily intake and safe upper limit of each vitamin, calcium and selenium in adults.
 
@@ -167,7 +161,7 @@ Table 30-5 (p. 418): recommended daily intake and safe upper limit of each vitam
 
 ### Weight history and dietary intake
 
-**Ask for the usual weight and when it changed.** A single low weight or low-normal BMI cannot separate lifelong leanness from recent tissue loss. Obese patients can also lose substantial lean mass without becoming underweight.
+**Ask for the usual weight and when it changed.** A single low weight or low-normal BMI cannot separate lifelong leanness from recent tissue loss, though from age 70 a BMI below 22 counts as low and below 20 as severely low<span class="study-source-link"> (GLIM, 2025)</span>. Obese patients can also lose substantial lean mass without becoming underweight.
 
 Compare prior recorded weights, confirm whether loss was intentional, and account for fluid shifts. Loss of 5% or more over 6 to 12 months warrants outpatient investigation. On screening, loss of 5% or more within 3 months signals a potentially serious problem. Loss of 10% or more over 6 months to 3 years also signals high risk.
 
@@ -208,7 +202,7 @@ Prealbumin (transthyretin, half-life 2–3 days) falls after 3 to 5 days of low 
 - **Severity (pp. 425, 427)** — Read the findings in each column together as a clinical pattern because the chapter gives no definitive severity criteria.
 - **Laboratory values** — Inflammation can lower albumin independently of intake, so interpret these results alongside the dietary history and examination (pp. 423–425).
 
-> Current practice (not the book): The Global Leadership Initiative on Malnutrition (GLIM) requires one phenotypic (weight loss, low BMI, low muscle) and one etiologic criterion (low intake, inflammation). At 70+, BMI < 22 is moderate; < 20 is severe.
+> Current practice (not the book): Exam: malnutrition needs at least 2 features of Table 30-8. Now: at least one of weight loss, low BMI, or low muscle mass, plus at least one cause: low intake or inflammation. <span class="study-source-link">— GLIM, 2025; Harrison 22e, p. 2616, 2025</span>
 
 ### Prevalence, causes, and timing of support
 
@@ -337,7 +331,7 @@ Serum phosphate, potassium, and magnesium drop, and hyperglycemia or fluid overl
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="431" data-reader-metadata="exam"></span>
 
-**Monitor electrolytes and tolerance closely.** Check serum phosphate, magnesium, and potassium when restarting nutrition in depleted patients. Follow glucose, daily weight, fluid balance, and gastrointestinal tolerance until stable.
+**Monitor electrolytes and tolerance closely.** When restarting nutrition in depleted patients, increase it gradually over the first 3 days while checking serum phosphate, magnesium, potassium, and thiamine, and replace even a mild deficiency<span class="study-source-link"> (ESPEN, 2022)</span>. Follow glucose, daily weight, fluid balance, and gastrointestinal tolerance until stable.
 
 Cardiac or renal impairment magnifies fluid-retention risk. Refeeding risk follows the depth of malnutrition, whichever feeding route is used. Refeeding lowers rather than raises calcium; hypercalcemia in bed-bound patients suggests immobilization or excess parenteral calcium.
 
@@ -347,8 +341,6 @@ Cardiac or renal impairment magnifies fluid-retention risk. Refeeding risk follo
 Prolonged poor intake or severe malnutrition precedes feeding initiation (p. 432) -> Starting enteral or parenteral nutrition drives rapid extracellular-to-intracellular shifts during nutrient utilization (p. 432)
 High potassium and phosphorus needs arise in the first few days alongside fluid-retention risk in cardiac or renal disease (p. 432) -> Check daily weights, glucose, electrolytes, and GI tolerance until stable (p. 432)
 ```
-
-> Current practice (not the book): During the first 3 days of enteral or parenteral feeding in malnourished older adults, watch phosphate, magnesium, potassium, and thiamine and supplement even mild deficiency — ESPEN geriatric nutrition guideline 2022. ASPEN defines refeeding syndrome by falls in these electrolytes within 5 days of feeding — ASPEN consensus 2020.
 
 <p class="section-sources">Sources: <a href="?chapter=30#exam-p432-mcq-9133456e88257f8d41edd4d4">Hazzard Mechanism, p. 432</a> · <a href="?chapter=30#exam-p431-mcq-9133456e88257f8d41edd4d4">Table 30-12, p. 431; monitoring, p. 432</a>; Harrison 22e p. 2626 (insulin release on refeeding)</p>
 
