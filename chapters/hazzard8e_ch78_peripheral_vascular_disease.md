@@ -116,6 +116,13 @@ Evaluation Recommendations for screening of asymptomatic patients are in constan
 
 *TABLE 78-1 ■ OUTCOMES AFTER CAROTID ARTERY STENTING IN MEDICARE BENEFICIARIES, 2005 TO 2009*
 
+| MORTALITY | 1 Y | 2 Y | 3 Y | 4 Y |
+|---|---|---|---|---|
+| Asymptomatic | 6.20% | 13.10% | 19.80% | 27.90% |
+| Symptomatic | 10.00% | 18.80% | 27.10% | 36.30% |
+
+*Data from Jalbert JJ, Nguyen LL, Gerhard-Herman MD, et al. Outcomes after carotid artery stenting in Medicare beneficiaries, 2005 to 2009. JAMA Neurol. 2015;72(3):276–286.*
+
 asymptomatic patient. In the case of the older patient, the “do no harm” imperative becomes even more pronounced, as older patients do not benefit from asymptomatic carotid intervention to the extent that younger patients may. The benefit of operative carotid treatment in the immediate postoperative period and in the long term in older and frail patients, particularly those with renal failure, is less pronounced. It is generally agreed upon that population screening examinations are not cost-effective for asymptomatic patients and only beneficial in highly selective patient populations such as patients undergoing coronary artery bypass grafting. Screening is not recommended for patients based solely on presence of an AAA, presence of a carotid bruit, or prior head and neck radiotherapy. In contrast, a patient with clear unilateral signs and symptoms of ischemia should undergo imaging of the cervical carotid circulation due to the change in risk-benefit equation that favors intervention based on symptomatic status and long-term survival. The need to ensure long-term survival in patients undergoing intervention should be emphasized with the recognition that the benefit of treatment accrues over time and patients on average should be expected to live 4 to 5 years after treatment (Table 78-1).
 
 Complete physical examination is important to assess the potential subtle signs of neurologic ischemia. Focused physical examination includes auscultation of heart and detection of potential cardioembolic source from an arrhythmia, palpation of pulses, cranial nerve, and neurologic assessment to include examination of face for unilateral weakness or facial droop, and musculoskeletal examination for overall strength and symmetry. Ophthalmic consultation for detection of Hollenhorst plaques may be indicated especially in the setting of amaurosis fugax.
@@ -187,6 +194,14 @@ Repair of infrarenal AAA is commonly approached by either endovascular or open s
 ![Table 78-2](hazzard8e_ch78_table-78-2_p1216.webp)
 
 *TABLE 78-2 ■ AAA SURVEILLANCE IMAGING RECOMMENDATIONS*
+
+| AAA SIZE IN MAXIMUM DIAMETER (cm) | SCREENING INTERVAL | RECOMMENDATION LEVEL | QUALITY OF EVIDENCE |
+|---|---|---|---|
+| 3.0–3.9 | 3 y | 2 (weak) | C (Low) |
+| 4.0–4.9 | 1 y | 2 (weak) | C (Low) |
+| 5.0–5.4 | 6 mo | 2 (weak) | C (Low) |
+
+Data from Chaikof EL, Dalman RL, Eskandari MK, et al. The Society for Vascular Surgery practice guidelines on the care of patients with an abdominal aortic aneurysm. J Vasc Surg. 2018;67(1):2–77.e2.
 
 <p data-content-block="how-to-read"><strong>How to read the surveillance intervals for abdominal aortic aneurysm</strong></p>
 

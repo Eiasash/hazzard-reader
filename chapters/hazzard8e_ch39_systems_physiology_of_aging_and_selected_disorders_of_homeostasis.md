@@ -146,6 +146,24 @@ As discussed earlier, under normal basal conditions, many older adults are able 
 
 ![Table 39-1](hazzard8e_ch39_table-39-1_p581.webp)
 
+**Table 39-1 - Impact of aging on physiological responses to specific homeostatic challenges**
+
+| HOMEOSTATIC CHALLENGE | SELECTED BIOMARKERS UNDER BASAL CONDITIONS | IMPACT OF AGING ON RESPONSE TO SPECIFIC CHALLENGE |
+|---|---|---|
+| “Fight or flight” challenge or mental stress | ↑ Norepinephrine<br>± Epinephrine<br>↑ Sympathetic neural recordings<br>± Cortisol levels | Prolonged ↑ in norepinephrine levels, sympathetic neural activity, and cortisol levels |
+| Decreased ambient temperature | ± Temperature<br>↓ Metabolic rate | ↓ Sensation of cold<br>↓ Shivering intensity<br>↓ Thermogenesis<br>↓ Vasoconstriction |
+| Elevated ambient temperature | ± Temperature | ↓ Sweating responses<br>↓ Vasodilatation<br>↓ Ability to raise cardiac output |
+| Orthostasis, meals, and hypovolemia | ± Blood pressure | Hypotension risk ↑ with frailty, polypharmacy, cardiovascular diseases and autonomic failure |
+| Hyperglycemia and hypoglycemia | ↑ Fasting glucose | ↓ Glucose-insulin dynamics<br>Response to hypoglycemia unaffected or small ↓ |
+| Fluid challenge and dehydration | ± Serum sodium<br>± Osmolarity | ↓ Plasma volume<br>↑ Impact of given amount of fluid depletion on osmolality<br>↓ Glomerular filtration rate generally<br>↓ Ability to concentrate urine and retain Na<sup>+</sup> in salt depletion<br>↓ Ability to excrete Na<sup>+</sup> in salt loading<br>↓ Ability to excrete free water<br>↓ Thirst perception<br>↑ Ability of hyperosmotic stimuli to raise AVP<br>↓ Ability of hypovolemic stimuli to raise AVP |
+| Bladder outlet obstruction | ↓ Detrusor contractility mildly | ↓ Ability to raise detrusor pressure<br>↑ Likelihood of detrusor decompensation with muscle degeneration and fibrosis |
+| Major burns and trauma | | ↓ With comorbidity favorable outcome |
+| ↓ Physical activity | | ↑ Extent and speed of deconditioning |
+| Anticholinergic medications | | ↑ Xerostomia, cognitive problems, constipation, urinary retention |
+| Antidopaminergic medications | | ↑ Rigidity, poverty of movement |
+
+AVP, arginine vasopressin.
+
 to effectively respond to specific homeostatic challenges in terms of the most relevant biomarkers or physiologic measurements. *[sic — the book's own Table 39-1, p. 581, gives this overview of biomarkers and physiologic responses to specific homeostatic challenges]* However, it must also be noted that aging may influence some of these measurements under basal conditions. Note that some of these topics are discussed in greater detail in chapters addressing specific organ systems (see Table 39-1). Finally, when evaluating the information provided in Table 39-1 and Figure 39-1, several overarching principles must be kept in mind. First, while animal studies largely support results of human research, occasional species-specific differences have been noted. Thus, all summary findings in Table 39-1 are based on human research. Second, most of the changes reported in Table 39-1 can be attributed to normal or “usual” aging, with common geriatric illnesses often enhancing such vulnerabilities. In many cases, it remains unknown whether individuals who age particularly well or successfully also exhibit some or all of these changes.
 
 ### “Fight or Flight Response”
@@ -174,6 +192,12 @@ A large number of potentially reversible factors also need to be considered (Tab
 
 ![Table 39-2](hazzard8e_ch39_table-39-2_p583.webp)
 
+**Table 39-2 - Potentially reversible factors contributing to hypothermia in older people**
+
+| |
+|---|
+| • Malnutrition<br>• Hypothyroidism<br>• Hypoglycemia<br>• Immobility/decreased physical activity with low ambient temperature (eg, lack of heating in winter or excessive air conditioning in long-term care facilities)<br>• Severe sepsis<br>• Medications<br>◦ Alcohol<br>◦ Phenothiazines<br>◦ Barbiturates<br>◦ Benzodiazepines<br>◦ Opioids<br>◦ General anesthetics<br>◦ Antidepressants<br>◦ Neuroleptics<br>• Hypothalamic neural injury<br>◦ Anoxia<br>◦ Vascular event<br>◦ Trauma<br>◦ Malignancy<br>• Socioeconomic factors<br>◦ Self-neglect<br>◦ Poor judgment<br>◦ Lack of financial resources for adequate heating |
+
 become hypothermic even without exposure to extremely cold temperatures. Thus, a high index of suspicion is essential, as is a thermometer capable of recording very low temperatures. Clinical features vary with the severity of hypothermia and are summarized in Table 39-3. Challenging the diagnosis is the nonspecific nature of these symptoms and signs, combined with the finding that some hypothermic older patients may not complain of feeling cold and may not shiver. Individuals who have survived early cardiovascular complications of severe hypothermia are at risk for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal hemorrhage, acute renal failure, and intravascular thrombosis. Common electrocardiogram (ECG) changes with hypothermia are listed in Table 39-4. Abnormal J (Osborne) waves are relatively specific to hypothermia and disappear as temperature returns to normal. *[sic — the eponym is Osborn (J or Osborn wave), Harrison 22e, p. 3770]* Finally, individuals who present with hypothermia may have underlying severe hypothyroidism (myxedema coma, see Chapter 98) as a cause of the hypothermia, so thyroid stimulating hormone (TSH) measurement is mandatory. A history of previous thyroid disease or a surgical scar in the thyroid region may provide the only clues.
 
 **Management**
@@ -181,6 +205,14 @@ become hypothermic even without exposure to extremely cold temperatures. Thus, a
 ***Emergency Care*** Severe hypothermia represents a medical emergency. If outdoors, such individuals need to be immediately moved away from severe cold, wet clothing must be removed, and warmed blankets applied. Early cardiac monitoring is essential since even minor stimuli can trigger significant dysrhythmias.
 
 ![Table 39-3](hazzard8e_ch39_table-39-3_p583.webp)
+
+**Table 39-3 - Clinical features of hypothermia**
+
+| |
+|---|
+| **Early hypothermia (core temperature of 32°C–35°C/90°F–95°F)**<br>• Fatigue<br>• Lethargy<br>• Apathy<br>• Slow gait<br>• Slurred speech<br>• Confusion<br>• Cool skin |
+| **Advanced hypothermia (core temperature 28°C–32°C/82°F–90°F)**<br>• Skin cold and cyanotic<br>• Hypopnea<br>• Altered consciousness progressing to coma<br>• Slowing of neurologic reflexes<br>• Sluggishness of pupillary responses<br>• Bradycardia<br>• Atrial and ventricular arrhythmias<br>• Hypovolemia (cold-induced water and solute diuresis)<br>• Risk of hypotension and cardiovascular collapse |
+| **Near death (core temperatures below 28°C/82°F)**<br>• Unresponsive<br>• Apneic<br>• Very cold skin<br>• Ventricular fibrillation<br>• Absent neurologic reflexes<br>• Fixed and dilated pupils |
 
 <p data-content-block="how-to-read"><strong>How to read the clinical stages of hypothermia</strong></p>
 
@@ -193,6 +225,12 @@ become hypothermic even without exposure to extremely cold temperatures. Thus, a
 Procedures such as chest compression or pacemaker placement should be avoided as long as a heartbeat is detectable and the patient is breathing spontaneously. However, cardiopulmonary resuscitation may be required. Since a cold heart is relatively unresponsive to drugs or electrical stimulation, such efforts must be pursued aggressively and need to include warmed
 
 ![Table 39-4](hazzard8e_ch39_table-39-4_p583.webp)
+
+**Table 39-4 - Electrocardiogram changes in hypothermia**
+
+| |
+|---|
+| Specific: Abnormal J (Osborne) waves following each QRS<br>Nonspecific<br>• Bradycardia<br>• Prolonged P-R interval<br>• Prolonged QRS complex<br>• Prolonged QT segment<br>• Atrial fibrillation<br>• Premature ventricular contractions<br>• Ventricular fibrillation<br>• Similarity to acute myocardial ischemia/infarction |
 
 <a id="p584"></a>**[p. 584]**
 
@@ -224,6 +262,17 @@ illness may keep some older adults from seeking assistance and from taking sensi
 
 ![Table 39-5](hazzard8e_ch39_table-39-5_p585.webp)
 
+**Table 39-5 - Clinical features of hyperthermia**
+
+| |
+|---|
+| **SYMPTOMS/EXAMINATION FINDINGS** |
+| • Core body temperature above 40°C (105°F)<sup>a</sup><br>• Hot, dry skin<sup>a</sup><br>• Feeling of warmth<br>• Lethargy/confusion<br>• Weakness<br>• Dizziness<br>• Anorexia<br>• Nausea/vomiting<br>• Headache<br>• Dyspnea |
+| **MULTIORGAN DYSFUNCTION** |
+| • Central nervous system<sup>a</sup><br>◦ Delirium<br>◦ Convulsions<br>◦ Coma<br>• Heart<br>◦ Congestive heart failure<br>◦ Arrhythmias<br>◦ Hypovolemic shock<br>• Hepatic: necrosis<br>• Pulmonary/renal<br>◦ Respiratory alkalosis<br>◦ Metabolic acidosis<br>◦ Hypokalemia |
+
+<sup>a</sup>Defining features of heat stroke.
+
 Immediate on-site management must include removal of clothing, cooling the patient’s skin with cold water or ice packs, and transfer to a cooler setting. Cool intravenous fluids should be considered, as oral hydration may lead to aspiration. Other effective cooling techniques include ice water baths, cold water gastrointestinal lavage, or the administration of cool water followed by warm air to promote evaporation. Irrespective of the technique chosen, speed is of the essence with careful continuous monitoring in order to prevent hypothermic overshoot. Careful fluid balance management and cardiovascular monitoring are also essential. However, given the high prevalence and mortality associated with heatstroke, preventive measures are extremely important. Above all, vulnerable older adults, as well as their families and neighbors, must be educated regarding both the seriousness of this problem and commonsense strategies, which can help reduce its toll.
 
 > Current practice (not the book): cool classic heatstroke by spraying cool water on the skin with fans and ice packs to neck, axillae and groin; ice-water immersion is best established for young exertional heatstroke, cold IV fluids and lavage are rarely indicated, and active cooling stops at about 38–39°C — Harrison 22e, p. 3775, 2025.
@@ -233,6 +282,16 @@ Immediate on-site management must include removal of clothing, cooling the patie
 An ability to appropriately respond to the challenge of assuming the upright posture is absolutely critical to remaining independent. Under normal conditions, significant or symptomatic orthostatic hypotension is rare among healthy older adults. However, aging does blunt the ability of older individuals to defend against more major hemodynamic challenges, especially among frail individuals, in the presence of significant comorbidity and following exposure to multiple provocative factors (Table 39-6). For example, while meal ingestion induces only negligible and asymptomatic blood pressure changes in most healthy older adults, frail older people may develop symptomatic postprandial hypotension, which may even contribute to altered mental status and syncope.
 
 ![Table 39-6](hazzard8e_ch39_table-39-6_p585.webp)
+
+**Table 39-6 - Risk factors for orthostatic hypotension**
+
+| |
+|---|
+| **Aging:** Decreased baroreceptor sensitivity and ventricular compliance |
+| **AGE-RELATED DISEASES/CONDITIONS** |
+| • Frailty<br>• Hypertension<br>• Diabetes mellitus<br>• Aortic stenosis<br>• Parkinson disease<br>• Autonomic neuropathy |
+| **CONCURRENT CHALLENGES** |
+| • Meal ingestion<br>• Drugs/polypharmacy<br>◦ Diuretic-induced sodium depletion<br>◦ Other medications for hypertension<br>◦ Antidepressants<br>◦ Antipsychotics |
 
 <a id="p586"></a>**[p. 586]**
 
@@ -281,6 +340,19 @@ Most instances of hyponatremia are mild and asymptomatic with serum sodium rangi
 **Pathophysiology** This hyperosmolar condition generally results from a loss of water through renal or extrarenal mechanisms and/or inability to sense or respond to thirst by increasing fluid intake. Older individuals with reduced thirst sensation have lost a critical mechanism to prevent the development of hypernatremia. Moreover, such
 
 ![Table 39-7](hazzard8e_ch39_table-39-7_p587.webp)
+
+**Table 39-7 - Approach to differential diagnosis of hyponatremia by evaluation of volume status**
+
+| HYPOVOLEMIC | EUVOLEMIC | HYPERVOLEMIC |
+|---|---|---|
+| GI losses; nausea, vomiting, diarrhea | Age-related excess release or lack of suppression of ADH causing idiopathic hyponatremia | Liver cirrhosis |
+| Sweating | SIADH from pulmonary diseases, malignancies such as small cell cancer of the lung, lymphomas, strokes, head trauma, subdural hematoma, medications, HIV infection | Congestive heart failure |
+| Diuretics, especially thiazides | Hypothyroidism | Nephrotic syndrome |
+| Cerebral salt wasting | Primary adrenal insufficiency | |
+| Salt-losing nephropathy | Drugs such as NSAIDs, haloperidol, SSRIs, antidepressants | |
+| | Postoperative hyponatremia due to infusion of hypotonic solutions, anesthesia | |
+
+ADH, antidiuretic hormone; GI, gastrointestinal; NSAIDs, nonsteroidal anti-inflammatory drugs; SIADH, syndrome of inappropriate ADH secretion; SSRI, selective serotonin reuptake inhibitor.
 
 > *[sic — Table 39-7 lists primary adrenal insufficiency under euvolemic hyponatremia; the book's own p. 589 describes it as volume depletion with hypotension that responds to saline. Primary adrenal insufficiency (aldosterone deficiency) causes hypovolemic hyponatremia; secondary (pituitary) adrenal insufficiency causes euvolemic hyponatremia — Harrison 22e, pp. 348, 350.]*
 

@@ -64,6 +64,16 @@ The definitions for normal blood pressure and categories of hypertension were up
 
 *TABLE 79-1 ■ BLOOD PRESSURE (BP) CATEGORIES*
 
+| | SYSTOLIC BP | | DIASTOLIC BP |
+|---|---|---|---|
+| **Normal** | < 120 mm Hg | and | < 80 mm Hg |
+| **Elevated** | 120–129 mm Hg | and | < 80 mm Hg |
+| **Hypertension** | | | |
+| Stage 1 | 130–139 mm Hg | or | 80–89 mm Hg |
+| Stage 2 | ≥ 140 mm Hg | or | ≥ 90 mm Hg |
+
+Reproduced with permission from Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Hypertension. 2018;71(6):e13–e115.
+
 <p data-content-block="how-to-read"><strong>How to read the blood pressure categories</strong></p>
 
 - **What it is for:** 2017 American College of Cardiology/American Heart Association categories of office blood pressure in adults; they make no adjustment for age, because cardiovascular risk rises continuously from 115/75 mm Hg.
@@ -84,6 +94,10 @@ Homeostatic regulation of blood pressure within its relatively narrow normal ran
 ![Table 79-2](hazzard8e_ch79_table-79-2_p1221.webp)
 
 *TABLE 79-2 ■ AGE-RELATED PHYSIOLOGIC CHANGES THAT CONTRIBUTE TO ELEVATED BLOOD PRESSURE*
+
+| |
+|---|
+| • Arterial stiffness<br>• Decreased baroreceptor sensitivity<br>• Increased sympathetic nervous system activity<br>• Decreased α- and β-adrenergic receptor responsiveness<br>• Endothelial dysfunction<br>• Decreased ability to excrete sodium load (sodium sensitivity)<br>• Low plasma renin activity<br>• Resistance to insulin’s effect on carbohydrate metabolism<br>• Central adiposity |
 
 experience little difficulty maintaining their blood pressure and cerebral perfusion. However, when this balance is placed at risk by perturbations imposed by the intravascular volume shifts that occur with upright posture or following a meal, or the stimulus of exposure to one or more vasodilating medications, the older patient is less able to adapt and significant declines in blood pressure and inadequate cerebral perfusion may ensue.
 
@@ -175,6 +189,10 @@ There are two additional general considerations to be made before a brief review
 
 *TABLE 79-3 ■ GENERAL TREATMENT RECOMMENDATIONS FOR STAGE 1 HYPERTENSION*
 
+| |
+|---|
+| • Begin with nonpharmacologic lifestyle modifications—weight loss, exercise, salt restriction for 6-mo period.<br>• Focus treatment goal on systolic blood pressure reduction to below 130 mm Hg.<br>• If target blood pressure is not met, consider low-dose thiazide-type diuretic—typically chlorthalidone—as initial drug selection.<br>• Base alternative drug selection on individual patient characteristics.<br>• Consider combination of low doses of one or more agents if goal blood pressure not met with a single drug.<br>• When initiating drug therapy, begin at half of the usual dose, increase dose slowly, and continue nonpharmacologic therapies.<br>• Aggressive therapy is not appropriate if adverse side effects (eg, postural hypotension) cannot be avoided. |
+
 that directly impact adherence also need to be taken into account. For example, thiazide diuretics are considered to be first-line agents, but persistence rates with their continued use are lower than with angiotensin receptor blockers. As with any prescribed medication, cost, simplicity of the regimen, and absence of side effects are important factors impacting rates of adherence.
 
 **Diuretics** Table 79-4 summarizes the advantages and disadvantages for each of the major drug classes from the geriatric patient perspective. There are several reasons why thiazide-type diuretics are considered to be the preferred initial antihypertensive agent for most older patients. The primary pathophysiologic explanation is that diuretic therapy has been noted to reduce SBP to a greater extent than diastolic blood pressure, and also achieves greater reductions in systolic pressure relative to other antihypertensive agents. Moreover, the majority of large-scale randomized controlled trials have utilized a thiazide-type diuretic in the treatment arm and there exist an abundance of outcome data demonstrating their therapeutic effectiveness in older hypertensive populations. Additional benefits include low cost, once-daily dosing, and a favorable side effect profile. <span id="ch79-thiazide-effects" data-reader-metadata="exam"></span>The most common adverse drug events are metabolic abnormalities, especially hypokalemia, as well as hyperuricemia and impaired glucose intolerance; and urinary frequency or incontinence. *[sic — Table 79-4, p. 1226, uses "glucose intolerance"; clinically impaired glucose tolerance]* However, these side effects are quite uncommon at lower doses. <span id="ch79-thiazide-comparison" data-reader-metadata="exam"></span>Within the thiazide diuretic class, chlorthalidone is the recommended medication. In addition to evidence of its efficacy from many randomized controlled trials, it has greater potency and a longer half-life than hydrochlorothiazide. When equipotent doses are compared, the incidence of hypokalemia is comparable. Finally, there is good synergy with most of the other commonly used medications, such that adding a second drug if needed to a thiazide-type diuretic is a reasonable approach.
@@ -192,6 +210,16 @@ Owing to the similarities observed between the physiologic effects of aldosteron
 ![Table 79-4](hazzard8e_ch79_table-79-4_p1226.webp)
 
 *TABLE 79-4 ■ ADVANTAGES AND DISADVANTAGES OF ANTIHYPERTENSIVE MEDICATION CLASSES SPECIFIC TO OLDER PATIENTS*
+
+| ANTIHYPERTENSIVE CLASS | POTENTIAL ADVANTAGES | POTENTIAL DISADVANTAGES | CLINICAL SITUATIONS TO RECOMMEND USE | CLINICAL SITUATIONS TO RECOMMEND AGAINST USE OR THAT REQUIRE MONITORING |
+|---|---|---|---|---|
+| Thiazide-type diuretics | • Documented benefit in clinical trials<br>• Produce greater reduction in systolic than diastolic blood pressure<br>• Improve bone mineral density<br>• Inexpensive | • Metabolic abnormalities (eg, hypokalemia)<br>• Urinary frequency | • Systolic hypertension | • Hyponatremia<br>• Gout |
+| ACE inhibitors and angiotensin receptor blockers | • Absence of CNS effects<br>• Preservation of renal function<br>• Decrease proteinuria | • Hyperkalemia, cough | • CHF, type 2 diabetes | • Renal insufficiency or renal artery stenosis |
+| Calcium channel antagonists | • Benefit documented in clinical trials<br>• Absence of CNS or metabolic effects | • Peripheral edema, constipation, heart block | • Systolic hypertension<br>• Coronary artery disease | • Left ventricular dysfunction |
+| β-Adrenergic receptor antagonists | • Not recommended as monotherapy | • May increase peripheral vascular resistance<br>• Metabolic abnormalities<br>• CNS effects | • Postmyocardial infarction | • COPD, peripheral vascular disease, heart block, glucose intolerance, type 2 diabetes, hyperlipidemia, depression |
+| α-Adrenergic receptor antagonists | • Improve urinary symptoms in BPH | • Increased rate of CHF hospitalizations as monotherapy relative to thiazide-type diuretics | • Prostatism | • Left ventricular dysfunction |
+
+ACE, angiotensin-converting enzyme; BPH, benign prostatic hypertrophy; CHF, congestive heart failure; CNS, central nervous system; COPD, chronic obstructive pulmonary disease.
 
 *[sic — Harrison 22e, pp. 2143–2145, Table 288-4: cough is an ACE-inhibitor effect (ARB side effects are rare); heart block and constipation are non-dihydropyridine CCB effects (verapamil, diltiazem), peripheral edema the dihydropyridine effect]*
 

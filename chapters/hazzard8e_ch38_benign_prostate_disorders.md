@@ -90,6 +90,21 @@ The evaluation of older men with LUTS closely parallels that of older persons wi
 
 ![Table 38-1](hazzard8e_ch38_table-38-1_p558.webp)
 
+**Table 38-1 - Lower urinary tract factors underlying the divergence in prevalence between BPH, BPE, BOO, and LUTS**
+
+| FACTOR | IMPACT |
+|---|---|
+| Ratio of stromal to epithelial hyperplasia (stromal proliferation predominates in 50%, glandular in 25%, and mixed in 25%) | Stromal glands tend to be smaller, more symptomatic, and have worse symptomatic outcomes to prostatectomy |
+| Location of BPH nodules | Adenomas, which occur predominantly in central transitional and periurethral zones of the prostate, predispose to prostatic urethra compression. Adenomas in the median lobes may compress the bladder base without causing BOO. |
+| Fibroelastic properties of prostate capsule | Altered compliance may increase urethral compression in the absence of mechanical BOO. |
+| α-Adrenergic innervation of prostate | Increased number of α-adrenergic receptors promotes smooth muscle contraction. |
+| Variability in detrusor muscle structure and function | Detrusor contractility can be affected by BPE/BOO-associated increased connective tissue infiltration; smooth muscle hypertrophy and disintegration; decreased autonomic neuronal number; and conversion from predominantly β-adrenergic (inhibitory) to α-adrenergic (stimulatory) responsiveness. |
+| Detrusor overactivity | Detrusor overactivity (DO) is found in about two-thirds of men with BOO. Causality is unclear as DO occurs in normal asymptomatic older men and women. DO resolves in up to two-thirds of men after TURP, yet tends to persist in older adults. |
+| Atherosclerotic disease | May cause detrusor ischemia leading to impaired contractility, and acute BOO from prostate infarction. |
+| Neurologic disease | Depending on type and location of involvement, may cause DO, impaired contractility, and/or sphincter dysfunction including neurologically mediated BOO. |
+
+BPH, benign prostatic hyperplasia; BPE, benign prostatic enlargement; BOO, bladder outlet obstruction; LUTS, lower urinary tract symptoms; TURP, transurethral resection of the prostate.
+
 <a id="p559"></a>**[p. 559]**
 
 ![Figure 38-5](hazzard8e_ch38_figure-38-5_p559.webp)
@@ -105,6 +120,37 @@ The Benign Prostatic Hyperplasia Impact Index (BII) measures the impact of BPH-a
 <a id="p560"></a>**[p. 560]**
 
 ![Table 38-2](hazzard8e_ch38_table-38-2_p560.webp)
+
+**Table 38-2 - American Urological Association Symptom Index**
+
+| | | | | | | |
+|---|---|---|---|---|---|---|
+| **1. Incomplete emptying:** Over the past month, how often have you had the sensation of not emptying your bladder completely after you finished urination? | | | | | | |
+| Not at all | Less than 1 time in 5 | Less than half of the time | About half of the time | More than half of the time | Almost always | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **2. Frequency:** Over the past month, how often have you had to urinate again less than 2 h after you finished urinating? | | | | | | |
+| Not at all | Less than 1 time in 5 | Less than half of the time | About half of the time | More than half of the time | Almost always | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **3. Intermittency:** Over the past month, how often have you found that you stopped and started again several times when you urinated? | | | | | | |
+| Not at all | Less than 1 time in 5 | Less than half of the time | About half of the time | More than half of the time | Almost always | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **4. Urgency:** Over the past month, how often have you found it difficult to postpone urination? | | | | | | |
+| Not at all | Less than 1 time in 5 | Less than half of the time | About half of the time | More than half of the time | Almost always | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **5. Weak stream:** Over the past month, how often have you had a weak stream? | | | | | | |
+| Not at all | Less than 1 time in 5 | Less than half of the time | About half of the time | More than half of the time | Almost always | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **6. Straining:** Over the past month, how often have you had to push or strain to begin urination? | | | | | | |
+| Not at all | Less than 1 time in 5 | Less than half of the time | About half of the time | More than half of the time | Almost always | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **7. Nocturia:** Over the past month or so, how many times did you get up to urinate from the time you went to bed until the time you got up in the morning? | | | | | | |
+| None | 1 time | 2 times | 3 times | 4 times | 5 times | Your score |
+| 0 | 1 | 2 | 3 | 4 | 5 | |
+| **ADD UP THE SCORES FOR THE TOTAL AUA SCORE =** | | | | | | |
+| **Quality of Life Due to Urinary Symptoms:** If you were to spend the rest of your life with your urinary condition just the way it is now, how would you feel about that? (circle) | | | | | | |
+| Delighted | Pleased | Mostly Satisfied | Mixed | Mostly Dissatisfied | Unhappy | Terrible |
+
+Adapted with permission from Barry MJ, Fowler FJ Jr, O’Leary MP, et al. The American Urological Association symptom index for benign prostatic hyperplasia. The Measurement Committee of the American Urological Association. J Urol. 1992;148(5):1549–1557.
 
 <p data-content-block="how-to-read"><strong>How to read the American Urological Association Symptom Index</strong></p>
 
@@ -123,6 +169,19 @@ The impact of LUTS on quality of life is critical to evaluate because it is the 
 <a id="p561"></a>**[p. 561]**
 
 ![Table 38-3](hazzard8e_ch38_table-38-3_p561.webp)
+
+**Table 38-3 - Benign Prostate Hyperplasia Impact Index**
+
+| OVER THE PAST MONTH: | 0 | 1 | 2 | 3 | | SCORE |
+|---|---|---|---|---|---|---|
+| 1. How much physical discomfort did any urinary problems cause you? | None | Only a little | Some | A lot | | |
+| 2. How much did you worry about your health because of any urinary problems? | None | Only a little | Some | A lot | | |
+| 3. Overall, how bothersome has any trouble with urination been during the past month? | Not at all bothersome | Bothers me a little | Bothers me some | Bothers me a lot | | |
+| | **0** | **1** | **2** | **3** | **4** | |
+| 4. How much of the time has any urinary problem kept you from doing the kind of things you would usually do? | None of the time | A little of the time | Some of the time | Most of the time | All of the time | |
+| | | | | | Total Score: | |
+
+Reproduced with permission from McVary K, Roehrborn C, Avins A, et al. American Urological Association Guideline: Management of Benign Prostatic Hyperplasia (BPH), Revised 2010. American Urological Association Education and Research, Inc.
 
 <p data-content-block="how-to-read"><strong>How to read the Benign Prostatic Hyperplasia Impact Index</strong></p>
 
@@ -156,6 +215,49 @@ Only urinalysis is needed in routine assessment, primarily to check for microsco
 
 ![Table 38-4](hazzard8e_ch38_table-38-4_p562.webp)
 
+**Table 38-4 - Causes of nocturia**
+
+| |
+|---|
+| **1. Nocturnal polyuria** |
+| a. Age-related delay in urine excretion |
+| b. Fluid intake |
+| i. Late afternoon and evening intake |
+| ii. Caffeine |
+| iii. Alcohol |
+| c. Peripheral edema |
+| i. Venous insufficiency |
+| ii. Congestive heart failure |
+| iii. Medications |
+| 1. Gabapentin |
+| 2. Pregabalin |
+| 3. Thiazolidinediones |
+| 4. Nonsteroidal anti-inflammatory agents |
+| 5. Pyridine calcium blockers (eg, nifedipine) |
+| d. Medical conditions |
+| i. Obstructive sleep apnea |
+| ii. Uncontrolled diabetes mellitus |
+| **2. Sleep disturbance** |
+| a. Insomnia |
+| b. Depression |
+| c. Congestive heart failure |
+| d. Obstructive sleep apnea |
+| e. Pain (eg, arthritis) |
+| f. Restless leg syndrome |
+| g. Medications |
+| i. Stimulants |
+| ii. β-Blockers |
+| iii. Steroids |
+| iv. Thyroxine |
+| v. Selective serotonin reuptake inhibitors antidepressants |
+| vi. Withdrawal from alcohol, narcotics, benzodiazepines |
+| **3. Lower urinary tract dysfunction** |
+| a. Decreased functional bladder capacity |
+| i. Detrusor overactivity |
+| ii. Increased postvoiding residual volume |
+| 1. Impaired contractility |
+| 2. Outlet obstruction |
+
 <span id="ch38-edema-table"></span>*[sic — nifedipine is a dihydropyridine calcium channel blocker (Harrison 22e, Table 284-6, p. 2101); Table 38-4 prints "Pyridine calcium blockers"]*
 
 required because of the extremely low prevalence of renal insufficiency in men with LUTS. Vitamin B12 level may be considered in men with a high PVR or urinary retention.
@@ -182,6 +284,37 @@ Frequency-volume charts are very helpful to determine if polyuria contributes to
 
 ![Table 38-5](hazzard8e_ch38_table-38-5_p563.webp)
 
+**Table 38-5 - Use of a frequency-voiding chart in the evaluation of LUTS and nocturia**
+
+| DATE | TIME | VOIDED VOLUME (ML) | ARE YOU WET OR DRY? | ESTIMATED LEAKAGE | COMMENTS | |
+|---|---|---|---|---|---|---|
+| 4/5 | 3:05 PM | 240 | Dry | | | |
+| 4/5 | 6:10 PM | 210 | Dry | | Beer with dinner | |
+| 4/5 | 8:15 PM | 150 | Dry | | | |
+| 4/5 | 10:20 PM | 150 | Dry | | | |
+| 4/5 | 10:30 PM | 45 | Dry | | Went to bed | |
+| 4/6 | 3:15 AM | 270 | Wet | Tablespoons | | |
+| 4/6 | 5:50 AM | 300 | Dry | | | |
+| 4/6 | 7:40 AM | 120 | Dry | | Coffee | Total nocturnal output = 690 |
+| 4/6 | 9:50 AM | 60 | Dry | | | |
+| 4/6 | 11:20 AM | 90 | Dry | | | |
+| 4/6 | 12:50 PM | 120 | Dry | | | |
+| 4/6 | 1:40 PM | 120 | Dry | | | |
+| 4/6 | 3:35 PM | 90 | Dry | | | |
+| 4/6 | 6:00 PM | 90 | Dry | | | |
+| 4/6 | 8:40 PM | 215 | Dry | | | |
+| 4/6 | 10:25 PM | 180 | Dry | | Went to bed | Total daytime output = 965 |
+| 4/7 | 1:00 AM | 240 | Dry | | | |
+| 4/7 | 3:50 AM | 400 | Dry | | Almost didn’t make it | |
+| 4/7 | 5:20 AM | 200 | Dry | | | |
+| 4/7 | 8:00 AM | 180 | Dry | | Coffee | Total nocturnal output = 1020 |
+| 4/7 | 11:15 AM | 90 | Dry | | | |
+| 4/7 | 4:00 PM | 120 | Dry | | | |
+
+Bladder diary of 75-year-old man with LUTS and bothersome nocturia. Shaded portions are the nighttime urine output (from time of sleep up to and including first morning void). The diary demonstrates nocturnal polyuria ranging from 690 to 1020 mL. On 4/6, nocturnal polyuria constituted ~ 50% of the 24-hour urine output (965/[1020 + 965]). The diary also demonstrates the common finding of lower voided volumes during the day compared to night (60–240 mL vs 45–400 mL). Even with the higher functional bladder volume at night, the volume of polyuria ensures that he would have to awaken to void almost three times (1020 mL/400 mL = 2.6 voids). Thus, the evaluation of this patient should first focus on possible non-LUT causes of nocturnal polyuria.
+
+*Adapted with permission from DuBeau CE, Resnick NM. Evaluation of the causes and severity of geriatric incontinence. A critical appraisal. Urol Clin North Am. 1991;18(2):243–256.*
+
 *[sic — the table's own rows give the night share as 1020/(1020 + 965) ≈ 51%; 965 is the daytime output]*
 
 in this group, hydronephrosis is usually only found in men who also have PVR greater than 150 mL.
@@ -205,6 +338,21 @@ Treatment decisions must be patient-centered because benign prostate disease has
 <a id="p565"></a>**[p. 565]**
 
 ![Table 38-6 continued](hazzard8e_ch38_table-38-6-continued_p565.webp)
+
+**Table 38-6 - Medical treatment of LUTS/BPH**
+
+| 2021 AUA GUIDELINE STATEMENT | GERIATRIC CONSIDERATIONS |
+|---|---|
+| **Management decisions**<br>Patients should be counseled on options for intervention, which can include behavioral/lifestyle modifications, medical therapy, and/or referral for discussion of procedural options. (Expert Opinion) | 1. Treatment decisions in older men should consider preferences and goals of care for symptom management, and overall goals for quality of life.<br>2. Before initiating medical therapy, evaluate all patients for comorbid conditions, medications, and functional impairments that may be causing or worsening LUTS.<br>3. Before initiating medical therapy, consider existing burden of polypharmacy, potential drug-drug and drug-disease interactions, and costs of therapy. |
+| **α-Adrenergic blockers (α-blockers)**<br>1. Clinicians should offer one of the following α-blockers as a treatment option for patients with bothersome, moderate to severe LUTS/BPH: alfuzosin, doxazosin, silodosin, tamsulosin, or terazosin. (Moderate Recommendation; Evidence Level: Grade A)<br>2. Choice of α-blocker should be based on patient age and comorbidities and different adverse event profiles (e.g., ejaculatory dysfunction, changes in blood pressure). (Moderate Recommendation; Evidence Level: Grade A)<br>3. When initiating α-blocker therapy, patients with planned cataract surgery should be informed of the risk of floppy iris and be advised to discuss these risks with their ophthalmologists. (Expert Opinion) | Choice of α-blocker should consider which ADE(s) is most important to avoid for a particular patient:<br>1. Tamsulosin may have slightly less effect on blood pressure than alfuzosin, and both have less blood effect than doxazosin and terazosin.<br>2. α-Blockers for BPH/LUTS should not be used as primary treatment for hypertension.<br>3. Tamsulosin and silodosin more likely to cause ejaculatory dysfunction.<br>4. The Beers Criteria list doxazosin and terazosin as Potentially Inappropriate Medications to avoid in older persons. They are especially inappropriate in men with orthostatic hypertension *[sic: hypotension]* and diastolic dysfunction. |
+| **5α-Reductase inhibitors (5-ARIs)**<br>1. 5-ARI monotherapy should be used as a treatment option in patients with LUTS/BPH with prostatic enlargement as judged by a prostate volume of > 30 cc on imaging, a prostate-specific antigen (PSA) > 1.5 ng/dL *[sic: ng/mL]*, or palpable prostate enlargement on digital rectal exam (DRE). (Moderate Recommendation; Evidence Level: Grade B)<br>2. 5-ARIs are recommended as a treatment option to prevent progression of LUTS/BPH and/or reduce the risks of urinary retention and need for future prostate-related surgery. (Strong Recommendation; Evidence Level: Grade A)<br>3. Before starting a 5-ARI, clinicians should inform patients of the risks of sexual side effects, certain uncommon physical side effects, and the low risk of prostate cancer. (Moderate Recommendation; Evidence Level: Grade C) | 1. The delayed onset of symptom relief (up to 6 mo) with these drugs may not be consistent with a patient's goals of care.<br>2. Treatment decisions predicated on PSA and/or prostate volume are difficult to operationalize in many older men. PSA measurement may not be appropriate and digital rectal examination is neither sensitive nor specific for prostate size. |
+| **PDE5 inhibitors**<br>1. For patients with LUTS/BPH irrespective of comorbid erectile dysfunction (ED), 5 mg daily tadalafil should be discussed as a treatment option. (Moderate Recommendation; Evidence Level: Grade B)<br>2. Do not combine low-dose daily 5 mg tadalafil with α-blockers for the treatment of LUTS/BPH as it offers no advantages in symptom improvement over either agent alone. (Moderate Recommendation; Evidence Level: Grade C) | Insurance coverage for daily tadalafil may be very limited. |
+| **Antimuscarinic agents**<br>Antimuscarinic agents, alone or in combination with an α-blocker, may be offered as a treatment option to patients with moderate to severe predominant storage LUTS. (Conditional Recommendation; Evidence Level: Grade C) | 1. All trials involving older men have used antimuscarinics only in combination with α-blockers.<br>2. The Beers Criteria list anticholinergic drugs as Potentially Inappropriate Medications to avoid in older persons.<br>3. There is increasing evidence for an association of anticholinergic medications with immediate and long-term cognitive impairment.<br>4. IPSS improvement with combined α-blocker and anticholinergic compared to α-blocker alone is variable and generally small, so risks of combination therapy are likely greater than additive benefit. |
+| **Beta-3-agonists**<br>Beta-3-agonists in combination with an α-blocker may be offered as a treatment option to patients with moderate to severe predominate storage LUTS. (Conditional Recommendation; Evidence Level: Grade C). Monotherapy with beta-3-agonists is not effective. | 1. Beta-3-agonists may be poorly covered by insurance.<br>2. Blood pressure should be monitored in patients started on beta-3-agonists because of the risk of hypertension. |
+
+AUA, American Urological Association; BPH, benign prostatic hypertrophy; LUTS, lower urinary tract symptoms.
+
+*Data from Parsons JK, Lerner LB, Barry MJ, et al. Management of Benign Prostatic Hyperplasia/Lower Urinary Tract Symptoms: AUA Guideline 2021. American Urological Association.*
 
 > Current practice (not the book): where the 2021 AUA statements in Table 38-6 differ from current guidance — the EAU uses prostate volume above 40 mL for a 5α-reductase inhibitor; allows an α1-blocker plus a PDE5 inhibitor (weak recommendation, modest effect) when better erectile function is wanted, although the tadalafil label calls the combination not recommended for BPH; advises not starting an α1-blocker before scheduled cataract surgery; recommends a β3-agonist alone for men with moderate-to-severe storage LUTS; and avoids antimuscarinics when the PVR is above 150 mL — EAU male LUTS guideline, 2026; Cialis label, 2026.
 
@@ -247,6 +395,20 @@ Medications (Table 38-7)
 Time to onset of action for all α-blockers is 2 to 4 weeks. Randomized controlled trials (RCTs) show no significant differences in LUTS reduction between these
 
 ![Table 38-7](hazzard8e_ch38_table-38-7_p566.webp)
+
+**Table 38-7 - Medications for treatment of lower urinary tract symptoms in men**
+
+| | |
+|---|---|
+| **α-Blockers** | |
+| Nonselective | Doxazosin 4–8 mg once daily<br>Terazosin 2–10 mg once daily |
+| Selective | Alfuzosin 10 mg once daily<br>Silodosin 4–8 mg once daily<br>Tamsulosin 0.4–0.8 mg once daily |
+| **5α-Reductase inhibitors** | Dutasteride 0.5 mg once daily<br>Finasteride 5 mg once daily |
+| **Antimuscarinic agents**<sup>a</sup> | Darifenacin 7.5–15 mg once daily<br>Fesoterodine 4–8 mg once daily<br>Solifenacin 5–10 mg once daily<br>Tolterodine ER 4 mg once daily |
+| **Beta-3-agonists** | Merabegron 25–50 mg once daily<br>Vibegron 75 mg once daily |
+| **Phosphodiesterase type 5 inhibitors**<sup>a</sup> | Tadalafil 5 mg once daily |
+
+<sup>a</sup>Includes only those agents and doses with published evidence.
 
 *[sic — mirabegron; the book's own p. 567 text spells it mirabegron]*
 

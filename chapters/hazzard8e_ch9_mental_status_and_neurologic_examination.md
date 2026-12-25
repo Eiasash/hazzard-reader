@@ -50,6 +50,25 @@ Before discussion of the individual components of the examination, it would be u
 
 ![Table 9-1](hazzard8e_ch9_table-9-1_p134.webp)
 
+**Table 9-1 - Neurologic changes associated with normal aging**
+
+| |
+|---|
+| Psychomotor slowing |
+| Decreased visual acuity |
+| Smaller pupil size |
+| Reduced pupillary reactivity |
+| Presbyopia |
+| Slowed pursuit movements |
+| Decreased ability to look upward |
+| Decreased auditory acuity, especially for spoken language |
+| Decreased muscle bulk |
+| Mild motor slowing |
+| Decreased vibratory sensation |
+| Mild swaying on Romberg test |
+| Mild lordosis and restriction of movement in neck and back |
+| Depression of Achilles tendon reflex |
+
 are present in many older adults. It is important to note that these findings are not pathologic in nature and are considered to be part of the normal aging process.
 
 Cognitive changes There continues to be a debate regarding the extent of cognitive changes associated with aging due largely to differences between cross-sectional and longitudinal study designs. When comparing older adults to young adults on similar cognitive tasks such as the Wechsler Adult Intelligence Scale, older adults generally score lower on both performance and verbal subtests. However, when differences in performance are considered in light of motor slowing and educational attainment, these changes are less apparent. Results from cross-sectional studies imply that normal cognitive aging is characterized by nearly linear declines from early adulthood in processing speed. Longitudinal evaluation of older adults has generally demonstrated little change in verbal intelligence with aging while performance is influenced significantly by motor and processing speed. Forgetfulness therefore is not a part of normal aging. While it may take longer to process new information and retrieve well-learned information, new learning and memory formation occurs in older adults. This is one reason why delayed recall of word lists is effective in discriminating older adults with cognitive impairment from those without.
@@ -110,6 +129,26 @@ Depression is the most frequent mood disturbance in older adults and occurs in a
 
 ![Table 9-2](hazzard8e_ch9_table-9-2_p136.webp)
 
+**Table 9-2 - Possible causes of depression in older adults**
+
+| |
+|---|
+| Idiopathic |
+| Secondary to life situation (loss of spouse, child, friends) |
+| Cerebrovascular accident |
+| Hypothyroidism |
+| Alzheimer disease |
+| Parkinson disease |
+| Frontotemporal dementia |
+| Dementia with Lewy bodies |
+| Head injury |
+| Drug withdrawal |
+| Drug intoxication (alcohol, barbiturates, sedative-hypnotics) |
+| Medications (β-blockers, reserpine, clonidine) |
+| Multiple sclerosis |
+| Epilepsy |
+| Insomnia |
+
 certain psychiatric disorders (eg, schizophrenia and schizotypal personality disorder) and in neurologic conditions such as pseudobulbar palsy.
 
 The range and intensity of the observable component of emotion should be noted. Constriction or flatness is observed in apathetic states, for example, in the context of negative symptoms of schizophrenia, severe melancholic depression, or in demented patients with apathy. Increased intensity, on the other hand, is seen in mood disorders such as bipolar illness, and in personality disorders such as borderline personality.
@@ -123,6 +162,24 @@ Movement Observation of patient’s movements may provide evidence of parkinsoni
 <a id="p137"></a>**[p. 137]**
 
 ![Table 9-3](hazzard8e_ch9_table-9-3_p137.webp)
+
+**Table 9-3 - Common movement disorders and signs**
+
+| SIGN | DESCRIPTION | ETIOLOGY |
+|---|---|---|
+| Bradykinesia | Slowed initiation and sustained movements | Parkinson disease, drug-induced, may be normal variant |
+| Dyskinesia | Abnormal involuntary movements either slow or fast | Drug-induced, Huntington disease, Parkinson disease, idiopathic |
+| Action or postural tremor | Fast frequency (10–15 Hz) associated with movement (action) or sustained posture (postural), may improve with small amount of alcohol | Benign, essential tremor, drug-induced |
+| Rest tremor | Low frequency (3–5 Hz) with pill rolling quality, may involve extremities or chin | Parkinson disease, drug-induced |
+| Intention tremor | High frequency (10–15 Hz), worsening as approaching target | Cerebellar disease |
+| Myoclonus | Lightning-fast movements from brief muscle contractions | Stroke, sleep, Huntington disease, epilepsy, Creutzfeldt-Jakob |
+| Asterixis | Sudden loss of limb tone during sustained muscle contraction, sometimes considered “negative” myoclonus | Hepatic, renal, or pulmonary disease, drug-induced, encephalopathy, bacterial infection |
+| Chorea | Brief, rapid, irregular contractions | Huntington disease, Sydenham chorea, drug-induced |
+| Ballismus | Large-amplitude, jerky movements with flinging of extremities | Subthalamic nucleus lesions |
+| Tics | Sequenced coordinated movements or vocalizations that appear suddenly | Tourette, drug-induced |
+| Dystonia | Sustained muscle contraction with twisting or repetitive movements, may be painful | Idiopathic, infarcts, drug-induced |
+| Athetosis | Slow, writhing movements predominantly proximal | Huntington disease, infarcts |
+| Akathisia | Internalized restlessness with urge to move | Drug-induced, encephalopathy, Parkinson disease, restless legs syndrome |
 
 > *[sic — the book's own p147 calls cerebellar tremor coarse, not high frequency. Harrison 22e (pp. 3508–3509) gives essential tremor as 6–10 Hz and physiologic tremor as 10–12 Hz, and describes athetosis as slow, distal writhing of the arms and hands (Table 447-1); the 2018 International Parkinson and Movement Disorder Society tremor consensus gives parkinsonian rest tremor as 4–7 Hz and intention tremor as below 5 Hz.]*
 
@@ -139,6 +196,22 @@ Aphasia is characterized by impairment in oral and/or written communication. Def
 <a id="p138"></a>**[p. 138]**
 
 ![Table 9-4](hazzard8e_ch9_table-9-4_p138.webp)
+
+**Table 9-4 - Characteristics of aphasias**
+
+| FEATURE | BROCA APHASIA | WERNICKE APHASIA | CONDUCTION APHASIA | GLOBAL APHASIA | TRANSCORTICAL MOTOR | TRANSCORTICAL SENSORY | TRANSCORTICAL MIXED | PURE ANOMIA | THALAMIC |
+|---|---|---|---|---|---|---|---|---|---|
+| Anatomic localization | Inferior frontal (Broca area) | Superior temporal (Wernicke area) | Arcuate fasciculus | Middle cerebral artery distribution | Supplemental motor areas | Inferior parietal | Watershed areas | Angular/supramarginal gyrus | Dorsomedial or ventral anterior nuclei |
+| Fluency | Nonfluent | Fluent | Fluent | Nonfluent | Nonfluent | Fluent | Nonfluent | Fluent | Nonfluent |
+| Repetition | Impaired | Impaired | Impaired | Impaired | Normal | Normal | Normal, may be only preserved language function | Normal | Normal |
+| Rhythm of speech | Effortful with dysarthria | Quickened, long-winded, effusive | Normal | Severely impaired, mute | Slightly effortful | May appear normal | Effortful, slow | Normal | Effortful, slow |
+| Content | Agrammatical, telegraphic | Mispronunciation and neologism (nonsense words) | Occasional use of wrong words | Abnormal | Agrammatical | Circumlocution, tangential | Variable impairment | Often normal, but uses descriptive language | Variable |
+| Paraphasias | Common | Common | Common | Common | Variable | Variable | Variable | Common | Variable |
+| Comprehension—spoken | Good | Abnormal | Variable | Poor | Good | Abnormal | Abnormal | Normal | Abnormal |
+| Comprehension—written | Worse than spoken | Better than spoken | May be normal | Poor | Good | Fair | Fair | Abnormal | Good |
+| Writing | Impaired, with grammatical and spelling errors | Preserved, but inaccurate | Variable | Severely impaired | May be impaired | Preserved | Variable | Abnormal with spelling errors | Good |
+| Naming | Poor | Poor | Fair | Poor | Poor | Good | Variable | Poor | Poor |
+| Other findings | Hemiparesis, apraxia | Visual field deficits, hemisensory loss, apraxia | Mild hemiparesis, neglect | Hemiplegia, visual field deficits | Hemiparesis | Neglect, sensory loss | Variable with mild motor and sensory findings | Gerstmann syndrome (acalculia, agraphia, finger agnosia, left-right confusion) | Cognitive impairment, hemiataxia, hemiparesis, hemisensory loss |
 
 <p data-content-block="how-to-read"><strong>How to read the characteristics of aphasias</strong></p>
 
@@ -262,6 +335,33 @@ Cranial nerves III, IV, and VI: oculomotor, trochlear, and abducens The oculomot
 
 ![Table 9-5](hazzard8e_ch9_table-9-5_p143.webp)
 
+**Table 9-5 - Causes of pupillary changes in older adult**
+
+| MIOSIS (PUPILLARY CONSTRICTION) | MYDRIASIS (PUPILLARY DILATATION) | | | | |
+|---|---|---|---|---|---|
+| Pontine lesion | Dorsal midbrain syndrome (Parinaud) | | | | |
+| Organophosphates | Amphetamines and sympathomimetics | | | | |
+| Cholinergic agents | Anticholinergic agents | | | | |
+| Opioids (except meperidine) | Meperidine | | | | |
+| Pilocarpine-like agents | Atropine-like agents | | | | |
+| Barbiturates | Cocaine | | | | |
+| Phenothiazines | Phenothiazines | | | | |
+| MAO inhibitors | Antihistamines | | | | |
+| Phencyclidine (PCP) | Lysergic acid diethylamide (LSD) | | | | |
+| Argyll-Robertson (syphilis) | Seizures/postictal state | | | | |
+| Horner syndrome (usually unilateral) | Thyrotoxicosis | | | | |
+| Hypothermia | Hypermagnesemia | | | | |
+| | Third nerve compression (usually unilateral) | | | | |
+| **SITE OF LESION** | **PUPIL SIZE** | **DIRECT RESPONSE** | **CONSENSUAL RESPONSE: IPSILATERAL** | **CONSENSUAL RESPONSE: CONTRALATERAL** | **ACCOMMODATION** |
+| Retina | Normal | Impaired | Impaired | Normal | Normal |
+| Optic nerve | Normal | Lost | Lost | Normal | Normal |
+| Optic chiasm | Normal | Normal | Normal | Normal | Normal |
+| Optic tract | Normal | Normal | Normal | Normal | Normal |
+| Optic radiation | Normal | Normal | Normal | Normal | Normal |
+| Oculomotor nerve or nucleus | Dilated | Lost | Normal | Lost | Lost |
+| Argyll-Robertson | Constricted | Lost | Normal | Lost | Normal |
+| Sympathetic | Constricted | Normal | Normal | Normal | Normal |
+
 The clinician should be concerned when an older patient exhibits new-onset diplopia, pupillary asymmetry, nystagmus (Table 9-6), or extraocular movement disorders. Ptosis (drooping of the upper lid) can be caused by a number of disorders (Table 9-7). Isolated abducens palsies may be a sign of elevated intracranial pressure since the sixth nerve has the longest intracranial course.
 
 Cranial nerve V: trigeminal The trigeminal nerve is divided into three divisions: ophthalmic, maxillary, and mandibular. The first two divisions are pure sensory nerves mediating facial and corneal sensation. The third division carries both sensory fibers and innervates the muscles of mastication. The corneal reflex is mediated by the ophthalmic division and can be tested by lightly stimulating the cornea with a wisp of cotton. When the cornea on one side is stimulated, both eyes should close. Facial sensation is tested with a safety pin or cold handle of a tuning fork. Motor function is tested by asking the patient to bite down or open the jaw against resistance. Tumors of the middle fossa and in the cerebellopontine angle may compress the fifth cranial nerve and produce a cranial nerve syndrome with decreased corneal reflex and sensory loss on the ipsilateral face. Tic douloureux (trigeminal neuralgia) is a paroxysmal pain disorder triggered by
@@ -276,19 +376,72 @@ Cranial nerve VII: facial The facial nerve supplies the facial musculature, lacr
 
 ![Table 9-6](hazzard8e_ch9_table-9-6_p144.webp)
 
+**Table 9-6 - Types of nystagmus and ocular oscillations**
+
+| MOVEMENT | DESCRIPTION | LOCALIZATION |
+|---|---|---|
+| Physiologic end-stage | Fine, regular horizontal jerking at extremes of lateral gaze | No pathologic significance |
+| Jerk | Horizontal and rotary | Vestibular disorder |
+| Vertical | Jerk movements in vertical plane | Posterior fossa disease, sedatives, anticonvulsants |
+| Downbeating | Rhythmic, horizontal gaze still possible | Cervicomedullary junction lesion |
+| Upbeating | Rhythmic, horizontal gaze still possible | Lesion in pons, cerebellar vermis or medulla |
+| Ocular bobbing | Arrhythmic, coarse movement with horizontal gaze palsy | Pontine lesion |
+| Seesaw | Vertical dysconjugate movements with rotary component | Lesion by optic chiasm |
+| Periodic alternating | Horizontal nystagmus with periodically alternating direction | Lower brain stem |
+| Rebound | Horizontal jerk nystagmus transiently after sustained gaze to opposite side | Cerebellar pathways |
+| Convergence-retraction | Eyes converge and move rhythmically back into the orbits on attempted upgaze | Periaqueductal gray (midbrain) |
+| Ocular dysmetria | Overshoot or terminal oscillation of saccadic movements | Cerebellar pathways |
+| Hypometric saccades | Slowed movements | Parkinson disease, basal ganglia |
+| Opsoclonus | Chaotic multidirectional conjugate saccades | Paraneoplastic syndrome (neuroblastoma, breast, lung) |
+| Square-wave jerks | Small saccades interfering with visual fixation | Progressive supranuclear palsy |
+| Ocular myoclonus | Rhythmic oscillations, usually vertical | Associated with palatal myoclonus, brain stem lesion |
+
 Cranial nerve VIII: cochlear and vestibular Hearing and vestibular function are mediated by the eighth cranial nerve. Evaluation of hearing at the bedside is sometimes difficult. Use of a 512-Hz tuning fork can help discriminate conduction from sensorineural hearing loss. The Rinne test is done by placing a vibrating tuning fork on the mastoid process. As soon as the patient is unable to detect sound, the tuning fork is moved to a position near the external auditory canal. If the patient has normal hearing, air conduction should be better than bone conduction. If the patient has conduction deafness, the sound will not be heard because of pathology in the middle ear.
 
 ![Table 9-7](hazzard8e_ch9_table-9-7_p144.webp)
 
+**Table 9-7 - Causes of ptosis in the older adult**
+
+| |
+|---|
+| Congenital |
+| Myopathic causes<br>Myasthenia gravis<br>Oculopharyngeal muscular dystrophy<br>Myotonic dystrophy<br>Polymyositis<br>Hypothyroidism |
+| Horner syndrome |
+| Vasculitis |
+| Diabetes mellitus |
+| Third nerve lesions (ptosis is rarely isolated finding)<br>Nuclear lesion in mesencephalon<br>Third nerve compression |
+
 In nerve deafness, air conduction is better than bone conduction, but both will be reduced. The Weber test looks for lateralization. The tuning fork is placed in the middle of the skull and the patient is asked to decide where they best hear the sound. In normal hearing, the sound is heard equally in both ears. In conduction deafness, vibrations are best heard in the abnormal ear. In nerve deafness, the sound is best appreciated in the normal ear. Decreased hearing for high-pitched sounds and lack of perception of background noise are common findings in normal aging and by themselves should not be considered a pathologic finding. Sensorineural deafness
 
 ![Table 9-8](hazzard8e_ch9_table-9-8_p144.webp)
+
+**Table 9-8 - Causes of Bell palsy**
+
+| |
+|---|
+| Idiopathic |
+| Pregnancy |
+| Guillain-Barré syndrome |
+| Lyme disease (may present as bifacial weakness) |
+| Herpes zoster (Ramsay Hunt syndrome) |
+| Neoplasms |
+| Sarcoidosis |
+| Head trauma |
+| Acute intermittent porphyria |
+| Lead poisoning |
+| Brain stem infarction (rare) |
 
 > *[sic — Bell palsy is by definition idiopathic (Harrison 22e, p. 3554); the table lists causes of peripheral facial palsy, of which Bell palsy is the idiopathic one.]*
 
 <a id="p145"></a>**[p. 145]**
 
 ![Table 9-9](hazzard8e_ch9_table-9-9_p145.webp)
+
+**Table 9-9 - Differential diagnosis of tinnitus**
+
+| TONAL TINNITUS | NONTONAL TINNITUS |
+|---|---|
+| Otitis media<br>Disorder of tympanic membrane<br>Inner ear disorder (hair cells, organ of Corti)<br>Cochlear nerve lesion<br>  Acoustic schwannoma<br>  Meningioma<br>  Neurofibroma<br>Ménière disease<br>Head trauma | Contraction of muscles in eustachian tube<br>Contraction of stapedius muscle<br>Contraction of tensor tympani muscles<br>Palatal myoclonus<br>Carotid bruit<br>Arteriovenous malformations<br>Glomus jugulare tumor |
 
 is characterized by loss of high-pitched sounds while conduction deafness is characterized by loss of low-pitched sounds. Tinnitus or ringing in the ears is a common symptom in adults. Tonal tinnitus is subjective and heard only by the patient. Nontonal tinnitus is more objective because in certain circumstances, the tinnitus can be heard by the examiner. The differential diagnosis of tinnitus is presented in Table 9-9.
 
@@ -301,6 +454,16 @@ Cranial nerves IX and X: glossopharyngeal and vagus The ninth and tenth cranial 
 > *[sic — Harrison 22e (p. 3555) limits the motor function of the glossopharyngeal nerve to the stylopharyngeus muscle; a soft palate that droops on one side and does not rise on phonation is a vagus nerve sign (p. 3556).]*
 
 ![Table 9-10](hazzard8e_ch9_table-9-10_p145.webp)
+
+**Table 9-10 - Causes of vertigo and associated findings**
+
+| ANATOMIC LOCATIONS | CAUSES | OTOSCOPIC EXAMINATION | OTHER NEUROLOGIC FINDINGS | TESTS OF EQUILIBRIUM | NYSTAGMUS | HEARING LOSS |
+|---|---|---|---|---|---|---|
+| Labyrinth | Benign positional, trauma, Ménière, drug toxicity, viral infection | Usually negative | None | Ipsilateral past pointing, lateral pulsion to side of lesion | Horizontal or rotary to side opposite lesion, paroxysmal, positional | May be normal, sensorineural or conduction deafness |
+| Vestibular | Vestibular neuronopathy, herpes zoster | Zoster vesicles in auditory canal, tympanic membrane, and palate | 7th and 8th cranial nerves | Ipsilateral past pointing, lateral pulsion to side of lesion | Positional | Sensorineural |
+| Cerebellopontine angle tumor | Acoustic neuroma, meningioma, glioma, glomus jugulare | Normal | Ipsilateral 5th, 7th, 9th, and 10th cranial nerves, ataxia, increased intracranial pressure | Ataxia | Gaze paretic, positional, coarser to side of lesion | Sensorineural |
+| Brain stem and cerebellar lesions | Infarct, gliomas, encephalitis | Negative | Multiple cranial nerves, sensory or motor tract signs, ataxia, dysmetria | Ataxia | Horizontal and/or vertical, gaze paretic | Normal |
+| Cortical lesions | Infarct, glioma, trauma | Negative | Fluent aphasia, visual field cuts, hemimotor/sensory findings, seizures | Usually no change, mild ataxia | Usually absent | Normal |
 
 <a id="p146"></a>**[p. 146]**
 
@@ -352,6 +515,17 @@ Gate and posture depend on motor, sensory, and cerebellar function. In normal ag
 
 ![Table 9-11](hazzard8e_ch9_table-9-11_p147.webp)
 
+**Table 9-11 - Elements of ataxia and cerebellar dysfunction**
+
+| SIGN | DESCRIPTION |
+|---|---|
+| Dysmetria | Overshooting or undershooting a target |
+| Dysdiadochokinesia | Impairment in rapid-alternating movements |
+| Tremor | Coarse, rhythmic movement on action |
+| Ataxic speech | Abnormal variability of volume, rate, and phonation |
+| Dysarthria | Slow and slurred speech |
+| Gait ataxia | Wide-based, unsteady |
+
 slowed, and may have a slightly unsteady quality. When assessing gait in the older adult, it is important to recognize gait abnormalities that may be secondary to joint pain and arthritic conditions. Gait is assessed by having the patient walk straight for at least 10 yd (9 m), making a turn, and maneuvering in a tight corridor. It is important to note the presence of arm swing and the distance of the stride. The patient should also be asked to tandem walk, walk on their toes and heels and if possible, walk up a few steps. Postural stability is assessed by asking the patient to stand with their shoulder-width apart. A forceful pull is given to their shoulders and the righting response is assessed. The clinician should be prepared to catch the patient. One or two steps of retropulsion are considered normal. Table 9-12 lists common causes of gait disturbance in the older adult.
 
 ### Muscle Stretch Reflexes
@@ -372,6 +546,20 @@ Cortical sensory modalities, including two-point discrimination, graphesthesia, 
 
 ![Table 9-12](hazzard8e_ch9_table-9-12_p148.webp)
 
+**Table 9-12 - Gait abnormalities in the older adult**
+
+| GAIT | CAUSE | DESCRIPTION | ASSOCIATED SIGNS |
+|---|---|---|---|
+| Festinating | Parkinson disease | Slow, shuffling picks up speed and may require wall or furniture to stop | Postural instability, rest tremor, bradykinesia, decreased arm swing, masked face, rigidity |
+| Antalgic | Joint pain | Slow, gingerly pace | Facial grimaces |
+| Spastic | Stroke | Stiff extremity, may require circumduction or scissor movements | Scuffing toe of affected leg across ground, weakness |
+| Ataxic | Cerebellar disease | Wide-based | Dysmetria, dysdiadochokinesis |
+| Sensory ataxia | Peripheral neuropathy | Wide-based, high steps with foot slapping | Sensory loss, weakness |
+| Apraxic | Normal pressure hydrocephalus | Feet appear “nailed” to floor, lower extremity bradykinesia | Dementia, urinary incontinence |
+| Stooped | Lumbar stenosis | Forward flexion | Pain, lordosis, kyphoscoliosis |
+| Myopathic | Proximal myopathy, myasthenia gravis | Uses arms to help push themselves up stairs or out of a chair (Gowers sign) | Muscle cramps, weakness, myoglobinuria |
+| Astasia-abasia | Psychosis, malingering | Wildly lurching, “herky-jerky” movements; however, patient does not fall | Signs of intoxication, delusions, hallucinations, secondary gain |
+
 and numbers are traced onto the palm with the back of the reflex hammer. Stereognosis is also performed with the patient’s eyes closed. Common objects are placed into the patients’ hand and they are allowed to move them about without using the other hand. Deficits imply dysfunction in the contralateral parietal lobe. Cortical sensory function should be assessed independently for each upper extremity. It is important to first assess primary sensory modalities. In the presence of prominent sensory loss, cortical sensory function cannot be assessed.
 
 ### Neurovascular Assessment
@@ -390,7 +578,95 @@ Delirium on the other hand causes alteration in sensorium and level of conscious
 
 ![Table 9-13](hazzard8e_ch9_table-9-13_p149.webp)
 
+**Table 9-13 - Differential diagnosis of dementia**
+
+| |
+|---|
+| **Neurodegenerative Disease** |
+| Alzheimer disease |
+| Dementia with Lewy bodies/Parkinson disease |
+| Frontotemporal dementia |
+| Huntington disease |
+| Progressive supranuclear palsy |
+| Corticobasal degeneration |
+| Creutzfeldt-Jakob and other prion diseases |
+| Wilson disease |
+| Neuronal ceroid lipofuscinosis |
+| **Vascular Disease** |
+| Vascular contributions to cognitive impairment and dementia |
+| Cerebral amyloid angiopathy |
+| CADASIL |
+| Vasculitis |
+| **Hydrocephalus** |
+| **Demyelinating Disorders** |
+| Multiple sclerosis |
+| Leukodystrophies |
+| **Traumatic Brain Injury** |
+| **Metabolic Disorders** |
+| Hepatic encephalopathy |
+| Hypothyroidism |
+| Storage disorders |
+| Electrolyte disorders (sodium, calcium) |
+| **Nutritional Disorders** |
+| B<sub>12</sub> deficiency |
+| Wernicke-Korsakoff syndrome (thiamine) |
+| **Mitochondrial Disorders** |
+| **Toxic Disorders** |
+| Alcoholism |
+| Drugs |
+| Heavy metals |
+| **Neoplasia** |
+| Primary brain tumors (meningiomas, gliomas) |
+| Metastatic disease |
+| Paraneoplastic syndromes |
+| **Infection** |
+| HIV |
+| Neurosyphilis |
+| Progressive multifocal leukoencephalopathy |
+| Subacute sclerosing panencephalitis |
+| Whipple disease |
+| **Epilepsy** |
+
+CADASIL, cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy.
+
 ![Table 9-14](hazzard8e_ch9_table-9-14_p149.webp)
+
+**Table 9-14 - Examples of medications causing delirium in the older adult**
+
+| |
+|---|
+| α-Methyldopa |
+| Amantidine |
+| Anticholinergics |
+| Antihistamines |
+| Antipsychotics |
+| Atropine |
+| Barbiturates |
+| Benzodiazepines |
+| Bromides |
+| Chlordiazepoxide |
+| Chloral hydrate |
+| Cimetidine and other H<sub>2</sub> blockers |
+| Clonidine |
+| Codeine and other opioids |
+| Cocaine |
+| Dextromethorphan |
+| Digoxin |
+| Dopamine agonists |
+| Dopamine antagonists |
+| Ethanol |
+| Furosemide |
+| Lithium |
+| Levodopa |
+| Nifedipine |
+| Opioids |
+| Phencyclidine (PCP) |
+| Phenytoin |
+| Prednisone and other steroids |
+| Propanolol |
+| Reserpine |
+| Theophylline |
+| Tricyclic antidepressants |
 
 > *[sic — propranolol.]*
 

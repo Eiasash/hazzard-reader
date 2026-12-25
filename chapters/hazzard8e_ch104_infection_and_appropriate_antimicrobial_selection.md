@@ -124,6 +124,39 @@ Infection of implanted prosthetic devices (joints, cardiac pacemakers/heart valv
 
 ![Table 104-1](hazzard8e_ch104_table104-1_p1673.webp)
 
+**Table 104-1 - Suggested empiric antimicrobial therapy for common infections in older adults**
+
+| INFECTION | THERAPY | COMMENTS |
+|---|---|---|
+| **COMMUNITY ACQUIRED** | | |
+| ***Outpatient Therapy*** | | |
+| Acute sinusitis | Antibiotics rarely needed; if symptoms > 10 days: Amoxicillin-clavulanate | Oral cephalosporin if penicillin allergic (except anaphylaxis); levofloxacin if refractory |
+| Acute exacerbations of chronic bronchitis | Mild-Mod: Amoxicillin, doxycycline, TMP-SMX<br>Severe: Amoxicillin-clavulanate or resp-FQ | Infectious exacerbations only; resp-FQs have been shown to extend the time between acute exacerbations and therefore may be preferable in those with frequent, infectious exacerbations. Short course of oral corticosteroids (5 days) for severe, acute exacerbations |
+| Pneumonia | [Azithromycin or clarithromycin + 2nd gen cephalexin or amox/clav] *or* resp-FQ | Five days adequate therapy. Review and update immunization status |
+| Cellulitis | Amox/clav *or* cephalexin | If pustules/skin abscesses *S aureus* more likely than *Streptococcus* spp. About half of all *S aureus* will be community-acquired MRSA; include TMP-SMX or minocycline if suspected |
+| Infected neuropathic ulcer with deep tissue inflammation | [Amox/clav + TMP-SMX] or [FQ + linezolid] | If inflammation superficial, may use TMP-SMX, doxycycline, or clindamycin alone; if no inflammation, NO ANTIBIOTICS |
+| Symptomatic UTI (cystitis) | Nitrofurantoin, TMP-SMX | Beware asymptomatic bacteriuria—only treat if symptoms clearly new/indicative of infection. For refractory symptoms, culture warranted to guide directed therapy |
+| Bacterial diarrhea | FQ | Oral rehydration is key—most will resolve without antibiotics. DO NOT USE ANTIBIOTICS IF SHIGA TOXIN IS POSITIVE (due to risk of HUS/TTP) |
+| *C difficile* diarrhea | Vancomycin | Fidaxomicin is FDA approved and is equivalent to vancomycin for cure, but reduces relapse rate (cost is a major consideration keeping fidaxomicin from being first-line therapy); metronidazole no longer first-line therapy except in serious disease *with* vancomycin<br>Recurrent disease: vancomycin followed by taper; consider fecal microbiota transplantation if multiple recurrences<br>Prophylaxis: in patient with recent *C difficile* colitis needing antibiotics—vancomycin prophylaxis reduces risk to 4% from 26%; monoclonal antibody treatment protects for up to 6 months; insufficient data for/against probiotics |
+| ***Inpatient Therapy*** | | |
+| Pneumonia | Moderate: [Ceftriaxone or ceftaroline + azithromycin or clarithromycin] *or* resp-FQ alone<br>Severe: [Ceftriaxone or ceftaroline + azithromycin or clarithromycin or respiratory FQ] | Consider *Legionella*, MRSA, and severe viral pathogens (SARS-CoV-2, influenza, RSV); consider *Pseudomonas* if severe COPD (FEV<sub>1</sub> < 30% predicted) or structural lung disease<br>First dose: improved survival if within 6 hours of presentation<br>Duration of therapy: 5–7 days clearly efficacious, emerging data suggest only 3–5 may be necessary |
+| Pyelonephritis (no catheter) | 3rd gen cephalosporin *or* FQ | High risk for resistant bacteria (recent inpatient, history of MDRO) consider carbapenem, particularly if seriously ill |
+| Sepsis from urologic source (with catheter) | 3rd gen cephalosporin + ampicillin or vancomycin | Catheter-related sepsis due to urologic source is often polymicrobial; have to consider enterococcal species, in addition to gram-negative bacilli. Early catheter exchange improves outcome |
+| Acute bacterial meningitis | Ampicillin + ceftriaxone + vancomycin | Vancomycin needed because of small percentage of ceftriaxone-resistant *S pneumoniae*; give dexamethasone with or prior to antibiotics. For severe penicillin allergy use vancomycin + aztreonam + trimethoprim/sulfamethoxazole |
+| Intraabdominal infection | [Ampicillin/sulbactam + gentamicin] *or* [ampicillin + gentamicin + metronidazole] *or* pip/tazo *or* carbapenem | Surgery nearly always indicated for ischemic colitis, abscess drainage, but rarely required for diverticulitis; increasing data that appendicitis without fecolith on ultrasound may be managed medically in high surgical risk patients; cholecystitis usually requires surgery, but may be delayed if rapidly responds to antibiotics and/or gallbladder can be drained percutaneously; tigecycline for patients with significant β-lactam allergy |
+| *C difficile* colitis/toxic megacolon | Vancomycin (oral or via enema) + metronidazole IV (if ileus or toxic megacolon) | Colectomy may be necessary for toxic megacolon; early surgical consultation prudent |
+| Native valve endocarditis | Vancomycin + ceftriaxone | Substitute gentamicin for ceftriaxone or use daptomycin alone for severely penicillin-allergic patient |
+| Prosthetic valve endocarditis | Vancomycin + gentamicin +/- rifampin | May wait until pathogen identified and level of bacteremia reduced to add rifampin (may decrease development of rifampin resistance). Treat pacemaker and implantable defibrillator devices similarly. Recent data suggest <sub>18</sub>F-FDG-PET/CT can be helpful to confirm PV involvement when blood cultures positive, but TTE/TEE nondiagnostic. |
+| Infected diabetic foot ulcer | [Ampicillin/sulbactam or ertapenem] + vancomycin | 3rd gen ceph and clinda for penicillin allergy; tigecycline for significant β-lactam allergy; if patient septic with this as primary source, use vancomycin + [pip/tazo or carbepenem] |
+| Cellulitis | Ampicillin/sulbactam | Add clinda if high suspicion for GAS or vancomycin if MRSA suspected; vancomycin + FQ for β-lactam allergy; many options for single dose parental therapy without hospitalization rather than admission for mild/moderate illness—dalbavancin/oritavancin/etc |
+| Prosthetic joint infection | Empirical therapy NOT recommended; base treatment on culture results | In the very rare circumstance of sepsis due to prosthetic joint infection, treatment is the same as that when there is no obvious focus (see below) |
+| Septic shock syndrome; with no obvious focus | Vancomycin + [carbepenem or pip/tazo] | Aggressive supportive care—sepsis bundles/protocols; consider intravenous immunoglobulin and addition of clindamycin if streptococcal toxic shock syndrome |
+| **HOSPITAL ACQUIRED** | | |
+| Pneumonia | Low MRSA risk: cefepime or pip/tazo or meropenem or levofloxacin<br>Add vancomycin if: MRSA colonized or suspected | If severe disease, vancomycin + [cefepime or pip/tazo or meropenem]; add azithromycin or levofloxacin if legionellosis suspected.<br>Linezolid can substitute for vancomycin.<br>ID consult for MDRO |
+| Catheter-associated urosepsis | Vancomycin plus 3rd gen ceph or FQ | Culture to guide subsequent therapy |
+| Intravenous catheter-associated infection (cellulitis, phlebitis, abscess, bacteremia) | Vancomycin | If immunocompromised, add cefepime or ceftazidime; surgery required for septic thrombophlebitis |
+| Postoperative wound infection; incision/deep with cellulitis, abscess, or bacteremia | Mild infection: Amox/clav (especially if GI/GU surgery) or cefazolin or TMP-SMX or clindamycin<br>Severe infection: Vancomycin + [3rd gen ceph or pip/tazo or carbepenem] | Reopen and explore wound; empiric therapy can be driven by Gram stain; definitive therapy guided by cultures |
+
 > **Which pneumonia regimen fits?** The hospital-acquired pneumonia row applies to pneumonia that develops in hospital. Symptoms beginning in the community after a recent discharge call for assessment as community-onset pneumonia. Severe community-acquired pneumonia requires atypical coverage as part of the initial regimen. Add MRSA or antipseudomonal coverage when the patient’s risk factors and local data justify it, and reassess when microbiology results return. [IDSA clinical pathway, Table 4](https://www.idsociety.org/globalassets/idsa/practice-guidelines/community-acquired-pneumonia-in-adults/cap-clinical-pathway-final-online.pdf)
 
 > Current practice (not the book): For Table 104-1 (p. 1673): (1) printed typos include 'parental' *[sic — parenteral]*, 'carbepenem' *[sic — carbapenem]*, subscripted '₁₈F-FDG' *[sic — ¹⁸F-FDG]*, and unused discontinued 'ticar/clav'; (2) fulminant CDI includes hypotension or shock as well as ileus or toxic megacolon, treated with enteral vancomycin 500 mg PO/NG q6h plus IV metronidazole 500 mg q8h (plus rectal vancomycin 500 mg q6h if ileus) — Harrison 22e, Table 139-2; AGA CDI Update, 2026, Advice 10; (3) empirical early prosthetic-valve endocarditis (≤1 year) adds cefepime to vancomycin + gentamicin — Harrison 22e, p. 1045.
@@ -175,6 +208,27 @@ Tuberculin skin test (TST) sensitivity to detect latent infection declines with 
 <span id="ch104-fuodata" data-reader-metadata="exam"></span>
 
 ![Table 104-2](hazzard8e_ch104_table104-2_p1675.webp)
+
+**Table 104-2 - Fever of unknown origin (FUO) in older patients**
+
+| MAJOR CAUSES | % OF CASES<sup>a</sup> |
+|---|---|
+| Infections | 35 |
+| Intraabdominal abscess | 12 |
+| Tuberculosis | 6 |
+| Infective endocarditis | 10 |
+| Other | 7 |
+| Inflammatory disorders | 28 |
+| Temporal arteritis/polymyalgia rheumatica | 19 |
+| Polyarteritis nodosa | 6 |
+| Other | 3 |
+| Malignancy | 19 |
+| Lymphoma/other hematologic | 10 |
+| Solid tumors | 9 |
+| Other (pulmonary emboli, drug fever) | 5 |
+| No diagnosis | 13 |
+
+<sup>a</sup>Percentages represent pooled data from multiple studies of FUO in the older patient.
 
 FUO is classically defined as temperature more than 101°F (38.3°C) for at least 3 weeks and undiagnosed after 1 week of medical evaluation. The cause of FUO can be determined in about 90% of cases and approximately one-third will have treatable infections, most often intraabdominal abscess, bacterial endocarditis, tuberculosis, or occult osteomyelitis (see **Table 104-2** ). In contrast to young adults, autoimmune disease is a more frequent cause of FUO in adults older than 60 years accounting for nearly one of every four FUOs. Systemic lupus erythematosus (SLE), the most common autoimmune cause of FUO in young adults, is essentially absent in published cohorts of FUO in older adults, and replaced by GCA and polyarteritis nodosa (PAN). Neoplastic disease accounts for another 20%, most often a result of hematopoietic malignancies (eg, lymphoma and leukemia). Drug fever is a common cause in older adults <a id="p1676"></a>**[p. 1676]** and deep venous thrombosis with or without recurrent pulmonary emboli occasionally causes the syndrome.
 

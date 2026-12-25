@@ -111,7 +111,7 @@ Screen for late fluid intake, diabetes, and obstructive sleep apnea (OSA). Conti
 - Substance withdrawal: alcohol, opioids, or benzodiazepines
 - Mobilized leg edema: heart failure, gabapentin, pregabalin, thiazolidinediones, nonsteroidal anti-inflammatory drugs (NSAIDs), or dihydropyridine calcium channel blockers
 
-> Current practice (not the book): European Association of Urology (EAU) guidelines define nocturnal polyuria over age 65 as more than 33% of 24-hour urine at night, and offer desmopressin for it under age 65. Over 65, use it cautiously, only with normal baseline sodium and serial sodium checks — EAU male LUTS guideline, 2026.
+Desmopressin for nocturnal polyuria is mainly for men under 65; from that age use only a low dose, and never when serum sodium is below normal<span class="study-source-link"> (European Association of Urology [EAU], 2026)</span>. Check sodium before treatment, on days 3 and 7, at 1 month and then periodically, and stop the drug if it falls below normal<span class="study-source-link"> (EAU, 2026)</span>.
 
 ### The frequency-volume chart
 
@@ -160,9 +160,9 @@ Advise avoiding nonprescription cold tablets containing α-agonists and antihist
 
 ### Medication safety and urologic referral
 
-All α-blockers can cause significant hypotension, several interact via cytochrome P450, and doxazosin can worsen heart failure. Bladder antimuscarinics also pose cognitive and retention risks in older adults.
+All α-blockers can cause significant hypotension, several interact via cytochrome P450, and doxazosin can worsen heart failure. Bladder antimuscarinics also pose cognitive and retention risks in older adults; avoid them in dementia or delirium<span class="study-source-link"> (American Geriatrics Society [AGS] Beers Criteria, 2023)</span> and when PVR exceeds 150 mL<span class="study-source-link"> (EAU, 2026)</span>.
 
-> Current practice (not the book): American Geriatrics Society (AGS) Beers Criteria avoid doxazosin, prazosin, and terazosin for hypertension or syncope (not falls). They also avoid bladder antimuscarinics in dementia, delirium, or prior falls or fractures — AGS Beers Criteria, 2023.
+> Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 Incontinence with a distended bladder signals overflow leakage, which storage drugs worsen. Prompt urologic referral is needed for **urinary retention (PVR above 250–300 mL)** or these complications:
 
@@ -206,7 +206,7 @@ Acute urinary retention needs urgent catheterization. Starting alfuzosin, tamsul
 
 All α1-blockers, especially tamsulosin, can cause **intraoperative floppy iris syndrome (IFIS)**. Stopping the drug does not reliably remove this risk. Alert the cataract surgeon to any current or prior exposure.
 
-> Current practice (not the book): Avoid starting an α1-blocker before scheduled cataract surgery, and tell the ophthalmologist about α1-blocker use — EAU male LUTS guideline, 2026.
+> Current practice (not the book): Exam: before planned cataract surgery, warn a man starting an α-blocker about floppy iris and send him to discuss it with the ophthalmologist; now: do not start the α-blocker before the surgery. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
 
 ### 5α-Reductase inhibitors for enlarged prostates
 
@@ -220,23 +220,19 @@ In REDUCE (Reduction by Dutasteride of Prostate Cancer Events), 4-year progressi
 
 Because 5-ARIs lower PSA by 40%–60%, establish a new PSA baseline after at least 6 months. Sexual dysfunction with finasteride is 8 percentage points higher than with placebo (absolute difference). These include reduced libido (~6%), impotence (~8%), decreased ejaculate volume, and gynecomastia.
 
-Cohort data on depression conflict, and no link exists with osteoporosis or hip fracture. The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. However, with longer follow-up the excess was no longer statistically significant, and overall and prostate cancer mortality did not differ. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
-
-> Current practice (not the book): A European Medicines Agency (EMA) review confirmed suicidal ideation as an adverse effect of finasteride (frequency unknown) — EMA, 2025.
+No link exists with osteoporosis or hip fracture, and cohort data on depression conflict; finasteride can cause suicidal thoughts, so tell the patient to report any mood change<span class="study-source-link"> (European Medicines Agency, 2025)</span>. The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. However, with longer follow-up the excess was no longer statistically significant, and overall and prostate cancer mortality did not differ. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
 
 ### Phosphodiesterase type 5 inhibitors, bladder relaxants, and phytotherapy
 
-Daily tadalafil 5 mg treats LUTS and erectile dysfunction (ED) together, whereas nitrates are strictly contraindicated. Adding a phosphodiesterase type 5 (PDE5) inhibitor to an α-blocker adds only ~1.7 IPSS points while increasing hypotension. This gain is below the 3-point clinical threshold. Short-term trials of add-on antimuscarinics or mirabegron generally enrolled men with PVR below 200 mL.
+Daily tadalafil 5 mg treats LUTS and erectile dysfunction (ED) together, whereas nitrates are strictly contraindicated. Adding a phosphodiesterase type 5 (PDE5) inhibitor to an α-blocker adds only ~1.7 IPSS points while increasing hypotension. This gain is below the 3-point clinical threshold, so the book says not to combine them; European guidance allows the pair, mainly for men who also want better erections<span class="study-source-link"> (EAU, 2026)</span>. Short-term trials of add-on antimuscarinics or mirabegron generally enrolled men with PVR below 200 mL.
 
-> Current practice (not the book): Guidelines recommend β3-agonist monotherapy for moderate-to-severe storage symptoms and avoid antimuscarinics when PVR exceeds 150 mL. An α1-blocker plus a PDE5 inhibitor is allowed when erectile improvement is desired — EAU male LUTS guideline, 2026.
+> Current practice (not the book): Exam: for storage symptoms give mirabegron or vibegron only together with an α-blocker; alone they are not effective. Now: either one alone is recommended for moderate-to-severe storage symptoms. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
 
-Trials of saw palmetto show no consistent advantage over placebo for moderate-to-severe LUTS. Several investigational approaches also remain unproven:
+Trials of saw palmetto show no consistent advantage over placebo for moderate-to-severe LUTS; only a hexane extract, with modest benefit at most, is an option for men who want to avoid sexual side effects<span class="study-source-link"> (EAU, 2026)</span>. Several investigational approaches also remain unproven, and injections into the prostate should not be offered<span class="study-source-link"> (EAU, 2026)</span>:
 
 - α1D antagonists and calcitriol analogs
 - Intraprostatic botulinum toxin
 - Fexapotide triflutate and cetrorelix
-
-> Current practice (not the book): Hexane-extracted *Serenoa repens* (saw palmetto) may be offered with modest benefit to men avoiding sexual side effects. Intraprostatic injections are not offered — EAU male LUTS guideline, 2026.
 
 <p class="section-sources">Sources: <a href="?chapter=38#p564">Hazzard pp. 564–568</a>, <a href="?chapter=38#book-table-38-6">Table 38-6</a>; Flomax label, 2024 (α1A share); Proscar label, 2026 (enzyme type, PLESS rates, PSA rebaseline, prevention); Cialis label, 2026 (nitrates); EAU male LUTS guideline, 2026 (40 mL cutoff, peak flow, acute retention); <a href="https://pubmed.ncbi.nlm.nih.gov/24913721/">Fisher et al. Cochrane 2014</a> (trial without catheter)</p>
 
@@ -255,17 +251,13 @@ Men over 80 experience more early (30%–40%) and late (13%–22%) complications
 | Laser enucleation | Enucleates adenoma for morcellation | Treats even very large glands |
 | Simple prostatectomy | Open or endoscopic enucleation for glands > 60 mL (current guidelines > 80 mL if enucleation unavailable) | Higher morbidity than endoscopic options; reserved for very large glands |
 | Transurethral incision | Incises bladder neck in small glands (< 30 mL) | Less bleeding and shorter procedure than TURP |
-| Prostatic urethral lift | Suture implants retract obstructing lobes | Preserves ejaculation better than TURP, with smaller symptom and flow gains |
-
-> Current practice (not the book): Prostatic urethral lift has higher 4-year retreatment than TURP (16.1% vs 7.5%). Offer it for prostates under 70 mL without a middle lobe to preserve ejaculation — EAU male LUTS guideline, 2026.
+| Prostatic urethral lift | Suture implants retract obstructing lobes; for glands < 70 mL without a middle lobe<span class="study-source-link"> (EAU, 2026)</span> | Preserves ejaculation better than TURP, with smaller symptom and flow gains and more repeat surgery in the long term<span class="study-source-link"> (EAU, 2026)</span> |
 
 ### Abandoned procedures and prevention
 
-Transurethral needle ablation gave less durable relief than TURP, while microwave thermotherapy and urethral stents lack efficacy. Reserve stents only for high-risk men with recurrent AUR unfit for surgery or chronic catheterization. Stents carry high risks of migration, infection, stricture, and encrustation.
+Transurethral needle ablation gave less durable relief than TURP, while microwave thermotherapy and urethral stents lack efficacy; newer minimally invasive options are water vapor thermal therapy, Aquablation (a robotic water jet), and prostatic artery embolization<span class="study-source-link"> (AUA, 2023; EAU, 2026)</span>. Reserve stents only for high-risk men with recurrent AUR unfit for surgery or chronic catheterization. Stents carry high risks of migration, infection, stricture, and encrustation.
 
 Physical activity, a low-meat, vegetable-rich diet, and managing obesity and diabetes link observationally to lower BPH risk. However, no intervention trials support prevention.
-
-> Current practice (not the book): Newer minimally invasive options include water vapor thermal therapy, Aquablation, prostatic artery embolization, and temporary implanted devices. The AUA BPH guideline removed statements on transurethral needle ablation and microwave thermotherapy — AUA BPH guideline amendment.
 
 <p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a>; AUA BPH guideline amendment 2023 (PMID 37706750) &amp; 2026 Part III (PMID 42095468).</p>
 

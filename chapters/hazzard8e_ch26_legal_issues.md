@@ -68,6 +68,13 @@ In a private civil lawsuit predicated on a theory of professional negligence, th
 
 *TABLE 26-1 ■ ELEMENTS OF A PROFESSIONAL NEGLIGENCE CLAIM*
 
+| |
+|---|
+| 1. Duty owed by professional/provider to the patient |
+| 2. Breach or violation of duty |
+| 3. Damage or injury to the patient |
+| 4. Causal (both general and proximate) link between the professional/provider breach of duty and the injury suffered by the patient |
+
 Second, the plaintiff must present sufficient evidence that the professional/provider breached or violated the appropriate standard of care within the professional relationship. The professional/provider does not guarantee particular results, let alone perfection. By the same token, it is not enough for professionals/providers to “do their best” if their conduct does not rise to the applicable level of care, even when the errors or omissions were unintentional (ie, negligent). How the law determines the applicable level of professional care is discussed below.
 
 The third element a medical malpractice plaintiff is required to prove is the occurrence of some financially compensable injury or damage. Besides special or economic (pecuniary) damages that include such quantifiable items as lost income and past and future health care–related costs, plaintiffs may be awarded general or noneconomic (nonpecuniary) damages for such difficult to quantify things as pain and suffering, mental anguish, grief, and other emotional complaints. In the past few decades, some juries have become more willing to award substantial noneconomic damages to older patients claiming medical negligence that <a id="p363"></a>**[p. 363]** has caused, for example, loss of function such as the ability to ambulate, drive, or toilet independently, chronic physical pain, diminution in mental capacity, or loss of ability to engage in sexual relations. In very rare circumstances, punitive or exemplary damages may be awarded over and above compensatory damages, where the defendant’s conduct has been not merely negligent, but reckless or malicious. For example, a jury might award punitive damages when it finds that a patient developed serious pressure ulcers because of a hospital’s or nursing home’s demonstrated ongoing pattern of neglect. Liability insurance policies purchased by health professionals (or purchased for them by their employers) ordinarily do not cover punitive damages.
@@ -87,6 +94,17 @@ When a reasonableness standard is imposed on malpractice defendants, expert witn
 ![Table 26-2](hazzard8e_ch26_table-26-2_p363.webp)
 
 *TABLE 26-2 ■ PROOF OF THE STANDARD OF REASONABLE CARE UNDER THE CIRCUMSTANCES*
+
+| |
+|---|
+| 1. Expert testimony about appropriate care |
+| 2. Professional codes of ethics |
+| 3. Medical journal literature |
+| 4. Textbooks (learned treatises) |
+| 5. *Physician’s Desk Reference* (PDR) and pharmaceutical package inserts (PPIs) |
+| 6. Relevant statutes or regulations |
+| 7. Voluntary accreditation standards |
+| 8. Clinical practice guidelines or parameters |
 
 Leaders in health care delivery and financing acknowledge that a good deal of routine medical practice has long been predicated more on habit and inertia than on solid empirical evidence establishing clinical efficacy. Out of a concern about both wasteful resource usage and the quality of patient care, professional organizations and <a id="p364"></a>**[p. 364]** specialty societies, including the American Geriatrics Society and the Society for Post-Acute and Long-Term Care Medicine (AMDA), governmental agencies led by the federal Agency for Healthcare Research and Quality (AHRQ), and the Patient-Centered Outcomes Research Institute (PCORI), independent bodies such as the U.S. Preventive Services Task Force, and individual institutions and agencies in the United States and elsewhere have engaged in a concerted movement to develop, collect, and disseminate to practicing clinicians a variety of evidence-based CPGs or parameters to educate practitioners about whether particular diagnostic or therapeutic interventions have actually been demonstrated to produce desired health benefits for patients. The Institute of Medicine has defined CPGs as “systematically developed statements to assist practitioner and patient decisions about appropriate health care for specific clinical circumstances.” Deviations from relevant CPGs may be permissible in the case of particular patients, but the health professional should document the justification for such deviation.
 
@@ -112,6 +130,12 @@ First, the patient’s participation in the decision-making process and final de
 
 *TABLE 26-3 ■ ELEMENTS OF LEGALLY VALID MEDICAL DECISION-MAKING*
 
+| |
+|---|
+| 1. Voluntary |
+| 2. Informed<br>a. Diagnosis or nature of the problem<br>b. Expected benefits<br>c. Risks<br>d. Alternatives, including complementary and alternative interventions<br>e. Risks and benefits of refusal<br>f. Cost implications<br>g. Level of uncertainty |
+| 3. Competent/capable decision maker |
+
 In terms of the informed component of informed consent, there are two competing standards for determining how much information about a proposed medical intervention must be shared with the patient in advance. The medical custom or reasonable professional standard <a id="p365"></a>**[p. 365]** requires the disclosure of information that an objective reasonable, prudent professional would disclose under similar circumstances. By comparison, the materiality or patient orientation standard compels the sharing of information that might make a difference or be material in the decision-making process of a reasonable patient in similar circumstances. The states are approximately evenly split between these two competing standards of information disclosure.
 
 Under either, the materiality or the reasonable professional standard, the basic components of information disclosure implicated by the professional’s fiduciary or trust obligations include the following: diagnosis or nature of the patient’s medical problem; nature and purposes (expected benefits) of the proposed interventions; reasonably foreseeable risks associated with the intervention, specifically, the likelihood of a risk materializing and the severity if it does occur; reasonable alternative interventions and their anticipated risks and benefits; and the reasonably foreseeable risks and benefits of not undergoing the proposed intervention. Other informational items that a health professional should seriously consider disclosing to the patient are complementary medicine alternatives, which are increasingly popular with older individuals; cost ramifications to the patient of proposed alternatives; professional-specific information pertinent to the particular intervention (eg, the professional’s own track record with the particular intervention or financial incentives the professional has regarding the patient’s course of care); and the level of uncertainty within the medical community concerning the particular intervention.
@@ -129,6 +153,14 @@ Assessing decisional capacity entails a functional inquiry. Among the basic ques
 ![Table 26-4](hazzard8e_ch26_table-26-4_p365.webp)
 
 *TABLE 26-4 ■ COMPONENTS OF FUNCTIONAL ASSESSMENT OF DECISIONAL CAPACITY*
+
+| |
+|---|
+| 1. Ability to communicate decisions |
+| 2. Ability to give reasons for decisions |
+| 3. Reasons given are logical and factually accurate |
+| 4. Appreciation of ramifications |
+| 5. Comprehension of ramifications |
 
 A patient’s present cognitive and emotional capacity should be evaluated on a decision-specific, rather than a global or all-or-nothing, basis. A patient may be capable of making some kinds of decisions, but not others; partial or limited capacity, especially with adequate assistance and support by family or friends, is possible even when total capacity is not. Moreover, capacity may fluctuate within a specific patient according to variables such as time of day, day of the week, physical location, acute and transient physical problems, other persons available to support or coerce the patient’s choice, and medication reactions. Older individuals may be especially vulnerable to fluctuations in capacity induced by these factors. Some of these factors <a id="p366"></a>**[p. 366]** may be susceptible to manipulation by caregivers (eg, by changing timing of drug administration) so that discussions with the patient (rather than or in addition to the surrogate) about the care plan can take place under the most lucid circumstances possible.
 
@@ -161,6 +193,14 @@ However, numerous exceptions to the general confidentiality rule have been recog
 ![Table 26-5](hazzard8e_ch26_table-26-5_p367.webp)
 
 *TABLE 26-5 ■ EXCEPTIONS TO THE DUTY OF CONFIDENTIALITY*
+
+| |
+|---|
+| 1. Patient permission (waiver) |
+| 2. Danger to others |
+| 3. Mandatory or permissive reporting statutes |
+| 4. Legal process (court order) |
+| 5. “Treatment, payment, and health care operations” (HIPAA) |
 
 Second, the usual confidentiality duty may be outweighed in situations of jeopardy to innocent, at-risk third parties, such as happens when a patient with serious sensory or cognitive impairments insists on continuing to drive an automobile or maintain loaded firearms in the home for protection against intruders. Particular details regarding methods for the health professional to discharge the responsibility to report a credible threat of harm to public health or law enforcement authorities vary on the basis of state statutory and case law.
 

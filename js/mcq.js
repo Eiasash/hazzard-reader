@@ -421,13 +421,38 @@ window.HazzardMCQ = (() => {
   const SETTINGS_KEY='hazzard-practice-settings-v1',PLACE_KEY='hazzard-practice-place-v1';
   const settingNames=['includeStandout','shufflePastOptions','generatedSelected','drillSelected'];
   const defaultPracticeSettings=()=>({version:1,includeStandout:false,shufflePastOptions:true,generatedSelected:true,drillSelected:true,at:0});
-  function validSettings(v){return v!==null&&typeof v==='object'&&v.version===1&&settingNames.every(k=>typeof v[k]==='boolean')&&Number.isFinite(v.at)&&v.at>=0;}
+  function validSettings(v){return v!==null&&typeof v==='object'&&v.version===1&&settingNames.every(k=>typeof v[k]==='boolean')&&(v.practiceLanguage===undefined||['he','en'].includes(v.practiceLanguage))&&Number.isFinite(v.at)&&v.at>=0;}
   function settingsFromRaw(raw){try{const v=JSON.parse(raw);return validSettings(v)?v:null;}catch{return null;}}
   function readSettings(){return settingsFromRaw(localStorage.getItem(SETTINGS_KEY))||defaultPracticeSettings();}
-  const mergeSettings=(a,b)=>!validSettings(a)?b:!validSettings(b)||a.at>=b.at?a:b;
-  let {shufflePastOptions}=readSettings();
+  function mergeSettings(a,b){
+    const settings=!validSettings(a)?b:!validSettings(b)||a.at>=b.at?a:b;
+    if(!settings||!a?.practiceLanguage&&!settings.practiceLanguage)return settings;
+    const next={...settings};
+    if(a?.practiceLanguage)next.practiceLanguage=a.practiceLanguage;
+    else delete next.practiceLanguage;
+    return next;
+  }
+  let {shufflePastOptions,practiceLanguage}=readSettings();
+  // Only the displayed strings change. Ordering, grading and the wording token
+  // are all calculated from the original practice record and its option indexes.
+  let markLanguage;
+  function showMarkLanguage(id,lang){
+    markLanguage=id&&['he','en'].includes(lang)?{id,lang}:null;
+  }
+  function displayQuestion(q,lang){
+    const stem=q?.he?.q||q?.heStem;
+    if(q?.inHebrew)return lang==='en'?q.original:q;
+    lang??=markLanguage&&markLanguage.id===q?.id?markLanguage.lang:practiceLanguage;
+    return !stem||lang==='en'?q:
+      {...q,q:stem,o:q.he?.o||q.o,inHebrew:true,original:q};
+  }
+  function switchLanguage(){
+    HazzardStorage.setItem(SETTINGS_KEY,JSON.stringify({...readSettings(),practiceLanguage:(markLanguage?.lang||practiceLanguage)==='en'?'he':'en'}));
+    showMarkLanguage(null);
+    refreshSettings();
+  }
   function refreshSettings(){
-    ({shufflePastOptions}=readSettings());
+    ({shufflePastOptions,practiceLanguage}=readSettings());
     dispatchEvent(new Event('hazzard-practice-settings-change'));
     dispatchEvent(new Event('hazzard-review-change'));
   }
@@ -458,8 +483,9 @@ window.HazzardMCQ = (() => {
   // and their reviews). pick: the option chosen (undefined when none); shown: right and wrong are revealed; locked:
   // the choice can no longer change; attr: the choice's data attribute (option on question screens, choice in past papers).
   function optionRowsHTML({q,order=q.o.map((_,i)=>i),accepted=q.accepted||[q.c],pick,shown=false,locked=false,crossed=()=>false,attr='option'}){
+    q=displayQuestion(q);
     const script=questionScript(q),letters=script.letters;
-    const table=q.optionTable;
+    const table=q.inHebrew?null:q.optionTable;
     const cells=row=>row.map(value=>'<bdi dir="auto">'+escape(value)+'</bdi>').join(' ');
     const heading=table?'<div class="mcq-column-heads"><span>'+cells(table.header)+'</span></div>':'';
     return '<div class="mcq-options'+(table?' mcq-tabular':'')+'" role="group" aria-label="Answer options" dir="'+script.dir+'" lang="'+script.lang+'">'+heading+order.map((i,display)=>{
@@ -500,10 +526,11 @@ window.HazzardMCQ = (() => {
     }catch{}
   }
   function questionScript(q){
+    q=displayQuestion(q);
     const text=plainText(q.q).replace(/<[^>]+>/g,'');
     const hebrew=(text.match(/[א-ת]/g)||[]).length;
     const latin=(text.match(/[A-Za-z]/g)||[]).length;
-    const isHebrew=hebrew>0&&(hebrew>=latin/3||/^\s*[^A-Za-zא-ת]*[א-ת]/u.test(text));
+    const isHebrew=q.inHebrew||hebrew>0&&(hebrew>=latin/3||/^\s*[^A-Za-zא-ת]*[א-ת]/u.test(text));
     // Longer questions use letters for every option.
     if(q.o?.length>5)return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדהוזחטי'}:{dir:'ltr',lang:'en',letters:'ABCDEFGHIJ'};
     return isHebrew?{dir:'rtl',lang:'he',letters:'אבגדה'}:{dir:'ltr',lang:'en',letters:'ABCDE'};
@@ -555,6 +582,7 @@ window.HazzardMCQ = (() => {
   }
   // The same order wherever the question opens. A full past paper keeps the printed order.
   function optionOrder(q){
+    q=q.original||q;
     const order=q.o.map((_,i)=>i);
     if(q.sourceOptionOrder||linkedOptions(q)||q.kind==='past'&&!shufflePastOptions)return order;
     const numeric=numericChoices(q.o,order,q.kind==='past');
@@ -856,6 +884,15 @@ window.HazzardMCQ = (() => {
     const random=seededRandom(seed),selected=[],picked=new Map();
     const known=Object.values(shares).filter(n=>n>0),floor=known.length?Math.min(...known)/2:1;
     const share=chapter=>shares[chapter]>0?shares[chapter]:/^ima-/.test(chapter)&&shares.articles>0?shares.articles:floor;
+    // Among equally eligible members of the selected chapter or weak rank,
+    // prefer available translations. Source shares and chapter weights stay fixed.
+    const choose=group=>{
+      const bilingual=group.filter(q=>q.heStem||q.he);
+      const eligible=bilingual.length?bilingual:group;
+      const q=eligible[Math.floor(random()*eligible.length)];
+      group.splice(group.indexOf(q),1);
+      return q;
+    };
     const take=(pool,n)=>{
       const groups=new Map();
       for(const q of pool){
@@ -867,7 +904,7 @@ window.HazzardMCQ = (() => {
         let ticket=random()*weights.reduce((sum,row)=>sum+row.weight,0);
         const {chapter}=weights.find(row=>(ticket-=row.weight)<0)||weights.at(-1);
         const group=groups.get(chapter);
-        selected.push(group.splice(Math.floor(random()*group.length),1)[0]);
+        selected.push(choose(group));
         picked.set(chapter,(picked.get(chapter)||0)+1);
         if(!group.length)groups.delete(chapter);
         n--;
@@ -882,7 +919,7 @@ window.HazzardMCQ = (() => {
       for(let left=Math.min(weakSlots,n);left>0&&ranks.some(rank=>byRank.get(rank).length);){
         for(const rank of ranks){
           const group=byRank.get(rank);if(left<=0||!group.length)continue;
-          const q=group.splice(Math.floor(random()*group.length),1)[0];
+          const q=choose(group);
           const key=String(studyChapter(q)??'');
           selected.push(q);picked.set(key,(picked.get(key)||0)+1);left--;
         }
@@ -1135,6 +1172,21 @@ window.HazzardMCQ = (() => {
     menu:({rows,unansweredOnly,answers,questionOf})=>unansweredOnly?unanswered(rows,answers,questionOf):rows,
     // A current wording without a grade is eligible for Today and Next.
     todayNew:({candidates,count,day,run,topics,weakSlots,prior})=>drawTodayNew(candidates.filter(dailyEligible),count,day,run,topics,weakSlots,prior),
+    // Take a short sitting only from unfilled Today slots. Its existing
+    // draw already accounts for weak topics, paper shares and twin questions.
+    quickFour:({rows,review,done})=>{
+      const open=rows.filter(q=>!done(q)),due=open.filter(review),fresh=open.filter(q=>!review(q));
+      const chosen=due.slice(0,1),places=Math.min(4-chosen.length,fresh.length);
+      if(places){
+        const past=fresh.filter(q=>q.kind==='past'),practice=fresh.filter(q=>q.kind==='practice');
+        const group=practice.filter(lawOrArticle);
+        const papers=Math.min(places-Number(group.length>0),Math.round(places*past.length/fresh.length));
+        const written=[...group.slice(0,1),...practice.filter(q=>!lawOrArticle(q)),...group.slice(1)];
+        chosen.push(...written.slice(0,places-papers),...past.slice(0,papers));
+      }
+      chosen.push(...due.slice(1,5-chosen.length));
+      return chosen.map(q=>q.id);
+    },
     // Today's reviews: the due questions, topics interleaved, in the day's seeded order.
     todayReviews:({questions,day,run,previous})=>drawTodayReviews(questions.filter(inSyllabusMix),day,run,previous),
     // Today's review batch for the day (the run's own list after Start today again).
@@ -1427,7 +1479,7 @@ window.HazzardMCQ = (() => {
     writeCursor,pick,servable,explanationSection,finishExplanation,
     get activeTrack(){return activeTrack;},set activeTrack(value){activeTrack=value;}
   };
-  return {escape,record,questionId,stoppedTest,pressedControl,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
+  return {escape,record,displayQuestion,switchLanguage,showMarkLanguage,questionId,stoppedTest,pressedControl,answerLabels,answered,measure,standing,firstAttempt,legacyCredit,answeredToday,dailyScore,attemptsLabel,gradesSaved,pick,inSyllabusMix,dailyEligible,lawOrArticle,separateReviews,decisionGroup:id=>decisionFor.get(id),pastShare,unseenPool,todayQuestions,todayOrder,servable,unanswered,noMatches,NEVER_ANSWERED,unansweredToggle,questionMenu,shuffle,topicName,questionNotes,overdueLine,reviewRemoveLine,sourceLine,bindSourceReturn,summaryPassage,chapterLabel,crossHint,showCrossed,optionRowsHTML,answerOverview,publishTodayProgress,CURSORS_KEY,get failedErrorNoteIds(){return [...failedNotes.keys()]},get failedErrorDrafts(){return Object.fromEntries([...failedNotes].filter(([,draft])=>draft))},clearFailedErrorNote,questionScript,sessionURL,setURL,openedFromList,openPreview,LOG_KEY,BAD_KEY,emptyLog,emptyBad,validLog,validBad,mergeLog,mergeBad,readBad,bad,badItems,rawValue,currentAnswers,logAction,appendLog,persistedAnswer,retired,noteRetired,hasHistory,sourceTitle,SETTINGS_KEY,PLACE_KEY,validPracticePlace,validSettings,defaultPracticeSettings,settingsFromRaw,readSettings,mergeSettings,refreshSettings,readPracticePlace,rememberPractice,practiceURL,SAVED_KEY,emptySaved,validSaved,mergeSaved,readSaved,setSaved,savedQuestions,savedOn,revisionButtons,revisionStatus,mountQuestionControls,optionOrder,linkedOptions,explanationText,explanationHTML,explanationReviewHTML,explanationSection,finishExplanation,excluded:retired,rich,stemHTML,questionImagesHTML,membership,studyChapter,chapterMembership,readStore,sourceLabel,KEY,PAPER_KEY,FLAGS_KEY,GENERATED_FLAGS_KEY,validGeneratedFlags,SYSTEM_KEY,VIEW_KEY,validView,mergeView,MIGRATION_KEY,loadAliases,migrateSaved,migrateValue,currentId,validSystem,mergeSystem,validStore,validPaper,validFlags,mergeStore,mergePaper,mergeFlags,readPaper,preload,createViewport,mount};
 })();
 
 /* Answer-key anchors share the reader's range renderer and toolbar. Chapter

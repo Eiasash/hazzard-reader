@@ -72,6 +72,16 @@ Depending on the place of acquisition, pneumonia is classified as either CAP or 
 
 **Table 105-1 — Specific risk factors for hospital-acquired pneumonia**
 
+| | ASSOCIATED RISK FACTORS |
+|---|---|
+| Multidrug-resistant pathogen | • Previous antibiotic treatment<br>• Hospitalization > 5 d in the previous 90 d<br>• Increased resistance rate in the hospital<br>• Residence in a nursing home<br>• Home intravenous treatment (including antibiotics)<br>• Chronic dialysis<br>• Active wound care<br>• Contact with a patient infected by a multidrug-resistant pathogen<br>• Immunosuppressive disease and/or immunosuppressive therapy |
+| Bacilli gram negative | • Underlying disease<br>• Functional impairment |
+| *Pseudomonas*, multidrug-resistant bacilli | • Recent intensive care unit admission<br>• Previous antibiotic treatment<br>• Chronic corticosteroid therapy<br>• Structural lung disease<br>• Late-onset nosocomial pneumonia |
+| *Legionella* spp | • Chronic corticosteroid therapy<br>• Hematologic cancer<br>• Contact with contaminated water<br>• Previous cases of nosocomial pneumonia caused by *Legionella* spp |
+| *Staphylococcus aureus* | • Recent intensive care unit admission<br>• Previous influenza<br>• Colonization or prevalence of methicillin-resistant strains<br>• Traumatic brain injury<br>• Coma<br>• Diabetes mellitus<br>• Renal failure |
+| *Aspergillus* spp | • Chronic corticosteroid therapy |
+| Anaerobic organisms | • Poor oral hygiene<br>• Decreased level of consciousness<br>• Manipulation of the airway<br>• Recent abdominal surgery |
+
 <a id="p1682"></a>**[p. 1682]**
 
 Health care–associated pneumonia (HCAP) can be defined as pneumonia that occurs in patients who meet one of the following criteria: (1) hospitalization for 2 days or more in the preceding 90 days; (2) residence in a nursing home or extended care facility; (3) home infusion therapy (including antibiotics); (4) chronic dialysis within 30 days; (5) home wound care; or (6) family member with multidrug-resistant pathogen. However, this concept is currently under some scrutiny. Evidence provided by two large retrospective observational studies that included patients from the United States showed that those who met one of these criteria had a higher prevalence of pneumonia caused by MRSA or resistant GNB, such as Ps. These results have not been confirmed in studies carried out in European countries. Further, it has been documented that up to 50% of patients with pneumonia attending the emergency department may met criteria for HCAP and only 10% to 30% of these patients have infections caused by resistant bacteria. Therefore, the use of such criteria with high sensitivity and limited specificity may lead to excessive utilization of broad spectrum antimicrobials, unnecessary costs and an increased prevalence of resistant bacteria. Finally, the concept of HCAP does not take into account the severity of the disease, and it is well known that resistant bacteria appear most frequently in patients with severe disease. In conclusion, though widely employed and specifically identified in many guidelines, the HCAP concept lacks the necessary precision to identify a profile of patients at risk of infection by resistant organisms, and therefore an etiologic approach is recommended by many authors based on individual risk factors for infection caused by resistant organisms and severity of disease.
@@ -87,6 +97,13 @@ Colonization of the oropharynx may favor pneumonia due to unusual microorganisms
 ![Table 105-2](hazzard8e_ch105_table105-2_p1682.webp)
 
 **Table 105-2 — Risk factors for infection by less common pathogens**
+
+| MICROORGANISM | RISK FACTORS |
+|---|---|
+| *Pseudomonas aeruginosa* | • Severe COPD with FEV<sub>1</sub> < 35%<br>• COPD > 4 cycles of antibiotic treatment in the last year<br>• Bronchiectasis with previous colonization<br>• Nasogastric enteral feeding<br>• Intensive care unit admission |
+| *Enterobacteriaceae* and/or anaerobic organisms | • Functional impairment<br>• Risk factors for aspiration<br>• Dysphagia<br>• Gastroesophageal reflux<br>• History of vomiting<br>• Cerebrovascular diseases<br>• Dementia<br>• Periodontal disease<br>• Poor oral hygiene |
+| Extended-spectrum β-lactamase–producing *Enterobacteriaceae* | • Previous antibiotic<br>• Hemodialysis<br>• Long-term indwelling urinary catheter<br>• Residence in long stay center<br>• Recent hospitalization<br>• Diabetes mellitus<br>• Recurrent urinary tract infections |
+| *S aureus* resistant to methicillin | • Undergoing care for bedsores or wounds<br>• Clinically serious illness + recent hospitalization + prior intravenous antibiotics + institutionalization<br>• Previous colonization<br>• Superinfection of pneumonia virus influenza during influenza epidemic |
 
 <a id="p1683"></a>**[p. 1683]**
 
@@ -105,6 +122,25 @@ Viral etiologies are increasingly recognized with wider utilization of PCR-based
 ![Table 105-3](hazzard8e_ch105_table105-3_p1683.webp)
 
 **Table 105-3 — Clinical and epidemiologic conditions related to specific pathogens**
+
+| CLINICAL AND EPIDEMIOLOGIC CONDITION | ETIOLOGY |
+|---|---|
+| COPD, tobacco addiction | *S pneumoniae*, *H influenzae*, *C pneumoniae*, *L pneumophila* |
+| Bronchiectasis, cystic fibrosis | *P aeruginosa*, *S aureus* |
+| Alcohol intoxication | *S pneumoniae*, *K pneumoniae*, anaerobes, *S aureus* |
+| Prison inmates | *S pneumoniae*, *M tuberculosis* |
+| Contact with birds, fowl, and farm animals | *Chlamydophila psittaci* |
+| Contact with rabbits | *Coxiella burnetii* |
+| Contact with bats or residence in an endemic area | *Histoplasma capsulatum* |
+| Flu epidemic | Virus influenza, *S pneumoniae*, *H influenzae*, *S aureus* |
+| Septic mouth, aspiration | Polymicrobial, anaerobes |
+| Advanced HIV infection | *S pneumoniae*, *H influenzae*, *P jiroveci*, *M tuberculosis* |
+| Intravenous drug users | *S aureus*, anaerobes |
+| Steroid treatment | *S aureus*, *Aspergillus* spp, *L pneumophila* |
+| Comorbidities (diabetes, liver disease, renal failure) | *S pneumoniae*, *H influenzae*, gram-negative bacilli |
+| Recent antibiotic use | *S pneumoniae* resistant, *P aeruginosa* |
+| Exposure to air conditioning, cooling towers | *L pneumophila* |
+| Travel to Southeast Asia | *B pseudomallei*, avian influenza virus |
 
 COPD, chronic obstructive pulmonary disease.
 
@@ -181,6 +217,19 @@ predicting hospital mortality and/or the need for mechanical ventilation or inot
 
 **Table 105-4 — Prognostic scales: CURB-65**
 
+| A POINT IS APPLIED FOR EACH ITEM PRESENT | |
+|---|---|
+| C | Confusion |
+| U | Urea plasmatic > 44 mg/dL (BUN > 20 mg/dL) |
+| R | Respiratory rate ≥ 30 bpm |
+| B | Systolic BP < 90 mm Hg or diastolic BP ≤ 60 mm Hg |
+| 65 | Age ≥ 65 |
+| Score | Stratification |
+| 0 or 1 | Low mortality (0.7%–2.1%). Possible outpatient treatment |
+| 2 | Intermediate mortality (9.2%). Consider hospital treatment |
+| 3 | High mortality (15%). Hospital admission. |
+| 4–5 | Mortality of > 40%. Admission. Consider intensive care unit |
+
 <p data-content-block="how-to-read"><strong>How to read CURB-65</strong></p>
 
 - **What it is for:** a bedside 30-day mortality score for community-acquired pneumonia that decides home versus hospital, with predictive power similar to the Pneumonia Severity Index.
@@ -194,6 +243,17 @@ The detection of frailty and vulnerability by screening scales, such as Identifi
 ![Table 105-5](hazzard8e_ch105_table105-5_p1686.webp)
 
 **Table 105-5 — Prognostic scales: severity of community-acquired pneumonia (SCAP)**
+
+| MAJOR CRITERIA | MINOR CRITERIA |
+|---|---|
+| pH < 7.30 (13 points) | C: confusion (5 points) |
+| pH < 7.30 (13 points) | U: BUN > 30 mg/dL (5 points) |
+| Systolic blood pressure < 90 mm Hg (11 points) | R: breaths per minute > 30 (9 points) |
+| Systolic blood pressure < 90 mm Hg (11 points) | X: multilobar/bilateral chest x-ray (5 points) |
+| Systolic blood pressure < 90 mm Hg (11 points) | O: PaO<sub>2</sub> < 54 mm Hg or PaO<sub>2</sub>/FiO<sub>2</sub> < 250 mm Hg (6 points) |
+| Systolic blood pressure < 90 mm Hg (11 points) | 80: Age ≥ 80 (5 points) |
+
+Low risk: 0–1 (< 10 points); intermediate risk: 2 (10–19 points); high risk: 3–4 (> 20 points).
 
 <p data-content-block="how-to-read"><strong>How to read SCAP</strong></p>
 
@@ -213,6 +273,17 @@ the systemic inflammatory response. Therefore, the probability of bacteremia, th
 
 **Table 105-6 — Prognostic scales: SMART-COP**
 
+| | |
+|---|---|
+| **S** Systolic BP < 90 mm Hg (2 points)<br>**M** Multilobar affectation (1 point)<br>**A** Albumin < 3.5 g/dL (1 point)<br>**R** RR age-adjusted<sup>a</sup> (1 point)<br>**T** Tachycardia ≥ 125 (1 point) | **C** Confusion (1 point)<br>**O** Oxygenation age-adjusted<sup>b</sup> (2 points)<br>**P** pH < 7.35 (2 points) |
+
+<sup>a</sup>< 50 years: ≥ 25/min; ≥ 50 years: ≥ 30/min.
+<sup>b</sup>< 50 years: PaO<sub>2</sub> < 70 mm Hg or oxygen saturation ≤ 93% or PaO<sub>2</sub> / FiO<sub>2</sub> < 333; ≥ 50 years: PaO<sub>2</sub> < 60 mm Hg or oxygen saturation ≤ 90% or PaO<sub>2</sub>/FiO<sub>2</sub> < 250.
+0–2 points: low risk for vasopressor support or intensive respiratory support.
+3–4 points: moderate risk for vasopressor support or intensive respiratory support.
+5–6 points: high risk for vasopressor support or intensive respiratory support.
+≥ 7 points: very high risk for vasopressor support or intensive respiratory support.
+
 <p data-content-block="how-to-read"><strong>How to read SMART-COP</strong></p>
 
 - **What it is for:** predicts the need for intensive respiratory or vasopressor support, so it helps decide on more aggressive treatment; it does not necessarily predict intensive care unit (ICU) admission.
@@ -229,6 +300,15 @@ Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-
 ![Table 105-7](hazzard8e_ch105_table105-7_p1687.webp)
 
 **Table 105-7 — Prognostic scales: ATS/IDSA**
+
+| |
+|---|
+| **MAJOR CRITERIA** |
+| Need for mechanical ventilation<br>Septic shock |
+| **MINOR CRITERIA** |
+| Systolic blood pressure < 90 mm Hg requiring fluid<br>Multilobar involvement (≥ 2 lobes) or progression<br>Respiratory rate ≥ 30 bpm<br>Confusion<br>Urea ≥ 45 mg/dL<br>PaO<sub>2</sub>/FiO<sub>2</sub> ≤ 250<br>Leukopenia < 4000/mm<sup>3</sup><br>Thrombocytopenia < 100,000/mm<sup>3</sup><br>Hypothermia (temperature < 97°F or 36°C)<br>Metabolic acidosis<br>Lactate > 3 mmol/L or > 27 mg/dL<br>Hyponatremia<br>Hyperglycemia in nondiabetic<br>Alcohol intake |
+
+ICU admission if one major or three minor criteria are met.
 
 <p data-content-block="how-to-read"><strong>How to read the ATS/IDSA severe pneumonia criteria</strong></p>
 
@@ -261,15 +341,41 @@ monitoring of clinical, functional, and cognitive areas and interventions to res
 
 **Table 105-8 — Treatment of community-acquired pneumonia in older adults**
 
+| | SCENARIO | TREATMENT |
+|---|---|---|
+| Patient without frailty | Outpatient treatment | Amoxicillin/clavulanate or second-generation cephalosporin<br>+<br>Azithromycin or fluoroquinolone |
+| Patient without frailty | Inpatient treatment | Amoxicillin/clavulanate or ceftriaxone or cefotaxime or ceftaroline<br>+<br>Azithromycin or fluoroquinolone |
+| Patient without frailty | Severe pneumonia | Ceftriaxone or cefotaxime or ceftaroline or ertapenem<br>+ Azithromycin or fluoroquinolone<br>± Linezolid<sup>a</sup> or vancomycin<sup>a</sup><br>± Antipseudomonal β-lactam<sup>b</sup><br>± Oseltamivir<sup>c</sup> |
+| Patient with frailty | Prefrailty<sup>d</sup> | Amoxicillin/clavulanate or ceftriaxone or cefotaxime or ceftaroline<br>+<br>Azithromycin or fluoroquinolone |
+| Patient with frailty | Frail | Ertapenem<br>or<br>Amoxicillin/clavulanate<sup>e</sup><br>or<br>Ceftriaxone + clindamycin<sup>e</sup> |
+
+<sup>a</sup>If there are risk factors for *Staphylococcus aureus*.
+<sup>b</sup>If there are risk factors for infection by *Pseudomonas aeruginosa*.
+<sup>c</sup>Assess if influenza is epidemic in the community.
+<sup>d</sup>Be particularly cautious rating risk factors of microaspiration and multiresistant bacteria.
+<sup>e</sup>Consider local resistance rates of *Enterobacteriaceae* to amoxicillin/clavulanate and ceftriaxone; and anaerobes to clindamycin.
+
 ![Table 105-9](hazzard8e_ch105_table105-9_p1688.webp)
 
 **Table 105-9 — Directed antibiotic treatment in pneumonia for specific pathogens**
+
+| MICROORGANISMS | TREATMENT |
+|---|---|
+| *Enterobacteriaceae*/anaerobes | Ertapenem<br>or<br>Amoxicillin/clavulanate<sup>a</sup><br>or<br>Ceftriaxone + clindamycin<sup>a</sup> |
+| Extended-spectrum β-lactamase–producing *Enterobacteriaceae* | Ertapenem |
+| *Staphylococcus aureus* methicillin resistant | Add linezolid or vancomycin to chosen treatment |
+| *Pseudomonas aeruginosa* | Piperacillin/tazobactam<br>or<br>Imipenem or meropenem<br>or<br>Cefepime<br>+<br>Levofloxacin or ciprofloxacin<br>or<br>Amikacin or tobramycin |
 
 > Current practice (not the book): for ESBL-producing Enterobacterales outside the urinary tract a carbapenem is preferred (ertapenem, meropenem or imipenem; meropenem or imipenem in critical illness or hypoalbuminemia), and IDSA does not suggest piperacillin-tazobactam or cefepime even when susceptible, whereas the European ESCMID 2022 MDR Gram-negative guideline (Paul et al., Clin Microbiol Infect 2022) similarly recommends a carbapenem for severe ESBL-E infections but suggests piperacillin-tazobactam, amoxicillin-clavulanate, or a quinolone for low-risk non-severe infections; for P. aeruginosa that tests susceptible, a non-carbapenem β-lactam (aztreonam, cefepime, ceftazidime or piperacillin-tazobactam) or a fluoroquinolone is favoured over a carbapenem, and in bacteremia most recent observational studies find one active β-lactam as efficacious as a combination (Harrison 22e, p1309) — [IDSA guidance on antimicrobial-resistant gram-negative infections, 2026](https://www.idsociety.org/practice-guideline/amr-guidance/); ESCMID 2022 MDR Gram-negative guideline.
 
 ![Table 105-10](hazzard8e_ch105_table105-10_p1688.webp)
 
 **Table 105-10 — Empirical antibiotic treatment for hospital-acquired pneumonia (HAP)**
+
+| | |
+|---|---|
+| Group I early HAP (< 5 d) without risk factors | Ceftriaxone or cefotaxime or ceftaroline<br>or<br>Fluoroquinolone |
+| Group II late HAP (≥ 5 d) or with risk factors | Ceftazidime or cefepime or imipenem or meropenem or piperacillin/tazobactam<br>+<br>Ciprofloxacin or levofloxacin or amikacin or tobramycin<br>±<br>Linezolid or vancomycin |
 
 In moderate-severe frailty, the invasive diagnostic and therapeutic procedures depend on individual goals and the site of care. Furthermore, these patients usually have severe
 
@@ -280,6 +386,26 @@ comorbidity and polypharmacy, making them more vulnerable to the occurrence of a
 ![Table 105-11](hazzard8e_ch105_table105-11_p1689.webp)
 
 **Table 105-11 — Dosage of the main antibiotics used in pneumonia**
+
+| ANTIBIOTIC | DOSE | DOSE IN RENAL INSUFFICIENCY (mL/min) | |
+|---|---|---|---|
+| Amikacin | 15–20 mg/kg/24 h | 60–80: 9–12 mg/kg/24 h<br>30–40: 4.5–6 mg/kg/24 h<br>10–20: 1.5–3 mg/kg/24 h | 40–60: 6–9 mg/kg/24 h<br>20–30: 3–4.5 mg/kg/24 h<br>< 10: 1–1.5 mg/kg/24 h |
+| Amoxicillin/clavulanate IV | 2 g/6–8 h | 30–50: 1 g/8 h<br>< 10: 500 mg/24 h | 10–30: 500 mg/12 h |
+| Amoxicillin/clavulanate PO | 2/0.125 g/12 h | 30–50: 500 mg/8 h<br>< 10: 500 mg/24 h | 10–30: 500 mg/12 h |
+| Azithromycin IV/PO | 500 mg/24 h | No adjustment required | |
+| Cefditoren PO | 400 mg/12 h | 30–50: 200 mg/12 h | < 30: 200 mg/24 h |
+| Cefepime IV | 2 g/8 h | 30–50: 2 g/12 h<br>< 10: 1 g/24 h | 10–30: 2 g/24 h |
+| Ceftriaxone IV | 1–2 g/12–24 h | > 10: not required | < 10: maximum 2 g/24 h |
+| Ciprofloxacin IV | 400 mg/12 h | 30–50: not required | < 30: 200 mg/12 h |
+| Ciprofloxacin PO | 500 mg/12 h | 30–50: not required | < 30: 250 mg/12 h |
+| Ertapenem IV/IM | 1 g/24 h | < 30: 500 mg/24 h | |
+| Imipenem IV | 1 g/6–8 h | 30–50: 250–500 mg/6–8 h | < 30: 250–500 mg/12 h |
+| Levofloxacin IV/PO | 500 mg/12–24 h | 20–50: 250 mg/12–24 h<br>< 10: 125 mg/24 h | 10–20: 125 mg/12–24 h |
+| Linezolid IV/PO | 600 mg/12 h | No adjustment required | |
+| Meropenem IV | 1 g/8 h | 30–50: 1 g/12 h<br>< 10: 500 mg/24 h | 10–30: 500 mg/12 h |
+| Moxifloxacin IV/PO | 400 mg/24 h | No adjustment required | |
+| Piperacillin/tazobactam IV | 4/0.5 g/6–8 h | 20–50: 2/0.25 g/6 h | < 20: 2/0.25 g/8 h |
+| Tobramycin IV | 4–7 mg/kg/24 h | 60–80: 4 mg/kg/24 h<br>30–40: 2.5 mg/kg/24 h<br>10–20: 1.5 mg/kg/24 h | 40–60: 3.5 mg/kg/24 h<br>20–30: 2 mg/kg/24 h |
 
 IM, intramuscular; IV, intravenous; PO, oral.
 
@@ -454,6 +580,14 @@ Treatment is usually based on the administration of isoniazid for 9 months, unle
 ![Table 105-12](hazzard8e_ch105_table105-12_p1695.webp)
 
 **Table 105-12 — Treatment of pulmonary tuberculosis**
+
+| INTENSIVE PHASE (2 MONTHS) | | CONTINUATION PHASE (6 MONTHS) | | COMMENT |
+|---|---|---|---|---|
+| **Drugs** | **Daily Dose** | **Drugs** | **Daily Dose** | |
+| Isoniazid | 5 mg/kg<br>(300 mg) | Isoniazid | 5 mg/kg<br>(300 mg) | Isoniazid can cause peripheral neuropathy due to pyridoxine deficiency in certain situations (alcoholic, malnourished, diabetic, kidney failure). Prophylactic administration of pyridoxine supplements (10–50 mg/day) is recommended in these cases.<br>If isoniazid cannot be used (toxicity or infection by a resistant strain): treatment can be carried out with rifampin, pyrazinamide, ethambutol, and moxifloxacin 400 mg/day for 6 months or, after the initial 2 months, continue with rifampin and ethambutol until complete 12 months. |
+| Rifampin | 10 mg/kg<br>(600 mg) | Rifampin | 10 mg/kg<br>(600 mg) | If rifampicin cannot be used (toxicity or infection by a resistant strain): treatment can be carried out with isoniazid, pyrazinamide, and ethambutol for 12 months. During the first 2 months, moxifloxacin 400 mg/day or streptomycin (< 40 kg, 15 mg/kg; 40–90 kg, 750 mg/day) can be added in patients with extensive lesions. In AIDS patients receiving protease inhibitors or other drugs that are metabolized in cytochrome P-450, consider substituting rifampicin for rifabutin (5 mg/kg/day—maximum dose 300 mg /day); assess the possibility of antiretroviral treatment with a regimen compatible with the use of rifampin (two non-nucleoside reverse transcriptase inhibitors with efavirenz or raltegravir). |
+| Pyrazinamide | 20–25 mg/kg<br>1000 mg 40–55 kg<br>1500 mg 46–75 kg *[sic: 56–75 kg, as in footnote 1]*<br>2000 mg 76–90 kg | | | If pyrazinamide cannot be used (liver disease): treatment can be carried out with isoniazid and rifampin, associated with ethambutol or streptomycin (< 40 kg, 15 mg/kg; 40–90 kg, 750 mg/day) for 2 months. If the bacillary load is potentially high (existence of radiological cavitation), the addition of a fluoroquinolone may be considered. From the second month on, isoniazid and rifampin are continued until 9 months are completed. |
+| Ethambutol | 20 mg/kg<br>800 mg 50–55 kg *[sic: 40–55 kg, as in footnote 1]*<br>1200 mg 56–75 kg<br>1600 mg 76–90 kg | | | |
 
 > **[sic]** Printed table discrepancies: the continuation-phase header prints “(6 MONTHS)” whereas p1694 text gives at least 4 additional months (6 months total); pyrazinamide weight bands print “40–55 kg” and “46–75 kg” (overlapping 46–55 kg) and ethambutol starts at “50–55 kg” (footnote 1 uses 40–55 kg and 56–75 kg); and the rifampin comment prints “two non-nucleoside reverse transcriptase inhibitors with efavirenz or raltegravir” (efavirenz is itself an NNRTI; nucleoside reverse transcriptase inhibitors are meant).
 

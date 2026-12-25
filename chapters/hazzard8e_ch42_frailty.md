@@ -146,6 +146,18 @@ The phenotypic approach to frailty is appealing because it can be assessed easil
 
 ![Table 42-2](hazzard8e_ch42_table42-2.webp)
 
+**Table 42-2 - Criteria for frailty syndrome according to Fried and colleagues**
+
+| CHARACTERISTICS OF FRAILTY | CARDIOVASCULAR HEALTH STUDY MEASURE |
+|---|---|
+| 1. Weight loss (unintentional)/sarcopenia (loss of muscle mass) | > 10 lb lost unintentionally in prior year |
+| 2. Weakness | Grip strength: lowest 20% (by gender, body mass index) |
+| 3. Exhaustion/poor endurance | “Exhaustion” (self-report) |
+| 4. Slowness | Walking time/15 ft: slowest 20% (by gender, height) |
+| 5. Low activity | kcal/wk: lowest 20% males: < 383 kcal/wk; females: < 270 kcal/wk |
+
+Adapted with permission from Fried LP, Tangen CM, Walston J, et al. Frailty in older adults: evidence for a phenotype. J Gerontol A Biol Sci Med Sci. 2001;56(3):M146–M156.
+
 <p data-content-block="how-to-read"><strong>How to read the Fried criteria for the frailty syndrome</strong></p>
 
 - **What it is for:** the physical frailty phenotype from the Cardiovascular Health Study; it screens for physical frailty quickly and points to targets for intervention.
@@ -165,6 +177,21 @@ Another major school of thought that has been a mainstream in frailty research i
 <a id="p622"></a>**[p. 622]**
 
 ![Table 42-3](hazzard8e_ch42_table42-3_p622.webp)
+
+**Table 42-3 - Summary of frailty tools**
+
+| INSTRUMENT | PUBLICATION(S) | DOMAINS/ITEMS | SCORING |
+|---|---|---|---|
+| **Physical Frailty Phenotype** | Fried et al, *J Gerontol*, 2001 | Physical function (gait speed, grip strength), physical activity, weight loss, and exhaustion | Score range: 0–5<br>Frail = ≥ 3 criteria present<br>Intermediate/prefrail = 1–2 criteria present<br>Robust/nonfrail = 0 criteria present |
+| **Deficit Accumulation Index or Frailty Index (FI)** | Mitnitski et al, *The Scientific World*, 2001; Mitnitski et al, *J Gerontol Med Sci*, 2004; Rockwood et al, *J Am Geriatr Soc*, 2006; Rockwood et al, *J Gerontol Med Sci*, 2007a; Rockwood et al, *J Gerontol Med Sci*, 2007b | Diseases, activities of daily living (ADLs), health attitudes/values, and symptoms/signs from clinical and neurologic examinations | Number of deficits present and divided by the number of deficits taken into consideration<br>Higher proportion equates to a higher level of frailty<br>Number of deficits may vary |
+| **Gill Frailty Measure** | Gill et al, *N Engl J Med*, 2002 | Physical function (gait speed, chair stand) | Moderately frail if rapid gait speed back and forth over 10-ft course is > 10 s; or could not stand from the chair. Severely frail if meet both criteria |
+| **Edmonton Frail Scale (EFS)** | Rolfson et al, *Age Ageing*, 2006 | 9 domains: cognition, general health status, functional independence, social support, medication use, nutrition, mood, continence, and functional performance | Score range: 0-17 (higher = more frail) |
+| **Clinical Frailty Scale (CFS)** | Rockwood et al, *CMAJ*, 2005 | Clinical judgment from very fit to severely frail: 1 = Very fit—robust, active, energetic, well motivated, and fit; these people commonly exercise regularly and are in the most fit group for their age; 2 = Well—without active disease, but less fit than people in category 1; 3 = Well, with treated comorbid disease—disease symptoms are well controlled compared with those in category 4; 4 = Apparently vulnerable—although not frankly dependent, these people commonly complain of being “slowed up” or have disease symptoms; 5 = Mildly frail—with limited dependence on others for instrumental activities of daily living; 6 = Moderately frail—help is needed with both instrumental and noninstrumental activities of daily living; 7 = Severely frail—completely dependent on others for the activities of daily living, or terminally ill | Physician assigns score of 1–7 based on clinical judgment<br>Physicians making the initial assessment given access to diagnoses and assessments related to these variables and other measures of comorbidity, function, and associated features that inform clinical judgments about the severity of frailty<br>A secondary review and scoring performed by a multidisciplinary team |
+| **Brief Frailty Instrument** | Rockwood et al, *Lancet*, 1999 | Four levels of classification, representing fitness to frailty:<br>0 = Those who walk without help, perform basic activities of daily living (eating, dressing, bathing, bed transfers), are continent of bowel and bladder, and are not cognitively impaired<br>1 = Bladder incontinence only<br>2 = One (two if incontinent) or more of needing assistance with mobility or activities of daily living, has cognitive impairment with no dementia (CIND), or has bowel or bladder incontinence<br>3 = Two (three if incontinent) or more of totally dependent for transfers or one or more activities of daily life, incontinent of bowel and bladder, and diagnosis of dementia | Higher classification means higher grade of frailty |
+| **Vulnerable Elders Survey (VES-13)** | Saliba et al, *J Am Geriatr Soc*, 2001 | Age, self-rated health, physical function, and ADL/IADL disability | Score range: 0–10<br>Frail = score ≥ 3 |
+| **FRAIL Scale** | Abellan Van Kan, *J Nutr Health Aging*, 2008; Abellan Van Kan, *J Am Med Dir Assoc*, 2008 | Fatigue, physical function (resistance: ability to climb a single flight of stairs; and ambulation: ability to walk one block), illnesses (more than 5), weight loss (more than 5%) | Score range 0–5<br>No frailty = 0 deficits<br>Intermediate frailty = 1 or 2 deficits<br>Frailty = 3 or more deficits |
+
+Adapted with permission from Buta BJ, Walston JD, Godino JG, et al. Frailty assessment instruments: systematic characterization of the uses and contexts of highly-cited instruments. Ageing Res Rev. 2016;26:53–61.
 
 <p data-content-block="how-to-read"><strong>How to read the summary of frailty tools</strong></p>
 

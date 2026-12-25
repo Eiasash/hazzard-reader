@@ -18,7 +18,7 @@ In Israel, breast cancer is the commonest malignancy in women in every populatio
 
 ### Established and modifiable risk factors
 
-**Alcohol and prolonged estrogen exposure increase risk.** Moderate-to-excessive alcohol intake raises breast cancer risk. Late menarche and underweight are not risk factors.
+**Alcohol and prolonged estrogen exposure increase risk.** Moderate-to-excessive alcohol intake raises breast cancer risk. Late menarche, underweight and many births are not risk factors; women with five or more births have half the risk of women with none<span class="study-source-link"> (National Cancer Institute, 2016)</span>.
 
 Key hormonal, tissue, and exposure risks include:
 
@@ -32,15 +32,11 @@ Most risk factors carry relative risks from 1.1 to over 4. One affected first-de
 
 **Hormone therapy and lifestyle shape modifiable risk.** Hazzard lists postmenopausal estrogen replacement therapy as a risk factor; Harrison adds that combined estrogen-plus-progestin raises risk more than estrogen alone, which did not raise risk in the Women's Health Initiative (WHI) trial. Minimizing hormone replacement therapy, avoiding alcohol, and keeping a normal body mass index may lower risk.
 
-> Current practice (not the book): More births lower breast cancer risk, halving it after five or more births versus nulliparity. Risk rises briefly after a recent birth, then declines after about 10 years — National Cancer Institute (NCI) reproductive history and cancer risk fact sheet.
-
 ### Risk models and hereditary predisposition
 
 **Estimating risk and inherited predisposition.** The breast cancer risk assessment tool based on the Gail model calculates 5-year and lifetime risk. A family history suggesting an inherited defect appears in 5% to 20% of cases, especially before age 50. Known susceptibility genes account for 5% to 10% of cases.
 
-The commonest hereditary mutations affect breast cancer genes 1 and 2 (BRCA1 and BRCA2) and PALB2. Rarer mutations involve ATM, TP53, PTEN, and CHEK2. Genetic, hormonal, and environmental modifiers influence penetrance.
-
-> Current practice (not the book): Offer BRCA1/2 germline testing to every patient newly diagnosed with breast cancer at 65 or younger. Older patients are offered testing for Ashkenazi Jewish ancestry, multiple or triple-negative breast cancers, eligibility for poly(ADP-ribose) polymerase (PARP) inhibitor therapy, or a close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer — American Society of Clinical Oncology–Society of Surgical Oncology guideline (Bedrosian et al., J Clin Oncol 2024); Harrison 22e, pp. 633–634.
+The commonest hereditary mutations affect breast cancer genes 1 and 2 (BRCA1 and BRCA2) and PALB2. Rarer mutations involve ATM, TP53, PTEN, and CHEK2. Genetic, hormonal, and environmental modifiers influence penetrance. Offer germline BRCA testing to every patient with breast cancer diagnosed at 65 or younger<span class="study-source-link"> (ASCO–SSO, 2024; Harrison 22e, p. 633, 2025)</span>. In older patients, offer it for Ashkenazi Jewish ancestry, multiple or triple-negative breast cancers, or a close relative with early-onset, male, ovarian, pancreatic, or metastatic prostate cancer<span class="study-source-link"> (Harrison 22e, pp. 633–634, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>; Harrison 22e, pp. 633–634 (relative risks, gene share, germline testing), p. 3145 (hormone therapy); Bedrosian et al., <em>J Clin Oncol</em> 2024 (germline testing age).</p>
 
@@ -68,9 +64,7 @@ Detecting a cancer is immediate, yet preventing one breast cancer death per 1,00
 
 ### Decisions after age 75 and physical exams
 
-**Base screening decisions after age 75 on life expectancy and preferences.** Consider annual or biennial mammography if life expectancy is at least 10 years and the patient wants treatment. With 5 to 10 years, mortality benefit is unlikely, so use shared decision-making and decision aids. Those aids should outline risk, benefits, harms, and values. Walter and Schonberg (2014) add that advice to stop below 10 years should stress the added harms.
-
-> Current practice (not the book): Israel's Ministry of Health recommends screening mammography every 2 years for average-risk women aged 50–74 — MoH older-adult periodic checkups page, 2026.
+**Base screening decisions after age 75 on life expectancy and preferences.** Consider annual or biennial mammography if life expectancy is at least 10 years and the patient wants treatment. With 5 to 10 years, mortality benefit is unlikely, so use shared decision-making and decision aids. Those aids should outline risk, benefits, harms, and values. Walter and Schonberg (2014) add that advice to stop below 10 years should stress the added harms. In Israel, routine screening is a mammogram every 2 years for average-risk women aged 50–74<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit. Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves.
 
@@ -149,7 +143,7 @@ Clinically suspicious axillary nodes require preoperative biopsy. A clinically n
 
 If adjuvant chemotherapy will not be given, axillary dissection is not worth its prognostic yield regardless of tumor size. Axillary staging may be omitted at age 70 or older for selected low-risk tumors. Specifically, omit it for clinically node-negative, ER-positive tumors ≤2 cm treated with at least 5 years of endocrine therapy.
 
-> Current practice (not the book): For breast conservation in postmenopausal women aged ≥50, ASCO omits routine SLNB if axillary ultrasound is negative. Tumors must be ≤2 cm, grade 1–2, hormone receptor-positive, and HER2-negative — Park et al., J Clin Oncol 2025.
+> Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is grade 1–2 and HER2-negative. <span class="study-source-link">— ASCO, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399–1400</a></p>
 
@@ -202,9 +196,7 @@ Oncotype Dx estimates chemotherapy benefit in hormone receptor-positive tumors, 
 
 ### Geriatric assessment and the CARG-BC score
 
-A geriatric assessment (GA) evaluates function, falls, cognition, mood, nutrition, comorbidities, medications, and social support. Hazzard screens adults over 70 or with multiple comorbidities using Geriatric-8 (G8) or Vulnerable Elders Survey-13 (VES-13) first. GA uncovers deficits missed on routine exams and flags limited life expectancy or hospitalization risk. Emerging evidence shows that GA-guided interventions can lower chemotherapy toxicity and improve quality of life.
-
-> Current practice (not the book): Geriatric assessment is recommended for all patients over 65 with cancer. Use assessment-guided management for deficits during systemic therapy — Dale et al., J Clin Oncol 2023.
+A geriatric assessment (GA) evaluates function, falls, cognition, mood, nutrition, comorbidities, medications, and social support. Hazzard screens adults over 70 or with multiple comorbidities using Geriatric-8 (G8) or Vulnerable Elders Survey-13 (VES-13) first. GA uncovers deficits missed on routine exams and flags limited life expectancy or hospitalization risk. Emerging evidence shows that GA-guided interventions can lower chemotherapy toxicity and improve quality of life. Today every patient over 65 with cancer should have a GA, not only those who screen positive<span class="study-source-link"> (ASCO, 2023)</span>.
 
 The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts grade 3–5 chemotherapy toxicity. It applies to adults aged 65 or older receiving neoadjuvant or adjuvant chemotherapy for stage I–III disease:
 
@@ -234,9 +226,7 @@ Total scores classify toxicity risk as low (0–5), intermediate (6–11), or hi
 
 ## Adjuvant and primary endocrine therapy
 
-**Offer adjuvant endocrine therapy regardless of age.** Almost all patients with hormone receptor-positive breast cancer should receive an offer of adjuvant endocrine therapy. Recurrence and mortality reductions match those seen in younger women. Coordinate care with primary or geriatric clinicians to weigh thrombosis, stroke, osteoporosis, or fractures.
-
-> Current practice (not the book): After chemotherapy for node-positive or high-risk node-negative, hormone receptor-positive, HER2-negative cancer, consider a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor. Give abemaciclib for 2 years or ribociclib for 3 years — Harrison 22e, p. 638.
+**Offer adjuvant endocrine therapy regardless of age.** Almost all patients with hormone receptor-positive breast cancer should receive an offer of adjuvant endocrine therapy. Recurrence and mortality reductions match those seen in younger women. Coordinate care with primary or geriatric clinicians to weigh thrombosis, stroke, osteoporosis, or fractures. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
 
 **Surgery remains preferred when operable and life expectancy allows.** Primary endocrine therapy suits hormone receptor-positive locally advanced tumors (T3–T4) or patients unfit for anesthesia. It shrinks tumors in 40% to 70% of patients and controls disease for 18 to 24 months.
 
@@ -256,13 +246,9 @@ Start hormone receptor-positive disease with endocrine therapy unless visceral d
 
 Choose chemotherapy first for visceral crisis, endocrine-refractory disease, or triple-negative tumors. Sequential single agents match combinations in survival with less toxicity, though patients declining chemotherapy may choose endocrine therapy. Single agents produce responses in 20% to 30% and combinations in 50% to 70%, lasting on average 6 to 12 months; later salvage responses are generally low and brief.
 
-> Current practice (not the book): After an aromatase inhibitor, up to half carry an estrogen receptor 1 (ESR1) mutation. Those patients may receive oral elacestrant after a CDK4/6 inhibitor; others typically receive fulvestrant, often with a CDK4/6 inhibitor — Harrison 22e, p. 640.
-
 ### Bone protection and chemotherapy tolerance
 
-**Protect bone and palliate focal symptoms.** Palliative radiation relieves localized symptomatic lesions in bone, brain, skin, or lymph nodes. Bisphosphonates or denosumab inhibit osteoclasts and substantially reduce skeletal-related events such as pathologic fractures.
-
-> Current practice (not the book): Before oncology-dose denosumab, correct hypocalcemia, supplement calcium and vitamin D, and monitor calcium early. Severe hypocalcemia occurs mainly with creatinine clearance below 30 mL/min or dialysis — Xgeva (denosumab) prescribing information.
+**Protect bone and palliate focal symptoms.** Palliative radiation relieves localized symptomatic lesions in bone, brain, skin, or lymph nodes. Bisphosphonates or denosumab inhibit osteoclasts and substantially reduce skeletal-related events such as pathologic fractures. Before cancer-dose denosumab correct hypocalcemia, then give calcium and vitamin D and monitor calcium, especially in the first weeks<span class="study-source-link"> (Xgeva label, 2026)</span>. The risk of severe hypocalcemia is highest with creatinine clearance below 30 mL/min or on dialysis<span class="study-source-link"> (Xgeva label, 2026)</span>.
 
 **Chemotherapy tolerance in older adults.** Fit older patients achieve response and toxicity rates similar to younger patients. Most cytotoxic drugs undergo hepatic clearance, so only major liver dysfunction alters metabolism. However, methotrexate, carboplatin, and cisplatin depend on renal excretion and need renal dose attention.
 
@@ -293,9 +279,7 @@ Carboplatin and cisplatin both cause myelosuppression. Cisplatin also causes sub
 
 <span data-exam-ids="mcq-550fdfd2885a7718c788d9b9" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
-**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
-
-> Current practice (not the book): Measure left ventricular ejection fraction at baseline, every 3 months during trastuzumab therapy, and every 6 months for 24 months after discontinuation. Withhold the drug for a significant decline — European Medicines Agency Herceptin SmPC.
+**Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction. Check the ejection fraction before trastuzumab and every 3 months during it<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
 
 Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles:
 
@@ -360,11 +344,9 @@ Symptoms should direct any further testing. Routine distant imaging, tumor marke
 
 **A persistent breast mass in a man warrants prompt evaluation.** Male breast cancer represents under 1% of all breast cancers and often presents late due to delayed diagnosis. Nearly all cases are sporadic, except in Klinefelter syndrome (XXY karyotype; breast cancer prevalence 3%–6%) or BRCA2 mutations. BRCA2 carries a 5%–10% risk plus elevated prostate cancer risk, making family history essential.
 
-Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage and receptor status guide adjuvant therapy as in women, with tamoxifen as the preferred endocrine agent. Hazzard calls mastectomy plus axillary dissection the standard approach, while breast conservation with radiation suits small tumors. Metastatic hormone-sensitive cancer responds to tamoxifen, luteinizing hormone-releasing hormone (LHRH) agonists, aromatase inhibitors, or chemotherapy.
+Most tumors are infiltrating ductal carcinomas, and 70% to 80% express ER. Stage and receptor status guide adjuvant therapy as in women, with tamoxifen as the preferred endocrine agent. Hazzard calls mastectomy plus axillary dissection the standard approach, while breast conservation with radiation suits small tumors. Metastatic hormone-sensitive cancer responds to tamoxifen, luteinizing hormone-releasing hormone (LHRH) agonists, aromatase inhibitors, or chemotherapy. Offer genetic counseling and germline testing to every man with breast cancer<span class="study-source-link"> (ASCO, 2020; Harrison 22e, p. 639, 2025)</span>. Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase inhibitor together with a gonadotropin-releasing hormone (GnRH) agonist or antagonist<span class="study-source-link"> (ASCO, 2020)</span>. Offer five more years of tamoxifen if it is tolerated and the risk of recurrence is still high<span class="study-source-link"> (ASCO, 2020)</span>.
 
-> Current practice (not the book): Offer genetic counseling and germline testing to every man with breast cancer, as up to 14% carry a BRCA mutation — Hassett et al., J Clin Oncol 2020; Harrison 22e, p. 639. SLNB may be offered to men as to women — Park et al., J Clin Oncol 2025.
-
-> Current practice (not the book): Give adjuvant tamoxifen for 5 years, or 10 years if high-risk and tolerated. If contraindicated, combine an aromatase inhibitor with a gonadotropin-releasing hormone (GnRH) agonist or antagonist for gonadal suppression — Hassett et al., J Clin Oncol 2020.
+> Current practice (not the book): Exam: mastectomy with axillary dissection is the standard in men; now: sentinel node biopsy may be offered to men, as to women. <span class="study-source-link">— ASCO, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1405">Hazzard p. 1405–1406</a></p>
 

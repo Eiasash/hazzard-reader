@@ -126,9 +126,7 @@ People with HIV face nearly a **fivefold higher risk of cognitive impairment** i
 
 The **Montreal Cognitive Assessment (MoCA)** is more sensitive than the Mini-Mental State Examination (MMSE) for the executive deficits typical of HIV-associated neurocognitive disorder (HAND). Still, formal neuropsychological testing is generally recommended. Screen carefully for depression (present in over 50% in some cohorts), hazardous substance use, loneliness, and stigma.
 
-**Cardiovascular and metabolic clusters** accumulate earlier from chronic inflammation, weight gain, and prior ART toxicity. These clusters include diabetes, hypertension, hyperlipidemia, and fatty liver disease. Kidney disease, bone loss, hepatitis B or C coinfection, and viral or smoking-related cancers are also more common. Stigma may still make older patients reluctant to see new specialists.
-
-> Current practice (not the book): In people with HIV aged 40 to 75 at low-to-moderate cardiovascular risk, pitavastatin 4 mg daily (a moderate-intensity statin) cut major adverse cardiovascular events (hazard ratio 0.65); check ART interactions before any statin — REPRIEVE trial (Grinspoon et al., N Engl J Med 2023).
+**Cardiovascular and metabolic clusters** accumulate earlier from chronic inflammation, weight gain, and prior ART toxicity. These clusters include diabetes, hypertension, hyperlipidemia, and fatty liver disease. Kidney disease, bone loss, hepatitis B or C coinfection, and viral or smoking-related cancers are also more common. Stigma may still make older patients reluctant to see new specialists. At ages 40 to 75, give a statin for primary prevention even at low-to-moderate cardiovascular risk, such as pitavastatin 4 mg daily, after checking interactions with ART<span class="study-source-link"> (ESC/EAS, 2025)</span>.
 
 ### Medications and Mobility
 
@@ -140,11 +138,9 @@ Grip strength, chair rises, and balance decline faster from **age 50 onward**. N
 
 ### What matters most and Modifiable
 
-Align screening and interventions with **life expectancy and individual priorities**. Colon cancer screening requires 5 to 7 years of life expectancy for benefit. Healthy people with HIV warrant earlier anal cancer screening due to higher incidence.
+Align screening and interventions with **life expectancy and individual priorities**. Colon cancer screening requires 5 to 7 years of life expectancy for benefit. In healthy people with HIV, more aggressive anal cancer screening may be indicated because of its higher incidence; from age 35, treating high-grade precancerous anal lesions lowers the risk of cancer<span class="study-source-link"> (Palefsky et al., 2022)</span>.
 
 Fewer than half have advance care plans, and many rely on partners or friends over estranged relatives. Document **chosen decision-makers** early in care.
-
-> Current practice (not the book): ANCHOR treated biopsy-proven anal high-grade squamous intraepithelial lesions at ages 35 or older. Progression to anal cancer fell 57% versus active monitoring — ANCHOR trial (Palefsky et al., N Engl J Med 2022).
 
 Addressing **modifiable drivers** often resolves the biggest barriers to daily independence. Prioritize practical risk reduction across these core areas:
 - Safer sex and sexually transmitted infections (syphilis, hepatitis B and C)
@@ -216,9 +212,7 @@ Figure 107-3 (p. 1726): photograph of a zoster rash with vesicles and crusting i
 - Corneal anesthesia and ulceration
 - Optic neuritis, eyelid scarring, and blindness
 
-Eye pain or blurred vision with a forehead or facial rash signals **ocular involvement**, which requires ophthalmology consultation.
-
-> Current practice (not the book): Vesicles on the tip or side of the nose (**Hutchinson sign**, nasociliary branch of V1) predict ophthalmic zoster and an urgent threat to sight. Refer ophthalmic zoster to an ophthalmologist urgently — Harrison 22e, pp. 224, 1506–1507.
+Eye pain or blurred vision with a forehead or facial rash signals **ocular involvement**, which requires ophthalmology consultation. Vesicles on the tip or side of the nose (**Hutchinson sign**) warn of eye involvement; refer urgently<span class="study-source-link"> (Harrison 22e, p. 224, 2025)</span>.
 
 ### Other cranial and motor nerves
 
@@ -265,9 +259,7 @@ Transplant recipients, cancer patients (especially lymphoproliferative), and dis
 
 **Chronic lymphocytic leukemia (CLL)** impairs immunity even without treatment: T-cell dysfunction, and hypogammaglobulinemia in about 85% at some time in the disease (Harrison 22e, p. 852). Without antiviral therapy, about 40% of patients with Hodgkin or non-Hodgkin lymphoma and zoster develop cutaneous dissemination, which raises the risk of pneumonitis, meningoencephalitis, or hepatitis (Harrison 22e, p. 1506).
 
-Infuse **IV acyclovir 10 mg/kg over 1 hour every 8 hours** with adequate hydration, never as a bolus (acyclovir injection label). This equals 700 mg for a 70 kg adult. Dose obese patients on ideal body weight. Adjust the dosing interval by creatinine clearance (CrCl), and involve a specialist for progressive or visceral disease.
-
-> Current practice (not the book): The acyclovir injection label gives 10 mg/kg every 8 hours for 7 days for zoster in immunocompromised patients. Foscarnet causes nephrotoxicity in up to one-third of patients; saline before and after each dose reduces it — acyclovir injection label, 2025 (Harrison 22e, p. 1486).
+Infuse **IV acyclovir 10 mg/kg over 1 hour every 8 hours** with adequate hydration, never as a bolus (acyclovir injection label). This equals 700 mg for a 70 kg adult. Dose obese patients on ideal body weight. Adjust the dosing interval by creatinine clearance (CrCl), and involve a specialist for progressive or visceral disease. Foscarnet often harms the kidneys; give intravenous saline before and after each dose<span class="study-source-link"> (Harrison 22e, p. 1486, 2025)</span>.
 
 ### Oral dosing and the kidneys
 
@@ -302,9 +294,7 @@ Acute zoster pain requires standardized assessment, **scheduled analgesia**, and
 
 Randomized trials show **corticosteroids do not prevent PHN**, so adverse effects and dissemination risk preclude routine use. In one randomized trial in patients without relative contraindications, prednisone sped uninterrupted sleep, return to routine activities, and stopping analgesics. The taper uses 60 mg/day on days 1–7, 30 mg on days 8–14, and 15 mg on days 15–21. Corticosteroids also treat VZV facial paralysis and cranial polyneuritis, always paired with an antiviral.
 
-If antivirals with analgesics and/or corticosteroids fail, consider **gabapentin or pregabalin** for moderate-to-severe acute pain. Monitor closely for sedation, dizziness, ataxia, and edema. A single epidural block with bupivacaine and methylprednisolone reduces acute pain but does not prevent PHN.
-
-> Current practice (not the book): Lidocaine patches, gabapentin, and pregabalin may help acute neuritis and PHN. The American Geriatrics Society Beers Criteria strongly advise avoiding amitriptyline and strongly anticholinergic antidepressants — Harrison 22e, p. 1507; AGS Beers Criteria, 2023.
+If antivirals with analgesics and/or corticosteroids fail, consider **gabapentin or pregabalin** for moderate-to-severe acute pain. Monitor closely for sedation, dizziness, ataxia, and edema. A single epidural block with bupivacaine and methylprednisolone reduces acute pain but does not prevent PHN. Lidocaine patches may also help<span class="study-source-link"> (Harrison 22e, p. 1507, 2025)</span>. Avoid amitriptyline and other strongly anticholinergic antidepressants<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1727">Hazzard p. 1727–1728</a></p>
 
@@ -330,13 +320,11 @@ RZV prevents **even more cases at older ages** because baseline zoster incidence
 | Ages 70–79 / ≥80 | 91.3% / 91.4% |
 | Nonfrail / Prefrail / Frail | 96% / 90% / 90% |
 
-> Current practice (not the book): In long-term follow-up from about year 6 to year 11, versus a historical placebo control, VE was 79.8% at ≥50 and 73.2% at ≥70; VE against PHN was 87.5%, cumulative VE through year 11 was 87.7%, and VE in year 11 alone was 82.0% — ZOE-LTFU final analysis (Strezova et al., EClinicalMedicine 2025).
+Protection remains high through 11 years after vaccination<span class="study-source-link"> (Strezova et al., 2025)</span>.
 
 ### Safety and reactions
 
-The only **contraindication to RZV** is anaphylaxis or severe allergy to a vaccine component or prior dose. Serious adverse events, immune-mediated diseases, and deaths occurred at similar rates with vaccine and placebo.
-
-> Current practice (not the book): Prescribing information warns of Guillain-Barré syndrome within 42 days of vaccination. This is a warning, not a contraindication — Shingrix prescribing information, 2026.
+The only **contraindication to RZV** is anaphylaxis or severe allergy to a vaccine component or prior dose. Serious adverse events, immune-mediated diseases, and deaths occurred at similar rates with vaccine and placebo. The label warns of Guillain-Barré syndrome in the 42 days after vaccination; this is not a contraindication<span class="study-source-link"> (Shingrix label, 2026)</span>.
 
 About **16% (one in six)** of vaccinated adults aged 50 or older develop a grade 3 reaction. Grade 3 reactions temporarily prevent normal activity. Both overall and grade 3 reactions decline with age, as shown below.
 
@@ -355,13 +343,13 @@ Counsel patients that most symptoms (pain, myalgia, fatigue, headache, chills, f
 
 ### Who should receive it, and how
 
-Reconstitute lyophilized gE with liquid adjuvant and inject **0.5 mL intramuscularly (IM)**. Give two doses 2 to 6 months apart, and never restart the series if a dose is late. Do not screen for prior varicella or zoster before vaccination. RZV can be coadministered with influenza, pneumococcal, and tetanus-diphtheria-acellular pertussis (Tdap) vaccines.
-
-> Current practice (not the book): Israel's Ministry of Health recommends two RZV doses above age 50; the health basket covers it from age 65, or from 18 for immunocompromised people, with a co-payment — Ministry of Health, shingles vaccine page, 2025. For adults who are or may become immunosuppressed and need a shorter schedule, the second dose can be given 1–2 months after the first — Shingrix EU summary of product characteristics (EMA).
+Reconstitute lyophilized gE with liquid adjuvant and inject **0.5 mL intramuscularly (IM)**. Give two doses 2 to 6 months apart, and never restart the series if a dose is late. Do not screen for prior varicella or zoster before vaccination. RZV can be coadministered with influenza, pneumococcal, and tetanus-diphtheria-acellular pertussis (Tdap) vaccines. When immunosuppression is expected and time is short, give the second dose from 4 weeks after the first<span class="study-source-link"> (Ministry of Health, April 2026)</span>.
 
 ### Immunocompromised adults
 
-At publication, guidelines gave no formal recommendation for immunocompromised adults. Immune compromise was not a contraindication, supporting **individualized shared decisions**.
+At publication, guidelines gave no formal recommendation for immunocompromised adults, but immune compromise was not a contraindication, supporting **individualized shared decisions**.
+
+> Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
 Trials of 100 to 1000 patients showed **immunogenicity without safety concerns** across immunocompromised groups. Efficacy was proven in these populations, except the last:
 - Hematopoietic stem cell transplant (HSCT; efficacy 68%)
@@ -539,9 +527,9 @@ Hematopoietic stem cell transplant (prospective) | 68% | p. 1730
 
 </details>
 
-<details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults today?</summary>
+<details class="study-self-check" data-check-key="107s:18"><summary>What is the recombinant zoster vaccine recommendation for immunocompromised adults?</summary>
 
-<strong>Two doses for immunocompromised adults, in Israel's basket from age 18</strong>, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; <a href="?chapter=107#p1730">p. 1730</a>)
+<strong>Exam: decide case by case; now: two doses, in Israel's basket from age 18</strong>, with the second dose 1–2 months after the first when protection is needed before immunosuppression. (Ministry of Health, 2025; Shingrix EU summary of product characteristics; <a href="?chapter=107#p1730">p. 1730</a>)
 
 </details>
 

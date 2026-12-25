@@ -77,6 +77,16 @@ Physiologic mechanisms of dyspnea often fall under three categories: increased r
 
 ![Table 69-1](hazzard8e_ch69_table-69-1_p1074.webp)
 
+**Table 69-1 - Medical Research Council breathlessness scale**
+
+| GRADE | DEGREE OF BREATHLESSNESS |
+|---|---|
+| 1 | Not troubled by breathlessness except on strenuous exercise |
+| 2 | Short of breath when hurrying on level ground or walking up a slight hill |
+| 3 | Walks slower than most people on level ground, stops after a mile or so, or stops after 15 min walking at own pace |
+| 4 | Stops for breath after walking about 100 yd or after a few minutes on level ground |
+| 5 | Too breathless to leave the house, or breathless when undressing |
+
 <p data-content-block="how-to-read"><strong>How to read the Medical Research Council breathlessness scale</strong></p>
 
 - **What it is for:** grades disability from breathlessness in daily life with five statements; it is quick and widely used in chronic lung disease and palliative care.

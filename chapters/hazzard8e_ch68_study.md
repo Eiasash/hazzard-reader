@@ -214,10 +214,9 @@ Older adults with opioid use disorder appear to face higher mortality than young
 
 Start immediate-release opioids at about **25% to 50%** of a younger adult's dose. Reassess within 1 to 4 weeks, and then at least every 3 months. Weigh risks above 50 morphine milligram equivalents per day (MME/day), and avoid exceeding 90 MME/day.
 
-Before prescribing, review controlled-substance history and check fall risk. Monitor alertness, cognition, and respiration closely. Consider random urine drug screening when multiple caregivers assist.
+Before prescribing, review controlled-substance history and check fall risk. Monitor alertness, cognition, and respiration closely. Consider random urine drug screening when multiple caregivers assist. In Israel, opioids for noncancer pain require a monitoring program that reviews misuse and continuity between prescribers<span class="study-source-link"> (Ministry of Health circular 9/2022)</span>.
 
 <span id="current-opioid-dose" data-reader-metadata="navigation"></span>
-> Current practice (not the book): Israel's Ministry of Health requires a monitoring program for noncancer opioids. Clinicians must review misuse risk and prescriber continuity.
 
 ### Counseling and dependence
 
@@ -250,7 +249,7 @@ Match the drug to pain severity, prior opioid exposure, and organ function. Star
 
 **Exam trap:** avoid transdermal fentanyl (and extended-release opioids) in opioid-naive adults, and avoid fixed acetaminophen combinations when already taking acetaminophen. If a patient already takes acetaminophen, add single-agent immediate-release oxycodone for severe pain. Per the US fentanyl transdermal label, fentanyl patches require one week or longer of established tolerance to prevent fatal hypoventilation. Tolerance means at least 60 mg/day oral morphine, 30 mg/day oral oxycodone, or 8 mg/day oral hydromorphone.
 
-> Current practice (not the book): Below creatinine clearance 30 mL/min, extend immediate-release tramadol to every 12 hours. Maximum is 200 mg/day. Avoid extended-release tramadol and monitor sodium for hyponatremia — FDA tramadol prescribing information; AGS Beers Criteria.
+Below a creatinine clearance of 30 mL/min, space immediate-release tramadol 12 hours apart, with a maximum daily dose of 200 mg<span class="study-source-link"> (FDA label, 2025)</span>. Extended-release tramadol should not be used there<span class="study-source-link"> (FDA label, 2026)</span>. Check sodium when starting tramadol or changing its dose<span class="study-source-link"> (AGS Beers, 2023)</span>.
 
 ### Opioid-induced hyperalgesia and perioperative care
 
@@ -297,11 +296,11 @@ Count all oral, intravenous (IV), over-the-counter, and combination sources towa
 
 NSAIDs relieve osteoarthritis and rheumatoid arthritis (RA) by reversibly inhibiting cyclooxygenase-1 (COX-1) and cyclooxygenase-2 (COX-2). If one agent fails, switching to another may help. Avoid **indomethacin and ketorolac** outright because of severe gastrointestinal bleeding and acute kidney injury.
 
-All systemic NSAIDs carry serious organ and central nervous system risks. Celecoxib reduces gastrointestinal and platelet toxicity, while topical diclofenac limits systemic exposure:
+All systemic NSAIDs carry serious organ and central nervous system risks. Celecoxib reduces gastrointestinal and platelet toxicity, while topical diclofenac limits systemic exposure and is preferred for knee or hand osteoarthritis<span class="study-source-link"> (ACR, 2026)</span>:
 
 - Peptic bleeding (especially with anticoagulants or aspirin)
 - Kidney injury
-- Cardiovascular events
+- Cardiovascular events; avoid NSAIDs, celecoxib included, in symptomatic heart failure<span class="study-source-link"> (AGS Beers, 2023)</span>
 - Confusion and agitation
 
 **NSAID dosing and avoidance rules in older adults**
@@ -316,7 +315,7 @@ All systemic NSAIDs carry serious organ and central nervous system risks. Celeco
 
 ![Table 68-7: Commonly prescribed nonsteroidal anti-inflammatory drugs and dosing (p. 1063)](hazzard8e_ch68_table68-7_p1063.webp)
 
-> Current practice (not the book): Avoid systemic NSAIDs in heart failure or creatinine clearance <30 mL/min. This includes COX-2 inhibitors. Favor topical NSAIDs for knee or hand OA — STOPP/START, NICE, AGS Beers Criteria, and ACR OA guidelines.
+> Current practice (not the book): Exam: celecoxib spares patients the organ toxicity of other NSAIDs, though not the cardiovascular risk. Now: it is no safer for the kidney; avoid all oral and injected NSAIDs below creatinine clearance 30 mL/min. <span class="study-source-link">— Harrison 22e, p. 97, 2025; AGS Beers, 2023</span>
 
 ### Antidepressants (SNRIs and TCAs)
 
@@ -331,13 +330,13 @@ For persistent low back pain failing simple analgesics and physiotherapy, consid
 - Constipation and urinary retention
 - Tachycardia
 
-> Current practice (not the book): Check blood pressure before and during duloxetine. Avoid duloxetine below creatinine clearance 30 mL/min. Avoid antidepressants after falls or fractures unless no safer option exists — FDA duloxetine prescribing information; STOPP/START; AGS Beers Criteria.
+Duloxetine can raise blood pressure: measure it before treatment and periodically throughout<span class="study-source-link"> (FDA label, 2023)</span>. Avoid duloxetine below a creatinine clearance of 30 mL/min<span class="study-source-link"> (AGS Beers, 2023)</span>.
 
 ### Gabapentinoids and sodium channel blockers
 
-Gabapentinoids block voltage-gated calcium channels for diabetic neuropathy and postherpetic neuralgia. Sedation, dizziness, and disorientation risk falls and dosing errors. Hazzard lists renal impairment as a contraindication, and opioid co-prescribing adds respiratory depression.
+Gabapentinoids block voltage-gated calcium channels for diabetic neuropathy and postherpetic neuralgia. Sedation, dizziness, and disorientation risk falls and dosing errors. Opioid co-prescribing adds respiratory depression; avoid it except when a gabapentinoid is replacing an opioid or lowering its dose<span class="study-source-link"> (AGS Beers, 2023)</span>. Hemodialysis removes gabapentin, so give a supplemental dose after each session<span class="study-source-link"> (FDA label, 2022)</span>.
 
-> Current practice (not the book): Reduce gabapentin and pregabalin below creatinine clearance (CrCl) 60 mL/min. Renal impairment is not an absolute contraindication. Avoid opioid co-use unless tapering opioids — FDA gabapentin and pregabalin prescribing information; AGS Beers Criteria.
+> Current practice (not the book): Exam: gabapentin and pregabalin are contraindicated in renal impairment. Now: give them, at a reduced dose below creatinine clearance 60 mL/min. <span class="study-source-link">— AGS Beers, 2023; FDA labels, 2022 and 2025</span>
 
 Carbamazepine and oxcarbazepine block sodium channels as frontline therapy for trigeminal neuralgia. Because of sedation, **hyponatremia**, and bone marrow toxicity, arrange caregiver supervision when starting. Check these baseline and follow-up labs:
 
@@ -355,8 +354,6 @@ Consider human leukocyte antigen (HLA) genotype screening before starting: HLA-B
 Benzodiazepines enhance gamma-aminobutyric acid (GABA) for select neuropathic syndromes like burning mouth or tinnitus. They risk sedation, confusion, and falls, and more than 30 days of daily use may cause physiologic dependence. Never combine benzodiazepines with opioids.
 
 Muscle relaxants treat acute spasm or nocturnal jaw clenching, yet avoid cyclobenzaprine, methocarbamol, and metaxalone. When oral drugs fail or kidney disease limits options, use **topical lidocaine or capsaicin** 0.075% cream. Capsaicin depletes substance P via transient receptor potential vanilloid 1 (TRPV1) receptors.
-
-> Current practice (not the book): Avoid skeletal muscle relaxants in older adults — AGS Beers Criteria. Avoid baclofen when estimated glomerular filtration rate (eGFR) is below 60 mL/min due to encephalopathy.
 
 ![Table 68-8 (part 2): Nonopioid coanalgesic benzodiazepines, muscle relaxants, and topical agents (p. 1064)](hazzard8e_ch68_table68-8_p1064.webp)
 
@@ -417,15 +414,15 @@ Review radiographs, computed tomography (CT), or MRI before an ESI, noting imagi
 
 Percutaneous cement VP and KP risk spinal canal or pulmonary cement leakage. Osteoporosis pharmacotherapy prevents future fractures.
 
-> Current practice (not the book): Routine vertebroplasty and kyphoplasty lack benefit over sham or nonsurgical care — ASBMR task force; BHOF clinician's guide. Anti-osteoporotic therapy lowers subsequent vertebral fractures by 40% to 70%.
+> Current practice (not the book): Exam: vertebroplasty or kyphoplasty treats a persistent, acutely painful compression fracture. Now: neither is generally recommended, for lack of proven benefit over sham or nonsurgical care. <span class="study-source-link">— ASBMR, 2019; BHOF, 2022</span>
 
 ### Osteoarthritis injections and orofacial nerve blocks
 
-About 60% of adults aged 65 years or older have arthritis or chronic joint pain. Image guidance improves injection accuracy for knee and hip osteoarthritis (OA). Knee OA causes ambulation pain, crepitus, and effusion. Hip OA causes groin pain with **pain on internal rotation**.
+About 60% of adults aged 65 years or older have arthritis or chronic joint pain. Image guidance improves injection accuracy for knee and hip osteoarthritis (OA); use ultrasound for the hip<span class="study-source-link"> (ACR, 2026)</span>. Knee OA causes ambulation pain, crepitus, and effusion. Hip OA causes groin pain with **pain on internal rotation**.
 
-Intra-articular options include corticosteroids, hyaluronic acid (HA) in one to five injections, and platelet-rich plasma (PRP). PRP showed promising knee results up to 12 months in some studies despite wide technical variability.
+Intra-articular options include corticosteroids, hyaluronic acid (HA) in one to five injections, and platelet-rich plasma (PRP). PRP showed promising knee results up to 12 months in some studies despite wide technical variability. Consider a corticosteroid when other drugs fail or to support exercise; relief lasts only 2 to 10 weeks<span class="study-source-link"> (NICE, 2022)</span>.
 
-> Current practice (not the book): ACR strongly recommends intra-articular glucocorticoids for knee and hip OA (conditionally for hand OA), while NICE advises considering them when other treatments are ineffective or unsuitable or to support exercise for short-term relief (2 to 10 weeks) — ACR and NICE OA guidelines. Use ultrasound guidance for hip. NICE advises against intra-articular hyaluronan, and ACR strongly recommends against PRP and stem-cell injections for knee and hip OA.
+> Current practice (not the book): Exam: a corticosteroid, hyaluronic acid, or PRP may be injected into an osteoarthritic knee. Now: only a corticosteroid; hyaluronic acid, PRP, and stem cells are advised against. <span class="study-source-link">— ACR, 2026; NICE, 2022</span>
 
 Orofacial blocks relieve refractory trigeminal or postherpetic neuralgia when anticonvulsants are poorly tolerated. They help when pain impairs speech, chewing, or swallowing. Refer refractory patients to neurosurgery for microvascular decompression, rhizotomy, or gamma knife radiosurgery.
 
@@ -442,13 +439,11 @@ Orofacial blocks relieve refractory trigeminal or postherpetic neuralgia when an
 
 Noninvasive therapies are essential when drugs or procedures are poorly tolerated. Physical therapy, home stretching, and moist heat or ice improve mobility and stiffness. **Aquatic-based exercise** offers a low-impact option for OA, myofascial pain, and fibromyalgia.
 
-Psychological therapies reduce distress and disability in chronic pain. Support safe complementary care such as acupuncture, massage, or Reiki. Always check dietary supplements for medication interactions.
+Psychological therapies reduce distress and disability in chronic pain. Support safe complementary care such as acupuncture, massage, or Reiki, but not routine TENS for chronic primary low back pain<span class="study-source-link"> (WHO, 2023)</span>. Always check dietary supplements for medication interactions.
 
 - **Cognitive behavioral therapy (CBT)** and acceptance and commitment therapy (ACT)
 - **Biofeedback**
 - **Mindfulness techniques:** meditation, yoga, deep breathing, and body scans
-
-> Current practice (not the book): World Health Organization (WHO) targets chronic primary low back pain. Guidelines favor structured exercise, CBT, acupuncture, and massage, while discouraging routine TENS.
 
 **Spine and fracture intervention decision flow**
 
@@ -625,7 +620,7 @@ Hazzard notes patients with either HLA-B*1502 or HLA-A*3101 (most common in Sout
 
 <details class="study-self-check" data-check-key="68s:recall-12"><summary>What renal cutoffs and safety monitoring apply to duloxetine, gabapentinoids, and baclofen?</summary>
 
-<strong>Per AGS Beers Criteria, avoid duloxetine if CrCl &lt;30 and reduce gabapentinoids if CrCl &lt;60 mL/min. Avoid baclofen if eGFR &lt;60 mL/min due to encephalopathy.</strong> Monitor BP, avoid concurrent opioids, and note Hazzard lists renal impairment as a contraindication to gabapentinoids. [<a href="?chapter=68#p1063">p. 1063</a>]
+<strong>Hazzard contraindicates gabapentinoids in renal impairment. Per AGS Beers Criteria, avoid duloxetine if CrCl &lt;30, reduce gabapentinoids if CrCl &lt;60 mL/min, and avoid baclofen if eGFR &lt;60 mL/min due to encephalopathy.</strong> Monitor BP and avoid concurrent opioids. [<a href="?chapter=68#p1063">p. 1063</a>]
 
 </details>
 

@@ -59,6 +59,51 @@ Both community and institutional studies have demonstrated consistent associatio
 
 ![Table 43-1](hazzard8e_ch43_table43-1_p635.webp)
 
+| DOMAIN | RISK FACTOR | ASSOCIATION |
+|---|---|---|
+| Psychosocial and demographic factors | Advanced age | *** |
+| Psychosocial and demographic factors | Female gender | ** |
+| Psychosocial and demographic factors | Living alone | ** |
+| Psychosocial and demographic factors | History of falls | *** |
+| Psychosocial and demographic factors | Inactivity | ** |
+| Psychosocial and demographic factors | ADL limitations | *** |
+| Psychosocial and demographic factors | Alcohol consumption | - |
+| Medical factors | Stroke | *** |
+| Medical factors | Parkinson disease | *** |
+| Medical factors | Dementia | *** |
+| Medical factors | Incontinence | ** |
+| Medical factors | Acute illness | ** |
+| Medical factors | Vestibular disorders | * |
+| Medical factors | Arthritis | ** |
+| Medical factors | Foot problems | ** |
+| Medical factors | Dizziness | ** |
+| Medical factors | Orthostatic hypotension | * |
+| Medication factors | Psychoactive medication use | *** |
+| Medication factors | Antihypertensive use (acute effects) | ** |
+| Medication factors | NSAIDs | - |
+| Medication factors | Use of 4+ medications | *** |
+| Balance and mobility factors | Impaired stability when standing | ** |
+| Balance and mobility factors | Impaired stability when leaning and reaching | *** |
+| Balance and mobility factors | Inadequate responses to external perturbations | *** |
+| Balance and mobility factors | Slow voluntary stepping | *** |
+| Balance and mobility factors | Impaired gait and mobility | *** |
+| Balance and mobility factors | Impaired ability in standing up | *** |
+| Balance and mobility factors | Impaired ability with transfers | *** |
+| Sensory and neuromuscular factors | Visual acuity | ** |
+| Sensory and neuromuscular factors | Visual contrast sensitivity | *** |
+| Sensory and neuromuscular factors | Visual field loss | ** |
+| Sensory and neuromuscular factors | Reduced peripheral sensation | *** |
+| Sensory and neuromuscular factors | Reduced vestibular function | * |
+| Sensory and neuromuscular factors | Muscle weakness | *** |
+| Sensory and neuromuscular factors | Poor reaction time | *** |
+| Neuropsychological factors | Impaired cognition | *** |
+| Neuropsychological factors | Depression | *** |
+| Neuropsychological factors | Fear of falling | *** |
+| Environmental factors | Poor footwear | * |
+| Environmental factors | Inappropriate spectacles | * |
+| Environmental factors | Home hazards | * |
+| Environmental factors | External hazards | - |
+
 \*\*\*Strong evidence (consistently found in high-quality studies); \*\*moderate evidence (usually but not always found); \*weak evidence (occasionally but not usually found); and - little or no evidence (not found in published studies despite research to examine the issue).
 
 <a id="p636"></a>**[p. 636]**
@@ -92,6 +137,13 @@ Best practice guidelines recommend the Timed Up and Go (TUG) Test as a simple sc
 **Table 43-2 — Examples of validated fall-risk screening tools**
 
 ![Table 43-2](hazzard8e_ch43_table43-2_p637.webp)
+
+| | |
+|---|---|
+| The Timed Up and Go Test | The Timed Up and Go Test (TUG) measures the time taken for a person to rise from a chair, walk 3 meters at normal pace with their usual assistive device, turn, return to the chair, and sit down. Both quality of the walk and transfers and the time taken to complete the tests should be recorded. |
+| The Alternate Step Test | The Alternate Step Test measures the ability of patients to alternatively place their left and right feet as fast as possible onto an 18-cm high step. A test time > 10 sec to complete eight alternating steps indicates an impaired performance. |
+| The Sit to Stand Test | The Sit to Stand Test measures the ability of patients to complete five chair rises as fast as possible. A test time > 12 sec to complete the test indicates an impaired performance. |
+| The Short Physical Performance Battery | The Short Physical Performance Battery comprises simple assessments of standing balance, chair rise ability, and gait. Each test is graded from 0–4 with a total test score of 12. |
 
 > *[sic — the study behind these cut-offs (Tiedemann 2008, the chapter's own reference) set them at 10 seconds or more for the Alternate Step Test and 12 seconds or more for five chair rises, and rated the tests' sensitivity and specificity for multiple falls poor to fair (55–69%); it did not test the Short Physical Performance Battery.]*
 
@@ -137,6 +189,13 @@ Most activities of daily life require concurrent motor execution together with a
 **Table 43-3 — Examples of effective exercise fall prevention strategies**
 
 ![Table 43-3](hazzard8e_ch43_table43-3_p638.webp)
+
+| EXERCISE | DESCRIPTION |
+|---|---|
+| **Individually prescribed home exercise** | Individually prescribed home exercise programs to be undertaken three times per week. Exercises include: standing with one foot directly in front of the other; walking placing one foot directly in front of the other; walking on the toes and walking on the heels; walking backward, sideways, and turning around; stepping over an object; bending and picking up an object; stair climbing in the home; rising from a sitting position to a standing one; knee squats; moderate-intensity strengthening exercises with ankle cuff weights and a walking program. |
+| **LiFE program** | Integration of balance and strength training into daily life activity. Rather than a prescribed set of exercises conducted several times a week, LiFE activities occur whenever the opportunity arises during the day. The strategies to improve balance include reducing base of support, moving to limits of sway, shifting weight from foot to foot, stepping over objects, and turning and changing direction. |
+| **Hybrid home-group program** | Progressive group exercise programs with a supplementary home program. The exercise classes comprise balance-specific, individually tailored and targeted training for dynamic balance, strength, bone, endurance, flexibility, gait, and functional skills. The home exercises comprise strength and balance training to be undertaken twice a week. |
+| **Tai chi** | Group exercise involving practiced controlled leaning movements, multidirectional weight shifting, awareness of body alignment, and multi-segmental (arms, legs, and trunk) movement coordination with synchronized breathing. |
 
 Exercise as a single intervention in certain high-risk populations, however, may not be an effective fall prevention strategy. Systematic review findings indicate that while exercise interventions are effective among <a id="p639"></a>**[p. 639]** people with Parkinson disease and those with cognitive impairment, they do not reduce fall rates among long-term stroke survivors or older people recently discharged from hospital.
 

@@ -84,6 +84,13 @@ OH can be caused by volume depletion, medications, adrenal insufficiency, and/or
 
 ![Table 45-1](hazzard8e_ch45_table45-1_p667.webp)
 
+**Table 45-1 - Cardiac and noncardiac causes of syncope**
+
+| CARDIAC CAUSES | CARDIAC CAUSES | CARDIAC CAUSES | NONCARDIAC CAUSES | NONCARDIAC CAUSES | NONCARDIAC CAUSES | NONCARDIAC CAUSES |
+|---|---|---|---|---|---|---|
+| **STRUCTURAL HEART DISEASE** | **MYOCARDIAL DYSFUNCTION** | **ARRHYTHMIA** | **NEUROLOGIC CONDITIONS** | **NEURALLY MEDIATED SYNCOPE** | **RESPIRATORY CAUSES** | **VASCULAR CAUSES** |
+| Severe aortic stenosis<br>Hypertrophic cardiomyopathy<br>Valvular disease<br>Prosthetic valve dysfunction<br>Coronary artery anomalies<br>Cardiac masses<br>Myocardial infarction/ischemia<br>Pericardial disease | Dilated cardiomyopathy<br>Myocarditis | **Bradyarrhythmias**<br>Atrioventricular block<br>Sinus node dysfunction<br><br>**Tachyarrhythmias**<br>Supraventricular tachycardia<br>Ventricular tachycardia<br>Long QT syndrome<br>Wolff-Parkinson-White syndrome | Seizure disorder<br>Stroke<br>Transient ischemic attacks | Vasovagal syncope<br>Situational syncope<br>Reflex syncope | Acute respiratory failure<br>Pulmonary hypertension | Hemorrhage<br>Aortic dissection<br>Pulmonary embolism<br>Cervical spondylosis that compresses vertebral arteries |
+
 > *TABLE 45-1. Cardiac and noncardiac causes of syncope.*
 
 <a id="p668"></a>**[p. 668]**

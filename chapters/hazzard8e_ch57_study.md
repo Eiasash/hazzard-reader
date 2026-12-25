@@ -39,9 +39,7 @@ Age-related dopamine loss and periventricular white matter changes may contribut
 
 ## Common medical conditions, mood, medications, and delirium
 
-Many cognitive complaints blamed on aging reflect medical illnesses, mood disorders, medications, or delirium. Detecting and treating these contributors can stabilize or partially reverse **cognitive impairment**.
-
-> Current practice (not the book): Fourteen modifiable life-course risk factors account for roughly 45% of worldwide dementia. Midlife risks include hypertension, diabetes, depression, hearing loss, and high low-density lipoprotein cholesterol. <span class="study-source-link">— Livingston et al., Lancet Commission on dementia prevention, intervention, and care, 2024</span>
+Many cognitive complaints blamed on aging reflect medical illnesses, mood disorders, medications, or delirium. Detecting and treating these contributors can stabilize or partially reverse **cognitive impairment**. Modifiable risk factors, 14 in all, account for nearly half of dementia; in midlife, treat hypertension, diabetes, depression, hearing loss, and high low-density lipoprotein cholesterol<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 ### Cardiovascular and metabolic disorders
 
@@ -57,13 +55,11 @@ After cardiac surgery, postoperative cognitive decline (POCD) affects 30% to 70%
 - Aortic manipulation and cerebral hyperthermia
 - Baseline neurologic disease
 
-Midlife essential hypertension is a major modifiable risk factor for **Alzheimer disease (AD)** and vascular dementia (VaD). Blood pressure often falls just before AD onset, and sudden aggressive lowering in long-standing hypertension may induce cerebral hypoperfusion. Titrate antihypertensives gradually, as evidence favoring specific drug classes remains mixed. Uncontrolled hypertension may impair these domains:
+Midlife essential hypertension is a major modifiable risk factor for **Alzheimer disease (AD)** and vascular dementia (VaD). Blood pressure often falls just before AD onset, and sudden aggressive lowering in long-standing hypertension may induce cerebral hypoperfusion. Titrate antihypertensives gradually, as evidence favoring specific drug classes remains mixed; a systolic target below 120 rather than 140 mm Hg lowered mild cognitive impairment, though not dementia alone<span class="study-source-link"> (Harrison 22e, p. 3489, 2025)</span>. Uncontrolled hypertension may impair these domains:
 
 - Processing speed and attention
 - Executive function and verbal fluency
 - Visuospatial construction and sometimes memory
-
-> Current practice (not the book): In SPRINT MIND (age ≥50), systolic targets <120 versus 140 mm Hg lowered mild cognitive impairment (hazard ratio 0.81). Combined impairment or dementia also dropped (hazard ratio 0.85), though dementia alone did not.
 
 **Type 2 diabetes mellitus (T2DM)** chiefly impairs complex attention and new verbal encoding while accelerating cognitive decline. Successful glucose control improves cognition. Insulin-sensitizing strategies may be preferable because insulin resistance itself harms memory and attention.
 
@@ -96,7 +92,7 @@ Low vitamin B12, low folate, and high homocysteine associate with cognitive decl
 
 Vitamin D deficiency slows processing speed and visuospatial skills without clear supplementation benefit. In one AD trial, high-dose vitamin E (2,000 international units daily) slowed functional decline. Overall evidence for vitamin E in dementia prevention remains weak.
 
-> Current practice (not the book): The National Institute for Health and Care Excellence advises against offering vitamin E supplements to treat dementia.
+> Current practice (not the book): Exam: high-dose vitamin E slowed functional decline in mild-to-moderate Alzheimer disease, with its risks and benefits still unclear; now: do not offer vitamin E to treat dementia. <span class="study-source-link">— NICE NG97, 2018</span>
 
 Both hypothyroidism and hyperthyroidism may impair cognition, particularly in younger and middle-aged adults; in hypothyroidism, some evidence shows free recall worse than recognition. Thyroid replacement often improves cognition, though some patients do not return to baseline. Monitor thyroid function routinely, since abnormalities are common in dementia; some reports link thyroid disease to dementia more strongly in women. Notably, thyroid-related dementia risk does not appear to extend to adults aged **75 years and older**.
 
@@ -132,7 +128,7 @@ Alzheimer disease (AD) is the commonest neurodegenerative dementia, caused by β
 
 ### Diagnostic criteria and MCI prognosis
 
-MCI due to AD follows National Institutes on Aging and the Alzheimer's Association (NIA/AA) criteria. Diagnosis requires all four elements, while **functional independence** stays preserved:
+MCI due to AD follows National Institutes on Aging and the Alzheimer's Association (NIA/AA) criteria and roughly matches clinical stage 3 of the revised staging<span class="study-source-link"> (Alzheimer's Association, 2024)</span>. Diagnosis requires all four elements, while **functional independence** stays preserved:
 
 - Cognitive concern reported by the patient, informant, or clinician
 - Objective impairment in one or more domains, typically 1 to 1.5 standard deviations (SD) below age- and education-matched norms (no formal cutoff)
@@ -170,9 +166,9 @@ Complex copying declines early, and early constructional apraxia has been linked
 
 Interview both patient and informant, as early AD spares self-care while disrupting driving, finances, and shopping. Screen reversible causes with a complete blood count, metabolic panel, and vitamin B12. Obtain brain computed tomography (CT) or magnetic resonance imaging (MRI). Add positron emission tomography (PET) for classification, and consider human immunodeficiency virus (HIV) and neurosyphilis testing when dementia is of unclear etiology. <span class="study-source-link">(pp. 876–877)</span>
 
-The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) can miss MCI at high education. Confirm storage deficits using story recall and at least a **10-item** learning list with recognition. Core amyloid and tau markers include amyloid or tau PET and cerebrospinal fluid (CSF) β-amyloid or phosphorylated tau. Neurodegeneration markers add brain MRI, fluorodeoxyglucose PET (FDG-PET), or CSF total tau.
+The Mini-Mental State Examination (MMSE) and Montreal Cognitive Assessment (MoCA) can miss MCI at high education. Confirm storage deficits using story recall and at least a **10-item** learning list with recognition. Core amyloid and tau markers include amyloid or tau PET and cerebrospinal fluid (CSF) β-amyloid or phosphorylated tau; neurodegeneration markers add brain MRI, fluorodeoxyglucose PET (FDG-PET), or CSF total tau. The International Working Group (IWG) requires cognitive deficits as well as positive biomarkers, and considers most biomarker-positive people with normal cognition only at risk<span class="study-source-link"> (Dubois et al., 2024)</span>.
 
-> Current practice (not the book): Alzheimer's Association revised criteria define AD biologically with one abnormal Core 1 biomarker, whereas the International Working Group (IWG) requires objective cognitive deficits plus AD biomarkers so biomarker-positive cognitively normal persons are not diagnosed with AD. <span class="study-source-link">— Jack et al., Alzheimers Dement 2024; Dubois et al., JAMA Neurol 2024</span> Options include amyloid PET, approved CSF assays, or plasma phosphorylated tau 217 (≥90% accurate); Stage 3 parallels MCI.
+> Current practice (not the book): Exam and now: one abnormal Core 1 test (amyloid PET, an approved CSF assay, or accurate plasma phosphorylated tau 217) establishes Alzheimer disease. The book's advice against biomarker criteria in clinical diagnosis is out of date. <span class="study-source-link">— Alzheimer's Association, 2024</span>
 
 ### Management and pharmacotherapy
 
@@ -193,7 +189,7 @@ Approved symptomatic treatments target memory loss in AD by stage. **Donepezil**
 | Galantamine | Early to moderate | No |
 | Memantine | Moderate to severe | Yes (moderate to severe) |
 
-> Current practice (not the book): Lecanemab and donanemab modestly slow early amyloid-confirmed AD but risk amyloid-related imaging abnormalities. The European donanemab label (European Medicines Agency, 2025) limits use to *APOE* ε4 noncarriers or heterozygotes. Cholinesterase inhibitors and memantine lack benefit in MCI.
+Lecanemab and donanemab modestly slow early Alzheimer disease with confirmed amyloid but can cause brain edema and hemorrhage, called amyloid-related imaging abnormalities<span class="study-source-link"> (Harrison 22e, p. 3480, 2025)</span>. The Israeli label limits donanemab to *APOE* ε4 noncarriers and heterozygotes<span class="study-source-link"> (Ministry of Health, donanemab label)</span>. Do not start a cholinesterase inhibitor or memantine for MCI alone, where neither has proven benefit<span class="study-source-link"> (Harrison 22e, p. 3480, 2025)</span>.
 
 ```chart
 type: bar
@@ -275,14 +271,14 @@ Palliative care remains underused in advanced Lewy body dementias. Comprehensive
 
 ## Vascular cognitive impairment and mixed dementia
 
-**Vascular cognitive impairment (VCI)** links cerebrovascular imaging changes to cognitive loss. Mild VCI preserves independence, whereas major VCI is termed vascular dementia (VaD). Functional loss must reflect cognitive decline rather than motor or sensory stroke deficits. Classic VCI subtypes include:
+**Vascular cognitive impairment (VCI)** links cerebrovascular imaging changes to cognitive loss. Mild VCI preserves independence, with test scores typically 1 to 2 SD below norms, whereas major VCI, termed vascular dementia (VaD), does not, with scores typically at least 2 SD below<span class="study-source-link"> (VasCog-2-WSO, 2025)</span>. Functional loss must reflect cognitive decline rather than motor or sensory stroke deficits. Classic VCI subtypes include:
 
 - Poststroke dementia (requiring a clear stroke link)
 - Subcortical ischemic VaD
 - Multi-infarct dementia
 - Mixed dementia
 
-> Current practice (not the book): VasCog-2-WSO labels the spectrum vascular cognitive impairment and dementia (ischemic, hemorrhagic, or mixed). Mild loss is 1–2 SD below norms (independent); major is ≥2 SD (dependent).
+> Current practice (not the book): Exam: subtypes are poststroke, subcortical ischemic, multi-infarct, and mixed with another neurodegenerative disease. Now: ischemic, hemorrhagic, or mixed hemorrhagic-ischemic; the older subtypes were dropped. <span class="study-source-link">— VasCog-2-WSO criteria, 2025</span>
 
 ### Course, cognitive profile, and mixed dementia
 
@@ -390,15 +386,13 @@ Creutzfeldt–Jakob disease (CJD) is a fatal misfolded-prion encephalopathy, abo
 
 Diagnosis uses electroencephalography (EEG), MRI hyperintensities, and CSF 14-3-3 protein. With no disease-modifying therapy, care centers on hospice, disability support, and caregiver bereavement.
 
-> Current practice (not the book): Second-generation CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI are the best premortem sporadic CJD tests. RT-QuIC shows 90%–95% sensitivity and 98%–99% specificity; 14-3-3 is less accurate. <span class="study-source-link">— Harrison 22e, pp. 3530–3531</span>
+> Current practice (not the book): Exam: diagnose with EEG, MRI hyperintensities, and CSF 14-3-3 protein. Now: with CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI; 14-3-3 is less accurate. <span class="study-source-link">— Harrison 22e, pp. 3530–3531, 2025</span>
 
 ### Normal pressure hydrocephalus
 
 Normal pressure hydrocephalus (NPH) causes roughly 6% of dementia cases through ventricular dilatation. The triad combines wide-based gait disturbance, urinary incontinence, and late executive-attentional decline sparing language. **Ventriculoperitoneal shunting** works best when all three triad features are present.
 
-Shunting improves gait most often and cognition least. In one 5-year follow-up, gait improved in 83% of shunted patients at 6 months but in 39% of 5-year survivors. Memory improved in 46% at 6 months, while under 10% of survivors still showed cognitive-test gains at 5 years.
-
-> Current practice (not the book): In the PENS trial of CSF-drainage responders, shunting improved 3-month gait (+0.21 meters per second versus placebo). Cognition and bladder symptoms did not improve, and subdural bleeding rose (12% versus 2%).
+Shunting improves gait most often and cognition least. In one 5-year follow-up, gait improved in 83% of shunted patients at 6 months but in 39% of 5-year survivors. Memory improved in 46% at 6 months, while under 10% of survivors still showed cognitive-test gains at 5 years. In patients who respond to temporary CSF drainage, shunting improves gait at 3 months but not cognition or incontinence<span class="study-source-link"> (PENS trial, 2025)</span>. Warn of subdural bleeding, seen in 12% after shunting versus 2% with a placebo valve setting<span class="study-source-link"> (PENS trial, 2025)</span>.
 
 ### HIV-associated neurocognitive disorder and neurosyphilis
 

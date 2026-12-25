@@ -68,6 +68,16 @@ Despite the observed changes in functional hepatocyte volume and blood flow, age
 
 *TABLE 86-1 ■ EFFECTS OF AGE ON THE LIVER*
 
+| |
+|---|
+| Liver chemistry tests and coagulation factors: unaffected |
+| Serum albumin: slightly decreased but within the normal range |
+| Serum cholesterol and triglycerides: increased |
+| Phase I drug metabolism: decreased |
+| Phase II metabolism: unaffected |
+| Hepatic proliferation after surgical resection: decreased |
+| Hepatotoxicity (hepatitis viruses, drug reactions): more severe |
+
 There are age-related changes in the hepatic metabolism of certain medications, which is important since more than 30% of prescription drugs are prescribed to older men and women. The incidence of adverse drug reactions significantly increases with increasing age. Phase I drug metabolism relies on microsomal enzymes and results in metabolism by oxidation, reduction, demethylation, and hydrolysis. Phase II drug metabolism relies on cytosolic enzymes and results in metabolism by conjugation with several different polar ligands. Phase I reactions are usually catalyzed by the cytochrome P450 system in the hepatocyte SER. There is a significant decrease in the phase I metabolism of several medications by as much as 50% with increasing age. Interestingly, medications that undergo phase II metabolism remain unaffected by aging. The activity of phase I metabolism is dependent on oxygen delivery. Thus, some of the age-related decreases in phase I metabolism could be explained by decreased hepatic blood flow as well as by decreased SER concentration. Medications with known phase I metabolism should be started at a low dose and titrated slowly in order to circumvent the problems associated with adverse drug reactions in older patients (Table 86-2).
 
 ![Table 86-2](hazzard8e_ch86_table-86-2_p1338.webp)
@@ -79,6 +89,19 @@ Another important aspect of the effects of aging on hepatic function is the dimi
 ![Table 86-3](hazzard8e_ch86_table-86-3_p1339.webp)
 
 *TABLE 86-3 ■ DRUG-INDUCED LIVER INJURY*
+
+| DRUG | TYPE OF LIVER INJURY | UNIQUE FEATURES |
+|---|---|---|
+| Acetaminophen | Marked hepatocellular necrosis | Dose-dependent injury; fatal doses 15–25 g; thiol therapy within 12 h often prevents significant toxicity |
+| Amoxicillin-clavulanic acid | Cholestasis | Small percentage affected, but common cause of liver injury since medication is used so frequently |
+| Isoniazid | Hepatocellular necrosis | Hepatitis in 21 of 1000, 5%–10% of cases are fatal; increased ALT in 10%–36% in first 10 wk; second only to acetaminophen as indication for LT for DILI |
+| Methotrexate | Macrovesicular steatosis, periportal fibrosis | Patients on methotrexate require regular monitoring of LFTs and avoidance of alcohol |
+| Amiodarone | Phospholipidosis (similar to steatosis) | Widespread effects, liver damage among most serious, abnormal LFTs in 15%–80%; progression may occur despite discontinuation |
+| Tetracyclines | Mixed; necrosis and microvesicular steatosis | Toxicity is rare with newer forms of oral tetracyclines |
+| Tamoxifen | Mixed; cholestasis, peliosis hepatis, necrosis, steatosis | Steatosis occurs in 30% of women |
+| Phenytoin | Histiocytic granulomas, cholestasis, multifocal necrosis | Pathology also shows lymphocyte beading in sinusoids (similar to mononucleosis) |
+| Nitrofurantoin | Mixed; eosinophils seen in one-third | 8:1 female predominance for chronic hepatitis; mortality rate for chronic hepatitis is 20% vs 5%–10% for acute hepatitis |
+| TMP-sulfa, griseofulvin, terbinafine, ketoconazole | Cholestasis | Hepatic toxicity of antifungal drugs is enhanced by alcohol |
 
 ALT, alanine aminotransferase; DILI, drug-induced liver injury; LFT, liver function test; LT, liver transplantation; TMP, trimethoprim.
 
@@ -117,6 +140,14 @@ Hepatitis A virus (HAV) is an RNA virus spread via fecal-oral transmission. Acut
 ![Table 86-4](hazzard8e_ch86_table-86-4_p1341.webp)
 
 *TABLE 86-4 ■ HEPATOTROPIC VIRAL DISEASE*
+
+| | GENOME | ROUTE OF TRANSMISSION | OUTCOME | SEROLOGIES | SEROLOGY INTERPRETATION | PREVENTION; TREATMENT |
+|---|---|---|---|---|---|---|
+| HAV | RNA | Fecal-oral | Acute only | HAV IgG and IgM | (+) IgM = acute infection<br>(+) IgG = prior exposure or vaccination and immunity | HAV vaccine; supportive |
+| HBV | DNA | Parenteral | Acute and chronic | HBV core Ab, surface Ag, surface Ab, quantitative DNA | (+) core Ab only = prior exposure (+) surface Ab only = immunity<br>(+) core Ab and surface = prior exposure and immunity<br>(+) surface Ag = infection | HBV vaccine; entecavir, adefovir, tenofovir, telbivudine |
+| HCV | RNA | Parenteral | Acute and chronic | HCV Ab, quantitative RNA | (+) Ab = infection; check RNA with negative Ab and high suspicion for HCV | No vaccine; sofosbuvir and other new agents |
+| HDV | RNA | Parenteral | Acute and chronic | HDV Ag, IgM Ab, IgG Ab, quant. RNA | (+) Ag = infection | HBV vaccine; PEG-IFN-α +/- HBV meds |
+| HEV | RNA | Fecal-oral | Acute and chronic | HEV IgM Ab, IgG Ab, quant. RNA | HEV RNA most reliable marker of infection | Supportive; PEG-IFN-α and ribavirin with chronic HEV |
 
 #### Hepatitis B
 
@@ -189,6 +220,16 @@ Table 86-5 outlines the risk factors associated with gallstone formation. Age is
 
 *TABLE 86-5 ■ RISK FACTORS FOR GALLSTONE FORMATION*
 
+| |
+|---|
+| Increasing age |
+| Female sex |
+| Obesity |
+| Dyslipidemia |
+| Rapid weight loss |
+| Medications |
+| Ethnicity—White, Native American, and Hispanic |
+
 The majority of patients with gallstones are asymptomatic, and the gallstones are found incidentally when a patient undergoes abdominal imaging. It is often a challenge to determine whether symptoms such as chronic nonsevere abdominal pain are causally related to the newly discovered gallstones. Serious complications that may arise from cholelithiasis include severe abdominal pain (“biliary colic”), acute cholecystitis, chronic cholecystitis, or cancer of the gallbladder. These complications can be especially problematic in older patients with comorbid conditions.
 
 ### Choledocholithiasis
@@ -218,6 +259,15 @@ Ultrasound is the usual initial diagnostic test of choice for choledocholithiasi
 ![Table 86-6](hazzard8e_ch86_table-86-6_p1345.webp)
 
 *TABLE 86-6 ■ IMAGING AND THERAPIES FOR CHOLEDOCHOLITHIASIS*
+
+| TEST | SENSITIVITY | SPECIFICITY | ADVANTAGES | DISADVANTAGES |
+|---|---|---|---|---|
+| Ultrasound | 20%–38% | 80%–100% | Noninvasive, low cost | Low sensitivity, nontherapeutic |
+| CT | 50%–88% | 84%–98% | Ease for patient | Expensive, nontherapeutic |
+| MRCP | 57%–100% | 93%–97% | Highly sensitive | Expensive, nontherapeutic, may cause claustrophobia |
+| EUS | 94% | 95% | High precision | Expensive, nontherapeutic, sedation |
+| ERCP | 57%–100% | 73%–100% | Therapeutic | Expensive, may cause pancreatitis |
+| PTC | | | Therapeutic | Bleeding, pain (especially in the absence of dilated bile ducts) |
 
 ERCP, endoscopic retrograde cholangiopancreatography; EUS, endoscopic ultrasound; MRCP, magnetic resonance cholangiopancreatography; PTC, percutaneous transhepatic cholangiography.
 
@@ -259,6 +309,15 @@ Table 86-7 outlines the age-related changes of the pancreas. The maximal volume 
 
 *TABLE 86-7 ■ AGING AND THE PANCREAS*
 
+| |
+|---|
+| Fat, fibrosis, and reduced weight after seventh decade |
+| Bicarbonate decreases steadily after the fourth decade of life |
+| Pancreatic exocrine deficiency: rare in older people without underlying pathology |
+| Alcoholic pancreatitis: a disease of middle age |
+| Gallstone prevalence, and therefore gallstone pancreatitis, increases with age |
+| Increased incidence of malignancy, particularly adenocarcinoma |
+
 Over and above the normal changes of aging, advanced age poses other threats to pancreatic structure and function. Pancreatitis secondary to alcohol tends to be a disease of middle age, while gallstone disease continues to have a relatively high incidence in older cohorts. The biggest risk in the older population is an increased incidence of malignancy, particularly adenocarcinoma. In addition, during imaging studies of the abdomen, incidental small cystic and solid lesions of the pancreas are now frequently found.
 
 ### Acute Pancreatitis
@@ -268,6 +327,22 @@ Acute pancreatitis has a variety of etiologies, but all eventually lead to activ
 ![Table 86-8](hazzard8e_ch86_table-86-8_p1348.webp)
 
 *TABLE 86-8 ■ ETIOLOGIES FOR PANCREATITIS*
+
+| |
+|---|
+| Gallstones |
+| Alcohol |
+| Hypertriglyceridemia |
+| Medications/toxins |
+| Hereditary pancreatitis |
+| Cystic fibrosis gene mutation |
+| Autoimmune pancreatitis |
+| Pancreatic divisum |
+| Trauma |
+| Post-ERCP |
+| Tumors |
+| Elevated calcium |
+| Idiopathic |
 
 The incidence of acute pancreatitis is increasing in the United States. The predominant symptom of acute pancreatitis is epigastric pain, commonly with radiation into the back. Nausea and vomiting are also frequently present. Acute pancreatitis is a clinical diagnosis with support from elevated serum amylase and lipase. Serum amylase or lipase levels at least 3 times the upper limit of normal are typical of acute pancreatitis. Lipase is more sensitive than amylase and will stay elevated for a longer period of time. Many other conditions cause minor elevations in amylase or lipase. Radiographic studies have little role in diagnosis, but <a id="p1349"></a>**[p. 1349]** do play important roles in evaluating etiology (gallstones, neoplasia, pancreatic calcification indicating chronic pancreatitis) and complications such as necrosis, and pseudocysts. Acute pancreatitis can be divided clinically into mild (absence of organ failure or local complications), moderate (transient organ failure), and severe (persistent organ failure). The range of disease can be from self-limited mild disease to multiorgan failure and death. Approximately 20% of patients with acute pancreatitis will have severe disease due to pancreas necrosis. The overall mortality for patients with acute pancreatitis is 5%. Older patients with comorbid cardiopulmonary diseases are at increased risk of clinical complications due to acute pancreatitis. A variety of grading prognostic systems including Ranson criteria, Apache score, Glasgow score, and the Baltazar *[sic — Balthazar]* CT grade ± necrosis do correlate with morbidity and mortality.
 
@@ -304,6 +379,14 @@ Cystic lesions of the pancreas are becoming increasingly recognized because of m
 ![Table 86-9](hazzard8e_ch86_table-86-9_p1350.webp)
 
 *TABLE 86-9 ■ IMAGING FEATURES OF PANCREATIC CYSTS AND CYST FLUID ANALYSIS*
+
+| | PSEUDOCYST | SCN | MCN | IPMN |
+|---|---|---|---|---|
+| Imaging features | Often occurs in setting of pancreatitis | Hypodense cysts with central scar | Peripheral calcification, no communication with pancreatic duct | Irregular, polycystic, communicates with pancreatic duct |
+| Malignancy risk | None | Extremely low | Up to 20% | Main duct IPMN 50%; branch duct IPMN 10% |
+| Cystic fluid characteristics | Inflammatory cells | Glycogen-containing cells | Mucin-producing cells, possible dysplasia | Mucin-producing cells, possible dysplasia |
+| Cyst amylase | > 250 U/L | < 250 U/L | < 250 U/L | < 250 U/L |
+| Cyst CEA | < 192 ng/mL | < 10 ng/mL | > 192 ng/mL | > 192 ng/mL |
 
 CEA, carcinoembryonic antigen.
 

@@ -74,6 +74,19 @@ Physical Examination The physical examination is typically normal, but can vary 
 
 ![Table 96-1](hazzard8e_ch96_table-96-1_p1512.webp)
 
+**Table 96-1 - Key phases of the cell-based model of coagulation<sup>a</sup>**
+
+| PHASE OF COAGULATION | DESCRIPTION OF KEY EVENT(S) | LOCATION OF KEY EVENT(S) |
+|---|---|---|
+| **Initiation** | Extrinsic tenase complexes activate factors V, IX, and X resulting in conversion of prothrombin to thrombin | TF-expressing cells, including monocytes, endothelial cells, and platelets |
+| **Amplification** | Small amounts of thrombin generated during the initiation phase activate platelets, factors V, VIII, and XI | The surface of activated platelets |
+| **Propagation** | Activated platelets co-localize the intrinsic tenase complexes and prothrombinase complexes to generate a burst of thrombin and form stable fibrin plugs | The surface of activated platelets |
+| **Termination** | Endogenous anticoagulants, such as TFPI, PC, PS, and AT limit widespread thrombotic occlusion | The site of injured endothelium or vasculature |
+
+AT, antithrombin; PC, protein C; PS, protein S; TF, tissue factor; TFPI, tissue factor pathway inhibitor.
+
+<sup>a</sup>This is a complex series of pathways that is still actively studied, but critical events during each phase of this model are described.
+
 <em>TABLE 96-1 ■ KEY PHASES OF THE CELL-BASED MODEL OF COAGULATION<sup>a</sup></em>
 
 > *[sic — Table 96-1 lists factor V under Initiation; as stated in the p. 1509 text and Harrison 22e (p. 470, Fig. 69-1), extrinsic tenase (TF–FVIIa) activates factors IX and X, whereas thrombin activates factor V during Amplification.]*
@@ -96,6 +109,18 @@ disease, DIC, or administration of systemic fibrinolytic agents (eg, tPA). Addit
 
 ![Table 96-2](hazzard8e_ch96_table-96-2_p1513.webp)
 
+**Table 96-2 - Patterns and evaluation of a prolonged prothrombin time (PT) and/or activated partial thromboplastin time (aPTT)<sup>*</sup>**
+
+| PT RESULT | aPTT RESULT | POTENTIAL ETIOLOGY |
+|---|---|---|
+| Prolonged | Normal | Intended or surreptitious VKA use<br>Dietary vitamin K deficiency<br>Factor VII deficiency<sup>a</sup><br>Early liver disease<br>Early DIC<br>Heparin exposure (high doses) |
+| Normal | Prolonged | Lupus anticoagulant<br>Factor VIII, IX, XI, XII deficiency<sup>a</sup><br>von Willebrand disease<sup>a</sup><br>Heparin exposure |
+| Prolonged | Prolonged | Supratherapeutic anticoagulation<br>Concomitant heparin and VKA therapy<br>End-stage liver disease<br>Disseminated intravascular coagulation<br>Systemic fibrinolytic therapy<br>Inherited disorder of common pathway<br>Deficiency or inhibitor of factor II, V, X<sup>a</sup><br>Deficiency or inhibitor to fibrinogen<sup>a</sup><br>Accidental rodenticide poisoning |
+
+DIC, disseminated intravascular coagulation; VKA, vitamin K antagonist.
+<sup>a</sup>May be inherited or acquired.
+*This list represents common causes of PT/aPTT prolongations. Other less common causes may also exist and the reader is referred to more comprehensive reviews on this subject.
+
 <em>TABLE 96-2 ■ PATTERNS AND EVALUATION OF A PROLONGED PROTHROMBIN TIME (PT) AND/OR ACTIVATED PARTIAL THROMBOPLASTIN TIME (aPTT)<sup>&#42;</sup></em>
 
 > *[sic — Table 96-2 lists "Heparin exposure (high doses)" under isolated prolonged PT with normal aPTT. Unfractionated heparin characteristically prolongs the aPTT (normal PT), and very high concentrations can prolong both aPTT and PT depending on reagent neutralizers, not the PT in isolation (Harrison 22e, Table 69-3, p. 475; Kamal et al., Mayo Clin Proc 2007).]*
@@ -107,6 +132,16 @@ Decreased production of platelets is most often encountered in patients with dis
 ![Table 96-3](hazzard8e_ch96_table-96-3_p1513.webp)
 
 *TABLE 96-3 ■ COMMON CAUSES OF THROMBOCYTOPENIA IN OLDER ADULTS*
+
+| ETIOLOGY OF THROMBOCYTOPENIA<sup>a</sup> | POSSIBLE DISORDER(S) |
+|---|---|
+| Decreased platelet production | Nutrient deficiencies (B<sub>12</sub> or Folate)<br>Myelodysplastic syndrome<br>Bone marrow failure (eg, aplastic anemia, PNH)<br>Bone marrow infiltration (eg, solid tumor malignancy, TB, sarcoidosis)<br>Prescription or over-the-counter medications<br>Chronic alcohol abuse<br>Acute or chronic infection<sup>b</sup> |
+| Increased platelet destruction | Immune thrombocytopenia<br>Systemic lupus erythematosus<br>Antiphospholipid syndrome<br>Heparin-induced thrombocytopenia<br>Drug-induced thrombocytopenia<br>Acute or chronic infection<sup>b</sup><br>Disseminated intravascular coagulation<br>Mechanical prosthetic valve<br>Thrombotic thrombocytopenic purpura |
+| Platelet sequestration/other | Chronic liver disease<br>Hypersplenism<br>Spurious (eg, pseudothrombocytopenia)<br>Dilutional (eg, in setting of trauma with massive transfusion) |
+
+PNH, paroxysmal nocturnal hemoglobinuria; TB, tuberculosis.
+<sup>a</sup>There may be more than one mechanism leading to thrombocytopenia.
+<sup>b</sup>Thrombocytopenia in the setting of infection is most commonly due to bone marrow suppression. Nevertheless, immune-mediated processes during infectious syndromes may also result in thrombocytopenia.
 
 <a id="p1514"></a>**[p. 1514]**
 
@@ -137,6 +172,26 @@ For adults with newly diagnosed primary ITP (diagnosed within the preceding 3 mo
 ![Table 96-4](hazzard8e_ch96_table-96-4_p1514.webp)
 
 *TABLE 96-4 ■ MEDICATIONS IMPLICATED AS DEFINITE OR PROBABLE CAUSES OF DRUG-INDUCED THROMBOCYTOPENIA*
+
+| | |
+|---|---|
+| Abciximab | Furosemide |
+| Daptomycin/actinomycin | Gentamicin |
+| Eptifibatide | Hydrochlorothiazide/triamterene |
+| Hepatitis B vaccine | Inamrinone |
+| Quinine | Influenza vaccine |
+| Tirofiban | Melperone |
+| Acetyldigoxin | Meropenem |
+| Captopril | Molsidomine |
+| Cilastatin/imipenem | Phenytoin |
+| Clopidogrel | Piperacillin |
+| Digoxin | Spironolactone |
+| Dipyridamole | TNF alpha/INF gamma *[sic: IFN gamma]* |
+| Drospirenone/ethinylestradiol | Trimethoprim/sulfamethoxazole |
+| Famotidine | Vancomycin |
+| Fluconazole | |
+
+Data from http://www.ouhsc.edu/platelets/WEB%20Table%20Group%202018.pdf.
 
 In hospitalized patients, heparin-induced thrombocytopenia (HIT) is a severe complication that increases the risk of both arterial and venous thrombosis. Antibodies targeting platelet factor 4 increase platelet activation and consumption, activating the coagulation cascade, with resultant arterial and venous thrombi. HIT is associated with morbidity and mortality if undiagnosed and not treated promptly. The diagnosis of HIT can be challenging and providers are encouraged to use validated clinical prediction tools, such as the 4T Score or the HIT Expert
 
@@ -202,6 +257,22 @@ Clinical prediction models Asymmetrical leg swelling, pain, erythema, and warmth
 
 *TABLE 96-5 ■ WELLS DVT MODEL—A DVT CLINICAL PROBABILITY SCORE*
 
+| VARIABLES | POINTS<sup>a</sup> |
+|---|---|
+| Active cancer (treatment ongoing or within previous 6 mo or palliative) | 1 |
+| Paralysis, paresis, or recent plaster immobilization of the lower extremities | 1 |
+| Recently bedridden > 3 d or major surgery within the past 4 wk | 1 |
+| Localized tenderness along the distribution of the deep venous system | 1 |
+| Entire leg swollen | 1 |
+| Calf swelling by > 3 cm when compared with the asymptomatic leg (measured 10 cm below the tibial tuberosity) | 1 |
+| Pitting edema (greater in the symptomatic leg) | 1 |
+| Collateral superficial veins (nonvaricose) | 1 |
+| History of DVT | 1 |
+| Alternative diagnosis is as likely as or more likely than deep vein thrombosis | −2 |
+| Total points | |
+
+<sup>a</sup>Total score < 2 indicates DVT is unlikely; score ≥ 2 indicates DVT is likely.
+
 <p data-content-block="how-to-read"><strong>How to read the Wells score for deep vein thrombosis</strong></p>
 
 - **What it is for:** estimates the clinical probability of deep vein thrombosis (DVT) in an outpatient with a swollen or painful leg, so the next test can be chosen (Figure 96-4).
@@ -243,6 +314,19 @@ Probability estimation of PE can be accomplished through several clinical predic
 ![Table 96-6](hazzard8e_ch96_table-96-6_p1519.webp)
 
 *TABLE 96-6 ■ WELLS PE MODEL—A PE CLINICAL PROBABILITY SCORE*
+
+| VARIABLES | POINTS<sup>a</sup> |
+|---|---|
+| Signs or symptoms of DVT | 3.0 |
+| Alternative diagnosis is less likely than PE | 3.0 |
+| Heart rate > 100 beats/min | 1.5 |
+| Immobilization or surgery in the previous 4 wk | 1.5 |
+| History of DVT or PE | 1.5 |
+| Hemoptysis | 1.0 |
+| Active cancer | 1.0 |
+| Total points | |
+
+<sup>a</sup>Total score ≤ 4 indicates PE is unlikely; score > 4 indicates PE is likely.
 
 <p data-content-block="how-to-read"><strong>How to read the Wells score for pulmonary embolism</strong></p>
 
@@ -294,6 +378,15 @@ DOACs represent a new class of anticoagulants targeting specific sites within th
 
 *TABLE 96-7 ■ DOAC DOSING FOR MANAGEMENT OF VTE*
 
+| DOAC TYPE | TREATMENT DOSE | RENAL DOSING (ML/MIN) |
+|---|---|---|
+| Dabigatran | 150 mg BID AFTER 5 d of parenteral anticoagulation | CrCl < 30: Avoid |
+| Apixaban | 10 mg BID for 7 d, then 5 mg BID | No dose adjustment |
+| Rivaroxaban | 15 mg BID for 21 d, then 20 mg daily | CrCl < 30: Avoid |
+| Edoxaban | 60 mg daily AFTER 5 d of parenteral anticoagulation | CrCl 15–50: 30 mg<br>CrCl < 15: Avoid |
+
+BID, twice daily.
+
 > Current practice (not the book): For venous thromboembolism, dabigatran and edoxaban require initial parenteral anticoagulation. Renal function affects the choice and dose of oral anticoagulant. After at least six months of treatment, reduced-dose apixaban or rivaroxaban can be considered for extended prevention (Harrison 22e, p. 953).
 
 Thrombolytic therapy Given the high mortality in patients presenting with acute PE with hemodynamic compromise, defined as a systolic blood pressure less than 90 mm Hg or a decrease in systolic blood pressure greater than or equal to 40 mm Hg from baseline, the use of systemic thrombolysis may be warranted. Catheter-directed thrombolysis (CDT) is an alternative for patients with an intermediate risk for bleeding as the total dose of thrombolytic delivered by CDT is lower. The role of thrombolytics for patients with submassive PE (evidence of right ventricular dysfunction without hemodynamic compromise) is less clear. The PEITHO study found a reduction in hemodynamic decompensation without a mortality benefit, but at the cost of marked increases in major bleeding and hemorrhagic strokes. Particularly, patients older than 75 years suffered significantly more major bleeding events than younger patients. Additionally, as age greater than 75 is considered a relative contraindication to thrombolytic
@@ -311,6 +404,25 @@ Anticoagulant Use in Older Adults The use of anticoagulants in the management of
 ![Table 96-8](hazzard8e_ch96_table-96-8_p1521.webp)
 
 *TABLE 96-8 ■ THE HAS-BLED BLEEDING RISK SCORE*
+
+| | RISK FACTORS | SCORE |
+|---|---|---|
+| **H** | Hypertension<sup>a</sup> | 1 |
+| **A** | Abnormal liver<sup>b</sup> or kidney function<sup>c</sup> | 1 or 2 |
+| **S** | Stroke | 1 |
+| **B** | Bleeding<sup>d</sup> | 1 |
+| **L** | Labile INR<sup>e</sup> | 1 |
+| **E** | Elder<sup>f</sup> | 1 |
+| **D** | Drugs<sup>g</sup> or alcohol<sup>h</sup> | 1 or 2 |
+
+<sup>a</sup>> 160 mm Hg systolic.
+<sup>b</sup>Cirrhosis, bilirubin > 2 × ULN (upper limit of normal), Aspartate aminotransferase/alanine aminotransferase/alkaline phosphatase > 3 × ULN.
+<sup>c</sup>Renal dialysis, history of renal transplant or serum creatinine ≥ 2.26 mg/dL.
+<sup>d</sup>Requiring hospitalization, decrease in hemoglobin > 2 g/L or requiring blood transfusion.
+<sup>e</sup>Time in therapeutic range < 60%.
+<sup>f</sup>Age > 65.
+<sup>g</sup>Use of antiplatelet agents or nonsteroidal anti-inflammatory drugs.
+<sup>h</sup>> 8 drinks per week.
 
 > **[sic]** Table 96-8 footnote d prints "decrease in hemoglobin > 2 g/L" (the HAS-BLED definition is > 2 g/dL, i.e., 20 g/L).
 
@@ -332,6 +444,19 @@ Other strategies to reduce the risk of bleeding in older adults prescribed antic
 
 *TABLE 96-9 ■ MODIFIABLE BLEEDING RISK FACTORS IN OLDER ADULTS PRESCRIBED ANTICOAGULANTS AND POTENTIAL STRATEGIES TO REDUCE THE RISK*
 
+| RISK FACTOR | POSSIBLE INTERVENTION(S) |
+|---|---|
+| Concomitant NSAID use | Replace NSAID with acetaminophen or selective COX-2 inhibitor |
+| Concomitant use of an antiplatelet agent | Eliminate antiplatelet agent if not indicated |
+| Highly variable time in therapeutic range (TTR)<sup>a</sup> | Consider referral to anticoagulation clinic, if available, or switch to DOAC |
+| Frequent falls or high risk of falls | Consider evaluation by Faint and Fall Clinic or geriatric specialist |
+| Uncontrolled hypertension | Control blood pressure to appropriate goal |
+| History of gastrointestinal bleeding | Consider proton pump inhibitor (PPI) or H<sub>2</sub> antagonist |
+| Poor adherence or compliance | Education; referral to anticoagulation clinic if available |
+
+COX-2, cyclooxygenase 2; NSAID, nonsteroidal anti-inflammatory drug; TSOAC, target-specific oral anticoagulant.
+<sup>a</sup>In patients treated with a VKA.
+
 Reversal Agents for Anticoagulants Heparin and to some extent, LMWH can be reversed with protamine. The anticoagulant effect of warfarin can be reversed using vitamin K (takes ~24 hours) or four-factor prothrombin complex concentrates (PCC) (eg, KCentra) if immediate reversal is required. Idarucizumab is a humanized monoclonal antibody fragment that binds to dabigatran with a higher affinity than its affinity to thrombin, thus effectively neutralizing its anticoagulant effect. It was approved by the Food and Drug Administration (FDA) in 2015 for use in patients treated with dabigatran presenting with life-threatening or uncontrolled bleeding, or those requiring emergency surgery or urgent procedures. Andexanet alfa, a modified human factor Xa decoy protein that binds and sequesters factor Xa inhibitors, received accelerated FDA approval in 2018 for the reversal of rivaroxaban or apixaban due to life-threatening or uncontrolled bleeding. Despite its regulatory approval, andexanet alfa is not yet widely available in hospital formularies due to concerns about its efficacy and financial cost. Given the uncertainty of its clinical benefit, the FDA mandated a postmarketing randomized clinical trial of andexanet alfa against usual care (typically four-factor PCC) that is currently recruiting (ClinicalTrials.gov identifier: NCT03661528).
 
 > Current practice (not the book): In ANNEXA-I, andexanet improved control of factor Xa inhibitor–associated intracerebral bleeding compared with usual care, mostly four-factor prothrombin complex concentrate. Thrombotic events were more frequent, with no appreciable difference in 30-day death or functional outcome (Connolly et al., NEJM 2024).
@@ -341,6 +466,22 @@ Primary VTE Prophylaxis Extensive clinical practice guidelines have been publish
 ![Table 96-10](hazzard8e_ch96_table-96-10_p1522.webp)
 
 *TABLE 96-10 ■ MODEL FOR DETERMINING A RISK OF VENOUS THROMBOEMBOLISM (VTE) IN HOSPITALIZED MEDICAL PATIENTS*
+
+| VARIABLES | POINTS<sup>a</sup> |
+|---|---|
+| Malignancy (ongoing treatment or within previous 6 mo) | 3 |
+| Previous deep vein thrombosis/pulmonary embolism | 3 |
+| Immobilization (≥ 3 d) | 3 |
+| Known thrombophilic disorder | 3 |
+| Recent surgery and/or trauma | 2 |
+| Age ≥ 70 y | 1 |
+| Respiratory and/or cardiac failure | 1 |
+| Acute ischemic stroke or myocardial infarction | 1 |
+| Acute infection and/or rheumatologic disease | 1 |
+| Obesity (BMI > 30) | 1 |
+| Active hormonal treatment | 1 |
+
+<sup>a</sup>High risk of development of VTE is defined as total score ≥ 4 points.
 
 > *[sic — The original Padua Prediction Score (Barbar et al., J Thromb Haemost 2010;8:2450–2457) assigns 1 point for BMI ≥30 kg/m² (inclusive), 2 points for trauma and/or surgery within ≤1 month, and 3 points for active cancer with local or distant metastases and/or chemotherapy or radiotherapy in the previous 6 months; Table 96-10 prints BMI >30 and omits the 1-month window.]*
 

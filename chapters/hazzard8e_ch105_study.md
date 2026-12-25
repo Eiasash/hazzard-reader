@@ -95,7 +95,7 @@ Hazzard defines **hospital-acquired pneumonia (HAP)** by timing relative to admi
 
 ![Table 105-1: Specific risk factors for hospital-acquired pneumonia (p. 1681)](hazzard8e_ch105_table105-1_p1681.webp)
 
-> Current practice (not the book): Hospital-acquired pneumonia requires onset 48 hours or more after admission without prior incubation. Recent hospital discharge alone does not qualify — IDSA/ATS HAP/VAP guideline.
+> Current practice (not the book): Exam: hospital-acquired pneumonia starts more than 48 hours after admission or within 10 to 14 days after discharge. Now: only 48 hours or more after admission; recent discharge does not count. <span class="study-source-link">— IDSA/ATS, 2016</span>
 
 Hazzard defines health care–associated pneumonia (HCAP) by meeting at least one of six criteria. Up to 50% of emergency pneumonia patients meet HCAP criteria, yet only 10% to 30% carry resistant organisms. The six criteria are:
 
@@ -106,7 +106,7 @@ Hazzard defines health care–associated pneumonia (HCAP) by meeting at least on
 - Home wound care
 - Family member carrying a multidrug-resistant (MDR) pathogen
 
-> Current practice (not the book): The health care–associated pneumonia category is retired — ATS/IDSA CAP guideline. Cover MRSA or Pseudomonas empirically only with locally validated risks: prior respiratory isolation of that organism, or, in severe illness, hospitalization with parenteral antibiotics within 90 days.
+> Current practice (not the book): Exam: HCAP as listed above; cover resistant bacteria with two or more risk factors. Now: HCAP is abandoned; cover only after earlier respiratory MRSA or Pseudomonas, or in severe pneumonia after hospital parenteral antibiotics within 90 days. <span class="study-source-link">— ATS/IDSA, 2019</span>
 
 ### Individual multidrug-resistance and pathogen-specific risks
 
@@ -154,9 +154,7 @@ Older adults with pneumonia often lack fever, tachycardia, or leukocytosis. Norm
 
 Physical examination alone is insensitive. Obtain chest radiography in every suspected case. Initial radiographs miss signs in up to 30% of patients, especially with dehydration or neutropenia. Repeat imaging in 24 to 48 hours if suspicion remains.
 
-Reserve computed tomography (CT) for unclear radiographs or nonresponse. Use bedside ultrasound to evaluate effusions and guide thoracentesis.
-
-> Current practice (not the book): Lung ultrasound is conditionally suggested as an acceptable alternative to chest radiography where clinician expertise exists — ATS CAP guideline update.
+Reserve computed tomography (CT) for unclear radiographs or nonresponse. Use bedside ultrasound to support suspected pneumonia, evaluate effusions, and guide thoracentesis; in skilled hands it is an acceptable alternative to the chest radiograph<span class="study-source-link"> (ATS, 2025)</span>.
 
 ### Biomarkers and microbiologic workup
 
@@ -166,14 +164,12 @@ A **serum lactate of 2 mmol/L or higher** predicts 30-day mortality. Mid-regiona
 
 Hazzard favors blood cultures for all older pneumonia patients because atypical presentations are common. Adequate sputum is obtained in about one-third of patients. A clean, high-quality Gram stain helps exclude *Staphylococcus aureus*, *Klebsiella pneumoniae*, and *Pseudomonas aeruginosa*.
 
-> Current practice (not the book): Obtain blood cultures before antibiotics in hospitalized adults with severe CAP, empiric coverage for or prior infection with MRSA or Pseudomonas, or recent hospitalization with parenteral antibiotics — ATS/IDSA CAP guideline.
+> Current practice (not the book): Exam: blood cultures in all older adults with pneumonia (the author's opinion); now: only in hospital, for severe pneumonia, suspected or previous MRSA or Pseudomonas, or hospital parenteral antibiotics in the last 90 days. <span class="study-source-link">— ATS/IDSA, 2019</span>
 
 Urinary antigens and viral panels complement cultures. Pneumococcal urinary antigen resists prior antibiotics or vaccination, with >60% sensitivity and >90% specificity. However, it remains positive for up to 3 months. Additional rapid diagnostic pearls include:
 
 - *Legionella* urinary antigen detects only *Legionella pneumophila* serogroup I (>90% sensitivity)
-- Viral panels guide epidemiology and antivirals, though limited breadth reduces sensitivity
-
-> Current practice (not the book): With a positive virus test, guidelines conditionally suggest withholding antibacterials in healthy immunocompetent outpatients — ATS CAP guideline update. Prescribe them for inpatients or comorbid outpatients with community-acquired pneumonia.
+- Viral panels guide epidemiology and antivirals, though limited breadth reduces sensitivity; a positive virus test is not enough to stop antibacterials, except in outpatients without comorbidities<span class="study-source-link"> (ATS, 2025)</span>
 
 ### Severity stratification and site of care
 
@@ -207,15 +203,13 @@ CURB-65 scores confusion, urea, respiratory rate, blood pressure, and age 65 or 
 
 ### Site-of-care decisions and scoring traps
 
-Admit patients with **CURB-65 score 2 or higher** or PSI class III or higher. Combine scores with comprehensive geriatric assessment or frailty screening tools. A short-stay unit (SSU) is safe for CURB-65 of 2 or PSI class III.
+Admit patients with **CURB-65 score 2 or higher** or PSI class III or higher. Prefer the PSI over CURB-65<span class="study-source-link"> (ATS/IDSA, 2019)</span>, and combine the score with clinical judgment and comprehensive geriatric assessment or frailty screening tools. A short-stay unit (SSU) is safe for CURB-65 of 2 or PSI class III.
 
 Useful frailty screens include Identification of Seniors at Risk (ISAR) and the Triage Risk Screening Tool (TRST). Treat nursing home residents on-site when feasible, transferring only for specific indications:
 
 - Severe pneumonia or immunosuppression
 - Oral intolerance or radiographic complications
 - Worsening baseline illness or isolation needs
-
-> Current practice (not the book): Pair clinical judgment with a validated prediction rule for admission decisions — ATS/IDSA CAP guideline. Prefer the Pneumonia Severity Index over CURB-65.
 
 Exam traps cluster around CURB-65 and SCAP scoring. **Diastolic blood pressure 60 mm Hg or lower** scores 1 point even when systolic pressure exceeds 90 mm Hg. Age alone (score 1) does not require admission. In SCAP, arterial pH below 7.30 (13 points) carries the highest single weight.
 
@@ -269,16 +263,16 @@ Non-frail patients without resistance risks receive standard adult regimens. Mil
 | Early HAP (<5 days, no risks) | Ceftriaxone, cefotaxime, ceftaroline, or fluoroquinolone | Group I empiric coverage |
 | Late HAP (≥5 days) or with risks | Ceftazidime, cefepime, imipenem, meropenem, or piperacillin-tazobactam plus ciprofloxacin, levofloxacin, amikacin, or tobramycin | Add linezolid or vancomycin for MRSA risk |
 | Directed: *Pseudomonas aeruginosa* | Piperacillin-tazobactam, imipenem, meropenem, or cefepime plus levofloxacin, ciprofloxacin, amikacin, or tobramycin | Combination advised in Hazzard |
-| Directed: ESBL *Enterobacteriaceae* | Ertapenem | Suspect after recent hospitalization or prior antibiotics |
+| Directed: ESBL *Enterobacteriaceae* | Ertapenem | Suspect after recent hospitalization or prior antibiotics; avoid piperacillin-tazobactam and cefepime even if reported susceptible<span class="study-source-link"> (IDSA, 2026)</span> |
 | Directed: MRSA or anaerobes | Linezolid or vancomycin (MRSA), or ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin | Consider local susceptibility patterns |
 
-> Current practice (not the book): For healthy outpatients, choose amoxicillin, doxycycline, or a macrolide where pneumococcal macrolide resistance is below 25%. For comorbid outpatients or nonsevere inpatients without resistant-pathogen risk, use a β-lactam plus a macrolide or a respiratory fluoroquinolone alone, reserving β-lactam plus doxycycline in hospital for contraindications to both macrolides and fluoroquinolones — ATS/IDSA CAP guideline.
+> Current practice (not the book): Exam: amoxicillin-clavulanate or a second-generation cephalosporin plus azithromycin or a fluoroquinolone for a fit outpatient. Now: amoxicillin or doxycycline alone if healthy; with comorbidities, the β-lactam plus a macrolide, or a respiratory fluoroquinolone alone. <span class="study-source-link">— ATS/IDSA, 2019</span>
 
-> Current practice (not the book): The ATS update suggests systemic corticosteroids in adults hospitalized with severe CAP, excluding influenza pneumonia, and recommends against them for nonsevere CAP. Avoid routine anaerobic coverage for aspiration unless lung abscess or empyema is suspected.
+> Current practice (not the book): Exam: frail older adults get cover for anaerobes too: ertapenem, amoxicillin-clavulanate, or ceftriaxone plus clindamycin. Now: no routine anaerobic cover, even after suspected aspiration, unless lung abscess or empyema is suspected. <span class="study-source-link">— ATS/IDSA, 2019</span>
 
 ### Timing, renal dosing, and resistant-pathogen updates
 
-Give the first antibiotic dose as soon as possible; a shorter interval is associated with lower mortality and shorter hospital stay across all severities. Intensive care patients require combination therapy rather than fluoroquinolone monotherapy. Combine a β-lactam with a macrolide or fluoroquinolone. During influenza outbreaks, add oseltamivir even beyond 48 hours and cover *Staphylococcus aureus* until testing excludes MRSA.
+Give the first antibiotic dose as soon as possible; a shorter interval is associated with lower mortality and shorter hospital stay across all severities. Intensive care patients require combination therapy, a β-lactam with a macrolide or fluoroquinolone, rather than fluoroquinolone monotherapy. Consider systemic corticosteroids in severe CAP not caused by influenza, but do not give them for nonsevere CAP<span class="study-source-link"> (ATS, 2025)</span>. During influenza outbreaks, add oseltamivir even beyond 48 hours and cover *Staphylococcus aureus* until testing excludes MRSA.
 
 Pair a macrolide or respiratory fluoroquinolone with the β-lactam when *Legionella* cannot be excluded. Atypical pneumonia reaches 50% in some studies, with 10% to 15% mixed infections. **Do not prescribe fluoroquinolones** when pulmonary tuberculosis is suspected because their tuberculostatic activity may delay diagnosis.
 
@@ -286,9 +280,9 @@ Adjust doses for body mass index (BMI), renal function, and drug interactions wi
 
 ![Table 105-11: Dosage of the main antibiotics used in pneumonia (p. 1689)](hazzard8e_ch105_table105-11_p1689.webp)
 
-> Current practice (not the book): For non-urinary ESBL infections, prefer a carbapenem and avoid piperacillin-tazobactam or cefepime. Use meropenem or imipenem if critically ill or hypoalbuminemic — IDSA AMR guidance. For susceptible Pseudomonas, prefer one non-carbapenem β-lactam.
+> Current practice (not the book): Exam: ertapenem for ESBL; for Pseudomonas, a β-lactam plus a fluoroquinolone or aminoglycoside. Now: for ESBL in critical illness or hypoalbuminemia, meropenem or imipenem. For Pseudomonas proven susceptible, a single β-lactam, preferably not a carbapenem. <span class="study-source-link">— IDSA, 2026; Harrison 22e, p. 1309, 2025</span>
 
-> Current practice (not the book): For hospital-acquired pneumonia, IDSA/ATS recommends empiric coverage of Pseudomonas aeruginosa and other gram-negative bacilli. Add MRSA coverage for MRSA risk factors, unknown local prevalence or high mortality risk — IDSA/ATS HAP/VAP guideline.
+> Current practice (not the book): Exam: in hospital-acquired pneumonia, cover Pseudomonas from day 5 or with risk factors; earlier, ceftriaxone or a fluoroquinolone. Now: cover Pseudomonas in every case; add MRSA cover for risk factors, unknown local prevalence, or high mortality risk. <span class="study-source-link">— IDSA/ATS, 2016</span>
 
 ### Oral switch, duration, and treatment failure
 
@@ -298,7 +292,7 @@ Switch to oral therapy once stable to shorten hospitalization without worse outc
 - Fever past 72 hours or more than one instability sign
 - Inadequate initial therapy or complications
 
-> Current practice (not the book): Once stable, treat immunocompetent adults with CAP for under 5 days (minimum 3 days) in nonsevere disease — ATS CAP guideline update. Give at least 5 days for severe CAP — ATS CAP guideline update.
+> Current practice (not the book): Exam: 5 to 7 days of antibiotics. Now: once stable, less than 5 days (at least 3) for nonsevere community-acquired pneumonia; 5 days or more for severe. <span class="study-source-link">— ATS, 2025</span>
 
 Most patients stabilize in 3 to 4 days, or up to 7 days if frail. **Treatment failure** carries fivefold higher mortality. It means no stability by 3 to 4 days, or deterioration, respiratory failure, or shock within 72 hours. Re-evaluate failure for:
 
@@ -345,7 +339,7 @@ Vaccination against influenza and pneumococcus is recommended for all adults age
 
 Hazzard describes sequential pneumococcal vaccination. Give 13-valent pneumococcal conjugate vaccine (PCV13) first. Follow at least 8 weeks later with 23-valent pneumococcal polysaccharide vaccine (PPSV23).
 
-> Current practice (not the book): Israel gives one 20-valent pneumococcal conjugate (PCV20) dose from age 65. Give it at least 1 year after PCV13 or PPSV23, and from age 18 for chronic risks<span class="study-source-link"> — Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>.
+> Current practice (not the book): Exam: PCV13 first, then the polysaccharide vaccine at least 8 weeks later. Now: in Israel, a single dose of PCV20, at least 1 year after any earlier PCV13 or PPSV23. <span class="study-source-link">— Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025, pp. 7–8</span>
 
 ### Aspiration prevention, oral hygiene, and medication review
 
@@ -429,15 +423,11 @@ Obtain chest radiography and sputum for acid-fast bacilli (AFB) smear and cultur
 
 ### Latent tuberculosis screening and prophylaxis
 
-Skin testing loses sensitivity with age because of cutaneous anergy. **Bacillus Calmette-Guerin (BCG)** vaccination and nontuberculous mycobacteria also cause false-positive TST results. Neither TST nor IGRA separates latent from active TB.
-
-> Current practice (not the book): Israel’s Ministry of Health uses the Mantoux test first for latent tuberculosis screening. Interferon-gamma release assays are generally second-line. Always exclude active tuberculosis before preventive therapy<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> — Israel Ministry of Health, Epidemiology Division, Diagnostic tests for latent TB infection, 495640526, p. 4, §§6.1–6.3</a>.
-
-> Current practice (not the book): Israel refers household contacts under age 5 to a tuberculosis center to exclude active disease. Start preventive therapy alongside the Mantoux test regardless of its initial result<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> — Israel Ministry of Health, Epidemiology Division, Diagnostic tests for latent TB infection, 495640526, p. 4, §7.2.1.1</a>.
+Skin testing loses sensitivity with age because of cutaneous anergy. **Bacillus Calmette-Guerin (BCG)** vaccination and nontuberculous mycobacteria also cause false-positive TST results. Neither TST nor IGRA separates latent from active TB. Even so, the Mantoux skin test remains the test of choice, and Israel also uses it first, with IGRA generally second-line<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> (Israel Ministry of Health, latent TB tests, p. 4, §§6.1–6.3)</a>. Exclude active TB before any preventive treatment.
 
 Isoniazid hepatotoxicity affects up to 4% to 5% over age 65 versus under 1% below 65. Hazzard reserves geriatric prophylaxis mainly for a **TST increase of 15 mm or more** over a negative baseline. Close contacts and immunosuppressed patients may still receive treatment despite negative tests.
 
-Give preventive therapy for recent conversion within 2 years or radiographic changes of prior TB without active disease. Also treat HIV or drug immunosuppression and close contacts under age 5. Advise patients to stop therapy if new symptoms appear, particularly unexplained fatigue, anorexia, or nausea. Standard latent TB regimens are:
+Give preventive therapy for recent conversion within 2 years or radiographic changes of prior TB without active disease. Also treat HIV or drug immunosuppression, and close contacts under age 5 whatever the first skin test shows; Israel refers these children to a tuberculosis center to exclude active disease and start treatment<a class="study-source-link" href="https://www.gov.il/he/pages/epid-495640526"> (Israel Ministry of Health, latent TB tests, p. 4, §7.2.1.1)</a>. Advise patients to stop therapy if new symptoms appear, particularly unexplained fatigue, anorexia, or nausea. Standard latent TB regimens are:
 
 - 9 months of isoniazid
 - 4 months of rifampin (for isoniazid intolerance or resistance)
@@ -445,7 +435,7 @@ Give preventive therapy for recent conversion within 2 years or radiographic cha
 
 ### Active tuberculosis regimens
 
-Active TB uses four first-line drugs: isoniazid, rifampin, pyrazinamide, and ethambutol. Take doses fasting if tolerated, or with food rather than splitting doses. Give all four drugs for 2 months, dropping ethambutol once susceptibility is proven. Then give 4 months of isoniazid and rifampin for a **6-month total course**.
+Active TB uses four first-line drugs: isoniazid, rifampin, pyrazinamide, and ethambutol. Take doses fasting if tolerated, or with food rather than splitting doses. Give all four drugs for 2 months, dropping ethambutol once susceptibility is proven. Then give 4 months of isoniazid and rifampin for a **6-month total course**; a 4-month regimen of isoniazid, rifapentine, moxifloxacin, and pyrazinamide is an alternative for drug-susceptible pulmonary TB<span class="study-source-link"> (ATS/CDC/ERS/IDSA, 2025)</span>.
 
 Extend continuation to 7 months (9 months total) if pyrazinamide is omitted. Also extend to 9 months for cavitary disease with a positive month-2 culture (10% of cases). Add pyridoxine 10 to 50 mg/day for neuropathy risk:
 
@@ -453,8 +443,6 @@ Extend continuation to 7 months (9 months total) if pyrazinamide is omitted. Als
 - Diabetes or renal failure
 
 In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and site. Start ART within 2 weeks if CD4 is below 50 cells/µL without central nervous system (CNS) TB. Start at 8 to 12 weeks if CD4 is 50 cells/µL or higher, or if CNS TB exists. Substitute rifabutin for rifampin when using protease inhibitors.
-
-> Current practice (not the book): International guidelines conditionally recommend a 4-month regimen of isoniazid, rifapentine, moxifloxacin, and pyrazinamide — ATS/CDC/ERS/IDSA tuberculosis guideline. It applies to eligible patients aged 12 and older with drug-susceptible pulmonary tuberculosis — ATS/CDC/ERS/IDSA tuberculosis guideline.
 
 ![Table 105-12: Treatment of pulmonary tuberculosis (p. 1695)](hazzard8e_ch105_table105-12_p1695.webp)
 
@@ -470,7 +458,7 @@ In untreated HIV coinfection, time antiretroviral therapy (ART) by CD4 count and
 | No hepatotoxic drugs tolerated | Ethambutol, levofloxacin or moxifloxacin, and second-line drugs | At least 18 to 24 months |
 | Multidrug-resistant TB | 4 or 5 active drugs guided by susceptibility testing | 18 to 24 months in Hazzard |
 
-> Current practice (not the book): A 6-month all-oral regimen treats multidrug- or rifampin-resistant pulmonary TB from age 14 — ATS/CDC/ERS/IDSA tuberculosis guideline. Combine all-oral bedaquiline, pretomanid, linezolid, and moxifloxacin — ATS/CDC/ERS/IDSA tuberculosis guideline. Omit moxifloxacin if fluoroquinolone resistance exists; this replaces 18-to-24-month courses.
+> Current practice (not the book): Exam: multidrug-resistant TB gets four or five active drugs for 18 to 24 months. Now: 6 months of oral bedaquiline, pretomanid, linezolid, and moxifloxacin. Omit moxifloxacin if the strain resists fluoroquinolones. <span class="study-source-link">— ATS/CDC/ERS/IDSA, 2025; Harrison 22e, p. 1395, 2025</span>
 
 ### Monitoring hepatotoxicity
 

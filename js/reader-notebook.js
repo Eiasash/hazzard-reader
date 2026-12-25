@@ -217,7 +217,7 @@ window.HazzardCreateNotebook=reader=>{
       }catch{problems.push('Highlights in '+notebookTitle(notebookBaseChapter(ch))+' could not be read.');}
     }
   }
-  const signatureKeys=[BOOKMARK_KEY,HazzardAnswerHighlights.KEY,HazzardPlan.KEY,'hazzard-removals-v1'];
+  const signatureKeys=[BOOKMARK_KEY,HazzardAnswerHighlights.KEY,HazzardPlan.KEY,HazzardMCQ.SETTINGS_KEY,'hazzard-removals-v1'];
   const isDataKey=k=>k.startsWith('stage-a-highlights-v1:')||signatureKeys.includes(k);
   const signature=()=>Object.keys(localStorage).filter(isDataKey).sort().flatMap(k=>[k,localStorage.getItem(k)]);
   const problem=(data,text)=>{
@@ -230,6 +230,10 @@ window.HazzardCreateNotebook=reader=>{
     return 'Questions';
   }
   function description(q){
+    if(q?.heStem||q?.he){
+      const text=HazzardMCQ.displayQuestion(q)?.q;
+      if(text)return compact(text.replace(/\*\*/g,'')).slice(0,110);
+    }
     return q?.kind==='past'&&q.t?HazzardEvidence.sittingLabel(q.t)+(q.examNumber?' · Q'+q.examNumber:''):'Practice question';
   }
   async function collect(stamp){
@@ -270,6 +274,11 @@ window.HazzardCreateNotebook=reader=>{
         if(!context)throw Error('Missing question index');
         byId=new Map(context.catalog.map(q=>[q.id,q]));
         articles=new Set(context.collections.suppliedArticles.ids);
+        const translated=ids.filter(id=>byId.get(id)?.heStem&&!HazzardMCQ.displayQuestion(byId.get(id)).inHebrew);
+        if(translated.length){
+          const sources=await loadNotebookChunks(translated);
+          for(const [id,entry] of sources)if(entry.q)byId.set(id,{...byId.get(id),q:entry.q});
+        }
         const special=ids.filter(id=>articles.has(id));
         if(special.length){
           const refs=await readingJSON('data/law-cards.json');
@@ -707,7 +716,10 @@ window.HazzardCreateNotebook=reader=>{
       const test=t=>String(t).toLowerCase().includes(needle)||compiled.test(String(t));
       if(views.some(v=>v.records.some(r=>r.qid))&&!data.stems){
         data.stems=loadNotebookChunks(data.questionIds).then(found=>{
-          for(const chapter of data.list)for(const r of chapter.rows)if(r.qid)r.stem=found.get(r.qid)?.q;
+          for(const chapter of data.list)for(const r of chapter.rows)if(r.qid){
+            const q=found.get(r.qid);
+            r.stem=q?.he?[q.q,...q.o,q.he.q,...q.he.o].join(' '):q?.q;
+          }
         }).catch(()=>{data.stems=null;problem(data,'Some question text is unavailable for search.');});
       }
       if(data.stems)await data.stems;

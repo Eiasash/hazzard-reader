@@ -72,6 +72,19 @@ Selection of treatment for patients with MDS depends not only on disease risk st
 
 ![Table 95-1](hazzard8e_ch95_table-95-1_p1485.webp)
 
+**Table 95-1 - Revised International Prognostic Scoring System (IPSS) for myelodysplastic syndromes**
+
+| PROGNOSTIC VARIABLE | SCORE 0 | SCORE 0.5 | SCORE 1.0 | SCORE 1.5 | SCORE 2.0 | SCORE 3.0 | SCORE 4.0 |
+|---|---|---|---|---|---|---|---|
+| Cytogenetics<sup>a</sup> | Very good | | Good | | Intermediate | Poor | Very poor |
+| Bone marrow blasts (%) | < 2 | | > 2 to < 5 | | 5–10 | > 10 | |
+| Hemoglobin (g/dL) | > 10 | | 8 to < 10 | < 8 | | | |
+| Platelets (cells/μL) | ≥ 100 | 50–100 | < 50 | | | | |
+| Absolute neutrophil count (cells/μL) | ≥ 0.8 | < 0.8 | | | | | |
+
+<sup>a</sup>Very good: –Y, del (11q); Good: Normal, del(5q), del(12p), double including del (5q); Intermediate: del (7q), +8, +19, i(17q), and other single or double independent clones; Poor: –7, inv(3)/del(3q), double including -7/del(7q), complex: 3 abnormalities; Very poor: complex: > 3 abnormalities.
+*Data from Greenberg PL, Tuechler H, Schanz J, et al. Revised international prognostic scoring system for myelodysplastic syndromes. Blood. 2012;120(12):2454–2465.*
+
 > **[sic]** In IPSS-R the neutrophil cutoff is 0.8 × 10⁹/L (800 cells/µL) and the platelet cutoffs are 100 and 50 × 10⁹/L (100,000 and 50,000 cells/µL). Table 95-1 labels both rows cells/µL but displays the scaled numerical cutoffs (≥ 100, 50–100, < 50 and ≥ 0.8, < 0.8; the middle platelet band is 50 to < 100 × 10⁹/L without overlapping ≥ 100, blasts ≤ 2%, and hemoglobin ≥ 10 g/dL). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
 
 > *[sic — Table 95-1 prints the lowest marrow-blast band as “< 2” and the hemoglobin band scoring 0 as “> 10”, so a value of exactly 2% or 10 g/dL falls in no band; the IPSS-R bands are ≤ 2% blasts and ≥ 10 g/dL hemoglobin (Harrison 22e, Table 107-7, p. 817).]*
@@ -92,6 +105,18 @@ Treatment strategies emphasize targeting higher-risk MDS and subgroups defined b
 
 ![Table 95-2](hazzard8e_ch95_table-95-2_p1485.webp)
 
+**Table 95-2 - Overall survival and risk of AML evolution by revised IPSS score**
+
+| RISK GROUP | IPSS-R SCORE | MEDIAN OVERALL SURVIVAL (YEARS) | MEDIAN TIME TO 25% AML EVOLUTION (YEARS) |
+|---|---|---|---|
+| Very low | < 1.5 | 8.8 | > 14.5 |
+| Low | < 1.5–3.0 | 5.3 | 10.8 |
+| Intermediate | > 3–4.5 | 3.0 | 3.2 |
+| High | > 4.5–6 | 1.6 | 1.4 |
+| Very high | > 6 | 0.8 | 0.7 |
+
+*Data from Greenberg PL, Tuechler H, Schanz J, et al. Revised international prognostic scoring system for myelodysplastic syndromes, Blood. 2012;120(12):2454–2465.*
+
 > **[sic]** Table 95-2 prints "< 1.5–3.0" for the Low risk group; in the original IPSS-R scoring system the Low risk score range is > 1.5–3.0 (Very low is ≤ 1.5). [Greenberg et al., 2012](https://pubmed.ncbi.nlm.nih.gov/22740453/).
 
 <p data-content-block="how-to-read"><strong>How to read the IPSS-R risk groups with survival and progression to leukemia</strong></p>
@@ -108,11 +133,36 @@ Patients in the higher-risk IPSS categories are more likely to experience morbid
 
 ![Table 95-3](hazzard8e_ch95_table-95-3_p1485.webp)
 
+**Table 95-3 - Frailty measures for myelodysplastic syndromes**
+
+| FRAILTY MEASURE | MEASURE DESCRIPTION | OUTCOME |
+|---|---|---|
+| Clinical frailty scale | 9-item descriptive scale based on physician judgment | Overall survival |
+| MDS-specific frailty index | 42-item deficit accumulation index (DAFI) | Overall survival |
+| MDS-specific frailty index | 15-item DAFI-weighted toward available labs and fatigue, assistance with food preparation, and 4-m walk time | Overall survival |
+
 *[sic — the book’s own [Figure 8-2, p124](?chapter=8#book-figure-8-2), gives nine grades; the clinician selects one.]*
 
 <a id="p1486"></a>**[p. 1486]**
 
 ![Table 95-4](hazzard8e_ch95_table-95-4_p1486.webp)
+
+**Table 95-4 - Treatment options for older adults with MDS based on disease and patient characteristics**
+
+| DISEASE CHARACTERISTICS (REVISED IPSS) | GOAL OF THERAPY | PATIENT CHARACTERISTICS | TREATMENT CONSIDERATIONS |
+|---|---|---|---|
+| Very low, low risk and asymptomatic | Improve QOL | Any | Observation |
+| **Very low/low/intermediate risk and symptomatic** | | | |
+| 5q deletion | Improve QOL | Any | Lenalidomide |
+| Absence of 5q- with erythropoietin level < 500 | Improve QOL | Any | Erythropoietin+/– GCSF<br>Consider luspatercept if erythropoietin fails<br>Consider lenalidomide |
+| Absence of 5q- with erythropoietin level < 500 | Improve QOL | Good performance status/minimal comorbidity | Consider hypomethylating agents |
+| Intermediate/high/very high risk | Delay progression, extend life | Any age, good performance status, absence of major comorbidity | Hypomethylating agents (ie, azacitidine) |
+| Intermediate/high/very high risk | Cure | Age 60–75, excellent performance status, absence of major comorbidity | Consider referral for RIC HSCT versus hypomethylating agents. Comprehensive geriatric assessment may help inform “fitness” |
+| Intermediate/high/very high risk | Delay progression, extend life | Poor performance status and/or major comorbidity | Consider hypomethylating agents versus supportive care |
+
+GCSF, granulocyte colony-stimulating factor; HSCT, hematopoietic stem cell transplantation; RIC, reduced-intensity conditioning; QOL, quality of life.
+
+*Adapted with permission from Klepin HD, Rao AV, Pardee TS. Acute myeloid leukemia and myelodysplastic syndromes in older adults, J Clin Oncol. 2014;32(24):2541–2552.*
 
 Patients with the 5q– syndrome, defined by a deletion of the long arm of chromosome 5 as the sole abnormality, tend to present with refractory, severe anemia, and a relatively normal platelet count. It is considered a more favorable MDS subset because a large percentage of patients do not progress to acute leukemia. Lenalidomide, an oral immunomodulatory drug, significantly decreases transfusion requirements and demonstrates reversal of cytogenetic abnormalities in patients with 5q– syndrome, which may translate into improved quality of life. The primary toxicity is myelosuppression which can result in dose reductions and dose delays. Careful attention to dosing is required with adjustments needed for mild impairment in renal function which is common among older adults. This drug is a standard of care treatment for transfusion-dependent patients with 5q– syndrome and reinforces the clinical and therapeutic importance of cytogenetic evaluation in MDS. Studies suggest it also has efficacy in patients with low-risk MDS without 5q deletion and may be considered for these patients as well if they are transfusion dependent.
 
@@ -176,6 +226,18 @@ The disease characteristically proceeds through three phases: chronic (present i
 
 ![Table 95-5](hazzard8e_ch95_table-95-5_p1489.webp)
 
+**Table 95-5 - Chronic myelogenous leukemia classification**
+
+| CHRONIC PHASE | ACCELERATED PHASE | BLAST PHASE |
+|---|---|---|
+| < 10% blasts | Any of the following: | Any of the following: |
+| | 10%–19% blasts | ≥ 20% blasts |
+| | Thrombocytopenia < 100,000/mcL | Extramedullary blasts or large foci/clusters of blasts in the bone marrow |
+| | Thrombocytosis > 1,000,000 unresponsive to therapy | |
+| | Peripheral basophilia > 20% | |
+| | Appearance of additional cytogenetic abnormality | |
+| | Increasing spleen size or progressive leukocytosis on therapy | |
+
 > **[sic]** Table 95-5 prints "Peripheral basophilia > 20%" and omits "unrelated to therapy" for thrombocytopenia < 100,000/µL; standard accelerated-phase criteria use ≥ 20% basophils and persistent thrombocytopenia < 100 × 10⁹/L unrelated to therapy (Harrison 22e, p. 838). Note also that the 2022 WHO 5th edition proposed removing accelerated phase in favor of high-risk chronic phase and blast phase.
 
 <p data-content-block="how-to-read"><strong>How to read the phases of chronic myelogenous leukemia</strong></p>
@@ -208,6 +270,16 @@ The diagnosis of CLL requires presence of monoclonal B lymphocytes greater than 
 
 ![Table 95-6](hazzard8e_ch95_table-95-6_p1491.webp)
 
+**Table 95-6 - Immunophenotype of mature B-cell neoplasms**
+
+| DIAGNOSIS | SIG | CD5 | CD10 | CD23 | CD43 | CD103 |
+|---|---|---|---|---|---|---|
+| B-CLL | +/− | + | − | + | + | − |
+| Mantle cell lymphoma | + | + | − | − | + | − |
+| B-cell prolymphocytic leukemia | ++ | +/− | − | − | − | − |
+| Splenic marginal zone lymphoma | + | − | − | − | − | − |
+| Hairy-cell leukemia | + | − | − | − | − | ++ |
+
 The differential diagnosis for B-CLL includes other mature B-lymphoproliferative disorders such as mantle cell lymphoma, prolymphocytic leukemia, hairy cell leukemia, and splenic lymphoma with villous lymphocytes. The clinical course and treatments differ widely for these disorders, particularly mantle cell lymphoma. Evaluation of clinical presentation, morphology, and immunophenotype is necessary to arrive at the correct diagnosis (Table 95-6). Inclusion of flow cytometric evaluation for cyclin D1 or FISH analysis for t(11:14) is essential to rule out mantle cell lymphoma.
 
 The original Rai classification (Table 95-7) implied an orderly progression from lymphocytosis alone to the successive development of adenopathy, organomegaly, and, eventually, anemia and thrombocytopenia. The prognostic importance of these variables has been confirmed although survival patterns differ primarily by the low-, intermediate-, and high-risk categories. Specific cytogenetic abnormalities correlate with prognosis. A 13q deletion is associated with a better prognosis, compared to deletions of 11q and 17p, which confer a worse prognosis.
@@ -215,6 +287,18 @@ The original Rai classification (Table 95-7) implied an orderly progression from
 Therapy for B-cell CLL is not considered curative and therefore has been reserved for patients who are symptomatic or who progress to develop cytopenias. Leukocytosis alone (stage 0) does not require therapy, because the prognosis of these patients is excellent in the absence of the other poor prognostic factors. The rate of increase of leukocytosis is a better indicator of disease activity than the absolute count. Leukostasis, associated with high circulating blast counts in acute leukemias, does not generally occur in this condition because most of the lymphocytes are mature, small cells.
 
 ![Table 95-7](hazzard8e_ch95_table-95-7_p1491.webp)
+
+**Table 95-7 - CLL Rai clinical classification**
+
+| STAGE | RISK<sup>a</sup> | CLINICAL FINDINGS |
+|---|---|---|
+| 0 | Low | Lymphocytosis only |
+| 1 | Intermediate | ↑ Lymphs plus ↑ nodes |
+| 2 | Intermediate | ↑ Lymphs plus ↑ spleen and/or liver<br>± ↑ Nodes |
+| 3 | High | ↑ Lymphs plus ↓ Hgb (< 11 g/dL)<br>± ↑ Nodes, ↑ liver, ↑ spleen |
+| 4 | High | ↑ Lymphs plus ↓ platelets (<100, 000/mcL)<br>± ↑ Nodes, ↑ liver, ↑ spleen, ↓ Hgb |
+
+<sup>a</sup>Data from Rai classification.
 
 <p data-content-block="how-to-read"><strong>How to read the Rai staging of chronic lymphocytic leukemia</strong></p>
 
@@ -266,6 +350,15 @@ World health organization classification system Although lymphoma classification
 
 ![Table 95-8](hazzard8e_ch95_table-95-8_p1493.webp)
 
+**Table 95-8 - 2016 World Health Organization (WHO) classification of mature lymphoid neoplasms<sup>a</sup>**
+
+| | |
+|---|---|
+| **Mature B-cell neoplasms**<br>Chronic lymphocytic leukemia/small lymphocytic lymphoma<br>Monoclonal B-cell lymphocytosis<br>B-cell prolymphocytic leukemia<br>Splenic marginal zone lymphoma<br>Hairy-cell leukemia<br>*Splenic lymphoma/leukemia, unclassifiable*<br>*Splenic diffuse red pulp small B-cell lymphoma*<br>*Hairy-cell leukemia-variant*<br>Lymphoplasmacytic lymphoma<br>Waldenström macroglobulinemia<br>Monoclonal gammopathy of undetermined significance (MGUS), IgM<br>Heavy chain diseases<br>α Heavy chain disease<br>γ Heavy chain disease<br>μ Heavy chain disease<br>Plasma cell myeloma<br>Solitary plasmacytoma of bone<br>Extraosseous plasmacytoma<br>Monoclonal immunoglobulin deposition diseases<br>Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue (MALT lymphoma)<br>Nodal marginal zone B-cell lymphoma (MZL)<br>*Pediatric-type nodal MZL*<br>Follicular lymphoma<br>In situ follicular neoplasia<br>Duodenal-type follicular lymphoma<br>Pediatric type follicular lymphoma<br>*Large B-cell lymphoma with IRF4 rearrangement*<br>Primary cutaneous follicle center lymphoma | Mantle cell lymphoma<br>In situ mantle cell neoplasia<br>Diffuse large B-cell lymphoma (DLBCL), not otherwise specified<br>Germinal center B-cell type<br>Activated B-cell type<br>T-cell/histiocyte-rich large B-cell lymphoma<br>Primary DLBCL of the central nervous system (CNS)<br>*Primary cutaneous DLBCL, leg type*<br>Epstein-Barr virus (EBV)<sup>+</sup> DLBCL, NOS of older adults<br>*EBV+ mucocutaneous ulcer*<br>DLBCL associated with chronic inflammation<br>Lymphomatoid granulomatosis<br>Primary mediastinal (thymic) large B-cell lymphoma<br>Intravascular large B-cell lymphoma<br>ALK+ large B-cell lymphoma<br>Plasmablastic lymphoma<br>Primary effusion lymphoma<br>HHV8+ DLBCL, NOS<br>Burkitt lymphoma<br>*Burkitt-like lymphoma with 11q aberration*<br>High-grade B-cell lymphoma, with MYC and BCL2 and/or BCL6 rearrangements<br>High-grade B-cell lymphoma, NOS<br>B-cell lymphoma, unclassifiable, with features intermediate between DLBCL and classic Hodgkin lymphoma<br>**Hodgkin lymphoma**<br>Nodular lymphocyte-predominant Hodgkin lymphoma<br>Classic Hodgkin lymphoma<br>Nodular sclerosis classic Hodgkin lymphoma<br>Lymphocyte-rich classic Hodgkin lymphoma<br>Mixed cellularity classic Hodgkin lymphoma<br>Lymphocyte-depleted classic Hodgkin lymphoma |
+
+<sup>a</sup>Only B-cell and Hodgkin lymphoma included here. See Swerdlow et al, Blood. 2016 for full classification.
+*Italics indicate* provisional entities for which there was thought to be insufficient evidence to classify as distinct entities.
+
 and HTLV1), as well as increased the use of genetic features in diagnosis, such as cytogenetics and FISH in defining specific NHL entities.
 
 Etiology Despite an increasing understanding of biology, the cause of most lymphomas remains unknown. Mutational events inherent in the normal cell division process of lymphocytes are expected to result in a continuous random event rate. Increased incidences are associated with a personal family history of lymphoma, past radiation or chemotherapy treatment, immunosuppressive agents, smoking, and obesity. Environmental exposures to agricultural pesticides, hair dyes (prior to the 1980s), agent orange, and other dioxins accounted for an increased incidence of lymphoma in the central United States. Dysregulation of the immune system may precede a lymphoma diagnosis, with increased risk associated with autoimmune diseases (eg, rheumatoid arthritis, lupus, Sjögren syndrome, Hashimoto thyroiditis), solid organ transplantation, chronic immunosuppression, and celiac sprue. A number of infections have also been implicated in the pathogenesis of lymphomas, either as a consequence of immune dysregulation or chronic antigenic drive. Examples include human immunodeficiency virus (HIV), human T lymphoma atrophic virus *[sic — human T-lymphotropic virus]*
@@ -282,6 +375,18 @@ Evaluation and staging Evaluation of a patient with suspected lymphoma includes 
 
 ![Table 95-9](hazzard8e_ch95_table-95-9_p1494.webp)
 
+**Table 95-9 - Lymphomas with known translocations**
+
+| LYMPHOMA HISTOLOGY | COMMON TRANSLOCATION | GENE PARTNERS |
+|---|---|---|
+| Mucosa-associated lymphoid tissue lymphoma | t(11;18)(q21;q21) | *AP12/MALT, BCL-10* |
+| Mantle cell lymphoma | t(11;14)(q13;q32) | *BCL-1, IgH* |
+| Follicular lymphoma | t(14;18)(q32;q21) | *BCL-2, IgH* |
+| Diffuse large-cell lymphoma | t(3;-)(q27;-)<br>t(17;-)(p13-)<br>t(14;18))(q32;q21)<br>t(8;14)(q24;q32) | *BCL-6*<br>*P53*<br>*BCL-2*<br>*C-MYC* |
+| Burkitt lymphoma | t(8;14)(q24;32)<br>t(8;22) | *C-MYC, IGH* |
+| Anaplastic large-cell lymphoma | t(2;5)(p23;q35) | *ALK* |
+| Lymphoplasmacytoid lymphoma | t(9;14)(p13;q32) | *PAX5, IgH* |
+
 > **[sic]** In the MALT lymphoma row, Table 95-9 prints "AP12/MALT, BCL-10" for t(11;18)(q21;q21); the fusion is API2/MALT1 (with the letter I, not numeral 1), whereas BCL10/IgH results from a separate t(1;14) translocation (Harrison 22e, Table 113-4, p. 860). Also note typographical slips "t(8;14)(q24;32)" (missing q before 32) and "t(14;18))(q32;q21)" (extra parenthesis).
 
 A biopsy is required for diagnosis and classification of NHL and HL. Generally, an excisional or incisional core lymph node biopsy is preferred given the requirements for increasingly complex pathologic diagnostic evaluations. Fine-needle aspiration is often helpful as an initial discriminator between reactive adenopathy, carcinoma, and lymphoma but is not adequate for identifying lymphoma subtype. Studies needed include morphologic assessment, immunohistochemical (IHC) staining, flow cytometry, FISH testing, cytogenetics, polymerase chain reaction (PCR) studies for clonality (immunoglobulin gene rearrangement studies for B-cell clonality, T-cell receptor gene rearrangements for T-cell lymphomas), and increasingly gene expression profiling (GEP). Functional imaging (eg, positron emission tomography [PET] scan) may direct the site of biopsy when discordant fluorodeoxyglucose (FDG) avidity is present, with the most metabolically active lesions generally representing the most aggressive biology.
@@ -297,6 +402,18 @@ Updated Lugano Classification 2015 The Lugano classification was published in 20
 recommendations for evaluation, staging, and response assessment for patients with HL and NHL (Table 95-10). The most salient changes included formal integration of PET scanning into initial staging for FDG-avid lymphomas, modification of the Ann Arbor terminology eliminating A/B qualifiers except for HL, and departure from routine bone marrow biopsy in DLBCL and HL based on functional imaging. FDG-PET utilizing the Deauville 5-point scale was integrated into response assessment. The Lugano revision of the staging criteria has suggested that bone marrow biopsy may not be necessary in most DLBCL or any HL if functional imaging fails to identify osseous lesions. One must acknowledge, however, that bone marrow involvement with indolent lymphoma is generally not evident on FDG-PET. A bone marrow biopsy should be performed if this knowledge alters clinical management (eg, identification of transformed biology).
 
 ![Table 95-10](hazzard8e_ch95_table-95-10_p1495.webp)
+
+**Table 95-10 - Revised staging system for primary nodal lymphomas**
+
+| | STAGE | SITES | EXTRANODAL (E) STATUS |
+|---|---|---|---|
+| Limited stage | I | One node or a group of adjacent nodes | Single extranodal lesions without nodal involvement |
+| | II<sup>a</sup> | Two or more nodal groups on the same side of the diaphragm | Stage I or II by nodal extent with limited contiguous extranodal involvement |
+| Advanced stage | III | Nodes on both sides of the diaphragm; nodes above the diaphragm with spleen involvement | Not applicable |
+| | IV | Additional noncontiguous extralymphatic involvement | Not applicable |
+
+Extent of disease determined by PET/CT for FDG-avid lymphomas and CT for nonavid lymphomas. Tonsils, Waldeyer ring, and spleen are considered nodal sites. Bulky disease is defined as 10 cm or greater on CT or greater than 1/3 transthoracic diameter at any level of thoracic vertebrae.
+<sup>a</sup>Stage II bulky disease is considered limited or advanced based on histology and prognostic factors.
 
 <p data-content-block="how-to-read"><strong>How to read the revised staging of primary nodal lymphomas</strong></p>
 
@@ -323,6 +440,23 @@ Recently, a predictive model for DLBCL risk of CNS relapse was reported. This va
 <a id="p1496"></a>**[p. 1496]**
 
 ![Table 95-11](hazzard8e_ch95_table-95-11_p1496.webp)
+
+**Table 95-11 - Various prognostic scores for lymphomas**
+
+| PROGNOSTIC FACTOR | | | | | |
+|---|---|---|---|---|---|
+| **IPI** | **FLIPI** | **FLIPI2** | **MIPI** | **PIT** | **IPS** |
+| Age > 60 | Age > 60 | Age > 60 | Age | Age > 60 or (≤ 60) | Age > 45 |
+| Stage III/IV | Stage III/IV | BM involvement | Ki67 | BM involvement | Stage IV |
+| PS > 1 | Hgb < 12 g/L | Hgb < 12 g/L | PS | PS | Hgb < 10.5 g/L |
+| LDH > ULN | LDH > ULN | B2M > ULN | LDH compared ULN | LDH > ULN | Albumin < 4 g/dL |
+| ENS > 2 | > 4 nodal sites | LN diameter > 6 cm | WBC | | WBC > 15<br>ALC < 600 or < 8% of total WBC count<br>Male gender |
+| Low (0–1) 2 y OS 84%, 5 y OS 73% | Low (0–1) 5 y OS 91%, 10 y OS 71% | Low (0) 3 y PFS 91%, 5 y PFS 80% | Low 5 y OS 81% | Low (0) 5 y OS 62.3%, 10 y OS 54.9% | 0 factors 5 y FFP 84%, 5 y OS 89% |
+| Low-Int (2) 2 y OS 66%, 5 y OS 51% | Int (1–2) 5 y OS 78%, 10 y OS 51% | Int (1–2) 3 y PFS 69%, 5 y PFS 51% | Int 5 y OS 63% | Low–Int (1) 5 y OS 52.9%, 10 y OS 38.8% | 1 factor 5 y FFP 77%, 5 y OS 90% |
+| High-Int (3) 2 y OS 54%, 5 y OS 43% | High (≥ 3) 5 y OS 53%, 10 y OS 36% | High (3–5) 3 y PFS 51%, 5 y PFS 19% | High 5 y OS 35% | High-Int (2) 5 y OS 32.9%, 10 y OS 18% | 2 factors 5 y FFP 67%, 5 y OS 81% |
+| High (4–5) 2 y OS 34%, 5 y OS 26% | | | | High (≥ 3) 5 y OS 18.3%, 10 y OS 12.6% | 3 factors 5 y FFP 60%, 5 y OS 78%<br>4 factors 5 y FFP 51%, 5 y OS 61%<br>≥ 5 factors 5 y FFP 42%, 5 y OS 56% |
+
+B2M, β<sub>2</sub>-microglobulin; BM, bone marrow; FFP, failure-free progression; FLIPI, follicular lymphoma international prognostic index; IPI, international prognostic index; IPS, international prognostic score; LDH, lactate dehydrogenase; MIPI, mantle cell international prognostic index; OS, overall survival; PIT, prognostic index for T-cell lymphoma; PFS, progression-free survival; ULN, upper limit of normal; WBC, white blood cell.
 
 > **[sic]** Table 95-11 prints hemoglobin thresholds in g/L (< 12 g/L for FLIPI/FLIPI2 and < 10.5 g/L for IPS); the standard clinical units are g/dL (< 12 g/dL and < 10.5 g/dL). Table 95-11 also prints IPI extranodal sites as "ENS > 2" (classic IPI is > 1 extranodal site, i.e., ≥ 2 sites; Harrison 22e, Table 113-7, p. 861) and IPS white blood cell count as "WBC > 15" without units (standard IPS is ≥ 15,000/µL; Harrison 22e, p. 869).
 
@@ -386,6 +520,22 @@ It is important to recognize the potential toxicity for CAR-T infusions. The com
 
 ![Table 95-12](hazzard8e_ch95_table-95-12_p1498.webp)
 
+**Table 95-12 - Reduced dose or nonanthracycline therapy**
+
+| REGIMEN | N | PLANNED RDI | AGE MEDIAN (RANGE) | ORR (CR/PR) | EFS | OS | TRM |
+|---|---|---|---|---|---|---|---|
+| **Reduced dose regimens** | | | | | | | |
+| RCHOP21 (phase III) | N = 202 | 100% | 69 y (60–80) | 83% (75%/7%) | 57% @ 2 y | 70% @ 2 y | 6% |
+| RCHOP21 (retrospective) | N = 61 | 70% | 76 y | 87% (79%/8%) | 57% @ 2 y | 68% @ 3 y | NR |
+| R-mini-CHOP (phase II) | N = 149 | ~50% | 83 y (80–95) | 74% (63%/11%) | 47% @ 2 y (PFS) | 59% @ 2 y | 8% |
+| DRCOP (phase II) | N = 80 | NA | 69 y (61–92) | 86% (75%/11%) | 60% @ 3 y | 74% @ 3 y | 5% |
+| **Nonanthracycline regimens** | | | | | | | |
+| R-miniCEOP (phase III) | N = 114 | 100% | 73 y (64–84) | 81% (68%/13%) | 54% @ 2 y | ~74%@ 2 y | 6% |
+| R-GCVP (EF ≤ 55%) (phase II) | N = 61 | NA | 76 y (52–90) | 61% (39%/23%) | 50% @ 2 y (PFS) | 56% @ 2 y | NR |
+| R-Bendamustine (phase II) | N = 14 | NA | 85 y (80–95) | 69% (54%/15%) | 40% @ 2 y (PFS) | 40% @ 2 y | 0% |
+
+CR, complete response; EF, ejection fraction; EFS, event-free survival; NR, not reported; ORR, overall response rate; OS, overall survival; PFS, progression-free survival; PR, partial response; RDI, reduced dose intensity; TRM, treatment-related mortality.
+
 <a id="p1499"></a>**[p. 1499]**
 
 refractory DLBCL found that outcomes of response and survival were similar to slightly better for older versus younger patients (patients 65 years or older made up one-quarter of the trial cohort). However, the incidence of grade more than or equal to 3 neurologic toxicity was higher (44% vs 28%) in the older age cohort. Future studies are needed to identify which older patients are optimal candidates for CAR-T therapy through understanding of patient preferences, risk of toxicity, and functional status.
@@ -405,6 +555,23 @@ Therapy—Advanced-stage disease
 Chemoimmunotherapy Therapy for advanced-stage FL is generally indicated when there are criteria indicating increased tumor burden and symptomatic disease. Current therapies are not curative, so the goal of treatment is resolution of disease symptoms and maintenance of remission, balanced with toxicity. FL are very responsive to immunotherapy alone and in combination with chemotherapy, as well as radiation, with a rapid expansion of available agents in the current era. In almost all instances, the addition of rituximab to a chemotherapy backbone has consistently resulted in improved response rates and increased PFS, as well as of evidence of increased OS. Alkylator-based regimens (eg, RCHOP and R-CVP), purine analogue regimens (eg, R-FCM), and rituximab-bendamustine have all been evaluated in the frontline treatment of symptomatic FL. Overall response rates are generally in the 80% to 95% range, with median response durations over 2 years. For older frail patients, low-dose targeted radiation or single-agent rituximab may provide effective palliation.
 
 ![Table 95-13](hazzard8e_ch95_table-95-13_p1499.webp)
+
+**Table 95-13 - Indications for therapy in follicular lymphoma**
+
+| HIGH TUMOR BURDEN INDICATIONS FOR THERAPY |
+|---|
+| At least one of the following: |
+| 3 distinct nodal sites, each ≥ 3 cm |
+| Single nodal site ≥ 7 cm |
+| Symptomatic splenomegaly |
+| Cytopenias (WBC < 1 and/or PLT < 100 × 10<sup>9</sup>/L) |
+| Leukemic disease (circulating cells > 5 × 10<sup>9</sup>/L) |
+| Pleural effusion, peritoneal ascites |
+| B symptoms (fever, drenching night sweats, weight loss) |
+| LDH elevated or B2M ≥ 3 g/dL |
+| PS ≥ 1 |
+
+B2M, beta 2 microglobulin; LDH, lactate dehydrogenase; PLT, platelet count; PS, performance status; WBC, white blood cell count.
 
 > **[sic]** Table 95-13 prints β2-microglobulin as "B2M ≥ 3 g/dL"; the GELF criterion threshold is ≥ 3 mg/L (and the GELF cytopenia threshold is absolute neutrophil count [ANC] < 1.0 × 10⁹/L rather than total WBC < 1 × 10⁹/L).
 
@@ -477,6 +644,21 @@ Definition MGUS is an asymptomatic premalignant condition characterized by the p
 <a id="p1502"></a>**[p. 1502]**
 
 ![Table 95-14](hazzard8e_ch95_table-95-14_p1502.webp)
+
+**Table 95-14 - Plasma cell disorders: diagnostic criteria**
+
+| DISORDER | SERUM MONOCLONAL PROTEIN | BONE MARROW PLASMA CELLS | END-ORGAN DAMAGE<br>HYPERCALCEMIA | END-ORGAN DAMAGE<br>RENAL INSUFFICIENCY | END-ORGAN DAMAGE<br>ANEMIA | END-ORGAN DAMAGE<br>BONE LESIONS | PROGRESSION RATE AND DIAGNOSIS |
+|---|---|---|---|---|---|---|---|
+| Non-IgM MGUS | < 30 g/L | < 10% | Absent | Absent | Absent | Absent | 1% per year to multiple myeloma, solitary plasmacytoma, or amyloidosis |
+| IgM MGUS<sup>a</sup> | < 30 g/L | < 10% | NA<sup>a</sup> | NA<sup>a</sup> | Absent | NA<sup>a</sup> | 1.5% per year to Waldenström macroglobulinemia or amyloidosis |
+| Light chain MGUS | No serum heavy chain by immunofixation<br>Abnormal free light chain ratio<br>Urinary monoclonal protein 500 mg/24 h | < 10% | Absent | Absent | Absent | Absent | 0.3% per year to light chain multiple myeloma or amyloidosis |
+| Solitary plasmacytoma | Negative or small monoclonal protein | No clonal plasma cells | Absent | Absent | Absent | Single, biopsy-proven lesion of bone or soft tissue; otherwise normal imaging | 10% in 3 y progress to multiple myeloma |
+| Solitary plasmacytoma with minimal marrow involvement | Negative or small monoclonal protein | < 10% | Absent | Absent | Absent | Single, biopsy-proven lesion of bone or soft tissue; otherwise normal imaging | 60% (bone) or 20% (soft tissue) in 3 y progress to multiple myeloma |
+| Smoldering myeloma | Serum monoclonal protein (IgA or IgG) ≥ 30 g/L or urinary monoclonal protein ≥ 500 mg/24 h | 10%–60% | Absent | Absent | Absent | Absent | 10%/y for first 5 y; 70% at 10 y progress to multiple myeloma |
+| Multiple myeloma | Generally detectable in serum or urine with modern techniques; nonsecretory myeloma is rare | Any or > 60% if CRAB criteria absent | May be present | May be present | May be present | May be present | NA |
+
+<sup>a</sup>As IgM paraprotein is essentially never associated with multiple myeloma, signs or symptoms of Waldenström macroglobulinemia rather than the “CRAB” criteria for myeloma should be ruled out prior to diagnosis of IgM MGUS: constitutional symptoms, hyperviscosity, lymphadenopathy, hepatosplenomegaly, or other findings attributable to underlying lymphoproliferative disorder.
+Adapted with permission from Rajkumar SV, Dimopoulos MA, Palumbo A, et al. International Myeloma Working Group updated criteria for the diagnosis of multiple myeloma. Lancet Oncol. 2014;15(12):e538–e548.
 
 > **[sic]** In the Light chain MGUS row, Table 95-14 prints "Urinary monoclonal protein 500 mg/24 h" without the "<" symbol; IMWG criteria specify < 500 mg/24 h (whereas Smoldering myeloma is ≥ 500 mg/24 h). Table 95-14 and p. 1503 also print smoldering myeloma marrow plasma cells as "10%–60%" and myeloma as "> 60%" ("more than 60%"); 2014 IMWG criteria use non-overlapping ranges of 10% to < 60% for smoldering myeloma and ≥ 60% for multiple myeloma, plus additional SLiM myeloma-defining biomarkers (involved/uninvolved serum FLC ratio ≥ 100 with involved FLC ≥ 100 mg/L, or > 1 MRI focal lesion ≥ 5 mm; Harrison 22e, Table 116-1, p. 888).
 

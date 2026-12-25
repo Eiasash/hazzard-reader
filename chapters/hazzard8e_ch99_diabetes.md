@@ -42,6 +42,18 @@ Type 1 diabetes is a condition characterized by destruction of the insulin-produ
 
 ![Table 99-1](hazzard8e_ch99_table99-1_p1560.webp)
 
+**Table 99-1 - Three methods to determine dysglycemia and diagnostic criteria<sup>a</sup> for diabetes in all adults, regardless of age**
+
+| GLYCEMIC STATUS | A1C | FPG | OGTT (2-H GLUCOSE) |
+|---|---|---|---|
+| Diabetes | ≥ 6.5% | ≥ 126 mg/dL<br>(7 mmol/L) | ≥ 200 mg/dL<br>(11.1 mmol/L) |
+| Prediabetes | 5.7%–6.4% | 100–125 mg/dL<br>(5.6–6.9 mmol/L) | 140–199 mg/dL<br>(7.8–11.0 mmol/L) |
+| Normal | < 5.7% | < 100 mg/dL<br>(5.5 mmol/L) | < 140 mg/dL<br>(7.8 mmol/L) |
+
+FPG, fasting plasma glucose, glucose measurement after no caloric intake for at least 8 hours; A1C, glycosylated hemoglobin A1C; OGTT, oral glucose tolerance test, 2 hours.
+
+<sup>a</sup>Any of these criteria should be confirmed on a separate day to establish a diagnosis of diabetes.
+
 <p data-content-block="how-to-read"><strong>How to read the diagnostic criteria for diabetes and prediabetes</strong></p>
 
 - **What it is for:** three tests that classify glycemic status in every adult, with the same cut-offs at any age: glycated hemoglobin (A1C), fasting plasma glucose (FPG, after at least 8 hours without calories) and the 2-hour value of the oral glucose tolerance test (OGTT).
@@ -272,6 +284,22 @@ Once a diagnosis of diabetes is established, a thorough medical evaluation is ne
 
 **Table 99-4 — Evaluation of older patients with diabetes**  *(printed 1567)*
 
+| GENERAL HEALTH ASSESSMENT<sup>a</sup> | GENERAL HEALTH TESTS<sup>b</sup> | DIABETES-SPECIFIC HEALTH<sup>c</sup> |
+|---|---|---|
+| Functional status (ADLs/IADLs<sup>d</sup>)<br>Depression<br>Cognition<br>Fall risk<br>Weight (kg)/height (m)<sup>2</sup> = BMI<br>Blood pressure<br>Tobacco use<br>Alcohol use<br>Medication review<br>Cancer screening<br>Hearing<br>Comorbid conditions<br>Visual acuity<br>Frailty/physical performance | ECG<br>Lipid panel<br>Bone mineral density<br>AAA ultrasound | Retinopathy (dilated retinal examination)<br>Nephropathy (urine albumin, eGFR)<br>Neuropathy (microfilament test and tuning fork)<br>Medical nutrition therapy<br>Diabetes management<br>Diabetes self-management training |
+
+Abbreviations: AAA, abdominal aortic aneurysm; ADL, activity of daily living; BMI, body mass index; IADL, instrumental activity of daily living.
+
+<sup>a</sup>All items are required services to qualify for Medicare coverage of annual wellness examinations for people in the United States > 65 y, except for frailty/physical performance. These are generally conducted by primary care providers.
+
+<sup>b</sup>All items are services covered by Medicare for people in the United States > 65 y as part of annual wellness examinations at intervals varying from annually to once per lifetime.
+
+<sup>c</sup>All items are services covered by Medicare for people in the United States > 65 y as part of standard diabetes care. These are covered annually except for diabetes management visits, which are covered as recommended by the diabetes care team.
+
+<sup>d</sup>Functional status is based on assessment of independence or dependency (having difficulty and receiving assistance) of five ADLs (bathing, dressing, eating, toileting, and transferring) and five IADLs (preparing meals, shopping, managing money, using the telephone, and managing medications).
+
+Reproduced with permission from LeRoith D, Biessels GJ, Braithwaite SS, et al. Treatment of diabetes in older adults: an Endocrine Society* clinical practice guideline. J Clin Endocrinol Metab. 2019;104(5):1520–1574.
+
 **General health assessmentᵃ**
 
 - Functional status (ADLs/IADLsᵈ)
@@ -400,6 +428,33 @@ Some of the risk factors for CVD among diabetic patients include hyperglycemia, 
 <span id="exam-mcq-dfd19ed053a8fd2e83f6dd49" data-exam-ids="mcq-05fcd2cc3d52e4ec75c5cf4b mcq-25bc482e2e15dfa244621080 mcq-dfd19ed053a8fd2e83f6dd49" data-exam-read-page="1571" data-reader-metadata="exam"></span>
 
 ![Table 99-6](hazzard8e_ch99_table99-6_p1571.webp)
+
+**Table 99-6 - Conceptual framework for considering overall health and patient values in determining clinical targets in adults aged 65 and older**
+
+| Overall Health Category | | Group 1: Good Health | Group 2: Intermediate Health | Group 3: Poor Health |
+|---|---|---|---|---|
+| Patient characteristics | | No comorbidities<br>**or**<br>1–2 non-diabetes chronic illnesses<sup>a</sup><br>**and**<br>No ADL<sup>e</sup> impairments and ≤1 IADL impairment | 3 or more non-diabetes chronic illnesses<sup>a</sup><br>**and/or**<br>Any one of the following:<br>Mild cognitive impairment or early dementia<br>≥2 IADL impairments | Any **one** of the following:<br>End-stage medical condition(s)<sup>b</sup><br>Moderate to severe dementia<br>≥2 ADL impairments<br>Residence in a long-term nursing facility |
+| **Reasonable glucose target ranges and HbA1C by group**<br>↔ Shared decision-making: individualized goal may be lower or higher | | | | |
+| Use of drugs that may cause hypoglycemia (eg, insulin, sulfonylurea, glinides) | No | Fasting: 90–130 mg/dL<br>Bedtime: 90–150 mg/dL<br><7.5% | Fasting: 90–150 mg/dL<br>Bedtime: 100–180 mg/dL<br><8% | Fasting: 100–180 mg/dL<br>Bedtime: 110–200 mg/dL<br><8.5%<sup>d</sup> |
+| Use of drugs that may cause hypoglycemia (eg, insulin, sulfonylurea, glinides) | Yes<sup>c</sup> | Fasting: 90–150 mg/dL<br>Bedtime: 100–180 mg/dL<br>≥7.0 and <7.5% | Fasting: 100–150 mg/dL<br>Bedtime: 150–180 mg/dL<br>≥7.5 and <8.0% | Fasting: 100–180 mg/dL<br>Bedtime: 150–250 mg/dL<br>≥8.0 and <8.5%<sup>d</sup> |
+
+**Note:** While glucose targets are highlighted for each group in this framework, overall health categories can also be considered for other treatment goals, such as blood pressure and dyslipidemia. See Appendix A on “How to use the conceptual framework.”
+
+<sup>a</sup>Coexisting chronic illnesses may include osteoarthritis, hypertension, chronic kidney disease stages 1–3, or stroke, among others.
+
+<sup>b</sup>One or more chronic illnesses with limited treatments and reduced life expectancy. These include metastatic cancer, oxygen-dependent lung disease, end-stage kidney disease requiring dialysis, and advanced heart failure.
+
+<sup>c</sup>As long as achievable without clinically significant hypoglycemia; otherwise, higher glucose targets may be appropriate. Note also that the lower HbA1C boundary was included, as data suggesting increased hypoglycemia and mortality risk at lower HbA1C levels are strongest in the setting of insulin use. However, the lower boundary should not reduce vigilance for detailed hypoglycemia assessment.
+
+<sup>d</sup>HbA1C of 8.5% correlates with an average glucose level of approximately 200 mg/dL. Higher targets than this may result in glycosuria, dehydration, hyperglycemic crisis, and poor wound healing.
+
+<sup>e</sup>ADLs include bathing, dressing, eating, toileting, and transferring, and IADLs include preparing meals, shopping, managing money, using the telephone, and managing medications.
+
+_Includes data from Cigolle CT, Kabeto MU, Lee PG, Blaum CS. Clinical complexity and mortality in middle-aged and older adults with diabetes. J Gerontol A Biol Sci Med Sci 2012; 67(12); 1313-1320 (39); and from Kirkman MS, Jones Briscoe V, Clark N, et al. Diabetes in older adults. Diabetes Care 2012; 35(12); 2650–2664 (40)._
+
+Abbreviations: IADL, instrumental activity of daily living; ADL, activity of daily living; SU, sulfonylurea.
+
+_Reproduced with permission from LeRoith D, Biessels GJ, Braithwaite SS, et al. Treatment of diabetes in older adults: an Endocrine Society* clinical practice guideline. J Clin Endocrinol Metab. 2019;104(5):1520–1574._
 
 <p data-content-block="how-to-read"><strong>How to read the overall-health framework for glycemic targets (age 65 and older)</strong></p>
 
@@ -591,6 +646,28 @@ As the different classes of drugs have different mechanisms of action, there is 
 
 ![Table 99-11 (continued, p. 1578)](hazzard8e_ch99_table99-11_p1578.webp)
 
+**Table 99-11 - Noninsulin glucose-lowering agents for treatment of type 2 diabetes**
+
+| CLASS | ROUTE OF ADMINISTRATION AND USUAL DAILY DOSAGE | PRIMARY PHYSIOLOGIC ACTION | ADVANTAGES | DISADVANTAGES |
+|---|---|---|---|---|
+| Biguanide<br>• Metformin<br>• Metformin ER | Oral<br>• 500–1000 mg BID<br>• Max 2500 mg/d<br>• 500–2000 mg qd | • ↓ Hepatic glucose production, possible ↑ insulin-mediated uptake of glucose in muscles | • No weight gain<br>• Minimal hypoglycemia<br>• Likely ↓ in both microvascular and macrovascular events<br>• Extensive clinical experience<br>• Lower cost | • Gastrointestinal side effects (diarrhea and abdominal discomfort; less GI side effects with metformin ER)<br>• Lactic acidosis (rare)<br>• Contraindicated in presence of progressive liver, kidney, or cardiac failure<br>• Contraindicated if eGFR < 30 mL/min/1.73 m<sup>2</sup> |
+| Sulfonylureas<br>• Glipizide<br>• Glyburide<br>• Glimepiride<br>• Gliclazide<sup>a</sup> | Oral<br>• 2.5–10 mg qd BID<br>• 2.5–20 mg qd<br>• 1–4 mg qd<br>• 40 mg qd–160 mg BID | • ↑ Insulin secretion from pancreatic β-cells | • ↓ Microvascular events<br>• Extensive clinical experience<br>• Lower cost | • Hypoglycemia (esp. with longer half-life: glyburide)<br>• Weight gain<br>• Skin rash (including photosensitivity) |
+| DPP-4 inhibitors<br>• Sitagliptin<br>• Saxagliptin<br>• Vildagliptin<sup>a</sup><br>• Linagliptin<br>• Alogliptin<sup>c</sup> | Oral<br>• 100 mg qd<br>• 2.5 5 mg qd<br>• 50 mg qd BID<br>• 5 mg qd<br>• 25 mg qd | • ↑ Insulin secretion (glucose-dependent)<br>• ↑ Glucagon secretion (glucose-dependent) *[sic: DPP-4 inhibitors lower glucagon]* | • Minimal hypoglycemia<br>• Well tolerated<br>• Once a day dosing<br>• OK to use in renal impairment<br>• No renal dose adjustment (Linagliptin) | • Urticaria/angioedema<br>• Renal dose adjustment (sitagliptin, saxagliptin, alogliptin)<br>• ? ↑ risk of pancreatitis<br>• ? ↑ Heart failure hospitalization<br>• Higher cost |
+| GLP-1 receptor agonists<br>• Exenatide<br>• Exenatide extended release<br>• Liraglutide<br>• Dulaglutide<br>• Lixisenatide<br>• Semaglutide<br>• Insulin glargine/lixisenatide<br>• Insulin degludec/liraglutide 100/3.6 | Injection<br>• 5–10 μg SC bid<br>• 2 mg SC qwk<br>• 0.6–1.8 mg SC qd<br>• 0.75 mg/0.5 mL SC qwk<br>• 10–20 μg SC qd<br>• Oral 3–14 mg qd<br>• 0.25–1 mg SC qwk<br>• 15–60 units SC qd<br>• 16–50 units SC qd | • ↑ Insulin secretion (glucose-dependent)<br>• ↓ Glucagon secretion (glucose-dependent)<br>• Slows gastric emptying<br>• ↑ Satiety | • Minimal hypoglycemia risk (lower risk for the fixed combination with insulin than insulin alone)<br>• Weight reduction (weight neutrality for the fixed combination with insulin)<br>• ↓ Blood pressure<br>• ↓ Postprandial glucose excursions<br>• No renal dose adjustment (liraglutide, semaglutide, and dulaglutide)<br>• ↓ CVD events (liraglutide, semaglutide, and dulaglutide)<br>• May ↓ CKD progression (liraglutide, semaglutide, dulaglutide) | • Gastrointestinal side effects (nausea, vomiting)<br>• ↑ Heart rate<br>• ? Acute pancreatitis<br>• Thyroid C-cell hyperplasia/tumors in rodents (human relevance uncertain)<br>• Avoid if eGFR < 30 mL/min/1.73 m<sup>2</sup> (exenatide, lixisenatide)<br>• Higher cost |
+| SGLT-2 inhibitors<br>• Canagliflozin<br>• Empagliflozin<br>• Dapagliflozin<br>• Ertugliflozin | Oral<br>• 100–300 mg qd<br>• 10–25 mg qd<br>• 5–10 mg qd<br>• 5–15 mg qd | • ↓ Glucose reabsorption by the kidney<br>• ↑ Urinary glucose excretion | • Minimal hypoglycemia<br>• Weight reduction<br>• ↓ Blood pressure<br>• Once-a-day dosing<br>• ↓ CVD events (empagliflozin, canagliflozin, and dapagliflozin)<br>• ↓ CKD progression | • Renal dose adjustment and avoid if eGFR < 25–30 mL/min/1.73 m<sup>2</sup><br>• Genitourinary infections<br>• Genital yeast infections<br>• Polyuria<br>• Hyperkalemia<br>• Orthostatic hypotension<br>• DKA (rare in T2DM)<br>• ↑ fractures (canagliflozin)<br>• Higher cost |
+| α-Glucosidase inhibitors<br>• Acarbose<br>• Miglitol | Oral<br>• 25–100 mg TID with meals<br>• 25–100 mg TID with meals | • Slows intestinal carbohydrate digestion or absorption | • Minimal hypoglycemia<br>• ↓ Postprandial glucose excursions<br>• ? ↓ CVD events<br>• Lower cost (acarbose) | • Generally modest A1C reduction<br>• Flatulence<br>• Abdominal discomfort<br>• Contraindicated in cirrhosis<br>• Frequent dosing schedule (with meals) |
+| Thiazolidinediones<br>• Pioglitazone<br>• Rosiglitazone<sup>b</sup> | Oral<br>• 15–45 mg qd<br>• 2–8 mg qd or divided BID | • ↑ Insulin sensitivity | • Minimal hypoglycemia<br>• ↑ HDL-C<br>• ↓ Triglycerides (pioglitazone)<br>• Lower cost (pioglitazone) | • Weight gain<br>• Edema/heart failure (avoid in renal impairment<br>• Bone fractures<br>• ↑ LDL-C (rosiglitazone)<br>• ? ↑ MI |
+| Meglitinides<br>• Repaglinide<br>• Nateglinide | Oral<br>• 0.5–4 mg QAC<br>• 60–120 mg QAC | • ↑ Insulin secretion from pancreatic β-cells | • ↓ Postprandial glucose excursions<br>• Dosing flexibility (before meals) | • Hypoglycemia<br>• Weight gain<br>• Frequent dosing schedule<br>• Intermediate cost |
+| Amylin-like<br>• Pramlintide<sup>c</sup> | Injection<br>• 60–120 μg SC QAC | • ↓ Glucagon secretion<br>• Slows gastric emptying<br>• ↑ Satiety | • ↓ Postprandial glucose excursions<br>• Weight reduction | • GI side effects (nausea; vomiting)<br>• ↑ Hypoglycemic risk of insulin<br>• Frequent dosing schedule<br>• Higher cost |
+| Bile acid sequestrant<br>• Colesevelam<sup>d</sup> | Oral<br>• 3750 mg qd (or 1875 mg BID) with meals | • Unclear<br>• ? ↓ Hepatic glucose production<br>• ? ↑ Incretin levels | • Minimal hypoglycemia<br>• ↓ LDL-C | • Generally modest A1C efficacy<br>• Constipation<br>• ↑ Triglycerides<br>• Reduce absorption of fat soluble vitamins<br>• Higher cost |
+| Dopamine-2 agonist<br>• Bromocriptine, immediate-release form<sup>c</sup> | Oral<br>• 1.6–4.8 mg QAM | • Modulates hypothalamic regulation of metabolism<br>• ↑ Insulin sensitivity | • Minimal hypoglycemia | • Nausea; headache; orthostatic hypotension; potential exacerbation of psychosis<br>• Higher cost |
+
+BID, twice a day; CKD, chronic kidney disease; CVD, cardiovascular disease; DKA, diabetic ketoacidosis; DPP-4, dipeptidyl peptidase-4; eGFR, estimated glomerular filtration; GLP-1, glucagon-like peptide 1; HDL-C, high-density lipoprotein cholesterol; LDL-C, low-density lipoprotein cholesterol; MI, myocardial infarction; QAC, before meals; QAM, every morning; qd, once daily; SC, subcutaneous injection; SGLT2 inhibitors, inhibitors of sodium glucose cotransporter 2; T2DM, type 2 diabetes mellitus; TID, three times a day.
+<sup>a</sup>Not licensed in United States.
+<sup>b</sup>Prescribing highly restricted in the United States; withdrawn in Europe.
+<sup>c</sup>Not licensed in Europe.
+<sup>d</sup>Limited use in the United States/Europe.
+
 > **Table and text.** The DPP-4 inhibitor row prints "↑ Glucagon secretion (glucose-dependent)" *[sic — DPP-4 inhibitors suppress glucagon secretion, matching the GLP-1 row directly below ("↓ Glucagon secretion") and text on pp. 1579–1580]*.
 
 > The SGLT-2 inhibitor row lists "Hyperkalemia" among the disadvantages *[sic — SGLT2 inhibitors do not induce hyperkalemia and reduce the risk of serious hyperkalemia (KDIGO 2024 CKD guideline, pp. S215 and S217; individual-participant meta-analysis of 6 trials, hazard ratio 0.84, Neuen et al., Circulation 2022)]*.
@@ -602,6 +679,28 @@ As the different classes of drugs have different mechanisms of action, there is 
 <a id="p1579"></a>**[p. 1579]**
 
 ![Table 99-12](hazzard8e_ch99_table99-12_p1579.webp)
+
+**Table 99-12 - Insulin for treatment of type 2 diabetes**
+
+| INSULIN AGENTS | ONSET OF ACTION | PEAK EFFECT | DURATION OF ACTION |
+|---|---|---|---|
+| Long-acting<br>• Glargine 100<br>• Detemir | • About 2 h<br>• About 2 h | • No peak<br>• 3–9 h | • 20–> 24 h<br>• 6–24 h (duration of action is dose-dependent; at ≥ 0.8 units/kg, mean duration of action is longer and less variable—22–23 h) |
+| Ultra-long acting<br>• Degludec<br>• Glargine 300 | • About 2 h<br>• About 6 h | • No peak<br>• No peak | • > 40 h<br>• 28–36 h |
+| Intermediate acting<br>• Human NPH<br>• Neutral protamine lispro<sup>a</sup> | • About 2 h<br>• About 2 h | • 4–12 h<br>• 6 h | • 18–28 h<br>• 15 h |
+| Short acting<br>• Human regular | • About 30 min | • 2–4 h | • 5–8 h |
+| Rapid acting<br>• Lispro<br>• Aspart<br>• Glulisine | • 5–15 min | • 45–75 min | • 2–4 h |
+| Inhalation powder<br>• Human insulin<sup>b</sup> | • 5–15 min | • 50 min (wide variation) | • 2–3 h |
+| **Premixed insulins** | | | |
+| • NPH/Regular 70/30 | • About 30 min | • 4–12 h | • 18–24 h |
+| • Lispro 50/50 (lispro protamine and lispro) | • 5–15 min | • 1 – 5 h | • 11– 22 h |
+| • Lispro 75/25 (Lispro protamine and lispro) | • 5–15 min | • 1–6 h | • 13–22 h |
+| • NovoLog Mix 70/30 (aspart protamine and aspart) | • 5–15 min | • 1–4 h | • Up to 24 h |
+
+The insulin agents lead to increased glucose disposal and decreased hepatic glucose production. They are nearly universally responsive and likely lead to decreased microvascular risk (UK Prospective Diabetes Study [UKPDS]). Disadvantages are hypoglycemia risks, which vary based on the individual agent’s dose and its course of the action.
+
+<sup>a</sup>Only available in the United States in a premixed combination with insulin lispro.
+
+<sup>b</sup>Inhaled human insulin (Afrezza) is contraindicated in patients with chronic lung disease such as asthma or chronic obstructive pulmonary disease (COPD).
 
 > **Printed wording.** Glargine 100 duration prints as "20–> 24 h"; Lispro 50/50 as "1 – 5 h" and "11– 22 h". Under Rapid acting, one set of values ("5–15 min", "45–75 min", "2–4 h") prints level with Lispro, while the Aspart and Glulisine rows are blank.
 
