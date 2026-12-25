@@ -2,11 +2,18 @@
   "schema": 1,
   "releases": [
     {
-      "version": "v1002",
+      "version": "v1003",
       "date": "2026-12-25",
       "changes": [
         "Diagnostics shows which chapters and topics you study, where you highlight and how long you spend on questions and explanations.",
         "The last seven days are on screen. Save the file for more detail. Clear errors alone or clear usage too."
+      ]
+    },
+    {
+      "version": "v1002",
+      "date": "2026-12-25",
+      "changes": [
+        "15 new practice questions, each with an ECG or a chest X-ray to read, from heart attack and preexcited atrial fibrillation to sarcoidosis and lung bullae."
       ]
     },
     {
