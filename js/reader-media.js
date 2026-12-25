@@ -1137,12 +1137,11 @@ function previewRows(box,grid){
     if(!open&&more.getBoundingClientRect().bottom<readingTopEdge())more.scrollIntoView({block:'center'});
   }
   more.setAttribute('aria-expanded','false');
-  readingMediaFooter(box).prepend(more);
-  if(grid.tFoot){
-    const notes=document.createElement('table');notes.className='visual-grid reading-notes-table';
-    notes.dataset.columns=grid.dataset.columns;grid._notesFooter=grid.tFoot;
-    notes.append(grid._notesFooter);readingMediaFooter(box).after(notes);
-  }
+  if(grid.tFoot?.querySelector('.printed-notes')){
+    const control=grid.tFoot.insertRow(0);control.dataset.readerMetadata='table';control.className='reading-more-row';
+    const cell=control.insertCell();cell.colSpan=Number(grid.dataset.columns)||1;
+    cell.append(more);
+  }else readingMediaFooter(box).prepend(more);
 }
 function revealRow(node){
   const box=node?.closest?.('.reading-table-frame:not([data-expanded])');
@@ -1755,7 +1754,7 @@ function showTable(table,markId){
     document.body.append(tableDialog);
   }
    const enlarged=table.cloneNode(true);
-   if(table._notesFooter)enlarged.append(table._notesFooter.cloneNode(true));
+   for(const control of enlarged.querySelectorAll('.reading-more-row'))control.remove();
    for(const row of enlarged.querySelectorAll('[data-extra-row]'))delete row.dataset.extraRow;
    for(const note of enlarged.querySelectorAll('tfoot .printed-notes[hidden]'))note.hidden=false;
    enlarged.classList.remove('phone-records');

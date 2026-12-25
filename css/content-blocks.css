@@ -441,8 +441,7 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid td[data-paired-fields] .row-band {display:block;padding:7px 8px;background:var(--table-head);margin:0 0 4px}
 
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-name {background:var(--pale)}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.reading-notes-table {margin-block-start:6px}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.reading-notes-table:not(:has(.printed-notes:not([hidden]))) {display:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .reading-more-row td {padding-block:0}
 
 body #reader #copy .dose-note-open {display:block;margin:8px 0 12px;padding:7px 9px;border-inline-start:2px solid var(--amber);color:var(--ink);background:var(--amber-bg);font:400 13px/1.45 var(--ui)!important}
 body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
