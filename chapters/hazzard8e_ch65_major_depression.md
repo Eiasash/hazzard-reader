@@ -160,7 +160,7 @@ Unfortunately, the beneficial effects tend to decay over time, even with medicat
 
 **Physical activity** Numerous studies have assessed the association between exercise and depression. Although it does not appear that exercise serves as a treatment for depression, people who exercised more often had lower rates of depression onset or recurrence. Because physical activity has other benefits, clinicians can sincerely recommend this as an approach to sustain mental and physical health.
 
-> Current practice (not the book): NICE lists group exercise, a physical activity programme designed for people with depression (usually more than one session a week for 10 weeks, with moderate-intensity aerobic exercise), among the treatments that can be used first-line for less severe and for more severe depression — [NICE NG222, Tables 1 and 2, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations).
+> Current practice (not the book): Exam: exercise does not appear to treat depression, though people who exercise more have lower rates of onset or recurrence. Now: group exercise is one of the first-line treatment options, in less and more severe depression. <span class="study-source-link">— [NICE, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations)</span>
 
 ### Effective Use Of Medications To Treat Depression
 
@@ -206,7 +206,7 @@ Psychiatric research has shown that depression often relapses, even after comple
 
 In this background, the only settings where antidepressants might reasonably be continued indefinitely and without reexamination are when depression has returned in relation to stopping the medication but not simply during withdrawal from it, or when multiple episodes of depression have occurred in the past (which is effectively the same situation, because presumably the medication was not in place at the time of the relapses). In other cases, it makes sense deliberately and slowly to consider discontinuing the medication, while monitoring symptoms. The time frames are not exact, but most SSRIs, SNRIs, and mirtazapine can be tapered over 2 to 4 weeks, and tricyclics require several months. Fluoxetine, which has a long half-life, does not require tapering, and can be used to smooth out the last stage of withdrawal (see below).
 
-> Current practice (not the book): reduce the dose step-wise, each step a proportion of the previous dose (for example 50%), at a pace set by the drug's half-life, the length of treatment and the symptoms; withdrawal may take weeks or months. From fluoxetine 20 mg/day a period of alternate-day dosing is a suitable step; from 40–60 mg/day use a gradual schedule — [NICE NG222, recommendations 1.4.16–1.4.18, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication).
+> Current practice (not the book): Exam: taper SSRIs, SNRIs and mirtazapine over 2 to 4 weeks; fluoxetine needs no taper. Now: reduce step by step, for example by half, over weeks or months; taper fluoxetine 40 to 60 mg/day too. <span class="study-source-link">— [NICE, 2022](https://www.nice.org.uk/guidance/ng222/chapter/Recommendations#stopping-antidepressant-medication)</span>
 
 We propose this rough framework around stopping of antidepressants, which clinicians can tailor to their own practices:
 

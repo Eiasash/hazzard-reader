@@ -247,8 +247,6 @@ Initial studies have demonstrated that this supervised walking program for hospi
 
 and safe, and program participants were less likely to be discharged to a skilled nursing facility than a demographically and clinically similar comparison group. A key aspect of this model is the emphasis on early mobility of hospitalized older adults. The premise that a nurse or physical therapist is not required makes this model compelling. Some sites have used physical therapy aides to implement this program.
 
-> Current practice (not the book): In an 8-hospital VA stepped-wedge cluster randomized implementation trial (12,863 hospitalizations of community-dwelling adults aged ≥60 admitted ≥2 days), documented walk reach was low and variable (0.6%–22.7% per hospital), yet post-STRIDE hospitalizations had lower odds of skilled nursing facility discharge (estimated 8% vs. 13%; adjusted OR 0.6, 95% CI 0.5–0.8) with no difference in length of stay (rate ratio 1.0, 95% CI 0.9–1.1) or inpatient falls (OR 0.8, 95% CI 0.5–1.1) — Hastings et al., Ann Intern Med, 2023.
-
 ### American Geriatrics Society CoCare: Ortho
 
 Older adults with hip fractures generally have other comorbidities and geriatric syndromes that make them more vulnerable to experience complications when hospitalized.

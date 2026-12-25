@@ -8,8 +8,6 @@ Joyce M. Black
 
 > **2026 exam.** Two questions of the 2026 specialist sitting tested this chapter: Q7 (p695, with a picture) and Q67 (p697). The questions follow the clinical text.
 
-> Current practice (not the book): Assess skin and tissue at pressure points, including beneath medical devices. Individualize turning. Use an available full-body pressure-redistributing support surface in preference to a medical-grade sheepskin. A 30° lateral tilt can offload the sacrum and trochanter. A larger body habitus may require a 40° tilt. Keep the head of the bed at 30° or lower when clinically appropriate. For an unstable patient who cannot tolerate a full turn, use frequent small shifts and reassess tolerance. [International Pressure Injury Guideline, fourth edition, repositioning](https://www.internationalguideline.com/repositioning) · [Fourth-edition quick reference, 2026, SS8.1](https://www.internationalguideline.com/the-international-guideline).
-
 <a id="p679"></a>**[p. 679]**
 
 As recently as 2014, pressure injury (PI) among older adults has been called a global “public health problem.” This conclusion was reached based on the high rates of PI among nursing home residents as well as hospitalized patients.
