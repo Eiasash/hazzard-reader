@@ -74,7 +74,7 @@ window.HazzardQuestionData = (() => {
       .then(parts=>parts.flat()).catch(error=>{searchRows=null;throw error;});
   }
   async function searchOptions(){
-    return Object.fromEntries((await allRows()).filter(([,options])=>options).map(([q,options])=>[q.id,options]));
+    return Object.fromEntries((await allRows()).filter(([,options])=>options).map(([q,options])=>[q.id,q.he?[...options,...q.he.o]:options]));
   }
   function catalog(){
     return catalogPromise ||= allRows().then(rows=>{
@@ -165,7 +165,11 @@ window.HazzardQuestionData = (() => {
     await loadBodies(items);
     const missing=items.filter(q=>!bodies.has(q.id));
     if(missing.length)await catalog();
-    for(const row of items)row.q=(bodies.get(row.id)||byId?.get(row.id))?.q;
+    for(const row of items){
+      const loaded=bodies.get(row.id)||byId?.get(row.id);
+      row.q=loaded?.q;
+      if(loaded?.he){row.he=loaded.he;row.o=loaded.o;}
+    }
   }
   const otherReferences=new Map();
   function referencesFor(item){
@@ -213,7 +217,7 @@ window.HazzardQuestionData = (() => {
         if(q.retired)continue;
         const opts=options?.[q.id]||(Array.isArray(q.o)&&q.o.every(x=>typeof x==='string')?q.o:[]);
         const ext=extra?.[q.id]||q.explanation||'';
-        map.set(q.id,{stem:q.q||'',options:opts,extra:ext});
+        map.set(q.id,{stem:q.q||'',options:opts,extra:ext,he:q.he});
       }
       // Keep stems and options searchable. Retry the missing explanations on the next search.
       if(!extra)searchTextPromise=null;

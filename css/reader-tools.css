@@ -121,7 +121,7 @@ body:has(#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:no
 #bottomSlot #highlightEditor [hidden]{display:none!important}
 :is(#copy,.mcq-explanation) :is(input,textarea,[contenteditable]:not([contenteditable="false"])){user-select:text;-webkit-user-select:text;touch-action:auto}
 
-.reader-range-paint :is(#copy,.mcq-explanation) :is([data-range],[data-answer-highlight],[data-unit])[data-marked]:not(img,svg,[data-prior-excerpt] *){
+.reader-range-paint :is(#copy,.mcq-explanation,[data-mark-prompt] .mcq-stem,[data-mark-prompt] .mcq-options) :is([data-range],[data-answer-highlight],[data-unit])[data-marked]:not(img,svg,[data-prior-excerpt] *){
   background:transparent!important;border-radius:0!important;text-decoration:none!important;color:inherit
 }
 :root::highlight(reader-yellow){background-color:var(--hl-yellow);color:var(--hl-ink)}
