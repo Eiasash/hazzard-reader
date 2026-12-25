@@ -10,15 +10,32 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       return region==='option'?!!block&&Number(block.dataset.optionIndex)===optionIndex&&!!n.parentElement.closest('.mcq-option-reason'):!block;
     });
     if(region==='option'){
-      const lead=root.querySelector('.mcq-option-explanation[data-option-index="'+optionIndex+'"] [data-previous-option-lead]');
+      const lead=root.querySelector('.mcq-option-explanation[data-option-index="'+optionIndex+'"] .mcq-option-lead');
       const start=lead?ix.nodes.findIndex(n=>lead.contains(n)):-1;
       if(start>=0){let end=start+1;while(end<ix.nodes.length&&lead.contains(ix.nodes[end]))end++;
-        ix.previousLead={start,end,old:lead.dataset.previousOptionLead};
+        ix.leadEnd=end;
+        if(lead.dataset.previousOptionLead)ix.previousLead={start,end,old:lead.dataset.previousOptionLead};
       }
     }
     return ix;
   }
-  function canonicalRoot(q){const root=document.createElement('div');root.innerHTML=HazzardMCQ.explanationSection(q,q.o.map((_,i)=>i));return root.firstElementChild.firstElementChild;}
+  // A prompt has its own language-bound regions. Explanation passages
+  // retain their original main/option anchors whatever order is on screen.
+  const language=q=>q.inHebrew?'he':'en';
+  const inLanguage=(q,m)=>!m.language||m.language===language(q);
+  function canonicalRoot(q){
+    const root=document.createElement('div'),order=q.o.map((_,i)=>i);
+    // A forced English Notebook visit must stay English when the device
+    // defaults to Hebrew. Do not apply the preference to this projection again.
+    const row=q.he&&!q.inHebrew?{...q,he:null,heStem:null}:q;
+    root.innerHTML=HazzardMCQ.explanationSection(row,order);
+    if(!q.he)return root.firstElementChild.firstElementChild;
+    const wrapper=document.createElement('div');
+    wrapper.dataset.markPrompt='';
+    wrapper.innerHTML='<div class="mcq-stem">'+HazzardMCQ.stemHTML(row)+'</div>'+HazzardMCQ.optionRowsHTML({q:row,order});
+    wrapper.append(root.firstElementChild);
+    return wrapper;
+  }
   function findAnchor(text,m){
     return bridge().uniqueAnnotationOffset(text,m);
   }
@@ -47,12 +64,25 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     return {start:Math.min(at,lead.start),end:Math.max(lead.end,end+lead.end-lead.start-lead.old.length)};
   }
   function indexedRegions(root,q){
-    return [null,...q.o.keys()].map(option=>({option,ix:regionIndex(root,option===null?'main':'option',option)})).filter(r=>r.ix);
+    const prompt=root.hasAttribute('data-mark-prompt');
+    const explanation=prompt?root.querySelector('.mcq-explanation'):root;
+    const regions=explanation?[null,...q.o.keys()].map(option=>({option,ix:regionIndex(explanation,option===null?'main':'option',option)})).filter(r=>r.ix):[];
+    if(prompt){
+      const add=(option,node)=>{if(node)regions.push({option,ix:bridge().textIndex(node)})};
+      add('stem',root.querySelector('.mcq-stem'));
+      for(const row of root.querySelectorAll('.mcq-option[data-option]'))add('choice:'+row.dataset.option,row.querySelector('.mcq-mixed'));
+    }
+    return regions;
   }
   function locatePassage(q,regions,mark){
-    const option=mark.region==='option'?mark.optionIndex:null;
+    if(!inLanguage(q,mark))return null;
+    const option=mark.prompt?(mark.region==='main'?'stem':'choice:'+mark.optionIndex):mark.region==='option'?mark.optionIndex:null;
     const original=regions.find(r=>r.option===option);
-    const match=quoteOnPage(original?.ix,mark)||previousLeadMatch(original?.ix,mark);
+    if(mark.prompt){
+      const hit=quoteOnPage(original?.ix,mark);
+      return hit?{option,...hit}:null;
+    }
+    const match=quoteOnPage(original?.ix,mark)||(!q.inHebrew&&previousLeadMatch(original?.ix,mark));
     if(match)return {option,...match};
     // Equal matches in the original region must never fall through to an
     // unrelated option or be resolved by the first match in reading order.
@@ -69,7 +99,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
         if(found)return {option:targetOption,...found};
       }
     }
-    const elsewhere=regions.filter(r=>r!==original).flatMap(r=>{
+    const elsewhere=regions.filter(r=>r!==original&&typeof r.option!=='string').flatMap(r=>{
       const found=quoteOnPage(r.ix,mark);return found?[{option:r.option,...found}]:[];
     });
     if(elsewhere.length)return elsewhere.length===1?elsewhere[0]:null;
@@ -79,7 +109,8 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
   }
   function repaint(){
     if(!current||!bridge())return;clearPaint(current.root);
-    const records=items().filter(m=>m.questionId===current.q.id);
+    const explanation=current.root.matches('.mcq-explanation')?current.root:current.root.querySelector('.mcq-explanation');
+    const records=items().filter(m=>m.questionId===current.q.id&&inLanguage(current.q,m)&&(explanation||m.prompt));
     if(!records.length)return;
     const canonical=indexedRegions(canonicalRoot(current.q),current.q);
     const displayed=indexedRegions(current.root,current.q);
@@ -89,7 +120,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       const ix=match&&displayed.find(r=>r.option===match.option)?.ix;
       if(!ix){
         // Keep the original saved words visible when a release revises their sentence.
-         const host=current.root.querySelector('.mcq-mixed')||current.root;
+         const host=explanation?.querySelector('.mcq-mixed')||explanation||current.root;
          let archive=host.querySelector(':scope > [data-prior-excerpt]');
          if(!archive){
            archive=document.createElement('div');archive.dataset.priorExcerpt='';archive.dataset.readerMetadata='highlight';
@@ -108,7 +139,10 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       }
       const spans=bridge().wrapIndexRange(ix,match.start,match.end,m.id,m.colour,pieces);
       for(const span of spans)span.dataset.answerHighlight=m.id;
-      if(spans.length){spans[0].dataset.markKey=m.id;spans[0].tabIndex=0;spans[0].setAttribute('role','button');if(m.number){spans[0].dataset.point=m.number;spans[0].dataset.pointInk=m.colour;}}
+      if(spans.length){
+        spans[0].dataset.markKey=m.id;
+        if(!spans[0].closest('button')){spans[0].tabIndex=0;spans[0].setAttribute('role','button');}
+        if(m.number){spans[0].dataset.point=m.number;spans[0].dataset.pointInk=m.colour;}}
     }
     bridge()?.paintFlashcardMarks(current.root);
     syncPointBadges(current.root);
@@ -129,7 +163,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       if(span)parts.push({option,start:span[0],end:span[1],node:ix.nodes[span[0]]});
     }
     parts.sort((a,b)=>a.node===b.node?a.start-b.start:a.node.compareDocumentPosition(b.node)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1);
-    return parts.length?{questionId:current.q.id,source,parts}:null;
+    return parts.length?{questionId:current.q.id,language:language(current.q),source,parts}:null;
   }
   function questionPoints(value){
     if(!current)return [];
@@ -146,6 +180,15 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       points.push({id,mark,start:position(hit.start),end:position(hit.end-1)+1});
     }
     return points;
+  }
+  function anchor(q,option,ix,left){
+    const prompt=typeof option==='string',stem=option==='stem';
+    const index=stem?null:prompt?Number(option.slice('choice:'.length)):option;
+    // The rationale stays in its published language. Only a marked
+    // translated heading (or the prompt itself) follows the switch.
+    const local=q.he&&(prompt||left<ix.leadEnd);
+    return {region:index===null?'main':'option',...(index===null?{}:{optionIndex:index}),
+      ...(prompt?{prompt:true}:{}),...(local?{language:language(q)}:{})};
   }
   function changeRegion(value,source,{option,start,end},colour){
     const regionIx=source.find(r=>r.option===option).ix,text=regionIx.s,items=[];
@@ -175,7 +218,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     }
     function put(left,right,fields,id='a'+crypto.randomUUID()){
       const {optionIndex:previousOption,...rest}=fields;
-      value.items[id]={...rest,questionId:current.q.id,region:option===null?'main':'option',...(option===null?{}:{optionIndex:option}),
+      value.items[id]={...rest,questionId:current.q.id,...anchor(current.q,option,regionIx,left),
         text:text.slice(left,right),prefix:text.slice(Math.max(0,left-48),left),suffix:text.slice(right,right+48),
         at:fields.at??now,updatedAt:Math.max(now,(value.items[id]?.updatedAt||0)+1),removed:false};
     }
@@ -188,7 +231,7 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     return {changed:true,consumedIds:new Set(plan.consumed.map(i=>i.id))};
   }
   function saveSelection(colour,stroke){
-    if(!stroke||!available()||stroke.questionId!==current.q.id)return false;
+    if(!stroke||!available()||stroke.questionId!==current.q.id||stroke.language!==language(current.q))return false;
     const value=read(),before=structuredClone(value.items),consumed=new Set();
     let changed=false,existing;
     for(const part of stroke.parts){
@@ -224,6 +267,10 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
     return {count:hitIds.length,undo:undoAnswerChange(before,value)};
   }
   function attach(root,q,order){
+    if(root&&q?.he){
+      q=HazzardMCQ.displayQuestion(q);
+      root=root.closest('[data-mark-prompt]')||root;
+    }
     current=root&&q?{root,q,order}:null;
     if(root&&q){
       repaint();
@@ -247,8 +294,10 @@ window.HazzardCreateAnswerHighlightView=({KEY, read, items, write})=>{
       if(q){const hazzard=/^Hazzard(?: practice)?$/i.test(q.sourceType||'')||!q.sourceType&&(/Hazzard/i.test(q.ref||'')||/^\d+$/.test(q.chapter||'')&&!q.law&&!q.suppliedArticle);if(hazzard)chapter=(ref?.chapters?.length?ref.chapters:[q.bookChapter||q.chapter]).map(String).find(c=>/^\d+$/.test(c))||null;
         label=HazzardMCQ.sourceLabel(q);if(q.kind==='past'){sitting=ref?.sitting||q.t||null;sittingLabel=HazzardEvidence.sittingLabel(sitting);questionNumber=q.examNumber??ref?.number??null;}
         if(HazzardQuestionData.ready(q)){
-          if(!indexed.has(q.id))indexed.set(q.id,indexedRegions(canonicalRoot(q),q));
-          const regions=indexed.get(q.id),hit=locatePassage(q,regions,m);
+          const row=q.he?HazzardMCQ.displayQuestion(q,m.language||'en'):q;
+          const key=q.id+'/'+language(row);
+          if(!indexed.has(key))indexed.set(key,indexedRegions(canonicalRoot(row),row));
+          const regions=indexed.get(key),hit=locatePassage(row,regions,m);
           unplaced=!hit;
           if(hit){
             const regionIx=regions.find(r=>r.option===hit.option)?.ix;

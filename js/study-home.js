@@ -114,6 +114,7 @@ window.HazzardStudyHome = (() => {
         if(Object.hasOwn(data.legacy,i))item.wording=data.legacy[i];
       }
       // Preserve these memberships when a paper reference maps to a clinical chapter.
+      for(const [i,stem] of Object.entries(data.hebrew||{}))catalog[i].heStem=stem;
       for(const i of data.law)catalog[i].israeliSystem=true;
       for(const i of data.articles||[])catalog[i].suppliedArticle=true;
       const ids=indexes=>indexes.map(i=>catalog[i].id);

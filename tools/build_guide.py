@@ -66,6 +66,7 @@ def metrics(page, targets):
 
 def visit(page, url, route, ms=370):
     page.goto(url + route, wait_until='load')
+    page.wait_for_function('()=>!!window.HazzardRouter')
     page.evaluate('HazzardRouter.settled()')
     settle(page, ms)
 
@@ -100,6 +101,18 @@ def prepare(page, url):
     if not page.locator('.mcq-result').is_visible():
         page.locator('.mcq-options [data-option="0"]').click()
     page.locator('.mcq-explanation').wait_for()
+
+    # Today now mixes sources. Reach the past-paper threshold for the Home ring.
+    more = page.evaluate("""async () => {
+      await HazzardLoadScript('js/stats.js');
+      const model=HazzardStats.model(await HazzardStats.files());
+      const need=HazzardStats.MIN_FIRST_TRY-HazzardStats.progressCounts(model).past.answered;
+      return model.questions.filter(q=>q.kind==='past'&&!model.answered(q)&&q.accepted.length===1)
+        .slice(0,Math.max(0,need)).map(q=>q.id);
+    }""")
+    for i, qid in enumerate(more):
+        go('?chapter=bank&q='+qid)
+        answer(i==0)
 
     # A different daily draw may overlap a single topic.
     for _ in range(6):
@@ -140,8 +153,8 @@ def steps(page, url):
         page.wait_for_timeout(250)
 
     yield ('Start on Home',
-           'Tap How to use this site on Home to reopen this guide. What’s new shows the latest changes. Tap Resume to pick up where you left off, or choose an earlier chapter under Recently read.',
-           558, [control('#homeGuide')])
+           'Tap Quick 4 for up to four questions from Today. Tap it again to continue an unfinished round. At the score, choose Four more if questions remain or Done to return Home. Resume opens your last chapter. Recently read lists earlier chapters. How to use this site reopens this guide, and What’s new shows recent changes.',
+           558, [control('#homeQuick'), control('#homeGuide')])
 
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
@@ -236,6 +249,7 @@ def steps(page, url):
     go('?tab=chapters')
     page.locator('#chapterSearch').fill('Falls')
     page.locator('#chapterResults .search-source').first.wait_for()
+    page.wait_for_function("()=>{const s=document.querySelector('#chapterSearchStatus');return !s.hidden&&s.textContent.includes('matches')&&!s.textContent.includes('Searching')}")
     yield ('Search the reader',
            'Open Chapters and enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open the passage. Use the filters to search in the book, summaries, questions or tables.',
            420, [control('#chapterSearch')])

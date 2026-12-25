@@ -21,7 +21,7 @@ window.HazzardPracticeDirectory = (() => {
   function searchText(q){
     if(!prepared.has(q.id)){
       const chapter=HazzardMCQ.studyChapter(q);
-      const fields=[q.q,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,chapter&&'Chapter '+chapter];
+      const fields=[q.q,q.he?.q||q.heStem,...(optionText?.[q.id]||[]),q.t,heading(q),q.id,chapter&&'Chapter '+chapter];
       prepared.set(q.id,HazzardSearchTerms.prepare(fields.filter(Boolean).map(clean).join(' ')));
     }
     return prepared.get(q.id);
@@ -118,7 +118,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   function row(q,{href,open,answer,saved,note,grouped=false,timed=false,current=false}={}){
     const li=element('li','question-list-entry'),control=element(href?'a':'button','directory-question');
-    const stem=clean(q.q),script=HazzardMCQ.questionScript({q:stem});
+    const stem=clean(HazzardMCQ.displayQuestion(q).q),script=HazzardMCQ.questionScript({q:stem});
     control.dir='ltr';control.lang=script.lang;control.dataset.questionId=q.id;
     if(href)control.href=href;else control.type='button';
     if(current)control.setAttribute('aria-current','step');

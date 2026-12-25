@@ -236,7 +236,9 @@ def _search_parts(src, catalog, write):
     def question_text(group):
         for item, choices in group:
             if choices is not None:
-                for value in [item["q"], *choices, item["id"]]:
+                translation = item.get("he")
+                extra = [translation["q"], *translation["o"]] if translation else []
+                for value in [item["q"], *choices, *extra, item["id"]]:
                     yield page_label.sub("", value)
 
     emit("data/search", list(parts.values()), lambda group: (block for _, blocks, *_ in group for block in blocks))
@@ -360,6 +362,9 @@ def generate(out, paths):
     practice = sorted((q for q in catalog if q["kind"] == "practice"), key=lambda q: q["sourceIndex"])
     first = {q["id"]: q["q"] for q in official[:48] + practice[:48]}
     write("data/mcq/directory-start.json", first)
+    translated = {i: q["he"]["q"] for i, q in enumerate(catalog) if q.get("he")}
+    if translated:
+        compact["hebrew"] = translated
     compact["articleFilterEnabled"] = collections["suppliedArticles"]["enabled"]
     compact["topicFallbacks"] = collections["topicFallbacks"]
     compact["topics"] = json.loads((src / "data/mcq/topics.json").read_bytes())

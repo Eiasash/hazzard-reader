@@ -19,7 +19,7 @@
     const one=selector=>document.querySelector(selector);
     const byId=id=>document.getElementById(id);
     const frames=new WeakMap();
-    const kinds={today:'Today',next:'Next',reviews:'Reviews',weak:'Weak spots',saved:'Saved',chapter:'Chapter set',
+    const kinds={today:'Today',quick:'Quick 4',next:'Next',reviews:'Reviews',weak:'Weak spots',saved:'Saved',chapter:'Chapter set',
       topic:'Topic set',harrison:'Harrison review',test:'Timed test',paper:'Full paper',linked:'Linked questions',
       mistakes:'Review mistakes',sitting:'Past exam practice',questions:'Question set',cards:'Flashcards'};
     const routes={home:'Home',practice:'Practice',progress:'Questions and progress',directory:'Question directory',
@@ -35,6 +35,7 @@
       if(p.get('chapter')==='mock')return 'test';
       if(p.has('overdue'))return 'reviews';
       if(p.has('bonus'))return 'next';
+      if(p.get('quick4')==='1')return 'quick';
       if(p.has('review')||p.has('today'))return 'today';
       if(['weakTopic','weakDrill','weakConcept','onlyWeak'].some(k=>p.has(k)))return 'weak';
       if(p.has('saved')||p.has('onlySaved'))return 'saved';
@@ -317,7 +318,7 @@
     addEventListener('popstate',refresh);
     addEventListener('hazzard-answers-saved',safe(({detail})=>{if(detail&&Object.hasOwn(detail,'first'))u.answer(detail.first)}));
     addEventListener('hazzard-flashcards-change',refresh);
-    addEventListener('hazzard-today-progress',()=>{if(view.kind==='today')refresh()});
+    addEventListener('hazzard-today-progress',()=>{if(view.kind==='today'||view.kind==='quick')refresh()});
     return {tap:safe(tap),shown:safe(shown),batch:safe(batch),scroll,matches:safe(matches),mark:safe(mark),
       note:safe(note),changed:safe(changed),bookChanges:safe(bookChanges),removed:safe(removed),bookmark:safe(bookmark),
       opened:safe(opened),media:safe(media),card:safe(card)};
@@ -357,12 +358,12 @@
     ['[data-question-note-toggle]','question note'],['[data-note-done]','finish note'],['.explanation-flag button','flag explanation'],
     ['.answer-sources>summary','answer sources'],['[data-image]','question picture'],
     ['.mcq-question a:not(.set-complete *)[href*="chapter="]','chapter from answer'],['.mcq-question a:not(.set-complete *)[target=_blank]','outside reference'],
-    ['.mcq-question a:not(.set-complete *)','answer link'],['[data-review-link]','today'],['.today-overdue a','overdue reviews'],
+    ['.mcq-question a:not(.set-complete *)','answer link'],['#homeQuick','Quick 4'],['[data-review-link]','today'],['.today-overdue a','overdue reviews'],
     ['[data-overdue-clear]','clear overdue'],['[data-overdue-undo]','undo clear overdue'],
     ['[data-revision=review]','remove from reviews'],['[data-revision=undo]','undo review removal'],
     ...byControl('mcq',{'try-again':'try again','next-unanswered':'next unanswered','today-reset':'start today again',
       'today-reset-confirm':'confirm restart','today-reset-cancel':'cancel restart','clear-filters':'clear filters',
-      'next-questions':'next questions','review-todays-mistakes':'review mistakes','practice-result-question':'missed question',
+      'quick-more':'four more',language:'practice language','next-questions':'next questions','review-todays-mistakes':'review mistakes','practice-result-question':'missed question',
       'redo-set':'redo set',builder:'new test',start:'start test','end-paper':'submit test','finish-paper':'confirm test',
       'leave-ask':'pause test','leave-paper':'pause and leave test','keep-paper':'continue test','resume-timed':'resume test',
       'paper-score':'test result','retry-missed':'retry missed',review:'review test',resume:'previous test',

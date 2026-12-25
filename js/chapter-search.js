@@ -541,8 +541,9 @@ async function searchChapters(groups){
          for(const [item,choices] of HazzardMCQ.pick('menu',{rows,unansweredOnly,questionOf:row=>row[0]})){
            if(item.retired||!choices)continue;
            let best=null;
-           for(let i=-1;i<=choices.length;i++){
-             const value=i<0?item.q:i===choices.length?item.id:choices[i];
+           const alternate=item.he?[item.he.q,...item.he.o]:[];
+           for(let i=-1;i<=choices.length+alternate.length;i++){
+             const value=i<0?item.q:i<choices.length?choices[i]:i===choices.length?item.id:alternate[i-choices.length-1];
              // A removed page label can join two parts of a word. Otherwise an absent probe stays absent.
              if(!term.possible(value)&&!value.includes('('))continue;
              const text=cleanSearchSnippet(value),hit=match(text);
@@ -552,6 +553,15 @@ async function searchChapters(groups){
            }
            if(!best)continue;
            const [chapter,groupLabel]=notebookQuestionGroup(item,articles,sources),exam=item.kind==='past';
+           if(item.he){
+             const display=HazzardMCQ.displayQuestion(item);
+             const preferred=[display.q,...(display.inHebrew?display.o:choices)].map(cleanSearchSnippet);
+             if(!preferred.includes(best.text)){
+               const other=preferred.find(value=>match(value));
+               best.text=other||preferred[0];
+               best.hit={...best.hit,...(other?match(other):{at:0,length:0})};
+             }
+           }
            add({...best,chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
              href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
          }

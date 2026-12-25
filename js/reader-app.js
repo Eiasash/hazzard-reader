@@ -629,7 +629,7 @@ function setPageTitle(name){document.title=name+' — Hazzard Reader';}
 function questionScreenName(){
   const route=new URL(location.href).searchParams;
   if(cid==='mock')return route.get('simulation')==='1'?'Full past papers':'Create a test';
-  return route.get('today')==='1'?'Today':route.has('concepts')||route.has('concept')?'Weak spots':'Questions';
+  return route.get('quick4')==='1'?'Quick 4':route.get('today')==='1'?'Today':route.has('concepts')||route.has('concept')?'Weak spots':'Questions';
 }
 let statisticsTitle=null;
 function closeStatistics(){
@@ -948,7 +948,7 @@ document.addEventListener('keydown',e=>{
   }
 });
 // The selected long-press gesture owns the entire interaction, from press to release.
-const readingText='#copy,.mcq-explanation';
+const readingText='#copy,.mcq-explanation,[data-mark-prompt] :is(.mcq-stem,.mcq-option .mcq-mixed)';
 document.addEventListener('dragstart',e=>{if(e.target.closest?.(readingText)&&window.isReaderControl&&!browserSelectsReaderText()&&!isReaderControl(e.target))e.preventDefault();},true);
 document.addEventListener('selectstart',e=>{if(e.target.closest?.(readingText)&&window.isReaderControl&&!browserSelectsReaderText()&&!isReaderControl(e.target))e.preventDefault();},true);
 

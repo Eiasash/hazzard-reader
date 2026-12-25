@@ -353,6 +353,7 @@ self.HazzardHealth = (() => {
     indexes:"The question lists do not match. Reload the reader.",
     invalidStore:"A saved entry could not be read. Check Backup in Settings.",
     keyNumbers:"This section did not load. Reopen Key numbers.",
+    language:"The question language did not save. Try again.",
     loading:"Questions are still loading. Try again in a moment.",
     logSave:"The weekly log could not be read. Check Backup in Settings.",
     mark:"The highlight did not save. Try again.",

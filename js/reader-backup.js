@@ -119,7 +119,10 @@ function downloadableNotebook(){
 }
 function captureNotebook(allowUnsaved=false){
   if(reader.mcq?.hasUnsaved&&!allowUnsaved)throw Error(HazzardHealth.trouble.unsaved);
-  const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY&&!HazzardMCQ.settingsFromRaw(raw))continue;storage[key]=raw;}
+  const storage=HazzardStorage.archivedValues();for(const key of Object.keys(localStorage).filter(isNotebookKey).sort()){const raw=localStorage.getItem(key);if(key===HazzardMCQ.SETTINGS_KEY){
+    const settings=HazzardMCQ.settingsFromRaw(raw);if(!settings)continue;
+    if(settings.practiceLanguage){delete settings.practiceLanguage;storage[key]=JSON.stringify(settings);continue;}
+  }storage[key]=raw;}
   return {format:'hazzard-notebook-backup',version:1,exportedAt:new Date().toISOString(),storage};
 }
 const sortedNotebookValue=value=>Array.isArray(value)?value.map(sortedNotebookValue):isRecord(value)?Object.fromEntries(Object.keys(value).sort().map(key=>[key,sortedNotebookValue(value[key])])):value;

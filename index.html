@@ -254,7 +254,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1007" integrity="sha256-4/jLGouQYrqlNMLNnH/Al9NhWBoaCPQHU/jGbPPIgHk= sha256-0FLlcWjOOTXETBMU0mHlL4QnQJIeqd3SA2bd3nD0SXU="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1007" integrity="sha256-2LyztXVfkDLxZvQZhMe53PdRQiK2rlb3SapsqfHifdw= sha256-oFFyxZ7v2AD5JKaFa4DlrPGelkwgejkdKqjRBpjRsb4="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -728,6 +728,9 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 
   </div>
 
+  <div id="homeStudy">
+    <a id="homeQuick" class="practice-due" href="?chapter=bank&amp;review=1&amp;today=1&amp;quick4=1"><strong>Quick 4</strong><span aria-hidden="true">›</span></a>
+  </div>
   <a id="homeKeyNumbers" class="practice-due" href="?home=1&amp;panel=cram" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Key numbers<span aria-hidden="true"> · </span><span data-exam-days></span></strong><span aria-hidden="true">›</span></a>
   <a id="homeScore" href="?stats=1" aria-description="Open Progress"><div class="home-progress-card" id="progressCard"><div class="home-coverage" id="homeCoverage"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homePracticeLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg><span>Practice questions</span><span id="homePracticeCount">…</span><span class="home-meter" id="homePractice" role="progressbar" aria-label="Practice questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></div></div></a>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
@@ -812,7 +815,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   const homeToday=document.querySelector('.practice-today [data-review-link]').cloneNode(true);
   homeToday.querySelector('[data-practice-due]').previousElementSibling.remove();
   homeToday.querySelector('[data-practice-due]').remove();
-  document.getElementById('homeKeyNumbers').before(homeToday);
+  document.getElementById('homeQuick').before(homeToday);
 }
 if(window.HazzardTodayHint){
   const link=document.querySelector('.practice-today [data-review-link]');
