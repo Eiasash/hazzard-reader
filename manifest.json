@@ -123,7 +123,7 @@
       "kind": "study",
       "description": "Frailty describes vulnerability to a stressor. Begin by distinguishing a physical phenotype from accumulated deficits and from dependence in everyday activities.",
       "markUnits": "data/mark-units/42s.json",
-      "drillCount": 15,
+      "drillCount": 14,
       "textLayout": "data/chapter-layout/42s.json"
     },
     {

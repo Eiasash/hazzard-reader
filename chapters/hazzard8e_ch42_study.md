@@ -147,33 +147,27 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-709d9ab5d0c401eb1452d6ac"><span>June 2022 Q12</span> Frailty at dialysis initiation</a> <a class="study-source-link" href="?chapter=42#p628" aria-label="Related teaching, p628">p628</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-d50163430af0b0650aca37fe"><span>May 2024 Q54</span> Cognitive frailty and MCI</a> <a class="study-source-link" href="?chapter=42#p627" aria-label="exam reference, p627">p627</a></p>
 
-<details class="study-self-check" data-check-key="42s:recall-1"><summary>How did the December 2012 international consensus define frailty, what boundaries did it set, and at what age did it support screening?</summary>
-
-<strong>Medical syndrome of diminished strength, endurance, and physiologic function</strong>; screen adults ≥70 years (distinct from disability, sarcopenia, multimorbidity) given vulnerability to dependency or death. (<a href="?chapter=42#p617">p. 617</a>)
-
-</details>
-
 <details class="study-self-check" data-check-key="42s:recall-2"><summary>What are the five criteria of the Fried Physical Frailty Phenotype, and how many define frailty versus prefrailty?</summary>
 
-<strong>Unintentional weight loss, weakness, exhaustion, slowness, and low physical activity</strong>; ≥3 criteria define frailty, 1–2 prefrailty, 0 robust, marking multisystem reserve loss. [<a href="?chapter=42#p619">pp. 619</a>, <a href="?chapter=42#p621">621</a>]
+<strong>The criteria are unintentional weight loss, weakness, exhaustion, slow walking and low physical activity.</strong> One or two criteria indicate prefrailty, and three or more indicate frailty. Someone who meets none is robust. [<a href="?chapter=42#p619">pp. 619</a>, <a href="?chapter=42#p621">621</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="42s:recall-3"><summary>What thresholds define the Fried unintentional weight-loss and weakness criteria?</summary>
 
-<strong>>4.5 kg prior-year loss and lowest-20% grip strength</strong> (stratified by sex and BMI), signaling catabolic wasting and neuromuscular decline. (<a href="?chapter=42#p620">p. 620</a>)
+<strong>The weight-loss criterion is an unintentional loss of more than 4.5 kg in the past year.</strong> Grip strength in the lowest 20% for sex and body mass index counts as weakness. (<a href="?chapter=42#p620">p. 620</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="42s:recall-4"><summary>What distance is walked to test the &quot;slowness&quot; criterion, and what defines an abnormal result?</summary>
 
-<strong>Timed 4.6-m walk in the slowest 20%</strong> (stratified by sex and height), because slowed gait speed reflects impaired neuromuscular reserve. (<a href="?chapter=42#p620">p. 620</a>)
+<strong>Time the patient walking about 4.6 m.</strong> A time in the slowest 20% for the patient’s sex and height meets the criterion. (<a href="?chapter=42#p620">p. 620</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="42s:recall-5"><summary>What weekly energy-expenditure cutoffs define the Fried low-activity criterion in men and women?</summary>
 
-<strong>Below 383 kcal/week in men and 270 kcal/week in women</strong> (lowest 20%), capturing sedentary behavior that accelerates deconditioning and muscle loss. (<a href="?chapter=42#p620">p. 620</a>)
+<strong>Low activity means expending less than 383 kcal per week in men or less than 270 kcal per week in women.</strong> These cutoffs identify the least active 20% in each group. (<a href="?chapter=42#p620">p. 620</a>)
 
 </details>
 
@@ -185,19 +179,19 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 <details class="study-self-check" data-check-key="42s:recall-7"><summary>How is Rockwood&apos;s Frailty Index calculated, how many deficits did the original index use, and what is its universal upper limit?</summary>
 
-<strong>Unweighted ratio of deficits present to total considered</strong> (70 originally; ceiling near 0.7), rising nonlinearly with age as accumulated deficits overwhelm physiologic reserve. [<a href="?chapter=42#p620">pp. 620</a>, <a href="?chapter=42#p623">623</a>]
+<strong>Divide the number of deficits present by the total number assessed.</strong> The original index used 70 deficits. The observed upper limit is about 0.7. [<a href="?chapter=42#p620">pp. 620</a>, <a href="?chapter=42#p623">623</a>]
 
 </details>
 
 <details class="study-self-check" data-check-key="42s:recall-8"><summary>On the original seven-category Clinical Frailty Scale, how do grades 4, 5, 6, and 7 differ?</summary>
 
-<strong>4 vulnerable (not dependent), 5 mild (limited IADLs), 6 moderate (IADLs and ADLs), 7 severe (complete ADL dependence or terminal)</strong>, staging functional decline. (<a href="?chapter=42#p621">p. 621</a>)
+<strong>At grade 4, the person is vulnerable but remains independent.</strong> People at grade 5 need some help with instrumental activities of daily living. At grade 6 they also need help with basic daily activities. Grade 7 means complete dependence for daily care or terminal illness. (<a href="?chapter=42#p621">p. 621</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="42s:recall-9"><summary>What are the frailty cutoffs and structures of the Edmonton Frail Scale, FRAIL Scale, and VES-13?</summary>
 
-<strong>Edmonton: 9 CGA domains (0–17); FRAIL: 5 self-report items (≥3 frail); VES-13: 0–10 (≥3 frail)</strong>, enabling rapid vulnerability screening. (<a href="?chapter=42#p621">p. 621</a>)
+<strong>The Edmonton Frail Scale covers 9 domains and gives a total score from 0 to 17.</strong> Higher scores indicate greater frailty. The FRAIL scale counts 5 items and classifies a person as frail at 3 or more. The Vulnerable Elders Survey runs from 0 to 10 and uses a cutoff of 3. [<a href="?chapter=42#p621">pp. 621</a>, <a href="?chapter=42#p622">622</a>]
 
 </details>
 
@@ -215,13 +209,13 @@ Figure 42-2 (p. 619): how undernutrition, sarcopenia, lower resting metabolic ra
 
 <details class="study-self-check" data-check-key="42s:recall-12"><summary>What is the community prevalence of frailty by age, and how often do older adults change Fried frailty states over 4.5 years?</summary>
 
-<strong>11% at ≥65 (4.0%–59%), 16% at 80–84, 26% at ≥85; nearly 60% (>70) shift states over 4.5 years</strong>, usually progressing as reversal is unlikely. (<a href="?chapter=42#p626">p. 626</a>)
+<strong>Among community-dwelling adults aged 65 or older, frailty prevalence averages 11% and ranges from 4% to 59% across studies.</strong> Prevalence reaches 16% at ages 80 to 84 and 26% at age 85 or older. Over 4.5 years, nearly 60% of people over 70 changed frailty states at least once. Progression was more common than improvement. (<a href="?chapter=42#p626">p. 626</a>)
 
 </details>
 
 <details class="study-self-check" data-check-key="42s:recall-13"><summary>What three operational criteria define cognitive frailty, and how does frailty modify dementia risk?</summary>
 
-<strong>Physical frailty, mild cognitive impairment (CDR 0.5), and dementia excluded</strong>; frailty heightens dementia risk for equal brain pathology, acting as an effect modifier. (<a href="?chapter=42#p627">p. 627</a>)
+<strong>Cognitive frailty requires physical frailty and mild cognitive impairment with a Clinical Dementia Rating of 0.5, after excluding Alzheimer disease and other dementias.</strong> At a similar level of brain pathology, people with frailty have a higher risk of dementia. (<a href="?chapter=42#p627">p. 627</a>)
 
 </details>
 
