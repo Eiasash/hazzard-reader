@@ -416,7 +416,7 @@ Recurrent bleeding after endoscopic therapy is treated with a second endoscopic 
 
 orthostasis, fatigue, and affective disturbance. Vasoactive drugs (somatostatin or its analogue, octreotide; vasopressin or its analogue, terlipressin) should be initiated as soon as variceal hemorrhage is suspected. Selected patients at high risk of liver failure or rebleeding may be considered for an “early” (within 72 hours) trans-jugular intrahepatic portosystemic shunt (TIPS). However, TIPS placement for control of variceal bleeding may be associated with higher mortality and hospitalization rates in older compared to younger patients. Thus, the decision regarding use of TIPS should be made in consultation with a gastroenterologist.
 
-> Current practice (not the book): Give cirrhotic patients with upper GI bleeding an antibiotic such as ceftriaxone and an IV vasoactive drug at presentation; carvedilol is the preferred nonselective beta-blocker in compensated cirrhosis — Harrison 22e, pp. 319, 2714; Baveno VII consensus, 2022.
+> Current practice (not the book): Give cirrhotic patients with upper GI bleeding an antibiotic such as ceftriaxone and an IV vasoactive drug at presentation; carvedilol is the preferred nonselective beta-blocker in compensated cirrhosis — Harrison 22e, pp. 319, 2714; Baveno VIII consensus, 2026.
 
 UGIB in patients affected by portal hypertensive gastropathy is usually chronic and occult rather than overt and hemodynamically significant. Reduction of portal venous pressure with a nonselective β-blocker might be beneficial for these patients; however, the data to support this indication are limited, especially in older subjects.
 
@@ -460,7 +460,7 @@ In patients with low-dose ASA-associated bleeding ulcers, the need for aspirin s
 
 endoscopic variceal ablation by a program of repeated variceal banding is the treatment of choice.
 
-> Current practice (not the book): First-line prevention of recurrent variceal hemorrhage combines a nonselective beta-blocker (propranolol, nadolol or carvedilol) with endoscopic band ligation; TIPS is the treatment of choice for rebleeding despite both — Baveno VII consensus, 2022; Harrison 22e, pp. 317, 2714.
+> Current practice (not the book): First-line prevention of recurrent variceal hemorrhage combines a nonselective beta-blocker, preferably carvedilol, with endoscopic band ligation; TIPS is the treatment of choice for rebleeding despite both — Baveno VIII consensus, 2026; Harrison 22e, pp. 317, 2714.
 
 ## AUTOIMMUNE ATROPHIC GASTRITIS
 

@@ -98,6 +98,8 @@ Definitions of constipation in older people in medical and nursing literature ha
 
 The Rome IV symptom criteria are useful in defining constipation in older people ( **Table 87-1** ). The Rome criteria overlap with constipation-predominant irritable bowel syndrome (IBS-C). Diagnostic criteria for IBS require recurrent abdominal pain at least one day per week in the last three months, associated with two or more of the following: abdominal pain related to defecation, change in frequency of stool toward infrequent, or change in form of stool toward harder stools. IBS-C subtype includes more than one-fourth of the defecations with Bristol stool types 1 or 2 and less than one-fourth of defecations with Bristol stool types 6 or 7 ( **see Figure 87-1** ).
 
+> Current practice (not the book): Rome V lowers the pain threshold for irritable bowel syndrome from at least 1 day a week to at least 3 days a month, and counts discomfort as well as pain; the pain must not be continuous. — Rome Foundation, Rome V, 2026; Krause et al., United European Gastroenterol J, 2026.
+
 ## Prevalence Of Constipation
 
 Constipation prevalence is between 12% to 19% in North America and the prevalence increases with age. A systematic review reported that approximately 63 million people in North America meet the Rome II criteria for constipation with a disproportionate number being older than 65. **Table 87-2** provides practice guidance screening and identifying risk factors based on evidence from epidemiological studies (prevalence, symptomatology, and risk factors) of constipation in older people.

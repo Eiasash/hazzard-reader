@@ -33,7 +33,7 @@ Recommendations carry three evidence grades: Level 1 (good), Level 2 (fair), and
 - Sensation of blockage
 - Manual maneuvers
 
-> Current practice (not the book): Rome IV and V require two or more features over the last 3 months, starting at least 6 months earlier. They use fewer than 3 spontaneous bowel movements weekly — Rome IV and V criteria.
+> Current practice (not the book): Rome IV and V require two or more features over the last 3 months, starting at least 6 months earlier, and count fewer than 3 spontaneous bowel movements weekly as one of them. For irritable bowel syndrome, Rome V replaces pain on at least 1 day a week with pain or discomfort on at least 3 days a month. <span class="study-source-link">— Rome Foundation, Rome V criteria, 2026; Krause et al., United European Gastroenterol J, 2026</span>
 
 **Clinical constipation** captures noncommunicative patients. It means a large hard or soft rectal fecal mass on exam, or colonic loading on radiograph.
 

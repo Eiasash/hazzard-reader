@@ -216,12 +216,6 @@
       "sha256": "5eee960448da78353cf45d14bc9676783e6dd6f2a6d96e98a8ca04ef671efa42",
       "source": "Hazzard 8e"
     },
-    "concept/cardiac-rehabilitation-referral-and-outcomes@e4853b950ac4d9141523d9b92017ce9562a027e5621dbf67d3c359af5eb2236f": {
-      "firstSix": "Meta-regression showed benefits in outcomes were",
-      "locator": "section: DATA COLLECTION AND ANALYSIS",
-      "sha256": "02709e47c01ad1c28213de2ee25657d72dd28ca23e7b021389109db9c5e18cd7",
-      "source": "guidelines/PubMed-34741536-Dibben-2021-Cochrane-exercise-based-cardiac-rehabilitation-CHD-abstract.txt"
-    },
     "concept/ckd-anemia-esa-initiation-and-ceiling@9d0621cecd10a4336fc9ebb05b3fa73b536f133659b5ec6f494ac2265edc8c9f": {
       "firstSix": "Suspend iron therapy during active infection",
       "locator": "PDF p. 96",
@@ -136108,12 +136102,6 @@
       "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
       "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
     },
-    "study/53s/sentence/2b103e93b897a7943b0f@2b103e93b897a7943b0fbb00e57badde416746448deff5a6b530cc3288ebe1cf": {
-      "firstSix": "7.0AnestheticManagement of thePatient ReceivingApixaban 7.1 We",
-      "locator": "PDF p. 17",
-      "sha256": "6efa4f0cac2dbad639a9d323f1f393dcbc9a0197de21b45c61da802d521bd7a4",
-      "source": "guidelines/ASRA-2018-4th-ed-Horlocker-regional-anesthesia-antithrombotic-therapy-RAPM.pdf"
-    },
     "study/53s/sentence/48892f87cfb18ebf3224@48892f87cfb18ebf32240f49e35c1d9fbec3cbf6304c5f825286f3955621f19e": {
       "source": "Hazzard 8e",
       "locator": "p. 743",
@@ -139072,12 +139060,6 @@
       "sha256": "b2878a6b21e45734fe31d895dee473dbed374d898a0fb5f1634e7178296780a2",
       "source": "guidelines/ASGE-2020-ACPO-volvulus-guideline-Naveed-GIE-fulltext.pdf"
     },
-    "study/87s/sentence/8754e6902b1c5ad0a2a2@8754e6902b1c5ad0a2a28661a91e13f1380b50008359b5025e2b34564ad8ccbe": {
-      "firstSix": "Diagnostic criteria Must include two or",
-      "locator": "section: C2. Chronic Constipation",
-      "sha256": "97fb736247a4428808d2715f3f03f443538de4df7008c4cd4829077387cf08ed",
-      "source": "guidelines/RomeFoundation-Rome-V-criteria-page.html"
-    },
     "study/87s/sentence/878c12f279ecd3a61c84@878c12f279ecd3a61c84e3117667681f507f35fc842e12ec7d3a80f17223835e": {
       "firstSix": "Its magnitude is similar to a",
       "locator": "section: CONCLUSION",
@@ -139449,12 +139431,6 @@
       "locator": "p. 1439",
       "sha256": "7b2cd7b69c81e72a472479a0b08aceac8df7afd75875f9ead38a109f4d0c7fe7",
       "source": "Hazzard 8e"
-    },
-    "study/92s/sentence/8b33e012852f0edc1210@8b33e012852f0edc121093be6c9eba5f7ea4625a3c5d9ecba9e1660ab9224c70": {
-      "source": "guidelines/PubMed-29782209-Mohile-2018-ASCO-geriatric-oncology-guideline-JCO-abstract.txt",
-      "locator": "section: A(1).",
-      "firstSix": "Recommendations In patients 65 years receiving",
-      "sha256": "11ec68aa0d9967dea60b9ef8fe320f9e2060f629e49c9182742fc7efd17d4d78"
     },
     "study/92s/sentence/c75ababa4e7e00943b1a@c75ababa4e7e00943b1a48d80a7513e566e9d1a6191d00c4bf1f0a383048d5df": {
       "source": "Harrison 22e",
@@ -304810,6 +304786,120 @@
       "locator": "PDF p. 1",
       "sha256": "85af97e816ea6b0035379d87be7ab22b18b0e4a0f94ff248139d5375f5db0adf",
       "source": "guidelines/ADA-2027-S13-older-adults.pdf"
+    },
+    "concept/cardiac-rehabilitation-referral-and-outcomes@a626f6981a11a154d899dfe289a4c89c56a7d4d811c3aa0c916842ef36ed3776": {
+      "firstSix": "Meta-regression showed that most study-level characteristics",
+      "locator": "section: SYNTHESIS OF RESULTS",
+      "sha256": "1f3eddb2cbcbc5fe7d85e8fc0f6c00a08b7e33eb96c11b8f6e9e714b4232428a",
+      "source": "guidelines/PubMed-42754260-Dibben-2026-Cochrane-exercise-based-cardiac-rehabilitation-CHD-abstract.txt"
+    },
+    "flashcard/ch27-stent-clopidogrel@03f1189e0faa6ca74a4fe56b26d79e140dcae05ec1c7f69ba83cb6ba4f33b3af": {
+      "firstSix": "TABLE 12 Duration of Antiplatelet Therapy",
+      "locator": "PDF p. 50",
+      "sha256": "d5bc2d19ab75a4dc154281ff1092f7ee412dce347d97d78ab7b43022088bf74e",
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf"
+    },
+    "flashcard/ch27-stress-modality@19ce2e350882a1bc3a70ef73b2edf8be2dbea260ca9cfe56b9b63ebeb20ee411": {
+      "firstSix": "For patients undergoing elevated-risk NCS with",
+      "locator": "PDF p. 19",
+      "sha256": "cb69986a580932776a2dd8c024ff4a3da1e65334a6bd964d0344e4f29661386f",
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf"
+    },
+    "flashcard/ch53-anesthetic-choice@b0ca6c173bcd2386824f84cd7c7bc0d08e863e56c069adf21ded261da9d00ae5": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "flashcard/ch85-study-18@73d2071088bba96fcff7919aa2cac3c9ad408822d2e2e2df6cdc625421396a59": {
+      "firstSix": "In patients with a history of",
+      "locator": "PDF p. 8",
+      "sha256": "ca446147bcbaea9e49661e8de35a5c6962ff0cc9ec0adcec321f025618519ef1",
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
+    },
+    "study/27s/row/fbbf172a13877a24839b@fbbf172a13877a24839b2d9c4a26ce193602d0c821aca2a9a7e8c1312285b3f0": {
+      "firstSix": "For patients undergoing elevated-risk NCS with",
+      "locator": "PDF p. 19",
+      "sha256": "cb69986a580932776a2dd8c024ff4a3da1e65334a6bd964d0344e4f29661386f",
+      "source": "guidelines/AHA-ACC-2026-perioperative-noncardiac-surgery-guideline-Thompson-JACC-88-1543.pdf"
+    },
+    "study/28s/sentence/c28aa655ae215eafc075@c28aa655ae215eafc07573927642c68c5af9016cd8d125a5e64f16f71039fa6d": {
+      "firstSix": "The TT is highly sensitive to",
+      "locator": "PDF p. 6",
+      "sha256": "97b3a29e94817ea71d12f1833fa7ad4a997f78ba0a0fa489af9b2fe8744111bc",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/28s/sentence/e517c9a35e090c0b88bd@e517c9a35e090c0b88bd694240bcc5c08673ecda22c3aba6f537a03fd8656e27": {
+      "firstSix": "We suggest that a residual apixaban",
+      "locator": "PDF p. 8",
+      "sha256": "3bb4e0f4866b8df6c55b4aa0492cf645008a969cb7aa34741ef60ab59fd8a33c",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/30s/sentence/5b94213b0a27060b6a3a@5b94213b0a27060b6a3a7a979c8b3d3b39d9320882b38ff7502745e6496b45c4": {
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "locator": "PDF p. 2",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
+    },
+    "study/31s/sentence/df50097622baeedcfc37@df50097622baeedcfc37402c4da5bdd5b10dd12a97b963cd25b61ca7f22c2be0": {
+      "firstSix": "Avoid using prescription appetite stimulants or",
+      "locator": "PDF p. 2",
+      "sha256": "8fc20ecc2f4185e2590e2f491b52652b502f456a10e8f37e80b681a425df3340",
+      "source": "guidelines/AGS-2015-Choosing-Wisely-ten-things-revised.pdf"
+    },
+    "study/34s/sentence/0676b508a26e61d914b6@0676b508a26e61d914b68cfd74e242e935defca0ab63677e3d4431b61b210ded": {
+      "firstSix": "RR for dementia 95 CI Risk",
+      "locator": "PDF p. 23",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979",
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf"
+    },
+    "study/34s/sentence/ffe0100e9d40f12b0563@ffe0100e9d40f12b056339fbb3e96301b6237710f7ebc1ad3e3902c0f1a01fad": {
+      "firstSix": "n engl j med 390 16",
+      "locator": "PDF p. 2",
+      "sha256": "895d9112a86ab16b68ef4222293df4b7f1c85699879c4f3361abeb1070c1e61b",
+      "source": "exam-cited/Hearing - Age-related hearing loss NEJM 2024.pdf"
+    },
+    "study/53s/row/e4315b224e9cb2b9e95e@e4315b224e9cb2b9e95e3b3e46b8cb32ea99a27b6e6747306d3474e7d6e03894": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/53s/row/f082b7cfff7ffb83e82c@f082b7cfff7ffb83e82c0a7bcf4415a1e40caceae4af1cd54594a48adaa3838d": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/53s/sentence/7ec8053de2ed589ad65f@7ec8053de2ed589ad65f04c53eb738694490d618192c8f17e0e78037b53c3dc7": {
+      "firstSix": "doi 10.1136/rapm-2024-105766 Special article while therapeutic",
+      "locator": "PDF p. 8",
+      "sha256": "255761ef2b5fcca9f4eddc2e9d80d58dff14492eea7155d253c3385a9ad34483",
+      "source": "guidelines/ASRA-2025-5th-ed-Kopp-antithrombotic-regional-anesthesia-RAPM.pdf"
+    },
+    "study/85s/sentence/004682354b7f35b8fef2@004682354b7f35b8fef23036c28b2ec6631ad724263c73a6aff9e3bd3e4ef962": {
+      "firstSix": "In patients with a history of",
+      "locator": "PDF p. 8",
+      "sha256": "ca446147bcbaea9e49661e8de35a5c6962ff0cc9ec0adcec321f025618519ef1",
+      "source": "guidelines/Baveno-VIII-2026-portal-hypertension-consensus-JHepatol-85-993.pdf"
+    },
+    "study/87s/sentence/7e8f73072a436dfa7a0d@7e8f73072a436dfa7a0df3969907517e401da2b24c33e76875dfcaf164460ece": {
+      "firstSix": "TABLE 2Key changes from Rome IV",
+      "locator": "section: Bowel Disorders",
+      "sha256": "5a36287cac56882d1cf42f40e23c764e714f38469801b0b9bc1acebfb5942467",
+      "source": "guidelines/PMC13653318-Krause-2026-Rome-V-criteria-for-adults-whats-new-UEGJ-fulltext.xml"
+    },
+    "study/87s/sentence/f651c9daed0412e26ff5@f651c9daed0412e26ff5b53e2c0dbf0b8561fb60592c0579658ebfae039934f0": {
+      "firstSix": "Diagnostic criteria Must include two or",
+      "locator": "section: C2. Chronic Constipation",
+      "sha256": "97fb736247a4428808d2715f3f03f443538de4df7008c4cd4829077387cf08ed",
+      "source": "guidelines/RomeFoundation-Rome-V-criteria-page.html"
+    },
+    "study/92s/sentence/6eb921abc71cc2542a3a@6eb921abc71cc2542a3a71d59fe8d11f9d70b530165f573401e3c0f7fd54ec09": {
+      "firstSix": "RECOMMENDATIONSThe Expert Panel reiterates its overarching",
+      "locator": "section: Abstract",
+      "sha256": "5269bd122738906c7f7bffab290e14e972a9eadc2d824cd6fcd8cadd5f45a835",
+      "source": "guidelines/PMC12803700-ASCO-geriatric-oncology-2023-fulltext.xml"
     }
   },
   "corrections": {
@@ -307646,8 +307736,8 @@
       "issue": "check-concepts#8"
     },
     "concept/cardiac-rehabilitation-referral-and-outcomes": {
-      "change": "93f2c61ed930c7310b750d538725b12075e0d6dc7f9931f20ed22489fd72c3bf",
-      "issue": "check-concepts#71"
+      "issue": "editions-2512/concept-cardiac-rehabilitation-referral-and-outcomes",
+      "change": "a94ccbb0f0c95bb8f6844e6ea0a36e8f7f61f33c937ad06578fcdc1f3cf48f19"
     },
     "concept/ckd-anemia-esa-initiation-and-ceiling": {
       "change": "3dc4a1bdfeb8d9a8b9901bb7b2433c65071781c7d5004a302a11e826679237ec",
@@ -308454,8 +308544,8 @@
       "change": "d5a3527dbe74283ef731dd7d3338b5b20c842bc1b11c496ad54c63ed486adf09"
     },
     "study/28s": {
-      "issue": "hazzard-study#ch28",
-      "change": "10bde012998752cb9ea4a955ef0522af301afd9626ea89a86b95bcf684081df5"
+      "issue": "editions-2512/study-28s",
+      "change": "f6825f0446b35e52f156844f57201827d3eb84f784faabd8c70a39a0f3582983"
     },
     "study/43s": {
       "change": "ab918f30dfff5fa4cdefb48af9f3f5baeb2e7760c7a428a478951cd39a631e52",
@@ -308510,8 +308600,8 @@
       "issue": "numbers-n1#98/100"
     },
     "study/85s": {
-      "issue": "hazzard-study#ch85",
-      "change": "7dee69c653a8590a970e72d6d4ad7ba489e98bbfd7402a3251f396eaf3baf3b3"
+      "issue": "editions-2512/study-85s",
+      "change": "7415bdb2a6f0ee523ee5b5eefb791182e4180b1049dd2dea72ab7f01d01fae91"
     },
     "study/88s": {
       "issue": "agystudy/study/88s",
@@ -308810,8 +308900,8 @@
       "change": "113bd8fd9193fdb08079a5cacc896afb3f6128efbe288970740a43dbd45f59ab"
     },
     "study/53s": {
-      "issue": "agy-area6#1",
-      "change": "e384281ef71380582c7981cd24f3c618357f9cc2154a73e6536f8bdb4ec69077"
+      "issue": "editions-2512/study-53s",
+      "change": "fb14a4124e33f0161d4c56701053cc8ce6c70df84671cc269ec40165b57af164"
     },
     "study/59s": {
       "issue": "agy-area6#2",
@@ -308858,8 +308948,8 @@
       "change": "8fb44ff88e9abe46029d1277f231a1f1c2cb4c44ff011bb5af1198319bdd0d3c"
     },
     "study/92s": {
-      "issue": "hazzard-study#ch92",
-      "change": "8f4ab535d2d92d2afc2947c3cca4d600be5ab05f933822529fb24f09b8082855"
+      "issue": "editions-2512/study-92s",
+      "change": "90d6154a0111df2f1dad56ceb8dc5ed0a87ad474aa1f6abd0f5c270ccbbda0b7"
     },
     "study/95s": {
       "change": "40904b114c4f0060ce0eb94605f649672a2be25e8fd78a0126bcdd1ab070088c",
@@ -309174,12 +309264,12 @@
       "change": "986a53df7799bc78fc1405a41c0e10b01de9accc14904236d693c4e645532fd5"
     },
     "study/27s": {
-      "issue": "hazzard-study#ch27",
-      "change": "1594be19cd832d83d6494dd94786502214524c99c089a1180e06d0f2cca749f2"
+      "issue": "editions-2512/study-27s",
+      "change": "75da712498885162f96cd41732232c82f3ea9bcb88d8df579aeed57c8089d314"
     },
     "study/30s": {
-      "issue": "hazzard-study#ch30",
-      "change": "c3725aa6ae81884d2860a056723b813a875fbcbc7a96b118d61236f842cf50d0"
+      "issue": "editions-2512/study-30s",
+      "change": "2429b9a9e63d9f191d608be53f9f61552cb93216cab9403b8bc17076b971d028"
     },
     "study/33s": {
       "issue": "hazzard-study#ch33",
@@ -309234,8 +309324,8 @@
       "change": "5cbdbcf58da7ca1823605a95412bfcbddf7ecc5d61955f76e1598ea48c8fcc23"
     },
     "study/87s": {
-      "issue": "agystudy-b1-study-87s",
-      "change": "6b40f44de366a70af73e17171db49788c25e51e26e9b8d61b56091b13a242ee4"
+      "issue": "editions-2512/study-87s",
+      "change": "e2ac45579854e93b6b016d2003aa292620886eae4a371cf3a2279543b913b10c"
     },
     "study/90s": {
       "issue": "hazzard-study#ch90",
@@ -309526,8 +309616,8 @@
       "change": "5940f23e1655a6140c122e6aae16c4853a1dc6619ff23d7b2c772478213b236e"
     },
     "flashcard/ch53-anesthetic-choice": {
-      "issue": "r2-fc#68",
-      "change": "a9eab917fd2c3f20928a87ffdd46f4ee5e07704fc70f6d7a4dade39bb002bc1d"
+      "issue": "editions-2512/flashcard-ch53-anesthetic-choice",
+      "change": "c6cf7d238682c6acdbea5808afb1286bd68a35e84e1d5654356c17fb001aa0a9"
     },
     "flashcard/ch53-nail-or-sliding-screw": {
       "issue": "r2-fc#65",
@@ -336764,6 +336854,26 @@
     "question/pq-f6b9af67b02c2d05": {
       "change": "7f353e9af77919779f17aedd25ff57412fe6c4d0b53620e449204c79bdf27ff3",
       "issue": "Harrison-review-originals-2412"
+    },
+    "study/34s": {
+      "issue": "editions-2512/study-34s",
+      "change": "a830a699e09e59a503007967c8cba2825045453068c21f5e1a705b7a2fb2e87e"
+    },
+    "study/31s": {
+      "issue": "editions-2512/study-31s",
+      "change": "633997ead20f291a3a062ddbfecb189f81a8c58a12d1f25b951313d517558011"
+    },
+    "flashcard/ch27-stent-clopidogrel": {
+      "issue": "editions-2512/flashcard-ch27-stent-clopidogrel",
+      "change": "c2ceeb6806c80b9720f70c2901bd8d7ea94ea1b50ce0e8e36180099a82f6228b"
+    },
+    "flashcard/ch27-stress-modality": {
+      "issue": "editions-2512/flashcard-ch27-stress-modality",
+      "change": "8753a3cca02d57f43be9dc7da98e68d40440528669d96c9057fe59686a939345"
+    },
+    "flashcard/ch85-study-18": {
+      "issue": "editions-2512/flashcard-ch85-study-18",
+      "change": "1bc7fd2ecd4e1c744b35277e2386270452bcefe3fbca12aaef335527edd61ba1"
     }
   }
 }

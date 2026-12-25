@@ -3771,7 +3771,7 @@
     "questionIds": [
       "mcq-7b6cc300fca7b2feb736490d"
     ],
-    "sourceLabel": "Teaching passage · AHA/ACC 2024, §4.3, p. e367"
+    "sourceLabel": "Teaching passage · AHA/ACC perioperative guideline, stress testing"
   },
   {
     "id": "ch27-stent-clopidogrel",
@@ -3783,7 +3783,7 @@
     "questionIds": [
       "mcq-0bc3f87851eec6c1dbe14f6a"
     ],
-    "sourceLabel": "Teaching passage · AHA/ACC 2024, §7.5, Table 12"
+    "sourceLabel": "Teaching passage · AHA/ACC perioperative guideline, antiplatelet timing"
   },
   {
     "id": "ch27-stroke-mace",
@@ -4712,7 +4712,7 @@
     "id": "ch53-anesthetic-choice",
     "chapter": "53",
     "front": "An older adult taking apixaban needs hip surgery. Does choosing spinal anesthesia confer a survival advantage?",
-    "back": "No demonstrated mortality advantage. Stop apixaban 72 hours before neuraxial block (guided by dose and timing); surgical bleeding risk still applies to general anesthesia.",
+    "back": "No demonstrated mortality advantage. Stop apixaban taken for atrial fibrillation at least 72 hours before neuraxial block; surgical bleeding risk still applies to general anesthesia.",
     "page": 797,
     "anchor": "exam-p797-mcq-10163f2b99f5abe875d7d917",
     "questionIds": [
@@ -20680,7 +20680,7 @@
     "id": "ch85-study-18",
     "chapter": "85",
     "front": "How is variceal rebleeding prevented?",
-    "back": "Current: nonselective beta-blocker (propranolol, nadolol, carvedilol) plus band ligation (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)",
+    "back": "Current: nonselective beta-blocker, preferably carvedilol, plus band ligation (TIPS if rebleeding recurs); book used banding alone (beta-blockers unestablished). (pp. 1334–1335)",
     "questionIds": [],
     "recallKeys": [
       "85s:18"

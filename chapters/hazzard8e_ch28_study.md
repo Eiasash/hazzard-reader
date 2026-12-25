@@ -106,9 +106,9 @@ Hip fracture data show no clear mortality or delirium advantage for regional ane
 
 Anticoagulants and antiplatelets raise **epidural hematoma** risk during neuraxial blocks. This risk also applies to paravertebral, deep plexus, and noncompressible peripheral nerve blocks. Safe planning coordinates drug cessation, warfarin bridging when indicated, catheter timing, half-lives, and organ clearance.
 
-Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes. Among the direct oral anticoagulants, kidney function matters most for dabigatran (>80% renal excretion) and much less for apixaban (about 27% renal clearance), per ASRA 2018.
+Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes. Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>.
 
-> Current practice (not the book): Stop high-dose apixaban at least 72 hours, and low-dose apixaban (2.5 mg twice daily for prophylaxis) at least 36 hours, before a neuraxial or deep plexus block. If less time has passed after a high dose, a plasma level <30 ng/mL or anti-Xa activity ≤0.1 IU/mL is acceptable — ASRA fifth edition (Kopp et al.), 2025.
+> Current practice (not the book): Stop high-dose apixaban at least 72 hours, and low-dose apixaban (2.5 mg twice daily for prophylaxis) at least 36 hours, before a neuraxial or deep plexus block. If less time has passed after a high dose, a plasma level <30 ng/mL or anti-Xa activity ≤0.1 IU/mL is acceptable<span class="study-source-link"> — ASRA fifth edition (Kopp et al.), 2026</span>.
 
 ### Monitored anesthesia care
 
@@ -116,7 +116,7 @@ Minor procedures include colonoscopy, transesophageal echocardiography (TEE), an
 
 Match airway management to procedure length and patient tolerance. GA may be the better choice when patients cannot cooperate, prefer not to stay awake, or need a longer procedure.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p388">388–389</a>; ASRA guidelines, fourth edition, 2018</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p388">388–389</a>; ASRA guidelines, fourth edition, 2018, and fifth edition, 2026</p>
 
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
@@ -336,7 +336,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 | ACT 250 seconds | Target activated clotting time (ACT) while the catheter is in the left atrium | — |
 | 90% in LAA | Share of left atrial thrombi in atrial fibrillation that sit in the left atrial appendage (LAA) | — |
 
-<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a>; ESAIC neuromuscular blockade guideline, 2023; American Society of Regional Anesthesia and Pain Medicine (ASRA) guidelines, 2018 and 2025; AGS Beers Criteria, 2023</p>
+<p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a>; ESAIC neuromuscular blockade guideline, 2023; American Society of Regional Anesthesia and Pain Medicine (ASRA) guidelines, 2018 and 2026; AGS Beers Criteria, 2023</p>
 
 ## Israeli context
 
