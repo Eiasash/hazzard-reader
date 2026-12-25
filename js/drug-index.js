@@ -60,7 +60,7 @@ window.HazzardDrugs = (() => {
     const title=p=>titleOf.get(String(p.chapter).replace(/s$/,''))||'';
     const score=p=>4*(named.test(p.section||'')||startsNamed.test(p.excerpt||'')||!!p.image)+
       3*([...stems(title(p))].some(word=>classWords.has(word))||most>=2&&perChapter.get(p.chapter)===most)+
-      THERAPY.test(title(p))+(p.pageArt||[]).some(asset=>/_(?:table|figure)/i.test(asset));
+      THERAPY.test(title(p))+(p.pageArt||[]).some(asset=>typeof asset!=='string'||/_(?:table|figure)/i.test(asset));
     return passages.map((p,i)=>({p,i,s:score(p)})).sort((a,b)=>b.s-a.s||a.i-b.i).map(x=>x.p);
   }
   function passageURL(p) {
@@ -74,6 +74,12 @@ window.HazzardDrugs = (() => {
   }
 
   function artInfo(asset){
+    if(typeof asset!=='string'){
+      const kind=asset.figure?'figure':'table',number=asset[kind];
+      const label=(asset.figure?'Figure ':'Table ')+number;
+      const href=passageURL({chapter:asset.chapter,anchor:'book-'+kind+'-'+number});
+      return {key:kind+':'+number.toLowerCase(),label,rank:3,href};
+    }
     const named=String(asset||'').match(/_(table|figure)-?(\d+[-.][\da-z]+)(?:[-_.])/i);
     if(!named)return {key:'raw:'+String(asset||'').toLowerCase(),label:'Page image',rank:0};
     const rawNum=named[2].replace('.','-');
@@ -235,22 +241,23 @@ window.HazzardDrugs = (() => {
           const seenArt=new Map();
           for(const asset of p.pageArt||[]){
             const info=artInfo(asset),prev=seenArt.get(info.key);
-            if(!prev||info.rank>prev.rank)seenArt.set(info.key,{asset,label:info.label,rank:info.rank});
+            if(!prev||info.rank>prev.rank)seenArt.set(info.key,{asset,...info});
           }
-          for(const {asset,label} of seenArt.values()){
-            const imageLink=el('a','Open '+label);
-            imageLink.href='chapters/'+encodeURIComponent(asset);
-            imageLink.dataset.drugPageArt=label;
-            imageLink.addEventListener('click',event=>{
+          for(const {asset,label,href} of seenArt.values()){
+            const artLink=el('a','Open '+label);
+            row.append(artLink);
+            if(href){artLink.href=href;continue;}
+            artLink.dataset.drugPageArt=label;
+            artLink.href='chapters/'+encodeURIComponent(asset);
+            artLink.addEventListener('click',event=>{
               if(event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0||!window.HazzardOpenZoom)return;
               event.preventDefault();
               const img=new Image();img.alt=label;
               img.onload=()=>{img.onload=null;window.HazzardOpenZoom(img);};
-              img.onerror=()=>{location.href=imageLink.href;};
-              img.src=imageLink.href;
+              img.onerror=()=>{location.href=artLink.href;};
+              img.src=artLink.href;
               if(img.complete&&img.naturalWidth){img.onload=null;window.HazzardOpenZoom(img);}
             });
-            row.append(imageLink);
           }
         }else row.append(el('blockquote', (p.image ? 'Table entry · ' : '') + excerpt, 'drug-excerpt content-note'));
         return row;

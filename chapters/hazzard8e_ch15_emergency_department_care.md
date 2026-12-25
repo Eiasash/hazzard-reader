@@ -90,6 +90,22 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 
 ![Table 15-2](hazzard8e_ch15_table-15-2_p209.webp)
 
+<!-- reading-only-table -->
+
+**Table 15-2 - Geriatric emergency department syndrome**
+
+| GERIATRIC SYNDROME | SAMPLE POLICY/PROTOCOL |
+|---|---|
+| Delirium | Identification of delirium risk, prevalent or incident delirium |
+| Dementia | Recognize dementia and caregiver capacity, link to resources |
+| Elder abuse | Pattern recognition for many forms of abuse or neglect |
+| Falls | Link high-risk fallers to available prevention resources |
+| Frailty | Document physiological reserve visit-to-visit |
+| Polypharmacy/medication safety | Evaluate risk/benefit of medications and interactions |
+| Vulnerability | Screen for increased risk of short-term returns, functional decline |
+
+<!-- /reading-only-table -->
+
 <a id="p210"></a>**[p. 210]**
 
 ![Table 15-3](hazzard8e_ch15_table-15-3_p210.webp)

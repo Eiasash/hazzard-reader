@@ -75,7 +75,6 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
  #tableViewer[data-layout=grid] thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
  #imageZoom .zoom-title {flex:0 0 100%;min-inline-size:0;overflow-wrap:anywhere;font:700 var(--type-control)/1.3 var(--ui);text-align:start}
  #imageZoom .zoom-title:not([hidden]) {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
- #imageZoom.printed-table-viewer .zoom-caption {display:none}
  body #reader #copy table:not(.phone-records,.visual-grid) :is(td,th),body #tableViewer table:not(.phone-records,.visual-grid) :is(td,th) {
    font-size:max(13px,.9em); line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
  }

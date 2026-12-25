@@ -105,7 +105,7 @@ window.HazzardEvidence = (() => {
       }
       marker.dataset.readerMetadata='exam';
       if(boundary)boundary.insertNode(marker);
-      else if(node.tagName==='IMG')node.before(marker);
+      else if(node.tagName==='IMG'||node.hasAttribute('data-table-image-alias'))node.before(marker);
       else node.prepend(marker);
     }
     function findRangeTextOffset(haystack,needle){
@@ -120,7 +120,7 @@ window.HazzardEvidence = (() => {
       return -1;
     }
     let active,step=0;
-    for(const node of copy.querySelectorAll('a.pg,a[id^="p"],p,li,td,th,img,h2,h3,h4,h5,h6')){
+    for(const node of copy.querySelectorAll('a.pg,a[id^="p"],p,li,td,th,img,[data-table-image-alias],h2,h3,h4,h5,h6')){
       if(++step%100===0)await new Promise(r=>setTimeout(r,0));
       if(/^p\d+$/.test(node.id)||node.matches('a.pg')){
         active=wanted.get(Number(node.dataset.page||node.id.slice(1)));
@@ -164,7 +164,8 @@ window.HazzardEvidence = (() => {
         const p=active[index];
         let boundary;
         if(p.imageFile){
-          if(node.tagName!=='IMG'||(node.dataset.src||node.getAttribute('src')||'').split('/').pop()!==p.imageFile)continue;
+          const file=node.dataset.tableImageAlias||(node.tagName==='IMG'&&(node.dataset.src||node.getAttribute('src')||'').split('/').pop());
+          if(file!==p.imageFile)continue;
         }else if(p.rangeText){
           if(findRangeTextOffset(text,p.rangeText)<0)continue;
           // During reflow a printed page marker can sit inside a paragraph.

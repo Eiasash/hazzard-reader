@@ -246,6 +246,19 @@ When conducting assessments that consider social determinants of health, there a
 
 *TABLE 6-1 ■ LIFE STORY PROMPTS WITH SOCIAL DETERMINANTS OF HEALTH SCREENING TAILORED TO OLDER ADULTS*
 
+<!-- reading-only-table -->
+
+| EXAMPLE LIFE STORY PROMPTS | SOCIAL DETERMINANTS OF HEALTH EXAMPLES |
+|---|---|
+| *“Tell me about your childhood.”*<br>*“Could you share more about your early adulthood?”* | • Education<br>• Neighborhood/built environment context<br>• Residential segregation<br>• Family and social support<br>• Employment and work environment |
+| *“Can you tell me more about your family?”*<br>*“Do you provide care for any family or friends?”* | • Family and friend network<br>• Social support, loneliness<br>• Family stress<br>• Caregiving status |
+| *“Can you describe your house?”*<br>*“Tell me more about your neighborhood.”* | • Accessibility to health care, healthy foods, and transportation<br>• Housing quality, stability, and safety<br>• Neighborhood disadvantage<br>• Environmental conditions |
+| *“What does your day-to-day life right now look like?”*<br>*“Is there anything that you would like to be doing in your day-to-day life that you are not doing right now? Why might that be?”* | • Neighborhood safety<br>• Housing instability and quality<br>• Poverty<br>• Food insecurity<br>• Caregiving status<br>• Social network |
+| *“How easy or hard is it for you to care for your health right now?”*<br>*“What might be getting in the way?”* | • Access to affordable insurance, primary care provider, transportation<br>• Poverty<br>• Language and literacy needs<br>• Health beliefs and cultural factors |
+| *Additionally, if not routinely collected, asking open-ended questions around the items to the right can also provide crucial information to inform intervention.* | • Self-identified race, ethnicity, gender, and sex identities<br>• Immigration<br>• Religious or spiritual beliefs/practices<br>• Coping style<br>• Health behaviors |
+
+<!-- /reading-only-table -->
+
 - Comprehensive assessment of social determinants of health and use of a life-story approach may heighten awareness of barriers that older adults may face to their health and of lifelong stressors that may be shaping current status. Be ready to meet newly identified older adult needs by:
   - Partnering with community-based organizations to streamline referrals
   - Integrating mental health services to address lifelong stressors and trauma

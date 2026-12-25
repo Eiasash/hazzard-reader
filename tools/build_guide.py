@@ -306,12 +306,13 @@ def steps(page, url):
            'In a full-screen table, tap Grid to compare values side by side. Use Fit to see the whole table or switch to Cards to read one row at a time.',
            410, [control('#tableViewer .table-views [data-layout=grid]')])
 
-    go('?chapter=59&chapterTop=1')
-    control('#copy .open-printed-table:visible').click()
-    page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
-    yield ('Enlarge a printed table',
-           'Tap Printed page under a text table, or Full screen for a photograph. Use Next and Prev for extra pages. Tap Actual size to enlarge and Fit to see the whole page. Figures and question pictures open the same way with a tap. Turn the phone sideways for more room.',
-           366, [(control('#imageZoom .zoom-actual'),'below-right')])
+    go('?chapter=76&chapterTop=1')
+    figure=page.locator('figure.reading-table-frame').filter(has_text='Figure 76-4').first
+    figure.locator('.open-table').click()
+    page.locator('#imageZoom[open]').wait_for()
+    yield ('Enlarge a figure',
+           'Tap Full screen on a figure, or tap its picture. Use Actual size to enlarge it and Fit to see the whole image. Question pictures open the same way. You can turn the phone sideways for more room.',
+           632, [(control('#imageZoom .zoom-actual'),'below-right')])
 
     go('?chapter=50', 1500)
     target = page.evaluate(r"""async () => {

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1020",
+      "date": "2026-12-25",
+      "changes": [
+        "Book and Summary tables use readable text. Open Full screen to compare columns, and Show all rows to read the rest of a longer table.",
+        "Saved table links and the links to full Book tables open the typed table.",
+        "The offline copy no longer includes photographs replaced by typed tables. Figures and official question pictures stay available."
+      ]
+    },
+    {
       "version": "v1019",
       "date": "2026-12-25",
       "changes": [

@@ -76,6 +76,43 @@ Loneliness, however, is unlikely to be an adaptive coping mechanism. Someone can
 
 > *FIGURE 65-2. (Continued)*
 
+<!-- reading-only-table -->
+
+**PHQ-9 Instructions for Use**
+
+**Scoring of PHQ-9 Depression Assessment**
+
+Calculate the Total Number of Symptoms: Add the total number of symptoms in Questions 1-8 indicated by the patients as having experienced “more than half the days” or “nearly every day.” Add an additional point if the patient answered question 9 [Suicidality Question] “several days,” “more than half the days” or “nearly every day.”
+
+**Total Number of Symptoms:**
+
+Calculate the Total (Severity) Score: Multiply the assigned point values by the number of responses given by the patient in each frequency column. Add these together to calculate the Total Score, which represents the severity of the symptoms:
+
+“Several days” _____ × 1 = _____ a<br>
+“More than half the days” _____ × 2 = _____ b<br>
+“Nearly every day” _____ × 3 = _____ c<br>
+Total Score (a + b + c): ____________
+
+<!-- typed-figure: hazzard8e_ch65_figure65-2.webp -->
+**Figure 65-2 — Using the PHQ-9 for Diagnostic Assessment**<a id="book-figure-65-2b"></a>
+
+| Symptoms | Provisional Diagnosis | Treatment Recommendation* |
+|---|---|---|
+| 1 to 4 symptoms (from gray areas on questions 1-9) plus functional impairment (#10) | Other | -Reassurance and/or supportive counseling<br>-Education to call if deteriorates |
+| 2 to 4 symptoms (from gray areas on question 1-9), plus question 1 or 2, plus functional impairment (#10) | Minor depression | -Watchful waiting<br>-Supportive counseling<br>-If no improvement after one or more months use antidepressant or brief psychotherapy |
+| 3 to 4 symptoms (from gray areas on questions 1-9), plus question #2 (mood) with symptoms of 2 years, plus functional impairment (#10) | Chronic depression (probably) dysthymia | -Antidepressant and/or psychotherapy |
+| 5 symptoms (from gray areas on questions 1-9), plus questions 1 or 2, plus functional impairment (#10) | Major depression<br>(severity score)<br>**Moderate**<br>(PHQ-9 score of 15 to 19)<br>**Severe**<br>(PHQ-9 score of 20) | **For moderate**<br>-Patient preference for antidepressant and/or psychotherapy<br>**For severe**<br>-Antidepressants alone or in combination with psychotherapy |
+
+\*Additional treatment considerations: Referral or comanagement with mental health specialty provider for patients with:
+
+- High suicide risk
+- Bipolar disorder
+- Inadequate treatment response
+- Complex psychosocial needs and/or
+- Other active mental disorders
+
+<!-- /reading-only-table -->
+
 > *[sic — Figure 65-2 labels a score of 15 to 19 “Moderate” and 20 “Severe” and prints “5 symptoms” for major depression; the chapter's own text, p1012, puts major depression at a score of 10 or higher, and the PHQ-9 developers' bands are 10–14 moderate, 15–19 moderately severe and 20–27 severe, with five or more symptoms for major depression. The minor-depression row adds an antidepressant after one or more months, while the chapter's own text, p1012 and p1015, finds no evidence of antidepressant benefit in minor or subsyndromal depression.]* [Kroenke 2001, PHQ-9 validity](https://doi.org/10.1046/j.1525-1497.2001.016009606.x).
 
 <p data-content-block="how-to-read"><strong>How to read the Patient Health Questionnaire-9 (PHQ-9)</strong></p>

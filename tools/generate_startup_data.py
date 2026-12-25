@@ -246,7 +246,7 @@ def _search_parts(src, catalog, write):
     emit("data/mcq/search", [questions[i:i + 256] for i in range(0, len(questions), 256)], question_text)
 
 
-def generate(out, paths):
+def generate(out, paths, typed_chapter_plates=None):
     if __package__:
         from .generate_question_data import clean_question
         from .build_exam_references import compute_exam_shares
@@ -264,6 +264,9 @@ def generate(out, paths):
     lookup = []
     buckets = {}
     for drug in drugs:
+        for passage in drug["passages"]:
+            if typed_chapter_plates and passage.get("pageArt"):
+                passage["pageArt"] = [typed_chapter_plates.get(photo, photo) for photo in passage["pageArt"]]
         aliases = list(drug.get("aliases", []))
         for brand in drug.get("israeliBrands", []):
             aliases.extend([brand.get("name"), brand.get("hebrewName"), *brand.get("searchNames", [])])

@@ -715,7 +715,7 @@ details.reader-long>summary bdi {
 .reading-copy .reading-revealed-target {display:revert!important}
 :is(#copy,#cramBody) .reading-plain {font-weight:400}
 :is(#copy,#cramBody) .reading-section-footer {display:flex;flex-wrap:wrap;align-items:center;gap:.3em 1em;margin:.5em 0 1em;max-width:72ch}
-#copy .reading-section-footer:not(:has(>.reading-sources:not([hidden]))) {margin-block:0}
+#copy .reading-section-footer:not(:has(>:is(.reading-sources,.reading-asked):not([hidden]))) {margin-block:0}
 :is(#copy,#cramBody) .reading-sources {display:inline;margin:0;color:var(--muted);font:400 var(--type-small)/1.6 var(--ui);overflow-wrap:anywhere}
 :is(#copy,#cramBody) .reading-sources :is(a,span) {display:inline;font:inherit;vertical-align:baseline}
 :is(#copy,#cramBody) .reading-sources a.source-item {color:var(--accent);text-decoration:underline;text-underline-offset:.15em}
@@ -1129,12 +1129,13 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 /* css/home-dashboard.css */
 /* Home and Progress share the same progress card. */
 body #desk.page {
+  --home-card-inset:15px;
   padding-block-start:calc(var(--active-header-height,var(--header-row,46px)) + var(--vv-top,0px) + 10px);
   color:var(--ink);background:var(--page);font-family:var(--ui)
 }
 body #desk .dashboard-resume {
   box-sizing:border-box;position:relative;flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
-  gap:0 10px;min-block-size:44px;margin:0;padding:12px var(--row-pad-inline);border:1px solid var(--line);
+  gap:0 10px;min-block-size:44px;margin:0;padding:12px var(--home-card-inset);border:1px solid var(--line);
   border-radius:var(--radius);background:var(--surface);color:var(--ink);text-decoration:none
 }
 #desk .dashboard-resume .eyebrow {grid-column:1;margin:0;letter-spacing:0;font:400 var(--type-small)/1.35 var(--ui);color:var(--muted)}
@@ -1189,7 +1190,7 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 #desk .home-guide-line {font:400 var(--type-small)/1.4 var(--ui);color:var(--muted)}
 
 #desk #homeRecent {padding-block-start:12px;overflow:hidden}
-#desk #homeRecent h2 {margin:0 var(--row-pad-inline) 4px}
+#desk #homeRecent h2 {margin:0 var(--home-card-inset) 4px}
 #desk #homeRecent ul {list-style:none;padding:0;margin:0}
 #desk #homeRecent li:nth-child(even) {background:var(--stripe)}
 #desk #homeRecent a {display:block;padding:5px 0;min-block-size:44px;font:700 var(--row-title-size)/var(--row-title-line) var(--ui);color:var(--title);text-decoration:none}
@@ -1198,7 +1199,7 @@ body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
 }
 :is(#desk,#statsViewport) .home-progress-card {flex:none;display:flex;flex-direction:column}
 #statsViewport .home-progress-title {display:none}
-#desk .home-progress-title {margin:4px 8px 10px}
+#desk .home-progress-title {margin:4px calc(var(--home-card-inset) - var(--s1)) 10px}
 #desk .home-coverage {gap:6px;padding-inline:4px}
 #desk .home-ring {inline-size:74px;white-space:normal}
 #desk .home-bar {gap:2px 4px}
@@ -1310,7 +1311,6 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
  #tableViewer[data-layout=grid] thead {position:sticky;inset-block-start:0;z-index:2;background:var(--surface)}
  #imageZoom .zoom-title {flex:0 0 100%;min-inline-size:0;overflow-wrap:anywhere;font:700 var(--type-control)/1.3 var(--ui);text-align:start}
  #imageZoom .zoom-title:not([hidden]) {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
- #imageZoom.printed-table-viewer .zoom-caption {display:none}
  body #reader #copy table:not(.phone-records,.visual-grid) :is(td,th),body #tableViewer table:not(.phone-records,.visual-grid) :is(td,th) {
    font-size:max(13px,.9em); line-height:1.4; padding:4px 6px; height:auto;min-height:0;vertical-align:top;
  }
@@ -1782,18 +1782,18 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
    The floor keeps a 13 px paragraph's citations above 10 px. Source lists keep caption type. */
 html body :is(#reader #copy,#panel #cramBody,#tableViewer,
   #mcqViewport .mcq-explanation,.mcq-stem,#flashcardAnswer,.cram-numbers) {
-  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former,thead th *) {
+  & :is(.inline-cite-group,.study-locator,.cite-line,.pg-cite,.cram-cite,.study-source-cite,.book-sic):not(.reading-source-former,thead th *,.reading-table-subject *) {
     font-size:var(--citation-size)!important;vertical-align:baseline;
     & :is(a,bdi,small,sup,span) {font-size:inherit!important;vertical-align:baseline}
   }
   & .inline-cite-group {line-height:inherit}
-  & .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]) {
+  & .inline-cite-group:has(a[href*="#book-table-"],a[href*="#book-figure-"]):not(.reading-table-subject *) {
     white-space:normal!important;
     &:not(:has(a[href*="#p"])) {font-size:var(--figure-citation-size)!important}
   }
   & :is(p,li,td,th,dd,dt,blockquote,figcaption,h2,h3,h4,.inline-cite-group)
     a:is([href*="#book-table-"],[href*="#book-figure-"]):not([data-standalone-link],[role=button],:has(img),
-      :is(nav,.rows,.clinical-sources,.study-question-row,.memory-aid-source,cite) a) {
+      :is(nav,.rows,.clinical-sources,.study-question-row,.memory-aid-source,.reading-table-subject,cite) a) {
     font-size:var(--figure-citation-size)!important;white-space:normal!important;
   }
 }
@@ -1938,11 +1938,17 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   &[open] > summary::after {content:"−"}
 }
 #copy .print-note {
-  display:inline-block;position:relative;vertical-align:super;
-  font:700 9px/1 var(--ui);background:none;border:0;color:var(--blue);
-  min-height:0;min-width:0;padding:0 2px;cursor:pointer;
+  --control-hit-height:0px;--control-hit-width:0px;
+  display:inline-block;position:relative;vertical-align:baseline;
+  inline-size:7px;block-size:1px;padding:0;border:0;background:none;
+  font:0/0 var(--ui);overflow:visible;cursor:pointer;
 }
-#copy .print-note::after {content:"";position:absolute;inset:-8px}
+#copy .print-note-inline {margin-inline-start:-4px}
+#copy .print-note::before {
+  content:"";position:absolute;inset-inline-start:1.5px;inset-block-end:7px;
+  inline-size:4px;block-size:4px;border-radius:50%;background:var(--blue);
+}
+#copy .print-note::after {content:"";position:absolute;inset:-16px -7px -4px}
 #copy .reading-practice-chapter {
   display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin:34px 0 14px;
   border-radius:var(--radius);background:var(--next);font:700 13px/19px var(--ui);color:var(--title);
@@ -1984,7 +1990,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--title);
     font:700 var(--small-size)/var(--small-line) var(--reading);
-    & :is(strong,b,em,a,p,span):not([data-marked]) {font:inherit;color:inherit}
+    & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
   & .table-actions {float:inline-end;display:flex;margin:-4px 0 -16px;margin-inline-start:8px;gap:0}
   & .table-actions button {
@@ -2017,13 +2023,16 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & :is(td,th) + :is(td,th) {border-inline-start:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child > * {border-block-end:0}
   & tbody tr:nth-child(even) {background:var(--stripe)}
+  & tfoot tr:not(:has(> :is(td,th):not([hidden]))) {display:none}
   & :is(thead th,.row-band) {
     background:var(--table-head);color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);vertical-align:middle;
   }
   & .row-name {font-weight:700}
   & :is(.reading-heading-piece,.reading-quantity) {white-space:nowrap}
-  & [data-table-heading-copy],&[data-omit-head] thead {display:none!important}
+  & [data-table-heading-copy]:not([data-mark-key],[data-marked],:has([data-mark-key],[data-marked]),.reading-revealed-target),
+  &[data-omit-head] thead {display:none!important}
   & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
+  & :is(td,th) img {max-inline-size:100%;height:auto}
   & :is(td,th) :is(ul,ol) {padding-inline-start:18px;margin:0}
   & :is(td,th) li+li {margin-block-start:5px}
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
@@ -2047,6 +2056,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr > :is([colspan]:not([colspan='1']),[data-wide-detail],.row-name,.row-band),& tr[data-row-name]::before {grid-column:1/-1}
   & tr > :is(td,th) {border-block-end:0}
   & tr > :has(> .cell-value) {border-block-start:1px solid var(--grid-line)}
+  & [data-field-break] {padding-block-start:8px;margin-block-start:8px;border-block-start:1px solid var(--grid-line)}
+  & span[data-field-break] {display:block;margin-block:8px;padding:0;block-size:0}
   & tr > [data-empty-detail] {display:none}
   & :is(.row-name,.row-band),& tr[data-row-name]::before {
     border-inline:0;border-block-end:0;padding:7px 8px;
@@ -2057,13 +2068,49 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
   & :is(colgroup,thead):not([hidden]) {display:none}
-  &[data-key-number-grid] tr > [data-column]::before {content:none!important}
+  &[data-columns="2"] > thead:not([hidden]) {
+    display:block;
+    & > tr {display:flex;flex-wrap:wrap}
+    & > tr > :is(th,td) {flex:1 1 0;min-inline-size:min-content}
+    & > tr > [colspan]:not([colspan="1"]) {flex-basis:100%}
+  }
+  &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);margin-bottom:6px;
     color:var(--title);font:700 var(--column-size)/var(--column-line) var(--reading);overflow-wrap:normal;
   }
 }
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .reading-row-locator {
+  display:block;margin-block-start:4px;
+  font:400 var(--type-small)/1.45 var(--reading);color:var(--muted);
+}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards :is(.row-name,.row-band) > .reading-row-locator {
+  margin:5px -8px -7px;padding:4px 8px;background:var(--surface);
+  border-block-start:1px solid var(--grid-line);
+}
+/* Each wound photograph follows its description at the full field width. */
+:is(#copy,#tableViewer) table.visual-grid[data-wound-figure] {
+  display:block;inline-size:100%;
+  & :is(thead,colgroup):not([hidden]) {display:none}
+  & :is(tbody,tr) {display:block}
+  & tbody tr > :is(td,th) {
+    box-sizing:border-box;display:block;inline-size:100%;border-inline:0;
+  }
+  & tbody tr > :first-child {
+    padding:7px 8px;border-block-end:0;background:var(--table-head);color:var(--title);
+    font:700 var(--row-title-size)/var(--row-title-line) var(--reading);
+  }
+  & tbody tr > [data-empty-detail] {display:none}
+  & tbody tr > [data-column]::before {content:none}
+  & img {display:block;inline-size:100%;max-inline-size:100%;block-size:auto}
+  & .wound-photo-caption {
+    margin-block-start:5px;color:var(--muted);font:400 var(--type-small)/19px var(--reading);
+  }
+}
 :is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards,[data-key-number-grid]) tr > :first-child {inline-size:33.333%}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-value>.row-band {display:block}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-image-alias {display:inline-block;inline-size:0;overflow:hidden}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}
 #tableViewer .table-scroll {padding-inline:12px}
 #copy .reading-guidance-link {
@@ -2161,7 +2208,7 @@ body #imageZoom[open] .zoom-bar {padding-inline:max(var(--s3),var(--safe-side))}
 dialog::backdrop {bottom:var(--sheet-floor)}
 /* A wide question image can fill the height next to its tools. */
 @media (min-width:560px) and (min-height:316px) and (max-height:460px) and (orientation:landscape) {
-  body:has(#mcqViewport.question-run:not([hidden])) #imageZoom[open]:not(.printed-table-viewer) {
+  body:has(#mcqViewport.question-run:not([hidden])) #imageZoom[open] {
     --zoom-tools:max(92px,6.5em);
     grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) var(--zoom-tools);
     padding-inline:var(--safe-side);box-sizing:border-box;

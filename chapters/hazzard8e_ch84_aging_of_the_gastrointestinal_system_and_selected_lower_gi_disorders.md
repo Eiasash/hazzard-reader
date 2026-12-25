@@ -260,6 +260,15 @@ Both lymphocytic and collagenous colitis occur most commonly in people in their 
 
 *TABLE 84-7 ■ INDICATIONS FOR FECAL MICROBIOTA TRANSPLANTATION FOR RECURRENT CLOSTRIDIUM DIFFICILE INFECTION*
 
+<!-- reading-only-table -->
+
+- ≥ 3 episodes of mild-to-moderate *Clostridium difficile* (CDI) and failure to respond to a 6- to 8-wk taper of vancomycin ± alternative antibiotic
+- ≥ 2 episodes of CDI resulting in hospitalization and associated with significant morbidity
+- Moderate CDI with no response to standard therapy for at least 1 wk
+- Possibly severe (even fulminant) CDI with no response to standard therapy for 48 h
+
+<!-- /reading-only-table -->
+
 <a id="p1306"></a>**[p. 1306]**
 
 ![Table 84-8](hazzard8e_ch84_table-84-8_p1306.webp)

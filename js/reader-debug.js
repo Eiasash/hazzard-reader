@@ -428,7 +428,7 @@
     ['#chapterSearch','chapters search'],['#notebookSearch','notebook search'],['#drugSearch','medicines search'],
     ['#findText','page search'],['[data-chapter-question-search]','question search'],['.question-search input','find questions'],
     ['.harrison-review-sheet input','Harrison search'],['.directory-topic-sheet input[type=search]','topic search'],
-    ['.reading-table-title','toggle table'],['.open-table,.open-printed-table','table viewer'],['.table-bookmark','bookmark'],
+    ['.open-table','table viewer'],['.table-bookmark','bookmark'],
     ['[data-layout=grid]','table grid'],['[data-layout=cards]','table cards'],['.table-close','close table'],['.table-fit','fit table'],
     ['.zoom-actual','actual size'],['.zoom-fit','fit image'],['.zoom-close','close image'],['.zoom-in,[data-zoom=in]','zoom in'],
     ['.zoom-out,[data-zoom=out]','zoom out'],['img[role=button]','open picture'],['a.pg','page link'],

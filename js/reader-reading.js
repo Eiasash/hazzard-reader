@@ -168,6 +168,12 @@ function hideRetiredRows(article){
   }
   return article;
 }
+function deferTablePhotos(html){
+  return html.replace(/<img\b[^>]*>/gi,tag=>{
+    if(!/(?:\balt="Table\s+\d|_table-?\d)/i.test(tag)||!tag.match(/\ssrc="/))return tag;
+    return tag.replace(/\ssrc="([^"]+)"/,' data-deferred-plate data-src="$1"');
+  });
+}
 async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   const id=String(chapter),entry=manifestChapters.find(e=>String(e.number)===id);
   if(!entry)throw Error(HazzardHealth.trouble.chapterUnavailable);
@@ -176,10 +182,10 @@ async function buildChapterElement(chapter,yieldSteps=false,readerPage=false){
   if(entry.preparedText){
     if(!layout?.html)throw Error('Chapter layout does not match this release');
     const article=document.createElement('article');
-    article.innerHTML=layout.html;
+    article.innerHTML=deferTablePhotos(layout.html);
     return hideRetiredRows(article);
   }
-  let html=HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages);
+  let html=deferTablePhotos(HazzardChapterContent.renderMarkdown(text,id,window.HazzardChapterImages));
   // The browser's lazy-load lookahead can fetch an entire Ham's gallery before
   // the reader sees it. Only start its plates when they enter the actual viewport.
   if(readerPage)html=html.replace(/(<img\b[^>]*?)\bsrc="(chapters\/hams8e_[^"]+)"/g,
@@ -1095,6 +1101,12 @@ function showResumeNotice(){
 }
 let notebookArrivalTimer,arrivalParts=[];
 function showNotebookArrival(parts,snippet=''){
+  const alias=parts.find(node=>node?.isConnected&&node.hasAttribute('data-table-image-alias'));
+  const typed=window.HazzardTables?.replacementFor(alias);
+  if(typed){
+    landOnMatch(typed.closest('.reading-table-frame')?.querySelector('.reading-table-title')||typed);
+    return true;
+  }
   const source=parts.filter(n=>n?.isConnected&&!n.closest('[data-reader-metadata]:not([data-reader-metadata="cram-panel"])'));
   const nodes=source.filter(n=>!n.closest('.exam-page-badge'));if(!nodes.length)return false;
   const lesson=nodes[0].closest('.law-lesson[hidden]');
@@ -1146,6 +1158,25 @@ function showNotebookArrival(parts,snippet=''){
   return true;
 }
 
+function openPairedNotebookMark(parts,markId){
+  const table=parts.map(node=>node.closest('table.visual-grid'))
+    .find(grid=>grid?.closest('.reading-table-frame[hidden]')?._pairedControl);
+  const control=table?.closest('.reading-table-frame[hidden]')?._pairedControl;
+  if(!control||!host.media)return false;
+  revealReading(control,{block:'center',inline:'nearest'});
+  const href=location.href;
+  // The route finishes its own viewer handling before opening this saved mark.
+  router.settled().then(()=>{
+    if(location.href!==href||!table.isConnected)return;
+    const parent=new URL(href);
+    parent.hash='';
+    // Back returns to the Summary action without replaying the mark arrival.
+    router.commitUI(parent,history.state||{},true);
+    host.media.showTable(table,markId);
+  });
+  return true;
+}
+
 function openNotebookBookmark(place){
   const unit=place.snippet?placeUnit(place,true):host.unitMap.get(place.unit);
   // Older chapter bookmarks can refer to the original edition label. Reveal
@@ -1156,6 +1187,8 @@ function openNotebookBookmark(place){
   if(!unit||!showNotebookArrival(unit.parts,original?place.snippet:''))return goToPlace(place);
 }
 function placePart(unit){
+  const typed=unit?.parts.map(part=>window.HazzardTables?.replacementFor(part)).find(Boolean);
+  if(typed)return typed;
   const el=unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
   // For printed plates the caption is now part of the image.
   return el?.closest('figcaption.caption-in-image')?.closest('figure')||el;
@@ -1316,8 +1349,10 @@ async function landAtSource(url,state,back,snap,reload){
     done=true;
   }
   else if(h.startsWith('hl-')&&(!url.searchParams.has('cardSource')||url.searchParams.get('cardSource').startsWith('hl:'))){
-    const savedParts=unitParts(h.slice(3)),cardId=url.searchParams.get('cardSource');
-    if(savedParts.length)done=showNotebookArrival(savedParts);
+    const markId=h.slice(3),savedParts=unitParts(markId),cardId=url.searchParams.get('cardSource');
+    if(savedParts.length){
+      done=(!url.searchParams.has('table')&&openPairedNotebookMark(savedParts,markId))||showNotebookArrival(savedParts);
+    }
     if(!done&&cardId){
       done=true;
       try{
@@ -1560,6 +1595,13 @@ async function loadArticle(id,force,isCurrent,superseded){
         if(host.unitMap.size>250){await macroYield();if(stale())return;}
         await host.chapterReader.decorateArticle(stale);
         if(stale())return;
+        // The typed frame replaces the image after its legacy unit is registered.
+        for(const alias of host.copy.querySelectorAll('[data-table-image-alias][data-unit]')){
+          const unit=host.unitMap.get(alias.dataset.unit);
+          if(!unit)continue;
+          const index=unit.parts.findIndex(part=>part.matches('img')&&part.dataset.unit===unit.id);
+          if(index>=0)unit.parts[index]=alias;
+        }
         // Section citations such as (§15(א)) read left-to-right inside Hebrew law text; isolated inside their units.
         if(id==='law'){await HazzardLoadScript('js/law-cards.js');if(stale())return;HazzardLawCards.isolateLocators(host.copy);}
      const chEntry=orderedChapters.find(c=>String(c.number)===baseChapterId(host.cid));

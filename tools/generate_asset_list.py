@@ -13,7 +13,13 @@ question_files = generate()
 from build_drug_index import build as build_drug_index
 build_drug_index()
 from generate_reading_material import reading_material
-reading_material()
+material = json.loads(reading_material().read_bytes())
+typed_chapter_plates = {
+    filename: {'chapter': number.split('-', 1)[0], kind: number}
+    for chapter_material in material.values()
+    for key, kind in (('typedPhotoFiles', 'table'), ('typedFigureFiles', 'figure'))
+    for filename, number in chapter_material.get(key, {}).items()
+}
 from build_styles import build as build_styles
 core_styles, core_sources = build_styles()
 # CACHE_VERSION is the release source; refresh release labels before hashing.
@@ -45,6 +51,8 @@ image_sizes = {}
 # Pictures that carry their own printed caption, each with the title to show when the chapter text gives only the number.
 printed_captions = json.loads((ROOT / 'data/printed-captions.json').read_bytes())
 for image_path in sorted((ROOT / 'chapters').iterdir()):
+    if image_path.name in typed_chapter_plates:
+        continue
     if image_path.suffix.lower() in {'.png', '.jpg', '.jpeg', '.gif', '.webp'}:
         with Image.open(image_path) as image:
             dimensions = list(image.size)
@@ -230,7 +238,7 @@ if manifest_text != manifest_path.read_text(encoding='utf-8'):
     manifest_path.write_text(manifest_text, encoding='utf-8', newline='\n')
 # Build the runtime projections after the canonical chapter metadata is final.
 from generate_startup_data import generate as generate_startup_data
-generate_startup_data(ROOT,paths)
+generate_startup_data(ROOT, paths, typed_chapter_plates)
 html = (ROOT / 'index.html').read_text(encoding='utf-8')
 paths.update(re.findall(r'<script\b[^>]*\bsrc="(js/[^"?#]+\.js)"', html, re.I))
 paths.update({'js/reader-app.js','js/reader-reading.js'})
@@ -241,6 +249,8 @@ paths.update(re.findall(r'(?:src|data-src)="(chapters/[^"?#]+\.(?:png|jpe?g|gif|
 # The joined stylesheet replaces its sources on the site. The separate guide page links its own styles.
 paths -= core_sources
 paths.update(re.findall(r'<link\b[^>]*\bhref="(css/[^"?#]+\.css)"', (ROOT / 'guide.html').read_text(encoding='utf-8')))
+# The tracked plate remains in the repository. Only the typed table reaches Pages and offline packs.
+paths.difference_update('chapters/' + name for name in typed_chapter_plates)
 from site_rules_check import check as check_site, check_rendered_headings
 faults = check_site(ROOT, browser=False) or check_rendered_headings(ROOT)
 if faults:
