@@ -42,9 +42,8 @@ window.HazzardMistakeCards = (() => {
       ).join('');
       links.hidden = !ids.length;
       if (ids.length) {
-        const ready = HazzardMCQ.pick('ready', {rows:ids.map(id=>bank.get(id)).filter(Boolean),allowDue:false,unansweredOnly:state.unansweredOnly}).map(q => q.id);
-        action.href = HazzardMCQ.sessionURL(ready.length?ready:ids)+(state.unansweredOnly?'&unanswered=1':'')+'&retry=1&weakConcept='+encodeURIComponent(card.title)+(ready.length?'':'&redoSet=1');
-        action.textContent = (ready.length?'Practice ':'Redo ') + questionCountLabel(ready.length||ids.length);
+        action.href=HazzardMCQ.setURL(ids)+(state.unansweredOnly?'&unanswered=1':'')+'&weakConcept='+encodeURIComponent(card.title);
+        action.textContent='Practice '+questionCountLabel(ids.length);
         empty.replaceWith(action);
       } else {
         action.replaceWith(empty);

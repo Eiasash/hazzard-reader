@@ -202,13 +202,6 @@ window.HazzardPracticeDirectory = (() => {
     if(modes.some(([key])=>key===value.mode))return value.mode;
     return value.wrong?'wrong':value.weak?'weak':value.saved?'saved':value.unansweredOnly?'unanswered':'all';
   }
-  // Use the same policy for the number offered, the draw and a resumed set.
-  function openWork({mode,picture,kind,track,topics,sitting,term}){
-    const short=!!picture&&mode==='all'&&kind==='all'&&track==='all'&&!topics.length&&!sitting&&!term.trim();
-    return {retry:mode==='saved'||mode==='weak'||mode==='wrong'||short,
-      allowDue:mode==='saved'||short,unansweredOnly:mode==='unanswered',lastWrong:mode==='wrong',
-      unansweredFirst:short,size:short?10:0};
-  }
   function modeControl(state,onChange,full){
     const group=element('div','choice-chips question-modes');
     group.setAttribute('role','group');group.setAttribute('aria-label','Show questions');
@@ -314,7 +307,7 @@ window.HazzardPracticeDirectory = (() => {
   function mountReview(list,context){
     const m=HazzardMCQ,catalog=context.catalog.filter(m.servable());
     const members=chapterMembership({...context,catalog}),byId=new Map(catalog.map(q=>[q.id,q]));
-    const counts=[],policy=openWork({mode:'all'}),number=n=>n.toLocaleString('en-GB');
+    const counts=[],number=n=>n.toLocaleString('en-GB');
     let answers=m.readStore().answers;
     function reviewLink(key,ids,label,title){
       const selection={kind:'practice',topics:['ch:'+key],mode:'all',track:'all',sitting:'',term:''};
@@ -324,7 +317,7 @@ window.HazzardPracticeDirectory = (() => {
       link.href=url.href;link.append(count);
       const rows=Array.from(ids,id=>byId.get(id));
       function update(){
-        const available=m.pick('setRows',{rows,answers,...policy});
+        const available=m.pick('setRows',{rows,answers});
         const n=number(available.length),total=number(rows.length);
         count.textContent=n;
         if(n!==total)count.append('\u00a0now',document.createElement('br'),total+'\u00a0total');
@@ -689,13 +682,10 @@ window.HazzardPracticeDirectory = (() => {
     if(mode==='unanswered')url.searchParams.set('unanswered','1');else url.searchParams.delete('unanswered');
     return url;
   }
-  function setURL(chapter,selection,redo=false){
+  function setURL(chapter,selection){
     const url=new URL(chapter==='bank'?'?chapter=bank':location.href,location.href);
     for(const key of ['browse','q','from','redoSet'])url.searchParams.delete(key);
     url.searchParams.set('startPractice','1');url.searchParams.set('set','1');
-    if(redo)url.searchParams.set('redoSet','1');
-    const {size}=openWork(selection);
-    if(size)url.searchParams.set('setSize',size);
     writeFilters(url,selection);
     url.hash='';return url.href;
   }
@@ -812,24 +802,12 @@ window.HazzardPracticeDirectory = (() => {
         status.textContent=line(HazzardMCQ.noMatches);
         return;
       }
-      const policy=openWork(selection),{retry,allowDue}=policy,number=n=>n.toLocaleString('en-GB');
-      const {available:open,held,redoCount}=HazzardMCQ.pick('setAvailability',{rows:shown,answers,...policy});
+      const number=n=>n.toLocaleString('en-GB');
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
-      if(!open.length&&held){
-        start.hidden=true;
-        status.textContent=line(countLabel+' · Available tomorrow');
-        return;
-      }
-      start.href=setURL(chapter,selection,!open.length);
-      start.textContent=open.length?'Start questions':redoCount&&redoCount<shown.length?'Redo '+number(redoCount)+' now':'All answered · Redo these';
+      start.href=setURL(chapter,selection);
       start.hidden=false;
-      if(policy.size&&open.length){
-        status.textContent=line(countLabel+' · '+number(Math.min(policy.size,open.length))+' this round');
-        return;
-      }
-      status.textContent=line(held?countLabel+' · '+number(open.length)+' available now':
-        selection.mode==='unanswered'||selection.mode==='wrong'||!open.length?countLabel:retry?countLabel+' · '+number(open.length)+(allowDue?' to practise now':' to redo'):
-        countLabel+' · '+(open.length===shown.length?'none answered yet':number(open.length)+' not answered yet'));
+      const fresh=selection.mode==='all'?HazzardMCQ.unanswered(shown,answers).length:0;
+      status.textContent=line(selection.mode==='all'?countLabel+' · '+number(fresh)+' not answered yet':countLabel);
     }
     function refresh(){
       if(!shown||signal.aborted||status.textContent==='Searching…')return;
@@ -871,5 +849,5 @@ window.HazzardPracticeDirectory = (() => {
       members,answers,saved:m.readSaved(),signal,scroller:host,timed:bank.querySelector('[data-timed-test]'),lists:true
     }).ready;
   }
-  return {ordered,matches,selected,openWork,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,mountReview,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,mountReview,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
 })();

@@ -47,14 +47,20 @@ window.HazzardStudyPage = (() => {
   function reveal(target) {
     const raw = target instanceof Range ? target.startContainer : target;
     const el = raw?.nodeType === Node.TEXT_NODE ? raw.parentElement : raw;
+    const answer=el?.closest?.('.study-answer[hidden]');
+    if(answer)answer.previousElementSibling.click();
     const references=el?.closest?.('details.read-references,details.read-editorial-notes');
     if(references)references.open=true;
     const question=el?.closest?.('.read-inline-question');
     if(question){
-      if(question.dataset.integratedExam){
-        document.getElementById(question.dataset.integratedExam)?.querySelector('.exam-count-toggle[aria-expanded="false"]')?.click();
+      // A saved line or Find result reveals only its own copy, never the answer.
+      for(const other of question.parentElement.querySelectorAll('.read-inline-question[open]')){
+        if(other!==question)other.open=false;
       }
+      const key=question.querySelector('.read-exam-key-reveal');
+      if(key)key.open=false;
       question.open=true;
+      if(el.closest('.read-exam-key-reveal,.read-exam-source'))return question.firstElementChild;
     }
     if (!el) return target;
     if(window.HazzardRevisionFocus?.hides(el))window.HazzardRevisionFocus.sync(false);
@@ -964,7 +970,7 @@ window.HazzardStudyPage = (() => {
           if(li&&aid.contains(li))return li;
           return resolveMemoryAid(aid,studyP);
         }
-        return el.closest(wide?'li,p,tr,figure,details.study-self-check,.study-question-row':'li,p,details.study-self-check,.study-question-row')||el;
+        return el.closest(wide?'li,p,tr,figure,.study-self-check,.study-question-row':'li,p,.study-self-check,.study-question-row')||el;
       };
       // Every match in priority order; the first one the open view shows wins: a passage naming the question, then a
       // passage citing its page, then a section's Asked chip listing the question, then a table row, book figure,

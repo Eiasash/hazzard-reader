@@ -489,11 +489,7 @@ window.HazzardEvidence = (() => {
         const description=spot.name||(spot.anchors.length===1?spot.description:/chapter$/.test(spot.anchors[0])?'chapter references':'exam references for this passage');
         const badge=askedBadge([...spot.entries],description,spot.anchors[0],'Asked',spot.relations,spot.pageInfo);
         if(spot.teaching){
-          const button=badge.querySelector('button'),list=badge.querySelector('.exam-count-list');
-          list.id=badge.id+'-questions';
           for(const question of spot.teaching){
-            question.dataset.integratedExam=badge.id;
-            if(!question.id)question.id='inline-exam-'+question.dataset.printedPage+'-q'+question.dataset.examNumber;
             if(!question.querySelector('.read-exam-attempt-link')){
               const match=[...spot.entries].find(([,e])=>e.sitting==='2026-Jun'&&String(e.number)===question.dataset.examNumber);
               if(match){
@@ -504,8 +500,6 @@ window.HazzardEvidence = (() => {
               }
             }
           }
-          button.setAttribute('aria-controls',[list.id,...spot.teaching.map(q=>q.id)].join(' '));
-          button.addEventListener('click',()=>{for(const question of spot.teaching)question.open=!list.hidden;});
           badge.dataset.teachingCase='';
         }
         if(spot.name)badge.dataset.printedObject=spot.name;

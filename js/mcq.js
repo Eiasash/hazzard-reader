@@ -81,7 +81,7 @@ window.HazzardMCQ = (() => {
     url.searchParams.set('chapter','bank');url.searchParams.set('session',ids.map(currentId).join(','));
     return url.pathname+url.search;
   }
-  // A practice set over these questions: the picker (pick 'set') draws it (unanswered, fresh order) when it opens.
+  // A set is drawn by the picker once per opening.
   function setURL(ids,title=''){return sessionURL(ids)+'&set=1'+(title?'&setTitle='+encodeURIComponent(title):'');}
   // A question opened by tapping a row in a list (a chapter's Questions list, the Questions screen, Notebook, Saved
   // questions, search results) is not a set he started: header and phone Back return to that list. A started set
@@ -1224,13 +1224,17 @@ window.HazzardMCQ = (() => {
     // Normal starts draw unanswered questions. A retry draws open work only (misses, and with allowDue
     // a saved question due again). Only an explicit Redo may draw every question again.
     set:options=>{
-      const {size=0,redo=false}=options,{available:open,held,redoCount}=setAvailability(options);
-      const draw=shuffle(open);
-      if(options.unansweredFirst&&!redo){
-        const fresh=new Set(unanswered(draw,options.answers));
-        draw.sort((a,b)=>Number(fresh.has(b))-Number(fresh.has(a)));
+      // Explicit lists and reading chips promise every listed question, including repeats.
+      // Keep the printed order within each priority and preserve it on return.
+      if(options.completeList){
+        const {rows,answers}=options,fresh=new Set(unanswered(rows,answers));
+        const due=new Set(HazzardReview.catalogDue(rows));
+        const rank=q=>fresh.has(q)?0:due.has(q.id)?1:2;
+        const ids=rows.slice().sort((a,b)=>rank(a)-rank(b)).map(q=>q.id);
+        return {ids,open:ids.length,held:0,redoCount:0};
       }
-      const ids=draw.map(q=>q.id);
+      const {size=0,redo=false}=options,{available:open,held,redoCount}=setAvailability(options);
+      const ids=shuffle(open).map(q=>q.id);
       return {ids:size>0?ids.slice(0,size):ids,open:redo?null:open.length,held,redoCount:size>0?Math.min(size,redoCount):redoCount};
     },
     // Review mistakes and a test's Retry missed: the set's misses, in the set's order.

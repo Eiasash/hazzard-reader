@@ -258,7 +258,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .study-question-row:has(.study-source-link ~ .study-source-link) a:first-child{flex-basis:100%}
 .study-question-row a span{font-weight:600}
 .study-question-row .study-source-link{flex:none;color:var(--muted)}
-.study-self-check>summary{cursor:pointer;min-height:44px;align-content:center}
+
 .study-v2 .study-flashcards{display:block;width:fit-content;margin:.8em 0}
 .book-reference-target{scroll-margin-block-start:var(--active-header-height,50px)}
 
@@ -380,8 +380,8 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 .read-exam-options { list-style: none; padding-inline-start: .75em; text-align: start; }
 .read-exam-key { font-weight: 600; }
 .read-inline-question { margin-block: .75em; padding-inline: .8em; border-inline-start: 2px solid currentColor; }
-.read-inline-question > summary,.read-exam-source > summary { min-block-size: 44px; align-content: center; cursor: pointer; }
-.read-exam-source > summary > h2 { display: inline; font-size: 1em; }
+.read-inline-question > summary { min-block-size: 44px; align-content: center; cursor: pointer; }
+
 
 .he-locator {unicode-bidi:isolate;white-space:nowrap}
 .he-locator bdi[dir="ltr"] {white-space:nowrap}

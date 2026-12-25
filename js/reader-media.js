@@ -326,6 +326,9 @@ function reopenSavedTable(root,route){
 // marks and search. Slash-separated lists still have normal break points.
 const quantity=/(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|[<>≤≥±=]=?[ \u00a0]+[−-]?\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})/giu;
 function prepareReadingGrid(table){
+  for(const row of table.tHead?.rows||[]){
+    if(!tableText(row)&&!row.querySelector('img,svg,math,button'))row.hidden=true;
+  }
   const walker=document.createTreeWalker(table,NodeFilter.SHOW_TEXT);
   const parts=[];
   for(let node;node=walker.nextNode();){
@@ -705,7 +708,7 @@ window.HazzardTables={
 // explicit viewer choices override automatic sizing. No duplicate cell text.
 const tableCardSizes=new WeakMap();
 const needsCards=(table,width)=>table.offsetWidth>width+1;
-function fitReadingTables(frames){
+function fitReadingTables(frames=reader.copy.querySelectorAll('.reading-table-frame')){
   // Read all widths together. Changing one table before measuring the next
   // would lay out the entire chapter once for every open table.
   const pending=[],{textSize,font}=document.documentElement.dataset;
@@ -728,9 +731,19 @@ function fitReadingTables(frames){
     fold.classList.add('fit-cards');
   }
 }
+// The grid-to-card switch changes both the table and frame heights.
+// Measure the opening page before landing. Batch later size changes outside
+// observer delivery so a resized frame cannot notify its own observer again.
+const changedTables=new Set();
+let tableFrame=0;
 const tableWidths=new ResizeObserver(entries=>{
+  for(const {target} of entries)changedTables.add(target);
+  if(!tableFrame)tableFrame=requestAnimationFrame(updateTableWidths);
+});
+function updateTableWidths(){
+  tableFrame=0;
   const widths=new Map(),frames=new Set();
-  for(const {target} of entries){
+  for(const target of changedTables){
     const wrap=target.closest('.table-wrap');
     if(!target.clientWidth)continue;
     if(wrap?.matches('.reading-table-frame')){frames.add(wrap);continue;}
@@ -738,13 +751,14 @@ const tableWidths=new ResizeObserver(entries=>{
       widths.set(wrap,{view:wrap.clientWidth,content:wrap.scrollWidth});
     }
   }
+  changedTables.clear();
   if(frames.size)fitReadingTables(frames);
   for(const [wrap,{view,content}] of widths){
     wrap.classList.toggle('table-wide',view>0&&content>view+1);
     if(content>view+1)wrap.setAttribute('aria-description','Scroll sideways for more columns.');
     else wrap.removeAttribute('aria-description');
   }
-});
+}
  function resizeTable(value){
     tableScale=Math.min(3,Math.max(tableFit,value));
    const enlarged=tableDialog.querySelector('.table-scroll').firstElementChild;
@@ -914,14 +928,14 @@ const nearbyTables=new IntersectionObserver(entries=>{
 },{root:readerScroll,rootMargin:'400px 0px'});
 function measureTables(){
   lawCitationSize.disconnect();if(reader.cid==='law'||reader.cid==='laws')lawCitationSize.observe(reader.copy);
-  tableWidths.disconnect();nearbyTables.disconnect();
+  tableWidths.disconnect();nearbyTables.disconnect();changedTables.clear();
   for(const wrap of reader.copy.querySelectorAll('.table-wrap')){
     if(wrap.classList.contains('reading-table-frame')){
       const table=wrap.querySelector('table');
-      if(table){tableWidths.observe(wrap);tableWidths.observe(table);}
+      if(table)tableWidths.observe(wrap);
     }else nearbyTables.observe(wrap);
   }
 }
-  return {zoom,openZoom,closeZoom,readingTables,tableDisplayTitle,paintTableBookmarks,tableById,reopenSavedTable,showTable,installTableViewer,measureTables,
+  return {zoom,openZoom,closeZoom,readingTables,tableDisplayTitle,paintTableBookmarks,tableById,reopenSavedTable,showTable,installTableViewer,measureTables,fitReadingTables,
     get dialog(){return tableDialog;},get dialogURL(){return tableDialogURL;}};
 };

@@ -31,10 +31,10 @@ body #chapterHeader {--header-row:46px;--title-gutter:50px;border-block-start:en
   body #findBar {padding-inline:calc(var(--bar-edge) + 8px)}
 }
 /* Room for two buttons on each side, where a side has two. */
-body:not(:has(#mcqViewport:is([data-timed-exam],.weak-practice,.asked-practice):not([hidden]))) #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) .chapter-heading,
-body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:92px}
+body #chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
+body #chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:96px}
 body #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
-  position:absolute;inset:0 calc(var(--title-gutter) + var(--safe-side)) auto;height:var(--header-row);
+  position:absolute;inset:0 calc(var(--title-gutter) + var(--bar-edge)) auto;height:var(--header-row);
   min-inline-size:0;max-inline-size:none;width:auto;margin:0;padding:0;
   align-content:center;justify-content:center;text-align:center;pointer-events:none;
 }

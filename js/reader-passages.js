@@ -174,7 +174,7 @@ for(const note of copy.querySelectorAll('.note')){
     /^(?:Printed wording|Exam spelling|As printed|Left as printed)\b/i.test(text)||/\bLeft as printed\.\s*$/i.test(text)?'Printed wording':'';
   if(!label)continue;
   const details=document.createElement('details'),summary=document.createElement('summary');
-  details.className='edition-note';summary.dataset.readerMetadata='edition-note';summary.textContent=label;
+  details.className='edition-note reading-guide';summary.dataset.readerMetadata='edition-note';summary.textContent=label;
   note.before(details);details.append(summary,note);
 }
 // New navigation targets are assigned after mark identities, preserving saved highlights.

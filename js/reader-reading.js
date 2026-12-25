@@ -78,6 +78,8 @@ function chapterNavigation(mcq){
   const {cid,copy,currentMode}=host;
   $('#reader .chapter-nav.endcap')?.remove();
   copy.querySelector('.revision-return')?.remove();
+  for(const fold of copy.querySelectorAll('details[open]:is('+examFolds+')'))setReadingFold(fold,false);
+  for(const button of copy.querySelectorAll('.study-self-check > button[aria-expanded=true]'))button.click();
   const base=cid==='laws'?'law':cid==='articles'?'articles':cid.replace(/s$/,''),chapter=orderedChapters.find(c=>String(c.number)===base);
    const title=$('#chapterHeaderTitle');
    $('#chapterSyllabus').textContent=HazzardChapterLabel.syllabus(base);
@@ -358,7 +360,8 @@ async function landOnPassage(node){
   }
 }
 function landOnMatch(target,block){
-  HazzardStudyPage.reveal(target);
+  const revealed=HazzardStudyPage.reveal(target);
+  if(revealed!==target){target=revealed;block=null;}
   const element=block||target,href=location.href;host.landingUntil=performance.now()+500;
   revealReading(element,{block:'nearest',inline:'nearest'});
   setHeaderHidden(false);
@@ -924,7 +927,8 @@ function disclosureBaseKey(d){
     const sec=d.closest('section[id],article[id]');
     if(sec?.id)return 'ls:'+sec.id;
   }
-  const cls=[...d.classList].filter(c=>!c.startsWith('is-')).sort().join('.');
+  const printGuide=d.matches('.edition-note,.read-editorial-notes,.book-section-notes,[data-reading-extra=quirks]');
+  const cls=[...d.classList].filter(c=>!c.startsWith('is-')&&!(printGuide&&c==='reading-guide')).sort().join('.');
   const sum=(d.querySelector(':scope > summary')?.textContent||'').replace(/\s+/g,' ').trim().slice(0,48);
   return sum?('dt:'+cls+':'+sum):null;
 }
@@ -947,10 +951,12 @@ function setReadingFold(fold,open){
   restoredFolds.set(fold,open);
   if(fold.open!==open)fold.open=open;
 }
+// The copies retained for older Book marks are destinations, not reading preferences.
+const examFolds='.read-inline-question,.read-exam-key-reveal,.read-exam-source';
 function markDefaultDisclosures(root=host.copy){
   if(!root)return;
   for(const d of root.querySelectorAll('details')){
-    if(root===host.copy&&host.readingPage)setReadingFold(d,d.matches('.reading-table')?d.open:!d.matches('.reading-guide'));
+    if(root===host.copy&&host.readingPage)setReadingFold(d,d.matches('.reading-table')?d.open:!d.matches('.reading-guide,.study-self-check,'+examFolds));
     if(d.open)d.dataset.defaultOpen='1';
     else delete d.dataset.defaultOpen;
   }
@@ -975,6 +981,7 @@ function restoreRevisionDisclosures(root,revision){
   // Carry old saved fold values forward without recording new Revision choices.
   const prior=new Set(Array.isArray(legacy)?legacy:[]);
    return [...keys].filter(([fold,key])=>{
+     if(fold.matches(examFolds))return false;
      if(isStudyCheck(fold))return prior.has(key);
      if(fold._combinedPracticeFold)return open&&fold._combinedPracticeFold.open&&prior.has(key);
      if(isRevisionFold(fold))return prior.has(key);
@@ -1000,11 +1007,13 @@ function restoreOpenDisclosures(root=host.copy,openList=null,closedList=null){
    host.restoringDisclosures=true;
    try{
      for(const d of root.querySelectorAll('details')){
+       if(d.matches(examFolds)){setReadingFold(d,false);continue;}
        if(d._combinedPracticeFold||isRevisionFold(d)||isStudyCheck(d))continue;
        const k=keys.get(d);
        const open=d.dataset.defaultOpen==='1'?!(k&&wantedClosed.has(k)):combinedOpen.has(d)||Boolean(k&&wantedOpen.has(k));
        setReadingFold(d,open);
     }
+    if(root===host.copy)host.media?.fitReadingTables();
   }finally{host.restoringDisclosures=false;}
 }
 
@@ -1189,6 +1198,10 @@ function goToPlace(p,exact=false){
   host.landingUntil=performance.now()+500;setHeaderHidden(exact&&p.topBarHidden===true);
   if(el?.closest('h1')){scrollReadingTo(0);host.landedScrollTop=0;return;}
   // A saved table heading is outside the folded content. Keep its own fold.
+  if(el?.closest('.read-inline-question,.study-answer')){
+    const shown=HazzardStudyPage.reveal(el);
+    if(shown!==el){revealReading(shown,{block:'center'});return;}
+  }
   const parent=el?.matches('summary')?el.parentElement.parentElement:el;
   for(let fold=parent?.closest('details');fold;fold=fold.parentElement?.closest('details'))setReadingFold(fold,true);
   if(exact&&Number.isFinite(p.readerY)&&p.readerY>=0){
@@ -1550,7 +1563,6 @@ async function loadArticle(id,force,isCurrent,superseded){
     else if(id==='articles')host.companion?.renderCompanionState({hidden:true,reopenHidden:true});
     if(host.media?.zoom.open)host.media.zoom.close();
     $('#reader .chapter-nav.endcap')?.remove();
-  copy.querySelector('.revision-return')?.remove();
     host.requestedChapter=id;host.chapterTitle=next.dataset.notLoaded?(next.querySelector('h1')?.textContent||HazzardHealth.trouble.chapterUnavailable):resolvedTitle;
     if(reading)host.lastChapterContext=baseChapterId(id);
     host.lastReaderY=0;host.lastReadingAnchor=null;

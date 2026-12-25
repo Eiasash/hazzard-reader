@@ -1417,8 +1417,7 @@ function revealReading(el,options){
   if(!el)return;
   const label=el.closest?.('[data-table-heading-copy]');
   if(label)delete label.dataset.tableHeadingCopy;
-  HazzardStudyPage.reveal(el);landingUntil=performance.now()+500;setHeaderHidden(false);mcq?.notes?.();
-  for(let d=el.closest('details');d;d=d.parentElement?.closest('details'))d.open=true;
+  el=HazzardStudyPage.reveal(el);landingUntil=performance.now()+500;setHeaderHidden(false);mcq?.notes?.();
   el.scrollIntoView(options);
 }
 // ---------- storage helpers ----------
@@ -2775,7 +2774,10 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
      }
      const tail=freshArticle&&!revisionFocus&&!back&&!activeSnap?.readerY&&!state?.hazzardTabReturn?
        readingTools.openingBookTail(copy,routeChapter):null;
-     if(!questions)delete readerScroll.dataset.pendingLayout;
+     if(!questions){
+       delete readerScroll.dataset.pendingLayout;
+       if(readingPage)media?.fitReadingTables();
+     }
      if(tail){
        await readingTools.appendBookTail(tail,isCurrent);
        if(!isCurrent())return;

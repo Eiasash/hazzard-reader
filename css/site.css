@@ -35,11 +35,14 @@ body:has(#reader:not([hidden]) #copy[data-not-loaded]) #findToggle {display:none
 #library>.route-heading{display:block}
 
 /* Test yourself on the Summary page (v443): each question a row with a rule, answer indented under it. */
-#copy details.study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
-#copy details.study-self-check>summary{font-weight:600;padding-block:6px}
-#copy details.study-self-check[open]{padding-block-end:10px}
-#copy details.study-self-check[open]>summary{margin-block-end:4px}
-#copy details.study-self-check:not([open])+details.study-self-check,#copy details.study-self-check+details.study-self-check{margin-block-start:0}
+#copy .study-self-check{margin:0;padding:4px 0;border-block-end:1px solid var(--rule)}
+#reader #copy .study-self-check>button{
+  display:block;width:100%;min-height:44px;padding:6px 0;text-align:start;font:inherit;font-weight:600;
+  border:0;background:none;color:inherit;
+}
+#copy .study-self-check>button::before{content:"›";display:inline-block;margin-inline-end:.55em;color:var(--accent)}
+#copy .study-self-check>button[aria-expanded=true]::before{transform:rotate(90deg)}
+
 
 /* Body text of Book text and Summary / Quick revision only; headings, buttons and menus keep the system font. */
 #copy :is(p,li,dd,blockquote,td,th):not(.meta){font-family:var(--reading)}
