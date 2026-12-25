@@ -51062,66 +51062,6 @@
       "firstSix": "Certain patient characteristics such as advanced",
       "sha256": "908973b46013baf5f02f4cd2ab45a95135e616ca0fde5a2c43ceef559b98fc89"
     },
-    "question/mcq-255b040d4f4fb9b781b9da4e/opening@cfe629733e8d5e7ba5f681e85f208620468efec3370ff166791574a2c8c8cdd8": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Patients with ischemic chest pain who",
-      "sha256": "9700c7ccc1acc9785b0b7c348dba7b0771e75fbbcd28c9cb26106ea53d913616"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/opening@ef04dcdf00c946f90672e096b5f0785827f50c3c708f0623f18596348ba22cfb": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Patients with ischemic chest pain who",
-      "sha256": "9700c7ccc1acc9785b0b7c348dba7b0771e75fbbcd28c9cb26106ea53d913616"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/0@73bc674c5393ba638c8e36df154562fcc51ee6d43fb868e6f782e1d0ec0b19ab": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Patients with ischemic chest pain who",
-      "sha256": "9700c7ccc1acc9785b0b7c348dba7b0771e75fbbcd28c9cb26106ea53d913616"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/0@bf2b28736966e21daaa148ccbe8ff6e2b824d995ec4352163ac36117eb76289c": {
-      "source": "Harrison 22e",
-      "locator": "p. 2109",
-      "firstSix": "In patients for whom there is",
-      "sha256": "4199dd330222ba3516015fdad7fda5dfd4a62e56b8c943a16846196042e58003"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/1@2a711933944611cd97a712d5e876a04cb27d5a0accabbce81d053c329004eb62": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/1@55e0e02d2e6972c439b196ed1ae5aa968f927dd9432176fd813c01ce8495216a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Marked QT prolongation sometimes with deep",
-      "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/2@52d05969b2941846cdc74c3f3e379d42e6a55dbe1e93be0b147bd899d75ae8a3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2111",
-      "firstSix": "An early invasive strategy should be",
-      "sha256": "8e65ab8d58cf65afc0001d9a3bb19c871e573c3ed08d46467f878706dcb411db"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/3@49658bc8db72e695874475253bc297ff6ed57a35e942681962af41bd6e8e6538": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Other rarer Acute pulmonary embolism",
-      "sha256": "e1574df146b5d3af8ce2cd5e5172b797e56da3b32990faa092ee702395466f2f"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/option/3@4ddf3e0e252482b977468db984063b20e34b329924d49dab2a29a7f9edc9dead": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Patients with ischemic chest pain who",
-      "sha256": "9700c7ccc1acc9785b0b7c348dba7b0771e75fbbcd28c9cb26106ea53d913616"
-    },
-    "question/mcq-255b040d4f4fb9b781b9da4e/trap@fc899196309dacd3678660607282cbe09f81b798a2cfb7c721025ff5face5669": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Patients with ischemic chest pain who",
-      "sha256": "9700c7ccc1acc9785b0b7c348dba7b0771e75fbbcd28c9cb26106ea53d913616"
-    },
     "question/mcq-255b168ea98665c25979872a/opening@40c995c54df0680aafaa18952a30221fa86eace7a7ce68aae7f1f41e5cc244c9": {
       "source": "guidelines/PMC11351064-CANMAT-depression-fulltext.html",
       "locator": "section: Table 8.1.",
@@ -59901,12 +59841,6 @@
       "firstSix": "Flecainide or propafenone for ongoing management",
       "sha256": "3c049fe03559db5c0af0ac4a9465bb1f361fce3b430391ef6527f04d35771d52"
     },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/opening@e775db723c4739c04cff2b4dbe5f1aca3ec50d9c72faf4b6a2b2a98af6a52248": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
-    },
     "question/mcq-2d1b37ed0fdee896b49b2b2a/option/0@7edabb97719c89f3c6fab2ecc7c49dbc1d38598d6e85289a41118ad58d4b2ea5": {
       "source": "Hazzard 8e",
       "locator": "p. 1206",
@@ -59919,47 +59853,17 @@
       "firstSix": "Flecainide or propafenone for ongoing management",
       "sha256": "3c049fe03559db5c0af0ac4a9465bb1f361fce3b430391ef6527f04d35771d52"
     },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@9b171716664316d28aacaeef6ed75ea7ba028965482ae79a5d0a7a99127b4ea2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
-    },
     "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@ae32577bd1110af52e3db907e72090ea4cb9d0aab36fd80e62475dd36b39b71a": {
       "source": "Hazzard 8e",
       "locator": "p. 1206",
       "firstSix": "Pill in pocket β-blocker diltiazem or",
       "sha256": "cfdc15b56bc3f44280c67f26df6b87e88327210cf466959a1a99b084b37bb291"
     },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@29a859e8b4de25226e84f8ab6a1f0c690856d1fbc6828ca77825b40b0d51b5e8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Oral β-blocker or diltiazem/verapamil for ongoing",
-      "sha256": "272c52fb665f82ca99bfedc1aa9154f949a2bacc7a083e24bb19f65a4008eeff"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@9d82e8ae3a1b0ac7b0e54f25f36739ada187375d9a31e1b4dc05ffffd64e5f4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/3@76c856b8b0d3dfbc4330e5cc87941d8ce68dbea831407d613573ef5af0c2794a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "Treatment of SVT should be individualized",
-      "sha256": "e85480b0f6b3ff2a80587ffff60d5459b5b6076baee4085783acafc07df4aac8"
-    },
     "question/mcq-2d1b37ed0fdee896b49b2b2a/option/3@fdf92feb2fe60b6928a0d66f24e404ee6cbd83276d464b35f89af61d6da52c26": {
       "source": "Hazzard 8e",
       "locator": "p. 1206",
       "firstSix": "EPS with option of ablation for",
       "sha256": "933c6c934b53c06bfcd3b9ff48c5495f629479c99363359c7eb7b46624a58652"
-    },
-    "question/mcq-2d1b37ed0fdee896b49b2b2a/trap@f7e297462f2624fe04c5071cacdb4a9be9b18150c1268b08d3e9a9a089d890cd": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1206",
-      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
-      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
     },
     "question/mcq-2d1f257e976c4c4c7b6fc86c/opening@eb6da761d7e3de5a157260771b0e690c854d0004d6658b58b16c5e1d33e46968": {
       "firstSix": "Those whose FEV1 or diffusing capacity",
@@ -64215,72 +64119,6 @@
       "firstSix": "Unstageable A PI that is most",
       "sha256": "f7506dda0e793102010d8089ff2093f5a051944a047b63d3720db8943fc5e608"
     },
-    "question/mcq-317758cb163077b8232d417c/opening@3d43553c000aff9d43fa1b95c04e84a0eeb78f8c7e625d04c10c8a12d51fbf39": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "This pattern historically referred to as",
-      "sha256": "32cb6c6d9c0ea203404112c15cfe15eb4f0b73b11e3a7cdb148f5cad30a9cee8"
-    },
-    "question/mcq-317758cb163077b8232d417c/opening@88dfc2e8f75209087b4c3b014c8e5a091da134ad0ea7762ca3b4aaa3c3721585": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "MAJOR ECG ABNORMALITIES E CARDIAC ENLARGEMENT",
-      "sha256": "51f568232b1809fde29b5d12642af048aba5b1107271473f0ef73592a67878e8"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/0@3e0f63eb2c5a842998d91c212f124612ea24731ffcc84053eb72bc7374f59fdc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1869",
-      "firstSix": "The following upper normal limits based",
-      "sha256": "711cb31049f972dd1ca7cf5e513644580999b0da430b7fc1820c8e834df9970c"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/0@be6bcffe7cef30a761b67bf77f46e969d737d84574acdb801391bea36889b832": {
-      "source": "Harrison 22e",
-      "locator": "p. 1869",
-      "firstSix": "The following upper normal limits based",
-      "sha256": "711cb31049f972dd1ca7cf5e513644580999b0da430b7fc1820c8e834df9970c"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/1@5592269cd0975afe602618a33015d8f2828dd5f76b4f8fa27869643a169f637e": {
-      "firstSix": "The PR interval measures the time",
-      "locator": "p. 1869",
-      "sha256": "6a22ad564b1ec0a4fbd25bb892fc251eb6f3fc7feff5443057ca85b604117e37",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/1@947bb46684dddcaccbe4db12ebfb1e7b15479cf4bcd93270a86dd7b142e8cef3": {
-      "firstSix": "TABLE 252-1 Electrocardiographic Classification of Atrioventricular",
-      "locator": "p. 1925",
-      "sha256": "1e69ecbccd2f37222d5be750cfd3be568f3b8392c2718d21b861da75a99ec428",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/2@6b381f4fb3f883f485e03f9c05f1001674cd09cb8c99e68d8ed282b3a8d495ac": {
-      "firstSix": "LA RA Vi Normal Right Left",
-      "locator": "p. 1871",
-      "sha256": "ae6dd9c4d296532890f5b3c9defa484cd820b5e1ba6938ead15800df32a419a7",
-      "source": "Harrison 22e"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/2@88edca702dfceff0701a931261fbd9ad4d3178d1662128d623f60c7718a66c1b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "LA RA Vi Normal Right Left",
-      "sha256": "ae6dd9c4d296532890f5b3c9defa484cd820b5e1ba6938ead15800df32a419a7"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/3@c2e591ada3c68417d5f7a87ccefebe4d20b5a3787ba7a6b459239bff1297b9b4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "Left atrial LA abnormality may cause",
-      "sha256": "1851ae3c8808c289ab7259d06f4e5c2f0b33ab9fc58ba3c6e2e2eb3dbe1ff326"
-    },
-    "question/mcq-317758cb163077b8232d417c/option/3@eb2e7e0d30d6cc638a104b4c8c4dd69ab6092b4f6d66ab746b791ec8133339f4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "More definitive anatomic and functional information",
-      "sha256": "938ee8783c00e3c8f97d67071c91d6832c1fee39517382e445ba8e7cab4e3073"
-    },
-    "question/mcq-317758cb163077b8232d417c/trap@52c81d2e5f2ded526779e62871260b3dc57b779a89f03a42e86c16cd829966a8": {
-      "source": "Harrison 22e",
-      "locator": "p. 1869",
-      "firstSix": "The following upper normal limits based",
-      "sha256": "711cb31049f972dd1ca7cf5e513644580999b0da430b7fc1820c8e834df9970c"
-    },
     "question/mcq-31782ec7576d24363ccf2c35/opening@e2dfa72cd804dfa29fbd1ae58609c1e9b3f7df74dc902473b13cd7a236eca014": {
       "source": "Hazzard 8e",
       "locator": "p. 737",
@@ -64341,59 +64179,17 @@
       "firstSix": "Protein intake is key to muscle",
       "sha256": "06610a5984059f3beed4513b48c78c5b4aff0b029073d9df13183dc765fe3efe"
     },
-    "question/mcq-317abff84486577428639876/opening@df589d94c71b417dabc17a2b7e1dcc7e33dddc8c7662b327f148b879eab23f5b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "With anterior infarcts ST elevation in",
-      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
-    },
-    "question/mcq-317abff84486577428639876/option/0@d9a0a534167c6f335319e541157dc16bb7a3a64b5195d3fb1b848a9fee9cdc54": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "With anterior infarcts ST elevation in",
-      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
-    },
-    "question/mcq-317abff84486577428639876/option/1@5dea145db6f424da7d04ad06acb8adba585bbe81f5f2a44eae5276dbf1aca5e3": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "With anterior infarcts ST elevation in",
-      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
-    },
     "question/mcq-317abff84486577428639876/option/1@c82e1bbe2354df2c62bade3b289da8dae2e87f16608fcebfa7f6e8e8f92779c8": {
       "source": "Harrison 22e",
       "locator": "p. 1873",
       "firstSix": "With anterior infarcts ST elevation in",
       "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
     },
-    "question/mcq-317abff84486577428639876/option/2@17916688756d54587a3748d45f5cfb93946048db3ef0fd8c1d1eb442da9f0292": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Conversely acute inferior or posterolateral infarcts",
-      "sha256": "527104724abf7a1582b2b236914e5651d8609608a0618cdb9dbe92dfc3356b1f"
-    },
-    "question/mcq-317abff84486577428639876/option/2@c77dc520bac17f89111d3217fd0eafdea85dbf1ff4bc4b14b62f2b6e787d34ad": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Conversely acute inferior or posterolateral infarcts",
-      "sha256": "527104724abf7a1582b2b236914e5651d8609608a0618cdb9dbe92dfc3356b1f"
-    },
     "question/mcq-317abff84486577428639876/option/3@5e573686c8e7d06c857047ddfaf02f87c249ed6cbc2389a09b2a260b31a58173": {
       "source": "Harrison 22e",
       "locator": "p. 1873",
       "firstSix": "Conversely acute inferior or posterolateral infarcts",
       "sha256": "527104724abf7a1582b2b236914e5651d8609608a0618cdb9dbe92dfc3356b1f"
-    },
-    "question/mcq-317abff84486577428639876/option/3@ba144972f07867d0abc888a96c8bcd77fc73815a5be84dcf20c37b867e8bdbd2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "With anterior infarcts ST elevation in",
-      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
-    },
-    "question/mcq-317abff84486577428639876/trap@2fea70a6a42b906e97d0f42cea1e74af87ed7c22984d3b24beada53af424529c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "With anterior infarcts ST elevation in",
-      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
     },
     "question/mcq-317dc58d5836c99bb41439fe/opening@c849ccc736d41c36258de5df1dbbcd5f2ba91365377b87a52f0dfefbd9ac5808": {
       "source": "Harrison 22e",
@@ -83501,24 +83297,6 @@
       "firstSix": "Factor XI deficiency has a more",
       "sha256": "83f95b895bbb94131ab2e189d740b828968f85063d5481dcc2a6b567095a773f"
     },
-    "question/mcq-420e45d36b4c335fd335a3fa/opening@45c16dcdb4866c1691043607e77c8735a5770814a401044d5e6f43f86bc6c729": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "Masked hypertension should be suspected especially",
-      "sha256": "e63f9f377aa187d0250caa40c6871371cce0d9441e846f4d58f9587b159758d6"
-    },
-    "question/mcq-420e45d36b4c335fd335a3fa/opening@e651d1e1175d8bcccbdc55a8d0dab006dbd7bb23f376835ef8a81e5b53427242": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1118",
-      "firstSix": "Recent studies evaluating cross-sectional and longitudinal",
-      "sha256": "6e8af70abe440f1fdbd8c577346a0862a713ec3e83291d0ade13057ebe4b64bc"
-    },
-    "question/mcq-420e45d36b4c335fd335a3fa/option/0@9dec51abcdf3e6acef55e0eab841f91086c6c62da2b3be606b338539fa7ed8e8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2021",
-      "firstSix": "Hypertensive heart disease is usually associated",
-      "sha256": "67f97f98ae02014861bd50851ef7f3de10844dcba516ba7524e9799b520f9df4"
-    },
     "question/mcq-420e45d36b4c335fd335a3fa/option/0@ee2646b7a8e8c5241db885d6418c085ce9072e9058fb879661f3532232863e42": {
       "source": "Harrison 22e",
       "locator": "p. 2023",
@@ -83530,12 +83308,6 @@
       "locator": "p. 2135",
       "firstSix": "Masked hypertension should be suspected especially",
       "sha256": "e63f9f377aa187d0250caa40c6871371cce0d9441e846f4d58f9587b159758d6"
-    },
-    "question/mcq-420e45d36b4c335fd335a3fa/option/1@f5a68c22bf1c094fe3de3c0f6dbd01e8e72fb812a065347813b10e7042fbff83": {
-      "source": "Harrison 22e",
-      "locator": "p. 2135",
-      "firstSix": "In con trast adults with masked",
-      "sha256": "edada73f970da349b252411e2550e5d3e8ac94455089bef4ca56341d295b916f"
     },
     "question/mcq-420e45d36b4c335fd335a3fa/option/2@0ea8d0c7327d5234350b993e0dbc5485f37b893e5e5285a216887b129976044d": {
       "source": "Hazzard 8e",
@@ -83560,12 +83332,6 @@
       "locator": "p. 1123",
       "firstSix": "Accordingly it is preferable to use",
       "sha256": "372015ebedf79c79291c0a155f864290487f486f5eedc4ee916605ea95e91da8"
-    },
-    "question/mcq-420e45d36b4c335fd335a3fa/trap@a4d60342bbe61942d5d43ce433cf7cbc06280f7b23eb658329c581d71722056f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1118",
-      "firstSix": "Recent studies evaluating cross-sectional and longitudinal",
-      "sha256": "6e8af70abe440f1fdbd8c577346a0862a713ec3e83291d0ade13057ebe4b64bc"
     },
     "question/mcq-421adf780ad350977cfd36db/opening@f4846d43dab3b52d37232dc5a0a9ffae8a5b6f5f624b618d2ce3b360e1abf54a": {
       "source": "Hazzard 8e",
@@ -93647,49 +93413,13 @@
       "sha256": "a8ab3acdacdf8e5de394c4aa532be20bf7f2d50fc26f728f56912f5804f63a24",
       "source": "Hazzard 8e"
     },
-    "question/mcq-4a9b0601d02097631620711b/opening@6b70adc5ff04ea88f6a68dcdb3b7ebca90edab867835dfe2faa826117a74c13d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Conduction system fibrosis and loss of",
-      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
-    },
-    "question/mcq-4a9b0601d02097631620711b/option/0@4ae3e61f54f4b0bc2e1328e7543ecec9b0268e4028ca05cc567dbf31f112411d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Conduction system fibrosis and loss of",
-      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
-    },
     "question/mcq-4a9b0601d02097631620711b/option/0@91183c83712afafab5ee5472be46a6407a84ec43ed7ac57f759e2b9ad3f75a5e": {
       "source": "Hazzard 8e",
       "locator": "p. 1116",
       "firstSix": "Age-related declines in cardiovascular and exercise",
       "sha256": "d207f42db15a3c944dee72390cad4aaf1b8efd5c558df34ab292f420060c5f1f"
     },
-    "question/mcq-4a9b0601d02097631620711b/option/1@cdfa74a3ea267f311d10518c566905bff814e458fac446cf410d149aaec3a3d2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1117",
-      "firstSix": "The number of pacemaker cells is",
-      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
-    },
-    "question/mcq-4a9b0601d02097631620711b/option/1@f200017411e3c9e1466f7d13896ab63129df745fd493da9fb77f8756dc44957c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Conduction system fibrosis and loss of",
-      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
-    },
     "question/mcq-4a9b0601d02097631620711b/option/2@30c00dee16dcb21b406308ae4330088f630e60a8e39eb75dbca0b95a407ddf41": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Conduction system fibrosis and loss of",
-      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
-    },
-    "question/mcq-4a9b0601d02097631620711b/option/2@d560fff2de3008aab42fc100f2da85120d859d5cb205ed7bdd0c348bdc52bf72": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1117",
-      "firstSix": "Nowhere is cellular dropout more impressive",
-      "sha256": "624d0e5c8b5f15682679c7aa9a0f17999132be567d9c7c7750a4a26a6f1fb06d"
-    },
-    "question/mcq-4a9b0601d02097631620711b/option/3@0a71993caa2f4894ee82577731ff88639ceab04fdd8936945a27e6ff64eb2b48": {
       "source": "Hazzard 8e",
       "locator": "p. 1116",
       "firstSix": "Conduction system fibrosis and loss of",
@@ -93700,12 +93430,6 @@
       "locator": "PDF p. 25",
       "firstSix": "I C Holter monitoring should be",
       "sha256": "bbfd2d042f38554a3330d3e6a2595d2ef058b615f15eab818f94335ed2f17143"
-    },
-    "question/mcq-4a9b0601d02097631620711b/trap@cde0f3f511b4b5fe5db5e7baae5b08be1b81d2c2ace20bd2d677dec76b4b222f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1116",
-      "firstSix": "Conduction system fibrosis and loss of",
-      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
     },
     "question/mcq-4aa2c99dfcccf398fd3aa8c9/option/0@3dd3bead42d01ad1f7bf674bcc0acb61a9da2caf9eda84c8fb3bfff5f4e9dde3": {
       "firstSix": "Rectal loading with a clear colon",
@@ -97511,42 +97235,6 @@
       "firstSix": "B The cognitive deficits in isolation",
       "sha256": "da5ce985ceebe6bf7c5f84ee76ef7fa4c28f1d4c6f2c0d8322c1f6739de25803"
     },
-    "question/mcq-4dec2d983702d00ea7515640/opening@ce1f2a7ecd2317d3e47fc5be04f6c5665f02bbe53cbc1d5f13105cd4adba982a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "With ischemia confined primarily to the",
-      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
-    },
-    "question/mcq-4dec2d983702d00ea7515640/option/0@b4382d28cbd0814d58f9977a63f005ebeac331aa45da3068089cae34acec2af2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "When the acute ischemia is transmural",
-      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
-    },
-    "question/mcq-4dec2d983702d00ea7515640/option/1@0d8ea1806bd29f945c0464a3b4c82ff847422e034291622fae5568c11c309664": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "Inferior wall ischemia produces changes in",
-      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
-    },
-    "question/mcq-4dec2d983702d00ea7515640/option/2@63802e68acef7ff5fe1261e04bd3a4fe18ce018e26fc1aa989501441e9f8777b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "With ischemia confined primarily to the",
-      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
-    },
-    "question/mcq-4dec2d983702d00ea7515640/option/3@e25f3acca3499ac0890f93edbdb3f6c8d4ae218e357fc09ec561c11ca070ee5a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "With complete bundle branch blocks the",
-      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
-    },
-    "question/mcq-4dec2d983702d00ea7515640/trap@80fe715bc1dbc3118519d9e59dabe6619fc2a34ab5502b5aa1c05ddbdbf3ed80": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "For example acute transmu ral anterior",
-      "sha256": "5adce0b58e8da9bf99c6105fe8cf39a75a37e72fe7fb748d436374b540ccef71"
-    },
     "question/mcq-4df23ccce54417cd14df5f8a/opening@8c527cb7957663c15b3bbda56c3c09064efcc97da5381b1714f2571911a599e2": {
       "source": "Hazzard 8e",
       "locator": "p. 825",
@@ -99629,67 +99317,7 @@
       "firstSix": "Diagnosis and treatment of cardiac amyloidosis",
       "sha256": "f1e719a3a4f6e402997f9d4d7814c8a41102246fc7c5af2fd2c7b997f7aa0f00"
     },
-    "question/mcq-4fe048330eaffd128c17c261/opening@0c8579a12efc808c63de38e32eeb400d588c126e0a21133afa548c8665224ceb": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "Typically for a period of time",
-      "sha256": "24cbfcb0c4f257389e0d237d0c27f54dba56d3089f1eb3da31c176e3bdd16ada"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/opening@bb930a6ea7878b9029c9ab84bc511b20b909aa6ed2bf091c1acd69610d47a8c5": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "AF is diagnosed by electrocardiogram ECG",
-      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/0@3d770ae38af0c8046c64965bacec98314708b1724167d5cc2c00764f01f9f8e0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "AF is diagnosed by electrocardiogram ECG",
-      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/0@9e905ca6cbcae53d7de8bd9132f0adae6529503e9fb90e4958741a52b04e3671": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "AF has been detected up to",
-      "sha256": "d9a4620b2043ed3a5263773905195f7a7e4bf747017f7f4da5b93d94b2ab5c4f"
-    },
     "question/mcq-4fe048330eaffd128c17c261/option/1@7944a11b5a74a5253b1c4a3fce973805d0d794ec5a26abba20c2c0c3fccfdbec": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "AF is diagnosed by electrocardiogram ECG",
-      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/1@fcbf3a055e382d93244e61ad9678a1494aa9d8290c49148a4d26fb8799748b5b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "Paroxysmal AF is defined as a",
-      "sha256": "b700e1edfc849b185b0b2deb51c92d2b9b342b51cf3545ba870487d072dbcc20"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/2@86702e385203a4aa00d3318e70796b3030e03c6ee5f9caaab0bd75be9882f2f0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1947",
-      "firstSix": "Persistent AF refers to AF that",
-      "sha256": "975e8b8c1f2b0f0eaee6ef166fe75257cf8b4486505a017bc899ea7de2dfddfa"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/2@a47ef2361c8340a77d02100cc886340aca24d73f92dd834982b77477b4a3454d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1948",
-      "firstSix": "TABLE 258-1 Categorization of Atrial Fibrillation",
-      "sha256": "da845423886b049f6e033844bf5d7bcdd888b1cfdead357d10a4fa2c19d7ee5a"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/3@39b2d0c0d2def5124011c86d343e746633989726858b7985af997c7ddb6f37f0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1948",
-      "firstSix": "A nonconducted premature atrial contraction PAC",
-      "sha256": "dba64c4c8f82834aefafce7108cf647b6b88d1735fd9b398a456620ad2b93249"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/option/3@4b7cd4404d452f04617c4cf4b599afd9427a1fb407a17918a6786fa1464676c6": {
-      "source": "Harrison 22e",
-      "locator": "p. 1948",
-      "firstSix": "A nonconducted premature atrial contraction PAC",
-      "sha256": "dba64c4c8f82834aefafce7108cf647b6b88d1735fd9b398a456620ad2b93249"
-    },
-    "question/mcq-4fe048330eaffd128c17c261/trap@585fedfed9bdb6b4f7dcb63e4377dc4bd0c0453a8378a610b09ca8352736b7fb": {
       "source": "Harrison 22e",
       "locator": "p. 1947",
       "firstSix": "AF is diagnosed by electrocardiogram ECG",
@@ -119220,55 +118848,7 @@
       "firstSix": "The selection of patients for this",
       "sha256": "d8544046fed779d94ba489ede2427db616f35b58e035e9a893cb2af917e7c82c"
     },
-    "question/mcq-60207fb9e99c329dcebf974c/opening@45171cad30fef94764fee32a0b165e8cfc07c8fa1f0025bf0d0a17b77b9d422a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right ventricular hypertrophy due to a",
-      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/option/0@4110603b2d9de06aa4a10bc18ac45f7d7d1a7a55ac49b6708bcea38800036059": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "Instead of tall right precordial R",
-      "sha256": "374f8d1d78d7110968bca7cc0f6c570f9a9763cc5f9eed55bfecd28ec6a6033b"
-    },
     "question/mcq-60207fb9e99c329dcebf974c/option/0@d927479ac71de3cbf6b83299d6f3c98b77386ceffd8c1607dc5e3e8ed7f453f4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "Instead of tall right precordial R",
-      "sha256": "374f8d1d78d7110968bca7cc0f6c570f9a9763cc5f9eed55bfecd28ec6a6033b"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/option/1@4772445332e351125a18a8a95547d7a268b7fb7f4f2e494bb531231a7478184f": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "In contrast left posterior fascicular block",
-      "sha256": "80b47456f8275ae88e5730ffea695579c1b8a61a51c1d323fa7fc0ae98089ea5"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/option/1@9989f91d2f633fc96efc6c5d21da88756a7c0e8106c04091d419e94f50c2130a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right ventricular hypertrophy due to a",
-      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/option/2@0286a456b0c14255f308d44c1ebe0787f6f2945a609b74fe227ae6170817e1be": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right ventricular hypertrophy due to a",
-      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/option/2@b13b1194cc8807715fa1c96293e288ec49db8dbbbf204316cc05887f7863a91d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "An axis more negative than 30",
-      "sha256": "22aaac139a4cead20cb0bb5084d01c37320a8e208c832f65ef0e08ab4dfc3079"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/option/3@f9f8c720214f6cffdcaa22e9223471343d60a52548a38dae3e84a288eaab3afc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "With complete bundle branch blocks the",
-      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
-    },
-    "question/mcq-60207fb9e99c329dcebf974c/trap@713be1f66d9edd38df64dd7a33608b5b4a3acb928b90f1417a2defb17093699e": {
       "source": "Harrison 22e",
       "locator": "p. 1871",
       "firstSix": "Instead of tall right precordial R",
@@ -171238,65 +170818,17 @@
       "firstSix": "Persons who are not independent in",
       "sha256": "601de791147f9c3138fafd276998dc160dcfa9073f8a2506bce80f78481576e3"
     },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/opening@eb3c121da707266c52a729b5f5cab12c384a63858dcf9c035fc324acd96ab712": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
-      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/option/0@1e0e8b586f9e198932658caeccc872c944e628693130f678225400563bdcde51": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Prolongation of the QT interval is",
-      "sha256": "aacdf37ad44e7eb37e9e2f04c34e0acdd3a903c44da13100953e664ac025beef"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/option/0@cf5fdc1025a655bb2ada4059d48dac495e98657b3624f2d7a2c4de36e0d17535": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
-      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/option/1@00a4ad45700853f703cdad90b07f8a6010074ef09176f40eec3805f360705a5c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypocalcemia typically prolongs the QT interval",
-      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/option/1@d4e477b8cd4105124d2b3b6fd0af3e64e0b3735673779e12d94bb029604e2cb7": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypocalcemia typically prolongs the QT interval",
-      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
-    },
     "question/mcq-8db93b8ee5605e971bdcc9ce/option/2@5231fe3311e6a1a3d70c9a090f0710b75a3e8b88ab199cbc96447de3f475b9ea": {
       "source": "Harrison 22e",
       "locator": "p. 1874",
       "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
       "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
     },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/option/2@e85b7ebf0b8c1dbd6b6683c732b2c2cfe3b7e81d0315904ba570b51a789b0d3a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
-      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/option/3@2088a2965ac795cb28abd5ecc468d24c2ee604480404dbd024768feedd145867": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Marked systemic hypothermia is associated with",
-      "sha256": "07e9e91564285bd75129ce8b359ae9f04f153a675e3b3505b01298c0eda66d7d"
-    },
     "question/mcq-8db93b8ee5605e971bdcc9ce/option/3@b1d7074cd94bbb90bf9e695b06e2cf2d0cc3a7ca0afc3cd77a9ab1099b65476c": {
       "source": "Harrison 22e",
       "locator": "p. 1874",
       "firstSix": "Marked QT prolongation sometimes with deep",
       "sha256": "b73c766f2510a298dcb8d2ca68dedd9c8298e2ea164918b377f010428b6a25b0"
-    },
-    "question/mcq-8db93b8ee5605e971bdcc9ce/trap@92f469127d7be1eca80cdf2ba0b62c79dfc67397acc4670f741a5d21d6a55f27": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Prolongation of the QT interval is",
-      "sha256": "aacdf37ad44e7eb37e9e2f04c34e0acdd3a903c44da13100953e664ac025beef"
     },
     "question/mcq-8dc6ad6e3dad26549ca6e5d3/opening@976457d38a29e46ead11b6d49125a3fa3922541f20c562b1370d700bf54affbd": {
       "source": "law/ng-0-2-1.pdf",
@@ -220477,75 +220009,6 @@
       "firstSix": "For people starting treatment who have",
       "sha256": "0c07f1a99d68177da38fd31abaf75f16acb8ac96a808b513549d8cf841eed912"
     },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/opening@0b1d84df80eda87414ad68372a904c06c135bcdcedcf9d59cc7eb4e41529f147": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Cardiac troponin measurements should be part",
-      "sha256": "05343be846d53ed33f555553b8760952a6c4c9644191e949dd2a91664ad4bbac"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/opening@16328e1ea9d751ed5c4f17aabab4af0f7a362da1a0e469ee9bd2834431334268": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Anginal pain may be masked by",
-      "sha256": "31f7dddeaeb4319aa8c620d3d1bc2d98f6e79c26fa4e0719878efdb7f52cb228"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/0@34f86d4dadd36675a309c59ad21caa36aed93ad0cecae51441fae1bdb070e913": {
-      "source": "guidelines/FDA-label-MS-Contin-morphine-ER-Rhodes-2026-openFDA.json",
-      "locator": "section: results[0].overdosage",
-      "firstSix": "10 OVERDOSAGE Clinical Presentation Acute overdose",
-      "sha256": "6d60b5c6f6bac21d78c580ff91afc375cd5c8b06821731c3d41ab03b60ef0ca3"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/0@b2ca3fe9e2137a32d246298f6ff7b7195084619eb7aad88001b39b914875d157": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Cardiac troponin measurements should be part",
-      "sha256": "05343be846d53ed33f555553b8760952a6c4c9644191e949dd2a91664ad4bbac"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/1@a07ada4905a05b4f27ce6af4573b4f4748aa72aa46fcb34d303b64a1ae5d69ac": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
-      "sha256": "627f6e052a15f6cc7c16349a691433cd58dcd5f53731b79afd3bb4732b17e88b",
-      "continues": true
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/1@ce7b2afc18c65fa3167eec5b45a093804fe52004ce2826f83920dca4fe408a1f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "Hemoglobin levels often fall after major",
-      "sha256": "aaef83cb5b06d917fabe6842c476d96ca67a831641ffa9473885afe62e8f5140"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/2@4f9dbdc7ecfb943e415ad9ff6145add8026042c73596075dc6743e74e658f118": {
-      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
-      "locator": "PDF p. 100",
-      "firstSix": "Presumes a rise and fall of",
-      "sha256": "7698a783deb87f8ac8674ac3fd55b3d3285196c005e87a051c4a350d716b5814"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/2@9e36d2d83461d7b76813879ba1baa7d45d4345b46d35dbb2cef70120ff9689ba": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
-      "sha256": "627f6e052a15f6cc7c16349a691433cd58dcd5f53731b79afd3bb4732b17e88b",
-      "continues": true
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/3@135299e9e62451f85912575a8d4d9b23b6d53b311844b9a4b12a9d1be2d59eec": {
-      "source": "guidelines/SSC-2026-Surviving-Sepsis-Campaign-international-guidelines-sepsis-septic-shock-IntensiveCareMed-52-863-fulltext.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "For adults with possible probable or",
-      "sha256": "16c5a253adb508aad77612ccf56b5dcee164e6a61b1a9e8c634411643f5eba5c"
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/3@28fd3722fad6b2a89f5adadccc586cc708cfb94970f98a46b694e77b4f84822b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
-      "sha256": "627f6e052a15f6cc7c16349a691433cd58dcd5f53731b79afd3bb4732b17e88b",
-      "continues": true
-    },
-    "question/mcq-b8e17eb6e6ae4a67e9c089bf/trap@f4b7c636c5d6983b15799980df7f92b76a962c6b083e1c91d92df3825c6951e9": {
-      "source": "Hazzard 8e",
-      "locator": "p. 379",
-      "firstSix": "Anginal pain may be masked by",
-      "sha256": "31f7dddeaeb4319aa8c620d3d1bc2d98f6e79c26fa4e0719878efdb7f52cb228"
-    },
     "question/mcq-b9045b6d20067c67555dbe39/opening@2ad9e72a122e93099a2a808bbcb98659bdcf9d780d232aaaf7f9f53097cc9606": {
       "source": "Hazzard 8e",
       "locator": "p. 1271",
@@ -235209,30 +234672,6 @@
       "sha256": "79aff356ba6128be0adb04f376b341133d82c4e4295edad5f4ddee4ddb83e037",
       "source": "Hazzard 8e"
     },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5/opening@0a6c78607d601c6bf26a977fa8afd5da9ea3ae4302edd5075718ca14b8f44fc3": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Additional leads V-V may show acute",
-      "sha256": "ea8ea75a04e42f16b597d891d8584e32280e5ba052b7cc59c714547e7247f833"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5/opening@99f9bdcd8dbacbfbc9ca1d55dc06186117b864b0bcedbe3a8bec676dfded74cc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Loss of depolarization forces due to",
-      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/0@fd11c08add1256425852f3513add666b0a83e452da81f7c669d3918e7d8710d0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Conversely acute inferior or posterolateral infarcts",
-      "sha256": "527104724abf7a1582b2b236914e5651d8609608a0618cdb9dbe92dfc3356b1f"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/1@92adc2e884d81f6577cc9c021ec8064c931ba0df0f00fcd916b2c415e950b5bf": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Loss of depolarization forces due to",
-      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
-    },
     "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/2@18f7a13b9b7d7297931d9da5bfcf64be159ec206957a2f887bb09881edb65778": {
       "source": "Harrison 22e",
       "locator": "p. 1873",
@@ -235250,18 +234689,6 @@
       "locator": "p. 1873",
       "firstSix": "Additional leads V-V may show acute",
       "sha256": "ea8ea75a04e42f16b597d891d8584e32280e5ba052b7cc59c714547e7247f833"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/3@b999861a22d322c36e2e023e776b3665837dcc415c1562f074a15596367d5725": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "However clinicians may also overdiagnose ischemia",
-      "sha256": "a57eab379e0007c0a1a5e88dff773acf3a2d1d319d4b81fc1714d672f1ac7e9c"
-    },
-    "question/mcq-c62ebfe9e2095de1fdf9bdb5/trap@ffcc9a262a1c80f77166cee4a3d69becf97953f4ce4ef93e26ad77ebae4b992e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Loss of depolarization forces due to",
-      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
     },
     "question/mcq-c659381a9b8442881efcb5a1/opening@4aceb9635cb019e29932dba69a7788d86cf1da9b8a365a1dba0ffcaa2700ffa9": {
       "source": "subspecialty/2022_key.pdf",
@@ -238876,25 +238303,7 @@
       "sha256": "7e0967221e08b5ef9cdde822ffb8d660d1d57af52d1c44d652d9701a5415be58",
       "source": "Hazzard 8e"
     },
-    "question/mcq-ca112b41bf6d64331ba4750e/opening@4a588c75b7076a8cc9e349e10b2c5b8bf07450c175e4f94ae03cd7cc7351a8fb": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Prominent repolarization prolongation particularly if due",
-      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
-    },
     "question/mcq-ca112b41bf6d64331ba4750e/option/0@2d178f90fd18fa194e6a505c363ff1d666fc87ef262110a25389caaab05f320e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Prominent repolarization prolongation particularly if due",
-      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
-    },
-    "question/mcq-ca112b41bf6d64331ba4750e/option/0@9658dabd4bdc5e3bdfc23907673e84cf4443ecd9ae67c6e41031865f3cccedec": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Prominent repolarization prolongation particularly if due",
-      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
-    },
-    "question/mcq-ca112b41bf6d64331ba4750e/option/1@10857cf2c78c134203fe3431588a96a476f0e5b1f7f9cc5a4eff53a20ee6e5e9": {
       "source": "Harrison 22e",
       "locator": "p. 1875",
       "firstSix": "Prominent repolarization prolongation particularly if due",
@@ -238907,30 +238316,6 @@
       "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
     },
     "question/mcq-ca112b41bf6d64331ba4750e/option/2@0157694e9b8248a0585207e1360ffa485edb9d56f1ce3b2fd45024b92a87a47c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Prominent repolarization prolongation particularly if due",
-      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
-    },
-    "question/mcq-ca112b41bf6d64331ba4750e/option/2@85a643d8adfc20b7125143c31599ec50b4b3cee1e7d80ffd805eeb3f052a9b4e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1875",
-      "firstSix": "Prominent repolarization prolongation particularly if due",
-      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
-    },
-    "question/mcq-ca112b41bf6d64331ba4750e/option/3@0c792e019125c2973879acd45bac56d4b9c6248905e73bae86e58c46982221ab": {
-      "source": "Harrison 22e",
-      "locator": "p. 1925",
-      "firstSix": "Complete heart block third-degree block involves",
-      "sha256": "bf7ab9af76acdc98294a1acf296e8e0ae23ed3b6f6d1b25824319916a34ebc96"
-    },
-    "question/mcq-ca112b41bf6d64331ba4750e/option/3@b189bd40b54a6a338810afc5544e697d71086c25be47d7f2263906939542df32": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Fur ther elevation of extracellular K",
-      "sha256": "29e65fb7b1e88258acc4274c8e1b978e565aa3e33ac9417a5cd932ad9a089bfd"
-    },
-    "question/mcq-ca112b41bf6d64331ba4750e/trap@a88f2846f3688cd7329ef080da3751f570b813925e7e7981d45da794e8dda8bd": {
       "source": "Harrison 22e",
       "locator": "p. 1875",
       "firstSix": "Prominent repolarization prolongation particularly if due",
@@ -254040,72 +253425,6 @@
       "sha256": "fe819c14c4fc24aa623be9df4c5ffb1eb506183dbeec622161ebf9802c02d4de",
       "source": "exam-cited/Dementia - Alzheimer IWG criteria 2024.pdf"
     },
-    "question/mcq-d8f9f94b077a089b28186cb8/opening@6edf742caae14c798fb49f56cb5810d08089b84cb46afffc585ba8352bacc86a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/opening@f22d452aa10cbfe6d6a063e0cd76f0c36764d1e10ca4b44b7bfe0c78b893f6e5": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Digitalis glycosides also shorten the QT",
-      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/0@112eed229ef4a33802ac4b7bdfb82d6dc24a390b06093558990556e373b3852a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Digitalis glycosides also shorten the QT",
-      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/0@aba1c5ea0433d2fe48245ccfa9066ac04c9abf3273a877c7d759372d1e553ecd": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Digitalis glycosides also shorten the QT",
-      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/1@0ccedfc682b917467bd68ffa3f3f234e006687bcb7ccabee460f9eef29786401": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/1@b8012969eebc8baa4a7869e758c92b01ef85389c02bbd6772bcc767440c1bd9a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
-      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/2@df377c5435cf02fa337931dd9ed38c97ceacd84268c92fdd0cb3e390f49da6fd": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Ventricular hypertrophy hypokalemia drugs such as",
-      "sha256": "9e7fb584952a00b77a9137b13fb11560ee6af3c4a3c49043808ffe0672eb9718"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/2@feaec7514314b7bad71a8424cc5e998ee2308d329deeb7b4e7982c24373192b6": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Patients with ischemic chest pain who",
-      "sha256": "9700c7ccc1acc9785b0b7c348dba7b0771e75fbbcd28c9cb26106ea53d913616"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/3@64f298011cfd1bb2e792b0f053ee46d439767e8f651401bf4fd6186fd2e439bc": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypocalcemia typically prolongs the QT interval",
-      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/option/3@d207243a0e0897986af6a51aa4449dbd009916c16cac8e32f7a9eaec9cfa9751": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Hypocalcemia typically prolongs the QT interval",
-      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
-    },
-    "question/mcq-d8f9f94b077a089b28186cb8/trap@b5d61a4dc84e0dbc47496041c804fd18c0113ac0fb503befff0c8c43017263e9": {
-      "source": "Harrison 22e",
-      "locator": "p. 1874",
-      "firstSix": "Digitalis glycosides also shorten the QT",
-      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
-    },
     "question/mcq-d909a59f200764b69944d952/opening@0ec2906f6dc41e122eb959ffe334ca31b2f5eaec69d58f308a05c7f938dbe3bc": {
       "source": "Harrison 22e",
       "locator": "p. 375",
@@ -261776,60 +261095,6 @@
       "firstSix": "Symptoms and signs accompanying hearing loss",
       "sha256": "1f822f8a2491669329473e7152281e6157ae0d036fa27d7d27287b8d1b924006"
     },
-    "question/mcq-e0281183e7fd26e485f88c2d/opening@60cdc4be5aed7c684ea0dd8983084fe0afc8f5a46fd3ebb864ff1cbcf461e63f": {
-      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "For patients who have LVEF 35",
-      "sha256": "f04afa3583a5974ced00ca1fda06921d28ce89e217cf19e909c8ff3b289fe00c"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/0@2a1d77303207297a7b6e93cf4b2791f1e307203b311682ec8db2399a88e87d11": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "In contrast to ICDs which reduce",
-      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/0@85e9ec1755d33c02b99c6edd80e0134645be99e9451b9b7d768a6d891226cb27": {
-      "firstSix": "ICDs reduce mortality from sudden cardiac",
-      "locator": "p. 1184",
-      "sha256": "e624ffbd90bd1c39d88ebae0551f80f8f6d332c29af610f839af60a53abb394d",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/1@045572bc123b2801b3edff9d5c6c9fd976f4e88bfd73a2cea272a38c998a8474": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1183",
-      "firstSix": "All subjects enrolled had a left",
-      "sha256": "66055770c27ac44988913d612ee9d6ce0350d51290fc7c1ceaa436c972b368b0"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/1@2d3cdfa7c82b8ec275df999a4a451c8665759e04b6d27abbdf0c8ad3ff662bf3": {
-      "firstSix": "Given the well-proven mortality benefits of",
-      "locator": "p. 1183",
-      "sha256": "443156482335487eadb9ac89ba429aa702cfc1b79d6a3ed7307c39209506c284",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/2@0bcc1276d6fd5f4efb4e548022d6e70ec8f74e05ea2a9d5d0713373aedaf3f2f": {
-      "firstSix": "In the COAPT trial among patients",
-      "locator": "p. 1184",
-      "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e",
-      "source": "Hazzard 8e"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/2@597ee8b62f6f9c743f0d87d6a89f9bfa7a61fd280c9e851ebbb5ec6e73d7d906": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "In the COAPT trial among patients",
-      "sha256": "68dce7960c47c379ba320f862b1f3ed3a8282e94519edf0767f7613c8cb7b42e"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/option/3@a91d92efcc1fcef8588f278bdc07713c2b4ab30cd8d00858288ec5f616fcb737": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "Patients with left bundle branch block",
-      "sha256": "fb9782bad8b2113a9a668177e4fe90652b6a15e3b31060970af0cd1f6faedd8b"
-    },
-    "question/mcq-e0281183e7fd26e485f88c2d/trap@94479d0c44abdb8e99e4bb20d970ec8288cca551d1a7e5ceb1cd549f62d3abcb": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1184",
-      "firstSix": "In contrast to ICDs which reduce",
-      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
-    },
     "question/mcq-e028d22aeed69c04c2cfe447/opening@c5c8337b4020785121527e100b7e8a6eb2f36bac2eb98d07e0fea19e0fd11f04": {
       "source": "Hazzard 8e",
       "locator": "p. 1675",
@@ -265435,60 +264700,6 @@
       "locator": "p. 81",
       "sha256": "f9d74bccda06eaa3076719b77f9c9627fd751f71f2edcf25436071dd5d8ee06f",
       "source": "Harrison 22e"
-    },
-    "question/mcq-e381f85f630f03e053014a00/opening@0ed24301bf5f306abbaaf628646d32a0c78aafba97dc946df86954fb485fc7ca": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "Left anterior fascicular block QRS axis",
-      "sha256": "1052e17001c3a6800440dc381a3ef119feecda27c804adb2481bae21dc7b42db"
-    },
-    "question/mcq-e381f85f630f03e053014a00/opening@c1d9992dc1379a389b593e282e14fd8bca021b549f522566cd11353b7747ba03": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "Partial blocks in the left bundle",
-      "sha256": "f3d75e11bc4b92d70c26fa8534eec65676661185402900ec3aa389ed58201d4b"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/0@5c8136e4070b900238d469d8b90e6d342f6267c5cc344bdb64b7e166bbd9e08e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "In contrast left posterior fascicular block",
-      "sha256": "80b47456f8275ae88e5730ffea695579c1b8a61a51c1d323fa7fc0ae98089ea5"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/0@f31bcc9df911c3a5f1032df419dd02181af1ca16cf6502a4559dc67454dd02ae": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "In contrast left posterior fascicular block",
-      "sha256": "80b47456f8275ae88e5730ffea695579c1b8a61a51c1d323fa7fc0ae98089ea5"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/1@172dbe13818dbe8e097a9e00a628a11f10676312ce9551d881c279524941820f": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "Partial blocks in the left bundle",
-      "sha256": "f3d75e11bc4b92d70c26fa8534eec65676661185402900ec3aa389ed58201d4b"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/1@ddb777eda611b64e0bb3cb4d0659a3aaa234345d5ff2c7145402622448dc1e34": {
-      "source": "Harrison 22e",
-      "locator": "p. 1872",
-      "firstSix": "Left anterior fascicular block QRS axis",
-      "sha256": "1052e17001c3a6800440dc381a3ef119feecda27c804adb2481bae21dc7b42db"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/2@20fb548ffddae66f6330c0f828541b9c8710bdb5745002148f66d823ac623a9a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "With complete bundle branch blocks the",
-      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/2@41796a14d74361238aab3adab4e8194e3f6928f95ab274bdd9605f9e89b35c4c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "Thus with right bundle branch block",
-      "sha256": "4c22f374588bf6a7cab43c74480eef38f001c3aec60abe580b814cde33983153"
-    },
-    "question/mcq-e381f85f630f03e053014a00/option/3@88221b9799d5fb3e7971c53a4b31f4a4cbbf471d67cbf3bf5c9c8c9902aecafe": {
-      "source": "Harrison 22e",
-      "locator": "p. 1871",
-      "firstSix": "With complete bundle branch blocks the",
-      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
     },
     "question/mcq-e381f85f630f03e053014a00/trap@18c2c296ae58cc91ea4534b8a3b5b79f2d0f981000a8dd28f694153eef918e10": {
       "source": "Harrison 22e",
@@ -280267,60 +279478,6 @@
       "sha256": "a8b263c05a2827d69b48f593173eea8e903da5f01b2da2a39c63c6d9bc8017ea",
       "source": "guidelines/Canadian-Stroke-Rehabilitation-2025-part2.pdf"
     },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/opening@7c42b189c1e3235b3722ee6f4d3d6998b9822e4b0be0859827bb7a983761d66d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right axis deviation also may occur",
-      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/0@d5b08293e38b63bda1dbfb252ce81ccc14d2f4d9c214bea4de78ad2dd5407244": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right axis deviation also may occur",
-      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/1@26c80a0190eceee4e566f4b48a7b8bca2c16861b94f10b59add20705152a2337": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Loss of depolarization forces due to",
-      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/1@a0e1bda4bcc0322233dbe0c08c87dbab6f91d362445e54594b31a08f0f6f2cb0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right ventricular hypertrophy due to a",
-      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/2@394e5db71432983f902e559940c9c2d48757334556f31f7c5c12605c46cc91ad": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right axis deviation also may occur",
-      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/2@c738d5916961a965b770d7e96e1eba7ec76c1f0b0bb295db676fca62c9fd1bf8": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Necrosis of sufficient myocardial tissue may",
-      "sha256": "5db7ebfa25f19be748e1394515de2c0245e6e9a3edeb2fc5069cc29b27fc7840"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/3@e624a79af815b9b70d47f7c93ea303e6d2188b0631dde6fc2a0e88863fa29aaa": {
-      "source": "Harrison 22e",
-      "locator": "p. 1873",
-      "firstSix": "Loss of depolarization forces due to",
-      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/option/3@ed292c3b6bc7c1ed9f978ca1dda74b4b8f5272af554748a81f091b4daff224f2": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right axis deviation also may occur",
-      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
-    },
-    "question/mcq-ef7b060d2fd9671ef12f94fa/trap@98a1e30283f047b955567515ffae3d4918e879fd480bce5f6c043b7f31384b9a": {
-      "source": "Harrison 22e",
-      "locator": "p. 1870",
-      "firstSix": "Right axis deviation also may occur",
-      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
-    },
     "question/mcq-ef7ef05db46ea9b5640e1705/opening@c40d8cfe140ac915dfe25098b8b613462860b7022f8aa4779083d47b9c67c71f": {
       "firstSix": "E Gradual progression from strength and",
       "locator": "section: For people with osteoporosis who are already having falls",
@@ -292903,65 +292060,17 @@
       "firstSix": "PPC is a clinical approach developed",
       "sha256": "f020e2d60cbb39283611ff099d749778a7f9ed3cfb1999e36be6fff85e72793b"
     },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/opening@cee778147e2ed21c0d5f844f828164634feecfe730c09384a96a5e5fecc53440": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
-      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/0@30c5770c266d228a22890d8c0e0697ebab11972921109ae3d42b9a2888ef61fd": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "This complication can usually be managed",
-      "sha256": "45eee48e53df8229bf316b971a68f512cf252bfb27ffab17d2d6c4e6e2c14f99"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/0@f6f794c9f56e7c2afe752ff72630015db03cea3dbe6e3a5cf5c08b841d1fee17": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "281 Pericardial friction rubs and/or pericardial",
-      "sha256": "d3c3a9cfc94ba50daee86809f54611db611cf7c1c63f25594c5432df64e72f3a"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/1@c5c2258638db3c1e30ba15fef62126c6de2ee89587d98b0d727345fe6315f196": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
-      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/1@d11abea4afba1078eee126318a6e2cf9aca55b0ab8fbe1bccb0eb0fa3b7c83a8": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
-      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/2@5f525cec3727d133cfdb2b2dc731463183c2fc714f0a2d8b6216e82b1f3b299d": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "In contrast in stable patients after",
-      "sha256": "723fa8cee69965259ba8110bc9e18dc88226ffeb59f9c2e15677b40336fe9308"
-    },
     "question/mcq-fb2fd3ec010fb7a98d0941e5/option/2@6c94029dae998a46d1cc1c6ec2c64824942a52a40ae695fdf73a0e1d00c7b4bc": {
       "source": "Harrison 22e",
       "locator": "p. 2125",
       "firstSix": "In contrast in stable patients after",
       "sha256": "723fa8cee69965259ba8110bc9e18dc88226ffeb59f9c2e15677b40336fe9308"
     },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/3@4f9beee3f2cc9ddcf9e21ca71f61ce17b79c160889495ce1e3d9abe809183af3": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "The complications of LV aneurysm do",
-      "sha256": "84835bb396e9e55529e39183f5ecc1e67c3aca7b157661f65dfd9bb30e9e022b"
-    },
     "question/mcq-fb2fd3ec010fb7a98d0941e5/option/3@c03bcdd0fc2ef838aed95b318bc3427a2de11acd1d93260e92e20a152a0fac01": {
       "source": "Harrison 22e",
       "locator": "p. 2125",
       "firstSix": "The physical finding of greatest value",
       "sha256": "805e43fc6e6cd3830d57eefae3a26b613146e086959f6060bed37b3f190482a8"
-    },
-    "question/mcq-fb2fd3ec010fb7a98d0941e5/trap@737671746ee63b58a305ce49ed80625bfac71a010576558436eb21a4919d2a74": {
-      "source": "Harrison 22e",
-      "locator": "p. 2125",
-      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
-      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
     },
     "question/mcq-fb34425c12df7c5402abe4fa/opening@4a7c038d5f585eb59f02e763a587810585f99ea590c277c94845e4b5ba9bada8": {
       "source": "Hazzard 8e",
@@ -323994,6 +323103,942 @@
       "locator": "p. 701",
       "firstSix": "Involuntary bladder contractions are found in",
       "sha256": "c333390a2726602a24609a2c626d2ffbeab219c19be605c3848c03fa299b286a"
+    },
+    "question/mcq-317758cb163077b8232d417c/opening@1bc309dd4b8c407f56f130d090493ea7c447c1a613f34f81298d333b28884f93": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Left atrial LA abnormality may cause",
+      "sha256": "1851ae3c8808c289ab7259d06f4e5c2f0b33ab9fc58ba3c6e2e2eb3dbe1ff326"
+    },
+    "question/mcq-317758cb163077b8232d417c/opening@a2dbb6b941059180869339e96a6e0d901721282a1076c2b54eeed6e8812ff071": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "This pattern historically referred to as",
+      "sha256": "32cb6c6d9c0ea203404112c15cfe15eb4f0b73b11e3a7cdb148f5cad30a9cee8"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/0@28bb3531330e4d6e445fdd769b0fd309b0f53987d917cce6db7d81ce335c5c81": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "By contrast activation of the atria",
+      "sha256": "6bbb49c6da1ed2109970c14a46a3971268bc2bf9a8480929cdd7f71185280292"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/0@7d9ccf35ed773cc9998e9eb03546378a1ba8fbe5e5c67218c627cba72ee0d395": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "Since this vector points toward the",
+      "sha256": "6db09c61e6246f48be8dcdf00bee59d0088f4954b7c40a6215bcffa792ea2bda"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/1@7b916aa2d019d26520d6e97861ae93d2b66dae503225a316018fb98c4b8b8b1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "The PR interval measures the time",
+      "sha256": "6a22ad564b1ec0a4fbd25bb892fc251eb6f3fc7feff5443057ca85b604117e37"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/1@aa6f211006529b96e098cf6725d664d5dfccc413c29f24260e3044ba7e877963": {
+      "source": "Harrison 22e",
+      "locator": "p. 1925",
+      "firstSix": "TABLE 252-1 Electrocardiographic Classification of Atrioventricular",
+      "sha256": "1e69ecbccd2f37222d5be750cfd3be568f3b8392c2718d21b861da75a99ec428"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/2@27a3c1fa4c2bb82fb1927615a0ad1b1808a359de1d856c052ee5323fe57ea199": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Left atrial LA abnormality may cause",
+      "sha256": "1851ae3c8808c289ab7259d06f4e5c2f0b33ab9fc58ba3c6e2e2eb3dbe1ff326"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/2@5625f069a4689d0ad4bcf122739ef1bd9bf3539e367a40abd1ae51d270550f12": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "LA RA Vi Normal Right Left",
+      "sha256": "ae6dd9c4d296532890f5b3c9defa484cd820b5e1ba6938ead15800df32a419a7"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/3@536e887b7ae22dcace1a9439f2ab53d9f6a7467373f16a9d39fda1067562b7f8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Left atrial LA abnormality may cause",
+      "sha256": "1851ae3c8808c289ab7259d06f4e5c2f0b33ab9fc58ba3c6e2e2eb3dbe1ff326"
+    },
+    "question/mcq-317758cb163077b8232d417c/option/3@d538f3af0449885e418550f441e9ee91bbca1b01ec8023158db9465d8291eccc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "More definitive anatomic and functional information",
+      "sha256": "938ee8783c00e3c8f97d67071c91d6832c1fee39517382e445ba8e7cab4e3073"
+    },
+    "question/mcq-317758cb163077b8232d417c/trap@0962f577b843fe29acdb46a32840ce956707c784efcb8206b09cef69715d84f0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "LA RA Vi Normal Right Left",
+      "sha256": "ae6dd9c4d296532890f5b3c9defa484cd820b5e1ba6938ead15800df32a419a7"
+    },
+    "question/mcq-317abff84486577428639876/opening@5666d53fe208ef18d2ab2fed8a4b6b32ddced0c8d1ce434e17e563cf4142f563": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "With anterior infarcts ST elevation in",
+      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
+    },
+    "question/mcq-317abff84486577428639876/opening@8431f96733542639f2c39a681eb02a9c8275ee741cfc5bb865311fcdfd50592f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "With anterior infarcts ST elevation in",
+      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
+    },
+    "question/mcq-317abff84486577428639876/option/0@4289d51dd6658687b8a945b7568fd10aca3bc0ed260b7bfc37e48d279ded17b2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
+    },
+    "question/mcq-317abff84486577428639876/option/1@75b3088241d4e125c432bca5fb586862bdea65701e4a3903efd870564b90c5e3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "With anterior infarcts ST elevation in",
+      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
+    },
+    "question/mcq-317abff84486577428639876/option/2@2412721a2730466048431a6d00f30e7fb45881b95cb3abc813f13e17fd0a9a90": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-317abff84486577428639876/option/2@5641271ba93b4628d51c001d145e96f62d97956975b12aaebdede67465e58b56": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-317abff84486577428639876/option/3@67a3e6742844b75eb0600eaffcfe75d7ea08491cab73c51aad3bf020f59e0974": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "With anterior infarcts ST elevation in",
+      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
+    },
+    "question/mcq-317abff84486577428639876/trap@6a4d4d40c1406894a0b5e80c25c50c3e467bd0fce164ba27e9b8586f89853a0f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "With anterior infarcts ST elevation in",
+      "sha256": "c3c00264cd24de4482d42c2de8bc3fb5ea8ade6c93d13ab3e6362d1a28538f8c"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/opening@92457c4c8d8736641007496b2565967bf1c86e841ed7e66591dd9e64dafdadd2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/opening@f25b7882cdb7374dc6c71ca0c28f61ec34efac54fe816b0051f3cd856e131ed6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/0@9a7a9af00788c3040297e71ba7357ff973581059ec97f2360fa5863d6e8819e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "When the acute ischemia is transmural",
+      "sha256": "567426114c6ca2ee876091d8712257bc98c27f90fc35e7881a8426698f711716"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/0@c86e2fb1f5cbde4361dcab3e159464508776766aff5a589cffff8487f9e45c5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "For example acute transmu ral anterior",
+      "sha256": "5adce0b58e8da9bf99c6105fe8cf39a75a37e72fe7fb748d436374b540ccef71"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/1@c99ebff5c2f951189779e95e5460f2e410a312784678fe1ccd63f85ed3cb3f30": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/1@ee4f71e1f270a067bc3d5b56a4e64e0b4d3b6feae7a22929b4850241c874f4af": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/2@748903b01d7f18ee36a53f7e578079f74541ef44552bb36afd7785f7762f97a4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/3@623ee36bf45429347eb8451b3eda8d10c0744a79818e2440137aa7b4bd64f72b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With bundle branch blocks the T",
+      "sha256": "4898d1dd17a4d3bb1d1d1c784f46d1940a57455b635e18ddb7d8cf5a48e6da28"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/option/3@fb6f6e2a19a6c9a3926b6f2cddeb799c18a4ac808bcedd1160408b774058b719": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "With complete bundle branch blocks the",
+      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
+    },
+    "question/mcq-4dec2d983702d00ea7515640/trap@f8997bcbef9c3dfd16ca484e0c39b79ff1b4f78cbc108efa63e8aa7d4f6412dc": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "For example acute transmu ral anterior",
+      "sha256": "5adce0b58e8da9bf99c6105fe8cf39a75a37e72fe7fb748d436374b540ccef71"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/opening@9fe4ad4e926f8d73db1d9c77f323ccd17b0e8747ef0befef55dc331a4e42502c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/opening@fc1f0c9521b8522b803b5bd19d6df03d99978efe4b0ceb1722f6c7e20b7b52c4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/0@3c2fe46d4b9513cf5497f01fcefe0e12b700e93612d0840864eed2ede0ce7303": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Instead of tall right precordial R",
+      "sha256": "374f8d1d78d7110968bca7cc0f6c570f9a9763cc5f9eed55bfecd28ec6a6033b"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/1@6bd307f8062be577cc964ca74d2a12a86bfe029f8594973ef147fdff45f5335f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/1@953c4e4500c59cd677885cdca4a482e5e4f62ade40db94f569b9291d053c7262": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "In contrast left posterior fascicular block",
+      "sha256": "80b47456f8275ae88e5730ffea695579c1b8a61a51c1d323fa7fc0ae98089ea5"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/2@13bb11a71b78b41656a9de820e9986b0ff5079e4d36d8161b1f4d7479bdc94c3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/2@5646864acf73623f3f68e8f0bfd98ee79699ac1b800ee1d3ef031a2911be0e02": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/3@209c62c07222416f233ce86a1cf5612f84c2f8bba740e42b58f60fad5338b890": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "With complete bundle branch blocks the",
+      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/option/3@ed36beed6b3e6d6e81b0038faa220514d46861a9b946eb065fcf935b9ed3c95d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Thus with right bundle branch block",
+      "sha256": "4c22f374588bf6a7cab43c74480eef38f001c3aec60abe580b814cde33983153"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c/trap@1f510532811a676b38f289bc6db63eaf6382697f2e9476b909d023352934d371": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Instead of tall right precordial R",
+      "sha256": "374f8d1d78d7110968bca7cc0f6c570f9a9763cc5f9eed55bfecd28ec6a6033b"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/opening@5841e0b7edc6e2065361f6a30c28f1f4d2d46989c0dd902b950ecff6796a9113": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
+      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/opening@661b74bcd94e40b3be19fa1a2b65cd62df1311cef3d9d9dfbd705271a682763b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
+      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/option/0@929e5e459a087bbc90ef2a88afe51a1316cbb40f88cee7278f586b0b2df00523": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Prolongation of the QT interval is",
+      "sha256": "aacdf37ad44e7eb37e9e2f04c34e0acdd3a903c44da13100953e664ac025beef"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/option/0@9ab04337de82787e53a6a065dbcca29366b13f23b40eb406765273a08ae74a3c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
+      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/option/1@376b6dca950f9b4dec6da257ba0221553dbf119f04516db6e65a9f82c4acf325": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypocalcemia typically prolongs the QT interval",
+      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/option/1@de00fbb89597ccb1b5fbe6937aa7a3f58458840b52d4aa2d8df839ca61c7570f": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypocalcemia typically prolongs the QT interval",
+      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/option/2@9bb4dcf62a2f83d9508199ae77b792b12441b4932c14049808cd06cc15c107da": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Systemic hypothermia Fig 247-15 also prolongs",
+      "sha256": "7ec845c3e0452f4acee941655c010e7b4d06d06a1471640e23990cb2a773ab5c"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/option/3@123d77645ab2e3e1a83eac6496e2f2fd94eb25404eb516dab5b878007483e8a8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Marked systemic hypothermia is associated with",
+      "sha256": "07e9e91564285bd75129ce8b359ae9f04f153a675e3b3505b01298c0eda66d7d"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce/trap@48b19389402cf61e0098dfb57fcc27cc2e3b3ab2324d597b6cd3d38b0d0d18ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Marked systemic hypothermia is associated with",
+      "sha256": "07e9e91564285bd75129ce8b359ae9f04f153a675e3b3505b01298c0eda66d7d"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/opening@6f661ce32a8f91005a7cd13da31dd30033675ec5ccf60576b1acc9d44cdfe4a3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Anginal pain may be masked by",
+      "sha256": "31f7dddeaeb4319aa8c620d3d1bc2d98f6e79c26fa4e0719878efdb7f52cb228"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/opening@b2a6fb58cfef6b42349512504840a3792a8503be54989d48fe9e5fc4f76e2a9d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
+      "sha256": "d7d094c501db3a0700c3267bc00fb894aebd6fda5eab019dddc70c07cdde2e59"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/0@1b1bfa5fcca1ccb7b6a039c2e31999fe24e65b36c508e5edcaf12e275a6b5aaf": {
+      "source": "guidelines/FDA-label-MS-Contin-morphine-ER-Rhodes-2026-openFDA.json",
+      "locator": "section: results[0].overdosage",
+      "firstSix": "10 OVERDOSAGE Clinical Presentation Acute overdose",
+      "sha256": "6d60b5c6f6bac21d78c580ff91afc375cd5c8b06821731c3d41ab03b60ef0ca3"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/0@b38bf149846ece11e950b7335be871f5ab6a8ac82af55f7deb41e7a0cb309a46": {
+      "source": "guidelines/FDA-label-MS-Contin-morphine-ER-Rhodes-2026-openFDA.json",
+      "locator": "section: results[0].overdosage",
+      "firstSix": "10 OVERDOSAGE Clinical Presentation Acute overdose",
+      "sha256": "6d60b5c6f6bac21d78c580ff91afc375cd5c8b06821731c3d41ab03b60ef0ca3"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/1@79b1c9bfd2564a757371be5e043e5731cafcb45c270850d5ac5b35ec6f7a4418": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/1@edf68689fdbd651b9595ca4ca3053eebaa1507f860d31f7da55adcc25b71a20c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Ventricular hypertrophy hypokalemia drugs such as",
+      "sha256": "9e7fb584952a00b77a9137b13fb11560ee6af3c4a3c49043808ffe0672eb9718"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/2@7145c0ccff58529a938fcc4b13c03711016af5c7d378a1f7a58db920b111d2d5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
+      "sha256": "d7d094c501db3a0700c3267bc00fb894aebd6fda5eab019dddc70c07cdde2e59"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/2@d3cd3ce1fcaa38d33824ea5db29b1f916f2846d147f9365d7a61311a4be1c877": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "Cardiac troponin measurements should be part",
+      "sha256": "05343be846d53ed33f555553b8760952a6c4c9644191e949dd2a91664ad4bbac"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/3@7db93ac75b4baf1a84a32646e867dc57dc33c2de3f97e004f00c9bb2b761d23e": {
+      "source": "Harrison 22e",
+      "locator": "p. 887",
+      "firstSix": "Hypercalcemia may produce lethargy weak ness",
+      "sha256": "64e942edfacae7be005bf0034a6f36e0764703155de8e33845fa4a0fbae5d9ae"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/option/3@87de95642036657a3211d574f9fd3171b2a7a2ebeca79248d26f55bae3177006": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Hypercalcemia may cause abbreviation of the",
+      "sha256": "b3c1151f2379ac36157667aa03d2c6facb675565a47622370b08b601f3478847"
+    },
+    "question/mcq-b8e17eb6e6ae4a67e9c089bf/trap@faaf4be01ec52aa97aa84b435f0f6a111c404e8b17cd67999fd04c2fb1ee6a99": {
+      "source": "Hazzard 8e",
+      "locator": "p. 379",
+      "firstSix": "Postoperative ST-segment changes on electrocardiogram ECG",
+      "sha256": "d7d094c501db3a0700c3267bc00fb894aebd6fda5eab019dddc70c07cdde2e59"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/opening@583e9d613722a818db113b6cab05626d907bb885313acad3e8bf1ff9105d1c94": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Hypokalemia Hypothermia Amiodarone H V3 V5",
+      "sha256": "e709efa1cec3b100d12a68781821b26d3e984ddb5523b43508316cb308514dc8"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/opening@6abc0ff6a958558490737c5ee6c656a528734416d9003b933e2587d73b379421": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Prominent repolarization prolongation particularly if due",
+      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/option/0@63d87c79e43182657f2dae9ff4fa2e6b23e077a4733bd3c90c64a9165e2bc391": {
+      "source": "Harrison 22e",
+      "locator": "p. 1964",
+      "firstSix": "Ischemic cardiomyopathy e Monomorphic VT is",
+      "sha256": "befcaa97bbee3a4683b0eb601b01e05f477dd7734cea0f6315da884dfe0e7c2c"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/option/1@38f161d067320703b90ca75c3f39800a95ad069fbf22723a06808b24eb4b171d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Prominent repolarization prolongation particularly if due",
+      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/option/2@541e01ef1cd933be04d90649700460edca1ebbc7b27584b01e74db70563790b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1919",
+      "firstSix": "Tachy-Brady Syndrome Tachycardia-bradycardia tachy-brady syndrome is",
+      "sha256": "ae019143d87b6f2c6aa084601150c12f590ff01d59a2b0cf903b2bcf0ba51f8d"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/option/3@4d50ad94ed177b1c34861a38b064e551822575fe7dabe3b1e221f4d0f90d4934": {
+      "source": "Harrison 22e",
+      "locator": "p. 1925",
+      "firstSix": "Complete heart block third-degree block involves",
+      "sha256": "bf7ab9af76acdc98294a1acf296e8e0ae23ed3b6f6d1b25824319916a34ebc96"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/option/3@5976c542ac6f8ecb660defca3b224a9a621f5bbce1ccd73db452433f26e4506d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1926",
+      "firstSix": "The lower rightfigure demonstrates complete heart",
+      "sha256": "f746287fa44cf1c44b0b6ea34bf2f22690731b0c3b16a812ba4e39014842c469"
+    },
+    "question/mcq-ca112b41bf6d64331ba4750e/trap@a8d039338f78bed3e74887379285d23ca6d4dcf71712187e13df5b66251234e2": {
+      "source": "Harrison 22e",
+      "locator": "p. 1875",
+      "firstSix": "Prominent repolarization prolongation particularly if due",
+      "sha256": "53838f4ab5581f783ea3edcf245ceb69b0168f81adafca7ca5a5e47eaf1f0d01"
+    },
+    "question/mcq-e381f85f630f03e053014a00/opening@53d4c7637cf9e1f299bc3f09d00791abfa8832b9f590b2eea225d46d3bdcaf53": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Instead they are associated with shifts",
+      "sha256": "186f0219ec15fb25f7f2df5463e2fd198c8f4733bc732d02e25500b9791be851"
+    },
+    "question/mcq-e381f85f630f03e053014a00/opening@735172784c9fd11716938748ee0725c334f9102eea5cc17a929940711b90883d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Left anterior fascicular block QRS axis",
+      "sha256": "1052e17001c3a6800440dc381a3ef119feecda27c804adb2481bae21dc7b42db"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/0@01b33227e3af0d41f10d92d8eb1626d69aa3e587bdb445b7f0e083e0d5aee944": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "In contrast left posterior fascicular block",
+      "sha256": "80b47456f8275ae88e5730ffea695579c1b8a61a51c1d323fa7fc0ae98089ea5"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/0@606dd1fdbe7248b64cac0864f842a94c61172e8c69c786cea69ab5524839c83b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Instead they are associated with shifts",
+      "sha256": "186f0219ec15fb25f7f2df5463e2fd198c8f4733bc732d02e25500b9791be851"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/1@0a931a3d871c2e44ca41b399e5847b2a5dc49f8dabe32cd3370348282ad3089d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Left anterior fascicular block QRS axis",
+      "sha256": "1052e17001c3a6800440dc381a3ef119feecda27c804adb2481bae21dc7b42db"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/1@4792549febcb7918dcd5029267c583142e350341009329fec45e7b9f666f5c5b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Partial blocks in the left bundle",
+      "sha256": "f3d75e11bc4b92d70c26fa8534eec65676661185402900ec3aa389ed58201d4b"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/2@40a75daa3bdba0cd1564943d63404e5cf990af375237d5f5206f52136c37f80a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "With complete bundle branch blocks the",
+      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/2@fbf56b958fbab9cce5944207ecaf6151be60d1168f0a21b34d4404ec1c1f9858": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Thus with right bundle branch block",
+      "sha256": "4c22f374588bf6a7cab43c74480eef38f001c3aec60abe580b814cde33983153"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/3@72304a43b5b600b6a3acc878aa9a299404f07d0110939ec7643709ce055d3119": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "As a result left bundle branch",
+      "sha256": "232eb33b0158f2c0af7e7ecd00fb3c86f1a8d77e259f70053b107fa05d8d5404"
+    },
+    "question/mcq-e381f85f630f03e053014a00/option/3@f886e996398376fadff861cf30920ba76479d2e880a36cd227d2cce67b315f14": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "With complete bundle branch blocks the",
+      "sha256": "8bb012a76a1f783d5aaf5764f833e4fef4e7cc872ed34e9b6bd4b0a8de78d904"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/opening@d0785fd248d0bc8c32e9047e0849d8fa751e9aa8c292c1f9ab7d778b6c610145": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
+      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/opening@d651d64218fb7957920553c3055ccbab809e958af4e6cdc336197d7de2971ceb": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Conversely acute inferior or posterolateral infarcts",
+      "sha256": "527104724abf7a1582b2b236914e5651d8609608a0618cdb9dbe92dfc3356b1f"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/0@9e4b6891ab565a6af607007db0138f62fe3ccb33da2dccd8d2e5828a32aa50a7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2079",
+      "firstSix": "In stage 1 there is widespread",
+      "sha256": "253615509b89e6144c4b2b8aa06de3a0a791bfbcff8ca77a64f8dfac420cbe43"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/0@be287420023f34d2315904c097bfbf8df6cc69c7fd1ac42b715b04f5bc782fdf": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "This complication can usually be managed",
+      "sha256": "45eee48e53df8229bf316b971a68f512cf252bfb27ffab17d2d6c4e6e2c14f99"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/1@9213afbf6a934be96d7bed088642e96b8aa856f73a9c3ffe8577a97c74b6b052": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
+      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/1@f2804b5c76ed473c29005e1f44ce452f1c6a12b4df391eac9086126c84bc7225": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "E OTHER COMPLICATIONS Recurrent Chest Discomfort",
+      "sha256": "2cca771b5720cdcb1e69eae3dc481f46de95b6fee9ed14c93e01202c06143995"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/2@32475ef75ddb622967e133c6dc0a1852382139766b16453f791ac6b831131a55": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "In contrast in stable patients after",
+      "sha256": "723fa8cee69965259ba8110bc9e18dc88226ffeb59f9c2e15677b40336fe9308"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/option/3@4b7299006cc76b3a20a4eb1b140b5e45b09b46040ca92ecf0e85cd0e3d12b9e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 2125",
+      "firstSix": "The complications of LV aneurysm do",
+      "sha256": "84835bb396e9e55529e39183f5ecc1e67c3aca7b157661f65dfd9bb30e9e022b"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5/trap@482457985ec5975a7f0c55a94bb3d5e2aa8753446d36329db3a9681207755ff8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2079",
+      "firstSix": "In stage 1 there is widespread",
+      "sha256": "253615509b89e6144c4b2b8aa06de3a0a791bfbcff8ca77a64f8dfac420cbe43"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/opening@823602133e8f6d97ea47495ac54694d241766be996cf6b5654174c82d2b49095": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/1@7cef9ef7c745e198936144a22226874ecaeb7de3106e62cc504b838a097a570b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@09ee602fb9f121823ed678e33cd14b34d27918c90ceebdb223d51c6933a8ea26": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Oral β-blocker or diltiazem/verapamil for ongoing",
+      "sha256": "272c52fb665f82ca99bfedc1aa9154f949a2bacc7a083e24bb19f65a4008eeff"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/2@b09c8a6301173a774242169ecfcfe9a6c81cb1a717feacdfa12c5ba574cca7f4": {
+      "source": "Harrison 22e",
+      "locator": "p. 1940",
+      "firstSix": "If the impulse from the sinus",
+      "sha256": "a546feec99aa202705829a7d8ad862357dbbca795577823df9daa9d9a89a9d45"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/option/3@38e7912e2c586a62c8e4af782c22072a2c475f4cb9123a85c9a6fe1dd50ae2a9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "Treatment of SVT should be individualized",
+      "sha256": "e85480b0f6b3ff2a80587ffff60d5459b5b6076baee4085783acafc07df4aac8"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a/trap@cb03889ed45a9c434b4eb0cd098c0eac7b1874d4234af1bb4f18d407e7f1394e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1206",
+      "firstSix": "b-Blocker diltiazem verapamil amiodarone and digoxin",
+      "sha256": "ffd93a9407922260af231382070846db581922fe29cd584754189dfa424358ad"
+    },
+    "question/mcq-420e45d36b4c335fd335a3fa/opening@6490400ea5c3c5a71cfbe89363b8389a515311bf639558fe6efd1e0d1eee8328": {
+      "source": "Harrison 22e",
+      "locator": "p. 2135",
+      "firstSix": "Masked hypertension should be suspected especially",
+      "sha256": "e63f9f377aa187d0250caa40c6871371cce0d9441e846f4d58f9587b159758d6"
+    },
+    "question/mcq-420e45d36b4c335fd335a3fa/opening@a0eebf40bb8eca581325920d9c457d87c5ae2658f3ae68c26bec36690dba0fd6": {
+      "source": "Harrison 22e",
+      "locator": "p. 1871",
+      "firstSix": "Multiple voltage criteria for left ventricular",
+      "sha256": "8dc965886f9b8111576c0d9fbad297d337dd8ccd47b64a07f57eb6c9dec4b1d1"
+    },
+    "question/mcq-420e45d36b4c335fd335a3fa/option/0@24586346aa31d450d8d870f6982a4830ee7b16731680288320abfaf1eea38a02": {
+      "source": "Harrison 22e",
+      "locator": "p. 2021",
+      "firstSix": "Hypertensive heart disease is usually associated",
+      "sha256": "67f97f98ae02014861bd50851ef7f3de10844dcba516ba7524e9799b520f9df4"
+    },
+    "question/mcq-420e45d36b4c335fd335a3fa/option/1@7cc4271c03e1ef7d7b009ad847c3334a523511b90cc3b62f679e245800e50d53": {
+      "source": "Harrison 22e",
+      "locator": "p. 2135",
+      "firstSix": "In con trast adults with masked",
+      "sha256": "edada73f970da349b252411e2550e5d3e8ac94455089bef4ca56341d295b916f"
+    },
+    "question/mcq-420e45d36b4c335fd335a3fa/trap@586a1cc967dbfa3d75a5c98856c8780bad06b8ac2316751b9f494cf11afb84b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2021",
+      "firstSix": "Hypertensive heart disease is usually associated",
+      "sha256": "67f97f98ae02014861bd50851ef7f3de10844dcba516ba7524e9799b520f9df4"
+    },
+    "question/mcq-4a9b0601d02097631620711b/opening@a847e5c92e0ed76c9c87c9a657d49c30aa5744aa72fc14c5bf9fa8a9a5fa0244": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Conduction system fibrosis and loss of",
+      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
+    },
+    "question/mcq-4a9b0601d02097631620711b/opening@fd56a209e48332c42cc7b9a1e638d91bc701c6b55b856d592b0ef9326bcaf3ee": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Left anterior fascicular block QRS axis",
+      "sha256": "1052e17001c3a6800440dc381a3ef119feecda27c804adb2481bae21dc7b42db"
+    },
+    "question/mcq-4a9b0601d02097631620711b/option/0@40e324cb0e3784329f1542879a19ce401a9aac29bb715df68e112dcafcd15ce1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Conduction system fibrosis and loss of",
+      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
+    },
+    "question/mcq-4a9b0601d02097631620711b/option/1@bb85f38420c70d2bc98e04624103377bf6cbafb1aa3d026a7de4b3048dbe7ee8": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "The number of pacemaker cells is",
+      "sha256": "34ac3baca5ed27ebccabec7a7d897fcaf7d2e69771198b813b1d9e38d65942ce"
+    },
+    "question/mcq-4a9b0601d02097631620711b/option/1@c038e43ff6de6ca902484dc805d770c8dad7a1337db111e88ea1ce0969cb42a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Conduction system fibrosis and loss of",
+      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
+    },
+    "question/mcq-4a9b0601d02097631620711b/option/2@d69cfc8928185aebb471c8de8fb26299be62d9984880c4e6848ecfd12fe94929": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1117",
+      "firstSix": "Nowhere is cellular dropout more impressive",
+      "sha256": "624d0e5c8b5f15682679c7aa9a0f17999132be567d9c7c7750a4a26a6f1fb06d"
+    },
+    "question/mcq-4a9b0601d02097631620711b/option/3@b171899118b1c3637bfff6cbfc322908dddd6441dfcbf7d0bac31665c08d91f9": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Conduction system fibrosis and loss of",
+      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
+    },
+    "question/mcq-4a9b0601d02097631620711b/trap@4bd2152eebabce71062feb2523bf3a445e838559c55281e3d29bb822ccb0d616": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1116",
+      "firstSix": "Conduction system fibrosis and loss of",
+      "sha256": "1d21d9a9d23bd68c7001e2a70c12f7a19f3996a3a8d7b9517129b7bba64c978c"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/opening@2e2914d4d512b840005508da0505f4cc8eaf9e5bff3600d13fb1beafea0a202c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1932",
+      "firstSix": "Atrial tachycardia or flutter with preexcitation",
+      "sha256": "174495dc95918c72ebb5dc30bc2de8436355ffcf379558fd38db2a08ac4fc185"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/opening@cc8483b143d4441fd9b37e1f396bfb2d51d91b4d4df16530e065d70a0f6d4839": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "Typically for a period of time",
+      "sha256": "24cbfcb0c4f257389e0d237d0c27f54dba56d3089f1eb3da31c176e3bdd16ada"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/0@cc26a32de645318a4d6dda3539716ca84157a5feb9397802f7037b085c16f8d7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "AF has been detected up to",
+      "sha256": "d9a4620b2043ed3a5263773905195f7a7e4bf747017f7f4da5b93d94b2ab5c4f"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/0@e13571e5c7aa099980e9f690be61cd278c00a875772b522f019e6859134ed88c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1932",
+      "firstSix": "Atrial tachycardia or flutter with preexcitation",
+      "sha256": "174495dc95918c72ebb5dc30bc2de8436355ffcf379558fd38db2a08ac4fc185"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/1@ab460e9e1627a35c45ef2075bf8919b5a53b22e45496aefd1d2fa910d963e068": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "Paroxysmal AF is defined as a",
+      "sha256": "b700e1edfc849b185b0b2deb51c92d2b9b342b51cf3545ba870487d072dbcc20"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/2@4d89d786c56f8f447704777da6b1c112678f3e9268fba1ece668320a0e9f198a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1948",
+      "firstSix": "TABLE 258-1 Categorization of Atrial Fibrillation",
+      "sha256": "da845423886b049f6e033844bf5d7bcdd888b1cfdead357d10a4fa2c19d7ee5a"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/2@a49dcf58944f8ef89a6a7409267245a127c8ab5f7e02f9d4641087d2a8bfb0ad": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "Persistent AF refers to AF that",
+      "sha256": "975e8b8c1f2b0f0eaee6ef166fe75257cf8b4486505a017bc899ea7de2dfddfa"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/3@6b1bcca7813f95ba02b780e6bd64cee22ed063914ed3f9a0dff2b4d242905d1e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1948",
+      "firstSix": "A nonconducted premature atrial contraction PAC",
+      "sha256": "dba64c4c8f82834aefafce7108cf647b6b88d1735fd9b398a456620ad2b93249"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/option/3@a47965b23ef853ca958b82a77e544d325d8d49d0c68b5e4727859d9f11a78bce": {
+      "source": "Harrison 22e",
+      "locator": "p. 1948",
+      "firstSix": "A nonconducted premature atrial contraction PAC",
+      "sha256": "dba64c4c8f82834aefafce7108cf647b6b88d1735fd9b398a456620ad2b93249"
+    },
+    "question/mcq-4fe048330eaffd128c17c261/trap@0c03a7d19a8a1cb8f352f2e31c269d52fdd4363742c9c88fda191ab944cbb911": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "AF is diagnosed by electrocardiogram ECG",
+      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/opening@c19a0b9de065f32c2c4a65e4d7a03e0180cff0e57f6c3863cde77317f243ae6c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Additional leads V-V may show acute",
+      "sha256": "ea8ea75a04e42f16b597d891d8584e32280e5ba052b7cc59c714547e7247f833"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/opening@e3887cef1eba183b2ffa2d49049a79ddbc5d509d63787378e0ed665bd1b7fc46": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/0@6f78ab04c1340cb82a000e9bb004603ae50ae228317ee05fe3b41f29de85c47d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/0@ec851a97e9a2e171dab58dd8807972972fb3013322268d9b11fc77540dfd1c5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Acute right ventricular ischemia usually produces",
+      "sha256": "4d3bcae2f86aed74e065821ba1a580006b3852a4f3b3353cbea5b517fc5d8a93"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/1@552d995140bd2d6771dbf35f322b699732aae3847bffea5055f7de1e817f0c5a": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/1@c4caca385881e8181256e379dc3817d22bcf9e28af9d2c01bad01e4253d1caab": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Loss of depolarization forces due to",
+      "sha256": "d01c5582828f598a034fcf577ee12ef1ece822036b376ba6921bc1514ba0c6aa"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/option/3@8e525e86be33f21503b4eb793d2663d2d0ac1cda3c505ac0868773baf3b5acbe": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "However clinicians may also overdiagnose ischemia",
+      "sha256": "a57eab379e0007c0a1a5e88dff773acf3a2d1d319d4b81fc1714d672f1ac7e9c"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5/trap@d48da8cd801c5b992dfb0fb2d67566e5cc45fc4b7615c74b34a96707839ca4ce": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "Inferior wall ischemia produces changes in",
+      "sha256": "b5cbe6c7c1edb54bcca08b5e1439402aafff2504aff4cc78ed6f37333c6df680"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/opening@03f7a4efa8b96563e1ac40946cad700aa9e7c5967f972873357d1745a140a4b9": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/opening@ec297c432a03f7ddc0cd0bc1c1bfdc1d5da7aab2167d1d795094e2896cc95f59": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Digitalis glycosides also shorten the QT",
+      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/0@7f24489041ccb989e1797a86774482512442c7b11a59da38f43d55798149203c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Digitalis glycosides also shorten the QT",
+      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/0@d8bb45c6029684bdbd58b364aeb96060ed35491dec71c1e97682a7807663cd67": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Digitalis glycosides also shorten the QT",
+      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/1@5b34973f712578058cbb8ee9e76956f37a0c642cbb1e355ccda36620e2d6db6b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypokalemia Fig 247-15 prolongs ventricular repolarization",
+      "sha256": "da3e0916b0d8bb110bdd83e1831c261eba263811036bae8420392affbb47982e"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/1@8b7a82967d1d652567298cbebb79a66f90aa7c0b7868bbc715415733744dcf03": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Ventricular hypertrophy hypokalemia drugs such as",
+      "sha256": "9e7fb584952a00b77a9137b13fb11560ee6af3c4a3c49043808ffe0672eb9718"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/2@33a361ea44ab9b236c168bb5e92bf2bfbbb0565f089f8bdff865380c9e938005": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Ventricular hypertrophy hypokalemia drugs such as",
+      "sha256": "9e7fb584952a00b77a9137b13fb11560ee6af3c4a3c49043808ffe0672eb9718"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/2@3b9096275961fc200d9fc2202506e1fab07beb4fb78e75e10d1f1b9955fab266": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "With ischemia confined primarily to the",
+      "sha256": "cce5b808e989e99f74b7afa11b22d954a8fff02ca12a337e3317813aefcc13c9"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/3@8b040e3ded349973c6b596160ef04bf6bf97079da7193fb6ac722610d974e967": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypocalcemia typically prolongs the QT interval",
+      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/option/3@fb1f70277f0964a27bc454e7d5ce28b3586d70216f78655fdef1d2d675983141": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Hypocalcemia typically prolongs the QT interval",
+      "sha256": "4904ed5d831d020513c35936db563d7f0a302649a1a53fae94b5c8f2a0d04c1b"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8/trap@ed60f4221814a43f91de49f60739ac758dd4a926801657bfe816d90f64206417": {
+      "source": "Harrison 22e",
+      "locator": "p. 1874",
+      "firstSix": "Digitalis glycosides also shorten the QT",
+      "sha256": "8ff824ad1e95798402591d2fb2de57f7a2b3fe856af108155ce156d640471897"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/opening@1678c08409e8169f1531744875e9dccd52df2731951c31edacd49bc1e7fe9e92": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "For patients who have LVEF 35",
+      "sha256": "f04afa3583a5974ced00ca1fda06921d28ce89e217cf19e909c8ff3b289fe00c"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/opening@22f95d7d59449b9ff9a4682c6781c1affd6b3bffaf7eb711fb5c7a58009a720c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Patients with left bundle branch block",
+      "sha256": "fb9782bad8b2113a9a668177e4fe90652b6a15e3b31060970af0cd1f6faedd8b"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/0@24b20d8a1ae77957103acb01f1fadd2ade1ffc79ef0724c4ccac9018f84391fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "CRT is indicated in patients with",
+      "sha256": "a46a4b114905011ebb09a69706810584b08dc50035a94fea2d89f24f6192f7e3"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/0@79e4049737d47ae8715d394effde3afe45d1a789e46b0c1de0933b0ef46e1a75": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "In contrast to ICDs which reduce",
+      "sha256": "b81488495d91baafe6b0dd7ea5de6465c4e88abadccd2eb8204ed47a186ccfe1"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/1@3ecc795c59fdee5281cc9425ba593e49c92a80190b2d080ff2141922f4d30ce6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "Given the well-proven mortality benefits of",
+      "sha256": "443156482335487eadb9ac89ba429aa702cfc1b79d6a3ed7307c39209506c284"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/1@3fd881dea1029c95b275c11f4766f7f68cfd7e6a3e7014569c1c68baece4e339": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1183",
+      "firstSix": "All subjects enrolled had a left",
+      "sha256": "66055770c27ac44988913d612ee9d6ce0350d51290fc7c1ceaa436c972b368b0"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/2@5aed2ec6fde3470f3c5aee67ec8d01a831ce572b6a9d9be8a93c71fae823f421": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "AF is diagnosed by electrocardiogram ECG",
+      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/2@ee5a286b2ddbc9c5273be2e3ac4ae6be6685989565ab9abf4c17dbd6cccf8e96": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1201",
+      "firstSix": "A recent metanalysis reported that catheter",
+      "sha256": "8001e5cbe79b018c04227c24142d6f29d7b2b450f675ee6bc3e5ed6306e3b4d1"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/3@87a6c7e4705529203fbe3024f33475e3fcb3905a23e0020b87e6d2c5d53bca64": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1184",
+      "firstSix": "Patients with left bundle branch block",
+      "sha256": "fb9782bad8b2113a9a668177e4fe90652b6a15e3b31060970af0cd1f6faedd8b"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/option/3@9845dc58b6ad0b6e91551705041226897e7e98708090eb4d2ca1c9f6f03be3a9": {
+      "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "For patients who have LVEF 35",
+      "sha256": "f04afa3583a5974ced00ca1fda06921d28ce89e217cf19e909c8ff3b289fe00c"
+    },
+    "question/mcq-e0281183e7fd26e485f88c2d/trap@da03a3da4e3f456f97fd38c74a5e82ec71aff038492837df3845ac63b3d79284": {
+      "source": "Harrison 22e",
+      "locator": "p. 1947",
+      "firstSix": "AF is diagnosed by electrocardiogram ECG",
+      "sha256": "fc6d63bbc51fafb0bb076d904146b826047c0d86c57db2ef2a0c1e0bb049f965"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/opening@cb683dc895c55896b61e85f66b1c15010054a91dfcc1af56581345f13f7131cf": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/opening@dbdba1e3a8836d1aa12043bc444b762a023c6d19fc3fd0e1736918bf23a823e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Necrosis of sufficient myocardial tissue may",
+      "sha256": "5db7ebfa25f19be748e1394515de2c0245e6e9a3edeb2fc5069cc29b27fc7840"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/0@0297ee8493b5c6324a4cefa3024eefe7f088520b4e776e8922d4780c4fa91568": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/0@e13a58dbd6a8f24626f4ac0c25b3c1c8e5b902da38cb0fe73eb43e259477f0e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 1869",
+      "firstSix": "Since this vector points toward the",
+      "sha256": "6db09c61e6246f48be8dcdf00bee59d0088f4954b7c40a6215bcffa792ea2bda"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/1@95dad778b6f91abc2665d1c58ac778477727dbd0be30ad6cc01cb589d5affc9d": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/1@e13b5a7293f69cc248ff83bbc46dad8feb50de669a63475c3a721bc001c7fd5e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/2@4d8a31e44ca66ddb867dd162e2df1517e5931c818a93bddbc9f1abd3eb4c30b8": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Necrosis of sufficient myocardial tissue may",
+      "sha256": "5db7ebfa25f19be748e1394515de2c0245e6e9a3edeb2fc5069cc29b27fc7840"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/2@f60652d2499e759b254ade2b944ec86f33f8f6040c1e0969f9c0fd5665b08c01": {
+      "source": "Harrison 22e",
+      "locator": "p. 1872",
+      "firstSix": "In contrast left posterior fascicular block",
+      "sha256": "80b47456f8275ae88e5730ffea695579c1b8a61a51c1d323fa7fc0ae98089ea5"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/3@b50ba1d369b1d867237ddbfeda92ca0b1e73553a3675d2aa375dc36c09ce6048": {
+      "source": "Harrison 22e",
+      "locator": "p. 1873",
+      "firstSix": "Necrosis of sufficient myocardial tissue may",
+      "sha256": "5db7ebfa25f19be748e1394515de2c0245e6e9a3edeb2fc5069cc29b27fc7840"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/option/3@cb71db9c18d9b81b291dbe44332d17fbcdb6217138e31bfb821efcadd67e8959": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right axis deviation also may occur",
+      "sha256": "9c92489d0971a9702551b891b5ed1be9865394a506e01603886437e89c6a3942"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa/trap@fa8d0799844185165c33b83cc37fe760dd1bfaba01e87c01514db8aa70056962": {
+      "source": "Harrison 22e",
+      "locator": "p. 1870",
+      "firstSix": "Right ventricular hypertrophy due to a",
+      "sha256": "56f1d9ae7a60c0d983ab12b972827c8f8d36da43ee24e599d7cb3f36d524f777"
     }
   },
   "corrections": {
@@ -330018,8 +330063,8 @@
       "change": "5e42411315028c009d9afc5bc95ea3be8992b50bfdc3bcce280967e5f7f25b8d"
     },
     "question/mcq-255b040d4f4fb9b781b9da4e": {
-      "issue": "meaning2-meaning2-b05-mcq-255b040d4f4fb9b781b9da4e",
-      "change": "e7dde9e3228d45351f6f640ea8307e45348504a8ec27884763874e632bdefed9"
+      "issue": "retired-twin/mcq-255b040d4f4fb9b781b9da4e",
+      "change": "bdb256d03d0a90093f4402687d55f9a452c7f39ef631a4bbb6c7512b19640377"
     },
     "question/mcq-255b168ea98665c25979872a": {
       "issue": "meaning-meaning-b01-mcq-255b168ea98665c25979872a",
@@ -331090,8 +331135,8 @@
       "change": "131dd55c4600f3091af432a9579c42f822e8147e533f6f416fb1934674b7cfe1"
     },
     "question/mcq-317758cb163077b8232d417c": {
-      "change": "8b37475d4162e18af40910a12af456fefb4847c5931c31f5e6d58f015f72b62f",
-      "issue": "blocks-2412/mcq-317758cb163077b8232d417c"
+      "issue": "ecgcase-2512/e01",
+      "change": "83e7900ae709d04315b669c15a7017c11a3db233eb7943ecbc45a9130f5f8d9f"
     },
     "question/mcq-31782ec7576d24363ccf2c35": {
       "issue": "reread-2412/mcq-31782ec7576d24363ccf2c35",
@@ -332558,8 +332603,8 @@
       "change": "dfb857ef16c1c9979c1ff7bdb7cf5d1418f3bb11a7d6d03527e65dc6cd042dd8"
     },
     "question/mcq-420e45d36b4c335fd335a3fa": {
-      "change": "fab24bd108235b21533590bd224723828d0bb969b4ba3e46fba7d8553da71c37",
-      "issue": "fix-agy-2412/mcq-420e45d36b4c335fd335a3fa"
+      "issue": "ecgcase-2512/e02",
+      "change": "d6955d60bb8e329d0a11d90f57787414d70230a5cd0b774d5408c15d69a51c97"
     },
     "question/mcq-421adf780ad350977cfd36db": {
       "issue": "meaning-meaning-b15-mcq-421adf780ad350977cfd36db",
@@ -333382,8 +333427,8 @@
       "issue": "blocks-2412/mcq-4a93f9dc2190fd7ca3ebb63d"
     },
     "question/mcq-4a9b0601d02097631620711b": {
-      "issue": "meaning-meaning-b17-mcq-4a9b0601d02097631620711b",
-      "change": "40c3f831c6bb1325b44d973d445f393b2ac056567d98f1cda8380f7abd98df53"
+      "issue": "ecgcase-2512/e02",
+      "change": "274e67ba206c5c3bb525621de363aa0abdd17e609a1f597a99d90c6820258f17"
     },
     "question/mcq-4aa2c99dfcccf398fd3aa8c9": {
       "change": "5cff88f7af0f8a5a48da3ea4cf1aac727a72b148032eea54a711016574d5e7d6",
@@ -333662,8 +333707,8 @@
       "change": "ee33aadd85dc1d27297a3d0ea0f67ef16a64df7a200a35c06daad2c517cee545"
     },
     "question/mcq-4dec2d983702d00ea7515640": {
-      "issue": "meaning2-meaning2-b03-mcq-4dec2d983702d00ea7515640",
-      "change": "06d4d0f95d95ccde18f93779bcad5db98b88c82b1527e05d3e9259a78b2e554b"
+      "issue": "ecgcase-2512/e01",
+      "change": "88fb6b1d5e8921e7ad9949cdf35786e734aa7ccb0f2a36da0b3305191e961b13"
     },
     "question/mcq-4df23ccce54417cd14df5f8a": {
       "issue": "meaning-meaning-b09-mcq-4df23ccce54417cd14df5f8a",
@@ -343366,8 +343411,8 @@
       "change": "d541b5d07b968b492ded6883cb92a3652e9b86356b33114f1688da7855d36d0a"
     },
     "question/mcq-b8e17eb6e6ae4a67e9c089bf": {
-      "issue": "editions-2512/mcq-b8e17eb6e6ae4a67e9c089bf",
-      "change": "4a9f9c6dbbfb843d2224f45df0efa4e4d9351c3892e8611922abbf1b3fe0c684"
+      "issue": "ecgcase-2512/e01",
+      "change": "e005397cf6d4853ff76be9ee4acf49dc8a12618e44e703aa13d6c67124ec6034"
     },
     "question/mcq-b8f160135d3f9aa0abf5667b": {
       "issue": "parked-unchecked-16.12.2026",
@@ -344802,8 +344847,8 @@
       "issue": "blocks-2412/mcq-ca1075e9f3e6a89b4f786420"
     },
     "question/mcq-ca112b41bf6d64331ba4750e": {
-      "issue": "meaning2-meaning2-b05-mcq-ca112b41bf6d64331ba4750e",
-      "change": "5e7c044ba2d6c22e5f8f8c3212af6d9afcc7a886df4ee37185dce57f9c8dabca"
+      "issue": "ecgcase-2512/e01",
+      "change": "d1ccf850ee750d3925bf335cf921b07c21101d9e1339ce92e4c5ddc025c43a62"
     },
     "question/mcq-ca177a327ff792680989d99a": {
       "issue": "parked-unchecked-16.12.2026",
@@ -346746,8 +346791,8 @@
       "change": "3bb1418707fb35014edceba095802577f90755d9c158478b8c44a817d986fb36"
     },
     "question/mcq-e0281183e7fd26e485f88c2d": {
-      "change": "946c61133865be6cffb83903ab3dc24bf88d539c1bffd5f0af37f6786f4145cb",
-      "issue": "blocks-2412/mcq-e0281183e7fd26e485f88c2d"
+      "issue": "ecgcase-2512/e02",
+      "change": "866a486bcca47755f2e34a0d49f01ca0bc05bcdc2673b3b126220b90a49a26d9"
     },
     "question/mcq-e02dc3465b3c555272329b04": {
       "issue": "B8-mcq-e02dc3465b3c555272329b04",
@@ -347042,8 +347087,8 @@
       "issue": "blocks-2412/mcq-e37ba64de1c10f62779e63e7"
     },
     "question/mcq-e381f85f630f03e053014a00": {
-      "issue": "meaning-meaning-b21-mcq-e381f85f630f03e053014a00",
-      "change": "b9a111d025ba6143a4d4b414209ce62dddc4838cc1c6541b6bb74832265f0dfb"
+      "issue": "ecgcase-2512/e01",
+      "change": "5fa5cb6d9e32d0a962bf174b22901e52d8e07aceef239f19112e39c5fbd328ef"
     },
     "question/mcq-e38a159784baf82abc35df47": {
       "change": "f9c0340deed964c4e278195261681a5bc345d3eb69b6ad5e471e9346fb597880",
@@ -356296,6 +356341,42 @@
     "study/laws": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04-W04-12",
       "change": "55fdbe64d80932de10693acb96d25b1777fed631eed98e4786f990b5c1a342d7"
+    },
+    "question/mcq-317abff84486577428639876": {
+      "issue": "ecgcase-2512/e01",
+      "change": "e5be8e2c26376192d81eaa3982bd48c8405bdd6ef227485045814e380095b432"
+    },
+    "question/mcq-60207fb9e99c329dcebf974c": {
+      "issue": "ecgcase-2512/e01",
+      "change": "ff371613e8fcfecc15e4fe3f253fdb26205b24972fdcb05ca85310984f71fd3d"
+    },
+    "question/mcq-8db93b8ee5605e971bdcc9ce": {
+      "issue": "ecgcase-2512/e01",
+      "change": "215142dbc994d6c149c6e9fa331e609179b902283a5bb9196a79d8ccb08a46ef"
+    },
+    "question/mcq-fb2fd3ec010fb7a98d0941e5": {
+      "issue": "ecgcase-2512/e01",
+      "change": "87bb634e729d483edb9d722765febe1dce9cda7b0e9c01d4df37e53ce0c140ad"
+    },
+    "question/mcq-2d1b37ed0fdee896b49b2b2a": {
+      "issue": "ecgcase-2512/e02",
+      "change": "4ca3f7261ad58fc6aea153a3b6b4013512d004044f35ba3cc2ccb4835932ca42"
+    },
+    "question/mcq-4fe048330eaffd128c17c261": {
+      "issue": "ecgcase-2512/e02",
+      "change": "0027df90c4e3dd6bfcb4e4eaa7d6018798cc6d57f026f27336c8bb554d25b888"
+    },
+    "question/mcq-c62ebfe9e2095de1fdf9bdb5": {
+      "issue": "ecgcase-2512/e02",
+      "change": "126a7e4e3bf78cde16be2f72a6ce78391a45056cb9495f95d8705d76c0c76bd9"
+    },
+    "question/mcq-d8f9f94b077a089b28186cb8": {
+      "issue": "ecgcase-2512/e02",
+      "change": "d0d5094431177ef7b4ebef972a30a328d20e278d3e0e8da64ee79440d9e32169"
+    },
+    "question/mcq-ef7b060d2fd9671ef12f94fa": {
+      "issue": "ecgcase-2512/e02",
+      "change": "df79cd19a90d3cd53185aa199e9bc8b6ee6d8d51db3c79c8337c8647e938b4c8"
     }
   }
 }
