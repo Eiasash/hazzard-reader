@@ -4,15 +4,15 @@
     "1s": [
       {
         "title": "Aging definition and evolution",
-        "mnemonic": "Synchronized, not sick: evolution guards youth, then steps back.",
+        "mnemonic": "Aging is not a disease. Evolution protects the young, then lets go.",
         "page": "3–5",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aging is not a disease; mammalian aging rates span a 100-fold range, from shrews to whales.",
-              "Natural selection molds development, then fades past ages rarely reached in the wild (about 6 months for mice).",
-              "Rodent caloric restriction and Ames dwarf pituitary mutants (over 40% gain) coordinately delay multi-tissue aging, not one disease."
+              "Aging is not a disease. Among mammals its speed differs 100-fold, from shrews to whales.",
+              "Natural selection shapes development, but it fades at ages that are rarely reached in the wild, which is about 6 months for mice.",
+              "Caloric restriction in rodents delays a very wide range of aging processes, not a single disease. Ames dwarf mice, with a pituitary defect, live more than 40% longer."
             ]
           }
         ],
@@ -22,15 +22,15 @@
       },
       {
         "title": "Caloric restriction across species",
-        "mnemonic": "Dietary restriction: Rodents add forty, monkeys split, human hearts profit.",
+        "mnemonic": "Rodents on less food live up to 40% longer. Monkey results disagree.",
         "page": "5–7",
         "groups": [
           {
             "title": "",
             "items": [
-              "Restriction works from weaning or early adulthood; starting past half mouse median lifespan (about 28 months) remains controversial.",
-              "Rhesus monkeys show delayed aging but inconsistent lifespan gains; human dietary restriction (DR) improves lipids and blood pressure, longevity unknown.",
-              "DR is not just leanness or slower metabolism: respiration rises in some tissues while liver reactive oxygen species damage falls."
+              "Restriction works when started at weaning or early in adulthood. Whether it works when started after half the median lifespan is controversial. The median mouse lifespan is about 28 months.",
+              "Rhesus monkeys on less food age later, but their gain in lifespan is inconsistent. In humans, dietary restriction (DR) improves lipids and blood pressure, and its effect on longevity is unknown.",
+              "DR is more than being lean or having a slow metabolism. Respiration rises in some tissues, while damage from reactive oxygen species in the liver falls."
             ]
           }
         ],
@@ -40,15 +40,15 @@
       },
       {
         "title": "Macronutrients and methionine restriction",
-        "mnemonic": "Mix, not math: methionine-light eats more yet lives forty longer.",
+        "mnemonic": "Low-methionine rats eat more. They live 40% longer.",
         "page": "5–7",
         "groups": [
           {
             "title": "",
             "items": [
-              "In flies and mice, macronutrient balance (not calories) primarily predicts lifespan; relatively low protein commonly yields the longest life.",
-              "Methionine-restricted rats live 40% longer despite eating more calories per gram of lean mass; mice still benefit when started in mid-adulthood.",
-              "Methionine-restricted mice show low insulin, glucose, and insulin-like growth factor 1; short pre-surgery, ischemia, or chemotherapy restriction helps rodents."
+              "In flies and mice, the balance of macronutrients, not the calories, mainly predicts lifespan. A diet relatively low in protein commonly gives the longest life.",
+              "Rats on little methionine live 40% longer, although they eat more calories per gram of lean mass. Mice still benefit when it starts in mid-adulthood.",
+              "Mice on little methionine have low insulin, glucose and insulin-like growth factor 1. In rodents, even a short restriction before surgery, ischemia or chemotherapy helps."
             ]
           }
         ],
@@ -64,15 +64,15 @@
       },
       {
         "title": "Insulin IGF GH signaling",
-        "mnemonic": "Dwarf size, giant life: early growth hormone erases the gain.",
+        "mnemonic": "Dwarf mice live longer. Early growth hormone takes the gain away.",
         "page": "7–11",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mutating daf-2 makes worms live over twice as long via forkhead box O (FoxO), which AKT inactivates by nuclear export.",
-              "Snell dwarfs (one-third size) live about 40% longer; deleting pregnancy-associated plasma protein A, or neutralizing insulin-like growth factor 1 in older females, also extends mouse life.",
-              "Growth hormone (GH) at 2 weeks (not 4) erases Ames longevity; first-3-week crowded-litter milk restriction extends mouse life 10% to 20%."
+              "Worms with a mutated daf-2 live more than twice as long. This works through forkhead box O (FoxO), which AKT switches off by moving it out of the nucleus.",
+              "Snell dwarf mice, far smaller than normal mice, also live longer. Mice also live longer without pregnancy-associated plasma protein A, or when insulin-like growth factor 1 is neutralized in older females.",
+              "Growth hormone from 2 weeks of age erases Ames longevity. Started at 4 weeks, it does not. Less milk in the first 3 weeks of life, as in a crowded litter, extends mouse life 10% to 20%."
             ]
           }
         ],
@@ -82,15 +82,15 @@
       },
       {
         "title": "mTOR and autophagy",
-        "mnemonic": "Cut mTOR to clean the floor: pause translation, turn on autophagy.",
+        "mnemonic": "Less mTOR means less building and more cleaning, and a longer life.",
         "page": "8–9, 11",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mammalian target of rapamycin (mTOR) complex 1 promotes translation and blocks autophagy; inhibiting it links most closely to longevity.",
-              "Downregulating target of rapamycin (TOR) extends yeast, worm, and fly life; rapamycin extends rodent life, and mTOR complex 2 may also contribute.",
-              "Nearly all invertebrate lifespan gains need intact lysosomal autophagy; extra autophagy protein ATG5 extends mouse life and improves old-mouse glucose tolerance."
+              "Complex 1 of the mammalian target of rapamycin (mTOR) promotes translation and blocks autophagy. Inhibiting this complex is linked most closely to longevity.",
+              "Less target of rapamycin (TOR) makes yeast, worms and flies live longer, and rapamycin does the same in rodents. mTOR complex 2 may contribute too.",
+              "Nearly every gain in the lifespan of invertebrates needs intact autophagy in the lysosomes. In mice, more of the autophagy protein ATG5 extends life and improves glucose tolerance in old age."
             ]
           }
         ],
@@ -100,15 +100,15 @@
       },
       {
         "title": "Sirtuins and longevity",
-        "mnemonic": "Sirtuins sip cell fuel: whole-body stalls, brain and male six score.",
+        "mnemonic": "Whole-body SIRT1 adds no life. Brain SIRT1 does.",
         "page": "9–10",
         "groups": [
           {
             "title": "",
             "items": [
-              "Mammals have seven nicotinamide adenine dinucleotide (NAD+)-consuming sirtuins, three in mitochondria; tissue NAD+ rises with fasting or dietary restriction.",
-              "Whole-body sirtuin 1 (SIRT1) overexpression protects metabolism without extending mouse lifespan; brain-only SIRT1, and whole-body sirtuin 6 in males, do extend it.",
-              "Resveratrol-type SIRT1 activators help mice mainly on high-fat diets; whether they act directly or via AMP-activated protein kinase is debated."
+              "Mammals have seven sirtuins. They consume nicotinamide adenine dinucleotide (NAD+), which rises in the tissues with fasting or dietary restriction.",
+              "More sirtuin 1 (SIRT1) in the whole body protects the metabolism of mice but does not make them live longer. More SIRT1 in the brain alone does. More sirtuin 6 in the whole body does so too, but in males only.",
+              "Activators of SIRT1 such as resveratrol help mainly mice on a high-fat diet. Whether they act directly or through AMP-activated protein kinase is debated."
             ]
           }
         ],
@@ -118,14 +118,14 @@
       },
       {
         "title": "Oxidative stress and catalase",
-        "mnemonic": "Stress-proof cells win, antioxidant pills fail—only mitochondrial catalase delivers.",
+        "mnemonic": "Cells that resist stress live longer, but antioxidant pills do not help.",
         "page": "10–14",
         "groups": [
           {
             "title": "",
             "items": [
-              "Dwarf-mouse cells resist peroxide, heat, ultraviolet light, metals, and paraquat; long-lived-species fibroblasts resist peroxide, and restricted mice resist acetaminophen hepatotoxicity.",
-              "Weakening reactive oxygen species defenses often spares lifespan and antioxidants fail (they may raise mortality); only mitochondrial catalase extends mouse life."
+              "Cells of dwarf mice resist peroxide, heat, ultraviolet light, metals and paraquat, and fibroblasts of long-lived species resist peroxide. Mice on dietary restriction resist liver damage from acetaminophen.",
+              "Weaker defenses against reactive oxygen species often do not shorten life, and antioxidants fail and may even raise mortality. Only catalase in the mitochondria makes mice live longer."
             ]
           }
         ],
@@ -135,14 +135,14 @@
       },
       {
         "title": "Telomeres and cellular senescence",
-        "mnemonic": "Fifty splits, then two paths: keep p53 and stall, lose p53 and fuse.",
+        "mnemonic": "Human cells stop dividing after about 50 doublings.",
         "page": "13–14",
         "groups": [
           {
             "title": "",
             "items": [
-              "Human fibroblasts halt around 50 doublings as TTAGGG telomeres erode; in rodents, telomere loss seems unlikely to drive normal aging.",
-              "Short telomeres trigger senescence (with p53) or chromosome-fusion cancer (without p53); p16/INK4a prevents cancer but drains stem cells, while human senolytics remain experimental."
+              "Human fibroblasts stop after around 50 doublings, because their TTAGGG telomeres get shorter. In rodents, loss of telomeres seems unlikely to drive normal aging.",
+              "When telomeres become too short, the cell stops dividing and becomes senescent. Without p53, chromosomes fuse and cancer can follow. p16 may prevent cancer early in life, but it drains the stem cells."
             ]
           }
         ],
@@ -152,14 +152,14 @@
       },
       {
         "title": "Body size and longevity",
-        "mnemonic": "Ponies outlast steeds: short dodges cancer, tall dodges heart death.",
+        "mnemonic": "Small animals of a species outlive the large ones.",
         "page": "14–17",
         "groups": [
           {
             "title": "",
             "items": [
-              "Small dogs (lower insulin-like growth factor 1), ponies, and slow-growth mice outlive larger peers; dietary restriction extends Ames dwarfs, not growth-hormone-receptor knockouts.",
-              "Wealth confounds height: tall stature links to fewer cardiovascular deaths, short to fewer cancer deaths; Laron dwarfism has far less cancer and diabetes."
+              "Small dogs, with their lower insulin-like growth factor 1, outlive large dogs, and ponies outlive horses.",
+              "In humans, wealth confounds height. Tall people have fewer cardiovascular deaths, and short people have fewer cancer deaths. People with Laron dwarfism have far less cancer and diabetes."
             ]
           }
         ],
@@ -169,15 +169,15 @@
       },
       {
         "title": "Mouse lifespan drugs",
-        "mnemonic": "Four drugs RACE mouse lifespan: Rapamycin leads both, while A-C-E favor males.",
+        "mnemonic": "Rapamycin extends life in both sexes of mice. Acarbose and canagliflozin work best in males.",
         "page": "17–19, 21",
         "groups": [
           {
             "title": "",
             "items": [
               "In genetically mixed mice, rapamycin extends both sexes up to 26%, even when started past half median survival.",
-              "Acarbose (22% males, smaller female gain), canagliflozin (14% median males only), and 17-alpha-estradiol (19% males only) extend mouse life; glycine helps both sexes.",
-              "In older adults, an mTOR inhibitor boosted influenza vaccine response; a metformin multi-disease trial is under way."
+              "Acarbose extends mouse life by 22% in males and less in females. Canagliflozin adds 14% to the median, in males only. 17-alpha-estradiol adds 19%, also in males only. Glycine helps both sexes.",
+              "In older adults, an mTOR inhibitor improved the response to the influenza vaccine. A trial of metformin against several diseases is under way."
             ]
           }
         ],
@@ -187,15 +187,15 @@
       },
       {
         "title": "Human longevity genetics",
-        "mnemonic": "One-fifth heritable, disease-skewed; three candidates gleam, only APOE repeats on screen.",
+        "mnemonic": "Genes explain only 15% to 20% of lifespan. Of the candidate genes, only APOE has repeated.",
         "page": "17–20",
         "groups": [
           {
             "title": "",
             "items": [
               "Heritability is modest (possibly higher at extreme ages) and largely reflects disease-risk alleles rather than aging itself.",
-              "Candidate studies enrich forkhead box O3A (FOXO3A), apolipoprotein E (APOE), and sirtuin 3 (SIRT3) in longevity; whole-genome screens replicate only APOE across studies.",
-              "Centenarians are depleted of lethal-disease alleles; a better antiaging phenotype is a disease-free 70-year-old with sharp senses, cognition, strength, and vaccine response."
+              "In studies of candidate genes, forkhead box O3A (FOXO3A), apolipoprotein E (APOE) and sirtuin 3 (SIRT3) go with longevity. When the whole genome is screened, only APOE is found again and again.",
+              "Centenarians carry fewer alleles for lethal diseases. A better model of slow aging is an old person without disease, with sharp senses, good cognition, strength and a good vaccine response."
             ]
           }
         ],
@@ -211,15 +211,15 @@
       },
       {
         "title": "Progeroid aging syndromes",
-        "mnemonic": "Progeria laminates the nucleus, Werner unzips DNA—neither copies normal aging.",
+        "mnemonic": "Progeria is a lamin fault. Werner is a helicase fault.",
         "page": "20",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hutchinson-Gilford progeria syndrome usually involves nuclear-membrane lamin A mutations; Werner syndrome (WS) usually involves Werner (WRN) DNA helicase and endonuclease mutations.",
-              "WS patients often develop cataracts, graying, and by early thirties osteoporosis, diabetes, and atherosclerosis, yet lack Alzheimer disease, amyloidoses, hypertension, and immune failure.",
-              "WS boosts rare mesenchymal tumors (epithelial and blood cancers far fewer), adding flat feet, malleolar ulcers, subcutaneous calcifications, and urinary hyaluronic acid."
+              "Hutchinson-Gilford progeria usually comes from a mutation in lamin A, a protein of the nuclear membrane. Werner syndrome (WS) usually comes from a mutation in WRN, a DNA helicase and endonuclease.",
+              "Patients with WS often get cataracts and gray hair, and by the early thirties osteoporosis, diabetes and atherosclerosis. They do not get Alzheimer disease, amyloidosis, hypertension or immune failure.",
+              "WS brings rare tumors of mesenchymal tissue, and far fewer epithelial and blood cancers. It also brings flat feet, ulcers over the malleoli, calcifications under the skin and hyaluronic acid in the urine."
             ]
           }
         ],
@@ -229,14 +229,14 @@
       },
       {
         "title": "Aging research and ethics",
-        "mnemonic": "Slowing aging beats curing cancer ten-to-one, while shelf supplements sell zero proof.",
+        "mnemonic": "Slowing aging would beat curing cancer about 10-fold.",
         "page": "3, 20–22",
         "groups": [
           {
             "title": "",
             "items": [
-              "Modeling projects that slowing aging at rodent scale would beat eliminating all cancer or myocardial infarction.",
-              "Older-adult trials can test diseases or aging markers instead of lifespan; rodent longevity models extend healthy lifespan, not terminal disability.",
+              "According to a model, slowing aging as much as in rodents would gain more than eliminating all cancer or all myocardial infarction.",
+              "Trials in older adults can test diseases or markers of aging instead of lifespan. In rodents, the methods that extend life extend healthy life, not the time of disability at its end.",
               "No evidence shows melatonin, dehydroepiandrosterone (DHEA), resveratrol, or homeopathic nutritional supplements delay or reverse human aging."
             ]
           }
@@ -247,15 +247,15 @@
       },
       {
         "title": "Normal organ aging",
-        "mnemonic": "Dry thirst, mild leaks, trapped air—yet gut absorption and phase two stay fair.",
+        "mnemonic": "With age the valves leak a little and the lungs trap air.",
         "page": "",
         "groups": [
           {
             "title": "",
             "items": [
               "Thirst, renin, aldosterone fall (renal antidiuretic hormone response may dull); drug absorption stays largely unchanged, fat-soluble distribution widens, and hepatic phase I (not II) slows.",
-              "By 80, 90% of apparently healthy people have trivial or mild central valve leaks; aging also loses 75% of sinoatrial pacemaker cells, spares left ventricular mass, lengthens electrocardiogram intervals, and widens pulse pressure.",
-              "Lungs trap air (higher residual volume, lower diffusing capacity); about 30% keep glomerular filtration rate, most lose 10% per decade past fourth decade, vocabulary persists."
+              "By age 80, 90% of apparently healthy people have small leaks of several valves. Aging also takes 75% of the pacemaker cells of the sinoatrial node, as well as some of the conduction fibers. Left ventricular mass does not change.",
+              "The lungs trap air, and their diffusing capacity falls. About 30% of people keep their kidney function. In most, it falls by about 10% per decade after the fourth decade. Vocabulary stays."
             ]
           }
         ],
@@ -6557,7 +6557,7 @@
     "34s": [
       {
         "title": "Presbycusis risk factors",
-        "mnemonic": "Men fade first; estrogen shields, while sugar and clogged vessels starve the stria.",
+        "mnemonic": "Men lose their hearing earlier. Diabetes and vascular disease starve the inner ear.",
         "page": "489–491",
         "groups": [
           {
@@ -6565,7 +6565,7 @@
             "items": [
               "Men lose hearing earlier, from the late 30s to early 40s, and women catch up with them in later decades.",
               "Heritability is spread across many genes, probably with no single major gene; estrogen appears protective, whereas postmenopausal progesterone replacement harms hearing.",
-              "Diabetes, vascular disease, noise, smoking, aminoglycosides, cisplatin, and negative aging stereotypes are risk factors for age-related hearing loss; diabetes and vascular compromise threaten the highly vascular stria vascularis."
+              "Risk factors for age-related hearing loss are diabetes, vascular disease, noise, smoking, aminoglycosides, cisplatin and negative stereotypes about aging. Diabetes and vascular disease threaten the stria vascularis, because it is so rich in vessels."
             ]
           }
         ],
@@ -6580,15 +6580,15 @@
       },
       {
         "title": "Cochlear hair cell anatomy",
-        "mnemonic": "Base is high, apex is low; one inner sends in, three outers boost the flow.",
+        "mnemonic": "High tones sit at the base of the cochlea, low tones at the tip.",
         "page": "489, 492–494",
         "groups": [
           {
             "title": "",
             "items": [
-              "High frequencies map to the cochlear base and low frequencies to the apex; scala media endolymph carries high potassium and a positive potential.",
-              "One row of inner hair cells transduces sound to afferent nerves, while three rows of outer hair cells amplify; lost hair cells never regenerate.",
-              "Core tests: pure-tone audiometry (hearing loss = a threshold shift of 25 decibels or more), tympanometry, acoustic reflex, word recognition; passive otoacoustic emissions and auditory brainstem response suit incapacitated patients."
+              "The base of the cochlea hears high frequencies, and the apex hears low ones. The endolymph of the scala media is rich in potassium and has a positive potential.",
+              "One row of inner hair cells turns sound into nerve signals, and three rows of outer hair cells amplify it. Hair cells that are lost never grow back.",
+              "Core tests are pure-tone audiometry, tympanometry, acoustic reflex and word recognition. Hearing loss may be defined from a threshold shift of 25 decibels. Passive otoacoustic emissions and auditory brain stem response suit incapacitated patients."
             ]
           }
         ],
@@ -6596,15 +6596,15 @@
       },
       {
         "title": "High-frequency speech loss",
-        "mnemonic": "Three decibels double intensity; lose high tones and 'sick' turns 'thick' at the party.",
+        "mnemonic": "Lose the high tones, and \"sick\" sounds like \"thick\".",
         "page": "494–495",
         "groups": [
           {
             "title": "",
             "items": [
-              "Decibels are logarithmic: each 3-decibel rise roughly doubles sound intensity, and a 25-decibel loss turns normal conversation into a whisper.",
-              "Words that hinge on f, k, s, t and th blur first ('three socks' sounds like 'free fox'); lip-reading and context partly compensate.",
-              "High-frequency loss causes the party effect: trouble following noisy conversations despite quiet-room hearing, even if told hearing is normal for age."
+              "Decibels are logarithmic, so every 3 decibels roughly double the intensity of a sound. After a loss of 25 decibels, normal conversation sounds like a whisper.",
+              "The first words to blur are those that depend on f, k, s, t and th, so \"three socks\" sounds like \"free fox\".",
+              "Loss of high frequencies causes the party effect: the patient hears well in a quiet room but cannot follow a noisy conversation, and may have been told that the hearing is normal for age."
             ]
           }
         ],
@@ -6619,15 +6619,15 @@
       },
       {
         "title": "Audiogram and central aging",
-        "mnemonic": "Hair cells slope, stria flattens, shooters notch four—then central aging scrambles noisy speech.",
+        "mnemonic": "Strial loss gives a flat audiogram. Shooting notches it at 4 kHz.",
         "page": "495–497",
         "groups": [
           {
             "title": "",
             "items": [
-              "Four peripheral patterns: sloping sensorineural (most common), flat metabolic (strial), stiff-membrane mechanical (decline over 50 decibels), and mixed (overlapping pathologies).",
-              "Aminoglycosides mimic high-frequency presbycusis; shooters show a unilateral 4-kilohertz notch, and moderate noise may cause glutamatergic synaptopathy ('hidden hearing loss').",
-              "Central aging often impairs speech recognition despite normal audiograms; QuickSIN identifies speech-in-noise deficits independent of hearing loss, and the Hearing-Impaired Montreal Cognitive Assessment is sometimes used to help parse peripheral from central factors."
+              "The peripheral forms differ on the audiogram. The sloping sensorineural one is the most common. The strial (metabolic) one is flat. The mechanical one comes from a stiff membrane, with a decline of more than 50 decibels. In the mixed one, several pathologies overlap.",
+              "Aminoglycosides cause a loss that looks like high-frequency presbycusis. Shooters have a notch at 4 kilohertz on one side. Moderate noise may damage the synapses (\"hidden hearing loss\").",
+              "With central aging, the audiogram can be normal while speech is poorly understood. QuickSIN finds this trouble with speech in noise, independent of hearing loss. The Hearing-Impaired Montreal Cognitive Assessment sometimes helps to tell a peripheral problem from a central problem."
             ]
           }
         ],
@@ -6635,15 +6635,15 @@
       },
       {
         "title": "Hearing aids and implants",
-        "mnemonic": "Half skip aids, fifteen percent stick; under sixty percent sentences, cochlear implants click.",
+        "mnemonic": "Half never try a hearing aid. Under 60% on sentences, think implant.",
         "page": "499–500",
         "groups": [
           {
             "title": "",
             "items": [
-              "Digital hearing aids boost acuity up to about 3,000 hertz, yet about half never try them, and compliance stays around 15% whether aids are paid for or free.",
-              "Cochlear implants bypass hair cells to stimulate the auditory nerve electrically; success needs a healthy cochlear nerve, cognition shapes outcome, and age is no contraindication.",
-              "Hearing loss is associated with cognitive decline without randomized proof that aids prevent it; 3-year daily folic acid gave only a very small low-frequency benefit in one Dutch study."
+              "Digital hearing aids improve hearing up to about 3,000 hertz. Yet about half of the patients never try them, and only around 15% keep using them, whether they pay or get them free.",
+              "A cochlear implant bypasses the hair cells and stimulates the auditory nerve, so it needs a healthy nerve. Cognition affects the result, but age is no contraindication.",
+              "Hearing loss is associated with cognitive decline, but no randomized trial proves that hearing aids prevent it. In one Dutch study, 3 years of daily folic acid gave only a very small benefit, in the low frequencies."
             ]
           }
         ],
@@ -6651,7 +6651,7 @@
       },
       {
         "title": "Hearing loss referral thresholds",
-        "mnemonic": "Under twenty is fine, sixty splits devices; sudden silence needs urgent three-day referral.",
+        "mnemonic": "Under 20 dB is normal. Sudden deafness needs care within 3 days.",
         "source": "Lin FR. Age-Related Hearing Loss. N Engl J Med 2024;390:1505–1512 (doi:10.1056/NEJMcp2306778)",
         "groups": [
           {
@@ -13587,15 +13587,15 @@
     "64s": [
       {
         "title": "TBI and dementia risk",
-        "mnemonic": "Traumatic Brain Injury: Total dementia yes, Typical Alzheimer no",
+        "mnemonic": "Brain injury raises all-cause dementia, not typical Alzheimer disease.",
         "page": "997–999",
         "groups": [
           {
             "title": "",
             "items": [
-              "Traumatic brain injury (TBI) of any severity raises overall dementia risk, graded by Glasgow Coma Scale, loss of consciousness, and posttraumatic amnesia.",
-              "Large autopsy cohorts found no link between traumatic brain injury with loss of consciousness and clinical Alzheimer dementia or its plaques and tangles.",
-              "Axonal injury is one of the most common neuropathologies across all TBI severities; small single moderate-severe series showed chronic blood-brain barrier disruption (47% surviving ≥1 year) and, in deaths at age ≤60, sulcal-depth tangles."
+              "A traumatic brain injury (TBI) of any severity raises the overall risk of dementia. Severity is graded by the Glasgow Coma Scale, the loss of consciousness and the posttraumatic amnesia.",
+              "Large autopsy studies found no link between a traumatic brain injury with loss of consciousness and clinical Alzheimer dementia, or its plaques and tangles.",
+              "Axonal injury is one of the most common neuropathologies across all TBI severities. In small studies of a single moderate-severe injury, 47% of those who survived a year or more had chronic blood-brain barrier disruption. In those who died at age 60 or younger, tangles clustered at sulcal depths."
             ]
           }
         ],
@@ -13611,15 +13611,15 @@
       },
       {
         "title": "TBI and synucleinopathies",
-        "mnemonic": "Knocked out, Shaken up: head blows breed Parkinson and Lewy",
+        "mnemonic": "Head injury raises the risk of Parkinson disease. Years of contact sport bring Lewy bodies.",
         "page": "999",
         "groups": [
           {
             "title": "",
             "items": [
-              "Middle-aged and older adults had 44% higher Parkinson disease (PD) risk after traumatic brain injury (TBI) than after nonbrain trauma.",
-              "In one pooled study, shorter loss of consciousness predicted cortical Lewy bodies, and longer loss predicted microinfarcts and, in one cohort, PD.",
-              "Longer contact-sport careers best predicted neocortical Lewy body disease (odds ratio 6.24 in pooled analysis), which was associated with parkinsonism and dementia."
+              "In middle-aged and older adults, the risk of Parkinson disease (PD) was 44% higher after a traumatic brain injury (TBI) than after an injury to another part of the body.",
+              "In one pooled study, a shorter loss of consciousness predicted Lewy bodies in the cortex. A longer loss predicted microinfarcts and, in one cohort, PD.",
+              "A longer career in contact sport was the best predictor of Lewy body disease in the neocortex (odds ratio 6.24 in a pooled analysis). That disease went with parkinsonism and dementia."
             ]
           }
         ],
@@ -13628,15 +13628,15 @@
       },
       {
         "title": "CTE clinical presentation",
-        "mnemonic": "Moody youth, Motor elders; Only the microscope confirms after death.",
+        "mnemonic": "Moody when young, motor when old. Only the microscope confirms it, after death.",
         "page": "997, 999–1000, 1005",
         "groups": [
           {
             "title": "",
             "items": [
-              "Chronic traumatic encephalopathy (CTE) is associated with repetitive mild head impacts—concussions and asymptomatic subconcussive blows—from contact sports, military blasts, or abuse.",
-              "In general, behavioral and mood symptoms are more common in younger patients, whereas motor and cognitive deficits dominate in older adults.",
-              "No test confirms CTE in life; evaluate exposure, test cognition, exclude mimics, and leave definitive diagnosis to autopsy."
+              "Chronic traumatic encephalopathy (CTE) is associated with many mild blows to the head, in contact sport, military blasts or abuse. Some are concussions, and others cause no symptoms at all (subconcussive blows).",
+              "In general, behavior and mood symptoms are more common in younger patients, and motor and cognitive deficits dominate in older adults.",
+              "No test confirms CTE in life. Ask about exposure, test cognition and exclude diseases that look like it. Only an autopsy gives the definite diagnosis."
             ]
           }
         ],
@@ -13645,15 +13645,15 @@
       },
       {
         "title": "CTE vs ARTAG pathology",
-        "mnemonic": "Deep sulcal neurons around a vessel diagnose it; Astrocytes alone just mimic aging.",
+        "mnemonic": "Neurons around a deep sulcal vessel make the diagnosis. Astrocytes alone do not.",
         "page": "997–1004",
         "groups": [
           {
             "title": "",
             "items": [
-              "One cortical lesion diagnoses chronic traumatic encephalopathy (CTE): hyperphosphorylated tau in deeper-layer neurons around small vessels at a sulcal depth.",
-              "Supportive features include superficial cortical layers II–III tangles, hippocampal cornu ammonis 2 and 4 involvement, dot-like neurites, subcortical tau, and subpial thorny astrocytes.",
-              "Purely astrocytic perivascular tau is age-related tau astrogliopathy (ARTAG), not CTE; a study of 310 older Europeans found ARTAG in 38% and zero CTE."
+              "A single cortical lesion is enough to diagnose chronic traumatic encephalopathy (CTE). It is hyperphosphorylated tau in neurons of the deeper layers, around small vessels, at the depth of a sulcus.",
+              "Other features support it: tangles in the superficial cortical layers II–III and in the hippocampal fields CA2 and CA4, dot-like neurites, tau under the cortex, and thorny astrocytes under the pia.",
+              "Tau around vessels that sits only in astrocytes is age-related tau astrogliopathy (ARTAG), not CTE. In a study of 310 older Europeans, 38% had ARTAG and none had CTE."
             ]
           }
         ],
@@ -13662,15 +13662,15 @@
       },
       {
         "title": "CTE McKee staging",
-        "mnemonic": "Four trauma stages: Spot, Spread, Seahorse, Spine",
+        "mnemonic": "The four stages go from a spot, to a spread, to the hippocampus, to the whole brain.",
         "page": "1000–1005",
         "groups": [
           {
             "title": "",
             "items": [
-              "McKee stages chronic traumatic encephalopathy (CTE) in four steps: stage I has 1–2 focal cortical lesions; stage II has ≥3 lesions with superficial spread.",
-              "Stage III hits the hippocampus (seahorse) and medial temporal lobe; stage IV fills cortex, diencephalon, brainstem, cerebellum, and spinal cord (usually sparing calcarine cortex).",
-              "Consensus severity grades already-diagnosed CTE on a few tissue blocks as low (stages I–II) or high (stages III–IV)."
+              "McKee divides chronic traumatic encephalopathy (CTE) into four stages. Stage I has 1–2 focal lesions in the cortex. Stage II has 3 lesions or more, with superficial spread.",
+              "Stage III reaches the hippocampus and the medial temporal lobe. Stage IV fills the cortex, diencephalon, brainstem, cerebellum and spinal cord, and usually spares the calcarine cortex.",
+              "The consensus scale grades CTE that is already diagnosed, on a few tissue blocks, as low (stages I–II) or high (stages III–IV)."
             ]
           }
         ],
@@ -13679,15 +13679,15 @@
       },
       {
         "title": "CTE progression predictors",
-        "mnemonic": "Stage follows the Clock, not the Concussion Count",
+        "mnemonic": "The stage rises with the years of play, not with the number of concussions.",
         "page": "1000, 1004–1005",
         "groups": [
           {
             "title": "",
             "items": [
-              "In football-player brain series, chronic traumatic encephalopathy stage correlated with career length, years since retirement, and age at death, supporting cumulative-exposure progression.",
-              "By contrast, pathological stage did not significantly relate to concussion count, position played, years of education, or lifetime steroid use.",
-              "Neuroinflammation, phosphorylated tau density, and white-matter rarefaction rise with stage and correlate with dementia; comorbidities may also drive decline, while some cases stay indolent."
+              "In the brains of football players, the stage went with the length of the career, the years since retirement and the age at death. This supports the idea that the disease progresses with total exposure.",
+              "The stage did not significantly depend on the number of concussions, the position played, the years of education or the lifetime use of steroids.",
+              "Inflammation, the density of phosphorylated tau and the thinning of white matter increase with the stage, and they go with dementia. Other diseases may also drive the decline, and some cases progress slowly."
             ]
           }
         ],
@@ -13696,12 +13696,12 @@
       },
       {
         "title": "Older-adult head trauma",
-        "mnemonic": "Older head hit: Scan the risk, Stop the bleed, Skip steroids",
+        "mnemonic": "After a head injury in old age, scan early, reverse the anticoagulant and give no steroids.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Head computed tomography after head trauma is justified by older age (>65 years), underlying coagulopathy, two or more episodes of vomiting, >30 minutes of retrograde or persistent anterograde amnesia, seizure, or drug/alcohol intoxication.",
+              "After a head injury, computed tomography is justified above age 65, with a clotting disorder, with two or more episodes of vomiting, after a seizure, or with drugs or alcohol. It is also justified when the patient forgets more than 30 minutes before the injury, or keeps forgetting what came after it.",
               "Reverse dabigatran with idarucizumab, and factor Xa inhibitors with andexanet alfa or four-factor prothrombin complex concentrate (25–50 units/kg) if unavailable (US commercial sales of andexanet alfa ended for thrombosis risk, while Ondexxya remains EU-authorized).",
               "Chronic subdural hematoma turns isodense at 2 to 6 weeks; avoid dexamethasone (worse outcomes in trials), and give 7-day seizure prophylaxis after severe injury."
             ]
@@ -13856,15 +13856,15 @@
     "66s": [
       {
         "title": "Ageism grief and loneliness",
-        "mnemonic": "Integrity seeks Wisdom; Grief keeps Worth",
+        "mnemonic": "Integrity seeks wisdom. Normal grief often keeps self-worth.",
         "page": "1022–1025",
         "groups": [
           {
             "title": "",
             "items": [
-              "Erikson's eighth stage (65 and older) balances integrity versus despair with wisdom as its virtue; depression and anxiety are not normal aging.",
-              "Normal grief often preserves self-worth; pervasive hopelessness, guilt, anhedonia, or suicidal ideation suggest major depression; complex grief affects up to 7% of geriatric patients.",
-              "Subjective loneliness differs from living alone, rises in the late 80s, and predicts depression, anxiety, cognitive decline, and dementia."
+              "Erikson's eighth stage, from age 65, weighs integrity against despair, and its virtue is wisdom. Depression and anxiety are not a normal part of aging.",
+              "In normal grief self-worth is often preserved. Hopelessness, guilt or anhedonia that touches everything, or suicidal thoughts, suggest a major depression. Up to 7% of geriatric patients have a complex grief.",
+              "Loneliness is a feeling and not the same as living alone. It rises in the late 80s, and it predicts depression, anxiety, cognitive decline and dementia."
             ]
           }
         ],
@@ -13874,14 +13874,14 @@
       },
       {
         "title": "Delirium vs cognitive screening",
-        "mnemonic": "Attention waves? Rule out delirium first",
+        "mnemonic": "Think of delirium when attention fluctuates.",
         "page": "1025–1027",
         "groups": [
           {
             "title": "",
             "items": [
-              "Delirium's hallmark is fluctuating attention and alertness; sustained-attention tasks such as the Montreal Cognitive Assessment (MoCA) help detect it.",
-              "Brief and multi-domain screens detect deficits but not etiology; the gold standard for diagnosing dementia is a specialist neuropsychological battery (at least 3 to 5 hours)."
+              "The hallmark of delirium is attention and alertness that fluctuate. Tasks of sustained attention, like those in the Montreal Cognitive Assessment (MoCA), help to detect it.",
+              "Screening tests find a deficit, but not its cause. The gold standard for the diagnosis of dementia is a full neuropsychological battery by a specialist, which takes at least 3 to 5 hours."
             ]
           }
         ],
@@ -13891,15 +13891,15 @@
       },
       {
         "title": "Late-life psychosis patterns",
-        "mnemonic": "Late-onset means Ladies, Lighter, Lower; Lewy reacts even to quetiapine",
+        "mnemonic": "Late-onset schizophrenia is mostly women. Lewy body disease can react even to quetiapine.",
         "page": "1026–1028",
         "groups": [
           {
             "title": "",
             "items": [
-              "Schizophrenia needs ≥2 symptoms persisting ≥6 months; late-onset cases (ages 40–60, vast majority women) generally have milder positive symptoms and lower dose needs.",
-              "Delusional disorder starts later in women (60–69) than in men (40–49); antipsychotics are the only expert-recommended treatment.",
-              "About 41% with Alzheimer disease develop psychosis (often misidentification or theft delusions); Lewy body disease features visual hallucinations and severe reactions even to quetiapine."
+              "Schizophrenia needs at least 2 symptoms. They last for at least 6 months. In late-onset cases, which begin at ages 40–60 and are mostly in women, the positive symptoms are milder and lower doses are enough.",
+              "Delusional disorder starts later in women (60–69) than in men (40–49). Antipsychotics are the only treatment that experts recommend.",
+              "About 41% of patients with Alzheimer disease develop psychosis, often a misidentification or a delusion of theft. Lewy body disease brings visual hallucinations, and severe reactions even to quetiapine."
             ]
           }
         ],
@@ -13909,14 +13909,14 @@
       },
       {
         "title": "Antipsychotic dosing and taper",
-        "mnemonic": "Quarter to Half, Slow to Climb, Taper in Time",
+        "mnemonic": "Start at a quarter to half the dose and climb slowly. Then try tapering.",
         "page": "1027–1029",
         "groups": [
           {
             "title": "",
             "items": [
-              "Antipsychotics raise stroke and mortality in dementia; one outpatient trial (>40 years) showed 36% 1-year metabolic syndrome and over half stopping by 6 months.",
-              "Try nonpharmacological care first; document informed or proxy consent, climb slowly, and test the need by incremental dose reduction."
+              "In dementia, antipsychotics raise the risk of stroke and death. In one outpatient trial of patients over 40, 36% had a metabolic syndrome at 1 year, and more than half stopped the drug by 6 months.",
+              "Try nondrug care first. Then document consent from the patient or the proxy, climb slowly, and lower the dose step by step to see whether the drug is still needed."
             ]
           }
         ],
@@ -13926,15 +13926,15 @@
       },
       {
         "title": "Late-life suicide assessment",
-        "mnemonic": "Asking won't Plant it; Remove the means, see them Weekly",
+        "mnemonic": "Asking will not plant the idea. Remove the means.",
         "page": "1029–1031",
         "groups": [
           {
             "title": "",
             "items": [
-              "Older adults have the highest completed suicide rate; asking directly does not increase thoughts—probe intent, lethal plans, and preparatory steps.",
-              "Prior attempts top future-attempt risk (though most completions lack them); mood disorders, substance use, pain, illness, male sex, and inpatient admission/discharge weeks add risk.",
-              "High acute risk needs emergent evaluation and family-assisted lethal-means removal; collaborative primary-care depression care has the strongest prevention evidence."
+              "Older adults have the highest rate of completed suicide. Asking directly does not bring the thoughts on, so ask about intent, a lethal plan and preparations.",
+              "An earlier attempt is the strongest risk for another attempt, although most people who complete suicide never tried before. Mood disorders, substance use, pain, illness and male sex add risk, and so do the weeks of admission and discharge.",
+              "A high acute risk calls for an emergency evaluation, and the family helps to remove lethal means. Of all prevention, depression care shared with the primary-care clinic has the strongest evidence."
             ]
           }
         ],
@@ -13944,15 +13944,15 @@
       },
       {
         "title": "Anxiety medical mimics",
-        "mnemonic": "Check the Body First: Late Panic Means Medical",
+        "mnemonic": "Rule out medical causes first. Panic that starts late is often medical.",
         "page": "1031–1033",
         "groups": [
           {
             "title": "",
             "items": [
-              "Full anxiety disorders affect about 5%–15% of elders (2:1 female): roughly half generalized anxiety, 40% phobias (falling commonest), 10% trauma, obsessive-compulsive, or panic.",
-              "Exclude medical mimics, drugs, and withdrawal by timing first; roughly 25% with anxiety have major depressive disorder, and nearly 50% with depression have anxiety.",
-              "Panic starting past 65 often reflects medical illness; rare late-onset obsessive-compulsive disorder links to basal ganglia lesions, and generalized anxiety rarely remits spontaneously."
+              "Full anxiety disorders affect about 5% to 15% of older adults, with a 2:1 female predominance. About half are generalized anxiety. About 40% are phobias. Fear of falling is the commonest phobia. PTSD, OCD and panic make up most of the remaining 10%.",
+              "First exclude medical illness, drugs and withdrawal, and look at the timing. Anxiety and depression often come together: about 25% of patients with anxiety have major depression, and nearly 50% of those with depression have anxiety.",
+              "Panic that starts after 65 often comes from a medical illness. Obsessive-compulsive disorder that starts late is rare and goes with lesions of the basal ganglia. Generalized anxiety rarely disappears by itself."
             ]
           }
         ],
@@ -13962,15 +13962,15 @@
       },
       {
         "title": "Late-life anxiety treatment",
-        "mnemonic": "Subtract Before Adding: Half-Dose Serotonin, Zero Benzodiazepines",
+        "mnemonic": "Start SSRIs at half the dose. Avoid benzodiazepines.",
         "page": "1033–1034",
         "groups": [
           {
             "title": "",
             "items": [
-              "Start with psychotherapy (fear of falling needs exercise and fall precautions) and deprescribe aggravating drugs like oxybutynin before adding anxiolytics.",
+              "Start with psychotherapy. For fear of falling, add exercise and fall precautions. Stop drugs that make anxiety worse, such as oxybutynin, before you add an anxiolytic.",
               "Selective serotonin or serotonin-norepinephrine reuptake inhibitors lead pharmacotherapy (2020 exam: citalopram, not donepezil, oxazepam or quetiapine, for anxiety in mild dementia); monitor sodium.",
-              "Buspirone is no rescue drug; avoid tricyclic antidepressants (cardiotoxic, anticholinergic) and benzodiazepines (falls, cognition, dependence)."
+              "Buspirone does not help at once, so it is no rescue drug. Avoid tricyclic antidepressants, which harm the heart and are anticholinergic, and benzodiazepines, which cause falls, cognitive harm and dependence."
             ]
           }
         ],
@@ -13986,14 +13986,14 @@
       },
       {
         "title": "Geriatric primary sleep disorders",
-        "mnemonic": "Retrain sleep, skip sleeping pills; Restless walks, Dreaming acts, Evening light holds.",
+        "mnemonic": "Retrain sleep before pills. Evening light delays sleep.",
         "page": "1034–1036",
         "groups": [
           {
             "title": "",
             "items": [
-              "Chronic insomnia needs cognitive behavioral therapy first; Z-drugs carry fall and cognitive risks, and antihistamines lack evidence.",
-              "Sleep apnea may present with nocturia, confusion, or falls without obesity; confirm by polysomnography and treat with continuous positive airway pressure.",
+              "Chronic insomnia needs cognitive behavioral therapy first. The Z-drugs carry a risk of falls and cognitive harm, and there is no good evidence for antihistamines.",
+              "Sleep apnea may show itself as nocturia, confusion or falls, also in a patient who is not obese. Confirm it by polysomnography and treat it with continuous positive airway pressure.",
               "Trap: dopamine agonists are the textbook choice for restless legs, but current practice starts with gabapentinoids and iron; rapid eye movement sleep behavior disorder heralds synucleinopathies and needs video polysomnography."
             ]
           }
@@ -14010,9 +14010,9 @@
           {
             "title": "",
             "items": [
-              "Screen alcohol misuse with 10-item geriatric questionnaires; check mean corpuscular volume, liver enzymes, and carbohydrate-deficient transferrin, and prefer naltrexone over disulfiram.",
-              "Alcohol or benzodiazepine withdrawal needs vitamins (thiamine), electrolytes, volume support, and glucuronidated lorazepam, oxazepam, or temazepam (usable even in severe liver dysfunction, unlike chlordiazepoxide).",
-              "Avoid chronic benzodiazepines and long-term opioids (acetaminophen first); cannabis harms cognition without treating dementia or mood; offer nicotine replacement and behavioral support."
+              "Screen for alcohol misuse with one of the 10-item geriatric questionnaires. Check the mean corpuscular volume, liver enzymes and carbohydrate-deficient transferrin. Naltrexone is preferred to disulfiram.",
+              "In withdrawal from alcohol or benzodiazepines, give thiamine and other vitamins, electrolytes and fluids. The benzodiazepine is lorazepam, oxazepam or temazepam, which can be used even in severe liver disease, unlike chlordiazepoxide.",
+              "For pain, try acetaminophen before an opioid, and avoid long-term benzodiazepines. Cannabis harms cognition and does not treat dementia or mood. To stop smoking, offer nicotine replacement and behavioral support."
             ]
           }
         ],
@@ -14028,8 +14028,8 @@
           {
             "title": "",
             "items": [
-              "Personality disorders affect 11%–15% of older adults (up to one-third in major depression or dysthymia), with Clusters A and C outnumbering Cluster B.",
-              "Confirm lifelong adolescent or early-adult onset via collateral after treating medical and psychiatric illnesses; borderline disorder carries 60% to 70% suicide attempts.",
+              "Personality disorders affect 11%–15% of older adults, and up to one-third of those with major depression or dysthymia. Clusters A and C are more common than Cluster B.",
+              "Treat medical and psychiatric illness first. Then confirm with someone who knows the patient that the pattern began in adolescence or early adult life. In borderline disorder, 60% to 70% attempt suicide.",
               "Use dialectical behavior or schema therapy, clear boundaries, unified teams against splitting, and targeted drugs while avoiding polypharmacy (limited benefit in severe dementia)."
             ]
           }
@@ -14040,14 +14040,14 @@
       },
       {
         "title": "Successful aging paradox",
-        "mnemonic": "Paradox of Aging: Body Dips, Well-Being Climbs",
+        "mnemonic": "With age the body declines, but well-being rises.",
         "page": "1040–1041",
         "groups": [
           {
             "title": "",
             "items": [
-              "The aging paradox shows self-rated successful aging and well-being rising even as physical health declines, broadening Rowe and Kahn's disease-free model.",
-              "Resilience, optimism, and social engagement outpredict physical health for self-rated successful aging.",
+              "This is the paradox of aging: people rate their aging and well-being higher even while their physical health declines. It broadens the model of Rowe and Kahn, which asks for freedom from disease.",
+              "Resilience, optimism and social life predict successful aging, as people rate it themselves, better than physical health does.",
               "Even older schizophrenia patients often show better adherence and fewer relapses (not merely survivor bias); healthy habits and treatment help at any age."
             ]
           }
@@ -14845,15 +14845,15 @@
     "70s": [
       {
         "title": "Geriatric-palliative integration and trajectories",
-        "mnemonic": "Parallel, not palliative-last: blend from diagnosis; five pillars carry fluctuating frailty.",
+        "mnemonic": "Palliative care runs in parallel, not last. Blend it in from diagnosis.",
         "page": "1077–1079",
         "groups": [
           {
             "title": "",
             "items": [
-              "Palliative care relieves physical, psychological, and spiritual distress for patients and caregivers; start it at diagnosis or advancing frailty alongside disease-directed and rehabilitative care, not as comfort-only end-of-life care.",
-              "Frail older adults face long, fluctuating decline and nonlinear moves between home, hospital, rehabilitation, and nursing facilities, often without discussed goals.",
-              "Five pillars: early advance care planning (ACP), postoperative pain and delirium care, a cross-setting team, caregiver training, and functional assessment with home adaptations."
+              "Palliative care relieves physical, psychological and spiritual distress in patients and caregivers. Start it at the diagnosis or when frailty advances, together with treatment of the disease and rehabilitation. It is not only comfort care at the end of life.",
+              "Frail older adults decline slowly and unevenly. They move back and forth between home, hospital, rehabilitation and nursing home, often without a talk about goals.",
+              "Five things carry it: early advance care planning (ACP), care of pain and delirium after surgery, one team across all settings, training of the caregiver, and a functional assessment with changes in the home."
             ]
           }
         ],
@@ -14862,14 +14862,14 @@
       },
       {
         "title": "Blended specialties, continuum gap, and deprescribing",
-        "mnemonic": "Blend Concurrent, Bridge Community: keep comfort drugs, taper futile pills in frailty.",
+        "mnemonic": "Run geriatrics and palliative care together. In frailty, keep comfort drugs and stop futile ones.",
         "page": "1078–1080, 1086",
         "groups": [
           {
             "title": "",
             "items": [
-              "Run geriatrics and palliative care concurrently, not in series, turning each up or down as needs shift.",
-              "Specialty palliative care sits in hospitals and hospice while most final months pass at home; in frailty, deprescribing (keep comfort drugs, taper futile preventive ones) is a high-yield upstream step."
+              "Give geriatric and palliative care at the same time, not one after the other, and turn each up or down as the needs change.",
+              "Specialist palliative care is found in hospitals and hospices, but most patients spend their last months at home. In frailty, deprescribing helps early: keep the drugs that give comfort, and taper preventive ones that no longer help."
             ]
           }
         ],
@@ -14878,14 +14878,14 @@
       },
       {
         "title": "Inpatient palliative teams and age-group patterns",
-        "mnemonic": "Up to half die in hospital; consults cut ICU use and tests, yet older adults are referred for goals talk over symptom relief.",
+        "mnemonic": "Up to half die in hospital. Older patients get goals talks more than symptom relief.",
         "page": "1080–1081",
         "groups": [
           {
             "title": "",
             "items": [
-              "Inpatient teams (physicians, nurses, social workers, chaplains) improve quality, satisfaction, and discharge transitions, and lower test costs, ICU admissions, and ICU days, especially among patients who die in hospital.",
-              "Older inpatients are referred earlier, more for noncancer illness and goals of care, often already do-not-resuscitate (DNR), and get fewer symptom interventions; at 80 or older, more dementia referrals, less inclusion in goals talks, and more nursing-home discharge."
+              "Hospital teams of physicians, nurses, social workers and chaplains improve quality, satisfaction and the way home. They also lower the cost of tests, ICU admissions and ICU days, especially in patients who die in hospital.",
+              "Older inpatients are referred earlier, more often for an illness other than cancer and for goals of care. Many already have a do-not-resuscitate (DNR) order, and they get fewer treatments for symptoms. At 80 or older, more are referred with dementia, fewer take part in the talk about goals, and more go to a nursing home."
             ]
           }
         ],
@@ -14894,15 +14894,15 @@
       },
       {
         "title": "Inpatient palliative consultation triggers",
-        "mnemonic": "Stage, not age: Two S's daily (Surprise, Symptoms); Day-1 bounces/fails, Later stalls in ICU.",
+        "mnemonic": "Stage, not age. Every day, check the two S's: surprise and symptoms.",
         "page": "1081–1082",
         "groups": [
           {
             "title": "",
             "items": [
-              "Screen inpatients with life-threatening or life-limiting illness in two stages; age alone is not a trigger, and a trigger does not mean imminent death or stopping active treatment.",
-              "Every day, the Two S's: 'No' to the Surprise question, or difficult-to-control physical or psychological Symptoms, such as pain needing opioids or delirium.",
-              "Day 1 only: repeat same-reason admission, complex home or care transition, failure to thrive (functional decline, anorexia, weight loss). Later days only: long ICU stay, goals or resuscitation clarification, help with prognosis."
+              "Screen inpatients with a life-threatening or life-limiting illness in two stages. Age alone is not a trigger. A trigger does not mean that death is near or that treatment has to stop.",
+              "Every day, ask the surprise question: would you be surprised if the patient died within 12 months? If the answer is \"no\", ask for a consult. Do the same for a physical or psychological symptom that is hard to control, such as pain that needs opioids, or delirium.",
+              "On day 1 only, look for a repeat admission for the same reason, a complex home or transition, and failure to thrive (functional decline, anorexia, weight loss). On later days, look for a long ICU stay, unclear goals or resuscitation status, and a need for help with the prognosis."
             ]
           }
         ],
@@ -14918,15 +14918,15 @@
       },
       {
         "title": "Acute barriers and upstream ED, surgical, and ICU models",
-        "mnemonic": "IPAL-ICU Bundle: Surrogates, Symptoms, Social-Spiritual, Sit-down family meetings.",
+        "mnemonic": "The ICU bundle: surrogates, symptoms, social and spiritual care, family meetings.",
         "page": "1081–1082",
         "groups": [
           {
             "title": "",
             "items": [
-              "Barriers: late consults, team turnover, reluctance to leave a curative focus, variable clinician alignment, and medical complexity.",
-              "Emergency department (ED): champions, routine screening, ED-palliative pathways, and ED consults; surgical and geriatric-ED comanagement pairs geriatric frailty and cognitive assessment with palliative decision support.",
-              "Older ICU patients have high hospital mortality, and survivors face distress, rehospitalization, and 6-month mortality; Improving Palliative Care in the ICU (IPAL-ICU) bundles: surrogate and directive documentation, symptom checks, social work and spiritual care, and family meetings."
+              "What stands in the way are late consults, changing teams, clinicians who do not want to leave the aim of cure or do not agree, and complex medicine.",
+              "In the emergency department (ED), what helps are champions, routine screening, pathways to palliative care and consults in the ED. In surgery and in geriatric EDs, joint care adds the assessment of frailty and cognition to palliative decision support.",
+              "Older ICU patients often die in hospital, and those who survive face distress, readmission and a high mortality within 6 months. The ICU bundle (Improving Palliative Care in the ICU, IPAL-ICU) asks for the surrogate and the directives in writing, checks symptoms, brings in social work and spiritual care, and holds family meetings."
             ]
           }
         ],
@@ -14935,15 +14935,15 @@
       },
       {
         "title": "Community vulnerability and outpatient clinic models",
-        "mnemonic": "Homebound hidden, clinics bridge: IPAL maps Affiliation, Embeddedness, Comanagement, Continuity.",
+        "mnemonic": "The homebound are hidden from clinics. Bridge programs reach them.",
         "page": "1082–1083",
         "groups": [
           {
             "title": "",
             "items": [
               "In Israel about 24% of people 65+ live alone, women about 32% (Central Bureau of Statistics [CBS] 2026, data 2025); homebound older adults tend to be older, female, and poorer, with dementia, frequent admissions, and poor clinic access, and people with dementia at home have more pain, dyspnea, and mood symptoms than those in facilities.",
-              "Community channels: home bridge programs, consults in skilled nursing or assisted living, and outpatient clinics.",
-              "Improving Outpatient Palliative Care (IPAL) clinics vary by affiliation, embedded versus stand-alone design, consultative versus comanagement role, and reach to homebound patients; clinic patients have fewer hospital and nursing-facility days and more hospice use."
+              "In the community, palliative care reaches patients through bridge programs at home, consults in skilled nursing or assisted living, and outpatient clinics.",
+              "Outpatient clinics (Improving Outpatient Palliative Care, IPAL) differ in their affiliation. Some are part of another clinic and some stand alone, some advise and some share the care, and not all reach homebound patients. Clinic patients spend fewer days in hospital and nursing homes and use hospice more."
             ]
           }
         ],
@@ -14952,14 +14952,14 @@
       },
       {
         "title": "Noncancer clinics and clinic barriers",
-        "mnemonic": "Declining patients slip off the clinic ledge without a home bridge and 24-hour backup.",
+        "mnemonic": "Clinic patients get too ill to come. They need care at home and an answer day and night.",
         "page": "1083–1084",
         "groups": [
           {
             "title": "",
             "items": [
-              "Most clinics still serve cancer; a three-center randomized trial in Parkinson disease and related disorders improved quality of life, symptoms, and advance directives, with caregiver benefit suggested only by 1 year.",
-              "Clinic limits: patients decline until they cannot attend (needing home or facility bridge programs), no 24-hour crisis cover, thin staffing, and dependence on referrals."
+              "Most clinics still serve patients with cancer. In a randomized trial at three centers in Parkinson disease and related disorders, quality of life, symptoms and advance directives improved. Caregivers seemed to benefit only by 1 year.",
+              "Clinics have limits. Patients decline until they cannot come, and then they need a bridge program at home or in a facility. There is no 24-hour cover for a crisis, staff are few, and the clinic depends on referrals."
             ]
           }
         ],
@@ -14968,15 +14968,15 @@
       },
       {
         "title": "Home-based palliative care: model, outcomes, and barriers",
-        "mnemonic": "Home 6-pack plus 24/7: calmer symptoms and home deaths, same survival, funding lags.",
+        "mnemonic": "Home palliative care eases symptoms and brings more home deaths. Survival is the same.",
         "page": "1084",
         "groups": [
           {
             "title": "",
             "items": [
-              "Completely homebound older adults have high 2-year mortality and intensive symptom and planning needs before they qualify for hospice.",
-              "Ideal home model: a hospice-like six-discipline team (physician, nurse, social worker, chaplain, home health aide, pharmacist) joined to home primary or geriatric care, with 24/7 clinician access.",
-              "Across cancer and noncancer illness it eases depression, dyspnea, and anxiety, raises home deaths and hospice use, and cuts emergency visits, admissions, and cost without changing survival; fragmented providers, funding, staffing, and missing quality metrics hold it back."
+              "Among older adults who never leave home, mortality within 2 years is high. They need much care for symptoms and planning before they qualify for hospice.",
+              "The best model at home is a team like that of a hospice: physician, nurse, social worker, chaplain, home health aide and pharmacist. It works with primary or geriatric care at home, and a clinician can be reached at any hour.",
+              "In cancer and in other illnesses, it eases depression, dyspnea and anxiety, and more patients die at home and use hospice. It cuts emergency visits, admissions and cost, and survival does not change. Scattered providers, too little money and staff, and missing quality measures hold it back."
             ]
           }
         ],
@@ -14985,15 +14985,15 @@
       },
       {
         "title": "Long-term care facility palliative care",
-        "mnemonic": "Upstream nursing-home consults halve late bounces; NCP lets curative and rehab continue.",
+        "mnemonic": "Early consults cut late transfers from nursing homes. Curative care can continue.",
         "page": "1084–1085",
         "groups": [
           {
             "title": "",
             "items": [
               "In Israel about 4% of people 65+ (about 54,000) live in institutions (CBS 2026, data 2025); residents carry uncontrolled symptoms, depression, and existential distress, and hospice is often their only specialty palliative care.",
-              "Residents who receive palliative consults have fewer end-of-life hospitalizations; earlier consults go with almost 50% fewer burdensome transitions (emergency visit in the last 30 days, hospice admission in the last 3 days).",
-              "Barriers: noncancer prognostic uncertainty, unknown transfer wishes, staff turnover, and a restorative pull toward intravenous fluids and feeding tubes; National Consensus Project (NCP) guidelines let palliative care run alongside curative treatment, rehabilitation, and hospitalization."
+              "Residents who have a palliative consult are admitted less often at the end of life. An earlier consult goes with almost 50% fewer burdensome transitions, meaning an emergency visit in the last 30 days or hospice admission in the last 3 days.",
+              "What stands in the way are an uncertain prognosis in illnesses other than cancer, unknown wishes about transfer, changing staff, and a pull toward intravenous fluids and feeding tubes. The guidelines of the National Consensus Project (NCP) let palliative care run together with curative treatment, rehabilitation and hospital care."
             ]
           }
         ],
@@ -15008,7 +15008,7 @@
           {
             "title": "",
             "items": [
-              "Confusing palliative care with hospice delays referral until death is near, so hospice stays are short; access based on vulnerability, alongside disease-modifying care, may give longer support.",
+              "When palliative care is confused with hospice, the referral comes only when death is near, and hospice stays are short. If access depends on need, together with treatment of the disease, the support may last longer.",
               "Israel's Dying Patient Law (2005): 'final stage' means several vital systems have failed; section 23 requires relief of pain and suffering even at reasonable risk to life; the law forbids active killing, assisted suicide, and stopping continuous treatment, but allows not renewing cyclic treatment; directives and proxy are renewable.",
               "Ministry of Health circular 30/2009: health funds must run a dedicated home palliative service available 24 hours a day, for cancer and for end-stage organ failure, severe stroke, advanced neurodegenerative disease, or unconsciousness."
             ]
@@ -15159,15 +15159,15 @@
     "72s": [
       {
         "title": "SPIKES bad news protocol",
-        "mnemonic": "Invite before you inform: SPIKES softens breaking bad news.",
+        "mnemonic": "Ask first how much the patient wants to know. Then tell the news.",
         "page": "1101–1102",
         "groups": [
           {
             "title": "",
             "items": [
-              "Setting, Perception, Invitation, Knowledge with warning statement, Empathic response to Emotions, Strategy and Summary.",
-              "In one review, 91% of cognitively intact and 85% of impaired people wanted dementia disclosure; another found no depression or anxiety rise.",
-              "When family asks to hide diagnosis, explore reasons first, ask the patient directly via SPIKES, and avoid repeating in advanced dementia."
+              "SPIKES stands for Setting, Perception, Invitation, Knowledge (with a warning sentence first), an Empathic answer to Emotions, and Strategy and Summary.",
+              "In one review, 91% of people without cognitive impairment and 85% of those with it wanted to be told about dementia. Another review found no rise in depression or anxiety.",
+              "When the family asks you to hide a diagnosis, first ask why. Then ask the patient directly, with SPIKES. In advanced dementia, do not repeat the news again and again."
             ]
           }
         ],
@@ -15183,15 +15183,15 @@
       },
       {
         "title": "CASES framework and surrogacy",
-        "mnemonic": "CASES cracks value clashes; surrogates stand in the patient's shoes first.",
+        "mnemonic": "When wishes are known, the surrogate decides as the patient would.",
         "page": "1097–1099, 1102–1103",
         "groups": [
           {
             "title": "",
             "items": [
-              "CASES means Clarify value conflict, Assemble facts and preferences, Synthesize options, Explain to stakeholders, and Support follow-up.",
-              "Capacitated patients may refuse care; substituted judgment beats best interest when wishes are known, and withholding equals withdrawing ethically even if stopping feels harder.",
-              "Avoid saying \"futile\"; feeding tubes in advanced dementia are discouraged; starting dialysis over age 85 with poor function and multimorbidity may not extend life."
+              "CASES stands for Clarify the conflict of values, Assemble the facts and preferences, Synthesize the options, Explain them to everyone involved, and Support with follow-up.",
+              "A patient with capacity may refuse care. When the wishes of the patient are known, substituted judgment comes before best interest. In ethics, withholding a treatment equals withdrawing it, even if stopping feels harder.",
+              "Avoid saying \"futile\". Feeding tubes are discouraged in advanced dementia. Starting dialysis over age 85 with poor function and multimorbidity may not extend life."
             ]
           }
         ],
@@ -15200,15 +15200,15 @@
       },
       {
         "title": "Moral distress and residue",
-        "mnemonic": "Moral distress doesn't reset—its residue crescendos to burnout.",
+        "mnemonic": "Moral distress leaves something behind each time, and in the end it burns people out.",
         "page": "1097, 1099–1101",
         "groups": [
           {
             "title": "",
             "items": [
-              "Clinicians know what is right yet feel forced to act against core values; different team members feel distress over different case aspects.",
-              "Root causes are clinical (unnecessary treatment, poor pain relief), internal (powerlessness, self-doubt), and external (hierarchies, poor communication, staffing turnover, or cost pressures).",
-              "Impacts hit patients (avoidance, suffering), clinicians (burnout, resignation), and organizations (turnover, lower quality); respond via team discussion, moral resilience, and escalating system fixes."
+              "In moral distress, clinicians know what is right but feel forced to act against their core values. In the same case, different members of the team feel it about different things.",
+              "The causes can lie in the case (unnecessary treatment, poor pain relief), in the person (powerlessness, self-doubt), or in the system (hierarchy, poor communication, staff turnover, pressure on costs).",
+              "Patients suffer because staff avoid them, clinicians burn out and resign, and organizations lose staff and quality. The answer is to talk as a team, to build moral resilience and to push for changes in the system."
             ]
           }
         ],
@@ -15217,15 +15217,15 @@
       },
       {
         "title": "Palliative sedation and VSED",
-        "mnemonic": "Self-given is aid in dying, clinician-given is euthanasia, titrated relief is palliative sedation.",
+        "mnemonic": "In aid in dying, the patient takes the drug. In euthanasia, the clinician gives it. Palliative sedation relieves suffering.",
         "page": "1098, 1104–1106",
         "groups": [
           {
             "title": "",
             "items": [
-              "Palliative sedation relieves intractable physical suffering as a last resort via proportional titrated sedatives, distinguished from euthanasia by intention, monitoring, and titrated dosing.",
-              "Voluntary stopping of eating and drinking (VSED) requires capacity at initiation; stopping via advance directive in dementia conflicts with comfort feeding as tolerated.",
-              "Physician aid in dying (PAD) is patient self-administration, whereas euthanasia is clinician administration; any PAD request warrants exploring unbearable suffering and fears."
+              "Palliative sedation is a last resort for physical suffering that nothing else relieves. The sedative is titrated to the need. Its intention, monitoring and titrated dose set it apart from euthanasia.",
+              "Voluntary stopping of eating and drinking (VSED) requires capacity when it begins. In dementia, an advance directive to stop feeding conflicts with comfort feeding, which goes on as long as the patient tolerates it.",
+              "In physician aid in dying (PAD) the patient takes the drug, and in euthanasia the clinician gives it. Behind any request for PAD, look for unbearable suffering and fears."
             ]
           }
         ],
@@ -15234,15 +15234,15 @@
       },
       {
         "title": "Safety consent and triage",
-        "mnemonic": "Report unsafe wheels, five Ls lock guns, no proxy for love, triage skips age.",
+        "mnemonic": "Report unsafe drivers. Nobody can consent to sex for someone else. Triage does not go by age.",
         "page": "1098, 1106–1110",
         "groups": [
           {
             "title": "",
             "items": [
-              "For unsafe drivers, counsel in writing and report as required; for guns, ask the five Ls: Loaded, Locked, Little children, feeling Low, and Learned.",
-              "Sexual consent has no surrogate: check partner identity, acceptable acts, ability to refuse or stop, reaction if it ends, and prior beliefs.",
-              "Under scarcity, justice leads: separate triage committees, not bedside clinicians, allocate resources without age cutoffs, with non-age tools such as the Clinical Frailty Scale gaining acceptance for rare ties."
+              "Give an unsafe driver written advice, and report as the law requires. About guns, ask the five Ls: Loaded, Locked, Little children, feeling Low, and Learned.",
+              "Nobody can consent to sex for another person. Check whether the patient knows who the partner is, which acts are acceptable, whether the patient can refuse or stop, how the patient would react if it ended, and what the patient believed before.",
+              "When resources are scarce, justice leads. Separate triage committees decide, not the clinician at the bedside, and they set no age limits. For the rare tie, tools that do not use age, such as the Clinical Frailty Scale, are gaining acceptance."
             ]
           }
         ],
@@ -18156,15 +18156,15 @@
     "84s": [
       {
         "title": "GI tract aging",
-        "mnemonic": "Old gut: Quiet alarms, Preserved pantry, Weakened guards",
+        "mnemonic": "The old gut warns quietly, but it still absorbs well.",
         "page": "1299–1301",
         "groups": [
           {
             "title": "",
             "items": [
-              "Visceral sensitivity drops, so older adults with bowel perforation or ischemia may lack guarding or severe tenderness.",
-              "Small-bowel secretion and absorption stay preserved, so weight loss, malabsorption, or iron deficiency requires a cause beyond age.",
-              "Aging impairs swallowing, colonic motility, and mucosal immunoglobulin A immunity, and cuts cytochrome P450 3A activity by 25% to 50%."
+              "With age the gut feels less, so an older patient with a perforation or ischemia may have no guarding and no severe tenderness.",
+              "The small bowel keeps its secretion and absorption. Weight loss, malabsorption or iron deficiency therefore needs a cause other than age.",
+              "Aging impairs swallowing, the movement of the colon and the immunoglobulin A defense of the mucosa. It also cuts the activity of the enzyme CYP3A by 25% to 50%."
             ]
           }
         ],
@@ -18173,15 +18173,15 @@
       },
       {
         "title": "Colonoscopy and bowel prep",
-        "mnemonic": "Scope Safely at Eighty: Pick Lavage, Pass Phosphate",
+        "mnemonic": "Colonoscopy is safe after 80. Clean with polyethylene glycol, not with phosphate.",
         "page": "1301–1302",
         "groups": [
           {
             "title": "",
             "items": [
-              "Older rectal bleeding suggests diverticulosis, vascular ectasia, colon cancer, or ischemic colitis; new constipation suggests an obstructing lesion.",
-              "Colonoscopy is safe past eighty; polyethylene glycol cleans over 95%, whereas sodium phosphate risks phosphate nephropathy and renal failure.",
-              "Give sedatives in small incremental doses, and remember physical examination and liver tests remain unaffected by aging."
+              "In an older patient, rectal bleeding suggests diverticulosis, vascular ectasia, colon cancer or ischemic colitis. New constipation suggests a lesion that blocks the bowel.",
+              "Colonoscopy is safe past the age of 80. Polyethylene glycol cleans the bowel in over 95%, whereas sodium phosphate can cause phosphate nephropathy and renal failure.",
+              "Give sedatives in small steps. The physical examination and the liver tests are not changed by aging."
             ]
           }
         ],
@@ -18190,15 +18190,15 @@
       },
       {
         "title": "Diverticulitis vs diverticular bleed",
-        "mnemonic": "Diverticula: Left gets sore, Right pours",
+        "mnemonic": "Diverticula on the left get inflamed. Those on the right bleed.",
         "page": "1302–1303",
         "groups": [
           {
             "title": "",
             "items": [
-              "Diverticula affect about one-third by age fifty and two-thirds by eighty, mostly left-sided, yet diverticular bleeding usually arises on the right.",
-              "Suspect diverticulitis despite little rebound or a normal white count; confirm by computed tomography and scope only after it settles.",
-              "Diverticular bleeding is brisk and painless; localize it before surgery, since blind total colectomy is rarely needed."
+              "About one-third of people have diverticula by age 50, and two-thirds by age 80. Most are on the left side, yet diverticular bleeding usually comes from the right.",
+              "Suspect diverticulitis even when there is little rebound or the white count is normal. Confirm it by computed tomography, and do the colonoscopy only after it has settled.",
+              "Diverticular bleeding is brisk and painless. Find the site before surgery, because a blind total colectomy is rarely needed."
             ]
           }
         ],
@@ -18207,15 +18207,15 @@
       },
       {
         "title": "C difficile diagnosis",
-        "mnemonic": "Plug Before Purge; Toxin Tells Disease, Gene Flags Carriers",
+        "mnemonic": "Check for impaction first. Toxin tells disease; a positive gene test may be a carrier.",
         "page": "1303–1305",
         "groups": [
           {
             "title": "",
             "items": [
-              "Diarrhea under two weeks is acute, over two weeks is chronic; always check for fecal impaction before blaming aging.",
-              "About two-thirds of Clostridioides difficile infections occur at sixty-five or older, after antibiotics disrupt flora and antitoxin immunity fails.",
-              "Stool toxin immunoassay is specific but insensitive, polymerase chain reaction may stay positive in asymptomatic carriers, and pseudomembranes are nearly pathognomonic."
+              "Diarrhea that lasts less than 2 weeks is acute, and longer than 2 weeks is chronic. Always check for fecal impaction before you blame age.",
+              "About two-thirds of Clostridioides difficile infections occur at age 65 or older. Antibiotics disturb the flora, and the antibodies against the toxin fail.",
+              "The toxin immunoassay of the stool is specific but not sensitive. The polymerase chain reaction may stay positive in a carrier without symptoms. Pseudomembranes are almost proof of the disease."
             ]
           }
         ],
@@ -18224,15 +18224,15 @@
       },
       {
         "title": "C difficile treatment",
-        "mnemonic": "Oral Vancomycin Hits the Gut; Intravenous Never Enters",
+        "mnemonic": "Oral vancomycin reaches the colon. Intravenous vancomycin does not.",
         "page": "1305",
         "groups": [
           {
             "title": "",
             "items": [
-              "Stop the culprit antibiotic; metronidazole fails and relapses more often in older adults.",
-              "Intravenous vancomycin never reaches the colonic lumen; if nothing goes by mouth, give a vancomycin retention enema.",
-              "Relapses usually occur within twenty-eight days without drug resistance; refractory recurrences respond to a vancomycin taper or fecal microbiota transplantation."
+              "Stop the antibiotic that caused it. In older adults, metronidazole fails more often and relapses are more common after it.",
+              "Intravenous vancomycin never reaches the inside of the colon. If the patient can take nothing by mouth, give a vancomycin retention enema.",
+              "A relapse usually comes within 28 days, and not because of drug resistance. When it comes back again, a vancomycin taper or a fecal microbiota transplantation helps."
             ]
           }
         ],
@@ -18241,15 +18241,15 @@
       },
       {
         "title": "Microscopic colitis",
-        "mnemonic": "Blank scope, Biopsy proves it, Budesonide is best",
+        "mnemonic": "The colon looks normal, but the biopsy shows it. Budesonide works best.",
         "page": "1305–1306",
         "groups": [
           {
             "title": "",
             "items": [
-              "Chronic watery diarrhea with a normal colonoscopy requires colonic biopsies to find lymphocytic inflammation or a thickened subepithelial collagen band.",
-              "Exclude infection, advise smoking cessation, and stop culprits such as nonsteroidal anti-inflammatory drugs, lansoprazole, or sertraline.",
-              "Loperamide helps one-third without healing histology; low-absorption budesonide induces and maintains remission, prednisone is poorly tolerated."
+              "Chronic watery diarrhea with a normal colonoscopy needs biopsies of the colon. They show lymphocytic inflammation or a thick band of collagen under the epithelium.",
+              "Exclude infection and advise the patient to stop smoking. Stop drugs that can cause it, such as nonsteroidal anti-inflammatory drugs, lansoprazole or sertraline.",
+              "Loperamide helps one-third without healing the histology. Low-absorption budesonide induces and maintains remission. Prednisone is poorly tolerated."
             ]
           }
         ],
@@ -18258,15 +18258,15 @@
       },
       {
         "title": "Older-onset IBD patterns",
-        "mnemonic": "Old Crohn Crowds the Colon; Ulcerative Hugs the Rectum",
+        "mnemonic": "Late-life Crohn disease favors the colon. Ulcerative colitis hugs the rectum.",
         "page": "1306–1308",
         "groups": [
           {
             "title": "",
             "items": [
-              "Inflammatory bowel disease peaks again at ages 60 to 70, about 12% of ulcerative colitis and 16% of Crohn disease.",
-              "Older Crohn disease favors the colon with fewer fistulas; older ulcerative colitis is often distal and mild, yet first severe flares carry high fatality.",
-              "Exclude infection, ischemia, and cancer; use sigmoidoscopy in active ulcerative colitis, and suspect toxic megacolon when diarrhea eases as distention rises."
+              "Inflammatory bowel disease has a second, smaller peak between ages 60 and 70. Late-onset disease accounts for about 12% of ulcerative colitis and 16% of Crohn disease cases.",
+              "In older patients, Crohn disease favors the colon and has fewer fistulas. Ulcerative colitis is often distal and mild, yet a first severe flare has a high death rate.",
+              "Exclude infection, ischemia and cancer. In active ulcerative colitis use a sigmoidoscopy. Suspect toxic megacolon when the diarrhea gets better while the abdomen swells."
             ]
           }
         ],
@@ -18275,15 +18275,15 @@
       },
       {
         "title": "IBD drugs and surgery",
-        "mnemonic": "Steroids start, Thiopurines stay, Bags beat pouches",
+        "mnemonic": "Steroids start remission, thiopurines keep it. A bag beats a pouch.",
         "page": "1307–1309",
         "groups": [
           {
             "title": "",
             "items": [
-              "Aminosalicylates anchor ulcerative colitis; prednisone only induces remission, while azathioprine and 6-mercaptopurine maintain it after up to six to twelve weeks.",
-              "Limit long-term metronidazole (irreversible neuropathy) and ciprofloxacin (tendon rupture); thiopurines add infection and skin cancer risk.",
-              "Older adults fare better with a conventional ileostomy than a pouch; if subtotal colectomy leaves a rectal stump, keep surveilling for cancer."
+              "Aminosalicylates anchor ulcerative colitis treatment. Prednisone only induces remission. Azathioprine and 6-mercaptopurine maintain it, but may take 6 to 12 weeks to work.",
+              "Limit long-term metronidazole, which can cause an irreversible neuropathy, and ciprofloxacin, which can rupture a tendon. Thiopurines add a risk of infection and skin cancer.",
+              "Older adults do better with a conventional ileostomy than with a pouch. If a subtotal colectomy leaves a rectal stump, keep watching it for cancer."
             ]
           }
         ],
@@ -18292,15 +18292,15 @@
       },
       {
         "title": "IBD cancer surveillance",
-        "mnemonic": "Disease duration starts the scope; Life expectancy stops it",
+        "mnemonic": "How long the disease has lasted starts the colonoscopies. Life expectancy ends them.",
         "page": "1309",
         "groups": [
           {
             "title": "",
             "items": [
-              "Colitis raises early and missed colorectal cancer up to threefold; Crohn colitis is believed to match ulcerative colitis.",
-              "Take random biopsies of the entire colon, and generally offer proctocolectomy for any dysplasia or carcinoma.",
-              "No age cutoff ends surveillance; stop only when life expectancy falls below ten years, and one normal colonoscopy does not lengthen the interval."
+              "Colitis raises the risk of early and missed colorectal cancer up to threefold. Crohn colitis is believed to carry the same risk as ulcerative colitis.",
+              "Take random biopsies from the whole colon. If there is any dysplasia or carcinoma, proctocolectomy is generally offered.",
+              "No age limit ends the surveillance. Stop it only when life expectancy falls below 10 years. A normal colonoscopy does not make the interval longer."
             ]
           }
         ],
@@ -18316,15 +18316,15 @@
       },
       {
         "title": "Mesenteric vs colonic ischemia",
-        "mnemonic": "Small bowel clots and kills; Colon cramps mildly and clears",
+        "mnemonic": "Small-bowel clots kill. Colon ischemia cramps mildly and usually clears.",
         "page": "1309–1310",
         "groups": [
           {
             "title": "",
             "items": [
-              "Small-bowel ischemia usually follows superior mesenteric artery obstruction, causing catastrophic shock or post-meal intestinal angina; computed tomography angiography offers safer diagnosis.",
-              "Ninety percent with colon ischemia are over sixty and most are nonocclusive, so angiography adds little once flow has returned.",
-              "Severe pain may signal transmural necrosis, heavy bleeding suggests another source, and stool tests must exclude Salmonella, Shigella, Campylobacter, and Escherichia coli O157:H7."
+              "Ischemia of the small bowel usually follows a blockage of the superior mesenteric artery. It causes catastrophic shock, or pain after meals (intestinal angina). Computed tomography angiography is a safer way to diagnose it.",
+              "Of patients with colon ischemia, 90% are over 60. Most cases are nonocclusive, so angiography adds little once the flow has returned.",
+              "Severe pain may mean necrosis of the whole wall, and heavy bleeding suggests another source. Stool tests must exclude Salmonella, Shigella, Campylobacter and Escherichia coli O157:H7."
             ]
           }
         ],
@@ -18333,15 +18333,15 @@
       },
       {
         "title": "Colon ischemia management",
-        "mnemonic": "Image now, Scope later; Right colon rushes, Steroids rupture",
+        "mnemonic": "First scan, then scope. Ischemia of the right colon is urgent.",
         "page": "1310–1311",
         "groups": [
           {
             "title": "",
             "items": [
-              "Order contrast abdominal-pelvic computed tomography first, or computed tomography angiography if acute mesenteric ischemia threatens; wait 24 to 48 hours before colonoscopy.",
-              "Isolated right colon ischemia, pancolitis, gangrene, pneumatosis, portal venous gas or peritoneal signs mean severe at any factor count.",
-              "Treat with bowel rest, cardiac optimization, and antibiotics when moderate or severe; avoid systemic glucocorticoids because they increase perforation risk."
+              "First order a computed tomography of the abdomen and pelvis with contrast. Use computed tomography angiography if you fear acute mesenteric ischemia. Wait 24 to 48 hours before the colonoscopy.",
+              "Ischemia of the right colon alone, pancolitis, gangrene, pneumatosis, portal venous gas or peritoneal signs make the disease severe, whatever the number of risk factors.",
+              "Treat with bowel rest, support the heart, and give antibiotics when the disease is moderate or severe. Avoid systemic glucocorticoids, because they raise the risk of perforation."
             ]
           }
         ],
@@ -18350,15 +18350,15 @@
       },
       {
         "title": "Ogilvie pseudo-obstruction",
-        "mnemonic": "Ogilvie: Ortho, Open Rectum, Overblown Cecum",
+        "mnemonic": "Ogilvie often follows hip or knee surgery. Air in the rectum means no blockage.",
         "page": "1310–1311 (see also Ch 87 pp1361–1362)",
         "groups": [
           {
             "title": "",
             "items": [
-              "After abdominal, pelvic, hip, or knee surgery or severe illness, massive distention with rectal air means pseudo-obstruction, not a mechanical block.",
-              "First give bowel rest, intravenous fluids, and correct potassium, magnesium, and oxygen; most cases resolve without drugs.",
-              "Neostigmine only after excluding mechanical bowel or urinary obstruction; weigh bradycardia, beta-blockers, asthma, recent infarction, acidosis and ulcer."
+              "After surgery of the abdomen, pelvis, hip or knee, or in severe illness, massive distention with air in the rectum means a pseudo-obstruction, not a mechanical block.",
+              "First give bowel rest and intravenous fluids, and correct potassium, magnesium and oxygen. Most cases resolve without drugs.",
+              "Give neostigmine only after you have excluded a mechanical obstruction of the bowel or the urinary tract. Weigh the risks in bradycardia, beta-blocker treatment, asthma, a recent infarction, acidosis or an ulcer."
             ]
           }
         ],
@@ -18374,15 +18374,15 @@
       },
       {
         "title": "Lower GI bleed workup",
-        "mnemonic": "Resuscitate, Check Upstairs; Scan Tracks Trickles, Angiography Seals Streams",
+        "mnemonic": "First resuscitate, then exclude an upper source. A red-cell scan finds slow bleeding.",
         "page": "1311–1313",
         "groups": [
           {
             "title": "",
             "items": [
-              "Resuscitate first; a bilious, bloodless nasogastric aspirate can miss a brisk upper bleed, so unstable hematochezia gets upper endoscopy first.",
-              "Once stable, colonoscopy after a rapid purge can find and treat the source; if bleeding prevents preparation, use computed tomography angiography.",
-              "Red-cell scans localize but cannot treat; embolization stops 70% to 90%, and localization allows limited rather than subtotal colectomy."
+              "Resuscitate first. A nasogastric aspirate with bile and no blood can still miss a brisk upper bleed, so an unstable patient with hematochezia has an upper endoscopy first.",
+              "Once the patient is stable, colonoscopy after a rapid purge can find the source and treat it. If the bleeding leaves no time for preparation, use computed tomography angiography.",
+              "A red-cell scan shows the site but cannot treat it, while embolization stops 70% to 90% of the bleeds. When the site is known, a limited colectomy is enough instead of a subtotal colectomy."
             ]
           }
         ],
@@ -18391,14 +18391,14 @@
       },
       {
         "title": "Colonic vascular ectasias",
-        "mnemonic": "Cecal ectasias: Multiple, Tiny, Often innocent bystanders",
+        "mnemonic": "Vascular ectasias of the cecum are small and many, and often do not bleed.",
         "page": "1312–1313",
         "groups": [
           {
             "title": "",
             "items": [
-              "Vascular ectasias arise from vessel degeneration in the cecum and ascending colon, appearing in up to 25% of asymptomatic adults over sixty.",
-              "They are usually multiple and under five millimeters, so finding one alone does not prove it caused the bleed."
+              "Vascular ectasias come from vessels that degenerate in the cecum and ascending colon. Up to 25% of adults over 60 have them without symptoms.",
+              "They are usually multiple and smaller than 5 mm, so finding one does not prove that it bled."
             ]
           }
         ],
@@ -18676,15 +18676,15 @@
     "86s": [
       {
         "title": "Hepatic aging and metabolism",
-        "mnemonic": "Phase One fades, Phase Two stays; resting labs stay flat.",
+        "mnemonic": "With age, oxidation in the liver fades and conjugation holds. Resting liver tests stay normal.",
         "page": "1337–1339, 1342",
         "groups": [
           {
             "title": "",
             "items": [
-              "Corrected liver volume stays unchanged, yet functional hepatocyte volume and hepatic blood flow fall, and regeneration slows.",
-              "Standard liver chemistries and coagulation factors stay unchanged with age, while albumin dips slightly within normal limits and lipids rise.",
-              "Phase I cytochrome P450 oxidation falls while Phase II conjugation holds; start heavily liver-metabolized drugs low and titrate slowly."
+              "For its size the liver keeps its volume, but the working hepatocytes and the blood flow decline, and it regenerates more slowly.",
+              "Liver tests and coagulation factors do not change with age. Albumin falls slightly within the normal limits, and lipids rise.",
+              "Phase I, the cytochrome P450 oxidation, declines, while phase II conjugation holds. Start drugs that depend heavily on the liver at a low dose and increase them slowly."
             ]
           }
         ],
@@ -18693,15 +18693,15 @@
       },
       {
         "title": "NAFLD and alcoholic liver",
-        "mnemonic": "Fat or Flask: trim ten for fat, quit cold for flask.",
+        "mnemonic": "For fatty liver, lose over 10% of weight. For alcohol, abstain.",
         "page": "1339–1340",
         "groups": [
           {
             "title": "",
             "items": [
-              "Nonalcoholic fatty liver disease (NAFLD) exceeds 5% steatosis; stage with Fibrosis-4 (FIB-4) then elastography, targeting over 10% weight loss in fibrosis.",
-              "Nonalcoholic steatohepatitis (NASH) adds inflammation and hepatocyte injury, risking cirrhosis and hepatocellular carcinoma (HCC) even without cirrhosis; one study showed more NASH and advanced fibrosis in older NAFLD patients.",
-              "Alcohol use disorder (AUD) causes acute hepatitis and cirrhosis; screen using Alcohol Use Disorders Identification Test (AUDIT), because abstinence helps even after decompensation."
+              "Nonalcoholic fatty liver disease (NAFLD) means more than 5% steatosis. Stage it with Fibrosis-4 (FIB-4) and then elastography. In fibrosis, aim to lose over 10% of weight.",
+              "Nonalcoholic steatohepatitis (NASH) adds inflammation and hepatocyte injury. It can progress to cirrhosis. Hepatocellular carcinoma (HCC) can occur even without cirrhosis. One study showed more NASH and advanced fibrosis in older NAFLD patients.",
+              "Alcohol use disorder (AUD) causes acute hepatitis and cirrhosis. Screen with the Alcohol Use Disorders Identification Test (AUDIT), because abstinence helps even after the liver has decompensated."
             ]
           }
         ],
@@ -18710,15 +18710,15 @@
       },
       {
         "title": "Viral hepatitis overview",
-        "mnemonic": "Vowels hit the bowels, B is lone DNA, C cures.",
+        "mnemonic": "Hepatitis A and E come from food and water. C can be cured.",
         "page": "1340–1341",
         "groups": [
           {
             "title": "",
             "items": [
-              "Hepatitis A virus (HAV) is acute-only fecal-oral; hepatitis E virus (HEV) can turn chronic, and hepatitis D virus (HDV) requires hepatitis B.",
-              "Deoxyribonucleic acid (DNA) hepatitis B virus (HBV) raises chronicity and hepatocellular carcinoma (HCC) with age; older adults may need extra vaccine doses.",
-              "Hepatitis C virus (HCV) turns chronic in 50 to 80 percent; direct-acting antivirals cure over 90 percent, yet cirrhotic cancer surveillance continues."
+              "Hepatitis A (HAV) spreads by the fecal-oral route and is only acute, while hepatitis E (HEV) can become chronic. Hepatitis D (HDV) exists only together with hepatitis B.",
+              "Hepatitis B virus (HBV) is a deoxyribonucleic acid (DNA) virus. Infection later in life is more likely to become chronic. The risk of hepatocellular carcinoma (HCC) rises with age. Older adults may need extra vaccine doses.",
+              "Hepatitis C (HCV) becomes chronic in 50% to 80%. Direct-acting antivirals cure more than 90%. A patient with cirrhosis still needs surveillance for cancer afterwards."
             ]
           }
         ],
@@ -18727,15 +18727,15 @@
       },
       {
         "title": "Drug-induced liver injury",
-        "mnemonic": "Methotrexate Makes Macro Fat; Tamoxifen, Tetracyclines, Valproate Melt Mitochondria",
+        "mnemonic": "Methotrexate fills the liver with large fat droplets. Valproate and tetracyclines injure the mitochondria.",
         "page": "1339–1340, 1342",
         "groups": [
           {
             "title": "",
             "items": [
-              "Drug-induced liver injury (DILI) worsens with age and polypharmacy: methotrexate causes macrovesicular steatosis, whereas tamoxifen, tetracyclines, and valproate cause microvesicular mitochondrial injury.",
-              "Acetaminophen causes dose-dependent zone 3 necrosis that early thiol therapy often prevents, and isoniazid toxicity rises after age 50.",
-              "Amoxicillin-clavulanate causes cholestasis, amiodarone phospholipidosis (may progress after stopping), and nitrofurantoin chronic hepatitis with an 8-to-1 female predominance."
+              "Drug-induced liver injury (DILI) gets worse with age and with many drugs. Methotrexate causes macrovesicular steatosis. Tamoxifen, tetracyclines and valproate injure the mitochondria and cause microvesicular steatosis.",
+              "Acetaminophen causes necrosis in zone 3 that depends on the dose, and early thiol therapy often prevents it. Isoniazid is more toxic after age 50.",
+              "Amoxicillin-clavulanate causes cholestasis. Amiodarone causes phospholipidosis, which may progress even after it is stopped. Nitrofurantoin causes a chronic hepatitis, in 8 women for each man."
             ]
           }
         ],
@@ -18744,15 +18744,15 @@
       },
       {
         "title": "Autoimmune and cholestatic liver",
-        "mnemonic": "Biliary Skips Needle, Autoimmune Needs Needle, Sclerosing Pictures Tree.",
+        "mnemonic": "Biliary cholangitis rarely needs a biopsy. Autoimmune hepatitis needs it.",
         "page": "1342–1343",
         "groups": [
           {
             "title": "",
             "items": [
-              "Primary biliary cholangitis (PBC) destroys intralobular ducts; antimitochondrial M2 antibody (AMA-M2) usually avoids biopsy, and ursodeoxycholic acid (UDCA) arrests progression alongside vitamin repletion.",
-              "Autoimmune hepatitis (AIH) has a second peak from decade six; check immunoglobulin G, antinuclear, and antismooth muscle antibodies, biopsy, and avoid budesonide in cirrhosis.",
-              "Primary sclerosing cholangitis (PSC) brings up to 70 percent inflammatory bowel disease (IBD); diagnose by cholangiography, dilate strictures, and surveil for cholangiocarcinoma."
+              "Primary biliary cholangitis (PBC) destroys the small ducts inside the lobules. The antimitochondrial M2 antibody (AMA-M2) usually makes a biopsy unnecessary. Ursodeoxycholic acid (UDCA) can halt the disease, and the patient needs vitamins as well.",
+              "Autoimmune hepatitis (AIH) has a second peak from the sixth decade. Check immunoglobulin G and the antinuclear and anti-smooth muscle antibodies, and do a biopsy. Do not give budesonide in cirrhosis.",
+              "Up to 70% of patients with primary sclerosing cholangitis (PSC) also have inflammatory bowel disease (IBD). Cholangiography gives the diagnosis. Dilate the strictures and watch for cholangiocarcinoma."
             ]
           }
         ],
@@ -18761,15 +18761,15 @@
       },
       {
         "title": "Cirrhosis and transplant care",
-        "mnemonic": "Goals before fluids, triggers before lactulose, frailty over age.",
+        "mnemonic": "In cirrhosis, talk about goals first. In encephalopathy, look for the trigger first.",
         "page": "1337, 1343–1344",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ascites is the commonest first portal hypertension sign; start with frank goals-of-care talks, stop ongoing injury, and watch diuretic kidney or electrolyte harm.",
-              "Every hepatic encephalopathy (HE) flare demands hunting bleeding, electrolytes, sedatives, occult intracranial hemorrhage, and spontaneous bacterial peritonitis (SBP), while checking lactulose tolerance.",
-              "Age alone never bars liver transplantation, though comorbidities exclude many older patients; TIPS is also riskier in the old."
+              "Ascites is the commonest first sign of portal hypertension. Begin with an honest talk about the goals of care, stop what still injures the liver, and watch the kidneys and electrolytes when you give diuretics.",
+              "In every flare of hepatic encephalopathy (HE), look for the trigger: bleeding, electrolytes, sedatives, a hidden intracranial hemorrhage or spontaneous bacterial peritonitis (SBP). Also check how the patient tolerates lactulose.",
+              "Age alone never rules out a liver transplant, although other diseases exclude many older patients. A transjugular intrahepatic portosystemic shunt (TIPS) is also riskier in old age."
             ]
           }
         ],
@@ -18778,15 +18778,15 @@
       },
       {
         "title": "Hepatobiliary malignancies",
-        "mnemonic": "Six-month liver scan, Scar-hidden bile duct, Stone-linked gallbladder.",
+        "mnemonic": "Scan the cirrhotic liver every 6 months. Gallbladder cancer goes with stones.",
         "page": "1344",
         "groups": [
           {
             "title": "",
             "items": [
-              "Screen cirrhosis for hepatocellular carcinoma (HCC) every 6 months using ultrasound plus alpha-fetoprotein (AFP), a controversial interval; age alone never bars therapy in fit patients.",
-              "Cholangiocarcinoma is hard to diagnose because sparse tumor cells sit inside a dense desmoid scar, and only a minority are curable by surgery.",
-              "Gallbladder cancer hits older adults late (80 percent with gallstones); consider prophylactic cholecystectomy for porcelain gallbladder, polyps at least 1 centimeter, or duct anomalies."
+              "In cirrhosis, look for hepatocellular carcinoma (HCC) every 6 months with ultrasound and alpha-fetoprotein (AFP), although this interval is controversial. In a fit patient, age alone never rules out treatment.",
+              "Cholangiocarcinoma is hard to diagnose, because its few tumor cells sit inside a dense scar. Surgery cures only a minority.",
+              "Gallbladder cancer is found late, and 80% of the patients have gallstones. Consider removing the gallbladder as prevention when its wall is calcified (porcelain gallbladder), when a polyp is 1 cm or larger, or when the ducts are abnormal."
             ]
           }
         ],
@@ -18795,15 +18795,15 @@
       },
       {
         "title": "Gallstones and acute cholecystitis",
-        "mnemonic": "Cool acute gallbladder: half lack fever, a third even with gangrene.",
+        "mnemonic": "In old age, acute cholecystitis often comes without fever.",
         "page": "1338, 1344–1345",
         "groups": [
           {
             "title": "",
             "items": [
-              "By the ninth decade, gallstones affect 38 percent of women and 22 percent of men; common bile duct (CBD) widening can reflect aging.",
-              "Duct stones risk ascending cholangitis (Charcot triad: pain, jaundice, fever); acalculous cholecystitis causes 5% to 10% of acute cases, favoring debilitated or vasculopathic patients.",
-              "Older adults represent 50 to 70 percent of acute cholecystitis; over half lack fever, nausea, or vomiting, even 33 percent with gangrene or perforation."
+              "By the ninth decade, 38% of women and 22% of men have gallstones. A wider common bile duct (CBD) can be a normal effect of age.",
+              "Stones in the duct can cause ascending cholangitis, with the Charcot triad of pain, jaundice and fever. Cholecystitis without stones makes up 5% to 10% of acute cases, mostly in debilitated patients or those with vascular disease.",
+              "Older adults make up 50% to 70% of patients with acute cholecystitis. More than half have no fever, nausea or vomiting, and with gangrene or perforation 33% still have none."
             ]
           }
         ],
@@ -18812,15 +18812,15 @@
       },
       {
         "title": "Biliary imaging and ERCP",
-        "mnemonic": "Ultrasound Spots the Sac, Misses the Duct; Scoping Safe past Ninety.",
+        "mnemonic": "Ultrasound misses most duct stones. ERCP is safe even past 90.",
         "page": "1338, 1345–1346",
         "groups": [
           {
             "title": "",
             "items": [
-              "Ultrasound finds gallbladder stones with 90 percent accuracy but misses most duct stones, so a negative scan does not clear the duct; endoscopic ultrasound (EUS) settles doubt.",
-              "ERCP stays safe even past age 90 (age is not a listed post-ERCP pancreatitis risk), but older patients more often need repeat ERCP for recurrent stones.",
-              "Observe incidental stones; treat fit acute cholecystitis with same-stay laparoscopic cholecystectomy, and use percutaneous cholecystostomy drainage for frail or unstable surgical candidates."
+              "Ultrasound finds stones in the gallbladder with 90% accuracy, but it misses most stones in the duct. A negative scan therefore does not clear the duct, and endoscopic ultrasound (EUS) settles the doubt.",
+              "Endoscopic retrograde cholangiopancreatography (ERCP) stays safe even after age 90, and age is not a listed risk for pancreatitis after it. Older patients do need a repeat ERCP more often, because stones come back.",
+              "Leave silent stones alone. In acute cholecystitis, a fit patient has a laparoscopic cholecystectomy in the same admission. A frail or unstable patient gets a drain through the skin (percutaneous cholecystostomy)."
             ]
           }
         ],
@@ -18836,15 +18836,15 @@
       },
       {
         "title": "Pancreatic aging and pancreatitis",
-        "mnemonic": "Older Pancreas Shrinks yet Suffices; Stone-Free, Alcohol-Free Pancreatitis Screams Cancer",
+        "mnemonic": "The old pancreas shrinks but still copes. Pancreatitis without stones or alcohol means think cancer.",
         "page": "1338, 1347–1349",
         "groups": [
           {
             "title": "",
             "items": [
-              "The aging pancreas loses weight despite fat and fibrosis (fat does not mean a bigger gland), and stimulated bicarbonate falls, yet exocrine deficiency remains rare.",
-              "Lipase outlasts amylase in late acute pancreatitis; skip prophylactic antibiotics and routine urgent ERCP without cholangitis, and suspect cancer when neither stones nor alcohol explain it.",
-              "Alcohol causes about 70% of chronic pancreatitis (check older adults for duct tumors); features are pain, malabsorption needing enzyme replacement, and often diabetes."
+              "The aging pancreas loses weight although it gains fat and fibrosis. The stimulated output of bicarbonate falls, but exocrine deficiency remains rare.",
+              "In acute pancreatitis, lipase stays high longer than amylase. Do not give preventive antibiotics, and do not do an urgent ERCP without cholangitis. When neither stones nor alcohol explain the attack, suspect cancer.",
+              "Alcohol causes about 70% of chronic pancreatitis, but in an older adult look for a tumor of the duct as well. The signs are pain, malabsorption that needs enzymes, and often diabetes."
             ]
           }
         ],
@@ -18860,15 +18860,15 @@
       },
       {
         "title": "Pancreatic tumors and cysts",
-        "mnemonic": "Serous scars safely, Mucinous marks danger, Pseudocyst pours amylase.",
+        "mnemonic": "Mucinous cysts mark danger. Pseudocysts are full of amylase.",
         "page": "1349–1350",
         "groups": [
           {
             "title": "",
             "items": [
-              "Over 70% of pancreatic adenocarcinomas arise in the head (85% K-ras, 95% p16); about 15% are resectable, with 5% five-year overall survival.",
-              "Pseudocysts carry no cancer risk and are amylase-rich; SCN shows a central scar, extremely low risk, and the lowest CEA.",
-              "MCN and IPMN are CEA-high; resect MCN and main-duct IPMN in fit patients, while branch-duct IPMN may be followed with serial imaging."
+              "More than 70% of pancreatic adenocarcinomas arise in the head. K-ras is mutated in 85%. In 95%, the tumor suppressor p16 is inactive. About 15% can be resected with the aim of cure. Overall, 5% of the patients live 5 years.",
+              "A pseudocyst is rich in amylase and carries no risk of cancer. A serous cystic neoplasm (SCN) has a central scar, the lowest carcinoembryonic antigen (CEA) and an extremely low risk.",
+              "The mucinous cysts, the mucinous cystic neoplasm (MCN) and the intraductal papillary mucinous neoplasm (IPMN), have a high CEA. In a fit patient, resect an MCN or an IPMN of the main duct. An IPMN of a branch duct may be followed with repeated imaging."
             ]
           }
         ],

@@ -38,10 +38,10 @@ Sometimes a capacitated patient chooses a riskier discharge home. Explore the re
 **Algorithm — resolving refusal of care via CASES and decisional capacity (p. 1099)**
 
 ```flow
-Clarify the value conflict and assemble medical facts, patient reasons, and institutional policy (p. 1098–1099) -> Assess decision-specific capacity for this choice at this time (p. 1099)
-Patient has decisional capacity for the refused care plan (p. 1099)?
-yes: Honor refusal of recommended care; explore underlying concerns and arrange home safety supports such as visiting nursing, therapy, meals, or an alert device (p. 1099)
-no: Involve the legal surrogate decision-maker using substituted judgment first, or best interest when prior wishes are unknown (p. 1099, 1102–1103)
+Clarify the conflict of values. Collect the medical facts, the reasons of the patient and the rules of the institution -> Assess the capacity for this decision, now
+Does the patient have the capacity to refuse this care?
+yes: Respect the refusal. Ask what worries the patient, and arrange safety at home, such as a visiting nurse, therapy, meals or an alert device
+no: Turn to the legal surrogate. First ask what the patient would have wanted, and only when that is unknown decide by best interest
 ```
 
 ### Israeli legal capacity framework
@@ -143,7 +143,11 @@ Instead, ask **what Matters** to the patient, using the Age-Friendly Health Syst
 
 ### Israeli Dying Patient Act (2005)
 
-In Israel, the **Dying Patient Act (2005)** sets legal thresholds that differ from secular bioethics. A "dying patient" has an incurable condition and a life expectancy of at most 6 months even with medical treatment. A "final stage" patient has failure of several vital systems and a life expectancy of at most 2 weeks even with medical treatment. The responsible physician determines this status (in hospital, the department or unit director).
+In Israel, the **Dying Patient Act (2005)** sets legal thresholds that differ from secular bioethics. A "dying patient" has an incurable condition and a life expectancy of at most 6 months even with medical treatment.
+
+A "final stage" patient has failure of several vital systems and a life expectancy of at most 2 weeks even with medical treatment.
+
+The responsible physician determines this status (in hospital, the department or unit director).
 
 Competence under the Act begins at **age 17 years**. For an incapacitated dying patient, clinicians determine wishes using this hierarchy:
 
@@ -187,10 +191,10 @@ Sedation for isolated existential or spiritual distress remains controversial. I
 **Algorithm — evaluating proportional palliative sedation near the end of life (p. 1105)**
 
 ```flow
-Terminally ill patient with comfort goals and intolerable distress: perform interdisciplinary evaluation and trial non-sedating palliative measures (p. 1105)
-Refractory physical symptoms persist despite non-sedating therapy (p. 1105)?
-yes: Titrate sedatives to minimum depth for symptom duration (or respite trial) without intent to hasten death; respect clinician conscientious objection (p. 1105–1106)
-no: Continue non-sedating symptom relief; for isolated existential or spiritual distress, engage mental health and spiritual care specialists (p. 1105)
+The patient is terminally ill, the goal is comfort, and the distress is unbearable. Evaluate as an interdisciplinary team, and first try measures that do not sedate
+Do physical symptoms persist in spite of this?
+yes: Give a sedative at the lightest depth that works, for as long as the symptom lasts, or as a trial of respite. There is no intention to hasten death. Respect a clinician who objects on grounds of conscience
+no: Go on relieving symptoms without sedation. If the distress is only existential or spiritual, bring in mental health and spiritual care
 ```
 
 The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. In Israel, palliative sedation is for a dying patient as the Dying Patient Act defines one, and fluids and feeding follow the patient's wishes, medical need, and that Act<span class="study-source-link"> (Ministry of Health Circular 04/2015)</span>.
@@ -303,9 +307,15 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <figure><img src="hams8e_ch05_figure-5-1_8b27f0fb.webp" alt="Figure 5.1"><figcaption>Jonsen four-topics grid for clinical ethical analysis (Ham's 8e, Fig. 5.1, p. 35)</figcaption></figure>
 
-- **Conflict resolution, root-cause analysis, and institutional ethics committees:** An ethical conflict may have **more than one ethically justifiable solution**. After resolving a case, perform a **root-cause analysis** to improve communication, protocols, and workflows so similar conflicts are prevented. Institutional ethics committees serve three core functions—**ethics consultation** (accessible to anyone involved in the patient's care), **education**, and **policy development and review**—and benefit from geriatrician input on prognosis, functional outcomes, and family dynamics.
-- **Informed consent — disclosure and voluntariness:** Informed consent requires **information exchange**, **voluntariness**, and **decisional capacity**. Beyond legal disclosure benchmarks (reasonable-clinician vs. reasonable-patient standards), the ethical goal is sharing what the *individual patient* needs to align choices with their values, including alternatives and the status quo. Protect **voluntariness** from both subtle family coercion and patient fear of **clinician abandonment** if they decline recommended treatment; make it a **routine practice** to speak with older adults alone so privacy does not trigger case-by-case family conflict.
-- **Sliding-scale capacity and assessment nuances:** Capacity is held to a **sliding scale**—higher-risk or more complex decisions require a higher threshold (for example, a patient with dementia lacking capacity for a lower-extremity vascular procedure may still retain capacity to appoint a healthcare agent). Expressing a choice alone is insufficient, and declining to choose when understanding, appreciation, and reasoning are intact may simply reflect endorsing the status quo. Neither dementia nor depression alone establishes incapacity; involve **psychiatry** when psychiatric illness or intellectual disability impairs capacity.
+- **Conflict resolution, root-cause analysis, and institutional ethics committees:** An ethical conflict may have **more than one ethically justifiable solution**.
+- After resolving a case, perform a **root-cause analysis** to improve communication, protocols, and workflows so similar conflicts are prevented.
+- Institutional ethics committees serve three core functions—**ethics consultation** (accessible to anyone involved in the patient's care), **education**, and **policy development and review**—and benefit from geriatrician input on prognosis, functional outcomes, and family dynamics.
+- **Informed consent — disclosure and voluntariness:** Informed consent requires **information exchange**, **voluntariness**, and **decisional capacity**.
+- Beyond legal disclosure benchmarks (reasonable-clinician vs. reasonable-patient standards), the ethical goal is sharing what the *individual patient* needs to align choices with their values, including alternatives and the status quo.
+- Protect **voluntariness** from both subtle family coercion and patient fear of **clinician abandonment** if they decline recommended treatment; make it a **routine practice** to speak with older adults alone so privacy does not trigger case-by-case family conflict.
+- **Sliding-scale capacity and assessment nuances:** Capacity is held to a **sliding scale**—higher-risk or more complex decisions require a higher threshold (for example, a patient with dementia lacking capacity for a lower-extremity vascular procedure may still retain capacity to appoint a healthcare agent).
+- Expressing a choice alone is insufficient, and declining to choose when understanding, appreciation, and reasoning are intact may simply reflect endorsing the status quo.
+- Neither dementia nor depression alone establishes incapacity; involve **psychiatry** when psychiatric illness or intellectual disability impairs capacity.
 
 **Model questions for assessing decision-making capacity (Box 5.1)**
 
@@ -342,9 +352,11 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ### Decision-making in chronic and advanced illness
 
-- **Proxy directives versus treatment directives (living wills):** Distinguish **proxy directives** (appointing a healthcare agent) from **treatment directives (living wills)**, which only cover specified states (e.g., permanent unconsciousness, terminal illness) and always require interpretation under current clinical circumstances. Mounting evidence indicates that **treatment directives alone may not increase goal-concordant care**; prioritize ongoing shared decision-making initiated during **stable health** (such as during a comprehensive geriatric assessment) rather than waiting for acute illness.
+- **Proxy directives versus treatment directives (living wills):** Distinguish **proxy directives** (appointing a healthcare agent) from **treatment directives (living wills)**, which only cover specified states (e.g., permanent unconsciousness, terminal illness) and always require interpretation under current clinical circumstances.
+- Mounting evidence indicates that **treatment directives alone may not increase goal-concordant care**; prioritize ongoing shared decision-making initiated during **stable health** (such as during a comprehensive geriatric assessment) rather than waiting for acute illness.
 - **Supporting surrogate decision-makers:** Many surrogates feel unsure of their role and want clearer guidance on role expectations, patient values, and prognosis. Support them by coaching them on their role, exploring their experience, and **designating one skilled clinician communicator** to lead shared decision-making and synthesize clinical updates.
-- **Potentially inappropriate treatment and futility categories:** Prefer **"potentially inappropriate treatment"** over "futile" (which can be misheard as dismissing the patient). Traditional categories separate **physiologic futility** (cannot achieve the physiologic goal—should not be offered), **quantitative/probabilistic futility** (very unlikely to work; one proposed benchmark is failing in the past **100 cases**, though clinicians lack consensus on numeric cutoffs), and **qualitative/goal-oriented futility** (achieves a physiologic goal, but stakeholders disagree whether the outcome is worthwhile). <br><br>Always clarify *"Futile to accomplish what goal?"*—for instance, hip fracture repair in a bedridden patient with advanced dementia may be futile for ambulation yet worthwhile for **pain control**.
+- **Potentially inappropriate treatment and futility categories:** Prefer **"potentially inappropriate treatment"** over "futile" (which can be misheard as dismissing the patient).
+- Traditional categories separate **physiologic futility** (cannot achieve the physiologic goal—should not be offered), **quantitative/probabilistic futility** (very unlikely to work; one proposed benchmark is failing in the past **100 cases**, though clinicians lack consensus on numeric cutoffs), and **qualitative/goal-oriented futility** (achieves a physiologic goal, but stakeholders disagree whether the outcome is worthwhile). <br><br>Always clarify *"Futile to accomplish what goal?"*—for instance, hip fracture repair in a bedridden patient with advanced dementia may be futile for ambulation yet worthwhile for **pain control**.
 - **DNAR, DNI, and POLST orders:** Because resuscitation defaults to "attempt" without an order, discuss preferences proactively—ideally *after* clarifying broader care goals. Distinguish **DNAR** (cardiac arrest) from **DNI** (intubation for non-arrest respiratory distress), reassure patients and surrogates that DNAR does **not** restrict other treatments, and individualize survival estimates based on overall prognosis and likely arrest cause. <br><br>**Portable Orders for Life-Sustaining Treatment (POLST)** translate goals into actionable orders across all settings (CPR, ventilation, antibiotics, fluids, nutrition) solely for patients with **serious or life-limiting illness** (consented by patient or surrogate); a clinician familiar with the patient's condition and prognosis should complete the form and **review it periodically and whenever clinical status changes**.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 37–40</p>
@@ -365,7 +377,8 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ### Resource allocation and ageism
 
-- **Dimensions of distributive justice and role of age:** Distributive justice encompasses both **access** (whether entitled individuals can obtain resources) and **allocation** (how scarce, costly, or labor-intensive resources are distributed), requiring consistent policies so similar cases are treated similarly. While **chronological age alone** rarely justifies deeming an intervention potentially inappropriate, age may legitimately be factored into individualized estimates of **risk and longevity**.
+- **Dimensions of distributive justice and role of age:** Distributive justice encompasses both **access** (whether entitled individuals can obtain resources) and **allocation** (how scarce, costly, or labor-intensive resources are distributed), requiring consistent policies so similar cases are treated similarly.
+- While **chronological age alone** rarely justifies deeming an intervention potentially inappropriate, age may legitimately be factored into individualized estimates of **risk and longevity**.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 33, 39</p>
 
@@ -377,7 +390,9 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 יש להפעיל פרוטוקולי טריאז׳ **רק** במשבר קיצוני שבו הביקוש למיטות ICU ולמכונות הנשמה עולה בהרבה על ההיצע, ואילו בכל מצב אחר חל הטיפול הרגיל <span class="study-source-link">(Clarfield et al. 2020, pp. 1371–1372)</span>; בשלב המוקדם יש לספק מענה לצרכים הבסיסיים של מבוגרים בבידוד, לעודד פנייה לאמבולנס במצבי חירום שאינם COVID (כאב חזה, שבץ), לנטר קוצר נשימה בבית (בהיעדר מד סטורציה, **קצב נשימות מעל 20 לדקה** מרמז על החמרה) ולעודד עריכת הנחיות מקדימות או ייפוי כוח מתמשך לפי החוק הישראלי שילוו כל העברה לאשפוז <span class="study-source-link">(pp. 1371–1373)</span>.
 
-במצב של מחסור חמור הציעה הוועדה מדרג עדיפויות **״תועלתני רך״** <span class="study-source-link">(p. 1372)</span>: (**1**) עדיפות לחולים קשים שצפויים למות ללא הנשמה אך בעלי פרוגנוזה טובה אם יונשמו. (**2**) אחריהם חולים שסיכויי הישרדותם משמעותיים גם ללא טיפול אך עולים במידה ניכרת עם טיפול. (**3**) **לא** יוצעו ICU או הנשמה לחולים קלים יותר שפרוגנוזתם טובה גם ללא טיפול נמרץ. (**4**) **לא** יוצעו ICU או הנשמה לחולים קשים שפרוגנוזתם גרועה גם עם טיפול, והם יקבלו טיפול פליאטיבי פעיל.
+במצב של מחסור חמור הציעה הוועדה מדרג עדיפויות **״תועלתני רך״** <span class="study-source-link">(p. 1372)</span>: (**1**) עדיפות לחולים קשים שצפויים למות ללא הנשמה אך בעלי פרוגנוזה טובה אם יונשמו. (**2**) אחריהם חולים שסיכויי הישרדותם משמעותיים גם ללא טיפול אך עולים במידה ניכרת עם טיפול.
+
+(**3**) **לא** יוצעו ICU או הנשמה לחולים קלים יותר שפרוגנוזתם טובה גם ללא טיפול נמרץ. (**4**) **לא** יוצעו ICU או הנשמה לחולים קשים שפרוגנוזתם גרועה גם עם טיפול, והם יקבלו טיפול פליאטיבי פעיל.
 
 **שלושה קריטריוני טריאז׳** מנחים את ההקצאה <span class="study-source-link">(pp. 1372–1374)</span>:
 
@@ -403,7 +418,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <p dir="rtl"><strong>חזקת הרצון לחיות ובירור רצון חסר כשרות (סעיפים 4–5, 9, 34–36, 39, 42, 57).</strong> חזקה שאדם רוצה להוסיף לחיות אלא אם הוכח אחרת מעבר לכל ספק סביר (סעיף 4).</p>
 
-<p dir="rtl">בחולה הנוטה למות שאינו בעל כשרות שמלאו לו 17, חובה לבדוק במאגר המידע אם הופקדו הנחיות או ייפוי כוח (סעיף 9), ורצונו נקבע בסדר מדרגי מחייב (סעיף 5(ב)–(ג)): (1) <strong>הנחיות רפואיות מקדימות בתוקף</strong> (תוקף <strong>5 שנים</strong>, ניתנות להארכה לתקופות נוספות של עד 5 שנים, סעיף 34(א); הנחיות פגות תוקף אינן מחייבות אך הרופא האחראי חייב לעיין בהן ורשאי להתחשב בהן, סעיף 34(ב); אי־מתן הנחיות אינו מעיד על רצון לכאן או לכאן, סעיף 36); (2) <strong>החלטת מיופה כוח</strong> לפי החוק (תוקף עד 5 שנים, סעיף 39; בסתירה מול הנחיות ללא הוראה אחרת, ההנחיה עדיפה אלא אם ייפוי הכוח ניתן תקופה משמעותית אחריה ואז הוועדה המוסדית מכריעה, סעיף 42(ג)); (3) <strong>החלטת ועדה מוסדית או ארצית</strong>; (4) בהיעדר כל אלה — <strong>החלטת הרופא האחראי</strong> בהתחשב תחילה ב<strong>הצהרה מפורשת של ״אדם קרוב״</strong> (קרבה משפחתית או רגשית ומסירות, והיכרות טובה על יסוד קשר רצוף ומתמשך, סעיף 3) שהחולה אינו רוצה להוסיף לחיות, ובהיעדר הצהרה — בעמדת <strong>אפוטרופוס שהוא אדם קרוב</strong>. כשאין עדות ברורה מכריעה הוועדה המוסדית (סעיף 35).</p>
+<p dir="rtl">בחולה הנוטה למות שאינו בעל כשרות שמלאו לו 17, חובה לבדוק במאגר המידע אם הופקדו הנחיות או ייפוי כוח (סעיף 9), ורצונו נקבע בסדר מדרגי מחייב (סעיף 5(ב)–(ג)):<br><br>(1) <strong>הנחיות רפואיות מקדימות בתוקף</strong> (תוקף <strong>5 שנים</strong>, ניתנות להארכה לתקופות נוספות של עד 5 שנים, סעיף 34(א); הנחיות פגות תוקף אינן מחייבות אך הרופא האחראי חייב לעיין בהן ורשאי להתחשב בהן, סעיף 34(ב); אי־מתן הנחיות אינו מעיד על רצון לכאן או לכאן, סעיף 36);<br><br>(2) <strong>החלטת מיופה כוח</strong> לפי החוק (תוקף עד 5 שנים, סעיף 39; בסתירה מול הנחיות ללא הוראה אחרת, ההנחיה עדיפה אלא אם ייפוי הכוח ניתן תקופה משמעותית אחריה ואז הוועדה המוסדית מכריעה, סעיף 42(ג));<br><br>(3) <strong>החלטת ועדה מוסדית או ארצית</strong>;<br><br>(4) בהיעדר כל אלה — <strong>החלטת הרופא האחראי</strong> בהתחשב תחילה ב<strong>הצהרה מפורשת של ״אדם קרוב״</strong> (קרבה משפחתית או רגשית ומסירות, והיכרות טובה על יסוד קשר רצוף ומתמשך, סעיף 3) שהחולה אינו רוצה להוסיף לחיות, ובהיעדר הצהרה — בעמדת <strong>אפוטרופוס שהוא אדם קרוב</strong>.<br><br>כשאין עדות ברורה מכריעה הוועדה המוסדית (סעיף 35).</p>
 
 <p dir="rtl">סעיף <strong>57</strong> קובע כי <strong>אפוטרופוס ממונה או מקבל החלטות זמני לפי חוק זכויות החולה אינם מוסמכים לייצג</strong> בענייני חוק החולה הנוטה למות (למעט הסייגים המנויים בחוק). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 3–5, 9, 34–36, 39, 42, 57</a>.</p>
 
@@ -415,7 +430,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <p dir="rtl"><strong>מצב חירום רפואי (סעיף 18):</strong> בחולה הנוטה למות חל סעיף 15(3) לחוק זכויות החולה (מותר לטפל ללא הסכמה; פעולה בתוספת הראשונה בחתימת שלושה רופאים כשאפשר) אלא אם ידוע שנקבע כדין רצונו להימנע; <strong>בשלב הסופי הכלל מתהפך</strong> — מותר להימנע מטיפול מציל חיים בחירום (כגון תיקון היפרקלמיה מסכנת חיים), אלא אם ידוע שנקבע כדין רצונו לקבלו.</p>
 
-<p dir="rtl"><strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21). לעומת זאת מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי).</p>
+<p dir="rtl"><strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21).<br><br>לעומת זאת מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי).</p>
 
 <p dir="rtl">סעיף 23(א) מחייב לתת <strong>טיפול מקל</strong> לכאב ולסבל אף בסיכון סביר לחיים, אך מינון חורג שנועד להמית אסור (סעיף 19). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 15–23</a> · <a href="https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf">נייר עמדה של הר״י, כיבוי דפיברילטור מושתל, יולי 2020</a>.</p>
 
@@ -429,7 +444,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <p dir="rtl">לפי <strong>ההנחיה המשותפת של משרד הבריאות והאפוטרופוס הכללי (7.8.2023)</strong>, במקרים דחופים וחריגים כשהצוות מתרשם שהממנה אינו יכול להסכים והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח (או כולם יחד אם מונו יחדיו) לפעול להפעלתו; אישור מתקבל לרוב בתוך <strong>3 ימי עסקים</strong>, ולאחר <strong>5 ימים</strong> יש לצרף אישור או לתעד הסבר לעיכוב. <a href="https://www.gov.il/he/pages/zchuyot01">חוק זכויות החולה, סעיף 13</a> · <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000326">חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2–3, 32א–32כא, 33א, 67ב</a>.</p>
 
-<p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד: (1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר); (2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳); (3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).</p>
+<p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד:<br><br>(1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר);<br><br>(2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳);<br><br>(3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).</p>
 
 <p dir="rtl">האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57).</p>
 

@@ -58,14 +58,16 @@ Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic 
 
 A digital hearing aid delivers frequency-specific amplification to surviving sensory cells. Figure 34-6 shows improved thresholds up to about 3000 Hz, with no rescue of the highest-frequency thresholds. When aids no longer provide adequate benefit, cochlear implants bypass damaged hair cells to stimulate the auditory nerve directly.
 
-Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score is separate from the decibel threshold: refer to an implant center when the four-frequency pure-tone average (PTA4) is generally 60 dB or higher and speech stays unclear with aids<span class="study-source-link"> (Lin, N Engl J Med, 2024)</span>. Post-implant understanding requires practice and depends on neural function and cognition, not chronological age alone.
+Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score is separate from the decibel threshold: refer to an implant center when the four-frequency pure-tone average (PTA4) is generally 60 dB or higher and speech stays unclear with aids<span class="study-source-link"> (Lin, N Engl J Med, 2024)</span>.
+
+Post-implant understanding requires practice and depends on neural function and cognition, not chronological age alone.
 
 **Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
 
 ```flow
-Speech-in-noise difficulty and HHIE-S screen (p. 493) -> Perform pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex, and word recognition (p. 493) -> Fit tailored digital hearing aid (improves acuity up to ~3000 Hz) (p. 499) -> Poorer-ear sentence recognition <60% in quiet or noise despite aids (p. 499)?
-yes: Refer for cochlear implant evaluation to stimulate the auditory nerve electrically (p. 499)
-no: Optimize aid fit and compliance, use QuickSIN, slow speech, and reduce background noise (p. 497)
+The patient has trouble hearing speech in noise. Screen with the HHIE-S -> Do pure-tone audiometry (250 to 8000 Hz), tympanometry, acoustic reflex and word recognition -> Fit a digital hearing aid, which improves hearing up to about 3000 Hz -> Does the poorer ear still recognize less than 60% of sentences with the aid, in quiet or in noise?
+yes: Refer for a cochlear implant, which stimulates the auditory nerve directly
+no: Improve the fit of the aid and its use. Test with QuickSIN, speak slowly and reduce background noise
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=34#p499">Hazzard pp. 499–500, Fig. 34-6</a></p>
@@ -112,13 +114,13 @@ The World Health Organization (WHO) grades hearing by the **four-frequency pure-
 
 | WHO PTA4 (better ear) | Grade | Typical functional impact |
 |---|---|---|
-| <20 dB | Normal | No significant difficulty |
-| 20 to <35 dB | Mild | May struggle in background noise |
-| 35 to <50 dB | Moderate | May struggle in quiet; difficulty in background noise |
-| 50 to <65 dB | Moderately severe | Hears raised voices; struggles with conversation |
-| 65 to <80 dB | Severe | Does not hear most conversational speech |
-| 80 to <95 dB | Profound | Conversational speech cannot be heard |
-| ≥95 dB | Complete | Complete loss of conversational speech |
+| Under 20 dB | Normal | No significant difficulty |
+| 20 to under 35 dB | Mild | May struggle in background noise |
+| 35 to under 50 dB | Moderate | May struggle in quiet; difficulty in background noise |
+| 50 to under 65 dB | Moderately severe | Hears raised voices; struggles with conversation |
+| 65 to under 80 dB | Severe | Does not hear most conversational speech |
+| 80 to under 95 dB | Profound | Conversational speech cannot be heard |
+| 95 dB or more | Complete | Complete loss of conversational speech |
 
 **How to read WHO PTA4 hearing loss grades**
 
@@ -136,7 +138,7 @@ No therapy restores lost cochlear hair cells, and device uptake remains low. Onl
 | Any PTA4 | Protection and communication tools | Lower volume, earplugs, face-to-face at arm's length, internet calls, closed captions |
 | Generally ≤60 dB (10–60 dB) | Over-the-counter (OTC) hearing aids | For perceived mild-to-moderate loss; no clinician fitting required |
 | 20 to 90 dB | Prescription hearing aids | Higher output and custom programming via audiologist |
-| **≥60 dB** in one or both ears | Cochlear implant evaluation | Refer when well-fitted aids fail; ~2-hour outpatient surgery, 6–12 months acclimatization |
+| 60 dB or more in either ear | Cochlear implant evaluation | Refer when well-fitted aids fail. The outpatient surgery takes about 2 hours. Getting used to the implant takes 6 to 12 months. |
 
 **How to read hearing loss interventions by PTA4**
 
@@ -146,7 +148,7 @@ No therapy restores lost cochlear hair cells, and device uptake remains low. Onl
 
 A Cochrane review found that hearing aids improve hearing-specific and health-related quality of life. The **ACHIEVE randomized controlled trial (RCT)** tested hearing intervention in adults aged 70–84 years. Across the full cohort, intervention did not reduce 3-year cognitive decline.
 
-Results differed in a prespecified analysis of higher-risk participants. In that subgroup, hearing intervention slowed 3-year cognitive decline by 48%. Mean changes were −0.211 versus −0.402 standard deviation units.
+Results differed in a prespecified analysis of higher-risk participants. In that subgroup, hearing intervention slowed 3-year cognitive decline by 48%. Mean 3-year cognitive change was −0.211 standard deviation units with hearing intervention and −0.402 with control.
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
 
@@ -185,7 +187,9 @@ Pure-tone detection, tympanometry, word recognition, and speech-in-noise testing
 
 ## From a pressure wave to a conversation
 
-The eardrum and ossicles transmit vibration to the cochlea, generating a traveling wave along the basilar membrane. In Figure 34-1, the scala vestibuli and scala tympani hold perilymph, while the scala media holds endolymph. The stria vascularis and spiral ligament maintain an endolymphatic potential of **+70 to +100 millivolts (mV)**. Thus, vascular or metabolic injury can impair hearing even when hair cells appear intact.
+The eardrum and ossicles transmit vibration to the cochlea, generating a traveling wave along the basilar membrane. In Figure 34-1, the scala vestibuli and scala tympani hold perilymph, while the scala media holds endolymph.
+
+The stria vascularis and spiral ligament maintain an endolymphatic potential of **+70 to +100 millivolts (mV)**. Thus, vascular or metabolic injury can impair hearing even when hair cells appear intact.
 
 Figure 34-2 distinguishes one row of inner hair cells from three rows of outer hair cells. Inner hair cells perform most sensory transduction to spiral ganglion neurons. Outer hair cells amplify vibration under efferent control. Basilar and tectorial membrane motion bends stereocilia, admits potassium, and triggers glutamate release onto the nerve.
 
@@ -261,7 +265,7 @@ Improved hearing supports immediate communication, safety, and participation reg
 - Preserved low-frequency thresholds can coexist with disabling high-frequency and speech-in-noise loss.
 - A unilateral 4-kHz notch demands a noise-exposure history rather than blaming bilateral age-related loss.
 - Aided sentence recognition uses percent correct, with Hazzard citing **below 60%** in the poorer ear. Lin cites a PTA4 of 60 dB or higher for implant referral; never swap these metrics.
-- Population heritability (~55%) describes group variance and does not assign one person's loss to a single cause.
+- Population heritability (about 55%) describes group variance and does not assign one person's loss to a single cause.
 - Raising voice volume alone leaves high-frequency consonants indistinct. Instead, reduce background noise and slow speech delivery.
 
 ## Prevention and pharmacology pitfalls
@@ -287,12 +291,12 @@ Improved hearing supports immediate communication, safety, and participation reg
 | 1000–2000 Hz | Core speech frequencies (/sh/); quiet conversation relies here | 2025 |
 | ~55% (>50%) | Heritability of age-related hearing loss in older adults | 2024 |
 | Ideally within 3 days | Refer sudden sensorineural loss to otolaryngology for early glucocorticoids (Lin) | — |
-| 0–25; 25–30; ≥70 dB | Hazzard audiogram (250–8000 Hz): normal; mild; speech inaudible | — |
+| Audiogram levels | Normal hearing lies at about 0 to 25 dB on the audiogram. Thresholds of 25 to 30 dB suggest mild loss, and 70 dB or more makes average speech inaudible without aids or an implant. The axis covers 250 to 8000 Hz. | — |
 | <20; 20–<35; 35–<50; 50–<65 dB | WHO PTA4: normal; mild; moderate; moderately severe | — |
 | ≥80 dB PTA4 | WHO profound or complete hearing loss (better ear) | — |
 | 500–750 Hz | Vowel frequencies, preserved longer than high-frequency consonants | — |
 | 85 dB (8 h); 100 dB (≤15 min); 140 dB (<1 s) | Safe noise limits (85, 100 dB); hearing deficit at 140 dB (conversation 50–60 dB) | — |
-| ~44% (60s); 66% (70s); 90% (>80 yr) | Significant hearing loss prevalence by age; ~25% may have mixed pathology | — |
+| About 44%, 66% and 90% | Significant hearing loss in the 60s, at 70 to 79, and after age 80. About 25% of cases may be of mixed pathology. | — |
 | 10%–30% | Eligible older adults who continue wearing hearing aids | — |
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a>; Lin, <em>N Engl J Med</em>, 2024 (WHO PTA4 hearing-loss grades and cochlear-implant/sudden-loss guidance)</p>
@@ -302,7 +306,9 @@ Improved hearing supports immediate communication, safety, and participation reg
 
 **בירור ושיקום.** קושי לעקוב אחר כמה דוברים, בקשות חוזרות לחזור על מילים או הגברת הטלוויזיה מצדיקים פנייה לרופא המשפחה. רופא אף־אוזן־גרון יכול לזהות ולטפל בשעווה חוסמת ולהפנות למכון שמיעה. קלינאי תקשורת בודק בכל אוזן את סוג הירידה וחומרתה ומתאים אמצעי שיקום לפי התוצאות. [משרד הבריאות, ירידה בשמיעה: אבחון ושיקום, ״שלבים באבחון ירידה בשמיעה״, שלבים 1–4](https://me.health.gov.il/older-adult/keep-me-healthy/common-concerns/hearing-loss/).
 
-**מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש. הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).
+**מימון והתנסות.** לפי דף משרד הבריאות מ־24.11.2026, הקופה משתתפת במימון מכשירים מגיל 18. לאחר בדיקת אף־אוזן־גרון ובדיקת שמיעה במכון שבהסדר, תהליך ההתאמה מתחיל בתוך 60 יום מבדיקת הרופא. אפשר להתנסות במכשיר לפחות חודש.
+
+הזכאות הרגילה מתחדשת אחת לשלוש וחצי שנים. שינוי משמעותי בשמיעה שמצריך החלפה מאפשר השתתפות גם קודם לכן. ברכישה פרטית יש לברר מראש אם הקופה מציעה החזר. [משרד הבריאות, מימון מכשירי שמיעה, ״שלבי התאמת מכשירי שמיעה״, ״התנסות במכשיר לפני הקנייה״ ו״החלפת מכשיר שמיעה״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/hearing-aids/).
 
 ## Past exam questions
 
