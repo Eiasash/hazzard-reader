@@ -24,8 +24,8 @@ Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity
 ## Reversible causes and medications worsening continence
 
 Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening UI (hospital-acquired UI can persist weeks after discharge):
-- **Infection:** Treat symptomatic urinary tract infection (UTI); **do NOT treat asymptomatic bacteriuria** (with or without pyuria) in stable nursing-home residents with chronic UI.
-- **Atrophic vaginitis/urethritis (genitourinary syndrome of menopause):** Patchy erythema, friability, or urethral caruncle → **topical vaginal estrogen**. Postprostatectomy UI often improves over year 1 → start **pelvic floor muscle training (PFMT)** and defer surgery in year 1.
+- **Infection:** Treat symptomatic urinary tract infection (UTI); **do NOT treat asymptomatic bacteriuria** (with or without pyuria) in stable nursing-home residents with chronic UI; the exception is before a high-risk urologic procedure<span class="study-source-link"> (IDSA, 2019; Harrison 22e, p. 1086, 2025)</span>.
+- **Atrophic vaginitis/urethritis (genitourinary syndrome of menopause):** Patchy erythema, friability, or urethral caruncle → **topical vaginal estrogen**; after breast cancer, nonhormonal treatment first, then a low dose only after discussing the risks with her clinician<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Postprostatectomy UI often improves over year 1 → start **pelvic floor muscle training (PFMT)** and defer surgery in year 1.
 - **Fecal impaction:** Compresses outlet (retention) and leaks watery mucus around hard stool (mimicking diarrhea) → **disimpact**, give laxatives/fiber/fluids; **avoid antidiarrheals such as loperamide**.
 - **Polyuria & barriers:** Hyperglycemia, **hypercalcemia** (NOT hypocalcemia), excess fluids/caffeine/alcohol, heart failure, **venous insufficiency edema** (NOT peripheral arterial disease—use compression/elevation), delirium, restraints, lines, immobility. Check PVR in sudden-onset UI to exclude spinal cord compression or stroke.
 
@@ -40,8 +40,6 @@ Screen acute/reversible causes (**DIAPERS**) in every sudden-onset or worsening 
 | **Calcium channel blockers (CCBs), gabapentin, pregabalin, glitazones** | Dependent edema (CCBs also aid retention) | Nocturnal polyuria; check legs & PVR |
 | **α-blockers / oral estrogen** | Urethral relaxation / tissue change | Avoid nonselective α-blockers and systemic estrogen in women |
 | **α/β-agonists; psychotropics** | Outlet constriction / sedation | Retention (β-agonists rarely) / impaired toilet access |
-
-> Current practice (not the book): Do not give antibiotics for asymptomatic bacteriuria in older adults — STOPP/START version 3, 2023; screening and treatment are kept for pregnancy and before high-risk urologic procedures — Infectious Diseases Society of America, 2019.
 
 Table 47-3 (p. 702): each reversible cause of incontinence paired with what to do about it.
 
@@ -131,7 +129,7 @@ Pair drugs with behavioral care (in most studies, drugs cut urgency UI episodes 
 | **5α-reductase inhibitors** (finasteride 5 mg type II; dutasteride 0.5 mg I–II) | Shrink prostate ≤30% over 6 mo | Sexual dysfunction, gynecomastia (finasteride), lower overall but higher high-grade prostate cancer risk, **suicidal ideation** warning (finasteride); may fail if PVR >200–300 mL |
 | **Stress UI drugs** (pseudoephedrine 30–60 mg TID; duloxetine 30–60 mg/d) | Less effective than behavioral/surgery | Pseudoephedrine contraindicated in hypertension/cardiovascular disease; duloxetine second-line in some countries |
 
-> Current practice (not the book): Avoid systemic bladder antimuscarinics (oxybutynin, tolterodine, trospium) in dementia or chronic cognitive impairment — STOPP/START version 3, 2023; do not offer oxybutynin immediate release to older women at risk of sudden physical or mental deterioration — NICE urinary incontinence guideline NG123, 2019; finasteride carries a suicidal-thoughts warning — European Medicines Agency, 2025.
+> Current practice (not the book): Exam: in dementia a bladder antimuscarinic may be given if the patient is followed for delirium; now: avoid it in dementia or chronic cognitive impairment. <span class="study-source-link">— STOPP/START version 3, 2023; AGS Beers Criteria, 2023</span>
 
 **Procedures:** Severe female stress UI → **synthetic mid-urethral sling** (best subjective outcome), collagen injections, fascial sling, or Burch; severe male postprostatectomy stress UI → artificial sphincter or sling. Men with spontaneous acute retention, recurrent UTIs, hydronephrosis, or BPH overflow with hesitancy → evaluate for **prostate resection** (obstructive symptoms respond better than irritative). Refractory urgency UI: **percutaneous tibial nerve stimulation (PTNS)** (weekly 30 min for up to 12 wk; non-neurogenic), **sacral neuromodulation**, or **cystoscopic botulinum toxin A** (~6 mo; confirm PVR ≤200 mL and self-catheterization ability).
 
@@ -175,7 +173,7 @@ Table 47-14 (p. 716): recommendations for chronic indwelling catheter care, by s
 | Category III. Weakly Recommended for Adoption | Use smallest suitable bore catheter |
 | Category III. Weakly Recommended for Adoption | Do not change catheters at arbitrary fixed intervals |
 
-> Current practice (not the book): in acute-care hospitals, insert indwelling catheters with aseptic technique and sterile equipment (clean technique belongs to intermittent catheterization at home); consider intermittent catheterization or external male or female collection devices first; do not routinely use antimicrobial-coated catheters, screen catheterized patients for asymptomatic bacteriuria, irrigate, give systemic prophylaxis or change catheters routinely. [SHEA/IDSA/APIC CAUTI prevention update, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC11287483/).
+> Current practice (not the book): Exam: clean technique is an acceptable alternative to sterile technique for inserting an indwelling catheter; now: in hospital insert it with aseptic technique and sterile equipment, and keep clean technique for intermittent catheterization at home. <span class="study-source-link">— SHEA/IDSA/APIC, 2022</span>
 
 <p class="section-sources">Sources: <a href="?chapter=47#p706">Hazzard p. 706</a> · <a href="?chapter=47#p709">p. 709</a> · <a href="?chapter=47#p711">p. 711–716</a> · <a href="?chapter=16#p232">Ch. 16 p. 232</a> · <a href="?chapter=37#p552">Ch. 37 p. 552</a> · <a href="?chapter=38#p566">Ch. 38 p. 566</a> · Betmiga (mirabegron) EU product information (European Medicines Agency) · Gemtesa (vibegron) FDA label (2025) · Botox (onabotulinumtoxinA) FDA label (2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-911d970243b87dbe2fe1c675,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617">Asked 6x · 2025, 2024, 2022, 2021</a></p>

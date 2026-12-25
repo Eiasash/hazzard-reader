@@ -22,8 +22,6 @@ Ask whether speech becomes unintelligible in groups and whether the patient avoi
 
 Bedside screening uses a whispered-voice test or audioscope, and otoscopy checks for obstructing cerumen. Pure-tone audiometry measures thresholds across frequencies up to **8000 hertz (Hz)** to separate sensorineural from conductive loss. A clinic screen alone cannot define the degree or type of impairment.
 
-> Current practice (not the book): Sudden sensorineural hearing loss warrants urgent otolaryngology (ENT) evaluation, ideally within 3 days, because early glucocorticoids may improve recovery; also refer for ear drainage, abnormal otoscopy, unremitting tinnitus, vertigo, or fluctuating or asymmetric loss — Lin, N Engl J Med, 2024.
-
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard Ch. 34 pp. 489–491, 493, 495</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a></p>
 
 ## Recognizing speech in noise
@@ -48,9 +46,7 @@ Two listeners with identical pure-tone thresholds can differ sharply in noisy ro
 
 A digital hearing aid delivers frequency-specific amplification to surviving sensory cells. Figure 34-6 shows improved thresholds up to about 3000 Hz, with no rescue of the highest-frequency thresholds. When aids no longer provide adequate benefit, cochlear implants bypass damaged hair cells to stimulate the auditory nerve directly.
 
-> Current practice (not the book): Refer adults with a four-frequency pure-tone average (PTA4: mean at 500, 1000, 2000, and 4000 Hz) of generally 60 dB or higher in either ear and inadequate aided speech comprehension for cochlear implant evaluation — Lin, N Engl J Med, 2024.
-
-Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score differs from pure-tone decibel thresholds. Post-implant understanding requires practice and depends on neural function and cognition, not chronological age alone.
+Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score is separate from the decibel threshold: refer to an implant center when the four-frequency pure-tone average (PTA4) is generally 60 dB or higher and speech stays unclear with aids<span class="study-source-link"> (Lin, N Engl J Med, 2024)</span>. Post-implant understanding requires practice and depends on neural function and cognition, not chronological age alone.
 
 **Algorithm — presbycusis evaluation and auditory rehabilitation (p. 493)**
 
@@ -69,8 +65,6 @@ The human cochlea averages **33 millimeters (mm)** across 2.5 turns. It encodes 
 Basal hair-cell loss produces a sloping audiogram. In contrast, strial failure elevates thresholds across all frequencies. Neural or synaptic loss impairs speech discrimination even when tone detection seems intact. Overlapping pathologies may cause **mixed ARHL** in roughly 25% of cases.
 
 Observational studies link hearing loss to faster cognitive decline. One cohort reported a **24% higher risk** of cognitive loss. Retrospective data also associated hearing-aid use with delayed dementia diagnoses and fewer falls. Still, the nature and direction of this relationship remain uncertain.
-
-> Current practice (not the book): The ACHIEVE trial showed no overall 3-year cognitive benefit. Slower decline appeared only in higher-risk participants, in a prespecified sensitivity analysis. Offer hearing care chiefly for communication; any dementia-prevention benefit remains unproven — Lin, N Engl J Med, 2024.
 
 <p class="section-sources">Sources: <a href="?chapter=34#p492">Hazzard pp. 492–497, 500, Figs. 34-1–34-5</a></p>
 
@@ -243,8 +237,6 @@ In Figure 34-5, panel A (62-year-old man) slopes bilaterally at high frequencies
 ### Choosing tests for the complaint
 
 Start with the patient's real-world communication problem, such as thinking others mumble or avoiding dinners. Ask about onset, ear asymmetry, noise exposure, and ototoxic drugs. Even an audiogram labeled "normal for age" can leave disabling functional loss that merits rehabilitation.
-
-> Current practice (not the book): Examine the ear canal and tympanic membrane for cerumen impaction before attributing loss to age — Lin, N Engl J Med, 2024.
 
 Match each diagnostic test to the clinical question. Word-recognition and speech-in-noise scores often diverge from pure-tone thresholds without inconsistency.
 - Pure-tone audiometry maps frequency thresholds.
