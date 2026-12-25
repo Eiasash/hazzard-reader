@@ -10,7 +10,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     savedQuestions,savedOn,readSettings,readStore,rememberPractice,retired,revealAnswerMark,revisionButtons,
     revisionStatus,rollbackAnswer,savedContent,sessionURL,shuffle,shuffledBank,sourceLabel,sourceLine,sourceTitle,
     stemHTML,testAnswerCount,testEligible,CURSORS_KEY,todaySession,resetReviewBatch,
-    todayQuestions,nextPool,NEXT_SIZE,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
+    todayQuestions,nextPool,NEXT_SIZE,NEW_A_DAY,publishTodayProgress,topicChoicesOf,topicName,validLog,validTestLength,validView,
     writeCursor,pick,servable,explanationSection,finishExplanation
   }=dependencies;
     // The outgoing reader already saved its position. Layout and focus during a reload
@@ -161,7 +161,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const previous=reviewBatch.ids;
       const draw=todayQuestions(items,resetReviewBatch({day,reviewIds:previous}),{day,run,size:former.length,earlierNewIds,reviewIds:previous});
       const reviewIds=pick('todayReviews',{questions:draw.dueIds.map(id=>draw.byId.get(id)),day,run,previous});
-      const newIds=pick('todayNew',{candidates:draw.candidates,count:Math.max(10,former.length-reviewIds.length),day,run,topics:HazzardStats.todayDrawTopics(todayTopicData)});
+      const newIds=pick('todayNew',{candidates:draw.candidates,count:Math.max(NEW_A_DAY,former.length-reviewIds.length),day,run,topics:HazzardStats.todayDrawTopics(todayTopicData)});
       const activeId=reviewIds[0]||newIds[0];
       if(!activeId)throw Error(HazzardHealth.trouble.emptyToday);
       const session={day,activeId,newIds,answers:{},misses:{},drawnIds:newIds,reviewIds,run,size:reviewIds.length+newIds.length,dueLimit:reviewIds.length,earlierNewIds};

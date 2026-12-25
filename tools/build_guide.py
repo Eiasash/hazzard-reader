@@ -156,10 +156,21 @@ def steps(page, url):
            'Quick 4 starts or resumes a short round from Today. The score shows how many more you can take. Tap Done for Home. After Today, Quick 4 takes up to four new questions from Next. Resume opens your last chapter. Recently read lists earlier chapters. How to use this site reopens this guide, and What’s new shows recent changes.',
            558, [control('#homeQuick'), control('#homeGuide')])
 
+    # Installing happens in the phone's own menu: words only.
+    yield ('Put the reader on your phone',
+           'On Android, open the site in Chrome, open the menu and tap Add to Home screen, then Install. On iPhone, open it in Safari, tap Share, then Add to Home Screen. From then on, open the reader from its icon. In Settings, Offline says Offline copy complete once you can study without a connection.',
+           None, [])
+
+    go('?tab=settings&panel=exam-date')
+    page.locator('#examDateInput:visible').wait_for()
+    yield ('Set your exam date',
+           'In Settings, enter your exam date and tap Save. Your reviews then come back before the exam.',
+           190, [control('#examDateInput')])
+
     go('?practice=1')
     page.locator('#openStatistics').wait_for()
     yield ('Start Today',
-           'Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
+           'Today brings 15 new questions, mixed from past exams and practice, and the reviews that are due: up to 15, or 30 when some are overdue. Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. When two counts appear, Now shows what you can start today and Total includes every question in that chapter.',
            292, [control('.practice-today [data-review-link]')])
 
     control('#openStatistics').click()
@@ -178,6 +189,17 @@ def steps(page, url):
     yield ('Answer a question',
            'Tap the crossed circle to rule out a choice. Tap that choice or its circle to restore it. Tap the restored choice to answer. After a miss, the reason for your choice comes first. Tap Next to continue. On a computer, press the letter shown beside a choice, or its number. Enter goes on.',
            546, [cross])
+
+    save_first=page.url
+    go('?chapter=bank&q=mcq-8eb8a18021db101dfe15cbd9')
+    language=control('#mcqViewport [data-mcq=language]')
+    language.wait_for()
+    yield ('Switch between Hebrew and English',
+           'Past-exam questions are in Hebrew, as printed. Many practice questions also open in Hebrew. Tap English above the question for the original, and עברית to go back. Both share one result.',
+           400, [language])
+    page.goto(save_first,wait_until='load')
+    page.locator('#mcqViewport [data-review-later]').first.wait_for()
+    settle(page,370)
 
     yield ('Save a question',
            'Tap Save above a question. To find it again, open Practice, tap Questions & progress, then tap Saved above the list. Tap Saved on the question to remove it from the list.',
@@ -257,14 +279,23 @@ def steps(page, url):
     go('?chapter=43s&focus=revision')
     page.locator('#chapterHeader .chapter-switch').wait_for()
     yield ('Read a chapter',
-           'Choose a chapter in Chapters. Start with Revision for the main points. Tap Summary for more detail, Book for the full text or Questions to practise.',
+           'Choose a chapter in Chapters. Start with Revision for the main points. Tap Summary for more detail, Book for the full text or Questions to practise. Sections at the bottom lists the headings of the page.',
            310, [(page.locator('#chapterHeader .chapter-switch a',has_text='Summary').first,'above')])
+
+    go('?chapter=75s&focus=full')
+    practice=control('#copy details.study-current-practice')
+    practice.wait_for()
+    centre(practice)
+    assert practice.evaluate('e=>e.open')
+    yield ('See what has changed since the book',
+           'The book is what the exam asks. Where practice has moved on, a yellow Current practice box gives both. Exam is the answer the exam expects. Now is what is done today.',
+           (70,150), [(practice.locator('summary').first,'above-right')])
 
     go('?chapter=58s&focus=revision')
     frame=control('#study-key-numbers .reading-table-frame')
     centre(frame.locator('summary').first)
     yield ('Open a table',
-           'Tables with up to six rows open automatically. Tap the title to open or close a table. Full screen enlarges it. The bookmark saves it in Notebook.',
+           'Tables with up to six rows open automatically. Tap the title to open or close a table. Full screen enlarges it. The bookmark saves it in Notebook. Where you see How to read, tap it for a short explanation.',
            313, [(frame.locator('.open-table').first,'left')])
 
     go('?chapter=59s&focus=full&chapterTop=1')
@@ -278,7 +309,7 @@ def steps(page, url):
     control('#copy .open-printed-table:visible').click()
     page.locator('#imageZoom.printed-table-viewer[open]').wait_for()
     yield ('Enlarge a printed table',
-           'Tap Printed page beside a text table, or Full screen for a photograph. Use Next and Prev for extra pages. Tap Actual size to enlarge and Fit to see the whole page.',
+           'Tap Printed page beside a text table, or Full screen for a photograph. Use Next and Prev for extra pages. Tap Actual size to enlarge and Fit to see the whole page. Figures and question pictures open the same way with a tap. Turn the phone sideways for more room.',
            366, [(control('#imageZoom .zoom-actual'),'below-right')])
 
     go('?chapter=50', 1500)
@@ -472,6 +503,8 @@ def main():
                         sections[number]='<section id="%s" tabindex="-1"><h2>%d. %s</h2><p>%s</p>' % (anchor,number,html.escape(title),html.escape(text))
                 if only and number not in only:
                     continue
+                if height is None:  # words only
+                    continue
                 name='guide/%02d%s.webp' % (number,'-dark' if theme=='dark' else '')
                 data,(w,h)=capture(page,name,height,targets)
                 pictures[name]=data
@@ -490,10 +523,13 @@ def main():
     total = len(page_html.encode('utf-8')) + sum(
         len(pictures[name]) if name in pictures else (ROOT / name).stat().st_size
         for name in assets)
-    assert len(assets)==2*len(sections) and set(pictures) <= assets, 'Guide capture missing from the page'
+    assert len(assets)==2*sum('<figure>' in s for s in sections.values()) and set(pictures) <= assets, 'Guide capture missing from the page'
     assert total<1_350_000,'the two guide themes are over 1.35 MB'
     for name,data in pictures.items():
         (ROOT/name).write_bytes(data)
+    for old in out.glob('*.webp'):  # a picture no step shows any more
+        if 'guide/'+old.name not in assets:
+            old.unlink()
     (ROOT / 'guide.html').write_text(page_html, encoding='utf-8', newline='\n')
     print('guide.html %d bytes; total %d bytes in %d pictures' % (len(page_html.encode('utf-8')), total, len(assets)))
 

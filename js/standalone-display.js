@@ -34,7 +34,7 @@
           observer.unobserve(entry.target);
         }
       },{rootMargin:'120px 0px'});
-      for(const step of steps)observer.observe(step.querySelector('figure'));
+      for(const step of steps)observer.observe(step.querySelector('figure')||step); // a step in words only has no picture
     }else steps.forEach(showPictures);
     const activeStep=()=>scrollY+innerHeight>=document.documentElement.scrollHeight-1?
       steps.at(-1):steps.findLast(section=>section.getBoundingClientRect().top<=100)||steps[0];

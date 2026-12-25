@@ -268,7 +268,10 @@ window.HazzardStats=(()=>{
     const m=model(data);
     const weak=rankedWeak(data,m),weakRank=new Map();
     weak.forEach((row,rank)=>{for(const q of row.list)if(!weakRank.has(q.id))weakRank.set(q.id,rank);});
-    return {lawShare:practiceShare(m),weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares:data.examShares||{}};
+    // The manifest weighs the numbered chapters. A Harrison chapter weighs what the past papers filed under it.
+    const shares={...data.examShares},past=m.questions.filter(q=>q.kind==='past');
+    for(const q of past){const chapter=String(M().studyChapter(q));if(chapter.startsWith('ima-harrison-'))shares[chapter]=(shares[chapter]||0)+1/past.length;}
+    return {lawShare:practiceShare(m),weakIds:new Set(weakRank.keys()),weakRank,weakTopics:weak.map(row=>row.id),shares};
   }
   const rankedWeak=(data,m)=>m.ready?missedTopicRows(data,m).filter(isWeak)
     .map(row=>({...row,list:row.list.filter(M().inSyllabusMix)})).filter(row=>row.list.length):[];
