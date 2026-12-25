@@ -254,7 +254,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1006" integrity="sha256-/w0dbuc4ZXnwjj7eR8+Nib+SlasO0lL9R4j2dsAnQzY= sha256-vISHrrPpLHW9PhDAwMe3F/hP9P6auOhtYenWJWAJJ2w="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1007" integrity="sha256-ZcCWcQvwVCyq+qfK4AEsU74u3UVwSAFv3cnReZ9xm44= sha256-uuGYS8xJGFCJAFo2BYcYEpzgaVIW4qBn7TKR+6cEWO4="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -728,6 +728,9 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 
   </div>
 
+  <div id="homeStudy">
+    <a id="homeQuick" class="practice-due" href="?chapter=bank&amp;review=1&amp;today=1&amp;quick4=1"><strong>Quick 4</strong><span aria-hidden="true">›</span></a>
+  </div>
   <a id="homeKeyNumbers" class="practice-due" href="?home=1&amp;panel=cram" hidden><strong><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>Key numbers<span aria-hidden="true"> · </span><span data-exam-days></span></strong><span aria-hidden="true">›</span></a>
   <a id="homeScore" href="?stats=1" aria-description="Open Progress"><div class="home-progress-card" id="progressCard"><div class="home-coverage" id="homeCoverage"><span class="home-ring"><svg viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="stats-ring" cx="50" cy="50" r="40"/><circle class="stats-arc" id="homeArc" cx="50" cy="50" r="40" pathLength="100" stroke-dasharray="0 100" transform="rotate(-90 50 50)"/><text id="homeFirstTry" x="50" y="52" text-anchor="middle" dominant-baseline="middle">–</text></svg><span>Right first time</span></span><span class="home-bars"><span id="homeCoverageLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1 1-1.1 1.8M12 17v.01"/></svg><span>Past-exam questions</span><span id="homeAnsweredCount">…</span><span class="home-meter" id="homeAnswered" role="progressbar" aria-label="Official exam questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span><span id="homePracticeLine" class="home-bar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg><span>Practice questions</span><span id="homePracticeCount">…</span><span class="home-meter" id="homePractice" role="progressbar" aria-label="Practice questions answered" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><i></i></span></span></span></div></div></a>
   <section id="homeRecent" hidden><h2>Recently read</h2><ul></ul></section>
@@ -800,7 +803,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   <form class="settings-exam-date" novalidate><span class="exam-date-calendar"><input id="examDatePicker" type="date" tabindex="-1" aria-hidden="true"><button type="button" id="examDatePick" aria-label="Choose the exam date on a calendar" title="Choose on a calendar"></button></span><label for="examDateInput">Exam date</label><small id="examDatePurpose" class="exam-date-purpose">Brings your reviews back before the exam.</small><input id="examDateInput" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="DD/MM/YYYY" aria-describedby="examDateNote examDatePurpose"><button type="button" id="examDateClear" class="quiet" hidden>Clear</button><p class="meta" id="examDateNote"></p><button type="submit" id="examDateSave" class="primary" hidden>Save</button></form>
 
 
-<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1006</small></section>
+<div id="releaseStatus" hidden></div><section id="readerDebug" class="settings-group" hidden><small id="settingsVersion">Version v1007</small></section>
 
 
 </section><section data-pane="whatsNew" tabindex="0" data-title="What’s new" hidden><div id="whatsNewList" aria-live="polite"></div></section><section class="sheet-list" data-pane="contents" data-title="Sections" hidden><ul class="rows"></ul></section><section data-pane="practice" data-title="Practice" hidden>
@@ -812,7 +815,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
   const homeToday=document.querySelector('.practice-today [data-review-link]').cloneNode(true);
   homeToday.querySelector('[data-practice-due]').previousElementSibling.remove();
   homeToday.querySelector('[data-practice-due]').remove();
-  document.getElementById('homeKeyNumbers').before(homeToday);
+  document.getElementById('homeQuick').before(homeToday);
 }
 if(window.HazzardTodayHint){
   const link=document.querySelector('.practice-today [data-review-link]');

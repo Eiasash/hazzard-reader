@@ -3,10 +3,15 @@ function browserSelectsReaderText(){return document.documentElement.classList.co
 const FOLD_HEADER='summary:not(.memory-hook > summary,.reading-table-title:not([data-reader-metadata]))';
 /* Finger strokes use Android's touch stream. A swipe before the hold belongs
    to the browser. Once the hold wins, preview and save share the same Range. */
+// Only the text of a bilingual choice can start a mark. A tap on
+// the row still answers, and a completed stroke consumes its click.
+const markableChoice=target=>target?.closest?.('[data-mark-prompt] .mcq-option .mcq-mixed');
 function isReaderControl(target){
+  if(markableChoice(target))return false;
   return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a[href]:not(.study-abbr),label,'+FOLD_HEADER+',[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),[role="link"],dialog,[role="dialog"],#panel');
 }
 function isStandaloneControl(target){
+  if(markableChoice(target))return false;
   return !HazzardChapterContent.isProseNode(target)||!!target?.closest?.('input,textarea,select,option,button,a.pg,a[data-standalone-link],label,'+FOLD_HEADER+',[contenteditable]:not([contenteditable="false"]),[role="button"]:not([data-mark-key],.study-abbr),dialog,[role="dialog"],#panel');
 }
 function bindReaderInput({state, main, begin, wordAt, paint, commit, edit, close}) {
@@ -444,7 +449,7 @@ function syncPointBadges(root){
 }
 function installPointRail(main){
   let frame=0;
-  const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;for(const root of main.querySelectorAll('#copy,.mcq-explanation'))syncPointBadges(root);});};
+  const schedule=()=>{if(!frame)frame=requestAnimationFrame(()=>{frame=0;for(const root of main.querySelectorAll('#copy,.mcq-explanation,[data-mark-prompt] .mcq-stem,[data-mark-prompt] .mcq-options'))syncPointBadges(root);});};
   new MutationObserver(records=>{
     if(records.some(r=>!r.target.closest?.('.point-badge')&&
       (r.type==='attributes'||[...r.addedNodes,...r.removedNodes].some(n=>n.nodeType===1&&!n.classList.contains('point-badge')))))schedule();
@@ -462,7 +467,7 @@ function installSavedHighlightPaint(main){
   function paint(){
     scheduled=false;
     const byColour=new Map(colours.map(colour=>[colour,[]]));
-    for(const root of main.querySelectorAll('#copy,.mcq-explanation')){
+    for(const root of main.querySelectorAll('#copy,.mcq-explanation,[data-mark-prompt] .mcq-stem,[data-mark-prompt] .mcq-options')){
       const marks=new Map();
       for(const part of root.querySelectorAll(marker)){
         if(!HazzardChapterContent.isProseNode(part)||part.matches('img')||part.closest('[data-reader-metadata]'))continue;

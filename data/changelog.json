@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1007",
+      "date": "2026-12-25",
+      "changes": [
+        "Quick 4 on Home starts a short round from Today. Pick it up where you stopped or take four more.",
+        "After a miss, read why your choice was wrong first, then the correct answer.",
+        "Switch between Hebrew and English on translated practice questions. Both languages share your results."
+      ]
+    },
+    {
       "version": "v1006",
       "date": "2026-12-25",
       "changes": [
