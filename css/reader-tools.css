@@ -196,13 +196,13 @@ button:disabled[data-unavailable]::after{content:attr(data-unavailable);display:
 #panel button:disabled[data-unavailable]{height:auto;white-space:normal}
 
 
-/* Saved words of an earlier version keep the full line as every boxed block does (css/content-blocks.css): the bar and its inset lie in the gutter. */
-.mcq-explanation [data-prior-excerpt]{border-inline-start:2px solid var(--control);padding-inline-start:var(--reading-inset);margin-block:.7em;margin-inline-start:calc(-1 * var(--reading-inset) - 2px)}
+/* Saved words of an earlier version stay on the reading text edge. */
+.mcq-explanation [data-prior-excerpt]{padding-inline-start:var(--reading-inset);margin-block:.7em;margin-inline-start:calc(-1 * var(--reading-inset))}
 .mcq-explanation [data-prior-excerpt]>small{display:block;color:var(--muted);font:600 var(--type-small)/1.5 var(--ui);margin-bottom:.25em}
 .mcq-explanation [data-prior-excerpt] [data-marked]{background:var(--mark-colour);color:var(--hl-ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .mcq-explanation [data-prior-excerpt] [data-marked="green"]{background:transparent;color:var(--ink);text-decoration:underline var(--underline-red)}
 #copy>.earlier-text{margin-block:var(--s4);color:var(--muted)}
-#copy>.earlier-text>p{margin:0 0 .7em;margin-inline-start:calc(-1 * var(--reading-inset) - 3px);padding-inline-start:var(--reading-inset);border-inline-start:3px solid var(--mark-colour,var(--underline-red));font-size:var(--type-label)}
+#copy>.earlier-text>p{margin:0 0 .7em;margin-inline-start:calc(-1 * var(--reading-inset));padding-inline-start:var(--reading-inset);font-size:var(--type-label)}
 body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-open #desk{display:none}
 
 [data-bidi-edge="both"]{direction:ltr;unicode-bidi:isolate}
@@ -215,8 +215,8 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 
 #copy.study-v2>h1+p{margin:.2em 0 .65em}
 #copy.study-v2>p{margin:.25em 0 .6em}
-.study-v2 .study-memory{border-inline-start:2px solid var(--accent);padding-inline-start:.65em}
-.study-numbers{margin:1em 0 .2em;padding:.1em .9em;background:var(--surface);border-inline-start:3px solid var(--accent)}
+.study-v2 .study-memory{padding-inline-start:calc(.65em + 2px)}
+.study-numbers{margin:1em 0 .2em;padding:.1em .9em;background:var(--surface)}
 .study-numbers[open]{padding-block-end:.6em}
 .study-numbers ul{margin:.35em 0 0}
 .study-test{margin-top:1em;border-block:1px solid var(--rule);padding-block:.35em}
@@ -352,7 +352,7 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
 #copy .read-references > summary > :is(h2,h3) { display:inline; margin:0; padding:0; border:0; font:inherit; color:inherit; }
 .read-exam-options { list-style: none; padding-inline-start: .75em; text-align: start; }
 .read-exam-key { font-weight: 600; }
-.read-inline-question { margin-block: .75em; padding-inline: .8em; border-inline-start: 2px solid currentColor; }
+.read-inline-question { margin-block: .75em; padding-inline: .8em; padding-inline-start:calc(.8em + 2px); }
 .read-inline-question > summary { min-block-size: 44px; align-content: center; cursor: pointer; }
 
 
@@ -389,7 +389,7 @@ body.marking :is(abbr,a).study-abbr {cursor:inherit}
   font-weight:700;color:var(--accent);background:var(--surface)}
 #abbrTip header button {min-width:44px;min-height:44px;color:inherit;background:none;border:0;font-size:22px}
 #abbrTip :is(p,ol,ul) {margin-block:5px}
-#abbrTip :is(.study-abbr,a:not(.abbr-tip-jump)) {min-block-size:0!important;display:inline!important;line-height:inherit}
+#abbrTip a:not(.study-abbr,.abbr-tip-jump) {min-block-size:0!important;display:inline!important;line-height:inherit}
 #abbrTip .reading-source-former {display:none!important}
 #abbrTip :is(ol,ul) {padding-inline-start:1.5em}
 #abbrTip .abbr-tip-jump {color:var(--accent);font-weight:600;text-decoration:underline;white-space:nowrap;margin-inline-start:4px}

@@ -80,7 +80,7 @@ button.tip:active{background:var(--tint)}
 /* The filled main action is slimmer too. */
 .mcq-page [data-mcq="start"],.practice-result-actions .primary,button.primary.full{min-block-size:36px!important;font:600 var(--chrome-strong)/1.2 var(--ui)}
 /* Disclosure summaries used as section rows. */
-#panel[data-current-pane=tools] .settings-group>summary{font:700 var(--small-size)/var(--small-line) var(--ui);color:var(--title)}
+#panel[data-current-pane=tools] .settings-group>summary{font:600 var(--menu-title-size)/var(--menu-title-line) var(--ui);color:var(--title)}
 
 @media (max-width:480px){
   #reader.page{padding-right:max(34px,var(--gutter),env(safe-area-inset-right,0px))}

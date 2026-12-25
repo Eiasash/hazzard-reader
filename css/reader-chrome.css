@@ -210,7 +210,7 @@ body .question-list-entry>.directory-question {
   border:0;border-radius:0;background:transparent;text-decoration:none;color:var(--ink);
   font:400 var(--type-body)/1.4 var(--reading);text-align:start;
 }
-body .directory-question[data-question-id] .directory-stem {font:600 var(--page-size)/var(--page-line) var(--reading)}
+body .directory-question[data-question-id] .directory-stem {font:var(--question-stem)}
 body .question-list-entry>.directory-question:is(a,button):is(:hover,:focus-visible,[aria-current]) {background:var(--accent-soft)}
 body .question-list-entry>.directory-question[data-question-id] {
   grid-template-columns:minmax(0,1fr);gap:var(--s1);padding-block:var(--s2);

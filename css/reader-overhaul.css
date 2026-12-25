@@ -60,7 +60,7 @@ body.finding.keyboard-open #reader {padding-top:104px}
 }
 
 html:not([data-keyboard-navigation]) :is(#bookmark,.practice-due):focus {outline:none;box-shadow:none}
-#notebookBackupWarning:not([hidden]) {margin-block:.4em .8em;padding:.5em .65em;border-inline-start:2px solid var(--exam);font:400 var(--type-label)/1.4 var(--ui)}
+#notebookBackupWarning:not([hidden]) {margin-block:.4em .8em;padding:.5em .65em;padding-inline-start:calc(.65em + 2px);font:400 var(--type-label)/1.4 var(--ui)}
 #notebookBackupWarning button {display:inline;padding:.2em;border:0;background:transparent;color:var(--accent);text-decoration:none}
 #backupOverview {font:600 var(--type-control)/1.4 var(--ui)}
 

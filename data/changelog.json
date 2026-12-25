@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1021",
+      "date": "2026-12-25",
+      "changes": [
+        "Questions follow your text size. Today puts List, Save and Note together.",
+        "Home, Practice, Chapters and Settings use lighter menu text. Sections opens at the heading you are reading.",
+        "Full screen tables keep their controls on one line. Abbreviations sit in the text and still open their definitions."
+      ]
+    },
+    {
       "version": "v1020",
       "date": "2026-12-25",
       "changes": [

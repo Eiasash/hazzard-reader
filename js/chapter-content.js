@@ -452,7 +452,7 @@ function formatReadEndMatter(copy,chapter){
       const hebrew=(substantive.match(/[א-ת]/gu)||[]).length,latin=(substantive.match(/[a-z]/giu)||[]).length;
       const lang=hebrew>0&&hebrew>=latin/3?'he':'en',dir=lang==='he'?'rtl':'ltr',alphabet=lang==='he'?'אבגד':'ABCD';
       node.lang=lang;node.dir=dir;node.classList.add('read-exam-options');
-      if(stem?.matches('p')){stem.lang=lang;stem.dir=dir;}
+      if(stem?.matches('p')){stem.lang=lang;stem.dir=dir;stem.classList.add('read-exam-stem');}
       const displayKeys=[];
       for(const li of options){
         li.lang=lang;li.dir=dir;

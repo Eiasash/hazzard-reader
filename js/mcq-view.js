@@ -63,7 +63,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
      // sitting on screen, but never let yesterday overwrite today's cursor or count.
      const priorDay=()=>todayMode&&!bonusMode&&reviewBatch?.day&&reviewBatch.day!==HazzardReview.day();
      let todayActive=null;
-    let todayRun=null,todayResetConfirm=false;
+    let todayRun=null;
     const conceptsMode=!mockMode&&!todayMode&&bankMode&&params.get('concepts')==='1';
     const conceptCardId=!mockMode&&!todayMode&&bankMode?(params.get('concept')||''):'';
     let todayNewIds=[];
@@ -140,7 +140,9 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       todayNewAnswers.clear();todayMisses.clear();
       for(const [id,at] of Object.entries(session.misses||{}))todayMisses.set(currentId(id),at);
     }
-    const todayResetLink='<span class="today-reset"><button type="button" data-mcq="today-reset">Start today again</button></span>';
+    const todayResetButtons=confirm=>confirm
+      ? '<span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button>'
+      : '<button type="button" data-mcq="today-reset">Start today again</button>';
     const showTodayReset=()=>todayMode&&!bonusMode&&!quickMode&&loaded;
     const questionListLabel=(done,total)=>'List · '+done+' of '+total+' done';
     if(todayMode&&!bonusMode&&!quickMode)listen(window,'hazzard-today-progress',({detail:{done,total}})=>{
@@ -821,11 +823,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(todayMode){
         const progress=!bonusMode&&loaded&&!priorDay()?publishTodayProgress(items):HazzardMCQ.measure(list,stateFor);
         const {done,total}=quickMode?HazzardMCQ.measure(list,stateFor):progress;
-        const reset=priorDay()?'<span class="today-reset">Yesterday</span>':showTodayReset()&&!todayResetConfirm?todayResetLink:'';
-        const confirm=showTodayReset()&&todayResetConfirm
-          ? '<div class="today-reset"><span id="today-reset-note">Draw a new set? Answers stay saved.</span> <button type="button" data-mcq="today-reset-confirm" aria-describedby="today-reset-note">Start again</button> <button type="button" data-mcq="today-reset-cancel">Cancel</button></div>' : '';
-         return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
-           (total?'<div class="review-progress"><progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress><button type="button" class="question-counter" data-mcq="navigate">'+HazzardIcon('list')+'<span>'+questionListLabel(done,total)+'</span></button>'+reset+'</div>':reset)+confirm+'</div>'+
+        const yesterday=priorDay()?'<span class="today-reset">Yesterday</span>':'';
+        const listControl=total||showTodayReset()?'<button type="button" class="question-counter" data-mcq="navigate">'+HazzardIcon('list')+'<span>'+(total?questionListLabel(done,total):'List')+'</span></button>':'';
+        const meter=total?'<progress max="'+total+'" value="'+done+'" aria-label="Questions answered"></progress>':'';
+        return storageAlertHTML()+'<div class="review-session"><h1 class="practice-sr-title">'+collectionName()+'</h1>'+
+           (listControl?'<div class="review-progress">'+meter+listControl+'</div>':'')+yesterday+'</div>'+
           statusBanners();
       }
       if((directoryPick||bankMode&&params.has('q'))&&!specialScope()){
@@ -1021,13 +1023,27 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       }
       return true;
     }
+    function refreshTodayHeader(list){
+      const previous=host.querySelector('.review-session');
+      if(!previous)return;
+      const update=document.createElement('template');
+      update.innerHTML=header(list);
+      const next=update.content.querySelector('.review-session');
+      if(!next)return;
+      // Answer-only and midnight updates change the count without discarding the question tools.
+      const tools=next.querySelector('.review-progress')||host.querySelector('.mcq-question-toolbar');
+      if(tools)tools.append(...previous.querySelectorAll('.mcq-question-tools'));
+      previous.replaceWith(next);
+    }
     const answerActions=(nextDisabled,paperReview,last,first=position===0)=>'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev" '+(first?'disabled':'')+'>'+HazzardIcon('back')+'Previous</button><button class="mcq-pill" data-mcq="next" '+(nextDisabled?'disabled':'')+'><span>'+((mockMode||weakTopic)&&last?(paperReview?'Back to score':'Finish'):priorDay()?'Start today':'Next question')+'</span>'+HazzardIcon('arrow-right')+'</button></div>';
     const listButton=label=>'<button type="button" class="question-counter" data-mcq="navigate">'+label+'</button>';
     // The direct link exposes the same buttons, notes and stem before the index arrives.
     function questionBody(q,script,navigator,topicLabel,options,actions,feedback=''){
       const flip=q.he?'<button type="button" class="mcq-pill" data-mcq="language" dir="auto">'+
         (HazzardMCQ.displayQuestion(q).inHebrew?'English':'עברית')+'</button>':'';
-      return '<div class="mcq-question-toolbar">'+navigator+flip+'</div>'+(topicLabel?'<p class="mcq-topic-label"><span dir="auto">'+escape(topicLabel)+'</span></p>':'')+
+      const languageByTopic=todayMode&&topicLabel;
+      return '<div class="mcq-question-toolbar">'+navigator+(languageByTopic?'':flip)+'</div>'+
+        (topicLabel?'<p class="mcq-topic-label"><span dir="auto">'+escape(topicLabel)+'</span>'+(languageByTopic?flip:'')+'</p>':'')+
         '<div class="mcq-stem mcq-mixed" tabindex="-1" dir="'+script.dir+'" lang="'+script.lang+'">'+stemHTML(q)+'</div>'+
         '<div class="mcq-confidence">'+revisionButtons(q)+'</div>'+revisionStatus()+
         questionImagesHTML(q)+
@@ -1267,13 +1283,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       const answerFeedback=(state.checked&&!fixedPractice&&!host.classList.contains('mcq-bank')&&!mockMode&&!todayMode?'<button class="mcq-pill" data-mcq="next-unanswered" '+(!list.some((other,i)=>i!==position&&!doneInSet(other))?'disabled':'')+'>Next unanswered</button>':'')+
         (shown?'<p class="mcq-result'+(resultClass?' '+resultClass:'')+'" dir="ltr" lang="en" role="status">'+resultMessage+'</p>'+lastLine+(q.kind==='past'&&order.some((n,i)=>n!==i)?'<p class="mcq-source-note mcq-official-order" dir="auto">'+(questionScript({q:q.explanation}).lang==='he'?'האפשרויות עורבבו. התשובה לפי הסדר המקורי: ':'Options shuffled. Official paper order: answer ')+accepted.map(i=>letters[i]).join(', ')+'</p>':'')+(q.label&&q.kind!=='past'?'<p class="mcq-source-note" data-answer-citation role="note">'+sourceHTML(sourceTitle(q.label),questionScript({q:q.explanation}).lang==='he')+'</p>':''):state.checked?'<p class="meta mcq-result-saved" role="status">Answer saved. You can change it until the paper ends.</p>':'')+(showExplanation?explanationSection(q,order)+citationHTML(q):'');
       if(keepQuestion){
-        if(todayMode){
-          const update=document.createElement('template');
-          update.innerHTML=header(list);
-          const next=update.content.querySelector('.review-session');
-          const previous=host.querySelector('.review-session');
-          if(previous&&next)previous.replaceWith(next);
-        }
+        if(todayMode)refreshTodayHeader(list);
         if(mockMode){
           const count=host.querySelector('.paper-progress > span:not([data-mock-clock])');
           if(count)count.textContent=HazzardMCQ.measure(list,stateFor).done+' answered';
@@ -1348,7 +1358,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       return HazzardPracticeDirectory.selected(candidates,{...draft,term:poolTerm},directoryMembers,null,undefined,weakPool);
     }
      async function showNavigator(list){
-       if(!list.length)return;
+       if(!list.length&&!showTodayReset())return;
       const directory=HazzardPracticeDirectory;
       const dialog=HazzardControls.sheet('Questions','question-navigator');
       host.append(dialog);
@@ -1384,6 +1394,11 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
            })}).then(()=>{if(turn===serial)HazzardControls.reveal(dialog);});
        }
        if(!reviewBatch?.next)menu.before(HazzardMCQ.unansweredToggle(filters,showRows));
+       if(showTodayReset()&&!priorDay()){
+         const footer=document.createElement('div');
+         footer.className='today-reset';footer.innerHTML=todayResetButtons(false);
+         dialog.append(footer);
+       }
        showRows();
        dialog.onclose=()=>dialog.remove();
        HazzardControls.show(dialog);
@@ -1875,14 +1890,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         if(weakTopic){HazzardRouter.go(weakURL(target),action==='prev'?weakSwap():{});return;}
         position=target;render();host.scrollTop=0;host.querySelector('.mcq-stem')?.focus({preventScroll:true});return;
       }
-      if(action==='today-reset'||action==='today-reset-cancel'||action==='today-reset-confirm'){
-        todayResetConfirm=action==='today-reset';notice='';
-        if(action==='today-reset-confirm'){
-          try{resetToday();host.scrollTop=0;}
-          catch(error){notice=HazzardHealth.plain(error,HazzardHealth.trouble.setSave);}
-        }
+      if(action==='today-reset'||action==='today-reset-cancel'){
+        const footer=button.closest('.today-reset');
+        const confirm=action==='today-reset';
+        footer.innerHTML=todayResetButtons(confirm);
+        footer.querySelector(confirm?'[data-mcq="today-reset-confirm"]':'[data-mcq="today-reset"]').focus();
+        return;
+      }
+      if(action==='today-reset-confirm'){
+        button.closest('dialog')?.close();notice='';
+        try{resetToday();host.scrollTop=0;}
+        catch(error){notice=HazzardHealth.plain(error,HazzardHealth.trouble.setSave);}
         render();saveView();
-        host.querySelector(todayResetConfirm?'[data-mcq="today-reset-confirm"]':action==='today-reset-confirm'&&!notice?'.mcq-stem':'[data-mcq="today-reset"]')?.focus({preventScroll:true});
+        host.querySelector(notice?'[data-mcq="navigate"]':'.mcq-stem')?.focus({preventScroll:true});
         return;
       }
       if(action==='navigate'){showNavigator(visible());return;}
@@ -2151,9 +2171,8 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       if(emptySet&&controller.active&&loaded){sync();return;}
       if(!todayMode||!controller.active||!loaded||reviewBatch?.day===HazzardReview.day())return;
       if(priorDay()){
-        todayResetConfirm=false;
-        const old=host.querySelector('.review-session'),next=host.querySelector('.mcq-actions [data-mcq=next]');
-        if(old)old.outerHTML=header(visible());
+        const next=host.querySelector('.mcq-actions [data-mcq=next]');
+        refreshTodayHeader(visible());
         if(next)next.querySelector('span').textContent='Start today';
       }else if(!bonusMode)sync();
     });

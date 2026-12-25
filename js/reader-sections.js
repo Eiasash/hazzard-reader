@@ -1,7 +1,7 @@
 /* The outline follows the rendered edition, including the Study disclosures. */
 window.HazzardSections = (() => {
   const headings = 'h1,h2,h3,h4,h5,h6';
-  const cardTitles = '.law-cards > summary,.law-card > summary,#chapter-cram > summary,.chapter-exam-membership[data-exam-list-standalone] > summary';
+  const cardTitles = '.law-cards > summary,.law-card > summary,#chapter-cram > summary,details[data-reading-extra=hams] > summary,.chapter-exam-membership[data-exam-list-standalone] > summary';
   let targets, land, refreshHeading = () => {}, captureHeading = () => {}, gesturesInstalled = false, dragState = null;
 
   function setSheetExpanded(panel, expanded) {
@@ -181,6 +181,8 @@ window.HazzardSections = (() => {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',' + cardTitles)].filter(node => {
        if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
+      const owner=node.parentElement.closest('summary');
+      if(owner?.matches(cardTitles))return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#chapter-cram,.chapter-exam-membership[data-exam-list-standalone]');
     });
   }
@@ -260,6 +262,13 @@ window.HazzardSections = (() => {
     }
   }
 
+  function ownsSubsection(parent,child){
+    if(parent.scope===child.scope)return true;
+    // A heading in an independent section or disclosure has its own owner.
+    // Only that container's own title can group sections inside it.
+    return !!parent.scope&&parent.heading.parentElement===parent.scope&&
+      (parent.heading.matches('summary')||parent.scope.firstElementChild===parent.heading)&&parent.scope.contains(child.heading);
+  }
   function makeList(rows, copyLang) {
     const flat = document.createDocumentFragment();
     const items = [];
@@ -267,7 +276,7 @@ window.HazzardSections = (() => {
       const item = document.createElement('li');
       const button = document.createElement('button');
       const name = document.createElement('bdi');
-      name.textContent = row.heading.id==='hams-8e'?"Ham's":row.title;
+      name.textContent = row.title;
       const isHe = copyLang === 'he' || /^[^A-Za-z]*[\u05d0-\u05ea]/.test(row.title);
       button.type = 'button';
       button.dir = isHe ? 'rtl' : 'auto';
@@ -284,7 +293,7 @@ window.HazzardSections = (() => {
     for (let i = 0; i < items.length; i++) {
       const {row, item, button} = items[i];
       const kids = [];
-      if (row.level <= 2) while (i + 1 < items.length && items[i + 1].row.level > 2) kids.push(items[++i]);
+      while (i + 1 < items.length && items[i + 1].row.level > row.level && ownsSubsection(row,items[i+1].row)) kids.push(items[++i]);
       if (!kids.length) { flat.append(item); continue; }
       const key = groupKey(row), cram = key === 'cram';
       const head = document.createElement('div'), toggle = document.createElement('button'), nested = document.createElement('ul');
@@ -305,7 +314,7 @@ window.HazzardSections = (() => {
       // disclosure for the group, even in chapters with several levels.
       const parents = [{row, list: nested}];
       for (const kid of kids) {
-        while (parents.at(-1).row.level >= kid.row.level) parents.pop();
+        while (parents.length>1&&(parents.at(-1).row.level>=kid.row.level||!ownsSubsection(parents.at(-1).row,kid.row))) parents.pop();
         const parent = parents.at(-1);
         if (!parent.list) {
           parent.list = document.createElement('ul');
@@ -444,19 +453,23 @@ window.HazzardSections = (() => {
       const name = heading.cloneNode(true);
       name.querySelectorAll('[data-reader-metadata]').forEach(node => node.remove());
       const level = heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
-      return {heading, level, title: HazzardChapterContent.headingLabel(name.textContent.trim(),chapter)};
+      const title = heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
+      return {heading,level,title,scope:heading.closest('details,section')};
     });
     const list = pane.querySelector('.rows');
     loadGroupState(chapter, title);
     const picker = document.createElement('ul');
     picker.className = 'section-picker-list';
-    picker.append(makeList(rows,copy.lang));
+    const copyLang=/^laws?$/.test(chapter)?'he':copy.lang;
+    picker.append(makeList(rows,copyLang));
     picker.addEventListener('click', toggleGroup);
     list.before(picker);
 
     const reader = document.getElementById('reader');
     const edge=document.getElementById('edgeSectionsTemplate').content.firstElementChild.cloneNode(true);
-    document.getElementById('readerActions').prepend(edge);
+    const actions=document.getElementById('readerActions'),tabs=document.getElementById('appTabs');
+    edge.setAttribute('aria-expanded','false');
+    actions.prepend(edge);
     const disposers=[()=>edge.remove()];
     // A separate strip occupies its own space only after the main chapter header scrolls away.
 
@@ -555,11 +568,16 @@ window.HazzardSections = (() => {
       let wasContentsOpen = false;
       const syncOnSheetOpen = () => {
         const openNow = !!panelEl?.open && panelEl.dataset.currentPane === 'contents';
+        if(openNow!==wasContentsOpen){
+          (openNow?tabs:actions).prepend(edge);
+          edge.setAttribute('aria-expanded',String(openNow));
+          if(openNow)edge.hidden=false;
+        }
         if (openNow && !wasContentsOpen) {
           if(!captured){invalidate();update();}
           captured=false;
           applyGroups(picker);
-          HazzardControls.reveal(panelEl);
+          HazzardControls.reveal(panelEl,picker.querySelector('[aria-current=location]'));
         }
         wasContentsOpen = openNow;
       };
@@ -580,7 +598,7 @@ window.HazzardSections = (() => {
         label.id='readerSectionOutlineTitle';
         label.textContent='Sections';
         outline.setAttribute('aria-labelledby',label.id);
-        links.append(makeList(rows,copy.lang));
+        links.append(makeList(rows,copyLang));
         applyGroups(links);
         links.addEventListener('click',toggleGroup);
         const hide=document.createElement('button');hide.type='button';hide.textContent='Hide';hide.className='outline-hide';
@@ -604,7 +622,9 @@ window.HazzardSections = (() => {
       function layout() {
         const reading=!reader.hidden&&!scroll.inert&&!questions?.();
         const visible=reading&&desktop.matches&&!panelPreference('sectionsHidden');
-        edge.hidden=!reading||visible;
+        const sheet=document.getElementById('panel');
+        const showingSections=sheet.open&&sheet.dataset.currentPane==='contents';
+        edge.hidden=!showingSections&&(!reading||visible);
         if(visible&&!outline)mountOutline();
          if(outline){outline.hidden=!visible;outlineSlot.hidden=!visible;}
         document.body.classList.toggle('with-section-outline', visible);

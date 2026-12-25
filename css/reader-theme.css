@@ -42,6 +42,9 @@
   --fs:1;
   --type-small:13px; --type-label:13px;
   --type-body:var(--page-size); --type-control:var(--page-size);
+  --menu-row-line:calc(var(--page-size) * 1.35);
+  --menu-title-size:calc(var(--page-size) + 1px);
+  --menu-title-line:calc(var(--menu-title-size) * 1.4);
   --type-heading:var(--section-size); --type-subhead:var(--small-size);
   --type-title:var(--chapter-size); --chrome:var(--type-small); --chrome-strong:var(--type-body);
   --row-min:48px; --tap-min:44px; --prose-gap:14px;

@@ -20,7 +20,7 @@ body:not(.reader-section-mode) #appTabs .exam-return {display:none}
 body #bottomSlot #appTabs .exam-return button {
   min-inline-size:0;white-space:normal;text-wrap:balance;line-height:1.15;color:var(--accent);font-weight:600;
 }
-#edgeSections[hidden],body:not(.reader-section-mode) #edgeSections,body:has(dialog[open]) #edgeSections {display:none}
+#edgeSections[hidden],body:not(.reader-section-mode) #readerActions #edgeSections,body:has(dialog[open]) #readerActions #edgeSections {display:none}
 /* The button also reopens a hidden desktop outline. */
 body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
   display:flex;justify-content:space-between;align-items:center;flex:none;
@@ -110,8 +110,12 @@ body #panel [data-pane=whatsNew] {display:block;min-width:0;flex:1 1 auto}
 #tableViewer .table-toolbar>.table-bookmark,#tableViewer .table-toolbar:not(:has(>.table-bookmark))>.table-close {margin-inline-start:auto!important}
 #tableViewer .table-toolbar>.table-bookmark+.table-close {margin-inline-start:0!important}
 #tableViewer .table-scroll-cue {color:var(--muted);font:500 var(--type-label)/1.35 var(--ui)}
-body #tableViewer[data-layout=grid] table {min-inline-size:100%;max-inline-size:none}
-body #tableViewer[data-layout=grid] table :is(th,td) {min-inline-size:7rem}
+body #tableViewer[data-layout=grid] table {
+  inline-size:max-content;min-inline-size:100%;max-inline-size:none;table-layout:auto;
+  & :is(th,td) {min-inline-size:0;max-inline-size:24ch}
+  & .row-name {max-inline-size:13ch}
+  & .cell-value {max-inline-size:24ch}
+}
 body #tableViewer[data-layout=cards] .table-scroll {overflow-x:hidden}
 body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records,
 body :is(#tableViewer,#reader #copy.reading-copy details.fit-cards) table.phone-records :is(tbody,tfoot,tr,td,th) {

@@ -1,7 +1,7 @@
 /* Reading content shared by chapters, explanations, references and the syllabus. */
 :is(#copy,.mcq-explanation) :is([data-marked],.hl-range) {cursor:pointer}
 :root {
-  --reading-inset:5px;--note-bar:3px;
+  --reading-inset:5px;
   --citation-size:13px;
   --figure-citation-size:max(calc(var(--citation-size) + 1px),calc(var(--type-body) * .8));
 }
@@ -97,7 +97,6 @@ body :is(#reader #copy,#panel #cramBody,#tableViewer)
   padding-inline:4px;min-inline-size:44px!important;min-block-size:44px!important;
   font:500 var(--type-small)/1.4 var(--ui)!important;text-decoration:underline;text-underline-offset:.16em;
 }
-body :is(#reader #copy,#mcqViewport,#tableViewer) :is(h1,h2,h3,h4,h5,h6,th,td) .study-abbr {font:inherit!important}
 body #reader #copy [data-repeated-table-title]:not(:has([data-mark-key])) {display:none}
 
 /* The shared card edge and surface; each card's content sets its own spacing. */
@@ -158,6 +157,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 #copy.reading-copy li+li {margin-block-start:5px}
 #copy.reading-copy li::marker {color:var(--blue)}
+#copy.reading-copy .book-bullets > li > p:not([hidden]) {margin-block:0}
 #copy .book-lead {display:block;color:var(--title);font:700 var(--small-size)/var(--small-line) var(--reading);margin-block:0 var(--heading-gap)}
 .reading-paragraph-break {display:block;height:var(--prose-gap)}
 .reading-paragraph-break[data-reading-break=line] {height:0}
@@ -196,6 +196,7 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   font:0/0 var(--ui);overflow:visible;cursor:pointer;
 }
 #copy .print-note-inline {margin-inline-start:-4px}
+#copy .print-note-tail {white-space:nowrap}
 #copy .print-note::before {
   content:"";position:absolute;inset-inline-start:1.5px;inset-block-end:7px;
   inline-size:4px;block-size:4px;border-radius:50%;background:var(--blue);
@@ -359,8 +360,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
     margin-block-start:5px;color:var(--muted);font:400 var(--type-small)/19px var(--reading);
   }
 }
-:is(#copy,#tableViewer,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards,[data-key-number-grid]) tr > :first-child {inline-size:33.333%}
+:is(#copy,#cramBody) table.visual-grid[data-key-number-grid]:not(.visual-cards) tr > :first-child {inline-size:38%}
+:is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards,[data-key-number-grid]) tr > :first-child {inline-size:33.333%}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-value>.row-band {display:block}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) .reading-table-image-alias {display:inline-block;inline-size:0;overflow:hidden}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}
