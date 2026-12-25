@@ -8290,13 +8290,13 @@
     "43s": [
       {
         "title": "Fall risk evidence hierarchy",
-        "mnemonic": "Mind, Mood, and Meds earn three stars; Alcohol and Anti-inflammatories draw a dash.",
+        "mnemonic": "Mind, mood and meds have strong evidence; alcohol and anti-inflammatories have little or none.",
         "page": "634–636",
         "groups": [
           {
             "title": "",
             "items": [
-              "Three stars: prior falls, dementia, depression, psychoactive or four or more drugs, poor gait, contrast sensitivity, and peripheral sensation; one star: orthostatic hypotension and vestibular disorders; a dash: alcohol and nonsteroidal anti-inflammatory drugs."
+              "Strong evidence (three stars): earlier falls, dementia, depression, psychoactive drugs, four or more drugs, poor gait, and reduced contrast sensitivity or peripheral sensation. Weak evidence (one star): orthostatic hypotension and vestibular disorders. Little or none (a dash): alcohol and nonsteroidal anti-inflammatory drugs."
             ]
           }
         ],
@@ -8343,7 +8343,7 @@
           {
             "title": "",
             "items": [
-              "Fallers walk slower with shorter, wider, more variable steps and longer double support; community fallers have weak knee extension, care-home fallers weak ankle dorsiflexion as well; numb feet force a wide base and constant watching of the feet."
+              "With age people walk more slowly, with shorter, wider and more variable steps and more time on both feet. This way of walking predicts falls. Community fallers have weak knee extension; care-home fallers have weak ankle dorsiflexion as well. Numb feet force a wide base and constant watching of the feet."
             ]
           }
         ],
@@ -8364,7 +8364,7 @@
       },
       {
         "title": "Timed Up and Go",
-        "mnemonic": "Timed Up and Go: Rise, Three, Turn, Return, Rest — no set cut-point.",
+        "mnemonic": "Timed Up and Go: rise, walk three meters, turn, return, sit. No set cut-point.",
         "page": "637",
         "groups": [
           {
@@ -8386,7 +8386,7 @@
       },
       {
         "title": "Fall screening by setting",
-        "mnemonic": "Community Screens with Ask, Step, Sit; Hospitals and Care Homes Assume Risk.",
+        "mnemonic": "In the community, ask, step and sit. In hospitals and care homes, assume the risk.",
         "page": "637",
         "groups": [
           {
@@ -8413,7 +8413,7 @@
       },
       {
         "title": "Exercise and vision prevention",
-        "mnemonic": "Balance, the first eye, and far lenses outdoors: yes; home exercise straight after discharge and new glasses for everyone: no.",
+        "mnemonic": "Yes to balance training, the first cataract and distance glasses outdoors. No to home exercise right after discharge. No to new glasses for everyone.",
         "page": "638–639",
         "groups": [
           {
@@ -8445,7 +8445,7 @@
       },
       {
         "title": "Multifactorial fall interventions",
-        "mnemonic": "Pills-Off and Talk Alone Fail; Home Safety, Podiatry, Care-Home Vitamin D, and Pacing Win.",
+        "mnemonic": "Stopping pills alone fails. Talk therapy alone fails. Home safety, podiatry, pacing, and vitamin D in care homes win.",
         "page": "639–641",
         "groups": [
           {
@@ -8879,7 +8879,7 @@
     "46s": [
       {
         "title": "Pressure injury staging",
-        "mnemonic": "1 Nonblanchable red (intact), 2 Dermis or serum blister, 3 Fat, 4 Fascia/muscle/bone — Slough hides Unstageable, Maroon or blood blister = DTPI.",
+        "mnemonic": "Stage 1 is red, 2 is raw, 3 shows fat, 4 shows bone. Slough hides the stage. Maroon means deep.",
         "page": "685–689, 695",
         "groups": [
           {
@@ -8887,7 +8887,7 @@
             "items": [
               "Stage 1 is intact skin with nonblanchable erythema (resolves 1–3 weeks); Stage 2 is partial-thickness loss with exposed dermis or a serum-filled blister (heals 2–4 weeks).",
               "Stage 3 is full-thickness loss with visible fat (no fascia, muscle, tendon, or bone); Stage 4 exposes or makes palpable fascia, muscle, tendon, ligament, cartilage, or bone (a nonhealing Stage 4 means osteomyelitis until proved otherwise).",
-              "Unstageable is full-thickness obscured by slough or eschar (debriding reveals Stage 3 or 4; leave dry stable heel or ischemic eschar intact); deep tissue pressure injury (DTPI) is deep red, maroon, or purple skin or a blood-filled blister after intense pressure. Never reverse-stage, and never stage mucous membranes."
+              "An unstageable injury is full-thickness loss hidden by slough or eschar; under it lies stage 3 or 4. Leave dry, stable eschar on a heel or an ischemic limb alone. Deep tissue pressure injury (DTPI) is deep red, maroon or purple skin, or a blood-filled blister, after intense pressure. Never reverse-stage, and never stage mucous membranes."
             ]
           }
         ],
@@ -8901,15 +8901,15 @@
       },
       {
         "title": "Prevention and offloading",
-        "mnemonic": "Thirty to lie, Ninety to sit — Float the heel, Feed the mouth, Skip the rub and tube.",
+        "mnemonic": "Thirty to lie. Ninety to sit. Float the heel, feed the mouth, skip the rub and the tube.",
         "page": "682–685, 690, 692",
         "groups": [
           {
             "title": "",
             "items": [
               "Risk scales: Braden scores six domains; Norton scores five (physical condition, mental condition, activity, mobility, incontinence) and uses no laboratory value. Never massage reddened skin.",
-              "Float heels clear (protectors cut friction only, and established heel wounds need a heel off-loading device rather than pillows), and use active alternating-air beds for higher-risk patients when frequent turning is impossible.",
-              "For healing, feed by mouth with combined high-protein arginine, zinc, and antioxidant formulas; tube feeding has not consistently healed pressure injuries and adds aspiration, diarrhea, and death, and isolated vitamins or minerals help only in deficiency."
+              "Float the heels clear of the bed, because heel protectors only cut friction. An established heel wound needs a heel off-loading device, not pillows. Use an active alternating-air mattress for higher-risk patients who cannot be turned often.",
+              "For healing, feed by mouth, with a high-protein supplement that contains arginine, zinc and antioxidants. Tube feeding has not consistently healed pressure injuries. It adds aspiration, tube problems and death. It also causes diarrhea. Isolated vitamins or minerals help only in a deficiency."
             ]
           }
         ],
@@ -8965,15 +8965,15 @@
       },
       {
         "title": "Five debridement methods",
-        "mnemonic": "Sharp Machines Auto-Enlist Biology — Check blood flow first, spare dry heel eschar.",
+        "mnemonic": "Check the blood flow first, and spare the dry heel eschar.",
         "page": "688, 695–697",
         "groups": [
           {
             "title": "",
             "items": [
-              "Confirm arterial perfusion before debriding any leg wound and leave dry stable eschar intact on an ischemic limb or heel. Surgical or sharp debridement is fastest for extensive necrosis, undetermined undermining, advancing cellulitis, infected bone, or sepsis (caution with anticoagulants); debridement should precede negative pressure wound therapy.",
-              "Mechanical wet-to-dry gauze nonselectively strips viable tissue (not guideline-recommended), iodine and silver inhibit enzymatic collagenase (check the package insert), and autolytic debridement is slowest and contraindicated in untreated infection, extensive necrosis, undermining, compromised immunity, or severe malnutrition.",
-              "Bio-surgical disinfected maggots at 5 to 8 per square centimeter achieved 80% complete debridement versus 48% with standard therapy in comparative controlled studies."
+              "The five methods are surgical or sharp, mechanical, autolytic, enzymatic and bio-surgical. Check the arterial supply before debriding any leg wound. Surgical debridement is the fastest. Use it for extensive necrosis, undermining of unknown extent, spreading cellulitis, infected bone or sepsis. Anticoagulants are a relative contraindication. Debride before starting negative-pressure wound therapy.",
+              "Avoid wet-to-dry gauze, which hurts and strips viable tissue. Iodine inhibits collagenase and silver does not combine well with it, so check the package insert. Autolytic debridement is the slowest. It is contraindicated in untreated infection, extensive necrosis, undermining, compromised immunity and severe malnutrition.",
+              "Disinfected maggots are applied at 5 to 8 per square centimeter. In controlled studies they fully cleared 80% of the wounds, against 48% with standard debridement."
             ]
           }
         ],
@@ -9009,15 +9009,15 @@
       },
       {
         "title": "Dressings and wound infection",
-        "mnemonic": "Gel cools the dry, Alginate drinks the flood, Metronidazole mutes the odor.",
+        "mnemonic": "Gel cools the dry, alginate drinks the flood, metronidazole mutes the odor.",
         "page": "692–698",
         "groups": [
           {
             "title": "",
             "items": [
               "Match the dressing to the exudate: films fit minimal exudate, cooling hydrogels fit dry or low-exudate wounds, hydrocolloids fit low-to-moderate, and alginates (never on low exudate), hydrofibers, or foams absorb moderate-to-heavy drainage.",
-              "Clean healthy wounds with normal saline (never hydrogen peroxide), diagnose infection by tissue biopsy or Levine quantitative swab (never surface swabs), confirm Stage 4 osteomyelitis (palpable bone) using magnetic resonance imaging and bone biopsy, and treat a febrile septic patient with broad empirical cover of gram-positive cocci, gram-negative rods, and anaerobes, not a swab-guided or single-organism drug.",
-              "For severe wound pain, give systemic opioids or nonsteroidal anti-inflammatory drugs before and after procedures (30 to 40 minutes before palliative turns), and apply topical metronidazole for odor when debridement is unfeasible."
+              "Clean a healthy wound with normal saline, never with hydrogen peroxide. Diagnose infection by tissue biopsy or a quantitative Levine swab, never by a surface swab. Bone that can be felt points to osteomyelitis. Confirm it with magnetic resonance imaging and a bone biopsy. A septic patient needs broad cover of gram-positive cocci, gram-negative rods and anaerobes, not a single drug chosen from a swab.",
+              "For severe wound pain, give opioids or nonsteroidal anti-inflammatory drugs before and after the procedure. In palliative care, give pain medication 30 to 40 minutes before turning. Put metronidazole into the wound for odor when it cannot be debrided."
             ]
           }
         ],
@@ -9087,15 +9087,15 @@
         "revisionGroup": "Cleansing and dressings"
       },
       {
-        "title": "Israeli Complex Nursing criteria",
-        "mnemonic": "Complex needs Chronic frailty plus 1 of 7 — Stable tubes stay Regular, Rehab and Ventilators stay Out.",
+        "title": "Israeli complex nursing criteria",
+        "mnemonic": "Complex nursing is permanent dependence plus a heavy medical load. Stable tubes stay regular. Rehabilitation and ventilators stay out.",
         "groups": [
           {
             "title": "",
             "items": [
               "Screen hospital pressure-injury risk within 12 hours of admission, inspect at-risk geriatric hospital skin daily (document weekly), and report any injury above Stage 2 to the District Health Bureau.",
-              "Complex nursing requires permanent nursing-dependent or cognitively frail status plus high skilled-care burden and at least 1 of 7 triggers: Stage 3 to 4 injury, medical instability, prolonged intravenous therapy, permanent dialysis, actively treated cancer, or transfusions over once monthly.",
-              "The seventh trigger is complex respiratory care (tracheostomy, bilevel positive airway pressure, inhalations or suction over once daily, or oxygen checks every shift). Stable gastrostomy or urinary tubes stay regular nursing, while rehabilitation potential, weaning, and prolonged ventilation are excluded."
+              "Complex nursing is for a patient who is permanently nursing-dependent or cognitively frail and also needs heavy, skilled care. An unstable medical state or a stage 3 or 4 pressure injury qualifies. So do prolonged intravenous treatment, complex respiratory care, permanent dialysis, actively treated cancer, and transfusions more than once a month.",
+              "Complex respiratory care means a tracheostomy, bilevel positive airway pressure, inhalations or suction more than once a day, or oxygen checks every shift. A stable gastrostomy or urinary catheter stays regular nursing. Patients with rehabilitation potential are not admitted. Neither are those on prolonged ventilation or being weaned from it."
             ]
           }
         ],
@@ -9111,7 +9111,7 @@
     "47s": [
       {
         "title": "Micturition and DIAPERS",
-        "mnemonic": "Sympathetic Stores, Parasympathetic Pours — and acute leaks mean DIAPERS.",
+        "mnemonic": "Sympathetic stores, parasympathetic pours; new leaks mean DIAPERS.",
         "groups": [
           {
             "title": "",
@@ -9181,7 +9181,7 @@
       },
       {
         "title": "Drugs worsening continence",
-        "mnemonic": "Cholinergics Squeeze, Anticholinergics Seize; Alpha Blockers Relax, Loop Diuretics Flood.",
+        "mnemonic": "Cholinergics squeeze the bladder, anticholinergics stop it, alpha blockers open the outlet, and loop diuretics flood it.",
         "groups": [
           {
             "title": "",
@@ -9226,7 +9226,7 @@
       },
       {
         "title": "Persistent incontinence types",
-        "mnemonic": "Stress leaks WITH the cough, bladder contractions can cause leakage AFTER it, overflow drips when FULL, functional barriers block the WAY, mixed combines types.",
+        "mnemonic": "Stress leaks with the cough, urgency just after it. Overflow drips from a full bladder.",
         "groups": [
           {
             "title": "",
@@ -9250,7 +9250,7 @@
       },
       {
         "title": "Behavioral therapy for persistent urinary incontinence (UI)",
-        "mnemonic": "Patients Restore, Caregivers Keep Dry — Kegels Reclaim, Prompting Prevents.",
+        "mnemonic": "Exercises by the patient restore control; toileting by the caregiver keeps the patient dry.",
         "groups": [
           {
             "title": "",
@@ -9300,7 +9300,7 @@
       },
       {
         "title": "UI drugs and procedures",
-        "mnemonic": "Mirabegron Mounts Pressure, Trospium Takes an Empty Tummy, Finasteride Fights Type Two.",
+        "mnemonic": "Mirabegron raises blood pressure. Trospium wants an empty stomach. Finasteride blocks type II.",
         "groups": [
           {
             "title": "",
@@ -10903,7 +10903,7 @@
     "55s": [
       {
         "title": "Rehab readiness and settings",
-        "mnemonic": "Hold for Storms, Adapt for Cognition — Stroke Favors Inpatient, Hip Fits Any Pace.",
+        "mnemonic": "Acute illness delays rehab. Poor cognition only narrows the goals.",
         "page": "820–823",
         "groups": [
           {
@@ -10938,7 +10938,7 @@
       },
       {
         "title": "Barthel and FIM scales",
-        "mnemonic": "Barthel = Can-Do Ability; Functional Independence = Care Burden.",
+        "mnemonic": "Barthel is what the patient can do; the FIM is how much help is needed.",
         "groups": [
           {
             "title": "",
@@ -10978,7 +10978,7 @@
           {
             "title": "",
             "items": [
-              "Handle at wrist level with the arm extended; advance the cane with the bad leg; a same-side cane braces the leg and spoils the gait.",
+              "Set the handle at wrist level with the arm extended. Advance the cane together with the bad leg. A cane on the same side acts as a brace and spoils the gait.",
               "Match the aid: quad cane for hemiparesis, pick-up walker for non-weight-bearing, two-wheeled walker for deconditioning or Parkinson disease, rollator (seat and brakes) for cardiopulmonary breathlessness — after a rollator fall, first watch the patient brake and lock it.",
               "Exam link (2024): good prosthesis candidates are usually independent in transfers and dressing and first complete preprosthetic training."
             ]
@@ -11031,7 +11031,7 @@
       },
       {
         "title": "Exercise and organ-system thresholds",
-        "mnemonic": "Load Muscle, Cool Pools, Steady Hearts — Walk to Pain.",
+        "mnemonic": "In multiple sclerosis, a cool pool. In claudication, walk to the pain.",
         "page": "824, 826, 829–831",
         "groups": [
           {
@@ -11057,7 +11057,7 @@
       },
       {
         "title": "Stroke recovery and spasticity",
-        "mnemonic": "Three days for balance, three months to peak, stage three peak synergy — spare helpful spasticity.",
+        "mnemonic": "Sitting within 72 hours predicts walking. Repair peaks at one to three months.",
         "page": "831",
         "groups": [
           {
@@ -11086,14 +11086,14 @@
       },
       {
         "title": "Stroke territories and syndromes",
-        "mnemonic": "Anterior Takes the Leg, Middle Takes Face-Arm, Brainstem Crosses Nerve and Limb.",
+        "mnemonic": "Anterior takes the leg. Middle takes the face and arm. Brainstem crosses nerve and limb.",
         "groups": [
           {
             "title": "",
             "items": [
               "Posterior cerebral artery: field cut; dominant side alexia without agraphia; thalamic stroke gives burning pain.",
               "Crossed signs mean brainstem: same-side cranial nerve, opposite-side limbs, cognition usually spared.",
-              "Neglect is mostly right-hemisphere (42% vs 8%); anosognosia (up to 36%) hides fall risk; apraxia is failed learned movement despite intact strength and comprehension."
+              "Neglect follows 42% of right-hemisphere strokes and 8% of left-hemisphere ones. Anosognosia, seen in up to 36%, hides the risk of falls. Apraxia is a failed learned movement although strength and comprehension are intact."
             ]
           }
         ],
@@ -11139,7 +11139,7 @@
       },
       {
         "title": "Bedside aphasia classification",
-        "mnemonic": "Broca = Broken speech, Wernicke = Word salad, Conduction = Can't Copy, Transcortical = Transfer (repetition) intact.",
+        "mnemonic": "Broca is broken speech. Wernicke is word salad. Conduction can't copy. Transcortical can.",
         "groups": [
           {
             "title": "",
@@ -11154,7 +11154,7 @@
       },
       {
         "title": "Posterolateral hip precautions",
-        "mnemonic": "Hip says don't fold, cross, or roll; Knee says push range to the goal.",
+        "mnemonic": "Hip: don't fold, cross or roll. Knee: push the range.",
         "page": "832",
         "groups": [
           {
@@ -11182,13 +11182,13 @@
       },
       {
         "title": "Israeli MoH rehab criteria",
-        "mnemonic": "Health Fund Covers It: Tubes, Sores, Non-Weight-Bearing Never Bar — Acute Illness Waits.",
+        "mnemonic": "The health fund is responsible. Tubes, sores and no weight bearing are no bar. Acute illness waits.",
         "groups": [
           {
             "title": "",
             "items": [
-              "Exam links: the health fund is responsible and a geriatrics or rehabilitation specialist sets the goals; non-blocking pressure ulcers, nasogastric or gastrostomy feeding tubes, and temporary non-weight-bearing do not delay rehabilitation, but acute infection, delirium, an acute cardiac event or deep vein thrombosis defers referral until reassessed.",
-              "Trap: inpatient care also fits a new post-illness decline or a home-support gap, such as an upper-limb fracture that stops walker use; a non-weight-bearing patient goes to inpatient rehabilitation unless the patient or proxy chooses community care."
+              "Exam links: the health fund is responsible. A specialist in geriatrics or rehabilitation sets the goals. A pressure ulcer that does not prevent therapy is no reason to wait. Neither is tube feeding (nasogastric or gastrostomy). Neither is a temporary ban on weight bearing. Acute infection, delirium, an acute cardiac event and deep vein thrombosis do delay the referral, until the patient is reassessed.",
+              "Trap: inpatient care also fits a new decline after an illness. It also fits a home without enough support, for example when an upper-limb fracture stops the use of a walker. A patient who may not bear weight goes to inpatient rehabilitation unless the patient or proxy chooses community care."
             ]
           }
         ],
@@ -11766,7 +11766,7 @@
     "58s": [
       {
         "title": "Delirium pathophysiology",
-        "mnemonic": "High dopamine, low acetylcholine, slow alpha waves: two-way link with dementia.",
+        "mnemonic": "High dopamine, low acetylcholine, slow brain waves.",
         "page": "879–881, 884",
         "groups": [
           {
@@ -11811,7 +11811,7 @@
       },
       {
         "title": "Precipitants and culprit drugs",
-        "mnemonic": "Mad as a hatter: anticholinergic drugs lead delirium risk, alongside five hospital insults.",
+        "mnemonic": "Mad as a hatter: suspect an anticholinergic drug first.",
         "page": "881–883",
         "groups": [
           {
@@ -11872,7 +11872,7 @@
       },
       {
         "title": "Delirium motor subtypes",
-        "mnemonic": "Hypoactive = Quiet, more Common, Poorer prognosis (no antipsychotics); Hyperactive = Agitated, Spotted; Mixed = Swings between both.",
+        "mnemonic": "The quiet kind is commoner, gets missed and does worse. The agitated kind gets noticed. The mixed kind swings between both.",
         "page": "883, 887",
         "groups": [
           {
@@ -11888,7 +11888,7 @@
       },
       {
         "title": "CAM criteria",
-        "mnemonic": "Two musts, then one more: Acute-fluctuating and Inattentive, plus Disorganized or Altered alertness.",
+        "mnemonic": "Two musts and one more: acute and fluctuating, inattentive, plus disorganized thinking or altered alertness.",
         "page": "880, 883–885",
         "groups": [
           {
@@ -11943,8 +11943,8 @@
         "revisionGroup": "Recognition and screening"
       },
       {
-        "title": "Delirium vs psychosis",
-        "mnemonic": "Clouded alertness and visual hallucinations mark delirium over psychosis; scans rarely help.",
+        "title": "Delirium or psychosis",
+        "mnemonic": "Clouded and seeing things is delirium. Clear-headed and hearing voices is psychosis.",
         "page": "884–886",
         "groups": [
           {
@@ -11990,7 +11990,7 @@
       },
       {
         "title": "Nonpharmacologic prevention",
-        "mnemonic": "PREVENT delirium: Protocol-sleep, Replenish, Ears, Vision, Exercise, Name, Trim-drugs.",
+        "mnemonic": "PREVENT: Protocol for sleep, Replenish fluids, Ears, Vision, Exercise, Name the place, Trim the drugs.",
         "page": "886–889",
         "groups": [
           {
@@ -12084,7 +12084,7 @@
     "59s": [
       {
         "title": "Familial AD genes",
-        "mnemonic": "Presenilin 1 rules on 14, Amyloid protein pairs with Down's 21, Presenilin 2 trails on 1.",
+        "mnemonic": "Presenilin 1 rules from 14, amyloid precursor protein goes with Down syndrome on 21, presenilin 2 trails on 1.",
         "groups": [
           {
             "title": "",
@@ -12112,7 +12112,7 @@
       },
       {
         "title": "APOE4 and AD neuropathology",
-        "mnemonic": "Apolipoprotein E4 raises Risk, never Rules fate; Autopsy scores A-B-C — Amyloid, Braak, neuritic plaques.",
+        "mnemonic": "E4 raises the risk but does not seal the fate. At autopsy, score A, B, C: amyloid, Braak tangles, CERAD plaques.",
         "groups": [
           {
             "title": "",
@@ -12200,7 +12200,7 @@
       },
       {
         "title": "Dementia diagnosis and workup",
-        "mnemonic": "Function draws the Dementia line: wait out Delirium, screen reversible DEMENTIA.",
+        "mnemonic": "Function draws the line. Wait out the delirium, then look for the reversible.",
         "groups": [
           {
             "title": "",
@@ -12255,7 +12255,7 @@
       },
       {
         "title": "Dementia subtypes and biomarkers",
-        "mnemonic": "Vascular steps, Lewy fluctuates, Frontotemporal loses manners or words—Amyloid drops while Tau climbs.",
+        "mnemonic": "Vascular steps down, Lewy fluctuates, frontotemporal loses manners or words.",
         "groups": [
           {
             "title": "",
@@ -12315,7 +12315,7 @@
       },
       {
         "title": "AD drugs and antibodies",
-        "mnemonic": "Food calms cholinesterase guts, slow pulse pulls the plug; antibodies slow slightly yet swell.",
+        "mnemonic": "Give it with food, and stop it for a slow pulse. Antibodies slow the decline a little. They can swell the brain.",
         "groups": [
           {
             "title": "",
@@ -12455,7 +12455,7 @@
       },
       {
         "title": "FAST ladder (Reisberg)",
-        "mnemonic": "Dress, Bathe, Toilet, Urine, Stool; then Words, One word, Walk, Sit, Smile, Head: childhood undone in reverse.",
+        "mnemonic": "Dress, bathe, toilet, urine, stool; then words, one word, walk, sit, smile, head: childhood undone in reverse.",
         "groups": [
           {
             "title": "",
@@ -12731,7 +12731,7 @@
     "61s": [
       {
         "title": "Parkinson pathophysiology",
-        "mnemonic": "TRAP the motor signs, then Flex and Freeze — Manganese miners court it, smokers and coffee drinkers dodge it.",
+        "mnemonic": "TRAP the motor signs, then flex and freeze. Manganese courts it; smokers and coffee drinkers dodge it.",
         "page": "935–939",
         "groups": [
           {
@@ -12760,7 +12760,7 @@
       },
       {
         "title": "Braak Parkinson stages (1–6)",
-        "mnemonic": "Nose and gut first, Nigra next, Neocortex last: 1–2 smell, constipation, dream enactment; 3–4 motor PD; 5–6 dementia and psychosis.",
+        "mnemonic": "Nose and gut first, nigra next, neocortex last.",
         "page": "938–939",
         "groups": [
           {
@@ -12784,7 +12784,7 @@
       },
       {
         "title": "MDS Parkinson criteria",
-        "mnemonic": "Connect the DOTS: Dyskinesia from levodopa, Olfactory or cardiac denervation loss, Tremor at rest, Striking levodopa response.",
+        "mnemonic": "Connect the DOTS: Dyskinesia from levodopa, Olfactory loss or cardiac denervation, Tremor at rest, Striking levodopa response.",
         "page": "939–941",
         "groups": [
           {
@@ -12828,7 +12828,7 @@
       },
       {
         "title": "Atypical parkinsonism red flags",
-        "mnemonic": "Hummingbird falls looking down, Hot Cross Bun drops on standing, Alien limb jerks, Lewy sees visions early.",
+        "mnemonic": "The hummingbird falls and cannot look down, the hot cross bun drops on standing, the alien limb jerks, and Lewy sees visions early.",
         "page": "936, 939–943",
         "groups": [
           {
@@ -12862,7 +12862,7 @@
       },
       {
         "title": "Levodopa and motor fluctuations",
-        "mnemonic": "Elders get Levodopa — Off gets closer bites, Peak dance gets smaller bites, only Tremor breaks the surgery rule.",
+        "mnemonic": "Over 70, start with levodopa. Wearing off needs shorter gaps. Peak-dose dancing needs smaller doses.",
         "page": "943–947, 949",
         "groups": [
           {
@@ -12926,7 +12926,7 @@
       },
       {
         "title": "Nonmotor PD management",
-        "mnemonic": "Visions: taper slowly, quiet with quetiapine before clozapine — Depression: don't drop dopamine.",
+        "mnemonic": "For visions, taper slowly and try quetiapine before clozapine. For depression, don't drop the dopamine.",
         "page": "942, 945–948",
         "groups": [
           {
@@ -12975,7 +12975,7 @@
       },
       {
         "title": "Parkinson gait rehabilitation",
-        "mnemonic": "Eyes glue to feet in neuropathy — Sight stretches Stride, Sound sets Step, speak LOUD, move BIG.",
+        "mnemonic": "Eyes on the feet means neuropathy. Sight stretches the stride, sound sets the step. Speak LOUD, move BIG.",
         "page": "948–950",
         "groups": [
           {
@@ -15932,14 +15932,14 @@
     "76s": [
       {
         "title": "Aging cardiovascular physiology",
-        "mnemonic": "Fine at Rest, Fragile on Stress — Beta-desensitized, Stiff-arteried, Kick-reliant, Energy-capped.",
+        "mnemonic": "Fine at rest, fragile under stress.",
         "page": "1165–1170",
         "groups": [
           {
             "title": "",
             "items": [
-              "Fine at rest: healthy aging keeps resting ejection fraction and cardiac output; reserve fails under exercise, hypertension or ischemia.",
-              "Beta-desensitized (high catecholamines, not fewer receptors), stiff-arteried, kick-reliant and energy-capped hearts are volume-sensitive: atrial fibrillation, a salty meal or intravenous fluids can tip them into failure."
+              "Healthy aging leaves the resting ejection fraction and cardiac output as they were. The reserve fails under exercise, hypertension or ischemia.",
+              "The old heart answers less to beta stimulation: high catecholamines desensitize its receptors, which are not fewer. Its arteries are stiffer. It needs the atrial kick to fill. So it is volume-sensitive: a salty meal or intravenous fluids can tip it into failure. Atrial fibrillation can do the same."
             ]
           }
         ],
@@ -15949,14 +15949,14 @@
       },
       {
         "title": "HF etiologies and triggers",
-        "mnemonic": "Pressure and Plaque Build It, Skipped Pills Break It, and Hot-Blooded High Output Burns It.",
+        "mnemonic": "Pressure and plaque build it. Skipped pills break it.",
         "page": "1170–1173",
         "groups": [
           {
             "title": "",
             "items": [
-              "Pressure and plaque build it: hypertension and coronary disease. Skipped pills break it: nonadherence is the commonest trigger.",
-              "Hot-blooded high output burns it: HOT-AS (Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt).",
+              "Hypertension and coronary disease cause most heart failure. Nonadherence is the commonest trigger.",
+              "High-output failure is HOT-AS: Hyperthyroidism, morbid Obesity, Thiamine deficiency, chronic Anemia, arteriovenous Shunt.",
               "Carpal tunnel syndrome (often bilateral) flags transthyretin amyloid; nonsteroidal anti-inflammatory drugs retain sodium and blunt ACE inhibitors, which proton-pump inhibitors do not prevent.",
               "Trap: thiamine (vitamin B1) deficiency causes high-output failure; cachexia is a late result of long-standing, severe failure."
             ]
@@ -15999,14 +15999,14 @@
       },
       {
         "title": "HF presentation and peptides",
-        "mnemonic": "S3 Sags and Shifts, S4 Strikes Stiff — Peptides 100 Below, 500 Above.",
+        "mnemonic": "S3 goes with the weak heart, S4 with the stiff one. BNP under 100 speaks against heart failure, above 500 for it.",
         "page": "1173–1176",
         "groups": [
           {
             "title": "",
             "items": [
-              "S3 sags and shifts: S3 with a displaced impulse favors reduced ejection fraction (HFrEF); S4 strikes stiff: S4, preserved impulse and hypertension favor preserved ejection fraction (HFpEF). Only imaging separates them.",
-              "Peptides 100 below, 500 above: BNP rises with age (especially in women), kidney disease and anemia, and falls with obesity."
+              "S3 with a displaced impulse favors a reduced ejection fraction (HFrEF). S4 with a preserved impulse and hypertension favors a preserved one (HFpEF). Only imaging separates them.",
+              "BNP rises with age (especially in women), kidney disease and anemia, and falls with obesity."
             ]
           }
         ],
@@ -16032,14 +16032,14 @@
       },
       {
         "title": "Nonpharmacologic HF care",
-        "mnemonic": "Feed the Frail, Flu-Shot the Lungs, Walk Slow, Team Up — Gentle Salt, Not Starvation.",
+        "mnemonic": "Feed the frail. Vaccinate. Keep them walking. Do not starve them of salt.",
         "page": "1176–1179",
         "groups": [
           {
             "title": "",
             "items": [
-              "Feed the frail: individualized nutrition after discharge (PICNIC) cut 1-year death or HF admission from 61% to 27%. Gentle salt, not starvation: sodium below 1.5 g/day did not cut events (SODIUM-HF).",
-              "Flu-shot the lungs: influenza vaccination is associated with lower HF mortality. Walk slow, team up: graded walking and one coordinating provider."
+              "Individualized nutrition after discharge (PICNIC) cut death or HF admission at 1 year from 61% to 27%. A low-sodium diet did not cut events (SODIUM-HF).",
+              "Influenza vaccination is associated with lower HF mortality. Let walking increase gradually over several weeks. A single provider should coordinate all of the care."
             ]
           }
         ],
@@ -16060,14 +16060,14 @@
       },
       {
         "title": "HFrEF foundational therapy",
-        "mnemonic": "Four Pillars: Proven Beta Slows, 36-Hour Washout, Pulse-Sparing Aldosterone, Magnesium-Sparing Sugar-Flush.",
+        "mnemonic": "Four pillars: beta blocker, sacubitril/valsartan, aldosterone blocker, SGLT2 inhibitor.",
         "page": "1179–1181",
         "groups": [
           {
             "title": "",
             "items": [
-              "Proven beta slows: carvedilol, metoprolol succinate or bisoprolol, not atenolol. 36-hour washout: from ACE inhibitor to sacubitril/valsartan, which raises creatinine and potassium less than enalapril.",
-              "Pulse-sparing aldosterone: mineralocorticoid receptor antagonists do not slow heart rate. Magnesium-sparing sugar-flush: SGLT2 (sodium-glucose cotransporter-2) inhibitors cause genital and urinary infections, not hypomagnesemia."
+              "The proven beta blockers are carvedilol, metoprolol succinate and bisoprolol, not atenolol. From an ACE inhibitor to sacubitril/valsartan, wait at least 36 hours. Sacubitril/valsartan raises creatinine and potassium less often than enalapril.",
+              "SGLT-2 inhibitors, the fourth pillar, cause genital and urinary infections. Low magnesium comes from the diuretics, not from them."
             ]
           }
         ],
@@ -16108,14 +16108,14 @@
       },
       {
         "title": "HFrEF adjunct drug therapy",
-        "mnemonic": "Drain Without Saving, Digoxin Bites Even Normal, Hydralazine Substitutes, Iron Goes Intravenous.",
+        "mnemonic": "Loop diuretics relieve but do not save. Digoxin can poison at a normal level. Iron goes into the vein.",
         "page": "1181–1184",
         "groups": [
           {
             "title": "",
             "items": [
-              "Drain without saving: loop diuretics relieve congestion, not mortality. Digoxin bites even normal: toxicity occurs at therapeutic levels.",
-              "Hydralazine substitutes: hydralazine plus nitrates when ACE inhibitors or angiotensin receptor blockers are not tolerated. Iron goes intravenous: for symptomatic iron deficiency (transferrin saturation below 20%); oral iron does not work."
+              "Loop diuretics relieve edema and dyspnea, but no data show that they lower mortality. Digoxin can be toxic even at a therapeutic level.",
+              "Hydralazine with nitrates replaces an ACE inhibitor or angiotensin receptor blocker that is not tolerated. Iron is given intravenously for symptomatic iron deficiency, a transferrin saturation below 20%. Oral iron does not work."
             ]
           }
         ],
@@ -16141,13 +16141,13 @@
       },
       {
         "title": "HFrEF device therapy",
-        "mnemonic": "Defibrillator Saves Only from Sudden Death; Resynchronization Restores Both Comfort and Survival.",
+        "mnemonic": "A defibrillator only prevents sudden death. Resynchronization also gives comfort and survival.",
         "page": "1184",
         "groups": [
           {
             "title": "",
             "items": [
-              "Defibrillator saves only from sudden death: an implantable cardioverter-defibrillator gives no quality-of-life gain and doubles major complications at 80 or older. Resynchronization (CRT) improves symptoms, quality of life and survival, even in octogenarians.",
+              "An implantable cardioverter-defibrillator brings no gain in quality of life. At 80 or older it has twice the major complications. Resynchronization (CRT) improves symptoms, quality of life and survival, even in octogenarians.",
               "MitraClip helps only moderate-to-severe or severe secondary mitral regurgitation persisting despite maximal therapy, not mild regurgitation."
             ]
           }
@@ -16164,15 +16164,15 @@
       },
       {
         "title": "HFpEF and cardiac amyloidosis",
-        "mnemonic": "Preserved Means Picky: Gentle Diuresis, Tight Pressure, Sugar-plus-Aldosterone Blockers — Catch Amyloid Early.",
+        "mnemonic": "With a preserved ejection fraction, drain gently. Give an SGLT2 inhibitor. Look for amyloid early.",
         "page": "1184–1189",
         "groups": [
           {
             "title": "",
             "items": [
-              "Preserved means picky: diurese gently; tight pressure (below 130/90 mm Hg may be reasonable, personalized for falls); digoxin only for atrial fibrillation rate control.",
-              "Sugar-plus-aldosterone blockers: in Hazzard only SGLT2 inhibitors clearly helped; current guidelines give them and mineralocorticoid receptor antagonists Class I.",
-              "Catch amyloid early: class III patients had more cardiovascular admissions on tafamidis."
+              "Diurese gently, because these hearts are volume-sensitive. A blood pressure below 130/90 mm Hg may be reasonable. Adapt it to the risk of falls. Digoxin is only for controlling the rate in atrial fibrillation.",
+              "In Hazzard only SGLT2 inhibitors clearly helped. Current guidelines recommend a mineralocorticoid receptor antagonist as well.",
+              "Find amyloid early: on tafamidis, patients already in class III had more cardiovascular admissions than on placebo."
             ]
           }
         ],
@@ -16198,15 +16198,15 @@
       },
       {
         "title": "Right HF and prognosis",
-        "mnemonic": "Under Half Survive Five Years; Pressure Control Prevents Half; Destination Pump Restores Life.",
+        "mnemonic": "Fewer than half live five years. Pressure control prevents half.",
         "page": "1189–1191",
         "groups": [
           {
             "title": "",
             "items": [
-              "Under half survive five years; female sex is favorable.",
-              "Pressure control prevents half: treating hypertension cuts incident HF by 50% or more (HYVET 64% at 80 or older).",
-              "Destination pump restores life: a left ventricular assist device improves quality of life and survival into the 70s and early 80s; intravenous inotropes only palliate. Isolated right HF: treat the cause, diurese cautiously."
+              "Women do better than men.",
+              "Treating hypertension cuts new heart failure by 50% or more. In HYVET, at 80 or older, it was 64%.",
+              "A left ventricular assist device improves quality of life and survival, even in the 70s and early 80s. Intravenous inotropes only palliate. In isolated right HF, treat the cause first and diurese cautiously."
             ]
           }
         ],
@@ -16232,14 +16232,14 @@
       },
       {
         "title": "Israeli cardiac rehab criteria",
-        "mnemonic": "Stable Heart, Open Basket: Class II–III or Weak Pump Trains On-Site or Two-Week Remote.",
+        "mnemonic": "Stable heart failure earns cardiac rehab.",
         "page": null,
         "groups": [
           {
             "title": "",
             "items": [
-              "Stable heart, open basket: the health basket (Ministry of Health Circular 54/2006) covers cardiac rehabilitation for stable HF in New York Heart Association class II–III or ejection fraction below 35%.",
-              "Two-week remote: remote rehabilitation gives online feedback every 2 weeks; duration and copayment depend on the health fund."
+              "The health basket covers cardiac rehabilitation for HF in New York Heart Association class II–III, or with an ejection fraction below 35%.",
+              "Remote rehabilitation gives online feedback every other week. Duration and copayment depend on the health fund."
             ]
           }
         ],

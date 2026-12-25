@@ -6,9 +6,9 @@ Falls signal interacting deficits across mobility, sensation, cognition, medicin
 
 ## Epidemiology and injury burden
 
-A fall means landing inadvertently on the ground, floor, or another lower level. Prospective community studies report falls in **32% to 40%** of adults aged 65 and older. This baseline rate carries no stated time frame. Rates reach 40% to 50% beyond age 75 and 30% to 56% in residential aged care facilities (RACFs); hospital incidence ranges from 2% (general) to 27% (acute geriatric wards).
+A fall means landing inadvertently on the ground, floor, or another lower level. Prospective community studies report falls in **32% to 40%** of adults aged 65 and older. The book does not say over what period. Rates reach 40% to 50% beyond age 75 and 30% to 56% in residential aged care facilities (RACFs); hospital incidence ranges from 2% (general) to 27% (acute geriatric wards).
 
-Falls are the leading cause of injury-related hospitalization in older adults. Roughly **10% to 15%** of falls cause major injuries. Falls also drive 14% of emergency admissions in adults aged 65 and older. Even uninjured fallers can develop fear of falling, driving activity avoidance, frailty, and institutional placement.
+Falls are the leading cause of injury-related hospitalization in older adults. Roughly **10% to 15%** of falls cause major injuries. Falls also drive 14% of emergency admissions in adults aged 65 and older. A fall without injury can still leave a strong fear of falling; people then avoid daily activities and become less mobile and frail. Falls are also a key predisposing factor for institutional care.
 
 **Fall rates and injury burden in older adults**
 
@@ -23,7 +23,7 @@ Falls are the leading cause of injury-related hospitalization in older adults. R
 
 ## Risk factors for falls
 
-Aging, chronic disease, and drugs disrupt sensorimotor and balance pathways keeping older adults upright. Prospective cohort studies grade each risk factor by consistency across high-quality evidence.
+Age-related changes, disease and side effects of drugs impair the sensorimotor and balance systems that keep older adults upright. The table grades each risk factor by the strength of the evidence from prospective cohort studies.
 
 ![Figure 43-1: Risk factors for falls in older people (p. 634)](hazzard8e_ch43_figure43-1.webp)
 
@@ -57,7 +57,7 @@ Aging, chronic disease, and drugs disrupt sensorimotor and balance pathways keep
 
 In community cohorts, **advanced age** and female sex predict falls. In hospitals and care homes, fall rates are equal or higher in men. Older women fall more in the community, a difference attributed to more women living alone and being underweight. They also use more psychotropic drugs, have lower muscle strength, and face higher fracture risk from osteoporosis.
 
-Physical activity improves strength and independence. Active seniors still face situational hazards, and frail beginners may overestimate early balance. Surprisingly, **alcohol consumption** shows little cohort evidence for falls, possibly because of underreporting and selection bias. Long-term heavy intake still causes osteoporosis, cerebellar atrophy, and neuropathy, and traumatic brain injury is twice as prevalent in emergency presentations when alcohol preceded the fall.
+Physical activity improves strength and independence. More active people also meet more situations in which they can fall. Frail people who take up exercise are likely to overestimate their balance at first. Surprisingly, **alcohol consumption** shows little cohort evidence for falls, possibly because of underreporting and selection bias. Long-term heavy intake still causes osteoporosis, cerebellar atrophy, and neuropathy, and traumatic brain injury is twice as prevalent in emergency presentations when alcohol preceded the fall.
 
 Incontinence and cognitive loss matter most in care homes. Orthostatic hypotension shows weak cohort evidence yet may matter in clinical groups such as Parkinson disease. Major neurological and mood conditions increasing fall risk include:
 - Stroke, Parkinson disease, **dementia**, and depression
@@ -74,7 +74,7 @@ Ask what the patient actually took and when any dose changed. **Psychoactive med
 
 Taking four or more medicines carries strong cohort evidence for falls. Nonsteroidal anti-inflammatory drugs (NSAIDs) show no consistent fall risk.
 
-Evaluate antihypertensives by drug class and timing rather than as one group. Angiotensin-system blockers show possible protective effects. However, starting or changing any antihypertensive significantly raises fall risk for **24 hours**. If a patient is stable on aspirin, valsartan, and mirabegron, blame accompanying escitalopram instead.
+Evaluate antihypertensives by drug class and timing rather than as one group. Angiotensin-system blockers show possible protective effects. However, starting or changing any antihypertensive significantly raises fall risk for **24 hours**. In a patient who is stable on aspirin, valsartan and mirabegron and also takes escitalopram, suspect the escitalopram.
 
 After nocturnal bathroom falls, evaluate nocturia and orthostatic symptoms alongside high-risk drugs. Review sedatives, pulse-slowing antiarrhythmics, and diuretics. Anticoagulants such as **apixaban** do not cause falls; they worsen bleeding after trauma. Also avoid anticholinergic drugs in older adults with prior falls or fractures.
 
@@ -82,7 +82,7 @@ After nocturnal bathroom falls, evaluate nocturia and orthostatic symptoms along
 
 Dynamic balance tasks predict falls better than quiet standing. Reaching, reacting to perturbations, stepping, rising, and turning expose instability. High-risk older adults also struggle to adapt quickly to trips and stabilize head motion.
 
-Fall-prone gait shows distinct timing and spacing abnormalities. Walkers spend **more time in double support** alongside these features:
+With age the walk itself changes, and these changes predict falls. People spend **more time in double support** (both feet on the ground), and they also have:
 - Slower walking speed and shorter steps
 - Higher step-time variability
 - Wider step width
@@ -93,7 +93,7 @@ Community fallers show weakness centered on the **knee extensors**. RACF residen
 
 ### Neurological gait patterns and cognition
 
-**Reduced peripheral sensation** from diabetes or vitamin B12 deficiency causes large-fiber neuropathy. Loss of foot position sense forces a wide-based gait and continuous foot-watching. Patients lose balance immediately when asked to look away or walk in the dark. Recognize this sensory-ataxic pattern right away in fallers with diabetic neuropathy.
+Large-fiber neuropathy from diabetes or vitamin B12 deficiency causes **reduced peripheral sensation**. Loss of foot position sense forces a wide-based gait and continuous foot-watching. Patients lose balance immediately when asked to look away or walk in the dark. Recognize this sensory-ataxic pattern right away in fallers with diabetic neuropathy.
 
 Contrast sensory ataxia with three central neurological gait syndromes. **Parkinson disease**, stroke, and cervical cord myelopathy each produce a distinct gait. By contrast, single cervical root compression spares gait and affects an arm.
 
@@ -106,7 +106,7 @@ Contrast sensory ataxia with three central neurological gait syndromes. **Parkin
 | Unilateral motor cortical stroke | Asymmetric circumduction | Spastic equinovarus ankle |
 | Cervical cord myelopathy | Stiff-legged scissoring | Single cervical root compression spares gait |
 
-Walking is not fully automated in older age, linking **executive and attention deficits** to falls. Functional near-infrared spectroscopy (fNIRS) shows greater prefrontal recruitment with stagnant or worse gait under complex tasks. Fear of falling and depression restrict daily activities. High anxiety also triggers maladaptive postural stiffening under threat.
+Walking is not fully automatic in older age: keeping balance takes extra thought. That is why people with poor **executive function and attention** fall more. On functional near-infrared spectroscopy (fNIRS), the prefrontal cortex works harder as the task gets more complex, while walking stays the same or gets worse. Fear of falling and depression restrict daily activities. People with strong fear or anxiety also stiffen too much when they feel threatened, for example at a height.
 
 ### Environmental factors
 
@@ -123,7 +123,7 @@ Ask community-dwelling adults about falls in the **past 12 months**. Also check 
 
 > Current practice (not the book): Exam: full assessment for those whose past-year falls, balance and mobility show risk. Now: full assessment after 2 or more falls, an injury, frailty, an hour on the floor or fainting; one mild fall with poor balance needs exercise. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
-Guidelines recommend the **Timed Up and Go (TUG)** test. Time rising, walking 3 m, turning, returning, and sitting while noting gait quality. Mobility screens differ from disability scales (Barthel index, Functional Independence Measure) and frailty scores (Fried phenotype); still, a 25-study systematic review found limited community predictive value and no recommended TUG cut-point.
+Guidelines recommend the **Timed Up and Go (TUG)** test. Time the patient rising, walking 3 m, turning, returning and sitting down. Also note how well they walk. In a systematic review of 25 studies its power to predict falls in the community was limited, and no cut-point could be recommended. Mobility screens are not disability scales (Barthel index, Functional Independence Measure) or frailty scores (Fried phenotype).
 
 > Current practice (not the book): Exam: no cut-point for the Timed Up and Go. Now: gait speed below 0.8 m/s marks a raised fall risk. The alternative is a Timed Up and Go of more than 15 seconds. <span class="study-source-link">— World Falls Guidelines, 2022</span>
 
@@ -168,10 +168,10 @@ Six-month fall risk climbs from 0% with zero factors to 100% with six or more. F
 **Fall-risk screening and assessment by setting**
 
 ```flow
-Hospital inpatient age 65+, age 50–64 at risk, or care-home resident (p. 637)?
-yes: Assume high risk and perform automatic inpatient multifactorial or regular care-home assessment (such as CaHFRiS) (p. 637)
-no: Ask community adult about falls in past 12 months and test balance/mobility with Alternate Step >10 s, Sit-to-Stand >12 s, or SPPB (TUG has limited prediction and no cut-point) -> if ≥1 prior-year fall plus poor balance or gait, perform comprehensive multifactorial assessment (p. 637)
-Build individualized fall-prevention plan addressing vision, strength, coordination, balance, gait, medications, and environment (p. 637)
+Hospital inpatient aged 65 or over, or 50 to 64 with a risk factor, or care-home resident?
+yes: Assume the risk is high. Assess every such inpatient fully, and care-home residents regularly, for example with CaHFRiS
+no: Ask about falls in the past 12 months. Test balance and mobility with the Alternate Step Test, the Sit to Stand Test or the SPPB. -> After a fall in the past year with poor balance or gait, do a full multifactorial assessment
+Then build a personal prevention plan that covers vision, strength, coordination, balance, gait, medications and the environment
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=43#p637">Hazzard p. 637–638</a> (<a href="?chapter=43#book-table-43-2">Table 43-2</a>), <a href="?chapter=9#p147">Ch. 9 p. 147</a>, <a href="?chapter=45#p673">Ch. 45 p. 673</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a> (<a href="?chapter=55#book-table-55-1">Table 55-1</a>); Tiedemann et al. Age Ageing 2008.</p>
@@ -183,21 +183,21 @@ Build individualized fall-prevention plan addressing vision, strength, coordinat
 
 Exercise is the cornerstone of community fall prevention, reducing falls by **23%** overall. Programs work best when they strongly challenge balance and provide three or more hours per week of training; plan three or more sessions a week, made harder step by step, for at least 12 weeks<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Benefits hold in adults aged 75 and older, whether delivered in groups or at home.
 
-Effective models include tailored home balance programs, daily-routine lifestyle training, combined home-group classes, and tai chi. Training focused on **rapid stepping** cuts falls even further. Cognitive-motor exergames (balance boards, stepping mats, virtual reality) improve risk factors while fall trials continue. Choose exercises targeting turning, weight shifting, and sit-to-stand transfers.
+Effective models include tailored home balance programs, daily-routine lifestyle training, combined home-group classes, and tai chi. Training focused on **rapid stepping** cuts falls even further. Exercise games on balance boards, stepping mats or virtual reality improve physical and cognitive risk factors for falls. Whether they also prevent falls is still being studied. Choose exercises targeting turning, weight shifting, and sit-to-stand transfers.
 
 ![Figure 43-2: Step mat training using a choice stepping reaction time task (p. 639)](hazzard8e_ch43_figure43-2.webp)
 
 Match exercise supervision to frailty and setting. Single-intervention exercise helps patients with Parkinson disease or cognitive impairment, but not long-term stroke survivors.
 
-One post-discharge home-based program actually **increased falls by 43%**. Frail patients may need multifactorial or educational support alongside exercise after discharge. Subacute hospitals and progressive long-term care programs can cut falls, whereas acute-hospital exercise alone remains unproven.
+One post-discharge home-based program actually **increased falls by 43%**. Frail patients may need multifactorial or educational support alongside exercise after discharge. In subacute hospitals, balance and mobility programs can prevent falls; in acute hospitals the effect of exercise alone is not known. In long-term care, progressive resistance and balance training can also lower falls.
 
 ### Visual interventions
 
-Correcting contrast and depth perception prevents falls when the intervention matches the mechanism. **Expedited first-eye cataract surgery** lowers fall rates by 34%. Second-eye surgery shows a similar nonsignificant trend. Keep postoperative spectacle power updates of the operated eye cautious (a change of less than 0.75 diopter in either direction) to avoid sudden depth distortion.
+Poor contrast sensitivity and depth perception make people misjudge obstacles. **Expedited first-eye cataract surgery** lowers fall rates by 34%. Second-eye surgery shows a similar nonsignificant trend. Keep postoperative spectacle power updates of the operated eye cautious (a change of less than 0.75 diopter in either direction) to avoid sudden depth distortion.
 
 ![Figure 43-3: Floor-level edge contrast sensitivity test using 24 reducing-contrast plates (p. 640)](hazzard8e_ch43_figure43-3.webp)
 
-Routine vision updates and new glasses alone give inconsistent or even harmful results. In one trial, vision assessment with treatment as needed raised falls by about 50%. Multifocal lenses blur floor-level contrast edges through the lower reading segment, causing stair or curb trips.
+Routine vision updates and new glasses alone give inconsistent or even harmful results. In one trial, vision assessment with treatment as needed raised falls by about 50%. Multifocal lenses blur hazards at ground level, seen through the lower, reading part, so people trip on stairs or curbs.
 
 Switching active outdoor wearers to **single-lens distance glasses** with hazard counseling cuts falls by 40%. However, in that trial wearers with little outdoor activity had more outdoor falls after switching (Haran, BMJ 2010).
 
@@ -207,17 +207,17 @@ For older adults with **severe uncorrectable visual impairment**, vision correct
 
 ### Medication management and vitamin D
 
-Structured medication review, for example with the STOPPFall list of drugs that raise fall risk, uncovers reversible fall risks<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. However, withdrawing centrally acting drugs alone did **not** cut falls over 6 to 12 months. Preventing initiation therefore matters most. Avoid starting benzodiazepines, z-drugs, or other psychotropics for insomnia unless dependence exists; favor nonpharmacological sleep therapy.
+Structured medication review, for example with the STOPPFall list of drugs that raise fall risk, uncovers reversible fall risks<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. However, withdrawing centrally acting drugs alone did **not** cut falls over 6 to 12 months. So it matters most not to start them. Avoid starting benzodiazepines, z-drugs, or other psychotropics for insomnia unless dependence exists; favor nonpharmacological sleep therapy.
 
 Vitamin D supplementation does **not** improve function or prevent falls in community-dwelling older adults. This holds true even when patients are vitamin D deficient. However, vitamin D may reduce falls in residential care residents, who commonly have deficiency. Still give it to anyone at risk of deficiency, but for bone and muscle health, not to prevent falls<span class="study-source-link"> (World Falls Guidelines, 2022; NICE NG249, 2025)</span>.
 
 ### Home safety, footwear, psychological, and cardiovascular interventions
 
-Intensive **occupational therapy (OT) home safety** can reduce falls by 21% overall. In high-risk adults such as night-time rug trippers, reductions reach 39%. Therapists observe home mobility, remove loose rugs and low furniture with the patient, and provide follow-up. Safe behavioral habits also cut outdoor falls and fall injuries. Offer the program to people at higher risk of falling; it did not lower falls in people not selected for risk<span class="study-source-link"> (Cochrane review, 2023)</span>.
+Intensive **occupational therapy (OT) home safety** can reduce falls by 21% overall. In high-risk groups, such as people who trip on a rug at night, the reduction reaches 39%. Therapists observe home mobility, remove loose rugs and low furniture with the patient, and provide follow-up. Safe behavioral habits also cut outdoor falls and fall injuries. Offer the program to people at higher risk of falling; it did not lower falls in people not selected for risk<span class="study-source-link"> (Cochrane review, 2023)</span>.
 
 Multifaceted podiatry combines orthoses, safe shoes, foot exercises, and routine foot care. This program can reduce community falls by **23%**, though care-home benefits faded by 6 months. Most stand-alone cognitive-behavioral therapy (CBT) programs for fear of falling have not prevented falls; CBT treats anxiety, depression, and insomnia well but is untested for fall prevention in those conditions. Adding CBT principles to exercise or multifactorial programs may offer extra benefit.
 
-Patients with recurrent unexplained falls and intact gait need cardiovascular specialist assessment. **Pacemaker implantation** cuts drop attacks, syncope, and falls in symptomatic cardioinhibitory carotid sinus hypersensitivity. However, asymptomatic carotid sinus massage positivity does not warrant pacing.
+Patients with recurrent unexplained falls and intact gait need cardiovascular specialist assessment. **Pacemaker implantation** cuts drop attacks, syncope, and falls in symptomatic cardioinhibitory carotid sinus hypersensitivity. A positive carotid sinus massage without symptoms does not call for a pacemaker.
 
 ### Multifactorial programs, implementation, and geriatric rehabilitation
 
@@ -230,8 +230,8 @@ Tailored **multifactorial interventions** combining medication review, exercise,
 
 | Intervention | Best-supported target group | Proven effect on falls | Key caveat or limitation |
 | --- | --- | --- | --- |
-| Challenging balance exercise | Community, subacute hospital, Parkinson, cognitive decline | 23% fewer community falls (52% rapid stepping) | Failed in long-term stroke, one post-discharge home trial +43% |
-| Expedited cataract surgery | Patients with first-eye cataract | 34% fewer falls after first eye | Second eye 32% (nonsignificant); keep operated-eye lens change <0.75 diopter in either direction |
+| Challenging balance exercise | Community, subacute hospital, Parkinson disease, cognitive decline | 23% fewer falls in the community. Rapid stepping: 52% fewer. | It failed in long-term stroke. One home program after discharge raised falls by 43%. |
+| Expedited cataract surgery | Patients with first-eye cataract | 34% fewer falls after the first eye. | The second eye gave 32% fewer, which was not significant. Change the lens power of the operated eye by less than 0.75 diopter in either direction. |
 | Single-lens distance glasses | Active outdoor multifocal wearers | 40% fewer falls in active subgroup | General vision updates showed no benefit or ~50% more falls |
 | Occupational therapy (OT) home safety | Community older adults, especially high-risk or severe visual loss | Can reduce falls 21% overall (39% high-risk, 41% severe visual loss) | Requires hazard follow-up and safe mobility behavior change |
 | Multifaceted podiatry | Community older adults | Can reduce falls 23% alone (27% multifactorial) | Care-home pilot benefit faded by 6 months |
@@ -246,9 +246,9 @@ Direct multifactorial delivery appears to outperform referral to routine service
 **Targeted fall-prevention intervention pathway**
 
 ```flow
-Frail post-discharge, subacute hospital, or care-home setting (rather than community-dwelling adult) (pp. 638–639)?
-yes: Avoid unsupervised post-discharge home exercise (+43% falls); deliver supervised exercise or multifaceted institutional fall care instead (p. 639)
-no: Community-dwelling adult: start high-challenge balance exercise ≥3 h/wk or rapid stepping, address vision (1st-eye cataract surgery, outdoor single-lens glasses, severe low-vision safety), add high-risk OT home safety and multifaceted podiatry, deliver multifactorial care directly, and evaluate unexplained recurrent falls with intact gait/balance for cardioinhibitory carotid sinus pacing (pp. 638–641)
+Frail after discharge, in a subacute hospital or in a care home, rather than living in the community?
+yes: Avoid a home exercise program after discharge; one raised falls by 43%. Give supervised exercise or multifactorial care in the institution instead
+no: In the community, start exercise that strongly challenges balance, three or more hours a week, or rapid stepping. Offer surgery for the first cataract, single-lens distance glasses to active outdoor wearers of multifocals, and podiatry. Add home safety by an occupational therapist for people at high risk or with severe visual loss. Give multifactorial care directly, not by referral. -> When falls keep recurring without a cause and gait and balance are intact, look for cardioinhibitory carotid sinus hypersensitivity, which pacing helps
 ```
 
 ```chart
@@ -279,28 +279,28 @@ Table 43-3 (p. 638): what the four exercise programs that prevent falls consist 
 
 | Measure | Value | Page / Asked |
 | --- | --- | --- |
-| Timed Up and Go (TUG) | Rise, walk 3 m (usual aid), turn, return, sit (time and gait quality). Limited community prediction, no cut-point (25 studies). Geriatric assessment uses >12 s (>15 s high specificity)<span class="study-source-link"> [Ch. 8]</span>. Osteoporosis screen uses >14 s<span class="study-source-link"> [Ch. 51]</span> | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2026, 2023</span> |
-| Expedited cataract surgery | First eye: 34% fewer falls; second eye: 32% (nonsignificant); keep operated-eye lens change <0.75 diopter in either direction | [p. 639](?chapter=43#p639) · 2025, 2021 |
-| Single-lens glasses & vision updates | Single-lens distance glasses + counseling (regular outdoor multifocal users): 40% fewer falls in subgroup regularly active outdoors; general vision updates: nonsignificant or ~50% rise in one trial | [p. 639](?chapter=43#p639) · 2025 |
-| Psychoactive medications | Benzodiazepines, antidepressants, antipsychotics: 2–3× falls, 2× hip fracture | [p. 634](?chapter=43#p634) · 2025, 2024, 2020 |
-| Occupational therapy (OT) home safety | Intensive OT home visits: 21% fewer falls overall, 39% fewer in high-risk groups | [p. 640](?chapter=43#p640) · 2024, 2022 |
-| Alternate Step Test | 18-cm step. 8 rapid alternating steps >10 s impaired. At ≥10 s, sensitivity 0.69 and specificity 0.56 for multiple fallers (Tiedemann). | [<a href="?chapter=43#p637">p. 637</a>] · 2024 |
-| Multiple medications (≥4 drugs) | Strong cohort evidence (★★★) for falls | [p. 635](?chapter=43#p635) · 2024 |
-| Community exercise | 23% fewer falls across 64 randomized controlled trials (RCTs); greater effect with high balance challenge and ≥3 hours/week (works at ≥75 years) | [p. 638](?chapter=43#p638) · 2023 |
-| Community fall incidence | 32%–40% at age ≥65 years (no stated time frame); 40%–50% beyond age 75 | [p. 633](?chapter=43#p633) |
-| Care-home & hospital incidence | Residential aged care facilities (RACFs): 30%–56%; hospitals: 2% (general) to 27% (acute geriatric wards) | [p. 633](?chapter=43#p633) |
-| Fall injuries & admissions | 10%–15% major injury, 37%–56% minor injury; 14% of emergency admissions and 4% of all admissions (age ≥65 years) | [p. 633](?chapter=43#p633) |
-| Alcohol & traumatic brain injury | 2× traumatic brain injury prevalence in emergency department (ED) falls with prior alcohol use (despite little cohort fall evidence) | [p. 634](?chapter=43#p634) |
-| Antihypertensive dose-change window | Fall risk rises significantly within 24 hours of start or dose change (some angiotensin-system blockers may protect) | [p. 636](?chapter=43#p636) |
-| Extrinsic & away-from-home risk | Extrinsic factors: estimated 35%–45% of injurious falls; ~25%–50% of falls occur away from home | [p. 636](?chapter=43#p636) |
-| Stair falls | 2× increase in injury risk | [p. 637](?chapter=43#p637) |
-| Community annual screen | Ask all older adults about falls in past 12 months plus balance and mobility status | [p. 637](?chapter=43#p637) |
-| Sit to Stand Test | 5 rapid chair rises. >12 s impaired. At ≥12 s, sensitivity 0.66 and specificity 0.55 for multiple fallers (Tiedemann). | [<a href="?chapter=43#p637">p. 637</a>] |
-| Short Physical Performance Battery (SPPB) | Standing balance, chair rise, gait: 0–4 points each (total 12; omitted from validation study) | [p. 637](?chapter=43#p637) |
-| Hospital inpatient assessment | National Institute for Health and Care Excellence (NICE) assesses all inpatients ≥65 years, or 50–64 with risk factors (e.g. recent stroke) | [p. 637](?chapter=43#p637) |
-| Care Home Falls Risk Screen (CaHFRiS) | Mini-Mental State Examination (MMSE) <17 plus impulsivity, poor balance, walking frame, prior-year fall, or antidepressant/hypnotic/anxiolytic: 6-month risk 0% (0 items) to 100% (≥6 items) | [p. 637](?chapter=43#p637) |
-| Rapid stepping training | 52% fewer falls (meta-analysis of 7 RCTs) | [p. 638](?chapter=43#p638) |
-| Subacute & post-discharge exercise | Subacute hospital balance/mobility programs can prevent falls (3 RCTs); a post-discharge home-based program increased falls by 43% in one trial; single exercise did not reduce falls in long-term stroke | [p. 639](?chapter=43#p639) |
+| Timed Up and Go (TUG) | The patient rises, walks 3 m with the usual aid, turns, returns and sits down. Note the time and how well they walk. In 25 studies it predicted falls in the community only to a limited extent, and no cut-point could be recommended. In a geriatric assessment, more than 12 seconds calls for further evaluation<span class="study-source-link"> [Ch. 8]</span>. Against a geriatrician's evaluation, a cut-point above 15 seconds was 94% specific. In the osteoporosis chapter, not finishing within 14 seconds marks a potential faller<span class="study-source-link"> [Ch. 51]</span>. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2026, 2023</span> |
+| Expedited cataract surgery | Surgery on the first eye cut falls by 34%. On the second eye the reduction was similar (32%) but not significant. Change the lens power of the operated eye by less than 0.75 diopter in either direction. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> · <span class="exam-chip">2025, 2021</span> |
+| Glasses | Single-lens distance glasses with counseling cut falls by 40% in people who were regularly active outdoors. In one trial, vision assessment with treatment as needed raised falls by about 50%. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> · <span class="exam-chip">2025</span> |
+| Psychoactive medications | Benzodiazepines, antidepressants and antipsychotics are the main ones. They raise the risk of falls two- to threefold and double the risk of hip fracture. | <span class="study-source-link"><a href="?chapter=43#p634">p. 634</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
+| Occupational therapy (OT) home safety | Intensive home visits by an occupational therapist can cut falls by 21% overall and by 39% in high-risk groups. | <span class="study-source-link"><a href="?chapter=43#p640">p. 640</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Alternate Step Test | The patient puts the feet alternately on an 18-cm step, as fast as possible. More than 10 seconds for eight steps is impaired. With a cut-off of 10 seconds, sensitivity for multiple falls was 0.69 and specificity 0.56<span class="study-source-link"> (Tiedemann, 2008)</span>. | <span class="study-source-link">[<a href="?chapter=43#p637">p. 637</a>]</span> · <span class="exam-chip">2024</span> |
+| Multiple medications | Taking four or more drugs is a risk factor for falls with strong evidence. | <span class="study-source-link"><a href="?chapter=43#p635">p. 635</a></span> · <span class="exam-chip">2024</span> |
+| Community exercise | In 64 randomized controlled trials (RCTs), exercise programs cut falls by 23%. The effect is greater when they strongly challenge balance and take three or more hours a week. They also work at age 75 and older. | <span class="study-source-link"><a href="?chapter=43#p638">p. 638</a></span> · <span class="exam-chip">2023</span> |
+| Falls in the community | Falls are reported in 32% to 40% of people aged 65 and older, and in 40% to 50% beyond age 75. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
+| Falls in care homes and hospitals | The rate is 30% to 56% in residential aged care facilities (RACFs). It is 2% in general hospitals and up to 27% on acute geriatric wards. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
+| Injuries and admissions | Of all falls, 10% to 15% cause major injuries and 37% to 56% minor ones. At age 65 and older, falls account for 14% of emergency admissions and 4% of all hospital admissions. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
+| Alcohol and traumatic brain injury | Among older people who come to the emergency department after a fall, traumatic brain injury is twice as common if they had been drinking. | <span class="study-source-link"><a href="?chapter=43#p634">p. 634</a></span> |
+| Change of an antihypertensive | The risk of falls rises within 24 hours of starting an antihypertensive or changing its dose. Some angiotensin-system blockers may protect. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a></span> |
+| Causes outside the patient | Extrinsic factors are involved in an estimated 35% to 45% of falls with injury. About one quarter to one half of falls happen away from home. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a></span> |
+| Stairs | A fall on stairs doubles the risk of injury. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Screening in the community | Ask every older adult about falls in the past 12 months, and check balance and mobility. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Sit to Stand Test | The patient rises from a chair five times, as fast as possible. More than 12 seconds is impaired. With a cut-off of 12 seconds, sensitivity for multiple falls was 0.66 and specificity 0.55<span class="study-source-link"> (Tiedemann, 2008)</span>. | <span class="study-source-link">[<a href="?chapter=43#p637">p. 637</a>]</span> |
+| Short Physical Performance Battery (SPPB) | It tests standing balance, rising from a chair and gait. Each part scores 0 to 4, for a total of 12. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Hospital inpatients | The National Institute for Health and Care Excellence (NICE) assumes a risk of falls in every inpatient aged 65 and older, and at 50 to 64 with a risk factor such as a recent stroke. They all get a full assessment. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Care Home Falls Risk Screen (CaHFRiS) | The six items are a Mini-Mental State Examination (MMSE) score below 17, impulsivity, poor standing balance, a walking frame, a fall in the past year, and an antidepressant, hypnotic or anxiolytic. The risk of a fall within 6 months runs from 0% with no item to 100% with six or more. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Rapid stepping training | It cut falls by 52% in a meta-analysis of seven RCTs. | <span class="study-source-link"><a href="?chapter=43#p638">p. 638</a></span> |
+| Exercise after hospital | In subacute hospitals, balance and mobility programs prevented falls in three RCTs. After discharge, one home exercise program raised falls by 43%. Exercise alone does not lower falls in long-term stroke survivors. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> |
 
 Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, from strong to little or none.
 
@@ -329,7 +329,7 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 
 ### Risk factors for falls
 
-- **Neuromuscular balance pathways:** Upright posture integrates three sensory inputs (proprioception via fast Ia/Ib dorsal-column fibers to the cerebellum, vestibular input via cranial nerve VIII, and vision), central processing (frontal cortex planning, basal ganglia initiation/suppression, cerebellar error correction, brainstem posture), and corticospinal/vestibulospinal motor output.
+- **How balance works:** Position sense travels by fast Ia and Ib fibers in the dorsal columns to the cerebellum. The vestibular system senses the position and acceleration of the head through cranial nerve VIII. Vision is the third sense that keeps us upright. In the brain, the frontal cortex plans, starts and carries out movement. The basal ganglia help to start and suppress it. The cerebellum corrects errors. The brainstem helps to hold posture. The corticospinal and vestibulospinal tracts carry the messages to the muscles.
 - **Additional drug and metabolic culprits:** Review **anticonvulsants**, **opioids**, **over-the-counter older antihistamines**, and orthostasis-provoking agents (**alpha-blockers**, **nitrates**, **diuretics**). In diabetic patients taking **metformin**, remember **vitamin B12 deficiency** as a reversible cause of peripheral neuropathy.
 - **Footwear hazards:** Open-heeled shoes (flip-flops, open-heeled slippers) demand more coordination and increase falls, and worn-down soles increase slipping; recommend well-fitting, supportive (laced or Velcroed) shoes with good traction.
 - **Acute rise in falls as an atypical illness clue:** A sudden increase in fall frequency can signal an unrelated acute condition (such as acute appendicitis or a subdural hematoma), often accompanied by delirium—warranting a broad, delirium-style workup.
@@ -430,9 +430,9 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Hospital and care-home evidence** | Multifactorial institutional programs (exercise, education, medication review, vitamin D, environment, aids, hip protectors) reduce falls in care homes and hospitals | Notes a Cochrane review found low-quality/inconclusive evidence for most single nursing-home and hospital interventions (bed alarms, medication review, physiotherapy); highlights targeted multifactorial care, vitamin D in deficient nursing-home residents, and **delirium-prevention programs** (including specialized inpatient geriatric units) for inpatient falls |
+| **Hospital and care-home evidence** | Programs that combine exercise, education, medication review, vitamin D, changes to the environment, walking aids and hip protectors reduce falls. | A Cochrane review found no evidence that almost any single intervention works in nursing homes or hospitals, including bed alarms, medication review and physiotherapy, mostly because the studies were of low quality. Vitamin D does appear to lower falls in nursing-home residents. A broad **program to prevent delirium** may also lower falls in hospital. |
 
-- **Orthostatic hypotension therapy and fall evidence:** Discontinue or switch offending drugs and use smaller, frequent meals for postprandial hypotension; compression stockings may modestly ease symptoms. Pressor options—**fludrocortisone** (risks hypokalemia, lower-extremity edema, worsened HF), **midodrine** (α1-agonist; risks urinary retention in men; reduces vasovagal syncope), and **droxidopa** (norepinephrine prodrug)—all share the adverse effect of **supine hypertension**. Although compression stockings and drugs improve symptoms and quality of life, **none has been proven to decrease falls**.
+- **Treating orthostatic hypotension:** Stop the drugs that cause it, or switch to another class. If it follows meals, give smaller meals more often. Compression stockings may ease symptoms a little. **Fludrocortisone** can cause hypokalemia, leg edema and possibly worse heart failure. **Midodrine**, an α1-agonist, can cause urinary retention in men. **Droxidopa** is a norepinephrine prodrug; like fludrocortisone and midodrine, it raises the blood pressure when the patient lies down. Midodrine lowers the number of vasovagal faints, but neither stockings nor drugs have been shown to **decrease falls**.
 - **Assistive devices and orthotics:** Inspect fit, wear, and hand placement (borrowed devices are often mis-sized); set cane and walker handles to the **height of the break of the wrist**. A **cane** adds proprioceptive ground feedback (helpful in neuropathy) and offloads a weak or painful limb. **Front-wheeled walkers** are most common in geriatrics; **four-wheeled walkers** suit easily fatigued patients needing a seat or oxygen transport, but roll easily and require brake mastery—making them less appropriate for very unstable patients or dementia. Use an **ankle-foot orthosis (AFO)** for foot drop (maintains dorsiflexion) and shoe inserts/orthotic shoes for plantar fasciitis or foot deformity.
 - **Osteoarthritis pain and deprescribing:** For OA-related gait impairment, use PT-directed or aquatic exercise, weight loss, **topical NSAIDs** (fewer systemic risks than oral NSAIDs), or short-term corticosteroid/hyaluronic acid injections; scheduled acetaminophen has questioned efficacy for knee/hip OA, and **opioids and tramadol** offer little to no benefit over nonopioid therapy or placebo for pain or function.
 - **Toileting, osteoporosis, and wearable alerts:** In facilities, prompt residents to the toilet every **2–3 hours** during the day and consider absorbent briefs to reduce anxious rushing. Use elevated fall risk as a trigger to screen and treat **osteoporosis**, and consider wearable **emergency response / accelerometer fall-detection systems** for patients living alone.
