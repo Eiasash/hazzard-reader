@@ -118,7 +118,7 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 
 Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
-> Current practice (not the book): Exam: drug options include short courses of clindamycin or metronidazole, and doxycycline 20 mg. Now: no routine systemic antibiotics or low-dose doxycycline with scaling and root planing; clindamycin carries a high *Clostridioides difficile* risk. <span class="study-source-link">— European Federation of Periodontology, 2020; ESC, 2023</span>
+> Current practice (not the book): Exam: drug options include short courses of clindamycin or metronidazole, and doxycycline 20 mg. Now: no routine systemic antibiotics or low-dose doxycycline with subgingival instrumentation (scaling and root planing); clindamycin carries a high *Clostridioides difficile* risk. <span class="study-source-link">— European Federation of Periodontology, 2020; ESC, 2023</span>
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a></p>
 
@@ -199,7 +199,7 @@ Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous o
 
 Denosumab and angiogenesis inhibitors can cause it too, so it is now called medication-related osteonecrosis of the jaw (MRONJ): exposed or probeable jawbone for more than 8 weeks, without jaw radiation or metastasis<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>.
 
-Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>. In osteoporosis, examine the teeth before treatment or soon after starting; a routine dental checkup should not delay it<span class="study-source-link"> (European Calcified Tissue Society, 2022; Hazzard, p. 777)</span>.
+Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>. In osteoporosis, examine the teeth before starting antiresorptive therapy or soon afterward; routine dental checkup should not delay it<span class="study-source-link"> (European Calcified Tissue Society, 2022; Hazzard, p. 777)</span>.
 
 ### Vesiculobullous and erosive oral disorders
 

@@ -877,7 +877,7 @@
         "Assess frailty preoperatively to counsel patients accurately on postprocedural prognosis and recovery.",
         "Use identified deficits to build personalized perioperative care plans (delirium prevention, nutrition, early mobilization).",
         "Frailty alone is not an automatic contraindication to performing a procedure.",
-        "In the Fried phenotype, meeting at least three of five criteria defines frailty, while two of five criteria define prefrailty. The five criteria are weakness, slowness, low activity, exhaustion, and unintentional weight loss. Low activity is below 383 kcal per week in men and below 270 kcal per week in women.",
+        "In the Fried phenotype, meeting at least three of five criteria defines frailty, while one or two of five criteria define prefrailty. The five criteria are weakness, slowness, low activity, exhaustion, and unintentional weight loss. Low activity is below 383 kcal per week in men and below 270 kcal per week in women.",
         "Transitions toward greater frailty occur more often than improvement, and returning from frail to nonfrail is very unlikely. Because older adults gradually progress through frailty states, early prevention is warranted.",
         "Under International Conference of Frailty and Sarcopenia Research (ICFSR) guidelines, first-line management includes a multicomponent physical activity program with resistance training. Protein or caloric supplementation is reserved for weight loss or undernutrition. Systematic vitamin D supplementation is not recommended for frailty."
       ],
@@ -3530,7 +3530,7 @@
       "chapter": "104",
       "chapterTitle": "Infection and Appropriate Antimicrobial Selection",
       "title": "Fever of unknown origin etiology in older versus younger adults",
-      "concept": "A cause of fever of unknown origin (FUO) is found in about 90% of cases. About one-third of FUO cases are treatable infections. In adults aged 60 and older, autoimmune disease is a more frequent cause than in young adults.",
+      "concept": "A cause of fever of unknown origin (FUO) is found in about 90% of cases. About one-third of FUO cases are treatable infections. In adults aged 60 and older, autoimmune disease is a more frequent cause than in young adults. Pooled data leave 13% undiagnosed.",
       "ruleType": "table",
       "ruleHeaders": [
         "Etiologic category in older FUO",

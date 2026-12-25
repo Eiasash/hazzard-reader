@@ -617,9 +617,9 @@ Adults ≥65 show <strong>55% fever, 25% leukocytosis</strong> (vs 80%, 60% youn
 
 </details>
 
-<details class="study-self-check" data-check-key="104s:recall-8"><summary>What defines a "high risk" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current guidance differ?</summary>
+<details class="study-self-check" data-check-key="104s:recall-8"><summary>What defines a "high risk" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current practice differ?</summary>
 
-<strong>Joint <2 years, immunosuppression (diabetes, RA, malnutrition), or prior infection</strong>; current guidance advises against routine dental prophylaxis for joints or vascular grafts. (<a href="?chapter=104#p1674">pp. 1674–1675</a>)
+<strong>Joint <2 years, immunosuppression (diabetes, RA, malnutrition), or prior infection</strong>. Now: avoid routine dental prophylaxis for prosthetic joints or vascular grafts. (<a href="?chapter=104#p1674">pp. 1674–1675</a>)
 
 </details>
 
@@ -679,7 +679,7 @@ Classic: <strong>>38.3°C for ≥3 weeks</strong> (undiagnosed after 1 week); Ha
 
 <details class="study-self-check" data-check-key="104s:recall-14"><summary>What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?</summary>
 
-<strong>Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%</strong>; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. (<a href="?chapter=104#p1675">p. 1675</a>)
+<strong>Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%</strong>; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. About 90% are diagnosed in Hazzard prose. (<a href="?chapter=104#p1675">p. 1675</a>)
 
 </details>
 

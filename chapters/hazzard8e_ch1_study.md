@@ -53,7 +53,7 @@ In mice (median lifespan ~28 months), restriction works when started at weaning 
 
 In rhesus monkeys, reduced food intake delays many aging and disease indices. However, monkey lifespan results differed between studies. Disagreements may have stemmed from diet composition, overly rich control diets, and veterinary care differences.
 
-In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Current data do not justify prescribing food or protein restriction** to older patients for longevity.
+In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Available evidence does not justify prescribing food or protein restriction** to older patients for longevity.
 
 ### Proposed mechanisms
 

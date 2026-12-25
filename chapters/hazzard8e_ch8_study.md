@@ -389,7 +389,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | ≥ 5% / 30 d; ≥ 10% / 180 d | Nursing-home weight loss or gain triggering malnutrition evaluation | — |
 | ≥ 6 d/yr | Urinary leakage frequency screening positive for incontinence | — |
 | ≥ 2 falls/yr | Annual fall count best predicting future injury | — |
-| > 12 sec | Timed Up and Go cutoff for further evaluation (at > 15 sec: 88% sensitivity, 94% specificity) | — |
+| > 12 sec | Timed Up and Go cutoff for further evaluation (at > 15 sec: 88% sensitivity, 94% specificity). No set cut-point<span class="study-source-link"> [Ch. 43]</span>. Osteoporosis screen: >14 s<span class="study-source-link"> [Ch. 51]</span> | — |
 | < 0.8 m/s | Gait speed (> 13 s per 10 m) raising fall risk | — |
 | < 10 men; < 9 women | 30-second chair stand low norm, ages 80–84 | — |
 | ≥ 10 | Patient Health Questionnaire-9 (PHQ-9) cutoff: 88% sensitivity and specificity | — |
@@ -579,7 +579,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 <details class="study-self-check" data-check-key="8s:7"><summary>What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?</summary>
 
-<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s warrants further evaluation</strong>, such as a multifactorial falls assessment. (<a href="?chapter=8#p121">p. 121</a>)
+<strong>Rise from armchair, walk 3 m, turn, walk back, sit; &gt;12 s warrants further evaluation</strong>, such as a multifactorial falls assessment. No community cut-point is set in falls. (<a href="?chapter=8#p121">p. 121</a>)
 
 </details>
 

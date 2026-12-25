@@ -111,7 +111,7 @@ Screen for late fluid intake, diabetes, and obstructive sleep apnea (OSA). Conti
 - Substance withdrawal: alcohol, opioids, or benzodiazepines
 - Mobilized leg edema: heart failure, gabapentin, pregabalin, thiazolidinediones, nonsteroidal anti-inflammatory drugs (NSAIDs), or dihydropyridine calcium channel blockers
 
-Desmopressin for nocturnal polyuria is mainly for men under 65; from that age use only a low dose, and never when serum sodium is below normal<span class="study-source-link"> (European Association of Urology [EAU], 2026)</span>. Check sodium before treatment, on days 3 and 7, at 1 month and then periodically, and stop the drug if it falls below normal<span class="study-source-link"> (EAU, 2026)</span>.
+Desmopressin for nocturnal polyuria is mainly for men under 65; from that age use only a low dose, and never when serum sodium is below normal<span class="study-source-link"> (European Association of Urology [EAU], 2026)</span>. Check sodium before treatment, on days 3 and 7, at 1 month and then periodically, and stop the drug if it falls below normal<span class="study-source-link"> (EAU, 2026)</span>. The AGS Beers Criteria avoid desmopressin for nocturia or nocturnal polyuria because of high hyponatremia risk<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 ### The frequency-volume chart
 
@@ -164,7 +164,7 @@ All α-blockers can cause significant hypotension, several interact via cytochro
 
 > Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
-Incontinence with a distended bladder signals overflow leakage, which storage drugs worsen. Prompt urologic referral is needed for **urinary retention (PVR above 250–300 mL)** or these complications:
+Incontinence with a distended bladder signals overflow leakage, which storage drugs worsen. For urinary incontinence, abnormal PVR is >200 mL with referral at ≥200 mL<span class="study-source-link"> [Ch. 47]</span>. Prompt urologic referral is needed for **urinary retention (PVR above 250–300 mL)** or these complications:
 
 - Recurrent urinary tract infections (UTIs)
 - Bladder stones or hematuria

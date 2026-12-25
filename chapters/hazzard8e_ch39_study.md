@@ -209,7 +209,7 @@ no: Dilute urine reflects water excess or low solute intake and may self-correct
 
 ### Emergency correction limits
 
-Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause: give 150 mL of 3% saline over 20 minutes and repeat it if needed<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>. Raise sodium until dangerous symptoms resolve, keeping the rise **≤8 mmol/L in the first 24 hours**. Treat this limit as a strict ceiling rather than a target; a rise of 4–6 mmol/L usually relieves severe symptoms<span class="study-source-link"> (Harrison 22e, p. 351, 2025)</span>. Check sodium frequently, especially once hypovolemic patients begin excreting dilute urine.
+Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause: give 150 mL of 3% saline over 20 minutes and repeat it if needed<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>. Raise sodium until dangerous symptoms resolve, keeping the rise **≤8 mmol/L in the first 24 hours**. Treat this limit as a strict ceiling rather than a target; a rise of 4–6 mmol/L usually relieves severe symptoms<span class="study-source-link"> (Harrison 22e, p. 351, 2025)</span>. Check sodium frequently, especially once hypovolemic patients begin excreting dilute urine. Chronic hyponatremia targets <6–8 mmol/L in the first 24 hours and <6 mmol/L each subsequent 24 hours<span class="study-source-link"> [Harrison Ch. 56]</span>.
 
 > Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: that only for severe symptoms; otherwise fluid restriction, then urea or a low-dose loop diuretic with salt; vaptans last, if at all. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, p. 351, 2025</span>
 
@@ -306,7 +306,7 @@ Medication challenges unmask reduced cognitive, bladder, and motor reserve. Anti
 | ≥20 / ≥10 mm Hg | Orthostatic systolic/diastolic drop within 3 min (Hazzard chapter 77) | — |
 | <135 mmol/L | Hyponatremia (<115 mmol/L usually symptomatic) | — |
 | +1.5 mmol/L | Add to sodium per 100 mg/dL glucose >100 mg/dL | — |
-| ≤8 mmol/L per 24 h | Maximum hyponatremia sodium correction rate | — |
+| ≤8 mmol/L per 24 h | Maximum hyponatremia sodium correction rate. Chronic target: <6–8 mmol/L in 24 h<span class="study-source-link"> [Harrison Ch. 56]</span> | — |
 | <20–40 mmol/L | Hyponatremia urine sodium suggesting hypovolemia | — |
 | 8–10 mmol/L per 24 h | Maximum hypernatremia sodium fall rate | — |
 | <20 mL/h; >600 mOsm/kg | Hypernatremia urine profile in extrarenal water loss | — |

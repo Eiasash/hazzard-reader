@@ -193,9 +193,7 @@ Level [3] indicates poor evidence, that is, insufficient because of limited numb
 
 ## Pathophysiology
 
-Physiologic studies suggest that changes in the lower bowel predisposing toward constipation in older people are not primarily age-related. This is compatible with the epidemiology showing that (1) bowel movement frequency does alter with aging, and (2) constipation symptoms are more prevalent in older people with comorbidities. Extrinsic causes such as reduced mobility, reduced fluid intake and dietary fiber, medical comorbidities, and related medications all impact colonic motility and transit and influence the pathophysiology of constipation.
-
-> **Current clinical distinction — Bowel frequency with aging.** The phrase “does alter” above conflicts with the epidemiology on p1355, which states that weekly bowel-movement frequency is unchanged with age. Ask about straining and stool consistency as well as frequency.
+Physiologic studies suggest that changes in the lower bowel predisposing toward constipation in older people are not primarily age-related. This is compatible with the epidemiology showing that (1) bowel movement frequency does alter *[sic — the chapter's own epidemiology, p. 1355, states that weekly bowel-movement frequency is unchanged with age]* with aging, and (2) constipation symptoms are more prevalent in older people with comorbidities. Extrinsic causes such as reduced mobility, reduced fluid intake and dietary fiber, medical comorbidities, and related medications all impact colonic motility and transit and influence the pathophysiology of constipation.
 
 ### Colonic Function
 
@@ -437,7 +435,7 @@ Chronic constipation in frail older people is the leading cause of sigmoid volvu
 
 <span id="ch87-ogilvie" data-reader-metadata="exam"></span>Acute colonic pseudo-obstruction (Ogilvie syndrome) is most likely to occur in hospitalized frail older people with a history of chronic constipation who are acutely medically ill, or in postoperative phase. It presents with abdominal distension and colonic dilatation on x-ray, with a cecal diameter of 10 cm or more. Nothing by mouth, flatus tube, and correction of electrolyte imbalances (particularly potassium and magnesium) are initial treatments, progressing to neostigmine (if no cardiac contraindications), and then endoscopic decompression if dilatation persists. Administration of polyethylene glycol after initial resolution of colonic dilatation has been shown to reduce the likelihood of recurrence requiring escalation of therapy.
 
-> **Current clinical distinction — Drug names.** Hazzard specifies neostigmine for persistent acute colonic pseudo-obstruction. The June 2025 question pairs it with the brand name Mestinon. Mestinon tablets contain pyridostigmine bromide 60 mg, a cholinesterase inhibitor indicated for myasthenia gravis. [Mestinon US prescribing information](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a851795e-b7a8-40c3-9922-5e79d3eb4d92).
+*[sic — the June 2025 exam question pairs neostigmine with the brand name Mestinon, which contains pyridostigmine bromide 60 mg for myasthenia gravis]*
 
 ### Rectal Prolapse
 

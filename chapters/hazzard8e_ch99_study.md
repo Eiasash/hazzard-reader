@@ -412,7 +412,7 @@ Prioritize classes with **minimal hypoglycemia risk** while weighing renal funct
 | Drug class | Hypoglycemia and outcome profile | Key geriatric and renal rules |
 | --- | --- | --- |
 | Biguanide (metformin) | Minimal lows, no weight gain (some modest loss), likely ↓ micro/macrovascular events | Contraindicated if eGFR <30 mL/min/1.73 m² or progressive organ failure; avoid in unstable heart failure (HF) or acute hypoperfusion; gastrointestinal (GI) upset (less with extended-release), rare lactic acidosis |
-| SGLT-2 inhibitors | Minimal lows, weight and BP loss, ↓ CVD events and HF (empagliflozin, canagliflozin, dapagliflozin), ↓ CKD progression | Avoid if eGFR <25–30 mL/min/1.73 m² (text: contraindicated <30, and 30–60 may be best avoided); volume depletion, genital yeast/UTIs, polyuria, rare DKA, ↑ fractures (canagliflozin) |
+| SGLT-2 inhibitors | Minimal lows, weight and BP loss, ↓ CVD events and HF (empagliflozin, canagliflozin, dapagliflozin), ↓ CKD progression | Avoid if eGFR <25–30 mL/min/1.73 m². Text contraindicates <30 mL/min/1.73 m². At eGFR 30–60 mL/min/1.73 m², text says may be best avoided, though official keys use one there<span class="study-source-link"> (2023, 2024)</span>. Now: initiate down to eGFR ≥20 mL/min/1.73 m²<span class="study-source-link"> (ADA, 2027)</span>. Volume depletion, genital yeast/UTIs, polyuria, rare DKA, ↑ fractures (canagliflozin) |
 | GLP-1 receptor agonists | Minimal lows, weight and BP loss, ↓ CVD and may ↓ CKD (liraglutide, semaglutide, dulaglutide) | Avoid exenatide and lixisenatide if eGFR <30 mL/min/1.73 m²; nausea, ↑ heart rate, ? acute pancreatitis, rodent C-cell tumors; weight loss may harm frail adults |
 | DPP-4 inhibitors | Minimal lows, weight neutral, cardiovascular safety confirmed | No renal adjustment for linagliptin (adjust sitagliptin, saxagliptin, alogliptin); urticaria/angioedema, ? pancreatitis, ? HF hospitalization |
 | Sulfonylureas | Hypoglycemia (especially glyburide), ↓ microvascular events, weight gain | Avoid glyburide and use in renal or liver failure (glipizide may be safer); rash, hyponatremia (avoid with thiazides) |
@@ -856,7 +856,7 @@ no: Proceed with contrast and follow standard renal monitoring</code></pre>
 
 <details class="study-self-check" data-check-key="99s:recall-9"><summary>Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in current ADA guidance?</summary>
 
-<strong>Statins benefit within 1–2 years</strong> unless end-stage [<a href="?chapter=99#p1571">p. 1571</a>]. Current guidance estimates statin time to benefit at 2.5 years. The earlier blood pressure target was &lt;140/90 mm Hg for most older adults with diabetes [<a href="?chapter=99#p1572">p. 1572</a>]. High-risk patients may consider a 130/80 mm Hg target [<a href="?chapter=99#p1572">p. 1572</a>]. Current practice targets BP &lt;130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.
+<strong>Statins benefit within 1–2 years</strong> unless end-stage [<a href="?chapter=99#p1571">p. 1571</a>]. Now: primary-prevention statin time to benefit is estimated at 2.5 years. The earlier blood pressure target was &lt;140/90 mm Hg for most older adults with diabetes [<a href="?chapter=99#p1572">p. 1572</a>]. High-risk patients may consider a 130/80 mm Hg target [<a href="?chapter=99#p1572">p. 1572</a>]. Current practice targets BP &lt;130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.
 
 </details>
 

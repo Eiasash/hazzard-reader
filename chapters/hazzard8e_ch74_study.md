@@ -143,7 +143,7 @@ Avoid routine repeat stress testing without symptom change within **2 years of P
 
 ### Antiplatelet and antithrombotic therapy
 
-In secondary prevention, aspirin reduced cardiovascular events by **25%** across more than 135,000 patients. Earlier primary-prevention studies (Physicians' Health Study of 22,071 men, with 44% fewer MIs; Nurses' Health Study) suggested benefit. Modern randomized controlled trials (RCTs) later reversed routine primary use, and the Israel Medical Association advises against it because bleeding can outweigh the benefit<span class="study-source-link"> (<a href="https://www.ima.org.il/MedicineQuality/ViewContent.aspx?rId=51">Israel Medical Association</a>)</span>:
+In secondary prevention, aspirin reduced cardiovascular events by **25%** across more than 135,000 patients. Earlier primary-prevention studies (Physicians' Health Study of 22,071 men, with 44% fewer MIs; Nurses' Health Study) suggested benefit. Modern randomized controlled trials (RCTs) later reversed routine primary use, and the Israel Medical Association advises against routine primary-prevention aspirin because bleeding can outweigh the benefit<span class="study-source-link"> (<a href="https://www.ima.org.il/MedicineQuality/ViewContent.aspx?rId=51">Israel Medical Association, 12.12.2017</a>, based on the 2016 European guideline)</span>:
 
 - **ARRIVE** (nondiabetic moderate-risk men ≥55, women ≥60; aspirin 100 mg daily): no cardiovascular benefit and more gastrointestinal bleeding.
 - **ASCEND** (diabetes; aspirin 100 mg daily for 7 years) cut vascular events (rate ratio 0.88). Major bleeding rose (4.1% vs 3.2%).
@@ -189,7 +189,7 @@ Moderate-intensity statins clearly reduce vascular events in established ASCVD a
 
 Cholesterol Treatment Trialists' (CTT) analyses found the gain of high- over moderate-intensity statins consistent across ages. PROVE IT-TIMI 22 found greater event reductions at age ≥70 post-MI. In primary prevention, CTT found **no significant benefit above age 75** (relative risk [RR] 0.92).
 
-> Current practice (not the book): Exam: in primary prevention at this age, statins have no proven benefit; now: they lower cardiovascular events, though not death or disability, so a moderate dose is reasonable when life expectancy allows. <span class="study-source-link">— ACC/AHA, 2026; STAREE, N Engl J Med, 2026</span>
+> Current practice (not the book): Exam: in primary prevention at this age, statins have no proven benefit; now: initiating a moderate-intensity statin may be reasonable when estimated life expectancy is at least 2.5 years. <span class="study-source-link">— ACC/AHA, 2026; STAREE, N Engl J Med, 2026</span>
 
 Pooled JUPITER and HOPE-3 (>70 years, all with raised C-reactive protein) showed a 26% relative reduction, with most events at ages 70–75. The Pooled Cohort Equations (PCE) were derived only up to age 79; the PREVENT equations have replaced them<span class="study-source-link"> (ACC/AHA, 2026)</span>, and a European score reaches older ages<span class="study-source-link"> (SCORE2-OP; ESC/EAS, 2025)</span>.
 
@@ -202,7 +202,7 @@ Older adults tolerate statins similarly to younger patients. In STOMP, high-dose
 | Agent | Mechanism & LDL-C lowering | Key trial & clinical note |
 | --- | --- | --- |
 | Ezetimibe | Inhibits intestinal cholesterol absorption; -24% LDL-C added to simvastatin | IMPROVE-IT: 2% absolute reduction at 7 years, largest gain at ≥75; EWTOPIA 75 positive (open-label) |
-| Alirocumab, evolocumab | Proprotein convertase subtilisin/kexin type 9 (PCSK9) antibodies; LDL-C lowered by about 60% (Harrison 22e) | ODYSSEY OUTCOMES: growing absolute benefit with age; limited data in severe multimorbidity |
+| Alirocumab, evolocumab | Proprotein convertase subtilisin/kexin type 9 (PCSK9) antibodies; LDL-C lowered by up to 50% [p. 1143]. About 60%<span class="study-source-link"> (Harrison 22e)</span> | ODYSSEY OUTCOMES: growing absolute benefit with age; limited data in severe multimorbidity |
 | Inclisiran | Small interfering RNA (siRNA) that silences PCSK9, injected every 6 months; LDL-C lowered by about 60% | Current practice: an alternative to PCSK9 antibodies; cardiovascular outcome trials ongoing (Harrison 22e) |
 | Bempedoic acid (180 mg daily) | Hepatic adenosine triphosphate (ATP) citrate lyase inhibitor; LDL-C 21 percentage points lower than placebo | Current practice: CLEAR Outcomes (statin intolerance) cut major adverse cardiovascular events 13% (hazard ratio [HR] 0.87); more gout and gallstones; avoid simvastatin >20 mg (Nissen, N Engl J Med 2023; Harrison 22e) |
 | Icosapent ethyl (2 g twice daily) | Purified eicosapentaenoic acid for raised triglycerides | Current practice: the only triglyceride-lowering drug shown to cut cardiovascular events on a statin; after ACS with triglycerides 1.5–5.6 mmol/L on a statin (Harrison 22e; ESC 2023) |

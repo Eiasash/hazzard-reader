@@ -2767,7 +2767,7 @@
     "id": "ch65-bereavement",
     "chapter": "65",
     "front": "Two weeks after losing her spouse, a woman feels intense yearning. Which demographic factor in this history is associated with more severe prolonged grief symptoms, and can prolonged grief disorder be diagnosed now?",
-    "back": "Female sex; no, not yet. Yearning at two weeks fits acute grief; DSM-5-TR requires at least 12 months post-loss in adults.",
+    "back": "Female sex; no, not yet. Yearning at two weeks fits acute grief; DSM-5-TR requires at least 12 months post-loss in adults. Hazzard describes persistent grief lasting 6 or 12 months.",
     "page": 1024,
     "anchor": "hl-u178",
     "questionIds": [
@@ -7132,7 +7132,7 @@
     "page": 929,
     "anchor": "exam-p929-mcq-6655a23a9c4d6fc4c36f3cf9",
     "front": "Why cap citalopram at 20 mg daily above age 60, and which ECG interval is relevant?",
-    "back": "Citalopram prolongs the QT interval, risking torsades de pointes. Measure from QRS start to T end because higher exposure delays repolarization.",
+    "back": "Citalopram prolongs the QT interval, risking torsades de pointes. Measure from QRS start to T end because higher exposure delays repolarization. Now: UK and Israeli labels apply the 20 mg cap above age 65.",
     "questionIds": [
       "mcq-e912594a9fb26110b2414061",
       "mcq-6655a23a9c4d6fc4c36f3cf9"
@@ -8075,7 +8075,7 @@
     "page": 1601,
     "anchor": "exam-p1601-mcq-1fcd40e8291a57c865060963",
     "front": "A patient has prolonged morning stiffness and struggles to dress. Which pattern favors polymyalgia rheumatica (PMR), and how is treatment started?",
-    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Prednisone 12.5–25 mg/day, in most patients only after the diagnosis is confirmed.",
+    "back": "Symmetric shoulder (75%–90%) > hip (50%–70%) pain with preserved strength. Prednisone 12.5–25 mg/day, in most patients only after the diagnosis is confirmed. Isolated PMR starts at prednisone 10–20 mg/day (Harrison).",
     "questionIds": [
       "mcq-1fcd40e8291a57c865060963"
     ],
@@ -8990,7 +8990,7 @@
     "page": 1675,
     "anchor": "exam-p1675-mcq-1eb064d03b4a7940c7ca9ab5",
     "front": "A 78-year-old with one resolved CDI episode needs systemic antibiotics for pneumonia (no diarrhea). How do Hazzard 8e and AGA 2026 differ on oral vancomycin prophylaxis?",
-    "back": "Hazzard supports oral vancomycin prophylaxis (26% to 4% recurrence); AGA 2026 advises against it during antibiotics except IBD or suppressive 125 mg daily.",
+    "back": "Hazzard supports oral vancomycin prophylaxis (26% to 4% recurrence). Current AGA guidance advises against routine prophylaxis during systemic antibiotics, reserving low-dose suppressive vancomycin 125 mg daily for selected high-risk patients.",
     "questionIds": [
       "mcq-1eb064d03b4a7940c7ca9ab5"
     ]
@@ -9253,7 +9253,7 @@
     "id": "ch63-rbd-synuclein",
     "chapter": "63",
     "front": "How common is REM (rapid eye movement) sleep behavior disorder in DLB (dementia with Lewy bodies), PD and MSA (multiple system atrophy)?",
-    "back": "About 85% in DLB, 15% in PD, 60% in MSA. It characterizes α-synuclein disorders and is a core DLB feature.",
+    "back": "About 85% in DLB, 15% in PD, 60% in MSA. It characterizes α-synuclein disorders and is a core DLB feature. Ham's cites 30%–50% in PD. It cites 50%–80% in DLB and 80%–95% in MSA.",
     "page": 983,
     "anchor": "p983",
     "questionIds": [
@@ -10807,7 +10807,7 @@
     "id": "ch43-study-recall-10",
     "chapter": "43",
     "front": "How is the Timed Up and Go (TUG) test performed, and what did the 25-study systematic review conclude about its predictive value in community-dwelling older adults?",
-    "back": "Rise, walk 3 m normally (usual device), turn, return, sit (time plus quality); 25 studies showed limited community prediction and no cut-point. (p. 637)",
+    "back": "Rise, walk 3 m normally (usual device), turn, return, sit (time plus quality); 25 studies showed limited community prediction and no cut-point. Geriatric assessment uses >12 s. (p. 637)",
     "questionIds": [],
     "recallKeys": [
       "43s:recall-10"
@@ -11823,7 +11823,7 @@
     "id": "ch58-study-recall-13",
     "chapter": "58",
     "front": "What are Hazzard's haloperidol loading, maintenance, and taper rules and the 24-hour maximums for quetiapine, olanzapine, and risperidone?",
-    "back": "Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. (p. 889)",
+    "back": "Haloperidol 0.25 mg PO/IM/IV; may repeat q30min after rechecking vitals until awake and manageable (IV monitored; most naive ≤2.5 mg total load), then ½ load divided over 24 h, taper over 48 h as agitation resolves. Start/24h max (mg): quetiapine 12.5/25, olanzapine 2.5/10, risperidone 0.25–0.5/1.5. Behavioral symptoms gives 0.25–0.5 mg PO/IV every 6 h PRN. (p. 889)",
     "questionIds": [],
     "recallKeys": [
       "58s:recall-13"
@@ -12200,7 +12200,7 @@
     "id": "ch60-study-recall-12",
     "chapter": "60",
     "front": "Why is citalopram capped at 20 mg/day in older patients, and why should paroxetine be avoided in older adults?",
-    "back": "Citalopram causes dose-dependent QTc prolongation >20 mg (start 5–10 mg; >60 y); paroxetine is strongly anticholinergic (delirium, urinary retention) with short-half-life withdrawal. (p. 929)",
+    "back": "Citalopram causes dose-dependent QTc prolongation >20 mg (start 5–10 mg; >60 y); paroxetine is strongly anticholinergic (delirium, urinary retention) with short-half-life withdrawal. Now: UK and Israeli labels apply the 20 mg cap over age 65. (p. 929)",
     "questionIds": [],
     "recallKeys": [
       "60s:recall-12"
@@ -12928,7 +12928,7 @@
     "id": "ch99-study-recall-9",
     "chapter": "99",
     "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in current ADA guidance?",
-    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Current guidance estimates statin time to benefit at 2.5 years. The earlier blood pressure target was <140/90 mm Hg for most older adults with diabetes [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
+    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Now: primary-prevention statin time to benefit is estimated at 2.5 years. The earlier blood pressure target was <140/90 mm Hg for most older adults with diabetes [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
     "questionIds": [],
     "recallKeys": [
       "99s:recall-9"
@@ -13188,7 +13188,7 @@
     "id": "ch45-study-recall-14",
     "chapter": "45",
     "front": "What head-turn angle and four criteria establish posterior-canal BPPV on the Dix-Hallpike maneuver, and when should HINTS be used instead?",
-    "back": "45° head turn hanging below the table edge [p. 673]. Current guidance adds ~20° neck extension (AAO-HNS BPPV guideline, not the book). Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [pp. 673–674]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.",
+    "back": "45° head turn hanging below the table edge [p. 673]. Now: add ~20° neck extension. Diagnostic criteria: rotatory nystagmus, 1–5 s latency, 10–20 s paroxysmal duration, and fatigability [pp. 673–674]. Use HINTS strictly for acute continuous vertigo (spontaneous nystagmus) to exclude stroke.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-14"
@@ -13200,8 +13200,8 @@
   {
     "id": "ch45-study-recall-15",
     "chapter": "45",
-    "front": "What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what changes does current guidance make to BPPV management?",
-    "back": "Withdraw culprit OH drugs first; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [p. 675]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [p. 675]. Current BPPV guidance recommends against postprocedural postural restrictions and routine vestibular suppressants.",
+    "front": "What is the first-line step for orthostatic hypotension, what are the drug and pacing highlights for syncope, and what does current practice change in BPPV management?",
+    "back": "Withdraw culprit OH drugs first; severe OH/PPH drugs in the book include midodrine and fludrocortisone 0.1–0.5 mg daily [p. 675]. Current practice (not the book) doses fludrocortisone at 0.05–0.2 mg once daily. The American Heart Association lists droxidopa and midodrine as short-acting vasoactive options. Dual-chamber pacing abolishes syncope in 85%–90% of cardioinhibitory CSS [p. 675]. Now: avoid routine postprocedural restrictions and routine vestibular suppressants in BPPV.",
     "questionIds": [],
     "recallKeys": [
       "45s:recall-15"
@@ -13318,7 +13318,7 @@
     "id": "ch51-study-recall-9",
     "chapter": "51",
     "front": "What are Hazzard's vs current calcium and vitamin D targets, why are supplements alone inadequate for osteoporosis, and why are bolus vitamin D regimens avoided?",
-    "back": "Elemental calcium 1,200–1,500 mg/day for postmenopausal women and men older than 65 [p. 772]. Vitamin D at least 800 IU/day [p. 772]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [p. 772]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [p. 773].",
+    "back": "Elemental calcium 1,200–1,500 mg/day for postmenopausal women and men older than 65 [p. 772]. Vitamin D at least 800 IU/day [p. 772]. In patients who need drug treatment, calcium and vitamin D alone are not recommended [p. 772]. Bolus dosing (500,000 IU/year or 60,000 IU/month) increases falls with trends toward increased fractures [p. 773]. Nutrition advises 1,000–1,200 mg daily.",
     "questionIds": [],
     "recallKeys": [
       "51s:recall-9"
@@ -14981,8 +14981,8 @@
   {
     "id": "ch104-study-recall-8",
     "chapter": "104",
-    "front": "What defines a \"high risk\" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current guidance differ?",
-    "back": "Joint <2 years, immunosuppression (diabetes, RA, malnutrition), or prior infection; current guidance advises against routine dental prophylaxis for joints or vascular grafts. (pp. 1674–1675)",
+    "front": "What defines a \"high risk\" prosthetic joint in Hazzard's historical discussion of dental prophylaxis, and how does current practice differ?",
+    "back": "Joint <2 years, immunosuppression (diabetes, RA, malnutrition), or prior infection. Now: avoid routine dental prophylaxis for prosthetic joints or vascular grafts. (pp. 1674–1675)",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-8"
@@ -15060,7 +15060,7 @@
     "id": "ch104-study-recall-14",
     "chapter": "104",
     "front": "What percentage of FUO cases in older patients falls into each of the five major etiologic categories in pooled older-adult data?",
-    "back": "Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. (p. 1675)",
+    "back": "Infections 35%, inflammatory 28%, malignancy 19%, other 5%, undiagnosed 13%; mainly abscess (12%), endocarditis (10%), GCA/PMR (19%), and PE/drug fever. About 90% are diagnosed in Hazzard prose. (p. 1675)",
     "questionIds": [],
     "recallKeys": [
       "104s:recall-14"
@@ -18875,7 +18875,7 @@
     "id": "ch8-study-7",
     "chapter": "8",
     "front": "What is the Timed Up and Go (TUG) protocol and cutoff flagging fall risk?",
-    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s warrants further evaluation, such as a multifactorial falls assessment. (p. 121)",
+    "back": "Rise from armchair, walk 3 m, turn, walk back, sit; >12 s warrants further evaluation, such as a multifactorial falls assessment. No community cut-point is set in falls. (p. 121)",
     "questionIds": [],
     "recallKeys": [
       "8s:7"
@@ -20007,7 +20007,7 @@
     "id": "ch89-study-recall-11",
     "chapter": "89",
     "front": "Which two CARG-BC predictors carry the most points, and what totals define low, intermediate and high risk?",
-    "back": "Planned treatment >3 months (4 points) and anthracycline (1 point) contribute alongside falls. The falls item counts falls in the last 6 months. One or more (≥1) adds 4 points. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [p. 1403]",
+    "back": "Planned treatment >3 months (4 points) and ≥1 fall in the last 6 months (4 points) carry the highest weights, while planned anthracycline adds 1 point. At age ≥65, total score stratifies toxicity risk. Low is 0–5, intermediate 6–11, and high ≥12. [p. 1403]",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-11"
@@ -24404,7 +24404,7 @@
     "id": "ch100-study-recall-4",
     "chapter": "100",
     "front": "How do the timing and the starting dose of glucocorticoids differ between suspected PMR and suspected GCA?",
-    "back": "Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. (pp. 1601, 1605)",
+    "back": "Suspected GCA: start immediately, prednisone 1 mg/kg (40–60 mg) per day, IV if vision is threatened. PMR: 12.5–25 mg/day, today in most patients only after the diagnosis is confirmed. Isolated PMR starts at prednisone 10–20 mg/day (Harrison). (pp. 1601, 1605)",
     "questionIds": [],
     "recallKeys": [
       "100s:recall-4"

@@ -397,7 +397,7 @@ Older patients without a history of AF frequently have implanted cardiac devices
 
 > *Note: column header prints "RTC" [sic - RCT]; dabigatran 150 mg prints "1.115%" [sic - 1.11% in RE-LY].*
 
-> Current practice (not the book): Exam: dabigatran at a lower dose when CrCl is 15 to 30 mL/min. Now: in Israel dabigatran is contraindicated when CrCl is below 30 mL/min. <span class="study-source-link">— [Israeli dabigatran label (Ministry of Health), 2022](https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3)</span>
+> Current practice (not the book): Exam: dabigatran at a lower dose when CrCl is 15 to 30 mL/min. Now: in Israel, Pradaxa (dabigatran) is contraindicated when CrCl is below 30 mL/min. <span class="study-source-link">— [Israeli dabigatran label (Ministry of Health), 2022](https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_2_303937322.pdf#page=3)</span>
 
 <a id="p1205"></a>**[p. 1205]**
 

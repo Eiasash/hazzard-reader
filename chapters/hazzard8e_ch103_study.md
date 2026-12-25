@@ -226,7 +226,7 @@ Below a creatinine clearance (CrCl) of 30 mL/min, avoid duloxetine and cut venla
 
 Selective serotonin reuptake inhibitors (SSRIs) may be less effective than SNRIs for chronic pain. Some clinicians still find them better for depression and better tolerated than TCAs; like SNRIs, they can cause hyponatremia, so check sodium when starting or changing the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. <a href="?chapter=103#book-table-103-6">Table 103-6</a> lists fluoxetine 20–80 mg daily and citalopram **20–40 mg** daily.
 
-> Current practice (not the book): Exam and now: at most 20 mg of citalopram a day above age 65, because of QT prolongation, as the book's own chapter on behavioral symptoms says; the 20 to 40 mg of the table is out of date. <span class="study-source-link">— Hazzard p. 929; Israeli citalopram label; MHRA, 2011</span>
+> Current practice (not the book): Exam: at most 20 mg of citalopram a day above age 60<span class="study-source-link"> [Ch. 60]</span>. Now: at most 20 mg a day above age 65 because of QT prolongation. <span class="study-source-link">— Hazzard p. 929; Israeli citalopram label, 2021; MHRA, 2011</span>
 
 ### Gabapentinoids
 
@@ -417,7 +417,7 @@ Conversely, if widespread pain settles while one movement stays restricted, retu
 | 30 mg per day | High-dose prednisone equivalents linked to toxic steroid myopathy (exclude) | — |
 | 20–60 mg/day | Duloxetine: authors start 20 mg and reach 60 mg over weeks; avoid at creatinine clearance (CrCl) <30 mL/min | — |
 | 75–100 mg/day | Venlafaxine dose (reduce 25%–50% at CrCl 30–89 mL/min) | — |
-| ≤20 mg/day | Maximum citalopram dose over age 65 (QT prolongation) | — |
+| ≤20 mg/day | Maximum citalopram dose >60 y<span class="study-source-link"> [Ch. 60]</span>. Now: applies >65 y (QT prolongation) | — |
 | 150–300 mg/day | Pregabalin target (max 450 mg/day; reduce at CrCl <60 mL/min) | — |
 | 100–600 mg/day | Gabapentin dose (max 1800 mg/day; reduce at CrCl <60 mL/min) | — |
 | 50–100 mg every 6 h | Tramadol immediate-release as needed; max 300 mg/day over 75 yr; every 12 h, max 200 mg/day, at CrCl <30 mL/min | — |

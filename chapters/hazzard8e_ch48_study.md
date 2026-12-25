@@ -138,7 +138,7 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 - **Scoring threshold:** Question 1 establishes dependence for bathing, dressing, shopping, banking, or meals; **any "yes" on questions 2–6** triggers concern for elder mistreatment (questions 2–5 ask the patient, question 6 is the clinician's exam).
 - **Validation & exam trap:** validated only in cognitively intact older adults (sensitivity 0.47, specificity 0.75) — a negative EASI **cannot exclude** mistreatment.
 - **Memory hook:** **EASI** is **easy**: one "yes" on questions 2 to 6 is enough.
-- **In Israel:** whatever the score, discuss physical, behavioral or social warning signs with the team, document every suspicion in the chart, and check whether a report is due<span class="study-source-link"> (Ministry of Health, circular 20/2012 and training manual on elder abuse)</span>.
+- **In Israel:** whatever the score, discuss physical, behavioral or social warning signs with the team, document every suspicion in the medical record, and check whether a report is due<span class="study-source-link"> (Ministry of Health, circular 20/2012 and training manual on elder abuse)</span>.
 
 ### Interviewing and examining
 
@@ -249,7 +249,7 @@ Staff-on-resident abuse is probably far less common under scrutiny, whereas resi
 
 Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent. Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
 
-> **Current data: resident-to-resident mistreatment.** A 1-month study followed 2,011 residents across 10 nursing homes. Overall, 20.2% experienced at least one mistreatment event (verbal 9.1%, physical 5.2%, sexual 0.6%).
+Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al. Ann Intern Med, 2016</a></p>
 
