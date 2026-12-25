@@ -8037,7 +8037,7 @@
     "42s": [
       {
         "title": "Frailty concept, consensus, and care",
-        "mnemonic": "Frailty = Fragile Reserve, not Disease: it grows apart from disease and is not disability.",
+        "mnemonic": "Frailty grows apart from disease, and it is not disability.",
         "page": "616–617",
         "groups": [
           {
@@ -8061,7 +8061,7 @@
       },
       {
         "title": "Fried physical phenotype criteria",
-        "mnemonic": "Fried's Five W's: Weight, Weakness (grip), Weariness (exhaustion), Walk (timed), Work (kcal) — three W's make frail.",
+        "mnemonic": "Five W's: weight, weakness, weariness, walk and work. Three of them make frail.",
         "page": "619–621",
         "groups": [
           {
@@ -8114,7 +8114,7 @@
       },
       {
         "title": "Fried bedside traps and limits",
-        "mnemonic": "Measure Grip and Walk — Age, Falls, Cane, and Memory never score a Fried point.",
+        "mnemonic": "Fried counts the grip and the walk, not age, falls, a cane or memory.",
         "page": "619–621",
         "groups": [
           {
@@ -8142,7 +8142,7 @@
       },
       {
         "title": "Frailty Index and Clinical Frailty Scale",
-        "mnemonic": "Index Divides. Scale by sound: Five = Finances, Six = Shower, Seven = Severe yet Stable, Eight = End near, Nine = Not frail, just terminal.",
+        "mnemonic": "Five needs help with finances, six with the shower, seven with everything.",
         "page": "621, 623; Ch. 8 p. 124",
         "groups": [
           {
@@ -8171,7 +8171,7 @@
       },
       {
         "title": "Other frailty scales and tool choice",
-        "mnemonic": "FRAIL spells itself: Fatigue, Resistance (one flight of stairs), Ambulation (one block), Illnesses (>5), Loss of weight (>5%).",
+        "mnemonic": "FRAIL spells itself: Fatigue, Resistance, Ambulation, Illnesses, Loss of weight.",
         "page": "621–623",
         "groups": [
           {
@@ -8194,7 +8194,7 @@
       },
       {
         "title": "Inflammaging, hormones, and muscle quality",
-        "mnemonic": "Frailty's Onion: Inflammaging Up, Anabolics Down, Fat invades Muscle.",
+        "mnemonic": "Inflammation goes up, anabolic hormones go down, and fat creeps into the muscle.",
         "page": "617–618, 624–625",
         "groups": [
           {
@@ -8234,7 +8234,7 @@
       },
       {
         "title": "Cognitive frailty, surgery, and oncology",
-        "mnemonic": "Cognitive Frailty = Frail Body + Mildly impaired Mind − Dementia; Surgical Frailty invites Pneumonia and Delirium.",
+        "mnemonic": "Cognitive frailty is a frail body with mild memory loss, but no dementia.",
         "page": "627",
         "groups": [
           {
@@ -8263,7 +8263,7 @@
       },
       {
         "title": "Kidney, cardiac, metabolic, HIV, and transplant frailty",
-        "mnemonic": "Kidney 2×, Heart 3×; Dialysis starts Higher without Gain; MELD counts after Transplant only above 35.",
+        "mnemonic": "Frail patients start dialysis earlier, without any proven gain.",
         "page": "627–629",
         "groups": [
           {
@@ -11459,7 +11459,7 @@
     "57s": [
       {
         "title": "Normal cognitive aging",
-        "mnemonic": "Slower search, intact store: Crystallized and Semantic memory stay; Fluid and Category fluency fade.",
+        "mnemonic": "The search slows with age, but the store stays. Cues bring the word back.",
         "page": "853–856",
         "groups": [
           {
@@ -11491,7 +11491,7 @@
       },
       {
         "title": "Systemic medical cognitive risks",
-        "mnemonic": "Heart, pressure, sugar, kidneys, breathing — check medical contributors to cognitive change.",
+        "mnemonic": "Heart, pressure, sugar, kidneys and breathing can all cloud thinking.",
         "page": "856–860",
         "groups": [
           {
@@ -11506,7 +11506,7 @@
       },
       {
         "title": "Reversible cognitive mimics",
-        "mnemonic": "Delirium dims consciousness; clear Blues (depression), vitamin B12, Thyroid, and anticholinergic Blockers before blaming dementia.",
+        "mnemonic": "Delirium dims consciousness. Look at mood, vitamins, thyroid and drugs before you call it dementia.",
         "page": "858, 860–862",
         "groups": [
           {
@@ -11521,7 +11521,7 @@
       },
       {
         "title": "Alzheimer criteria and biomarkers",
-        "mnemonic": "Alzheimer continuum: Twenty years silent, Two domains costing daily life, One Core 1 test confirms.",
+        "mnemonic": "Alzheimer disease is silent for 20 years or more.",
         "page": "861–862",
         "groups": [
           {
@@ -11536,7 +11536,7 @@
       },
       {
         "title": "Alzheimer neuropsychological profile",
-        "mnemonic": "Alzheimer erases the file: Recall and Recognition fail, and Cues cannot rescue.",
+        "mnemonic": "Alzheimer disease never files the memory, so cues cannot find it.",
         "page": "863, 867–868",
         "groups": [
           {
@@ -11551,7 +11551,7 @@
       },
       {
         "title": "MCI due to Alzheimer",
-        "mnemonic": "Mild means Maintained independence: One domain dips, Daily life stands.",
+        "mnemonic": "In mild cognitive impairment something slips, but daily life stands.",
         "page": "868–870",
         "groups": [
           {
@@ -11573,7 +11573,7 @@
       },
       {
         "title": "Alzheimer pharmacotherapy and care",
-        "mnemonic": "Patch and Donepezil span the map, Memantine meets Moderate — and check genetics before clearing amyloid.",
+        "mnemonic": "Memantine is for moderate and severe disease. Check the genes before an amyloid antibody.",
         "page": "869–870",
         "groups": [
           {
@@ -11588,7 +11588,7 @@
       },
       {
         "title": "Lewy body and PDD",
-        "mnemonic": "Motor first past One year = Parkinson dementia; Mind first or within One = Lewy body.",
+        "mnemonic": "Movement first by a year means Parkinson dementia. Mind first means Lewy body.",
         "page": "863, 870–872",
         "groups": [
           {
@@ -11610,7 +11610,7 @@
       },
       {
         "title": "Vascular cognitive impairment",
-        "mnemonic": "Vascular breaks the steps myth: Executive sinks, Memory floats, and small vessels crawl.",
+        "mnemonic": "Vascular dementia can creep too, and executive function suffers most.",
         "page": "863, 872–873",
         "groups": [
           {
@@ -11653,7 +11653,7 @@
       },
       {
         "title": "PPA and FTLD syndromes",
-        "mnemonic": "Halted Tau, Hollow Semantic, Alzheimer's Long-sentence Logopenic — Vertical gaze falls, Asymmetric alien limb.",
+        "mnemonic": "Nonfluent is tau, semantic is TDP, and logopenic is Alzheimer.",
         "page": "864–865, 873–874",
         "groups": [
           {
@@ -11680,7 +11680,7 @@
       },
       {
         "title": "SNAP and LATE syndromes",
-        "mnemonic": "SNAP = Shrinkage with No Amyloid; LATE = Late-80s Alzheimer look-alike.",
+        "mnemonic": "SNAP is shrinkage without amyloid. LATE looks like Alzheimer after 80.",
         "page": "874–875",
         "groups": [
           {
@@ -11695,7 +11695,7 @@
       },
       {
         "title": "Alcohol and Wernicke-Korsakoff",
-        "mnemonic": "Wernicke = Wobble, Eyes, Confusion—Thiamine now; Korsakoff = Confabulation, Only one losing Recognition and Remote.",
+        "mnemonic": "Confusion, nystagmus and ataxia in a drinker: give thiamine now.",
         "page": "865, 875–876",
         "groups": [
           {
@@ -11710,7 +11710,7 @@
       },
       {
         "title": "Creutzfeldt-Jakob prion disease",
-        "mnemonic": "Prion = Pace in months: Psychiatric start, Hyperreflexia and Saccades follow, Hospice centers care.",
+        "mnemonic": "Prion disease runs its course in months, and the care is hospice care.",
         "page": "865, 876",
         "groups": [
           {
@@ -11737,7 +11737,7 @@
       },
       {
         "title": "NPH and infectious dementias",
-        "mnemonic": "Wobbly, Wet, then Wacky = Normal pressure hydrocephalus; chronic infections spare early language.",
+        "mnemonic": "Walking and bladder fail before thinking: suspect hydrocephalus. The shunt helps walking most.",
         "page": "866, 876–877",
         "groups": [
           {
@@ -12558,7 +12558,7 @@
       },
       {
         "title": "Behavioral strategies and agitation",
-        "mnemonic": "Agree, two choices, one-two steps.",
+        "mnemonic": "Agree, offer two choices, give one step or two.",
         "page": "924–927",
         "groups": [
           {
@@ -12581,13 +12581,13 @@
       },
       {
         "title": "Early psychotropic exceptions",
-        "mnemonic": "Drugs skip the line only for three: Major Depression, Harmful Psychosis, Harmful Aggression.",
+        "mnemonic": "Drugs come early for only three: major depression, harmful psychosis, harmful aggression.",
         "page": "925",
         "groups": [
           {
             "title": "",
             "items": [
-              "Trap: distress alone, or psychosis that harms no one, does not qualify; the other exception is an emergency where severe agitation threatens safety. Non-drug care continues alongside any drug."
+              "Trap: distress alone does not qualify, and neither does psychosis that does no harm. Another exception is an emergency in which severe agitation threatens safety. Non-drug care goes on alongside any drug."
             ]
           }
         ],
@@ -13285,7 +13285,7 @@
     "63s": [
       {
         "title": "Neurodegenerative clinical approach",
-        "mnemonic": "First sign maps the site — Vertical palsy = Supranuclear, Horizontal = Corticobasal.",
+        "mnemonic": "Ask what came first. Late in the disease, all dementias look alike.",
         "groups": [
           {
             "title": "",
@@ -13302,7 +13302,7 @@
       },
       {
         "title": "DLB features and criteria",
-        "mnemonic": "Lewy bodies = Lucid-to-Lost swings, Live visions, Limb stiffness, Lash-out sleep.",
+        "mnemonic": "Lewy body dementia: alertness swings, clear visions, stiffness, dreams acted out.",
         "groups": [
           {
             "title": "",
@@ -13357,7 +13357,7 @@
       },
       {
         "title": "DLB treatment and PDD",
-        "mnemonic": "Lewy: Choline first, Neuroleptics cursed — Parkinson dementia: Post-year-1, Bradykinetic, Bilateral.",
+        "mnemonic": "In Lewy body dementia, give a cholinesterase inhibitor first and levodopa only later.",
         "groups": [
           {
             "title": "",
@@ -13395,7 +13395,7 @@
       },
       {
         "title": "Multiple system atrophy",
-        "mnemonic": "Multiple System Atrophy — Mid-50s, Sporadic Stridor & Synuclein, Autonomic first.",
+        "mnemonic": "Multiple system atrophy: early fainting, night stridor, and a mind that stays fairly clear.",
         "groups": [
           {
             "title": "",
@@ -13430,7 +13430,7 @@
       },
       {
         "title": "Behavioral variant frontotemporal dementia",
-        "mnemonic": "Behavioral frontotemporal = Bold, Blunted, Bingeing sweets, while Memory tests stay sharp.",
+        "mnemonic": "In frontotemporal dementia behavior goes first, while the memory score can stay high.",
         "groups": [
           {
             "title": "",
@@ -13460,7 +13460,7 @@
       },
       {
         "title": "Primary progressive aphasias",
-        "mnemonic": "Nonfluent = No grammar (Tau), Semantic = Sense lost (Temporal), Logopenic = Lost repetition (Alzheimer).",
+        "mnemonic": "Nonfluent loses grammar, semantic loses meaning, logopenic loses repetition.",
         "groups": [
           {
             "title": "",
@@ -13478,7 +13478,7 @@
       },
       {
         "title": "FTLD pathology and therapy",
-        "mnemonic": "Pick 3-repeat, Palsy 4-repeat — Serotonin soothes Frontotemporal behavior, Cholinesterase stirs it.",
+        "mnemonic": "A serotonin drug may calm frontotemporal behavior. A cholinesterase inhibitor can stir it up.",
         "groups": [
           {
             "title": "",
@@ -13513,7 +13513,7 @@
       },
       {
         "title": "Amyotrophic lateral sclerosis",
-        "mnemonic": "Amyotrophic = Atrophy below, Lateral sclerosis = Stiffness above.",
+        "mnemonic": "ALS brings wasting and stiffness together.",
         "groups": [
           {
             "title": "",
@@ -13531,7 +13531,7 @@
       },
       {
         "title": "Corticobasal, supranuclear palsy, spinocerebellar ataxia",
-        "mnemonic": "Corticobasal clutches an alien limb — Palsy pivots backward, downward Hummingbird gaze — Longer ataxia repeats strike earlier.",
+        "mnemonic": "Corticobasal has the alien limb. Supranuclear palsy falls backward and cannot look down.",
         "groups": [
           {
             "title": "",
@@ -13560,7 +13560,7 @@
       },
       {
         "title": "Geriatric epilepsy and head injury",
-        "mnemonic": "Lobar bleed = Amyloid seizure — Minimal fall = Subdural.",
+        "mnemonic": "A lobar bleed points to amyloid. Even a trivial fall can leave a subdural.",
         "groups": [
           {
             "title": "",
@@ -13755,7 +13755,7 @@
       },
       {
         "title": "Antidepressant prescribing principles",
-        "mnemonic": "Major, not minor; placebo is powerful; no magic dose.",
+        "mnemonic": "Drugs help major depression, not minor. There is no magic dose.",
         "page": "1012, 1014–1015",
         "groups": [
           {
@@ -13820,7 +13820,7 @@
       },
       {
         "title": "ECT and suicide safety",
-        "mnemonic": "Electroconvulsive therapy works best; always ask suicidal thoughts, intent, plan, and guns.",
+        "mnemonic": "ECT works best. Always ask about suicidal thoughts, intent, plan and guns.",
         "page": "1013–1014, 1018–1019",
         "groups": [
           {
@@ -14324,7 +14324,7 @@
     "68s": [
       {
         "title": "Chronic pain classification and sensitization",
-        "mnemonic": "Peripheral Pumps up pain (Hyperalgesia); Central Converts touch to pain (Allodynia); Angina is Nociceptive.",
+        "mnemonic": "Hyperalgesia is too much pain from a pinprick. Allodynia is pain from a touch.",
         "page": "1055–1058",
         "groups": [
           {
@@ -14347,7 +14347,7 @@
       },
       {
         "title": "Pain history, dementia care, and joint exam",
-        "mnemonic": "Ask First, PAINAD Five when Words fail; Bursitis hurts Active (spares Passive), Arthritis locks Both.",
+        "mnemonic": "Ask first; if words fail, use PAINAD. Bursitis hurts on active, not passive, movement.",
         "page": "1058",
         "groups": [
           {
@@ -14385,7 +14385,7 @@
       },
       {
         "title": "Unidimensional and multidimensional scales",
-        "mnemonic": "Veto the Visual line (VAS); go Vertical (NRS), Thermometer (IPT), or Color (CAS) — all Visual tools need Vision.",
+        "mnemonic": "Skip the visual line. Choose the vertical number scale or the pain thermometer.",
         "page": "1058–1059",
         "groups": [
           {
@@ -14408,7 +14408,7 @@
       },
       {
         "title": "Aging pharmacokinetics and opioid start",
-        "mnemonic": "Quarter-to-Half Immediate, Laxative Always — Reassess 1–4 wk, Pause at 50 MME, Stay under 90.",
+        "mnemonic": "Start opioids low. Start the laxative with them.",
         "page": "1059–1060",
         "groups": [
           {
@@ -14436,7 +14436,7 @@
       },
       {
         "title": "Opioid choice, hyperalgesia, and surgery",
-        "mnemonic": "Avoid Patching the Naive; More Opioid + More Pain = Hyperalgesia; O₂ hides CO₂ after Surgery.",
+        "mnemonic": "No fentanyl patch for a naive patient. More opioid with more pain means hyperalgesia.",
         "page": "1060–1062",
         "groups": [
           {
@@ -14465,7 +14465,7 @@
       },
       {
         "title": "Acetaminophen and NSAID ceilings",
-        "mnemonic": "Four grams caps All Acetaminophen (2–3 in Liver); Indomethacin & Ketorolac = Out; creatinine clearance <30 = No systemic NSAID.",
+        "mnemonic": "The ceiling for acetaminophen is 4000 mg a day, from all sources together.",
         "page": "1062–1063",
         "groups": [
           {
@@ -14488,7 +14488,7 @@
       },
       {
         "title": "Adjuvant antidepressants, anticonvulsants, topicals",
-        "mnemonic": "Kidney <30 bans Duloxetine; <60 cuts Gabapentin and bans Baclofen; Carbamazepine checks Sodium, Counts, and HLA.",
+        "mnemonic": "Creatinine clearance under 30: no duloxetine. Under 60: less gabapentin, and no baclofen either.",
         "page": "1063–1065",
         "groups": [
           {
@@ -14537,7 +14537,7 @@
       },
       {
         "title": "Spine blocks, fractures, and joint injections",
-        "mnemonic": "80% relief burns the Nerve; >66% height loss bars Cement; <3 months caps Joint Steroids.",
+        "mnemonic": "If a nerve block takes away 80% of the pain, burn the nerve.",
         "page": "1065–1067",
         "groups": [
           {
@@ -14553,7 +14553,7 @@
       },
       {
         "title": "Orofacial blocks and behavioral care",
-        "mnemonic": "MRI before Facial Block (V2/V3/Occipital/Sphenopalatine); Aquatic, CBT, and Mindfulness spare Pills.",
+        "mnemonic": "Scan the brain before you block a facial nerve.",
         "page": "1067–1068",
         "groups": [
           {
@@ -21534,7 +21534,7 @@
     "99s": [
       {
         "title": "Diabetes diagnosis and screening",
-        "mnemonic": "Age Doesn't Move the Gauge — Repeat the High Test",
+        "mnemonic": "Age does not change the cutoffs. If two tests disagree, repeat the high one.",
         "groups": [
           {
             "title": "",
@@ -21563,7 +21563,7 @@
       },
       {
         "title": "Diabetes aging and prevention",
-        "mnemonic": "Fasting Creeps, Post-Load Crawls — Lifestyle Laps Metformin Over Sixty",
+        "mnemonic": "With age, sugar clears slowly after a glucose load. After 60, lifestyle beats metformin.",
         "groups": [
           {
             "title": "",
@@ -21601,7 +21601,7 @@
       },
       {
         "title": "Diabetes evaluation and cognition",
-        "mnemonic": "Silent Sugar, Frontal Fog — Hunt Organ Damage at Diagnosis",
+        "mnemonic": "Diabetes is silent for years, so look for organ damage at diagnosis.",
         "groups": [
           {
             "title": "",
@@ -21641,7 +21641,7 @@
       },
       {
         "title": "Individualized glycemic goals",
-        "mnemonic": "Function Sets the Ceiling — Lows Lift the Floor",
+        "mnemonic": "Health sets the A1C ceiling. Drugs that cause lows also need a floor.",
         "groups": [
           {
             "title": "",
@@ -21691,7 +21691,7 @@
       },
       {
         "title": "Cardiovascular and microvascular care",
-        "mnemonic": "Fast Statins, Spared Pupil, Macula Shots for Sight",
+        "mnemonic": "Statins pay off within 1 to 2 years.",
         "groups": [
           {
             "title": "",
@@ -21727,7 +21727,7 @@
       },
       {
         "title": "Monitoring exercise and nutrition",
-        "mnemonic": "Move Three Days, Never Skip Three — Feed the Frail, Trim the Fit",
+        "mnemonic": "Never rest more than 2 days in a row.",
         "groups": [
           {
             "title": "",
@@ -21752,7 +21752,7 @@
       },
       {
         "title": "Diabetes drugs and simplification",
-        "mnemonic": "Organs Over Sugar — Morning Basal Drops Small Meals",
+        "mnemonic": "Choose drugs for the heart and kidney, and avoid the ones that cause lows.",
         "groups": [
           {
             "title": "",
@@ -21809,7 +21809,7 @@
       },
       {
         "title": "Hyperglycemic crises and hospice",
-        "mnemonic": "High and Dry Without Ketones — Salt First, Simplify at Hospice",
+        "mnemonic": "Hyperosmolar coma is high and dry, without ketones. Salt and water come first.",
         "groups": [
           {
             "title": "",
@@ -21860,7 +21860,7 @@
       },
       {
         "title": "Israeli community hypoglycemia care",
-        "mnemonic": "Fifteen Grams, Fifteen Minutes — Zero by Mouth If Swallowing Fails",
+        "mnemonic": "Fifteen grams of sugar, then test again after fifteen minutes.",
         "groups": [
           {
             "title": "",
@@ -22966,7 +22966,7 @@
     "105s": [
       {
         "title": "Pneumonia epidemiology and risks",
-        "mnemonic": "Silent Sips, Triple Toll — microaspiration hits up to half; mortality triples past 85.",
+        "mnemonic": "Silent sips bring pneumonia. After 85 it kills three times as often.",
         "page": "1680",
         "groups": [
           {
@@ -22988,7 +22988,7 @@
       },
       {
         "title": "Pneumonia pathogens and HAP",
-        "mnemonic": "Pneumococcus leads, age adds gram-negatives, and hospital day 5 flips to resistant bugs.",
+        "mnemonic": "Pneumococcus leads. After day 5 in the hospital, expect resistant germs.",
         "page": "1683",
         "groups": [
           {
@@ -23003,7 +23003,7 @@
       },
       {
         "title": "Resistant pneumonia risk scores",
-        "mnemonic": "Zero Shorr points lower suspicion for drug resistance but do not rule it out (84% negative predictive value).",
+        "mnemonic": "Zero Shorr points lower the suspicion of resistance, but do not rule it out.",
         "page": "1682–1684",
         "groups": [
           {
@@ -23035,7 +23035,7 @@
       },
       {
         "title": "Atypical geriatric pneumonia",
-        "mnemonic": "Breath and Brain beat Fever and Film — watch respiratory rate and consciousness.",
+        "mnemonic": "Fast breathing and confusion tell you more than fever.",
         "page": "1684",
         "groups": [
           {
@@ -23050,7 +23050,7 @@
       },
       {
         "title": "Pneumonia severity and admission",
-        "mnemonic": "PSI class III or CURB-65 score 2 → admit (or short-stay unit); for intensive care risk, SCAP scores arterial pH <7.30 highest (13 points).",
+        "mnemonic": "Admit at PSI class III or a CURB-65 of 2.",
         "page": "1686–1687",
         "groups": [
           {
@@ -23102,7 +23102,7 @@
       },
       {
         "title": "Empiric CAP regimens",
-        "mnemonic": "Ask Severity and Frailty first; avoid fluoroquinolones when tuberculosis lurks.",
+        "mnemonic": "Ask about severity and frailty first. No fluoroquinolone if tuberculosis is possible.",
         "page": "1688–1689",
         "groups": [
           {
@@ -23124,7 +23124,7 @@
       },
       {
         "title": "Directed resistant HAP therapy",
-        "mnemonic": "Ertapenem stops beta-lactamase bugs, skips Pseudomonas; ceftazidime and cefepime catch Pseudomonas instead.",
+        "mnemonic": "Ertapenem misses Pseudomonas. Ceftazidime and cefepime catch it.",
         "page": "1688",
         "groups": [
           {
@@ -23146,7 +23146,7 @@
       },
       {
         "title": "Pneumonia duration, failure, and prevention",
-        "mnemonic": "Five-to-seven-day cure, three-to-four-day fail means fivefold death; sit out twenty minutes day one.",
+        "mnemonic": "Treat for 5 to 7 days. Get the patient out of bed on the first day.",
         "page": "1690–1691",
         "groups": [
           {
@@ -23189,7 +23189,7 @@
       },
       {
         "title": "Tuberculosis screening and LTBI",
-        "mnemonic": "Under ten, test again at two weeks; blood tests spot infection, never latent versus active.",
+        "mnemonic": "Under 10 mm, test again after 2 weeks. The blood test cannot tell latent from active.",
         "page": "1693",
         "groups": [
           {
@@ -23211,7 +23211,7 @@
       },
       {
         "title": "Active tuberculosis regimens",
-        "mnemonic": "Two-then-four months makes six, nine if cavitary-positive or no pyrazinamide; ethambutol spares the liver.",
+        "mnemonic": "Four drugs for 2 months. Then two drugs for 4 more.",
         "page": "1694–1696",
         "groups": [
           {
