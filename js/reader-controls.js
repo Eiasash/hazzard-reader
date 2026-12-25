@@ -87,6 +87,7 @@ window.HazzardControls=(()=>{
       const row=document.createElement('button');
       row.type='button';row.className='sheet-row';row.dir='auto';
       row.textContent=option.text;row.disabled=option.disabled;
+      if(option.dataset.colour){const dot=document.createElement('span');dot.className='sheet-colour-dot';dot.dataset.colour=option.dataset.colour;row.prepend(dot);}
       if(option.selected)row.setAttribute('aria-current','true');
       row.onclick=()=>{
         dialog.close();

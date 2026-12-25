@@ -9,7 +9,7 @@
 .flashcard-position {font-size:var(--type-small);white-space:nowrap}
 #flashcardFront {
   margin:0 0 var(--heading-gap);color:var(--ink);
-  font:700 var(--small-size)/var(--small-line) var(--ui)
+  font:600 var(--page-size)/var(--page-line) var(--ui)
 }
 #flashcardAnswer {
   border-block-start:1px solid var(--line);padding-block-start:8px;
@@ -62,27 +62,3 @@
 #flashcardBack { white-space: pre-line; }
 #flashcardFront,#flashcardBack,#dailyMemoryHook [dir=auto]{text-align:start}
 #dailyMemoryHook:not([hidden]){padding:1rem;margin-block:1rem;background:var(--surface);border:1px solid var(--rule);border-radius:.6rem}
-
-.flashcard-undo:not([hidden]) {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: .5em;
-  margin-block: .35em .5em;
-  padding: .2em .65em;
-  border: 1px solid var(--rule);
-  border-radius: calc(8px * var(--fs, 1));
-  background: var(--surface);
-  font-size: var(--type-label);
-}
-
-.flashcard-undo button {
-  min-block-size: 44px;
-  min-inline-size: 44px;
-  padding: .3em .85em;
-  font: 600 var(--type-label)/1.2 var(--ui);
-  color: var(--accent);
-  background: var(--accent-soft);
-  border: 1px solid var(--accent);
-  border-radius: calc(8px * var(--fs, 1));
-}

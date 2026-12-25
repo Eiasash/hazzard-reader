@@ -259,3 +259,31 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 @media(max-width:999px),(pointer:coarse){
   html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }
+
+.directory-filter-trigger {display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;text-align:start;padding:10px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+.directory-filter-trigger small {font:400 13px/1.35 var(--ui);color:var(--muted)}
+.directory-filter-body {display:flex;flex-direction:column;gap:12px;padding-inline:12px}
+.directory-filter-body h3 {margin:12px 0 0;color:var(--title);font:700 var(--page-size)/1.35 var(--ui)}
+.directory-filter-done {margin:12px}
+.question-modes {flex-wrap:nowrap}
+.question-modes>button {min-inline-size:0;padding-inline:6px;flex:1 1 auto}
+
+.question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.question-tests a {border:1px solid var(--line);border-radius:var(--radius);justify-content:center;padding:6px;font-weight:400}
+#statsViewport .question-modes>button {min-inline-size:0;padding-inline:6px;font-size:13px}
+
+.directory-filter-trigger {position:relative;padding-inline-end:30px}
+.directory-filter-trigger::after {content:"›";position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);font-size:23px}
+
+body #readerViewport .question-modes:not([hidden]) {display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-start}
+body #readerViewport .question-modes>button:not([hidden]) {font:500 13px/1.35 var(--ui)!important;padding-inline:6px!important;white-space:nowrap;min-inline-size:0!important;flex:0 1 auto!important}
+body #readerViewport .question-tests a {font:500 var(--type-control)/1.35 var(--ui);min-inline-size:0}
+
+body #readerViewport .question-tests {margin-block:10px}
+body #readerViewport .question-tests a {color:var(--ink)}
+.directory-filter-sheet .directory-narrow {display:grid;gap:0}
+body .directory-filter-sheet .directory-narrow .directory-topic-line {border:0!important;border-block-start:1px solid var(--line)!important;border-radius:0!important;min-block-size:44px!important;padding-inline:0;background:transparent!important;color:var(--ink);justify-content:space-between;font-weight:400}
+body .directory-filter-sheet .directory-narrow .directory-topic-selection {color:var(--muted);font-weight:400}
+.directory-year-sheet .sheet-row[data-selected] {background:var(--next)}
+
+body #readerViewport .directory-filter-sheet .directory-narrow .directory-topic-line::before {display:none!important;content:none!important}

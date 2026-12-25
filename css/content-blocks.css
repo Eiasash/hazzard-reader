@@ -370,3 +370,27 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   min-height:44px;width:fit-content;padding:0 2px;border:0;background:none;
   color:var(--blue);font:600 13px/19px var(--ui);
 }
+
+/* Use normal list and paragraph spacing around standalone reading boxes. */
+#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
+#copy :is(.study-current-practice,.mistake-trap) + :is(p,ul,ol) {margin-block-start:var(--prose-gap)}
+#copy .reading-actions-only {margin-block-end:4px}
+#copy .reading-actions-only .reading-table-subject {position:absolute}
+#copy .reading-media-footer {align-items:center;gap:4px 12px}
+
+#copy .reading-table-title.reading-actions-only .reading-table-subject {display:none}
+#copy .reading-table-title.reading-actions-only {min-height:36px}
+#copy table.visual-grid[data-grouped-rows] :is(td,th)[hidden] {display:none!important}
+#copy table.visual-grid[data-grouped-rows] tr[data-group-band] td {font-weight:700;background:var(--table-head);color:var(--title)}
+
+.box-initial {text-transform:uppercase}
+.inline-cite-group .bracket-inner-space {display:inline-block;inline-size:0;overflow:hidden;white-space:pre}
+
+#copy[data-summary-mode=quick] #study-key-numbers {margin-block-start:0;padding-block-start:0}
+#copy[data-summary-mode=quick] #study-key-numbers .reading-table-frame:first-of-type {margin-block-start:0}
+body #copy .reading-media-footer button.reading-book-table {border:0!important;background:transparent!important;box-shadow:none!important;color:var(--blue);font-weight:500}
+body #copy .reading-media-footer button.reading-book-table::before {display:none!important;content:none!important}
+
+#copy .chapter-syllabus-status {font:500 13px/18px var(--ui);color:var(--muted);margin:0 0 10px}
+
+body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!important;color:var(--muted);margin:0 0 10px}

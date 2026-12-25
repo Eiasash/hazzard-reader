@@ -1098,6 +1098,7 @@ window.HazzardReading = (() => {
         const node=walker.currentNode,n=Math.min(len,node.length);node.deleteData(0,n);len-=n;
       }
       el.classList.add('mistake-trap');el.prepend(meta('strong','trap-label','Exam trap'));
+      HazzardChapterContent.capitalizeBoxStart(el);
     }
   }
 

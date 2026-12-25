@@ -653,7 +653,7 @@ window.HazzardEvidence = (() => {
   // sections outline takes the place of the phone's Sections strip.
   function backControl(host) {
     let control=document.querySelector('.exam-return');
-    if(new URL(location.href).searchParams.get('examBack')!=='1'){
+    if(new URL(location.href).searchParams.get('examBack')!=='1'||!new URL(location.href).searchParams.has('chapter')){
       control?.remove();return;
     }
     if(!control){

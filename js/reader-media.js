@@ -492,6 +492,12 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   const bookmark=bar.querySelector('.table-bookmark');
   if(bookmark)bar.prepend(bookmark);
   title.append(bar,subject);
+  const previous=neighbor(wrap,'previousElementSibling');
+  if(previous?.matches('h2,h3,h4,p:has(>strong:only-child)')&&
+     tableText(previous).trim()===display.trim()&&!subject.matches('[data-marked],:has([data-marked])')){
+    subject.classList.add('sr-only');
+    title.classList.add('reading-actions-only');
+  }
   wrap.prepend(title);
   if(source&&subject!==source){
     source.dataset.tableHeadingCopy='';
@@ -619,9 +625,34 @@ function separateRowLocator(label){
   }
   return parts.slice(0,-1).map(tableText).join(' ');
 }
+function groupRepeatedTableLabels(table){
+  for(const body of table.tBodies){
+    const rows=[...body.rows].filter(row=>!row.hidden&&!row.hasAttribute('data-table-heading-copy'));
+    const columns=rows[0]?.cells.length||0;
+    if(columns<3||rows.some(row=>row.cells.length!==columns||[...row.cells].some(cell=>cell.rowSpan!==1||cell.colSpan!==1)))continue;
+    const groups=[];
+    for(const row of rows){
+      const cell=row.cells[0],label=tableText(cell);
+      if(groups.at(-1)?.label===label)groups.at(-1).rows.push(row);
+      else groups.push({label,rows:[row]});
+    }
+    if(groups.some(g=>!g.label)||!groups.some(g=>g.rows.length>1)||
+       groups.some(g=>g.rows.slice(1).some(row=>row.cells[0].matches('[data-marked],[data-mark-key],:has([data-marked],[data-mark-key])'))))continue;
+    table.dataset.groupedRows='';
+    for(const row of table.tHead?.rows||[])if(row.cells.length===columns)row.cells[0].hidden=true;
+    for(const group of groups){
+      const first=group.rows[0],band=document.createElement('tr');
+      band.dataset.groupBand='';
+      const header=first.cells[0];header.colSpan=columns-1;
+      header.classList.add('row-band');band.append(header);first.before(band);
+      for(const row of group.rows.slice(1))row.cells[0].hidden=true;
+    }
+  }
+}
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
+  groupRepeatedTableLabels(table);
 
   const cells=row=>[...row.cells].filter(c=>!c.matches('[hidden],.reading-source-former'));
   const rows=[...table.tBodies].flatMap(body=>[...body.rows]);
@@ -640,6 +671,7 @@ function layoutGrid(table){
   if(keyNumberGrid)table.dataset.keyNumberGrid='';
   if(keyNumbers||fields.every(x=>!x))table.dataset.omitHead='';
   let carry='',span=0;
+  const namedFields=new Set();
   for(const row of rows){
     const shown=cells(row);
     if(!shown.length)continue;
@@ -653,12 +685,14 @@ function layoutGrid(table){
       }
       cellList(cell);
       const heading=cell.querySelector(':scope > strong:only-child');
-      if(single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
+      if(row.hasAttribute('data-group-band')||single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
         cell.classList.add('row-band');
-      }else if(col===0&&columns>1&&!cell.querySelector('br,p,ul,ol')){
+      }else if(!table.hasAttribute('data-grouped-rows')&&col===0&&columns>1&&!cell.querySelector('br,p,ul,ol')){
         cell.classList.add('row-name');
       }else if(fields[col]){
-        cell.dataset.column=fields[col];
+        const label=fields[col];
+        cell.dataset.column=namedFields.has(col)?label.replace(/\s+\([^()]+\)\s*$/u,'').replace(/\s+\[[^\[\]]+\]\s*$/u,''):label;
+        namedFields.add(col);
       }
       if(single&&cell.querySelector(':scope>strong:first-child + ul'))cell.firstElementChild.classList.add('row-band');
       const title=cell.matches('.row-name,.row-band')&&separateRowLocator(cell);
@@ -782,7 +816,7 @@ function fitReadingGrid(table){
 }
 function previewRows(box,grid){
   const rows=[...grid.tBodies].flatMap(body=>[...body.rows]);
-  const entries=rows.filter(row=>!row.hidden&&(!row.hasAttribute('data-table-heading-copy')||
+  const entries=rows.filter(row=>!row.hidden&&!row.hasAttribute('data-group-band')&&(!row.hasAttribute('data-table-heading-copy')||
     row.matches('[data-mark-key],[data-marked],.reading-revealed-target')||row.querySelector('[data-mark-key],[data-marked]')));
   if(entries.length<=8)return;
   const he=box.dir==='rtl';
@@ -791,6 +825,7 @@ function previewRows(box,grid){
   const more=visualAction(all,'reading-more-rows',()=>expand(!box.hasAttribute('data-expanded')));
   more.dataset.readerMetadata='table';
   for(const row of entries.slice(6))row.dataset.extraRow='';
+  for(const row of rows.filter(row=>row.hasAttribute('data-group-band')))if(row.nextElementSibling?.hasAttribute('data-extra-row'))row.dataset.extraRow='';
   function expand(open){
     box.toggleAttribute('data-expanded',open);
     more.setAttribute('aria-expanded',String(open));
@@ -799,7 +834,7 @@ function previewRows(box,grid){
     if(!open&&more.getBoundingClientRect().bottom<readingTopEdge())more.scrollIntoView({block:'center'});
   }
   more.setAttribute('aria-expanded','false');
-  box.append(more);
+  readingMediaFooter(box).append(more);
 }
 function revealRow(node){
   const box=node?.closest?.('.reading-table-frame:not([data-expanded])');
@@ -872,7 +907,7 @@ function mountFigure(figure){
   // Use an explicit diagram label immediately before the vector as its heading.
   // Move the authored node so its bookmarks and highlights stay on the same words.
   const flowTitle=figure.matches('.study-diagram')&&image.matches('svg')&&/^(?:Flowchart|תרשים זרימה)$/u.test(title)&&
-    lead===titleOf(before)&&(/^(?:Pathway|Algorithm|Flowchart)\s+[—–-]\s+\S/iu.test(lead)||/\b(?:flow|flowchart|pathway|algorithm)$/iu.test(lead));
+    lead===titleOf(before)&&!!lead;
   if(flowTitle)title=lead;
   const bare=title.match(/^figure\s+\d+[-–.]\s*\d+[a-z]?\.?$/i)?.[0];
   if(bare&&image.matches('img')){
@@ -1094,7 +1129,7 @@ function mountReadingTable(parts,order){
   wrap.append(...rest);
   for(const photo of photos)aliasTableImage(photo,grid,wrap);
   if(grid){
-    if(photos.length&&/^\d+$/.test(reader.cid))printedNotes(grid,wrap,number);
+    if(/^\d+$/.test(reader.cid))printedNotes(grid,wrap,number);
     if(number==='46-2')for(const row of grid.rows)
       if(/^\(table continues on p\. 694\)$/i.test(tableText(row)))row.dataset.tableHeadingCopy='';
     if(number==='figure-46-1'||number==='figure-46-2')formatWoundFigure(grid);
@@ -1132,7 +1167,7 @@ function linkSummaryTables(copy,mounted,book,order){
     const original=full.get(number),grid=original?.grid||summaryProjection(copy,partner,book,number,order);
     if(!grid)continue;
     const control=visualAction(labelFor(number),'reading-book-table',()=>showTable(grid));
-    control.dataset.readerMetadata='table';partner.wrap.append(control);
+    control.dataset.readerMetadata='table';readingMediaFooter(partner.wrap).append(control);
     if(original&&!original.wrap.querySelector('[data-marked]')){
       original.wrap.hidden=true;original.wrap._pairedControl=control;
     }

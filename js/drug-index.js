@@ -96,19 +96,17 @@ window.HazzardDrugs = (() => {
     if (titleHeading) titleHeading.hidden = true;
     const panel = el('section', '', 'drug-directory-layout'); panel.dataset.readerMetadata = 'drugs';
     panel.innerHTML = '<div class="drug-directory-content"><input id="drugSearch" type="search" aria-label="Search medicines and classes" placeholder="Medicine or class">' +
-      '<div id="drugKind" class="choice-chips" role="group" aria-label="Show entries"><button type="button" data-kind="drug">Medicines</button><button type="button" data-kind="class">Classes</button></div>' +
       '<p id="drugStatus" role="status" aria-live="polite">Loading medicines…</p><div id="drugResults"></div></div>'+
       '<div class="drug-letter-rail" hidden><nav id="drugLetters" aria-label="Medicines A–Z"></nav><output class="drug-letter-bubble" aria-hidden="true" hidden></output></div>';
     copy.prepend(panel);
-    const input = panel.querySelector('#drugSearch'), kind = panel.querySelector('#drugKind');
+    const input = panel.querySelector('#drugSearch');
     const status = panel.querySelector('#drugStatus'), results = panel.querySelector('#drugResults');
     const params = new URL(location.href).searchParams;
     copy.dataset.drugRoute=routeKey(params);
     input.value = params.get('drugSearch') || '';
-    let selectedKind = ['drug', 'class'].includes(params.get('drugKind')) ? params.get('drugKind') : 'all';
     function remember(id) {
       const url = new URL(location.href);
-      for (const [key, value] of [['drugSearch', input.value], ['drugKind', selectedKind === 'all' ? '' : selectedKind], ['drug', id || '']]) {
+      for (const [key, value] of [['drugSearch', input.value], ['drugKind', ''], ['drug', id || '']]) {
         if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
       }
       copy.dataset.drugRoute=routeKey(url.searchParams);
@@ -522,8 +520,8 @@ window.HazzardDrugs = (() => {
       if(!data)return;
       // Every row carries its own brands, so the typed words count alone here; a listed name (Aredia) still stands for its medicine.
       const query=HazzardSearchTerms.compile(input.value),index=query.text?terms():null;
-      const matches=data.entries.filter(e=>(selectedKind==='all'||selectedKind===e.kind)&&(!index||query.test(index.get(e.id),!query.named)));
       const selectedID=new URL(location.href).searchParams.get('drug');
+      const matches=data.entries.filter(e=>(query.text||e.kind==='drug'||e.id===selectedID)&&(!index||query.test(index.get(e.id),!query.named)||e.id===selectedID));
       const restoreDrug=history.state?.hazzardDrugState?.drugId===selectedID?history.state.hazzardDrugState:null;
       const groups=new Map(),jumps=document.createDocumentFragment();
       batchFor.clear();
@@ -601,14 +599,11 @@ window.HazzardDrugs = (() => {
         const retry=el('button','Retry');retry.onclick=open;results.replaceChildren(retry);
       }
     }
-    function paintFilter(){for(const chip of kind.querySelectorAll('[data-kind]'))chip.setAttribute('aria-pressed',String(chip.dataset.kind===selectedKind));}
-    kind.onclick=event=>{const chip=event.target.closest('[data-kind]');if(!chip)return;clearTimeout(searchTimer);searchTimer=0;selectedKind=selectedKind===chip.dataset.kind?'all':chip.dataset.kind;paintFilter();remember('');render();};
     input.oninput=()=>{
       if(!input.value.trim())filtered.clear();
       clearTimeout(searchTimer);searchTimer=setTimeout(()=>{searchTimer=0;remember('');render();},120);
     };
     HazzardControls.field(input,flushSearch);
-    paintFilter();
     copy._drugsRemember=rememberOpenDrug;
     copy._drugsFlush=flushSearch;
     copy._drugsRestore=async(openKeys)=>{

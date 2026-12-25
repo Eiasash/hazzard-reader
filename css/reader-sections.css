@@ -25,7 +25,7 @@
   html[data-initial-chapter] body, body.with-section-outline { --reader-outline-width: clamp(196px, 17vw, 256px); }
   .section-outline-slot:not([hidden]) {
     position:sticky;z-index:3;block-size:0;
-    inset-block-start:var(--active-header-height,48px);pointer-events:none;
+    inset-block-start:17px;pointer-events:none;
   }
   #readerSectionOutline:not([hidden]) {
     display: flex;
@@ -34,7 +34,7 @@
     inset-block-start:0;pointer-events:auto;
     inline-size:var(--reader-outline-width);box-sizing:border-box;
     block-size:calc(var(--vv-height,100dvh) - var(--active-header-height,48px) - var(--tabs-height) - var(--update-gap,0px));
-    padding: 14px 12px 8px;
+    padding: 0 12px 8px;
     border-inline-end: 1px solid var(--rule);
     background: var(--surface);
   }

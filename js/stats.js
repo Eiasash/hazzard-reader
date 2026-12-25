@@ -160,7 +160,7 @@ window.HazzardStats=(()=>{
     const detail=document.createElement('small');
     detail.className='meta';
     detail.textContent='Subspecialty '+ratio(subspecialty.answered,subspecialty.total)+' · Basic track '+ratio(basic.answered,basic.total);
-    host.querySelector('#progressCard').after(detail);
+    reading.append(detail);
     groupFigures(host);groupFigures(reading);
   }
   // Expected exam questions lost: exam weight times the chance of missing, starting
@@ -313,7 +313,7 @@ window.HazzardStats=(()=>{
     return rankChapters(rows,examShares,examShareOrder?.length?examShareOrder:ids);
   }
   function topicRow(r,href){
-    const rate=firstTry(r),note=[ratio(r.answered,r.total),rate.enough?rate.label:'',r.misses.length+' to redo'].filter(Boolean).join(' · ');
+    const rate=firstTry(r),note=[ratio(r.answered,r.total),rate.enough?rate.label:'',r.misses.length?r.misses.length+' to redo':''].filter(Boolean).join(' · ');
     const body='<span dir="auto">'+esc(r.name)+'</span><small>'+esc(note)+'</small>';
     return href?'<a class="topic-performance-row" href="'+esc(href)+'">'+body+'</a>':
       '<div class="topic-performance-row">'+body+'</div>';
@@ -354,8 +354,8 @@ window.HazzardStats=(()=>{
       page.innerHTML=recovery()+
         '<section id="stats-overview"></section>'+
         '<section class="practice-card" id="questions" aria-label="All questions">'+
-        '<div class="question-tests"><a class="test-config-link" data-timed-test href="?chapter=mock&amp;n=20">'+HazzardIcon('clock')+'Create a test</a>'+
-        '<a class="test-config-link" href="?chapter=mock&amp;simulation=1">'+HazzardIcon('calendar')+'Full past papers</a></div>'+
+        '<div class="question-tests"><a class="test-config-link" href="?chapter=mock&amp;simulation=1">'+HazzardIcon('calendar')+'Past papers</a>'+
+        '<a class="test-config-link" data-timed-test href="?chapter=mock&amp;n=20">'+HazzardIcon('clock')+'Create a test</a></div>'+
         '<div data-bank></div></section><section id="stats-reading" hidden></section>';
       overview(host.querySelector('#stats-overview'),host.querySelector('#stats-reading'),m);
       await HazzardPracticeDirectory.studySections(host,m,signal);

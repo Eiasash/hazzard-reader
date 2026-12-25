@@ -72,12 +72,9 @@ async function refreshLibraryMarks(){
       HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats()
     ]);
     if(reader.currentView!=='library')return;
-    const model=HazzardStats.model(stats),choice=HazzardStats.poolChoice();
+    const model=HazzardStats.model(stats),choice={...HazzardStats.poolChoice(),kind:'past',track:HazzardScreenResume.get('questions:bank')?.track||'Subspec'};
     $('#chapterPool')?.remove();
-    if(chapterSort==='yield'){
-      const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());
-      pool.id='chapterPool';$('#chapterSortChoices').after(pool);
-    }
+
     const counted=[];
     for(const row of rows){
       const key=row.dataset.chapterRow;
@@ -210,7 +207,7 @@ function libraryQuestionFilter(active){
     libraryQuestions={visit,state,button};
   }
   const {button}=libraryQuestions;
-  if(librarySearch.scopes.length&&!librarySearch.scopes.includes('question'))button.remove();
+  if(librarySearch.scopes.length!==1||librarySearch.scopes[0]!=='question'){button.remove();libraryQuestions.state.unansweredOnly=false;}
   else if(!button.isConnected)$('#librarySearchScope').after(button);
 }
 function refreshQuestionMenus(){
@@ -299,20 +296,17 @@ function renderLibraryHits(rows,host,groups){
           if(row.title){link.title=row.title;tag.setAttribute('aria-label',row.source+' · '+row.title);}
           const snippet=notebookElement('span','search-snippet');
           const {at,length}=row.hit,text=row.text;
-          if(row.tableCaption){
-            snippet.dir=snippetDirection(text);
-            snippet.classList.add('search-table-caption');
-            snippet.textContent=text;
-          }else{
-            const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
-            // Include the words following a Latin medicine name in a Hebrew sentence.
-            snippet.dir=snippetDirection(text.slice(start,end));
-            // Isolate context so bidi reordering cannot move the match behind the ellipsis.
-            const before=notebookElement('bdi','',(start?'…':'')+text.slice(start,at));
-            const after=notebookElement('bdi','',text.slice(at+length,end)+(end<text.length?'…':''));
-            const mark=notebookElement('mark','',text.slice(at,at+length));
-            mark.dir='auto';
-            snippet.append(before,mark,after);
+          if(row.stem)snippet.append(notebookElement('span','search-question-stem',row.stem));
+          snippet.dir=snippetDirection(text);
+          if(row.tableCaption)snippet.classList.add('search-table-caption');
+          if(!length)snippet.append(document.createTextNode(text));
+          else{
+            let start=row.tableCaption||row.titleMatch?0:Math.max(0,at-35),end=row.tableCaption||row.titleMatch?text.length:Math.min(text.length,at+length+110);
+            while(start>0&&!/\s/u.test(text[start-1]))start--;
+            while(end<text.length&&!/\s/u.test(text[end]))end++;
+            const sentence=[...text.slice(0,at).matchAll(/[.!?]\s+/gu)].at(-1);
+            if(!row.titleMatch&&!row.tableCaption&&sentence&&at-(sentence.index+sentence[0].length)<70)start=sentence.index+sentence[0].length;
+            snippet.append((start?'…':'')+text.slice(start,at),notebookElement('mark','',text.slice(at,at+length)),text.slice(at+length,end)+(end<text.length?'…':''));
           }
           link.append(tag,snippet);item.append(link);batch.append(item);
         }
@@ -410,15 +404,14 @@ async function searchChapters(groups){
     if(!wants('summary')&&!wants('book'))return;
     const preferred=term.named?.chapter;
     for(const entry of orderedChapters){
-      const base=String(entry.number),text=notebookTitle(base),study=base==='law'?'laws':base==='articles'?base:base+'s';
+      const base=String(entry.number),text=notebookTitle(base).replace(/^Ch\.\s*\d+\s*·\s*/i,''),study=base==='law'?'laws':base==='articles'?base:base+'s';
       const exactNumber=chapterOnly&&base===String(Number(chapterNumber));
-      let queryHit=exactNumber?HazzardSearchTerms.compile(base).match(text,true,false):match(text,true);
-      if(preferred===base&&(!queryHit||queryHit.partial))queryHit={at:0,length:text.length,exact:true,guess:term.named.guess};
+      let queryHit=exactNumber?{at:0,length:0,exact:true}:match(text,true);
       if(!queryHit&&term.words.length===1&&term.text.length>=5){
         const word=[...text.matchAll(/\p{L}+/gu)].find(m=>term.rank(m[0])===3);
         if(word)queryHit={at:word.index,length:word[0].length,guess:'spelling'};
       }
-      if(!queryHit||chapterOnly&&!exactNumber)continue;
+      if(!queryHit||!queryHit.length&&!exactNumber||chapterOnly&&!exactNumber)continue;
       const useSummary=wants('summary')&&manifestChapters.some(e=>String(e.number)===study);
       if(useSummary||wants('book')){
         const view=useSummary?'Summary':'Book';
@@ -481,11 +474,11 @@ async function searchChapters(groups){
       const first=summary&&id!=='articles'?blocks.indexOf('Key numbers'):-1;
       const next=first<0?-1:blocks.findIndex((_,i)=>i>first&&kinds[i]==='heading');
       const viewFor=i=>!summary?'Book':first>=0&&i>=first&&(next<0||i<next)?'Revision':'Summary';
-      for(const table of tables)if(table.caption)for(const i of table.blocks)tableByBlock.set(i,table);
+      for(const table of tables)for(const i of table.blocks)tableByBlock.set(i,table);
       for(let i=0;i<blocks.length;i++){
         const original=blocks[i];
         const kind=kinds[i],table=kind?.startsWith('table'),heading=kind==='heading'||kind==='table-title';
-        if(!HazzardChapterContent.searchableHit(original,kind))continue;
+        if(!HazzardChapterContent.searchableHit(original,kind)||heading&&/Medicine and Gerontology\s*,?\s*8e\s*[—–-]\s*Chapter/i.test(original))continue;
         const question=tests.length&&tests.some(([from,to])=>i>=from&&i<=to);
         if(question?!wants('question'):!hasText&&!(table&&wants('table')))continue;
         const tableInfo=tableByBlock.get(i);
@@ -508,11 +501,11 @@ async function searchChapters(groups){
         // A printed table can occur in both Summary and Revision under
         // different captions. Follow the matched copy, not the first one.
         const view=viewFor(hit.index);
-        const caption=kinds[hit.index]==='table-title'&&view!==viewFor(table.anchor)?blocks[hit.index]:table.caption;
-        const text=cleanSearchSnippet(caption),captionHit=match(text,true);
-        add({...info,text,hit:captionHit&&captionHit.partial===hit.partial?captionHit:{...hit,at:0,length:0},
-          heading:true,number:true,source:view==='Revision'?view:'Table',
-          href:passage(id,view,blocks[hit.index],hit),tableCaption:true,view});
+        const caption=kinds[hit.index]==='table-title';
+        const text=cleanSearchSnippet(blocks[hit.index]),shownHit=match(text,caption)||hit;
+        add({...info,text,hit:shownHit,
+          heading:caption,number:true,source:view==='Revision'?view:'Table',
+          href:passage(id,view,blocks[hit.index],hit),tableCaption:caption,view});
       }
      }
      source(HazzardHealth.trouble.readingIndex,readingIndex,readingIndex.read,pages=>{
@@ -550,7 +543,7 @@ async function searchChapters(groups){
                best.hit={...best.hit,...(other?match(other):{at:0,length:0})};
              }
            }
-           add({...best,chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
+           add({...best,stem:cleanSearchSnippet(HazzardMCQ.displayQuestion(item).q),chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
              href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
          }
        });

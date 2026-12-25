@@ -86,7 +86,7 @@ def prepare(page, url):
                 ? available.find(i=>!q.accepted.includes(i)) : q.accepted[0];
         }""", miss)
         question.locator(f'button[data-option="{choice}"]').click()
-        page.locator('.mcq-result:visible').first.wait_for()
+        page.locator('.mcq-explanation:visible').first.wait_for()
 
     for i in range(40):
         page.locator('.today-complete h2,.mcq-stem').first.wait_for()
@@ -98,7 +98,7 @@ def prepare(page, url):
 
     # Use the actual book link shown later, before photographing either score card.
     go('?chapter=bank&q=mcq-811bbe2e4f19b983c1f44c2d')
-    if not page.locator('.mcq-result').is_visible():
+    if not page.locator('.mcq-explanation').is_visible():
         page.locator('.mcq-options [data-option="0"]').click()
     page.locator('.mcq-explanation').wait_for()
 
@@ -114,22 +114,6 @@ def prepare(page, url):
         go('?chapter=bank&q='+qid)
         answer(i==0)
 
-    # A different daily draw may overlap a single topic.
-    for _ in range(6):
-        go('?stats=1#weak-spots')
-        page.locator('#questions .directory-weak .topic-performance-row').first.wait_for()
-        extra = page.evaluate("""async () => {
-          const {rows,topics}=await HazzardStats.weakSpots();
-          if(rows.length===5)return null;
-          const answers=HazzardMCQ.readStore().answers;
-          const next=topics.find(row=>!row.misses.length&&row.list.some(q=>q.accepted.length===1&&!HazzardMCQ.answered(q,answers[q.id])));
-          return next.list.find(q=>q.accepted.length===1&&!HazzardMCQ.answered(q,answers[q.id])).id;
-        }""")
-        if not extra:
-            break
-        go('?chapter=bank&q='+extra)
-        answer(True)
-    assert page.locator('#questions .directory-weak .topic-performance-row').count()==5
     for chapter in ('50','43','59','46'):
         go('?chapter='+chapter+'s&focus=full')
         page.locator('#copy h1').first.wait_for()
@@ -152,60 +136,43 @@ def steps(page, url):
         target.evaluate("e=>e.scrollIntoView({block:'center',behavior:'instant'})")
         page.wait_for_timeout(250)
 
-    yield ('Start on Home',
-           'Quick 4 starts or resumes a short round from Today. The score shows how many more you can take. Tap Done for Home. After Today, Quick 4 takes up to four new questions from Next. Resume opens your last chapter. Recently read lists earlier chapters. How to use this site reopens this guide, and What’s new shows recent changes.',
-           558, [control('#homeQuick'), control('#homeGuide')])
-
-    # Installing happens in the phone's own menu: words only.
-    yield ('Put the reader on your phone',
-           'On Android, open the site in Chrome, open the menu and tap Add to Home screen, then Install. On iPhone, open it in Safari, tap Share, then Add to Home Screen. From then on, open the reader from its icon. In Settings, Offline says Offline copy complete once you can study without a connection.',
+    yield ('Put it on your phone',
+           'On Android, open the site in Chrome, open the menu and tap Add to Home screen. On iPhone, open it in Safari, tap Share, then Add to Home Screen. Open it from its icon from then on. Settings tells you when everything is saved for use without a connection.',
            None, [])
 
     go('?tab=settings&panel=exam-date')
-    page.locator('#examDateInput:visible').wait_for()
+    control('#examDateInput:visible').wait_for()
+    control('#examDateInput').fill('30/06/2027')
+    control('#examDateSave:visible').wait_for()
     yield ('Set your exam date',
-           'In Settings, enter your exam date and tap Save. Your reviews then come back before the exam.',
-           190, [control('#examDateInput')])
+           'In Settings, enter the date and tap Save. The site then plans your reviews so that they come back before the exam.',
+           290, [control('#examDateInput')])
 
-    go('?practice=1')
-    page.locator('#openStatistics').wait_for()
-    yield ('Start Today',
-           'Today brings 15 new questions, mixed from past exams and practice, and the reviews that are due: up to 15, or 30 when some are overdue. Tap Today on Home or in Practice. Both open the same set. Stop between patients and tap Today again to continue. Practice shows your score for the day and any overdue reviews. Tap Overdue reviews to start with the oldest. Tap Harrison review to start the whole book or a section. Choose By chapter to search by number or title. Each row shows the number of questions it starts.',
-           292, [control('.practice-today [data-review-link]')])
+    go('?home=1')
+    control('#homeStudy [data-review-link]').wait_for()
+    yield ('Every day, tap Today',
+           'Today mixes new questions with the ones that are due for review. Stop whenever you like and tap Today again to go on.',
+           400, [control('#homeStudy [data-review-link]')])
 
-    control('#openStatistics').click()
-    control('#questions .directory-question').wait_for()
-    only = control('#questions [data-filter-unanswered]')
-    only.click()
-    page.locator('.directory-start:visible').wait_for()
-    assert only.get_attribute('aria-pressed')=='true'
-    yield ('Find questions you haven’t answered',
-           'In Practice, tap Questions & progress. The question list is open under your score. Choose past exams, practice questions or both. Open Topics to choose whole groups or individual chapters. Tap Done. You can also filter by track or exam sitting. Tap Not answered, then Start questions. All opens every question shown, unanswered first. With picture keeps only questions with a picture above the choices. Last try wrong lets you retry a question until you get it right. Saved and Weak spots each show a separate list.',
-           HEIGHT, [(only,'above-right'), control('.directory-start')])
+    go('?home=1')
+    control('#homeQuick').wait_for()
+    yield ('Five minutes free? Quick 4',
+           'Quick 4, on Home, gives you four questions and a score.',
+           410, [control('#homeQuick')])
 
     go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
     cross=page.locator('#mcqViewport [data-cross]').nth(2)
     cross.wait_for()
     yield ('Answer a question',
-           'Tap the crossed circle to rule out a choice. Tap that choice or its circle to restore it. Tap the restored choice to answer. After a miss, the reason for your choice comes first. Tap Next to continue. On a computer, press the letter shown beside a choice, or its number. Enter goes on.',
+           'Tap the crossed circle to rule out a choice, and tap your answer. The top line tells you if you were right, and the explanation starts with the choice you made.',
            546, [cross])
 
-    save_first=page.url
     go('?chapter=bank&q=mcq-8eb8a18021db101dfe15cbd9')
     language=control('#mcqViewport [data-mcq=language]')
     language.wait_for()
-    yield ('Switch between Hebrew and English',
-           'Past-exam questions are in Hebrew, as printed. Many practice questions also open in Hebrew. Tap English above the question for the original, and עברית to go back. Both share one result.',
+    yield ('Hebrew or English',
+           'Past exam questions are in Hebrew, as printed. Many practice questions exist in both languages: tap the language above the question to switch.',
            400, [language])
-    page.goto(save_first,wait_until='load')
-    page.locator('#mcqViewport [data-review-later]').first.wait_for()
-    settle(page,370)
-
-    yield ('Save a question',
-           'Tap Save above a question. To find it again, open Practice, tap Questions & progress, then tap Saved above the list. Tap Saved on the question to remove it from the list.',
-           (70,8), [(control('#mcqViewport [data-review-later]'),'left')])
-    control('#mcqViewport [data-review-later]').click()
-    page.locator('#mcqViewport [data-review-later][aria-pressed=true]').wait_for()
 
     go('?chapter=bank&q=mcq-811bbe2e4f19b983c1f44c2d')
     page.locator('.mcq-explanation').wait_for()
@@ -214,105 +181,62 @@ def steps(page, url):
         source.locator('summary').click()
     ref=source.locator('a.mcq-ref-page').last
     ref.wait_for()
-    source.locator('.answer-study-link').wait_for()
     centre(source)
-    yield ('Check the source',
-           'Open Sources below the explanation. Tap a page number to read the book or Chapter summary to review the topic. Back to question returns you to the same line.',
+    yield ('Check it in the book',
+           'Open Sources under the explanation and tap the page. The sentence that gives the answer is marked. Back to question brings you back.',
            (58,119), [ref])
 
-    go('?chapter=bank&review=1&today=1')
-    review=control('.today-complete [data-mcq=review-todays-mistakes]')
-    review.wait_for()
-    yield ('Review your mistakes',
-           'This score is for the set you just finished. Tap Review mistakes to try again. A correct answer clears the mistake and keeps your original score. Tap Next questions for a new set.',
-           306, [(review,'below')])
+    go('?chapter=bank&q=mcq-6a7579842d9fd2be047cd3ef')
+    control('#mcqViewport [data-review-later]').wait_for()
+    yield ('Keep a question',
+           'Tap Save to find it later under Saved, Note to write a few words, and Flag a mistake at the end of an explanation when something is wrong with the question.',
+           (70,50), [control('#mcqViewport [data-review-later]')])
 
-    go('?stats=1#weak-spots')
-    page.locator('#questions .directory-weak .topic-performance-row').first.wait_for()
-    assert page.locator('#questions .directory-weak .topic-performance-row').count()==5
-    assert not page.locator('#questions .directory-weak .all-topics').evaluate('e=>e.parentElement.open')
-    weak=control('#questions [data-filter-list=weak]')
-    assert weak.get_attribute('aria-pressed')=='true'
-    # Keep both annotations above the fixed Start questions button.
-    centre(control('#questions .directory-topic-line'))
-    yield ('Practise your weak spots',
-           'In Questions & progress, tap Weak spots. It shows up to five topics where mistakes could cost you the most marks. Tap a topic to retry its questions, or tap Start questions to retry them all. All topics keeps that order. Only rows with misses open a retry.',
-           HEIGHT, [weak, control('#questions .directory-weak .topic-performance-row')])
+    go('?stats=1')
+    control('.directory-filter-trigger').wait_for()
+    yield ('Find the questions you want',
+           'In Practice, open Questions & progress. Choose All, Not answered, Wrong or Saved, and tap Start. Filter narrows it to past exams, practice questions, topics or one exam year. Wrong shows your weakest topics first.',
+           HEIGHT, [control('.directory-filter-trigger')])
+
+    go('?stats=1')
+    control('#statsViewport a[href*="simulation=1"]').wait_for()
+    yield ('Sit a past exam',
+           'In Questions & progress, tap Past papers and choose one. The clock runs as in the real exam. Create a test, beside it, makes a shorter one from the topics you choose.',
+           HEIGHT, [control('#statsViewport a[href*="simulation=1"]')])
 
     go('?stats=1')
     centre(control('#stats-overview'))
-    yield ('Read your progress',
-           'Your score is at the top of Questions & progress, the same ring as on Home. It shows your first-try score after ten past-exam questions. The bars show how many questions you’ve answered in each group.',
+    yield ('See how you are doing',
+           'The ring shows how many past exam questions you got right at the first try. The bars show how many you have answered.',
            (49,435), [control('#stats-overview .home-ring')])
-
-    go('?tab=flashcards&order=due')
-    page.locator('#flashcardReveal:visible,#flashcardCompletion:visible').first.wait_for()
-    first=page.get_by_role('button',name='Learn 10 new cards')
-    first.wait_for()
-    yield ('Review flashcards',
-           'In Practice, open Flashcards. Tap the count at the top to review up to ten due cards, oldest first. If nothing is due, tap Learn 10 new cards. Recall the answer before you tap Show answer. Then choose Again or Got it.',
-           303, [(first,'above-right')])
-    first.click()
-    page.locator('#flashcardReveal:visible').click()
-    page.locator('[data-flash-grade=know]:enabled').wait_for()
-
-    go('?stats=1')
-    control('#statsViewport [data-timed-test]').click()
-    page.locator('[data-mcq=start]:enabled').wait_for()
-    yield ('Create a timed test',
-           'In Questions & progress, tap Create a test. Use Choose questions to narrow the list. Set the number of questions and tap Start timed test. Submit the test to get your score.',
-           366, [control('[data-mcq=start]')])
-
-    go('?stats=1')
-    control('#statsViewport a[href*="simulation=1"]').click()
-    control('[data-exam-sitting]').click()
-    yield ('Sit a full past paper',
-           'In Questions & progress, tap Full past papers. Choose a date and track. Check the time limit, then tap Start exam.',
-           373, [control('.exam-start-card [type=submit]')])
-
-    go('?tab=chapters')
-    page.locator('#chapterSearch').fill('Falls')
-    page.locator('#chapterResults .search-source').first.wait_for()
-    page.wait_for_function("()=>{const s=document.querySelector('#chapterSearchStatus');return !s.hidden&&s.textContent.includes('matches')&&!s.textContent.includes('Searching')}")
-    yield ('Search the reader',
-           'Chapters lists chapters by number or by Exam yield. Exam yield counts past questions in your track, even with Practice on. To search, enter a chapter number, a topic such as Falls or an abbreviation. Tap a result to open its passage in the tab shown. Use the filters to search in the book, summaries, questions or tables.',
-           420, [control('#chapterSearch')])
 
     go('?chapter=43s&focus=revision')
     page.locator('#chapterHeader .chapter-switch').wait_for()
     yield ('Read a chapter',
-           'Choose a chapter in Chapters. Start with Revision for the main points. Tap Summary for more detail, Book for the full text or Questions to practise. When you open Summary from Revision, tap Back to Revision at the end of the section to return to your line. Sections at the bottom lists the headings of the page.',
+           'Revision is the short version for the days before the exam. Summary explains the chapter. Book is the full text, page by page. Questions holds everything the exams asked about it. Sections, at the bottom, lists the headings.',
            310, [(page.locator('#chapterHeader .chapter-switch a',has_text='Summary').first,'above')])
 
     go('?chapter=75s&focus=full')
     practice=control('#copy .study-current-practice')
     practice.wait_for()
     centre(practice)
-    yield ('See what has changed since the book',
-           'The book is what the exam asks. Where practice has moved on, a yellow Current practice box gives both. Exam is the answer the exam expects. Now is what is done today.',
+    yield ('What has changed since the book',
+           'The exam asks what the book says. Where practice has moved on, a yellow box gives both: the answer for the exam, and what is done now.',
            (70,150), [(practice.locator('.hook-heading').first,'above-right')])
 
     go('?chapter=58s&focus=revision')
     frame=control('#study-key-numbers .reading-table-frame')
     centre(frame.locator('.reading-table-subject').first)
     yield ('Open a table',
-           'Tables start open. Longer ones show six rows. Tap Show all rows to read the rest. Full screen enlarges the table. The bookmark saves it in Notebook. Tap How to read for a short explanation.',
+           'Long tables show their first rows. Tap Show all rows, or the arrows beside the title for the full screen. There, Grid puts the columns side by side.',
            313, [(frame.locator('.open-table').first,'left')])
-
-    go('?chapter=59s&focus=full&chapterTop=1')
-    control('#copy .open-table:visible').click()
-    page.locator('#tableViewer[open]').wait_for()
-    yield ('Compare columns',
-           'In a full-screen table, tap Grid to compare values side by side. Use Fit to see the whole table or switch to Cards to read one row at a time.',
-           410, [control('#tableViewer .table-views [data-layout=grid]')])
 
     go('?chapter=76&chapterTop=1')
     figure=page.locator('figure.reading-table-frame').filter(has_text='Figure 76-4').first
-    figure.locator('.open-table').click()
-    page.locator('#imageZoom[open]').wait_for()
-    yield ('Enlarge a figure',
-           'Tap Full screen on a figure, or tap its picture. Use Actual size to enlarge it and Fit to see the whole image. Question pictures open the same way. You can turn the phone sideways for more room.',
-           632, [(control('#imageZoom .zoom-actual'),'below-right')])
+    centre(figure.locator('.open-table'))
+    yield ('Enlarge a picture',
+           'Tap any figure or ECG to see it large. Turn the phone sideways for more room.',
+           HEIGHT, [(figure.locator('.open-table').first,'left')])
 
     go('?chapter=50', 1500)
     target = page.evaluate(r"""async () => {
@@ -334,45 +258,29 @@ def steps(page, url):
     page.locator('#copy [data-marked], #copy [data-range]').first.click(); page.wait_for_timeout(900)
     marked = control('#copy :is([data-marked],[data-range]):visible')
     page.locator('#highlightEditor').wait_for()
-    yield ('Highlight a passage',
-           'Hold a word, drag across the passage and lift your finger. Tap the highlight to add a note or remove it. Pick a colour or underline from the highlight bar. Tap More to number the mark.',
+    yield ('Highlight',
+           'Hold a word, drag to the end of the passage and let go. Tap the highlight to change its colour, add a note or remove it. The notebook icon at the top keeps them all.',
            (38,HEIGHT), [marked])
 
-    go('?tab=notebook')
-    page.locator('#notebookSearch').wait_for()
-    control('#notebookOrder [data-order=chapter]').click()
-    page.locator('#notebookChapterList .nb-chapter-summary:visible').first.wait_for()
-    for group in page.locator('#notebookChapterList>details[open]>summary').all():
-        group.click()
-    control('#notebookChapterList .nb-chapter-summary').click()
-    mark=control('#notebookChapterList .nb-highlight a.nb-quote')
-    mark.wait_for()
-    yield ('Find a highlight',
-           'Tap the notebook icon at the top. In Highlights, search for a word or choose a colour. Tap the text to return to the passage. Choose By chapter to browse by chapter.',
-           390, [(mark,'below-right')])
+    go('?tab=chapters')
+    page.locator('#chapterSearch').fill('Falls')
+    page.locator('#chapterResults .search-source').first.wait_for()
+    page.wait_for_function("()=>{const status=document.querySelector('#chapterSearchStatus');return status.textContent.includes('matches')&&!status.textContent.includes('Searching')}")
+    yield ('Search',
+           'In Chapters, type a chapter, a word or an abbreviation such as Falls or CAM. Tap a result to open the passage.',
+           420, [control('#chapterSearch')])
 
-    go('?chapter=drugs&via=practice')
-    page.locator('#drugSearch').fill('Donepezil')
-    drug=page.locator('summary',has_text='Donepezil').first
-    drug.click()
-    page.wait_for_timeout(450)
-    yield ('Look up a medicine',
-           'Tap Medicines in Practice. Type a name, or use the letters on the right. Tap the medicine for Israeli brands, book passages and questions.',
-           411, [control('#drugSearch')])
-
-    go('?tab=settings')
-    yield ('Make the text easier to read',
-           'Open Settings. Choose Small, Medium or Large, then pick the font and theme that feel comfortable on your phone. Device follows your phone’s theme.',
-           337, [control('#sizeChoices [data-size=large]')])
+    go('?practice=1')
+    yield ('Flashcards and medicines',
+           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines gives the Israeli brands of a drug and every page that speaks of it.',
+           300, [control('#practicePane a[href*="tab=flashcards"],a[href*="tab=flashcards"]:visible')])
 
     go('?tab=settings&panel=backup')
     save=control('#backupNotebook')
-    restore=control('#restoreNotebook')
     centre(save)
-    yield ('Back up your progress',
-           'In Settings, go to Backup and tap Save file. On the new phone, open Backup, tap Restore and choose the file. Your answers and reading place transfer. Today and Next may start a different set. On iPhone, Safari and the Home Screen app keep separate notebooks. Save the backup from Safari to Files, then restore it in the Home Screen app.',
-           228, [(save,'above-right'),restore])
-
+    yield ('Back up your work',
+           'In Settings, under Backup, tap Save file. On a new phone, tap Restore and choose that file: your answers, highlights and notes come back. Text size, font and dark theme are on the same page.',
+           228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):
     full = Image.open(io.BytesIO(png)).convert('RGB').crop((0, top * SCALE, WIDTH * SCALE, (top + crop_height) * SCALE))
@@ -430,7 +338,7 @@ PAGE = '''<!doctype html>
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Learn how to study chapters, answer exam questions, review flashcards and back up your Hazzard Reader notebook.">
-<title>Reader guide \u2014 Hazzard Reader</title>
+<title>How to use this site \u2014 Hazzard Reader</title>
 <link rel="icon" href="icons/hazzard-192.png">
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <script src="js/standalone-display.js"></script>
@@ -456,7 +364,7 @@ img{display:block;width:100%;height:auto}
 <script defer src="js/reader-health.js"></script>
 <script defer src="js/reader-debug.js"></script>
 </head><body class="reader-standalone">
-<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>Reader guide</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
+<header id="chapterHeader"><a id="navBack" href="./?home=1" aria-label="Back to Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></a><div class="nav-page-title"><h1>How to use this site</h1></div><button type="button" id="guideSectionsButton" aria-label="Sections" title="Sections" aria-haspopup="dialog" aria-controls="guideSections"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button></header>
 <main class="guide-content">%(steps)s</main>
 <ol hidden id="guideSectionsList" class="section-picker-list sheet-list">%(contents)s</ol>
 %(navigation)s

@@ -230,8 +230,7 @@ function trailButton(label){
   button.disabled=button.hidden=true;
   return button;
 }
-const navBack=trailButton('Back'),navForward=trailButton('Forward');
-navForward.onclick=()=>router.forward();
+const navBack=trailButton('Back');
 function questionScreenOpen(){
   return !!document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])');
 }
@@ -275,19 +274,18 @@ function syncTrailButtons(){
   chapterHeader.toggleAttribute('data-tab-root',tabRoot||(!route.size&&!document.getElementById('desk').hidden));
   navBack.disabled=!router||chapterHeader.hasAttribute('data-tab-root')||(!router.canBack()&&!parentDestination(route));
   navBack.hidden=navBack.disabled;
-  navForward.hidden=navForward.disabled=!router?.canForward();
 }
 addEventListener('hazzard-trail-change',syncTrailButtons);
 const libraryHeader=document.createElement('div');libraryHeader.className='library-header';libraryHeader.hidden=true;
 let libraryTitle=document.createElement('strong');libraryHeader.append(libraryTitle);
 const flashHeader=document.createElement('div');flashHeader.className='flash-header';
 flashHeader.innerHTML='<strong>Flashcards</strong>';
-chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><span id="chapterHeaderTitle" tabindex="-1"></span><small id="chapterSyllabus"></small></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">'+HazzardIcon('search')+'</button>';
+chapterHeader.innerHTML='<div class="chapter-heading" role="heading" aria-level="1"><span id="chapterHeaderTitle" tabindex="-1"></span></div><nav class="chapter-switch" aria-label="Chapter views"></nav><button class="quiet chapter-back" id="findToggle" aria-label="Find on this page" title="Find on this page" aria-expanded="false">'+HazzardIcon('search')+'</button>';
 const skipLink=document.createElement('a');skipLink.id='skipToContent';skipLink.className='skip-link';skipLink.href='#copy';skipLink.textContent='Skip to reading text';
 skipLink.onclick=e=>{e.preventDefault();const target=currentPrimaryScroller()||copy;if(target){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}};
 chapterHeader.prepend(skipLink,navBack,libraryHeader,flashHeader);
 const readerConnection=document.createElement('div');readerConnection.id='readerConnection';readerConnection.hidden=true;readerConnection.setAttribute('role','status');
- chapterHeader.append(fab,navForward,readerConnection);document.body.prepend(chapterHeader);
+ chapterHeader.append(fab,readerConnection);document.body.prepend(chapterHeader);
 function syncLibraryHeader(){
   const page=currentView==='desk'?'home':currentView==='library'?'chapters':currentView==='reader'&&copy.dataset.chapterId==='drugs'&&!statisticsTitle?'drugs':'';
   const titleTag=page==='chapters'||page==='drugs'?'h1':'strong';
@@ -593,7 +591,7 @@ function displayPane(name,snap=null){
   if(primary){delete chapterHeader.dataset.library;libraryHeader.hidden=true;}
   panel.removeAttribute('role');
   if(modalContents)panel.setAttribute('aria-modal','true');else panel.removeAttribute('aria-modal');
-  document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary||modalContents,modalContents);sectionTitle.textContent=pane.dataset.title;
+  document.body.classList.toggle('nav-page-open',primary);setUnderlyingInert(primary||modalContents,modalContents);sectionTitle.textContent=name==='syllabus'?'Required syllabus 2026':pane.dataset.title;
   if(!panel.open){
     panel.show();
     if(name==='notebook'&&!notebookEmpty.hidden&&notebookEmpty.contains(document.activeElement)){
@@ -645,8 +643,8 @@ async function renderStatistics(pane=null,snap=null){
   const title=$('#chapterHeaderTitle');
   statisticsTitle||={text:title.textContent,title:title.title,label:title.getAttribute('aria-label')||'',disabled:title.disabled,panel:title.dataset.panel,controls:[...document.querySelectorAll('#findToggle')].map(n=>[n,n.hidden])};
    title.textContent=title.title=screen;title.setAttribute('aria-label',screen);title.disabled=true;title.removeAttribute('data-panel');title.removeAttribute('aria-expanded');
-  for(const [node]of statisticsTitle.controls)node.hidden=true;
-  document.body.classList.add('statistics-open');delete chapterHeader.dataset.library;libraryHeader.hidden=true;setHeaderHidden(false);
+  for(const [node]of statisticsTitle.controls)node.hidden=false;
+  document.body.classList.add('statistics-open');delete chapterHeader.dataset.questionSearch;delete chapterHeader.dataset.library;libraryHeader.hidden=true;setHeaderHidden(false);
   if(mcq)disposeQuestions();
   currentView='reader';
   for(const id of ['reader','desk','library'])$('#'+id).hidden=true;
@@ -976,7 +974,7 @@ function syncTabs(){
   syncTrailButtons();
   const modes=chapterHeader.querySelector('.chapter-switch');
   const chapterView=chapterScreen()&&modes.childElementCount>0;
-  modes.hidden=!chapterView||!!pane;
+  modes.hidden=!chapterView||!!pane&&pane!=='contents';
   const questionSearch=$('#mcqViewport.is-directory [data-chapter-question-search]');
   if(questionSearch)$('#findToggle').setAttribute('aria-expanded',String(!questionSearch.hidden));
   chapterHeader.classList.toggle('study-header',chapterView);
@@ -1152,6 +1150,7 @@ function restoreTabViewport(visit,snapshot){
 function openTabVisit(visit){
   if(typeof visit?.href!=='string')return false;
   const target=new URL(visit.href,location.href);
+  target.searchParams.delete('examBack');
   if(!router.owns(target))return false;
   router.go(target.href,{state:{...visit.state,hazzardSnapshot:visit.snapshot,hazzardTabReturn:{inner:visit.inner,y:visit.y,openGroups:visit.openGroups}}});
   return true;
@@ -1160,6 +1159,10 @@ function handleTab(button){
   const tab=button.dataset.tab;
   if(!Object.hasOwn(tabRoots,tab))return;
   const currentTab=activeTab();
+  for(const item of appTabs.querySelectorAll('[data-tab]')){
+    if(item===button)item.setAttribute('aria-current','page');
+    else item.removeAttribute('aria-current');
+  }
   // Every tab returns to the last screen open in it (same chapter, view and scroll; same question set, question
   // and answer state; same Settings panel). The tab already open goes to its top level.
   if(tab==='practice'&&currentTab===tab&&router.finishedSet()){router.returnTo(tabRoots[tab]);return;}
@@ -1351,7 +1354,7 @@ function openFind(){
     if(input){input.focus({preventScroll:true});if(input.value)input.select();}
     return;
   }
-  const directoryField=$('#mcqViewport.is-directory input[data-chapter-question-search]');
+  const directoryField=$('#mcqViewport.is-directory input[data-chapter-question-search],#statsViewport input[data-chapter-question-search]');
   if(directoryField){
     if(!directoryField.hidden&&!directoryField.value){
       directoryField.hidden=true;
@@ -1685,24 +1688,30 @@ document.addEventListener('keydown',event=>{
   if(['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(event.key))expectUserScroll();
 },true);
 let lastHeaderHeight=0,lastFindBarHeight=0;
-function syncHeaderHeight(entries){
-  // Sections hides the chapter tabs temporarily. Leave the reading inset
-  // alone so neither opening the sheet nor Back displaces the paragraph.
-  if(lastHeaderHeight&&panel.open&&panel.dataset.currentPane==='contents')return;
-  const entryH=Array.isArray(entries)&&entries[0]?.borderBoxSize?.[0]?.blockSize;
-  const h=Math.round(Number.isFinite(entryH)?entryH:chapterHeader.offsetHeight);
+function syncHeaderHeight(){
+  // Measure the fitted title, not a ResizeObserver entry from its previous layout.
+  const h=Math.round(chapterHeader.offsetHeight);
   if(h>0&&h!==lastHeaderHeight){lastHeaderHeight=h;document.documentElement.style.setProperty('--active-header-height','calc('+h+'px + var(--reader-offline-band,0px))');}
 }
 // Observe the box that is recorded: a change of padding alone leaves the content box, and a stale height, unchanged.
-new ResizeObserver(entries=>syncHeaderHeight(entries)).observe(chapterHeader,{box:'border-box'});
+new ResizeObserver(()=>syncHeaderHeight()).observe(chapterHeader,{box:'border-box'});
 const headerTitle=$('#chapterHeaderTitle');
 let fitHeaderFrame;
 function fitHeaderTitle(){
   cancelAnimationFrame(fitHeaderFrame);
   fitHeaderFrame=requestAnimationFrame(()=>{
     headerTitle.classList.remove('long-header-title');
-    const lineHeight=parseFloat(getComputedStyle(headerTitle).lineHeight);
-    headerTitle.classList.toggle('long-header-title',headerTitle.offsetHeight>lineHeight*2+1);
+    headerTitle.style.removeProperty('font-size');
+    headerTitle.style.removeProperty('line-height');
+    const lineHeight=()=>parseFloat(getComputedStyle(headerTitle).lineHeight);
+    if(headerTitle.offsetHeight>lineHeight()+1){
+      headerTitle.classList.add('long-header-title');
+      for(let size=16.5;headerTitle.offsetHeight>2*lineHeight()+1&&size>=10;size-=.5){
+        headerTitle.style.fontSize=size+'px';
+        headerTitle.style.lineHeight=Math.ceil(size*1.3)+'px';
+      }
+    }
+    syncHeaderHeight();
   });
 }
 new MutationObserver(fitHeaderTitle).observe(headerTitle,{childList:true,characterData:true,subtree:true});
@@ -1714,7 +1723,7 @@ let touchActive=false,nativeScrollTouch=false,nativeScrollTimer=0,touchStartY=0,
 let lastTouchEndTime=0,flingUpUntil=0,postTouchUpTravel=0,lastEdgeTapAt=0,pointerDownInfo=null;
 const desktopPersistentBars=matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)');
 function setHeaderHidden(topHidden){
-  if(desktopPersistentBars.matches||questionScreenOpen())topHidden=false;
+  if(desktopPersistentBars.matches||questionScreenOpen()&&!$('#mcqViewport')?.matches('.is-directory,:has(.sim-result-breakdown)'))topHidden=false;
   if(currentView==='library'||currentView==='desk'||panel.open||(currentView==='reader'&&cid==='drugs'))topHidden=false;
   if(topHidden&&(document.querySelector('dialog:modal,#panel[open][data-primary="false"],#panel[open][data-current-pane="tools"],#highlightEditor:not([hidden])')||!undoToast.hidden||!markBar.hidden||!findBar.hidden)){
     topHidden=false;
@@ -1731,7 +1740,7 @@ function setHeaderHidden(topHidden){
   // would invalidate body:has() rules and restyle the whole chapter during a swipe.
   chapterHeader.classList.toggle('is-collapsed',topHidden);
   // Only these controls move. A body class restyles the open book on a swipe.
-  for(const node of [$('#mcqViewport'),findBar,$('#fastScroll'),$('#chapterCompanion'),$('#readerSectionOutline')]){
+  for(const node of [$('#mcqViewport'),$('#statsViewport'),findBar,$('#fastScroll'),$('#chapterCompanion'),$('#readerSectionOutline')]){
     node?.classList.toggle('bars-hidden',topHidden);
   }
 }
@@ -1783,7 +1792,7 @@ function followScroll(scroller,root=false){
     if(delta>0&&(scroller!==readerScroll||now<landingUntil))return;
   }
   if(readingTools?.activeMark&&now<=scrollIntentUntil)readingTools?.dismissMarkBar();
-  if(scroller.id==='mcqViewport'&&questionScreenOpen())return;
+  if(scroller.id==='mcqViewport'&&questionScreenOpen()&&!scroller.matches('.is-directory,:has(.sim-result-breakdown)'))return;
   if(y<=2){setHeaderHidden(false);postTouchUpTravel=0;return;}
   if(maxY>40&&y>=maxY-2)return;
   if(delta>0){
@@ -2092,26 +2101,6 @@ const timeLeftLabel=seconds=>{
   const minutes=Math.floor(seconds/60),hours=Math.floor(minutes/60);
   return (hours?hours+':'+String(minutes%60).padStart(2,'0'):minutes?minutes+' min':'Under 1 min')+' left';
 };
-const harrisonButton=$('#practiceHarrison');
-harrisonButton.querySelector('strong').insertAdjacentHTML('afterbegin',HazzardIcon('book'));
-harrisonButton.onclick=async()=>{
-  if(harrisonButton.getAttribute('aria-expanded')==='true')return;
-  const sheet=HazzardControls.sheet('Harrison review','harrison-review-sheet');
-  const list=document.createElement('div');
-  list.className='sheet-list';list.textContent='Loading questions…';
-  sheet.append(list);document.body.append(sheet);
-  harrisonButton.setAttribute('aria-expanded','true');
-  sheet.onclose=()=>{
-    sheet.remove();harrisonButton.setAttribute('aria-expanded','false');
-    if(document.activeElement===document.body&&harrisonButton.getClientRects().length)harrisonButton.focus({preventScroll:true});
-  };
-  list.onclick=event=>{if(event.target.closest('a'))sheet.close();};
-  HazzardControls.show(sheet);
-  try{
-    const [context]=await Promise.all([HazzardStudyHome.reviewContext(),scripts(['practice-directory','search-terms'])]);
-    if(sheet.open)HazzardPracticeDirectory.mountReview(list,context);
-  }catch{if(sheet.open)list.textContent=HazzardHealth.trouble.openQuestions;}
-};
 async function refreshPracticeRows(){
   // Once a day: gone when today's ten are done.
   $('#practiceNewCards').hidden=HazzardScreenResume.get('new-cards')===HazzardReview.day();
@@ -2193,7 +2182,8 @@ function refreshResume(){
     const key=baseChapterId(String(chapter));if(seen.has(key))continue;seen.add(key);
     const li=document.createElement('li'),a=document.createElement('a');
     a.href='?chapter='+encodeURIComponent(chapter)+(saved?'&resume=1':'&focus=full');
-    a.textContent=homeChapterTitle(chapter,key,title);
+    const label=document.createElement('small');label.textContent=/^\d+$/.test(key)?'Ch. '+key:key==='law'?'Law':key==='articles'?'Art.':'';
+    a.append(label,document.createTextNode(' '+homeChapterTitle(chapter,key,title)));
     li.append(a);rows.push(li);if(rows.length===3)break;
   }
   list.replaceChildren(...rows);shelf.hidden=!rows.length;
@@ -2635,6 +2625,11 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     await followMovedPlace(params);
     if(!isCurrent())return;
   }
+  if(params.get('chapter')==='bank'&&params.has('setTitle')&&/^Harrison/i.test(params.get('setTitle'))){
+    for(const key of ['chapter','startPractice','set','setTitle','q'])params.delete(key);
+    params.set('stats','1');
+    HazzardScreenResume.keep({},url);
+  }
   if(params.get('chapter')==='syllabus'){
     params.delete('chapter');params.set('practice','1');params.set('panel','syllabus');
   }
@@ -2710,7 +2705,17 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
     }
   }
   if(books&&!questions||pane==='cram')modules.push(loadReadingModules(currentMode==='study'||pane==='cram'),loadChapter());
-  if(questions)modules.push(scripts(readerQuestionNames(url)));
+  if(questions){
+    const questionModules=scripts(readerQuestionNames(url));
+    modules.push(questionModules);
+    if(priorURL&&!readerFullPaper(launchParams))modules.push(questionModules.then(()=>{
+      const id=url.searchParams.get('q');
+      return Promise.all([
+        HazzardStudyHome.reviewContext(id?[id]:[]),
+        id?HazzardQuestionData.body(HazzardMCQ.currentId(id)):null
+      ]);
+    }).catch(()=>{}));
+  }
   if(medicines){
     const path='data/drug-lookup.json',early=window.HazzardEarlyFetch;
     // The shared search terms read the lookup themselves once they are loaded (a search may already hold it).

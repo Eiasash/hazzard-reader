@@ -384,7 +384,7 @@ function formatHebrewReferences(block,sourceLine=false){
   for(const node of secNodes){
     const frag=document.createDocumentFragment();let last=0;
     for(const m of node.data.matchAll(secPattern)){
-      const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.textContent=m[0];
+      const bdi=document.createElement('bdi');bdi.dir=m[0].startsWith('§')&&/[א-ת]/u.test(m[0])?'rtl':'ltr';bdi.textContent=m[0];
       frag.append(node.data.slice(last,m.index),bdi);last=m.index+m[0].length;
     }
     if(last){frag.append(node.data.slice(last));node.replaceWith(frag);}
@@ -888,6 +888,27 @@ function wrapInlineCitations(root,opts={}){
         span.append(range.extractContents());
         range.insertNode(span);
         glueCiteTokens(span);
+        const walker=document.createTreeWalker(span,NodeFilter.SHOW_TEXT),parts=[];
+        while(walker.nextNode())parts.push(walker.currentNode);
+        const text=parts.map(node=>node.data).join('');
+        const lead=text.match(/^[([]([ 	 ]+)/u)?.[1]?.length||0;
+        const tail=text.match(/([ 	 ]+)[)\]]$/u)?.[1]?.length||0;
+        const edges=[[1,1+lead],[text.length-tail-1,text.length-1]].filter(([a,b])=>b>a);
+        for(const [a,b] of edges.reverse()){
+          let offset=0;
+          const cuts=[];
+          for(const node of parts){
+            const from=Math.max(0,a-offset),to=Math.min(node.length,b-offset);
+            if(to>from)cuts.push([node,from,to]);
+            offset+=node.length;
+          }
+          for(const [node,from,to] of cuts.reverse()){
+            if(to<node.length)node.splitText(to);
+            const piece=from?node.splitText(from):node;
+            const gap=document.createElement('span');gap.className='bracket-inner-space';
+            piece.before(gap);gap.append(piece);
+          }
+        }
       }catch{}
     }
     if(opts.studySources)sizeStudyCitations(block,inNested,skipBlock);
@@ -1071,6 +1092,20 @@ function sourceText(node){
   return text.replace(/\s+/g,' ').trim();
 }
 // The label stays in the text (saved highlights count it) but is read only by screen readers.
+// Capitalize only the displayed first letter of an opening whose printed label is folded away.
+function capitalizeBoxStart(root){
+  const walker=proseWalker(root);
+  for(let node;node=walker.nextNode();){
+    if(node.parentElement.closest('[hidden],.sr-only,.hook-heading,.trap-label,.mcq-trap-prefix,[data-reader-metadata]'))continue;
+    const start=node.data.search(/\S/u);
+    if(start<0)continue;
+    if(!/^[a-z]/.test(node.data.slice(start)))return;
+    const letter=start?node.splitText(start):node;
+    if(letter.length>1)letter.splitText(1);
+    const span=document.createElement('span');span.className='box-initial';
+    letter.before(span);span.append(letter);return;
+  }
+}
 function hideLeadingLabel(container,pattern=practiceLeadRe){
   const walker=proseWalker(container);
   const nodes=[];let total='';
@@ -1091,6 +1126,7 @@ function hideLeadingLabel(container,pattern=practiceLeadRe){
     const span=document.createElement('span');span.className='sr-only';span.dataset.practicePrefix='';
     target.before(span);span.append(target);
   }
+  capitalizeBoxStart(container);
   return match[0].replace(/[:.\s]+$/,'').trim();
 }
 function hideGenericLabel(container,text){
@@ -1197,5 +1233,5 @@ function decorateBlocks(root){
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
   return {editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
-    BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
+    capitalizeBoxStart,BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

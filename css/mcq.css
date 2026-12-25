@@ -124,7 +124,7 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 :is(.mcq-explanation,[data-mark-prompt] .mcq-stem,[data-mark-prompt] .mcq-option) .hl-range[data-marked]{background:var(--mark-colour);color:var(--hl-ink);border-radius:0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 
 #panel[data-current-pane="tools"][data-expanded="true"]{max-height:calc(var(--vv-height,100dvh) - 24px);max-block-size:calc(var(--vv-height,100dvh) - 24px)}
-body.statistics-open :is(#findToggle,.chapter-switch){display:none!important}
+body.statistics-open .chapter-switch{display:none!important}
 body.statistics-open #readerViewport #statsViewport{padding-top:var(--active-header-height,48px)}
 
 /* Keep the bank focused on the question and its answer options. */
@@ -242,7 +242,9 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
   padding:0;margin:19px 0 0;border:0;background:transparent;
   color:var(--text);font:400 var(--page-size)/var(--page-line) var(--reading);text-align:start
 }
-#mcqViewport .mcq-explanation-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+#mcqViewport .mcq-explanation-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;margin-bottom:9px}
+#mcqViewport .mcq-explanation-head h2{min-inline-size:0;overflow-wrap:normal}
+#mcqViewport .mcq-explanation-head button{white-space:nowrap;min-inline-size:max-content}
 #mcqViewport .mcq-explanation :is(.mcq-explanation-title,.mcq-breakdown-title){
   margin:0;color:var(--title);font:700 var(--section-size)/var(--section-line) var(--reading)
 }
@@ -371,3 +373,27 @@ body #mcqViewport .review-progress .mcq-question-tools.action-bar>button:not([hi
 
 body #mcqViewport table.mcq-lab-table:has(th[scope=rowgroup]){table-layout:auto}
 body #mcqViewport .mcq-lab-table:has(th[scope=rowgroup]) :is(th,td){overflow-wrap:normal;word-break:normal}
+
+#mcqViewport .mcq-explanation-head .mcq-explanation-title.correct {color:var(--right)}
+#mcqViewport .mcq-explanation-head .mcq-explanation-title.wrong {color:var(--wrong)}
+#mcqViewport .mcq-explanation-title .ic {margin-inline-end:6px}
+#mcqViewport .mcq-explanation:has(.mistake-trap) .answer-sources {margin-block-start:16px}
+#mcqViewport .mcq-explanation .explanation-flag {display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#mcqViewport .mcq-explanation .explanation-flag .mcq-review-remove {margin:0}
+#mcqViewport .mcq-explanation .explanation-flag :is(button,.mcq-review-remove button) {font:500 var(--chrome)/1.4 var(--ui);color:var(--accent);text-decoration:none}
+
+#mcqViewport .sim-exam-header+.mcq-question,#mcqViewport .sim-page .mcq-question {padding-block-start:13px}
+#mcqViewport .sim-tools {gap:6px;flex-wrap:nowrap;justify-content:space-between}
+#mcqViewport .sim-tools button[data-sim=flag] {display:inline-flex;gap:3px;align-items:center;font-size:var(--type-small)}
+#mcqViewport .sim-tools button[data-sim=flag][aria-pressed=true] svg {fill:currentColor}
+#mcqViewport .sim-tools .mcq-question-tools {gap:4px;flex-wrap:nowrap}
+
+body.statistics-open #readerViewport #statsViewport.bars-hidden{padding-top:0}
+
+#mcqViewport .sim-chapter-links {padding-block:8px;color:var(--muted)}
+#mcqViewport .sim-result-chapter li button {display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px;inline-size:100%;text-align:start;padding:8px 0;color:var(--ink);border-block-start:1px solid var(--line)}
+.sim-row-mark {color:var(--muted);font:500 var(--type-small)/1.4 var(--ui);white-space:nowrap}
+.sim-row-stem {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+
+.sim-row-mark[data-outcome=Correct] {color:var(--right)}
+.sim-row-mark[data-outcome=Missed] {color:var(--wrong)}

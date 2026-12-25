@@ -213,7 +213,7 @@ window.HazzardFlashcards = (() => {
   function setRevealed(revealed){
     session.revealed=revealed;
     const toggle=element('flashcardReveal');toggle.setAttribute('aria-expanded',String(revealed));
-    toggle.textContent=revealed?'Hide answer':'Show answer';
+    toggle.hidden=revealed;toggle.textContent='Show answer';
     element('flashcardAnswer').hidden=!revealed;
     for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!revealed;
   }
@@ -362,12 +362,6 @@ window.HazzardFlashcards = (() => {
       };
       if (focus) root.querySelector('h2').focus();
     }
-    const undoBar = element('flashcardUndo');
-    if (undoBar) {
-      const showUndo = !!lastUndo && session.ids[lastUndo.position] === lastUndo.id;
-      undoBar.hidden = !showUndo;
-      if (showUndo) element('flashcardUndoText').textContent = 'Graded: ' + lastUndo.label;
-    }
     onResize();
   }
 
@@ -395,8 +389,6 @@ window.HazzardFlashcards = (() => {
     element('flashcardToday').hidden=true;
     showCount('Opening flashcards…');
     element('flashcardArticle').hidden = element('flashcardCompletion').hidden = element('dailyMemoryHook').hidden = true;
-    const undoBar = element('flashcardUndo');
-    if (undoBar) undoBar.hidden = true;
     element('flashcardError').hidden = true;
     try {
       const stored = !daily&&!target.ids&&!isRequested ? await savedDeck(target) : null;
@@ -492,12 +484,7 @@ window.HazzardFlashcards = (() => {
       const undoRecord = navigator.locks?.request ? await navigator.locks.request(KEY, write) : write();
       if (active !== session || !isShowing()) return;
       lastUndo = undoRecord;
-      HazzardTransient.arm('#flashcardUndo', () => {
-        if (lastUndo !== undoRecord) return;
-        lastUndo = null;
-        const bar = element('flashcardUndo');
-        if (bar) bar.hidden = true;
-      });
+      HazzardControls.offerUndo(()=>{if(isShowing()&&lastUndo===undoRecord&&!saving)pendingGrade=undoGrade();},'Grade saved');
       active.position++;
       active.revealed = false;
       saveSession();
@@ -514,9 +501,7 @@ window.HazzardFlashcards = (() => {
     const active = session, undo = lastUndo;
     if (!active || !undo || saving) return;
     saving = true;
-    const undoBtn = element('flashcardUndoBtn');
     const buttons = [...pane.querySelectorAll('[data-flash-grade]')];
-    if (undoBtn) undoBtn.disabled = true;
     buttons.forEach(button => {button.disabled = true;});
     try {
       const write = () => {
@@ -543,7 +528,6 @@ window.HazzardFlashcards = (() => {
       showError(HazzardHealth.plain(error,HazzardHealth.trouble.cardUndo));
     } finally {
       saving = false;
-      if (undoBtn) undoBtn.disabled = false;
       buttons.forEach(button => {button.disabled = !session?.revealed;});
     }
   }
@@ -561,21 +545,18 @@ window.HazzardFlashcards = (() => {
       pane.innerHTML = '<h1 class="flash-screen-title">Flashcards</h1>' +
       '<button type="button" id="flashcardToday" hidden></button><div id="flashcardOrder" class="choice-chips" role="group" aria-label="Card order"><button type="button" data-order="all">All cards</button><button type="button" data-order="due">Due</button></div>' +
       '<p id="flashcardCount" class="meta" role="status"></p>' +
-      '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><div id="flashcardAnswer" hidden>' +
-       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p><div class="flashcard-footer"><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
+       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><div class="flashcard-footer"><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
        '<button type="button" class="primary" data-flash-grade="know" disabled>Got it</button></div></div></article>' +
       '<div id="flashcardCompletion" hidden></div>' +
        '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';
     document.querySelector('main').append(pane);
     document.addEventListener('keydown',e=>{
       if(!isShowing()||document.querySelector('dialog[open]')||e.repeat||e.altKey||e.target.closest?.('input,select,textarea,[contenteditable]:not([contenteditable="false"])'))return;
-      if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&HazzardControls.letterKey(e)==='z'&&lastUndo){e.preventDefault();e.stopPropagation();element('flashcardUndoBtn')?.click();return;}
       if(e.metaKey||e.ctrlKey)return;
       if(e.key===' '&&!e.target.closest?.('button,summary,a')){e.preventDefault();toggleAnswer();}
       if(session?.revealed&&['1','2'].includes(e.key)){e.preventDefault();pane.querySelector('[data-flash-grade="'+(e.key==='1'?'again':'know')+'"]').click();}
     },true);
-    element('flashcardUndoBtn').addEventListener('click',()=>{if(!saving&&lastUndo)pendingGrade=undoGrade();});
     element('flashcardOrder').onclick=event=>{const choice=event.target.closest('[data-order]');if(choice&&choice.dataset.order!==session?.order)restart(choice.dataset.order);};
     element('flashcardReveal').addEventListener('click',toggleAnswer);
     for (const button of pane.querySelectorAll('[data-flash-grade]')) button.addEventListener('click', () => {

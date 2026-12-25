@@ -110,7 +110,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #desk #homeKeyNumbers[hidden] {display:none!important}
 #panel [data-pane=practice] .practice-due[hidden] {display:none!important}
 #panel [data-pane=practice] #practicePaused {margin-block-end:8px}
-#panel [data-pane=practice] #practiceHarrison {width:100%;margin-block-end:8px;text-align:start}
 :is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-small)/1.35 var(--ui);color:inherit}
@@ -196,9 +195,9 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
   :where(#flashcardView)>* {box-sizing:border-box;inline-size:100%}
   body :is(.drug-excerpt,.nb-item .nb-link) {max-inline-size:var(--text-measure)}
 }
-/* One reading column on wide screens (Eias: about 1,100-1,200 CSS px), the same for every page. */
+/* Align controls, lists and prose to the reader's chosen line length on desktop. */
 @media (min-width:1200px) {
-  :root {--app-column:1180px}
+  :root {--app-column:calc(40 * var(--type-body) + 2 * var(--app-gutter))}
 }
 
 /* Keep the first and last letters of markable prose clear of the system
@@ -227,3 +226,14 @@ body #flashcardView:not([hidden]) {
 body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
 body #reader #copy h1.chapter-canonical-title .law-title-subtitle {display:block;margin-block:4px;font:400 var(--type-label)/1.45 var(--ui)!important;color:var(--muted)}
 body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!important}
+
+#library .search-hits li {padding-block:2px}
+#library .search-hits a {display:grid;grid-template-columns:68px minmax(0,1fr);padding-block:10px;align-items:start}
+#library .search-question-stem {display:block;font-weight:600;margin-block-end:4px}
+
+#library .search-question-stem {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#library .search-chapter>summary {padding-block:8px}
+#library .search-chapter>ul:empty {display:none}
+
+#library .search-chapter>.search-hits {margin-block:0;padding-block:0}
+#library .search-hits li:last-child {border-block-end:0}

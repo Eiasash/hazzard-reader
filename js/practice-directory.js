@@ -127,7 +127,7 @@ window.HazzardPracticeDirectory = (() => {
     text.dir=script.dir;text.lang=script.lang;
     HazzardChapterContent.isolateMixedText(text,{stem:true});
     const meta=element('span','directory-meta');
-    meta.dir='ltr';meta.lang='en';
+    meta.dir=script.dir;meta.lang=script.lang;
     const label=q.kind==='past'&&grouped&&q.examNumber?'Q'+q.examNumber:
       q.kind==='past'?sittingName(q.t)+(q.examNumber?' · Q'+q.examNumber:''):HazzardMCQ.sourceLabel(q);
     const source=element('span','directory-source',label);source.title=label;meta.append(source);
@@ -197,16 +197,16 @@ window.HazzardPracticeDirectory = (() => {
     });
   }
   // Exactly one view. Old history entries may still carry several booleans.
-  const modes=[['all','All'],['unanswered','Not answered'],['wrong','Last try wrong'],['saved','Saved'],['weak','Weak spots']];
+  const modes=[['all','All'],['unanswered','Not answered'],['wrong','Wrong'],['saved','Saved']];
   function viewMode(value){
+    if(value.mode==='weak'||value.weak)return 'wrong';
     if(modes.some(([key])=>key===value.mode))return value.mode;
-    return value.wrong?'wrong':value.weak?'weak':value.saved?'saved':value.unansweredOnly?'unanswered':'all';
+    return value.wrong?'wrong':value.weak?'wrong':value.saved?'saved':value.unansweredOnly?'unanswered':'all';
   }
   function modeControl(state,onChange,full){
     const group=element('div','choice-chips question-modes');
     group.setAttribute('role','group');group.setAttribute('aria-label','Show questions');
-    const lists=element('div','choice-chips');
-    for(const [key,label] of full?modes:modes.slice(0,2)){
+    for(const [key,label] of modes){
       const b=element('button','',label);b.type='button';b.dataset.mode=key;
       if(key==='unanswered')b.dataset.filterUnanswered='';
       if(key==='saved'||key==='weak')b.dataset.filterList=key;
@@ -214,16 +214,16 @@ window.HazzardPracticeDirectory = (() => {
         if(state.mode===key)return;
         state.mode=key;paint();onChange();
       };
-      (b.hasAttribute('data-filter-list')?lists:group).append(b);
+      group.append(b);
     }
-    if(full)group.append(lists);
+
     function paint(){for(const b of group.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.dataset.mode===state.mode));}
     paint();return group;
   }
   function filterState(params,prior={},defaults={}){
     const input=params.get('kind')||params.get('source')||prior.kind||defaults.kind||'all';
     const legacyTopic=params.get('topic')??prior.topic;
-    const track=params.get('track')||prior.track||'all';
+    const track=params.get('track')||prior.track||'Subspec';
     return {
       track:tracks.some(([key])=>key===track)?track:'all',
       kind:HazzardControls.kinds.some(([key])=>key===input)?input:'all',
@@ -304,84 +304,6 @@ window.HazzardPracticeDirectory = (() => {
   }
   // Use the directory's section membership and the same Start questions route.
   // Do not inherit a search, sitting or saved/weak filter from a previous visit.
-  function mountReview(list,context){
-    const m=HazzardMCQ,catalog=context.catalog.filter(m.servable());
-    const members=chapterMembership({...context,catalog}),byId=new Map(catalog.map(q=>[q.id,q]));
-    const counts=[],number=n=>n.toLocaleString('en-GB');
-    let answers=m.readStore().answers;
-    function reviewLink(key,ids,label,title){
-      const selection={kind:'practice',topics:['ch:'+key],mode:'all',track:'all',sitting:'',term:''};
-      const url=new URL(setURL('bank',selection));
-      url.searchParams.set('setTitle',title);
-      const link=element('a','sheet-row',label),count=element('small');
-      link.href=url.href;link.append(count);
-      const rows=Array.from(ids,id=>byId.get(id));
-      function update(){
-        const available=m.pick('setRows',{rows,answers});
-        const n=number(available.length);
-        count.textContent=n;
-        link.setAttribute('aria-label',title+' · '+n+(available.length===1?' question':' questions'));
-      }
-      update();counts.push(update);
-      return link;
-    }
-    // Keep the current search and scroll when a second window grades a
-    // question or the day changes while the reader is choosing a chapter.
-    const life=new AbortController();
-    list.closest('dialog').addEventListener('close',()=>life.abort(),{once:true});
-    function refreshCounts(event){
-      if(event.type==='storage'&&event.key!==null&&event.key!==m.KEY&&event.key!==m.LOG_KEY)return;
-      answers=m.readStore().answers;
-      for(const update of counts)update();
-    }
-    for(const type of ['storage','hazzard-review-day','hazzard-notebook-restored'])
-      addEventListener(type,refreshCounts,{signal:life.signal});
-    const sections=reviewSections(members).map(([key,ids])=>reviewLink(key,ids,ids.section,ids.title));
-    const header=element('div','directory-topic-header'),modes=element('div','choice-chips');
-    modes.setAttribute('role','group');modes.setAttribute('aria-label','Browse Harrison review');
-    const bySection=element('button','','By section'),byChapter=element('button','','By chapter');
-    bySection.type=byChapter.type='button';
-    modes.append(bySection,byChapter);
-    const search=element('input','directory-search');
-    search.type='search';search.placeholder='Chapter number or title';HazzardControls.field(search);
-    search.setAttribute('aria-label',search.placeholder);
-    const columns=element('div','review-columns');
-    columns.append(search,element('small','','Questions'));
-    header.append(modes,columns);list.before(header);
-
-    // Keep the short section menu cheap. Build the chapter links only on first use.
-    const words=HazzardSearchTerms.normalize;
-    let chapters;
-    function showChapters(){
-      chapters||=[...members].filter(([,ids])=>ids.reviewChapter).map(([key,ids])=>{
-        const {number,name}=HazzardChapterLabel.harrison(ids.reviewChapter);
-        const label='Ch. '+number;
-        const link=reviewLink(key,ids,'','Harrison '+label+' · '+name);
-        link.classList.add('review-chapter');
-        link.prepend(element('span','review-number',label),element('span','review-title',name));
-        return {number,title:words(name),link};
-      }).sort((a,b)=>Number(a.number)-Number(b.number));
-      const terms=words(search.value).replace(/^ch(?:apter)? ?(?=\d)/,'').split(' ');
-      // Only a leading number selects a chapter. COVID-19 and SARS-CoV-2 are titles.
-      const number=/^\d+$/.test(terms[0])?Number(terms.shift()):null;
-      const matches=chapters.filter(ch=>(number===null||Number(ch.number)===number)&&terms.every(term=>ch.title.includes(term)));
-      list.replaceChildren(...matches.map(ch=>ch.link));
-      if(!matches.length)list.append(element('p','directory-topic-empty','No matching chapters.'));
-      list.scrollTop=0;
-    }
-    function switchTo(chapter){
-      bySection.setAttribute('aria-pressed',String(!chapter));
-      byChapter.setAttribute('aria-pressed',String(chapter));
-      columns.hidden=!chapter;
-      list.closest('dialog').dataset.expanded=String(chapter);
-      if(chapter)showChapters();
-      else{list.replaceChildren(...sections);list.scrollTop=0;}
-    }
-    search.oninput=showChapters;
-    bySection.onclick=()=>switchTo(false);
-    byChapter.onclick=()=>switchTo(true);
-    switchTo(false);
-  }
   // First chapters of the five printed parts (8e, pp. 1, 107, 573, 1043, 1113).
   const parts=[
     [1,'I · Principles of Gerontology'],[7,'II · Principles of Geriatrics'],
@@ -572,8 +494,10 @@ window.HazzardPracticeDirectory = (() => {
   }
   function controls(rows,state,{topics=[],members,onChange,search=false,sittings=false,lists=false}){
     const form=element('div','question-filters');
+    const pictures=element('div','choice-chips');
     const topicList=topics.length?topicPicker(topics,state,onChange,members):null;
-    const exam=sittings?element('label','directory-sitting','Exam sitting'):null;
+    const exam=sittings?element('button','directory-topic-line directory-year-line','Exam year'):null;
+    if(exam){exam.type='button';exam.setAttribute('aria-haspopup','dialog');}
     const track=sittings?HazzardControls.filterPair(tracks,'track','Exam track',state,onChange,
       key=>rows.some(q=>q.kind==='past'&&trackOf(q)===key)):null;
     const sources=HazzardControls.sourceToggle(rows,state,()=>{
@@ -584,26 +508,56 @@ window.HazzardPracticeDirectory = (() => {
     const row=element('div','question-filter-row');
     row.setAttribute('role','group');row.setAttribute('aria-label','Question filters');
     row.append(sources);
-    if(lists){
-      const picture=element('button','','With picture');
+    {
+      const picture=element('button','','Only with a picture'),allPictures=element('button','','All questions');
+      allPictures.type='button';
       picture.type='button';picture.dataset.picture='';
-      const paint=()=>picture.setAttribute('aria-pressed',String(state.picture));
+      const paint=()=>{picture.setAttribute('aria-pressed',String(state.picture));allPictures.setAttribute('aria-pressed',String(!state.picture));};
+      allPictures.onclick=()=>{state.picture=false;paint();onChange();};
       picture.onclick=()=>{state.picture=!state.picture;paint();onChange();};
-      paint();row.append(picture);
+      paint();pictures.append(allPictures,picture);
     }
-    form.append(row,modeControl(state,onChange,lists));
-    if(topicList)form.append(topicList.picker);
-    const select=element('select','directory-control');
-    select.setAttribute('aria-label','Exam sitting');
+    const sheet=HazzardControls.sheet('Filter','directory-filter-sheet');
+    const filters=element('div','sheet-list directory-filter-body');
+    const trigger=element('button','directory-filter-trigger');trigger.type='button';
+    const detail=element('small');
+    trigger.append(element('span','','Filter'),detail);
+    const done=element('button','primary directory-filter-done','Show questions');done.type='button';done.onclick=()=>sheet.close();
+    const describe=()=>{detail.textContent=(state.kind==='all'?'Past exams and practice':state.kind==='past'?'Past exams':'Practice')+' · '+(state.track==='Basic'?'Basic':state.track==='Subspec'?'Subspecialty':'All exams')+(state.picture?' · Pictures':'')+(state.topics.length?' · Topics':'')+(state.sitting?' · '+state.sitting:'');};
+    trigger.onclick=()=>{describe();HazzardControls.show(sheet);};
+    form.append(modeControl(state,onChange,true),trigger,sheet);
+    filters.append(element('h3','','Questions from'),row);
+    sheet.append(filters,done);describe();
     if(sittings){
       const exams=[...new Set(rows.filter(q=>q.kind==='past').map(q=>q.t.replace(/-Basic$/,'-Subspec')))];
       exams.sort((a,b)=>HazzardEvidence.sittingDate(b)-HazzardEvidence.sittingDate(a));
-      select.add(new Option('All sittings',''));
-      for(const year of new Set(exams.map(key=>key.slice(0,4))))select.add(new Option(year,year));
-      for(const sitting of exams)select.add(new Option(sittingName(sitting),sitting));
-      select.value=state.sitting;track.hidden=exam.hidden=state.kind==='practice';
-      select.onchange=()=>{state.sitting=select.value;onChange();};
-      if(exams.length){row.append(track);exam.append(select);form.append(exam);}
+      const years=[['','All years'],...[...new Set(exams.map(key=>key.slice(0,4)))].map(year=>[year,year]),...exams.map(sitting=>[sitting,sittingName(sitting)])];
+      const selectedYear=element('span','directory-topic-selection');
+      const paintYear=()=>selectedYear.textContent=years.find(([key])=>key===state.sitting)?.[1]||'All years';
+      exam.append(selectedYear);paintYear();
+      track.hidden=exam.hidden=state.kind==='practice';
+      const yearSheet=HazzardControls.sheet('Exam year','directory-year-sheet');
+      const yearRows=element('div','sheet-list');
+      for(const [key,label] of years){
+        const button=element('button','sheet-row',label);button.type='button';
+        button.dataset.year=key;
+        button.onclick=()=>{state.sitting=key;paintYear();yearSheet.close();onChange();};
+        yearRows.append(button);
+      }
+      yearSheet.append(yearRows);form.append(yearSheet);
+      exam.onclick=()=>{
+        for(const button of yearRows.children)button.toggleAttribute('data-selected',button.dataset.year===state.sitting);
+        HazzardControls.show(yearSheet);
+      };
+      if(exams.length)filters.append(element('h3','','Exam'),track);
+    }
+    filters.append(element('h3','','Pictures'),pictures);
+    if(topicList||exam&&rows.some(q=>q.kind==='past')){
+      filters.append(element('h3','','Narrow it down'));
+      const narrow=element('div','directory-narrow');
+      if(topicList)narrow.append(topicList.picker);
+      if(exam&&rows.some(q=>q.kind==='past'))narrow.append(exam);
+      filters.append(narrow);
     }
     const input=element('input','directory-search');
     if(search){
@@ -612,7 +566,7 @@ window.HazzardPracticeDirectory = (() => {
       input.oninput=()=>{state.term=input.value;onChange();};
       form.append(input);
     }
-    return {form,input,showPool:topicList?.showPool};
+    return {form,input,showPool:(pool,preview)=>{topicList?.showPool(pool,preview);describe();},count:n=>{done.textContent='Show '+n.toLocaleString('en-GB')+' questions';}};
   }
   // One list of question rows, twenty at a time. The directory opens at the top and grows by its button.
   // A sheet passes the row it is on (around) and its scrolling box (scroller): the list opens on the rows
@@ -664,7 +618,7 @@ window.HazzardPracticeDirectory = (() => {
   }
   function restoreFilters(chapter,params,prior){
     const state=filterState(params,prior||{});
-    if(chapter!=='bank'){state.topics=['ch:'+chapter];state.track='all';}
+    if(chapter!=='bank'){state.topics=['ch:'+chapter];}
     return state;
   }
   function writeFilters(url,{kind,topics,sitting,term,track,mode,picture}){
@@ -699,28 +653,25 @@ window.HazzardPracticeDirectory = (() => {
     const prior=listLink?{}:visit||{...HazzardScreenResume.get(routeKey),term:''};
     const selection=restoreFilters(chapter,visit?new URLSearchParams():listLink?new URLSearchParams(listLink+'=1'):params,prior);
     if(visit)selection.mode=viewMode(visit);
-    if(!lists){
-      if(['saved','weak','wrong'].includes(selection.mode))selection.mode='all';
-      selection.picture=false;
-    }
+
     let interacted=false;
     const page=element('div',scroller===host?'mcq-page practice-directory':'practice-directory'),results=element('div','directory-results');
     const status=element('p','directory-count');status.setAttribute('role','status');
     const weakTopics=element('div','directory-weak');weakTopics.hidden=true;
     const tools=element('div','directory-tools'),start=element('a','directory-start','Start questions');
     tools.append(start);
-    const filters=controls(rows,selection,{topics,members,search:true,sittings:chapter==='bank',lists,onChange:()=>{
+    const filters=controls(rows,selection,{topics,members,search:true,sittings:true,lists,onChange:()=>{
       interacted=true;clearTimeout(searchTimer);remember();drawTurn++;
       start.hidden=true;results.replaceChildren();
       searchTimer=setTimeout(draw,selection.term.trim()?120:0);
     }});
     HazzardControls.field(filters.input,()=>{if(searchTimer)draw()});
     filters.input.dataset.chapterQuestionSearch='';
-    filters.input.hidden=chapter!=='bank'&&!selection.term;
+    filters.input.hidden=!selection.term;
     page.append(filters.form);
     if(timed)page.append(timed.parentElement);
     page.append(weakTopics,status,results,tools);
-    if(lists)filters.form.querySelector('.question-modes').append(status);
+    status.classList.add('sr-only');
     host.replaceChildren(page);
     // Saved questions keep their sittings folded as before.
     const groups=HazzardScreenResume.get('saved-questions')?.groups||{};
@@ -756,7 +707,7 @@ window.HazzardPracticeDirectory = (() => {
       let weak=null;
       try{if(selection.term.trim())await prepareSearch(rows,selection.term);}
       catch{if(ticket===drawTurn&&!signal.aborted)status.textContent=HazzardHealth.trouble.searchQuestions;return;}
-      try{if(selection.mode==='weak')weak=await weakSpots(rows,selection,members,answers);}
+      try{if(selection.mode==='wrong')weak=await weakSpots(rows,selection,members,answers);}
       catch{if(ticket===drawTurn&&!signal.aborted){status.hidden=false;status.textContent=HazzardHealth.trouble.weakLoad;}return;}
       if(ticket!==drawTurn||signal.aborted)return;
       // The topic rows lead the Weak spots list, ready before the questions so nothing below them jumps.
@@ -797,6 +748,7 @@ window.HazzardPracticeDirectory = (() => {
     let shown=null;
     function count(){
       const line=text=>selection.term.trim()?HazzardSearchTerms.resultLine(text):text;
+      filters.count(shown.length);
       if(!shown.length){
         status.textContent=line(HazzardMCQ.noMatches);
         return;
@@ -804,7 +756,7 @@ window.HazzardPracticeDirectory = (() => {
       const number=n=>n.toLocaleString('en-GB');
       const countLabel=number(shown.length)+(shown.length===1?' question':' questions');
       start.href=setURL(chapter,selection);
-      start.hidden=false;
+      start.hidden=false;start.textContent='Start '+number(shown.length)+' questions';
       const fresh=selection.mode==='all'?HazzardMCQ.unanswered(shown,answers).length:0;
       status.textContent=line(selection.mode==='all'?countLabel+' · '+number(fresh)+' not answered yet':countLabel);
     }
@@ -848,5 +800,5 @@ window.HazzardPracticeDirectory = (() => {
       members,answers,saved:m.readSaved(),signal,scroller:host,timed:bank.querySelector('[data-timed-test]'),lists:true
     }).ready;
   }
-  return {ordered,matches,selected,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,mountReview,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
+  return {ordered,matches,selected,weakSpots,mount,studySections,row,list,restoreFilters,filterState,writeFilters,chapterMembership,topicOptions,controls,renderGroups,addStems,fullStems,startStems,prepareSearch,chapterIds};
 })();

@@ -125,7 +125,7 @@ window.HazzardLawCards = (() => {
   async function questionLinks(host, id, question, studyOnly = false) {
     try {
       const data = await read();
-      if (host.dataset.bankId !== id || !host.querySelector('.mcq-result')) return;
+      if (host.dataset.bankId !== id || !host.querySelector('.mcq-result,.mcq-explanation')) return;
       // A repeated citation can be hidden after it is merged into the reference line.
       // The card itself still needs one visible destination, in both practice and exam review.
       const citations = host.querySelector('.mcq-citations:not([hidden])') || host.querySelector('details.answer-sources');
