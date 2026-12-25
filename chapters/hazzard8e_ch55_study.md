@@ -80,27 +80,32 @@ The University of Alabama at Birmingham (UAB) Life-Space Assessment tracks actua
 
 ### Barthel and FIM in inpatient rehabilitation (Cournan 2011 and IRF-PAI 2012)
 
-Standardized scales create a shared language across basic and instrumental activities of daily living (IADLs). The Barthel Index feels coarse because it rates only capacity (what a patient can do). In contrast, the Functional Independence Measure (FIM) quantifies **"burden of care"**, the exact help another person gives.
+Standardized scales create a shared language across basic and instrumental activities of daily living (IADLs).
+
+<span data-exam-ids="mcq-610da062dae0a19d869b2ef7" data-reader-metadata="exam"></span>The Barthel Index scores what the patient **can do**. The Functional Independence Measure (FIM) scores the **burden of care**: how much help another person gives.
+
+**Easily confused: Barthel Index or FIM**
+
+| Deciding feature | Barthel | FIM |
+|---|---|---|
+| **Measures** | What the patient can do. | The burden of care: type and amount of help. |
+| **Came first** | Yes, the older scale. | Built later to fix the Barthel's weaknesses. |
+| **Items** | 10 daily tasks from feeding to stairs, none cognitive. | 18: 13 motor, 5 cognitive. |
+| **Scoring and range** | 0, 5, 10, or 15 per item; total 0–100 (100 = full independence; also 0–20) | 1 (total help) to 7 (complete independence); total 18–126 (motor 13–91, cognitive 5–35) |
+| **Reliability, response to change** | Simple, but less responsive. | Highest, also against the Katz Index. |
+
+<p class="section-sources">Sources: Cournan, Rehabil Nurs 2011, pp. 112–113; <a href="?chapter=50#p743">Hazzard Ch. 50 p. 743</a>; Stroke Rehabilitation Clinician Handbook 2020, ch. 2, pp. 12–13; IRF-PAI Training Manual 2012, p. H-2</p>
 
 **Hazzard Table 50-2** compares mobility measures. Its FIM row prints **0–7** per item. [<a href="?chapter=50#p743">p. 743</a>]
 
-**Barthel Index and Functional Independence Measure (FIM) in rehabilitation (Cournan and IRF-PAI, external)**
-
-| Feature | Barthel Index | Functional Independence Measure (FIM) |
-|---|---|---|
-| **Core construct** | Capacity (what a patient "can do") | "Burden of care" (actual assistance another person gives) |
-| **Items and domains** | 10 daily tasks (includes walking, transfers, stairs) | 18 items: 13 motor + 5 cognitive (comprehension, expression, problem solving, social interaction, memory) |
-| **Scoring and range** | 0, 5, 10, or 15 per item; total 0–100 (100 = full independence; also 0–20) | 1 (total help) to 7 (complete independence); total 18–126 (motor 13–91, cognitive 5–35) |
-| **Key levels and cutoffs** | Minimal clinically important difference (MCID) 9.8 points; Israel Ministry of Health (MoH) neuro inpatient cutoff <16/20 | Level 5 = supervision or setup; level 6 = device or extra time; Israel MoH cutoff <75 |
-| **Evidence and clinical use** | Simpler to administer; coarser sensitivity to change | Higher reliability, validity, and responsiveness than Barthel and Katz; validated >80 yr; beats Sickness Impact Profile (SIP) and Short Form-36 (SF-36); motor predicts stay, care hours, discharge |
-
 **How to read Barthel Index vs FIM**
 
-- **Construct & range:** **Barthel** rates capacity across 10 basic activities of daily living (BADL) items (0–100 or 0–20; MCID 9.8); **FIM** quantifies actual **burden of care** across 18 items (13 motor + 5 cognitive, total 18–126).
+- **Meaningful change:** the minimal clinically important difference on the Barthel Index is 9.8 points.
+- **Cognitive items of the FIM:** comprehension, expression, problem solving, social interaction and memory.
 - **Decision cutoffs:** Israeli MoH inpatient neuro-rehab threshold is **Barthel <16/20** or **FIM <75**; on FIM, level 5 = supervision/setup and level 6 = device/extra time.
 - **Exam trap:** always inspect **individual FIM motor and cognitive items** separately — a walker at motor level 6 with poor problem solving (2) and memory (3) still requires safety supervision.
 
-FIM outperformed the Barthel and Katz indices in reliability, validity, and responsiveness. It is validated in adults over age 80. Its motor score predicts inpatient stay, care hours, and discharge destination. It beats the Sickness Impact Profile (SIP) and Short Form-36 (SF-36).
+The FIM is validated in adults over age 80. Its motor score predicts inpatient stay, care hours, and discharge destination. It beats the Sickness Impact Profile (SIP) and Short Form-36 (SF-36).
 
 Postdischarge self-report matches clinician ratings when cognition is intact. Caregiver proxies agree closely on motor and total scores, but less on cognition. Always inspect **individual FIM items** rather than relying solely on the total score. Walking at level 6 with low problem solving (2) and memory (3) still requires safety supervision.
 

@@ -42,6 +42,19 @@ GBS is primarily a clinical diagnosis supported by CSF analysis and electrodiagn
 
 Start immunotherapy as soon as GBS is diagnosed—**each day counts**, and efficacy beyond **~2 weeks** from first motor symptoms is uncertain (p. 3620). Once a patient has clearly reached plateau, immunotherapy is generally no longer indicated unless severe weakness suggests ongoing immune injury (p. 3620).
 
+IVIg and plasma exchange (PLEX) work in GBS, CIDP and myasthenia gravis. **Steroids** work in CIDP and myasthenia gravis but **not in GBS**.
+
+**Easily confused: what treats GBS, CIDP or myasthenia gravis**
+
+| Treatment | GBS | CIDP | Myasthenia gravis |
+| :--- | :--- | :--- | :--- |
+| **IVIg** | Works | Works | Works, for rapid rescue |
+| **PLEX** | Works as well as IVIg | Works | Works, for rapid rescue |
+| **Steroids** | Do not work | Work | Work, but may worsen weakness early |
+| **Course** | Plateau almost always within 4 weeks | Builds up over months | Worse with use or late in the day |
+
+<p class="section-sources">Sources: Harrison 22e, Ch. 458, pp. 3617, 3620–3622; Ch. 459, pp. 3626, 3630–3631.</p>
+
 - **First-line equal therapies:** **IVIg** (**2 g/kg** total over 5 daily infusions; often chosen first for ease and safety) or **plasmapheresis (PLEX)** (**40–50 mL/kg** exchange 4–6 times over 7–12 days; not simple plasma infusion). Meta-analysis shows therapy cuts mechanical ventilation nearly in half (**27% -> 14%** with PLEX) and increases 1-year full recovery (**55% -> 68%**) (pp. 3620–3621).
 - **Critical do-nots:**
   - **Never give glucocorticoids**—steroids are ineffective in GBS (unlike CIDP) (p. 3621).
@@ -52,7 +65,7 @@ Start immunotherapy as soon as GBS is diagnosed—**each day counts**, and effic
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> If a GBS patient shows no major strength gain right after completing 5 days of IVIg, <strong>continue supportive/respiratory monitoring without switching to PLEX or adding steroids</strong>—recovery commonly takes weeks, and corticosteroids do not work in GBS (p. 3621).</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>GBS vs CIDP vs MMN steroid rule</strong></summary><div class="memory-hook-body"><ul><li><strong>GBS:</strong> IVIg or PLEX — <strong>NO steroids</strong>.</li><li><strong>CIDP:</strong> IVIg, scIg, PLEX, <strong>AND steroids</strong> all work.</li><li><strong>MMN:</strong> IVIg or scIg — <strong>NO steroids and NO PLEX</strong>.</li><li><strong>IgG4 nodopathies (CNTN1/NF155):</strong> Poor IVIg response -> <strong>Rituximab</strong>.</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>MMN and IgG4 nodopathies: what fails</strong></summary><div class="memory-hook-body"><ul><li><strong>MMN:</strong> IVIg or scIg — <strong>NO steroids and NO PLEX</strong>.</li><li><strong>IgG4 nodopathies (CNTN1/NF155):</strong> Poor IVIg response -> <strong>Rituximab</strong>.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 458, pp. 3620–3622.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bd1708e17c9f1da9803d8051,mcq-b002fbac7995c3f45565f22f,mcq-b68785058ba8da505dadd1b0">Asked 3x · 2025, 2024, 2023</a></p>

@@ -10,11 +10,17 @@ Community urinary incontinence (UI) affects ~**35% of women** (12% daily) and **
 
 Continence requires low-pressure storage, fullness sensation, coordinated voiding, plus mobility, dexterity, cognition, and toilet access. The **cortex inhibits** voiding while the **brain stem facilitates** it: stroke, Parkinson disease, or frontal white-matter disease removes suprapontine inhibition (urgency UI); suprasacral spinal/brain-stem lesions cause **detrusor-sphincter dyssynergia**; sacral lesions impair detrusor contraction.
 
-| Pathway | Level | Action |
+<span data-exam-ids="mcq-a77459f28aa5bea68b87e0b9" data-reader-metadata="exam"></span>The sympathetic system **stores** urine, the parasympathetic system **empties** the bladder, and the somatic nerves hold the pelvic floor.
+
+**Easily confused: sympathetic, parasympathetic or somatic control of the bladder**
+
+| Nerve | What it does | What acts on it |
 |---|---|---|
-| **Sympathetic** | T11–L2 | Relaxes dome (β) and closes neck/urethra (α) during storage |
-| **Somatic** | S2–S4 | Maintains pelvic floor and external sphincter tone |
-| **Parasympathetic** | S2–S4 | Contracts detrusor cholinergically to void |
+| **Sympathetic (T11–L2)** | Stores: relaxes the dome (β), closes the neck and urethra (α) | Mirabegron relaxes the bladder; alpha blockers relax the urethra |
+| **Parasympathetic (S2–S4)** | Empties: contracts the detrusor (cholinergic) | Antimuscarinics block it; cholinesterase inhibitors can cause urgency |
+| **Somatic (S2–S4)** | Holds: pelvic floor and external sphincter | Pelvic floor (Kegel) exercises |
+
+<p class="section-sources">Sources: <a href="?chapter=47#p700">Hazzard p. 700</a>, <a href="?chapter=47#p703">p. 703</a>, <a href="?chapter=47#p709">p. 709</a>, <a href="?chapter=47#p711">pp. 711–713</a></p>
 
 Normal filling pressure is **≤15 cm H₂O**, first urge 150–350 mL, capacity **300–600 mL**, voiding every 3–4 h (<2 min). With aging, postvoid residual (PVR) rises and capacity falls; involuntary detrusor contractions occur in **40%–75%** of older incontinent adults (5%–10% of continent women; up to 1/3 of minimally symptomatic men). In women, obesity, deconditioning, hysterectomy, and oral estrogen raise risk (prior childbirth matters less >65 yr). **Detrusor hyperactivity with impaired contractility (DHIC)** empties **<1/3** of bladder volume and mimics outlet obstruction—obtain cystometry/pressure-flow study before prostatectomy in frail men with Parkinson disease or spinal cord injury.
 

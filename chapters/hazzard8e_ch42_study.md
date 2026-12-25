@@ -46,12 +46,22 @@ The **Fried physical phenotype** scores **5 criteria (0–5)**: **≥3 = frail**
 
 > Current practice (not the book): Score the CFS on the person's baseline about 2 weeks before the acute illness, asking someone who knows them if the patient cannot say — Clinical Frailty Scale v2.0 guidance (Rockwood, Dalhousie University), 2020.
 
-**Frailty scales and screening instruments (Table 42-3)**
+<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>The **Frailty Index** can be scored from the medical record. The **Clinical Frailty Scale** needs a clinician's judgment, and the **Fried phenotype** needs a grip test and a timed walk.
+
+**Easily confused: Frailty Index, Clinical Frailty Scale or frailty phenotype**
+
+| Deciding feature | Frailty Index | Clinical Frailty Scale | Fried phenotype |
+|---|---|---|---|
+| **Scored by** | Deficits present ÷ deficits considered | The clinician's overall impression | Counting five physical criteria |
+| **From the record alone** | Yes, or after a comprehensive geriatric assessment (CGA) | No, it is a clinical judgment | No, grip and walk are measured |
+| **Disease and disability** | Counted as deficits | Mixed into the judgment | Left out |
+
+<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard pp. 620–623</a></p>
+
+**Other frailty scales (Table 42-3)**
 
 | Instrument | Format & cutoff | Best clinical match (e.g., before transcatheter aortic valve implantation [TAVI]) |
 |---|---|---|
-| **Frailty Index (FI)** | Items vary (70 originally); ratio 0–1 (ceiling ~0.7) | Chart / comprehensive geriatric assessment (CGA) |
-| **CFS** | 1–7 (v2.0: 1–9) bedside dependence | Quick clinician judgment of baseline function |
 | **FRAIL** | **≥3/5** self-report (Fatigue, Resistance, Ambulation, Illnesses, Loss of weight) | Rapid interview/phone screen; no equipment |
 | **Edmonton (EFS)** | 9 domains, **0–17** (includes clock draw & Timed Up and Go [TUG]) | Multidomain bedside assessment |
 | **Vulnerable Elders Survey (VES-13)** | **≥3/10** (age, self-rated health, function) | Self-report oncology/community vulnerability |
