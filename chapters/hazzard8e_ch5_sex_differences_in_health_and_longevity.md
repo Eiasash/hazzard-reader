@@ -120,6 +120,45 @@ Comparing causes of death between the sexes and even within a sex over time requ
 
 *TABLE 5-1 ■ SEX DIFFERENCES IN TOP CAUSES OF DEATHS IN THE UNITED STATES OVER THE 50-YEAR PERIOD BETWEEN 1960 AND 2017*
 
+| DISEASES<br>GENDER (LIFE EXPECTANCY) | 1960<br>MEN (67) | 1960<br>WOMEN (73) | 2017<br>MEN (76) | 2017<br>WOMEN (81) |
+|---|---|---|---|---|
+| **Heart disease (1)** | | | | |
+| Percent of all deaths | 40 | 37 | 24 | 22 |
+| Age-adjusted rate | 376 | 206 | 209 | 130 |
+| Age-adjusted ratio (male to female) | **1.8** | | **1.6** | |
+| **All cancers (2)** | | | | |
+| Percent of all deaths | 15 | 17 | 21 | 23 |
+| Age-adjusted rate | 143 | 111 | 181 | 131 |
+| Age-adjusted ratio | **1.3** | | **1.4** | |
+| **Chronic lower respiratory disease (3)** | | | | |
+| Percent of all deaths | 0.7 | 0.4 | 5.2 | 6.2 |
+| Age-adjusted rate | 6.8 | 4.8 | 45 | 38 |
+| Age-adjusted ratio | **1.4** | | **1.2** | |
+| **Stroke (4)** | | | | |
+| Percent of all deaths | 9.5 | 14 | 4.3 | 6.2 |
+| Age-adjusted rate | 85 | 75 | 38 | 37 |
+| Age-adjusted ratio | **1.1** | | **1.0** | |
+| **Alzheimer disease (6)** | | | | |
+| Percent of all deaths | 0.01 | 0.04 | 2.6 | 6.1 |
+| Age-adjusted rate | 0.2<sup>a</sup> | 0.3<sup>a</sup> | 25 | 35 |
+| Age-adjusted ratio | **0.7**<sup>a</sup> | | **0.7** | |
+| **Diabetes mellitus (7)** | | | | |
+| Percent of all deaths | 1.2 | 2.4 | 3.2 | 2.7 |
+| Age-adjusted rate | 12 | 15 | 27 | 17 |
+| Age-adjusted ratio | **0.8** | | **1.6** | |
+| **Chronic kidney diseases (8)** | | | | |
+| Percent of all deaths | 1.2 | 1.3 | 1.8 | 1.8 |
+| Age-adjusted rate | 6.8 | 4.8 | 19 | 13 |
+| Age-adjusted ratio | **1.4** | | **1.4** | |
+| **Influenza and pneumonia (9)** | | | | |
+| Percent of all deaths | 3.9 | 3.9 | 1.8 | 2.1 |
+| Age-adjusted rate | 35 | 22 | 17 | 13 |
+| Age-adjusted ratio | **1.6** | | **1.3** | |
+
+<sup>a</sup>Standardized to 100,000 population, not age-adjusted rates.
+Numbers in parentheses represent rank in percent of total deaths in 2017. Causes among top 10 not listed are unintentional accidents (#5) and suicides (#10), both heavily male-biased. The 1960 age-adjustment used the 1940 US standard population, whereas the 2017 adjustment used a different—year 2000—standard population. Therefore, comparisons of age-adjusted values cannot meaningfully be made across years.
+*Data from US National Vital Statistics Reports.*
+
 than it did 57 years ago (16%). Does this mean that we are getting progressively worse at preventing and treating cancer?
 
 Obviously not. The occurrence of heart disease or cancer, like 9 of the 10 top causes of death (excluding only cause #10—suicide) in the United States today, accelerates with age. Today, we live roughly 9 years longer than we did in 1960, sexes combined. Thus, we are more frequently succumbing to cancer today compared with 50 years ago simply because we are not dying of other things first. We are also less frequently succumbing to heart diseases despite not dying of other things first and despite living longer. This is truly one of the signature accomplishments of modern medicine.

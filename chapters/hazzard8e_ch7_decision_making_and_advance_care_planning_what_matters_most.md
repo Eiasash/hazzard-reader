@@ -94,11 +94,26 @@ In deciding whether to perform laboratory, imaging, or other ancillary tests, th
 
 *TABLE 7-1 ■ ISSUES TO CONSIDER IN DECIDING WHETHER TO PERFORM A DIAGNOSTIC TEST AND HOW TO INTERPRET RESULTS*
 
+| |
+|---|
+| • How will the results be used?<br>  ◦ Establish a diagnosis<br>    ▪ Is there a safe and effective treatment?<br>    ▪ Do comorbid conditions preclude treatment or make it ineffective?<br>    ▪ Will the patient accept the treatment?<br>  ◦ Establish prognosis<br>    ▪ Does patient want the information?<br>    ▪ Monitor disease progression or response to therapy<br>• Definition and interpretation of normal (see Table 7-2)<br>• Is the test accurate in the patient for whom it is being considered?<br>• Can the test distinguish persons with and without the targeted condition?<br>• Do the potential consequences of the test justify its cost and inconvenience?<br>• Can the test be performed and interpreted in a competent fashion? |
+
 *[sic — Table 7-1 cross-references Table 7-2 for "Definition and interpretation of normal," whereas Table 7-2 on p. 112 presents noninvasive carotid imaging accuracy]*
 
 ![Table 7-2](hazzard8e_ch7_table-7-2_p112.webp)
 
 *TABLE 7-2 ■ ACCURACY OF NONINVASIVE IMAGING TECHNIQUES FOR DIAGNOSING 70% TO 99% CAROTID STENOSIS COMPARED WITH INTRA-ARTERIAL ANGIOGRAPHY*
+
+| IMAGING TECHNIQUE | SENSITIVITY (95% CI) | SPECIFICITY (95% CI) | +LR | −LR |
+|---|---|---|---|---|
+| CEMRA | 95% (88–97) | 93% (89–96) | 13 | 0.06 |
+| DUS | 89% (85–92) | 84% (77–89) | 5.6 | 0.13 |
+| MRA | 88% (82–92) | 84% (76–97) | 5.5 | 0.14 |
+| CTA | 77% (68–84) | 95% (91–97) | 15 | 0.24 |
+
+CEMRA, contrast-enhanced magnetic resonance angiography; CTA, computed tomographic angiography; DUS, Doppler ultrasonography; LR, likelihood ratio; MRA, magnetic resonance angiography.
+
+*Adapted with permission from Kelly AG, Holloway RG. Review: noninvasive imaging techniques may be useful for diagnosing 70% to 99% carotid stenosis in symptomatic patients. ACP J Club. 2006;145(3):77.*
 
 CEMRA, contrast-enhanced magnetic resonance angiography; CTA, computed tomographic angiography; DUS, Doppler ultrasonography; LR, likelihood ratio; MRA, magnetic resonance angiography. Adapted with permission from Kelly AG, Holloway RG. Review: noninvasive imaging techniques may be useful for diagnosing 70% to 99% carotid stenosis in symptomatic patients. ACP J Club. 2006;145(3):77.
 
@@ -128,6 +143,13 @@ ACP and goals of care conversations can occur in various settings, including amb
 
 *TABLE 7-3 ■ ADVANCE CARE PLANNING IS A MULTISTEP PROCESS*
 
+| STEP | EXAMPLES OF QUESTIONS TO ENGAGE PATIENTS IN ACP DISCUSSIONS |
+|---|---|
+| Explore the person’s readiness and identify barriers to advance care planning. | • “Advance care planning helps me work with you and your family to understand how to plan your medical care in case you lose the ability to make decisions. Can we talk about this today?”<br>• “Have you ever completed an advance directive, like a living will? What did it say? Is it up-to-date?” |
+| Identify a trusted person as a medical decision maker to help clinicians apply overarching care goals to specific clinical situations in the event that the person loses decisional capacity. | • “Is there someone you trust to be involved in making medical decisions on your behalf, if you are not able to do so?” “It is important to include her in these conversations so she knows what is important to you. Do you think she could come with you to your next clinic visit?”<br>• “What have you talked about?” or “What would you tell him is important about your medical care? |
+| Explore the person’s values and priorities in life, and discuss what constitutes an acceptable quality of life. | • “Have you had any previous experience with making decisions about medical care during a serious illness? Can you tell me about that?”<br>• “When (eg, you were hospitalized; a loved one died), did this situation change your thoughts about what is important to you in the future or what would be unacceptable, where you wouldn’t want to live like that?” |
+| Document care preferences in an advance directive document (eg, medical power of attorney, living will) or the electronic medical record; and ensure that written plans are communicated, stored, and retrievable. | • “Since you’ve chosen (someone) to help make decisions on your behalf if you are very sick and unable to speak with me, I recommend that you complete the medical power of attorney form to make it official.”<br>• “Can you bring in your advance directives? It helps me, the clinic, and the hospital, know what is important to you if you are very sick.” |
+
 Health care providers should have phrases for introducing a desire to discuss ACP, such as, “We’re taking a step back to talk about the big picture with your care. I do this with all my patients so I can provide you with the kind of care you would want.” The introduction should aim to normalize the process and emphasize to the patient and family the goal of providing medical care that is aligned with their goals. Then, clinicians and teams can engage individuals and their families by introducing key concepts over time, as outlined in Table 7-3. Each concept can be discussed individually and often in 5 minutes or less, based on time constraints and patient needs.
 
 Many clinicians provide comprehensive care for older adults with multiple chronic conditions and functional limitations. Throughout an individual’s journey of living with advanced illness, there are opportunities for ongoing conversations. Developed by the Ariadne Labs, the Serious Illness Conversation Guide helps clinicians conduct successful conversations in an intentional sequence. The guide is readily available and provides patient-tested language.
@@ -145,6 +167,18 @@ ACP conversations will be more successful with consideration of the individual�
 ![Table 7-4](hazzard8e_ch7_table-7-4_p115.webp)
 
 *TABLE 7-4 ■ ADVANCE CARE PLANNING RESOURCES*
+
+| RESOURCE | DESCRIPTION | WEB ADDRESS |
+|---|---|---|
+| ACP Decisions | ACP videos describing overall goals of care, CPR, and mechanical ventilation have been shown to influence patients’ and surrogates’ preferences for end-of-life care. | http://www.acpdecisions.org/ |
+| American Bar Association: Consumer’s Toolkit for Health Care Advance Planning | Toolkit for patients regarding all aspects of advance care planning and state-specific advance directives. | www.abanet.org/aging (select under Resources & Research) |
+| The Conversation Project | Written toolkit with values-based questions to help individuals start conversations with loved ones. | http://theconversationproject.org/ |
+| *GO WISH* Card Game | A card game that supports thinking and talking about what’s important to individuals and their family members if someone becomes seriously ill. | http://codaalliance.org/go-wish/ |
+| National POLST | Resources for health care practitioners about shared decision-making conversations and appropriate use of portal medical orders for life-sustaining treatments. | www.polst.org |
+| PREPARE | A website with video stories in English or Spanish that focuses on preparing people through a five-step process for exploring personal preferences and discussing with doctors and family. | https://www.prepareforyourcare.org |
+| Respecting Choices | National training for medical professionals in advance care planning, using a facilitator-based approach. | https://respectingchoices.org/ |
+| Serious Illness Care Program | Resources for teams and health systems to develop a scalable serious illness care program. | http://ariadnelabs.org |
+| Stanford Letter Project | An online template that creates an Advance Directive as a letter to the doctor; written at a fifth grade level, available in multiple languages. | http://med.stanford.edu/letter.html |
 
 *[sic — Table 7-4 prints "portal medical orders" in the National POLST row rather than "portable medical orders" as in the text on p. 113]*
 

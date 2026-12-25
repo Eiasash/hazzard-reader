@@ -76,6 +76,10 @@ There are several ways clinicians can improve disclosure of complementary therap
 
 *TABLE 24-1 ■ INCORPORATING AN INTEGRATIVE MEDICINE HISTORY INTO THE COMPREHENSIVE GERIATRIC ASSESSMENT (CGA)*
 
+| |
+|---|
+| Components of an Integrative Health History for the CGA:<br>• Illness representation:<br>◦ How do you explain your current illness or symptoms?<br>◦ What do you think is the cause of your current illness or symptoms?<br>• Ask patient to identify current sources of stress and support<br>• Ascertain current interprofessional team of conventional and complementary health care providers (see I-CAM-Q)<br>• Ask about health behaviors, such as nutrition, physical activity, sleep, and avoidance of substance use<br>• Assess motivational stage of patient<br>• Ask about spiritual or cultural beliefs that help patient cope with illness and maintain health<br>• Ask patient about current and past complementary therapy use (see I-CAM-Q)<br>• During medication history, ask patient about use of natural products (eg, herbal medicine, dietary supplements) |
+
 ## CLINICAL CASE
 
 Ms. S is an 81-year-old female with history of cerebrovascular accident (CVA) complicated by residual left-sided weakness, atrial fibrillation, heart failure (HF) with preserved ejection fraction, gout, lumbar spinal stenosis, mild cognitive impairment, falls, and depression who presents to the outpatient geriatrics consult clinic. Her goal is to live independently as long as possible. Since her stroke 1 year prior, she has struggled with her gait and ambulates with a rolling walker. She had one fall in the past 6 months and is afraid of falling. She is interested in integrative therapies she could use to improve her health and well-being.
@@ -121,6 +125,27 @@ Eicosapentaenoic (EPA) and docosahexaenoic (DHA) acids are the two main omega-3 
 ![Table 24-2](hazzard8e_ch24_table-24-2_p333.webp)
 
 *TABLE 24-2 ■ INTEGRATIVE MEDICINE RESOURCES FOR THE GERIATRIC HEALTH PROFESSIONAL*
+
+| AREA/DOMAIN | RESOURCE | DESCRIPTION |
+|---|---|---|
+| General information about integrative medicine | Textbook: *Integrative Medicine: Fourth Edition* by David Rakel | Written by physicians, this textbook is organized via a clinical, disease-oriented approach, providing evidence-based practical guidance for an integrative approach to patient care. |
+| General information about integrative medicine | National Center for Complementary and Integrative Health (NCCIH): nccih.nih.gov | Provides information oriented toward patients and health care professionals regarding complementary health products and practices. |
+| General information about integrative medicine | Cochrane Complementary Medicine: cam.cochrane.org | Access evidence-based information about complementary, alternative, and integrative medicine therapies. |
+| General information about integrative medicine | Academic Consortium for Integrative Medicine & Health | Membership of academic medical centers that disseminates information on research, education, and clinical models of integrative health. |
+| Dietary supplements and natural products | *Natural Medicines* Database | Provided by the Therapeutic Research Center, the *Natural Medicines* Database is a comprehensive resource for dietary supplements, herbal medicines, and complementary and integrative therapies. |
+| Dietary supplements and natural products | National Institutes of Health Office of Dietary Supplements | Provides fact sheets that give a current overview of individual vitamins, minerals, and other dietary supplement ingredients. Fact sheets are available for both clinicians and consumers. https://ods.od.nih.gov/ |
+| Dietary supplements and natural products | ConsumerLab.com | Provides independent test results and information to help consumers and health care professionals identify high-quality natural products. |
+| Lifestyle medicine | American College of Lifestyle Medicine | Medical professional society for physicians and other health professionals dedicated to the practice of Lifestyle Medicine, or the use of evidence-based lifestyle therapeutic approaches (nutrition, physical activity, sleep, stress management, avoidance of risky substances, and social connection). |
+| Lifestyle medicine | VA Whole Health | US Department of Veterans Affairs program that supports health and well-being—centers around “what matters to you, not what is the matter with you.” https://www.va.gov/wholehealth/ |
+| Physical activity | National Association of Area Agencies on Aging (AAAs) | More than 90% of AAAs deliver at least one program targeted toward healthy aging, including balance and tai chi classes. |
+| Physical activity | National Institute on Aging Exercise and Physical Activity resource | Includes a series of articles and resources oriented toward patients to support physical activity in older age. |
+| Tai chi | NCCIH | Information about the evidence for tai chi for health professionals: https://www.nccih.nih.gov/health/tai-chi-and-qi-gong-in-depth |
+| Yoga | Yoga Alliance | Locate registered yoga schools and teachers at yogaalliance.org/Directory. |
+| Yoga | International Association of Yoga Therapists (IAYT) | Locate a C-IAYT certified yoga therapist at https://www.iayt.org/. |
+| Yoga | SilverSneakers Yoga | Offers yoga classes oriented toward older adults: https://tools.silversneakers.com. |
+| Acupuncture | National Certification Commission for Acupuncture and Oriental Medicine | Information on national and state regulations, licensure, and database to find practitioners: https://www.nccaom.org/. |
+| Chiropractic care | American Chiropractic Association | Locate a licensed chiropractor in your state at https://www.acatoday.org/About/Related-Organizations/State-Licensing-Boards. |
+| Integrative clinical care | Osher Collaborative for Integrative Medicine | An international group of seven academic centers funded by The Bernard Osher Foundation to study, teach, and practice integrative medicine. Locate clinical centers and other resources via https://www.oshercollaborative.org/. |
 
 <a id="p334"></a>**[p. 334]**
 

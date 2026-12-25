@@ -209,6 +209,23 @@ Certain intrinsic mechanisms for altered colonic function in older persons with 
 
 **Table 87-4 — Pathophysiological mechanisms for constipation in older people**
 
+| |
+|---|
+| **Chronic Constipation** |
+| Intrinsic myenteric plexus dysfunction |
+| Increased collagen deposit in colon (age-related) |
+| Reduced inhibitory nerve input to circular muscle (age-related) |
+| Increased binding of plasma endorphins to gut receptors (age-related) |
+| Prolonged transit owing to extrinsic factors (immobility, diet, drugs, comorbidity) |
+| **Rectal Outlet Delay** |
+| Rectal dysmotility |
+| Rectal dyschezia secondary to suppression or disregard of urge to pass stool |
+| Sacral cord dysfunction |
+| Pelvic floor descent |
+| Pelvic floor dyssynergia (paradoxical contraction of pelvic floor muscles and external sphincter) |
+| Irritable bowel disease |
+| Weak abdominal musculature |
+
 Another possible intrinsic factor is age-related deficit in the density of inhibitory nerves, or in the binding sites on smooth muscle for inhibitory gut neuropeptides. In vitro studies of colons across age groups showed an
 <a id="p1357"></a>**[p. 1357]**
 age-related reduction in the amplitude of inhibitory junction potentials, but no decrease in the levels of inhibitory gut neuropeptides. This age-related decline occurs earlier in women as compared with men. Such a decrease in inhibitory nerve input to the circular smooth muscle could result in segmental motor incoordination, which may lengthen transit time and promote constipation in older persons with other predisposing risk factors. Individuals older than age 60 have higher plasma concentrations of beta-endorphin with increased binding to opiate receptors in the gut wall and myenteric plexus. Higher opiate binding has the effect of relaxing colonic tone, reducing motility, and inhibiting the gastrocolic reflex. Constipation is more prevalent in patients with nonulcer dyspepsia, as both conditions involve gastrointestinal hypomotility.
@@ -775,6 +792,32 @@ _Senna_ is a cheap and safe agent for use in older patients. A trial of cascara 
 <a id="p1374"></a>**[p. 1374]**
 
 ![Table 87-9](hazzard8e_ch87_table87-9_p1374.webp)
+
+**Table 87-9 - Medications used in older people with constipation**
+
+| TYPE | GENERIC NAME | TRADE NAME | DOSAGE | SIDE EFFECTS | TIME TO ONSET OF ACTION (*H*) | MECHANISM OF ACTION |
+|---|---|---|---|---|---|---|
+| Fiber | Bran | — | 1 cup/d | Bloating, flatulence, iron and calcium malabsorption | — | Stool bulk increases, colonic transit time decreases, gastrointestinal motility increases |
+| Fiber | Psyllium | Metamucil<br>Konsyl | 1 tsp up to 3 times daily | Bloating, flatulence | — | Stool bulk increases, colonic transit time decreases, gastrointestinal motility increases |
+| Fiber | Methylcellulose | Citrucel | 1 tsp up to 3 times daily | Less bloating | — | Stool bulk increases, colonic transit time decreases, gastrointestinal motility increases |
+| Fiber | Calcium polycarbophil | FiberCon | 2–4 tablets once daily | Bloating, flatulence | — | Stool bulk increases, colonic transit time decreases, gastrointestinal motility increases |
+| Stool softener | Docusate sodium | Colace | 100 mg twice daily | | 12–72 | |
+| Hyperosmolar agents | Sorbitol | — | 15–30 mL once daily or twice daily | Sweet tasting, transient abdominal cramps, flatulence | 24–48 | Nonabsorbable disaccharides metabolized by colonic bacteria into acetic acid and other short-chain fatty acids |
+| Hyperosmolar agents | Lactulose | Chronulac | 15–30 mL once daily or twice daily | Same as sorbitol | 24–48 | Nonabsorbable disaccharides metabolized by colonic bacteria into acetic acid and other short-chain fatty acids |
+| Hyperosmolar agents | PEG | Golytely<br>Colyte<br>Miralax | 8–32 oz once daily | Incontinence due to potency | 0.5–1 | Osmotically increases intraluminal fluids |
+| Stimulant | Glycerin | | Suppository; up to once daily | Rectal irritation | 0.25–1 | Evacuation induced by local rectal stimulation |
+| Stimulant | Bisacodyl | Ducolax | 10 mg suppositories or 5–10 mg by mouth up to 3 times/wk | Incontinence, hyperkalemia *[sic: a stimulant laxative lowers potassium]*, abdominal cramps, rectal burning with daily use of suppository form | 0.25–1 | Bisacodyl and sodium picosulfate are prodrugs that are hydrolyzed by colonic bacteria (sodium picosulfate) or intestinal and colonic brush border enzymes (bisacodyl) to the active metabolite, bis-(p-hydroxyphenyl)-pyridyl-2-methane, which has antiabsorptive/secretory and prokinetic effects |
+| Stimulant | Picosulfate | | | | | Similar to bisacodyl |
+| Stimulant | Anthraquinones (senna, cascara) | Senokot<br>Perdiem (plain)<br>Peri-Colace | 2 tablets once daily to 4 tablets twice daily<br>1–2 tsp once daily<br>1–2 tablets once daily | Degeneration of Meissner and Auerbach plexus (unproven), malabsorption, abdominal cramps, dehydration, melanosis coli | 8–12<br>8–12<br>8–12 | Electrolyte transport altered by increased intraluminal fluids; myenteric plexus stimulated; motility increases |
+| Saline laxative | Magnesium | Milk of magnesia | 15–30 mL once daily or twice daily | Magnesium toxicity, dehydration, abdominal cramps, incontinence | 1–3 | Fluid osmotically drawn into small bowel lumen; cholecystokinin stimulated; colon transit time decreases |
+| Saline laxative | Magnesium | Haliey’s M-O (with mineral oil) | 15–30 mL once daily or twice daily | Magnesium toxicity, dehydration, abdominal cramps, incontinence | 1–3 | Fluid osmotically drawn into small bowel lumen; cholecystokinin stimulated; colon transit time decreases |
+| Lubricant | Mineral oil | — | 15–45 mL | Lipid pneumonia, malabsorption of fat-soluble vitamins, dehydration, incontinence | 6–8 | Stool lubricated |
+| Enemas | Mineral oil retention enema | — | 199–250 mL once daily per rectum | Incontinence, mechanical trauma | 6–8 | Stool softened and lubricated |
+| Enemas | Tap water enema | — | 500 mL per rectum | Mechanical trauma | 5–15 min | Evacuation induced by distended colon; mechanical lavage |
+| Enemas | Phosphate enema | Fleet | 1 unit per rectum | Accumulated damage to rectal mucosa, hyperphosphatemia, mechanical trauma | 5–15 min | Evacuation induced by distended colon; mechanical lavage |
+| Enemas | Soapsuds enema | — | 1500 mL per rectum | Accumulated damage to rectal mucosa, mechanical trauma | 2–15 min | Evacuation induced by distended colon; mechanical lavage |
+
+Adapted with permission from Locke GR 3rd, Pemberton JH, et al. AGA technical review on constipation. American Gastroenterological Association. Gastroenterology. 2000;119(6):1766–1778.
 
 > Current practice (not the book): avoid oral mineral oil in older adults (potential for aspiration; safer alternatives available). — AGS Beers Criteria, 2023.
 

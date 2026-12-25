@@ -35,6 +35,15 @@ Primary or idiopathic osteoporosis has been historically classified as postmenop
 
 ![Table 51-1](hazzard8e_ch51_table51-1_p760.webp)
 
+**Table 51-1 - World Health Organization criteria for osteoporosis**
+
+| WHO CLASSIFICATION | BMD T-SCORE |
+|---|---|
+| Normal | > −1 |
+| Osteopenia | ≤ −1 but > −2.5 |
+| Osteoporosis | ≤ −2.5 |
+| Severe osteoporosis | ≤ −2.5 + fragility fracture |
+
 
 <p data-content-block="how-to-read"><strong>How to read the WHO criteria for osteoporosis</strong></p>
 
@@ -109,6 +118,14 @@ osteoclast/osteoblast interaction depends on the expression by osteoclast precur
 RANKL is mainly a cytoplasmic membrane-bound molecule; to a lesser extent, it is secreted. Mature osteoblasts and osteocytes also produce a decoy receptor for RANKL called osteoprotegerin (OPG). OPG competitively binds to RANKL and prevents the interaction between RANK and RANKL, thus decreasing osteoclastogenesis and osteoclastic bone resorption and increasing osteoclast apoptosis. More recently, a group of molecules known as ephrins has been identified as key players in regulating osteoblast/osteoclast interaction. This cellular communication is bidirectional and involves a trans-membrane ligand known as ephrinB2, expressed by osteoclasts, and its receptor EphB4 expressed by osteoblasts (see **Figure 51-4** ). This signaling seems to limit osteoclast activity while enhancing osteoblast differentiation. Consequently, osteoblastogenesis and osteoclastogenesis, along with corresponding bone formation and resorption, are tightly and ineluctably coupled. The differentiation and activation of both osteoblasts and osteoclasts depend critically on each other; however, recent evidence indicates that osteocytes also play an essential role in bone turnover by regulating osteoblast function and survival as well as osteoclast function; all modulated by hormones, growth factors, and mechanical forces.
 
 ![Table 51-2](hazzard8e_ch51_table51-2_p764.webp)
+
+**Table 51-2 - Local factors regulating bone cell interaction and activity**
+
+| STIMULATORS OF BONE RESORPTION | STIMULATORS OF BONE FORMATION |
+|---|---|
+| RANK ligand<br>Interleukins-1, -6, -8, -11<br>Macrophage colony-stimulating factor<br>Vitamin D<br>Glucocorticoids<br>Parathyroid hormone<br>Tumor necrosis factor<br>Reduced mechanical force/low gravity<br>Epidermal growth factor<br>Platelet-derived growth factor<br>Fibroblast growth factors<br>Leukemia inhibitory factor<br>Prostaglandins<br>Thyroid hormone | Vitamin D<br>Estrogen<br>Androgen<br>Insulin-like growth factors Transforming growth factor Mechanical force<br>Fibroblast growth factors Platelet-derived growth factor<br>Bone morphogenetic proteins |
+| **INHIBITORS OF BONE RESORPTION** | **INHIBITORS OF BONE FORMATION** |
+| Estrogen<br>Androgen<br>Osteoprotegerin<br>Interferon-γ<br>Interleukin-4<br>Calcitonin | Sclerostin<br>Dickkopf |
 
 ## Genetics
 
@@ -210,7 +227,36 @@ In most cases, secondary osteoporosis can be either prevented or treated if susp
 
 ![Table 51-3](hazzard8e_ch51_table51-3_p769.webp)
 
+**Table 51-3 - Recommendations for evaluation of secondary causes of osteoporosis**
+
+| DISEASE | EVALUATION |
+|---|---|
+| **ENDOCRINE ABNORMALITIES** | |
+| Primary hyperparathyroidism | Ionized calcium, PTH |
+| Paget disease | Alkaline phosphatase |
+| Osteomalacia | Serum + urine Ca, PO<sub>4</sub>, alkaline phosphatase, 25(OH)D |
+| Hyperthyroidism | T<sub>4</sub>, thyroid-stimulating hormone |
+| Hypogonadism (men only) | Bioavailable testosterone, prolactin |
+| Cushing syndrome | Urinary free cortisol |
+| **NEOPLASTIC CONDITIONS** | |
+| Multiple myeloma | Complete blood count, serum, and urine protein electrophoresis |
+| Bone metastases | Serum calcium, bone scan |
+| **OTHER CONDITIONS** | |
+| Alcoholism | Medical history |
+| Malabsorption syndromes | Medical history, antigliadin and antiendomysial antibodies |
+| **MEDICATIONS** | |
+| Glucocorticoids | Medical history |
+| Anticonvulsants | 25(OH)D, alkaline phosphatase |
+| Heparin (long term) | Medical history |
+| Excess thyroid hormone replacement | Thyroid-stimulating hormone |
+
 ![Table 51-4](hazzard8e_ch51_table51-4_p769.webp)
+
+**Table 51-4 - Risk factors for osteoporotic fracture**
+
+| POTENTIALLY MODIFIABLE | NONMODIFIABLE |
+|---|---|
+| Current cigarette smoking<br>Low body weight (< 127 lb)<br>Estrogen deficiency<br>Early menopause (< 45 years of age)<br>Prolonged premenopausal amenorrhea (> 1 year)<br>Low calcium intake (lifelong)<br>Alcoholism<br>Taking sedative medication<br>Impaired eyesight<br>Recurrent falls<br>Inadequate physical activity<br>Arms usually required to stand<br>Poor health/frailty | Personal history of fracture<br>History of fracture in a first-degree relative<br>Advanced age<br>Female sex<br>White or Asian race<br>Dementia<br>History of corticosteroid medication<br>Taking seizure medication<br>Poor health/frailty |
 
 ## Evaluation
 
@@ -310,6 +356,25 @@ Bisphosphonates decrease bone resorption by inhibiting osteoclast action and sur
 <a id="p775"></a>**[p. 775]**
 
 ![Table 51-5 continued](hazzard8e_ch51_table51-5b_p775.webp)
+
+**Table 51-5 - Pharmacologic agents for the treatment of osteoporosis**
+
+| CLASS | DRUG NAME | MECHANISM OF ACTION | FORMULATION (TREATMENT DOSAGE) | PATIENTS STUDIED | EFFICACY | KEY SIDE EFFECTS/PRECAUTIONS |
+|---|---|---|---|---|---|---|
+| Bisphosphonate | Alendronate *(Fosamax<sup>®</sup>, Binosto<sup>®</sup>, generic)* | Inhibition of osteoclast activity | 70 mg weekly orally | Men and postmenopausal women with osteoporosis<br>Corticosteroid-induced osteoporosis | Reduced hip and vertebral fractures by approx. 50% over 3 years | Contraindicated eGFR < 35 mL/min |
+| Bisphosphonate | Ibandronate *(Boniva<sup>®</sup>, generic)* | Inhibition of osteoclast activity | 150 mg monthly tablet or 3 mg intravenously 3-monthly | Men and postmenopausal women with osteoporosis<br>Corticosteroid-induced osteoporosis | Reduced vertebral fractures by approx. 50% over 3 years | Common–gastrointestinal |
+| Bisphosphonate | Risedronate *(Actonel<sup>®</sup>, Altevia<sup>®</sup>, generic)* | Inhibition of osteoclast activity | 35 mg weekly, 75 mg on 2 consecutive days monthly, or 150 mg monthly orally | Men and postmenopausal women with osteoporosis<br>Corticosteroid-induced osteoporosis | Reduce vertebral fractures by 41% to 49% and nonvertebral fractures by 36% over 3 years. Approved for use in patients on glucocorticoid therapy | Uncommon–eye inflammation |
+| Bisphosphonate | Zoledronic acid *(Reclast<sup>®</sup>, Aclasta<sup>®</sup>)* | Inhibition of osteoclast activity | 5 mg intravenous infusion yearly × 3 | Men and postmenopausal women with osteoporosis<br>Corticosteroid-induced osteoporosis | Reduced vertebral fractures by 70%, hip fractures by 41%, and nonvertebral fractures by 25% over 3 years | Rare–ONJ (highest risk in patients with cancer), atypical femoral fracture (> 5 years use) |
+| Synthetic parathyroid hormone | Teriparatide *(Forteo<sup>®</sup>)* | Anabolic activity resulting in new bone formation | 20 mcg daily subcutaneous injection for a maximum of 24 months | Men and women with osteoporosis<br>Corticosteroid-induced osteoporosis | Reduced risk of vertebral fractures by 65% and nonvertebral fractures by 53% after 18 months | Caution or avoidance in those at increased risk of osteosarcoma; Paget disease, previous radiation therapy, hypercalcemia, skeletal metastases; or those with a history of prostate cancer or lymphoma.<br>Common–leg cramps, nausea, and dizziness<br>Increased risk of osteosarcoma shown in rats |
+| Parathyroid hormone-related protein (PTHrP) analog | Abaloparatide *(Tymlos<sup>®</sup>)*<br>[Approved in some locations] | Anabolic activity resulting in new bone formation | 80 mcg daily subcutaneous injection for a maximum of 24 months | Postmenopausal women with osteoporosis | Reduced risk of vertebral fractures by approx. 57% | |
+| Biologic—RANK-ligand inhibitor | Denosumab *(Prolia<sup>®</sup>)* | Inhibits coupling of osteoclasts and reduces bone resorption | 60 mg 6-monthly subcutaneous injection | Men with low bone mass and postmenopausal women<br>Corticosteroid-induced osteoporosis | Reduced vertebral fractures by 68%, hip fractures by 40%, and nonvertebral fractures by 20% over 3 years | Rapid bone loss after cessation<br>Uncommon–hypocalcemia, cellulitis, skin rash<br>Rare–weak immunosuppressant with increased risk bacterial infections, ONJ, atypical femoral fracture |
+| Hormone replacement therapy (HRT) | Various | Maintenance estrogen levels<br>Prevents bone resorption | Oral or transdermal in a wide variety of formulations | Postmenopausal women or women with hysterectomy | WHI study–5 years HRT reduced vertebral fractures by 34% and other fractures by 23% | Increased risk of myocardial infarction, breast cancer, pulmonary emboli, deep vein thrombosis<br>No increase in cardiovascular disease if starting within 10 years of menopause |
+| Selective estrogen receptor modulators (SERMs) | Raloxifene *(Evista<sup>®</sup>)* | Estrogen agonist in bone preventing resorption | 60 mg daily orally | Postmenopausal women | Reduced risk vertebral fractures by approx. 30% in patients with prior vertebral fracture, and 55% in those without a previous vertebral fracture over 3 years | Uncommon–leg cramps, deep vein thrombosis |
+| Selective estrogen receptor modulators (SERMs) | Bazedoxifene *(Duavee<sup>®</sup>)* | Estrogen agonist in bone preventing resorption | 0.45 mg/20 mg daily orally | Postmenopausal women | Reduced incidence of vertebral fracture by approx. 30% at 3 years | Uncommon–muscle spasms, gastrointestinal complaints, dizziness, neck pain<br>Uncommon–deep vein thrombosis |
+
+eGFR, estimated glomerular filtration rate; HRT, hormone replacement therapy; ONJ, osteonecrosis of the jaw; WHI, Women’s Health Initiative.
+
+*Reproduced with permission from Zanker J, Duque G. Osteoporosis in Older Persons: old and New Players. J Am Geriatr Soc. 2019;67(4):831–840.*
 
 Additionally, a subanalysis showed a decrease in the risk of nonvertebral fractures in those with femoral neck BMD ≤ −2.5. Alendronate treatment was equally effective in those ≤ 75 and those > 75 and reduced the risk of vertebral fracture by 51% and 38%, respectively after 12 months. There was not enough power to conduct subgroup analyses to determine if alendronate prevented hip fracture in older people (aged ≥ 75). The time to therapeutic benefit for alendronate in individuals ≥ 70 was calculated to be 8 months. Therefore, limited life expectancy in older and frail people should not delay the clinical decision to commence treatment. Furthermore, in a study of older women with osteoporosis living in residential aged care, alendronate treatment for 2 years was well tolerated and increased BMD at all sites.
 

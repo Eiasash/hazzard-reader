@@ -64,6 +64,21 @@ Older GBT males should be encouraged to make advance directives for health and t
 
 *TABLE 37-1 ■ CHANGES IN THE MALE SEXUAL RESPONSE CYCLE WITH AGE*
 
+| |
+|---|
+| Lengthening of the excitement (plateau) |
+| Decreased penile rigidity<sup>a</sup> |
+| Longer interval to ejaculation (plateau) phase |
+| Fewer and less forceful contractions of the urethra |
+| Lower ejaculatory volume |
+| Less well-defined sense of impending orgasm<sup>a</sup> |
+| Shortening of the ejaculatory event and orgasmic phase<sup>a</sup> |
+| Increased occurrence of resolution without ejaculation<sup>a</sup> |
+| More rapid detumescence |
+| Lengthening of the refractory period |
+
+<sup>a</sup>Aspects that may be somewhat affected by testosterone levels.
+
 facilitate the ability of their partners to make their health decisions.
 
 ### Sex in Long-Term Care
@@ -105,6 +120,19 @@ Inability to reach climax or resolution of climax without ejaculation can occur.
 ![Table 37-2](hazzard8e_ch37_table-37-2_p550.webp)
 
 *TABLE 37-2 ■ MAJOR ETIOLOGIES OF ERECTILE DYSFUNCTION*
+
+| | |
+|---|---|
+| Vascular disease | Atherosclerotic arterial occlusive disease, corpora venous leak |
+| Neurologic disease | Neuropathy, cord injury, stroke, multiple sclerosis, temporal lobe epilepsy, Parkinson disease |
+| Diabetes mellitus | Both vascular and neurologic effects |
+| Other systemic diseases | Renal failure, chronic obstructive pulmonary disease |
+| Hormonal | Hyper- and hypothyroidism, hypercortisolemia, severe hypogonadism |
+| Urologic | Lower urinary tract symptoms (LUTS) due to BPH |
+| Surgery/radiation/trauma | Prostate cancer surgery or radiation therapy, Peyronie disease |
+| Lifestyle related | Obesity, smoking, heavy alcohol use |
+| Medications | |
+| Psychogenic | Depression, anxiety |
 
 <span id="ch37-vascular"></span>Cardiovascular disease (CVD) and ED share etiologies. Diabetes mellitus, hypertension, hyperlipidemia, and smoking are major risk factors for both ED and CVD. The penis is a high blood flow system during erectile function, so ED may be an early sign of vascular inadequacy on the basis of atherosclerosis. Numerous studies suggest that ED is one of the sentinel symptoms of occult CVD, particularly in men under the age of 70 (see Figure 37-2). It is recommended that men under the age of 70 presenting with ED should be provided appropriate screening and treatment for CVD.
 
@@ -149,6 +177,20 @@ The most common first-line therapy of ED is an oral phosphodiesterase type 5 (PD
 ![Table 37-3](hazzard8e_ch37_table-37-3_p552.webp)
 
 *TABLE 37-3 ■ CURRENT MEDICAL TREATMENT OPTIONS FOR ERECTILE DYSFUNCTION AVAILABLE IN THE UNITED STATES*
+
+| | | |
+|---|---|---|
+| **Medications** | | |
+| Oral | PDE-5<sup>a</sup> inhibitor | Sildenafil, vardenafil, tadalafil, avanafil |
+| Oral | α-Adrenergic blocker (rarely used) | Yohimbine, phentolamine |
+| Intramuscular injection or transdermal patch | Testosterone (see Chapter 97) | |
+| Intracavernous injection | Alprostadil (PGE1)<sup>b</sup><br>Papaverine (PDE inhibitor) ± phentolamine (α-adrenergic blocker) | |
+| Transurethral | Alprostadil (PGE1) | |
+| **Vacuum erection devices** | | |
+| **Penile prosthetic implants** | | |
+
+<sup>a</sup>PDE-5: phosphodiesterase type 5.
+<sup>b</sup>PGE1: prostaglandin E1.
 
 have similar efficacy. Tadalafil has a longer duration of action and avanafil may have a more rapid onset of action compared to the others. Sildenafil and vardenafil must be taken on an empty stomach, as high-fat meals and/or alcohol delay their absorption, but food does not interfere significantly with the absorption of tadalafil or avanafil. They all require sexual stimulation to work effectively. Men with diabetes mellitus or after prostatectomy usually have more severe ED at baseline, so they often respond less well to PDE-5 inhibitors. Men who are hypogonadal may find PDE-5 inhibitors more effective if combined with testosterone therapy.
 

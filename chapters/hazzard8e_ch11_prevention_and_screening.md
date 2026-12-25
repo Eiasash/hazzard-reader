@@ -118,6 +118,26 @@ Harms of colorectal cancer screening Approximately 1 of 10 older adults who subm
 
 ![Table 11-1](hazzard8e_ch11_table-11-1_p162.webp)
 
+**Table 11-1 - Guideline recommendations for cancer screening in older adults**
+
+| CANCER SITE | TEST | FREQUENCY | USPSTF GUIDELINE<sup>a</sup> | ACS GUIDELINE<sup>b</sup> | ACP GUIDELINE<sup>c</sup> |
+|---|---|---|---|---|---|
+| Colorectal | Fecal occult blood test or fecal immunochemical test (FIT)<br>or<br>Sigmoidoscopy<br>or<br>Colonoscopy | Annual<br>Every 5 y<br>Every 10 y | Screen all adults 45–75 y. Individualized decisions about continued screening in individuals 76–85 y. Screening is not recommended for adults older than 85 y. | Screen all adults 45–75 y if life expectancy > 10 years. Individualized decisions in adults 76–85 y based on preferences, life expectancy, health status, and prior screening history. Discourage screening in adults > 85 y. | Screen all adults 50–75 y. Persons with life expectancy < 10 years should not be screened. |
+| | | | | | **ACOG GUIDELINE<sup>d</sup>** |
+| Breast | Mammography | Every 1–2 y | Biennial screening of all women 50–74 y. Evidence of benefits and harms is insufficient for women 75 y and older. | Annual screening for women 45–54 y old, biennial screening for women > 55 y with life expectancy of > 10 y | Annual or biennial screening starting at 40 y until age 75. Screening beyond 75 y should be a shared decision based on a woman’s health status and longevity. |
+| Cervical | Pap smear<br>HPV test | Pap only, every 3 y<br>HPV + Pap, every 5 y | Screening in women 21–65 y. Discontinue at age 65 if adequate prior screening. | Screening in women 21–65 y. Discontinue at age 65 if regular screening with normal results. | Screening in women 21–65 y. Co-testing (Pap + HPV) every 5 y is the preferred screening method for women 30–65 y. Screening should stop at age 65 if evidence of negative adequate prior screening. |
+| | | | | | **ACCP GUIDELINE<sup>e</sup>** |
+| Lung | Low-dose CT scan | Annual | Screen 55–80-y-old current and former smokers with a 30+ pack-year smoking history and either currently smoke or quit within the past 15 y. Discontinue screening once a person has not smoked for 15 y or develops a health problem that limits their ability or willingness to have curative surgery. | Screen 55–74-y-old current and former smokers in fairly good health with a 30+ pack-year smoking history and either currently smoke or quit within the last 15 y. | Asymptomatic smokers and former smokers 55–77 y who have smoked 30+ pack-years and either currently smoke or quit within the past 15 y. |
+| | | | | | **AUA GUIDELINE<sup>f</sup>** |
+| Prostate | PSA | 1–2 y | Individualized decision making about screening in men 55–69 y old. Men should have an opportunity to discuss the benefits and harms of screening with clinicians and incorporate their values and preferences. Consider family history, race/ethnicity, comorbid medical conditions, and patient values. Do not screen in men > 70 y old. | Men age 50 and older with a life expectancy > 10 y can consider screening after discussion about the risks, benefits, and uncertainties of PSA screening. | Shared decision making for PSA screening in men 55–69 y with life expectancy > 10–15 y based on patient’s values and preferences. Recommend against routine screening for men older than age 70. |
+
+<sup>a</sup>USPSTF = United States Preventive Services Task Force.
+<sup>b</sup>ACS = American Cancer Society.
+<sup>c</sup>ACP = American College of Physicians.
+<sup>d</sup>ACOG = American College of Obstetricians and Gynecologists.
+<sup>e</sup>ACCP = American College of Chest Physicians.
+<sup>f</sup>AUA = American Urological Association.
+
 <a id="p163"></a>**[p. 163]**
 
 Recommendations The USPSTF recommends colorectal cancer screening for all older adults age 45 to 75 and that screening decisions should be selectively offered to persons 76 to 85 years based on overall health and prior screening history. The American Cancer Society recommends screening begin at age 45, continue until age 75 for individuals with greater than a 10-year life expectancy, individualized decisions for adults age 76 to 85, and screening be discouraged if older than 85. Most guidelines recommend annual screening fecal occult blood testing or fecal immunochemical testing and/or flexible sigmoidoscopy every 5 years or colonoscopy every 10 years for average risk (see Table 11-1). There is no evidence available to determine which screening method is preferable or when screening should stop. However, prior to FOBT or FIT testing, it is important to discuss the risk of false positives and whether individuals would be willing to undergo a colonoscopy if the test returns positive. In addition, individuals should receive information on procedural risks of colonoscopies, sedation, and the need to arrange transportation. The authors recommend against screening for colorectal cancer if a person has an estimated life expectancy of less than 10 years. For persons with life expectancies around 10 years, the decision to screen is a close call, and patient preferences should play a major role in the decision to screen. Notably, colorectal screening may have a larger benefit among older adults if they have never been screened before. For healthy older people who have a life expectancy greater than 10 years, colorectal cancer screening regardless of age, is a reasonable recommendation based on available data. The ePrognosis Cancer Screening guide ([http://cancerscreening.eprognosis.org/](<https://eprognosis.ucsf.edu/cancer/>)) compares a patient’s life expectancy with the time-to-benefit for colorectal cancer screening to help clinicians determine whether colorectal cancer screening is likely to help a patient.
@@ -167,6 +187,18 @@ Treatment of asymptomatic chronic conditions such as hypertension and diabetes a
 Unfortunately, there is tremendous uncertainty surrounding the time-to-benefit for various interventions. Long-term follow up studies of more intensive glycemic control suggests that it take 8 to 15 years for the clinical benefits to be seen (Table 11-2). Studies of more intensive blood pressure control suggests that it take 1 to 3 years for clinical benefits to be seen. For HMG-CoA Reductase inhibitors (“statins”), the time-to-benefit appears to be dependent on clinical situation, with nearly immediate (< 3 months) benefit in patients with recent myocardial infarction and increasing to several years for primary prevention of major adverse cardiovascular events (see Table 11-2).
 
 ![Table 11-2](hazzard8e_ch11_table-11-2_p164.webp)
+
+**Table 11-2 - Estimated times to benefit for the treatment of common chronic conditions**
+
+| TIME-TO-BENEFIT<sup>a</sup> | CONDITION | INTERVENTION | IMMEDIATE RISK | DELAYED BENEFIT | DATA SOURCES |
+|---|---|---|---|---|---|
+| 8–15 y | Diabetes mellitus | Intensive glycemic control | Hypoglycemia | Decreased vascular complications | UKPDS, long-term follow-up |
+| 1–5 y | Hypertension | Hypertension treatment | Orthostatic hypotension, falls and fracture | Decreased stroke and cardiovascular mortality | HYVET, EWPHE, and MRCOA trials |
+| 3 mo–2.5 y | Hypercholesterolemia | Treatment with HMG-CoA reductase inhibitors (“statins”) | Myalgias, rhabdomyolysis, and cost | Decrease cardiovascular events including death | WOSCOPS, AFCAPS/TexCAPS, MEGA trials |
+
+<sup>a</sup>The first number represents the time point when the event rates between the control and intervention groups diverge, representing the time at which population benefits are first seen. The second number represents the time point when event rates between the control and intervention groups reach near-maximal separation, representing the time at which maximal benefits are seen.
+
+AFCAPS/TexCAPS = Air Force/Texas Coronary Atherosclerosis Prevention Study; EWPHE = European Working Party on Hypertension in the Elderly; HYVET = Hypertension in the Very Elderly Trial; MEGA = Management of Elevated cholesterol in primary prevention Group of Adult Japanese; MRCOA = Medical Research Council trial of treatment of hypertension in Older Adults; UKPDS = United Kingdom Prospective Diabetes Study; WOSCOPS = West of Scotland Coronary Prevention Study.
 
 <a id="p165"></a>**[p. 165]**
 
@@ -219,6 +251,15 @@ A healthy diet can contribute to an increase in life expectancy, better health, 
 <a id="p166"></a>**[p. 166]**
 
 ![Table 11-3](hazzard8e_ch11_table-11-3_p166.webp)
+
+**Table 11-3 - Health behavior screening and interventions in older adults**
+
+| HEALTH BEHAVIOR | SCREENING TOOLS OR QUESTIONS | INTERVENTION |
+|---|---|---|
+| Nutrition counseling | Mini-nutritional assessment; malnutrition screening tool; food insecurity screens | Healthy diet counseling, including the Mediterranean diet when appropriate. Prevention of malnutrition can include addressing polypharmacy, dental health, food insecurity, depression, reducing mealtime isolation, and avoiding restrictive diets when not needed. |
+| Physical activity | Frequency of walking, light sports or recreational activity, stretching or balance activities, and housework. Frequency of sedentary behavior. | 30 min or more of moderate-intensity exercise 5 d a week. Flexibility, stretching, and balance exercise can complement strength and endurance training. Provide individualized guidance for older adults with pain, arthritis, cardiovascular disease, or at risk of falling. Consider starting with light-intensity, low-impact physical activity if needed. |
+| Social connection | Abbreviated Berkman-Syme social network index; UCLA 3-item loneliness questionnaire; frequency of engagement in community activities; availability of friends, relatives, and children | Ask if individuals would like more social contact, what types of contact they prefer, and connect individuals to community programs. Identify and address barriers to interacting with others such as hearing impairment, functional impairment, or cognitive impairment. |
+| Depression | Patient Health Questionnaire 2-item or 9-item screen (PHQ-2 or PHQ-9) | Further assessment of older adults screening positive for depression to ensure accurate diagnoses, effective treatment, and follow-up. |
 
 Nutrition Examination Survey (NHANES) III data show potentially important decreases with age in median protein and zinc intakes as well as intakes of calcium, vitamin E, and other nutrients. Malnutrition can often be undetected and subclinical nutrient deficiencies can adversely affect health and physical functioning. Screening for nutritional status should therefore occur routinely and include measuring body weight, weight loss, and considering screening tools such as the Mini Nutritional Assessment (MNA) or Malnutrition Screening Tool (MST).
 

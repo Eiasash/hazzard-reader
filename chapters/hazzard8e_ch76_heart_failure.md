@@ -39,6 +39,13 @@ Heart failure affects approximately 6.5 million Americans, and it is projected t
 
 **Table 76-1 — Factors contributing to the rising incidence and prevalence of heart failure**
 
+| |
+|---|
+| Aging of the population<br>• Age-related cardiovascular changes in cardiac and vascular structure and function<br>• High prevalence of cardiovascular disease<br>• Age-related changes in body composition |
+| Improved therapy for coronary heart disease and stroke<br>• Decline in coronary mortality<br>• Fibrinolytic therapy and primary percutaneous coronary intervention<br>• Coronary angioplasty, stents, and bypass surgery<br>• Aspirin, β-blockers, and angiotensin-converting enzyme inhibitors<br>• Statins<br>• Decline in stroke mortality<br>• More widespread use of antihypertensive agents<br>• Beneficial effects of treating hypertension<br>• Fibrinolytic therapy |
+| Improved therapy for other disorders<br>• Renal disease<br>• Diabetes and other metabolic disorders<br>• Cancer<br>• Pneumonia and other infections |
+| Increased prevalence of metabolic disorders<br>• Obesity<br>• Diabetes |
+
 Heart failure is also a major source of chronic disability and impaired quality of life in older adults, and it is the leading cause for hospitalization in individuals older than 65 years. In 2014, there were 1 million hospital admissions in the United States with a primary diagnosis of heart failure ( **Table 76-2** ). Of these, 71% were in patients older than 65 years, 53% were in patients 75 years or older, and 25% occurred in the 2% of the population aged at least 85 years ( **Figure 76-3** ). While the majority of heart failure patients younger than 65 years are males, women comprise more than half of heart failure hospitalizations after the age of 65, and the proportion of females continues to rise with advancing age. The prevalence of heart failure in older Caucasians and African-Americans is similar, and hospital admission rates are lower in Hispanics and Asians. Whether this represents a true difference in population prevalence or a difference in the likelihood that affected individuals will seek or receive medical attention is unknown. Heart failure is also a common reason for ambulatory care visits, with almost 2 million physician office visits with a primary diagnosis of heart failure occurring in 2016. In this regard, heart failure ranks second only to hypertension among cardiovascular reasons for outpatient physician visits.
 
 As a result of its high prevalence and the need for intensive resource use in both the inpatient and the outpatient settings, the economic burden of heart failure is very high. Heart failure is one of the costliest diagnosis-related groups in the United States, with estimated total annual expenditures in excess of $35 billion. Projections suggest that by 2030, the total cost of heart failure will increase to $69.8 billion, amounting to ≈$244 for every US adult.
@@ -68,6 +75,27 @@ contribute directly to the heart’s attenuated capacity to augment cardiac outp
 ![Table 76-2](hazzard8e_ch76_table76-2_p1168.webp)
 
 **Table 76-2 — Epidemiology of heart failure in the United States**
+
+| POPULATION GROUP | PREVALENCE (%), 2013–2016 (AGE ≥ 20) | INCIDENCE (CASES/YEAR), 2014 (AGE ≥ 55) | ANNUAL MORTALITY, 2017 (ALL AGES) | HOSPITAL DISCHARGES (2016, ALL AGES) | COST<sup>b</sup> |
+|---|---|---|---|---|---|
+| Both sexes | 6.0 million (2.1%) | 1,000,000 | 80,480 | 809,000 | $30.7 |
+| Men | 3.4 million (2.5%) | 495,000 | 36,824 (45.8%) | 415,000 | |
+| Women | 2.6 million (1.71%) | 505,000 | 43,656 (54.2%) | 394,000 | |
+| **Race/ethnicity** | | | | | |
+| NH White men | 2.4% | 430,000 | 30,076 | | |
+| NH White women | 1.4% | 425,000 | 36,004 | | |
+| Black men | 3.6% | 65,000 | 4068 | | |
+| Black women | 3.3% | 80,000 | 4863 | | |
+| Hispanic men | 2.4% | NA | 1820 | | |
+| Hispanic women | 1.7% | NA | 1960 | | |
+
+NA, not available; NH, non-Hispanic.
+
+<sup>a</sup>Based on AHA 2020 report.
+
+<sup>b</sup>Estimated for 2012, in billions of dollars.
+
+*Data from National Health and Nutrition Examination Survey 2015 to 2018; Atherosclerosis Risk in Communities study Community Surveillance, 2005 to 2014; National Vital Statistics System, 2018; Healthcare Cost and Utilization Project, 2016. US Department of Health & Human Services.*
 
 A second major effect of aging is increased stiffness of the large- and medium-sized arteries, primarily because of increased collagen deposition and cross-linking and degeneration of elastin fibers in the media and adventitia. Increased stiffness of the central conduit arteries results in increased impedance to left ventricular ejection (ie, increased afterload), and it also contributes to the increased propensity of older individuals to develop systolic hypertension ( **Figure 76-4** ).
 
@@ -124,6 +152,18 @@ frequently preceded by a modifier that indicates a potential cause of heart fail
 
 **Table 76-3 — Common etiologies of heart failure in older adults**
 
+| |
+|---|
+| Coronary artery disease<br>• Acute myocardial infarction<br>• Ischemic cardiomyopathy |
+| Hypertensive heart disease<br>• Hypertensive hypertrophic cardiomyopathy |
+| Valvular heart disease<br>• Calcific aortic stenosis<br>• Mitral regurgitation<br>• Mitral stenosis<br>• Aortic insufficiency<br>• Prosthetic valve dysfunction |
+| Other nonischemic cardiomyopathies<br>• Idiopathic<br>• Stress cardiomyopathy (takotsubo cardiomyopathy)<br>• Alcohol-related<br>• Chemotherapeutic agents (eg, anthracyclines, trastuzumab, immune checkpoint inhibitors)<br>• Hypertrophic<br>• Restrictive (especially wild type transthyretin amyloidosis) |
+| Infective endocarditis |
+| Myocarditis |
+| Pericardial disease |
+| High-output failure<br>• Chronic anemia<br>• Thiamine deficiency<br>• Hyperthyroidism<br>• Arteriovenous shunting<br>• Obesity |
+| Age-related increase in arterial stiffness and diastolic dysfunction |
+
 Valvular cardiomyopathy is an increasingly common cause of heart failure at older age. Calcific aortic stenosis is now the most common form of valvular heart disease requiring invasive treatment, and aortic valve replacement is the second most common major cardiac procedure performed in patients older than 70 years (after coronary bypass grafting). Mitral regurgitation in older individuals may be caused by myxomatous degeneration of the mitral valve leaflets and chordae tendineae (mitral valve prolapse), mitral annular calcification, valvular vegetations, ischemic papillary muscle dysfunction, or altered ventricular geometry owing to ischemic or nonischemic dilated cardiomyopathy. Importantly, mitral regurgitation may be acute (eg, following acute myocardial infarction), subacute (eg, endocarditis), or chronic (eg, myxomatous degeneration), and the clinical manifestations may vary widely in each of these settings. In the United States, rheumatic mitral stenosis is a less common cause of heart failure in older adults. Functional mitral stenosis owing to severe mitral valve annulus calcification with narrowing of the mitral valve orifice is an uncommon cause of heart failure, but it is associated with a poor prognosis. Aortic insufficiency may be either acute (eg, because of endocarditis or type A aortic dissection) or chronic (eg, annuloaortic ectasia or syphilitic aortitis), but it is a relatively infrequent cause of heart failure in older adults. Finally, prosthetic valve dysfunction should be considered as a potential cause of heart failure in any patient who has undergone previous valve repair or replacement.
 
 In older adults, ischemic cardiomyopathy from one or more prior myocardial infarctions is the most common cause of heart failure. Nonischemic dilated cardiomyopathy is less common in older than in younger individuals; when present, it is most often either idiopathic or genetic in origin or attributable to chronic ethanol abuse or cancer chemotherapy (eg, anthracyclines or trastuzumab). Stress cardiomyopathy (also known as takotsubo cardiomyopathy) is a cause of acute heart failure usually precipitated by physical or psychological stress. The majority of patients with Takotsubo cardiomyopathy are women. Sarcomeric hypertrophic cardiomyopathy, once thought to be rare in the older age group, has been increasingly recognized in adults older than 65 years. <span id="ch76-amyloid" data-reader-metadata="exam"></span>Similarly, restrictive cardiomyopathy, most commonly owing to transthyretin amyloid deposition, is an increasingly recognized cause of HFPEF in older adults. Clinical and autopsy series have shown an age-dependent prevalence of wild-type transthyretin cardiac amyloidosis (ATTRwt, formerly called senile cardiac amyloidosis), which is diagnosed in adults older than 60 years. Transthyretin cardiac amyloidosis is either due to the deposition of wild-type transthyretin protein (also known as prealbumin) or the result of a variant in the transthyretin gene (ATTRv), which are present in up to 4% of African-Americans, who are at increased risk for developing cardiac amyloidosis with advancing age. While the genetic defect is present from birth, penetrance is age dependent and clinical manifestations typically do not become apparent until after age 60. Wild-type transthyretin amyloidosis has been found in 13% of older adults hospitalized for HFPEF who have an increased left ventricular wall thickness of more than 12 mm. Novel therapies that inhibit production or promote stabilization of transthyretin amyloidosis, such as tafamidis, have been shown to reduce morbidity and mortality in this disease, though concerns about cost could limit access.
@@ -146,6 +186,17 @@ Among cardiac factors, myocardial ischemia or infarction and new-onset or recurr
 ![Table 76-4](hazzard8e_ch76_table76-4_p1172.webp)
 
 **Table 76-4 — Common precipitants of heart failure in older adults**
+
+| |
+|---|
+| Dietary sodium excess |
+| Medication nonadherence |
+| Excess fluid intake |
+| Myocardial ischemia or infarction |
+| Iatrogenic volume overload<br>• Postoperative fluid administration<br>• Medication-related (such as NSAIDs and thiazolidinediones) |
+| Arrhythmias<br>• Atrial fibrillation or flutter<br>• Ventricular arrhythmias<br>• Bradyarrhythmias, especially sick sinus syndrome |
+| Associated medical conditions<br>• Fever<br>• Infections, especially pneumonia or sepsis<br>• Hyperthyroidism or hypothyroidism<br>• Anemia<br>• Renal insufficiency<br>• Thiamine deficiency<br>• Pulmonary embolism<br>• Hypoxemia from chronic lung disease<br>• Uncontrolled hypertension |
+| Drugs and medications<br>• Alcohol<br>• β-Blockers (including ophthalmologic agents)<br>• Calcium channel blockers<br>• Antiarrhythmic agents<br>• Nonsteroidal anti-inflammatory drugs<br>• Corticosteroids<br>• Estrogen preparations<br>• Antihypertensive agents (eg, clonidine and minoxidil) |
 
 As previously discussed, older patients have limited cardiovascular reserve and they are less able to compensate in response to increased demands. As a result, heart failure in older adults can be precipitated by acute or worsening noncardiac conditions. Patients with acute respiratory disorders, such as pneumonia, pulmonary embolism, or an exacerbation of chronic obstructive lung disease, are particularly prone to exhibit deterioration in cardiac function. Other serious infections, such as sepsis or pyelonephritis, may also lead to heart failure exacerbations. In patients with hypertension, inadequate blood pressure control is a common cause of worsening heart failure. Thyroid disease, anemia, and declining renal function may also contribute directly or indirectly to the development of heart failure. Substance abuse can also worsen heart failure. Alcohol is a
 
@@ -208,6 +259,14 @@ Once heart failure has been diagnosed, the physician must address two crucial qu
 
 **Table 76-6 — Diagnostic evaluation of patients with heart failure**
 
+| |
+|---|
+| Class I (indicated in most patients)<br>• Complete blood count<br>• Blood chemistries: electrolytes, creatinine, blood urea nitrogen, glucose, magnesium, calcium, liver function tests, and lipid profile<br>• Thyroid-stimulating hormone (TSH)<br>• B-type natriuretic peptide (BNP) or N-terminal pro-BNP level<br>• Urinalysis<br>• Chest radiograph and electrocardiogram (ECG)<br>• Echocardiogram: two-dimensional with Doppler<br>• Cardiac catheterization and coronary angiography in patients with angina or significant ischemia unless the patient is not eligible for revascularization |
+| Class II (acceptable in selected patients; see text)<br>• Serum iron and ferritin.<br>• If suspected, assessment for rheumatologic disease, human immunodeficiency virus, amyloidosis (kappa and lambda free light chains and serum and urine protein electrophoresis with immunofixation), or pheochromocytoma.<br>• Troponin in those with suspected myocardial ischemia or myocarditis.<br>• Screening for sleep-disordered breathing.<br>• Stress test to evaluate for ischemia in patients with unexplained heart failure who are potential candidates for revascularization.<br>• Coronary angiography if ischemia may be contributing to heart failure in patients who are potential candidates for revascularization.<br>• Invasive hemodynamic monitoring can be useful for carefully selected patients with acute HF who have persistent symptoms despite empiric adjustment of standard therapies and (a) whose fluid status, perfusion, or systemic or pulmonary vascular resistance is uncertain; (b) whose systolic pressure remains low, or is associated with symptoms, despite initial therapy; (c) whose renal function is worsening with therapy; (d) who require parenteral vasoactive agents; or (e) who may need consideration for mechanical circulatory support or transplantation.<br>• Endomyocardial biopsy when a specific diagnosis is suspected that would influence therapy.<br>• Technetium-99 scan if amyloidosis is suspected. |
+| Class III (not routinely indicated)<br>• Routine repeat measurement of left ventricular function in stable patients<br>• Endomyocardial biopsy as a routine procedure in the evaluation of patients with heart failure |
+
+Data from Yancy CW, Jessup M, Bozkurt B, et al. 2017 ACC/AHA/HFSA Focused Update of the 2013 ACCF/AHA Guideline for the Management of Heart Failure: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Failure Society of America. Circulation 2017;136(6):e137–e161.
+
 In 2017, the American College of Cardiology and American Heart Association Task Force on Practice Guidelines published revised guidelines for the diagnosis and management of heart failure. **Table 76-6** outlines an appropriate initial diagnostic assessment for patients with
 
 <a id="p1175"></a>**[p. 1175]**
@@ -222,6 +281,15 @@ Current nomenclature distinguishes two forms of heart failure—HFREF, usually d
 ![Table 76-7](hazzard8e_ch76_table76-7_p1175.webp)
 
 **Table 76-7 — Clinical features of heart failure with reduced versus preserved ejection fraction**
+
+| | HFREF | HFPEF |
+|---|---|---|
+| Demographics | Age < 60 y<br>Male gender | Age > 70 y<br>Female gender |
+| Comorbid illnesses | Prior myocardial infarction<br>Alcoholism<br>Valvular insufficiency | Chronic hypertension<br>Renal disease<br>Obesity<br>Diabetes<br>Aortic stenosis<br>Amyloidosis |
+| Physical examination | May be normotensive or hypotensive<br>Jugular venous distention<br>Displaced PMI<br>S<sub>3</sub> gallop<br>Pitting edema | Often hypertensive<br>Jugular venous distention often absent<br>Preserved PMI<br>S<sub>4</sub> gallop<br>Peripheral edema often absent |
+| Electrocardiogram | Q waves due to prior myocardial infarction | Left ventricular hypertrophy |
+
+HFPEF, heart failure with preserved ejection fraction; HFREF, heart failure with reduced ejection fraction; PMI, point of maximum impulse.
 
 An important goal of the diagnostic evaluation is differentiating HFREF from HFPEF since the management of these two syndromes differs. As noted, it is difficult to make this distinction on clinical grounds alone, and it is therefore essential to evaluate left ventricular function directly by echocardiography, radionuclide angiography (commonly called a MUGA [multiple-gated acquisition] scan), magnetic resonance imaging, or contrast ventriculography. In general, transthoracic echocardiography is the most useful technique because it is noninvasive, widely available, and, in addition to providing information about systolic and diastolic function, it is helpful in evaluating chamber size, wall thickness and motion, valve function, pulmonary artery pressure, and pericardial disease. Thus, transthoracic echocardiography is appropriate in virtually all older patients with newly diagnosed heart failure and in those with an unexplained change in symptom severity. The principal limitation of echocardiography is that adequate visualization of the heart may be unobtainable in a small percentage of patients, although the availability of echo-contrast agents has reduced this problem. Alternatively, radionuclide angiography can provide an accurate assessment of left ventricular function, as well as information about cavity size and regurgitant valvular lesions. Magnetic resonance imaging provides more detail about myocardial characteristics (scar, inflammation, edema) than echocardiography but cannot assess diastolic function easily, is more expensive and less widely available, and some types of contrast administration are contraindicated in patients with impaired renal function.
 
@@ -267,6 +335,17 @@ heart failure, particularly in older and/or frail individuals. Dietary sodium re
 
 **Table 76-8 — Nonpharmacologic aspects of heart failure management**
 
+| |
+|---|
+| Patient education<br>• Symptoms and signs of heart failure<br>• Detailed discussion of all medications<br>• Emphasize importance of dietary and medical adherence<br>• Specific information about when to contact nurse or physician for worsening symptoms |
+| Daily weight chart<br>• Specific directions on when to contact nurse or physician for changes in weight<br>• Self-management of diuretic dosage based on daily weights in selected patients<br>• Involve family/significant other when feasible |
+| Dietary consultation<br>• Individualized and consistent with needs/lifestyle<br>• Avoidance of excess sodium intake (> 2–3 g/d)<br>• Avoidance of excess fluid intake (> 2 L/d, especially if Na < 130)<br>• Emphasize good nutrition while allowing flexibility<br>• Weight loss, if appropriate (consider frailty/sarcopenia in decision-making)<br>• Low fat, low cholesterol, if appropriate<br>• Adequate caloric intake (measure resting metabolic rate for most accurate determination) |
+| Medication review<br>• Heart failure therapy in accordance with guidelines<br>• Eliminate unnecessary medications<br>• Simplify regimen whenever possible<br>• Consolidate dosing schedule |
+| Social services<br>• Assess social support structure<br>• Evaluate emotional and financial needs<br>• Intervene proactively when feasible |
+| Intensive follow-up<br>• Telephone and/or telemedicine contacts<br>• Home health visits as needed<br>• Frequent outpatient clinic visits<br>• Remote patient monitoring (including CardioMEMs) |
+| Palliative care consultation in patients with advanced symptoms or frequent hospitalizations |
+| Contact information<br>• Names and phone numbers of nurse and physician<br>• 24-hour availability |
+
 Despite these issues, few dietary intervention clinical trials have been completed in patients with heart failure. The SODIUM-HF pilot study (38 patients, mean age 65) demonstrated that individualized counseling with a dietitian could achieve dietary sodium restriction without compromising overall nutrient intake. The ongoing multinational SODIUM-HF trial (recruiting 1000 patients with stable heart failure) will clarify whether dietitian-guided aggressive sodium restriction (< 1500 mg/d) improves survival free of death or heart failure hospitalization versus usual care. The Spanish PICNIC trial (Nutritional Intervention Program in Hospitalized Patients with Heart Failure) studied intensive, highly individualized monthly dietary counseling in malnourished patients (mean age 79) who survived heart failure hospitalization. In 120 participants, the 6-month nutritional intervention markedly reduced death or heart failure hospitalization at 1-year postdischarge (27% vs 61%, _p_ < 0.001).
 
 The optimal dietary recommendations for older patients with heart failure have not been determined. The Dietary Approaches to Stop Hypertension (DASH) eating pattern and, to slightly lesser extent, the Mediterranean diet have been associated with lower long-term mortality in postmenopausal women with heart failure. Both options are reasonable, although guidance may need to be modified by food preference, economic concerns, or comorbidities (eg, potassium content of the DASH diet in the setting of chronic kidney disease). While obesity is a strong risk factor for heart failure (particularly HFPEF) and associated comorbidities, weight loss has been associated with poor outcomes in multiple heart failure cohorts. Weight loss is thus a controversial topic, and advice may need to be modified based on the presence of frailty or sarcopenia.
@@ -287,9 +366,27 @@ While data on exercise training in older adults are limited, a randomized trial 
 
 **Table 76-9 — Contraindications to exercise in older patients**
 
+| |
+|---|
+| Recent myocardial infarction or unstable angina (within 2 wk) |
+| Severe, decompensated heart failure (New York Heart Association class IV) |
+| Life-threatening arrhythmias not adequately treated |
+| Severe aortic stenosis or hypertrophic cardiomyopathy |
+| Any acute serious illness (eg, pneumonia) |
+| Any condition precluding safe participation in an exercise program |
+
 ![Table 76-10](hazzard8e_ch76_table76-10_p1178.webp)
 
 **Table 76-10 — Exercise prescription for older patients with heart failure**
+
+| |
+|---|
+| Components of conditioning program<br>• Flexibility exercises<br>• Strengthening exercises/resistance training<br>• Aerobic conditioning |
+| Frequency of exercise: daily, if possible, but not less than three times a week |
+| Duration of exercise: individualized; start low, go slow |
+| Intensity of exercise: low to moderate (see text for details) |
+| Rate of progression: gradual over weeks to months |
+| Monitoring: heart rate, perceived exertion (see text) |
 
 The two most common techniques for monitoring exercise intensity are the target heart rate method and the patient’s subjective assessment of perceived exertion. For patients not taking medications that lower heart rate (eg, β-blockers), the maximum attainable heart rate in beats/min can be estimated from the formula 208 – 0.7 × age). The patient’s resting heart rate is then subtracted from this figure to determine the heart rate reserve. A suitable target heart rate for low-intensity exercise can be calculated as the resting heart rate plus 30% to 50% of the heart rate reserve. For moderate-intensity exercise, the target range is the resting heart rate plus 50% to 70% of the heart rate reserve.
 
@@ -410,6 +507,39 @@ Even though more than 50% of older patients with heart failure have preserved le
 <a id="p1186"></a>**[p. 1186]**
 
 ![Table 76-11](hazzard8e_ch76_table76-11_p1186.webp)
+
+**Table 76-11 - Trials for heart failure with preserved ejection fraction**
+
+| TRIAL<sup>a</sup> | PATIENTS | TREATMENT | LVEF(%) MEAN (SD OR RANGE)<sup>b</sup> | AGE MEAN (SD OR RANGE) | OUTCOMES COMPARED TO PLACEBO<sup>c</sup> |
+|---|---|---|---|---|---|
+| **PHARMACOTHERAPY** | | | | | |
+| PEP-CHF | 850 | Perindopril | 65 (56–66) | 75 (72–79) | Death/hospitalization by 1 y—HR 0.69 (0.47–1.01, *p* = 0.055). HF hospitalization by 1 y—HR 0.63 (0.41–0.97, *p* = 0.033) |
+| CHARM-Preserved | 3023 | Candesartan | 54 ± 9 | 67 ± 11 | CV death/HF admission—HR 0.89 (0.77–1.03, *p* = 0.118). HF admission—HR 0.85 (0.72–1.01, *p* = 0.072) |
+| I-PRESERVE | 4128 | Irbesartan | 60 ± 9 | 72 ± 7 | Death/hospitalization—HR 0.95 (0.86–1.05, *p* = 0.35) |
+| SENIORS (EF > 35% subgroup) | 643 | Nebivolol | 49 ± 10 | 76 ± 5 | All cause death/CV hospitalization—HR 0.81 (0.63–1.04) |
+| TOPCAT | 3445 | Spironolactone | 56 (51–62) | 69 (61–76) | CV death/HF hospitalization/aborted SCD—HR 0.89 (0.77–1.04, *p* = 0.14).<br>HF hospitalization—HR 0.83 (0.69–0.99, *p* = 0.04) |
+| Aldo-DHF | 422 | Spironolactone | 67 ± 8 | 67 ± 8 | Reduced E/e’ avg 1.5 (*p* < 0.001) |
+| RELAX | 216 | Sildenafil | 60 (56–65) | 69 (62–77) | No difference in Δ VO<sub>2</sub> peak at 24 wk |
+| ESS-DHF | 192 | Sitaxsentan | 61 ± 12 | 65 ± 10 | Median 43 s relative increase in Naughton treadmill time (*p* = 0.03) |
+| DIG Ancillary | 988 | Digoxin | 55 ± 8 | 67 ± 10 | HF hospitalization—HR 0.79 (0.59–1.04, *p* = 0.09). Hospitalization for unstable angina—HR 1.37 (0.99–1.91, *p* = 0.06) |
+| SWEDIC | 113 | Carvedilol | > 45 | 66 (48–84) | No effect on primary composite end point of diastolic function; improved *E/A* with carvedilol |
+| RAAM-PEF | 44 | Eplerenone | 62 | 70 | No effect on 6-min walk distance; collagen turnover and E/e’ improved with eplerenone |
+| ELANDD | 116 | Nebivolol | 62.6 | 66 | No effect on 6-min walk distance, peak VO<sub>2</sub>, or quality of life |
+| INDIE-HFpEF | 105 | Inorganic nitrite | 64 | 69 | Did not result in significant improvement in exercise capacity |
+| CAPACITY HFpEF | 196 | Praliciguat | 64 | 70 | Did not significantly improve peak VO<sub>2</sub> from baseline to week 12 |
+| PARAGON-HF | 4822 | Sacubitril-valsartan | 57 | 73 | Did not result in a significantly lower rate of total hospitalizations for heart failure and death from cardiovascular causes among patients with heart failure and an ejection fraction of 45% or higher |
+| SOCRATES-PRESERVED | 477 | Vericiguat | ≥ 45 | 73 | Did not change NT-proBNP and left atrial volume at 12 wk compared with placebo but was associated with improvements in quality of life |
+| EDIFY | 179 | Ivabradine | 60 | 72 | HR reduction with ivabradine did not improve outcomes |
+| EMPEROR-Preserved | 5988 | Empagliflozin | >40 | 72 | Reduced the combined risk of CV death or hospitalization |
+| Preserved-HF | 324 | Dapaglifozin | ≥ 45 | 70 | 12 wk of dapaglifozin significantly improved patient symptoms, physical limitations, and exercise function |
+| **LIFESTYLE INTERVENTIONS** | | | | | |
+| TRAINING-HF | 61 | Inspiratory muscle training (IMT), functional electrical stimulation (FES), or a combination of both (IMT + FES) | 67 | 74 | IMT and FES were associated with a significant improvement in exercise capacity and quality of life |
+| SECRET | 100 | Diet, exercise, or both for 20 wk | 61 | 67 | Among obese older patients with clinically stable HFPEF, caloric restriction or aerobic exercise training increased peak V̇O<sub>2</sub>, and the effects may be additive. Neither intervention had a significant effect on quality of life as measured by the MLHF Questionnaire |
+
+<sup>a</sup>Trial acronyms: PEP-CHF, Perindopril in Elderly People with Chronic Heart Failure; CHARM-Preserved, Candesartan in Heart failure: Assessment of Reduction in Mortality and morbidity—Preserved LVEF; I-PRESERVE, Irbesartan in Heart Failure with Preserved Ejection Fraction study; SENIORS, Study of the Effects of Nebivolol Intervention on Outcomes and Rehospitalisation in Seniors with Heart Failure; TOPCAT, Treatment of Preserved Cardiac Function Heart Failure with an Aldosterone Antagonist; Aldo-DHF, Aldosterone Receptor Blockade in Diastolic Heart Failure; RELAX, Phosphodiesterase-5 Inhibition to Improve Clinical Status and Exercise Capacity in Heart Failure with Preserved Ejection Fraction; ESS-DHF, Effectiveness of Sitaxsentan Sodium in Patients with Diastolic Heart Failure; DIG Ancillary, Digitalis Investigation Group Ancillary Trial; SWEDIC, Swedish Doppler-echocardiographic Study; RAAM-PEF, Randomized Aldosterone Antagonism in Heart Failure with Preserved Ejection Fraction; ELANDD, Effects of the Long-term Administration of Nebivolol in Diastolic Dysfunction; INDIE-HFpEF, Inorganic Nitrite Delivery to Improve Exercise Capacity in HFpEF; CAPACITY-HFpEF, A Study of the Effect of IW-1973 on the Exercise Capacity of Patients With Heart Failure With Preserved Ejection Fraction (HFpEF); PARAGON-HF, Efficacy and Safety of LCZ696 Compared to Valsartan, on Morbidity and Mortality in Heart Failure Patients With Preserved Ejection Fraction) trial; SOCRATES-PRESERVED, Vericiguat in patients with worsening chronic heart failure and preserved ejection fraction: results of the Soluble guanylate Cyclase stimulatoR in heArT failurE patientS with PRESERVED EF study; EDIFY, The preserved left ventricular ejection fraction chronic heart Failure with ivabradine study; TRAINING-HF, Inspiratory Muscle Training and Functional Electrical Stimulation for Treatment of Heart Failure With Preserved Ejection Fraction Trial; SECRET, Exercise Intolerance in Elderly Patients With Diastolic Heart Failure.
+<sup>b</sup>LVEF, left ventricular ejection fraction; E/e’ avg, echocardiographic mitral inflow velocity/tissue Doppler velocity ratio; CV, cardiovascular; SCD, sudden cardiac death; HR, hazard ratio (with 95% confidence interval); HF, heart failure.
+Age (in years) and LVEF (%) presented as mean ± SD or median (IQR).
+<sup>c</sup>All-cause mortality was not significantly reduced in any trial.
 
 At least 70% to 80% of older persons with HFPEF have hypertension, and coronary and valvular heart diseases are also highly prevalent in this population. Treatment for HFPEF begins with aggressive management of hypertension to target levels. Although there is limited data on the ideal blood pressure targets for patients with HFPEF, it may be reasonable to apply the recent observations from SPRINT and recommend systolic blood pressure less than 130 mm Hg and diastolic blood pressure less than 90 mm Hg for most ambulatory, community dwelling, older adults. This target should be personalized on an individual-level, however, accounting for the potential for increased risk of falls in older adults with HFPEF, a subpopulation with a high prevalence of frailty and who frequently take diuretics which can increase risk for orthostatic hypotension. Myocardial ischemia should be treated with antianginal medications and/or coronary revascularization as indicated. Resting and exercise heart rate should be adequately controlled in patients with atrial fibrillation. Patients with severe valvular heart disease should be considered for valve repair or replacement, and less severe regurgitant valvular lesions should be treated with vasodilators, such as ACE inhibitors. As with HFREF, nonpharmacologic aspects of therapy, including regular physical activity and exercise as described earlier, should be appropriately addressed. This, perhaps, is paramount in HFPEF given the paucity of data to date demonstrating beneficial effects from most of the pharmacologic approaches outlined below.
 

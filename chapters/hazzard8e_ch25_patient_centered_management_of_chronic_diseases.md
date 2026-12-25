@@ -66,11 +66,22 @@ Self-management support interventions are recognized as an integral component of
 
 *TABLE 25-1 ■ KEY CHARACTERISTICS OF FOUR HEALTH BEHAVIOR THEORIES AND MODELS THAT ARE THE THEORETICAL BASIS OF MANY PATIENT-FACING AND COMMUNITY-BASED SELF-MANAGEMENT SUPPORT INTERVENTIONS*
 
+| THEORIES/MODELS OF HEALTH BEHAVIOR | KEY ELEMENTS | OTHER ATTRIBUTES |
+|---|---|---|
+| Health Belief Model | Perceived susceptibility and perceived severity<br>Perceived benefits and perceived barriers<br>Cues to action<br>Self-efficacy (recent addition) | Often used to describe prevention behaviors (secondary prevention) |
+| The Transtheoretical Model and Stages of Change | • Precontemplation<br>• Contemplation<br>• Preparation<br>• Action<br>• Maintenance | Considered most often in health behavior change, such as smoking cessation |
+| Social Cognitive Theory | • Observational learning<br>• Reinforcement<br>• Self-control<br>• Self-efficacy | Postulates that personal, environmental, and behavioral factors interact<br>An important component is “reciprocal determination”—a person can be both an agent for change and a responder to change<br>The major current theory behind self-management support interventions |
+| Social Ecological Model | • Multiple levels of influence: individual, interpersonal, organization, community and public policy<br>• Behaviors both shape and are shaped by the social environment | Sometimes considered an extension of the social cognitive theory<br>Provides framework for some current self-management support interventions |
+
 The chronic care model was developed as a framework to describe the effective delivery of care for chronic diseases. It considers how the community, health care system, practice setting, and patients interact through six components of chronic care delivery: delivery system design, self-management support, decision support, clinical information systems, leading to a proactive practice team and informed, engaged patients.
 
 ![Table 25-2](hazzard8e_ch25_table-25-2_p348.webp)
 
 *TABLE 25-2 ■ KEY CHARACTERISTICS OF THREE COMMON FRAMEWORKS FOR CHRONIC DISEASE MANAGEMENT*
+
+| CHRONIC CARE MODEL | PATIENT-CENTERED MEDICAL HOME | PRINCIPLES OF EFFECTIVE PRIMARY CARE |
+|---|---|---|
+| • Community<br>• Healthcare system<br>• Practice setting<br>• Patients<br>• Delivery system design<br>• Self-management support<br>• Decision support<br>• Clinical information systems<br>• Engaged patients<br>• Proactive practice team | • Continuity and accessibility of care<br>• Team-based care<br>• Trained and prepared staff<br>• Efficient clinical operations<br>• Patient engagement and whole-patient approach<br>• Care coordination and integration<br>• Clinical information systems<br>• Ongoing quality improvement | • Engaged leadership<br>• Data-driven improvement<br>• Responsible for patient panels<br>• Team-based care<br>• Patient-team partnership<br>• Population management<br>• Continuity of care<br>• Prompt access to care<br>• Comprehensive and coordinated care<br>• “Template of the future” |
 
 The Patient-Centered Medical Home was developed over 15 years ago by the major primary care professional organizations: the American Academy of Pediatrics, the American Academy of Family Physicians, the American College of Physicians, and the American Osteopathic Association. Although it has evolved over the years, it is based on several key principles including continuity and accessibility of care, team-based care, trained and prepared staff and efficient clinical operation, patient engagement, care coordination and integration, effective health information, and ongoing quality improvement. Similarly, the 10 principles of effective primary care were articulated in 2014 by Bodenheimer as including “4 foundational elements— engaged leadership, data-driven improvement, empanelment, and team-based care—that assist the implementation of the other 6 building blocks—patient-team partnership, population management, continuity of care, prompt access to care, comprehensiveness and care coordination, and a template of the future.” These models are completely consistent with ambulatory geriatric practice and have in common team-based and coordinated care, “whole-patient” orientation, access and continuity of care, and recognition of the importance of ongoing quality improvement. Geriatrics care, however, also explicitly recognizes the challenges of multimorbidity, functional impairment, frailty, and serious illness among older adult patients, which adds even more complexity to chronic care delivery for these patients.
 
@@ -111,6 +122,10 @@ Many of these interventions have been developed for primary care, although for s
 ![Table 25-3](hazzard8e_ch25_table-25-3_p350.webp)
 
 *TABLE 25-3 ■ SELF-MANAGEMENT SUPPORT TARGETS, TYPES, AND STRATEGIES*
+
+| DISEASES MOST OFTEN TARGETED FOR SELF-MANAGEMENT SUPPORT | TYPE OF SELF-MANAGEMENT SUPPORT INTERVENTIONS | SELF-MANAGEMENT SUPPORT INTERVENTION STRATEGIES |
+|---|---|---|
+| • Diabetes<br>• Hypertension<br>• COPD<br>• Cardiovascular disease<br>• Multiple others | • Patient education<br>• Community-based, behavioral<br>• Component of chronic disease management program in delivery system<br>• Mixed | • Nurse/team member led<br>• Group visits<br>• Peer support<br>• Technology enabled: telephonic, apps, remote monitoring, patient portal<br>• Mixed |
 
 <a id="p351"></a>**[p. 351]**
 
@@ -193,6 +208,13 @@ The presence of MCC exposes an older adult to significant risk for adverse outco
 ![Table 25-4](hazzard8e_ch25_table-25-4_p355.webp)
 
 *TABLE 25-4 ■ PATIENT SELF-MANAGEMENT ACTIVITIES*
+
+| |
+|---|
+| Self-management tasks: diet, exercise, monitor physical signs such as blood pressure, HbA1c, weight, edema |
+| Medication management: monitor, maintain supply, identify adverse effects, deal with complexity of dosing and administration, report perceptions of effectiveness |
+| Health care appointments: number of clinician visits, emergency department visits, hospitalizations, laboratory tests, imaging |
+| Procedures: time, discomfort, anxiety, complications, time to recover |
 
 In addition to the burden of illness, adults with MCC face an excessive burden of treatment that impacts their daily life, relationships, and well-being. Multimorbidity imposes burdens on older adults and their caregivers related to frequent health system interactions, demands for self-care activities, and medication burdens from polypharmacy and drug interactions (Table 25-4). Burden of treatment consists of the everyday demands arising from interacting with the health system and frequent clinician visits, negotiating conflicting information about symptoms and treatments, adapting recommendations into daily routines, managing medications, and relying on supportive services.
 

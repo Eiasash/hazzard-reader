@@ -50,6 +50,51 @@ Despite widespread concerns about developing dementia and engagement in strategi
 
 *TABLE 21-1 ■ NATIONAL POLL ON HEALTHY AGING, RESPONDENT DEMOGRAPHICS (n = 2023)<sup>a</sup>*
 
+| | |
+|---|---|
+| **Age** | |
+| 50–59 (n = 650) | 32% |
+| 60–69 (n = 792) | 39% |
+| 70–80 (n = 581) | 29% |
+| **Gender** | |
+| Male (n = 950) | 47% |
+| Female (n = 1073) | 53% |
+| **Race/Ethnicity** | |
+| White, non-Hispanic (n = 1530) | 76% |
+| Black, non-Hispanic (n = 187) | 9% |
+| Hispanic (n = 181) | 9% |
+| Other, non-Hispanic (n = 125) | 6% |
+| **Marital Status** | |
+| Married or partnered (n = 1437) | 71% |
+| Not married or partnered (n = 586) | 29% |
+| **Lives Alone** | |
+| Yes (n = 423) | 21% |
+| No (n = 1600) | 79% |
+| **Physical Health (Self-reported)** | |
+| Excellent/Very good (n = 914) | 45% |
+| Good (n = 816) | 40% |
+| Fair or poor (n = 292) | 14% |
+| **Mental Health (Self-reported)** | |
+| Excellent/Very good (n = 1353) | 67% |
+| Good (n = 510) | 25% |
+| Fair or poor (n = 154) | 8% |
+| **Education** | |
+| High school or less (n = 668) | 33% |
+| Some college (n = 668) | 33% |
+| Bachelor’s degree or higher (n = 687) | 34% |
+| **Current Employment Status** | |
+| Employed (n = 813) | 40% |
+| Retired (n = 939) | 46% |
+| Not working at this time (n = 169) | 8% |
+| On disability (n = 99) | 5% |
+| **Total Household Income (Annual)** | |
+| < $30,000 (n = 243) | 12% |
+| $30,000–$59,999 (n = 434) | 21% |
+| $60,000–$99,999 (n = 511) | 25% |
+| $100,000 or more (n = 835) | 41% |
+
+<sup>a</sup>Some items included nonresponse and percentage may not add to 100 due to rounding.
+
 it, just 5% of all adults aged 50 to 64, and 10% among those with a family history of dementia, reported having ever discussed dementia prevention with their physician. Such conversations could be vital opportunities for older adults to have their concerns addressed by using more evidence-based approaches to preventing or delaying cognitive decline. For example, there is such evidence for regular physical activity, controlling diabetes, quitting smoking, managing hypertension, and addressing hearing loss. In contrast, no major research studies support the effectiveness of supplements to enhance memory. The poll findings suggest that many adults aged 50 to 64 could benefit from discussing these strategies with their doctors to address their concerns about future memory loss.
 
 ### Medication Review
@@ -247,6 +292,14 @@ Notably, older adults with positive views on aging reported experiencing fewer f
 ![Table 21-2](hazzard8e_ch21_table-21-2_p295.webp)
 
 *TABLE 21-2 ■ NINE FORMS OF EVERYDAY AGEISM AND THEIR PREVALENCE AMONG ADULTS AGED 50–80<sup>a</sup>*
+
+| |
+|---|
+| **Exposure to ageist messages (65%)**<br>• I hear, see, and/or read jokes about old age, aging, or older people (61%)<br>• I hear, see, and/or read things suggesting that older adults and aging are unattractive or undesirable (38%)<br>Percentage reporting that this sometimes or often happens to them in their day-to-day lives |
+| **Ageism in interpersonal interactions (45%)**<br>• People assume that I have difficulty with cell phones and computers (22%)<br>• People assume I have difficulty hearing and/or seeing things (17%)<br>• People assume I have difficulty remembering and/or understanding things (17%)<br>• People assume I do not do anything important or valuable (15%)<br>• People insist on helping me with things I can do on my own (15%)<br>Percentage reporting that this sometimes or often happens to them in their day-to-day lives |
+| **Internalized ageism (36%)**<br>• Feeling lonely is part of getting older (29%)<br>• Feeling depressed, sad, or worried is part of getting older (26%)<br>Percentage reporting that they strongly agree or agree with these statements |
+
+<sup>a</sup>NPHA report from July 2020.
 
 <a id="p296"></a>**[p. 296]**
 

@@ -183,6 +183,16 @@ On clinical grounds, it is usually diagnosed when a sudden deficit, reaching a p
 
 ![Table 62-1](hazzard8e_ch62_table-62-1_p961.webp)
 
+**Table 62-1 - Embolic stroke classification**
+
+| |
+|---|
+| Cardiac source is definite: anticoagulant therapy generally considered standard of practice.<br>Left ventricular thrombi<br>Left atrial thrombi<br>Rheumatic valvular disease<br>Mechanical prosthetic valves<br>Atrial fibrillation<br>Nonbacterial thrombotic endocarditis |
+| Cardiac source is definite: anticoagulation considered hazardous.<br>Bacterial endocarditis<br>Atrial myxoma |
+| Cardiac source is possible: synonyms in the literature include “unknown source,” “cryptogenic stroke”—these diagnoses are made by transthoracic or transesophageal echocardiogram.<br>Mitral annular calcification<br>Left ventricular dysfunction and dilated cardiomyopathy<br>Postmyocardial infarction with or without left ventricular aneurysm or thrombi<br>Left atrial spontaneous echo contrast<br>Patent foramen ovale<br>Atrioseptal aneurysm<br>Valvular strands |
+| Ascending aortic atheromatous disease: mobile plaque 4 mm or greater |
+| Truly unknown-source embolic stroke. |
+
 <p data-content-block="how-to-read"><strong>How to read the embolic stroke classification</strong></p>
 
 - **What it is for:** sorts the cardiac and aortic sources of embolic stroke by how certain the source is and whether anticoagulation is the treatment.

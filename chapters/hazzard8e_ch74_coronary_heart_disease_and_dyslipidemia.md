@@ -122,6 +122,23 @@ When stress testing is indicated, guidelines recommend exercise ECG as a first s
 
 *TABLE 74-1 ■ INFLUENCE OF AGE ON PREDICTIVE VALUE OF STRESS TESTING (BAYES THEOREM)*
 
+| HISTORY | AGE (Y) | PRETEST LIKELIHOOD OF SIGNIFICANT CAD<sup>a</sup> (%) | TREADMILL TEST<sup>b</sup> | POSTTEST LIKELIHOOD OF SIGNIFICANT CAD (%) |
+|---|---|---|---|---|
+| Female, typical CP | 45 | 30 | Positive | 56 |
+| | | | Negative | 16 |
+| ↑ Lipids | 75 | 80 | Positive | 92 |
+| | | | Negative | 63 |
+| Female, non-anginal CP | 45 | 5 | Positive | 12 |
+| | | | Negative | 3 |
+| No RF | 75 | 35 | Positive | 62 |
+| | | | Negative | 18 |
+
+CAD, coronary artery disease; CP, chest pain; RF, risk factor.
+
+<sup>a</sup>Based on CAD risk nomogram for predicting significant CAD.
+
+<sup>b</sup>Sensitivity of treadmill test = 68%, specificity = 77%.
+
 patients, however, frequently experience difficulty with exercise testing because of deconditioning or disability and may need modified protocols starting at lower levels with slower stage progression. Alternatively, for patients who cannot exercise, a pharmacologic-based stress test (dobutamine, adenosine, or dipyridamole) can be performed. In older patients with baseline ECGs abnormalities (resting ST depression, left bundle branch block, left ventricular hypertrophy with strain, or paced rhythms), imaging modalities, such as nuclear perfusion or stress echocardiography, are required. While these modalities significantly add to the cost of the test, these improve the diagnostic accuracy beyond stress ECG alone and provide information as to the location and extent of coronary disease. Thus, the choice of diagnostic test should consider the clinical setting as well as local availability and expertise (Figure 74-5). In the PROMISE trial, functional testing was able to distinguish future risk of CV death/MI in individuals 65 years and older, whereas a positive result, defined as stenosis ≥ 70% or ≥ 50% left main stenosis, on anatomic testing (CCTA) did not correlate with future outcomes in older patients. There is likely a role for CCTA to exclude surgical disease in asymptomatic nonfrail older adults with low EF. There is no need to repeat stress tests without a change in symptoms. Guidelines advise against repeat testing within 2 years of percutaneous coronary intervention (PCI) and 5 years of coronary artery bypass graft (CABG).
 
 > Current practice (not the book): In 10-year PROMISE follow-up (JAMA Cardiol 2025; median 10.6 years; PMID 40864459), initial coronary CT angiography and initial stress testing yielded similar all-cause mortality (14.3% vs 14.5%; HR 0.98) and cardiovascular mortality (HR 0.84) with no age interaction (<60 vs ≥60 years). Contemporary AHA/ACC (2021, 2023) and ESC (2024) guidelines favor CCTA or functional stress imaging over exercise ECG alone when available, noting that dense coronary calcification can limit CCTA in older adults.

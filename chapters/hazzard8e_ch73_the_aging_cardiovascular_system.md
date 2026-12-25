@@ -54,6 +54,12 @@ The loss of myocytes with age is greater than the ability to repopulate the hear
 
 ![Table 73-1](hazzard8e_ch73_table-73-1_p1116.webp)
 
+**Table 73-1 - Age-related changes in the anatomy of the heart**
+
+| |
+|---|
+| • No significant change in left ventricular mass<br>• Fibrosis, collagen accumulation in the myocardium<br>• Left ventricular cavity size decreases, shortening of long axis, rightward shift and dilatation of the aorta, dilation of left atrium, senile septum<br>• Calcific and fatty degeneration of valve leaflets and annuli<br>• Coronary artery dilation and calcification<br>• Conduction system: fibrosis and loss of specialized cells and fibers: 75% of pacemaker cells in sinoatrial node lost; fibrosis of atrioventricular node and left anterior fascicle |
+
 <a id="p1117"></a>**[p. 1117]**
 
 uncertain since there are approximately 1000 mitochondria per myocyte, and there is evidence of active mitochondrial quality control mechanisms, which may also be altered with age.
@@ -143,6 +149,12 @@ Since there are significant changes in the anatomy of the cardiovascular system,
 ![Figure 73-3](hazzard8e_ch73_figure-73-3_p1121.webp)
 
 ![Table 73-2](hazzard8e_ch73_table-73-2_p1121.webp)
+
+**Table 73-2 - Age-related changes in cardiovascular physiology**
+
+| |
+|---|
+| • Peak exercise capacity declines<br>• Peak cardiac output declines<br>• Peak heart rate declines<br>• Peak ejection fraction declines<br>• LV stiffness increases, diastolic relaxation decreases<br>• Valvular regurgitation develops<br>• Prolongation of PR, QRS, QT; left axis deviation<br>• Arteries stiffen, aortic impedance increases<br>• Peripheral oxygen extraction reserve declines |
 
 changes have already been discussed briefly earlier, including changes in valvular function and the potential anatomic substrates for impaired diastolic function. While the effect of age on cardiac function has long been a research topic, only recently have studies been performed using adequately robust techniques combined with appropriately screened reference populations. However, it is still true that little information is available regarding how these changes in function impact the epidemiology, presentation, diagnosis, prognosis, and therapy of CVD. Changes with age in cardiovascular function are summarized in Table 73-2.
 
@@ -242,6 +254,22 @@ Although reduced maximal heart rate is the primary mechanism for reduced exercis
 
 ![Table 73-3](hazzard8e_ch73_table-73-3_p1126.webp)
 
+**Table 73-3 - Measures of cardiac performance and left ventricular dimensions at rest, submaximal upright exercise (50 W), and maximal upright exercise among healthy individuals across different age groups**
+
+| | RESTING<br><40 Y | RESTING<br>40–60 Y | RESTING<br>>60 Y | SUBMAX (50 W)<br><40 Y | SUBMAX (50 W)<br>40–60 Y | SUBMAX (50 W)<br>>60 Y | PEAK EXERCISE<br><40 Y | PEAK EXERCISE<br>40–60 Y | PEAK EXERCISE<br>>60 Y |
+|---|---|---|---|---|---|---|---|---|---|
+| **Peak oxygen uptake, mL/m<sup>2</sup>/min** | 160(29) | 160 (24) | 141 (25) | 465 (75) | 479 (55) | 392 (46) | 1226 (252) | 1081 (282) | 792 (179) |
+| **Heart rate, bpm** | 79 (13) | 76 (12) | 75 (16) | 102 (16) | 100 (1) | 99 (18) | 178 (10) | 160 (13) | 148 (11) |
+| **Stroke volume index, mL/m<sup>2</sup>** | 39 (10) | 40 (10) | 31 (10) | 54 (11) | 54 (11) | 40 (7) | 52 (11) | 52 (10) | 39 (6) |
+| **Cardiac index, L/m<sup>2</sup>/min** | 3.0 (0.8) | 3.0 (0.9) | 2.2 (0.6) | 5.5 (1.3) | 5.4 (1.1) | 4.0 (0.7) | 9.3 (1.9) | 8.2 (1.6) | 5.8 (1.1) |
+| **Ejection fraction (%)** | 64 (9) | 65 (8) | 65 (10) | 71 (7) | 72 (8) | 71 (10) | 78 (10) | 73 (10) | 71 (10) |
+| **PCWP, mm Hg** | 2 (2.6) | 3 (2.3) | 3 (3.3) | 4.3 (3.3) | 5.0 (2.7) | 4.4 (3.3) | 9 (3.8) | 8 (3.4) | 8(4.8) |
+| **A-V O<sub>2</sub> difference, (%)** | 5.5 (1.1) | 5.8 (1.0) | 6.7 (1.3) | 8.6 (1.2) | 9.2 (1.5) | 10.1 (1.3) | 13.5 (2.0) | 13.2 (2.4) | 13.4 (1.8) |
+| **LV EDV index, mL/m<sup>2</sup>** | 62 (18) | 61 (14) | 47 (14) | 77 (17) | 75 (11) | 58 (11) | 67 (17) | 71 (15) | 56(11) |
+
+Abbreviations: A-V O<sub>2</sub> difference, arteriovenous oxygen difference; bpm, beats per minute; EDV, end-diastolic volume; LV, left ventricle; PCWP, pulmonary capillary wedge pressure.
+*Adapted with permission from Pandey A, Kraus WE, Brubaker PH, et al. Healthy aging and cardiovascular function: invasive hemodynamics during rest and exercise in 104 healthy volunteers. JACC Heart Fail. 2020;8(2):111–121.*
+
 *[sic — submaximal 40–60 Y heart rate is printed as 100 (1) from Pandey et al. 2020 Table 3 (likely a dropped SD digit vs 102 (16) and 99 (18)); arteriovenous O2 difference units are vol% (mL O2/dL), printed as (%)]*
 
 <a id="p1127"></a>**[p. 1127]**
@@ -279,6 +307,16 @@ With age, a number of changes occur in the aorta, and all appear to contribute t
 Irregularities in size and shape of endothelial cells are seen at areas of turbulence, and high cellular turnover occurring at those sites suggests replicative or cellular senescence may occur at those sites. Further evidence of this “in situ” replicative senescence may be provided by manipulations that inhibit telomere shortening. In endothelial cells with persistently long telomeres, age-associated abnormalities may be significantly reduced. In contrast, senescent endothelial cells have upregulated adhesion molecules, proinflammatory cytokines, and decreased NO production. Senescence of endothelial progenitor cells is
 
 ![Table 73-4](hazzard8e_ch73_table-73-4_p1129.webp)
+
+**Table 73-4 - Components of vascular aging**
+
+| LAYER | MOLECULAR | CELLULAR | STRUCTURAL | DYNAMIC |
+|---|---|---|---|---|
+| Endothelium | • ↑ROS<br>• NOS uncoupling from arginine<br>• ↓Total and free NO<br>• ↓SOD, FOXO, sirtuins, AMPK, mTOR activity<br>• ↑Adhesion molecule expression | • ↓Angiogenesis<br>• Endothelial cell senescence<br>• Progenitor cell senescence | • ↑Permeability | • ↓Vasoreactivity<br>• ↑Sheer stress and susceptibility to sheer stress |
+| Intima | • ↑ROS<br>• ↑MMP levels and activity<br>• ↑Adhesion molecule expression<br>• ↑ACE activity and AT-II activity<br>• Switch in endothelin receptors<br>• ↑TGF-β | • ↑SMC proliferation<br>• SMC migration | • ↑Thickness (from SMC proliferation and matrix deposition)<br>• ↑Luminal diameter<br>• Basement membrane permeability | • ↑Susceptibility to mechanical stress |
+| Media | • ↑ Interleukins<br>• ↑Advanced glycation end products<br>• ↑Collagen and ↑cross linking<br>• ↓Elastin (calcification and fragmentation)<br>• ↑Fibronectin<br>• ↑Glycosaminoglycans | • ↑SMC proliferation and migration<br>• SMC hypertrophy<br>• SMC senescence<br>• Fibroblast senescence (resistance to apoptosis) | • ↑Thickness<br>• ↑Luminal diameter<br>• Collagen cross-linking<br>• Elastin breakage<br>• ↑Collagen fibrils<br>• Fibrosis | • ↑Stiffness<br>• ↓Elasticity and compliance |
+
+ACE, angiotensin-converting enzyme; AMPK, AMP-activated protein kinase; AT-II, angiotensin-II; FOXO, forkhead box O; MMP, matrix metalloproteinases; mTOR, mammalian target of rapamycin; NO, nitric oxide; NOS, nitric oxide synthase; ROS, reactive oxygen species; SMC, smooth muscle cell; SOD, superoxide dismutase; TGF-β, transcription growth factor beta.
 
 *[sic — three table print errors: Endothelium Dynamic prints "Sheer stress" for shear stress; footnote expands TGF-β as "transcription growth factor beta" instead of transforming growth factor beta; and Endothelium Molecular groups mTOR under ↓, whereas mTOR signaling is classically upregulated/hyperactive with aging (Harrison 22e, pp. 3873–3875)]*
 

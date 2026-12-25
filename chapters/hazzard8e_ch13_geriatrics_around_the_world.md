@@ -116,6 +116,74 @@ While definitions vary for who is a geriatrician, our national respondents repor
 
 *TABLE 13-1 ■ TRAINING AND CERTIFICATION IN GERIATRICS IN DIFFERENT COUNTRIES (CONTINUED)*
 
+| | COUNTRY | REQUIRES CERTIFIED TRAINING | TYPE OF TRAINING | REQUIRES SCORE ON STANDARD EXAM | NUMBER OF CERTIFIED TRAINING PROGRAMS | OTHER DISCIPLINES WITH CERTIFICATION | NUMBER OF GERIATRICIANS TRAINED PER YEAR | NUMBER OF GERIATRICIANS PER 100,000 AGE 65+ |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Argentina | Yes | 2 y after IM or FM | Yes | 10 | Nursing, PT, OT, SW | 80 | > 100 |
+| 2 | Armenia | No | N/A | No | 0 | Nursing | 0 | < 1 |
+| 3 | Australia | Yes | 3 y as advanced trainee in geriatric medicine after IM | No | 1 (250 positions in multiple sites) | N/A | 250 all years | 24 |
+| 4 | Austria | Yes | 2 y after IM, FM, Psychiatry, Neurology, or Rehabilitation Medicine | No | 1 | Nursing | 5 | 14 |
+| 5 | Belarus | Yes | Combined IM/geriatrics | No | 4 | Nursing, PT | 75 | < 1 |
+| 6 | Belgium | Yes | Combined IM/geriatrics | Yes—varies regionally | N/A | Nursing, PT | 20 | > 100 |
+| 7 | Brazil | Yes | 2 y after IM or FM OR combined IM/geriatrics | Yes | 50 | Gerontology training in many other disciplines | 100 | < 1 |
+| 8 | Canada | Yes | 2 y after IM OR separate “care of the elderly: COE” certificate for FM after 1–2 y of geriatric training | Yes | 11 | Psychiatry | Geriatrics: 28–29<br>COE: 16–24 | 5 |
+| 9 | Chile | Yes | 1 y after IM or FM | Yes | 5 | Nursing, PT | 70 total all years | < 1 |
+| 10 | China | Yes | 2 y after IM or FM | Yes | N/A | Other medical specialties | 100 | 2.6 |
+| 11 | Colombia | Yes | 2 y after IM or FM OR 4 y of direct training | Yes | 4 | None | 60 | 2 |
+| 12 | Costa Rica | Yes | 3 y after 2-y IM | Yes | N/A | Gerontology masters available | 10 | 33 |
+| 13 | Croatia | Yes | Combined IM/geriatrics | Yes | 3 | None | 30 | < 1 |
+| 14 | Cuba | Yes | Combined IM/geriatrics | Yes | 1 program with multiple sites | Nursing, PT, OT, SW | > 270 | 24 |
+| 15 | Czech Republic | Yes | 18 mo after IM or FM | Yes | 43—mainly specialties including geriatrics | None | 120 at all levels | 20 |
+| 16 | Denmark | Yes | Combined IM/geriatrics | No | N/A | None | N/A | 15 |
+| 17 | El Salvador | Yes | 1 year after IM or FM | Yes | 0 | Gerontology certificate for other disciplines | 2 | 1.8 |
+| 18 | Estonia | Yes | IM can take geriatrics as subspecialty | No | 1 | PT | 2–3 | < 1 |
+| 19 | Finland | Yes | 5 y after medical school | Yes | 5 | N/A | 50 | 2.5 |
+| 20 | France | Yes | Combined geriatrics with IM, emergency medicine, neurology, cardiology, rheumatology | No | 1 (national program with multiple sites) | N/A | 200 geriatric residents, about 500 geriatric specialists | 32 |
+| 21 | Germany | Yes | 18 mo after IM, FM, neurology, or psychiatry | Yes | > 200 (training in any hospital with a qualified geriatrics department) | Nursing, PT, OT | 100–150 | 8 |
+| 22 | Greece | No | 0 (geriatrics not recognized; efforts ongoing) | No | 0 | 0 | 0 | < 1 |
+| 23 | Guatemala | No | 0 | No | 0 | PT | N/A | < 1 |
+| 24 | Hungary | Yes | 5 y in geriatrics OR 2–3 y after IM | Yes | 9 | Nursing, PT, SW | 2–3 | 7.5 |
+| 25 | Iceland | Yes | 2 y after IM or FM | No | 1 | Nursing | 4 | 38 |
+| 26 | India | Yes | 3 y after internship | Yes | 8 | None | 30 | < 1 |
+| 27 | Indonesia | Yes | 2 y after IM or FM | Yes | 50 | PT | 10 | < 1 |
+| 28 | Ireland | Yes | 4-y combined IM/geriatrics | No | 1 | Nursing | 15 | 2.5 |
+| 29 | Israel | Yes | 2 y after IM or FM OR combined IM/geriatrics | Yes | 20 | N/A | 50 | > 100 |
+| 30 | Italy | Yes | 4 y includes residency | Yes | 36 | N/A | 160 | 60 |
+| 31 | Japan | Yes | 2–3 y after IM and other specialties | Yes | 273 | None | 60 | 5 |
+| 32 | Korea | No | 0 (geriatrics not formally recognized but some sites have training) | No | 3 | Nurse practitioner | 0–1 | < 1 |
+| 33 | Lithuania | Yes | 4 y after medical school | Yes | 59 | Nursing, PT, OT | 9 | 7.2 |
+| 34 | Luxembourg | Yes | Combined IM/geriatrics—most come from other countries | Yes | No full programs but 4 hospitals have 6–12 mo programs | None but may accept training from other countries | < 5, but partially trained | 2 |
+| 35 | Macedonia | No | None | No | 0 | Nursing | N/A | N/A |
+| 36 | Malaysia | Yes | 3 y after IM | No | 1 | Nursing, PT, OT, FM | 5–6 | 2 |
+| 37 | Malta | Yes | Combined IM/geriatrics—2 y IM and 4 y geriatrics | Yes | 1 | N/A | 14 | 23 |
+| 38 | Mexico | Yes | 2 y after IM or FM OR 4 y direct entry geriatrics | Yes | 33 | Nursing | 92 | 11 |
+| 39 | Netherlands | Yes | 3 y combined IM/geriatrics/psychiatry/neurology | Yes | 50–100 | Nursing, PT, OT, SW | 38 | 10 |
+| 40 | New Zealand | Yes | 3 y as advanced trainee in geriatric medicine after IM | No | 1 | N/A | 45 | 10 |
+| 41 | Nicaragua | Yes | 2 y after IM or FM OR combined IM/geriatrics | No | 0 (accepts certification from other countries) | 0 | 2 | 3 |
+| 42 | Norway | Yes | 2 y after IM or FM, combined IM/geriatrics | No | 46 | N/A | N/A | 3 |
+| 43 | Panama | Yes | 2 y after IM or FM, combined IM/geriatrics | No | 2 | Nursing | 24 | 7 |
+| 44 | Paraguay | No | 2 y after IM or FM | Yes | 2 | None | 4 | 8.5 |
+| 45 | Peru | Yes | 3–4 y in a university residency program | Yes | 5 | Nursing, OT | 20–30 | 8.1 |
+| 46 | Poland | Yes | 2 y after IM or FM, combined IM/geriatrics | Yes | 3 | Nursing, PT | 116 | 7.5 |
+| 47 | Portugal | No | A competence attribution is made by the Geriatrics College | No | 2 | Nursing | 30 | > 100 |
+| 48 | Romania | Yes | Combined IM/geriatrics | Yes | 6 | None | 38 | 6.3 |
+| 49 | Russia | Yes | 1 y residency after medical school or 2–4 mo after qualified in IM or FM | Yes | 50 | FM, neurology, endocrinology cardiology | 1349 | 5.8 |
+| 50 | Serbia | Yes | 1 y after IM or FM | No | 1 | None | 2 | < 1 |
+| 51 | Singapore | Yes | 3 y after IM or FM | Yes | 3 | Nursing, PT, OT | 30 | 20 |
+| 52 | Slovenia | No | None | No | 0 | None | 0 | 1 |
+| 53 | South Africa | Yes | 2 y geriatrics after IM | Yes | 3 | Psychiatry | 1 | < 1 |
+| 54 | Spain | Yes | 4 y geriatrics | No | N/A | Nursing | 70 | 27 |
+| 55 | Sweden | Yes | Combined IM/geriatrics | No | 200 | Nursing | 200 | N/A |
+| 56 | Switzerland | Yes | 3 y after IM | Yes | 1 | Nursing | 20–25 | 18 |
+| 57 | Taiwan | Yes | 1 y after IM or FM | Yes | 21 | Nursing | 38 | 24.5 |
+| 58 | Thailand | Yes | 2 y after IM or FM transitioning to 2–3 y of geriatrics after IM and other specialties | Yes | 2 | None | 7 | < 1 |
+| 59 | Turkey | Yes | 3 y after IM | No | 11 give licenses—in process of developing certification | None | 50 | 1.4 |
+| 60 | United Kingdom | Yes | Combined IM/geriatrics (many not in formal geriatrics certified programs) | Yes | 1 | Nursing, PT, OT, paramedics | 750 | 11 |
+| 61 | United States | Yes | 1 y after IM or FM | Yes | 158 | Nursing, PT, OT, SW, pharmacy, psychology, psychiatry | 262 | 14 |
+| 62 | Uruguay | Yes | 3 y in geriatrics | Yes | 1 | None | 18 | 16 |
+| 63 | Venezuela | Yes | N/A | Yes | 1 | Nursing | 3 | 1 |
+
+FM, family medicine, IM, internal medicine, OT, occupational therapy, PT, physical therapy, SW, social work.
+
 care, so it is difficult to relate the RCP estimate to the findings of our survey. Some countries report national efforts to increase the number of trained geriatricians, but others do not.
 
 > **[sic]** The British Geriatrics Society’s workforce evidence gives one whole-time-equivalent geriatrician per 50,000 total population, approximately one per 4,000 people over 75 at the time. The denominator on this page is different. [British Geriatrics Society evidence to the UK Parliament, 2012](https://publications.parliament.uk/pa/cm201213/cmselect/cmhealth/6/6vw03.htm).

@@ -116,6 +116,15 @@ Lumbar spinal stenosis can be acquired or congenital. Congenital stenosis result
 
 ![Table 102-3](hazzard8e_ch102_table102-3_p1632.webp)
 
+**Table 102-3 - Characteristics of lumbar spinal stenosis**
+
+| |
+|---|
+| Pain with extended spine<br>Prolonged standing<br>Walking<br>Walking down hill |
+| Pain relieved on flexing spine<br>Sitting<br>Leaning on walker or grocery cart |
+| Sciatic pain on walking |
+| Incomplete sciatica—“pseudoclaudication” |
+
 These changes in dynamics explain the clinical picture of lumbar spinal stenosis. Positions that extend the spine (standing, walking down hill, prone lying, and extending the back) worsen symptoms, while positions that flex the spine (sitting, bending forward, placing weight on a walker or cart, and lying in a flex *[sic — flexed]* position) relieve the symptoms.
 
 Patients with lumbar spinal stenosis most commonly present with leg pain. The leg pain presents either as neurogenic claudication or radicular leg pain. With neurogenic claudication, patients report a feeling of lower extremity heaviness, numbness, cramping, burning, and infrequently weakness. Both legs are typically involved, although not infrequently one leg may be worse than the other. Rarely do lower extremity symptoms follow a dermatomal distribution, and are usually exacerbated by prolonged standing and walking. These symptoms are usually worse with extension, hence individuals with this condition often lean forward (lumbar flexion) with ambulation to minimize discomfort and maximize function (ie, shopping cart sign). Lying supine, flexion, or squatting helps ameliorate symptoms. In contrast to neurogenic claudication, which arises from compression of the thecal sac, radiculopathy occurs as a result of lateral recess or foraminal compression. Since lumbar stenosis is most commonly observed at L4-L5, followed by L3-L4 and L5-S1, the L5 nerve root is most commonly involved from lateral recess stenosis causing an L5 radiculopathy.
@@ -216,6 +225,20 @@ The interpretation of diagnostic tests in older patients with back pain is a cha
 populations is not recommended, plain films of the spine may be appropriate in older adults with back pain. A plain x-ray of the lumbar spine is more helpful in the evaluation of older patients than younger ones, as it may demonstrate a vertebral compression fracture, DISH, or spondylolisthesis.
 
 ![Table 102-7](hazzard8e_ch102_table102-7_p1636.webp)
+
+**Table 102-7 - Red flags for back pain due to systemic disease**
+
+| |
+|---|
+| Age > 70 |
+| Recent significant trauma or milder trauma (age > 50) |
+| Unexplained weight loss or fever |
+| Immunosuppression (such as diabetes mellitus) |
+| History of cancer |
+| Osteoporosis or prolonged use of glucocorticoids |
+| Focal neurologic deficits that are progressive or produce disabling symptoms |
+| Duration of symptoms > 6 wk or more (subacute or chronic) |
+| IV drug use |
 
 According to the American College of Radiology, the criteria listed in **Table 102-7** should be used to determine who is at higher risk for systemic disease-related back pain and when imaging is appropriate.
 

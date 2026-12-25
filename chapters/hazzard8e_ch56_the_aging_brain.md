@@ -78,6 +78,10 @@ types in the brain undergo structural changes as a function of age. These change
 
 *TABLE 56-1 ■ MOST PROMINENT STRUCTURAL CHANGES OF THE AGING BRAIN*
 
+| |
+|---|
+| • **Amyloid plaques**—accumulate in the parenchyma; main component: β amyloid<br>• **Astrocytes**—increased number of activated astrocytes<br>• **Microglia**—increased number of activated microglia<br>• **Mitochondria**—changes in morphology<br>• **Neurofibrillary tangles**—accumulate within neurons; main component: phospho-tau<br>• **Neuronal loss**<br>• **Neuronal morphology**—reduced dendritic branches and spines; cell body overall unchanged<br>• **Synapses**—reduction in number and changes in morphology<br>• **Vascular**—increase in atherosclerosis and arteriosclerosis<br>• **Volume**—reduction in gray matter volumes |
+
 ### Functional Connectivity Changes
 
 MRI-based analysis of structural and functional connectivity has revealed that the brain has highly connected regions, such as the hippocampal formation, cingulate gyrus, cuneus, precuneus, and superior frontal and parietal regions. These regions have a high density of intra- as well as inter-connectivity. Several cross-sectional studies support the conclusion that old age is associated with lower “within-network” and higher “between-network” connectivity. This shift is associated with reduced performance on memory- and executive-based tasks. The between network connectivity might reflect a compensatory attempt to maintain functional regional activity. Interestingly, there is also evidence that older adults display increased bilateral brain activation, while younger adults display preferential unilateral activation to achieve the same task-based performance. A major caveat of these studies is that they are almost exclusively cross-sectional; indeed, the few longitudinal studies performed so far have generated inconclusive results.
@@ -222,6 +226,26 @@ Several microarray studies have now been performed in mice, rats, nonhuman prima
 
 *TABLE 56-2 ■ GENETIC PATHWAYS OF THE BRAIN THAT ARE AFFECTED BY AGING*
 
+| | |
+|---|---|
+| Glucose metabolism | Some up, some down |
+| Fatty acid metabolism and transport | Overall down |
+| Mitochondria β-oxidation | Overall down |
+| Protein synthesis and modification | Some up, some down |
+| Protein turnover | Overall down |
+| Vesicular/protein transport | Overall down |
+| Stress response (antioxidant, DNA repair, metal ion homeostasis, etc) | Overall up |
+| Inflammatory molecules | Overall up |
+| Microglia activation | Overall up |
+| Neurogenesis | Overall down |
+| Growth factors | Overall down |
+| Myelination | Overall up |
+| Synaptic turnover and activity | Overall down |
+| Synaptic plasticity | Overall down |
+| Ca<sup>++</sup> homeostasis | Overall down |
+| Intraneuronal signaling (kinases, G proteins, etc) | Overall down |
+| Hormonal regulation | Some up, some down |
+
 ### Longevity Genes
 
 It is now evident that specific genetic, biochemical, and molecular pathways are intrinsically related to aging. Some of these pathways were initially identified in lower organisms and then later confirmed in higher organisms, while others were immediately identified in higher organisms. These include the insulin-like growth factor 1 receptor (IGF-1R), Delta40p53, and Klotho.
@@ -247,6 +271,18 @@ Considerable progress has been made in studying human genetic disorders that cau
 ![Table 56-3](hazzard8e_ch56_table-56-3_p846.webp)
 
 *TABLE 56-3 ■ SEGMENTAL PROGEROID SYNDROMES WITH COGNITIVE CHANGES*
+
+| SYNDROME | INHERITANCE | MEAN LIFESPAN (Y) |
+|---|---|---|
+| Ataxia-telangiectasia | Autosomal recessive | ~ 45–50 |
+| Berardinelli–Seip syndrome | Autosomal recessive | ~ 40 |
+| Bloom syndrome | Autosomal recessive | Unclear |
+| Cokayne syndrome | Autosomal recessive | ~ 20 |
+| Down syndrome | Trisomy 21 | ~ 60 |
+| Hutchinson–Gilford progeria | Autosomal dominant | ~ 10–15 |
+| Rothmund–Thompson syndrome | Autosomal recessive | Unclear |
+| Trichothiodystrophy | Autosomal recessive | ~ 10 |
+| Werner syndrome | Autosomal recessive | ~ 45–50 |
 
 Although progeroid syndromes manifest with symptoms and physical features that are—at least in part— reminiscent of an accelerated form of aging, they must be viewed as diseases rather than true forms of accelerated aging. It is plausible to assume that the dissection of the molecular phenotype of these diseases will inform us about aging. However, it is also plausible to expect that the
 
@@ -288,6 +324,10 @@ It is now evident that the diet can affect one’s risk of age-related neurodege
 
 *TABLE 56-4 ■ PREVENTIVE MEASURES TO PROTECT THE AGING BRAIN*
 
+| |
+|---|
+| • **Physical exercise**. Improves cardiovascular functions; reduces volume loss; stimulates neurogenesis.<br>• **Intellectual and outdoor activities**. Stimulate neurogenesis; stimulate synaptic plasticity; increase brain capacity.<br>• **Diet**. Improved brain health has been associated with diets that include a modest decrease in total calories and high consumption of fruits and vegetables. Antiaging effects have been associated with intake of poly- and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.<br>• **Correction of existing medical conditions**. Examples include hypercholesterolemia, dyslipidemias, diabetes, and hypertension.<br>• **Minimize environmental stressors**. Disposition to stress is associated with poor brain health. |
+
 ### Calorie Intake
 
 Apart from genetic manipulation, the only known means of increasing the lifespan of rodents and nonhuman primates is by decreasing their calorie intake; both maximum and mean lifespan can be increased by up to 40%. The average lifespan of humans is certainly decreased by overeating, although it remains to be determined whether maximum lifespan can be increased through calorie restriction. Epidemiologic data suggest that individuals with a low-calorie intake are at a reduced risk for Alzheimer disease and Parkinson disease. Biochemical markers of aging, and deficits in learning and memory and motor function, are retarded in rodents maintained on dietary restriction. Neurons in the brains of rats and mice maintained on dietary restriction are more resistant to dysfunction and death in experimental models of Alzheimer disease, Parkinson disease, Huntington disease, and stroke. A 20-year longitudinal study in Rhesus macaques showed that a 30% reduction in daily calorie intake reduced the rate of age-related deaths as well as the incidence of typical age-associated diseases, such as diabetes, cancer, cardiovascular disease, and brain atrophy. The ability of calorie restriction to prevent brain atrophy was observed across several gray matter areas involved in both motor and executive functions. Magnetic resonance imaging also showed preserved volumes and insulin sensitivity in memory-forming and processing areas, while postmortem histology showed reduced astrogliosis. Therefore, a large body of evidence from lower organisms to nonhuman primates delineates a relationship between calorie intake and progression of aging and/or incidence of age-associated events. The mechanism whereby caloric restriction increases the resistance of neurons to the adverse effects of aging is not entirely known. Studies in yeast, worms, flies, rodents, and monkeys suggest that the reduced calorie intake causes a comprehensive metabolic reprogramming that involves key nutrient-responsive signaling pathways.
@@ -321,6 +361,22 @@ The steady increase in average human lifespan has also been accompanied by a ste
 ![Table 56-5](hazzard8e_ch56_table-56-5_p850.webp)
 
 *TABLE 56-5 ■ BIOMARKERS OF AGING AND ALZHEIMER DISEASE*
+
+| CONDITION | TESTED | PREDICTING POWER |
+|---|---|---|
+| Age-associated vulnerability | Body mass index; blood pressure; hematocrit; red blood cell counts; white blood cell counts; cholesterol (total, HDL, LDL); triglycerides; glucose; insulin; albumin; bilirubin; hemoglobin; glycosylated hemoglobin; osteocalcin; calcium; sodium; potassium; chloride; iron; zinc; BUN-creatinine ratio; creatinine; vitamin D; alkaline phosphatase; ferritin; transferrin; α2-macroglobulin; ceruloplasmin; transaminases; testosterone; dehydroepiandrosterone; cortisol; epi/norepinephrine; C-reactive protein; interleukin 6; natriuretic peptide; homocysteine; uric acid; fibrinogen; amyloid A and P; pentraxin 3; adiponectin; malondialdehyde; carbonylated/nitrated proteins; nitric oxide products; sRAGE | Low |
+| Alzheimer disease | PET amyloid imaging | High |
+| Alzheimer disease | PET tau imaging | Uncertain |
+| Alzheimer disease | CSF Aβ<sub>42</sub> | High |
+| Alzheimer disease | CSF Aβ<sub>42</sub>/Aβ<sub>40</sub> ratio | High |
+| Alzheimer disease | CSF tau | High |
+| Alzheimer disease | CSF phospho-tau | High |
+| Alzheimer disease | CSF neurogranin | Moderate |
+| Alzheimer disease | CSF neurofilament light chain | Moderate |
+| Alzheimer disease | Blood Aβ<sub>42</sub> | Low |
+| Alzheimer disease | Blood Aβ<sub>42</sub>/Aβ<sub>40</sub> ratio | Low |
+| Alzheimer disease | Blood tau | Low |
+| Alzheimer disease | Blood neurofilament light chain | Low |
 
 disease patients from cognitively normal/stable individuals and correlates with the severity of the pathological changes observed at autopsy. Although there is no experimentally proven explanation for the association between reduced CSF Aβ42 measured in living patients and the amyloid plaque load observed at the autopsy, the fact that they correlate has been consistently documented. The predicting power of measuring CSF Aβ improves when both the 42 and 40 amino acid-long forms of the peptide are measured. Indeed, the Aβ42/Aβ40 ratio shows higher concordance with amyloid PET imaging. Again, although there is no experimentally proven explanation for the increased predicting value of the Aβ42/Aβ40 ratio, the association with the severity of the disease shows a mean sensitivity and specificity around 85% to 90%. Furthermore, the CSF Aβ42/Aβ40 ratio appears to resolve nonspecific features of Aβ42 measures alone. Indeed, decreased CSF Aβ42 levels are also observed in other forms of dementia, such as frontotemporal dementia and Lewy body dementia, while changes in CSF Aβ42/Aβ40 ratio are not. CSF levels of total tau appear to correlate very strongly with the severity of AD patients. Tau is a cytosolic protein and its release to the extracellular space can only occur as a result of neurodegeneration. As such, it is not surprising that levels of tau reflect the severity of the neurodegenerative damage. Although CSF levels of total tau do not differentiate Alzheimer disease from other neurodegenerative diseases, levels of phosphorylated (phospho)-tau appear to be quite specific for Alzheimer disease. Currently, different biochemical assays are available for the analysis of phospho-tau species. Combining Aβ and tau measures in the CSF offers improved diagnostic potential even in prodromal stages of the disease. The combination of these biomarkers with amyloid-based PET imaging seems to offer a very consistent and reliable way to follow the progression of the Alzheimer form of dementia in an unbiased fashion.
 

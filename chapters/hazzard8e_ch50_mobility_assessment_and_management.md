@@ -42,6 +42,17 @@ Mobility disability is best defined within a conceptual framework such as that o
 
 ![Table 50-1](hazzard8e_ch50_table-50-1_p742.webp)
 
+**Table 50-1 - Mobility disability and the disablement process**
+
+| INTERNATIONAL CLASSIFICATION OF FUNCTIONING, DISABILITY, AND HEALTH COMPONENT | FACTORS RELATED TO MOBILITY DISABILITY |
+|---|---|
+| Health condition | Mobility limitations |
+| Body functions and structures | Structures: losses of strength, endurance, coordination, balance, and range of motion<br>Functions: problems with transfers, walking, and climbing stairs |
+| Activities | Difficulty bathing, toileting, dressing, cooking, driving, or dancing |
+| Participation | Loss of capacity to work, attend spiritual gatherings, volunteer |
+| Personal factors | Decreased motivation, fear of falling, limited resiliency, negative self-perception of physical limitations |
+| Environmental factors | Limited social support, few community or institutional resources for exercise or transportation, low neighborhood walkability, high general environmental demands |
+
 in life roles, such as shopping for family members. Mobility disability is often defined by functional limitations in walking, transferring, or climbing stairs, which are caused by problems with strength, endurance, coordination, balance, and range of motion. Impaired dual-task capacity, such as attending to cognitive tasks while walking, is another clinical manifestation of mobility disability. These functional limitations can be caused by numerous pathologic processes at the body structure level. Mobility disability can precipitate a cycle of negative consequences because it often leads to decreased activity, which in turn worsens functional limitations and causes organ system deconditioning, including muscle weakness, loss of joint range of motion, and poor cardiovascular endurance. Whether or not an individual is classified as having mobility disability can be modified by psychological, social, and environmental factors.
 
 ### Classification Methods for Mobility
@@ -63,6 +74,27 @@ Professional observation measures reflect the opinion of an experienced assessor
 <a id="p744"></a>**[p. 744]**
 
 ![Table 50-2 continued](hazzard8e_ch50_table-50-2-continued_p744.webp)
+
+**Table 50-2 - Instruments used to screen and classify mobility**
+
+| INSTRUMENT NAME | RANGE | ITEMS | SCORING | MEANINGFUL VALUES/COMMENTS |
+|---|---|---|---|---|
+| **SELF-REPORT MEASURES** | | | | |
+| Patient-Reported Outcomes Measurement Information System (PROMIS®) mobility domain | Nonambulatory, ambulatory, and vigorous | Items vary from low-demand mobility tasks, such as standing, to high-demand tasks like dancing energetically or running 10 miles | Items scored based on Likert scale of ability to complete tasks<br>Scoring varies per format, but higher scores indicate better function | Administered as a short, fixed form or with computer-adaptive testing |
+| Avlund mobility; Mob-T and Mob-H | Nonambulatory, ambulatory, and vigorous | Report of fatigue (Mob-T) and need for help (Mob-H) in six activities, from transfers to stairs and walking outside | Score of 1 given for each item subject can complete without help/fatigue; range 0–6 with 6 indicating independence in all tasks | |
+| Mobility modifications | Ambulatory | Report of changing the way one walks ½ mile or climbs stairs | Not applicable | Identifies preclinical mobility limitations |
+| Rosow-Breslau | Ambulatory to vigorous | Complete heavy household work, walk ½ mile, climb 12 stairs | Score of “1” given for each item reported unable to be done | Can be used as single items |
+| Short Form 36 (SF-36), physical function subscale | Ambulatory to vigorous | Ten items, many directly related to mobility, from walk across a room to walk 1 mile | Weighted Likert scale transformed from 0 (negative health) to 100 (positive health) | Insensitive at lower levels of mobility |
+| **PERFORMANCE-BASED MEASURES** | | | | |
+| Long-term care survey | Nonambulatory to ambulatory | Walking inside and bed/chair transfers | Not applicable | Can be used as single items |
+| Barthel mobility items | Nonambulatory to ambulatory | Walking (or wheeling), transfers, and stairs | 10 items scored 0/5/10/15 for total potential score of 100, 100 indicating independence in all tasks | Minimal clinically important difference 9.8 points |
+| Functional independence measure (FIM) | Nonambulatory to ambulatory | Mobility-related items include transfers, locomotion (walk or wheelchair use, stairs), and activities of daily living | Each item scored from 0 (unable to perform) to 7 (performs independently) | Mandated for use for reporting and reimbursement in inpatient rehabilitation facilities until 2019 |
+| Minimum data set (MDS) | Nonambulatory to ambulatory | Bed mobility, transfers, locomotion (walking or wheelchair) | Each item scored from 0 (requires helper for full task) to 6 (requires no help) | Mandated for use for reporting and reimbursement in Medicare/Medicaid-certified skilled nursing facilities<br>Used as single items |
+| Short Physical Performance Battery (SPPB) | Ambulatory | Timed 4-m walk, 5 chair rises, and 3 standing balance challenges | Walking and chair items scored 0–4 (4 being best) and balance items scored 0–1 or 2 (higher being better) | Substantial meaningful change is 1.0 point<br>Less than 10 points indicates risk of disability |
+| Gait speed | Ambulatory | Timed walk | Varying distances, instructions, and procedures, like rolling vs standing start | Desired older adult speed > 1.2 m/s<br>Slow walking < 0.6 m/s, very slow < 0.4 m/s<br>Gait speed < 1.0 m/s indicates risk of future disability<br>Small meaningful change in gait speed is 0.05 m/s, substantial meaningful change is 0.10 m/s |
+| Timed Up and Go (TUG) | Ambulatory | Time to rise from chair, walk 10 feet, turn around, walk back, and sit down | Number of seconds to complete task once rater says “Go” | Other formats include TUG-cog to challenge dual tasking<br>< 10 s normal<br>< 20 s able to move in community<br>> 30 s needs assistance for mobility |
+| 6-min walk test | Ambulatory to vigorous | Distance covered in 6 min | Completed in defined, uninterrupted area | Community ambulators should walk at least 300 m<br>Small meaningful change is 20 m, substantial meaningful change is 50 m |
+| Long distance corridor walk | Ambulatory to vigorous | Distance covered in 2 min, followed by time to complete 400 m walk | Completed in 20-m-long course | Each minute increase in time to complete test associated with 52% higher rate of mobility disability |
 
 <p data-content-block="how-to-read"><strong>How to read the instruments that screen and classify mobility</strong></p>
 
@@ -94,6 +126,22 @@ Mobility disability increases dramatically with age; dependence in getting aroun
 Basic mobility problems include tasks such as getting around inside the house and transferring from bed or chair. Examples of higher-level mobility problems are getting around outside the house, ability to walk one-quarter or one-half mile (400 or 800 m), and ability to climb stairs. Basic mobility problems are uncommon in community-dwelling older persons but are very frequent in institutionalized older people. Among community-dwelling persons aged 65 and older, approximately 5% are dependent in getting in and out of a chair or bed and 7.5% are dependent in getting around inside. Among institutionalized persons older than
 
 ![Table 50-3](hazzard8e_ch50_table-50-3_p745.webp)
+
+**Table 50-3 - Instruments to assess psychological factors related to mobility**
+
+| INSTRUMENT NAME | SCORING | COMMENTS |
+|---|---|---|
+| **FEAR** | | |
+| “Are you afraid of falling?” | Yes/no | Community-dwelling older adults and those in long-term care |
+| “How would you rate your fear of falling?” | Five-point numerical rating 0–4 | Helps to provide further discrimination than dichotomous question |
+| **SELF-EFFICACY/CONFIDENCE** | | |
+| Falls Efficacy Scale (FES) | Ten items, rated 1–10 with 1 very confident and 10 not confident at all | Community-dwelling older adults, those in inpatient rehabilitation, and those in long-term care<br>> 80 increased risk of falling |
+| Activities-Specific Balance and Confidence Scale (ABC) | Sixteen items rating confidence in doing multiple activities, scale 0–100 with 100 representing complete confidence | |
+| Modified Gait Efficacy Scale (mGES) | Seven-item scale rated 1 (no confidence) to 10 (complete confidence) for walking activities | Spans walking on level surfaces to outdoor surfaces and long distances |
+| **AVOIDANCE** | | |
+| “Has fear of falling made you avoid activities?” | Yes/no | |
+| **ATTENTION** | | |
+| Digit Symbol Substitution Test | Scores range from 0 to 100, with higher scores indicating higher cognitive function | |
 
 > *[sic — Table 50-3 describes the Modified Gait Efficacy Scale (mGES) as a "seven-item scale"; Newell, VanSwearingen, Hile, & Brach (Phys Ther 2012;92:318–328) validated the mGES as a 10-item scale rated 1–10 (total 10–100).]*
 
@@ -187,6 +235,18 @@ As a general rule, there are links among walking speed, energy expenditure, and 
 
 ![Table 50-4](hazzard8e_ch50_table-50-4_p750.webp)
 
+**Table 50-4 - Translating walking speed: walking speed, METs, and function**
+
+| WALKING SPEED<br>M/S | WALKING SPEED<br>MPH | WALKING SPEED<br>6-MIN WALK DISTANCE (M) | METS | FUNCTION |
+|---|---|---|---|---|
+| 0.67 | 1.5 | 240 | < 2 | Self-care |
+| 0.89 | 2.0 | 320 | 2.5 | Household activities |
+| 1.0 | 2.2 | 360 | 2.7 | |
+| 1.1 | 2.5 | 400 | 3.0 | Carry groceries and light yard work |
+| 1.3 | 3.0 | 480 | 3.5 | Climb several flights of stairs |
+
+METs, metabolic equivalents.
+
 ## EVALUATION
 
 ### Strategy for the Clinical Encounter
@@ -194,6 +254,18 @@ As a general rule, there are links among walking speed, energy expenditure, and 
 There are no established standards for the overall evaluation and treatment of mobility problems in older adults. Currently, the most common approach is similar to the ones used for other geriatric syndromes. These approaches are all based on a biopsychosocial model that incorporates
 
 ![Table 50-5](hazzard8e_ch50_table-50-5_p750.webp)
+
+**Table 50-5 - Example of a seven-level classification of mobility based on energy expenditure**
+
+| | |
+|---|---|
+| Level 1 | Able to perform sustained physical activity for at least 30 min at a vigorous pace like running, jogging, and tennis. Greater than 4 METs, sustained activity |
+| Level 2 | Able to perform sustained physical activity for at least 60 min at a usual pace like walking 1 or more miles. 3.5–4 METs, sustained activity |
+| Level 3 | Able to perform physical activity at a usual pace for at least 15 min like walking 1/2 mile. 2.5–3.5 METs, limited duration of activity |
+| Level 4 | Physical activity limited. Able to walk one block. May have slowed gait speed. May use an assistive device like a cane to walk. 2.0–2.5 METs |
+| Level 5 | Physical activity limited. May have difficulty walking one block but able to walk across a room. May use assistive device like a cane or a walker. < 2 METs |
+| Level 6 | Mobility severely limited. Requires wheelchair for indoor mobility. Transfers independently. 1.5 METs |
+| Level 7 | Mobility profoundly limited; requires assistance with transfers from chair or bed. 1 MET |
 
 <p data-content-block="how-to-read"><strong>How to read the seven-level classification of mobility</strong></p>
 
@@ -217,6 +289,12 @@ Further assessment of the nonambulatory or for those with abnormal gait depends 
 
 Table 50-6 gives examples of a quick system of assessment for symptoms and clinical findings based on the three main involved organ systems. The primary provider can identify and treat overt clinical impairments that can be detected quickly in the clinic, like weight-bearing pain caused by osteoarthritis, or dyspnea caused by congestive heart failure. When the cause of the mobility problem is less obvious, a referral to multidisciplinary team for comprehensive mobility assessment should be considered. Since the potential causes range across many organ systems, this strategy might be more efficient than referral to several organ system–based specialists. Research into mobility problems is an active and high-priority area in aging; in the future, efficient clinical practice and referral may be better informed by evidence.
 
+| SYSTEM | SYMPTOMS LIMITING WALKING | CLINICAL FINDINGS |
+|---|---|---|
+| Cardiopulmonary (lung, heart, and blood) | Dyspnea and fatigue | FEV<sub>1</sub>, O<sub>2</sub> saturation with activity, hemoglobin, and ejection fraction |
+| Neurologic (frontal, motor, extrapyramidal, and peripheral) | Unsteady and hesitant | Tone, timed tapping, executive cognitive function, and peripheral sensation |
+| Musculoskeletal (bones and joints, muscles) | Pain and stiffness | Knee, hip, low back range of motion, and pain<br>Manual muscle tests and chair rise |
+
 The comprehensive approach to the clinical assessment of treatable causes of mobility is currently a specialized referral function that is resource intensive. Evaluation starts with the clinical assessment of the severity, course and consequences of mobility limitation, and the determination of potential to improve mobility. Mobility performance is assessed in more detail, including biomechanical aspects of functional limitations during movement. Potential contributing factors are identified based on physiologic impairments, and evidence is sought for psychosocial and environmental influences.
 
 ### Clinical Assessment of Mobility Performance
@@ -233,6 +311,32 @@ A clinical schema for the comprehensive evaluation of mobility that is derived f
 
 ![Table 50-7](hazzard8e_ch50_table-50-7_p753.webp)
 
+**Table 50-7 - Examples of a biomechanical assessment of common gait abnormalities and possible causes**
+
+| GAIT ELEMENT | GAIT ABNORMALITY | POSSIBLE CAUSES |
+|---|---|---|
+| **BODY SEGMENTS** | | |
+| Ankle and foot | Forefoot strikes floor simultaneously with initial heel contact (foot slap) | Weak ankle dorsiflexors and decreased proprioception |
+| Ankle and foot | Initial contact is by forefoot | Leg length discrepancy, plantar flexion contracture, and painful heel |
+| Ankle and foot | Heel and toe leave floor together during push off | Fixed ankle, weak plantar flexors, and painful forefoot |
+| Ankle and foot | Forefoot drags during swing (foot drop) | Weak ankle dorsiflexors |
+| Ankle and foot | Tendency to roll from plantar to medial surface of the foot while walking | Weak lateral ankle stabilizers and varus knee deformity |
+| Knee | Knee flexed at initial contact | Painful knee, weak knee extensors, leg length discrepancy, and knee flexion contracture |
+| Knee | Decreased knee extension during swing | Knee pain or decreased range |
+| Knee | Hyperextension of the knee in stance | Weak knee extensors |
+| Hip | Decreased hip flexion at initial contact | Weak hip flexors and decreased range of motion |
+| Hip | Increased hip flexion during swing (steppage gait) | Compensation for foot drop |
+| Hip | Decreased hip extension during late stance | Hip flexion contracture |
+| Hip | Hip circumduction with lateral movement of entire limb | Weak hip flexors and inability to flex leg |
+| Hip | Pelvis drops on one side, lateral instability when walking | Contralateral hip abductor or gluteus weakness |
+| Hip | Excessive elevation of the ipsilateral side of the pelvis during swing (hip/pelvic hiking) | Inadequate hip or knee flexion or excessive plantar flexion |
+| **GAIT PATTERN** | | |
+| Gait initiation | Hesitation | Parkinson disease, frontal lobe disorders, and normal pressure hydrocephalus |
+| Stance width | Increased | Cerebellar disorders and peripheral neuropathy |
+| Path | Weaving | Vestibular disorders |
+| Path | Scissoring (steps cross over laterally) | CNS disorders |
+| Path | Increased variability | CNS disorders (eg, white matter hyperdensities and lacunar infarcts) |
+
 systems are amenable to clinical evaluation. Some impairments are hard to detect in the clinic and require further testing. Vestibular testing may be helpful when there is unsteadiness that is not well explained by other impairments or when specific vestibular symptoms are present. Electrodiagnostic testing of nerve conduction velocity or abnormal muscle activity may be indicated when neurologic findings are suspicious. Exertional chest pain or dyspnea requires appropriate cardiac and pulmonary testing and a screen for anemia. Leg pain on exertion suggests testing for peripheral vascular disease or lumbar stenosis.
 
 ### Psychosocial and Environmental Assessment
@@ -245,11 +349,49 @@ In recent years, mobile health technologies, such as wearable devices and smartp
 
 ![Table 50-8](hazzard8e_ch50_table-50-8_p754.webp)
 
+**Table 50-8 - Assessment and treatment of organ or system impairments that cause mobility problems**
+
+| FUNCTIONAL DOMAIN | ORGAN SYSTEM | IMPAIRMENT | ASSESSMENT | RELATED CAUSES | TREATMENT |
+|---|---|---|---|---|---|
+| Sensory | Eye | Acuity | Near and far by Snellen chart | Presbyopia and cataracts | Lenses and surgery |
+| Sensory | Eye | Peripheral vision | Confrontation | Glaucoma and stroke | Prisms |
+| Sensory | Eye | Depth | Depth testing | Monocular | Lighting, contrast, and avoid multifocal lens while walking |
+| Sensory | Eye | Dark adaptation | Self-report | Miotic agents for glaucoma | Change medications and lighting |
+| Sensory | Vestibular | Otoliths | Self-report of inappropriate spinning sensation, generally lasting 1–2 minutes | Benign positional vertigo | Canalith repositioning maneuver (formerly Eppley maneuver) and vestibular rehabilitation |
+| Sensory | Vestibular | Semicircular canals | Ability to perceive rotation and acceleration | Ménière disease | Medications and vestibular rehabilitation |
+| Sensory | Peripheral nerve | Neuropathy | Filaments and vibratory sense | Diabetes and peripheral vascular disease | Haptic enhancement (see text) and footwear |
+| Central | Circulation | Decreased brain perfusion | Hypotension and orthostasis | Medications, arrythmias, postprandial hypotension, and dehydration | Change medications, antiarrythmics, or pacemaker; increase fluid intake |
+| Central | Brain | Processing speed | Level of attention, Digit Symbol Substitution Test, and Trail Making B Test | Medications and CNS disorders (white matter hyperdensities, focal atrophy, and brain infarcts) | Change medication, exercise, and blood pressure control |
+| Central | Brain | Postural reflexes | Righting reflexes | Parkinson disease and other CNS disorders diseases | Trial of anti-Parkinson medications |
+| Effector | Muscle | Strength | Manual muscle tests and strength-based motions (chair rise and squat) | Multiple neurologic conditions and inactivity | Exercise, bracing, and medication adjustment |
+| Effector | Musculoskeletal | Flexibility | Contractures and range of motion (ROM) | Injury, arthritis, and inactivity | Active and passive ROM and orthotics |
+| Effector | Heart endurance | Cardiomyopathy | Dyspnea at rest or on exertion, fluid retention, and echocardiogram | Systolic or diastolic dysfunction | Standard care for systolic and diastolic dysfunction |
+| Effector | Lung endurance | Hypoxia or reduced air flow | Dyspnea rest or on exertion, hypoxia, and decreased peak flow | Chronic obstructive pulmonary disease, asthma, and other lung | Standard pulmonary care and oxygen |
+| Effector | Circulation endurance | Peripheral vasculature | Leg pain on exertion, decreased pulses, and bruits | Arteriosclerosis and venous insufficiency | Medical and surgical, and exercise |
+| Effector | Hematologic endurance | Anemia | Dyspnea or fatigue on exertion | Multiple causes | Treat based on cause and transfusion for severe |
+| Effector | Muscle endurance | Sarcopenia | Leg fatigue on exertion | Inactivity | Exercise and possibly trophic agents in the future |
+| Effector | Musculoskeletal pain | Bone and joint deficits | Weight-bearing pain | Osteoarthritis, osteoporotic fractures, periarticular conditions, and foot problems | Pain medications, injections, assistive devices, and orthoses |
+| Effector | Neurologic pain | Spinal cord, roots, and nerves | Leg and back pain with activity | Spinal stenosis, radiculopathies, peripheral neuropathies, and CNS disorders | Injections, surgery, and medications |
+
 > *[sic — Table 50-8 notes: (1) "Eppley maneuver" is misspelled for the Epley maneuver, and classic benign paroxysmal positional vertigo (BPPV) episodes typically last seconds (<1 minute) rather than 1–2 minutes (Harrison 22e, p. 162). (2) "CNS disorders diseases" contains a duplicated word. (3) Table 50-8 lists "Trial of anti-Parkinson medications" under Central/Brain Postural reflexes, which conflicts with p. 755 prose stating that while slowed gait in Parkinson disease responds to medication, the balance disorder does not and requires coordinated rehabilitation to prevent fall injuries.]*
 
 <a id="p755"></a>**[p. 755]**
 
 ![Table 50-9](hazzard8e_ch50_table-50-9_p755.webp)
+
+**Table 50-9 - Psychosocial and environmental assessment and management of mobility**
+
+| AREA | TYPE | ASSESSMENT | MANAGEMENT |
+|---|---|---|---|
+| Psychological | Depression | Standard screen (see Chapter 65) | Antidepressants and counseling |
+| Psychological | Self-efficacy | Interview | Counseling |
+| Psychological | Motivation | Interview and observation | Stimulants and social therapies |
+| Psychological | Attention | Standard test | Counseling, social therapies |
+| Social | Emotional and instrumental supports | Interview | Community programs and family engagement |
+| Social | Culture | Interview | Cultural consultation |
+| Social | Finances | Interview | Community resources |
+| Environment | Physical barriers | Home visit | Environmental adaptations |
+| Environment | Access | Interview and home visit | Community programs |
 
 ## MANAGEMENT
 
