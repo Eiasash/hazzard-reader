@@ -2,6 +2,18 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1017",
+      "date": "2026-12-25",
+      "changes": [
+        "Where two chapters give different numbers for the same thing, both now stand together with their chapter: citalopram age limit, haloperidol start, calcium, Timed Up and Go, residual urine, REM sleep behavior disorder, prednisone in polymyalgia, sodium correction and others.",
+        "Checked against the new full guidelines: early feeding and gallbladder timing in pancreatitis, twice-daily PPI for two weeks after ulcer endoscopy, statins after 75, coenzyme Q10 and C. difficile prophylaxis.",
+        "Israel: Mantoux and IGRA rules for latent TB, and the Ministry's current leaflets for citalopram, escitalopram, dabigatran, buprenorphine-naloxone, naloxone and brexpiprazole.",
+        "Turning in bed is every 2 to 3 hours, as the book says; the apixaban weight limit is 60 kg or less.",
+        "Israeli statistics and studies in Chapters 21, 24, 64, 69 and 82 are in Hebrew.",
+        "Notes in the Book pages have one form, Exam and Now. Table 97-5 is typed text. The required syllabus names both exam lists correctly."
+      ]
+    },
+    {
       "version": "v1016",
       "date": "2026-12-25",
       "changes": [

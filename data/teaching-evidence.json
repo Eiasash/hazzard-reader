@@ -88577,12 +88577,6 @@
       "firstSix": "Of note the presence of one",
       "sha256": "cc49035e840c378e5f0ab8970b53e32df02095e573930c7b1a5b0863d9e8fede"
     },
-    "question/mcq-45a491901013de697b48b67e/option/2@4c2fcfae868fc2802c970f3672cbddc8df476daf3ba81bbd06fabd043c297d3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "Those individuals who meet at least",
-      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
-    },
     "question/mcq-45a491901013de697b48b67e/option/2@b660dec0765bb4ade9a6721109049736ae038e2a399bfcb9567bf39c2e063e92": {
       "source": "Hazzard 8e",
       "locator": "p. 619",
@@ -88600,12 +88594,6 @@
       "locator": "p. 619",
       "firstSix": "In particular the phenotype of frailty",
       "sha256": "f9bef6b6a3e799cd51cc840325b72226a2254c6d375ed3701bb524fff97c5224"
-    },
-    "question/mcq-45a491901013de697b48b67e/trap@390b27abe676fa20f71630b3b386f51e0ba3800a17848b264a96931a7d6427ef": {
-      "source": "Hazzard 8e",
-      "locator": "p. 619",
-      "firstSix": "Those individuals who meet at least",
-      "sha256": "57acdefea06c1b741d2b4957dce25239037fc1d6211961aaf709f5bc660784f9"
     },
     "question/mcq-45a5f54dd5a197a8f827f20e/opening@6df575f87551e307a94656aa550978fc5391d891bfecbba16fb92f5257239d6f": {
       "source": "Harrison 22e",
@@ -161277,12 +161265,6 @@
       "sha256": "9cb5f7683c3690d38a357882436e3e06fc5d531373af20ca546ba31f796f7241",
       "source": "Hazzard 8e"
     },
-    "question/mcq-85190c8c8b3e355b84d145cd/option/0@a6bb70602b600938a8449c07fe83c9dcdfc908d3d0f7e26827b233d5c5748f2f": {
-      "firstSix": "Apixaban reduced the rate of stroke",
-      "locator": "p. 1205",
-      "sha256": "9e831c283d83e3b23add3553307a414c05db3939189a0c75dc21b4a1e386297e",
-      "source": "Hazzard 8e"
-    },
     "question/mcq-85190c8c8b3e355b84d145cd/option/1@1f67d8f8c5c3c3a1c52bb6a4a8a19b4495b50e8e4724b481a3513f15ec19e2c4": {
       "firstSix": "Apixaban reduced the rate of stroke",
       "locator": "p. 1205",
@@ -208007,12 +207989,6 @@
       "locator": "p. 1206",
       "firstSix": "Management for stroke prevention in patients",
       "sha256": "3a2f449ff94361db79a3d33c5ca0a3286317fe063ba48168b51ae52ae21cc594"
-    },
-    "question/mcq-ae255c8888da992d1d709979/option/2@020a133ca45a0d85bb303e5984d4199ffbc5ac3bccea7c1eb5af497bb34add7a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1205",
-      "firstSix": "Body weight 60 kg",
-      "sha256": "5d326c349b36598a689fe47e1ed64a7bbde08bcc38a10075ba89e22ed976add9"
     },
     "question/mcq-ae255c8888da992d1d709979/option/2@de9de1ecdd6081d7016adf5dd11f7867fc781636ead646db699c9e2117d6126c": {
       "source": "Hazzard 8e",
@@ -317386,6 +317362,354 @@
       "locator": "PDF p. 5",
       "firstSix": "Themostnoteworthyadverseeffectsofamyloidimmunomodulatorydrugsarevasogenicbrainedemaandbrainbleedingintheform of microhemorrhages or macrohemorrhages or",
       "sha256": "9c41c2b112d2b451fb382d0559df3543ad37399975c83fc36bc712dff516c277"
+    },
+    "question/mcq-00d77f400146c113ffb896e7/key-note@31d688b2996c49b505ffd49183fa2ca495ce3b7631c4b02addc89b16b36a8d24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "DSM-V has defined this complex bereavement",
+      "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
+    },
+    "question/mcq-00d77f400146c113ffb896e7/key-note@59b24d9a65d0f1535806410c711456e4136706e4e1ba47c752fab21119fe3ce3": {
+      "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "The DSM-5-TR specifies that the loss",
+      "sha256": "a2dbec264cfd8ed7aec5a307114380829f6f5efc7a6e9298dad7b847d5793dcd"
+    },
+    "question/mcq-00d77f400146c113ffb896e7/key-note@8fc54a3cdcd9dfa9fa70b8ec99abad448c45d18e8bcee785487428a51074c866": {
+      "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "In ICD-11 however the grief reaction",
+      "sha256": "b1534bf2961721dc20c66f071963ca8814efeed9b8f4e58a7111d7182b436476"
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/key-note@01ba162eba68239f7ed0972ce90356cae62f0a709e11efa7d6bae0d6fb6c48af": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-04264ad2870fe33fb2ff62e0/key-note@e62558d393f6c845af961cff481d742216ba2e76f3714d5d40ea07f9c6381539": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-0cd20cd280f46d0acf25449c/opening@c8beca2c4a056e1ec953fc98b3111e705a8d0fbffc5ed8383506be92cd8ace35": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 In patients with at least",
+      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/key-note@17cd2da3bc9b9bbe748c22d7f07c730f1a14f46e86596804a7a4923a56b23264": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "question/mcq-0f1e3e7869e11fc1cd38677a/key-note@84a211626fefafe868ee74770af043d744d76997321f9c9738e64a72ea044e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "question/mcq-194c7693fedb20234ecb92da/key-note@17cd2da3bc9b9bbe748c22d7f07c730f1a14f46e86596804a7a4923a56b23264": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "question/mcq-194c7693fedb20234ecb92da/key-note@84a211626fefafe868ee74770af043d744d76997321f9c9738e64a72ea044e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "question/mcq-228cc867c0ebfb1bbd219b20/key-note@558a8afab25c61345ef71382c0872712a281a13b82ff07d226c96ef77a03a912": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+    },
+    "question/mcq-228cc867c0ebfb1bbd219b20/key-note@97531ddf247c6d518398d35570dd22a9fbc178deb2f53fb8c9b9e8805ebad9e2": {
+      "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Elderly patients 65 years of age",
+      "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
+    },
+    "question/mcq-261337aefad63e2625cc3410/key-note@974e50a58d173fd9a68561d4ee15b69726b80de19e336b5fa0f44f9a4938b347": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The goal for treatment is to",
+      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+    },
+    "question/mcq-26ba0a6e4969ec4edfbd0987/key-note@926bee40aa47b781be0456b9fc18299ef143850b69f9903f8e07c4f8adb56c4d": {
+      "source": "articles/5_Dementia-prevention-treatment_JAMA-IM-2024_eScholarship.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Estimated Percentages of Dementia Attributable to",
+      "sha256": "d677f60a33be5bd7a1b645b41504b2f12c43a94fd064e99c9aa501fb2fdce5e8"
+    },
+    "question/mcq-26ba0a6e4969ec4edfbd0987/key-note@e35e7de49419ac41d1a4dc968d8255ee233c03723b16915da50e2a40cb522ccc": {
+      "source": "guidelines/Lancet-2024-Livingston-Dementia-Commission-404.pdf",
+      "locator": "PDF p. 23",
+      "firstSix": "RR for dementia 95 CI Risk",
+      "sha256": "a1d606a6ce022c60405d0f3539aa1469239eecedbd88144e372c37030e322979"
+    },
+    "question/mcq-334717748005375cd854f4ba/key-note@974e50a58d173fd9a68561d4ee15b69726b80de19e336b5fa0f44f9a4938b347": {
+      "source": "Hazzard 8e",
+      "locator": "p. 587",
+      "firstSix": "The goal for treatment is to",
+      "sha256": "4fce6fa1e50d0e9f91dd057b83d2640126e0249d89beec456799e6deedde6fab"
+    },
+    "question/mcq-45a491901013de697b48b67e/option/2@7fb0a1504eb347dfd56031089f9b8b955b9b2c16c9902ce689aaa12c2409718a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 125",
+      "firstSix": "Intermediate or Prefrail 1 2/5 of",
+      "sha256": "2b882d9c12a1c5b2e30bb6cf202bd92249f7d28a02b6b2c519a86839f66a5d77"
+    },
+    "question/mcq-45a491901013de697b48b67e/trap@62a27f2f76649f819078a6d503d81d57adbc085e14b1a83f260e02ae3df322a4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 621",
+      "firstSix": "TABLE 42-3 SUMMARY OF FRAILTY TOOLS",
+      "sha256": "7b02c8e431abb669db819f89acb1ffd52750583d2024dcbb53208aa58569a870"
+    },
+    "question/mcq-57c4cc79fa07a7e570f0a73b/key-note@63b7487e3faccf7af015b325454cfcaa7c8dbd8de9813b2206abc55a1a2d16de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-57c4cc79fa07a7e570f0a73b/key-note@9123c05cf90ce6d321bb7ef63c66b62afbd3be6e08cc6c4587d9436fdefc9018": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-5b7cd8474f47b3387f03b012/key-note@31d688b2996c49b505ffd49183fa2ca495ce3b7631c4b02addc89b16b36a8d24": {
+      "source": "Hazzard 8e",
+      "locator": "p. 80",
+      "firstSix": "DSM-V has defined this complex bereavement",
+      "sha256": "66b9c73ae39ee954c83cf9eb9559e5e19e26538c73cc94c778bcbfed33383bec"
+    },
+    "question/mcq-5b7cd8474f47b3387f03b012/key-note@59b24d9a65d0f1535806410c711456e4136706e4e1ba47c752fab21119fe3ce3": {
+      "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "The DSM-5-TR specifies that the loss",
+      "sha256": "a2dbec264cfd8ed7aec5a307114380829f6f5efc7a6e9298dad7b847d5793dcd"
+    },
+    "question/mcq-5b7cd8474f47b3387f03b012/key-note@8fc54a3cdcd9dfa9fa70b8ec99abad448c45d18e8bcee785487428a51074c866": {
+      "source": "guidelines/PMC10881750-prolonged-grief-diagnosis-criteria-fulltext.xml",
+      "locator": "section: Introduction",
+      "firstSix": "In ICD-11 however the grief reaction",
+      "sha256": "b1534bf2961721dc20c66f071963ca8814efeed9b8f4e58a7111d7182b436476"
+    },
+    "question/mcq-6b8ad9219ef01f065f26f949/key-note@17cd2da3bc9b9bbe748c22d7f07c730f1a14f46e86596804a7a4923a56b23264": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "question/mcq-6b8ad9219ef01f065f26f949/key-note@84a211626fefafe868ee74770af043d744d76997321f9c9738e64a72ea044e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "question/mcq-72ec9475b053196055f36d12/key-note@42e8985f91398fdebaf146774e5855da6d3faf55dc8d9b203af8b0cd66a3135c": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "151 Rapid eye movement behavior disorder",
+      "sha256": "31542f9aef1f688afe6adbcf309a2f858c47b8a536fbb765436911fd0ee0eb3d"
+    },
+    "question/mcq-72ec9475b053196055f36d12/key-note@9d69e9a3877fd3dd37e83a6c285452301c238248d431979152a8ccee171cebae": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "It is even more prevalent in",
+      "sha256": "3fdc34f5a0540801f9b02973406bd3e6c85e65cb526409d5cd6cbe63c49c9ab9"
+    },
+    "question/mcq-72ec9475b053196055f36d12/key-note@cbfa743035ae74842e293ed13eb484c6b130c2b21f154854c8d210d05985869e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "RBD occurs in 85 of DLB",
+      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
+    },
+    "question/mcq-76a27dfec1aa6a5d83782683/key-note@17cd2da3bc9b9bbe748c22d7f07c730f1a14f46e86596804a7a4923a56b23264": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "question/mcq-76a27dfec1aa6a5d83782683/key-note@84a211626fefafe868ee74770af043d744d76997321f9c9738e64a72ea044e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "question/mcq-77b00818873a0ab6f67a6a08/key-note@558a8afab25c61345ef71382c0872712a281a13b82ff07d226c96ef77a03a912": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+    },
+    "question/mcq-77b00818873a0ab6f67a6a08/key-note@97531ddf247c6d518398d35570dd22a9fbc178deb2f53fb8c9b9e8805ebad9e2": {
+      "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Elderly patients 65 years of age",
+      "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
+    },
+    "question/mcq-7b5f1873a64c120ce3892039/key-note@77ac2f29de0d437eff85dee33734e1eb478d40abc290d927f246b3bdd0e6d934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "question/mcq-7b5f1873a64c120ce3892039/key-note@cd258f20a87af8bfc4795826b73f3e666b92cd4266dc122ca8e4feb452bfe5a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Two or more symptomatic episodes in",
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-85190c8c8b3e355b84d145cd/option/0@0952e378f19cb1df29d76a4bd2c971899a4e3e7bf890336ee7488e190bdb43cc": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "The recommended dose of ELIQUIS is",
+      "sha256": "6ad123ced7b5481f934483d8634f428a7b010316af591b041fc64a6732c04cf9"
+    },
+    "question/mcq-87d329c905cb99a4f4653c4b/key-note@9123c05cf90ce6d321bb7ef63c66b62afbd3be6e08cc6c4587d9436fdefc9018": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-87d329c905cb99a4f4653c4b/key-note@b42d11cd770148327d61e8586ff06e304615270a21cacb0cd9aa11fd2bc1299d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 771",
+      "firstSix": "Additional office-based screening tests that identify",
+      "sha256": "efda06d156bc8632a9cfe86bee564896a905ba3627ea6dc59e60c2e77d010079"
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/key-note@63b7487e3faccf7af015b325454cfcaa7c8dbd8de9813b2206abc55a1a2d16de": {
+      "source": "Hazzard 8e",
+      "locator": "p. 121",
+      "firstSix": "The timed up and go test",
+      "sha256": "4a8ce1946987a8bcf4714c90e358bd557bdbf1925c7859cce31035cf6f683560"
+    },
+    "question/mcq-a95e9c5ca09aca36f108c948/key-note@9123c05cf90ce6d321bb7ef63c66b62afbd3be6e08cc6c4587d9436fdefc9018": {
+      "source": "Hazzard 8e",
+      "locator": "p. 637",
+      "firstSix": "However a systematic review involving 25",
+      "sha256": "271c6b764995e8fe674ed72ec0c94c54b224234daa68ee6b7d0555fbc3903ddb"
+    },
+    "question/mcq-ae255c8888da992d1d709979/option/2@f2717c740cdbc1b5ad6d849aaeede70a956dbf7280498a5b3a0d45fc4a7d51e5": {
+      "source": "guidelines/FDA-label-Eliquis-apixaban-openFDA-2026.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "2.1 In patients with at least",
+      "sha256": "a4e72f9a7af40ce621595dfc65de99ff137cae0406742b65c593fe8151b685a6"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/key-note@558a8afab25c61345ef71382c0872712a281a13b82ff07d226c96ef77a03a912": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+    },
+    "question/mcq-c9d739e83acf9ba260ecbaa8/key-note@97531ddf247c6d518398d35570dd22a9fbc178deb2f53fb8c9b9e8805ebad9e2": {
+      "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Elderly patients 65 years of age",
+      "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
+    },
+    "question/mcq-d445375f0e6d51ddd11cf38f/key-note@bc142f5200c6f1d729cdaa25333da3a669a3c5ea4a041838de8f4e23fcff68b0": {
+      "source": "guidelines/BHOF-2022-Clinicians-Guide-osteoporosis.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "BHOF supports the Institute of Medicine's",
+      "sha256": "81b87a1a2f7102f0ecd618276f5c7fb6bccc044e7167d2f534d2bb76a31fbe1d"
+    },
+    "question/mcq-d445375f0e6d51ddd11cf38f/key-note@fb5a97d6c509c1c643956f6172c6b42f35cad62f44c45ea487563de25fa28949": {
+      "source": "Hazzard 8e",
+      "locator": "p. 772",
+      "firstSix": "Elemental calcium 1200 to 1500 mg/day",
+      "sha256": "45e63f3ae6c06c395e486aeae53f915415f6e414c2614390deacca098e5c39fb"
+    },
+    "question/mcq-e2d127b4b2b341b7154a9425/key-note@77ac2f29de0d437eff85dee33734e1eb478d40abc290d927f246b3bdd0e6d934": {
+      "source": "Hazzard 8e",
+      "locator": "p. 565",
+      "firstSix": "Indications for Urology Referral Absolute indications",
+      "sha256": "69b2eff35296ed7418b9d862f7ebb06959e429bb6a03c00e20a623bee93cdd9e"
+    },
+    "question/mcq-e2d127b4b2b341b7154a9425/key-note@cd258f20a87af8bfc4795826b73f3e666b92cd4266dc122ca8e4feb452bfe5a1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 708",
+      "firstSix": "Two or more symptomatic episodes in",
+      "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45/key-note@42e8985f91398fdebaf146774e5855da6d3faf55dc8d9b203af8b0cd66a3135c": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "151 Rapid eye movement behavior disorder",
+      "sha256": "31542f9aef1f688afe6adbcf309a2f858c47b8a536fbb765436911fd0ee0eb3d"
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45/key-note@9d69e9a3877fd3dd37e83a6c285452301c238248d431979152a8ccee171cebae": {
+      "source": "hams/Hams8e-ch34-Sleep-Disorders-in-Older-Individuals.pdf",
+      "locator": "PDF p. 16",
+      "firstSix": "It is even more prevalent in",
+      "sha256": "3fdc34f5a0540801f9b02973406bd3e6c85e65cb526409d5cd6cbe63c49c9ab9"
+    },
+    "question/mcq-e5b559956f7d5143d12a8b45/key-note@cbfa743035ae74842e293ed13eb484c6b130c2b21f154854c8d210d05985869e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 983",
+      "firstSix": "RBD occurs in 85 of DLB",
+      "sha256": "1ce1b91e080e751600ed4d733c5c6ab3feb80ef717a2cd63fbc849bc07d2812b"
+    },
+    "question/mcq-e88219b7da8aee6fc02e3453/key-note@17cd2da3bc9b9bbe748c22d7f07c730f1a14f46e86596804a7a4923a56b23264": {
+      "source": "Hazzard 8e",
+      "locator": "p. 923",
+      "firstSix": "Haloperidol 0.25 0.5 mg oral or",
+      "sha256": "e0757e95271059ecd44767b028c1de74e13d09883171c738305641da486a57dc"
+    },
+    "question/mcq-e88219b7da8aee6fc02e3453/key-note@84a211626fefafe868ee74770af043d744d76997321f9c9738e64a72ea044e25": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "The recommended starting dose is 0.25",
+      "sha256": "2d09416fbfd0ac7a4dd93132382b6d16d8f88c10761b2000a5f72c28469dd38e"
+    },
+    "question/mcq-f6c27f096eef8b73ab7c7e44/key-note@558a8afab25c61345ef71382c0872712a281a13b82ff07d226c96ef77a03a912": {
+      "source": "Hazzard 8e",
+      "locator": "p. 929",
+      "firstSix": "Desipramine 10 25 50 150 Therapeutic",
+      "sha256": "3c5d7ed433a3ff3cd0c210c04259f0bb85fd62c2b3f81398afd964d891cb6b24"
+    },
+    "question/mcq-f6c27f096eef8b73ab7c7e44/key-note@97531ddf247c6d518398d35570dd22a9fbc178deb2f53fb8c9b9e8805ebad9e2": {
+      "source": "guidelines/MoH-IL-Cipramil-citalopram-physician-leaflet-2021-03-Rishum_19_392760921.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Elderly patients 65 years of age",
+      "sha256": "f8db6bffac8a5829dc3fffaee7c1b7010d0e69b08e14022f7d833f85bd84fa23"
+    },
+    "question/mcq-261337aefad63e2625cc3410/key-note@ba94bc85cf7f0001721e8281866ec5b074cea006365f66b98f074136f12fd5d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The rate of correction should be",
+      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
+    },
+    "question/mcq-334717748005375cd854f4ba/key-note@ba94bc85cf7f0001721e8281866ec5b074cea006365f66b98f074136f12fd5d8": {
+      "source": "Harrison 22e",
+      "locator": "p. 351",
+      "firstSix": "The rate of correction should be",
+      "sha256": "93c27935b19ef363ba19b0a93d6ab0c2bf42211ece62d058b0a1b57e3d5d9b53"
+    },
+    "question/mcq-261337aefad63e2625cc3410/key-note@8c6b50fcb11582b617fb3e5b24683fddce6da557e619e38b462017dda2331d45": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Second patients with chronic hyponatremia are",
+      "sha256": "014c8d389fae9bd2ed18e887d7f22f8803aa7595e6e82dc709e5433d51290a62"
+    },
+    "question/mcq-334717748005375cd854f4ba/key-note@8c6b50fcb11582b617fb3e5b24683fddce6da557e619e38b462017dda2331d45": {
+      "source": "Harrison 22e",
+      "locator": "p. 350",
+      "firstSix": "Second patients with chronic hyponatremia are",
+      "sha256": "014c8d389fae9bd2ed18e887d7f22f8803aa7595e6e82dc709e5433d51290a62"
+    },
+    "question/mcq-d445375f0e6d51ddd11cf38f/key-note@2293bcc7f876ce4aacc4613e0842e6047ff42cdcd6f5634564bd1f0939b4bee7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 420",
+      "firstSix": "Calcium From adolescence onwards both men",
+      "sha256": "a2f50d8bb35043fe87714ad791a04c6c3ec6520ed3a458d39706b08344bb0bf4"
     }
   },
   "corrections": {
@@ -320050,8 +320374,8 @@
       "change": "22da43810b42fbb2c139a149a98ae29e86a06f00e6ecb304a9ef7fcb9bcefff5"
     },
     "question/mcq-00d77f400146c113ffb896e7": {
-      "change": "912a70264baea63e1f47a578dc50018157a60852193ce68d0834b2bce6df4a3e",
-      "issue": "blocks-2412/mcq-00d77f400146c113ffb896e7"
+      "issue": "onefact-2512",
+      "change": "4d2f82e651b4089a59a00ddbca463d2f4ca99cc1ef28af40805178b1c5e2e08e"
     },
     "question/mcq-00da325ec5a2980bb0d542ef": {
       "issue": "review-B7-mcq-00da325ec5a2980bb0d542ef",
@@ -320338,8 +320662,8 @@
       "change": "f1356c0f7815062b54c3831f6dc4ae9f62299ecfff1835029296f63b41d404db"
     },
     "question/mcq-04264ad2870fe33fb2ff62e0": {
-      "change": "562507273bca4a3d558f3a07d294c3963f0b63e2d96007adcd5973bb5b5839a8",
-      "issue": "blocks-2412/mcq-04264ad2870fe33fb2ff62e0"
+      "issue": "onefact-2512",
+      "change": "45ec3678b6be82088772b6c6d5ac73a8b1c86e46a6d4bd7518e186a624258d8b"
     },
     "question/mcq-042c42b64a6aa877df1f6c7b": {
       "change": "2e49bb1de55f1da68da31baa46577eba1d1c460c73a89d13795614c61c68f149",
@@ -321226,8 +321550,8 @@
       "change": "c729f54f515bfa39451ac0cff89e0a803e6b7f7a0ea2afa9bb697a3e6450dee3"
     },
     "question/mcq-0cd20cd280f46d0acf25449c": {
-      "change": "32890d5fc8dc842c7cdc8302718e356f0e8018bed4c1cb1358a6e64bc7c33305",
-      "issue": "blocks-2412/mcq-0cd20cd280f46d0acf25449c"
+      "issue": "onefact-2512",
+      "change": "84642be732f6557e1b67b142fad07d5c7fa2179e5519e8a44ba62cf68da04906"
     },
     "question/mcq-0cd4f4f46a752c02ded1a842": {
       "change": "dcad116fe8a1d9782b86d9f24f2823ad4cc8fd34d99eee50935996d9ad409d05",
@@ -321398,8 +321722,8 @@
       "change": "395607266aa1e07e475abfabb1a771cb3afc1147358598ebb98c5248f3b0326e"
     },
     "question/mcq-0f1e3e7869e11fc1cd38677a": {
-      "change": "01b1b7fe773dd727c556733b1c95d0e1c6f0d699da430c398cd5b77591754736",
-      "issue": "oldest150#67"
+      "issue": "onefact-2512",
+      "change": "4779f17a3713c6dda30fc04fcd85a68d6d46ddb66a3b0b4d42bc37ffbc640c2e"
     },
     "question/mcq-0f26d680a9e547202e974f06": {
       "issue": "unpark3-p005#1",
@@ -322294,8 +322618,8 @@
       "change": "473d6f3e70c97d7a5958703f1f3cff0133f8eba716e07c4c25c87ef48399e7fb"
     },
     "question/mcq-194c7693fedb20234ecb92da": {
-      "change": "c4b5a277b686b21f66cb030f3fea914cac2fad6aea3f0cc3e2d31354be1699f2",
-      "issue": "blocks-2412/mcq-194c7693fedb20234ecb92da"
+      "issue": "onefact-2512",
+      "change": "3bdc6c9fe42d78786c8e9c9b7e0c97e9fe45d8d0d4e997a4b7f9c053ba22e98b"
     },
     "question/mcq-195b4f058aaaeaf52245f6a1": {
       "issue": "meaning-meaning-b17-mcq-195b4f058aaaeaf52245f6a1",
@@ -323134,8 +323458,8 @@
       "issue": "blocks-2412/mcq-227a6daa38612e9f01223419"
     },
     "question/mcq-228cc867c0ebfb1bbd219b20": {
-      "issue": "review-B7-mcq-228cc867c0ebfb1bbd219b20",
-      "change": "12ae80c878a6d8d8911ee8631f7b8eccb5aa1e365fdcf353e872b06b12d5573e"
+      "issue": "onefact-2512",
+      "change": "9aabf9d352fc22d90df1073c91b12a7a0b253ba56c1e22340ddb826b01ba64e2"
     },
     "question/mcq-229bda334363647ed0270231": {
       "issue": "rewrite-5/exam-case-focus",
@@ -323526,8 +323850,8 @@
       "change": "012e3a05dd06ef0c6f7ef0177655ed921b3da35fa9fe41cfde634f54658f4556"
     },
     "question/mcq-26ba0a6e4969ec4edfbd0987": {
-      "change": "cfe5b3a195313f11aa34cc38078fd121e05ca52cf9389908d31e34000289432b",
-      "issue": "blocks-2412/mcq-26ba0a6e4969ec4edfbd0987"
+      "issue": "onefact-2512",
+      "change": "a85e40fe5b7a010171f203f27abc5d4f06d7f7ec2646b6362d5748bd6f51bdc0"
     },
     "question/mcq-26e303047c1894da49ab7cca": {
       "issue": "parked-unchecked-16.12.2026",
@@ -328046,8 +328370,8 @@
       "issue": "blocks-2412/mcq-57bcc6bcd7cca3d4b2198f7f"
     },
     "question/mcq-57c4cc79fa07a7e570f0a73b": {
-      "change": "c0d1a70b04dad766dc8beb567d092cc190fc944332144292ddb1e9a573300540",
-      "issue": "blocks-2412/mcq-57c4cc79fa07a7e570f0a73b"
+      "issue": "onefact-2512",
+      "change": "25f7e1c99458aa342e15f59a2f83532e9e59cbf2b18c600d00ece88ce2d864d8"
     },
     "question/mcq-57c7aecdfcb8f0b0a3309ece": {
       "change": "115485b6186f87da60a99c5c30d9092b3e393d98ec9f3e9b1cf15b9877a6d6f2",
@@ -328398,8 +328722,8 @@
       "change": "4b62d3ec89d475a11d87a093411e6d1276679701fd316dd47b2583173fe3610c"
     },
     "question/mcq-5b7cd8474f47b3387f03b012": {
-      "change": "356dc1bf791391613994a70cd13d6aec3f6fafded2bd6d65d1d0ad98370fd215",
-      "issue": "blocks-2412/mcq-5b7cd8474f47b3387f03b012"
+      "issue": "onefact-2512",
+      "change": "c3c4afb313ad39bce2a0b3f3b8a3a35fdf4987536c3d0610cc2fb4dd395ca694"
     },
     "question/mcq-5b9ad15be7ab5cb56af55aa7": {
       "issue": "parked-unchecked-16.12.2026",
@@ -329838,8 +330162,8 @@
       "issue": "blocks-2412/mcq-6b6488b782c2b2fe03cb2ac8"
     },
     "question/mcq-6b8ad9219ef01f065f26f949": {
-      "change": "74699c44a81e1003f6e10b90f5c3f40867b68e99467272938cf22e4ca35c6523",
-      "issue": "blocks-2412/mcq-6b8ad9219ef01f065f26f949"
+      "issue": "onefact-2512",
+      "change": "4294e93be150f00c381060b954475e5c28dfa7880e70201746b05ea856b43281"
     },
     "question/mcq-6b9e4ede159317599df8678f": {
       "issue": "parked-unchecked-16.12.2026",
@@ -330858,8 +331182,8 @@
       "change": "3aa8e0dfca002cc055a81fec000824a47f57ed0c02be139d6ced899a6d54e753"
     },
     "question/mcq-76a27dfec1aa6a5d83782683": {
-      "issue": "agy-live-delirium-rehab-mcq-76a27dfec1aa6a5d83782683",
-      "change": "e1cb2b8b18ed5d1ac157225a2bb9cada1d4a5dc48d7372bf7c7ada34463b5144"
+      "issue": "onefact-2512",
+      "change": "5abc09616b8fa502469ee748e607f78b2c72a377198701bb27a29c8c72c23e38"
     },
     "question/mcq-76a99f041bf9e4f8719355c1": {
       "issue": "givefix/mcq-76a99f041bf9e4f8719355c1",
@@ -330954,8 +331278,8 @@
       "change": "1139a87bb058a0e851b6068103588fc16ec6058e7d5f05db75ed1f2ce1ce4a8c"
     },
     "question/mcq-77b00818873a0ab6f67a6a08": {
-      "issue": "closeout2212/mcq-77b00818873a0ab6f67a6a08",
-      "change": "b8901d28728e9f4bd21bb41f5fcffaf82c6dfae1186c7f07d1aeb8c02675694a"
+      "issue": "onefact-2512",
+      "change": "93da4b796dcda7cfe85d960189aa341b330f49eaae3d804beef9f72557207fcb"
     },
     "question/mcq-77bcd87b785d748aac8f7aac": {
       "issue": "parked-unchecked-16.12.2026",
@@ -331306,8 +331630,8 @@
       "change": "5f665b148beaf64d5939f92452ae768d43e0e53c745c6ce482bea50197fbbf93"
     },
     "question/mcq-7b5f1873a64c120ce3892039": {
-      "change": "1879f3209a8705852f82b3e206b136638a37da2ba97fb8869c559f9b7f313324",
-      "issue": "blocks-2412/mcq-7b5f1873a64c120ce3892039"
+      "issue": "onefact-2512",
+      "change": "eb43e50a4afd05fa6f5fe9a696bf9a866dcf555d9e4a14c9af43c39b5e625279"
     },
     "question/mcq-7b61f10b0e09da43b7a59bc6": {
       "issue": "weakfix-r1",
@@ -332138,8 +332462,8 @@
       "change": "d9ce5cbd690a4d7b10b78e0b73549cd60c4de3314118ea0d006303be06288c69"
     },
     "question/mcq-85190c8c8b3e355b84d145cd": {
-      "change": "8da4935f3c81a6ce6f5ffaa4d386809563f993605dcc977692c78cf576d2baae",
-      "issue": "blocks-2412/mcq-85190c8c8b3e355b84d145cd"
+      "issue": "onefact-2512",
+      "change": "ff783c4ce964104c36438b5ff6d5c1f0c671a65cf4935ce9821e23b5be9ea413"
     },
     "question/mcq-851f55361fb5e14b5ab96c89": {
       "issue": "meaning-meaning-b23-mcq-851f55361fb5e14b5ab96c89",
@@ -332370,8 +332694,8 @@
       "issue": "blocks-2412/mcq-87ccf17188e1c67dbd019e8c"
     },
     "question/mcq-87d329c905cb99a4f4653c4b": {
-      "issue": "coord-final-A/16",
-      "change": "3e166f0af70b8df1c1201113a409f223ef844afe826354c004c964f64f786eb3"
+      "issue": "onefact-2512",
+      "change": "e2735d2621ad7673c0f0d470b85730e0451a58e1c0d1221a69bf862817409c05"
     },
     "question/mcq-87d91efed73fcfa3f8b69c5f": {
       "issue": "coord-final-A/7",
@@ -335398,8 +335722,8 @@
       "issue": "blocks-2412/mcq-a9564119e3f03b2dcc342926"
     },
     "question/mcq-a95e9c5ca09aca36f108c948": {
-      "change": "9ac32adfd622c1a5bafc69f399f3ff1665f8ffbfc11f97fe8ecbc072b57e7da2",
-      "issue": "blocks-2412/mcq-a95e9c5ca09aca36f108c948"
+      "issue": "onefact-2512",
+      "change": "80774cb4cefd3f34b8c1fc349460e055e12deafbc83808d7ccfd60661bae1412"
     },
     "question/mcq-a976083c8b94dbf439bef55f": {
       "issue": "exam-2412/mcq-a976083c8b94dbf439bef55f",
@@ -338154,8 +338478,8 @@
       "issue": "blocks-2412/mcq-c9d51b9f2f9b51f0a157938b"
     },
     "question/mcq-c9d739e83acf9ba260ecbaa8": {
-      "issue": "meaning-meaning-b11-mcq-c9d739e83acf9ba260ecbaa8",
-      "change": "65a0a958dc37ebe6d4d1879ecb11e798477945c0d4c4632d78690e25b495abb2"
+      "issue": "onefact-2512",
+      "change": "8494b05b77226032ed0ac4562b81bfb282a17f7b81a7741c704462b18ff621f5"
     },
     "question/mcq-c9e0f89ee746f1a565db0e31": {
       "issue": "meaning-meaning-b09-mcq-c9e0f89ee746f1a565db0e31",
@@ -339026,8 +339350,8 @@
       "change": "2fb1278c76dfb5b12d087f47ee5ecb1315ec6ed57d444edcbbe906f037f3e3e2"
     },
     "question/mcq-d445375f0e6d51ddd11cf38f": {
-      "change": "e7c408b82875ddf0d1f8b00ea73fef7375f8fa65cbc6610a80423ad3225b12c1",
-      "issue": "blocks-2412/mcq-d445375f0e6d51ddd11cf38f"
+      "issue": "onefact-2512",
+      "change": "dda7843e6a702bf95fabc266a897ac854a9a7a30796786e2b73412a1dbdec241"
     },
     "question/mcq-d4597da4db93e15793da0f6a": {
       "change": "d5d7d5ccf9792c019012585ae014e56a858fa9aad3730b1892b8db36d912ee85",
@@ -340338,8 +340662,8 @@
       "change": "1a416554d6288db75f1fdd5ddf72b806b0d69b9f0d01dfabb1153fa3f7badd0e"
     },
     "question/mcq-e2d127b4b2b341b7154a9425": {
-      "change": "493add3fa7ec712bb2aeaf497098468ce8991477ac6e82efc6114dd40a91b8d0",
-      "issue": "blocks-2412/mcq-e2d127b4b2b341b7154a9425"
+      "issue": "onefact-2512",
+      "change": "76d54ee3bf7dd300d1ff2a6b805caafec93567869956e9d3e7a0da88a0dc9d18"
     },
     "question/mcq-e2e71d69cd20be7479a1343f": {
       "issue": "editions-2512/mcq-e2e71d69cd20be7479a1343f",
@@ -340638,8 +340962,8 @@
       "change": "1167c52264750970aa2773dbfb4b1488326bb7efa35bc5c89901dd3ffefdafb1"
     },
     "question/mcq-e5b559956f7d5143d12a8b45": {
-      "change": "c9a406543e79a665df11cd2431586fbb5b293c14d681477d5cea6cb66dc762a1",
-      "issue": "blocks-2412/mcq-e5b559956f7d5143d12a8b45"
+      "issue": "onefact-2512",
+      "change": "729225d34979b8384cc2502b686ddbab704759b6d17da6e5f94bfccc0878f442"
     },
     "question/mcq-e5b9ffb2406faf2e6f3ce650": {
       "issue": "parked-unchecked-16.12.2026",
@@ -340910,8 +341234,8 @@
       "change": "96f55de941fb5eed24fa9468778a410a52bd198741f10f07ac3cf7be8c663837"
     },
     "question/mcq-e88219b7da8aee6fc02e3453": {
-      "change": "e55a0cf3cc0ced1acdf1310f74c9c26c0a0246a03eaff7c029fed1d6848dc754",
-      "issue": "blocks-2412/mcq-e88219b7da8aee6fc02e3453"
+      "issue": "onefact-2512",
+      "change": "8b6e002ea74ae034089b5c9874f0d501aa3c3bc1be57bfc7300eb3df16d27341"
     },
     "question/mcq-e8829015d515c43ed7936ab8": {
       "issue": "parked-unchecked-16.12.2026",
@@ -349664,6 +349988,30 @@
     "study/laws": {
       "issue": "hazzard-lastwalk-agy-2512/W04-04-W04-12",
       "change": "55fdbe64d80932de10693acb96d25b1777fed631eed98e4786f990b5c1a342d7"
+    },
+    "question/mcq-261337aefad63e2625cc3410": {
+      "issue": "onefact-2512",
+      "change": "bcdeb135ea33929cdf7c236dd0b230db1e81b4f6602a753bf0fc3397f5c8fbcd"
+    },
+    "question/mcq-334717748005375cd854f4ba": {
+      "issue": "onefact-2512",
+      "change": "8d98481509c238548d9c5ea28a421f92cb0bdc215ec3eedb147e591a7636a16a"
+    },
+    "question/mcq-45a491901013de697b48b67e": {
+      "issue": "onefact-2512",
+      "change": "e3978d57048fcbc2c06ee3637624b451a83995e3f7b257d14971999ceeb57bc9"
+    },
+    "question/mcq-72ec9475b053196055f36d12": {
+      "issue": "onefact-2512",
+      "change": "0c3a6e301da8075018f68a448b61d4b754103a106bebacf79ffdd2a381ad12f0"
+    },
+    "question/mcq-ae255c8888da992d1d709979": {
+      "issue": "onefact-2512",
+      "change": "f4867919a04e0f78950d19e1ed2118569f2c3e26f3d513a4e258111984571277"
+    },
+    "question/mcq-f6c27f096eef8b73ab7c7e44": {
+      "issue": "onefact-2512",
+      "change": "9e50a2b1411a9a95f00e74e053e7bd554c82ad9e8ddce11ec5a4b5cd882367ae"
     }
   }
 }
