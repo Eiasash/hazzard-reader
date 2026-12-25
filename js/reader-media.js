@@ -524,17 +524,17 @@ function cellList(cell){
   if(!lines.some(line=>/^•/.test(value(line))))return;
   cell.replaceChildren();
   let list,nested;
-  for(const [i,line] of lines.entries()){
+  for(const line of lines){
     if(!value(line))continue;
     if(!/^[•◦]/.test(value(line))){
-      const title=document.createElement('div');title.className='row-band';title.append(...line);cell.append(title);continue;
+      const title=document.createElement('div');title.className='row-band';title.append(...line);cell.append(title);list=nested=null;continue;
     }
     if(!list){list=document.createElement('ul');cell.append(list);}
     const level=value(line)[0];
     const li=document.createElement('li');li.append(...line);
     const first=document.createTreeWalker(li,NodeFilter.SHOW_TEXT).nextNode();
     if(first)first.data=first.data.replace(/^\s*[•◦]\s*/,'');
-    const child=level==='◦'||/^◦/.test(value(lines[i+1]||[]))&&!nested;
+    const child=level==='◦';
     if(child&&list.lastElementChild){
       if(!nested){nested=document.createElement('ul');list.lastElementChild.append(nested);}
       nested.append(li);

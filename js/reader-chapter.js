@@ -607,7 +607,8 @@ for(const block of reader.copy.querySelectorAll(':is(li,p,td,th,dd):has(a[href])
  HazzardChapterContent.sizePageMarks(reader.copy,{book:/^\d+$/.test(reader.cid)});
 // Some saved text only has its final whitespace once page markers and source notes move: the same restore match
 // runs again on the arranged page.
-if(reader.unplacedRanges.length||reader.highlightHistory.length){
+function recoverSavedText(){
+  if(!reader.unplacedRanges.length&&!reader.highlightHistory.length)return;
   const ix=bookTextIndex(),pieces=new Map(),saved=readHighlights();
   function recover(item,kind){
     const record=saved[kind]?.[item.id];
@@ -631,8 +632,11 @@ if(reader.unplacedRanges.length||reader.highlightHistory.length){
   }
   updateStorageNotice();
 }
+recoverSavedText();
 await installTableViewer();
 if(stale())return;
+// A printed table can now stand behind the Summary's own table, which leaves one place for its words.
+recoverSavedText();
 if(/^\d+$/.test(reader.cid))mergeBookContinuations(reader.copy);
 if(reader.copy.querySelector('[data-point]'))syncPointBadges(reader.copy);
 }
