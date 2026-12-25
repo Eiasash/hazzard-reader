@@ -12,8 +12,6 @@ Chronic obstructive pulmonary disease (COPD) causes persistent respiratory sympt
 
 Global prevalence is 10% to 12%, representing up to 384 million cases in 2010. By 2030, **an estimated half of affected adults will be aged 75 or older**. COPD is also projected to rank fifth for disability and third for death by 2030.
 
-> Current practice (not the book): COPD is already the third leading cause of death worldwide. A 2019 spirometry-based estimate found 10.3% of adults aged 30 to 79 affected (392 million), approaching nearly 600 million by 2050 — GOLD 2027 Report.
-
 Respiratory symptoms are common in older adults and are associated with inactivity and death. Dyspnea is also associated with disability in activities of daily living (ADLs). However, **symptoms do not prove airflow obstruction** because many symptomatic patients have normal spirometry.
 
 **Prevalence and prognosis of respiratory symptoms in older adults**
@@ -138,8 +136,6 @@ Age-adjusted criteria use the lower limit of normal (LLN, 5th percentile) or GLI
 - **Age-adjusted LLN & GLI Z-score:** **GLI Z-score <−1.64** works up to age 95 (15.4% labeled; severe **<−2.55**) and better predicts symptoms, frailty, hospitalization, and death; ATS/ERS LLN stops at age 80.
 - **Exam trap (pseudo-normalization):** kyphosis, scoliosis, obesity, or respiratory muscle weakness lowers FVC, artificially **raising FEV₁/FVC** and masking true COPD.
 
-> Current practice (not the book): The 2022 ERS/ATS standard grades severity by Z-scores. Mild is −1.65 to −2.5, moderate −2.51 to −4.0, severe <−4.1. GOLD retains four grades including Grade 4 (<30%).
-
 ### False negatives and at-risk groups
 
 Opposite pitfalls can hide underlying obstruction. Kyphosis, scoliosis, obesity, and respiratory muscle weakness lower FVC. This **raises the FEV₁/FVC ratio ("pseudo-normalization")** and masks COPD.
@@ -147,9 +143,7 @@ Opposite pitfalls can hide underlying obstruction. Kyphosis, scoliosis, obesity,
 Up to two-thirds of patients show partial bronchodilator reversibility. Pre-bronchodilator spirometry with serial follow-up is reasonable when repeated maneuvers are poorly tolerated. Clinicians should also monitor two non-obstructed at-risk groups:
 
 - **Symptomatic chronic bronchitis:** Chronic cough and sputum despite normal spirometry still carry poor outcomes.
-- **Preserved ratio, impaired spirometry (PRISm):** Normal FEV₁/FVC ratio paired with low FEV₁ and inflammatory airway disease.
-
-> Current practice (not the book): GOLD 2027 defines PRISm by spirometry alone. It classifies post-bronchodilator FEV₁/FVC ≥0.70 with FEV₁ <80% predicted as pre-COPD. No inflammation is needed; advise follow-up spirometry.
+- **Preserved ratio, impaired spirometry (PRISm):** Normal FEV₁/FVC ratio (≥0.70) paired with low FEV₁ (<80% predicted) and inflammatory airway disease; for the label the spirometry alone is enough, and follow-up includes repeat spirometry<span class="study-source-link"> (GOLD, 2027)</span>.
 
 ### Comprehensive assessment and clinical phenotypes
 
@@ -159,8 +153,6 @@ Spirometry alone misses disease burden and prognosis. Complete assessment pairs 
 - **Symptoms and exercise:** Use the Medical Research Council (MRC) scale, COPD Assessment Test (CAT), or Clinical COPD Questionnaire (CCQ). Also check oxygenation and 6-minute walk capacity.
 - **Exercise mechanics:** Pulmonary limitation means peak minute ventilation ≥85% of MBC with flow limitation >80% of tidal volume.
 - **Labs and indices:** Check blood eosinophils, serum AAT level and phenotype, and prognostic scores. BODE scores body mass index (BMI), obstruction, dyspnea, and exercise. ADO scores age, dyspnea, and obstruction, while COTE scores comorbidities.
-
-> Current practice (not the book): GOLD 2027 replaces ABCD with the ABE tool. Group E includes ≥1 moderate or severe exacerbation last year; otherwise assign A or B. Coexisting asthma requires an inhaled corticosteroid.
 
 Tailor maintenance and add-on therapy by predominant clinical phenotype. Key phenotypes guide targeted choices:
 
@@ -231,13 +223,13 @@ Stable COPD is treated stepwise up to triple therapy plus a rescue inhaler. **In
 - **Long-acting β₂-agonists (LABAs):** Maintenance agents include formoterol, arformoterol, indacaterol, salmeterol, olodaterol, and vilanterol.
 - **Long-acting muscarinic antagonists (LAMAs):** Options include tiotropium, umeclidinium, aclidinium, glycopyrrolate, and revefenacin. Prefer a LAMA first, stop ipratropium, keep a rescue SABA, and monitor heart risk for 30 days after starting a LABA or LAMA.
 
-> Current practice (not the book): GOLD 2027 starts a LAMA in Group A. Use LABA+LAMA in Groups B and E, avoiding LABA+ICS. Consider triple therapy in Group E at ≥300 cells/µL.
+> Current practice (not the book): Exam: start with one long-acting bronchodilator, usually a LAMA, and add a LABA if symptoms or flares persist. Now: start both together with marked symptoms or a moderate or severe flare in the past year. <span class="study-source-link">— GOLD, 2027</span>
 
 ### Inhaled corticosteroids: indications and adverse effects
 
-Oral steroids have no role in stable COPD, and **inhaled corticosteroids (ICS) are not advised as monotherapy**. Add ICS for frequent flares despite long-acting bronchodilators, prior flare hospitalization, or coexisting asthma.
+Oral steroids have no role in stable COPD, and **inhaled corticosteroids (ICS) are not advised as monotherapy**; add ICS for frequent flares despite long-acting bronchodilators, prior flare hospitalization, or coexisting asthma.
 
-Blood eosinophils ≥300 cells/µL predict stronger benefit, and nearly 40% in one large cohort show eosinophilia without asthma or atopy. Triple inhalers cut mortality in frequent exacerbators (>2/year) and simplify regimens. Consider withdrawing ICS at eosinophils <300 cells/µL (especially <100/µL) or after >1 year flare-free.
+Blood eosinophils ≥300 cells/µL predict stronger benefit, and a patient with flares at that level may start on triple therapy at once; below 100 cells/µL expect little benefit<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>. Nearly 40% in one large cohort show eosinophilia without asthma or atopy. Triple inhalers cut mortality in frequent exacerbators (>2/year) and simplify regimens. Consider withdrawing ICS at eosinophils <300 cells/µL (especially <100/µL) or after >1 year flare-free.
 
 ICS adverse effects depend on dose and duration. Technique, frailty, and calcium or vitamin D intake also modify risk:
 
@@ -245,7 +237,7 @@ ICS adverse effects depend on dose and duration. Technique, frailty, and calcium
 - **Pneumonia (1.2- to 1.6-fold risk):** Risk peaks with frailty, low BMI, high doses, or eosinophils <100 cells/µL. Chronic ICS also link to nontuberculous mycobacterial (NTM) infection, tracheobronchomalacia, and bruising.
 - **Bone (>1000 micrograms/day) and cataracts:** Above that dose of fluticasone-equivalent, bone loss and fractures appear to accelerate (studies are mixed); consider osteoporosis prevention for anyone on long-term ICS. Long-term ICS also link to posterior subcapsular cataracts. Bone loss and cataracts drive indirect falls, while upper gastrointestinal bleeding is not a listed risk.
 
-> Current practice (not the book): ICS benefit is minimal below 100 eosinophils/µL. Avoid stopping ICS in triple therapy unless started inappropriately, ineffective, or complicated by severe or recurrent pneumonia — GOLD 2027 Report.
+> Current practice (not the book): Exam: consider stopping ICS at eosinophils below 300/µL (especially below 100) or after more than 1 year without flares. Now: keep ICS in triple therapy unless wrongly started, ineffective, or harmful (such as severe or recurrent pneumonia). <span class="study-source-link">— GOLD, 2027</span>
 
 ### Oral and add-on maintenance therapies
 
@@ -257,13 +249,13 @@ Reserve oral and biologic therapies for persistent symptoms or flares despite op
 |---|---|---|
 | Roflumilast 500 micrograms daily (oral phosphodiesterase-4 inhibitor) | Severe obstruction (FEV₁ <50%) with chronic bronchitis and flares | Ineffective in emphysema; more nausea, diarrhea, weight loss at age ≥65 |
 | Azithromycin 250 mg daily or 3×/week | Former smokers with flares on triple therapy | Corrected QT (QTc) prolongation, 5% hearing loss, resistance; avoid calcium; exclude NTM or arrhythmia |
-| N-acetylcysteine / vibratory positive expiratory pressure (PEP) | Refractory sputum or bronchiectasis | Pair hypertonic saline or albuterol with vibratory PEP in bronchiectasis |
+| N-acetylcysteine / vibratory positive expiratory pressure (PEP) | Refractory sputum or bronchiectasis; N-acetylcysteine may reduce flares in patients not taking ICS<span class="study-source-link"> (GOLD, 2027)</span> | Pair hypertonic saline or albuterol with vibratory PEP in bronchiectasis |
 | Biologics | Eosinophilic frequent exacerbators | Modest exacerbation reductions despite triple therapy |
 | Theophylline (target 8–12 mg/L) | Usually avoided (narrow window) | Tachyarrhythmias and seizures; ciprofloxacin linked to twofold hospitalization risk |
 
 Heart failure, cirrhosis, hypothyroidism, and cimetidine also raise theophylline levels. Always review drug interactions carefully before prescribing any oral add-on therapy.
 
-> Current practice (not the book): For triple-therapy flares at eosinophils ≥300/µL, add dupilumab (chronic bronchitis) or mepolizumab. Ensifentrine eases dyspnea, and N-acetylcysteine or carbocysteine helps patients off ICS — GOLD 2027 Report.
+> Current practice (not the book): Exam: biologics cut flares modestly, and who should receive them is still unsettled. Now: for flares despite triple therapy at eosinophils of 300/µL or more, consider adding dupilumab (if chronic bronchitis) or mepolizumab. <span class="study-source-link">— GOLD, 2027</span>
 
 Table 81-10 (pp. 1249–1252): every inhaled and oral drug for chronic obstructive pulmonary disease, with device, dose, side effects and how much technique matters.
 
@@ -284,11 +276,11 @@ Table 81-10 (pp. 1249–1252): every inhaled and oral drug for chronic obstructi
 
 ### Immunization and smoking cessation
 
-Annual influenza vaccination cuts exacerbations. At age ≥65, the high-dose quadrivalent vaccine was 24.2% more effective than standard dose.
+Annual influenza vaccination cuts exacerbations, and Israel accepts any available vaccine that suits the patient's age and medical history<span class="study-source-link"> (Ministry of Health, August 2026)</span>. At age ≥65, the high-dose quadrivalent vaccine was 24.2% more effective than standard dose.
 
-The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart [p. 165].
+The textbook schedule gives the **13-valent conjugate vaccine (PCV13) followed by the 23-valent polysaccharide vaccine (PPSV23)** after age 65, 6 to 12 months apart [p. 165]. Discuss one dose of respiratory syncytial virus (RSV) vaccine from age 60, or from age 18 with COPD; in adults it is outside the Israeli health basket<span class="study-source-link"> (Ministry of Health, August 2026; circular 9/2026)</span>.
 
-> Current practice (not the book): Israel recommends annual influenza vaccine (standard or high-dose at ≥65). Give one 20-valent conjugate (PCV20) dose to everyone ≥65 and to adults ≥18 with chronic airway disease including COPD. Discuss one respiratory syncytial virus (RSV) vaccine dose from age 60 (≥18 high risk, including COPD); adult RSV vaccines are outside the health basket — Ministry of Health influenza vaccines guide, August 2026; pneumococcal vaccines guide, May 2025; RSV vaccines guide, August 2026; winter preparedness circular 9/2026. GOLD favors PCV20 or PCV21 and one respiratory syncytial virus (RSV) vaccine dose for all adults ≥75 and those 50 to 74 with chronic heart or lung disease — GOLD 2027 Report.
+> Current practice (not the book): Exam: PCV13 once, then PPSV23 once, 6 to 12 months later. Now: in Israel, one dose of the 20-valent vaccine (PCV20) instead of both. <span class="study-source-link">— Ministry of Health, May 2025</span>
 
 Smoking cessation slows lung decline and cuts exacerbations and mortality at **any age**, with young-adult quit rates. Use the 5 A's (Ask, Advise, Assess, Assist, Arrange) with medication at every visit. Offer hospitalized smokers nicotine replacement therapy (NRT) as needed to prevent withdrawal.
 
@@ -321,11 +313,8 @@ Pulse oxygen saturation (SpO₂) and arterial oxygen guide LTOT dosing. Noninvas
 
 - **Survival-prolonging daily LTOT:** resting **PaO₂ ≤55 mm Hg** or **SpO₂ ≤88%** (or **≤59 mm Hg / ≤89%** with heart failure, pulmonary hypertension/cor pulmonale, or hematocrit >55%) for **≥16 hours/day** (GOLD 2027: >15 h/day, confirmed twice over 3 weeks).
 - **No survival gain:** isolated exertional desaturation (LOTT trial) and isolated nocturnal desaturation without heart failure, pulmonary hypertension, or OSA lack proven mortality benefit.
-- **NIV / BPAP triggers:** start acute BPAP for **PaCO₂ >45–50 mm Hg with acidosis**; consider post-flare/chronic NIV for persistent PaCO₂ **>53 mm Hg** (≤4 wk post-flare) or **≥50 mm Hg** daytime.
-
-> Current practice (not the book): GOLD 2027 confirms resting hypoxemia twice over 3 weeks. Reassess at 60 to 90 days and target >15 hours/day since 24 hours/day adds no benefit.
-
-> Current practice (not the book): Acute respiratory acidosis means PaCO₂ ≥45 mm Hg (6.0 kPa) with pH ≤7.35. Use this threshold to start noninvasive ventilation — GOLD 2027 Report.
+- **NIV / BPAP triggers:** start acute BPAP for **PaCO₂ >45–50 mm Hg with acidosis**; consider post-flare/chronic NIV for persistent PaCO₂ **>53 mm Hg** (≤4 wk post-flare) or **≥50 mm Hg** daytime. Acidosis here means arterial pH of 7.35 or less<span class="study-source-link"> (Harrison 22e, p. 2259, 2025)</span>.
+- **After starting LTOT:** Repeat blood gases or saturation on room air at 60 to 90 days to see whether oxygen is still needed. Wearing it 24 hours a day gave no fewer deaths or admissions within a year than 15 hours<span class="study-source-link"> (GOLD, 2027)</span>.
 
 ### Noninvasive ventilation and home oxygen safety
 
@@ -373,7 +362,7 @@ Selected severe emphysema patients may receive lung volume reduction surgery (LV
 | Bronchoscopic LVRS | Severe emphysema, complete fissures, no collateral ventilation | Option for homogeneous emphysema; up to 30% pneumothorax, infection |
 | Lung transplantation | FEV₁ and DLCO <25%, PaCO₂ >50 or PaO₂ <60, BODE >5, pulmonary hypertension, ≥1 hypercapnic or ≥3 severe flares/yr | BMI >35 kg/m², recent cancer, active tuberculosis, >65 relative, >70 higher 30-day/1-year death |
 
-> Current practice (not the book): In the National Emphysema Treatment Trial (NETT), high-risk criteria were FEV₁ ≤20% predicted. Patients also needed homogeneous emphysema or DLCO ≤20% predicted (30-day surgical mortality 16% versus 0% medical) — NETT Research Group, N Engl J Med, 2001.
+> Current practice (not the book): Exam: no surgical LVRS when FEV₁ or DLCO is below 20% predicted and emphysema is homogeneous. Now: none when FEV₁ is 20% or less with homogeneous emphysema or with DLCO of 20% or less. <span class="study-source-link">— GOLD, 2027; Harrison 22e, p. 2258, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1257">Hazzard pp. 1257–1259</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1d7675d40164e88332093c6a">Asked 1x · 2020</a></p>
@@ -396,9 +385,9 @@ Diagnosis is clinical, so always rule out acute mimics. Targeted tests also guid
 - **Systemic mimics:** Rule out sepsis and anemia.
 - **Viral testing:** Obtain direct fluorescent antibody (DFA) or polymerase chain reaction (PCR) testing during flu season so antiviral therapy can start. Always treat influenza and severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) as causative. Otherwise a positive viral PCR does not prove causality, since stable patients can test positive.
 - **Sputum cultures:** Skip routine cultures in uncomplicated flares. Reserve cultures for failed outpatient therapy or *Pseudomonas* risk (admission ≤3 months, ≥4 antibiotic courses/year, or severe obstruction).
-- **Biomarkers:** C-reactive protein (CRP) may help guide antibiotics. Procalcitonin is discouraged due to poor sensitivity in bronchitis and worse intensive care unit (ICU) outcomes.
+- **Biomarkers:** C-reactive protein (CRP) may help guide antibiotics, whereas procalcitonin is discouraged due to poor sensitivity in bronchitis and worse intensive care unit (ICU) outcomes.
 
-> Current practice (not the book): GOLD 2027 defines flare onset over up to 14 days and grades severity using clinical Rome criteria — GOLD 2027 Report.
+> Current practice (not the book): Exam: a moderate flare has at least two of more dyspnea, more sputum, or purulence; now: at least three of marked dyspnea, fast breathing, fast pulse, low saturation, or raised CRP. <span class="study-source-link">— GOLD, 2027</span>
 
 ### Acute pharmacologic management
 
@@ -428,7 +417,7 @@ Use nebulizers in severe dyspnea or cognitive impairment. Hold long-acting bronc
 - **Moderate vs Severe (≥2 cardinal symptoms: dyspnea, sputum volume, purulence):** moderate (no respiratory failure) gets standard oral antibiotics + **prednisone 40 mg/day × 5 days**; severe (with respiratory failure) escalates to broader IV/fluoroquinolone coverage.
 - **Resistant-pathogen trigger:** cover *Pseudomonas* and MRSA in nursing-home residents, recent care (≤90 days), or **FEV₁ <30%** (Z-score <−2.55).
 
-Cover MRSA, *Pseudomonas*, and resistant gram-negatives in high-risk patients. Risk factors include nursing-home residence, care within 90 days, or FEV₁ <30% predicted (Z-score <−2.55). Obtain sputum culture and nasal MRSA swabs as indicated.
+Cover MRSA, *Pseudomonas*, and resistant gram-negatives in high-risk patients. Risk factors include nursing-home residence, care within 90 days, or FEV₁ <30% predicted (Z-score <−2.55). Obtain sputum culture and nasal MRSA swabs as indicated; in outpatients, stop antibiotics by day 5<span class="study-source-link"> (GOLD, 2027)</span>.
 
 ### Oxygen, ventilation, discharge, and COVID-19
 
@@ -440,7 +429,7 @@ Reserve intubation for severe failure aligned with care goals. Before discharge,
 - **Home support and devices:** Assess home oxygen or NIV, streamline inhalers, and involve pharmacist medication reconciliation.
 - **Goals of care:** Complete or update advance care planning.
 
-> Current practice (not the book): Give antibiotics for 5 to 7 days (≤5 days in outpatients). Target acute oxygen saturation of 88% to 92% (Harrison 22e, p. 2259) and prefer NIV over high-flow nasal therapy in hypercapnic failure — GOLD 2027 Report.
+> Current practice (not the book): Exam: in a flare, give oxygen to keep saturation above 88%. Now: aim for 88% to 92%, not higher. <span class="study-source-link">— Harrison 22e, p. 2259, 2025</span>
 
 Coronavirus disease 2019 (COVID-19) does not clearly raise SARS-CoV-2 acquisition in COPD. However, infection increases hospitalization, ICU admission, respiratory failure, and possibly death. Continue baseline inhalers, monitor oxygenation, treat COVID-19 per guidance, and give messenger RNA (mRNA) vaccines.
 
@@ -501,13 +490,11 @@ Respiratory symptoms affect up to 98% of patients with advanced COPD. Yet measur
 
 ### Pharmacologic cautions
 
-Early trials support oral sustained-release **morphine 10 to 30 mg** for refractory dyspnea in opioid-naive patients. Nebulized morphine equals placebo, while intravenous or subcutaneous dosing replaces oral when swallowing fails. Titrate slowly against CO₂ retention and mortality risk, always pairing daily opioids with a laxative.
+Early trials support oral sustained-release **morphine 10 to 30 mg** for refractory dyspnea in opioid-naive patients. Nebulized morphine equals placebo, and so did oral extended-release morphine at 8 or 16 mg/day in one later trial<span class="study-source-link"> (Ekström, JAMA, 2022; GOLD, 2027)</span>; intravenous or subcutaneous dosing replaces oral when swallowing fails. Titrate slowly against CO₂ retention and mortality risk, always pairing daily opioids with a laxative.
 
 Haloperidol treats nausea and vomiting in advanced COPD. Treat pain with acetaminophen or nonsteroidal anti-inflammatory drugs (NSAIDs).
 
 *Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. Reserve them and hypnotics (including Z-drugs: eszopiclone, zaleplon, zolpidem) for refractory anxiety or insomnia in advanced disease, with close monitoring. Prefer cognitive-behavioral therapy and relaxation techniques first.
-
-> Current practice (not the book): A 2022 trial tested regular low-dose morphine (8 or 16 mg/day). It did not ease severe breathlessness versus placebo. The 2023 Beers Criteria strongly avoid benzodiazepines and Z-drugs in older adults.
 
 ### Goals of care and communication
 

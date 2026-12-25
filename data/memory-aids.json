@@ -6993,12 +6993,12 @@
           {
             "title": "",
             "items": [
-              "Hazzard favors biopsy in older women or recurrent bleeding even with a thin lining. Irish guidance advises sampling from 4 mm in postmenopausal bleeding.",
+              "Hazzard favors biopsy in older women or recurrent bleeding even with a thin lining. Now most women have both ultrasound and biopsy at the first evaluation.",
               "Papillary serous carcinoma is 10% of uterine cancers but 40% of uterine cancer deaths; screen every endometrial cancer for Lynch syndrome."
             ]
           }
         ],
-        "source": "Hazzard 8e, p527, 537–539 (differential diagnosis of vaginal bleeding table, p538); Irish national guideline on postmenopausal bleeding, 2023, recommendations 13–15; FIGO endometrial cancer staging, 2023 (PMID 37337978); Harrison 22e, p714",
+        "source": "Hazzard 8e, p527, 537–539 (differential diagnosis of vaginal bleeding table, p538); ACOG Clinical Practice Update on postmenopausal bleeding, 2026; FIGO endometrial cancer staging, 2023 (PMID 37337978); Harrison 22e, p714",
         "revisionGroup": "Cervix, uterus and ovary"
       },
       {
@@ -17446,7 +17446,7 @@
       },
       {
         "title": "COPD vaccines and cessation",
-        "mnemonic": "Never too old to quit (Five A's); one 20-valent pneumonia shot retires the old two-step.",
+        "mnemonic": "Never too old to quit; the exam wants the old pair of pneumonia shots, the ward gives a single 20-valent.",
         "page": "1255–1256 (see also Ch 11 p165)",
         "groups": [
           {
@@ -18601,7 +18601,7 @@
           {
             "title": "",
             "items": [
-              "Resuscitate before endoscopy; current practice transfuses below 7 g/dL.",
+              "Resuscitate before endoscopy; the exam transfuses at 8 g/dL or less, today's threshold is lower.",
               "Spurting, oozing, or visible vessel: high risk; clean base: low risk; no routine second look.",
               "Hazzard reverses dabigatran with idarucizumab; current guidance avoids routine reversal."
             ]
@@ -19770,7 +19770,7 @@
           {
             "title": "",
             "items": [
-              "Exam answer: zoledronic acid is the only bisphosphonate proven for prostate bone metastases; denosumab delays the first skeletal event even longer; neither prolongs survival; pamidronate is not the renal-failure fallback.",
+              "Exam answer: zoledronic acid is the only bisphosphonate proven for prostate bone metastases; denosumab is noninferior to it (in the trial it delayed the first skeletal event longer); neither prolongs survival; pamidronate is not the renal-failure fallback.",
               "Hazzard calls denosumab safe in renal insufficiency; the label warns of severe hypocalcemia at creatinine clearance below 30 mL/min."
             ]
           }
@@ -22835,7 +22835,7 @@
       },
       {
         "title": "Gastrointestinal infection and C. difficile",
-        "mnemonic": "Fidaxomicin First, Fulminant adds Metronidazole, Fecal transplant Fixes Relapse — Never test cure.",
+        "mnemonic": "Vancomycin first in the exam, Fidaxomicin First now; Fulminant adds Metronidazole, Fecal transplant Fixes Relapse — Never test cure.",
         "page": "1672–1673, 1675",
         "groups": [
           {

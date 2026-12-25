@@ -48,8 +48,6 @@ Computed tomography (CT) angiography plans transcatheter aortic valve replacemen
 - **Mild vs Moderate:** mild is area >1.5 cm² (<3.0 m/s, <25 mm Hg); moderate sits at **1.0–1.5 cm²** (3.0–4.0 m/s, 25–40 mm Hg).
 - **Safety trap:** supervised exercise testing can unmask symptoms in apparently asymptomatic severe AS, but is **contraindicated in symptomatic AS**.
 
-> Current practice (not the book): ESC/EACTS defines severe high-gradient AS as velocity ≥4.0 m/s or mean gradient ≥40 mm Hg (area ≤1.0 cm²). ESC/EACTS defines moderate AS as area 1.0–1.5 cm² or mean gradient 25–40 mm Hg. ACC/AHA stages mild AS at 2.0–2.9 m/s (<20 mm Hg) and moderate AS at 3.0–3.9 m/s (20–39 mm Hg).
-
 In apparently asymptomatic severe AS, closely supervised exercise testing unmasks symptoms in up to one-third of patients. Stop testing immediately for any blood pressure (BP) drop, significant ST depression, or arrhythmia. Exercise testing is **contraindicated in symptomatic AS** because it risks hemodynamic collapse.
 
 ### Medical therapy and surveillance
@@ -72,7 +70,7 @@ Once symptoms appear, surgical aortic valve replacement (SAVR) or TAVR is consid
 
 Balloon aortic valvuloplasty (BAV) is not a replacement substitute and rarely enlarges AVA >1.0 cm². BAV carries a 10% complication rate and restenoses within 6 to 12 months. Use BAV only for temporary palliation or unstable bridging.
 
-> Current practice (not the book): ESC/EACTS (Class IIa, Level A) considers early intervention alongside surveillance in asymptomatic severe high-gradient AS with LVEF ≥50% and low procedural risk.
+> Current practice (not the book): Exam: asymptomatic severe AS with none of the triggers above: follow with echocardiography; now: with LVEF ≥50% and low procedural risk, early valve replacement is an accepted alternative to follow-up. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
 ### Choosing SAVR, TAVR, or palliative care
 
@@ -100,9 +98,7 @@ Without replacement, symptomatic prognosis plunges to **50% 5-year survival** wi
 
 Operative SAVR mortality in older adults spans 3% to 4% up to 24%. Higher mortality follows emergency surgery, right failure, New York Heart Association (NYHA) class IV, and renal insufficiency. Female sex (male sex is favorable), depressed LV function, CABG, and concomitant mitral surgery also worsen operative mortality.
 
-In two studies, 41% of symptomatic severe AS patients >70 years and 33% >75 years were not offered replacement; deferred referral can end in riskier emergency surgery. Bioprosthetic SAVR primary structural deterioration is about 10% at 15 to 20 years. The book notes TAVR durability beyond 5 years remains unknown, with possible valve-in-valve reintervention.
-
-> Current practice (not the book): In the NOTION trial at 10 years in lower-risk patients, TAVI and SAVR matched for death, stroke, or myocardial infarction (MI) (65.5% each). Severe valve deterioration was lower after TAVI than SAVR (1.5% vs 10.0%).
+In two studies, 41% of symptomatic severe AS patients >70 years and 33% >75 years were not offered replacement; deferred referral can end in riskier emergency surgery. Bioprosthetic SAVR primary structural deterioration is about 10% at 15 to 20 years. The book notes TAVR durability beyond 5 years remains unknown, with possible valve-in-valve reintervention. In lower-risk patients, death, stroke and myocardial infarction at 10 years have since been as frequent as after surgery<span class="study-source-link"> (Thyregod et al., 2024)</span>.
 
 **Aortic stenosis evaluation and management flow**
 
@@ -189,21 +185,21 @@ Vasodilators reduce afterload in nonsurgical candidates, preoperative optimizati
 
 Asymptomatic patients with normal LV function may exercise safely after prudent exercise testing. Isometric exercises and intra-aortic balloon counterpulsation (IABP) are contraindicated.
 
-Hazzard recommends annual clinical exams with TTE every 2 to 3 years for mild AR. Obtain annual or biannual imaging around 60 mm LV dilatation. Severe asymptomatic dilatation (>70 mm) carries up to 20% annual risk of symptoms or LV dysfunction and requires TTE every 4 to 6 months.
+Hazzard recommends annual clinical exams with TTE every 2 to 3 years for mild AR; the current interval is 3 to 5 years for mild and 1 to 2 years for moderate AR<span class="study-source-link"> (ACC/AHA, 2020)</span>. Obtain annual or biannual imaging around 60 mm LV dilatation. Severe asymptomatic dilatation (>70 mm) carries up to 20% annual risk of symptoms or LV dysfunction and requires TTE every 4 to 6 months.
 
 ### Indications for surgery
 
 ![Table 75-6: Recommendations for surgery in aortic insufficiency (p. 1155)](hazzard8e_ch75_table75-6_p1155.webp)
 
 - Indicated: symptomatic severe AR, asymptomatic severe AR with LVEF <50%, or severe AR during other cardiac surgery
-- Considered: normal LVEF with left ventricular end-systolic dimension (LVESD) >50 mm, or moderate AI during other surgery
+- Considered: normal LVEF with left ventricular end-systolic dimension (LVESD) >50 mm (in small patients also >25 mm/m² of body surface<span class="study-source-link"> (ESC/EACTS, 2025)</span>), or moderate AI during other surgery
 - Possible (low risk): progressive left ventricular end-diastolic dimension (LVEDD) >65 mm confirmed on **two consecutive studies**
 
 Valve-sparing root replacement (David procedure) is used judiciously in older adults because simple replacement is more predictable. Hazzard does not recommend TAVR for AI.
 
-> Current practice (not the book): For asymptomatic severe aortic regurgitation (AR), ESC/EACTS recommends surgery at LVEF ≤50%, LVESD >50 mm or indexed LVESD >25 mm/m² (Class I). If surgical risk is low, consider earlier surgery at LVEF ≤55%, indexed LVESD >22 mm/m² or indexed end-systolic volume >45 mL/m² (Class IIb). Repeat echo every 2 years in moderate AR. Follow asymptomatic severe AR yearly, or every 3–6 months near a surgical threshold. ACC/AHA treats LVEF ≤55% as a Class I indication if no other cause explains the dysfunction. With normal LV function, ACC/AHA suggests echo every 3–5 years for mild AR, 1–2 years for moderate AR and 6–12 months for severe AR.
+> Current practice (not the book): Exam: in asymptomatic severe AR, operate at LVEF below 50%. Now: at 55% or less (ACC/AHA); ESC/EACTS allows this only when surgical risk is low. <span class="study-source-link">— ACC/AHA, 2020; ESC/EACTS, 2025</span>
 
-> Current practice (not the book): ESC/EACTS (Class IIb) allows TAVI as an option for symptomatic severe AR in inoperable patients with suitable anatomy. ACC/AHA advises against TAVI as harmful in surgical candidates with isolated severe AR.
+> Current practice (not the book): Exam: TAVR is not recommended in aortic insufficiency. Now: it may be used for symptomatic severe AR when surgery is not possible and the anatomy suits; operable patients still get surgery. <span class="study-source-link">— ESC/EACTS, 2025; ACC/AHA, 2020</span>
 
 ### Outcome and exam traps
 
@@ -245,9 +241,8 @@ TTE confirms the diagnosis and grades severity, though transmitral gradients var
 **How to read mitral stenosis severity grades**
 
 - **Book grading (Hazzard):** mild = MVA **>1.5 cm²** (<5 mm Hg gradient, PA <30); moderate = **1.0–1.5 cm²** (5–10 / 30–50); severe = **<1.0 cm²** (>10 / >50).
-- **Guideline update & caveat:** ACC/AHA 2020 defines severe rheumatic MS at **MVA ≤1.5 cm²** without using mean gradient (since gradients fluctuate with heart rate and flow).
 
-> Current practice (not the book): ESC/EACTS and ACC/AHA define clinically severe rheumatic MS as MVA ≤1.5 cm². ACC/AHA excludes mean gradient from severity criteria (no very severe stage), as gradients vary with heart rate and flow.
+> Current practice (not the book): Exam: severe MS is a valve area below 1.0 cm² with a mean gradient above 10 mm Hg. Now: 1.5 cm² or less is severe, whatever the gradient. <span class="study-source-link">— ACC/AHA, 2020; ESC/EACTS, 2025</span>
 
 ### Medical therapy and percutaneous intervention
 
@@ -340,7 +335,7 @@ Follow asymptomatic primary MR with TTE every 3 to 5 years (mild) or 1 to 2 year
 
 Replacement **must not be performed** for isolated primary MR involving under half the posterior leaflet unless repair fails. In the book, percutaneous options are still under investigation: an edge-to-edge mitral clip, an annular constraint device, and artificial chords.
 
-> Current practice (not the book): ESC/EACTS recommends TEER (Class I) in selected severe ventricular secondary MR and considers it (Class IIa) in high-risk symptomatic primary MR, consistent with ACC/AHA; surgery triggers at LVEF ≤60%.
+> Current practice (not the book): Exam: the mitral clip (edge-to-edge repair) is under investigation; now: recommended in selected severe secondary MR with symptoms despite full heart failure treatment, and considered in primary MR at high surgical risk. <span class="study-source-link">— ESC/EACTS, 2025; ACC/AHA, 2020</span>
 
 ### Outcome and exam traps
 
@@ -385,9 +380,7 @@ A 5-domain frailty index assesses nutrition, activity, mobility, strength, and e
 
 All valve-surgery candidates need preoperative dental clearance with extraction healing before surgery. Prophylaxis requires an eligible cardiac condition plus a dental procedure perforating gingiva, periapical tissue, or oral mucosa. **Nondental procedures without active infection** need no prophylaxis, including routine bronchoscopy, endoscopy, colonoscopy, and cystoscopy.
 
-Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies.
-
-> Current practice (not the book): AHA dental prophylaxis covers prosthetic valves (including transcatheter valves and homografts), prosthetic valve repair material, prior IE, specified high-risk CHD, and heart transplant recipients with regurgitation from a structurally abnormal valve. ESC recommends prophylaxis for ventricular assist devices (Class I), advises considering it for transcatheter mitral or tricuspid repair (Class IIa) and allows consideration after heart transplant (Class IIb).
+Hazzard restricts prophylaxis to prosthetic valves, prior infective endocarditis (IE), and cardiac transplants with abnormal valves. Complex congenital heart disease (CHD) also qualifies, and so do a transcatheter valve and a valve repaired with prosthetic material<span class="study-source-link"> (ESC, 2023; AHA, 2026)</span>. A ventricular assist device qualifies too<span class="study-source-link"> (ESC, 2023)</span>.
 
 For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g** 1 hour beforehand. Alternative oral or parenteral regimens cover penicillin allergy or patients unable to swallow.
 
@@ -400,7 +393,7 @@ For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g*
 | IV or intramuscular (IM), unable to take oral | 30 minutes (current: 30–60 min) | Ampicillin 2 g | Ampicillin 2 g or cefazolin/ceftriaxone 1 g |
 | IV or IM, penicillin allergy | 30 minutes (current: 30–60 min) | Clindamycin 600 mg IV or cefazolin 1 g | No clindamycin; cefazolin or ceftriaxone 1 g (unless anaphylaxis, angioedema, or urticaria) |
 
-> Current practice (not the book): AHA guidance no longer recommends clindamycin for dental prophylaxis. For penicillin or ampicillin allergy, give oral cephalexin 2 g, azithromycin/clarithromycin 500 mg, or doxycycline 100 mg, or IM/IV cefazolin/ceftriaxone 1 g. Avoid all cephalosporins (both oral cephalexin and IM/IV cefazolin/ceftriaxone) in patients with penicillin anaphylaxis, angioedema, or urticaria.
+> Current practice (not the book): Exam: clindamycin 600 mg is a choice in penicillin allergy. Now: no clindamycin; azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria). <span class="study-source-link">— AHA, 2026; ESC, 2023</span>
 
 ![Table 75-14: Endocarditis prophylaxis antibiotic recommendations (p. 1161)](hazzard8e_ch75_table75-14_p1161.webp)
 
@@ -408,9 +401,9 @@ For eligible adults taking oral drugs, the book regimen gives **amoxicillin 2 g*
 
 **Mechanical valves require lifelong warfarin**, since direct oral anticoagulants (DOACs) like apixaban or dabigatran are not approved. Antiplatelets alone cannot substitute for warfarin. Annual thromboembolism averages 1% to 2% for anticoagulated mechanical valves versus 0.7% for unanticoagulated bioprostheses. Rates are lower in the aortic than mitral position.
 
-Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves add daily aspirin 75 to 325 mg. Bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily, continuing warfarin with no 3-month limit for risk factors (aortic INR 2–3, mitral INR 2.5–3.5).
+Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembolism, hypercoagulable states, and LV dysfunction (LVEF <30%). In the book, mechanical valves add daily aspirin 75 to 325 mg, and bioprostheses get 3 months of warfarin plus aspirin 75 to 100 mg daily, continuing warfarin with no 3-month limit for risk factors (aortic INR 2–3, mitral INR 2.5–3.5).
 
-> Current practice (not the book): ESC/EACTS sets the thromboembolic LV dysfunction threshold at LVEF <35%.
+> Current practice (not the book): Exam: poor LV function raises the INR target when LVEF is below 30%. Now: when LVEF is below 35%. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
 **Target international normalized ratio (INR) and aspirin therapy by prosthetic valve type**
 
@@ -424,7 +417,7 @@ Thromboembolic risk factors include atrial fibrillation (AF), prior thromboembol
 
 
 
-> Current practice (not the book): After TAVI without an oral anticoagulation (OAC) indication, ESC/EACTS recommends aspirin 75–100 mg/day for 12 months. Consider lifelong low-dose aspirin afterward; give OAC alone if indicated.
+> Current practice (not the book): Exam: mechanical valve, aspirin 75–325 mg daily added; bioprosthesis, warfarin for 3 months plus aspirin. Now: mechanical valve, no routine aspirin; TAVR, aspirin 75–100 mg/day alone, or only the anticoagulant if one is needed. <span class="study-source-link">— ESC/EACTS, 2025</span>
 
 ![Table 75-15: Anticoagulation for prosthetic valves (p. 1161)](hazzard8e_ch75_table75-15_p1161.webp)
 
@@ -436,17 +429,15 @@ For active bleeding or emergency surgery, Hazzard prefers intravenous fresh froz
 
 For temporary surgical interruption of a low-risk mechanical aortic valve, Hazzard holds warfarin 48 to 72 hours preoperatively and restarts it within 24 hours without bridging. Mechanical mitral or high-risk aortic valves receive heparin bridging once INR <2, stopped 4 to 6 hours preoperatively.
 
-> Current practice (not the book): ESC/EACTS and ACC/AHA omit routine vitamin K for nonbleeding INR 4.5–10. For uncontrolled major bleeding or urgent reversal, ESC/EACTS prefers four-factor prothrombin complex concentrate (PCC) over FFP. Add intravenous vitamin K for major bleeding (ACC/AHA reserves it in mechanical valves when VKA will not resume for 7 days), not routinely for urgent procedures.
+> Current practice (not the book): Exam: INR 5–10 without bleeding, hold warfarin and give oral vitamin K 1–2.5 mg; bleeding, fresh frozen plasma. Now: without bleeding, only hold warfarin; major bleeding, four-factor prothrombin complex plus vitamin K. <span class="study-source-link">— ESC/EACTS, 2025; Harrison 22e, p. 952, 2025</span>
 
-> Current practice (not the book): ESC/EACTS and ACC/AHA continue VKA for simple dental extraction. ESC/EACTS stops VKA 3–4 days before major non-cardiac surgery with a low-risk mechanical aortic valve (at least 4 days with a mitral valve or risk factors) and resumes within 24 hours. ESC/EACTS and ACC/AHA skip routine bridging in low-risk mechanical aortic valves and bridge or individualize higher-risk valves.
+> Current practice (not the book): Exam: hold warfarin 48–72 hours before surgery. Now: stop it at least 4 days before major surgery, and not at all for dental extraction or cataract surgery. <span class="study-source-link">— ESC/EACTS, 2025; Harrison 22e, p. 952, 2025</span>
 
 ### Prosthetic valve choices and specialized options
 
 Unless anticoagulation is contraindicated, **valve choice belongs to the patient**. Patients trade lifelong warfarin and mechanical durability against finite bioprosthetic lifespan. Bileaflet mechanical designs replaced older ball-caged valves. Mechanical valves suit AF, multiple valves, prior mechanical valves, prior surgery, or small annuli.
 
 Bioprosthetic degeneration slows with age, showing 90% freedom from deterioration at 15 to 20 years at age 70. Above age 75, freedom from reoperation reaches 90% to 95%. Stentless valves lower gradients without improving older-adult survival. Biological aortic valves outlast mitral valves; because deterioration slows with age, many surgeons recommend bioprostheses past age 65 (aortic) and 70 (mitral).
-
-> Current practice (not the book): ESC/EACTS considers a bioprosthetic valve above age 65 years for aortic and 70 years for mitral replacement (ACC/AHA uses >65 years for aortic and ≥65 years for mitral).
 
 Specialized surgical and transcatheter valve options fit selected older patients. In the book, no approved transcutaneous mitral valve exists.
 
@@ -472,7 +463,7 @@ Table 75-13 (p. 1161): which valve conditions the book lists as needing endocard
 | Not required | Physiologic tricuspid regurgitation with normal valvular apparatus |
 | Not required | Physiologic pulmonary valve regurgitation with normal valvular apparatus |
 
-> Current practice (not the book): No native valve disease qualifies, including bicuspid valve and MVP with or without regurgitation; after valve repair, prophylaxis is given only when prosthetic material was used — ESC endocarditis guideline, 2023.
+> Current practice (not the book): Exam: the table gives prophylaxis for a bicuspid aortic valve and for mitral prolapse with regurgitation; now: native valve disease does not qualify, and a repaired valve only if prosthetic material was used. <span class="study-source-link">— AHA, 2026; ESC, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1160">Hazzard p. 1160–1163</a> (<a href="?chapter=75#book-table-75-12">Table 75-12</a>, <a href="?chapter=75#book-table-75-13">Table 75-13</a>, <a href="?chapter=75#book-table-75-14">Table 75-14</a>, <a href="?chapter=75#book-table-75-15">Table 75-15</a>); 2020 ACC/AHA valvular heart disease guideline; 2025 ESC/EACTS valvular heart disease guideline; 2026 AHA prevention of infective endocarditis wallet card, pp. 1–2; Harrison 22e, p. 952; <a href="https://doi.org/10.1093/eurheartj/ehad193">2023 European Society of Cardiology (ESC) endocarditis guideline</a>, Recommendation Table 1 and Table 6 (PDF p. 14); 2017 FRAILTY-AVR cohort.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-c1702190897fa5c2a444d31c">Asked 3x · 2025, 2021</a></p>
