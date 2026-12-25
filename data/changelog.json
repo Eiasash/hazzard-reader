@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1022",
+      "date": "2026-12-25",
+      "changes": [
+        "Question controls, search, reading pages and study lists are simpler.",
+        "The guide is shorter, with new pictures."
+      ]
+    },
+    {
       "version": "v1021",
       "date": "2026-12-25",
       "changes": [

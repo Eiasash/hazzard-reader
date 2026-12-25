@@ -174,9 +174,11 @@ window.HazzardMCQ = (() => {
     return Object.entries(readSaved().questions).filter(([,r])=>r.saved&&HazzardReview.day(r.at)===day)
       .map(([id,r])=>({id,at:r.at})).sort((a,b)=>b.at-a.at);
   }
+  const choiceLabels={Correct:'נכון','Your answer':'תשובתך'};
+  function choiceLabel(script,text){return script.lang==='he'?choiceLabels[text]:text;}
   function revisionButtons(q){
     const id=currentId(q.id),marked=isSaved(id,readSaved().questions,HazzardReview.read().items);
-    return '<button type="button" data-revision="questions" data-review-later data-revision-ids="'+id+'" aria-pressed="'+marked+'">'+HazzardIcon('bookmark')+(marked?'Saved':'Save')+'</button>';
+    return '<button type="button" data-revision="questions" data-review-later data-revision-ids="'+id+'" aria-pressed="'+marked+'">'+HazzardIcon('bookmark') +(marked?'Saved':'Save')+'</button>';
   }
   function mountQuestionTools(page){
     const mark=page.querySelector('[data-review-later]'),note=page.querySelector('[data-question-note-toggle]');
@@ -491,7 +493,7 @@ window.HazzardMCQ = (() => {
       const letter=letters[display]||String(display+1),picked=pick===i,right=shown&&accepted.includes(i),wrong=shown&&picked&&!right,out=!!crossed(i),note='mcq-option-note-'+q.id+'-'+i;
       return '<div class="mcq-option-row'+(out?' is-crossed':'')+'"><button type="button" class="mcq-option'+(picked?' selected':'')+(right?' correct':'')+(wrong?' wrong':'')+'" data-'+attr+'="'+i+'" aria-pressed="'+picked+'" aria-describedby="'+note+'"'+(locked?' disabled':'')+'>'+
         '<span class="mcq-letter" aria-hidden="true">'+letter+'</span>'+
-        (right||wrong?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?HazzardIcon('check')+'Correct':HazzardIcon('close')+'Your answer')+'</span>':'')+
+        (right||wrong?'<span class="mcq-answer-mark" aria-hidden="true">'+(right?HazzardIcon('check')+choiceLabel(script,'Correct'):HazzardIcon('close')+choiceLabel(script,'Your answer'))+'</span>':'')+
         '<span class="mcq-option-note" id="'+note+'" hidden>Option '+letter+(out?', crossed out':'')+(right?(picked?', your choice, the answer':', the answer'):wrong?', your choice, wrong':'')+'</span>'+
         (table?'<span class="mcq-mixed" dir="'+script.dir+'">'+cells(table.rows[i])+'</span>':
           '<span class="mcq-mixed" dir="auto" lang="'+questionScript({q:q.o[i]}).lang+'">'+optionHTML(q,i)+'</span>')+'</button>'+
@@ -1378,14 +1380,14 @@ window.HazzardMCQ = (() => {
     let dirty=null,timer,editing=null;
     function html(q,requested=false){
       const draft=failedNotes.get(q.id),note=draft||HazzardPlan.errorFor(q.id);
-      const {dir,lang}=questionScript({q:q.explanation||q.q}),he=lang==='he';
-      const label='Note',value=note?.rule||'';
+      const {dir,lang}=questionScript(displayQuestion(q)),he=lang==='he';
+      const value=note?.rule||'',label=(value?'Noted':'Note');
        if(requested&&!handledArrival.has(q.id)||draft&&editing===null)editing=q.id;
       const open=editing===q.id,id='question-note-'+q.id;
       return '<button type="button" data-question-note-toggle="'+q.id+'" aria-expanded="'+open+'" aria-controls="'+id+'" lang="'+lang+'"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 1-5 11-11 4 4L9 19zM14 6l4 4"/></svg>'+label+'</button>'+
          '<div class="question-note'+(open?' note-sheet-open':'')+'" id="'+id+'" data-error-log="'+q.id+'" dir="'+dir+'" lang="'+lang+'"'+(!open&&!value?' hidden':'')+'>'+
-        '<p data-note-preview'+(open||!value?' hidden':'')+'><small>'+'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
-         '<div data-note-editor role="group" aria-label="Question note"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>Question note</strong><small class="mcq-error-saved" role="status">'+(draft?(he?HazzardHealth.trouble.noteFailureHe:HazzardHealth.trouble.noteFailure):'')+'</small><button type="button" data-note-done>Done</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
+        '<p data-note-preview'+(open||!value?' hidden':'')+'><small>' +'My note'+'</small> <span dir="auto" data-note-text>'+escape(value)+'</span></p>'+
+         '<div data-note-editor role="group" aria-label="'+'Question note'+'"'+(!open?' hidden':'')+'><div class="note-sheet-title" dir="ltr"><strong>'+'Question note'+'</strong><small class="mcq-error-saved" role="status">'+(draft?(he?HazzardHealth.trouble.noteFailureHe:HazzardHealth.trouble.noteFailure):'')+'</small><button type="button" data-note-done aria-label="'+'Close'+'">×</button></div><textarea rows="2" maxlength="300" dir="auto" enterkeyhint="done" data-error-rule aria-label="'+label+'" placeholder="'+'Add a note'+'">'+escape(value)+'</textarea></div></div>';
     }
     function flush(){
       clearTimeout(timer);
@@ -1435,6 +1437,7 @@ window.HazzardMCQ = (() => {
       box.hidden=!open&&!input.value.trim();
       box.querySelector('[data-note-preview]').hidden=open||!input.value.trim();
       box.querySelector('[data-note-editor]').hidden=!open;
+       if(!open){const label=input.value.trim()?'Noted':'Note';button.lastChild.textContent=label;}
        box.classList.toggle('note-sheet-open',open);
          if(open)input.focus({preventScroll:true});
          else{

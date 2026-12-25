@@ -72,12 +72,9 @@ async function refreshLibraryMarks(){
       HazzardLoadScript('js/stats.js'),HazzardStudyHome.libraryStats()
     ]);
     if(reader.currentView!=='library')return;
-    const model=HazzardStats.model(stats),choice=HazzardStats.poolChoice();
+    const model=HazzardStats.model(stats),choice={...HazzardStats.poolChoice(),kind:'past',track:HazzardScreenResume.get('questions:bank')?.track||'Subspec'};
     $('#chapterPool')?.remove();
-    if(chapterSort==='yield'){
-      const pool=HazzardStats.poolControl(stats.all,()=>refreshLibraryMarks());
-      pool.id='chapterPool';$('#chapterSortChoices').after(pool);
-    }
+
     const counted=[];
     for(const row of rows){
       const key=row.dataset.chapterRow;
@@ -210,7 +207,7 @@ function libraryQuestionFilter(active){
     libraryQuestions={visit,state,button};
   }
   const {button}=libraryQuestions;
-  if(librarySearch.scopes.length&&!librarySearch.scopes.includes('question'))button.remove();
+  if(librarySearch.scopes.length!==1||librarySearch.scopes[0]!=='question'){button.remove();libraryQuestions.state.unansweredOnly=false;}
   else if(!button.isConnected)$('#librarySearchScope').after(button);
 }
 function refreshQuestionMenus(){
@@ -299,20 +296,17 @@ function renderLibraryHits(rows,host,groups){
           if(row.title){link.title=row.title;tag.setAttribute('aria-label',row.source+' · '+row.title);}
           const snippet=notebookElement('span','search-snippet');
           const {at,length}=row.hit,text=row.text;
-          if(row.tableCaption){
-            snippet.dir=snippetDirection(text);
-            snippet.classList.add('search-table-caption');
-            snippet.textContent=text;
-          }else{
-            const start=Math.max(0,at-14),end=Math.min(text.length,at+length+110);
-            // Include the words following a Latin medicine name in a Hebrew sentence.
-            snippet.dir=snippetDirection(text.slice(start,end));
-            // Isolate context so bidi reordering cannot move the match behind the ellipsis.
-            const before=notebookElement('bdi','',(start?'…':'')+text.slice(start,at));
-            const after=notebookElement('bdi','',text.slice(at+length,end)+(end<text.length?'…':''));
-            const mark=notebookElement('mark','',text.slice(at,at+length));
-            mark.dir='auto';
-            snippet.append(before,mark,after);
+          if(row.stem&&row.stem!==text)snippet.append(notebookElement('span','search-question-stem',row.stem));
+          snippet.dir=snippetDirection(text);
+          if(row.tableCaption)snippet.classList.add('search-table-caption');
+          if(!length)snippet.append(document.createTextNode(text));
+          else{
+            let start=row.tableCaption?0:Math.max(0,at-35),end=row.tableCaption?text.length:Math.min(text.length,at+length+110);
+            while(start>0&&!/\s/u.test(text[start-1]))start--;
+            while(end<text.length&&!/\s/u.test(text[end]))end++;
+            const sentence=[...text.slice(0,at).matchAll(/[.!?]\s+/gu)].at(-1);
+            if(sentence&&at-(sentence.index+sentence[0].length)<70)start=sentence.index+sentence[0].length;
+            snippet.append((start?'…':'')+text.slice(start,at),notebookElement('mark','',text.slice(at,at+length)),text.slice(at+length,end)+(end<text.length?'…':''));
           }
           link.append(tag,snippet);item.append(link);batch.append(item);
         }
@@ -413,7 +407,7 @@ async function searchChapters(groups){
       const base=String(entry.number),text=notebookTitle(base),study=base==='law'?'laws':base==='articles'?base:base+'s';
       const exactNumber=chapterOnly&&base===String(Number(chapterNumber));
       let queryHit=exactNumber?HazzardSearchTerms.compile(base).match(text,true,false):match(text,true);
-      if(preferred===base&&(!queryHit||queryHit.partial))queryHit={at:0,length:text.length,exact:true,guess:term.named.guess};
+      if(preferred===base&&(!queryHit||queryHit.partial))queryHit={at:0,length:0,exact:true,guess:term.named.guess};
       if(!queryHit&&term.words.length===1&&term.text.length>=5){
         const word=[...text.matchAll(/\p{L}+/gu)].find(m=>term.rank(m[0])===3);
         if(word)queryHit={at:word.index,length:word[0].length,guess:'spelling'};
@@ -550,7 +544,7 @@ async function searchChapters(groups){
                best.hit={...best.hit,...(other?match(other):{at:0,length:0})};
              }
            }
-           add({...best,chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
+           add({...best,stem:cleanSearchSnippet(HazzardMCQ.displayQuestion(item).q),chapter,label:groupLabel,source:'Question',exam,title:exam?HazzardMCQ.sourceLabel(item):'',
              href:HazzardEvidence.questionURL(item.id)+'&findText='+encodeURIComponent(best.hit.term)});
          }
        });

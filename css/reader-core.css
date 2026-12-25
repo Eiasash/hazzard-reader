@@ -530,6 +530,34 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 @media(max-width:999px),(pointer:coarse){
   html body #chapterSearch{min-height:38px!important;min-block-size:38px!important;height:38px}
 }
+
+.directory-filter-trigger {display:flex;flex-direction:column;align-items:flex-start;gap:3px;width:100%;text-align:start;padding:10px;border:1px solid var(--rule);border-radius:var(--radius);background:var(--surface);color:var(--ink)}
+.directory-filter-trigger small {font:400 13px/1.35 var(--ui);color:var(--muted)}
+.directory-filter-body {display:flex;flex-direction:column;gap:12px;padding-inline:12px}
+.directory-filter-body h3 {margin:12px 0 0;color:var(--title);font:700 var(--page-size)/1.35 var(--ui)}
+.directory-filter-done {margin:12px}
+.question-modes {flex-wrap:nowrap}
+.question-modes>button {min-inline-size:0;padding-inline:6px;flex:1 1 auto}
+
+.question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.question-tests a {border:1px solid var(--line);border-radius:var(--radius);justify-content:center;padding:6px;font-weight:400}
+#statsViewport .question-modes>button {min-inline-size:0;padding-inline:6px;font-size:13px}
+
+.directory-filter-trigger {position:relative;padding-inline-end:30px}
+.directory-filter-trigger::after {content:"›";position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);font-size:23px}
+
+body #readerViewport .question-modes:not([hidden]) {display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-start}
+body #readerViewport .question-modes>button {font:500 13px/1.35 var(--ui);padding-inline:6px;white-space:nowrap;min-inline-size:0;flex:0 1 auto}
+body #readerViewport .question-tests a {font:500 var(--type-control)/1.35 var(--ui);min-inline-size:0}
+
+body #readerViewport .question-tests {margin-block:10px}
+body #readerViewport .question-tests a {color:var(--ink)}
+.directory-filter-sheet .directory-narrow {display:grid;gap:0}
+body .directory-filter-sheet .directory-narrow .directory-topic-line {border:0!important;border-block-start:1px solid var(--line)!important;border-radius:0!important;min-block-size:44px!important;padding-inline:0;background:transparent!important;color:var(--ink);justify-content:space-between;font-weight:400}
+body .directory-filter-sheet .directory-narrow .directory-topic-selection {color:var(--muted);font-weight:400}
+.directory-year-sheet .sheet-row[data-selected] {background:var(--next)}
+
+body #readerViewport .directory-filter-sheet .directory-narrow .directory-topic-line::before {display:none!important;content:none!important}
 /* css/study-plan.css */
 /* Exam date (js/study-plan.js), the only rules for it: the title above the calendar button, typed date and Clear; what it is for, the days left and Save below. The card and the text roles are those of every settings group. */
 body #panel [data-pane=tools] .settings-exam-date {display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
@@ -686,6 +714,8 @@ button.tip:active{background:var(--tint)}
   font-weight:400!important;
 }
 :root[data-theme=dark] #panel .cram-rank {font-size:max(13px,.85em)}
+
+#mcqViewport:is(.is-directory,:has(.sim-result-breakdown)).bars-hidden {top:var(--vv-top,0px)!important}
 /* css/reading-layout.css */
 /* Shared reading rhythm for Book, Summary and Key numbers. */
 /* Chapter swipes change tabs. Keep native Back from following the same swipe.
@@ -742,7 +772,7 @@ html body :is(#copy,#cramBody,.mcq-explanation) :is(p,li,td,dd,blockquote) a[hre
 
 /* Reserve the right edge for the scroll controls on wide screens. */
 @media(min-width:1200px) {
-  body.reader-section-mode #readerViewport>#readerScroll {margin-right:52px}
+  body.reader-section-mode #readerViewport>#readerScroll {margin-right:0}
 }
 #reader #copy p:not([data-reader-metadata],.meta,.reading-sources,.study-tested-line,.eyebrow),#cramBody p:not(.meta,.reading-sources) {margin-block:0 .9em}
 body #reader #copy :is(p,li) :is(strong,b).reading-plain {font-weight:400}
@@ -1016,7 +1046,6 @@ body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
 #desk #homeKeyNumbers[hidden] {display:none!important}
 #panel [data-pane=practice] .practice-due[hidden] {display:none!important}
 #panel [data-pane=practice] #practicePaused {margin-block-end:8px}
-#panel [data-pane=practice] #practiceHarrison {width:100%;margin-block-end:8px;text-align:start}
 :is(#panel [data-pane=practice],#desk) .practice-due strong{grid-column:1;grid-row:1;font:500 var(--page-size)/var(--menu-row-line) var(--ui)}
 :is(#panel [data-pane=practice],#desk) .practice-due strong>.ic{width:16px;height:16px;margin-inline-end:8px;color:inherit}
 :is(#panel [data-pane=practice],#desk) .practice-due strong [data-practice-due]{font:400 var(--type-small)/1.35 var(--ui);color:inherit}
@@ -1102,9 +1131,9 @@ body #chapterHeader>#readerConnection:not([hidden]) {position:absolute;display:f
   :where(#flashcardView)>* {box-sizing:border-box;inline-size:100%}
   body :is(.drug-excerpt,.nb-item .nb-link) {max-inline-size:var(--text-measure)}
 }
-/* One reading column on wide screens (Eias: about 1,100-1,200 CSS px), the same for every page. */
+/* Align controls, lists and prose to the reader's chosen line length on desktop. */
 @media (min-width:1200px) {
-  :root {--app-column:1180px}
+  :root {--app-column:calc(40 * var(--type-body) + 2 * var(--app-gutter))}
 }
 
 /* Keep the first and last letters of markable prose clear of the system
@@ -1133,6 +1162,10 @@ body #flashcardView:not([hidden]) {
 body #reader.page:has(>#copy.drug-index) {padding-block-start:0}
 body #reader #copy h1.chapter-canonical-title .law-title-subtitle {display:block;margin-block:4px;font:400 var(--type-label)/1.45 var(--ui)!important;color:var(--muted)}
 body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!important}
+
+#library .search-hits li {padding-block:2px}
+#library .search-hits a {display:grid;grid-template-columns:68px minmax(0,1fr);padding-block:10px;align-items:start}
+#library .search-question-stem {display:block;font-weight:600;margin-block-end:4px}
 /* css/home-dashboard.css */
 /* Home and Progress share the same progress card. */
 body #desk.page {
@@ -1240,6 +1273,14 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #homeScore[hidden] {display:none}
 #stats-overview {display:grid;gap:var(--s1);min-width:0}
 #stats-overview>.meta {padding-inline:var(--s2)}
+
+ #desk #homeRecent h2 {font:700 calc(var(--page-size) + 3px)/1.35 var(--ui);color:var(--title)}
+#desk #homeRecent li {background:none!important}
+#desk #homeRecent li+li {border-block-start:1px solid var(--line)}
+#desk #homeStudy .practice-due strong {font-weight:600}
+#desk #homeStudy .practice-due strong .ic {display:none}
+ #desk #homeRecent li a {display:grid;grid-template-columns:46px 1fr;gap:8px;font:400 var(--page-size)/1.4 var(--ui);color:var(--ink)}
+ #desk #homeRecent li a small {color:var(--muted);font:400 13px/1.4 var(--ui)}
 /* css/reader-navigation.css */
 #reader #copy .reading-sources>summary .ic,#reader #copy details>summary>.ic,.settings-label>.ic {width:1em;height:1em;margin-inline-end:.3em;vertical-align:-.12em;color:var(--accent)}
 #reader #copy #study-key-numbers h3:has(+ul:not(:has(>li))) {display:none}
@@ -1516,16 +1557,16 @@ body {--bar-edge:var(--safe-side)}
   transform:translateY(0);transition:transform 200ms ease;
 }
 #chapterHeader.is-collapsed {transform:translateY(-100%);pointer-events:none}
-#chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
-#chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:calc(2 * var(--header-control))}
+#chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) {--title-gutter:calc(2 * var(--header-control))}
 #chapterHeader:has(#markUndoToast:not([hidden])) {--title-gutter:calc(3 * var(--header-control))}
+#chapterHeader:is([data-library="home"],[data-library="drugs"]),body.flashcards-open #chapterHeader,body.nav-page-open #chapterHeader {--title-gutter:48px}
 #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:relative;grid-area:1/1;min-inline-size:0;
   margin:0 calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
 }
 #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
   display:block;margin:0;padding:0;color:var(--title);font:700 var(--chapter-size)/var(--chapter-line) var(--ui);
-  overflow-wrap:break-word;letter-spacing:normal;
+  overflow-wrap:normal;letter-spacing:normal;
 }
 #chapterHeader #chapterHeaderTitle.long-header-title {padding-block:7px;font-size:17px;line-height:22px}
 #chapterHeader #chapterSyllabus {display:none}
@@ -1536,7 +1577,6 @@ body {--bar-edge:var(--safe-side)}
 }
 #chapterHeader #markUndoToast button {min-width:44px;min-height:44px;padding:0;border:0;background:none}
 #chapterHeader #navBack {margin-inline-start:var(--bar-edge)}
-#chapterHeader #navForward {margin-inline-start:calc(var(--bar-edge) + var(--header-control))}
 #chapterHeader :is(#headerNotebook,#guideSectionsButton) {justify-self:end;margin-inline-end:var(--bar-edge)}
 #chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + var(--header-control))}
 #chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control))}
@@ -1559,7 +1599,7 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader .chapter-switch .ic {width:18px;height:18px}
 #bottomSlot #appTabs {
   box-sizing:border-box;display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;
-  height:var(--nav-bar-height);padding:5px max(2px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) calc(6px + env(safe-area-inset-bottom,0px));
+  height:var(--nav-bar-height);padding:5px max(2px,var(--safe-side),calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter))) calc(6px + env(safe-area-inset-bottom,0px));
   background:var(--surface);border-block-start:1px solid var(--line);
 }
 #bottomSlot #appTabs > :is(a,button),
@@ -1582,7 +1622,8 @@ body {--bar-edge:var(--safe-side)}
 .reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
 @media(min-width:1200px) {
   body {--bar-edge:calc((var(--vv-width,100vw) - var(--app-column))/2)}
-  body #findBar {padding-inline:calc(var(--bar-edge) + 8px)}
+  body #findBar {padding-inline:calc(var(--bar-edge) + var(--app-gutter))}
+  body #chapterHeader .chapter-switch {margin-inline:calc(var(--bar-edge) + var(--app-gutter))}
 }
 
 /* Simple lists: a shared touch target, spacing and only one rule between adjacent rows. */
@@ -1756,6 +1797,10 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
+
+body .question-navigator .directory-question[dir] .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center}
+body .question-navigator .directory-question[lang="he"] .directory-meta {text-align:right}
+body .question-navigator .question-list-entry {padding-inline:8px}
 /* css/content-blocks.css */
 /* Reading content shared by chapters, explanations, references and the syllabus. */
 :is(#copy,.mcq-explanation) :is([data-marked],.hl-range) {cursor:pointer}
@@ -2129,6 +2174,21 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   min-height:44px;width:fit-content;padding:0 2px;border:0;background:none;
   color:var(--blue);font:600 13px/19px var(--ui);
 }
+
+/* Use normal list and paragraph spacing around standalone reading boxes. */
+#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
+#copy :is(.study-current-practice,.mistake-trap) + :is(p,ul,ol) {margin-block-start:var(--prose-gap)}
+#copy .reading-actions-only {margin-block-end:4px}
+#copy .reading-actions-only .reading-table-subject {position:absolute}
+#copy .reading-media-footer {align-items:center;gap:4px 12px}
+
+#copy .reading-table-title.reading-actions-only .reading-table-subject {display:none}
+#copy .reading-table-title.reading-actions-only {min-height:36px}
+#copy table.visual-grid[data-grouped-rows] :is(td,th)[hidden] {display:none!important}
+#copy table.visual-grid[data-grouped-rows] tr[data-group-band] td {font-weight:700;background:var(--table-head);color:var(--title)}
+
+.box-initial {text-transform:uppercase}
+.inline-cite-group .bracket-inner-space {display:inline-block;inline-size:0;overflow:hidden;white-space:pre}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {
@@ -2289,17 +2349,6 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
     & .sheet-head {padding-block:5px}
     & .sheet-head strong {flex:none}
     & .sheet-head input {min-width:0;flex:1;margin-inline-start:6px}
-  }
-  &.harrison-review-sheet {
-    &[data-expanded=true] {block-size:var(--sheet-height)}
-    & .directory-topic-header {padding-top:0;border-bottom:1px solid var(--sheet-edge)}
-    & .review-columns:not([hidden]) {display:flex;align-items:center;gap:12px;margin-bottom:6px}
-    & .review-columns input {flex:1;min-inline-size:0}
-    & .sheet-row {gap:12px;min-block-size:var(--tap-min)}
-    & .sheet-row:first-child:not(.review-chapter) {color:var(--accent);font-weight:600}
-    & small {margin-inline-start:auto;color:var(--muted);font-variant-numeric:tabular-nums;font-size:var(--type-label)}
-    & .review-number {flex:0 0 4.2em;color:var(--accent);font-variant-numeric:tabular-nums}
-    & .review-title {flex:1;min-width:0;overflow-wrap:anywhere}
   }
   & :is(li,.sheet-row) {list-style:none;margin:0;padding-inline:0;border-block-end:1px solid var(--sheet-edge)}
   & :is(.sheet-row,.reader-section-link,.directory-question)[aria-current]:not([aria-current=false]) {
@@ -2485,3 +2534,15 @@ body #markBar #markDelete {color:var(--stop)}
     position:absolute;
   }
 }
+
+.directory-filter-sheet .sheet-list {padding:0 12px 12px}
+.directory-filter-sheet .directory-filter-body {gap:12px;overflow-y:auto}
+.directory-filter-sheet .directory-filter-body .directory-topic-line {border:0;border-top:1px solid var(--line);border-radius:0}
+.directory-filter-sheet .directory-filter-body .choice-chips {flex-wrap:wrap}
+
+.sheet-colour-dot {display:inline-block;width:13px;height:13px;border-radius:50%;flex:none;margin-inline-end:8px;background:var(--muted);border:1px solid var(--line)}
+.sheet-colour-dot[data-colour=yellow] {background:#efcf32}
+.sheet-colour-dot[data-colour=green] {background:#408d50}
+.sheet-colour-dot[data-colour=blue] {background:#78b9e6}
+.sheet-colour-dot[data-colour=pink] {background:#e890b4}
+.sheet-colour-dot[data-colour=purple] {background:#ad8adc}

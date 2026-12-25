@@ -56,7 +56,7 @@ window.HazzardDiagrams=(()=>{
       }
       decision=null;
       for(const token of raw.split(/\s*(?:->|→)\s*/)){
-        const value=token.trim();if(!value)return null;
+        const value=token.trim().replace(/\s+\?/g,'?');if(!value)return null;
         const step={value};steps.push(step);
         if(/\?(?:\s*\([^()]*\))?$/.test(value))decision=step;else decision=null;
       }

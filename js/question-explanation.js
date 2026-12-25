@@ -719,7 +719,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     // The count is the works named by the lines still shown: a merged or hidden duplicate line adds none.
     const shownWorks=new Set([...works].filter(([row])=>fold.contains(row)&&!row.closest('[hidden]')).flatMap(([,set])=>[...set]));
-    label.textContent='Sources'+(shownWorks.size?' ('+shownWorks.size+')':'');
+    label.textContent=he?'מקורות':'Sources';
     // Even a single wrapped lesson link can cover the page number above it.
     // Keep page numbers inline and give each named destination its own row.
     for(const group of fold.querySelectorAll('.mcq-ref-links')){
@@ -755,9 +755,11 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       const row=document.createElement('p');row.dir=section.dir||'auto';
       link=document.createElement('a');link.className='answer-study-link';link.dataset.standaloneLink='1';
       link.dataset.readerMetadata='summary-passage';link.dir=section.dir;link.lang=section.lang;
-      link.textContent=section.lang==='he'?'סיכום הפרק':'Chapter summary';row.append(link);fold.append(row);
+      link.textContent=section.lang==='he'?'לקריאת הסיכום':'Read the summary';row.append(link);fold.append(row);
     }
     link.href=href;linkRow(link.parentElement);
+    const sitting=fold.querySelector('.mcq-source-sitting');
+    if(sitting)fold.append(sitting);
   }
   // A Sources row that is one link keeps a 44 px row (css/reader-navigation.css); a link inside a line of text stays inline.
   // The reference paragraph itself is always a line of text.
@@ -799,11 +801,16 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     line.classList.add('mcq-ref-bar');
     line.querySelector('[data-reader-metadata="ref-links"]')?.remove();
     if(refPara&&row)row.hidden=true;
-    const same=href=>new URL(href,location.href).href;
-    const shown=new Set([...(citations?.querySelectorAll('a[href]')||[])].filter(a=>!a.closest('[hidden]')).map(a=>a.href));
+    const same=href=>{const url=new URL(href,location.href);url.searchParams.delete('evidenceCue');url.searchParams.delete('evidenceKey');return url.href;};
+    const proofLinks=[targets.readHref,targets.refLinkHref,...(targets.extraReadLinks||[]).map(link=>link.href)].filter(Boolean);
+    for(const link of content.querySelectorAll('a[href]')){
+      const proof=proofLinks.find(href=>same(href)===same(link.href));
+      if(proof)link.href=proof;
+    }
+    const shown=new Set([...(citations?.querySelectorAll('a[href]')||[])].filter(a=>!a.closest('[hidden]')).map(a=>same(a.href)));
     const whole=line.querySelector('a.mcq-ref-link');
     if(whole&&targets.refLinkHref)whole.href=targets.refLinkHref;
-    for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(a.href);
+    for(const a of line.querySelectorAll('a.mcq-ref-link,a.mcq-ref-page'))shown.add(same(a.href));
     const pages=[...(targets.readPage&&targets.readHref?[{page:targets.readPage,href:targets.readHref}]:[]),...(targets.extraReadLinks||[]).filter(l=>l.page)].filter(l=>!shown.has(same(l.href)));
     // Use the destination's book chapter, even for a supporting page that
     // was absent from the original citation. Preserve the saved citation text.
@@ -824,7 +831,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         if(support.childElementCount)support.append(', ');
         const link=document.createElement('a');link.href=href;link.textContent=chapterPrefix(href)+'p. '+page;
         link.className='mcq-ref-page';link.dataset.standaloneLink='';
-        support.append(link);shown.add(link.href);
+        support.append(link);shown.add(same(link.href));
       }
       section.append(support);
     }else if(pages.length&&!whole){
@@ -854,7 +861,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     }
     if(refPara&&targets.refLinkHref&&!/[?&]chapter=laws?(?:[&#]|$)/.test(targets.refLinkHref)&&!whole&&!line.querySelector('a.mcq-ref-page')){
       const link=HazzardEvidence.linkifyReferenceParagraph(line,targets.refLinkHref);
-      if(link)shown.add(link.href);
+      if(link)shown.add(same(link.href));
     }
     // A page the line already prints (alone or inside a printed range) is not added again as a link of its own.
     const printed=[...line.textContent.matchAll(PAGE_LIST)].flatMap(list=>[...list[1].matchAll(/(\d+)(?:\s*[–—−-]\s*(\d+))?/g)].map(item=>{
@@ -937,6 +944,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         prefix.className='mcq-trap-prefix';part.before(prefix);prefix.append(part);
       }
       trap.prepend(heading);
+      trap.querySelectorAll('.mcq-trap-prefix:not(:has([data-answer-highlight]))').forEach(prefix=>prefix.hidden=true);
+      HazzardChapterContent.capitalizeBoxStart(trap);
     }
   }
   function answerOverview(section,q,order,accepted,actions){
@@ -1269,13 +1278,14 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       (q.imageCredit?'<p class="mcq-source-note" data-answer-citation dir="auto">'+escape(q.imageCredit)+'</p>':'')+'</section>';
   }
   // Keep this tool out of the prose and the offsets used for answer marks.
-  function mountExplanationFlag(section,id){
+  function mountExplanationFlag(section,q){
+    const id=q.id;
     const flags=HazzardStorage.explanationFlags;
     const bar=document.createElement('div');
     bar.className='action-bar explanation-flag';
     bar.dataset.readerMetadata='explanation-flag';
     bar.dir='ltr';bar.lang='en';
-    bar.innerHTML='<button type="button" aria-label="Flag this explanation">'+HazzardIcon('flag')+'<span>Flag</span></button>'+
+    bar.innerHTML='<button type="button" aria-label="Flag a mistake">'+HazzardIcon('flag')+'<span>Flag a mistake</span></button>'+
       '<input type="text" dir="auto" aria-label="What is off?" placeholder="What is off?" hidden>'+
       '<span role="alert" hidden></span>';
     const [button,input,error]=bar.children;
@@ -1284,7 +1294,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     function refresh(){
       const entry=flags.get(id),on=!!entry&&!entry.removed;
       button.setAttribute('aria-pressed',String(on));
-      button.lastElementChild.textContent=on?'Flagged':'Flag';
+      button.lastElementChild.textContent=on?'Flagged':'Flag a mistake';
       input.hidden=!on;
       const note=on?entry.note:'';
       if(input.value!==note)input.value=note;
@@ -1319,15 +1329,26 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   addEventListener('storage',event=>{
     if(event.key===null||event.key===HazzardStorage.explanationFlags.key)refreshFlags();
   });
-  function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false,actions=''}={}){
+  function finishExplanation(section,q,order,{accepted=q.accepted||[q.c],summary='',highlights=false,actions='',verdict=null}={}){
     if(!section)return;
     const question=section.closest('.mcq-question');
     for(const line of question?.querySelectorAll(':scope > .mcq-result,:scope > .mcq-official-order')||[]){
       isolateAnswerLabels(line,line.textContent);
     }
     answerOverview(section,q,order,accepted,actions);summaryPassage(section,summary);
+    if(verdict){
+      const title=section.querySelector('.mcq-explanation-title');
+      title.textContent=verdict.text;
+      title.dir=section.lang==='he'?'rtl':'ltr';title.lang=section.lang;
+      title.classList.add(verdict.correct?'correct':'wrong');
+      title.insertAdjacentHTML('afterbegin',HazzardIcon(verdict.correct?'check':'close'));
+      title.setAttribute('role','status');
+      question?.querySelector(':scope > .mcq-result')?.remove();
+    }
     if(highlights)window.HazzardAnswerHighlights?.attach(section,q,order);
-    mountExplanationFlag(section,q.id);
+    mountExplanationFlag(section,q);
+    const remove=question?.querySelector('.mcq-review-remove');
+    if(remove)section.querySelector('.explanation-flag')?.append(remove);
   }
   return {rich, reviewHTML, stemHTML, questionImagesHTML, sourceLine, revealAnswerMark, explanationSection, finishExplanation};
 };

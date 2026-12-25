@@ -16,16 +16,16 @@ body {--bar-edge:var(--safe-side)}
   transform:translateY(0);transition:transform 200ms ease;
 }
 #chapterHeader.is-collapsed {transform:translateY(-100%);pointer-events:none}
-#chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]),
-#chapterHeader:has(>#navForward:not([hidden])) {--title-gutter:calc(2 * var(--header-control))}
+#chapterHeader:has(>#findToggle:not([hidden])):not([data-question-search=hidden]) {--title-gutter:calc(2 * var(--header-control))}
 #chapterHeader:has(#markUndoToast:not([hidden])) {--title-gutter:calc(3 * var(--header-control))}
+#chapterHeader:is([data-library="home"],[data-library="drugs"]),body.flashcards-open #chapterHeader,body.nav-page-open #chapterHeader {--title-gutter:48px}
 #chapterHeader :is(.chapter-heading,.library-header,.nav-page-title,.flash-header) {
   position:relative;grid-area:1/1;min-inline-size:0;
   margin:0 calc(var(--title-gutter) + var(--bar-edge));text-align:center;pointer-events:none;
 }
 #chapterHeader :is(#chapterHeaderTitle,.library-header>:is(h1,strong),.nav-page-title>:is(h1,strong),.flash-header>strong) {
   display:block;margin:0;padding:0;color:var(--title);font:700 var(--chapter-size)/var(--chapter-line) var(--ui);
-  overflow-wrap:break-word;letter-spacing:normal;
+  overflow-wrap:normal;letter-spacing:normal;
 }
 #chapterHeader #chapterHeaderTitle.long-header-title {padding-block:7px;font-size:17px;line-height:22px}
 #chapterHeader #chapterSyllabus {display:none}
@@ -36,7 +36,6 @@ body {--bar-edge:var(--safe-side)}
 }
 #chapterHeader #markUndoToast button {min-width:44px;min-height:44px;padding:0;border:0;background:none}
 #chapterHeader #navBack {margin-inline-start:var(--bar-edge)}
-#chapterHeader #navForward {margin-inline-start:calc(var(--bar-edge) + var(--header-control))}
 #chapterHeader :is(#headerNotebook,#guideSectionsButton) {justify-self:end;margin-inline-end:var(--bar-edge)}
 #chapterHeader #findToggle {justify-self:end;margin-inline-end:calc(var(--bar-edge) + var(--header-control))}
 #chapterHeader #markUndoToast {z-index:2;justify-self:end;margin-inline-end:calc(var(--bar-edge) + 2 * var(--header-control))}
@@ -59,7 +58,7 @@ body {--bar-edge:var(--safe-side)}
 #chapterHeader .chapter-switch .ic {width:18px;height:18px}
 #bottomSlot #appTabs {
   box-sizing:border-box;display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;
-  height:var(--nav-bar-height);padding:5px max(2px,var(--safe-side),calc((var(--vv-width,100vw) - 760px)/2)) calc(6px + env(safe-area-inset-bottom,0px));
+  height:var(--nav-bar-height);padding:5px max(2px,var(--safe-side),calc((var(--vv-width,100vw) - var(--app-column))/2 + var(--app-gutter))) calc(6px + env(safe-area-inset-bottom,0px));
   background:var(--surface);border-block-start:1px solid var(--line);
 }
 #bottomSlot #appTabs > :is(a,button),
@@ -82,7 +81,8 @@ body {--bar-edge:var(--safe-side)}
 .reader-standalone #bottomSlot {position:fixed;inset:auto 0 0;z-index:3}
 @media(min-width:1200px) {
   body {--bar-edge:calc((var(--vv-width,100vw) - var(--app-column))/2)}
-  body #findBar {padding-inline:calc(var(--bar-edge) + 8px)}
+  body #findBar {padding-inline:calc(var(--bar-edge) + var(--app-gutter))}
+  body #chapterHeader .chapter-switch {margin-inline:calc(var(--bar-edge) + var(--app-gutter))}
 }
 
 /* Simple lists: a shared touch target, spacing and only one rule between adjacent rows. */
@@ -256,3 +256,7 @@ body #mcqViewport .mistake-foot>a.mistake-redo-link {
 #mcqViewport .mistake-sources li {margin:0}
 #mcqViewport .mistake-sources>summary {min-height:44px;align-content:center}
   body #mcqViewport .mistake-foot .mistake-sources a[href] {display:flex;min-block-size:44px!important;font:500 max(13px,var(--type-label))/1.4 var(--ui)}
+
+body .question-navigator .directory-question[dir] .directory-meta {display:grid;grid-template-columns:minmax(0,1fr) 24px;align-items:center}
+body .question-navigator .directory-question[lang="he"] .directory-meta {text-align:right}
+body .question-navigator .question-list-entry {padding-inline:8px}

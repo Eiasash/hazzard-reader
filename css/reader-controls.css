@@ -158,17 +158,6 @@ body :is(#reader #copy,#tableViewer,#mcqViewport) .list-sheet:popover-open {
     & .sheet-head strong {flex:none}
     & .sheet-head input {min-width:0;flex:1;margin-inline-start:6px}
   }
-  &.harrison-review-sheet {
-    &[data-expanded=true] {block-size:var(--sheet-height)}
-    & .directory-topic-header {padding-top:0;border-bottom:1px solid var(--sheet-edge)}
-    & .review-columns:not([hidden]) {display:flex;align-items:center;gap:12px;margin-bottom:6px}
-    & .review-columns input {flex:1;min-inline-size:0}
-    & .sheet-row {gap:12px;min-block-size:var(--tap-min)}
-    & .sheet-row:first-child:not(.review-chapter) {color:var(--accent);font-weight:600}
-    & small {margin-inline-start:auto;color:var(--muted);font-variant-numeric:tabular-nums;font-size:var(--type-label)}
-    & .review-number {flex:0 0 4.2em;color:var(--accent);font-variant-numeric:tabular-nums}
-    & .review-title {flex:1;min-width:0;overflow-wrap:anywhere}
-  }
   & :is(li,.sheet-row) {list-style:none;margin:0;padding-inline:0;border-block-end:1px solid var(--sheet-edge)}
   & :is(.sheet-row,.reader-section-link,.directory-question)[aria-current]:not([aria-current=false]) {
     font-weight:700;color:var(--accent);background:var(--accent-soft)
@@ -353,3 +342,15 @@ body #markBar #markDelete {color:var(--stop)}
     position:absolute;
   }
 }
+
+.directory-filter-sheet .sheet-list {padding:0 12px 12px}
+.directory-filter-sheet .directory-filter-body {gap:12px;overflow-y:auto}
+.directory-filter-sheet .directory-filter-body .directory-topic-line {border:0;border-top:1px solid var(--line);border-radius:0}
+.directory-filter-sheet .directory-filter-body .choice-chips {flex-wrap:wrap}
+
+.sheet-colour-dot {display:inline-block;width:13px;height:13px;border-radius:50%;flex:none;margin-inline-end:8px;background:var(--muted);border:1px solid var(--line)}
+.sheet-colour-dot[data-colour=yellow] {background:#efcf32}
+.sheet-colour-dot[data-colour=green] {background:#408d50}
+.sheet-colour-dot[data-colour=blue] {background:#78b9e6}
+.sheet-colour-dot[data-colour=pink] {background:#e890b4}
+.sheet-colour-dot[data-colour=purple] {background:#ad8adc}

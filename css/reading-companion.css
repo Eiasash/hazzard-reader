@@ -35,16 +35,16 @@
      Related passage tab stands in the end gutter. */
   #mcqViewport {
     --question-measure:640px;
-    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),calc(var(--app-column) - 3 * var(--app-gutter) - var(--question-measure)));
+    --companion-width:clamp(180px,var(--preferred-companion,min(21vw,340px)),calc((100vw - var(--app-column))/2 - 12px));
     --column-inset:max(0px,calc((100% - var(--app-column)) / 2));
     /* Room at the end for the 44 px tab, the same before and after answering, so the question never changes width. */
     --column-end:max(var(--column-inset),calc(48px - var(--app-gutter)));
   }
   #mcqViewport:has(>.companion-slot>#chapterCompanion:not([hidden])) {
-    --column-end:calc(var(--column-inset) + var(--companion-width) + var(--app-gutter));
+    --column-end:var(--column-inset);
   }
   #mcqViewport>.companion-slot>#chapterCompanion:not([hidden]) {
-    inset-inline-end:calc(var(--column-inset) + var(--app-gutter));
+    inset-inline-end:12px;
   }
   /* Physical sides: a vertical tab resolves logical ones against its own writing mode. */
   #mcqViewport>.companion-slot>#companionReopen:not([hidden]) {

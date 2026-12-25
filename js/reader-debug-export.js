@@ -342,7 +342,7 @@
       observed.push(row);
       let active=0;
       for(const [name,s] of entries(row.s)){
-        active+=s.t||0;add(time,name,s.t);add(quick,name,s.b);add(wait,name,s.w);
+        active+=s.t||0;if(name!=='Home'){add(time,name,s.t);add(quick,name,s.b);add(wait,name,s.w);}
       }
       seconds+=active;minutesByDay[row.d]=tenth(active/60);
       merge(controls,row.c);

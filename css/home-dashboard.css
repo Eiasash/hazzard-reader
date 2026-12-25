@@ -104,3 +104,11 @@ html[data-initial-home] #desk[hidden] #homeRecent[hidden]::after {
 #homeScore[hidden] {display:none}
 #stats-overview {display:grid;gap:var(--s1);min-width:0}
 #stats-overview>.meta {padding-inline:var(--s2)}
+
+ #desk #homeRecent h2 {font:700 calc(var(--page-size) + 3px)/1.35 var(--ui);color:var(--title)}
+#desk #homeRecent li {background:none!important}
+#desk #homeRecent li+li {border-block-start:1px solid var(--line)}
+#desk #homeStudy .practice-due strong {font-weight:600}
+#desk #homeStudy .practice-due strong .ic {display:none}
+ #desk #homeRecent li a {display:grid;grid-template-columns:46px 1fr;gap:8px;font:400 var(--page-size)/1.4 var(--ui);color:var(--ink)}
+ #desk #homeRecent li a small {color:var(--muted);font:400 13px/1.4 var(--ui)}

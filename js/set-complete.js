@@ -55,7 +55,7 @@ window.HazzardSetComplete=(()=>{
       '<h2 tabindex="-1">'+escape(title)+'</h2>'+
       (score?'<p class="mcq-score-value">'+escape(score)+'</p>':'')+notes+
       (actions?'<div class="practice-result-actions finish-actions">'+actions+'</div>':'')+below+'</section>'+
-      (bar?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Prev</button></div>':'');
+      (bar?'<div class="mcq-actions"><button class="mcq-pill" data-mcq="prev">Previous</button></div>':'');
   }
   // After a step appears or goes, the first one showing is the main button.
   function promote(root){

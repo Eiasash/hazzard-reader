@@ -370,3 +370,18 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
   min-height:44px;width:fit-content;padding:0 2px;border:0;background:none;
   color:var(--blue);font:600 13px/19px var(--ui);
 }
+
+/* Use normal list and paragraph spacing around standalone reading boxes. */
+#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
+#copy :is(.study-current-practice,.mistake-trap) + :is(p,ul,ol) {margin-block-start:var(--prose-gap)}
+#copy .reading-actions-only {margin-block-end:4px}
+#copy .reading-actions-only .reading-table-subject {position:absolute}
+#copy .reading-media-footer {align-items:center;gap:4px 12px}
+
+#copy .reading-table-title.reading-actions-only .reading-table-subject {display:none}
+#copy .reading-table-title.reading-actions-only {min-height:36px}
+#copy table.visual-grid[data-grouped-rows] :is(td,th)[hidden] {display:none!important}
+#copy table.visual-grid[data-grouped-rows] tr[data-group-band] td {font-weight:700;background:var(--table-head);color:var(--title)}
+
+.box-initial {text-transform:uppercase}
+.inline-cite-group .bracket-inner-space {display:inline-block;inline-size:0;overflow:hidden;white-space:pre}

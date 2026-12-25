@@ -9,7 +9,7 @@
 .flashcard-position {font-size:var(--type-small);white-space:nowrap}
 #flashcardFront {
   margin:0 0 var(--heading-gap);color:var(--ink);
-  font:700 var(--small-size)/var(--small-line) var(--ui)
+  font:600 var(--page-size)/var(--page-line) var(--ui)
 }
 #flashcardAnswer {
   border-block-start:1px solid var(--line);padding-block-start:8px;

@@ -213,7 +213,7 @@ window.HazzardFlashcards = (() => {
   function setRevealed(revealed){
     session.revealed=revealed;
     const toggle=element('flashcardReveal');toggle.setAttribute('aria-expanded',String(revealed));
-    toggle.textContent=revealed?'Hide answer':'Show answer';
+    toggle.hidden=revealed;toggle.textContent='Show answer';
     element('flashcardAnswer').hidden=!revealed;
     for(const button of pane.querySelectorAll('[data-flash-grade]'))button.disabled=!revealed;
   }
@@ -362,12 +362,6 @@ window.HazzardFlashcards = (() => {
       };
       if (focus) root.querySelector('h2').focus();
     }
-    const undoBar = element('flashcardUndo');
-    if (undoBar) {
-      const showUndo = !!lastUndo && session.ids[lastUndo.position] === lastUndo.id;
-      undoBar.hidden = !showUndo;
-      if (showUndo) element('flashcardUndoText').textContent = 'Graded: ' + lastUndo.label;
-    }
     onResize();
   }
 
@@ -492,12 +486,7 @@ window.HazzardFlashcards = (() => {
       const undoRecord = navigator.locks?.request ? await navigator.locks.request(KEY, write) : write();
       if (active !== session || !isShowing()) return;
       lastUndo = undoRecord;
-      HazzardTransient.arm('#flashcardUndo', () => {
-        if (lastUndo !== undoRecord) return;
-        lastUndo = null;
-        const bar = element('flashcardUndo');
-        if (bar) bar.hidden = true;
-      });
+      HazzardControls.offerUndo(()=>{if(lastUndo===undoRecord&&!saving)pendingGrade=undoGrade();},'Grade saved');
       active.position++;
       active.revealed = false;
       saveSession();
@@ -563,7 +552,7 @@ window.HazzardFlashcards = (() => {
       '<p id="flashcardCount" class="meta" role="status"></p>' +
       '<div id="flashcardUndo" class="flashcard-undo" role="status" aria-live="polite" hidden><span id="flashcardUndoText"></span><button type="button" id="flashcardUndoBtn">Undo</button></div>' +
       '<article id="flashcardArticle" hidden><h2 id="flashcardFront" dir="auto" tabindex="-1"></h2><div id="flashcardAnswer" hidden>' +
-       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><p class="meta flash-schedule-cue">Grading sets the next review date.</p><div class="flashcard-footer"><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
+       '<div id="flashcardBack" dir="auto"></div><details class="flashcard-sources"><summary>Sources</summary><div><a id="flashcardSource" href="?home=1"></a><a id="flashcardContext" href="?home=1" hidden></a><span class="flashcard-inline-sources"></span></div></details></div><div class="flashcard-footer"><button type="button" id="flashcardReveal" aria-controls="flashcardAnswer" aria-expanded="false">Show answer</button><div class="flashcard-actions"><button type="button" data-flash-grade="again" disabled>Again</button>' +
        '<button type="button" class="primary" data-flash-grade="know" disabled>Got it</button></div></div></article>' +
       '<div id="flashcardCompletion" hidden></div>' +
        '<section id="dailyMemoryHook" hidden></section><p role="alert" id="flashcardError" hidden></p>';

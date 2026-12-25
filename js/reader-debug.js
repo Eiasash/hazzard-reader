@@ -73,7 +73,6 @@
       const url=new URL(location.href),p=url.searchParams,{route,tab}=destination(url);
       const ch=chapter(route),panel=one('#panel[open]')?.dataset.currentPane;
       const k=kind(p),host=byId('mcqViewport'),frame=frames.get(host);
-      if(one('.harrison-review-sheet[open]'))return screen('Harrison review menu');
       if(one('.question-navigator[open],#sim-question-list[open]')){
         const meter=host?.querySelector('.review-progress progress');
         return screen('Question list',{kind:k,left:meter?meter.max-meter.value:frame?.left});
@@ -150,7 +149,6 @@
     // search. An interrupted search never masquerades as a zero-result search.
     const boxes=[['#chapterSearch','Chapters','#chapterResults a'],['#drugSearch','Medicines','.drug-entry>summary'],
       ['#notebookSearch','Notebook','.nb-link'],['#findText','Page','#findNext,#findPrevious'],
-      ['.harrison-review-sheet input','Harrison','.harrison-review-sheet a'],
       ['.directory-topic-sheet input[type=search]','Topics','.directory-topic-list input'],
       ['[data-chapter-question-search]','Directory','.practice-directory .directory-question,.directory-start'],
       ['.question-search input','Find questions','.question-search-results .directory-question']];
@@ -388,10 +386,8 @@
     ['.topic-performance-row','topic performance'],['.all-topics','all topics list'],['[data-card-passage]','card passage'],
     ...byControl('kind',{past:'past exams',practice:'practice questions',drug:'medicine filter',class:'medicine classes'}),
     ...byControl('track',{Subspec:'subspecialty',Basic:'basic'}),
-    ...byControl('mode',{all:'all questions',unanswered:'not answered',saved:'saved questions',weak:'weak spots'}),
+    ...byControl('mode',{all:'all questions',unanswered:'not answered',saved:'saved questions',wrong:'wrong questions'}),
     ['[data-filter-unanswered]','not answered only'],['.question-search select','find scope'],
-    ['.harrison-review-sheet .choice-chips button:first-child','Harrison by section'],
-    ['.harrison-review-sheet .choice-chips button:last-child','Harrison by chapter'],['.harrison-review-sheet a','Harrison set'],
     ['.chapter-switch [data-summary-mode=quick]','revision tab'],['.chapter-switch a[href*="view=questions"]','questions tab'],
     ['.chapter-switch [data-summary-mode=full],.chapter-switch a[href*="articles"]','summary tab'],['.chapter-switch a','book tab'],
     ['[data-tab=home],#appTabs a[href*="home="]','home tab'],['[data-tab=chapters],#appTabs a[href*="tab=chapters"]','chapters tab'],
@@ -399,7 +395,7 @@
     ['#headerNotebook','notebook'],['#navBack','back'],['#navForward','forward'],['#skipToContent','skip to text'],
     ['#resume','resume'],['#homeKeyNumbers','key numbers'],['#homeScore','progress'],['#homeRecent a','recent chapter'],
     ['#homeBackup button','home backup'],['#homeGuide','guide'],['#whatsNewButton','what’s new'],['#whatsNewList summary','earlier releases'],
-    ['#practicePaused','resume paused'],['#practiceHarrison','Harrison review'],['#openStatistics','questions and progress'],
+    ['#practicePaused','resume paused'],['#openStatistics','questions and progress'],
     ['#practiceSyllabus','syllabus'],['#practiceNewCards','learn new cards'],['.practice-grid a[href*="flashcards"]','flashcards'],
     ['.practice-grid a[href*="drugs"]','medicines'],['[data-letter]','medicine letter'],['.drug-entry>summary','open medicine'],
     ['[data-drug-page-art]','medicine picture'],['.drug-entry a','medicine reference'],
@@ -427,7 +423,7 @@
     ['#findToggle','find'],['#findClose','close find'],['#findPrevious','previous match'],['#findNext','next match'],
     ['#chapterSearch','chapters search'],['#notebookSearch','notebook search'],['#drugSearch','medicines search'],
     ['#findText','page search'],['[data-chapter-question-search]','question search'],['.question-search input','find questions'],
-    ['.harrison-review-sheet input','Harrison search'],['.directory-topic-sheet input[type=search]','topic search'],
+    ['.directory-topic-sheet input[type=search]','topic search'],
     ['.open-table','table viewer'],['.table-bookmark','bookmark'],
     ['[data-layout=grid]','table grid'],['[data-layout=cards]','table cards'],['.table-close','close table'],['.table-fit','fit table'],
     ['.zoom-actual','actual size'],['.zoom-fit','fit image'],['.zoom-close','close image'],['.zoom-in,[data-zoom=in]','zoom in'],
@@ -800,7 +796,7 @@
       for(const o of Object.values(r.s||{})){
         o.t=seconds(o.t||0);
         if(o.z)o.z=seconds(o.z);
-        if(o.f)o.f=Object.fromEntries(Object.entries(o.f).sort((a,b)=>b[1]-a[1]).slice(0,5));
+        if(o.f)o.f=Object.fromEntries(Object.entries(o.f).filter(([name])=>name!=='Home').sort((a,b)=>b[1]-a[1]).slice(0,5));
         const values=Object.keys(o.v||{}).map(Number).sort((a,b)=>a-b);
         const count=Object.values(o.v||{}).reduce((a,b)=>a+b,0);
         const middle=k=>{let n=0;return values.find(v=>(n+=o.v[v])>=k)};
