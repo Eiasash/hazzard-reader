@@ -305,8 +305,6 @@ window.HazzardSimulation = (() => {
       if(/^ima-harrison-/.test(chapter))return examRefs?.harrisonCards?.includes(chapter)
         ?'?chapter=articles&examBack=1&lawCard='+encodeURIComponent(chapter)+'#law-card-'+encodeURIComponent(chapter):'';
       if(target.readHref&&/[?&]chapter=(laws?|articles)\b/.test(target.readHref))return target.readHref;
-      if(chapter==='law')return '?chapter=laws&examBack=1';
-      if(chapter==='articles'||q.suppliedArticle)return '?chapter=articles&examBack=1';
       return '';
     }
     function chapterResults(s){

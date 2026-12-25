@@ -47,15 +47,7 @@ const STUB_START_RE=/^(?:\[?sic\b|status\b|source\s+and\s+method\b|checked\s+aga
 const CAPTION_ONLY_RE=/^(?:table|figure|fig\.|box)\s+\d+[-–.]\d+[a-z]?(?:\s+footnotes|\s*\(continued\)|\s+continued)?\s*(?:[—–■:.]|,\s*printed\b|\s*\((?:printed|pp?\.|transcribed))/i;
 const ABBR_LEGEND_RE=/^(?:(?:[A-Za-z0-9α-ωβ₂₁/-]{1,12},\s+[^;]+;\s*){2,}[A-Za-z0-9α-ωβ₂₁/-]{1,12},\s+[^;]+\.?|(?:(?:[A-Z0-9α-ωβ₂₁γ/-]{1,10}s?|[a-z]{1,3}|[a-z][A-Z][A-Za-z0-9]{1,6}),\s+[^;.]{2,90};\s*)+(?:[A-Z0-9α-ωβ₂₁γ/-]{1,10}s?|[a-z]{1,3}|[a-z][A-Z][A-Za-z0-9]{1,6}),\s+[^;.]{2,90}\.?)$/;
 const TABLE_FOOTNOTE_RE=/^(?:[a-f]\s+)?(?:Only medications FDA|Limited to the most prominent|Scaled as 1\s*\+\s*to 4\+|Prescribing information obtained from package inserts)|\bScaled as 1\s*\+\s*to 4\+|\bPrescribing information obtained from package inserts/i;
-const COMP_STOP_WORDS=new Set([
-  'the','and','for','with','that','this','from','are','was','were','have','has','had','not','but','can','may','will','been','being',
-  'into','than','then','when','where','which','who','whom','whose','what','why','how','all','any','both','each','more','most','other',
-  'some','such','only','same','also','very','over','under','between','after','before','during','without','within','about','above',
-  'below','through','against','among','because','while','since','until','unless','though','although','however','therefore',
-  'patient','patients','older','adult','adults','person','persons','people','individual','individuals','clinical','study','studies',
-  'risk','disease','diseases','disorder','disorders','treatment','therapy','management','hazzard','chapter','page','pages'
-]);
-const compStem=w=>w.length<5?w:w.replace(/(?:ies|ied)$/,'y').replace(/(?:ing|ed|es|s|ly|tion|ment|ness)$/,'');
+const {compStem,extractCompanionTokens,scoreCompanionCandidate}=HazzardChapterContent;
 const isHazzardChapterNum=ch=>/^(?:[1-9]|[1-9]\d|10[0-8])$/.test(String(ch||''));
 
 function isVisibleReaderNode(el,root=reader.copy){
@@ -106,31 +98,6 @@ function splitCompanionSentences(text){
   if(tail)out.push(tail);
   return out;
 }
-function extractCompanionTokens(text,stripCites=false){
-  let clean=(text||'').replace(/(\d),(\d)/g,'$1$2');
-  if(stripCites)clean=clean.replace(/\b(?:ch(?:apter)?\.?\s*\d+|pp?\.?\s*\d+(?:\s*[–-]\s*\d+)?|\bp\d+\b)/gi,' ');
-  const nums=new Set(),rangeParts=new Set();
-  for(const m of clean.matchAll(/\b\d+(?:\.\d+)?\s*[–-]\s*\d+(?:\.\d+)?%?|\b\d+(?:\.\d+)?%?/g)){
-    const norm=m[0].replace(/\s*[–-]\s*/g,'-');
-    nums.add(norm);
-    if(norm.includes('-')){
-      for(const part of norm.replace(/%$/,'').split('-')){
-        if(part)rangeParts.add(part);
-        if(norm.endsWith('%'))rangeParts.add(part+'%');
-      }
-    }
-  }
-  const words=new Set(),strongWords=new Set(),stems=new Set();
-  for(const m of clean.matchAll(/[A-Za-z\u05d0-\u05ea]{3,}/gu)){
-    const raw=m[0],w=raw.toLowerCase();
-    if(COMP_STOP_WORDS.has(w))continue;
-    words.add(w);
-    if(w.length>=7||/^[A-Z]{2,}$/.test(raw))strongWords.add(w);
-    const st=compStem(w);
-    if(st.length>=4)stems.add(st);
-  }
-  return {nums,rangeParts,words,strongWords,stems};
-}
 function buildObjectLabelRegexes(labels){
   return (labels||[]).map(l=>{
     const m=String(l).match(/\b(table|fig(?:ure)?\.?)\s*(\d+)\s*[-–.]\s*(\d+[a-z]?)\b/i);
@@ -138,21 +105,6 @@ function buildObjectLabelRegexes(labels){
     const prefix=/^t/i.test(m[1])?'table':'fig(?:ure)?\\.?';
     return new RegExp('\\b'+prefix+'\\s*'+m[2]+'[-–.]'+m[3]+'\\b','i');
   }).filter(Boolean);
-}
-function scoreCompanionCandidate(candText,candTokens,queryTokens,objRegexes){
-  let score=0;
-  for(const n of queryTokens.nums){
-    if(candTokens.nums.has(n)||candTokens.rangeParts.has(n))score+=6;
-  }
-  for(const rp of queryTokens.rangeParts){
-    if(!queryTokens.nums.has(rp)&&(candTokens.nums.has(rp)||candTokens.rangeParts.has(rp)))score+=2.5;
-  }
-  for(const w of queryTokens.words){
-    if(candTokens.words.has(w))score+=((queryTokens.strongWords.has(w)||candTokens.strongWords.has(w))?4:2);
-    else if(candTokens.stems.has(compStem(w)))score+=1.5;
-  }
-  for(const re of objRegexes)if(re.test(candText))score+=4;
-  return score;
 }
 function bestCompanionExcerpt(text,query='',maxChars=420,objLabels=[],trailingCite=''){
   if(!text)return '';

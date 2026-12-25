@@ -2,6 +2,22 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v996",
+      "date": "2026-12-25",
+      "changes": [
+        "Sections follows the line you are reading. Subsections are indented and Asked links have more space.",
+        "Book opens at your saved place. Source links mark the passage, including the Rockwood Frailty Index in Frailty.",
+        "Search can take you to the matching reference or syllabus entry."
+      ]
+    },
+    {
+      "version": "v995",
+      "date": "2026-12-25",
+      "changes": [
+        "Diabetes explanations now follow the American Diabetes Association 2027 standards: protein of 0.8 to 1.2 g/kg a day in older adults, glucose sensors for anyone on a drug that can cause hypoglycemia, and cutting back insulin and sulfonylureas where possible."
+      ]
+    },
+    {
       "version": "v994",
       "date": "2026-12-25",
       "changes": [

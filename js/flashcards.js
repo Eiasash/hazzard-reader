@@ -282,6 +282,10 @@ window.HazzardFlashcards = (() => {
         if(cite.parentElement.closest('.inline-cite-group,.study-source-cite'))continue;
         inline.append(cite.cloneNode(true));cite.classList.add('reading-source-former');
       }
+      // A supporting paper can be cited separately from the Book passage.
+      if(card.answerSource?.label&&!card.back.includes(card.answerSource.label)){
+        appendAnswerText(inline,card.answerSource.label,card.answerSource);
+      }
       const sourceURL = new URL(location.href);
       sourceURL.search = new URLSearchParams({chapter: sourceChapter, cardSource: card.id});sourceURL.hash='';
       if(card.questionId)sourceURL.search = new URLSearchParams({chapter:'bank',q:card.questionId,answerHighlight:card.anchor});
