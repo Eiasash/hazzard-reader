@@ -420,7 +420,12 @@ def names_distractor(q, trap):
     # A lexical match across scripts cannot establish which one was named.
     if language(" ".join(q["o"])) != language(trap):
         return True
-    name = terms(re.split(r"\btempt|מפת|,\s*but\b", trap, maxsplit=1, flags=re.I)[0])
+    # "Stopping it is tempting because ..." names the choice before the word,
+    # "It is tempting to stop the drug, because ..." names it after the word.
+    before, *after = re.split(r"\btempt\w*|מפת\w*", trap, maxsplit=1, flags=re.I)
+    name = terms(re.split(r",\s*but\b", before, maxsplit=1, flags=re.I)[0])
+    if not name and after:
+        name = terms(re.split(r"\b(?:because|since|but)\b|אבל|אך|משום|מפני|\bכי\b", after[0], maxsplit=1, flags=re.I)[0])
     overlap = [len(name & terms(t)) for t in q["o"]]
     return max(overlap[i] for i in wrong) > max(overlap[i] for i in q["accepted"])
 
